@@ -25,7 +25,7 @@ sources:
 
 **Wounds:** 15
 
-**Skills:** Awareness (Per), Climb (S), Common Lore (Imperium, War) (Int), Forbidden Lore (Temple Tendency) (Int), Interrogation (WP), Intimidate (S), Literacy (Int), Secret Tongue (Temple Tendency, Fateris Templar Hand Sign) (Int), Speak Language (Low Gothic, High Gothic) (Int), Search (Per)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Climb](../skills/climb-skill.md) (S), [Common Lore](../skills/common-lore-skill.md) (Imperium, War) (Int), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Temple Tendency) (Int), [Interrogation](../skills/interrogation-skill.md) (WP), [Intimidate](../skills/intimidate-skill.md) (S), [Literacy](../skills/literacy-skill.md) (Int), [Secret Tongue](../skills/secret-tongue-skill.md) (Temple Tendency, Fateris Templar Hand Sign) (Int), [Speak Language](../skills/speak-language-skill.md) (Low Gothic, High Gothic) (Int), [Search](../skills/search-skill.md) (Per)
 
 **Talents:** [Basic Weapon Training](../talents/basic-weapon-training.md) (Bolt, Las, SP), [Blademaster](../talents/blademaster.md), [Chem Geld](../talents/chem-geld.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Primitive, Power, Shock), [Nerves of Steel](../talents/nerves-of-steel.md), [Pistol Training](../talents/pistol-training.md) (Bolt, Las, SP), [Unshakeable Faith](../talents/unshakeable-faith.md)
 

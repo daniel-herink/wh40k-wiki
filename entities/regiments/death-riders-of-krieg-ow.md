@@ -3,7 +3,7 @@ title: "Death Riders of Krieg (OW)"
 slug: death-riders-of-krieg-ow
 type: ow-regiment
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [ow]
 tags: [regiment, line-ow]
 sources:
@@ -21,7 +21,7 @@ Only War [regiment](regiments.md). The rules are those of the Death Riders of Kr
 
 **Starting Aptitudes:** Weapon Skill, Willpower.
 
-**Starting Skills:** Common Lore (Ecclesiarchy), Common Lore (Imperial Creed), Common lore (Imperial Guard), Common Lore (War), Intimidate, Linguistics (Low Gothic), Survival.
+**Starting Skills:** [Common Lore](../skills/common-lore-skill.md) (Ecclesiarchy), [Common Lore](../skills/common-lore-skill.md) (Imperial Creed), [Common lore](../skills/common-lore-skill.md) (Imperial Guard), [Common Lore](../skills/common-lore-skill.md) (War), [Intimidate](../skills/intimidate-skill.md), [Linguistics](../skills/linguistics-skill.md) (Low Gothic), [Survival](../skills/survival-skill.md).
 
 **Starting Talents:** [Catfall](../talents/catfall.md), [Nerves of Steel](../talents/nerves-of-steel.md) or [Orthoproxy](../talents/orthoproxy.md) or [Unshakeable Faith](../talents/unshakeable-faith.md), [Unstoppable Charge](../talents/unstoppable-charge.md).
 

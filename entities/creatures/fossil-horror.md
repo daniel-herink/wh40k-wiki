@@ -3,7 +3,7 @@ title: "Fossil Horror"
 slug: fossil-horror
 type: creature
 created: 2026-12-24
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [rt]
 tags: [creature, yuvath, line-rt]
 sources:
@@ -29,7 +29,7 @@ sources:
 
 **Total TB:** 12
 
-**Skills:** Awareness (Per) +10
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +10
 
 **Talents:** None
 
@@ -43,7 +43,7 @@ sources:
 
 **†Multiple Arms:** When the Fossil Horror makes a Multiple Attack Action, it attacks with 2d5 independent tentacles.
 
-**††Unnatural Physiology:** Explorers using scanners such as an Auspex can only detect a Fossil Horror by passing a Very Hard (–30) Tech-Use Test.
+**††Unnatural Physiology:** Explorers using scanners such as an Auspex can only detect a Fossil Horror by passing a Very Hard (–30) [Tech-Use](../skills/tech-use-skill.md) Test.
 
 _Source: RT The Koronus Bestiary, p. 112_
 

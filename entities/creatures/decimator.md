@@ -3,7 +3,7 @@ title: "Decimator"
 slug: decimator
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [creature, daemons-unaligned, line-bc]
 sources:
@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 14
 
-**Skills:** Dodge (Ag), Intimidate (WP) +10
+**Skills:** [Dodge](../skills/dodge-skill.md) (Ag), [Intimidate](../skills/intimidate-skill.md) (WP) +10
 
 **Talents:** [Ambidextrous](../talents/ambidextrous.md), [Bulging Biceps](../talents/bulging-biceps.md), [Fearless](../talents/fearless.md), [Hip Shooting](../talents/hip-shooting.md), [Marksman](../talents/marksman.md), [Quick Draw](../talents/quick-draw.md), [Target Selection](../talents/target-selection.md), [Two Weapon Wielder](../talents/two-weapon-wielder.md) (Ballistic & Melee)
 

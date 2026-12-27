@@ -36,7 +36,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Wounds:** 10
 
-**Skills:** Awareness (Per) +10
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +10
 
 **Talents:** [Heightened Senses](../talents/heightened-senses.md) (Vision), [Melee Weapon Training](../talents/melee-weapon-training.md) (Chain, Primitive)
 
@@ -79,7 +79,7 @@ _Source: DH1 Core Rulebook, p. 339_
 
 **Armour:** none, total defence 10
 
-**Skills:** Parry (WS) +10
+**Skills:** [Parry](../skills/parry-skill.md) (WS) +10
 
 **Talents:** [Crushing Blow](../talents/crushing-blow.md)
 

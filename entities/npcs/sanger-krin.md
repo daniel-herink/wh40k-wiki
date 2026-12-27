@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 3
 
-**Skills:** Awareness (Per) +10, Command (Fel), Common Lore (Koronus Expanse) (Int), Concealment (Ag), Literacy (Int), Scholastic Lore (Beasts) (Int), Shadowing (Ag), Silent Move (Ag) +10, Speak Language (High Gothic) (Int), Survival (Int), Tracking (Int) +20
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +10, [Command](../skills/command-skill.md) (Fel), [Common Lore](../skills/common-lore-skill.md) (Koronus Expanse) (Int), [Concealment](../skills/concealment-skill.md) (Ag), [Literacy](../skills/literacy-skill.md) (Int), [Scholastic Lore](../skills/scholastic-lore-skill.md) (Beasts) (Int), [Shadowing](../skills/shadowing-skill.md) (Ag), [Silent Move](../skills/silent-move-skill.md) (Ag) +10, [Speak Language](../skills/speak-language-skill.md) (High Gothic) (Int), [Survival](../skills/survival-skill.md) (Int), [Tracking](../skills/tracking-skill.md) (Int) +20
 
 **Talents:** [Air of Authority](../talents/air-of-authority.md), [Basic Weapon Training](../talents/basic-weapon-training.md) (Universal), [Combat Sense](../talents/combat-sense.md), [Crack Shot](../talents/crack-shot.md), [Dark Soul](../talents/dark-soul.md), [Marksman](../talents/marksman.md), [Mighty Shot](../talents/mighty-shot.md), [Peer](../talents/peer.md) (Nobility), [Pistol Weapon Training](../talents/pistol-weapon-training.md) (Universal), [Rapid Reaction](../talents/rapid-reaction.md), [Sharpshooter](../talents/sharpshooter.md)
 

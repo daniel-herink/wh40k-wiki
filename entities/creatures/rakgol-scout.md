@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 6
 
-**Skills:** Awareness (Per), Climb (S), Concealment (Ag), Dodge (Ag), Tracking +10 (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Climb](../skills/climb-skill.md) (S), [Concealment](../skills/concealment-skill.md) (Ag), [Dodge](../skills/dodge-skill.md) (Ag), [Tracking](../skills/tracking-skill.md) +10 (Int)
 
 **Talents:** [Basic Weapon Training](../talents/basic-weapon-training.md) (SP), [Hard Target](../talents/hard-target.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Primitive, Universal), [Pistol Weapon Training](../talents/pistol-weapon-training.md) (SP), [True Grit](../talents/true-grit.md), [Sprint](../talents/sprint.md)
 

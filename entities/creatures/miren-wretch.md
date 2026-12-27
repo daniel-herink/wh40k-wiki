@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 4
 
-**Skills:** Athletics (Strength) +0, Dodge (Ag) +0, Stealth (Ag) +0, Survival (Per) +0
+**Skills:** [Athletics](../skills/athletics-skill.md) (Strength) +0, [Dodge](../skills/dodge-skill.md) (Ag) +0, [Stealth](../skills/stealth-skill.md) (Ag) +0, [Survival](../skills/survival-skill.md) (Per) +0
 
 **Talents:** [Lightning Reflexes](../talents/lightning-reflexes.md), [Resistance](../talents/resistance.md) (Poisons)
 

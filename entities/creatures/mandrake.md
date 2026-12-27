@@ -43,7 +43,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Total TB:** 3
 
-**Skills:** Acrobatics (Ag), Awareness (Per), Command (Fel), Deceive (Fel), Dodge (Ag)+20, Intimidate (S), Parry (WS)+10, Scrutiny (Per), Slight of Hand (Ag), Stealth (Ag)+30
+**Skills:** [Acrobatics](../skills/acrobatics-skill.md) (Ag), [Awareness](../skills/awareness-skill.md) (Per), [Command](../skills/command-skill.md) (Fel), [Deceive](../skills/deceive-skill.md) (Fel), [Dodge](../skills/dodge-skill.md) (Ag)+20, [Intimidate](../skills/intimidate-skill.md) (S), [Parry](../skills/parry-skill.md) (WS)+10, [Scrutiny](../skills/scrutiny-skill.md) (Per), [Slight of Hand](../skills/sleight-of-hand-skill.md) (Ag), [Stealth](../skills/stealth-skill.md) (Ag)+30
 
 **Talents:** [Combat Master](../talents/combat-master.md), [Hard Target](../talents/hard-target.md), [Leap Up](../talents/leap-up.md), [Lightning Reflexes](../talents/lightning-reflexes.md), [Pity the Weak](../talents/pity-the-weak.md), [Swift Attack](../talents/swift-attack.md)
 
@@ -83,7 +83,7 @@ _Source: BC Core Rulebook, p. 374–375_
 
 **Total TB:** 6
 
-**Skills:** Athletics (S), Awareness (Per) +10, Dodge (Ag), Intimidate (S) +20, Parry (WS) +10, Stealth (Ag) +30, Survival (Per) +10
+**Skills:** [Athletics](../skills/athletics-skill.md) (S), [Awareness](../skills/awareness-skill.md) (Per) +10, [Dodge](../skills/dodge-skill.md) (Ag), [Intimidate](../skills/intimidate-skill.md) (S) +20, [Parry](../skills/parry-skill.md) (WS) +10, [Stealth](../skills/stealth-skill.md) (Ag) +30, [Survival](../skills/survival-skill.md) (Per) +10
 
 **Talents:** [Assassin Strike](../talents/assassin-strike.md), [Blademaster](../talents/blademaster.md), [Cold Hearted](../talents/cold-hearted.md), [Disturbing Voice](../talents/disturbing-voice.md), [Fearless](../talents/fearless.md), [Hard Target](../talents/hard-target.md), [Leap Up](../talents/leap-up.md), [Nerves of Steel](../talents/nerves-of-steel.md), [Rapid Reaction](../talents/rapid-reaction.md), [Resistance](../talents/resistance.md) (Cold, Heat), [Unarmed Warrior](../talents/unarmed-warrior.md)
 
@@ -103,7 +103,7 @@ _Source: BC Core Rulebook, p. 374–375_
 
 **Frozen Flame:** A Mandrake that has slain a living being within the past 24 hours can use the Baleblast attack listed below: Baleblast (Basic; 50m; S/3/–; 1d10+6 E; Pen 4; Clip –; Reload –; Crippling [3], Corrosive).
 
-**Nightstrider:** As a Full Action, a Mandrake can slink into one shadow only to emerge from another within 16 metres, filling the air within 10 metres around it with an icy chill. After moving, it makes a Challenging (+0) Opposed Stealth Test, against all nearby. Any character who loses the Opposed Test is unable to follow that Mandrake’s flitting movements—until it strikes!.
+**Nightstrider:** As a Full Action, a Mandrake can slink into one shadow only to emerge from another within 16 metres, filling the air within 10 metres around it with an icy chill. After moving, it makes a Challenging (+0) Opposed [Stealth](../skills/stealth-skill.md) Test, against all nearby. Any character who loses the Opposed Test is unable to follow that Mandrake’s flitting movements—until it strikes!.
 
 **Shadow-dweller:** Whenever a Mandrake successfully Dodges an attack, it may immediately gain the Incorporeal Trait until the beginning of its next Turn.
 
@@ -156,7 +156,7 @@ _Source: OW Enemies of the Imperium, p. 93_
 | Armour | — | — | — | 2 | 2 | 2 |
 | Total defence | 4 | 4 | 4 | 6 | 6 | 6 |
 
-**Skills:** Athletics (S), Awareness (Per) +10, Dodge (Ag), Intimidate (S) +20, Parry (WS) +10, Stealth (Ag) +30, Survival (Per) +10
+**Skills:** [Athletics](../skills/athletics-skill.md) (S), [Awareness](../skills/awareness-skill.md) (Per) +10, [Dodge](../skills/dodge-skill.md) (Ag), [Intimidate](../skills/intimidate-skill.md) (S) +20, [Parry](../skills/parry-skill.md) (WS) +10, [Stealth](../skills/stealth-skill.md) (Ag) +30, [Survival](../skills/survival-skill.md) (Per) +10
 
 **Talents:** [Ambidextrous](../talents/ambidextrous.md), [Catfall](../talents/catfall.md), [Combat Master](../talents/combat-master.md), [Crushing Blow](../talents/crushing-blow.md), [Disarm](../talents/disarm.md), [Keen Intuition](../talents/keen-intuition.md), [Killing Strike](../talents/killing-strike.md), [Step Aside](../talents/step-aside.md)
 
@@ -172,7 +172,7 @@ _Source: OW Enemies of the Imperium, p. 93_
 
 **Frozen Flame:** A Mandrake that has slain a living being within the past 24 hours can use the Baleblast attack.
 
-**Nightstrider:** As a Full Action, a Mandrake can slink into one shadow only to emerge from another within 16 metres, filling the air within 10 metres around it with an icy chill. After moving, it makes a Challenging (+0) Opposed Stealth test against any characters within that range; those characters who fail cannot detect the Mandrake until it attacks in melee combat.
+**Nightstrider:** As a Full Action, a Mandrake can slink into one shadow only to emerge from another within 16 metres, filling the air within 10 metres around it with an icy chill. After moving, it makes a Challenging (+0) Opposed [Stealth](../skills/stealth-skill.md) test against any characters within that range; those characters who fail cannot detect the Mandrake until it attacks in melee combat.
 
 **Shadow-dweller:** Whenever a Mandrake successfully Dodges an attack, it can immediately gain the Incorporeal Trait until the beginning of its next turn.
 

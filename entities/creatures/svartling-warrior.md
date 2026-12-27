@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 2
 
-**Skills:** Acrobatics (Ag), Awareness (Per) +10, Dodge (Ag), Intimidate (WP), Parry (WS), Stealth (Ag), Tech-Use (Int)
+**Skills:** [Acrobatics](../skills/acrobatics-skill.md) (Ag), [Awareness](../skills/awareness-skill.md) (Per) +10, [Dodge](../skills/dodge-skill.md) (Ag), [Intimidate](../skills/intimidate-skill.md) (WP), [Parry](../skills/parry-skill.md) (WS), [Stealth](../skills/stealth-skill.md) (Ag), [Tech-Use](../skills/tech-use-skill.md) (Int)
 
 **Talents:** [Deadeye Shot](../talents/deadeye-shot.md), [Rapid Reload](../talents/rapid-reload.md)
 

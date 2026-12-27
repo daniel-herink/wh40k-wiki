@@ -3,7 +3,7 @@ title: "Entertainer"
 slug: entertainer
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dh1]
 tags: [creature, people-of-the-imperium, line-dh1]
 sources:
@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 10
 
-**Skills:** Awareness (Per), Carouse (T), Charm (Fel), Common Lore (Imperium) (Int), Speak Language (Low Gothic) (Int), Trade (any one), plus any one of the following—Acrobatics (Ag), Gamble (Int), or Performer (Fel)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Carouse](../skills/carouse-skill.md) (T), [Charm](../skills/charm-skill.md) (Fel), [Common Lore](../skills/common-lore-skill.md) (Imperium) (Int), [Speak Language](../skills/speak-language-skill.md) (Low Gothic) (Int), [Trade](../skills/trade-skill.md) (any one), plus any one of the following—[Acrobatics](../skills/acrobatics-skill.md) (Ag), [Gamble](../skills/gamble-skill.md) (Int), or [Performer](../skills/performer-skill.md) (Fel)
 
 **Talents:** None
 

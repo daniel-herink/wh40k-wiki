@@ -21,7 +21,7 @@ Dark Heresy [background package](background-packages.md), chosen at character cr
 
 ## Effects
 
-**Skills:** Forbidden Lore (pick two) (Int).
+**Skills:** [Forbidden Lore](../skills/forbidden-lore-skill.md) (pick two) (Int).
 
 **Talents:** You start the game with [Dark Soul](../talents/dark-soul.md), [Insanely Faithful](../talents/insanely-faithful.md), and [Flagellant](../talents/flagellant.md).
 

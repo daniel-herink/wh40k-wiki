@@ -34,7 +34,7 @@ sources:
 | Armour | — | 2 | 2 | 2 | 2 | 2 |
 | Total defence | 6 | 8 | 8 | 8 | 8 | 8 |
 
-**Skills:** Awareness (Per), Command (Fel) +20, Deceive (Fel) +20, Dodge (Ag), Forbidden Lore (Daemonology) (Int) +10
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Command](../skills/command-skill.md) (Fel) +20, [Deceive](../skills/deceive-skill.md) (Fel) +20, [Dodge](../skills/dodge-skill.md) (Ag), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Daemonology) (Int) +10
 
 **Talents:** [Jaded](../talents/jaded.md), [Peer](../talents/peer.md) (Heretical Cults), [True Grit](../talents/true-grit.md)
 

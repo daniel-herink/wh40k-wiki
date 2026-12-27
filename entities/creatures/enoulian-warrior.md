@@ -25,7 +25,7 @@ sources:
 
 **Wounds:** 12
 
-**Skills:** Awareness (Per), Climb (S), Dodge (Ag), Forbidden Lore (Xenos), Speak Language (Enoulian, Low Gothic)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Climb](../skills/climb-skill.md) (S), [Dodge](../skills/dodge-skill.md) (Ag), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Xenos), [Speak Language](../skills/speak-language-skill.md) (Enoulian, Low Gothic)
 
 **Talents:** [Basic Weapons Training](../talents/basic-weapon-training.md) (Las, SP), [Exotic Weapon Training](../talents/exotic-weapon-training.md) (Shard Pistol, Shard Rifle, Whisper Line), [Hatred](../talents/hatred.md) (Imperium), [Melee Weapon Training](../talents/melee-weapon-training.md) (Primitive), [Nerves of Steel](../talents/nerves-of-steel.md), [Orthoproxy](../talents/orthoproxy.md), [Pistol Training](../talents/pistol-training.md) (Las, SP), [Thrown Weapon Training](../talents/thrown-weapon-training.md) (Primitive)
 

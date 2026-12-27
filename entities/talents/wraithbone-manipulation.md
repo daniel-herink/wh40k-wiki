@@ -3,7 +3,7 @@ title: "Wraithbone Manipulation"
 slug: wraithbone-manipulation
 type: talent
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt]
 tags: [talent, line-rt, fan-made]
 authority: fan
@@ -23,6 +23,6 @@ sources:
 
 ## Rules text
 
-This talent allows the Bonesinger to manipulate the very fabric of Wrathbone to repair it almost as quickly as it is destroyed. Once per combat as a free action, the Bonesinger may make a Challenging (+0) Tech-Use Test to focus on the Wraithbone and partially restore damage. On a success, they successfully restore 2x their Intelligence Bonus in Hull Points to the vehicle or 1x their Intelligence bonus to the Structural Integrity of the Starship that was focused on, +1 for every degree of success.
+This talent allows the Bonesinger to manipulate the very fabric of Wrathbone to repair it almost as quickly as it is destroyed. Once per combat as a free action, the Bonesinger may make a Challenging (+0) [Tech-Use](../skills/tech-use-skill.md) Test to focus on the Wraithbone and partially restore damage. On a success, they successfully restore 2x their Intelligence Bonus in Hull Points to the vehicle or 1x their Intelligence bonus to the Structural Integrity of the Starship that was focused on, +1 for every degree of success.
 
 _Source: RT Eldar Character Guide, p. 83 (fan)_

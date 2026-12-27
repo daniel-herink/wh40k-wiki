@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 4
 
-**Skills:** Athletics (S), Awareness (Per), Command (Fel), Common Lore (Imperial Guard, Imperial Navy, Imperium, Tech, War) (Int), Dodge (Ag), Forbidden Lore (Adeptus Astartes) (Int), Interrogation (WP), Intimidate (WP), Linguistics (Low Gothic, High Gothic, Imperial Codes, Mercenary Cant) (Int), Navigation (Surface) (Int), Operate (Surface) (Ag), Parry (WS), Scholastic Lore (Imperial Creed, Legend, Tactica Imperialis) (Int), Scrutiny (Per), Survival (Per), Tech-Use (Int)
+**Skills:** [Athletics](../skills/athletics-skill.md) (S), [Awareness](../skills/awareness-skill.md) (Per), [Command](../skills/command-skill.md) (Fel), [Common Lore](../skills/common-lore-skill.md) (Imperial Guard, Imperial Navy, Imperium, Tech, War) (Int), [Dodge](../skills/dodge-skill.md) (Ag), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Adeptus Astartes) (Int), [Interrogation](../skills/interrogation-skill.md) (WP), [Intimidate](../skills/intimidate-skill.md) (WP), [Linguistics](../skills/linguistics-skill.md) (Low Gothic, High Gothic, Imperial Codes, Mercenary Cant) (Int), [Navigation](../skills/navigation-skill.md) (Surface) (Int), [Operate](../skills/operate-skill.md) (Surface) (Ag), [Parry](../skills/parry-skill.md) (WS), [Scholastic Lore](../skills/scholastic-lore-skill.md) (Imperial Creed, Legend, Tactica Imperialis) (Int), [Scrutiny](../skills/scrutiny-skill.md) (Per), [Survival](../skills/survival-skill.md) (Per), [Tech-Use](../skills/tech-use-skill.md) (Int)
 
 **Talents:** [Air of Authority](../talents/air-of-authority.md), [Cold Hearted](../talents/cold-hearted.md), [Combat Master](../talents/combat-master.md), [Crack Shot](../talents/crack-shot.md), [Disturbing Voice](../talents/disturbing-voice.md), [Double Team](../talents/double-team.md), [Foresight](../talents/foresight.md), [Iron Discipline](../talents/iron-discipline.md), [Iron Jaw](../talents/iron-jaw.md), [Jaded](../talents/jaded.md), [Nerves of Steel](../talents/nerves-of-steel.md), [Rapid Reload](../talents/rapid-reload.md), [Strong Minded](../talents/strong-minded.md), [Unarmed Master](../talents/unarmed-master.md), [Unarmed Warrior](../talents/unarmed-warrior.md)
 
@@ -47,9 +47,9 @@ sources:
 
 **Bionics:** Interface Port.
 
-**Take it Down!:** Hollum is an accomplished commander and can direct her soldiers’ fire to great effect. As a Half Action, Hollum can make a Challenging (+0) Command Test to designate one target she can see to all allies in earshot. These allies gain +20 to their next Ballistic Skill Test against that target.
+**Take it Down!:** Hollum is an accomplished commander and can direct her soldiers’ fire to great effect. As a Half Action, Hollum can make a Challenging (+0) [Command](../skills/command-skill.md) Test to designate one target she can see to all allies in earshot. These allies gain +20 to their next Ballistic Skill Test against that target.
 
-**Move! Move! Move!:** Hollum can motivate her troops with the same zeal as any senior sergeant. As a Half Action, Hollum can make a Challenging (+0) Command Test to grant all allies within earshot Unnatural Agility (+2) until the beginning of her next Turn.
+**Move! Move! Move!:** Hollum can motivate her troops with the same zeal as any senior sergeant. As a Half Action, Hollum can make a Challenging (+0) [Command](../skills/command-skill.md) Test to grant all allies within earshot Unnatural Agility (+2) until the beginning of her next Turn.
 
 _Source: BC Hand of Corruption, p. 126_
 

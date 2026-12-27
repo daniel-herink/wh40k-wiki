@@ -26,7 +26,7 @@ sources:
 
 **Wounds:** 25
 
-**Skills:** Awareness (Per), Common Lore (Imperium) (Int), Concealment (Ag) +20, Deceive (Fel) +10, Dodge (Ag) +10, Silent Move (Ag) +20, Speak Language (Any) (Int), Trade (Manufactory Worker) (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Common Lore](../skills/common-lore-skill.md) (Imperium) (Int), [Concealment](../skills/concealment-skill.md) (Ag) +20, [Deceive](../skills/deceive-skill.md) (Fel) +10, [Dodge](../skills/dodge-skill.md) (Ag) +10, [Silent Move](../skills/silent-move-skill.md) (Ag) +20, [Speak Language](../skills/speak-language-skill.md) (Any) (Int), [Trade](../skills/trade-skill.md) (Manufactory Worker) (Int)
 
 **Talents:** [Hard Target](../talents/hard-target.md), [Lightning Reflexes](../talents/lightning-reflexes.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Primitive), [Resistance](../talents/resistance.md) (Psychic), [Swift Attack](../talents/swift-attack.md)
 
@@ -50,7 +50,7 @@ _Includes Strength Bonus._
 
 **Wounds:** 16
 
-**Skills:** Awareness (Per)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per)
 
 **Talents:** [Resistance](../talents/resistance.md) (Psychic)
 

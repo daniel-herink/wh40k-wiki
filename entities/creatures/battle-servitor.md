@@ -37,7 +37,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Wounds:** 15
 
-**Skills:** Awareness (Per)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per)
 
 **Talents:** [Two-Weapon Wielder](../talents/two-weapon-wielder.md), plus any Weapon Training appropriate to its armament
 
@@ -85,7 +85,7 @@ _Source: RT Core Rulebook, p. 375–376_
 
 **Wounds:** 20
 
-**Skills:** Awareness (Per), Trade (any one) +10, Trade (Technomat) +10
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Trade](../skills/trade-skill.md) (any one) +10, [Trade](../skills/trade-skill.md) (Technomat) +10
 
 **Talents:** [Ambidextrous](../talents/ambidextrous.md), [Two-Weapon Wielder](../talents/two-weapon-wielder.md), plus any Weapon Training appropriate to its armament
 

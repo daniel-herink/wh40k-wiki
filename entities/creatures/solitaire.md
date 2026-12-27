@@ -30,7 +30,7 @@ sources:
 
 **Armour:** 2 on all locations, total defence 5
 
-**Skills:** Acrobatics (Ag) +20, Awareness (Per) +20, Charm (Fel) +10, Deceive (Fel) +20, Dodge (Ag) +20, Forbidden Lore (Daemonology) (Int), Parry (WS) +20, Scrutiny (Per), Sleight of Hand (Ag) +10, Stealth (Ag) +20
+**Skills:** [Acrobatics](../skills/acrobatics-skill.md) (Ag) +20, [Awareness](../skills/awareness-skill.md) (Per) +20, [Charm](../skills/charm-skill.md) (Fel) +10, [Deceive](../skills/deceive-skill.md) (Fel) +20, [Dodge](../skills/dodge-skill.md) (Ag) +20, [Forbidden Lore](../skills/forbidden-lore-skill.md) (Daemonology) (Int), [Parry](../skills/parry-skill.md) (WS) +20, [Scrutiny](../skills/scrutiny-skill.md) (Per), [Sleight of Hand](../skills/sleight-of-hand-skill.md) (Ag) +10, [Stealth](../skills/stealth-skill.md) (Ag) +20
 
 **Talents:** [Ambidextrous](../talents/ambidextrous.md), [Combat Master](../talents/combat-master.md), [Deny the Witch](../talents/deny-the-witch.md), [Hard Target](../talents/hard-target.md), [Leap Up](../talents/leap-up.md), [Lightning Attack](../talents/lightning-attack.md), [Never Die](../talents/never-die.md), [Preternatural Speed](../talents/preternatural-speed.md), [Step Aside](../talents/step-aside.md), [Swift Attack](../talents/swift-attack.md), [Two-Weapon Wielder](../talents/two-weapon-wielder.md) (Melee, Ranged), [Two-Weapon Master](../talents/two-weapon-master.md) (Melee, Ranged)
 

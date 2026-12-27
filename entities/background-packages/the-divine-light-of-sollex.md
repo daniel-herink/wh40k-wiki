@@ -3,7 +3,7 @@ title: "The Divine Light of Sollex"
 slug: the-divine-light-of-sollex
 type: background-package
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dh1]
 tags: [background-package, line-dh1]
 sources:
@@ -25,7 +25,7 @@ Dark Heresy [background package](background-packages.md), chosen at character cr
 
 **Characteristics:** Reduce starting Fellowship by –5.
 
-**Skills:** You start the game with Ciphers (Secret Society— Sollex) (Int), Common Lore (Machine Cult) (Int), Demolition (Int), and Scholastic Lore (Tactica Imperialis) (Int). You also gain a +10 bonus on all Tech-Use Tests made when working on or with laser or holo devices.
+**Skills:** You start the game with [Ciphers](../skills/ciphers-skill.md) (Secret Society— Sollex) (Int), [Common Lore](../skills/common-lore-skill.md) (Machine Cult) (Int), [Demolition](../skills/demolition-skill.md) (Int), and [Scholastic Lore](../skills/scholastic-lore-skill.md) (Tactica Imperialis) (Int). You also gain a +10 bonus on all Tech-Use Tests made when working on or with laser or holo devices.
 
 **Talents:** You gain [Hatred](../talents/hatred.md) (Tech-heretics) and [Unshakable Faith](../talents/unshakeable-faith.md).
 

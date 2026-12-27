@@ -3,7 +3,7 @@ title: "Warboss (RT)"
 slug: warboss-rt
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt]
 tags: [alternate-rank, line-rt, fan-made]
 authority: fan
@@ -33,15 +33,15 @@ Talents and traits introduced here: [Prophet of the Waaagh!](../talents/prophet-
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Command | 200 | Skill | — |
-| Command +10 | 200 | Skill | Command |
-| Command +20 | 200 | Skill | Command +10 |
-| Logic | 200 | Skill | — |
-| Logic +10 | 200 | Skill | Logic |
-| Logic +20 | 200 | Skill | Logic +10 |
-| Survival | 200 | Skill | — |
-| Survival +10 | 200 | Skill | Survival |
-| Survival +20 | 200 | Skill | Survival +10 |
+| [Command](../skills/command-skill.md) | 200 | Skill | — |
+| [Command](../skills/command-skill.md) +10 | 200 | Skill | Command |
+| [Command](../skills/command-skill.md) +20 | 200 | Skill | Command +10 |
+| [Logic](../skills/logic-skill.md) | 200 | Skill | — |
+| [Logic](../skills/logic-skill.md) +10 | 200 | Skill | Logic |
+| [Logic](../skills/logic-skill.md) +20 | 200 | Skill | Logic +10 |
+| [Survival](../skills/survival-skill.md) | 200 | Skill | — |
+| [Survival](../skills/survival-skill.md) +10 | 200 | Skill | Survival |
+| [Survival](../skills/survival-skill.md) +20 | 200 | Skill | Survival +10 |
 | [Air of Authority](../talents/air-of-authority.md) | 500 | Talent | Fel 30 OR S 40 |
 | [Counter Attack](../talents/counter-attack.md) | 500 | Talent | WS 40 |
 | [Master Orator](../talents/master-orator.md) | 500 | Talent | Fel 30 OR S 40 |

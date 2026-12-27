@@ -3,7 +3,7 @@ title: "Water Caste Ambassador (RT)"
 slug: water-caste-ambassador-rt
 type: career
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt]
 tags: [career, career-path, line-rt, fan-made]
 authority: fan
@@ -33,7 +33,7 @@ _Source: RT The Fringe is Yours, p. 47_
 
 ## Starting package
 
-**Starting Skills:** Barter, Charm, Commerce, Common Lore (Underworld), Evaluate, Forbidden Lore (Xenos), Inquiry, Literacy, Speak Language (T’au, Low Gothic, High Gothic)
+**Starting Skills:** [Barter](../skills/barter-skill.md), [Charm](../skills/charm-skill.md), [Commerce](../skills/commerce-skill.md), [Common Lore](../skills/common-lore-skill.md) (Underworld), [Evaluate](../skills/evaluate-skill.md), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Xenos), [Inquiry](../skills/inquiry-skill.md), [Literacy](../skills/literacy-skill.md), [Speak Language](../skills/speak-language-skill.md) (T’au, Low Gothic, High Gothic)
 
 **Starting Talents:** Pistol Weapon Training (Universal), Exotic Weapon Training (Pulse)
 
@@ -65,15 +65,15 @@ Rank 1, 5,000–6,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Awareness | 100 | Skill | — |
-| Blather | 100 | Skill | — |
-| Common Lore (Underworld) | 100 | Skill | — |
-| Deceive | 100 | Skill | — |
-| Disguise | 100 | Skill | — |
-| Dodge | 100 | Skill | — |
-| Security | 100 | Skill | — |
-| Silent Move | 100 | Skill | — |
-| Tech Use | 100 | Skill | — |
+| [Awareness](../skills/awareness-skill.md) | 100 | Skill | — |
+| [Blather](../skills/blather-skill.md) | 100 | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) (Underworld) | 100 | Skill | — |
+| [Deceive](../skills/deceive-skill.md) | 100 | Skill | — |
+| [Disguise](../skills/disguise-skill.md) | 100 | Skill | — |
+| [Dodge](../skills/dodge-skill.md) | 100 | Skill | — |
+| [Security](../skills/security-skill.md) | 100 | Skill | — |
+| [Silent Move](../skills/silent-move-skill.md) | 100 | Skill | — |
+| [Tech Use](../skills/tech-use-skill.md) | 100 | Skill | — |
 | [Sound Constitution](../talents/sound-constitution.md) | 200 | Talent | — |
 | [Unremarkable](../talents/unremarkable.md) | 200 | Talent | — |
 | [Basic Weapon Training (Universal)](../talents/basic-weapon-training.md) | 500 | Talent | — |
@@ -87,23 +87,23 @@ Rank 2, 7,000–9,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Awareness +10 | 200 | Skill | Awareness |
-| Barter +10 | 200 | Skill | Barter |
-| Charm +10 | 200 | Skill | Charm |
-| Commerce +10 | 200 | Skill | Commerce |
-| Forbidden Lore (Xenos) +10 | 200 | Skill | Forbidden Lore (Xenos) |
-| Tech Use +10 | 200 | Skill | Tech Use |
-| Common Lore (Your Sector Here) | 200 | Skill | — |
-| Concealment | 200 | Skill | — |
-| Gamble | 200 | Skill | — |
+| [Awareness](../skills/awareness-skill.md) +10 | 200 | Skill | Awareness |
+| [Barter](../skills/barter-skill.md) +10 | 200 | Skill | Barter |
+| [Charm](../skills/charm-skill.md) +10 | 200 | Skill | Charm |
+| [Commerce](../skills/commerce-skill.md) +10 | 200 | Skill | Commerce |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Xenos) +10 | 200 | Skill | Forbidden Lore (Xenos) |
+| [Tech Use](../skills/tech-use-skill.md) +10 | 200 | Skill | Tech Use |
+| [Common Lore](../skills/common-lore-skill.md) (Your Sector Here) | 200 | Skill | — |
+| [Concealment](../skills/concealment-skill.md) | 200 | Skill | — |
+| [Gamble](../skills/gamble-skill.md) | 200 | Skill | — |
 | Interrogate | 200 | Skill | — |
-| Logic | 200 | Skill | — |
-| Scholastic Lore (Beasts) | 200 | Skill | — |
-| Scholastic Lore (Bureaucracy) | 200 | Skill | — |
-| Scholastic Lore (Legends) | 200 | Skill | — |
-| Scrutiny | 200 | Skill | — |
-| Shadowing | 200 | Skill | — |
-| Sleight of Hand | 200 | Skill | — |
+| [Logic](../skills/logic-skill.md) | 200 | Skill | — |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Beasts) | 200 | Skill | — |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Bureaucracy) | 200 | Skill | — |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Legends) | 200 | Skill | — |
+| [Scrutiny](../skills/scrutiny-skill.md) | 200 | Skill | — |
+| [Shadowing](../skills/shadowing-skill.md) | 200 | Skill | — |
+| [Sleight of Hand](../skills/sleight-of-hand-skill.md) | 200 | Skill | — |
 | [Exotic Weapon Training (Choose One)](../talents/exotic-weapon-training.md) | 500 | Talent | — |
 | [Forceful Presence](../talents/forceful-presence.md) | 500 | Talent | — |
 
@@ -113,21 +113,21 @@ Rank 3, 10,000–12,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Barter +20 | 200 | Skill | Barter +10 |
-| Charm +20 | 200 | Skill | Charm +10 |
-| Commerce +20 | 200 | Skill | Commerce +10 |
-| Forbidden Lore (Xenos) +20 | 200 | Skill | Forbidden Lore (Xenos) +10 |
-| Common Lore (Your Sector Here) +10 | 200 | Skill | Common Lore (Your Sector Here) |
-| Evaluate +10 | 200 | Skill | Evaluate |
-| Inquiry +10 | 200 | Skill | Inquiry |
-| Ciphers (Underworld) | 200 | Skill | — |
-| Common Lore (Imperium) | 200 | Skill | — |
-| Forbidden Lore (Pirates) | 200 | Skill | — |
-| Interrogation | 200 | Skill | — |
-| Scholastic Lore (Heraldry) | 200 | Skill | — |
-| Search | 200 | Skill | — |
-| Secret Tongue (Newspeak) | 200 | Skill | — |
-| Trade (Archaeologist) | 200 | Skill | — |
+| [Barter](../skills/barter-skill.md) +20 | 200 | Skill | Barter +10 |
+| [Charm](../skills/charm-skill.md) +20 | 200 | Skill | Charm +10 |
+| [Commerce](../skills/commerce-skill.md) +20 | 200 | Skill | Commerce +10 |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Xenos) +20 | 200 | Skill | Forbidden Lore (Xenos) +10 |
+| [Common Lore](../skills/common-lore-skill.md) (Your Sector Here) +10 | 200 | Skill | Common Lore (Your Sector Here) |
+| [Evaluate](../skills/evaluate-skill.md) +10 | 200 | Skill | Evaluate |
+| [Inquiry](../skills/inquiry-skill.md) +10 | 200 | Skill | Inquiry |
+| [Ciphers](../skills/ciphers-skill.md) (Underworld) | 200 | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) (Imperium) | 200 | Skill | — |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Pirates) | 200 | Skill | — |
+| [Interrogation](../skills/interrogation-skill.md) | 200 | Skill | — |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Heraldry) | 200 | Skill | — |
+| [Search](../skills/search-skill.md) | 200 | Skill | — |
+| [Secret Tongue](../skills/secret-tongue-skill.md) (Newspeak) | 200 | Skill | — |
+| [Trade](../skills/trade-skill.md) (Archaeologist) | 200 | Skill | — |
 | [Total Recall](../talents/total-recall.md) | 200 | Talent | Int 30 |
 | [Foresight](../talents/foresight.md) | 200 | Talent | Int 30 |
 | [Sound Constitution x2](../talents/sound-constitution.md) | 300 | Talent | — |
@@ -140,21 +140,21 @@ Rank 4, 13,000–16,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Common Lore (Your Sector Here) +20 | 200 | Skill | Common Lore (Your Sector Here) +10 |
-| Common Lore (Underworld) +10 | 200 | Skill | Common Lore (Underworld) |
-| Deceive +10 | 200 | Skill | Deceive |
-| Blather +10 | 200 | Skill | Blather |
-| Dodge +10 | 200 | Skill | Dodge |
-| Logic +10 | 200 | Skill | Logic |
-| Scholastic Lore (Beasts) +10 | 200 | Skill | Scholastic Lore (Beasts) |
-| Scholastic Lore (Bureaucracy) +10 | 200 | Skill | Scholastic Lore (Bureaucracy) |
-| Scholastic Lore (Legends) +10 | 200 | Skill | Scholastic Lore (Legends) |
-| Common Lore (War) | 200 | Skill | — |
-| Ciphers (Mercenary Cant) | 200 | Skill | — |
-| Ciphers (Rogue Trader) | 200 | Skill | — |
-| Drive (Skimmer) | 200 | Skill | — |
-| Scholastic Lore (Philosophy) | 200 | Skill | — |
-| Trade (Linguist) | 200 | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) (Your Sector Here) +20 | 200 | Skill | Common Lore (Your Sector Here) +10 |
+| [Common Lore](../skills/common-lore-skill.md) (Underworld) +10 | 200 | Skill | Common Lore (Underworld) |
+| [Deceive](../skills/deceive-skill.md) +10 | 200 | Skill | Deceive |
+| [Blather](../skills/blather-skill.md) +10 | 200 | Skill | Blather |
+| [Dodge](../skills/dodge-skill.md) +10 | 200 | Skill | Dodge |
+| [Logic](../skills/logic-skill.md) +10 | 200 | Skill | Logic |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Beasts) +10 | 200 | Skill | Scholastic Lore (Beasts) |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Bureaucracy) +10 | 200 | Skill | Scholastic Lore (Bureaucracy) |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Legends) +10 | 200 | Skill | Scholastic Lore (Legends) |
+| [Common Lore](../skills/common-lore-skill.md) (War) | 200 | Skill | — |
+| [Ciphers](../skills/ciphers-skill.md) (Mercenary Cant) | 200 | Skill | — |
+| [Ciphers](../skills/ciphers-skill.md) (Rogue Trader) | 200 | Skill | — |
+| [Drive](../skills/drive-skill.md) (Skimmer) | 200 | Skill | — |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Philosophy) | 200 | Skill | — |
+| [Trade](../skills/trade-skill.md) (Linguist) | 200 | Skill | — |
 | [Decadence](../talents/decadence.md) | 300 | Talent | — |
 | [Talented (Charm)](../talents/talented.md) | 500 | Talent | — |
 | [Quick Draw](../talents/quick-draw.md) | 500 | Talent | — |
@@ -167,20 +167,20 @@ Rank 5, 17,000–20,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Awareness +20 | 200 | Skill | Awareness +10 |
-| Deceive +20 | 200 | Skill | Deceive +10 |
-| Evaluate +20 | 200 | Skill | Evaluate +10 |
-| Inquiry +20 | 200 | Skill | Inquiry +10 |
-| Tech Use +20 | 200 | Skill | Tech Use +10 |
-| Concealment +10 | 200 | Skill | Concealment |
-| Drive (Skimmer/Hover) +10 | 200 | Skill | Drive (Skimmer/Hover) |
-| Security +10 | 200 | Skill | Security |
-| Silent Move +10 | 200 | Skill | Silent Move |
-| Common Lore (Administratum) | 200 | Skill | — |
-| Command | 200 | Skill | — |
-| Forbidden Lore (Inquisition) | 200 | Skill | — |
-| Secret Tongue (Military) | 200 | Skill | — |
-| Scholastic Lore (Code of Fire) | 200 | Skill | — |
+| [Awareness](../skills/awareness-skill.md) +20 | 200 | Skill | Awareness +10 |
+| [Deceive](../skills/deceive-skill.md) +20 | 200 | Skill | Deceive +10 |
+| [Evaluate](../skills/evaluate-skill.md) +20 | 200 | Skill | Evaluate +10 |
+| [Inquiry](../skills/inquiry-skill.md) +20 | 200 | Skill | Inquiry +10 |
+| [Tech Use](../skills/tech-use-skill.md) +20 | 200 | Skill | Tech Use +10 |
+| [Concealment](../skills/concealment-skill.md) +10 | 200 | Skill | Concealment |
+| [Drive](../skills/drive-skill.md) (Skimmer/Hover) +10 | 200 | Skill | Drive (Skimmer/Hover) |
+| [Security](../skills/security-skill.md) +10 | 200 | Skill | Security |
+| [Silent Move](../skills/silent-move-skill.md) +10 | 200 | Skill | Silent Move |
+| [Common Lore](../skills/common-lore-skill.md) (Administratum) | 200 | Skill | — |
+| [Command](../skills/command-skill.md) | 200 | Skill | — |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Inquisition) | 200 | Skill | — |
+| [Secret Tongue](../skills/secret-tongue-skill.md) (Military) | 200 | Skill | — |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Code of Fire) | 200 | Skill | — |
 | [Rapid Reaction](../talents/rapid-reaction.md) | 200 | Talent | Ag 40 |
 | [Rapid Reload](../talents/rapid-reload.md) | 200 | Talent | — |
 | [Quick Draw](../talents/quick-draw.md) | 200 | Talent | — |
@@ -195,17 +195,17 @@ Rank 6, 21,000–24,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Concealment +20 | 200 | Skill | Concealment +10 |
-| Blather +20 | 200 | Skill | Blather +10 |
-| Scholastic Lore (Beasts) +20 | 200 | Skill | Scholastic Lore (Beasts) +10 |
-| Scholastic Lore (Bureaucracy) +20 | 200 | Skill | Scholastic Lore (Bureaucracy) +10 |
-| Scholastic Lore (Legends) +20 | 200 | Skill | Scholastic Lore |
-| Security +20 | 200 | Skill | (Legends) +10 Security +10 |
-| Disguise +10 | 200 | Skill | Disguise |
-| Scholastic Lore (Philosophy) +10 | 200 | Skill | Scholastic Lore (Philosophy) |
-| Common Lore (Adeptus Arbites) | 200 | Skill | — |
-| Pilot (Flyers) | 200 | Skill | — |
-| Scholastic Lore (Judgment) | 200 | Skill | — |
+| [Concealment](../skills/concealment-skill.md) +20 | 200 | Skill | Concealment +10 |
+| [Blather](../skills/blather-skill.md) +20 | 200 | Skill | Blather +10 |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Beasts) +20 | 200 | Skill | Scholastic Lore (Beasts) +10 |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Bureaucracy) +20 | 200 | Skill | Scholastic Lore (Bureaucracy) +10 |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Legends) +20 | 200 | Skill | Scholastic Lore |
+| [Security](../skills/security-skill.md) +20 | 200 | Skill | (Legends) +10 Security +10 |
+| [Disguise](../skills/disguise-skill.md) +10 | 200 | Skill | Disguise |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Philosophy) +10 | 200 | Skill | Scholastic Lore (Philosophy) |
+| [Common Lore](../skills/common-lore-skill.md) (Adeptus Arbites) | 200 | Skill | — |
+| [Pilot](../skills/pilot-skill.md) (Flyers) | 200 | Skill | — |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Judgment) | 200 | Skill | — |
 | [Quick Draw](../talents/quick-draw.md) | 200 | Talent | — |
 | [Marksman](../talents/marksman.md) | 200 | Talent | — |
 | [Leap Up](../talents/leap-up.md) | 200 | Talent | — |
@@ -221,16 +221,16 @@ Rank 7, 25,000–29,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Silent Move +20 | 200 | Skill | — |
-| Logic +20 | 200 | Skill | — |
-| Scrutiny +10 | 200 | Skill | — |
-| Search +10 | 200 | Skill | — |
-| Shadowing +10 | 200 | Skill | — |
-| Sleight of Hand +10 | 200 | Skill | — |
-| Carouse | 200 | Skill | — |
-| Medicae | 200 | Skill | — |
-| Navigate (Surface) | 200 | Skill | — |
-| Wrangling | 200 | Skill | — |
+| [Silent Move](../skills/silent-move-skill.md) +20 | 200 | Skill | — |
+| [Logic](../skills/logic-skill.md) +20 | 200 | Skill | — |
+| [Scrutiny](../skills/scrutiny-skill.md) +10 | 200 | Skill | — |
+| [Search](../skills/search-skill.md) +10 | 200 | Skill | — |
+| [Shadowing](../skills/shadowing-skill.md) +10 | 200 | Skill | — |
+| [Sleight of Hand](../skills/sleight-of-hand-skill.md) +10 | 200 | Skill | — |
+| [Carouse](../skills/carouse-skill.md) | 200 | Skill | — |
+| [Medicae](../skills/medicae-skill.md) | 200 | Skill | — |
+| [Navigate](../skills/navigate-skill.md) (Surface) | 200 | Skill | — |
+| [Wrangling](../skills/wrangling-skill.md) | 200 | Skill | — |
 | [Mimic](../talents/mimic.md) | 200 | Talent | — |
 | [Sound Constitution x2](../talents/sound-constitution.md) | 300 | Talent | — |
 | [Deadeye Shot](../talents/deadeye-shot.md) | 500 | Talent | BS 30 |
@@ -244,14 +244,14 @@ Rank 8, 30,000–34,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Scholastic Lore (Philosophy) +20 | 200 | Skill | Scholastic Lore (Philosophy) +10 |
-| Search +20 | 200 | Skill | Search +10 |
-| Scrutiny +20 | 200 | Skill | Scrutiny +10 |
-| Sleight of Hand +20 | 200 | Skill | Sleight of Hand +10 |
-| Shadowing +20 | 200 | Skill | Shadowing +10 |
-| Medicae +10 | 200 | Skill | Medicae |
-| Navigate (Surface) +10 | 200 | Skill | Navigate (Surface) |
-| Forbidden Lore (Archeotech) | 200 | Skill | — |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Philosophy) +20 | 200 | Skill | Scholastic Lore (Philosophy) +10 |
+| [Search](../skills/search-skill.md) +20 | 200 | Skill | Search +10 |
+| [Scrutiny](../skills/scrutiny-skill.md) +20 | 200 | Skill | Scrutiny +10 |
+| [Sleight of Hand](../skills/sleight-of-hand-skill.md) +20 | 200 | Skill | Sleight of Hand +10 |
+| [Shadowing](../skills/shadowing-skill.md) +20 | 200 | Skill | Shadowing +10 |
+| [Medicae](../skills/medicae-skill.md) +10 | 200 | Skill | Medicae |
+| [Navigate](../skills/navigate-skill.md) (Surface) +10 | 200 | Skill | Navigate (Surface) |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Archeotech) | 200 | Skill | — |
 | [Peer (Choose One)](../talents/peer.md) | 200 | Talent | Fel 30 |
 | [Talented (Choose One)](../talents/talented.md) | 200 | Talent | — |
 | [Good Reputation (Underworld)](../talents/good-reputation.md) | 500 | Talent | Fel 45, Peer (Underworld) |

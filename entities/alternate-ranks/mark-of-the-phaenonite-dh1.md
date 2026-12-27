@@ -3,7 +3,7 @@ title: "Mark of the Phaenonite (DH1)"
 slug: mark-of-the-phaenonite-dh1
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh1]
 tags: [elite-advance, line-dh1]
 sources:
@@ -41,13 +41,13 @@ The effects of the Phaenonite Mark are as follows:
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Ciphers (Occult) | 100 | Skill | — |
-| Forbidden Lore (Warp) | 100 | Skill | — |
-| Secret Tongue (Phaenonite) | 100 | Skill | — |
-| Secret Tongue (Phaenonite) +10 | 200 | Skill | Secret Tongue (Phaenonite) |
-| Secret Tongue (Phaenonite) +20 | 300 | Skill | Secret Tongue (Phaenonite) +10 |
-| Forbidden Lore (Archeaotech) | 200 | Skill | — |
-| Tech-Use | 100 | Skill | — |
+| [Ciphers](../skills/ciphers-skill.md) (Occult) | 100 | Skill | — |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Warp) | 100 | Skill | — |
+| [Secret Tongue](../skills/secret-tongue-skill.md) (Phaenonite) | 100 | Skill | — |
+| [Secret Tongue](../skills/secret-tongue-skill.md) (Phaenonite) +10 | 200 | Skill | Secret Tongue (Phaenonite) |
+| [Secret Tongue](../skills/secret-tongue-skill.md) (Phaenonite) +20 | 300 | Skill | Secret Tongue (Phaenonite) +10 |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Archeaotech) | 200 | Skill | — |
+| [Tech-Use](../skills/tech-use-skill.md) | 100 | Skill | — |
 | [Binary Chatter](../talents/binary-chatter.md) | 100 | Talent | — |
 | [Jaded](../talents/jaded.md) | 100 | Talent | — |
 | [Hatred (Inquisition)](../talents/hatred.md) | 200 | Talent | — |

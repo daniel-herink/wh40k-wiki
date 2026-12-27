@@ -30,7 +30,7 @@ sources:
 
 **Armour:** 3 on all locations, total defence 6
 
-**Skills:** Athletics (S), Awareness (Per) +10, Common Lore (Underworld) (Int) +10, Dodge (Ag), Intimidation (S) +20
+**Skills:** [Athletics](../skills/athletics-skill.md) (S), [Awareness](../skills/awareness-skill.md) (Per) +10, [Common Lore](../skills/common-lore-skill.md) (Underworld) (Int) +10, [Dodge](../skills/dodge-skill.md) (Ag), [Intimidation](../skills/intimidate-skill.md) (S) +20
 
 **Talents:** Devastating Attack, [Hatred](../talents/hatred.md) (All)
 

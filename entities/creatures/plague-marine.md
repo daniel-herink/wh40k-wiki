@@ -25,7 +25,7 @@ sources:
 
 **Wounds:** 36
 
-**Skills:** Awareness (Per), Command (Fel) +10, Dodge (Ag), Forbidden Lore (Daemons, Warp) (Int), Intimidate (S) +20, Literacy (Int), Speak Language (Low Gothic) (Int), Survival (Int), Swim (S)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Command](../skills/command-skill.md) (Fel) +10, [Dodge](../skills/dodge-skill.md) (Ag), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Daemons, Warp) (Int), [Intimidate](../skills/intimidate-skill.md) (S) +20, [Literacy](../skills/literacy-skill.md) (Int), [Speak Language](../skills/speak-language-skill.md) (Low Gothic) (Int), [Survival](../skills/survival-skill.md) (Int), [Swim](../skills/swim-skill.md) (S)
 
 **Talents:** [Astartes Weapon Training](../talents/astartes-weapon-training.md), [Crippling Strike](../talents/crippling-strike.md), [Fearless](../talents/fearless.md), [Hatred](../talents/hatred.md) (Loyalist Space Marines), [Heightened Senses](../talents/heightened-senses.md) (Sight, Sound, Touch), [Jaded](../talents/jaded.md), [Quick Draw](../talents/quick-draw.md), [Rapid Reload](../talents/rapid-reload.md), [Swift Attack](../talents/swift-attack.md)
 

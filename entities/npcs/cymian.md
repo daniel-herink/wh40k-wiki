@@ -29,7 +29,7 @@ sources:
 
 **Total TB:** 3
 
-**Skills:** Acrobatics (Ag), Awareness (Per) +10, Climb (Ag) +20, Concealment (Ag) +20, Dodge (Ag), Silent Move (Ag)
+**Skills:** [Acrobatics](../skills/acrobatics-skill.md) (Ag), [Awareness](../skills/awareness-skill.md) (Per) +10, [Climb](../skills/climb-skill.md) (Ag) +20, [Concealment](../skills/concealment-skill.md) (Ag) +20, [Dodge](../skills/dodge-skill.md) (Ag), [Silent Move](../skills/silent-move-skill.md) (Ag)
 
 **Talents:** [Assassin Strike](../talents/assassin-strike.md), [Frenzy](../talents/frenzy.md), [Furious Assault](../talents/furious-assault.md)
 

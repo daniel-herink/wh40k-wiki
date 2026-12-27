@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 3
 
-**Skills:** Athletics (S), Awareness (Per), Command (Fel) +10, Common Lore (Imperium, Imperial Guard, Imperial Navy, War) (Int), Dodge (Ag), Intimidate (S), Linguistics (Low Gothic, Imperial Codes) (Int), Navigation (Stellar), Operate (Aeronautica, Voidship) (Ag), Parry (WS), Scholastic Lore (Tactica Imperialis)
+**Skills:** [Athletics](../skills/athletics-skill.md) (S), [Awareness](../skills/awareness-skill.md) (Per), [Command](../skills/command-skill.md) (Fel) +10, [Common Lore](../skills/common-lore-skill.md) (Imperium, Imperial Guard, Imperial Navy, War) (Int), [Dodge](../skills/dodge-skill.md) (Ag), [Intimidate](../skills/intimidate-skill.md) (S), [Linguistics](../skills/linguistics-skill.md) (Low Gothic, Imperial Codes) (Int), [Navigation](../skills/navigation-skill.md) (Stellar), [Operate](../skills/operate-skill.md) (Aeronautica, Voidship) (Ag), [Parry](../skills/parry-skill.md) (WS), [Scholastic Lore](../skills/scholastic-lore-skill.md) (Tactica Imperialis)
 
 **Talents:** [Hip Shooting](../talents/hip-shooting.md), [Nerves of Steel](../talents/nerves-of-steel.md), [Rapid Reload](../talents/rapid-reload.md), [Swift Attack](../talents/swift-attack.md), [Two-Weapon Wielder](../talents/two-weapon-wielder.md) (Melee, Ranged)
 

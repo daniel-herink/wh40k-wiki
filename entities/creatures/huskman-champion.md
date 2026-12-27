@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 7
 
-**Skills:** Awareness (Per), Interrogation (WP), Survival (Per) +10
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Interrogation](../skills/interrogation-skill.md) (WP), [Survival](../skills/survival-skill.md) (Per) +10
 
 **Talents:** [Cold Hearted](../talents/cold-hearted.md), [Frenzy](../talents/frenzy.md), [Jaded](../talents/jaded.md), [Swift Attack](../talents/swift-attack.md)
 

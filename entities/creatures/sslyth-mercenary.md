@@ -29,7 +29,7 @@ sources:
 
 **Total TB:** 4
 
-**Skills:** Barter (Fel), Carouse (T), Climb (S) +10, Commerce (Fel), Concealment (Ag), Contortionist (Ag), Dodge (Ag), Forbidden Lore (Pirates, Xenos) (Int), Silent Move (Ag) +20, Speak Language (Eldar, Low Gothic) (Int), Survival (Int), Tracking (Int)
+**Skills:** [Barter](../skills/barter-skill.md) (Fel), [Carouse](../skills/carouse-skill.md) (T), [Climb](../skills/climb-skill.md) (S) +10, [Commerce](../skills/commerce-skill.md) (Fel), [Concealment](../skills/concealment-skill.md) (Ag), [Contortionist](../skills/contortionist-skill.md) (Ag), [Dodge](../skills/dodge-skill.md) (Ag), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Pirates, Xenos) (Int), [Silent Move](../skills/silent-move-skill.md) (Ag) +20, [Speak Language](../skills/speak-language-skill.md) (Eldar, Low Gothic) (Int), [Survival](../skills/survival-skill.md) (Int), [Tracking](../skills/tracking-skill.md) (Int)
 
 **Talents:** [Sprint](../talents/sprint.md), [Ambidextrous](../talents/ambidextrous.md), [Blademaster](../talents/blademaster.md), [Crack Shot](../talents/crack-shot.md), [Dual Shot](../talents/dual-shot.md), [Guardian](../talents/guardian.md), [Gunslinger](../talents/gunslinger.md), [Heightened Senses](../talents/heightened-senses.md) (Smell), [Improved Natural Weapons](../traits/improved-natural-weapons.md), [Last Man Standing](../talents/last-man-standing.md), [Nerves of Steel](../talents/nerves-of-steel.md), [Two-Weapon Wielder](../talents/two-weapon-wielder.md)
 

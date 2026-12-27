@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 20
 
-**Skills:** Awareness (Per), Concealment (Ag), Silent Move (Ag)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Concealment](../skills/concealment-skill.md) (Ag), [Silent Move](../skills/silent-move-skill.md) (Ag)
 
 **Talents:** None
 

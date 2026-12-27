@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 10
 
-**Skills:** Awareness (Per), Common Lore (Imperium) (Int), Literacy (Int) +10, Speak Language (High Gothic, Low Gothic) (Int), Trade (Copyist) (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Common Lore](../skills/common-lore-skill.md) (Imperium) (Int), [Literacy](../skills/literacy-skill.md) (Int) +10, [Speak Language](../skills/speak-language-skill.md) (High Gothic, Low Gothic) (Int), [Trade](../skills/trade-skill.md) (Copyist) (Int)
 
 **Talents:** [Paranoia](../talents/paranoia.md)
 

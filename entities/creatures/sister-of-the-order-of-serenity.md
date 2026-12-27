@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 3
 
-**Skills:** Athletics (S), Awareness (Per), Charm (Fel), Common Lore (Adeptus Arbites, Administratum, Ecclesiarchy, Imperial Creed, Imperium) (Int), Forbidden Lore (Heresy, The Inquisition) (Int), Inquiry (Fel), Linguistics (High Gothic, Low Gothic, Imperial Codes) (Int), Medicae (Int) +10, Scholastic Lore (Chymistry, Imperial Creed, Judgement, Legend, Philosophy) (Int), Scrutiny (Per), Tech-Use (Int)
+**Skills:** [Athletics](../skills/athletics-skill.md) (S), [Awareness](../skills/awareness-skill.md) (Per), [Charm](../skills/charm-skill.md) (Fel), [Common Lore](../skills/common-lore-skill.md) (Adeptus Arbites, Administratum, Ecclesiarchy, Imperial Creed, Imperium) (Int), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Heresy, The Inquisition) (Int), [Inquiry](../skills/inquiry-skill.md) (Fel), [Linguistics](../skills/linguistics-skill.md) (High Gothic, Low Gothic, Imperial Codes) (Int), [Medicae](../skills/medicae-skill.md) (Int) +10, [Scholastic Lore](../skills/scholastic-lore-skill.md) (Chymistry, Imperial Creed, Judgement, Legend, Philosophy) (Int), [Scrutiny](../skills/scrutiny-skill.md) (Per), [Tech-Use](../skills/tech-use-skill.md) (Int)
 
 **Talents:** [Bolter Drill](../talents/bolter-drill.md), [Demagogue](../talents/demagogue.md), [Foresight](../talents/foresight.md), [Hardy](../talents/hardy.md), [Jaded](../talents/jaded.md), Master Chiurgeon, [Meditation](../talents/meditation.md), [Nerves of Steel](../talents/nerves-of-steel.md), [Rapid Reload](../talents/rapid-reload.md)
 

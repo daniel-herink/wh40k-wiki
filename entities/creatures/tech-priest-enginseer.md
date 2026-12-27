@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 4
 
-**Skills:** Athletics (S), Awareness (Per), Common Lore (War) (Int), Common Lore (Tech) (Int) +20, Forbidden Lore (Adeptus Mechanicus) (Int), Linguistics (Low Gothic, Imperial Codes, Techna-lingua) (Int), Operate (Ground) (Ag), Parry (WS), Tech-Use (Int) +20
+**Skills:** [Athletics](../skills/athletics-skill.md) (S), [Awareness](../skills/awareness-skill.md) (Per), [Common Lore](../skills/common-lore-skill.md) (War) (Int), [Common Lore](../skills/common-lore-skill.md) (Tech) (Int) +20, [Forbidden Lore](../skills/forbidden-lore-skill.md) (Adeptus Mechanicus) (Int), [Linguistics](../skills/linguistics-skill.md) (Low Gothic, Imperial Codes, Techna-lingua) (Int), [Operate](../skills/operate-skill.md) (Ground) (Ag), [Parry](../skills/parry-skill.md) (WS), [Tech-Use](../skills/tech-use-skill.md) (Int) +20
 
 **Talents:** [Combat Formation](../talents/combat-formation.md), [Ferric Summons](../talents/ferric-summons.md), [Luminen Shock](../talents/luminen-shock.md), [Mechadendrite Use](../talents/mechadendrite-use.md) (Utility, Weapon), [Orthoproxy](../talents/orthoproxy.md), [Technical Knock](../talents/technical-knock.md), [Total Recall](../talents/total-recall.md)
 

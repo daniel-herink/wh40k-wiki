@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 3
 
-**Skills:** Awareness (Per) +10, Carouse (T), Charm (Fel) +10, Common Lore (Adeptus Arbites, Imperial Creed, Imperium, Koronus Expanse, Underworld) (Int) +10, Concealment (Ag), Deceive (Fel), Inquiry (Fel) +10, Interrogation (WP) +10, Intimidate (S) +10, Literacy (Int), Scholastic Lore (Imperial Warrants, Judgement, Legend) (Int), Search (Per) +10, Speak Language (Low Gothic, High Gothic) (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +10, [Carouse](../skills/carouse-skill.md) (T), [Charm](../skills/charm-skill.md) (Fel) +10, [Common Lore](../skills/common-lore-skill.md) (Adeptus Arbites, Imperial Creed, Imperium, Koronus Expanse, Underworld) (Int) +10, [Concealment](../skills/concealment-skill.md) (Ag), [Deceive](../skills/deceive-skill.md) (Fel), [Inquiry](../skills/inquiry-skill.md) (Fel) +10, [Interrogation](../skills/interrogation-skill.md) (WP) +10, [Intimidate](../skills/intimidate-skill.md) (S) +10, [Literacy](../skills/literacy-skill.md) (Int), [Scholastic Lore](../skills/scholastic-lore-skill.md) (Imperial Warrants, Judgement, Legend) (Int), [Search](../skills/search-skill.md) (Per) +10, [Speak Language](../skills/speak-language-skill.md) (Low Gothic, High Gothic) (Int)
 
 **Talents:** [Armour of Contempt](../talents/armour-of-contempt.md), [Decadence](../talents/decadence.md), [Last Man Standing](../talents/last-man-standing.md), [Nerves of Steel](../talents/nerves-of-steel.md), [Orthoproxy](../talents/orthoproxy.md), [Peer](../talents/peer.md) (Adeptus Arbites, Nobility, Underworld)
 

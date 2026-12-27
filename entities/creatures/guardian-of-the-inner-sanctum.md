@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 8
 
-**Skills:** Awareness (Per) +10
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +10
 
 **Talents:** [Ambidextrous](../talents/ambidextrous.md), [Berserk Charge](../talents/berserk-charge.md), [Cleanse and Purify](../talents/cleanse-and-purify.md), [Die Hard](../talents/die-hard.md), [Fearless](../talents/fearless.md), [Hardy](../talents/hardy.md), [Iron Jaw](../talents/iron-jaw.md), [Two-Weapon Wielder](../talents/two-weapon-wielder.md) (Ballistic), [Two-Weapon Wielder](../talents/two-weapon-wielder.md) (Melee)
 

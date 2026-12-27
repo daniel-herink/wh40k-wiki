@@ -42,7 +42,7 @@ _Source: RT Eldar Character Guide, p. 35_
 
 **Starting Fate Points:** Eldar Seer characters begin play with 2 Fate Points
 
-**Starting Skills:** Awareness, Dodge, Forbidden Lore (Psykers), Forbidden Lore (Warp), Forbidden Lore (Webway), Psyniscience, Speak Language (Eldar), Speak Language (Low Gothic)
+**Starting Skills:** [Awareness](../skills/awareness-skill.md), [Dodge](../skills/dodge-skill.md), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Psykers), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Warp), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Webway), [Psyniscience](../skills/psyniscience-skill.md), [Speak Language](../skills/speak-language-skill.md) (Eldar), [Speak Language](../skills/speak-language-skill.md) (Low Gothic)
 
 **Starting Talents:** Catfall, Heightened Senses (Sound, Sight) Melee Weapon Training (Primitive), Melee Weapon Training (Universal), Nerves of Steel, Outcast Weapon Training, Psychic Discipline (Telepathy, Telekinesis, or Divination, Psy Rating 2, Sprint
 
@@ -74,19 +74,19 @@ Rank 1, 5,000–6,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Common Lore (Koronus Expanse) | 100 | Skill | — |
-| Concealment | 100 | Skill | — |
-| Forbidden Lore (Black Library) | 100 | Skill | — |
-| Forbidden Lore (Xenos) | 100 | Skill | — |
-| Invocation | 100 | Skill | — |
-| Literacy | 100 | Skill | — |
-| Navigate (Stellar) | 100 | Skill | — |
-| Navigate (Warp) | 100 | Skill | — |
-| Navigate (Webway) | 100 | Skill | — |
-| Search | 100 | Skill | — |
-| Silent Move | 100 | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) (Koronus Expanse) | 100 | Skill | — |
+| [Concealment](../skills/concealment-skill.md) | 100 | Skill | — |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Black Library) | 100 | Skill | — |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Xenos) | 100 | Skill | — |
+| [Invocation](../skills/invocation-skill.md) | 100 | Skill | — |
+| [Literacy](../skills/literacy-skill.md) | 100 | Skill | — |
+| [Navigate](../skills/navigate-skill.md) (Stellar) | 100 | Skill | — |
+| [Navigate](../skills/navigate-skill.md) (Warp) | 100 | Skill | — |
+| [Navigate](../skills/navigate-skill.md) (Webway) | 100 | Skill | — |
+| [Search](../skills/search-skill.md) | 100 | Skill | — |
+| [Silent Move](../skills/silent-move-skill.md) | 100 | Skill | — |
 | Speak Langauge (High Gothic) | 100 | Skill | — |
-| Tracking | 100 | Skill | — |
+| [Tracking](../skills/tracking-skill.md) | 100 | Skill | — |
 | [Psychic Technique (x2)](../talents/psychic-technique.md) | 100 | Talent | — |
 | [Ambidextrous](../talents/ambidextrous.md) | 200 | Talent | Ag 30 |
 | [Guardian](../talents/guardian.md) | 200 | Talent | Ag 40 |
@@ -103,17 +103,17 @@ Rank 2, 7,000–9,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Acrobatics | 200 | Skill | — |
-| Awareness +10 | 200 | Skill | Awareness |
-| Climb | 200 | Skill | — |
-| Forbidden Lore (Psykers) +10 | 200 | Skill | Forbidden Lore (Psykers) |
-| Forbidden Lore (Warp) +10 | 200 | Skill | Forbidden Lore (Warp) |
-| Forbidden Lore (Webway) +10 | 200 | Skill | Forbidden Lore (Webway) |
-| Navigation (Stellar) +10 | 200 | Skill | Navigation (Stellar) |
-| Navigation (Warp) +10 | 200 | Skill | Navigation (Warp) |
-| Navigation (Webway) +10 | 200 | Skill | Navigation (Webway) |
-| Psyniscience +10 | 200 | Skill | Psyniscience |
-| Scrutiny | 200 | Skill | — |
+| [Acrobatics](../skills/acrobatics-skill.md) | 200 | Skill | — |
+| [Awareness](../skills/awareness-skill.md) +10 | 200 | Skill | Awareness |
+| [Climb](../skills/climb-skill.md) | 200 | Skill | — |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Psykers) +10 | 200 | Skill | Forbidden Lore (Psykers) |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Warp) +10 | 200 | Skill | Forbidden Lore (Warp) |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Webway) +10 | 200 | Skill | Forbidden Lore (Webway) |
+| [Navigation](../skills/navigation-skill.md) (Stellar) +10 | 200 | Skill | Navigation (Stellar) |
+| [Navigation](../skills/navigation-skill.md) (Warp) +10 | 200 | Skill | Navigation (Warp) |
+| [Navigation](../skills/navigation-skill.md) (Webway) +10 | 200 | Skill | Navigation (Webway) |
+| [Psyniscience](../skills/psyniscience-skill.md) +10 | 200 | Skill | Psyniscience |
+| [Scrutiny](../skills/scrutiny-skill.md) | 200 | Skill | — |
 | [Armour of Contempt](../talents/armour-of-contempt.md) | 200 | Talent | WP 40 |
 | [Foresight](../talents/foresight.md) | 200 | Talent | Int 30 |
 | [Leap Up](../talents/leap-up.md) | 200 | Talent | Ag 30 |
@@ -131,20 +131,20 @@ Rank 3, 10,000–12,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Awareness +20 | 200 | Skill | Awareness +10 |
-| Deceive | 200 | Skill | — |
-| Dodge +10 | 200 | Skill | Dodge |
-| Forbidden Lore (Black Library) +10 | 200 | Skill | Forbidden Lore (Black Library) |
-| Forbidden Lore (Psykers) +20 | 200 | Skill | Forbidden Lore (Psykers) +10 |
-| Forbidden Lore (Warp) +20 | 200 | Skill | Forbidden Lore (Warp) +10 |
-| Forbidden Lore (Webway) +20 | 200 | Skill | Forbidden Lore (Webway) +10 |
-| Forbidden Lore (Xenos) +10 | 200 | Skill | Forbidden Lore (Xenos) |
-| Inquiry | 200 | Skill | — |
-| Navigation (Stellar) +20 | 200 | Skill | Navigation (Stellar) +10 |
-| Navigation (Warp) +20 | 200 | Skill | Navigation (Warp) +10 |
-| Navigation (Webway) +20 | 200 | Skill | Navigation (Webway) +10 |
-| Psyniscience +20 | 200 | Skill | Psyniscience +10 |
-| Tracking +10 | 200 | Skill | Tracking |
+| [Awareness](../skills/awareness-skill.md) +20 | 200 | Skill | Awareness +10 |
+| [Deceive](../skills/deceive-skill.md) | 200 | Skill | — |
+| [Dodge](../skills/dodge-skill.md) +10 | 200 | Skill | Dodge |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Black Library) +10 | 200 | Skill | Forbidden Lore (Black Library) |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Psykers) +20 | 200 | Skill | Forbidden Lore (Psykers) +10 |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Warp) +20 | 200 | Skill | Forbidden Lore (Warp) +10 |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Webway) +20 | 200 | Skill | Forbidden Lore (Webway) +10 |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Xenos) +10 | 200 | Skill | Forbidden Lore (Xenos) |
+| [Inquiry](../skills/inquiry-skill.md) | 200 | Skill | — |
+| [Navigation](../skills/navigation-skill.md) (Stellar) +20 | 200 | Skill | Navigation (Stellar) +10 |
+| [Navigation](../skills/navigation-skill.md) (Warp) +20 | 200 | Skill | Navigation (Warp) +10 |
+| [Navigation](../skills/navigation-skill.md) (Webway) +20 | 200 | Skill | Navigation (Webway) +10 |
+| [Psyniscience](../skills/psyniscience-skill.md) +20 | 200 | Skill | Psyniscience +10 |
+| [Tracking](../skills/tracking-skill.md) +10 | 200 | Skill | Tracking |
 | [Psy Rating 4](../talents/psy-rating.md) | 200 | Talent | Psy Rating 3 |
 | [Psychic Technique (x2)](../talents/psychic-technique.md) | 200 | Talent | — |
 | [Rapid Reload](../talents/rapid-reload.md) | 200 | Talent | — |
@@ -160,15 +160,15 @@ Rank 4, 13,000–16,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Concealment +10 | 200 | Skill | Concealment |
-| Forbidden Lore (Pirates) | 200 | Skill | — |
-| Invocation +10 | 200 | Skill | Invocation |
-| Pilot (Spacecraft) | 200 | Skill | — |
-| Scrutiny +10 | 200 | Skill | Scrutiny |
-| Search +10 | 200 | Skill | Search |
-| Silent Move +10 | 200 | Skill | Silent Move |
-| Survival | 200 | Skill | — |
-| Tracking +20 | 200 | Skill | Tracking +10 |
+| [Concealment](../skills/concealment-skill.md) +10 | 200 | Skill | Concealment |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Pirates) | 200 | Skill | — |
+| [Invocation](../skills/invocation-skill.md) +10 | 200 | Skill | Invocation |
+| [Pilot](../skills/pilot-skill.md) (Spacecraft) | 200 | Skill | — |
+| [Scrutiny](../skills/scrutiny-skill.md) +10 | 200 | Skill | Scrutiny |
+| [Search](../skills/search-skill.md) +10 | 200 | Skill | Search |
+| [Silent Move](../skills/silent-move-skill.md) +10 | 200 | Skill | Silent Move |
+| [Survival](../skills/survival-skill.md) | 200 | Skill | — |
+| [Tracking](../skills/tracking-skill.md) +20 | 200 | Skill | Tracking +10 |
 | [Disarm](../talents/disarm.md) | 200 | Talent | Ag 30 |
 | [Meditation](../talents/meditation.md) | 200 | Talent | — |
 | [Psy Rating 5](../talents/psy-rating.md) | 200 | Talent | Psy Rating 4 |
@@ -187,14 +187,14 @@ Rank 5, 17,000–20,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Acrobatics +10 | 200 | Skill | Acrobatics |
-| Climb +10 | 200 | Skill | Climb |
-| Command | 200 | Skill | — |
-| Common Lore (Eldar) +10 | 200 | Skill | Common Lore (Eldar) |
-| Deceive +10 | 200 | Skill | Deceive |
-| Forbidden Lore (Xenos) +20 | 200 | Skill | Forbidden Lore (Xenos) +10 |
-| Inquiry +10 | 200 | Skill | Inquiry |
-| Invocation +20 | 200 | Skill | Invocation +10 |
+| [Acrobatics](../skills/acrobatics-skill.md) +10 | 200 | Skill | Acrobatics |
+| [Climb](../skills/climb-skill.md) +10 | 200 | Skill | Climb |
+| [Command](../skills/command-skill.md) | 200 | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) (Eldar) +10 | 200 | Skill | Common Lore (Eldar) |
+| [Deceive](../skills/deceive-skill.md) +10 | 200 | Skill | Deceive |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Xenos) +20 | 200 | Skill | Forbidden Lore (Xenos) +10 |
+| [Inquiry](../skills/inquiry-skill.md) +10 | 200 | Skill | Inquiry |
+| [Invocation](../skills/invocation-skill.md) +20 | 200 | Skill | Invocation +10 |
 | [Air of Authority](../talents/air-of-authority.md) | 200 | Talent | Fel 30 |
 | [Precise Blow](../talents/precise-blow.md) | 200 | Talent | WS 40, Sure Strike |
 | [Psy Rating 6](../talents/psy-rating.md) | 200 | Talent | Psy Rating 5 |
@@ -214,13 +214,13 @@ Rank 6, 21,000–24,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Acrobatics +20 | 200 | Skill | Acrobatics +10 |
-| Concealment +20 | 200 | Skill | Concealment +10 |
-| Forbidden Lore (Black Library) +20 | 200 | Skill | Forbidden Lore (Black Library) +10 |
-| Forbidden Lore (Pirates) +10 | 200 | Skill | Forbidden Lore (Pirates) |
-| Pilot (Spacecraft) +10 | 200 | Skill | Pilot (Spacecraft) |
-| Silent Move +20 | 200 | Skill | Silent Move +10 |
-| Survival +10 | 200 | Skill | Survival |
+| [Acrobatics](../skills/acrobatics-skill.md) +20 | 200 | Skill | Acrobatics +10 |
+| [Concealment](../skills/concealment-skill.md) +20 | 200 | Skill | Concealment +10 |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Black Library) +20 | 200 | Skill | Forbidden Lore (Black Library) +10 |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Pirates) +10 | 200 | Skill | Forbidden Lore (Pirates) |
+| [Pilot](../skills/pilot-skill.md) (Spacecraft) +10 | 200 | Skill | Pilot (Spacecraft) |
+| [Silent Move](../skills/silent-move-skill.md) +20 | 200 | Skill | Silent Move +10 |
+| [Survival](../skills/survival-skill.md) +10 | 200 | Skill | Survival |
 | [Deadeye Shot](../talents/deadeye-shot.md) | 200 | Talent | BS 30 |
 | [Swift Attack](../talents/swift-attack.md) | 200 | Talent | — |
 | [Blademaster](../talents/blademaster.md) | 300 | Talent | WS 30, Melee Weapon Training (Any) |
@@ -241,14 +241,14 @@ Rank 7, 25,000–29,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Charm | 200 | Skill | — |
-| Climb +20 | 200 | Skill | Climb +10 |
-| Command +10 | 200 | Skill | Command |
-| Common Lore (Eldar) +20 | 200 | Skill | Common Lore (Eldar) +10 |
-| Deceive +20 | 200 | Skill | Deceive +10 |
-| Dodge +20 | 200 | Skill | Dodge +10 |
-| Inquiry +20 | 200 | Skill | Inquiry +10 |
-| Survival +20 | 200 | Skill | Survival +10 |
+| [Charm](../skills/charm-skill.md) | 200 | Skill | — |
+| [Climb](../skills/climb-skill.md) +20 | 200 | Skill | Climb +10 |
+| [Command](../skills/command-skill.md) +10 | 200 | Skill | Command |
+| [Common Lore](../skills/common-lore-skill.md) (Eldar) +20 | 200 | Skill | Common Lore (Eldar) +10 |
+| [Deceive](../skills/deceive-skill.md) +20 | 200 | Skill | Deceive +10 |
+| [Dodge](../skills/dodge-skill.md) +20 | 200 | Skill | Dodge +10 |
+| [Inquiry](../skills/inquiry-skill.md) +20 | 200 | Skill | Inquiry +10 |
+| [Survival](../skills/survival-skill.md) +20 | 200 | Skill | Survival +10 |
 | [Into the Jaws of Hell](../talents/into-the-jaws-of-hell.md) | 200 | Talent | Iron Discipline |
 | [Iron Discipline](../talents/iron-discipline.md) | 200 | Talent | WP 30, Command |
 | [Quick Draw](../talents/quick-draw.md) | 200 | Talent | — |
@@ -268,11 +268,11 @@ Rank 8, 30,000–34,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Charm +10 | 200 | Skill | Charm |
-| Charm +20 | 200 | Skill | Charm +10 |
-| Command +20 | 200 | Skill | Command +10 |
-| Forbidden Lore (Pirates) +20 | 200 | Skill | Forbidden Lore (Pirates) +10 |
-| Pilot (Spacecraft) +20 | 200 | Skill | Pilot (Spacecraft) +10 |
+| [Charm](../skills/charm-skill.md) +10 | 200 | Skill | Charm |
+| [Charm](../skills/charm-skill.md) +20 | 200 | Skill | Charm +10 |
+| [Command](../skills/command-skill.md) +20 | 200 | Skill | Command +10 |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Pirates) +20 | 200 | Skill | Forbidden Lore (Pirates) +10 |
+| [Pilot](../skills/pilot-skill.md) (Spacecraft) +20 | 200 | Skill | Pilot (Spacecraft) +10 |
 | [Sharpshooter](../talents/sharpshooter.md) | 200 | Talent | BS 40, Deadeye Shot |
 | [Sound Constitution](../talents/sound-constitution.md) | 200 | Talent | — |
 | [Blind Fighting](../talents/blind-fighting.md) | 500 | Talent | Per 30 |

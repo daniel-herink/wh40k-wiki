@@ -29,7 +29,7 @@ sources:
 
 **Total TB:** 4
 
-**Skills:** Awareness (Per) +10, Command (Fel) +10, Common Lore (Adeptus Arbites) (Int), Interrogation (WP) +10, Scholastic Lore (Judgement) (Int) +10, Scrutiny (Per) +10, Speak Language (Low Gothic) (Int), Tech-Use (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +10, [Command](../skills/command-skill.md) (Fel) +10, [Common Lore](../skills/common-lore-skill.md) (Adeptus Arbites) (Int), [Interrogation](../skills/interrogation-skill.md) (WP) +10, [Scholastic Lore](../skills/scholastic-lore-skill.md) (Judgement) (Int) +10, [Scrutiny](../skills/scrutiny-skill.md) (Per) +10, [Speak Language](../skills/speak-language-skill.md) (Low Gothic) (Int), [Tech-Use](../skills/tech-use-skill.md) (Int)
 
 **Talents:** [Ambidextrous](../talents/ambidextrous.md), [Basic Weapon Training](../talents/basic-weapon-training.md) (Bolt, SP), [Disarm](../talents/disarm.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Shock, Primitive), [Pistol Training](../talents/pistol-training.md) (Bolt, Launcher, SP), [Takedown](../talents/takedown.md), [Two Weapon Wielder](../talents/two-weapon-wielder.md) (Melee, Ballistic)
 

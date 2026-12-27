@@ -3,7 +3,7 @@ title: "Ship-Lorn"
 slug: ship-lorn
 type: origin-path
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [rt]
 tags: [origin-path, trials-and-travails, line-rt]
 sources:
@@ -16,7 +16,7 @@ Origin Path stage: [Trials and Travails](trials-and-travails.md)
 
 ## Effect
 
-**Against All Odds:** You gain the Survival Skill (or increase it by one level if you already possess it) or the [Dark Soul](../talents/dark-soul.md) Talent. Additionally, whenever you spend a Fate Point to recover Wounds (see page 233), you may re-roll the dice if you wish but must accept the second result even if it is worse.
+**Against All Odds:** You gain the [Survival](../skills/survival-skill.md) Skill (or increase it by one level if you already possess it) or the [Dark Soul](../talents/dark-soul.md) Talent. Additionally, whenever you spend a Fate Point to recover Wounds (see page 233), you may re-roll the dice if you wish but must accept the second result even if it is worse.
 
 **Ill-starred:** Reduce your starting number of Fate Points permanently by –1. Additionally, you suffer –5 on Fellowship Tests when interacting with the void born, Rogue Traders, and other voidfarers who are not personal friends, if they have heard of your background and reputation.
 

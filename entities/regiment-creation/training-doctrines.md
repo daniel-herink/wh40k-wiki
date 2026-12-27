@@ -3,7 +3,7 @@ title: "Training Doctrines (OW)"
 slug: training-doctrines
 type: ow-regiment-creation
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [ow]
 tags: [regiment-creation, line-ow]
 sources:
@@ -72,7 +72,7 @@ _Source: OW Core Rulebook, p. 67_
 
 **Cost:** 3 †
 
-**Starting Skills:** Forbidden Lore (choose one) †
+**Starting Skills:** [Forbidden Lore](../skills/forbidden-lore-skill.md) (choose one) †
 
 **Starting Talents:** [Hatred](../talents/hatred.md) (choose one)
 
@@ -124,7 +124,7 @@ _Source: OW Core Rulebook, p. 67_
 
 **Starting Aptitude:** Agility
 
-**Special:** When selecting this doctrine, nominate a single type of terrain—Desert, Jungle, Tundra, Ash Wastes, Urban Ruins, etc. When operating in that kind of terrain, characters from a regiment with this Doctrine can re-roll failed Survival and Navigate (Surface) Skill Tests.
+**Special:** When selecting this doctrine, nominate a single type of terrain—Desert, Jungle, Tundra, Ash Wastes, Urban Ruins, etc. When operating in that kind of terrain, characters from a regiment with this Doctrine can re-roll failed [Survival](../skills/survival-skill.md) and [Navigate](../skills/navigate-skill.md) (Surface) Skill Tests.
 
 The regiment is skilled at surviving in the wilderness, and its soldiers are masters of operating in a particular kind of terrain, normally the one in which they’ve grown up and trained extensively. Hunters and trackers almost without peer, there are few who can escape their pursuit.
 
@@ -152,7 +152,7 @@ _Source: OW Hammer of the Emperor, p. 42_
 
 **Cost:** 4
 
-**Starting Skills:** Common Lore (Tech)
+**Starting Skills:** [Common Lore](../skills/common-lore-skill.md) (Tech)
 
 **Starting Talents:** [Tank Hunter](../talents/tank-hunter.md)
 
@@ -196,11 +196,11 @@ _Source: OW Hammer of the Emperor, p. 43_
 
 **Cost:** 4
 
-**Starting Skills:** Stealth
+**Starting Skills:** [Stealth](../skills/stealth-skill.md)
 
 **Starting Talents:** [Blind Fighting](../talents/blind-fighting.md)
 
-**Special:** Infiltrators are extremely adept at slipping past the enemy, and use every distraction and dirty trick in the book to this end. When two or more characters from a Squad with this Doctrine are called upon to make a Stealth Test, one of the characters making the Test may choose to make his Test at a –10 penalty. If he succeeds, one other character making the Test may use the first character’s Agility Characteristic for the Test instead of his own. The characters must be within 10 metres of one another to use this ability.
+**Special:** Infiltrators are extremely adept at slipping past the enemy, and use every distraction and dirty trick in the book to this end. When two or more characters from a Squad with this Doctrine are called upon to make a [Stealth](../skills/stealth-skill.md) Test, one of the characters making the Test may choose to make his Test at a –10 penalty. If he succeeds, one other character making the Test may use the first character’s Agility Characteristic for the Test instead of his own. The characters must be within 10 metres of one another to use this ability.
 
 This regiment uses stealth, cunning, and every ruse de guerre known to military science to sow fear and havoc among the enemies of the Imperium. Well versed in clandestine warfare, infiltrators carry out missions that most hardened Storm Troopers would not undertake lightly.
 
@@ -242,7 +242,7 @@ _Source: OW Shield of Humanity, p. 34_
 
 **Characteristics:** +3 Willpower
 
-**Starting Skills:** Common Lore (Ecclesiarchy), Common Lore (Imperial Creed)
+**Starting Skills:** [Common Lore](../skills/common-lore-skill.md) (Ecclesiarchy), [Common Lore](../skills/common-lore-skill.md) (Imperial Creed)
 
 **Starting Talents:** [Unshakeable Faith](../talents/unshakeable-faith.md)
 
@@ -266,13 +266,13 @@ _Source: OW Shield of Humanity, p. 34_
 
 **Characteristics:** +2 Intelligence
 
-**Starting Skills:** Tech-Use, Operate (Surface)
+**Starting Skills:** [Tech-Use](../skills/tech-use-skill.md), [Operate](../skills/operate-skill.md) (Surface)
 
 **Starting Talents:** [Nerves of Steel](../talents/nerves-of-steel.md)
 
 **Standard Kit:** One Cyclops demolition vehicle per Squad, and one respirator and one-kg demolition charge per Squad Member.
 
-**Special:** Due to their training and experience, characters from a demolitionists regiment gain an additional +10 bonuses to Tech-Use Tests made for the Demolitions special use of the Skill.
+**Special:** Due to their training and experience, characters from a demolitionists regiment gain an additional +10 bonuses to [Tech-Use](../skills/tech-use-skill.md) Tests made for the Demolitions special use of the Skill.
 
 This regiment specialises in demolitions work, relying on powerful explosives and their precise application to bring down enemy fortifications or even to destroy vehicles or infantry formations. This doctrine could represent specialised siege training, or adapted skills from a mining background. Demolitionists often earn a reputation for recklessness, but usually maintain that their success and continued time amongst the living shows that they are, in fact, quite cautious and methodical in their work.
 
@@ -284,13 +284,13 @@ _Source: OW Shield of Humanity, p. 35_
 
 **Characteristics:** +2 Intelligence
 
-**Starting Skills:** Security, Tech-Use, Trade (Technomat)
+**Starting Skills:** [Security](../skills/security-skill.md), [Tech-Use](../skills/tech-use-skill.md), [Trade](../skills/trade-skill.md) (Technomat)
 
 **Starting Talents:** [Technical Knock](../talents/technical-knock.md)
 
 **Standard Kit:** One lascutter per Player Character.
 
-**Special:** Sappers are trained to both build and disassemble fortifications, undermine walls, and similar duties. Characters from this regiment gain a +10 bonus to Tech- Use and Trade (Technomat) Tests to construct or disassemble a structure.
+**Special:** Sappers are trained to both build and disassemble fortifications, undermine walls, and similar duties. Characters from this regiment gain a +10 bonus to Tech- Use and [Trade](../skills/trade-skill.md) (Technomat) Tests to construct or disassemble a structure.
 
 This regiment specialises in combat engineer duties, including erecting fortifications, building bridges and other structures, demolitions work, setting or clearing minefields, and tunnelling under enemy emplacements. While the soldiers lack the knowledge and ability of Tech-Priest Enginseers, they are trained to construct, build, and fortify, although they perform such tasks almost purely by rote. The Imperial Guard utilised many prefabricated structures, designed to be erected and emplaced with minimal time and skill. Sappers often go beyond the theoretical limits of their duties and abilities, learning to use whatever is to hand when resources become scarce. While such actions might violate Departmento Munitorum edicts, they are often overlooked by officers so long as the results are worthwhile.
 

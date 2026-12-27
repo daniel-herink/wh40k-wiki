@@ -3,7 +3,7 @@ title: "Sister Repentia (DH1)"
 slug: sister-repentia-dh1
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh1]
 tags: [alternate-rank, line-dh1]
 sources:
@@ -48,22 +48,22 @@ The Sister Repentia is a different kind of Elite package in that it is typically
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Dodge | 100 | Skill | — |
-| Intimidate | 100 | Skill | — |
+| [Dodge](../skills/dodge-skill.md) | 100 | Skill | — |
+| [Intimidate](../skills/intimidate-skill.md) | 100 | Skill | — |
 | [Fearless](../talents/fearless.md) | 100 | Talent | — |
 | [Hatred (Heretics)](../talents/hatred.md) | 100 | Talent | — |
 | [Hatred (Mutants)](../talents/hatred.md) | 100 | Talent | — |
 | [Hatred (Psykers)](../talents/hatred.md) | 100 | Talent | — |
 | [Hatred (Radical Inquisitors)](../talents/hatred.md) | 100 | Talent | — |
 | [Hatred (Xenos)](../talents/hatred.md) | 100 | Talent | — |
-| Dodge +10 | 200 | Skill | Dodge |
+| [Dodge](../skills/dodge-skill.md) +10 | 200 | Skill | Dodge |
 | [Battle Rage](../talents/battle-rage.md) | 200 | Talent | Frenzy |
 | [Berserk Charge](../talents/berserk-charge.md) | 200 | Talent | — |
 | [Combat Master](../talents/combat-master.md) | 200 | Talent | WS 30 |
 | [Crushing Blow](../talents/crushing-blow.md) | 200 | Talent | S 40 |
 | [Furious Assault](../talents/furious-assault.md) | 200 | Talent | WS 35 |
 | [Sound Constitution](../talents/sound-constitution.md) | 200 | Talent | — |
-| Dodge +20 | 300 | Skill | Dodge +10 |
+| [Dodge](../skills/dodge-skill.md) +20 | 300 | Skill | Dodge +10 |
 | [Blade Master](../talents/blademaster.md) | 300 | Talent | WS 30, Melee Weapon Training (any) |
 | [Blind Fighting](../talents/blind-fighting.md) | 300 | Talent | Per 30 |
 | [Hard Target](../talents/hard-target.md) | 300 | Talent | Ag 40 |

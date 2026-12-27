@@ -33,7 +33,7 @@ sources:
 | Armour | — | 1 | 1 | 1 | 1 | 1 |
 | Total defence | 2 | 3 | 3 | 3 | 3 | 3 |
 
-**Skills:** Charm (Fel) +10, Command (Fel) +10, Deceive (Fel) +10, Intimidate (S) +10
+**Skills:** [Charm](../skills/charm-skill.md) (Fel) +10, [Command](../skills/command-skill.md) (Fel) +10, [Deceive](../skills/deceive-skill.md) (Fel) +10, [Intimidate](../skills/intimidate-skill.md) (S) +10
 
 **Talents:** [Hatred](../talents/hatred.md) (Everything), [Adamantium Faith](../talents/adamantium-faith.md)
 
@@ -48,7 +48,7 @@ sources:
 
 ### Special rules
 
-**Unholy Oration:** As a Half Action, the demagogue may make an Ordinary (+10) Command test to sap the will of those who oppose him. If he succeeds at this test, a number of targets (up to his Fellowship bonus) that are in line of sight and earshot suffer 1 level of Fatigue. Note that a character can only be affected by this action once during an encounter; multiple uses do not stack on the same target.
+**Unholy Oration:** As a Half Action, the demagogue may make an Ordinary (+10) [Command](../skills/command-skill.md) test to sap the will of those who oppose him. If he succeeds at this test, a number of targets (up to his Fellowship bonus) that are in line of sight and earshot suffer 1 level of Fatigue. Note that a character can only be affected by this action once during an encounter; multiple uses do not stack on the same target.
 
 _Source: DH2 Core Rulebook, p. 407_
 

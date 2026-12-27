@@ -3,7 +3,7 @@ title: "Drusian Charlatan (RT)"
 slug: drusian-charlatan-rt
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [rt]
 tags: [alternate-rank, line-rt]
 sources:
@@ -41,25 +41,25 @@ Talents and traits introduced here: [Cold Reading](../talents/cold-reading.md).
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Barter | 200 | Skill | — |
-| Barter +10 | 200 | Skill | Barter |
-| Blather | 200 | Skill | — |
-| Blather +10 | 200 | Skill | Blather |
-| Charm | 200 | Skill | — |
-| Charm +10 | 200 | Skill | Charm |
-| Commerce | 200 | Skill | — |
-| Common Lore (Ecclesiarchy) | 200 | Skill | — |
-| Common Lore (Imperial Creed) | 200 | Skill | — |
-| Deceive | 200 | Skill | — |
-| Disguise | 200 | Skill | — |
-| Evaluate | 200 | Skill | — |
-| Performer (Preacher) | 200 | Skill | — |
-| Scholastic Lore (Ecclesiarchy) | 200 | Skill | — |
-| Secret Tongue (Ecclesiarchy) | 200 | Skill | — |
-| Sleight of Hand | 200 | Skill | — |
-| Scrutiny | 300 | Skill | — |
-| Deceive +10 | 400 | Skill | Deceive |
-| Scrutiny +10 | 400 | Skill | Scrutiny |
+| [Barter](../skills/barter-skill.md) | 200 | Skill | — |
+| [Barter](../skills/barter-skill.md) +10 | 200 | Skill | Barter |
+| [Blather](../skills/blather-skill.md) | 200 | Skill | — |
+| [Blather](../skills/blather-skill.md) +10 | 200 | Skill | Blather |
+| [Charm](../skills/charm-skill.md) | 200 | Skill | — |
+| [Charm](../skills/charm-skill.md) +10 | 200 | Skill | Charm |
+| [Commerce](../skills/commerce-skill.md) | 200 | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) (Ecclesiarchy) | 200 | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) (Imperial Creed) | 200 | Skill | — |
+| [Deceive](../skills/deceive-skill.md) | 200 | Skill | — |
+| [Disguise](../skills/disguise-skill.md) | 200 | Skill | — |
+| [Evaluate](../skills/evaluate-skill.md) | 200 | Skill | — |
+| [Performer](../skills/performer-skill.md) (Preacher) | 200 | Skill | — |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Ecclesiarchy) | 200 | Skill | — |
+| [Secret Tongue](../skills/secret-tongue-skill.md) (Ecclesiarchy) | 200 | Skill | — |
+| [Sleight of Hand](../skills/sleight-of-hand-skill.md) | 200 | Skill | — |
+| [Scrutiny](../skills/scrutiny-skill.md) | 300 | Skill | — |
+| [Deceive](../skills/deceive-skill.md) +10 | 400 | Skill | Deceive |
+| [Scrutiny](../skills/scrutiny-skill.md) +10 | 400 | Skill | Scrutiny |
 | [Cold Reading](../talents/cold-reading.md) | 500 | Talent | — |
 | [Master Orator](../talents/master-orator.md) | 600 | Talent | Fel 30 |
 | [Polyglot](../talents/polyglot.md) | 600 | Talent | Int 40, Fel 30 |

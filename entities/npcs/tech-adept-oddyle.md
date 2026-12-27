@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 14
 
-**Skills:** Awareness (Per), Chem-Use (Int), Common Lore (Tech) (Adeptus Mechanicus) (Koronus Expanse) (Int), Logic (Int) +10, Forbidden Lore (Adeptus Mechanicus) (Archeotech) (Xenos) (Int), Speak Language (Low Gothic) (Techna-Lingua) (Int), Tech-Use (Int) +20
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Chem-Use](../skills/chem-use-skill.md) (Int), [Common Lore](../skills/common-lore-skill.md) (Tech) (Adeptus Mechanicus) (Koronus Expanse) (Int), [Logic](../skills/logic-skill.md) (Int) +10, [Forbidden Lore](../skills/forbidden-lore-skill.md) (Adeptus Mechanicus) (Archeotech) (Xenos) (Int), [Speak Language](../skills/speak-language-skill.md) (Low Gothic) (Techna-Lingua) (Int), [Tech-Use](../skills/tech-use-skill.md) (Int) +20
 
 **Talents:** [Binary Chatter](../talents/binary-chatter.md), [Chem Geld](../talents/chem-geld.md), [Electrical Succour](../talents/electrical-succour.md), [Energy Cache](../talents/energy-cache.md), [Ferric Lure](../talents/ferric-lure.md), [Foresight](../talents/foresight.md), [Luminen Charge](../talents/luminen-charge.md), [Meditation](../talents/meditation.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Chain, Power, Primitive), [Pistol Training](../talents/pistol-training.md) (Bolt, Las, Plasma, SP)
 

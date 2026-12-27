@@ -3,7 +3,7 @@ title: "Torchbearer (RT)"
 slug: torchbearer-rt
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [rt]
 tags: [alternate-rank, line-rt]
 sources:
@@ -41,24 +41,24 @@ Talents and traits introduced here: [Survival Master](../talents/survival-master
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Charm +10 | 200 | Skill | — |
-| Climb | 200 | Skill | — |
-| Common Lore (Ecclesiarchy) +10 | 200 | Skill | — |
-| Common Lore (Koronus Expanse) | 200 | Skill | — |
-| Common Lore (Imperial Creed) +10 | 200 | Skill | — |
-| Dodge +10 | 200 | Skill | Dodge |
-| Forbidden Lore (Mutants) | 200 | Skill | — |
-| Medicae +10 | 200 | Skill | Medicae |
-| Scholastic Lore (Beasts) | 200 | Skill | — |
-| Scholastic Lore (Beasts) +10 | 200 | Skill | Scholastic Lore (Beasts) |
-| Survival | 200 | Skill | — |
-| Survival +10 | 200 | Skill | Survival |
-| Survival +20 | 200 | Skill | Survival +10 |
-| Swim | 200 | Skill | — |
-| Tracking | 200 | Skill | — |
-| Tracking +10 | 200 | Skill | Tracking |
-| Wrangling | 200 | Skill | — |
-| Wrangling +10 | 200 | Skill | Wrangling |
+| [Charm](../skills/charm-skill.md) +10 | 200 | Skill | — |
+| [Climb](../skills/climb-skill.md) | 200 | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) (Ecclesiarchy) +10 | 200 | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) (Koronus Expanse) | 200 | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) (Imperial Creed) +10 | 200 | Skill | — |
+| [Dodge](../skills/dodge-skill.md) +10 | 200 | Skill | Dodge |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Mutants) | 200 | Skill | — |
+| [Medicae](../skills/medicae-skill.md) +10 | 200 | Skill | Medicae |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Beasts) | 200 | Skill | — |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Beasts) +10 | 200 | Skill | Scholastic Lore (Beasts) |
+| [Survival](../skills/survival-skill.md) | 200 | Skill | — |
+| [Survival](../skills/survival-skill.md) +10 | 200 | Skill | Survival |
+| [Survival](../skills/survival-skill.md) +20 | 200 | Skill | Survival +10 |
+| [Swim](../skills/swim-skill.md) | 200 | Skill | — |
+| [Tracking](../skills/tracking-skill.md) | 200 | Skill | — |
+| [Tracking](../skills/tracking-skill.md) +10 | 200 | Skill | Tracking |
+| [Wrangling](../skills/wrangling-skill.md) | 200 | Skill | — |
+| [Wrangling](../skills/wrangling-skill.md) +10 | 200 | Skill | Wrangling |
 | [Good Reputation (Feral Worlders)](../talents/good-reputation.md) | 200 | Talent | Fel 50, Peer (Feral Worlders) |
 | [Hardy](../talents/hardy.md) | 200 | Talent | T 40 |
 | [Marksman](../talents/marksman.md) | 200 | Talent | BS 35 |

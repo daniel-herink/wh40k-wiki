@@ -3,7 +3,7 @@ title: "Feral Warrior (DH1)"
 slug: feral-warrior-dh1
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh1]
 tags: [alternate-rank, line-dh1]
 sources:
@@ -41,20 +41,20 @@ Death worlds come in many varied forms, but each is ultimately inimical to human
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Awareness +10 | 100 | Skill | Awareness |
-| Concealment | 100 | Skill | — |
-| Dodge +10 | 100 | Skill | Dodge |
-| Intimidate | 100 | Skill | — |
-| Navigation (Surface) | 100 | Skill | — |
-| Silent Move | 100 | Skill | — |
-| Survival +10 | 100 | Skill | Survival |
-| Wrangling | 100 | Skill | — |
+| [Awareness](../skills/awareness-skill.md) +10 | 100 | Skill | Awareness |
+| [Concealment](../skills/concealment-skill.md) | 100 | Skill | — |
+| [Dodge](../skills/dodge-skill.md) +10 | 100 | Skill | Dodge |
+| [Intimidate](../skills/intimidate-skill.md) | 100 | Skill | — |
+| [Navigation](../skills/navigation-skill.md) (Surface) | 100 | Skill | — |
+| [Silent Move](../skills/silent-move-skill.md) | 100 | Skill | — |
+| [Survival](../skills/survival-skill.md) +10 | 100 | Skill | Survival |
+| [Wrangling](../skills/wrangling-skill.md) | 100 | Skill | — |
 | [Crippling Strike](../talents/crippling-strike.md) | 100 | Talent | WS 50 |
 | [Resistance (Fear)](../talents/resistance.md) | 100 | Talent | — |
 | [Sound Constitution](../talents/sound-constitution.md) | 100 | Talent | — |
 | [Sound Constitution](../talents/sound-constitution.md) | 100 | Talent | — |
-| Gamble | 200 | Skill | — |
-| Survival +20 | 200 | Skill | Survival +10 |
+| [Gamble](../skills/gamble-skill.md) | 200 | Skill | — |
+| [Survival](../skills/survival-skill.md) +20 | 200 | Skill | Survival +10 |
 | [Ambidextrous](../talents/ambidextrous.md) | 200 | Talent | Ag 30 |
 | [Die Hard](../talents/die-hard.md) | 200 | Talent | WP 40 |
 | [Frenzy](../talents/frenzy.md) | 200 | Talent | — |

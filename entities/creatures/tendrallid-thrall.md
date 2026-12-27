@@ -33,7 +33,7 @@ sources:
 | Armour | — | 2 | 2 | 2 | — | — |
 | Total defence | 4 | 6 | 6 | 6 | 4 | 4 |
 
-**Skills:** Intimidate (S)
+**Skills:** [Intimidate](../skills/intimidate-skill.md) (S)
 
 **Talents:** [Frenzy](../talents/frenzy.md)
 

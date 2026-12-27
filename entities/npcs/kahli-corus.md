@@ -3,7 +3,7 @@ title: "Kahli Corus"
 slug: kahli-corus
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [npc, people-of-the-imperium, line-bc]
 sources:
@@ -29,7 +29,7 @@ sources:
 
 **Total TB:** 4
 
-**Skills:** Athletics (S), Deceive (Fel) +20, Dodge (Ag), Linguistics (Low Gothic) (Int), Parry (WS), Stealth (Per) +10, Survival (Per) +20
+**Skills:** [Athletics](../skills/athletics-skill.md) (S), [Deceive](../skills/deceive-skill.md) (Fel) +20, [Dodge](../skills/dodge-skill.md) (Ag), [Linguistics](../skills/linguistics-skill.md) (Low Gothic) (Int), [Parry](../skills/parry-skill.md) (WS), [Stealth](../skills/stealth-skill.md) (Per) +10, [Survival](../skills/survival-skill.md) (Per) +20
 
 **Talents:** [Catfall](../talents/catfall.md), [Heightened Senses](../talents/heightened-senses.md) (Hearing), [Leap Up](../talents/leap-up.md), [Light Sleeper](../talents/light-sleeper.md), [Street Fighting](../talents/street-fighting.md), [Unarmed Master](../talents/unarmed-master.md), [Unarmed Warrior](../talents/unarmed-warrior.md)
 

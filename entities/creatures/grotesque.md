@@ -43,7 +43,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Total TB:** 10
 
-**Skills:** Awareness (Per), Intimidate (S) +20
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Intimidate](../skills/intimidate-skill.md) (S) +20
 
 **Talents:** [Autosanguine](../talents/autosanguine.md), [Berserk Charge](../talents/berserk-charge.md), [Crushing Blow](../talents/crushing-blow.md), [Dark Soul](../talents/dark-soul.md), [Die Hard](../talents/die-hard.md), [Disturbing Voice](../talents/disturbing-voice.md), [Fearless](../talents/fearless.md), [Frenzy](../talents/frenzy.md), [Heightened Senses](../talents/heightened-senses.md) (Hearing, Sight), [Iron Jaw](../talents/iron-jaw.md), [Jaded](../talents/jaded.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Primitive), [Pity the Weak](../talents/pity-the-weak.md), [Two-Weapon Wielder](../talents/two-weapon-wielder.md) (Melee)
 
@@ -83,7 +83,7 @@ _Source: RT The Soul Reaver, p. 128_
 
 **Total TB:** 8
 
-**Skills:** Athletics (S) +10, Awareness (Per), Dodge (Ag) +10, Parry (WS) +10
+**Skills:** [Athletics](../skills/athletics-skill.md) (S) +10, [Awareness](../skills/awareness-skill.md) (Per), [Dodge](../skills/dodge-skill.md) (Ag) +10, [Parry](../skills/parry-skill.md) (WS) +10
 
 **Talents:** [Berserk Charge](../talents/berserk-charge.md), [Counter-Attack](../talents/counter-attack.md), [Fearless](../talents/fearless.md), [Frenzy](../talents/frenzy.md), [Furious Assault](../talents/furious-assault.md), [Swift Attack](../talents/swift-attack.md)
 
@@ -128,7 +128,7 @@ _Source: OW Core Rulebook, p. 360–361_
 
 **Armour:** 1 on all locations, total defence 9
 
-**Skills:** Athletics (S) +10, Awareness (Per), Dodge (Ag) +10, Parry (WS) +10
+**Skills:** [Athletics](../skills/athletics-skill.md) (S) +10, [Awareness](../skills/awareness-skill.md) (Per), [Dodge](../skills/dodge-skill.md) (Ag) +10, [Parry](../skills/parry-skill.md) (WS) +10
 
 **Talents:** [Battle Rage](../talents/battle-rage.md), [Blind Fighting](../talents/blind-fighting.md), [Die Hard](../talents/die-hard.md), [Iron Jaw](../talents/iron-jaw.md)
 

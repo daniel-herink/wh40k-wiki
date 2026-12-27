@@ -176,7 +176,7 @@ _Source: BC Core Rulebook, p. 182_
 
 ### Description
 
-The root of the aletheias plant is well-known to have certain narcotic effects. While relatively short-acting and not particularly addictive, the aletheias root can be distilled into a virtually tasteless substance used by some in the Expanse as a truth serum. If properly administered, aletheias root can lower a person’s inhibitions to such a degree that he spills his deepest secrets and confesses his wickedest sins. Distilling the root into tasteless, odourless form requires a Routine (+20) Trade (Chymist) Test that requires at least ten minutes, and administering it in the correct dose requires a Challenging (+0) Chem-Use Test. Attempts to detect the drug in food or drink suffer a –30 penalty. Once ingested by or injected into an individual, that character must make a Hard (–20) Toughness Test or suffer a –20 penalty to Opposed Interaction Tests for one minute, plus one additional minute per Degree of Failure by which he failed the Test.
+The root of the aletheias plant is well-known to have certain narcotic effects. While relatively short-acting and not particularly addictive, the aletheias root can be distilled into a virtually tasteless substance used by some in the Expanse as a truth serum. If properly administered, aletheias root can lower a person’s inhibitions to such a degree that he spills his deepest secrets and confesses his wickedest sins. Distilling the root into tasteless, odourless form requires a Routine (+20) [Trade](../skills/trade-skill.md) (Chymist) Test that requires at least ten minutes, and administering it in the correct dose requires a Challenging (+0) [Chem-Use](../skills/chem-use-skill.md) Test. Attempts to detect the drug in food or drink suffer a –30 penalty. Once ingested by or injected into an individual, that character must make a Hard (–20) Toughness Test or suffer a –20 penalty to Opposed Interaction Tests for one minute, plus one additional minute per Degree of Failure by which he failed the Test.
 
 _Source: RT Faith and Coin, p. 97_
 
@@ -328,7 +328,7 @@ _Source: RT Into the Storm, p. 134_
 
 ### Description
 
-Almost everything on the death world of Burnscour is inimical to non-native life, and even the water is highly caustic and filled with toxic spores, yet purity augurs and tox-wands struggle to locate these lethal impurities. Carefully stored and contained, it can be used as a debilitating and potent poison. A creature exposed to Burnscour Rain must pass a Difficult (–10) Toughness Test or immediately suffer 1d5 Strength and Toughness damage (roll separately for each), and an additional 1d5 Strength and Toughness damage for every Degree of Failure on the test. However, so dangerous is this poison that it takes a Difficult (–10) Chem-Use Test to successfully apply it to a weapon, load it into a dispenser or otherwise handle a dose. Failure means that the character has been exposed to the poison and must test to resist its effects as noted above.
+Almost everything on the death world of Burnscour is inimical to non-native life, and even the water is highly caustic and filled with toxic spores, yet purity augurs and tox-wands struggle to locate these lethal impurities. Carefully stored and contained, it can be used as a debilitating and potent poison. A creature exposed to Burnscour Rain must pass a Difficult (–10) Toughness Test or immediately suffer 1d5 Strength and Toughness damage (roll separately for each), and an additional 1d5 Strength and Toughness damage for every Degree of Failure on the test. However, so dangerous is this poison that it takes a Difficult (–10) [Chem-Use](../skills/chem-use-skill.md) Test to successfully apply it to a weapon, load it into a dispenser or otherwise handle a dose. Failure means that the character has been exposed to the poison and must test to resist its effects as noted above.
 
 _Source: RT Hostile Acquisitions, p. 67 (described under “Burnscour Rain (Poison)”)_
 
@@ -340,7 +340,7 @@ _Source: RT Hostile Acquisitions, p. 67 (described under “Burnscour Rain (Pois
 
 ### Description
 
-A variation of synth-skin, cast spray forms a tough rigid coating over broken limbs so the trooper can be more easily transported. The temporary cast has coagulants and counterseptic drugs laced into the material to help fight Blood Loss and infection (reduces Difficulty of Medicae Test to stop Blood Loss by one-step).
+A variation of synth-skin, cast spray forms a tough rigid coating over broken limbs so the trooper can be more easily transported. The temporary cast has coagulants and counterseptic drugs laced into the material to help fight Blood Loss and infection (reduces Difficulty of [Medicae](../skills/medicae-skill.md) Test to stop Blood Loss by one-step).
 
 _Source: DH1 The Inquisitor's Handbook, p. 185_
 
@@ -495,7 +495,7 @@ _Source: DH2 Core Rulebook, p. 173_
 
 ### Description
 
-Extracted from the bark of the apate tree of Biryonox Prime, deadfall had a peculiar toxic effect. If ingested in the proper dosage, deadfall can place a person in a comatose state, slowing their heart rate, breathing, and other vital signs so as to be virtually indistinguishable from death. An Explorer who ingests deadfall must make a Hard (–20) Toughness Test; if he fails, he immediately falls into a temporary, death-like state for 3d10 hours. Tests made to find any signs of life in the imbiber (Awareness, Medicae, or Scrutiny) suffer a –30 penalty. If an Explorer wishes to awaken a character under the effects of deadfall, he can do so by making a Hard (–20) Medicae Test. If he succeeds, the target awakens immediately; if he fails, the target continues to slumber. This Test can be repeated once per hour on a given character.
+Extracted from the bark of the apate tree of Biryonox Prime, deadfall had a peculiar toxic effect. If ingested in the proper dosage, deadfall can place a person in a comatose state, slowing their heart rate, breathing, and other vital signs so as to be virtually indistinguishable from death. An Explorer who ingests deadfall must make a Hard (–20) Toughness Test; if he fails, he immediately falls into a temporary, death-like state for 3d10 hours. Tests made to find any signs of life in the imbiber (Awareness, Medicae, or Scrutiny) suffer a –30 penalty. If an Explorer wishes to awaken a character under the effects of deadfall, he can do so by making a Hard (–20) [Medicae](../skills/medicae-skill.md) Test. If he succeeds, the target awakens immediately; if he fails, the target continues to slumber. This Test can be repeated once per hour on a given character.
 
 _Source: RT Faith and Coin, p. 97_
 
@@ -543,7 +543,7 @@ _Source: DH2 Core Rulebook, p. 173_
 
 ### Description
 
-Dryas is a compound originally derived from a series of desert dwelling lizards native to the agri-world of Dreah, synthesized by Mechanicus explorators and available commercially as an emergency survival tool. Dryas causes biochemical changes in the human body enabling extended periods of survival in arid atmospheres or when there is no fresh water. Side effects of taking dryas include atrophied taste and smell, and a very unpleasant sense of weakness and lassitude. Few take dryas without an extreme need to do so. A single dose of dryas lasts for three days. During that time, the character taking it receives a +20 bonus to Survival Tests made in arid environments and he requires only half of his usual water intake. However, he suffers a –10 penalty to all Strength and Perception based Tests while under its influence. In addition, those under its effects also suffer a –5 penalty to all Fellowship based Tests due to their slurred speech and vacant manner. Dryas is not addictive, but extended use can cause permanent systemic damage.
+Dryas is a compound originally derived from a series of desert dwelling lizards native to the agri-world of Dreah, synthesized by Mechanicus explorators and available commercially as an emergency survival tool. Dryas causes biochemical changes in the human body enabling extended periods of survival in arid atmospheres or when there is no fresh water. Side effects of taking dryas include atrophied taste and smell, and a very unpleasant sense of weakness and lassitude. Few take dryas without an extreme need to do so. A single dose of dryas lasts for three days. During that time, the character taking it receives a +20 bonus to [Survival](../skills/survival-skill.md) Tests made in arid environments and he requires only half of his usual water intake. However, he suffers a –10 penalty to all Strength and Perception based Tests while under its influence. In addition, those under its effects also suffer a –5 penalty to all Fellowship based Tests due to their slurred speech and vacant manner. Dryas is not addictive, but extended use can cause permanent systemic damage.
 
 _Source: DH1 The Inquisitor's Handbook, p. 155 (described under “Dryas (Drug)”)_
 
@@ -591,7 +591,7 @@ _Source: RT The Soul Reaver, p. 118_
 
 ### Description
 
-(Swift / –10 / Psychotropic) Highly effective in interrogations, this drug puts the victim into a mental state that effectively prevents deception. The modifier to the subject’s Toughness Test becomes –20 if they have failed an Opposed Interrogation test just prior to the drug’s application. The drug decreases the subject’s effective WP by 20 for resisting interrogation (including Opposed Interrogation Tests).
+(Swift / –10 / Psychotropic) Highly effective in interrogations, this drug puts the victim into a mental state that effectively prevents deception. The modifier to the subject’s Toughness Test becomes –20 if they have failed an Opposed [Interrogation](../skills/interrogation-skill.md) test just prior to the drug’s application. The drug decreases the subject’s effective WP by 20 for resisting interrogation (including Opposed Interrogation Tests).
 
 _Source: DH1 The Radical's Handbook, p. 160_
 
@@ -732,7 +732,7 @@ _Source: BC Tome of Excess, p. 42_
 
 ### Description
 
-Originating from the Fenksworld hive of Magnagorsk and distilled from modified engine coolant (hence its name), this caustic, icecloudy spirit is an extremely powerful brew and favoured by those with a taste for something with a bigger kick than even triplestilled amasec can provide. As well as making you feel as if your head has been staved in, Gorsk White, as a dilute measure, can also mitigate the effects of some tainted water and foods. Such “gyn mixes” are popular in the Metallican Infernis, the rookeries of Solomon and in the Soot Warrens of Tranch for this reason, though the Gorsk White remains the most infamous. Drinking unmixed Gyn requires a Hard (–20) Carouse Test.
+Originating from the Fenksworld hive of Magnagorsk and distilled from modified engine coolant (hence its name), this caustic, icecloudy spirit is an extremely powerful brew and favoured by those with a taste for something with a bigger kick than even triplestilled amasec can provide. As well as making you feel as if your head has been staved in, Gorsk White, as a dilute measure, can also mitigate the effects of some tainted water and foods. Such “gyn mixes” are popular in the Metallican Infernis, the rookeries of Solomon and in the Soot Warrens of Tranch for this reason, though the Gorsk White remains the most infamous. Drinking unmixed Gyn requires a Hard (–20) [Carouse](../skills/carouse-skill.md) Test.
 
 _Source: DH1 The Inquisitor's Handbook, p. 130 (described under “Gorsk White Gyn”)_
 
@@ -820,7 +820,7 @@ _Source: DH1 Book of Judgement, p. 71_
 
 ### Description
 
-Despite the name, this drug doesn’t change eye colour. It gets it’s name from the Ogryn of Karrik, who some say, have the ability to see the heat of tanks from miles away. The drug does allow the user to see slightly more into the infra-red spectrum than normal humans. They are able to detect heat signatures from departed vehicles for example or notice which door a suspect is hiding behind. Users gain +20 to Awareness tests to detect heat-based images for 1d5 hours. Overuse though dims eyesight, and users will require excessive light to see properly. If used more than once per day a Difficult (-10) Toughness Test is required to inflict -20 to all vision-based tests for that day.
+Despite the name, this drug doesn’t change eye colour. It gets it’s name from the Ogryn of Karrik, who some say, have the ability to see the heat of tanks from miles away. The drug does allow the user to see slightly more into the infra-red spectrum than normal humans. They are able to detect heat signatures from departed vehicles for example or notice which door a suspect is hiding behind. Users gain +20 to [Awareness](../skills/awareness-skill.md) tests to detect heat-based images for 1d5 hours. Overuse though dims eyesight, and users will require excessive light to see properly. If used more than once per day a Difficult (-10) Toughness Test is required to inflict -20 to all vision-based tests for that day.
 
 _Source: DH1 Book of Judgement, p. 71_
 
@@ -954,7 +954,7 @@ _Source: BC Tome of Excess, p. 42_
 
 ### Description
 
-Prized by those who tend to the sick and wounded, the medicus ministorum is a superb medikit containing some of the finest medicae supplies the Imperium can offer. An Explorer using a medicus ministorum scores an additional 2 Degrees of Success on successful Medicae Tests and reduces his Degrees of Failure on failed Medicae Tests by 2 (to a minimum of a failed Test with 0 Degrees of Failure).
+Prized by those who tend to the sick and wounded, the medicus ministorum is a superb medikit containing some of the finest medicae supplies the Imperium can offer. An Explorer using a medicus ministorum scores an additional 2 Degrees of Success on successful [Medicae](../skills/medicae-skill.md) Tests and reduces his Degrees of Failure on failed Medicae Tests by 2 (to a minimum of a failed Test with 0 Degrees of Failure).
 
 _Source: RT Faith and Coin, p. 97_
 
@@ -966,7 +966,7 @@ _Source: RT Faith and Coin, p. 97_
 
 ### Description
 
-A practical item for vessels with no properly trained medicae support, these kits can be used by almost anyone. Each contains essential items such as sythetic skin spray, counterseptics, cast spray, toxin wands, and more, all with easy to follow instructions and built-in cogitators for diagnostic advice. This item grants a +20 bonus to Medicae skill Tests and can be used even if user does not have the skill.
+A practical item for vessels with no properly trained medicae support, these kits can be used by almost anyone. Each contains essential items such as sythetic skin spray, counterseptics, cast spray, toxin wands, and more, all with easy to follow instructions and built-in cogitators for diagnostic advice. This item grants a +20 bonus to [Medicae](../skills/medicae-skill.md) skill Tests and can be used even if user does not have the skill.
 
 _Source: RT Core Rulebook, p. 143_
 
@@ -1003,13 +1003,13 @@ _Source: RT The Soul Reaver, p. 117_
 
 ### Description
 
-The tool of an Apothecary’s trade, a narthecium contains implements specially designed for Space Marine physiology and for performing first aid without having to remove the patient’s power armour. It also comprises various counterseptics, skin patches, transfusions and other compounds engineered for the Space Marines’ physiology, and several stasis tubes for storing recovered gene-seed. A narthecium grants a +20 Bonus to Medicae Tests made on a Space Marine patient. It also raises the Threshold at which the patient is considered Lightly Damaged to 3 times his Toughness Bonus, and doubles the amount of damage healed by first aid. A narthecium also holds ten doses of any one drug. The drug must be acquired separately.
+The tool of an Apothecary’s trade, a narthecium contains implements specially designed for Space Marine physiology and for performing first aid without having to remove the patient’s power armour. It also comprises various counterseptics, skin patches, transfusions and other compounds engineered for the Space Marines’ physiology, and several stasis tubes for storing recovered gene-seed. A narthecium grants a +20 Bonus to [Medicae](../skills/medicae-skill.md) Tests made on a Space Marine patient. It also raises the Threshold at which the patient is considered Lightly Damaged to 3 times his Toughness Bonus, and doubles the amount of damage healed by first aid. A narthecium also holds ten doses of any one drug. The drug must be acquired separately.
 
 _Source: DW Core Rulebook, p. 174_
 
 #### Only War
 
-A sophisticated wrist-mounted medi-pack, a narthecium includes three auto-injectors and a powerful, diamantinetipped saw for cutting through armour to provide emergency treatment to a wounded Guardsman. Consequently, narthecium are typically reserved for very well-supplied regiments, or medics attendant to an officer and his command squad. As well as providing all the benefits of a [Good-Craftsmanship](../qualities/craftsmanship.md) medi-pack, the user of a narthecium may administer a dose of a drug from one of the auto-injectors as a Free Action, when done in conjunction with a Medicae Test. Each auto-injector can be used to store a different type of drug. Though not authorised for such use, a narthecium may be used in melee with the profile of a chain knife (see page 116 with the [Unwieldy](../qualities/unwieldy-quality.md) Quality.
+A sophisticated wrist-mounted medi-pack, a narthecium includes three auto-injectors and a powerful, diamantinetipped saw for cutting through armour to provide emergency treatment to a wounded Guardsman. Consequently, narthecium are typically reserved for very well-supplied regiments, or medics attendant to an officer and his command squad. As well as providing all the benefits of a [Good-Craftsmanship](../qualities/craftsmanship.md) medi-pack, the user of a narthecium may administer a dose of a drug from one of the auto-injectors as a Free Action, when done in conjunction with a [Medicae](../skills/medicae-skill.md) Test. Each auto-injector can be used to store a different type of drug. Though not authorised for such use, a narthecium may be used in melee with the profile of a chain knife (see page 116 with the [Unwieldy](../qualities/unwieldy-quality.md) Quality.
 
 _Source: OW Hammer of the Emperor, p. 126_
 
@@ -1090,7 +1090,7 @@ _Source: DH2 Core Rulebook, p. 174_
 
 ### Description
 
-The same chemical is found in most Astartes power armour injectors and allows a character to ignore Critical Effects for 1d10 Rounds. Additional doses are often carried in nartheciums, and may also be used in the Sacraments of Renewal to refill power armour injectors with a Routine (+10) Tech-Use Test.
+The same chemical is found in most Astartes power armour injectors and allows a character to ignore Critical Effects for 1d10 Rounds. Additional doses are often carried in nartheciums, and may also be used in the Sacraments of Renewal to refill power armour injectors with a Routine (+10) [Tech-Use](../skills/tech-use-skill.md) Test.
 
 _Source: DW Core Rulebook, p. 174_
 
@@ -1102,7 +1102,7 @@ _Source: DW Core Rulebook, p. 174_
 
 ### Description
 
-This highly potent medicinal compound serves to greatly enhance resistance to most forms of toxins, contaminations, micro-parasites and infection for a period of hours after its application, although repeated use can cause physiological damage. Panimune is found in the med-kits of many enforcer squads, tech-priests and other parties wishing to descend into the underhive or travel through hazard zones. The dose is usually applied by pressure-hypo directly to the neck and provides a +30 bonus on Toughness Tests made to resist toxins and diseases. As well, this bonus also applies to all Carouse Tests. The effects of a single dose lasts 1d5+1 hours. After the dose expires, the subject becomes Fatigued until he rests. The subject may immediately re-dose himself (which also negates the Fatigue), but each time this is done without a period of 8 hours rest, he must pass a Toughness Test or take a –10 penalty on Strength and Toughness Tests for 1 hour and permanently reduce Willpower by 1d5.
+This highly potent medicinal compound serves to greatly enhance resistance to most forms of toxins, contaminations, micro-parasites and infection for a period of hours after its application, although repeated use can cause physiological damage. Panimune is found in the med-kits of many enforcer squads, tech-priests and other parties wishing to descend into the underhive or travel through hazard zones. The dose is usually applied by pressure-hypo directly to the neck and provides a +30 bonus on Toughness Tests made to resist toxins and diseases. As well, this bonus also applies to all [Carouse](../skills/carouse-skill.md) Tests. The effects of a single dose lasts 1d5+1 hours. After the dose expires, the subject becomes Fatigued until he rests. The subject may immediately re-dose himself (which also negates the Fatigue), but each time this is done without a period of 8 hours rest, he must pass a Toughness Test or take a –10 penalty on Strength and Toughness Tests for 1 hour and permanently reduce Willpower by 1d5.
 
 _Source: DH1 The Inquisitor's Handbook, p. 131 (described under “Panimune”)_
 
@@ -1138,7 +1138,7 @@ _Source: BC Core Rulebook, p. 184_
 
 ### Description
 
-“Wot can yer do with it? Ha! Easier to figure out wot yer can’t do with it, eh?” — Hrobe Dolson, Polygum Harvester. A remarkable substance discovered by accident within the wide verdant forests of Ganf Magna, polygum was stumbled upon several centuries ago by a group of frontier farmers in the midst of an engagement with a large tribe of the feral Orks that continue to infest their planet in present times. Their weapons’ fire had opened up the boles of a number of ancient trees, which proceeded to exude a thick sap. In between bouts of combat, one of the farmers observed that wherever the sap had blended with the dust of the dark purple lichen that covered the tree, it had ceased to flow. He soon discovered that the resulting matter had somewhat the consistency of rubber, but that it could be stretched and readily retained whatever shapes it was formed into. At first a useful curiosity, polygum drew even more positive attention when analysis indicated that it had substantive antibacterial properties, presumably due to its lichen component. Polygum can, and has, been used to form countess items, though tarps, ponchos and makeshift slings are the most prevalent. It readily serves as a weather sealant and a few techpriests have been known to bless polygum in order to employ it as a suitable makeshift repair substance for holding machine parts together. An individual with the Medicae skill can employ a ball of polygum to automatically staunch a bleeding wound without a Test and it also serves as an excellent dressing. however, such use causes the polygum to crumble soon after. Polygum is now used throughout the sector, though its rarity makes it costly. It is one of Ganf Magna’s sole exports and it is sent forth in small, cylindrical, carved wood containers.
+“Wot can yer do with it? Ha! Easier to figure out wot yer can’t do with it, eh?” — Hrobe Dolson, Polygum Harvester. A remarkable substance discovered by accident within the wide verdant forests of Ganf Magna, polygum was stumbled upon several centuries ago by a group of frontier farmers in the midst of an engagement with a large tribe of the feral Orks that continue to infest their planet in present times. Their weapons’ fire had opened up the boles of a number of ancient trees, which proceeded to exude a thick sap. In between bouts of combat, one of the farmers observed that wherever the sap had blended with the dust of the dark purple lichen that covered the tree, it had ceased to flow. He soon discovered that the resulting matter had somewhat the consistency of rubber, but that it could be stretched and readily retained whatever shapes it was formed into. At first a useful curiosity, polygum drew even more positive attention when analysis indicated that it had substantive antibacterial properties, presumably due to its lichen component. Polygum can, and has, been used to form countess items, though tarps, ponchos and makeshift slings are the most prevalent. It readily serves as a weather sealant and a few techpriests have been known to bless polygum in order to employ it as a suitable makeshift repair substance for holding machine parts together. An individual with the [Medicae](../skills/medicae-skill.md) skill can employ a ball of polygum to automatically staunch a bleeding wound without a Test and it also serves as an excellent dressing. however, such use causes the polygum to crumble soon after. Polygum is now used throughout the sector, though its rarity makes it costly. It is one of Ganf Magna’s sole exports and it is sent forth in small, cylindrical, carved wood containers.
 
 _Source: DH1 The Inquisitor's Handbook, p. 155_
 
@@ -1445,7 +1445,7 @@ _Source: BC Core Rulebook, p. 184_
 
 ### Description
 
-This drug is an unexpected by-product of the polluted effluvient dumped by the forges on Synford. Scavengers found pools of the oily liquid, and discovered that drinking it lessened some of their normally foul body odours. The hives of Clove refined the liquid to create Scav-Glysten, which is injected for maximum effectiveness. Once in the bloodstream it moves to the pores, altering sweat glands and other natural processes from emitting any scents, pheromones, or anything else that could be used for tracking. After repeated doses the user’s eyes will take on an unnatural appearance like an oil film, with rainbow patterns across the cornea. Scav-Glysten use imposes a -30 to any tracking attempts to detect the user via scent for 1d10 hours. They also gain the Concealment and Shadowing skills when attempting to hide from or track animals.
+This drug is an unexpected by-product of the polluted effluvient dumped by the forges on Synford. Scavengers found pools of the oily liquid, and discovered that drinking it lessened some of their normally foul body odours. The hives of Clove refined the liquid to create Scav-Glysten, which is injected for maximum effectiveness. Once in the bloodstream it moves to the pores, altering sweat glands and other natural processes from emitting any scents, pheromones, or anything else that could be used for tracking. After repeated doses the user’s eyes will take on an unnatural appearance like an oil film, with rainbow patterns across the cornea. Scav-Glysten use imposes a -30 to any tracking attempts to detect the user via scent for 1d10 hours. They also gain the [Concealment](../skills/concealment-skill.md) and [Shadowing](../skills/shadowing-skill.md) skills when attempting to hide from or track animals.
 
 _Source: DH1 Book of Judgement, p. 72_
 
@@ -1552,7 +1552,7 @@ _Source: DH2 Core Rulebook, p. 175_
 
 ### Description
 
-An unusual and powerful drug to say the least, somna is a synthesised extract taken from the pollen of the Nephyis Orchid of Iocanthos. In its refined form, it is capable of producing a powerful coma-like effect in the subject, shutting down the metabolism and life processes, almost to the verge of death, and plunging the mind into a bottomless oblivion beyond the deepest sleep. The subject of somna appears to all but the most probing medical examination to be dead and can survive in this state for days or weeks without food or water and with almost no air. Aside from its medical uses, somna has been put to numerous nefarious purposes in the past from kidnapping, feigning death to evade capture and even as a particularly cruel murder weapon (with the victim waking up to find themselves buried alive.) In recent years, the more vicious narco-gangs of the Sibillan underhive have also used heavily adulterated somna to create “spiral black”, a highly potent and extremely dangerous variant of obscura. Safely using somna, (the exact dosage must be calculated for each subject), requires a successful Difficult (–10) Medicae Test. A failed Test leads to unpredictable results, such that a failure by four degrees or more results in death. A successful Test places the subject into a deathlike trance for a period of time between one to ten days. The subject can be roused before this predetermined time by applying a stimm directly to the heart, but this is risky, and the subject must succeed on a Toughness Test or die from cardiac arrest.
+An unusual and powerful drug to say the least, somna is a synthesised extract taken from the pollen of the Nephyis Orchid of Iocanthos. In its refined form, it is capable of producing a powerful coma-like effect in the subject, shutting down the metabolism and life processes, almost to the verge of death, and plunging the mind into a bottomless oblivion beyond the deepest sleep. The subject of somna appears to all but the most probing medical examination to be dead and can survive in this state for days or weeks without food or water and with almost no air. Aside from its medical uses, somna has been put to numerous nefarious purposes in the past from kidnapping, feigning death to evade capture and even as a particularly cruel murder weapon (with the victim waking up to find themselves buried alive.) In recent years, the more vicious narco-gangs of the Sibillan underhive have also used heavily adulterated somna to create “spiral black”, a highly potent and extremely dangerous variant of obscura. Safely using somna, (the exact dosage must be calculated for each subject), requires a successful Difficult (–10) [Medicae](../skills/medicae-skill.md) Test. A failed Test leads to unpredictable results, such that a failure by four degrees or more results in death. A successful Test places the subject into a deathlike trance for a period of time between one to ten days. The subject can be roused before this predetermined time by applying a stimm directly to the heart, but this is risky, and the subject must succeed on a Toughness Test or die from cardiac arrest.
 
 _Source: DH1 The Inquisitor's Handbook, p. 131_
 
@@ -1576,7 +1576,7 @@ _Source: RT The Soul Reaver, p. 118_
 
 ### Description
 
-Another deadly substance from Burnscour, the sap of the Spinebark tree is an extremely potent neurotoxin. The Spinebark tree, from which this sap exudes, proceeds to grow over and consume the paralysed, still-living victim. A contact poison, Spinebark Sap must be handled extremely carefully: it takes a Difficult (–10) Chem-Use Test to successfully apply it to a weapon, load it into a dispenser or otherwise handle a dose of Spinebark Sap. Failure means that the character has been exposed to the poison and must test to resist its effects. A creature exposed to Spinebark Sap must pass a Hard (–20) Toughness Test or suffer 1d10 Strength damage, plus an additional 1d10 Strength damage for every degree of failure.
+Another deadly substance from Burnscour, the sap of the Spinebark tree is an extremely potent neurotoxin. The Spinebark tree, from which this sap exudes, proceeds to grow over and consume the paralysed, still-living victim. A contact poison, Spinebark Sap must be handled extremely carefully: it takes a Difficult (–10) [Chem-Use](../skills/chem-use-skill.md) Test to successfully apply it to a weapon, load it into a dispenser or otherwise handle a dose of Spinebark Sap. Failure means that the character has been exposed to the poison and must test to resist its effects. A creature exposed to Spinebark Sap must pass a Hard (–20) Toughness Test or suffer 1d10 Strength damage, plus an additional 1d10 Strength damage for every degree of failure.
 
 _Source: RT Hostile Acquisitions, p. 68 (described under “Spinebark Sap (Poison)”)_
 
@@ -1772,7 +1772,7 @@ _Source: RT Hostile Acquisitions, p. 68_
 
 ### Description
 
-Easy to use by untrained personnel, toxin wands work to detect poisons and recommend counter-agents and immunisers. A character can use a toxin wand to determine whether or not someone has been poisoned or not by succeeding at a Challenging (+0) Perception Test or a Routine (+20) Medicae Test. Success by two or more degrees also grants enough information to identify an antidote (if one exists).
+Easy to use by untrained personnel, toxin wands work to detect poisons and recommend counter-agents and immunisers. A character can use a toxin wand to determine whether or not someone has been poisoned or not by succeeding at a Challenging (+0) Perception Test or a Routine (+20) [Medicae](../skills/medicae-skill.md) Test. Success by two or more degrees also grants enough information to identify an antidote (if one exists).
 
 _Source: DH1 The Inquisitor's Handbook, p. 185_
 

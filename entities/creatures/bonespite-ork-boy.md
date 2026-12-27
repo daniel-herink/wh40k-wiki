@@ -3,7 +3,7 @@ title: "Bonespite Ork Boy"
 slug: bonespite-ork-boy
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [ow]
 tags: [creature, orks, line-ow]
 sources:
@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 8
 
-**Skills:** Intimidate (S)
+**Skills:** [Intimidate](../skills/intimidate-skill.md) (S)
 
 **Weapons:** Slugga and Choppa, or Shoota, or Big Shoota
 

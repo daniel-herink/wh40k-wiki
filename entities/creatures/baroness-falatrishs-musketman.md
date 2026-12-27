@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 10
 
-**Skills:** Awareness (Per), Carouse (T), Common Lore (Acreage) (Int), Speak Language (Low Gothic) (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Carouse](../skills/carouse-skill.md) (T), [Common Lore](../skills/common-lore-skill.md) (Acreage) (Int), [Speak Language](../skills/speak-language-skill.md) (Low Gothic) (Int)
 
 **Talents:** [Basic Weapon Training](../talents/basic-weapon-training.md) (Primitive), [Melee Weapon Training](../talents/melee-weapon-training.md) (Primitive), [Pistol Training](../talents/pistol-training.md) (Primitive)
 

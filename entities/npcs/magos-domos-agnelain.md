@@ -3,7 +3,7 @@ title: "Magos Domos Agnelain"
 slug: magos-domos-agnelain
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [rt]
 tags: [npc, people-of-the-imperium, line-rt]
 sources:
@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 3
 
-**Skills:** Common Lore (Machine Cult) (Int) +10, Common Lore (Tech) (Int) +10, Evaluate (Int) +10, Forbidden Lore (Archeotech) (Int) +20, Forbidden Lore (Adeptus Mechanicus) (Int) +10, Literacy (Int) +10, Logic (Int) +10, Medicae (Int), Speak Language (Low Gothic) (Int), Speak Language (Techna-Lingua) (Int) +20, Tech-Use (Int) +20, Trade (Technomat) (Int) +10
+**Skills:** [Common Lore](../skills/common-lore-skill.md) (Machine Cult) (Int) +10, [Common Lore](../skills/common-lore-skill.md) (Tech) (Int) +10, [Evaluate](../skills/evaluate-skill.md) (Int) +10, [Forbidden Lore](../skills/forbidden-lore-skill.md) (Archeotech) (Int) +20, [Forbidden Lore](../skills/forbidden-lore-skill.md) (Adeptus Mechanicus) (Int) +10, [Literacy](../skills/literacy-skill.md) (Int) +10, [Logic](../skills/logic-skill.md) (Int) +10, [Medicae](../skills/medicae-skill.md) (Int), [Speak Language](../skills/speak-language-skill.md) (Low Gothic) (Int), [Speak Language](../skills/speak-language-skill.md) (Techna-Lingua) (Int) +20, [Tech-Use](../skills/tech-use-skill.md) (Int) +20, [Trade](../skills/trade-skill.md) (Technomat) (Int) +10
 
 **Talents:** [Autosanguine](../talents/autosanguine.md), [Basic Weapon Training](../talents/basic-weapon-training.md) (Universal), [Binary Chatter](../talents/binary-chatter.md), [Chem Geld](../talents/chem-geld.md), Crippled in Mind and Body, [Electrical Succour](../talents/electrical-succour.md), [Electrograft Use](../talents/electro-graft-use.md), [Feedback Screech](../talents/feedback-screech.md), [Ferric Lure](../talents/ferric-lure.md), [Jaded](../talents/jaded.md), [Logis Implant](../talents/logis-implant.md), [Luminen Blast](../talents/luminen-blast.md), [Luminen Charge](../talents/luminen-charge.md), [Mechadendrite Use](../talents/mechadendrite-use.md) (Utility), [Melee Weapon Training](../talents/melee-weapon-training.md) (Universal), [Orthoproxy](../talents/orthoproxy.md), [The Flesh is Weak](../talents/the-flesh-is-weak.md) (3), [Total Recall](../talents/total-recall.md)
 

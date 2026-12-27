@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 3
 
-**Skills:** Dodge (Ag), Stealth (Ag)
+**Skills:** [Dodge](../skills/dodge-skill.md) (Ag), [Stealth](../skills/stealth-skill.md) (Ag)
 
 **Talents:** [Frenzy](../talents/frenzy.md), [Furious Assault](../talents/furious-assault.md), [Lightning Attack](../talents/lightning-attack.md), [Lightning Reflexes](../talents/lightning-reflexes.md), [Step Aside](../talents/step-aside.md), [Swift Attack](../talents/swift-attack.md)
 

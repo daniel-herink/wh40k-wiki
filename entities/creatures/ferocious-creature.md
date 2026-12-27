@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 12
 
-**Skills:** Awareness (Per) +10, Silent Move (Ag) +10, Swim (S), Tracking (Int) +10
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +10, [Silent Move](../skills/silent-move-skill.md) (Ag) +10, [Swim](../skills/swim-skill.md) (S), [Tracking](../skills/tracking-skill.md) (Int) +10
 
 **Talents:** [Sprint](../talents/sprint.md)
 

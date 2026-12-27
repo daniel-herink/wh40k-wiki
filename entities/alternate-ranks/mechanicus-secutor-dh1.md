@@ -3,7 +3,7 @@ title: "Mechanicus Secutor (DH1)"
 slug: mechanicus-secutor-dh1
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh1]
 tags: [alternate-rank, line-dh1]
 sources:
@@ -36,18 +36,18 @@ Talents and traits introduced here: [Machinator Array](../talents/machinator-arr
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Command | 100 | Skill | — |
-| Common Lore (Machine Cult) +20 | 100 | Skill | Common Lore (Machine Cult) +10 |
-| Common Lore (War) | 100 | Skill | — |
-| Common Lore (War) +10 | 100 | Skill | Common Lore (War) |
-| Ciphers (Myrmidon) | 100 | Skill | — |
-| Ciphers (Myrmidon) +10 | 100 | Skill | Ciphers (Myrmidon) |
-| Demolition +10 | 100 | Skill | Demolition |
-| Drive (Hover Vehicle) +10 | 100 | Skill | Drive (Hover Vehicle) |
-| Drive (Walker) +20 | 100 | Skill | Drive (Walker) +10 |
-| Intimidate | 100 | Skill | — |
-| Navigation (Surface) | 100 | Skill | — |
-| Pilot (Military Craft) | 100 | Skill | — |
+| [Command](../skills/command-skill.md) | 100 | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) (Machine Cult) +20 | 100 | Skill | Common Lore (Machine Cult) +10 |
+| [Common Lore](../skills/common-lore-skill.md) (War) | 100 | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) (War) +10 | 100 | Skill | Common Lore (War) |
+| [Ciphers](../skills/ciphers-skill.md) (Myrmidon) | 100 | Skill | — |
+| [Ciphers](../skills/ciphers-skill.md) (Myrmidon) +10 | 100 | Skill | Ciphers (Myrmidon) |
+| [Demolition](../skills/demolition-skill.md) +10 | 100 | Skill | Demolition |
+| [Drive](../skills/drive-skill.md) (Hover Vehicle) +10 | 100 | Skill | Drive (Hover Vehicle) |
+| [Drive](../skills/drive-skill.md) (Walker) +20 | 100 | Skill | Drive (Walker) +10 |
+| [Intimidate](../skills/intimidate-skill.md) | 100 | Skill | — |
+| [Navigation](../skills/navigation-skill.md) (Surface) | 100 | Skill | — |
+| [Pilot](../skills/pilot-skill.md) (Military Craft) | 100 | Skill | — |
 | [Ambidextrous](../talents/ambidextrous.md) | 100 | Talent | Ag 30 |
 | [Basic Weapon Training (Bolt)](../talents/basic-weapon-training.md) | 100 | Talent | — |
 | [Basic Weapon Training (Flame)](../talents/basic-weapon-training.md) | 100 | Talent | — |
@@ -67,11 +67,11 @@ Talents and traits introduced here: [Machinator Array](../talents/machinator-arr
 | [Sound Constitution](../talents/sound-constitution.md) | 100 | Talent | — |
 | [Sound Constitution](../talents/sound-constitution.md) | 100 | Talent | — |
 | [Total Recall](../talents/total-recall.md) | 100 | Talent | Int 30 |
-| Awareness | 200 | Skill | — |
-| Ciphers (Myrmidon) +20 | 200 | Skill | Ciphers (Myrmidon) +10 |
-| Command +10 | 200 | Skill | Command |
-| Common Lore (Imperial Guard) | 200 | Skill | — |
-| Secret Tongue (Acolyte) +10 | 200 | Skill | Secret Tongue (Acolyte) |
+| [Awareness](../skills/awareness-skill.md) | 200 | Skill | — |
+| [Ciphers](../skills/ciphers-skill.md) (Myrmidon) +20 | 200 | Skill | Ciphers (Myrmidon) +10 |
+| [Command](../skills/command-skill.md) +10 | 200 | Skill | Command |
+| [Common Lore](../skills/common-lore-skill.md) (Imperial Guard) | 200 | Skill | — |
+| [Secret Tongue](../skills/secret-tongue-skill.md) (Acolyte) +10 | 200 | Skill | Secret Tongue (Acolyte) |
 | [Bulging Biceps](../talents/bulging-biceps.md) | 200 | Talent | S 45 |
 | [Exotic Weapon Training (Breacher)](../talents/exotic-weapon-training.md) | 200 | Talent | — |
 | [Exotic Weapon Training (Shock Blaster)](../talents/exotic-weapon-training.md) | 200 | Talent | — |
@@ -87,9 +87,9 @@ Talents and traits introduced here: [Machinator Array](../talents/machinator-arr
 | [Sound Constitution](../talents/sound-constitution.md) | 200 | Talent | — |
 | [Two Weapon Wielder (Ballistic)](../talents/two-weapon-wielder.md) | 200 | Talent | BS 35, Ag 35 |
 | [Two Weapon Wielder (Melee)](../talents/two-weapon-wielder.md) | 200 | Talent | WS 35, Ag 35 |
-| Forbidden Lore (Archeotech) | 300 | Skill | — |
-| Forbidden Lore (Xenos) | 300 | Skill | — |
-| Forbidden Lore (Warp) | 300 | Skill | — |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Archeotech) | 300 | Skill | — |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Xenos) | 300 | Skill | — |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Warp) | 300 | Skill | — |
 | [Die Hard](../talents/die-hard.md) | 300 | Talent | WP 40 |
 | [Exotic Weapon Training (Graviton Gun)](../talents/exotic-weapon-training.md) | 300 | Talent | — |
 | [Exotic Weapon Training (Needle Pistol)](../talents/exotic-weapon-training.md) | 300 | Talent | — |

@@ -25,7 +25,7 @@ sources:
 
 **Wounds:** 15
 
-**Skills:** Awareness (Per), Common Lore (Underworld) (Int), Interrogation (WP) +10, Scholastic Lore (Judgement) (Int) +10, Scrutiny (Per), Speak Language (Low Gothic) (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Common Lore](../skills/common-lore-skill.md) (Underworld) (Int), [Interrogation](../skills/interrogation-skill.md) (WP) +10, [Scholastic Lore](../skills/scholastic-lore-skill.md) (Judgement) (Int) +10, [Scrutiny](../skills/scrutiny-skill.md) (Per), [Speak Language](../skills/speak-language-skill.md) (Low Gothic) (Int)
 
 **Talents:** [Basic Weapon Training](../talents/basic-weapon-training.md) (Bolt, SP), [Disarm](../talents/disarm.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Shock), [Pistol Training](../talents/pistol-training.md) (Bolt, SP), [Takedown](../talents/takedown.md)
 

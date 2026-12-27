@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 15 per flock
 
-**Skills:** Awareness (Per) +20, Dodge (Ag) +10
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +20, [Dodge](../skills/dodge-skill.md) (Ag) +10
 
 **Talents:** None
 

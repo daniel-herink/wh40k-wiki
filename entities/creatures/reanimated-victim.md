@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 10
 
-**Skills:** Awareness (Per)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per)
 
 **Talents:** [Double Team](../talents/double-team.md), Enhanced Senses (Smell), [Fearless](../talents/fearless.md)
 

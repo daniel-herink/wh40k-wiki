@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 15
 
-**Skills:** Awareness (Per) +10
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +10
 
 **Talents:** [Berserk Charge](../talents/berserk-charge.md), [Crushing Blow](../talents/crushing-blow.md), [Fearless](../talents/fearless.md), [Heightened Senses](../talents/heightened-senses.md) (Vision)
 

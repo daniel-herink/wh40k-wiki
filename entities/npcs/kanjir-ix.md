@@ -30,7 +30,7 @@ sources:
 
 **Armour:** 1 on all locations, total defence 8
 
-**Skills:** Athletics (S) +10
+**Skills:** [Athletics](../skills/athletics-skill.md) (S) +10
 
 **Talents:** [Iron Jaw](../talents/iron-jaw.md)
 
@@ -58,7 +58,7 @@ When the explorer awoke, he was no longer human, but something more. The alien c
 
 ### the Infected
 
-Whenever one of the Infected inflicts Critical damage on a character with a melee attack, the injured character must make an immediate Challenging (+0) Toughness test to prevent the alien mentality from taking over his body. If rhe character fails, he suffers 1d10 points of Toughness and Intelligence damage per day. Any character may spend several hours to make a Very Hard (–30) Medicae test to thwart this biomechanical invasion. If the character succeeds, the infection is excised. If the character fails, the infection remains, but the character may attempt the treatment again. If the character fails with three or more degrees of failure, the infection has reached an incurable state; the limb that suffered the Critical damage must be amputated for the patient to be cured.
+Whenever one of the Infected inflicts Critical damage on a character with a melee attack, the injured character must make an immediate Challenging (+0) Toughness test to prevent the alien mentality from taking over his body. If rhe character fails, he suffers 1d10 points of Toughness and Intelligence damage per day. Any character may spend several hours to make a Very Hard (–30) [Medicae](../skills/medicae-skill.md) test to thwart this biomechanical invasion. If the character succeeds, the infection is excised. If the character fails, the infection remains, but the character may attempt the treatment again. If the character fails with three or more degrees of failure, the infection has reached an incurable state; the limb that suffered the Critical damage must be amputated for the patient to be cured.
 
 If either characteristic reaches zero, the tainted character lapses into a coma for 1d5 hours. Once he awakens, he is now under the control of the alien consciousness, and can now infect others in the same manner. Before the infected hunter could begin his new task, the constant geological activity on the planet caused a collapse of a nearby tunnel system, trapping him inside. This only increased the alien’s madness, as it fought frantically to free itself. Now, after many long years, the creature has managed to find its way out of the collapsed area, and it is ready to begin its mission. Before it can proceed to the surface, there is something located deeper into the ruins that the alien must discover. With only flashes of memory and fragments of knowledge to go on, it moves slowly downwards, desperately searching for this lost item. Once it has this key component, it can then fully begin the process of reclamation.
 

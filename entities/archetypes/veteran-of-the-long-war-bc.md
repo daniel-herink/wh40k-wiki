@@ -3,7 +3,7 @@ title: "Veteran of the Long War (BC)"
 slug: veteran-of-the-long-war-bc
 type: bc-archetype
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [bc]
 tags: [archetype, line-bc]
 sources:
@@ -23,7 +23,7 @@ Black Crusade [archetype](archetypes.md).
 
 **Characteristic Bonus:** +5 Willpower, +5 Weapon Skill or Ballistic Skill, +15 Corruption Points, and +10 Infamy
 
-**Starting Skills:** Awareness +10, Charm or Deceive or Intimidation +10, Common Lore (Any One), Dodge +10 or Parry +10, Forbidden Lore (The Inquisition) or (Codex Astartes) or (Mutants) or (Heresy), Forbidden Lore (Warp) or (Psykers) or (Daemonology) or (Pirates), Intimidation, Scholastic Lore (Tactica Imperialis), Survival or Command
+**Starting Skills:** [Awareness](../skills/awareness-skill.md) +10, [Charm](../skills/charm-skill.md) or [Deceive](../skills/deceive-skill.md) or [Intimidation](../skills/intimidate-skill.md) +10, [Common Lore](../skills/common-lore-skill.md) (Any One), [Dodge](../skills/dodge-skill.md) +10 or [Parry](../skills/parry-skill.md) +10, [Forbidden Lore](../skills/forbidden-lore-skill.md) (The Inquisition) or (Codex Astartes) or (Mutants) or (Heresy), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Warp) or (Psykers) or (Daemonology) or (Pirates), [Intimidation](../skills/intimidate-skill.md), [Scholastic Lore](../skills/scholastic-lore-skill.md) (Tactica Imperialis), [Survival](../skills/survival-skill.md) or [Command](../skills/command-skill.md)
 
 **Starting Talents:** [Air of Authority](../talents/air-of-authority.md) or [Disturbing Voice](../talents/disturbing-voice.md), [Ancient Warrior](../talents/ancient-warrior.md), [Enemy](../talents/enemy.md) (Adeptus Astartes), [Hatred](../talents/hatred.md) (Adeptus Astartes, Imperial Guard), [Jaded](../talents/jaded.md), [Peer](../talents/peer.md) (Traitor Legions, Warlords), [Rapid Reload](../talents/rapid-reload.md) or [Lightning Reflexes](../talents/lightning-reflexes.md), [Unshakeable Will](../talents/unshakeable-will.md)
 

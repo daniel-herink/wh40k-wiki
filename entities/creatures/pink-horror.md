@@ -3,7 +3,7 @@ title: "Pink Horror"
 slug: pink-horror
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw, bc]
 tags: [creature, daemons-of-tzeentch, line-dw, line-bc]
 sources:
@@ -37,7 +37,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Wounds:** 18
 
-**Skills:** Awareness (Per), Dodge (Ag), Psyniscience (Per), Speak Language (Any one)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Dodge](../skills/dodge-skill.md) (Ag), [Psyniscience](../skills/psyniscience-skill.md) (Per), [Speak Language](../skills/speak-language-skill.md) (Any one)
 
 **Talents:** [Fearless](../talents/fearless.md)
 
@@ -84,7 +84,7 @@ _Source: DW Mark of the Xenos, p. 112_
 
 **Total TB:** 8
 
-**Skills:** Awareness (Per), Dodge (Ag), Psyniscience (Per), Speak Language (Any one)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Dodge](../skills/dodge-skill.md) (Ag), [Psyniscience](../skills/psyniscience-skill.md) (Per), [Speak Language](../skills/speak-language-skill.md) (Any one)
 
 **Talents:** None
 

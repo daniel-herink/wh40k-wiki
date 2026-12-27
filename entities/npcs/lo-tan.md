@@ -25,7 +25,7 @@ sources:
 
 **Wounds:** 14
 
-**Skills:** Acrobatics (Ag) +20, Awareness (Per), Ciphers (Tenebrae Collegium) (Int) +10, Deceive (Fel) +10, Dodge (Ag) +20, Forbidden Lore (the Inquisition) (Int) +10, Forbidden Lore (Psykers) (Int) +10, Literacy (Int), Secret Tongue (Temple Calix) (Int), Secret Tongue (Tenebrae Collegium) (Int) +20
+**Skills:** [Acrobatics](../skills/acrobatics-skill.md) (Ag) +20, [Awareness](../skills/awareness-skill.md) (Per), [Ciphers](../skills/ciphers-skill.md) (Tenebrae Collegium) (Int) +10, [Deceive](../skills/deceive-skill.md) (Fel) +10, [Dodge](../skills/dodge-skill.md) (Ag) +20, [Forbidden Lore](../skills/forbidden-lore-skill.md) (the Inquisition) (Int) +10, [Forbidden Lore](../skills/forbidden-lore-skill.md) (Psykers) (Int) +10, [Literacy](../skills/literacy-skill.md) (Int), [Secret Tongue](../skills/secret-tongue-skill.md) (Temple Calix) (Int), [Secret Tongue](../skills/secret-tongue-skill.md) (Tenebrae Collegium) (Int) +20
 
 **Talents:** [Assassin’s Strike](../talents/assassin-strike.md), [Blademaster](../talents/blademaster.md), [Blind Fighting](../talents/blind-fighting.md), [Combat Master](../talents/combat-master.md), [Labyrinth Conditioning](../talents/labyrinth-conditioning.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Primitive, Power), [Pistol Training](../talents/pistol-training.md) (Las, SP), [Psy-Rating](../talents/psy-rating.md) 3, [Resistance](../talents/resistance.md) (Fear, Psychic Powers), [Sure Strike](../talents/sure-strike.md), [Strong Minded](../talents/strong-minded.md), [Swift Attack](../talents/swift-attack.md)
 
@@ -56,6 +56,6 @@ Made from the rarest materials and interlaced with psy-reactive and channelling 
 
 ### Labyrinth Conditioning
 
-The mind of an agent trained by the Tenebrae Collegium is a carefully constructed maze of shutouts and thought dams designed to thwart the attempts of others who would learn the agent’s secrets. The psyker character gains a +10 bonus on Deceive Tests when being questioned and to resist anyone using the Intimidate Skill on him. He also has a +10 bonus to Willpower to resist Interrogation and mind reading effects such as Mind Scan. In the case of a Psychic Power or effect, this bonus can be combined with bonuses to resist Psychic Powers from other Talents.
+The mind of an agent trained by the Tenebrae Collegium is a carefully constructed maze of shutouts and thought dams designed to thwart the attempts of others who would learn the agent’s secrets. The psyker character gains a +10 bonus on [Deceive](../skills/deceive-skill.md) Tests when being questioned and to resist anyone using the [Intimidate](../skills/intimidate-skill.md) Skill on him. He also has a +10 bonus to Willpower to resist Interrogation and mind reading effects such as Mind Scan. In the case of a Psychic Power or effect, this bonus can be combined with bonuses to resist Psychic Powers from other Talents.
 
 _Source: DH1 Haarlock's Legacy 2: Damned Cities, p. 63–64_

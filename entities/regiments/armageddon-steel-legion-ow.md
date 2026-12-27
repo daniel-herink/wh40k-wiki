@@ -22,7 +22,7 @@ Only War [regiment](regiments.md). The rules are those of the 808th Armageddon S
 
 **Characteristic Modifiers:** +3 Agility, +3 Fellowship.
 
-**Starting Skills:** Common Lore (Imperium), Deceive, Forbidden Lore (Orks), Linguistics (Low Gothic), Operate (Surface)
+**Starting Skills:** [Common Lore](../skills/common-lore-skill.md) (Imperium), [Deceive](../skills/deceive-skill.md), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Orks), [Linguistics](../skills/linguistics-skill.md) (Low Gothic), [Operate](../skills/operate-skill.md) (Surface)
 
 **Starting Talents:** [Hatred](../talents/hatred.md) (Orks), [Heightened Senses](../talents/heightened-senses.md) (Hearing) or [Paranoia](../talents/paranoia.md) or [Unremarkable](../talents/unremarkable.md), [Rapid Reload](../talents/rapid-reload.md), [Resistance](../talents/resistance.md) (Fear)
 
@@ -40,7 +40,7 @@ Armageddon is a cramped urban wasteland frequently ravaged by war, and its peopl
 
 ### Unused to the Open
 
-The people of Armageddon spend their lives in the shadows of massive spires and the confines of a place filled with structures and human habitation. Though this makes them experts at moving in the labyrinth of a hive, it often leaves them disoriented when in the open or in other divergent environments. While outside of an enclosed or artificial environment (such as a hive city, starship, or similar place), they suffer a –20 penalty to Navigate (Surface) Tests.
+The people of Armageddon spend their lives in the shadows of massive spires and the confines of a place filled with structures and human habitation. Though this makes them experts at moving in the labyrinth of a hive, it often leaves them disoriented when in the open or in other divergent environments. While outside of an enclosed or artificial environment (such as a hive city, starship, or similar place), they suffer a –20 penalty to [Navigate](../skills/navigate-skill.md) (Surface) Tests.
 
 ## How it was created
 

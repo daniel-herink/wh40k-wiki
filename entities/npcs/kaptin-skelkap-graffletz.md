@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 12
 
-**Skills:** Awareness (Per), Barter (Fel), Carouse (T) +10, Climb (S), Command (Fel) +10, Common Lore (Koronus Expanse, War) (Int), Intimidate (S) +20, Navigation (Stellar) (Int), Pilot (Flyers, Spacecraft) (Ag) +10, Speak Language (Low Gothic, Ork)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Barter](../skills/barter-skill.md) (Fel), [Carouse](../skills/carouse-skill.md) (T) +10, [Climb](../skills/climb-skill.md) (S), [Command](../skills/command-skill.md) (Fel) +10, [Common Lore](../skills/common-lore-skill.md) (Koronus Expanse, War) (Int), [Intimidate](../skills/intimidate-skill.md) (S) +20, [Navigation](../skills/navigation-skill.md) (Stellar) (Int), [Pilot](../skills/pilot-skill.md) (Flyers, Spacecraft) (Ag) +10, [Speak Language](../skills/speak-language-skill.md) (Low Gothic, Ork)
 
 **Talents:** [Air of Authority](../talents/air-of-authority.md), [Basic Weapon Training](../talents/basic-weapon-training.md) (Primitive, SP), [Berserk Charge](../talents/berserk-charge.md), [Bulging Biceps](../talents/bulging-biceps.md), [Combat Master](../talents/combat-master.md), [Crushing Blow](../talents/crushing-blow.md), Exotic Weapon Proficiency (Ork), [Fearless](../talents/fearless.md), [Furious Assault](../talents/furious-assault.md), [Hardy](../talents/hardy.md), [Into the Jaws of Hell](../talents/into-the-jaws-of-hell.md), [Iron Discipline](../talents/iron-discipline.md), [Iron Jaw](../talents/iron-jaw.md), [Lightning Attack](../talents/lightning-attack.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Chain, Primitive, Power), [Resistance](../talents/resistance.md) (Cold, Heat, Radiation), [Talented](../talents/talented.md) (Intimidate), [Swift Attack](../talents/swift-attack.md), [Touched by the Fates](../talents/touched-by-the-fates.md) (2), [True Grit](../talents/true-grit.md), [Two-Weapon Wielder](../talents/two-weapon-wielder.md) (Melee, Ranged), [Void Tactician](../talents/void-tactician.md)
 
@@ -44,7 +44,7 @@ sources:
 
 **Make it Work:** Unreliable Ork weapons are not considered Unreliable when wielded by an Ork.
 
-**Might Makes Right:** When dealing with other greenskins, an Ork may substitute the Intimidate Skill for the Command Skill.
+**Might Makes Right:** When dealing with other greenskins, an Ork may substitute the [Intimidate](../skills/intimidate-skill.md) Skill for the [Command](../skills/command-skill.md) Skill.
 
 **Mob Rule:** Orks receive a +10 to resist Fear and Pinning for each additional Ork within 10m.
 

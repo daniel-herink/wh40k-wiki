@@ -26,7 +26,7 @@ sources:
 
 **Wounds:** 5
 
-**Skills:** Awareness (Per) +20, Dodge (Ag) +10, Stealth (Ag) +20
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +20, [Dodge](../skills/dodge-skill.md) (Ag) +10, [Stealth](../skills/stealth-skill.md) (Ag) +20
 
 **Talents:** [Lightning Reflexes](../talents/lightning-reflexes.md)
 

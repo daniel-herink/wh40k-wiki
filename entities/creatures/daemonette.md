@@ -43,7 +43,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Wounds:** 15
 
-**Skills:** Acrobatics (Ag), Athletics (S), Awareness (Per), Dodge (Ag), Psyniscience (Per), Speak Language (any one) (Int)
+**Skills:** [Acrobatics](../skills/acrobatics-skill.md) (Ag), [Athletics](../skills/athletics-skill.md) (S), [Awareness](../skills/awareness-skill.md) (Per), [Dodge](../skills/dodge-skill.md) (Ag), [Psyniscience](../skills/psyniscience-skill.md) (Per), [Speak Language](../skills/speak-language-skill.md) (any one) (Int)
 
 **Talents:** [Heightened Senses](../talents/heightened-senses.md) (all), [Swift Attack](../talents/swift-attack.md)
 
@@ -81,7 +81,7 @@ _Source: DH1 Core Rulebook, p. 352_
 
 **Wounds:** 18
 
-**Skills:** Acrobatics (Ag), Athletics (S), Awareness (Per), Dodge (Ag), Psyniscience (Per)
+**Skills:** [Acrobatics](../skills/acrobatics-skill.md) (Ag), [Athletics](../skills/athletics-skill.md) (S), [Awareness](../skills/awareness-skill.md) (Per), [Dodge](../skills/dodge-skill.md) (Ag), [Psyniscience](../skills/psyniscience-skill.md) (Per)
 
 **Talents:** [Heightened Senses](../talents/heightened-senses.md) (All), [Swift Attack](../talents/swift-attack.md)
 
@@ -95,7 +95,7 @@ _The claws of a Daemonette double their Penetration if the Daemonette’s Weapon
 
 #### Special rules
 
-**Soporific Musk:** The tantalising allure of the Daemonette entrances and beguiles victims. Dodge Tests and Weapon Skill Tests to parry against attacks made by a Daemonette suffer a –10 penalty.
+**Soporific Musk:** The tantalising allure of the Daemonette entrances and beguiles victims. [Dodge](../skills/dodge-skill.md) Tests and Weapon Skill Tests to parry against attacks made by a Daemonette suffer a –10 penalty.
 
 **Daemonic Presence:** All enemies within 10 metres of a Daemonette suffer –10 penalty to Willpower Tests.
 
@@ -119,7 +119,7 @@ _Source: RT Warpstorm 3: Fallen Suns, p. 67_
 
 **Wounds:** 20
 
-**Skills:** Awareness (Per), Charm (Fel) +20, Dodge (Ag) +20, Psyniscience (Per), Speak Language (any one)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Charm](../skills/charm-skill.md) (Fel) +20, [Dodge](../skills/dodge-skill.md) (Ag) +20, [Psyniscience](../skills/psyniscience-skill.md) (Per), [Speak Language](../skills/speak-language-skill.md) (any one)
 
 **Talents:** [Fearless](../talents/fearless.md), [Lightning Attack](../talents/lightning-attack.md), [Lightning Reflexes](../talents/lightning-reflexes.md), [Sprint](../talents/sprint.md), [Step Aside](../talents/step-aside.md), [Swift Attack](../talents/swift-attack.md)
 
@@ -165,7 +165,7 @@ _Source: DW Mark of the Xenos, p. 111_
 
 **Total TB:** 8
 
-**Skills:** Acrobatics (Ag), Athletics (S), Awareness (Per), Dodge (Ag), Parry (WS), Psyniscience (Per)
+**Skills:** [Acrobatics](../skills/acrobatics-skill.md) (Ag), [Athletics](../skills/athletics-skill.md) (S), [Awareness](../skills/awareness-skill.md) (Per), [Dodge](../skills/dodge-skill.md) (Ag), [Parry](../skills/parry-skill.md) (WS), [Psyniscience](../skills/psyniscience-skill.md) (Per)
 
 **Talents:** [Heightened Senses](../talents/heightened-senses.md) (All), [Swift Attack](../talents/swift-attack.md)
 
@@ -179,7 +179,7 @@ _Source: DW Mark of the Xenos, p. 111_
 
 #### Special rules
 
-**Soporific Musk:** The tantalising allure of the Daemonette entrances and beguiles victims. Dodge and Parry Tests made against attacks made by a Daemonette suffer a –10 penalty.
+**Soporific Musk:** The tantalising allure of the Daemonette entrances and beguiles victims. [Dodge](../skills/dodge-skill.md) and [Parry](../skills/parry-skill.md) Tests made against attacks made by a Daemonette suffer a –10 penalty.
 
 **Daemonic Presence:** All enemies within 10 metres of a Daemonette suffer –10 penalty to Willpower Tests.
 
@@ -212,7 +212,7 @@ _Source: BC Core Rulebook, p. 354–355_
 | Armour | 2 | 4 | 4 | 4 | 4 | 4 |
 | Total defence | 10 | 12 | 12 | 12 | 12 | 12 |
 
-**Skills:** Acrobatics (Ag) +20, Deceive (Fel) +20, Dodge (Ag) +20, Parry (WS)
+**Skills:** [Acrobatics](../skills/acrobatics-skill.md) (Ag) +20, [Deceive](../skills/deceive-skill.md) (Fel) +20, [Dodge](../skills/dodge-skill.md) (Ag) +20, [Parry](../skills/parry-skill.md) (WS)
 
 **Talents:** [Step Aside](../talents/step-aside.md), [Swift Attack](../talents/swift-attack.md)
 

@@ -3,7 +3,7 @@ title: "Ordo Sicarius Initiate (DH1)"
 slug: ordo-sicarius-initiate-dh1
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh1]
 tags: [alternate-rank, line-dh1]
 sources:
@@ -33,18 +33,18 @@ Talents and traits introduced here: [Sicarius Tutoring](../talents/sicarius-tuto
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Ciphers (Underworld) | 100 | Skill | — |
-| Deceive | 100 | Skill | — |
-| Deceive +10 | 100 | Skill | Deceive |
-| Disguise | 100 | Skill | — |
-| Forbidden Lore (Officio Assassinorum) | 100 | Skill | — |
-| Forbidden Lore (Cults) | 100 | Skill | — |
-| Interrogation | 100 | Skill | — |
-| Concealment | 200 | Skill | — |
-| Forbidden Lore (Officio Assassinorum)+10 | 200 | Skill | Forbidden Lore (Officio Assasniorum) |
-| Forbidden Lore (Cults) +10 | 200 | Skill | Forbidden Lore (Cults) |
-| Inquiry | 200 | Skill | Inquiry |
-| Shadowing | 200 | Skill | Shadowing |
+| [Ciphers](../skills/ciphers-skill.md) (Underworld) | 100 | Skill | — |
+| [Deceive](../skills/deceive-skill.md) | 100 | Skill | — |
+| [Deceive](../skills/deceive-skill.md) +10 | 100 | Skill | Deceive |
+| [Disguise](../skills/disguise-skill.md) | 100 | Skill | — |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Officio Assassinorum) | 100 | Skill | — |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Cults) | 100 | Skill | — |
+| [Interrogation](../skills/interrogation-skill.md) | 100 | Skill | — |
+| [Concealment](../skills/concealment-skill.md) | 200 | Skill | — |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Officio Assassinorum)+10 | 200 | Skill | Forbidden Lore (Officio Assasniorum) |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Cults) +10 | 200 | Skill | Forbidden Lore (Cults) |
+| [Inquiry](../skills/inquiry-skill.md) | 200 | Skill | Inquiry |
+| [Shadowing](../skills/shadowing-skill.md) | 200 | Skill | Shadowing |
 | [Hip Shooting](../talents/hip-shooting.md) | 200 | Talent | BS 40, Ag 40 |
 | [Minor Psychic Power (x2)](../talents/minor-psychic-power.md) | 200 | Talent | — |
 | [Resistance (Fear)](../talents/resistance.md) | 200 | Talent | — |

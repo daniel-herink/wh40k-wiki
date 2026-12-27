@@ -3,7 +3,7 @@ title: "Ork Mekboy (RT)"
 slug: ork-mekboy-rt
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [rt]
 tags: [alternate-rank, line-rt]
 sources:
@@ -35,7 +35,7 @@ Ork Mekboyz are born, not made. On some level, every Mekboy has been one ever si
 
 **Alternate Rank:** Rank 4 or Higher (13,000 xp)
 
-**Other Requirements:** You must have an Intelligence of 30 or higher. In addition, you must be trained in the Tech-Use Skill, and have at least two Exotic Weapon Proficiency Talents.
+**Other Requirements:** You must have an Intelligence of 30 or higher. In addition, you must be trained in the [Tech-Use](../skills/tech-use-skill.md) Skill, and have at least two Exotic Weapon Proficiency Talents.
 
 Careers: [Ork Freebooter](../careers/ork-freebooter-rt.md).
 
@@ -45,26 +45,26 @@ Talents and traits introduced here: [Worky Gubbinz](../talents/worky-gubbinz.md)
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Barter +10 | 200 | Skill | Barter |
-| Common Lore (Orks) +20 | 200 | Skill | Common Lore (Orks) +10 |
-| Common Lore (War) +20 | 200 | Skill | Common Lore (War) +10 |
-| Demolition | 200 | Skill | — |
-| Demolition +10 | 200 | Skill | Demolition |
-| Demolition +20 | 200 | Skill | Demolition +10 |
-| Speak Language (Ork) +20 | 200 | Skill | Speak Language (Ork) +10 |
-| Tech-Use +10 | 200 | Skill | Tech-Use |
-| Tech-Use +20 | 200 | Skill | Tech-Use |
-| Trade (Armourer) | 200 | Skill | — |
-| Trade (Armourer) +10 | 200 | Skill | Trade (Armourer) |
-| Trade (Armourer) +20 | 200 | Skill | Trade (Armourer) +10 |
-| Trade (Shipwright) | 200 | Skill | — |
-| Trade (Shipwright) +10 | 200 | Skill | Trade (Shipwright) |
-| Trade (Shipwright) +20 | 200 | Skill | Trade (Shipwright) +10 |
+| [Barter](../skills/barter-skill.md) +10 | 200 | Skill | Barter |
+| [Common Lore](../skills/common-lore-skill.md) (Orks) +20 | 200 | Skill | Common Lore (Orks) +10 |
+| [Common Lore](../skills/common-lore-skill.md) (War) +20 | 200 | Skill | Common Lore (War) +10 |
+| [Demolition](../skills/demolition-skill.md) | 200 | Skill | — |
+| [Demolition](../skills/demolition-skill.md) +10 | 200 | Skill | Demolition |
+| [Demolition](../skills/demolition-skill.md) +20 | 200 | Skill | Demolition +10 |
+| [Speak Language](../skills/speak-language-skill.md) (Ork) +20 | 200 | Skill | Speak Language (Ork) +10 |
+| [Tech-Use](../skills/tech-use-skill.md) +10 | 200 | Skill | Tech-Use |
+| [Tech-Use](../skills/tech-use-skill.md) +20 | 200 | Skill | Tech-Use |
+| [Trade](../skills/trade-skill.md) (Armourer) | 200 | Skill | — |
+| [Trade](../skills/trade-skill.md) (Armourer) +10 | 200 | Skill | Trade (Armourer) |
+| [Trade](../skills/trade-skill.md) (Armourer) +20 | 200 | Skill | Trade (Armourer) +10 |
+| [Trade](../skills/trade-skill.md) (Shipwright) | 200 | Skill | — |
+| [Trade](../skills/trade-skill.md) (Shipwright) +10 | 200 | Skill | Trade (Shipwright) |
+| [Trade](../skills/trade-skill.md) (Shipwright) +20 | 200 | Skill | Trade (Shipwright) +10 |
 | [Light Sleeper](../talents/light-sleeper.md) | 200 | Talent | Per 30 |
 | [Sound Constitution (x2)](../talents/sound-constitution.md) | 200 | Talent | — |
 | [Technical Knock](../talents/technical-knock.md) | 200 | Talent | Int 30 |
-| Forbidden Lore (Xenos) +10 | 300 | Skill | Forbidden Lore (Xenos) |
-| Pilot (Flyer) | 300 | Skill | — |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Xenos) +10 | 300 | Skill | Forbidden Lore (Xenos) |
+| [Pilot](../skills/pilot-skill.md) (Flyer) | 300 | Skill | — |
 | [Heavy Weapon Training (Choose One) (x2)](../talents/heavy-weapon-training.md) | 300 | Talent | — |
 | [Runtz (x2)](../talents/runtz.md) | 300 | Talent | Ork |
 | [Ded ‘Ard](../talents/ded-ard.md) | 500 | Talent | Ork, ‘Ard, T 50 |

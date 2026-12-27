@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 15
 
-**Skills:** Common Lore (Machine Cult, Tech) (Int) +20, Dodge (Ag), Forbidden Lore (Adeptus Mechanicus, Cults) (Int) +10, Literacy (Int), Logic (Int) +10, Medicae (Int) +20, Scholastic Lore (Chymistry) (Int), Search (Per), Secret Tongue (Tech) (Int), Tech Use (Int) +20
+**Skills:** [Common Lore](../skills/common-lore-skill.md) (Machine Cult, Tech) (Int) +20, [Dodge](../skills/dodge-skill.md) (Ag), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Adeptus Mechanicus, Cults) (Int) +10, [Literacy](../skills/literacy-skill.md) (Int), [Logic](../skills/logic-skill.md) (Int) +10, [Medicae](../skills/medicae-skill.md) (Int) +20, [Scholastic Lore](../skills/scholastic-lore-skill.md) (Chymistry) (Int), [Search](../skills/search-skill.md) (Per), [Secret Tongue](../skills/secret-tongue-skill.md) (Tech) (Int), [Tech Use](../skills/tech-use-skill.md) (Int) +20
 
 **Talents:** [Binary Chatter](../talents/binary-chatter.md), [Chem Geld](../talents/chem-geld.md), Electrical Succor, [Feedback Screech](../talents/feedback-screech.md), [Jaded](../talents/jaded.md), [Logis Implant](../talents/logis-implant.md), Master Chiurgeon, [Mechadendrite Use](../talents/mechadendrite-use.md) (Medicae, Utility), [Nerves of Steel](../talents/nerves-of-steel.md), [Resistance](../talents/resistance.md) (Fear), [Rite of Awe](../talents/rite-of-awe.md), [Rite of Fear](../talents/rite-of-fear.md), [Total Recall](../talents/total-recall.md)
 

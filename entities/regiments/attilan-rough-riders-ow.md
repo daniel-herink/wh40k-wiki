@@ -24,7 +24,7 @@ Only War [regiment](regiments.md). The rules are those of the Attilan 264th “S
 
 **Starting Aptitudes:** Agility.
 
-**Starting Skills:** Athletics, Common Lore (War), Survival.
+**Starting Skills:** [Athletics](../skills/athletics-skill.md), [Common Lore](../skills/common-lore-skill.md) (War), [Survival](../skills/survival-skill.md).
 
 **Starting Talents:** [Ambush](../talents/ambush.md) or [Skilled Rider](../talents/skilled-rider.md), [Catfall](../talents/catfall.md), Champion or [Double Team](../talents/double-team.md), [Die Hard](../talents/die-hard.md), [Street Fighting](../talents/street-fighting.md).
 
@@ -38,11 +38,11 @@ Only War [regiment](regiments.md). The rules are those of the Attilan 264th “S
 
 ### Fluency
 
-As with most feudal worlders, few Attilans take the time to learn to read and write, consumed as their lives are by warfare. Written language is largely the domain of scribes, and even many of the elite see little reason to concern themselves with this specialised task. Because of this, Attilans do not start with the Linguistics (Low Gothic) Skill at character creation, although they are still capable of engaging in any verbal communication in Low Gothic that does not require a Skill Test.
+As with most feudal worlders, few Attilans take the time to learn to read and write, consumed as their lives are by warfare. Written language is largely the domain of scribes, and even many of the elite see little reason to concern themselves with this specialised task. Because of this, Attilans do not start with the [Linguistics](../skills/linguistics-skill.md) (Low Gothic) Skill at character creation, although they are still capable of engaging in any verbal communication in Low Gothic that does not require a Skill Test.
 
 ### Suspicious of Machine Spirits
 
-While the Attilans possess the understanding of technology required to wield their weapons and sufficient knowledge of august tech-rites to maintain their own equipment, life on Attila does not prepare them for many of the arcane machines and devices that they encounter in service of the God-Emperor. Attilans suffer an additional –10 penalty on Common Lore (Tech), Medicae, and Tech-Use Skill Tests unless they are trained in that Skill.
+While the Attilans possess the understanding of technology required to wield their weapons and sufficient knowledge of august tech-rites to maintain their own equipment, life on Attila does not prepare them for many of the arcane machines and devices that they encounter in service of the God-Emperor. Attilans suffer an additional –10 penalty on [Common Lore](../skills/common-lore-skill.md) (Tech), [Medicae](../skills/medicae-skill.md), and [Tech-Use](../skills/tech-use-skill.md) Skill Tests unless they are trained in that Skill.
 
 ### Sanguinary Bond
 

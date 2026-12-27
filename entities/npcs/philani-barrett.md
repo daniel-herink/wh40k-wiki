@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 3
 
-**Skills:** Athletics (S), Awareness (Per), Charm (Fel), Common Lore (Adeptus Arbites, Imperial Creed, Imperial Navy, Imperium) (Int) +10, Commerce (Int), Deceive (Fel) +20, Dodge (Ag), Forbidden Lore (Mutants, Pirates, The Warp, Xenos) (Int) +10, Inquiry (Int), Linguistics (Low Gothic, Imperial Codes, Mercenary Cant, Underworld) (Int), Scrutiny (Per), Survival (Int), Tech-Use (Int), Trade (Voidfarer) (Int) +20
+**Skills:** [Athletics](../skills/athletics-skill.md) (S), [Awareness](../skills/awareness-skill.md) (Per), [Charm](../skills/charm-skill.md) (Fel), [Common Lore](../skills/common-lore-skill.md) (Adeptus Arbites, Imperial Creed, Imperial Navy, Imperium) (Int) +10, [Commerce](../skills/commerce-skill.md) (Int), [Deceive](../skills/deceive-skill.md) (Fel) +20, [Dodge](../skills/dodge-skill.md) (Ag), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Mutants, Pirates, The Warp, Xenos) (Int) +10, [Inquiry](../skills/inquiry-skill.md) (Int), [Linguistics](../skills/linguistics-skill.md) (Low Gothic, Imperial Codes, Mercenary Cant, Underworld) (Int), [Scrutiny](../skills/scrutiny-skill.md) (Per), [Survival](../skills/survival-skill.md) (Int), [Tech-Use](../skills/tech-use-skill.md) (Int), [Trade](../skills/trade-skill.md) (Voidfarer) (Int) +20
 
 **Talents:** [Catfall](../talents/catfall.md), [Die Hard](../talents/die-hard.md), [Hardy](../talents/hardy.md), [Iron Jaw](../talents/iron-jaw.md), [Infused Knowledge](../talents/infused-knowledge.md), [Jaded](../talents/jaded.md), [Light Sleeper](../talents/light-sleeper.md), [Paranoia](../talents/paranoia.md), [Technical Knock](../talents/technical-knock.md), [True Grit](../talents/true-grit.md), [Unarmed Warrior](../talents/unarmed-warrior.md)
 

@@ -1,0 +1,425 @@
+{
+ "_note": "Skill rules outside the skill chapters, for build_skill_pages.py. start: heading (inline: first words of a paragraph); cut: the text starts behind these words; only: number of paragraphs; also: page and first words of a paragraph that goes on behind a sidebar. tables: read from the page images, checked letter by letter against the page text.",
+ "entries": [
+  {
+   "skill": "Charm",
+   "book": "dh1-the-radical-s-handbook",
+   "page": 143,
+   "start": "Disarm"
+  },
+  {
+   "skill": "Chem-Use",
+   "book": "dh1-the-radical-s-handbook",
+   "page": 143,
+   "start": "Chemical Interrogation"
+  },
+  {
+   "skill": "Concealment",
+   "book": "dh1-the-radical-s-handbook",
+   "page": 144,
+   "start": "Concealing Objects"
+  },
+  {
+   "skill": "Disguise",
+   "book": "dh1-the-radical-s-handbook",
+   "page": 144,
+   "start": "Studied Deception"
+  },
+  {
+   "skill": "Disguise",
+   "book": "dh1-the-radical-s-handbook",
+   "page": 144,
+   "start": "Long-Term Imitation"
+  },
+  {
+   "skill": "Interrogation",
+   "book": "dh1-the-radical-s-handbook",
+   "page": 145,
+   "start": "Deceptive Questioning"
+  },
+  {
+   "skill": "Interrogation",
+   "book": "dh1-the-radical-s-handbook",
+   "page": 145,
+   "start": "Breaking the Will"
+  },
+  {
+   "skill": "Intimidate",
+   "book": "dh1-the-radical-s-handbook",
+   "page": 145,
+   "start": "Coerce"
+  },
+  {
+   "skill": "Medicae",
+   "book": "dh1-the-radical-s-handbook",
+   "page": 145,
+   "start": "Prosthetic Deception"
+  },
+  {
+   "skill": "Medicae",
+   "book": "dh1-the-radical-s-handbook",
+   "page": 145,
+   "start": "Torment"
+  },
+  {
+   "skill": "Scrutiny",
+   "book": "dh1-the-radical-s-handbook",
+   "page": 146,
+   "start": "Observation"
+  },
+  {
+   "skill": "Security",
+   "book": "dh1-the-radical-s-handbook",
+   "page": 146,
+   "start": "Strategic Entry"
+  },
+  {
+   "skill": "Security",
+   "book": "dh1-the-radical-s-handbook",
+   "page": 146,
+   "start": "Safeguard"
+  },
+  {
+   "skill": "Chem-Use",
+   "book": "dh1-the-radical-s-handbook",
+   "page": 143,
+   "start": "False Façade",
+   "also": [
+    144,
+    "mimicking mutations."
+   ]
+  },
+  {
+   "skill": "Ciphers",
+   "book": "dh1-ascension",
+   "page": 104,
+   "start": "Ciphers (Throne Agent)"
+  },
+  {
+   "skill": "Forbidden Lore",
+   "book": "dh1-ascension",
+   "page": 104,
+   "start": "Forbidden Lore (Officio Assassinorum)"
+  },
+  {
+   "skill": "Secret Tongue",
+   "book": "dh1-ascension",
+   "page": 104,
+   "start": "Secret Tongue (Throne Agent)"
+  },
+  {
+   "skill": "Medicae",
+   "book": "dh1-the-inquisitor-s-handbook",
+   "page": 107,
+   "start": "Medicae (Feral)"
+  },
+  {
+   "skill": "Medicae",
+   "book": "dh1-the-inquisitor-s-handbook",
+   "page": 107,
+   "start": "Medicae (Feudal)"
+  },
+  {
+   "skill": "Intimidate",
+   "book": "dw-ritesofbattle",
+   "page": 106,
+   "start": "INTIMIDATE NEW SPECIAL USE: DISTRACT",
+   "title": "Distract"
+  },
+  {
+   "skill": "Trade",
+   "book": "dw-ritesofbattle",
+   "page": 120,
+   "start": "NEW SKILL GROUP: TRADE (FORGE MASTER)",
+   "title": "Trade (Forge Master)",
+   "only": 1
+  },
+  {
+   "skill": "Forbidden Lore",
+   "book": "dw-nemesisincident",
+   "page": 7,
+   "start": "New Skill Group: Forbidden Lore (Chapter)",
+   "title": "Forbidden Lore (Chapter)"
+  },
+  {
+   "skill": "Forbidden Lore",
+   "book": "dw-outerreach",
+   "page": 31,
+   "start": "NEW SKILL SPECIALITY: LORE: FORBIDDEN (NECRONS)",
+   "title": "Forbidden Lore (Necrons)"
+  },
+  {
+   "skill": "Forbidden Lore",
+   "book": "dw-outerreach",
+   "page": 31,
+   "start": "New Skill Special Use: Ancient Knowledge",
+   "title": "Ancient Knowledge"
+  },
+  {
+   "skill": "Common Lore",
+   "book": "rt-the-soul-reaver",
+   "page": 101,
+   "start": "COMMON LORE (ADVANCED, INVESTIGATION)",
+   "title": "Common Lore (Dark Eldar)",
+   "cut": "unchanged. Dark Eldar: "
+  },
+  {
+   "skill": "Forbidden Lore",
+   "book": "rt-the-soul-reaver",
+   "page": 101,
+   "start": "FORBIDDEN LORE (ADVANCED, INVESTIGATION)",
+   "title": "Forbidden Lore (Webway)",
+   "cut": "unchanged. Webway: "
+  },
+  {
+   "skill": "Navigation",
+   "book": "rt-the-soul-reaver",
+   "page": 101,
+   "start": "NAVIGATION (ADVANCED, EXPLORATION)",
+   "title": "Navigation (Webway)",
+   "cut": "unchanged. Webway: "
+  },
+  {
+   "skill": "Speak Language",
+   "book": "rt-the-soul-reaver",
+   "page": 101,
+   "start": "SPEAK LANGUAGE (ADVANCED)",
+   "title": "Speak Language (Dark Eldar)",
+   "cut": "unchanged. Dark Eldar: "
+  },
+  {
+   "skill": "Common Lore",
+   "book": "rt-intothestorm",
+   "page": 64,
+   "start": "Common Lore (Advanced, Investigation)",
+   "title": "Common Lore (Ork)",
+   "cut": "unchanged. Ork: "
+  },
+  {
+   "skill": "Literacy",
+   "book": "rt-intothestorm",
+   "page": 64,
+   "start": "Literacy (Advanced)",
+   "title": "Literacy (Ork)",
+   "cut": "Skill Groups: Ork "
+  },
+  {
+   "skill": "Speak Language",
+   "book": "rt-the-navis-primer",
+   "page": 55,
+   "start": "SPEAK LANGUAGE (ADVANCED) Intelligence",
+   "title": "Speak Language (Ork)",
+   "cut": "unchanged. Ork: "
+  },
+  {
+   "skill": "Scholastic Lore",
+   "book": "rt-intothestorm",
+   "page": 79,
+   "start": "SCHOLASTIC LORE (DRUSIAN CHRONICLES)",
+   "title": "Scholastic Lore (Drusian Chronicles)",
+   "only": 1
+  },
+  {
+   "skill": "Scholastic Lore",
+   "book": "rt-twilight-crusade",
+   "page": 112,
+   "start": "Scholastic Lore (Advanced, Investigation)",
+   "title": "Scholastic Lore (Tau War Doctrine)",
+   "cut": "Tau Empire: "
+  },
+  {
+   "skill": "Common Lore",
+   "book": "rt-taucharacterguide",
+   "page": 9,
+   "start": "Common Lore (Advanced, Investigation)",
+   "title": "Common Lore (Tau Empire)",
+   "cut": "Tau Empire: "
+  },
+  {
+   "skill": "Scholastic Lore",
+   "book": "rt-taucharacterguide",
+   "page": 9,
+   "start": "Scholastic Lore (Advanced, Investigation)",
+   "title": "Scholastic Lore (Tau Empire)",
+   "cut": "Tau Empire: "
+  },
+  {
+   "skill": "Speak Language",
+   "book": "rt-taucharacterguide",
+   "page": 9,
+   "start": "Speak Language (Advanced)",
+   "title": "Speak Language (Tau)",
+   "cut": "Tau: "
+  },
+  {
+   "skill": "Common Lore",
+   "book": "rt-eldar-character-guide",
+   "page": 41,
+   "start": "Common Lore (Advanced, Investigation) Intelligence",
+   "title": "Common Lore (Eldar)",
+   "cut": "unchanged. Eldar: ",
+   "inline": true
+  },
+  {
+   "skill": "Medicae",
+   "book": "rt-errata-v-1-4-hq",
+   "page": 3,
+   "start": "Medicae (page 83):",
+   "title": "Errata",
+   "inline": true
+  },
+  {
+   "skill": "Medicae",
+   "book": "dw-living-errata-v1-1",
+   "page": 2,
+   "start": "Medicae (page 102):",
+   "title": "Errata",
+   "inline": true
+  },
+  {
+   "skill": "Psyniscience",
+   "book": "dw-living-errata-v1-1",
+   "page": 2,
+   "start": "Psyniscience (page 103):",
+   "title": "Errata",
+   "inline": true
+  },
+  {
+   "skill": "Intimidate",
+   "book": "bc-errata-english-cs3-hq",
+   "page": 2,
+   "start": "Intimidate (page 101):",
+   "title": "Errata",
+   "inline": true
+  },
+  {
+   "skill": "Linguistics",
+   "book": "dh2-dark-heresy-2nd-ed-faq-v12",
+   "page": 2,
+   "start": "Linguistics (page 106):",
+   "title": "Errata",
+   "inline": true
+  },
+  {
+   "skill": "Survival",
+   "book": "dh2-dark-heresy-2nd-ed-faq-v12",
+   "page": 2,
+   "start": "Special Uses for Survival sidebar",
+   "title": "Errata",
+   "inline": true
+  }
+ ],
+ "new": [
+  {
+   "name": "Diplomacy",
+   "book": "dh1-the-lathe-worlds",
+   "page": 57,
+   "start": "DIPLOMACY",
+   "lead": "Advanced, Fellowship, Interaction ",
+   "kind": "Advanced, Interaction",
+   "characteristic": "Fellowship"
+  },
+  {
+   "name": "Logis Prophesying",
+   "book": "dh1-the-lathe-worlds",
+   "page": 57,
+   "start": "LOGIS PROPHESYING",
+   "lead": "Advanced, Intelligence ",
+   "kind": "Advanced",
+   "characteristic": "Intelligence"
+  }
+ ],
+ "tables": {
+  "Coerce": [
+   [
+    "Modifier",
+    "Task",
+    "Coercion"
+   ],
+   [
+    "+30",
+    "Looking the other way",
+    "Life-destroying evidence"
+   ],
+   [
+    "+20",
+    "Misfiling a paper",
+    "Credible threat against relative"
+   ],
+   [
+    "+10",
+    "Leaving a door unlocked",
+    "Information harming career"
+   ],
+   [
+    "0",
+    "Losing a report",
+    "Threat of personal harm"
+   ],
+   [
+    "–10",
+    "Turning a security system off",
+    "Personal embarrassment"
+   ],
+   [
+    "–20",
+    "Breaking a piece of equipment",
+    "Information on associate"
+   ],
+   [
+    "–30",
+    "Starting a fire; causing harm",
+    "Weak or unlikely threat"
+   ]
+  ],
+  "Studied Deception": [
+   [
+    "Situation",
+    "Difficulty",
+    "Time"
+   ],
+   [
+    "A few remote acquaintances",
+    "Challenging (+0)",
+    "72 Hours"
+   ],
+   [
+    "Several casual colleagues",
+    "Difficult (–10)",
+    "14 Days"
+   ],
+   [
+    "Many closer friends",
+    "Hard (–20)",
+    "1 month"
+   ],
+   [
+    "A crowd of family & relations",
+    "Very Hard (–30)",
+    "1d5 Months"
+   ]
+  ],
+  "Logis Prophesying": [
+   [
+    "Test Difficulty",
+    "Example"
+   ],
+   [
+    "Easy (+30)",
+    "Determining the location of a Servitor drone on the following day after studying its schedule for several weeks; picking the system a transport visits next based on reviewing passenger manifests of the last year."
+   ],
+   [
+    "Ordinary (+10)",
+    "Discerning the whereabouts of a labourer after reviewing the last several days of his work schedule; determining the details of a hive noble’s meal next week based on his dining habits of the last month."
+   ],
+   [
+    "Difficult (–10)",
+    "Predicting the tavern a local merchant will go for his drinks three nights hence after examining the last several days of store receipts; foretelling the weapon a heretic uses in his next combat through analysis of what gambling dens he frequents."
+   ],
+   [
+    "Very Hard (–30)",
+    "Anticipating a Spook-addled scum’s next supplier with only fragmented vid-captures of his dress style; predicting a cult’s new meeting location based on waste debris patterns along hab walkways."
+   ]
+  ]
+ }
+}

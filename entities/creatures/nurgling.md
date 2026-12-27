@@ -45,7 +45,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Wounds:** 6
 
-**Skills:** Awareness (Per) +20
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +20
 
 **Talents:** None
 
@@ -97,7 +97,7 @@ _Source: DH1 Creatures Anathema, p. 125–126_
 
 **Wounds:** 6
 
-**Skills:** Awareness (Per) +20
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +20
 
 **Traits:** [Daemonic](../traits/daemonic.md) (TB 4), [Fear](../traits/fear.md) 1, [From Beyond](../traits/from-beyond.md), [Improved Natural Weapon](../traits/improved-natural-weapons.md), [Natural Weapon](../traits/natural-weapons.md) (Teeth), [Size](../traits/size.md) (Scrawny), [Warp Instability](../traits/warp-instability.md)
 
@@ -131,7 +131,7 @@ _Source: DH1 Daemon Hunter, p. 99_
 
 **Wounds:** 6
 
-**Skills:** Awareness (Per) +20
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +20
 
 **Talents:** None
 
@@ -169,7 +169,7 @@ _Source: RT Warpstorm 2: Citadel of Skulls, p. 64_
 
 **Armour:** None
 
-**Skills:** Awareness (Per) +20
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +20
 
 **Talents:** [Swift Attack](../talents/swift-attack.md)
 
@@ -181,7 +181,7 @@ _Source: RT Warpstorm 2: Citadel of Skulls, p. 64_
 
 #### Special rules
 
-**Infected Wounds:** Any injuries inflicted by Nurglings, whether by blade or teeth, become immediately infected. These wounds take twice as long as normal to heal naturally, and a Battle-Brother with an infected wound suffers 1d5 Toughness Damage per day until the wounds are healed. Healing infected wounds requires a Very Hard (–30) Medicae Test and access to a well-stocked medicae facility.
+**Infected Wounds:** Any injuries inflicted by Nurglings, whether by blade or teeth, become immediately infected. These wounds take twice as long as normal to heal naturally, and a Battle-Brother with an infected wound suffers 1d5 Toughness Damage per day until the wounds are healed. Healing infected wounds requires a Very Hard (–30) [Medicae](../skills/medicae-skill.md) Test and access to a well-stocked medicae facility.
 
 _Source: DW Rising Tempest, p. 135_
 
@@ -209,7 +209,7 @@ _Source: DW Rising Tempest, p. 135_
 
 **Total TB:** 4
 
-**Skills:** Awareness (Per) +20
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +20
 
 **Talents:** [Swift Attack](../talents/swift-attack.md), [Takedown](../talents/takedown.md)
 

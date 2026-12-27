@@ -3,7 +3,7 @@ title: "Marru"
 slug: marru
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [ow]
 tags: [creature, beasts-and-monsters, line-ow]
 sources:
@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 3
 
-**Skills:** Awareness (Per), Dodge (Ag), Stealth (Ag)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Dodge](../skills/dodge-skill.md) (Ag), [Stealth](../skills/stealth-skill.md) (Ag)
 
 **Talents:** [Catfall](../talents/catfall.md), [Heightened Senses](../talents/heightened-senses.md) (Hearing), [Leap Up](../talents/leap-up.md)
 

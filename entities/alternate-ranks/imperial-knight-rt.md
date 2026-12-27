@@ -3,7 +3,7 @@ title: "Imperial Knight (RT)"
 slug: imperial-knight-rt
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt]
 tags: [elite-advance, line-rt, fan-made]
 authority: fan
@@ -28,7 +28,7 @@ One does not simply “become” an Imperial Knight, but must be born into it. U
 
 **Advance Cost:** 1,000 xp
 
-**Effect:** Gain the Drive (Walker) skill, the Knight apparent trait, and the Peer (Your Knightly House Here) talent. In addition, the character may spend XP on the Imperial Knight Advance table. It should also stand to reason that your GM and you should discuss what type of Knight the character gets. After all, what is a Noble without his Knight?
+**Effect:** Gain the [Drive](../skills/drive-skill.md) (Walker) skill, the Knight apparent trait, and the Peer (Your Knightly House Here) talent. In addition, the character may spend XP on the Imperial Knight Advance table. It should also stand to reason that your GM and you should discuss what type of Knight the character gets. After all, what is a Noble without his Knight?
 
 **Note:** Talents with Knight Questoris as a prerequisite only function when piloting a Knight, and not outside of one.
 
@@ -38,17 +38,17 @@ Talents and traits introduced here: [Knight Apparent](../traits/knight-apparent.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Drive (Walker) +10 | 200 | Skill | Drive (Walker) |
-| Drive (Walker) +20 | 200 | Skill | Drive (Walker) +10 |
-| Tech Use | 200 | Skill | — |
-| Tech Use +10 | 200 | Skill | Tech Use |
-| Intimidate | 200 | Skill | — |
-| Intimidate +10 | 200 | Skill | Intimidate |
-| Command | 200 | Skill | — |
-| Command +10 | 200 | Skill | Command |
-| Scholastic Lore (Beasts) | 200 | Skill | — |
-| Scholastic Lore (Heraldry) | 200 | Skill | — |
-| Navigate (Surface) | 200 | Skill | — |
+| [Drive](../skills/drive-skill.md) (Walker) +10 | 200 | Skill | Drive (Walker) |
+| [Drive](../skills/drive-skill.md) (Walker) +20 | 200 | Skill | Drive (Walker) +10 |
+| [Tech Use](../skills/tech-use-skill.md) | 200 | Skill | — |
+| [Tech Use](../skills/tech-use-skill.md) +10 | 200 | Skill | Tech Use |
+| [Intimidate](../skills/intimidate-skill.md) | 200 | Skill | — |
+| [Intimidate](../skills/intimidate-skill.md) +10 | 200 | Skill | Intimidate |
+| [Command](../skills/command-skill.md) | 200 | Skill | — |
+| [Command](../skills/command-skill.md) +10 | 200 | Skill | Command |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Beasts) | 200 | Skill | — |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Heraldry) | 200 | Skill | — |
+| [Navigate](../skills/navigate-skill.md) (Surface) | 200 | Skill | — |
 | [Resistance (Psychic Powers)](../talents/resistance.md) | 200 | Talent | — |
 | [Air of Authority](../talents/air-of-authority.md) | 300 | Talent | Fel 30 |
 | [Independent Targeting](../talents/independent-targeting.md) | 300 | Talent | BS 40 |

@@ -3,7 +3,7 @@ title: "Interdepartmental Co-operation (DH1)"
 slug: interdepartmental-co-operation-dh1
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh1]
 tags: [cell-directive, line-dh1]
 sources:
@@ -28,11 +28,11 @@ Cross Training: Each Acolyte is trained in one of the following: Common Lore (Ad
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Common Lore (Adeptus Astartes) | 200 | Skill | — |
-| Common Lore (Imperium) | 200 | Skill | — |
-| Inquiry | 200 | Skill | — |
-| Scrutiny | 200 | Skill | — |
-| Search | 200 | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) (Adeptus Astartes) | 200 | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) (Imperium) | 200 | Skill | — |
+| [Inquiry](../skills/inquiry-skill.md) | 200 | Skill | — |
+| [Scrutiny](../skills/scrutiny-skill.md) | 200 | Skill | — |
+| [Search](../skills/search-skill.md) | 200 | Skill | — |
 | [Basic Weapon Training (SP)](../talents/basic-weapon-training.md) | 100 | Talent | — |
 | [Disarm](../talents/disarm.md) | 200 | Talent | Agi 30 |
 | [Hatred (Criminals)](../talents/hatred.md) | 200 | Talent | — |

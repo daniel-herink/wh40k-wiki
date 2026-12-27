@@ -31,7 +31,7 @@ sources:
 
 **Total TB:** 8
 
-**Skills:** Awareness +20, Dodge, Parry +10
+**Skills:** [Awareness](../skills/awareness-skill.md) +20, [Dodge](../skills/dodge-skill.md), [Parry](../skills/parry-skill.md) +10
 
 **Talents:** [Berserk Charge](../talents/berserk-charge.md), [Blademaster](../talents/blademaster.md), [Fearless](../talents/fearless.md), [Rapid Reaction](../talents/rapid-reaction.md), [Swift Attack](../talents/swift-attack.md), [Weapon Training](../talents/weapon-training.md) (Chain)
 

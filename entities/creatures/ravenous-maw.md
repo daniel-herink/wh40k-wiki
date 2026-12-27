@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 4
 
-**Skills:** Awareness (Per) +20
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +20
 
 **Talents:** Multiple Weapon Wielder (Melee)
 

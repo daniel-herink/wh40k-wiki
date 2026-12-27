@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 12
 
-**Skills:** Awareness (Per), Tracking (Int) +10
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Tracking](../skills/tracking-skill.md) (Int) +10
 
 **Talents:** [Talented](../talents/talented.md) (Tracking)
 
@@ -45,7 +45,7 @@ sources:
 
 **Linked Targeting:** The Eliminator-Mastiff may fire both of its shoulder mounted weapons as part of a Full Attack Action as per the Two-Weapon Wielder (Ballistic) Talent, suffering no off-hand penalties or negative modifiers for wielding two weapons.
 
-**Replacement Weapons:** The weapons on the Eliminator Mastiff may be replaced with any Basic ranged weapons with a Difficult (–10) Tech-Use Test, subject to the GM’s discretion. However, only Las weapons may benefit from the integral power source, all others must use their listed clip size.
+**Replacement Weapons:** The weapons on the Eliminator Mastiff may be replaced with any Basic ranged weapons with a Difficult (–10) [Tech-Use](../skills/tech-use-skill.md) Test, subject to the GM’s discretion. However, only Las weapons may benefit from the integral power source, all others must use their listed clip size.
 
 _Source: DH1 Book of Judgement, p. 75_
 

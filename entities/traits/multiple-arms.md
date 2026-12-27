@@ -3,7 +3,7 @@ title: "Multiple Arms"
 slug: multiple-arms
 type: trait
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-26
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [trait, creature-trait, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -44,7 +44,7 @@ _Source: DW Core Rulebook, p. 134_
 
 ### Black Crusade
 
-This creature has more than one pair of arms. The exact number of arms is indicated in parenthesis (X), so a Genestealer with Multiple Arms (4) has four arms total. It gains a +10 bonus on Athletics Tests involving climbing and swimming. In addition, for each pair of arms it has—the Multiple Arms value divided by 2—it may make an additional attack as if wielding multiple melee weapons (the creature must either have natural weapons or actual melee weapons to wield for this to take effect). Note, that a creature still requires Two Weapon Wielder (Melee) to make multiple attacks in the same turn.
+This creature has more than one pair of arms. The exact number of arms is indicated in parenthesis (X), so a Genestealer with Multiple Arms (4) has four arms total. It gains a +10 bonus on [Athletics](../skills/athletics-skill.md) Tests involving climbing and swimming. In addition, for each pair of arms it has—the Multiple Arms value divided by 2—it may make an additional attack as if wielding multiple melee weapons (the creature must either have natural weapons or actual melee weapons to wield for this to take effect). Note, that a creature still requires Two Weapon Wielder (Melee) to make multiple attacks in the same turn.
 
 _Source: BC Core Rulebook, p. 142_
 

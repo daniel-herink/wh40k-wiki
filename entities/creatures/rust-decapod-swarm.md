@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 20 per Swarm
 
-**Skills:** Awareness (Per) +10, Climb (S), +10, Dodge (Ag), Silent Move (Ag)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +10, [Climb](../skills/climb-skill.md) (S), +10, [Dodge](../skills/dodge-skill.md) (Ag), [Silent Move](../skills/silent-move-skill.md) (Ag)
 
 **Talents:** None
 
@@ -48,6 +48,6 @@ _Source: DW The Emperor Protects, p. 138_
 
 ## Description
 
-These crab-like creatures roam Samech in large swarms, breaking down metal to feed upon. The acid-coated chelae of a decapod can shear through metal better than any power sword. Aggressive but also mindless. An Ordinary (+10) Psyniscience Test detects the unnatural nature of creatures spawned in the aura of warp space.
+These crab-like creatures roam Samech in large swarms, breaking down metal to feed upon. The acid-coated chelae of a decapod can shear through metal better than any power sword. Aggressive but also mindless. An Ordinary (+10) [Psyniscience](../skills/psyniscience-skill.md) Test detects the unnatural nature of creatures spawned in the aura of warp space.
 
 _Source: DW The Emperor Protects, p. 138_

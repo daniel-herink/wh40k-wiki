@@ -33,7 +33,7 @@ sources:
 | Armour | — | 3 | 3 | 3 | 3 | 3 |
 | Total defence | 5 | 8 | 8 | 8 | 8 | 8 |
 
-**Skills:** Awareness (Per) +10, Command (Fel) +10, Parry (WS), Forbidden Lore (Daemonology) (Int) +20, Psyniscience (Per) +10
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +10, [Command](../skills/command-skill.md) (Fel) +10, [Parry](../skills/parry-skill.md) (WS), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Daemonology) (Int) +20, [Psyniscience](../skills/psyniscience-skill.md) (Per) +10
 
 **Talents:** [Bastion of Iron Will](../talents/bastion-of-iron-will.md), [Resistance](../talents/resistance.md) (Disease, Psychic Powers), [Strong Minded](../talents/strong-minded.md), [Warp Sense](../talents/warp-sense.md)
 

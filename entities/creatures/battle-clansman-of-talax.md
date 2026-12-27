@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 3
 
-**Skills:** Athletics (S), Awareness (Per), Dodge (Ag) +10, Intimidate (S), Linguistics (Int) (Low Gothic), Parry (WS), Survival (Per) +10, Tech-Use
+**Skills:** [Athletics](../skills/athletics-skill.md) (S), [Awareness](../skills/awareness-skill.md) (Per), [Dodge](../skills/dodge-skill.md) (Ag) +10, [Intimidate](../skills/intimidate-skill.md) (S), [Linguistics](../skills/linguistics-skill.md) (Int) (Low Gothic), [Parry](../skills/parry-skill.md) (WS), [Survival](../skills/survival-skill.md) (Per) +10, [Tech-Use](../skills/tech-use-skill.md)
 
 **Talents:** [Ambidextrous](../talents/ambidextrous.md), [Flesh Render](../talents/flesh-render.md), [Frenzy](../talents/frenzy.md), [Hatred](../talents/hatred.md) (Followers of Slaanesh), [Heightened Senses](../talents/heightened-senses.md) (Hearing), [Quick Draw](../talents/quick-draw.md), [Unarmed Warrior](../talents/unarmed-warrior.md)
 

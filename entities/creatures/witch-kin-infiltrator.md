@@ -25,7 +25,7 @@ sources:
 
 **Wounds:** 12
 
-**Skills:** Awareness (Per) +10, Climb (S), Concealment (Ag), Psyniscience (Per), Silent Move (Ag) +10, Speak Language (Low Gothic, Muto dialect) (Int), Survival (Int) +10
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +10, [Climb](../skills/climb-skill.md) (S), [Concealment](../skills/concealment-skill.md) (Ag), [Psyniscience](../skills/psyniscience-skill.md) (Per), [Silent Move](../skills/silent-move-skill.md) (Ag) +10, [Speak Language](../skills/speak-language-skill.md) (Low Gothic, Muto dialect) (Int), [Survival](../skills/survival-skill.md) (Int) +10
 
 **Talents:** [Heightened Senses](../talents/heightened-senses.md) (Hearing, Sight), [Melee Weapon Training](../talents/melee-weapon-training.md) (Primitive), [Psy Rating](../talents/psy-rating.md) 1
 
@@ -45,7 +45,7 @@ _Includes Strength Bonus._
 
 ### Special rules
 
-**False Aura:** The Witch-kin exude a strange psychic aura that conceals the true horror of their nature until they are standing right in front of you. Any character looking at a Witch-kin must make a Difficult (–10) Willpower Test or simply see a person of a non-descript type, commonly a refugee or similar. This effect is classed as a Psychic Effect and GMs may wish to roll secretly for their players to maintain the suspense. This effect is lost once the Witch-kin comes within 2 metres of the viewer or it springs to the attack. Characters with the Psyniscience skill may make a separate Test to detect the effects of a perception-altering aura when looking at Witch-kin.
+**False Aura:** The Witch-kin exude a strange psychic aura that conceals the true horror of their nature until they are standing right in front of you. Any character looking at a Witch-kin must make a Difficult (–10) Willpower Test or simply see a person of a non-descript type, commonly a refugee or similar. This effect is classed as a Psychic Effect and GMs may wish to roll secretly for their players to maintain the suspense. This effect is lost once the Witch-kin comes within 2 metres of the viewer or it springs to the attack. Characters with the [Psyniscience](../skills/psyniscience-skill.md) skill may make a separate Test to detect the effects of a perception-altering aura when looking at Witch-kin.
 
 **Nightsider:** The Witch-kin has the Dark Sight trait but suffers a –10 to all Tests in bright light conditions and despises fire.
 

@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 10
 
-**Skills:** Awareness (Per), Charm (Fel), Common Lore (Imperial Creed) (Int), Deceive (Fel) +10, Forbidden Lore (Int) (Xenos) +10, Literacy (Int), Psyniscience (Per) +10, Scholastic Lore (Imperial Creed) (Int) +10, Speak Language (High Gothic, Low Gothic) (Int), other (Int) Skills as Basic Skills
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Charm](../skills/charm-skill.md) (Fel), [Common Lore](../skills/common-lore-skill.md) (Imperial Creed) (Int), [Deceive](../skills/deceive-skill.md) (Fel) +10, [Forbidden Lore](../skills/forbidden-lore-skill.md) (Int) (Xenos) +10, [Literacy](../skills/literacy-skill.md) (Int), [Psyniscience](../skills/psyniscience-skill.md) (Per) +10, [Scholastic Lore](../skills/scholastic-lore-skill.md) (Imperial Creed) (Int) +10, [Speak Language](../skills/speak-language-skill.md) (High Gothic, Low Gothic) (Int), other (Int) Skills as Basic Skills
 
 **Talents:** [Air of Authority](../talents/air-of-authority.md), [Master Orator](../talents/master-orator.md)
 

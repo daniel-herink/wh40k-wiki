@@ -29,7 +29,7 @@ sources:
 
 **Total TB:** 4
 
-**Skills:** Acrobatics (Ag), Awareness (Per), Climb (S), Dodge (Ag), Secret Tongue (Moritat), Shadowing (Ag), Silent Move (Ag) +20, Speak Language (Low Gothic) (Int), Survival (Int), Tracking (Int) +10
+**Skills:** [Acrobatics](../skills/acrobatics-skill.md) (Ag), [Awareness](../skills/awareness-skill.md) (Per), [Climb](../skills/climb-skill.md) (S), [Dodge](../skills/dodge-skill.md) (Ag), [Secret Tongue](../skills/secret-tongue-skill.md) (Moritat), [Shadowing](../skills/shadowing-skill.md) (Ag), [Silent Move](../skills/silent-move-skill.md) (Ag) +20, [Speak Language](../skills/speak-language-skill.md) (Low Gothic) (Int), [Survival](../skills/survival-skill.md) (Int), [Tracking](../skills/tracking-skill.md) (Int) +10
 
 **Talents:** [Ambidextrous](../talents/ambidextrous.md), [Assassin Strike](../talents/assassin-strike.md), [Blademaster](../talents/blademaster.md), [Catfall](../talents/catfall.md), [Crippling Strike](../talents/crippling-strike.md), [Dual Strike](../talents/dual-strike.md), [Exotic Weapon Training](../talents/exotic-weapon-training.md) (Blood Blade), [Fearless](../talents/fearless.md), [Hard Target](../talents/hard-target.md), [Leap Up](../talents/leap-up.md), [Swift Attack](../talents/swift-attack.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Universal), [Precise Blow](../talents/precise-blow.md), [Step Aside](../talents/step-aside.md), [Sure Strike](../talents/sure-strike.md), [Two-Weapon Wielder](../talents/two-weapon-wielder.md), [Wall of Steel](../talents/wall-of-steel.md)
 

@@ -3,7 +3,7 @@ title: "Machine Spirit's Grace"
 slug: machine-spirits-grace
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-26
 lines: [dh1]
 tags: [talent, line-dh1, fan-made]
 authority: fan
@@ -23,6 +23,6 @@ sources:
 
 ## Rules text
 
-Make a Challenging (+0) Drive or Pilot Test. All those aboard gain a 5+(5*Degrees of Success) bonus to their next attack or avoidance roll.
+Make a Challenging (+0) [Drive](../skills/drive-skill.md) or [Pilot](../skills/pilot-skill.md) Test. All those aboard gain a 5+(5*Degrees of Success) bonus to their next attack or avoidance roll.
 
 _Source: DH1 Humanity's Shield (5-6-17), p. 79 (fan)_

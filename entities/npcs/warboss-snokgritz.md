@@ -26,7 +26,7 @@ sources:
 
 **Fate Points:** 2
 
-**Skills:** Awareness (Per), Barter (Fel) +10, Carouse (T) +20, Climb (S), Common Lore (Koronus Expanse, Ork, Rogue Traders, War) (Int) +10, Deceive (Fel), Dodge (Ag), Forbidden Lore (Pirates) (Int), Intimidate (S) +20
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Barter](../skills/barter-skill.md) (Fel) +10, [Carouse](../skills/carouse-skill.md) (T) +20, [Climb](../skills/climb-skill.md) (S), [Common Lore](../skills/common-lore-skill.md) (Koronus Expanse, Ork, Rogue Traders, War) (Int) +10, [Deceive](../skills/deceive-skill.md) (Fel), [Dodge](../skills/dodge-skill.md) (Ag), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Pirates) (Int), [Intimidate](../skills/intimidate-skill.md) (S) +20
 
 **Talents:** [Ambidextrous](../talents/ambidextrous.md), [Basic Weapon Training](../talents/basic-weapon-training.md) (Primitive, SP), [Berserk Charge](../talents/berserk-charge.md), [Bulging Biceps](../talents/bulging-biceps.md), [Crack Shot](../talents/crack-shot.md), [Crushing Blow](../talents/crushing-blow.md), [Frenzy](../talents/frenzy.md), [Furious Assault](../talents/furious-assault.md), [Hardy](../talents/hardy.md), [Heavy Weapon Training](../talents/heavy-weapon-training.md) (SP), [Iron Jaw](../talents/iron-jaw.md), [Lissen Ta Me Cos I’z Da Biggest](../talents/lissen-ta-me-cos-iz-da-biggest.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Universal), [Mighty Shot](../talents/mighty-shot.md), [Pistol Weapon Training](../talents/pistol-weapon-training.md) (Primitive, SP), Speak Language (Low Gothic, Ork), [Step Aside](../talents/step-aside.md), [True Grit](../talents/true-grit.md), [Touched by the Fates](../talents/touched-by-the-fates.md), Two Weapon Training (Ballistic, Melee)
 

@@ -25,7 +25,7 @@ sources:
 
 **Wounds:** Special (see Protean Form special rules)
 
-**Skills:** Awareness (Per) +20, Climb (S), Deceive (Fel) +20, Disguise (Fel) +20, Forbidden Lore (Archeaotech, Cults, Heresy, Inquisition, Secrets of Haarlock, Warp) (Int) +20, Intimidate (S) +20, Literacy (Int) +20, Logic (Int) +20, Speak Language (High Gothic, Low Gothic) (Int) +20, Swim (S) +20
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +20, [Climb](../skills/climb-skill.md) (S), [Deceive](../skills/deceive-skill.md) (Fel) +20, [Disguise](../skills/disguise-skill.md) (Fel) +20, [Forbidden Lore](../skills/forbidden-lore-skill.md) (Archeaotech, Cults, Heresy, Inquisition, Secrets of Haarlock, Warp) (Int) +20, [Intimidate](../skills/intimidate-skill.md) (S) +20, [Literacy](../skills/literacy-skill.md) (Int) +20, [Logic](../skills/logic-skill.md) (Int) +20, [Speak Language](../skills/speak-language-skill.md) (High Gothic, Low Gothic) (Int) +20, [Swim](../skills/swim-skill.md) (S) +20
 
 **Talents:** [Combat Master](../talents/combat-master.md), [Crushing Blow](../talents/crushing-blow.md), [Fearless](../talents/fearless.md), [Leap Up](../talents/leap-up.md), [Lightning Attack](../talents/lightning-attack.md), [Swift Attack](../talents/swift-attack.md), [Talented](../talents/talented.md) (Deceive, Disguise)
 

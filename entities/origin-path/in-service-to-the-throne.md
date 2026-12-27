@@ -3,7 +3,7 @@ title: "In Service to the Throne"
 slug: in-service-to-the-throne
 type: origin-path
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [rt]
 tags: [origin-path, birthright, line-rt]
 sources:
@@ -27,7 +27,7 @@ Pick one of these options and pay its cost from your starting experience.
 
 **Cost:** 350 xp
 
-**Effect:** Gain a single Common Lore skill as a trained Skill, chosen from the following list: Adeptus Astra Telepathica, Administratum, Imperial Creed, Imperial Guard, Imperial Navy, Imperium or War. In addition, select any two choices from the following list of skills and talents. Skills chosen are gained as trained Skills: Drive (any one), Literacy, Medicae, Navigation (surface), Survival, Tech-Use, Basic Weapon Training (Las), Basic Weapon Training (SP), Pistol Weapon Training (Las), Pistol Weapon Training (SP). Finally, gain +3 Willpower or Ballistic Skill.
+**Effect:** Gain a single [Common Lore](../skills/common-lore-skill.md) skill as a trained Skill, chosen from the following list: Adeptus Astra Telepathica, Administratum, Imperial Creed, Imperial Guard, Imperial Navy, Imperium or War. In addition, select any two choices from the following list of skills and talents. Skills chosen are gained as trained Skills: Drive (any one), Literacy, Medicae, Navigation (surface), Survival, Tech-Use, Basic Weapon Training (Las), Basic Weapon Training (SP), Pistol Weapon Training (Las), Pistol Weapon Training (SP). Finally, gain +3 Willpower or Ballistic Skill.
 
 Human life is the single most abundant resource in the Imperium of Man, and yours is no different. Dragged from the life you seemed destined to lead so that you might serve the Emperor in some other capacity, your years were spent in the company of those like yourself, people of many worlds given up as a tithe to the Imperium. You may have served in the Imperial Guard or been conscripted into the Imperial Navy. You may even have been a conscript-colonist for a newly-settled world, a menial for the city-offices of the Administratum, or something else entirely. Whatever the case, your life of service helped you escape from the life you might have lead, providing you with a broader knowledge of the Imperium and the rare opportunity to see things you might never have even heard of had you not been taken from your home.
 

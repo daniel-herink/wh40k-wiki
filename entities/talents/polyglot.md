@@ -3,7 +3,7 @@ title: "Polyglot"
 slug: polyglot
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-26
 lines: [dh1, rt, dw, bc, ow]
 tags: [talent, line-dh1, line-rt, line-dw, line-bc, line-ow]
 sources:
@@ -39,7 +39,7 @@ Same text in: RT Core Rulebook, p. 105; DW Core Rulebook, p. 125.
 
 ### Black Crusade – Core Rulebook
 
-The character has an innate ability to derive meaning from unknown languages, and can make himself understood using this intuitive grasp. The character can make untrained Skill Tests with the Linguistics Skill even though it is a Specialist Skill. Being a Polyglot is not the same as having a true knowledge of a language, and characters must make a Linguistics Skill Test (along with the –20 modifier for being untrained) to have more than the most basic conversations or exchanges of ideas.
+The character has an innate ability to derive meaning from unknown languages, and can make himself understood using this intuitive grasp. The character can make untrained Skill Tests with the [Linguistics](../skills/linguistics-skill.md) Skill even though it is a Specialist Skill. Being a Polyglot is not the same as having a true knowledge of a language, and characters must make a Linguistics Skill Test (along with the –20 modifier for being untrained) to have more than the most basic conversations or exchanges of ideas.
 
 _Source: BC Core Rulebook, p. 130_
 

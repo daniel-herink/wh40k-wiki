@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 4
 
-**Skills:** Awareness (Per) +10, Tracking (Int) +20
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +10, [Tracking](../skills/tracking-skill.md) (Int) +20
 
 **Talents:** [Furious Assault](../talents/furious-assault.md), [Hardy](../talents/hardy.md), [Heightened Senses](../talents/heightened-senses.md) (Smell)
 

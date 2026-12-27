@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 15
 
-**Skills:** Awareness (Per) +10, Charm (Fel) +20, Common Lore (Imperium, War) (Int) +10, Deceive (Fel) +20, Evaluate (Per) +10, Intimidate (S) +10, Logic (Int) +10, Scrutiny (Per) +10, Speak Language (Low Gothic, High Gothic, Kroot, Tau), Trade (Trader) (Fel) +20
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +10, [Charm](../skills/charm-skill.md) (Fel) +20, [Common Lore](../skills/common-lore-skill.md) (Imperium, War) (Int) +10, [Deceive](../skills/deceive-skill.md) (Fel) +20, [Evaluate](../skills/evaluate-skill.md) (Per) +10, [Intimidate](../skills/intimidate-skill.md) (S) +10, [Logic](../skills/logic-skill.md) (Int) +10, [Scrutiny](../skills/scrutiny-skill.md) (Per) +10, [Speak Language](../skills/speak-language-skill.md) (Low Gothic, High Gothic, Kroot, Tau), [Trade](../skills/trade-skill.md) (Trader) (Fel) +20
 
 **Talents:** [Light Sleeper](../talents/light-sleeper.md), [Master Orator](../talents/master-orator.md), [Polyglot](../talents/polyglot.md), [Talented](../talents/talented.md) (Charm)
 
@@ -40,7 +40,7 @@ _This Tau device adds a +10 bonus to Interaction Skill Tests by helpfully select
 
 ### Special rules
 
-**Barter and Trade:** Tau of the Water Caste can use Trade (Trader) to determine how successfully they can arrange exchanges of goods and services. The use of this skill is identical to Barter (found in Dark Heresy) and Commerce (found in [Rogue Trader](../creatures/rogue-trader.md)). In addition, whenever successfully using Trade (Trader), Barter, or Commerce Skill Tests, Water Caste Tau gain one bonus degree of Success.
+**Barter and Trade:** Tau of the Water Caste can use Trade (Trader) to determine how successfully they can arrange exchanges of goods and services. The use of this skill is identical to Barter (found in Dark Heresy) and Commerce (found in [Rogue Trader](../creatures/rogue-trader.md)). In addition, whenever successfully using [Trade](../skills/trade-skill.md) (Trader), [Barter](../skills/barter-skill.md), or [Commerce](../skills/commerce-skill.md) Skill Tests, Water Caste Tau gain one bonus degree of Success.
 
 _Source: DW The Achilus Assault, p. 112_
 

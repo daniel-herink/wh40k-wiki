@@ -3,7 +3,7 @@ title: "Cursed Oracle"
 slug: cursed-oracle
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [creature, heretics-and-cultists, line-bc]
 sources:
@@ -31,7 +31,7 @@ sources:
 
 **Total TB:** 3
 
-**Skills:** Forbidden Lore (Daemonology, Heresy) (Int), Intimidate (S), Parry (WS), Psyniscience (WP) +10
+**Skills:** [Forbidden Lore](../skills/forbidden-lore-skill.md) (Daemonology, Heresy) (Int), [Intimidate](../skills/intimidate-skill.md) (S), [Parry](../skills/parry-skill.md) (WS), [Psyniscience](../skills/psyniscience-skill.md) (WP) +10
 
 **Talents:** [Psy Rating](../talents/psy-rating.md) 4, [Strong Minded](../talents/strong-minded.md), [Warp Sense](../talents/warp-sense.md)
 

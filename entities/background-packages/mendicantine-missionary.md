@@ -3,7 +3,7 @@ title: "Mendicantine Missionary"
 slug: mendicantine-missionary
 type: background-package
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dh1]
 tags: [background-package, line-dh1]
 sources:
@@ -21,7 +21,7 @@ Dark Heresy [background package](background-packages.md), chosen at character cr
 
 ## Effects
 
-**Skills:** You gain Common Lore (Imperium) (Int), Navigation (Surface) (Int), Scholastic Lore (Legends) (Int) and Survival (Int).
+**Skills:** You gain [Common Lore](../skills/common-lore-skill.md) (Imperium) (Int), [Navigation](../skills/navigation-skill.md) (Surface) (Int), [Scholastic Lore](../skills/scholastic-lore-skill.md) (Legends) (Int) and Survival (Int).
 
 **Equipment:** Owing to your vow of poverty, halve the amount of Thrones you gain for starting money. Also, you have a social class level of Outcast for determining monthly income (see page 124 of Dark Heresy).
 

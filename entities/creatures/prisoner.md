@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 3
 
-**Skills:** Awareness (Per), Barter (Fel), Concealment (Ag), Deceive (Fel), Tech-Use (Int), Trade (Labourer)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Barter](../skills/barter-skill.md) (Fel), [Concealment](../skills/concealment-skill.md) (Ag), [Deceive](../skills/deceive-skill.md) (Fel), [Tech-Use](../skills/tech-use-skill.md) (Int), [Trade](../skills/trade-skill.md) (Labourer)
 
 **Talents:** [Jaded](../talents/jaded.md)
 

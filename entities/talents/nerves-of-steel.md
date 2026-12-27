@@ -3,7 +3,7 @@ title: "Nerves of Steel"
 slug: nerves-of-steel
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-26
 lines: [dh1, rt, dw, bc, ow]
 tags: [talent, line-dh1, line-rt, line-dw, line-bc, line-ow]
 sources:
@@ -48,7 +48,7 @@ _Source: DW Core Rulebook, p. 124_
 
 ### Black Crusade – Core Rulebook
 
-Long years on the battlefield enable the character to remain calm as fire rains down all around him. The character may reroll failed Willpower Tests to avoid or recover from Pinning. In addition is seldom impressed by the aggressive displays of his enemies and gains a +10 to Willpower Tests when resisting the effects of enemy Intimidation Skill attempts.
+Long years on the battlefield enable the character to remain calm as fire rains down all around him. The character may reroll failed Willpower Tests to avoid or recover from Pinning. In addition is seldom impressed by the aggressive displays of his enemies and gains a +10 to Willpower Tests when resisting the effects of enemy [Intimidation](../skills/intimidate-skill.md) Skill attempts.
 
 _Source: BC Core Rulebook, p. 129_
 
@@ -56,6 +56,6 @@ Same text in: OW Core Rulebook, p. 150.
 
 ### Black Crusade – Tome of Excess
 
-The character remains calm and impervious to intimidating behaviour. In addition to the normal benefits, in a Social Conflict the character gains +20 in the Opposed Test if his opponent uses the Intimidate Skill.
+The character remains calm and impervious to intimidating behaviour. In addition to the normal benefits, in a Social Conflict the character gains +20 in the Opposed Test if his opponent uses the [Intimidate](../skills/intimidate-skill.md) Skill.
 
 _Source: BC Tome of Excess, p. 66_

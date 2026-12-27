@@ -3,7 +3,7 @@ title: "Hormagaunt"
 slug: hormagaunt
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [creature, tyranids, line-dw]
 sources:
@@ -36,7 +36,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Wounds:** 9
 
-**Skills:** Acrobatics (Ag) +20, Awareness (Per), Dodge (Ag) +10, Silent Move (Ag), Swim (S) +10
+**Skills:** [Acrobatics](../skills/acrobatics-skill.md) (Ag) +20, [Awareness](../skills/awareness-skill.md) (Per), [Dodge](../skills/dodge-skill.md) (Ag) +10, [Silent Move](../skills/silent-move-skill.md) (Ag), [Swim](../skills/swim-skill.md) (S) +10
 
 **Talents:** [Leap Up](../talents/leap-up.md), [Swift Attack](../talents/swift-attack.md)
 
@@ -82,7 +82,7 @@ _Source: DW Core Rulebook, p. 372_
 
 **Wounds:** Magnitude 30
 
-**Skills:** Awareness (Per), Dodge (Ag) +10
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Dodge](../skills/dodge-skill.md) (Ag) +10
 
 **Traits:** [Overwhelming](../traits/overwhelming.md) (Horde)
 

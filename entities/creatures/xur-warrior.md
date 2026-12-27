@@ -29,7 +29,7 @@ sources:
 
 **Total TB:** 3
 
-**Skills:** Acrobatics (Ag), Athletics (S), Awareness (Per), Dodge +10 (Ag), Survival +10 (Per)
+**Skills:** [Acrobatics](../skills/acrobatics-skill.md) (Ag), [Athletics](../skills/athletics-skill.md) (S), [Awareness](../skills/awareness-skill.md) (Per), [Dodge](../skills/dodge-skill.md) +10 (Ag), [Survival](../skills/survival-skill.md) +10 (Per)
 
 **Talents:** [Berserk Charge](../talents/berserk-charge.md), [Double Team](../talents/double-team.md), [Fearless](../talents/fearless.md), [Lightning Reflexes](../talents/lightning-reflexes.md), [Swift Attack](../talents/swift-attack.md), Zealous Pride
 

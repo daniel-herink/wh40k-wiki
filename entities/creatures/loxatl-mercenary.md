@@ -25,7 +25,7 @@ sources:
 
 **Wounds:** 28
 
-**Skills:** Awareness (Per), Dodge (Ag), Climb (S) +20, Concealment (Ag) +10, Search (Per) +10, Shadowing (Ag), Silent Move (Ag) +10, Secret Tongue (Loxatl) (Int), Swim (S) +20, Tracking (Int) +10
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Dodge](../skills/dodge-skill.md) (Ag), [Climb](../skills/climb-skill.md) (S) +20, [Concealment](../skills/concealment-skill.md) (Ag) +10, [Search](../skills/search-skill.md) (Per) +10, [Shadowing](../skills/shadowing-skill.md) (Ag), [Silent Move](../skills/silent-move-skill.md) (Ag) +10, [Secret Tongue](../skills/secret-tongue-skill.md) (Loxatl) (Int), [Swim](../skills/swim-skill.md) (S) +20, [Tracking](../skills/tracking-skill.md) (Int) +10
 
 **Talents:** [Heightened Senses](../talents/heightened-senses.md) (Taste, Touch), [Talented](../talents/talented.md) (Climb, Swim)
 
@@ -47,9 +47,9 @@ sources:
 
 **Horde:** Loxatl can be used as a Horde. (See the Horde rules on page 359 of the Deathwatch Rulebook). While in a Horde Loxatl gain the Tactical Formation and Fear 1 (Disturbing) Traits. Alter the Size Trait upward as appropriate for Horde magnitude.
 
-**Slimy Hide:** The Loxatl’s slimy hide gives it additional protection against laser-based attacks, increasing its AP to 4 against las weapons. In addition, the Loxatl receives a +10 bonus to all Concealment Tests due to the chameleonic nature of its skin.
+**Slimy Hide:** The Loxatl’s slimy hide gives it additional protection against laser-based attacks, increasing its AP to 4 against las weapons. In addition, the Loxatl receives a +10 bonus to all [Concealment](../skills/concealment-skill.md) Tests due to the chameleonic nature of its skin.
 
-**Unnatural Senses:** Within 75 metres, a Loxatl can locate enemies even if they are out of sight or hidden in some way (by disguise, or a psychic power for example). A Loxatl can taste for known enemies over considerably longer ranges (up to several kilometers at the GM’s discretion) by using Awareness, Tracking and Search Skills.
+**Unnatural Senses:** Within 75 metres, a Loxatl can locate enemies even if they are out of sight or hidden in some way (by disguise, or a psychic power for example). A Loxatl can taste for known enemies over considerably longer ranges (up to several kilometers at the GM’s discretion) by using [Awareness](../skills/awareness-skill.md), [Tracking](../skills/tracking-skill.md) and [Search](../skills/search-skill.md) Skills.
 
 **Wall Runner:** Loxatl count all surfaces as Routine (+20) difficulty for Climbing Tests and move at full speed on even sheer or overhanging surfaces. The GM may simply forego making climbing rolls for Loxatl except under exceptional circumstances such as taking damage.
 

@@ -3,7 +3,7 @@ title: "Novamarines Chapter Advances (DW)"
 slug: novamarines-chapter-advances-dw
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dw]
 tags: [chapter-advances, line-dw]
 sources:
@@ -20,9 +20,9 @@ Solo and Squad Mode abilities: [Novamarines](../mode-abilities/novamarines-solo-
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Lore: Common (any two) | 100 | Skill | – |
-| Lore: Common (any two) +10 | 100 | Skill | Lore: Common (any two) |
-| Lore: Common (any two) +20 | 100 | Skill | Lore: Common (any two) +10 |
+| [Lore: Common](../skills/common-lore-skill.md) (any two) | 100 | Skill | – |
+| [Lore: Common](../skills/common-lore-skill.md) (any two) +10 | 100 | Skill | Lore: Common (any two) |
+| [Lore: Common](../skills/common-lore-skill.md) (any two) +20 | 100 | Skill | Lore: Common (any two) +10 |
 | [Infused Knowledge (any)](../talents/infused-knowledge.md) | 600 | Talent | Int 40 |
 | [Talented (any)](../talents/talented.md) | 600 | Talent | – |
 

@@ -3,7 +3,7 @@ title: "Manhunter (RT)"
 slug: manhunter-rt
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [rt]
 tags: [alternate-rank, line-rt]
 sources:
@@ -37,19 +37,19 @@ Talents and traits introduced here: [Killer's Eye](../talents/killers-eye.md), [
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Awareness | 100 | Skill | — |
-| Inquiry | 100 | Skill | — |
-| Awareness +10 | 200 | Skill | Awareness |
-| Concealment | 200 | Skill | — |
-| Dodge | 200 | Skill | — |
-| Inquiry +10 | 200 | Skill | Inquiry |
-| Shadowing | 200 | Skill | — |
-| Silent Move | 200 | Skill | — |
-| Concealment +10 | 300 | Skill | Concealment |
-| Disguise | 300 | Skill | — |
-| Dodge +10 | 300 | Skill | Dodge |
-| Shadowing +10 | 300 | Skill | Shadowing |
-| Silent Move +10 | 300 | Skill | Silent Move |
+| [Awareness](../skills/awareness-skill.md) | 100 | Skill | — |
+| [Inquiry](../skills/inquiry-skill.md) | 100 | Skill | — |
+| [Awareness](../skills/awareness-skill.md) +10 | 200 | Skill | Awareness |
+| [Concealment](../skills/concealment-skill.md) | 200 | Skill | — |
+| [Dodge](../skills/dodge-skill.md) | 200 | Skill | — |
+| [Inquiry](../skills/inquiry-skill.md) +10 | 200 | Skill | Inquiry |
+| [Shadowing](../skills/shadowing-skill.md) | 200 | Skill | — |
+| [Silent Move](../skills/silent-move-skill.md) | 200 | Skill | — |
+| [Concealment](../skills/concealment-skill.md) +10 | 300 | Skill | Concealment |
+| [Disguise](../skills/disguise-skill.md) | 300 | Skill | — |
+| [Dodge](../skills/dodge-skill.md) +10 | 300 | Skill | Dodge |
+| [Shadowing](../skills/shadowing-skill.md) +10 | 300 | Skill | Shadowing |
+| [Silent Move](../skills/silent-move-skill.md) +10 | 300 | Skill | Silent Move |
 | [Disarm](../talents/disarm.md) | 200 | Talent | Ag 30 |
 | [Takedown](../talents/takedown.md) | 200 | Talent | — |
 | [Bloodtracker](../talents/bloodtracker.md) | 500 | Talent | — |

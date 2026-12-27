@@ -32,7 +32,7 @@ sources:
 
 **Infamy Points:** 2
 
-**Skills:** Acrobatics (Ag), Athletics (S), Awareness (Per), Common Lore (War) (Int), Dodge (Ag), Forbidden Lore (Adeptus Astartes, The Horus Heresy and the Long War) (Int), Linguistics (Int), Navigate (Surface), Operate (Surface) (Int), Parry (WS) +10, Security (Int), Survival (Int) +10
+**Skills:** [Acrobatics](../skills/acrobatics-skill.md) (Ag), [Athletics](../skills/athletics-skill.md) (S), [Awareness](../skills/awareness-skill.md) (Per), [Common Lore](../skills/common-lore-skill.md) (War) (Int), [Dodge](../skills/dodge-skill.md) (Ag), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Adeptus Astartes, The Horus Heresy and the Long War) (Int), [Linguistics](../skills/linguistics-skill.md) (Int), [Navigate](../skills/navigate-skill.md) (Surface), [Operate](../skills/operate-skill.md) (Surface) (Int), [Parry](../skills/parry-skill.md) (WS) +10, [Security](../skills/security-skill.md) (Int), [Survival](../skills/survival-skill.md) (Int) +10
 
 **Talents:** [Ambidextrous](../talents/ambidextrous.md), [Blind Fighting](../talents/blind-fighting.md), [Bulging Biceps](../talents/bulging-biceps.md), [Legion Weapon Training](../talents/legion-weapon-training.md), [Hatred](../talents/hatred.md) (Adeptus Astartes), [Heightened Senses](../talents/heightened-senses.md) (Hearing, Sight), [Jaded](../talents/jaded.md), [Nerves of Steel](../talents/nerves-of-steel.md), [Quick Draw](../talents/quick-draw.md), [Resistance](../talents/resistance.md) (Cold, Heat, Poisons), Sidearms, [Sure Strike](../talents/sure-strike.md), [Two Weapon Wielder](../talents/two-weapon-wielder.md), [Unarmed Warrior](../talents/unarmed-warrior.md)
 

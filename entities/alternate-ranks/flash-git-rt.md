@@ -3,7 +3,7 @@ title: "Flash Git (RT)"
 slug: flash-git-rt
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt]
 tags: [alternate-rank, line-rt, fan-made]
 authority: fan
@@ -33,15 +33,15 @@ Talents and traits introduced here: [Weapon-Tech](../talents/weapon-tech.md), [G
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Barter | 200 | Skill | — |
-| Barter +10 | 200 | Skill | Barter |
-| Barter +20 | 200 | Skill | Barter +10 |
-| Evaluate | 200 | Skill | — |
-| Evaluate +10 | 200 | Skill | Evaluate |
-| Evaluate +20 | 200 | Skill | Evaluate +10 |
-| Tech Use | 200 | Skill | — |
-| Tech Use +10 | 200 | Skill | Tech Use |
-| Gamble | 200 | Skill | — |
+| [Barter](../skills/barter-skill.md) | 200 | Skill | — |
+| [Barter](../skills/barter-skill.md) +10 | 200 | Skill | Barter |
+| [Barter](../skills/barter-skill.md) +20 | 200 | Skill | Barter +10 |
+| [Evaluate](../skills/evaluate-skill.md) | 200 | Skill | — |
+| [Evaluate](../skills/evaluate-skill.md) +10 | 200 | Skill | Evaluate |
+| [Evaluate](../skills/evaluate-skill.md) +20 | 200 | Skill | Evaluate +10 |
+| [Tech Use](../skills/tech-use-skill.md) | 200 | Skill | — |
+| [Tech Use](../skills/tech-use-skill.md) +10 | 200 | Skill | Tech Use |
+| [Gamble](../skills/gamble-skill.md) | 200 | Skill | — |
 | [Heavy Weapon Training (Choose One)](../talents/heavy-weapon-training.md) | 300 | Talent | — |
 | [Ded ‘Ard](../talents/ded-ard.md) | 500 | Talent | ‘Ard, T 50 |
 | [Hip Shooting](../talents/hip-shooting.md) | 500 | Talent | BS 40, Ag 40 |

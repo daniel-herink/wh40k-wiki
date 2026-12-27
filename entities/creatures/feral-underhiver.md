@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 7
 
-**Skills:** Awareness, Intimidate, Search
+**Skills:** [Awareness](../skills/awareness-skill.md), [Intimidate](../skills/intimidate-skill.md), [Search](../skills/search-skill.md)
 
 **Talents:** [Double Team](../talents/double-team.md)
 

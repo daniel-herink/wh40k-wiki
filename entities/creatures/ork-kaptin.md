@@ -29,7 +29,7 @@ sources:
 
 **Total TB:** 10
 
-**Skills:** Awareness (Per) +10, Barter (Fel), Carouse (T) +10, Climb (S), Command +20 (Fel), Common Lore (Ork) (Int) +20, Common Lore (War) (Int) +20, Common Lore (Koronus Expanse) (Int), Dodge (Ag), Intimidate +20 (S), Navigation (Stellar) (Int), Pilot (Flyers, Space Craft), Speak Language (Low Gothic, Ork) (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +10, [Barter](../skills/barter-skill.md) (Fel), [Carouse](../skills/carouse-skill.md) (T) +10, [Climb](../skills/climb-skill.md) (S), [Command](../skills/command-skill.md) +20 (Fel), [Common Lore](../skills/common-lore-skill.md) (Ork) (Int) +20, [Common Lore](../skills/common-lore-skill.md) (War) (Int) +20, [Common Lore](../skills/common-lore-skill.md) (Koronus Expanse) (Int), [Dodge](../skills/dodge-skill.md) (Ag), [Intimidate](../skills/intimidate-skill.md) +20 (S), [Navigation](../skills/navigation-skill.md) (Stellar) (Int), [Pilot](../skills/pilot-skill.md) (Flyers, Space Craft), [Speak Language](../skills/speak-language-skill.md) (Low Gothic, Ork) (Int)
 
 **Talents:** [Air of Authority](../talents/air-of-authority.md), [Bulging Biceps](../talents/bulging-biceps.md), Common Lore (Ork, The Expanse), [Crushing Blow](../talents/crushing-blow.md), [Fearless](../talents/fearless.md), [Furious Assault](../talents/furious-assault.md), [Hardy](../talents/hardy.md), [Into the Jaws of Hell](../talents/into-the-jaws-of-hell.md), [Iron Discipline](../talents/iron-discipline.md), [Iron Jaw](../talents/iron-jaw.md), [Touched by the Fates](../talents/touched-by-the-fates.md), [True Grit](../talents/true-grit.md)
 

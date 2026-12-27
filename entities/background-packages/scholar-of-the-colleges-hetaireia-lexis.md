@@ -3,7 +3,7 @@ title: "Scholar of the Colleges Hetaireia Lexis"
 slug: scholar-of-the-colleges-hetaireia-lexis
 type: background-package
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dh1]
 tags: [background-package, line-dh1]
 sources:
@@ -24,7 +24,7 @@ Dark Heresy [background package](background-packages.md), chosen at character cr
 
 **Characteristics:** Increase your Intelligence by +3. Reduce your Weapon Skill and Strength each by –5.
 
-**Skills:** You gain Ciphers (Secret Society—Hetaireia) (Int), Forbidden Lore (any one) (Int), and Scholastic Lore (any one) (Int) as starting Skills.
+**Skills:** You gain [Ciphers](../skills/ciphers-skill.md) (Secret Society—Hetaireia) (Int), [Forbidden Lore](../skills/forbidden-lore-skill.md) (any one) (Int), and [Scholastic Lore](../skills/scholastic-lore-skill.md) (any one) (Int) as starting Skills.
 
 **Talents:** You begin the game with [Peer](../talents/peer.md) (Academic).
 

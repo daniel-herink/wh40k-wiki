@@ -3,7 +3,7 @@ title: "Warp Sense"
 slug: warp-sense
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-26
 lines: [rt, dw, bc, ow, dh2]
 tags: [talent, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -28,7 +28,7 @@ sources:
 
 ## Rules text
 
-The Explorer’s senses have evolved to perceive the warp in parallel with the physical world, though it requires some concentration to do so. After gaining this Talent, using the Psyniscience Skill requires a Half Action instead of a Full Action.
+The Explorer’s senses have evolved to perceive the warp in parallel with the physical world, though it requires some concentration to do so. After gaining this Talent, using the [Psyniscience](../skills/psyniscience-skill.md) Skill requires a Half Action instead of a Full Action.
 
 _Source: RT Core Rulebook, p. 109_
 
@@ -36,7 +36,7 @@ Same text in: DW Core Rulebook, p. 130.
 
 ### Black Crusade
 
-The character’s senses have evolved to perceive the Warp in parallel with the physical world. After gaining this talent, using the Psyniscience Skill requires a Free Action instead of a Half Action. In addition, the character can passively detect psychic effects and entities without the need to actively seek them out. Whenever the character could detect such warp signature or creature the GM may allow him to make a Psyniscience Skill Test to detect it, in the same way he might use Awareness to spot an ambush without knowing it is there.
+The character’s senses have evolved to perceive the Warp in parallel with the physical world. After gaining this talent, using the [Psyniscience](../skills/psyniscience-skill.md) Skill requires a Free Action instead of a Half Action. In addition, the character can passively detect psychic effects and entities without the need to actively seek them out. Whenever the character could detect such warp signature or creature the GM may allow him to make a Psyniscience Skill Test to detect it, in the same way he might use Awareness to spot an ambush without knowing it is there.
 
 _Source: BC Core Rulebook, p. 134_
 
@@ -44,6 +44,6 @@ Same text in: OW Core Rulebook, p. 154.
 
 ### Dark Heresy (2nd ed.)
 
-The Acolyte’s senses have evolved to perceive the Warp in parallel with the physical world. The character can use the Psyniscience Skill as a Free Action instead of as a Half Action. He can also passively detect psychic effects and entities without the need to actively seek them out. Whenever the character could detect such a Warp signature or a creature, the GM can allow him to make a Psyniscience skill test to detect it, in the same way he could use Awareness to spot an ambush without knowing it is there.
+The Acolyte’s senses have evolved to perceive the Warp in parallel with the physical world. The character can use the [Psyniscience](../skills/psyniscience-skill.md) Skill as a Free Action instead of as a Half Action. He can also passively detect psychic effects and entities without the need to actively seek them out. Whenever the character could detect such a Warp signature or a creature, the GM can allow him to make a Psyniscience skill test to detect it, in the same way he could use Awareness to spot an ambush without knowing it is there.
 
 _Source: DH2 Core Rulebook, p. 134_

@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 6
 
-**Skills:** Awareness (Per), Climb (S), Concealment (Ag), Dodge (Ag), Silent Move (Ag) +10, Swim (S)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Climb](../skills/climb-skill.md) (S), [Concealment](../skills/concealment-skill.md) (Ag), [Dodge](../skills/dodge-skill.md) (Ag), [Silent Move](../skills/silent-move-skill.md) (Ag) +10, [Swim](../skills/swim-skill.md) (S)
 
 **Talents:** [Ambidextrous](../talents/ambidextrous.md), [Crushing Blow](../talents/crushing-blow.md), [Fearless](../talents/fearless.md), Genestealer’s Kiss, [Hard Target](../talents/hard-target.md), Hypnotic Gaze, [Leap Up](../talents/leap-up.md), [Lightning Attack](../talents/lightning-attack.md), [Lightning Reflexes](../talents/lightning-reflexes.md), [Resistance](../talents/resistance.md) (Psychic Powers, Cold, Poisons), [Step Aside](../talents/step-aside.md), [Swift Attack](../talents/swift-attack.md)
 
@@ -40,7 +40,7 @@ sources:
 
 ### Special rules
 
-**Genestealer’s Kiss:** Like its lesser kin, a Broodlord’s bite can infect its victims with the alien’s genetic material. Once a target has been bitten by a Broodlord, he must succeed at a Difficult (–10) Toughness Test or become the host for the Broodlord’s DNA. After several (2d10+4) hours, the victim becomes completely enthralled by the Broodlord, and obeys its psychic commands without question. A Very Hard (–30) Medicae Test can remove the Broodlord’s taint, but doing so requires a week of care in an advanced medicae facility.
+**Genestealer’s Kiss:** Like its lesser kin, a Broodlord’s bite can infect its victims with the alien’s genetic material. Once a target has been bitten by a Broodlord, he must succeed at a Difficult (–10) Toughness Test or become the host for the Broodlord’s DNA. After several (2d10+4) hours, the victim becomes completely enthralled by the Broodlord, and obeys its psychic commands without question. A Very Hard (–30) [Medicae](../skills/medicae-skill.md) Test can remove the Broodlord’s taint, but doing so requires a week of care in an advanced medicae facility.
 
 **Hypnotic Gaze:** The Broodlord’s gaze can subvert its prey’s willpower and consciousness, leaving the victim enthralled and at its mercy. The Broodlord may use a Half Action to attempt to hypnotise an opponent within 5 metres. The target must succeed at an Opposed Willpower Test or stand helplessly, unable to perform any actions, for 1d5+1 Turns; the victim will have only a vague recollection of events during that time.
 

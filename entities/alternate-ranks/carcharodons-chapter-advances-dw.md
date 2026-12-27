@@ -3,7 +3,7 @@ title: "Carcharodons Chapter Advances (DW)"
 slug: carcharodons-chapter-advances-dw
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dw]
 tags: [chapter-advances, line-dw]
 sources:
@@ -20,14 +20,14 @@ Solo and Squad Mode abilities: [Carcharodons](../mode-abilities/carcharodons-sol
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Swim | 100 | Skill | – |
-| Concealment | 200 | Skill | – |
-| Lore: Common (Imperial Creed) | 200 | Skill | – |
-| Lore: Scholastic (Imperial Creed) | 200 | Skill | – |
-| Silent Move | 200 | Skill | – |
-| Speak Language (High Gothic) +10 | 200 | Skill | Speak Langauge (High Gothic) |
-| Concealment+10 | 500 | Skill | Concealment |
-| Silent Move+10 | 500 | Skill | Silent Move |
+| [Swim](../skills/swim-skill.md) | 100 | Skill | – |
+| [Concealment](../skills/concealment-skill.md) | 200 | Skill | – |
+| [Lore: Common](../skills/common-lore-skill.md) (Imperial Creed) | 200 | Skill | – |
+| [Lore: Scholastic](../skills/scholastic-lore-skill.md) (Imperial Creed) | 200 | Skill | – |
+| [Silent Move](../skills/silent-move-skill.md) | 200 | Skill | – |
+| [Speak Language](../skills/speak-language-skill.md) (High Gothic) +10 | 200 | Skill | Speak Langauge (High Gothic) |
+| [Concealment](../skills/concealment-skill.md)+10 | 500 | Skill | Concealment |
+| [Silent Move](../skills/silent-move-skill.md)+10 | 500 | Skill | Silent Move |
 | [Flesh Render](../talents/flesh-render.md) | 250 | Talent | – |
 | [Frenzy](../talents/frenzy.md) | 250 | Talent | – |
 | [Mental Rage](../talents/mental-rage.md) | 500 | Talent | – |

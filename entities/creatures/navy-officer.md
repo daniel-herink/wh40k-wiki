@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 12
 
-**Skills:** Awareness (Per), Climb (S), Command (Fel) +10, Common Lore (Imperium, Void, Imperial Navy, War) (Int), Navigation (Stellar) (Int), Speak Language (High Gothic, Low Gothic) (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Climb](../skills/climb-skill.md) (S), [Command](../skills/command-skill.md) (Fel) +10, [Common Lore](../skills/common-lore-skill.md) (Imperium, Void, Imperial Navy, War) (Int), [Navigation](../skills/navigation-skill.md) (Stellar) (Int), [Speak Language](../skills/speak-language-skill.md) (High Gothic, Low Gothic) (Int)
 
 **Talents:** [Basic Weapon Training](../talents/basic-weapon-training.md) (Las, SP), [Nerves of Steel](../talents/nerves-of-steel.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Primitive, Universal), [Peer](../talents/peer.md) (Imperial Navy), [Pistol Training](../talents/pistol-training.md) (Universal)
 

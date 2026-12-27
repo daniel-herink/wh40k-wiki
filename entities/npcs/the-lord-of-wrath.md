@@ -34,7 +34,7 @@ sources:
 | Armour | 10 | 10 | 10 | 12 | 10 | 10 |
 | Total defence | 26 | 26 | 26 | 28 | 26 | 26 |
 
-**Skills:** Athletics (S) +30 (Ag) +20, Awareness (Per), Command (Fel) +20, Dodge (Ag), Intimidate (S), Parry (WS) +20
+**Skills:** [Athletics](../skills/athletics-skill.md) (S) +30 (Ag) +20, [Awareness](../skills/awareness-skill.md) (Per), [Command](../skills/command-skill.md) (Fel) +20, [Dodge](../skills/dodge-skill.md) (Ag), [Intimidate](../skills/intimidate-skill.md) (S), [Parry](../skills/parry-skill.md) (WS) +20
 
 **Talents:** [Ambidextrous](../talents/ambidextrous.md), [Blade Master](../talents/blademaster.md), [Blind Fighting](../talents/blind-fighting.md), [Combat Master](../talents/combat-master.md), [Disarm](../talents/disarm.md), [Killing Strike](../talents/killing-strike.md), [Lightning Attack](../talents/lightning-attack.md), [Warp Sense](../talents/warp-sense.md)
 

@@ -3,7 +3,7 @@ title: "Regiment Types (OW)"
 slug: regiment-types
 type: ow-regiment-creation
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [ow]
 tags: [regiment-creation, line-ow]
 sources:
@@ -54,7 +54,7 @@ Part of [regiment creation](regiment-creation.md). Choose one. It counts as one 
 
 **Characteristics:** –3 Weapon Skill, +3 Intelligence
 
-**Starting Skills:** Operate (Surface)
+**Starting Skills:** [Operate](../skills/operate-skill.md) (Surface)
 
 **Starting Talents:** [Technical Knock](../talents/technical-knock.md)
 
@@ -70,7 +70,7 @@ _Source: OW Core Rulebook, p. 65_
 
 **Characteristics:** +3 Perception, –3 Willpower
 
-**Starting Skills:** Awareness
+**Starting Skills:** [Awareness](../skills/awareness-skill.md)
 
 **Starting Talents:** [Combat Sense](../talents/combat-sense.md)
 
@@ -86,7 +86,7 @@ _Source: OW Core Rulebook, p. 65_
 
 **Characteristics:** +3 Agility, –3 Fellowship
 
-**Starting Skills:** Operate (Aeronautica)
+**Starting Skills:** [Operate](../skills/operate-skill.md) (Aeronautica)
 
 **Starting Talents:** [Catfall](../talents/catfall.md)
 
@@ -102,7 +102,7 @@ _Source: OW Core Rulebook, p. 66_
 
 **Characteristics:** +3 Ballistic Skill, –3 Strength
 
-**Starting Skills:** Operate (Surface)
+**Starting Skills:** [Operate](../skills/operate-skill.md) (Surface)
 
 **Starting Talents:** [Resistance](../talents/resistance.md) (Fear)
 
@@ -118,7 +118,7 @@ _Source: OW Core Rulebook, p. 66_
 
 **Characteristics:** +3 Agility, –3 Toughness
 
-**Starting Skills:** Navigate (Surface)
+**Starting Skills:** [Navigate](../skills/navigate-skill.md) (Surface)
 
 **Starting Talents:** [Sprint](../talents/sprint.md)
 
@@ -134,7 +134,7 @@ _Source: OW Core Rulebook, p. 66_
 
 **Characteristics:** +3 Strength, –3 Intelligence
 
-**Starting Skills:** Athletics
+**Starting Skills:** [Athletics](../skills/athletics-skill.md)
 
 **Starting Talents:** [Rapid Reload](../talents/rapid-reload.md)
 
@@ -150,7 +150,7 @@ _Source: OW Core Rulebook, p. 66_
 
 **Characteristics:** +3 Agility, –3 Perception
 
-**Starting Skills:** Operate (Surface)
+**Starting Skills:** [Operate](../skills/operate-skill.md) (Surface)
 
 **Starting Talents:** [Rapid Reload](../talents/rapid-reload.md)
 
@@ -166,7 +166,7 @@ _Source: OW Core Rulebook, p. 66_
 
 **Characteristics:** +3 Toughness, –3 Intelligence
 
-**Starting Skills:** Tech-Use
+**Starting Skills:** [Tech-Use](../skills/tech-use-skill.md)
 
 **Starting Talents:** [Nerves of Steel](../talents/nerves-of-steel.md)
 
@@ -186,7 +186,7 @@ The following new Regiment Types allows for Game Masters and players to build ne
 
 **Characteristics:** +3 Ballistic Skill, –3 Toughness
 
-**Starting Skills:** Operate (Surface)
+**Starting Skills:** [Operate](../skills/operate-skill.md) (Surface)
 
 **Starting Talents:** [Bombardier](../talents/bombardier.md)
 
@@ -202,7 +202,7 @@ _Source: OW Hammer of the Emperor, p. 41_
 
 **Characteristics:** +3 Perception, –3 Fellowship
 
-**Starting Skills:** Stealth
+**Starting Skills:** [Stealth](../skills/stealth-skill.md)
 
 **Starting Talents:** [Ambush](../talents/ambush.md)
 
@@ -218,7 +218,7 @@ _Source: OW Hammer of the Emperor, p. 41_
 
 **Characteristics:** +3 Ballistic Skill, +3 Toughness, –3 Perception.
 
-**Starting Skills:** Tech-Use
+**Starting Skills:** [Tech-Use](../skills/tech-use-skill.md)
 
 **Starting Talents:** [Bombardier](../talents/bombardier.md)
 
@@ -234,7 +234,7 @@ _Source: OW Hammer of the Emperor, p. 41_
 
 **Characteristics:** +6 Agility, –6 Toughness
 
-**Starting Skills:** Operate (Surface), Tech-Use
+**Starting Skills:** [Operate](../skills/operate-skill.md) (Surface), [Tech-Use](../skills/tech-use-skill.md)
 
 **Starting Talents:** [Push the Limit](../talents/push-the-limit.md), [Tank Hunter](../talents/tank-hunter.md)
 
@@ -250,7 +250,7 @@ _Source: OW Hammer of the Emperor, p. 41–42_
 
 **Characteristics:** +3 Agility, –3 Ballistic Skill
 
-**Starting Skills:** Survival
+**Starting Skills:** [Survival](../skills/survival-skill.md)
 
 **Starting Talents:** [Catfall](../talents/catfall.md)
 
@@ -270,7 +270,7 @@ The following new Regiment Types allow Game Masters and players to build regimen
 
 **Characteristics:** +3 Weapon Skill, –3 Intelligence
 
-**Starting Skills:** Dodge or Parry
+**Starting Skills:** [Dodge](../skills/dodge-skill.md) or [Parry](../skills/parry-skill.md)
 
 **Starting Talents:** [Lightning Reflexes](../talents/lightning-reflexes.md)
 
@@ -288,7 +288,7 @@ _Source: OW Shield of Humanity, p. 33_
 
 **Characteristics:** +3 Perception, –3 Toughness
 
-**Starting Skills:** Awareness
+**Starting Skills:** [Awareness](../skills/awareness-skill.md)
 
 **Starting Talents:** [Lightning Reflexes](../talents/lightning-reflexes.md)
 
@@ -304,7 +304,7 @@ _Source: OW Shield of Humanity, p. 33_
 
 **Characteristics:** +3 Agility, –3 Toughness
 
-**Starting Skills:** Operate (Surface), Tech-Use
+**Starting Skills:** [Operate](../skills/operate-skill.md) (Surface), [Tech-Use](../skills/tech-use-skill.md)
 
 **Starting Talents:** [Combat Sense](../talents/combat-sense.md) or [Accelerated Repairs](../talents/accelerated-repairs.md)
 
@@ -320,7 +320,7 @@ _Source: OW Shield of Humanity, p. 33–34_
 
 **Characteristics:** +3 Intelligence, –3 Strength
 
-**Starting Skills:** Operate (Surface)
+**Starting Skills:** [Operate](../skills/operate-skill.md) (Surface)
 
 **Starting Talents:** [Nerves of Steel](../talents/nerves-of-steel.md) or [Battlefield Tech-Wright](../talents/battlefield-tech-wright.md)
 
@@ -336,7 +336,7 @@ _Source: OW Shield of Humanity, p. 34_
 
 **Characteristics:** –3 Weapon Skill, +3 Willpower
 
-**Starting Skills:** Operate (Surface)
+**Starting Skills:** [Operate](../skills/operate-skill.md) (Surface)
 
 **Starting Talents:** [Technical Knock](../talents/technical-knock.md)
 

@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 4
 
-**Skills:** Awareness +10 (Per), Tracking +10 (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) +10 (Per), [Tracking](../skills/tracking-skill.md) +10 (Int)
 
 **Talents:** [Furious Assault](../talents/furious-assault.md), [Guardian](../talents/guardian.md) (only for his Master)
 

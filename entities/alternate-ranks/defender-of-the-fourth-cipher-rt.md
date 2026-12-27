@@ -3,7 +3,7 @@ title: "Defender of the Fourth Cipher (RT)"
 slug: defender-of-the-fourth-cipher-rt
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [rt]
 tags: [alternate-rank, line-rt]
 sources:
@@ -49,17 +49,17 @@ Talents and traits introduced here: [Unfaltering Redemption](../traits/unfalteri
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Awareness +20 | 200 | Skill | Awareness +10 |
-| Climb | 200 | Skill | — |
-| Common Lore (Imperium) | 200 | Skill | — |
-| Common Lore (Imperium) +10 | 200 | Skill | Common Lore (Imperium) |
-| Common Lore (Mercenaries) | 200 | Skill | — |
-| Forbidden Lore (Psykers) | 200 | Skill | — |
-| Forbidden Lore (Psykers) +20 | 200 | Skill | Forbidden Lore (Psykers) |
-| Intimidate | 200 | Skill | — |
-| Intimidate +10 | 200 | Skill | Intimidate |
-| Tracking | 200 | Skill | — |
-| Tracking +10 | 200 | Skill | Tracking |
+| [Awareness](../skills/awareness-skill.md) +20 | 200 | Skill | Awareness +10 |
+| [Climb](../skills/climb-skill.md) | 200 | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) (Imperium) | 200 | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) (Imperium) +10 | 200 | Skill | Common Lore (Imperium) |
+| [Common Lore](../skills/common-lore-skill.md) (Mercenaries) | 200 | Skill | — |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Psykers) | 200 | Skill | — |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Psykers) +20 | 200 | Skill | Forbidden Lore (Psykers) |
+| [Intimidate](../skills/intimidate-skill.md) | 200 | Skill | — |
+| [Intimidate](../skills/intimidate-skill.md) +10 | 200 | Skill | Intimidate |
+| [Tracking](../skills/tracking-skill.md) | 200 | Skill | — |
+| [Tracking](../skills/tracking-skill.md) +10 | 200 | Skill | Tracking |
 | [Light Sleeper](../talents/light-sleeper.md) | 200 | Talent | Per 30 |
 | [Paranoia](../talents/paranoia.md) | 200 | Talent | — |
 | [Quick Draw](../talents/quick-draw.md) | 200 | Talent | — |

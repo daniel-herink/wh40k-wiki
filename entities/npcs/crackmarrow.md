@@ -25,7 +25,7 @@ sources:
 
 **Wounds:** 18
 
-**Skills:** Awareness (Per) +10, Carouse (T) +20, Climb (S), Common Lore (Imperium) (Int), Dodge (Ag), Drive (Ground Vehicle) (Ag), Interrogation (WP), Intimidate (S) +10, Navigation (Surface) (Int) +10, Secret Tongue (Gutter) (Int), Speak Language (Iocanthos Dialect, Low Gothic) (Int), Survival (Int) +10, Swim (S) (+10), Tracking (Int), Wrangling (Int) +10
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +10, [Carouse](../skills/carouse-skill.md) (T) +20, [Climb](../skills/climb-skill.md) (S), [Common Lore](../skills/common-lore-skill.md) (Imperium) (Int), [Dodge](../skills/dodge-skill.md) (Ag), [Drive](../skills/drive-skill.md) (Ground Vehicle) (Ag), [Interrogation](../skills/interrogation-skill.md) (WP), [Intimidate](../skills/intimidate-skill.md) (S) +10, [Navigation](../skills/navigation-skill.md) (Surface) (Int) +10, [Secret Tongue](../skills/secret-tongue-skill.md) (Gutter) (Int), [Speak Language](../skills/speak-language-skill.md) (Iocanthos Dialect, Low Gothic) (Int), [Survival](../skills/survival-skill.md) (Int) +10, [Swim](../skills/swim-skill.md) (S) (+10), [Tracking](../skills/tracking-skill.md) (Int), [Wrangling](../skills/wrangling-skill.md) (Int) +10
 
 **Talents:** [Basic Weapon Training](../talents/basic-weapon-training.md) (Las, SP), [Berserk Charge](../talents/berserk-charge.md), [Combat Master](../talents/combat-master.md), [Crushing Blow](../talents/crushing-blow.md), [Disarm](../talents/disarm.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Chain, Primitive), [Pistol Training](../talents/pistol-training.md) (Bolt, Las, SP), [Take Down](../talents/takedown.md)
 

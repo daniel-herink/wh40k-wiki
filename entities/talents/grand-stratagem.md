@@ -3,7 +3,7 @@ title: "Grand Stratagem"
 slug: grand-stratagem
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-26
 lines: [rt]
 tags: [talent, line-rt, fan-made]
 authority: fan
@@ -23,7 +23,7 @@ sources:
 
 ## Rules text
 
-Through contemplations on the Teachings of Puretide and application of his own experiences, the Shas’o High Commander can impart the appropriate combat maneuver to his troops, depending on the situation. At the beginning of a Strategic Turn of Large-Scale Warfare, the Shas’o High Commander may make a Challenging (+0) Command Test. If he succeeds, he may apply a Grand Strategem to all unit movement or combat that turn. Every time this talent is taken, select a new Grand Stratagem to learn and use. All Grand Stratagems last until the start of the next Strategic Round unless otherwise noted.
+Through contemplations on the Teachings of Puretide and application of his own experiences, the Shas’o High Commander can impart the appropriate combat maneuver to his troops, depending on the situation. At the beginning of a Strategic Turn of Large-Scale Warfare, the Shas’o High Commander may make a Challenging (+0) [Command](../skills/command-skill.md) Test. If he succeeds, he may apply a Grand Strategem to all unit movement or combat that turn. Every time this talent is taken, select a new Grand Stratagem to learn and use. All Grand Stratagems last until the start of the next Strategic Round unless otherwise noted.
 
 Mont’ka - The Killing Blow The Mont’ka tactic is the application of overwhelming force designed to wipe out critical enemy units in a single well-placed strike. Allied units deal 1d10+5 additional damage, but take +10 additional damage from enemy units.
 

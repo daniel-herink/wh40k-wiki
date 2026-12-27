@@ -3,7 +3,7 @@ title: "Sisk Cur"
 slug: sisk-cur
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [ow]
 tags: [creature, beasts-and-monsters, line-ow]
 sources:
@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 3
 
-**Skills:** Awareness (Per) +10, Stealth (Ag) +10
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +10, [Stealth](../skills/stealth-skill.md) (Ag) +10
 
 **Talents:** [Heightened Senses](../talents/heightened-senses.md) (Smell), [Sprint](../talents/sprint.md), [Takedown](../talents/takedown.md)
 

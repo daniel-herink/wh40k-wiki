@@ -3,7 +3,7 @@ title: "Order of the Hammer Initiate (RT)"
 slug: order-of-the-hammer-initiate-rt
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [rt]
 tags: [alternate-rank, line-rt]
 sources:
@@ -39,18 +39,18 @@ Talents and traits introduced here: [Convincing Rhetoric](../talents/convincing-
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Blather | 100 | Skill | — |
-| Common Lore (Any One) (x5) | 100 | Skill | — |
-| Literacy | 100 | Skill | — |
-| Scholastic Lore (Any One) (x5) | 100 | Skill | — |
-| Trade (Any One) (x3) | 100 | Skill | — |
-| Blather +10 | 200 | Skill | Blather |
-| Literacy +10 | 200 | Skill | Literacy |
-| Logic | 200 | Skill | — |
+| [Blather](../skills/blather-skill.md) | 100 | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) (Any One) (x5) | 100 | Skill | — |
+| [Literacy](../skills/literacy-skill.md) | 100 | Skill | — |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Any One) (x5) | 100 | Skill | — |
+| [Trade](../skills/trade-skill.md) (Any One) (x3) | 100 | Skill | — |
+| [Blather](../skills/blather-skill.md) +10 | 200 | Skill | Blather |
+| [Literacy](../skills/literacy-skill.md) +10 | 200 | Skill | Literacy |
+| [Logic](../skills/logic-skill.md) | 200 | Skill | — |
 | [Polyglot](../talents/polyglot.md) | 200 | Talent | Int 40, Fel 30 |
 | [Unremarkable](../talents/unremarkable.md) | 200 | Talent | — |
-| Performer (Storyteller) | 300 | Skill | — |
-| Scrutiny | 300 | Skill | — |
+| [Performer](../skills/performer-skill.md) (Storyteller) | 300 | Skill | — |
+| [Scrutiny](../skills/scrutiny-skill.md) | 300 | Skill | — |
 | [Sound Constitution (x4)](../talents/sound-constitution.md) | 300 | Talent | — |
 | [Total Recall](../talents/total-recall.md) | 300 | Talent | Int 30 |
 | [Melee Weapon Training (Primitive)](../talents/melee-weapon-training.md) | 400 | Talent | — |

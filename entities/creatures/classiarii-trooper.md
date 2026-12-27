@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 5
 
-**Skills:** Awareness (Per), Common Lore (Adeptus Mechanicus) (Int), Demolition (Int) +10, Dodge (Ag), Logic (Int), Medicae (Int), Secret Tongue (Military) (Int), Secret Tongue (Tech) (Int), Speak Language (Low Gothic) (Int), Speak Language (Techna-linguis) (Int), Tech-Use (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Common Lore](../skills/common-lore-skill.md) (Adeptus Mechanicus) (Int), [Demolition](../skills/demolition-skill.md) (Int) +10, [Dodge](../skills/dodge-skill.md) (Ag), [Logic](../skills/logic-skill.md) (Int), [Medicae](../skills/medicae-skill.md) (Int), [Secret Tongue](../skills/secret-tongue-skill.md) (Military) (Int), [Secret Tongue](../skills/secret-tongue-skill.md) (Tech) (Int), [Speak Language](../skills/speak-language-skill.md) (Low Gothic) (Int), [Speak Language](../skills/speak-language-skill.md) (Techna-linguis) (Int), [Tech-Use](../skills/tech-use-skill.md) (Int)
 
 **Talents:** [Ambidextrous](../talents/ambidextrous.md), [Basic Weapon Training](../talents/basic-weapon-training.md) (Universal), [Binary Chatter](../talents/binary-chatter.md), [Double Team](../talents/double-team.md), [Fearless](../talents/fearless.md), [Hipshooting](../talents/hip-shooting.md), [Heavy Weapon Training](../talents/heavy-weapon-training.md) (Bolt, Las, SP), [Independent Targeting](../talents/independent-targeting.md), [Logis Implant](../talents/logis-implant.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Universal), [Pistol Training](../talents/pistol-training.md) (Universal), [Rapid Reload](../talents/rapid-reload.md), [Sprint](../talents/sprint.md), [Two-Weapon Wielder](../talents/two-weapon-wielder.md) (Ballistic)
 

@@ -43,7 +43,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Wounds:** 21
 
-**Skills:** Command (Fel) +10, Intimidate +10 (S)
+**Skills:** [Command](../skills/command-skill.md) (Fel) +10, [Intimidate](../skills/intimidate-skill.md) +10 (S)
 
 **Talents:** [Air of Authority](../talents/air-of-authority.md), [Basic Weapon Training](../talents/basic-weapon-training.md) (Primitive, SP), [Bulging Biceps](../talents/bulging-biceps.md), [Crushing Blow](../talents/crushing-blow.md), [Furious Assault](../talents/furious-assault.md), [Hardy](../talents/hardy.md), [Iron Discipline](../talents/iron-discipline.md), [Iron Jaw](../talents/iron-jaw.md), [Lightning Reflexes](../talents/lightning-reflexes.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Chain, Primitive, Power), [Pistol Weapon Training](../talents/pistol-weapon-training.md) (Primitive, SP), [Street Fighting](../talents/street-fighting.md), [True Grit](../talents/true-grit.md)
 
@@ -96,7 +96,7 @@ _Source: DH1 Creatures Anathema, p. 100_
 
 **Total TB:** 8
 
-**Skills:** Command (Fel) +10, Intimidate (S) +10
+**Skills:** [Command](../skills/command-skill.md) (Fel) +10, [Intimidate](../skills/intimidate-skill.md) (S) +10
 
 **Talents:** [Air of Authority](../talents/air-of-authority.md), [Bulging Biceps](../talents/bulging-biceps.md), [Crushing Blow](../talents/crushing-blow.md), [Furious Assault](../talents/furious-assault.md), [Hardy](../talents/hardy.md), [Iron Discipline](../talents/iron-discipline.md), [Iron Jaw](../talents/iron-jaw.md), [Lightning Reflexes](../talents/lightning-reflexes.md), [True Grit](../talents/true-grit.md)
 
@@ -145,7 +145,7 @@ _Source: RT The Koronus Bestiary, p. 72_
 
 **Total TB:** 9
 
-**Skills:** Athletics (S), Command (Fel) +10, Intimidate +10 (S)
+**Skills:** [Athletics](../skills/athletics-skill.md) (S), [Command](../skills/command-skill.md) (Fel) +10, [Intimidate](../skills/intimidate-skill.md) +10 (S)
 
 **Talents:** [Air of Authority](../talents/air-of-authority.md), [Bulging Biceps](../talents/bulging-biceps.md), [Crushing Blow](../talents/crushing-blow.md), [Furious Assault](../talents/furious-assault.md), [Hardy](../talents/hardy.md), [Iron Discipline](../talents/iron-discipline.md), [Iron Jaw](../talents/iron-jaw.md), [Lightning Reflexes](../talents/lightning-reflexes.md), [Street Fighting](../talents/street-fighting.md), [True Grit](../talents/true-grit.md)
 
@@ -182,7 +182,7 @@ Unreliable Ork weapons are not Unreliable in an Ork’s hands.
 
 #### Might Makes Right (Trait)
 
-An Ork may use the Intimidate Skill to perform the actions listed under the Command Skill, when commanding other Orks, Gretchin, Squigs, or Snotlings.
+An Ork may use the [Intimidate](../skills/intimidate-skill.md) Skill to perform the actions listed under the [Command](../skills/command-skill.md) Skill, when commanding other Orks, Gretchin, Squigs, or Snotlings.
 
 #### Mob Rule (Trait)
 
@@ -210,7 +210,7 @@ _Source: OW Core Rulebook, p. 364–365_
 
 **Total TB:** 9
 
-**Skills:** Athletics (S), Command (Fel) +10, Intimidate (S) +10
+**Skills:** [Athletics](../skills/athletics-skill.md) (S), [Command](../skills/command-skill.md) (Fel) +10, [Intimidate](../skills/intimidate-skill.md) (S) +10
 
 **Talents:** [Air of Authority](../talents/air-of-authority.md), [Bulging Biceps](../talents/bulging-biceps.md), [Crushing Blow](../talents/crushing-blow.md), [Furious Assault](../talents/furious-assault.md), [Hardy](../talents/hardy.md), [Iron Discipline](../talents/iron-discipline.md), [Iron Jaw](../talents/iron-jaw.md), [Lightning Reflexes](../talents/lightning-reflexes.md), [Street Fighting](../talents/street-fighting.md), [True Grit](../talents/true-grit.md)
 
@@ -264,7 +264,7 @@ _Source: OW Enemies of the Imperium, p. 53_
 | Armour | — | — | — | 3 | 1 | 1 |
 | Total defence | 6 | 6 | 6 | 9 | 7 | 7 |
 
-**Skills:** Athletics (S), Command (Fel) +10, Dodge (Ag), Intimidate (S) +20
+**Skills:** [Athletics](../skills/athletics-skill.md) (S), [Command](../skills/command-skill.md) (Fel) +10, [Dodge](../skills/dodge-skill.md) (Ag), [Intimidate](../skills/intimidate-skill.md) (S) +20
 
 **Talents:** [Crushing Blow](../talents/crushing-blow.md)
 
@@ -280,7 +280,7 @@ _Source: OW Enemies of the Imperium, p. 53_
 
 #### Special rules
 
-**Waaaaargh!:** Once per encounter, as a Half Action, a Nob may scream the traditional Orkish yell of defiance and aggression. The bigger the Nob, the bigger the result. He makes a Challenging (+0) Command test; if he succeeds, a number of other Orks equal to his Strength bonus within earshot are inspired to new heights of fury. Each of these Orks becomes immune to the effects of Fear until the end of his next turn and may immediately make a Charge or Standard Attack action as a Free Action.
+**Waaaaargh!:** Once per encounter, as a Half Action, a Nob may scream the traditional Orkish yell of defiance and aggression. The bigger the Nob, the bigger the result. He makes a Challenging (+0) [Command](../skills/command-skill.md) test; if he succeeds, a number of other Orks equal to his Strength bonus within earshot are inspired to new heights of fury. Each of these Orks becomes immune to the effects of Fear until the end of his next turn and may immediately make a Charge or Standard Attack action as a Free Action.
 
 _Source: DH2 Enemies Without, p. 89_
 

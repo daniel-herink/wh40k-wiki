@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 10
 
-**Skills:** Awareness (Per), Climb (S), Concealment (Ag), Dodge (Ag), Silent Move (Ag), Survival (Int), Swim (S)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Climb](../skills/climb-skill.md) (S), [Concealment](../skills/concealment-skill.md) (Ag), [Dodge](../skills/dodge-skill.md) (Ag), [Silent Move](../skills/silent-move-skill.md) (Ag), [Survival](../skills/survival-skill.md) (Int), [Swim](../skills/swim-skill.md) (S)
 
 **Talents:** [Basic Weapon Training](../talents/basic-weapon-training.md) (Primitive), [Melee Weapon Training](../talents/melee-weapon-training.md) (Primitive)
 

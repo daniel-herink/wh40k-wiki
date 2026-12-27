@@ -33,7 +33,7 @@ sources:
 | Armour | — | — | — | 4 | — | — |
 | Total defence | 4 | 4 | 4 | 4 | 4 | 4 |
 
-**Skills:** Awareness (Per), Survival (Per)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Survival](../skills/survival-skill.md) (Per)
 
 **Talents:** [Crushing Blow](../talents/crushing-blow.md), [Luminen Charge](../talents/luminen-charge.md), [Resistance](../talents/resistance.md) (Poison)
 

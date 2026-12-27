@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 3
 
-**Skills:** Awareness (Per) +10, Charm (Fel) +30, Command (Fel), Deceive (Fel) +20, Dodge (Ag) +10, Inquiry (Fel) +20, Intimidate (S) +10, Parry (WS), Scrutiny (Per) +20, Sleight of Hand (Ag) +10, Stealth (Ag)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +10, [Charm](../skills/charm-skill.md) (Fel) +30, [Command](../skills/command-skill.md) (Fel), [Deceive](../skills/deceive-skill.md) (Fel) +20, [Dodge](../skills/dodge-skill.md) (Ag) +10, [Inquiry](../skills/inquiry-skill.md) (Fel) +20, [Intimidate](../skills/intimidate-skill.md) (S) +10, [Parry](../skills/parry-skill.md) (WS), [Scrutiny](../skills/scrutiny-skill.md) (Per) +20, [Sleight of Hand](../skills/sleight-of-hand-skill.md) (Ag) +10, [Stealth](../skills/stealth-skill.md) (Ag)
 
 **Talents:** Blessings of Shaimesh, [Leap Up](../talents/leap-up.md), [Light Sleeper](../talents/light-sleeper.md), [Lightning Reflexes](../talents/lightning-reflexes.md), [Rapid Reaction](../talents/rapid-reaction.md), [Resistance](../talents/resistance.md) (Poisons)
 

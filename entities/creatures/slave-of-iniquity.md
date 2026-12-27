@@ -3,7 +3,7 @@ title: "Slave of Iniquity"
 slug: slave-of-iniquity
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [rt]
 tags: [creature, outlaws-and-renegades, line-rt]
 sources:
@@ -25,7 +25,7 @@ sources:
 
 **Wounds:** 7
 
-**Skills:** Awareness (Per), Barter (Fel), Chem-Use (Int), Concealment (Ag), Deceive (Fel), Secret Tongue (Slave Cant) (Int), Speak Language (Low Gothic) (Int), Tech-Use (Int), Trade (Labourer)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Barter](../skills/barter-skill.md) (Fel), [Chem-Use](../skills/chem-use-skill.md) (Int), [Concealment](../skills/concealment-skill.md) (Ag), [Deceive](../skills/deceive-skill.md) (Fel), [Secret Tongue](../skills/secret-tongue-skill.md) (Slave Cant) (Int), [Speak Language](../skills/speak-language-skill.md) (Low Gothic) (Int), [Tech-Use](../skills/tech-use-skill.md) (Int), [Trade](../skills/trade-skill.md) (Labourer)
 
 **Talents:** Basic Weapon Traning (Universal), [Jaded](../talents/jaded.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Universal)
 

@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 5
 
-**Skills:** Awareness (Per) +20
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +20
 
 **Talents:** [Fearless](../talents/fearless.md), [Takedown](../talents/takedown.md)
 

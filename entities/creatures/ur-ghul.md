@@ -41,7 +41,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Total TB:** 3
 
-**Skills:** Acrobatics (Ag) +10, Awareness (Per) +20, Contortionist (Ag), Climb (S), Dodge (Ag), Silent Move (Ag) +10, Tracking (Int) +20
+**Skills:** [Acrobatics](../skills/acrobatics-skill.md) (Ag) +10, [Awareness](../skills/awareness-skill.md) (Per) +20, [Contortionist](../skills/contortionist-skill.md) (Ag), [Climb](../skills/climb-skill.md) (S), [Dodge](../skills/dodge-skill.md) (Ag), [Silent Move](../skills/silent-move-skill.md) (Ag) +10, [Tracking](../skills/tracking-skill.md) (Int) +20
 
 **Talents:** [Assassin’s Strike](../talents/assassin-strike.md), [Berserk Charge](../talents/berserk-charge.md), [Catfall](../talents/catfall.md), [Combat Sense](../talents/combat-sense.md), [Die Hard](../talents/die-hard.md), [Fearless](../talents/fearless.md), [Leap Up](../talents/leap-up.md), [Heightened Senses](../talents/heightened-senses.md) (Smell and Taste), [Hard Target](../talents/hard-target.md), [Sprint](../talents/sprint.md), [Step Aside](../talents/step-aside.md), [Swift Attack](../talents/swift-attack.md)
 
@@ -94,7 +94,7 @@ _Source: RT The Koronus Bestiary, p. 35–36_
 
 **Total TB:** 3
 
-**Skills:** Acrobatics (Ag), Athletics (S), Awareness (Per) +10, Dodge (Ag), Stealth (Ag), Survival (Per) +10
+**Skills:** [Acrobatics](../skills/acrobatics-skill.md) (Ag), [Athletics](../skills/athletics-skill.md) (S), [Awareness](../skills/awareness-skill.md) (Per) +10, [Dodge](../skills/dodge-skill.md) (Ag), [Stealth](../skills/stealth-skill.md) (Ag), [Survival](../skills/survival-skill.md) (Per) +10
 
 **Talents:** [Berserk Charge](../talents/berserk-charge.md), [Catfall](../talents/catfall.md), [Fearless](../talents/fearless.md), [Frenzy](../talents/frenzy.md), [Furious Assault](../talents/furious-assault.md), [Hard Target](../talents/hard-target.md), [Heightened Sense](../talents/heightened-senses.md) (Smell and Taste), [Nerves of Steel](../talents/nerves-of-steel.md), [Preternatural Speed](../talents/preternatural-speed.md), [Sprint](../talents/sprint.md)
 

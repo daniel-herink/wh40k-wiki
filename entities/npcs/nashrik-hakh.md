@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 4
 
-**Skills:** Awareness (Per) +20, Concealment (Ag) +20, Intimidate (S), Silent Move (Ag) +20, Speak Language (Kroot) (Int), Speak Language (Tau) (Int), Survival (Int) +20, Tracking (Int) +20
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +20, [Concealment](../skills/concealment-skill.md) (Ag) +20, [Intimidate](../skills/intimidate-skill.md) (S), [Silent Move](../skills/silent-move-skill.md) (Ag) +20, [Speak Language](../skills/speak-language-skill.md) (Kroot) (Int), [Speak Language](../skills/speak-language-skill.md) (Tau) (Int), [Survival](../skills/survival-skill.md) (Int) +20, [Tracking](../skills/tracking-skill.md) (Int) +20
 
 **Talents:** [Basic Weapon Training](../talents/basic-weapon-training.md) (Primitive, SP), [Berserk Charge](../talents/berserk-charge.md), [Frenzy](../talents/frenzy.md), [Heightened Senses](../talents/heightened-senses.md) (All), [Lightning Reflexes](../talents/lightning-reflexes.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Primitive), [Polyglot](../talents/polyglot.md), [Sprint](../talents/sprint.md), [Swift Attack](../talents/swift-attack.md)
 

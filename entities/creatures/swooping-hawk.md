@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 3
 
-**Skills:** Acrobatics (Ag) +20, Awareness (Per) +10, Climb (S) +10, , Dodge (Ag) +20, Forbidden Lore (The Black Library, Xenos, The Warp) (Int), Pilot (Swooping Hawk Wings) (Ag) +20, Scrutiny (Per) +20, Search (Per), Silent Move (Ag), Speak Language (Eldar, Low Gothic)
+**Skills:** [Acrobatics](../skills/acrobatics-skill.md) (Ag) +20, [Awareness](../skills/awareness-skill.md) (Per) +10, [Climb](../skills/climb-skill.md) (S) +10, , [Dodge](../skills/dodge-skill.md) (Ag) +20, [Forbidden Lore](../skills/forbidden-lore-skill.md) (The Black Library, Xenos, The Warp) (Int), [Pilot](../skills/pilot-skill.md) (Swooping Hawk Wings) (Ag) +20, [Scrutiny](../skills/scrutiny-skill.md) (Per) +20, [Search](../skills/search-skill.md) (Per), [Silent Move](../skills/silent-move-skill.md) (Ag), [Speak Language](../skills/speak-language-skill.md) (Eldar, Low Gothic)
 
 **Talents:** [Catfall](../talents/catfall.md), [Crack Shot](../talents/crack-shot.md), [Hard Target](../talents/hard-target.md), [Heightened Senses](../talents/heightened-senses.md) (Sight and Sound), [Jaded](../talents/jaded.md), [Marksman](../talents/marksman.md), [Mighty Shot](../talents/mighty-shot.md), [Nerves of Steel](../talents/nerves-of-steel.md), [Rapid Reaction](../talents/rapid-reaction.md), [Sharpshooter](../talents/sharpshooter.md), [Sprint](../talents/sprint.md), [Talented](../talents/talented.md) (Pilot) (Swooping Hawk Wings)
 

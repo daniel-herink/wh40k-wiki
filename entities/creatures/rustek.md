@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 10
 
-**Skills:** Awareness (Per), Carouse (T), Common Lore (Machine Cult) (Int), Common Lore (Tech) (Int), Search (Per), Speak Language (Low Gothic) (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Carouse](../skills/carouse-skill.md) (T), [Common Lore](../skills/common-lore-skill.md) (Machine Cult) (Int), [Common Lore](../skills/common-lore-skill.md) (Tech) (Int), [Search](../skills/search-skill.md) (Per), [Speak Language](../skills/speak-language-skill.md) (Low Gothic) (Int)
 
 **Talents:** [Hardy](../talents/hardy.md), [Resistance](../talents/resistance.md) (Radiation)
 

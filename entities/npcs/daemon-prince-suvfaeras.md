@@ -30,7 +30,7 @@ sources:
 
 **Armour:** 2 on all locations, total defence 16
 
-**Skills:** Athletics (S) +20, Awareness (Per) +20, Charm (Fel) +30, Command (Fel) +30, Deceive (Fel) +20, Dodge (Ag) +20, Psyniscience (Per) +30
+**Skills:** [Athletics](../skills/athletics-skill.md) (S) +20, [Awareness](../skills/awareness-skill.md) (Per) +20, [Charm](../skills/charm-skill.md) (Fel) +30, [Command](../skills/command-skill.md) (Fel) +30, [Deceive](../skills/deceive-skill.md) (Fel) +20, [Dodge](../skills/dodge-skill.md) (Ag) +20, [Psyniscience](../skills/psyniscience-skill.md) (Per) +30
 
 **Talents:** [Combat Master](../talents/combat-master.md), [Warp Sense](../talents/warp-sense.md)
 

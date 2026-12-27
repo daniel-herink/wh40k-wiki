@@ -3,7 +3,7 @@ title: "Thousand Sons Sorcerer (BC)"
 slug: thousand-sons-sorcerer-bc
 type: bc-archetype
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [bc]
 tags: [archetype, line-bc]
 sources:
@@ -23,7 +23,7 @@ Black Crusade [archetype](archetypes.md).
 
 **Characteristic Bonus:** +5 Willpower and +5 Fellowship, +15 Corruption, +9 Infamy
 
-**Starting Skills:** Command, Common Lore (Choose One), Deception or Scrutiny, Forbidden Lore (Psykers), Forbidden Lore (Warp) or (Daemonology) or (Xenos), Logic, Psyniscience, Scholastic Lore (Occult), Scholastic Lore (Legend)
+**Starting Skills:** [Command](../skills/command-skill.md), [Common Lore](../skills/common-lore-skill.md) (Choose One), Deception or [Scrutiny](../skills/scrutiny-skill.md), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Psykers), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Warp) or (Daemonology) or (Xenos), [Logic](../skills/logic-skill.md), [Psyniscience](../skills/psyniscience-skill.md), [Scholastic Lore](../skills/scholastic-lore-skill.md) (Occult), [Scholastic Lore](../skills/scholastic-lore-skill.md) (Legend)
 
 **Starting Talents:** [Psy Rating](../talents/psy-rating.md) (x3), Up to 500 xp worth of Psychic Powers chosen from the Unaligned, Divination, Biomancy, Pyromancy, Telepathy, or Telekinesis Disciplines, as well as the Boon of Tzeentch Psychic Power, [Ancient Warrior](../talents/ancient-warrior.md), [Foresight](../talents/foresight.md) or [Strong Minded](../talents/strong-minded.md), [Meditation](../talents/meditation.md) or [Mimic](../talents/mimic.md), [Resistance](../talents/resistance.md) (Psychic Powers), [Warp Sense](../talents/warp-sense.md)
 

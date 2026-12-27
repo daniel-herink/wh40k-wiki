@@ -29,7 +29,7 @@ sources:
 
 **Total TB:** 7
 
-**Skills:** Athletics (S) +10, Awareness (Per), Charm (Fel) +10, Command (Fel) +10, Common Lore (Imperial Guard, War) (Int), Dodge (Ag) +20, Intimidate (WP), Linguistics (Low Gothic, Imperial Codes) (Int), Scholastic Lore (Chymistry, Tactica Imperialis) (Int), Scrutiny (Per), Security (Int) +20, Tech–Use (Int) +30, Trade (Armourer) (Int) +20
+**Skills:** [Athletics](../skills/athletics-skill.md) (S) +10, [Awareness](../skills/awareness-skill.md) (Per), [Charm](../skills/charm-skill.md) (Fel) +10, [Command](../skills/command-skill.md) (Fel) +10, [Common Lore](../skills/common-lore-skill.md) (Imperial Guard, War) (Int), [Dodge](../skills/dodge-skill.md) (Ag) +20, [Intimidate](../skills/intimidate-skill.md) (WP), [Linguistics](../skills/linguistics-skill.md) (Low Gothic, Imperial Codes) (Int), [Scholastic Lore](../skills/scholastic-lore-skill.md) (Chymistry, Tactica Imperialis) (Int), [Scrutiny](../skills/scrutiny-skill.md) (Per), [Security](../skills/security-skill.md) (Int) +20, [Tech–Use](../skills/tech-use-skill.md) (Int) +30, [Trade](../skills/trade-skill.md) (Armourer) (Int) +20
 
 **Talents:** [Air of Authority](../talents/air-of-authority.md), [Armour-Monger](../talents/armour-monger.md), [Fearless](../talents/fearless.md), [Foresight](../talents/foresight.md), [Iron Jaw](../talents/iron-jaw.md), [Jaded](../talents/jaded.md), [Mastery](../talents/mastery.md) (Tech-Use), [Nerves of Steel](../talents/nerves-of-steel.md), [True Grit](../talents/true-grit.md), [Unshakeable Will](../talents/unshakeable-will.md)
 
@@ -46,7 +46,7 @@ sources:
 
 **Bionics:** [Good Craftsmanship](../qualities/craftsmanship.md) Cybernetic Eyes with Close-Up Sight and Preysense, Good Craftsmanship Cybernetic Ears, Good Craftsmanship Bionic Legs, Good Craftsmanship Mind Impulse Unit.
 
-**Siege Auspex:** This scanner can see through walls, allowing the user to locate stress fractures, reinforcements, hidden compartments and passageways, power conduits, and other items of interest to someone laying siege to a structure. It has a range of 20 metres and adds +10 to any Demolitions or Tech-Use Tests when attempting to breach fortifications or sabotage a structure.
+**Siege Auspex:** This scanner can see through walls, allowing the user to locate stress fractures, reinforcements, hidden compartments and passageways, power conduits, and other items of interest to someone laying siege to a structure. It has a range of 20 metres and adds +10 to any [Demolitions](../skills/demolition-skill.md) or [Tech-Use](../skills/tech-use-skill.md) Tests when attempting to breach fortifications or sabotage a structure.
 
 _Source: BC Hand of Corruption, p. 127_
 

@@ -30,7 +30,7 @@ sources:
 
 **Fate Points:** 2
 
-**Skills:** Athletics (S), Awareness (Per)+10, Common Lore (War), Dodge(Ag)+20, Forbidden Lore (Adeptus Astartes), Linguistics, Navigate (Surface), Operate (Surface), Parry (WS)+20, Psyniscience (Per) +20
+**Skills:** [Athletics](../skills/athletics-skill.md) (S), [Awareness](../skills/awareness-skill.md) (Per)+10, [Common Lore](../skills/common-lore-skill.md) (War), [Dodge](../skills/dodge-skill.md)(Ag)+20, [Forbidden Lore](../skills/forbidden-lore-skill.md) (Adeptus Astartes), [Linguistics](../skills/linguistics-skill.md), [Navigate](../skills/navigate-skill.md) (Surface), [Operate](../skills/operate-skill.md) (Surface), [Parry](../skills/parry-skill.md) (WS)+20, [Psyniscience](../skills/psyniscience-skill.md) (Per) +20
 
 **Talents:** [Ambidextrous](../talents/ambidextrous.md), [Bulging Biceps](../talents/bulging-biceps.md), [Hatred](../talents/hatred.md) (Daemons), [Hatred](../talents/hatred.md) (Chaos Space Marines), [Heightened Senses](../talents/heightened-senses.md) (Hearing, Sight), [Nerves of Steel](../talents/nerves-of-steel.md), [Quick Draw](../talents/quick-draw.md), [Resistance](../talents/resistance.md) (Cold, Heat, Poisons, Psychic Powers), [Psy Rating](../talents/psy-rating.md) 2, [Swift Attack](../talents/swift-attack.md), [True Grit](../talents/true-grit.md), [Unarmed Warrior](../talents/unarmed-warrior.md)
 

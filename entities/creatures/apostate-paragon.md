@@ -31,7 +31,7 @@ sources:
 
 **Total TB:** 5
 
-**Skills:** Athletics (S), Awareness (Per), Charm (Fel), Command (Fel) +30, Dodge (Ag), Intimidate (S) +20, Parry (WS) +20, Survival (Per)
+**Skills:** [Athletics](../skills/athletics-skill.md) (S), [Awareness](../skills/awareness-skill.md) (Per), [Charm](../skills/charm-skill.md) (Fel), [Command](../skills/command-skill.md) (Fel) +30, [Dodge](../skills/dodge-skill.md) (Ag), [Intimidate](../skills/intimidate-skill.md) (S) +20, [Parry](../skills/parry-skill.md) (WS) +20, [Survival](../skills/survival-skill.md) (Per)
 
 **Talents:** [Blademaster](../talents/blademaster.md), [Combat Master](../talents/combat-master.md), [Crippling Strike](../talents/crippling-strike.md), [Crushing Blow](../talents/crushing-blow.md), [Swift Attack](../talents/swift-attack.md)
 

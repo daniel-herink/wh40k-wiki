@@ -30,7 +30,7 @@ sources:
 
 **Armour:** 1 on all locations, total defence 6
 
-**Skills:** Charm (Int), Commerce (Int) +10
+**Skills:** [Charm](../skills/charm-skill.md) (Int), [Commerce](../skills/commerce-skill.md) (Int) +10
 
 **Talents:** [Jaded](../talents/jaded.md), [Luminen Shock](../talents/luminen-shock.md), [Strong Minded](../talents/strong-minded.md)
 
@@ -45,7 +45,7 @@ sources:
 
 ### Special rules
 
-**Calculated Charm:** A Lexilocutor uses his Intelligence instead of Fellowship when making Charm tests.
+**Calculated Charm:** A Lexilocutor uses his Intelligence instead of Fellowship when making [Charm](../skills/charm-skill.md) tests.
 
 _Source: DH2 Enemies Within, p. 112_
 

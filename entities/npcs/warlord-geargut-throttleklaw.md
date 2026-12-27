@@ -27,7 +27,7 @@ sources:
 
 **Armour:** Mega Armour (Body 14, Arms and Legs 10, Head 6)
 
-**Skills:** Awareness (Per) +10, Command (Fel) +10, Dodge (Ag), Intimidate (S) +20
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +10, [Command](../skills/command-skill.md) (Fel) +10, [Dodge](../skills/dodge-skill.md) (Ag), [Intimidate](../skills/intimidate-skill.md) (S) +20
 
 **Talents:** [Bulging Biceps](../talents/bulging-biceps.md), [Crushing Blow](../talents/crushing-blow.md), [Furious Assault](../talents/furious-assault.md), [Hardy](../talents/hardy.md), [Into the Jaws of Hell](../talents/into-the-jaws-of-hell.md), [Iron Discipline](../talents/iron-discipline.md), [Iron Jaw](../talents/iron-jaw.md), [Lightning Attack](../talents/lightning-attack.md), [Swift Attack](../talents/swift-attack.md), [Talented](../talents/talented.md) (Intimidate), [Street Fighting](../talents/street-fighting.md), [True Grit](../talents/true-grit.md)
 
@@ -48,7 +48,7 @@ sources:
 
 **Mega Armour:** Mega Armour provides the wearer with the Auto-Stabilised Trait.
 
-**I’z Da Greenest!:** ThrottleKlaw may use the Intimidate Skill in place of the Command Skill when interacting with other greenskins. In addition, as a Standard Action, ThrottleKlaw may bellow commands and threaten extreme violence to a single greenskin Horde within 10m, requiring a Challenging (+0) Intimidate Test. If successful, that Horde immediately recovers 1d10 Magnitude, +2 for every Degree of Success.
+**I’z Da Greenest!:** ThrottleKlaw may use the [Intimidate](../skills/intimidate-skill.md) Skill in place of the [Command](../skills/command-skill.md) Skill when interacting with other greenskins. In addition, as a Standard Action, ThrottleKlaw may bellow commands and threaten extreme violence to a single greenskin Horde within 10m, requiring a Challenging (+0) Intimidate Test. If successful, that Horde immediately recovers 1d10 Magnitude, +2 for every Degree of Success.
 
 _Source: DW Ark of Lost Souls, p. 144_
 

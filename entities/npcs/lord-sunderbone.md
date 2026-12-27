@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 20
 
-**Skills:** Awareness+10, Blather, Carouse+20, Charm, Climb, Command, Dodge, Evaluate, Gamble, Intimidate, Scrutiny
+**Skills:** [Awareness](../skills/awareness-skill.md)+10, [Blather](../skills/blather-skill.md), [Carouse](../skills/carouse-skill.md)+20, [Charm](../skills/charm-skill.md), [Climb](../skills/climb-skill.md), [Command](../skills/command-skill.md), [Dodge](../skills/dodge-skill.md), [Evaluate](../skills/evaluate-skill.md), [Gamble](../skills/gamble-skill.md), [Intimidate](../skills/intimidate-skill.md), [Scrutiny](../skills/scrutiny-skill.md)
 
 **Talents:** [Battle Rage](../talents/battle-rage.md), [Frenzy](../talents/frenzy.md), [Swift Attack](../talents/swift-attack.md), [Lightning Attack](../talents/lightning-attack.md), [Furious Assault](../talents/furious-assault.md)
 

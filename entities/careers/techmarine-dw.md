@@ -3,7 +3,7 @@ title: "Techmarine (DW)"
 slug: techmarine-dw
 type: career
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dw]
 tags: [career, speciality, line-dw]
 sources:
@@ -68,10 +68,10 @@ Rank 1, 13,000–16,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Lore: Forbidden (Adeptus Mechanicus) | 400 | Skill | — |
-| Security | 400 | Skill | — |
-| Speak Language (Techna-Lingua) | 200 | Skill | — |
-| Tech-Use | 400 | Skill | — |
+| [Lore: Forbidden](../skills/forbidden-lore-skill.md) (Adeptus Mechanicus) | 400 | Skill | — |
+| [Security](../skills/security-skill.md) | 400 | Skill | — |
+| [Speak Language](../skills/speak-language-skill.md) (Techna-Lingua) | 200 | Skill | — |
+| [Tech-Use](../skills/tech-use-skill.md) | 400 | Skill | — |
 | [Autosanguine](../talents/autosanguine.md) | 500 | Talent | — |
 | [Electro-Graft Use](../talents/electro-graft-use.md) | 600 | Talent | — |
 | [Feedback Screech](../talents/feedback-screech.md) | 500 | Talent | Techmarine |
@@ -85,9 +85,9 @@ Rank 2, 17,000–20,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Lore: Forbidden (Adeptus Mechanicus) +10 | 400 | Skill | Lore: Forbidden (Adeptus Mechanicus) |
-| Lore: Forbidden (Archeotech) | 400 | Skill | — |
-| Speak Language (Techna-Lingua) +10 | 200 | Skill | Speak Language (Techna-Lingua) |
+| [Lore: Forbidden](../skills/forbidden-lore-skill.md) (Adeptus Mechanicus) +10 | 400 | Skill | Lore: Forbidden (Adeptus Mechanicus) |
+| [Lore: Forbidden](../skills/forbidden-lore-skill.md) (Archeotech) | 400 | Skill | — |
+| [Speak Language](../skills/speak-language-skill.md) (Techna-Lingua) +10 | 200 | Skill | Speak Language (Techna-Lingua) |
 | [Ferric Lure](../talents/ferric-lure.md) | 500 | Talent | Techmarine |
 | [Logis Implant](../talents/logis-implant.md) | 500 | Talent | — |
 | [Luminen Charge](../talents/luminen-charge.md) | 500 | Talent | Techmarine |
@@ -100,11 +100,11 @@ Rank 3, 21,000–24,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Lore: Forbidden (Adeptus Mechanicus) +20 | 400 | Skill | Lore: Forbidden (Adeptus Mechanicus) +10 |
-| Lore: Forbidden (Archeotech) +10 | 400 | Skill | Lore: Forbidden (Archeotech) |
-| Security +10 | 400 | Skill | Security |
-| Speak Language (Techna-Lingua) +20 | 200 | Skill | Speak Language (Techna-Lingua) +10 |
-| Tech-Use +10 | 400 | Skill | Tech-Use |
+| [Lore: Forbidden](../skills/forbidden-lore-skill.md) (Adeptus Mechanicus) +20 | 400 | Skill | Lore: Forbidden (Adeptus Mechanicus) +10 |
+| [Lore: Forbidden](../skills/forbidden-lore-skill.md) (Archeotech) +10 | 400 | Skill | Lore: Forbidden (Archeotech) |
+| [Security](../skills/security-skill.md) +10 | 400 | Skill | Security |
+| [Speak Language](../skills/speak-language-skill.md) (Techna-Lingua) +20 | 200 | Skill | Speak Language (Techna-Lingua) +10 |
+| [Tech-Use](../skills/tech-use-skill.md) +10 | 400 | Skill | Tech-Use |
 | [Infused Knowledge](../talents/infused-knowledge.md) | 1,000 | Talent | Int 40 |
 | [The Flesh is Weak 2](../talents/the-flesh-is-weak.md) | 800 | Talent | The Flesh is Weak 1 |
 | [Weapon-Tech](../talents/weapon-tech.md) | 600 | Talent | Techmarine |
@@ -115,7 +115,7 @@ Rank 4, 25,000–29,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Lore: Forbidden (Archeotech) +20 | 400 | Skill | Lore: Forbidden (Archeotech) +10 |
+| [Lore: Forbidden](../skills/forbidden-lore-skill.md) (Archeotech) +20 | 400 | Skill | Lore: Forbidden (Archeotech) +10 |
 | [Binary Chatter](../talents/binary-chatter.md) | 500 | Talent | — |
 | [Disturbing Voice](../talents/disturbing-voice.md) | 400 | Talent | — |
 | [Luminen Shock](../talents/luminen-shock.md) | 800 | Talent | Techmarine |
@@ -129,8 +129,8 @@ Rank 5, 30,000–34,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Security +20 | 400 | Skill | Security +10 |
-| Tech-Use +20 | 400 | Skill | Tech-Use +10 |
+| [Security](../skills/security-skill.md) +20 | 400 | Skill | Security +10 |
+| [Tech-Use](../skills/tech-use-skill.md) +20 | 400 | Skill | Tech-Use +10 |
 | [Gun Blessing](../talents/gun-blessing.md) | 800 | Talent | Techmarine |
 | [Master Enginseer](../talents/master-enginseer.md) | 1,000 | Talent | Tech-Use +10 |
 | [Prosanguine](../talents/prosanguine.md) | 1,000 | Talent | Autosanguine |

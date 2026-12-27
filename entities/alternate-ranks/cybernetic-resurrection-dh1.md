@@ -3,7 +3,7 @@ title: "Cybernetic Resurrection (DH1)"
 slug: cybernetic-resurrection-dh1
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh1]
 tags: [elite-advance, line-dh1]
 sources:
@@ -39,7 +39,7 @@ Agility. Any previous Advances to these Characteristics are lost. Also, you may 
 - Gain the following Talents: Autosanguine, Prosanguine, Chem Geld, Disturbing Voice, Resistance (Cold), Resistance (Fear) and Resistance (Toxins).
 - You gain an in-built rebreather.
 - You gain 2 points of Armour to all Locations.
-- You may no longer be healed through the use of the Medicae skill.
+- You may no longer be healed through the use of the [Medicae](../skills/medicae-skill.md) skill.
 - You may no longer swim.
 - The GM may allow further implant systems. Also, the Magos may do more than augment you; they may tamper with your mind and memories, resulting in all sorts of unexpected and unfortunate side effects.
 - Finally, while you retain your approximate size and shape, you are clearly inhuman even at a glance. This may result in a variety of complications as determined by the GM. See Chapter V: Forge Worlds for more information on implants and other devices of the Cult Mechanicus.

@@ -25,7 +25,7 @@ sources:
 
 **Wounds:** 15
 
-**Skills:** Awareness (Per), Barter (Fel) +20, Intimidate (S), Psyniscience (Per), Scholastic Lore (Imperial Law, Philosophy), Secret Tongue (Administratm) (Int), Speak Language (High Gothic, Low Gothic)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Barter](../skills/barter-skill.md) (Fel) +20, [Intimidate](../skills/intimidate-skill.md) (S), [Psyniscience](../skills/psyniscience-skill.md) (Per), [Scholastic Lore](../skills/scholastic-lore-skill.md) (Imperial Law, Philosophy), [Secret Tongue](../skills/secret-tongue-skill.md) (Administratm) (Int), [Speak Language](../skills/speak-language-skill.md) (High Gothic, Low Gothic)
 
 **Talents:** [Melee Weapon Training](../talents/melee-weapon-training.md) (Primitive)
 

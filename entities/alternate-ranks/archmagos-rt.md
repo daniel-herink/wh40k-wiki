@@ -3,7 +3,7 @@ title: "Archmagos (RT)"
 slug: archmagos-rt
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt]
 tags: [elite-advance, line-rt, fan-made]
 authority: fan
@@ -42,15 +42,15 @@ Talents and traits introduced here: [High Techno-Arcana](../talents/high-techno-
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Scholastic Lore (Choose One) | 200 | Skill | — |
-| Scholastic Lore (Choose One) +10 | 200 | Skill | Scholastic Lore (Choose One) |
-| Scholastic Lore (Choose One) +20 | 200 | Skill | Scholastic Lore (Choose One) +10 |
-| Forbidden Lore (Choose One) | 200 | Skill | — |
-| Forbidden Lore (Choose One) +10 | 200 | Skill | Forbidden Lore (Choose One) |
-| Forbidden Lore (Choose One) +20 | 200 | Skill | Forbidden Lore (Choose One) +10 |
-| Command | 200 | Skill | — |
-| Command +10 | 200 | Skill | Command |
-| Command +20 | 200 | Skill | Command +10 |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Choose One) | 200 | Skill | — |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Choose One) +10 | 200 | Skill | Scholastic Lore (Choose One) |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Choose One) +20 | 200 | Skill | Scholastic Lore (Choose One) +10 |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Choose One) | 200 | Skill | — |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Choose One) +10 | 200 | Skill | Forbidden Lore (Choose One) |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Choose One) +20 | 200 | Skill | Forbidden Lore (Choose One) +10 |
+| [Command](../skills/command-skill.md) | 200 | Skill | — |
+| [Command](../skills/command-skill.md) +10 | 200 | Skill | Command |
+| [Command](../skills/command-skill.md) +20 | 200 | Skill | Command +10 |
 | [Good Reputation (Adeptus Mechanicus)](../talents/good-reputation.md) | 500 | Talent | Peer (Adeptus Mechanicus), Fel 50 |
 | [High Techno-Arcana](../talents/high-techno-arcana.md) | 1000 | Talent | — |
 

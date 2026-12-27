@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 12
 
-**Skills:** Awareness (Per), Charm (Fel), Command (Fel) +10, Speak Language (High Gothic, Low Gothic Dialect) (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Charm](../skills/charm-skill.md) (Fel), [Command](../skills/command-skill.md) (Fel) +10, [Speak Language](../skills/speak-language-skill.md) (High Gothic, Low Gothic Dialect) (Int)
 
 **Talents:** [Melee Weapon Training](../talents/melee-weapon-training.md) (Primitive)
 
@@ -40,7 +40,7 @@ sources:
 
 **Blessings of the Maiden:** The human inhabitants of the Dread Pearl have been altered and evolved by their environment. In addition to a very long life-cycle, the Sanctarch may re-roll any failed Toughness Test, regardless of its source, and is immune to the [Toxic](../qualities/toxic-quality.md) quality.
 
-**Staff of Office:** The Sanctarch Ruler carries a long, twisted staff made of living coral. As a symbol of authority, the Sanctarch ruler can re-roll any failed Command Tests involving the Sanctarchs as long as he hold it in his grasp.
+**Staff of Office:** The Sanctarch Ruler carries a long, twisted staff made of living coral. As a symbol of authority, the Sanctarch ruler can re-roll any failed [Command](../skills/command-skill.md) Tests involving the Sanctarchs as long as he hold it in his grasp.
 
 _Source: RT Lure of the Expanse, p. 130_
 

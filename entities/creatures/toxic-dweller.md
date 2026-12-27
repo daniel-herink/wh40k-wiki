@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 50
 
-**Skills:** Awareness (Per), Climb (S), Dodge (Ag)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Climb](../skills/climb-skill.md) (S), [Dodge](../skills/dodge-skill.md) (Ag)
 
 **Talents:** [Ambidextrous](../talents/ambidextrous.md)
 

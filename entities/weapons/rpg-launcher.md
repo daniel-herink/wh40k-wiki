@@ -27,7 +27,7 @@ _Source: DH1 Core Rulebook, p. 137 (described under “Rocket Propelled Grenade 
 
 ## Category notes
 
-**Launchers and Grenades** (DH1 Core Rulebook, p. 137): In a galaxy raked by war and disorder there is a high demand for extremely destructive ordnance. To that end the forge worlds of the Imperium send out a steady stream of explosives, grenades and similar weaponry, some of which may find its way into the hands of Acolytes and their foes. To use the various classes of launchers you must have the Pistol Training (Launcher), Basic Weapon Training (Launcher) or Heavy Weapon Training (Launcher) talents. Setting explosives requires the Demolition skill (see Chapter III: Skills, page 101)
+**Launchers and Grenades** (DH1 Core Rulebook, p. 137): In a galaxy raked by war and disorder there is a high demand for extremely destructive ordnance. To that end the forge worlds of the Imperium send out a steady stream of explosives, grenades and similar weaponry, some of which may find its way into the hands of Acolytes and their foes. To use the various classes of launchers you must have the Pistol Training (Launcher), Basic Weapon Training (Launcher) or Heavy Weapon Training (Launcher) talents. Setting explosives requires the [Demolition](../skills/demolition-skill.md) skill (see Chapter III: Skills, page 101)
 
 ## Table notes
 

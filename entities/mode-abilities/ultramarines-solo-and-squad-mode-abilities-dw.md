@@ -3,7 +3,7 @@ title: "Ultramarines Solo and Squad Mode Abilities (DW)"
 slug: ultramarines-solo-and-squad-mode-abilities-dw
 type: mode-abilities
 created: 2026-12-23
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dw]
 tags: [solo-mode, squad-mode, chapter, line-dw]
 sources:
@@ -30,13 +30,13 @@ See also: [Ultramarines Chapter Advances](../alternate-ranks/ultramarines-chapte
 
 The Ultramarines consider themselves a pure expression of the Codex Astartes and among the truest of the Emperors sons. This pride and unshakable personal belief often manifests itself in their leadership abilities and the example they set to other members of the Adeptus Astartes. While in Solo Mode, a Battle-Brother of the Ultramarines Chapter may re-roll any Fellowship Tests when dealing with either Space Marines or members of the Imperial armed forces (i.e. Imperial Guard, Imperial Navy, etc.). In addition, their strength of leadership means that the Battle-Brother adds +1 to the Kill-team’s Cohesion if he is the squad leader. This bonus to Cohesion remains active even when the Battle-Brother is not in Solo Mode.
 
-**Improvement:** At Rank 3 and above once per combat the Battle-Brother may automatically pass one Command Skill Test. At Rank 5 and above the Dispositions (see page 276) of all Imperial forces and agents are improved favourably by one step when dealing with the Battle-Brother. At Rank 7 and above the Battle-Brother adds +2 to his Kill-team’s Cohesion rather than +1.
+**Improvement:** At Rank 3 and above once per combat the Battle-Brother may automatically pass one [Command](../skills/command-skill.md) Skill Test. At Rank 5 and above the Dispositions (see page 276) of all Imperial forces and agents are improved favourably by one step when dealing with the Battle-Brother. At Rank 7 and above the Battle-Brother adds +2 to his Kill-team’s Cohesion rather than +1.
 
 _Source: DW Core Rulebook, p. 219_
 
 ### Student of the Codex
 
-The Battle-Brother is well-versed in the writings of Guilliman and generations of Captains and Chapter Masters, having studied them at length over many years, and knows how best to apply the lessons taught within. The Battle-Brother treats all Tactics Skills as Basic Skills. In addition, at the start of any combat, when rolling for initiative, the Battle-Brother may attempt a Tactics Test (whichever is most appropriate to the combat being fought; the GM’s decision is final on this), gaining a number of re-rolls that can be used on Tests during the combat equal to 1+ the number of Degrees of Success he scores if he passes.
+The Battle-Brother is well-versed in the writings of Guilliman and generations of Captains and Chapter Masters, having studied them at length over many years, and knows how best to apply the lessons taught within. The Battle-Brother treats all [Tactics](../skills/tactics-skill.md) Skills as Basic Skills. In addition, at the start of any combat, when rolling for initiative, the Battle-Brother may attempt a Tactics Test (whichever is most appropriate to the combat being fought; the GM’s decision is final on this), gaining a number of re-rolls that can be used on Tests during the combat equal to 1+ the number of Degrees of Success he scores if he passes.
 
 **Improvements:** At Rank 5 and above, the number of rerolls increases to his Intelligence Bonus plus the number of Degrees of Success scored. At Rank 7 and above, the Battle-Brother may exchange three of those re-rolls to automatically pass a Skill Test during the combat, passing by a number of Degrees of Success equal to his Intelligence Bonus.
 

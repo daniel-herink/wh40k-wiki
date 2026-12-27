@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 3
 
-**Skills:** Athletics (S), Awareness (Per), Carousing, Dodge (Ag) +10, Intimidate (S) +10, Linguistics (Int) (Low Gothic), Parry (WS), Survival (Per) +10, Tech-Use
+**Skills:** [Athletics](../skills/athletics-skill.md) (S), [Awareness](../skills/awareness-skill.md) (Per), Carousing, [Dodge](../skills/dodge-skill.md) (Ag) +10, [Intimidate](../skills/intimidate-skill.md) (S) +10, [Linguistics](../skills/linguistics-skill.md) (Int) (Low Gothic), [Parry](../skills/parry-skill.md) (WS), [Survival](../skills/survival-skill.md) (Per) +10, [Tech-Use](../skills/tech-use-skill.md)
 
 **Talents:** [Ambidextrous](../talents/ambidextrous.md), [Battle Rage](../talents/battle-rage.md), [Crushing Blow](../talents/crushing-blow.md), [Disarm](../talents/disarm.md), [Flesh Render](../talents/flesh-render.md), [Frenzy](../talents/frenzy.md), [Hatred](../talents/hatred.md) (Followers of Slaanesh), [Heightened Senses](../talents/heightened-senses.md) (Hearing), [Iron Jaw](../talents/iron-jaw.md), [Light Sleeper](../talents/light-sleeper.md), [Step Aside](../talents/step-aside.md), [Swift Attack](../talents/swift-attack.md), [Quick Draw](../talents/quick-draw.md), [Two-Weapon Wielder](../talents/two-weapon-wielder.md) (Melee & Ballistic), [Unarmed Warrior](../talents/unarmed-warrior.md), [Unshakeable Will](../talents/unshakeable-will.md)
 

@@ -62,7 +62,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Wounds:** 25
 
-**Skills:** Awareness (Per) +10
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +10
 
 **Talents:** [Berserk Charge](../talents/berserk-charge.md), [Combat Master](../talents/combat-master.md), [Fearless](../talents/fearless.md), [Heightened Senses](../talents/heightened-senses.md) (Vision), [Iron Jaw](../talents/iron-jaw.md), [Lightning Attack](../talents/lightning-attack.md), [Lightning Reflexes](../talents/lightning-reflexes.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Chain, Primitive, Power, Shock), [Swift Attack](../talents/swift-attack.md), [Unnatural Strength](../traits/unnatural-characteristic.md) (×2), [Unnatural Agility](../traits/unnatural-characteristic.md) (×2), [Unnatural Speed](../traits/unnatural-speed.md)
 
@@ -136,7 +136,7 @@ _Source: DH1 Disciples of the Dark Gods, p. 40_
 
 **Wounds:** 25
 
-**Skills:** Awareness (Per) +10
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +10
 
 **Talents:** [Ambidextrous](../talents/ambidextrous.md), [Berserk Charge](../talents/berserk-charge.md), [Blind Fighting](../talents/blind-fighting.md), [Combat Master](../talents/combat-master.md), [Crushing Blow](../talents/crushing-blow.md), [Die Hard](../talents/die-hard.md), [Dual Strike](../talents/dual-strike.md), [Fearless](../talents/fearless.md), [Furious Assault](../talents/furious-assault.md), [Hard Target](../talents/hard-target.md), [Hatred](../talents/hatred.md) (Heretics), [Iron Jaw](../talents/iron-jaw.md), [Lightning Attack](../talents/lightning-attack.md), [Lightning Reflexes](../talents/lightning-reflexes.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Chain, Primitive, Power, Shock), [Rapid Reaction](../talents/rapid-reaction.md), [Two-Weapon Wielder](../talents/two-weapon-wielder.md)
 
@@ -197,7 +197,7 @@ _Source: DH1 Blood of Martyrs, p. 123_
 | Armour | 2 | 2 | 2 | 3 | 2 | 2 |
 | Total defence | 8 | 8 | 8 | 9 | 8 | 8 |
 
-**Skills:** Awareness (Per) +10
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +10
 
 **Talents:** [Ambidextrous](../talents/ambidextrous.md), [Combat Master](../talents/combat-master.md), [Devastating Assault](../talents/devastating-assault.md), [Iron Jaw](../talents/iron-jaw.md), [Lightning Attack](../talents/lightning-attack.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Chain, Shock), [Swift Attack](../talents/swift-attack.md), [Two-Weapon Master](../talents/two-weapon-master.md) (Melee), [Two-Weapon Wielder](../talents/two-weapon-wielder.md) (Melee), [Unnatural Strength](../traits/unnatural-characteristic.md) (3), [Unnatural Agility](../traits/unnatural-characteristic.md) (3), [Unnatural Toughness](../traits/unnatural-characteristic.md) (3)
 

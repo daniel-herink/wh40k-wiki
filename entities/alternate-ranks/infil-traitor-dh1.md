@@ -3,7 +3,7 @@ title: "Infil-traitor (DH1)"
 slug: infil-traitor-dh1
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh1]
 tags: [alternate-rank, line-dh1]
 sources:
@@ -41,13 +41,13 @@ This career option is intended to provide experienced players with an opportunit
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Common Lore (Tech) | 100 | Skill | — |
-| Deceive | 100 | Skill | — |
-| Deceive +10 | 200 | Skill | Deceive |
+| [Common Lore](../skills/common-lore-skill.md) (Tech) | 100 | Skill | — |
+| [Deceive](../skills/deceive-skill.md) | 100 | Skill | — |
+| [Deceive](../skills/deceive-skill.md) +10 | 200 | Skill | Deceive |
 | [Disarm](../talents/disarm.md) | 100 | Talent | Ag 30 |
-| Intimidate | 100 | Skill | — |
-| Intimidate +10 | 200 | Skill | Intimidate |
-| Survival | 100 | Skill | — |
+| [Intimidate](../skills/intimidate-skill.md) | 100 | Skill | — |
+| [Intimidate](../skills/intimidate-skill.md) +10 | 200 | Skill | Intimidate |
+| [Survival](../skills/survival-skill.md) | 100 | Skill | — |
 | Unremarkable | 100 | Skill | — |
 | [Arms Master](../talents/arms-master.md) | 100 | Talent | BS 30, Basic Weapon Training (any two) |
 | [Combat Master](../talents/combat-master.md) | 100 | Talent | WS 30 |

@@ -25,7 +25,7 @@ sources:
 
 **Wounds:** 12
 
-**Skills:** Deceive (Fel) +10, Forbidden Lore (Xenos) (Int) +10, Psyniscience (Per) +10, additionally all (Int) based Skills are Basic Skills for the Cryptos
+**Skills:** [Deceive](../skills/deceive-skill.md) (Fel) +10, [Forbidden Lore](../skills/forbidden-lore-skill.md) (Xenos) (Int) +10, [Psyniscience](../skills/psyniscience-skill.md) (Per) +10, additionally all (Int) based Skills are Basic Skills for the Cryptos
 
 **Talents:** [Resistance](../talents/resistance.md) (Psychic)
 
@@ -41,7 +41,7 @@ sources:
 
 **Energy Sensitivity:** Although a Cryptos in its natural form is permanently incorporeal, strong energy fields will block it, and it is vulnerable to shock weaponry (taking half Damage), psychic energy, and powerful electrical discharges.
 
-**Pseudo-gaseous Form:** A Cryptos is visible to normal sight as a flickering and dense green-tinted cloud; however, this cloud is composed more of esoteric energy patterns than solid matter. In this gaseous form, a Cryptos cannot be detected by devices that register warp disturbance or biological life, but may be detected by a Hard (–20) Awareness Test using an auspex or energy scanner, appearing as a strange electromagnetic fluctuation.
+**Pseudo-gaseous Form:** A Cryptos is visible to normal sight as a flickering and dense green-tinted cloud; however, this cloud is composed more of esoteric energy patterns than solid matter. In this gaseous form, a Cryptos cannot be detected by devices that register warp disturbance or biological life, but may be detected by a Hard (–20) [Awareness](../skills/awareness-skill.md) Test using an auspex or energy scanner, appearing as a strange electromagnetic fluctuation.
 
 **Compel:** A Cryptos can use the Compel power automatically on members of a community that it has infiltrated for more than a year. Should Compel be used against an individual who has not had prolonged exposure to the Cryptos, an Opposed Willpower Test is required.
 
@@ -69,7 +69,7 @@ The Cryptos takes complete control, binding itself to its victim’s mind and ne
 - Exchange the possessing entity’s Intelligence, Perception, and Willpower scores for those of the victims.
 - The Crytpos’s Psy Rating and powers also replace any that the victim possesses.
 - Add the Skills and Talents of the Cryptos to that of the possessed victim.
-- The Cryptos also has complete access to the victim’s memories and knowledge, able to flawlessly pass as the person. It gains a +20 to any Deceive Test to imitate its victim with prior acquaintances, etc. Behind this pretence lurks a cold and uncaring alien intelligence, and the “real” mind and soul within is crushed into an utterly oblivious state.
+- The Cryptos also has complete access to the victim’s memories and knowledge, able to flawlessly pass as the person. It gains a +20 to any [Deceive](../skills/deceive-skill.md) Test to imitate its victim with prior acquaintances, etc. Behind this pretence lurks a cold and uncaring alien intelligence, and the “real” mind and soul within is crushed into an utterly oblivious state.
 
 ### Casting Off a Body
 

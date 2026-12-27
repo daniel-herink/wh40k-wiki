@@ -3,7 +3,7 @@ title: "Triarch Praetorian (RT)"
 slug: triarch-praetorian-rt
 type: career
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt]
 tags: [career, career-path, line-rt, fan-made]
 authority: fan
@@ -38,7 +38,7 @@ _Source: RT Fear and Loathing 1.5.2, p. 54_
 
 ## Starting package
 
-**Starting Skills:** Awareness, Pilot(Personal), Scholastic Lore (Ancient Codes), Speak Language (High Gothic, Low Gothic, Necrontyr)
+**Starting Skills:** [Awareness](../skills/awareness-skill.md), [Pilot](../skills/pilot-skill.md)(Personal), [Scholastic Lore](../skills/scholastic-lore-skill.md) (Ancient Codes), [Speak Language](../skills/speak-language-skill.md) (High Gothic, Low Gothic, Necrontyr)
 
 **Starting Talents:** Exotic Weapon Training (Rod of Covenant), Enemy (Craftworld Eldar)
 
@@ -70,13 +70,13 @@ Rank 1, 5,000–6,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Charm | 200 | Skill | — |
-| Command | 200 | Skill | — |
-| Deceive | 200 | Skill | — |
-| Dodge | 200 | Skill | — |
-| Logic | 200 | Skill | — |
-| Literacy | 200 | Skill | — |
-| Inquiry | 200 | Skill | — |
+| [Charm](../skills/charm-skill.md) | 200 | Skill | — |
+| [Command](../skills/command-skill.md) | 200 | Skill | — |
+| [Deceive](../skills/deceive-skill.md) | 200 | Skill | — |
+| [Dodge](../skills/dodge-skill.md) | 200 | Skill | — |
+| [Logic](../skills/logic-skill.md) | 200 | Skill | — |
+| [Literacy](../skills/literacy-skill.md) | 200 | Skill | — |
+| [Inquiry](../skills/inquiry-skill.md) | 200 | Skill | — |
 | [Hatred (Craftworld Eldar)](../talents/hatred.md) | 300 | Talent | Ag 30 |
 | [Ambidextrous](../talents/ambidextrous.md) | 400 | Talent | — |
 | [Autosanguine](../talents/autosanguine.md) | 400 | Talent | — |
@@ -92,16 +92,16 @@ Rank 2, 7,000–9,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Blather | 300 | Skill | — |
-| Common Lore (War) | 300 | Skill | — |
-| Commerce | 300 | Skill | — |
-| Ciphers (Triarch) | 300 | Skill | — |
-| Scholastic Lore (Judgment) | 300 | Skill | — |
-| Charm +10 | 300 | Skill | Charm |
-| Logic +10 | 300 | Skill | Logic |
-| Inquiry +10 | 300 | Skill | Inquiry |
-| Pilot Personal +10 | 300 | Skill | Pilot Personal |
-| Scholastic Lore (Ancient Codes) +10 | 300 | Skill | Scholastic Lore (Ancient Codes) |
+| [Blather](../skills/blather-skill.md) | 300 | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) (War) | 300 | Skill | — |
+| [Commerce](../skills/commerce-skill.md) | 300 | Skill | — |
+| [Ciphers](../skills/ciphers-skill.md) (Triarch) | 300 | Skill | — |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Judgment) | 300 | Skill | — |
+| [Charm](../skills/charm-skill.md) +10 | 300 | Skill | Charm |
+| [Logic](../skills/logic-skill.md) +10 | 300 | Skill | Logic |
+| [Inquiry](../skills/inquiry-skill.md) +10 | 300 | Skill | Inquiry |
+| [Pilot](../skills/pilot-skill.md) Personal +10 | 300 | Skill | Pilot Personal |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Ancient Codes) +10 | 300 | Skill | Scholastic Lore (Ancient Codes) |
 | [Two Weapon Wielder (Melee)](../talents/two-weapon-wielder.md) | 600 | Talent | WS 35, Ag 35 |
 | [Two Weapon Wielder (Ranged)](../talents/two-weapon-wielder.md) | 600 | Talent | BS 35, Ag 35 |
 | [Whispers](../talents/whispers.md) | 600 | Talent | Int 40, Fel 30 |
@@ -115,17 +115,17 @@ Rank 3, 10,000–12,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Drive (Walker) | 300 | Skill | — |
-| Evaluate | 300 | Skill | — |
-| Scrutiny | 300 | Skill | — |
+| [Drive](../skills/drive-skill.md) (Walker) | 300 | Skill | — |
+| [Evaluate](../skills/evaluate-skill.md) | 300 | Skill | — |
+| [Scrutiny](../skills/scrutiny-skill.md) | 300 | Skill | — |
 | Interrogate | 300 | Skill | — |
-| Command +10 | 300 | Skill | Command |
-| Deceive +10 | 300 | Skill | Deceive |
-| Dodge +10 | 300 | Skill | Dodge |
-| Logic +20 | 300 | Skill | Logic |
-| Inquiry +20 | 300 | Skill | Inquiry +10 |
-| Pilot Personal +20 | 300 | Skill | Pilot Personal +10 |
-| Scholastic Lore (Ancient Codes) +20 | 300 | Skill | Scholastic Lore (Ancient Codes) +10 |
+| [Command](../skills/command-skill.md) +10 | 300 | Skill | Command |
+| [Deceive](../skills/deceive-skill.md) +10 | 300 | Skill | Deceive |
+| [Dodge](../skills/dodge-skill.md) +10 | 300 | Skill | Dodge |
+| [Logic](../skills/logic-skill.md) +20 | 300 | Skill | Logic |
+| [Inquiry](../skills/inquiry-skill.md) +20 | 300 | Skill | Inquiry +10 |
+| [Pilot](../skills/pilot-skill.md) Personal +20 | 300 | Skill | Pilot Personal +10 |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Ancient Codes) +20 | 300 | Skill | Scholastic Lore (Ancient Codes) +10 |
 | [Double Team](../talents/double-team.md) | 600 | Talent | — |
 | [Crushing Blow](../talents/crushing-blow.md) | 600 | Talent | S 40 |
 | [Hard Target](../talents/hard-target.md) | 600 | Talent | Ag 40 |
@@ -139,15 +139,15 @@ Rank 4, 13,000–16,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Forbidden Lore (War in Heaven) | 300 | Skill | — |
-| Tech Use | 300 | Skill | — |
-| Blather +10 | 300 | Skill | Blather |
-| Ciphers (Triarch) +10 | 300 | Skill | Ciphers (Triarch) |
-| Common Lore (War) +10 | 300 | Skill | CL (War) |
-| Scholastic Lore (Judgment) +10 | 300 | Skill | Scholastic Lore (Judgment) |
-| Charm +20 | 300 | Skill | Charm +10 |
-| Deceive +20 | 300 | Skill | Deceive +10 |
-| Dodge +20 | 300 | Skill | Dodge +10 |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (War in Heaven) | 300 | Skill | — |
+| [Tech Use](../skills/tech-use-skill.md) | 300 | Skill | — |
+| [Blather](../skills/blather-skill.md) +10 | 300 | Skill | Blather |
+| [Ciphers](../skills/ciphers-skill.md) (Triarch) +10 | 300 | Skill | Ciphers (Triarch) |
+| [Common Lore](../skills/common-lore-skill.md) (War) +10 | 300 | Skill | CL (War) |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Judgment) +10 | 300 | Skill | Scholastic Lore (Judgment) |
+| [Charm](../skills/charm-skill.md) +20 | 300 | Skill | Charm +10 |
+| [Deceive](../skills/deceive-skill.md) +20 | 300 | Skill | Deceive +10 |
+| [Dodge](../skills/dodge-skill.md) +20 | 300 | Skill | Dodge +10 |
 | [Dual Shot](../talents/dual-shot.md) | 600 | Talent | Ag 40, TWW |
 | [Dual Strike](../talents/dual-strike.md) | 600 | Talent | Ag 40, TWW |
 | [Swift Attack](../talents/swift-attack.md) | 600 | Talent | WS 35 |
@@ -161,12 +161,12 @@ Rank 5, 17,000–20,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Commerce +10 | 300 | Skill | Commerce |
-| Evaluate +10 | 300 | Skill | Evaluate |
+| [Commerce](../skills/commerce-skill.md) +10 | 300 | Skill | Commerce |
+| [Evaluate](../skills/evaluate-skill.md) +10 | 300 | Skill | Evaluate |
 | Interrogate +10 | 300 | Skill | Interrogate |
-| Pilot (Walker) +10 | 300 | Skill | Pilot (Walker) |
-| Blather +20 | 300 | Skill | Blather +10 |
-| Scholastic Lore (Judgment) +20 | 300 | Skill | Scholastic Lore (Judgment) +10 |
+| [Pilot](../skills/pilot-skill.md) (Walker) +10 | 300 | Skill | Pilot (Walker) |
+| [Blather](../skills/blather-skill.md) +20 | 300 | Skill | Blather +10 |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Judgment) +20 | 300 | Skill | Scholastic Lore (Judgment) +10 |
 | [Takedown](../talents/takedown.md) | 600 | Talent | — |
 | [Mighty Shot](../talents/mighty-shot.md) | 600 | Talent | BS 40 |
 | [Peer (Triarch Praetorians)](../talents/peer.md) | 600 | Talent | Fel 30 |
@@ -181,12 +181,12 @@ Rank 6, 21,000–24,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Acrobatics | 300 | Skill | — |
-| Tech Use +10 | 300 | Skill | Tech Use |
-| Forbidden Lore (War in Heaven) +10 | 300 | Skill | Forbidden Lore (War in Heaven) |
-| Common Lore (War) +20 | 300 | Skill | Common Lore (War) +10 |
+| [Acrobatics](../skills/acrobatics-skill.md) | 300 | Skill | — |
+| [Tech Use](../skills/tech-use-skill.md) +10 | 300 | Skill | Tech Use |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (War in Heaven) +10 | 300 | Skill | Forbidden Lore (War in Heaven) |
+| [Common Lore](../skills/common-lore-skill.md) (War) +20 | 300 | Skill | Common Lore (War) +10 |
 | Interrogate +20 | 300 | Skill | Interrogate +10 |
-| Command +20 | 300 | Skill | Command +10 |
+| [Command](../skills/command-skill.md) +20 | 300 | Skill | Command +10 |
 | [Air of Authority](../talents/air-of-authority.md) | 600 | Talent | Fel 30 |
 | [Combat Master](../talents/combat-master.md) | 600 | Talent | WS 30 |
 | [Combat Sense](../talents/combat-sense.md) | 600 | Talent | Per 40 |
@@ -202,11 +202,11 @@ Rank 7, 25,000–29,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Scrutiny +10 | 300 | Skill | Scrutiny |
-| Acrobatics +10 | 300 | Skill | Acrobatics |
-| Forbidden Lore (War in Heaven) +20 | 300 | Skill | FL (War in Heaven) +10 |
-| Evaluate +20 | 300 | Skill | Evaluate +10 |
-| Pilot (Walker) +20 | 300 | Skill | Pilot (Walker) +10 |
+| [Scrutiny](../skills/scrutiny-skill.md) +10 | 300 | Skill | Scrutiny |
+| [Acrobatics](../skills/acrobatics-skill.md) +10 | 300 | Skill | Acrobatics |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (War in Heaven) +20 | 300 | Skill | FL (War in Heaven) +10 |
+| [Evaluate](../skills/evaluate-skill.md) +20 | 300 | Skill | Evaluate +10 |
+| [Pilot](../skills/pilot-skill.md) (Walker) +20 | 300 | Skill | Pilot (Walker) +10 |
 | [Assassin Strike](../talents/assassin-strike.md) | 600 | Talent | Ag 40, Acrobatics |
 | [Foresight](../talents/foresight.md) | 600 | Talent | Int 30 |
 | [Iron Discipline](../talents/iron-discipline.md) | 600 | Talent | WP 30, Command |
@@ -221,11 +221,11 @@ Rank 8, 30,000–34,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Ciphers (Triarch) +20 | 300 | Skill | Ciphers (Triarch) +10 |
-| Commerce +20 | 300 | Skill | Commerce +10 |
-| Tech Use +20 | 300 | Skill | Tech Use +10 |
-| Scrutiny +20 | 300 | Skill | Scrutiny +10 |
-| Acrobatics +20 | 300 | Skill | Acrobatics +10 |
+| [Ciphers](../skills/ciphers-skill.md) (Triarch) +20 | 300 | Skill | Ciphers (Triarch) +10 |
+| [Commerce](../skills/commerce-skill.md) +20 | 300 | Skill | Commerce +10 |
+| [Tech Use](../skills/tech-use-skill.md) +20 | 300 | Skill | Tech Use +10 |
+| [Scrutiny](../skills/scrutiny-skill.md) +20 | 300 | Skill | Scrutiny +10 |
+| [Acrobatics](../skills/acrobatics-skill.md) +20 | 300 | Skill | Acrobatics +10 |
 | [Deadeye Shot](../talents/deadeye-shot.md) | 600 | Talent | BS 30 |
 | [Crippling Strike](../talents/crippling-strike.md) | 600 | Talent | WS 50 |
 | [Crack Shot](../talents/crack-shot.md) | 600 | Talent | BS 40 |

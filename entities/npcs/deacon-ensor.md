@@ -25,7 +25,7 @@ sources:
 
 **Wounds:** 13
 
-**Skills:** Awareness (Per), Charm (Fel), Common Lore (Imperial Creed, Tech, Imperium) (Int) +10, Deceive (Fel) +10, Intimidate (S) +10, Literacy (Int) +10, Scholastic Lore (Imperial Creed, Malfian History) (Int) +10, Speak Language (High Gothic, Low Gothic) (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Charm](../skills/charm-skill.md) (Fel), [Common Lore](../skills/common-lore-skill.md) (Imperial Creed, Tech, Imperium) (Int) +10, [Deceive](../skills/deceive-skill.md) (Fel) +10, [Intimidate](../skills/intimidate-skill.md) (S) +10, [Literacy](../skills/literacy-skill.md) (Int) +10, [Scholastic Lore](../skills/scholastic-lore-skill.md) (Imperial Creed, Malfian History) (Int) +10, [Speak Language](../skills/speak-language-skill.md) (High Gothic, Low Gothic) (Int)
 
 **Talents:** [Air of Authority](../talents/air-of-authority.md), [Fearless](../talents/fearless.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Primitive, Chain)
 

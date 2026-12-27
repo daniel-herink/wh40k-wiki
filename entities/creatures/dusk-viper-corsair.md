@@ -30,7 +30,7 @@ sources:
 
 **Armour:** 4 on all locations, total defence 7
 
-**Skills:** Acrobatics (Ag) +30, Awareness (Per) +10, Dodge (Ag) +10, Operate (Aeronautica, Surface, Voidship) +20, Parry (Ag), Stealth (Ag) +20
+**Skills:** [Acrobatics](../skills/acrobatics-skill.md) (Ag) +30, [Awareness](../skills/awareness-skill.md) (Per) +10, [Dodge](../skills/dodge-skill.md) (Ag) +10, [Operate](../skills/operate-skill.md) (Aeronautica, Surface, Voidship) +20, [Parry](../skills/parry-skill.md) (Ag), [Stealth](../skills/stealth-skill.md) (Ag) +20
 
 **Talents:** [Blade Master](../talents/blademaster.md), [Swift Attack](../talents/swift-attack.md), [Whirlwind of Death](../talents/whirlwind-of-death.md)
 
@@ -45,7 +45,7 @@ sources:
 
 ### Special rules
 
-**Elusive:** After performing a successful Dodge test, the Corsair imposes a –10 penalty on all attacks which target him until the beginning of his next turn.
+**Elusive:** After performing a successful [Dodge](../skills/dodge-skill.md) test, the Corsair imposes a –10 penalty on all attacks which target him until the beginning of his next turn.
 
 _Source: DH2 Core Rulebook, p. 413_
 

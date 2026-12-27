@@ -3,7 +3,7 @@ title: "High Vendetta"
 slug: high-vendetta
 type: origin-path
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [rt]
 tags: [origin-path, trials-and-travails, line-rt]
 sources:
@@ -16,7 +16,7 @@ Origin Path stage: [Trials and Travails](trials-and-travails.md)
 
 ## Effect
 
-**Blood Will Have Blood:** You gain your choice of the [Die Hard](../talents/die-hard.md) or [Paranoia](../talents/paranoia.md) Talent, and gain the Inquiry Skill (or, if you already possess it, increase it by one level).
+**Blood Will Have Blood:** You gain your choice of the [Die Hard](../talents/die-hard.md) or [Paranoia](../talents/paranoia.md) Talent, and gain the [Inquiry](../skills/inquiry-skill.md) Skill (or, if you already possess it, increase it by one level).
 
 **Brook No Insult:** You will allow no serious offence to your honour and person or those under your protection to pass unchallenged, meeting threat with threat and violence with violence. You may take a Willpower Test to avert this if you wish, modified by the provocation and the consequences (set by the GM) of succumbing to your rage.
 

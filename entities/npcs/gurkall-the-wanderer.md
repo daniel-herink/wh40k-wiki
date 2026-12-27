@@ -30,7 +30,7 @@ sources:
 
 **Fate Points:** 3
 
-**Skills:** Awareness (Per), Intimidate (S), Survival (Int), Psyniscience (Per)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Intimidate](../skills/intimidate-skill.md) (S), [Survival](../skills/survival-skill.md) (Int), [Psyniscience](../skills/psyniscience-skill.md) (Per)
 
 **Talents:** [Basic Weapon Training](../talents/basic-weapon-training.md) (Primitive, SP), [Bulging Biceps](../talents/bulging-biceps.md), Common Lore (Ork), [Crushing Blow](../talents/crushing-blow.md), [Da Power of Waaagh!](../talents/da-power-of-waaagh.md), Ded ‘Ard Furious Assault, [Glowy Bubble](../talents/glowy-bubble.md), [Good Reputation](../talents/good-reputation.md) (Own Clan), [Hardy](../talents/hardy.md), [Iron Jaw](../talents/iron-jaw.md), [Lotsa Power!](../talents/lotsa-power.md), [Make It Stop!](../talents/make-it-stop.md), [Minderz](../talents/minderz.md), [Oh Zog!](../talents/oh-zog.md), [Peer](../talents/peer.md) (Own Clan), [Psy Rating](../talents/psy-rating.md) 4, [Sparky Squigs](../talents/sparky-squigs.md), Speak Language (Ork, Low Gothic), [Throo Da Kosmos](../talents/throo-da-kosmos.md), [Too ‘Ard Ta Care](../talents/too-ard-ta-care.md), [Touched by the Fates](../talents/touched-by-the-fates.md), [True Grit](../talents/true-grit.md), [Runtz](../talents/runtz.md), [Warphead](../talents/warphead.md), Xenos Weapon Training (Ork)
 

@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 22
 
-**Skills:** Acrobatics (Ag) +10, Awareness (Per) +20, Ciphers (Officio Assassinorum) (Int) +10, Concealment (Ag) +20, Contortionist (Ag) +10, Dodge (Ag) +20, Intimidate (S) +10, Literacy (Int), Scholastic Lore (Tactica Imperialis) +20, Scrutiny (Per), +20, Search (Per) +10, Shadowing (Ag) +20, Silent Move (Ag) +20, Tracking (Int) +10
+**Skills:** [Acrobatics](../skills/acrobatics-skill.md) (Ag) +10, [Awareness](../skills/awareness-skill.md) (Per) +20, [Ciphers](../skills/ciphers-skill.md) (Officio Assassinorum) (Int) +10, [Concealment](../skills/concealment-skill.md) (Ag) +20, [Contortionist](../skills/contortionist-skill.md) (Ag) +10, [Dodge](../skills/dodge-skill.md) (Ag) +20, [Intimidate](../skills/intimidate-skill.md) (S) +10, [Literacy](../skills/literacy-skill.md) (Int), [Scholastic Lore](../skills/scholastic-lore-skill.md) (Tactica Imperialis) +20, [Scrutiny](../skills/scrutiny-skill.md) (Per), +20, [Search](../skills/search-skill.md) (Per) +10, [Shadowing](../skills/shadowing-skill.md) (Ag) +20, [Silent Move](../skills/silent-move-skill.md) (Ag) +20, [Tracking](../skills/tracking-skill.md) (Int) +10
 
 **Talents:** [Ambidextrous](../talents/ambidextrous.md), [Basic Weapon Training](../talents/basic-weapon-training.md) (Universal), [Catfall](../talents/catfall.md), [Crack Shot](../talents/crack-shot.md), [Deadeye Shot](../talents/deadeye-shot.md), [Duty Unto Death](../talents/duty-unto-death.md), [Fearless](../talents/fearless.md), [Hard Target](../talents/hard-target.md), [Heightened Senses](../talents/heightened-senses.md) (sight), [Hip Shooting](../talents/hip-shooting.md), [Independent Targeting](../talents/independent-targeting.md), [Lightning Reflexes](../talents/lightning-reflexes.md), [Marksman](../talents/marksman.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Universal), [Mighty Shot](../talents/mighty-shot.md), [Pistol Weapon Training](../talents/pistol-weapon-training.md) (Universal), [Quick Draw](../talents/quick-draw.md), [Rapid Reaction](../talents/rapid-reaction.md), [Rapid Reload](../talents/rapid-reload.md), [Sharpshooter](../talents/sharpshooter.md), [Step Aside](../talents/step-aside.md), [Swift Attack](../talents/swift-attack.md), [Talented](../talents/talented.md) (Shadowing, Silent Move), [Two Weapon Wielder](../talents/two-weapon-wielder.md) (Ballistic), [Unnatural Agility](../traits/unnatural-characteristic.md)
 
@@ -32,7 +32,7 @@ sources:
 
 **Armour:** Stealth Suit (All 3)
 
-**Gear:** Vindicare Stealth Suit and Spy Mask (Provides Motion Predictor and Preysense sights, adds +10 to Dodge Tests and +20 to Concealment and Silent Move Tests). Telescopic and Red-Dot Laser Sights for both Exitus weapons, 5 spare clips each (note the Exitus weapons may be reloaded with single shots as a reaction), fire selectors
+**Gear:** Vindicare Stealth Suit and Spy Mask (Provides Motion Predictor and Preysense sights, adds +10 to [Dodge](../skills/dodge-skill.md) Tests and +20 to [Concealment](../skills/concealment-skill.md) and [Silent Move](../skills/silent-move-skill.md) Tests). Telescopic and Red-Dot Laser Sights for both Exitus weapons, 5 spare clips each (note the Exitus weapons may be reloaded with single shots as a reaction), fire selectors
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
@@ -43,7 +43,7 @@ sources:
 
 **Special Ammunition:** Nihl Zee has one each of the following rounds:
 
-**Temple Assassin:** His advanced training affords him two main benefits. The first is physical perfection that grants him a re-roll on any Acrobatics, Climb, Contortionist and Swim Tests. The second is preternatural grace which allows him to take a number of extra Reactions equal to his Agility Bonus. These bonus Reactions can only be used to make Dodge or Parry Tests. Nihl Zee may still only attempt a single Dodge or Parry against each attack made against him. Additionally he may attempt to Dodge any attack, including attacks that are not normally eligible for a Dodge Test (such as massive explosions or an invisible psychic attack).
+**Temple Assassin:** His advanced training affords him two main benefits. The first is physical perfection that grants him a re-roll on any [Acrobatics](../skills/acrobatics-skill.md), [Climb](../skills/climb-skill.md), [Contortionist](../skills/contortionist-skill.md) and [Swim](../skills/swim-skill.md) Tests. The second is preternatural grace which allows him to take a number of extra Reactions equal to his Agility Bonus. These bonus Reactions can only be used to make [Dodge](../skills/dodge-skill.md) or [Parry](../skills/parry-skill.md) Tests. Nihl Zee may still only attempt a single Dodge or Parry against each attack made against him. Additionally he may attempt to Dodge any attack, including attacks that are not normally eligible for a Dodge Test (such as massive explosions or an invisible psychic attack).
 
 _Source: DW The Emperor Protects, p. 93_
 

@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 14
 
-**Skills:** Awareness (Per) +10, Carouse (T), Charm (Fel), Climb (S), Common Lore (Imperium, Tech) (Int) +10, Dodge (Ag), Drive (Ground Vehicle) (Ag), Intimidate (S) +10, Pilot (Civil craft, Skimmer) Ag, Secret Tongue (Malfian Underworld) (Int), Speak Language (Low Gothic, Void Cant) (Int), Survival (Int), Swim (S), Tech-Use (Int) +10, Tracking (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +10, [Carouse](../skills/carouse-skill.md) (T), [Charm](../skills/charm-skill.md) (Fel), [Climb](../skills/climb-skill.md) (S), [Common Lore](../skills/common-lore-skill.md) (Imperium, Tech) (Int) +10, [Dodge](../skills/dodge-skill.md) (Ag), [Drive](../skills/drive-skill.md) (Ground Vehicle) (Ag), [Intimidate](../skills/intimidate-skill.md) (S) +10, [Pilot](../skills/pilot-skill.md) (Civil craft, Skimmer) Ag, [Secret Tongue](../skills/secret-tongue-skill.md) (Malfian Underworld) (Int), [Speak Language](../skills/speak-language-skill.md) (Low Gothic, Void Cant) (Int), [Survival](../skills/survival-skill.md) (Int), [Swim](../skills/swim-skill.md) (S), [Tech-Use](../skills/tech-use-skill.md) (Int) +10, [Tracking](../skills/tracking-skill.md) (Int)
 
 **Talents:** [Basic Weapon Training](../talents/basic-weapon-training.md) (Las, SP), [Disarm](../talents/disarm.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Chain, Primitive), [Pistol Training](../talents/pistol-training.md) (Bolt, Las, SP), [Touched by the Fates](../talents/touched-by-the-fates.md) (1 fate point)
 

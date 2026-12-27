@@ -3,7 +3,7 @@ title: "Faithless Mob"
 slug: faithless-mob
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [creature, heretics-and-cultists, line-bc]
 sources:
@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 3
 
-**Skills:** Awareness (Per), Heightened Sense (Sound)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), Heightened Sense (Sound)
 
 **Talents:** None
 

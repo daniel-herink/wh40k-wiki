@@ -33,7 +33,7 @@ sources:
 | Armour | — | — | — | 2 | 2 | 2 |
 | Total defence | 4 | 4 | 4 | 6 | 6 | 6 |
 
-**Skills:** Acrobatics (Ag), Command (Fel) +10, Forbidden Lore (Psyker, Warp) (Int), Intimidate (S) +20, Linguistics (Clan Dialect) (Int) +10, Psyniscience (Per) +20, Survival (Per) +10
+**Skills:** [Acrobatics](../skills/acrobatics-skill.md) (Ag), [Command](../skills/command-skill.md) (Fel) +10, [Forbidden Lore](../skills/forbidden-lore-skill.md) (Psyker, Warp) (Int), [Intimidate](../skills/intimidate-skill.md) (S) +20, [Linguistics](../skills/linguistics-skill.md) (Clan Dialect) (Int) +10, [Psyniscience](../skills/psyniscience-skill.md) (Per) +20, [Survival](../skills/survival-skill.md) (Per) +10
 
 **Talents:** [Jaded](../talents/jaded.md), [Swift Attack](../talents/swift-attack.md)
 

@@ -33,7 +33,7 @@ sources:
 
 **Infamy Points:** 2
 
-**Skills:** Awareness (Per), Logic (Int), Common Lore (Adeptus Mechanicus, Koronus Expanse, Screaming Vortex, Tech) (Int), Forbidden Lore (Archeotech, Adeptus Mechanicus, Xenos) (Int), Linguistics (Low Gothic) (Int), Parry (WS), Scholastic Lore (Chymistry) (Int), Security (Int), Tech Use (Int) +10, Trade (Armourer, Cryptographer)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Logic](../skills/logic-skill.md) (Int), [Common Lore](../skills/common-lore-skill.md) (Adeptus Mechanicus, Koronus Expanse, Screaming Vortex, Tech) (Int), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Archeotech, Adeptus Mechanicus, Xenos) (Int), [Linguistics](../skills/linguistics-skill.md) (Low Gothic) (Int), [Parry](../skills/parry-skill.md) (WS), [Scholastic Lore](../skills/scholastic-lore-skill.md) (Chymistry) (Int), [Security](../skills/security-skill.md) (Int), [Tech Use](../skills/tech-use-skill.md) (Int) +10, [Trade](../skills/trade-skill.md) (Armourer, Cryptographer)
 
 **Talents:** [Die Hard](../talents/die-hard.md), [Enemy](../talents/enemy.md) (Adeptus Mechanicus), [Foresight](../talents/foresight.md), [Luminen Shock](../talents/luminen-shock.md), Mechadendrite Training (Utility), [Swift Attack](../talents/swift-attack.md), [Technical Knock](../talents/technical-knock.md), [Total Recall](../talents/total-recall.md), [Weapon-Tech](../talents/weapon-tech.md)
 
@@ -41,7 +41,7 @@ sources:
 
 **Gear:** Auspex, combi-tool, dataslate, [Mechanicus Assimilation](../gear/cybernetics.md#mechanicus-assimilation) (3), Mechanicus Implants, [Luminen Capacitors](../gear/cybernetics.md#luminen-capacitor), multikey, unholy unguents, several treasure hunting maps
 
-**Gifts of the Gods:** Mehanoid. Rubis’s body has merged obscenely with her cybernetics. She gains +1 to her Machine Trait (included in her profile), and as a devotee to Tzeentch, gains +10 to Awareness Tests.
+**Gifts of the Gods:** Mehanoid. Rubis’s body has merged obscenely with her cybernetics. She gains +1 to her Machine Trait (included in her profile), and as a devotee to Tzeentch, gains +10 to [Awareness](../skills/awareness-skill.md) Tests.
 
 **Threat Rating:** Elite
 

@@ -3,7 +3,7 @@ title: "Sister Hospitaller (DH1)"
 slug: sister-hospitaller-dh1
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh1]
 tags: [alternate-rank, line-dh1]
 sources:
@@ -53,16 +53,16 @@ The sisters of the Order Vespila have earned the name ‘dark sisters’ because
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Awareness | 100 | Skill | — |
-| Charm | 100 | Skill | — |
-| Drive (Ground Vehicle) | 100 | Skill | — |
-| Scholastic Lore (Chymistry) | 100 | Skill | — |
-| Trade (Apothecary) | 100 | Skill | — |
-| Chem Use | 200 | Skill | — |
-| Common Lore (Tech) | 200 | Skill | — |
-| Common Lore (War) | 200 | Skill | — |
-| Tech Use | 200 | Skill | — |
-| Trade (Copyist) | 300 | Skill | — |
+| [Awareness](../skills/awareness-skill.md) | 100 | Skill | — |
+| [Charm](../skills/charm-skill.md) | 100 | Skill | — |
+| [Drive](../skills/drive-skill.md) (Ground Vehicle) | 100 | Skill | — |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Chymistry) | 100 | Skill | — |
+| [Trade](../skills/trade-skill.md) (Apothecary) | 100 | Skill | — |
+| [Chem Use](../skills/chem-use-skill.md) | 200 | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) (Tech) | 200 | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) (War) | 200 | Skill | — |
+| [Tech Use](../skills/tech-use-skill.md) | 200 | Skill | — |
+| [Trade](../skills/trade-skill.md) (Copyist) | 300 | Skill | — |
 | [Faith Talent](../talents/faith-talents.md) | 300 | Talent | Varies |
 | [Master Chirurgeon](../talents/master-chirurgeon.md) | 300 | Talent | — |
 | [Pure Faith](../talents/pure-faith.md) | 400 | Talent | — |

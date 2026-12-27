@@ -25,7 +25,7 @@ sources:
 
 **Wounds:** 12
 
-**Skills:** Awareness (Per), Carouse (T), Concealment (Ag), Deceive (Fel), Silent Move (Ag), Speak Language (Low Gothic, Clan Dialect) (Int), Tracking (Int), Wrangling (Fel), Survival (Int) +10
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Carouse](../skills/carouse-skill.md) (T), [Concealment](../skills/concealment-skill.md) (Ag), [Deceive](../skills/deceive-skill.md) (Fel), [Silent Move](../skills/silent-move-skill.md) (Ag), [Speak Language](../skills/speak-language-skill.md) (Low Gothic, Clan Dialect) (Int), [Tracking](../skills/tracking-skill.md) (Int), [Wrangling](../skills/wrangling-skill.md) (Fel), [Survival](../skills/survival-skill.md) (Int) +10
 
 **Talents:** [Melee Weapon Training](../talents/melee-weapon-training.md) (Primitive), [Pistol Training](../talents/pistol-training.md) (Primitive, SP), [Basic Weapon Training](../talents/basic-weapon-training.md) (SP)
 

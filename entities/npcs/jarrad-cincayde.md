@@ -33,7 +33,7 @@ sources:
 | Armour | — | 2 | 2 | 2 | 2 | 2 |
 | Total defence | 3 | 5 | 5 | 5 | 5 | 5 |
 
-**Skills:** Charm (Fel) +10, Commerce (Int) +30, Deceive (Fel) +20, Dodge (Ag) +10, Sleight of Hand (Ag)
+**Skills:** [Charm](../skills/charm-skill.md) (Fel) +10, [Commerce](../skills/commerce-skill.md) (Int) +30, [Deceive](../skills/deceive-skill.md) (Fel) +20, [Dodge](../skills/dodge-skill.md) (Ag) +10, [Sleight of Hand](../skills/sleight-of-hand-skill.md) (Ag)
 
 **Talents:** [Jaded](../talents/jaded.md), [Keen Intuition](../talents/keen-intuition.md)
 

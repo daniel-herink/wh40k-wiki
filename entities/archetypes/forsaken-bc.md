@@ -3,7 +3,7 @@ title: "Forsaken (BC)"
 slug: forsaken-bc
 type: bc-archetype
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [bc]
 tags: [archetype, line-bc]
 sources:
@@ -19,7 +19,7 @@ Black Crusade [archetype](archetypes.md).
 
 **Race:** Chaos Space Marine ([starting abilities](archetypes.md#chaos-space-marine-starting-abilities))
 
-**Starting Skills:** Acrobatics, Survival, Commerce or Security, Common Lore (any one) or Survival +10
+**Starting Skills:** [Acrobatics](../skills/acrobatics-skill.md), [Survival](../skills/survival-skill.md), [Commerce](../skills/commerce-skill.md) or [Security](../skills/security-skill.md), [Common Lore](../skills/common-lore-skill.md) (any one) or [Survival](../skills/survival-skill.md) +10
 
 **Starting Talents:** [Hatred](../talents/hatred.md) (Pick One), [Jaded](../talents/jaded.md), [Light Sleeper](../talents/light-sleeper.md) or [Blind Fighting](../talents/blind-fighting.md), [Cold Hearted](../talents/cold-hearted.md) or [Sound Constitution](../talents/sound-constitution.md)
 

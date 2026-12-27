@@ -25,7 +25,7 @@ sources:
 
 **Wounds:** 12
 
-**Skills:** Awareness +20 (Per), Common Lore (Tau Empire) (Int), Concealment (+10) (Ag), Dodge (Ag) +10, Shadowing (Ag), Speak Language (Tau) (Int), Tracking (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) +20 (Per), [Common Lore](../skills/common-lore-skill.md) (Tau Empire) (Int), [Concealment](../skills/concealment-skill.md) (+10) (Ag), [Dodge](../skills/dodge-skill.md) (Ag) +10, [Shadowing](../skills/shadowing-skill.md) (Ag), [Speak Language](../skills/speak-language-skill.md) (Tau) (Int), [Tracking](../skills/tracking-skill.md) (Int)
 
 **Talents:** [Exotic Weapon Training](../talents/exotic-weapon-training.md) (Tau Pulse Weapons)
 

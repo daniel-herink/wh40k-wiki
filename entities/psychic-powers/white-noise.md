@@ -3,7 +3,7 @@ title: "White Noise"
 slug: white-noise
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dh1, rt]
 tags: [psychic-power, minor-psychic-powers, telepathy, line-dh1, line-rt]
 sources:
@@ -39,6 +39,6 @@ _Source: DH1 Core Rulebook, p. 169_
 
 ### Rogue Trader
 
-The user saturates the Warp around him with psychic static. While active, Tests to determine the presence of anything within Range via technological or psychic means are at a -20 penalty. If a technological or psychic method of detection would not normally require a Test, a Routine(+10) Tech-Use Test, or a Routine(+10) Willpower Test must be made to detect the user respectively. Overbleed 5: Increase the Range by 10m OR increase the difficulty of all Tests by one step. Special: Can be used as prerequisite for Psychic Scream instead of Mind Probe.
+The user saturates the Warp around him with psychic static. While active, Tests to determine the presence of anything within Range via technological or psychic means are at a -20 penalty. If a technological or psychic method of detection would not normally require a Test, a Routine(+10) [Tech-Use](../skills/tech-use-skill.md) Test, or a Routine(+10) Willpower Test must be made to detect the user respectively. Overbleed 5: Increase the Range by 10m OR increase the difficulty of all Tests by one step. Special: Can be used as prerequisite for Psychic Scream instead of Mind Probe.
 
 _Source: RT Converted Dark Heresy Psychic Powers (fan), p. 3_

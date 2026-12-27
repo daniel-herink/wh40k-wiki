@@ -3,7 +3,7 @@ title: "Carrion Hunter"
 slug: carrion-hunter
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [creature, beasts-and-monsters, line-bc]
 sources:
@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 8
 
-**Skills:** Awareness, Dodge, Stealth
+**Skills:** [Awareness](../skills/awareness-skill.md), [Dodge](../skills/dodge-skill.md), [Stealth](../skills/stealth-skill.md)
 
 **Armour:** None
 

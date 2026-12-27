@@ -26,7 +26,7 @@ sources:
 
 **Wounds:** 95
 
-**Skills:** Acrobatics (Ag), Awareness (Per), Climb (S), Dodge (Ag)
+**Skills:** [Acrobatics](../skills/acrobatics-skill.md) (Ag), [Awareness](../skills/awareness-skill.md) (Per), [Climb](../skills/climb-skill.md) (S), [Dodge](../skills/dodge-skill.md) (Ag)
 
 **Talents:** [Death from Above](../talents/death-from-above.md), [Fearless](../talents/fearless.md), [Heightened Sense](../talents/heightened-senses.md) (Vision)
 

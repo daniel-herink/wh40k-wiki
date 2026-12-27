@@ -33,7 +33,7 @@ sources:
 | Armour | — | 3 | 3 | 3 | 3 | 3 |
 | Total defence | 4 | 7 | 7 | 7 | 7 | 7 |
 
-**Skills:** Charm (Fel) +20, Dodge (Ag), Linguistics (High Gothic) (Int) +10, Scholastic Lore (Ecclesiarchy, Imperial Creed) (Int) +20
+**Skills:** [Charm](../skills/charm-skill.md) (Fel) +20, [Dodge](../skills/dodge-skill.md) (Ag), [Linguistics](../skills/linguistics-skill.md) (High Gothic) (Int) +10, [Scholastic Lore](../skills/scholastic-lore-skill.md) (Ecclesiarchy, Imperial Creed) (Int) +20
 
 **Talents:** [Hatred](../talents/hatred.md) (Heretics), [Peer](../talents/peer.md) (Ecclesiarchy), [Unshakeable Faith](../talents/unshakeable-faith.md)
 

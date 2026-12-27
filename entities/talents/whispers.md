@@ -3,7 +3,7 @@ title: "Whispers"
 slug: whispers
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-26
 lines: [rt]
 tags: [talent, line-rt]
 sources:
@@ -20,6 +20,6 @@ sources:
 
 ## Rules text
 
-Such is the Explorer’s reputation for having ears everywhere aboard the ship and a finely tuned network of invisible informants that the crew no longer even bothers to keep secrets from him. The Explorer receives a +10 bonus to any Skill Test for Investigation or the Interview special use of the Inquiry Skill.
+Such is the Explorer’s reputation for having ears everywhere aboard the ship and a finely tuned network of invisible informants that the crew no longer even bothers to keep secrets from him. The Explorer receives a +10 bonus to any Skill Test for Investigation or the Interview special use of the [Inquiry](../skills/inquiry-skill.md) Skill.
 
 _Source: RT Core Rulebook, p. 109_

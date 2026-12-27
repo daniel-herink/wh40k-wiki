@@ -41,7 +41,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Total TB:** 15
 
-**Skills:** Awareness (Per), Dodge (Ag), Intimidate (S)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Dodge](../skills/dodge-skill.md) (Ag), [Intimidate](../skills/intimidate-skill.md) (S)
 
 **Talents:** [Crushing Blow](../talents/crushing-blow.md), [Die Hard](../talents/die-hard.md), [Fearless](../talents/fearless.md), [Frenzy](../talents/frenzy.md), [Iron Jaw](../talents/iron-jaw.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Primitive), [Pity the Weak](../talents/pity-the-weak.md), [Swift Attack](../talents/swift-attack.md), [Two-Weapon Wielder](../talents/two-weapon-wielder.md) (Ballistic, Melee)
 
@@ -83,7 +83,7 @@ _Source: RT The Soul Reaver, p. 128_
 
 **Total TB:** 9
 
-**Skills:** Awareness (Per), Dodge (Ag)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Dodge](../skills/dodge-skill.md) (Ag)
 
 **Talents:** [Fearless](../talents/fearless.md), [Independent Targeting](../talents/independent-targeting.md)
 

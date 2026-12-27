@@ -3,7 +3,7 @@ title: "Machine-Savvy"
 slug: machine-savvy
 type: trait
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-26
 lines: [dh1]
 tags: [trait, creature-trait, line-dh1, fan-made]
 authority: fan
@@ -25,6 +25,6 @@ sources:
 
 Squat technology is quite advanced, often beyond anything the Adeptus Mechanicus can produce, and the Squats themselves do not treat it with the superstitious reverence common in the Imperium, but rather with a pragmatic and straightforward eye. All Squats are at familiar with a wide range of machines, and their irreverent understanding of them is often shocking to humans.
 
-Benefit: Squats treat the Tech-Use (Int) Skill as an untrained Basic Skill.
+Benefit: Squats treat the [Tech-Use](../skills/tech-use-skill.md) (Int) Skill as an untrained Basic Skill.
 
 _Source: DH1 Something Other than Human, p. 5 (fan)_

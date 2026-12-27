@@ -25,7 +25,7 @@ sources:
 
 **Wounds:** 8
 
-**Skills:** Awareness (Per) +10, Blather (Fel), Carouse (T), Charm (Fel) +20, Command (Fel) +10, Common Lore (Imperium) (Int) +10, Deceive (Fel) +20, Evaluate (Int) +20, Forbidden Lore (Heresy) (Int), Gamble (Int) +10, Literacy (Int) +10, Scrutiny (Per) +10, Speak Language (High Gothic, Low Gothic) (Int) +10
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +10, [Blather](../skills/blather-skill.md) (Fel), [Carouse](../skills/carouse-skill.md) (T), [Charm](../skills/charm-skill.md) (Fel) +20, [Command](../skills/command-skill.md) (Fel) +10, [Common Lore](../skills/common-lore-skill.md) (Imperium) (Int) +10, [Deceive](../skills/deceive-skill.md) (Fel) +20, [Evaluate](../skills/evaluate-skill.md) (Int) +20, [Forbidden Lore](../skills/forbidden-lore-skill.md) (Heresy) (Int), [Gamble](../skills/gamble-skill.md) (Int) +10, [Literacy](../skills/literacy-skill.md) (Int) +10, [Scrutiny](../skills/scrutiny-skill.md) (Per) +10, [Speak Language](../skills/speak-language-skill.md) (High Gothic, Low Gothic) (Int) +10
 
 **Talents:** [Autosanguine](../talents/autosanguine.md), [Exotic Weapon Training](../talents/exotic-weapon-training.md) (Needle Pistol), [Melee Weapon Training](../talents/melee-weapon-training.md) (Power, Primitive), [Pistol Training](../talents/pistol-training.md) (Las, SP)
 

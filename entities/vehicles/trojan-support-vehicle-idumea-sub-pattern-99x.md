@@ -40,6 +40,6 @@ sources:
 
 **Ground Vehicle:** The Trojan Support Vehicle follows all rules for ground vehicles.
 
-**Dozer Blade:** The driver may make a Ram Action to destroy obstacles weighing up to 5 tonnes. A successful Challenging (+0) Drive (Ground Vehicle) Test automatically destroys the obstacle. Failing the test causes 2d10+10 damage on the vehicle itself, counting the attack as coming from the Front Facing.
+**Dozer Blade:** The driver may make a Ram Action to destroy obstacles weighing up to 5 tonnes. A successful Challenging (+0) [Drive](../skills/drive-skill.md) (Ground Vehicle) Test automatically destroys the obstacle. Failing the test causes 2d10+10 damage on the vehicle itself, counting the attack as coming from the Front Facing.
 
 _Source: RT Edge of the Abyss, p. 145_

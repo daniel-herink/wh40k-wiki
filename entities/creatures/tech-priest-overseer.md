@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 10
 
-**Skills:** Awareness (Per), Command (Fel) +20, Common Lore (Adeptus Mechanicus, Tech) (Int), Logic (Int) +30, Scrutiny (Per) +10, Tech–Use (Int) +30
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Command](../skills/command-skill.md) (Fel) +20, [Common Lore](../skills/common-lore-skill.md) (Adeptus Mechanicus, Tech) (Int), [Logic](../skills/logic-skill.md) (Int) +30, [Scrutiny](../skills/scrutiny-skill.md) (Per) +10, [Tech–Use](../skills/tech-use-skill.md) (Int) +30
 
 **Talents:** [Cold Hearted](../talents/cold-hearted.md), [Disturbing Voice](../talents/disturbing-voice.md), [Ferric Lure](../talents/ferric-lure.md), [Ferric Summons](../talents/ferric-summons.md), [Luminen Blast](../talents/luminen-blast.md), [Luminen Shock](../talents/luminen-shock.md), [Master Enginseer](../talents/master-enginseer.md), [Mastery](../talents/mastery.md) (Tech–Use), [Mechadendrite Use](../talents/mechadendrite-use.md) (Weapon, Utility), [Orthoproxy](../talents/orthoproxy.md), [Prosanguine](../talents/prosanguine.md), [Resistance](../talents/resistance.md) (Psychic Techniques), [Technical Knock](../talents/technical-knock.md), [Weapon–Tech](../talents/weapon-tech.md)
 

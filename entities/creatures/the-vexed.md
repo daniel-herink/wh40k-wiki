@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 6
 
-**Skills:** Intimidate (WP), Parry (WS)
+**Skills:** [Intimidate](../skills/intimidate-skill.md) (WP), [Parry](../skills/parry-skill.md) (WS)
 
 **Talents:** [Frenzy](../talents/frenzy.md), [Lightning Attack](../talents/lightning-attack.md), [Two Weapon Wielder](../talents/two-weapon-wielder.md)
 

@@ -25,7 +25,7 @@ sources:
 
 **Wounds:** 12
 
-**Skills:** Awareness (Per), Barter (Fel) +10, Deceive (Fel) +30, Inquiry +20 (Fel), Scrutiny (Per) +20, Speak Language (Void Cant, Low Gothic) (Int), Tech-Use (Int), Trade (Merchant)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Barter](../skills/barter-skill.md) (Fel) +10, [Deceive](../skills/deceive-skill.md) (Fel) +30, [Inquiry](../skills/inquiry-skill.md) +20 (Fel), [Scrutiny](../skills/scrutiny-skill.md) (Per) +20, [Speak Language](../skills/speak-language-skill.md) (Void Cant, Low Gothic) (Int), [Tech-Use](../skills/tech-use-skill.md) (Int), [Trade](../skills/trade-skill.md) (Merchant)
 
 **Talents:** [Basic Weapon Training](../talents/basic-weapon-training.md) (Las, SP), [Chem Geld](../talents/chem-geld.md), [Jaded](../talents/jaded.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Chain, Primitive, Thrown), [Paranoia](../talents/paranoia.md), [Pistol Training](../talents/pistol-training.md) (Las, SP)
 

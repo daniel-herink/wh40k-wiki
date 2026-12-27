@@ -3,7 +3,7 @@ title: "Navigator Tarakon Ortellius"
 slug: navigator-tarakon-ortellius
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [npc, people-of-the-imperium, line-dw]
 sources:
@@ -26,7 +26,7 @@ sources:
 
 **Armour:** None
 
-**Skills:** Awareness (Int), Lore: Common (Imperium) (Int) +10, Lore: Forbidden (Warp) (Int) +20, Lore: Scholastic (Astromancy, Interstellar Cartography) (Int) +20, Navigation (Stellar, Warp) (Int) +20, Pilot (Spacecraft) (Ag), Psyniscience (Per) +20, Speak Language (Low Gothic, High Gothic) (Int) +20, Secret Language (Navis Nobilite) (Int) +20
+**Skills:** [Awareness](../skills/awareness-skill.md) (Int), [Lore: Common](../skills/common-lore-skill.md) (Imperium) (Int) +10, [Lore: Forbidden](../skills/forbidden-lore-skill.md) (Warp) (Int) +20, [Lore: Scholastic](../skills/scholastic-lore-skill.md) (Astromancy, Interstellar Cartography) (Int) +20, [Navigation](../skills/navigation-skill.md) (Stellar, Warp) (Int) +20, [Pilot](../skills/pilot-skill.md) (Spacecraft) (Ag), [Psyniscience](../skills/psyniscience-skill.md) (Per) +20, [Speak Language](../skills/speak-language-skill.md) (Low Gothic, High Gothic) (Int) +20, [Secret Language](../skills/secret-tongue-skill.md) (Navis Nobilite) (Int) +20
 
 **Talents:** [Chem Geld](../talents/chem-geld.md), [Favoured by the Warp](../talents/favoured-by-the-warp.md), [Foresight](../talents/foresight.md), [Improved Warp Sense](../talents/improved-warp-sense.md), [Jaded](../talents/jaded.md), [Meditation](../talents/meditation.md), [Orthoproxy](../talents/orthoproxy.md), [Paranoia](../talents/paranoia.md)
 

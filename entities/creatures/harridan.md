@@ -25,7 +25,7 @@ sources:
 
 **Wounds:** 175
 
-**Skills:** Awareness (Per), Dodge (Ag), Survival (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Dodge](../skills/dodge-skill.md) (Ag), [Survival](../skills/survival-skill.md) (Int)
 
 **Talents:** [Death from Above](../talents/death-from-above.md), [Fearless](../talents/fearless.md), [Furious Assault](../talents/furious-assault.md), [Heightened Senses](../talents/heightened-senses.md) (Vision, Sound), [Iron Jaw](../talents/iron-jaw.md), [Swift Attack](../talents/swift-attack.md)
 

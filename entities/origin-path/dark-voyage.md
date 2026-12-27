@@ -3,7 +3,7 @@ title: "Dark Voyage"
 slug: dark-voyage
 type: origin-path
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [rt]
 tags: [origin-path, trials-and-travails, line-rt]
 sources:
@@ -16,7 +16,7 @@ Origin Path stage: [Trials and Travails](trials-and-travails.md)
 
 ## Effect
 
-**Things Man Was Not Meant to Know:** You may gain a single Forbidden Lore Skill pertaining to your experiences (or may increase a Forbidden Lore Skill you already possesses by one level), or may gain the [Resistance](../talents/resistance.md) (Fear) Talent.
+**Things Man Was Not Meant to Know:** You may gain a single [Forbidden Lore](../skills/forbidden-lore-skill.md) Skill pertaining to your experiences (or may increase a Forbidden Lore Skill you already possesses by one level), or may gain the [Resistance](../talents/resistance.md) (Fear) Talent.
 
 **Marked by Darkness:** Haunted by your experiences, you gain 1d5 Insanity Points.
 

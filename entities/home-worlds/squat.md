@@ -3,7 +3,7 @@ title: "Squat"
 slug: squat
 type: home-world
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dh1]
 tags: [home-world, fan-made, line-dh1]
 sources:
@@ -43,7 +43,7 @@ sources:
 
 #### Non-Imperial
 
-This Character was not raised amongst humans, and knows little about the culture and history of the Imperium. The laws, traditions, religion and superstitions of Mankind are unfamiliar and alien to Characters with this trait. The character suffers a -10 penalty on all Common Lore, Forbidden Lore and Scholastic Lore tests relating to the Imperium of Man.
+This Character was not raised amongst humans, and knows little about the culture and history of the Imperium. The laws, traditions, religion and superstitions of Mankind are unfamiliar and alien to Characters with this trait. The character suffers a -10 penalty on all [Common Lore](../skills/common-lore-skill.md), [Forbidden Lore](../skills/forbidden-lore-skill.md) and [Scholastic Lore](../skills/scholastic-lore-skill.md) tests relating to the Imperium of Man.
 
 #### Not Quite Human
 
@@ -69,7 +69,7 @@ _Source: DH1 Humanity's Shield (5-6-17) (fan), p. 26_
 
 **Characteristics:** see the table (p. 6).
 
-**Starting skills:** The Squats were isolated from Mankind for so long that they developed an entirely distinct culture, complete with its own language, with local variants existing for each League. All Squats have the Speak Language (Squat) (Int) and Speak Language (League Dialect) (Int) skills.
+**Starting skills:** The Squats were isolated from Mankind for so long that they developed an entirely distinct culture, complete with its own language, with local variants existing for each League. All Squats have the [Speak Language](../skills/speak-language-skill.md) (Squat) (Int) and Speak Language (League Dialect) (Int) skills.
 
 **Starting wounds:** 1d5+10 (p. 6).
 
@@ -97,7 +97,7 @@ The Squat body is a solid, stable form, able to support heavy weights without di
 
 Squat technology is quite advanced, often beyond anything the Adeptus Mechanicus can produce, and the Squats themselves do not treat it with the superstitious reverence common in the Imperium, but rather with a pragmatic and straightforward eye. All Squats are at familiar with a wide range of machines, and their irreverent understanding of them is often shocking to humans.
 
-**Benefit:** Squats treat the Tech-Use (Int) Skill as an untrained Basic Skill.
+**Benefit:** Squats treat the [Tech-Use](../skills/tech-use-skill.md) (Int) Skill as an untrained Basic Skill.
 
 #### Harrowing Past
 

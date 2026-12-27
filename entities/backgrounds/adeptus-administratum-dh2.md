@@ -3,7 +3,7 @@ title: "Adeptus Administratum (DH2)"
 slug: adeptus-administratum-dh2
 type: dh2-background
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dh2]
 tags: [background, line-dh2]
 sources:
@@ -19,7 +19,7 @@ The great bureaucracy of tithes and tallies that holds the Imperium together and
 
 ## Rules
 
-**Starting Skills:** Commerce or Medicae, Common Lore (Adeptus Administratum), Linguistics (High Gothic), Logic, Scholastic Lore (Pick One)
+**Starting Skills:** [Commerce](../skills/commerce-skill.md) or [Medicae](../skills/medicae-skill.md), [Common Lore](../skills/common-lore-skill.md) (Adeptus Administratum), [Linguistics](../skills/linguistics-skill.md) (High Gothic), [Logic](../skills/logic-skill.md), [Scholastic Lore](../skills/scholastic-lore-skill.md) (Pick One)
 
 **Starting Talents:** [Weapon Training](../talents/weapon-training.md) (Las or Solid Projectile)
 

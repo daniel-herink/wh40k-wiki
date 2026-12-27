@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 2
 
-**Skills:** Awareness (Per)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per)
 
 **Talents:** Fearless or Unremarkable
 

@@ -3,7 +3,7 @@ title: "Raven Guard Solo and Squad Mode Abilities (DW)"
 slug: raven-guard-solo-and-squad-mode-abilities-dw
 type: mode-abilities
 created: 2026-12-23
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dw]
 tags: [solo-mode, squad-mode, chapter, line-dw]
 sources:
@@ -25,9 +25,9 @@ See also: [Raven Guard Chapter Advances](../alternate-ranks/raven-guard-chapter-
 
 ### Master of the Shadows
 
-The Raven Guard excel at covert operations, opting for the more subtle approach over an all-out assault. Millennia of training and refining their guerilla tactics have made them masters of blending into the shadows and striking when their opponent least expects it. When the Battle-Brother is in solo mode, he may re-roll any failed Concealment, Shadowing and Silent Move Tests.
+The Raven Guard excel at covert operations, opting for the more subtle approach over an all-out assault. Millennia of training and refining their guerilla tactics have made them masters of blending into the shadows and striking when their opponent least expects it. When the Battle-Brother is in solo mode, he may re-roll any failed [Concealment](../skills/concealment-skill.md), [Shadowing](../skills/shadowing-skill.md) and [Silent Move](../skills/silent-move-skill.md) Tests.
 
-**Improvement:** At Rank 3 or above, all attacks made by the Battle-Brother against surprised targets gain a +2 to Armour Penetration. At Rank 5 or above, the Battle-Brother gains a +20 bonus to Concealment, Shadowing and Silent Move Tests. At Rank 7 or above, all attacks made by the Battle-Brother against surprised targets gain a +4 to Armour Penetration.
+**Improvement:** At Rank 3 or above, all attacks made by the Battle-Brother against surprised targets gain a +2 to Armour Penetration. At Rank 5 or above, the Battle-Brother gains a +20 bonus to [Concealment](../skills/concealment-skill.md), [Shadowing](../skills/shadowing-skill.md) and [Silent Move](../skills/silent-move-skill.md) Tests. At Rank 7 or above, all attacks made by the Battle-Brother against surprised targets gain a +4 to Armour Penetration.
 
 Targus VIII: You served under Captain Kayvaan Shrike during the assault on Targus VIII. Your extraction Thunderhawk was destroyed in orbit and you were stranded on Targus VIII for nearly two years. Performing guerilla raids on the Waaagh! wherever it showed weakness, you and the rest of Shrike’s men were hailed as heroes upon your extraction. While the rest of your company went on to fight Waaagh! Skullkrak, you were recommended for secondment to the Deathwatch for your valorous efforts behind enemy lines.
 

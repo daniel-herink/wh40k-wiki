@@ -32,7 +32,7 @@ sources:
 
 **Infamy Points:** 2
 
-**Skills:** Athletics (S), Awareness (Per), Common Lore (War) (Int), Dodge (Ag) +10, Forbidden Lore (Adeptus Astartes, The Horus Heresy and the Long War, Psykers) (Int), Linguistics (Int), Navigate (Surface), Operate (Surface) (Int), Parry (WS), Psyniscience (Per), Scholastic Lore (Occult) (Int), Scrutiny (Per)
+**Skills:** [Athletics](../skills/athletics-skill.md) (S), [Awareness](../skills/awareness-skill.md) (Per), [Common Lore](../skills/common-lore-skill.md) (War) (Int), [Dodge](../skills/dodge-skill.md) (Ag) +10, [Forbidden Lore](../skills/forbidden-lore-skill.md) (Adeptus Astartes, The Horus Heresy and the Long War, Psykers) (Int), [Linguistics](../skills/linguistics-skill.md) (Int), [Navigate](../skills/navigate-skill.md) (Surface), [Operate](../skills/operate-skill.md) (Surface) (Int), [Parry](../skills/parry-skill.md) (WS), [Psyniscience](../skills/psyniscience-skill.md) (Per), [Scholastic Lore](../skills/scholastic-lore-skill.md) (Occult) (Int), [Scrutiny](../skills/scrutiny-skill.md) (Per)
 
 **Talents:** [Ambidextrous](../talents/ambidextrous.md), [Bulging Biceps](../talents/bulging-biceps.md), [Legion Weapon Training](../talents/legion-weapon-training.md), [Heightened Senses](../talents/heightened-senses.md) (Hearing, Sight), Mediation, [Nerves of Steel](../talents/nerves-of-steel.md), [Psy Rating](../talents/psy-rating.md) (3), [Quick Draw](../talents/quick-draw.md), [Resistance](../talents/resistance.md) (Cold, Heat, Poisons), [True Grit](../talents/true-grit.md), [Unarmed Warrior](../talents/unarmed-warrior.md)
 

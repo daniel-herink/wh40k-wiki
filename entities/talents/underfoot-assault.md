@@ -3,7 +3,7 @@ title: "Underfoot Assault"
 slug: underfoot-assault
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-26
 lines: [ow]
 tags: [talent, line-ow]
 sources:
@@ -22,6 +22,6 @@ sources:
 
 Most Ratlings and other small fighters in the Imperial Guard prefer to avoid melee combat, mastering the long las or similar weapons over the combat knife and other tools of close quarters fighting. Exceptions do exist, and the best of these daring warriors can dart about beneath a larger foe to strike with unavoidable precision.
 
-When making a melee attack against a foe with a Size Trait with a value greater than his own, this character imposes a penalty to any Parry or Dodge Tests made to avoid his melee attacks equal to ten times the difference in the value of their Size Traits.
+When making a melee attack against a foe with a Size Trait with a value greater than his own, this character imposes a penalty to any [Parry](../skills/parry-skill.md) or [Dodge](../skills/dodge-skill.md) Tests made to avoid his melee attacks equal to ten times the difference in the value of their Size Traits.
 
 _Source: OW Shield of Humanity, p. 109_

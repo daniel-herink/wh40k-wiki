@@ -46,18 +46,18 @@ Special: The Explorer receives the Enemy (Adeptus Mechanicus) and Rival (Adeptus
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Scholastic Lore (Occult) | 100 | Skill | — |
-| Trade (Archaeologist) | 100 | Skill | — |
-| Common Lore (Koronus Expanse) | 200 | Skill | — |
-| Common Lore (Koronus Expanse) +10 | 200 | Skill | Common Lore (Koronus Expanse) |
-| Common Lore (Tech) +20 | 200 | Skill | Common Lore (Tech) +10 |
-| Forbidden Lore (Adeptus Mechanicus) +20 | 200 | Skill | Forbidden Lore (Adeptus Mechanicus) |
-| Forbidden Lore (Archeotech) +20 | 200 | Skill | Forbidden Lore (Archeotech) +10 |
-| Forbidden Lore (Xenos) | 200 | Skill | — |
-| Forbidden Lore (Xenos) +10 | 200 | Skill | Forbidden Lore (Xenos) |
-| Scholastic Lore (Legend) | 200 | Skill | — |
-| Trade (Archaeologist) +10 | 200 | Skill | Trade (Archaeologist) |
-| Trade (Archaeologist) +20 | 200 | Skill | Trade (Archaeologist) +10 |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Occult) | 100 | Skill | — |
+| [Trade](../skills/trade-skill.md) (Archaeologist) | 100 | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) (Koronus Expanse) | 200 | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) (Koronus Expanse) +10 | 200 | Skill | Common Lore (Koronus Expanse) |
+| [Common Lore](../skills/common-lore-skill.md) (Tech) +20 | 200 | Skill | Common Lore (Tech) +10 |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Adeptus Mechanicus) +20 | 200 | Skill | Forbidden Lore (Adeptus Mechanicus) |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Archeotech) +20 | 200 | Skill | Forbidden Lore (Archeotech) +10 |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Xenos) | 200 | Skill | — |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Xenos) +10 | 200 | Skill | Forbidden Lore (Xenos) |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Legend) | 200 | Skill | — |
+| [Trade](../skills/trade-skill.md) (Archaeologist) +10 | 200 | Skill | Trade (Archaeologist) |
+| [Trade](../skills/trade-skill.md) (Archaeologist) +20 | 200 | Skill | Trade (Archaeologist) +10 |
 | [Dark Soul](../talents/dark-soul.md) | 300 | Talent | — |
 | [Infused Knowledge](../talents/infused-knowledge.md) | 300 | Talent | Int 40 |
 | [Resistance (Psychic Techniques)](../talents/resistance.md) | 400 | Talent | — |

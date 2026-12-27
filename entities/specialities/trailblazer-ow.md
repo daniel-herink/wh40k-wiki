@@ -37,7 +37,7 @@ The Trailblazer may purchase the following Advances to enhance the abilities of 
 
 **Cost:** 500 xp
 
-The Trailblazer calls upon his Comrade to distract his opponent, giving him a chance to dart to an advantageous position. The Trailblazer makes an Opposed Challenging (+0) Stealth Test, Opposed by the Awareness of each enemy within 10 metres. If the Ratling wins the Opposed Test against a target, that target counts as being Unaware of him until the end of his next Turn. His Comrade must be within communication range for him to issue this Order.
+The Trailblazer calls upon his Comrade to distract his opponent, giving him a chance to dart to an advantageous position. The Trailblazer makes an Opposed Challenging (+0) [Stealth](../skills/stealth-skill.md) Test, Opposed by the Awareness of each enemy within 10 metres. If the Ratling wins the Opposed Test against a target, that target counts as being Unaware of him until the end of his next Turn. His Comrade must be within communication range for him to issue this Order.
 
 ### Blatant Theft
 
@@ -45,7 +45,7 @@ The Trailblazer calls upon his Comrade to distract his opponent, giving him a ch
 
 **Cost:** 300 xp
 
-The Trailblazer’s partner in crime bumps into their mark, disorienting him so that the Trailblazer can slip in and out undetected. The Trailblazer makes a Opposed Challenging (+0) Sleight of Hand Test, opposed by the Awareness of a single target within 3 metres. If the target is Unaware of the Trailblazer, he gains a +30 bonus to this Test. If he succeeds, the Trailblazer may steal one item (which cannot be larger than Size [2]) from the target’s person. If he succeeds by three or more Degrees of Success, he and his Comrade may immediately make a Disengage Action as a Free Action after undertaking this Order. His Comrade must be within Cohesion for him to issue this Order.
+The Trailblazer’s partner in crime bumps into their mark, disorienting him so that the Trailblazer can slip in and out undetected. The Trailblazer makes a Opposed Challenging (+0) [Sleight of Hand](../skills/sleight-of-hand-skill.md) Test, opposed by the Awareness of a single target within 3 metres. If the target is Unaware of the Trailblazer, he gains a +30 bonus to this Test. If he succeeds, the Trailblazer may steal one item (which cannot be larger than Size [2]) from the target’s person. If he succeeds by three or more Degrees of Success, he and his Comrade may immediately make a Disengage Action as a Free Action after undertaking this Order. His Comrade must be within Cohesion for him to issue this Order.
 
 ### Notorious Pilferer
 

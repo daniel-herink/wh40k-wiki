@@ -44,7 +44,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Wounds:** 15
 
-**Skills:** Awareness (Per) +20
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +20
 
 **Traits:** [Daemonic](../traits/daemonic.md) (TB 4), [Fear](../traits/fear.md) 2, [Flyer](../traits/flyer.md) (8), [From Beyond](../traits/from-beyond.md), [Improved Natural Weapon](../traits/improved-natural-weapons.md), [Natural Weapon](../traits/natural-weapons.md) (Warp Maw), [Warp Instability](../traits/warp-instability.md)
 
@@ -76,7 +76,7 @@ _Source: DH1 Daemon Hunter, p. 102_
 
 **Wounds:** 15
 
-**Skills:** Awareness (Per)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per)
 
 **Talents:** [Psy Rating](../talents/psy-rating.md) (3)
 
@@ -122,7 +122,7 @@ _Source: DH1 Apostasy Gambit 3: The Chaos Commandment, p. 67_
 
 **Total TB:** 8
 
-**Skills:** Acrobatics (Ag), Awareness (Per) +20, Dodge (Ag), Psyniscience (Per)
+**Skills:** [Acrobatics](../skills/acrobatics-skill.md) (Ag), [Awareness](../skills/awareness-skill.md) (Per) +20, [Dodge](../skills/dodge-skill.md) (Ag), [Psyniscience](../skills/psyniscience-skill.md) (Per)
 
 **Talents:** [Improved Warp Sense](../talents/improved-warp-sense.md)
 
@@ -162,7 +162,7 @@ _Source: RT The Koronus Bestiary, p. 122_
 
 **Armour:** None
 
-**Skills:** Awareness (Per) +20
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +20
 
 **Talents:** None
 
@@ -202,7 +202,7 @@ _Source: DW Ark of Lost Souls, p. 134_
 
 **Total TB:** 8
 
-**Skills:** Awareness (Per) +20
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +20
 
 **Traits:** [Daemonic](../traits/daemonic.md) (4), [Fear](../traits/fear.md) 2, [Flyer](../traits/flyer.md) (8), [From Beyond](../traits/from-beyond.md), [Deadly Natural Weapons](../traits/deadly-natural-weapons.md) (Warp Maw), [Warp Instability](../traits/warp-instability.md)
 
@@ -238,7 +238,7 @@ _Source: BC Core Rulebook, p. 357_
 
 **Armour:** none, total defence 7
 
-**Skills:** Acrobatics (Ag), Awareness (Per) +20, Dodge (Ag), Psyniscience (Per)
+**Skills:** [Acrobatics](../skills/acrobatics-skill.md) (Ag), [Awareness](../skills/awareness-skill.md) (Per) +20, [Dodge](../skills/dodge-skill.md) (Ag), [Psyniscience](../skills/psyniscience-skill.md) (Per)
 
 **Talents:** [Warp Sense](../talents/warp-sense.md)
 
@@ -250,7 +250,7 @@ _Source: BC Core Rulebook, p. 357_
 
 #### Special rules
 
-**Disc Riders:** Horrors, Heralds of Tzeentch, and even mortals who have gained the God of Change's favour may be granted a Screamer to use as a mount, which has been twisted into a disclike form. If the rider ever fails the Wrangling special use of the Survival skill test to control his daemonic steed, the beast automatically becomes Frenzied per the Frenzy talent (see page 127 of the Dark Heresy Core Rulebook). During each of its turns it must perform a Charge action towards the nearest character, friend or foe, until its rider restrains the creature through a successful Survival test.
+**Disc Riders:** Horrors, Heralds of Tzeentch, and even mortals who have gained the God of Change's favour may be granted a Screamer to use as a mount, which has been twisted into a disclike form. If the rider ever fails the Wrangling special use of the [Survival](../skills/survival-skill.md) skill test to control his daemonic steed, the beast automatically becomes Frenzied per the Frenzy talent (see page 127 of the Dark Heresy Core Rulebook). During each of its turns it must perform a Charge action towards the nearest character, friend or foe, until its rider restrains the creature through a successful Survival test.
 
 _Source: DH2 Enemies Beyond, p. 115_
 

@@ -3,7 +3,7 @@ title: "Daemonic Vanquisher"
 slug: daemonic-vanquisher
 type: background-package
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dh1]
 tags: [background-package, line-dh1]
 sources:
@@ -21,7 +21,7 @@ Dark Heresy [background package](background-packages.md), chosen at character cr
 
 ## Effects
 
-**Skills:** The Character gains the Forbidden Lore (Daemonology) Skill.
+**Skills:** The Character gains the [Forbidden Lore](../skills/forbidden-lore-skill.md) (Daemonology) Skill.
 
 **Talents:** The character gains [Hatred](../talents/hatred.md) (Daemons).
 

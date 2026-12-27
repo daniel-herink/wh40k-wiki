@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 3
 
-**Skills:** Awareness (Per), Command (Fel) +10, Common Lore (Tau Empire) (Int), Dodge (Ag), Medicae (Int), Pilot (Battlesuit) (Ag), Scholastic Lore (Tau War Doctrine) (Int) +20
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Command](../skills/command-skill.md) (Fel) +10, [Common Lore](../skills/common-lore-skill.md) (Tau Empire) (Int), [Dodge](../skills/dodge-skill.md) (Ag), [Medicae](../skills/medicae-skill.md) (Int), [Pilot](../skills/pilot-skill.md) (Battlesuit) (Ag), [Scholastic Lore](../skills/scholastic-lore-skill.md) (Tau War Doctrine) (Int) +20
 
 **Talents:** [Bonding Ritual](../talents/bonding-ritual.md), [Combat Formation](../talents/combat-formation.md), [Fire Caste Weapon Training](../talents/fire-caste-weapon-training.md), [Greater than the Sum](../talents/greater-than-the-sum.md), [Strength Through Unity](../talents/strength-through-unity.md), [Supporting Fire](../talents/supporting-fire.md), [Tactical Flexibility](../talents/tactical-flexibility.md)
 

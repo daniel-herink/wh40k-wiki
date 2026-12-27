@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 10
 
-**Skills:** Awareness (Per), Dodge (Ag), Speak Language (Low Gothic Dialect) (Int), Survival (Int), Tracking (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Dodge](../skills/dodge-skill.md) (Ag), [Speak Language](../skills/speak-language-skill.md) (Low Gothic Dialect) (Int), [Survival](../skills/survival-skill.md) (Int), [Tracking](../skills/tracking-skill.md) (Int)
 
 **Talents:** None
 

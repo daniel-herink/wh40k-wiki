@@ -3,7 +3,7 @@ title: "Hive Guard"
 slug: hive-guard
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [creature, tyranids, line-dw]
 sources:
@@ -25,7 +25,7 @@ sources:
 
 **Wounds:** 46
 
-**Skills:** Awareness (Per), Climb (S), Concealment (Ag), Swim (S)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Climb](../skills/climb-skill.md) (S), [Concealment](../skills/concealment-skill.md) (Ag), [Swim](../skills/swim-skill.md) (S)
 
 **Talents:** [Fearless](../talents/fearless.md), [Marksman](../talents/marksman.md), [Mighty Shot](../talents/mighty-shot.md), Stalwart Defence, [Target Selection](../talents/target-selection.md)
 

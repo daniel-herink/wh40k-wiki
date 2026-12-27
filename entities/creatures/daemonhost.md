@@ -3,7 +3,7 @@ title: "Daemonhost"
 slug: daemonhost
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dh1]
 tags: [creature, daemons-unaligned, line-dh1]
 sources:
@@ -155,7 +155,7 @@ Daemonhosts do not suffer Perils of the Warp. When a Daemonhost is using a Psych
 
 All Daemonhosts have the following Skills, Talents and Traits:
 
-**Skills:** Awareness (Per) +10, Deceive (Fel) +20, Forbidden Lore (Daemonology, Heresy, Warp, plus any others you like) (Int) +20, Psyniscience (Per) +20, Secret Tongue (any you like) (Int) +20, Speak Language (all) (Int) +20.
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +10, [Deceive](../skills/deceive-skill.md) (Fel) +20, [Forbidden Lore](../skills/forbidden-lore-skill.md) (Daemonology, Heresy, Warp, plus any others you like) (Int) +20, [Psyniscience](../skills/psyniscience-skill.md) (Per) +20, [Secret Tongue](../skills/secret-tongue-skill.md) (any you like) (Int) +20, [Speak Language](../skills/speak-language-skill.md) (all) (Int) +20.
 
 **Talents:** None.
 

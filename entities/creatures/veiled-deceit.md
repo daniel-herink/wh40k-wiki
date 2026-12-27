@@ -29,7 +29,7 @@ sources:
 
 **Total TB:** 6
 
-**Skills:** Awareness (Per), Charm (Fel), Deceive (Fel), Psyniscience (Per)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Charm](../skills/charm-skill.md) (Fel), [Deceive](../skills/deceive-skill.md) (Fel), [Psyniscience](../skills/psyniscience-skill.md) (Per)
 
 **Talents:** [Heightened Senses](../talents/heightened-senses.md) (all)
 

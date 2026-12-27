@@ -43,7 +43,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Total TB:** 3
 
-**Skills:** Athletics (S), Awareness (Per), Common Lore (Spinward Front) (Int), Dodge (Ag), Linguistics (Low Gothic) (Int), Operate (Ground) (Ag), Scholastic Lore (Tactica Imperialis) (Int) Stealth (Ag), Survival (Per)
+**Skills:** [Athletics](../skills/athletics-skill.md) (S), [Awareness](../skills/awareness-skill.md) (Per), [Common Lore](../skills/common-lore-skill.md) (Spinward Front) (Int), [Dodge](../skills/dodge-skill.md) (Ag), [Linguistics](../skills/linguistics-skill.md) (Low Gothic) (Int), [Operate](../skills/operate-skill.md) (Ground) (Ag), [Scholastic Lore](../skills/scholastic-lore-skill.md) (Tactica Imperialis) (Int) Stealth (Ag), [Survival](../skills/survival-skill.md) (Per)
 
 **Talents:** [Deadeye Shot](../talents/deadeye-shot.md), [Rapid Reload](../talents/rapid-reload.md), [Street Fighting](../talents/street-fighting.md)
 
@@ -93,7 +93,7 @@ _Source: OW No Surrender, p. 121_
 
 **Total TB:** 3
 
-**Skills:** Athletics (S), Awareness (Per), Common Lore (Spinward Front) (Int), Dodge (Ag), Linguistics (Low Gothic), Operate (Ground) (Ag), Scholastic Lore (Tactica Imperialis) (Int), Stealth (Ag), Survival (Per)
+**Skills:** [Athletics](../skills/athletics-skill.md) (S), [Awareness](../skills/awareness-skill.md) (Per), [Common Lore](../skills/common-lore-skill.md) (Spinward Front) (Int), [Dodge](../skills/dodge-skill.md) (Ag), [Linguistics](../skills/linguistics-skill.md) (Low Gothic), [Operate](../skills/operate-skill.md) (Ground) (Ag), [Scholastic Lore](../skills/scholastic-lore-skill.md) (Tactica Imperialis) (Int), [Stealth](../skills/stealth-skill.md) (Ag), [Survival](../skills/survival-skill.md) (Per)
 
 **Talents:** [Deadeye Shot](../talents/deadeye-shot.md), [Rapid Reload](../talents/rapid-reload.md), [Street Fighting](../talents/street-fighting.md)
 
@@ -163,7 +163,7 @@ _Source: OW Enemies of the Imperium, p. 29–30_
 
 **Total TB:** 3
 
-**Skills:** Athletics (S), Awareness (Per), Common Lore (War) (Int), Dodge (Ag), Operate (Surface) (Ag), Linguistics (Low Gothic), Stealth (Ag), Survival (Per)
+**Skills:** [Athletics](../skills/athletics-skill.md) (S), [Awareness](../skills/awareness-skill.md) (Per), [Common Lore](../skills/common-lore-skill.md) (War) (Int), [Dodge](../skills/dodge-skill.md) (Ag), [Operate](../skills/operate-skill.md) (Surface) (Ag), [Linguistics](../skills/linguistics-skill.md) (Low Gothic), [Stealth](../skills/stealth-skill.md) (Ag), [Survival](../skills/survival-skill.md) (Per)
 
 **Talents:** [Rapid Reload](../talents/rapid-reload.md)
 

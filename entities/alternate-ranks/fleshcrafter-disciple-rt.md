@@ -3,7 +3,7 @@ title: "Fleshcrafter Disciple (RT)"
 slug: fleshcrafter-disciple-rt
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt]
 tags: [alternate-rank, line-rt]
 sources:
@@ -47,21 +47,21 @@ Talents and traits introduced here: [Tormentor's Inspiration](../talents/torment
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Tech-Use | 100 | Skill | — |
-| Trade (Armourer) | 100 | Skill | — |
-| Trade (Armourer) +10 | 100 | Skill | Trade (Armourer) |
-| Trade (Chymist) +10 | 100 | Skill | Trade (Chymist) |
-| Trade (Chymist) +20 | 200 | Skill | Trade (Chymist) +10 |
-| Intimidate +20 | 200 | Skill | Intimidate +10 |
-| Medicae +10 | 200 | Skill | Medicae |
-| Medicae +20 | 200 | Skill | Medicae +10 |
+| [Tech-Use](../skills/tech-use-skill.md) | 100 | Skill | — |
+| [Trade](../skills/trade-skill.md) (Armourer) | 100 | Skill | — |
+| [Trade](../skills/trade-skill.md) (Armourer) +10 | 100 | Skill | Trade (Armourer) |
+| [Trade](../skills/trade-skill.md) (Chymist) +10 | 100 | Skill | Trade (Chymist) |
+| [Trade](../skills/trade-skill.md) (Chymist) +20 | 200 | Skill | Trade (Chymist) +10 |
+| [Intimidate](../skills/intimidate-skill.md) +20 | 200 | Skill | Intimidate +10 |
+| [Medicae](../skills/medicae-skill.md) +10 | 200 | Skill | Medicae |
+| [Medicae](../skills/medicae-skill.md) +20 | 200 | Skill | Medicae +10 |
 | [Orthoproxy](../talents/orthoproxy.md) | 200 | Talent | — |
 | [Pity the Weak](../talents/pity-the-weak.md) | 200 | Talent | S 35, WP 35 |
 | [Resistance (Psychic Techniques)](../talents/resistance.md) | 200 | Talent | — |
 | [Siphon Pain](../talents/siphon-pain.md) | 200 | Talent | Power Through Pain, Corruption 10+ |
-| Forbidden Lore (Webway) | 300 | Skill | — |
-| Tech-Use +10 | 300 | Skill | Tech-Use |
-| Tech-Use +20 | 300 | Skill | Tech-Use +10 |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Webway) | 300 | Skill | — |
+| [Tech-Use](../skills/tech-use-skill.md) +10 | 300 | Skill | Tech-Use |
+| [Tech-Use](../skills/tech-use-skill.md) +20 | 300 | Skill | Tech-Use +10 |
 | [Exotic Weapon Training (Any Dark Eldar)](../talents/exotic-weapon-training.md) | 300 | Talent | — |
 | [Sound Constitution x4](../talents/sound-constitution.md) | 300 | Talent | — |
 | [Surgical Precision](../talents/surgical-precision.md) | 400 | Talent | Int 40, Medicae |

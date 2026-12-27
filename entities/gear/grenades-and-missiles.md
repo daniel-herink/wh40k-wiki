@@ -515,7 +515,7 @@ _Source: DH2 Core Rulebook, p. 158_
 
 ### Category notes
 
-**Launchers and Grenades** (DH1 Core Rulebook, p. 137): In a galaxy raked by war and disorder there is a high demand for extremely destructive ordnance. To that end the forge worlds of the Imperium send out a steady stream of explosives, grenades and similar weaponry, some of which may find its way into the hands of Acolytes and their foes. To use the various classes of launchers you must have the Pistol Training (Launcher), Basic Weapon Training (Launcher) or Heavy Weapon Training (Launcher) talents. Setting explosives requires the Demolition skill (see Chapter III: Skills, page 101)
+**Launchers and Grenades** (DH1 Core Rulebook, p. 137): In a galaxy raked by war and disorder there is a high demand for extremely destructive ordnance. To that end the forge worlds of the Imperium send out a steady stream of explosives, grenades and similar weaponry, some of which may find its way into the hands of Acolytes and their foes. To use the various classes of launchers you must have the Pistol Training (Launcher), Basic Weapon Training (Launcher) or Heavy Weapon Training (Launcher) talents. Setting explosives requires the [Demolition](../skills/demolition-skill.md) skill (see Chapter III: Skills, page 101)
 
 ## Blind Round
 
@@ -817,7 +817,7 @@ _Source: DH2 Core Rulebook, p. 158_
 
 ### Category notes
 
-**Launchers and Grenades** (DH1 Core Rulebook, p. 137): In a galaxy raked by war and disorder there is a high demand for extremely destructive ordnance. To that end the forge worlds of the Imperium send out a steady stream of explosives, grenades and similar weaponry, some of which may find its way into the hands of Acolytes and their foes. To use the various classes of launchers you must have the Pistol Training (Launcher), Basic Weapon Training (Launcher) or Heavy Weapon Training (Launcher) talents. Setting explosives requires the Demolition skill (see Chapter III: Skills, page 101)
+**Launchers and Grenades** (DH1 Core Rulebook, p. 137): In a galaxy raked by war and disorder there is a high demand for extremely destructive ordnance. To that end the forge worlds of the Imperium send out a steady stream of explosives, grenades and similar weaponry, some of which may find its way into the hands of Acolytes and their foes. To use the various classes of launchers you must have the Pistol Training (Launcher), Basic Weapon Training (Launcher) or Heavy Weapon Training (Launcher) talents. Setting explosives requires the [Demolition](../skills/demolition-skill.md) skill (see Chapter III: Skills, page 101)
 
 **Grenades and Explosives** (DH2 Core Rulebook, p. 158): The devices listed in this section are designed to explode violently, releasing shards of deadly metal, obscuring smoke, or other effects designed to smite enemies. Unless stated otherwise, grenades can be thrown or loaded into grenade launchers, while missile rounds can only be loaded into missile launchers.
 
@@ -875,7 +875,7 @@ _Source: DH2 Core Rulebook, p. 158_
 
 ### Category notes
 
-**Launchers and Grenades** (DH1 Core Rulebook, p. 137): In a galaxy raked by war and disorder there is a high demand for extremely destructive ordnance. To that end the forge worlds of the Imperium send out a steady stream of explosives, grenades and similar weaponry, some of which may find its way into the hands of Acolytes and their foes. To use the various classes of launchers you must have the Pistol Training (Launcher), Basic Weapon Training (Launcher) or Heavy Weapon Training (Launcher) talents. Setting explosives requires the Demolition skill (see Chapter III: Skills, page 101)
+**Launchers and Grenades** (DH1 Core Rulebook, p. 137): In a galaxy raked by war and disorder there is a high demand for extremely destructive ordnance. To that end the forge worlds of the Imperium send out a steady stream of explosives, grenades and similar weaponry, some of which may find its way into the hands of Acolytes and their foes. To use the various classes of launchers you must have the Pistol Training (Launcher), Basic Weapon Training (Launcher) or Heavy Weapon Training (Launcher) talents. Setting explosives requires the [Demolition](../skills/demolition-skill.md) skill (see Chapter III: Skills, page 101)
 
 ## Frag Missile
 
@@ -1023,7 +1023,7 @@ _Source: DH2 Core Rulebook, p. 158_
 
 ### Category notes
 
-**Launchers and Grenades** (DH1 Core Rulebook, p. 137): In a galaxy raked by war and disorder there is a high demand for extremely destructive ordnance. To that end the forge worlds of the Imperium send out a steady stream of explosives, grenades and similar weaponry, some of which may find its way into the hands of Acolytes and their foes. To use the various classes of launchers you must have the Pistol Training (Launcher), Basic Weapon Training (Launcher) or Heavy Weapon Training (Launcher) talents. Setting explosives requires the Demolition skill (see Chapter III: Skills, page 101)
+**Launchers and Grenades** (DH1 Core Rulebook, p. 137): In a galaxy raked by war and disorder there is a high demand for extremely destructive ordnance. To that end the forge worlds of the Imperium send out a steady stream of explosives, grenades and similar weaponry, some of which may find its way into the hands of Acolytes and their foes. To use the various classes of launchers you must have the Pistol Training (Launcher), Basic Weapon Training (Launcher) or Heavy Weapon Training (Launcher) talents. Setting explosives requires the [Demolition](../skills/demolition-skill.md) skill (see Chapter III: Skills, page 101)
 
 ## Haywire
 
@@ -1208,7 +1208,7 @@ _Source: DH2 Core Rulebook, p. 158_
 
 ### Category notes
 
-**Launchers and Grenades** (DH1 Core Rulebook, p. 137): In a galaxy raked by war and disorder there is a high demand for extremely destructive ordnance. To that end the forge worlds of the Imperium send out a steady stream of explosives, grenades and similar weaponry, some of which may find its way into the hands of Acolytes and their foes. To use the various classes of launchers you must have the Pistol Training (Launcher), Basic Weapon Training (Launcher) or Heavy Weapon Training (Launcher) talents. Setting explosives requires the Demolition skill (see Chapter III: Skills, page 101)
+**Launchers and Grenades** (DH1 Core Rulebook, p. 137): In a galaxy raked by war and disorder there is a high demand for extremely destructive ordnance. To that end the forge worlds of the Imperium send out a steady stream of explosives, grenades and similar weaponry, some of which may find its way into the hands of Acolytes and their foes. To use the various classes of launchers you must have the Pistol Training (Launcher), Basic Weapon Training (Launcher) or Heavy Weapon Training (Launcher) talents. Setting explosives requires the [Demolition](../skills/demolition-skill.md) skill (see Chapter III: Skills, page 101)
 
 ## Krak Missile
 
@@ -1284,7 +1284,7 @@ _Source: DH2 Enemies Without, p. 53_
 
 ### Description
 
-Containing advanced sensoriums and guidance cogitators that lock on their target and help guide the missile to its target, life-seeker missiles are heavily-modified Krak missiles. Condemned by most orthodox Tech-Priests of the Adeptus Mechanicus as heretical and an affront to the Omnissiah, these missiles are only manufactured in a few places in the Calixis Sector and are consequently very difficult to acquire. An Explorer firing a life-seeker missile may make a Hard (–20) Tech-Use Test before firing to awaken the predatory intelligence within as a Half Action. If he succeeds, he gains a +10 bonus to his next Ballistic Skill Test to hit with the missile until the end of the encounter, and his target must reroll the first successful Dodge Test it makes against this attack until the end of the encounter. 1d10 Roll Result 1-4 The vortex collapses in on itself and vanishes without a trace. 5-7 The vortex remains unchanged, consuming anything that comes into contact with it. 8-9 The vortex moves 10 metres in a randomly selected direction, annihilating everything in its path. 10 The vortex expands, and its radius doubles.
+Containing advanced sensoriums and guidance cogitators that lock on their target and help guide the missile to its target, life-seeker missiles are heavily-modified Krak missiles. Condemned by most orthodox Tech-Priests of the Adeptus Mechanicus as heretical and an affront to the Omnissiah, these missiles are only manufactured in a few places in the Calixis Sector and are consequently very difficult to acquire. An Explorer firing a life-seeker missile may make a Hard (–20) [Tech-Use](../skills/tech-use-skill.md) Test before firing to awaken the predatory intelligence within as a Half Action. If he succeeds, he gains a +10 bonus to his next Ballistic Skill Test to hit with the missile until the end of the encounter, and his target must reroll the first successful [Dodge](../skills/dodge-skill.md) Test it makes against this attack until the end of the encounter. 1d10 Roll Result 1-4 The vortex collapses in on itself and vanishes without a trace. 5-7 The vortex remains unchanged, consuming anything that comes into contact with it. 8-9 The vortex moves 10 metres in a randomly selected direction, annihilating everything in its path. 10 The vortex expands, and its radius doubles.
 
 _Source: RT Faith and Coin, p. 87_
 
@@ -1476,7 +1476,7 @@ _Source: DH2 Core Rulebook, p. 159_
 
 ### Category notes
 
-**Launchers and Grenades** (DH1 Core Rulebook, p. 137): In a galaxy raked by war and disorder there is a high demand for extremely destructive ordnance. To that end the forge worlds of the Imperium send out a steady stream of explosives, grenades and similar weaponry, some of which may find its way into the hands of Acolytes and their foes. To use the various classes of launchers you must have the Pistol Training (Launcher), Basic Weapon Training (Launcher) or Heavy Weapon Training (Launcher) talents. Setting explosives requires the Demolition skill (see Chapter III: Skills, page 101)
+**Launchers and Grenades** (DH1 Core Rulebook, p. 137): In a galaxy raked by war and disorder there is a high demand for extremely destructive ordnance. To that end the forge worlds of the Imperium send out a steady stream of explosives, grenades and similar weaponry, some of which may find its way into the hands of Acolytes and their foes. To use the various classes of launchers you must have the Pistol Training (Launcher), Basic Weapon Training (Launcher) or Heavy Weapon Training (Launcher) talents. Setting explosives requires the [Demolition](../skills/demolition-skill.md) skill (see Chapter III: Skills, page 101)
 
 ## Photon Flash Round
 
@@ -1780,7 +1780,7 @@ _Source: OW Core Rulebook, p. 184 (described under “Smoke”)_
 
 ### Description
 
-This unusual subspecies of legless Squig possesses multiple stomachs, each containing a thick broth of unstable digestive chemicals. When agitated, usually though violent shaking, the ‘sploding squig’s digestive juices combine into a combustible liquid, causing the squig to explode in a shower of meat, teeth, and bone fragments. While typically thrown in combat, ‘sploding squigs are also often buried and used as mines. Orks are known to force-feed ‘sploding squigs a meal of scrap metal before battle in an effort to enhance their lethality. On a successful Challenging (+0) Wrangling Test, a force-fed ‘sploding squig gains Penetration 3.
+This unusual subspecies of legless Squig possesses multiple stomachs, each containing a thick broth of unstable digestive chemicals. When agitated, usually though violent shaking, the ‘sploding squig’s digestive juices combine into a combustible liquid, causing the squig to explode in a shower of meat, teeth, and bone fragments. While typically thrown in combat, ‘sploding squigs are also often buried and used as mines. Orks are known to force-feed ‘sploding squigs a meal of scrap metal before battle in an effort to enhance their lethality. On a successful Challenging (+0) [Wrangling](../skills/wrangling-skill.md) Test, a force-fed ‘sploding squig gains Penetration 3.
 
 _Source: RT Into the Storm, p. 144_
 
@@ -1872,7 +1872,7 @@ _Source: DH1 The Lost Dataslate (The Lathe Worlds Companion), p. 9 (described un
 
 ### Description
 
-An excellent defensive measure for those able to afford them, the Stasis Mines of forge world Belecane make fantastic alarm systems. Far larger than a Stasis Grenade, the power systems within the Stasis Mine can hold their victims for almost an hour, and can even be recharged and reused. Stasis Mines have a variable detection radius of up to 5 metres and can be set to detect creatures of a specific size (e.g., it can be set to detect Size (Hulking) and above, but ignore smaller-sized creatures). Once they detect the preset target they activate automatically, interrupting the Actions of whatever character triggered the mine. The radius for a Stasis Mine is 6 metres, and anything within this radius is trapped and unable to take any Actions for 3d10 minutes. Those outside cannot attack or interact with anyone within the stasis field’s radius. [Good-Craftsmanship](../qualities/craftsmanship.md) Stasis Mines come with a remote detonator that allows the user to activate and deactivate the stasis field at will. Once used, a stasis field can be recharged with a Difficult (–10) Tech-Use Test. Three or more Degrees of Failure means that the field generator has burnt out and the mine is now useless. Stasis Mines are considered Exotic Weapons, and an Acolyte must have the appropriate Talent before he is able to use them effectively.
+An excellent defensive measure for those able to afford them, the Stasis Mines of forge world Belecane make fantastic alarm systems. Far larger than a Stasis Grenade, the power systems within the Stasis Mine can hold their victims for almost an hour, and can even be recharged and reused. Stasis Mines have a variable detection radius of up to 5 metres and can be set to detect creatures of a specific size (e.g., it can be set to detect Size (Hulking) and above, but ignore smaller-sized creatures). Once they detect the preset target they activate automatically, interrupting the Actions of whatever character triggered the mine. The radius for a Stasis Mine is 6 metres, and anything within this radius is trapped and unable to take any Actions for 3d10 minutes. Those outside cannot attack or interact with anyone within the stasis field’s radius. [Good-Craftsmanship](../qualities/craftsmanship.md) Stasis Mines come with a remote detonator that allows the user to activate and deactivate the stasis field at will. Once used, a stasis field can be recharged with a Difficult (–10) [Tech-Use](../skills/tech-use-skill.md) Test. Three or more Degrees of Failure means that the field generator has burnt out and the mine is now useless. Stasis Mines are considered Exotic Weapons, and an Acolyte must have the appropriate Talent before he is able to use them effectively.
 
 _Source: DH1 The Lost Dataslate (The Lathe Worlds Companion), p. 9 (described under “Belecane-Pattern Stasis Mines”)_
 
@@ -2014,7 +2014,7 @@ _Source: RT Into the Storm, p. 118_
 
 ### Description
 
-More powerful than a frag grenade and better suited for combat use than the bulky demolition charge, the versatile tube charge, or frag pipe, is used to great effect by many veteran guardsmen. While lacking the range of a grenade or the sheer destructive power of a demolition charge, the tube charge finds a middle ground that appeals to many regiments favouring mobility, stealth, and sabotage tactics. These relatively simple explosives are much easier to acquire—and use—than melta bombs, but can pose a significant threat to light vehicles, as well as infantry. A standard tube charge is armed by ripping off a small patch, which leaves about 5 seconds to detonation. One or more tube charges can be linked to a timer or detonator, which is often done for purposes of sabotage and trap-setting. Setting tube charge requires a Routine (+10) Tech-Use Test. For each additional tube charge, increase the Damage inflicted by the explosion by +2 and the [Blast](../qualities/blast-quality.md) Quality by 1. The weapon profile listed in Table 3–10: Grenades, Missiles, and Rounds represents a single tube charge, but linked charges held in a pack or satchel can be thrown following the rules for Throwing Objects on page 37 of the Only War Core Rulebook.
+More powerful than a frag grenade and better suited for combat use than the bulky demolition charge, the versatile tube charge, or frag pipe, is used to great effect by many veteran guardsmen. While lacking the range of a grenade or the sheer destructive power of a demolition charge, the tube charge finds a middle ground that appeals to many regiments favouring mobility, stealth, and sabotage tactics. These relatively simple explosives are much easier to acquire—and use—than melta bombs, but can pose a significant threat to light vehicles, as well as infantry. A standard tube charge is armed by ripping off a small patch, which leaves about 5 seconds to detonation. One or more tube charges can be linked to a timer or detonator, which is often done for purposes of sabotage and trap-setting. Setting tube charge requires a Routine (+10) [Tech-Use](../skills/tech-use-skill.md) Test. For each additional tube charge, increase the Damage inflicted by the explosion by +2 and the [Blast](../qualities/blast-quality.md) Quality by 1. The weapon profile listed in Table 3–10: Grenades, Missiles, and Rounds represents a single tube charge, but linked charges held in a pack or satchel can be thrown following the rules for Throwing Objects on page 37 of the Only War Core Rulebook.
 
 _Source: OW Hammer of the Emperor, p. 116_
 

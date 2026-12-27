@@ -30,7 +30,7 @@ sources:
 
 **Armour:** 1 on all locations, total defence 4
 
-**Skills:** Charm (Fel), Deceive (Fel) +10, Forbidden Lore (Daemonology), Stealth (Ag)
+**Skills:** [Charm](../skills/charm-skill.md) (Fel), [Deceive](../skills/deceive-skill.md) (Fel) +10, [Forbidden Lore](../skills/forbidden-lore-skill.md) (Daemonology), [Stealth](../skills/stealth-skill.md) (Ag)
 
 **Talents:** [Face in a Crowd](../talents/face-in-a-crowd.md)
 
@@ -42,7 +42,7 @@ sources:
 
 ### Special rules
 
-**Blasted Faith:** The Recollector’s faith has been shattered and reforged from their terrible revelations, and now the threat of pain and death is nothing. A Recollector can re-roll Willpower tests to resist threats and physical pain, including uses of the Intimidate and Interrogation skills.
+**Blasted Faith:** The Recollector’s faith has been shattered and reforged from their terrible revelations, and now the threat of pain and death is nothing. A Recollector can re-roll Willpower tests to resist threats and physical pain, including uses of the [Intimidate](../skills/intimidate-skill.md) and [Interrogation](../skills/interrogation-skill.md) skills.
 
 _Source: DH2 Enemies Beyond, p. 94_
 

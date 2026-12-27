@@ -3,7 +3,7 @@ title: "Mire Zombie"
 slug: mire-zombie
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [rt]
 tags: [creature, beasts-and-monsters, line-rt]
 sources:
@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 8
 
-**Skills:** Awareness (Per)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per)
 
 **Talents:** None
 

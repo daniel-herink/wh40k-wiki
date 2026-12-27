@@ -3,7 +3,7 @@ title: "Daemon World"
 slug: daemon-world
 type: home-world
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dh2]
 tags: [home-world, line-dh2]
 sources:
@@ -40,7 +40,7 @@ Named worlds that change these rules: [Tuchulcha](#tuchulcha-dh2).
 
 #### Touched by the Warp
 
-A Daemon world native begins with one Rank in the Psyniscience skill. Should he gain this skill again in a later step of character creation, he instead gains one additional Rank in the skill. Note that he cannot purchase more Ranks of this skill unless he acquires the Psyker aptitude. This character also begins with 1d10+5 Corruption points.
+A Daemon world native begins with one Rank in the [Psyniscience](../skills/psyniscience-skill.md) skill. Should he gain this skill again in a later step of character creation, he instead gains one additional Rank in the skill. Note that he cannot purchase more Ranks of this skill unless he acquires the Psyker aptitude. This character also begins with 1d10+5 Corruption points.
 
 ### Life and background
 

@@ -3,7 +3,7 @@ title: "Sworn Radical (DH1)"
 slug: sworn-radical-dh1
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh1]
 tags: [elite-advance, line-dh1]
 sources:
@@ -32,19 +32,19 @@ Acolytes who have taken this advance should and indeed must be played as such, a
 
 **Advance Cost:** 150 xp.
 
-**Effects:** The character gain an individual common-level contact with a single chosen Skill (see page 219 of The Inquisitor’s Handbook) allied to the faction for free, and he can of course develop more as normal. Also, the character gains the Forbidden Lore Skill relating to the faction he has joined and from this point on may also pick his advances from those listed for this Elite Advance.
+**Effects:** The character gain an individual common-level contact with a single chosen Skill (see page 219 of The Inquisitor’s Handbook) allied to the faction for free, and he can of course develop more as normal. Also, the character gains the [Forbidden Lore](../skills/forbidden-lore-skill.md) Skill relating to the faction he has joined and from this point on may also pick his advances from those listed for this Elite Advance.
 
 ## Advances
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Ciphers (Faction) | 100 | Skill | — |
-| Ciphers (Faction) +10 | 200 | Skill | Ciphers (Faction) |
-| Ciphers (Faction) +20 | 300 | Skill | Ciphers (Faction) |
-| Forbidden Lore (The Inquisition) | 100 | Skill | — |
-| Forbidden Lore (Faction) | 100 | Skill | — |
-| Forbidden Lore (Faction) +10 | 200 | Skill | Forbidden Lore (Faction) |
-| Forbidden Lore (Faction) +20 | 300 | Skill | Forbidden Lore (Faction) +10 |
+| [Ciphers](../skills/ciphers-skill.md) (Faction) | 100 | Skill | — |
+| [Ciphers](../skills/ciphers-skill.md) (Faction) +10 | 200 | Skill | Ciphers (Faction) |
+| [Ciphers](../skills/ciphers-skill.md) (Faction) +20 | 300 | Skill | Ciphers (Faction) |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (The Inquisition) | 100 | Skill | — |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Faction) | 100 | Skill | — |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Faction) +10 | 200 | Skill | Forbidden Lore (Faction) |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Faction) +20 | 300 | Skill | Forbidden Lore (Faction) +10 |
 | [Paranoia](../talents/paranoia.md) | 100 | Talent | — |
 | [Resistance (Interrogation/ Questioning)](../talents/resistance.md) | 100 | Talent | — |
 | [Hatred (Faction Enemy)](../talents/hatred.md) | 100 | Talent | — |

@@ -3,7 +3,7 @@ title: "Enginseer Ohara"
 slug: enginseer-ohara
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [ow]
 tags: [npc, people-of-the-imperium, line-ow]
 sources:
@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 3
 
-**Skills:** Awareness, Common Lore (Adeptus Mechanicus, Tech) (Int) +10, Forbidden Lore (Adeptus Mechanicus, Archeotech) (Int), Linguistics (Low Gothic, High Gothic, Techna Lingua) (Int), Tech-Use (Int) +20
+**Skills:** [Awareness](../skills/awareness-skill.md), [Common Lore](../skills/common-lore-skill.md) (Adeptus Mechanicus, Tech) (Int) +10, [Forbidden Lore](../skills/forbidden-lore-skill.md) (Adeptus Mechanicus, Archeotech) (Int), [Linguistics](../skills/linguistics-skill.md) (Low Gothic, High Gothic, Techna Lingua) (Int), [Tech-Use](../skills/tech-use-skill.md) (Int) +20
 
 **Talents:** [Cold Hearted](../talents/cold-hearted.md), [Ferric Summons](../talents/ferric-summons.md), [Luminen Shock](../talents/luminen-shock.md), [Orthoproxy](../talents/orthoproxy.md), [Technical Knock](../talents/technical-knock.md)
 

@@ -33,7 +33,7 @@ sources:
 | Armour | — | 1 | 1 | 3 | 1 | 1 |
 | Total defence | 3 | 4 | 4 | 6 | 4 | 4 |
 
-**Skills:** Awareness (Per), Charm (Fel), Commerce, (Int), Deceive (Fel) +10
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Charm](../skills/charm-skill.md) (Fel), [Commerce](../skills/commerce-skill.md), (Int), [Deceive](../skills/deceive-skill.md) (Fel) +10
 
 **Talents:** [Peer](../talents/peer.md) (Pellennian nobility)
 

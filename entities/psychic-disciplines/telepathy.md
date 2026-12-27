@@ -3,7 +3,7 @@ title: "Telepathy"
 slug: telepathy
 type: psychic-discipline
 created: 2026-12-23
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [psychic-discipline, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -132,7 +132,7 @@ _Source: DH1 Core Rulebook, p. 180_
 
 #### Astropathic Relays
 
-Astropathic relays are techno-arcane installations found both aboard major star vessels and in spires and facilities on important worlds designed to boost an astropath’s gifts. Sending and receiving from a relay provides an astropath with the following benefits. Astropathic Choir: For each astropath in the choir assisting the sending astropath, the sending astropath’s Psy Rating for transmission is boosted by +1 to a maximum of +5. However, weaker astropaths are at risk of burn out. If a signal is sent at the Push Psychic Strength, the astropath suffers a +20 on any rolls on the Psychic Phenomena or Perils of the Warp charts. Dispersal Scoop: +10 to Psyniscience tests to detect astral signals. Hexagrammatic Warding: All rolls on the Psychic Phenomena and Perils of the Warp Charts are at –10. The following table displays the base time for an astrotelepathic message to reach its destination, the distance that such a message travels, the required Psy Rating one needs to send it, and the Focus Power Test difficulty for doing so.
+Astropathic relays are techno-arcane installations found both aboard major star vessels and in spires and facilities on important worlds designed to boost an astropath’s gifts. Sending and receiving from a relay provides an astropath with the following benefits. Astropathic Choir: For each astropath in the choir assisting the sending astropath, the sending astropath’s Psy Rating for transmission is boosted by +1 to a maximum of +5. However, weaker astropaths are at risk of burn out. If a signal is sent at the Push Psychic Strength, the astropath suffers a +20 on any rolls on the Psychic Phenomena or Perils of the Warp charts. Dispersal Scoop: +10 to [Psyniscience](../skills/psyniscience-skill.md) tests to detect astral signals. Hexagrammatic Warding: All rolls on the Psychic Phenomena and Perils of the Warp Charts are at –10. The following table displays the base time for an astrotelepathic message to reach its destination, the distance that such a message travels, the required Psy Rating one needs to send it, and the Focus Power Test difficulty for doing so.
 
 **Table 6–5: Astrotelepathic Signals**
 

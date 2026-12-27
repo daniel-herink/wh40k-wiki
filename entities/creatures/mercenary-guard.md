@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 10
 
-**Skills:** Awareness (Per) +20, Common Lore (Int) (Imperium, Koronus Expanse, Underworld), Dodge (Ag) +10, Inquiry (Int), Intimidate (Str) +10, Scrutiny (Per) +10
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +20, [Common Lore](../skills/common-lore-skill.md) (Int) (Imperium, Koronus Expanse, Underworld), [Dodge](../skills/dodge-skill.md) (Ag) +10, [Inquiry](../skills/inquiry-skill.md) (Int), [Intimidate](../skills/intimidate-skill.md) (Str) +10, [Scrutiny](../skills/scrutiny-skill.md) (Per) +10
 
 **Talents:** [Basic Weapon Training](../talents/basic-weapon-training.md) (Universal), [Disarm](../talents/disarm.md), [Heavy Weapon Training](../talents/heavy-weapon-training.md) (SP), [Melee Weapon Training](../talents/melee-weapon-training.md) (Primitive, Universal), [Nerves of Steel](../talents/nerves-of-steel.md), [Pistol Training](../talents/pistol-training.md) (Universal)
 

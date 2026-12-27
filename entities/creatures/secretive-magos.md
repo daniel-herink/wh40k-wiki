@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 3
 
-**Skills:** Awareness (Per), Common Lore (Machine Cult, Tech) (Int) +10, Drive (Hover Vehicle) (Ag), Forbidden Lore (Archeotech, Adeptus Mechanicus), Forbidden Lore (Xenos-tech) (Int) +20, Logic (Int) +10, Pilot (Spacecraft) (Ag), Speak Language (Explorator Binary, Low Gothic, Techna-lingua) (Int), Tech-Use (Int) +20
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Common Lore](../skills/common-lore-skill.md) (Machine Cult, Tech) (Int) +10, [Drive](../skills/drive-skill.md) (Hover Vehicle) (Ag), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Archeotech, Adeptus Mechanicus), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Xenos-tech) (Int) +20, [Logic](../skills/logic-skill.md) (Int) +10, [Pilot](../skills/pilot-skill.md) (Spacecraft) (Ag), [Speak Language](../skills/speak-language-skill.md) (Explorator Binary, Low Gothic, Techna-lingua) (Int), [Tech-Use](../skills/tech-use-skill.md) (Int) +20
 
 **Talents:** [Infused Knowledge](../talents/infused-knowledge.md), [Logis Implant](../talents/logis-implant.md), [Rite of Awe](../talents/rite-of-awe.md), [Rite of Fear](../talents/rite-of-fear.md), [The Flesh is Weak](../talents/the-flesh-is-weak.md) 2
 

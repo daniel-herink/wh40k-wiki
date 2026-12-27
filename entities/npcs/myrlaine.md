@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 12
 
-**Skills:** Awareness (Per), Common Lore (Samech) (Int) +20, Common Lore (Technology) (Int), Speak Language (Low Gothic) (Int), Tech-Use (Int), Trade (Technomat) (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Common Lore](../skills/common-lore-skill.md) (Samech) (Int) +20, [Common Lore](../skills/common-lore-skill.md) (Technology) (Int), [Speak Language](../skills/speak-language-skill.md) (Low Gothic) (Int), [Tech-Use](../skills/tech-use-skill.md) (Int), [Trade](../skills/trade-skill.md) (Technomat) (Int)
 
 **Talents:** [Resistance](../talents/resistance.md) (Heat), [Unshakeable Faith](../talents/unshakeable-faith.md)
 

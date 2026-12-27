@@ -45,7 +45,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Total TB:** 12
 
-**Skills:** Logic (Int) +20, Stealth (Ag) +20, Tech-Use (Int) +20
+**Skills:** [Logic](../skills/logic-skill.md) (Int) +20, [Stealth](../skills/stealth-skill.md) (Ag) +20, [Tech-Use](../skills/tech-use-skill.md) (Int) +20
 
 **Talents:** [Ambidextrous](../talents/ambidextrous.md), [Gunslinger](../talents/gunslinger.md), [Independent Targeting](../talents/independent-targeting.md), [Lightning Attack](../talents/lightning-attack.md), [Swift Attack](../talents/swift-attack.md), [Two-Weapon Wielder](../talents/two-weapon-wielder.md) (Ballistic, Melee)
 
@@ -101,7 +101,7 @@ _Source: RT Shedding Light, p. 20–21_
 
 **Total TB:** 14
 
-**Skills:** Intimidate (S)+10, Logic (Int)+20, Stealth (Ag)+20, Tech-Use (Int)+20
+**Skills:** [Intimidate](../skills/intimidate-skill.md) (S)+10, [Logic](../skills/logic-skill.md) (Int)+20, [Stealth](../skills/stealth-skill.md) (Ag)+20, [Tech-Use](../skills/tech-use-skill.md) (Int)+20
 
 **Talents:** [Ambidextrous](../talents/ambidextrous.md), [Gunslinger](../talents/gunslinger.md), [Independent Targeting](../talents/independent-targeting.md), [Swift Attack](../talents/swift-attack.md), Two Weapon Weilder, [Whirlwind of Death](../talents/whirlwind-of-death.md)
 
@@ -151,7 +151,7 @@ _Source: BC Core Rulebook, p. 371–372_
 
 **Total TB:** 14
 
-**Skills:** Intimidate (S)+10, Logic (Int)+20, Stealth (Ag)+20, Tech-Use (Int)+20
+**Skills:** [Intimidate](../skills/intimidate-skill.md) (S)+10, [Logic](../skills/logic-skill.md) (Int)+20, [Stealth](../skills/stealth-skill.md) (Ag)+20, [Tech-Use](../skills/tech-use-skill.md) (Int)+20
 
 **Talents:** [Ambidextrous](../talents/ambidextrous.md), [Gunslinger](../talents/gunslinger.md), [Independent Targeting](../talents/independent-targeting.md), [Swift Attack](../talents/swift-attack.md), [Two Weapon Wielder](../talents/two-weapon-wielder.md), [Whirlwind of Death](../talents/whirlwind-of-death.md)
 

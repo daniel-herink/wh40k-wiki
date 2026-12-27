@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 15
 
-**Skills:** Awareness (Per), Barter +20 (Fel), Commerce (Fel), Deceive +30 (Fel), Evaluate (Int) +10, Common Lore (choice of two) (Int), Forbidden Lore (choice of one), Inquiry (Fel) +20, Scrutiny (Per)+20, Tech Use (Int), Trade (Merchant) (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Barter](../skills/barter-skill.md) +20 (Fel), [Commerce](../skills/commerce-skill.md) (Fel), [Deceive](../skills/deceive-skill.md) +30 (Fel), [Evaluate](../skills/evaluate-skill.md) (Int) +10, [Common Lore](../skills/common-lore-skill.md) (choice of two) (Int), [Forbidden Lore](../skills/forbidden-lore-skill.md) (choice of one), [Inquiry](../skills/inquiry-skill.md) (Fel) +20, [Scrutiny](../skills/scrutiny-skill.md) (Per)+20, [Tech Use](../skills/tech-use-skill.md) (Int), [Trade](../skills/trade-skill.md) (Merchant) (Int)
 
 **Talents:** [Ambidextrous](../talents/ambidextrous.md), [Basic Weapon Training](../talents/basic-weapon-training.md) (Las, SP), [Exotic Weapon Training](../talents/exotic-weapon-training.md) (Stryxis Æther weapons), [Hard Target](../talents/hard-target.md), [Hatred](../talents/hatred.md) (Eldar), [Jaded](../talents/jaded.md), [Paranoia](../talents/paranoia.md), [Pistol Training](../talents/pistol-training.md) (Las, SP), [Polyglot](../talents/polyglot.md), [Total Recall](../talents/total-recall.md)
 

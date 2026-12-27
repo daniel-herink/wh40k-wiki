@@ -26,7 +26,7 @@ sources:
 
 **Armour:** Sinister [Flak Armour](../armour/flak-armour.md) with Helmet (AP 5)
 
-**Skills:** Awareness (Per), Carouse (T), Ciphers (War Cant) (Int), Lore: Common (Imperium, Imperial Guard, War) (Int), Deceive (Fel), Dodge (Ag) +10, Interrogation (WP), Intimidate (S) +10, Search (Per), Scrutiny (Per) +10, Speak Language (Low Gothic) (Int), Swim (S), Survival (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Carouse](../skills/carouse-skill.md) (T), [Ciphers](../skills/ciphers-skill.md) (War Cant) (Int), [Lore: Common](../skills/common-lore-skill.md) (Imperium, Imperial Guard, War) (Int), [Deceive](../skills/deceive-skill.md) (Fel), [Dodge](../skills/dodge-skill.md) (Ag) +10, [Interrogation](../skills/interrogation-skill.md) (WP), [Intimidate](../skills/intimidate-skill.md) (S) +10, [Search](../skills/search-skill.md) (Per), [Scrutiny](../skills/scrutiny-skill.md) (Per) +10, [Speak Language](../skills/speak-language-skill.md) (Low Gothic) (Int), [Swim](../skills/swim-skill.md) (S), [Survival](../skills/survival-skill.md) (Int)
 
 **Talents:** [Iron Jaw](../talents/iron-jaw.md), [Jaded](../talents/jaded.md), [Nerves of Steel](../talents/nerves-of-steel.md), [Resistance](../talents/resistance.md) (Fear), [Swift Attack](../talents/swift-attack.md)
 

@@ -237,7 +237,7 @@ sources:
 
 ### Description
 
-A staple of trench warfare, accordion wire comes in wickedly barbed metal spools that can be quickly stretched out and deployed to defend trenches or buildings from an infantry assault. Any character attempting to cross deployed accordion wire must make a Hard (–20) Acrobatics Test or suffer 1d5 Rending Damage plus 1 extra Damage for each Degree of Failure on the Test.
+A staple of trench warfare, accordion wire comes in wickedly barbed metal spools that can be quickly stretched out and deployed to defend trenches or buildings from an infantry assault. Any character attempting to cross deployed accordion wire must make a Hard (–20) [Acrobatics](../skills/acrobatics-skill.md) Test or suffer 1d5 Rending Damage plus 1 extra Damage for each Degree of Failure on the Test.
 
 _Source: OW Core Rulebook, p. 201_
 
@@ -273,7 +273,7 @@ _Source: DH1 The Inquisitor's Handbook, p. 153 (described under “Aerial Pinion
 
 ### Description
 
-Using the forbidden artifice of Stryxis-tech adapted for human use, the lenses of aetherscrye goggles do not show the light of reality, but rather the hellish illumination of the warp, filtered by arcane devices within the housing of the lens so that this light does little harm to those who look upon it. Aetherscrye goggles can be used to look upon the warp and see the souls within the observer’s vicinity, allowing them to be targeted even when conventional means of location might otherwise fail. A character using aetherscrye goggles suffers no penalties for darkness, smoke or other mundane obstructions, and can perceive living creatures and warp entities through solid objects. In addition, a character can attempt Psyniscience Tests as if it was an untrained basic skill, or gains a +10 bonus to any Psyniscience Tests if they are trained in the skill. However, any character who rolls a double (33, 44, 55, etc) on any test made to spot someone through the lens gains an Insanity Point from the foul radiance of the Immaterium. If the wearer views a creature with the
+Using the forbidden artifice of Stryxis-tech adapted for human use, the lenses of aetherscrye goggles do not show the light of reality, but rather the hellish illumination of the warp, filtered by arcane devices within the housing of the lens so that this light does little harm to those who look upon it. Aetherscrye goggles can be used to look upon the warp and see the souls within the observer’s vicinity, allowing them to be targeted even when conventional means of location might otherwise fail. A character using aetherscrye goggles suffers no penalties for darkness, smoke or other mundane obstructions, and can perceive living creatures and warp entities through solid objects. In addition, a character can attempt [Psyniscience](../skills/psyniscience-skill.md) Tests as if it was an untrained basic skill, or gains a +10 bonus to any Psyniscience Tests if they are trained in the skill. However, any character who rolls a double (33, 44, 55, etc) on any test made to spot someone through the lens gains an Insanity Point from the foul radiance of the Immaterium. If the wearer views a creature with the
 
 _Source: RT Hostile Acquisitions, p. 65_
 
@@ -285,7 +285,7 @@ _Source: RT Hostile Acquisitions, p. 65_
 
 ### Description
 
-A tech-device of the Divine Astrometricum, a Calixian faction of tech-priests concerned with cataloguing stars, nebulae, and distant events in the voids. Its clicking arrangement of spheres and hololithic projections form a catalogue of sorts, which is of use to those who make their way between stars. It can provide a +10 bonus to Navigation, Pilot, Scholastic Lore (Astromancy), or Trade (Astrographer) Tests where its information is directly relevant to the circumstances.
+A tech-device of the Divine Astrometricum, a Calixian faction of tech-priests concerned with cataloguing stars, nebulae, and distant events in the voids. Its clicking arrangement of spheres and hololithic projections form a catalogue of sorts, which is of use to those who make their way between stars. It can provide a +10 bonus to [Navigation](../skills/navigation-skill.md), [Pilot](../skills/pilot-skill.md), [Scholastic Lore](../skills/scholastic-lore-skill.md) (Astromancy), or [Trade](../skills/trade-skill.md) (Astrographer) Tests where its information is directly relevant to the circumstances.
 
 _Source: RT Core Rulebook, p. 144_
 
@@ -335,7 +335,7 @@ _Source: RT Core Rulebook, p. 144_
 
 ### Description
 
-Cluster mines are designed not just for explosive power, but to avoid the enemy’s notice until he is blown into tiny bits. Cluster mines achieve this aim by packing triple-intensity fyceline or similarly potent explosives into dozens of micro-explosive nodules that are linked to a single trigger, typically a tripwire or pressure sensor. The networked explosives have a synergistic effect and produce a massive blast when detonated. A standard mine array covers two square metres; this can be increased by linking multiple mine arrays, but the area’s smallest dimension must not be less than one metre for the mines to have their full effect. Cluster mines are designed for even the relatively green Scout squads to plant without extensive training. When setting cluster mines, the character makes a Concealment Test, receiving a +20 bonus if he is also trained in Demolitions. Note the degrees of success, as any character about to pass through a mined area Opposes those successes with an Awareness Test. If the potential victim wins the contest, he may stop short to avoid the mines. If he fails, he and anyone else in the mined area take 4d10 X Damage with a Penetration of 4. A successful Demolitions Test while planting mines allows for more sophisticated trigger techniques such as time-delays. These booby traps are particularly effective when used to damage the vulnerable underside of most vehicles. Cluster mines double their Penetration to any vehicle in their area of effect.
+Cluster mines are designed not just for explosive power, but to avoid the enemy’s notice until he is blown into tiny bits. Cluster mines achieve this aim by packing triple-intensity fyceline or similarly potent explosives into dozens of micro-explosive nodules that are linked to a single trigger, typically a tripwire or pressure sensor. The networked explosives have a synergistic effect and produce a massive blast when detonated. A standard mine array covers two square metres; this can be increased by linking multiple mine arrays, but the area’s smallest dimension must not be less than one metre for the mines to have their full effect. Cluster mines are designed for even the relatively green Scout squads to plant without extensive training. When setting cluster mines, the character makes a [Concealment](../skills/concealment-skill.md) Test, receiving a +20 bonus if he is also trained in Demolitions. Note the degrees of success, as any character about to pass through a mined area Opposes those successes with an [Awareness](../skills/awareness-skill.md) Test. If the potential victim wins the contest, he may stop short to avoid the mines. If he fails, he and anyone else in the mined area take 4d10 X Damage with a Penetration of 4. A successful [Demolitions](../skills/demolition-skill.md) Test while planting mines allows for more sophisticated trigger techniques such as time-delays. These booby traps are particularly effective when used to damage the vulnerable underside of most vehicles. Cluster mines double their Penetration to any vehicle in their area of effect.
 
 _Source: DW Core Rulebook, p. 174_
 
@@ -354,7 +354,7 @@ _Source: DW Core Rulebook, p. 174_
 Astartes combat webbing consists of a sturdy web belt and detachable load-bearing suspenders. The belt and load-bearing suspenders are five centimetres wide and adjustable to fit nearly every body size, as well as over standard Astartes Scout armour. The webbing is designed to carry hard and soft-sided pouches for equipment and ammunition that a scout needs readily at hand. These pouches come in a variety of sizes, and range in use from magazine pouches to medikits to holsters and drop pouches. The pouches connect to the belt and suspenders with a series of semi-permanent clips that can be undone with any flat-bladed tool. Common pouches include:
 
 - **Clip Pouch:** Holds two weapon clips. These pouches come in different sizes depending on the kind of clip (Bolt, autopistol, charge pack, etc.).
-- **Medicae Pouch:** Contains cataplasm patches, contraseptics, synthetic skin applicators, single-use injectors containing detox, pain suppressant, morpha, resuscitex, a few bandages and a tourniquet. Grants +20 to any Medicae Tests.
+- **Medicae Pouch:** Contains cataplasm patches, contraseptics, synthetic skin applicators, single-use injectors containing detox, pain suppressant, morpha, resuscitex, a few bandages and a tourniquet. Grants +20 to any [Medicae](../skills/medicae-skill.md) Tests.
 - **Vox Pouch:** Holds one standard hand-held Astartes vox unit.
 - **Grenade Pouch:** Carries four standard Krak or Frag grenades.
 - **Knife Sheath:** Carries one Astartes Combat Knife.
@@ -396,7 +396,7 @@ _Source: DW Rites of Battle, p. 145_
 
 ### Description
 
-A signum is a sensorium and transmitter array that can be mounted on a Battle-Brother’s armour. It broadcasts enhanced tactical readings to all members of a Squad, allowing them to benefit from the targeting data. While a character equipped with a signum is in Squad Mode, all characters in Squad Mode receive a +5 bonus to Ballistic Skill Tests. If the equipped character spends a Full Action and succeeds on a Tech-Use Test, this bonus increases to +10 until the end of the next Round. The effects of multiple signums are not cumulative, but see the signum link below.
+A signum is a sensorium and transmitter array that can be mounted on a Battle-Brother’s armour. It broadcasts enhanced tactical readings to all members of a Squad, allowing them to benefit from the targeting data. While a character equipped with a signum is in Squad Mode, all characters in Squad Mode receive a +5 bonus to Ballistic Skill Tests. If the equipped character spends a Full Action and succeeds on a [Tech-Use](../skills/tech-use-skill.md) Test, this bonus increases to +10 until the end of the next Round. The effects of multiple signums are not cumulative, but see the signum link below.
 
 _Source: DW Core Rulebook, p. 174_
 
@@ -432,7 +432,7 @@ _Source: DW Core Rulebook, p. 175_
 
 ### Description
 
-These devices are used to detect energy emissions, motion, and biological life signs. A character using an auspex gains a +20 bonus to Awareness Tests and may make a Tech-Use Test to spot things not normally detectable to human senses alone, such as invisible gases, nearby bio-signs, or ambient radiation. The standard range for an auspex is 50m, though walls more than 50cm thick and certain shielding materials can block the scanner.
+These devices are used to detect energy emissions, motion, and biological life signs. A character using an auspex gains a +20 bonus to [Awareness](../skills/awareness-skill.md) Tests and may make a [Tech-Use](../skills/tech-use-skill.md) Test to spot things not normally detectable to human senses alone, such as invisible gases, nearby bio-signs, or ambient radiation. The standard range for an auspex is 50m, though walls more than 50cm thick and certain shielding materials can block the scanner.
 
 _Source: DW Core Rulebook, p. 175 (described under “Auspex/scanner”)_
 
@@ -448,7 +448,7 @@ _Source: DW Core Rulebook, p. 175 (described under “Auspex/scanner”)_
 
 ### Description
 
-These devices are used to detect energy emissions, motion and biological life signs. A character using an auspex gains a +20 bonus to Awareness Tests and may make a Tech-Use Test to use an auspex to spot things not normally detectable to human senses alone, such as invisible gases, nearby biosigns or ambient radiation. The standard range for an auspex is 50m, though walls more than 50cm thick and certain shielding materials can block the scanner.
+These devices are used to detect energy emissions, motion and biological life signs. A character using an auspex gains a +20 bonus to [Awareness](../skills/awareness-skill.md) Tests and may make a [Tech-Use](../skills/tech-use-skill.md) Test to use an auspex to spot things not normally detectable to human senses alone, such as invisible gases, nearby biosigns or ambient radiation. The standard range for an auspex is 50m, though walls more than 50cm thick and certain shielding materials can block the scanner.
 
 _Source: DH1 Core Rulebook, p. 151_
 
@@ -460,19 +460,19 @@ _Source: RT Core Rulebook, p. 144_
 
 #### Black Crusade
 
-The standard Imperial detection device, these are used to detect energy emissions, motion, biological life-signs, and other information. A character using an auspex gains a +20 bonus to Awareness Tests and may make a Tech-Use test to use it to spot things not normally possible to human senses such as invisible gases, nearby signs of life, non-visible radiation, or other things as specified. The standard range for an Auspex is 50m, though walls more than 50cm thick and certain shielding materials can block the scanner. [Good Craftsmanship](../qualities/craftsmanship.md) models increase the bonus to +30, but Poor Craftsmanship models can only penetrate 20cm of material.
+The standard Imperial detection device, these are used to detect energy emissions, motion, biological life-signs, and other information. A character using an auspex gains a +20 bonus to [Awareness](../skills/awareness-skill.md) Tests and may make a [Tech-Use](../skills/tech-use-skill.md) test to use it to spot things not normally possible to human senses such as invisible gases, nearby signs of life, non-visible radiation, or other things as specified. The standard range for an Auspex is 50m, though walls more than 50cm thick and certain shielding materials can block the scanner. [Good Craftsmanship](../qualities/craftsmanship.md) models increase the bonus to +30, but Poor Craftsmanship models can only penetrate 20cm of material.
 
 _Source: BC Core Rulebook, p. 185_
 
 #### Only War
 
-The standard Imperial detection device, these are used to detect energy emissions, motion, biological life-signs, and other information. A character using an auspex gains a +20 bonus to Awareness Tests and may make a Tech-Use Test to use it to spot things not normally possible with human senses, such as invisible gases, nearby signs of life, non-visible radiation, or other things as appropriate. The standard range for an auspex is 50m, though walls more than 50cm thick and certain shielding materials can block the scanner. [Good Craftsmanship](../qualities/craftsmanship.md) models increase the bonus to +30, but Poor Craftsmanship models can only penetrate 20cm of material.
+The standard Imperial detection device, these are used to detect energy emissions, motion, biological life-signs, and other information. A character using an auspex gains a +20 bonus to [Awareness](../skills/awareness-skill.md) Tests and may make a [Tech-Use](../skills/tech-use-skill.md) Test to use it to spot things not normally possible with human senses, such as invisible gases, nearby signs of life, non-visible radiation, or other things as appropriate. The standard range for an auspex is 50m, though walls more than 50cm thick and certain shielding materials can block the scanner. [Good Craftsmanship](../qualities/craftsmanship.md) models increase the bonus to +30, but Poor Craftsmanship models can only penetrate 20cm of material.
 
 _Source: OW Core Rulebook, p. 201_
 
 #### Dark Heresy (2nd ed.)
 
-These standard Imperial detection devices are used to reveal energy emissions, motion, life-signs, and other information. A character using an auspex gains a +20 bonus to Awareness tests. Once per round, as a Free Action, a character with one may make a Tech-Use test to spot things not normally visible to human senses, such as invisible gases, nearby signs of life, non-visible radiation, or other things as appropriate. The standard range is 50m, though walls more than 50cm thick and certain shielding materials can block a scanner. [Good craftsmanship](../qualities/craftsmanship.md) models increase the bonus to +30, but Poor models an only penetrate 20cm of material.
+These standard Imperial detection devices are used to reveal energy emissions, motion, life-signs, and other information. A character using an auspex gains a +20 bonus to [Awareness](../skills/awareness-skill.md) tests. Once per round, as a Free Action, a character with one may make a [Tech-Use](../skills/tech-use-skill.md) test to spot things not normally visible to human senses, such as invisible gases, nearby signs of life, non-visible radiation, or other things as appropriate. The standard range is 50m, though walls more than 50cm thick and certain shielding materials can block a scanner. [Good craftsmanship](../qualities/craftsmanship.md) models increase the bonus to +30, but Poor models an only penetrate 20cm of material.
 
 _Source: DH2 Core Rulebook, p. 176_
 
@@ -487,7 +487,7 @@ _Source: DH2 Core Rulebook, p. 176_
 
 ### Description
 
-These arcane-looking scribing devices allow the user to copy text at an impressive rate with great accuracy. A character with the Trade (Copyist) skill can use an auto quill to gain a +10 to their Skill Tests.
+These arcane-looking scribing devices allow the user to copy text at an impressive rate with great accuracy. A character with the [Trade](../skills/trade-skill.md) (Copyist) skill can use an auto quill to gain a +10 to their Skill Tests.
 
 _Source: DH1 Core Rulebook, p. 151_
 
@@ -495,13 +495,13 @@ Same text in: RT Core Rulebook p. 144.
 
 #### Only War
 
-These scribing devices seem arcane in appearance, but allow the user to copy text at an impressive rate with great accuracy. A character with the Trade Skill can use an auto quill to gain a +10 to their Tests involving this Skill.
+These scribing devices seem arcane in appearance, but allow the user to copy text at an impressive rate with great accuracy. A character with the [Trade](../skills/trade-skill.md) Skill can use an auto quill to gain a +10 to their Tests involving this Skill.
 
 _Source: OW Core Rulebook, p. 201_
 
 #### Dark Heresy (2nd ed.)
 
-Often elaborate devices of ink-stained brass and vat-grown or artificial quills, these devices allow a user to copy text or transcribe speech with impressive speed and accuracy. Many scribes carry portable units, suitable for recording interrogation sessions or xenos translations. A character with a relevant Trade skill can use it to gain a +10 to his tests involving this skill when recording data.
+Often elaborate devices of ink-stained brass and vat-grown or artificial quills, these devices allow a user to copy text or transcribe speech with impressive speed and accuracy. Many scribes carry portable units, suitable for recording interrogation sessions or xenos translations. A character with a relevant [Trade](../skills/trade-skill.md) skill can use it to gain a +10 to his tests involving this skill when recording data.
 
 _Source: DH2 Core Rulebook, p. 176_
 
@@ -664,7 +664,7 @@ _Source: RT Into the Storm, p. 136_
 
 ### Description
 
-Grand mercantile initiatives are attended by a swarm of scribes and ledgers, and the greatest can only thrive when supported by machines such as the calculance array. It is a noisy, man-sized stack of chugging, promethium-fueled rod-cogitators, often mounted upon a tracked platform. Its machine spirit accepts reams of figures, and other data, ordering them and spitting forth parchment summations and predictions upon command. It provides a +10 bonus to all Commerce Skill Tests.
+Grand mercantile initiatives are attended by a swarm of scribes and ledgers, and the greatest can only thrive when supported by machines such as the calculance array. It is a noisy, man-sized stack of chugging, promethium-fueled rod-cogitators, often mounted upon a tracked platform. Its machine spirit accepts reams of figures, and other data, ordering them and spitting forth parchment summations and predictions upon command. It provides a +10 bonus to all [Commerce](../skills/commerce-skill.md) Skill Tests.
 
 _Source: RT Core Rulebook, p. 145_
 
@@ -676,7 +676,7 @@ _Source: RT Core Rulebook, p. 145_
 
 ### Description
 
-While the construction of the Calixian Infantryman’s Portable Communications Transcription Device varies greatly from planet to planet, its function is vital. Every Guardsman tithed from a world within the Calixis Sector is expected to have a rudimentary understanding of its operating procedures so that he may communicate when Vox-operators are not available. Typically a gripped cylinder with a reservoir or staining liquid, the device has also been manufactured successfully on primitive worlds such as Iocanthos using soft breaking metal or fissionable residue encased in a strain resistant substance, usually milled on site. When a staining liquid is used, it can be manufactured from a variety of substances found throughout the Calixis Sector including, but not limited to, flora/fauna compression, animal excretion harvesting, or synthetic means. This source can often affect the hue of the staining liquid. The “por-com,” as many Scintillan regiments have come to call it, is typically issued with locally rendered Calixian Infantryman’s Portable Communications Notation Devices. These can be harvested from fauna rendering processes or created synthetically. A [Poor Craftsmanship](../qualities/craftsmanship.md) Calixian Infantryman’s Portable Communications Transcription Device is unreliable. Whenever a Guardsman wishes to make use of one, he must roll 1d10,; on a 1 or 2, the device fails to function. An Ordinary (+10) Tech-Use Test will allow the Guardsman to perform the Drusian Litany of Gesticulation, calling on the power Saint Drusus to restore the device to working order. A Best Craftsmanship Calixian Infantryman’s Portable Communications Transcription Device functions even in locations without gravity and has multiple reservoirs that hold different pigments of staining liquid.
+While the construction of the Calixian Infantryman’s Portable Communications Transcription Device varies greatly from planet to planet, its function is vital. Every Guardsman tithed from a world within the Calixis Sector is expected to have a rudimentary understanding of its operating procedures so that he may communicate when Vox-operators are not available. Typically a gripped cylinder with a reservoir or staining liquid, the device has also been manufactured successfully on primitive worlds such as Iocanthos using soft breaking metal or fissionable residue encased in a strain resistant substance, usually milled on site. When a staining liquid is used, it can be manufactured from a variety of substances found throughout the Calixis Sector including, but not limited to, flora/fauna compression, animal excretion harvesting, or synthetic means. This source can often affect the hue of the staining liquid. The “por-com,” as many Scintillan regiments have come to call it, is typically issued with locally rendered Calixian Infantryman’s Portable Communications Notation Devices. These can be harvested from fauna rendering processes or created synthetically. A [Poor Craftsmanship](../qualities/craftsmanship.md) Calixian Infantryman’s Portable Communications Transcription Device is unreliable. Whenever a Guardsman wishes to make use of one, he must roll 1d10,; on a 1 or 2, the device fails to function. An Ordinary (+10) [Tech-Use](../skills/tech-use-skill.md) Test will allow the Guardsman to perform the Drusian Litany of Gesticulation, calling on the power Saint Drusus to restore the device to working order. A Best Craftsmanship Calixian Infantryman’s Portable Communications Transcription Device functions even in locations without gravity and has multiple reservoirs that hold different pigments of staining liquid.
 
 _Source: OW Core Rulebook, p. 201 (described under “Calixian Infantryman’s Portable Communications Transcription Device”)_
 
@@ -688,7 +688,7 @@ _Source: OW Core Rulebook, p. 201 (described under “Calixian Infantryman’s P
 
 ### Description
 
-One of the most basic pieces of gear any traveller should have, a survival kit contains a wide variety of equipment and supplies, all of which are intended to help their users survive in less than optimal conditions. Generally, if the owner of a survival kit is forced to rely upon their kit’s contents, something has gone wrong—a particularly deadly prospect on an alien world. Several trade guilds within the Calixis Sector manufacture portable survival kits, with the ones produced by Haal-Lorden of Cantus particularly favoured, as that guild has held a contract to produce kits for the Imperial Guard for several centuries. There are many variants to be had and well-travelled users frequently tailor their personal survival kits to the specific environments they intend to find themselves within. A typical kit includes: two blade razors, an igniter, a Helite flexible wire saw, 14 multi-shape fishing hooks, five press weight lures, 25 metres of heavy fishing line, 1 very large hook, 10-metres brass snare wire, 1 highpowered pocket illuminator, one calibrated button compass with a Calixis Sector world specific guide page, four doses of stimm, six Alozith tabs (Alozith is a strong general-purpose antibiotic), 20 Ionis water purifying tablets, two flexi bags, one metre adhesive tape, three metres long Spinlin cord, half a metre of reinforced ceramite-woven tape, three metres of cotton sewing thread, three sewing needles of various sizes, one surgical needle, eight safety fasteners of various sizes, a metre square piece of foil, one narrow-quill with Watersure ink, two sheets of rolled Sure-Write paper, a mirror-finished plasteel case to hold the kit’s contents and serve as an impromptu signalling device. Survival kits add a +10 bonus to Survival Tests—the kit itself doesn’t supply knowledge of how to survive, but it can provide the tools to do so.
+One of the most basic pieces of gear any traveller should have, a survival kit contains a wide variety of equipment and supplies, all of which are intended to help their users survive in less than optimal conditions. Generally, if the owner of a survival kit is forced to rely upon their kit’s contents, something has gone wrong—a particularly deadly prospect on an alien world. Several trade guilds within the Calixis Sector manufacture portable survival kits, with the ones produced by Haal-Lorden of Cantus particularly favoured, as that guild has held a contract to produce kits for the Imperial Guard for several centuries. There are many variants to be had and well-travelled users frequently tailor their personal survival kits to the specific environments they intend to find themselves within. A typical kit includes: two blade razors, an igniter, a Helite flexible wire saw, 14 multi-shape fishing hooks, five press weight lures, 25 metres of heavy fishing line, 1 very large hook, 10-metres brass snare wire, 1 highpowered pocket illuminator, one calibrated button compass with a Calixis Sector world specific guide page, four doses of stimm, six Alozith tabs (Alozith is a strong general-purpose antibiotic), 20 Ionis water purifying tablets, two flexi bags, one metre adhesive tape, three metres long Spinlin cord, half a metre of reinforced ceramite-woven tape, three metres of cotton sewing thread, three sewing needles of various sizes, one surgical needle, eight safety fasteners of various sizes, a metre square piece of foil, one narrow-quill with Watersure ink, two sheets of rolled Sure-Write paper, a mirror-finished plasteel case to hold the kit’s contents and serve as an impromptu signalling device. Survival kits add a +10 bonus to [Survival](../skills/survival-skill.md) Tests—the kit itself doesn’t supply knowledge of how to survive, but it can provide the tools to do so.
 
 _Source: DH1 The Inquisitor's Handbook, p. 153_
 
@@ -700,7 +700,7 @@ _Source: DH1 The Inquisitor's Handbook, p. 153_
 
 ### Description
 
-These thin, resilient tarpaulins are made of sheets of photosensitive, colour-shifting fabric that can take on the appearance of their surroundings. Issued in five metre by five metre sheets, cameleoline tarps can be hooked together to hide anything from a land speeder to a rhino to an entire encampment. Use of cameleoline tarps to hide vehicles and emplacements grants the user a +30 to all Concealment Tests.
+These thin, resilient tarpaulins are made of sheets of photosensitive, colour-shifting fabric that can take on the appearance of their surroundings. Issued in five metre by five metre sheets, cameleoline tarps can be hooked together to hide anything from a land speeder to a rhino to an entire encampment. Use of cameleoline tarps to hide vehicles and emplacements grants the user a +30 to all [Concealment](../skills/concealment-skill.md) Tests.
 
 _Source: DW Rites of Battle, p. 146_
 
@@ -725,13 +725,13 @@ _Source: DH1 The Inquisitor's Handbook, p. 153_
 
 ### Description
 
-This specialised data-slate accepts geographical and navigational information on a planet, either from existing data-banks or gathered by a ship’s Augur Arrays in orbit. Its geo-locator tracks the user’s planetary coordinates, enabling it to provide distance and bearing to any known location. This provides a +10 to all Navigation (Surface) Tests. It is also capable of storing detailed maps and schematics, which can be useful for objective approach planning. Many cartographs are also equipped with a small holo-projector that displays three-dimensional maps of its contents.
+This specialised data-slate accepts geographical and navigational information on a planet, either from existing data-banks or gathered by a ship’s Augur Arrays in orbit. Its geo-locator tracks the user’s planetary coordinates, enabling it to provide distance and bearing to any known location. This provides a +10 to all [Navigation](../skills/navigation-skill.md) (Surface) Tests. It is also capable of storing detailed maps and schematics, which can be useful for objective approach planning. Many cartographs are also equipped with a small holo-projector that displays three-dimensional maps of its contents.
 
 _Source: DW Core Rulebook, p. 175_
 
 #### Black Crusade
 
-Heretics often operate far from their normal locals, and cartographs are essential in allowing them to know exactly where they are so that their operations can unfold smoothly. [Poor Craftsmanship](../qualities/craftsmanship.md) models are no more than maps loaded onto a graphical data-slate, while advanced models can store entire worlds in multi-level modes and even link with orbital satellites to provide exact current location and heading. A standard Cartograph grants +5 to Navigation (Surface) Tests, while Good Craftsmanship versions grant +10.
+Heretics often operate far from their normal locals, and cartographs are essential in allowing them to know exactly where they are so that their operations can unfold smoothly. [Poor Craftsmanship](../qualities/craftsmanship.md) models are no more than maps loaded onto a graphical data-slate, while advanced models can store entire worlds in multi-level modes and even link with orbital satellites to provide exact current location and heading. A standard Cartograph grants +5 to [Navigation](../skills/navigation-skill.md) (Surface) Tests, while Good Craftsmanship versions grant +10.
 
 _Source: BC Core Rulebook, p. 185_
 
@@ -743,7 +743,7 @@ _Source: BC Core Rulebook, p. 185_
 
 ### Description
 
-Every member of the Adepta Sororitas carries a Chaplet Ecclesiasticus either around her neck or her waist. Each adamantium bead serves as a reminder of an act of penitence, but in the case of very experienced Sisters each bead could represent many more such acts. A Sister who openly displays her Chaplet Ecclesiasticus may re-roll any failed Charm Tests made against members of the Ecclesiarchy who are of equal or lower status (as determined by the GM).
+Every member of the Adepta Sororitas carries a Chaplet Ecclesiasticus either around her neck or her waist. Each adamantium bead serves as a reminder of an act of penitence, but in the case of very experienced Sisters each bead could represent many more such acts. A Sister who openly displays her Chaplet Ecclesiasticus may re-roll any failed [Charm](../skills/charm-skill.md) Tests made against members of the Ecclesiarchy who are of equal or lower status (as determined by the GM).
 
 _Source: DH1 Blood of Martyrs, p. 120_
 
@@ -803,7 +803,7 @@ _Source: DH1 Blood of Martyrs, p. 120_
 
 ### Description
 
-A clavis is a special silvered vambrace, a piece of armour granted to Space Marines upon becoming a Deathwatch Keeper. Created during the Dark Age of Technology, the workings of the clavis are not fully understood by the Adeptus Mechanicus, but it is known that it interfaces with the Space Marine’s nervous system and monitors his vital signs. The clavis acts as a unique and complex key that contains a myriad of Inquisitional override codes and other, more arcane systems that allow it to bypass nearly any technological seal. The clavis communicates with light, vibration, and other, less-known means to unseal magnetic locks and shield barriers at the Keeper’s command. Servitors and other autodefences register the Keeper as a friend and stand down in his presence. The clavis is what allows a Keeper to walk his vigil undisturbed and reach nearly any secure zone. Effect: The clavis bypasses nearly any Imperial lock, seal, or automated defence system. If a roll is required, the clavis allows its wearer full use of the Security Skill even if he does not possess it, and in addition adds a +30 bonus to any Security Test. In addition, Medicae Tests used on the wearer of a clavis gain a +10 bonus due to the device’s ability to monitor its wearer’s vital information.
+A clavis is a special silvered vambrace, a piece of armour granted to Space Marines upon becoming a Deathwatch Keeper. Created during the Dark Age of Technology, the workings of the clavis are not fully understood by the Adeptus Mechanicus, but it is known that it interfaces with the Space Marine’s nervous system and monitors his vital signs. The clavis acts as a unique and complex key that contains a myriad of Inquisitional override codes and other, more arcane systems that allow it to bypass nearly any technological seal. The clavis communicates with light, vibration, and other, less-known means to unseal magnetic locks and shield barriers at the Keeper’s command. Servitors and other autodefences register the Keeper as a friend and stand down in his presence. The clavis is what allows a Keeper to walk his vigil undisturbed and reach nearly any secure zone. Effect: The clavis bypasses nearly any Imperial lock, seal, or automated defence system. If a roll is required, the clavis allows its wearer full use of the [Security](../skills/security-skill.md) Skill even if he does not possess it, and in addition adds a +30 bonus to any Security Test. In addition, [Medicae](../skills/medicae-skill.md) Tests used on the wearer of a clavis gain a +10 bonus due to the device’s ability to monitor its wearer’s vital information.
 
 _Source: DW Rites of Battle, p. 146_
 
@@ -836,7 +836,7 @@ _Source: DW Core Rulebook, p. 175_
 
 ### Description
 
-Commonly found in the hands of member of the Adeptus Mechanicus, combi-tools are versatile if somewhat bizarre mechanical devices. A character using a combi-tool gains a +10 bonus to Tech-Use Tests.
+Commonly found in the hands of member of the Adeptus Mechanicus, combi-tools are versatile if somewhat bizarre mechanical devices. A character using a combi-tool gains a +10 bonus to [Tech-Use](../skills/tech-use-skill.md) Tests.
 
 _Source: DH1 Core Rulebook, p. 151_
 
@@ -844,19 +844,19 @@ Same text in: RT Core Rulebook p. 145; OW Core Rulebook p. 201.
 
 #### Deathwatch
 
-Commonly found in the hands of Techmarines, combi-tools are versatile, if somewhat bizarre, mechanical devices. They are spindled with small implements that interface, cut, solder, and anoint, granting a +10 bonus to Tech-Use Tests.
+Commonly found in the hands of Techmarines, combi-tools are versatile, if somewhat bizarre, mechanical devices. They are spindled with small implements that interface, cut, solder, and anoint, granting a +10 bonus to [Tech-Use](../skills/tech-use-skill.md) Tests.
 
 _Source: DW Core Rulebook, p. 175_
 
 #### Black Crusade
 
-Most combi-tools are small compact devices, filled with foldout and extending probes, blades, hooks, and socket-plugs ideal for coaxing operation from recalcitrant machinery, repairing damaged devices, and in general bending errant machine spirits to the will of the user. Using a combi-tool grants a +10 bonus to Tech-Use Tests.
+Most combi-tools are small compact devices, filled with foldout and extending probes, blades, hooks, and socket-plugs ideal for coaxing operation from recalcitrant machinery, repairing damaged devices, and in general bending errant machine spirits to the will of the user. Using a combi-tool grants a +10 bonus to [Tech-Use](../skills/tech-use-skill.md) Tests.
 
 _Source: BC Core Rulebook, p. 185_
 
 #### Dark Heresy (2nd ed.)
 
-Most combi-tools are small, compact devices filled with foldout and extending probes, blades, hooks, and socket-plugs. They are ideal for coaxing operation from recalcitrant machinery, repairing damaged devices, and in general bending errant machine spirits to the will of the user. A character using a combi-tool gains a +10 bonus to Tech-Use tests.
+Most combi-tools are small, compact devices filled with foldout and extending probes, blades, hooks, and socket-plugs. They are ideal for coaxing operation from recalcitrant machinery, repairing damaged devices, and in general bending errant machine spirits to the will of the user. A character using a combi-tool gains a +10 bonus to [Tech-Use](../skills/tech-use-skill.md) tests.
 
 _Source: DH2 Core Rulebook, p. 176_
 
@@ -875,7 +875,7 @@ _Source: BC Core Rulebook, p. 185_
 
 #### Dark Heresy (2nd ed.)
 
-A somewhat heretical item in the eyes of the Mechanicum, these tap into vox signals or data transmissions. After making a successful Tech-Use test (with the GM setting the difficulty based on the situation and signal), the user can use it to receive a signal or transmission within 1km for a number of minutes equal to his degrees of success. If the character fails by a number of degrees of failure greater than his Intelligence bonus, the sender and receiver of the signal become aware that someone is attempting to tap in.
+A somewhat heretical item in the eyes of the Mechanicum, these tap into vox signals or data transmissions. After making a successful [Tech-Use](../skills/tech-use-skill.md) test (with the GM setting the difficulty based on the situation and signal), the user can use it to receive a signal or transmission within 1km for a number of minutes equal to his degrees of success. If the character fails by a number of degrees of failure greater than his Intelligence bonus, the sender and receiver of the signal become aware that someone is attempting to tap in.
 
 _Source: DH2 Core Rulebook, p. 176_
 
@@ -928,7 +928,7 @@ _No description in source._
 
 ### Description
 
-A limited data-engine and geometric display that has proven useful to those faced with challenging problems of logic or fragmentary information. It gives a +10 bonus to Logic skill Tests, and at the GM’s discretion may reduce the time taken for research or investigations, provided that the investigator has the Tech-Use skill.
+A limited data-engine and geometric display that has proven useful to those faced with challenging problems of logic or fragmentary information. It gives a +10 bonus to [Logic](../skills/logic-skill.md) skill Tests, and at the GM’s discretion may reduce the time taken for research or investigations, provided that the investigator has the [Tech-Use](../skills/tech-use-skill.md) skill.
 
 _Source: RT Core Rulebook, p. 145 (described under “Hadd-pattern Data-loom”)_
 
@@ -981,31 +981,31 @@ _Source: DH2 Core Rulebook, p. 176_
 
 ### Description
 
-A demolition charge is a simple explosive device, commonly used for blowing open doors, breaching walls and destroying bridges. The cost and weight for a demolition charge represents 1 kg of explosives, though it is possible to rig charges together thus increasing their destructive potential. When a demolition charge explodes, anyone (or anything) caught within its blast radius takes 3d10 Explosive Damage plus an additional 2 points of Damage for every kilogram used. The blast radius of the charge is equal to the number of kilograms used times 5 metres. For setting and defusing explosives see the Demolition skill in Chapter III: Skills, page 101.
+A demolition charge is a simple explosive device, commonly used for blowing open doors, breaching walls and destroying bridges. The cost and weight for a demolition charge represents 1 kg of explosives, though it is possible to rig charges together thus increasing their destructive potential. When a demolition charge explodes, anyone (or anything) caught within its blast radius takes 3d10 Explosive Damage plus an additional 2 points of Damage for every kilogram used. The blast radius of the charge is equal to the number of kilograms used times 5 metres. For setting and defusing explosives see the [Demolition](../skills/demolition-skill.md) skill in Chapter III: Skills, page 101.
 
 _Source: DH1 Core Rulebook, p. 151_
 
 #### Rogue Trader
 
-A demolition charge is a simple explosive device, commonly used for blowing open doors, breaching bulkheads, and destroying infrastructure. The listed weight for a demolition charge represents 1 kg of explosives, though it is possible to rig charges together—thus increasing their destructive potential. When a demolition charge explodes, anyone (or anything) caught within its blast radius takes 3d10 Explosive Damage plus an additional 2 points of Damage for every kilogram used. The blast radius of the charge is 5 metres for each kilogram used. For setting and defusing explosives see the Demolition Skill in Chapter III: Skills, page 80.
+A demolition charge is a simple explosive device, commonly used for blowing open doors, breaching bulkheads, and destroying infrastructure. The listed weight for a demolition charge represents 1 kg of explosives, though it is possible to rig charges together—thus increasing their destructive potential. When a demolition charge explodes, anyone (or anything) caught within its blast radius takes 3d10 Explosive Damage plus an additional 2 points of Damage for every kilogram used. The blast radius of the charge is 5 metres for each kilogram used. For setting and defusing explosives see the [Demolition](../skills/demolition-skill.md) Skill in Chapter III: Skills, page 80.
 
 _Source: RT Core Rulebook, p. 145_
 
 #### Deathwatch
 
-A demolition charge is a simple explosive device, commonly used for blowing open doors, breaching bulkheads, and destroying infrastructure. The listed weight for a demolition charge represents 1 kg of explosives, though it is possible to rig charges together, thus increasing their destructive potential. When a demolition charge explodes, anyone (or anything) caught within its blast radius takes 3d10 Explosive Damage plus an additional 2 points of Damage for every kilogram used. The blast radius of the charge is 3 metres for each kilogram used. For setting and defusing explosives see the Demolition Skill in Chapter III: Skills, pages 97-98.
+A demolition charge is a simple explosive device, commonly used for blowing open doors, breaching bulkheads, and destroying infrastructure. The listed weight for a demolition charge represents 1 kg of explosives, though it is possible to rig charges together, thus increasing their destructive potential. When a demolition charge explodes, anyone (or anything) caught within its blast radius takes 3d10 Explosive Damage plus an additional 2 points of Damage for every kilogram used. The blast radius of the charge is 3 metres for each kilogram used. For setting and defusing explosives see the [Demolition](../skills/demolition-skill.md) Skill in Chapter III: Skills, pages 97-98.
 
 _Source: DW Core Rulebook, p. 176_
 
 #### Black Crusade
 
-Such explosives are relatively easy to use, ideal for those whose devotion is greater than their technical expertise. They are frequently used in simple destruction against closed doors, obscuring walls, or valuable bridges or landing zones. The stats given represent a charge weighing 1kg (note that it is possible to rig multiple charges together, thus increasing their destructive capability). When a demolition charge explodes, anyone (or anything) caught within its blast radius takes 3d10 Explosive Damage plus an additional 1d10 Damage for every kilogram used. The blast radius of the charge is equal to the number of kilograms used times five metres. Demolition charges can even be thrown as an improvised (and risky) form of grenade. For setting and defusing explosives see the Demolition Skill in Chapter III: Skills, page 112.
+Such explosives are relatively easy to use, ideal for those whose devotion is greater than their technical expertise. They are frequently used in simple destruction against closed doors, obscuring walls, or valuable bridges or landing zones. The stats given represent a charge weighing 1kg (note that it is possible to rig multiple charges together, thus increasing their destructive capability). When a demolition charge explodes, anyone (or anything) caught within its blast radius takes 3d10 Explosive Damage plus an additional 1d10 Damage for every kilogram used. The blast radius of the charge is equal to the number of kilograms used times five metres. Demolition charges can even be thrown as an improvised (and risky) form of grenade. For setting and defusing explosives see the [Demolition](../skills/demolition-skill.md) Skill in Chapter III: Skills, page 112.
 
 _Source: BC Core Rulebook, p. 185_
 
 #### Only War
 
-A demolition charge is a simple explosive device, commonly used for blowing open doors, breaching bulkheads, and destroying infrastructure. The listed weight for a demolition charge represents 1kg of explosives, though it is possible to rig charges together, thus increasing their destructive potential. When a demolition charge explodes, anything caught within its blast suffers 3d10 Explosive Damage plus 2 Damage for every kilogram used. The blast radius is 5 meters for each kilogram used. For setting and defusing explosives, see the Tech-Use Skill on (see page 133).
+A demolition charge is a simple explosive device, commonly used for blowing open doors, breaching bulkheads, and destroying infrastructure. The listed weight for a demolition charge represents 1kg of explosives, though it is possible to rig charges together, thus increasing their destructive potential. When a demolition charge explodes, anything caught within its blast suffers 3d10 Explosive Damage plus 2 Damage for every kilogram used. The blast radius is 5 meters for each kilogram used. For setting and defusing explosives, see the [Tech-Use](../skills/tech-use-skill.md) Skill on (see page 133).
 
 _Source: OW Core Rulebook, p. 202_
 
@@ -1098,7 +1098,7 @@ _Source: DH1 Blood of Martyrs, p. 120_
 
 ### Description
 
-There are many times when an Explorer may wish to conceal his appearance or take on the guise of another. Several Rogue Traders have even established rumours of their own demise then surreptitiously returned from the Expanse, the better to smuggle highly illegal goods. Disguise kits range from basic makeup and prosthetic flesh appliances to elaborate skin dyes, vocal augmenters, and even false dermal layering to fool gene scanners. Disguise Kits grant a +20 bonus to use of the Disguise Skill, with [Best Craftsmanship](../qualities/craftsmanship.md) versions granting +30 instead.
+There are many times when an Explorer may wish to conceal his appearance or take on the guise of another. Several Rogue Traders have even established rumours of their own demise then surreptitiously returned from the Expanse, the better to smuggle highly illegal goods. Disguise kits range from basic makeup and prosthetic flesh appliances to elaborate skin dyes, vocal augmenters, and even false dermal layering to fool gene scanners. Disguise Kits grant a +20 bonus to use of the [Disguise](../skills/disguise-skill.md) Skill, with [Best Craftsmanship](../qualities/craftsmanship.md) versions granting +30 instead.
 
 _Source: RT Into the Storm, p. 136_
 
@@ -1112,10 +1112,10 @@ _Source: BC Core Rulebook, p. 185_
 
 Acolytes often conceal their true identity as part of their investigation, either to create new personas or impersonate others. These kits contain the following:
 
-- Basic makeup: Grants a +10 bonus to Deceive tests made to visually disguise the character.
+- Basic makeup: Grants a +10 bonus to [Deceive](../skills/deceive-skill.md) tests made to visually disguise the character.
 - Prosthetic appliances: Allow the character to impersonate individuals with different facial structures.
 - Skin dyes: Allow the character to impersonate individuals with different skin colours.
-- Vocal augmenter: Grants a +10 bonus to Deceive tests made to impersonate another voice.
+- Vocal augmenter: Grants a +10 bonus to [Deceive](../skills/deceive-skill.md) tests made to impersonate another voice.
 - Retina lenses: Allow the character to impersonate individuals with different eye colours.
 
 All of the materials in this kit can be refilled to these quantities without the use of a Requisition test as long as the character is in a location they would be available.
@@ -1181,7 +1181,7 @@ Same text in: RT Eldar Character Guide p. 52 (fan).
 
 ### Description
 
-Proscribed in the Koronus Expanse due to ancient compacts and treaties with the first Rogue Traders to open the Maw, elseways charts are folios full of ancient maps and warp-lore that allow a Navigator to plot a course without the aid of the Astronomicon, moving along hidden routes unknown to most. These dark and concealed routes are regarded with dread and foreboding by those who have heard of them, but a few are willing to brave such perilous paths in order to elude the authorities or reach some great prize more swiftly. When navigating the warp, the Navigator may use a set of elseways charts. If he does this, he may skip the normal requirement to locate the Astronomicon, so long as he passes a Difficult (–10) Forbidden Lore (Warp) Test. Success on this test means that a hidden route has been successfully located, adding +15 to any Navigation (Warp) Tests for this voyage for every degree of success. Failure means that the Navigator must search for the Astronomicon as normal. However, if elseways charts are used, the dangers along the route are more difficult to perceive, making it riskier to travel along. Each of the rolls for warp encounters during the voyage suffers a –20 penalty. [Poor craftsmanship](../qualities/craftsmanship.md) elseways charts require a Hard (–20) Forbidden Lore (Warp) Test to use. For good craftsmanship charts, this test becomes Challenging (+0), while the test becomes Ordinary (+10) if the charts are best craftsmanship.
+Proscribed in the Koronus Expanse due to ancient compacts and treaties with the first Rogue Traders to open the Maw, elseways charts are folios full of ancient maps and warp-lore that allow a Navigator to plot a course without the aid of the Astronomicon, moving along hidden routes unknown to most. These dark and concealed routes are regarded with dread and foreboding by those who have heard of them, but a few are willing to brave such perilous paths in order to elude the authorities or reach some great prize more swiftly. When navigating the warp, the Navigator may use a set of elseways charts. If he does this, he may skip the normal requirement to locate the Astronomicon, so long as he passes a Difficult (–10) [Forbidden Lore](../skills/forbidden-lore-skill.md) (Warp) Test. Success on this test means that a hidden route has been successfully located, adding +15 to any [Navigation](../skills/navigation-skill.md) (Warp) Tests for this voyage for every degree of success. Failure means that the Navigator must search for the Astronomicon as normal. However, if elseways charts are used, the dangers along the route are more difficult to perceive, making it riskier to travel along. Each of the rolls for warp encounters during the voyage suffers a –20 penalty. [Poor craftsmanship](../qualities/craftsmanship.md) elseways charts require a Hard (–20) Forbidden Lore (Warp) Test to use. For good craftsmanship charts, this test becomes Challenging (+0), while the test becomes Ordinary (+10) if the charts are best craftsmanship.
 
 _Source: RT Hostile Acquisitions, p. 66_
 
@@ -1193,7 +1193,7 @@ _Source: RT Hostile Acquisitions, p. 66_
 
 ### Description
 
-The Jericho Reach is rife with planets out of contact with the Imperium for thousands of years, pockets of humanity lost during the Age of Shadow or even before. During that time, their language may have diverged radically from Low Gothic. An elucidator is a hand-held device that can analyse speech or text, and translate it into a standard language and dialect (and vice versa). It is most useful in dealing with cultures whose languages have a basis in Low Gothic, requiring no Test to perform this function. However, a character with the Logic Skill may make a Difficult (–20) Test to use an elucidator to decipher basic meanings from truly alien languages. (The GM may adjust this modifier depending on the language’s similarity to ones the character does know.) An elucidator’s output can display on its screen, project from its vox, or transmit through a vox channel.
+The Jericho Reach is rife with planets out of contact with the Imperium for thousands of years, pockets of humanity lost during the Age of Shadow or even before. During that time, their language may have diverged radically from Low Gothic. An elucidator is a hand-held device that can analyse speech or text, and translate it into a standard language and dialect (and vice versa). It is most useful in dealing with cultures whose languages have a basis in Low Gothic, requiring no Test to perform this function. However, a character with the [Logic](../skills/logic-skill.md) Skill may make a Difficult (–20) Test to use an elucidator to decipher basic meanings from truly alien languages. (The GM may adjust this modifier depending on the language’s similarity to ones the character does know.) An elucidator’s output can display on its screen, project from its vox, or transmit through a vox channel.
 
 _Source: DW Core Rulebook, p. 176_
 
@@ -1218,13 +1218,13 @@ _Source: RT Into the Storm, p. 136_
 
 ### Description
 
-These devices are used in the questioning of captured enemies of the Imperium, or in revealing to those who have turned away from the Emperor the nature of their sins. Each is a dazzling array of blades, needles, chemicals, drugs, thermal prongs, neural links and other devices any explicator would need in his duties. A character with an excruciator kit gains a +20 bonus to all Interrogation Tests.
+These devices are used in the questioning of captured enemies of the Imperium, or in revealing to those who have turned away from the Emperor the nature of their sins. Each is a dazzling array of blades, needles, chemicals, drugs, thermal prongs, neural links and other devices any explicator would need in his duties. A character with an excruciator kit gains a +20 bonus to all [Interrogation](../skills/interrogation-skill.md) Tests.
 
 _Source: DH1 Core Rulebook, p. 151_
 
 #### Dark Heresy (2nd ed.)
 
-While all such kits are used in the gathering of information from the unwilling and unrepentant, each is as unique as its user. Most contain a wide range of blades, needles, chemicals, drugs, barbed hooks, neural probes, thermal prods, and other essential tools needed to extract the truth. Employing an excruciator kit grants the user a +20 bonus to Interrogation tests.
+While all such kits are used in the gathering of information from the unwilling and unrepentant, each is as unique as its user. Most contain a wide range of blades, needles, chemicals, drugs, barbed hooks, neural probes, thermal prods, and other essential tools needed to extract the truth. Employing an excruciator kit grants the user a +20 bonus to [Interrogation](../skills/interrogation-skill.md) tests.
 
 _Source: DH2 Core Rulebook, p. 177_
 
@@ -1237,7 +1237,7 @@ _Source: DH2 Core Rulebook, p. 177_
 
 ### Description
 
-Common implements found on battlefields across the Imperium, field sutures are used to quickly sew shut wounds to prevent blood loss. They can vary in form, from a simple needle and thread to archaic devices which staple shut the injury. Field sutures provide +30 to Medicae Tests to staunch Blood Loss.
+Common implements found on battlefields across the Imperium, field sutures are used to quickly sew shut wounds to prevent blood loss. They can vary in form, from a simple needle and thread to archaic devices which staple shut the injury. Field sutures provide +30 to [Medicae](../skills/medicae-skill.md) Tests to staunch Blood Loss.
 
 _Source: OW Core Rulebook, p. 202_
 
@@ -1288,7 +1288,7 @@ _Source: RT Into the Storm, p. 137_
 
 ### Description
 
-Anti-grav Flip-belts are used by the decadent Eldar of the socalled Harlequin cult, in a sheer affront to the laws of physics. They allow the user to partially negate the effects of gravity; the impossibly acrobatic movements allowed by the belt along with the wearer’s natural agility and skill make the taunting xenos extremely difficult targets to hit despite their outlandish costumes and coloration. A flip-belt grants the Hover trait (6) and +20 on all Agility-based Tests, and requires the Pilot (Personal) Skill to use. All Flip-belts are at least [Good Craftsmanship](../qualities/craftsmanship.md).
+Anti-grav Flip-belts are used by the decadent Eldar of the socalled Harlequin cult, in a sheer affront to the laws of physics. They allow the user to partially negate the effects of gravity; the impossibly acrobatic movements allowed by the belt along with the wearer’s natural agility and skill make the taunting xenos extremely difficult targets to hit despite their outlandish costumes and coloration. A flip-belt grants the Hover trait (6) and +20 on all Agility-based Tests, and requires the [Pilot](../skills/pilot-skill.md) (Personal) Skill to use. All Flip-belts are at least [Good Craftsmanship](../qualities/craftsmanship.md).
 
 _Source: RT Into the Storm, p. 137_
 
@@ -1331,7 +1331,7 @@ _No description in source._
 
 ### Description
 
-These large metallic folding wings are made of multiple flat plates resembling long feathers. Combined with suspensor fields, they allow the user to glide long distances and even fly for some time. When folded they are bulky and about half a metre thick on the user’s back; extended the wings are quite wide and very noticeable, especially when vain users adorn them with real feathers and colorful paint schemes. Glidewings grants the user the Flyer Trait (12), and require the Pilot (Personal) Skill to use. However the user must launch himself from an elevated position (at least 15 metres high) for them to be used. [Best Craftsmanship](../qualities/craftsmanship.md) Glidewings grant a +10 bonus to Skill Tests to use them.
+These large metallic folding wings are made of multiple flat plates resembling long feathers. Combined with suspensor fields, they allow the user to glide long distances and even fly for some time. When folded they are bulky and about half a metre thick on the user’s back; extended the wings are quite wide and very noticeable, especially when vain users adorn them with real feathers and colorful paint schemes. Glidewings grants the user the Flyer Trait (12), and require the [Pilot](../skills/pilot-skill.md) (Personal) Skill to use. However the user must launch himself from an elevated position (at least 15 metres high) for them to be used. [Best Craftsmanship](../qualities/craftsmanship.md) Glidewings grant a +10 bonus to Skill Tests to use them.
 
 _Source: RT Into the Storm, p. 137_
 
@@ -1539,7 +1539,7 @@ Same text in: DH2 Core Rulebook p. 177.
 
 ### Description
 
-The Order Hospitaller equips its Sisters with the best battlefield medicine tools found outside the Apothecaries of the Adeptus Astartes. The kit has a variety of sacred oils, unguents, surgical tools, and sterilisers to help those who lay wounded in battle. The Hospitaller Medicae Tools count as a medkit, 2 doses of De-tox, and 2 doses of Stimm. In addition the Sister Hospitaller may amputate a damage limb (or what remains) and inject a cocktail of drugs that provide succour and cauterises the wound. The amputation is a Hard (-10) Medicae Test. If successful the patient is missing the limb but removes all other effects caused by damage to the limb, including Fatigue, Blood Loss and (per GM discretion) heals 1d5 wounds suffered in the loss of the limb.
+The Order Hospitaller equips its Sisters with the best battlefield medicine tools found outside the Apothecaries of the Adeptus Astartes. The kit has a variety of sacred oils, unguents, surgical tools, and sterilisers to help those who lay wounded in battle. The Hospitaller Medicae Tools count as a medkit, 2 doses of De-tox, and 2 doses of Stimm. In addition the Sister Hospitaller may amputate a damage limb (or what remains) and inject a cocktail of drugs that provide succour and cauterises the wound. The amputation is a Hard (-10) [Medicae](../skills/medicae-skill.md) Test. If successful the patient is missing the limb but removes all other effects caused by damage to the limb, including Fatigue, Blood Loss and (per GM discretion) heals 1d5 wounds suffered in the loss of the limb.
 
 _Source: DH1 Blood of Martyrs, p. 120_
 
@@ -1589,7 +1589,7 @@ _No description in source._
 
 ### Description
 
-On rare occasions, a mission requires a Kill-team to deploy on a planet where the Tyranid threat rages unabated. Although the Adeptus Astartes are mighty indeed, the odds are not in their favour against numberless swarms of Tyranids. A battlebrother would never shirk from such a mission, but his life is too valuable to squander. To solve this problem, Magos Genetus Iyrzek (attached to the Mechanicus forces of the Achilus Crusade in the Jericho Reach) synthesised Infiltriol, which takes advantage of the strong scent receptors common in most Tyranids. Infiltriol uses essential pheromones extracted from members of the gaunt genus to mask the bio-signature of the subject receiving an application of this substance. Infiltriol is formulated for the chem-receptors of Hive Fleet Dagon only. It is currently completely unknown how it could be created for other Hive Fleets. When a battle-brother’s power armour is treated with Infiltriol enamel, most Tyranid organisms do not recognise him as an enemy. This allows him to walk through areas teeming with brood relatively unimpeded. However, drawing too close to more intelligent and perceptive species such as synapse creatures or vanguard organisms risks revealing the deception and bringing down the Tyranid’s wrath upon the intruder. A character must be inside an environmentally sealed unit (such as Astartes power armour) for the enamel to be effective. While bio-masked, a character does not warrant notice by members of the applicable Hive Fleet, remaining effectively “invisible” as long as he does not approach closer than 2 x Perception Bonus meters to a Tyranid creature. Once a character enters that range, any Tyranid creature the GM deems appropriate can make an Awareness Test to recognise the character as food. Such discovery by any Tyranid creature, or any attack on a member of the Hive Fleet, automatically reveals the character to all Tyranids in sight. An application of Infiltriol lasts 1d10+10 hours. Naturally, psyactive Tyranids (such as Hive Tyrants) are rarely fooled by such a deception, and thus gain a +20 bonus to their Awareness Test. Infiltriol reserves are most often dispensed by the mission authority separately from the other equipment Requisitioned for the Mission.
+On rare occasions, a mission requires a Kill-team to deploy on a planet where the Tyranid threat rages unabated. Although the Adeptus Astartes are mighty indeed, the odds are not in their favour against numberless swarms of Tyranids. A battlebrother would never shirk from such a mission, but his life is too valuable to squander. To solve this problem, Magos Genetus Iyrzek (attached to the Mechanicus forces of the Achilus Crusade in the Jericho Reach) synthesised Infiltriol, which takes advantage of the strong scent receptors common in most Tyranids. Infiltriol uses essential pheromones extracted from members of the gaunt genus to mask the bio-signature of the subject receiving an application of this substance. Infiltriol is formulated for the chem-receptors of Hive Fleet Dagon only. It is currently completely unknown how it could be created for other Hive Fleets. When a battle-brother’s power armour is treated with Infiltriol enamel, most Tyranid organisms do not recognise him as an enemy. This allows him to walk through areas teeming with brood relatively unimpeded. However, drawing too close to more intelligent and perceptive species such as synapse creatures or vanguard organisms risks revealing the deception and bringing down the Tyranid’s wrath upon the intruder. A character must be inside an environmentally sealed unit (such as Astartes power armour) for the enamel to be effective. While bio-masked, a character does not warrant notice by members of the applicable Hive Fleet, remaining effectively “invisible” as long as he does not approach closer than 2 x Perception Bonus meters to a Tyranid creature. Once a character enters that range, any Tyranid creature the GM deems appropriate can make an [Awareness](../skills/awareness-skill.md) Test to recognise the character as food. Such discovery by any Tyranid creature, or any attack on a member of the Hive Fleet, automatically reveals the character to all Tyranids in sight. An application of Infiltriol lasts 1d10+10 hours. Naturally, psyactive Tyranids (such as Hive Tyrants) are rarely fooled by such a deception, and thus gain a +20 bonus to their Awareness Test. Infiltriol reserves are most often dispensed by the mission authority separately from the other equipment Requisitioned for the Mission.
 
 _Source: DW Rites of Battle, p. 146_
 
@@ -1739,7 +1739,7 @@ _Source: DH1 Blood of Martyrs, p. 120_
 
 #### Rogue Trader
 
-Encompassing the wisdom of countless generations of Witch Hunters and Inquisitors, this tome provides priceless insight into the schemes and machinations of heretics, witches, psykers, and sorcerers. Armed with the knowledge contained in the pages of the Liber Heresius, those who seek to thwart the wicked are better prepared to expose and combat the devious servants of the Great Enemy. Of course, even possessing profane knowledge of such matters can erode all but the strongest of wills, and each glimpse of the terrible words engraved upon these pages grinds upon the soul itself. An Explorer in possession of a copy of the Liber Heresius gains a +30 bonus to Forbidden Lore (Daemonology, Heresy, Psykers, and The Warp) Tests. However, whenever an Explorer using the Liber Heresius fails one of these Tests by a number of Degrees of Failure greater than his Willpower Bonus, he gains 1 Corruption Point.
+Encompassing the wisdom of countless generations of Witch Hunters and Inquisitors, this tome provides priceless insight into the schemes and machinations of heretics, witches, psykers, and sorcerers. Armed with the knowledge contained in the pages of the Liber Heresius, those who seek to thwart the wicked are better prepared to expose and combat the devious servants of the Great Enemy. Of course, even possessing profane knowledge of such matters can erode all but the strongest of wills, and each glimpse of the terrible words engraved upon these pages grinds upon the soul itself. An Explorer in possession of a copy of the Liber Heresius gains a +30 bonus to [Forbidden Lore](../skills/forbidden-lore-skill.md) (Daemonology, Heresy, Psykers, and The Warp) Tests. However, whenever an Explorer using the Liber Heresius fails one of these Tests by a number of Degrees of Failure greater than his Willpower Bonus, he gains 1 Corruption Point.
 
 _Source: RT Faith and Coin, p. 101_
 
@@ -1751,7 +1751,7 @@ _Source: RT Faith and Coin, p. 101_
 
 ### Description
 
-Useful to diplomats and explorers, a Lingua-Vox Servitor is a specially designed servo-skull equipped with an advanced linguistic cogitation engine. The Lingua-Vox hovers just over the shoulder of its master, aiding him in translating and understanding unfamiliar tongues. An Explorer with an active Lingui-Vox Servitor treats all Speak Language Skills as Basic Skills. [Best Craftsmanship](../qualities/craftsmanship.md) Linqua-Vox drones are capable of deciphering Secret Tongues.
+Useful to diplomats and explorers, a Lingua-Vox Servitor is a specially designed servo-skull equipped with an advanced linguistic cogitation engine. The Lingua-Vox hovers just over the shoulder of its master, aiding him in translating and understanding unfamiliar tongues. An Explorer with an active Lingui-Vox Servitor treats all [Speak Language](../skills/speak-language-skill.md) Skills as Basic Skills. [Best Craftsmanship](../qualities/craftsmanship.md) Linqua-Vox drones are capable of deciphering Secret Tongues.
 
 _Source: RT Into the Storm, p. 137_
 
@@ -1791,7 +1791,7 @@ _Source: DH1 Daemon Hunter, p. 76 (described under “Litany Micro-beads & Vox C
 
 ### Description
 
-A locus seeker is actually a pair of devices. The smaller component, the locus caller, is a dull metal sphere only millimetres in diameter. The larger component is a small, translucent globe with a needle of identical metal suspended mysteriously inside. The needle, called the locus seeker, is usually carved in the shape of a grasping talon and reaches unerringly towards the caller, with no observed limits on its distance. Occasionally these globes have been unearthed with missing callers, and unlucky men have been sent to search for decades or even lifetimes to locate the other piece, so valuable is a completed locus seeker. Although difficult to come by, these devices can be invaluable for tracking suspicious ships, cargo, or individuals over not just planets, but sectors. Plotting a course towards the caller using the globe requires the appropriate Navigation Test with a Difficulty based on how much distance lies between the two. Hiding a locus caller on a person or object requires a Concealment Test, with the degrees of success noted for later Opposed Search Tests by any potential detectors. One may also embed a caller in an object through a Routine (+10) Test on the appropriate Skill (Tech-Use for a data-slate, Trade (Armourer) for a weapon, and so on).
+A locus seeker is actually a pair of devices. The smaller component, the locus caller, is a dull metal sphere only millimetres in diameter. The larger component is a small, translucent globe with a needle of identical metal suspended mysteriously inside. The needle, called the locus seeker, is usually carved in the shape of a grasping talon and reaches unerringly towards the caller, with no observed limits on its distance. Occasionally these globes have been unearthed with missing callers, and unlucky men have been sent to search for decades or even lifetimes to locate the other piece, so valuable is a completed locus seeker. Although difficult to come by, these devices can be invaluable for tracking suspicious ships, cargo, or individuals over not just planets, but sectors. Plotting a course towards the caller using the globe requires the appropriate [Navigation](../skills/navigation-skill.md) Test with a Difficulty based on how much distance lies between the two. Hiding a locus caller on a person or object requires a [Concealment](../skills/concealment-skill.md) Test, with the degrees of success noted for later Opposed [Search](../skills/search-skill.md) Tests by any potential detectors. One may also embed a caller in an object through a Routine (+10) Test on the appropriate Skill (Tech-Use for a data-slate, Trade (Armourer) for a weapon, and so on).
 
 _Source: DW Core Rulebook, p. 176_
 
@@ -1803,7 +1803,7 @@ _Source: DW Core Rulebook, p. 176_
 
 ### Description
 
-This is a larger and more powerful version of the hand-held auspex devices used by Imperial agents, usually mounted on a large, transportable chassis for added stability. Though bulky, it can scan huge areas of terrain as well as the sky above and the ground below to detect movement patterns, vox signals, seismic disturbances, and other programmed criteria. Its onboard cogitators analyse and display detected information. The Long-range Auspex counts as an Auspex in all respects, save its range is 5 kilometres and it can penetrate walls up to a metre thick. [Good Craftsmanship](../qualities/craftsmanship.md) versions increase the range to 10 kilometres, and Best versions grant a +30 to Awareness Tests made with the device, instead of a +20.
+This is a larger and more powerful version of the hand-held auspex devices used by Imperial agents, usually mounted on a large, transportable chassis for added stability. Though bulky, it can scan huge areas of terrain as well as the sky above and the ground below to detect movement patterns, vox signals, seismic disturbances, and other programmed criteria. Its onboard cogitators analyse and display detected information. The Long-range Auspex counts as an Auspex in all respects, save its range is 5 kilometres and it can penetrate walls up to a metre thick. [Good Craftsmanship](../qualities/craftsmanship.md) versions increase the range to 10 kilometres, and Best versions grant a +30 to [Awareness](../skills/awareness-skill.md) Tests made with the device, instead of a +20.
 
 _Source: RT Into the Storm, p. 137 (described under “Locke-pattern Long-range Auspex”)_
 
@@ -1947,31 +1947,31 @@ _Source: OW Core Rulebook, p. 203_
 
 ### Description
 
-This is vital bit of equipment for any medic. A typical medikit contains various cataplasm patches, contraseptics and synthskin. A character that has a medikit at hand when using the Medicae skill gains a +20 bonus to their test. Medikits also come with 6 doses of stimm, which must be replaced separately when used.
+This is vital bit of equipment for any medic. A typical medikit contains various cataplasm patches, contraseptics and synthskin. A character that has a medikit at hand when using the [Medicae](../skills/medicae-skill.md) skill gains a +20 bonus to their test. Medikits also come with 6 doses of stimm, which must be replaced separately when used.
 
 _Source: DH1 Core Rulebook, p. 149_
 
 #### Rogue Trader
 
-This is vital bit of equipment for any medic. A typical medikit contains various cataplasm patches, contraseptics, and synthetic skin applicators. A character who has a medikit at hand when using the Medicae skill gains a +20 bonus to their Test.
+This is vital bit of equipment for any medic. A typical medikit contains various cataplasm patches, contraseptics, and synthetic skin applicators. A character who has a medikit at hand when using the [Medicae](../skills/medicae-skill.md) skill gains a +20 bonus to their Test.
 
 _Source: RT Core Rulebook, p. 143_
 
 #### Black Crusade
 
-Small, compact, and reliable, medi-kits are an essential part of anyone operating outside of Imperial society or away from easy access to medicae support. Each has a diagnostic cogitator complete with bio-scanner and probes, along with chemicals, drugs, and other means to treat a variety of injuries and ailments and will grant a +20 to those using it in conjunction with the Medicae Skill. Advanced models include such items as tox wands, synth-skin applicators, and other aids usually available only to the wealthiest of the Imperial elite. These gain the +20 bonus even if not possessing the Medicae Skill, but weight +3 kg and are Rare instead of Common.
+Small, compact, and reliable, medi-kits are an essential part of anyone operating outside of Imperial society or away from easy access to medicae support. Each has a diagnostic cogitator complete with bio-scanner and probes, along with chemicals, drugs, and other means to treat a variety of injuries and ailments and will grant a +20 to those using it in conjunction with the [Medicae](../skills/medicae-skill.md) Skill. Advanced models include such items as tox wands, synth-skin applicators, and other aids usually available only to the wealthiest of the Imperial elite. These gain the +20 bonus even if not possessing the Medicae Skill, but weight +3 kg and are Rare instead of Common.
 
 _Source: BC Core Rulebook, p. 186_
 
 #### Only War
 
-Small, compact, and reliable, medi-kits are essential gear for every Imperial Guard Squad. Each has a diagnostic cogitator complete with bio-scanner and probes, along with chemicals, drugs, and other means to treat a variety of injuries and ailments and grant a +20 to those using it in conjunction with the Medicae Skill. Advanced models include such items as tox wands, synth-skin applicators, and other aids usually available only to the wealthiest of the Imperial elite. These grant the +20 bonus to the Medicae Test even if the user does not possess the Medicae Skill, but weight an extra 3 kg and are Rare instead of Common.
+Small, compact, and reliable, medi-kits are essential gear for every Imperial Guard Squad. Each has a diagnostic cogitator complete with bio-scanner and probes, along with chemicals, drugs, and other means to treat a variety of injuries and ailments and grant a +20 to those using it in conjunction with the [Medicae](../skills/medicae-skill.md) Skill. Advanced models include such items as tox wands, synth-skin applicators, and other aids usually available only to the wealthiest of the Imperial elite. These grant the +20 bonus to the Medicae Test even if the user does not possess the Medicae Skill, but weight an extra 3 kg and are Rare instead of Common.
 
 _Source: OW Core Rulebook, p. 203_
 
 #### Dark Heresy (2nd ed.)
 
-Medi-kits contain synth-skin patches, antiseptics, self-sealing bandages, pressure tourniquets, and other medical aids. A standard kit grants a +10 bonus to Medicae tests so long as the user possesses the Medicae skill. Advanced versions also contain tox wands, synth-skin spray, diagnostic cogitators, and additional high-quality supplies. These grant a +20 bonus to Medicae tests (whether or not the user possesses the Medicae skill) but weight an extra 3kg and are of Rare Availability instead of Common.
+Medi-kits contain synth-skin patches, antiseptics, self-sealing bandages, pressure tourniquets, and other medical aids. A standard kit grants a +10 bonus to [Medicae](../skills/medicae-skill.md) tests so long as the user possesses the Medicae skill. Advanced versions also contain tox wands, synth-skin spray, diagnostic cogitators, and additional high-quality supplies. These grant a +20 bonus to Medicae tests (whether or not the user possesses the Medicae skill) but weight an extra 3kg and are of Rare Availability instead of Common.
 
 _Source: DH2 Core Rulebook, p. 177_
 
@@ -1983,7 +1983,7 @@ _Source: DH2 Core Rulebook, p. 177_
 
 ### Description
 
-A tome or data-slate containing a thrice-blessed collection of catechisms, castigations, and psalms first assembled by Pius Mefonte in the 4th century M41. These are some of the best-known verses of the Calixian Ministorum, and the work itself—ornamented, gilded, and set with flowing pennons of scripture—is a sign that he who owns it is holy and wellversed in the God-Emperor’s teachings. It grants a +10 bonus to Charm Tests involving religious oratory or inspiration and an Imperial audience.
+A tome or data-slate containing a thrice-blessed collection of catechisms, castigations, and psalms first assembled by Pius Mefonte in the 4th century M41. These are some of the best-known verses of the Calixian Ministorum, and the work itself—ornamented, gilded, and set with flowing pennons of scripture—is a sign that he who owns it is holy and wellversed in the God-Emperor’s teachings. It grants a +10 bonus to [Charm](../skills/charm-skill.md) Tests involving religious oratory or inspiration and an Imperial audience.
 
 _Source: RT Core Rulebook, p. 146_
 
@@ -2120,7 +2120,7 @@ _Source: DH1 The Inquisitor's Handbook, p. 146_
 
 ### Description
 
-When exploring new worlds, a device of this ancient tech-pattern is indispensable— but few have the means or influence to acquire one. After a few seconds of analysing planetary data, a multicompass can display directions, show topographical maps, point out compass bearings, indicate altitude, and much more. Even the Mechanicus Calixis do not fully understand all the capabilities of such a rare and hallowed device. Possessing a multicompass adds a +10 bonus to all Survival and Navigation (Land) Tests.
+When exploring new worlds, a device of this ancient tech-pattern is indispensable— but few have the means or influence to acquire one. After a few seconds of analysing planetary data, a multicompass can display directions, show topographical maps, point out compass bearings, indicate altitude, and much more. Even the Mechanicus Calixis do not fully understand all the capabilities of such a rare and hallowed device. Possessing a multicompass adds a +10 bonus to all [Survival](../skills/survival-skill.md) and [Navigation](../skills/navigation-skill.md) (Land) Tests.
 
 _Source: RT Core Rulebook, p. 147_
 
@@ -2128,7 +2128,7 @@ Same text in: OW Core Rulebook p. 203.
 
 #### Dark Heresy (2nd ed.)
 
-When exploring new worlds, a device of this ancient techpattern is indispensable—but few have the means or influence to acquire one. After a few seconds of analysing planetary data, a multicompass can display directions, show topographical maps, point out compass bearings, indicate altitude, and much more. Possessing a multicompass grants a +20 bonus to all Survival and Navigation (Surface) tests.
+When exploring new worlds, a device of this ancient techpattern is indispensable—but few have the means or influence to acquire one. After a few seconds of analysing planetary data, a multicompass can display directions, show topographical maps, point out compass bearings, indicate altitude, and much more. Possessing a multicompass grants a +20 bonus to all [Survival](../skills/survival-skill.md) and [Navigation](../skills/navigation-skill.md) (Surface) tests.
 
 _Source: DH2 Core Rulebook, p. 178_
 
@@ -2145,7 +2145,7 @@ _Source: DH2 Core Rulebook, p. 178_
 
 ### Description
 
-As it can open most standard Imperial locks, the multikey is not a standard item for most honest Imperial citizens. For the same reason though, they are widely sought after by criminals and other disreputable elements. A character with a multikey gains a +30 bonus to any Security Test when trying to open locks.
+As it can open most standard Imperial locks, the multikey is not a standard item for most honest Imperial citizens. For the same reason though, they are widely sought after by criminals and other disreputable elements. A character with a multikey gains a +30 bonus to any [Security](../skills/security-skill.md) Test when trying to open locks.
 
 _Source: DH1 Core Rulebook, p. 152_
 
@@ -2153,19 +2153,19 @@ Same text in: RT Core Rulebook p. 146; OW Core Rulebook p. 203.
 
 #### Deathwatch
 
-As it can open most standard Imperial locks, a multikey is reason for suspicion in the hands of a common citizen. For organisations like the Deathwatch they are indispensable, as it is considerably faster and quieter to infiltrate the enemy’s fortifications than to blast through them. A character with a multikey gains a +30 bonus to any Security Test when trying to open locks.
+As it can open most standard Imperial locks, a multikey is reason for suspicion in the hands of a common citizen. For organisations like the Deathwatch they are indispensable, as it is considerably faster and quieter to infiltrate the enemy’s fortifications than to blast through them. A character with a multikey gains a +30 bonus to any [Security](../skills/security-skill.md) Test when trying to open locks.
 
 _Source: DW Core Rulebook, p. 176_
 
 #### Black Crusade
 
-A multikey is the perfect accompaniment for any Heretic seeking entrance to locked Imperial doors, the better to pry away the secrets hidden behind them. Multikeys can open almost all standard locks, making then illegal for most citizens to possess for understandable reasons and meaning most are carefully hidden away in boot heals or cloak padding. A Heretic using a multikey gains a +20 bonus to any Security Test when trying to open locks. There are no varying Craftsmanships of this item.
+A multikey is the perfect accompaniment for any Heretic seeking entrance to locked Imperial doors, the better to pry away the secrets hidden behind them. Multikeys can open almost all standard locks, making then illegal for most citizens to possess for understandable reasons and meaning most are carefully hidden away in boot heals or cloak padding. A Heretic using a multikey gains a +20 bonus to any [Security](../skills/security-skill.md) Test when trying to open locks. There are no varying Craftsmanships of this item.
 
 _Source: BC Core Rulebook, p. 186_
 
 #### Dark Heresy (2nd ed.)
 
-In the right hands, a multikey can open most standard Imperial locks and is thus is highly suspect for honest citizens to possess. This also makes it very desirable for criminals or those operating outside normal channels. A character with a multikey gains a +30 bonus to any Security test when trying to open locks.
+In the right hands, a multikey can open most standard Imperial locks and is thus is highly suspect for honest citizens to possess. This also makes it very desirable for criminals or those operating outside normal channels. A character with a multikey gains a +30 bonus to any [Security](../skills/security-skill.md) test when trying to open locks.
 
 _Source: DH2 Core Rulebook, p. 178_
 
@@ -2223,7 +2223,7 @@ _No description in source._
 
 ### Description
 
-The planet of origin of these insidious devices is hotly debated, though their commonality among the fringe worlds of the Periphery suggests they are to be found Spinward of the sector. The Nerural Scourge’s first appearance was noted towards the end of the Angevin Crusade when many Imperial Guardsmen were rescued from prison camps and found to have severe psychological problems and, in some cases, physical ailments. Some within the Inquisition believe that these scourges originate with Eldar raiders, though there are equally many who hold to the belief that they are the tools of some more insidious, as yet unknown cult with designs on the sector. Whoever their creators, scourges began to appear among the black markets of the sector in the middle of the last century, their use becoming widespread in well-funded criminal organisations undergoing internal purges or seeking out informants. A Neural Scourge appears as an ornate metal gauntlet with dozens of protruding thin wires that seemingly move of their own accord. When the gauntlet is placed against a subject’s head, these wires begin to burrow into his skull, making their way through eye-sockets, nose, and ears into the subject’s brain. Using a scourge requires a Difficult (–10) Tech-Use Test or a Challenging (+0) Medicae Test. Failure on either of these Tests results in the target suffering 1d5 Wounds regardless of their Toughness bonus. Using the Neural Scourge requires precision and so it may not be employed against a subject who is not controlled or fully restrained. Once activated the Neural Scourge grants a +20 bonus to opposed Interrogation Tests against the subject. However, if the subject wins the Test he take 1d5 points of damage ignoring Toughness. Because of this, it is exceptionally easy to kill a subject while interrogating them under the effects of a Neural Scourge.
+The planet of origin of these insidious devices is hotly debated, though their commonality among the fringe worlds of the Periphery suggests they are to be found Spinward of the sector. The Nerural Scourge’s first appearance was noted towards the end of the Angevin Crusade when many Imperial Guardsmen were rescued from prison camps and found to have severe psychological problems and, in some cases, physical ailments. Some within the Inquisition believe that these scourges originate with Eldar raiders, though there are equally many who hold to the belief that they are the tools of some more insidious, as yet unknown cult with designs on the sector. Whoever their creators, scourges began to appear among the black markets of the sector in the middle of the last century, their use becoming widespread in well-funded criminal organisations undergoing internal purges or seeking out informants. A Neural Scourge appears as an ornate metal gauntlet with dozens of protruding thin wires that seemingly move of their own accord. When the gauntlet is placed against a subject’s head, these wires begin to burrow into his skull, making their way through eye-sockets, nose, and ears into the subject’s brain. Using a scourge requires a Difficult (–10) [Tech-Use](../skills/tech-use-skill.md) Test or a Challenging (+0) [Medicae](../skills/medicae-skill.md) Test. Failure on either of these Tests results in the target suffering 1d5 Wounds regardless of their Toughness bonus. Using the Neural Scourge requires precision and so it may not be employed against a subject who is not controlled or fully restrained. Once activated the Neural Scourge grants a +20 bonus to opposed [Interrogation](../skills/interrogation-skill.md) Tests against the subject. However, if the subject wins the Test he take 1d5 points of damage ignoring Toughness. Because of this, it is exceptionally easy to kill a subject while interrogating them under the effects of a Neural Scourge.
 
 _Source: DH1 Daemon Hunter, p. 76_
 
@@ -2266,7 +2266,7 @@ _Source: DH2 Core Rulebook, p. 178_
 
 ### Description
 
-Used by certain Cold Traders to secretly transport small quantities of material, occlusive vaults are created from advanced and arcane technology and are extraordinarily rare. Normally taking the form of a large heavily-armoured chest, an occlusive vault conceals its true contents behind sophisticated holo-blinds and force barriers, projecting the appearance of false contents, controlled by a micro-cogitator. While not entirely flawless, the false imagery projected by an occlusive vault is good enough to deter most searches. Any character searching for items concealed within an occlusive vault suffers a –40 penalty on the Search Test. [Best Craftsmanship](../qualities/craftsmanship.md) versions impose a –50 penalty, while Poor Craftsmanship versions only impose a –30 penalty.
+Used by certain Cold Traders to secretly transport small quantities of material, occlusive vaults are created from advanced and arcane technology and are extraordinarily rare. Normally taking the form of a large heavily-armoured chest, an occlusive vault conceals its true contents behind sophisticated holo-blinds and force barriers, projecting the appearance of false contents, controlled by a micro-cogitator. While not entirely flawless, the false imagery projected by an occlusive vault is good enough to deter most searches. Any character searching for items concealed within an occlusive vault suffers a –40 penalty on the [Search](../skills/search-skill.md) Test. [Best Craftsmanship](../qualities/craftsmanship.md) versions impose a –50 penalty, while Poor Craftsmanship versions only impose a –30 penalty.
 
 _Source: RT Hostile Acquisitions, p. 67_
 
@@ -2278,7 +2278,7 @@ _Source: RT Hostile Acquisitions, p. 67_
 
 ### Description
 
-A pulsa-mine is a large, bulky device that the Orks consider ‘kunning’, using it to disrupt enemy movements long enough for them to spring their ambush. The spherical device looks something like a primitive naval mine, complete with spiky protrusions. Rather than acting as triggers for the device, these protrusions are transmitter arrays for the powerful force field emitter of unfathomable design nestled within. When triggered, the field activates, sending pulses of force radiating erratically out from the mine, knocking down personnel and unsecured objects and overturning vehicles. When triggered, a pulsa-mine initially detonates much like a grenade, affecting anyone within the blast radius as its force bubble expands outwards. However, unlike a grenade the pulsa-mine does not stop there, continuing to pulse every d10 Rounds as though triggered afresh each time. The detonation of a Pulsa-Mine inflicts 1d10 Energy Damage with the [Blast](../qualities/blast-quality.md) (10) and [Unstable](../qualities/unstable-quality.md) Qualities. Each time it pulses, roll d100—on a 91 or more, the pulsa-mine stops abruptly. Each time Damage is rolled, roll for the unstable property as normal—should a 1 be rolled, the Damage of the pulsa-mine is permanently reduced by half, as it gradually loses power. A second roll of a 1 indicates that the mine has lost power and ceases to function. Anybody caught within the blast radius must make an Agility Test or be knocked to the ground. Drivers or pilots of vehicles within the radius must make a Drive or Pilot Test or lose control of their vehicle.
+A pulsa-mine is a large, bulky device that the Orks consider ‘kunning’, using it to disrupt enemy movements long enough for them to spring their ambush. The spherical device looks something like a primitive naval mine, complete with spiky protrusions. Rather than acting as triggers for the device, these protrusions are transmitter arrays for the powerful force field emitter of unfathomable design nestled within. When triggered, the field activates, sending pulses of force radiating erratically out from the mine, knocking down personnel and unsecured objects and overturning vehicles. When triggered, a pulsa-mine initially detonates much like a grenade, affecting anyone within the blast radius as its force bubble expands outwards. However, unlike a grenade the pulsa-mine does not stop there, continuing to pulse every d10 Rounds as though triggered afresh each time. The detonation of a Pulsa-Mine inflicts 1d10 Energy Damage with the [Blast](../qualities/blast-quality.md) (10) and [Unstable](../qualities/unstable-quality.md) Qualities. Each time it pulses, roll d100—on a 91 or more, the pulsa-mine stops abruptly. Each time Damage is rolled, roll for the unstable property as normal—should a 1 be rolled, the Damage of the pulsa-mine is permanently reduced by half, as it gradually loses power. A second roll of a 1 indicates that the mine has lost power and ceases to function. Anybody caught within the blast radius must make an Agility Test or be knocked to the ground. Drivers or pilots of vehicles within the radius must make a [Drive](../skills/drive-skill.md) or [Pilot](../skills/pilot-skill.md) Test or lose control of their vehicle.
 
 _Source: DH1 The Radical's Handbook, p. 203_
 
@@ -2302,7 +2302,7 @@ _Source: RT Into the Storm, p. 138 (described under “Perimeter Defence System�
 
 ### Description
 
-Though indeed primitive, in skilled hands it can operate as effectively as any advanced medikit. Filled with basics such as needles, scalpels, bandages, antiseptics, gauze, pain-killers, synthetic flesh spray, wound glue, and more, it is ideal for most minor wounds suffered in combat. A Physik Kit grants +10 when using the Medicae skill for first-aid treatment. [Best Craftsmanship](../qualities/craftsmanship.md) versions grant +20 instead.
+Though indeed primitive, in skilled hands it can operate as effectively as any advanced medikit. Filled with basics such as needles, scalpels, bandages, antiseptics, gauze, pain-killers, synthetic flesh spray, wound glue, and more, it is ideal for most minor wounds suffered in combat. A Physik Kit grants +10 when using the [Medicae](../skills/medicae-skill.md) skill for first-aid treatment. [Best Craftsmanship](../qualities/craftsmanship.md) versions grant +20 instead.
 
 _Source: RT Into the Storm, p. 138_
 
@@ -2385,7 +2385,7 @@ _Source: RT Into the Storm, p. 138_
 
 ### Description
 
-Spending time in xeno environments means that sooner or later one will have to sample the “local” cuisine, which may not resemble anything one is used to. Indeed, some travellers try to opt for a plant or creature that has a “familiar” appearance, but this is no less dangerous—for the assumption that a given thing must be safe to eat based on resemblance is a foolhardy one. Enter the poi-savant. A hand-held cogitation device, the poi-savant measures various levels of bio-chemicals and searches for signs of a diverse number of dangerous toxins in any substance that it is used to analyse. Any substance the poi-savant clears as “edible” is safe for human consumption, though not necessarily appetizing. Originally developed on Malfi, where the noble houses even now use them at every meal, poi-savants tend to be remarkably accurate devices as they have had well over a thousand years of field-testing. Indeed, many Malfian nobles make a point of commissioning their own personally tailored poi-savant, generally by miniaturizing them into elegant wands or ornate rings that they can simply pass over their meals without appearing unduly concerned (or rude). Personal poi-savants must be updated regularly as new toxins are identified, leading to an ongoing race between their cogitators and the cunning of the countless assassins who constantly seek out new poisons in the hope that they will thwart their target’s poi-savant. Poi-savants were specifically designed to be easy to use; their operator need only make a Routine (+20) Tech-Use Test to employ them correctly. A failed Test gives inconclusive readings, while a failure by three or more degrees indicates that a blameless substance is toxic or vice versa (GM decision).
+Spending time in xeno environments means that sooner or later one will have to sample the “local” cuisine, which may not resemble anything one is used to. Indeed, some travellers try to opt for a plant or creature that has a “familiar” appearance, but this is no less dangerous—for the assumption that a given thing must be safe to eat based on resemblance is a foolhardy one. Enter the poi-savant. A hand-held cogitation device, the poi-savant measures various levels of bio-chemicals and searches for signs of a diverse number of dangerous toxins in any substance that it is used to analyse. Any substance the poi-savant clears as “edible” is safe for human consumption, though not necessarily appetizing. Originally developed on Malfi, where the noble houses even now use them at every meal, poi-savants tend to be remarkably accurate devices as they have had well over a thousand years of field-testing. Indeed, many Malfian nobles make a point of commissioning their own personally tailored poi-savant, generally by miniaturizing them into elegant wands or ornate rings that they can simply pass over their meals without appearing unduly concerned (or rude). Personal poi-savants must be updated regularly as new toxins are identified, leading to an ongoing race between their cogitators and the cunning of the countless assassins who constantly seek out new poisons in the hope that they will thwart their target’s poi-savant. Poi-savants were specifically designed to be easy to use; their operator need only make a Routine (+20) [Tech-Use](../skills/tech-use-skill.md) Test to employ them correctly. A failed Test gives inconclusive readings, while a failure by three or more degrees indicates that a blameless substance is toxic or vice versa (GM decision).
 
 _Source: DH1 The Inquisitor's Handbook, p. 154_
 
@@ -2397,7 +2397,7 @@ _Source: DH1 The Inquisitor's Handbook, p. 154_
 
 ### Description
 
-Many still refuse to believe these featureless flat planks exist. Power Boards are very much real, most older than many a starship but still gleaming and unmarked. Each allows the user to glide through the air, using anti-grav engines of unknown design. Internal power cells recharge slowly after use, but each charge can last hours depending on the speed and distance desired. Users operate a board with their own body orientation, and most affix footholds to prevent falls. Most users also decorate their boards with bold and colourful patterns and sayings, the better to advertise their reckless nature, as riding a board well is truly the mark of a skilful individual. A Power Board grants the user the Flyer (15) Trait, but any user must have the Pilot (Personal) Skill to use one.
+Many still refuse to believe these featureless flat planks exist. Power Boards are very much real, most older than many a starship but still gleaming and unmarked. Each allows the user to glide through the air, using anti-grav engines of unknown design. Internal power cells recharge slowly after use, but each charge can last hours depending on the speed and distance desired. Users operate a board with their own body orientation, and most affix footholds to prevent falls. Most users also decorate their boards with bold and colourful patterns and sayings, the better to advertise their reckless nature, as riding a board well is truly the mark of a skilful individual. A Power Board grants the user the Flyer (15) Trait, but any user must have the [Pilot](../skills/pilot-skill.md) (Personal) Skill to use one.
 
 _Source: RT Into the Storm, p. 138_
 
@@ -2421,7 +2421,7 @@ _Source: DH1 The Radical's Handbook, p. 194_
 
 ### Description
 
-The services of Navigators are not easily or cheaply secured, and many pirate vessels plying the warp beyond the Koronus Passage cannot obtain such rare and valuable individuals to guide their ships through the warp. While most warp-capable vessels are able to make short hops through the Immaterium, covering four or five light-years at a time along stable routes, some pirates and smugglers desire the means to travel farther and along the more dangerous routes to better elude those who hunt them. A prognosticator is a forbidden device using minor examples of blasphemous maletek to more accurately map and predict the tides and flows of the warp than conventional cogitators can, though not as precisely as a Navigator. Nobody knows for certain where they were created, although some suspect hereteks on Iniquity. Others whisper stories about a forgotten civilisation based on sorcery that exists within the heart of the Great Warp Storms of the Halo Margins, but few give this nonsense any credence. A character using a prognosticator can attempt Psyniscience and Navigation (Warp) Tests untrained in regards to navigating the warp, and may attempt to do so as if a Navigator, but they must pass a Challenging (+0) Willpower Test or gain 1d5 Insanity Points from brief glimpses of the Immaterium. Characters who already possess those skills gain no additional benefit.
+The services of Navigators are not easily or cheaply secured, and many pirate vessels plying the warp beyond the Koronus Passage cannot obtain such rare and valuable individuals to guide their ships through the warp. While most warp-capable vessels are able to make short hops through the Immaterium, covering four or five light-years at a time along stable routes, some pirates and smugglers desire the means to travel farther and along the more dangerous routes to better elude those who hunt them. A prognosticator is a forbidden device using minor examples of blasphemous maletek to more accurately map and predict the tides and flows of the warp than conventional cogitators can, though not as precisely as a Navigator. Nobody knows for certain where they were created, although some suspect hereteks on Iniquity. Others whisper stories about a forgotten civilisation based on sorcery that exists within the heart of the Great Warp Storms of the Halo Margins, but few give this nonsense any credence. A character using a prognosticator can attempt [Psyniscience](../skills/psyniscience-skill.md) and [Navigation](../skills/navigation-skill.md) (Warp) Tests untrained in regards to navigating the warp, and may attempt to do so as if a Navigator, but they must pass a Challenging (+0) Willpower Test or gain 1d5 Insanity Points from brief glimpses of the Immaterium. Characters who already possess those skills gain no additional benefit.
 
 _Source: RT Hostile Acquisitions, p. 67_
 
@@ -2464,19 +2464,19 @@ _Source: BC Core Rulebook, p. 187_
 
 ### Description
 
-Pyskers often use devices to help them focus their powers. A psy-focus could be sacred bones, carved wytch staves, blessed icons or crystals. When a Psyker with a Psy-focus makes an Invocation Test (see Chapter III: Skills, page 103) he gains a +10 bonus.
+Pyskers often use devices to help them focus their powers. A psy-focus could be sacred bones, carved wytch staves, blessed icons or crystals. When a Psyker with a Psy-focus makes an [Invocation](../skills/invocation-skill.md) Test (see Chapter III: Skills, page 103) he gains a +10 bonus.
 
 _Source: DH1 Core Rulebook, p. 152_
 
 #### Rogue Trader
 
-Pyskers often use devices to help them focus their powers. A psy-focus could be a sacred bone, carved wytch stave, blessed icon, or a chain of crystals. When a Psyker with a Psy-focus makes an Invocation Skill Test (see Chapter III: Skills, page 83) he gains a +10 bonus.
+Pyskers often use devices to help them focus their powers. A psy-focus could be a sacred bone, carved wytch stave, blessed icon, or a chain of crystals. When a Psyker with a Psy-focus makes an [Invocation](../skills/invocation-skill.md) Skill Test (see Chapter III: Skills, page 83) he gains a +10 bonus.
 
 _Source: RT Core Rulebook, p. 147_
 
 #### Deathwatch
 
-Psykers and Librarians often use these items to help them focus their powers. A psy-focus could be a book of meditations, a blessed icon, or a carved witch stave from the Battle-Brother’s homeworld. When a psyker with a Psy-focus makes an Invocation Skill Test (see Chapter III: Skills, page 99) he gains a +10 bonus.
+Psykers and Librarians often use these items to help them focus their powers. A psy-focus could be a book of meditations, a blessed icon, or a carved witch stave from the Battle-Brother’s homeworld. When a psyker with a Psy-focus makes an [Invocation](../skills/invocation-skill.md) Skill Test (see Chapter III: Skills, page 99) he gains a +10 bonus.
 
 _Source: DW Core Rulebook, p. 176_
 
@@ -2506,7 +2506,7 @@ _Source: DH2 Core Rulebook, p. 178_
 
 ### Description
 
-Sometimes referred to as aetherscopes, these are a particular form of scanner designed to monitor disturbances in the empyrean and detect and analyse psychic energies. These sophisticated and tricky devices are used extensively by adepts and savants attached to the Holy Ordos, although very similar scanners are actually used as a common part of the engineering equipment of major starships to monitor the status of the ship’s Geller field and its generators. The Tech Use skill is required to be able use one of these scanners. Awareness Tests taken in conjunction with the device enable the user to determine the presence and relative strength of psychic force, Daemons, the lingering effects of warp disturbances and the like. Psy-trackers are somewhat temperamental devices with an operating range of no more than a few hundred metres (although they might register very powerful spikes and signals from far beyond that). They are also easily clouded and confused by powerful energy fields and psychic “background noise”.
+Sometimes referred to as aetherscopes, these are a particular form of scanner designed to monitor disturbances in the empyrean and detect and analyse psychic energies. These sophisticated and tricky devices are used extensively by adepts and savants attached to the Holy Ordos, although very similar scanners are actually used as a common part of the engineering equipment of major starships to monitor the status of the ship’s Geller field and its generators. The [Tech Use](../skills/tech-use-skill.md) skill is required to be able use one of these scanners. [Awareness](../skills/awareness-skill.md) Tests taken in conjunction with the device enable the user to determine the presence and relative strength of psychic force, Daemons, the lingering effects of warp disturbances and the like. Psy-trackers are somewhat temperamental devices with an operating range of no more than a few hundred metres (although they might register very powerful spikes and signals from far beyond that). They are also easily clouded and confused by powerful energy fields and psychic “background noise”.
 
 _Source: DH1 The Inquisitor's Handbook, p. 192_
 
@@ -2581,13 +2581,13 @@ _Source: DH1 Daemon Hunter, p. 76_
 
 ### Description
 
-Commonly called witch-glasses, a Psyocculum grants the wearer a measure of sight into the Immaterium. A Challenging (+10) Awareness Test reveals any psychic individuals or manifested Warp-creatures within the area to the wearer, highlighting them in a corona of white light. Following a successful Test, the wearer has the Dark Sight trait for the purpose of perceiving psykers and gains a +10 bonus to Ballistic Skill Tests when firing single shots at the revealed psyker or Warp-creature. Any other sight-based Awareness Tests made while using a psyocculum suffer a –20 penalty due to the distorted images and traces of the Warp perceived by the wearer. Using a Psyocculum for more than a minute causes the wearer to gain one level of Fatigue and they may not remove this fatigue or otherwise rest while it is worn.
+Commonly called witch-glasses, a Psyocculum grants the wearer a measure of sight into the Immaterium. A Challenging (+10) [Awareness](../skills/awareness-skill.md) Test reveals any psychic individuals or manifested Warp-creatures within the area to the wearer, highlighting them in a corona of white light. Following a successful Test, the wearer has the Dark Sight trait for the purpose of perceiving psykers and gains a +10 bonus to Ballistic Skill Tests when firing single shots at the revealed psyker or Warp-creature. Any other sight-based Awareness Tests made while using a psyocculum suffer a –20 penalty due to the distorted images and traces of the Warp perceived by the wearer. Using a Psyocculum for more than a minute causes the wearer to gain one level of Fatigue and they may not remove this fatigue or otherwise rest while it is worn.
 
 _Source: DH1 Daemon Hunter, p. 76_
 
 #### Dark Heresy (1st ed.)
 
-A form of photo-visor, psyocculum are designed to enhance the emanations made by pyskers into a visual form. They allow the wearer to detect psykers (and only psykers) as if the user had the Psyniscience Skill with a bonus of +20. Use of the psyocculum requires a Full Action.
+A form of photo-visor, psyocculum are designed to enhance the emanations made by pyskers into a visual form. They allow the wearer to detect psykers (and only psykers) as if the user had the [Psyniscience](../skills/psyniscience-skill.md) Skill with a bonus of +20. Use of the psyocculum requires a Full Action.
 
 _Source: DH1 Blood of Martyrs, p. 121_
 
@@ -2599,7 +2599,7 @@ _Source: RT Faith and Coin, p. 93_
 
 #### Dark Heresy (2nd ed.)
 
-An arcane assemblage of strange lenses and scarcely-understood ætheric scryers, a psyocculum tracks the Warp signatures of psykers and Daemons alike. Although cumbersome to wear and draining to use, the device leaves those infused with Warp power no place to hide as they become highlighted in a corona of white light. As a Half Action, the wearer may make a Challenging (+10) Awareness test to detect psykers and characters with the Daemonic trait without the need for normal lighting until the end of the encounter. While these targets are illuminated in this way, the wearer gains a +10 bonus to his Ballistic Skill tests against them. The psyocculum distorts standard vision, however, imposing a –20 penalty to all other sight-based tests made while it is used. It also cannot be used at the same time as another piece of headgear, such as a helmet, and requires a Half Action to both put on or take off. Using a psyocculum causes the wearer to gain one level of Fatigue for every 5 minutes of operation beyond the first minute.
+An arcane assemblage of strange lenses and scarcely-understood ætheric scryers, a psyocculum tracks the Warp signatures of psykers and Daemons alike. Although cumbersome to wear and draining to use, the device leaves those infused with Warp power no place to hide as they become highlighted in a corona of white light. As a Half Action, the wearer may make a Challenging (+10) [Awareness](../skills/awareness-skill.md) test to detect psykers and characters with the Daemonic trait without the need for normal lighting until the end of the encounter. While these targets are illuminated in this way, the wearer gains a +10 bonus to his Ballistic Skill tests against them. The psyocculum distorts standard vision, however, imposing a –20 penalty to all other sight-based tests made while it is used. It also cannot be used at the same time as another piece of headgear, such as a helmet, and requires a Half Action to both put on or take off. Using a psyocculum causes the wearer to gain one level of Fatigue for every 5 minutes of operation beyond the first minute.
 
 _Source: DH2 Enemies Beyond, p. 48_
 
@@ -2748,7 +2748,7 @@ _Source: DW Rites of Battle, p. 144_
 
 ### Description
 
-A collection treatises, litanies and assorted holy directives, this book provides a +10 bonus to all Common Lore Tests made on the subject of Ecclesiarchy, Heretics, Mutants or the Adepta Sororitas.
+A collection treatises, litanies and assorted holy directives, this book provides a +10 bonus to all [Common Lore](../skills/common-lore-skill.md) Tests made on the subject of Ecclesiarchy, Heretics, Mutants or the Adepta Sororitas.
 
 _Source: DH1 Blood of Martyrs, p. 121_
 
@@ -2798,7 +2798,7 @@ _Source: DH1 Blood of Martyrs, p. 121_
 
 ### Description
 
-Highly dangerous to possess, this mechanism is tech-heresy of the most wondrous kind. When coupled with most sanctified Imperial machine spirits, it will inflict electronic virus-patterns into the datacurrents, disrupting the currents and inducing electronic seizures. The shattered remnants of the machine spirit can be reformatted into a more pliable and useful configuration, with new loyalties and functions. This device requires a Hard (–20) Tech-Use Test, but if successful the machine operated on will give up its secrets and obey commands in the future with only a Simple (+40) Tech-Use Test.
+Highly dangerous to possess, this mechanism is tech-heresy of the most wondrous kind. When coupled with most sanctified Imperial machine spirits, it will inflict electronic virus-patterns into the datacurrents, disrupting the currents and inducing electronic seizures. The shattered remnants of the machine spirit can be reformatted into a more pliable and useful configuration, with new loyalties and functions. This device requires a Hard (–20) [Tech-Use](../skills/tech-use-skill.md) Test, but if successful the machine operated on will give up its secrets and obey commands in the future with only a Simple (+40) Tech-Use Test.
 
 _Source: BC Core Rulebook, p. 187_
 
@@ -2815,7 +2815,7 @@ _Source: BC Core Rulebook, p. 187_
 
 ### Description
 
-Screamers are proximity alarms that detect motion or sound (depending on the model) and alert their users to incoming dangers by setting off a horrendous noise. To use a screamer, you must succeed on a Tech-Use Test. The GM rolls this test in secret so you are not sure of whether or not the device will work properly. Once set, a screamer has a Perception of 75 for the purposes of detecting sounds or motions. If it detects an intruder, it sounds its alarm, which can be heard anywhere out to one kilometre. Doors, walls and other barriers may reduce the alarm’s range.
+Screamers are proximity alarms that detect motion or sound (depending on the model) and alert their users to incoming dangers by setting off a horrendous noise. To use a screamer, you must succeed on a [Tech-Use](../skills/tech-use-skill.md) Test. The GM rolls this test in secret so you are not sure of whether or not the device will work properly. Once set, a screamer has a Perception of 75 for the purposes of detecting sounds or motions. If it detects an intruder, it sounds its alarm, which can be heard anywhere out to one kilometre. Doors, walls and other barriers may reduce the alarm’s range.
 
 _Source: DH1 Core Rulebook, p. 152_
 
@@ -2823,7 +2823,7 @@ Same text in: RT Core Rulebook p. 147.
 
 #### Deathwatch
 
-Screamers are proximity alarms that detect motion or sound— depending on the model—and alert their users to incoming dangers by making a horrendous noise. To use a screamer, you must succeed on a Tech-Use Test. The GM rolls this test in secret so you are not sure of whether or not the device will work properly. Once set, a screamer has a Perception of 75 for the purposes of detecting sound or motion. If it detects an intruder, it sounds its alarm, which can be heard anywhere out to 1 kilometre and may also be set to broadcast over a pre-programmed vox channel. Doors, walls, and other barriers may reduce the alarm’s auditory range.
+Screamers are proximity alarms that detect motion or sound— depending on the model—and alert their users to incoming dangers by making a horrendous noise. To use a screamer, you must succeed on a [Tech-Use](../skills/tech-use-skill.md) Test. The GM rolls this test in secret so you are not sure of whether or not the device will work properly. Once set, a screamer has a Perception of 75 for the purposes of detecting sound or motion. If it detects an intruder, it sounds its alarm, which can be heard anywhere out to 1 kilometre and may also be set to broadcast over a pre-programmed vox channel. Doors, walls, and other barriers may reduce the alarm’s auditory range.
 
 _Source: DW Core Rulebook, p. 177_
 
@@ -2835,13 +2835,13 @@ _Source: BC Core Rulebook, p. 187_
 
 #### Only War
 
-These proximity alarms alert their users to incoming dangers by setting off a horrendous noise. To activate, the player must succeed on a Challenging (+0) Tech-Use Test, but the GM rolls this Test in secret; players will not know how well the device is working until later on. Once set, a screamer has a Perception of 75 for the purposes of detecting sounds or motions. If it detects an intruder, it sounds its alarm, which can be heard anywhere out to one kilometre. Doors, walls, and other barriers may reduce the alarm’s range. Simple models ([Poor Craftsmanship](../qualities/craftsmanship.md)) only detect loud noises or fast movements nearby while more advanced models (Good Craftsmanship) can detect specific sound, movement, or even odour ranges and can also have more subtle warning methods (such as screaming only into vox channels).
+These proximity alarms alert their users to incoming dangers by setting off a horrendous noise. To activate, the player must succeed on a Challenging (+0) [Tech-Use](../skills/tech-use-skill.md) Test, but the GM rolls this Test in secret; players will not know how well the device is working until later on. Once set, a screamer has a Perception of 75 for the purposes of detecting sounds or motions. If it detects an intruder, it sounds its alarm, which can be heard anywhere out to one kilometre. Doors, walls, and other barriers may reduce the alarm’s range. Simple models ([Poor Craftsmanship](../qualities/craftsmanship.md)) only detect loud noises or fast movements nearby while more advanced models (Good Craftsmanship) can detect specific sound, movement, or even odour ranges and can also have more subtle warning methods (such as screaming only into vox channels).
 
 _Source: OW Core Rulebook, p. 204_
 
 #### Dark Heresy (2nd ed.)
 
-These proximity alarms set off a piercing wail when they detect intruders. Screamers can detect sound, movement, and even odours. To activate, the player must succeed on a Challenging (+0) Tech-Use test, but the GM rolls this test in secret; players will not know how well the device is working until later on. Once set, a screamer has a Perception of 75 for the purposes of detecting sounds or motions. If it detects an intruder, it sounds its alarm, which can be heard anywhere out to one kilometre. Doors, walls, and other barriers reduce the alarm’s range. [Poor craftsmanship](../qualities/craftsmanship.md) models only detect loud noises or fast movements nearby. Good versions can detect specific sounds, movement, or even odour ranges, and can also have more subtle warning methods (such as screaming only into vox channels).
+These proximity alarms set off a piercing wail when they detect intruders. Screamers can detect sound, movement, and even odours. To activate, the player must succeed on a Challenging (+0) [Tech-Use](../skills/tech-use-skill.md) test, but the GM rolls this test in secret; players will not know how well the device is working until later on. Once set, a screamer has a Perception of 75 for the purposes of detecting sounds or motions. If it detects an intruder, it sounds its alarm, which can be heard anywhere out to one kilometre. Doors, walls, and other barriers reduce the alarm’s range. [Poor craftsmanship](../qualities/craftsmanship.md) models only detect loud noises or fast movements nearby. Good versions can detect specific sounds, movement, or even odour ranges, and can also have more subtle warning methods (such as screaming only into vox channels).
 
 _Source: DH2 Core Rulebook, p. 178_
 
@@ -2853,7 +2853,7 @@ _Source: DH2 Core Rulebook, p. 178_
 
 ### Description
 
-This advanced item is a staple in many medikits. It uses sonic waves that penetrate deep into the flesh to staunch bleeding. Wrapped around a limb, it closes off arteries and can be tuned to stop bleeding without interfering with regular blood flow, thus preventing anoxia and possible loss of the limb. When used to stop blood loss, this device grants a +10 bonus to any Medicae Test. Good and [Best Craftsmanship](../qualities/craftsmanship.md) versions grant a +20 instead.
+This advanced item is a staple in many medikits. It uses sonic waves that penetrate deep into the flesh to staunch bleeding. Wrapped around a limb, it closes off arteries and can be tuned to stop bleeding without interfering with regular blood flow, thus preventing anoxia and possible loss of the limb. When used to stop blood loss, this device grants a +10 bonus to any [Medicae](../skills/medicae-skill.md) Test. Good and [Best Craftsmanship](../qualities/craftsmanship.md) versions grant a +20 instead.
 
 _Source: RT Into the Storm, p. 139_
 
@@ -2865,7 +2865,7 @@ _Source: RT Into the Storm, p. 139_
 
 ### Description
 
-Requirements: Pilot (Jump Pack), Sororitas Power Armour. More streamlined and stylised, this jump pack is based off the same technology as those used by the Space Marines. The design has the added effect of giving the Adepta Sororitas the appearance of avenging angelic hosts. The aggressive use of them by the Sororitas has made that design work tremendously well. Aside from the normal usage, an alternate tactic, seen in the re-consecrating of Pilgrims’ Pause, was as a lateral boost to redeploy Seraphim strike teams while staying behind cover. A Jump Pack Requires the Pilot (Jump Pack) skill to operate effectively. A Seraphim Jump Pack allows for a safe, guided fall from any height, and any number of short jumps. Such jumps allow for the character to double her Base Movement action. She must land by the end of her Turn. Alternatively, the pack can use maximal thrust to duplicate the Flyer (12) trait for up to a minute before the turbines require a minute to cool.
+Requirements: Pilot (Jump Pack), Sororitas Power Armour. More streamlined and stylised, this jump pack is based off the same technology as those used by the Space Marines. The design has the added effect of giving the Adepta Sororitas the appearance of avenging angelic hosts. The aggressive use of them by the Sororitas has made that design work tremendously well. Aside from the normal usage, an alternate tactic, seen in the re-consecrating of Pilgrims’ Pause, was as a lateral boost to redeploy Seraphim strike teams while staying behind cover. A Jump Pack Requires the [Pilot](../skills/pilot-skill.md) (Jump Pack) skill to operate effectively. A Seraphim Jump Pack allows for a safe, guided fall from any height, and any number of short jumps. Such jumps allow for the character to double her Base Movement action. She must land by the end of her Turn. Alternatively, the pack can use maximal thrust to duplicate the Flyer (12) trait for up to a minute before the turbines require a minute to cool.
 
 _Source: DH1 Blood of Martyrs, p. 122_
 
@@ -3011,7 +3011,7 @@ _Source: DH1 The Inquisitor's Handbook, p. 154_
 
 ### Description
 
-Often used by veterans and snipers to defend forward firing positions, and typically deployed in groups, snare mines are simply grenades connected to proximity detonators. Placing a snare mine requires a Routine (+20) Tech-Use Test and requires one grenade (or other explosive). When a creature of Size (3) or larger approaches within a predetermined distance metres of a snare mine, the grenade detonates with its usual effect. The proximity detonator can be adjusted to trigger at a distance of 1, 2, or 3 metres and can be set with a delay from 0 to 5 Rounds. Detecting a planted snare mine (before triggering it) requires a Challenging (+0) Awareness Test with a –10 penalty for every Degree of Success the user scored on his Tech-Use Test to plant it.
+Often used by veterans and snipers to defend forward firing positions, and typically deployed in groups, snare mines are simply grenades connected to proximity detonators. Placing a snare mine requires a Routine (+20) [Tech-Use](../skills/tech-use-skill.md) Test and requires one grenade (or other explosive). When a creature of Size (3) or larger approaches within a predetermined distance metres of a snare mine, the grenade detonates with its usual effect. The proximity detonator can be adjusted to trigger at a distance of 1, 2, or 3 metres and can be set with a delay from 0 to 5 Rounds. Detecting a planted snare mine (before triggering it) requires a Challenging (+0) [Awareness](../skills/awareness-skill.md) Test with a –10 penalty for every Degree of Success the user scored on his Tech-Use Test to plant it.
 
 _Source: OW Hammer of the Emperor, p. 126 (described under “Snare Mine”)_
 
@@ -3092,7 +3092,7 @@ Same text in: OW Core Rulebook p. 204; DH2 Core Rulebook p. 179.
 
 ### Description
 
-The reverse of a screamer, stummers generate sound waves to cancel out ambient sounds and noises made by moving personnel in a small area. A character carrying an active stummer gains a +30 bonus to Silent Move Tests. A stummer typically has enough power for 20 minutes of continuous use before needing to be recharged (taking about one hour).
+The reverse of a screamer, stummers generate sound waves to cancel out ambient sounds and noises made by moving personnel in a small area. A character carrying an active stummer gains a +30 bonus to [Silent Move](../skills/silent-move-skill.md) Tests. A stummer typically has enough power for 20 minutes of continuous use before needing to be recharged (taking about one hour).
 
 _Source: DH1 Core Rulebook, p. 152_
 
@@ -3100,19 +3100,19 @@ Same text in: RT Core Rulebook p. 148; OW Core Rulebook p. 204.
 
 #### Deathwatch
 
-The reverse of a screamer, stummers generate sound waves to cancel out ambient sounds and noises made by moving personnel in a small area. A character carrying an active stummer gains a +30 to Silent Move Tests. The device may also be used as a countermeasure against vox-bugs and other surveillance attempts. A stummer typically has enough power for 20 minutes of continuous use before needing to be recharged, a process that takes about 1 hour.
+The reverse of a screamer, stummers generate sound waves to cancel out ambient sounds and noises made by moving personnel in a small area. A character carrying an active stummer gains a +30 to [Silent Move](../skills/silent-move-skill.md) Tests. The device may also be used as a countermeasure against vox-bugs and other surveillance attempts. A stummer typically has enough power for 20 minutes of continuous use before needing to be recharged, a process that takes about 1 hour.
 
 _Source: DW Core Rulebook, p. 177_
 
 #### Black Crusade
 
-The reverse of a screamer but more advanced, these analyse nearby ambient sound, generate dampening waves to cancel out those same noises. An active stummer grants a +30 bonus to Silent Move Tests for about 20 minutes of continuous use before it needs recharging (taking about one hour).
+The reverse of a screamer but more advanced, these analyse nearby ambient sound, generate dampening waves to cancel out those same noises. An active stummer grants a +30 bonus to [Silent Move](../skills/silent-move-skill.md) Tests for about 20 minutes of continuous use before it needs recharging (taking about one hour).
 
 _Source: BC Core Rulebook, p. 188_
 
 #### Dark Heresy (2nd ed.)
 
-The reverse of a screamer, a stummer blankets sound within 5m through sonic detection and dampening projectors. A character carrying an active stummer gains a +30 bonus to Stealth tests. A stummer typically has enough power for 20 minutes of continuous use before needing to be recharged, a process that takes about one hour.
+The reverse of a screamer, a stummer blankets sound within 5m through sonic detection and dampening projectors. A character carrying an active stummer gains a +30 bonus to [Stealth](../skills/stealth-skill.md) tests. A stummer typically has enough power for 20 minutes of continuous use before needing to be recharged, a process that takes about one hour.
 
 _Source: DH2 Core Rulebook, p. 179_
 
@@ -3136,7 +3136,7 @@ _Source: DW Core Rulebook, p. 177_
 
 ### Description
 
-To coreward of the Adrantis sub-sector lies the unique mining colony world of Soryth, an icy satellite famous for its rare frozen gas deposits. While the miners of Soryth are a hardy lot, the precision required for their work with tools is impossible to achieve with ice-numbed hands. A single spark from a misplaced strike can be fatal (and costly) in the sub-zero gas mines; so thermal gloves are somewhat of a necessity. Thermal gloves are slender but sturdy gauntlets; thin enough to allow for delicate manipulation and lined with an assortment of circuitry that keeps them comfortably warm despite external weather. The power cells are incorporated into thin forearm shields in order to protect them from the elements. The energy in these cells can be used to power-up emergency ports on other equipment and, when doing so, provide a +10 bonus to Tech-Use Tests to restart generators, power up old data-slates and similar tasks. A full discharge from the generator cells can also be used to part-recharge a lasgun or laspstol clip as well, providing 1D5 shots of charge before draining the power cells entirely.
+To coreward of the Adrantis sub-sector lies the unique mining colony world of Soryth, an icy satellite famous for its rare frozen gas deposits. While the miners of Soryth are a hardy lot, the precision required for their work with tools is impossible to achieve with ice-numbed hands. A single spark from a misplaced strike can be fatal (and costly) in the sub-zero gas mines; so thermal gloves are somewhat of a necessity. Thermal gloves are slender but sturdy gauntlets; thin enough to allow for delicate manipulation and lined with an assortment of circuitry that keeps them comfortably warm despite external weather. The power cells are incorporated into thin forearm shields in order to protect them from the elements. The energy in these cells can be used to power-up emergency ports on other equipment and, when doing so, provide a +10 bonus to [Tech-Use](../skills/tech-use-skill.md) Tests to restart generators, power up old data-slates and similar tasks. A full discharge from the generator cells can also be used to part-recharge a lasgun or laspstol clip as well, providing 1D5 shots of charge before draining the power cells entirely.
 
 _Source: DH1 The Inquisitor's Handbook, p. 155_
 
@@ -3148,7 +3148,7 @@ _Source: DH1 The Inquisitor's Handbook, p. 155_
 
 ### Description
 
-Most Imperial servants are sadly recalcitrant when questioned and require persuading to give up information. A skilled questioner will call on his tools in cases such as these, blades of varying sharpness, needles of all sizes, chemicals and drugs, thermal drills, neural probes, and many other items to enhance the dialogue process. A character with a torture kit gains a +20 bonus to all Interrogation Tests.
+Most Imperial servants are sadly recalcitrant when questioned and require persuading to give up information. A skilled questioner will call on his tools in cases such as these, blades of varying sharpness, needles of all sizes, chemicals and drugs, thermal drills, neural probes, and many other items to enhance the dialogue process. A character with a torture kit gains a +20 bonus to all [Interrogation](../skills/interrogation-skill.md) Tests.
 
 _Source: BC Core Rulebook, p. 188_
 
@@ -3160,7 +3160,7 @@ _Source: BC Core Rulebook, p. 188_
 
 ### Description
 
-In the darkest corners of the Adeptus Mechanicus, certain heretek Magos Biologis practice transgenic grafting: the splicing of alien organs and biological matter into human subjects. Such a procedure is not only extremely dangerous, corrupting the mind as well as the spirit, but is also an act of extreme tech-heresy. A Magos Biologis found guilty of such tech-heresy is likely to be executed on the spot or whisked away to a black interrogation chamber for further questioning. Even attempting such a procedure grants the surgeon and the victim 1d10 Insanity Points. The procedure requires a Very Hard (–30) Forbidden Lore (Xenos) Test followed by a Very Hard (–30) Medicae Test. Success on both indicates that the splicing is successful, permanently giving the victim a Trait or Talent possessed by the alien.
+In the darkest corners of the Adeptus Mechanicus, certain heretek Magos Biologis practice transgenic grafting: the splicing of alien organs and biological matter into human subjects. Such a procedure is not only extremely dangerous, corrupting the mind as well as the spirit, but is also an act of extreme tech-heresy. A Magos Biologis found guilty of such tech-heresy is likely to be executed on the spot or whisked away to a black interrogation chamber for further questioning. Even attempting such a procedure grants the surgeon and the victim 1d10 Insanity Points. The procedure requires a Very Hard (–30) [Forbidden Lore](../skills/forbidden-lore-skill.md) (Xenos) Test followed by a Very Hard (–30) [Medicae](../skills/medicae-skill.md) Test. Success on both indicates that the splicing is successful, permanently giving the victim a Trait or Talent possessed by the alien.
 
 _Source: DH1 The Radical's Handbook, p. 204_
 
@@ -3172,7 +3172,7 @@ _Source: DH1 The Radical's Handbook, p. 204_
 
 ### Description
 
-A staple for many air and ground transports, the Ryboth kit is relatively lightweight and transportable (as many crashed pilots will need to quickly remove themselves from their wreckage to safety before enemy troops arrive). Typical kits contain basics such as fishing gear and animal snares, firestarter tabs, flares, compass and signal mirror, water purification tabs, antibiotic and detox pills, insect repellent, sunscreen gel, flextent shelter, limited med kit, exposure cloth depending on the projected travel locations, multitool, disposable handgun, a booklet on survival tips, prayer scrolls, vox hailer, combat blade, and more. Rations included are basic in the extreme but will keep body and soul in the Emperor’s Embrace until rescue can arrive. Ryboth kits grant a +10 bonus to Survival Tests, providing the tools (but not the knowledge) to aid the user in staying alive longer than he would otherwise. Good and [Best Craftsmanship](../qualities/craftsmanship.md) versions grant a +20 instead.
+A staple for many air and ground transports, the Ryboth kit is relatively lightweight and transportable (as many crashed pilots will need to quickly remove themselves from their wreckage to safety before enemy troops arrive). Typical kits contain basics such as fishing gear and animal snares, firestarter tabs, flares, compass and signal mirror, water purification tabs, antibiotic and detox pills, insect repellent, sunscreen gel, flextent shelter, limited med kit, exposure cloth depending on the projected travel locations, multitool, disposable handgun, a booklet on survival tips, prayer scrolls, vox hailer, combat blade, and more. Rations included are basic in the extreme but will keep body and soul in the Emperor’s Embrace until rescue can arrive. Ryboth kits grant a +10 bonus to [Survival](../skills/survival-skill.md) Tests, providing the tools (but not the knowledge) to aid the user in staying alive longer than he would otherwise. Good and [Best Craftsmanship](../qualities/craftsmanship.md) versions grant a +20 instead.
 
 _Source: RT Into the Storm, p. 139 (described under “Ryboth Travel Survival Kit”)_
 
@@ -3216,7 +3216,7 @@ _Source: RT Faith and Coin, p. 102_
 
 ### Description
 
-These blessed and pungent ointments may be used to scribe sacred rituals and litanies of protection onto armour, which grant the bearer a measure of protection against Warp entities and psychic attacks. Inscribing the unguents onto armour takes 10 minutes per location and each location must be warded. A single pot of unguents is enough to grant protection to one armour location. Inscribing the unguents requires a Hard (–20) Scholastic Lore (Occult) or Scholastic Lore (Imperial Creed) Test for each location. Failure means the runes and litanies must be cleaned off and started again. Any character who is warded gains a +20 bonus to Tests to resist Fear from Daemonic entities and +10 to all Willpower Tests to resist psychic powers. Wards last for one month, though their benefits may be removed earlier at the GM’s discretion (if the character is set on fire, doused in water, or other effect that would remove the Unguents of Warding).
+These blessed and pungent ointments may be used to scribe sacred rituals and litanies of protection onto armour, which grant the bearer a measure of protection against Warp entities and psychic attacks. Inscribing the unguents onto armour takes 10 minutes per location and each location must be warded. A single pot of unguents is enough to grant protection to one armour location. Inscribing the unguents requires a Hard (–20) [Scholastic Lore](../skills/scholastic-lore-skill.md) (Occult) or Scholastic Lore (Imperial Creed) Test for each location. Failure means the runes and litanies must be cleaned off and started again. Any character who is warded gains a +20 bonus to Tests to resist Fear from Daemonic entities and +10 to all Willpower Tests to resist psychic powers. Wards last for one month, though their benefits may be removed earlier at the GM’s discretion (if the character is set on fire, doused in water, or other effect that would remove the Unguents of Warding).
 
 _Source: DH1 Daemon Hunter, p. 77_
 
@@ -3234,7 +3234,7 @@ _Source: DH2 Enemies Beyond, p. 46_
 
 ### Description
 
-These are very dangerous to possess in Imperial space, especially in the eyes of the Ministorum’s rabid lapdogs. Though they may take almost any form, each would be immediately recognisable as blasphemous to any loyal citizen, and may bring retribution or welcoming recognition depending on the true loyalty involved. This adds +20 to any Charm Tests to fellow Heretics. If found, it immediately triggers Hatred and Frenzy in any Imperial servants.
+These are very dangerous to possess in Imperial space, especially in the eyes of the Ministorum’s rabid lapdogs. Though they may take almost any form, each would be immediately recognisable as blasphemous to any loyal citizen, and may bring retribution or welcoming recognition depending on the true loyalty involved. This adds +20 to any [Charm](../skills/charm-skill.md) Tests to fellow Heretics. If found, it immediately triggers Hatred and Frenzy in any Imperial servants.
 
 _Source: BC Core Rulebook, p. 188_
 
@@ -3270,7 +3270,7 @@ _Source: RT Core Rulebook, p. 148_
 
 ### Description
 
-Primarily a tool used by Deathwatch Techmarines and Apothecaries, especially those affiliated with the Magos Biologis, this wicked looking device is used mainly to maintain the ranks of Deathwatch servitors. Common in the forges and laboratories of the Techmarines in Watch Fortress Erioch, the vivisection gage is an elbow-length gauntlet composed of tightly interlocking plates of adamantine and ceramite. The hand itself contains augmentation similar to that of a cybernetic hand, and the fingers contain a number of laser cutters, bio-solvents, autoinjectors, shears and flensing instruments. While designed as a medical or scientific device, the vivisection gage can also be used as an extremely efficient interrogation device as well. When used by a Techmarine or Apothecary for the purposes of research or maintaining servitors, the vivsection gage grants the user a +10 bonus to all Medicae Tests. When pressed into service as an interrogation device, it grants the wearer +10 to Interrogation and Intimidation Tests, deals 1d5+5 R damage, and possesses the [Tearing](../qualities/tearing-quality.md) and [Toxic](../qualities/toxic-quality.md) Qualities.
+Primarily a tool used by Deathwatch Techmarines and Apothecaries, especially those affiliated with the Magos Biologis, this wicked looking device is used mainly to maintain the ranks of Deathwatch servitors. Common in the forges and laboratories of the Techmarines in Watch Fortress Erioch, the vivisection gage is an elbow-length gauntlet composed of tightly interlocking plates of adamantine and ceramite. The hand itself contains augmentation similar to that of a cybernetic hand, and the fingers contain a number of laser cutters, bio-solvents, autoinjectors, shears and flensing instruments. While designed as a medical or scientific device, the vivisection gage can also be used as an extremely efficient interrogation device as well. When used by a Techmarine or Apothecary for the purposes of research or maintaining servitors, the vivsection gage grants the user a +10 bonus to all [Medicae](../skills/medicae-skill.md) Tests. When pressed into service as an interrogation device, it grants the wearer +10 to [Interrogation](../skills/interrogation-skill.md) and [Intimidation](../skills/intimidate-skill.md) Tests, deals 1d5+5 R damage, and possesses the [Tearing](../qualities/tearing-quality.md) and [Toxic](../qualities/toxic-quality.md) Qualities.
 
 _Source: DW Rites of Battle, p. 147_
 
@@ -3286,7 +3286,7 @@ _Source: DW Rites of Battle, p. 147_
 
 ### Description
 
-A common tactic of pirates is the use of a lure to entrap prey, conveying the false appearance of something desirable or of interest to the prey. Voidbait is a collective term for these lures, a range of devices that project false signals discernible by unsuspecting vessels. Fraudulent distress hymns, augur readings and even astropathic messages—though the latter requires particularly exotic and blasphemous technology—are all common tricks, easily replicated using the right systems and a suitably cunning heretek. A voidbait device can be set given an hour of work and a Hard (–20) Tech-Use Test, to send out a false signal of the Explorer’s choosing. This can be detected by starship augur systems up to 5 VUs away. It takes a Scrutiny Test, with a –10 penalty for every degree of success on the Tech-Use Test, to determine that the signal is false. More advanced versions (Good and [Best Craftsmanship](../qualities/craftsmanship.md)), crafted using blasphemous technology and scraps of the brains and blood of psykers, can send weak psychic signals, discernible by astropaths and Navigators from nearby star systems. The Tech-Use Test to craft the signal with these devices is Arduous (–40), and takes 1d5+1 hours, and it can be detected using a Psyniscience Test up to ten light years away. The test to determine whether or not the signal is a fake remains the same.
+A common tactic of pirates is the use of a lure to entrap prey, conveying the false appearance of something desirable or of interest to the prey. Voidbait is a collective term for these lures, a range of devices that project false signals discernible by unsuspecting vessels. Fraudulent distress hymns, augur readings and even astropathic messages—though the latter requires particularly exotic and blasphemous technology—are all common tricks, easily replicated using the right systems and a suitably cunning heretek. A voidbait device can be set given an hour of work and a Hard (–20) [Tech-Use](../skills/tech-use-skill.md) Test, to send out a false signal of the Explorer’s choosing. This can be detected by starship augur systems up to 5 VUs away. It takes a [Scrutiny](../skills/scrutiny-skill.md) Test, with a –10 penalty for every degree of success on the Tech-Use Test, to determine that the signal is false. More advanced versions (Good and [Best Craftsmanship](../qualities/craftsmanship.md)), crafted using blasphemous technology and scraps of the brains and blood of psykers, can send weak psychic signals, discernible by astropaths and Navigators from nearby star systems. The Tech-Use Test to craft the signal with these devices is Arduous (–40), and takes 1d5+1 hours, and it can be detected using a [Psyniscience](../skills/psyniscience-skill.md) Test up to ten light years away. The test to determine whether or not the signal is a fake remains the same.
 
 _Source: RT Hostile Acquisitions, p. 67 (described under “Voidbait”)_
 
@@ -3298,7 +3298,7 @@ _Source: RT Hostile Acquisitions, p. 67 (described under “Voidbait”)_
 
 ### Description
 
-A common tactic of pirates is the use of a lure to entrap prey, conveying the false appearance of something desirable or of interest to the prey. Voidbait is a collective term for these lures, a range of devices that project false signals discernible by unsuspecting vessels. Fraudulent distress hymns, augur readings and even astropathic messages—though the latter requires particularly exotic and blasphemous technology—are all common tricks, easily replicated using the right systems and a suitably cunning heretek. A voidbait device can be set given an hour of work and a Hard (–20) Tech-Use Test, to send out a false signal of the Explorer’s choosing. This can be detected by starship augur systems up to 5 VUs away. It takes a Scrutiny Test, with a –10 penalty for every degree of success on the Tech-Use Test, to determine that the signal is false. More advanced versions (Good and [Best Craftsmanship](../qualities/craftsmanship.md)), crafted using blasphemous technology and scraps of the brains and blood of psykers, can send weak psychic signals, discernible by astropaths and Navigators from nearby star systems. The Tech-Use Test to craft the signal with these devices is Arduous (–40), and takes 1d5+1 hours, and it can be detected using a Psyniscience Test up to ten light years away. The test to determine whether or not the signal is a fake remains the same.
+A common tactic of pirates is the use of a lure to entrap prey, conveying the false appearance of something desirable or of interest to the prey. Voidbait is a collective term for these lures, a range of devices that project false signals discernible by unsuspecting vessels. Fraudulent distress hymns, augur readings and even astropathic messages—though the latter requires particularly exotic and blasphemous technology—are all common tricks, easily replicated using the right systems and a suitably cunning heretek. A voidbait device can be set given an hour of work and a Hard (–20) [Tech-Use](../skills/tech-use-skill.md) Test, to send out a false signal of the Explorer’s choosing. This can be detected by starship augur systems up to 5 VUs away. It takes a [Scrutiny](../skills/scrutiny-skill.md) Test, with a –10 penalty for every degree of success on the Tech-Use Test, to determine that the signal is false. More advanced versions (Good and [Best Craftsmanship](../qualities/craftsmanship.md)), crafted using blasphemous technology and scraps of the brains and blood of psykers, can send weak psychic signals, discernible by astropaths and Navigators from nearby star systems. The Tech-Use Test to craft the signal with these devices is Arduous (–40), and takes 1d5+1 hours, and it can be detected using a [Psyniscience](../skills/psyniscience-skill.md) Test up to ten light years away. The test to determine whether or not the signal is a fake remains the same.
 
 _Source: RT Hostile Acquisitions, p. 67 (described under “Voidbait”)_
 
@@ -3315,7 +3315,7 @@ _Source: RT Hostile Acquisitions, p. 67 (described under “Voidbait”)_
 
 ### Description
 
-A vox is a simple communication device that can be used to send signals over great distances, up to and including ships in orbit from a planet’s surface. Using a vox to receive or transmit signals requires a successful Ordinary (+10) Tech-Use Test.
+A vox is a simple communication device that can be used to send signals over great distances, up to and including ships in orbit from a planet’s surface. Using a vox to receive or transmit signals requires a successful Ordinary (+10) [Tech-Use](../skills/tech-use-skill.md) Test.
 
 _Source: DH1 Core Rulebook, p. 152_
 
@@ -3323,7 +3323,7 @@ Same text in: RT Core Rulebook p. 148.
 
 #### Deathwatch
 
-Short-range voxes (like those in power armour) lack the range to coordinate across an entire planet or reach spacecraft in orbit. A vox-caster can be used to send signals over great distances, up to and including ships in orbit from a planet’s surface. Using a vox-caster to receive or transmit signals through interference or other unusual conditions requires a successful Tech-Use Test with a Difficulty commensurate to the adversity of the conditions.
+Short-range voxes (like those in power armour) lack the range to coordinate across an entire planet or reach spacecraft in orbit. A vox-caster can be used to send signals over great distances, up to and including ships in orbit from a planet’s surface. Using a vox-caster to receive or transmit signals through interference or other unusual conditions requires a successful [Tech-Use](../skills/tech-use-skill.md) Test with a Difficulty commensurate to the adversity of the conditions.
 
 _Source: DW Core Rulebook, p. 177_
 
@@ -3353,7 +3353,7 @@ _Source: DH2 Core Rulebook, p. 179_
 
 ### Description
 
-The Witch Cage is an ancient device created on Veneris to control Psykers who would otherwise be killed but who need to be kept alive due to extreme circumstances. This simple iron box is placed over the head of the psyker and restricts both his vision and hearing. Runes inscribed within stop the psyker from effectively using his unholy gifts. In addition the Witch Cage has dozens of rings and spikes so that the psyker is easy to control by slapping the cage or pulling on ropes looped through rings. A psyker wearing a Witch Cage deducts 4 from his effective Psy Rating and takes a -40 penalty to all Invocation Tests and is considered Blind and Deaf.
+The Witch Cage is an ancient device created on Veneris to control Psykers who would otherwise be killed but who need to be kept alive due to extreme circumstances. This simple iron box is placed over the head of the psyker and restricts both his vision and hearing. Runes inscribed within stop the psyker from effectively using his unholy gifts. In addition the Witch Cage has dozens of rings and spikes so that the psyker is easy to control by slapping the cage or pulling on ropes looped through rings. A psyker wearing a Witch Cage deducts 4 from his effective Psy Rating and takes a -40 penalty to all [Invocation](../skills/invocation-skill.md) Tests and is considered Blind and Deaf.
 
 _Source: DH1 Blood of Martyrs, p. 122_
 

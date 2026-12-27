@@ -3,7 +3,7 @@ title: "Rite of Awe"
 slug: rite-of-awe
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-26
 lines: [dh1, rt, dw]
 tags: [talent, line-dh1, line-rt, line-dw]
 sources:
@@ -32,7 +32,7 @@ _Source: DH1 Core Rulebook, p. 122_
 
 ### Dark Heresy (1st ed.) – The Radical's Handbook
 
-Radical Tech-Priests may choose an alternate use of this talent before they begin the liturgy. Instead of the normal effect, you can choose to receive a +10 bonus to your next Command or Intimidate Test on any target(s) within the area of effect.
+Radical Tech-Priests may choose an alternate use of this talent before they begin the liturgy. Instead of the normal effect, you can choose to receive a +10 bonus to your next [Command](../skills/command-skill.md) or [Intimidate](../skills/intimidate-skill.md) Test on any target(s) within the area of effect.
 
 _Source: DH1 The Radical's Handbook, p. 148_
 

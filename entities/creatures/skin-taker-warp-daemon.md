@@ -25,7 +25,7 @@ sources:
 
 **Wounds:** 15
 
-**Skills:** Acrobatics (Ag), Athletics (S), Awareness (Per), Dodge (Ag), Speak Language (any one) (Int)
+**Skills:** [Acrobatics](../skills/acrobatics-skill.md) (Ag), [Athletics](../skills/athletics-skill.md) (S), [Awareness](../skills/awareness-skill.md) (Per), [Dodge](../skills/dodge-skill.md) (Ag), [Speak Language](../skills/speak-language-skill.md) (any one) (Int)
 
 **Talents:** [Assassin Strike](../talents/assassin-strike.md), [Catfall](../talents/catfall.md), [Heightened Senses](../talents/heightened-senses.md) (all), [Swift Attack](../talents/swift-attack.md)
 
@@ -43,7 +43,7 @@ _Includes Strength Bonus._
 
 ### Special rules
 
-**Chameleon:** The Skin Taker is virtually invisible, usually appearing as little more than a hole in the fabric of reality. All Awareness Tests to discover a Skin Taker suffer a –30 penalty.
+**Chameleon:** The Skin Taker is virtually invisible, usually appearing as little more than a hole in the fabric of reality. All [Awareness](../skills/awareness-skill.md) Tests to discover a Skin Taker suffer a –30 penalty.
 
 **Daemonic Presence:** The Skin Taker’s mere presence is enough to manifest a feeling of being watched and spied upon. All creatures within 20 metres take a –10 Penalty to Willpower Tests.
 

@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 36
 
-**Skills:** Awareness +10, Psyiniscience +20
+**Skills:** [Awareness](../skills/awareness-skill.md) +10, Psyiniscience +20
 
 **Talents:** [Corpus Conversion](../talents/corpus-conversion.md), [Discipline Focus](../talents/discipline-focus.md) (Telekenisis), [Favoured by the Warp](../talents/favoured-by-the-warp.md), [Psy Rating](../talents/psy-rating.md) 4, [Resistance](../talents/resistance.md) (Psychic Powers), [Strong Minded](../talents/strong-minded.md)
 

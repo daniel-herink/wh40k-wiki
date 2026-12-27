@@ -3,7 +3,7 @@ title: "Ucernox"
 slug: ucernox
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [ow]
 tags: [creature, beasts-and-monsters, line-ow]
 sources:
@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 8
 
-**Skills:** Awareness (Per)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per)
 
 **Talents:** [Hardy](../talents/hardy.md), [Iron Jaw](../talents/iron-jaw.md)
 

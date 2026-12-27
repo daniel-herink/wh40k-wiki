@@ -25,7 +25,7 @@ sources:
 
 **Wounds:** 11
 
-**Skills:** Awareness (Per), Common Lore (Imperium) (Int), Interrogation (WP) +10, Scholastic Lore (Judgement) (Int) +10, Scrutiny (Per), Speak Language (Low Gothic) (Int), Forbidden Lore (Inquisition) (Int), Command (Fel), Inquiry (Fel) +10
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Common Lore](../skills/common-lore-skill.md) (Imperium) (Int), [Interrogation](../skills/interrogation-skill.md) (WP) +10, [Scholastic Lore](../skills/scholastic-lore-skill.md) (Judgement) (Int) +10, [Scrutiny](../skills/scrutiny-skill.md) (Per), [Speak Language](../skills/speak-language-skill.md) (Low Gothic) (Int), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Inquisition) (Int), [Command](../skills/command-skill.md) (Fel), [Inquiry](../skills/inquiry-skill.md) (Fel) +10
 
 **Talents:** [Basic Weapon Training](../talents/basic-weapon-training.md) (Las, SP), [Melee Weapon Training](../talents/melee-weapon-training.md) (Primitive), [Pistol Training](../talents/pistol-training.md) (Las, SP), [Iron Discipline](../talents/iron-discipline.md), [Total Recall](../talents/total-recall.md)
 

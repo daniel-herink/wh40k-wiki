@@ -3,7 +3,7 @@ title: "Elysian Drop Troops (OW)"
 slug: elysian-drop-troops-ow
 type: ow-regiment
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [ow]
 tags: [regiment, line-ow]
 sources:
@@ -21,7 +21,7 @@ Only War [regiment](regiments.md). The rules are those of the Elysian 13th “He
 
 **Starting Aptitudes:** Willpower.
 
-**Starting Skills:** Common Lore (Imperial Creed), Common Lore (Imperium), Linguistics (Low Gothic), Operate (Aeronautica).
+**Starting Skills:** [Common Lore](../skills/common-lore-skill.md) (Imperial Creed), [Common Lore](../skills/common-lore-skill.md) (Imperium), [Linguistics](../skills/linguistics-skill.md) (Low Gothic), [Operate](../skills/operate-skill.md) (Aeronautica).
 
 **Starting Talents:** [Catfall](../talents/catfall.md), [Die Hard](../talents/die-hard.md), [Hatred](../talents/hatred.md) (Mutants).
 
@@ -35,7 +35,7 @@ Only War [regiment](regiments.md). The rules are those of the Elysian 13th “He
 
 ### Blessed Ignorance
 
-Elysians know that the proper ways of living are those tried and tested by the generations that have gone before. Horror, pain and death are the just rewards of curiosity, for those who look too deeply into the mysteries of the universe are all too likely to find malefic beings looking back at them. Their wise blindness imposes a –5 penalty on all Forbidden Lore (Int) Tests.
+Elysians know that the proper ways of living are those tried and tested by the generations that have gone before. Horror, pain and death are the just rewards of curiosity, for those who look too deeply into the mysteries of the universe are all too likely to find malefic beings looking back at them. Their wise blindness imposes a –5 penalty on all [Forbidden Lore](../skills/forbidden-lore-skill.md) (Int) Tests.
 
 ### Demolitions Doctrine
 

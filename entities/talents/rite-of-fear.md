@@ -3,7 +3,7 @@ title: "Rite of Fear"
 slug: rite-of-fear
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-26
 lines: [dh1, rt, dw]
 tags: [talent, line-dh1, line-rt, line-dw]
 sources:
@@ -34,7 +34,7 @@ _Source: DH1 Core Rulebook, p. 122_
 
 ### Dark Heresy (1st ed.) – The Radical's Handbook
 
-Before beginning the rite, the Tech-Priest may choose this alternate effect: he receives a +10 bonus to his next Interrogation or Intimidate Test on any individual(s) within the 50m radius.
+Before beginning the rite, the Tech-Priest may choose this alternate effect: he receives a +10 bonus to his next [Interrogation](../skills/interrogation-skill.md) or [Intimidate](../skills/intimidate-skill.md) Test on any individual(s) within the 50m radius.
 
 _Source: DH1 The Radical's Handbook, p. 148_
 

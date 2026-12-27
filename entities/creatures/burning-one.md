@@ -3,7 +3,7 @@ title: "Burning One"
 slug: burning-one
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dh1]
 tags: [creature, daemons-unaligned, line-dh1]
 sources:
@@ -25,7 +25,7 @@ sources:
 
 **Wounds:** 30
 
-**Skills:** Awareness (Per), Decieve (Fel) +20, Forbidden Lore (Cults, Daemonology, Inquisition, Psykers, Sorcery, Warp) (Int), Psyniscience (Per) +10, Secret Tongue (Administratum) (Int) +20, Speak Language (Dreg Chant, Low Gothic, High Gothic) (Int) +20
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), Decieve (Fel) +20, [Forbidden Lore](../skills/forbidden-lore-skill.md) (Cults, Daemonology, Inquisition, Psykers, Sorcery, Warp) (Int), [Psyniscience](../skills/psyniscience-skill.md) (Per) +10, [Secret Tongue](../skills/secret-tongue-skill.md) (Administratum) (Int) +20, [Speak Language](../skills/speak-language-skill.md) (Dreg Chant, Low Gothic, High Gothic) (Int) +20
 
 **Talents:** [Foresight](../talents/foresight.md), [Hard Target](../talents/hard-target.md)
 

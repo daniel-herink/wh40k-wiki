@@ -25,7 +25,7 @@ sources:
 
 **Wounds:** 14
 
-**Skills:** Awareness (Per), Barter (Fel) +10, Carouse (T), Command (Fel), Common Lore (Imperium, Underworld), Deceive (Fel) +10, Dodge (Ag), Evaluate (+10), Intimidate (S) +10, Speak Language (Dreg Cant, Low Gothic) (Int), Trade (Crewman, Merchant) (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Barter](../skills/barter-skill.md) (Fel) +10, [Carouse](../skills/carouse-skill.md) (T), [Command](../skills/command-skill.md) (Fel), [Common Lore](../skills/common-lore-skill.md) (Imperium, Underworld), [Deceive](../skills/deceive-skill.md) (Fel) +10, [Dodge](../skills/dodge-skill.md) (Ag), [Evaluate](../skills/evaluate-skill.md) (+10), [Intimidate](../skills/intimidate-skill.md) (S) +10, [Speak Language](../skills/speak-language-skill.md) (Dreg Cant, Low Gothic) (Int), [Trade](../skills/trade-skill.md) (Crewman, Merchant) (Int)
 
 **Talents:** [Basic Weapon Training](../talents/basic-weapon-training.md) (Las, SP), [Melee Weapon Training](../talents/melee-weapon-training.md) (Primitive), [Pistol Training](../talents/pistol-training.md) (Las, SP), [Nerves of Steel](../talents/nerves-of-steel.md), [Street Fighting](../talents/street-fighting.md)
 

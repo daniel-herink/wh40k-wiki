@@ -33,7 +33,7 @@ sources:
 | Armour | — | — | — | 1 | — | — |
 | Total defence | 5 | 5 | 5 | 6 | 5 | 5 |
 
-**Skills:** Acrobatics (Ag) +10, Intimidate (S) +20
+**Skills:** [Acrobatics](../skills/acrobatics-skill.md) (Ag) +10, [Intimidate](../skills/intimidate-skill.md) (S) +20
 
 **Talents:** [Devastating Assault](../talents/devastating-assault.md)
 

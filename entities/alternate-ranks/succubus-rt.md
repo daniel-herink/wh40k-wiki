@@ -3,7 +3,7 @@ title: "Succubus (RT)"
 slug: succubus-rt
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt]
 tags: [alternate-rank, line-rt, fan-made]
 authority: fan
@@ -33,14 +33,14 @@ Talents and traits introduced here: [Quicksilver Dodge](../talents/quicksilver-d
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Command | 200 | Skill | — |
-| Command +10 | 200 | Skill | Command |
-| Command +20 | 200 | Skill | Command +10 |
-| Sleight of Hand | 200 | Skill | — |
-| Sleight of Hand +10 | 200 | Skill | Sleight of Hand |
-| Sleight of Hand +20 | 200 | Skill | Sleight of Hand +10 |
-| Logic | 200 | Skill | — |
-| Logic +10 | 200 | Skill | Logic |
+| [Command](../skills/command-skill.md) | 200 | Skill | — |
+| [Command](../skills/command-skill.md) +10 | 200 | Skill | Command |
+| [Command](../skills/command-skill.md) +20 | 200 | Skill | Command +10 |
+| [Sleight of Hand](../skills/sleight-of-hand-skill.md) | 200 | Skill | — |
+| [Sleight of Hand](../skills/sleight-of-hand-skill.md) +10 | 200 | Skill | Sleight of Hand |
+| [Sleight of Hand](../skills/sleight-of-hand-skill.md) +20 | 200 | Skill | Sleight of Hand +10 |
+| [Logic](../skills/logic-skill.md) | 200 | Skill | — |
+| [Logic](../skills/logic-skill.md) +10 | 200 | Skill | Logic |
 | [Counter Attack](../talents/counter-attack.md) | 300 | Talent | WS 40 |
 | [Air of Authority](../talents/air-of-authority.md) | 500 | Talent | Fel 30 |
 | [Crushing Blow](../talents/crushing-blow.md) | 500 | Talent | S 40 |

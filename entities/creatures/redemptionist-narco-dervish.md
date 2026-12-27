@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 7
 
-**Skills:** Awareness (Per) +10, Dodge (Ag) +10, Intimidate (S), Search (Per), Speak Low Gothic (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +10, [Dodge](../skills/dodge-skill.md) (Ag) +10, [Intimidate](../skills/intimidate-skill.md) (S), [Search](../skills/search-skill.md) (Per), Speak Low Gothic (Int)
 
 **Talents:** Ambidexterous, [Street Fighting](../talents/street-fighting.md), [Two-Weapon Wielder](../talents/two-weapon-wielder.md) (Melee), Melee Training (Chain, Primitive)
 

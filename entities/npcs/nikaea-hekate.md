@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 15
 
-**Skills:** Awareness (Per), Common Lore (Imperium) (Int), Deceive (Fel) +20, Forbidden Lore (Psykers) +10, Invocation (WP) +20, Literacy (Int), Scholastic Lore (Heraldry, Occult) (Int), Speak Language (Low Gothic, High Gothic)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Common Lore](../skills/common-lore-skill.md) (Imperium) (Int), [Deceive](../skills/deceive-skill.md) (Fel) +20, [Forbidden Lore](../skills/forbidden-lore-skill.md) (Psykers) +10, [Invocation](../skills/invocation-skill.md) (WP) +20, [Literacy](../skills/literacy-skill.md) (Int), [Scholastic Lore](../skills/scholastic-lore-skill.md) (Heraldry, Occult) (Int), [Speak Language](../skills/speak-language-skill.md) (Low Gothic, High Gothic)
 
 **Talents:** [Melee Weapon Training](../talents/melee-weapon-training.md) (Primitive), [Fearless](../talents/fearless.md), [Resistance](../talents/resistance.md) (Psychic Powers), [Psy Rating](../talents/psy-rating.md) 3, [Strong Minded](../talents/strong-minded.md)
 
@@ -38,7 +38,7 @@ sources:
 
 ### Special rules
 
-**Warp Apparition:** Nikaea's substance can be made incorporeal at her whim, allowing her to both fight in combat and allow incoming attacks to pass harmlessly through her. This works like the Dodge skill, except it uses Nikaea's Perception attribute instead of Agility. Nikaea cannot use her perception attribute to dodge weapons with the Sanctified trait.
+**Warp Apparition:** Nikaea's substance can be made incorporeal at her whim, allowing her to both fight in combat and allow incoming attacks to pass harmlessly through her. This works like the [Dodge](../skills/dodge-skill.md) skill, except it uses Nikaea's Perception attribute instead of Agility. Nikaea cannot use her perception attribute to dodge weapons with the Sanctified trait.
 
 _Source: DH1 Apostasy Gambit 1: The Black Sepulchre, p. 38_
 

@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 4
 
-**Skills:** Awareness, Common Lore (Adeptus Mechanicus, Tech) (Int) +10, Forbidden Lore (Adeptus Mechanicus, Archaeotech) (Int), Linguistics (Low Gothic, High Gothic, Techna Lingua) (Int), Logic (Int), Operate (Surface) (Int), Tech-Use (Int) +20
+**Skills:** [Awareness](../skills/awareness-skill.md), [Common Lore](../skills/common-lore-skill.md) (Adeptus Mechanicus, Tech) (Int) +10, [Forbidden Lore](../skills/forbidden-lore-skill.md) (Adeptus Mechanicus, Archaeotech) (Int), [Linguistics](../skills/linguistics-skill.md) (Low Gothic, High Gothic, Techna Lingua) (Int), [Logic](../skills/logic-skill.md) (Int), [Operate](../skills/operate-skill.md) (Surface) (Int), [Tech-Use](../skills/tech-use-skill.md) (Int) +20
 
 **Talents:** [Ambidextrous](../talents/ambidextrous.md), [Binary Chatter](../talents/binary-chatter.md), [Cold Hearted](../talents/cold-hearted.md), [Disturbing Voice](../talents/disturbing-voice.md), [Ferric Summons](../talents/ferric-summons.md), [Luminen Shock](../talents/luminen-shock.md), [Mechadendrite Use](../talents/mechadendrite-use.md) (Utility, Weapon), [Orthoproxy](../talents/orthoproxy.md), [Paranoia](../talents/paranoia.md), [Swift Attack](../talents/swift-attack.md), [Technical Knock](../talents/technical-knock.md)
 

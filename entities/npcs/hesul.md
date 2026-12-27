@@ -25,7 +25,7 @@ sources:
 
 **Wounds:** 19
 
-**Skills:** Awareness (Per), Carouse (T), Climb (S), Common Lore (Underworld) (Int) +20, Common Lore (Imperium) (Int), Command (Fel) +10, Concealment (Ag) +10, Deceive (Fel) +10, Dodge (Ag) +10, Evaluate (Int), Inquiry (Fel), Intimidate (S) +20, Security (Ag), Secret Tongue (Undertow) (Int) +20, Shadowing (Ag), Silent Move (Ag) +10, Speak Language (Low Gothic) (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Carouse](../skills/carouse-skill.md) (T), [Climb](../skills/climb-skill.md) (S), [Common Lore](../skills/common-lore-skill.md) (Underworld) (Int) +20, [Common Lore](../skills/common-lore-skill.md) (Imperium) (Int), [Command](../skills/command-skill.md) (Fel) +10, [Concealment](../skills/concealment-skill.md) (Ag) +10, [Deceive](../skills/deceive-skill.md) (Fel) +10, [Dodge](../skills/dodge-skill.md) (Ag) +10, [Evaluate](../skills/evaluate-skill.md) (Int), [Inquiry](../skills/inquiry-skill.md) (Fel), [Intimidate](../skills/intimidate-skill.md) (S) +20, [Security](../skills/security-skill.md) (Ag), [Secret Tongue](../skills/secret-tongue-skill.md) (Undertow) (Int) +20, [Shadowing](../skills/shadowing-skill.md) (Ag), [Silent Move](../skills/silent-move-skill.md) (Ag) +10, [Speak Language](../skills/speak-language-skill.md) (Low Gothic) (Int)
 
 **Talents:** [Basic Weapon Training](../talents/basic-weapon-training.md) (SP), [Melee Weapon Training](../talents/melee-weapon-training.md) (Basic, Primitive), [Pistol Training](../talents/pistol-training.md) (Las, SP), [Rapid Reaction](../talents/rapid-reaction.md), [Sprint](../talents/sprint.md)
 

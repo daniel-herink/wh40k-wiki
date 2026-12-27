@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 8
 
-**Skills:** Common Lore (Imperium or Outworld) (Int), Speak Language (Low Gothic or local tongue) (Int)
+**Skills:** [Common Lore](../skills/common-lore-skill.md) (Imperium or Outworld) (Int), [Speak Language](../skills/speak-language-skill.md) (Low Gothic or local tongue) (Int)
 
 **Talents:** Literacy if from an advanced world, Survival if from a primitive world, one other skill relevant to daily occupation
 

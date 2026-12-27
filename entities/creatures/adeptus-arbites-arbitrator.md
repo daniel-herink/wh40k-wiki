@@ -30,7 +30,7 @@ sources:
 
 **Armour:** 5 on all locations, total defence 9
 
-**Skills:** Athletics (S), Awareness (Per) +10, Common Lore (Underworld) (Int) +20, Dodge (Ag), Inquiry (Fel) +10, Interrogation (WP) +10, Intimidate (S) +10
+**Skills:** [Athletics](../skills/athletics-skill.md) (S), [Awareness](../skills/awareness-skill.md) (Per) +10, [Common Lore](../skills/common-lore-skill.md) (Underworld) (Int) +20, [Dodge](../skills/dodge-skill.md) (Ag), [Inquiry](../skills/inquiry-skill.md) (Fel) +10, [Interrogation](../skills/interrogation-skill.md) (WP) +10, [Intimidate](../skills/intimidate-skill.md) (S) +10
 
 **Talents:** [Combat Master](../talents/combat-master.md), [Resistance](../talents/resistance.md) (Fear), [True Grit](../talents/true-grit.md)
 

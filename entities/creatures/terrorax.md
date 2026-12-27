@@ -29,7 +29,7 @@ sources:
 
 **Total TB:** 6
 
-**Skills:** Acrobatics (Ag) +10, Awareness (Per) +10, Climb (S) +20, Dodge (Ag), Silent Move (Ag) +20, Tracking (Int)
+**Skills:** [Acrobatics](../skills/acrobatics-skill.md) (Ag) +10, [Awareness](../skills/awareness-skill.md) (Per) +10, [Climb](../skills/climb-skill.md) (S) +20, [Dodge](../skills/dodge-skill.md) (Ag), [Silent Move](../skills/silent-move-skill.md) (Ag) +20, [Tracking](../skills/tracking-skill.md) (Int)
 
 **Talents:** [Heightened Senses](../talents/heightened-senses.md) (Touch), [Sprint](../talents/sprint.md), [Swift Attack](../talents/swift-attack.md)
 

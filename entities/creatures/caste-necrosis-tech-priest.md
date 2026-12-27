@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 13
 
-**Skills:** Awareness (Per), Chem-Use (Int) +10, Common Lore (Machine Cult, Tech) (Int) +10, Logic (Int) +10, Forbidden Lore (Adeptus Mechanicus, Mutants) (Int) +20, Scholastic Lore (Chymistry, Occult) (Int), Speak Language (Low Gothic, High Gothic) (Int), Secret Tongue (Tech) (Int) +10, Tech-Use (Int) +20
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Chem-Use](../skills/chem-use-skill.md) (Int) +10, [Common Lore](../skills/common-lore-skill.md) (Machine Cult, Tech) (Int) +10, [Logic](../skills/logic-skill.md) (Int) +10, [Forbidden Lore](../skills/forbidden-lore-skill.md) (Adeptus Mechanicus, Mutants) (Int) +20, [Scholastic Lore](../skills/scholastic-lore-skill.md) (Chymistry, Occult) (Int), [Speak Language](../skills/speak-language-skill.md) (Low Gothic, High Gothic) (Int), [Secret Tongue](../skills/secret-tongue-skill.md) (Tech) (Int) +10, [Tech-Use](../skills/tech-use-skill.md) (Int) +20
 
 **Talents:** [Binary Chatter](../talents/binary-chatter.md), [Chem Geld](../talents/chem-geld.md), [Disturbing Voice](../talents/disturbing-voice.md), [Electrical Succour](../talents/electrical-succour.md), [Electro Graft Use](../talents/electro-graft-use.md), [Luminen Charge](../talents/luminen-charge.md), [Mechadendrite Use](../talents/mechadendrite-use.md), [Rite of Fear](../talents/rite-of-fear.md)
 

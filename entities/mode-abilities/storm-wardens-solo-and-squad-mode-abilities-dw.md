@@ -3,7 +3,7 @@ title: "Storm Wardens Solo and Squad Mode Abilities (DW)"
 slug: storm-wardens-solo-and-squad-mode-abilities-dw
 type: mode-abilities
 created: 2026-12-23
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dw]
 tags: [solo-mode, squad-mode, chapter, line-dw]
 sources:
@@ -30,7 +30,7 @@ See also: [Storm Wardens Chapter Advances](../alternate-ranks/storm-wardens-chap
 
 Storm Wardens often choose to prove their honour and bravery by facing foes in single combat and duelling to the death. Once per combat as a Free Action, a Battle-Brother of the Storm Wardens Chapter may issue a Thunder’s Call against any single enemy which can both see and hear him (though it need not be able to understand his language). As long as the Battle-Brother takes no Actions other than melee attacks against the target or moving him into melee with the target, and none of his allies attack the target, he gains +10 to Weapon Skill Tests against it. In addition, as long as the Battle-Brother is engaged in melee combat with the target, it suffers –10 to make attacks against anyone but the Storm Warden and must pass a Challenging (+0) Agility Test to move away. This ability lasts until either the target is dead or withdraws from combat (i.e. it retreats and combat ends) or the Battle-Brother withdraws from combat.
 
-**Improvement:** At Rank 3 and above the Battle-Brother’s duelling skills mean that he may re-roll both Parry and Dodge Tests against attacks from the target of his Thunder’s Call. At Rank 5 and above the target’s penalties to attack anyone other than the Storm Warden increase to –20 and the Agility Test to move away becomes Hard (–20). At Rank 7 and above he may issue the Thunder’s Call to a group of foes up to his Rank in number.
+**Improvement:** At Rank 3 and above the Battle-Brother’s duelling skills mean that he may re-roll both [Parry](../skills/parry-skill.md) and [Dodge](../skills/dodge-skill.md) Tests against attacks from the target of his Thunder’s Call. At Rank 5 and above the target’s penalties to attack anyone other than the Storm Warden increase to –20 and the Agility Test to move away becomes Hard (–20). At Rank 7 and above he may issue the Thunder’s Call to a group of foes up to his Rank in number.
 
 _Source: DW Core Rulebook, p. 219_
 
@@ -61,6 +61,6 @@ _Source: DW Core Rulebook, p. 223_
 
 Many Battle-Brothers of the Storm Wardens Chapter favour storm shields and power swords and train to fight side by side with these heavy weapons. The Storm Wardens have adapted this tactic to other forms of melee combat. While this ability is in effect, the Battle-Brother and those in Support Range of him can Parry attacks directed against those by their side (allies within 2 metres). In addition, any time a Battle-Brother benefiting from this ability is struck in melee, he may use his Reaction to make a Standard Attack with a melee weapon back at the creature that attacked him.
 
-**Improvement:** If the Battle-Brother is Rank 5 or more, all those affected by this ability gain a +20 bonus to Parry Tests.
+**Improvement:** If the Battle-Brother is Rank 5 or more, all those affected by this ability gain a +20 bonus to [Parry](../skills/parry-skill.md) Tests.
 
 _Source: DW Core Rulebook, p. 226_

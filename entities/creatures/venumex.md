@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 4
 
-**Skills:** Awareness (Per), Dodge (Ag), Stealth
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Dodge](../skills/dodge-skill.md) (Ag), [Stealth](../skills/stealth-skill.md)
 
 **Talents:** [Hard Target](../talents/hard-target.md), [Resistance](../talents/resistance.md) (Poison)
 

@@ -3,7 +3,7 @@ title: "Industrial/Mining Servitor"
 slug: industrial-mining-servitor
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [creature, servitors-and-servo-skulls, line-dw]
 sources:
@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 20
 
-**Skills:** Awareness (Per) +10, Climb (S)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +10, [Climb](../skills/climb-skill.md) (S)
 
 **Talents:** [Heightened Senses](../talents/heightened-senses.md) (Vision), [Melee Weapon Training](../talents/melee-weapon-training.md) (Primitive), [Thrown Weapon Training](../talents/thrown-weapon-training.md) (Primitive)
 

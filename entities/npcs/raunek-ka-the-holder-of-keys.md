@@ -30,13 +30,13 @@ sources:
 
 **Total TB:** 10
 
-**Skills:** Awareness (Per), Deceive (Fel), Forbidden Lore (Psykers, The Warp), Intimidate (S) +10, Logic (Int) +20, Parry (WS), Tech-Use (Int) +30
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Deceive](../skills/deceive-skill.md) (Fel), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Psykers, The Warp), [Intimidate](../skills/intimidate-skill.md) (S) +10, [Logic](../skills/logic-skill.md) (Int) +20, [Parry](../skills/parry-skill.md) (WS), [Tech-Use](../skills/tech-use-skill.md) (Int) +30
 
 **Talents:** [Luminen Blast](../talents/luminen-blast.md), [Luminen Shock](../talents/luminen-shock.md), [Mimic](../talents/mimic.md), [Resistance](../talents/resistance.md) (Psychic Powers), [Swift Attack](../talents/swift-attack.md)
 
 **Traits:** [From Beyond](../traits/from-beyond.md), [Machine](../traits/machine.md) (10), [Regeneration](../traits/regeneration.md) (7), [Size](../traits/size.md) (5), [Undying](../traits/undying.md), [Unnatural Strength](../traits/unnatural-characteristic.md) (4), [Unnatural Toughness](../traits/unnatural-characteristic.md) (5)
 
-**Gear:** Aetheroscope (grants him the Psyniscience Skill, although all tests are one degree more difficult than for a psyker), Canoptek Locusts, Shadow Ankh. All psykers within 15m of a Voidstave reduce their effective psy rating by one. Against psykers, the Voidstave gains the Hallucinogenic (2) Trait. Respirators do not confer the usual bonus on the Test to resist
+**Gear:** Aetheroscope (grants him the [Psyniscience](../skills/psyniscience-skill.md) Skill, although all tests are one degree more difficult than for a psyker), Canoptek Locusts, Shadow Ankh. All psykers within 15m of a Voidstave reduce their effective psy rating by one. Against psykers, the Voidstave gains the Hallucinogenic (2) Trait. Respirators do not confer the usual bonus on the Test to resist
 
 **Threat Rating:** Elite
 

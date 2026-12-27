@@ -3,7 +3,7 @@ title: "Machinator Array"
 slug: machinator-array
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-26
 lines: [dh1, rt, dw]
 tags: [talent, line-dh1, line-rt, line-dw]
 sources:
@@ -26,7 +26,7 @@ sources:
 
 ## Rules text
 
-The tech-priest’s cyber-mantle and potentia coil have been further upgraded to handle more powerful loads and heavy gear, as well as armour their vital organs against damage and reinforce their limbs to support the extra weight. This has an effect of increasing the Secutor’s size and bulk somewhat and adding to their strength and durability. Increase your Strength and Toughness Characteristics by +10 each and reduce your Agility and Fellowship both by –5. You now also weigh around three times as much as a normal person of your size and you may no longer swim. You also suffer a –10 to Move Silently Tests. Thanks to your additional augmetics any Ballistic Mechadendrite you possess may mount a single Pistol weapon or one-handed Melee weapon rather than the usual compact laser design (you must have the appropriate Talent to use it).
+The tech-priest’s cyber-mantle and potentia coil have been further upgraded to handle more powerful loads and heavy gear, as well as armour their vital organs against damage and reinforce their limbs to support the extra weight. This has an effect of increasing the Secutor’s size and bulk somewhat and adding to their strength and durability. Increase your Strength and Toughness Characteristics by +10 each and reduce your Agility and Fellowship both by –5. You now also weigh around three times as much as a normal person of your size and you may no longer swim. You also suffer a –10 to [Move Silently](../skills/silent-move-skill.md) Tests. Thanks to your additional augmetics any Ballistic Mechadendrite you possess may mount a single Pistol weapon or one-handed Melee weapon rather than the usual compact laser design (you must have the appropriate Talent to use it).
 
 _Source: DH1 The Inquisitor's Handbook, p. 71_
 

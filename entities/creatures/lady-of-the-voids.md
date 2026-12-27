@@ -25,7 +25,7 @@ sources:
 
 **Wounds:** 20
 
-**Skills:** Awareness (Per), Speak Language (Low Gothic)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Speak Language](../skills/speak-language-skill.md) (Low Gothic)
 
 **Talents:** [Melee Weapon Training](../talents/melee-weapon-training.md) (Primitive)
 
@@ -65,7 +65,7 @@ For those who fall under the sway of the Lady of the Void’s enrapturing song, 
 
 **Characteristics:** Increase Strength and Toughness by +5.
 
-**Skills:** Awareness (Per).
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per).
 
 **Talents:** [Fearless](../talents/fearless.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Unarmed, Primitive).
 

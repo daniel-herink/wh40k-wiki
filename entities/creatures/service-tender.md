@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 25
 
-**Skills:** Awareness (Per), Pilot (Service Tender) +10, Tech-Use (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Pilot](../skills/pilot-skill.md) (Service Tender) +10, [Tech-Use](../skills/tech-use-skill.md) (Int)
 
 **Talents:** [Chem Geld](../talents/chem-geld.md), [Fearless](../talents/fearless.md)
 

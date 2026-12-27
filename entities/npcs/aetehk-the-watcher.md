@@ -30,7 +30,7 @@ sources:
 
 **Total TB:** 11
 
-**Skills:** Awareness (Per), Charm (Fel) +10, Command (Fel) +10, Deceive (Fel) +10, Dodge (Ag), Intimidate (S) +10, Logic (Int) +20, Parry (WS) +10, Tech-Use (Int) +20
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Charm](../skills/charm-skill.md) (Fel) +10, [Command](../skills/command-skill.md) (Fel) +10, [Deceive](../skills/deceive-skill.md) (Fel) +10, [Dodge](../skills/dodge-skill.md) (Ag), [Intimidate](../skills/intimidate-skill.md) (S) +10, [Logic](../skills/logic-skill.md) (Int) +20, [Parry](../skills/parry-skill.md) (WS) +10, [Tech-Use](../skills/tech-use-skill.md) (Int) +20
 
 **Talents:** [Ambidextrous](../talents/ambidextrous.md), [Combat Master](../talents/combat-master.md), [Counter Attack](../talents/counter-attack.md), [Crack Shot](../talents/crack-shot.md), [Crippling Strike](../talents/crippling-strike.md), [Lightning Attack](../talents/lightning-attack.md), [Swift Attack](../talents/swift-attack.md), [Two-Weapon Wielder](../talents/two-weapon-wielder.md) (Melee)
 

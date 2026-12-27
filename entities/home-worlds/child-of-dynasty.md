@@ -3,7 +3,7 @@ title: "Child of Dynasty"
 slug: child-of-dynasty
 type: home-world
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [rt]
 tags: [home-world, line-rt]
 sources:
@@ -27,7 +27,7 @@ See also: [Noble Born](noble-born.md).
 
 **Characteristic Modifiers:** –3 Toughness; +3 Intelligence; –5 Willpower; +5 Fellowship
 
-**Starting Skills:** The Child of Dynasty character begins with Literacy (Int), and Speak (High Gothic) as trained Skills.
+**Starting Skills:** The Child of Dynasty character begins with [Literacy](../skills/literacy-skill.md) (Int), and Speak (High Gothic) as trained Skills.
 
 **Starting Wounds:** The Child of Dynasty doubles his starting Toughness Bonus and adds 1d5 to the result to determine their starting number of Wounds.
 

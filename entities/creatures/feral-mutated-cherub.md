@@ -3,7 +3,7 @@ title: "Feral Mutated Cherub"
 slug: feral-mutated-cherub
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [creature, mutants, line-bc]
 sources:
@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 2
 
-**Skills:** Awareness (Per) +20, Dodge (Ag) +10, Stealth (Ag) +20
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +20, [Dodge](../skills/dodge-skill.md) (Ag) +10, [Stealth](../skills/stealth-skill.md) (Ag) +20
 
 **Talents:** [Lightning Reflexes](../talents/lightning-reflexes.md)
 

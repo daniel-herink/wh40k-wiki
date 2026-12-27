@@ -3,7 +3,7 @@ title: "First Company Veteran (DW)"
 slug: first-company-veteran-dw
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dw]
 tags: [advanced-speciality, line-dw]
 sources:
@@ -46,21 +46,21 @@ The veteran Battle-Brothers of the First Company have a wealth of battlefield ex
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Command | 200 | Skill | — |
-| Command +10 | 300 | Skill | Command |
-| Command +20 | 400 | Skill | Command +10 |
-| Concealment | 400 | Skill | — |
-| Concealment +10 | 500 | Skill | Concealment |
-| Demolition | 200 | Skill | — |
-| Demolition +10 | 300 | Skill | Demolition |
-| Dodge | 200 | Skill | — |
-| Dodge +10 | 300 | Skill | Dodge |
-| Drive (any) | 200 | Skill | — |
-| Drive (any) +10 | 300 | Skill | Drive (any) |
-| Lore: Common (Any) | 200 | Skill | — |
-| Survival | 200 | Skill | — |
-| Survival +10 | 300 | Skill | Survival |
-| Tactics (any) | 400 | Skill | — |
+| [Command](../skills/command-skill.md) | 200 | Skill | — |
+| [Command](../skills/command-skill.md) +10 | 300 | Skill | Command |
+| [Command](../skills/command-skill.md) +20 | 400 | Skill | Command +10 |
+| [Concealment](../skills/concealment-skill.md) | 400 | Skill | — |
+| [Concealment](../skills/concealment-skill.md) +10 | 500 | Skill | Concealment |
+| [Demolition](../skills/demolition-skill.md) | 200 | Skill | — |
+| [Demolition](../skills/demolition-skill.md) +10 | 300 | Skill | Demolition |
+| [Dodge](../skills/dodge-skill.md) | 200 | Skill | — |
+| [Dodge](../skills/dodge-skill.md) +10 | 300 | Skill | Dodge |
+| [Drive](../skills/drive-skill.md) (any) | 200 | Skill | — |
+| [Drive](../skills/drive-skill.md) (any) +10 | 300 | Skill | Drive (any) |
+| [Lore: Common](../skills/common-lore-skill.md) (Any) | 200 | Skill | — |
+| [Survival](../skills/survival-skill.md) | 200 | Skill | — |
+| [Survival](../skills/survival-skill.md) +10 | 300 | Skill | Survival |
+| [Tactics](../skills/tactics-skill.md) (any) | 400 | Skill | — |
 | [Bolter Drill](../talents/bolter-drill.md) | 1200 | Talent | Astartes Weapon Training |
 | [Combat Formation](../talents/combat-formation.md) | 1000 | Talent | Int 40 |
 | [Foresight](../talents/foresight.md) | 600 | Talent | Int 30 |

@@ -60,7 +60,7 @@ sources:
 
 **Skimmer:** See above.
 
-**Precarious Mount:** The passengers of a Raider are often found hanging from the vehicle’s flanks, and even its small deck provides little protection, so that the warriors on board can descend from the craft onto the enemy unhindered. When an enemy makes a Fully Automatic Attack Action against a Raider, every third hit strikes one of the passengers instead of the vehicle itself. However, a passenger may disembark from a Raider as a Free Action by making a Challenging (+0) Acrobatics Test; if the passenger fails this Test, then a moment’s hesitation increases the time taken to disembark to a Half Action.
+**Precarious Mount:** The passengers of a Raider are often found hanging from the vehicle’s flanks, and even its small deck provides little protection, so that the warriors on board can descend from the craft onto the enemy unhindered. When an enemy makes a Fully Automatic Attack Action against a Raider, every third hit strikes one of the passengers instead of the vehicle itself. However, a passenger may disembark from a Raider as a Free Action by making a Challenging (+0) [Acrobatics](../skills/acrobatics-skill.md) Test; if the passenger fails this Test, then a moment’s hesitation increases the time taken to disembark to a Half Action.
 
 ### Description
 

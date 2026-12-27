@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 14
 
-**Skills:** Awareness (Per) +10, Climb (S), Common Lore (Machine Cult, Tech) (Int), Dodge, Search +10 (Per), Speak Language (Low Gothic, Techna–Lingua) (Int), Tech–Use (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +10, [Climb](../skills/climb-skill.md) (S), [Common Lore](../skills/common-lore-skill.md) (Machine Cult, Tech) (Int), [Dodge](../skills/dodge-skill.md), [Search](../skills/search-skill.md) +10 (Per), [Speak Language](../skills/speak-language-skill.md) (Low Gothic, Techna–Lingua) (Int), [Tech–Use](../skills/tech-use-skill.md) (Int)
 
 **Talents:** [Basic Weapon Training](../talents/basic-weapon-training.md) (Universal), [Binary Chatter](../talents/binary-chatter.md), [Bulging Biceps](../talents/bulging-biceps.md), [Chem Geld](../talents/chem-geld.md), [Heavy Weapon Training](../talents/heavy-weapon-training.md) (Choose One: Flame, Las, Launcher, or SP), [Jaded](../talents/jaded.md), [Lightning Reflexes](../talents/lightning-reflexes.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Universal), [Nerves of Steel](../talents/nerves-of-steel.md), [Pistol Weapon Training](../talents/pistol-weapon-training.md) (Universal), [Resistance](../talents/resistance.md) (Heat, Fear)
 

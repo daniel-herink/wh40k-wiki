@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 4
 
-**Skills:** Athletics (S), Awareness (Per), Command (Fel) +20, Common Lore (Imperial Creed, Imperial Guard, Imperium, War) (Int), Dodge (Ag), Linguistics (Low Gothic, Imperial Codes) (Int), Operate (Ground) (Ag), Parry (WS) +10, Scholastic Lore (Tactica Imperialis) (Int) +10, Tech-Use (Int)
+**Skills:** [Athletics](../skills/athletics-skill.md) (S), [Awareness](../skills/awareness-skill.md) (Per), [Command](../skills/command-skill.md) (Fel) +20, [Common Lore](../skills/common-lore-skill.md) (Imperial Creed, Imperial Guard, Imperium, War) (Int), [Dodge](../skills/dodge-skill.md) (Ag), [Linguistics](../skills/linguistics-skill.md) (Low Gothic, Imperial Codes) (Int), [Operate](../skills/operate-skill.md) (Ground) (Ag), [Parry](../skills/parry-skill.md) (WS) +10, [Scholastic Lore](../skills/scholastic-lore-skill.md) (Tactica Imperialis) (Int) +10, [Tech-Use](../skills/tech-use-skill.md) (Int)
 
 **Talents:** [Deadeye Shot](../talents/deadeye-shot.md), [Hatred](../talents/hatred.md) (Mutants), [Nerves of Steel](../talents/nerves-of-steel.md), [Rapid Reload](../talents/rapid-reload.md), [Sharpshooter](../talents/sharpshooter.md), [Sidearm](../talents/sidearm.md), [Two-Weapon Wielder](../talents/two-weapon-wielder.md) (Melee, Ranged)
 

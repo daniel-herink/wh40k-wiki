@@ -25,7 +25,7 @@ sources:
 
 **Wounds:** 25
 
-**Skills:** Awareness +20 (Per), Dodge (Ag), Psyniscience (Per)
+**Skills:** [Awareness](../skills/awareness-skill.md) +20 (Per), [Dodge](../skills/dodge-skill.md) (Ag), [Psyniscience](../skills/psyniscience-skill.md) (Per)
 
 **Talents:** None
 

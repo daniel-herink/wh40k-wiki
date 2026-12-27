@@ -29,7 +29,7 @@ sources:
 
 **Total TB:** 8
 
-**Skills:** Awareness (Per) +20
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +20
 
 **Traits:** [Bestial](../traits/bestial.md), [Daemonic](../traits/daemonic.md) (4), [Deadly Natural Weapons](../traits/deadly-natural-weapons.md) (Warp Blades), [Fear](../traits/fear.md) 2, [Flyer](../traits/flyer.md) (6), [From Beyond](../traits/from-beyond.md), [Warp Instability](../traits/warp-instability.md)
 

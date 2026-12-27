@@ -3,7 +3,7 @@ title: "Footfallen"
 slug: footfallen
 type: home-world
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [rt]
 tags: [home-world, line-rt]
 sources:
@@ -24,7 +24,7 @@ sources:
 
 **Characteristic Modifiers:** –5 Ballistic Skill; –5 Toughness; +5 Agility; +5 Fellowship
 
-**Starting Skills:** Footfallen characters begin with Common Lore (Koronus Expanse) (Int) as a trained Skill.
+**Starting Skills:** Footfallen characters begin with [Common Lore](../skills/common-lore-skill.md) (Koronus Expanse) (Int) as a trained Skill.
 
 **Starting Wounds:** Footfallen characters double their starting Toughness Bonus and add 1d5 to the result to determine their starting Wounds.
 
@@ -32,7 +32,7 @@ sources:
 
 #### Street Knowledge
 
-As a result of their living on the ‘streets,’ the Footfallen suffer a —5 penalty on all Scholastic Lore Tests except those that involve information on the Koronus Expanse (whether or not a given Scholastic Lore Test involves the Koronus expanse is up to the GM).
+As a result of their living on the ‘streets,’ the Footfallen suffer a —5 penalty on all [Scholastic Lore](../skills/scholastic-lore-skill.md) Tests except those that involve information on the Koronus Expanse (whether or not a given Scholastic Lore Test involves the Koronus expanse is up to the GM).
 
 #### Web of Contacts
 

@@ -29,7 +29,7 @@ sources:
 
 **Total TB:** 5
 
-**Skills:** Awareness (Per) +20, Chem-Use (Int) +10, Common Lore (Adeptus Mechanicus, Tech) (Int) +20, Deceive (Fel) +10, Drive (All) (Ag), Forbidden Lore (Adeptus Mechanicus, Heresy) (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +20, [Chem-Use](../skills/chem-use-skill.md) (Int) +10, [Common Lore](../skills/common-lore-skill.md) (Adeptus Mechanicus, Tech) (Int) +20, [Deceive](../skills/deceive-skill.md) (Fel) +10, [Drive](../skills/drive-skill.md) (All) (Ag), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Adeptus Mechanicus, Heresy) (Int)
 
 _Source: RT Twilight Crusade, p. 96_
 

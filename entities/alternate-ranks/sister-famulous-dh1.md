@@ -3,7 +3,7 @@ title: "Sister Famulous (DH1)"
 slug: sister-famulous-dh1
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh1]
 tags: [alternate-rank, line-dh1]
 sources:
@@ -55,19 +55,19 @@ The Order Sabine is a minor Order of the Adepta Sororitas in the Calixis sector,
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Awareness | 100 | Skill | — |
-| Common Lore (Administratum) | 100 | Skill | — |
-| Drive (Ground Vehicle) | 100 | Skill | — |
-| Scholastic Lore (Bureaucracy) | 100 | Skill | — |
-| Scrutiny | 100 | Skill | — |
-| Swim | 100 | Skill | — |
-| Trade (Copyist) | 100 | Skill | — |
+| [Awareness](../skills/awareness-skill.md) | 100 | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) (Administratum) | 100 | Skill | — |
+| [Drive](../skills/drive-skill.md) (Ground Vehicle) | 100 | Skill | — |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Bureaucracy) | 100 | Skill | — |
+| [Scrutiny](../skills/scrutiny-skill.md) | 100 | Skill | — |
+| [Swim](../skills/swim-skill.md) | 100 | Skill | — |
+| [Trade](../skills/trade-skill.md) (Copyist) | 100 | Skill | — |
 | [Basic Weapon Training (SP)](../talents/basic-weapon-training.md) | 100 | Talent | — |
 | [Melee Weapon Training (Primitive)](../talents/melee-weapon-training.md) | 100 | Talent | — |
-| Command | 200 | Skill | — |
-| Evaluate | 200 | Skill | — |
-| Inquiry | 200 | Skill | — |
-| Logic | 200 | Skill | — |
+| [Command](../skills/command-skill.md) | 200 | Skill | — |
+| [Evaluate](../skills/evaluate-skill.md) | 200 | Skill | — |
+| [Inquiry](../skills/inquiry-skill.md) | 200 | Skill | — |
+| [Logic](../skills/logic-skill.md) | 200 | Skill | — |
 | [Decadence](../talents/decadence.md) | 200 | Talent | — |
 | [Faith Talent](../talents/faith-talents.md) | 300 | Talent | Varies |
 | [Total Recall](../talents/total-recall.md) | 300 | Talent | — |

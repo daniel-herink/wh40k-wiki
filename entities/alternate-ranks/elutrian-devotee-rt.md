@@ -3,7 +3,7 @@ title: "Elutrian Devotee (RT)"
 slug: elutrian-devotee-rt
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [rt]
 tags: [alternate-rank, line-rt]
 sources:
@@ -47,18 +47,18 @@ By gazing directly into the mind of a psyker, the Navigator is able to pierce th
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Awareness | 100 | Skill | — |
-| Forbidden Lore (Navigators) +10 | 100 | Skill | Forbidden Lore (Navigators) |
-| Forbidden Lore (Psykers) | 100 | Skill | — |
-| Forbidden Lore (The Warp) +10 | 100 | Skill | Forbidden Lore (The Warp) |
-| Scholastic Lore (Navis Nobilite) | 100 | Skill | — |
+| [Awareness](../skills/awareness-skill.md) | 100 | Skill | — |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Navigators) +10 | 100 | Skill | Forbidden Lore (Navigators) |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Psykers) | 100 | Skill | — |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (The Warp) +10 | 100 | Skill | Forbidden Lore (The Warp) |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Navis Nobilite) | 100 | Skill | — |
 | [Hatred (Daemon)s](../talents/hatred.md) | 100 | Talent | — |
 | [Hatred (Psykers)](../talents/hatred.md) | 100 | Talent | — |
-| Awareness +10 | 200 | Skill | Awareness |
-| Deceive | 200 | Skill | — |
-| Psyniscience +10 | 200 | Skill | Psyniscience |
-| Psyniscience +20 | 200 | Skill | Psyniscience +10 |
-| Scrutiny | 200 | Skill | — |
+| [Awareness](../skills/awareness-skill.md) +10 | 200 | Skill | Awareness |
+| [Deceive](../skills/deceive-skill.md) | 200 | Skill | — |
+| [Psyniscience](../skills/psyniscience-skill.md) +10 | 200 | Skill | Psyniscience |
+| [Psyniscience](../skills/psyniscience-skill.md) +20 | 200 | Skill | Psyniscience +10 |
+| [Scrutiny](../skills/scrutiny-skill.md) | 200 | Skill | — |
 | [Heightened Senses (Choose One)](../talents/heightened-senses.md) | 200 | Talent | — |
 | [Paranoia](../talents/paranoia.md) | 200 | Talent | — |
 | [Dark Soul](../talents/dark-soul.md) | 300 | Talent | — |

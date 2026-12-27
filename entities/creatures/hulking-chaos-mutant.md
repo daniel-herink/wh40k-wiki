@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 7
 
-**Skills:** Athletics (S) +10, Awareness (Per), Dodge (Ag) +10, Intimidate (S) +10
+**Skills:** [Athletics](../skills/athletics-skill.md) (S) +10, [Awareness](../skills/awareness-skill.md) (Per), [Dodge](../skills/dodge-skill.md) (Ag) +10, [Intimidate](../skills/intimidate-skill.md) (S) +10
 
 **Talents:** [Berserk Charge](../talents/berserk-charge.md), [Fearless](../talents/fearless.md), [Frenzy](../talents/frenzy.md), [Furious Assault](../talents/furious-assault.md)
 

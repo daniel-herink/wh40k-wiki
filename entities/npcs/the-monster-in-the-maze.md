@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 40
 
-**Skills:** Awareness (Per), Concealment (Ag), Shadowing (Ag), Survival (Int),
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Concealment](../skills/concealment-skill.md) (Ag), [Shadowing](../skills/shadowing-skill.md) (Ag), [Survival](../skills/survival-skill.md) (Int),
 
 **Talents:** [Berserk Charge](../talents/berserk-charge.md), [Blind Fighting](../talents/blind-fighting.md), [Hatred](../talents/hatred.md) (Overseer Leerus), [Lightning Attack](../talents/lightning-attack.md), [Rapid Reaction](../talents/rapid-reaction.md), [Swift Attack](../talents/swift-attack.md), [Warp Sense](../talents/warp-sense.md)
 
@@ -38,7 +38,7 @@ sources:
 
 ### Special rules
 
-**Shardheart:** Protruding from the centre of the Monster’s chest is the darkly pulsating halo artefact that [Overseer Leerus](../npcs/overseer-leerus.md) plunged into Stahk’s heart, thus creating the beast that is the Monster in the Maze. Any attack that causes Critical Damage to the Monster’s Body has a 20% chance of hitting and instantly destroying the shard (in addition to any other Critical Effect rolled). Alternatively, an Explorer can target the shard with a called shot. Should this happen, the Halo Artefact is instantly destroyed, and the Monster loses the Regeneration, From Beyond and Warp Weapon Traits. In order to notice the shard in the heat of combat an Explorer must pass an Very Hard (-30) Awareness Test. Having passed this, a successful Challenging (+0) Logic Test will reveal that destroying the shard would be a good idea.
+**Shardheart:** Protruding from the centre of the Monster’s chest is the darkly pulsating halo artefact that [Overseer Leerus](../npcs/overseer-leerus.md) plunged into Stahk’s heart, thus creating the beast that is the Monster in the Maze. Any attack that causes Critical Damage to the Monster’s Body has a 20% chance of hitting and instantly destroying the shard (in addition to any other Critical Effect rolled). Alternatively, an Explorer can target the shard with a called shot. Should this happen, the Halo Artefact is instantly destroyed, and the Monster loses the Regeneration, From Beyond and Warp Weapon Traits. In order to notice the shard in the heat of combat an Explorer must pass an Very Hard (-30) [Awareness](../skills/awareness-skill.md) Test. Having passed this, a successful Challenging (+0) [Logic](../skills/logic-skill.md) Test will reveal that destroying the shard would be a good idea.
 
 _Source: RT Edge of the Abyss, p. 144_
 

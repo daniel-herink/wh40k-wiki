@@ -28,7 +28,7 @@ _Source: RT Core Rulebook, p. 57_
 
 ## Starting package
 
-**Starting Skills:** Common Lore (Imperial Creed, Imperium) (Int), Forbidden Lore (Heresy) (Int), Medicae (Int), Scholastic Lore (Imperial Creed) (Int), Speak Language (High Gothic, Low Gothic) (Int).
+**Starting Skills:** [Common Lore](../skills/common-lore-skill.md) (Imperial Creed, Imperium) (Int), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Heresy) (Int), [Medicae](../skills/medicae-skill.md) (Int), [Scholastic Lore](../skills/scholastic-lore-skill.md) (Imperial Creed) (Int), [Speak Language](../skills/speak-language-skill.md) (High Gothic, Low Gothic) (Int).
 
 **Starting Talents:** Basic Weapon Training (Universal), Melee Weapon Training (Universal), Pure Faith, Unshakeable Faith.
 
@@ -64,19 +64,19 @@ Rank 1, 5,000–6,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Awareness | 100 | Skill | — |
-| Charm | 100 | Skill | — |
-| Common Lore (Ecclesiarchy) | 100 | Skill | — |
-| Common Lore (Imperial Creed) | 100 | Skill | — |
-| Common Lore (Imperium) | 100 | Skill | — |
-| Dodge | 100 | Skill | — |
-| Forbidden Lore (Heresy) | 100 | Skill | — |
-| Literacy | 100 | Skill | — |
-| Medicae | 100 | Skill | — |
-| Performer (Choose One) | 100 | Skill | — |
-| Scholastic Lore (Imperial Creed) | 100 | Skill | — |
-| Secret Tongue (Ecclesiarchy) | 100 | Skill | — |
-| Secret Tongue (Rogue Trader) | 100 | Skill | — |
+| [Awareness](../skills/awareness-skill.md) | 100 | Skill | — |
+| [Charm](../skills/charm-skill.md) | 100 | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) (Ecclesiarchy) | 100 | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) (Imperial Creed) | 100 | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) (Imperium) | 100 | Skill | — |
+| [Dodge](../skills/dodge-skill.md) | 100 | Skill | — |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Heresy) | 100 | Skill | — |
+| [Literacy](../skills/literacy-skill.md) | 100 | Skill | — |
+| [Medicae](../skills/medicae-skill.md) | 100 | Skill | — |
+| [Performer](../skills/performer-skill.md) (Choose One) | 100 | Skill | — |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Imperial Creed) | 100 | Skill | — |
+| [Secret Tongue](../skills/secret-tongue-skill.md) (Ecclesiarchy) | 100 | Skill | — |
+| [Secret Tongue](../skills/secret-tongue-skill.md) (Rogue Trader) | 100 | Skill | — |
 | [Melee Weapon Training (Primitive)](../talents/melee-weapon-training.md) | 100 | Talent | — |
 | [Sound Constitution](../talents/sound-constitution.md) | 200 | Talent | — |
 | [Unshakeable Faith](../talents/unshakeable-faith.md) | 200 | Talent | — |
@@ -91,16 +91,16 @@ Rank 2, 7,000–9,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Awareness +10 | 200 | Skill | Awareness |
-| Blather | 200 | Skill | — |
-| Charm +10 | 200 | Skill | Charm |
-| Common Lore (Imperial Creed) +10 | 200 | Skill | Common Lore (Imperial Creed) |
-| Common Lore (Imperium) +10 | 200 | Skill | Common Lore (Imperium) |
-| Deceive | 200 | Skill | — |
-| Dodge +10 | 200 | Skill | Dodge |
-| Forbidden Lore (Heresy) +10 | 200 | Skill | Forbidden Lore (Heresy) |
-| Medicae +10 | 200 | Skill | Medicae |
-| Scholastic Lore (Imperial Creed) +10 | 200 | Skill | Scholastic Lore (Imperial Creed) |
+| [Awareness](../skills/awareness-skill.md) +10 | 200 | Skill | Awareness |
+| [Blather](../skills/blather-skill.md) | 200 | Skill | — |
+| [Charm](../skills/charm-skill.md) +10 | 200 | Skill | Charm |
+| [Common Lore](../skills/common-lore-skill.md) (Imperial Creed) +10 | 200 | Skill | Common Lore (Imperial Creed) |
+| [Common Lore](../skills/common-lore-skill.md) (Imperium) +10 | 200 | Skill | Common Lore (Imperium) |
+| [Deceive](../skills/deceive-skill.md) | 200 | Skill | — |
+| [Dodge](../skills/dodge-skill.md) +10 | 200 | Skill | Dodge |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Heresy) +10 | 200 | Skill | Forbidden Lore (Heresy) |
+| [Medicae](../skills/medicae-skill.md) +10 | 200 | Skill | Medicae |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Imperial Creed) +10 | 200 | Skill | Scholastic Lore (Imperial Creed) |
 | [Armour of Contempt](../talents/armour-of-contempt.md) | 200 | Talent | WP 40 |
 | [Frenzy](../talents/frenzy.md) | 200 | Talent | — |
 | [Hatred (Pirates)](../talents/hatred.md) | 200 | Talent | — |
@@ -118,17 +118,17 @@ Rank 3, 10,000–12,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Awareness +20 | 200 | Skill | Awareness +10 |
-| Blather +10 | 200 | Skill | Blather |
-| Charm +20 | 200 | Skill | Charm +10 |
-| Climb | 200 | Skill | — |
-| Common Lore (Imperial Creed) +20 | 200 | Skill | Common Lore (Imperial Creed) +10 |
-| Common Lore (Imperium) +20 | 200 | Skill | Common Lore (Imperium) +10 |
-| Deceive +10 | 200 | Skill | Deceive |
-| Forbidden Lore (The Inquisition) | 200 | Skill | — |
-| Forbidden Lore (Heresy) +20 | 200 | Skill | Forbidden Lore (Heresy) +10 |
-| Intimidate | 200 | Skill | — |
-| Medicae +20 | 200 | Skill | Medicae +10 |
+| [Awareness](../skills/awareness-skill.md) +20 | 200 | Skill | Awareness +10 |
+| [Blather](../skills/blather-skill.md) +10 | 200 | Skill | Blather |
+| [Charm](../skills/charm-skill.md) +20 | 200 | Skill | Charm +10 |
+| [Climb](../skills/climb-skill.md) | 200 | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) (Imperial Creed) +20 | 200 | Skill | Common Lore (Imperial Creed) +10 |
+| [Common Lore](../skills/common-lore-skill.md) (Imperium) +20 | 200 | Skill | Common Lore (Imperium) +10 |
+| [Deceive](../skills/deceive-skill.md) +10 | 200 | Skill | Deceive |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (The Inquisition) | 200 | Skill | — |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Heresy) +20 | 200 | Skill | Forbidden Lore (Heresy) +10 |
+| [Intimidate](../skills/intimidate-skill.md) | 200 | Skill | — |
+| [Medicae](../skills/medicae-skill.md) +20 | 200 | Skill | Medicae +10 |
 | [Battle Rage](../talents/battle-rage.md) | 200 | Talent | Frenzy |
 | [Hatred (Xenos Race—Choose One)](../talents/hatred.md) | 200 | Talent | — |
 | [Inspire Wrath](../talents/inspire-wrath.md) | 200 | Talent | Fel 30 |
@@ -145,16 +145,16 @@ Rank 4, 13,000–16,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Blather +20 | 200 | Skill | Blather +10 |
-| Climb +10 | 200 | Skill | Climb |
-| Contortionist | 200 | Skill | — |
-| Deceive +20 | 200 | Skill | Deceive +10 |
-| Dodge +20 | 200 | Skill | Dodge +10 |
-| Forbidden Lore (The Inquisition) +10 | 200 | Skill | Forbidden Lore (The Inquisition) |
-| Forbidden Lore (Mutants) | 200 | Skill | — |
-| Inquiry | 200 | Skill | — |
-| Intimidate +10 | 200 | Skill | Intimidate |
-| Scholastic Lore (Imperial Creed) +20 | 200 | Skill | Scholastic Lore (Imperial Creed) +10 |
+| [Blather](../skills/blather-skill.md) +20 | 200 | Skill | Blather +10 |
+| [Climb](../skills/climb-skill.md) +10 | 200 | Skill | Climb |
+| [Contortionist](../skills/contortionist-skill.md) | 200 | Skill | — |
+| [Deceive](../skills/deceive-skill.md) +20 | 200 | Skill | Deceive +10 |
+| [Dodge](../skills/dodge-skill.md) +20 | 200 | Skill | Dodge +10 |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (The Inquisition) +10 | 200 | Skill | Forbidden Lore (The Inquisition) |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Mutants) | 200 | Skill | — |
+| [Inquiry](../skills/inquiry-skill.md) | 200 | Skill | — |
+| [Intimidate](../skills/intimidate-skill.md) +10 | 200 | Skill | Intimidate |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Imperial Creed) +20 | 200 | Skill | Scholastic Lore (Imperial Creed) +10 |
 | [Furious Assault](../talents/furious-assault.md) | 200 | Talent | WS 35 |
 | [Hatred (Psykers)](../talents/hatred.md) | 200 | Talent | — |
 | [Leap Up](../talents/leap-up.md) | 200 | Talent | Ag 30 |
@@ -172,18 +172,18 @@ Rank 5, 17,000–20,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Chem-Use | 200 | Skill | — |
-| Climb +20 | 200 | Skill | Climb +10 |
-| Common Lore (Eccelsiarchy) +10 | 200 | Skill | Common Lore (Ecclesiarchy) |
-| Contortionist +10 | 200 | Skill | Contortionist |
-| Forbidden Lore (Daemonology) | 200 | Skill | — |
-| Forbidden Lore (The Inquisition) +20 | 200 | Skill | Forbidden Lore (The Inquisition) +10 |
-| Forbidden Lore (Mutants) +10 | 200 | Skill | Forbidden Lore (Mutants) |
-| Inquiry +10 | 200 | Skill | Inquiry |
-| Intimidate +20 | 200 | Skill | Intimidate +10 |
-| Secret Tongue (Underdecks) | 200 | Skill | — |
-| Scholastic Lore (Philosophy) | 200 | Skill | — |
-| Scrutiny | 200 | Skill | — |
+| [Chem-Use](../skills/chem-use-skill.md) | 200 | Skill | — |
+| [Climb](../skills/climb-skill.md) +20 | 200 | Skill | Climb +10 |
+| [Common Lore](../skills/common-lore-skill.md) (Eccelsiarchy) +10 | 200 | Skill | Common Lore (Ecclesiarchy) |
+| [Contortionist](../skills/contortionist-skill.md) +10 | 200 | Skill | Contortionist |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Daemonology) | 200 | Skill | — |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (The Inquisition) +20 | 200 | Skill | Forbidden Lore (The Inquisition) +10 |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Mutants) +10 | 200 | Skill | Forbidden Lore (Mutants) |
+| [Inquiry](../skills/inquiry-skill.md) +10 | 200 | Skill | Inquiry |
+| [Intimidate](../skills/intimidate-skill.md) +20 | 200 | Skill | Intimidate +10 |
+| [Secret Tongue](../skills/secret-tongue-skill.md) (Underdecks) | 200 | Skill | — |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Philosophy) | 200 | Skill | — |
+| [Scrutiny](../skills/scrutiny-skill.md) | 200 | Skill | — |
 | [Die Hard](../talents/die-hard.md) | 200 | Talent | WP 40 |
 | [Hardy](../talents/hardy.md) | 200 | Talent | T 40 |
 | [Hatred (Mutants)](../talents/hatred.md) | 200 | Talent | — |
@@ -199,14 +199,14 @@ Rank 6, 21,000–24,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Chem-Use +10 | 200 | Skill | Chem-Use |
-| Common Lore (Ecclesiarchy) +20 | 200 | Skill | Common Lore (Ecclesiarchy) +10 |
-| Command | 200 | Skill | — |
-| Forbidden Lore (Mutants) +20 | 200 | Skill | Forbidden Lore (Mutants) +10 |
-| Scholastic Lore (Philosophy) +10 | 200 | Skill | Scholastic Lore (Philosophy) |
-| Scrutiny +10 | 200 | Skill | Scrutiny |
-| Search | 200 | Skill | — |
-| Swim | 200 | Skill | — |
+| [Chem-Use](../skills/chem-use-skill.md) +10 | 200 | Skill | Chem-Use |
+| [Common Lore](../skills/common-lore-skill.md) (Ecclesiarchy) +20 | 200 | Skill | Common Lore (Ecclesiarchy) +10 |
+| [Command](../skills/command-skill.md) | 200 | Skill | — |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Mutants) +20 | 200 | Skill | Forbidden Lore (Mutants) +10 |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Philosophy) +10 | 200 | Skill | Scholastic Lore (Philosophy) |
+| [Scrutiny](../skills/scrutiny-skill.md) +10 | 200 | Skill | Scrutiny |
+| [Search](../skills/search-skill.md) | 200 | Skill | — |
+| [Swim](../skills/swim-skill.md) | 200 | Skill | — |
 | [Berserk Charge](../talents/berserk-charge.md) | 200 | Talent | — |
 | [Counter Attack](../talents/counter-attack.md) | 200 | Talent | WS 40 |
 | [Double Team](../talents/double-team.md) | 200 | Talent | — |
@@ -224,17 +224,17 @@ Rank 7, 25,000–29,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Chem-Use +20 | 200 | Skill | Chem-Use +10 |
-| Command +10 | 200 | Skill | Command |
-| Contortionist +20 | 200 | Skill | Contortionist +10 |
-| Drive (Ground Vehicle) | 200 | Skill | — |
-| Inquiry +20 | 200 | Skill | Inquiry +10 |
-| Pilot (Flyers) | 200 | Skill | — |
-| Scholastic Lore (Philosophy) +20 | 200 | Skill | Scholastic Lore (Philosophy) +10 |
-| Scrutiny +20 | 200 | Skill | Scrutiny +10 |
-| Search +10 | 200 | Skill | Search |
-| Swim +10 | 200 | Skill | Swim |
-| Wrangling | 200 | Skill | — |
+| [Chem-Use](../skills/chem-use-skill.md) +20 | 200 | Skill | Chem-Use +10 |
+| [Command](../skills/command-skill.md) +10 | 200 | Skill | Command |
+| [Contortionist](../skills/contortionist-skill.md) +20 | 200 | Skill | Contortionist +10 |
+| [Drive](../skills/drive-skill.md) (Ground Vehicle) | 200 | Skill | — |
+| [Inquiry](../skills/inquiry-skill.md) +20 | 200 | Skill | Inquiry +10 |
+| [Pilot](../skills/pilot-skill.md) (Flyers) | 200 | Skill | — |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Philosophy) +20 | 200 | Skill | Scholastic Lore (Philosophy) +10 |
+| [Scrutiny](../skills/scrutiny-skill.md) +20 | 200 | Skill | Scrutiny +10 |
+| [Search](../skills/search-skill.md) +10 | 200 | Skill | Search |
+| [Swim](../skills/swim-skill.md) +10 | 200 | Skill | Swim |
+| [Wrangling](../skills/wrangling-skill.md) | 200 | Skill | — |
 | [Air of Authority](../talents/air-of-authority.md) | 200 | Talent | Fel 30 |
 | [Ambidextrous](../talents/ambidextrous.md) | 200 | Talent | Ag 30 |
 | [Bulging Biceps](../talents/bulging-biceps.md) | 200 | Talent | S 45 |
@@ -250,12 +250,12 @@ Rank 8, 30,000–34,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Command +20 | 200 | Skill | Command +10 |
-| Drive (Ground Vehicle) +10 | 200 | Skill | Drive (Ground Vehicle) |
-| Pilot (Flyers) +10 | 200 | Skill | Pilot (Flyers) |
-| Search +20 | 200 | Skill | Search +10 |
-| Swim +20 | 200 | Skill | Swim +10 |
-| Wrangling +10 | 200 | Skill | Wrangling |
+| [Command](../skills/command-skill.md) +20 | 200 | Skill | Command +10 |
+| [Drive](../skills/drive-skill.md) (Ground Vehicle) +10 | 200 | Skill | Drive (Ground Vehicle) |
+| [Pilot](../skills/pilot-skill.md) (Flyers) +10 | 200 | Skill | Pilot (Flyers) |
+| [Search](../skills/search-skill.md) +20 | 200 | Skill | Search +10 |
+| [Swim](../skills/swim-skill.md) +20 | 200 | Skill | Swim +10 |
+| [Wrangling](../skills/wrangling-skill.md) +10 | 200 | Skill | Wrangling |
 | [Good Reputation (Workers)](../talents/good-reputation.md) | 200 | Talent | Fel 50, Peer (Workers) |
 | [Sound Constitution (x2)](../talents/sound-constitution.md) | 200 | Talent | — |
 | [Talented (Choose One)](../talents/talented.md) | 200 | Talent | — |

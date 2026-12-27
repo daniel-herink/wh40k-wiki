@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 10
 
-**Skills:** Trade (any one) +10
+**Skills:** [Trade](../skills/trade-skill.md) (any one) +10
 
 **Talents:** [Basic Weapon Training](../talents/basic-weapon-training.md) (SP), [Heightened Senses](../talents/heightened-senses.md) (Vision), [Melee Weapon Training](../talents/melee-weapon-training.md) (Primitive)
 

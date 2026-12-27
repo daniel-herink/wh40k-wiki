@@ -33,7 +33,7 @@ sources:
 | Armour | — | 1 | 1 | 1 | 1 | 1 |
 | Total defence | 2 | 3 | 3 | 3 | 3 | 3 |
 
-**Skills:** Psyniscience (Per) +20
+**Skills:** [Psyniscience](../skills/psyniscience-skill.md) (Per) +20
 
 **Traits:** [Psyker](../traits/psyker.md) (PR 2), [Unnatural Willpower](../traits/unnatural-characteristic.md) (2)
 

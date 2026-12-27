@@ -30,7 +30,7 @@ sources:
 
 **Armour:** 4 on all locations, total defence 8
 
-**Skills:** Athletics (S) +10, Awareness (Per), Dodge (Ag), Navigate (Surface) (Int) +20, Survival (Per), Trade (Sculptor) (Int)
+**Skills:** [Athletics](../skills/athletics-skill.md) (S) +10, [Awareness](../skills/awareness-skill.md) (Per), [Dodge](../skills/dodge-skill.md) (Ag), [Navigate](../skills/navigate-skill.md) (Surface) (Int) +20, [Survival](../skills/survival-skill.md) (Per), [Trade](../skills/trade-skill.md) (Sculptor) (Int)
 
 **Talents:** [Blind Fighting](../talents/blind-fighting.md), [Double Team](../talents/double-team.md)
 

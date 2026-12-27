@@ -3,7 +3,7 @@ title: "Inquisitor Zaer Vincent"
 slug: inquisitor-zaer-vincent
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [npc, inquisition, line-dw]
 sources:
@@ -25,7 +25,7 @@ sources:
 
 **Wounds:** 10
 
-**Skills:** Awareness (Per), Ciphers (Inquisition) (Int) +20, Charm (Fel), Command (Fel) +10, Common Lore (All) (Int), Deceive (Fel) +10, Dodge (Ag+10), Forbidden Lore (All) (Int), Inquiry (Fel) +20, Literacy (Int), Logic (Int) +10, Medicae (Int), Scholastic Lore (All) +10, Scrutiny (Per), Speak Language (Low Gothic, High Gothic, Tau) (Int), Tech-Use (Int) +10
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Ciphers](../skills/ciphers-skill.md) (Inquisition) (Int) +20, [Charm](../skills/charm-skill.md) (Fel), [Command](../skills/command-skill.md) (Fel) +10, [Common Lore](../skills/common-lore-skill.md) (All) (Int), [Deceive](../skills/deceive-skill.md) (Fel) +10, [Dodge](../skills/dodge-skill.md) (Ag+10), [Forbidden Lore](../skills/forbidden-lore-skill.md) (All) (Int), [Inquiry](../skills/inquiry-skill.md) (Fel) +20, [Literacy](../skills/literacy-skill.md) (Int), [Logic](../skills/logic-skill.md) (Int) +10, [Medicae](../skills/medicae-skill.md) (Int), [Scholastic Lore](../skills/scholastic-lore-skill.md) (All) +10, [Scrutiny](../skills/scrutiny-skill.md) (Per), [Speak Language](../skills/speak-language-skill.md) (Low Gothic, High Gothic, Tau) (Int), [Tech-Use](../skills/tech-use-skill.md) (Int) +10
 
 **Talents:** [Ambidextrous](../talents/ambidextrous.md), [Logis Implant](../talents/logis-implant.md), [Master Orator](../talents/master-orator.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Universal), [Peer](../talents/peer.md) (Inquisition), [Pistol Weapon Training](../talents/pistol-weapon-training.md) (Universal), [Quick Draw](../talents/quick-draw.md), [Two-Weapon Wielder](../talents/two-weapon-wielder.md) (Ballistic)
 

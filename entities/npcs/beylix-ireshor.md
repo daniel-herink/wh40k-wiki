@@ -32,7 +32,7 @@ sources:
 
 **Infamy Points:** 2
 
-**Skills:** Acrobatics (Ag), Awareness (Per) +10, Command (Fel) +10, Deceive (Fel), Dodge (Ag) +10, Interrogation +10 (WP), Intimidate (S), Linguistics (Eldar, Low Gothic) (Int), Parry (WS) +10, Scrutiny (Per), Sleight of Hand (Ag), Stealth (Ag), Survival (Int)
+**Skills:** [Acrobatics](../skills/acrobatics-skill.md) (Ag), [Awareness](../skills/awareness-skill.md) (Per) +10, [Command](../skills/command-skill.md) (Fel) +10, [Deceive](../skills/deceive-skill.md) (Fel), [Dodge](../skills/dodge-skill.md) (Ag) +10, [Interrogation](../skills/interrogation-skill.md) +10 (WP), [Intimidate](../skills/intimidate-skill.md) (S), [Linguistics](../skills/linguistics-skill.md) (Eldar, Low Gothic) (Int), [Parry](../skills/parry-skill.md) (WS) +10, [Scrutiny](../skills/scrutiny-skill.md) (Per), [Sleight of Hand](../skills/sleight-of-hand-skill.md) (Ag), [Stealth](../skills/stealth-skill.md) (Ag), [Survival](../skills/survival-skill.md) (Int)
 
 **Talents:** [Catfall](../talents/catfall.md), [Cold Hearted](../talents/cold-hearted.md), [Combat Master](../talents/combat-master.md), [Hard Target](../talents/hard-target.md), [Leap Up](../talents/leap-up.md), [Lightning Attack](../talents/lightning-attack.md), [Lightning Reflexes](../talents/lightning-reflexes.md), [Pity the Weak](../talents/pity-the-weak.md), [Sprint](../talents/sprint.md), [Swift Attack](../talents/swift-attack.md), [Step Aside](../talents/step-aside.md)
 

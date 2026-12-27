@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 15
 
-**Skills:** Concealment (Ag), Intimidate (S), Psyniscience (Per) +20
+**Skills:** [Concealment](../skills/concealment-skill.md) (Ag), [Intimidate](../skills/intimidate-skill.md) (S), [Psyniscience](../skills/psyniscience-skill.md) (Per) +20
 
 **Talents:** [Improved Warp Sense](../talents/improved-warp-sense.md), [Warp Sense](../talents/warp-sense.md)
 

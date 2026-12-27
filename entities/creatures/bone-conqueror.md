@@ -3,7 +3,7 @@ title: "Bone Conqueror"
 slug: bone-conqueror
 type: creature
 created: 2026-12-24
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [rt]
 tags: [creature, yuvath, line-rt]
 sources:
@@ -29,7 +29,7 @@ sources:
 
 **Total TB:** 4
 
-**Skills:** Psyniscience (Per) +10
+**Skills:** [Psyniscience](../skills/psyniscience-skill.md) (Per) +10
 
 **Talents:** [Lightning Reflexes](../talents/lightning-reflexes.md), [Psy Rating](../talents/psy-rating.md) 6, [Swift Attack](../talents/swift-attack.md)
 

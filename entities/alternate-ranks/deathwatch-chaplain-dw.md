@@ -3,7 +3,7 @@ title: "Deathwatch Chaplain (DW)"
 slug: deathwatch-chaplain-dw
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dw]
 tags: [advanced-speciality, line-dw]
 sources:
@@ -60,24 +60,24 @@ Effect: All Battle-Brothers in Support Range of the Chaplain gain the Fearless T
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Command | 200 | Skill | — |
-| Command +10 | 200 | Skill | Command |
-| Deceive | 200 | Skill | — |
-| Intimidate | 200 | Skill | — |
-| Intimidate +10 | 400 | Skill | Intimidate |
-| Intimidate +20 | 400 | Skill | Intimidate +10 |
-| Interrogation | 200 | Skill | — |
-| Interrogation +10 | 400 | Skill | Interrogation |
-| Interrogation +20 | 400 | Skill | Interrogation +10 |
-| Lore: Common (Ecclesiarchy) | 200 | Skill | — |
-| Lore: Forbidden (Traitor Legions) | 400 | Skill | — |
-| Lore: Forbidden (Traitor Legions) +10 | 400 | Skill | Lore: Forbidden (Traitor Legions) |
-| Lore: Forbidden (the Primarchs)† | 400 | Skill | — |
-| Lore: Forbidden (the Primarchs) +10† | 400 | Skill | Lore: Forbidden (the Primarchs) |
-| Lore: Forbidden (the Primarchs) +20† | 400 | Skill | Lore: Forbidden (the Primarchs) +10 |
-| Lore: Scholastic (Imperial Creed) | 200 | Skill | — |
-| Lore: Scholastic (Legends) | 400 | Skill | — |
-| Lore: Scholastic (Legends) +10 | 400 | Skill | Lore: Scholastic (Legends) |
+| [Command](../skills/command-skill.md) | 200 | Skill | — |
+| [Command](../skills/command-skill.md) +10 | 200 | Skill | Command |
+| [Deceive](../skills/deceive-skill.md) | 200 | Skill | — |
+| [Intimidate](../skills/intimidate-skill.md) | 200 | Skill | — |
+| [Intimidate](../skills/intimidate-skill.md) +10 | 400 | Skill | Intimidate |
+| [Intimidate](../skills/intimidate-skill.md) +20 | 400 | Skill | Intimidate +10 |
+| [Interrogation](../skills/interrogation-skill.md) | 200 | Skill | — |
+| [Interrogation](../skills/interrogation-skill.md) +10 | 400 | Skill | Interrogation |
+| [Interrogation](../skills/interrogation-skill.md) +20 | 400 | Skill | Interrogation +10 |
+| [Lore: Common](../skills/common-lore-skill.md) (Ecclesiarchy) | 200 | Skill | — |
+| [Lore: Forbidden](../skills/forbidden-lore-skill.md) (Traitor Legions) | 400 | Skill | — |
+| [Lore: Forbidden](../skills/forbidden-lore-skill.md) (Traitor Legions) +10 | 400 | Skill | Lore: Forbidden (Traitor Legions) |
+| [Lore: Forbidden](../skills/forbidden-lore-skill.md) (the Primarchs)† | 400 | Skill | — |
+| [Lore: Forbidden](../skills/forbidden-lore-skill.md) (the Primarchs) +10† | 400 | Skill | Lore: Forbidden (the Primarchs) |
+| [Lore: Forbidden](../skills/forbidden-lore-skill.md) (the Primarchs) +20† | 400 | Skill | Lore: Forbidden (the Primarchs) +10 |
+| [Lore: Scholastic](../skills/scholastic-lore-skill.md) (Imperial Creed) | 200 | Skill | — |
+| [Lore: Scholastic](../skills/scholastic-lore-skill.md) (Legends) | 400 | Skill | — |
+| [Lore: Scholastic](../skills/scholastic-lore-skill.md) (Legends) +10 | 400 | Skill | Lore: Scholastic (Legends) |
 | [Air of Authority](../talents/air-of-authority.md) | 800 | Talent | Fel 30 |
 | [Call to Vengeance](../talents/call-to-vengeance.md) | 800 | Talent | Fel 40 |
 | [Good Reputation (Adeptus Astartes)](../talents/good-reputation.md) | 200 | Talent | Peer (Astartes), Fel 50 |

@@ -30,7 +30,7 @@ sources:
 
 **Armour:** 6 on all locations, total defence 16
 
-**Skills:** Acrobatics (Ag), Athletics (S) +20, Awareness (Per) +10, Dodge (Ag) +10, Stealth (Ag) +30, Survival (Per) +20
+**Skills:** [Acrobatics](../skills/acrobatics-skill.md) (Ag), [Athletics](../skills/athletics-skill.md) (S) +20, [Awareness](../skills/awareness-skill.md) (Per) +10, [Dodge](../skills/dodge-skill.md) (Ag) +10, [Stealth](../skills/stealth-skill.md) (Ag) +30, [Survival](../skills/survival-skill.md) (Per) +20
 
 **Talents:** [Assassin Strike](../talents/assassin-strike.md), [Catfall](../talents/catfall.md), [Combat Master](../talents/combat-master.md), [Devastating Assault](../talents/devastating-assault.md), [Hard Target](../talents/hard-target.md), [Leap Up](../talents/leap-up.md), [Lightning Attack](../talents/lightning-attack.md), [Preternatural Speed](../talents/preternatural-speed.md) (included in Charge rate), [Sprint](../talents/sprint.md), [Step Aside](../talents/step-aside.md), [Swift Attack](../talents/swift-attack.md)
 
@@ -43,7 +43,7 @@ sources:
 
 ### Special rules
 
-**Chameleonic Scales:** Able to completely vanish, even when in the open, Shades can make Stealth tests even when in the open and when being observed. They also ignore the Size penalties to Stealth tests, and tests to detect them suffer a –30 penalty.
+**Chameleonic Scales:** Able to completely vanish, even when in the open, Shades can make [Stealth](../skills/stealth-skill.md) tests even when in the open and when being observed. They also ignore the Size penalties to Stealth tests, and tests to detect them suffer a –30 penalty.
 
 **Flesh Hooks:** A Shade often launches hooked tendrils to grab at its prey from afar. As a Half Action, a Shade may make an Ordinary (+0) Weapon Skill test against a target within 10 metres. If the creature succeeds, it initiates and gains control of a grapple against the target (see page 221 of the Dark Heresy Core Rulebook). Whenever the Shade uses the Grapple action and wins the Opposed Strength test, it pulls the target 1 metre closer to itself per degree of success it scored on the test in addition to any other effects of the Grapple action.
 

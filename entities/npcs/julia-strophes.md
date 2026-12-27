@@ -25,7 +25,7 @@ sources:
 
 **Wounds:** 11
 
-**Skills:** Awareness (Per), Carouse (T), Common Lore (Imperial Creed) (Int), Common Knowledge (Imperium) (Int), Deceive (Fel), Dodge (Ag), Inquiry (Fel), Literacy (Int), Scrutiny (Per), Speak Language (Low Gothic) (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Carouse](../skills/carouse-skill.md) (T), [Common Lore](../skills/common-lore-skill.md) (Imperial Creed) (Int), [Common Knowledge](../skills/common-lore-skill.md) (Imperium) (Int), [Deceive](../skills/deceive-skill.md) (Fel), [Dodge](../skills/dodge-skill.md) (Ag), [Inquiry](../skills/inquiry-skill.md) (Fel), [Literacy](../skills/literacy-skill.md) (Int), [Scrutiny](../skills/scrutiny-skill.md) (Per), [Speak Language](../skills/speak-language-skill.md) (Low Gothic) (Int)
 
 **Talents:** [Melee Weapon Training](../talents/melee-weapon-training.md) (Primitive), [Pistol Training](../talents/pistol-training.md) (Las, SP), [Peer](../talents/peer.md) (Nobility)
 

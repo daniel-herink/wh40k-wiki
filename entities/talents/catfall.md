@@ -3,7 +3,7 @@ title: "Catfall"
 slug: catfall
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-26
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [talent, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -48,7 +48,7 @@ _Source: DW Core Rulebook, p. 115_
 
 ### Black Crusade
 
-Gymnastic ability and natural balance enables the character to fall great distances without harm. The character automatically reduces the distance of all falls by a number of metres equal to his Agility Bonus, ignoring this distance as if it did not exist. In addition the character adds +20 to his Acrobatics Skill Tests when using the Jump Special Skill Use as it pertains to reducing Damage from falling.
+Gymnastic ability and natural balance enables the character to fall great distances without harm. The character automatically reduces the distance of all falls by a number of metres equal to his Agility Bonus, ignoring this distance as if it did not exist. In addition the character adds +20 to his [Acrobatics](../skills/acrobatics-skill.md) Skill Tests when using the Jump Special Skill Use as it pertains to reducing Damage from falling.
 
 _Source: BC Core Rulebook, p. 121_
 

@@ -40,7 +40,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Wounds:** 12
 
-**Skills:** Acrobatics (Ag), Awareness (Per), Barter (Fel), Climb (S) +10, Concealment (Ag) +20, Dodge (Ag) +10, Silent Move (Ag) +20, Speak Language (Low Gothic, Kroot) (Int), Tracking (Int) +10, Survival (Int) +20
+**Skills:** [Acrobatics](../skills/acrobatics-skill.md) (Ag), [Awareness](../skills/awareness-skill.md) (Per), [Barter](../skills/barter-skill.md) (Fel), [Climb](../skills/climb-skill.md) (S) +10, [Concealment](../skills/concealment-skill.md) (Ag) +20, [Dodge](../skills/dodge-skill.md) (Ag) +10, [Silent Move](../skills/silent-move-skill.md) (Ag) +20, [Speak Language](../skills/speak-language-skill.md) (Low Gothic, Kroot) (Int), [Tracking](../skills/tracking-skill.md) (Int) +10, [Survival](../skills/survival-skill.md) (Int) +20
 
 **Talents:** [Basic Weapon Training](../talents/basic-weapon-training.md) (SP, Primitive), Furious Attack, [Leap Up](../talents/leap-up.md), [Lightning Reflexes](../talents/lightning-reflexes.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Primitive), [Resistance](../talents/resistance.md) (Fear), [Sprint](../talents/sprint.md), [Swift Attack](../talents/swift-attack.md)
 
@@ -87,7 +87,7 @@ _Source: RT Core Rulebook, p. 378–379_
 
 **Total TB:** 4
 
-**Skills:** Acrobatics (Ag), Athletics (S) +10, Awareness (Per), Dodge (Ag) +10, Stealth (Ag) +20, Survival (Int) +30
+**Skills:** [Acrobatics](../skills/acrobatics-skill.md) (Ag), [Athletics](../skills/athletics-skill.md) (S) +10, [Awareness](../skills/awareness-skill.md) (Per), [Dodge](../skills/dodge-skill.md) (Ag) +10, [Stealth](../skills/stealth-skill.md) (Ag) +20, [Survival](../skills/survival-skill.md) (Int) +30
 
 **Talents:** [Exotic Weapons Training](../talents/exotic-weapon-training.md) (Kroot Rifle), [Furious Assault](../talents/furious-assault.md), [Leap Up](../talents/leap-up.md), [Lightning Reflexes](../talents/lightning-reflexes.md), [Resistance](../talents/resistance.md) (Fear), [Sprint](../talents/sprint.md), [Swift Attack](../talents/swift-attack.md), [Weapon Training](../talents/weapon-training.md) (Low Tech)
 
@@ -156,7 +156,7 @@ _Source: OW Enemies of the Imperium, p. 101–102_
 
 **Armour:** none, total defence 4
 
-**Skills:** Acrobatics (Ag), Athletics (S) +10, Awareness (Per), Dodge (Ag) +10, Stealth (Ag) +20, Survival (Int) +30
+**Skills:** [Acrobatics](../skills/acrobatics-skill.md) (Ag), [Athletics](../skills/athletics-skill.md) (S) +10, [Awareness](../skills/awareness-skill.md) (Per), [Dodge](../skills/dodge-skill.md) (Ag) +10, [Stealth](../skills/stealth-skill.md) (Ag) +20, [Survival](../skills/survival-skill.md) (Int) +30
 
 **Talents:** [Furious Assault](../talents/furious-assault.md), [Leap Up](../talents/leap-up.md), [Sprint](../talents/sprint.md), [Swift Attack](../talents/swift-attack.md)
 

@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 12
 
-**Skills:** Awareness (Per), Barter (Fel) +10, Charm (Fel) +10, (T), Common Lore (Imperium) (Int), Common Lore (Trade, Sub-Sector, Malfi) (Int), Command (Fel), Evaluate (Int) +10, Carouse (T), Deceive (Fel) +10, Intimidate (S), Speak Language (Low Gothic, High Gothic, Trade Cant) (Int). Literacy (Int), Security (Ag), Scrutiny (Per) +10
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Barter](../skills/barter-skill.md) (Fel) +10, [Charm](../skills/charm-skill.md) (Fel) +10, (T), [Common Lore](../skills/common-lore-skill.md) (Imperium) (Int), [Common Lore](../skills/common-lore-skill.md) (Trade, Sub-Sector, Malfi) (Int), [Command](../skills/command-skill.md) (Fel), [Evaluate](../skills/evaluate-skill.md) (Int) +10, [Carouse](../skills/carouse-skill.md) (T), [Deceive](../skills/deceive-skill.md) (Fel) +10, [Intimidate](../skills/intimidate-skill.md) (S), [Speak Language](../skills/speak-language-skill.md) (Low Gothic, High Gothic, Trade Cant) (Int). Literacy (Int), [Security](../skills/security-skill.md) (Ag), [Scrutiny](../skills/scrutiny-skill.md) (Per) +10
 
 **Talents:** [Melee Weapon Training](../talents/melee-weapon-training.md) (Primitive), [Pistol Training](../talents/pistol-training.md) (Las, SP), [Basic Weapon Training](../talents/basic-weapon-training.md) (Las, SP)
 

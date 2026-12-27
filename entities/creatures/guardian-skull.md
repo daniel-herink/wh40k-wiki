@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 5
 
-**Skills:** Awareness (Per +20), Concealment (Ag +10), Dodge (Ag +10), Silent Move (Ag +20)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per +20), [Concealment](../skills/concealment-skill.md) (Ag +10), [Dodge](../skills/dodge-skill.md) (Ag +10), [Silent Move](../skills/silent-move-skill.md) (Ag +20)
 
 **Talents:** [Fearless](../talents/fearless.md), Weapon Training talents appropriate to its armaments
 

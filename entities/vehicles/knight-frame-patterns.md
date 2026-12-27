@@ -62,7 +62,7 @@ Walkers are able to ignore penalties for moving through difficult terrain, and n
 
 ### Enhanced Auspex Arrays
 
-Knights have powerful auspex arrays to aid in combat. The crew of this vehicle suffers no penalties for darkness, foul weather, or other effects that would normally obscure vision. In addition, they gain a +20 to all Awareness Tests, and may make Awareness Tests at ranges of up to 5 kilometres (at the GM’s discretion, the Auspex may function far further than that in certain circumstances, such as if the target is another Knight).
+Knights have powerful auspex arrays to aid in combat. The crew of this vehicle suffers no penalties for darkness, foul weather, or other effects that would normally obscure vision. In addition, they gain a +20 to all [Awareness](../skills/awareness-skill.md) Tests, and may make Awareness Tests at ranges of up to 5 kilometres (at the GM’s discretion, the Auspex may function far further than that in certain circumstances, such as if the target is another Knight).
 
 ### Reinforced Hull
 

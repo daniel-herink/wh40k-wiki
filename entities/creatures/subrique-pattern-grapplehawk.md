@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 6
 
-**Skills:** Awareness (Per) +10, Dodge (Ag) +10
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +10, [Dodge](../skills/dodge-skill.md) (Ag) +10
 
 **Talents:** [Fearless](../talents/fearless.md), [Swift Attack](../talents/swift-attack.md), [Sure Strike](../talents/sure-strike.md)
 

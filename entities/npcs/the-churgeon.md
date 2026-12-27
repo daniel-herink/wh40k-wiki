@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 17
 
-**Skills:** Awareness (Per), ChemUse (Int) +10, Ciphers (Logicians) (Int) +10, Common Lore (Machine Cult, Tech, Imperium) (Int), Forbidden Lore (Archeaotech) (Int), Logic (Int) +10, Medicae (Int) +20, Pilot (Grav Vehicle) (Ag), Scholastic Lore (Chymistry, BioSculpt) (Int) +10, Speak Language (Low Gothic, Tech) (Int), Secret Tongue (TechnoCant) (Int) +10, TechUse (Int) +10
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [ChemUse](../skills/chem-use-skill.md) (Int) +10, [Ciphers](../skills/ciphers-skill.md) (Logicians) (Int) +10, [Common Lore](../skills/common-lore-skill.md) (Machine Cult, Tech, Imperium) (Int), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Archeaotech) (Int), [Logic](../skills/logic-skill.md) (Int) +10, [Medicae](../skills/medicae-skill.md) (Int) +20, [Pilot](../skills/pilot-skill.md) (Grav Vehicle) (Ag), [Scholastic Lore](../skills/scholastic-lore-skill.md) (Chymistry, BioSculpt) (Int) +10, [Speak Language](../skills/speak-language-skill.md) (Low Gothic, Tech) (Int), [Secret Tongue](../skills/secret-tongue-skill.md) (TechnoCant) (Int) +10, [TechUse](../skills/tech-use-skill.md) (Int) +10
 
 **Talents:** Numerous, including Pistol Training (Las), Melee Training (Primitive), [Fearless](../talents/fearless.md)
 

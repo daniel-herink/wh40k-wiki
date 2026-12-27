@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 6
 
-**Skills:** Awareness (Per) +20, Dodge (Ag), Stealth (Ag) +10
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +20, [Dodge](../skills/dodge-skill.md) (Ag), [Stealth](../skills/stealth-skill.md) (Ag) +10
 
 **Talents:** [Resistance](../talents/resistance.md) (Vacuum, Cold)
 

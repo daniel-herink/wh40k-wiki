@@ -31,7 +31,7 @@ sources:
 
 **Total TB:** 3
 
-**Skills:** Commerce (Fel) +20, Inquiry (Int) +20, Scrutiny (Per) +20
+**Skills:** [Commerce](../skills/commerce-skill.md) (Fel) +20, [Inquiry](../skills/inquiry-skill.md) (Int) +20, [Scrutiny](../skills/scrutiny-skill.md) (Per) +20
 
 **Gear:** Formal robes, quills, numerous scrolls and ledgers
 

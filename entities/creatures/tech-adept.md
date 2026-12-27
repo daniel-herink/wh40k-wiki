@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 12
 
-**Skills:** Awareness (Per), Chem-Use (Int), Common Lore (Tech) (Int), Drive (any one) (Ag), Logic (Int) +10, Pilot (any one) (Ag), Scholastic Lore (any one) (Int), Speak Language (Low Gothic) (Int), Secret Tongue (Techno-Cant) (Int) +10, Tech-Use (Int) +10
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Chem-Use](../skills/chem-use-skill.md) (Int), [Common Lore](../skills/common-lore-skill.md) (Tech) (Int), [Drive](../skills/drive-skill.md) (any one) (Ag), [Logic](../skills/logic-skill.md) (Int) +10, [Pilot](../skills/pilot-skill.md) (any one) (Ag), [Scholastic Lore](../skills/scholastic-lore-skill.md) (any one) (Int), [Speak Language](../skills/speak-language-skill.md) (Low Gothic) (Int), [Secret Tongue](../skills/secret-tongue-skill.md) (Techno-Cant) (Int) +10, [Tech-Use](../skills/tech-use-skill.md) (Int) +10
 
 **Talents:** [Binary Chatter](../talents/binary-chatter.md), [Chem Geld](../talents/chem-geld.md), [Electrical Succour](../talents/electrical-succour.md), [Energy Cache](../talents/energy-cache.md), [Gun Blessing](../talents/gun-blessing.md), [Luminen Charge](../talents/luminen-charge.md), [Meditation](../talents/meditation.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Chain, Power, Primitive), [Pistol Training](../talents/pistol-training.md) (Bolt, Las, Plasma, SP)
 

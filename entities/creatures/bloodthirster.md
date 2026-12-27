@@ -40,7 +40,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Wounds:** 192
 
-**Skills:** Awareness (Per), Command (Fel) +20, Dodge (Ag), Forbidden Lore (Daemons, Warp), Intimidate (S) +20, Speak Language (All known languages)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Command](../skills/command-skill.md) (Fel) +20, [Dodge](../skills/dodge-skill.md) (Ag), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Daemons, Warp), [Intimidate](../skills/intimidate-skill.md) (S) +20, [Speak Language](../skills/speak-language-skill.md) (All known languages)
 
 **Talents:** [Ambidextrous](../talents/ambidextrous.md), [Berserk Charge](../talents/berserk-charge.md), [Combat Master](../talents/combat-master.md), [Crippling Strike](../talents/crippling-strike.md), [Crushing Blow](../talents/crushing-blow.md), [Dual Strike](../talents/dual-strike.md), [Frenzy](../talents/frenzy.md), [Furious Assault](../talents/furious-assault.md), [Hammer Blow](../talents/hammer-blow.md), [Heightened Senses](../talents/heightened-senses.md) (All), [Preternatural Speed](../talents/preternatural-speed.md), [Resistance](../talents/resistance.md) (Psychic Powers), [Swift Attack](../talents/swift-attack.md), [Thunder Charge](../talents/thunder-charge.md), [Two-Weapon wielder](../talents/two-weapon-wielder.md) (Melee), [Inspire Wrath](../talents/inspire-wrath.md)
 
@@ -107,7 +107,7 @@ _Source: DW Mark of the Xenos, p. 101–102_
 
 **Total TB:** 18
 
-**Skills:** Awareness (Per), Command +20 (Fel), Dodge (Ag), Forbidden Lore (Daemons, Warp) (Int), Intimidate +20 (WP), Linguistics (All known languages) (Int), Parry +20 (WS)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Command](../skills/command-skill.md) +20 (Fel), [Dodge](../skills/dodge-skill.md) (Ag), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Daemons, Warp) (Int), [Intimidate](../skills/intimidate-skill.md) +20 (WP), [Linguistics](../skills/linguistics-skill.md) (All known languages) (Int), [Parry](../skills/parry-skill.md) +20 (WS)
 
 **Talents:** [Ambidextrous](../talents/ambidextrous.md), [Berserk Charge](../talents/berserk-charge.md), [Combat Master](../talents/combat-master.md), [Crippling Strike](../talents/crippling-strike.md), [Crushing Blow](../talents/crushing-blow.md), [Frenzy](../talents/frenzy.md), [Furious Assault](../talents/furious-assault.md), [Hammer Blow](../talents/hammer-blow.md), [Heightened Senses](../talents/heightened-senses.md) (All), [Inspire Wrath](../talents/inspire-wrath.md), [Preternatural Speed](../talents/preternatural-speed.md), [Resistance](../talents/resistance.md) (Psychic Powers), [Strong Minded](../talents/strong-minded.md), [Swift Attack](../talents/swift-attack.md), [Thunder Charge](../talents/thunder-charge.md), [Two Weapon Wielder](../talents/two-weapon-wielder.md) (Melee)
 
@@ -159,7 +159,7 @@ _Source: BC Tome of Blood, p. 87–88_
 | Armour | 10 | 10 | 10 | 13 | 13 | 13 |
 | Total defence | 28 | 28 | 28 | 31 | 31 | 31 |
 
-**Skills:** Awareness (Per), Command (Fel) +20, Dodge (Ag), Forbidden Lore (Daemonology, The Warp) (Int), Intimidate (S) +20, Parry (WS) +20, Survival (Per)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Command](../skills/command-skill.md) (Fel) +20, [Dodge](../skills/dodge-skill.md) (Ag), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Daemonology, The Warp) (Int), [Intimidate](../skills/intimidate-skill.md) (S) +20, [Parry](../skills/parry-skill.md) (WS) +20, [Survival](../skills/survival-skill.md) (Per)
 
 **Talents:** [Ambidextrous](../talents/ambidextrous.md), [Combat Master](../talents/combat-master.md), [Crushing Blow](../talents/crushing-blow.md), [Devastating Assault](../talents/devastating-assault.md), [Frenzy](../talents/frenzy.md), [Halo of Command](../talents/halo-of-command.md), [Hammer Blow](../talents/hammer-blow.md), [Killing Strike](../talents/killing-strike.md), [Preternatural Speed](../talents/preternatural-speed.md), [Resistance](../talents/resistance.md) (Psychic Powers), [Swift Attack](../talents/swift-attack.md), [Thunder Charge](../talents/thunder-charge.md), [Two-Weapon Wielder](../talents/two-weapon-wielder.md) (Melee), [Whirlwind of Death](../talents/whirlwind-of-death.md)
 
@@ -180,7 +180,7 @@ _Source: BC Tome of Blood, p. 87–88_
 
 **Great Axe of Khorne:** This Daemon Weapon requires two hands to use. Whenever the wielder kills a living opponent using this weapon (characters with the Daemonic or Machine trait do not count) he regains 1d10 wounds. Finally, if the wielder is killed, the GM rolls 1d10; on an 8+ an unarmed Bloodthirster bursts from the weapon and immediately is Frenzied (per the Frenzy talent on page 127 of the Dark Heresy Core Rulebook).
 
-**Khorne’s Prowess:** Once per encounter, a Bloodthirster can make a Difficult (–10) Command test to grant the Inescapable Attack talent to all Bloodletters and Heralds of Khorne within 8m until the start of the Greater Daemon’s next turn.
+**Khorne’s Prowess:** Once per encounter, a Bloodthirster can make a Difficult (–10) [Command](../skills/command-skill.md) test to grant the Inescapable Attack talent to all Bloodletters and Heralds of Khorne within 8m until the start of the Greater Daemon’s next turn.
 
 _Source: DH2 Enemies Beyond, p. 110_
 

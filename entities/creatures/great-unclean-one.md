@@ -39,7 +39,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Wounds:** 273
 
-**Skills:** Awareness (Per), Scrutiny (Per) +10, Search (Per), Forbidden Lore (Warp, Daemonology) (Int), Deceive (Fel), Speak Language (All known languages)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Scrutiny](../skills/scrutiny-skill.md) (Per) +10, [Search](../skills/search-skill.md) (Per), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Warp, Daemonology) (Int), [Deceive](../skills/deceive-skill.md) (Fel), [Speak Language](../skills/speak-language-skill.md) (All known languages)
 
 **Talents:** [True Grit](../talents/true-grit.md), [Strong Minded](../talents/strong-minded.md), [Bulging Biceps](../talents/bulging-biceps.md), [Crushing Blow](../talents/crushing-blow.md), [Die Hard](../talents/die-hard.md)
 
@@ -100,7 +100,7 @@ _Source: DW Mark of the Xenos, p. 103–104_
 
 **Total TB:** 22
 
-**Skills:** Awareness (Per) +10, Command (Fel), Forbidden Lore (Daemonology) (Int) +20, Intimidate (S) +20, Logic (Int), Medicae (Int), Parry (WS), Psyniscience (Per) +20, Scrutiny (Per), Survival (Per)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +10, [Command](../skills/command-skill.md) (Fel), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Daemonology) (Int) +20, [Intimidate](../skills/intimidate-skill.md) (S) +20, [Logic](../skills/logic-skill.md) (Int), [Medicae](../skills/medicae-skill.md) (Int), [Parry](../skills/parry-skill.md) (WS), [Psyniscience](../skills/psyniscience-skill.md) (Per) +20, [Scrutiny](../skills/scrutiny-skill.md) (Per), [Survival](../skills/survival-skill.md) (Per)
 
 **Talents:** [Crippling Strike](../talents/crippling-strike.md), [Crushing Blow](../talents/crushing-blow.md), [Demagogue](../talents/demagogue.md), [Disturbing Voice](../talents/disturbing-voice.md), [Hammer Blow](../talents/hammer-blow.md), [Hardy](../talents/hardy.md), [Swift Attack](../talents/swift-attack.md), [Takedown](../talents/takedown.md), [Thunder Charge](../talents/thunder-charge.md), [Unarmed Master](../talents/unarmed-master.md)
 
@@ -147,7 +147,7 @@ _Source: BC Core Rulebook, p. 358_
 | Armour | 6 | 10 | 10 | 12 | 10 | 10 |
 | Total defence | 28 | 32 | 32 | 34 | 32 | 32 |
 
-**Skills:** Awareness (Per) +10, Command (Fel), Intimidate (S) +20, Parry (WS), Psyniscience (Per) +20, Scrutiny (Per), Survival (Per)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +10, [Command](../skills/command-skill.md) (Fel), [Intimidate](../skills/intimidate-skill.md) (S) +20, [Parry](../skills/parry-skill.md) (WS), [Psyniscience](../skills/psyniscience-skill.md) (Per) +20, [Scrutiny](../skills/scrutiny-skill.md) (Per), [Survival](../skills/survival-skill.md) (Per)
 
 **Talents:** [Nowhere to Hide](../talents/nowhere-to-hide.md), [Thunder Charge](../talents/thunder-charge.md)
 

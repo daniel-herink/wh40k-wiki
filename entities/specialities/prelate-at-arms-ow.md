@@ -37,7 +37,7 @@ The Prelate-at-Arms may purchase the following Advances to enhance the abilities
 
 **Cost:** 300 xp
 
-The Prelate-at-Arms’ Comrade calls for his allies to ignore the odds and fight on in the Emperor’s name! Until the end of the Turn, whenever the Prelate-at-Arms uses the Inspire Special Use of the Command Skill, each ally affected by this ability gains an additional +20 bonus to Tests to resist the effects of Fear, Pinning, and mind-altering Psychic Powers until the end of his next Turn. The Prelate-at-Arms’ Comrade must be within communication range for him to issue this Order.
+The Prelate-at-Arms’ Comrade calls for his allies to ignore the odds and fight on in the Emperor’s name! Until the end of the Turn, whenever the Prelate-at-Arms uses the Inspire Special Use of the [Command](../skills/command-skill.md) Skill, each ally affected by this ability gains an additional +20 bonus to Tests to resist the effects of Fear, Pinning, and mind-altering Psychic Powers until the end of his next Turn. The Prelate-at-Arms’ Comrade must be within communication range for him to issue this Order.
 
 ### Piety’s Reward
 
@@ -45,7 +45,7 @@ The Prelate-at-Arms’ Comrade calls for his allies to ignore the odds and fight
 
 **Cost:** 300 xp
 
-Whenever an ally within communication range of the Prelate-at-Arms’ Comrade spends a Fate Point, he becomes invigorated by the act of pious labour. The Prelate-at-Arms may make a Hard (–20) Command Test as a Free Action; if he succeeds, he may issue the Righteous Oration Order until the end of his next Turn even if his Comrade has already used it once this Encounter.
+Whenever an ally within communication range of the Prelate-at-Arms’ Comrade spends a Fate Point, he becomes invigorated by the act of pious labour. The Prelate-at-Arms may make a Hard (–20) [Command](../skills/command-skill.md) Test as a Free Action; if he succeeds, he may issue the Righteous Oration Order until the end of his next Turn even if his Comrade has already used it once this Encounter.
 
 _Source: OW Shield of Humanity, p. 91–94_
 
@@ -87,7 +87,7 @@ Few can witness the horrors of war and remain unfazed and fewer still willingly 
 
 The Player Characters are contacted by a Prelate of the Calixian synod (either directly, if the group has a connection to the Ecclesiarchy in the form of a Player Character preacher, or through an Imperial Guard officer if not)—their squad is the closest Imperial Guard force to a battle site on Avitohol where a precious sacred relic of the Ecclesiarchy has been lost in battle with the Orks. The relic is a sanctified chainsword named Red Martyr, and it was last known to be wielded by a preacher named Tollen D’kayne.
 
-The Player Characters must first request records from headquarters regarding D’kayne’s reported death during the last planetstrike on Avitohol. This requires a Hard (–20) Common Lore (Imperial Guard) or Charm Test to acquire from the Munitorum officials in charge; this can be accomplished through the vox, but the difficulty is lowered to Difficult (–10) if the group visits a Munitorum clerk in person to try and acquire the records.
+The Player Characters must first request records from headquarters regarding D’kayne’s reported death during the last planetstrike on Avitohol. This requires a Hard (–20) [Common Lore](../skills/common-lore-skill.md) (Imperial Guard) or [Charm](../skills/charm-skill.md) Test to acquire from the Munitorum officials in charge; this can be accomplished through the vox, but the difficulty is lowered to Difficult (–10) if the group visits a Munitorum clerk in person to try and acquire the records.
 
 Once the records have been acquired, the Player Characters now have the location of D’kayne’s final battle, an otherwise undistinguished location known only as “Hill 2072” in Imperial records. According to the records, this region is thickly carpeted in corpses from both sides, and has been labelled “extremely hazardous” due to various unexploded ordnance and the high possibility of alien scavengers—Grots and Squigs—present in the area.
 

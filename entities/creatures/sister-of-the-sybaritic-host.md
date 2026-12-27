@@ -25,7 +25,7 @@ sources:
 
 **Wounds:** 12
 
-**Skills:** Awareness (Per) +10, Charm (Fel) +20, Deceive (Fel) +10, Dodge (Ag), Inquiry (Fel) +10, Interrogation (WP) +20, Intimidation (Fel) +10, Medicae (Int), Silent Move (Ag) +10
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +10, [Charm](../skills/charm-skill.md) (Fel) +20, [Deceive](../skills/deceive-skill.md) (Fel) +10, [Dodge](../skills/dodge-skill.md) (Ag), [Inquiry](../skills/inquiry-skill.md) (Fel) +10, [Interrogation](../skills/interrogation-skill.md) (WP) +20, [Intimidation](../skills/intimidate-skill.md) (Fel) +10, [Medicae](../skills/medicae-skill.md) (Int), [Silent Move](../skills/silent-move-skill.md) (Ag) +10
 
 **Talents:** [Mimic](../talents/mimic.md), [Psy Rating](../talents/psy-rating.md) (4), [Psychic Technique](../talents/psychic-technique.md)
 

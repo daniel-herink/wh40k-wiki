@@ -3,7 +3,7 @@ title: "Commanding Officers (OW)"
 slug: commanding-officers
 type: ow-regiment-creation
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [ow]
 tags: [regiment-creation, line-ow]
 sources:
@@ -70,7 +70,7 @@ _Source: OW Core Rulebook, p. 64_
 
 **Cost:** 1
 
-**Starting Skills:** Command
+**Starting Skills:** [Command](../skills/command-skill.md)
 
 The regiment’s commander is decisive and unyielding, and once set on a course of action he seldom changes his mind. While this is invaluable during many actions his regiment undertakes, it leaves his forces inflexible in the face of changing battlefields.
 
@@ -100,7 +100,7 @@ _Source: OW Core Rulebook, p. 64_
 
 **Cost:** 1
 
-**Starting Skills:** Common Lore (Imperial Guard), Common Lore (War)
+**Starting Skills:** [Common Lore](../skills/common-lore-skill.md) (Imperial Guard), [Common Lore](../skills/common-lore-skill.md) (War)
 
 The regiment’s commander is quiet and contemplative, a man of few words. When he does speak, it is with great and solemn purpose, to give commands that have been considered in exacting detail. He does not command loyalty through rhetoric or heroics, but through quiet competence, and his men have learnt to trust in his skill and rely on the chain of command.
 
@@ -120,7 +120,7 @@ _Source: OW Core Rulebook, p. 64_
 
 **Cost:** 1
 
-**Starting Skills:** Common Lore (Ecclesiarchy), Common Lore (Imperial Creed)
+**Starting Skills:** [Common Lore](../skills/common-lore-skill.md) (Ecclesiarchy), [Common Lore](../skills/common-lore-skill.md) (Imperial Creed)
 
 The regiment’s commander is a devout man, absolutely loyal to the Imperium, but lacking in his own initiative. Incapable of the imagination and daring that gets an officer noticed by his superiors, he serves as little more than their mouthpiece, accepting their commands and passing them on flawlessly to his own men. Bereft of any true command, the men must have faith if they are to survive in the fury of war.
 

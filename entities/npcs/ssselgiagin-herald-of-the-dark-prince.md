@@ -33,7 +33,7 @@ sources:
 | Armour | 3 | 3 | 3 | 6 | 3 | 3 |
 | Total defence | 13 | 13 | 13 | 16 | 13 | 13 |
 
-**Skills:** Acrobatics (Ag) +30, Athletics (S) +20, Awareness (Per) +20, Parry (WS) +30, Psyniscience (Per) +30
+**Skills:** [Acrobatics](../skills/acrobatics-skill.md) (Ag) +30, [Athletics](../skills/athletics-skill.md) (S) +20, [Awareness](../skills/awareness-skill.md) (Per) +20, [Parry](../skills/parry-skill.md) (WS) +30, [Psyniscience](../skills/psyniscience-skill.md) (Per) +30
 
 **Talents:** [Combat Master](../talents/combat-master.md), [Counter Attack](../talents/counter-attack.md), [Deathdealer](../talents/deathdealer.md), [Hard Target](../talents/hard-target.md), [Whirlwind of Death](../talents/whirlwind-of-death.md)
 

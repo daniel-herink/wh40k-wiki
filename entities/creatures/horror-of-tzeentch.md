@@ -40,7 +40,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Wounds:** 20
 
-**Skills:** Awareness (Per), Psyniscience (Per) +20, Speak Language (any one) (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Psyniscience](../skills/psyniscience-skill.md) (Per) +20, [Speak Language](../skills/speak-language-skill.md) (any one) (Int)
 
 **Talents:** None
 
@@ -80,7 +80,7 @@ _Source: DH1 Core Rulebook, p. 353_
 
 **Wounds:** 15
 
-**Skills:** Awareness (Per), Psyniscience (Per)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Psyniscience](../skills/psyniscience-skill.md) (Per)
 
 **Talents:** [Psy Rating](../talents/psy-rating.md) (3)
 
@@ -124,7 +124,7 @@ _Source: DH1 Apostasy Gambit 3: The Chaos Commandment, p. 67_
 
 **Armour:** None
 
-**Skills:** Awareness (Per), Psyniscience (Per)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Psyniscience](../skills/psyniscience-skill.md) (Per)
 
 **Talents:** [Psy Rating](../talents/psy-rating.md) (3)
 
@@ -177,7 +177,7 @@ _Source: DW Rising Tempest, p. 138_
 
 **Armour:** 4 on all locations, total defence 12
 
-**Skills:** Athletics (S) +30, Awareness (Per), Dodge (Ag), Psyniscience (Per) +10
+**Skills:** [Athletics](../skills/athletics-skill.md) (S) +30, [Awareness](../skills/awareness-skill.md) (Per), [Dodge](../skills/dodge-skill.md) (Ag), [Psyniscience](../skills/psyniscience-skill.md) (Per) +10
 
 **Talents:** [Warp Sense](../talents/warp-sense.md)
 

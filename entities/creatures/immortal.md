@@ -38,7 +38,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Wounds:** 30
 
-**Skills:** Intimidate (S) +10, Logic (Int) +20, Speak Language (Necrontyr), Tech-Use (Int) +20
+**Skills:** [Intimidate](../skills/intimidate-skill.md) (S) +10, [Logic](../skills/logic-skill.md) (Int) +20, [Speak Language](../skills/speak-language-skill.md) (Necrontyr), [Tech-Use](../skills/tech-use-skill.md) (Int) +20
 
 **Talents:** [Crack Shot](../talents/crack-shot.md), Exotic Weapon Proficiency (Gauss, Tesla), [Mighty Shot](../talents/mighty-shot.md)
 
@@ -58,7 +58,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 #### Special rules
 
-**Eternal Veteran:** Once per combat as a Half Action, a Necron Immortal may attempt a Challenging (+0) Logic Test. On a success, all [Necron Warriors](../creatures/necron-warrior.md) within 50m gain +10 to BS for one Turn. If the test is failed by three or more degrees, they suffer –10 to BS instead.
+**Eternal Veteran:** Once per combat as a Half Action, a Necron Immortal may attempt a Challenging (+0) [Logic](../skills/logic-skill.md) Test. On a success, all [Necron Warriors](../creatures/necron-warrior.md) within 50m gain +10 to BS for one Turn. If the test is failed by three or more degrees, they suffer –10 to BS instead.
 
 _Source: DW The Outer Reach, p. 130_
 
@@ -84,7 +84,7 @@ _Source: DW The Outer Reach, p. 130_
 
 **Total TB:** 10
 
-**Skills:** Intimidate (S)+10, Logic (Int)+20, Tech-Use (Int)+20
+**Skills:** [Intimidate](../skills/intimidate-skill.md) (S)+10, [Logic](../skills/logic-skill.md) (Int)+20, [Tech-Use](../skills/tech-use-skill.md) (Int)+20
 
 **Talents:** [Crack Shot](../talents/crack-shot.md)
 
@@ -125,7 +125,7 @@ _Source: BC Core Rulebook, p. 370_
 
 **Total TB:** 10
 
-**Skills:** Intimidate (S)+10, Logic (Int)+20, Tech-Use (Int)+20
+**Skills:** [Intimidate](../skills/intimidate-skill.md) (S)+10, [Logic](../skills/logic-skill.md) (Int)+20, [Tech-Use](../skills/tech-use-skill.md) (Int)+20
 
 **Talents:** [Crack Shot](../talents/crack-shot.md)
 

@@ -3,7 +3,7 @@ title: "Father Marius"
 slug: father-marius
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [npc, people-of-the-imperium, line-dw]
 sources:
@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 22
 
-**Skills:** Awareness (Per), Charm (Fel), Common Lore (Imperial Creed, Imperium) (Int) +10, Dodge (Ag), Forbidden Lore (Heresy) (Int), Literacy (Int), Medicae (Int), Scholastic Lore (Imperial Creed) (Int) +10, Speak Language (High Gothic, Low Gothic) (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Charm](../skills/charm-skill.md) (Fel), [Common Lore](../skills/common-lore-skill.md) (Imperial Creed, Imperium) (Int) +10, [Dodge](../skills/dodge-skill.md) (Ag), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Heresy) (Int), [Literacy](../skills/literacy-skill.md) (Int), [Medicae](../skills/medicae-skill.md) (Int), [Scholastic Lore](../skills/scholastic-lore-skill.md) (Imperial Creed) (Int) +10, [Speak Language](../skills/speak-language-skill.md) (High Gothic, Low Gothic) (Int)
 
 **Talents:** [Basic Weapon Training](../talents/basic-weapon-training.md) (Universal), [Cleanse and Purify](../talents/cleanse-and-purify.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Universal), [The Emperor Protects**](../talents/the-emperor-protects.md), [Unshakeable Faith](../talents/unshakeable-faith.md)
 

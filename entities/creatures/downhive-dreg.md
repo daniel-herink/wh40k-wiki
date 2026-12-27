@@ -25,7 +25,7 @@ sources:
 
 **Wounds:** 8
 
-**Skills:** Awareness (Per), Carouse (T), Common Lore (Underworld) (Int), Concealment (Ag), Deceive (Fel), Intimidate (S), Silent Move (Ag), Speak Language (Low Gothic) (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Carouse](../skills/carouse-skill.md) (T), [Common Lore](../skills/common-lore-skill.md) (Underworld) (Int), [Concealment](../skills/concealment-skill.md) (Ag), [Deceive](../skills/deceive-skill.md) (Fel), [Intimidate](../skills/intimidate-skill.md) (S), [Silent Move](../skills/silent-move-skill.md) (Ag), [Speak Language](../skills/speak-language-skill.md) (Low Gothic) (Int)
 
 **Talents:** [Melee Weapon Training](../talents/melee-weapon-training.md) (Primitive)
 

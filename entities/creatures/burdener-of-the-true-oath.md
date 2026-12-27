@@ -33,7 +33,7 @@ sources:
 | Armour | — | 1 | 1 | 1 | — | — |
 | Total defence | 3 | 4 | 4 | 4 | 3 | 3 |
 
-**Skills:** Athletics (S), Intimidate (S) +10
+**Skills:** [Athletics](../skills/athletics-skill.md) (S), [Intimidate](../skills/intimidate-skill.md) (S) +10
 
 **Talents:** [Hatred](../talents/hatred.md) (Everyone), [Iron Jaw](../talents/iron-jaw.md)
 

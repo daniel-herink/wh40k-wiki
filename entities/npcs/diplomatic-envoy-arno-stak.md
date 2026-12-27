@@ -3,7 +3,7 @@ title: "Diplomatic Envoy Arno Stak"
 slug: diplomatic-envoy-arno-stak
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [npc, people-of-the-imperium, line-dw]
 sources:
@@ -26,7 +26,7 @@ sources:
 
 **Armour:** None
 
-**Skills:** Lore: Common (Imperium) (Jericho Reach) (War) (Int), Speak Language (High Gothic) (Low Gothic) +10, Survival (Space Hulk) (Int), Literacy (Int) +10, Logic (Int), Scrutiny (Per), Trade (Linguist) (Int)
+**Skills:** [Lore: Common](../skills/common-lore-skill.md) (Imperium) (Jericho Reach) (War) (Int), [Speak Language](../skills/speak-language-skill.md) (High Gothic) (Low Gothic) +10, [Survival](../skills/survival-skill.md) (Space Hulk) (Int), [Literacy](../skills/literacy-skill.md) (Int) +10, [Logic](../skills/logic-skill.md) (Int), [Scrutiny](../skills/scrutiny-skill.md) (Per), [Trade](../skills/trade-skill.md) (Linguist) (Int)
 
 **Talents:** Favoured by the Warp, [Polyglot](../talents/polyglot.md)
 

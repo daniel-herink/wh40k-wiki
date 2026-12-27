@@ -30,7 +30,7 @@ sources:
 
 **Armour:** 5 on all locations, total defence 9
 
-**Skills:** Athletics (S), Awareness (Per), Command (Fel), Linguistics (Clan Dialect) (Int) +10, Parry (WS) +10, Survival (Per)
+**Skills:** [Athletics](../skills/athletics-skill.md) (S), [Awareness](../skills/awareness-skill.md) (Per), [Command](../skills/command-skill.md) (Fel), [Linguistics](../skills/linguistics-skill.md) (Clan Dialect) (Int) +10, [Parry](../skills/parry-skill.md) (WS) +10, [Survival](../skills/survival-skill.md) (Per)
 
 **Talents:** [Die Hard](../talents/die-hard.md), [Resistance](../talents/resistance.md) (Fear)
 

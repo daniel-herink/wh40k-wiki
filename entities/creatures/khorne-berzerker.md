@@ -25,7 +25,7 @@ sources:
 
 **Wounds:** 30
 
-**Skills:** Awareness (Per), Command (Fel) +10, Dodge (Ag) +10, Forbidden Lore (Daemons, Warp) (Int), Intimidate (S) +20, Literacy (Int), Scrutiny (Per), Speak Language (Low Gothic) (Int), Survival (Int), Swim (S)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Command](../skills/command-skill.md) (Fel) +10, [Dodge](../skills/dodge-skill.md) (Ag) +10, [Forbidden Lore](../skills/forbidden-lore-skill.md) (Daemons, Warp) (Int), [Intimidate](../skills/intimidate-skill.md) (S) +20, [Literacy](../skills/literacy-skill.md) (Int), [Scrutiny](../skills/scrutiny-skill.md) (Per), [Speak Language](../skills/speak-language-skill.md) (Low Gothic) (Int), [Survival](../skills/survival-skill.md) (Int), [Swim](../skills/swim-skill.md) (S)
 
 **Talents:** [Ambidextrous](../talents/ambidextrous.md), [Astartes Weapon Training](../talents/astartes-weapon-training.md), [Berserk Charge](../talents/berserk-charge.md), [Diehard](../talents/die-hard.md), [Fearless](../talents/fearless.md), [Frenzy](../talents/frenzy.md), [Furious Assault](../talents/furious-assault.md), [Hatred](../talents/hatred.md) (Loyalist Space Marines), [Heightened Senses](../talents/heightened-senses.md) (Sight, Sound, Smell), [Jaded](../talents/jaded.md), [Lightning Attack](../talents/lightning-attack.md), [Quick Draw](../talents/quick-draw.md), [Rapid Reload](../talents/rapid-reload.md), [Resistance](../talents/resistance.md) (psychic powers), [Swift Attack](../talents/swift-attack.md), [True Grit](../talents/true-grit.md), [Twoweapon wielder](../talents/two-weapon-wielder.md) (Melee), [Whirlwind of Death](../talents/whirlwind-of-death.md)
 

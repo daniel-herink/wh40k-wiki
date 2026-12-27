@@ -44,7 +44,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Total TB:** 3
 
-**Skills:** Acrobatics (Ag) +10, Awareness (Per), Chem-Use (Int), Common Lore (Dark Eldar) (Int), Deceive (Fel), Dodge (Ag) +20, Intimidate (S) +10, Silent Move (Ag), Sleight of Hand (Ag)
+**Skills:** [Acrobatics](../skills/acrobatics-skill.md) (Ag) +10, [Awareness](../skills/awareness-skill.md) (Per), [Chem-Use](../skills/chem-use-skill.md) (Int), [Common Lore](../skills/common-lore-skill.md) (Dark Eldar) (Int), [Deceive](../skills/deceive-skill.md) (Fel), [Dodge](../skills/dodge-skill.md) (Ag) +20, [Intimidate](../skills/intimidate-skill.md) (S) +10, [Silent Move](../skills/silent-move-skill.md) (Ag), [Sleight of Hand](../skills/sleight-of-hand-skill.md) (Ag)
 
 **Talents:** [Ambidextrous](../talents/ambidextrous.md), [Catfall](../talents/catfall.md), [Combat Master](../talents/combat-master.md), [Dark Soul](../talents/dark-soul.md), [Exotic Weapon Training](../talents/exotic-weapon-training.md) (Splinter Pistol, Wych Knife), [Hard Target](../talents/hard-target.md), [Heightened Senses](../talents/heightened-senses.md) (Hearing, Sight), [Lightning Reflexes](../talents/lightning-reflexes.md), [Pity the Weak](../talents/pity-the-weak.md), [Precise Blow](../talents/precise-blow.md), [Sprint](../talents/sprint.md), [Sure Strike](../talents/sure-strike.md), [Two-Weapon Wielder](../talents/two-weapon-wielder.md) (Ballistic, Melee), [Unarmed Warrior](../talents/unarmed-warrior.md)
 
@@ -85,7 +85,7 @@ _Source: RT The Soul Reaver, p. 125_
 
 **Total TB:** 3
 
-**Skills:** Acrobatics (Ag) +10, Awareness (Per), Common Lore (Dark Eldar), (Nexus of Shadows) (Int), Deceive (Fel), Dodge (Ag) +20, Medicae (Int), Parry (WS) +20
+**Skills:** [Acrobatics](../skills/acrobatics-skill.md) (Ag) +10, [Awareness](../skills/awareness-skill.md) (Per), [Common Lore](../skills/common-lore-skill.md) (Dark Eldar), (Nexus of Shadows) (Int), [Deceive](../skills/deceive-skill.md) (Fel), [Dodge](../skills/dodge-skill.md) (Ag) +20, [Medicae](../skills/medicae-skill.md) (Int), [Parry](../skills/parry-skill.md) (WS) +20
 
 **Talents:** [Ambidextrous](../talents/ambidextrous.md), [Catfall](../talents/catfall.md), [Combat Master](../talents/combat-master.md), [Furious Assault](../talents/furious-assault.md), [Hard Target](../talents/hard-target.md), [Jaded](../talents/jaded.md), [Lightning Reflexes](../talents/lightning-reflexes.md), [Pity the Weak](../talents/pity-the-weak.md), [Precise Blow](../talents/precise-blow.md), [Rapid Reaction](../talents/rapid-reaction.md), [Sprint](../talents/sprint.md), [Sure Strike](../talents/sure-strike.md), [Step Aside](../talents/step-aside.md), [Swift Attack](../talents/swift-attack.md), [Takedown](../talents/takedown.md), [Two-Weapon Wielder](../talents/two-weapon-wielder.md), [Unarmed Master](../talents/unarmed-master.md)
 
@@ -137,7 +137,7 @@ _Source: BC Tome of Excess, p. 97_
 
 **Total TB:** 3
 
-**Skills:** Acrobatics (Ag) +10, Athletics (S) +10, Awareness (Per) +10, Dodge (Ag) +20, Intimidate (S), Parry (WS) +10, Sleight of Hand (Ag), Stealth (Ag) +10
+**Skills:** [Acrobatics](../skills/acrobatics-skill.md) (Ag) +10, [Athletics](../skills/athletics-skill.md) (S) +10, [Awareness](../skills/awareness-skill.md) (Per) +10, [Dodge](../skills/dodge-skill.md) (Ag) +20, [Intimidate](../skills/intimidate-skill.md) (S), [Parry](../skills/parry-skill.md) (WS) +10, [Sleight of Hand](../skills/sleight-of-hand-skill.md) (Ag), [Stealth](../skills/stealth-skill.md) (Ag) +10
 
 **Talents:** [Ambidextrous](../talents/ambidextrous.md), [Assassin Strike](../talents/assassin-strike.md), [Leap Up](../talents/leap-up.md), [Sprint](../talents/sprint.md), [Swift Attack](../talents/swift-attack.md), [Two-Weapon Wielder](../talents/two-weapon-wielder.md) (Melee and Ranged)
 
@@ -191,7 +191,7 @@ _Source: OW Core Rulebook, p. 357_
 | Armour | 1 | 2 | 2 | 2 | 2 | 2 |
 | Total defence | 5 | 6 | 6 | 6 | 6 | 6 |
 
-**Skills:** Acrobatics (Ag) +10, Athletics (S) +10, Awareness (Per) +10, Dodge (Ag) +10, Intimidate (S), Parry (WS) +10, Sleight of Hand (Ag), Stealth (Ag) +10
+**Skills:** [Acrobatics](../skills/acrobatics-skill.md) (Ag) +10, [Athletics](../skills/athletics-skill.md) (S) +10, [Awareness](../skills/awareness-skill.md) (Per) +10, [Dodge](../skills/dodge-skill.md) (Ag) +10, [Intimidate](../skills/intimidate-skill.md) (S), [Parry](../skills/parry-skill.md) (WS) +10, [Sleight of Hand](../skills/sleight-of-hand-skill.md) (Ag), [Stealth](../skills/stealth-skill.md) (Ag) +10
 
 **Talents:** [Ambidextrous](../talents/ambidextrous.md), [Assassin Strike](../talents/assassin-strike.md), [Leap Up](../talents/leap-up.md), [Sprint](../talents/sprint.md), [Two-Weapon Wielder](../talents/two-weapon-wielder.md) (Melee)
 

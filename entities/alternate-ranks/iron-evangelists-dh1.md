@@ -3,7 +3,7 @@ title: "Iron Evangelists (DH1)"
 slug: iron-evangelists-dh1
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh1]
 tags: [cell-directive, line-dh1]
 sources:
@@ -28,15 +28,15 @@ Sermons in the Dark: Constant exposure to sermons on the Faith grants every memb
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Speak Language (Hive Dialect) | 100 | Skill | — |
-| Speak Language (Ship Dialect) | 100 | Skill | — |
+| [Speak Language](../skills/speak-language-skill.md) (Hive Dialect) | 100 | Skill | — |
+| [Speak Language](../skills/speak-language-skill.md) (Ship Dialect) | 100 | Skill | — |
 | [Resistance (Fear)](../talents/resistance.md) | 100 | Talent | — |
-| Blather | 200 | Skill | — |
-| Secret Tongue (Ecclesiarchy) | 200 | Skill | — |
-| Common Lore (Imperial Creed) +10 | 200 | Skill | Common Lore (Imperial Creed) |
-| Common Lore (Ecclesiarchy) | 200 | Skill | — |
+| [Blather](../skills/blather-skill.md) | 200 | Skill | — |
+| [Secret Tongue](../skills/secret-tongue-skill.md) (Ecclesiarchy) | 200 | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) (Imperial Creed) +10 | 200 | Skill | Common Lore (Imperial Creed) |
+| [Common Lore](../skills/common-lore-skill.md) (Ecclesiarchy) | 200 | Skill | — |
 | [Hatred (Heretics)](../talents/hatred.md) | 200 | Talent | — |
-| Tech-Use | 300 | Skill | — |
+| [Tech-Use](../skills/tech-use-skill.md) | 300 | Skill | — |
 | [Unshakeable Faith](../talents/unshakeable-faith.md) | 300 | Talent | — |
 | [Burden of Guilt](../talents/burden-of-guilt.md) | 300 | Talent | Pure Faith |
 | [Soul Decay](../talents/soul-decay.md) | 300 | Talent | Pure Faith, Burden of Guilt |

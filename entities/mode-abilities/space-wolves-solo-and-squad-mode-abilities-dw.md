@@ -3,7 +3,7 @@ title: "Space Wolves Solo and Squad Mode Abilities (DW)"
 slug: space-wolves-solo-and-squad-mode-abilities-dw
 type: mode-abilities
 created: 2026-12-23
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dw]
 tags: [solo-mode, squad-mode, chapter, line-dw]
 sources:
@@ -74,7 +74,7 @@ _Source: DW Core Rulebook, p. 223_
 
 ### The Hunt
 
-The Wolves of Fenris hunt. If nothing else can be said of the Space Wolves’ way of war, it is that they hunt. With raw aggression tempered by ruthless cunning and surprising discipline, the Space Wolves are not the savage berserkers many take them to be, but rather circumspect and cruel predators, closing upon their foes intimidatingly, striking only at the moment their foe is at their weakest. The Battle-Brother may call the Hunt at the start of any combat, requiring a Full Action during his first Turn. The Battle-Brother and any of those in Support Range may immediately move up to their Agility Bonus in metres towards the enemy, and make a Challenging (+0) Intimidate Test. If one or more of these Tests is passed, any enemies attacked before the start of the Battle-Brother’s next turn suffer a penalty on all Dodge and Parry Tests equal to –5x the number of Intimidate Tests passed.
+The Wolves of Fenris hunt. If nothing else can be said of the Space Wolves’ way of war, it is that they hunt. With raw aggression tempered by ruthless cunning and surprising discipline, the Space Wolves are not the savage berserkers many take them to be, but rather circumspect and cruel predators, closing upon their foes intimidatingly, striking only at the moment their foe is at their weakest. The Battle-Brother may call the Hunt at the start of any combat, requiring a Full Action during his first Turn. The Battle-Brother and any of those in Support Range may immediately move up to their Agility Bonus in metres towards the enemy, and make a Challenging (+0) [Intimidate](../skills/intimidate-skill.md) Test. If one or more of these Tests is passed, any enemies attacked before the start of the Battle-Brother’s next turn suffer a penalty on all [Dodge](../skills/dodge-skill.md) and [Parry](../skills/parry-skill.md) Tests equal to –5x the number of Intimidate Tests passed.
 
 **Improvements:** If the Battle-Brother is Rank 4 or above, the Battle-Brother and those in support range may move up to twice their Agility Bonus in metres.
 

@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 10
 
-**Skills:** Athletics (S) +10, Awareness (Per) +10, Dodge (Ag), Scrutiny (Per), Stealth (Ag) +10, Survival (Per) +30
+**Skills:** [Athletics](../skills/athletics-skill.md) (S) +10, [Awareness](../skills/awareness-skill.md) (Per) +10, [Dodge](../skills/dodge-skill.md) (Ag), [Scrutiny](../skills/scrutiny-skill.md) (Per), [Stealth](../skills/stealth-skill.md) (Ag) +10, [Survival](../skills/survival-skill.md) (Per) +30
 
 **Talents:** [Double Team](../talents/double-team.md), [Hard Target](../talents/hard-target.md), [Takedown](../talents/takedown.md), [Thunder Charge](../talents/thunder-charge.md)
 

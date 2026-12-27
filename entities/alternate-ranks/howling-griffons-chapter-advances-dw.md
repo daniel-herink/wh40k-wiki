@@ -3,7 +3,7 @@ title: "Howling Griffons Chapter Advances (DW)"
 slug: howling-griffons-chapter-advances-dw
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dw]
 tags: [chapter-advances, line-dw]
 sources:
@@ -20,9 +20,9 @@ Solo and Squad Mode abilities: [Howling Griffons](../mode-abilities/howling-grif
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Lore: Scholastic (Codex Astartes) +10 | 200 | Skill | – |
-| Lore: Scholastic (Codex Astartes) +20 | 300 | Skill | Lore: Scholastic (Codex Astartes) +10 |
-| Tactics (any one) | 200 | Skill | – |
+| [Lore: Scholastic](../skills/scholastic-lore-skill.md) (Codex Astartes) +10 | 200 | Skill | – |
+| [Lore: Scholastic](../skills/scholastic-lore-skill.md) (Codex Astartes) +20 | 300 | Skill | Lore: Scholastic (Codex Astartes) +10 |
+| [Tactics](../skills/tactics-skill.md) (any one) | 200 | Skill | – |
 | [Blademaster](../talents/blademaster.md) | 600 | Talent | WS 30, Melee Weapon Training (any) |
 | [Bolter Drill](../talents/bolter-drill.md) | 500 | Talent | – |
 | [Combat Master](../talents/combat-master.md) | 600 | Talent | WS 30 |

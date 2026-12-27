@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 3
 
-**Skills:** Athletics (S), Dodge (Ag), Intimidate (WP), Linguistics (Low Gothic), Parry (WS), Scrutiny
+**Skills:** [Athletics](../skills/athletics-skill.md) (S), [Dodge](../skills/dodge-skill.md) (Ag), [Intimidate](../skills/intimidate-skill.md) (WP), [Linguistics](../skills/linguistics-skill.md) (Low Gothic), [Parry](../skills/parry-skill.md) (WS), [Scrutiny](../skills/scrutiny-skill.md)
 
 **Talents:** [Combat Master](../talents/combat-master.md), [Double Team](../talents/double-team.md), [Frenzy](../talents/frenzy.md), [Furious Assault](../talents/furious-assault.md), [Street Fighting](../talents/street-fighting.md), [Nerves of Steel](../talents/nerves-of-steel.md)
 

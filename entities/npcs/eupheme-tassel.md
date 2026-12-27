@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 12
 
-**Skills:** Awareness (Per), Common Lore (Imperium, Administratum) (Int) +20, Common Lore (Ecclesiarchy, Imperial Creed) (Int) +10, Common Lore (Adeptus Arbites, Underworld) (Int), Ciphers (Occult) (Int), Forbidden Lore (Heresy) (Int), Literacy (Int) +20, Scholastic Lore (Bureaucracy, Judgement) (Int) +10, Scholastic Lore (Archaic, Philosophy, Occult) (Int), Speak Language (High Gothic, Low Gothic) (Int) +20, Trade (Copyist) (Int) +10
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Common Lore](../skills/common-lore-skill.md) (Imperium, Administratum) (Int) +20, [Common Lore](../skills/common-lore-skill.md) (Ecclesiarchy, Imperial Creed) (Int) +10, [Common Lore](../skills/common-lore-skill.md) (Adeptus Arbites, Underworld) (Int), [Ciphers](../skills/ciphers-skill.md) (Occult) (Int), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Heresy) (Int), [Literacy](../skills/literacy-skill.md) (Int) +20, [Scholastic Lore](../skills/scholastic-lore-skill.md) (Bureaucracy, Judgement) (Int) +10, [Scholastic Lore](../skills/scholastic-lore-skill.md) (Archaic, Philosophy, Occult) (Int), [Speak Language](../skills/speak-language-skill.md) (High Gothic, Low Gothic) (Int) +20, [Trade](../skills/trade-skill.md) (Copyist) (Int) +10
 
 **Talents:** None
 

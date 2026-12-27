@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 4
 
-**Skills:** Awareness (Per), Dodge (Ag)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Dodge](../skills/dodge-skill.md) (Ag)
 
 **Talents:** [Hard Target](../talents/hard-target.md), [Hardy](../talents/hardy.md), [Sprint](../talents/sprint.md)
 

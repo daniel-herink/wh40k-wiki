@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 16
 
-**Skills:** Awareness (Per), Chem-Use (Int), Ciphers (Int) +10, Common Lore (Tech, Cult Mechanicus) (Int), Logic (Int) +10, Medicae +10, Pilot (Civilian) (Ag) +10, Scholastic Lore (Chymistry) +10, Security (Per), Speak Language (Low Gothic, High Gothic) (Int), Secret Tongue (Techno-Cant) (Int), Tech-Use (Int) +10
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Chem-Use](../skills/chem-use-skill.md) (Int), [Ciphers](../skills/ciphers-skill.md) (Int) +10, [Common Lore](../skills/common-lore-skill.md) (Tech, Cult Mechanicus) (Int), [Logic](../skills/logic-skill.md) (Int) +10, [Medicae](../skills/medicae-skill.md) +10, [Pilot](../skills/pilot-skill.md) (Civilian) (Ag) +10, [Scholastic Lore](../skills/scholastic-lore-skill.md) (Chymistry) +10, [Security](../skills/security-skill.md) (Per), [Speak Language](../skills/speak-language-skill.md) (Low Gothic, High Gothic) (Int), [Secret Tongue](../skills/secret-tongue-skill.md) (Techno-Cant) (Int), [Tech-Use](../skills/tech-use-skill.md) (Int) +10
 
 **Talents:** [Binary Chatter](../talents/binary-chatter.md), [Chem Geld](../talents/chem-geld.md), [Feedback Screech](../talents/feedback-screech.md), [Electrical Succour](../talents/electrical-succour.md), [Energy Cache](../talents/energy-cache.md), [Luminen Charge](../talents/luminen-charge.md), [Master Chirurgeon](../talents/master-chirurgeon.md), [Mechadendrite Use](../talents/mechadendrite-use.md) (Manipulator, Utility), [Meditation](../talents/meditation.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Power, Primitive), [Pistol Training](../talents/pistol-training.md) (Bolt, Las, SP)
 

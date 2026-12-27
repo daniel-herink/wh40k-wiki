@@ -33,7 +33,7 @@ sources:
 | Armour | 4 | 4 | 4 | 5 | 4 | 4 |
 | Total defence | 8 | 8 | 8 | 9 | 8 | 8 |
 
-**Skills:** Athletics (S), Command (Fel) +20, Navigate (Stellar) (Int) +20, Parry (WS) +30
+**Skills:** [Athletics](../skills/athletics-skill.md) (S), [Command](../skills/command-skill.md) (Fel) +20, [Navigate](../skills/navigate-skill.md) (Stellar) (Int) +20, [Parry](../skills/parry-skill.md) (WS) +30
 
 **Talents:** [Blademaster](../talents/blademaster.md), [Combat Master](../talents/combat-master.md), [Counter Attack](../talents/counter-attack.md)
 

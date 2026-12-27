@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 4
 
-**Skills:** Awareness (Per) +20, Concealment (Ag) +10, Dodge (Ag), Silent Move (Ag) +10, Tracking (Int) +10
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +20, [Concealment](../skills/concealment-skill.md) (Ag) +10, [Dodge](../skills/dodge-skill.md) (Ag), [Silent Move](../skills/silent-move-skill.md) (Ag) +10, [Tracking](../skills/tracking-skill.md) (Int) +10
 
 **Talents:** None
 

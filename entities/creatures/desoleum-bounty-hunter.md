@@ -34,7 +34,7 @@ sources:
 | Armour | 1 | 3 | 3 | 3 | 3 | 3 |
 | Total defence | 4 | 6 | 6 | 6 | 6 | 6 |
 
-**Skills:** Athletics (S), Awareness (Per) +10, Common Lore (Underworld) (Int) +10, Deceive (Fel), Dodge (Ag) +10, Inquiry (Fel) +10, Interrogation (WP), Intimidate (S) +10, Scrutiny (Per), Survival (Per) +10
+**Skills:** [Athletics](../skills/athletics-skill.md) (S), [Awareness](../skills/awareness-skill.md) (Per) +10, [Common Lore](../skills/common-lore-skill.md) (Underworld) (Int) +10, [Deceive](../skills/deceive-skill.md) (Fel), [Dodge](../skills/dodge-skill.md) (Ag) +10, [Inquiry](../skills/inquiry-skill.md) (Fel) +10, [Interrogation](../skills/interrogation-skill.md) (WP), [Intimidate](../skills/intimidate-skill.md) (S) +10, [Scrutiny](../skills/scrutiny-skill.md) (Per), [Survival](../skills/survival-skill.md) (Per) +10
 
 **Talents:** [Hard Target](../talents/hard-target.md), [Quick Draw](../talents/quick-draw.md), [Takedown](../talents/takedown.md)
 

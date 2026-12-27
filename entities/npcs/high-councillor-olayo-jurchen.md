@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 3
 
-**Skills:** Awareness (Per), Command (Fel), Common Lore (Imperium) (Int), Drive (Ground Vehicle) (Ag), Literacy (Int), Speak Language (Low Gothic) (Int), Tech-Use (Int), Trade (Technomat) (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Command](../skills/command-skill.md) (Fel), [Common Lore](../skills/common-lore-skill.md) (Imperium) (Int), [Drive](../skills/drive-skill.md) (Ground Vehicle) (Ag), [Literacy](../skills/literacy-skill.md) (Int), [Speak Language](../skills/speak-language-skill.md) (Low Gothic) (Int), [Tech-Use](../skills/tech-use-skill.md) (Int), [Trade](../skills/trade-skill.md) (Technomat) (Int)
 
 **Talents:** [Basic Weapon Training](../talents/basic-weapon-training.md) (SP), [Melee Weapon Training](../talents/melee-weapon-training.md) (Primitive), [Peer](../talents/peer.md) (Workers)
 

@@ -33,7 +33,7 @@ sources:
 | Armour | — | — | — | 2 | — | — |
 | Total defence | 5 | 5 | 5 | 7 | 5 | 5 |
 
-**Skills:** Athletics (S), Intimidate (S), Survival (Per)
+**Skills:** [Athletics](../skills/athletics-skill.md) (S), [Intimidate](../skills/intimidate-skill.md) (S), [Survival](../skills/survival-skill.md) (Per)
 
 **Talents:** [Bulging Biceps](../talents/bulging-biceps.md), [Crushing Blow](../talents/crushing-blow.md), [Devastating Assault](../talents/devastating-assault.md), [Hardy](../talents/hardy.md), [Iron Jaw](../talents/iron-jaw.md), [True Grit](../talents/true-grit.md)
 

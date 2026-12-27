@@ -25,7 +25,7 @@ sources:
 
 **Wounds:** 20
 
-**Skills:** Awareness (Per), Concealment (Ag) +20, Search (Per), Shadowing (Ag) +20, Silent Move (Ag) +20
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Concealment](../skills/concealment-skill.md) (Ag) +20, [Search](../skills/search-skill.md) (Per), [Shadowing](../skills/shadowing-skill.md) (Ag) +20, [Silent Move](../skills/silent-move-skill.md) (Ag) +20
 
 **Talents:** [Melee Weapon Training](../talents/melee-weapon-training.md) (Primitive)
 

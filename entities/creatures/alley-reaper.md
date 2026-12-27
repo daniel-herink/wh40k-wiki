@@ -25,7 +25,7 @@ sources:
 
 **Wounds:** 15
 
-**Skills:** Awareness (Per) +20, Speak Language (Low Gothic) (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +20, [Speak Language](../skills/speak-language-skill.md) (Low Gothic) (Int)
 
 **Talents:** [Exotic Weapon Training](../talents/exotic-weapon-training.md) (Industrial Shears)
 

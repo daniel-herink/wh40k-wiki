@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 18
 
-**Skills:** Awareness (Per), Carouse (T), Ciphers (Tenebrae Collegium) (Int), Common Lore (Imperium) (Int), Common Lore (War) (Int) +10, Deceive (Fel) +10, Dodge (Ag), Drive (Ground Vehicles) (Ag) +10, Forbidden Lore (the Inquisition) (Int), Intimidate (S) +10, Literacy (Int), Secret Tongue (Tenebrae Collegium) (Int) +10, Speak Language (Low Gothic) (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Carouse](../skills/carouse-skill.md) (T), [Ciphers](../skills/ciphers-skill.md) (Tenebrae Collegium) (Int), [Common Lore](../skills/common-lore-skill.md) (Imperium) (Int), [Common Lore](../skills/common-lore-skill.md) (War) (Int) +10, [Deceive](../skills/deceive-skill.md) (Fel) +10, [Dodge](../skills/dodge-skill.md) (Ag), [Drive](../skills/drive-skill.md) (Ground Vehicles) (Ag) +10, [Forbidden Lore](../skills/forbidden-lore-skill.md) (the Inquisition) (Int), [Intimidate](../skills/intimidate-skill.md) (S) +10, [Literacy](../skills/literacy-skill.md) (Int), [Secret Tongue](../skills/secret-tongue-skill.md) (Tenebrae Collegium) (Int) +10, [Speak Language](../skills/speak-language-skill.md) (Low Gothic) (Int)
 
 **Talents:** [Basic Weapon Training](../talents/basic-weapon-training.md) (SP, Las, Bolt), [Iron Jaw](../talents/iron-jaw.md), [Jaded](../talents/jaded.md), [Labyrinth Conditioning](../talents/labyrinth-conditioning.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Chain, Primitive), [Nerves of Steel](../talents/nerves-of-steel.md), [Pistol Training](../talents/pistol-training.md) (Las, SP), [Rapid Reload](../talents/rapid-reload.md), [Resistance](../talents/resistance.md) (Fear, Psychic Powers), [True Grit](../talents/true-grit.md), [Unshakable Faith](../talents/unshakeable-faith.md)
 

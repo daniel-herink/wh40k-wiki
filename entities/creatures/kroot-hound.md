@@ -41,7 +41,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Wounds:** 18
 
-**Skills:** Awareness (Per) +20, Concealment (Ag) +20, Silent Move (Ag), Tracking (Int) +20
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +20, [Concealment](../skills/concealment-skill.md) (Ag) +20, [Silent Move](../skills/silent-move-skill.md) (Ag), [Tracking](../skills/tracking-skill.md) (Int) +20
 
 **Talents:** [Heightened Senses](../talents/heightened-senses.md) (Hearing, Smell), [Sprint](../talents/sprint.md), [Takedown](../talents/takedown.md)
 
@@ -89,7 +89,7 @@ _Source: DW Mark of the Xenos, p. 29_
 
 **Armour:** None
 
-**Skills:** Awareness (Per) +20, Concealment (Ag) +20, Silent Move (Ag), Tracking (Int) +20
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +20, [Concealment](../skills/concealment-skill.md) (Ag) +20, [Silent Move](../skills/silent-move-skill.md) (Ag), [Tracking](../skills/tracking-skill.md) (Int) +20
 
 **Talents:** [Heightened Senses](../talents/heightened-senses.md) (Hearing, Smell), [Sprint](../talents/sprint.md), [Takedown](../talents/takedown.md)
 
@@ -123,7 +123,7 @@ _Source: DW Rising Tempest, p. 131_
 
 **Total TB:** 3
 
-**Skills:** Athletics (S) +10, Awareness (Per) +10, Dodge (Ag), Intimidate (S), Stealth (Ag)
+**Skills:** [Athletics](../skills/athletics-skill.md) (S) +10, [Awareness](../skills/awareness-skill.md) (Per) +10, [Dodge](../skills/dodge-skill.md) (Ag), [Intimidate](../skills/intimidate-skill.md) (S), [Stealth](../skills/stealth-skill.md) (Ag)
 
 **Talents:** [Double Team](../talents/double-team.md), [Hard Target](../talents/hard-target.md), [Heightened Senses](../talents/heightened-senses.md) (Smell), [Rapid Reaction](../talents/rapid-reaction.md), [Takedown](../talents/takedown.md)
 
@@ -161,7 +161,7 @@ _Source: BC Tome of Blood, p. 79–80_
 
 **Total TB:** 3
 
-**Skills:** Athletics (S) +20, Awareness (Per) +20, Stealth (Ag) +20
+**Skills:** [Athletics](../skills/athletics-skill.md) (S) +20, [Awareness](../skills/awareness-skill.md) (Per) +20, [Stealth](../skills/stealth-skill.md) (Ag) +20
 
 **Talents:** [Frenzy](../talents/frenzy.md), [Heightened Senses](../talents/heightened-senses.md) (Hearing, Smell), [Sprint](../talents/sprint.md)
 

@@ -3,7 +3,7 @@ title: "Acuitor Mech-Assassin (DH1)"
 slug: acuitor-mech-assassin-dh1
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dh1]
 tags: [alternate-rank, line-dh1]
 sources:
@@ -42,15 +42,15 @@ Talents and traits introduced here: [Cogs Within Cogs](../talents/cogs-within-co
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Concealment | 100 | Skill | — |
-| Contortionist | 100 | Skill | — |
-| Deceive | 100 | Skill | — |
-| Demolition | 100 | Skill | — |
-| Security | 100 | Skill | — |
-| Silent Move | 100 | Skill | — |
-| Sleight of Hand | 100 | Skill | — |
-| Shadowing | 100 | Skill | — |
-| Tracking | 100 | Skill | — |
+| [Concealment](../skills/concealment-skill.md) | 100 | Skill | — |
+| [Contortionist](../skills/contortionist-skill.md) | 100 | Skill | — |
+| [Deceive](../skills/deceive-skill.md) | 100 | Skill | — |
+| [Demolition](../skills/demolition-skill.md) | 100 | Skill | — |
+| [Security](../skills/security-skill.md) | 100 | Skill | — |
+| [Silent Move](../skills/silent-move-skill.md) | 100 | Skill | — |
+| [Sleight of Hand](../skills/sleight-of-hand-skill.md) | 100 | Skill | — |
+| [Shadowing](../skills/shadowing-skill.md) | 100 | Skill | — |
+| [Tracking](../skills/tracking-skill.md) | 100 | Skill | — |
 | [Arms Master](../talents/arms-master.md) | 100 | Talent | BS 30, Basic Weapon Training (any two) |
 | [Blind Fighting](../talents/blind-fighting.md) | 100 | Talent | Per 30 |
 | [Deadeye Shot](../talents/deadeye-shot.md) | 100 | Talent | BS 30 |
@@ -60,8 +60,8 @@ Talents and traits introduced here: [Cogs Within Cogs](../talents/cogs-within-co
 | [Paranoia](../talents/paranoia.md) | 100 | Talent | — |
 | [Quick Draw](../talents/quick-draw.md) | 100 | Talent | — |
 | [Sure Strike](../talents/sure-strike.md) | 100 | Talent | WS 30 |
-| Silent Move +10 | 100 | Skill | Silent Move |
-| Tech-Use +10 | 100 | Skill | Tech-Use |
+| [Silent Move](../skills/silent-move-skill.md) +10 | 100 | Skill | Silent Move |
+| [Tech-Use](../skills/tech-use-skill.md) +10 | 100 | Skill | Tech-Use |
 | [Battle Rage](../talents/battle-rage.md) | 100 | Talent | Frenzy |
 | [Exotic Weapon Training (Any One)](../talents/exotic-weapon-training.md) | 100 | Talent | — |
 | [Frenzy](../talents/frenzy.md) | 200 | Talent | — |

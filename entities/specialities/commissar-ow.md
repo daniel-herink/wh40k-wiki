@@ -21,7 +21,7 @@ Only War [Support Specialist speciality](specialities.md).
 
 **Starting Aptitudes:** Agility, Fellowship, Finesse, Leadership, Perception, Weapon Skill, Willpower.
 
-**Starting Skills:** Command or Intimidate, Common Lore (Imperial Guard), Scholastic Lore (Tactica Imperialis).
+**Starting Skills:** [Command](../skills/command-skill.md) or [Intimidate](../skills/intimidate-skill.md), [Common Lore](../skills/common-lore-skill.md) (Imperial Guard), [Scholastic Lore](../skills/scholastic-lore-skill.md) (Tactica Imperialis).
 
 **Starting Talents:** [Air of Authority](../talents/air-of-authority.md), [Cold Hearted](../talents/cold-hearted.md) or [Unshakeable Faith](../talents/unshakeable-faith.md), [Weapon Training](../talents/weapon-training.md) (Bolt, Chain, Las or Solid Projectile).
 
@@ -39,7 +39,7 @@ The Commissar does not work alongside a Comrade like the other Player Characters
 
 **Cost:** 250 xp
 
-The members of the Squad feel the Commissar’s watchful eye upon them, keeping them in line with his strict justice. When employing the Terrify special use of the Command Skill, its effects apply to all members of his Squad, including Player Characters. Additionally, the Commissar counts as having Fear (2) for the purpose of all Terrify Tests.
+The members of the Squad feel the Commissar’s watchful eye upon them, keeping them in line with his strict justice. When employing the Terrify special use of the [Command](../skills/command-skill.md) Skill, its effects apply to all members of his Squad, including Player Characters. Additionally, the Commissar counts as having Fear (2) for the purpose of all Terrify Tests.
 
 ### Summary Execution
 
@@ -61,14 +61,14 @@ The Commissar begins to see his men falter before their enemy, and must use his 
 | Weapon Skill – Intermediate | Characteristic | Weapon Skill – Simple |
 | Willpower – Simple | Characteristic | — |
 | Willpower – Intermediate | Characteristic | Willpower – Simple |
-| Command† | Skill | — |
-| Command +10 | Skill | Command |
-| Common Lore (Imperial Guard) +10 | Skill | Common Lore (Imperial Guard) |
-| Intimidate† | Skill | — |
-| Intimidate +10 | Skill | Intimidate |
-| Parry | Skill | — |
-| Parry +10 | Skill | Parry |
-| Scholastic Lore (Tactica Imperialis) +10 | Skill | Scholastic Lore (Tactica Imperialis) |
+| [Command](../skills/command-skill.md)† | Skill | — |
+| [Command](../skills/command-skill.md) +10 | Skill | Command |
+| [Common Lore](../skills/common-lore-skill.md) (Imperial Guard) +10 | Skill | Common Lore (Imperial Guard) |
+| [Intimidate](../skills/intimidate-skill.md)† | Skill | — |
+| [Intimidate](../skills/intimidate-skill.md) +10 | Skill | Intimidate |
+| [Parry](../skills/parry-skill.md) | Skill | — |
+| [Parry](../skills/parry-skill.md) +10 | Skill | Parry |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Tactica Imperialis) +10 | Skill | Scholastic Lore (Tactica Imperialis) |
 | [Ambidextrous](../talents/ambidextrous.md) | Talent | Ag 30 |
 | [Cold Hearted](../talents/cold-hearted.md)† | Talent | — |
 | [Inspire Wrath](../talents/inspire-wrath.md) | Talent | Air of Authority |

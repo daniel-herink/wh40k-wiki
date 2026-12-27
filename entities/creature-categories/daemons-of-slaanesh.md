@@ -68,7 +68,7 @@ No sin is too excessive here, and many spend long periods with court medicaes to
 
 All Daemons of Slaanesh in this section gain the following new trait:
 
-**Soporific Musk:** Daemons of Slaanesh emit hypnotic scents that entrance and captivate their foes. Enemies engaged in melee with one or more Daemons with this trait suffer a –10 penalty to their Dodge and Parry tests.
+**Soporific Musk:** Daemons of Slaanesh emit hypnotic scents that entrance and captivate their foes. Enemies engaged in melee with one or more Daemons with this trait suffer a –10 penalty to their [Dodge](../skills/dodge-skill.md) and [Parry](../skills/parry-skill.md) tests.
 
 #### The Pastel Gardens of Thesselle
 

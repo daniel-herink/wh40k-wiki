@@ -25,7 +25,7 @@ sources:
 
 **Wounds:** 20
 
-**Skills:** Awareness (Per) +10, Climb (S) +10, Dodge (Ag) +10, Swim (S) +10
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +10, [Climb](../skills/climb-skill.md) (S) +10, [Dodge](../skills/dodge-skill.md) (Ag) +10, [Swim](../skills/swim-skill.md) (S) +10
 
 **Talents:** [Ambidextrous](../talents/ambidextrous.md), [Fearless](../talents/fearless.md), [Hard Target](../talents/hard-target.md), [Leap Up](../talents/leap-up.md), [Lightning Attack](../talents/lightning-attack.md), [Lightning Reflexes](../talents/lightning-reflexes.md), [Step Aside](../talents/step-aside.md), [Swift Attack](../talents/swift-attack.md)
 

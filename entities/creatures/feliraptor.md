@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 12
 
-**Skills:** Awareness (Per), Climb (S) +10, Tracking (Int) +10
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Climb](../skills/climb-skill.md) (S) +10, [Tracking](../skills/tracking-skill.md) (Int) +10
 
 **Talents:** [Heightened Senses](../talents/heightened-senses.md) (Sight), [Sprint](../talents/sprint.md)
 

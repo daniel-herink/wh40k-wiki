@@ -29,7 +29,7 @@ sources:
 
 **Total TB:** 7
 
-**Skills:** Athletics (S), Intimidate (S) +10, Parry (WS)
+**Skills:** [Athletics](../skills/athletics-skill.md) (S), [Intimidate](../skills/intimidate-skill.md) (S) +10, [Parry](../skills/parry-skill.md) (WS)
 
 **Talents:** [Berserk Charge](../talents/berserk-charge.md), [Furious Assault](../talents/furious-assault.md)
 

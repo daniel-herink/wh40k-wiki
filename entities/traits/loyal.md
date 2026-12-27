@@ -3,7 +3,7 @@ title: "Loyal"
 slug: loyal
 type: trait
 created: 2026-12-22
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [bc, ow]
 tags: [trait, mount-trait, line-bc, line-ow]
 sources:
@@ -30,6 +30,6 @@ _Source: BC Tome of Excess, p. 46_
 
 ### Only War
 
-Over time, some creatures develop a sense of loyalty to their riders, expressing this in both a willingness to perform dangerous actions and in the way they will stay with their masters to the bitter end, often waiting with the body of a fallen rider, unaware that their companion is seriously injured or even dead. Loyal Mounts do not leave their riders when they are Thrown from the saddle. Further, Riders gain a +10 bonus to Survival Tests when attempting to control a Mount with this Trait.
+Over time, some creatures develop a sense of loyalty to their riders, expressing this in both a willingness to perform dangerous actions and in the way they will stay with their masters to the bitter end, often waiting with the body of a fallen rider, unaware that their companion is seriously injured or even dead. Loyal Mounts do not leave their riders when they are Thrown from the saddle. Further, Riders gain a +10 bonus to [Survival](../skills/survival-skill.md) Tests when attempting to control a Mount with this Trait.
 
 _Source: OW Hammer of the Emperor, p. 138_

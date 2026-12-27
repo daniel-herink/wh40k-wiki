@@ -3,7 +3,7 @@ title: "Warp-Animated Statue"
 slug: warp-animated-statue
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [creature, tech-heresy-and-constructs, line-dw]
 sources:
@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 40
 
-**Skills:** Awareness (Per), Climb (S)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Climb](../skills/climb-skill.md) (S)
 
 **Talents:** [Ambidextrous](../talents/ambidextrous.md), [Crushing Blow](../talents/crushing-blow.md), [Combat Master](../talents/combat-master.md), [Two-Weapon Wielder](../talents/two-weapon-wielder.md) (Melee), [Whirlwind of Death](../talents/whirlwind-of-death.md)
 

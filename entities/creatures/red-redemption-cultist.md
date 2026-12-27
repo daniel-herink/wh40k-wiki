@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 10
 
-**Skills:** Awareness (Per), Common Lore (Imperium), Speak Language (Low Gothic) (Int), Trade (any one)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Common Lore](../skills/common-lore-skill.md) (Imperium), [Speak Language](../skills/speak-language-skill.md) (Low Gothic) (Int), [Trade](../skills/trade-skill.md) (any one)
 
 **Talents:** [Basic Weapon Training](../talents/basic-weapon-training.md) (Flame), [Cleanse And Purify](../talents/cleanse-and-purify.md), [Hatred](../talents/hatred.md) (heretics, mutants, psykers), [Melee Weapon Training](../talents/melee-weapon-training.md) (Primitive)
 

@@ -29,7 +29,7 @@ sources:
 
 **Total TB:** 8
 
-**Skills:** Awareness (Per), Barter (Fel), Carouse (T) +20, Command (Fel), Common Lore (Koronus Expanse, Ork), (Int), Intimidate (S) +20, Navigation (Surface, Stellar) (Int), Survival (Int) +20
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Barter](../skills/barter-skill.md) (Fel), [Carouse](../skills/carouse-skill.md) (T) +20, [Command](../skills/command-skill.md) (Fel), [Common Lore](../skills/common-lore-skill.md) (Koronus Expanse, Ork), (Int), [Intimidate](../skills/intimidate-skill.md) (S) +20, [Navigation](../skills/navigation-skill.md) (Surface, Stellar) (Int), [Survival](../skills/survival-skill.md) (Int) +20
 
 **Talents:** [Basic Weapon Training](../talents/basic-weapon-training.md) (Primitive, SP), [Berserk Charge](../talents/berserk-charge.md), [Counter Attack](../talents/counter-attack.md), [Crippling Strike](../talents/crippling-strike.md), [Crushing Blow](../talents/crushing-blow.md), [Dual Strike](../talents/dual-strike.md), [Furious Assault](../talents/furious-assault.md), [Hardy](../talents/hardy.md), [Iron Jaw](../talents/iron-jaw.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Universal), [Pistol Weapon Training](../talents/pistol-weapon-training.md) (Primitive, SP), [Resistance](../talents/resistance.md) (Cold, Heat), Speak Language (Low Gothic, Ork) (Int), [Swift Attack](../talents/swift-attack.md), [True Grit](../talents/true-grit.md), [Two-Weapon Wielder](../talents/two-weapon-wielder.md) (Melee), [Unarmed Master](../talents/unarmed-master.md), [Unarmed Warrior](../talents/unarmed-warrior.md)
 

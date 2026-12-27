@@ -26,7 +26,7 @@ sources:
 
 **Wounds:** 30
 
-**Skills:** Awareness (Per), Climb (S) +10
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Climb](../skills/climb-skill.md) (S) +10
 
 **Talents:** [Berserk Charge](../talents/berserk-charge.md), [Furious Assault](../talents/furious-assault.md), [Iron Jaw](../talents/iron-jaw.md)
 

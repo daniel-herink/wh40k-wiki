@@ -3,7 +3,7 @@ title: "Mind Cleansed"
 slug: mind-cleansed
 type: home-world
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dh1]
 tags: [home-world, line-dh1]
 sources:
@@ -43,7 +43,7 @@ sources:
 
 With portions of the subjects’ minds left more or less as blank slates waiting to be filled, their reprogrammers often use egramatic induction to burn a variety of useful skill patterns directly into the Acolyte’s cortex.
 
-**Effect:** You begin play with Deceive (Fel) and Intimidate (S) skills. You treat Common Lore (Tech) (Int) and Survival (Int) as Basic Skills. You also begin with the [Jaded](../talents/jaded.md) and [Pistol Weapon Training](../talents/pistol-weapon-training.md) (SP and Las) talents.
+**Effect:** You begin play with [Deceive](../skills/deceive-skill.md) (Fel) and [Intimidate](../skills/intimidate-skill.md) (S) skills. You treat Common Lore (Tech) (Int) and Survival (Int) as Basic Skills. You also begin with the [Jaded](../talents/jaded.md) and [Pistol Weapon Training](../talents/pistol-weapon-training.md) (SP and Las) talents.
 
 #### Failsafe Control
 

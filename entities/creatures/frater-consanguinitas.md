@@ -33,7 +33,7 @@ sources:
 | Armour | — | 1 | 1 | 2 | 1 | 1 |
 | Total defence | 3 | 4 | 4 | 5 | 4 | 4 |
 
-**Skills:** Deceive (Fel), Intimidate (S), Security (Int), Stealth (Ag), Tech-Use (Int)
+**Skills:** [Deceive](../skills/deceive-skill.md) (Fel), [Intimidate](../skills/intimidate-skill.md) (S), [Security](../skills/security-skill.md) (Int), [Stealth](../skills/stealth-skill.md) (Ag), [Tech-Use](../skills/tech-use-skill.md) (Int)
 
 **Talents:** [Enemy](../talents/enemy.md) (Mutants), [Hatred](../talents/hatred.md) (Mutants)
 
@@ -46,7 +46,7 @@ sources:
 
 ### Special rules
 
-**Faceless Peril:** When not wearing his distinctive robes, the Frater Consanguinitas has the ability to blend into a crowd, the better to make his escape. He receives a +10 bonus on his Stealth skill when he is in civilian clothing and within a crowd.
+**Faceless Peril:** When not wearing his distinctive robes, the Frater Consanguinitas has the ability to blend into a crowd, the better to make his escape. He receives a +10 bonus on his [Stealth](../skills/stealth-skill.md) skill when he is in civilian clothing and within a crowd.
 
 _Source: DH2 Enemies Within, p. 96_
 

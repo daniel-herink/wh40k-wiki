@@ -30,7 +30,7 @@ sources:
 
 **Armour:** 4 on all locations, total defence 7
 
-**Skills:** Awareness (Per) +10 , Common Lore (Underworld) (Int), Inquiry (Fel) +10, Interrogation (WP), Navigate (Int) +10, Scrutiny (Per) +10, Tech-Use (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +10 , [Common Lore](../skills/common-lore-skill.md) (Underworld) (Int), [Inquiry](../skills/inquiry-skill.md) (Fel) +10, [Interrogation](../skills/interrogation-skill.md) (WP), [Navigate](../skills/navigate-skill.md) (Int) +10, [Scrutiny](../skills/scrutiny-skill.md) (Per) +10, [Tech-Use](../skills/tech-use-skill.md) (Int)
 
 **Talents:** [Disarm](../talents/disarm.md), [Iron Jaw](../talents/iron-jaw.md), [Keen Intuition](../talents/keen-intuition.md), [Takedown](../talents/takedown.md)
 

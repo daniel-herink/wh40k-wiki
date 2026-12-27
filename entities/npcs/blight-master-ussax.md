@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 48
 
-**Skills:** Awareness (Per), Command (Fel) +20, Dodge (Ag), Forbidden Lore (Daemons, Warp) (Int), Intimidate (S) +20, Literacy (Int), Lore: Forbidden (Daemonology, Psykers, The Warp) (Int), Lore: Scholastic (Chymistry, Legend, Numerology, Occult) (Int) +10, Psyniscience (Int) +20, Scrutiny (Per) +20, Speak Language (Low Gothic) (Int), Survival (Int), Swim (S), Trade (Chymist) (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Command](../skills/command-skill.md) (Fel) +20, [Dodge](../skills/dodge-skill.md) (Ag), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Daemons, Warp) (Int), [Intimidate](../skills/intimidate-skill.md) (S) +20, [Literacy](../skills/literacy-skill.md) (Int), [Lore: Forbidden](../skills/forbidden-lore-skill.md) (Daemonology, Psykers, The Warp) (Int), [Lore: Scholastic](../skills/scholastic-lore-skill.md) (Chymistry, Legend, Numerology, Occult) (Int) +10, [Psyniscience](../skills/psyniscience-skill.md) (Int) +20, [Scrutiny](../skills/scrutiny-skill.md) (Per) +20, [Speak Language](../skills/speak-language-skill.md) (Low Gothic) (Int), [Survival](../skills/survival-skill.md) (Int), [Swim](../skills/swim-skill.md) (S), [Trade](../skills/trade-skill.md) (Chymist) (Int)
 
 **Talents:** [Astartes Weapon Training](../talents/astartes-weapon-training.md), [Crippling Strike](../talents/crippling-strike.md), [Die Hard](../talents/die-hard.md), [Fearless](../talents/fearless.md), [Hatred](../talents/hatred.md) (Loyalist Space Marines), [Heightened Senses](../talents/heightened-senses.md) (Sight, Sound, Smell, Touch), [Jaded](../talents/jaded.md), [Quick Draw](../talents/quick-draw.md), [Rapid Reload](../talents/rapid-reload.md), [Swift Attack](../talents/swift-attack.md)
 

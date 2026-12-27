@@ -25,7 +25,7 @@ sources:
 
 **Wounds:** 15
 
-**Skills:** Awareness (Per), Charm (Fel), Barter (Fel), Command (Fel) +10, Common Lore (Imperium, Merchant, Underworld) (Int), Deceive (Fel), Intimidate (S), Interrogation (Fel) +10, Inquiry (Fel), Navigation (Stellar) (Int) +10, Pilot (Space Craft) (Ag), Tech-Use (Int), Speak Language (Void Cant) (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Charm](../skills/charm-skill.md) (Fel), [Barter](../skills/barter-skill.md) (Fel), [Command](../skills/command-skill.md) (Fel) +10, [Common Lore](../skills/common-lore-skill.md) (Imperium, Merchant, Underworld) (Int), [Deceive](../skills/deceive-skill.md) (Fel), [Intimidate](../skills/intimidate-skill.md) (S), [Interrogation](../skills/interrogation-skill.md) (Fel) +10, [Inquiry](../skills/inquiry-skill.md) (Fel), [Navigation](../skills/navigation-skill.md) (Stellar) (Int) +10, [Pilot](../skills/pilot-skill.md) (Space Craft) (Ag), [Tech-Use](../skills/tech-use-skill.md) (Int), [Speak Language](../skills/speak-language-skill.md) (Void Cant) (Int)
 
 **Talents:** [Air of Authority](../talents/air-of-authority.md), [Basic Weapon Training](../talents/basic-weapon-training.md) (Universal), [Decadence](../talents/decadence.md), [Exotic Weapon Training](../talents/exotic-weapon-training.md) (any one), [Jaded](../talents/jaded.md), [Light Sleeper](../talents/light-sleeper.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Primitive, Universal), [Paranoia](../talents/paranoia.md), [Pistol Training](../talents/pistol-training.md) (Universal), [Resistance](../talents/resistance.md) (Fear), [Peer](../talents/peer.md) (Criminals or Renegades), [Swift Attack](../talents/swift-attack.md)
 

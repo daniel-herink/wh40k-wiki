@@ -29,7 +29,7 @@ sources:
 
 **Total TB:** 7
 
-**Skills:** Awareness (Per), Common Lore (War) (Int) +10, Dodge (Ag), Intimidate (WP) +20, Logic (Int), Operate (Surface) (Ag), Parry (WS), Scholastic Lore (Tactica Imperialis) +10, Scrutiny (Per) +10, Stealth (Ag) +10, Tech–Use (Int) +20
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Common Lore](../skills/common-lore-skill.md) (War) (Int) +10, [Dodge](../skills/dodge-skill.md) (Ag), [Intimidate](../skills/intimidate-skill.md) (WP) +20, [Logic](../skills/logic-skill.md) (Int), [Operate](../skills/operate-skill.md) (Surface) (Ag), [Parry](../skills/parry-skill.md) (WS), [Scholastic Lore](../skills/scholastic-lore-skill.md) (Tactica Imperialis) +10, [Scrutiny](../skills/scrutiny-skill.md) (Per) +10, [Stealth](../skills/stealth-skill.md) (Ag) +10, [Tech–Use](../skills/tech-use-skill.md) (Int) +20
 
 **Talents:** [Arms Master](../talents/arms-master.md), [Ambidextrous](../talents/ambidextrous.md), [Blind Fighting](../talents/blind-fighting.md), [Cold Hearted](../talents/cold-hearted.md), [Combat Master](../talents/combat-master.md), [Crack Shot](../talents/crack-shot.md), [Crippling Strike](../talents/crippling-strike.md), [Die Hard](../talents/die-hard.md), [Fearless](../talents/fearless.md), [Hip Shooting](../talents/hip-shooting.md), [Iron Jaw](../talents/iron-jaw.md), [Nerves of Steel](../talents/nerves-of-steel.md), [Orthoproxy](../talents/orthoproxy.md), [Prosanguine](../talents/prosanguine.md), [Resistance](../talents/resistance.md) (Psychic Powers), [Street Fighting](../talents/street-fighting.md), [Strong Minded](../talents/strong-minded.md), [Technical Knock](../talents/technical-knock.md), [True Grit](../talents/true-grit.md)
 

@@ -36,7 +36,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Wounds:** 10
 
-**Skills:** Awareness (Per), Common Lore (Tech) (Int), Speak Language (Low Gothic) (Int), Tech-Use (Int), Trade (any one)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Common Lore](../skills/common-lore-skill.md) (Tech) (Int), [Speak Language](../skills/speak-language-skill.md) (Low Gothic) (Int), [Tech-Use](../skills/tech-use-skill.md) (Int), [Trade](../skills/trade-skill.md) (any one)
 
 **Talents:** None
 
@@ -76,7 +76,7 @@ _Source: DH1 Core Rulebook, p. 344_
 
 **Armour:** none, total defence 2
 
-**Skills:** Awareness (Per), Tech-Use (Int), Trade (Any One) +10
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Tech-Use](../skills/tech-use-skill.md) (Int), [Trade](../skills/trade-skill.md) (Any One) +10
 
 **Gear:** Crew uniform
 

@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 4
 
-**Skills:** Athletics (S) +10, Awareness (Per), Stealth (Ag) +20
+**Skills:** [Athletics](../skills/athletics-skill.md) (S) +10, [Awareness](../skills/awareness-skill.md) (Per), [Stealth](../skills/stealth-skill.md) (Ag) +20
 
 **Talents:** [Crippling Strike](../talents/crippling-strike.md), [Crushing Blow](../talents/crushing-blow.md), [Takedown](../talents/takedown.md)
 

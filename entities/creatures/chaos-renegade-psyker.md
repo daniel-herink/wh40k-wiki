@@ -29,7 +29,7 @@ sources:
 
 **Total TB:** 3
 
-**Skills:** Command (Fel), Dodge (Ag), Forbidden Lore (Daemonology, Heresy) (Int), Intimidate (S), Psyniscience (WP) +20
+**Skills:** [Command](../skills/command-skill.md) (Fel), [Dodge](../skills/dodge-skill.md) (Ag), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Daemonology, Heresy) (Int), [Intimidate](../skills/intimidate-skill.md) (S), [Psyniscience](../skills/psyniscience-skill.md) (WP) +20
 
 **Talents:** [Air of Authority](../talents/air-of-authority.md), [Psy Rating](../talents/psy-rating.md) 3, [Strong Minded](../talents/strong-minded.md), [Warp Sense](../talents/warp-sense.md)
 

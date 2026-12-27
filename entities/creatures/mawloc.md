@@ -3,7 +3,7 @@ title: "Mawloc"
 slug: mawloc
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [creature, tyranids, line-dw]
 sources:
@@ -26,7 +26,7 @@ sources:
 
 **Wounds:** 160
 
-**Skills:** Awareness (Per) +10, Swim (S), Tracking (Int) +20
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +10, [Swim](../skills/swim-skill.md) (S), [Tracking](../skills/tracking-skill.md) (Int) +20
 
 **Talents:** [Ambidextrous](../talents/ambidextrous.md), [Combat Master](../talents/combat-master.md), [Fearless](../talents/fearless.md), [Furious Assault](../talents/furious-assault.md), [Heightened Senses](../talents/heightened-senses.md) (Touch), [Swift Attack](../talents/swift-attack.md)
 

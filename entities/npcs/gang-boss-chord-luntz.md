@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 12
 
-**Skills:** Awareness (Per), Carouse (T), ChemUse (Int) +10, Command (Fel), Common Lore (Imperium, Underworld) (Int) +10, Deceive (Fel), Dodge (Ag), Drive (Ground Vehicle), Evaluate (Int), Intimidate (S) +10, Scrutiny (Per), Security (Int), Speak Language (Low Gothic, Gang Cant) (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Carouse](../skills/carouse-skill.md) (T), [ChemUse](../skills/chem-use-skill.md) (Int) +10, [Command](../skills/command-skill.md) (Fel), [Common Lore](../skills/common-lore-skill.md) (Imperium, Underworld) (Int) +10, [Deceive](../skills/deceive-skill.md) (Fel), [Dodge](../skills/dodge-skill.md) (Ag), [Drive](../skills/drive-skill.md) (Ground Vehicle), [Evaluate](../skills/evaluate-skill.md) (Int), [Intimidate](../skills/intimidate-skill.md) (S) +10, [Scrutiny](../skills/scrutiny-skill.md) (Per), [Security](../skills/security-skill.md) (Int), [Speak Language](../skills/speak-language-skill.md) (Low Gothic, Gang Cant) (Int)
 
 **Talents:** [Basic Weapon Training](../talents/basic-weapon-training.md) (SP), [Melee Weapon Training](../talents/melee-weapon-training.md) (Chain, Primitive), [Pistol Training](../talents/pistol-training.md) (Las, SP)
 

@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 8
 
-**Skills:** Intimidate (S), Speak Language (Ork) (Int), Survival (Int)
+**Skills:** [Intimidate](../skills/intimidate-skill.md) (S), [Speak Language](../skills/speak-language-skill.md) (Ork) (Int), [Survival](../skills/survival-skill.md) (Int)
 
 **Talents:** [Basic Weapon Training](../talents/basic-weapon-training.md) (Primitive), [Bulging Biceps](../talents/bulging-biceps.md), [Crushing Blow](../talents/crushing-blow.md), [Furious Assault](../talents/furious-assault.md), [Hardy](../talents/hardy.md), [Iron Jaw](../talents/iron-jaw.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Primitive), [True Grit](../talents/true-grit.md)
 

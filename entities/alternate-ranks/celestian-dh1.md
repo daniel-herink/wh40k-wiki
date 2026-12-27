@@ -3,7 +3,7 @@ title: "Celestian (DH1)"
 slug: celestian-dh1
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh1]
 tags: [alternate-rank, line-dh1]
 sources:
@@ -45,8 +45,8 @@ If the stories and rumours are accurate, Celestians have accomplished many of th
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Common Lore (War) +10 | 100 | Skill | Common Lore (War) |
-| Dodge +10 | 100 | Skill | Dodge |
+| [Common Lore](../skills/common-lore-skill.md) (War) +10 | 100 | Skill | Common Lore (War) |
+| [Dodge](../skills/dodge-skill.md) +10 | 100 | Skill | Dodge |
 | [Nerves of Steel](../talents/nerves-of-steel.md) | 100 | Talent | — |
 | [Two-Weapon Wielder (Ballistic)](../talents/two-weapon-wielder.md) | 100 | Talent | BS 35, Ag 35 |
 | [Two-Weapon Wielder (Melee)](../talents/two-weapon-wielder.md) | 100 | Talent | WS 35, Ag 35 |
@@ -57,12 +57,12 @@ If the stories and rumours are accurate, Celestians have accomplished many of th
 | [Pistol Training (Melta)](../talents/pistol-training.md) | 200 | Talent | — |
 | [Sound Constitution](../talents/sound-constitution.md) | 200 | Talent | — |
 | [Strong Minded](../talents/strong-minded.md) | 200 | Talent | Resistance (Psychic Powers) |
-| Command +10 | 300 | Skill | Command |
+| [Command](../skills/command-skill.md) +10 | 300 | Skill | Command |
 | [Air of Authority](../talents/air-of-authority.md) | 300 | Talent | Fel 30 |
 | [Blind Fighting](../talents/blind-fighting.md) | 300 | Talent | Per 30 |
 | [Dual Strike](../talents/dual-strike.md) | 300 | Talent | Ag 40, Two Weapon Wielder (Melee) |
 | [Faith Talent](../talents/faith-talents.md) | 300 | Talent | Varies |
-| Intimidate +10 | 400 | Skill | Intimidate |
+| [Intimidate](../skills/intimidate-skill.md) +10 | 400 | Skill | Intimidate |
 | [Counter-Attack](../talents/counter-attack.md) | 400 | Talent | WS 40 |
 
 _Source: DH1 Blood of Martyrs, p. 89, 90_

@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 38
 
-**Skills:** Awareness (Per), Carouse (T), Charm (Fel), Command (Fel) +20, Common Lore (Underworld) (Int +10,)Deceive (Fel) +20, Dodge (Ag) +20, Forbidden Lore (Xenos) (Int) +10, Intimidate (S) +10, Literacy (Int), Scrutiny (Per), Speak Language (Low Gothic, High Gothic) (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Carouse](../skills/carouse-skill.md) (T), [Charm](../skills/charm-skill.md) (Fel), [Command](../skills/command-skill.md) (Fel) +20, [Common Lore](../skills/common-lore-skill.md) (Underworld) (Int +10,)Deceive (Fel) +20, [Dodge](../skills/dodge-skill.md) (Ag) +20, [Forbidden Lore](../skills/forbidden-lore-skill.md) (Xenos) (Int) +10, [Intimidate](../skills/intimidate-skill.md) (S) +10, [Literacy](../skills/literacy-skill.md) (Int), [Scrutiny](../skills/scrutiny-skill.md) (Per), [Speak Language](../skills/speak-language-skill.md) (Low Gothic, High Gothic) (Int)
 
 **Talents:** [Ambidextrous](../talents/ambidextrous.md), [Basic Weapon Training](../talents/basic-weapon-training.md) (Universal), [Concealed Cavity](../talents/concealed-cavity.md), [Heightened Senses](../talents/heightened-senses.md) (All), [Lightning Attack](../talents/lightning-attack.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Universal), [Pistol Weapon Training](../talents/pistol-weapon-training.md) (Universal), [Preternatural Speed](../talents/preternatural-speed.md), [Swift Attack](../talents/swift-attack.md), [Unnatural Agility](../traits/unnatural-characteristic.md) (x2), [Unnatural Strength](../traits/unnatural-characteristic.md) (x2), [Unnatural Toughness](../traits/unnatural-characteristic.md) (x2)
 

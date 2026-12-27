@@ -3,7 +3,7 @@ title: "Death-Masque"
 slug: death-masque
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [creature, eldar, line-bc]
 sources:
@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 12
 
-**Skills:** Athletics (S) +10, Awareness (P) +30, Dodge (Ag) +10, Parry (WS), Stealth (Ag) +10, Survival (Per) +20
+**Skills:** [Athletics](../skills/athletics-skill.md) (S) +10, [Awareness](../skills/awareness-skill.md) (P) +30, [Dodge](../skills/dodge-skill.md) (Ag) +10, [Parry](../skills/parry-skill.md) (WS), [Stealth](../skills/stealth-skill.md) (Ag) +10, [Survival](../skills/survival-skill.md) (Per) +20
 
 **Talents:** [Berserk Charge](../talents/berserk-charge.md), [Swift Attack](../talents/swift-attack.md), [True Grit](../talents/true-grit.md)
 

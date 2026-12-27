@@ -3,7 +3,7 @@ title: "Acheros Salient Solo and Squad Mode Abilities (DW)"
 slug: acheros-salient-solo-and-squad-mode-abilities-dw
 type: mode-abilities
 created: 2026-12-23
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dw]
 tags: [solo-mode, squad-mode, salient, line-dw]
 sources:
@@ -55,9 +55,9 @@ _Source: DW The Jericho Reach, p. 25_
 
 ### Sense Corruption
 
-Space Marines active within the Acheros Salient must continuously deal with human forces that are exposed to the taint of Chaos. The vast majority of these humans have no inherent resistance to deal with the horrors that they encounter during the ongoing conflict. Because of this, it is tragically common for them to fall prey to the corruption of the warp. There have been numerous instances in which Space Marines unexpectedly fell prey to attack from allies who had been turned to the path of the Ruinous Powers. Some Battle-Brothers choose to devote time to studying the effects of corruption upon the mortal form. They closely examine Inquisition records and even participate in the interrogation of heretics taken as prisoners. This extended study and exposure can grant them an additional ability to detect those mortals who have taken their first steps upon the path towards Chaos. A Space Marine with this ability gains +30 to detect falsehoods and untruths, as well as deliberate attempts to conceal allegiance. Furthermore, any time the Battle-Brother is in the presence of an artefact that a human has used in the service of Chaos, he may make a Challenging (+0) Awareness Test to immediately sense its presence.
+Space Marines active within the Acheros Salient must continuously deal with human forces that are exposed to the taint of Chaos. The vast majority of these humans have no inherent resistance to deal with the horrors that they encounter during the ongoing conflict. Because of this, it is tragically common for them to fall prey to the corruption of the warp. There have been numerous instances in which Space Marines unexpectedly fell prey to attack from allies who had been turned to the path of the Ruinous Powers. Some Battle-Brothers choose to devote time to studying the effects of corruption upon the mortal form. They closely examine Inquisition records and even participate in the interrogation of heretics taken as prisoners. This extended study and exposure can grant them an additional ability to detect those mortals who have taken their first steps upon the path towards Chaos. A Space Marine with this ability gains +30 to detect falsehoods and untruths, as well as deliberate attempts to conceal allegiance. Furthermore, any time the Battle-Brother is in the presence of an artefact that a human has used in the service of Chaos, he may make a Challenging (+0) [Awareness](../skills/awareness-skill.md) Test to immediately sense its presence.
 
-**Improvement:** When a Battle-Brother with this ability reaches Rank 6, he becomes even more aware of the subtle cues that accompany the Chaos taint. Any time that he socially interacts with a human character, he may choose to make a Scrutiny Test with a +20 bonus against the target’s Deceive. On success, he immediately becomes aware if the target has any sympathies towards the Ruinous Powers.
+**Improvement:** When a Battle-Brother with this ability reaches Rank 6, he becomes even more aware of the subtle cues that accompany the Chaos taint. Any time that he socially interacts with a human character, he may choose to make a [Scrutiny](../skills/scrutiny-skill.md) Test with a +20 bonus against the target’s Deceive. On success, he immediately becomes aware if the target has any sympathies towards the Ruinous Powers.
 
 _Source: DW The Jericho Reach, p. 26_
 

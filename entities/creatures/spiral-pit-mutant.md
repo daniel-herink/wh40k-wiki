@@ -33,7 +33,7 @@ sources:
 | Armour | — | 1 | 1 | 1 | 1 | 1 |
 | Total defence | 4 | 5 | 5 | 5 | 5 | 5 |
 
-**Skills:** Stealth (Ag) +20, Survival (Per) +20
+**Skills:** [Stealth](../skills/stealth-skill.md) (Ag) +20, [Survival](../skills/survival-skill.md) (Per) +20
 
 **Talents:** [Resistance](../talents/resistance.md) (Radiation)
 

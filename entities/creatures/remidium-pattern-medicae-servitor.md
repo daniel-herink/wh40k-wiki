@@ -25,7 +25,7 @@ sources:
 
 **Wounds:** 10
 
-**Skills:** Awareness (Per), Medicae (Int) +20
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Medicae](../skills/medicae-skill.md) (Int) +20
 
 **Talents:** [Master Chirurgeon](../talents/master-chirurgeon.md), [Mechadendrite Use](../talents/mechadendrite-use.md) (Medicae), [Talented](../talents/talented.md) (Medicae)
 

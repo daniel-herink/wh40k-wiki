@@ -58,12 +58,12 @@ _Source: BC Core Rulebook, p. 150_
 
 ### Only War
 
-Some weapons belch great gouts of flame, igniting anything they strike. If a target of a Flame attack is hit (even if he suffers no Damage), he must succeed on an Agility Test or be set on fire (see page 266). If the target of the Flame attack is a Vehicle, the pilot of the vehicle must make the appropriate Operate Skill Test with a bonus equal to the Vehicle Armour value on the facing hit by the Flame Attack. If the pilot fails, the Vehicle immediately catches fire (see the On Fire! sidebar on page 284).
+Some weapons belch great gouts of flame, igniting anything they strike. If a target of a Flame attack is hit (even if he suffers no Damage), he must succeed on an Agility Test or be set on fire (see page 266). If the target of the Flame attack is a Vehicle, the pilot of the vehicle must make the appropriate [Operate](../skills/operate-skill.md) Skill Test with a bonus equal to the Vehicle Armour value on the facing hit by the Flame Attack. If the pilot fails, the Vehicle immediately catches fire (see the On Fire! sidebar on page 284).
 
 _Source: OW Core Rulebook, p. 170_
 
 ### Dark Heresy (2nd ed.)
 
-Using materials such as promethium and incendiary powders, this weapon ignites with primordial fire. Whenever a target is struck by an attack with this quality (even if he suffers no damage), he must make an Agility test or be set on fire (see page 243). If the target of the Flame attack is a vehicle, the pilot must make the appropriate Operate skill test with a bonus equal to the vehicle’s Armour value on the facing hit by the Flame attack. If the pilot fails, the vehicle immediately catches fire (see the On Fire! sidebar on page 263).
+Using materials such as promethium and incendiary powders, this weapon ignites with primordial fire. Whenever a target is struck by an attack with this quality (even if he suffers no damage), he must make an Agility test or be set on fire (see page 243). If the target of the Flame attack is a vehicle, the pilot must make the appropriate [Operate](../skills/operate-skill.md) skill test with a bonus equal to the vehicle’s Armour value on the facing hit by the Flame attack. If the pilot fails, the vehicle immediately catches fire (see the On Fire! sidebar on page 263).
 
 _Source: DH2 Core Rulebook, p. 146_

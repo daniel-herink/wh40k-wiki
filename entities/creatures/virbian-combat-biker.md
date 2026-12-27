@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 3
 
-**Skills:** Athletics (S), Awareness (Per), Dodge (Ag), Linguistics (Low Gothic), Navigate (Surface), Operate (Ground) +10, Stealth (Ag), Survival (Per) +10
+**Skills:** [Athletics](../skills/athletics-skill.md) (S), [Awareness](../skills/awareness-skill.md) (Per), [Dodge](../skills/dodge-skill.md) (Ag), [Linguistics](../skills/linguistics-skill.md) (Low Gothic), [Navigate](../skills/navigate-skill.md) (Surface), [Operate](../skills/operate-skill.md) (Ground) +10, [Stealth](../skills/stealth-skill.md) (Ag), [Survival](../skills/survival-skill.md) (Per) +10
 
 **Talents:** [Iron Jaw](../talents/iron-jaw.md)
 

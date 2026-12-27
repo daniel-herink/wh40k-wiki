@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 15
 
-**Skills:** Awareness (Per), Concealment (Ag) +30, Dodge (Ag), Interrogation (WP), Psyniscience (Per), Shadowing (Ag) +20, Silent Move (Ag) +20, Speak Language (any one) (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Concealment](../skills/concealment-skill.md) (Ag) +30, [Dodge](../skills/dodge-skill.md) (Ag), [Interrogation](../skills/interrogation-skill.md) (WP), [Psyniscience](../skills/psyniscience-skill.md) (Per), [Shadowing](../skills/shadowing-skill.md) (Ag) +20, [Silent Move](../skills/silent-move-skill.md) (Ag) +20, [Speak Language](../skills/speak-language-skill.md) (any one) (Int)
 
 **Talents:** None
 

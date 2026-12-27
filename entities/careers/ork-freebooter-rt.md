@@ -35,7 +35,7 @@ _Source: RT Into the Storm, p. 67_
 
 ## Starting package
 
-**Starting Skills:** Awareness (Per), Barter (Fel), Carouse (T), Common Lore (War) (Int), Speak Language (Low Gothic)
+**Starting Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Barter](../skills/barter-skill.md) (Fel), [Carouse](../skills/carouse-skill.md) (T), [Common Lore](../skills/common-lore-skill.md) (War) (Int), [Speak Language](../skills/speak-language-skill.md) (Low Gothic)
 
 **Starting Talents:** Basic Weapon Training (Primitive, SP), Melee Weapon Training (Universal), Peer (Own Klan), Pistol Weapon Training (Primitive, SP)
 
@@ -67,16 +67,16 @@ Rank 1, 5,000–6,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Awareness | 100 | Skill | — |
-| Carouse | 100 | Skill | — |
-| Common Lore (War) | 100 | Skill | — |
+| [Awareness](../skills/awareness-skill.md) | 100 | Skill | — |
+| [Carouse](../skills/carouse-skill.md) | 100 | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) (War) | 100 | Skill | — |
 | [Basic Weapon Training (Primitive)](../talents/basic-weapon-training.md) | 100 | Talent | — |
 | [Pistol Weapon Training (Primitive)](../talents/pistol-weapon-training.md) | 100 | Talent | — |
-| Barter | 200 | Skill | — |
-| Drive (Ground Vehicle) | 200 | Skill | — |
-| Drive (Walker) | 200 | Skill | — |
-| Speak Language (Low Gothic) | 200 | Skill | — |
-| Survival | 200 | Skill | — |
+| [Barter](../skills/barter-skill.md) | 200 | Skill | — |
+| [Drive](../skills/drive-skill.md) (Ground Vehicle) | 200 | Skill | — |
+| [Drive](../skills/drive-skill.md) (Walker) | 200 | Skill | — |
+| [Speak Language](../skills/speak-language-skill.md) (Low Gothic) | 200 | Skill | — |
+| [Survival](../skills/survival-skill.md) | 200 | Skill | — |
 | [Ambidextrous](../talents/ambidextrous.md) | 200 | Talent | Ag 30 |
 | [Basic Weapon Training (SP)](../talents/basic-weapon-training.md) | 200 | Talent | — |
 | [Peer (Own Klan)](../talents/peer.md) | 200 | Talent | Fel 30 |
@@ -95,20 +95,20 @@ Rank 2, 7,000–9,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Carouse +10 | 100 | Skill | Carouse |
-| Intimidate +10 | 100 | Skill | Intimidate |
-| Common Lore (Orks) +10 | 200 | Skill | Common Lore (Orks) |
-| Common Lore (War) +10 | 200 | Skill | Common Lore (War) |
-| Dodge | 200 | Skill | — |
-| Speak Language (Ork) +10 | 200 | Skill | Speak Language (Ork) |
+| [Carouse](../skills/carouse-skill.md) +10 | 100 | Skill | Carouse |
+| [Intimidate](../skills/intimidate-skill.md) +10 | 100 | Skill | Intimidate |
+| [Common Lore](../skills/common-lore-skill.md) (Orks) +10 | 200 | Skill | Common Lore (Orks) |
+| [Common Lore](../skills/common-lore-skill.md) (War) +10 | 200 | Skill | Common Lore (War) |
+| [Dodge](../skills/dodge-skill.md) | 200 | Skill | — |
+| [Speak Language](../skills/speak-language-skill.md) (Ork) +10 | 200 | Skill | Speak Language (Ork) |
 | [Exotic Weapon Training (Big Shoota)](../talents/exotic-weapon-training.md) | 200 | Talent | — |
 | [Exotic Weapon Training (Burna)](../talents/exotic-weapon-training.md) | 200 | Talent | — |
 | [Exotic Weapon Training (Rokkit Launcha)](../talents/exotic-weapon-training.md) | 200 | Talent | — |
 | [Heavy Weapon Training (SP)](../talents/heavy-weapon-training.md) | 200 | Talent | — |
 | [Rapid Reload](../talents/rapid-reload.md) | 200 | Talent | — |
 | [Sound Constitution (x2)](../talents/sound-constitution.md) | 200 | Talent | — |
-| Common Lore (Imperium) | 300 | Skill | — |
-| Forbidden Lore (Xenos) | 300 | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) (Imperium) | 300 | Skill | — |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Xenos) | 300 | Skill | — |
 | [Bulging Biceps](../talents/bulging-biceps.md) | 300 | Talent | S 45 |
 | [Disturbing Voice](../talents/disturbing-voice.md) | 300 | Talent | — |
 | [Nerves of Steel](../talents/nerves-of-steel.md) | 300 | Talent | — |
@@ -122,18 +122,18 @@ Rank 3, 10,000–12,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Awareness +10 | 100 | Skill | Awareness |
+| [Awareness](../skills/awareness-skill.md) +10 | 100 | Skill | Awareness |
 | [Decadence](../talents/decadence.md) | 100 | Talent | T 30 |
-| Carouse +20 | 200 | Skill | Carouse +10 |
-| Drive (Ground Vehicle) +10 | 200 | Skill | Drive (Ground Vehicle) |
-| Drive (Walker) +10 | 200 | Skill | Drive (Walker) |
-| Intimidate +20 | 200 | Skill | Intimidate +10 |
-| Survival +10 | 200 | Skill | Survival |
+| [Carouse](../skills/carouse-skill.md) +20 | 200 | Skill | Carouse +10 |
+| [Drive](../skills/drive-skill.md) (Ground Vehicle) +10 | 200 | Skill | Drive (Ground Vehicle) |
+| [Drive](../skills/drive-skill.md) (Walker) +10 | 200 | Skill | Drive (Walker) |
+| [Intimidate](../skills/intimidate-skill.md) +20 | 200 | Skill | Intimidate +10 |
+| [Survival](../skills/survival-skill.md) +10 | 200 | Skill | Survival |
 | [Die Hard](../talents/die-hard.md) | 200 | Talent | WP 40 |
 | [Hardy](../talents/hardy.md) | 200 | Talent | T 40 |
 | [Sound Constitution (x2)](../talents/sound-constitution.md) | 200 | Talent | — |
-| Command | 300 | Skill | — |
-| Common Lore (Imperial Guard) | 300 | Skill | — |
+| [Command](../skills/command-skill.md) | 300 | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) (Imperial Guard) | 300 | Skill | — |
 | [Da Nekst Best Fing](../talents/da-nekst-best-fing.md) | 300 | Talent | Ork, Mob Rule |
 | [Heavy Weapons Training (Bolt)](../talents/heavy-weapon-training.md) | 300 | Talent | — |
 | [Jaded](../talents/jaded.md) | 300 | Talent | WP 30 |
@@ -149,16 +149,16 @@ Rank 4, 13,000–16,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Barter +10 | 200 | Skill | Barter |
-| Common Lore (Orks) +20 | 200 | Skill | Common Lore (Orks) +10 |
-| Common Lore (War) +20 | 200 | Skill | Common Lore (War) +10 |
-| Speak Language (Ork) +20 | 200 | Skill | Speak Language (Ork) +10 |
+| [Barter](../skills/barter-skill.md) +10 | 200 | Skill | Barter |
+| [Common Lore](../skills/common-lore-skill.md) (Orks) +20 | 200 | Skill | Common Lore (Orks) +10 |
+| [Common Lore](../skills/common-lore-skill.md) (War) +20 | 200 | Skill | Common Lore (War) +10 |
+| [Speak Language](../skills/speak-language-skill.md) (Ork) +20 | 200 | Skill | Speak Language (Ork) +10 |
 | [Light Sleeper](../talents/light-sleeper.md) | 200 | Talent | Per 30 |
 | [Sound Constitution (x2)](../talents/sound-constitution.md) | 200 | Talent | — |
 | [Talented (Intimidate)](../talents/talented.md) | 200 | Talent | — |
-| Command +10 | 300 | Skill | Command |
-| Forbidden Lore (Xenos) +10 | 300 | Skill | Forbidden Lore (Xenos) |
-| Pilot (Flyer) | 300 | Skill | — |
+| [Command](../skills/command-skill.md) +10 | 300 | Skill | Command |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Xenos) +10 | 300 | Skill | Forbidden Lore (Xenos) |
+| [Pilot](../skills/pilot-skill.md) (Flyer) | 300 | Skill | — |
 | [Heavy Weapon Training (Choose One) (x2)](../talents/heavy-weapon-training.md) | 300 | Talent | — |
 | [Runtz (x2)](../talents/runtz.md) | 300 | Talent | Ork |
 | [Ded ‘Ard](../talents/ded-ard.md) | 500 | Talent | Ork, ‘Ard, T 50 |
@@ -174,17 +174,17 @@ Rank 5, 17,000–20,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Awareness +20 | 200 | Skill | Awareness +10 |
-| Dodge +10 | 200 | Skill | Dodge |
-| Drive (Ground Vehicle) +20 | 200 | Skill | Drive (Ground Vehicle) +10 |
-| Drive (Walker) +20 | 200 | Skill | Drive (Walker) +10 |
-| Speak Language (Low Gothic) +10 | 200 | Skill | Speak Language (Low Gothic) |
-| Survival +20 | 200 | Skill | Survival |
+| [Awareness](../skills/awareness-skill.md) +20 | 200 | Skill | Awareness +10 |
+| [Dodge](../skills/dodge-skill.md) +10 | 200 | Skill | Dodge |
+| [Drive](../skills/drive-skill.md) (Ground Vehicle) +20 | 200 | Skill | Drive (Ground Vehicle) +10 |
+| [Drive](../skills/drive-skill.md) (Walker) +20 | 200 | Skill | Drive (Walker) +10 |
+| [Speak Language](../skills/speak-language-skill.md) (Low Gothic) +10 | 200 | Skill | Speak Language (Low Gothic) |
+| [Survival](../skills/survival-skill.md) +20 | 200 | Skill | Survival |
 | [Peer (Any Ork)](../talents/peer.md) | 200 | Talent | Fel 30 |
 | [Sound Constitution (x2)](../talents/sound-constitution.md) | 200 | Talent | — |
-| Command +10 | 300 | Skill | Command |
-| Common Lore (Imperial Guard) +10 | 300 | Skill | Common Lore (Imperial Guard) |
-| Pilot (Personal) | 300 | Skill | — |
+| [Command](../skills/command-skill.md) +10 | 300 | Skill | Command |
+| [Common Lore](../skills/common-lore-skill.md) (Imperial Guard) +10 | 300 | Skill | Common Lore (Imperial Guard) |
+| [Pilot](../skills/pilot-skill.md) (Personal) | 300 | Skill | — |
 | [Hulking](../traits/size.md) | 300 | Talent | S 50, T 50 |
 | [Berserk Charge](../talents/berserk-charge.md) | 500 | Talent | — |
 | [Give it Sum Dakka!](../talents/give-it-sum-dakka.md) | 500 | Talent | Ork, Bulging Biceps, Strength 50 |
@@ -196,14 +196,14 @@ Rank 6, 21,000–24,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Climb | 200 | Skill | — |
+| [Climb](../skills/climb-skill.md) | 200 | Skill | — |
 | [Double Team](../talents/double-team.md) | 200 | Talent | — |
 | [Sound Constitution (x2)](../talents/sound-constitution.md) | 200 | Talent | — |
 | [Talented (Choose One)](../talents/talented.md) | 200 | Talent | — |
-| Common Lore (Imperium) +10 | 300 | Skill | Common Lore (Imperium) |
-| Forbidden Lore (Xenos) +20 | 300 | Skill | Forbidden Lore (Xenos) |
-| Pilot (Flyer) +10 | 300 | Skill | Pilot (Flyer) |
-| Pilot (Spacecraft) | 300 | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) (Imperium) +10 | 300 | Skill | Common Lore (Imperium) |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Xenos) +20 | 300 | Skill | Forbidden Lore (Xenos) |
+| [Pilot](../skills/pilot-skill.md) (Flyer) +10 | 300 | Skill | Pilot (Flyer) |
+| [Pilot](../skills/pilot-skill.md) (Spacecraft) | 300 | Skill | — |
 | [Cleanse and Purify](../talents/cleanse-and-purify.md) | 500 | Talent | Flame Weapon Training (Universal) |
 | [Combat Master](../talents/combat-master.md) | 500 | Talent | WS 30 |
 | [Flame Weapon Training (Universal)](../talents/flame-weapon-training.md) | 500 | Talent | — |
@@ -222,13 +222,13 @@ Rank 7, 25,000–29,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Barter +20 | 200 | Skill | Barter +10 |
-| Swim | 200 | Skill | — |
+| [Barter](../skills/barter-skill.md) +20 | 200 | Skill | Barter +10 |
+| [Swim](../skills/swim-skill.md) | 200 | Skill | — |
 | [Peer (Any Ork) (x2)](../talents/peer.md) | 200 | Talent | Fel 30 |
 | [Sound Constitution (x2)](../talents/sound-constitution.md) | 200 | Talent | — |
-| Command +20 | 300 | Skill | Command +10 |
-| Common Lore (Imperial Guard) +20 | 300 | Skill | Common Lore (Imperial Guard) +10 |
-| Pilot (Personal) +10 | 300 | Skill | Pilot (Personal) |
+| [Command](../skills/command-skill.md) +20 | 300 | Skill | Command +10 |
+| [Common Lore](../skills/common-lore-skill.md) (Imperial Guard) +20 | 300 | Skill | Common Lore (Imperial Guard) +10 |
+| [Pilot](../skills/pilot-skill.md) (Personal) +10 | 300 | Skill | Pilot (Personal) |
 | [Battle Rage](../talents/battle-rage.md) | 500 | Talent | Frenzy |
 | [Blademaster](../talents/blademaster.md) | 500 | Talent | WS 30 |
 | [Combat Sense](../talents/combat-sense.md) | 500 | Talent | Per 40 |
@@ -247,13 +247,13 @@ Rank 8, 30,000–34,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Climb +10 | 200 | Skill | Climb |
-| Swim +10 | 200 | Skill | Swim |
+| [Climb](../skills/climb-skill.md) +10 | 200 | Skill | Climb |
+| [Swim](../skills/swim-skill.md) +10 | 200 | Skill | Swim |
 | [Heavy Weapon Training (x2)](../talents/heavy-weapon-training.md) | 200 | Talent | — |
 | [Resistance (Psychic Powers)](../talents/resistance.md) | 200 | Talent | — |
-| Common Lore (Imperium) +20 | 300 | Skill | Common Lore (Imperium) +10 |
-| Pilot (Flyer) +20 | 300 | Skill | Pilot (Flyer) +10 |
-| Pilot (Spacecraft) 10 + | 300 | Skill | Pilot (Spacecraft) |
+| [Common Lore](../skills/common-lore-skill.md) (Imperium) +20 | 300 | Skill | Common Lore (Imperium) +10 |
+| [Pilot](../skills/pilot-skill.md) (Flyer) +20 | 300 | Skill | Pilot (Flyer) +10 |
+| [Pilot](../skills/pilot-skill.md) (Spacecraft) 10 + | 300 | Skill | Pilot (Spacecraft) |
 | [Basic Weapon Training (Universal)](../talents/basic-weapon-training.md) | 500 | Talent | — |
 | [Counter Attack](../talents/counter-attack.md) | 500 | Talent | WS 40 |
 | [Dual Shot](../talents/dual-shot.md) | 500 | Talent | Ag 40, Two-Weapon Wielder (Ballistic) |

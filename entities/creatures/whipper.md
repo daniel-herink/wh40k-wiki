@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 8
 
-**Skills:** Awareness (Per), Concealment +20 (Ag)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Concealment](../skills/concealment-skill.md) +20 (Ag)
 
 **Talents:** None
 

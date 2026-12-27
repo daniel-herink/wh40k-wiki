@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 12
 
-**Skills:** Awareness (Per), Barter (Fel) +10, Chem-Use (Int), Ciphers (Acolyte) (Int) +10, Common Lore (Adeptus Arbites, Administratum, Ecclesiarchy, Imperial Creed, Imperium, Underworld) (Int) +10, Common Lore (Machine Cult, Tech, War) (Int), Deceive (Fel) +20, Disguise (Fel) +10, Evaluate (Int) +10, Forbidden Lore (Cults, Heresy, Inquisition) (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Barter](../skills/barter-skill.md) (Fel) +10, [Chem-Use](../skills/chem-use-skill.md) (Int), [Ciphers](../skills/ciphers-skill.md) (Acolyte) (Int) +10, [Common Lore](../skills/common-lore-skill.md) (Adeptus Arbites, Administratum, Ecclesiarchy, Imperial Creed, Imperium, Underworld) (Int) +10, [Common Lore](../skills/common-lore-skill.md) (Machine Cult, Tech, War) (Int), [Deceive](../skills/deceive-skill.md) (Fel) +20, [Disguise](../skills/disguise-skill.md) (Fel) +10, [Evaluate](../skills/evaluate-skill.md) (Int) +10, [Forbidden Lore](../skills/forbidden-lore-skill.md) (Cults, Heresy, Inquisition) (Int)
 
 _Source: DH1 Haarlock's Legacy 1: Tattered Fates, p. 62_
 

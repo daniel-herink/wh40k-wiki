@@ -33,7 +33,7 @@ sources:
 | Armour | 2 | 2 | 2 | 4 | 3 | 3 |
 | Total defence | 6 | 6 | 6 | 8 | 7 | 7 |
 
-**Skills:** Athletics (S), Command (Fel) +10, Intimidate (S) +10, Parry (WS) +10, Survival (Per) +10
+**Skills:** [Athletics](../skills/athletics-skill.md) (S), [Command](../skills/command-skill.md) (Fel) +10, [Intimidate](../skills/intimidate-skill.md) (S) +10, [Parry](../skills/parry-skill.md) (WS) +10, [Survival](../skills/survival-skill.md) (Per) +10
 
 **Talents:** [Ambidextrous](../talents/ambidextrous.md), [Battle Rage](../talents/battle-rage.md), [Die Hard](../talents/die-hard.md), [Frenzy](../talents/frenzy.md), [Two Weapon Wielder](../talents/two-weapon-wielder.md)
 

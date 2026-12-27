@@ -3,7 +3,7 @@ title: "Bastion of Iron Will"
 slug: bastion-of-iron-will
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-26
 lines: [rt, dw, bc, ow, dh2]
 tags: [talent, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -28,7 +28,7 @@ sources:
 
 ## Rules text
 
-The Explorer’s sheer willpower and psychic focus have become one and the same over years of practice and training, such that their combined use is second nature. He doubles his defensive Psy Rating on any Opposed Test involving the Psyniscience Skill or Psychic Techniques.
+The Explorer’s sheer willpower and psychic focus have become one and the same over years of practice and training, such that their combined use is second nature. He doubles his defensive Psy Rating on any Opposed Test involving the [Psyniscience](../skills/psyniscience-skill.md) Skill or Psychic Techniques.
 
 _Source: RT Core Rulebook, p. 95_
 
@@ -36,7 +36,7 @@ Same text in: DW Core Rulebook, p. 115.
 
 ### Black Crusade
 
-The character’s sheer willpower and psychic focus have become one and the same over years of practice and training, such that their combined use is second nature. The character adds 5 x his Psy Rating on any Opposed Test involving defending against the Psyniscience Skill or Psychic Powers.
+The character’s sheer willpower and psychic focus have become one and the same over years of practice and training, such that their combined use is second nature. The character adds 5 x his Psy Rating on any Opposed Test involving defending against the [Psyniscience](../skills/psyniscience-skill.md) Skill or Psychic Powers.
 
 _Source: BC Core Rulebook, p. 120_
 

@@ -25,7 +25,7 @@ sources:
 
 **Wounds:** 12
 
-**Skills:** Awareness (Per), Forbidden Lore (Dark Eldar) (Int), Interrogation (WP) +10, Scrutiny (Per), Speak Language (Low Gothic, Dark Eldar) (Int), Wrangling (Int) +10, Concealment (Ag) +10, Silent Move (Ag) +10, Tracking (Int) +10
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Dark Eldar) (Int), [Interrogation](../skills/interrogation-skill.md) (WP) +10, [Scrutiny](../skills/scrutiny-skill.md) (Per), [Speak Language](../skills/speak-language-skill.md) (Low Gothic, Dark Eldar) (Int), [Wrangling](../skills/wrangling-skill.md) (Int) +10, [Concealment](../skills/concealment-skill.md) (Ag) +10, [Silent Move](../skills/silent-move-skill.md) (Ag) +10, [Tracking](../skills/tracking-skill.md) (Int) +10
 
 **Talents:** [Basic Weapon Training](../talents/basic-weapon-training.md) (Las, SP, Exotic), [Fearless](../talents/fearless.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Primitive, Shock, Power), [Pistol Training](../talents/pistol-training.md) (Las, SP, Exotic), [Unnatural Agility](../traits/unnatural-characteristic.md) (×2)
 

@@ -47,7 +47,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Wounds:** 15
 
-**Skills:** Awareness (Per) +20
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +20
 
 **Talents:** [Frenzy](../talents/frenzy.md), [Resistance](../talents/resistance.md) (Psychic Powers), [Swift Attack](../talents/swift-attack.md)
 
@@ -93,7 +93,7 @@ _Source: DH1 Creatures Anathema, p. 120_
 
 **Wounds:** 15
 
-**Skills:** Awareness (Per) +20
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +20
 
 **Talents:** [Frenzy](../talents/frenzy.md), [Resistance](../talents/resistance.md) (Psychic Powers), [Swift Attack](../talents/swift-attack.md)
 
@@ -137,7 +137,7 @@ _Source: DH1 Daemon Hunter, p. 101_
 
 **Total TB:** 8
 
-**Skills:** Awareness (Per), Dodge (Ag), Tracking (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Dodge](../skills/dodge-skill.md) (Ag), [Tracking](../skills/tracking-skill.md) (Int)
 
 **Talents:** [Berserk Charge](../talents/berserk-charge.md), [Crushing Blow](../talents/crushing-blow.md), [Double Team](../talents/double-team.md), [Frenzy](../talents/frenzy.md), [Furious Assault](../talents/furious-assault.md), [Hard Target](../talents/hard-target.md), [Heightened Senses](../talents/heightened-senses.md) (All)
 
@@ -175,7 +175,7 @@ _Source: RT The Koronus Bestiary, p. 120_
 
 **Wounds:** 15
 
-**Skills:** Awareness (Per) +20, Tracking (Int) +20
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +20, [Tracking](../skills/tracking-skill.md) (Int) +20
 
 **Talents:** [Frenzy](../talents/frenzy.md), [Resistance](../talents/resistance.md) (Psychic Powers), [Swift Attack](../talents/swift-attack.md), [Talented](../talents/talented.md) (Tracking)
 
@@ -213,7 +213,7 @@ _Source: RT Warpstorm 2: Citadel of Skulls, p. 63–64_
 
 **Total TB:** 8
 
-**Skills:** Awareness (Per), Tracking (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Tracking](../skills/tracking-skill.md) (Int)
 
 **Talents:** [Berserk Charge](../talents/berserk-charge.md), [Double Team](../talents/double-team.md), [Furious Assault](../talents/furious-assault.md), [Hard Target](../talents/hard-target.md), [Heightened Senses](../talents/heightened-senses.md) (all)
 
@@ -237,9 +237,9 @@ Though vaguely canine in form, Flesh Hounds are more a horrific cross between do
 
 Should the Game Master desire, he can utilise other types of Iron Warrior Chaos Space Marines in addition to the standard ones listed above. The following changed should be made to the standard Iron Warrior to reflect these specialists.
 
-- Iron Warrior Raptor: These Chaos Space Marines specialise in lightning strikes and close-in fighting using jump packs and bolt pistols. To make an Iron Warrior Raptor, equip the standard Chaos Space Marine with a jump pack, give him the Pilot (Personal) skill at +20, exchange his Legion Bolter for a Chaos Space Marine Bolt Pistol (30m; S/3/-; 2d10+5 X; Pen 5; Clip 14; Rld Full; Tearing), and give him a Chaos Space Marine Chainsword (1d10+15 R; Pen 4; Balanced, Tearing).
+- Iron Warrior Raptor: These Chaos Space Marines specialise in lightning strikes and close-in fighting using jump packs and bolt pistols. To make an Iron Warrior Raptor, equip the standard Chaos Space Marine with a jump pack, give him the [Pilot](../skills/pilot-skill.md) (Personal) skill at +20, exchange his Legion Bolter for a Chaos Space Marine Bolt Pistol (30m; S/3/-; 2d10+5 X; Pen 5; Clip 14; Rld Full; Tearing), and give him a Chaos Space Marine Chainsword (1d10+15 R; Pen 4; Balanced, Tearing).
 - Iron Warrior Havoc: These Chaos Space Marines prefer killing at range with heavy weapons, and add much needed support with their heavy firepower and unflinching aim. To make an Iron Warrior Havoc exchange the standard bolter with either a heavy bolter (150m; –/– /10; 2d10+10 X; Pen 6; Clip 60; Rld Full; Tearing), Chaos Space Marine Autocannon (150m; –/– /10; 3d10+6 I; Pen 6; Clip 200; Rld 3 Full; Tearing), or Chaos Space Marine Plasma Cannon (150m; S/–/– ; 2d10+11 E; Pen 10; Clip 16; Rld 5 Full; Blast (1), Volatile) and increase his BS and Strength characteristics by +5.
-- Iron Warrior Aspiring Champion: Veterans of countless battles, these servants of the Ruinous Powers lead squads of Chaos Space Marines against the myriad foes of Chaos. To make an Aspiring Champion, increase the standard Chaos Space Marine’s Command Skill to +20, grant them the Air of Authority, Iron Discipline, and Into the Jaws of Hell Talents, and replace his Legion Bolter and Legion Combat Blade with a Legion Bolt Pistol (30m; S/3/-; 2d10+5 X; Pen 5; Clip 14; Rld Full; Tearing) and a Legion Chainsword (1d10+3 R; Pen 4; Balanced, Tearing).
+- Iron Warrior Aspiring Champion: Veterans of countless battles, these servants of the Ruinous Powers lead squads of Chaos Space Marines against the myriad foes of Chaos. To make an Aspiring Champion, increase the standard Chaos Space Marine’s [Command](../skills/command-skill.md) Skill to +20, grant them the Air of Authority, Iron Discipline, and Into the Jaws of Hell Talents, and replace his Legion Bolter and Legion Combat Blade with a Legion Bolt Pistol (30m; S/3/-; 2d10+5 X; Pen 5; Clip 14; Rld Full; Tearing) and a Legion Chainsword (1d10+3 R; Pen 4; Balanced, Tearing).
 
 Daemonic, Daemonic Presence, Dark Sight, Fear (3), From Beyond, Improved Natural Weapons (Claws and Teeth, Natural Armour (4), Quadruped, Size (Hulking), Unnatural Senses (30 metres), Unnatural Strength (x2), Warp Instability. Weapons: Teeth and claws (1d10+10 R, Tearing).
 
@@ -261,7 +261,7 @@ _Source: DW Rising Tempest, p. 137_
 
 **Total TB:** 8
 
-**Skills:** Awareness (Per), Dodge (Ag), Survival (Per)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Dodge](../skills/dodge-skill.md) (Ag), [Survival](../skills/survival-skill.md) (Per)
 
 **Talents:** [Berserk Charge](../talents/berserk-charge.md), [Crushing Blow](../talents/crushing-blow.md), [Double Team](../talents/double-team.md), [Frenzy](../talents/frenzy.md), [Furious Assault](../talents/furious-assault.md), [Hard Target](../talents/hard-target.md), [Heightened Senses](../talents/heightened-senses.md) (All)
 
@@ -307,7 +307,7 @@ _Source: BC Tome of Blood, p. 90_
 
 **Armour:** 4 on all locations, total defence 12
 
-**Skills:** Awareness (Per) +20, Dodge (Ag) +10, Survival (Per)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +20, [Dodge](../skills/dodge-skill.md) (Ag) +10, [Survival](../skills/survival-skill.md) (Per)
 
 **Talents:** [Crushing Blow](../talents/crushing-blow.md), [Devastating Assault](../talents/devastating-assault.md), [Double Team](../talents/double-team.md), [Frenzy](../talents/frenzy.md), [Hard Target](../talents/hard-target.md)
 

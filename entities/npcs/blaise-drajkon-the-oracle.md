@@ -26,7 +26,7 @@ sources:
 
 **Fate Points:** 3
 
-**Skills:** Awareness (Per), Ciphers (Occult), Common Lore (Imperial Creed, Imperium) (Int), Forbidden Lore (Cults, Daemonology, Mutants, Psykers, The Warp) (Int), Invocation (WP), Literacy (Int), Psyniscience (Per), Scholastic Lore (Legend, Numerology, Occult) (Int), Secret Tongue (Cult) (Int), Speak Language (High Gothic, Hive Tertiam Dialect)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Ciphers](../skills/ciphers-skill.md) (Occult), [Common Lore](../skills/common-lore-skill.md) (Imperial Creed, Imperium) (Int), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Cults, Daemonology, Mutants, Psykers, The Warp) (Int), [Invocation](../skills/invocation-skill.md) (WP), [Literacy](../skills/literacy-skill.md) (Int), [Psyniscience](../skills/psyniscience-skill.md) (Per), [Scholastic Lore](../skills/scholastic-lore-skill.md) (Legend, Numerology, Occult) (Int), [Secret Tongue](../skills/secret-tongue-skill.md) (Cult) (Int), [Speak Language](../skills/speak-language-skill.md) (High Gothic, Hive Tertiam Dialect)
 
 **Talents:** [Decadence](../talents/decadence.md), [Favoured by the Warp](../talents/favoured-by-the-warp.md), [Fearless](../talents/fearless.md), [Insanely Faithful](../talents/insanely-faithful.md), [Psy Rating](../talents/psy-rating.md) (4), [Strong Minded](../talents/strong-minded.md), The Word of Saint Drusus, [Touched by the Fates](../talents/touched-by-the-fates.md)
 

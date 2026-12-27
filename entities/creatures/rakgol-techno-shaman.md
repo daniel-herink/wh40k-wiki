@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 8
 
-**Skills:** Awareness (Per), Dodge (Ag), Psyniscience (Per)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Dodge](../skills/dodge-skill.md) (Ag), [Psyniscience](../skills/psyniscience-skill.md) (Per)
 
 **Talents:** [Die Hard](../talents/die-hard.md), [Fearless](../talents/fearless.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Primitive), [Psy Rating](../talents/psy-rating.md) 3, [Resistance](../talents/resistance.md) (Psychic Techniques), [True Grit](../talents/true-grit.md)
 

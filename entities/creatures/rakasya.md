@@ -25,7 +25,7 @@ sources:
 
 **Wounds:** 50
 
-**Skills:** Awareness (Per), Psyniscience (WP), Tracking (Int) +20
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Psyniscience](../skills/psyniscience-skill.md) (WP), [Tracking](../skills/tracking-skill.md) (Int) +20
 
 **Talents:** [Heightened Senses](../talents/heightened-senses.md) (Sight)
 

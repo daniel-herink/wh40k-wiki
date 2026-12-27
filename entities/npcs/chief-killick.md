@@ -26,7 +26,7 @@ sources:
 
 **Armour:** Light [flak jacket](../armour/flak-armour.md#flak-jacket) (Arms 2, Body 2)
 
-**Skills:** Awareness (Per), Lore: Common (Imperium & Imperial Navy) (War) (Int), Intimidate (Int) +20, Speak Language (Low Gothic) (Int), Deceive (Fel) +10, Tech-Use (Shipwright) (Int), Survival (Space Hulk) (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Lore: Common](../skills/common-lore-skill.md) (Imperium & Imperial Navy) (War) (Int), [Intimidate](../skills/intimidate-skill.md) (Int) +20, [Speak Language](../skills/speak-language-skill.md) (Low Gothic) (Int), [Deceive](../skills/deceive-skill.md) (Fel) +10, [Tech-Use](../skills/tech-use-skill.md) (Shipwright) (Int), [Survival](../skills/survival-skill.md) (Space Hulk) (Int)
 
 **Talents:** [Fearless](../talents/fearless.md), [Resistance](../talents/resistance.md) (Cold, Fear, Heat, Psychic Powers)
 

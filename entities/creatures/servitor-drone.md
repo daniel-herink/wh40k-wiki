@@ -38,7 +38,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Wounds:** 10
 
-**Skills:** Trade (any one) +10
+**Skills:** [Trade](../skills/trade-skill.md) (any one) +10
 
 **Talents:** None
 
@@ -74,7 +74,7 @@ _Source: DH1 Core Rulebook, p. 345_
 
 **Wounds:** 10
 
-**Skills:** Trade (any one) +10
+**Skills:** [Trade](../skills/trade-skill.md) (any one) +10
 
 **Talents:** None
 
@@ -108,7 +108,7 @@ _Source: RT Core Rulebook, p. 376_
 
 **Armour:** none, total defence 8
 
-**Skills:** Athletics (S) +10
+**Skills:** [Athletics](../skills/athletics-skill.md) (S) +10
 
 **Talents:** [Iron Jaw](../talents/iron-jaw.md)
 

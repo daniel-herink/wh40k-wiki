@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 8
 
-**Skills:** Awareness (Per), Climb (S), Survival (Int), Swim (S)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Climb](../skills/climb-skill.md) (S), [Survival](../skills/survival-skill.md) (Int), [Swim](../skills/swim-skill.md) (S)
 
 **Talents:** [Basic Weapon Training](../talents/basic-weapon-training.md) (Universal), [Blind Fighting](../talents/blind-fighting.md), [Bulging Biceps](../talents/bulging-biceps.md), [Combat Sense](../talents/combat-sense.md), [Crushing Blow](../talents/crushing-blow.md), [Die Hard](../talents/die-hard.md), [Duty Unto Death](../talents/duty-unto-death.md), [Frenzy](../talents/frenzy.md), [Furious Assault](../talents/furious-assault.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Universal), [Pistol Weapon Training](../talents/pistol-weapon-training.md) (Universal), [Resistance](../talents/resistance.md) (Heat, Psychic Powers), [Swift Attack](../talents/swift-attack.md), [Thrown Weapon Training](../talents/thrown-weapon-training.md) (Universal), [True Grit](../talents/true-grit.md)
 

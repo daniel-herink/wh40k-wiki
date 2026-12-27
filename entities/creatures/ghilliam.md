@@ -26,7 +26,7 @@ sources:
 
 **Armour:** None
 
-**Skills:** Awareness (Per) +10, Climb (Str), Concealment (Ag) +10, Lore: Common (Secret Ways of the Ship) (Int), Silent Move (Ag)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +10, [Climb](../skills/climb-skill.md) (Str), [Concealment](../skills/concealment-skill.md) (Ag) +10, [Lore: Common](../skills/common-lore-skill.md) (Secret Ways of the Ship) (Int), [Silent Move](../skills/silent-move-skill.md) (Ag)
 
 **Talents:** [Blind-Fighting](../talents/blind-fighting.md), [Hatred](../talents/hatred.md) (Humans), [Resistance](../talents/resistance.md) (Cold, Toxins)
 

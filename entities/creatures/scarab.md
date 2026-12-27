@@ -45,7 +45,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Total TB:** 2
 
-**Skills:** Stealth (Ag) +20
+**Skills:** [Stealth](../skills/stealth-skill.md) (Ag) +20
 
 **Talents:** Repair, [Swift Attack](../talents/swift-attack.md)
 
@@ -79,7 +79,7 @@ _Source: RT Shedding Light, p. 19_
 
 **Wounds:** 8
 
-**Skills:** Concealment (Ag) +10, Tech-Use (Int) +20
+**Skills:** [Concealment](../skills/concealment-skill.md) (Ag) +10, [Tech-Use](../skills/tech-use-skill.md) (Int) +20
 
 **Talents:** [Swift Attack](../talents/swift-attack.md)
 
@@ -123,7 +123,7 @@ _Source: DW The Outer Reach, p. 135_
 
 **Total TB:** 2
 
-**Skills:** Stealth (Ag) +20
+**Skills:** [Stealth](../skills/stealth-skill.md) (Ag) +20
 
 **Talents:** [Swift Attack](../talents/swift-attack.md)
 
@@ -163,7 +163,7 @@ _Source: BC Core Rulebook, p. 369_
 
 **Total TB:** 2
 
-**Skills:** Stealth (Ag) +20
+**Skills:** [Stealth](../skills/stealth-skill.md) (Ag) +20
 
 **Talents:** [Swift Attack](../talents/swift-attack.md)
 

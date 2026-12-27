@@ -30,7 +30,7 @@ sources:
 
 **Mastered Skills:** Commerce Mastery, Investigation Mastery, Stealth Mastery.
 
-**Skills:** Chem-Use (Int) +10, Climb (Ag), Common Lore (Imperium) (Int) +10, Deceive (Fel), Dodge (Ag), Forbidden Lore (Xenos) (Int) +10, Logic (Int) +10, Medicae (Int), Tech Use (Int) +10
+**Skills:** [Chem-Use](../skills/chem-use-skill.md) (Int) +10, [Climb](../skills/climb-skill.md) (Ag), [Common Lore](../skills/common-lore-skill.md) (Imperium) (Int) +10, [Deceive](../skills/deceive-skill.md) (Fel), [Dodge](../skills/dodge-skill.md) (Ag), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Xenos) (Int) +10, [Logic](../skills/logic-skill.md) (Int) +10, [Medicae](../skills/medicae-skill.md) (Int), [Tech Use](../skills/tech-use-skill.md) (Int) +10
 
 **Paragon Talents:** Conditioned Intellect, Death Blow, Heightened Reactions, Storm of Blows.
 
@@ -40,7 +40,7 @@ sources:
 
 ### Special rules
 
-**Elasticity:** The Slaugth can flatten their bodies down or stretch them out to over three times their normal length, increasing their reach and providing a +20 bonus on Grapple and Climb Tests).
+**Elasticity:** The Slaugth can flatten their bodies down or stretch them out to over three times their normal length, increasing their reach and providing a +20 bonus on Grapple and [Climb](../skills/climb-skill.md) Tests).
 
 **Necrotic:** Anyone inflicting a Critical Hit on a Slaugth in close combat has a 25% chance of being splashed with the creature’s necrotic fluids, inflicting 1d10 R Toxic Damage. This can be Dodged, but not Parried.
 

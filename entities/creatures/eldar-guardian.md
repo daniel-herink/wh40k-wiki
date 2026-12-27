@@ -31,7 +31,7 @@ sources:
 
 **Armour:** 4 on all locations, total defence 7
 
-**Skills:** Acrobatics (Ag) +30, Awareness (Per) +10, Dodge (Ag) +10, Operate (Surface), Stealth (Ag) +20
+**Skills:** [Acrobatics](../skills/acrobatics-skill.md) (Ag) +30, [Awareness](../skills/awareness-skill.md) (Per) +10, [Dodge](../skills/dodge-skill.md) (Ag) +10, [Operate](../skills/operate-skill.md) (Surface), [Stealth](../skills/stealth-skill.md) (Ag) +20
 
 **Talents:** [Hip Shooting](../talents/hip-shooting.md), [Independent Targeting](../talents/independent-targeting.md), [Sprint](../talents/sprint.md)
 

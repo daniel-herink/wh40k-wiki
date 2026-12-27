@@ -38,7 +38,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Wounds:** 25
 
-**Skills:** Awareness (Per)+20, Barter (Fel), Charm (Fel), Chem-Use (Int), Command (Fel)+10, Commerce (Fel), Common Lore (Imperium) (Int), Deceive (Fel) +20, Evaluate (Int) Literacy (Int), Scrutiny (Per) +20, Speak Language (High Gothic, Low Gothic, Trader’s Cant) (Int) +10, Wrangling (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per)+20, [Barter](../skills/barter-skill.md) (Fel), [Charm](../skills/charm-skill.md) (Fel), [Chem-Use](../skills/chem-use-skill.md) (Int), [Command](../skills/command-skill.md) (Fel)+10, [Commerce](../skills/commerce-skill.md) (Fel), [Common Lore](../skills/common-lore-skill.md) (Imperium) (Int), [Deceive](../skills/deceive-skill.md) (Fel) +20, [Evaluate](../skills/evaluate-skill.md) (Int) Literacy (Int), [Scrutiny](../skills/scrutiny-skill.md) (Per) +20, [Speak Language](../skills/speak-language-skill.md) (High Gothic, Low Gothic, Trader’s Cant) (Int) +10, [Wrangling](../skills/wrangling-skill.md) (Int)
 
 **Talents:** [Basic Weapon Training](../talents/basic-weapon-training.md) (Universal), [Blademaster](../talents/blademaster.md), [Decadence](../talents/decadence.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Primitive, Chain, Power), [Paranoia](../talents/paranoia.md), [Peer](../talents/peer.md) (Nobility), [Pistol Training](../talents/pistol-training.md) (Universal)
 
@@ -82,7 +82,7 @@ _Source: RT Lure of the Expanse, p. 125, 29_
 
 **Wounds:** 25
 
-**Skills:** Awareness (Per) +20, Barter (Fel) +10, Charm (Fel), Chem-Use (Int), Command (Fel) +10, Commerce (Fel), Common Lore (Adeptus Arbites, Imperium, Koronus Expanse, Rogue Traders) (Int), Deceive (Fel) +20, Evaluate (Int), Forbidden Lore (Archaeotech, The Inquisition, Pirates) (Int), Literacy (Int), Scholastic Lore (Beasts, Bureaucracy, Judgement) (Int), Scrutiny (Per) +20, Speak Language (High Gothic, Low Gothic, Trader’s Cant) (Int) +10, Wrangling (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +20, [Barter](../skills/barter-skill.md) (Fel) +10, [Charm](../skills/charm-skill.md) (Fel), [Chem-Use](../skills/chem-use-skill.md) (Int), [Command](../skills/command-skill.md) (Fel) +10, [Commerce](../skills/commerce-skill.md) (Fel), [Common Lore](../skills/common-lore-skill.md) (Adeptus Arbites, Imperium, Koronus Expanse, Rogue Traders) (Int), [Deceive](../skills/deceive-skill.md) (Fel) +20, [Evaluate](../skills/evaluate-skill.md) (Int), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Archaeotech, The Inquisition, Pirates) (Int), [Literacy](../skills/literacy-skill.md) (Int), [Scholastic Lore](../skills/scholastic-lore-skill.md) (Beasts, Bureaucracy, Judgement) (Int), [Scrutiny](../skills/scrutiny-skill.md) (Per) +20, [Speak Language](../skills/speak-language-skill.md) (High Gothic, Low Gothic, Trader’s Cant) (Int) +10, [Wrangling](../skills/wrangling-skill.md) (Int)
 
 **Talents:** [Air of Authority](../talents/air-of-authority.md), [Basic Weapon Training](../talents/basic-weapon-training.md) (Universal), [Blademaster](../talents/blademaster.md), [Decadence](../talents/decadence.md), [Exotic Weapon Training](../talents/exotic-weapon-training.md) (Digi Weapons), [Melee Weapon Training](../talents/melee-weapon-training.md) (Universal), [Paranoia](../talents/paranoia.md), [Peer](../talents/peer.md) (Nobility), [Pistol Training](../talents/pistol-training.md) (Universal)
 

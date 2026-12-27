@@ -3,7 +3,7 @@ title: "Harlequin (RT)"
 slug: harlequin-rt
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt]
 tags: [alternate-rank, line-rt, fan-made]
 authority: fan
@@ -32,29 +32,29 @@ Harlequin
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Acrobatics +10 | 200 | Skill | Acrobatics |
-| Acrobatics +20 | 200 | Skill | Acrobatics +10 |
-| Awareness +20 | 200 | Skill | Awareness +10 |
-| Common Lore (Any) (x2) | 200 | Skill | — |
-| Common Lore (Any) +10 (x2) | 200 | Skill | Common Lore (Any) |
-| Common Lore (Any) +20 (x2) | 200 | Skill | Common Lore (Any) +10 |
-| Contortionist | 200 | Skill | — |
-| Contortionist +10 | 200 | Skill | Contortionist |
-| Contortionist +20 | 200 | Skill | Contortionist +10 |
-| Dodge +10 | 200 | Skill | Dodge |
-| Dodge +20 | 200 | Skill | Dodge +10 |
-| Forbidden Lore (Any) (x2) | 200 | Skill | — |
-| Forbidden Lore (Any) +10 (x2) | 200 | Skill | Forbidden Lore (Any) |
-| Forbidden Lore (Any) +20 (x2) | 200 | Skill | Forbidden Lore (Any) +10 |
-| Perform (Any) (x3) | 200 | Skill | — |
-| Perform (Any)+10 (x3) | 200 | Skill | Perform (Any) |
-| Perform (Any) +20 (x3) | 200 | Skill | Perform (Any) +10 |
-| Scholastic Lore (Any) x2 | 200 | Skill | — |
-| Scholastic Lore (Any) x2 +10 | 200 | Skill | Scholastic Lore (Any) |
-| Scholastic Lore (Any) x2 +20 | 200 | Skill | Scholastic Lore (Any) +10 |
-| Trade (Remembrancer) | 200 | Skill | — |
-| Trade (Remembrancer) +10 | 200 | Skill | Trade (Remembrancer) |
-| Trade (Remembrancer) +20 | 200 | Skill | Trade (Remembrancer) +10 |
+| [Acrobatics](../skills/acrobatics-skill.md) +10 | 200 | Skill | Acrobatics |
+| [Acrobatics](../skills/acrobatics-skill.md) +20 | 200 | Skill | Acrobatics +10 |
+| [Awareness](../skills/awareness-skill.md) +20 | 200 | Skill | Awareness +10 |
+| [Common Lore](../skills/common-lore-skill.md) (Any) (x2) | 200 | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) (Any) +10 (x2) | 200 | Skill | Common Lore (Any) |
+| [Common Lore](../skills/common-lore-skill.md) (Any) +20 (x2) | 200 | Skill | Common Lore (Any) +10 |
+| [Contortionist](../skills/contortionist-skill.md) | 200 | Skill | — |
+| [Contortionist](../skills/contortionist-skill.md) +10 | 200 | Skill | Contortionist |
+| [Contortionist](../skills/contortionist-skill.md) +20 | 200 | Skill | Contortionist +10 |
+| [Dodge](../skills/dodge-skill.md) +10 | 200 | Skill | Dodge |
+| [Dodge](../skills/dodge-skill.md) +20 | 200 | Skill | Dodge +10 |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Any) (x2) | 200 | Skill | — |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Any) +10 (x2) | 200 | Skill | Forbidden Lore (Any) |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Any) +20 (x2) | 200 | Skill | Forbidden Lore (Any) +10 |
+| [Perform](../skills/performer-skill.md) (Any) (x3) | 200 | Skill | — |
+| [Perform](../skills/performer-skill.md) (Any)+10 (x3) | 200 | Skill | Perform (Any) |
+| [Perform](../skills/performer-skill.md) (Any) +20 (x3) | 200 | Skill | Perform (Any) +10 |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Any) x2 | 200 | Skill | — |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Any) x2 +10 | 200 | Skill | Scholastic Lore (Any) |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Any) x2 +20 | 200 | Skill | Scholastic Lore (Any) +10 |
+| [Trade](../skills/trade-skill.md) (Remembrancer) | 200 | Skill | — |
+| [Trade](../skills/trade-skill.md) (Remembrancer) +10 | 200 | Skill | Trade (Remembrancer) |
+| [Trade](../skills/trade-skill.md) (Remembrancer) +20 | 200 | Skill | Trade (Remembrancer) +10 |
 | [Two-Weapon Wielder (Ballistic)](../talents/two-weapon-wielder.md) | 200 | Talent | BS 35, AG 35 |
 | [Two-Weapon Wielder (Melee)](../talents/two-weapon-wielder.md) | 200 | Talent | WS 35, AG 35 |
 | [Crushing Blow](../talents/crushing-blow.md) | 500 | Talent | S 40 |

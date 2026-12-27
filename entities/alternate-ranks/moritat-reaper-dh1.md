@@ -3,7 +3,7 @@ title: "Moritat Reaper (DH1)"
 slug: moritat-reaper-dh1
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh1]
 tags: [alternate-rank, line-dh1]
 sources:
@@ -41,23 +41,23 @@ Talents and traits introduced here: [The Reaping](../talents/the-reaping.md).
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Climb +20 | 100 | Skill | Climb +10 |
-| Concealment +10 | 100 | Skill | Concealment |
-| Contortionist +10 | 100 | Skill | Contortionist |
-| Deceive | 100 | Skill | — |
-| Intimidate +10 | 100 | Skill | Intimidate |
+| [Climb](../skills/climb-skill.md) +20 | 100 | Skill | Climb +10 |
+| [Concealment](../skills/concealment-skill.md) +10 | 100 | Skill | Concealment |
+| [Contortionist](../skills/contortionist-skill.md) +10 | 100 | Skill | Contortionist |
+| [Deceive](../skills/deceive-skill.md) | 100 | Skill | — |
+| [Intimidate](../skills/intimidate-skill.md) +10 | 100 | Skill | Intimidate |
 | [Meditation](../talents/meditation.md) | 100 | Talent | — |
-| Secret Tongue (Moritat) +10 | 100 | Skill | Secret Tongue (Moritat) |
-| Silent Move +20 | 100 | Skill | Silent Move +10 |
-| Survival +10 | 100 | Skill | Survival |
+| [Secret Tongue](../skills/secret-tongue-skill.md) (Moritat) +10 | 100 | Skill | Secret Tongue (Moritat) |
+| [Silent Move](../skills/silent-move-skill.md) +20 | 100 | Skill | Silent Move +10 |
+| [Survival](../skills/survival-skill.md) +10 | 100 | Skill | Survival |
 | [Ambidextrous](../talents/ambidextrous.md) | 100 | Talent | Ag 30 |
 | [Assassin Strike](../talents/assassin-strike.md) | 100 | Talent | Ag 40, Acrobatics |
 | [Combat Master](../talents/combat-master.md) | 100 | Talent | WS 30 |
-| Deceive +10 | 200 | Skill | Deceive |
-| Forbidden Lore (Cults) | 200 | Skill | — |
-| Scholastic Lore (Legend) | 200 | Skill | — |
-| Scholastic Lore (Occult) | 200 | Skill | — |
-| Secret Tongue (Moritat) +20 | 200 | Skill | Secret Tongue (Moritat) +10 |
+| [Deceive](../skills/deceive-skill.md) +10 | 200 | Skill | Deceive |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Cults) | 200 | Skill | — |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Legend) | 200 | Skill | — |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Occult) | 200 | Skill | — |
+| [Secret Tongue](../skills/secret-tongue-skill.md) (Moritat) +20 | 200 | Skill | Secret Tongue (Moritat) +10 |
 | [Counter Attack](../talents/counter-attack.md) | 200 | Talent | WS 40 |
 | [Dual Strike](../talents/dual-strike.md) | 200 | Talent | Ag 40, Two-Weapon Wielder (Melee) |
 | [Frenzy](../talents/frenzy.md) | 200 | Talent | — |

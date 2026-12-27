@@ -33,7 +33,7 @@ sources:
 | Armour | 4 | 5 | 5 | 5 | 5 | 5 |
 | Total defence | 7 | 8 | 8 | 8 | 8 | 8 |
 
-**Skills:** Charm (Fel), Command (Fel) +20, Forbidden Lore (Thaur) (Int) +30, Linguistics (High Gothic) (Int)
+**Skills:** [Charm](../skills/charm-skill.md) (Fel), [Command](../skills/command-skill.md) (Fel) +20, [Forbidden Lore](../skills/forbidden-lore-skill.md) (Thaur) (Int) +30, [Linguistics](../skills/linguistics-skill.md) (High Gothic) (Int)
 
 **Talents:** [Halo of Command](../talents/halo-of-command.md)
 

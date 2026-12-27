@@ -33,7 +33,7 @@ sources:
 | Armour | 2 | 4 | 4 | 4 | 4 | 4 |
 | Total defence | 5 | 7 | 7 | 7 | 7 | 7 |
 
-**Skills:** Awareness (Per) +10, Command (Fel) +10, Charm (Fel) +10, Deceive (Fel) +20, Dodge (Ag), Forbidden Lore (Warp) +10, Parry (WS)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +10, [Command](../skills/command-skill.md) (Fel) +10, [Charm](../skills/charm-skill.md) (Fel) +10, [Deceive](../skills/deceive-skill.md) (Fel) +20, [Dodge](../skills/dodge-skill.md) (Ag), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Warp) +10, [Parry](../skills/parry-skill.md) (WS)
 
 **Talents:** [Jaded](../talents/jaded.md), [Peer](../talents/peer.md) (Heretical Cults), [Resistance](../talents/resistance.md) (Psychic Powers), [Strong Minded](../talents/strong-minded.md)
 
@@ -48,7 +48,7 @@ sources:
 
 ### Special rules
 
-**Disparaging Whispers:** A Purveyor of Discord can, as a Full Action, make an Ordinary (+10) Opposed Deceive test, which each enemy within 40 metres must oppose with an Ordinary (+10) Willpower test. Each character who loses the Opposed test can only take a single Half Action during his next turn.
+**Disparaging Whispers:** A Purveyor of Discord can, as a Full Action, make an Ordinary (+10) Opposed [Deceive](../skills/deceive-skill.md) test, which each enemy within 40 metres must oppose with an Ordinary (+10) Willpower test. Each character who loses the Opposed test can only take a single Half Action during his next turn.
 
 _Source: DH2 Enemies Within, p. 121_
 

@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 11
 
-**Skills:** Awareness (Per), Barter (Fel) +10, Blather (Fel), Charm (Fel), Chem-Use (Fel), Common Lore (Imperium, Mercantile) (Int) +10, Deceive (Fel) +10, Intimidate (S), Literacy (Int) +10, Security (Ag), Speak Language (High Gothic, Low Gothic, Trade Cant) (Int), Trade (Negotiator) (Int) +10
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Barter](../skills/barter-skill.md) (Fel) +10, [Blather](../skills/blather-skill.md) (Fel), [Charm](../skills/charm-skill.md) (Fel), [Chem-Use](../skills/chem-use-skill.md) (Fel), [Common Lore](../skills/common-lore-skill.md) (Imperium, Mercantile) (Int) +10, [Deceive](../skills/deceive-skill.md) (Fel) +10, [Intimidate](../skills/intimidate-skill.md) (S), [Literacy](../skills/literacy-skill.md) (Int) +10, [Security](../skills/security-skill.md) (Ag), [Speak Language](../skills/speak-language-skill.md) (High Gothic, Low Gothic, Trade Cant) (Int), [Trade](../skills/trade-skill.md) (Negotiator) (Int) +10
 
 **Talents:** [Pistol Training](../talents/pistol-training.md) (SP), [Jaded](../talents/jaded.md), [Resistance](../talents/resistance.md) (Interrogation)
 

@@ -25,7 +25,7 @@ sources:
 
 **Wounds:** 20
 
-**Skills:** Awareness (Per) +20
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +20
 
 **Traits:** [Daemonic](../traits/daemonic.md) (TB 8), Daemonic Presence, [Fear](../traits/fear.md) 2, [From Beyond](../traits/from-beyond.md), Mercifully Indiscinct, [Natural Weapon](../traits/natural-weapons.md) (Fangs), [Strange Physiology](../traits/strange-physiology.md), The Hunt, [Unnatural Senses](../traits/unnatural-senses.md) (20m), [Unnatural Strength](../traits/unnatural-characteristic.md) (x2), [Warp Instability](../traits/warp-instability.md), [Warp Weapon](../traits/warp-weapons.md)
 

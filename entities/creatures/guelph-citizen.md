@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 6
 
-**Skills:** Awareness (Per), Common Lore (Guelph) (Int), Dodge (Ag), Intimidate (S), Survival (Per)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Common Lore](../skills/common-lore-skill.md) (Guelph) (Int), [Dodge](../skills/dodge-skill.md) (Ag), [Intimidate](../skills/intimidate-skill.md) (S), [Survival](../skills/survival-skill.md) (Per)
 
 **Talents:** [Betrayer](../talents/betrayer.md), [Cold-Hearted](../talents/cold-hearted.md), [Die Hard](../talents/die-hard.md), [Jaded](../talents/jaded.md), [Nerves of Steel](../talents/nerves-of-steel.md), [Pity the Weak](../talents/pity-the-weak.md), [Resistance](../talents/resistance.md) (Poison, Disease, Shock), Shock Weapon Training, Solid Projectile Weapon Training
 

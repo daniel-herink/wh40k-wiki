@@ -26,7 +26,7 @@ sources:
 
 **Armour:** Carapace Armour (All 6)
 
-**Skills:** Awareness (Per), Climb (S), Lore: Common (Adeptus Astartes, Deathwatch, Imperial Navy, War) (Int), Dodge (Ag), Medicae (Int), Scrutiny (Per), Search (Per), Speak Language (Low Gothic)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Climb](../skills/climb-skill.md) (S), [Lore: Common](../skills/common-lore-skill.md) (Adeptus Astartes, Deathwatch, Imperial Navy, War) (Int), [Dodge](../skills/dodge-skill.md) (Ag), [Medicae](../skills/medicae-skill.md) (Int), [Scrutiny](../skills/scrutiny-skill.md) (Per), [Search](../skills/search-skill.md) (Per), [Speak Language](../skills/speak-language-skill.md) (Low Gothic)
 
 **Talents:** [Combat Master](../talents/combat-master.md), [Double Team](../talents/double-team.md), [Nerves of Steel](../talents/nerves-of-steel.md), [Street Fighting](../talents/street-fighting.md), [Unarmed Warrior](../talents/unarmed-warrior.md), [Unarmed Master](../talents/unarmed-master.md)
 

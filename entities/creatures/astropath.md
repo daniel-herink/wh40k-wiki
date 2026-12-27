@@ -36,7 +36,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Wounds:** 8
 
-**Skills:** Common Lore (Imperium) (Int), Forbidden Lore (Warp) (Int) +10, Psyniscience (Per) +20, Speak Language (High Gothic, Low Gothic) +10 (Int), Secret Tongue (Acolyte) (Int)
+**Skills:** [Common Lore](../skills/common-lore-skill.md) (Imperium) (Int), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Warp) (Int) +10, [Psyniscience](../skills/psyniscience-skill.md) (Per) +20, [Speak Language](../skills/speak-language-skill.md) (High Gothic, Low Gothic) +10 (Int), [Secret Tongue](../skills/secret-tongue-skill.md) (Acolyte) (Int)
 
 **Talents:** [Meditation](../talents/meditation.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Primitive), [Minor Psychic Power](../talents/minor-psychic-power.md), [Power Well](../talents/power-well.md), [Psy Rating](../talents/psy-rating.md) 1, [Psy Rating](../talents/psy-rating.md) 2, [Psy Rating](../talents/psy-rating.md) 3
 
@@ -81,7 +81,7 @@ _Source: DH1 Core Rulebook, p. 337_
 | Armour | — | 1 | 1 | 1 | 1 | 1 |
 | Total defence | 2 | 3 | 3 | 3 | 3 | 3 |
 
-**Skills:** Awareness (Per), Linguistics (High Gothic) (Int), Logic (Int), Psyniscience (Per) +10
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Linguistics](../skills/linguistics-skill.md) (High Gothic) (Int), [Logic](../skills/logic-skill.md) (Int), [Psyniscience](../skills/psyniscience-skill.md) (Per) +10
 
 **Talents:** [Peer](../talents/peer.md) (Adeptus Astra Telepathica), [Resistance](../talents/resistance.md) (Psychic Powers), [Warp Sense](../talents/warp-sense.md)
 

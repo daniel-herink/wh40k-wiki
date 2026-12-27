@@ -30,7 +30,7 @@ sources:
 
 **Armour:** 1 on all locations, total defence 4
 
-**Skills:** Awareness (Per), Common Lore (Underworld) (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Common Lore](../skills/common-lore-skill.md) (Underworld) (Int)
 
 **Gear:** ID tags punched through earlobe, item of illicit contraband, poor quality breather suit (respirator), inmate garb
 

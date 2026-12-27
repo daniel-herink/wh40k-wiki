@@ -30,7 +30,7 @@ sources:
 
 **Total TB:** 4
 
-**Skills:** Awareness (Per), Commerce (Fel) +10, Charm +20, Command (Fel)+20, Common Lore (Daemonology, The Warp) (Int), Dodge (Ag), Intimidate (S) +10, Interrogation (WP)+10 Parry (WS)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Commerce](../skills/commerce-skill.md) (Fel) +10, [Charm](../skills/charm-skill.md) +20, [Command](../skills/command-skill.md) (Fel)+20, [Common Lore](../skills/common-lore-skill.md) (Daemonology, The Warp) (Int), [Dodge](../skills/dodge-skill.md) (Ag), [Intimidate](../skills/intimidate-skill.md) (S) +10, [Interrogation](../skills/interrogation-skill.md) (WP)+10 Parry (WS)
 
 **Talents:** [Air of Authority](../talents/air-of-authority.md), [Demagogue](../talents/demagogue.md), [Inspire Wrath](../talents/inspire-wrath.md), [Hatred](../talents/hatred.md) (Any)
 

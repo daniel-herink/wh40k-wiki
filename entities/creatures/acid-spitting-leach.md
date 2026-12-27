@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 5
 
-**Skills:** Survival (Per) +20
+**Skills:** [Survival](../skills/survival-skill.md) (Per) +20
 
 **Traits:** [Fearless](../talents/fearless.md), [Bestial](../traits/bestial.md), [Crawler](../traits/crawler.md), [Dark Sight](../traits/dark-sight.md), [Deadly Natural Weapons](../traits/deadly-natural-weapons.md) (Acid Bite), [Size](../traits/size.md) (Hulking)
 

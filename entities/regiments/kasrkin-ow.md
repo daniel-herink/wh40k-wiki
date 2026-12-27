@@ -21,7 +21,7 @@ Only War [regiment](regiments.md).
 
 **Starting Aptitudes:** Willpower.
 
-**Starting Skills:** Command, Common Lore (War), Common Lore (Imperium), Common Lore (Imperial Guard), Linguistics (Low Gothic), Tech-Use.
+**Starting Skills:** [Command](../skills/command-skill.md), [Common Lore](../skills/common-lore-skill.md) (War), [Common Lore](../skills/common-lore-skill.md) (Imperium), [Common Lore](../skills/common-lore-skill.md) (Imperial Guard), [Linguistics](../skills/linguistics-skill.md) (Low Gothic), [Tech-Use](../skills/tech-use-skill.md).
 
 **Starting Talents:** [Bombardier](../talents/bombardier.md), [Nerves of Steel](../talents/nerves-of-steel.md) or [Sprint](../talents/sprint.md), [Hatred](../talents/hatred.md) (Servants of Chaos).
 

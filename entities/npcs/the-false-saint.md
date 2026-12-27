@@ -25,7 +25,7 @@ sources:
 
 **Wounds:** 49
 
-**Skills:** Awareness (Per), Command (Fel) +20, Deceive (Fel) +20, Forbidden Lore (Cults, Daemonology, The Warp) (Int) +20, Intimidate (S) +20, Literacy (Int), Logic (Int) +20, Scholastic Lore (Tactica Imperialis) (Int) +20, Scrutiny (Per) +10, Secret Tongue (Razored Wing) (Int), Speak Language (High Gothic, Low Gothic) (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Command](../skills/command-skill.md) (Fel) +20, [Deceive](../skills/deceive-skill.md) (Fel) +20, [Forbidden Lore](../skills/forbidden-lore-skill.md) (Cults, Daemonology, The Warp) (Int) +20, [Intimidate](../skills/intimidate-skill.md) (S) +20, [Literacy](../skills/literacy-skill.md) (Int), [Logic](../skills/logic-skill.md) (Int) +20, [Scholastic Lore](../skills/scholastic-lore-skill.md) (Tactica Imperialis) (Int) +20, [Scrutiny](../skills/scrutiny-skill.md) (Per) +10, [Secret Tongue](../skills/secret-tongue-skill.md) (Razored Wing) (Int), [Speak Language](../skills/speak-language-skill.md) (High Gothic, Low Gothic) (Int)
 
 **Talents:** [Combat Master](../talents/combat-master.md), [Counter Attack](../talents/counter-attack.md), [Crippling Strike](../talents/crippling-strike.md), [Crushing Blow](../talents/crushing-blow.md), [Furious Assault](../talents/furious-assault.md), [Sure Strike](../talents/sure-strike.md), [Swift Attack](../talents/swift-attack.md), [Psy Rating](../talents/psy-rating.md) 6, [Wall of Steel](../talents/wall-of-steel.md)
 

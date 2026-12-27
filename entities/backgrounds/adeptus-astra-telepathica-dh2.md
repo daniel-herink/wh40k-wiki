@@ -3,7 +3,7 @@ title: "Adeptus Astra Telepathica (DH2)"
 slug: adeptus-astra-telepathica-dh2
 type: dh2-background
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dh2]
 tags: [background, line-dh2]
 sources:
@@ -20,7 +20,7 @@ The ancient and sacred organisation vital to the survival of the Imperium and Ma
 
 ## Rules
 
-**Starting Skills:** Awareness, Common Lore (Adeptus Astra Telepathica), Deceive or Interrogation, Forbidden Lore (the Warp), Psyniscience or Scrutiny
+**Starting Skills:** [Awareness](../skills/awareness-skill.md), [Common Lore](../skills/common-lore-skill.md) (Adeptus Astra Telepathica), [Deceive](../skills/deceive-skill.md) or [Interrogation](../skills/interrogation-skill.md), [Forbidden Lore](../skills/forbidden-lore-skill.md) (the Warp), [Psyniscience](../skills/psyniscience-skill.md) or [Scrutiny](../skills/scrutiny-skill.md)
 
 **Starting Talents:** [Weapon Training](../talents/weapon-training.md) (Las, Low-Tech)
 

@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 10
 
-**Skills:** Awareness (Per), Climb (S), Command (Fel), Common Lore (Imperium, Void, Imperial Navy, War) (Int), Navigation (Stellar) (Int), Speak Language (High Gothic, Low Gothic) (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Climb](../skills/climb-skill.md) (S), [Command](../skills/command-skill.md) (Fel), [Common Lore](../skills/common-lore-skill.md) (Imperium, Void, Imperial Navy, War) (Int), [Navigation](../skills/navigation-skill.md) (Stellar) (Int), [Speak Language](../skills/speak-language-skill.md) (High Gothic, Low Gothic) (Int)
 
 **Talents:** [Peer](../talents/peer.md) (Imperial Navy), [Armour of Contempt](../talents/armour-of-contempt.md), [Orthoproxy](../talents/orthoproxy.md), [Takedown](../talents/takedown.md)
 

@@ -3,7 +3,7 @@ title: "Alpha Legion Chaos Space Marine (BC)"
 slug: alpha-legion-chaos-space-marine-bc
 type: bc-archetype
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [bc]
 tags: [archetype, line-bc]
 sources:
@@ -23,7 +23,7 @@ Black Crusade [archetype](archetypes.md).
 
 **Characteristic Bonus:** +5 Int and +5 Per, +15 Corruption, +9 Infamy
 
-**Starting Skills:** Awareness (+10) or Charm, Common Lore (Imperium) or Survival, Deceive (+30), Dodge (+10), Forbidden Lore (Psykers) or (Pirates) or (Xenos), Scholastic Lore (Tactica Imperialis), Scrutiny, Stealth, Stealth (+10) or Survival
+**Starting Skills:** [Awareness](../skills/awareness-skill.md) (+10) or [Charm](../skills/charm-skill.md), [Common Lore](../skills/common-lore-skill.md) (Imperium) or [Survival](../skills/survival-skill.md), [Deceive](../skills/deceive-skill.md) (+30), [Dodge](../skills/dodge-skill.md) (+10), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Psykers) or (Pirates) or (Xenos), [Scholastic Lore](../skills/scholastic-lore-skill.md) (Tactica Imperialis), [Scrutiny](../skills/scrutiny-skill.md), [Stealth](../skills/stealth-skill.md), [Stealth](../skills/stealth-skill.md) (+10) or [Survival](../skills/survival-skill.md)
 
 **Starting Talents:** [Ancient Warrior](../talents/ancient-warrior.md), [Cold Hearted](../talents/cold-hearted.md) or [Jaded](../talents/jaded.md), [Combat Formation](../talents/combat-formation.md), [Disarm](../talents/disarm.md) or [Double Team](../talents/double-team.md), [Enemy](../talents/enemy.md) (Inquisition), [Foresight](../talents/foresight.md), [Hip Shooting](../talents/hip-shooting.md) or [Nerves of Steel](../talents/nerves-of-steel.md), [Rapid Reload](../talents/rapid-reload.md)
 
@@ -39,11 +39,11 @@ Black Crusade [archetype](archetypes.md).
 
 ### Deceitful Tactics
 
-The Alpha Legion is perhaps the most enigmatic of the forces of Chaos, even among its would-be allies. Members of the Alpha Legion take full advantage of this fact, deliberately misleading and manipulating supporters and agents in favour of their own hidden objectives. Once per session, an Alpha Legion Chaos Space Marine may substitute his Deceive Skill during an Opposed Infamy Test for the purposes of Obtaining Services and Manipulating Others.
+The Alpha Legion is perhaps the most enigmatic of the forces of Chaos, even among its would-be allies. Members of the Alpha Legion take full advantage of this fact, deliberately misleading and manipulating supporters and agents in favour of their own hidden objectives. Once per session, an Alpha Legion Chaos Space Marine may substitute his [Deceive](../skills/deceive-skill.md) Skill during an Opposed Infamy Test for the purposes of Obtaining Services and Manipulating Others.
 
 ### Insurrectionist
 
-The Alpha Legion is well-known for its extensive employment of agents, and individual members are adept at discovering potential allies to aid in their schemes. Once per session, an Alpha Legion Chaos Space Marine may make a Challenging (+0) Scrutiny Test. If successful, the GM may reveal a contact that can help the Traitor Marine accomplish a stated goal, if any such allies are to be found. The amount of time it takes to locate the contact and the contact’s beginning disposition are left to the GM’s discretion; however, this disposition may be improved by subsequent actions. Alpha Legion Chaos Space Marines begin play as Unaligned.
+The Alpha Legion is well-known for its extensive employment of agents, and individual members are adept at discovering potential allies to aid in their schemes. Once per session, an Alpha Legion Chaos Space Marine may make a Challenging (+0) [Scrutiny](../skills/scrutiny-skill.md) Test. If successful, the GM may reveal a contact that can help the Traitor Marine accomplish a stated goal, if any such allies are to be found. The amount of time it takes to locate the contact and the contact’s beginning disposition are left to the GM’s discretion; however, this disposition may be improved by subsequent actions. Alpha Legion Chaos Space Marines begin play as Unaligned.
 
 _Source: BC Tome of Fate, p. 33–34_
 

@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 10
 
-**Skills:** Awareness (Per), Barter (Fel) +10, Chem-Use (Int) +10, Command (Fel) +10, Common Lore (Underworld) (Int) +20, Common Lore (Imperium) (Int), Deceive (Fel) +10, Evaluate (Int) +10), Literacy (Int), Logic (Int), Scrutiny (Per) +10, Secret Tongue (Undertow) (Int) +20, Speak Language (High Gothic, Low Gothic) (Int), Trade (Apothecary) (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Barter](../skills/barter-skill.md) (Fel) +10, [Chem-Use](../skills/chem-use-skill.md) (Int) +10, [Command](../skills/command-skill.md) (Fel) +10, [Common Lore](../skills/common-lore-skill.md) (Underworld) (Int) +20, [Common Lore](../skills/common-lore-skill.md) (Imperium) (Int), [Deceive](../skills/deceive-skill.md) (Fel) +10, [Evaluate](../skills/evaluate-skill.md) (Int) +10), [Literacy](../skills/literacy-skill.md) (Int), [Logic](../skills/logic-skill.md) (Int), [Scrutiny](../skills/scrutiny-skill.md) (Per) +10, [Secret Tongue](../skills/secret-tongue-skill.md) (Undertow) (Int) +20, [Speak Language](../skills/speak-language-skill.md) (High Gothic, Low Gothic) (Int), [Trade](../skills/trade-skill.md) (Apothecary) (Int)
 
 **Talents:** [Melee Weapon Training](../talents/melee-weapon-training.md) (Primitive), [Pistol Training](../talents/pistol-training.md) (Las, SP)
 

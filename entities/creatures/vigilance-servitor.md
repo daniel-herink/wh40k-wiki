@@ -31,7 +31,7 @@ sources:
 
 **Armour:** none, total defence 9
 
-**Skills:** Acrobatics (Ag), Athletics (S), Awareness (Per) +10, Dodge (Ag), Stealth (Ag)
+**Skills:** [Acrobatics](../skills/acrobatics-skill.md) (Ag), [Athletics](../skills/athletics-skill.md) (S), [Awareness](../skills/awareness-skill.md) (Per) +10, [Dodge](../skills/dodge-skill.md) (Ag), [Stealth](../skills/stealth-skill.md) (Ag)
 
 **Talents:** [Ambidextrous](../talents/ambidextrous.md), Dual Weapon Wielder, [Sprint](../talents/sprint.md), [Swift Attack](../talents/swift-attack.md)
 

@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 7
 
-**Skills:** Awareness (Per), Common Lore (Imperium, Underworld) (Int), Speak Language (Low Gothic) (Int), Trade (Scap-Gleaner) (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Common Lore](../skills/common-lore-skill.md) (Imperium, Underworld) (Int), [Speak Language](../skills/speak-language-skill.md) (Low Gothic) (Int), [Trade](../skills/trade-skill.md) (Scap-Gleaner) (Int)
 
 **Talents:** None
 

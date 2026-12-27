@@ -38,7 +38,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Wounds:** 15
 
-**Skills:** Acrobatics (A), Awareness (Per), Common Lore (Underworld) (Int), Interrogation (WP) +10, Scholastic Lore (Judgement) (Int) +10, Scrutiny (Per), Speak Language (Low Gothic) (Int)
+**Skills:** [Acrobatics](../skills/acrobatics-skill.md) (A), [Awareness](../skills/awareness-skill.md) (Per), [Common Lore](../skills/common-lore-skill.md) (Underworld) (Int), [Interrogation](../skills/interrogation-skill.md) (WP) +10, [Scholastic Lore](../skills/scholastic-lore-skill.md) (Judgement) (Int) +10, [Scrutiny](../skills/scrutiny-skill.md) (Per), [Speak Language](../skills/speak-language-skill.md) (Low Gothic) (Int)
 
 **Talents:** [Basic Weapon Training](../talents/basic-weapon-training.md) (Bolt, SP), [Disarm](../talents/disarm.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Shock), [Pistol Training](../talents/pistol-training.md) (Bolt, SP), [Takedown](../talents/takedown.md)
 
@@ -78,7 +78,7 @@ _Source: DH1 Core Rulebook, p. 337_
 
 **Total TB:** 4
 
-**Skills:** Acrobatics (Ag), Awareness (Per), Common Lore (Adeptus Arbites) (Int), Interrogation (WP) +10, Scholastic Lore (Judgement) (Int) +10, Search (Per) +10, Scrutiny (Per), Speak Language (Low Gothic) (Int), Tech-Use (Int)
+**Skills:** [Acrobatics](../skills/acrobatics-skill.md) (Ag), [Awareness](../skills/awareness-skill.md) (Per), [Common Lore](../skills/common-lore-skill.md) (Adeptus Arbites) (Int), [Interrogation](../skills/interrogation-skill.md) (WP) +10, [Scholastic Lore](../skills/scholastic-lore-skill.md) (Judgement) (Int) +10, [Search](../skills/search-skill.md) (Per) +10, [Scrutiny](../skills/scrutiny-skill.md) (Per), [Speak Language](../skills/speak-language-skill.md) (Low Gothic) (Int), [Tech-Use](../skills/tech-use-skill.md) (Int)
 
 **Talents:** [Basic Weapon Training](../talents/basic-weapon-training.md) (Bolt, SP), [Disarm](../talents/disarm.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Shock, Primitive), [Pistol Training](../talents/pistol-training.md) (Bolt, Launcher, SP), [Takedown](../talents/takedown.md)
 
@@ -120,7 +120,7 @@ _Source: RT Hostile Acquisitions, p. 84_
 
 **Total TB:** 4
 
-**Skills:** Awareness (Per) +10, Common Lore (Adeptus Arbites) (Int), Interrogation (WP) +10, Scholastic Lore (Judgement) (Int) +10, Scrutiny (Per), Speak Language (Low Gothic) (Int), Tech-Use (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +10, [Common Lore](../skills/common-lore-skill.md) (Adeptus Arbites) (Int), [Interrogation](../skills/interrogation-skill.md) (WP) +10, [Scholastic Lore](../skills/scholastic-lore-skill.md) (Judgement) (Int) +10, [Scrutiny](../skills/scrutiny-skill.md) (Per), [Speak Language](../skills/speak-language-skill.md) (Low Gothic) (Int), [Tech-Use](../skills/tech-use-skill.md) (Int)
 
 **Talents:** [Basic Weapon Training](../talents/basic-weapon-training.md) (Bolt, SP), [Disarm](../talents/disarm.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Shock, Primitive), [Pistol Training](../talents/pistol-training.md) (Bolt, Launcher, SP), [Takedown](../talents/takedown.md)
 

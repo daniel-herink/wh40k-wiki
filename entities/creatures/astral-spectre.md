@@ -3,7 +3,7 @@ title: "Astral Spectre"
 slug: astral-spectre
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dh1]
 tags: [creature, daemons-unaligned, line-dh1]
 sources:
@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 10
 
-**Skills:** Awareness (Per) +10, Speak Language (any one) (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +10, [Speak Language](../skills/speak-language-skill.md) (any one) (Int)
 
 **Talents:** None
 

@@ -3,7 +3,7 @@ title: "Might Makes Right"
 slug: might-makes-right
 type: trait
 created: 2026-12-22
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [rt, dw, ow]
 tags: [trait, creature-trait, line-rt, line-dw, line-ow]
 sources:
@@ -30,36 +30,36 @@ sources:
 
 ## Rules text
 
-Amongst Orks, size and authority are synonymous. When dealing with other Greenskins (Gretchin, Snotlings, other Orks), an Ork may use the Intimidate Skill to perform all the normal functions of the Command Skill, affecting a number of subordinate Greenskins equal to his Strength Bonus. When dealing with non-Greenskins, the Ork does not get this bonus.
+Amongst Orks, size and authority are synonymous. When dealing with other Greenskins (Gretchin, Snotlings, other Orks), an Ork may use the [Intimidate](../skills/intimidate-skill.md) Skill to perform all the normal functions of the [Command](../skills/command-skill.md) Skill, affecting a number of subordinate Greenskins equal to his Strength Bonus. When dealing with non-Greenskins, the Ork does not get this bonus.
 
 _Source: RT The Navis Primer, p. 53_
 
 ### Rogue Trader – The Koronus Bestiary
 
-Amongst Orks, a Kaptin can use Intimidate whenever he must make a Command Test.
+Amongst Orks, a Kaptin can use Intimidate whenever he must make a [Command](../skills/command-skill.md) Test.
 
 _Source: RT The Koronus Bestiary, p. 71_
 
 ### Rogue Trader – Warpstorm 1: The Frozen Reaches
 
-Amongst Orks, size and authority are synonymous, and an Ork is only “da boss” as long as he can crump any Orks who try to take his leadership role away from him. When dealing with other Greenskins, an Ork can use the Intimidate Skill to perform all the normal functions of the Command Skill, affecting a number of subordinate Greenskins equal to his Strength Bonus.
+Amongst Orks, size and authority are synonymous, and an Ork is only “da boss” as long as he can crump any Orks who try to take his leadership role away from him. When dealing with other Greenskins, an Ork can use the [Intimidate](../skills/intimidate-skill.md) Skill to perform all the normal functions of the [Command](../skills/command-skill.md) Skill, affecting a number of subordinate Greenskins equal to his Strength Bonus.
 
 _Source: RT Warpstorm 1: The Frozen Reaches, p. 62_
 
 ### Deathwatch – Mark of the Xenos
 
-Amongst Orks, Intimidate can be substituted for Command Tests.
+Amongst Orks, Intimidate can be substituted for [Command](../skills/command-skill.md) Tests.
 
 _Source: DW Mark of the Xenos, p. 62_
 
 ### Deathwatch – Ark of Lost Souls
 
-Orks may substitute Command Tests with Intimidate Tests.
+Orks may substitute [Command](../skills/command-skill.md) Tests with [Intimidate](../skills/intimidate-skill.md) Tests.
 
 _Source: DW Ark of Lost Souls, p. 120_
 
 ### Only War
 
-An Ork may use the Intimidate Skill to perform the actions listed under the Command Skill, when commanding other Orks, Gretchin, Squigs, or Snotlings.
+An Ork may use the [Intimidate](../skills/intimidate-skill.md) Skill to perform the actions listed under the [Command](../skills/command-skill.md) Skill, when commanding other Orks, Gretchin, Squigs, or Snotlings.
 
 _Source: OW Core Rulebook, p. 365_

@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 10
 
-**Skills:** Awareness (Per)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per)
 
 **Talents:** [Basic Weapon Training](../talents/basic-weapon-training.md) (Las), [Heightened Senses](../talents/heightened-senses.md) (Sight)
 

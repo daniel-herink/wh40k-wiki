@@ -23,7 +23,7 @@ Black Crusade [archetype](archetypes.md).
 
 **Characteristic Bonus:** Plague Marines –10 Agility, +10 Toughness, +5 Willpower, +15 Corruption Points, and +7 Infamy
 
-**Starting Skills:** Awareness +10, Common Lore (Any One), Forbidden Lore (Daemonology) or (Heresy) or (Psykers), Intimidate +10, Parry +10
+**Starting Skills:** [Awareness](../skills/awareness-skill.md) +10, [Common Lore](../skills/common-lore-skill.md) (Any One), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Daemonology) or (Heresy) or (Psykers), [Intimidate](../skills/intimidate-skill.md) +10, [Parry](../skills/parry-skill.md) +10
 
 **Starting Talents:** [Ancient Warrior](../talents/ancient-warrior.md) or [Die Hard](../talents/die-hard.md), [Bolter Drill](../talents/bolter-drill.md), [Exotic Weapon Training](../talents/exotic-weapon-training.md) (Plague Knife), [Fearless](../talents/fearless.md), [Iron Jaw](../talents/iron-jaw.md), [Hardy](../talents/hardy.md), [Hip Shooting](../talents/hip-shooting.md), [Rapid Reload](../talents/rapid-reload.md), [Sure Strike](../talents/sure-strike.md) or [Deadeye Shot](../talents/deadeye-shot.md), [Takedown](../talents/takedown.md) or [Blind Fighting](../talents/blind-fighting.md)
 

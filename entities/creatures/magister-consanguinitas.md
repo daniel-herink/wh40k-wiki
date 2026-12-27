@@ -33,7 +33,7 @@ sources:
 | Armour | — | 2 | 2 | 3 | 2 | 2 |
 | Total defence | 4 | 6 | 6 | 7 | 6 | 6 |
 
-**Skills:** Awareness (Per) +10, Charm (Fel) +10, Common Lore (Askellon Sector, Imperium, Underworld) (Int), Deceive (Fel) +20, Forbidden lore (Mutants) (Int) +10, Intimidate (S), Security (Int) +10, Stealth (Ag) +20, Tech-Use (Int) +10
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +10, [Charm](../skills/charm-skill.md) (Fel) +10, [Common Lore](../skills/common-lore-skill.md) (Askellon Sector, Imperium, Underworld) (Int), [Deceive](../skills/deceive-skill.md) (Fel) +20, [Forbidden lore](../skills/forbidden-lore-skill.md) (Mutants) (Int) +10, [Intimidate](../skills/intimidate-skill.md) (S), [Security](../skills/security-skill.md) (Int) +10, [Stealth](../skills/stealth-skill.md) (Ag) +20, [Tech-Use](../skills/tech-use-skill.md) (Int) +10
 
 **Talents:** [Constant Vigilance](../talents/constant-vigilance.md), [Hatred](../talents/hatred.md) (Imperium, Mutants), [Keen Intuition](../talents/keen-intuition.md), [Quick Draw](../talents/quick-draw.md)
 
@@ -48,7 +48,7 @@ sources:
 
 ### Special rules
 
-**Shadowcraft:** Magisters Consanguinitae live shadowed lives of hidden conspiracy, ever fomenting conflict between Pellenne and its mutant population. They are paranoid and devious, watchful for infiltration and betrayal. They receive a +10 bonus on any Opposed Awareness skill test.
+**Shadowcraft:** Magisters Consanguinitae live shadowed lives of hidden conspiracy, ever fomenting conflict between Pellenne and its mutant population. They are paranoid and devious, watchful for infiltration and betrayal. They receive a +10 bonus on any Opposed [Awareness](../skills/awareness-skill.md) skill test.
 
 _Source: DH2 Enemies Within, p. 96_
 

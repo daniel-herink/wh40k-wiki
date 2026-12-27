@@ -25,7 +25,7 @@ sources:
 
 **Wounds:** 26
 
-**Skills:** Awareness +10, Charm +20, Ciphers (Occult) +20, Command +20, Common Lore (Ecclesiarchy) +20, Common Lore (Imperial Creed) +20, Common Lore (Imperium), Deceive +10, Disguise +10, Dodge, Forbidden Lore (Heresy), Forbidden Lore (Daemons, Warp) +10, Invocation, Literacy +20, Logic, Scholastic Lore (Imperial Creed) +20
+**Skills:** [Awareness](../skills/awareness-skill.md) +10, [Charm](../skills/charm-skill.md) +20, [Ciphers](../skills/ciphers-skill.md) (Occult) +20, [Command](../skills/command-skill.md) +20, [Common Lore](../skills/common-lore-skill.md) (Ecclesiarchy) +20, [Common Lore](../skills/common-lore-skill.md) (Imperial Creed) +20, [Common Lore](../skills/common-lore-skill.md) (Imperium), [Deceive](../skills/deceive-skill.md) +10, [Disguise](../skills/disguise-skill.md) +10, [Dodge](../skills/dodge-skill.md), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Heresy), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Daemons, Warp) +10, [Invocation](../skills/invocation-skill.md), [Literacy](../skills/literacy-skill.md) +20, [Logic](../skills/logic-skill.md), [Scholastic Lore](../skills/scholastic-lore-skill.md) (Imperial Creed) +20
 
 **Talents:** [Air of Authority](../talents/air-of-authority.md), [Dark Soul](../talents/dark-soul.md), [Die Hard](../talents/die-hard.md), [Fearless](../talents/fearless.md), [Insanely Faithful](../talents/insanely-faithful.md), [Into the Jaws of Hell](../talents/into-the-jaws-of-hell.md), [Master Orator](../talents/master-orator.md), [Paranoia](../talents/paranoia.md), [Resistance](../talents/resistance.md) (Psychic Powers), [Strong-minded](../talents/strong-minded.md), [Unshakeable Faith](../talents/unshakeable-faith.md)
 

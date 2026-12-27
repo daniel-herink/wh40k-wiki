@@ -3,7 +3,7 @@ title: "Ordo Malleus Retinue (DH1)"
 slug: ordo-malleus-retinue-dh1
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh1]
 tags: [cell-directive, line-dh1]
 sources:
@@ -28,15 +28,15 @@ Ordo Malleus Conditioning: The Acolytes gain the Ordo Malleus Conditioning Talen
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Awareness | 100 | Skill | — |
-| Ciphers (Acolyte) | 100 | Skill | — |
-| Secret Tongue (Acolyte) | 100 | Skill | — |
+| [Awareness](../skills/awareness-skill.md) | 100 | Skill | — |
+| [Ciphers](../skills/ciphers-skill.md) (Acolyte) | 100 | Skill | — |
+| [Secret Tongue](../skills/secret-tongue-skill.md) (Acolyte) | 100 | Skill | — |
 | [Chem Geld](../talents/chem-geld.md) | 100 | Talent | — |
-| Forbidden Lore (Daemonology) | 200 | Skill | — |
-| Forbidden Lore (Warp) | 200 | Skill | — |
-| Interrogation | 200 | Skill | — |
-| Logic | 200 | Skill | — |
-| Forbidden Lore (Daemonology) +10 | 300 | Skill | Forbidden Lore (Daemonology) |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Daemonology) | 200 | Skill | — |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Warp) | 200 | Skill | — |
+| [Interrogation](../skills/interrogation-skill.md) | 200 | Skill | — |
+| [Logic](../skills/logic-skill.md) | 200 | Skill | — |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Daemonology) +10 | 300 | Skill | Forbidden Lore (Daemonology) |
 | [Melee Weapon Training (Power)](../talents/melee-weapon-training.md) | 300 | Talent | — |
 | [Hatred (Daemons)](../talents/hatred.md) | 300 | Talent | — |
 

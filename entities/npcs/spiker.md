@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 14
 
-**Skills:** Awareness, Blather +10, Charm, Command, Common Lore (Underworld), Dodge, Deceive +10, Sleight of Hand, Speak Language (High Gothic, Low Gothic)
+**Skills:** [Awareness](../skills/awareness-skill.md), [Blather](../skills/blather-skill.md) +10, [Charm](../skills/charm-skill.md), [Command](../skills/command-skill.md), [Common Lore](../skills/common-lore-skill.md) (Underworld), [Dodge](../skills/dodge-skill.md), [Deceive](../skills/deceive-skill.md) +10, [Sleight of Hand](../skills/sleight-of-hand-skill.md), [Speak Language](../skills/speak-language-skill.md) (High Gothic, Low Gothic)
 
 **Talents:** [Crushing Blow](../talents/crushing-blow.md), [Heightened Senses](../talents/heightened-senses.md) (Sight), [Iron Jaw](../talents/iron-jaw.md), [Quick Draw](../talents/quick-draw.md), [True Grit](../talents/true-grit.md)
 

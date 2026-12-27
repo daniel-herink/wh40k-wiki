@@ -37,7 +37,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Wounds:** 20 Fate: 3
 
-**Skills:** Awareness (Per) +10, Climb (S), Command (Fel) +20, Common Lore (Imperium, Void, Imperial Navy, Navis Nobilite, War) (Int), Navigation (Stellar) (Int), Pilot (Flyers, Space Craft) (Ag) +20, Scholastic Knowledge (Astromancy, Bureaucracy, Imperial Warrants, Navis Nobilite) (Int), Speak Language (High Gothic, Low Gothic) (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +10, [Climb](../skills/climb-skill.md) (S), [Command](../skills/command-skill.md) (Fel) +20, [Common Lore](../skills/common-lore-skill.md) (Imperium, Void, Imperial Navy, Navis Nobilite, War) (Int), [Navigation](../skills/navigation-skill.md) (Stellar) (Int), [Pilot](../skills/pilot-skill.md) (Flyers, Space Craft) (Ag) +20, [Scholastic Knowledge](../skills/scholastic-lore-skill.md) (Astromancy, Bureaucracy, Imperial Warrants, Navis Nobilite) (Int), [Speak Language](../skills/speak-language-skill.md) (High Gothic, Low Gothic) (Int)
 
 **Talents:** [Air of Authority](../talents/air-of-authority.md), [Into the Jaws of Hell](../talents/into-the-jaws-of-hell.md), [Iron Discipline](../talents/iron-discipline.md), [Nerves of Steel](../talents/nerves-of-steel.md), Master and Commander, [Melee Weapon Training](../talents/melee-weapon-training.md) (Primitive, Universal), [Peer](../talents/peer.md) (Imperial Navy), [Pistol Training](../talents/pistol-training.md) (Universal), [Touched by the Fates](../talents/touched-by-the-fates.md), [Void Tactician](../talents/void-tactician.md)
 
@@ -74,7 +74,7 @@ _Source: RT Warpstorm 1: The Frozen Reaches, p. 65_
 
 **Wounds:** 20
 
-**Skills:** Awareness (Per) +10, Climb (S), Command (Fel) +20, Common Lore (Imperium, Void, Imperial Navy, Navis Nobilitie, War) (Int), Navigation (Stellar) (Int), Pilot (Flyers, Space Craft) (Ag) +20, Scholastic Lore (Astromancy, Bureaucracy, Imperial Warrants, Navis Nobilite, Tactica Imperialis) (Int), Speak Language (High Gothic, Low Gothic) (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +10, [Climb](../skills/climb-skill.md) (S), [Command](../skills/command-skill.md) (Fel) +20, [Common Lore](../skills/common-lore-skill.md) (Imperium, Void, Imperial Navy, Navis Nobilitie, War) (Int), [Navigation](../skills/navigation-skill.md) (Stellar) (Int), [Pilot](../skills/pilot-skill.md) (Flyers, Space Craft) (Ag) +20, [Scholastic Lore](../skills/scholastic-lore-skill.md) (Astromancy, Bureaucracy, Imperial Warrants, Navis Nobilite, Tactica Imperialis) (Int), [Speak Language](../skills/speak-language-skill.md) (High Gothic, Low Gothic) (Int)
 
 **Talents:** [Air of Authority](../talents/air-of-authority.md), [Into the Jaws of Hell](../talents/into-the-jaws-of-hell.md), [Iron Discipline](../talents/iron-discipline.md), [Nerves of Steel](../talents/nerves-of-steel.md), Master and Commander, [Melee Weapon Training](../talents/melee-weapon-training.md) (Universal), [Peer](../talents/peer.md) (Imperial Navy), [Pistol Weapon Training](../talents/pistol-weapon-training.md) (Universal), [Void Tactician](../talents/void-tactician.md)
 

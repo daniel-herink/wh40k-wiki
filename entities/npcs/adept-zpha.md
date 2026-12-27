@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 9
 
-**Skills:** Common Lore (Int) (Imperium, Koronus Expanse, Tech), Evaluate (Int), Forbidden Lore (Int) (Archeotech, Xenos), Literacy (Int), Navigation (Surface) (Int), Scholastic Lore (Int) (Archaic, Cryptology), Search (Per), Speak Language (Int) (High Gothic, Low Gothic), Tech-Use (Int), Trade (Int) (Archaeologist) +20
+**Skills:** [Common Lore](../skills/common-lore-skill.md) (Int) (Imperium, Koronus Expanse, Tech), [Evaluate](../skills/evaluate-skill.md) (Int), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Int) (Archeotech, Xenos), [Literacy](../skills/literacy-skill.md) (Int), [Navigation](../skills/navigation-skill.md) (Surface) (Int), [Scholastic Lore](../skills/scholastic-lore-skill.md) (Int) (Archaic, Cryptology), [Search](../skills/search-skill.md) (Per), [Speak Language](../skills/speak-language-skill.md) (Int) (High Gothic, Low Gothic), [Tech-Use](../skills/tech-use-skill.md) (Int), [Trade](../skills/trade-skill.md) (Int) (Archaeologist) +20
 
 **Gear:** Rugged work wear, simple tools, lamp pack, Haddpattern data-loom
 

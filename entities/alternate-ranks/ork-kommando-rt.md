@@ -3,7 +3,7 @@ title: "Ork Kommando (RT)"
 slug: ork-kommando-rt
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [rt]
 tags: [alternate-rank, line-rt]
 sources:
@@ -41,26 +41,26 @@ Talents and traits introduced here: [Ded Sneaky](../talents/ded-sneaky.md).
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Barter +10 | 200 | Skill | Barter |
-| Common Lore (Orks) +20 | 200 | Skill | Common Lore (Orks) +10 |
-| Common Lore (War) +20 | 200 | Skill | Common Lore (War) +10 |
-| Concealment | 200 | Skill | — |
-| Concealment +10 | 200 | Skill | Concealment |
-| Concealment +20 | 200 | Skill | Concealment +10 |
-| Demolition | 200 | Skill | — |
-| Demolition +10 | 200 | Skill | Demolition |
-| Demolition +20 | 200 | Skill | Demolition +10 |
-| Shadowing | 200 | Skill | — |
-| Shadowing +10 | 200 | Skill | Shadowing |
-| Shadowing +20 | 200 | Skill | Shadowing +10 |
-| Silent Move | 200 | Skill | — |
-| Silent Move +10 | 200 | Skill | Silent Move |
-| Silent Move +20 | 200 | Skill | Silent Move +10 |
-| Speak Language (Ork) +20 | 200 | Skill | Speak Language (Ork) +10 |
+| [Barter](../skills/barter-skill.md) +10 | 200 | Skill | Barter |
+| [Common Lore](../skills/common-lore-skill.md) (Orks) +20 | 200 | Skill | Common Lore (Orks) +10 |
+| [Common Lore](../skills/common-lore-skill.md) (War) +20 | 200 | Skill | Common Lore (War) +10 |
+| [Concealment](../skills/concealment-skill.md) | 200 | Skill | — |
+| [Concealment](../skills/concealment-skill.md) +10 | 200 | Skill | Concealment |
+| [Concealment](../skills/concealment-skill.md) +20 | 200 | Skill | Concealment +10 |
+| [Demolition](../skills/demolition-skill.md) | 200 | Skill | — |
+| [Demolition](../skills/demolition-skill.md) +10 | 200 | Skill | Demolition |
+| [Demolition](../skills/demolition-skill.md) +20 | 200 | Skill | Demolition +10 |
+| [Shadowing](../skills/shadowing-skill.md) | 200 | Skill | — |
+| [Shadowing](../skills/shadowing-skill.md) +10 | 200 | Skill | Shadowing |
+| [Shadowing](../skills/shadowing-skill.md) +20 | 200 | Skill | Shadowing +10 |
+| [Silent Move](../skills/silent-move-skill.md) | 200 | Skill | — |
+| [Silent Move](../skills/silent-move-skill.md) +10 | 200 | Skill | Silent Move |
+| [Silent Move](../skills/silent-move-skill.md) +20 | 200 | Skill | Silent Move +10 |
+| [Speak Language](../skills/speak-language-skill.md) (Ork) +20 | 200 | Skill | Speak Language (Ork) +10 |
 | [Light Sleeper](../talents/light-sleeper.md) | 200 | Talent | Per 30 |
 | [Sound Constitution (x2)](../talents/sound-constitution.md) | 200 | Talent | — |
 | [Talented (Intimidate)](../talents/talented.md) | 200 | Talent | — |
-| Forbidden Lore (Xenos) +10 | 300 | Skill | Forbidden Lore (Xenos) |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Xenos) +10 | 300 | Skill | Forbidden Lore (Xenos) |
 | [Heavy Weapon Training (Choose One)](../talents/heavy-weapon-training.md) | 300 | Talent | — |
 | [Ded ‘Ard](../talents/ded-ard.md) | 500 | Talent | Ork, ‘Ard, T 50 |
 | [Ded Sneaky](../talents/ded-sneaky.md) | 500 | Talent | Ork, Concealment +10, Silent Move +10 |

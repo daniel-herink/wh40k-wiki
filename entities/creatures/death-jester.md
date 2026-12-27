@@ -40,7 +40,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Total TB:** 4
 
-**Skills:** Acrobatics (Ag) +30, Athletics (S) +20, Awareness (Per) +20, Charm (Fel), Deceive (Fel) +20, Dodge (Ag) +20, Forbidden Lore (Daemonology) (Int), Parry (WS) +20, Scrutiny (Per), Sleight of Hand (Ag) +10, Stealth (Ag) +20
+**Skills:** [Acrobatics](../skills/acrobatics-skill.md) (Ag) +30, [Athletics](../skills/athletics-skill.md) (S) +20, [Awareness](../skills/awareness-skill.md) (Per) +20, [Charm](../skills/charm-skill.md) (Fel), [Deceive](../skills/deceive-skill.md) (Fel) +20, [Dodge](../skills/dodge-skill.md) (Ag) +20, [Forbidden Lore](../skills/forbidden-lore-skill.md) (Daemonology) (Int), [Parry](../skills/parry-skill.md) (WS) +20, [Scrutiny](../skills/scrutiny-skill.md) (Per), [Sleight of Hand](../skills/sleight-of-hand-skill.md) (Ag) +10, [Stealth](../skills/stealth-skill.md) (Ag) +20
 
 **Talents:** [Bulging Biceps](../talents/bulging-biceps.md), [Combat Master](../talents/combat-master.md), [Crack Shot](../talents/crack-shot.md), [Deadeye Shot](../talents/deadeye-shot.md), [Hard Target](../talents/hard-target.md), [Hip Shooting](../talents/hip-shooting.md), [Leap Up](../talents/leap-up.md), [Lightning Reflexes](../talents/lightning-reflexes.md), Marksmen, [Mighty Shot](../talents/mighty-shot.md), [Rapid Reload](../talents/rapid-reload.md), [Sharpshooter](../talents/sharpshooter.md), [Sidearm](../talents/sidearm.md), [Step Aside](../talents/step-aside.md), [Swift Attack](../talents/swift-attack.md), [Target Selection](../talents/target-selection.md), [Two-Weapon Wielder](../talents/two-weapon-wielder.md) (Ranged, Melee), [Unarmed Warrior](../talents/unarmed-warrior.md), [Unarmed Master](../talents/unarmed-master.md)
 
@@ -58,7 +58,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 #### Special rules
 
-**Flip Belt:** The flip belt allows the user to manipulate gravity, moving with astounding grace. The user ignores penalties for Difficult Terrain and can re-roll failed Dodge Tests.
+**Flip Belt:** The flip belt allows the user to manipulate gravity, moving with astounding grace. The user ignores penalties for Difficult Terrain and can re-roll failed [Dodge](../skills/dodge-skill.md) Tests.
 
 **Holo-suit:** The holo-suit generates multiple images of the user. This is treated as a Force Field with a Protective Rating of 35 that never Overloads. A character who suffers one or more wounds from the [Toxic](../qualities/toxic-quality.md) quality of the shrieker cannon has been subject to the virulent gene-toxins within the cannon’s ammunition. Every turn the character must pass a Difficult (–10) Toughness Test or suffer an additional 1d10 Wounds with no reduction for Armour or Toughness Bonus. If a character takes Critical damage because of this toxin, immediately roll 1d5+5 and consult Table 7–12: Explosive Critical Effects – Body (see page 250 of the Black Crusade Core Rulebook) and apply the result. A successful Hard (–20) Medicine Test stops further toxin effects, but does not repair any of the damage already done from both from the initial weapon strike and toxin result.
 
@@ -92,7 +92,7 @@ _Source: BC Tome of Excess, p. 115_
 
 **Armour:** 2 on all locations, total defence 5
 
-**Skills:** Acrobatics (Ag) +20, Awareness (Per) +20, Charm (Fel) +10, Command (Fel), Deceive (Fel) +20, Dodge (Ag) +20, Forbidden Lore (Daemonology) (Int), Scrutiny (Per), Sleight of Hand (Ag) +10, Stealth (Ag) +20
+**Skills:** [Acrobatics](../skills/acrobatics-skill.md) (Ag) +20, [Awareness](../skills/awareness-skill.md) (Per) +20, [Charm](../skills/charm-skill.md) (Fel) +10, [Command](../skills/command-skill.md) (Fel), [Deceive](../skills/deceive-skill.md) (Fel) +20, [Dodge](../skills/dodge-skill.md) (Ag) +20, [Forbidden Lore](../skills/forbidden-lore-skill.md) (Daemonology) (Int), [Scrutiny](../skills/scrutiny-skill.md) (Per), [Sleight of Hand](../skills/sleight-of-hand-skill.md) (Ag) +10, [Stealth](../skills/stealth-skill.md) (Ag) +20
 
 **Talents:** [Combat Master](../talents/combat-master.md), [Hard Target](../talents/hard-target.md), [Leap Up](../talents/leap-up.md), [Marksman](../talents/marksman.md), [Nowhere to Hide](../talents/nowhere-to-hide.md), [Preternatural Speed](../talents/preternatural-speed.md), [Step Aside](../talents/step-aside.md), [Swift Attack](../talents/swift-attack.md)
 

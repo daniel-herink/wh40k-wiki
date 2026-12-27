@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 20
 
-**Skills:** Awareness (Per) +20, Concealment (Ag), Silent Move (Ag) +10, any others as needed for its assigned task
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +20, [Concealment](../skills/concealment-skill.md) (Ag), [Silent Move](../skills/silent-move-skill.md) (Ag) +10, any others as needed for its assigned task
 
 **Talents:** [Weapon Training](../talents/weapon-training.md) (Exotic), any others will be implanted as needed
 

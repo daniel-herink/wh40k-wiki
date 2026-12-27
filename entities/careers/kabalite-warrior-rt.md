@@ -28,7 +28,7 @@ _Source: RT The Soul Reaver, p. 103_
 
 ## Starting package
 
-**Starting Skills:** Acrobatics (Ag), Awareness (Per), Chem-Use (Int), Common Lore (War) (Int), Dodge (Ag), Silent Move (Ag), Speak Language (Eldar) (Int), Speak Language (Dark Eldar) (Int).
+**Starting Skills:** [Acrobatics](../skills/acrobatics-skill.md) (Ag), [Awareness](../skills/awareness-skill.md) (Per), [Chem-Use](../skills/chem-use-skill.md) (Int), [Common Lore](../skills/common-lore-skill.md) (War) (Int), [Dodge](../skills/dodge-skill.md) (Ag), [Silent Move](../skills/silent-move-skill.md) (Ag), [Speak Language](../skills/speak-language-skill.md) (Eldar) (Int), [Speak Language](../skills/speak-language-skill.md) (Dark Eldar) (Int).
 
 **Starting Talents:** Decadence, Disturbing Voice, Hard Target, Kabalite Weapon Training, Melee Weapon Training (Universal), Resistance (Poisons).
 
@@ -60,20 +60,20 @@ Rank 1, 5,000–6,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Carouse | 100 | Skill | — |
-| Concealment | 200 | Skill | — |
-| Deceive | 200 | Skill | — |
-| Forbidden Lore (Pirates) | 200 | Skill | — |
-| Pilot (Personal) | 200 | Skill | — |
-| Speak Language (High Gothic) | 200 | Skill | — |
-| Speak Language (Low Gothic) | 200 | Skill | — |
+| [Carouse](../skills/carouse-skill.md) | 100 | Skill | — |
+| [Concealment](../skills/concealment-skill.md) | 200 | Skill | — |
+| [Deceive](../skills/deceive-skill.md) | 200 | Skill | — |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Pirates) | 200 | Skill | — |
+| [Pilot](../skills/pilot-skill.md) (Personal) | 200 | Skill | — |
+| [Speak Language](../skills/speak-language-skill.md) (High Gothic) | 200 | Skill | — |
+| [Speak Language](../skills/speak-language-skill.md) (Low Gothic) | 200 | Skill | — |
 | [Ambidextrous](../talents/ambidextrous.md) | 200 | Talent | Ag 30 |
 | [Quick Draw](../talents/quick-draw.md) | 200 | Talent | — |
 | [Resistance (Cold)](../talents/resistance.md) | 200 | Talent | — |
 | [Sound Constitution](../talents/sound-constitution.md) | 200 | Talent | — |
 | [Takedown](../talents/takedown.md) | 200 | Talent | — |
-| Pilot (Personal) +10 | 300 | Skill | Pilot (Personal) |
-| Tech-Use | 300 | Skill | — |
+| [Pilot](../skills/pilot-skill.md) (Personal) +10 | 300 | Skill | Pilot (Personal) |
+| [Tech-Use](../skills/tech-use-skill.md) | 300 | Skill | — |
 | [Trueborn](../talents/trueborn.md) | 500 | Talent | Dark Eldar, Character Creation Only |
 
 ### Rank 2
@@ -82,17 +82,17 @@ Rank 2, 7,000–9,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Awareness +10 | 100 | Skill | Awareness |
-| Climb | 100 | Skill | — |
-| Trade (Chymist) | 100 | Skill | — |
-| Trade (Voidfarer) | 100 | Skill | — |
-| Common Lore (Dark Eldar) +10 | 200 | Skill | Common Lore (Dark Eldar) |
-| Deceive +10 | 200 | Skill | Deceive |
-| Command | 200 | Skill | — |
-| Drive (Skimmer) | 200 | Skill | — |
-| Interrogation | 200 | Skill | — |
-| Intimidate +10 | 200 | Skill | Intimidate |
-| Literacy | 200 | Skill | — |
+| [Awareness](../skills/awareness-skill.md) +10 | 100 | Skill | Awareness |
+| [Climb](../skills/climb-skill.md) | 100 | Skill | — |
+| [Trade](../skills/trade-skill.md) (Chymist) | 100 | Skill | — |
+| [Trade](../skills/trade-skill.md) (Voidfarer) | 100 | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) (Dark Eldar) +10 | 200 | Skill | Common Lore (Dark Eldar) |
+| [Deceive](../skills/deceive-skill.md) +10 | 200 | Skill | Deceive |
+| [Command](../skills/command-skill.md) | 200 | Skill | — |
+| [Drive](../skills/drive-skill.md) (Skimmer) | 200 | Skill | — |
+| [Interrogation](../skills/interrogation-skill.md) | 200 | Skill | — |
+| [Intimidate](../skills/intimidate-skill.md) +10 | 200 | Skill | Intimidate |
+| [Literacy](../skills/literacy-skill.md) | 200 | Skill | — |
 | [Deadeye Shot](../talents/deadeye-shot.md) | 200 | Talent | BS 30 |
 | [Leap Up](../talents/leap-up.md) | 200 | Talent | Ag 30 |
 | [Nerves of Steel](../talents/nerves-of-steel.md) | 200 | Talent | — |
@@ -109,21 +109,21 @@ Rank 3, 10,000–12,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Acrobatics +10 | 200 | Skill | Acrobatics |
-| Awareness +20 | 200 | Skill | Awareness +10 |
-| Chem-Use +10 | 200 | Skill | Chem-Use |
-| Dodge +10 | 200 | Skill | Dodge |
-| Forbidden Lore (Pirates) +10 | 200 | Skill | Forbidden Lore (Pirates) |
-| Forbidden Lore (Xenos) | 200 | Skill | — |
-| Intimidate +20 | 200 | Skill | Intimidate +10 |
-| Navigation (Surface) | 200 | Skill | — |
-| Scholastic Lore (Beasts) | 200 | Skill | — |
-| Scholastic Lore (Chymistry) | 200 | Skill | — |
-| Silent Move +10 | 200 | Skill | Silent Move |
+| [Acrobatics](../skills/acrobatics-skill.md) +10 | 200 | Skill | Acrobatics |
+| [Awareness](../skills/awareness-skill.md) +20 | 200 | Skill | Awareness +10 |
+| [Chem-Use](../skills/chem-use-skill.md) +10 | 200 | Skill | Chem-Use |
+| [Dodge](../skills/dodge-skill.md) +10 | 200 | Skill | Dodge |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Pirates) +10 | 200 | Skill | Forbidden Lore (Pirates) |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Xenos) | 200 | Skill | — |
+| [Intimidate](../skills/intimidate-skill.md) +20 | 200 | Skill | Intimidate +10 |
+| [Navigation](../skills/navigation-skill.md) (Surface) | 200 | Skill | — |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Beasts) | 200 | Skill | — |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Chymistry) | 200 | Skill | — |
+| [Silent Move](../skills/silent-move-skill.md) +10 | 200 | Skill | Silent Move |
 | [Rapid Reload](../talents/rapid-reload.md) | 200 | Talent | — |
 | [Sound Constitution](../talents/sound-constitution.md) | 200 | Talent | — |
 | [Two-Weapon Wielder (Ballistic)](../talents/two-weapon-wielder.md) | 200 | Talent | — |
-| Medicae | 300 | Skill | — |
+| [Medicae](../skills/medicae-skill.md) | 300 | Skill | — |
 | [Exotic Weapon Training (Any Dark Eldar)](../talents/exotic-weapon-training.md) | 300 | Talent | — |
 | [Hatred (Craftworld Eldar)](../talents/hatred.md) | 300 | Talent | — |
 | [Hip Shooting](../talents/hip-shooting.md) | 500 | Talent | BS 40, Ag 40 |
@@ -137,22 +137,22 @@ Rank 4, 13,000–16,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Carouse +10 | 100 | Skill | Carouse |
-| Common Lore (War) +10 | 200 | Skill | Common Lore (War) |
-| Common Lore (Koronus Expanse) | 200 | Skill | — |
-| Common Lore (Imperium) | 200 | Skill | — |
-| Inquiry | 200 | Skill | — |
-| Deceive +20 | 200 | Skill | Deceive +10 |
-| Drive (Skimmer) +10 | 200 | Skill | Drive (Skimmer) |
-| Navigation (Stellar) | 200 | Skill | — |
-| Pilot (Flyer) | 200 | Skill | — |
-| Pilot (Spacecraft) | 200 | Skill | — |
+| [Carouse](../skills/carouse-skill.md) +10 | 100 | Skill | Carouse |
+| [Common Lore](../skills/common-lore-skill.md) (War) +10 | 200 | Skill | Common Lore (War) |
+| [Common Lore](../skills/common-lore-skill.md) (Koronus Expanse) | 200 | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) (Imperium) | 200 | Skill | — |
+| [Inquiry](../skills/inquiry-skill.md) | 200 | Skill | — |
+| [Deceive](../skills/deceive-skill.md) +20 | 200 | Skill | Deceive +10 |
+| [Drive](../skills/drive-skill.md) (Skimmer) +10 | 200 | Skill | Drive (Skimmer) |
+| [Navigation](../skills/navigation-skill.md) (Stellar) | 200 | Skill | — |
+| [Pilot](../skills/pilot-skill.md) (Flyer) | 200 | Skill | — |
+| [Pilot](../skills/pilot-skill.md) (Spacecraft) | 200 | Skill | — |
 | [Disarm](../talents/disarm.md) | 200 | Talent | Ag 30 |
 | [Pity the Weak](../talents/pity-the-weak.md) | 200 | Talent | S 35, WP 35 |
 | [Resistance (Psychic Techniques)](../talents/resistance.md) | 200 | Talent | — |
 | [Two-Weapon Wielder (Melee)](../talents/two-weapon-wielder.md) | 200 | Talent | — |
-| Charm | 300 | Skill | — |
-| Forbidden Lore (Webway) | 300 | Skill | — |
+| [Charm](../skills/charm-skill.md) | 300 | Skill | — |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Webway) | 300 | Skill | — |
 | [Exotic Weapon Training (Any Dark Eldar)](../talents/exotic-weapon-training.md) | 300 | Talent | — |
 | [Sound Constitution](../talents/sound-constitution.md) | 300 | Talent | — |
 | [Bloodtracker](../talents/bloodtracker.md) | 500 | Talent | — |
@@ -167,18 +167,18 @@ Rank 5, 17,000–20,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Climb +10 | 100 | Skill | Climb |
-| Trade (Chymist) +10 | 100 | Skill | Trade (Chymist) |
-| Trade (Voidfarer) +10 | 100 | Skill | Trade (Voidfarer) |
-| Command +10 | 200 | Skill | Command |
-| Common Lore (Dark Eldar) +20 | 200 | Skill | Common Lore (Dark Eldar) +10 |
-| Concealment +10 | 200 | Skill | Concealment |
-| Literacy +10 | 200 | Skill | Literacy |
-| Forbidden Lore (Webway) + 10 | 300 | Skill | Forbidden Lore (Webway) |
+| [Climb](../skills/climb-skill.md) +10 | 100 | Skill | Climb |
+| [Trade](../skills/trade-skill.md) (Chymist) +10 | 100 | Skill | Trade (Chymist) |
+| [Trade](../skills/trade-skill.md) (Voidfarer) +10 | 100 | Skill | Trade (Voidfarer) |
+| [Command](../skills/command-skill.md) +10 | 200 | Skill | Command |
+| [Common Lore](../skills/common-lore-skill.md) (Dark Eldar) +20 | 200 | Skill | Common Lore (Dark Eldar) +10 |
+| [Concealment](../skills/concealment-skill.md) +10 | 200 | Skill | Concealment |
+| [Literacy](../skills/literacy-skill.md) +10 | 200 | Skill | Literacy |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Webway) + 10 | 300 | Skill | Forbidden Lore (Webway) |
 | Interrogate +10 | 300 | Skill | Interrogate |
-| Medicae +10 | 300 | Skill | Medicae |
-| Navigation (Webway) | 300 | Skill | — |
-| Pilot (Personal) +20 | 300 | Skill | Pilot (Personal) +10 |
+| [Medicae](../skills/medicae-skill.md) +10 | 300 | Skill | Medicae |
+| [Navigation](../skills/navigation-skill.md) (Webway) | 300 | Skill | — |
+| [Pilot](../skills/pilot-skill.md) (Personal) +20 | 300 | Skill | Pilot (Personal) +10 |
 | [Cruelty](../talents/cruelty.md) | 300 | Talent | Pity the Weak, Weapon Skill 40 |
 | [Sound Constitution](../talents/sound-constitution.md) | 300 | Talent | — |
 | [Assassin Strike](../talents/assassin-strike.md) | 500 | Talent | Ag 40, Acrobatics |
@@ -196,21 +196,21 @@ Rank 6, 21,000–24,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Common Lore (Koronus Expanse) +10 | 200 | Skill | Common Lore (Koronus Expanse) |
-| Common Lore (Imperium) + 10 | 200 | Skill | Common Lore (Imperium) |
-| Forbidden Lore (Pirates) +20 | 200 | Skill | Forbidden Lore (Pirates) +10 |
-| Forbidden Lore (Psykers) | 200 | Skill | — |
-| Forbidden Lore (The Warp) | 200 | Skill | — |
-| Forbidden Lore (Xenos) +10 | 200 | Skill | Forbidden Lore (Xenos) |
-| Inquiry +10 | 200 | Skill | Inquiry |
-| Navigation (Surface) +10 | 200 | Skill | Navigation (Surface) |
-| Pilot (Flyer) +10 | 200 | Skill | Pilot (Flyer) |
-| Scholastic Lore (Beasts) +10 | 200 | Skill | Scholastic Lore (Beasts) |
-| Scholastic Lore (Chymistry) +10 | 200 | Skill | Scholastic Lore (Chymistry) |
-| Tech-Use +10 | 200 | Skill | Tech-Use |
-| Charm +10 | 300 | Skill | Charm |
+| [Common Lore](../skills/common-lore-skill.md) (Koronus Expanse) +10 | 200 | Skill | Common Lore (Koronus Expanse) |
+| [Common Lore](../skills/common-lore-skill.md) (Imperium) + 10 | 200 | Skill | Common Lore (Imperium) |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Pirates) +20 | 200 | Skill | Forbidden Lore (Pirates) +10 |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Psykers) | 200 | Skill | — |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (The Warp) | 200 | Skill | — |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Xenos) +10 | 200 | Skill | Forbidden Lore (Xenos) |
+| [Inquiry](../skills/inquiry-skill.md) +10 | 200 | Skill | Inquiry |
+| [Navigation](../skills/navigation-skill.md) (Surface) +10 | 200 | Skill | Navigation (Surface) |
+| [Pilot](../skills/pilot-skill.md) (Flyer) +10 | 200 | Skill | Pilot (Flyer) |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Beasts) +10 | 200 | Skill | Scholastic Lore (Beasts) |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Chymistry) +10 | 200 | Skill | Scholastic Lore (Chymistry) |
+| [Tech-Use](../skills/tech-use-skill.md) +10 | 200 | Skill | Tech-Use |
+| [Charm](../skills/charm-skill.md) +10 | 300 | Skill | Charm |
 | Interrogate +20 | 300 | Skill | Interrogate +10 |
-| Medicae +20 | 300 | Skill | Medicae +10 |
+| [Medicae](../skills/medicae-skill.md) +20 | 300 | Skill | Medicae +10 |
 | [Blademaster](../talents/blademaster.md) | 300 | Talent | Weapon Skill 30, Melee Weapon Training |
 | [Agony From Afar](../talents/agony-from-afar.md) | 500 | Talent | Deadeye Shot, Per 45, Power From Pain |
 | [Counter-Attack](../talents/counter-attack.md) | 500 | Talent | WS 40 |
@@ -226,20 +226,20 @@ Rank 7, 25,000–29,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Carouse +20 | 100 | Skill | Carouse +10 |
-| Climb +20 | 100 | Skill | Climb +10 |
-| Acrobatics +20 | 200 | Skill | Acrobatics +10 |
-| Command +20 | 200 | Skill | Command +10 |
-| Common Lore (War) +20 | 200 | Skill | Common Lore (War) +10 |
-| Dodge +20 | 200 | Skill | Dodge +10 |
-| Drive (Skimmer) +20 | 200 | Skill | Drive (Skimmer) +10 |
-| Literacy +20 | 200 | Skill | Literacy +10 |
-| Navigation (Surface) +20 | 200 | Skill | Navigation (Surface) +10 |
-| Pilot (Spacecraft) +10 | 200 | Skill | Pilot (Spacecraft) |
-| Silent Move +20 | 200 | Skill | Silent Move +10 |
-| Concealment +20 | 300 | Skill | Concealment +10 |
-| Navigation (Webway) +10 | 300 | Skill | Navigation (Webway) |
-| Psyniscience | 300 | Skill | — |
+| [Carouse](../skills/carouse-skill.md) +20 | 100 | Skill | Carouse +10 |
+| [Climb](../skills/climb-skill.md) +20 | 100 | Skill | Climb +10 |
+| [Acrobatics](../skills/acrobatics-skill.md) +20 | 200 | Skill | Acrobatics +10 |
+| [Command](../skills/command-skill.md) +20 | 200 | Skill | Command +10 |
+| [Common Lore](../skills/common-lore-skill.md) (War) +20 | 200 | Skill | Common Lore (War) +10 |
+| [Dodge](../skills/dodge-skill.md) +20 | 200 | Skill | Dodge +10 |
+| [Drive](../skills/drive-skill.md) (Skimmer) +20 | 200 | Skill | Drive (Skimmer) +10 |
+| [Literacy](../skills/literacy-skill.md) +20 | 200 | Skill | Literacy +10 |
+| [Navigation](../skills/navigation-skill.md) (Surface) +20 | 200 | Skill | Navigation (Surface) +10 |
+| [Pilot](../skills/pilot-skill.md) (Spacecraft) +10 | 200 | Skill | Pilot (Spacecraft) |
+| [Silent Move](../skills/silent-move-skill.md) +20 | 200 | Skill | Silent Move +10 |
+| [Concealment](../skills/concealment-skill.md) +20 | 300 | Skill | Concealment +10 |
+| [Navigation](../skills/navigation-skill.md) (Webway) +10 | 300 | Skill | Navigation (Webway) |
+| [Psyniscience](../skills/psyniscience-skill.md) | 300 | Skill | — |
 | [Crippling Strike](../talents/crippling-strike.md) | 500 | Talent | WS 50 |
 | [Dual Strike](../talents/dual-strike.md) | 500 | Talent | Ag 40, Two-Weapon Wielder (Melee) |
 | [Exotic Weapon Training (Any Dark Eldar)](../talents/exotic-weapon-training.md) | 500 | Talent | — |
@@ -253,19 +253,19 @@ Rank 8, 30,000–34,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Trade (Chymist) +20 | 100 | Skill | Trade (Chymist) +10 |
-| Trade (Voidfarer) +20 | 100 | Skill | Trade (Voidfarer) +10 |
-| Common Lore (Imperium) +20 | 200 | Skill | Common Lore (Imperium) +10 |
-| Common Lore (Koronus Expanse) +20 | 200 | Skill | Common Lore (Koronus Expanse) + 10 |
-| Forbidden Lore (Psykers) +10 | 200 | Skill | Forbidden Lore (Psykers) |
-| Forbidden Lore (The Warp) +10 | 200 | Skill | Forbidden Lore (The Warp) |
-| Pilot (Flyer) +20 | 200 | Skill | Pilot (Flyer) +10 |
-| Pilot (Spacecraft) +20 | 200 | Skill | Pilot (Spacecraft) +10 |
+| [Trade](../skills/trade-skill.md) (Chymist) +20 | 100 | Skill | Trade (Chymist) +10 |
+| [Trade](../skills/trade-skill.md) (Voidfarer) +20 | 100 | Skill | Trade (Voidfarer) +10 |
+| [Common Lore](../skills/common-lore-skill.md) (Imperium) +20 | 200 | Skill | Common Lore (Imperium) +10 |
+| [Common Lore](../skills/common-lore-skill.md) (Koronus Expanse) +20 | 200 | Skill | Common Lore (Koronus Expanse) + 10 |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Psykers) +10 | 200 | Skill | Forbidden Lore (Psykers) |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (The Warp) +10 | 200 | Skill | Forbidden Lore (The Warp) |
+| [Pilot](../skills/pilot-skill.md) (Flyer) +20 | 200 | Skill | Pilot (Flyer) +10 |
+| [Pilot](../skills/pilot-skill.md) (Spacecraft) +20 | 200 | Skill | Pilot (Spacecraft) +10 |
 | Talented (Acrobatics) | 200 | Skill | — |
 | [Sound Constitution](../talents/sound-constitution.md) | 200 | Talent | — |
-| Charm +20 | 300 | Skill | Charm +10 |
-| Inquiry +20 | 300 | Skill | Inquiry +10 |
-| Scholastic Lore (Chymistry) +20 | 300 | Skill | Scholastic Lore (Chymistry) +10 |
+| [Charm](../skills/charm-skill.md) +20 | 300 | Skill | Charm +10 |
+| [Inquiry](../skills/inquiry-skill.md) +20 | 300 | Skill | Inquiry +10 |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Chymistry) +20 | 300 | Skill | Scholastic Lore (Chymistry) +10 |
 | [Disciple of Shiamesh](../talents/disciple-of-shiamesh.md) | 500 | Talent | Chem-Use +20, Scholastic Lore (Ch ymistry) +20 |
 | [Exotic Weapon Training (Any Dark Eldar)](../talents/exotic-weapon-training.md) | 500 | Talent | — |
 | [Hotshot Pilot](../talents/hotshot-pilot.md) | 500 | Talent | Pilot Skill, Ag 40 |

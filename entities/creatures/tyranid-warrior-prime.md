@@ -25,7 +25,7 @@ sources:
 
 **Wounds:** 80
 
-**Skills:** Awareness (Per), Climb (S), Swim (S) +10
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Climb](../skills/climb-skill.md) (S), [Swim](../skills/swim-skill.md) (S) +10
 
 **Talents:** [Fearless](../talents/fearless.md), [Lightning Attack](../talents/lightning-attack.md), [Swift Attack](../talents/swift-attack.md)
 

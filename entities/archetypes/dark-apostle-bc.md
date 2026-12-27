@@ -3,7 +3,7 @@ title: "Dark Apostle (BC)"
 slug: dark-apostle-bc
 type: bc-archetype
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [bc]
 tags: [archetype, line-bc]
 sources:
@@ -23,7 +23,7 @@ Black Crusade [archetype](archetypes.md).
 
 **Characteristic Bonus:** A Dark Apostle gains +5 Fellowship, +5 Willpower, 15 Corruption Points, and +9 Infamy
 
-**Starting Skills:** Charm, Charm +10 or Deceive, Command, Command +10, Common Lore (any one), Forbidden Lore (Daemonology, The Book of Lorgar), Forbidden Lore (Heresy) or (The Warp), Intimidate or Scrutiny, Scholastic Lore (Occult) or (Legend)
+**Starting Skills:** [Charm](../skills/charm-skill.md), [Charm](../skills/charm-skill.md) +10 or [Deceive](../skills/deceive-skill.md), [Command](../skills/command-skill.md), [Command](../skills/command-skill.md) +10, [Common Lore](../skills/common-lore-skill.md) (any one), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Daemonology, The Book of Lorgar), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Heresy) or (The Warp), [Intimidate](../skills/intimidate-skill.md) or [Scrutiny](../skills/scrutiny-skill.md), [Scholastic Lore](../skills/scholastic-lore-skill.md) (Occult) or (Legend)
 
 **Starting Talents:** [Air of Authority](../talents/air-of-authority.md), [Ancient Warrior](../talents/ancient-warrior.md), [Demagogue](../talents/demagogue.md), [Enemy](../talents/enemy.md) (Ecclesiarchy), [Inspire Wrath](../talents/inspire-wrath.md), [Iron Discipline](../talents/iron-discipline.md), [Unshakeable Will](../talents/unshakeable-will.md)
 
@@ -37,7 +37,7 @@ Black Crusade [archetype](archetypes.md).
 
 ### Harbinger of Heresy
 
-Dark Apostles are powerful orators whose words convert entire populations to the worship of Chaos and inspire them to unite and rise up against their Imperial Oppressors. When attempting to use any Interaction Skill to affect multiple targets, a Dark Apostle may affect 10 times the number of targets normally allowed. Further, he may spend an Infamy point to re-roll an Interaction Test and add a Degree of Success to the result. A Dark Apostle may also attempt to convert any NPC target(s), including minions, with a Disposition Modifier of +20 or greater to his own heretical beliefs through an Opposed Charm Test. The Dark Apostle gains +10 on the attempt, and, if successful, he can spend an Infamy Point to mark the target(s) as Faithful. Faithful followers are zealously dedicated to the Dark Apostle’s cause as long as their disposition towards him remains positive, giving them a +10 bonus to Opposed Willpower Tests to resist hostile Interaction Skills.
+Dark Apostles are powerful orators whose words convert entire populations to the worship of Chaos and inspire them to unite and rise up against their Imperial Oppressors. When attempting to use any Interaction Skill to affect multiple targets, a Dark Apostle may affect 10 times the number of targets normally allowed. Further, he may spend an Infamy point to re-roll an Interaction Test and add a Degree of Success to the result. A Dark Apostle may also attempt to convert any NPC target(s), including minions, with a Disposition Modifier of +20 or greater to his own heretical beliefs through an Opposed [Charm](../skills/charm-skill.md) Test. The Dark Apostle gains +10 on the attempt, and, if successful, he can spend an Infamy Point to mark the target(s) as Faithful. Faithful followers are zealously dedicated to the Dark Apostle’s cause as long as their disposition towards him remains positive, giving them a +10 bonus to Opposed Willpower Tests to resist hostile Interaction Skills.
 
 ### Dark Devotion
 

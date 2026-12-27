@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 10
 
-**Skills:** Awareness (Per), Carouse (T), Dodge (Ag), Deceive (Fel), Intimidate (S), Speak Language (Low Gothic) (Int), Survival (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Carouse](../skills/carouse-skill.md) (T), [Dodge](../skills/dodge-skill.md) (Ag), [Deceive](../skills/deceive-skill.md) (Fel), [Intimidate](../skills/intimidate-skill.md) (S), [Speak Language](../skills/speak-language-skill.md) (Low Gothic) (Int), [Survival](../skills/survival-skill.md) (Int)
 
 **Talents:** [Melee Weapon Training](../talents/melee-weapon-training.md) (Primitive), [Pistol Training](../talents/pistol-training.md) (SP)
 

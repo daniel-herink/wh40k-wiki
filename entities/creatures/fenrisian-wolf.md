@@ -3,7 +3,7 @@ title: "Fenrisian Wolf"
 slug: fenrisian-wolf
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [creature, beasts-and-monsters, line-dw]
 sources:
@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 22
 
-**Skills:** Awareness +10, Concealment +10, Dodge +20, Silent Move +10, Tracking
+**Skills:** [Awareness](../skills/awareness-skill.md) +10, [Concealment](../skills/concealment-skill.md) +10, [Dodge](../skills/dodge-skill.md) +20, [Silent Move](../skills/silent-move-skill.md) +10, [Tracking](../skills/tracking-skill.md)
 
 **Talents:** [Berserk Charge](../talents/berserk-charge.md), [Combat Master](../talents/combat-master.md), [Furious Assault](../talents/furious-assault.md), [Frenzy](../talents/frenzy.md), [Heightened Senses](../talents/heightened-senses.md) (Sight, Sound, Smell), [Lightning Attack](../talents/lightning-attack.md), [Step Aside](../talents/step-aside.md), [Swift Attack](../talents/swift-attack.md), [Sound Constitution](../talents/sound-constitution.md) (2)
 

@@ -36,13 +36,13 @@ Wolf Scouts gain a suit of Astartes Scout Armour as standard issue wargear (see 
 
 ## Wolf scout special ability: behind enemy lines
 
-In contrast to the boisterous and gregarious attitudes of most Space Wolves, Wolf Scouts are taciturn and brooding individuals. Their distant, vicious demeanour is one wellsuited to a life alone or with a small group of like-minded hunters, rather than the loud camaraderie of a normal pack. The Battle-Brother reduces his Fellowship by 5, representing his quiet and distant manner, but his familiarity with stealth tactics increases his Agility by 5. In addition, the Battle-Brother uses Table 2–9: Wolf Scout Characteristic Advances in place of the normal Deathwatch Tactical Marine Characteristic Advances, and is Trained in the Shadowing Skill instead of the Command Skill. However, he may not purchase any Talents that have a Fellowship-based Skill, or a particular value in the
+In contrast to the boisterous and gregarious attitudes of most Space Wolves, Wolf Scouts are taciturn and brooding individuals. Their distant, vicious demeanour is one wellsuited to a life alone or with a small group of like-minded hunters, rather than the loud camaraderie of a normal pack. The Battle-Brother reduces his Fellowship by 5, representing his quiet and distant manner, but his familiarity with stealth tactics increases his Agility by 5. In addition, the Battle-Brother uses Table 2–9: Wolf Scout Characteristic Advances in place of the normal Deathwatch Tactical Marine Characteristic Advances, and is Trained in the [Shadowing](../skills/shadowing-skill.md) Skill instead of the [Command](../skills/command-skill.md) Skill. However, he may not purchase any Talents that have a Fellowship-based Skill, or a particular value in the
 
 Fellowship Characteristic, as a prerequisite. This Special Ability must be taken instead of either of the normal Deathwatch Tactical Marine Special Abilities.
 
 ## Stalker pattern silenced bolt pistol
 
-The bolt pistols used by Wolf Scouts are a modified version of the common Godwyn pattern in use by Astartes across the Imperium. Fitted with a suppressor unit to dampen its sound and muzzle flash, and an optical sight to augment the user’s aim, the Stalker pattern Bolt Pistol is intended for the sort of covert operations performed by Scouts. A Stalker pattern Bolt Pistol is identical to a normal Astartes Bolt Pistol with the following changes: the weapon gains the [Accurate](../qualities/accurate-quality.md) quality, and Awareness Tests to hear shots made with a Stalker pattern Bolt Pistol suffer an additional –30 penalty and can only be attempted at half the normal range. Additionally, a Stalker pattern Bolt Pistol loaded with Stalker Rounds suffers no reduction in damage and no Tests to detect the shot are possible, in the same manner as with a Stalker pattern Bolter. Stalker Pattern Silenced Bolt Pistols have a requisition value of 10. rAIment oF tHe sIlent WolF
+The bolt pistols used by Wolf Scouts are a modified version of the common Godwyn pattern in use by Astartes across the Imperium. Fitted with a suppressor unit to dampen its sound and muzzle flash, and an optical sight to augment the user’s aim, the Stalker pattern Bolt Pistol is intended for the sort of covert operations performed by Scouts. A Stalker pattern Bolt Pistol is identical to a normal Astartes Bolt Pistol with the following changes: the weapon gains the [Accurate](../qualities/accurate-quality.md) quality, and [Awareness](../skills/awareness-skill.md) Tests to hear shots made with a Stalker pattern Bolt Pistol suffer an additional –30 penalty and can only be attempted at half the normal range. Additionally, a Stalker pattern Bolt Pistol loaded with Stalker Rounds suffers no reduction in damage and no Tests to detect the shot are possible, in the same manner as with a Stalker pattern Bolter. Stalker Pattern Silenced Bolt Pistols have a requisition value of 10. rAIment oF tHe sIlent WolF
 
 Under most circumstances, Wolf Scouts eschew their power armour in favour of the carapace armour and duracloth panoply commonly used by Scouts and neophytes in other Chapters. However, the rites and rituals of the Deathwatch, and the diverse missions that a Kill-Team may be called upon to perform, do sometimes require the potency of Astartes warplate. As a result, a Wolf Scout is considered to keep his power armour, and may choose between that and his Scout Armour at the beginning of every mission. In most cases, a Wolf Scout is better suited to roaming ahead of his team, performing recon, sabotage and assassination work while they engage heavier targets and work to achieve more overt objectives.
 
@@ -50,22 +50,22 @@ Under most circumstances, Wolf Scouts eschew their power armour in favour of the
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Survival | 200 | Skill | – |
-| Survival +10 | 300 | Skill | Survival |
-| Demolition | 400 | Skill | – |
-| Tactics (Recon and Stealth) | 400 | Skill | – |
-| Tactics (Recon and Stealth) +10 | 400 | Skill | Tactics (Recon and Stealth) |
-| Tactics (Recon and Stealth) +20 | 600 | Skill | Tactics (Recon and Stealth) +10 |
-| Tracking +10 | 400 | Skill | Tracking |
-| Tracking +20 | 500 | Skill | Tracking +10 |
-| Demolition +10 | 500 | Skill | Demolition |
-| Shadowing | 500 | Skill | – |
-| Concealment +10 | 800 | Skill | Concealment |
-| Shadowing +10 | 800 | Skill | Shadowing |
-| Silent Move +10 | 800 | Skill | Silent Move |
-| Concealment +20 | 1,000 | Skill | Concealment +10 |
-| Shadowing +20 | 1,000 | Skill | Shadowing +10 |
-| Silent Move +20 | 1,000 | Skill | Silent Move +10 |
+| [Survival](../skills/survival-skill.md) | 200 | Skill | – |
+| [Survival](../skills/survival-skill.md) +10 | 300 | Skill | Survival |
+| [Demolition](../skills/demolition-skill.md) | 400 | Skill | – |
+| [Tactics](../skills/tactics-skill.md) (Recon and Stealth) | 400 | Skill | – |
+| [Tactics](../skills/tactics-skill.md) (Recon and Stealth) +10 | 400 | Skill | Tactics (Recon and Stealth) |
+| [Tactics](../skills/tactics-skill.md) (Recon and Stealth) +20 | 600 | Skill | Tactics (Recon and Stealth) +10 |
+| [Tracking](../skills/tracking-skill.md) +10 | 400 | Skill | Tracking |
+| [Tracking](../skills/tracking-skill.md) +20 | 500 | Skill | Tracking +10 |
+| [Demolition](../skills/demolition-skill.md) +10 | 500 | Skill | Demolition |
+| [Shadowing](../skills/shadowing-skill.md) | 500 | Skill | – |
+| [Concealment](../skills/concealment-skill.md) +10 | 800 | Skill | Concealment |
+| [Shadowing](../skills/shadowing-skill.md) +10 | 800 | Skill | Shadowing |
+| [Silent Move](../skills/silent-move-skill.md) +10 | 800 | Skill | Silent Move |
+| [Concealment](../skills/concealment-skill.md) +20 | 1,000 | Skill | Concealment +10 |
+| [Shadowing](../skills/shadowing-skill.md) +20 | 1,000 | Skill | Shadowing +10 |
+| [Silent Move](../skills/silent-move-skill.md) +20 | 1,000 | Skill | Silent Move +10 |
 | [Sure Strike](../talents/sure-strike.md) | 500 | Talent | WS 30 |
 | [Swift Attack](../talents/swift-attack.md) | 500 | Talent | WS 35 |
 | [Crippling Strike](../talents/crippling-strike.md) | 800 | Talent | WS 50 |

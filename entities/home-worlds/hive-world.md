@@ -45,7 +45,7 @@ Dark Heresy background packages that require this home world: [Hive Gang Member]
 
 **Characteristics:** Toughness 2d10+15, Fellowship 2d10+25, all others 2d10+20 (p. 24).
 
-**Starting skills:** All hive worlders can converse in the common cant of their home, each one unique to their hive of origin. Hive worlders gain the Speak Language (Hive Dialect) (Int) skill.
+**Starting skills:** All hive worlders can converse in the common cant of their home, each one unique to their hive of origin. Hive worlders gain the [Speak Language](../skills/speak-language-skill.md) (Hive Dialect) (Int) skill.
 
 **Starting wounds:** 1d5+8 (p. 29).
 
@@ -69,13 +69,13 @@ Hivers grow up surrounded by immense herds of humanity. They are used to weaving
 
 To a hiver, surrounded at all times by metal, machinery and industry, the arcane mysteries of technology are not so strange.
 
-**Benefit:** Hivers treat the Tech-Use (Int) skill as a Basic Skill.
+**Benefit:** Hivers treat the [Tech-Use](../skills/tech-use-skill.md) (Int) skill as a Basic Skill.
 
 #### Hivebound
 
 Hivers seldom endure the horrors of the open sky or the indignity of the great outdoors.
 
-**Penalty:** Hivers take a -10 penalty to all Survival (Int) Tests, and while out of a “proper hab” (e.g. places without manufactured goods, solid ceilings and electrical power) the hiver takes a –5 penalty to all Intelligence Tests.
+**Penalty:** Hivers take a -10 penalty to all [Survival](../skills/survival-skill.md) (Int) Tests, and while out of a “proper hab” (e.g. places without manufactured goods, solid ceilings and electrical power) the hiver takes a –5 penalty to all Intelligence Tests.
 
 #### Wary
 
@@ -125,7 +125,7 @@ _Source: DH1 Core Rulebook, p. 17–18_
 
 **Characteristic Modifiers:** –5 Toughness, +5 Fellowship
 
-**Starting Skills:** All hive worlders can converse in the common cant of their home, each one unique to its hive of origin. Hive worlders gain the Speak Language (Hive Dialect) (Int) as an untrained Basic Skill.
+**Starting Skills:** All hive worlders can converse in the common cant of their home, each one unique to its hive of origin. Hive worlders gain the [Speak Language](../skills/speak-language-skill.md) (Hive Dialect) (Int) as an untrained Basic Skill.
 
 **Starting Wounds:** Hive world characters double their starting Toughness Bonus and add 1d5+1 to the result to determine their starting number of Wounds.
 
@@ -137,11 +137,11 @@ Hivers grow up surrounded by crowds. They are used to weaving through even the d
 
 #### Caves of Steel
 
-To a hiver, surrounded at all times by metal, machinery, and industry, the lesser arcane mysteries of technology are not so strange. Hivers treat the Tech-Use (Int) Skill as an untrained Basic Skill.
+To a hiver, surrounded at all times by metal, machinery, and industry, the lesser arcane mysteries of technology are not so strange. Hivers treat the [Tech-Use](../skills/tech-use-skill.md) (Int) Skill as an untrained Basic Skill.
 
 #### Hivebound
 
-Hivers seldom endure the horrors of the open sky or the indignity of the great outdoors. They suffer a –10 penalty to all Survival (Int) Tests, and whilst out of a “proper hab” (e.g., places without manufactured goods, solid ceilings, and electrical power) the hiver suffers a –5 penalty to all Intelligence Tests.
+Hivers seldom endure the horrors of the open sky or the indignity of the great outdoors. They suffer a –10 penalty to all [Survival](../skills/survival-skill.md) (Int) Tests, and whilst out of a “proper hab” (e.g., places without manufactured goods, solid ceilings, and electrical power) the hiver suffers a –5 penalty to all Intelligence Tests.
 
 #### Wary
 
@@ -169,7 +169,7 @@ _Source: RT Core Rulebook, p. 21–22_
 
 **Characteristic Modifiers:** +3 to any two of the following Characteristics—Agility, Fellowship, and Perception.
 
-**Skills:** All hive world characters start with Common Lore (Imperium), Deceive, and Linguistics (Low Gothic).
+**Skills:** All hive world characters start with [Common Lore](../skills/common-lore-skill.md) (Imperium), [Deceive](../skills/deceive-skill.md), and [Linguistics](../skills/linguistics-skill.md) (Low Gothic).
 
 **Starting Wounds:** Hive world characters begin play with –1 starting Wound.
 
@@ -181,7 +181,7 @@ Hive worlders grow up surrounded by crowds, and they are used to weaving through
 
 #### Hivebound
 
-Hive worlders seldom endure the horrors of the open sky or suffer the indignities of the great outdoors. Whilst outside of an enclosed or artificial environment (such as a hive city, starship or similar), they suffer a –10 penalty to all Survival Tests, due to their continued unfamiliarity with such places.
+Hive worlders seldom endure the horrors of the open sky or suffer the indignities of the great outdoors. Whilst outside of an enclosed or artificial environment (such as a hive city, starship or similar), they suffer a –10 penalty to all [Survival](../skills/survival-skill.md) Tests, due to their continued unfamiliarity with such places.
 
 #### Urban Violence
 
@@ -215,7 +215,7 @@ _Source: OW Core Rulebook, p. 61–62_
 
 #### Teeming Masses in Metal Mountains
 
-A hive world character ignores crowds for purposes of movement, treating them as open terrain. When in enclosed spaces, he also gains a +20 bonus to Navigate (Surface) tests.
+A hive world character ignores crowds for purposes of movement, treating them as open terrain. When in enclosed spaces, he also gains a +20 bonus to [Navigate](../skills/navigate-skill.md) (Surface) tests.
 
 ### Life and background
 
@@ -255,7 +255,7 @@ Each uses the rules above for its game line, with the changes given here.
 
 #### Gunmetal Hiver Skills
 
-You begin play with the Speak Language (Metallican Hive Dialect) (Int) skill.
+You begin play with the [Speak Language](../skills/speak-language-skill.md) (Metallican Hive Dialect) (Int) skill.
 
 #### Packing Iron
 
@@ -267,7 +267,7 @@ Metallicans put great store in their guns, be it the simple single shot snub tha
 
 All Metallicans know how to use a variety of firearms and most are better than average shots; it’s just in their blood.
 
-**Effect:** Increase your Ballistic Skill by +5. You also begin play with the [Pistol Training](../talents/pistol-training.md) (SP) talent. You gain a +5 bonus on Tech Use Tests involving projectile firearms.
+**Effect:** Increase your Ballistic Skill by +5. You also begin play with the [Pistol Training](../talents/pistol-training.md) (SP) talent. You gain a +5 bonus on [Tech Use](../skills/tech-use-skill.md) Tests involving projectile firearms.
 
 #### Background
 
@@ -287,7 +287,7 @@ _Source: DH1 The Inquisitor's Handbook, p. 24_
 
 #### Volg Hiver Skills
 
-You begin play with the Intimidate (S) and Speak Language (Volg Hive Dialect) (Int) skills.
+You begin play with the [Intimidate](../skills/intimidate-skill.md) (S) and [Speak Language](../skills/speak-language-skill.md) (Volg Hive Dialect) (Int) skills.
 
 #### Born Survivor
 
@@ -365,7 +365,7 @@ _Source: DH2 Forgotten Gods, p. 8_
 
 #### Attention to Nuance
 
-A character from Snope’s world starts with one rank of the Deceive skill and one rank of the Scrutiny skill. He also gains a +20 bonus to tests he makes to determine the warband’s Subtlety value.
+A character from Snope’s world starts with one rank of the [Deceive](../skills/deceive-skill.md) skill and one rank of the [Scrutiny](../skills/scrutiny-skill.md) skill. He also gains a +20 bonus to tests he makes to determine the warband’s Subtlety value.
 
 _Source: DH2 Enemies Within, p. 116_
 

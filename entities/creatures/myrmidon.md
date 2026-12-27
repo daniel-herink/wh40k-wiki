@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 22
 
-**Skills:** Awareness (Per) +10, Command (Fel) +20, Common Lore (Machine Cult, Tech) (Int), Forbidden Lore (Tech-Heresy) (Int), Intimidate (S) +10, Parry (WS) +10, Scholastic Lore (Construction, Siege Craft) (Int) +20, Security (Ag), Tech Use (Int) +20
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +10, [Command](../skills/command-skill.md) (Fel) +20, [Common Lore](../skills/common-lore-skill.md) (Machine Cult, Tech) (Int), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Tech-Heresy) (Int), [Intimidate](../skills/intimidate-skill.md) (S) +10, [Parry](../skills/parry-skill.md) (WS) +10, [Scholastic Lore](../skills/scholastic-lore-skill.md) (Construction, Siege Craft) (Int) +20, [Security](../skills/security-skill.md) (Ag), [Tech Use](../skills/tech-use-skill.md) (Int) +20
 
 **Talents:** [Binary Chatter](../talents/binary-chatter.md), [Combat Master](../talents/combat-master.md), [Counter Attack](../talents/counter-attack.md), Drive (Surface), [Independent Targeting](../talents/independent-targeting.md), [Lightning Reflexes](../talents/lightning-reflexes.md), [Logis Implant](../talents/logis-implant.md), Navigate (Surface), [Swift Attack](../talents/swift-attack.md), [Resistance](../talents/resistance.md) (Fear, Psychic Powers), [The Flesh is Weak](../talents/the-flesh-is-weak.md) (4), [Two Weapon Wielder](../talents/two-weapon-wielder.md) (Melee or Ballistic), [Total Recall](../talents/total-recall.md)
 

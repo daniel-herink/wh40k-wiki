@@ -41,7 +41,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Total TB:** 8
 
-**Skills:** Awareness (Per), Intimidate (S)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Intimidate](../skills/intimidate-skill.md) (S)
 
 **Talents:** [Bulging Biceps](../talents/bulging-biceps.md), [Crushing Blow](../talents/crushing-blow.md), [Furious Assault](../talents/furious-assault.md), Grot Wrangler†, [Hardy](../talents/hardy.md), [Iron Jaw](../talents/iron-jaw.md), [True Grit](../talents/true-grit.md)
 
@@ -57,7 +57,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 #### Special rules
 
-**†Grot Wrangler:** Runtherds are very good at getting Gretchin and Snotlings to perform their assigned tasks, no matter how dangerous or downright suicidal they might be. He has the Command (Fel) and Wrangling (Int) Skills, both with a +20 bonus, when used to direct these lesser orkoid beings.
+**†Grot Wrangler:** Runtherds are very good at getting Gretchin and Snotlings to perform their assigned tasks, no matter how dangerous or downright suicidal they might be. He has the [Command](../skills/command-skill.md) (Fel) and [Wrangling](../skills/wrangling-skill.md) (Int) Skills, both with a +20 bonus, when used to direct these lesser orkoid beings.
 
 _Source: RT The Koronus Bestiary, p. 82_
 
@@ -83,7 +83,7 @@ _Source: RT The Koronus Bestiary, p. 82_
 
 **Total TB:** 7
 
-**Skills:** Intimidate (S), Survival (Int) +10
+**Skills:** [Intimidate](../skills/intimidate-skill.md) (S), [Survival](../skills/survival-skill.md) (Int) +10
 
 **Talents:** [Bulging Biceps](../talents/bulging-biceps.md), [Crushing Blow](../talents/crushing-blow.md), [Furious Assault](../talents/furious-assault.md), [Hardy](../talents/hardy.md), [Iron Jaw](../talents/iron-jaw.md), [Street Fighting](../talents/street-fighting.md), [True Grit](../talents/true-grit.md)
 

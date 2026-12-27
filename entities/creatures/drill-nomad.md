@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 3
 
-**Skills:** Awareness +10 (Per), Common Lore (Tech) (Int), Dodge (Ag), Operate (Surface) (Ag), Survival (Per), Tech-Use +10 (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) +10 (Per), [Common Lore](../skills/common-lore-skill.md) (Tech) (Int), [Dodge](../skills/dodge-skill.md) (Ag), [Operate](../skills/operate-skill.md) (Surface) (Ag), [Survival](../skills/survival-skill.md) (Per), [Tech-Use](../skills/tech-use-skill.md) +10 (Int)
 
 **Talents:** [Jaded](../talents/jaded.md)
 

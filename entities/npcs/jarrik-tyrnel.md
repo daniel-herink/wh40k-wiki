@@ -30,7 +30,7 @@ sources:
 
 **Armour:** 3 on all locations, total defence 6
 
-**Skills:** Athletics (S) +10, Awareness (Per) +10, Charm (Fel), Command (Fel), Commerce (Int) +10, Inquiry (Fel) +10, Navigate (Surface) (Int) +10
+**Skills:** [Athletics](../skills/athletics-skill.md) (S) +10, [Awareness](../skills/awareness-skill.md) (Per) +10, [Charm](../skills/charm-skill.md) (Fel), [Command](../skills/command-skill.md) (Fel), [Commerce](../skills/commerce-skill.md) (Int) +10, [Inquiry](../skills/inquiry-skill.md) (Fel) +10, [Navigate](../skills/navigate-skill.md) (Surface) (Int) +10
 
 **Talents:** [Hard Target](../talents/hard-target.md), [Hip Shooting](../talents/hip-shooting.md)
 

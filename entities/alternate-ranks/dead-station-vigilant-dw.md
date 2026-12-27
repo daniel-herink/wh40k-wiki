@@ -3,7 +3,7 @@ title: "Dead Station Vigilant (DW)"
 slug: dead-station-vigilant-dw
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dw]
 tags: [advanced-speciality, line-dw]
 sources:
@@ -30,7 +30,7 @@ The carnage and chaos of war hides darker truths within the Jericho Reach, secre
 
 ## Dead station vigilant special ability: sharpening the mind’s eye
 
-Members of the Dead Cabal must be adept at fighting enemies of which mankind as little or no understanding, retaining the tactical flexibility that makes the Adeptus Astartes so fearsome while tempering their combat training with the ability to learn and adapt and, most of all, know when chainswords and boltguns are not enough. Every member of the Dead Cabal is an exceptional warrior, and the combat skills that led to their secondment to the Deathwatch are the same skills which the Dead Cabal requires of those serving it. However, the Dead Cabal also looks for other traits in their Battle-Brothers, for instance a keen intelligence and a razor sharp mind with which to cut through the mysteries it investigates and unravel the plots of its enemies. Intelligence is also one of the key weapons the Dead Cabal has against the returning Necron race, a legion of ancient and unliving warriors whose technology and power, should it ever fully awaken, far outstrips that of the Imperium. Dead Station Vigilants are trained to use their understanding of the Dark Pattern and their exceptional intelligence to find alternative solutions to problems where even skilled Deathwatch Kill-teams might see only the application of force or impossible odds. Before a mission, a member of the Dead Cabal can turn his mind to a particular aspect of his training, depending on what kinds of opposition he will face in the field. The Battle-Brother chooses one of the following effects, which will remain in place until the end of the mission. This effect is chosen during the Arming and Oath-taking portion of the mission. Keen Marksmanship: The Dead Station Vigilant spends his time studying the weak points of his enemies and how his weapon functions against them, gaining insight into its use against a certain foe. The Battle-Brother chooses a single type of xenos (i.e. Necron, Tau, Tyranid, etc.) and, for the duration of the mission, may use his Intelligence characteristic instead of his Ballistic Skill when making ranged attacks against this chosen foe. In addition, the Battle-Brother adds his Intelligence Bonus to all ranged attack Damage against this type of xenos. Xenos Anatomy: Examining the vulnerable parts of an alien’s anatomy, the Dead Station Vigilant notes where his blows will inflict the most harm and where the easiest killing strikes can be landed. The Battle-Brother chooses a single type of xenos (i.e. Necron, Tau, Tyranid, etc.) and, for the duration of the mission, may use his Intelligence characteristic instead of his Weapon Skill when making melee attacks against this chosen foe. In addition the Battle-Brother adds his Intelligence Bonus to all melee attack Damage against this type of xenos. Battle Awareness: An understanding of the battlefield is as important as the battle itself, and the keen-minded can use this knowledge to their advantage. The Battle-Brother has a unique awareness of the terrain the mission takes place in, having turned his mind to its study before entering the fray, and can use it more effectively. For the duration of the mission the Battle-Brother may add his Intelligence Bonus to the Armour Points of any cover he uses (or the cover of his Kill-team while they remain within Support Range of him). Mental Fortress: While there is often little defence against the insidious nature and power of xenos psychic powers, the members of the Dead Cabal can steel their minds by understanding the signs and methods of such attacks. This allows the Battle-Brother to be better prepared to face psychic assault, and though it does not offer any kind of complete protection, it does increase his resistance. The Battle-Brother may use his Intelligence characteristic rather than his Willpower when defending against psychic powers. Heightened Knowledge: Secrets and lore are at the core of the Dead Cabal, and these are the very essence of understanding the Dark Pattern and combating the enemies which seek to use it against the Imperium. A Dead Station Vigilant must be as adept at using this kind of knowledge as he is with his boltgun or chainsword, and as ready to employ the former as he is the latter. The Battle-Brother has set his focus on the obscure secrets of the Dead Cabal and for the duration of the mission gains a +20 bonus to all Lore: Forbidden and Lore: Scholastic Skill Tests.
+Members of the Dead Cabal must be adept at fighting enemies of which mankind as little or no understanding, retaining the tactical flexibility that makes the Adeptus Astartes so fearsome while tempering their combat training with the ability to learn and adapt and, most of all, know when chainswords and boltguns are not enough. Every member of the Dead Cabal is an exceptional warrior, and the combat skills that led to their secondment to the Deathwatch are the same skills which the Dead Cabal requires of those serving it. However, the Dead Cabal also looks for other traits in their Battle-Brothers, for instance a keen intelligence and a razor sharp mind with which to cut through the mysteries it investigates and unravel the plots of its enemies. Intelligence is also one of the key weapons the Dead Cabal has against the returning Necron race, a legion of ancient and unliving warriors whose technology and power, should it ever fully awaken, far outstrips that of the Imperium. Dead Station Vigilants are trained to use their understanding of the Dark Pattern and their exceptional intelligence to find alternative solutions to problems where even skilled Deathwatch Kill-teams might see only the application of force or impossible odds. Before a mission, a member of the Dead Cabal can turn his mind to a particular aspect of his training, depending on what kinds of opposition he will face in the field. The Battle-Brother chooses one of the following effects, which will remain in place until the end of the mission. This effect is chosen during the Arming and Oath-taking portion of the mission. Keen Marksmanship: The Dead Station Vigilant spends his time studying the weak points of his enemies and how his weapon functions against them, gaining insight into its use against a certain foe. The Battle-Brother chooses a single type of xenos (i.e. Necron, Tau, Tyranid, etc.) and, for the duration of the mission, may use his Intelligence characteristic instead of his Ballistic Skill when making ranged attacks against this chosen foe. In addition, the Battle-Brother adds his Intelligence Bonus to all ranged attack Damage against this type of xenos. Xenos Anatomy: Examining the vulnerable parts of an alien’s anatomy, the Dead Station Vigilant notes where his blows will inflict the most harm and where the easiest killing strikes can be landed. The Battle-Brother chooses a single type of xenos (i.e. Necron, Tau, Tyranid, etc.) and, for the duration of the mission, may use his Intelligence characteristic instead of his Weapon Skill when making melee attacks against this chosen foe. In addition the Battle-Brother adds his Intelligence Bonus to all melee attack Damage against this type of xenos. Battle Awareness: An understanding of the battlefield is as important as the battle itself, and the keen-minded can use this knowledge to their advantage. The Battle-Brother has a unique awareness of the terrain the mission takes place in, having turned his mind to its study before entering the fray, and can use it more effectively. For the duration of the mission the Battle-Brother may add his Intelligence Bonus to the Armour Points of any cover he uses (or the cover of his Kill-team while they remain within Support Range of him). Mental Fortress: While there is often little defence against the insidious nature and power of xenos psychic powers, the members of the Dead Cabal can steel their minds by understanding the signs and methods of such attacks. This allows the Battle-Brother to be better prepared to face psychic assault, and though it does not offer any kind of complete protection, it does increase his resistance. The Battle-Brother may use his Intelligence characteristic rather than his Willpower when defending against psychic powers. Heightened Knowledge: Secrets and lore are at the core of the Dead Cabal, and these are the very essence of understanding the Dark Pattern and combating the enemies which seek to use it against the Imperium. A Dead Station Vigilant must be as adept at using this kind of knowledge as he is with his boltgun or chainsword, and as ready to employ the former as he is the latter. The Battle-Brother has set his focus on the obscure secrets of the Dead Cabal and for the duration of the mission gains a +20 bonus to all [Lore: Forbidden](../skills/forbidden-lore-skill.md) and [Lore: Scholastic](../skills/scholastic-lore-skill.md) Skill Tests.
 
 ## Advanced speciality abilities
 
@@ -42,37 +42,37 @@ The Necrons are an ancient and implacable foe which has slept beneath the worlds
 
 ## New skill special use: ancient knowledge
 
-Necrons and their ancient civilisation are among the least understood of all the Imperium’s foes; only small numbers of the Inquisition and Adeptus Mechanicus have even begun to unravel the secrets of this ancient race. In situations where he faces Necrons, the Battle-Brother can use his rare knowledge to help resist the attacks and even the maddening presence of these enemies, hardening his mind by understanding how it will be assaulted. Whenever the Battle-Brother must make a Fear Test, or a Willpower Test to resist the effects of a Necron power or ability, he may make a Challenging (+0) Lore: Forbidden (Necrons) Test. For each Degree of Success the Battle-Brother achieves on this Test, he gains a +2 bonus to his Willpower Test against the Necron’s effect.
+Necrons and their ancient civilisation are among the least understood of all the Imperium’s foes; only small numbers of the Inquisition and Adeptus Mechanicus have even begun to unravel the secrets of this ancient race. In situations where he faces Necrons, the Battle-Brother can use his rare knowledge to help resist the attacks and even the maddening presence of these enemies, hardening his mind by understanding how it will be assaulted. Whenever the Battle-Brother must make a Fear Test, or a Willpower Test to resist the effects of a Necron power or ability, he may make a Challenging (+0) [Lore: Forbidden](../skills/forbidden-lore-skill.md) (Necrons) Test. For each Degree of Success the Battle-Brother achieves on this Test, he gains a +2 bonus to his Willpower Test against the Necron’s effect.
 
 ## Advances
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Concealment | 400 | Skill | – |
+| [Concealment](../skills/concealment-skill.md) | 400 | Skill | – |
 | Cyphers (any) | 200 | Skill | – |
 | Cyphers (any) +10 | 400 | Skill | Cyphers (any of the same group) |
-| Evaluate | 200 | Skill | – |
-| Evaluate +10 | 400 | Skill | Evaluate |
-| Inquiry | 200 | Skill | – |
-| Inquiry +10 | 400 | Skill | Inquiry |
-| Logic | 400 | Skill | – |
-| Logic +10 | 400 | Skill | Logic |
-| Silent Move | 400 | Skill | – |
-| Lore: Forbidden (Archeotech) | 200 | Skill | – |
-| Lore: Forbidden (Archeotech) +10 | 400 | Skill | Lore: Forbidden (Archeotech) |
-| Lore: Forbidden (Archeotech) +20 | 400 | Skill | Lore: Forbidden (Archeotech) +10 |
-| Lore: Forbidden (Inquisition) | 200 | Skill | – |
-| Lore: Forbidden (Inquisition) +10 | 400 | Skill | Lore: Forbidden (Inquisition) |
-| Lore: Forbidden (Inquisition) +20 | 400 | Skill | Lore: Forbidden (Inquisition) +10 |
-| Lore: Forbidden (Necrons)† | 200 | Skill | – |
-| Lore: Forbidden (Necrons) +10† | 400 | Skill | Lore: Forbidden (Necrons)† |
-| Lore: Forbidden (Necrons) +20† | 400 | Skill | Lore: Forbidden (Necrons) +10† |
-| Lore: Forbidden (Xenos) | 200 | Skill | – |
-| Lore: Forbidden (Xenos) +10 | 400 | Skill | Lore: Forbidden (Xenos) |
-| Lore: Forbidden (Xenos) +20 | 400 | Skill | Lore: Forbidden (Xenos) +10 |
-| Lore: Forbidden (Legends) | 200 | Skill | – |
-| Lore: Forbidden (Legends) +10 | 400 | Skill | Lore: Forbidden (Legends) |
-| Survival | 200 | Skill | – |
+| [Evaluate](../skills/evaluate-skill.md) | 200 | Skill | – |
+| [Evaluate](../skills/evaluate-skill.md) +10 | 400 | Skill | Evaluate |
+| [Inquiry](../skills/inquiry-skill.md) | 200 | Skill | – |
+| [Inquiry](../skills/inquiry-skill.md) +10 | 400 | Skill | Inquiry |
+| [Logic](../skills/logic-skill.md) | 400 | Skill | – |
+| [Logic](../skills/logic-skill.md) +10 | 400 | Skill | Logic |
+| [Silent Move](../skills/silent-move-skill.md) | 400 | Skill | – |
+| [Lore: Forbidden](../skills/forbidden-lore-skill.md) (Archeotech) | 200 | Skill | – |
+| [Lore: Forbidden](../skills/forbidden-lore-skill.md) (Archeotech) +10 | 400 | Skill | Lore: Forbidden (Archeotech) |
+| [Lore: Forbidden](../skills/forbidden-lore-skill.md) (Archeotech) +20 | 400 | Skill | Lore: Forbidden (Archeotech) +10 |
+| [Lore: Forbidden](../skills/forbidden-lore-skill.md) (Inquisition) | 200 | Skill | – |
+| [Lore: Forbidden](../skills/forbidden-lore-skill.md) (Inquisition) +10 | 400 | Skill | Lore: Forbidden (Inquisition) |
+| [Lore: Forbidden](../skills/forbidden-lore-skill.md) (Inquisition) +20 | 400 | Skill | Lore: Forbidden (Inquisition) +10 |
+| [Lore: Forbidden](../skills/forbidden-lore-skill.md) (Necrons)† | 200 | Skill | – |
+| [Lore: Forbidden](../skills/forbidden-lore-skill.md) (Necrons) +10† | 400 | Skill | Lore: Forbidden (Necrons)† |
+| [Lore: Forbidden](../skills/forbidden-lore-skill.md) (Necrons) +20† | 400 | Skill | Lore: Forbidden (Necrons) +10† |
+| [Lore: Forbidden](../skills/forbidden-lore-skill.md) (Xenos) | 200 | Skill | – |
+| [Lore: Forbidden](../skills/forbidden-lore-skill.md) (Xenos) +10 | 400 | Skill | Lore: Forbidden (Xenos) |
+| [Lore: Forbidden](../skills/forbidden-lore-skill.md) (Xenos) +20 | 400 | Skill | Lore: Forbidden (Xenos) +10 |
+| [Lore: Forbidden](../skills/forbidden-lore-skill.md) (Legends) | 200 | Skill | – |
+| [Lore: Forbidden](../skills/forbidden-lore-skill.md) (Legends) +10 | 400 | Skill | Lore: Forbidden (Legends) |
+| [Survival](../skills/survival-skill.md) | 200 | Skill | – |
 | [Combat Formation](../talents/combat-formation.md) | 600 | Talent | Int 40 |
 | [Infused Knowledge](../talents/infused-knowledge.md) | 1000 | Talent | Int 40 |
 | [Total Recall](../talents/total-recall.md) | 800 | Talent | Int 30 |

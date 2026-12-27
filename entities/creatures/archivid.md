@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 10
 
-**Skills:** Awareness (Per) +10, Climb (S) +20, Dodge (Ag) +20, Lip Reading (Per) +10, Silent Move (Ag)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +10, [Climb](../skills/climb-skill.md) (S) +20, [Dodge](../skills/dodge-skill.md) (Ag) +20, [Lip Reading](../skills/lip-reading-skill.md) (Per) +10, [Silent Move](../skills/silent-move-skill.md) (Ag)
 
 **Talents:** [Electrical Succour](../talents/electrical-succour.md), [Hard Target](../talents/hard-target.md), [Swift Attack](../talents/swift-attack.md)
 

@@ -24,7 +24,7 @@ Dark Heresy [background package](background-packages.md), chosen at character cr
 
 **Characteristics:** Reduce Fellowship by –5.
 
-**Skills:** You begin the game with Climb (S), Secret Tongue (Moritat) (Int), Shadowing (Ag), and Silent Move (Ag).
+**Skills:** You begin the game with [Climb](../skills/climb-skill.md) (S), [Secret Tongue](../skills/secret-tongue-skill.md) (Moritat) (Int), [Shadowing](../skills/shadowing-skill.md) (Ag), and [Silent Move](../skills/silent-move-skill.md) (Ag).
 
 **Talents:** You gain the [Jaded](../talents/jaded.md) talent.
 

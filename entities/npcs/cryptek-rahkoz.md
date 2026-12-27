@@ -25,7 +25,7 @@ sources:
 
 **Wounds:** 35
 
-**Skills:** Awareness (Per), Deceive (Fel) +20, Dodge (Ag), Logic (Int) +20, Lore: Common (Deathwatch, Imperium, Jericho Reach) +10, Lore: Scholastic (Astromancy, Chymistry, Cryptology, Numerology) +10, Speak Language (High Gothic, Low Gothic, Necrontyr) (Int), Scrutiny (Per) +20, Tech-Use (Int) +20
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Deceive](../skills/deceive-skill.md) (Fel) +20, [Dodge](../skills/dodge-skill.md) (Ag), [Logic](../skills/logic-skill.md) (Int) +20, [Lore: Common](../skills/common-lore-skill.md) (Deathwatch, Imperium, Jericho Reach) +10, [Lore: Scholastic](../skills/scholastic-lore-skill.md) (Astromancy, Chymistry, Cryptology, Numerology) +10, [Speak Language](../skills/speak-language-skill.md) (High Gothic, Low Gothic, Necrontyr) (Int), [Scrutiny](../skills/scrutiny-skill.md) (Per) +20, [Tech-Use](../skills/tech-use-skill.md) (Int) +20
 
 **Talents:** [Combat Sense](../talents/combat-sense.md), [Concealed Cavity](../talents/concealed-cavity.md), Exotic Weapon Proficiency (All Necron Weapons), [Foresight](../talents/foresight.md), [Paranoia](../talents/paranoia.md), [Step Aside](../talents/step-aside.md), [Swift Attack](../talents/swift-attack.md), [Talented](../talents/talented.md) (Logic, Tech-Use)
 

@@ -3,7 +3,7 @@ title: "Guardsman (DH1)"
 slug: guardsman-dh1
 type: career
 created: 2026-12-23
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dh1]
 tags: [career, career-path, line-dh1]
 sources:
@@ -38,7 +38,7 @@ _Source: DH1 Core Rulebook, p. 69_
 
 ## Starting package
 
-**Starting Skills:** Speak Language (Low Gothic) (Int), Drive (Ground Vehicle) (Ag) or Swim (S).
+**Starting Skills:** [Speak Language](../skills/speak-language-skill.md) (Low Gothic) (Int), [Drive](../skills/drive-skill.md) (Ground Vehicle) (Ag) or [Swim](../skills/swim-skill.md) (S).
 
 **Starting Talents:** Melee Weapon Training (Primitive), Pistol Training (Primitive) or Pistol Training (Las) Basic Weapons Training (Las), Basic Weapon Training (Primitive) or Basic Weapons Training (SP).
 
@@ -79,9 +79,9 @@ Rank 1, 0–499 xp. Leads to Guard.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Awareness | 100 | Skill | — |
-| Drive (Ground Vehicle) | 100 | Skill | — |
-| Swim | 100 | Skill | — |
+| [Awareness](../skills/awareness-skill.md) | 100 | Skill | — |
+| [Drive](../skills/drive-skill.md) (Ground Vehicle) | 100 | Skill | — |
+| [Swim](../skills/swim-skill.md) | 100 | Skill | — |
 | [Basic Weapon Training (Las)](../talents/basic-weapon-training.md) | 100 | Talent | — |
 | [Basic Weapon Training (Primitive)](../talents/basic-weapon-training.md) | 100 | Talent | — |
 | [Basic Weapon Training (SP)](../talents/basic-weapon-training.md) | 100 | Talent | — |
@@ -97,17 +97,17 @@ Rank 2, 500–999 xp. Leads to Armsman.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Dodge | 100 | Skill | — |
-| Drive (Ground Vehicle) +10 | 100 | Skill | Drive (Ground Vehicle) |
-| Ciphers (War Cant) | 100 | Skill | — |
-| Common Lore (Imperial Guard) | 100 | Skill | — |
-| Survival | 100 | Skill | — |
-| Swim +10 | 100 | Skill | Swim |
+| [Dodge](../skills/dodge-skill.md) | 100 | Skill | — |
+| [Drive](../skills/drive-skill.md) (Ground Vehicle) +10 | 100 | Skill | Drive (Ground Vehicle) |
+| [Ciphers](../skills/ciphers-skill.md) (War Cant) | 100 | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) (Imperial Guard) | 100 | Skill | — |
+| [Survival](../skills/survival-skill.md) | 100 | Skill | — |
+| [Swim](../skills/swim-skill.md) +10 | 100 | Skill | Swim |
 | [Basic Weapon Training (Launcher)](../talents/basic-weapon-training.md) | 100 | Talent | — |
 | [Quick Draw](../talents/quick-draw.md) | 100 | Talent | — |
 | [Sound Constitution](../talents/sound-constitution.md) | 100 | Talent | — |
-| Common Lore (War) | 200 | Skill | — |
-| Inquiry | 200 | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) (War) | 200 | Skill | — |
+| [Inquiry](../skills/inquiry-skill.md) | 200 | Skill | — |
 | [Heavy Weapon Training (SP)](../talents/heavy-weapon-training.md) | 200 | Talent | — |
 | [Two-Weapon Wielder (Ballistic)](../talents/two-weapon-wielder.md) | 200 | Talent | BS 35, Ag 35 |
 
@@ -117,23 +117,23 @@ Rank 3, 1,000–1,999 xp. Leads to Sergeant.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Drive (Ground Vehicle) +20 | 100 | Skill | Drive (Ground Vehicle) +10 |
-| Intimidate | 100 | Skill | — |
-| Navigation (Surface) | 100 | Skill | — |
-| Pilot (Military Craft) | 100 | Skill | — |
-| Swim +20 | 100 | Skill | Swim +10 |
+| [Drive](../skills/drive-skill.md) (Ground Vehicle) +20 | 100 | Skill | Drive (Ground Vehicle) +10 |
+| [Intimidate](../skills/intimidate-skill.md) | 100 | Skill | — |
+| [Navigation](../skills/navigation-skill.md) (Surface) | 100 | Skill | — |
+| [Pilot](../skills/pilot-skill.md) (Military Craft) | 100 | Skill | — |
+| [Swim](../skills/swim-skill.md) +20 | 100 | Skill | Swim +10 |
 | [Basic Weapon Training (Flame)](../talents/basic-weapon-training.md) | 100 | Talent | — |
 | [Crippling Strike](../talents/crippling-strike.md) | 100 | Talent | WS 50 |
 | [Pistol Training (Flame)](../talents/pistol-training.md) | 100 | Talent | — |
 | [Rapid Reload](../talents/rapid-reload.md) | 100 | Talent | — |
 | [Sound Constitution](../talents/sound-constitution.md) | 100 | Talent | — |
-| Common Lore (Imperium) | 200 | Skill | — |
-| Gamble | 200 | Skill | — |
-| Inquiry +10 | 200 | Skill | Inquiry |
+| [Common Lore](../skills/common-lore-skill.md) (Imperium) | 200 | Skill | — |
+| [Gamble](../skills/gamble-skill.md) | 200 | Skill | — |
+| [Inquiry](../skills/inquiry-skill.md) +10 | 200 | Skill | Inquiry |
 | [Ambidextrous](../talents/ambidextrous.md) | 200 | Talent | Ag 30 |
 | [Melee Weapon Training (Shock)](../talents/melee-weapon-training.md) | 200 | Talent | — |
 | [Swift Attack](../talents/swift-attack.md) | 200 | Talent | WS 35 |
-| Literacy | 300 | Skill | — |
+| [Literacy](../skills/literacy-skill.md) | 300 | Skill | — |
 
 ### Sergeant
 
@@ -141,29 +141,29 @@ Rank 4, 2,000–2,999 xp. Leads to Veteran.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Ciphers (War Cant) +10 | 100 | Skill | Ciphers (War Cant) |
-| Common Lore (Imperial Creed) | 100 | Skill | — |
-| Demolition | 100 | Skill | — |
-| Intimidate +10 | 100 | Skill | Intimidate |
-| Navigation (Surface) +10 | 100 | Skill | Navigation (Surface) |
-| Pilot (Military Craft) +10 | 100 | Skill | Pilot (Military Craft) |
-| Secret Tongue (Military) | 100 | Skill | — |
+| [Ciphers](../skills/ciphers-skill.md) (War Cant) +10 | 100 | Skill | Ciphers (War Cant) |
+| [Common Lore](../skills/common-lore-skill.md) (Imperial Creed) | 100 | Skill | — |
+| [Demolition](../skills/demolition-skill.md) | 100 | Skill | — |
+| [Intimidate](../skills/intimidate-skill.md) +10 | 100 | Skill | Intimidate |
+| [Navigation](../skills/navigation-skill.md) (Surface) +10 | 100 | Skill | Navigation (Surface) |
+| [Pilot](../skills/pilot-skill.md) (Military Craft) +10 | 100 | Skill | Pilot (Military Craft) |
+| [Secret Tongue](../skills/secret-tongue-skill.md) (Military) | 100 | Skill | — |
 | [Basic Weapon Training (Bolt)](../talents/basic-weapon-training.md) | 100 | Talent | S 30 |
 | [Dual Strike](../talents/dual-strike.md) | 100 | Talent | Ag 40, Two-Weapon Wielder (Melee) |
 | [Melee Weapon Training (Chain)](../talents/melee-weapon-training.md) | 100 | Talent | — |
 | [Pistol Training (Bolt)](../talents/pistol-training.md) | 100 | Talent | — |
 | [Sound Constitution](../talents/sound-constitution.md) | 100 | Talent | — |
 | [Takedown](../talents/takedown.md) | 100 | Talent | — |
-| Carouse | 200 | Skill | — |
-| Interrogation | 200 | Skill | — |
-| Tech-Use | 200 | Skill | — |
+| [Carouse](../skills/carouse-skill.md) | 200 | Skill | — |
+| [Interrogation](../skills/interrogation-skill.md) | 200 | Skill | — |
+| [Tech-Use](../skills/tech-use-skill.md) | 200 | Skill | — |
 | [Crushing Blow](../talents/crushing-blow.md) | 200 | Talent | S 40 |
 | [Dual Shot](../talents/dual-shot.md) | 200 | Talent | Ag 40, Two-Weapon Wielder (Ballistic) |
 | [Heavy Weapon Training (Flame)](../talents/heavy-weapon-training.md) | 200 | Talent | — |
 | [Heavy Weapon Training (Primitive)](../talents/heavy-weapon-training.md) | 200 | Talent | — |
 | [Hip Shooting](../talents/hip-shooting.md) | 200 | Talent | BS 40, Ag 40 |
 | [Two-Weapon Wielder (Melee)](../talents/two-weapon-wielder.md) | 200 | Talent | WS 35, Ag 35 |
-| Barter | 300 | Skill | — |
+| [Barter](../skills/barter-skill.md) | 300 | Skill | — |
 
 ### Veteran
 
@@ -171,12 +171,12 @@ Rank 5, 3,000–5,999 xp. Leads to Assault Veteran or Lieutenant or Scout.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Command | 100 | Skill | — |
-| Demolition +10 | 100 | Skill | Demolition |
-| Dodge +10 | 100 | Skill | Dodge +10 |
-| Pilot (Military Craft) +20 | 100 | Skill | Pilot (Military Craft) +10 |
-| Secret Tongue (Military) +10 | 100 | Skill | Secret Tongue (Military) |
-| Survival +10 | 100 | Skill | Survival |
+| [Command](../skills/command-skill.md) | 100 | Skill | — |
+| [Demolition](../skills/demolition-skill.md) +10 | 100 | Skill | Demolition |
+| [Dodge](../skills/dodge-skill.md) +10 | 100 | Skill | Dodge +10 |
+| [Pilot](../skills/pilot-skill.md) (Military Craft) +20 | 100 | Skill | Pilot (Military Craft) +10 |
+| [Secret Tongue](../skills/secret-tongue-skill.md) (Military) +10 | 100 | Skill | Secret Tongue (Military) |
+| [Survival](../skills/survival-skill.md) +10 | 100 | Skill | Survival |
 | [Basic Weapon Training (Melta)](../talents/basic-weapon-training.md) | 100 | Talent | — |
 | [Basic Weapon Training (Plasma)](../talents/basic-weapon-training.md) | 100 | Talent | — |
 | [Bulging Biceps](../talents/bulging-biceps.md) | 100 | Talent | S 45 |
@@ -186,10 +186,10 @@ Rank 5, 3,000–5,999 xp. Leads to Assault Veteran or Lieutenant or Scout.
 | [Heavy Weapons Training (Las)](../talents/heavy-weapon-training.md) | 100 | Talent | — |
 | [Heavy Weapons Training (Launcher)](../talents/heavy-weapon-training.md) | 100 | Talent | — |
 | [True Grit](../talents/true-grit.md) | 100 | Talent | T 40 |
-| Climb | 200 | Skill | — |
-| Gamble +10 | 200 | Skill | Gamble |
-| Medicae | 200 | Skill | — |
-| Search | 200 | Skill | — |
+| [Climb](../skills/climb-skill.md) | 200 | Skill | — |
+| [Gamble](../skills/gamble-skill.md) +10 | 200 | Skill | Gamble |
+| [Medicae](../skills/medicae-skill.md) | 200 | Skill | — |
+| [Search](../skills/search-skill.md) | 200 | Skill | — |
 | [Hatred (Xeno—choose one)](../talents/hatred.md) | 200 | Talent | — |
 | [Iron Jaw](../talents/iron-jaw.md) | 200 | Talent | T 40 |
 | [Sound Constitution](../talents/sound-constitution.md) | 200 | Talent | — |
@@ -200,17 +200,17 @@ Rank 6, 6,000–7,999 xp. Leads to Shock Trooper.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Common Lore (Imperial Creed) +10 | 100 | Skill | Common Lore (Imperial Creed |
-| Demolition +20 | 100 | Skill | Demolition +10 |
-| Survival +20 | 100 | Skill | Survival +10 |
+| [Common Lore](../skills/common-lore-skill.md) (Imperial Creed) +10 | 100 | Skill | Common Lore (Imperial Creed |
+| [Demolition](../skills/demolition-skill.md) +20 | 100 | Skill | Demolition +10 |
+| [Survival](../skills/survival-skill.md) +20 | 100 | Skill | Survival +10 |
 | [Blademaster](../talents/blademaster.md) | 100 | Talent | WS 30, Melee Weapon Training (any) |
 | [Combat Master](../talents/combat-master.md) | 100 | Talent | WS 30 |
 | [Frenzy](../talents/frenzy.md) | 100 | Talent | — |
 | [Furious Assault](../talents/furious-assault.md) | 100 | Talent | WS 35 |
 | [Leap Up](../talents/leap-up.md) | 100 | Talent | Ag 30 |
 | [Melee Weapon Training (Power)](../talents/melee-weapon-training.md) | 100 | Talent | — |
-| Chem-Use | 200 | Skill | — |
-| Dodge +20 | 200 | Skill | Dodge +10 |
+| [Chem-Use](../skills/chem-use-skill.md) | 200 | Skill | — |
+| [Dodge](../skills/dodge-skill.md) +20 | 200 | Skill | Dodge +10 |
 | [Sound Constitution](../talents/sound-constitution.md) | 200 | Talent | — |
 | [Lightning Attack](../talents/lightning-attack.md) | 300 | Talent | Swift Attack |
 
@@ -220,25 +220,25 @@ Rank 6, 6,000–7,999 xp. Leads to Captain.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Command +10 | 100 | Skill | Command |
-| Common Lore (Ecclesiarchy) | 100 | Skill | — |
-| Common Lore (Imperial Creed) +10 | 100 | Skill | Common Lore (Imperial Creed) |
-| Interrogation | 100 | Skill | — |
-| Navigation (Surface) +20 | 100 | Skill | Navigation (Surface) +10 |
-| Scholastic Lore (Tactica Imperialis) | 100 | Skill | — |
-| Trade (Copyist) | 100 | Skill | — |
+| [Command](../skills/command-skill.md) +10 | 100 | Skill | Command |
+| [Common Lore](../skills/common-lore-skill.md) (Ecclesiarchy) | 100 | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) (Imperial Creed) +10 | 100 | Skill | Common Lore (Imperial Creed) |
+| [Interrogation](../skills/interrogation-skill.md) | 100 | Skill | — |
+| [Navigation](../skills/navigation-skill.md) (Surface) +20 | 100 | Skill | Navigation (Surface) +10 |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Tactica Imperialis) | 100 | Skill | — |
+| [Trade](../skills/trade-skill.md) (Copyist) | 100 | Skill | — |
 | [Hatred (Mutants)](../talents/hatred.md) | 100 | Talent | — |
 | [Melee Weapon Training (Power)](../talents/melee-weapon-training.md) | 100 | Talent | — |
-| Chem-Use | 200 | Skill | — |
-| Literacy +10 | 200 | Skill | Literacy |
-| Medicae +10 | 200 | Skill | Medicae |
-| Scrutiny | 200 | Skill | — |
+| [Chem-Use](../skills/chem-use-skill.md) | 200 | Skill | — |
+| [Literacy](../skills/literacy-skill.md) +10 | 200 | Skill | Literacy |
+| [Medicae](../skills/medicae-skill.md) +10 | 200 | Skill | Medicae |
+| [Scrutiny](../skills/scrutiny-skill.md) | 200 | Skill | — |
 | [Pistol Training (Plasma)](../talents/pistol-training.md) | 200 | Talent | — |
 | [Sound Constitution](../talents/sound-constitution.md) | 200 | Talent | — |
-| Blather | 300 | Skill | — |
-| Charm | 300 | Skill | — |
-| Deceive | 300 | Skill | — |
-| Evaluate | 300 | Skill | — |
+| [Blather](../skills/blather-skill.md) | 300 | Skill | — |
+| [Charm](../skills/charm-skill.md) | 300 | Skill | — |
+| [Deceive](../skills/deceive-skill.md) | 300 | Skill | — |
+| [Evaluate](../skills/evaluate-skill.md) | 300 | Skill | — |
 
 ### Scout
 
@@ -246,13 +246,13 @@ Rank 6, 6,000–7,999 xp. Leads to Marksman.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Awareness +10 | 100 | Skill | Awareness |
-| Navigation (Surface) +20 | 100 | Skill | Navigation (Surface) +10 |
+| [Awareness](../skills/awareness-skill.md) +10 | 100 | Skill | Awareness |
+| [Navigation](../skills/navigation-skill.md) (Surface) +20 | 100 | Skill | Navigation (Surface) +10 |
 | [Deadeye Shot](../talents/deadeye-shot.md) | 100 | Talent | BS 30 |
-| Climb +10 | 200 | Skill | Climb |
-| Concealment | 200 | Skill | — |
-| Security | 200 | Skill | — |
-| Silent Move | 200 | Skill | — |
+| [Climb](../skills/climb-skill.md) +10 | 200 | Skill | Climb |
+| [Concealment](../skills/concealment-skill.md) | 200 | Skill | — |
+| [Security](../skills/security-skill.md) | 200 | Skill | — |
+| [Silent Move](../skills/silent-move-skill.md) | 200 | Skill | — |
 | [Heightened Senses (Hearing)](../talents/heightened-senses.md) | 200 | Talent | — |
 | [Heightened Senses (Sight)](../talents/heightened-senses.md) | 200 | Talent | — |
 | [Heightened Senses (Smell)](../talents/heightened-senses.md) | 200 | Talent | — |
@@ -266,9 +266,9 @@ Rank 7, 8,000–9,999 xp. Leads to Storm Trooper.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Carouse +10 | 200 | Skill | Carouse |
-| Chem-Use +10 | 200 | Skill | Chem-Use |
-| Concealment | 200 | Skill | — |
+| [Carouse](../skills/carouse-skill.md) +10 | 200 | Skill | Carouse |
+| [Chem-Use](../skills/chem-use-skill.md) +10 | 200 | Skill | Chem-Use |
+| [Concealment](../skills/concealment-skill.md) | 200 | Skill | — |
 | [Cleanse and Purify](../talents/cleanse-and-purify.md) | 200 | Talent | Basic Weapon Training (Flame) |
 | [Hardy](../talents/hardy.md) | 200 | Talent | T 40 |
 | [Heavy Weapon Training (Melta)](../talents/heavy-weapon-training.md) | 200 | Talent | — |
@@ -282,10 +282,10 @@ Rank 7, 8,000–9,999 xp. Leads to Commander.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Interrogation +10 | 100 | Skill | Interrogation |
-| Scholastic Lore (Imperial Creed) | 100 | Skill | Common Lore (Imperial Creed) +10 |
-| Scholastic Lore (Tactica Imperialis) +10 | 100 | Skill | Scholastic Lore (Tactica Imperialis) |
-| Secret Tongue (Military) +20 | 100 | Skill | Secret Tongue (Military) +10 |
+| [Interrogation](../skills/interrogation-skill.md) +10 | 100 | Skill | Interrogation |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Imperial Creed) | 100 | Skill | Common Lore (Imperial Creed) +10 |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Tactica Imperialis) +10 | 100 | Skill | Scholastic Lore (Tactica Imperialis) |
+| [Secret Tongue](../skills/secret-tongue-skill.md) (Military) +20 | 100 | Skill | Secret Tongue (Military) +10 |
 | [Air of Authority](../talents/air-of-authority.md) | 100 | Talent | Fel 30 |
 | [Hatred (Psykers)](../talents/hatred.md) | 100 | Talent | — |
 | [Pistol Training (Melta)](../talents/pistol-training.md) | 100 | Talent | — |
@@ -296,7 +296,7 @@ Rank 7, 8,000–9,999 xp. Leads to Commander.
 | [Sound Constitution](../talents/sound-constitution.md) | 200 | Talent | — |
 | [Talented (Blather)](../talents/talented.md) | 200 | Talent | Blather |
 | [Talented (Charm)](../talents/talented.md) | 200 | Talent | Charm |
-| Logic | 300 | Skill | — |
+| [Logic](../skills/logic-skill.md) | 300 | Skill | — |
 | [Lightning Attack](../talents/lightning-attack.md) | 300 | Talent | Swift Attack |
 | [Resistance (Psychic Powers)](../talents/resistance.md) | 300 | Talent | — |
 
@@ -306,17 +306,17 @@ Rank 7, 8,000–9,999 xp. Leads to Sniper.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Survival +20 | 100 | Skill | Survival +10 |
+| [Survival](../skills/survival-skill.md) +20 | 100 | Skill | Survival +10 |
 | [Mighty Shot](../talents/mighty-shot.md) | 100 | Talent | BS 40 |
-| Chem-Use | 200 | Skill | — |
-| Concealment +10 | 200 | Skill | Concealment |
-| Security +10 | 200 | Skill | Security |
+| [Chem-Use](../skills/chem-use-skill.md) | 200 | Skill | — |
+| [Concealment](../skills/concealment-skill.md) +10 | 200 | Skill | Concealment |
+| [Security](../skills/security-skill.md) +10 | 200 | Skill | Security |
 | [Lightning Reflexes](../talents/lightning-reflexes.md) | 200 | Talent | — |
 | [Sharpshooter](../talents/sharpshooter.md) | 200 | Talent | BS 40, Deadeye Shot |
 | [Sound Constitution](../talents/sound-constitution.md) | 200 | Talent | — |
 | [Talented (Shadowing)](../talents/talented.md) | 200 | Talent | Shadowing |
-| Disguise | 300 | Skill | — |
-| Shadowing | 300 | Skill | — |
+| [Disguise](../skills/disguise-skill.md) | 300 | Skill | — |
+| [Shadowing](../skills/shadowing-skill.md) | 300 | Skill | — |
 
 ### Storm Trooper
 
@@ -324,7 +324,7 @@ Rank 8, 10,000–14,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Intimidate +20 | 100 | Skill | Intimidate +10 |
+| [Intimidate](../skills/intimidate-skill.md) +20 | 100 | Skill | Intimidate +10 |
 | [Berserk Charge](../talents/berserk-charge.md) | 100 | Talent | — |
 | [Exotic Weapon Training (Web Pistol)](../talents/exotic-weapon-training.md) | 200 | Talent | — |
 | [Exotic Weapon Training (Webber)](../talents/exotic-weapon-training.md) | 200 | Talent | — |
@@ -341,15 +341,15 @@ Rank 8, 10,000–14,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Command +20 | 100 | Skill | Command +10 |
-| Scholastic Lore (Tactica Imperialis) +20 | 100 | Skill | Scholastic Lore (Tactica Imperialis) +10 |
+| [Command](../skills/command-skill.md) +20 | 100 | Skill | Command +10 |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Tactica Imperialis) +20 | 100 | Skill | Scholastic Lore (Tactica Imperialis) +10 |
 | [Frenzy](../talents/frenzy.md) | 100 | Talent | — |
 | [Hatred (Cult: Choose One)](../talents/hatred.md) | 100 | Talent | — |
 | [Talented (Deceive)](../talents/talented.md) | 100 | Talent | Deceive |
 | [Total Recall](../talents/total-recall.md) | 100 | Talent | Int 30 |
 | [Unshakable Faith](../talents/unshakeable-faith.md) | 100 | Talent | — |
-| Carouse +10 | 200 | Skill | Carouse |
-| Concealment | 200 | Skill | — |
+| [Carouse](../skills/carouse-skill.md) +10 | 200 | Skill | Carouse |
+| [Concealment](../skills/concealment-skill.md) | 200 | Skill | — |
 | [Into the Jaws of Hell](../talents/into-the-jaws-of-hell.md) | 200 | Talent | Iron Discipline |
 | [Leap Up](../talents/leap-up.md) | 200 | Talent | Ag 30 |
 | [Litany of Hate](../talents/litany-of-hate.md) | 200 | Talent | Hatred (any) |
@@ -362,14 +362,14 @@ Rank 8, 10,000–14,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Awareness +20 | 100 | Skill | Awareness +10 |
+| [Awareness](../skills/awareness-skill.md) +20 | 100 | Skill | Awareness +10 |
 | [Talented (Disguise)](../talents/talented.md) | 100 | Talent | Disguise |
 | [Talented (Tracking)](../talents/talented.md) | 100 | Talent | Tracking |
-| Chem-Use +10 | 200 | Skill | Chem-Use |
-| Silent Move +10 | 200 | Skill | Silent Move |
+| [Chem-Use](../skills/chem-use-skill.md) +10 | 200 | Skill | Chem-Use |
+| [Silent Move](../skills/silent-move-skill.md) +10 | 200 | Skill | Silent Move |
 | [Pistol Training (Melta)](../talents/pistol-training.md) | 200 | Talent | — |
 | [Pistol Training (Plasma)](../talents/pistol-training.md) | 200 | Talent | — |
-| Tracking | 300 | Skill | — |
+| [Tracking](../skills/tracking-skill.md) | 300 | Skill | — |
 | [Crack Shot](../talents/crack-shot.md) | 300 | Talent | BS 40 |
 | [Exotic Weapon Training (Needle Rifle)](../talents/exotic-weapon-training.md) | 300 | Talent | — |
 | [Lightning Attack](../talents/lightning-attack.md) | 300 | Talent | Swift Attack |

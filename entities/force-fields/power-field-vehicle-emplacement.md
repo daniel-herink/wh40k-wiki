@@ -3,7 +3,7 @@ title: "Power Field (Vehicle/Emplacement)"
 slug: power-field-vehicle-emplacement
 type: force-field
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [rt, bc, ow, dh2]
 tags: [force-field, line-rt, line-bc, line-ow, line-dh2]
 sources:
@@ -38,12 +38,12 @@ _Source: BC Core Rulebook, p. 180_
 
 ### Only War
 
-While most field devices are small enough to be easily disguised or concealed, power fields, though highly effective, are also the most obtrusive and overt. The smallest are heavy backpack-sized affairs, while larger models are the size of sentry weapons. The force wall they project can deflect away the strongest of attacks, but sustained use drains energy very quickly. Personal units can only be active for an hour before depletion and are so large that users are automatically Encumbered. Larger units can protect entire vehicles or emplacements and are too big to be carried. A power field causes the air to visibly ripple and crackle with static discharge, imposing a –20 penalty on all Stealth Tests. It also does not defend against ranged attacks made within 1 metre or attacks in melee.
+While most field devices are small enough to be easily disguised or concealed, power fields, though highly effective, are also the most obtrusive and overt. The smallest are heavy backpack-sized affairs, while larger models are the size of sentry weapons. The force wall they project can deflect away the strongest of attacks, but sustained use drains energy very quickly. Personal units can only be active for an hour before depletion and are so large that users are automatically Encumbered. Larger units can protect entire vehicles or emplacements and are too big to be carried. A power field causes the air to visibly ripple and crackle with static discharge, imposing a –20 penalty on all [Stealth](../skills/stealth-skill.md) Tests. It also does not defend against ranged attacks made within 1 metre or attacks in melee.
 
 _Source: OW Core Rulebook, p. 197_
 
 ### Dark Heresy (2nd ed.)
 
-Unlike most other field devices, power fields are large, bulky affairs that cannot be easily disguised. Personal versions must be worn as heavy backpacks, while larger units are fitted with motive mechanisms, due to their weight and size. Power fields are very effective, projecting a force wall to negate incoming attacks, but drain energy quickly once active. A power field causes the air to visibly ripple and crackle with static discharge, imposing a –20 penalty on all Stealth tests. It also does not defend against ranged attacks made within 1 metre, or attacks in melee.
+Unlike most other field devices, power fields are large, bulky affairs that cannot be easily disguised. Personal versions must be worn as heavy backpacks, while larger units are fitted with motive mechanisms, due to their weight and size. Power fields are very effective, projecting a force wall to negate incoming attacks, but drain energy quickly once active. A power field causes the air to visibly ripple and crackle with static discharge, imposing a –20 penalty on all [Stealth](../skills/stealth-skill.md) tests. It also does not defend against ranged attacks made within 1 metre, or attacks in melee.
 
 _Source: DH2 Core Rulebook, p. 170_

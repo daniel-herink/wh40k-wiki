@@ -30,7 +30,7 @@ sources:
 
 **Armour:** none, total defence 14
 
-**Skills:** Athletics (Ag) +20, Psyniscience +20
+**Skills:** [Athletics](../skills/athletics-skill.md) (Ag) +20, [Psyniscience](../skills/psyniscience-skill.md) +20
 
 **Talents:** [Combat Master](../talents/combat-master.md), [Iron Jaw](../talents/iron-jaw.md), [Killing Strike](../talents/killing-strike.md), [True Grit](../talents/true-grit.md), [Thunder Charge](../talents/thunder-charge.md)
 

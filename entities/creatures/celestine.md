@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 11
 
-**Skills:** Awareness, Climb, Common Lore (Ecclesiarchy), Common Lore (Imperial Creed), Command, Dodge, Forbidden Lore (Heresy), Intimidate, Literacy, Secret Tongue (Sororitas War Cant), Scrutiny, Speak Language (High Gothic)
+**Skills:** [Awareness](../skills/awareness-skill.md), [Climb](../skills/climb-skill.md), [Common Lore](../skills/common-lore-skill.md) (Ecclesiarchy), [Common Lore](../skills/common-lore-skill.md) (Imperial Creed), [Command](../skills/command-skill.md), [Dodge](../skills/dodge-skill.md), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Heresy), [Intimidate](../skills/intimidate-skill.md), [Literacy](../skills/literacy-skill.md), [Secret Tongue](../skills/secret-tongue-skill.md) (Sororitas War Cant), [Scrutiny](../skills/scrutiny-skill.md), [Speak Language](../skills/speak-language-skill.md) (High Gothic)
 
 **Talents:** [Crack Shot](../talents/crack-shot.md), [Die Hard](../talents/die-hard.md), [Hatred](../talents/hatred.md) (Heretics), [Mighty Shot](../talents/mighty-shot.md), [Nerves of Steel](../talents/nerves-of-steel.md), [Rapid Reload](../talents/rapid-reload.md)
 

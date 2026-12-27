@@ -3,7 +3,7 @@ title: "Stalker"
 slug: stalker-trait
 type: trait
 created: 2026-12-22
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dw]
 tags: [trait, creature-trait, line-dw]
 sources:
@@ -22,6 +22,6 @@ Some books print this as a talent: [Stalker](../talents/stalker.md).
 
 ## Rules text
 
-These Kroot have evolved for stealth. The Kroot may make Concealment and Silent Move Tests as a Free Action and may do so even when being observed.
+These Kroot have evolved for stealth. The Kroot may make [Concealment](../skills/concealment-skill.md) and [Silent Move](../skills/silent-move-skill.md) Tests as a Free Action and may do so even when being observed.
 
 _Source: DW Rising Tempest, p. 120_

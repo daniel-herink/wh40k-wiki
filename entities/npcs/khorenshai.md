@@ -25,7 +25,7 @@ sources:
 
 **Wounds:** 31
 
-**Skills:** Awareness (Per) +20, Concealment (Ag), Silent Moves (Ag) +10, Tracking (Int) +20
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +20, [Concealment](../skills/concealment-skill.md) (Ag), Silent Moves (Ag) +10, [Tracking](../skills/tracking-skill.md) (Int) +20
 
 **Talents:** [Crushing Blow](../talents/crushing-blow.md), [Frenzy](../talents/frenzy.md), [Furious Assault](../talents/furious-assault.md), [Fearless](../talents/fearless.md), [Heightened Senses](../talents/heightened-senses.md) (Smell), [Swift Attack](../talents/swift-attack.md), [Takedown](../talents/takedown.md)
 

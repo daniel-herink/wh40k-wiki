@@ -3,7 +3,7 @@ title: "Nascent Psyker (DH1)"
 slug: nascent-psyker-dh1
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh1]
 tags: [elite-advance, line-dh1]
 sources:
@@ -52,6 +52,6 @@ Once it is known that a character is a nascent psyker, they must either become a
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
 | Deceit | 100 | Skill | — |
-| Psyniscience | 100 | Skill | — |
+| [Psyniscience](../skills/psyniscience-skill.md) | 100 | Skill | — |
 
 _Source: DH1 The Inquisitor's Handbook, p. 90, 91_

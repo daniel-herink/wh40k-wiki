@@ -3,7 +3,7 @@ title: "Carrion Feeder Swarm"
 slug: carrion-feeder-swarm
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [creature, beasts-and-monsters, line-dw]
 sources:
@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** Magnitude 20
 
-**Skills:** Awareness (Per), Climb (S), Silent Move (Ag), Swim (S)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Climb](../skills/climb-skill.md) (S), [Silent Move](../skills/silent-move-skill.md) (Ag), [Swim](../skills/swim-skill.md) (S)
 
 **Talents:** None
 

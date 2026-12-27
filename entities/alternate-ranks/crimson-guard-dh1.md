@@ -3,7 +3,7 @@ title: "Crimson Guard (DH1)"
 slug: crimson-guard-dh1
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dh1]
 tags: [alternate-rank, line-dh1]
 sources:
@@ -30,7 +30,7 @@ All Starting Skills, Talents, Traits, Gear, and Wealth listed here fully replace
 
 **Required Career:** Guardsman
 
-**Starting Skills:** Common Lore (Machine Cult, Tech), Speak Language (Low Gothic), Tech-Use.
+**Starting Skills:** [Common Lore](../skills/common-lore-skill.md) (Machine Cult, Tech), [Speak Language](../skills/speak-language-skill.md) (Low Gothic), [Tech-Use](../skills/tech-use-skill.md).
 
 **Starting Talents:** Exotic Weapon Training (Integrated Melee Weapon), Exotic Weapon Training (Integrated Ranged Weapon), Melee Weapon Training (Primitive).
 
@@ -76,11 +76,11 @@ The Venatorii differ from the Imperial Guard in virtually every way, and as a re
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Awareness | 100 | Skill | — |
-| Drive (Ground Vehicle) | 100 | Skill | — |
-| Secret Tongue (Tech) | 100 | Skill | — |
-| Speak Language (High Gothic) | 100 | Skill | — |
-| Speak Language (Low Gothic) | 100 | Skill | — |
+| [Awareness](../skills/awareness-skill.md) | 100 | Skill | — |
+| [Drive](../skills/drive-skill.md) (Ground Vehicle) | 100 | Skill | — |
+| [Secret Tongue](../skills/secret-tongue-skill.md) (Tech) | 100 | Skill | — |
+| [Speak Language](../skills/speak-language-skill.md) (High Gothic) | 100 | Skill | — |
+| [Speak Language](../skills/speak-language-skill.md) (Low Gothic) | 100 | Skill | — |
 | [Basic Weapon Training (Las)](../talents/basic-weapon-training.md) | 100 | Talent | — |
 | [Electro-Graft Use](../talents/electro-graft-use.md) | 100 | Talent | — |
 | [Exotic Weapon Training (Pick One) †](../talents/exotic-weapon-training.md) | 100 | Talent | — |
@@ -90,13 +90,13 @@ The Venatorii differ from the Imperial Guard in virtually every way, and as a re
 | [Pistol Training (Plasma)](../talents/pistol-training.md) | 100 | Talent | — |
 | [Sound Constitution †](../talents/sound-constitution.md) | 100 | Talent | — |
 | [Technical Knock](../talents/technical-knock.md) | 100 | Talent | Intelligence 30 |
-| Common Lore (Machine Cult) +10 | 200 | Skill | Common Lore (Machine Cult) |
-| Common Lore (Tech) +10 | 200 | Skill | Common Lore (Tech) |
-| Drive (Hover Vehicle) | 200 | Skill | — |
-| Forbidden Lore (Adeptus Mechanicus) | 200 | Skill | — |
-| Logic | 200 | Skill | — |
-| Pilot (Alatus Jump Pack) | 200 | Skill | Mechanicus Implants |
-| Security | 200 | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) (Machine Cult) +10 | 200 | Skill | Common Lore (Machine Cult) |
+| [Common Lore](../skills/common-lore-skill.md) (Tech) +10 | 200 | Skill | Common Lore (Tech) |
+| [Drive](../skills/drive-skill.md) (Hover Vehicle) | 200 | Skill | — |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Adeptus Mechanicus) | 200 | Skill | — |
+| [Logic](../skills/logic-skill.md) | 200 | Skill | — |
+| [Pilot](../skills/pilot-skill.md) (Alatus Jump Pack) | 200 | Skill | Mechanicus Implants |
+| [Security](../skills/security-skill.md) | 200 | Skill | — |
 | [Binary Chatter](../talents/binary-chatter.md) | 200 | Talent | — |
 | [Disturbing Voice](../talents/disturbing-voice.md) | 200 | Talent | — |
 | [Electrical Succour](../talents/electrical-succour.md) | 200 | Talent | Mechanicus Implants |
@@ -107,11 +107,11 @@ The Venatorii differ from the Imperial Guard in virtually every way, and as a re
 | [Mechadendrite Use (Pick One)](../talents/mechadendrite-use.md) | 200 | Talent | Mechanicus Implants |
 | [Melee Weapon Training (Power)](../talents/melee-weapon-training.md) | 200 | Talent | — |
 | [The Flesh is Weak †](../talents/the-flesh-is-weak.md) | 200 | Talent | Mechanicus Implants |
-| Forbidden Lore (Archeotech) | 300 | Skill | — |
-| Pilot (Alatus Jump Pack) +10 | 300 | Skill | Pilot (Alatus-Pattern Jump Pack) |
-| Secret Tongue (Tech) +10 | 300 | Skill | Secret Tongue (Tech) |
-| Tech-Use +10 | 300 | Skill | Tech-Use |
-| Tech-Use +20 | 300 | Skill | Tech-Use +10 |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Archeotech) | 300 | Skill | — |
+| [Pilot](../skills/pilot-skill.md) (Alatus Jump Pack) +10 | 300 | Skill | Pilot (Alatus-Pattern Jump Pack) |
+| [Secret Tongue](../skills/secret-tongue-skill.md) (Tech) +10 | 300 | Skill | Secret Tongue (Tech) |
+| [Tech-Use](../skills/tech-use-skill.md) +10 | 300 | Skill | Tech-Use |
+| [Tech-Use](../skills/tech-use-skill.md) +20 | 300 | Skill | Tech-Use +10 |
 | [Energy Cache](../talents/energy-cache.md) | 300 | Talent | Mechanicus Implants |
 | [Ferric Summons](../talents/ferric-summons.md) | 300 | Talent | Ferric Lure, Mechanicus Implants |
 | [Luminen Shield](../talents/luminen-shield.md) | 300 | Talent | Mechanicus Implants |

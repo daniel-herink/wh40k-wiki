@@ -29,7 +29,7 @@ sources:
 
 **Wounds:** 24
 
-**Skills:** Awareness (Per) +10, Common Lore (Adeptus Arbites, Administratum, Imperium, Underworld) (Int), Deceive (Fel) +15, Disguise (Fel) +5, Evaluate (Int), Inquiry (Fel), Intimidate (Int) +15, Secret Tongue (Underworld Lords), Speak Language (High Gothic, Hive Dialect, Low Gothic)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +10, [Common Lore](../skills/common-lore-skill.md) (Adeptus Arbites, Administratum, Imperium, Underworld) (Int), [Deceive](../skills/deceive-skill.md) (Fel) +15, [Disguise](../skills/disguise-skill.md) (Fel) +5, [Evaluate](../skills/evaluate-skill.md) (Int), [Inquiry](../skills/inquiry-skill.md) (Fel), [Intimidate](../skills/intimidate-skill.md) (Int) +15, [Secret Tongue](../skills/secret-tongue-skill.md) (Underworld Lords), [Speak Language](../skills/speak-language-skill.md) (High Gothic, Hive Dialect, Low Gothic)
 
 **Talents:** [Air of Authority](../talents/air-of-authority.md), [Decadence](../talents/decadence.md), [Die Hard](../talents/die-hard.md), [Disturbing Voice](../talents/disturbing-voice.md), [Hardy](../talents/hardy.md), [Hatred](../talents/hatred.md) (Inquisition), [Iron Jaw](../talents/iron-jaw.md), [Jaded](../talents/jaded.md), Melee Training (Chain, Primitive), [Paranoia](../talents/paranoia.md), [Peer](../talents/peer.md) (Underworld), [Pistol Training](../talents/pistol-training.md) (Bolt, Las, SP), [Street Fighting](../talents/street-fighting.md), [Strong Minded](../talents/strong-minded.md)
 

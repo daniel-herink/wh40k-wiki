@@ -3,7 +3,7 @@ title: "Tyrantine Shadow Agent (DH1)"
 slug: tyrantine-shadow-agent-dh1
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh1]
 tags: [alternate-rank, line-dh1]
 sources:
@@ -37,31 +37,31 @@ It is said Cassilda Cognos once quipped in a rare moment of levity that the Coll
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Ciphers (Tenebrae Collegium) | 100 | Skill | — |
-| Ciphers (Tenebrae Collegium) +10 | 100 | Skill | Ciphers (Tenebrae Collegium) |
-| Ciphers (Tenebrae Collegium) +20 | 100 | Skill | Ciphers (Tenebrae Collegium) +10 |
-| Deceive | 100 | Skill | — |
-| Deceive +10 | 100 | Skill | Deceive |
-| Disguise | 100 | Skill | — |
-| Disguise +10 | 100 | Skill | Disguise |
-| Inquiry | 100 | Skill | — |
-| Scholastic Lore (Legend) | 100 | Skill | — |
-| Secret Tongue (Tenebrae Collegium) | 100 | Skill | — |
-| Secret Tongue (Tenebrae Collegium) +10 | 100 | Skill | Secret Tongue (Tenebrae Collegium) |
-| Secret Tongue (Tenebrae Collegium) +20 | 100 | Skill | Secret Tongue (Tenebrae Collegium) +10 |
+| [Ciphers](../skills/ciphers-skill.md) (Tenebrae Collegium) | 100 | Skill | — |
+| [Ciphers](../skills/ciphers-skill.md) (Tenebrae Collegium) +10 | 100 | Skill | Ciphers (Tenebrae Collegium) |
+| [Ciphers](../skills/ciphers-skill.md) (Tenebrae Collegium) +20 | 100 | Skill | Ciphers (Tenebrae Collegium) +10 |
+| [Deceive](../skills/deceive-skill.md) | 100 | Skill | — |
+| [Deceive](../skills/deceive-skill.md) +10 | 100 | Skill | Deceive |
+| [Disguise](../skills/disguise-skill.md) | 100 | Skill | — |
+| [Disguise](../skills/disguise-skill.md) +10 | 100 | Skill | Disguise |
+| [Inquiry](../skills/inquiry-skill.md) | 100 | Skill | — |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Legend) | 100 | Skill | — |
+| [Secret Tongue](../skills/secret-tongue-skill.md) (Tenebrae Collegium) | 100 | Skill | — |
+| [Secret Tongue](../skills/secret-tongue-skill.md) (Tenebrae Collegium) +10 | 100 | Skill | Secret Tongue (Tenebrae Collegium) |
+| [Secret Tongue](../skills/secret-tongue-skill.md) (Tenebrae Collegium) +20 | 100 | Skill | Secret Tongue (Tenebrae Collegium) +10 |
 | [Labyrinth Conditioning (see sidebar)](../talents/labyrinth-conditioning.md) | 100 | Talent | Int 30 |
 | [Mimic](../talents/mimic.md) | 100 | Talent | — |
 | [Resistance (Psychic Powers)](../talents/resistance.md) | 100 | Talent | — |
 | [Unremarkable](../talents/unremarkable.md) | 100 | Talent | — |
-| Deceive +20 | 200 | Skill | Deceive +10 |
-| Disguise +20 | 200 | Skill | Disguise +10 |
-| Forbidden Lore (Cults) | 200 | Skill | — |
-| Forbidden Lore (Cults) +10 | 200 | Skill | Forbidden Lore (Cults) |
-| Forbidden Lore (the Inquisition) | 200 | Skill | — |
-| Forbidden Lore (the Inquisition) +10 | 200 | Skill | Forbidden Lore (the Inquisition) |
-| Inquiry +10 | 200 | Skill | Inquiry |
-| Inquiry +20 | 200 | Skill | Inquiry +10 |
-| Scholastic Lore (Legend) +10 | 200 | Skill | Scholastic Lore (Legend) |
+| [Deceive](../skills/deceive-skill.md) +20 | 200 | Skill | Deceive +10 |
+| [Disguise](../skills/disguise-skill.md) +20 | 200 | Skill | Disguise +10 |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Cults) | 200 | Skill | — |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Cults) +10 | 200 | Skill | Forbidden Lore (Cults) |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (the Inquisition) | 200 | Skill | — |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (the Inquisition) +10 | 200 | Skill | Forbidden Lore (the Inquisition) |
+| [Inquiry](../skills/inquiry-skill.md) +10 | 200 | Skill | Inquiry |
+| [Inquiry](../skills/inquiry-skill.md) +20 | 200 | Skill | Inquiry +10 |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Legend) +10 | 200 | Skill | Scholastic Lore (Legend) |
 | [Strong Minded](../talents/strong-minded.md) | 200 | Talent | WP 30, Resistance (Psychic) |
 | [Mental Fortress](../talents/mental-fortress.md) | 300 | Talent | WP 50, Strong Minded |
 

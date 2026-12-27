@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 3
 
-**Skills:** Athletics (S), Awareness (Per), Common Lore (Severan Dominate) (Int), Dodge (Ag), Linguistics (Low Gothic) (Int), Navigate (Surface) (Int), Operate (Ground) (Ag), Stealth (Ag)
+**Skills:** [Athletics](../skills/athletics-skill.md) (S), [Awareness](../skills/awareness-skill.md) (Per), [Common Lore](../skills/common-lore-skill.md) (Severan Dominate) (Int), [Dodge](../skills/dodge-skill.md) (Ag), [Linguistics](../skills/linguistics-skill.md) (Low Gothic) (Int), [Navigate](../skills/navigate-skill.md) (Surface) (Int), [Operate](../skills/operate-skill.md) (Ground) (Ag), [Stealth](../skills/stealth-skill.md) (Ag)
 
 **Talents:** [Rapid Reload](../talents/rapid-reload.md), [Takedown](../talents/takedown.md)
 
@@ -50,7 +50,7 @@ sources:
 
 ### Special rules
 
-**Sappers:** All Hervara Excavatory Warriors soldiers have experience using explosive charges for mining work. As such, they are treated as possessing the Tech-Use Skill for purposes of setting and defusing explosives.
+**Sappers:** All Hervara Excavatory Warriors soldiers have experience using explosive charges for mining work. As such, they are treated as possessing the [Tech-Use](../skills/tech-use-skill.md) Skill for purposes of setting and defusing explosives.
 
 _Source: OW Final Testament, p. 125_
 

@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 10
 
-**Skills:** Awareness (Per), Carouse (T), ChemUse (Int), Common Lore (Imperium, Underworld) (Int), Deceive (Fel), Dodge (Ag), Intimidate (S), Speak Language (Low Gothic, Gang Cant) (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Carouse](../skills/carouse-skill.md) (T), [ChemUse](../skills/chem-use-skill.md) (Int), [Common Lore](../skills/common-lore-skill.md) (Imperium, Underworld) (Int), [Deceive](../skills/deceive-skill.md) (Fel), [Dodge](../skills/dodge-skill.md) (Ag), [Intimidate](../skills/intimidate-skill.md) (S), [Speak Language](../skills/speak-language-skill.md) (Low Gothic, Gang Cant) (Int)
 
 **Talents:** [Basic Weapon Training](../talents/basic-weapon-training.md) (SP), [Melee Weapon Training](../talents/melee-weapon-training.md) (Primitive), [Pistol Training](../talents/pistol-training.md) (Las, SP)
 

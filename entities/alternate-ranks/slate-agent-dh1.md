@@ -3,7 +3,7 @@ title: "Slate-Agent (DH1)"
 slug: slate-agent-dh1
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh1]
 tags: [alternate-rank, line-dh1]
 sources:
@@ -25,7 +25,7 @@ After becoming involved in a particularly convoluted plot of treason and seditio
 
 There is no set procedure by which men and women are chosen to become Slate-Agents. The process, unique to Malfi and its nobility, allows for a temporary mind-cleansing, but it is no less painful or harrowing. Arbitrators and Inquisitorial agents are sometimes chosen by their masters for the job, whether they desire it or not. In some rare cases, devoted souls volunteer for the thankless task. Regardless of their original intent, Slate-Agents universally end up in the same situation; devoid of all knowledge of their previous existence and routinely conditioned to become whoever their new masters require. No matter the intention or method of their induction into the life of a Slate-Agent, the process itself exacts a horrific toll on the mind and soul of the participant and it is, therefore, rarely taken up lightly.
 
-Upon acquiring this Talent, the Acolyte is imprinted with several psychic triggers, known only to his handler. These triggers serve as prompts for the Slate-Agent’s identity programming. One trigger wipes the Slate-Agent’s mind clean of previous imprinting. Another prepares the Agent’s mind for re-programming. When a Slate-Agent is imprinted, the GM and the player may choose three Common Lore, Forbidden Lore, Scholastic Lore, or Trade skills appropriate for the Acolyte’s cover identity. Until the Agent’s imprinting is wiped clean, the Slate-Agent is considered to possess all chosen Skills, and gains a +10 bonus on related Tests.
+Upon acquiring this Talent, the Acolyte is imprinted with several psychic triggers, known only to his handler. These triggers serve as prompts for the Slate-Agent’s identity programming. One trigger wipes the Slate-Agent’s mind clean of previous imprinting. Another prepares the Agent’s mind for re-programming. When a Slate-Agent is imprinted, the GM and the player may choose three [Common Lore](../skills/common-lore-skill.md), [Forbidden Lore](../skills/forbidden-lore-skill.md), [Scholastic Lore](../skills/scholastic-lore-skill.md), or [Trade](../skills/trade-skill.md) skills appropriate for the Acolyte’s cover identity. Until the Agent’s imprinting is wiped clean, the Slate-Agent is considered to possess all chosen Skills, and gains a +10 bonus on related Tests.
 
 ## Requirements
 
@@ -43,17 +43,17 @@ Talents and traits introduced here: [Blank Slate](../traits/blank-slate.md).
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Deceive | 100 | Skill | — |
-| Deceive +10 | 100 | Skill | Deceive |
-| Deceive +20 | 100 | Skill | Deceive +10 |
-| Scrutiny | 100 | Skill | — |
-| Scrutiny +10 | 100 | Skill | Scrutiny |
-| Scrutiny +20 | 100 | Skill | Scrutiny +1 0 |
-| Search | 100 | Skill | — |
-| Search +10 | 100 | Skill | Search |
-| Search +20 | 100 | Skill | Search +10 |
-| Security | 100 | Skill | — |
-| Security +10 | 100 | Skill | Security |
+| [Deceive](../skills/deceive-skill.md) | 100 | Skill | — |
+| [Deceive](../skills/deceive-skill.md) +10 | 100 | Skill | Deceive |
+| [Deceive](../skills/deceive-skill.md) +20 | 100 | Skill | Deceive +10 |
+| [Scrutiny](../skills/scrutiny-skill.md) | 100 | Skill | — |
+| [Scrutiny](../skills/scrutiny-skill.md) +10 | 100 | Skill | Scrutiny |
+| [Scrutiny](../skills/scrutiny-skill.md) +20 | 100 | Skill | Scrutiny +1 0 |
+| [Search](../skills/search-skill.md) | 100 | Skill | — |
+| [Search](../skills/search-skill.md) +10 | 100 | Skill | Search |
+| [Search](../skills/search-skill.md) +20 | 100 | Skill | Search +10 |
+| [Security](../skills/security-skill.md) | 100 | Skill | — |
+| [Security](../skills/security-skill.md) +10 | 100 | Skill | Security |
 | [Jaded](../talents/jaded.md) | 100 | Talent | WP 30 |
 | [Paranoia](../talents/paranoia.md) | 100 | Talent | — |
 | [Resistance (Psychic Powers)](../talents/resistance.md) | 100 | Talent | — |

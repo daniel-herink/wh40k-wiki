@@ -33,7 +33,7 @@ sources:
 | Armour | 3 | 4 | 4 | 4 | 4 | 4 |
 | Total defence | 6 | 7 | 7 | 7 | 7 | 7 |
 
-**Skills:** Athletics (S), Tech-Use (Int) +10
+**Skills:** [Athletics](../skills/athletics-skill.md) (S), [Tech-Use](../skills/tech-use-skill.md) (Int) +10
 
 **Talents:** [Double Team](../talents/double-team.md), [Rapid Reload](../talents/rapid-reload.md)
 

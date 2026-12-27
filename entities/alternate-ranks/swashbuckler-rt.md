@@ -3,7 +3,7 @@ title: "Swashbuckler (RT)"
 slug: swashbuckler-rt
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [rt]
 tags: [alternate-rank, line-rt]
 sources:
@@ -41,18 +41,18 @@ Such an act (or is it true behaviour, or truer insanity?) is not without risk. T
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Barter | 200 | Skill | — |
-| Carouse | 200 | Skill | — |
-| Charm | 200 | Skill | — |
-| Commerce | 200 | Skill | — |
-| Dodge | 200 | Skill | — |
-| Forbidden Lore (Pirates) | 200 | Skill | — |
-| Gamble | 200 | Skill | — |
-| Secret Tongue (Pirates) | 200 | Skill | — |
-| Charm +10 | 300 | Skill | Charm |
-| Command | 300 | Skill | — |
-| Dodge +10 | 400 | Skill | Dodge |
-| Charm +20 | 600 | Skill | Charm +10 |
+| [Barter](../skills/barter-skill.md) | 200 | Skill | — |
+| [Carouse](../skills/carouse-skill.md) | 200 | Skill | — |
+| [Charm](../skills/charm-skill.md) | 200 | Skill | — |
+| [Commerce](../skills/commerce-skill.md) | 200 | Skill | — |
+| [Dodge](../skills/dodge-skill.md) | 200 | Skill | — |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Pirates) | 200 | Skill | — |
+| [Gamble](../skills/gamble-skill.md) | 200 | Skill | — |
+| [Secret Tongue](../skills/secret-tongue-skill.md) (Pirates) | 200 | Skill | — |
+| [Charm](../skills/charm-skill.md) +10 | 300 | Skill | Charm |
+| [Command](../skills/command-skill.md) | 300 | Skill | — |
+| [Dodge](../skills/dodge-skill.md) +10 | 400 | Skill | Dodge |
+| [Charm](../skills/charm-skill.md) +20 | 600 | Skill | Charm +10 |
 | [Decadence](../talents/decadence.md) | 200 | Talent | T 30 |
 | [Good Reputation (Pirates)](../talents/good-reputation.md) | 200 | Talent | — |
 | [Melee Weapon Training (Primitive, Universal)](../talents/melee-weapon-training.md) | 200 | Talent | — |

@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 8
 
-**Skills:** Ambidextrous, Awareness (Int) +20, Climb (Ag), Dodge (Ag) +10, Survival (Per) +30
+**Skills:** Ambidextrous, [Awareness](../skills/awareness-skill.md) (Int) +20, [Climb](../skills/climb-skill.md) (Ag), [Dodge](../skills/dodge-skill.md) (Ag) +10, [Survival](../skills/survival-skill.md) (Per) +30
 
 **Talents:** [Berserk Charge](../talents/berserk-charge.md), [Fearless](../talents/fearless.md), [Furious Assault](../talents/furious-assault.md), [Sprint](../talents/sprint.md), [Two Weapon Wielder](../talents/two-weapon-wielder.md)
 

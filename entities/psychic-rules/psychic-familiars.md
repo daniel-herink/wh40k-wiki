@@ -58,7 +58,7 @@ This template could be used to represent cherubim and psybereagles, but also as 
 
 **Total TB:** 1
 
-**Skills:** Awareness (Per) +20, Concealment (Ag), Dodge (Ag)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +20, [Concealment](../skills/concealment-skill.md) (Ag), [Dodge](../skills/dodge-skill.md) (Ag)
 
 **Talents:** Swift Attack
 
@@ -82,7 +82,7 @@ This template encompasses serpents, xenopedes, the deadly acid slugs of Burnscou
 
 **Total TB:** 3
 
-**Skills:** Awareness (Per), Swim (Ag)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Swim](../skills/swim-skill.md) (Ag)
 
 **Traits:** Bestial, Crawler, Natural Weapons, Size (Puny), Toxic
 
@@ -104,7 +104,7 @@ Unusually-sized rodents, loyal canids, sinister golden monkeys—these are just 
 
 **Total TB:** 2
 
-**Skills:** Awareness (Per) +10, Concealment (Ag) +10, Silent Move (Ag) +10, Swim (S)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +10, [Concealment](../skills/concealment-skill.md) (Ag) +10, [Silent Move](../skills/silent-move-skill.md) (Ag) +10, [Swim](../skills/swim-skill.md) (S)
 
 **Traits:** Bestial, Natural Weapons, Quadruped, Size (Scrawny)
 

@@ -3,7 +3,7 @@ title: "Deathmark (RT)"
 slug: deathmark-rt
 type: career
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt]
 tags: [career, career-path, line-rt, fan-made]
 authority: fan
@@ -34,7 +34,7 @@ _Source: RT Fear and Loathing 1.5.2, p. 46_
 
 ## Starting package
 
-**Starting Skills:** Awareness, Concealment, Silent Move, Speak Language (High Gothic, Low Gothic, Necrontyr)
+**Starting Skills:** [Awareness](../skills/awareness-skill.md), [Concealment](../skills/concealment-skill.md), [Silent Move](../skills/silent-move-skill.md), [Speak Language](../skills/speak-language-skill.md) (High Gothic, Low Gothic, Necrontyr)
 
 **Starting Talents:** Exotic Weapon Training (Synaptic Disintegrator), Basic Weapon Training (Universal), Enemy (Craftworld Eldar)
 
@@ -66,11 +66,11 @@ Rank 1, 5,000–6,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Acrobatics | 200 | Skill | — |
-| Intimidate | 200 | Skill | — |
-| Dodge | 200 | Skill | — |
-| Navigate (Surface) | 200 | Skill | — |
-| Scrutiny | 200 | Skill | — |
+| [Acrobatics](../skills/acrobatics-skill.md) | 200 | Skill | — |
+| [Intimidate](../skills/intimidate-skill.md) | 200 | Skill | — |
+| [Dodge](../skills/dodge-skill.md) | 200 | Skill | — |
+| [Navigate](../skills/navigate-skill.md) (Surface) | 200 | Skill | — |
+| [Scrutiny](../skills/scrutiny-skill.md) | 200 | Skill | — |
 | [Hatred (Craftworld Eldar)](../talents/hatred.md) | 300 | Talent | — |
 | [Bloodtracker](../talents/bloodtracker.md) | 400 | Talent | — |
 | [Catfall](../talents/catfall.md) | 400 | Talent | Ag 30 |
@@ -85,14 +85,14 @@ Rank 2, 7,000–9,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Tracking | 300 | Skill | — |
-| Security | 300 | Skill | — |
-| Shadowing | 300 | Skill | — |
-| Awareness +10 | 300 | Skill | Awareness |
-| Concealment +10 | 300 | Skill | Concealment |
-| Dodge +10 | 300 | Skill | Logic |
-| Silent Move +10 | 300 | Skill | Silent Move |
-| Scrutiny +10 | 300 | Skill | — |
+| [Tracking](../skills/tracking-skill.md) | 300 | Skill | — |
+| [Security](../skills/security-skill.md) | 300 | Skill | — |
+| [Shadowing](../skills/shadowing-skill.md) | 300 | Skill | — |
+| [Awareness](../skills/awareness-skill.md) +10 | 300 | Skill | Awareness |
+| [Concealment](../skills/concealment-skill.md) +10 | 300 | Skill | Concealment |
+| [Dodge](../skills/dodge-skill.md) +10 | 300 | Skill | Logic |
+| [Silent Move](../skills/silent-move-skill.md) +10 | 300 | Skill | Silent Move |
+| [Scrutiny](../skills/scrutiny-skill.md) +10 | 300 | Skill | — |
 | [Ambush](../talents/ambush.md) | 600 | Talent | — |
 | [Blind Fighting](../talents/blind-fighting.md) | 600 | Talent | Per 30 |
 | [Deadeye Shot](../talents/deadeye-shot.md) | 600 | Talent | BS 30 |
@@ -108,16 +108,16 @@ Rank 3, 10,000–12,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Pilot (Skimmer) | 300 | Skill | — |
-| Pilot (Spacecraft) | 300 | Skill | — |
-| Navigate (Webway) | 300 | Skill | — |
-| Navigate (Surface) +10 | 300 | Skill | Navigate (Surface) |
-| Tracking +10 | 300 | Skill | Tracking |
-| Security +10 | 300 | Skill | Security |
-| Shadowing +10 | 300 | Skill | Shadowing |
-| Awareness+20 | 300 | Skill | Awareness |
-| Concealment +20 | 300 | Skill | Concealment |
-| Silent Move +20 | 300 | Skill | Silent Move |
+| [Pilot](../skills/pilot-skill.md) (Skimmer) | 300 | Skill | — |
+| [Pilot](../skills/pilot-skill.md) (Spacecraft) | 300 | Skill | — |
+| [Navigate](../skills/navigate-skill.md) (Webway) | 300 | Skill | — |
+| [Navigate](../skills/navigate-skill.md) (Surface) +10 | 300 | Skill | Navigate (Surface) |
+| [Tracking](../skills/tracking-skill.md) +10 | 300 | Skill | Tracking |
+| [Security](../skills/security-skill.md) +10 | 300 | Skill | Security |
+| [Shadowing](../skills/shadowing-skill.md) +10 | 300 | Skill | Shadowing |
+| [Awareness](../skills/awareness-skill.md)+20 | 300 | Skill | Awareness |
+| [Concealment](../skills/concealment-skill.md) +20 | 300 | Skill | Concealment |
+| [Silent Move](../skills/silent-move-skill.md) +20 | 300 | Skill | Silent Move |
 | [Combat Sense](../talents/combat-sense.md) | 600 | Talent | Per 40 |
 | [Crack Shot](../talents/crack-shot.md) | 600 | Talent | BS 40 |
 | [Heightened Senses (Sight)](../talents/heightened-senses.md) | 600 | Talent | — |
@@ -131,14 +131,14 @@ Rank 4, 13,000–16,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Climb | 300 | Skill | — |
-| Pilot (Skimmer) +10 | 300 | Skill | Pilot (Skimmer) |
-| Pilot (Spacecraft) +10 | 300 | Skill | Pilot (Spacecraft) |
-| Acrobatics +10 | 300 | Skill | Acrobatics |
-| Scrutiny+20 | 300 | Skill | Scrutiny +10 |
-| Tracking +20 | 300 | Skill | Tracking +10 |
-| Shadowing +20 | 300 | Skill | Shadowing +10 |
-| Dodge +20 | 300 | Skill | Logic +10 |
+| [Climb](../skills/climb-skill.md) | 300 | Skill | — |
+| [Pilot](../skills/pilot-skill.md) (Skimmer) +10 | 300 | Skill | Pilot (Skimmer) |
+| [Pilot](../skills/pilot-skill.md) (Spacecraft) +10 | 300 | Skill | Pilot (Spacecraft) |
+| [Acrobatics](../skills/acrobatics-skill.md) +10 | 300 | Skill | Acrobatics |
+| [Scrutiny](../skills/scrutiny-skill.md)+20 | 300 | Skill | Scrutiny +10 |
+| [Tracking](../skills/tracking-skill.md) +20 | 300 | Skill | Tracking +10 |
+| [Shadowing](../skills/shadowing-skill.md) +20 | 300 | Skill | Shadowing +10 |
+| [Dodge](../skills/dodge-skill.md) +20 | 300 | Skill | Logic +10 |
 | [Iron Jaw](../talents/iron-jaw.md) | 600 | Talent | — |
 | [Nerves of Steel](../talents/nerves-of-steel.md) | 600 | Talent | — |
 | [Logis Implant](../talents/logis-implant.md) | 600 | Talent | — |
@@ -152,12 +152,12 @@ Rank 5, 17,000–20,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Survival | 300 | Skill | Climb |
-| Intimidate +10 | 300 | Skill | Intimidate |
-| Acrobatics +20 | 300 | Skill | Acrobatics +10 |
-| Pilot (Skimmer) +20 | 300 | Skill | Pilot (Skimmer) +10 |
-| Pilot (Spacecraft) +20 | 300 | Skill | Pilot (Spacecraft) +10 |
-| Navigate (Surface) +20 | 300 | Skill | Navigate (Surface) +10 |
+| [Survival](../skills/survival-skill.md) | 300 | Skill | Climb |
+| [Intimidate](../skills/intimidate-skill.md) +10 | 300 | Skill | Intimidate |
+| [Acrobatics](../skills/acrobatics-skill.md) +20 | 300 | Skill | Acrobatics +10 |
+| [Pilot](../skills/pilot-skill.md) (Skimmer) +20 | 300 | Skill | Pilot (Skimmer) +10 |
+| [Pilot](../skills/pilot-skill.md) (Spacecraft) +20 | 300 | Skill | Pilot (Spacecraft) +10 |
+| [Navigate](../skills/navigate-skill.md) (Surface) +20 | 300 | Skill | Navigate (Surface) +10 |
 | [Last Man Standing](../talents/last-man-standing.md) | 600 | Talent | Nerves of Steel |
 | [Autosanguine](../talents/autosanguine.md) | 600 | Talent | — |
 | [Talented (Concealment)](../talents/talented.md) | 600 | Talent | — |
@@ -171,13 +171,13 @@ Rank 6, 21,000–24,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Deceive | 300 | Skill | — |
-| Logic | 300 | Skill | — |
-| Sleight of Hand | 300 | Skill | — |
-| Climb +10 | 300 | Skill | Intimidate +10 |
-| Survival +10 | 300 | Skill | Survival |
-| Navigate (Webway) +10 | 300 | Skill | Navigate (Webway) |
-| Intimidate +20 | 300 | Skill | Intimidate +10 |
+| [Deceive](../skills/deceive-skill.md) | 300 | Skill | — |
+| [Logic](../skills/logic-skill.md) | 300 | Skill | — |
+| [Sleight of Hand](../skills/sleight-of-hand-skill.md) | 300 | Skill | — |
+| [Climb](../skills/climb-skill.md) +10 | 300 | Skill | Intimidate +10 |
+| [Survival](../skills/survival-skill.md) +10 | 300 | Skill | Survival |
+| [Navigate](../skills/navigate-skill.md) (Webway) +10 | 300 | Skill | Navigate (Webway) |
+| [Intimidate](../skills/intimidate-skill.md) +20 | 300 | Skill | Intimidate +10 |
 | [Concealed Cavity](../talents/concealed-cavity.md) | 600 | Talent | — |
 | [Hard Target](../talents/hard-target.md) | 600 | Talent | Ag 40 |
 | [Hip Shooting](../talents/hip-shooting.md) | 600 | Talent | BS 40, Ag 40 |
@@ -193,11 +193,11 @@ Rank 7, 25,000–29,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Tech Use | 300 | Skill | — |
-| Deceive +10 | 300 | Skill | — |
-| Logic +10 | 300 | Skill | — |
-| Sleight of Hand +10 | 300 | Skill | — |
-| Survival +20 | 300 | Skill | — |
+| [Tech Use](../skills/tech-use-skill.md) | 300 | Skill | — |
+| [Deceive](../skills/deceive-skill.md) +10 | 300 | Skill | — |
+| [Logic](../skills/logic-skill.md) +10 | 300 | Skill | — |
+| [Sleight of Hand](../skills/sleight-of-hand-skill.md) +10 | 300 | Skill | — |
+| [Survival](../skills/survival-skill.md) +20 | 300 | Skill | — |
 | [Assassin Strike](../talents/assassin-strike.md) | 600 | Talent | Ag 40, Acrobatics |
 | [Ambidextrous](../talents/ambidextrous.md) | 600 | Talent | — |
 | [Lock On](../talents/lock-on.md) | 600 | Talent | Per 40, Vigilant |
@@ -212,11 +212,11 @@ Rank 8, 30,000–34,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Tech Use +10 | 300 | Skill | — |
-| Climb +20 | 300 | Skill | — |
-| Deceive +20 | 300 | Skill | — |
-| Logic +20 | 300 | Skill | — |
-| Navigate (Webway) +20 | 300 | Skill | — |
+| [Tech Use](../skills/tech-use-skill.md) +10 | 300 | Skill | — |
+| [Climb](../skills/climb-skill.md) +20 | 300 | Skill | — |
+| [Deceive](../skills/deceive-skill.md) +20 | 300 | Skill | — |
+| [Logic](../skills/logic-skill.md) +20 | 300 | Skill | — |
+| [Navigate](../skills/navigate-skill.md) (Webway) +20 | 300 | Skill | — |
 | [Disarm](../talents/disarm.md) | 600 | Talent | Ag 30 |
 | [Combat Master](../talents/combat-master.md) | 600 | Talent | WS 30 |
 | [Lightning Reflexes](../talents/lightning-reflexes.md) | 600 | Talent | — |

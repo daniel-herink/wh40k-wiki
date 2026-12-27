@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 15
 
-**Skills:** Awareness +10, Blather, Carouse +20, Charm, Chem-Use, Climb, Command, Deceive, Dodge, Evaluate, Gamble, Scrutiny, Security, Psyiniscience +10
+**Skills:** [Awareness](../skills/awareness-skill.md) +10, [Blather](../skills/blather-skill.md), [Carouse](../skills/carouse-skill.md) +20, [Charm](../skills/charm-skill.md), [Chem-Use](../skills/chem-use-skill.md), [Climb](../skills/climb-skill.md), [Command](../skills/command-skill.md), [Deceive](../skills/deceive-skill.md), [Dodge](../skills/dodge-skill.md), [Evaluate](../skills/evaluate-skill.md), [Gamble](../skills/gamble-skill.md), [Scrutiny](../skills/scrutiny-skill.md), [Security](../skills/security-skill.md), Psyiniscience +10
 
 **Talents:** [Corpus Conversion](../talents/corpus-conversion.md), [Psy Rating](../talents/psy-rating.md) 4
 

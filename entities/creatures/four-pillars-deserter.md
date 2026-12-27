@@ -26,7 +26,7 @@ sources:
 
 **Armour:** [Flak Armour](../armour/flak-armour.md) (All 4, Horde 4)
 
-**Skills:** Awareness (Per), Climb (S), Lore: Common (War), Speak Language (Low Gothic) (Int), Swim (S), Survival (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Climb](../skills/climb-skill.md) (S), [Lore: Common](../skills/common-lore-skill.md) (War), [Speak Language](../skills/speak-language-skill.md) (Low Gothic) (Int), [Swim](../skills/swim-skill.md) (S), [Survival](../skills/survival-skill.md) (Int)
 
 **Talents:** 
 

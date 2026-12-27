@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 3
 
-**Skills:** Athletics (S), Awareness (Per), Command (Fel), Common Lore (Imperium, Severan Dominate, Spinward Front, War) (Int), Dodge (Ag), Linguistics (Low Gothic) (Int), Operate (Ground) (Ag), Parry (WS), Scholastic Lore (Tactica Imperialis) (Int), Stealth (Ag)
+**Skills:** [Athletics](../skills/athletics-skill.md) (S), [Awareness](../skills/awareness-skill.md) (Per), [Command](../skills/command-skill.md) (Fel), [Common Lore](../skills/common-lore-skill.md) (Imperium, Severan Dominate, Spinward Front, War) (Int), [Dodge](../skills/dodge-skill.md) (Ag), [Linguistics](../skills/linguistics-skill.md) (Low Gothic) (Int), [Operate](../skills/operate-skill.md) (Ground) (Ag), [Parry](../skills/parry-skill.md) (WS), [Scholastic Lore](../skills/scholastic-lore-skill.md) (Tactica Imperialis) (Int), [Stealth](../skills/stealth-skill.md) (Ag)
 
 **Talents:** [Double Team](../talents/double-team.md), [Nerves of Steel](../talents/nerves-of-steel.md), [Quick Draw](../talents/quick-draw.md), [Rapid Reload](../talents/rapid-reload.md), [Takedown](../talents/takedown.md), [Unshakeable Faith](../talents/unshakeable-faith.md)
 

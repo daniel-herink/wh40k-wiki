@@ -30,7 +30,7 @@ sources:
 
 **Armour:** 4 on all locations, total defence 7
 
-**Skills:** Athletics (S) +10, Awareness (Per) +10, Intimidate (S)
+**Skills:** [Athletics](../skills/athletics-skill.md) (S) +10, [Awareness](../skills/awareness-skill.md) (Per) +10, [Intimidate](../skills/intimidate-skill.md) (S)
 
 **Talents:** [Double Team](../talents/double-team.md)
 

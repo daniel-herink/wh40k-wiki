@@ -40,7 +40,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Total TB:** 3
 
-**Skills:** Acrobatics (Ag) +10, Awareness (Per) +10, Chem-Use (Int), Common Lore (Dark Eldar) (Int), Deceive (Fel), Dodge (Ag) +10, Intimidate (S) +10, Pilot (Personal) (Ag) +10, Silent Move (Ag), Sleight of Hand (Ag)
+**Skills:** [Acrobatics](../skills/acrobatics-skill.md) (Ag) +10, [Awareness](../skills/awareness-skill.md) (Per) +10, [Chem-Use](../skills/chem-use-skill.md) (Int), [Common Lore](../skills/common-lore-skill.md) (Dark Eldar) (Int), [Deceive](../skills/deceive-skill.md) (Fel), [Dodge](../skills/dodge-skill.md) (Ag) +10, [Intimidate](../skills/intimidate-skill.md) (S) +10, [Pilot](../skills/pilot-skill.md) (Personal) (Ag) +10, [Silent Move](../skills/silent-move-skill.md) (Ag), [Sleight of Hand](../skills/sleight-of-hand-skill.md) (Ag)
 
 **Talents:** [Assassin Strike](../talents/assassin-strike.md), [Ambidextrous](../talents/ambidextrous.md), [Catfall](../talents/catfall.md), [Dark Soul](../talents/dark-soul.md), [Exotic Weapon Training](../talents/exotic-weapon-training.md) (Hellglaive, Splinter Pod), [Hard Target](../talents/hard-target.md), [Heightened Senses](../talents/heightened-senses.md) (Hearing, Sight), [Lightning Reflexes](../talents/lightning-reflexes.md), [Pity the Weak](../talents/pity-the-weak.md), [Sprint](../talents/sprint.md), [Sure Strike](../talents/sure-strike.md), [Two-Weapon Wielder](../talents/two-weapon-wielder.md) (Ballistic, Melee)
 
@@ -63,7 +63,7 @@ Two dozen or so major Hellion gangs haunt the territories of the Splintered Talo
 
 #### Skyboard
 
-These single-pilot anti-gravity craft are prized by Hellions as symbols of independence. Each one is heavily personalised, and many have been won in fights or claimed as the spoils of war. Skyboards are sensitive to the slightest pressure, and react to the tiniest of movements on the part of the rider, requiring exceptional skill and reflexes to control effectively. A character riding a skyboard counts as having the Flyer (15) Trait, and gains +2 AP to all locations from the board’s armoured surfaces and its unpredictable movements. Due to the necessity of absolute control over the board, a character riding a skyboard must make Pilot (Personal) Tests in place of Acrobatics or Dodge Tests whenever he would make one of these. Finally, each skyboard is fitted with underslung splinter pods, with the following profile: Skyboard-mounted splinter pods (Heavy; 50m; S/3/–; 1d10+2 R; Pen 3; Clip 500; Rld –; Storm, Toxic). Skyboards are of Scarce Availability.
+These single-pilot anti-gravity craft are prized by Hellions as symbols of independence. Each one is heavily personalised, and many have been won in fights or claimed as the spoils of war. Skyboards are sensitive to the slightest pressure, and react to the tiniest of movements on the part of the rider, requiring exceptional skill and reflexes to control effectively. A character riding a skyboard counts as having the Flyer (15) Trait, and gains +2 AP to all locations from the board’s armoured surfaces and its unpredictable movements. Due to the necessity of absolute control over the board, a character riding a skyboard must make [Pilot](../skills/pilot-skill.md) (Personal) Tests in place of [Acrobatics](../skills/acrobatics-skill.md) or [Dodge](../skills/dodge-skill.md) Tests whenever he would make one of these. Finally, each skyboard is fitted with underslung splinter pods, with the following profile: Skyboard-mounted splinter pods (Heavy; 50m; S/3/–; 1d10+2 R; Pen 3; Clip 500; Rld –; Storm, Toxic). Skyboards are of Scarce Availability.
 
 _Source: RT The Soul Reaver, p. 126_
 
@@ -83,7 +83,7 @@ _Source: RT The Soul Reaver, p. 126_
 
 **Total TB:** 3
 
-**Skills:** Acrobatics (Ag) +10, Awareness (Per), Dodge (Ag), Intimidate (S), Parry (WS), Operate (Surface) +20, Stealth (Ag)
+**Skills:** [Acrobatics](../skills/acrobatics-skill.md) (Ag) +10, [Awareness](../skills/awareness-skill.md) (Per), [Dodge](../skills/dodge-skill.md) (Ag), [Intimidate](../skills/intimidate-skill.md) (S), [Parry](../skills/parry-skill.md) (WS), [Operate](../skills/operate-skill.md) (Surface) +20, [Stealth](../skills/stealth-skill.md) (Ag)
 
 **Talents:** [Ambidextrous](../talents/ambidextrous.md), [Catfall](../talents/catfall.md), [Hard Target](../talents/hard-target.md), [Nerves of Steel](../talents/nerves-of-steel.md), [Two-Weapon Wielder](../talents/two-weapon-wielder.md) (Melee)
 

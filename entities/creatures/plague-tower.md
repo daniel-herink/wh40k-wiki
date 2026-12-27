@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 15
 
-**Skills:** Awareness
+**Skills:** [Awareness](../skills/awareness-skill.md)
 
 **Talents:** [Independent Targeting](../talents/independent-targeting.md)
 

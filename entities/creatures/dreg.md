@@ -38,7 +38,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Insanity Points:** 15 or more.
 
-**Skills:** Awareness (Per), Carouse (T), Common Lore (Underworld) (Int), Concealment (Ag), Deceive (Fel), Intimidate (S), Speak Language (Low Gothic) (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Carouse](../skills/carouse-skill.md) (T), [Common Lore](../skills/common-lore-skill.md) (Underworld) (Int), [Concealment](../skills/concealment-skill.md) (Ag), [Deceive](../skills/deceive-skill.md) (Fel), [Intimidate](../skills/intimidate-skill.md) (S), [Speak Language](../skills/speak-language-skill.md) (Low Gothic) (Int)
 
 **Talents:** [Basic Weapon Training](../talents/basic-weapon-training.md) (SP), [Melee Weapon Training](../talents/melee-weapon-training.md) (Primitive), [Pistol Training](../talents/pistol-training.md) (Las, SP)
 
@@ -76,7 +76,7 @@ _Source: DH1 Core Rulebook, p. 339_
 
 **Armour:** none, total defence 2
 
-**Skills:** Survival (Per) +10
+**Skills:** [Survival](../skills/survival-skill.md) (Per) +10
 
 **Gear:** Rags, 1d5 human teeth, lice, one pack of cheap lho sticks
 

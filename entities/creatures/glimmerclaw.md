@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 4
 
-**Skills:** Awareness (Per) +20, Dodge (Ag), Navigate (Surface, Stellar, Warp) (Int), Stealth (Ag) +10
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +20, [Dodge](../skills/dodge-skill.md) (Ag), [Navigate](../skills/navigate-skill.md) (Surface, Stellar, Warp) (Int), [Stealth](../skills/stealth-skill.md) (Ag) +10
 
 **Talents:** [Berserk Charge](../talents/berserk-charge.md), [Fearless](../talents/fearless.md), [Leap Up](../talents/leap-up.md), Psychic Amplifier, [Rapid Reaction](../talents/rapid-reaction.md)
 

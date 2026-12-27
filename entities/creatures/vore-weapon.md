@@ -25,7 +25,7 @@ sources:
 
 **Wounds:** 5
 
-**Skills:** Awareness (Per)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per)
 
 **Talents:** [Fearless](../talents/fearless.md)
 

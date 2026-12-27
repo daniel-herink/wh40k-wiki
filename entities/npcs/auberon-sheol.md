@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 3
 
-**Skills:** Awareness (Per) +10, Barter (Fel) +10, Blather (Fel), Ciphers (Rogue Trader, Underworld), Commerce (Fel), Common Lore (Administratum, Imperium, Koronus Expanse), Deceive (Fel) +20, Evaluate (Int), Inquiry (Fel) +10, Literacy (Int) +20, Scholastic Lore (Archaic, Bureaucracy, Heraldry) (Int), Scrutiny (Per) +20, Secret Tongue (Administratum, Rogue Trader) (Int), Sleight of Hand (Ag), Speak Language (High Gothic, Low Gothic) (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +10, [Barter](../skills/barter-skill.md) (Fel) +10, [Blather](../skills/blather-skill.md) (Fel), [Ciphers](../skills/ciphers-skill.md) (Rogue Trader, Underworld), [Commerce](../skills/commerce-skill.md) (Fel), [Common Lore](../skills/common-lore-skill.md) (Administratum, Imperium, Koronus Expanse), [Deceive](../skills/deceive-skill.md) (Fel) +20, [Evaluate](../skills/evaluate-skill.md) (Int), [Inquiry](../skills/inquiry-skill.md) (Fel) +10, [Literacy](../skills/literacy-skill.md) (Int) +20, [Scholastic Lore](../skills/scholastic-lore-skill.md) (Archaic, Bureaucracy, Heraldry) (Int), [Scrutiny](../skills/scrutiny-skill.md) (Per) +20, [Secret Tongue](../skills/secret-tongue-skill.md) (Administratum, Rogue Trader) (Int), [Sleight of Hand](../skills/sleight-of-hand-skill.md) (Ag), [Speak Language](../skills/speak-language-skill.md) (High Gothic, Low Gothic) (Int)
 
 **Talents:** [Pistol Weapon Training](../talents/pistol-weapon-training.md) (Las), [Unremarkable](../talents/unremarkable.md), [Whispers](../talents/whispers.md)
 

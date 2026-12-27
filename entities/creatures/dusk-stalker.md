@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 20
 
-**Skills:** Awareness (Per), Climb (S) +20, Concealment (Ag), Deceive (mimic voices and sounds only) (Fel) +20, Dodge (Ag) +10, Silent Move (Ag)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Climb](../skills/climb-skill.md) (S) +20, [Concealment](../skills/concealment-skill.md) (Ag), [Deceive](../skills/deceive-skill.md) (mimic voices and sounds only) (Fel) +20, [Dodge](../skills/dodge-skill.md) (Ag) +10, [Silent Move](../skills/silent-move-skill.md) (Ag)
 
 **Talents:** [Catfall](../talents/catfall.md), [Hard Target](../talents/hard-target.md), [Swift Attack](../talents/swift-attack.md)
 

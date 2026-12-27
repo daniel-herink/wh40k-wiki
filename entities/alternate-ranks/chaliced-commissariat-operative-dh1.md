@@ -3,7 +3,7 @@ title: "Chaliced Commissariat Operative (DH1)"
 slug: chaliced-commissariat-operative-dh1
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh1]
 tags: [alternate-rank, line-dh1]
 sources:
@@ -37,21 +37,21 @@ Talents and traits introduced here: [Feared and Loathed](../traits/feared-and-lo
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Interrogation | 100 | Skill | — |
-| Intimidate | 100 | Skill | — |
-| Scrutiny | 100 | Skill | — |
-| Search | 100 | Skill | — |
-| Security | 100 | Skill | — |
+| [Interrogation](../skills/interrogation-skill.md) | 100 | Skill | — |
+| [Intimidate](../skills/intimidate-skill.md) | 100 | Skill | — |
+| [Scrutiny](../skills/scrutiny-skill.md) | 100 | Skill | — |
+| [Search](../skills/search-skill.md) | 100 | Skill | — |
+| [Security](../skills/security-skill.md) | 100 | Skill | — |
 | [Melee Weapon Training (Shock)](../talents/melee-weapon-training.md) | 100 | Talent | — |
 | [Street Fighting](../talents/street-fighting.md) | 100 | Talent | — |
-| Common Lore (Imperium) | 200 | Skill | — |
-| Intimidate +10 | 200 | Skill | Intimidate |
-| Interrogation +10 | 200 | Skill | Interrogation |
+| [Common Lore](../skills/common-lore-skill.md) (Imperium) | 200 | Skill | — |
+| [Intimidate](../skills/intimidate-skill.md) +10 | 200 | Skill | Intimidate |
+| [Interrogation](../skills/interrogation-skill.md) +10 | 200 | Skill | Interrogation |
 | [Air of Authority](../talents/air-of-authority.md) | 200 | Talent | Fel 30 |
 | [Jaded](../talents/jaded.md) | 200 | Talent | — |
-| Common Lore (Underworld) | 300 | Skill | — |
-| Interrogation +20 | 300 | Skill | Interrogation +10 |
-| Intimidate +20 | 300 | Skill | Intimidate +10 |
-| Literacy | 300 | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) (Underworld) | 300 | Skill | — |
+| [Interrogation](../skills/interrogation-skill.md) +20 | 300 | Skill | Interrogation +10 |
+| [Intimidate](../skills/intimidate-skill.md) +20 | 300 | Skill | Intimidate +10 |
+| [Literacy](../skills/literacy-skill.md) | 300 | Skill | — |
 
 _Source: DH1 The Inquisitor's Handbook, p. 61, 62_

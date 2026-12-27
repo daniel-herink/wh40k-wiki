@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 10
 
-**Skills:** Awareness (Per), Common Lore (Imperial Creed) (Int), Deceive (Fel), Dodge (Ag), Survival (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Common Lore](../skills/common-lore-skill.md) (Imperial Creed) (Int), [Deceive](../skills/deceive-skill.md) (Fel), [Dodge](../skills/dodge-skill.md) (Ag), [Survival](../skills/survival-skill.md) (Int)
 
 **Talents:** [Frenzy](../talents/frenzy.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Primitive), [Pistol Training](../talents/pistol-training.md) (SP), [Unshakeable Faith](../talents/unshakeable-faith.md)
 

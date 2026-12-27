@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 10
 
-**Skills:** Awareness (Per), Medicae (Int) +10
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Medicae](../skills/medicae-skill.md) (Int) +10
 
 **Talents:** [Master Chirugeon](../talents/master-chirurgeon.md)
 

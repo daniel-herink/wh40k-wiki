@@ -3,7 +3,7 @@ title: "Solitaire (RT)"
 slug: solitaire-rt
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt]
 tags: [alternate-rank, line-rt, fan-made]
 authority: fan
@@ -35,15 +35,15 @@ Talents and traits introduced here: [Untouchable](../traits/untouchable.md).
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Intimidate | 200 | Skill | — |
-| Intimidate +10 | 200 | Skill | Intimidate |
-| Intimidate +20 | 200 | Skill | Intimidate +10 |
-| Scrutiny | 200 | Skill | — |
-| Scrutiny +10 | 200 | Skill | Scrutiny |
-| Scrutiny +20 | 200 | Skill | Scrutiny +10 |
-| Evaluate | 200 | Skill | — |
-| Evaluate +10 | 200 | Skill | Evaluate |
-| Evaluate +20 | 200 | Skill | Evaluate +10 |
+| [Intimidate](../skills/intimidate-skill.md) | 200 | Skill | — |
+| [Intimidate](../skills/intimidate-skill.md) +10 | 200 | Skill | Intimidate |
+| [Intimidate](../skills/intimidate-skill.md) +20 | 200 | Skill | Intimidate +10 |
+| [Scrutiny](../skills/scrutiny-skill.md) | 200 | Skill | — |
+| [Scrutiny](../skills/scrutiny-skill.md) +10 | 200 | Skill | Scrutiny |
+| [Scrutiny](../skills/scrutiny-skill.md) +20 | 200 | Skill | Scrutiny +10 |
+| [Evaluate](../skills/evaluate-skill.md) | 200 | Skill | — |
+| [Evaluate](../skills/evaluate-skill.md) +10 | 200 | Skill | Evaluate |
+| [Evaluate](../skills/evaluate-skill.md) +20 | 200 | Skill | Evaluate +10 |
 | [Unremarkable](../talents/unremarkable.md) | 200 | Talent | — |
 | [Dark Soul](../talents/dark-soul.md) | 300 | Talent | — |
 | [Paranoia](../talents/paranoia.md) | 500 | Talent | — |

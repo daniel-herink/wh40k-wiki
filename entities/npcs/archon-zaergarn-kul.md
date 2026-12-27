@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 3
 
-**Skills:** Acrobatics (Ag) +10, Awareness (Per) +20, Intimidate (S) +20
+**Skills:** [Acrobatics](../skills/acrobatics-skill.md) (Ag) +10, [Awareness](../skills/awareness-skill.md) (Per) +20, [Intimidate](../skills/intimidate-skill.md) (S) +20
 
 **Talents:** [Combat Master](../talents/combat-master.md), [Crippling Strike](../talents/crippling-strike.md), [Crushing Blow](../talents/crushing-blow.md), [Dark Soul](../talents/dark-soul.md), [Die Hard](../talents/die-hard.md), [Disturbing Voice](../talents/disturbing-voice.md), [Exotic Weapon Training](../talents/exotic-weapon-training.md) (Blast Pistol, Agoniser Talon), [Hard Target](../talents/hard-target.md), [Heightened Senses](../talents/heightened-senses.md) (Hearing, Sight), [Iron Discipline](../talents/iron-discipline.md), [Jaded](../talents/jaded.md), [Kabalite Weapon Training](../talents/kabalite-weapon-training.md), [Lightning Attack](../talents/lightning-attack.md), [Lightning Reflexes](../talents/lightning-reflexes.md), [Mighty Shot](../talents/mighty-shot.md), [Paranoia](../talents/paranoia.md), [Rapid Reaction](../talents/rapid-reaction.md), [Resistance](../talents/resistance.md) (Poison, Psychic Techniques), [Sprint](../talents/sprint.md), [Strong Minded](../talents/strong-minded.md), [Swift Attack](../talents/swift-attack.md)
 

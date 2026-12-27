@@ -3,7 +3,7 @@ title: "Administratum Adept"
 slug: administratum-adept
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [creature, people-of-the-imperium, line-bc]
 sources:
@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 3
 
-**Skills:** Awareness (Per), Common Lore (Imperium) (Int), Linguistics (Int)+10, Trade (any one)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Common Lore](../skills/common-lore-skill.md) (Imperium) (Int), [Linguistics](../skills/linguistics-skill.md) (Int)+10, [Trade](../skills/trade-skill.md) (any one)
 
 **Talents:** None
 

@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 12
 
-**Skills:** Awareness (Per) +10, Concealment (Ag) +10, Dodge (Ag), Security (Ag) +10, Silent Move (Ag) +10, Tech-Use (Int) +10
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +10, [Concealment](../skills/concealment-skill.md) (Ag) +10, [Dodge](../skills/dodge-skill.md) (Ag), [Security](../skills/security-skill.md) (Ag) +10, [Silent Move](../skills/silent-move-skill.md) (Ag) +10, [Tech-Use](../skills/tech-use-skill.md) (Int) +10
 
 **Talents:** [Binary Chatter](../talents/binary-chatter.md), Data Thief, [Total Recall](../talents/total-recall.md), [Unremarkable](../talents/unremarkable.md)
 
@@ -40,7 +40,7 @@ sources:
 
 ### Special rules
 
-**Data Thief:** The C.A.T.'s primary purpose is to gather and store information, and it is remarkably adept at breaking into computer systems, even ones not of human design, and raiding them for information. By making a Security Test as a Full Action, a C.A.T. can log into any computer system, and then spend several minutes downloading everything available within. The GM should determine how difficult it would be to break into the system (the more alien the computer system, the harder the Test would be); once the system has been cracked, the C.A.T. needs to spend one full minute per level of Difficulty downloading (for example, a Hard (–30) Security Test means would take 3 minutes to fully download the data).
+**Data Thief:** The C.A.T.'s primary purpose is to gather and store information, and it is remarkably adept at breaking into computer systems, even ones not of human design, and raiding them for information. By making a [Security](../skills/security-skill.md) Test as a Full Action, a C.A.T. can log into any computer system, and then spend several minutes downloading everything available within. The GM should determine how difficult it would be to break into the system (the more alien the computer system, the harder the Test would be); once the system has been cracked, the C.A.T. needs to spend one full minute per level of Difficulty downloading (for example, a Hard (–30) Security Test means would take 3 minutes to fully download the data).
 
 _Source: DH1 The Lathe Worlds, p. 69_
 

@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 6
 
-**Skills:** Intimidate (S), Operate (Surface [Rokkit Pack]) (Ag)+10
+**Skills:** [Intimidate](../skills/intimidate-skill.md) (S), [Operate](../skills/operate-skill.md) (Surface [Rokkit Pack]) (Ag)+10
 
 **Talents:** [Bulging Biceps](../talents/bulging-biceps.md), [Crushing Blow](../talents/crushing-blow.md), [Furious Assault](../talents/furious-assault.md), [Hardy](../talents/hardy.md), [Iron Jaw](../talents/iron-jaw.md), [Nerves of Steel](../talents/nerves-of-steel.md), [Street Fighting](../talents/street-fighting.md), [True Grit](../talents/true-grit.md)
 
@@ -45,7 +45,7 @@ sources:
 
 ### Special rules
 
-**Rokkit Pack:** A Rokkit Pack allows a Stormboy to hurtle into the air and crash down a short distance away. Such jumps allow the Stormboy to double his Base Movement and travel in any direction without regard for obstacles. For all other purposes, he counts as having taken the appropriate Movement Action. He must be on the ground by the end of his Turn. Each time the Stormboy uses this movement, he must make a Challenging (+0) Operate (Surface [Rokkit Pack]) Test. If the Test is a success, the Stormboy moves as described above. If the Stormboy fails the Test, he takes 1d10 Impact Damage for every two Degrees of Failure. This Damage is not reduced by Armour, but is reduced by the Stormboy’s Toughness as normal.
+**Rokkit Pack:** A Rokkit Pack allows a Stormboy to hurtle into the air and crash down a short distance away. Such jumps allow the Stormboy to double his Base Movement and travel in any direction without regard for obstacles. For all other purposes, he counts as having taken the appropriate Movement Action. He must be on the ground by the end of his Turn. Each time the Stormboy uses this movement, he must make a Challenging (+0) [Operate](../skills/operate-skill.md) (Surface [Rokkit Pack]) Test. If the Test is a success, the Stormboy moves as described above. If the Stormboy fails the Test, he takes 1d10 Impact Damage for every two Degrees of Failure. This Damage is not reduced by Armour, but is reduced by the Stormboy’s Toughness as normal.
 
 _Source: OW Core Rulebook, p. 366_
 

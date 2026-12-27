@@ -3,7 +3,7 @@ title: "Forsaken Priest (DH1)"
 slug: forsaken-priest-dh1
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh1]
 tags: [alternate-rank, line-dh1]
 sources:
@@ -39,19 +39,19 @@ Careers: [Cleric](../careers/cleric-dh1.md).
 |---|---|---|---|
 | [Armour of Contempt](../talents/armour-of-contempt.md) | 100 | Talent | Wp 40 |
 | [Dark Soul](../talents/dark-soul.md) | 100 | Talent | — |
-| Forbidden Lore (Warp) | 100 | Skill | — |
-| Forbidden Lore (Warp) +10 | 200 | Skill | Forbidden Lore (Warp) |
-| Forbidden Lore (Daemonology) | 100 | Skill | — |
-| Forbidden Lore (Daemonology) +10 | 200 | Skill | Forbidden Lore (Daemonology) |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Warp) | 100 | Skill | — |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Warp) +10 | 200 | Skill | Forbidden Lore (Warp) |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Daemonology) | 100 | Skill | — |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Daemonology) +10 | 200 | Skill | Forbidden Lore (Daemonology) |
 | [Hatred (Daemons)](../talents/hatred.md) | 100 | Talent | — |
-| Invocation | 100 | Skill | — |
-| Invocation +10 | 200 | Skill | Invocation |
+| [Invocation](../skills/invocation-skill.md) | 100 | Skill | — |
+| [Invocation](../skills/invocation-skill.md) +10 | 200 | Skill | Invocation |
 | [Litany of Hate](../talents/litany-of-hate.md) | 100 | Talent | Hatred (any) |
-| Psyniscience | 100 | Skill | — |
-| Psyniscience +10 | 200 | Skill | Psyniscience |
-| Scholastic Lore (Occult) | 100 | Skill | — |
-| Scholastic Lore (Occult) +10 | 200 | Skill | Forbidden Lore (Occult) |
-| Scholastic Lore (Occult) +20 | 300 | Skill | Forbidden Lore (Occult) +10 |
+| [Psyniscience](../skills/psyniscience-skill.md) | 100 | Skill | — |
+| [Psyniscience](../skills/psyniscience-skill.md) +10 | 200 | Skill | Psyniscience |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Occult) | 100 | Skill | — |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Occult) +10 | 200 | Skill | Forbidden Lore (Occult) |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Occult) +20 | 300 | Skill | Forbidden Lore (Occult) +10 |
 | [Sorcerer](../talents/sorcerer.md) | 200 | Talent | Lore (Demonology or Warp) +10, Scholastic |
 | [Minor Arcana](../talents/minor-arcana.md) | 200 | Talent | Sorcerer |
 | [Minor Arcana](../talents/minor-arcana.md) | 200 | Talent | Sorcerer |

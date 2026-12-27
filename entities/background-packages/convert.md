@@ -3,7 +3,7 @@ title: "Convert"
 slug: convert
 type: background-package
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dh1]
 tags: [background-package, line-dh1]
 sources:
@@ -24,9 +24,9 @@ Dark Heresy [background package](background-packages.md), chosen at character cr
 
 **Talents:** You gain the [Unshakeable Faith](../talents/unshakeable-faith.md) Talent, as you are a genuinely dedicated servant of the Emperor.
 
-**Rough and Ready Faith:** You have travelled from a far frontier world, where the Imperial Creed is only newly established, to the realm of the God-Emperor. You have practice surviving in many environments and therefore you gain the Survival Skill.
+**Rough and Ready Faith:** You have travelled from a far frontier world, where the Imperial Creed is only newly established, to the realm of the God-Emperor. You have practice surviving in many environments and therefore you gain the [Survival](../skills/survival-skill.md) Skill.
 
-**Former Heathen:** As a convert to the Imperial Creed, your faith is strong but the details of your new faith are somewhat confusing to you, as you were converted rapidly under difficult circumstances. Gain the Common Lore (Imperial Creed) skill, but if you ever make a test with this skill and roll with more than two degrees of failure, you have fundamentally mistaken the details of the Imperial Creed, and the GM must determine the most socially embarrassing or perilous outcome of this misunderstanding. You retain this tendency even as you improve this skill.
+**Former Heathen:** As a convert to the Imperial Creed, your faith is strong but the details of your new faith are somewhat confusing to you, as you were converted rapidly under difficult circumstances. Gain the [Common Lore](../skills/common-lore-skill.md) (Imperial Creed) skill, but if you ever make a test with this skill and roll with more than two degrees of failure, you have fundamentally mistaken the details of the Imperial Creed, and the GM must determine the most socially embarrassing or perilous outcome of this misunderstanding. You retain this tendency even as you improve this skill.
 
 ## Background
 

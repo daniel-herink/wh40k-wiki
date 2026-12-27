@@ -3,7 +3,7 @@ title: "Las Weapon Expertise"
 slug: las-weapon-expertise
 type: talent
 created: 2026-12-22
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [rt, ow]
 tags: [talent, line-rt, line-ow]
 sources:
@@ -24,7 +24,7 @@ sources:
 
 Though all Guardsmen are expected to be proficient with their main weapon and for most this is the noble lasgun, some troopers exceed these baseline expectations and become incredible shots with their lasguns, turning them into the instruments of death that the Emperor most assuredly intended them to be.
 
-Whenever this character attacks with a las weapon (such as a lasgun, lascarbine, laspistol, or lascannon), he imposes a –5 penalty on Dodge Tests to avoid the attack for every Degree of Success he scores beyond the first (to a maximum of –30).
+Whenever this character attacks with a las weapon (such as a lasgun, lascarbine, laspistol, or lascannon), he imposes a –5 penalty on [Dodge](../skills/dodge-skill.md) Tests to avoid the attack for every Degree of Success he scores beyond the first (to a maximum of –30).
 
 _Source: OW Hammer of the Emperor, p. 101_
 

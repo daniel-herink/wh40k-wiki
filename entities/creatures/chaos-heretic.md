@@ -3,7 +3,7 @@ title: "Chaos Heretic"
 slug: chaos-heretic
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [creature, heretics-and-cultists, line-dw]
 sources:
@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 10
 
-**Skills:** Awareness (Per), Climb (S), Speak Language (Low Gothic, Unholy Tongue) (Int), Swim (S), Survival (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Climb](../skills/climb-skill.md) (S), [Speak Language](../skills/speak-language-skill.md) (Low Gothic, Unholy Tongue) (Int), [Swim](../skills/swim-skill.md) (S), [Survival](../skills/survival-skill.md) (Int)
 
 **Talents:** [Berserk Charge](../talents/berserk-charge.md), [Furious Assault](../talents/furious-assault.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Primitive), [Pistol Training](../talents/pistol-training.md) (SP)
 

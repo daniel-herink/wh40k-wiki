@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 65
 
-**Skills:** Awareness (Per), Climb (S) +10, Dodge (Ag), Intimidate (S), Speak Language (Low Gothic) (Int), Survival (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Climb](../skills/climb-skill.md) (S) +10, [Dodge](../skills/dodge-skill.md) (Ag), [Intimidate](../skills/intimidate-skill.md) (S), [Speak Language](../skills/speak-language-skill.md) (Low Gothic) (Int), [Survival](../skills/survival-skill.md) (Int)
 
 **Talents:** [Berserk Charge](../talents/berserk-charge.md), [Crushing Blow](../talents/crushing-blow.md), [Die Hard](../talents/die-hard.md), [Fearless](../talents/fearless.md), [Furious Assault](../talents/furious-assault.md), [Hardy](../talents/hardy.md), [Lightning Attack](../talents/lightning-attack.md), [Swift Attack](../talents/swift-attack.md)
 

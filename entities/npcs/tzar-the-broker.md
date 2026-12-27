@@ -30,7 +30,7 @@ sources:
 
 **Fate Points:** 3
 
-**Skills:** Awareness (Per), Charm (Fel) +10, Common Lore (Imperium, Koronus Expanse, Rogue Traders) (Int), Deceive (Fel) +20, Disguise (Fel) +20, Forbidden Lore (Chaos, Daemonology, Heresy, Psykers, The Warp) (Int), Literacy (Int), Scholastic Lore (Legend, Numerology, Occult, Philosophy) (Int), Speak Language (Daemonic Tongues, Eldar, High Gothic, Low Gothic, Ork)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Charm](../skills/charm-skill.md) (Fel) +10, [Common Lore](../skills/common-lore-skill.md) (Imperium, Koronus Expanse, Rogue Traders) (Int), [Deceive](../skills/deceive-skill.md) (Fel) +20, [Disguise](../skills/disguise-skill.md) (Fel) +20, [Forbidden Lore](../skills/forbidden-lore-skill.md) (Chaos, Daemonology, Heresy, Psykers, The Warp) (Int), [Literacy](../skills/literacy-skill.md) (Int), [Scholastic Lore](../skills/scholastic-lore-skill.md) (Legend, Numerology, Occult, Philosophy) (Int), [Speak Language](../skills/speak-language-skill.md) (Daemonic Tongues, Eldar, High Gothic, Low Gothic, Ork)
 
 **Talents:** [Infused Knowledge](../talents/infused-knowledge.md), [Polyglot](../talents/polyglot.md), [Psy Rating](../talents/psy-rating.md) (5), [Total Recall](../talents/total-recall.md)
 
@@ -47,7 +47,7 @@ sources:
 
 ### Special rules
 
-**Blessings of Tzeentch:** Whenever T’zar makes a successful Dodge Test, it gains the Incorporeal Trait until the end of its next Turn.
+**Blessings of Tzeentch:** Whenever T’zar makes a successful [Dodge](../skills/dodge-skill.md) Test, it gains the Incorporeal Trait until the end of its next Turn.
 
 **Blue Horrors:** If T’Zar is ever slain, his body will instantly dissolve into a puddle of iridescent liquid fire, and from that pool two Blue Horrors arise. These Blue Horrors have the same profile as their parent, but each one has only 10 Wounds and they lack the Blue Horrors Trait.
 

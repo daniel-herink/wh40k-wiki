@@ -29,7 +29,7 @@ sources:
 
 **Total TB:** 4
 
-**Skills:** Awareness (Per), Barter Fel) +20, Contortionist (Ag) +10, Deceive (Fel) +30, Evaluate (Int), Command (Fel), Common Lore (any two) (Int), either Scholastic Lore (any one) (Int) or Forbidden Lore (any one) (Int), Scrutiny (Per), Search (Per), Speak Language (any two) (Int), Tech Use (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), Barter Fel) +20, [Contortionist](../skills/contortionist-skill.md) (Ag) +10, [Deceive](../skills/deceive-skill.md) (Fel) +30, [Evaluate](../skills/evaluate-skill.md) (Int), [Command](../skills/command-skill.md) (Fel), [Common Lore](../skills/common-lore-skill.md) (any two) (Int), either [Scholastic Lore](../skills/scholastic-lore-skill.md) (any one) (Int) or [Forbidden Lore](../skills/forbidden-lore-skill.md) (any one) (Int), [Scrutiny](../skills/scrutiny-skill.md) (Per), [Search](../skills/search-skill.md) (Per), [Speak Language](../skills/speak-language-skill.md) (any two) (Int), [Tech Use](../skills/tech-use-skill.md) (Int)
 
 **Talents:** [Ambidextrous](../talents/ambidextrous.md), [Heightened Senses](../talents/heightened-senses.md) (Sight), [Hard Target](../talents/hard-target.md), [Hatred](../talents/hatred.md) (Eldar, Rak’gol and one other), [Jaded](../talents/jaded.md), [Paranoia](../talents/paranoia.md), [Polyglot](../talents/polyglot.md)
 
@@ -57,7 +57,7 @@ To the Stryxis, few things are as important as knowledge, for knowledge leads to
 
 Those humans who have encountered a Stryxis raiding armada have almost universally been the target of their cripple-andloot tactics. These tactics are employed to great effect by the underhanded Master Raiders within Stryxis society. A common scheme employed by these leaders of the more piratical of the Stryxis Pacts is said to use several phase-shifted, or otherwise hidden, assault craft lurking near a star system’s entry point. A more docile-looking caravan then proceeds to hail and attempt to trade with ships as they drop back into real space. Once the target is deemed distracted or weak enough to attack, the assault crafts reveal themselves and quickly batter the unsuspecting vessel with crippling fire. The Raiders then swoop in and proceed to assault the decks of the now-crippled target with massive groups of slaves or Vat-Born at the fore, taking as many prisoners and valuables as they can escape with. Stryxis Master Raiders are more combat-oriented Stryxis are exceptional in ship-to-ship combat as well as savvy with long-range firearms and Aether weapons. Seldom, if ever, do they engage targets that can put up a significant fight, however.
 
-**Skills:** Add any two of the following: Demolition, Dodge, or Tracking (Int) +20.
+**Skills:** Add any two of the following: [Demolition](../skills/demolition-skill.md), [Dodge](../skills/dodge-skill.md), or [Tracking](../skills/tracking-skill.md) (Int) +20.
 
 **Talents:** Add [Void Tactician](../talents/void-tactician.md).
 
@@ -67,7 +67,7 @@ Those humans who have encountered a Stryxis raiding armada have almost universal
 
 The creation of the Vat-Born is overseen by these incredibly knowledgeable genetic manipulators. They are thought to experiment endlessly with different designs and have quite possibly amassed small fortunes selling armies of Vat-Born to the highest bidder. Their exposure to all manner of chemicals has created in them a resistance to most intoxicants and poisons. Most Vat Masters are said to reside in Asteroid Hives although there are rumours that report large Xebec’s that have been fully modified to carry out genetic growth experiments and Vat-Born production. These vile bio-engineers are some of the most revered individuals in Stryxis Pacts; this is most likely due to their control over the Vat-Born themselves which make up over half of most Pacts population.
 
-**Skills:** Add Medicae (Int) +20, Trade (Chymist) (Int) +20.
+**Skills:** Add [Medicae](../skills/medicae-skill.md) (Int) +20, [Trade](../skills/trade-skill.md) (Chymist) (Int) +20.
 
 **Talents:** Add [Decadence](../talents/decadence.md), [Resistance](../talents/resistance.md) (Poisons), [Master Chirugeon](../talents/master-chirurgeon.md), [Talented](../talents/talented.md) (Medicae).
 
@@ -77,7 +77,7 @@ The creation of the Vat-Born is overseen by these incredibly knowledgeable genet
 
 Stryxis technology is closely guarded and the TechSight Masters are rumoured to be in possession of the secrets of this mysterious science. Although they are amongst the rarest of Stryxis, TechSight Masters have been reported to be capable of repairing and rigging almost any technology that is found in the Expanse. These masters of Stryxis technology are said to speak their own secret language and it is assumed that this language contains the intricacies of Stryxian technology. Agents of the Ordo Xenos are reportedly scouring the region to locate and capture one of these high ranking Stryxis, believing that their knowledge of Stryxis technological design is integral in the destruction of that foul xenos once and for all. No expeditions have been successful in this endeavour, at least none that have been reported.
 
-**Skills:** Add Secret Language (TechSight) (Int), TechUse (Int) +20, Trade (Technomat) (Int)+20.
+**Skills:** Add [Secret Language](../skills/secret-tongue-skill.md) (TechSight) (Int), [TechUse](../skills/tech-use-skill.md) (Int) +20, [Trade](../skills/trade-skill.md) (Technomat) (Int)+20.
 
 **Talents:** Add [Infused Knowledge](../talents/infused-knowledge.md), [Rapid Reload](../talents/rapid-reload.md), [Talented](../talents/talented.md) (Tech Use).
 
@@ -87,7 +87,7 @@ Stryxis technology is closely guarded and the TechSight Masters are rumoured to 
 
 A Slave Master is exceptionally adept at creating fear and compliance in the slaves and nomads that serve it. It is rare that a Slave Master is ever encountered alone, as they are almost always accompanied by large groups of slaves. The names of some of the more infamous Stryxis Slave Masters are whispered in primitive areas of the Koronus Expanse; almost as if these beings were daemons. Their capture and flee tactics have left many worlds stripped of large populations of inhabitants. When a Stryxis Slave Master is in the vicinity, one can almost be guaranteed that some form of slave exchange is attempted, either by trade or by force. These foul and unforgiving beings seem to universally carry Æther whips; which, those that have encountered them and survived to tell the tale—or escaped the bitter slavery of these unforgiving beings—speculate is a symbol of their station. These fearsome weapons are said to rend one’s very soul when they strike, moving through armour, flesh, and bone with impossible ease.
 
-**Skills:** Add Awareness +10 (Per), Evaluate +10 (Int), Commerce (Int), Command +10 (Fel), Trade (Slaver) +20.
+**Skills:** Add [Awareness](../skills/awareness-skill.md) +10 (Per), [Evaluate](../skills/evaluate-skill.md) +10 (Int), [Commerce](../skills/commerce-skill.md) (Int), [Command](../skills/command-skill.md) +10 (Fel), [Trade](../skills/trade-skill.md) (Slaver) +20.
 
 **Talents:** Add [Air of Authority](../talents/air-of-authority.md), [Infused Knowledge](../talents/infused-knowledge.md), [Whispers](../talents/whispers.md), [Talented](../talents/talented.md) (Command).
 

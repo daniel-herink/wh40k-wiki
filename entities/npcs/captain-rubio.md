@@ -25,7 +25,7 @@ sources:
 
 **Wounds:** 10
 
-**Skills:** Awareness (Per), Blather (Fel), Carouse (T) +10, Charm (Fel), Command (Fel), Common Lore (Imperium, Tech) (Int), Deceive (Fel), Forbidden Lore (The Warp) (Int), Gamble (Int), Literacy (Int), Navigation (Stellar) (Int), Pilot (Civilian Craft) (Ag), Sleight of Hand (Ag), Speak Language (High Gothic, Low Gothic, Ship Cant) (Int), Trade (Merchant) (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Blather](../skills/blather-skill.md) (Fel), [Carouse](../skills/carouse-skill.md) (T) +10, [Charm](../skills/charm-skill.md) (Fel), [Command](../skills/command-skill.md) (Fel), [Common Lore](../skills/common-lore-skill.md) (Imperium, Tech) (Int), [Deceive](../skills/deceive-skill.md) (Fel), [Forbidden Lore](../skills/forbidden-lore-skill.md) (The Warp) (Int), [Gamble](../skills/gamble-skill.md) (Int), [Literacy](../skills/literacy-skill.md) (Int), [Navigation](../skills/navigation-skill.md) (Stellar) (Int), [Pilot](../skills/pilot-skill.md) (Civilian Craft) (Ag), [Sleight of Hand](../skills/sleight-of-hand-skill.md) (Ag), [Speak Language](../skills/speak-language-skill.md) (High Gothic, Low Gothic, Ship Cant) (Int), [Trade](../skills/trade-skill.md) (Merchant) (Int)
 
 **Talents:** [Decadence](../talents/decadence.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Power, Primitive,), [Pistol Training](../talents/pistol-training.md) (Las, SP), [Quick Draw](../talents/quick-draw.md)
 

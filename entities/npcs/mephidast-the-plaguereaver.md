@@ -27,7 +27,7 @@ sources:
 
 **Wounds:** 149
 
-**Skills:** Awareness (Per) +10, Daemonology (Int), Deceive (Fel), Forbidden Lore (Daemons, Psykers, Warp) (Int), Intimidate (S) +20, Speak Language (High Gothic, Low Gothic, Unholy Tongue) (Int), Scrutiny (Per) +20, Trade (Chymist) (Int) +20
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +10, Daemonology (Int), [Deceive](../skills/deceive-skill.md) (Fel), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Daemons, Psykers, Warp) (Int), [Intimidate](../skills/intimidate-skill.md) (S) +20, [Speak Language](../skills/speak-language-skill.md) (High Gothic, Low Gothic, Unholy Tongue) (Int), [Scrutiny](../skills/scrutiny-skill.md) (Per) +20, [Trade](../skills/trade-skill.md) (Chymist) (Int) +20
 
 **Talents:** [Bulging Biceps](../talents/bulging-biceps.md), [Combat Master](../talents/combat-master.md), [Crippling Strike](../talents/crippling-strike.md), [Crushing Blow](../talents/crushing-blow.md), [Die Hard](../talents/die-hard.md), [Disturbing Voice](../talents/disturbing-voice.md), [Enemy](../talents/enemy.md) (Imperial agents, Followers of Tzeentch), [Basic Weapon Training](../talents/basic-weapon-training.md) (Primitive), [Favoured by the Warp](../talents/favoured-by-the-warp.md), [Hatred](../talents/hatred.md) (Loyalist Space Marines, Imperial Guard, Sisters of Battle, the Inquisition), [Hammer Blow](../talents/hammer-blow.md), [Heightened Senses](../talents/heightened-senses.md) (All), [Iron Discipline](../talents/iron-discipline.md), [Litany of Hate](../talents/litany-of-hate.md), [Resistance](../talents/resistance.md) (Psychic Powers), [True Grit](../talents/true-grit.md)
 

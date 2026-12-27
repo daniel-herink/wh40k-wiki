@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 17
 
-**Skills:** Awareness (Per), Common Lore (Imperium) (Int), Deceive (Fel) +10, Forbidden Lore (any one) (Int) +10, Invocation (WP) +20, Psyniscience (Per) +20, Secret Signs (Occult), Secret Tongue (any one) (Int), Speak Language (Low Gothic) (Int), Trade (any one) (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Common Lore](../skills/common-lore-skill.md) (Imperium) (Int), [Deceive](../skills/deceive-skill.md) (Fel) +10, [Forbidden Lore](../skills/forbidden-lore-skill.md) (any one) (Int) +10, [Invocation](../skills/invocation-skill.md) (WP) +20, [Psyniscience](../skills/psyniscience-skill.md) (Per) +20, Secret Signs (Occult), [Secret Tongue](../skills/secret-tongue-skill.md) (any one) (Int), [Speak Language](../skills/speak-language-skill.md) (Low Gothic) (Int), [Trade](../skills/trade-skill.md) (any one) (Int)
 
 **Talents:** [Corpus Conversion](../talents/corpus-conversion.md), [Discipline Focus](../talents/discipline-focus.md) (choose one), [Power Well](../talents/power-well.md) (×3), [Psychic Spite](../talents/psychic-spite.md), [Psychic Supremacy](../talents/psychic-supremacy.md) (choose one), [Psy Rating](../talents/psy-rating.md) 5, [Resistance](../talents/resistance.md) (Psychics)
 
@@ -52,7 +52,7 @@ sources:
 
 **Telekinetic Destroyer:** Catch Projectiles, Force Barrage, Precision Telekinetics, Psychic Blade, Psychic Crush, and Psychokinetic Storm.
 
-**Note:** With the effects of their Talents and their Willpower Bonus being taken into account, a Psychic Abomination adds +9 to the dice rolls to manifest their Psychic Powers. This bonus increases to +11 for powers relating to their Discipline Focus talent. This can be increased further by the use of the Corpus Conversion talent and Invocation skill.
+**Note:** With the effects of their Talents and their Willpower Bonus being taken into account, a Psychic Abomination adds +9 to the dice rolls to manifest their Psychic Powers. This bonus increases to +11 for powers relating to their Discipline Focus talent. This can be increased further by the use of the Corpus Conversion talent and [Invocation](../skills/invocation-skill.md) skill.
 
 _Source: DH1 Disciples of the Dark Gods, p. 61_
 

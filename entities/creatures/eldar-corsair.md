@@ -36,7 +36,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Wounds:** 12
 
-**Skills:** Acrobatics (Ag), Awareness (Per) +10, Barter (Fel), Deceive (Fel) +10, Dodge (Ag), Evaluate (Int) +10, Forbidden Lore (The Black Library, Xenos, The Warp) (Int), Gamble (Int), Navigation (Stellar) (Int), Pilot (Interface Craft, Jump Pack) (Ag), Medicae (Int), Silent Move (Ag) +10, Speak Language (Eldar, Low Gothic, Void Cant) +10
+**Skills:** [Acrobatics](../skills/acrobatics-skill.md) (Ag), [Awareness](../skills/awareness-skill.md) (Per) +10, [Barter](../skills/barter-skill.md) (Fel), [Deceive](../skills/deceive-skill.md) (Fel) +10, [Dodge](../skills/dodge-skill.md) (Ag), [Evaluate](../skills/evaluate-skill.md) (Int) +10, [Forbidden Lore](../skills/forbidden-lore-skill.md) (The Black Library, Xenos, The Warp) (Int), [Gamble](../skills/gamble-skill.md) (Int), [Navigation](../skills/navigation-skill.md) (Stellar) (Int), [Pilot](../skills/pilot-skill.md) (Interface Craft, Jump Pack) (Ag), [Medicae](../skills/medicae-skill.md) (Int), [Silent Move](../skills/silent-move-skill.md) (Ag) +10, [Speak Language](../skills/speak-language-skill.md) (Eldar, Low Gothic, Void Cant) +10
 
 **Talents:** [Basic Weapon Training](../talents/basic-weapon-training.md) (Las), [Catfall](../talents/catfall.md), [Exotic Weapons Training](../talents/exotic-weapon-training.md) (Shuriken Catapult, Shuriken Pistol), [Leap Up](../talents/leap-up.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Power, Primitive), [Pistol Weapon Training](../talents/pistol-weapon-training.md) (Las), [Quick Draw](../talents/quick-draw.md), [Resistance](../talents/resistance.md) (Fear, Psychic Techniques), [Sprint](../talents/sprint.md)
 
@@ -78,7 +78,7 @@ _Source: RT Core Rulebook, p. 377_
 
 **Armour:** Eldar Armoured Voidsuit (All 5)
 
-**Skills:** Acrobatics (Ag) +10, Awareness (Per) +10, Climb (S), Concealment (Ag), Dodge (Ag), Lore: Common (Eldar) (Int), Lore: Forbidden (Xenos) (Int), Pilot (Jet Pack) (Ag), Search (Ag), Silent Move (Ag), Speak Language (Eldar) (Int)
+**Skills:** [Acrobatics](../skills/acrobatics-skill.md) (Ag) +10, [Awareness](../skills/awareness-skill.md) (Per) +10, [Climb](../skills/climb-skill.md) (S), [Concealment](../skills/concealment-skill.md) (Ag), [Dodge](../skills/dodge-skill.md) (Ag), [Lore: Common](../skills/common-lore-skill.md) (Eldar) (Int), [Lore: Forbidden](../skills/forbidden-lore-skill.md) (Xenos) (Int), [Pilot](../skills/pilot-skill.md) (Jet Pack) (Ag), [Search](../skills/search-skill.md) (Ag), [Silent Move](../skills/silent-move-skill.md) (Ag), [Speak Language](../skills/speak-language-skill.md) (Eldar) (Int)
 
 **Talents:** [Catfall](../talents/catfall.md), [Foresight](../talents/foresight.md), [Hard Target](../talents/hard-target.md), [Heightened Senses](../talents/heightened-senses.md) (Hearing, Sight), [Jaded](../talents/jaded.md), [Nerves of Steel](../talents/nerves-of-steel.md), [Quick Draw](../talents/quick-draw.md), [Rapid Reaction](../talents/rapid-reaction.md)
 

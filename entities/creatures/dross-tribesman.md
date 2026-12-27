@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 15
 
-**Skills:** Awareness (Per), Climb (S), Concealment (Ag) +10, Dodge (Ag) +20, Silent Move (Ag) +10, Survival (Int), Tracking (Int), Wrangling (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Climb](../skills/climb-skill.md) (S), [Concealment](../skills/concealment-skill.md) (Ag) +10, [Dodge](../skills/dodge-skill.md) (Ag) +20, [Silent Move](../skills/silent-move-skill.md) (Ag) +10, [Survival](../skills/survival-skill.md) (Int), [Tracking](../skills/tracking-skill.md) (Int), [Wrangling](../skills/wrangling-skill.md) (Int)
 
 **Talents:** [Basic Weapon Training](../talents/basic-weapon-training.md) (Primitive), [Melee Weapon Training](../talents/melee-weapon-training.md) (Primitive, Thrown), [Swift Attack](../talents/swift-attack.md)
 

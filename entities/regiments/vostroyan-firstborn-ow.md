@@ -21,7 +21,7 @@ Only War [regiment](regiments.md). The rules are those of the Vostroyan Firstbor
 
 **Starting Aptitudes:** Ballistics Skill.
 
-**Starting Skills:** Athletics, Common Lore (Imperial Creed), Common Lore (Imperium), Linguistics (Low Gothic).
+**Starting Skills:** [Athletics](../skills/athletics-skill.md), [Common Lore](../skills/common-lore-skill.md) (Imperial Creed), [Common Lore](../skills/common-lore-skill.md) (Imperium), [Linguistics](../skills/linguistics-skill.md) (Low Gothic).
 
 **Starting Talents:** [Deadeye Shot](../talents/deadeye-shot.md), [Hatred](../talents/hatred.md) (Mutants), [Rapid Reaction](../talents/rapid-reaction.md), [Rapid Reload](../talents/rapid-reload.md), [Street Fighting](../talents/street-fighting.md).
 
@@ -35,7 +35,7 @@ Only War [regiment](regiments.md). The rules are those of the Vostroyan Firstbor
 
 ### Blessed Ignorance
 
-Vostroyans know that the proper ways of living are those tried and tested by the generations that have gone before. Horror, pain and death are the just rewards of curiosity, for those that look too deeply into the mysteries of the universe are all too likely to find malefic beings looking back at them. Their wise blindness imposes a –5 penalty on all Forbidden Lore (Int) Tests.
+Vostroyans know that the proper ways of living are those tried and tested by the generations that have gone before. Horror, pain and death are the just rewards of curiosity, for those that look too deeply into the mysteries of the universe are all too likely to find malefic beings looking back at them. Their wise blindness imposes a –5 penalty on all [Forbidden Lore](../skills/forbidden-lore-skill.md) (Int) Tests.
 
 ## How it was created
 

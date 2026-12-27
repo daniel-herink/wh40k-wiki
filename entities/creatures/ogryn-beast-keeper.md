@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 30
 
-**Skills:** Climb (S), Intimidate (S), Speak Language (Low Gothic) (Int), Survival (Industrial) (Int), Trade (Beast Keeper) (Int) +10
+**Skills:** [Climb](../skills/climb-skill.md) (S), [Intimidate](../skills/intimidate-skill.md) (S), [Speak Language](../skills/speak-language-skill.md) (Low Gothic) (Int), [Survival](../skills/survival-skill.md) (Industrial) (Int), [Trade](../skills/trade-skill.md) (Beast Keeper) (Int) +10
 
 **Talents:** [Die Hard](../talents/die-hard.md), [Fearless](../talents/fearless.md), [Hardy](../talents/hardy.md), [Melee Weapons Training](../talents/melee-weapon-training.md) (Primitive, Shock), [Natural Weapon](../traits/natural-weapons.md) (Oversized fist)
 

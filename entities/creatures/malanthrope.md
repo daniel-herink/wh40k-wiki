@@ -27,7 +27,7 @@ sources:
 
 **Wounds:** 124
 
-**Skills:** Awareness (Per) +10, Climb (S), Dodge (Ag), Psyniscience (Per) +10, Survival (Int) +10, Swim (S), Tracking (Int) +10
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +10, [Climb](../skills/climb-skill.md) (S), [Dodge](../skills/dodge-skill.md) (Ag), [Psyniscience](../skills/psyniscience-skill.md) (Per) +10, [Survival](../skills/survival-skill.md) (Int) +10, [Swim](../skills/swim-skill.md) (S), [Tracking](../skills/tracking-skill.md) (Int) +10
 
 **Talents:** [Fearless](../talents/fearless.md), [Heightened Sense](../talents/heightened-senses.md) (Hearing, Smell), [Improved Warp Sense](../talents/improved-warp-sense.md), [Psy Rating](../talents/psy-rating.md) (6), [Sprint](../talents/sprint.md), [Warp Sense](../talents/warp-sense.md)
 

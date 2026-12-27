@@ -33,7 +33,7 @@ sources:
 | Armour | — | 1 | 1 | 1 | — | — |
 | Total defence | 4 | 5 | 5 | 5 | 4 | 4 |
 
-**Skills:** Acrobatics (Ag), Dodge (Ag) +10, Medicae (Int) +10, Sleight of Hand (Ag) +10
+**Skills:** [Acrobatics](../skills/acrobatics-skill.md) (Ag), [Dodge](../skills/dodge-skill.md) (Ag) +10, [Medicae](../skills/medicae-skill.md) (Int) +10, [Sleight of Hand](../skills/sleight-of-hand-skill.md) (Ag) +10
 
 **Talents:** [Hip Shooting](../talents/hip-shooting.md)
 

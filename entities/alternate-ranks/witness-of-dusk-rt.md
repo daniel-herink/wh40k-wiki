@@ -3,7 +3,7 @@ title: "Witness of Dusk (RT)"
 slug: witness-of-dusk-rt
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt]
 tags: [alternate-rank, line-rt]
 sources:
@@ -47,24 +47,24 @@ Careers: [Astropath Transcendent](../careers/astropath-transcendent-rt.md).
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Common Lore (Rogue Traders) | 100 | Skill | — |
-| Forbidden Lore (Warp) | 100 | Skill | — |
-| Forbidden Lore (Psykers) | 100 | Skill | — |
-| Forbidden Lore (Heresy) | 100 | Skill | — |
-| Intimidate | 100 | Skill | — |
-| Literacy | 100 | Skill | — |
-| Scholastic Lore (Occult) | 100 | Skill | — |
-| Secret Tongue (Rogue Trader) | 100 | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) (Rogue Traders) | 100 | Skill | — |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Warp) | 100 | Skill | — |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Psykers) | 100 | Skill | — |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Heresy) | 100 | Skill | — |
+| [Intimidate](../skills/intimidate-skill.md) | 100 | Skill | — |
+| [Literacy](../skills/literacy-skill.md) | 100 | Skill | — |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Occult) | 100 | Skill | — |
+| [Secret Tongue](../skills/secret-tongue-skill.md) (Rogue Trader) | 100 | Skill | — |
 | [Combat Sense](../talents/combat-sense.md) | 100 | Talent | — |
 | [Foresight](../talents/foresight.md) | 100 | Talent | — |
-| Common Lore (Rogue Traders) +10 | 200 | Skill | Common Lore (Rogue Traders) |
-| Forbidden Lore (Heresy) +10 | 200 | Skill | Forbidden Lore (Heresy) |
-| Intimidate +10 | 200 | Skill | Intimidate |
+| [Common Lore](../skills/common-lore-skill.md) (Rogue Traders) +10 | 200 | Skill | Common Lore (Rogue Traders) |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Heresy) +10 | 200 | Skill | Forbidden Lore (Heresy) |
+| [Intimidate](../skills/intimidate-skill.md) +10 | 200 | Skill | Intimidate |
 | [Melee Weapon Training (Primitive)](../talents/melee-weapon-training.md) | 200 | Talent | — |
-| Common Lore (Rogue Traders) +20 | 300 | Skill | Common Lore (Rogue Traders) +10 |
-| Dodge | 300 | Skill | — |
-| Intimidate + 20 | 300 | Skill | Intimidate +10 |
-| Forbidden Lore (Heresy) +20 | 300 | Skill | Forbidden Lore (Heresy) +10 |
+| [Common Lore](../skills/common-lore-skill.md) (Rogue Traders) +20 | 300 | Skill | Common Lore (Rogue Traders) +10 |
+| [Dodge](../skills/dodge-skill.md) | 300 | Skill | — |
+| [Intimidate](../skills/intimidate-skill.md) + 20 | 300 | Skill | Intimidate +10 |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Heresy) +20 | 300 | Skill | Forbidden Lore (Heresy) +10 |
 | [Melee Weapon Training (Universal)](../talents/melee-weapon-training.md) | 300 | Talent | — |
 | [Unnatural Senses (30m) Trait](../traits/unnatural-senses.md) | 750 | Trait | — |
 | [Unnatural Perception x2 Trait](../traits/unnatural-characteristic.md) | 750 | Trait | — |

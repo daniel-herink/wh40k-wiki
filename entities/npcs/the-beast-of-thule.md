@@ -27,7 +27,7 @@ sources:
 
 **Armour:** Reinforced Chitin (All 8)
 
-**Skills:** Acrobatics (Ag), Awareness (Per) +20, Climb (S) +20, Concealment (Ag) +20, Contortionist (Ag) +10, Dodge (Ag) +20, Shadowing (Ag) +20, Silent Move (Ag) +20, Survival (Int) +20, Swim (S), Tracking (Int) +20
+**Skills:** [Acrobatics](../skills/acrobatics-skill.md) (Ag), [Awareness](../skills/awareness-skill.md) (Per) +20, [Climb](../skills/climb-skill.md) (S) +20, [Concealment](../skills/concealment-skill.md) (Ag) +20, [Contortionist](../skills/contortionist-skill.md) (Ag) +10, [Dodge](../skills/dodge-skill.md) (Ag) +20, [Shadowing](../skills/shadowing-skill.md) (Ag) +20, [Silent Move](../skills/silent-move-skill.md) (Ag) +20, [Survival](../skills/survival-skill.md) (Int) +20, [Swim](../skills/swim-skill.md) (S), [Tracking](../skills/tracking-skill.md) (Int) +20
 
 **Talents:** [Ambidextrous](../talents/ambidextrous.md), [Assassin Strike](../talents/assassin-strike.md), [Berserk Charge](../talents/berserk-charge.md), [Blind Fighting](../talents/blind-fighting.md), [Catfall](../talents/catfall.md), [Combat Master](../talents/combat-master.md), [Counter Attack](../talents/counter-attack.md), [Crushing Blow](../talents/crushing-blow.md), [Fearless](../talents/fearless.md), [Furious Assault](../talents/furious-assault.md), [Hard Target](../talents/hard-target.md), [Heightened Sense](../talents/heightened-senses.md) (Hearing, Sight, Smell, Taste, Touch), [Leap Up](../talents/leap-up.md), [Lightning Attack](../talents/lightning-attack.md), [Sprint](../talents/sprint.md), [Step Aside](../talents/step-aside.md), [Swift Attack](../talents/swift-attack.md), [True Grit](../talents/true-grit.md)
 
@@ -44,7 +44,7 @@ sources:
 
 ### Special rules
 
-**Chameleonic Scales:** The Beast of Thule is covered in chameleonic scales which shimmer and shift to match its surroundings and can make it practically invisible to the naked eye, including most other methods of visual detections such as infrared and ultraviolet scopes. Whenever it uses its Concealment Skill to hide, all Tests to detect it visually suffer a –30 penalty. In addition, the scales allow the Beast to make Concealment Tests as a half action rather than a full action and can even do so when being observed or when their is no nearby cover.
+**Chameleonic Scales:** The Beast of Thule is covered in chameleonic scales which shimmer and shift to match its surroundings and can make it practically invisible to the naked eye, including most other methods of visual detections such as infrared and ultraviolet scopes. Whenever it uses its [Concealment](../skills/concealment-skill.md) Skill to hide, all Tests to detect it visually suffer a –30 penalty. In addition, the scales allow the Beast to make Concealment Tests as a half action rather than a full action and can even do so when being observed or when their is no nearby cover.
 
 **Flesh Hooks:** The Beast of Thule has dozens of tiny hooks which it can fire from its chest to snare its prey and draw them toward it. These allow it to initiate a Grapple (see page 246 of the DEATHWATCH Core Rulebook) with a target up to 10m away. With every successful Opposed Strength Test the Beast makes as part of the Grapple Action, the target is moved 1m closer to it, plus 1m for each Degree of Success.
 
@@ -52,7 +52,7 @@ sources:
 
 **Memory Devourer:** When the Beast of Thule devours the brain of its prey, it can learn some of its memories. Once the Beast has eaten a victim’s brain, it gains access to all of the victim’s recent most distinct memories (usually the location of friendly troops or defences). If the Beast of Thule wishes to learn something very specific from the victim, such as an old memory or one the victim does not remember well, it must make an Easy (+20) Intelligence Test.
 
-**Peerless Reflexes:** The total number of attacks the Beast of Thule can avoid in a Round—with any combination of Dodge or Parry Tests—is equal to its Agility Bonus. Note that the Beast of Thule may still only make one attempt— either Dodge or Parry, not both—against each attack.
+**Peerless Reflexes:** The total number of attacks the Beast of Thule can avoid in a Round—with any combination of [Dodge](../skills/dodge-skill.md) or [Parry](../skills/parry-skill.md) Tests—is equal to its Agility Bonus. Note that the Beast of Thule may still only make one attempt— either Dodge or Parry, not both—against each attack.
 
 _Source: DW Ark of Lost Souls, p. 140_
 

@@ -33,7 +33,7 @@ sources:
 | Armour | 4 | 4 | 4 | 5 | 4 | 4 |
 | Total defence | 7 | 7 | 7 | 8 | 7 | 7 |
 
-**Skills:** Athletics (S), Charm (Fel) +20, Command (Fel) +10, Commerce (Int) +10, Deceive (Fel) +10, Navigate (Surface) (Int) +20, Parry (WS) +20
+**Skills:** [Athletics](../skills/athletics-skill.md) (S), [Charm](../skills/charm-skill.md) (Fel) +20, [Command](../skills/command-skill.md) (Fel) +10, [Commerce](../skills/commerce-skill.md) (Int) +10, [Deceive](../skills/deceive-skill.md) (Fel) +10, [Navigate](../skills/navigate-skill.md) (Surface) (Int) +20, [Parry](../skills/parry-skill.md) (WS) +20
 
 **Talents:** [Combat Master](../talents/combat-master.md), [Jaded](../talents/jaded.md), [Quick Draw](../talents/quick-draw.md), [Rapid Reload](../talents/rapid-reload.md)
 

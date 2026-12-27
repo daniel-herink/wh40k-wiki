@@ -25,7 +25,7 @@ sources:
 
 **Wounds:** 40
 
-**Skills:** Awareness (Per), Climb (S), Command (Fel) +10, Dodge (Ag) +10, Intimidate (S) +20, Literacy (Int), Lore: Forbidden (Daemonology, Psykers, Warp) (Int), Psyniscience (Per) +10, Scrutiny (Per), Speak Language (Low Gothic) (Int), Survival (Int), Swim (S), Tracking (Int) +10
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Climb](../skills/climb-skill.md) (S), [Command](../skills/command-skill.md) (Fel) +10, [Dodge](../skills/dodge-skill.md) (Ag) +10, [Intimidate](../skills/intimidate-skill.md) (S) +20, [Literacy](../skills/literacy-skill.md) (Int), [Lore: Forbidden](../skills/forbidden-lore-skill.md) (Daemonology, Psykers, Warp) (Int), [Psyniscience](../skills/psyniscience-skill.md) (Per) +10, [Scrutiny](../skills/scrutiny-skill.md) (Per), [Speak Language](../skills/speak-language-skill.md) (Low Gothic) (Int), [Survival](../skills/survival-skill.md) (Int), [Swim](../skills/swim-skill.md) (S), [Tracking](../skills/tracking-skill.md) (Int) +10
 
 **Talents:** [Astartes Weapon Training](../talents/astartes-weapon-training.md), [Bolter Drill](../talents/bolter-drill.md), [Die Hard](../talents/die-hard.md), [Fearless](../talents/fearless.md), [Hatred](../talents/hatred.md) (Loyalist Space Marines), [Heightened Senses](../talents/heightened-senses.md) (All), [Jaded](../talents/jaded.md), [Preternatural Speed](../talents/preternatural-speed.md), [Quick Draw](../talents/quick-draw.md), [Rapid Reload](../talents/rapid-reload.md), [Swift Attack](../talents/swift-attack.md), [True Grit](../talents/true-grit.md)
 

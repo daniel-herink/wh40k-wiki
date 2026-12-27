@@ -3,7 +3,7 @@ title: "Cuyavale Drakon"
 slug: cuyavale-drakon
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [ow]
 tags: [creature, beasts-and-monsters, line-ow]
 sources:
@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 10
 
-**Skills:** Acrobatics (Ag), Athletics (S), Awareness (Per) +10, Dodge (Ag) +10, Stealth (Ag)
+**Skills:** [Acrobatics](../skills/acrobatics-skill.md) (Ag), [Athletics](../skills/athletics-skill.md) (S), [Awareness](../skills/awareness-skill.md) (Per) +10, [Dodge](../skills/dodge-skill.md) (Ag) +10, [Stealth](../skills/stealth-skill.md) (Ag)
 
 **Talents:** [Berserk Charge](../talents/berserk-charge.md), [Fearless](../talents/fearless.md), [Heightened Sense](../talents/heightened-senses.md) (Vision), [Nerves of Steel](../talents/nerves-of-steel.md)
 

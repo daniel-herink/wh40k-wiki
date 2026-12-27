@@ -26,7 +26,7 @@ sources:
 
 **Armour:** Machine Chassis (All 5, Horde 5)
 
-**Skills:** Acrobatics (Ag), Concealment (Ag) +20, Awareness (Per) +10, Dodge (Ag), Search (Per), Tech-Use (Int) +20
+**Skills:** [Acrobatics](../skills/acrobatics-skill.md) (Ag), [Concealment](../skills/concealment-skill.md) (Ag) +20, [Awareness](../skills/awareness-skill.md) (Per) +10, [Dodge](../skills/dodge-skill.md) (Ag), [Search](../skills/search-skill.md) (Per), [Tech-Use](../skills/tech-use-skill.md) (Int) +20
 
 **Talents:** [Fearless](../talents/fearless.md)
 
@@ -44,7 +44,7 @@ sources:
 
 **Horde:** Exploratory Drones can be used as a Horde (see the Horde rules on page 359 of the DEATHWATCH Core Rulebook). A Horde of Exploratory Drones has the Fire Drill Trait.
 
-**Seeker Protocol:** Exploratory Drones are programmed to locate targets, threats, and obstacles and observe until instructed otherwise, concealing themselves swiftly before powering down their engines to avoid detection. An Exploratory Drone may attempt a Concealment Test as a Half Action with no penalty or as a Reaction with a –10 penalty. In both cases, the drone moves up to 6m in any direction to hide, clamps itself to a suitable surface, and remains motionless until discovered or commanded otherwise.
+**Seeker Protocol:** Exploratory Drones are programmed to locate targets, threats, and obstacles and observe until instructed otherwise, concealing themselves swiftly before powering down their engines to avoid detection. An Exploratory Drone may attempt a [Concealment](../skills/concealment-skill.md) Test as a Half Action with no penalty or as a Reaction with a –10 penalty. In both cases, the drone moves up to 6m in any direction to hide, clamps itself to a suitable surface, and remains motionless until discovered or commanded otherwise.
 
 _Source: DW Ark of Lost Souls, p. 124_
 

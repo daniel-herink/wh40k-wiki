@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 30
 
-**Skills:** Awareness (Per), Climb (S), Dodge (Ag), Intimidate (S) +10
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Climb](../skills/climb-skill.md) (S), [Dodge](../skills/dodge-skill.md) (Ag), [Intimidate](../skills/intimidate-skill.md) (S) +10
 
 **Talents:** [Battle Rage](../talents/battle-rage.md), [Berserk Charge](../talents/berserk-charge.md), Command (Fel), [Crushing Blow](../talents/crushing-blow.md), [Fearless](../talents/fearless.md), [Furious Assault](../talents/furious-assault.md), [Iron Jaw](../talents/iron-jaw.md), [Lightning Attack](../talents/lightning-attack.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Primitive, Chain), [Resistance](../talents/resistance.md) (Heat), [Swift Attack](../talents/swift-attack.md)
 

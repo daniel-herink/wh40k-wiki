@@ -25,7 +25,7 @@ sources:
 
 **Wounds:** 25
 
-**Skills:** Acrobatics (Ag), Awareness (Per) +10, Climb (Str), Concealment (Ag) +20, Evaluate (Per) +10, Search (Per) +10, Silent Move (Ag) +20, Trade (Reclaimator) +20
+**Skills:** [Acrobatics](../skills/acrobatics-skill.md) (Ag), [Awareness](../skills/awareness-skill.md) (Per) +10, [Climb](../skills/climb-skill.md) (Str), [Concealment](../skills/concealment-skill.md) (Ag) +20, [Evaluate](../skills/evaluate-skill.md) (Per) +10, [Search](../skills/search-skill.md) (Per) +10, [Silent Move](../skills/silent-move-skill.md) (Ag) +20, [Trade](../skills/trade-skill.md) (Reclaimator) +20
 
 **Talents:** [Binary Chatter](../talents/binary-chatter.md), [Concealed Cavity](../talents/concealed-cavity.md), [Electrical Succour](../talents/electrical-succour.md), [Ferric Lure](../talents/ferric-lure.md), [Ferric Summons](../talents/ferric-summons.md), [Feedback Screech](../talents/feedback-screech.md), [Hoverer](../traits/hoverer.md) (5), [Independent Targeting](../talents/independent-targeting.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Universal), [Talented](../talents/talented.md) (Trade: Reclaimator), [Two-Weapon wielder](../talents/two-weapon-wielder.md) (Ballistic, Melee)
 
@@ -43,7 +43,7 @@ sources:
 | Plasma Cutters | 10m | S/2/– | 1d10+8 E | 8 | N/A | N/A | [Volatile](../qualities/volatile-quality.md) |
 | [Techxorcism Cannon](../weapons/techxorcism-cannon.md) | 60m | S/–/– | 2d10+6 E | Special | — | — | [Haywire](../qualities/haywire-quality.md)(1), [Recharge](../qualities/recharge-quality.md), [Shocking](../qualities/shocking-quality.md), Special |
 
-_A Redemption Servitor uses its Perception rather than its Intelligence on the Evaluate Skill._
+_A Redemption Servitor uses its Perception rather than its Intelligence on the [Evaluate](../skills/evaluate-skill.md) Skill._
 
 _The Techxorcism Cannon ignores all armour. If a target hit by this weapon has any cybernetics, his Toughness Test against the [Shocking](../qualities/shocking-quality.md) Quality is at a –20 penalty._
 

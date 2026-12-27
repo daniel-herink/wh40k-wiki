@@ -30,7 +30,7 @@ sources:
 
 **Total TB:** 11
 
-**Skills:** Awareness (Per), Charm (Fel) +20, Command (Fel) +10, Commerce (Int), Common Lore (All) (Int) +10, Deceive (Fel) +30, Dodge (Ag), Forbidden Lore (All) (Int) +10, Inquiry (Fel) +10, Logic (Int) +10, Linguistics (WP) +30, Psyniscience (Per) +10, Scholastic Lore (All) (Int) +10, Scrutiny (Per) +10
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Charm](../skills/charm-skill.md) (Fel) +20, [Command](../skills/command-skill.md) (Fel) +10, [Commerce](../skills/commerce-skill.md) (Int), [Common Lore](../skills/common-lore-skill.md) (All) (Int) +10, [Deceive](../skills/deceive-skill.md) (Fel) +30, [Dodge](../skills/dodge-skill.md) (Ag), [Forbidden Lore](../skills/forbidden-lore-skill.md) (All) (Int) +10, [Inquiry](../skills/inquiry-skill.md) (Fel) +10, [Logic](../skills/logic-skill.md) (Int) +10, [Linguistics](../skills/linguistics-skill.md) (WP) +30, [Psyniscience](../skills/psyniscience-skill.md) (Per) +10, [Scholastic Lore](../skills/scholastic-lore-skill.md) (All) (Int) +10, [Scrutiny](../skills/scrutiny-skill.md) (Per) +10
 
 **Talents:** [Psy Rating](../talents/psy-rating.md) 6, [Mimic](../talents/mimic.md), [Radiant Presence](../talents/radiant-presence.md), [Resistance](../talents/resistance.md) (Psychic Powers), [Strong Minded](../talents/strong-minded.md), [Sacrifice](../talents/sacrifice.md), [Warp Sense](../talents/warp-sense.md), [Warp Conduit](../talents/warp-conduit.md), [Bastion of Iron Will](../talents/bastion-of-iron-will.md), [Favoured by the Warp](../talents/favoured-by-the-warp.md), [Warp Lock](../talents/warp-lock.md)
 

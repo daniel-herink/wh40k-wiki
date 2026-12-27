@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 3
 
-**Skills:** Athletics (S), Awareness (Per) +10, Command (Fel), Common Lore (Imperium), Dodge (Ag), Linguistics (Low Gothic) (Int), Navigate (Surface) (Int), Stealth (Ag)
+**Skills:** [Athletics](../skills/athletics-skill.md) (S), [Awareness](../skills/awareness-skill.md) (Per) +10, [Command](../skills/command-skill.md) (Fel), [Common Lore](../skills/common-lore-skill.md) (Imperium), [Dodge](../skills/dodge-skill.md) (Ag), [Linguistics](../skills/linguistics-skill.md) (Low Gothic) (Int), [Navigate](../skills/navigate-skill.md) (Surface) (Int), [Stealth](../skills/stealth-skill.md) (Ag)
 
 **Talents:** [Lightning Reflexes](../talents/lightning-reflexes.md), [Rapid Reaction](../talents/rapid-reaction.md), [Rapid Reload](../talents/rapid-reload.md), [Sidearm](../talents/sidearm.md), [Takedown](../talents/takedown.md), [Two-Weapon Wielder](../talents/two-weapon-wielder.md) (Melee, Ranged)
 

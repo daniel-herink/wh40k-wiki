@@ -101,7 +101,7 @@ Rank 9, 13,000–16,999 xp.
 | [Peer (Underworld)](../talents/peer.md) | 700 | Influence Talent | Fel 30 |
 | [Acolyte Network](../talents/acolyte-network.md) | 700 | Influence Talent | — |
 | [Unnatural Willpower (x2)](../traits/unnatural-characteristic.md) | 1000 | Trait | — |
-| Secret Tongue (Throne Agent) | 500 | Skill | — |
+| [Secret Tongue](../skills/secret-tongue-skill.md) (Throne Agent) | 500 | Skill | — |
 
 ### Rank 10
 

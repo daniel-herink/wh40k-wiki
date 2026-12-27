@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 15
 
-**Skills:** Awareness (Per) +10
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +10
 
 **Talents:** [Basic Weapon Training](../talents/basic-weapon-training.md) (Universal), [Berserk Charge](../talents/berserk-charge.md), Flame Weapon Traning (Universal), [Heavy Weapon Training](../talents/heavy-weapon-training.md) (Bolt, Launcher, Melta, Plasma), [Melee Weapon Training](../talents/melee-weapon-training.md) (Universal), [Two-Weapon Wielder](../talents/two-weapon-wielder.md)
 

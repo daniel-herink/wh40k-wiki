@@ -3,7 +3,7 @@ title: "Deathwatch Epistolary (DW)"
 slug: deathwatch-epistolary-dw
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dw]
 tags: [advanced-speciality, line-dw]
 sources:
@@ -28,7 +28,7 @@ Space Marine Chapters rigorously screen all their potential recruits for signs o
 
 **Cost:** 2000 xp
 
-**Cost:** 1500 xp Action: Half Opposed: Yes Range: 5 metre radius x PR Sustained: No Description: By reading the moods and surface thoughts of nearby aliens the Librarian can anticipate their actions and gain insight into their intentions. The Librarian chooses a number of xenos in range, equal to or less than his PR, to be affected by this power. Each affected alien must then make an Opposed Willpower Test with the Librarian to hide their thoughts from him. Those that fail suffer a –5 x PR penalty to Dodge and Parry Tests against the Librarian in the following Turn. In addition, the GM can provide the player with some limited insight into the affected aliens’ actions on the following Turn such as where they intend to move, which weapons they are going to use or if they are planning on attacking or retreating.
+**Cost:** 1500 xp Action: Half Opposed: Yes Range: 5 metre radius x PR Sustained: No Description: By reading the moods and surface thoughts of nearby aliens the Librarian can anticipate their actions and gain insight into their intentions. The Librarian chooses a number of xenos in range, equal to or less than his PR, to be affected by this power. Each affected alien must then make an Opposed Willpower Test with the Librarian to hide their thoughts from him. Those that fail suffer a –5 x PR penalty to [Dodge](../skills/dodge-skill.md) and [Parry](../skills/parry-skill.md) Tests against the Librarian in the following Turn. In addition, the GM can provide the player with some limited insight into the affected aliens’ actions on the following Turn such as where they intend to move, which weapons they are going to use or if they are planning on attacking or retreating.
 
 **Cost:** 1500 xp Action: Half Opposed: No Range: 5 metre radius x PR Sustained: Yes Description: This power has two primary functions, one that helps the Kill-team work together and one that aids the Librarian’s efforts at building goodwill with other Space Marines. The Epistolary focuses his mind upon the links between himself and his fellow Battle-Brothers in the Kill-team, inspiring them with scenes of victory and shared peril. When this power is activated, the Kill-team may enter Squad Mode at no penalty and without requiring a Cohesion roll. The Killteam regains 1 point of Cohesion per degree of success on the Focus Power Test if it had suffered any Cohesion Damage, and the Librarian may treat the other members of his Kill-team as if they were part of his Chapter for Squad Mode Abilities. Alternatively, the Librarian may also use this power to subtly support the weight of his arguments in council or when influencing other Adeptus Astartes Chapters. A successful use of this power increases the Librarian’s Fellowship by +5 for every degree of success on his Focus Power Test. However, the use of this ability does not function against a Space Marine with the Hatred (Psykers) Talent, and certain Chapters with prejudices against psykers (such as the Black Templars) may find the use of this power as an insult rather than an attempt at diplomacy.
 
@@ -62,13 +62,13 @@ The following two new psychic powers are only available to Battle-Brothers who h
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Command | 400 | Skill | — |
-| Lore: Forbidden (Xenos) | 400 | Skill | — |
-| Lore: Forbidden (Xenos) +10 | 400 | Skill | Lore: Forbidden (Xenos) |
-| Lore: Forbidden (Xenos) +20 | 400 | Skill | Lore: Forbidden (Xenos) +10 |
-| Lore: Forbidden (Mutants) | 400 | Skill | — |
-| Lore: Forbidden (Mutants) +10 | 400 | Skill | Lore: Forbidden (Mutants) |
-| Lore: Forbidden (Mutants) +20 | 400 | Skill | Lore: Forbidden (Mutants) +10 |
-| Lore: Forbidden (Black Library) | 800 | Skill | — |
+| [Command](../skills/command-skill.md) | 400 | Skill | — |
+| [Lore: Forbidden](../skills/forbidden-lore-skill.md) (Xenos) | 400 | Skill | — |
+| [Lore: Forbidden](../skills/forbidden-lore-skill.md) (Xenos) +10 | 400 | Skill | Lore: Forbidden (Xenos) |
+| [Lore: Forbidden](../skills/forbidden-lore-skill.md) (Xenos) +20 | 400 | Skill | Lore: Forbidden (Xenos) +10 |
+| [Lore: Forbidden](../skills/forbidden-lore-skill.md) (Mutants) | 400 | Skill | — |
+| [Lore: Forbidden](../skills/forbidden-lore-skill.md) (Mutants) +10 | 400 | Skill | Lore: Forbidden (Mutants) |
+| [Lore: Forbidden](../skills/forbidden-lore-skill.md) (Mutants) +20 | 400 | Skill | Lore: Forbidden (Mutants) +10 |
+| [Lore: Forbidden](../skills/forbidden-lore-skill.md) (Black Library) | 800 | Skill | — |
 
 _Source: DW Rites of Battle, p. 115, 116, 117_

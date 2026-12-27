@@ -40,7 +40,7 @@ Same text in: RT Core Rulebook, p. 118; DW Core Rulebook, p. 145.
 
 ### Black Crusade
 
-Heavy and difficult to ready after an attack, these kinds of weapons impose a –10 penalty to any Parry Skill Tests when wielding this weapon. Unbalanced weapons cannot be used to make Lightning Attacks.
+Heavy and difficult to ready after an attack, these kinds of weapons impose a –10 penalty to any [Parry](../skills/parry-skill.md) Skill Tests when wielding this weapon. Unbalanced weapons cannot be used to make Lightning Attacks.
 
 _Source: BC Core Rulebook, p. 153_
 

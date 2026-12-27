@@ -38,7 +38,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Wounds:** 15
 
-**Skills:** Awareness (Per) +10, Common Lore (Imperium) (Int), Concealment (Ag), Dodge (Ag), Drive (Ground Vehicle) (Ag), Inquiry (Fel), Interrogation (WP), Intimidate (S) +10, Medicae (Int), Security (Ag), Shadowing (Ag), Silent Move (Ag), Speak Language (Low Gothic) (Int), Tracking (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +10, [Common Lore](../skills/common-lore-skill.md) (Imperium) (Int), [Concealment](../skills/concealment-skill.md) (Ag), [Dodge](../skills/dodge-skill.md) (Ag), [Drive](../skills/drive-skill.md) (Ground Vehicle) (Ag), [Inquiry](../skills/inquiry-skill.md) (Fel), [Interrogation](../skills/interrogation-skill.md) (WP), [Intimidate](../skills/intimidate-skill.md) (S) +10, [Medicae](../skills/medicae-skill.md) (Int), [Security](../skills/security-skill.md) (Ag), [Shadowing](../skills/shadowing-skill.md) (Ag), [Silent Move](../skills/silent-move-skill.md) (Ag), [Speak Language](../skills/speak-language-skill.md) (Low Gothic) (Int), [Tracking](../skills/tracking-skill.md) (Int)
 
 **Talents:** [Basic Weapon Training](../talents/basic-weapon-training.md) (Las, SP), [Disarm](../talents/disarm.md), [Heavy Weapon Training](../talents/heavy-weapon-training.md) (Launcher, SP), [Hip Shooting](../talents/hip-shooting.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Chain, Primitive, Shock), [Nerves of Steel](../talents/nerves-of-steel.md), [Pistol Training](../talents/pistol-training.md) (Bolt, Las, SP), [Rapid Reaction](../talents/rapid-reaction.md)
 
@@ -78,7 +78,7 @@ _Source: DH1 Core Rulebook, p. 337–338_
 
 **Total TB:** 4
 
-**Skills:** Awareness (Per) +10, Common Lore (Imperium) (Int), Concealment (Ag), Dodge (Ag)+20, Drive (Ground Vehicle) (Ag), Inquiry (Fel), Interrogation (WP), Intimidate (S) +10, Medicae (Int), Parry (WS) +20, Security (Ag), Shadowing (Ag), Silent Move (Ag), Speak Language (Low Gothic) (Int), Tracking (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +10, [Common Lore](../skills/common-lore-skill.md) (Imperium) (Int), [Concealment](../skills/concealment-skill.md) (Ag), [Dodge](../skills/dodge-skill.md) (Ag)+20, [Drive](../skills/drive-skill.md) (Ground Vehicle) (Ag), [Inquiry](../skills/inquiry-skill.md) (Fel), [Interrogation](../skills/interrogation-skill.md) (WP), [Intimidate](../skills/intimidate-skill.md) (S) +10, [Medicae](../skills/medicae-skill.md) (Int), [Parry](../skills/parry-skill.md) (WS) +20, [Security](../skills/security-skill.md) (Ag), [Shadowing](../skills/shadowing-skill.md) (Ag), [Silent Move](../skills/silent-move-skill.md) (Ag), [Speak Language](../skills/speak-language-skill.md) (Low Gothic) (Int), [Tracking](../skills/tracking-skill.md) (Int)
 
 **Talents:** [Deadeye Shot](../talents/deadeye-shot.md), [Disarm](../talents/disarm.md), [Hip Shooting](../talents/hip-shooting.md), [Quick Draw](../talents/quick-draw.md), [Marksman](../talents/marksman.md), [Nerves of Steel](../talents/nerves-of-steel.md), [Rapid Reaction](../talents/rapid-reaction.md), [Sharpshooter](../talents/sharpshooter.md), [Swift Attack](../talents/swift-attack.md), [Takedown](../talents/takedown.md), [Unarmed Warrior](../talents/unarmed-warrior.md)
 

@@ -3,7 +3,7 @@ title: "Unquenched"
 slug: unquenched
 type: creature
 created: 2026-12-24
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [rt]
 tags: [creature, beasts-and-monsters, line-rt]
 sources:
@@ -29,7 +29,7 @@ sources:
 
 **Total TB:** 6
 
-**Skills:** Awareness (Per), Concealment (Ag), Silent Move (Ag)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Concealment](../skills/concealment-skill.md) (Ag), [Silent Move](../skills/silent-move-skill.md) (Ag)
 
 **Talents:** None
 

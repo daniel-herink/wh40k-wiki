@@ -25,7 +25,7 @@ sources:
 
 **Wounds:** 11
 
-**Skills:** Awareness (Per), Dodge (Ag), Silent Move (Ag), Swim (+10)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Dodge](../skills/dodge-skill.md) (Ag), [Silent Move](../skills/silent-move-skill.md) (Ag), [Swim](../skills/swim-skill.md) (+10)
 
 **Talents:** [Heightened Senses](../talents/heightened-senses.md) (Hearing), [Resistance](../talents/resistance.md) (Poisons)
 

@@ -3,7 +3,7 @@ title: "Pyroclast (DH1)"
 slug: pyroclast-dh1
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh1]
 tags: [alternate-rank, line-dh1]
 sources:
@@ -39,12 +39,12 @@ Talents and traits introduced here: [Blessed Flame](../talents/blessed-flame.md)
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Common Lore (Imperial Creed) | 100 | Skill | — |
-| Demolition +10 | 100 | Skill | Demolition |
+| [Common Lore](../skills/common-lore-skill.md) (Imperial Creed) | 100 | Skill | — |
+| [Demolition](../skills/demolition-skill.md) +10 | 100 | Skill | Demolition |
 | [Bulging Biceps](../talents/bulging-biceps.md) | 100 | Talent | S 45 |
 | [True Grit](../talents/true-grit.md) | 100 | Talent | T 40 |
-| Common Lore (Imperial Creed) +10 | 200 | Skill | Common Lore (Imperial Creed) |
-| Intimidate +20 | 200 | Skill | Intimidate +10 |
+| [Common Lore](../skills/common-lore-skill.md) (Imperial Creed) +10 | 200 | Skill | Common Lore (Imperial Creed) |
+| [Intimidate](../skills/intimidate-skill.md) +20 | 200 | Skill | Intimidate +10 |
 | [Armour of Contempt](../talents/armour-of-contempt.md) | 200 | Talent | WP 40 |
 | [Cleanse and Purify](../talents/cleanse-and-purify.md) | 200 | Talent | Basic Weapon Training (Flame) |
 | [Hatred (Daemons)](../talents/hatred.md) | 200 | Talent | — |

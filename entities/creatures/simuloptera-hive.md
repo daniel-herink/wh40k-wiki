@@ -3,7 +3,7 @@ title: "Simuloptera Hive"
 slug: simuloptera-hive
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [creature, beasts-and-monsters, line-dw]
 sources:
@@ -25,7 +25,7 @@ sources:
 
 **Wounds:** 50
 
-**Skills:** Awareness (Per), Contortionist (Ag), Deceive (Fel) +20, Silent Move (Ag) +10, Tech-Use (Int) +20
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Contortionist](../skills/contortionist-skill.md) (Ag), [Deceive](../skills/deceive-skill.md) (Fel) +20, [Silent Move](../skills/silent-move-skill.md) (Ag) +10, [Tech-Use](../skills/tech-use-skill.md) (Int) +20
 
 **Talents:** [Combat Master](../talents/combat-master.md), [Concealed Cavity](../talents/concealed-cavity.md), [Fearless](../talents/fearless.md), [Independent Targeting](../talents/independent-targeting.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Universal), Ranged Weapon Training (Universal)
 

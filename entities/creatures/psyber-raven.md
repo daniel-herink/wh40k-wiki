@@ -25,7 +25,7 @@ sources:
 
 **Wounds:** 5
 
-**Skills:** Awareness (Per)+20, Concealment (Ag) +10, Dodge (Ag)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per)+20, [Concealment](../skills/concealment-skill.md) (Ag) +10, [Dodge](../skills/dodge-skill.md) (Ag)
 
 **Talents:** [Fearless](../talents/fearless.md), [Swift Attack](../talents/swift-attack.md)
 

@@ -45,7 +45,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Wounds:** 11
 
-**Skills:** Awareness (Per), Psyniscience (Per)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Psyniscience](../skills/psyniscience-skill.md) (Per)
 
 **Talents:** None
 
@@ -101,7 +101,7 @@ _Source: DH1 Creatures Anathema, p. 118–119_
 
 **Wounds:** 20
 
-**Skills:** Awareness (Per), Psyniscience (Per)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Psyniscience](../skills/psyniscience-skill.md) (Per)
 
 **Talents:** [Psy Rating](../talents/psy-rating.md) (3)
 
@@ -147,7 +147,7 @@ _Source: DH1 Apostasy Gambit 3: The Chaos Commandment, p. 67_
 
 **Armour:** None
 
-**Skills:** Awareness (Per), Psyniscience (Per)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Psyniscience](../skills/psyniscience-skill.md) (Per)
 
 **Talents:** [Psy Rating](../talents/psy-rating.md) (3)
 
@@ -189,7 +189,7 @@ _Source: DW Rising Tempest, p. 138_
 
 **Armour:** None
 
-**Skills:** Awareness (Per), Dodge (Ag), Psyniscience (Per), Speak Language (High Gothic, Unholy Tongue) (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Dodge](../skills/dodge-skill.md) (Ag), [Psyniscience](../skills/psyniscience-skill.md) (Per), [Speak Language](../skills/speak-language-skill.md) (High Gothic, Unholy Tongue) (Int)
 
 **Talents:** [Strong Minded](../talents/strong-minded.md), [Warp Sense](../talents/warp-sense.md)
 
@@ -234,7 +234,7 @@ _Source: DW The Emperor's Chosen, p. 141_
 
 **Total TB:** 9
 
-**Skills:** Awareness (Per), Dodge (Ag), Psyniscience (Per), Speak Language (Any one)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Dodge](../skills/dodge-skill.md) (Ag), [Psyniscience](../skills/psyniscience-skill.md) (Per), [Speak Language](../skills/speak-language-skill.md) (Any one)
 
 **Talents:** [Warp Sense](../talents/warp-sense.md), [Strong Minded](../talents/strong-minded.md)
 
@@ -284,7 +284,7 @@ _Source: BC Tome of Fate, p. 105_
 | Armour | 1 | 2 | 2 | 4 | 2 | 2 |
 | Total defence | 9 | 10 | 10 | 12 | 10 | 10 |
 
-**Skills:** Awareness (Per), Psyniscience (Per)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Psyniscience](../skills/psyniscience-skill.md) (Per)
 
 **Talents:** None
 

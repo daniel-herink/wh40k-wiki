@@ -37,7 +37,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Wounds:** 11
 
-**Skills:** Acrobatics (Ag), Awareness +10 (Per), Climb (S), Concealment +20 (Ag), Deceive (Fel), Disguise (Fel), Dodge (Ag), Forbidden Lore (Xenos) (Int), Inquiry (Fel), Navigation (Surface) (Int), Scrutiny (Per), Search (Per), Security (Ag), Shadowing (Ag) +10, Silent Move +20 (Ag), Speak Language (Eldar, Low Gothic, High Gothic), Survival +20 (Int), Tracking +20 (Int)
+**Skills:** [Acrobatics](../skills/acrobatics-skill.md) (Ag), [Awareness](../skills/awareness-skill.md) +10 (Per), [Climb](../skills/climb-skill.md) (S), [Concealment](../skills/concealment-skill.md) +20 (Ag), [Deceive](../skills/deceive-skill.md) (Fel), [Disguise](../skills/disguise-skill.md) (Fel), [Dodge](../skills/dodge-skill.md) (Ag), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Xenos) (Int), [Inquiry](../skills/inquiry-skill.md) (Fel), [Navigation](../skills/navigation-skill.md) (Surface) (Int), [Scrutiny](../skills/scrutiny-skill.md) (Per), [Search](../skills/search-skill.md) (Per), [Security](../skills/security-skill.md) (Ag), [Shadowing](../skills/shadowing-skill.md) (Ag) +10, [Silent Move](../skills/silent-move-skill.md) +20 (Ag), [Speak Language](../skills/speak-language-skill.md) (Eldar, Low Gothic, High Gothic), [Survival](../skills/survival-skill.md) +20 (Int), [Tracking](../skills/tracking-skill.md) +20 (Int)
 
 **Talents:** [Arms Master](../talents/arms-master.md), [Basic Weapon Training](../talents/basic-weapon-training.md) (Las, Primitive), [Catfall](../talents/catfall.md), [Crack Shot](../talents/crack-shot.md), [Deadeye Shot](../talents/deadeye-shot.md), [Exotic Weapons Training](../talents/exotic-weapon-training.md) (Shuriken Pistol, Ranger Long Rifle), [Foresight](../talents/foresight.md), [Heightened Senses](../talents/heightened-senses.md) (Sight, Hearing), [Jaded](../talents/jaded.md), [Leap Up](../talents/leap-up.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Primitive), [Marksman](../talents/marksman.md), [Pistol Weapon Training](../talents/pistol-weapon-training.md) (Las), [Rapid Reaction](../talents/rapid-reaction.md), [Sprint](../talents/sprint.md)
 
@@ -95,7 +95,7 @@ _Source: DH1 Creatures Anathema, p. 81–82_
 
 **Armour:** 4 on all locations, total defence 7
 
-**Skills:** Acrobatics (Ag) +10, Awareness (Per) +10, Dodge (Ag) +10, Stealth (Ag) +30, Survival (Per) +10
+**Skills:** [Acrobatics](../skills/acrobatics-skill.md) (Ag) +10, [Awareness](../skills/awareness-skill.md) (Per) +10, [Dodge](../skills/dodge-skill.md) (Ag) +10, [Stealth](../skills/stealth-skill.md) (Ag) +30, [Survival](../skills/survival-skill.md) (Per) +10
 
 **Talents:** [Marksman](../talents/marksman.md)
 
@@ -109,7 +109,7 @@ _Source: DH1 Creatures Anathema, p. 81–82_
 
 #### Special rules
 
-**Living Ghost:** The Ranger scores two extra degrees of success on successful Stealth tests.
+**Living Ghost:** The Ranger scores two extra degrees of success on successful [Stealth](../skills/stealth-skill.md) tests.
 
 _Source: DH2 Core Rulebook, p. 414_
 

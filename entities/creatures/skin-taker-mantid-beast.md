@@ -25,7 +25,7 @@ sources:
 
 **Wounds:** 15
 
-**Skills:** Acrobatics (Ag) +10, Awareness (Per), Climb (S) +20, Concealment (Ag) +20, Shadowing (Ag), Silent Move (Ag), Tracking (Int) +10
+**Skills:** [Acrobatics](../skills/acrobatics-skill.md) (Ag) +10, [Awareness](../skills/awareness-skill.md) (Per), [Climb](../skills/climb-skill.md) (S) +20, [Concealment](../skills/concealment-skill.md) (Ag) +20, [Shadowing](../skills/shadowing-skill.md) (Ag), [Silent Move](../skills/silent-move-skill.md) (Ag), [Tracking](../skills/tracking-skill.md) (Int) +10
 
 **Talents:** [Ambidextrous](../talents/ambidextrous.md), [Assassins Strike](../talents/assassin-strike.md), [Catfall](../talents/catfall.md), [Lightning Attack](../talents/lightning-attack.md), [Swift Attack](../talents/swift-attack.md)
 
@@ -43,7 +43,7 @@ _Includes Strength Bonus._
 
 ### Special rules
 
-**Chameleon:** The Skin Taker is virtually invisible, usually appearing as little more than a hole in the fabric of reality. All Awareness Tests to discover a Skin Taker suffer a –30 penalty.
+**Chameleon:** The Skin Taker is virtually invisible, usually appearing as little more than a hole in the fabric of reality. All [Awareness](../skills/awareness-skill.md) Tests to discover a Skin Taker suffer a –30 penalty.
 
 _Source: DH1 Creatures Anathema, p. 66_
 

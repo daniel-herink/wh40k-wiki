@@ -25,7 +25,7 @@ sources:
 
 **Wounds:** 26
 
-**Skills:** Awareness (Per), Climb (S), Command (Fel), Concealment (Ag), Dodge (Ag) +20, Intimidate (S) +10, Scrutiny (Per) +20, Silent Move (Ag), Survival (Int) +10, Swim (S), Tracking (Int), Wrangling (Int) +10
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Climb](../skills/climb-skill.md) (S), [Command](../skills/command-skill.md) (Fel), [Concealment](../skills/concealment-skill.md) (Ag), [Dodge](../skills/dodge-skill.md) (Ag) +20, [Intimidate](../skills/intimidate-skill.md) (S) +10, [Scrutiny](../skills/scrutiny-skill.md) (Per) +20, [Silent Move](../skills/silent-move-skill.md) (Ag), [Survival](../skills/survival-skill.md) (Int) +10, [Swim](../skills/swim-skill.md) (S), [Tracking](../skills/tracking-skill.md) (Int), [Wrangling](../skills/wrangling-skill.md) (Int) +10
 
 **Talents:** [Basic Weapon Training](../talents/basic-weapon-training.md) (Primitive), [Counter Attack](../talents/counter-attack.md), [Crushing Blow](../talents/crushing-blow.md), [Lightning Attack](../talents/lightning-attack.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Primitive), [Swift Attack](../talents/swift-attack.md), [Wall of Steel](../talents/wall-of-steel.md)
 

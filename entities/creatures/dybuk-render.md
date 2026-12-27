@@ -25,7 +25,7 @@ sources:
 
 **Wounds:** 19
 
-**Skills:** Awareness (Per), Climb (Ag) +30, Silent Move (Ag) +10, Swim (S), Tracking (Int) +10
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Climb](../skills/climb-skill.md) (Ag) +30, [Silent Move](../skills/silent-move-skill.md) (Ag) +10, [Swim](../skills/swim-skill.md) (S), [Tracking](../skills/tracking-skill.md) (Int) +10
 
 **Traits:** [Bestial](../traits/bestial.md), [Daemonic](../traits/daemonic.md) (TB 10), [Fear](../traits/fear.md) 2, [From Beyond](../traits/from-beyond.md), [Improved Natural Weapons.](../traits/improved-natural-weapons.md), [Unnatural Speed](../traits/unnatural-speed.md), [Unnatural Strength](../traits/unnatural-characteristic.md) (x2)
 

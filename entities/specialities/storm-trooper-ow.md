@@ -22,7 +22,7 @@ Only War [Support Specialist speciality](specialities.md).
 
 **Starting Aptitudes:** Agility, Ballistic Skill, Fieldcraft, Finesse, Offence, Toughness.
 
-**Starting Skills:** Awareness, Dodge or Parry, Intimidate or Security, Scholastic Lore (Tactica Imperialis), Stealth.
+**Starting Skills:** [Awareness](../skills/awareness-skill.md), [Dodge](../skills/dodge-skill.md) or [Parry](../skills/parry-skill.md), [Intimidate](../skills/intimidate-skill.md) or [Security](../skills/security-skill.md), [Scholastic Lore](../skills/scholastic-lore-skill.md) (Tactica Imperialis), [Stealth](../skills/stealth-skill.md).
 
 **Starting Talents:** [Quick Draw](../talents/quick-draw.md) or [Rapid Reload](../talents/rapid-reload.md), [Takedown](../talents/takedown.md), [Weapon Training](../talents/weapon-training.md) (Las or Solid Projectile, Low-Tech).
 
@@ -62,17 +62,17 @@ The Storm Trooper keeps a watchful eye on the less trained members of his Squad,
 | Toughness – Intermediate | Characteristic | Toughness – Simple |
 | Weapon Skill – Simple | Characteristic | — |
 | Weapon Skill – Intermediate | Characteristic | Weapon Skill – Simple |
-| Awareness +10 | Skill | Awareness |
-| Dodge† | Skill | — |
-| Dodge +10 | Skill | Dodge |
-| Intimidate† | Skill | — |
-| Intimidate +10 | Skill | Intimidate |
-| Parry† | Skill | — |
-| Parry +10 | Skill | Parry |
-| Scholastic Lore (Tactica Imperialis) +10 | Skill | Scholastic Lore (Tactica Imperialis) |
-| Security† | Skill | — |
-| Security +10 | Skill | Security |
-| Stealth +10 | Skill | Stealth |
+| [Awareness](../skills/awareness-skill.md) +10 | Skill | Awareness |
+| [Dodge](../skills/dodge-skill.md)† | Skill | — |
+| [Dodge](../skills/dodge-skill.md) +10 | Skill | Dodge |
+| [Intimidate](../skills/intimidate-skill.md)† | Skill | — |
+| [Intimidate](../skills/intimidate-skill.md) +10 | Skill | Intimidate |
+| [Parry](../skills/parry-skill.md)† | Skill | — |
+| [Parry](../skills/parry-skill.md) +10 | Skill | Parry |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Tactica Imperialis) +10 | Skill | Scholastic Lore (Tactica Imperialis) |
+| [Security](../skills/security-skill.md)† | Skill | — |
+| [Security](../skills/security-skill.md) +10 | Skill | Security |
+| [Stealth](../skills/stealth-skill.md) +10 | Skill | Stealth |
 | [Catfall](../talents/catfall.md) | Talent | Ag 30 |
 | [Eye of Vengeance](../talents/eye-of-vengeance.md) | Talent | BS 50 |
 | [Lasgun Barrage](../talents/lasgun-barrage.md) | Talent | Weapon Training (Las), BS 40 |

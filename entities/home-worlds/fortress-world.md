@@ -3,7 +3,7 @@ title: "Fortress World"
 slug: fortress-world
 type: home-world
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [rt, ow]
 tags: [home-world, line-rt, line-ow]
 sources:
@@ -27,7 +27,7 @@ sources:
 
 **Characteristic Modifiers:** +5 Ballistic Skill; +5 Willpower; –5 Intelligence; –5 Fellowship
 
-**Starting Skills:** Fortress world characters begin with the Secret Tongue (Military) (Int) and Common Lore (War) as trained Skills.
+**Starting Skills:** Fortress world characters begin with the [Secret Tongue](../skills/secret-tongue-skill.md) (Military) (Int) and [Common Lore](../skills/common-lore-skill.md) (War) as trained Skills.
 
 **Starting Wounds:** Fortress world characters double their starting Toughness Bonus and add 1d5+1 to the result to determine their starting wounds.
 
@@ -73,7 +73,7 @@ _Source: RT Into the Storm, p. 12_
 
 **Characteristic Modifiers:** +3 to any two of the following Characteristics—Ballistic Skill, Willpower, Toughness.
 
-**Skills:** All fortress world characters start with Common Lore (War), Common Lore (Imperium), Common Lore (Imperial Guard), and Linguistics (Low Gothic).
+**Skills:** All fortress world characters start with [Common Lore](../skills/common-lore-skill.md) (War), [Common Lore](../skills/common-lore-skill.md) (Imperium), [Common Lore](../skills/common-lore-skill.md) (Imperial Guard), and [Linguistics](../skills/linguistics-skill.md) (Low Gothic).
 
 **Starting Wounds:** Fortress world characters generate starting Wounds normally.
 

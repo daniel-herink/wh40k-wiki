@@ -3,7 +3,7 @@ title: "Quarantine World"
 slug: quarantine-world
 type: home-world
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dh2]
 tags: [home-world, line-dh2]
 sources:
@@ -84,6 +84,6 @@ Each uses the rules above for its game line, with the changes given here.
 
 #### Myth Made Truth
 
-A character from Kul has seen childish tales and superstitions take on terrifying forms to stalk the surface of his cursed planet, and has instinctive insight into the Immaterium. He counts as having the Forbidden Lore (The Warp, Daemonology) skills each with a number of Ranks equal to half his Intelligence bonus (rounded down), unless the number of Ranks would be higher otherwise.
+A character from Kul has seen childish tales and superstitions take on terrifying forms to stalk the surface of his cursed planet, and has instinctive insight into the Immaterium. He counts as having the [Forbidden Lore](../skills/forbidden-lore-skill.md) (The Warp, Daemonology) skills each with a number of Ranks equal to half his Intelligence bonus (rounded down), unless the number of Ranks would be higher otherwise.
 
 _Source: DH2 Enemies Beyond, p. 79_

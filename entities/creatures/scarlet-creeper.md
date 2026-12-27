@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 1
 
-**Skills:** Awareness (Per), Athletics (S), Survival (Per)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Athletics](../skills/athletics-skill.md) (S), [Survival](../skills/survival-skill.md) (Per)
 
 **Talents:** None
 

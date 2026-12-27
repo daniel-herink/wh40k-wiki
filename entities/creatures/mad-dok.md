@@ -41,13 +41,13 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Total TB:** 8
 
-**Skills:** Command (Fel) +10, Intimidate (S) +10, Medicae (Int) +10, Tech-Use (Int) +10
+**Skills:** [Command](../skills/command-skill.md) (Fel) +10, [Intimidate](../skills/intimidate-skill.md) (S) +10, [Medicae](../skills/medicae-skill.md) (Int) +10, [Tech-Use](../skills/tech-use-skill.md) (Int) +10
 
 **Talents:** [Air of Authority](../talents/air-of-authority.md), [Bulging Biceps](../talents/bulging-biceps.md), [Crushing Blow](../talents/crushing-blow.md), [Furious Assault](../talents/furious-assault.md), [Hardy](../talents/hardy.md), [Iron Discipline](../talents/iron-discipline.md), [Iron Jaw](../talents/iron-jaw.md), [Lightning Reflexes](../talents/lightning-reflexes.md), [Master Chirurgeon](../talents/master-chirurgeon.md), [True Grit](../talents/true-grit.md)
 
 **Traits:** [Brutal Charge](../traits/brutal-charge.md), [Fear](../traits/fear.md) 1, [Size](../traits/size.md) (Hulking), [Make it Work](../traits/make-it-work.md), [Mob Rule](../traits/mob-rule.md), [Sturdy](../traits/sturdy.md), [Unnatural Strength](../traits/unnatural-characteristic.md) (x2), [Unnatural Toughness](../traits/unnatural-characteristic.md) (x2)
 
-**Gear:** 2 Ammo clips, 2d10 Ork teeth (“teef ”), Grot Orderly (adds +5 to any Medicae Skill Tests)
+**Gear:** 2 Ammo clips, 2d10 Ork teeth (“teef ”), Grot Orderly (adds +5 to any [Medicae](../skills/medicae-skill.md) Skill Tests)
 
 **Weapons:** Slugga or Shoota, Dok’s Tools, Urty Syringe
 
@@ -99,13 +99,13 @@ _Source: RT The Koronus Bestiary, p. 76_
 
 **Total TB:** 9
 
-**Skills:** Command (Fel) +10, Intimidate +10 (S), Medicae +10 (Int)
+**Skills:** [Command](../skills/command-skill.md) (Fel) +10, [Intimidate](../skills/intimidate-skill.md) +10 (S), [Medicae](../skills/medicae-skill.md) +10 (Int)
 
 **Talents:** [Air of Authority](../talents/air-of-authority.md), [Bulging Biceps](../talents/bulging-biceps.md), [Crushing Blow](../talents/crushing-blow.md), [Furious Assault](../talents/furious-assault.md), [Hardy](../talents/hardy.md), [Iron Discipline](../talents/iron-discipline.md), [Iron Jaw](../talents/iron-jaw.md), [Lightning Reflexes](../talents/lightning-reflexes.md), [Master Chirurgeon](../talents/master-chirurgeon.md), [Street Fighting](../talents/street-fighting.md), [True Grit](../talents/true-grit.md)
 
 **Traits:** [Brutal Charge](../traits/brutal-charge.md) (3), [Fear](../traits/fear.md) (1), [Size](../traits/size.md) (Hulking), [Make it Work](../traits/make-it-work.md), [Mob Rule](../traits/mob-rule.md), [Sturdy](../traits/sturdy.md), [Unnatural Strength](../traits/unnatural-characteristic.md) (5), [Unnatural Toughness](../traits/unnatural-characteristic.md) (4)
 
-**Gear:** Ork teeth (“teef ”), Grot orderly (adds +5 to any Medicae Skill Tests)
+**Gear:** Ork teeth (“teef ”), Grot orderly (adds +5 to any [Medicae](../skills/medicae-skill.md) Skill Tests)
 
 **Threat Rating:** Elite
 

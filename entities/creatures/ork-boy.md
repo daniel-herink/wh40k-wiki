@@ -45,7 +45,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Wounds:** 12
 
-**Skills:** Intimidate (S)
+**Skills:** [Intimidate](../skills/intimidate-skill.md) (S)
 
 **Talents:** [Basic Weapon Training](../talents/basic-weapon-training.md) (Primitive, SP), [Bulging Biceps](../talents/bulging-biceps.md), [Crushing Blow](../talents/crushing-blow.md), [Furious Assault](../talents/furious-assault.md), [Hardy](../talents/hardy.md), [Iron Jaw](../talents/iron-jaw.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Chain, Primitive), [Pistol Weapon Training](../talents/pistol-weapon-training.md) (Primitive, SP), [Street Fighting](../talents/street-fighting.md), [True Grit](../talents/true-grit.md)
 
@@ -101,7 +101,7 @@ _Source: DH1 Creatures Anathema, p. 99_
 
 **Total TB:** 8
 
-**Skills:** Intimidate (S)
+**Skills:** [Intimidate](../skills/intimidate-skill.md) (S)
 
 **Talents:** [Bulging Biceps](../talents/bulging-biceps.md), [Crushing Blow](../talents/crushing-blow.md), [Furious Assault](../talents/furious-assault.md), [Hardy](../talents/hardy.md), [Iron Jaw](../talents/iron-jaw.md), [True Grit](../talents/true-grit.md)
 
@@ -162,7 +162,7 @@ _Source: RT The Koronus Bestiary, p. 80–81_
 
 **Wounds:** 15
 
-**Skills:** Awareness (Per), Dodge (Ag), Intimidate (S)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Dodge](../skills/dodge-skill.md) (Ag), [Intimidate](../skills/intimidate-skill.md) (S)
 
 **Talents:** [Basic Weapon Training](../talents/basic-weapon-training.md) (Primitive, SP), [Bulging Biceps](../talents/bulging-biceps.md), [Crushing Blow](../talents/crushing-blow.md), [Furious Assault](../talents/furious-assault.md), [Hardy](../talents/hardy.md), [Iron Jaw](../talents/iron-jaw.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Chain, Primitive), [Pistol Weapon Training](../talents/pistol-weapon-training.md) (Primitive, SP), [Street Fighting](../talents/street-fighting.md), [True Grit](../talents/true-grit.md)
 
@@ -210,7 +210,7 @@ _Source: DW Mark of the Xenos, p. 63_
 
 **Total TB:** 6
 
-**Skills:** Athletics (S), Intimidate (S)
+**Skills:** [Athletics](../skills/athletics-skill.md) (S), [Intimidate](../skills/intimidate-skill.md) (S)
 
 **Talents:** [Bulging Biceps](../talents/bulging-biceps.md), [Crushing Blow](../talents/crushing-blow.md), [Furious Assault](../talents/furious-assault.md), [Hardy](../talents/hardy.md), [Iron Jaw](../talents/iron-jaw.md), [Street Fighting](../talents/street-fighting.md), [True Grit](../talents/true-grit.md)
 
@@ -273,7 +273,7 @@ Unreliable Ork weapons are not Unreliable in an Ork’s hands.
 
 #### Might Makes Right (Trait)
 
-An Ork may use the Intimidate Skill to perform the actions listed under the Command Skill, when commanding other Orks, Gretchin, Squigs, or Snotlings.
+An Ork may use the [Intimidate](../skills/intimidate-skill.md) Skill to perform the actions listed under the [Command](../skills/command-skill.md) Skill, when commanding other Orks, Gretchin, Squigs, or Snotlings.
 
 #### Mob Rule (Trait)
 
@@ -306,7 +306,7 @@ _Source: OW Core Rulebook, p. 364–365_
 | Armour | — | — | — | 3 | 1 | 1 |
 | Total defence | 5 | 5 | 5 | 8 | 6 | 6 |
 
-**Skills:** Athletics (S), Dodge (Ag), Intimidate (S)
+**Skills:** [Athletics](../skills/athletics-skill.md) (S), [Dodge](../skills/dodge-skill.md) (Ag), [Intimidate](../skills/intimidate-skill.md) (S)
 
 **Talents:** [Crushing Blow](../talents/crushing-blow.md)
 

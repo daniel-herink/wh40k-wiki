@@ -44,7 +44,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Total TB:** 8
 
-**Skills:** Awareness (Per), Intimidate (S), Survival (Int), Psyniscience (Per)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Intimidate](../skills/intimidate-skill.md) (S), [Survival](../skills/survival-skill.md) (Int), [Psyniscience](../skills/psyniscience-skill.md) (Per)
 
 **Talents:** [Bulging Biceps](../talents/bulging-biceps.md), Common Lore (Ork), [Crushing Blow](../talents/crushing-blow.md), [Da Power of Waaagh!](../talents/da-power-of-waaagh.md), [Furious Assault](../talents/furious-assault.md), [Hardy](../talents/hardy.md), [Iron Jaw](../talents/iron-jaw.md), [Lotsa Power!](../talents/lotsa-power.md), [Make It Stop!](../talents/make-it-stop.md), [Minderz](../talents/minderz.md) (x2), [Peer](../talents/peer.md) (Own Clan), [Psy Rating](../talents/psy-rating.md) 2, Speak Language (Ork, Low Gothic), [Throo Da Kosmos](../talents/throo-da-kosmos.md), [True Grit](../talents/true-grit.md), [Runtz](../talents/runtz.md), Xenos Weapon Training (Ork)
 
@@ -88,7 +88,7 @@ _Source: RT The Navis Primer, p. 131_
 
 **Total TB:** 7
 
-**Skills:** Intimidate (S), Psyniscience (Per), Survival (Per)
+**Skills:** [Intimidate](../skills/intimidate-skill.md) (S), [Psyniscience](../skills/psyniscience-skill.md) (Per), [Survival](../skills/survival-skill.md) (Per)
 
 **Talents:** [Berserk Charge](../talents/berserk-charge.md), [Furious Assault](../talents/furious-assault.md), [Iron Jaw](../talents/iron-jaw.md), [Psy Rating](../talents/psy-rating.md) 2, [True Grit](../talents/true-grit.md), [Unarmed Warrior](../talents/unarmed-warrior.md)
 
@@ -140,7 +140,7 @@ _Source: BC Tome of Blood, p. 83–84_
 
 **Total TB:** 8
 
-**Skills:** Awareness (Per) +10, Dodge (Ag), Psyniscience (WP) +10, Survival (Int), Intimidate (S)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +10, [Dodge](../skills/dodge-skill.md) (Ag), [Psyniscience](../skills/psyniscience-skill.md) (WP) +10, [Survival](../skills/survival-skill.md) (Int), [Intimidate](../skills/intimidate-skill.md) (S)
 
 **Talents:** [Furious Assault](../talents/furious-assault.md), [Iron Jaw](../talents/iron-jaw.md), [Paranoia](../talents/paranoia.md), [Psy Rating](../talents/psy-rating.md) (variable; see Waaagh!-monger)
 

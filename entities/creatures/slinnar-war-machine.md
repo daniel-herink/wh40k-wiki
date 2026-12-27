@@ -25,7 +25,7 @@ sources:
 
 **Wounds:** 30
 
-**Skills:** Acrobatics (Ag) +10, Awareness (Per), Common Lore (Jericho Reach), Speak Language (Low Gothic), Swim (S), Survival (Int)
+**Skills:** [Acrobatics](../skills/acrobatics-skill.md) (Ag) +10, [Awareness](../skills/awareness-skill.md) (Per), [Common Lore](../skills/common-lore-skill.md) (Jericho Reach), [Speak Language](../skills/speak-language-skill.md) (Low Gothic), [Swim](../skills/swim-skill.md) (S), [Survival](../skills/survival-skill.md) (Int)
 
 **Talents:** [Basic Weapon Training](../talents/basic-weapon-training.md) (Choose One), [Fearless](../talents/fearless.md), [Furious Assault](../talents/furious-assault.md), [Leap Up](../talents/leap-up.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Primitive), [Rapid Reaction](../talents/rapid-reaction.md), [Swift Attack](../talents/swift-attack.md), [Target Selection](../talents/target-selection.md)
 

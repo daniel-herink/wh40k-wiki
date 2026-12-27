@@ -38,7 +38,7 @@ The Rector Erudite may purchase the following Advances to enhance the abilities 
 
 **Cost:** 400 xp
 
-When assisted by his Comrade, the Rector Erudite gains a +20 bonus to all Common Lore, Forbidden Lore, Linguistics, and Scholastic Lore Tests.
+When assisted by his Comrade, the Rector Erudite gains a +20 bonus to all [Common Lore](../skills/common-lore-skill.md), [Forbidden Lore](../skills/forbidden-lore-skill.md), [Linguistics](../skills/linguistics-skill.md), and [Scholastic Lore](../skills/scholastic-lore-skill.md) Tests.
 
 ### Record Keeper
 
@@ -54,7 +54,7 @@ When assisted by his Comrade, the Rector Erudite gains a +20 bonus to any Intell
 
 **Cost:** 500 xp
 
-Once per encounter, the Rector Erudite may issue this Order, choose a type of enemy (such as Orks, Eldar, Chaos worshippers, or any other that the Game Master deems appropriate) and make an Hard (–20) Common Lore, Forbidden Lore, or Scholastic Lore Test for a Specialisation of one of these Skills that includes the chosen foe. If he succeeds, each ally within communication range of his Comrade may re-roll one missed attack per Round against the chosen foe for a number of Rounds equal to his Degrees of Success on the Test.
+Once per encounter, the Rector Erudite may issue this Order, choose a type of enemy (such as Orks, Eldar, Chaos worshippers, or any other that the Game Master deems appropriate) and make an Hard (–20) [Common Lore](../skills/common-lore-skill.md), [Forbidden Lore](../skills/forbidden-lore-skill.md), or [Scholastic Lore](../skills/scholastic-lore-skill.md) Test for a Specialisation of one of these Skills that includes the chosen foe. If he succeeds, each ally within communication range of his Comrade may re-roll one missed attack per Round against the chosen foe for a number of Rounds equal to his Degrees of Success on the Test.
 
 _Source: OW Shield of Humanity, p. 95–99_
 
@@ -96,11 +96,11 @@ The Player Characters receive a data-slate from Sergeant Kellborne, leader of a 
 
 Kellborne tells the Player Characters that he and his team have located a vox-channel that the Severan Dominate forces are using to coordinate their strikes. The problem, Kellborne explains, is that the vox-channel is encrypted in a cipher that isn’t in the Imperial Guard code-books for the Spinward Front.
 
-The Player Characters can attempt several different methods to identify the Severan Dominate’s cipher, with the most appropriate being a related Scholastic Lore Test. The Game Master should use his discretion to determine which methods that the Player Characters choose to employ are successful, but in the end, the cipher is identified—the outcome of the Player Character’s Tests simply determine how long it takes or if there are complications involved.
+The Player Characters can attempt several different methods to identify the Severan Dominate’s cipher, with the most appropriate being a related [Scholastic Lore](../skills/scholastic-lore-skill.md) Test. The Game Master should use his discretion to determine which methods that the Player Characters choose to employ are successful, but in the end, the cipher is identified—the outcome of the Player Character’s Tests simply determine how long it takes or if there are complications involved.
 
 The cipher turns out to be an old Angevin Crusade-era code, but its use was primarily restricted to the Ministorum during that conflict and only members of the Calixian Synod possess the key.
 
-If the Player Characters have a Priest amongst them, he may be aware of the code and can translate it for the forward sentries. Doing so should be exceptionally difficult, at least a Hard (–20) Ciphers Test. Another option available to the Player Characters is a Ministorum Rector Erudite working with a nearby infantry platoon. Either the Player Characters are aware of the Rector Erudite if they have encountered him before, or Kellborne can possess that information at the GM’s discretion.
+If the Player Characters have a Priest amongst them, he may be aware of the code and can translate it for the forward sentries. Doing so should be exceptionally difficult, at least a Hard (–20) [Ciphers](../skills/ciphers-skill.md) Test. Another option available to the Player Characters is a Ministorum Rector Erudite working with a nearby infantry platoon. Either the Player Characters are aware of the Rector Erudite if they have encountered him before, or Kellborne can possess that information at the GM’s discretion.
 
 The Player Characters can find the Rector Erudite easily enough, but he and his infantry platoon quickly come under attack by a number of Valkyries full of Severan Dominate soldiers. The GM should use his discretion regarding the difficulty of this fight—it should be challenging but not overwhelming.
 

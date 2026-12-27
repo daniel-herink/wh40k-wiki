@@ -39,7 +39,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Wounds:** 15
 
-**Skills:** Acrobatics (Ag), Awareness +20 (Per), Climb (S), Concealment (Ag) +10, Deceive (Fel), Dodge +10 (Ag), Forbidden Lore (Xenos) (Int), Inquiry (Fel), Psyniscience (Per) +10, Scrutiny (Per), Search (Per), Silent Move (Ag), Speak Language (Eldar, Low Gothic), Survival (Int)
+**Skills:** [Acrobatics](../skills/acrobatics-skill.md) (Ag), [Awareness](../skills/awareness-skill.md) +20 (Per), [Climb](../skills/climb-skill.md) (S), [Concealment](../skills/concealment-skill.md) (Ag) +10, [Deceive](../skills/deceive-skill.md) (Fel), [Dodge](../skills/dodge-skill.md) +10 (Ag), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Xenos) (Int), [Inquiry](../skills/inquiry-skill.md) (Fel), [Psyniscience](../skills/psyniscience-skill.md) (Per) +10, [Scrutiny](../skills/scrutiny-skill.md) (Per), [Search](../skills/search-skill.md) (Per), [Silent Move](../skills/silent-move-skill.md) (Ag), [Speak Language](../skills/speak-language-skill.md) (Eldar, Low Gothic), [Survival](../skills/survival-skill.md) (Int)
 
 **Talents:** [Basic Weapon Training](../talents/basic-weapon-training.md) (Las), [Blademaster](../talents/blademaster.md), [Exotic Weapon Training](../talents/exotic-weapon-training.md) (Shuriken Pistol, Witchblade), [Improved Warp Sense](../talents/improved-warp-sense.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Universal), [Pistol Training](../talents/pistol-training.md) (Las), [Psy Rating](../talents/psy-rating.md) 5, Psy
 
@@ -86,7 +86,7 @@ _Source: RT Lure of the Expanse, p. 134–135_
 
 **Total TB:** 3
 
-**Skills:** Acrobatics (Ag), Awareness (Per) +10, Climb (S), Concealment (Ag) +10, Deceive (Fel), Dodge (Ag) +10, Forbidden Lore (The Black Library, Xenos, The Warp, The Webway, Psykers) (Int), Inquiry (Fel), Psyniscience (Per) +20, Scrutiny (Per), Speak Language (Eldar, Low Gothic) (Int)
+**Skills:** [Acrobatics](../skills/acrobatics-skill.md) (Ag), [Awareness](../skills/awareness-skill.md) (Per) +10, [Climb](../skills/climb-skill.md) (S), [Concealment](../skills/concealment-skill.md) (Ag) +10, [Deceive](../skills/deceive-skill.md) (Fel), [Dodge](../skills/dodge-skill.md) (Ag) +10, [Forbidden Lore](../skills/forbidden-lore-skill.md) (The Black Library, Xenos, The Warp, The Webway, Psykers) (Int), [Inquiry](../skills/inquiry-skill.md) (Fel), [Psyniscience](../skills/psyniscience-skill.md) (Per) +20, [Scrutiny](../skills/scrutiny-skill.md) (Per), [Speak Language](../skills/speak-language-skill.md) (Eldar, Low Gothic) (Int)
 
 **Talents:** [Assassin Strike](../talents/assassin-strike.md), [Blademaster](../talents/blademaster.md), [Catfall](../talents/catfall.md), [Combat Formation](../talents/combat-formation.md), [Disarm](../talents/disarm.md), [Duty Unto Death](../talents/duty-unto-death.md), [Exotic Weapon Training](../talents/exotic-weapon-training.md) (Singing Spear, Shuriken Pistol, Witchblade), [Foresight](../talents/foresight.md), [Guardian](../talents/guardian.md), [Hard Target](../talents/hard-target.md), [Heightened Senses](../talents/heightened-senses.md) (Sight), [Improved Warp Sense](../talents/improved-warp-sense.md), [Lightning Reflexes](../talents/lightning-reflexes.md), [Meditation](../talents/meditation.md), [Nerves of Steel](../talents/nerves-of-steel.md), [Precise Blow](../talents/precise-blow.md), [Psy Rating](../talents/psy-rating.md) 5, [Quick Draw](../talents/quick-draw.md), [Resistance](../talents/resistance.md) (Psychic Techniques), [Sprint](../talents/sprint.md), [Secrets of the Seers](../talents/secrets-of-the-seers.md), [Sure Strike](../talents/sure-strike.md), [Swift Attack](../talents/swift-attack.md), [Total Recall](../talents/total-recall.md), [Wall of Steel](../talents/wall-of-steel.md), [Warp Sense](../talents/warp-sense.md)
 
@@ -151,7 +151,7 @@ _Source: RT The Navis Primer, p. 121_
 | Armour | 4 | 5 | 5 | 5 | 5 | 5 |
 | Total defence | 7 | 8 | 8 | 8 | 8 | 8 |
 
-**Skills:** Awareness (Per) +10, Dodge (Ag) +20, Forbidden Lore (Psykers, The Warp) (Int) +20, Parry (Ag), Psyniscience (Per) +30
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +10, [Dodge](../skills/dodge-skill.md) (Ag) +20, [Forbidden Lore](../skills/forbidden-lore-skill.md) (Psykers, The Warp) (Int) +20, [Parry](../skills/parry-skill.md) (Ag), [Psyniscience](../skills/psyniscience-skill.md) (Per) +30
 
 **Talents:** [Bastion of Iron Will](../talents/bastion-of-iron-will.md), [Blademaster](../talents/blademaster.md), [Resistance](../talents/resistance.md) (Psychic Powers), [Strong Minded](../talents/strong-minded.md), [Warp Lock](../talents/warp-lock.md), [Warp Sense](../talents/warp-sense.md)
 

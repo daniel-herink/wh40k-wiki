@@ -3,7 +3,7 @@ title: "Warden of the Divisio Immoralis (DH1)"
 slug: warden-of-the-divisio-immoralis-dh1
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh1]
 tags: [alternate-rank, line-dh1]
 sources:
@@ -39,13 +39,13 @@ The Diviso is the child of Drusil’s vision and obsession, and the task force o
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Awareness | 100 | Skill | — |
-| Common Lore (Adeptus Arbites) +10 | 100 | Skill | Common Lore (Adeptus Arbites) |
-| Drive (Ground Vehicle) | 100 | Skill | — |
-| Drive (Hover Vehicle) | 100 | Skill | — |
-| Forbidden Lore (Cults) | 100 | Skill | — |
-| Inquiry +10 | 100 | Skill | Inquiry |
-| Scrutiny | 100 | Skill | — |
+| [Awareness](../skills/awareness-skill.md) | 100 | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) (Adeptus Arbites) +10 | 100 | Skill | Common Lore (Adeptus Arbites) |
+| [Drive](../skills/drive-skill.md) (Ground Vehicle) | 100 | Skill | — |
+| [Drive](../skills/drive-skill.md) (Hover Vehicle) | 100 | Skill | — |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Cults) | 100 | Skill | — |
+| [Inquiry](../skills/inquiry-skill.md) +10 | 100 | Skill | Inquiry |
+| [Scrutiny](../skills/scrutiny-skill.md) | 100 | Skill | — |
 | [Armour of Contempt](../talents/armour-of-contempt.md) | 100 | Talent | WP 40 |
 | [Basic Weapon Training (SP)](../talents/basic-weapon-training.md) | 100 | Talent | — |
 | [Decadence](../talents/decadence.md) | 100 | Talent | T 30 |
@@ -54,9 +54,9 @@ The Diviso is the child of Drusil’s vision and obsession, and the task force o
 | [Pistol Training (SP)](../talents/pistol-training.md) | 100 | Talent | — |
 | [Sound Constitution](../talents/sound-constitution.md) | 100 | Talent | — |
 | [Resistance (Fear)](../talents/resistance.md) | 100 | Talent | - |
-| Forbidden Lore (Cults) +10 | 200 | Skill | Forbidden Lore (Cults) |
-| Forbidden Lore (Heresy) | 200 | Skill | — |
-| Scholastic Lore (Occult) | 200 | Skill | — |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Cults) +10 | 200 | Skill | Forbidden Lore (Cults) |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Heresy) | 200 | Skill | — |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Occult) | 200 | Skill | — |
 | [Flagellant](../talents/flagellant.md) | 200 | Talent | — |
 
 _Source: DH1 The Inquisitor's Handbook, p. 85, 86_

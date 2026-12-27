@@ -29,7 +29,7 @@ sources:
 
 **Total TB:** 8
 
-**Skills:** Athletics (S), Awareness (Per), Dodge +10 (Ag), Forbidden Lore (Daemonology) +10 (Int), Intimidate +20 (WP), Parry +20 (WS), Survival (Per)
+**Skills:** [Athletics](../skills/athletics-skill.md) (S), [Awareness](../skills/awareness-skill.md) (Per), [Dodge](../skills/dodge-skill.md) +10 (Ag), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Daemonology) +10 (Int), [Intimidate](../skills/intimidate-skill.md) +20 (WP), [Parry](../skills/parry-skill.md) +20 (WS), [Survival](../skills/survival-skill.md) (Per)
 
 **Talents:** [Battle Rage](../talents/battle-rage.md), [Berserk Charge](../talents/berserk-charge.md), [Blademaster](../talents/blademaster.md), [Combat Master](../talents/combat-master.md), [Crippling Strike](../talents/crippling-strike.md), [Crushing Blow](../talents/crushing-blow.md), [Frenzy](../talents/frenzy.md), [Furious Assault](../talents/furious-assault.md), [Lightning Reflexes](../talents/lightning-reflexes.md), [Swift Attack](../talents/swift-attack.md)
 

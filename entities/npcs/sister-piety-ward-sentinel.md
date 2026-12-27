@@ -27,7 +27,7 @@ sources:
 
 **Armour:** Sororitas Power Armour (Head, Arms, Legs: 7; Body: 8)
 
-**Skills:** Awareness (Per) +20, Dodge (Ag), Literacy (Int), Lore: Common (Ecclesiarchy +20, Imperial Creed +20, Jericho Reach) (Int), Lore: Forbidden (Heresy, The Warp, Xenos), Lore: Scholastic (Imperial Creed +10), Performer (Singer) +10, Scrutiny (Per) +20, Search (Per), Secret Tongue (Sororitas War Cant) (Int), Speak Language (High Gothic, Low Gothic) (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +20, [Dodge](../skills/dodge-skill.md) (Ag), [Literacy](../skills/literacy-skill.md) (Int), [Lore: Common](../skills/common-lore-skill.md) (Ecclesiarchy +20, Imperial Creed +20, Jericho Reach) (Int), [Lore: Forbidden](../skills/forbidden-lore-skill.md) (Heresy, The Warp, Xenos), [Lore: Scholastic](../skills/scholastic-lore-skill.md) (Imperial Creed +10), [Performer](../skills/performer-skill.md) (Singer) +10, [Scrutiny](../skills/scrutiny-skill.md) (Per) +20, [Search](../skills/search-skill.md) (Per), [Secret Tongue](../skills/secret-tongue-skill.md) (Sororitas War Cant) (Int), [Speak Language](../skills/speak-language-skill.md) (High Gothic, Low Gothic) (Int)
 
 **Talents:** [Fearless](../talents/fearless.md), [Hatred](../talents/hatred.md) (Psykers), [Hip Shooting](../talents/hip-shooting.md), [Holy Light](../talents/holy-light.md), [Mighty Shot](../talents/mighty-shot.md), [Pure Faith](../talents/pure-faith.md), [Resistance](../talents/resistance.md) (Psychic Powers), [Unshakeable Faith](../talents/unshakeable-faith.md), [Wrath of the Righteous](../talents/wrath-of-the-righteous.md)
 
@@ -40,7 +40,7 @@ sources:
 | Godwyn De’Az Pattern Bolter | 90m | S/2/– | 1d10+7 X | 4 | 30 | Full | [Reliable](../qualities/reliable-quality.md), [Tearing](../qualities/tearing-quality.md) |
 | Sarissa | — | — | 1d10+6 R | 0 | — | — | [Unbalanced](../qualities/unbalanced-quality.md) |
 
-_The Sentry’s Eye: This small crystal prism is somehow connected to the oculus lens at Javar’s Watch. Its crystalline surface darkens whenever the Ghanathaar trapped behind the Javar Ward in the Forbidden Minaret project their psychic manipulations. It also reacts when the bearer is in the presence of someone under the influence of the Ghanathaar. The Sentry’s Eye give the Ward Sentinel a +20 bonus on all Scrutiny Tests when interacting with someone under the influence of the Ghanathaar._
+_The Sentry’s Eye: This small crystal prism is somehow connected to the oculus lens at Javar’s Watch. Its crystalline surface darkens whenever the Ghanathaar trapped behind the Javar Ward in the Forbidden Minaret project their psychic manipulations. It also reacts when the bearer is in the presence of someone under the influence of the Ghanathaar. The Sentry’s Eye give the Ward Sentinel a +20 bonus on all [Scrutiny](../skills/scrutiny-skill.md) Tests when interacting with someone under the influence of the Ghanathaar._
 
 ### Special rules
 

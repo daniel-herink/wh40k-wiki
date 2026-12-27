@@ -79,7 +79,7 @@ Rank 9, 13,000–16,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Dodge +20 | 700 | Skill | Dodge +10 |
+| [Dodge](../skills/dodge-skill.md) +20 | 700 | Skill | Dodge +10 |
 | [Ascended Psychic Power](../talents/ascended-psychic-power.md) | 1,000 | Talent | — |
 | Warp Lore Mastery | 400 | Mastered Skill | — |
 | [Melee Weapon Expertise](../talents/melee-weapon-expertise-ascension.md) | 400 | Paragon Talent | — |
@@ -89,7 +89,7 @@ Rank 9, 13,000–16,999 xp.
 | [Rival (Ecclesiarchy)](../talents/rival.md) | –200 | Influence Talent | — |
 | [Rival (Adepta Sororitas)](../talents/rival.md) | –200 | Influence Talent | — |
 | [Exotic Weapon Training (Choose One)](../talents/exotic-weapon-training.md) | 500 | Talent | — |
-| Secret Tongue (Throne Agent) | 500 | Skill | — |
+| [Secret Tongue](../skills/secret-tongue-skill.md) (Throne Agent) | 500 | Skill | — |
 
 ### Rank 10
 

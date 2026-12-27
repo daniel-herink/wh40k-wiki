@@ -26,7 +26,7 @@ sources:
 
 **Wounds:** 20
 
-**Skills:** Awareness (Per), Command (Fel) +20, Deceive (Fel), Evaluate (Int), Forbidden Lore (Tau) (Int), Inquiry (Fel), Literacy (Int), Logic (Int), Scrutiny (Per), Speak Language (Low Gothic, Tau) (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Command](../skills/command-skill.md) (Fel) +20, [Deceive](../skills/deceive-skill.md) (Fel), [Evaluate](../skills/evaluate-skill.md) (Int), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Tau) (Int), [Inquiry](../skills/inquiry-skill.md) (Fel), [Literacy](../skills/literacy-skill.md) (Int), [Logic](../skills/logic-skill.md) (Int), [Scrutiny](../skills/scrutiny-skill.md) (Per), [Speak Language](../skills/speak-language-skill.md) (Low Gothic, Tau) (Int)
 
 **Talents:** [Air of Authority](../talents/air-of-authority.md), [Chem Geld](../talents/chem-geld.md), [Foresight](../talents/foresight.md), [Iron Discipline](../talents/iron-discipline.md), [Inspire Wrath](../talents/inspire-wrath.md), [Master Orator](../talents/master-orator.md), [Meditation](../talents/meditation.md), [Orthoproxy](../talents/orthoproxy.md)
 

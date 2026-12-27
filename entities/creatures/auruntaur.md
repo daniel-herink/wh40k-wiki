@@ -30,7 +30,7 @@ sources:
 
 **Crew:** Daemonic Essence and Cabal of nine bound Sorcerers.
 
-**Skills:** Awareness (Per) +20, Dodge (Ag), Psyniscience (WP) +10
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +20, [Dodge](../skills/dodge-skill.md) (Ag), [Psyniscience](../skills/psyniscience-skill.md) (WP) +10
 
 **Talents:** [Ambidextrous](../talents/ambidextrous.md), [Independent Targeting](../talents/independent-targeting.md), [Two Weapon Wielder](../talents/two-weapon-wielder.md) (Melee & Ranged)
 

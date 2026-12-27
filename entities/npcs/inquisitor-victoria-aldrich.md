@@ -31,7 +31,7 @@ sources:
 
 **Fate Points:** 4
 
-**Skills:** Athletics (S), Awareness (Per)+10, Command (Fel) +20, Common Lore (War, Imperium, Ecclesiarchy) (Int), Dodge (Ag)+20, Forbidden Lore (Warp, Daemons, Psykers) (Int), Interrogation (WP) +20, Linguistics (Int), Parry (WS)+30, Psyniscience (Per) +20
+**Skills:** [Athletics](../skills/athletics-skill.md) (S), [Awareness](../skills/awareness-skill.md) (Per)+10, [Command](../skills/command-skill.md) (Fel) +20, [Common Lore](../skills/common-lore-skill.md) (War, Imperium, Ecclesiarchy) (Int), [Dodge](../skills/dodge-skill.md) (Ag)+20, [Forbidden Lore](../skills/forbidden-lore-skill.md) (Warp, Daemons, Psykers) (Int), [Interrogation](../skills/interrogation-skill.md) (WP) +20, [Linguistics](../skills/linguistics-skill.md) (Int), [Parry](../skills/parry-skill.md) (WS)+30, [Psyniscience](../skills/psyniscience-skill.md) (Per) +20
 
 **Talents:** [Air of Authority](../talents/air-of-authority.md), [Crippling Strike](../talents/crippling-strike.md), [Crushing Blow](../talents/crushing-blow.md), [Hatred](../talents/hatred.md) (Daemons), [Iron Discipline](../talents/iron-discipline.md), [Into the Jaws of Hell](../talents/into-the-jaws-of-hell.md), [Lightning Attack](../talents/lightning-attack.md), [Nerves of Steel](../talents/nerves-of-steel.md), [Resistance](../talents/resistance.md) (Psychic Powers), [Psy Rating](../talents/psy-rating.md) 4, [Swift Attack](../talents/swift-attack.md), [True Grit](../talents/true-grit.md)
 

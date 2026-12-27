@@ -30,7 +30,7 @@ sources:
 
 **Fate Points:** 3
 
-**Skills:** Charm (Fel) +20, Command (Fel) +20, Common Lore (Ecclesiarchy, Imperial Creed) (Int), Forbidden Lore (Xenos) (Int) +30, Intimidate (WP) +20, Inquiry (Fel) +10, Linguistics (High Gothic, Low Gothic) (Int), Scholastic Lore (Biology, Imperial Creed, Occult) (Int) +30, Scrutiny (Per) +30
+**Skills:** [Charm](../skills/charm-skill.md) (Fel) +20, [Command](../skills/command-skill.md) (Fel) +20, [Common Lore](../skills/common-lore-skill.md) (Ecclesiarchy, Imperial Creed) (Int), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Xenos) (Int) +30, [Intimidate](../skills/intimidate-skill.md) (WP) +20, [Inquiry](../skills/inquiry-skill.md) (Fel) +10, [Linguistics](../skills/linguistics-skill.md) (High Gothic, Low Gothic) (Int), [Scholastic Lore](../skills/scholastic-lore-skill.md) (Biology, Imperial Creed, Occult) (Int) +30, [Scrutiny](../skills/scrutiny-skill.md) (Per) +30
 
 **Talents:** [Air of Authority](../talents/air-of-authority.md), [Cold Hearted](../talents/cold-hearted.md), [Demagogue](../talents/demagogue.md), [Inspire Wrath](../talents/inspire-wrath.md), [Iron Discipline](../talents/iron-discipline.md), [Inspire Wrath](../talents/inspire-wrath.md), [Into the Jaws of Hell](../talents/into-the-jaws-of-hell.md), Radiant Aura, [Resistance](../talents/resistance.md) (Psychic Powers), [Strong Minded](../talents/strong-minded.md), [Unshakeable Will](../talents/unshakeable-will.md)
 

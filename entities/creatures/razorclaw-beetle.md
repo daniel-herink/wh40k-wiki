@@ -30,7 +30,7 @@ sources:
 
 **Armour:** 1 on all locations, total defence 3
 
-**Skills:** Acrobatic (Ag) +10, Awareness (Per) +10, Dodge (Ag), Stealth (Ag)
+**Skills:** [Acrobatic](../skills/acrobatics-skill.md) (Ag) +10, [Awareness](../skills/awareness-skill.md) (Per) +10, [Dodge](../skills/dodge-skill.md) (Ag), [Stealth](../skills/stealth-skill.md) (Ag)
 
 **Talents:** [Preternatural Speed](../talents/preternatural-speed.md), [Swift Attack](../talents/swift-attack.md)
 

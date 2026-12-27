@@ -29,7 +29,7 @@ sources:
 
 **Total TB:** 2
 
-**Skills:** Command (Fel), Commerce (Fel), Common Lore (Adeptus Arbites) (Int) +10, Common Lore (Administratum, Imperium, Navis Nobilite, Rogue Traders) (Int) +20, Evaluate (Int) +10, Literacy (Int) +20, Logic (Int), Scholastic Lore (Bureaucracy) (Int) +20, Scholastic Lore (Imperial Warrants) (Int) +10, Scrutiny (Per) +20, Secret Tongue (Administratum) (Int) +20, Speak Language (High Gothic, Low Gothic) (Int) +20, Tech-Use (Int)
+**Skills:** [Command](../skills/command-skill.md) (Fel), [Commerce](../skills/commerce-skill.md) (Fel), [Common Lore](../skills/common-lore-skill.md) (Adeptus Arbites) (Int) +10, [Common Lore](../skills/common-lore-skill.md) (Administratum, Imperium, Navis Nobilite, Rogue Traders) (Int) +20, [Evaluate](../skills/evaluate-skill.md) (Int) +10, [Literacy](../skills/literacy-skill.md) (Int) +20, [Logic](../skills/logic-skill.md) (Int), [Scholastic Lore](../skills/scholastic-lore-skill.md) (Bureaucracy) (Int) +20, [Scholastic Lore](../skills/scholastic-lore-skill.md) (Imperial Warrants) (Int) +10, [Scrutiny](../skills/scrutiny-skill.md) (Per) +20, [Secret Tongue](../skills/secret-tongue-skill.md) (Administratum) (Int) +20, [Speak Language](../skills/speak-language-skill.md) (High Gothic, Low Gothic) (Int) +20, [Tech-Use](../skills/tech-use-skill.md) (Int)
 
 **Talents:** [Autosanguine](../talents/autosanguine.md), [Chem Geld](../talents/chem-geld.md), [Foresight](../talents/foresight.md), [Infused Knowledge](../talents/infused-knowledge.md), [Light Sleeper](../talents/light-sleeper.md), [Orthoproxy](../talents/orthoproxy.md), [Paranoia](../talents/paranoia.md), [Pistol Training](../talents/pistol-training.md) (Las), [Talented](../talents/talented.md) (Scholastic Lore [Bureaucracy]), [Total Recall](../talents/total-recall.md)
 
@@ -41,7 +41,7 @@ sources:
 
 ### Special rules
 
-**Frozen Assets:** Lorik has the ability to freeze assets and limit a target’s purchasing power. Once per week, Lorik may make a Challenging (+0) Opposed Scholastic Lore (Bureaucracy) Test versus a target’s Profit Factor. If he succeeds, he temporarily reduces the target’s Profit Factor by 1 per Degree of Success. These assets are not lost, and the target may recover Profit Factor if Lorik (or another Quaestor) gives the order to lift the freeze. Otherwise, the target recovers Profit Factor lost this way automatically, at a rate of 1 per month (as he slowly regains access to his assets).
+**Frozen Assets:** Lorik has the ability to freeze assets and limit a target’s purchasing power. Once per week, Lorik may make a Challenging (+0) Opposed [Scholastic Lore](../skills/scholastic-lore-skill.md) (Bureaucracy) Test versus a target’s Profit Factor. If he succeeds, he temporarily reduces the target’s Profit Factor by 1 per Degree of Success. These assets are not lost, and the target may recover Profit Factor if Lorik (or another Quaestor) gives the order to lift the freeze. Otherwise, the target recovers Profit Factor lost this way automatically, at a rate of 1 per month (as he slowly regains access to his assets).
 
 _Source: RT Hostile Acquisitions, p. 91_
 

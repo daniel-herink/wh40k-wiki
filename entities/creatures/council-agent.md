@@ -30,7 +30,7 @@ sources:
 
 **Total TB:** 3
 
-**Skills:** Awareness (Per) +10, Charm (Fel), Commerce (Int), Common Lore (Screaming Vortex) (Int), Deceive (Fel), Dodge (Ag) +10, Inquiry (Int), Linguistics (Low Gothic) (Int), Navigate (Surface) (Int), Operate (Surface) (Ag), Parry (WS), Scrutiny (Per), Stealth (Ag), Tech-Use (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +10, [Charm](../skills/charm-skill.md) (Fel), [Commerce](../skills/commerce-skill.md) (Int), [Common Lore](../skills/common-lore-skill.md) (Screaming Vortex) (Int), [Deceive](../skills/deceive-skill.md) (Fel), [Dodge](../skills/dodge-skill.md) (Ag) +10, [Inquiry](../skills/inquiry-skill.md) (Int), [Linguistics](../skills/linguistics-skill.md) (Low Gothic) (Int), [Navigate](../skills/navigate-skill.md) (Surface) (Int), [Operate](../skills/operate-skill.md) (Surface) (Ag), [Parry](../skills/parry-skill.md) (WS), [Scrutiny](../skills/scrutiny-skill.md) (Per), [Stealth](../skills/stealth-skill.md) (Ag), [Tech-Use](../skills/tech-use-skill.md) (Int)
 
 **Talents:** [Disarm](../talents/disarm.md), [Jaded](../talents/jaded.md), [Quick Draw](../talents/quick-draw.md), [Two-Weapon Wielder](../talents/two-weapon-wielder.md) (Melee & Ranged), [Unremarkable](../talents/unremarkable.md)
 

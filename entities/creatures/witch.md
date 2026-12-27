@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 15
 
-**Skills:** Awareness (Per), Common Lore (Imperium) (Int), Deceive (Fel) +10, Forbidden Lore (any one) (Int) +10, Secret Signs (Occult), Secret Tongue (any one) (Int), Speak Language (Low Gothic) (Int), Trade (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Common Lore](../skills/common-lore-skill.md) (Imperium) (Int), [Deceive](../skills/deceive-skill.md) (Fel) +10, [Forbidden Lore](../skills/forbidden-lore-skill.md) (any one) (Int) +10, Secret Signs (Occult), [Secret Tongue](../skills/secret-tongue-skill.md) (any one) (Int), [Speak Language](../skills/speak-language-skill.md) (Low Gothic) (Int), [Trade](../skills/trade-skill.md) (Int)
 
 **Talents:** [Melee Weapon Training](../talents/melee-weapon-training.md) (Primitive), [Pistol Training](../talents/pistol-training.md) (SP), [Resistance](../talents/resistance.md) (Psychic Powers), [Strong-minded](../talents/strong-minded.md), [Unshakeable Faith](../talents/unshakeable-faith.md), [Psy Rating](../talents/psy-rating.md) 3
 

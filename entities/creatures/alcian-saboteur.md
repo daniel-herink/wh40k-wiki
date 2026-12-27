@@ -3,7 +3,7 @@ title: "Alcian Saboteur"
 slug: alcian-saboteur
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [creature, heretics-and-cultists, line-bc]
 sources:
@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 3
 
-**Skills:** Awareness (Per), Common Lore (The Screaming Vortex), Forbidden Lore (Pirates)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Common Lore](../skills/common-lore-skill.md) (The Screaming Vortex), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Pirates)
 
 **Talents:** [Exotic Weapon Training](../talents/exotic-weapon-training.md) (Any), [Resistance](../talents/resistance.md) (Poisons)
 

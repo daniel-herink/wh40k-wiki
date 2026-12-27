@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 4
 
-**Skills:** Awareness (Per), Common Lore (Adeptus Mechanicus, Tech) (Int) +20, Common Lore (Imperium, Koronus Expanse) (Int), Forbidden Lore (Adeptus Mechanicus, Archeotech, Xenos) (Int) +10, Speak Language (Explorator Binary, Low Gothic, High Gothic, Techna Lingua) (Int), Literacy (Int), Logic (Int) +10, Tech-Use (Int) +20
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Common Lore](../skills/common-lore-skill.md) (Adeptus Mechanicus, Tech) (Int) +20, [Common Lore](../skills/common-lore-skill.md) (Imperium, Koronus Expanse) (Int), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Adeptus Mechanicus, Archeotech, Xenos) (Int) +10, [Speak Language](../skills/speak-language-skill.md) (Explorator Binary, Low Gothic, High Gothic, Techna Lingua) (Int), [Literacy](../skills/literacy-skill.md) (Int), [Logic](../skills/logic-skill.md) (Int) +10, [Tech-Use](../skills/tech-use-skill.md) (Int) +20
 
 **Talents:** [Ambidextrous](../talents/ambidextrous.md), [Binary Chatter](../talents/binary-chatter.md), [Chem Geld](../talents/chem-geld.md), [Disturbing Voice](../talents/disturbing-voice.md), [Ferric Summons](../talents/ferric-summons.md), [Luminen Shock](../talents/luminen-shock.md), [Mechadendrite Use](../talents/mechadendrite-use.md) (Utility, Weapon), [Orthoproxy](../talents/orthoproxy.md), [Paranoia](../talents/paranoia.md), [Swift Attack](../talents/swift-attack.md), [Technical Knock](../talents/technical-knock.md), [Touched by the Fates](../talents/touched-by-the-fates.md) (2)
 

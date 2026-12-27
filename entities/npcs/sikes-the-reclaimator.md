@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 11
 
-**Skills:** Awareness (Per), Barter (Fel) +10, Carouse (T), Charm (Fel), Climb (S), Common Lore (Underworld, Sibellan Underhive, Imperium, Tech) (Int), Deceive (Fel), Evaluate (Int), Intimidate (S), Navigation (Underhive) (Int), Search (Per), Scrutiny (Per), Speak Language (Low Gothic, Gang Cant, Dark Hiver) (Int), TechUse (Int), Trade (Rag Picker, Prospector, Technomat), Survival (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Barter](../skills/barter-skill.md) (Fel) +10, [Carouse](../skills/carouse-skill.md) (T), [Charm](../skills/charm-skill.md) (Fel), [Climb](../skills/climb-skill.md) (S), [Common Lore](../skills/common-lore-skill.md) (Underworld, Sibellan Underhive, Imperium, Tech) (Int), [Deceive](../skills/deceive-skill.md) (Fel), [Evaluate](../skills/evaluate-skill.md) (Int), [Intimidate](../skills/intimidate-skill.md) (S), [Navigation](../skills/navigation-skill.md) (Underhive) (Int), [Search](../skills/search-skill.md) (Per), [Scrutiny](../skills/scrutiny-skill.md) (Per), [Speak Language](../skills/speak-language-skill.md) (Low Gothic, Gang Cant, Dark Hiver) (Int), [TechUse](../skills/tech-use-skill.md) (Int), [Trade](../skills/trade-skill.md) (Rag Picker, Prospector, Technomat), [Survival](../skills/survival-skill.md) (Int)
 
 **Talents:** [Basic Weapon Training](../talents/basic-weapon-training.md) (SP), [Light Sleeper](../talents/light-sleeper.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Primitive), [Pistol Training](../talents/pistol-training.md) (SP), [Resistance](../talents/resistance.md) (Poison)
 

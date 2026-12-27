@@ -26,7 +26,7 @@ sources:
 
 **Fate Points:** 2
 
-**Skills:** Awareness +10 (Per), Barter (Fel), Carouse (T) +10, Climb (S), Command +20 (Fel), Common Lore (Ork) (Int) +20, Common Lore (War) (Int) +20, Common Lore (Koronus Expanse) (Int), Dodge (Ag), Intimidate +20 (Str), Navigation (Stellar) (Int), Pilot (Flyers, Space Craft), Speak Language (Low Gothic, Ork) (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) +10 (Per), [Barter](../skills/barter-skill.md) (Fel), [Carouse](../skills/carouse-skill.md) (T) +10, [Climb](../skills/climb-skill.md) (S), [Command](../skills/command-skill.md) +20 (Fel), [Common Lore](../skills/common-lore-skill.md) (Ork) (Int) +20, [Common Lore](../skills/common-lore-skill.md) (War) (Int) +20, [Common Lore](../skills/common-lore-skill.md) (Koronus Expanse) (Int), [Dodge](../skills/dodge-skill.md) (Ag), [Intimidate](../skills/intimidate-skill.md) +20 (Str), [Navigation](../skills/navigation-skill.md) (Stellar) (Int), [Pilot](../skills/pilot-skill.md) (Flyers, Space Craft), [Speak Language](../skills/speak-language-skill.md) (Low Gothic, Ork) (Int)
 
 **Talents:** [Basic Weapon Training](../talents/basic-weapon-training.md) (Primitive, SP), [Berserk Charge](../talents/berserk-charge.md), [Bulging Biceps](../talents/bulging-biceps.md), [Crippling Strike](../talents/crippling-strike.md), [Crushing Blow](../talents/crushing-blow.md), Exotic Weapon Proficiency (Any Ork weapon), [Fearless](../talents/fearless.md), [Furious Assault](../talents/furious-assault.md), [Hardy](../talents/hardy.md), [Into the Jaws of Hell](../talents/into-the-jaws-of-hell.md), [Iron Discipline](../talents/iron-discipline.md), [Iron Jaw](../talents/iron-jaw.md), [Lightning Attack](../talents/lightning-attack.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Chain, Primitive, Power), [Resistance](../talents/resistance.md) (Cold, Heat, Radiation), [Talented](../talents/talented.md) (Intimidate), [Swift Attack](../talents/swift-attack.md), [Touched by the Fates](../talents/touched-by-the-fates.md) (2 Fate Points), [True Grit](../talents/true-grit.md), [Two-Weapon Wielder](../talents/two-weapon-wielder.md) (Ballistic, Melee), [Void Tactician](../talents/void-tactician.md)
 
@@ -48,7 +48,7 @@ sources:
 
 **Make It Work:** Unreliable Ork weapons are not Unreliable in an Ork’s hands.
 
-**Might Makes Right:** Amongst Orks, Morgash can use Intimidate whenever he must make a Command Test.
+**Might Makes Right:** Amongst Orks, Morgash can use Intimidate whenever he must make a [Command](../skills/command-skill.md) Test.
 
 **Mob Rule:** Morgash adds +10 to his Willpower for each Ork within 10 metres.
 

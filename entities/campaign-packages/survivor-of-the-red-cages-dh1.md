@@ -3,7 +3,7 @@ title: "Survivor of the Red Cages (DH1)"
 slug: survivor-of-the-red-cages-dh1
 type: campaign-package
 created: 2026-12-23
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dh1]
 tags: [campaign-package, line-dh1]
 sources:
@@ -39,12 +39,12 @@ Note: When a player is creating a new character and using an Elite Campaign Pack
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Awareness | 100 | Skill | — |
-| Awareness +10 | 100 | Skill | Awareness |
-| Awareness +20 | 100 | Skill | Awareness +10 |
-| Concealment | 100 | Skill | — |
-| Concealment +10 | 100 | Skill | Concealment |
-| Concealment +20 | 100 | Skill | Concealment +10 |
+| [Awareness](../skills/awareness-skill.md) | 100 | Skill | — |
+| [Awareness](../skills/awareness-skill.md) +10 | 100 | Skill | Awareness |
+| [Awareness](../skills/awareness-skill.md) +20 | 100 | Skill | Awareness +10 |
+| [Concealment](../skills/concealment-skill.md) | 100 | Skill | — |
+| [Concealment](../skills/concealment-skill.md) +10 | 100 | Skill | Concealment |
+| [Concealment](../skills/concealment-skill.md) +20 | 100 | Skill | Concealment +10 |
 | [Dark Soul](../talents/dark-soul.md) | 100 | Talent | — |
 | [Flagellant](../talents/flagellant.md) | 200 | Talent | — |
 | [Jaded](../talents/jaded.md) | 200 | Talent | — |

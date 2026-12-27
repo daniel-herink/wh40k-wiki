@@ -3,7 +3,7 @@ title: "Bloodcaller"
 slug: bloodcaller
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [creature, daemons-of-khorne, line-bc]
 sources:
@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 2
 
-**Skills:** Forbidden Lore (Daemonology, Heresy, The Warp) (Int)
+**Skills:** [Forbidden Lore](../skills/forbidden-lore-skill.md) (Daemonology, Heresy, The Warp) (Int)
 
 **Talents:** Bloodcaller
 

@@ -3,7 +3,7 @@ title: "Adherent of Aleynikov (RT)"
 slug: adherent-of-aleynikov-rt
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [rt]
 tags: [alternate-rank, line-rt]
 sources:
@@ -41,22 +41,22 @@ Talents and traits introduced here: [Faith Healing](../talents/faith-healing.md)
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Medicae | 100 | Skill | — |
-| Navigation (Surface) | 100 | Skill | — |
+| [Medicae](../skills/medicae-skill.md) | 100 | Skill | — |
+| [Navigation](../skills/navigation-skill.md) (Surface) | 100 | Skill | — |
 | [Sound Constitution (x2)](../talents/sound-constitution.md) | 100 | Talent | — |
-| Medicae +10 | 200 | Skill | Medicae |
+| [Medicae](../skills/medicae-skill.md) +10 | 200 | Skill | Medicae |
 | [Peer (Workers)](../talents/peer.md) | 200 | Talent | Fel 30 |
 | [Peer (Feral Worlders)](../talents/peer.md) | 200 | Talent | Fel 30 |
 | [Meditation](../talents/meditation.md) | 200 | Talent | — |
 | [Resistance (Heat)](../talents/resistance.md) | 200 | Talent | — |
 | [Resistance (Cold)](../talents/resistance.md) | 200 | Talent | — |
-| Survival | 200 | Skill | — |
+| [Survival](../skills/survival-skill.md) | 200 | Skill | — |
 | [Sprint](../talents/sprint.md) | 200 | Talent | — |
-| Tracking | 200 | Skill | — |
-| Chem-Use | 300 | Skill | — |
-| Medicae +20 | 300 | Skill | Medicae +10 |
-| Scholastic Lore (Chymistry) | 300 | Skill | — |
-| Command | 400 | Skill | — |
+| [Tracking](../skills/tracking-skill.md) | 200 | Skill | — |
+| [Chem-Use](../skills/chem-use-skill.md) | 300 | Skill | — |
+| [Medicae](../skills/medicae-skill.md) +20 | 300 | Skill | Medicae +10 |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Chymistry) | 300 | Skill | — |
+| [Command](../skills/command-skill.md) | 400 | Skill | — |
 | [Polyglot](../talents/polyglot.md) | 400 | Talent | Int 40, Fel 30 |
 | [Air of Authority](../talents/air-of-authority.md) | 500 | Talent | Fel 30 |
 | [Divine Ministration](../talents/divine-ministration.md) | 500 | Talent | Pure Faith |

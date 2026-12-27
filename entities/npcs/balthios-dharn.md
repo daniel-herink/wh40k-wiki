@@ -33,7 +33,7 @@ sources:
 | Armour | 1 | 2 | 2 | 4 | 2 | 2 |
 | Total defence | 5 | 6 | 6 | 8 | 6 | 6 |
 
-**Skills:** Charm (Fel) +10, Dodge (Ag), Linguistics (High Gothic) (Int) +20, Scholastic Lore (Imperial Creed) +10, Survival (Per) +20
+**Skills:** [Charm](../skills/charm-skill.md) (Fel) +10, [Dodge](../skills/dodge-skill.md) (Ag), [Linguistics](../skills/linguistics-skill.md) (High Gothic) (Int) +20, [Scholastic Lore](../skills/scholastic-lore-skill.md) (Imperial Creed) +10, [Survival](../skills/survival-skill.md) (Per) +20
 
 **Talents:** [Hardy](../talents/hardy.md), [Hatred](../talents/hatred.md) (Heretics)
 
@@ -45,7 +45,7 @@ sources:
 
 ### Special rules
 
-**Fiery Oratory:** Once per encounter, Balthios may make an Ordinary (+10) Charm test as a Full Action. If he succeeds, each ally within 10 metres gains the Hatred (Heretics) talent until the end of the encounter.
+**Fiery Oratory:** Once per encounter, Balthios may make an Ordinary (+10) [Charm](../skills/charm-skill.md) test as a Full Action. If he succeeds, each ally within 10 metres gains the Hatred (Heretics) talent until the end of the encounter.
 
 _Source: DH2 Forgotten Gods, p. 52_
 

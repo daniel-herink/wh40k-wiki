@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 12
 
-**Skills:** Awareness (Per), Barter (Fel), Charm (Fel), Command (Fel), Common Lore (Ecclesiarchy +20, Imperial Creed +10, Imperium +10, Iocanthos +10) (Int), Deceive (Fel), Inquiry (Fel), Forbidden Lore (Heresy) (Int), Literacy (Int) +10, Performer (Singer) (Fel), Scholastic Lore (Legend) (Int), Secret Tongue (Ecclesiarchy) (Int), Speak Language (Low Gothic, High Gothic) (Int), Trade (Cook (Int), Steward (Fel))
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Barter](../skills/barter-skill.md) (Fel), [Charm](../skills/charm-skill.md) (Fel), [Command](../skills/command-skill.md) (Fel), [Common Lore](../skills/common-lore-skill.md) (Ecclesiarchy +20, Imperial Creed +10, Imperium +10, Iocanthos +10) (Int), [Deceive](../skills/deceive-skill.md) (Fel), [Inquiry](../skills/inquiry-skill.md) (Fel), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Heresy) (Int), [Literacy](../skills/literacy-skill.md) (Int) +10, [Performer](../skills/performer-skill.md) (Singer) (Fel), [Scholastic Lore](../skills/scholastic-lore-skill.md) (Legend) (Int), [Secret Tongue](../skills/secret-tongue-skill.md) (Ecclesiarchy) (Int), [Speak Language](../skills/speak-language-skill.md) (Low Gothic, High Gothic) (Int), [Trade](../skills/trade-skill.md) (Cook (Int), Steward (Fel))
 
 **Talents:** [Basic Weapon Training](../talents/basic-weapon-training.md) (Primitive, SP), [Melee Weapon Training](../talents/melee-weapon-training.md) (Primitive), [Nerves of Steel](../talents/nerves-of-steel.md), [Peer](../talents/peer.md) (Ecclesiarchy), [Resistance](../talents/resistance.md) (Heat), [Sound Constitution](../talents/sound-constitution.md) (×2)
 

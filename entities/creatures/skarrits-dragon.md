@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 10
 
-**Skills:** Dodge
+**Skills:** [Dodge](../skills/dodge-skill.md)
 
 **Talents:** [Iron Jaw](../talents/iron-jaw.md)
 

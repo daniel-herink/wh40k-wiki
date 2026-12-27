@@ -45,7 +45,7 @@ The Fixer gains an extra Comrade. He can select this Advance up to a number of t
 
 **Cost:** 500 xp
 
-When the Fixer makes a Charm, Deceive, or Intimidate Test while assisted by one or more Comrades, he gains a +10 bonus for each Comrade assisting him.
+When the Fixer makes a [Charm](../skills/charm-skill.md), [Deceive](../skills/deceive-skill.md), or [Intimidate](../skills/intimidate-skill.md) Test while assisted by one or more Comrades, he gains a +10 bonus for each Comrade assisting him.
 
 ### Feigned Flank
 
@@ -53,7 +53,7 @@ When the Fixer makes a Charm, Deceive, or Intimidate Test while assisted by one 
 
 **Cost:** 300 xp
 
-The Fixer can have any number of his Comrades within communication range participate in this Order. At the beginning of a Combat Encounter, so long as he is not Surprised, the Fixer may make a Difficult (–10) Deceive Test with a +10 bonus for each Comrade participating in this Order, Opposed by each enemy’s Scrutiny. Each foe who loses this Opposed Test suffers a penalty to his Initiative equal to the number of Degrees of Success by which the Fixer won the Opposed Test.
+The Fixer can have any number of his Comrades within communication range participate in this Order. At the beginning of a Combat Encounter, so long as he is not Surprised, the Fixer may make a Difficult (–10) [Deceive](../skills/deceive-skill.md) Test with a +10 bonus for each Comrade participating in this Order, Opposed by each enemy’s Scrutiny. Each foe who loses this Opposed Test suffers a penalty to his Initiative equal to the number of Degrees of Success by which the Fixer won the Opposed Test.
 
 _Source: OW Shield of Humanity, p. 71–74_
 

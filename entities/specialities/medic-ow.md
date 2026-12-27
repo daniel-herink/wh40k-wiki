@@ -3,7 +3,7 @@ title: "Medic (OW)"
 slug: medic-ow
 type: ow-speciality
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [ow]
 tags: [speciality, guardsman, line-ow]
 sources:
@@ -21,7 +21,7 @@ Only War [Guardsman speciality](specialities.md).
 
 **Starting Aptitudes:** Ballistic Skill, Fieldcraft, Intelligence, Knowledge, Perception, Willpower.
 
-**Starting Skills:** Medicae, Scholastic Lore (Chymistry), Scrutiny or Trade (Chymist).
+**Starting Skills:** [Medicae](../skills/medicae-skill.md), [Scholastic Lore](../skills/scholastic-lore-skill.md) (Chymistry), [Scrutiny](../skills/scrutiny-skill.md) or [Trade](../skills/trade-skill.md) (Chymist).
 
 **Starting Talents:** [Cold Hearted](../talents/cold-hearted.md) or [Jaded](../talents/jaded.md), [Weapon Training](../talents/weapon-training.md) (Las or Solid Projectile, Low-Tech).
 
@@ -39,7 +39,7 @@ These are Advances that may be purchased by the Medic to enhance the abilities o
 
 **Cost:** 250 xp
 
-The Comrade assists the Medic in treating his patients, quickly responding to any situation that arises. For Extended Care Medicae Tests, the Medic’s Comrade counts as an assistant trained in Medicae. Additionally, the Medic’s Medicae Test suffers no penalty for additional patients.
+The Comrade assists the Medic in treating his patients, quickly responding to any situation that arises. For Extended Care [Medicae](../skills/medicae-skill.md) Tests, the Medic’s Comrade counts as an assistant trained in Medicae. Additionally, the Medic’s Medicae Test suffers no penalty for additional patients.
 
 ### Field Treatment
 
@@ -47,7 +47,7 @@ The Comrade assists the Medic in treating his patients, quickly responding to an
 
 **Cost:** 300 xp
 
-The Comrade acts as a natural extension of the Medic on the battlefield. The Medic relays him complex medical instructions, and the Comrade obeys with precision. As long as his Comrade is within range of communication, the Medic may perform Medicae Tests on any character next to the Comrade at a –10 penalty.
+The Comrade acts as a natural extension of the Medic on the battlefield. The Medic relays him complex medical instructions, and the Comrade obeys with precision. As long as his Comrade is within range of communication, the Medic may perform [Medicae](../skills/medicae-skill.md) Tests on any character next to the Comrade at a –10 penalty.
 
 ## Recommended advances
 
@@ -61,16 +61,16 @@ The Comrade acts as a natural extension of the Medic on the battlefield. The Med
 | Perception – Intermediate | Characteristic | Perception – Simple |
 | Willpower – Simple | Characteristic | — |
 | Willpower – Intermediate | Characteristic | Willpower – Simple |
-| Awareness | Skill | — |
-| Awareness +10 | Skill | Awareness |
-| Dodge | Skill | — |
-| Dodge +10 | Skill | Dodge |
-| Medicae +10 | Skill | Medicae |
-| Scholastic Lore (Chymistry) +10 | Skill | Scholastic Lore (Chymistry) |
-| Scrutiny† | Skill | — |
-| Scrutiny +10 | Skill | Scrutiny |
-| Trade (Chymist)† | Skill | — |
-| Trade (Chymist) +10 | Skill | Trade (Chymist) |
+| [Awareness](../skills/awareness-skill.md) | Skill | — |
+| [Awareness](../skills/awareness-skill.md) +10 | Skill | Awareness |
+| [Dodge](../skills/dodge-skill.md) | Skill | — |
+| [Dodge](../skills/dodge-skill.md) +10 | Skill | Dodge |
+| [Medicae](../skills/medicae-skill.md) +10 | Skill | Medicae |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Chymistry) +10 | Skill | Scholastic Lore (Chymistry) |
+| [Scrutiny](../skills/scrutiny-skill.md)† | Skill | — |
+| [Scrutiny](../skills/scrutiny-skill.md) +10 | Skill | Scrutiny |
+| [Trade](../skills/trade-skill.md) (Chymist)† | Skill | — |
+| [Trade](../skills/trade-skill.md) (Chymist) +10 | Skill | Trade (Chymist) |
 | [Cold Hearted](../talents/cold-hearted.md)† | Talent | — |
 | [Combat Sense](../talents/combat-sense.md) | Talent | Per 30 |
 | [Die Hard](../talents/die-hard.md) | Talent | WP 40 |

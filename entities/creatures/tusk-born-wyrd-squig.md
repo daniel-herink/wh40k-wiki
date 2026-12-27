@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 4
 
-**Skills:** Awareness (Per) +10, Intimidate (S), Tracking (Int) +10
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +10, [Intimidate](../skills/intimidate-skill.md) (S), [Tracking](../skills/tracking-skill.md) (Int) +10
 
 **Talents:** [Berserk Charge](../talents/berserk-charge.md), [Furious Assault](../talents/furious-assault.md)
 

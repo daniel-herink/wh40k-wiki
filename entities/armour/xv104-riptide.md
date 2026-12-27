@@ -37,7 +37,7 @@ Each XV104 Riptide contains a dangerous and experimental drive called a nova rea
 
 ### Nova Charge
 
-Once per Round, as a Half Action or Reaction, an Explorer piloting a Riptide may overload the nova reactor and make a Difficult (–10) Tech-Use Test. If he fails the Test, he suffers 1 Damage ignoring Armour and Toughness Bonus as the reactor violently overheats, plus 1 additional Damage per Degree of Failure he scored on the Test. If he succeeds, the Explorer applies one of the following benefits to the Riptide until the end of his next Turn:
+Once per Round, as a Half Action or Reaction, an Explorer piloting a Riptide may overload the nova reactor and make a Difficult (–10) [Tech-Use](../skills/tech-use-skill.md) Test. If he fails the Test, he suffers 1 Damage ignoring Armour and Toughness Bonus as the reactor violently overheats, plus 1 additional Damage per Degree of Failure he scored on the Test. If he succeeds, the Explorer applies one of the following benefits to the Riptide until the end of his next Turn:
 
 - The Riptide gains a Force Field with a Protection Rating of 10, plus 10 per Degree of Success the Explorer scored on the Test (to a maximum of 95). This Field does not Overload.
 - One of the Riptide’s weapons gains the [Storm](../qualities/storm-quality.md) Quality.

@@ -3,7 +3,7 @@ title: "Death Cult Assassin (DH1)"
 slug: death-cult-assassin-dh1
 type: career
 created: 2026-12-23
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dh1]
 tags: [career, ascended-career, line-dh1]
 sources:
@@ -94,7 +94,7 @@ Rank 9, 13,000–16,999 xp.
 | [Exotic Weapon Training (Choose One)](../talents/exotic-weapon-training.md) | 500 | Talent | — |
 | [Sound Constitution](../talents/sound-constitution.md) | 500 | Talent | — |
 | [Guardian](../talents/guardian.md) | 500 | Talent | Ag 40 |
-| Secret Tongue (Throne Agent) | 500 | Skill | — |
+| [Secret Tongue](../skills/secret-tongue-skill.md) (Throne Agent) | 500 | Skill | — |
 
 ### Rank 10
 

@@ -3,7 +3,7 @@ title: "Ethereal Aun\u2019Roh"
 slug: ethereal-aunroh
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [rt]
 tags: [npc, tau-empire, line-rt]
 sources:
@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 2
 
-**Skills:** Awareness (Per) +20, Common Lore (Tau Empire) Charm (Fel) +20, Dodge (Ag), Inquiry (Fel) +20, Logic (Int) +10, Medicae (Int), Scrutiny (Per) +20, Speak Language (Tau, Low Gothic) (Int), Tech-Use (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +20, [Common Lore](../skills/common-lore-skill.md) (Tau Empire) Charm (Fel) +20, [Dodge](../skills/dodge-skill.md) (Ag), [Inquiry](../skills/inquiry-skill.md) (Fel) +20, [Logic](../skills/logic-skill.md) (Int) +10, [Medicae](../skills/medicae-skill.md) (Int), [Scrutiny](../skills/scrutiny-skill.md) (Per) +20, [Speak Language](../skills/speak-language-skill.md) (Tau, Low Gothic) (Int), [Tech-Use](../skills/tech-use-skill.md) (Int)
 
 **Talents:** [Master Orator](../talents/master-orator.md), [Resistance](../talents/resistance.md) (Fear, Psychic Techniques)
 

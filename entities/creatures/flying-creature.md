@@ -36,7 +36,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Wounds:** 4
 
-**Skills:** Awareness (Per) +20, Concealment (Ag) +10
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +20, [Concealment](../skills/concealment-skill.md) (Ag) +10
 
 **Talents:** [Swift Attack](../talents/swift-attack.md)
 
@@ -70,7 +70,7 @@ _Source: DH1 Core Rulebook, p. 350_
 
 **Total TB:** 1
 
-**Skills:** Awareness (Per) +20, Concealment (Ag), Dodge (Ag)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +20, [Concealment](../skills/concealment-skill.md) (Ag), [Dodge](../skills/dodge-skill.md) (Ag)
 
 **Talents:** [Swift Attack](../talents/swift-attack.md)
 

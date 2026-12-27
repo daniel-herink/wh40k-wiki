@@ -41,7 +41,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Total TB:** 9
 
-**Skills:** Awareness (Per) +10, Dodge (Ag), Deceive (Fel) +20, Intimidate (S), Parry (WS) +10, Stealth (Ag) +10, Survival (Per)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +10, [Dodge](../skills/dodge-skill.md) (Ag), [Deceive](../skills/deceive-skill.md) (Fel) +20, [Intimidate](../skills/intimidate-skill.md) (S), [Parry](../skills/parry-skill.md) (WS) +10, [Stealth](../skills/stealth-skill.md) (Ag) +10, [Survival](../skills/survival-skill.md) (Per)
 
 **Talents:** [Ambidextrous](../talents/ambidextrous.md), [Cold Hearted](../talents/cold-hearted.md), [Combat Master](../talents/combat-master.md), [Dual Shot](../talents/dual-shot.md), [Dual Strike](../talents/dual-strike.md), [Heightened Senses](../talents/heightened-senses.md) (Smell), [Jaded](../talents/jaded.md), [Nerves of Steel](../talents/nerves-of-steel.md), [Sprint](../talents/sprint.md), [Two-Weapon Wielder](../talents/two-weapon-wielder.md) (Melee, Ranged)
 
@@ -106,7 +106,7 @@ _Source: OW Enemies of the Imperium, p. 83–84_
 | Armour | 2 | 4 | 4 | 4 | 2 | 2 |
 | Total defence | 7 | 9 | 9 | 9 | 7 | 7 |
 
-**Skills:** Awareness (Per) +10, Deceive (Fel) +20, Dodge (Ag) +10, Intimidate (S), Parry (WS) +10, Stealth (Ag) +10, Survival (Per)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +10, [Deceive](../skills/deceive-skill.md) (Fel) +20, [Dodge](../skills/dodge-skill.md) (Ag) +10, [Intimidate](../skills/intimidate-skill.md) (S), [Parry](../skills/parry-skill.md) (WS) +10, [Stealth](../skills/stealth-skill.md) (Ag) +10, [Survival](../skills/survival-skill.md) (Per)
 
 **Talents:** [Ambidextrous](../talents/ambidextrous.md), [Combat Master](../talents/combat-master.md), [Die Hard](../talents/die-hard.md), [Jaded](../talents/jaded.md), [Sprint](../talents/sprint.md), [Two-Weapon Wielder](../talents/two-weapon-wielder.md) (Melee, Ranged)
 

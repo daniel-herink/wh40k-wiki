@@ -26,7 +26,7 @@ sources:
 
 **Armour:** Heavy work gear (All 2)
 
-**Skills:** Awareness (Int), Lore: Common (Imperium) (Imperial Navy) (Int), Speak Language (Low Gothic) (Int), Trade (Technomat) (Shipwright) (Int), Tech-Use (Int) +20
+**Skills:** [Awareness](../skills/awareness-skill.md) (Int), [Lore: Common](../skills/common-lore-skill.md) (Imperium) (Imperial Navy) (Int), [Speak Language](../skills/speak-language-skill.md) (Low Gothic) (Int), [Trade](../skills/trade-skill.md) (Technomat) (Shipwright) (Int), [Tech-Use](../skills/tech-use-skill.md) (Int) +20
 
 **Talents:** [Technical Knock](../talents/technical-knock.md)
 

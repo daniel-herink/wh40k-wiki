@@ -3,7 +3,7 @@ title: "Recidivist"
 slug: recidivist
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dh1]
 tags: [creature, outlaws-and-renegades, line-dh1]
 sources:
@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 12
 
-**Skills:** Awareness (Per), Barter (Fel), Blather (Fel), Carouse (T) +10, Chem-Use (Int), Common Lore (Underworld) (Int), Deceive (Fel) +10, Intimidate (S), Security (Ag), Speak Language (Low Gothic) (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Barter](../skills/barter-skill.md) (Fel), [Blather](../skills/blather-skill.md) (Fel), [Carouse](../skills/carouse-skill.md) (T) +10, [Chem-Use](../skills/chem-use-skill.md) (Int), [Common Lore](../skills/common-lore-skill.md) (Underworld) (Int), [Deceive](../skills/deceive-skill.md) (Fel) +10, [Intimidate](../skills/intimidate-skill.md) (S), [Security](../skills/security-skill.md) (Ag), [Speak Language](../skills/speak-language-skill.md) (Low Gothic) (Int)
 
 **Talents:** [Basic Weapon Training](../talents/basic-weapon-training.md) (SP), [Melee Weapon Training](../talents/melee-weapon-training.md) (Primitive), [Pistol Training](../talents/pistol-training.md) (Las, SP)
 

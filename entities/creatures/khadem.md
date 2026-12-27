@@ -3,7 +3,7 @@ title: "Khadem"
 slug: khadem
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [rt]
 tags: [creature, heretics-and-cultists, line-rt]
 sources:
@@ -24,11 +24,11 @@ sources:
 
 **Wounds:** 10
 
-**Skills:** Awareness (Per), Barter (Fel), Chem-Use (Int), Concealment (Ag), Deceive (Fel), Secret Tongue (Slave Cant) (Int), Tech-Use (Int), Trade (Labourer or Scavenger)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Barter](../skills/barter-skill.md) (Fel), [Chem-Use](../skills/chem-use-skill.md) (Int), [Concealment](../skills/concealment-skill.md) (Ag), [Deceive](../skills/deceive-skill.md) (Fel), [Secret Tongue](../skills/secret-tongue-skill.md) (Slave Cant) (Int), [Tech-Use](../skills/tech-use-skill.md) (Int), [Trade](../skills/trade-skill.md) (Labourer or Scavenger)
 
 **Talents:** Basic Weapon Traning (Universal), [Frenzy](../talents/frenzy.md), [Jaded](../talents/jaded.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Universal), [Resistance](../talents/resistance.md) (Poisons)
 
-**Mutations and Malignancies:** Grotesque (–20 to Fellowship Tests made to interact with “normals.” +10 to Intimidate Tests), Mental Regressive, Tox Blood, Vile Deformity, Corrupted Flesh, Corrosive Bile (1d10+2 E; Tearing).
+**Mutations and Malignancies:** Grotesque (–20 to Fellowship Tests made to interact with “normals.” +10 to [Intimidate](../skills/intimidate-skill.md) Tests), Mental Regressive, Tox Blood, Vile Deformity, Corrupted Flesh, Corrosive Bile (1d10+2 E; Tearing).
 
 **Traits:** [Dark Sight](../traits/dark-sight.md), [Fear](../traits/fear.md) (1), [Natural Armour](../traits/natural-armour.md) (4)
 

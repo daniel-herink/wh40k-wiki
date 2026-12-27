@@ -3,7 +3,7 @@ title: "Witch Finder (RT)"
 slug: witch-finder-rt
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [rt]
 tags: [alternate-rank, line-rt]
 sources:
@@ -41,23 +41,23 @@ Talents and traits introduced here: [Mind Sight](../talents/mind-sight.md).
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Interrogation | 100 | Skill | — |
-| Scrutiny | 100 | Skill | — |
+| [Interrogation](../skills/interrogation-skill.md) | 100 | Skill | — |
+| [Scrutiny](../skills/scrutiny-skill.md) | 100 | Skill | — |
 | [Takedown](../talents/takedown.md) | 200 | Talent | — |
 | [Disarm](../talents/disarm.md) | 200 | Talent | Ag 30 |
-| Psyniscience | 200 | Skill | — |
+| [Psyniscience](../skills/psyniscience-skill.md) | 200 | Skill | — |
 | [Sound Constitution (x2)](../talents/sound-constitution.md) | 200 | Talent | — |
 | [Armour of Contempt](../talents/armour-of-contempt.md) | 300 | Talent | WP 40 |
-| Forbidden Lore (Psykers) | 300 | Skill | — |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Psykers) | 300 | Skill | — |
 | [Hatred (Psykers)](../talents/hatred.md) | 300 | Talent | — |
-| Inquiry | 300 | Skill | — |
-| Interrogation +10 | 300 | Skill | Interrogation |
+| [Inquiry](../skills/inquiry-skill.md) | 300 | Skill | — |
+| [Interrogation](../skills/interrogation-skill.md) +10 | 300 | Skill | Interrogation |
 | [Melee Weapon Training (Shock)](../talents/melee-weapon-training.md) | 300 | Talent | — |
 | [Paranoia](../talents/paranoia.md) | 300 | Talent | — |
 | [Pure Faith](../talents/pure-faith.md) | 300 | Talent | — |
 | [Resistance (Psychic Powers)](../talents/resistance.md) | 300 | Talent | — |
-| Scrutiny +10 | 300 | Skill | Scrutiny |
-| Disguise | 400 | Skill | — |
+| [Scrutiny](../skills/scrutiny-skill.md) +10 | 300 | Skill | Scrutiny |
+| [Disguise](../skills/disguise-skill.md) | 400 | Skill | — |
 | [Exotic Weapon Training (Webber)](../talents/exotic-weapon-training.md) | 400 | Talent | — |
 | [Exotic Weapon Training (Web Pistol)](../talents/exotic-weapon-training.md) | 400 | Talent | — |
 | [Resistance (Fear)](../talents/resistance.md) | 400 | Talent | — |

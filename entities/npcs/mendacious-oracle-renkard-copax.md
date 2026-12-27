@@ -33,7 +33,7 @@ sources:
 
 **Infamy Points:** 3
 
-**Skills:** Common Lore (Imperium, Koronus Expanse, Screaming Vortex) +20, Deceive (Fel) (+20), Forbidden Lore (Int) (Daemonology, Heresy, Mutants, Psykers, the Warp, Xenos) +30, Inquiry (Fel), Linguistics (Int), Logic (Int) +30, Psyniscience (Int) (+30), Scholastic Lore (Int) (Legend, Occult, Philosophy) +20
+**Skills:** [Common Lore](../skills/common-lore-skill.md) (Imperium, Koronus Expanse, Screaming Vortex) +20, [Deceive](../skills/deceive-skill.md) (Fel) (+20), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Int) (Daemonology, Heresy, Mutants, Psykers, the Warp, Xenos) +30, [Inquiry](../skills/inquiry-skill.md) (Fel), [Linguistics](../skills/linguistics-skill.md) (Int), [Logic](../skills/logic-skill.md) (Int) +30, [Psyniscience](../skills/psyniscience-skill.md) (Int) (+30), [Scholastic Lore](../skills/scholastic-lore-skill.md) (Int) (Legend, Occult, Philosophy) +20
 
 **Talents:** [Air of Authority](../talents/air-of-authority.md), [Cold Hearted](../talents/cold-hearted.md), [Foresight](../talents/foresight.md), [Paranoia](../talents/paranoia.md), [Psy Rating](../talents/psy-rating.md) 6, [Sacrifice](../talents/sacrifice.md), [Strong Minded](../talents/strong-minded.md), [Warp Lock](../talents/warp-lock.md)
 

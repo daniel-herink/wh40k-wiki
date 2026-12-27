@@ -111,7 +111,7 @@ _Source: OW Shield of Humanity, p. 133_
 
 ### Description
 
-Some vehicles contain extra drive motors in the event of malfunction or difficult terrain. Tech Use tests to repair this vehicle gain a +20 bonus. When attempting to specifically restore a Drive Damaged result, the Tech Use test is considered two steps easier in addition.
+Some vehicles contain extra drive motors in the event of malfunction or difficult terrain. [Tech Use](../skills/tech-use-skill.md) tests to repair this vehicle gain a +20 bonus. When attempting to specifically restore a Drive Damaged result, the Tech Use test is considered two steps easier in addition.
 
 _Source: RT The Fringe is Yours, p. 148 (fan)_
 
@@ -189,7 +189,7 @@ _Source: RT The Fringe is Yours, p. 148 (fan)_
 
 ### Description
 
-A set of augurs built into a number of Mechanicum vehicles, most predate the Imperium itself, which makes their use rare and preservation important. Attendant Techpriests can uses them to scan enemy positions and coordinate allies. The Explorator Augury Web allows the vehicle to move up to double its Tactical Speed as a free action before initiative is rolled in an encounter. The vehicle moves normally afterwards. It may function in two modes, switched by the driver as a Half Action. In Relay Mode, any character using this equipment also gains a +20 to Command Skill tests and may reroll any failed Command Skill tests. The character may use his Command skill to affect a number of squads, units, or other teams equal to his Fellowship bonus. This effect combines with Fellowship-based Talents such as Iron Discipline, Master Orator, and the like. In Disruption mode, any enemy within 5km suffers a -20 to Command tests, and must reroll successful Command tests. This upgrade may only be mounted on the Macrocarid Explorator, and reduces its transport capacity to 8 Armsmen and supporting gear.
+A set of augurs built into a number of Mechanicum vehicles, most predate the Imperium itself, which makes their use rare and preservation important. Attendant Techpriests can uses them to scan enemy positions and coordinate allies. The Explorator Augury Web allows the vehicle to move up to double its Tactical Speed as a free action before initiative is rolled in an encounter. The vehicle moves normally afterwards. It may function in two modes, switched by the driver as a Half Action. In Relay Mode, any character using this equipment also gains a +20 to [Command](../skills/command-skill.md) Skill tests and may reroll any failed Command Skill tests. The character may use his Command skill to affect a number of squads, units, or other teams equal to his Fellowship bonus. This effect combines with Fellowship-based Talents such as Iron Discipline, Master Orator, and the like. In Disruption mode, any enemy within 5km suffers a -20 to Command tests, and must reroll successful Command tests. This upgrade may only be mounted on the Macrocarid Explorator, and reduces its transport capacity to 8 Armsmen and supporting gear.
 
 _Source: RT The Fringe is Yours, p. 148 (fan)_
 
@@ -253,7 +253,7 @@ _Source: RT The Fringe is Yours, p. 149 (fan)_
 
 ### Description
 
-A catch-all term for a number of adaptations, rough terrain modifications give vehicles a greater ability to traverse hazardous terrain. These adaptations include different types of track links, more robust drive wheels, reinforced axles, widely spaced “feet” for walkers and even sophisticated vectored engines for skimmers. Rough terrain modifications allow a vehicle’s driver to reroll one failed Operate Test per Turn when navigating difficult terrain (see page 272 of the Only War Core Rulebook). Vehicles with the Skimmer Vehicle Trait with this Upgrade increase their Manoeuvrability by +10.
+A catch-all term for a number of adaptations, rough terrain modifications give vehicles a greater ability to traverse hazardous terrain. These adaptations include different types of track links, more robust drive wheels, reinforced axles, widely spaced “feet” for walkers and even sophisticated vectored engines for skimmers. Rough terrain modifications allow a vehicle’s driver to reroll one failed [Operate](../skills/operate-skill.md) Test per Turn when navigating difficult terrain (see page 272 of the Only War Core Rulebook). Vehicles with the Skimmer Vehicle Trait with this Upgrade increase their Manoeuvrability by +10.
 
 _Source: OW Shield of Humanity, p. 134_
 

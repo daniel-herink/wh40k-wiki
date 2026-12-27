@@ -33,7 +33,7 @@ sources:
 | Armour | 1 | 2 | 2 | 3 | 2 | 2 |
 | Total defence | 5 | 6 | 6 | 7 | 6 | 6 |
 
-**Skills:** Deceive (Fel) +20, Intimidate (S), Psyniscience (Per) +10
+**Skills:** [Deceive](../skills/deceive-skill.md) (Fel) +20, [Intimidate](../skills/intimidate-skill.md) (S), [Psyniscience](../skills/psyniscience-skill.md) (Per) +10
 
 **Talents:** [Resistance](../talents/resistance.md) (Cold), [Warp Sense](../talents/warp-sense.md)
 

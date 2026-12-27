@@ -29,7 +29,7 @@ sources:
 
 **Total TB:** 3
 
-**Skills:** Awareness (Per), Charm (Fel), Deceive (Fel), Medicae (Int), Navigate (Surface) (Int) +10, Stealth (Ag) +10, Survival (Per) +10
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Charm](../skills/charm-skill.md) (Fel), [Deceive](../skills/deceive-skill.md) (Fel), [Medicae](../skills/medicae-skill.md) (Int), [Navigate](../skills/navigate-skill.md) (Surface) (Int) +10, [Stealth](../skills/stealth-skill.md) (Ag) +10, [Survival](../skills/survival-skill.md) (Per) +10
 
 **Talents:** [Heightened Senses](../talents/heightened-senses.md) (All)
 

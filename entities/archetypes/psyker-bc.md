@@ -22,7 +22,7 @@ Black Crusade [archetype](archetypes.md).
 
 **Characteristic Bonus:** Psykers gain +5 Willpower
 
-**Starting Skills:** Awareness, Psyniscience, Forbidden Lore (Psykers), Deceive or Intimidate, Dodge or Parry
+**Starting Skills:** [Awareness](../skills/awareness-skill.md), [Psyniscience](../skills/psyniscience-skill.md), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Psykers), [Deceive](../skills/deceive-skill.md) or [Intimidate](../skills/intimidate-skill.md), [Dodge](../skills/dodge-skill.md) or [Parry](../skills/parry-skill.md)
 
 **Starting Talents:** [Psy Rating](../talents/psy-rating.md) 3, [Jaded](../talents/jaded.md), Up to 500 xp worth of Psychic Powers chosen from the Unaligned, Divination, Telepathy, or Telekinesis Disciplines (see Chapter VI: The Powers of the Warp), [Weapon Training](../talents/weapon-training.md) (Primary), Weapon Training (Las) or Weapon Training (SP) or Weapon Training (Shock), [Warp Sense](../talents/warp-sense.md) or [Child of the Warp](../talents/child-of-the-warp.md)
 

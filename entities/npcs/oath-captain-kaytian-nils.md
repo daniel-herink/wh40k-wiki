@@ -43,7 +43,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Armour:** 4 on all locations, total defence 7
 
-**Skills:** Awareness (Per) +20, Common Lore (Underworld) (Int) +10, Inquiry (Fel) +10, Interrogation (WP), Navigate (Int) +10, Scrutiny (Per) +10, Tech-Use (Int) +10
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +20, [Common Lore](../skills/common-lore-skill.md) (Underworld) (Int) +10, [Inquiry](../skills/inquiry-skill.md) (Fel) +10, [Interrogation](../skills/interrogation-skill.md) (WP), [Navigate](../skills/navigate-skill.md) (Int) +10, [Scrutiny](../skills/scrutiny-skill.md) (Per) +10, [Tech-Use](../skills/tech-use-skill.md) (Int) +10
 
 **Talents:** [Die Hard](../talents/die-hard.md), [Disarm](../talents/disarm.md), [Iron Jaw](../talents/iron-jaw.md), [Keen Intuition](../talents/keen-intuition.md), [Takedown](../talents/takedown.md)
 
@@ -86,7 +86,7 @@ _Source: DH2 Forgotten Gods, p. 43–44_
 
 **Armour:** 4 on all locations, total defence 7
 
-**Skills:** Awareness (Per) +20, Common Lore (Underworld) (Int) +10, Inquiry (Fel) +10, Interrogation (WP), Navigate (Int) +10, Scrutiny (Per) +10, Tech-Use (Int) +10
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +20, [Common Lore](../skills/common-lore-skill.md) (Underworld) (Int) +10, [Inquiry](../skills/inquiry-skill.md) (Fel) +10, [Interrogation](../skills/interrogation-skill.md) (WP), [Navigate](../skills/navigate-skill.md) (Int) +10, [Scrutiny](../skills/scrutiny-skill.md) (Per) +10, [Tech-Use](../skills/tech-use-skill.md) (Int) +10
 
 **Talents:** [Die Hard](../talents/die-hard.md), [Disarm](../talents/disarm.md), [Iron Jaw](../talents/iron-jaw.md), [Keen Intuition](../talents/keen-intuition.md), [Takedown](../talents/takedown.md)
 

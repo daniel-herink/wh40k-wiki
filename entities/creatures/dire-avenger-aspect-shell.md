@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 20
 
-**Skills:** Acrobatics (Ag) +10, Awareness (Per), Climb (S), Demolition, Dodge (Ag) +10, Drive (Ground, Skimmer) (Ag), Intimidate (S), Speak Language (Eldar, Low Gothic), Survival (Int), Tracking (Int)
+**Skills:** [Acrobatics](../skills/acrobatics-skill.md) (Ag) +10, [Awareness](../skills/awareness-skill.md) (Per), [Climb](../skills/climb-skill.md) (S), [Demolition](../skills/demolition-skill.md), [Dodge](../skills/dodge-skill.md) (Ag) +10, [Drive](../skills/drive-skill.md) (Ground, Skimmer) (Ag), [Intimidate](../skills/intimidate-skill.md) (S), [Speak Language](../skills/speak-language-skill.md) (Eldar, Low Gothic), [Survival](../skills/survival-skill.md) (Int), [Tracking](../skills/tracking-skill.md) (Int)
 
 **Talents:** [Basic Weapon Training](../talents/basic-weapon-training.md) (Universal), [Blademaster](../talents/blademaster.md), [Catfall](../talents/catfall.md), [Combat Master](../talents/combat-master.md), [Die Hard](../talents/die-hard.md), [Duty Unto Death](../talents/duty-unto-death.md), [Exotic Weapon Training](../talents/exotic-weapon-training.md) (Shuriken Pistol, Shuriken Catapult), [Frenzy](../talents/frenzy.md), [Heightened Senses](../talents/heightened-senses.md) (Sight, Sound), [Iron Jaw](../talents/iron-jaw.md), [Last Man Standing](../talents/last-man-standing.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Universal), [Mighty Shot](../talents/mighty-shot.md), [Nerves of Steel](../talents/nerves-of-steel.md), [Pistol Weapon Training](../talents/pistol-weapon-training.md) (Universal), [Quick Draw](../talents/quick-draw.md), [Rapid Reload](../talents/rapid-reload.md), [True Grit](../talents/true-grit.md), [Wall of Steel](../talents/wall-of-steel.md)
 

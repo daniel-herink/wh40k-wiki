@@ -3,7 +3,7 @@ title: "Outcast (DH2)"
 slug: outcast-dh2
 type: dh2-background
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dh2]
 tags: [background, line-dh2]
 sources:
@@ -19,7 +19,7 @@ Living in the shadow of the might of the Imperium, gangers, criminals, and dregs
 
 ## Rules
 
-**Starting Skills:** Acrobatics or Sleight of Hand, Common Lore (Underworld), Deceive, Dodge, Stealth
+**Starting Skills:** [Acrobatics](../skills/acrobatics-skill.md) or [Sleight of Hand](../skills/sleight-of-hand-skill.md), [Common Lore](../skills/common-lore-skill.md) (Underworld), [Deceive](../skills/deceive-skill.md), [Dodge](../skills/dodge-skill.md), [Stealth](../skills/stealth-skill.md)
 
 **Starting Talents:** [Weapon Training](../talents/weapon-training.md) (Chain, and Las or Solid Projectile)
 

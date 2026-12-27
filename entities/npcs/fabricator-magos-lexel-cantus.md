@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 15
 
-**Skills:** Awareness (Per) +10, Command (Fel), Common Lore (Machine Cult, Tech) (Int), Dodge (Ag), Forbidden Lore (Archeotech, Adeptus Mechanicus, Heresy, Xenos) (Int) +10, Literacy (Int), Logic (Int) +10, Medicae (Int), Search (Per), Speak Language (High Gothic, Low Gothic), Tech Use (Int) +10
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +10, [Command](../skills/command-skill.md) (Fel), [Common Lore](../skills/common-lore-skill.md) (Machine Cult, Tech) (Int), [Dodge](../skills/dodge-skill.md) (Ag), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Archeotech, Adeptus Mechanicus, Heresy, Xenos) (Int) +10, [Literacy](../skills/literacy-skill.md) (Int), [Logic](../skills/logic-skill.md) (Int) +10, [Medicae](../skills/medicae-skill.md) (Int), [Search](../skills/search-skill.md) (Per), [Speak Language](../skills/speak-language-skill.md) (High Gothic, Low Gothic), [Tech Use](../skills/tech-use-skill.md) (Int) +10
 
 **Talents:** [Autosanguine](../talents/autosanguine.md), [Binary Chatter](../talents/binary-chatter.md), [Chem Geld](../talents/chem-geld.md), [Concealed Cavity](../talents/concealed-cavity.md), [Die Hard](../talents/die-hard.md), Electrical Succor, [Electro Graft Use](../talents/electro-graft-use.md), [Energy Cache](../talents/energy-cache.md), [Foresight](../talents/foresight.md), [Independent Targeting](../talents/independent-targeting.md), [Logis Implant](../talents/logis-implant.md), [Mechadendrite Use](../talents/mechadendrite-use.md), [Prosanguine](../talents/prosanguine.md), [Resistance](../talents/resistance.md) (Fear, Psychic Powers), [Rite of Fear](../talents/rite-of-fear.md), [Sound Constitution](../talents/sound-constitution.md), [Total Recall](../talents/total-recall.md)
 

@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 10.
 
-**Skills:** Command (Fel) +10, Intimidate (S) +10, Parry (WS)
+**Skills:** [Command](../skills/command-skill.md) (Fel) +10, [Intimidate](../skills/intimidate-skill.md) (S) +10, [Parry](../skills/parry-skill.md) (WS)
 
 **Talents:** [Air of Authority](../talents/air-of-authority.md), [Berserk Charge](../talents/berserk-charge.md), [Bulging Biceps](../talents/bulging-biceps.md), [Combat Master](../talents/combat-master.md), [Crushing Blow](../talents/crushing-blow.md), [Fearless](../talents/fearless.md), [Furious Assault](../talents/furious-assault.md), [Hardy](../talents/hardy.md), [Iron Discipline](../talents/iron-discipline.md), [Iron Jaw](../talents/iron-jaw.md), [Street Fighting](../talents/street-fighting.md), [Swift Attack](../talents/swift-attack.md), [Thunder Charge](../talents/thunder-charge.md), [True Grit](../talents/true-grit.md)
 

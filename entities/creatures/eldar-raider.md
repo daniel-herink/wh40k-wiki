@@ -29,7 +29,7 @@ sources:
 
 **Total TB:** 3
 
-**Skills:** Acrobatics (Ag), Awareness (Per) +10, Barter (Fel), Ciphers (Underworld) (Int) +10, Commerce (Fel) +10, Deceive (Fel) +10, Dodge (Ag), Evaluate (Int) +10, Forbidden Lore (The Black Library, Xenos, The Warp) (Int), Gamble (Int), Navigation (Stellar) (Int), Pilot (Interface Craft, Jump Pack) (Ag), Medicae (Int), Silent Move (Ag) +10, Speak Language (Eldar, Low Gothic, Void Cant) (Int) +10, Trade (Int)
+**Skills:** [Acrobatics](../skills/acrobatics-skill.md) (Ag), [Awareness](../skills/awareness-skill.md) (Per) +10, [Barter](../skills/barter-skill.md) (Fel), [Ciphers](../skills/ciphers-skill.md) (Underworld) (Int) +10, [Commerce](../skills/commerce-skill.md) (Fel) +10, [Deceive](../skills/deceive-skill.md) (Fel) +10, [Dodge](../skills/dodge-skill.md) (Ag), [Evaluate](../skills/evaluate-skill.md) (Int) +10, [Forbidden Lore](../skills/forbidden-lore-skill.md) (The Black Library, Xenos, The Warp) (Int), [Gamble](../skills/gamble-skill.md) (Int), [Navigation](../skills/navigation-skill.md) (Stellar) (Int), [Pilot](../skills/pilot-skill.md) (Interface Craft, Jump Pack) (Ag), [Medicae](../skills/medicae-skill.md) (Int), [Silent Move](../skills/silent-move-skill.md) (Ag) +10, [Speak Language](../skills/speak-language-skill.md) (Eldar, Low Gothic, Void Cant) (Int) +10, [Trade](../skills/trade-skill.md) (Int)
 
 **Talents:** [Leap Up](../talents/leap-up.md), [Quick Draw](../talents/quick-draw.md), [Resistance](../talents/resistance.md) (Fear, Psychic Techniques), [Sprint](../talents/sprint.md)
 
@@ -53,6 +53,6 @@ _Source: RT Hostile Acquisitions, p. 127_
 
 Cruel and disdainful towards humans, Eldar pirates make perfect enemies for Rogue Traders. The Eldar Raiders listed below start with Enemy in Arms, taking several Weapon Training talents, Quick Draw, and Leap Up to represent an agile and quick combat style. Next, they are motivated by Greed and target a Rogue Trader’s ability to make a profit—Motivation and Stakes choices that go hand in hand.
 
-The Barter, Commerce, Gamble, and Trade skills all make sense when working towards these ends. Because they are Wealthy Scofflaws as well, these trade and wealth related skills are bulked up. Additionally, skills and talents related to crime work well such as Deceive and Ciphers (Underworld).
+The [Barter](../skills/barter-skill.md), [Commerce](../skills/commerce-skill.md), [Gamble](../skills/gamble-skill.md), and [Trade](../skills/trade-skill.md) skills all make sense when working towards these ends. Because they are Wealthy Scofflaws as well, these trade and wealth related skills are bulked up. Additionally, skills and talents related to crime work well such as Deceive and Ciphers (Underworld).
 
 _Source: RT Hostile Acquisitions, p. 126–127_

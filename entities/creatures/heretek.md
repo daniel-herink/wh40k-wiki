@@ -36,7 +36,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Wounds:** 10
 
-**Skills:** Awareness (Per), Carouse (T), Chem-Use (Int), Climb (S), Common Lore (Tech) (Int), Deceive (Fel), Evaluate (Int), Intimidate (S), Medicae or Scholastic Lore (any one) (Int), Speak Language (Low Gothic) (Int), Tech-Use (Int) +10
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Carouse](../skills/carouse-skill.md) (T), [Chem-Use](../skills/chem-use-skill.md) (Int), [Climb](../skills/climb-skill.md) (S), [Common Lore](../skills/common-lore-skill.md) (Tech) (Int), [Deceive](../skills/deceive-skill.md) (Fel), [Evaluate](../skills/evaluate-skill.md) (Int), [Intimidate](../skills/intimidate-skill.md) (S), [Medicae](../skills/medicae-skill.md) or [Scholastic Lore](../skills/scholastic-lore-skill.md) (any one) (Int), [Speak Language](../skills/speak-language-skill.md) (Low Gothic) (Int), [Tech-Use](../skills/tech-use-skill.md) (Int) +10
 
 **Talents:** [Basic Weapon Training](../talents/basic-weapon-training.md) (SP), [Master Chirurgeon](../talents/master-chirurgeon.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Primitive), [Pistol Training](../talents/pistol-training.md) (Las, SP)
 
@@ -71,7 +71,7 @@ _Source: DH1 Core Rulebook, p. 341_
 
 **Armour:** None (5 All)
 
-**Skills:** Awareness (Per), Command (Fel) +20, Lore: Common (Adeptus Mechanicus, Tech) (Int), Logic (Int) +20, Scrutiny (Per) +10, Tech-Use (Int) +20
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Command](../skills/command-skill.md) (Fel) +20, [Lore: Common](../skills/common-lore-skill.md) (Adeptus Mechanicus, Tech) (Int), [Logic](../skills/logic-skill.md) (Int) +20, [Scrutiny](../skills/scrutiny-skill.md) (Per) +10, [Tech-Use](../skills/tech-use-skill.md) (Int) +20
 
 **Talents:** [Autosanguine](../talents/autosanguine.md), [Disturbing Voice](../talents/disturbing-voice.md), [Feedback Screech](../talents/feedback-screech.md), [Ferric Lure](../talents/ferric-lure.md), [Ferric Summons](../talents/ferric-summons.md), [Logis Implant](../talents/logis-implant.md), [Luminen Blast](../talents/luminen-blast.md), [Luminen Shock](../talents/luminen-shock.md), [Machinator Array](../talents/machinator-array.md), [Master Enginseer](../talents/master-enginseer.md), [Mechadendrite Use](../talents/mechadendrite-use.md) (Weapon, Utility), [Orthoproxy](../talents/orthoproxy.md), [Prosanguine](../talents/prosanguine.md), [Resistance](../talents/resistance.md) (Psychic Techniques), [Rite of Fear](../talents/rite-of-fear.md), [Talented](../talents/talented.md) (Tech-Use), [The Flesh is Weak](../talents/the-flesh-is-weak.md), [Technical Knock](../talents/technical-knock.md), [True Grit](../talents/true-grit.md), [Weapon-Tech](../talents/weapon-tech.md)
 

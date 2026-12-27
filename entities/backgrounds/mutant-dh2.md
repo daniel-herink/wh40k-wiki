@@ -19,7 +19,7 @@ Hatred, violence, and pain—these are the daily bread for those cursed with the
 
 ## Rules
 
-**Starting Skills:** Acrobatics or Athletics, Awareness, Deceive or Intimidate, Forbidden Lore (Mutants), Survival
+**Starting Skills:** [Acrobatics](../skills/acrobatics-skill.md) or [Athletics](../skills/athletics-skill.md), [Awareness](../skills/awareness-skill.md), [Deceive](../skills/deceive-skill.md) or [Intimidate](../skills/intimidate-skill.md), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Mutants), [Survival](../skills/survival-skill.md)
 
 **Starting Talents:** [Weapon Training](../talents/weapon-training.md) (Low-Tech, Solid Projectile)
 

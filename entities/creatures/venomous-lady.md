@@ -26,7 +26,7 @@ sources:
 
 **Wounds:** 9
 
-**Skills:** Acrobatics (Ag) +10, Awareness (Per) +10, Charm (Fel) +10, Chem-Use (Int), Climb (S) +10, Contortionist (Ag) +10, Dodge (Ag) +10, Literacy (Int) +10, Performer (Dance, Musical Instrument, Singing) (Fel) +10, Silent Move (Ag), Speak Language (High Gothic, Low Gothic) (Int) +10
+**Skills:** [Acrobatics](../skills/acrobatics-skill.md) (Ag) +10, [Awareness](../skills/awareness-skill.md) (Per) +10, [Charm](../skills/charm-skill.md) (Fel) +10, [Chem-Use](../skills/chem-use-skill.md) (Int), [Climb](../skills/climb-skill.md) (S) +10, [Contortionist](../skills/contortionist-skill.md) (Ag) +10, [Dodge](../skills/dodge-skill.md) (Ag) +10, [Literacy](../skills/literacy-skill.md) (Int) +10, [Performer](../skills/performer-skill.md) (Dance, Musical Instrument, Singing) (Fel) +10, [Silent Move](../skills/silent-move-skill.md) (Ag), [Speak Language](../skills/speak-language-skill.md) (High Gothic, Low Gothic) (Int) +10
 
 **Talents:** [Heightened Senses](../talents/heightened-senses.md) (Smell), [Resistance](../talents/resistance.md) (Poisons)
 

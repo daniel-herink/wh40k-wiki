@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 8
 
-**Skills:** Awareness (Per), Dodge (Ag), Common Lore (Imperium, Underworld) (Int), Concealment (Ag), Silent Move (Ag)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Dodge](../skills/dodge-skill.md) (Ag), [Common Lore](../skills/common-lore-skill.md) (Imperium, Underworld) (Int), [Concealment](../skills/concealment-skill.md) (Ag), [Silent Move](../skills/silent-move-skill.md) (Ag)
 
 **Talents:** [Basic Weapon Training](../talents/basic-weapon-training.md) (Las, Primitive, SP), [Jaded](../talents/jaded.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Primitive), [Pistol Weapon Training](../talents/pistol-weapon-training.md) (Las, Primitive, SP)
 

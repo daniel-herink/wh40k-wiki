@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 3
 
-**Skills:** Athletics (S), Awareness (Per) +10, Charm (Fel) +10, Command (Fel) +10, Common Lore (Imperium, Imperial Guard, War) (Int), Dodge (Ag), Inquiry (Fel) +10, Interrogation (WP) +10, Intimidate (S) +10, Linguistics (High Gothic, Low Gothic), Scholastic Lore (Judgement, Tactica Imperialis) (Int) +10, Scrutiny (Per) +10
+**Skills:** [Athletics](../skills/athletics-skill.md) (S), [Awareness](../skills/awareness-skill.md) (Per) +10, [Charm](../skills/charm-skill.md) (Fel) +10, [Command](../skills/command-skill.md) (Fel) +10, [Common Lore](../skills/common-lore-skill.md) (Imperium, Imperial Guard, War) (Int), [Dodge](../skills/dodge-skill.md) (Ag), [Inquiry](../skills/inquiry-skill.md) (Fel) +10, [Interrogation](../skills/interrogation-skill.md) (WP) +10, [Intimidate](../skills/intimidate-skill.md) (S) +10, [Linguistics](../skills/linguistics-skill.md) (High Gothic, Low Gothic), [Scholastic Lore](../skills/scholastic-lore-skill.md) (Judgement, Tactica Imperialis) (Int) +10, [Scrutiny](../skills/scrutiny-skill.md) (Per) +10
 
 **Talents:** [Air of Authority](../talents/air-of-authority.md), [Cold Hearted](../talents/cold-hearted.md), [Nerves of Steel](../talents/nerves-of-steel.md), Summary Execution, [Unshakeable Faith](../talents/unshakeable-faith.md)
 

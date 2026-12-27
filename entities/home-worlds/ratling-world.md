@@ -3,7 +3,7 @@ title: "Ratling World"
 slug: ratling-world
 type: home-world
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dh1, ow]
 tags: [home-world, line-dh1, line-ow]
 sources:
@@ -46,7 +46,7 @@ sources:
 
 #### Non-Imperial
 
-This Character was not raised amongst humans, and knows little about the culture and history of the Imperium. The laws, traditions, religion and superstitions of Mankind are unfamiliar and alien to Characters with this trait. The character suffers a -10 penalty on all Common Lore, Forbidden Lore and Scholastic Lore tests relating to the Imperium of Man.
+This Character was not raised amongst humans, and knows little about the culture and history of the Imperium. The laws, traditions, religion and superstitions of Mankind are unfamiliar and alien to Characters with this trait. The character suffers a -10 penalty on all [Common Lore](../skills/common-lore-skill.md), [Forbidden Lore](../skills/forbidden-lore-skill.md) and [Scholastic Lore](../skills/scholastic-lore-skill.md) tests relating to the Imperium of Man.
 
 #### Not Quite Human
 
@@ -78,7 +78,7 @@ _Source: DH1 Humanity's Shield (5-6-17) (fan), p. 25_
 
 **Characteristics:** see the table (p. 6).
 
-**Starting skills:** Ratlings are noted for their almost universal ability to cook a decent meal from simple, often foraged, ingredients, something which partially accounts for their use amongst the Imperial Guard. Ratlings gain the Trade (Cook) skill.
+**Starting skills:** Ratlings are noted for their almost universal ability to cook a decent meal from simple, often foraged, ingredients, something which partially accounts for their use amongst the Imperial Guard. Ratlings gain the [Trade](../skills/trade-skill.md) (Cook) skill.
 
 **Starting wounds:** 1d5+4 (p. 6).
 
@@ -94,13 +94,13 @@ _Source: DH1 Humanity's Shield (5-6-17) (fan), p. 25_
 
 Ratlings are inclined towards less-than-legal activities, including gambling, theft, con games, and more besides – often as much for the thrill of success as for the material rewards (though those are nice too...) There are few Ratlings not familiar with at least the basic games, grifts and tricks of their ‘trade’, and most are imaginative enough to come up with a few of their own as well.
 
-**Benefit:** Blather (Fel) and Sleight of Hand (Ag) are untrained basic skills for you. In addition, you gain a +10 bonus on Gamble (Per) tests.
+**Benefit:** Blather (Fel) and Sleight of Hand (Ag) are untrained basic skills for you. In addition, you gain a +10 bonus on [Gamble](../skills/gamble-skill.md) (Per) tests.
 
 #### Scrawny
 
 Ratlings are only about half the size of human beings, making them harder to hit and easier to hide.
 
-**Benefit:** You gain the Scrawny trait, meaning that your movement is based on your Agility Bonus -1, you gain a +10 bonus to Concealment tests, and enemies attacking you suffer a -10 penalty. This also means that it can be difficult to use some items and weapons built for human use, at the GMs discretion.
+**Benefit:** You gain the Scrawny trait, meaning that your movement is based on your Agility Bonus -1, you gain a +10 bonus to [Concealment](../skills/concealment-skill.md) tests, and enemies attacking you suffer a -10 penalty. This also means that it can be difficult to use some items and weapons built for human use, at the GMs discretion.
 
 ### Build (Table 1–3)
 
@@ -165,7 +165,7 @@ _Source: DH1 Something Other than Human (fan), p. 3_
 
 **Characteristic Modifiers:** +10 to Perception, +5 to Fellowship, +5 Agility, –5 Strength, –10 Toughness, and an additional +3 to either Perception, Fellowship, or Agility
 
-**Starting Skills:** All Ratling world characters start with Awareness or Stealth, Deceive, Linguistics (Low Gothic), and Trade (Cook).
+**Starting Skills:** All Ratling world characters start with [Awareness](../skills/awareness-skill.md) or [Stealth](../skills/stealth-skill.md), [Deceive](../skills/deceive-skill.md), [Linguistics](../skills/linguistics-skill.md) (Low Gothic), and [Trade](../skills/trade-skill.md) (Cook).
 
 **Wounds:** Ratling world characters begin play with –3 starting Wounds.
 

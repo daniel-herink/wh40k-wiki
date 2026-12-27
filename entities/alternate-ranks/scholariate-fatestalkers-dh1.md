@@ -3,7 +3,7 @@ title: "Scholariate Fatestalkers (DH1)"
 slug: scholariate-fatestalkers-dh1
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh1]
 tags: [cell-directive, line-dh1]
 sources:
@@ -22,20 +22,20 @@ Well Read: Even the most barbaric among the Fatestalkers are prepared to deal wi
 
 **Induction Cost:** 100 xp
 
-**Requirements:** The cell must contain at least one Adept with the Scholastic Lore (Legend) Skill.
+**Requirements:** The cell must contain at least one Adept with the [Scholastic Lore](../skills/scholastic-lore-skill.md) (Legend) Skill.
 
 ## Advances
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Awareness | 100 | Skill | — |
-| Charm | 100 | Skill | — |
-| Ciphers (Occult) | 100 | Skill | — |
-| Literacy | 100 | Skill | — |
-| Ciphers (Occult) +10 | 200 | Skill | Ciphers (Occult) |
-| Disguise | 200 | Skill | — |
-| Inquiry | 200 | Skill | — |
-| Scholastic Lore (Any) | 200 | Skill | — |
+| [Awareness](../skills/awareness-skill.md) | 100 | Skill | — |
+| [Charm](../skills/charm-skill.md) | 100 | Skill | — |
+| [Ciphers](../skills/ciphers-skill.md) (Occult) | 100 | Skill | — |
+| [Literacy](../skills/literacy-skill.md) | 100 | Skill | — |
+| [Ciphers](../skills/ciphers-skill.md) (Occult) +10 | 200 | Skill | Ciphers (Occult) |
+| [Disguise](../skills/disguise-skill.md) | 200 | Skill | — |
+| [Inquiry](../skills/inquiry-skill.md) | 200 | Skill | — |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Any) | 200 | Skill | — |
 | [Peer (Academics)](../talents/peer.md) | 200 | Talent | — |
 | [Unremarkable](../talents/unremarkable.md) | 200 | Talent | — |
 

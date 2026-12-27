@@ -37,7 +37,7 @@ Dark Heresy background packages that require this home world: [Convert](../backg
 
 **Characteristics:** Strength and Toughness 2d10+25, Willpower and Fellowship 2d10+15, all others 2d10+20 (p. 24).
 
-**Starting skills:** All feral worlders can converse in their regional tongue, unique to their world of origin. Feral worlders gain the Speak Language (Tribal Dialect) (Int) skill.
+**Starting skills:** All feral worlders can converse in their regional tongue, unique to their world of origin. Feral worlders gain the [Speak Language](../skills/speak-language-skill.md) (Tribal Dialect) (Int) skill.
 
 **Starting wounds:** 1d5+9 (p. 29).
 
@@ -55,13 +55,13 @@ Dark Heresy background packages that require this home world: [Convert](../backg
 
 Food is often scarce on feral worlds and those born on such worlds learn to set aside their revulsion and eat whatever they must to survive.
 
-**Benefit:** You gain a +10 bonus to Carouse Skill Tests made to resist the effects of ingested toxins, poison or tainted foods. This bonus applies to Tests made to consume unusual or unpleasant meals—rotting meat, Grox testes, corpse starch rations, to name a few—as well as Tests made to resist throwing up.
+**Benefit:** You gain a +10 bonus to [Carouse](../skills/carouse-skill.md) Skill Tests made to resist the effects of ingested toxins, poison or tainted foods. This bonus applies to Tests made to consume unusual or unpleasant meals—rotting meat, Grox testes, corpse starch rations, to name a few—as well as Tests made to resist throwing up.
 
 #### Primitive
 
 Feral worlders have no time for the mysteries of technology or the rubbishy constraints of etiquette and social niceties.
 
-**Penalty:** You take a –10 penalty on Tech-Use (Int) Tests and a –10 penalty to Fellowship Tests made in formal or civilised surroundings.
+**Penalty:** You take a –10 penalty on [Tech-Use](../skills/tech-use-skill.md) (Int) Tests and a –10 penalty to Fellowship Tests made in formal or civilised surroundings.
 
 #### Rite of Passage
 
@@ -112,7 +112,7 @@ _Source: DH1 Core Rulebook, p. 15–16_
 
 **Characteristic Modifiers:** +3 to any two of the following Characteristics—Agility, Strength, and Weapon Skill.
 
-**Skills:** All feral world characters start with Awareness, Parry, and Intimidate or Sleight of Hand.
+**Skills:** All feral world characters start with [Awareness](../skills/awareness-skill.md), [Parry](../skills/parry-skill.md), and [Intimidate](../skills/intimidate-skill.md) or [Sleight of Hand](../skills/sleight-of-hand-skill.md).
 
 **Starting Wounds:** Feral world characters begin play with +2 starting Wounds.
 
@@ -120,7 +120,7 @@ _Source: DH1 Core Rulebook, p. 15–16_
 
 #### Fluency
 
-Feral worlders’ lives tend to be like their tempers: short and unpleasant. While some do survive to old age, few do so by spending time on scholarly pursuits. Feral world characters do not start with the Linguistics (Low Gothic) Skill at character creation, although they are still capable of engaging in any verbal communication in Low Gothic that does not require a Skill Test.
+Feral worlders’ lives tend to be like their tempers: short and unpleasant. While some do survive to old age, few do so by spending time on scholarly pursuits. Feral world characters do not start with the [Linguistics](../skills/linguistics-skill.md) (Low Gothic) Skill at character creation, although they are still capable of engaging in any verbal communication in Low Gothic that does not require a Skill Test.
 
 #### Brutal Warrior
 
@@ -132,7 +132,7 @@ Many feral worlders see the universe in extremely simple terms: comrades must be
 
 #### Suspicious of Machine Spirits
 
-On most feral worlds where any technology remains, the few artefacts that persist are treated not just as sacred objects, but as terrifying and dangerous magic to be avoided by all but the strongest: weapons of legend wielded by the most powerful warlords and killers whose strength becomes synonymous with that of their weapons. The Cult Mechanicus is a foreign concept to such warriors, and even if the two share a reverence for technology, the feral worlders’ viewpoint is often tinged by dread, and the suspicion that such power might not be a divine blessing, but a dark gift from ancient and capricious powers that demand a price for their gifts. Feral world characters suffer an additional –10 penalty on Common Lore (Tech), Medicae, and Tech-Use Skill Tests unless they are trained in that Skill.
+On most feral worlds where any technology remains, the few artefacts that persist are treated not just as sacred objects, but as terrifying and dangerous magic to be avoided by all but the strongest: weapons of legend wielded by the most powerful warlords and killers whose strength becomes synonymous with that of their weapons. The Cult Mechanicus is a foreign concept to such warriors, and even if the two share a reverence for technology, the feral worlders’ viewpoint is often tinged by dread, and the suspicion that such power might not be a divine blessing, but a dark gift from ancient and capricious powers that demand a price for their gifts. Feral world characters suffer an additional –10 penalty on [Common Lore](../skills/common-lore-skill.md) (Tech), [Medicae](../skills/medicae-skill.md), and [Tech-Use](../skills/tech-use-skill.md) Skill Tests unless they are trained in that Skill.
 
 ### Life and background
 
@@ -200,7 +200,7 @@ Each uses the rules above for its game line, with the changes given here.
 
 #### Dusk Native Skills
 
-You begin play with the Speak Language (Dusk Cant) (Int) skill.
+You begin play with the [Speak Language](../skills/speak-language-skill.md) (Dusk Cant) (Int) skill.
 
 #### Bad Blood
 
@@ -250,6 +250,6 @@ _Source: DH2 Enemies Within, p. 105_
 
 #### Manners are All
 
-A character from Gregorn has a highly ingrained sense of honour and custom. Should he discover that another character has lied to him (such as by winning an Opposed Scrutiny versus Deceive test), he gains the [Hatred](../talents/hatred.md) talent against that character.
+A character from Gregorn has a highly ingrained sense of honour and custom. Should he discover that another character has lied to him (such as by winning an Opposed Scrutiny versus [Deceive](../skills/deceive-skill.md) test), he gains the [Hatred](../talents/hatred.md) talent against that character.
 
 _Source: DH2 Enemies Without, p. 87_

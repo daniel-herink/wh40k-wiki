@@ -26,7 +26,7 @@ sources:
 
 **Wounds:** 14
 
-**Skills:** Awareness (Per), Chem-Use (Int), Common Lore (Tech) (Int), Speak Language (Low Gothic) (Int), Tech-Use (Int) +10
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Chem-Use](../skills/chem-use-skill.md) (Int), [Common Lore](../skills/common-lore-skill.md) (Tech) (Int), [Speak Language](../skills/speak-language-skill.md) (Low Gothic) (Int), [Tech-Use](../skills/tech-use-skill.md) (Int) +10
 
 **Talents:** [Paranoia](../talents/paranoia.md), [Pistol Training](../talents/pistol-training.md) (Flame), [Strong Minded](../talents/strong-minded.md), [Unshakable Faith](../talents/unshakeable-faith.md)
 

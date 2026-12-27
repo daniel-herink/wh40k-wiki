@@ -26,7 +26,7 @@ sources:
 
 **Armour:** Chaos Armour (All 12)
 
-**Skills:** Awareness (Per) +20, Command (Fel) +20, Dodge (Ag) +10, Intimidate (S) +20, Literacy (Int), Lore: Forbidden (Daemons, Warp) (Int) +10, Scrutiny (Per), Speak Language (Low Gothic, Unholy Tongue) (Int), Survival (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +20, [Command](../skills/command-skill.md) (Fel) +20, [Dodge](../skills/dodge-skill.md) (Ag) +10, [Intimidate](../skills/intimidate-skill.md) (S) +20, [Literacy](../skills/literacy-skill.md) (Int), [Lore: Forbidden](../skills/forbidden-lore-skill.md) (Daemons, Warp) (Int) +10, [Scrutiny](../skills/scrutiny-skill.md) (Per), [Speak Language](../skills/speak-language-skill.md) (Low Gothic, Unholy Tongue) (Int), [Survival](../skills/survival-skill.md) (Int)
 
 **Talents:** [Ambidextrous](../talents/ambidextrous.md), [Astartes Weapon Training](../talents/astartes-weapon-training.md), [Bolter Drill](../talents/bolter-drill.md), [Bulging Biceps](../talents/bulging-biceps.md), [Crushing Blow](../talents/crushing-blow.md), [Die Hard](../talents/die-hard.md), [Fearless](../talents/fearless.md), [Hatred](../talents/hatred.md) (Loyalist Space Marines), [Heightened Senses](../talents/heightened-senses.md) (Sight, Hearing), [Hammer Blow](../talents/hammer-blow.md), [Jaded](../talents/jaded.md), [Killing Strike](../talents/killing-strike.md), [Lightning Attack](../talents/lightning-attack.md), [Quick Draw](../talents/quick-draw.md), [Rapid Reload](../talents/rapid-reload.md), [Swift Attack](../talents/swift-attack.md), [True Grit](../talents/true-grit.md), [Two Weapon Wielder](../talents/two-weapon-wielder.md) (Ballistic, Melee)
 

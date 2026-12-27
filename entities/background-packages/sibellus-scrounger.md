@@ -3,7 +3,7 @@ title: "Sibellus Scrounger"
 slug: sibellus-scrounger
 type: background-package
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dh1]
 tags: [background-package, line-dh1]
 sources:
@@ -22,7 +22,7 @@ Dark Heresy [background package](background-packages.md), chosen at character cr
 
 ## Effects
 
-**Skills:** The character is trained in the following skills: Barter, Evaluate, Tech-Use, Trade (Prospector).
+**Skills:** The character is trained in the following skills: [Barter](../skills/barter-skill.md), [Evaluate](../skills/evaluate-skill.md), [Tech-Use](../skills/tech-use-skill.md), [Trade](../skills/trade-skill.md) (Prospector).
 
 **Hive Operator:** In the Underhive, the Acolyte treats items with Availability of Average or less as one step lower, to a minimum of Abundant.
 

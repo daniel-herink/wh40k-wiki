@@ -3,7 +3,7 @@ title: "Cryptek (RT)"
 slug: cryptek-rt
 type: career
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt]
 tags: [career, career-path, line-rt, fan-made]
 authority: fan
@@ -40,7 +40,7 @@ _Source: RT Fear and Loathing 1.5.2, p. 42_
 
 ## Starting package
 
-**Starting Skills:** Awareness, Tech Use, Medicae, Speak Language (High Gothic, Low Gothic, Necrontyr)
+**Starting Skills:** [Awareness](../skills/awareness-skill.md), [Tech Use](../skills/tech-use-skill.md), [Medicae](../skills/medicae-skill.md), [Speak Language](../skills/speak-language-skill.md) (High Gothic, Low Gothic, Necrontyr)
 
 **Starting Talents:** Exotic Weapon Training (Staff of Light), Enemy (Craftworld Eldar)
 
@@ -72,11 +72,11 @@ Rank 1, 5,000–6,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Logic | 200 | Skill | — |
-| Tech Use | 200 | Skill | — |
-| Chem Use | 200 | Skill | — |
-| Common Lore (Any) | 200 | Skill | — |
-| Scholastic Lore (Any) | 200 | Skill | — |
+| [Logic](../skills/logic-skill.md) | 200 | Skill | — |
+| [Tech Use](../skills/tech-use-skill.md) | 200 | Skill | — |
+| [Chem Use](../skills/chem-use-skill.md) | 200 | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) (Any) | 200 | Skill | — |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Any) | 200 | Skill | — |
 | [Hatred (Craftworld Eldar)](../talents/hatred.md) | 300 | Talent | — |
 | [Polyglot](../talents/polyglot.md) | 400 | Talent | Int 40, Fel 30 |
 | [Autosanguine](../talents/autosanguine.md) | 400 | Talent | — |
@@ -93,17 +93,17 @@ Rank 2, 7,000–9,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Chem Use | 300 | Skill | — |
-| Pilot (Skimmer) | 300 | Skill | — |
-| Medicae | 300 | Skill | — |
-| Navigate (Stellar) | 300 | Skill | — |
-| Literacy | 300 | Skill | — |
-| Common Lore (Any) x2 | 300 | Skill | — |
-| Awareness +10 | 300 | Skill | Awareness |
-| Common Lore (Any) +10 | 300 | Skill | CL (Any) |
-| Scholastic Lore (Any) +10 | 300 | Skill | SL (Any) |
-| Logic +10 | 300 | Skill | Logic |
-| Tech Use +10 | 300 | Skill | Tech Use |
+| [Chem Use](../skills/chem-use-skill.md) | 300 | Skill | — |
+| [Pilot](../skills/pilot-skill.md) (Skimmer) | 300 | Skill | — |
+| [Medicae](../skills/medicae-skill.md) | 300 | Skill | — |
+| [Navigate](../skills/navigate-skill.md) (Stellar) | 300 | Skill | — |
+| [Literacy](../skills/literacy-skill.md) | 300 | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) (Any) x2 | 300 | Skill | — |
+| [Awareness](../skills/awareness-skill.md) +10 | 300 | Skill | Awareness |
+| [Common Lore](../skills/common-lore-skill.md) (Any) +10 | 300 | Skill | CL (Any) |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Any) +10 | 300 | Skill | SL (Any) |
+| [Logic](../skills/logic-skill.md) +10 | 300 | Skill | Logic |
+| [Tech Use](../skills/tech-use-skill.md) +10 | 300 | Skill | Tech Use |
 | [Electro Graft Use](../talents/electro-graft-use.md) | 600 | Talent | — |
 | [Ferric Lure](../talents/ferric-lure.md) | 600 | Talent | — |
 | [Luminen Charge](../talents/luminen-charge.md) | 600 | Talent | — |
@@ -118,17 +118,17 @@ Rank 3, 10,000–12,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Demolition | 300 | Skill | — |
-| Dodge | 300 | Skill | — |
-| Scrutiny | 300 | Skill | — |
-| Scholastic Lore (Any) x2 | 300 | Skill | — |
-| Literacy +10 | 300 | Skill | — |
-| Common Lore (Any) +10 x2 | 300 | Skill | CL (Any) |
-| Scholastic Lore (Any) +10 | 300 | Skill | SL (Any) |
-| Common Lore (Any) +20 | 300 | Skill | CL (Any) |
-| Scholastic Lore (Any) +20 | 300 | Skill | SL (Any) +10 |
-| Logic +20 | 300 | Skill | Logic +10 |
-| Tech Use +20 | 300 | Skill | Tech Use +10 |
+| [Demolition](../skills/demolition-skill.md) | 300 | Skill | — |
+| [Dodge](../skills/dodge-skill.md) | 300 | Skill | — |
+| [Scrutiny](../skills/scrutiny-skill.md) | 300 | Skill | — |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Any) x2 | 300 | Skill | — |
+| [Literacy](../skills/literacy-skill.md) +10 | 300 | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) (Any) +10 x2 | 300 | Skill | CL (Any) |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Any) +10 | 300 | Skill | SL (Any) |
+| [Common Lore](../skills/common-lore-skill.md) (Any) +20 | 300 | Skill | CL (Any) |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Any) +20 | 300 | Skill | SL (Any) +10 |
+| [Logic](../skills/logic-skill.md) +20 | 300 | Skill | Logic +10 |
+| [Tech Use](../skills/tech-use-skill.md) +20 | 300 | Skill | Tech Use +10 |
 | [Luminen Shock](../talents/luminen-shock.md) | 600 | Talent | — |
 | [Maglev Grace](../talents/maglev-grace.md) | 600 | Talent | — |
 | [Nerves of Steel](../talents/nerves-of-steel.md) | 600 | Talent | — |
@@ -142,14 +142,14 @@ Rank 4, 13,000–16,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Forbidden Lore (Any) x2 | 300 | Skill | — |
-| Pilot (Skimmer) +10 | 300 | Skill | Pilot (Skimmer) |
-| Chem Use +10 | 300 | Skill | Chem Use |
-| Demolition +10 | 300 | Skill | Demolition |
-| Medicae +10 | 300 | Skill | Medicae |
-| Scholastic Lore (Any) +10 | 300 | Skill | SL (Any) |
-| Common Lore (Any) +20 x2 | 300 | Skill | CL (Any) +10 |
-| Scholastic Lore (Any) +20 | 300 | Skill | SL (Any) +10 |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Any) x2 | 300 | Skill | — |
+| [Pilot](../skills/pilot-skill.md) (Skimmer) +10 | 300 | Skill | Pilot (Skimmer) |
+| [Chem Use](../skills/chem-use-skill.md) +10 | 300 | Skill | Chem Use |
+| [Demolition](../skills/demolition-skill.md) +10 | 300 | Skill | Demolition |
+| [Medicae](../skills/medicae-skill.md) +10 | 300 | Skill | Medicae |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Any) +10 | 300 | Skill | SL (Any) |
+| [Common Lore](../skills/common-lore-skill.md) (Any) +20 x2 | 300 | Skill | CL (Any) +10 |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Any) +20 | 300 | Skill | SL (Any) +10 |
 | [Ferric Summons](../talents/ferric-summons.md) | 600 | Talent | — |
 | [Luminen Blast](../talents/luminen-blast.md) | 600 | Talent | — |
 | [Total Recall](../talents/total-recall.md) | 600 | Talent | Int 30 |
@@ -163,12 +163,12 @@ Rank 5, 17,000–20,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Dodge +10 | 300 | Skill | Dodge |
-| Navigate (Stellar) +10 | 300 | Skill | Navigate (Stellar) |
-| Forbidden Lore (Any) +10 | 300 | Skill | FL (Any) |
-| Chem Use +20 | 300 | Skill | Chem Use +10 |
-| Medicae +20 | 300 | Skill | Medicae +10 |
-| Scholastic Lore (Any) +20 | 300 | Skill | SL (Any) +10 |
+| [Dodge](../skills/dodge-skill.md) +10 | 300 | Skill | Dodge |
+| [Navigate](../skills/navigate-skill.md) (Stellar) +10 | 300 | Skill | Navigate (Stellar) |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Any) +10 | 300 | Skill | FL (Any) |
+| [Chem Use](../skills/chem-use-skill.md) +20 | 300 | Skill | Chem Use +10 |
+| [Medicae](../skills/medicae-skill.md) +20 | 300 | Skill | Medicae +10 |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Any) +20 | 300 | Skill | SL (Any) +10 |
 | [Infused Knowledge](../talents/infused-knowledge.md) | 600 | Talent | — |
 | [Maglev Transcendence](../talents/maglev-transcendence.md) | 600 | Talent | — |
 | [Paranoia](../talents/paranoia.md) | 600 | Talent | — |
@@ -182,14 +182,14 @@ Rank 6, 21,000–24,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Pilot (Flyer) | 300 | Skill | — |
-| Deceive | 300 | Skill | — |
-| Forbidden Lore (Any) +10 | 300 | Skill | FL (Any) |
-| Scrutiny +10 | 300 | Skill | Scrutiny |
-| Pilot (Skimmer) +20 | 300 | Skill | Pilot (Skimmer) +10 |
-| Forbidden Lore (Any) +20 | 300 | Skill | FL (Any) +10 |
-| Demolition +20 | 300 | Skill | Demolition +10 |
-| Scrutiny +20 | 300 | Skill | Scrutiny +10 |
+| [Pilot](../skills/pilot-skill.md) (Flyer) | 300 | Skill | — |
+| [Deceive](../skills/deceive-skill.md) | 300 | Skill | — |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Any) +10 | 300 | Skill | FL (Any) |
+| [Scrutiny](../skills/scrutiny-skill.md) +10 | 300 | Skill | Scrutiny |
+| [Pilot](../skills/pilot-skill.md) (Skimmer) +20 | 300 | Skill | Pilot (Skimmer) +10 |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Any) +20 | 300 | Skill | FL (Any) +10 |
+| [Demolition](../skills/demolition-skill.md) +20 | 300 | Skill | Demolition +10 |
+| [Scrutiny](../skills/scrutiny-skill.md) +20 | 300 | Skill | Scrutiny +10 |
 | [Iron Jaw](../talents/iron-jaw.md) | 600 | Talent | T40 |
 | [Talented (Logic)](../talents/talented.md) | 600 | Talent | — |
 | [Master Chirurgeon](../talents/master-chirurgeon.md) | 600 | Talent | Medicae +10 |
@@ -204,14 +204,14 @@ Rank 7, 25,000–29,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Evaluate | 300 | Skill | — |
-| Navigate (Webway) | 300 | Skill | — |
-| Deceive +10 | 300 | Skill | Deceive |
-| Pilot (Flyer) +10 | 300 | Skill | Pilot (Flyer) |
-| Dodge +20 | 300 | Skill | Dodge (+10) |
-| Navigate (Stellar) +20 | 300 | Skill | Navigate (Stellar) +10 |
-| Forbidden Lore (Any) +20 | 300 | Skill | FL (Any) +10 |
-| Literacy +20 | 300 | Skill | Literacy +10 |
+| [Evaluate](../skills/evaluate-skill.md) | 300 | Skill | — |
+| [Navigate](../skills/navigate-skill.md) (Webway) | 300 | Skill | — |
+| [Deceive](../skills/deceive-skill.md) +10 | 300 | Skill | Deceive |
+| [Pilot](../skills/pilot-skill.md) (Flyer) +10 | 300 | Skill | Pilot (Flyer) |
+| [Dodge](../skills/dodge-skill.md) +20 | 300 | Skill | Dodge (+10) |
+| [Navigate](../skills/navigate-skill.md) (Stellar) +20 | 300 | Skill | Navigate (Stellar) +10 |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Any) +20 | 300 | Skill | FL (Any) +10 |
+| [Literacy](../skills/literacy-skill.md) +20 | 300 | Skill | Literacy +10 |
 | [Machinator Array](../talents/machinator-array.md) | 600 | Talent | — |
 | [Blademaster](../talents/blademaster.md) | 600 | Talent | WS30, MWT(Any) |
 | [Sound Constitution x2](../talents/sound-constitution.md) | 600 | Talent | — |
@@ -224,11 +224,11 @@ Rank 8, 30,000–34,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Evaluate +10 | 300 | Skill | Evaluate |
-| Navigate (Webway) +10 | 300 | Skill | Navigate (Webway) |
-| Awareness +20 | 300 | Skill | Awareness +10 |
-| Deceive +20 | 300 | Skill | Deceive (+10) |
-| Pilot (Flyer) +20 | 300 | Skill | Pilot (Flyer) +10 |
+| [Evaluate](../skills/evaluate-skill.md) +10 | 300 | Skill | Evaluate |
+| [Navigate](../skills/navigate-skill.md) (Webway) +10 | 300 | Skill | Navigate (Webway) |
+| [Awareness](../skills/awareness-skill.md) +20 | 300 | Skill | Awareness +10 |
+| [Deceive](../skills/deceive-skill.md) +20 | 300 | Skill | Deceive (+10) |
+| [Pilot](../skills/pilot-skill.md) (Flyer) +20 | 300 | Skill | Pilot (Flyer) +10 |
 | [Step Aside](../talents/step-aside.md) | 600 | Talent | Ag 40, Dodge |
 | [Hotshot Pilot](../talents/hotshot-pilot.md) | 600 | Talent | Ag 40, Pilot (Any) |
 | [Marksman](../talents/marksman.md) | 600 | Talent | BS 35 |

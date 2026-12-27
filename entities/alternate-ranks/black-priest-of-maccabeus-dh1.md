@@ -3,7 +3,7 @@ title: "Black Priest of Maccabeus (DH1)"
 slug: black-priest-of-maccabeus-dh1
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh1]
 tags: [alternate-rank, line-dh1]
 sources:
@@ -37,24 +37,24 @@ Careers: [Cleric](../careers/cleric-dh1.md).
 
 ## Special: encarta maleficarum (elite advance)
 
-Some Black Priests, in order to aid them as holy exorcists, are subjected to a secret ritual that Ordo Malleus calls the Encarta Maleficarum. During this ritual, forbidden knowledge is burned deep into their minds, shackled with wards inscribed by occult means directly into the cerebral cortex. This procedure rare and considered a radical one even by the most ardent of Daemonhunters, as the survival rate is not high and, even if successful, the recipient’s life expectancy can be seriously reduced and their sanity eroded. The Encarta Maleficarum is treated as an Elite Advance (see page 229 of Dark Heresy). Upon spending the xp to acquire it, your character disappears for 1d5 weeks, as the Black Priests put your faith and endurance to the test and inscribe burning lore into your mind. As a result of this procedure’s harmful side effects, you gain 1d5 Insanity Points and you permanently reduce your Toughness by 1d5 and your Fellowship by 1d5. This heavy price buys fearful knowledge and armours you against the whiles of the Daemon: your character gains the Forbidden Lore (Ordo Malleus) skill and the Insanely Faithful talent. Also you gain a +10 bonus on all Tests made to resist torture and interrogation, attempts to read or control your mind and any form of possession. In addition, if an attempt to possess you does succeed, but by less than three degrees of success, the assault or intrusion is blocked by the wards within your mind—it fails and you collapse in a catatonic state for 1d10 minutes.
+Some Black Priests, in order to aid them as holy exorcists, are subjected to a secret ritual that Ordo Malleus calls the Encarta Maleficarum. During this ritual, forbidden knowledge is burned deep into their minds, shackled with wards inscribed by occult means directly into the cerebral cortex. This procedure rare and considered a radical one even by the most ardent of Daemonhunters, as the survival rate is not high and, even if successful, the recipient’s life expectancy can be seriously reduced and their sanity eroded. The Encarta Maleficarum is treated as an Elite Advance (see page 229 of Dark Heresy). Upon spending the xp to acquire it, your character disappears for 1d5 weeks, as the Black Priests put your faith and endurance to the test and inscribe burning lore into your mind. As a result of this procedure’s harmful side effects, you gain 1d5 Insanity Points and you permanently reduce your Toughness by 1d5 and your Fellowship by 1d5. This heavy price buys fearful knowledge and armours you against the whiles of the Daemon: your character gains the [Forbidden Lore](../skills/forbidden-lore-skill.md) (Ordo Malleus) skill and the Insanely Faithful talent. Also you gain a +10 bonus on all Tests made to resist torture and interrogation, attempts to read or control your mind and any form of possession. In addition, if an attempt to possess you does succeed, but by less than three degrees of success, the assault or intrusion is blocked by the wards within your mind—it fails and you collapse in a catatonic state for 1d10 minutes.
 
 ## Advances
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Command | 100 | Skill | — |
-| Common Lore (Imperial Creed) +20 | 100 | Skill | Common Lore Imperial Creed) +10 |
-| Deceive +10 | 100 | Skill | Deceive |
-| Forbidden Lore (Cults) | 100 | Skill | — |
-| Forbidden Lore (Daemonology) | 100 | Skill | — |
-| Forbidden Lore (Daemonology) +10 | 100 | Skill | Forbidden Lore (Daemonology) |
-| Interrogation | 100 | Skill | — |
-| Intimidation | 100 | Skill | — |
-| Pilot (Civilian Craft) +10 | 100 | Skill | Pilot (Civilian Craft) |
-| Scholastic Lore (Legend) +10 | 100 | Skill | Scholastic Lore (Legend) |
-| Scholastic Lore (Occult) | 100 | Skill | — |
-| Speak Language (High Gothic) | 100 | Skill | — |
+| [Command](../skills/command-skill.md) | 100 | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) (Imperial Creed) +20 | 100 | Skill | Common Lore Imperial Creed) +10 |
+| [Deceive](../skills/deceive-skill.md) +10 | 100 | Skill | Deceive |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Cults) | 100 | Skill | — |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Daemonology) | 100 | Skill | — |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Daemonology) +10 | 100 | Skill | Forbidden Lore (Daemonology) |
+| [Interrogation](../skills/interrogation-skill.md) | 100 | Skill | — |
+| [Intimidation](../skills/intimidate-skill.md) | 100 | Skill | — |
+| [Pilot](../skills/pilot-skill.md) (Civilian Craft) +10 | 100 | Skill | Pilot (Civilian Craft) |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Legend) +10 | 100 | Skill | Scholastic Lore (Legend) |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Occult) | 100 | Skill | — |
+| [Speak Language](../skills/speak-language-skill.md) (High Gothic) | 100 | Skill | — |
 | [Basic Weapon Training (Bolt)](../talents/basic-weapon-training.md) | 100 | Talent | — |
 | [Basic Weapon Training (Flame)](../talents/basic-weapon-training.md) | 100 | Talent | — |
 | [Hatred (Daemons)](../talents/hatred.md) | 100 | Talent | — |
@@ -62,9 +62,9 @@ Some Black Priests, in order to aid them as holy exorcists, are subjected to a s
 | [Melee Weapon Training (Chain)](../talents/melee-weapon-training.md) | 100 | Talent | — |
 | [Unshakable Faith](../talents/unshakeable-faith.md) | 100 | Talent | — |
 | [Sound Constitution](../talents/sound-constitution.md) | 100 | Talent | — |
-| Command +10 | 200 | Skill | Command |
-| Forbidden Lore (Cults) +10 | 200 | Skill | Forbidden Lore (Cults) |
-| Forbidden Lore (Warp) | 200 | Skill | — |
+| [Command](../skills/command-skill.md) +10 | 200 | Skill | Command |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Cults) +10 | 200 | Skill | Forbidden Lore (Cults) |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Warp) | 200 | Skill | — |
 | [Melee Weapon Training (Power)](../talents/melee-weapon-training.md) | 200 | Talent | — |
 | [Peer (Ordo Malleus)](../talents/peer.md) | 200 | Talent | Fel 30 |
 | [Pistol Training (Bolt)](../talents/pistol-training.md) | 200 | Talent | — |

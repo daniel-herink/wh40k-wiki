@@ -3,7 +3,7 @@ title: "Deathwatch Kill-Marine (DW)"
 slug: deathwatch-kill-marine-dw
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dw]
 tags: [advanced-speciality, line-dw]
 sources:
@@ -38,7 +38,7 @@ Talents and traits introduced here: [Web of Peers](../talents/web-of-peers.md).
 
 ## Kill-marine special ability: one man kill-team
 
-It is the life of the Kill-marine to seldom work alongside his own Battle-Brothers. Usually he works alone or in the company of powerful members of the Imperium such as Inquisitors, Rogue Traders or Tech Magos. As a result of their time away from the support of their Battle-Brothers, a Kill-marine learns to be more resourceful, develop his own combat techniques and fight as a one man Kill-team. This unique ability allows the Killmarine to enter Squad Mode (see page 219 in the DEATHWATCH Rulebook) without the support of another Battle-Brother. The Battle-Brother generates and uses his Cohesion as normal, though he receives no bonus Cohesion points for having the Command Skill—he simply need not be in support range of another Battle-Brother to enter or maintain Squad Mode. When in Squad Mode the Kill-marine can use the following (and only the following) Squad Mode Abilities: Bolter Assault, Dig in, Fire for Effect, Furious Charge and Regroup.
+It is the life of the Kill-marine to seldom work alongside his own Battle-Brothers. Usually he works alone or in the company of powerful members of the Imperium such as Inquisitors, Rogue Traders or Tech Magos. As a result of their time away from the support of their Battle-Brothers, a Kill-marine learns to be more resourceful, develop his own combat techniques and fight as a one man Kill-team. This unique ability allows the Killmarine to enter Squad Mode (see page 219 in the DEATHWATCH Rulebook) without the support of another Battle-Brother. The Battle-Brother generates and uses his Cohesion as normal, though he receives no bonus Cohesion points for having the [Command](../skills/command-skill.md) Skill—he simply need not be in support range of another Battle-Brother to enter or maintain Squad Mode. When in Squad Mode the Kill-marine can use the following (and only the following) Squad Mode Abilities: Bolter Assault, Dig in, Fire for Effect, Furious Charge and Regroup.
 
 ## Kill-marines in dark heresy and rogue trader
 
@@ -52,25 +52,25 @@ Bersitor is located in what is now the Orpheus Salient. During the Crusade’s f
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Concealment | 400 | Skill | — |
-| Concealment +10 | 400 | Skill | Concealment |
-| Concealment +20 | 400 | Skill | Concealment +10 |
-| Deceive | 400 | Skill | — |
-| Deceive +10 | 400 | Skill | Deceive |
-| Deceive +20 | 400 | Skill | Deceive +10 |
-| Inquiry | 400 | Skill | — |
-| Inquiry +10 | 400 | Skill | Inquiry |
-| Lore: Common (Any) | 400 | Skill | — |
-| Lore: Common (Any) +10 | 400 | Skill | Lore: Common (Any) |
-| Lore: Scholastic (Astromancy) | 400 | Skill | — |
-| Shadowing | 400 | Skill | — |
-| Shadowing +10 | 400 | Skill | Shadowing |
-| Silent Move | 400 | Skill | — |
-| Silent Move +10 | 400 | Skill | Silent Move |
-| Silent Move +20 | 400 | Skill | Silent Move +10 |
-| Speak Language (any) | 200 | Skill | — |
-| Survival | 400 | Skill | — |
-| Survival +10 | 400 | Skill | Survival |
+| [Concealment](../skills/concealment-skill.md) | 400 | Skill | — |
+| [Concealment](../skills/concealment-skill.md) +10 | 400 | Skill | Concealment |
+| [Concealment](../skills/concealment-skill.md) +20 | 400 | Skill | Concealment +10 |
+| [Deceive](../skills/deceive-skill.md) | 400 | Skill | — |
+| [Deceive](../skills/deceive-skill.md) +10 | 400 | Skill | Deceive |
+| [Deceive](../skills/deceive-skill.md) +20 | 400 | Skill | Deceive +10 |
+| [Inquiry](../skills/inquiry-skill.md) | 400 | Skill | — |
+| [Inquiry](../skills/inquiry-skill.md) +10 | 400 | Skill | Inquiry |
+| [Lore: Common](../skills/common-lore-skill.md) (Any) | 400 | Skill | — |
+| [Lore: Common](../skills/common-lore-skill.md) (Any) +10 | 400 | Skill | Lore: Common (Any) |
+| [Lore: Scholastic](../skills/scholastic-lore-skill.md) (Astromancy) | 400 | Skill | — |
+| [Shadowing](../skills/shadowing-skill.md) | 400 | Skill | — |
+| [Shadowing](../skills/shadowing-skill.md) +10 | 400 | Skill | Shadowing |
+| [Silent Move](../skills/silent-move-skill.md) | 400 | Skill | — |
+| [Silent Move](../skills/silent-move-skill.md) +10 | 400 | Skill | Silent Move |
+| [Silent Move](../skills/silent-move-skill.md) +20 | 400 | Skill | Silent Move +10 |
+| [Speak Language](../skills/speak-language-skill.md) (any) | 200 | Skill | — |
+| [Survival](../skills/survival-skill.md) | 400 | Skill | — |
+| [Survival](../skills/survival-skill.md) +10 | 400 | Skill | Survival |
 | [Good Repuation (Any)](../talents/good-reputation.md) | 2000 | Talent | Fel 50, Peer (same group) |
 | [Peer (Any)](../talents/peer.md) | 1000 | Talent | Fel 30 |
 | [Polyglot](../talents/polyglot.md) | 500 | Talent | Int 30, Fel 30 |

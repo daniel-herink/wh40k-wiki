@@ -3,7 +3,7 @@ title: "Forge World"
 slug: forge-world
 type: home-world
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dh1, rt, ow, dh2]
 tags: [home-world, line-dh1, line-rt, line-ow, line-dh2]
 sources:
@@ -123,7 +123,7 @@ _Source: DH1 The Inquisitor's Handbook, p. 10–12_
 
 **Characteristic Modifiers:** –5 Weapon Skill, +5 Intelligence
 
-**Starting Skills:** Common Lore (Tech) (Int) and Common Lore (Machine Cult) (Int) are untrained Basic Skills for forge world characters.
+**Starting Skills:** [Common Lore](../skills/common-lore-skill.md) (Tech) (Int) and Common Lore (Machine Cult) (Int) are untrained Basic Skills for forge world characters.
 
 **Starting Wounds:** Forge world characters double their starting Toughness Bonus and add 1d5+1 to the result to determine their starting number of Wounds.
 
@@ -163,7 +163,7 @@ _Source: RT Core Rulebook, p. 20–21_
 
 **Characteristic Modifiers:** +3 to any two of the following Characteristics–Intelligence, Perception, Toughness.
 
-**Skills:** All forge world characters start with Common Lore (Adeptus Mechanicus), Common Lore (Tech), Linguistics (Low Gothic), Linguistics (Techna Lingua), and Logic.
+**Skills:** All forge world characters start with [Common Lore](../skills/common-lore-skill.md) (Adeptus Mechanicus), [Common Lore](../skills/common-lore-skill.md) (Tech), [Linguistics](../skills/linguistics-skill.md) (Low Gothic), [Linguistics](../skills/linguistics-skill.md) (Techna Lingua), and [Logic](../skills/logic-skill.md).
 
 **Starting Wounds:** Forge world characters begin play with –1 starting Wounds.
 
@@ -277,7 +277,7 @@ _Source: DH1 The Lost Dataslate (The Lathe Worlds Companion), p. 4–5_
 
 ### Cyclopea (DH1)
 
-**Rules:** Characters originating from Cyclopea begin play with training in the Forbidden Lore (Archeotech) Skill and the Talent [Binary Chatter](../talents/binary-chatter.md).
+**Rules:** Characters originating from Cyclopea begin play with training in the [Forbidden Lore](../skills/forbidden-lore-skill.md) (Archeotech) Skill and the Talent [Binary Chatter](../talents/binary-chatter.md).
 
 Once a Tech-Priest known only as “The Fabricator” ruled in apostasy over this forge world, which is in truth a series of space stations known as the Cyclopean Network. Orbiting a blighted world of misery and pain, the Network was entirely staffed with Servitors during his eccentric reign, and it remains a place for silent research. Tech-Priests from all across the Calixis Sector come to learn what secrets its enigmatic ruler left behind when he fled to a distant sector.
 
@@ -309,7 +309,7 @@ _Source: DH1 The Lost Dataslate (The Lathe Worlds Companion), p. 5–6_
 
 ### Omnicron 71-DX (DH1)
 
-**Rules:** Characters originating from Omnicron 71-DX start with training in the Pilot (Space Craft) and Scholastic Lore (Astromancy) Skills.
+**Rules:** Characters originating from Omnicron 71-DX start with training in the [Pilot](../skills/pilot-skill.md) (Space Craft) and [Scholastic Lore](../skills/scholastic-lore-skill.md) (Astromancy) Skills.
 
 Close to the Adrantis Nebula, Omnicron 71-DX has been used as a research station for hundreds of years, and those who herald from this small but important location are said to be more adept at stargazing than other Tech-Priests in the Calixis Sector.
 
@@ -341,7 +341,7 @@ _Source: DH1 The Lost Dataslate (The Lathe Worlds Companion), p. 6_
 
 ### Skorgulian (DH1)
 
-**Rules:** Characters originating from Skorgulian gain training in the Scholastic Lore (Bureaucracy) Skill, the [Resistance](../talents/resistance.md) (Cold) Talent, and treat Trade (Miner) and Trade (Prospector) as untrained Basic Skills.
+**Rules:** Characters originating from Skorgulian gain training in the [Scholastic Lore](../skills/scholastic-lore-skill.md) (Bureaucracy) Skill, the [Resistance](../talents/resistance.md) (Cold) Talent, and treat Trade (Miner) and Trade (Prospector) as untrained Basic Skills.
 
 A dark and desolate world dominated by Mechanicum mining operations, the people of Skorgulian must not only learn to live in the horrific conditions of the surface, but also how to navigate the Byzantine political structure of the world. Houses can rise and fall as quickly as the tides of its polluted oceans, and those who do not adapt are quickly swept aside.
 
@@ -349,7 +349,7 @@ _Source: DH1 The Lost Dataslate (The Lathe Worlds Companion), p. 6_
 
 ### Synford (DH1)
 
-**Rules:** Characters from Synford gain training in the Common Lore (Imperial Guard) and Drive (Ground Vehicle) Skills, and treat Trade (Armourer), Trade (Technomat), and Trade (Wright) as untrained Basic Skills.
+**Rules:** Characters from Synford gain training in the [Common Lore](../skills/common-lore-skill.md) (Imperial Guard) and [Drive](../skills/drive-skill.md) (Ground Vehicle) Skills, and treat Trade (Armourer), Trade (Technomat), and Trade (Wright) as untrained Basic Skills.
 
 Synford is responsible for more Imperial Guard vehicles than any other forge world in the Sector. From its production lines roll Leman Russ Battle Tanks, Chimeras and many other patterns, but the world is most famous for its dominating Baneblades. Still able to produce them in significant numbers, and retaining the technology to produce the Baneblade’s signature cannon shells, Synford is a forge world the Imperium cannot afford to lose.
 
@@ -357,7 +357,7 @@ _Source: DH1 The Lost Dataslate (The Lathe Worlds Companion), p. 6_
 
 ### Synford II (DH1)
 
-**Rules:** Those who hail from Synford II cling to the former glory of their world, spending more time reminiscing about the past than looking to the future. They gain training in the Performer (Storyteller) Skill, the [Total Recall](../talents/total-recall.md) Talent, and treat Scholastic Lore (Archaic), Scholastic Lore (Heraldry), and Scholastic Lore (Legend) as untrained Basic Skills.
+**Rules:** Those who hail from Synford II cling to the former glory of their world, spending more time reminiscing about the past than looking to the future. They gain training in the [Performer](../skills/performer-skill.md) (Storyteller) Skill, the [Total Recall](../talents/total-recall.md) Talent, and treat Scholastic Lore (Archaic), Scholastic Lore (Heraldry), and Scholastic Lore (Legend) as untrained Basic Skills.
 
 Despite the similar name, Synford II is both nothing like and nowhere near Synford. Sitting in the Malfian Sub-Sector, Synford II is a shadow of its former self and a casualty of the Malygrisian Tech-Heresy. Some form of seismic weapon was unleashed upon the surface during the Tech-Heresy, removing most of Synford II’s production capacity and destabilising the world’s surface so much that mining its abundant resources is now almost impossible.
 
@@ -373,7 +373,7 @@ _Source: DH1 The Lost Dataslate (The Lathe Worlds Companion), p. 7_
 
 ### Uziel/Heterodyne Station (DH1)
 
-**Rules:** Tech-Priests originating from Uziel/Heterodyne Station start with the either the [Rite of Awe](../talents/rite-of-awe.md) or [Rite of Fear](../talents/rite-of-fear.md) Talent. All other types of characters gain training in either the Trade (Agri) or Trade (Smith) Skill. Further, instead of treating Common Lore (Tech) as an untrained Basic Skill (as normal for a forge world Homeworld Origin), they treat Forbidden Lore (Adeptus Mechanicus) as an untrained Basic Skill instead.
+**Rules:** Tech-Priests originating from Uziel/Heterodyne Station start with the either the [Rite of Awe](../talents/rite-of-awe.md) or [Rite of Fear](../talents/rite-of-fear.md) Talent. All other types of characters gain training in either the [Trade](../skills/trade-skill.md) (Agri) or Trade (Smith) Skill. Further, instead of treating Common Lore (Tech) as an untrained Basic Skill (as normal for a forge world Homeworld Origin), they treat Forbidden Lore (Adeptus Mechanicus) as an untrained Basic Skill instead.
 
 A feudal world where the Adeptus Mechanicus has successfully integrated the Machine Cult with day-to-day activities, Uziel is a world that mixes the primitive and the highly advanced. The serfs and petty nobles know nothing of the Ecclesiarchy, as the Magos of the Heterodyne Station have slowly but surely made the Omnissiah the object of the populace’s worship.
 
@@ -385,7 +385,7 @@ _Source: DH1 The Lost Dataslate (The Lathe Worlds Companion), p. 7_
 
 #### Guard the Pure-blooded
 
-A Pellennian character starts with the [Resistance](../talents/resistance.md) (Radiation) talent and the Trade (Prospector) skill at rank 1 (Known), plus either the [Hatred](../talents/hatred.md) (Mutants) talent or the Dark-sight trait.
+A Pellennian character starts with the [Resistance](../talents/resistance.md) (Radiation) talent and the [Trade](../skills/trade-skill.md) (Prospector) skill at rank 1 (Known), plus either the [Hatred](../talents/hatred.md) (Mutants) talent or the Dark-sight trait.
 
 _Source: DH2 Enemies Within, p. 91_
 
@@ -395,6 +395,6 @@ _Source: DH2 Enemies Within, p. 91_
 
 #### Obsession to Tech-Ritual
 
-A character from Selvanus Binary always seeks to follow the proper rites associated with correct usage of holy technology. As a Full Action, he may make a Difficult (–10) Logic test before using a device. If he succeeds, the device counts as being one level of craftsmanship higher (Poor becomes Average, Average becomes Good, etc.) until the end of the encounter. If he fails with a number of degrees of failure greater than his Willpower bonus, he gains 1 Insanity point.
+A character from Selvanus Binary always seeks to follow the proper rites associated with correct usage of holy technology. As a Full Action, he may make a Difficult (–10) [Logic](../skills/logic-skill.md) test before using a device. If he succeeds, the device counts as being one level of craftsmanship higher (Poor becomes Average, Average becomes Good, etc.) until the end of the encounter. If he fails with a number of degrees of failure greater than his Willpower bonus, he gains 1 Insanity point.
 
 _Source: DH2 Enemies Within, p. 109_

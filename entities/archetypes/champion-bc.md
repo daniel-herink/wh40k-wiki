@@ -3,7 +3,7 @@ title: "Champion (BC)"
 slug: champion-bc
 type: bc-archetype
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [bc]
 tags: [archetype, line-bc]
 sources:
@@ -19,7 +19,7 @@ Black Crusade [archetype](archetypes.md).
 
 **Race:** Chaos Space Marine ([starting abilities](archetypes.md#chaos-space-marine-starting-abilities))
 
-**Starting Skills:** Command, Scholastic Lore (any one), Charm or Deceive, Intimidate or Scrutiny
+**Starting Skills:** [Command](../skills/command-skill.md), [Scholastic Lore](../skills/scholastic-lore-skill.md) (any one), [Charm](../skills/charm-skill.md) or [Deceive](../skills/deceive-skill.md), [Intimidate](../skills/intimidate-skill.md) or [Scrutiny](../skills/scrutiny-skill.md)
 
 **Starting Talents:** [Iron Discipline](../talents/iron-discipline.md), [Air of Authority](../talents/air-of-authority.md) or [Disturbing Voice](../talents/disturbing-voice.md), [Lesser Minion of Chaos](../talents/lesser-minion-of-chaos.md) or [Sure Strike](../talents/sure-strike.md)
 

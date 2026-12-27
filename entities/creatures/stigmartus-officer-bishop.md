@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 30
 
-**Skills:** Awareness (Per), Climb (S), Command (Fel) +20, Common Lore (War) (Int) +20, Dodge (Ag), Evaluate (Int), Forbidden Lore (Stigmartus, Jericho Reach) (Int) +10, Intimidate (S) +10, Literacy (Int), Speak Language (High Gothic, Low Gothic, Unholy Tongue) (Int), Swim (S), Tactics (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Climb](../skills/climb-skill.md) (S), [Command](../skills/command-skill.md) (Fel) +20, [Common Lore](../skills/common-lore-skill.md) (War) (Int) +20, [Dodge](../skills/dodge-skill.md) (Ag), [Evaluate](../skills/evaluate-skill.md) (Int), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Stigmartus, Jericho Reach) (Int) +10, [Intimidate](../skills/intimidate-skill.md) (S) +10, [Literacy](../skills/literacy-skill.md) (Int), [Speak Language](../skills/speak-language-skill.md) (High Gothic, Low Gothic, Unholy Tongue) (Int), [Swim](../skills/swim-skill.md) (S), [Tactics](../skills/tactics-skill.md) (Int)
 
 **Talents:** [Basic Weapon Training](../talents/basic-weapon-training.md) (Las, SP), [Melee Weapon Training](../talents/melee-weapon-training.md) (Chain, Power, Primitive), [Pistol Training](../talents/pistol-training.md) (Las, SP), [Air of Authority](../talents/air-of-authority.md), [Unshakeable Faith](../talents/unshakeable-faith.md)
 
@@ -42,7 +42,7 @@ sources:
 
 ### Special rules
 
-**Commander:** The Stigmartus Officer-Bishop can give take personal command of a Horde. If he does so, the Officer-Bishop may grant the Horde either the Fire Drill or Overwhelming Trait; this requires the Officer-Bishop to succeed at a Challenging (+0) Command Test. These Traits may change from round to round, based on the Officer-Bishop’s needs. At the GM’s discretion, the Officer-Bishop may also select from the following Horde Traits from MARK
+**Commander:** The Stigmartus Officer-Bishop can give take personal command of a Horde. If he does so, the Officer-Bishop may grant the Horde either the Fire Drill or Overwhelming Trait; this requires the Officer-Bishop to succeed at a Challenging (+0) [Command](../skills/command-skill.md) Test. These Traits may change from round to round, based on the Officer-Bishop’s needs. At the GM’s discretion, the Officer-Bishop may also select from the following Horde Traits from MARK
 
 **OF THE XENOS:** Focused Fire, Rally, and Volley Fire.
 

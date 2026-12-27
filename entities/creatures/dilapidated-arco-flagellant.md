@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 20
 
-**Skills:** Awareness +10
+**Skills:** [Awareness](../skills/awareness-skill.md) +10
 
 **Talents:** [Ambidextrous](../talents/ambidextrous.md), [Berserk Charge](../talents/berserk-charge.md), [Blind Fighting](../talents/blind-fighting.md), [Combat Master](../talents/combat-master.md), [Crushing Blow](../talents/crushing-blow.md), [Die Hard](../talents/die-hard.md), [Dual Strike](../talents/dual-strike.md), [Fearless](../talents/fearless.md), [Furious Assault](../talents/furious-assault.md), [Hatred](../talents/hatred.md) (Heretics), [Iron Jaw](../talents/iron-jaw.md), [Lightning Reflexes](../talents/lightning-reflexes.md), [Rapid Reaction](../talents/rapid-reaction.md), [Two-Weapon Wielder](../talents/two-weapon-wielder.md)
 

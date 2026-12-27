@@ -27,7 +27,7 @@ sources:
 
 **Profit Factor:** 42
 
-**Skills:** Awareness (Per), Barter (Fel) +10, Carouse (T) +10, Command (Fel) +20, Common Lore (Imperium, Imperial Guard, War) (Int), Dodge (Ag), Intimidation (S) +20, Interrogation (Fel) +10, Navigation (Stellar) (Int), Speak Language (Low Gothic, Trader’s Cant) (Int), Trade (Trader) (Int) +10
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Barter](../skills/barter-skill.md) (Fel) +10, [Carouse](../skills/carouse-skill.md) (T) +10, [Command](../skills/command-skill.md) (Fel) +20, [Common Lore](../skills/common-lore-skill.md) (Imperium, Imperial Guard, War) (Int), [Dodge](../skills/dodge-skill.md) (Ag), [Intimidation](../skills/intimidate-skill.md) (S) +20, [Interrogation](../skills/interrogation-skill.md) (Fel) +10, [Navigation](../skills/navigation-skill.md) (Stellar) (Int), [Speak Language](../skills/speak-language-skill.md) (Low Gothic, Trader’s Cant) (Int), [Trade](../skills/trade-skill.md) (Trader) (Int) +10
 
 **Talents:** [Air of Authority](../talents/air-of-authority.md), [Basic Weapon Training](../talents/basic-weapon-training.md) (Universal), [Battle Rage](../talents/battle-rage.md), [Crushing Blow](../talents/crushing-blow.md), [Fearless](../talents/fearless.md), [Frenzy](../talents/frenzy.md), [Furious Assault](../talents/furious-assault.md), [Hip Shooting](../talents/hip-shooting.md), [Iron Discipline](../talents/iron-discipline.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Universal), [Pistol Training](../talents/pistol-training.md) (Universal), [Sure Strike](../talents/sure-strike.md), [Swift Attack](../talents/swift-attack.md)
 

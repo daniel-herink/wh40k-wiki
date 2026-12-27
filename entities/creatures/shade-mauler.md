@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 8
 
-**Skills:** Acrobatics (Ag), Awareness (Per), Dodge (Ag), Stealth (Ag) +30
+**Skills:** [Acrobatics](../skills/acrobatics-skill.md) (Ag), [Awareness](../skills/awareness-skill.md) (Per), [Dodge](../skills/dodge-skill.md) (Ag), [Stealth](../skills/stealth-skill.md) (Ag) +30
 
 **Talents:** [Double Team](../talents/double-team.md), [Swift Attack](../talents/swift-attack.md), [Two Weapon Wielder](../talents/two-weapon-wielder.md)
 

@@ -3,7 +3,7 @@ title: "Precognition"
 slug: precognition
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh1, bc, ow, dh2]
 tags: [psychic-power, minor-psychic-powers, ascended-powers, divination, line-dh1, line-bc, line-ow, line-dh2]
 sources:
@@ -41,13 +41,13 @@ Discipline: [Minor Psychic Powers](../psychic-disciplines/minor-psychic-powers.m
 
 ### Dark Heresy (1st ed.): Core Rulebook
 
-You get a fuzzy picture of what will occur a few moments into the future. As you draw nearer to the event, the picture becomes clearer. For as long as this power is active, you gain a +10 bonus to Dodge Tests and to Weapon Skill Tests made to Parry incoming blows.
+You get a fuzzy picture of what will occur a few moments into the future. As you draw nearer to the event, the picture becomes clearer. For as long as this power is active, you gain a +10 bonus to [Dodge](../skills/dodge-skill.md) Tests and to Weapon Skill Tests made to Parry incoming blows.
 
 _Source: DH1 Core Rulebook, p. 168_
 
 ### Dark Heresy (1st ed.): Ascension
 
-One aspect of temporal manipulation that most often manifests in psykers is the ability of precognition—an ability to see the myriad possibilities of the future. Even the strongest psykers can only see the possibilities of the next few moments of their life, and even then, only for a brief instant. However, that can often be enough. While in combat, precognition can be used at any time during the psyker’s turn, and its effects last until the beginning of the psyker’s next turn. After the power is manifested, the psyker can re-roll any failed Ballistic Skill, Weapon Skill, Dodge, and Parry Tests (his glimpse of the future showing him which of his actions will be successful and which will fail). Out of combat, this power can be used in a similar way, allowing the psyker to determine whether actions will be successful or not before undertaking them. However, as this power only allows the psyker to see a few moments into the future, each manifestation only allows him to determine the success of an action that would take roughly six seconds. As an example, the psyker could tell if entering a passcode into a secured door would set off an alarm or not, but could not predict how a suspect would react over the course of an interrogation.
+One aspect of temporal manipulation that most often manifests in psykers is the ability of precognition—an ability to see the myriad possibilities of the future. Even the strongest psykers can only see the possibilities of the next few moments of their life, and even then, only for a brief instant. However, that can often be enough. While in combat, precognition can be used at any time during the psyker’s turn, and its effects last until the beginning of the psyker’s next turn. After the power is manifested, the psyker can re-roll any failed Ballistic Skill, Weapon Skill, [Dodge](../skills/dodge-skill.md), and [Parry](../skills/parry-skill.md) Tests (his glimpse of the future showing him which of his actions will be successful and which will fail). Out of combat, this power can be used in a similar way, allowing the psyker to determine whether actions will be successful or not before undertaking them. However, as this power only allows the psyker to see a few moments into the future, each manifestation only allows him to determine the success of an action that would take roughly six seconds. As an example, the psyker could tell if entering a passcode into a secured door would set off an alarm or not, but could not predict how a suspect would react over the course of an interrogation.
 
 Overbleed: For every 8 points by which the psyker exceeds the threshold, he may extend the effects of precognition for one additional round while in Combat, or for an additional six seconds outside of combat.
 

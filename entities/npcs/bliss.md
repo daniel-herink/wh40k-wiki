@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 13
 
-**Skills:** Awareness (Per), Common Lore (Imperium, Underworld) (Int), Deceive (Fel) +10, Forbidden Lore (Cults, Psykers, Warp), Literacy (Int) +10, Secret Signs (Occult), Secret Tongue (Gutter) (Int), Speak Language (Low Gothic) (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Common Lore](../skills/common-lore-skill.md) (Imperium, Underworld) (Int), [Deceive](../skills/deceive-skill.md) (Fel) +10, [Forbidden Lore](../skills/forbidden-lore-skill.md) (Cults, Psykers, Warp), [Literacy](../skills/literacy-skill.md) (Int) +10, Secret Signs (Occult), [Secret Tongue](../skills/secret-tongue-skill.md) (Gutter) (Int), [Speak Language](../skills/speak-language-skill.md) (Low Gothic) (Int)
 
 **Talents:** [Discipline Focus](../talents/discipline-focus.md) (Telepathy), [Melee Weapon Training](../talents/melee-weapon-training.md) (Primitive), [Pistol Training](../talents/pistol-training.md) (SP), [Psy Rating](../talents/psy-rating.md) 4, [Resistance](../talents/resistance.md) (Psychic), [Strong Minded](../talents/strong-minded.md)
 

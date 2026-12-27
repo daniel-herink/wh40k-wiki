@@ -28,7 +28,7 @@ _Source: RT Core Rulebook, p. 49_
 
 ## Starting package
 
-**Starting Skills:** Awareness (Per), Common Lore (Adeptus Astra Telepathica) (Int), Forbidden Lore (Psykers) (Int), Invocation (WP), Psyniscience (Per), Scholastic Lore (Cryptology) (Int), Speak Language (High Gothic, Low Gothic) (Int).
+**Starting Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Common Lore](../skills/common-lore-skill.md) (Adeptus Astra Telepathica) (Int), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Psykers) (Int), [Invocation](../skills/invocation-skill.md) (WP), [Psyniscience](../skills/psyniscience-skill.md) (Per), [Scholastic Lore](../skills/scholastic-lore-skill.md) (Cryptology) (Int), [Speak Language](../skills/speak-language-skill.md) (High Gothic, Low Gothic) (Int).
 
 **Starting Talents:** Pistol Weapon Training (Universal), Heightened Senses (Sound), Psy Rating 2.
 
@@ -64,20 +64,20 @@ Rank 1, 5,000–6,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Awareness | 100 | Skill | — |
-| Ciphers (Astropath Sign) | 100 | Skill | — |
-| Common Lore (Administratum) | 100 | Skill | — |
-| Common Lore (Adeptus Astra Telepathica) | 100 | Skill | — |
-| Forbidden Lore (Psykers) | 100 | Skill | — |
-| Forbidden Lore (Warp) | 100 | Skill | — |
-| Invocation | 100 | Skill | — |
-| Literacy | 100 | Skill | — |
-| Psyniscience | 100 | Skill | — |
-| Scholastic Lore (Cryptology) | 100 | Skill | — |
-| Scholastic Lore (Occult) | 100 | Skill | — |
-| Secret Tongue (Rogue Trader) | 100 | Skill | — |
+| [Awareness](../skills/awareness-skill.md) | 100 | Skill | — |
+| [Ciphers](../skills/ciphers-skill.md) (Astropath Sign) | 100 | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) (Administratum) | 100 | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) (Adeptus Astra Telepathica) | 100 | Skill | — |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Psykers) | 100 | Skill | — |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Warp) | 100 | Skill | — |
+| [Invocation](../skills/invocation-skill.md) | 100 | Skill | — |
+| [Literacy](../skills/literacy-skill.md) | 100 | Skill | — |
+| [Psyniscience](../skills/psyniscience-skill.md) | 100 | Skill | — |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Cryptology) | 100 | Skill | — |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Occult) | 100 | Skill | — |
+| [Secret Tongue](../skills/secret-tongue-skill.md) (Rogue Trader) | 100 | Skill | — |
 | [Psychic Technique (x2)](../talents/psychic-technique.md) | 100 | Talent | — |
-| Dodge | 200 | Skill | — |
+| [Dodge](../skills/dodge-skill.md) | 200 | Skill | — |
 | [Heightened Senses (Sound)](../talents/heightened-senses.md) | 200 | Talent | — |
 | [Psy Rating 2](../talents/psy-rating.md) | 200 | Talent | — |
 | [Melee Weapon Training (Primitive)](../talents/melee-weapon-training.md) | 200 | Talent | — |
@@ -91,16 +91,16 @@ Rank 2, 7,000–9,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Awareness +10 | 200 | Skill | Awareness |
-| Ciphers (Astropath Sign) +10 | 200 | Skill | Ciphers (Astropath Sign) |
-| Common Lore (Administratum) +10 | 200 | Skill | Common Lore (Administratum) |
-| Common Lore (Adeptus Astra Telepathica) +10 | 200 | Skill | Common Lore (Adeptus Astra Telepathica) |
-| Forbidden Lore (Psykers) +10 | 200 | Skill | Forbidden Lore (Psykers) |
-| Invocation +10 | 200 | Skill | Invocation |
-| Psyniscience +10 | 200 | Skill | Psyniscience |
-| Scholastic Lore (Cryptology) +10 | 200 | Skill | Scholastic Lore (Cryptology) |
-| Scholastic Lore (Occult) +10 | 200 | Skill | Scholastic Lore (Occult) |
-| Scrutiny | 200 | Skill | — |
+| [Awareness](../skills/awareness-skill.md) +10 | 200 | Skill | Awareness |
+| [Ciphers](../skills/ciphers-skill.md) (Astropath Sign) +10 | 200 | Skill | Ciphers (Astropath Sign) |
+| [Common Lore](../skills/common-lore-skill.md) (Administratum) +10 | 200 | Skill | Common Lore (Administratum) |
+| [Common Lore](../skills/common-lore-skill.md) (Adeptus Astra Telepathica) +10 | 200 | Skill | Common Lore (Adeptus Astra Telepathica) |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Psykers) +10 | 200 | Skill | Forbidden Lore (Psykers) |
+| [Invocation](../skills/invocation-skill.md) +10 | 200 | Skill | Invocation |
+| [Psyniscience](../skills/psyniscience-skill.md) +10 | 200 | Skill | Psyniscience |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Cryptology) +10 | 200 | Skill | Scholastic Lore (Cryptology) |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Occult) +10 | 200 | Skill | Scholastic Lore (Occult) |
+| [Scrutiny](../skills/scrutiny-skill.md) | 200 | Skill | — |
 | [Blind Fighting](../talents/blind-fighting.md) | 200 | Talent | Per 30 |
 | [Combat Sense](../talents/combat-sense.md) | 200 | Talent | Per 40 |
 | [Psychic Technique (x2)](../talents/psychic-technique.md) | 200 | Talent | — |
@@ -118,20 +118,20 @@ Rank 3, 10,000–12,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Awareness +20 | 200 | Skill | Awareness +10 |
-| Ciphers (Astropath Sign) +10 | 200 | Skill | Ciphers (Astropath Sign) |
-| Common Lore (Administratum) +20 | 200 | Skill | Common Lore (Administratum) +10 |
-| Common Lore (Adeptus Astra Telepathica) +20 | 200 | Skill | Common Lore (Adeptus Astra Telepathica) +10 |
-| Common Lore (Imperial Guard) | 200 | Skill | — |
-| Common Lore (Imperial Navy) | 200 | Skill | — |
-| Deceive | 200 | Skill | — |
-| Forbidden Lore (Psykers) +20 | 200 | Skill | Forbidden Lore (Psykers) +10 |
-| Forbidden Lore (Warp) +10 | 200 | Skill | Forbidden Lore (Warp) |
-| Invocation +20 | 200 | Skill | Invocation +10 |
-| Psyniscience +20 | 200 | Skill | Psyniscience +10 |
-| Scholastic Lore (Cryptology) +20 | 200 | Skill | Scholastic Lore (Cryptology) +10 |
-| Scholastic Lore (Occult) +20 | 200 | Skill | Scholastic Lore (Occult) +10 |
-| Scrutiny +10 | 200 | Skill | Scrutiny |
+| [Awareness](../skills/awareness-skill.md) +20 | 200 | Skill | Awareness +10 |
+| [Ciphers](../skills/ciphers-skill.md) (Astropath Sign) +10 | 200 | Skill | Ciphers (Astropath Sign) |
+| [Common Lore](../skills/common-lore-skill.md) (Administratum) +20 | 200 | Skill | Common Lore (Administratum) +10 |
+| [Common Lore](../skills/common-lore-skill.md) (Adeptus Astra Telepathica) +20 | 200 | Skill | Common Lore (Adeptus Astra Telepathica) +10 |
+| [Common Lore](../skills/common-lore-skill.md) (Imperial Guard) | 200 | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) (Imperial Navy) | 200 | Skill | — |
+| [Deceive](../skills/deceive-skill.md) | 200 | Skill | — |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Psykers) +20 | 200 | Skill | Forbidden Lore (Psykers) +10 |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Warp) +10 | 200 | Skill | Forbidden Lore (Warp) |
+| [Invocation](../skills/invocation-skill.md) +20 | 200 | Skill | Invocation +10 |
+| [Psyniscience](../skills/psyniscience-skill.md) +20 | 200 | Skill | Psyniscience +10 |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Cryptology) +20 | 200 | Skill | Scholastic Lore (Cryptology) +10 |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Occult) +20 | 200 | Skill | Scholastic Lore (Occult) +10 |
+| [Scrutiny](../skills/scrutiny-skill.md) +10 | 200 | Skill | Scrutiny |
 | [Chem Geld](../talents/chem-geld.md) | 200 | Talent | — |
 | [Peer (Astropaths)](../talents/peer.md) | 200 | Talent | Fel 30 |
 | [Psy Rating 4](../talents/psy-rating.md) | 200 | Talent | Psy Rating 3 |
@@ -145,15 +145,15 @@ Rank 4, 13,000–16,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Blather | 200 | Skill | — |
-| Ciphers (Astropath Sign) +20 | 200 | Skill | Ciphers (Astropath Sign) +10 |
-| Common Lore (Imperial Guard) +10 | 200 | Skill | Common Lore (Imperial Guard) |
-| Common Lore (Imperial Navy) +10 | 200 | Skill | Common Lore (Imperial Navy) |
-| Common Lore (Imperium) | 200 | Skill | — |
-| Deceive +10 | 200 | Skill | Deceive |
-| Scholastic Lore (Heraldry) | 200 | Skill | — |
-| Scrutiny +20 | 200 | Skill | Scrutiny +10 |
-| Secret Tongue (Administratum) | 200 | Skill | — |
+| [Blather](../skills/blather-skill.md) | 200 | Skill | — |
+| [Ciphers](../skills/ciphers-skill.md) (Astropath Sign) +20 | 200 | Skill | Ciphers (Astropath Sign) +10 |
+| [Common Lore](../skills/common-lore-skill.md) (Imperial Guard) +10 | 200 | Skill | Common Lore (Imperial Guard) |
+| [Common Lore](../skills/common-lore-skill.md) (Imperial Navy) +10 | 200 | Skill | Common Lore (Imperial Navy) |
+| [Common Lore](../skills/common-lore-skill.md) (Imperium) | 200 | Skill | — |
+| [Deceive](../skills/deceive-skill.md) +10 | 200 | Skill | Deceive |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Heraldry) | 200 | Skill | — |
+| [Scrutiny](../skills/scrutiny-skill.md) +20 | 200 | Skill | Scrutiny +10 |
+| [Secret Tongue](../skills/secret-tongue-skill.md) (Administratum) | 200 | Skill | — |
 | [Armour of Contempt](../talents/armour-of-contempt.md) | 200 | Talent | WP 40 |
 | [Orthoproxy](../talents/orthoproxy.md) | 200 | Talent | — |
 | [Paranoia](../talents/paranoia.md) | 200 | Talent | — |
@@ -172,14 +172,14 @@ Rank 5, 17,000–20,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Charm | 200 | Skill | — |
-| Common Lore (Imperial Guard) +20 | 200 | Skill | Common Lore (Imperial Guard) +10 |
-| Common Lore (Imperial Navy) +20 | 200 | Skill | Common Lore (Imperial Navy) +10 |
-| Common Lore (Imperium) +10 | 200 | Skill | Common Lore (Imperium) |
-| Deceive +20 | 200 | Skill | Deceive +10 |
-| Forbidden Lore (Warp) +20 | 200 | Skill | Forbidden Lore (Warp) +10 |
-| Logic | 200 | Skill | — |
-| Scholastic Lore (Heraldry) +10 | 200 | Skill | Scholastic Lore (Heraldry) |
+| [Charm](../skills/charm-skill.md) | 200 | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) (Imperial Guard) +20 | 200 | Skill | Common Lore (Imperial Guard) +10 |
+| [Common Lore](../skills/common-lore-skill.md) (Imperial Navy) +20 | 200 | Skill | Common Lore (Imperial Navy) +10 |
+| [Common Lore](../skills/common-lore-skill.md) (Imperium) +10 | 200 | Skill | Common Lore (Imperium) |
+| [Deceive](../skills/deceive-skill.md) +20 | 200 | Skill | Deceive +10 |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Warp) +20 | 200 | Skill | Forbidden Lore (Warp) +10 |
+| [Logic](../skills/logic-skill.md) | 200 | Skill | — |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Heraldry) +10 | 200 | Skill | Scholastic Lore (Heraldry) |
 | [Good Reputation (Astropaths)](../talents/good-reputation.md) | 200 | Talent | Fel 50, Peer (Astropaths) |
 | [Heightened Senses (Taste)](../talents/heightened-senses.md) | 200 | Talent | — |
 | [Peer (Imperial Guard)](../talents/peer.md) | 200 | Talent | Fel 30 |
@@ -199,13 +199,13 @@ Rank 6, 21,000–24,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Charm +10 | 200 | Skill | Charm |
-| Command | 200 | Skill | — |
-| Common Lore (Imperium) +20 | 200 | Skill | Common Lore (Imperium) +10 |
-| Evaluate | 200 | Skill | — |
-| Intimidate | 200 | Skill | — |
-| Logic +10 | 200 | Skill | Logic |
-| Scholastic Lore (Heraldry) +20 | 200 | Skill | Scholastic Lore (Heraldry) +10 |
+| [Charm](../skills/charm-skill.md) +10 | 200 | Skill | Charm |
+| [Command](../skills/command-skill.md) | 200 | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) (Imperium) +20 | 200 | Skill | Common Lore (Imperium) +10 |
+| [Evaluate](../skills/evaluate-skill.md) | 200 | Skill | — |
+| [Intimidate](../skills/intimidate-skill.md) | 200 | Skill | — |
+| [Logic](../skills/logic-skill.md) +10 | 200 | Skill | Logic |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Heraldry) +20 | 200 | Skill | Scholastic Lore (Heraldry) +10 |
 | [Ambidextrous](../talents/ambidextrous.md) | 200 | Talent | Ag 30 |
 | [Heightened Senses (Smell)](../talents/heightened-senses.md) | 200 | Talent | — |
 | [Jaded](../talents/jaded.md) | 200 | Talent | WP 30 |
@@ -226,14 +226,14 @@ Rank 7, 25,000–29,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Blather +10 | 200 | Skill | Blather |
-| Charm +20 | 200 | Skill | Charm +10 |
-| Chem-Use | 200 | Skill | — |
-| Command +10 | 200 | Skill | Command |
-| Evaluate +10 | 200 | Skill | Evaluate |
-| Intimidate +10 | 200 | Skill | Intimidate |
-| Logic +20 | 200 | Skill | Logic +10 |
-| Scholastic Lore (Legend) | 200 | Skill | — |
+| [Blather](../skills/blather-skill.md) +10 | 200 | Skill | Blather |
+| [Charm](../skills/charm-skill.md) +20 | 200 | Skill | Charm +10 |
+| [Chem-Use](../skills/chem-use-skill.md) | 200 | Skill | — |
+| [Command](../skills/command-skill.md) +10 | 200 | Skill | Command |
+| [Evaluate](../skills/evaluate-skill.md) +10 | 200 | Skill | Evaluate |
+| [Intimidate](../skills/intimidate-skill.md) +10 | 200 | Skill | Intimidate |
+| [Logic](../skills/logic-skill.md) +20 | 200 | Skill | Logic +10 |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Legend) | 200 | Skill | — |
 | [Air of Authority](../talents/air-of-authority.md) | 200 | Talent | Fel 30 |
 | [Quick Draw](../talents/quick-draw.md) | 200 | Talent | — |
 | [Rapid Reaction](../talents/rapid-reaction.md) | 200 | Talent | Ag 40 |
@@ -253,11 +253,11 @@ Rank 8, 30,000–34,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Blather +20 | 200 | Skill | Blather +10 |
-| Chem-Use +10 | 200 | Skill | Chem-Use |
-| Command +20 | 200 | Skill | Command +10 |
-| Intimidate +20 | 200 | Skill | Intimidate +10 |
-| Scholastic Lore (Legend) +10 | 200 | Skill | Scholastic Lore (Legend) |
+| [Blather](../skills/blather-skill.md) +20 | 200 | Skill | Blather +10 |
+| [Chem-Use](../skills/chem-use-skill.md) +10 | 200 | Skill | Chem-Use |
+| [Command](../skills/command-skill.md) +20 | 200 | Skill | Command +10 |
+| [Intimidate](../skills/intimidate-skill.md) +20 | 200 | Skill | Intimidate +10 |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Legend) +10 | 200 | Skill | Scholastic Lore (Legend) |
 | [Good Reputation (Imperial Guard)](../talents/good-reputation.md) | 200 | Talent | Fel 50, Peer (Imperial Guard) |
 | [Good Reputation (Imperial Navy)](../talents/good-reputation.md) | 200 | Talent | Fel 50, Peer (Imperial Navy) |
 | [Crack Shot](../talents/crack-shot.md) | 500 | Talent | BS 40 |

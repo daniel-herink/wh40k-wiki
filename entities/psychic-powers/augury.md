@@ -3,7 +3,7 @@ title: "Augury"
 slug: augury
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt, dw]
 tags: [psychic-power, divination, line-rt, line-dw]
 sources:
@@ -31,7 +31,7 @@ Discipline: [Divination](../psychic-disciplines/divination.md)
 
 ### Rogue Trader
 
-By reading the Emperor’s Tarot for a specific individual, the psyker can grant insight into what troubles lay ahead. A specific question must be asked, though it can be as detailed as “What must we overcome to defeat the xenos on Choir?” or as broad as “How can I turn a greater profit?” After that, the psyker will read the Emperor’s Tarot for the subject as they both concentrate on the question asked. At the end of this time, typically 30 minutes—though some readings take longer to interpret—the psyker makes a Psyniscience Test. Every two degrees of success reveals more information. However, any rolls on the Psychic Phenemona chart that are provoked from this technique also add +10.
+By reading the Emperor’s Tarot for a specific individual, the psyker can grant insight into what troubles lay ahead. A specific question must be asked, though it can be as detailed as “What must we overcome to defeat the xenos on Choir?” or as broad as “How can I turn a greater profit?” After that, the psyker will read the Emperor’s Tarot for the subject as they both concentrate on the question asked. At the end of this time, typically 30 minutes—though some readings take longer to interpret—the psyker makes a [Psyniscience](../skills/psyniscience-skill.md) Test. Every two degrees of success reveals more information. However, any rolls on the Psychic Phenemona chart that are provoked from this technique also add +10.
 
 **Table 6–11: Augury**
 

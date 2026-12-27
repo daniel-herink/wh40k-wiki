@@ -26,7 +26,7 @@ sources:
 
 **Armour:** None
 
-**Skills:** Lore: Common (Imperium & Imperial Navy) (Int), Speak Language (Low Gothic) (Int), Survival (Space Hulk) (Int). One in every five or so Survivors have the Trade (Shipwright) (Int) or (Technomat) (Int) Skills
+**Skills:** [Lore: Common](../skills/common-lore-skill.md) (Imperium & Imperial Navy) (Int), [Speak Language](../skills/speak-language-skill.md) (Low Gothic) (Int), [Survival](../skills/survival-skill.md) (Space Hulk) (Int). One in every five or so Survivors have the [Trade](../skills/trade-skill.md) (Shipwright) (Int) or (Technomat) (Int) Skills
 
 **Talents:** None
 

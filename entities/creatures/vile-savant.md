@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 15
 
-**Skills:** Awareness (Per), Chem-Use (Int), Climb (S), Common Lore (Tech) (Int), Deceive (Fel), Evaluate (Int), Forbidden Lore (Warp) (Int) +20, Medicae (Int) +20, Psyniscience (Per), Speak Language (any needed) (Int), Tech-Use (Int) +10
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Chem-Use](../skills/chem-use-skill.md) (Int), [Climb](../skills/climb-skill.md) (S), [Common Lore](../skills/common-lore-skill.md) (Tech) (Int), [Deceive](../skills/deceive-skill.md) (Fel), [Evaluate](../skills/evaluate-skill.md) (Int), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Warp) (Int) +20, [Medicae](../skills/medicae-skill.md) (Int) +20, [Psyniscience](../skills/psyniscience-skill.md) (Per), [Speak Language](../skills/speak-language-skill.md) (any needed) (Int), [Tech-Use](../skills/tech-use-skill.md) (Int) +10
 
 **Talents:** [Melee Weapon Training](../talents/melee-weapon-training.md) (Chain, Primitive)
 

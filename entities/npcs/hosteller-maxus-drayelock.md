@@ -25,7 +25,7 @@ sources:
 
 **Wounds:** 10
 
-**Skills:** Awareness (Per), Common Lore (Imperium, Underworld) (Int), Deceive (Fel) +10, Speak Language (Low Gothic) (Int), Trade (Hostelry) (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Common Lore](../skills/common-lore-skill.md) (Imperium, Underworld) (Int), [Deceive](../skills/deceive-skill.md) (Fel) +10, [Speak Language](../skills/speak-language-skill.md) (Low Gothic) (Int), [Trade](../skills/trade-skill.md) (Hostelry) (Int)
 
 **Talents:** [Melee Weapon Training](../talents/melee-weapon-training.md) (Primitive)
 

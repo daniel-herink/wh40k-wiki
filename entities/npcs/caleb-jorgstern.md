@@ -32,7 +32,7 @@ sources:
 
 **Total TB:** 4
 
-**Skills:** Awareness (Per) +20, Command (Fel), Commerce (Int), Common Lore (War), Deceive (Fel), Dodge (Ag) +20, Navigation (Surface), Parry (WS), Scrutiny (Per)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +20, [Command](../skills/command-skill.md) (Fel), [Commerce](../skills/commerce-skill.md) (Int), [Common Lore](../skills/common-lore-skill.md) (War), [Deceive](../skills/deceive-skill.md) (Fel), [Dodge](../skills/dodge-skill.md) (Ag) +20, [Navigation](../skills/navigation-skill.md) (Surface), [Parry](../skills/parry-skill.md) (WS), [Scrutiny](../skills/scrutiny-skill.md) (Per)
 
 **Talents:** [Ambidextrous](../talents/ambidextrous.md), [Bulging Biceps](../talents/bulging-biceps.md), [Catfall](../talents/catfall.md), [Combat Master](../talents/combat-master.md), [Disarm](../talents/disarm.md), [Fearless](../talents/fearless.md), [Inspire Wrath](../talents/inspire-wrath.md), [Jaded](../talents/jaded.md), [Killing Strike](../talents/killing-strike.md), [Leap Up](../talents/leap-up.md), [Lightning Reflexes](../talents/lightning-reflexes.md), [Pity the Weak](../talents/pity-the-weak.md), [Quick Draw](../talents/quick-draw.md), [Two-Weapon Wielder](../talents/two-weapon-wielder.md) (Melee), [Unarmed Master](../talents/unarmed-master.md), [Unarmed Warrior](../talents/unarmed-warrior.md)
 

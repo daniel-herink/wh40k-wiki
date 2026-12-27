@@ -31,7 +31,7 @@ sources:
 
 **Total TB:** 4
 
-**Skills:** Acrobatics (Ag) +30, Athletics (S) +20, Awareness (Per) +20, Charm (Fel) +20, Command (Fel) +10, Deceive (Fel) +20, Dodge (Ag) +30, Forbidden Lore (Black Library, Daemonology) (Int) +20, Parry (WS) +30, Psyniscience (Per) +20, Scrutiny (Per) +10, Sleight of Hand (Ag) +20, Stealth (Ag) +30
+**Skills:** [Acrobatics](../skills/acrobatics-skill.md) (Ag) +30, [Athletics](../skills/athletics-skill.md) (S) +20, [Awareness](../skills/awareness-skill.md) (Per) +20, [Charm](../skills/charm-skill.md) (Fel) +20, [Command](../skills/command-skill.md) (Fel) +10, [Deceive](../skills/deceive-skill.md) (Fel) +20, [Dodge](../skills/dodge-skill.md) (Ag) +30, [Forbidden Lore](../skills/forbidden-lore-skill.md) (Black Library, Daemonology) (Int) +20, [Parry](../skills/parry-skill.md) (WS) +30, [Psyniscience](../skills/psyniscience-skill.md) (Per) +20, [Scrutiny](../skills/scrutiny-skill.md) (Per) +10, [Sleight of Hand](../skills/sleight-of-hand-skill.md) (Ag) +20, [Stealth](../skills/stealth-skill.md) (Ag) +30
 
 **Talents:** [Ambidextrous](../talents/ambidextrous.md), [Blade Dancer](../talents/blade-dancer.md), [Blademaster](../talents/blademaster.md), [Combat Master](../talents/combat-master.md), [Hard Target](../talents/hard-target.md), [Hatred](../talents/hatred.md) (Daemons and Heretics aligned on the path of Slaanesh), [Leap Up](../talents/leap-up.md), [Lightning Attack](../talents/lightning-attack.md), [Lightning Reflexes](../talents/lightning-reflexes.md), [Psy Rating](../talents/psy-rating.md) 8, [Rapid Reload](../talents/rapid-reload.md), [Sidearm](../talents/sidearm.md), [Sure Strike](../talents/sure-strike.md), [Step Aside](../talents/step-aside.md), [Swift Attack](../talents/swift-attack.md), [Touched by the Fates](../talents/touched-by-the-fates.md) (6), [Two-Weapon Wielder](../talents/two-weapon-wielder.md) (Ranged, Melee)
 
@@ -53,7 +53,7 @@ sources:
 
 ### Special rules
 
-**Flip Belt:** The flip belt allows the user to manipulate gravity, moving with astounding grace. The user ignores penalties for Difficult Terrain and can re-roll failed Dodge Tests.
+**Flip Belt:** The flip belt allows the user to manipulate gravity, moving with astounding grace. The user ignores penalties for Difficult Terrain and can re-roll failed [Dodge](../skills/dodge-skill.md) Tests.
 
 **Herald of the Laughing God:** Vaiuri has successfully found several pieces of the ill-fated Craftworld lost within the Screaming Vortex and rescued the souls trapped within. These souls are now bound to the Laughing God and Vaiuri, providing her a potent psychic weapon. Once per encounter, as a Full Action, Vaiuri can unleash the souls bound to her, causing them to strike out at her enemies. When she does this, all enemies within 30 meters must pass a Very Hard (–30) Willpower test or suffer 2d10+2 energy damage ignoring Armour and Toughness Bonus. Any character who suffers one or more Wounds from this effect is Stunned for 1 Round and suffers a –10 penalty to Weapon Skill, Ballistic Skill, and Agility for the remainder of the combat encounter.
 

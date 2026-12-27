@@ -3,7 +3,7 @@ title: "Imperial World"
 slug: imperial-world
 type: home-world
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dh1, rt, ow]
 tags: [home-world, line-dh1, line-rt, line-ow]
 sources:
@@ -52,13 +52,13 @@ Dark Heresy background packages that require this home world: [Kasballica “Nob
 
 Imperial citizens know that the proper ways of living are those that are tried and tested by the generations that have gone before. Horror, pain and death are the just rewards of curiosity, for those that look too deeply into the mysteries of the universe are all too likely to find malefic beings looking back at them.
 
-**Penalty:** Your wise blindness imposes a –5 penalty on Forbidden Lore (Int) Tests.
+**Penalty:** Your wise blindness imposes a –5 penalty on [Forbidden Lore](../skills/forbidden-lore-skill.md) (Int) Tests.
 
 #### Hagiography
 
 Meditation upon the lives–and, more importantly, deaths— of the Emperor’s blessed saints grants Imperial citizens a wide knowledge of the Imperium of Man.
 
-**Benefit:** Imperial worlders treat the Common Lore (Imperial Creed) (Int), Common Lore (Imperium) (Int), and Common Lore (War) (Int) skills as Basic Skills.
+**Benefit:** Imperial worlders treat the [Common Lore](../skills/common-lore-skill.md) (Imperial Creed) (Int), Common Lore (Imperium) (Int), and Common Lore (War) (Int) skills as Basic Skills.
 
 #### Liturgical Familiarity
 
@@ -119,7 +119,7 @@ _Source: DH1 Core Rulebook, p. 19–20_
 
 #### Blessed Ignorance
 
-Imperial citizens know that the proper ways of living are those tried and tested by the generations that have gone before. Horror, pain, and death are the just rewards of curiosity, for those that look too deeply into the mysteries of the universe are all too likely to find malefic beings looking back at them. Their wise blindness imposes a –5 penalty on Forbidden Lore (Int) Tests.
+Imperial citizens know that the proper ways of living are those tried and tested by the generations that have gone before. Horror, pain, and death are the just rewards of curiosity, for those that look too deeply into the mysteries of the universe are all too likely to find malefic beings looking back at them. Their wise blindness imposes a –5 penalty on [Forbidden Lore](../skills/forbidden-lore-skill.md) (Int) Tests.
 
 #### Hagiography
 
@@ -151,7 +151,7 @@ _Source: RT Core Rulebook, p. 23–24_
 
 **Characteristic Modifiers:** +3 to Willpower and +3 to any one other Characteristic.
 
-**Skills:** All Imperial world characters start with Common Lore (Imperial Creed), Common Lore (Imperium), and Linguistics (Low Gothic).
+**Skills:** All Imperial world characters start with [Common Lore](../skills/common-lore-skill.md) (Imperial Creed), [Common Lore](../skills/common-lore-skill.md) (Imperium), and [Linguistics](../skills/linguistics-skill.md) (Low Gothic).
 
 **Starting Wounds:** Imperial world characters generate their starting wounds normally.
 
@@ -159,7 +159,7 @@ _Source: RT Core Rulebook, p. 23–24_
 
 #### Blessed Ignorance
 
-Imperial citizens know that the proper ways of living are those tried and tested by the generations that have gone before. Horror, pain, and death are the just rewards of curiosity, for those that look too deeply into the mysteries of the universe are all too likely to find malefic beings looking back at them. Their wise blindness imposes a –5 penalty on all Forbidden Lore (Int) Tests.
+Imperial citizens know that the proper ways of living are those tried and tested by the generations that have gone before. Horror, pain, and death are the just rewards of curiosity, for those that look too deeply into the mysteries of the universe are all too likely to find malefic beings looking back at them. Their wise blindness imposes a –5 penalty on all [Forbidden Lore](../skills/forbidden-lore-skill.md) (Int) Tests.
 
 #### Kill the Mutant
 
@@ -221,7 +221,7 @@ Growing up in the slow decay of Sinophia burns bitterness, malaise and regret in
 
 Sinophian society is a decayed shadow of its former greatness: corruption and moral rot have penetrated into its every crevice and walk of life.
 
-**Effect:** You begin play with the Deceive (Fel) skill. You also treat Common Lore (Underworld) (Int), Forbidden Lore (Cults) (Int), and Forbidden Lore (Heresy) as Basic Skills.
+**Effect:** You begin play with the [Deceive](../skills/deceive-skill.md) (Fel) skill. You also treat Common Lore (Underworld) (Int), Forbidden Lore (Cults) (Int), and Forbidden Lore (Heresy) as Basic Skills.
 
 #### Background
 

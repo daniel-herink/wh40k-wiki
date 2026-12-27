@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 5
 
-**Skills:** Dodge (Ag)
+**Skills:** [Dodge](../skills/dodge-skill.md) (Ag)
 
 **Talents:** [Fearless](../talents/fearless.md)
 

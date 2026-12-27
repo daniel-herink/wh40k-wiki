@@ -36,7 +36,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Wounds:** 14
 
-**Skills:** Athletics (S) +10, Awareness (Per), Charm (Fel), Dodge (Ag), Drive (Ground Vehicle) (Ag), Common Lore (Adeptus Arbites) (Int) +10 Common Lore (Underworld) (Int), Interrogation (WP) +10, Literacy (Int) +10, Scholastic Lore (Judgement) (Int) +10, Scrutiny (Per), Speak Language (Low Gothic, High Gothic) (Int) +10, Swim (S)
+**Skills:** [Athletics](../skills/athletics-skill.md) (S) +10, [Awareness](../skills/awareness-skill.md) (Per), [Charm](../skills/charm-skill.md) (Fel), [Dodge](../skills/dodge-skill.md) (Ag), [Drive](../skills/drive-skill.md) (Ground Vehicle) (Ag), [Common Lore](../skills/common-lore-skill.md) (Adeptus Arbites) (Int) +10 Common Lore (Underworld) (Int), [Interrogation](../skills/interrogation-skill.md) (WP) +10, [Literacy](../skills/literacy-skill.md) (Int) +10, [Scholastic Lore](../skills/scholastic-lore-skill.md) (Judgement) (Int) +10, [Scrutiny](../skills/scrutiny-skill.md) (Per), [Speak Language](../skills/speak-language-skill.md) (Low Gothic, High Gothic) (Int) +10, [Swim](../skills/swim-skill.md) (S)
 
 **Talents:** [Basic Weapon Training](../talents/basic-weapon-training.md) (Bolt, SP), [Disarm](../talents/disarm.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Shock), [Pistol Training](../talents/pistol-training.md) (Bolt, SP), [Takedown](../talents/takedown.md)
 
@@ -70,7 +70,7 @@ _Source: DH1 Haarlock's Legacy 2: Damned Cities, p. 60_
 
 **Wounds:** 18
 
-**Skills:** Athletics (S) +10, Awareness (Per), Charm (Fel), Dodge (Ag), Drive (Ground Vehicle) (Ag), Common Lore (Adeptus Arbites) (Int) +10 Common Lore (Underworld) (Int), Forbidden Lore (Heresy, Warp) +10, Interrogation (WP) +10, Literacy (Int) +10, Scholastic Lore (Judgement) (Int) +10, Scrutiny (Per), Silent Move (Ag) +10, Speak Language (Low Gothic, High Gothic) (Int) +10, Swim (S)
+**Skills:** [Athletics](../skills/athletics-skill.md) (S) +10, [Awareness](../skills/awareness-skill.md) (Per), [Charm](../skills/charm-skill.md) (Fel), [Dodge](../skills/dodge-skill.md) (Ag), [Drive](../skills/drive-skill.md) (Ground Vehicle) (Ag), [Common Lore](../skills/common-lore-skill.md) (Adeptus Arbites) (Int) +10 Common Lore (Underworld) (Int), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Heresy, Warp) +10, [Interrogation](../skills/interrogation-skill.md) (WP) +10, [Literacy](../skills/literacy-skill.md) (Int) +10, [Scholastic Lore](../skills/scholastic-lore-skill.md) (Judgement) (Int) +10, [Scrutiny](../skills/scrutiny-skill.md) (Per), [Silent Move](../skills/silent-move-skill.md) (Ag) +10, [Speak Language](../skills/speak-language-skill.md) (Low Gothic, High Gothic) (Int) +10, [Swim](../skills/swim-skill.md) (S)
 
 **Traits:** [Shadow Shrouded](../traits/shadow-shrouded.md)
 
@@ -93,6 +93,6 @@ Once an ally of the Acolytes and a stalwart upholder of Imperial law as an Arbit
 
 #### Shadow Shrouded (New Trait)
 
-The shadows seem to gather around the character, even in broad daylight, and the black blood in his veins carries strange and potent healing properties. The character gains +10 to all Concealment and Silent Move Tests and regenerates 1 lost Wound per combat round while still alive.
+The shadows seem to gather around the character, even in broad daylight, and the black blood in his veins carries strange and potent healing properties. The character gains +10 to all [Concealment](../skills/concealment-skill.md) and [Silent Move](../skills/silent-move-skill.md) Tests and regenerates 1 lost Wound per combat round while still alive.
 
 _Source: DH1 Haarlock's Legacy 3: Dead Stars, p. 65_

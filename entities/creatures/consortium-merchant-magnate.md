@@ -34,7 +34,7 @@ sources:
 | Armour | — | — | — | 4 | — | — |
 | Total defence | 3 | 3 | 3 | 7 | 3 | 3 |
 
-**Skills:** Awareness (Per), Charm (Fel), Commerce (Int) +20, Deceive (Fel) +10, Logic (Int), Tech-Use (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Charm](../skills/charm-skill.md) (Fel), [Commerce](../skills/commerce-skill.md) (Int) +20, [Deceive](../skills/deceive-skill.md) (Fel) +10, [Logic](../skills/logic-skill.md) (Int), [Tech-Use](../skills/tech-use-skill.md) (Int)
 
 **Talents:** [Contact Network](../talents/contact-network.md), [Peer](../talents/peer.md) (Criminal Cartels, Rogue Traders)
 

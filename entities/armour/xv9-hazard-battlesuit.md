@@ -65,7 +65,7 @@ While piloting her Customised XV9 Hazard Suit, Commander Skyroar gains the follo
 - **Blacksun Filtration Systems:** This system gives Ja’Vra the benefits of a blacksun filter (see page 112).
 - **Enhanced Motive Systems:** While piloting the battlesuit, Skyroar’s Strength Characteristic counts as 65 and she gains the Size (Enormous) Trait. Further, she gains the Auto-Stabilised Trait. Finally, if for any reason this Primary System becomes disabled, the battlesuit cannot move until it is repaired.
 - **Environmental Seal:** So long as the suit’s power source is viable and the seal remains intact, the XV9 Hazard Battlesuit provides Ja’Vra with breathable air and full protection from the elements.
-- **Jet Pack:** Ja’Vra can make a Routine (+20) Pilot (Personal) Test to make a safe, guided fall from any height or a short jump over intervening terrain (or foes), landing at the end of the move. The Tau commander can also make a Challenging (+0) Pilot (Personal) Test as a Half Action to gain the Flyer (12) Trait for up to one minute (or 1d5+10 Rounds in Structured Time).
+- **Jet Pack:** Ja’Vra can make a Routine (+20) [Pilot](../skills/pilot-skill.md) (Personal) Test to make a safe, guided fall from any height or a short jump over intervening terrain (or foes), landing at the end of the move. The Tau commander can also make a Challenging (+0) Pilot (Personal) Test as a Half Action to gain the Flyer (12) Trait for up to one minute (or 1d5+10 Rounds in Structured Time).
 - **Shield Generator:** Skyroar has a Force Field with a Protection Rating of 40.
 - **Target Lock System:** This system gives Ja’Vra the benefits of a Target Lock (see page 112).
 - **Vectored Retro-Thrusters:** Commander Skyroar may make a Disengage Action as a Half Action.

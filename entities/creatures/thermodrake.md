@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 15
 
-**Skills:** Awareness (Per) +20
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +20
 
 **Talents:** [Deadeye Shot](../talents/deadeye-shot.md), [Fearless](../talents/fearless.md), [Precise Blow](../talents/precise-blow.md), [Sure Strike](../talents/sure-strike.md), [Sprint](../talents/sprint.md)
 

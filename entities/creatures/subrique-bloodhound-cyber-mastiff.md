@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 12
 
-**Skills:** Awareness (Per) +10, Tracking (Int) +20
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +10, [Tracking](../skills/tracking-skill.md) (Int) +20
 
 **Talents:** [Talented](../talents/talented.md) (Tracking)
 

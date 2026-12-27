@@ -3,7 +3,7 @@ title: "Adeptus Mechanicus (DH2)"
 slug: adeptus-mechanicus-dh2
 type: dh2-background
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dh2]
 tags: [background, line-dh2]
 sources:
@@ -20,7 +20,7 @@ Keepers of the ancient secrets of technology and the Imperium's most venerable a
 
 ## Rules
 
-**Starting Skills:** Awareness or Operate (Pick One), Common Lore (Adeptus Mechanicus), Logic, Security, Tech-Use
+**Starting Skills:** [Awareness](../skills/awareness-skill.md) or [Operate](../skills/operate-skill.md) (Pick One), [Common Lore](../skills/common-lore-skill.md) (Adeptus Mechanicus), [Logic](../skills/logic-skill.md), [Security](../skills/security-skill.md), [Tech-Use](../skills/tech-use-skill.md)
 
 **Starting Talents:** [Mechadendrite Use](../talents/mechadendrite-use.md) (Utility), [Weapon Training](../talents/weapon-training.md) (Solid Projectile)
 

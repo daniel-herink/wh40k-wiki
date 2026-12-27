@@ -30,7 +30,7 @@ sources:
 
 **Armour:** 3 on all locations, total defence 6
 
-**Skills:** Acrobatics (Ag), Athletics (S), Parry (WS) +10, Survival (Per) +10
+**Skills:** [Acrobatics](../skills/acrobatics-skill.md) (Ag), [Athletics](../skills/athletics-skill.md) (S), [Parry](../skills/parry-skill.md) (WS) +10, [Survival](../skills/survival-skill.md) (Per) +10
 
 **Talents:** [Counter Attack](../talents/counter-attack.md), [Iron Jaw](../talents/iron-jaw.md)
 

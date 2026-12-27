@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 41
 
-**Skills:** Awareness (Per) +10, Charm (Fel) +20, Command (Fel) +20, Deceive (Fel) +20, Dodge (Ag) +20, Interrogation (Int), Intimidate (S) +20, Lore: Forbidden (Chaos) +20, Lore: Forbidden (Warp) +20, Security (Int), Tactics (All) +10
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +10, [Charm](../skills/charm-skill.md) (Fel) +20, [Command](../skills/command-skill.md) (Fel) +20, [Deceive](../skills/deceive-skill.md) (Fel) +20, [Dodge](../skills/dodge-skill.md) (Ag) +20, [Interrogation](../skills/interrogation-skill.md) (Int), [Intimidate](../skills/intimidate-skill.md) (S) +20, [Lore: Forbidden](../skills/forbidden-lore-skill.md) (Chaos) +20, [Lore: Forbidden](../skills/forbidden-lore-skill.md) (Warp) +20, [Security](../skills/security-skill.md) (Int), [Tactics](../skills/tactics-skill.md) (All) +10
 
 **Talents:** [Air of Authority](../talents/air-of-authority.md), [Blademaster](../talents/blademaster.md), [Counter-Attack](../talents/counter-attack.md), [Combat Master](../talents/combat-master.md), [Crushing Blow](../talents/crushing-blow.md), [Fearless](../talents/fearless.md), [Hammer Blow](../talents/hammer-blow.md), [Into the Jaws of Hell](../talents/into-the-jaws-of-hell.md), [Iron Discipline](../talents/iron-discipline.md), [Lightning Attack](../talents/lightning-attack.md), [Master Orator](../talents/master-orator.md), [Swift Attack](../talents/swift-attack.md), [Whirlwind of Death](../talents/whirlwind-of-death.md)
 

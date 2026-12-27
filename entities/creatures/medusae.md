@@ -42,7 +42,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Total TB:** 2
 
-**Skills:** Awareness (Per) +10, Concealment (Ag), Dodge (Ag), Psyniscience (Per) +20, Silent Move (Ag) +20, Tracking (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +10, [Concealment](../skills/concealment-skill.md) (Ag), [Dodge](../skills/dodge-skill.md) (Ag), [Psyniscience](../skills/psyniscience-skill.md) (Per) +20, [Silent Move](../skills/silent-move-skill.md) (Ag) +20, [Tracking](../skills/tracking-skill.md) (Int)
 
 **Talents:** [Fearless](../talents/fearless.md), [Hard Target](../talents/hard-target.md), [Lightning Reflexes](../talents/lightning-reflexes.md), [Step Aside](../talents/step-aside.md)
 
@@ -59,7 +59,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Parasitic Attachment:** If the Medusae is able to make an undefended attack on a target due to Surprise or for other reasons, then the Medusae may instead attach itself to the target. The intended host must make a Difficult (–10) Toughness Test. If he succeeds the Medusae was not able to attach to the target; if he fails then the Medusae has attached itself and now the target is under its control.
 
-**Removal of Medusae:** Explorers can try to remove the Medusae from its host with a Hard (−20) Medicae Skill Test. On a Success, the Medusae is removed from the host, but the host suffers Damage equal to half his wounds, reduced by 1d5 for each Degree of Success on the Medicae Test. If the Test is failed, the host suffers 1d5 Damage for each Degree of Failure beyond the first, and the Medusae is remains attached to the host.
+**Removal of Medusae:** Explorers can try to remove the Medusae from its host with a Hard (−20) [Medicae](../skills/medicae-skill.md) Skill Test. On a Success, the Medusae is removed from the host, but the host suffers Damage equal to half his wounds, reduced by 1d5 for each Degree of Success on the Medicae Test. If the Test is failed, the host suffers 1d5 Damage for each Degree of Failure beyond the first, and the Medusae is remains attached to the host.
 
 **Medusae and NPC Hosts:** NPCs already hosting a Medusae should use the given profile for the host and switch its Intelligence, Perception, and Willpower with those of the Medusae. As the two individual creatures have now become a new single organism, it is impossible to remove the Medusae without killing both it and the host.
 
@@ -97,7 +97,7 @@ _Source: RT The Koronus Bestiary, p. 17–18_
 
 **Total TB:** 3
 
-**Skills:** Awareness (Per), Dodge (Ag), Psyniscience (Per), Stealth (Ag) Survival (Per)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Dodge](../skills/dodge-skill.md) (Ag), [Psyniscience](../skills/psyniscience-skill.md) (Per), [Stealth](../skills/stealth-skill.md) (Ag) Survival (Per)
 
 **Talents:** [Lightning Reflexes](../talents/lightning-reflexes.md)
 

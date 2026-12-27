@@ -46,7 +46,7 @@ Once per day, the Apothecary can create a virulent poison that he can hand out t
 
 #### Enhance Healing
 
-The Apothecary may restore 1d5 additional Wounds with any successful Medicae Test for First Aid (see page 102).
+The Apothecary may restore 1d5 additional Wounds with any successful [Medicae](../skills/medicae-skill.md) Test for First Aid (see page 102).
 
 _Source: DW Core Rulebook, p. 70_
 
@@ -74,9 +74,9 @@ Rank 1, 13,000–16,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Chem-Use | 400 | Skill | — |
-| Interrogation | 200 | Skill | — |
-| Medicae | 400 | Skill | — |
+| [Chem-Use](../skills/chem-use-skill.md) | 400 | Skill | — |
+| [Interrogation](../skills/interrogation-skill.md) | 200 | Skill | — |
+| [Medicae](../skills/medicae-skill.md) | 400 | Skill | — |
 | [Autosanguine](../talents/autosanguine.md) | 500 | Talent | — |
 | [Hardy](../talents/hardy.md) | 500 | Talent | T 40 |
 | [Resistance (Cold)](../talents/resistance.md) | 500 | Talent | — |
@@ -89,11 +89,11 @@ Rank 2, 17,000–20,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Chem-Use +10 | 400 | Skill | Chem-Use |
-| Interrogation +10 | 200 | Skill | Interrogation |
-| Lore: Scholastic (Beasts) | 200 | Skill | — |
-| Lore: Scholastic (Chymistry) | 200 | Skill | — |
-| Medicae +10 | 400 | Skill | Medicae |
+| [Chem-Use](../skills/chem-use-skill.md) +10 | 400 | Skill | Chem-Use |
+| [Interrogation](../skills/interrogation-skill.md) +10 | 200 | Skill | Interrogation |
+| [Lore: Scholastic](../skills/scholastic-lore-skill.md) (Beasts) | 200 | Skill | — |
+| [Lore: Scholastic](../skills/scholastic-lore-skill.md) (Chymistry) | 200 | Skill | — |
+| [Medicae](../skills/medicae-skill.md) +10 | 400 | Skill | Medicae |
 
 ### Rank 3
 
@@ -101,12 +101,12 @@ Rank 3, 21,000–24,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Chem-Use +20 | 400 | Skill | Chem-Use +10 |
-| Interrogation +20 | 200 | Skill | Interrogation +10 |
-| Lore: Scholastic (Beasts) +10 | 200 | Skill | Lore: Scholastic (Beasts) |
-| Lore: Scholastic (Chymistry) +10 | 200 | Skill | Lore: Scholastic (Chymistry) |
-| Medicae +20 | 600 | Skill | Medicae +10 |
-| Tech-Use | 500 | Skill | — |
+| [Chem-Use](../skills/chem-use-skill.md) +20 | 400 | Skill | Chem-Use +10 |
+| [Interrogation](../skills/interrogation-skill.md) +20 | 200 | Skill | Interrogation +10 |
+| [Lore: Scholastic](../skills/scholastic-lore-skill.md) (Beasts) +10 | 200 | Skill | Lore: Scholastic (Beasts) |
+| [Lore: Scholastic](../skills/scholastic-lore-skill.md) (Chymistry) +10 | 200 | Skill | Lore: Scholastic (Chymistry) |
+| [Medicae](../skills/medicae-skill.md) +20 | 600 | Skill | Medicae +10 |
+| [Tech-Use](../skills/tech-use-skill.md) | 500 | Skill | — |
 
 ### Rank 4
 
@@ -114,9 +114,9 @@ Rank 4, 25,000–29,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Lore: Scholastic (Beasts) +20 | 200 | Skill | Lore: Scholastic (Beasts) +10 |
-| Lore: Scholastic (Chymistry) +20 | 200 | Skill | Lore: Scholastic (Chymistry) +10 |
-| Lore: Forbidden (Mutants) | 400 | Skill | — |
+| [Lore: Scholastic](../skills/scholastic-lore-skill.md) (Beasts) +20 | 200 | Skill | Lore: Scholastic (Beasts) +10 |
+| [Lore: Scholastic](../skills/scholastic-lore-skill.md) (Chymistry) +20 | 200 | Skill | Lore: Scholastic (Chymistry) +10 |
+| [Lore: Forbidden](../skills/forbidden-lore-skill.md) (Mutants) | 400 | Skill | — |
 | [Sure Strike](../talents/sure-strike.md) | 600 | Talent | WS 30 |
 
 ### Rank 5
@@ -125,7 +125,7 @@ Rank 5, 30,000–34,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Lore: Forbidden (Mutants) +10 | 400 | Skill | Lore: Forbidden (Mutants) |
+| [Lore: Forbidden](../skills/forbidden-lore-skill.md) (Mutants) +10 | 400 | Skill | Lore: Forbidden (Mutants) |
 | [Disarm](../talents/disarm.md) | 1,000 | Talent | Ag 40 |
 | [Infused Knowledge](../talents/infused-knowledge.md) | 1,000 | Talent | Int 40 |
 | [Iron Jaw](../talents/iron-jaw.md) | 300 | Talent | T 40 |
@@ -136,7 +136,7 @@ Rank 6, 35,000–39,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Lore: Forbidden (Mutants) +20 | 400 | Skill | Lore: Forbidden (Mutants) +10 |
+| [Lore: Forbidden](../skills/forbidden-lore-skill.md) (Mutants) +20 | 400 | Skill | Lore: Forbidden (Mutants) +10 |
 | [Crippling Strike](../talents/crippling-strike.md) | 400 | Talent | WS 50 |
 | [Prosanguine](../talents/prosanguine.md) | 800 | Talent | Autosanguine |
 | [Sound Constitution](../talents/sound-constitution.md) | 500 | Talent | — |

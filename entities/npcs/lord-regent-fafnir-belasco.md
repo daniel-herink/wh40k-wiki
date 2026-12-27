@@ -27,7 +27,7 @@ sources:
 
 **Mastered Skills:** Commerce Mastery (Int), Common Lore Mastery, Cryptographic Mastery, Scholastic Mastery
 
-**Skills:** Awareness (Per) +10, Blather (Fel), Carouse (T), Charm (Fel), Command (Fel) +10, Deceive (Fel) +20, Dodge (Ag), Forbidden Lore (Heresy, Cults, Xenos) (Int), Gamble (Int) +10, Literacy (Int) +10, Scrutiny (Per) +10, Speak Language (High Gothic, Low Gothic, Archaic Malfian, Void cant) (Int) +10
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +10, [Blather](../skills/blather-skill.md) (Fel), [Carouse](../skills/carouse-skill.md) (T), [Charm](../skills/charm-skill.md) (Fel), [Command](../skills/command-skill.md) (Fel) +10, [Deceive](../skills/deceive-skill.md) (Fel) +20, [Dodge](../skills/dodge-skill.md) (Ag), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Heresy, Cults, Xenos) (Int), [Gamble](../skills/gamble-skill.md) (Int) +10, [Literacy](../skills/literacy-skill.md) (Int) +10, [Scrutiny](../skills/scrutiny-skill.md) (Per) +10, [Speak Language](../skills/speak-language-skill.md) (High Gothic, Low Gothic, Archaic Malfian, Void cant) (Int) +10
 
 **Traits:** [Unnatural Willpower](../traits/unnatural-characteristic.md) (x2), [Touched by the Fates](../traits/touched-by-the-fates-trait.md) (3 Fate Points)
 

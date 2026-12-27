@@ -3,7 +3,7 @@ title: "Honour Guard (DW)"
 slug: honour-guard-dw
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dw]
 tags: [advanced-speciality, line-dw]
 sources:
@@ -41,15 +41,15 @@ The Honour Guard represent the best and brightest of the Chapter, warriors who a
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Lore: Forbidden (Adeptus Astartes) | 300 | Skill | – |
-| Lore: Forbidden (Adeptus Astartes) +10 | 500 | Skill | Lore: Forbidden (Adeptus Astartes) |
-| Lore: Forbidden (Adeptus Astartes) +20 | 500 | Skill | Lore: Forbidden (Adeptus Astartes) +10 |
-| Lore: Scholastic (any) (x2) | 500 | Skill | – |
-| Lore: Scholastic (Codex Astartes) +10 | 400 | Skill | Lore: Scholastic (Codex Astartes) |
-| Lore: Scholastic (Codex Astartes) +20 | 400 | Skill | Lore: Scholastic (Codex Astartes) +10 |
-| Tactics (any) | 400 | Skill | – |
-| Tactics (any) +10 | 400 | Skill | Tactics (any) |
-| Tactics (any) +20 | 400 | Skill | Tactics (any) +10 |
+| [Lore: Forbidden](../skills/forbidden-lore-skill.md) (Adeptus Astartes) | 300 | Skill | – |
+| [Lore: Forbidden](../skills/forbidden-lore-skill.md) (Adeptus Astartes) +10 | 500 | Skill | Lore: Forbidden (Adeptus Astartes) |
+| [Lore: Forbidden](../skills/forbidden-lore-skill.md) (Adeptus Astartes) +20 | 500 | Skill | Lore: Forbidden (Adeptus Astartes) +10 |
+| [Lore: Scholastic](../skills/scholastic-lore-skill.md) (any) (x2) | 500 | Skill | – |
+| [Lore: Scholastic](../skills/scholastic-lore-skill.md) (Codex Astartes) +10 | 400 | Skill | Lore: Scholastic (Codex Astartes) |
+| [Lore: Scholastic](../skills/scholastic-lore-skill.md) (Codex Astartes) +20 | 400 | Skill | Lore: Scholastic (Codex Astartes) +10 |
+| [Tactics](../skills/tactics-skill.md) (any) | 400 | Skill | – |
+| [Tactics](../skills/tactics-skill.md) (any) +10 | 400 | Skill | Tactics (any) |
+| [Tactics](../skills/tactics-skill.md) (any) +20 | 400 | Skill | Tactics (any) +10 |
 | [Air of Authority](../talents/air-of-authority.md) | 600 | Talent | Fel 30 |
 | [Combat Master](../talents/combat-master.md) | 1,000 | Talent | WS 30 |
 | [Counter Attack](../talents/counter-attack.md) | 800 | Talent | WS 40 |

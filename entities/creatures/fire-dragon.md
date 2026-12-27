@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 3
 
-**Skills:** Acrobatics (Ag) +10, Awareness (Per) +10, Climb (S) +10, Demolition (Int) +20, Dodge (Ag) +10, Forbidden Lore (The Black Library, Xenos, The Warp) (Int), Speak Language (Eldar, Low Gothic)
+**Skills:** [Acrobatics](../skills/acrobatics-skill.md) (Ag) +10, [Awareness](../skills/awareness-skill.md) (Per) +10, [Climb](../skills/climb-skill.md) (S) +10, [Demolition](../skills/demolition-skill.md) (Int) +20, [Dodge](../skills/dodge-skill.md) (Ag) +10, [Forbidden Lore](../skills/forbidden-lore-skill.md) (The Black Library, Xenos, The Warp) (Int), [Speak Language](../skills/speak-language-skill.md) (Eldar, Low Gothic)
 
 **Talents:** [Crack Shot](../talents/crack-shot.md), [Deadeye Shot](../talents/deadeye-shot.md), [Hard Target](../talents/hard-target.md), [Heightened Senses](../talents/heightened-senses.md) (Sight and Sound), [Hip Shooting](../talents/hip-shooting.md), [Jaded](../talents/jaded.md), [Mighty Shot](../talents/mighty-shot.md), [Nerves of Steel](../talents/nerves-of-steel.md), [Quick Draw](../talents/quick-draw.md), [Rapid Reaction](../talents/rapid-reaction.md), [Sharpshooter](../talents/sharpshooter.md), [Sprint](../talents/sprint.md), [Technical Knock](../talents/technical-knock.md)
 

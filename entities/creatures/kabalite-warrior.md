@@ -44,7 +44,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Total TB:** 3
 
-**Skills:** Acrobatics (Ag), Awareness (Per), Chem-Use (Int), Common Lore (Dark Eldar) (Int), Deceive (Fel), Dodge (Ag), Intimidate (S) +10, Silent Move (Ag), Sleight of Hand (Ag)
+**Skills:** [Acrobatics](../skills/acrobatics-skill.md) (Ag), [Awareness](../skills/awareness-skill.md) (Per), [Chem-Use](../skills/chem-use-skill.md) (Int), [Common Lore](../skills/common-lore-skill.md) (Dark Eldar) (Int), [Deceive](../skills/deceive-skill.md) (Fel), [Dodge](../skills/dodge-skill.md) (Ag), [Intimidate](../skills/intimidate-skill.md) (S) +10, [Silent Move](../skills/silent-move-skill.md) (Ag), [Sleight of Hand](../skills/sleight-of-hand-skill.md) (Ag)
 
 **Talents:** [Catfall](../talents/catfall.md), [Dark Soul](../talents/dark-soul.md), [Deadeye Shot](../talents/deadeye-shot.md), [Hard Target](../talents/hard-target.md), [Heightened Senses](../talents/heightened-senses.md) (Hearing, Sight), [Kabalite Weapon Training](../talents/kabalite-weapon-training.md), [Lightning Reflexes](../talents/lightning-reflexes.md), [Pity the Weak](../talents/pity-the-weak.md), [Sprint](../talents/sprint.md)
 
@@ -88,7 +88,7 @@ _Source: RT The Soul Reaver, p. 123_
 
 **Total TB:** 3
 
-**Skills:** Acrobatics (Ag) +10, Awareness (Per) +10, Command (Fel), Deceive (Fel), Dodge (Ag)+10, Intimidate (S) +20, Parry (WS), Scrutiny (Per), Slight of Hand (Ag), Stealth (Ag)
+**Skills:** [Acrobatics](../skills/acrobatics-skill.md) (Ag) +10, [Awareness](../skills/awareness-skill.md) (Per) +10, [Command](../skills/command-skill.md) (Fel), [Deceive](../skills/deceive-skill.md) (Fel), [Dodge](../skills/dodge-skill.md) (Ag)+10, [Intimidate](../skills/intimidate-skill.md) (S) +20, [Parry](../skills/parry-skill.md) (WS), [Scrutiny](../skills/scrutiny-skill.md) (Per), [Slight of Hand](../skills/sleight-of-hand-skill.md) (Ag), [Stealth](../skills/stealth-skill.md) (Ag)
 
 **Talents:** [Combat Master](../talents/combat-master.md), [Hard Target](../talents/hard-target.md), [Leap Up](../talents/leap-up.md), [Lightning Reflexes](../talents/lightning-reflexes.md), [Pity the Weak](../talents/pity-the-weak.md)
 
@@ -125,7 +125,7 @@ _Source: BC Core Rulebook, p. 374_
 
 **Total TB:** 3
 
-**Skills:** Acrobatics (Ag) +10, Awareness (Per) +10, Command (Fel), Deceive (Fel), Dodge (Ag)+10, Intimidate (S) +20, Parry (WS), Scrutiny (Per), Sleight of Hand (Ag), Stealth (Ag)
+**Skills:** [Acrobatics](../skills/acrobatics-skill.md) (Ag) +10, [Awareness](../skills/awareness-skill.md) (Per) +10, [Command](../skills/command-skill.md) (Fel), [Deceive](../skills/deceive-skill.md) (Fel), [Dodge](../skills/dodge-skill.md) (Ag)+10, [Intimidate](../skills/intimidate-skill.md) (S) +20, [Parry](../skills/parry-skill.md) (WS), [Scrutiny](../skills/scrutiny-skill.md) (Per), [Sleight of Hand](../skills/sleight-of-hand-skill.md) (Ag), [Stealth](../skills/stealth-skill.md) (Ag)
 
 **Talents:** [Combat Master](../talents/combat-master.md), [Hard Target](../talents/hard-target.md), [Leap Up](../talents/leap-up.md), [Lightning Reflexes](../talents/lightning-reflexes.md)
 
@@ -170,7 +170,7 @@ _Source: OW Core Rulebook, p. 358_
 
 **Armour:** 3 on all locations, total defence 7
 
-**Skills:** Acrobatics (Ag) +10, Awareness (Per) +10, Command (Fel), Deceive (Fel), Dodge (Ag) +10, Intimidate (S) +20, Parry (WS), Sleight of Hand (Ag), Stealth (Ag)
+**Skills:** [Acrobatics](../skills/acrobatics-skill.md) (Ag) +10, [Awareness](../skills/awareness-skill.md) (Per) +10, [Command](../skills/command-skill.md) (Fel), [Deceive](../skills/deceive-skill.md) (Fel), [Dodge](../skills/dodge-skill.md) (Ag) +10, [Intimidate](../skills/intimidate-skill.md) (S) +20, [Parry](../skills/parry-skill.md) (WS), [Sleight of Hand](../skills/sleight-of-hand-skill.md) (Ag), [Stealth](../skills/stealth-skill.md) (Ag)
 
 **Talents:** [Combat Master](../talents/combat-master.md), [Hard Target](../talents/hard-target.md), [Leap Up](../talents/leap-up.md)
 

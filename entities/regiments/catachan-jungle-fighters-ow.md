@@ -21,7 +21,7 @@ Only War [regiment](regiments.md). The rules are those of the Catachan 18th “D
 
 **Starting Aptitudes:** Agility.
 
-**Starting Skills:** Navigate (Surface), Survival.
+**Starting Skills:** [Navigate](../skills/navigate-skill.md) (Surface), [Survival](../skills/survival-skill.md).
 
 **Starting Talents:** [Lightning Reflexes](../talents/lightning-reflexes.md) or [Light Sleeper](../talents/light-sleeper.md) or [Resistance](../talents/resistance.md) (Poison), Resistance (Fear), [Sprint](../talents/sprint.md).
 
@@ -35,11 +35,11 @@ Only War [regiment](regiments.md). The rules are those of the Catachan 18th “D
 
 ### Fluency
 
-While Catachans have learned to speak Low Gothic, they do not have time in their violent lives to learn how to read or write the universal language of the Imperium. Because of this, Catachans do not start with the Linguistics (Low Gothic) Skill at creation, although they are still capable of engaging in any verbal communication in Low Gothic that does not require a Skill Test.
+While Catachans have learned to speak Low Gothic, they do not have time in their violent lives to learn how to read or write the universal language of the Imperium. Because of this, Catachans do not start with the [Linguistics](../skills/linguistics-skill.md) (Low Gothic) Skill at creation, although they are still capable of engaging in any verbal communication in Low Gothic that does not require a Skill Test.
 
 ### Survivalists (Jungle)
 
-Catachans have grown up fighting in the lethal jungle of their homeworld, and feel at home on any planet with a similar environment. When operating in jungle terrain, they can re-roll failed Survival and Navigate (Surface) Skill Tests.
+Catachans have grown up fighting in the lethal jungle of their homeworld, and feel at home on any planet with a similar environment. When operating in jungle terrain, they can re-roll failed [Survival](../skills/survival-skill.md) and [Navigate](../skills/navigate-skill.md) (Surface) Skill Tests.
 
 ### Wary of Outsiders
 

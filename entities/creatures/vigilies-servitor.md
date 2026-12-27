@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 16
 
-**Skills:** Awareness (Per) +10, Dodge (Ag), Search (Per) +10, Tracking (Int) +20
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +10, [Dodge](../skills/dodge-skill.md) (Ag), [Search](../skills/search-skill.md) (Per) +10, [Tracking](../skills/tracking-skill.md) (Int) +20
 
 **Talents:** [Counter-Attack](../talents/counter-attack.md), [Crushing Blow](../talents/crushing-blow.md), [Fearless](../talents/fearless.md), [Independent Targeting](../talents/independent-targeting.md), [Lightning Reflexes](../talents/lightning-reflexes.md), [Swift Attack](../talents/swift-attack.md), [Resistance](../talents/resistance.md) (Fear, Psychic Powers), [Two Weapon Wielder](../talents/two-weapon-wielder.md) (Ballistic), [True Grit](../talents/true-grit.md), [Wall of Steel](../talents/wall-of-steel.md)
 

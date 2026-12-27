@@ -3,7 +3,7 @@ title: "Void Commercia"
 slug: void-commercia
 type: background-package
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dh1]
 tags: [background-package, line-dh1]
 sources:
@@ -24,7 +24,7 @@ Dark Heresy [background package](background-packages.md), chosen at character cr
 
 **Characteristics:** Reduce your Weapon Skill and Toughness each by 5.
 
-**Skills:** You gain Barter (Fel), Charm (Fel), Common Lore (Imperium) (Int), Common Lore (Mercantile) (Int), Evaluate (Int), Scrutiny (Per), and Secret Tongue (your former master’s † organisation) (Int) as starting Skills. † For example, you might choose Goldentongue for the trade guilds of Hive Tarsus or Cordcordia for the DeVayne Corporation.
+**Skills:** You gain [Barter](../skills/barter-skill.md) (Fel), [Charm](../skills/charm-skill.md) (Fel), [Common Lore](../skills/common-lore-skill.md) (Imperium) (Int), [Common Lore](../skills/common-lore-skill.md) (Mercantile) (Int), [Evaluate](../skills/evaluate-skill.md) (Int), [Scrutiny](../skills/scrutiny-skill.md) (Per), and [Secret Tongue](../skills/secret-tongue-skill.md) (your former master’s † organisation) (Int) as starting Skills. † For example, you might choose Goldentongue for the trade guilds of Hive Tarsus or Cordcordia for the DeVayne Corporation.
 
 ## Background
 

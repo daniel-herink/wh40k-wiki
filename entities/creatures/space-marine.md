@@ -29,7 +29,7 @@ sources:
 
 **Total TB:** 8
 
-**Skills:** Athletics, Awareness, Common Lore (War), Dodge, Forbidden Lore (Adeptus Astartes, War), Linguistics, Navigate (Surface), Operate (Surface), Parry
+**Skills:** [Athletics](../skills/athletics-skill.md), [Awareness](../skills/awareness-skill.md), [Common Lore](../skills/common-lore-skill.md) (War), [Dodge](../skills/dodge-skill.md), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Adeptus Astartes, War), [Linguistics](../skills/linguistics-skill.md), [Navigate](../skills/navigate-skill.md) (Surface), [Operate](../skills/operate-skill.md) (Surface), [Parry](../skills/parry-skill.md)
 
 **Talents:** [Ambidextrous](../talents/ambidextrous.md), [Bulging Biceps](../talents/bulging-biceps.md), [Heightened Senses](../talents/heightened-senses.md) (Hearing, Sight), [Nerves of Steel](../talents/nerves-of-steel.md), [Quick Draw](../talents/quick-draw.md), [Resistance](../talents/resistance.md) (Cold, Heat, Poisons), [True Grit](../talents/true-grit.md), [Unarmed Warrior](../talents/unarmed-warrior.md)
 

@@ -26,7 +26,7 @@ sources:
 
 **Wounds:** 30
 
-**Skills:** Awareness (Per)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per)
 
 **Talents:** [Lightning Attack](../talents/lightning-attack.md), [Swift Attack](../talents/swift-attack.md)
 

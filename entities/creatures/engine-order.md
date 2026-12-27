@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 15
 
-**Skills:** Awareness (Per), Chem-Use (Int), Ciphers (Engine-Order) (Int), Common Lore (Tech) (Int), Drive (Ground Vehicle, Walker) (Ag), Logic (Int) +10, Pilot (Civilian) (Ag), Speak Language (Low Gothic) (Int), Security (Ag), Tech-Use (Int) +20
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Chem-Use](../skills/chem-use-skill.md) (Int), [Ciphers](../skills/ciphers-skill.md) (Engine-Order) (Int), [Common Lore](../skills/common-lore-skill.md) (Tech) (Int), [Drive](../skills/drive-skill.md) (Ground Vehicle, Walker) (Ag), [Logic](../skills/logic-skill.md) (Int) +10, [Pilot](../skills/pilot-skill.md) (Civilian) (Ag), [Speak Language](../skills/speak-language-skill.md) (Low Gothic) (Int), [Security](../skills/security-skill.md) (Ag), [Tech-Use](../skills/tech-use-skill.md) (Int) +20
 
 **Talents:** [Autosanguine](../talents/autosanguine.md), [Binary Chatter](../talents/binary-chatter.md), [Concealed Cavity](../talents/concealed-cavity.md), [Electrical Succour](../talents/electrical-succour.md), [Electro Graft Use](../talents/electro-graft-use.md), [Energy Cache](../talents/energy-cache.md), [Ferric Lure](../talents/ferric-lure.md), [Gun Blessing](../talents/gun-blessing.md), [Iron Jaw](../talents/iron-jaw.md), [Luminen Charge](../talents/luminen-charge.md), [Luminen Shock](../talents/luminen-shock.md), [Mechadendrite Use](../talents/mechadendrite-use.md) (Manipulator, Utility), [Meditation](../talents/meditation.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Primitive, Chain), [Pistol Training](../talents/pistol-training.md) (Bolt, SP)
 

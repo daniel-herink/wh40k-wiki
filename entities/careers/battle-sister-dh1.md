@@ -3,7 +3,7 @@ title: "Battle Sister (DH1)"
 slug: battle-sister-dh1
 type: career
 created: 2026-12-23
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dh1]
 tags: [career, career-path, line-dh1]
 sources:
@@ -30,7 +30,7 @@ _Source: DH1 Blood of Martyrs, p. 81_
 
 ## Starting package
 
-**Starting Skills:** Common Lore (Ecclesiarchy), Common Lore (Imperial Creed), Literacy, Speak High Gothic, Speak Low Gothic, Performer (singer).
+**Starting Skills:** [Common Lore](../skills/common-lore-skill.md) (Ecclesiarchy), [Common Lore](../skills/common-lore-skill.md) (Imperial Creed), [Literacy](../skills/literacy-skill.md), Speak High Gothic, Speak Low Gothic, [Performer](../skills/performer-skill.md) (singer).
 
 **Starting Talents:** Basic Weapon Training (Bolt), Melee Weapon Training (Primitive), Unshakeable Faith, Hatred [choose one] (Heretics, Mutants, or Psykers), Pure Faith.
 
@@ -64,15 +64,15 @@ Rank 1, 0–499 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Awareness | 100 | Skill | — |
-| Climb | 100 | Skill | — |
-| Common Lore (Ecclesiarchy) | 100 | Skill | — |
-| Common Lore (Imperial Creed) | 100 | Skill | — |
-| Performer (Singing) | 100 | Skill | — |
-| Trade (Copyist) | 100 | Skill | — |
+| [Awareness](../skills/awareness-skill.md) | 100 | Skill | — |
+| [Climb](../skills/climb-skill.md) | 100 | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) (Ecclesiarchy) | 100 | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) (Imperial Creed) | 100 | Skill | — |
+| [Performer](../skills/performer-skill.md) (Singing) | 100 | Skill | — |
+| [Trade](../skills/trade-skill.md) (Copyist) | 100 | Skill | — |
 | [Basic Weapon Training (Las)](../talents/basic-weapon-training.md) | 100 | Talent | — |
 | [Basic Weapon Training (SP)](../talents/basic-weapon-training.md) | 100 | Talent | — |
-| Forbidden Lore (Heresy) | 200 | Skill | — |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Heresy) | 200 | Skill | — |
 | [Flagellant](../talents/flagellant.md) | 200 | Talent | — |
 | [Pistol Training (Las)](../talents/pistol-training.md) | 200 | Talent | — |
 | [Pistol Training (SP)](../talents/pistol-training.md) | 200 | Talent | — |
@@ -87,14 +87,14 @@ Rank 2, 500–999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Intimidate | 100 | Skill | — |
-| Performer (Singer) +10 | 100 | Skill | Performer (Singer) |
-| Tech Use | 100 | Skill | — |
-| Trade (Copyist) +10 | 100 | Skill | Trade (Copyist) |
+| [Intimidate](../skills/intimidate-skill.md) | 100 | Skill | — |
+| [Performer](../skills/performer-skill.md) (Singer) +10 | 100 | Skill | Performer (Singer) |
+| [Tech Use](../skills/tech-use-skill.md) | 100 | Skill | — |
+| [Trade](../skills/trade-skill.md) (Copyist) +10 | 100 | Skill | Trade (Copyist) |
 | [Pistol Training (Bolt)](../talents/pistol-training.md) | 100 | Talent | — |
 | [Quick Draw](../talents/quick-draw.md) | 100 | Talent | — |
-| Scrutiny | 200 | Skill | — |
-| Secret Tongue (Sororitas War Cant) | 200 | Skill | — |
+| [Scrutiny](../skills/scrutiny-skill.md) | 200 | Skill | — |
+| [Secret Tongue](../skills/secret-tongue-skill.md) (Sororitas War Cant) | 200 | Skill | — |
 | Sound Constitution | 200 | Skill | — |
 | [Basic Weapon Training (Flame)](../talents/basic-weapon-training.md) | 200 | Talent | Awareness |
 | Forbidden Lore (Ordo Hereticus) | 200 | Talent | — |
@@ -112,18 +112,18 @@ Rank 3, 1,000–1,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Common Lore (Ecclesiarchy) +10 | 100 | Skill | Common Lore (Eccles.) |
-| Common Lore (Imperial Creed) +10 | 100 | Skill | Common Lore (Imp. Creed) |
-| Dodge | 100 | Skill | — |
-| Drive (Ground) | 100 | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) (Ecclesiarchy) +10 | 100 | Skill | Common Lore (Eccles.) |
+| [Common Lore](../skills/common-lore-skill.md) (Imperial Creed) +10 | 100 | Skill | Common Lore (Imp. Creed) |
+| [Dodge](../skills/dodge-skill.md) | 100 | Skill | — |
+| [Drive](../skills/drive-skill.md) (Ground) | 100 | Skill | — |
 | [Melee Weapon Training (Chain)](../talents/melee-weapon-training.md) | 100 | Talent | — |
-| Awareness +10 | 200 | Skill | Awareness |
+| [Awareness](../skills/awareness-skill.md) +10 | 200 | Skill | Awareness |
 | [Meditation](../talents/meditation.md) | 200 | Talent | — |
 | [Mighty Shot](../talents/mighty-shot.md) | 200 | Talent | BS 40 |
 | [Sound Constitution](../talents/sound-constitution.md) | 200 | Talent | — |
 | [Heavy Weapon Training (Bolt)](../talents/heavy-weapon-training.md) | 300 | Talent | — |
 | [Resistance (Psychic Powers)](../talents/resistance.md) | 300 | Talent | — |
-| Search | 200 | Skill | — |
+| [Search](../skills/search-skill.md) | 200 | Skill | — |
 | [Ambidextrous](../talents/ambidextrous.md) | 200 | Talent | — |
 | [Hatred (Abhumans)](../talents/hatred.md) | 200 | Talent | — |
 | [Hatred (Radical Inquisitors)](../talents/hatred.md) | 200 | Talent | — |
@@ -139,14 +139,14 @@ Rank 4, 2,000–2,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Climb +10 | 100 | Skill | Climb |
-| Common Lore (Imperium) | 100 | Skill | — |
-| Common Lore (War) | 100 | Skill | — |
-| Literacy +10 | 100 | Skill | — |
-| Command | 200 | Skill | — |
+| [Climb](../skills/climb-skill.md) +10 | 100 | Skill | Climb |
+| [Common Lore](../skills/common-lore-skill.md) (Imperium) | 100 | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) (War) | 100 | Skill | — |
+| [Literacy](../skills/literacy-skill.md) +10 | 100 | Skill | — |
+| [Command](../skills/command-skill.md) | 200 | Skill | — |
 | Crack Shot | 200 | Skill | BS 40 |
-| Forbidden Lore (Heresy) +10 | 200 | Skill | Forbidden Lore (Heresy) |
-| Forbidden Lore (Psykers) | 200 | Skill | — |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Heresy) +10 | 200 | Skill | Forbidden Lore (Heresy) |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Psykers) | 200 | Skill | — |
 | [Basic Weapon Training (Melta)](../talents/basic-weapon-training.md) | 200 | Talent | — |
 | [Cleanse and Purify](../talents/cleanse-and-purify.md) | 200 | Talent | Basic Weapon (Flame) |
 | [Sound Constitution](../talents/sound-constitution.md) | 200 | Talent | — |
@@ -163,18 +163,18 @@ Rank 5, 3,000–5,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Common Lore (Ecclesiarchy) +20 | 100 | Skill | Common Lore (Ecclesiarchy) +10 |
-| Common Lore (Imperial Creed) +20 | 100 | Skill | Common Lore (Imperial Creed) +10 |
-| Dodge +10 | 100 | Skill | Dodge |
-| Literacy +20 | 100 | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) (Ecclesiarchy) +20 | 100 | Skill | Common Lore (Ecclesiarchy) +10 |
+| [Common Lore](../skills/common-lore-skill.md) (Imperial Creed) +20 | 100 | Skill | Common Lore (Imperial Creed) +10 |
+| [Dodge](../skills/dodge-skill.md) +10 | 100 | Skill | Dodge |
+| [Literacy](../skills/literacy-skill.md) +20 | 100 | Skill | — |
 | [Nerves of Steel](../talents/nerves-of-steel.md) | 100 | Talent | — |
-| Awareness +20 | 200 | Skill | Awareness +10 |
-| Common Lore (War) +10 | 200 | Skill | Common Lore (War) |
-| Drive (Hover) | 200 | Skill | — |
-| Scrutiny +10 | 200 | Skill | Scrutiny |
-| Search +10 | 200 | Skill | Search |
-| Silent Move | 200 | Skill | — |
-| Tech Use +10 | 200 | Skill | Tech Use |
+| [Awareness](../skills/awareness-skill.md) +20 | 200 | Skill | Awareness +10 |
+| [Common Lore](../skills/common-lore-skill.md) (War) +10 | 200 | Skill | Common Lore (War) |
+| [Drive](../skills/drive-skill.md) (Hover) | 200 | Skill | — |
+| [Scrutiny](../skills/scrutiny-skill.md) +10 | 200 | Skill | Scrutiny |
+| [Search](../skills/search-skill.md) +10 | 200 | Skill | Search |
+| [Silent Move](../skills/silent-move-skill.md) | 200 | Skill | — |
+| [Tech Use](../skills/tech-use-skill.md) +10 | 200 | Skill | Tech Use |
 | [Hip Shooting](../talents/hip-shooting.md) | 200 | Talent | BS 40, AG 40 |
 | [Jaded](../talents/jaded.md) | 200 | Talent | WP 30 |
 | [Melee Weapon Training (Power)](../talents/melee-weapon-training.md) | 200 | Talent | — |
@@ -192,16 +192,16 @@ Rank 6, 6,000–7,999 xp.
 | [Heightened Senses (Hearing)](../talents/heightened-senses.md) | 100 | Talent | — |
 | [Heightened Senses (Sight)](../talents/heightened-senses.md) | 100 | Talent | — |
 | [Insanely Faithful](../talents/insanely-faithful.md) | 100 | Talent | — |
-| Ciphers (Sororitas War Cant) +10 | 200 | Skill | Ciphers (Sororitas War Cant) |
-| Command +10 | 200 | Skill | Command |
-| Drive (Ground) +10 | 200 | Skill | Drive (Ground) |
-| Scholastic Lore (Imperial Creed) | 200 | Skill | — |
-| Scholastic Lore (Tactica Imperialis) | 200 | Skill | — |
+| [Ciphers](../skills/ciphers-skill.md) (Sororitas War Cant) +10 | 200 | Skill | Ciphers (Sororitas War Cant) |
+| [Command](../skills/command-skill.md) +10 | 200 | Skill | Command |
+| [Drive](../skills/drive-skill.md) (Ground) +10 | 200 | Skill | Drive (Ground) |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Imperial Creed) | 200 | Skill | — |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Tactica Imperialis) | 200 | Skill | — |
 | [Deadeye Shot](../talents/deadeye-shot.md) | 200 | Talent | BS 30 |
 | [Light Sleeper](../talents/light-sleeper.md) | 200 | Talent | Per 30 |
 | [Peer (Adepta Sororitas)](../talents/peer.md) | 200 | Talent | Fel 30 |
 | [Sound Constitution](../talents/sound-constitution.md) | 200 | Talent | — |
-| Search +20 | 300 | Skill | Search +10 |
+| [Search](../skills/search-skill.md) +20 | 300 | Skill | Search +10 |
 | [Faith Talent†](../talents/faith-talents.md) | 300 | Talent | Varies |
 | [Heavy Weapon Training (Melta)](../talents/heavy-weapon-training.md) | 300 | Talent | — |
 | [Litany of Hate](../talents/litany-of-hate.md) | 300 | Talent | Hatred |
@@ -213,16 +213,16 @@ Rank 7, 8,000–9,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Climb +20 | 100 | Skill | Climb +10 |
-| Common Lore (War) +20 | 100 | Skill | Common Lore (War) +10 |
-| Charm | 200 | Skill | — |
-| Scholastic Lore (Archaic) +10 | 200 | Skill | Scholastic Lore (Archaic) |
-| Scholastic Lore (Bureaucracy) | 200 | Skill | — |
-| Scholastic Lore (Imperial Creed) +10 | 200 | Skill | Scholastic Lore (Imperial Creed) |
-| Scholastic Lore (Tactica Imperialis) +10 | 200 | Skill | Scholastic Lore (Tactica Imperialis) |
-| Scrutiny +20 | 200 | Skill | Scrutiny +10 |
-| Search +20 | 200 | Skill | Search +10 |
-| Tech-Use +10 | 200 | Skill | Tech-Use |
+| [Climb](../skills/climb-skill.md) +20 | 100 | Skill | Climb +10 |
+| [Common Lore](../skills/common-lore-skill.md) (War) +20 | 100 | Skill | Common Lore (War) +10 |
+| [Charm](../skills/charm-skill.md) | 200 | Skill | — |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Archaic) +10 | 200 | Skill | Scholastic Lore (Archaic) |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Bureaucracy) | 200 | Skill | — |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Imperial Creed) +10 | 200 | Skill | Scholastic Lore (Imperial Creed) |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Tactica Imperialis) +10 | 200 | Skill | Scholastic Lore (Tactica Imperialis) |
+| [Scrutiny](../skills/scrutiny-skill.md) +20 | 200 | Skill | Scrutiny +10 |
+| [Search](../skills/search-skill.md) +20 | 200 | Skill | Search +10 |
+| [Tech-Use](../skills/tech-use-skill.md) +10 | 200 | Skill | Tech-Use |
 | [Counter-attack](../talents/counter-attack.md) | 200 | Talent | WS 40 |
 | [Fearless](../talents/fearless.md) | 200 | Talent | — |
 | [Nerves of Steel](../talents/nerves-of-steel.md) | 200 | Talent | — |
@@ -238,17 +238,17 @@ Rank 8, 10,000–14,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Scholastic Lore (Tactica Imperialis) +10 | 100 | Skill | Scholastic Lore (Tactica Imperialis) |
-| Command +20 | 200 | Skill | Command +20 |
-| Scholastic Lore (Archaic) +20 | 200 | Skill | Scholastic Lore (Archaic) +10 |
-| Scholastic Lore (Bureaucracy) +10 | 200 | Skill | Scholastic Lore (Bureaucracy) |
-| Scholastic Lore (Imperial Creed) +20 | 200 | Skill | Scholastic Lore (Imperial Creed) +10 |
-| Scholastic Lore (Tactica Imperialis) +20 | 200 | Skill | Scholastic Lore (Tactica Imperialis) +10 |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Tactica Imperialis) +10 | 100 | Skill | Scholastic Lore (Tactica Imperialis) |
+| [Command](../skills/command-skill.md) +20 | 200 | Skill | Command +20 |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Archaic) +20 | 200 | Skill | Scholastic Lore (Archaic) +10 |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Bureaucracy) +10 | 200 | Skill | Scholastic Lore (Bureaucracy) |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Imperial Creed) +20 | 200 | Skill | Scholastic Lore (Imperial Creed) +10 |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Tactica Imperialis) +20 | 200 | Skill | Scholastic Lore (Tactica Imperialis) +10 |
 | [Blind Fighting](../talents/blind-fighting.md) | 200 | Talent | Per 30 |
 | [Foresight](../talents/foresight.md) | 200 | Talent | Int 30 |
 | [Sound Constitution †](../talents/sound-constitution.md) | 200 | Talent | — |
-| Drive (Ground) +20 | 300 | Skill | Drive (Ground) +10 |
-| Forbidden Lore (Psykers) +10 | 300 | Skill | Forbidden Lore (Psykers) |
+| [Drive](../skills/drive-skill.md) (Ground) +20 | 300 | Skill | Drive (Ground) +10 |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Psykers) +10 | 300 | Skill | Forbidden Lore (Psykers) |
 | [Faith Talent](../talents/faith-talents.md) | 300 | Talent | Varies |
 | [Into the Jaws of Hell](../talents/into-the-jaws-of-hell.md) | 300 | Talent | Iron Discipline |
 | [Peer (Ecclesiarchy)](../talents/peer.md) | 300 | Talent | Fel 30 |

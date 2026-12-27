@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 3
 
-**Skills:** Athletics (S) +10, Awareness (Per) +10, Common Lore (Imperium, War) (Int), Dodge (Ag) +10, Operate (Surface) (Ag), Scholastic Lore (Tactica Imperialis) (Int) +10, Scrutiny (Per), Linguistics (Low Gothic), Stealth (Ag) +10, Survival (Per) +10
+**Skills:** [Athletics](../skills/athletics-skill.md) (S) +10, [Awareness](../skills/awareness-skill.md) (Per) +10, [Common Lore](../skills/common-lore-skill.md) (Imperium, War) (Int), [Dodge](../skills/dodge-skill.md) (Ag) +10, [Operate](../skills/operate-skill.md) (Surface) (Ag), [Scholastic Lore](../skills/scholastic-lore-skill.md) (Tactica Imperialis) (Int) +10, [Scrutiny](../skills/scrutiny-skill.md) (Per), [Linguistics](../skills/linguistics-skill.md) (Low Gothic), [Stealth](../skills/stealth-skill.md) (Ag) +10, [Survival](../skills/survival-skill.md) (Per) +10
 
 **Talents:** [Nerves of Steel](../talents/nerves-of-steel.md), [Rapid Reload](../talents/rapid-reload.md)
 

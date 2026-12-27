@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 3
 
-**Skills:** Acrobatics (Ag) +10, Awareness (Per) +10, Command (Fel) +10, Common Lore (Dark Eldar) (Int), Common Lore (Eldar) (Int) +10, Dodge (Ag) +20, Intimidate (S) +10, Silent Move (Ag)
+**Skills:** [Acrobatics](../skills/acrobatics-skill.md) (Ag) +10, [Awareness](../skills/awareness-skill.md) (Per) +10, [Command](../skills/command-skill.md) (Fel) +10, [Common Lore](../skills/common-lore-skill.md) (Dark Eldar) (Int), [Common Lore](../skills/common-lore-skill.md) (Eldar) (Int) +10, [Dodge](../skills/dodge-skill.md) (Ag) +20, [Intimidate](../skills/intimidate-skill.md) (S) +10, [Silent Move](../skills/silent-move-skill.md) (Ag)
 
 **Talents:** [Ambidextrous](../talents/ambidextrous.md), [Catfall](../talents/catfall.md), [Exotic Weapon Training](../talents/exotic-weapon-training.md) (Shuriken Catapult, Shuriken Pistol, Splinter Pistol, Wych Knife), [Hard Target](../talents/hard-target.md), [Hatred](../talents/hatred.md) (Dark Eldar), [Heightened Senses](../talents/heightened-senses.md) (Hearing, Sight), [Jaded](../talents/jaded.md), [Lightning Reflexes](../talents/lightning-reflexes.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Universal), [Resistance](../talents/resistance.md) (Poison), [Sprint](../talents/sprint.md), [Step Aside](../talents/step-aside.md), [Swift Attack](../talents/swift-attack.md), [Two-Weapon Wielder](../talents/two-weapon-wielder.md) (Ballistic, Melee)
 

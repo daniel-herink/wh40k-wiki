@@ -34,7 +34,7 @@ sources:
 | Armour | — | 2 | 2 | 2 | 2 | 2 |
 | Total defence | 3 | 5 | 5 | 5 | 5 | 5 |
 
-**Skills:** Awareness (Per) +20, Charm (Fel) +20, Logic (Int) +10, Survival (Per) +20, Tech Use (Int) +10
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +20, [Charm](../skills/charm-skill.md) (Fel) +20, [Logic](../skills/logic-skill.md) (Int) +10, [Survival](../skills/survival-skill.md) (Per) +20, [Tech Use](../skills/tech-use-skill.md) (Int) +10
 
 **Talents:** [Catfall](../talents/catfall.md), [Jaded](../talents/jaded.md), [Quick Draw](../talents/quick-draw.md)
 
@@ -49,7 +49,7 @@ sources:
 
 ### Special rules
 
-**Layers Within Layers:** Any Acolyte interacting with Krumb may make a Very Hard (–30) Scrutiny test to realise that the dreg is, in fact, an active undercover operative of some kind. Should he be revealed, the GM should add other skills and talents as desired to represent Krumb no longer hiding his advanced training. At the GM’s discretion, Krumb can also provide essential clues or information the Acolytes have not yet been able to produce, quietly prodding them in the right direction for purposes unknown.
+**Layers Within Layers:** Any Acolyte interacting with Krumb may make a Very Hard (–30) [Scrutiny](../skills/scrutiny-skill.md) test to realise that the dreg is, in fact, an active undercover operative of some kind. Should he be revealed, the GM should add other skills and talents as desired to represent Krumb no longer hiding his advanced training. At the GM’s discretion, Krumb can also provide essential clues or information the Acolytes have not yet been able to produce, quietly prodding them in the right direction for purposes unknown.
 
 _Source: DH2 Forgotten Gods, p. 45_
 

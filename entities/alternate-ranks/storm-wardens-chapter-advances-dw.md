@@ -3,7 +3,7 @@ title: "Storm Wardens Chapter Advances (DW)"
 slug: storm-wardens-chapter-advances-dw
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dw]
 tags: [chapter-advances, line-dw]
 sources:
@@ -20,12 +20,12 @@ Solo and Squad Mode abilities: [Storm Wardens](../mode-abilities/storm-wardens-s
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Gamble | 200 | Skill | — |
-| Gamble +10 | 200 | Skill | Gamble |
-| Gamble +20 | 200 | Skill | Gamble +10 |
-| Tracking | 400 | Skill | — |
-| Tracking +10 | 400 | Skill | Tracking |
-| Tracking +20 | 400 | Skill | Tracking +10 |
+| [Gamble](../skills/gamble-skill.md) | 200 | Skill | — |
+| [Gamble](../skills/gamble-skill.md) +10 | 200 | Skill | Gamble |
+| [Gamble](../skills/gamble-skill.md) +20 | 200 | Skill | Gamble +10 |
+| [Tracking](../skills/tracking-skill.md) | 400 | Skill | — |
+| [Tracking](../skills/tracking-skill.md) +10 | 400 | Skill | Tracking |
+| [Tracking](../skills/tracking-skill.md) +20 | 400 | Skill | Tracking +10 |
 | [Duty Unto Death](../talents/duty-unto-death.md) | 800 | Talent | WP 45 |
 | [Hammer Blow](../talents/hammer-blow.md) | 500 | Talent | — |
 | [Stalwart Defence](../talents/stalwart-defence.md) | 800 | Talent | — |

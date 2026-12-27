@@ -3,7 +3,7 @@ title: "Transubstantial Initiate (RT)"
 slug: transubstantial-initiate-rt
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [rt]
 tags: [alternate-rank, line-rt]
 sources:
@@ -59,18 +59,18 @@ Careers: [Astropath Transcendent](../careers/astropath-transcendent-rt.md).
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Ciphers (Astropath Sign) | 100 | Skill | — |
-| Common Lore (Ecclesiarchy) | 100 | Skill | — |
-| Forbidden Lore (Warp) | 200 | Skill | — |
-| Literacy | 100 | Skill | — |
-| Performer (choose one) | 100 | Skill | — |
-| Scholastic Lore (Imperial Creed) | 200 | Skill | — |
-| Scholastic Lore (Imperial Creed)+10 | 200 | Skill | Scholastic Lore (Imperial Creed) |
-| Scholastic Lore (Philosophy) | 200 | Skill | — |
-| Scholastic Lore (Philosophy)+10 | 200 | Skill | Scholastic Lore (Philosophy) |
-| Trade (Remembrancer) | 200 | Skill | — |
-| Secret Tongue (Ecclesiarchy) | 300 | Skill | — |
-| Dodge | 500 | Skill | — |
+| [Ciphers](../skills/ciphers-skill.md) (Astropath Sign) | 100 | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) (Ecclesiarchy) | 100 | Skill | — |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Warp) | 200 | Skill | — |
+| [Literacy](../skills/literacy-skill.md) | 100 | Skill | — |
+| [Performer](../skills/performer-skill.md) (choose one) | 100 | Skill | — |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Imperial Creed) | 200 | Skill | — |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Imperial Creed)+10 | 200 | Skill | Scholastic Lore (Imperial Creed) |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Philosophy) | 200 | Skill | — |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Philosophy)+10 | 200 | Skill | Scholastic Lore (Philosophy) |
+| [Trade](../skills/trade-skill.md) (Remembrancer) | 200 | Skill | — |
+| [Secret Tongue](../skills/secret-tongue-skill.md) (Ecclesiarchy) | 300 | Skill | — |
+| [Dodge](../skills/dodge-skill.md) | 500 | Skill | — |
 | [Psychic Technique (x2)](../talents/psychic-technique.md) | 200 | Talent | — |
 | [Chem Geld](../talents/chem-geld.md) | 200 | Talent | — |
 | [Flame Weapon Training (Universal)](../talents/flame-weapon-training.md) | 300 | Talent | — |

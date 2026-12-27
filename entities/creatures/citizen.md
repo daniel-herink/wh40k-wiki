@@ -36,7 +36,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Wounds:** 10
 
-**Skills:** Awareness (Per), Common Lore (Imperium) (Int), Speak Language (Low Gothic) (Int), Trade (any one)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Common Lore](../skills/common-lore-skill.md) (Imperium) (Int), [Speak Language](../skills/speak-language-skill.md) (Low Gothic) (Int), [Trade](../skills/trade-skill.md) (any one)
 
 **Talents:** None
 

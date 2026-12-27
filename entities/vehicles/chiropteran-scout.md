@@ -42,7 +42,7 @@ None
 
 **Vector Thrust Engines:** The Chiropteran Scout may count as a Skimmer (and follow all the rules for a Skimmer) for up to 2 minutes before it must return to counting as a Flyer. It may do this once every hour.
 
-**Long Range Auger Array:** These sophisticated augers provide a detailed view of the land below, granting the operators a +20 bonus to all Awareness and Scrutiny Tests, and allowing scans in the same manner as an Auspex up to 50 kilometres away.
+**Long Range Auger Array:** These sophisticated augers provide a detailed view of the land below, granting the operators a +20 bonus to all [Awareness](../skills/awareness-skill.md) and [Scrutiny](../skills/scrutiny-skill.md) Tests, and allowing scans in the same manner as an Auspex up to 50 kilometres away.
 
 ## Description
 

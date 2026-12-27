@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 20
 
-**Skills:** Awareness (Per), Climb (S) +20, Concealment (Ag) +20, Deceive (mimic voices and sounds only) (Fel) +20, Dodge +10, Silent Move (Ag) +20
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Climb](../skills/climb-skill.md) (S) +20, [Concealment](../skills/concealment-skill.md) (Ag) +20, [Deceive](../skills/deceive-skill.md) (mimic voices and sounds only) (Fel) +20, [Dodge](../skills/dodge-skill.md) +10, [Silent Move](../skills/silent-move-skill.md) (Ag) +20
 
 **Traits:** [Armour Plating](../traits/armour-plating.md), [Dark Sight](../traits/dark-sight.md), [Fear](../traits/fear.md) 2, [Machine](../traits/machine.md) (4), [Improved Natural Weapons](../traits/improved-natural-weapons.md) (Bone Spars), [Shadow Shrouded](../traits/shadow-shrouded.md), [Unnatural Strength](../traits/unnatural-characteristic.md) (x2), [Unnatural Agility](../traits/unnatural-characteristic.md) (x2)
 

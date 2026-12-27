@@ -189,7 +189,7 @@ The Daemon Prince selects a number of Talents equal to his current Agility Bonus
 
 The Daemon Prince’s voice takes on such a soothing tone that even the most vengeful adversaries stand utterly incapable of attacking such a majestic creature.
 
-The Daemon Prince gains a +40 bonus to Charm Tests. As a Full Action, he may call to a single adversary in line of sight. If the target fails an Opposed Charm vs. Willpower Test, it loses the ability to target the Daemon Prince with any attacks for a number of Rounds equal to the Degrees of Failure by which it lost the Test. The target can apply any bonuses to this Opposed Test that would apply to resisting a psychic attack against it.
+The Daemon Prince gains a +40 bonus to [Charm](../skills/charm-skill.md) Tests. As a Full Action, he may call to a single adversary in line of sight. If the target fails an Opposed Charm vs. Willpower Test, it loses the ability to target the Daemon Prince with any attacks for a number of Rounds equal to the Degrees of Failure by which it lost the Test. The target can apply any bonuses to this Opposed Test that would apply to resisting a psychic attack against it.
 
 #### Slaanesh’s Favour
 
@@ -269,7 +269,7 @@ The following Gifts are for Daemon Princes Aligned to Tzeentch.
 
 The unlimited knowledge of Chaos floods the Daemon Prince’s mind, granting him knowledge beyond his ken and beyond his control.
 
-The Daemon Prince gains Rank 3 in every Common Lore, Forbidden Lore, and Scholastic Lore Skill. Once per session, he may expend an Infamy Point to automatically pass any single Lore Test with 9 Degrees of Success. Each time he uses a Lore Skill roll 1d10. On a result of 9, he cannot use that Skill until the end of the session. Lore Skills already higher than Rank 3 remain at their current Rank.
+The Daemon Prince gains Rank 3 in every [Common Lore](../skills/common-lore-skill.md), [Forbidden Lore](../skills/forbidden-lore-skill.md), and [Scholastic Lore](../skills/scholastic-lore-skill.md) Skill. Once per session, he may expend an Infamy Point to automatically pass any single Lore Test with 9 Degrees of Success. Each time he uses a Lore Skill roll 1d10. On a result of 9, he cannot use that Skill until the end of the session. Lore Skills already higher than Rank 3 remain at their current Rank.
 
 #### Lord of Lies
 
@@ -277,7 +277,7 @@ The Daemon Prince gains Rank 3 in every Common Lore, Forbidden Lore, and Scholas
 
 By focusing his energy, the Daemon Prince forcibly alters his appearance to that of a normal human. The effects are fleeting, but such subterfuge opens up many paths to deception.
 
-Once per session, the Daemon Prince can take the form of a regular human (age, gender, and physical attributes chosen by the player). The effect lasts a number of hours equal to his Intelligence Bonus, or until he uses any of his Rewards or Daemonic Gifts, or if any character detects the Daemon Prince through an Arduous Hard (–40) Psyniscience Test.
+Once per session, the Daemon Prince can take the form of a regular human (age, gender, and physical attributes chosen by the player). The effect lasts a number of hours equal to his Intelligence Bonus, or until he uses any of his Rewards or Daemonic Gifts, or if any character detects the Daemon Prince through an Arduous Hard (–40) [Psyniscience](../skills/psyniscience-skill.md) Test.
 
 #### Spectral Blade
 
@@ -303,7 +303,7 @@ The Daemon Prince selects a single Reward of Tzeentch (see pages 302–303 of th
 
 A shining vortex of multicoloured fire whips around the Daemon Prince, protecting him from harm.
 
-The Daemon Prince gains a Force Field with a Protection Rating equal to his current level of Favour (to a minimum of 9). Recalculate the Protection Rating as the Daemon Prince spends and receives Favour. The Field Overloads on any result that is a multiple of 9 (so 9, 18, 27, and so on). While this blazing nimbus surrounds him, the Daemon Prince’s unarmed attacks gain the [Flame](../qualities/flame-quality.md) Quality, but he automatically fails all Stealth Tests with 1d5 Degrees of Failure.
+The Daemon Prince gains a Force Field with a Protection Rating equal to his current level of Favour (to a minimum of 9). Recalculate the Protection Rating as the Daemon Prince spends and receives Favour. The Field Overloads on any result that is a multiple of 9 (so 9, 18, 27, and so on). While this blazing nimbus surrounds him, the Daemon Prince’s unarmed attacks gain the [Flame](../qualities/flame-quality.md) Quality, but he automatically fails all [Stealth](../skills/stealth-skill.md) Tests with 1d5 Degrees of Failure.
 
 ### Daemonic Gift Weapon Profiles
 
@@ -391,7 +391,7 @@ The wearer of a Collar of Khorne gains the [Deny the Witch](../talents/deny-the-
 
 Some Daemon Princes are granted huge wings by their masters— feathered, bat-like, or even seeming impossibilities like sorcerous wings of flame. These allow such Daemons to swiftly soar through the air, and to weave their way between attacks with unlikely grace.
 
-This Gift grants any recipients the [Flyer](../traits/flyer.md) (10) trait, as well as the Dodge skill at Rank 1 (Known).
+This Gift grants any recipients the [Flyer](../traits/flyer.md) (10) trait, as well as the [Dodge](../skills/dodge-skill.md) skill at Rank 1 (Known).
 
 #### Favoured By the Gods
 

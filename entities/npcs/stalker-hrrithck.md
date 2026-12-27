@@ -29,7 +29,7 @@ sources:
 
 **Total TB:** 3
 
-**Skills:** Acrobatics (Ag) +10, Awareness (Per), Barter (Fel), Climb (S) +10, Concealment (Ag) +20, Dodge (Ag) +20, Forbidden Lore (the Warp) (Int), Silent Move (Ag) +20, Speak Language (Low Gothic, Kroot, Tau) (Int), Survival (Int) +20), Tracking (Int) +10
+**Skills:** [Acrobatics](../skills/acrobatics-skill.md) (Ag) +10, [Awareness](../skills/awareness-skill.md) (Per), [Barter](../skills/barter-skill.md) (Fel), [Climb](../skills/climb-skill.md) (S) +10, [Concealment](../skills/concealment-skill.md) (Ag) +20, [Dodge](../skills/dodge-skill.md) (Ag) +20, [Forbidden Lore](../skills/forbidden-lore-skill.md) (the Warp) (Int), [Silent Move](../skills/silent-move-skill.md) (Ag) +20, [Speak Language](../skills/speak-language-skill.md) (Low Gothic, Kroot, Tau) (Int), [Survival](../skills/survival-skill.md) (Int) +20), [Tracking](../skills/tracking-skill.md) (Int) +10
 
 **Talents:** [Basic Weapon Training](../talents/basic-weapon-training.md) (Universal), [Exotic Weapon Training](../talents/exotic-weapon-training.md) (Kroot, Pulse), [Fearless](../talents/fearless.md), [Frenzy](../talents/frenzy.md), [Furious Assault](../talents/furious-assault.md), [Hard Target](../talents/hard-target.md), [Leap Up](../talents/leap-up.md), [Lightning Attack](../talents/lightning-attack.md), [Lightning Reflexes](../talents/lightning-reflexes.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Universal), [Pistol Weapon Training](../talents/pistol-weapon-training.md) (Universal), [Sprint](../talents/sprint.md), [Swift Attack](../talents/swift-attack.md), [Two-Weapon Wielder](../talents/two-weapon-wielder.md) (Melee, Ranged)
 
@@ -49,7 +49,7 @@ sources:
 
 ### Special rules
 
-**Fieldcraft:** Kroot gain a +10 bonus to all Concealment, Shadowing, and Silent Move Tests. In addition, Kroot treat forests, jungles, and similar environments as clear terrain.
+**Fieldcraft:** Kroot gain a +10 bonus to all [Concealment](../skills/concealment-skill.md), [Shadowing](../skills/shadowing-skill.md), and [Silent Move](../skills/silent-move-skill.md) Tests. In addition, Kroot treat forests, jungles, and similar environments as clear terrain.
 
 _Source: RT Stars of Inequity, p. 141_
 

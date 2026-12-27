@@ -3,7 +3,7 @@ title: "Labyrinthine Conundrum"
 slug: labyrinthine-conundrum
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [bc]
 tags: [psychic-power, tzeentch-powers, line-bc]
 sources:
@@ -29,7 +29,7 @@ Discipline: [Tzeentch Powers](../psychic-disciplines/tzeentch-powers.md)
 
 ### Black Crusade
 
-The power infects the target’s mind, weighing down his thoughts and possibly disabling his thinking altogether as he attempts to solve an insolvable enigma. Either he succeeds in the only way he can, by realising the problem cannot be solved, or he succumbs to the impossibility and falls into a coma. The psyker implants an all-consuming mystery in the psyche of the target. At the start of each of the target’s turns, he must succeed on a Challenging (+0) Intelligence Test (or a Challenging (+0) Logic Test if he is trained in that Skill) or suffer 1d10 temporary Intelligence Damage and be stunned until the start of his next turn. The Focus Power Test made to initiate this power imposes a penalty on these Intelligence and Logic Tests equal to –5 times the Degrees of Success he achieves. The effects of the power end when either the target succeeds on his Intelligence (or Logic) Test or is reduced to a zero Intelligence. Blasphemous Incantation: The psyker utters mistruths to further bewilder the target. When used with the Blasphemous Incantation Path to Power, Labyrinthine Conundrum deals 2d10 temporary Intelligence Damage instead of 1d10.
+The power infects the target’s mind, weighing down his thoughts and possibly disabling his thinking altogether as he attempts to solve an insolvable enigma. Either he succeeds in the only way he can, by realising the problem cannot be solved, or he succumbs to the impossibility and falls into a coma. The psyker implants an all-consuming mystery in the psyche of the target. At the start of each of the target’s turns, he must succeed on a Challenging (+0) Intelligence Test (or a Challenging (+0) [Logic](../skills/logic-skill.md) Test if he is trained in that Skill) or suffer 1d10 temporary Intelligence Damage and be stunned until the start of his next turn. The Focus Power Test made to initiate this power imposes a penalty on these Intelligence and Logic Tests equal to –5 times the Degrees of Success he achieves. The effects of the power end when either the target succeeds on his Intelligence (or Logic) Test or is reduced to a zero Intelligence. Blasphemous Incantation: The psyker utters mistruths to further bewilder the target. When used with the Blasphemous Incantation Path to Power, Labyrinthine Conundrum deals 2d10 temporary Intelligence Damage instead of 1d10.
 
 Also known as: Deceiver’s Maze, Thought Cage.
 

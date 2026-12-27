@@ -42,7 +42,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Total TB:** 3
 
-**Skills:** Dodge (Ag), Silent Move (Ag)
+**Skills:** [Dodge](../skills/dodge-skill.md) (Ag), [Silent Move](../skills/silent-move-skill.md) (Ag)
 
 **Talents:** [Frenzy](../talents/frenzy.md), [Furious Assault](../talents/furious-assault.md), [Lightning Attack](../talents/lightning-attack.md), [Lightning Reflexes](../talents/lightning-reflexes.md), [Step Aside](../talents/step-aside.md), [Swift Attack](../talents/swift-attack.md)
 
@@ -97,7 +97,7 @@ _Source: RT The Koronus Bestiary, p. 21–22_
 
 **Total TB:** 3
 
-**Skills:** Dodge (Ag), Silent Move (Ag)
+**Skills:** [Dodge](../skills/dodge-skill.md) (Ag), [Silent Move](../skills/silent-move-skill.md) (Ag)
 
 **Talents:** [Frenzy](../talents/frenzy.md), [Furious Assault](../talents/furious-assault.md), [Lightning Attack](../talents/lightning-attack.md), [Lightning Reflexes](../talents/lightning-reflexes.md), [Step Aside](../talents/step-aside.md), [Swift Attack](../talents/swift-attack.md)
 

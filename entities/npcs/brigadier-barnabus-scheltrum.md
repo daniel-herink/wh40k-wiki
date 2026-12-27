@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 3
 
-**Skills:** Awareness (Per), Climb (S), Command (Fel) +10, Common Lore (Imperium, Imperial Guard, War) (Int), Drive (Ground Vehicle) (Ag), Intimidate (S), Literacy (Int), Navigation (Surface) (Int), Secret Tongue (Military) (Int), Speak Language (High Gothic, Low Gothic) (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Climb](../skills/climb-skill.md) (S), [Command](../skills/command-skill.md) (Fel) +10, [Common Lore](../skills/common-lore-skill.md) (Imperium, Imperial Guard, War) (Int), [Drive](../skills/drive-skill.md) (Ground Vehicle) (Ag), [Intimidate](../skills/intimidate-skill.md) (S), [Literacy](../skills/literacy-skill.md) (Int), [Navigation](../skills/navigation-skill.md) (Surface) (Int), [Secret Tongue](../skills/secret-tongue-skill.md) (Military) (Int), [Speak Language](../skills/speak-language-skill.md) (High Gothic, Low Gothic) (Int)
 
 **Talents:** [Air of Authority](../talents/air-of-authority.md), [Basic Weapon Training](../talents/basic-weapon-training.md) (Las, SP), [Counter Attack](../talents/counter-attack.md), [Disarm](../talents/disarm.md), [Heightened Senses](../talents/heightened-senses.md) (Sight), [Iron Discipline](../talents/iron-discipline.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Universal), [Pistol Weapon Training](../talents/pistol-weapon-training.md) (Universal), [Quick Draw](../talents/quick-draw.md)
 

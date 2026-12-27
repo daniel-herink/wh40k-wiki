@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 10
 
-**Skills:** Awareness, Common Lore (Imperial Creed) +20, Deceive +20, Forbidden Lore (Daemonology, Heresy & Warp) +20, Speak Language (High Gothic, Low Gothic) +20
+**Skills:** [Awareness](../skills/awareness-skill.md), [Common Lore](../skills/common-lore-skill.md) (Imperial Creed) +20, [Deceive](../skills/deceive-skill.md) +20, [Forbidden Lore](../skills/forbidden-lore-skill.md) (Daemonology, Heresy & Warp) +20, [Speak Language](../skills/speak-language-skill.md) (High Gothic, Low Gothic) +20
 
 **Talents:** [Armour of Contempt](../talents/armour-of-contempt.md), [Crushing Blow](../talents/crushing-blow.md), [Fearless](../talents/fearless.md), [Hardy](../talents/hardy.md), [Hatred](../talents/hatred.md) (Daemons), [Iron Jaw](../talents/iron-jaw.md), [Jaded](../talents/jaded.md), [Litany of Hate](../talents/litany-of-hate.md)
 

@@ -3,7 +3,7 @@ title: "Colonist"
 slug: colonist
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [rt]
 tags: [creature, people-of-the-imperium, line-rt]
 sources:
@@ -25,7 +25,7 @@ sources:
 
 **Wounds:** 9
 
-**Skills:** Awareness (Int), Common Lore (Imperium) (Int), Drive (pick one) (Ag), Speak Language (Low Gothic) (Int), Trade (pick one) (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Int), [Common Lore](../skills/common-lore-skill.md) (Imperium) (Int), [Drive](../skills/drive-skill.md) (pick one) (Ag), [Speak Language](../skills/speak-language-skill.md) (Low Gothic) (Int), [Trade](../skills/trade-skill.md) (pick one) (Int)
 
 **Talents:** [Basic Weapon Training](../talents/basic-weapon-training.md) (SP), [Melee Weapon Training](../talents/melee-weapon-training.md) (Primitive)
 
@@ -43,7 +43,7 @@ Their fingers stained in ink, their backs hunched over parchment strewn desks, a
 
 **Char:** Int 30.
 
-**Skills:** Common Knowledge (Imperium) (Int) +10, Literacy (Int) +10, Speak Language (High Gothic) (Int).
+**Skills:** [Common Knowledge](../skills/common-lore-skill.md) (Imperium) (Int) +10, [Literacy](../skills/literacy-skill.md) (Int) +10, [Speak Language](../skills/speak-language-skill.md) (High Gothic) (Int).
 
 **Gear:** Quills, ink bottles, parchment, data-slate.
 
@@ -53,7 +53,7 @@ Many worlds on the frontier are dependant of a steady supply of butchered meat, 
 
 **Char:** WS 35, BS 30, Per 35.
 
-**Skills:** Navigation (Surface) (Int), Survival (Int), Tracking (Int), Wrangling (Int).
+**Skills:** [Navigation](../skills/navigation-skill.md) (Surface) (Int), [Survival](../skills/survival-skill.md) (Int), [Tracking](../skills/tracking-skill.md) (Int), [Wrangling](../skills/wrangling-skill.md) (Int).
 
 **Talents:** [Basic Weapon Training](../talents/basic-weapon-training.md) (Primitive), [Melee Weapon Training](../talents/melee-weapon-training.md) (Chain, Primitive).
 
@@ -67,7 +67,7 @@ Given the often crushing misery of life, it is no surprise that a little escape 
 
 **Char:** Fel 35.
 
-**Skills:** Carouse (T), Charm (Fel), Deceive (Fel) and either Acrobatics (Ag), Gamble (Int), or Performer (Fel).
+**Skills:** [Carouse](../skills/carouse-skill.md) (T), [Charm](../skills/charm-skill.md) (Fel), [Deceive](../skills/deceive-skill.md) (Fel) and either Acrobatics (Ag), [Gamble](../skills/gamble-skill.md) (Int), or [Performer](../skills/performer-skill.md) (Fel).
 
 **Gear:** Any tools of the trade such as outlandish or revealing clothes, gewgaws, decks of cards, or musical instruments.
 
@@ -77,7 +77,7 @@ Hired guns of moderate skill and expendable nature can be found across the Koron
 
 **Char:** BS 35, Wounds 12.
 
-**Skills:** Climb (S), Intimidate (S).
+**Skills:** [Climb](../skills/climb-skill.md) (S), [Intimidate](../skills/intimidate-skill.md) (S).
 
 **Talents:** [Basic Weapon Training](../talents/basic-weapon-training.md) (Universal), [Pistol Weapon Training](../talents/pistol-weapon-training.md) (Universal).
 
@@ -91,7 +91,7 @@ The frontier, no less that the underbelly of the Imperium, is rife with all mann
 
 **Char:** WS 30, Per 30.
 
-**Skills:** Carouse (T), Chem-Use (Int), Deceive (Fel), Gamble (Int) Silent Move (Ag).
+**Skills:** [Carouse](../skills/carouse-skill.md) (T), [Chem-Use](../skills/chem-use-skill.md) (Int), [Deceive](../skills/deceive-skill.md) (Fel), [Gamble](../skills/gamble-skill.md) (Int) Silent Move (Ag).
 
 **Talents:** [Jaded](../talents/jaded.md), [Pistol Weapon Training](../talents/pistol-weapon-training.md) (Universal).
 
@@ -103,7 +103,7 @@ Any large star vessel requires a crew in the hundreds if not thousands. It is da
 
 **Char:** S 38 T 38.
 
-**Skills:** Speak Language (Void Cant) (Int), Tech-Use (Int).
+**Skills:** [Speak Language](../skills/speak-language-skill.md) (Void Cant) (Int), [Tech-Use](../skills/tech-use-skill.md) (Int).
 
 **Armour:** Heavy work gear (All 2).
 

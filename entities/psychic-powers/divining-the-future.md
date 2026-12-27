@@ -3,7 +3,7 @@ title: "Divining the Future"
 slug: divining-the-future
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt]
 tags: [psychic-power, divination, line-rt]
 sources:
@@ -28,7 +28,7 @@ Discipline: [Divination](../psychic-disciplines/divination.md)
 
 ### Rogue Trader
 
-Divining the Future represents the psyker’s growing affinity for the Emperor’s Tarot, and his ability to access answers about the future with greater speed and precision. Just like Augury, a specific question must be asked, though it can be as detailed as “When will Da Wurldbreaka return to this planet?” or as broad as “How can I turn a greater profit?” However the time involved is considerably less—only one minute is required for a use of this technique. The psyker makes a Psyniscience Test. Every two degrees of success reveals more information. However, any rolls on the Psychic Phenomena chart that are provoked from this technique also add +10.
+Divining the Future represents the psyker’s growing affinity for the Emperor’s Tarot, and his ability to access answers about the future with greater speed and precision. Just like Augury, a specific question must be asked, though it can be as detailed as “When will Da Wurldbreaka return to this planet?” or as broad as “How can I turn a greater profit?” However the time involved is considerably less—only one minute is required for a use of this technique. The psyker makes a [Psyniscience](../skills/psyniscience-skill.md) Test. Every two degrees of success reveals more information. However, any rolls on the Psychic Phenomena chart that are provoked from this technique also add +10.
 
 **Table 6–12: Divining The Future**
 

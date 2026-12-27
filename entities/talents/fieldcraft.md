@@ -3,7 +3,7 @@ title: "Fieldcraft"
 slug: fieldcraft
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-26
 lines: [rt]
 tags: [talent, line-rt, fan-made]
 authority: fan
@@ -23,6 +23,6 @@ sources:
 
 ## Rules text
 
-Gain +10 to all Concealment, Shadowing, and Silent Move tests. Treat all forests, jungles, and similar environments as open terrain.
+Gain +10 to all [Concealment](../skills/concealment-skill.md), [Shadowing](../skills/shadowing-skill.md), and [Silent Move](../skills/silent-move-skill.md) tests. Treat all forests, jungles, and similar environments as open terrain.
 
 _Source: RT Fear and Loathing 1.5.2, p. 8 (fan)_

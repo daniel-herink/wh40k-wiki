@@ -30,7 +30,7 @@ sources:
 
 **Armour:** 3 on all locations, total defence 6
 
-**Skills:** Awareness (Per) +10, Common Lore (Int) (Underworld, Askellon Sector, Chartist Captains) +10, Linguistics (Int) (Var Kavas trade-cant) +20, Navigate (Int) (Surface, Stellar), Operate (Ag) (Aeronautica)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +10, [Common Lore](../skills/common-lore-skill.md) (Int) (Underworld, Askellon Sector, Chartist Captains) +10, [Linguistics](../skills/linguistics-skill.md) (Int) (Var Kavas trade-cant) +20, [Navigate](../skills/navigate-skill.md) (Int) (Surface, Stellar), [Operate](../skills/operate-skill.md) (Ag) (Aeronautica)
 
 **Gear:** Lead-lined trunk, maps marked with locations of previous finds, old and heavily-patched void suit, rations, unreliable compass, vox-caster
 

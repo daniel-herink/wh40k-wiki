@@ -41,7 +41,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Wounds:** 25
 
-**Skills:** Acrobatics (Ag), Awareness (Per) +10, Climb (S) +20, Concealment (Ag) +20, Contortionist (Ag) +10, Dodge (Ag) +10, Shadowing (Ag) +20, Silent Move (Ag) +20, Survival (Int) +20, Swim (S), Tracking (Int) +20
+**Skills:** [Acrobatics](../skills/acrobatics-skill.md) (Ag), [Awareness](../skills/awareness-skill.md) (Per) +10, [Climb](../skills/climb-skill.md) (S) +20, [Concealment](../skills/concealment-skill.md) (Ag) +20, [Contortionist](../skills/contortionist-skill.md) (Ag) +10, [Dodge](../skills/dodge-skill.md) (Ag) +10, [Shadowing](../skills/shadowing-skill.md) (Ag) +20, [Silent Move](../skills/silent-move-skill.md) (Ag) +20, [Survival](../skills/survival-skill.md) (Int) +20, [Swim](../skills/swim-skill.md) (S), [Tracking](../skills/tracking-skill.md) (Int) +20
 
 **Talents:** [Ambidextrous](../talents/ambidextrous.md), [Assassins Strike](../talents/assassin-strike.md), [Berserk Charge](../talents/berserk-charge.md), [Blind Fighting](../talents/blind-fighting.md), [Catfall](../talents/catfall.md), [Combat Master](../talents/combat-master.md), [Crushing Blow](../talents/crushing-blow.md), [Furious Assault](../talents/furious-assault.md), [Hard Target](../talents/hard-target.md), [Heightened Senses](../talents/heightened-senses.md) (Sight, Smell, Sound, Taste, Touch), [Improved Natural Weapons](../traits/improved-natural-weapons.md), [Leap Up](../talents/leap-up.md), [Lightning Attack](../talents/lightning-attack.md), [Lightning Reflexes](../talents/lightning-reflexes.md), [Rapid Reaction](../talents/rapid-reaction.md), [Sprint](../talents/sprint.md), [Step Aside](../talents/step-aside.md), [Swift Attack](../talents/swift-attack.md)
 
@@ -59,11 +59,11 @@ _Includes Strength Bonus._
 
 #### Special rules
 
-**Chameleonic Scales:** The Lictor blends in so well with the foliage of its surroundings that it is almost impossible to see. All Awareness tests versus the Lictor suffer a -30 penalty. A Lictor can attempt a Concealment Test as a half action instead of a full action, and may attempt the test even if being observed at the time.
+**Chameleonic Scales:** The Lictor blends in so well with the foliage of its surroundings that it is almost impossible to see. All [Awareness](../skills/awareness-skill.md) tests versus the Lictor suffer a -30 penalty. A Lictor can attempt a [Concealment](../skills/concealment-skill.md) Test as a half action instead of a full action, and may attempt the test even if being observed at the time.
 
 **Feeder Tendrils:** This creature gains the Crippling Strike and Sure Strike Talents against enemies belonging to a species that it has previously slain, and confers these Talents to other Tyranids within 10m of it against those same enemies, even if the other Tyranids do not possess the prerequisites for those Talents. It is at the GM’s discretion as to what species the Lictor has previously encountered and slain for the purposes oft his ability.
 
-**Flesh Hooks:** The creature may initiate a grapple with an enemy up to 10m away. With every successful opposed Stength test as part of a Grapple action, the victim is moved 1m plus 1m for each Degree of Success closer to the creature. In addition, the creature gains the Climb Skill (if it did not already have it) and gains a +20 bonus on all Climb Tests.
+**Flesh Hooks:** The creature may initiate a grapple with an enemy up to 10m away. With every successful opposed Stength test as part of a Grapple action, the victim is moved 1m plus 1m for each Degree of Success closer to the creature. In addition, the creature gains the [Climb](../skills/climb-skill.md) Skill (if it did not already have it) and gains a +20 bonus on all Climb Tests.
 
 _Source: DH1 Creatures Anathema, p. 95_
 
@@ -99,7 +99,7 @@ _Source: DH1 Creatures Anathema, p. 94–96_
 
 **Wounds:** 40
 
-**Skills:** Acrobatics (Ag), Awareness (Per) +20, Climb (S) +20, Concealment (Ag) +20, Contortionist (Ag) +10, Dodge (Ag) +10, Shadowing (Ag) +20, Silent Move (Ag) +20, Survival (Int) +20, Swim (S), Tracking (Int) +20
+**Skills:** [Acrobatics](../skills/acrobatics-skill.md) (Ag), [Awareness](../skills/awareness-skill.md) (Per) +20, [Climb](../skills/climb-skill.md) (S) +20, [Concealment](../skills/concealment-skill.md) (Ag) +20, [Contortionist](../skills/contortionist-skill.md) (Ag) +10, [Dodge](../skills/dodge-skill.md) (Ag) +10, [Shadowing](../skills/shadowing-skill.md) (Ag) +20, [Silent Move](../skills/silent-move-skill.md) (Ag) +20, [Survival](../skills/survival-skill.md) (Int) +20, [Swim](../skills/swim-skill.md) (S), [Tracking](../skills/tracking-skill.md) (Int) +20
 
 **Talents:** [Ambidextrous](../talents/ambidextrous.md), [Assassin Strike](../talents/assassin-strike.md), [Berserk Charge](../talents/berserk-charge.md), [Blind Fighting](../talents/blind-fighting.md), [Catfall](../talents/catfall.md), [Combat Master](../talents/combat-master.md), [Crushing Blow](../talents/crushing-blow.md), [Fearless](../talents/fearless.md), [Furious Assault](../talents/furious-assault.md), [Hard Target](../talents/hard-target.md), [Heightened Sense](../talents/heightened-senses.md) (Hearing, Sight, Smell, Taste, Touch), [Leap Up](../talents/leap-up.md), [Lightning Attack](../talents/lightning-attack.md), [Sprint](../talents/sprint.md), [Step Aside](../talents/step-aside.md), [Swift Attack](../talents/swift-attack.md)
 
@@ -120,7 +120,7 @@ _Source: DH1 Creatures Anathema, p. 94–96_
 
 **Flesh Hooks:** Lictors have dozens of tiny hooks which they can fire from their chests to snare prey and drag their victims toward them. These allow a Lictor to initiate a Grapple (see page 240 in the Deathwatch Rulebook) with a target up to 10m away. With every successful Opposed Strength Test the Lictor makes as part of the Grapple action, the target is pulled closer by 1m plus 1m for each degree of success.
 
-**Chameleonic Scales:** A Lictor is covered in chameleonic scales which shimmer and shift to match its surroundings and can make it practically invisible to the naked eye, plus most other methods of visual detection such as infrared and ultraviolet scopes. Whenever a Lictor uses its Concealment Skill to hide, all tests to detect it visually suffer a –30 penalty. In addition, the scales allow the Lictor to make Concealment Tests as a Half Action rather than a Full Action and it can even do so even when being observed or when there is no nearby cover.
+**Chameleonic Scales:** A Lictor is covered in chameleonic scales which shimmer and shift to match its surroundings and can make it practically invisible to the naked eye, plus most other methods of visual detection such as infrared and ultraviolet scopes. Whenever a Lictor uses its [Concealment](../skills/concealment-skill.md) Skill to hide, all tests to detect it visually suffer a –30 penalty. In addition, the scales allow the Lictor to make Concealment Tests as a Half Action rather than a Full Action and it can even do so even when being observed or when there is no nearby cover.
 
 _Source: DW Mark of the Xenos, p. 43_
 
@@ -166,7 +166,7 @@ _Source: DW Mark of the Xenos, p. 43–44_
 
 **Armour:** Reinforced Chitin (All 6)
 
-**Skills:** Acrobatics (Ag), Awareness (Per) +10, Climb (S) +20, Concealment (Ag) +20, Contortionist (Ag) +10, Dodge (Ag) +10, Shadowing (Ag) +20, Silent Move (Ag) +20, Survival (Int) +20, Swim (S), Tracking (Int) +20
+**Skills:** [Acrobatics](../skills/acrobatics-skill.md) (Ag), [Awareness](../skills/awareness-skill.md) (Per) +10, [Climb](../skills/climb-skill.md) (S) +20, [Concealment](../skills/concealment-skill.md) (Ag) +20, [Contortionist](../skills/contortionist-skill.md) (Ag) +10, [Dodge](../skills/dodge-skill.md) (Ag) +10, [Shadowing](../skills/shadowing-skill.md) (Ag) +20, [Silent Move](../skills/silent-move-skill.md) (Ag) +20, [Survival](../skills/survival-skill.md) (Int) +20, [Swim](../skills/swim-skill.md) (S), [Tracking](../skills/tracking-skill.md) (Int) +20
 
 **Talents:** [Ambidextrous](../talents/ambidextrous.md), [Assassin Strike](../talents/assassin-strike.md), [Berserk Charge](../talents/berserk-charge.md), [Blind Fighting](../talents/blind-fighting.md), [Catfall](../talents/catfall.md), [Combat Master](../talents/combat-master.md), [Crushing Blow](../talents/crushing-blow.md), [Fearless](../talents/fearless.md), [Furious Assault](../talents/furious-assault.md), [Hard Target](../talents/hard-target.md), [Heightened Sense](../talents/heightened-senses.md) (Hearing, Sight, Smell, Taste, Touch), [Leap Up](../talents/leap-up.md), Lightening Attack, [Sprint](../talents/sprint.md), [Step Aside](../talents/step-aside.md), [Swift Attack](../talents/swift-attack.md)
 
@@ -182,7 +182,7 @@ _Source: DW Mark of the Xenos, p. 43–44_
 
 #### Special rules
 
-**Chameleonic Scales:** A Lictor’s chameleonic scales can make it practically invisible to the naked eye, and most other methods of visual detections such as infrared and ultraviolet scopes. Whenever a Lictor uses Concealment, all tests to detect it visually suffer a –30 penalty. In addition the scales allow the Lictor to make Concealment tests as a half action rather than a Full Action and it may even do so when being observed or when there is no nearby cover.
+**Chameleonic Scales:** A Lictor’s chameleonic scales can make it practically invisible to the naked eye, and most other methods of visual detections such as infrared and ultraviolet scopes. Whenever a Lictor uses Concealment, all tests to detect it visually suffer a –30 penalty. In addition the scales allow the Lictor to make [Concealment](../skills/concealment-skill.md) tests as a half action rather than a Full Action and it may even do so when being observed or when there is no nearby cover.
 
 **Memory Devourer:** When a Lictor devours the brain of its prey it gains access to all of the victim’s recent most distinct memories (usually the location of friendly troops or defences). If the Lictor wishes to learn something very specific from the victim, such as an old memory or one the victim does not remember well, it must make an Easy (+20) Intelligence Test.
 

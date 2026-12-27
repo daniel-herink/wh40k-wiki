@@ -3,7 +3,7 @@ title: "Kroot Shaper (RT)"
 slug: kroot-shaper-rt
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [rt]
 tags: [alternate-rank, line-rt]
 sources:
@@ -47,18 +47,18 @@ Benefit:You gain the Instinctual Understanding and Shamanic Powers Traits.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Command | 200 | Skill | — |
-| Command +10 | 200 | Skill | Command |
-| Command +20 | 200 | Skill | Command +10 |
-| Evaluate | 200 | Skill | — |
-| Evaluate +10 | 200 | Skill | Evaluate |
-| Evaluate +20 | 200 | Skill | Evaluate +10 |
-| Scholastic Lore (Legend) | 200 | Skill | — |
-| Scholastic Lore (Legend) +10 | 200 | Skill | Scholastic Lore (Legend) |
-| Scholastic Lore (Legend) +20 | 200 | Skill | Scholastic Lore (Legend) +10 |
-| Scholastic Lore (Occult) | 200 | Skill | — |
-| Scholastic Lore (Occult) +10 | 200 | Skill | Scholastic Lore (Occult) |
-| Scholastic Lore (Occult) +20 | 200 | Skill | Scholastic Lore (Occult) +20 |
+| [Command](../skills/command-skill.md) | 200 | Skill | — |
+| [Command](../skills/command-skill.md) +10 | 200 | Skill | Command |
+| [Command](../skills/command-skill.md) +20 | 200 | Skill | Command +10 |
+| [Evaluate](../skills/evaluate-skill.md) | 200 | Skill | — |
+| [Evaluate](../skills/evaluate-skill.md) +10 | 200 | Skill | Evaluate |
+| [Evaluate](../skills/evaluate-skill.md) +20 | 200 | Skill | Evaluate +10 |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Legend) | 200 | Skill | — |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Legend) +10 | 200 | Skill | Scholastic Lore (Legend) |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Legend) +20 | 200 | Skill | Scholastic Lore (Legend) +10 |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Occult) | 200 | Skill | — |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Occult) +10 | 200 | Skill | Scholastic Lore (Occult) |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Occult) +20 | 200 | Skill | Scholastic Lore (Occult) +20 |
 | [Air of Authority](../talents/air-of-authority.md) | 200 | Talent | Fel 30 |
 | [Iron Discipline](../talents/iron-discipline.md) | 500 | Talent | WP 30, Command |
 | [Into the Jaws of Hell](../talents/into-the-jaws-of-hell.md) | 500 | Talent | Iron Discipline |

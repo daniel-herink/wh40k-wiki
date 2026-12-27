@@ -3,7 +3,7 @@ title: "Red Scorpions Chapter Advances (DW)"
 slug: red-scorpions-chapter-advances-dw
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dw]
 tags: [chapter-advances, line-dw]
 sources:
@@ -20,15 +20,15 @@ Solo and Squad Mode abilities: [Red Scorpions](../mode-abilities/red-scorpions-s
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Tactics (Armoured Tactics) | 100 | Skill | – |
-| Tactics (Armoured Tactics) +10 | 200 | Skill | Tactics (Armoured Tactics) |
-| Tactics (Armoured Tactics) +20 | 300 | Skill | Tactics (Armoured Tactics) +10 |
-| Tactics (Assault Doctrine) | 100 | Skill | – |
-| Tactics (Assault Doctrine) +10 | 200 | Skill | Tactics (Assault Doctrine) |
-| Tactics (Assault Doctrine) +20 | 300 | Skill | Tactics (Assault Doctrine) +10 |
-| Tactics (Defensive Doctrine) | 100 | Skill | – |
-| Tactics (Defensive Doctrine) +10 | 200 | Skill | Tactics (Defensive Doctrine) |
-| Tactics (Defensive Doctrine) +20 | 300 | Skill | Tactics (Defensive Doctrine) +10 |
+| [Tactics](../skills/tactics-skill.md) (Armoured Tactics) | 100 | Skill | – |
+| [Tactics](../skills/tactics-skill.md) (Armoured Tactics) +10 | 200 | Skill | Tactics (Armoured Tactics) |
+| [Tactics](../skills/tactics-skill.md) (Armoured Tactics) +20 | 300 | Skill | Tactics (Armoured Tactics) +10 |
+| [Tactics](../skills/tactics-skill.md) (Assault Doctrine) | 100 | Skill | – |
+| [Tactics](../skills/tactics-skill.md) (Assault Doctrine) +10 | 200 | Skill | Tactics (Assault Doctrine) |
+| [Tactics](../skills/tactics-skill.md) (Assault Doctrine) +20 | 300 | Skill | Tactics (Assault Doctrine) +10 |
+| [Tactics](../skills/tactics-skill.md) (Defensive Doctrine) | 100 | Skill | – |
+| [Tactics](../skills/tactics-skill.md) (Defensive Doctrine) +10 | 200 | Skill | Tactics (Defensive Doctrine) |
+| [Tactics](../skills/tactics-skill.md) (Defensive Doctrine) +20 | 300 | Skill | Tactics (Defensive Doctrine) +10 |
 | [Abhor the Witch](../talents/abhor-the-witch.md) | 600 | Talent | – |
 | [Scourge of Heretics](../talents/scourge-of-heretics.md) | 500 | Talent | – |
 | [Slayer of Daemons](../talents/slayer-of-daemons.md) | 500 | Talent | – |

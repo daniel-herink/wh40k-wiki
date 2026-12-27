@@ -45,7 +45,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 | Armour | — | 3 | 3 | 4 | 3 | 3 |
 | Total defence | 4 | 7 | 7 | 8 | 7 | 7 |
 
-**Skills:** Athletics (Per) +10, Charm (Fel) +10, Command (Fel) +10, Common Lore (Underworld) (Int) +20, Intimidate (S) +10
+**Skills:** [Athletics](../skills/athletics-skill.md) (Per) +10, [Charm](../skills/charm-skill.md) (Fel) +10, [Command](../skills/command-skill.md) (Fel) +10, [Common Lore](../skills/common-lore-skill.md) (Underworld) (Int) +20, [Intimidate](../skills/intimidate-skill.md) (S) +10
 
 **Talents:** [Blind Fighting](../talents/blind-fighting.md), [Combat Master](../talents/combat-master.md), [Halo of Command](../talents/halo-of-command.md), [Jaded](../talents/jaded.md), [Precision Killer](../talents/precision-killer.md) (Weapon Skill)
 
@@ -58,7 +58,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 #### Special rules
 
-**Battlefield Coordination:** Once per round, as a Half Action, the character can make an Ordinary (+10) Command test to coordinate the efforts of his allies around him. If he succeeds in the test, a number of allies up to his Intelligence bonus (3 for this NPC) in line of sight and earshot of the character can immediately make an out-of-turn Move action (taken as a Half Action).
+**Battlefield Coordination:** Once per round, as a Half Action, the character can make an Ordinary (+10) [Command](../skills/command-skill.md) test to coordinate the efforts of his allies around him. If he succeeds in the test, a number of allies up to his Intelligence bonus (3 for this NPC) in line of sight and earshot of the character can immediately make an out-of-turn Move action (taken as a Half Action).
 
 _Source: DH2 Forgotten Gods, p. 45_
 
@@ -89,7 +89,7 @@ _Source: DH2 Forgotten Gods, p. 45_
 | Armour | — | 3 | 3 | 4 | 3 | 3 |
 | Total defence | 4 | 7 | 7 | 8 | 7 | 7 |
 
-**Skills:** Athletics (Per) +10, Charm (Fel) +10, Command (Fel) +10, Common Lore (Underworld) (Int) +20, Intimidate (S) +10
+**Skills:** [Athletics](../skills/athletics-skill.md) (Per) +10, [Charm](../skills/charm-skill.md) (Fel) +10, [Command](../skills/command-skill.md) (Fel) +10, [Common Lore](../skills/common-lore-skill.md) (Underworld) (Int) +20, [Intimidate](../skills/intimidate-skill.md) (S) +10
 
 **Talents:** [Blind Fighting](../talents/blind-fighting.md), [Combat Master](../talents/combat-master.md), [Halo of Command](../talents/halo-of-command.md), [Jaded](../talents/jaded.md), [Precision Killer](../talents/precision-killer.md) (Weapon Skill)
 
@@ -102,7 +102,7 @@ _Source: DH2 Forgotten Gods, p. 45_
 
 #### Special rules
 
-**Battlefield Coordination:** Once per round, as a Half Action, the character can make an Ordinary (+10) Command test to coordinate the efforts of his allies around him. If he succeeds in the test, a number of allies up to his Intelligence bonus (3 for this NPC) in line of sight and earshot of the character can immediately make an out-of-turn Move action (taken as a Half Action).
+**Battlefield Coordination:** Once per round, as a Half Action, the character can make an Ordinary (+10) [Command](../skills/command-skill.md) test to coordinate the efforts of his allies around him. If he succeeds in the test, a number of allies up to his Intelligence bonus (3 for this NPC) in line of sight and earshot of the character can immediately make an out-of-turn Move action (taken as a Half Action).
 
 _Source: DH2 Gamemaster's Kit, p. 24_
 

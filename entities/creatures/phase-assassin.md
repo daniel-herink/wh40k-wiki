@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 3
 
-**Skills:** Awareness (Per) +10, Dodge (Ag)+20,Parry (WS) +20, Scrutiny (Per), Sleight of Hand (Ag) +10, Stealth (Ag)+20
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +10, [Dodge](../skills/dodge-skill.md) (Ag)+20,[Parry](../skills/parry-skill.md) (WS) +20, [Scrutiny](../skills/scrutiny-skill.md) (Per), [Sleight of Hand](../skills/sleight-of-hand-skill.md) (Ag) +10, [Stealth](../skills/stealth-skill.md) (Ag)+20
 
 **Talents:** [Ambidextrous](../talents/ambidextrous.md), [Combat Master](../talents/combat-master.md), [Hard Target](../talents/hard-target.md), [Leap Up](../talents/leap-up.md), [Lightning Attack](../talents/lightning-attack.md), [Lightning Reflexes](../talents/lightning-reflexes.md), [Swift Attack](../talents/swift-attack.md), Sidearms, [Two-Weapon Wielder](../talents/two-weapon-wielder.md) (Ranged and Melee)
 

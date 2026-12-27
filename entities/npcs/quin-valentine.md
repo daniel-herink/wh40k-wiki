@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 11
 
-**Skills:** Awareness (Per) +20, Common Lore (Imperium) (Int), Concealment (Ag), Dodge (Ag) +20, Drive (Ground Vehicle) (Ag), Inquiry (Fel) +10, Interrogation (WP), Shadowing (Ag), Silent Move (Ag), Speak Language (High Gothic, Gunmetal City Hive Dialect, Low Gothic) (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +20, [Common Lore](../skills/common-lore-skill.md) (Imperium) (Int), [Concealment](../skills/concealment-skill.md) (Ag), [Dodge](../skills/dodge-skill.md) (Ag) +20, [Drive](../skills/drive-skill.md) (Ground Vehicle) (Ag), [Inquiry](../skills/inquiry-skill.md) (Fel) +10, [Interrogation](../skills/interrogation-skill.md) (WP), [Shadowing](../skills/shadowing-skill.md) (Ag), [Silent Move](../skills/silent-move-skill.md) (Ag), [Speak Language](../skills/speak-language-skill.md) (High Gothic, Gunmetal City Hive Dialect, Low Gothic) (Int)
 
 **Talents:** [Crack Shot](../talents/crack-shot.md), Deadeye Shot Hip Shooting, [Marksman](../talents/marksman.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Primitive), [Marksman](../talents/marksman.md), [Quick Draw](../talents/quick-draw.md), [Rapid Reaction](../talents/rapid-reaction.md), [Rapid Reload](../talents/rapid-reload.md), [Resistance](../talents/resistance.md) (Fear, Heat, Psychic Powers), [Nerves of Steel](../talents/nerves-of-steel.md), [Pistol Training](../talents/pistol-training.md) (Bolt, Las, SP), Rapid Reaction Sharpshooter
 

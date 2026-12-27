@@ -3,7 +3,7 @@ title: "Malfian Bloodsworn (DH1)"
 slug: malfian-bloodsworn-dh1
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh1]
 tags: [alternate-rank, line-dh1]
 sources:
@@ -41,23 +41,23 @@ Upon successfully entering this career path, the character gains a Bloodsworn Ch
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Charm | 100 | Skill | — |
-| Common Lore (Administratum) | 100 | Skill | — |
-| Deceive | 100 | Skill | — |
-| Inquiry | 100 | Skill | — |
-| Inquiry +10 | 100 | Skill | Inquiry |
-| Inquiry +20 | 100 | Skill | Inquiry +10 |
-| Interrogation | 100 | Skill | — |
-| Interrogation +10 | 100 | Skill | Interrogation |
-| Search | 100 | Skill | — |
-| Search +10 | 100 | Skill | Search |
-| Security | 100 | Skill | — |
-| Security +10 | 100 | Skill | Security |
-| Shadowing | 100 | Skill | — |
-| Shadowing +10 | 100 | Skill | Shadowing |
-| Survival | 100 | Skill | — |
-| Tracking | 100 | Skill | — |
-| Tracking +10 | 100 | Skill | Tracking |
+| [Charm](../skills/charm-skill.md) | 100 | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) (Administratum) | 100 | Skill | — |
+| [Deceive](../skills/deceive-skill.md) | 100 | Skill | — |
+| [Inquiry](../skills/inquiry-skill.md) | 100 | Skill | — |
+| [Inquiry](../skills/inquiry-skill.md) +10 | 100 | Skill | Inquiry |
+| [Inquiry](../skills/inquiry-skill.md) +20 | 100 | Skill | Inquiry +10 |
+| [Interrogation](../skills/interrogation-skill.md) | 100 | Skill | — |
+| [Interrogation](../skills/interrogation-skill.md) +10 | 100 | Skill | Interrogation |
+| [Search](../skills/search-skill.md) | 100 | Skill | — |
+| [Search](../skills/search-skill.md) +10 | 100 | Skill | Search |
+| [Security](../skills/security-skill.md) | 100 | Skill | — |
+| [Security](../skills/security-skill.md) +10 | 100 | Skill | Security |
+| [Shadowing](../skills/shadowing-skill.md) | 100 | Skill | — |
+| [Shadowing](../skills/shadowing-skill.md) +10 | 100 | Skill | Shadowing |
+| [Survival](../skills/survival-skill.md) | 100 | Skill | — |
+| [Tracking](../skills/tracking-skill.md) | 100 | Skill | — |
+| [Tracking](../skills/tracking-skill.md) +10 | 100 | Skill | Tracking |
 | [Basic Weapon Training (Bolt)](../talents/basic-weapon-training.md) | 100 | Talent | — |
 | [Decadence](../talents/decadence.md) | 100 | Talent | T 30 |
 | [Hard Target](../talents/hard-target.md) | 100 | Talent | Ag 40 |
@@ -69,10 +69,10 @@ Upon successfully entering this career path, the character gains a Bloodsworn Ch
 | [Pistol Training (Bolt)](../talents/pistol-training.md) | 100 | Talent | — |
 | [Rapid Reaction](../talents/rapid-reaction.md) | 100 | Talent | Ag 40 |
 | [Street Fighter](../talents/street-fighting.md) | 100 | Talent | — |
-| Barter | 200 | Skill | — |
-| Carouse | 200 | Skill | — |
-| Evaluate | 200 | Skill | — |
-| Forbidden Lore (Mutants) | 200 | Skill | — |
+| [Barter](../skills/barter-skill.md) | 200 | Skill | — |
+| [Carouse](../skills/carouse-skill.md) | 200 | Skill | — |
+| [Evaluate](../skills/evaluate-skill.md) | 200 | Skill | — |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Mutants) | 200 | Skill | — |
 | [Nerves of Steel](../talents/nerves-of-steel.md) | 200 | Talent | — |
 | [Paranoia](../talents/paranoia.md) | 200 | Talent | — |
 | [Sound Constitution](../talents/sound-constitution.md) | 200 | Talent | — |

@@ -3,7 +3,7 @@ title: "Psychneuein"
 slug: psychneuein
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dh1]
 tags: [creature, daemons-unaligned, line-dh1]
 sources:
@@ -46,7 +46,7 @@ sources:
 
 **Wounds:** 20
 
-**Skills:** Awareness (Per), Dodge (Ag), Psyniscience (Per)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Dodge](../skills/dodge-skill.md) (Ag), [Psyniscience](../skills/psyniscience-skill.md) (Per)
 
 **Talents:** None
 

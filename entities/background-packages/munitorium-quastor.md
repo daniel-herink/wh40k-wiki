@@ -3,7 +3,7 @@ title: "Munitorium Quastor"
 slug: munitorium-quastor
 type: background-package
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dh1]
 tags: [background-package, line-dh1]
 sources:
@@ -24,7 +24,7 @@ Dark Heresy [background package](background-packages.md), chosen at character cr
 
 **Characteristics:** Reduce your starting Willpower and Fellowship each by –5.
 
-**Skills:** You gain Command (Fel), Common Lore (Imperial Guard) (Int), Inquiry (Fel), Search (Int), and Security (Ag) as starting Skills.
+**Skills:** You gain [Command](../skills/command-skill.md) (Fel), [Common Lore](../skills/common-lore-skill.md) (Imperial Guard) (Int), [Inquiry](../skills/inquiry-skill.md) (Fel), [Search](../skills/search-skill.md) (Int), and [Security](../skills/security-skill.md) (Ag) as starting Skills.
 
 **Talents:** You begin play with [Paranoia](../talents/paranoia.md).
 

@@ -21,7 +21,7 @@ Only War [Guardsman speciality](specialities.md).
 
 **Starting Aptitudes:** Ballistic Skill, Defence, Fellowship, Offence, Perception, Toughness.
 
-**Starting Skills:** Athletics or Survival, Common Lore (Imperial Guard, War), Intimidate
+**Starting Skills:** [Athletics](../skills/athletics-skill.md) or [Survival](../skills/survival-skill.md), [Common Lore](../skills/common-lore-skill.md) (Imperial Guard, War), [Intimidate](../skills/intimidate-skill.md)
 
 **Starting Talents:** [Iron Jaw](../talents/iron-jaw.md), [Weapon Training](../talents/weapon-training.md) (Las or Solid Projectile, Low-Tech, Heavy, choose 1 excluding Exotic).
 
@@ -61,15 +61,15 @@ The Heavy Gunner’s Comrade helps brace the weapon for firing, keeping the reco
 | Perception – Intermediate | Characteristic | Perception – Simple |
 | Toughness – Simple | Characteristic | — |
 | Toughness – Intermediate | Characteristic | Toughness – Simple |
-| Athletics† | Skill | — |
-| Athletics +10 | Skill | Athletics |
-| Awareness | Skill | — |
-| Awareness +10 | Skill | Awareness |
-| Dodge | Skill | — |
-| Dodge +10 | Skill | Dodge |
-| Intimidate +10 | Skill | Intimidate |
-| Survival† | Skill | — |
-| Survival +10 | Skill | Survival |
+| [Athletics](../skills/athletics-skill.md)† | Skill | — |
+| [Athletics](../skills/athletics-skill.md) +10 | Skill | Athletics |
+| [Awareness](../skills/awareness-skill.md) | Skill | — |
+| [Awareness](../skills/awareness-skill.md) +10 | Skill | Awareness |
+| [Dodge](../skills/dodge-skill.md) | Skill | — |
+| [Dodge](../skills/dodge-skill.md) +10 | Skill | Dodge |
+| [Intimidate](../skills/intimidate-skill.md) +10 | Skill | Intimidate |
+| [Survival](../skills/survival-skill.md)† | Skill | — |
+| [Survival](../skills/survival-skill.md) +10 | Skill | Survival |
 | [Bulging Biceps](../talents/bulging-biceps.md) | Talent | S 45 |
 | [Combat Sense](../talents/combat-sense.md) | Talent | Per 30 |
 | [Crack Shot](../talents/crack-shot.md) | Talent | BS 50 |

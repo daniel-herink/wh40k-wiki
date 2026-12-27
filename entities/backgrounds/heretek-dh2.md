@@ -3,7 +3,7 @@ title: "Heretek (DH2)"
 slug: heretek-dh2
 type: dh2-background
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dh2]
 tags: [background, line-dh2]
 sources:
@@ -19,7 +19,7 @@ Questers in a galaxy dominated by rote dogma and superstitious ignorance; unconc
 
 ## Rules
 
-**Starting Skills:** Deceive or Inquiry, Forbidden Lore (pick one), Medicae or Security, Tech-Use, Trade (pick one)
+**Starting Skills:** [Deceive](../skills/deceive-skill.md) or [Inquiry](../skills/inquiry-skill.md), [Forbidden Lore](../skills/forbidden-lore-skill.md) (pick one), [Medicae](../skills/medicae-skill.md) or [Security](../skills/security-skill.md), [Tech-Use](../skills/tech-use-skill.md), [Trade](../skills/trade-skill.md) (pick one)
 
 **Starting Talents:** [Weapon Training](../talents/weapon-training.md) (Solid Projectile)
 
@@ -27,7 +27,7 @@ Questers in a galaxy dominated by rote dogma and superstitious ignorance; unconc
 
 **Starting Equipment:** Stub revolver with 2 extra clips of Expander bullets or Man-Stopper rounds, 1 web grenade, combi-tool, flak cloak, filtration plugs, 1 dose of de-tox, dataslate, stablight
 
-**Background Bonus:** _Master of Hidden Lores:_ When a Heretek makes a Tech-Use test to comprehend, use, repair, or modify an unfamiliar device, he gains a +20 bonus if he has one or more relevant Forbidden Lore skill specialisations at Rank 1 (Known) or higher.
+**Background Bonus:** _Master of Hidden Lores:_ When a Heretek makes a [Tech-Use](../skills/tech-use-skill.md) test to comprehend, use, repair, or modify an unfamiliar device, he gains a +20 bonus if he has one or more relevant [Forbidden Lore](../skills/forbidden-lore-skill.md) skill specialisations at Rank 1 (Known) or higher.
 
 **Background Aptitude:** Finesse or Tech
 

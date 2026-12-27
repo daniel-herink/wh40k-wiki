@@ -26,7 +26,7 @@ sources:
 
 **Armour:** None
 
-**Skills:** Awareness (Per), Climb (S) +20, Dodge (Ag), Psyniscience (Per) +20
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Climb](../skills/climb-skill.md) (S) +20, [Dodge](../skills/dodge-skill.md) (Ag), [Psyniscience](../skills/psyniscience-skill.md) (Per) +20
 
 **Talents:** [Double Team](../talents/double-team.md), [Lightning Attack](../talents/lightning-attack.md), [Psy Rating](../talents/psy-rating.md) (6), [Swift Attack](../talents/swift-attack.md)
 

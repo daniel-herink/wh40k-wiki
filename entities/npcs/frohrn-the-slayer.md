@@ -30,7 +30,7 @@ sources:
 
 **Armour:** 3 on all locations, total defence 7
 
-**Skills:** Acrobatics (Ag) +10, Athletics (S) +10, Charm (Fel), Command (Fel) +20, Dodge (Ag) +20, Intimidate (S) +20, Survival (Per) +20
+**Skills:** [Acrobatics](../skills/acrobatics-skill.md) (Ag) +10, [Athletics](../skills/athletics-skill.md) (S) +10, [Charm](../skills/charm-skill.md) (Fel), [Command](../skills/command-skill.md) (Fel) +20, [Dodge](../skills/dodge-skill.md) (Ag) +20, [Intimidate](../skills/intimidate-skill.md) (S) +20, [Survival](../skills/survival-skill.md) (Per) +20
 
 **Talents:** [Combat Master](../talents/combat-master.md), [Iron Jaw](../talents/iron-jaw.md), [Swift Attack](../talents/swift-attack.md), [Take Down](../talents/takedown.md)
 

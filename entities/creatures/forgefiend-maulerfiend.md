@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 12
 
-**Skills:** Awareness
+**Skills:** [Awareness](../skills/awareness-skill.md)
 
 **Talents:** [Ambidextrous](../talents/ambidextrous.md), [Independent Targeting](../talents/independent-targeting.md), [Two-Weapon Wielder](../talents/two-weapon-wielder.md) (Melee, Ranged)
 

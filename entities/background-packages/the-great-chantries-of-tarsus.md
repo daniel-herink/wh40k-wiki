@@ -3,7 +3,7 @@ title: "The Great Chantries of Tarsus"
 slug: the-great-chantries-of-tarsus
 type: background-package
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dh1]
 tags: [background-package, line-dh1]
 sources:
@@ -24,7 +24,7 @@ Dark Heresy [background package](background-packages.md), chosen at character cr
 
 **Characteristics:** Increase Intelligence and Fellowship Characteristics by +5. Reduce Weapon Skill, Ballistic Skill and Strength Characteristics all by –5.
 
-**Skills:** You begin play with Charm (Fel), Common Lore (Ecclesiarchy) (Int), Scrutiny (Per) and Speak Language (High Gothic) (Int).
+**Skills:** You begin play with [Charm](../skills/charm-skill.md) (Fel), [Common Lore](../skills/common-lore-skill.md) (Ecclesiarchy) (Int), [Scrutiny](../skills/scrutiny-skill.md) (Per) and Speak Language (High Gothic) (Int).
 
 **Talents:** You start the game with [Peer](../talents/peer.md) (Ecclesiarchy).
 

@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 6
 
-**Skills:** Awareness (Per)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per)
 
 **Talents:** [Hard Target](../talents/hard-target.md), [Jaded](../talents/jaded.md), [Sprint](../talents/sprint.md)
 

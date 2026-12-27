@@ -36,4 +36,4 @@ Stealth battlesuits are equipped with integral stealth field generators that gra
 
 ### Stealth
 
-An Explorer wearing an XV25 Stealth battlesuit suffers no penalty to Concealment Tests from his Size Trait. Additionally, he scores an additional two Degree of Success on successful Concealment, Dodge, Shadowing, and Stealth Tests thanks to the armour’s chameleonic properties.
+An Explorer wearing an XV25 Stealth battlesuit suffers no penalty to [Concealment](../skills/concealment-skill.md) Tests from his Size Trait. Additionally, he scores an additional two Degree of Success on successful Concealment, [Dodge](../skills/dodge-skill.md), [Shadowing](../skills/shadowing-skill.md), and [Stealth](../skills/stealth-skill.md) Tests thanks to the armour’s chameleonic properties.

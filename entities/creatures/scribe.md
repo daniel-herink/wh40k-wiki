@@ -36,7 +36,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Wounds:** 10
 
-**Skills:** Awareness (Per), Common Lore (Imperium) (Int), Literacy (Int) +10, Speak Language (High Gothic, Low Gothic) (Int), Trade (any one)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Common Lore](../skills/common-lore-skill.md) (Imperium) (Int), [Literacy](../skills/literacy-skill.md) (Int) +10, [Speak Language](../skills/speak-language-skill.md) (High Gothic, Low Gothic) (Int), [Trade](../skills/trade-skill.md) (any one)
 
 **Talents:** None
 
@@ -77,7 +77,7 @@ _Source: DH1 Core Rulebook, p. 344_
 | Armour | — | 1 | 1 | 1 | 1 | 1 |
 | Total defence | 2 | 3 | 3 | 3 | 3 | 3 |
 
-**Skills:** Scholastic Lore (any one)
+**Skills:** [Scholastic Lore](../skills/scholastic-lore-skill.md) (any one)
 
 **Gear:** Ink-stained heavy robes, autoquill, writing kit, dataslates
 

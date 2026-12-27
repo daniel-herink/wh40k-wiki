@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 10
 
-**Skills:** Awareness (Per), Demolition (Int), Pistol Training (SP)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Demolition](../skills/demolition-skill.md) (Int), Pistol Training (SP)
 
 **Talents:** None
 

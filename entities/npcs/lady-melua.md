@@ -25,7 +25,7 @@ sources:
 
 **Wounds:** 12
 
-**Skills:** Awareness (Per), Barter (Fel) +10, Charm (Fel) +20, Command (Fel), Common Lore (Imperium) (Int) +10, Deceive (Fel), Evaluate (Int) +10, Literacy (Int) +10, Logic (Int), Speak Language (High Gothic, Low Gothic) (Int) +10, Tech Use (Int), Wrangling (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Barter](../skills/barter-skill.md) (Fel) +10, [Charm](../skills/charm-skill.md) (Fel) +20, [Command](../skills/command-skill.md) (Fel), [Common Lore](../skills/common-lore-skill.md) (Imperium) (Int) +10, [Deceive](../skills/deceive-skill.md) (Fel), [Evaluate](../skills/evaluate-skill.md) (Int) +10, [Literacy](../skills/literacy-skill.md) (Int) +10, [Logic](../skills/logic-skill.md) (Int), [Speak Language](../skills/speak-language-skill.md) (High Gothic, Low Gothic) (Int) +10, [Tech Use](../skills/tech-use-skill.md) (Int), [Wrangling](../skills/wrangling-skill.md) (Int)
 
 **Talents:** [Exotic Weapon Training](../talents/exotic-weapon-training.md) (Digi-weapon, Needle Pistol), [Melee Weapon Training](../talents/melee-weapon-training.md) (Primitive), [Pistol Training](../talents/pistol-training.md) (Las, SP)
 

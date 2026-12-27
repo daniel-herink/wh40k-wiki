@@ -31,7 +31,7 @@ _Source: RT Into the Storm, p. 112 (described under ““A Bsolution” Sniper 
 
 ### Only War
 
-Less advanced than the needle rifles prized by Ratlings, the sniper rifle is none-the-less effective against lightly armoured targets. Complete with tripod brace, silencer, and telescopic sight, in the hands of a skilled marksman it can easily turn the tide of a battle. The integral noise baffles built into the rifle make it very quiet. Any attempts to detect the sound of a shot fired by this weapon require a Hard (–20) Awareness Test. Sniper rifles can be loaded with unusual ammo.
+Less advanced than the needle rifles prized by Ratlings, the sniper rifle is none-the-less effective against lightly armoured targets. Complete with tripod brace, silencer, and telescopic sight, in the hands of a skilled marksman it can easily turn the tide of a battle. The integral noise baffles built into the rifle make it very quiet. Any attempts to detect the sound of a shot fired by this weapon require a Hard (–20) [Awareness](../skills/awareness-skill.md) Test. Sniper rifles can be loaded with unusual ammo.
 
 _Source: OW Core Rulebook, p. 178_
 

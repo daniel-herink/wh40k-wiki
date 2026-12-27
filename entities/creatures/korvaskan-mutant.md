@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 3
 
-**Skills:** Acrobatics, Awareness +10, Dodge +10, Psyniscience, Stealth
+**Skills:** [Acrobatics](../skills/acrobatics-skill.md), [Awareness](../skills/awareness-skill.md) +10, [Dodge](../skills/dodge-skill.md) +10, [Psyniscience](../skills/psyniscience-skill.md), [Stealth](../skills/stealth-skill.md)
 
 **Talents:** [Ambidextrous](../talents/ambidextrous.md), [Frenzy](../talents/frenzy.md), [Hard Target](../talents/hard-target.md), [Swift Attack](../talents/swift-attack.md), [Two-Weapon Wielder](../talents/two-weapon-wielder.md) (Melee), Psy Rating 3 and 1 Random Psychic Power (Korvaskan Mutant Leaders only)
 

@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 5
 
-**Skills:** Forbidden Lore (Daemonology, Heresy) (Int), Intimidate (S), Parry (WS), Survival (Int)
+**Skills:** [Forbidden Lore](../skills/forbidden-lore-skill.md) (Daemonology, Heresy) (Int), [Intimidate](../skills/intimidate-skill.md) (S), [Parry](../skills/parry-skill.md) (WS), [Survival](../skills/survival-skill.md) (Int)
 
 **Talents:** [Berserk Charge](../talents/berserk-charge.md), [Frenzy](../talents/frenzy.md)
 

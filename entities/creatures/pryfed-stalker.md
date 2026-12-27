@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 5
 
-**Skills:** Acrobatics (S) +10, Awareness (Per)
+**Skills:** [Acrobatics](../skills/acrobatics-skill.md) (S) +10, [Awareness](../skills/awareness-skill.md) (Per)
 
 **Talents:** [Catfall](../talents/catfall.md), [Resistance](../talents/resistance.md) (Poisons)
 

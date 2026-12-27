@@ -30,7 +30,7 @@ sources:
 
 **Total TB:** 4
 
-**Skills:** Awareness (Per), Common Lore (Screaming Vortex), Dodge (Ag), Intimidate (S), Speak Language (Low Gothic) (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Common Lore](../skills/common-lore-skill.md) (Screaming Vortex), [Dodge](../skills/dodge-skill.md) (Ag), [Intimidate](../skills/intimidate-skill.md) (S), [Speak Language](../skills/speak-language-skill.md) (Low Gothic) (Int)
 
 **Talents:** [Die Hard](../talents/die-hard.md), [Exotic Weapon Training](../talents/exotic-weapon-training.md) (Lightning Caster), [Resistance](../talents/resistance.md) (Fear), [Weapon Training](../talents/weapon-training.md) (Chain, Las, Primary, Shock)
 

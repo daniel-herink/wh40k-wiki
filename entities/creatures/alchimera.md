@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 5
 
-**Skills:** Athletics (S), Awareness (Per), Parry (WS)
+**Skills:** [Athletics](../skills/athletics-skill.md) (S), [Awareness](../skills/awareness-skill.md) (Per), [Parry](../skills/parry-skill.md) (WS)
 
 **Talents:** [Ambidextrous](../talents/ambidextrous.md), [Autosanguine](../talents/autosanguine.md), [Berserk Charge](../talents/berserk-charge.md), [Blade Dancer](../talents/blade-dancer.md), [Combat Master](../talents/combat-master.md), [Furious Assault](../talents/furious-assault.md), [Mimic](../talents/mimic.md), [Prosanguine](../talents/prosanguine.md), [Swift Attack](../talents/swift-attack.md), [Two-Weapon Wielder](../talents/two-weapon-wielder.md) (Melee), Unnatural Vigour
 

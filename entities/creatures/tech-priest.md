@@ -36,7 +36,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Wounds:** 12
 
-**Skills:** Awareness (Per), Chem-Use (Int), Common Lore (Adeptus Mechanicus) (Int), Drive (Ground Vehicle) (Ag), Forbidden Lore (Adeptus Mechanicus) (Int), Logic (Int) +10, Speak Language (Low Gothic, Techna-Lingua) (Int), Tech-Use (Int) +10
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Chem-Use](../skills/chem-use-skill.md) (Int), [Common Lore](../skills/common-lore-skill.md) (Adeptus Mechanicus) (Int), [Drive](../skills/drive-skill.md) (Ground Vehicle) (Ag), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Adeptus Mechanicus) (Int), [Logic](../skills/logic-skill.md) (Int) +10, [Speak Language](../skills/speak-language-skill.md) (Low Gothic, Techna-Lingua) (Int), [Tech-Use](../skills/tech-use-skill.md) (Int) +10
 
 **Talents:** [Binary Chatter](../talents/binary-chatter.md), [Chem Geld](../talents/chem-geld.md), [Electrical Succour](../talents/electrical-succour.md), [Energy Cache](../talents/energy-cache.md), [Gun Blessing](../talents/gun-blessing.md), Luminem Charge, [Meditation](../talents/meditation.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Chain, Power, Primitive), [Pistol Training](../talents/pistol-training.md) (Bolt, Las, Plasma, SP), Mechadentrite Use
 
@@ -78,7 +78,7 @@ _Source: DW The Jericho Reach, p. 237_
 | Armour | — | 1 | 1 | 1 | 1 | 1 |
 | Total defence | 8 | 9 | 9 | 9 | 9 | 9 |
 
-**Skills:** Awareness (Per), Common Lore (Adeptus Mechanicus) (Int) +10, Logic (Int) +10, Tech-Use (Int) +20
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Common Lore](../skills/common-lore-skill.md) (Adeptus Mechanicus) (Int) +10, [Logic](../skills/logic-skill.md) (Int) +10, [Tech-Use](../skills/tech-use-skill.md) (Int) +20
 
 **Talents:** [Luminen Shock](../talents/luminen-shock.md), [Mechadendrite Use](../talents/mechadendrite-use.md) (Utility), [Prosanguine](../talents/prosanguine.md), [Weapon-Tech](../talents/weapon-tech.md)
 
@@ -95,7 +95,7 @@ _Source: DW The Jericho Reach, p. 237_
 
 #### Special rules
 
-**Binaric Screech:** The character releases a deafening screech in the mysterious language of the Mechanicum that causes technology to shut down or malfunction. The Tech-Priest chooses a point in line of sight within 30 metres, and as a Half Action makes an Ordinary (+10) Tech-Use test. If he succeeds on this test, a Haywire Field is created, centred at that point with a radius equal to the character’s Intelligence bonus in metres, as if the location had been struck by a weapon with the [Haywire](../qualities/haywire-quality.md) quality (see page 147).
+**Binaric Screech:** The character releases a deafening screech in the mysterious language of the Mechanicum that causes technology to shut down or malfunction. The Tech-Priest chooses a point in line of sight within 30 metres, and as a Half Action makes an Ordinary (+10) [Tech-Use](../skills/tech-use-skill.md) test. If he succeeds on this test, a Haywire Field is created, centred at that point with a radius equal to the character’s Intelligence bonus in metres, as if the location had been struck by a weapon with the [Haywire](../qualities/haywire-quality.md) quality (see page 147).
 
 _Source: DH2 Core Rulebook, p. 397_
 

@@ -33,7 +33,7 @@ sources:
 | Armour | — | 3 | 3 | 3 | — | — |
 | Total defence | 6 | 9 | 9 | 9 | 6 | 6 |
 
-**Skills:** Athletics (S) +20, Survival (Per) +10
+**Skills:** [Athletics](../skills/athletics-skill.md) (S) +20, [Survival](../skills/survival-skill.md) (Per) +10
 
 **Talents:** [Crushing Blow](../talents/crushing-blow.md), [Iron Jaw](../talents/iron-jaw.md)
 

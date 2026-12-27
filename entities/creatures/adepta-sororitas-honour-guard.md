@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 15
 
-**Skills:** Awareness (Per), Climb (S), Common Lore (Imperium, Imperial Creed, War) (Int), Interrogation (WP), Intimidate (S), Literacy (Int), Medicae (Int), Performer (singer) (Fel), Speak Language (Low Gothic, High Gothic) (Int), Search (Per), Scrutiny (Per)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Climb](../skills/climb-skill.md) (S), [Common Lore](../skills/common-lore-skill.md) (Imperium, Imperial Creed, War) (Int), [Interrogation](../skills/interrogation-skill.md) (WP), [Intimidate](../skills/intimidate-skill.md) (S), [Literacy](../skills/literacy-skill.md) (Int), [Medicae](../skills/medicae-skill.md) (Int), [Performer](../skills/performer-skill.md) (singer) (Fel), [Speak Language](../skills/speak-language-skill.md) (Low Gothic, High Gothic) (Int), [Search](../skills/search-skill.md) (Per), [Scrutiny](../skills/scrutiny-skill.md) (Per)
 
 **Talents:** [Basic Weapon Training](../talents/basic-weapon-training.md) (Bolt, Las, SP), [Melee Weapon Training](../talents/melee-weapon-training.md) (Primitive, Chain, Shock), [Nerves of Steel](../talents/nerves-of-steel.md), [Pistol Training](../talents/pistol-training.md) (Bolt, Las, SP), [Resistance](../talents/resistance.md) (Fear), [Unshakeable Faith](../talents/unshakeable-faith.md)
 

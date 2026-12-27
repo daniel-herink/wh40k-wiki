@@ -3,7 +3,7 @@ title: "Psycholocation"
 slug: psycholocation
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt]
 tags: [psychic-power, divination, line-rt]
 sources:
@@ -28,7 +28,7 @@ Discipline: [Divination](../psychic-disciplines/divination.md)
 
 ### Rogue Trader
 
-By succeeding at a Psyniscience Test, the psyker can locate and track down a single object or person in his immediate vicinity. The psyker can find anything, but there must be some degree of familiarity. Touching a lock and trying to find the key to that lock is fine, but just thinking “I want a key” without a corresponding lock will not work. In the same vein, the psyker must have seen the person he wants to find—either directly or through some image, painting, etc.—or have the target’s true name. Once the psyker has chosen a target, he makes a Psyniscience Test modified by the following factors:
+By succeeding at a [Psyniscience](../skills/psyniscience-skill.md) Test, the psyker can locate and track down a single object or person in his immediate vicinity. The psyker can find anything, but there must be some degree of familiarity. Touching a lock and trying to find the key to that lock is fine, but just thinking “I want a key” without a corresponding lock will not work. In the same vein, the psyker must have seen the person he wants to find—either directly or through some image, painting, etc.—or have the target’s true name. Once the psyker has chosen a target, he makes a Psyniscience Test modified by the following factors:
 
 - Intimately familiar with target (Knows subject well, or has an item that has been with the subject for a long time): +10
 - Has a portion of the subject (Fragment from the item, lock of hair from a person): +5
@@ -36,7 +36,7 @@ By succeeding at a Psyniscience Test, the psyker can locate and track down a sin
 - Subject is within 50m x Psy Rating: +5
 - Subject is over 2 km away: –20
 
-If the psyker passes the Psyniscience Test, and the subject is within range, the psyker receives a rough idea of where the subject is located, based on how many degrees of success he has scored.
+If the psyker passes the [Psyniscience](../skills/psyniscience-skill.md) Test, and the subject is within range, the psyker receives a rough idea of where the subject is located, based on how many degrees of success he has scored.
 
 **Table 6–13: Psycholocation**
 

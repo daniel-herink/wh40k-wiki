@@ -26,7 +26,7 @@ sources:
 
 **Armour:** Heavy Carapace (6 All)
 
-**Skills:** Awareness (Per), Lore: Common (Tech, War) (Int) +10, Dodge (Ag), Intimidate (WP) +20, Logic (Int), Lore: Scholastic (Tactica Imperialis) +10, Scrutiny (Per) +10, Tech-Use (Int) +20
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Lore: Common](../skills/common-lore-skill.md) (Tech, War) (Int) +10, [Dodge](../skills/dodge-skill.md) (Ag), [Intimidate](../skills/intimidate-skill.md) (WP) +20, [Logic](../skills/logic-skill.md) (Int), [Lore: Scholastic](../skills/scholastic-lore-skill.md) (Tactica Imperialis) +10, [Scrutiny](../skills/scrutiny-skill.md) (Per) +10, [Tech-Use](../skills/tech-use-skill.md) (Int) +20
 
 **Talents:** [Ambidextrous](../talents/ambidextrous.md), [Blind Fighting](../talents/blind-fighting.md), [Combat Master](../talents/combat-master.md), [Crack Shot](../talents/crack-shot.md), [Crippling Strike](../talents/crippling-strike.md), [Die Hard](../talents/die-hard.md), [Disturbing Voice](../talents/disturbing-voice.md), [Double Team](../talents/double-team.md), [Fearless](../talents/fearless.md), [Hip Shooting](../talents/hip-shooting.md), [Iron Jaw](../talents/iron-jaw.md), [Nerves of Steel](../talents/nerves-of-steel.md), [Orthoproxy](../talents/orthoproxy.md), [Prosanguine](../talents/prosanguine.md), [Quick Draw](../talents/quick-draw.md), [Rapid Reload](../talents/rapid-reload.md), [Resistance](../talents/resistance.md) (Psychic Powers), [Sprint](../talents/sprint.md), [Street Fighting](../talents/street-fighting.md), [Strong Minded](../talents/strong-minded.md), [Technical Knock](../talents/technical-knock.md), [Weapon-Tech](../talents/weapon-tech.md)
 

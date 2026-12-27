@@ -3,7 +3,7 @@ title: "Canoptek Locust"
 slug: canoptek-locust
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [creature, necrons, line-bc]
 sources:
@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 2
 
-**Skills:** Tech-Use (Int) +30
+**Skills:** [Tech-Use](../skills/tech-use-skill.md) (Int) +30
 
 **Talents:** [Swift Attack](../talents/swift-attack.md)
 

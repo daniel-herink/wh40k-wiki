@@ -25,7 +25,7 @@ sources:
 
 **Wounds:** 13
 
-**Skills:** Awareness (Per) +10, Command (Fel) +10, Common Lore (Machine Cult, War) (Int) +10, Common Lore (Imperium) (Int), Dodge (Ag), Drive (Walker) (Ag) +10, Forbidden Lore (Adeptus Mechanicus) (Int), Literacy (Int), Navigation (Int) +10, Scholastic Lore (Legend) (Int), Scholastic Lore (Tactica Imperialis) +10, Scrutiny (Per) +10, Tech-Use (Int) +10
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +10, [Command](../skills/command-skill.md) (Fel) +10, [Common Lore](../skills/common-lore-skill.md) (Machine Cult, War) (Int) +10, [Common Lore](../skills/common-lore-skill.md) (Imperium) (Int), [Dodge](../skills/dodge-skill.md) (Ag), [Drive](../skills/drive-skill.md) (Walker) (Ag) +10, [Forbidden Lore](../skills/forbidden-lore-skill.md) (Adeptus Mechanicus) (Int), [Literacy](../skills/literacy-skill.md) (Int), [Navigation](../skills/navigation-skill.md) (Int) +10, [Scholastic Lore](../skills/scholastic-lore-skill.md) (Legend) (Int), [Scholastic Lore](../skills/scholastic-lore-skill.md) (Tactica Imperialis) +10, [Scrutiny](../skills/scrutiny-skill.md) (Per) +10, [Tech-Use](../skills/tech-use-skill.md) (Int) +10
 
 **Talents:** [Die Hard](../talents/die-hard.md), [Foresight](../talents/foresight.md), [Heightened Senses](../talents/heightened-senses.md) (Sight), [Nerves of Steel](../talents/nerves-of-steel.md), [Technical Knock](../talents/technical-knock.md), [Unshakeable Faith](../talents/unshakeable-faith.md)
 

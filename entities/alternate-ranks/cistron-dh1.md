@@ -3,7 +3,7 @@ title: "Cistron (DH1)"
 slug: cistron-dh1
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dh1]
 tags: [elite-advance, line-dh1]
 sources:
@@ -39,22 +39,22 @@ While this shadowy world of intrigue and espionage is dangerous, there are thing
 
 ## Effects
 
-Skills and Talents: The character gains either the Nerves of Steel or Talented (Any Skill) Talent, as well as the Forbidden Lore (Adeptus Mechanicus), and the Secret Tongue (Tech) Skills. Additionally, the character now uses TABLE 2–9 TECH–PRIEST CHARACTERISTIC ADVANCES on page 89 of the DARK HERESY Core Rulebook. The character also has the ability to spend xp on the Cistron Advances shown in Table 2–3: Cistron Advances. Insanity Points: For each Advance purchase taken from the Cistron Advances chart, the character gains 1d5 Insanity Points, as the psyche of the character battles between the two minds lodged within it. Hunted: The character must take Hatred (Adeptus Mechanicus) or Hatred (Other Organisation) depending on how the character proceeds with this new knowledge. Is the Mechanicus hunting the character for betraying them, or is some other Imperial organisation, such as the Adeptus Ministorum or the Navis Noblite, hunting the Cistron for spying on them? Easy to Control: The Cistron’s mind has been realigned to make him more susceptible to reprogramming, so he suffers a –10 Penalty on Willpower Tests to resist mind control or interrogation.
+Skills and Talents: The character gains either the Nerves of Steel or Talented (Any Skill) Talent, as well as the Forbidden Lore (Adeptus Mechanicus), and the [Secret Tongue](../skills/secret-tongue-skill.md) (Tech) Skills. Additionally, the character now uses TABLE 2–9 TECH–PRIEST CHARACTERISTIC ADVANCES on page 89 of the DARK HERESY Core Rulebook. The character also has the ability to spend xp on the Cistron Advances shown in Table 2–3: Cistron Advances. Insanity Points: For each Advance purchase taken from the Cistron Advances chart, the character gains 1d5 Insanity Points, as the psyche of the character battles between the two minds lodged within it. Hunted: The character must take Hatred (Adeptus Mechanicus) or Hatred (Other Organisation) depending on how the character proceeds with this new knowledge. Is the Mechanicus hunting the character for betraying them, or is some other Imperial organisation, such as the Adeptus Ministorum or the Navis Noblite, hunting the Cistron for spying on them? Easy to Control: The Cistron’s mind has been realigned to make him more susceptible to reprogramming, so he suffers a –10 Penalty on Willpower Tests to resist mind control or interrogation.
 
 ## Advances
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Concealment | 100 | Skill | — |
-| Contortionist | 100 | Skill | — |
-| Deceive | 100 | Skill | — |
-| Disguise | 100 | Skill | — |
-| Inquiry | 100 | Skill | — |
-| Logic | 100 | Skill | — |
-| Search | 100 | Skill | — |
-| Shadowing | 100 | Skill | — |
-| Silent Move | 100 | Skill | — |
-| Tech–Use | 100 | Skill | — |
+| [Concealment](../skills/concealment-skill.md) | 100 | Skill | — |
+| [Contortionist](../skills/contortionist-skill.md) | 100 | Skill | — |
+| [Deceive](../skills/deceive-skill.md) | 100 | Skill | — |
+| [Disguise](../skills/disguise-skill.md) | 100 | Skill | — |
+| [Inquiry](../skills/inquiry-skill.md) | 100 | Skill | — |
+| [Logic](../skills/logic-skill.md) | 100 | Skill | — |
+| [Search](../skills/search-skill.md) | 100 | Skill | — |
+| [Shadowing](../skills/shadowing-skill.md) | 100 | Skill | — |
+| [Silent Move](../skills/silent-move-skill.md) | 100 | Skill | — |
+| [Tech–Use](../skills/tech-use-skill.md) | 100 | Skill | — |
 | [Basic Weapon Training (choose one)](../talents/basic-weapon-training.md) | 100 | Talent | — |
 | [Melee Weapon Training (choose one)](../talents/melee-weapon-training.md) | 100 | Talent | — |
 | [Pistol Weapon Training (choose one)](../talents/pistol-weapon-training.md) | 100 | Talent | — |

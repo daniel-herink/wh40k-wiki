@@ -33,7 +33,7 @@ sources:
 | Armour | — | 4 | 4 | 4 | 4 | 4 |
 | Total defence | 3 | 7 | 7 | 7 | 7 | 7 |
 
-**Skills:** Charm (Fel) +10, Commerce (Int) +10, Common Lore (Port Aquila) (Int), Deceive (Fel) +10, Dodge (Ag), Inquiry (Fel), Parry (WS), Tech-Use (Int), Trade (Explorator, Prospector) (Int) +10
+**Skills:** [Charm](../skills/charm-skill.md) (Fel) +10, [Commerce](../skills/commerce-skill.md) (Int) +10, [Common Lore](../skills/common-lore-skill.md) (Port Aquila) (Int), [Deceive](../skills/deceive-skill.md) (Fel) +10, [Dodge](../skills/dodge-skill.md) (Ag), [Inquiry](../skills/inquiry-skill.md) (Fel), [Parry](../skills/parry-skill.md) (WS), [Tech-Use](../skills/tech-use-skill.md) (Int), [Trade](../skills/trade-skill.md) (Explorator, Prospector) (Int) +10
 
 **Talents:** [Enemy](../talents/enemy.md) (Smugglers), [Quick Draw](../talents/quick-draw.md)
 
@@ -46,7 +46,7 @@ sources:
 
 ### Special rules
 
-**At Home in the Rocks:** An Aquillan Miner counts as having 3 ranks in the Survival skill when he is tracking targets in space or on an asteroid.
+**At Home in the Rocks:** An Aquillan Miner counts as having 3 ranks in the [Survival](../skills/survival-skill.md) skill when he is tracking targets in space or on an asteroid.
 
 _Source: DH2 Enemies Within, p. 101_
 

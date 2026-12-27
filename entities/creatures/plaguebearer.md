@@ -47,7 +47,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Wounds:** 20
 
-**Skills:** Awareness (Per), Psyniscience (Per), Speak Language (any one) (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Psyniscience](../skills/psyniscience-skill.md) (Per), [Speak Language](../skills/speak-language-skill.md) (any one) (Int)
 
 **Talents:** None
 
@@ -90,7 +90,7 @@ _Source: DH1 Core Rulebook, p. 355_
 
 **Wounds:** 10
 
-**Skills:** Awareness (Per), Psyniscience (WP), Speak Language (any one) (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Psyniscience](../skills/psyniscience-skill.md) (WP), [Speak Language](../skills/speak-language-skill.md) (any one) (Int)
 
 **Traits:** [Daemonic](../traits/daemonic.md) (TB 6), [Dark-Sight](../traits/dark-sight.md), Daemonic Presence, [Fear](../traits/fear.md), [From Beyond](../traits/from-beyond.md), Infected Wounds, [Natural Weapons](../traits/natural-weapons.md) (Teeth or Claws), [Warp Instability](../traits/warp-instability.md)
 
@@ -140,7 +140,7 @@ _Source: DH1 Shattered Hope, p. 27_
 
 **Total TB:** 15
 
-**Skills:** Awareness (Per), Psyniscience (Per), Scholastic Lore (Numerology) (Int), Speak Language (any one)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Psyniscience](../skills/psyniscience-skill.md) (Per), [Scholastic Lore](../skills/scholastic-lore-skill.md) (Numerology) (Int), [Speak Language](../skills/speak-language-skill.md) (any one)
 
 **Talents:** [Crippling Strike](../talents/crippling-strike.md)
 
@@ -177,7 +177,7 @@ _Source: RT The Navis Primer, p. 142_
 
 **Wounds:** 30
 
-**Skills:** Awareness (Per), Psyniscience (Per), Scholastic Lore (Numerology) (Int), Speak Language (any one)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Psyniscience](../skills/psyniscience-skill.md) (Per), [Scholastic Lore](../skills/scholastic-lore-skill.md) (Numerology) (Int), [Speak Language](../skills/speak-language-skill.md) (any one)
 
 **Talents:** [Crippling Strike](../talents/crippling-strike.md), [Fearless](../talents/fearless.md)
 
@@ -222,7 +222,7 @@ _Source: DW Mark of the Xenos, p. 113_
 
 **Armour:** Plated Hide Butcher’s Apron (4 Body, 4 Legs)
 
-**Skills:** Awareness (Per), Psyniscience (Per)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Psyniscience](../skills/psyniscience-skill.md) (Per)
 
 **Talents:** [Blademaster](../talents/blademaster.md), [Counter Attack](../talents/counter-attack.md), [Crushing Blow](../talents/crushing-blow.md), [Precise Blow](../talents/precise-blow.md), [Sure Strike](../talents/sure-strike.md), [Swift Attack](../talents/swift-attack.md)
 
@@ -235,7 +235,7 @@ _Source: DW Mark of the Xenos, p. 113_
 
 #### Special rules
 
-**Infected Wounds:** Any injuries inflicted by a Plaguebearer, whether by blade or teeth, become immediately infected. These wounds take twice as long as normal to heal naturally, and a Battle-Brother with an infected wound suffers 1d5 Toughness Damage per day until the wounds are healed. Healing Plaguebearer infected wounds requires a Very Hard (–30) Medicae Test and access to a well-stocked medicae facility.
+**Infected Wounds:** Any injuries inflicted by a Plaguebearer, whether by blade or teeth, become immediately infected. These wounds take twice as long as normal to heal naturally, and a Battle-Brother with an infected wound suffers 1d5 Toughness Damage per day until the wounds are healed. Healing Plaguebearer infected wounds requires a Very Hard (–30) [Medicae](../skills/medicae-skill.md) Test and access to a well-stocked medicae facility.
 
 **Vomit:** As a Half Action, a Plaguebearer can vomit a thick, stinking, caustic ichor on any adjacent target with a successful Ballistic Skill Test. The vomit deals 1d10+10 points of Energy Damage.
 
@@ -263,7 +263,7 @@ _Source: DW Rising Tempest, p. 135_
 
 **Total TB:** 10
 
-**Skills:** Awareness (Per), Psyniscience (Per), Scholastic Lore (Numerology) (Int), Speak Language (any one) (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Psyniscience](../skills/psyniscience-skill.md) (Per), [Scholastic Lore](../skills/scholastic-lore-skill.md) (Numerology) (Int), [Speak Language](../skills/speak-language-skill.md) (any one) (Int)
 
 **Talents:** [Crippling Strike](../talents/crippling-strike.md)
 
@@ -315,7 +315,7 @@ _Source: BC Core Rulebook, p. 356–357_
 | Armour | 3 | 4 | 4 | 4 | 4 | 4 |
 | Total defence | 13 | 14 | 14 | 14 | 14 | 14 |
 
-**Skills:** Athletics (S) +30
+**Skills:** [Athletics](../skills/athletics-skill.md) (S) +30
 
 **Talents:** [Iron Jaw](../talents/iron-jaw.md), [True Grit](../talents/true-grit.md)
 

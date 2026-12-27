@@ -27,7 +27,7 @@ sources:
 
 **Mastered Skills:** Warp Lore Mastery.
 
-**Skills:** Awareness +20, Common Lore (Imperium, Underworld), Dodge +10, Forbidden Lore (Cults, Mutants, Psykers, Warp) +10, Intimidate +10 Search, Scrutiny
+**Skills:** [Awareness](../skills/awareness-skill.md) +20, [Common Lore](../skills/common-lore-skill.md) (Imperium, Underworld), [Dodge](../skills/dodge-skill.md) +10, [Forbidden Lore](../skills/forbidden-lore-skill.md) (Cults, Mutants, Psykers, Warp) +10, [Intimidate](../skills/intimidate-skill.md) +10 Search, [Scrutiny](../skills/scrutiny-skill.md)
 
 **Paragon Talents:** Heightened Reactions, Melee Weapon Expertise, Mental Aegis, Pistol Expertise.
 

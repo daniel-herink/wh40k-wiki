@@ -3,7 +3,7 @@ title: "Magna-Louse"
 slug: magna-louse
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [creature, beasts-and-monsters, line-bc]
 sources:
@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 8
 
-**Skills:** Acrobatics (Ag), Awareness (Per), Dodge (Ag) +10, Parry (WS), Survival (Per)
+**Skills:** [Acrobatics](../skills/acrobatics-skill.md) (Ag), [Awareness](../skills/awareness-skill.md) (Per), [Dodge](../skills/dodge-skill.md) (Ag) +10, [Parry](../skills/parry-skill.md) (WS), [Survival](../skills/survival-skill.md) (Per)
 
 **Talents:** [Ambidextrous](../talents/ambidextrous.md), [Berserk Charge](../talents/berserk-charge.md), [Blind Fighting](../talents/blind-fighting.md), [Catfall](../talents/catfall.md), [Combat Master](../talents/combat-master.md), [Hard Target](../talents/hard-target.md), [Heightened Senses](../talents/heightened-senses.md) (Smell), [Leap Up](../talents/leap-up.md)
 

@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 10
 
-**Skills:** Awareness (Per), Common Lore (Imperium) (Int), Speak Language (Low Gothic) (Int), Survival (Int), Trade (Any One) (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Common Lore](../skills/common-lore-skill.md) (Imperium) (Int), [Speak Language](../skills/speak-language-skill.md) (Low Gothic) (Int), [Survival](../skills/survival-skill.md) (Int), [Trade](../skills/trade-skill.md) (Any One) (Int)
 
 **Talents:** [Fearless](../talents/fearless.md), [Frenzy](../talents/frenzy.md), [Insanely Faithful](../talents/insanely-faithful.md)
 

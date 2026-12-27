@@ -41,7 +41,7 @@ When you take up the path of the Crusader, you automatically gain the Shield Aga
 
 Part of a Crusader’s role is to protect his Inquisitor—with his life if need be. This can entail interposing himself between his master and danger or taking damage so that his lord may escape unscathed. During combat, a Crusader may perform the following abilities if he is no more than 4 metres from his Inquisitor’s side:
 
-- The Crusader may make a Parry test as a Reaction to block an attack made against the Inquisitor.
+- The Crusader may make a [Parry](../skills/parry-skill.md) test as a Reaction to block an attack made against the Inquisitor.
 - Sacrificing his next turn, the Crusader may take all of the damage from one hit just suffered by his Inquisitor.
 
 ### Choose One…
@@ -91,7 +91,7 @@ Rank 9, 13,000–16,999 xp.
 | [Sound Constitution (x3)](../talents/sound-constitution.md) | 500 | Talent | — |
 | [Guardian](../talents/guardian.md) | 500 | Talent | Ag 40 |
 | [Unarmed Warrior](../talents/unarmed-warrior.md) | 500 | Talent | Ag 40 |
-| Secret Tongue (Throne Agent) | 500 | Skill | — |
+| [Secret Tongue](../skills/secret-tongue-skill.md) (Throne Agent) | 500 | Skill | — |
 | [Peer (Ecclesiarchy)](../talents/peer.md) | 500 | Influence Talent | Fel 30 |
 | [Peer (Feral Worlders)](../talents/peer.md) | 700 | Influence Talent | Fel 30 |
 | [Peer (Inquisition)](../talents/peer.md) | 500 | Influence Talent | Fel 30 |

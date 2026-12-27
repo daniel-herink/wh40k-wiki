@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 15
 
-**Skills:** Awareness (Per) +10, Command +10 (Fel), Common Lore (Imperium) (Imperial Guard) (War) (Int), Interrogation (WP), Intimidate (Str), Speak Language (Low Gothic) (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +10, [Command](../skills/command-skill.md) +10 (Fel), [Common Lore](../skills/common-lore-skill.md) (Imperium) (Imperial Guard) (War) (Int), [Interrogation](../skills/interrogation-skill.md) (WP), [Intimidate](../skills/intimidate-skill.md) (Str), [Speak Language](../skills/speak-language-skill.md) (Low Gothic) (Int)
 
 **Talents:** [Basic Weapon Training](../talents/basic-weapon-training.md) (Las, SP), [Disarm](../talents/disarm.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Primitive), [Peer](../talents/peer.md) (Workers) (Military), [Pistol Training](../talents/pistol-training.md) (Las, SP), [Takedown](../talents/takedown.md), [Unarmed Warrior](../talents/unarmed-warrior.md), [Unarmed Master](../talents/unarmed-master.md)
 

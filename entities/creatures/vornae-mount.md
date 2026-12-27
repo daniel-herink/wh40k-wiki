@@ -33,7 +33,7 @@ sources:
 | Armour | 2 | 2 | 2 | 2 | — | — |
 | Total defence | 6 | 6 | 6 | 6 | 4 | 4 |
 
-**Skills:** Acrobatics (Ag) Awareness (Per) +10, Dodge (Ag)
+**Skills:** [Acrobatics](../skills/acrobatics-skill.md) (Ag) Awareness (Per) +10, [Dodge](../skills/dodge-skill.md) (Ag)
 
 **Talents:** [Step Aside](../talents/step-aside.md), [Takedown](../talents/takedown.md)
 

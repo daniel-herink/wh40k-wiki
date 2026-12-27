@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 15
 
-**Skills:** Awareness (Per), Climb (S), Deceive (Fel), Dodge (Ag), Silent Move (Ag)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Climb](../skills/climb-skill.md) (S), [Deceive](../skills/deceive-skill.md) (Fel), [Dodge](../skills/dodge-skill.md) (Ag), [Silent Move](../skills/silent-move-skill.md) (Ag)
 
 **Talents:** [Berserk Charge](../talents/berserk-charge.md), [Die Hard](../talents/die-hard.md), [Frenzy](../talents/frenzy.md), [Furious Assault](../talents/furious-assault.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Primitive)
 

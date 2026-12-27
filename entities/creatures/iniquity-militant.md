@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 13
 
-**Skills:** Awareness (Per), Climb (S), Command (Fel), Demolition (Int), Dodge (Ag), Drive (Ground Vehicle, Skimmer/Hover, Walker) (Ag), Inquiry (Fel), Interrogation (Fel), Intimidate (S), Scrutiny (Per), Search (Per), Security (Ag), Shadowing (Ag), Survival (Int), Tech-Use (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Climb](../skills/climb-skill.md) (S), [Command](../skills/command-skill.md) (Fel), [Demolition](../skills/demolition-skill.md) (Int), [Dodge](../skills/dodge-skill.md) (Ag), [Drive](../skills/drive-skill.md) (Ground Vehicle, Skimmer/Hover, Walker) (Ag), [Inquiry](../skills/inquiry-skill.md) (Fel), [Interrogation](../skills/interrogation-skill.md) (Fel), [Intimidate](../skills/intimidate-skill.md) (S), [Scrutiny](../skills/scrutiny-skill.md) (Per), [Search](../skills/search-skill.md) (Per), [Security](../skills/security-skill.md) (Ag), [Shadowing](../skills/shadowing-skill.md) (Ag), [Survival](../skills/survival-skill.md) (Int), [Tech-Use](../skills/tech-use-skill.md) (Int)
 
 **Talents:** [Basic Weapon Training](../talents/basic-weapon-training.md) (Universal), [Bulging Biceps](../talents/bulging-biceps.md), [Combat Master](../talents/combat-master.md), [Pistol Weapon Training](../talents/pistol-weapon-training.md) (Universal), [Melee Weapon Training](../talents/melee-weapon-training.md) (Universal)
 

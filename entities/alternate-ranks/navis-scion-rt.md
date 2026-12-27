@@ -3,7 +3,7 @@ title: "Navis Scion (RT)"
 slug: navis-scion-rt
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [rt]
 tags: [alternate-rank, line-rt]
 sources:
@@ -57,21 +57,21 @@ Careers: [Navigator](../careers/navigator-rt.md).
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Barter | 100 | Skill | — |
-| Ciphers (Nobilite Family) | 100 | Skill | — |
-| Carouse | 100 | Skill | — |
-| Performer (Storyteller) | 100 | Skill | — |
-| Scholastic Lore (Heraldry) | 100 | Skill | — |
-| Scholastic Lore (Navis Nobility) | 100 | Skill | — |
-| Carouse +10 | 200 | Skill | Carouse |
-| Charm | 200 | Skill | — |
-| Commerce | 200 | Skill | — |
-| Inquiry | 200 | Skill | — |
-| Speak Language (Trader’s Cant) | 200 | Skill | — |
-| Trade (Soothsayer) | 200 | Skill | — |
-| Disguise | 500 | Skill | — |
-| Charm +10 | 500 | Skill | Charm |
-| Commerce +10 | 500 | Skill | Commerce |
+| [Barter](../skills/barter-skill.md) | 100 | Skill | — |
+| [Ciphers](../skills/ciphers-skill.md) (Nobilite Family) | 100 | Skill | — |
+| [Carouse](../skills/carouse-skill.md) | 100 | Skill | — |
+| [Performer](../skills/performer-skill.md) (Storyteller) | 100 | Skill | — |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Heraldry) | 100 | Skill | — |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Navis Nobility) | 100 | Skill | — |
+| [Carouse](../skills/carouse-skill.md) +10 | 200 | Skill | Carouse |
+| [Charm](../skills/charm-skill.md) | 200 | Skill | — |
+| [Commerce](../skills/commerce-skill.md) | 200 | Skill | — |
+| [Inquiry](../skills/inquiry-skill.md) | 200 | Skill | — |
+| [Speak Language](../skills/speak-language-skill.md) (Trader’s Cant) | 200 | Skill | — |
+| [Trade](../skills/trade-skill.md) (Soothsayer) | 200 | Skill | — |
+| [Disguise](../skills/disguise-skill.md) | 500 | Skill | — |
+| [Charm](../skills/charm-skill.md) +10 | 500 | Skill | Charm |
+| [Commerce](../skills/commerce-skill.md) +10 | 500 | Skill | Commerce |
 | [Peer (Government)](../talents/peer.md) | 100 | Talent | Fel 30 |
 | [Peer (Nobility)](../talents/peer.md) | 100 | Talent | — |
 | [Decadence](../talents/decadence.md) | 500 | Talent | T 30 |

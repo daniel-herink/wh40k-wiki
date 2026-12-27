@@ -3,7 +3,7 @@ title: "Claustrophobic"
 slug: claustrophobic
 type: trait
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-26
 lines: [dh1, ow]
 tags: [trait, creature-trait, line-dh1, line-ow]
 sources:
@@ -27,7 +27,7 @@ aliases: ["But It Dark in Dere!"]
 
 ### Only War: But It Dark in Dere!
 
-Despite their fearsome and fearless nature, Ogryns are extremely claustrophobic. They will not enter caves, basements, ruins, infantry fighting vehicles like the Chimera, or even smaller than average buildings, of their own free will. Officers and Commissars can order them into such places, but suffer a –10 penalty to any Command Skill Tests to do so, and Ogryns suffer a –10 to all Skill Tests when so confined.
+Despite their fearsome and fearless nature, Ogryns are extremely claustrophobic. They will not enter caves, basements, ruins, infantry fighting vehicles like the Chimera, or even smaller than average buildings, of their own free will. Officers and Commissars can order them into such places, but suffer a –10 penalty to any [Command](../skills/command-skill.md) Skill Tests to do so, and Ogryns suffer a –10 to all Skill Tests when so confined.
 
 _Source: OW Core Rulebook, p. 92_
 
@@ -39,6 +39,6 @@ _Source: DH1 Something Other than Human, p. 2 (fan)_
 
 ### Dark Heresy (1st ed.) – Humanity's Shield (5-6-17) (fan)
 
-Despite their fearsome and fearless nature, Ogryns are extremely claustrophobic. They will not enter caves, basements, ruins, infantry fighting vehicles like the Chimera, or even smaller than average buildings, of their own free will. Commanding Officers can order them into such places, but suffer a –10 penalty to any Command Skill Tests to do so, and Ogryns suffer a –10 to all Tests when so confined.
+Despite their fearsome and fearless nature, Ogryns are extremely claustrophobic. They will not enter caves, basements, ruins, infantry fighting vehicles like the Chimera, or even smaller than average buildings, of their own free will. Commanding Officers can order them into such places, but suffer a –10 penalty to any [Command](../skills/command-skill.md) Skill Tests to do so, and Ogryns suffer a –10 to all Tests when so confined.
 
 _Source: DH1 Humanity's Shield (5-6-17), p. 24 (fan)_

@@ -3,7 +3,7 @@ title: "Void Born"
 slug: void-born
 type: home-world
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dh1, rt, ow, dh2]
 tags: [home-world, line-dh1, line-rt, line-ow, line-dh2]
 sources:
@@ -46,7 +46,7 @@ Dark Heresy background packages that require this home world: [Cold Guild Courie
 
 **Characteristics:** Strength 2d10+15, Willpower 2d10+25, all others 2d10+20 (p. 24).
 
-**Starting skills:** All void born can speak a language unique to their home vessel. Void born gain the Speak Language (Ship Dialect) skill.
+**Starting skills:** All void born can speak a language unique to their home vessel. Void born gain the [Speak Language](../skills/speak-language-skill.md) (Ship Dialect) skill.
 
 **Starting wounds:** 1d5+6 (p. 29).
 
@@ -124,7 +124,7 @@ _Source: DH1 Core Rulebook, p. 21–23_
 
 **Characteristic Modifiers:** –5 Strength, +5 Willpower
 
-**Starting Skills:** All void born can speak a language unique to their home vessel. Void born gain the Speak Language (Ship Dialect) Skill.
+**Starting Skills:** All void born can speak a language unique to their home vessel. Void born gain the [Speak Language](../skills/speak-language-skill.md) (Ship Dialect) Skill.
 
 **Starting Wounds:** Void born characters double their starting Toughness Bonus and add 1d5 to the result to determine their starting number of Wounds.
 
@@ -168,7 +168,7 @@ _Source: RT Core Rulebook, p. 19–20_
 
 **Characteristic Modifiers:** +3 to Willpower and +3 to either Agility or Perception
 
-**Starting Skills:** All void born characters start with Common Lore (Tech), Linguistics (Low Gothic), Navigate (Stellar), Operate (Aeronautica), and Tech-Use.
+**Starting Skills:** All void born characters start with [Common Lore](../skills/common-lore-skill.md) (Tech), [Linguistics](../skills/linguistics-skill.md) (Low Gothic), [Navigate](../skills/navigate-skill.md) (Stellar), [Operate](../skills/operate-skill.md) (Aeronautica), and [Tech-Use](../skills/tech-use-skill.md).
 
 **Wounds:** Void born characters begin play with –1 starting Wound.
 
@@ -262,7 +262,7 @@ The business of the Navy is war, both in the cold void of space between vessels,
 
 On a warship, orders are obeyed swiftly and to the letter or people die. The Naval bloodlines are used to bellowing orders and having them carried out, regardless of their actual status in life.
 
-**Effect:** You gain a +10 bonus on all Command Tests while aboard a star vessel. You also gain a +5 bonus on all Fellowship Tests made to interact with Void Born.
+**Effect:** You gain a +10 bonus on all [Command](../skills/command-skill.md) Tests while aboard a star vessel. You also gain a +5 bonus on all Fellowship Tests made to interact with Void Born.
 
 #### Background
 
@@ -318,7 +318,7 @@ _Source: DH1 The Radical's Handbook, p. 31–32_
 
 #### Forceful Negotiations
 
-A character from Port Aquila starts at rank 1 (Known) in the Commerce skill, and can use his Strength or Willpower characteristic instead of Intelligence when making Commerce tests.
+A character from Port Aquila starts at rank 1 (Known) in the [Commerce](../skills/commerce-skill.md) skill, and can use his Strength or Willpower characteristic instead of Intelligence when making Commerce tests.
 
 _Source: DH2 Enemies Within, p. 98_
 
@@ -338,6 +338,6 @@ _Source: DH2 Enemies Beyond, p. 96_
 
 #### Master of the Drunnels
 
-All those from the Oath Unspoken have become expert at the art of haggling and trading from time spent in the Drunnels or from working with their Rogue Trader Captain. A character from this vessel gains a +20 bonus to Opposed Commerce tests and tests for the Evaluate special use of the Commerce skill.
+All those from the Oath Unspoken have become expert at the art of haggling and trading from time spent in the Drunnels or from working with their Rogue Trader Captain. A character from this vessel gains a +20 bonus to Opposed [Commerce](../skills/commerce-skill.md) tests and tests for the Evaluate special use of the Commerce skill.
 
 _Source: DH2 Forgotten Gods, p. 58_

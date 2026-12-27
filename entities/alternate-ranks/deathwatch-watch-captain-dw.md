@@ -3,7 +3,7 @@ title: "Deathwatch Watch Captain (DW)"
 slug: deathwatch-watch-captain-dw
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dw]
 tags: [advanced-speciality, line-dw]
 sources:
@@ -43,7 +43,7 @@ Deathwatch Watch Captains gain a chainsword as standard issue wargear (see page 
 
 Space Marines are exceptional shock troops; highly trained and extremely organised. Much of this organisation, of course, falls to their commanders, like the Deathwatch Captains, who use their knowledge of warfare and their canny understanding of logistics to ensure that missions are completed swiftly and successfully. To reflect this elite command ability, Deathwatch Captain characters may make use of one the following abilities when in the role of the Kill-team Leader (see page 228 in the DEATHWATCH Rulebook). The player must choose which ability they wish to use during the preparation stage of the mission and it cannot be changed afterwards.
 
-- Improved Tactics—taking time to review data on the Killteam’s intended target, the Battle-Brother gains insight into the intentions of the enemy. The Battle-brother may re-roll a number of Tactics Tests up to his Intelligence Bonus during the course of the Mission. These Tactics Tests must be directly related to his Kill-team and their actions on the Battlefield. Furthermore, this ability allows all members of the Kill-team to automatically enter squad mode a number of times equal to the Watch Captain’s Intelligence Bonus during the Mission.
+- Improved Tactics—taking time to review data on the Killteam’s intended target, the Battle-Brother gains insight into the intentions of the enemy. The Battle-brother may re-roll a number of [Tactics](../skills/tactics-skill.md) Tests up to his Intelligence Bonus during the course of the Mission. These Tactics Tests must be directly related to his Kill-team and their actions on the Battlefield. Furthermore, this ability allows all members of the Kill-team to automatically enter squad mode a number of times equal to the Watch Captain’s Intelligence Bonus during the Mission.
 - Increased Resources—the Deathwatch Captain places a request for more resources for his Mission, stressing its vital importance with the higher echelons of command. The Battle-Brother gains and additional 1d10 x Intelligence Bonus in Requisition points for his Kill-team which he may choose to divide amongst his team as he sees fit.
 - Renown Boost—using his logistical savvy the Deathwatch Captain secures hard-to-find resources or rare equipment from the Chapter’s quartermasters. All members of the Kill-team, including the Deathwatch Captain, count as having a level of Renown one higher than normal for the duration of this Mission (i.e., a Battle-Brother with a Renown of Respected counts as Distinguished, etc).
 - Auxiliary Support—the Deathwatch Captain calls in additional units to help the Kill-team in their mission by hitting another nearby target or attacking the enemy in another location to ease pressure on the Battle-Brothers. This equates to 2d10 x the Deathwatch Captain’s Intelligence Bonus in Kill Markers which he can apply to any mission objective making it easier for the Kill-team to complete.
@@ -53,24 +53,24 @@ Space Marines are exceptional shock troops; highly trained and extremely organis
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Charm | 200 | Skill | — |
-| Command | 200 | Skill | — |
-| Command +10 | 200 | Skill | Command |
-| Command +20 | 200 | Skill | Command +10 |
-| Lore: Forbidden (Adeptus Astartes) | 400 | Skill | — |
-| Lore: Forbidden (Adeptus Astartes) +10 | 400 | Skill | Lore: Forbidden (Adeptus Astartes) |
-| Lore: Forbidden (Adeptus Astartes) +20 | 400 | Skill | Lore: Forbidden (Adeptus Astartes) +10 |
-| Lore: Forbidden (Inquisition) 400 | — | Skill | — |
-| Lore: Forbidden (Traitor Legions) | 400 | Skill | — |
-| Lore: Scholastic (Codex Astartes) | 400 | Skill | — |
-| Lore: Scholastic (Codex Astartes) +10 | 400 | Skill | Lore: Scholastic (Codex Astartes) |
-| Lore: Scholastic (Codex Astartes) +20 | 400 | Skill | Lore: Scholastic (Codex Astartes) +10 |
-| Lore: Scholastic (Tactica Imperialis) | 400 | Skill | — |
-| Lore: Scholastic (Tactica Imperialis) +10 | 400 | Skill | Lore: Scholastic (Tactica Imperialis) |
-| Lore: Scholastic (Tactica Imperialis) +20 | 400 | Skill | Lore: Scholastic (Tactica Imperialis) 10 |
-| Tactics (any) | 400 | Skill | — |
-| Tactics (any) +10 | 400 | Skill | — |
-| Tactics (any) +20 | 400 | Skill | — |
+| [Charm](../skills/charm-skill.md) | 200 | Skill | — |
+| [Command](../skills/command-skill.md) | 200 | Skill | — |
+| [Command](../skills/command-skill.md) +10 | 200 | Skill | Command |
+| [Command](../skills/command-skill.md) +20 | 200 | Skill | Command +10 |
+| [Lore: Forbidden](../skills/forbidden-lore-skill.md) (Adeptus Astartes) | 400 | Skill | — |
+| [Lore: Forbidden](../skills/forbidden-lore-skill.md) (Adeptus Astartes) +10 | 400 | Skill | Lore: Forbidden (Adeptus Astartes) |
+| [Lore: Forbidden](../skills/forbidden-lore-skill.md) (Adeptus Astartes) +20 | 400 | Skill | Lore: Forbidden (Adeptus Astartes) +10 |
+| [Lore: Forbidden](../skills/forbidden-lore-skill.md) (Inquisition) 400 | — | Skill | — |
+| [Lore: Forbidden](../skills/forbidden-lore-skill.md) (Traitor Legions) | 400 | Skill | — |
+| [Lore: Scholastic](../skills/scholastic-lore-skill.md) (Codex Astartes) | 400 | Skill | — |
+| [Lore: Scholastic](../skills/scholastic-lore-skill.md) (Codex Astartes) +10 | 400 | Skill | Lore: Scholastic (Codex Astartes) |
+| [Lore: Scholastic](../skills/scholastic-lore-skill.md) (Codex Astartes) +20 | 400 | Skill | Lore: Scholastic (Codex Astartes) +10 |
+| [Lore: Scholastic](../skills/scholastic-lore-skill.md) (Tactica Imperialis) | 400 | Skill | — |
+| [Lore: Scholastic](../skills/scholastic-lore-skill.md) (Tactica Imperialis) +10 | 400 | Skill | Lore: Scholastic (Tactica Imperialis) |
+| [Lore: Scholastic](../skills/scholastic-lore-skill.md) (Tactica Imperialis) +20 | 400 | Skill | Lore: Scholastic (Tactica Imperialis) 10 |
+| [Tactics](../skills/tactics-skill.md) (any) | 400 | Skill | — |
+| [Tactics](../skills/tactics-skill.md) (any) +10 | 400 | Skill | — |
+| [Tactics](../skills/tactics-skill.md) (any) +20 | 400 | Skill | — |
 | [Air of Authority](../talents/air-of-authority.md) | 1000 | Talent | Fel 30 |
 | [Combat Sense](../talents/combat-sense.md) | 500 | Talent | — |
 | [Commanding Presence†](../talents/commanding-presence.md) | 1500 | Talent | — |

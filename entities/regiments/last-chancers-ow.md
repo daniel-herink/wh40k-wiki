@@ -3,7 +3,7 @@ title: "Last Chancers (OW)"
 slug: last-chancers-ow
 type: ow-regiment
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [ow]
 tags: [regiment, line-ow]
 sources:
@@ -19,7 +19,7 @@ Only War [regiment](regiments.md). The rules are those of the 13th Penal Legion.
 
 **Characteristic Modifiers:** +3 Agility, +3 Strength.
 
-**Starting Skills:** Intimidate, Linguistics (Low Gothic), Stealth +10.
+**Starting Skills:** [Intimidate](../skills/intimidate-skill.md), [Linguistics](../skills/linguistics-skill.md) (Low Gothic), [Stealth](../skills/stealth-skill.md) +10.
 
 **Starting Talents:** [Ambush](../talents/ambush.md), [Berserk Charge](../talents/berserk-charge.md) or [Cold Hearted](../talents/cold-hearted.md) or [Frenzy](../talents/frenzy.md) or [Paranoia](../talents/paranoia.md), [Blind Fighting](../talents/blind-fighting.md), [Combat Master](../talents/combat-master.md) or [Double Team](../talents/double-team.md), [Peer](../talents/peer.md) (Underworld) or [Street Fighting](../talents/street-fighting.md), [Rapid Reaction](../talents/rapid-reaction.md).
 
@@ -41,7 +41,7 @@ Characters from this regiment gain a +10 bonus to hit with ranged attacks at Poi
 
 ### Infiltrators
 
-When two or more characters within 10 metres of each other from this regiment are called upon to make Stealth Tests, one of the characters making the Test may choose to make his Test at a –10 penalty. If he succeeds, one other character making the Test may use the first character’s Agility Characteristic for the Test instead of his own.
+When two or more characters within 10 metres of each other from this regiment are called upon to make [Stealth](../skills/stealth-skill.md) Tests, one of the characters making the Test may choose to make his Test at a –10 penalty. If he succeeds, one other character making the Test may use the first character’s Agility Characteristic for the Test instead of his own.
 
 ## How it was created
 

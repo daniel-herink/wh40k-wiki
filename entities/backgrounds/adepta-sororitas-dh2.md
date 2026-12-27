@@ -3,7 +3,7 @@ title: "Adepta Sororitas (DH2)"
 slug: adepta-sororitas-dh2
 type: dh2-background
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dh2]
 tags: [background, line-dh2]
 sources:
@@ -19,7 +19,7 @@ Guided by faith to execute the will of the Ecclesiarchy; armed with righteous st
 
 ## Rules
 
-**Starting Skills:** Athletics, Charm or Intimidate, Common Lore (Adepta Sororitas), Linguistics (High Gothic), Medicae or Parry
+**Starting Skills:** [Athletics](../skills/athletics-skill.md), [Charm](../skills/charm-skill.md) or [Intimidate](../skills/intimidate-skill.md), [Common Lore](../skills/common-lore-skill.md) (Adepta Sororitas), [Linguistics](../skills/linguistics-skill.md) (High Gothic), [Medicae](../skills/medicae-skill.md) or [Parry](../skills/parry-skill.md)
 
 **Starting Talents:** [Weapon Training](../talents/weapon-training.md) (Flame or Las, Chain)
 

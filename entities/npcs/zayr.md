@@ -26,7 +26,7 @@ sources:
 
 **Wounds:** 26
 
-**Skills:** Awareness (Per), Climb (S), Command (Fel) +10, Concealment (Ag), Dodge (Ag) +20, Intimidate (S) +10, Silent Move (Ag), Survival (Int) +10, Swim (S), Tracking (Int), Wrangling (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Climb](../skills/climb-skill.md) (S), [Command](../skills/command-skill.md) (Fel) +10, [Concealment](../skills/concealment-skill.md) (Ag), [Dodge](../skills/dodge-skill.md) (Ag) +20, [Intimidate](../skills/intimidate-skill.md) (S) +10, [Silent Move](../skills/silent-move-skill.md) (Ag), [Survival](../skills/survival-skill.md) (Int) +10, [Swim](../skills/swim-skill.md) (S), [Tracking](../skills/tracking-skill.md) (Int), [Wrangling](../skills/wrangling-skill.md) (Int)
 
 **Talents:** [Basic Weapon Training](../talents/basic-weapon-training.md) (Primitive), [Blademaster](../talents/blademaster.md), [Crushing Blow](../talents/crushing-blow.md), [Die Hard](../talents/die-hard.md), [Dual Strike](../talents/dual-strike.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Primitive), [Two-Weapon Wielder](../talents/two-weapon-wielder.md) (Melee), [Swift Attack](../talents/swift-attack.md)
 

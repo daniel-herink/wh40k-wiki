@@ -28,7 +28,7 @@ _Source: RT Core Rulebook, p. 69_
 
 ## Starting package
 
-**Starting Skills:** Common Lore (Imperial Navy, War) (Int), Forbidden Lore (Xenos) (Int), Navigation (Stellar) (Int), Pilot (Space Craft, Flyers) (Ag), Scholastic Lore (Astromancy) (Int), Speak Language (Low Gothic) (Int).
+**Starting Skills:** [Common Lore](../skills/common-lore-skill.md) (Imperial Navy, War) (Int), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Xenos) (Int), [Navigation](../skills/navigation-skill.md) (Stellar) (Int), [Pilot](../skills/pilot-skill.md) (Space Craft, Flyers) (Ag), [Scholastic Lore](../skills/scholastic-lore-skill.md) (Astromancy) (Int), [Speak Language](../skills/speak-language-skill.md) (Low Gothic) (Int).
 
 **Starting Talents:** Pistol Weapon Training (Universal), Melee Weapon Training (Universal), Nerves of Steel.
 
@@ -38,7 +38,7 @@ _Source: RT Core Rulebook, p. 70_
 
 ## Special abilities
 
-Select one of the following: Mastery of Space: The Void-master can re-roll all failed Tests with Manoeuvre Actions (see page 212) aboard a space ship. Mastery of Gunnery: The Void-master can re-roll all failed Tests with Shooting Actions (see page 215) aboard a starship. Mastery of Augurs: The Void-master can re-roll all failed Tests involving Detection aboard a starship. Mastery of Small Craft: The Void-master can re-roll all failed Pilot Tests with small craft (shuttles, heavy lifters, guncutters, starfighters, bombers, and so forth).
+Select one of the following: Mastery of Space: The Void-master can re-roll all failed Tests with Manoeuvre Actions (see page 212) aboard a space ship. Mastery of Gunnery: The Void-master can re-roll all failed Tests with Shooting Actions (see page 215) aboard a starship. Mastery of Augurs: The Void-master can re-roll all failed Tests involving Detection aboard a starship. Mastery of Small Craft: The Void-master can re-roll all failed [Pilot](../skills/pilot-skill.md) Tests with small craft (shuttles, heavy lifters, guncutters, starfighters, bombers, and so forth).
 
 _Source: RT Core Rulebook, p. 73_
 
@@ -64,21 +64,21 @@ Rank 1, 5,000–6,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Awareness | 100 | Skill | — |
-| Common Lore (Imperial Navy) | 100 | Skill | — |
-| Common Lore (War) | 100 | Skill | — |
-| Dodge | 100 | Skill | — |
-| Drive (Ground Vehicle) | 100 | Skill | — |
-| Forbidden Lore (Xenos) | 100 | Skill | — |
-| Gamble | 100 | Skill | — |
-| Literacy | 100 | Skill | — |
-| Navigation (Stellar) | 100 | Skill | — |
-| Pilot (Flyers) | 100 | Skill | — |
-| Pilot (Space Craft) | 100 | Skill | — |
-| Scholastic Lore (Astromancy) | 100 | Skill | — |
-| Scrutiny | 100 | Skill | — |
-| Secret Tongue (Rogue Trader) | 100 | Skill | — |
-| Trade (Voidfarer) | 100 | Skill | — |
+| [Awareness](../skills/awareness-skill.md) | 100 | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) (Imperial Navy) | 100 | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) (War) | 100 | Skill | — |
+| [Dodge](../skills/dodge-skill.md) | 100 | Skill | — |
+| [Drive](../skills/drive-skill.md) (Ground Vehicle) | 100 | Skill | — |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Xenos) | 100 | Skill | — |
+| [Gamble](../skills/gamble-skill.md) | 100 | Skill | — |
+| [Literacy](../skills/literacy-skill.md) | 100 | Skill | — |
+| [Navigation](../skills/navigation-skill.md) (Stellar) | 100 | Skill | — |
+| [Pilot](../skills/pilot-skill.md) (Flyers) | 100 | Skill | — |
+| [Pilot](../skills/pilot-skill.md) (Space Craft) | 100 | Skill | — |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Astromancy) | 100 | Skill | — |
+| [Scrutiny](../skills/scrutiny-skill.md) | 100 | Skill | — |
+| [Secret Tongue](../skills/secret-tongue-skill.md) (Rogue Trader) | 100 | Skill | — |
+| [Trade](../skills/trade-skill.md) (Voidfarer) | 100 | Skill | — |
 | [Melee Weapon Training (Primitive)](../talents/melee-weapon-training.md) | 100 | Talent | — |
 | [Nerves of Steel](../talents/nerves-of-steel.md) | 100 | Talent | — |
 | [Sound Constitution (x2)](../talents/sound-constitution.md) | 200 | Talent | — |
@@ -91,19 +91,19 @@ Rank 2, 7,000–9,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Command | 200 | Skill | — |
-| Common Lore (Koronus Expanse) | 200 | Skill | — |
-| Common Lore (Tech) | 200 | Skill | — |
-| Dodge +10 | 200 | Skill | Dodge |
-| Drive (Skimmer/Hover) | 100 | Skill | — |
-| Forbidden Lore (Pirates) | 200 | Skill | — |
-| Intimidate | 100 | Skill | — |
-| Pilot (Flyers) +10 | 200 | Skill | Pilot (Flyers) |
-| Pilot (Space Craft) +10 | 200 | Skill | Pilot (Space Craft) |
-| Scrutiny +10 | 200 | Skill | Scrutiny |
-| Secret Tongue (Military) | 200 | Skill | — |
-| Secret Tongue (Underdeck) | 200 | Skill | — |
-| Tech-Use | 200 | Skill | — |
+| [Command](../skills/command-skill.md) | 200 | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) (Koronus Expanse) | 200 | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) (Tech) | 200 | Skill | — |
+| [Dodge](../skills/dodge-skill.md) +10 | 200 | Skill | Dodge |
+| [Drive](../skills/drive-skill.md) (Skimmer/Hover) | 100 | Skill | — |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Pirates) | 200 | Skill | — |
+| [Intimidate](../skills/intimidate-skill.md) | 100 | Skill | — |
+| [Pilot](../skills/pilot-skill.md) (Flyers) +10 | 200 | Skill | Pilot (Flyers) |
+| [Pilot](../skills/pilot-skill.md) (Space Craft) +10 | 200 | Skill | Pilot (Space Craft) |
+| [Scrutiny](../skills/scrutiny-skill.md) +10 | 200 | Skill | Scrutiny |
+| [Secret Tongue](../skills/secret-tongue-skill.md) (Military) | 200 | Skill | — |
+| [Secret Tongue](../skills/secret-tongue-skill.md) (Underdeck) | 200 | Skill | — |
+| [Tech-Use](../skills/tech-use-skill.md) | 200 | Skill | — |
 | [Die Hard](../talents/die-hard.md) | 200 | Talent | WP 40 |
 | [Hatred (Pirates)](../talents/hatred.md) | 200 | Talent | — |
 | [Paranoia](../talents/paranoia.md) | 200 | Talent | — |
@@ -118,19 +118,19 @@ Rank 3, 10,000–12,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Awareness +10 | 200 | Skill | Awareness |
-| Charm | 200 | Skill | — |
-| Ciphers (Mercenary Cant) | 200 | Skill | — |
-| Command +10 | 200 | Skill | Command |
-| Common Lore (Adeptus Arbites) | 200 | Skill | — |
-| Common Lore (Imperial Guard) | 200 | Skill | — |
+| [Awareness](../skills/awareness-skill.md) +10 | 200 | Skill | Awareness |
+| [Charm](../skills/charm-skill.md) | 200 | Skill | — |
+| [Ciphers](../skills/ciphers-skill.md) (Mercenary Cant) | 200 | Skill | — |
+| [Command](../skills/command-skill.md) +10 | 200 | Skill | Command |
+| [Common Lore](../skills/common-lore-skill.md) (Adeptus Arbites) | 200 | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) (Imperial Guard) | 200 | Skill | — |
 | Decieve | 200 | Skill | — |
-| Navigation (Stellar) +10 | 200 | Skill | Navigation (Stellar) |
-| Pilot (Flyers) +20 | 200 | Skill | Pilot (Flyers) +10 |
-| Pilot (Personal) | 200 | Skill | — |
-| Pilot (Space Craft) +20 | 200 | Skill | Pilot (Space Craft) +10 |
-| Speak Language (High Gothic) | 200 | Skill | — |
-| Survival | 200 | Skill | — |
+| [Navigation](../skills/navigation-skill.md) (Stellar) +10 | 200 | Skill | Navigation (Stellar) |
+| [Pilot](../skills/pilot-skill.md) (Flyers) +20 | 200 | Skill | Pilot (Flyers) +10 |
+| [Pilot](../skills/pilot-skill.md) (Personal) | 200 | Skill | — |
+| [Pilot](../skills/pilot-skill.md) (Space Craft) +20 | 200 | Skill | Pilot (Space Craft) +10 |
+| [Speak Language](../skills/speak-language-skill.md) (High Gothic) | 200 | Skill | — |
+| [Survival](../skills/survival-skill.md) | 200 | Skill | — |
 | [Air of Authority](../talents/air-of-authority.md) | 200 | Talent | Fel 30 |
 | [Bulging Biceps](../talents/bulging-biceps.md) | 200 | Talent | S 45 |
 | [Double Team](../talents/double-team.md) | 200 | Talent | — |
@@ -145,14 +145,14 @@ Rank 4, 13,000–16,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Climb | 200 | Skill | — |
-| Command +20 | 200 | Skill | Command +10 |
-| Common Lore (Imperium) | 200 | Skill | — |
-| Dodge +20 | 200 | Skill | Dodge +10 |
-| Pilot (Personal) +10 | 200 | Skill | Pilot (Personal) |
-| Scholastic Lore (Judgement) | 200 | Skill | — |
-| Trade (Armourer) | 200 | Skill | — |
-| Trade (Shipwright) | 200 | Skill | — |
+| [Climb](../skills/climb-skill.md) | 200 | Skill | — |
+| [Command](../skills/command-skill.md) +20 | 200 | Skill | Command +10 |
+| [Common Lore](../skills/common-lore-skill.md) (Imperium) | 200 | Skill | — |
+| [Dodge](../skills/dodge-skill.md) +20 | 200 | Skill | Dodge +10 |
+| [Pilot](../skills/pilot-skill.md) (Personal) +10 | 200 | Skill | Pilot (Personal) |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Judgement) | 200 | Skill | — |
+| [Trade](../skills/trade-skill.md) (Armourer) | 200 | Skill | — |
+| [Trade](../skills/trade-skill.md) (Shipwright) | 200 | Skill | — |
 | [Iron Discipline](../talents/iron-discipline.md) | 200 | Talent | WP 30, Command |
 | [Jaded](../talents/jaded.md) | 200 | Talent | WP 30 |
 | [Peer (Imperial Navy)](../talents/peer.md) | 200 | Talent | Fel 30 |
@@ -172,16 +172,16 @@ Rank 5, 17,000–20,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Awareness +20 | 200 | Skill | Awareness +10 |
-| Common Lore (Imperial Navy) +10 | 200 | Skill | Common Lore (Imperial Navy) |
-| Common Lore (War) +10 | 200 | Skill | Common Lore (War) |
-| Demolition | 200 | Skill | — |
-| Drive (Ground Vehicle) +10 | 200 | Skill | Drive (Ground Vehicle) |
-| Drive (Skimmer/Hover) +10 | 200 | Skill | Drive (Skimmer/Hover) |
-| Gamble +10 | 200 | Skill | Gamble |
-| Scholastic Lore (Astromancy) +10 | 200 | Skill | Scholastic Lore (Astromancy) |
-| Scholastic Lore (Tactica Imperialis) | 200 | Skill | — |
-| Security | 200 | Skill | — |
+| [Awareness](../skills/awareness-skill.md) +20 | 200 | Skill | Awareness +10 |
+| [Common Lore](../skills/common-lore-skill.md) (Imperial Navy) +10 | 200 | Skill | Common Lore (Imperial Navy) |
+| [Common Lore](../skills/common-lore-skill.md) (War) +10 | 200 | Skill | Common Lore (War) |
+| [Demolition](../skills/demolition-skill.md) | 200 | Skill | — |
+| [Drive](../skills/drive-skill.md) (Ground Vehicle) +10 | 200 | Skill | Drive (Ground Vehicle) |
+| [Drive](../skills/drive-skill.md) (Skimmer/Hover) +10 | 200 | Skill | Drive (Skimmer/Hover) |
+| [Gamble](../skills/gamble-skill.md) +10 | 200 | Skill | Gamble |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Astromancy) +10 | 200 | Skill | Scholastic Lore (Astromancy) |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Tactica Imperialis) | 200 | Skill | — |
+| [Security](../skills/security-skill.md) | 200 | Skill | — |
 | [Blind Fighting](../talents/blind-fighting.md) | 200 | Talent | Per 30 |
 | [Heightened Senses (Smell)](../talents/heightened-senses.md) | 200 | Talent | — |
 | [Marksman](../talents/marksman.md) | 200 | Talent | BS 35 |
@@ -199,18 +199,18 @@ Rank 6, 21,000–24,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Common Lore (Imperial Navy) +20 | 200 | Skill | Common Lore (Imperial Navy) +10 |
-| Common Lore (Koronus Expanse) +10 | 200 | Skill | Common Lore (Koronus Expanse) |
-| Common Lore (War) +20 | 200 | Skill | Common Lore (War) +10 |
-| Drive (Ground Vehicle) +20 | 200 | Skill | Drive (Ground Vehicle) +10 |
-| Drive (Skimmer/Hover) +20 | 200 | Skill | Drive (Skimmer/Hover) +10 |
-| Forbidden Lore (Pirates) +10 | 200 | Skill | Forbidden Lore (Pirates) |
-| Gamble +20 | 200 | Skill | Gamble +10 |
-| Intimidate +10 | 200 | Skill | Intimidate |
-| Scrutiny +20 | 200 | Skill | Scrutiny +10 |
-| Speak Language (Eldar) | 200 | Skill | — |
-| Trade (Voidfarer) +10 | 200 | Skill | Trade (Voidfarer) |
-| Wrangling | 200 | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) (Imperial Navy) +20 | 200 | Skill | Common Lore (Imperial Navy) +10 |
+| [Common Lore](../skills/common-lore-skill.md) (Koronus Expanse) +10 | 200 | Skill | Common Lore (Koronus Expanse) |
+| [Common Lore](../skills/common-lore-skill.md) (War) +20 | 200 | Skill | Common Lore (War) +10 |
+| [Drive](../skills/drive-skill.md) (Ground Vehicle) +20 | 200 | Skill | Drive (Ground Vehicle) +10 |
+| [Drive](../skills/drive-skill.md) (Skimmer/Hover) +20 | 200 | Skill | Drive (Skimmer/Hover) +10 |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Pirates) +10 | 200 | Skill | Forbidden Lore (Pirates) |
+| [Gamble](../skills/gamble-skill.md) +20 | 200 | Skill | Gamble +10 |
+| [Intimidate](../skills/intimidate-skill.md) +10 | 200 | Skill | Intimidate |
+| [Scrutiny](../skills/scrutiny-skill.md) +20 | 200 | Skill | Scrutiny +10 |
+| [Speak Language](../skills/speak-language-skill.md) (Eldar) | 200 | Skill | — |
+| [Trade](../skills/trade-skill.md) (Voidfarer) +10 | 200 | Skill | Trade (Voidfarer) |
+| [Wrangling](../skills/wrangling-skill.md) | 200 | Skill | — |
 | [Paranoia](../talents/paranoia.md) | 200 | Talent | — |
 | [Sound Constitution (x2)](../talents/sound-constitution.md) | 200 | Talent | — |
 | [Counter Attack](../talents/counter-attack.md) | 500 | Talent | WS 40 |
@@ -226,20 +226,20 @@ Rank 7, 25,000–29,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Charm +10 | 200 | Skill | Charm |
-| Common Lore (Adeptus Arbites) +10 | 200 | Skill | Common Lore (Adeptus Arbites) |
-| Common Lore (Imperium) +10 | 200 | Skill | Common Lore (Imperium) |
-| Common Lore (Imperial Guard) +10 | 200 | Skill | Common Lore (Imperial Guard) |
+| [Charm](../skills/charm-skill.md) +10 | 200 | Skill | Charm |
+| [Common Lore](../skills/common-lore-skill.md) (Adeptus Arbites) +10 | 200 | Skill | Common Lore (Adeptus Arbites) |
+| [Common Lore](../skills/common-lore-skill.md) (Imperium) +10 | 200 | Skill | Common Lore (Imperium) |
+| [Common Lore](../skills/common-lore-skill.md) (Imperial Guard) +10 | 200 | Skill | Common Lore (Imperial Guard) |
 | Decieve +10 | 200 | Skill | Decieve |
-| Forbidden Lore (Pirates) +20 | 200 | Skill | Forbidden Lore (Pirates) +10 |
-| Intimidate +20 | 200 | Skill | Intimidate +10 |
-| Navigation (Stellar) +20 | 200 | Skill | Navigation (Stellar) +10 |
-| Navigation (Surface) | 200 | Skill | — |
-| Pilot (Personal) +20 | 200 | Skill | Pilot (Personal) +10 |
-| Scholastic Lore (Astromancy) +20 | 200 | Skill | Scholastic Lore (Astromancy) +10 |
-| Scholastic Lore (Tactica Imperialis) + 10 | 200 | Skill | Scholastic Lore (Tactica Imperialis) |
-| Trade (Shipwright) +10 | 200 | Skill | Trade (Shipwright) |
-| Trade (Voidfarer) +20 | 200 | Skill | Trade (Voidfarer) +10 |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Pirates) +20 | 200 | Skill | Forbidden Lore (Pirates) +10 |
+| [Intimidate](../skills/intimidate-skill.md) +20 | 200 | Skill | Intimidate +10 |
+| [Navigation](../skills/navigation-skill.md) (Stellar) +20 | 200 | Skill | Navigation (Stellar) +10 |
+| [Navigation](../skills/navigation-skill.md) (Surface) | 200 | Skill | — |
+| [Pilot](../skills/pilot-skill.md) (Personal) +20 | 200 | Skill | Pilot (Personal) +10 |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Astromancy) +20 | 200 | Skill | Scholastic Lore (Astromancy) +10 |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Tactica Imperialis) + 10 | 200 | Skill | Scholastic Lore (Tactica Imperialis) |
+| [Trade](../skills/trade-skill.md) (Shipwright) +10 | 200 | Skill | Trade (Shipwright) |
+| [Trade](../skills/trade-skill.md) (Voidfarer) +20 | 200 | Skill | Trade (Voidfarer) +10 |
 | [Sound Constitution (x2)](../talents/sound-constitution.md) | 200 | Talent | — |
 | [Berserk Charge](../talents/berserk-charge.md) | 500 | Talent | — |
 | [Fearless](../talents/fearless.md) | 500 | Talent | — |
@@ -253,19 +253,19 @@ Rank 8, 30,000–34,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Charm +20 | 200 | Skill | Charm +10 |
-| Common Lore (Adeptus Arbites) +20 | 200 | Skill | Common Lore (Adeptus Arbites) +10 |
-| Common Lore (Imperium) +20 | 200 | Skill | Common Lore (Imperium) +10 |
-| Common Lore (Imperial Guard) +20 | 200 | Skill | Common Lore (Imperial Guard) +10 |
-| Common Lore (Tech) +10 | 200 | Skill | Common Lore (Tech) |
+| [Charm](../skills/charm-skill.md) +20 | 200 | Skill | Charm +10 |
+| [Common Lore](../skills/common-lore-skill.md) (Adeptus Arbites) +20 | 200 | Skill | Common Lore (Adeptus Arbites) +10 |
+| [Common Lore](../skills/common-lore-skill.md) (Imperium) +20 | 200 | Skill | Common Lore (Imperium) +10 |
+| [Common Lore](../skills/common-lore-skill.md) (Imperial Guard) +20 | 200 | Skill | Common Lore (Imperial Guard) +10 |
+| [Common Lore](../skills/common-lore-skill.md) (Tech) +10 | 200 | Skill | Common Lore (Tech) |
 | Decieve +20 | 200 | Skill | Decieve +10 |
-| Forbidden Lore (Xenos) +10 | 200 | Skill | Forbidden Lore (Xenos) |
-| Scholastic Lore (Judgement) +10 | 200 | Skill | Scholastic Lore (Judgement) |
-| Scholastic Lore (Tactica Imperialis) +20 | 200 | Skill | Scholastic Lore (Tactica Imperialis) +10 |
-| Survival +10 | 200 | Skill | Survival |
-| Tech-Use +10 | 200 | Skill | Tech-Use |
-| Trade (Shipwright) +20 | 200 | Skill | Trade (Shipwright) +10 |
-| Wrangling +10 | 200 | Skill | Wrangling |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Xenos) +10 | 200 | Skill | Forbidden Lore (Xenos) |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Judgement) +10 | 200 | Skill | Scholastic Lore (Judgement) |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Tactica Imperialis) +20 | 200 | Skill | Scholastic Lore (Tactica Imperialis) +10 |
+| [Survival](../skills/survival-skill.md) +10 | 200 | Skill | Survival |
+| [Tech-Use](../skills/tech-use-skill.md) +10 | 200 | Skill | Tech-Use |
+| [Trade](../skills/trade-skill.md) (Shipwright) +20 | 200 | Skill | Trade (Shipwright) +10 |
+| [Wrangling](../skills/wrangling-skill.md) +10 | 200 | Skill | Wrangling |
 | [Sound Constitution](../talents/sound-constitution.md) | 200 | Talent | — |
 | [Battle Rage](../talents/battle-rage.md) | 500 | Talent | Frenzy |
 | [Blademaster](../talents/blademaster.md) | 500 | Talent | WS 30, Melee Weapon Training (any) |

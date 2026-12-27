@@ -3,7 +3,7 @@ title: "Ursir"
 slug: ursir
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [ow]
 tags: [creature, beasts-and-monsters, line-ow]
 sources:
@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 6
 
-**Skills:** Awareness (Per), Stealth
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Stealth](../skills/stealth-skill.md)
 
 **Talents:** [Crushing Blow](../talents/crushing-blow.md), [Iron Jaw](../talents/iron-jaw.md)
 

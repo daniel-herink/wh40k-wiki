@@ -37,7 +37,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Wounds:** 50
 
-**Skills:** Awareness (Per), Intimidate (S) +10, Logic (Int) +20, Speak Language (Necrontyr), Tech-Use (Int) +20
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Intimidate](../skills/intimidate-skill.md) (S) +10, [Logic](../skills/logic-skill.md) (Int) +20, [Speak Language](../skills/speak-language-skill.md) (Necrontyr), [Tech-Use](../skills/tech-use-skill.md) (Int) +20
 
 **Talents:** [Crack Shot](../talents/crack-shot.md), Exotic Weapon Proficiency (Gauss), [Hatred](../talents/hatred.md) (All)
 
@@ -80,7 +80,7 @@ _Source: DW The Outer Reach, p. 136_
 
 **Total TB:** 11
 
-**Skills:** Awareness (Per), Intimidate (S) +10, Logic (Int) +20, Tech-Use (Int) +20
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Intimidate](../skills/intimidate-skill.md) (S) +10, [Logic](../skills/logic-skill.md) (Int) +20, [Tech-Use](../skills/tech-use-skill.md) (Int) +20
 
 **Talents:** [Crack Shot](../talents/crack-shot.md), [Hatred](../talents/hatred.md) (All), [Heightened Senses](../talents/heightened-senses.md) (Hearing, Sight)
 

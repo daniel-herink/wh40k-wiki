@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 12
 
-**Skills:** Awareness, Stealth, Dodge
+**Skills:** [Awareness](../skills/awareness-skill.md), [Stealth](../skills/stealth-skill.md), [Dodge](../skills/dodge-skill.md)
 
 **Armour:** Mesh Armour (AP 3)
 

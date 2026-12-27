@@ -31,7 +31,7 @@ sources:
 
 **Fate Points:** 2
 
-**Skills:** Awareness (Per), Ciphers (Occult) (Int), Common Lore (Imperium) (Int), Common Lore (Calixis Sector) +10, Deceive (Fel) +10, Forbidden Lore (Cults) (Int), Forbidden Lore (Warp) (Int), Intimidate (S), Invocation (WP) +10, Psyniscience (Per) +10, Speak Language (Low Gothic) (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Ciphers](../skills/ciphers-skill.md) (Occult) (Int), [Common Lore](../skills/common-lore-skill.md) (Imperium) (Int), [Common Lore](../skills/common-lore-skill.md) (Calixis Sector) +10, [Deceive](../skills/deceive-skill.md) (Fel) +10, [Forbidden Lore](../skills/forbidden-lore-skill.md) (Cults) (Int), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Warp) (Int), [Intimidate](../skills/intimidate-skill.md) (S), [Invocation](../skills/invocation-skill.md) (WP) +10, [Psyniscience](../skills/psyniscience-skill.md) (Per) +10, [Speak Language](../skills/speak-language-skill.md) (Low Gothic) (Int)
 
 **Talents:** Accursed Presence, [Dark Soul](../talents/dark-soul.md), [Fearless](../talents/fearless.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Primitive), [Psy Rating](../talents/psy-rating.md) 5, [Resistance](../talents/resistance.md) (Psychic Techniques), [Touched by the Fates](../talents/touched-by-the-fates.md)
 

@@ -41,7 +41,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Total TB:** 12
 
-**Skills:** Athletics (S) +20, Awareness (Per)
+**Skills:** [Athletics](../skills/athletics-skill.md) (S) +20, [Awareness](../skills/awareness-skill.md) (Per)
 
 **Talents:** [Furious Assault](../talents/furious-assault.md), [Swift Attack](../talents/swift-attack.md), [True Grit](../talents/true-grit.md)
 
@@ -105,7 +105,7 @@ Heretics may take a single Chaos Spawn as a Minion of Chaos. Heretics may take S
 
 The Lost and the Found
 
-Areas of high Warp energy (especially places like the Frozen Heart and other worlds of the Lower Vortex) are ideal for locating Chaos Spawn. Places with high concentrations of sorcerers tend to act as good areas to find Spawn, either due to the sorcerers that create Spawn or Sorcerers that draw too much energy from the Warp and find themselves cursed with Spawndom. Once found, a Heretic must use the Wrangling rules as part of a Survival (Per) Test (Black Crusade Core Rulebook, pages 110-111) to increase the Spawn’s Disposition. Spawn start at the Mutinous Disposition, and all Tests to Wrangle are Hard (–20) in addition to any Disposition modifiers. Players with access to The Tome of Fate may attempt a Ritual of Bonding to further cement their hold over the Spawn.
+Areas of high Warp energy (especially places like the Frozen Heart and other worlds of the Lower Vortex) are ideal for locating Chaos Spawn. Places with high concentrations of sorcerers tend to act as good areas to find Spawn, either due to the sorcerers that create Spawn or Sorcerers that draw too much energy from the Warp and find themselves cursed with Spawndom. Once found, a Heretic must use the Wrangling rules as part of a [Survival](../skills/survival-skill.md) (Per) Test (Black Crusade Core Rulebook, pages 110-111) to increase the Spawn’s Disposition. Spawn start at the Mutinous Disposition, and all Tests to Wrangle are Hard (–20) in addition to any Disposition modifiers. Players with access to The Tome of Fate may attempt a Ritual of Bonding to further cement their hold over the Spawn.
 
 Chaotic Creation
 
@@ -133,7 +133,7 @@ _Source: BC Tome of Decay, p. 121–122_
 
 **Total TB:** 12
 
-**Skills:** Athletics (S) +20, Awareness (Per)
+**Skills:** [Athletics](../skills/athletics-skill.md) (S) +20, [Awareness](../skills/awareness-skill.md) (Per)
 
 **Talents:** [Furious Assault](../talents/furious-assault.md), [Die Hard](../talents/die-hard.md), [Swift Attack](../talents/swift-attack.md), [True Grit](../talents/true-grit.md)
 

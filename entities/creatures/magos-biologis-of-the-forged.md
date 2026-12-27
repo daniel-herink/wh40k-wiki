@@ -30,7 +30,7 @@ sources:
 
 **Armour:** 2 on all locations, total defence 10
 
-**Skills:** Logic (Int) +20, Medicae (Int) +20, Scholastic Lore (Biology, Chymistry, Genetics) (Int) +20, Tech Use (Int)+20, Trade (Chymist, Morticator) (Int) +10
+**Skills:** [Logic](../skills/logic-skill.md) (Int) +20, [Medicae](../skills/medicae-skill.md) (Int) +20, [Scholastic Lore](../skills/scholastic-lore-skill.md) (Biology, Chymistry, Genetics) (Int) +20, [Tech Use](../skills/tech-use-skill.md) (Int)+20, [Trade](../skills/trade-skill.md) (Chymist, Morticator) (Int) +10
 
 **Talents:** [Jaded](../talents/jaded.md), [Luminen Shock](../talents/luminen-shock.md), [Mechadendrite Use](../talents/mechadendrite-use.md) (Utility, Medicae)
 
@@ -45,7 +45,7 @@ sources:
 
 ### Special rules
 
-**Weaknesses of the Flesh:** When performing a Standard Attack action against Tech-Priests or others with extensive cybernetic parts in melee combat, the Magos can make a Tech-Use test instead of the normal Weapon Skill test.
+**Weaknesses of the Flesh:** When performing a Standard Attack action against Tech-Priests or others with extensive cybernetic parts in melee combat, the Magos can make a [Tech-Use](../skills/tech-use-skill.md) test instead of the normal Weapon Skill test.
 
 _Source: DH2 Enemies Within, p. 114_
 

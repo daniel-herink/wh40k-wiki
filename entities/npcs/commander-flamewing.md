@@ -26,7 +26,7 @@ sources:
 
 **Wounds:** 90
 
-**Skills:** Acrobatic (Ag), Awareness (Per) +10, Command (Fel) +20, Common Lore (Tau Empire) (Int), Dodge (Ag), Forbidden Lore (Tyranids) (Int), Logic (Int), Speak Language (Tau, Kroot, Low Gothic) (Int)
+**Skills:** [Acrobatic](../skills/acrobatics-skill.md) (Ag), [Awareness](../skills/awareness-skill.md) (Per) +10, [Command](../skills/command-skill.md) (Fel) +20, [Common Lore](../skills/common-lore-skill.md) (Tau Empire) (Int), [Dodge](../skills/dodge-skill.md) (Ag), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Tyranids) (Int), [Logic](../skills/logic-skill.md) (Int), [Speak Language](../skills/speak-language-skill.md) (Tau, Kroot, Low Gothic) (Int)
 
 **Talents:** [Air of Authority](../talents/air-of-authority.md), [Fearless](../talents/fearless.md), [Hatred](../talents/hatred.md) (Tyranids), [Iron Discipline](../talents/iron-discipline.md), [Litany of Hate](../talents/litany-of-hate.md), [Meditation](../talents/meditation.md), [Rapid Reaction](../talents/rapid-reaction.md), [Sprint](../talents/sprint.md)
 

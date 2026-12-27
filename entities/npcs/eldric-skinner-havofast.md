@@ -33,7 +33,7 @@ sources:
 | Armour | — | 4 | 4 | 4 | 4 | 4 |
 | Total defence | 3 | 7 | 7 | 7 | 7 | 7 |
 
-**Skills:** Charm (Fel) +10, Dodge (Ag) +10
+**Skills:** [Charm](../skills/charm-skill.md) (Fel) +10, [Dodge](../skills/dodge-skill.md) (Ag) +10
 
 **Talents:** [Blademaster](../talents/blademaster.md), [Jaded](../talents/jaded.md), [Quick Draw](../talents/quick-draw.md)
 

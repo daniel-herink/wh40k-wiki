@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 20
 
-**Skills:** Awareness (Per +10)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per +10)
 
 **Talents:** [Two-Weapon Wielder](../talents/two-weapon-wielder.md) (ranged), plus any Weapon Training appropriate to its armament
 

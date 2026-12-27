@@ -3,7 +3,7 @@ title: "Valhallan Ice Warriors (OW)"
 slug: valhallan-ice-warriors-ow
 type: ow-regiment
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [ow]
 tags: [regiment, line-ow]
 sources:
@@ -24,7 +24,7 @@ Only War [regiment](regiments.md). The rules are those of the 442nd Valhallan Ic
 
 **Starting Aptitudes:** Agility.
 
-**Starting Skills:** Athletics, Common Lore (Ecclesiarchy), Common Lore (Imperial Creed), Forbidden Lore (Orks), Intimidate, Linguistics (Low Gothic).
+**Starting Skills:** [Athletics](../skills/athletics-skill.md), [Common Lore](../skills/common-lore-skill.md) (Ecclesiarchy), [Common Lore](../skills/common-lore-skill.md) (Imperial Creed), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Orks), [Intimidate](../skills/intimidate-skill.md), [Linguistics](../skills/linguistics-skill.md) (Low Gothic).
 
 **Starting Talents:** [Air of Authority](../talents/air-of-authority.md), [Hatred](../talents/hatred.md) (Orks), [Nerves of Steel](../talents/nerves-of-steel.md) or [Orthoproxy](../talents/orthoproxy.md) or [Unshakeable Faith](../talents/unshakeable-faith.md), [Rapid Reload](../talents/rapid-reload.md).
 
@@ -42,7 +42,7 @@ Valhallans are notoriously stubborn, unwilling to give ground to the hated enemi
 
 ### Untempered Zeal
 
-Characters from this regiment may re-roll any failed Charm Test to inspire religious fervour or righteous hatred in others.
+Characters from this regiment may re-roll any failed [Charm](../skills/charm-skill.md) Test to inspire religious fervour or righteous hatred in others.
 
 ## How it was created
 

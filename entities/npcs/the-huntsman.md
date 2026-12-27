@@ -30,7 +30,7 @@ sources:
 
 **Fate Points:** 2
 
-**Skills:** Awareness (Per), Intimidate (S) +20, Wrangling (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Intimidate](../skills/intimidate-skill.md) (S) +20, [Wrangling](../skills/wrangling-skill.md) (Int)
 
 **Talents:** [Battle Rage](../talents/battle-rage.md), [Counter Attack](../talents/counter-attack.md), [Crippling Strike](../talents/crippling-strike.md), [Crushing Blow](../talents/crushing-blow.md), [Exotic Weapon Training](../talents/exotic-weapon-training.md) (Hellblade), [Frenzy](../talents/frenzy.md), [Furious Assault](../talents/furious-assault.md), [Heightened Senses](../talents/heightened-senses.md) (Smell, Hearing), [Swift Attack](../talents/swift-attack.md), [Precise Blow](../talents/precise-blow.md), [Resistance](../talents/resistance.md) (Psychic Powers), [Strong Minded](../talents/strong-minded.md), [Touched by the Fates](../talents/touched-by-the-fates.md)
 

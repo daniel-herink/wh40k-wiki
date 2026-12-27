@@ -3,7 +3,7 @@ title: "Chapter Serf"
 slug: chapter-serf
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [creature, people-of-the-imperium, line-dw]
 sources:
@@ -36,7 +36,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Wounds:** 10
 
-**Skills:** Awareness (Per), Common Lore (Imperium) (Int), Literacy (Int), Speak Language (High Gothic, Low Gothic) (Int), Scrutiny (Per), Logic (Int) and one other skill pertinent to their role at +10
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Common Lore](../skills/common-lore-skill.md) (Imperium) (Int), [Literacy](../skills/literacy-skill.md) (Int), [Speak Language](../skills/speak-language-skill.md) (High Gothic, Low Gothic) (Int), [Scrutiny](../skills/scrutiny-skill.md) (Per), [Logic](../skills/logic-skill.md) (Int) and one other skill pertinent to their role at +10
 
 **Talents:** [Basic Weapon Training](../talents/basic-weapon-training.md) (Las, SP), [Melee Weapon Training](../talents/melee-weapon-training.md) (Primitive), [Pistol Training](../talents/pistol-training.md) (Las, SP)
 
@@ -66,7 +66,7 @@ _Source: DW Core Rulebook, p. 375_
 
 **Wounds:** 15
 
-**Skills:** Awareness, Concealment, Dodge, Silent Move, and Tracking +10
+**Skills:** [Awareness](../skills/awareness-skill.md), [Concealment](../skills/concealment-skill.md), [Dodge](../skills/dodge-skill.md), [Silent Move](../skills/silent-move-skill.md), and [Tracking](../skills/tracking-skill.md) +10
 
 **Talents:** [Heightened Senses](../talents/heightened-senses.md) (Sight), [Heightened Senses](../talents/heightened-senses.md) (Sound), [Melee Weapon Training](../talents/melee-weapon-training.md) (Primitive), [Sound Constitution](../talents/sound-constitution.md) (3), [Talented](../talents/talented.md) (Tracking)
 

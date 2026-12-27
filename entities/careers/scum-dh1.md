@@ -3,7 +3,7 @@ title: "Scum (DH1)"
 slug: scum-dh1
 type: career
 created: 2026-12-23
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dh1]
 tags: [career, career-path, line-dh1]
 sources:
@@ -38,7 +38,7 @@ _Source: DH1 Core Rulebook, p. 83_
 
 ## Starting package
 
-**Starting Skills:** Speak Language (Low Gothic) (Int), Blather (Fel), Charm (Fel) or Dodge (Ag), Deceive (Fel), Awareness (Per), Common Lore (Imperium) (Int).
+**Starting Skills:** [Speak Language](../skills/speak-language-skill.md) (Low Gothic) (Int), [Blather](../skills/blather-skill.md) (Fel), [Charm](../skills/charm-skill.md) (Fel) or [Dodge](../skills/dodge-skill.md) (Ag), [Deceive](../skills/deceive-skill.md) (Fel), [Awareness](../skills/awareness-skill.md) (Per), [Common Lore](../skills/common-lore-skill.md) (Imperium) (Int).
 
 **Starting Talents:** Ambidextrous or Unremarkable, Melee Weapon Training (Primitive), Pistol Training (SP), Basic Weapon Training (SP).
 
@@ -79,13 +79,13 @@ Rank 1, 0–499 xp. Leads to Outcast.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Awareness +10 | 100 | Skill | Awareness |
-| Barter | 100 | Skill | — |
-| Charm | 100 | Skill | — |
-| Dodge | 100 | Skill | — |
-| Drive (Ground Vehicle) | 100 | Skill | — |
-| Navigation (Surface) | 100 | Skill | — |
-| Swim | 100 | Skill | — |
+| [Awareness](../skills/awareness-skill.md) +10 | 100 | Skill | Awareness |
+| [Barter](../skills/barter-skill.md) | 100 | Skill | — |
+| [Charm](../skills/charm-skill.md) | 100 | Skill | — |
+| [Dodge](../skills/dodge-skill.md) | 100 | Skill | — |
+| [Drive](../skills/drive-skill.md) (Ground Vehicle) | 100 | Skill | — |
+| [Navigation](../skills/navigation-skill.md) (Surface) | 100 | Skill | — |
+| [Swim](../skills/swim-skill.md) | 100 | Skill | — |
 | [Basic Weapon Training (Primitive)](../talents/basic-weapon-training.md) | 100 | Talent | — |
 | [Pistol Training (Las)](../talents/pistol-training.md) | 100 | Talent | — |
 | [Pistol Training (Primitive)](../talents/pistol-training.md) | 100 | Talent | — |
@@ -100,24 +100,24 @@ Rank 2, 500–999 xp. Leads to Outlaw.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Ciphers (Acolyte) | 100 | Skill | — |
-| Common Lore (Underworld) | 100 | Skill | — |
-| Concealment | 100 | Skill | — |
-| Inquiry | 100 | Skill | — |
-| Secret Tongue (Gutter) | 100 | Skill | — |
-| Security | 100 | Skill | — |
-| Sleight of Hand | 100 | Skill | — |
-| Swim +10 | 100 | Skill | Swim |
+| [Ciphers](../skills/ciphers-skill.md) (Acolyte) | 100 | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) (Underworld) | 100 | Skill | — |
+| [Concealment](../skills/concealment-skill.md) | 100 | Skill | — |
+| [Inquiry](../skills/inquiry-skill.md) | 100 | Skill | — |
+| [Secret Tongue](../skills/secret-tongue-skill.md) (Gutter) | 100 | Skill | — |
+| [Security](../skills/security-skill.md) | 100 | Skill | — |
+| [Sleight of Hand](../skills/sleight-of-hand-skill.md) | 100 | Skill | — |
+| [Swim](../skills/swim-skill.md) +10 | 100 | Skill | Swim |
 | [Light Sleeper](../talents/light-sleeper.md) | 100 | Talent | Per 30 |
 | [Peer (Workers)](../talents/peer.md) | 100 | Talent | Fel 30 |
 | [Peer (Underworld)](../talents/peer.md) | 100 | Talent | Fel 30 |
 | [Quick Draw](../talents/quick-draw.md) | 100 | Talent | — |
 | [Sound Constitution](../talents/sound-constitution.md) | 100 | Talent | — |
-| Deceive +10 | 200 | Skill | Deceive |
-| Medicae | 200 | Skill | — |
-| Wrangling | 200 | Skill | — |
+| [Deceive](../skills/deceive-skill.md) +10 | 200 | Skill | Deceive |
+| [Medicae](../skills/medicae-skill.md) | 200 | Skill | — |
+| [Wrangling](../skills/wrangling-skill.md) | 200 | Skill | — |
 | [Basic Weapon Training (Las)](../talents/basic-weapon-training.md) | 200 | Talent | — |
-| Literacy | 300 | Skill | — |
+| [Literacy](../skills/literacy-skill.md) | 300 | Skill | — |
 
 ### Outlaw
 
@@ -125,14 +125,14 @@ Rank 3, 1,000–1,999 xp. Leads to Renegade.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Blather | 100 | Skill | — |
-| Ciphers (Acolyte) +10 | 100 | Skill | Ciphers (Acolyte) |
-| Ciphers (Underworld) | 100 | Skill | — |
-| Common Lore (Adeptus Arbites) | 100 | Skill | — |
-| Evaluate | 100 | Skill | — |
-| Gamble | 100 | Skill | — |
-| Pilot (Civilian Craft) | 100 | Skill | — |
-| Search | 100 | Skill | — |
+| [Blather](../skills/blather-skill.md) | 100 | Skill | — |
+| [Ciphers](../skills/ciphers-skill.md) (Acolyte) +10 | 100 | Skill | Ciphers (Acolyte) |
+| [Ciphers](../skills/ciphers-skill.md) (Underworld) | 100 | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) (Adeptus Arbites) | 100 | Skill | — |
+| [Evaluate](../skills/evaluate-skill.md) | 100 | Skill | — |
+| [Gamble](../skills/gamble-skill.md) | 100 | Skill | — |
+| [Pilot](../skills/pilot-skill.md) (Civilian Craft) | 100 | Skill | — |
+| [Search](../skills/search-skill.md) | 100 | Skill | — |
 | [Blind Fighting](../talents/blind-fighting.md) | 100 | Talent | Per 30 |
 | [Hard Target](../talents/hard-target.md) | 100 | Talent | Ag 40 |
 | [Hardy](../talents/hardy.md) | 100 | Talent | T 40 |
@@ -150,11 +150,11 @@ Rank 4, 2,000–2,999 xp. Leads to Rogue.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Carouse | 100 | Skill | — |
-| Dodge +10 | 100 | Skill | Dodge |
-| Drive (Ground Vehicle) +10 | 100 | Skill | Drive (Ground Vehicle) |
-| Secret Tongue (Gutter) +10 | 100 | Skill | Secret Tongue (Gutter) |
-| Silent Move | 100 | Skill | — |
+| [Carouse](../skills/carouse-skill.md) | 100 | Skill | — |
+| [Dodge](../skills/dodge-skill.md) +10 | 100 | Skill | Dodge |
+| [Drive](../skills/drive-skill.md) (Ground Vehicle) +10 | 100 | Skill | Drive (Ground Vehicle) |
+| [Secret Tongue](../skills/secret-tongue-skill.md) (Gutter) +10 | 100 | Skill | Secret Tongue (Gutter) |
+| [Silent Move](../skills/silent-move-skill.md) | 100 | Skill | — |
 | [Catfall](../talents/catfall.md) | 100 | Talent | Ag 30 |
 | [Counter Attack](../talents/counter-attack.md) | 100 | Talent | WS 40 |
 | [Deadeye Shot](../talents/deadeye-shot.md) | 100 | Talent | Ballistic Skill 30 |
@@ -162,7 +162,7 @@ Rank 4, 2,000–2,999 xp. Leads to Rogue.
 | [Rapid Reaction](../talents/rapid-reaction.md) | 100 | Talent | Ag 40 |
 | [Sound Constitution](../talents/sound-constitution.md) | 100 | Talent | — |
 | [Street Fighting](../talents/street-fighting.md) | 100 | Talent | — |
-| Chem-Use | 200 | Skill | — |
+| [Chem-Use](../skills/chem-use-skill.md) | 200 | Skill | — |
 | [Basic Weapon Training (Flame)](../talents/basic-weapon-training.md) | 200 | Talent | — |
 | [Basic Weapon Training (Launcher)](../talents/basic-weapon-training.md) | 200 | Talent | — |
 | [Disarm](../talents/disarm.md) | 200 | Talent | Ag 30 |
@@ -178,22 +178,22 @@ Rank 5, 3,000–5,999 xp. Leads to Cutter or Fixer.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Awareness +20 | 100 | Skill | Awareness +10 |
-| Barter +10 | 100 | Skill | Barter |
-| Common Lore (Imperium) +10 | 100 | Skill | Common Lore (Imperium) |
-| Common Lore (Underworld) +10 | 100 | Skill | Common Lore (Underworld) |
-| Drive (Ground Vehicle) +20 | 100 | Skill | Drive (Ground Vehicle) +10 |
-| Evaluate +10 | 100 | Skill | Evaluate |
+| [Awareness](../skills/awareness-skill.md) +20 | 100 | Skill | Awareness +10 |
+| [Barter](../skills/barter-skill.md) +10 | 100 | Skill | Barter |
+| [Common Lore](../skills/common-lore-skill.md) (Imperium) +10 | 100 | Skill | Common Lore (Imperium) |
+| [Common Lore](../skills/common-lore-skill.md) (Underworld) +10 | 100 | Skill | Common Lore (Underworld) |
+| [Drive](../skills/drive-skill.md) (Ground Vehicle) +20 | 100 | Skill | Drive (Ground Vehicle) +10 |
+| [Evaluate](../skills/evaluate-skill.md) +10 | 100 | Skill | Evaluate |
 | [Arms Master](../talents/arms-master.md) | 100 | Talent | BS 30, Basic Weapon Training (any two) |
 | [Basic Weapon Training (Bolt)](../talents/basic-weapon-training.md) | 100 | Talent | — |
 | [Marksman](../talents/marksman.md) | 100 | Talent | BS 35 |
 | [Pistol Training (Bolt)](../talents/pistol-training.md) | 100 | Talent | — |
 | [Sharpshooter](../talents/sharpshooter.md) | 100 | Talent | BS 40, Deadeye Shot |
-| Intimidate | 200 | Skill | — |
-| Scrutiny | 200 | Skill | — |
-| Scholastic Lore (Judgement) | 200 | Skill | — |
-| Tech-Use | 200 | Skill | — |
-| Tracking | 200 | Skill | — |
+| [Intimidate](../skills/intimidate-skill.md) | 200 | Skill | — |
+| [Scrutiny](../skills/scrutiny-skill.md) | 200 | Skill | — |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Judgement) | 200 | Skill | — |
+| [Tech-Use](../skills/tech-use-skill.md) | 200 | Skill | — |
+| [Tracking](../skills/tracking-skill.md) | 200 | Skill | — |
 | [Melee Weapon Training (Chain)](../talents/melee-weapon-training.md) | 200 | Talent | — |
 | [Sound Constitution](../talents/sound-constitution.md) | 200 | Talent | — |
 | [Takedown](../talents/takedown.md) | 200 | Talent | — |
@@ -205,22 +205,22 @@ Rank 6, 6,000–7,999 xp. Leads to Stubjack.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Acrobatics | 100 | Skill | — |
-| Ciphers (Underworld) +10 | 100 | Skill | Ciphers (Underworld) |
-| Climb | 100 | Skill | — |
-| Common Lore (Underworld) +20 | 100 | Skill | Common Lore (Underworld) +10 |
-| Demolition | 100 | Skill | — |
-| Dodge +20 | 100 | Skill | Dodge +10 |
-| Sleight of Hand +10 | 100 | Skill | Sleight of Hand |
-| Swim +20 | 100 | Skill | Swim +10 |
+| [Acrobatics](../skills/acrobatics-skill.md) | 100 | Skill | — |
+| [Ciphers](../skills/ciphers-skill.md) (Underworld) +10 | 100 | Skill | Ciphers (Underworld) |
+| [Climb](../skills/climb-skill.md) | 100 | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) (Underworld) +20 | 100 | Skill | Common Lore (Underworld) +10 |
+| [Demolition](../skills/demolition-skill.md) | 100 | Skill | — |
+| [Dodge](../skills/dodge-skill.md) +20 | 100 | Skill | Dodge +10 |
+| [Sleight of Hand](../skills/sleight-of-hand-skill.md) +10 | 100 | Skill | Sleight of Hand |
+| [Swim](../skills/swim-skill.md) +20 | 100 | Skill | Swim +10 |
 | [Die Hard](../talents/die-hard.md) | 100 | Talent | WP 40 |
 | [Resistance (Cold)](../talents/resistance.md) | 100 | Talent | — |
 | [Resistance (Fear)](../talents/resistance.md) | 100 | Talent | — |
 | [Resistance (Heat)](../talents/resistance.md) | 100 | Talent | — |
 | [Two-Weapon Wielder (Melee)](../talents/two-weapon-wielder.md) | 100 | Talent | WS 35, Ag 35 |
-| Interrogation | 200 | Skill | — |
-| Intimidate +10 | 200 | Skill | Intimidation |
-| Medicae +10 | 200 | Skill | Medicae |
+| [Interrogation](../skills/interrogation-skill.md) | 200 | Skill | — |
+| [Intimidate](../skills/intimidate-skill.md) +10 | 200 | Skill | Intimidation |
+| [Medicae](../skills/medicae-skill.md) +10 | 200 | Skill | Medicae |
 | [Iron Jaw](../talents/iron-jaw.md) | 200 | Talent | T 40 |
 | [Melee Weapon Training (Power)](../talents/melee-weapon-training.md) | 200 | Talent | — |
 | [Step Aside](../talents/step-aside.md) | 200 | Talent | Ag 40, Dodge |
@@ -235,24 +235,24 @@ Rank 6, 6,000–7,999 xp. Leads to Shark.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Carouse +10 | 100 | Skill | Carouse |
-| Charm +10 | 100 | Skill | Charm |
-| Ciphers (Acolyte) +20 | 100 | Skill | Ciphers (Acolyte) +10 |
-| Common Lore (Imperial Creed) | 100 | Skill | — |
-| Common Lore (Imperium) +20 | 100 | Skill | Common Lore (Imperium) +10 |
-| Common Lore (War) | 100 | Skill | — |
-| Disguise | 100 | Skill | — |
-| Gamble +10 | 100 | Skill | Gamble |
-| Inquiry +10 | 100 | Skill | Inquiry |
-| Secret Tongue (Gutter) +20 | 100 | Skill | Secret Tongue (Gutter) +10 |
+| [Carouse](../skills/carouse-skill.md) +10 | 100 | Skill | Carouse |
+| [Charm](../skills/charm-skill.md) +10 | 100 | Skill | Charm |
+| [Ciphers](../skills/ciphers-skill.md) (Acolyte) +20 | 100 | Skill | Ciphers (Acolyte) +10 |
+| [Common Lore](../skills/common-lore-skill.md) (Imperial Creed) | 100 | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) (Imperium) +20 | 100 | Skill | Common Lore (Imperium) +10 |
+| [Common Lore](../skills/common-lore-skill.md) (War) | 100 | Skill | — |
+| [Disguise](../skills/disguise-skill.md) | 100 | Skill | — |
+| [Gamble](../skills/gamble-skill.md) +10 | 100 | Skill | Gamble |
+| [Inquiry](../skills/inquiry-skill.md) +10 | 100 | Skill | Inquiry |
+| [Secret Tongue](../skills/secret-tongue-skill.md) (Gutter) +20 | 100 | Skill | Secret Tongue (Gutter) +10 |
 | [Decadence](../talents/decadence.md) | 100 | Talent | T 30 |
 | [Exotic Weapon Training (Web Pistol)](../talents/exotic-weapon-training.md) | 100 | Talent | — |
 | [Mighty Shot](../talents/mighty-shot.md) | 100 | Talent | BS 40 |
 | [Total Recall](../talents/total-recall.md) | 100 | Talent | Int 30 |
-| Performer (Dancer) | 200 | Skill | — |
-| Performer (Musician) | 200 | Skill | — |
-| Performer (Singer) | 200 | Skill | — |
-| Wrangling +10 | 200 | Skill | Wrangling |
+| [Performer](../skills/performer-skill.md) (Dancer) | 200 | Skill | — |
+| [Performer](../skills/performer-skill.md) (Musician) | 200 | Skill | — |
+| [Performer](../skills/performer-skill.md) (Singer) | 200 | Skill | — |
+| [Wrangling](../skills/wrangling-skill.md) +10 | 200 | Skill | Wrangling |
 | [Gunslinger](../talents/gunslinger.md) | 200 | Talent | BS 40, Two-Weapon Wielder (Ballistic) |
 | [Hip Shooting](../talents/hip-shooting.md) | 200 | Talent | BS 40, Ag 40 |
 | [Peer (Military)](../talents/peer.md) | 200 | Talent | Fel 30 |
@@ -264,23 +264,23 @@ Rank 7, 8,000–9,999 xp. Leads to Gang Lord.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Acrobatics +10 | 100 | Skill | Acrobatics |
-| Ciphers (Acolyte) +20 | 100 | Skill | Ciphers (Acolyte) +10 |
-| Climb +10 | 100 | Skill | Climb |
-| Common Lore (Adeptus Arbites) +10 | 100 | Skill | Common Lore (Adeptus Arbites) |
-| Concealment +10 | 100 | Skill | Concealment |
-| Demolition +10 | 100 | Skill | Demolition |
-| Evaluate +20 | 100 | Skill | Evaluate +10 |
-| Navigation (Surface) +10 | 100 | Skill | Navigation (Surface) |
-| Search +10 | 100 | Skill | Search |
-| Security +10 | 100 | Skill | Security |
-| Shadowing | 100 | Skill | — |
-| Silent Move +10 | 100 | Skill | Silent Move |
+| [Acrobatics](../skills/acrobatics-skill.md) +10 | 100 | Skill | Acrobatics |
+| [Ciphers](../skills/ciphers-skill.md) (Acolyte) +20 | 100 | Skill | Ciphers (Acolyte) +10 |
+| [Climb](../skills/climb-skill.md) +10 | 100 | Skill | Climb |
+| [Common Lore](../skills/common-lore-skill.md) (Adeptus Arbites) +10 | 100 | Skill | Common Lore (Adeptus Arbites) |
+| [Concealment](../skills/concealment-skill.md) +10 | 100 | Skill | Concealment |
+| [Demolition](../skills/demolition-skill.md) +10 | 100 | Skill | Demolition |
+| [Evaluate](../skills/evaluate-skill.md) +20 | 100 | Skill | Evaluate +10 |
+| [Navigation](../skills/navigation-skill.md) (Surface) +10 | 100 | Skill | Navigation (Surface) |
+| [Search](../skills/search-skill.md) +10 | 100 | Skill | Search |
+| [Security](../skills/security-skill.md) +10 | 100 | Skill | Security |
+| [Shadowing](../skills/shadowing-skill.md) | 100 | Skill | — |
+| [Silent Move](../skills/silent-move-skill.md) +10 | 100 | Skill | Silent Move |
 | [Furious Assault](../talents/furious-assault.md) | 100 | Talent | WS 35 |
 | [True Grit](../talents/true-grit.md) | 100 | Talent | T 40 |
-| Ciphers (War Cant) | 200 | Skill | — |
-| Scholastic Lore (Tactica Imperialis) | 200 | Skill | — |
-| Tracking +10 | 200 | Skill | Tracking |
+| [Ciphers](../skills/ciphers-skill.md) (War Cant) | 200 | Skill | — |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Tactica Imperialis) | 200 | Skill | — |
+| [Tracking](../skills/tracking-skill.md) +10 | 200 | Skill | Tracking |
 | [Decadence](../talents/decadence.md) | 200 | Talent | T 30 |
 | [Jaded](../talents/jaded.md) | 200 | Talent | WP 30 |
 | [Heavy Weapon Training (Flame)](../talents/heavy-weapon-training.md) | 300 | Talent | — |
@@ -292,20 +292,20 @@ Rank 7, 8,000–9,999 xp. Leads to Charlatan.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Barter +20 | 100 | Skill | Barter +10 |
-| Blather +10 | 100 | Skill | Blather |
-| Charm +20 | 100 | Skill | Charm +10 |
-| Common Lore (Administratum) | 100 | Skill | — |
-| Common Lore (Ecclesiarchy) | 100 | Skill | — |
-| Deceive +10 | 100 | Skill | Deceive |
-| Disguise +10 | 100 | Skill | Disguise |
-| Gamble +20 | 100 | Skill | Gamble +10 |
-| Inquiry +10 | 100 | Skill | Inquiry |
-| Lip Reading | 100 | Skill | — |
-| Pilot (Civilian Craft) +10 | 100 | Skill | Pilot (Civilian Craft) |
-| Scholastic Lore (Heraldry) | 100 | Skill | — |
-| Sleight of Hand +10 | 100 | Skill | Sleight of Hand |
-| Trade (Copyist) | 100 | Skill | — |
+| [Barter](../skills/barter-skill.md) +20 | 100 | Skill | Barter +10 |
+| [Blather](../skills/blather-skill.md) +10 | 100 | Skill | Blather |
+| [Charm](../skills/charm-skill.md) +20 | 100 | Skill | Charm +10 |
+| [Common Lore](../skills/common-lore-skill.md) (Administratum) | 100 | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) (Ecclesiarchy) | 100 | Skill | — |
+| [Deceive](../skills/deceive-skill.md) +10 | 100 | Skill | Deceive |
+| [Disguise](../skills/disguise-skill.md) +10 | 100 | Skill | Disguise |
+| [Gamble](../skills/gamble-skill.md) +20 | 100 | Skill | Gamble +10 |
+| [Inquiry](../skills/inquiry-skill.md) +10 | 100 | Skill | Inquiry |
+| [Lip Reading](../skills/lip-reading-skill.md) | 100 | Skill | — |
+| [Pilot](../skills/pilot-skill.md) (Civilian Craft) +10 | 100 | Skill | Pilot (Civilian Craft) |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Heraldry) | 100 | Skill | — |
+| [Sleight of Hand](../skills/sleight-of-hand-skill.md) +10 | 100 | Skill | Sleight of Hand |
+| [Trade](../skills/trade-skill.md) (Copyist) | 100 | Skill | — |
 | [Blademaster](../talents/blademaster.md) | 100 | Talent | WS 30, Melee Weapon Training (any) |
 | [Pistol Training (Melta)](../talents/pistol-training.md) | 100 | Talent | — |
 | [Pistol Training (Plasma)](../talents/pistol-training.md) | 100 | Talent | — |
@@ -321,22 +321,22 @@ Rank 8, 10,000–14,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Acrobatics +20 | 100 | Skill | Acrobatics +10 |
-| Ciphers (Underworld) +20 | 100 | Skill | Ciphers (Underworld) +10 |
-| Climb +20 | 100 | Skill | Climb +10 |
-| Concealment +20 | 100 | Skill | Concealment +10 |
-| Contortionist | 100 | Skill | — |
-| Demolition +20 | 100 | Skill | Demolition +10 |
-| Inquiry +10 | 100 | Skill | Inquiry |
-| Navigation (Surface) +20 | 100 | Skill | Navigation (Surface) +10 |
-| Pilot (Civilian Craft) +10 | 100 | Skill | Pilot (Civilian Craft) |
-| Scholastic Lore (Cryptology) | 100 | Skill | — |
-| Search +20 | 100 | Skill | Search +10 |
-| Security +20 | 100 | Skill | Security +10 |
-| Shadowing +10 | 100 | Skill | Shadowing |
-| Silent Move +20 | 100 | Skill | Silent Move +10 |
-| Sleight of Hand +20 | 100 | Skill | Sleight of Hand +10 |
-| Tech-Use +10 | 100 | Skill | Tech-Use |
+| [Acrobatics](../skills/acrobatics-skill.md) +20 | 100 | Skill | Acrobatics +10 |
+| [Ciphers](../skills/ciphers-skill.md) (Underworld) +20 | 100 | Skill | Ciphers (Underworld) +10 |
+| [Climb](../skills/climb-skill.md) +20 | 100 | Skill | Climb +10 |
+| [Concealment](../skills/concealment-skill.md) +20 | 100 | Skill | Concealment +10 |
+| [Contortionist](../skills/contortionist-skill.md) | 100 | Skill | — |
+| [Demolition](../skills/demolition-skill.md) +20 | 100 | Skill | Demolition +10 |
+| [Inquiry](../skills/inquiry-skill.md) +10 | 100 | Skill | Inquiry |
+| [Navigation](../skills/navigation-skill.md) (Surface) +20 | 100 | Skill | Navigation (Surface) +10 |
+| [Pilot](../skills/pilot-skill.md) (Civilian Craft) +10 | 100 | Skill | Pilot (Civilian Craft) |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Cryptology) | 100 | Skill | — |
+| [Search](../skills/search-skill.md) +20 | 100 | Skill | Search +10 |
+| [Security](../skills/security-skill.md) +20 | 100 | Skill | Security +10 |
+| [Shadowing](../skills/shadowing-skill.md) +10 | 100 | Skill | Shadowing |
+| [Silent Move](../skills/silent-move-skill.md) +20 | 100 | Skill | Silent Move +10 |
+| [Sleight of Hand](../skills/sleight-of-hand-skill.md) +20 | 100 | Skill | Sleight of Hand +10 |
+| [Tech-Use](../skills/tech-use-skill.md) +10 | 100 | Skill | Tech-Use |
 | [Blademaster](../talents/blademaster.md) | 100 | Talent | WS 30, Melee Weapon Training (any) |
 | [Combat Master](../talents/combat-master.md) | 100 | Talent | WS 30 |
 | [Crippling Strike](../talents/crippling-strike.md) | 100 | Talent | WS 50 |
@@ -344,9 +344,9 @@ Rank 8, 10,000–14,999 xp.
 | [Exotic Weapon Training (Needle Pistol)](../talents/exotic-weapon-training.md) | 100 | Talent | — |
 | [Melee Weapon Training (Power)](../talents/melee-weapon-training.md) | 100 | Talent | — |
 | [Wall of Steel](../talents/wall-of-steel.md) | 100 | Talent | Ag 35 |
-| Logic | 200 | Skill | — |
+| [Logic](../skills/logic-skill.md) | 200 | Skill | — |
 | [Lightning Reflexes](../talents/lightning-reflexes.md) | 200 | Talent | — |
-| Forbidden Lore (Archaeotech) | 300 | Skill | — |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Archaeotech) | 300 | Skill | — |
 | [Sound Constitution](../talents/sound-constitution.md) | 300 | Talent | — |
 
 ### Charlatan
@@ -355,26 +355,26 @@ Rank 8, 10,000–14,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Blather +20 | 100 | Skill | Blather +10 |
-| Carouse +20 | 100 | Skill | Carouse +10 |
-| Common Lore (Machine Cult) | 100 | Skill | — |
-| Deceive +20 | 100 | Skill | Deceive +10 |
-| Disguise +20 | 100 | Skill | Disguise +10 |
-| Dodge +20 | 100 | Skill | Dodge +10 |
-| Interrogation +10 | 100 | Skill | Interrogation |
-| Intimidate +10 | 100 | Skill | Intimidation |
-| Lip Reading +10 | 100 | Skill | Lip Reading |
-| Pilot (Civilian Craft) +20 | 100 | Skill | Pilot (Civilian Craft) +10 |
-| Scholastic Lore (Cryptology) | 100 | Skill | — |
-| Scholastic Lore (Legend) | 100 | Skill | — |
-| Search +10 | 100 | Skill | Search |
-| Security +10 | 100 | Skill | Security |
-| Speak Language (High Gothic) | 100 | Skill | — |
+| [Blather](../skills/blather-skill.md) +20 | 100 | Skill | Blather +10 |
+| [Carouse](../skills/carouse-skill.md) +20 | 100 | Skill | Carouse +10 |
+| [Common Lore](../skills/common-lore-skill.md) (Machine Cult) | 100 | Skill | — |
+| [Deceive](../skills/deceive-skill.md) +20 | 100 | Skill | Deceive +10 |
+| [Disguise](../skills/disguise-skill.md) +20 | 100 | Skill | Disguise +10 |
+| [Dodge](../skills/dodge-skill.md) +20 | 100 | Skill | Dodge +10 |
+| [Interrogation](../skills/interrogation-skill.md) +10 | 100 | Skill | Interrogation |
+| [Intimidate](../skills/intimidate-skill.md) +10 | 100 | Skill | Intimidation |
+| [Lip Reading](../skills/lip-reading-skill.md) +10 | 100 | Skill | Lip Reading |
+| [Pilot](../skills/pilot-skill.md) (Civilian Craft) +20 | 100 | Skill | Pilot (Civilian Craft) +10 |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Cryptology) | 100 | Skill | — |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Legend) | 100 | Skill | — |
+| [Search](../skills/search-skill.md) +10 | 100 | Skill | Search |
+| [Security](../skills/security-skill.md) +10 | 100 | Skill | Security |
+| [Speak Language](../skills/speak-language-skill.md) (High Gothic) | 100 | Skill | — |
 | [Air of Authority](../talents/air-of-authority.md) | 100 | Talent | Fel 30 |
 | [Melee Weapon Training (Power)](../talents/melee-weapon-training.md) | 100 | Talent | — |
-| Medicae +10 | 200 | Skill | Medicae |
-| Scholastic Lore (Judgement) +10 | 200 | Skill | Scholastic Lore (Judgement) |
-| Tech-Use +10 | 200 | Skill | Tech-Use |
+| [Medicae](../skills/medicae-skill.md) +10 | 200 | Skill | Medicae |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Judgement) +10 | 200 | Skill | Scholastic Lore (Judgement) |
+| [Tech-Use](../skills/tech-use-skill.md) +10 | 200 | Skill | Tech-Use |
 | [Die Hard](../talents/die-hard.md) | 200 | Talent | WP 40 |
 | [Dual Shot](../talents/dual-shot.md) | 200 | Talent | Ag 40, Two-Weapon Wielder (Melee) |
 | [Furious Assault](../talents/furious-assault.md) | 200 | Talent | WS 35 |

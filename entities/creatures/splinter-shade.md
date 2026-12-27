@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 16
 
-**Skills:** Psyniscience (WP)
+**Skills:** [Psyniscience](../skills/psyniscience-skill.md) (WP)
 
 **Talents:** None
 

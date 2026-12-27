@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 12
 
-**Skills:** Awareness (Per), Climb (S) +10, Silent Move (Ag) +10, Tracking (Int) +20
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Climb](../skills/climb-skill.md) (S) +10, [Silent Move](../skills/silent-move-skill.md) (Ag) +10, [Tracking](../skills/tracking-skill.md) (Int) +20
 
 **Talents:** None
 

@@ -3,7 +3,7 @@ title: "Calixian Xeno-Arcanist (DH1)"
 slug: calixian-xeno-arcanist-dh1
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh1]
 tags: [alternate-rank, line-dh1]
 sources:
@@ -37,29 +37,29 @@ Careers: [Adept](../careers/adept-dh1.md).
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Awareness +20 | 100 | Skill | Awareness +10 |
-| Deceive | 100 | Skill | — |
-| Dodge | 100 | Skill | — |
-| Forbidden Lore (Mutants) | 100 | Skill | — |
-| Forbidden Lore (Inquisition) | 100 | Skill | — |
-| Forbidden Lore (Xenos) | 100 | Skill | — |
-| Inquiry +10 | 100 | Skill | Inquiry |
-| Medicae | 100 | Skill | — |
+| [Awareness](../skills/awareness-skill.md) +20 | 100 | Skill | Awareness +10 |
+| [Deceive](../skills/deceive-skill.md) | 100 | Skill | — |
+| [Dodge](../skills/dodge-skill.md) | 100 | Skill | — |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Mutants) | 100 | Skill | — |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Inquisition) | 100 | Skill | — |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Xenos) | 100 | Skill | — |
+| [Inquiry](../skills/inquiry-skill.md) +10 | 100 | Skill | Inquiry |
+| [Medicae](../skills/medicae-skill.md) | 100 | Skill | — |
 | [Sound Constitution](../talents/sound-constitution.md) | 100 | Talent | — |
-| Carouse | 200 | Skill | — |
-| Carouse +10 | 200 | Skill | Carouse |
-| Forbidden Lore (Xenos) +10 | 200 | Skill | Forbidden Lore (Xenos) |
-| Navigation (Stellar) +10 | 200 | Skill | Navigation (Stellar) |
-| Scholastic Lore (Cryptology) | 200 | Skill | — |
-| Tech Use | 200 | Skill | — |
+| [Carouse](../skills/carouse-skill.md) | 200 | Skill | — |
+| [Carouse](../skills/carouse-skill.md) +10 | 200 | Skill | Carouse |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Xenos) +10 | 200 | Skill | Forbidden Lore (Xenos) |
+| [Navigation](../skills/navigation-skill.md) (Stellar) +10 | 200 | Skill | Navigation (Stellar) |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Cryptology) | 200 | Skill | — |
+| [Tech Use](../skills/tech-use-skill.md) | 200 | Skill | — |
 | [Decadence](../talents/decadence.md) | 200 | Talent | T 30 |
 | [Heightened Senses (Sight)](../talents/heightened-senses.md) | 200 | Talent | — |
 | [Pistol Training (Needle)](../talents/pistol-training.md) | 200 | Talent | — |
 | [Talented (Forbidden Lore—Xenos)](../talents/talented.md) | 200 | Talent | Forbidden Lore (Xenos) |
-| Charm | 300 | Skill | — |
-| Pilot (Space Craft) | 300 | Skill | — |
-| Sleight of Hand | 300 | Skill | — |
+| [Charm](../skills/charm-skill.md) | 300 | Skill | — |
+| [Pilot](../skills/pilot-skill.md) (Space Craft) | 300 | Skill | — |
+| [Sleight of Hand](../skills/sleight-of-hand-skill.md) | 300 | Skill | — |
 | [Peer (Ordo Xenos)](../talents/peer.md) | 300 | Talent | Fel 30 |
-| Secret Tongue (Xenos—any one) May be taken multiple times. | 400 | Skill | — |
+| [Secret Tongue](../skills/secret-tongue-skill.md) (Xenos—any one) May be taken multiple times. | 400 | Skill | — |
 
 _Source: DH1 The Inquisitor's Handbook, p. 59, 60_

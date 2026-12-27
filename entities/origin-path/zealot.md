@@ -3,7 +3,7 @@ title: "Zealot"
 slug: zealot
 type: origin-path
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [rt]
 tags: [origin-path, lure-of-the-void, line-rt]
 sources:
@@ -18,7 +18,7 @@ Origin Path stage: [Lure of the Void](lure-of-the-void.md)
 
 Choose one of the following results and apply it to your character.
 
-- **Blessed Scars:** You gain +10 to Intimidate Tests and –10 to Charm Tests, and one poor-Craftsmanship bionic (you may spend 200 xp to upgrade it to common-Craftsmanship or a total of 300 xp to upgrade it to good-Craftsmanship).
+- **Blessed Scars:** You gain +10 to [Intimidate](../skills/intimidate-skill.md) Tests and –10 to [Charm](../skills/charm-skill.md) Tests, and one poor-Craftsmanship bionic (you may spend 200 xp to upgrade it to common-Craftsmanship or a total of 300 xp to upgrade it to good-Craftsmanship).
 - **Unnerving Clarity:** You gain +5 Willpower. You also suffer your choice of –5 Fellowship or 1d10 Insanity Points.
 - **Favoured of the Faithful:** You gain +5 Fellowship and the [Peer](../talents/peer.md) (Ecclesiarchy) Talent. You suffer –5 Toughness.
 

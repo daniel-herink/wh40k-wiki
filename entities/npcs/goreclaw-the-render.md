@@ -30,7 +30,7 @@ sources:
 
 **Total TB:** 14
 
-**Skills:** Athletics (S), Awareness +10 (Per), Command +10 (Fel), Dodge (Ag), Forbidden Lore (Daemonology) +10 (Int), Intimidate +20 (WP), Parry (WS), Survival (Per)
+**Skills:** [Athletics](../skills/athletics-skill.md) (S), [Awareness](../skills/awareness-skill.md) +10 (Per), [Command](../skills/command-skill.md) +10 (Fel), [Dodge](../skills/dodge-skill.md) (Ag), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Daemonology) +10 (Int), [Intimidate](../skills/intimidate-skill.md) +20 (WP), [Parry](../skills/parry-skill.md) (WS), [Survival](../skills/survival-skill.md) (Per)
 
 **Talents:** [Berserk Charge](../talents/berserk-charge.md), [Blood God’s Contempt](../talents/blood-gods-contempt.md), [Combat Master](../talents/combat-master.md), [Combat Sense](../talents/combat-sense.md), [Crippling Strike](../talents/crippling-strike.md), [Crushing Blow](../talents/crushing-blow.md), [Disturbing Voice](../talents/disturbing-voice.md), [Frenzy](../talents/frenzy.md), [Furious Assault](../talents/furious-assault.md), [Hammer Blow](../talents/hammer-blow.md), [Killing Strike](../talents/killing-strike.md), [Lightning Reflexes](../talents/lightning-reflexes.md), [Storm of Iron](../talents/storm-of-iron.md), [Street Fighting](../talents/street-fighting.md), [Swift Attack](../talents/swift-attack.md)
 

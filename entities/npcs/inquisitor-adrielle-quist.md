@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 21
 
-**Skills:** Awareness (Per), Charm (Fel) +10, Command (Fel) +10, Common Lore (All) (Int) +20, Deceive (Fel)+20, Dodge (Ag) +20, Forbidden Lore (All) (Int) +20, Invocation (WP), Literacy (Int) +10, Psyniscience (Per) +10, Scrutiny (Per), Speak Language (Low Gothic, High Gothic, Eldar) (Int), Tech-Use (Int) +10
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Charm](../skills/charm-skill.md) (Fel) +10, [Command](../skills/command-skill.md) (Fel) +10, [Common Lore](../skills/common-lore-skill.md) (All) (Int) +20, [Deceive](../skills/deceive-skill.md) (Fel)+20, [Dodge](../skills/dodge-skill.md) (Ag) +20, [Forbidden Lore](../skills/forbidden-lore-skill.md) (All) (Int) +20, [Invocation](../skills/invocation-skill.md) (WP), [Literacy](../skills/literacy-skill.md) (Int) +10, [Psyniscience](../skills/psyniscience-skill.md) (Per) +10, [Scrutiny](../skills/scrutiny-skill.md) (Per), [Speak Language](../skills/speak-language-skill.md) (Low Gothic, High Gothic, Eldar) (Int), [Tech-Use](../skills/tech-use-skill.md) (Int) +10
 
 **Talents:** [Air of Authority](../talents/air-of-authority.md), [Fearless](../talents/fearless.md), [Good Reputation](../talents/good-reputation.md) (Adeptus Mechanicus), [Master Orator](../talents/master-orator.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Universal), [Peer](../talents/peer.md) (Adeptus Mechanicus, Deathwatch, Inquisition), [Pistol Weapon Training](../talents/pistol-weapon-training.md) (Universal), [Psy Rating](../talents/psy-rating.md) (6), [Quick Draw](../talents/quick-draw.md), [Swift Attack](../talents/swift-attack.md), [Touched by the Fates](../talents/touched-by-the-fates.md) (3)
 

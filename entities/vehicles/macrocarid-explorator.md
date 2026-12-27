@@ -60,9 +60,9 @@ _Fan-made material._
 
 **Named without text:** Reinforced Hull, Environmentally Sealed, Searchlight, Smoke Launchers, [Blessed Autosimulacra](../gear/vehicle-upgrades.md#blessed-autosimulacra-vehicle)
 
-**Augury Scanner:** The driver of a Macrocarid Explorator may make a Challenging (+0) Awareness test as a Free Action to identify the exact location of any nearby enemies and allies. This Awareness test does not identify what the enemy is, nor remove any cover bonuses they have.
+**Augury Scanner:** The driver of a Macrocarid Explorator may make a Challenging (+0) [Awareness](../skills/awareness-skill.md) test as a Free Action to identify the exact location of any nearby enemies and allies. This Awareness test does not identify what the enemy is, nor remove any cover bonuses they have.
 
-**Servo-Rig:** A set of manipulators, actuators, repair tools, and weapons mounted to the Macrocarid Explorator, the Servo-Rig operator may attempt a Challenging (+0) Tech Use test on allied vehicles within 8m as a Half Action, allowing the vehicle to recover hull integrity equal to the Servo-Rig operator’s Intelligence Bonus plus the number of Degrees of Success on the test. This may be used on the Macrocarid Explorator itself. The Servo-Rig may be used as a weapon with the following profile. Servo Rig (8m, S/-/-, 3d10+10E, Pen 12)
+**Servo-Rig:** A set of manipulators, actuators, repair tools, and weapons mounted to the Macrocarid Explorator, the Servo-Rig operator may attempt a Challenging (+0) [Tech Use](../skills/tech-use-skill.md) test on allied vehicles within 8m as a Half Action, allowing the vehicle to recover hull integrity equal to the Servo-Rig operator’s Intelligence Bonus plus the number of Degrees of Success on the test. This may be used on the Macrocarid Explorator itself. The Servo-Rig may be used as a weapon with the following profile. Servo Rig (8m, S/-/-, 3d10+10E, Pen 12)
 
 **Power of the Machine Spirit:** When firing the vehicle's weapons, the vehicle driver may fire one additional weapon system. That weapon's firing is directed by the pilot character, but uses the Machine Spirit's BS of 50. The attack does not benefit from any Talents or other attributes the driver possesses (in effect, it is being fired by the Machine Spirit).
 

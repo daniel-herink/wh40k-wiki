@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 13
 
-**Skills:** Awareness (Per), Ciphers (Occult) (Int), Common Lore (Imperium, Koronus Expanse) (Int), Command (Fel), Deceive (Fel) +10, Forbidden Lore (Cults, Daemonology, Warp) (Int) +10, Intimidate (S) +10, Invocation (WP) +10, Psyniscience (Per), Secret Tongue (Cult) (Int), Speak Language (Low Gothic) (Int), Trade (Seer) (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Ciphers](../skills/ciphers-skill.md) (Occult) (Int), [Common Lore](../skills/common-lore-skill.md) (Imperium, Koronus Expanse) (Int), [Command](../skills/command-skill.md) (Fel), [Deceive](../skills/deceive-skill.md) (Fel) +10, [Forbidden Lore](../skills/forbidden-lore-skill.md) (Cults, Daemonology, Warp) (Int) +10, [Intimidate](../skills/intimidate-skill.md) (S) +10, [Invocation](../skills/invocation-skill.md) (WP) +10, [Psyniscience](../skills/psyniscience-skill.md) (Per), [Secret Tongue](../skills/secret-tongue-skill.md) (Cult) (Int), [Speak Language](../skills/speak-language-skill.md) (Low Gothic) (Int), [Trade](../skills/trade-skill.md) (Seer) (Int)
 
 **Talents:** [Dark Soul](../talents/dark-soul.md), [Fearless](../talents/fearless.md), [Jaded](../talents/jaded.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Primitive), [Peer](../talents/peer.md) (Renegade), [Pistol Weapon Training](../talents/pistol-weapon-training.md) (SP), [Psy Rating](../talents/psy-rating.md) 6, [Resistance](../talents/resistance.md) (Psychic Techniques)
 

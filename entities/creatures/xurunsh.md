@@ -29,7 +29,7 @@ sources:
 
 **Total TB:** 6
 
-**Skills:** Athletics (S), Awareness (Per)
+**Skills:** [Athletics](../skills/athletics-skill.md) (S), [Awareness](../skills/awareness-skill.md) (Per)
 
 **Talents:** [Fearless](../talents/fearless.md)
 

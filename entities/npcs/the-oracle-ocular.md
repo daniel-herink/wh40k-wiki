@@ -25,7 +25,7 @@ sources:
 
 **Wounds:** 9
 
-**Skills:** Awareness (Per), Chem-Use (Int), Common Lore (Tech) (Int), Common Lore (Machine Cult) (Int), Logic (Int) +10, Scholastic Lore (Archaic) (Int), Speak Language (Low Gothic, High Gothic) (Int), Secret Tongue (Techno-Cant) (Int) +10, Tech-Use (Int) +20
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Chem-Use](../skills/chem-use-skill.md) (Int), [Common Lore](../skills/common-lore-skill.md) (Tech) (Int), [Common Lore](../skills/common-lore-skill.md) (Machine Cult) (Int), [Logic](../skills/logic-skill.md) (Int) +10, [Scholastic Lore](../skills/scholastic-lore-skill.md) (Archaic) (Int), [Speak Language](../skills/speak-language-skill.md) (Low Gothic, High Gothic) (Int), [Secret Tongue](../skills/secret-tongue-skill.md) (Techno-Cant) (Int) +10, [Tech-Use](../skills/tech-use-skill.md) (Int) +20
 
 **Talents:** [Binary Chatter](../talents/binary-chatter.md), [Chem Geld](../talents/chem-geld.md), [Electrical Succour](../talents/electrical-succour.md), [Energy Cache](../talents/energy-cache.md), [Gun Blessing](../talents/gun-blessing.md), Luminem Charge, [Meditation](../talents/meditation.md), [Melee Weapons Training](../talents/melee-weapon-training.md) (Chain, Power, Primitive), [Pistol Training](../talents/pistol-training.md) (Bolt, Las, Plasma, SP)
 
@@ -47,7 +47,7 @@ Kronis directs the Acolytes to a small dwelling that lies almost directly behind
 
 Kronis’s grandson leads the Acolytes through a progression of fine buildings. A magnificent series of intricate gothic structures soon emerges to the Acolytes’ left. If any of them show an interest, the boy waves at the buildings and says, “The Magnopticon, sirs, the great university of Ambulon.” After twenty minutes of travelling, the characters arrive at an open courtyard sitting in the shadow of the Magnopticon. The open courtyard, already a rare sight on Ambulon, is rarer still for being empty, occupied only by a dark and steaming tunnel mouth; an intricate archway carved like a leering mouth that clearly leads down into the machine-city itself. The boy points solemnly. “There’s your road, sirs. Good luck.”
 
-Should a psyker succeed in making a Psyniscience Test, he can confirm that there is absolutely no trace of the warp within Ocular.
+Should a psyker succeed in making a [Psyniscience](../skills/psyniscience-skill.md) Test, he can confirm that there is absolutely no trace of the warp within Ocular.
 
 The Oracle’s profile can be found on page 49.
 

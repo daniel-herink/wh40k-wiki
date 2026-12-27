@@ -3,7 +3,7 @@ title: "Brother Szobczak"
 slug: brother-szobczak
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [npc, people-of-the-imperium, line-dw]
 sources:
@@ -26,7 +26,7 @@ sources:
 
 **Armour:** –
 
-**Skills:** Awareness (Per), Ciphers (Chapter Runes) (Int), Command (Fel) +30, Demolition (Int) +30, Intimidate (S) +20, Literacy, Logic (Int), Lore: Common (Deathwatch, Jericho Reach, Tech, War) (Int) +20, Lore: Forbidden (Adeptus Mechanicus, Archaeotech, Traitor Legions, Xenos) (Int), Lore: Scholastic (Codex Astartes, Tactica Imperialis) (Int) +20, Scrutiny (Per) +20, Search (Per), Speak Language (High Gothic, Low Gothic, Techna-Lingua) (Int), Tactics (Siege Warfare) +30, Tech-Use (Int) +30
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Ciphers](../skills/ciphers-skill.md) (Chapter Runes) (Int), [Command](../skills/command-skill.md) (Fel) +30, [Demolition](../skills/demolition-skill.md) (Int) +30, [Intimidate](../skills/intimidate-skill.md) (S) +20, [Literacy](../skills/literacy-skill.md), [Logic](../skills/logic-skill.md) (Int), [Lore: Common](../skills/common-lore-skill.md) (Deathwatch, Jericho Reach, Tech, War) (Int) +20, [Lore: Forbidden](../skills/forbidden-lore-skill.md) (Adeptus Mechanicus, Archaeotech, Traitor Legions, Xenos) (Int), [Lore: Scholastic](../skills/scholastic-lore-skill.md) (Codex Astartes, Tactica Imperialis) (Int) +20, [Scrutiny](../skills/scrutiny-skill.md) (Per) +20, [Search](../skills/search-skill.md) (Per), [Speak Language](../skills/speak-language-skill.md) (High Gothic, Low Gothic, Techna-Lingua) (Int), [Tactics](../skills/tactics-skill.md) (Siege Warfare) +30, [Tech-Use](../skills/tech-use-skill.md) (Int) +30
 
 **Talents:** [Air of Authority](../talents/air-of-authority.md), [Ambidextrous](../talents/ambidextrous.md), [Call to Vengeance](../talents/call-to-vengeance.md), [Deathwatch Training](../talents/deathwatch-training.md), [Combat Sense](../talents/combat-sense.md), [Crack Shot](../talents/crack-shot.md), [Exemplar of Honour](../talents/exemplar-of-honour.md), [Fearless](../talents/fearless.md), [Hatred](../talents/hatred.md) (Xenos), [Into the Jaws of Hell](../talents/into-the-jaws-of-hell.md), [Litany of Hate](../talents/litany-of-hate.md), [Killing Strike](../talents/killing-strike.md), [Master Enginseer](../talents/master-enginseer.md), [Mighty Shot](../talents/mighty-shot.md), [Nerves of Steel](../talents/nerves-of-steel.md), [Peer](../talents/peer.md) (Adeptus Astartes), [Resistance](../talents/resistance.md) (Psychic Powers), [Siegecraft](../talents/siegecraft.md), [Stalwart Defence](../talents/stalwart-defence.md), [Storm of Iron](../talents/storm-of-iron.md), [Talented](../talents/talented.md) (Tactics (Siege Warfare)), [Touched by the Fates](../talents/touched-by-the-fates.md) (3), [Wisdom of the Ancients](../talents/wisdom-of-the-ancients.md)
 

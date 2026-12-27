@@ -3,7 +3,7 @@ title: "Arch-Heretek (RT)"
 slug: arch-heretek-rt
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [rt]
 tags: [alternate-rank, line-rt]
 sources:
@@ -31,7 +31,7 @@ Becoming an Arch-Heretek, however, is more challenging. To survive long enough t
 
 **Alternate Rank:** Rank 2 or Higher (7,000 xp)
 
-**Other Requirements:** The Explorer must have the Tech-Use skill, and have experimented with technology without the sanction of the Adeptus Mechanicus. Alternatively, the Explorer must be a Tech-Priest who has defied the laws and strictures of the Cult Mechanicus.
+**Other Requirements:** The Explorer must have the [Tech-Use](../skills/tech-use-skill.md) skill, and have experimented with technology without the sanction of the Adeptus Mechanicus. Alternatively, the Explorer must be a Tech-Priest who has defied the laws and strictures of the Cult Mechanicus.
 
 **Special:** Arch-Hereteks automatically receive the Talent Enemy (Mechanicus).
 
@@ -41,21 +41,21 @@ Talents and traits introduced here: [Apostate Mechanic](../talents/apostate-mech
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Logic | 100 | Skill | — |
-| Common Lore (Tech) | 200 | Skill | — |
-| Common Lore (Tech) +10 | 200 | Skill | Common Lore (Tech) |
-| Forbidden Lore (Archeotech) | 200 | Skill | — |
-| Forbidden Lore (Warp) | 200 | Skill | — |
-| Forbidden Lore (Xenos) | 200 | Skill | — |
-| Secret Tongue (Tech) | 200 | Skill | — |
-| Secret Tongue (Tech) +10 | 200 | Skill | Secret Tongue (Tech) |
-| Security | 200 | Skill | — |
-| Security +10 | 300 | Skill | Security |
-| Trade (Technomat) | 300 | Skill | — |
-| Tech-Use +10 | 400 | Skill | Tech-Use |
-| Forbidden Lore (Archeotech) +10 | 500 | Skill | Forbidden Lore (Archeotech) |
-| Forbidden Lore (Warp) +10 | 500 | Skill | Forbidden Lore (Warp) |
-| Forbidden Lore (Xenos)+10 | 500 | Skill | Forbidden Lore (Xenos) |
+| [Logic](../skills/logic-skill.md) | 100 | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) (Tech) | 200 | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) (Tech) +10 | 200 | Skill | Common Lore (Tech) |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Archeotech) | 200 | Skill | — |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Warp) | 200 | Skill | — |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Xenos) | 200 | Skill | — |
+| [Secret Tongue](../skills/secret-tongue-skill.md) (Tech) | 200 | Skill | — |
+| [Secret Tongue](../skills/secret-tongue-skill.md) (Tech) +10 | 200 | Skill | Secret Tongue (Tech) |
+| [Security](../skills/security-skill.md) | 200 | Skill | — |
+| [Security](../skills/security-skill.md) +10 | 300 | Skill | Security |
+| [Trade](../skills/trade-skill.md) (Technomat) | 300 | Skill | — |
+| [Tech-Use](../skills/tech-use-skill.md) +10 | 400 | Skill | Tech-Use |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Archeotech) +10 | 500 | Skill | Forbidden Lore (Archeotech) |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Warp) +10 | 500 | Skill | Forbidden Lore (Warp) |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Xenos)+10 | 500 | Skill | Forbidden Lore (Xenos) |
 | [Binary Chatter](../talents/binary-chatter.md) | 200 | Talent | — |
 | [Feedback Screech](../talents/feedback-screech.md) | 300 | Talent | Mechanicus Implants |
 | [Logis Implant](../talents/logis-implant.md) | 400 | Talent | — |

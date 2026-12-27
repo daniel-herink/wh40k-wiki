@@ -43,7 +43,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Total TB:** 3
 
-**Skills:** Acrobatics (Ag) +10, Awareness (Per) +20, Common Lore (Dark Eldar) (Int) +10, Dodge (Ag) +10, Intimidate (S) +10, Silent Move (Ag) +10, Sleight of Hand (Ag)
+**Skills:** [Acrobatics](../skills/acrobatics-skill.md) (Ag) +10, [Awareness](../skills/awareness-skill.md) (Per) +20, [Common Lore](../skills/common-lore-skill.md) (Dark Eldar) (Int) +10, [Dodge](../skills/dodge-skill.md) (Ag) +10, [Intimidate](../skills/intimidate-skill.md) (S) +10, [Silent Move](../skills/silent-move-skill.md) (Ag) +10, [Sleight of Hand](../skills/sleight-of-hand-skill.md) (Ag)
 
 **Talents:** [Bulging Biceps](../talents/bulging-biceps.md), [Catfall](../talents/catfall.md), [Dark Soul](../talents/dark-soul.md), [Deadeye Shot](../talents/deadeye-shot.md), [Hard Target](../talents/hard-target.md), [Heightened Senses](../talents/heightened-senses.md) (Hearing, Sight), [Hip Shooting](../talents/hip-shooting.md), [Kabalite Weapon Training](../talents/kabalite-weapon-training.md), [Lightning Reflexes](../talents/lightning-reflexes.md), [Mighty Shot](../talents/mighty-shot.md), [Pity the Weak](../talents/pity-the-weak.md), [Sprint](../talents/sprint.md)
 
@@ -83,7 +83,7 @@ _Source: RT The Soul Reaver, p. 127_
 
 **Total TB:** 4
 
-**Skills:** Acrobatic (Ag) +10, Awareness (Per) +10, Deceive, Dodge (Ag), Inquiry (Fel) +10, Scrutiny (Per), Sleight Stealth (Ag), Tech-Use (Int)
+**Skills:** [Acrobatic](../skills/acrobatics-skill.md) (Ag) +10, [Awareness](../skills/awareness-skill.md) (Per) +10, [Deceive](../skills/deceive-skill.md), [Dodge](../skills/dodge-skill.md) (Ag), [Inquiry](../skills/inquiry-skill.md) (Fel) +10, [Scrutiny](../skills/scrutiny-skill.md) (Per), Sleight [Stealth](../skills/stealth-skill.md) (Ag), [Tech-Use](../skills/tech-use-skill.md) (Int)
 
 **Talents:** [Assassin Strike](../talents/assassin-strike.md), [Bulging Biceps](../talents/bulging-biceps.md), [Hard Target](../talents/hard-target.md), [Heightened Senses](../talents/heightened-senses.md) (Sight), [Hip Shooting](../talents/hip-shooting.md), [Lightning Reflexes](../talents/lightning-reflexes.md), [Nerves of Steel](../talents/nerves-of-steel.md)
 
@@ -157,7 +157,7 @@ _Source: OW Enemies of the Imperium, p. 89–90_
 
 **Armour:** 4 on all locations, total defence 8
 
-**Skills:** Acrobatic (Ag) +10, Awareness (Per) +10, Deceive, Dodge (Ag), Inquiry (Fel) +10, Scrutiny (Per), Stealth (Ag)
+**Skills:** [Acrobatic](../skills/acrobatics-skill.md) (Ag) +10, [Awareness](../skills/awareness-skill.md) (Per) +10, [Deceive](../skills/deceive-skill.md), [Dodge](../skills/dodge-skill.md) (Ag), [Inquiry](../skills/inquiry-skill.md) (Fel) +10, [Scrutiny](../skills/scrutiny-skill.md) (Per), [Stealth](../skills/stealth-skill.md) (Ag)
 
 **Talents:** Acrobatics, [Assassin Strike](../talents/assassin-strike.md), [Bulging Biceps](../talents/bulging-biceps.md), [Catfall](../talents/catfall.md), [Hip Shooting](../talents/hip-shooting.md), [Leap Up](../talents/leap-up.md), [Preternatural Speed](../talents/preternatural-speed.md), [Quick Draw](../talents/quick-draw.md)
 

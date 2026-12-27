@@ -25,7 +25,7 @@ sources:
 
 **Wounds:** 18
 
-**Skills:** Climb (S), Common Lore (Local) (Int), Speak Language (Low Gothic) (Int), Survival (Int)
+**Skills:** [Climb](../skills/climb-skill.md) (S), [Common Lore](../skills/common-lore-skill.md) (Local) (Int), [Speak Language](../skills/speak-language-skill.md) (Low Gothic) (Int), [Survival](../skills/survival-skill.md) (Int)
 
 **Talents:** [Berserk Charge](../talents/berserk-charge.md), [Swift Attack](../talents/swift-attack.md), [Furious Assault](../talents/furious-assault.md)
 

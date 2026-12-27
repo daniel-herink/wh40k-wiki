@@ -25,7 +25,7 @@ sources:
 
 **Wounds:** 16
 
-**Skills:** Awareness (Per) +10, Carouse (T), Charm (Fel) +10, Command (Fel) +10, Deceive (Fel) +20, Dodge (Ag) +10, Literacy (Int), Scholastic Lore (Heraldry), Scrutiny (Per) +10
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +10, [Carouse](../skills/carouse-skill.md) (T), [Charm](../skills/charm-skill.md) (Fel) +10, [Command](../skills/command-skill.md) (Fel) +10, [Deceive](../skills/deceive-skill.md) (Fel) +20, [Dodge](../skills/dodge-skill.md) (Ag) +10, [Literacy](../skills/literacy-skill.md) (Int), [Scholastic Lore](../skills/scholastic-lore-skill.md) (Heraldry), [Scrutiny](../skills/scrutiny-skill.md) (Per) +10
 
 **Talents:** [Master Orator](../talents/master-orator.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Primitive). Pistol Weapon Training (Las)
 

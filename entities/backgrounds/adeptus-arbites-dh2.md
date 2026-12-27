@@ -3,7 +3,7 @@ title: "Adeptus Arbites (DH2)"
 slug: adeptus-arbites-dh2
 type: dh2-background
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dh2]
 tags: [background, line-dh2]
 sources:
@@ -20,13 +20,13 @@ Keepers of the Imperium's laws, who see that the rule of the Emperor is brought 
 
 ## Rules
 
-**Starting Skills:** Awareness, Common Lore (Adeptus Arbites, Underworld), Inquiry or Interrogation, Intimidate, Scrutiny
+**Starting Skills:** [Awareness](../skills/awareness-skill.md), [Common Lore](../skills/common-lore-skill.md) (Adeptus Arbites, Underworld), [Inquiry](../skills/inquiry-skill.md) or [Interrogation](../skills/interrogation-skill.md), [Intimidate](../skills/intimidate-skill.md), [Scrutiny](../skills/scrutiny-skill.md)
 
 **Starting Talents:** [Weapon Training](../talents/weapon-training.md) (Shock or Solid Projectile)
 
 **Starting Equipment:** Shotgun or shock maul, Enforcer light carapace armour or carapace chestplate, 3 doses of stimm, manacles, 12 lho sticks
 
-**Background Bonus:** _The Face of the Law:_ An Arbitrator can re-roll any Intimidation and Interrogation test, and can substitute his Willpower bonus for his degrees of success on these tests.
+**Background Bonus:** _The Face of the Law:_ An Arbitrator can re-roll any [Intimidation](../skills/intimidate-skill.md) and [Interrogation](../skills/interrogation-skill.md) test, and can substitute his Willpower bonus for his degrees of success on these tests.
 
 **Background Aptitude:** Offence or Defence
 

@@ -31,7 +31,7 @@ sources:
 
 **Total TB:** 3
 
-**Skills:** Command (Fel) +20, Deceive (Fel) +20, Interrogation (Will) +20, Intimidate (Will) +20, Scrutiny (Per)
+**Skills:** [Command](../skills/command-skill.md) (Fel) +20, [Deceive](../skills/deceive-skill.md) (Fel) +20, [Interrogation](../skills/interrogation-skill.md) (Will) +20, [Intimidate](../skills/intimidate-skill.md) (Will) +20, [Scrutiny](../skills/scrutiny-skill.md) (Per)
 
 **Talents:** [Inspire Wrath](../talents/inspire-wrath.md), [Pity the Weak](../talents/pity-the-weak.md)
 

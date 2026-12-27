@@ -3,7 +3,7 @@ title: "Lord General Castus Iacton"
 slug: lord-general-castus-iacton
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [npc, people-of-the-imperium, line-dw]
 sources:
@@ -25,7 +25,7 @@ sources:
 
 **Wounds:** 17
 
-**Skills:** Awareness (Per), Carouse (T), Charm (Fel), Ciphers (Imperial Code) (Int), Command (Fel) +20, Common Lore (Imperium, Imperial Guard, War) (Int) +20, Deceive (Fel), Dodge (Ag) +10, Intimidate (S) +10, Literacy (Int), Scholastic Lore (Tactica Imperialis) +20; Scrutiny (Per), Speak Language (Low Gothic, High Gothic, (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Carouse](../skills/carouse-skill.md) (T), [Charm](../skills/charm-skill.md) (Fel), [Ciphers](../skills/ciphers-skill.md) (Imperial Code) (Int), [Command](../skills/command-skill.md) (Fel) +20, [Common Lore](../skills/common-lore-skill.md) (Imperium, Imperial Guard, War) (Int) +20, [Deceive](../skills/deceive-skill.md) (Fel), [Dodge](../skills/dodge-skill.md) (Ag) +10, [Intimidate](../skills/intimidate-skill.md) (S) +10, [Literacy](../skills/literacy-skill.md) (Int), [Scholastic Lore](../skills/scholastic-lore-skill.md) (Tactica Imperialis) +20; [Scrutiny](../skills/scrutiny-skill.md) (Per), [Speak Language](../skills/speak-language-skill.md) (Low Gothic, High Gothic, (Int)
 
 **Talents:** [Air of Authority](../talents/air-of-authority.md), [Basic Weapon Training](../talents/basic-weapon-training.md) (Universal), [Good Reputation](../talents/good-reputation.md) (Imperial Guard, Planetary Defence Forces), [Master Orator](../talents/master-orator.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Universal), [Peer](../talents/peer.md) (Imperial Guard, Imperial Navy, Inquisition), [Pistol Weapon Training](../talents/pistol-weapon-training.md) (Universal), [Swift Attack](../talents/swift-attack.md)
 

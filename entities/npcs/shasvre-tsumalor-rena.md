@@ -26,7 +26,7 @@ sources:
 
 **Armour:** XV88 Broadside Suit (All 12)
 
-**Skills:** Awareness (Per), Command (Fel), Lore: Common (Tau Empire) (Int), Speak Language (Tau, Kroot) (Int), Tactics (Assault Doctrine, Recon and Stealth) (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Command](../skills/command-skill.md) (Fel), [Lore: Common](../skills/common-lore-skill.md) (Tau Empire) (Int), [Speak Language](../skills/speak-language-skill.md) (Tau, Kroot) (Int), [Tactics](../skills/tactics-skill.md) (Assault Doctrine, Recon and Stealth) (Int)
 
 **Talents:** [Ambidextrous](../talents/ambidextrous.md), [Dual Shot](../talents/dual-shot.md), [Independent Targeting](../talents/independent-targeting.md)
 

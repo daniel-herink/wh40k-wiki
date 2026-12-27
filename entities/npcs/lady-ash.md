@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 19
 
-**Skills:** Awareness (Per) +20, Ciphers (Occult) (Int), Common Lore (Imperium, Koronus Expanse) (Int), Command (Fel), Deceive (Fel) +10, Dodge (Ag) +10, Forbidden Lore (Daemonology, Warp) (Int) +10, Intimidate (S) +10, Invocation (WP) +20, Psyniscience (Per) +20, Speak Language (Low Gothic) (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +20, [Ciphers](../skills/ciphers-skill.md) (Occult) (Int), [Common Lore](../skills/common-lore-skill.md) (Imperium, Koronus Expanse) (Int), [Command](../skills/command-skill.md) (Fel), [Deceive](../skills/deceive-skill.md) (Fel) +10, [Dodge](../skills/dodge-skill.md) (Ag) +10, [Forbidden Lore](../skills/forbidden-lore-skill.md) (Daemonology, Warp) (Int) +10, [Intimidate](../skills/intimidate-skill.md) (S) +10, [Invocation](../skills/invocation-skill.md) (WP) +20, [Psyniscience](../skills/psyniscience-skill.md) (Per) +20, [Speak Language](../skills/speak-language-skill.md) (Low Gothic) (Int)
 
 **Talents:** [Dark Soul](../talents/dark-soul.md), [Fearless](../talents/fearless.md), [Jaded](../talents/jaded.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Primitive), [Pistol Weapon Training](../talents/pistol-weapon-training.md) (Universal), [Psy Rating](../talents/psy-rating.md) 6, [Resistance](../talents/resistance.md) (Psychic Techniques)
 

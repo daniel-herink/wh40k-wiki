@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 3
 
-**Skills:** Awareness (Per) +10, Carouse (T), Dodge (Ag), Scrutiny (Per), Shadowing (Ag), Sleight of Hand (Ag), Speak Language (Low Gothic) (Int), Tracking (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +10, [Carouse](../skills/carouse-skill.md) (T), [Dodge](../skills/dodge-skill.md) (Ag), [Scrutiny](../skills/scrutiny-skill.md) (Per), [Shadowing](../skills/shadowing-skill.md) (Ag), [Sleight of Hand](../skills/sleight-of-hand-skill.md) (Ag), [Speak Language](../skills/speak-language-skill.md) (Low Gothic) (Int), [Tracking](../skills/tracking-skill.md) (Int)
 
 **Talents:** [Ambidextrous](../talents/ambidextrous.md), [Basic Weapon Training](../talents/basic-weapon-training.md) (Universal), [Crack Shot](../talents/crack-shot.md), [Deadeye Shot](../talents/deadeye-shot.md), [Dual Shot](../talents/dual-shot.md), [Gunslinger](../talents/gunslinger.md), [Hip Shooting](../talents/hip-shooting.md), [Independent Targeting](../talents/independent-targeting.md), [Lightning Reflexes](../talents/lightning-reflexes.md), [Marksman](../talents/marksman.md), [Nerves of Steel](../talents/nerves-of-steel.md), [Pistol Weapon Training](../talents/pistol-weapon-training.md) (Universal), [Quick Draw](../talents/quick-draw.md), [Rapid Reload](../talents/rapid-reload.md), [Two Weapon Wielder](../talents/two-weapon-wielder.md)
 

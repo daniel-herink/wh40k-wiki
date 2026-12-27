@@ -33,7 +33,7 @@ sources:
 | Armour | — | 3 | 3 | 3 | 3 | 3 |
 | Total defence | 2 | 7 | 7 | 7 | 7 | 7 |
 
-**Skills:** Athletics (S) +10, Intimidate (S) +10
+**Skills:** [Athletics](../skills/athletics-skill.md) (S) +10, [Intimidate](../skills/intimidate-skill.md) (S) +10
 
 **Talents:** [Bulging Biceps](../talents/bulging-biceps.md), [Crushing Blow](../talents/crushing-blow.md) (included in profile)
 

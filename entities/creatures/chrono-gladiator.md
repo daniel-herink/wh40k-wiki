@@ -3,7 +3,7 @@ title: "Chrono-gladiator"
 slug: chrono-gladiator
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [rt]
 tags: [creature, tech-heresy-and-constructs, line-rt]
 sources:
@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 6
 
-**Skills:** Awareness (Per), Intimidate (S) +10
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Intimidate](../skills/intimidate-skill.md) (S) +10
 
 **Talents:** [Ambidextrous](../talents/ambidextrous.md), [Autosanguine](../talents/autosanguine.md), [Crushing Blow](../talents/crushing-blow.md), [Fearless](../talents/fearless.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Universal), [Two-Weapon Wielder](../talents/two-weapon-wielder.md) (Melee)
 

@@ -25,7 +25,7 @@ sources:
 
 **Wounds:** 20
 
-**Skills:** Awareness (Per) +10, Barter (Fel) +10, Common Lore (Ork) (Int) +10, Intimidate (S) +10
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +10, [Barter](../skills/barter-skill.md) (Fel) +10, [Common Lore](../skills/common-lore-skill.md) (Ork) (Int) +10, [Intimidate](../skills/intimidate-skill.md) (S) +10
 
 **Talents:** [Air of Authority](../talents/air-of-authority.md), [Basic Weapon Training](../talents/basic-weapon-training.md) (Primitive, SP), [Bulging Biceps](../talents/bulging-biceps.md), [Crushing Blow](../talents/crushing-blow.md), [Furious Assault](../talents/furious-assault.md), [Hardy](../talents/hardy.md), [Iron Discipline](../talents/iron-discipline.md), [Iron Jaw](../talents/iron-jaw.md), [Lightning Reflexes](../talents/lightning-reflexes.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Chain, Primitive, Power), [Pistol Weapon Training](../talents/pistol-weapon-training.md) (Primitive, SP), [Resistance](../talents/resistance.md) (Cold, Heat, Radiation), [True Grit](../talents/true-grit.md)
 

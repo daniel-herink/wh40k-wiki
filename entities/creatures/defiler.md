@@ -30,7 +30,7 @@ sources:
 
 **Total TB:** 12
 
-**Skills:** Awareness (Per), Parry (WS)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Parry](../skills/parry-skill.md) (WS)
 
 **Talents:** [Combat Master](../talents/combat-master.md), [Furious Assault](../talents/furious-assault.md), [Independent Targeting](../talents/independent-targeting.md), [Two-Weapon Wielder](../talents/two-weapon-wielder.md) (Melee)
 

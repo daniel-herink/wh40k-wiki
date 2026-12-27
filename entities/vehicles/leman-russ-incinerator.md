@@ -57,7 +57,7 @@ _Fan-made material._
 
 **Explorator Adaptions:** The vehicle has a PR20 defensive “field” against weapons with the [Blast](../qualities/blast-quality.md), [Spray](../qualities/spray-quality.md), or [Flame](../qualities/flame-quality.md) Quality. This field, being a representation of sealed spaces, does not overload. The vehicle is capable of operating in the void or lack of atmosphere, containing 6 hours of air. The crew and passengers are protected from toxic gas or other environmental effects. The vehicle treats all terrain as open terrain. However, the vehicle is incapable of mounting sponsons.
 
-**Auxiliary Drive:** Tech Use tests to repair this vehicle gain a +20 bonus. When attempting to specifically restore a Drive Damaged result, the Tech Use test is considered two steps easier in addition.
+**Auxiliary Drive:** [Tech Use](../skills/tech-use-skill.md) tests to repair this vehicle gain a +20 bonus. When attempting to specifically restore a Drive Damaged result, the Tech Use test is considered two steps easier in addition.
 
 **Reinforced Hull:** When the vehicle receives Critical Damage, halve the total (rounding up) and then apply the result. This ability does not affect rolls on the Vehicle Critical Hit Charts caused by Righteous Fury.
 

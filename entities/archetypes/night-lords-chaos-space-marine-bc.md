@@ -3,7 +3,7 @@ title: "Night Lords Chaos Space Marine (BC)"
 slug: night-lords-chaos-space-marine-bc
 type: bc-archetype
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [bc]
 tags: [archetype, line-bc]
 sources:
@@ -23,7 +23,7 @@ Black Crusade [archetype](archetypes.md).
 
 **Characteristic Bonus:** The Night Lord gains +5 Strength and Willpower, 15 Corruption Points, and +9 Infamy
 
-**Starting Skills:** Acrobatics, Awareness +10, Commerce or Survival, Common Lore (War and one other), Deceive, Dodge +10 or Parry +10, Forbidden Lore (Heresy) or (Pirates), Intimidate, Intimidate +10 or Scrutiny, Operate (Aeronautica), Security or Stealth, Tech-Use
+**Starting Skills:** [Acrobatics](../skills/acrobatics-skill.md), [Awareness](../skills/awareness-skill.md) +10, [Commerce](../skills/commerce-skill.md) or [Survival](../skills/survival-skill.md), [Common Lore](../skills/common-lore-skill.md) (War and one other), [Deceive](../skills/deceive-skill.md), [Dodge](../skills/dodge-skill.md) +10 or [Parry](../skills/parry-skill.md) +10, [Forbidden Lore](../skills/forbidden-lore-skill.md) (Heresy) or (Pirates), [Intimidate](../skills/intimidate-skill.md), [Intimidate](../skills/intimidate-skill.md) +10 or [Scrutiny](../skills/scrutiny-skill.md), [Operate](../skills/operate-skill.md) (Aeronautica), [Security](../skills/security-skill.md) or [Stealth](../skills/stealth-skill.md), [Tech-Use](../skills/tech-use-skill.md)
 
 **Starting Talents:** [Ancient Warrior](../talents/ancient-warrior.md), [Cold Hearted](../talents/cold-hearted.md), [Counter-Attack](../talents/counter-attack.md) or [Furious Assault](../talents/furious-assault.md) or [Two-Weapon Wielder](../talents/two-weapon-wielder.md), [Jaded](../talents/jaded.md), [Lightning Reflexes](../talents/lightning-reflexes.md), [Paranoia](../talents/paranoia.md), [Raptor](../talents/raptor.md) or [Takedown](../talents/takedown.md), [Sure Strike](../talents/sure-strike.md) or [Deadeye Shot](../talents/deadeye-shot.md)
 
@@ -43,7 +43,7 @@ The Night Lords are renowned for their ability to utilise the cover of darkness 
 
 ### Terror Tactics
 
-Night Lords Chaos Space Marines are among the most dreaded enemies of the Imperium of Man. They specialise in terrifying their foes with horrendous displays of carnage and psychological warfare that drives even the most hardened fighters into paroxysms of fear. A Night Lord may spend Infamy Points to grant himself and his allies the Fear Trait (to a maximum of 4) for the remainder of a session. Each rank in Fear awarded requires the expenditure of two Infamy Points, then two days of preparation and a successful Hard (–20) Intimidate Test. The GM may modify the difficulty based on the Night Lord’s actions and also require additional Skill Checks depending on the situation. Night Lords Chaos Space Marines begin play as Unaligned.
+Night Lords Chaos Space Marines are among the most dreaded enemies of the Imperium of Man. They specialise in terrifying their foes with horrendous displays of carnage and psychological warfare that drives even the most hardened fighters into paroxysms of fear. A Night Lord may spend Infamy Points to grant himself and his allies the Fear Trait (to a maximum of 4) for the remainder of a session. Each rank in Fear awarded requires the expenditure of two Infamy Points, then two days of preparation and a successful Hard (–20) [Intimidate](../skills/intimidate-skill.md) Test. The GM may modify the difficulty based on the Night Lord’s actions and also require additional Skill Checks depending on the situation. Night Lords Chaos Space Marines begin play as Unaligned.
 
 _Source: BC Tome of Blood, p. 31–32_
 

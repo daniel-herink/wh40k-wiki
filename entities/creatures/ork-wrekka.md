@@ -26,7 +26,7 @@ sources:
 
 **Armour:** Crude Voidsuit (All 3, Horde 3)
 
-**Skills:** Awareness (Per), Demolitions (Int), Dodge (Ag), Intimidate (S), Lore: Common (Ork) (Int), Speak Language (Ork) (Int), Tech-Use (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Demolitions](../skills/demolition-skill.md) (Int), [Dodge](../skills/dodge-skill.md) (Ag), [Intimidate](../skills/intimidate-skill.md) (S), [Lore: Common](../skills/common-lore-skill.md) (Ork) (Int), [Speak Language](../skills/speak-language-skill.md) (Ork) (Int), [Tech-Use](../skills/tech-use-skill.md) (Int)
 
 **Talents:** [Bulging Biceps](../talents/bulging-biceps.md), [Crushing Blow](../talents/crushing-blow.md), [Furious Assault](../talents/furious-assault.md), [Hardy](../talents/hardy.md), [Iron Jaw](../talents/iron-jaw.md), [Street Fighting](../talents/street-fighting.md), [True Grit](../talents/true-grit.md)
 

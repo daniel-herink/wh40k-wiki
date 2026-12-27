@@ -3,7 +3,7 @@ title: "Murder Servitor"
 slug: murder-servitor
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc, ow]
 tags: [creature, servitors-and-servo-skulls, line-bc, line-ow]
 sources:
@@ -36,7 +36,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Wounds:** 10
 
-**Skills:** Awareness, Stealth
+**Skills:** [Awareness](../skills/awareness-skill.md), [Stealth](../skills/stealth-skill.md)
 
 **Armour:** Armour Plates (AP 6)
 
@@ -76,7 +76,7 @@ _Source: BC Broken Chains, p. 31_
 
 **Total TB:** 4
 
-**Skills:** Athletics (S), Awareness (Per), Dodge (Ag), Stealth (Ag)
+**Skills:** [Athletics](../skills/athletics-skill.md) (S), [Awareness](../skills/awareness-skill.md) (Per), [Dodge](../skills/dodge-skill.md) (Ag), [Stealth](../skills/stealth-skill.md) (Ag)
 
 **Talents:** [Ambidextrous](../talents/ambidextrous.md), [Swift Attack](../talents/swift-attack.md), [Two-Weapon Wielder](../talents/two-weapon-wielder.md) (Melee)
 

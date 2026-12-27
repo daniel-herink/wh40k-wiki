@@ -37,7 +37,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Wounds:** 6
 
-**Skills:** Awareness (Per) +10, Concealment (Ag) +10, Silent Move (Ag) +10, Swim (S)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +10, [Concealment](../skills/concealment-skill.md) (Ag) +10, [Silent Move](../skills/silent-move-skill.md) (Ag) +10, [Swim](../skills/swim-skill.md) (S)
 
 **Talents:** None
 
@@ -75,7 +75,7 @@ _Source: DH1 Core Rulebook, p. 350–351_
 
 **Total TB:** 2
 
-**Skills:** Awareness (Per) +10, Concealment (Ag) +10, Silent Move (Ag) +10, Swim (S)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +10, [Concealment](../skills/concealment-skill.md) (Ag) +10, [Silent Move](../skills/silent-move-skill.md) (Ag) +10, [Swim](../skills/swim-skill.md) (S)
 
 **Traits:** [Bestial](../traits/bestial.md), [Natural Weapons](../traits/natural-weapons.md), [Quadruped](../traits/quadruped.md), [Size](../traits/size.md) (Scrawny)
 

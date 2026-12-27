@@ -3,7 +3,7 @@ title: "Product of Upbringing"
 slug: product-of-upbringing
 type: origin-path
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [rt]
 tags: [origin-path, trials-and-travails, line-rt]
 sources:
@@ -42,7 +42,7 @@ You have been scorned! Another family has wronged or insulted you and it’s som
 
 **Cost:** 150 xp
 
-**Effect:** Gain +3 Willpower, the [Decadence](../talents/decadence.md) Talent, and a +5 bonus to Charm Tests. Additionally, gain 1d5 Corruption Points.
+**Effect:** Gain +3 Willpower, the [Decadence](../talents/decadence.md) Talent, and a +5 bonus to [Charm](../skills/charm-skill.md) Tests. Additionally, gain 1d5 Corruption Points.
 
 You have lived your entire life in the lap of luxury. You demand the finest, no matter the cost in terms of money or lives. Fine foods, fine drink, and fine clothes are your hallmarks, and you see no reason to have anything less. You might be despised by your family or lauded for your passions. Your lifestyle is envied by many and reviled by the rest, but you dismiss their opinions as nothing more than the petty sniping of the bitter and envious.
 

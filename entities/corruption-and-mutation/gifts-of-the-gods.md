@@ -119,7 +119,7 @@ While the character does not completely mutate into a beast, he adopts the physi
 
 #### Blasted Senses
 
-The raw power of Chaos blasts the character’s senses— burning out nerve endings and searing the brain’s ability to translate what his perceptions are trying to tell it. The character is unable to use one randomly determined sense from the following list (sight, hearing, smell, or touch), with all the penalties that may apply. However, his body does compensate slightly for this deformity and he gains the [Heightened Senses](../talents/heightened-senses.md) Trait for one different, randomly determined, sense. At the GM’s discretion, the character can obtain cybernetic augmentation to partially overcome a loss of sight or hearing, although even then the character still suffers a –10 penalty to all Awareness Tests made with that sense.
+The raw power of Chaos blasts the character’s senses— burning out nerve endings and searing the brain’s ability to translate what his perceptions are trying to tell it. The character is unable to use one randomly determined sense from the following list (sight, hearing, smell, or touch), with all the penalties that may apply. However, his body does compensate slightly for this deformity and he gains the [Heightened Senses](../talents/heightened-senses.md) Trait for one different, randomly determined, sense. At the GM’s discretion, the character can obtain cybernetic augmentation to partially overcome a loss of sight or hearing, although even then the character still suffers a –10 penalty to all [Awareness](../skills/awareness-skill.md) Tests made with that sense.
 
 #### Blessed Fits
 
@@ -152,7 +152,7 @@ The character’s body is wreathed in empyreal flames. While his own body is una
 The character’s entire lower body has been replaced with that of a hoofed quadruped, creating a bizarre, centauroid form. In many cases the beast in question is entirely random, and may be drawn from some alien world never before witnessed by man. In other cases, the creature is one that strikes terror into the hearts of all who face it, or that grants some special ability drawn from its very nature. The character gains the [Quadruped](../traits/quadruped.md) Trait, and his body from the waist down is replaced by that of an animal determined by rolling on Table 9-4.
 
 - **Khorne:** The body with which the character is fused has skin as hard as brass, granting him an additional +2 Armour Points to attacks that strike his legs.
-- **Slaanesh:** The animal’s body is especially lithe and agile, granting him +10 to all Acrobatics Skill Tests.
+- **Slaanesh:** The animal’s body is especially lithe and agile, granting him +10 to all [Acrobatics](../skills/acrobatics-skill.md) Skill Tests.
 - **Nurgle:** The skin of the animal’s body oozes with necrotic slime, increasing his movement by a further +2.
 - **Tzeentch:** The animal’s feet are replaced with splayed suckers, granting the character the [Sturdy](../traits/sturdy.md) Trait.
 
@@ -193,12 +193,12 @@ The character’s frame withers until he is all but skeletal and he becomes weak
 
 #### Eye of Chaos
 
-If the eyes are the window to the soul, then what gazes out from behind the character’s gaze is something far from mortal. His fell gaze is imbued with the weirdling light of the empyrean, and to fall under it is to have one’s soul desiccated as if looking into the warp itself. The character gains the Psyniscience Skill or, if he already possesses the Skill, advances it by +10.
+If the eyes are the window to the soul, then what gazes out from behind the character’s gaze is something far from mortal. His fell gaze is imbued with the weirdling light of the empyrean, and to fall under it is to have one’s soul desiccated as if looking into the warp itself. The character gains the [Psyniscience](../skills/psyniscience-skill.md) Skill or, if he already possesses the Skill, advances it by +10.
 
-- **Khorne:** The rage of the Blood God himself radiates from the champion’s eyes. The character gains the Intimidation Skill or, if he already possesses the Skill, advances it by +10.
-- **Slaanesh:** The character sees into the soul of his victim, recognising lies and deceit. The character gains the Interrogation Skill, or, if he already possesses the Skill, advances it by +10.
-- **Nurgle:** Nurgle promises deliverance from pain and suffering. The character gains the Charm Skill, or, if he already possesses the Skill, advances it by +10.
-- **Tzeentch:** The character’s eyes shine with the multihued gaze of the Lord of Lies. The character gains the Deceive Skill, or, if he already possesses the Skill, advances it by +10.
+- **Khorne:** The rage of the Blood God himself radiates from the champion’s eyes. The character gains the [Intimidation](../skills/intimidate-skill.md) Skill or, if he already possesses the Skill, advances it by +10.
+- **Slaanesh:** The character sees into the soul of his victim, recognising lies and deceit. The character gains the [Interrogation](../skills/interrogation-skill.md) Skill, or, if he already possesses the Skill, advances it by +10.
+- **Nurgle:** Nurgle promises deliverance from pain and suffering. The character gains the [Charm](../skills/charm-skill.md) Skill, or, if he already possesses the Skill, advances it by +10.
+- **Tzeentch:** The character’s eyes shine with the multihued gaze of the Lord of Lies. The character gains the [Deceive](../skills/deceive-skill.md) Skill, or, if he already possesses the Skill, advances it by +10.
 
 #### Eye-Stalks
 
@@ -206,7 +206,7 @@ The fickle nature of Chaos imprints itself upon the character, extending his eye
 
 #### Featureless Face
 
-The character’s features fade away to nothing, leaving him without eyes, nose, or mouth. Despite appearances, the character is left with his senses intact and, in addition, has no need to take in physical sustenance, gaining nourishment from the imperceptible ebb and flow of Chaos itself. The effect of this affliction varies, for while the character cannot speak in the conventional manner, he is both intensely disturbing and powerfully intimidating. The character has no need to eat or drink to survive (and can see normally even without eyes), but he cannot speak (though he may be able to communicate in other ways, such as telepathically or with hand-signs). Any Interaction Tests (except Intimidation Tests) suffer a –20 penalty.
+The character’s features fade away to nothing, leaving him without eyes, nose, or mouth. Despite appearances, the character is left with his senses intact and, in addition, has no need to take in physical sustenance, gaining nourishment from the imperceptible ebb and flow of Chaos itself. The effect of this affliction varies, for while the character cannot speak in the conventional manner, he is both intensely disturbing and powerfully intimidating. The character has no need to eat or drink to survive (and can see normally even without eyes), but he cannot speak (though he may be able to communicate in other ways, such as telepathically or with hand-signs). Any Interaction Tests (except [Intimidation](../skills/intimidate-skill.md) Tests) suffer a –20 penalty.
 
 #### Flaming Skull
 
@@ -231,10 +231,10 @@ The character embodies all that is blasphemous to those who blindly worship the 
 
 #### Illusion of Normality
 
-Perhaps the most bizarre of all Gifts of the Gods is that which lends the recipient the outward appearance of complete normality when he is, in fact, a seething mass of mutation and corruption. To most, the character appears to have the unaltered form he was born with, while to those touched by the warp the truth is more likely to be visible, and truly horrific. The character gains the [Unremarkable](../talents/unremarkable.md) Trait, regardless of how many mutations he has, what weapons he is carrying, or even if he is a Chaos Space Marine. This gift is more than a quirk, it is an active power, and as such it may be detected by enemies using the Psyniscience Skill. For each Gift the character has, deduct 5 from the difficulty of the Psyniscience Test.
+Perhaps the most bizarre of all Gifts of the Gods is that which lends the recipient the outward appearance of complete normality when he is, in fact, a seething mass of mutation and corruption. To most, the character appears to have the unaltered form he was born with, while to those touched by the warp the truth is more likely to be visible, and truly horrific. The character gains the [Unremarkable](../talents/unremarkable.md) Trait, regardless of how many mutations he has, what weapons he is carrying, or even if he is a Chaos Space Marine. This gift is more than a quirk, it is an active power, and as such it may be detected by enemies using the [Psyniscience](../skills/psyniscience-skill.md) Skill. For each Gift the character has, deduct 5 from the difficulty of the Psyniscience Test.
 
 - **Khorne:** The character’s enemies are always Surprised (see page 233) when he attacks.
-- **Slaanesh:** The character gains +20 to all Deceive Skill Tests.
+- **Slaanesh:** The character gains +20 to all [Deceive](../skills/deceive-skill.md) Skill Tests.
 - **Nurgle:** The character’s range of Nurgle’s Rot (either the mutation or the psychic power) is now 2 x his Corruption Bonus.
 - **Tzeentch:** The number of mutations the character has does not affect enemy Psynesicence Tests made to detect his presence.
 
@@ -249,7 +249,7 @@ The needs and desires of the mortal realm hold no power over the character, and 
 
 #### Inside Out
 
-Occasionally, the dark things that lurk within the warp cause a man’s innards to burst through his flesh so that his body appears clothed in a hideous skin of glistening organs—a fickle caprice that cannot be understood by mere mortals. The character suffers a –30 penalty to all Interaction Skill Tests (except Intimidate Tests), but gains a +20 to Intimidate Tests.
+Occasionally, the dark things that lurk within the warp cause a man’s innards to burst through his flesh so that his body appears clothed in a hideous skin of glistening organs—a fickle caprice that cannot be understood by mere mortals. The character suffers a –30 penalty to all Interaction Skill Tests (except [Intimidate](../skills/intimidate-skill.md) Tests), but gains a +20 to Intimidate Tests.
 
 #### Intelligent Cyst
 
@@ -275,20 +275,20 @@ The recipient’s body is fused with the machine, his bone replaced with metal a
 - **Khorne:** The character’s skin is gleaming bronze, granting him the [Natural Armour](../traits/natural-armour.md) (3) Trait.
 - **Slaanesh:** The character’s muscles are replaced with an impossibly fine mesh of micro actuators, granting him +1 to Initiative Checks.
 - **Nurgle:** The character’s already-formidable frame is fortified still further by an array of mechanical callipers, granting him the [Sturdy](../traits/sturdy.md) Trait.
-- **Tzeentch:** The character’s senses are enhanced by a complex web of machine receptors, granting him +10 to all Awareness Tests.
+- **Tzeentch:** The character’s senses are enhanced by a complex web of machine receptors, granting him +10 to all [Awareness](../skills/awareness-skill.md) Tests.
 
 #### Nerveless Ennui
 
-The character is incapable of feeling physical stimuli, caring for neither the kiss of lips nor the caress of the blade. The character’s physical senses are so dulled that he feels little in the way of pain. The character ignores the –10 penalty when suffering Fatigue. However, any Awareness Tests based on sensing by touch are counted as one level of difficulty harder.
+The character is incapable of feeling physical stimuli, caring for neither the kiss of lips nor the caress of the blade. The character’s physical senses are so dulled that he feels little in the way of pain. The character ignores the –10 penalty when suffering Fatigue. However, any [Awareness](../skills/awareness-skill.md) Tests based on sensing by touch are counted as one level of difficulty harder.
 
 - **Khorne:** Whenever the character suffers Critical Damage (after reduction for Armour and Toughness) reduce the amount by his Corruption Bonus (to a minimum of 1).
 - **Slaanesh:** The character may reroll any failed attempts to resist the effects of torture or seduction based on the application of physical stimuli.
 - **Nurgle:** The character’s resistance is heightened even more. He must suffer a number of levels of Fatigue equal to 2 + his Toughness Bonus before he is knocked unconscious.
-- **Tzeentch:** While the character’s physical senses are dulled, his supernatural ones are greatly heightened. He adds +20 to the result of all Psyniscience Skill Tests.
+- **Tzeentch:** While the character’s physical senses are dulled, his supernatural ones are greatly heightened. He adds +20 to the result of all [Psyniscience](../skills/psyniscience-skill.md) Skill Tests.
 
 #### Pervasive Miasma
 
-A drastic imbalance in the character’s humours brought about by prolonged exposure to the baleful energies of the warp causes him to be surrounded by the creeping, noxious stench of brimstone and corruption. When the character fails Stealth Tests, he gains an additional Degree of Failure.
+A drastic imbalance in the character’s humours brought about by prolonged exposure to the baleful energies of the warp causes him to be surrounded by the creeping, noxious stench of brimstone and corruption. When the character fails [Stealth](../skills/stealth-skill.md) Tests, he gains an additional Degree of Failure.
 
 #### Projectile Attack
 
@@ -328,7 +328,7 @@ Some have seen into the depths of the warp and, know how trivial the concerns of
 
 #### Strange Voice
 
-The character’s vocal chords are twisted and distorted as Chaos ebbs and flows through his body. A lucky few find their voices have become deep and resounding, while the less fortunate are left sounding like a Grot with cranial distemper or merely incomprehensible. More likely, a character may find that his voice fluctuates depending on the situation. At the beginning of the game session, roll 1d10. If the result is a 4 or lower, the character gains +10 to Intimidate Skill Tests, but suffers –10 to Stealth Tests. If the result is a 5 or higher, he suffers –20 to all Interaction Tests. These effects last until the end of the game session.
+The character’s vocal chords are twisted and distorted as Chaos ebbs and flows through his body. A lucky few find their voices have become deep and resounding, while the less fortunate are left sounding like a Grot with cranial distemper or merely incomprehensible. More likely, a character may find that his voice fluctuates depending on the situation. At the beginning of the game session, roll 1d10. If the result is a 4 or lower, the character gains +10 to [Intimidate](../skills/intimidate-skill.md) Skill Tests, but suffers –10 to [Stealth](../skills/stealth-skill.md) Tests. If the result is a 5 or higher, he suffers –20 to all Interaction Tests. These effects last until the end of the game session.
 
 #### Strange Walk
 
@@ -370,7 +370,7 @@ The character’s appearance mutates and changes with the Immaterium’s touch, 
 
 #### Warpsight
 
-The character is able to see the world as it really is – the souls of mortals gutter like lanterns in the night while the predators of the warp circle all about like sharks scenting blood. The character literally sees the souls of his enemy. All Awareness Tests gain a +10 bonus; however, any Scrutiny Tests suffer a –10 penalty as the character is less able to see such mundane things as facial expressions.
+The character is able to see the world as it really is – the souls of mortals gutter like lanterns in the night while the predators of the warp circle all about like sharks scenting blood. The character literally sees the souls of his enemy. All [Awareness](../skills/awareness-skill.md) Tests gain a +10 bonus; however, any [Scrutiny](../skills/scrutiny-skill.md) Tests suffer a –10 penalty as the character is less able to see such mundane things as facial expressions.
 
 #### Winged
 
@@ -383,7 +383,7 @@ The Ruinous Power hear the character’s pleas for aid and bestow upon him a pai
 
 #### Wreathed In Chaos
 
-The warp so infuses the character that it leaks from his very pores and coils from his eyes, nose, and mouth. The character gains a +10 bonus to all Interaction Skill Tests with fellow Disciples of the Dark Gods. Against others, such as xenos or inhabitants of the hated Imperium, he gains a +10 to Intimidate Tests only.
+The warp so infuses the character that it leaks from his very pores and coils from his eyes, nose, and mouth. The character gains a +10 bonus to all Interaction Skill Tests with fellow Disciples of the Dark Gods. Against others, such as xenos or inhabitants of the hated Imperium, he gains a +10 to [Intimidate](../skills/intimidate-skill.md) Tests only.
 
 - **Khorne:** The heat of Khorne’s infernal forges causes the air around the character to ripple and distort. When engaged in melee, his enemies suffer a –10 penalty to their Weapon Skill.
 - **Slaanesh:** The character is enveloped in a soporific musk, which distracts and confuses opponents. All enemies within 10 metres suffer –10 Willpower.
@@ -533,7 +533,7 @@ So driven is the character, so darkly does his soul shine in the stygian depths 
 
 #### One Thousand and One Senses
 
-Those most touched by the power of the Dark Prince are driven to ever-greater extremes of experience, the sensations of the material universe growing duller by the year. Most find themselves prisoners of their own senses and unable to experience sensations beyond those perceptible to the mortal body they were born into. The character has been gifted with an entirely new and previously unheard of array of sensory perceptions, the merest of which makes those he was born with pale into insignificance. Armed with his new perceptions, he sets out into the universe once more, determined to experience each to the fullest extent possible. Whenever the character passes an Awareness Skill Test, double the number of Degrees of Success by which it is passed.
+Those most touched by the power of the Dark Prince are driven to ever-greater extremes of experience, the sensations of the material universe growing duller by the year. Most find themselves prisoners of their own senses and unable to experience sensations beyond those perceptible to the mortal body they were born into. The character has been gifted with an entirely new and previously unheard of array of sensory perceptions, the merest of which makes those he was born with pale into insignificance. Armed with his new perceptions, he sets out into the universe once more, determined to experience each to the fullest extent possible. Whenever the character passes an [Awareness](../skills/awareness-skill.md) Skill Test, double the number of Degrees of Success by which it is passed.
 
 ### Rewards of Nurgle
 
@@ -625,7 +625,7 @@ One of the character’s arms is replaced with the arm of a Flamer of Tzeentch, 
 
 #### Massive Intellect
 
-Exposure to the will of Tzeentch gifts the character with a vastly swollen intellect, enabling him to perceive something of the God of Change’s great scheme and align his own thoughts and deeds with it. Whenever the character passes a Logic Skill Test, double the number of Degrees of Success by which it is passed.
+Exposure to the will of Tzeentch gifts the character with a vastly swollen intellect, enabling him to perceive something of the God of Change’s great scheme and align his own thoughts and deeds with it. Whenever the character passes a [Logic](../skills/logic-skill.md) Skill Test, double the number of Degrees of Success by which it is passed.
 
 #### Mark of Tzeentch
 

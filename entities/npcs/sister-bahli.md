@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 2
 
-**Skills:** Charm (Fel) +10, Common Lore (Administratum, Ecclesiarchy, Imperial Creed, Imperium) (Int), Forbidden Lore (Heresy) (Int), Linguistics (High Gothic, Low Gothic) (Int), Medicae (Int) +20, Scholastic Lore (Imperial Creed, Judgement, Legend, Occult, Philosophy) (Int), Scrutiny (Per)
+**Skills:** [Charm](../skills/charm-skill.md) (Fel) +10, [Common Lore](../skills/common-lore-skill.md) (Administratum, Ecclesiarchy, Imperial Creed, Imperium) (Int), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Heresy) (Int), [Linguistics](../skills/linguistics-skill.md) (High Gothic, Low Gothic) (Int), [Medicae](../skills/medicae-skill.md) (Int) +20, [Scholastic Lore](../skills/scholastic-lore-skill.md) (Imperial Creed, Judgement, Legend, Occult, Philosophy) (Int), [Scrutiny](../skills/scrutiny-skill.md) (Per)
 
 **Talents:** [Air of Authority](../talents/air-of-authority.md), [Demagogue](../talents/demagogue.md), [Foresight](../talents/foresight.md), [Hatred](../talents/hatred.md) (Heretics, Renegades, Apostates), [Meditation](../talents/meditation.md), [Peer](../talents/peer.md) (Ecclesiarchy), [Resistance](../talents/resistance.md) (Psychic Techniques), [Strong Minded](../talents/strong-minded.md), [Unshakable Faith](../talents/unshakeable-faith.md) (Counts as Unshakeable Will)
 

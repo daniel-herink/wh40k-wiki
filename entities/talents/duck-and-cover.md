@@ -3,7 +3,7 @@ title: "Duck and Cover!"
 slug: duck-and-cover
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-26
 lines: [dh1]
 tags: [talent, line-dh1, fan-made]
 authority: fan
@@ -23,6 +23,6 @@ sources:
 
 ## Rules text
 
-When a target is affected by the Watch Your Backs! Talent, they may re-roll one Dodge or Acrobatics test per round.
+When a target is affected by the Watch Your Backs! Talent, they may re-roll one [Dodge](../skills/dodge-skill.md) or [Acrobatics](../skills/acrobatics-skill.md) test per round.
 
 _Source: DH1 Humanity's Shield (5-6-17), p. 83 (fan)_

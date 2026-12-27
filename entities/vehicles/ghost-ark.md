@@ -39,7 +39,7 @@ sources:
 
 ### Special rules
 
-**Repair Barge:** Ghost Arks are host to swarms of constructor scarabs that recover and rebuild fallen Necrons. As a Free Action, the Ghost Ark’s driver can command the Constructor Scarabs to gather any number of “dead” Necrons within 10m. These Necrons become passengers on the Ghost Ark and are returned to 0 Wounds. As long as a Necron is aboard a Ghost Ark, it automatically passes its Toughness Test for purposes of the Regeneration Trait and doubles the value of the Trait. When used on a Horde of Necron Warriors, this ability functions as the Canoptek Spyder’s Fabricator Array found on page 132 though the pilot is not required to make a Tech-Use test to activate the ability.
+**Repair Barge:** Ghost Arks are host to swarms of constructor scarabs that recover and rebuild fallen Necrons. As a Free Action, the Ghost Ark’s driver can command the Constructor Scarabs to gather any number of “dead” Necrons within 10m. These Necrons become passengers on the Ghost Ark and are returned to 0 Wounds. As long as a Necron is aboard a Ghost Ark, it automatically passes its Toughness Test for purposes of the Regeneration Trait and doubles the value of the Trait. When used on a Horde of Necron Warriors, this ability functions as the Canoptek Spyder’s Fabricator Array found on page 132 though the pilot is not required to make a [Tech-Use](../skills/tech-use-skill.md) test to activate the ability.
 
 **Skimmer:** This vehicle hovers over the battlefield, allowing it to ignore terrain that might otherwise hamper movement. If it ever becomes completely immobilised due to damage, count the vehicle as destroyed instead as it crashes into the ground.
 

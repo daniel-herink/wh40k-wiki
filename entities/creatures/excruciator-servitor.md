@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 10
 
-**Skills:** Interrogation (S) +20, Medicae (Int) +20
+**Skills:** [Interrogation](../skills/interrogation-skill.md) (S) +20, [Medicae](../skills/medicae-skill.md) (Int) +20
 
 **Talents:** [Master Chirurgeon](../talents/master-chirurgeon.md)
 

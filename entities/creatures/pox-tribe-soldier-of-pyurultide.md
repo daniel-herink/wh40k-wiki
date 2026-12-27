@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 6
 
-**Skills:** Awareness (Per) +10, Command (Fel), Common Lore (Pyurultide), Dodge (Ag), Intimidate (WP), Operate (Surface) (Ag), Parry (WS), Survival (Per) +10
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +10, [Command](../skills/command-skill.md) (Fel), [Common Lore](../skills/common-lore-skill.md) (Pyurultide), [Dodge](../skills/dodge-skill.md) (Ag), [Intimidate](../skills/intimidate-skill.md) (WP), [Operate](../skills/operate-skill.md) (Surface) (Ag), [Parry](../skills/parry-skill.md) (WS), [Survival](../skills/survival-skill.md) (Per) +10
 
 **Talents:** [Combat Sense](../talents/combat-sense.md), [Die Hard](../talents/die-hard.md), [Iron Jaw](../talents/iron-jaw.md), [Jaded](../talents/jaded.md), [Resistance](../talents/resistance.md) (Poison), [Weapon Training](../talents/weapon-training.md) (Las, Primary, Solid Projectile)
 

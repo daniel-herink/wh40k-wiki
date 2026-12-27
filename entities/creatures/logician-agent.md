@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 10
 
-**Skills:** Awareness (Per), Climb (S), Ciphers (Logician) (Int), Common Lore (Imperium, Military, Tech) (Int), Deceive (Fel), Drive (Ground Vehicle), Intimidate (S), Interrogation (WP), Silent Move (Ag), Speak Language (Low Gothic) (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Climb](../skills/climb-skill.md) (S), [Ciphers](../skills/ciphers-skill.md) (Logician) (Int), [Common Lore](../skills/common-lore-skill.md) (Imperium, Military, Tech) (Int), [Deceive](../skills/deceive-skill.md) (Fel), [Drive](../skills/drive-skill.md) (Ground Vehicle), [Intimidate](../skills/intimidate-skill.md) (S), [Interrogation](../skills/interrogation-skill.md) (WP), [Silent Move](../skills/silent-move-skill.md) (Ag), [Speak Language](../skills/speak-language-skill.md) (Low Gothic) (Int)
 
 **Talents:** [Basic Weapon Training](../talents/basic-weapon-training.md) (SP, Las), [Melee Weapon Training](../talents/melee-weapon-training.md) (Primitive), [Pistol Training](../talents/pistol-training.md) (SP, Las)
 

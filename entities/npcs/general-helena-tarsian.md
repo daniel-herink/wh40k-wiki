@@ -29,7 +29,7 @@ sources:
 
 **Total TB:** 3
 
-**Skills:** Athletics (S) +10, Awareness (Per) +10, Charm (Fel) +20, Command (Fel) +30, Common Lore (Imperium, Imperial Guard, War) (Int), Dodge (Ag) +10, Inquiry (Per) +10, Linguistics (High Gothic, Imperial Codes, Low Gothic), Parry (WS), Scholastic Lore (Bureaucracy, Cryptology, Tactica Imperialis) (Int) +20, Scrutiny (Per) +20, Tech–Use (Int) +10
+**Skills:** [Athletics](../skills/athletics-skill.md) (S) +10, [Awareness](../skills/awareness-skill.md) (Per) +10, [Charm](../skills/charm-skill.md) (Fel) +20, [Command](../skills/command-skill.md) (Fel) +30, [Common Lore](../skills/common-lore-skill.md) (Imperium, Imperial Guard, War) (Int), [Dodge](../skills/dodge-skill.md) (Ag) +10, [Inquiry](../skills/inquiry-skill.md) (Per) +10, [Linguistics](../skills/linguistics-skill.md) (High Gothic, Imperial Codes, Low Gothic), [Parry](../skills/parry-skill.md) (WS), [Scholastic Lore](../skills/scholastic-lore-skill.md) (Bureaucracy, Cryptology, Tactica Imperialis) (Int) +20, [Scrutiny](../skills/scrutiny-skill.md) (Per) +20, [Tech–Use](../skills/tech-use-skill.md) (Int) +10
 
 **Talents:** [Air of Authority](../talents/air-of-authority.md), [Foresight](../talents/foresight.md), [Iron Discipline](../talents/iron-discipline.md), [Polyglot](../talents/polyglot.md), [Paranoia](../talents/paranoia.md), [Quick Draw](../talents/quick-draw.md), [Rapid Reload](../talents/rapid-reload.md), [Step Aside](../talents/step-aside.md), [Technical Knock](../talents/technical-knock.md)
 
@@ -48,11 +48,11 @@ sources:
 
 **Bionics:** [Good Craftsmanship](../qualities/craftsmanship.md) Bionic Respiratory System, Good Craftsmanship Mind Impulse Unit.
 
-**Take it Down!:** Tarsian is a Guard commander as well as bureaucrat, and can direct her soldiers’ fire to great effect. As a Half Action, Tarsain can make a Challenging (+0) Command Test to designate one target she can see to all [Imperial Guardsmen](../creatures/imperial-guardsman.md) allies in earshot. These allies gain +20 to their next Ballistic Skill Test against that target.
+**Take it Down!:** Tarsian is a Guard commander as well as bureaucrat, and can direct her soldiers’ fire to great effect. As a Half Action, Tarsain can make a Challenging (+0) [Command](../skills/command-skill.md) Test to designate one target she can see to all [Imperial Guardsmen](../creatures/imperial-guardsman.md) allies in earshot. These allies gain +20 to their next Ballistic Skill Test against that target.
 
-**Move! Move! Move!:** Tarsian can motivate her troops with the same zeal as any senior sergeant. As a Half Action, Tarsain can make a Challenging (+0) Command Test to grant all [Imperial Guardsmen](../creatures/imperial-guardsman.md) allies within earshot Unnatural Agility (+2) until the beginning of her next Turn.
+**Move! Move! Move!:** Tarsian can motivate her troops with the same zeal as any senior sergeant. As a Half Action, Tarsain can make a Challenging (+0) [Command](../skills/command-skill.md) Test to grant all [Imperial Guardsmen](../creatures/imperial-guardsman.md) allies within earshot Unnatural Agility (+2) until the beginning of her next Turn.
 
-**First Rank, Fire! Second Rank, Fire!:** Tarsian can direct her troops in disciplined small-arms fire. As a Half Action, Tarsain can make a Challenging (+0) Command Test. If she succeeds, all [Imperial Guardsmen](../creatures/imperial-guardsman.md) allies within earshot may make two actions with the Attack subtype on their turn, as long as they are firing Basic weapons.
+**First Rank, Fire! Second Rank, Fire!:** Tarsian can direct her troops in disciplined small-arms fire. As a Half Action, Tarsain can make a Challenging (+0) [Command](../skills/command-skill.md) Test. If she succeeds, all [Imperial Guardsmen](../creatures/imperial-guardsman.md) allies within earshot may make two actions with the Attack subtype on their turn, as long as they are firing Basic weapons.
 
 _Source: BC Hand of Corruption, p. 124_
 

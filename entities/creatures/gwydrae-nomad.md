@@ -30,7 +30,7 @@ sources:
 
 **Armour:** 1 on all locations, total defence 4
 
-**Skills:** Athletics (Ag) +0, Parry (WS) +10, Survival (Per) +10
+**Skills:** [Athletics](../skills/athletics-skill.md) (Ag) +0, [Parry](../skills/parry-skill.md) (WS) +10, [Survival](../skills/survival-skill.md) (Per) +10
 
 **Talents:** [Combat Master](../talents/combat-master.md), [Take Down](../talents/takedown.md)
 

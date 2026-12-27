@@ -37,7 +37,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Wounds:** 30
 
-**Skills:** Command+20 (Fel), Awareness + 10 (Per), Psyniscience +10 (Per), Search, Speak Language (any) (Int)
+**Skills:** [Command](../skills/command-skill.md)+20 (Fel), [Awareness](../skills/awareness-skill.md) + 10 (Per), [Psyniscience](../skills/psyniscience-skill.md) +10 (Per), [Search](../skills/search-skill.md), [Speak Language](../skills/speak-language-skill.md) (any) (Int)
 
 **Paragon Talents:** Berserker, Melee Weapon Expertise, Storm of Blows.
 
@@ -90,7 +90,7 @@ _Source: DH1 Ascension, p. 204–205_
 | Armour | 3 | 3 | 3 | 6 | 4 | 4 |
 | Total defence | 12 | 12 | 12 | 15 | 13 | 13 |
 
-**Skills:** Athletics (S), Awareness (Per), Command (Fel) +20, Dodge (Ag), Intimidate (S) +10, Parry (WS) +20, Survival (Per)
+**Skills:** [Athletics](../skills/athletics-skill.md) (S), [Awareness](../skills/awareness-skill.md) (Per), [Command](../skills/command-skill.md) (Fel) +20, [Dodge](../skills/dodge-skill.md) (Ag), [Intimidate](../skills/intimidate-skill.md) (S) +10, [Parry](../skills/parry-skill.md) (WS) +20, [Survival](../skills/survival-skill.md) (Per)
 
 **Talents:** [Battle Rage](../talents/battle-rage.md), [Blademaster](../talents/blademaster.md), [Combat Master](../talents/combat-master.md), [Counter Attack](../talents/counter-attack.md), [Crushing Blow](../talents/crushing-blow.md), [Devastating Assault](../talents/devastating-assault.md), [Frenzy](../talents/frenzy.md), [Swift Attack](../talents/swift-attack.md)
 
@@ -106,7 +106,7 @@ _Source: DH1 Ascension, p. 204–205_
 
 **Growing Rage:** Each time a Daemon of Khorne kills an opponent with its Hellblade, the weapon gains +2 to the damage it inflicts in subsequent rounds. This bonus is cumulative with multiple kills, and lasts until the end of the encounter.
 
-**Khorne’s Bloodlust:** After using the Frenzy talent, the Herald of Khorne can make a Challenging (+0) Command test to have all Bloodletters within 8m become Frenzied (as per the Frenzy talent) as a Free Action.
+**Khorne’s Bloodlust:** After using the Frenzy talent, the Herald of Khorne can make a Challenging (+0) [Command](../skills/command-skill.md) test to have all Bloodletters within 8m become Frenzied (as per the Frenzy talent) as a Free Action.
 
 _Source: DH2 Enemies Beyond, p. 107_
 

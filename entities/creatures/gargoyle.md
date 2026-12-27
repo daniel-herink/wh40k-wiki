@@ -38,7 +38,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Wounds:** 9
 
-**Skills:** Acrobatics (Ag), Awareness (Per), Climb (S), Contortionist (Ag), Dodge (Ag)
+**Skills:** [Acrobatics](../skills/acrobatics-skill.md) (Ag), [Awareness](../skills/awareness-skill.md) (Per), [Climb](../skills/climb-skill.md) (S), [Contortionist](../skills/contortionist-skill.md) (Ag), [Dodge](../skills/dodge-skill.md) (Ag)
 
 **Talents:** [Death from Above](../talents/death-from-above.md), [Leap Up](../talents/leap-up.md)
 
@@ -85,7 +85,7 @@ _Source: DW Mark of the Xenos, p. 42_
 
 **Wounds:** Magnitude 30
 
-**Skills:** Awareness (Per)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per)
 
 **Traits:** Flyer (10)
 
@@ -122,7 +122,7 @@ _Source: DW Oblivion's Edge, p. 8_
 
 **Wounds:** 9
 
-**Skills:** Acrobatics (Ag), Awareness (Per), Climb (S), Contortionist (Ag), Dodge (Ag)
+**Skills:** [Acrobatics](../skills/acrobatics-skill.md) (Ag), [Awareness](../skills/awareness-skill.md) (Per), [Climb](../skills/climb-skill.md) (S), [Contortionist](../skills/contortionist-skill.md) (Ag), [Dodge](../skills/dodge-skill.md) (Ag)
 
 **Talents:** [Death from Above](../talents/death-from-above.md), [Leap Up](../talents/leap-up.md)
 

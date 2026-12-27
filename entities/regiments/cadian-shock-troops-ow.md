@@ -21,7 +21,7 @@ Only War [regiment](regiments.md). The rules are those of the Cadian 99th Mechan
 
 **Starting Aptitudes:** Willpower.
 
-**Starting Skills:** Command, Common Lore (Imperial Guard), Common Lore (Imperium), Common Lore (War), Linguistics (Low Gothic), Operate (Surface).
+**Starting Skills:** [Command](../skills/command-skill.md), [Common Lore](../skills/common-lore-skill.md) (Imperial Guard), [Common Lore](../skills/common-lore-skill.md) (Imperium), [Common Lore](../skills/common-lore-skill.md) (War), [Linguistics](../skills/linguistics-skill.md) (Low Gothic), [Operate](../skills/operate-skill.md) (Surface).
 
 **Starting Talents:** [Combat Formation](../talents/combat-formation.md) or [Double Team](../talents/double-team.md), [Hatred](../talents/hatred.md) (Servants of Chaos), [Nerves of Steel](../talents/nerves-of-steel.md) or [Sprint](../talents/sprint.md), [Rapid Reload](../talents/rapid-reload.md).
 

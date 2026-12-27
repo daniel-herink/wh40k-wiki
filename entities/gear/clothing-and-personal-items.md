@@ -92,7 +92,7 @@ _Source: OW Hammer of the Emperor, p. 125_
 
 ### Description
 
-A heavy multi-purpose tool, common to hive smelteries, foundries and work crews. The axe-rake is taken almost universally to symbolise labour and the manual workforce of the hive in the Calixis Sector. The axe-rake is frequently rendered as an icon both in industrial architecture and guild livery on most hive worlds. The genuine article can also make for a handy weapon in skilled hands. The axe-rake grants a +10 bonus to Climb Tests, as well as on Tests made to force doors or locks open. It can also be used as a melee weapon, dealing 1d10+2 I or R Damage with the [Primitive](../qualities/primitive-quality.md) and [Unbalanced](../qualities/unbalanced-quality.md) qualities.
+A heavy multi-purpose tool, common to hive smelteries, foundries and work crews. The axe-rake is taken almost universally to symbolise labour and the manual workforce of the hive in the Calixis Sector. The axe-rake is frequently rendered as an icon both in industrial architecture and guild livery on most hive worlds. The genuine article can also make for a handy weapon in skilled hands. The axe-rake grants a +10 bonus to [Climb](../skills/climb-skill.md) Tests, as well as on Tests made to force doors or locks open. It can also be used as a melee weapon, dealing 1d10+2 I or R Damage with the [Primitive](../qualities/primitive-quality.md) and [Unbalanced](../qualities/unbalanced-quality.md) qualities.
 
 _Source: DH1 The Inquisitor's Handbook, p. 127_
 
@@ -162,31 +162,31 @@ _Source: RT Into the Storm, p. 134_
 
 ### Description
 
-Cameleoline material is made up of mimic fibres that blend the coloration of the wearer into their surroundings. A character wearing a cameleoline cloak gains a +20 bonus to Concealment Tests. If the wearer remains stationary, he counts as being at Extreme Range (see Chapter VII: Playing the Game, page 198) when targeted by ranged weapons.
+Cameleoline material is made up of mimic fibres that blend the coloration of the wearer into their surroundings. A character wearing a cameleoline cloak gains a +20 bonus to [Concealment](../skills/concealment-skill.md) Tests. If the wearer remains stationary, he counts as being at Extreme Range (see Chapter VII: Playing the Game, page 198) when targeted by ranged weapons.
 
 _Source: DH1 Core Rulebook, p. 147_
 
 #### Rogue Trader
 
-Cameleoline material is made up of mimic fibres that blend the colouration of the wearer into their surroundings. A character wearing a cameleoline cloak gains a +20 bonus to Concealment Tests. If the wearer remains stationary, he counts as being one Range Bracket further away (see Chapter IX: Playing the Game, page 247) when targeted by ranged weapons.
+Cameleoline material is made up of mimic fibres that blend the colouration of the wearer into their surroundings. A character wearing a cameleoline cloak gains a +20 bonus to [Concealment](../skills/concealment-skill.md) Tests. If the wearer remains stationary, he counts as being one Range Bracket further away (see Chapter IX: Playing the Game, page 247) when targeted by ranged weapons.
 
 _Source: RT Core Rulebook, p. 140_
 
 #### Black Crusade
 
-Cameleoline material is made up of mimic fibres that blend the coloration of the wearer into their surroundings and are the garb of choice for snipers. A character wearing a cameleoline cloak gains a +20 bonus to Concealment Tests. If the wearer remains stationary, any Ballistic Skill tests to target him suffer a –30 penalty.
+Cameleoline material is made up of mimic fibres that blend the coloration of the wearer into their surroundings and are the garb of choice for snipers. A character wearing a cameleoline cloak gains a +20 bonus to [Concealment](../skills/concealment-skill.md) Tests. If the wearer remains stationary, any Ballistic Skill tests to target him suffer a –30 penalty.
 
 _Source: BC Core Rulebook, p. 180_
 
 #### Only War
 
-Chameleoline material is made up of mimic fibres that blend the coloration of the wearer into their surroundings and are the garb of choice for snipers. A character wearing a chameleoline cloak gains a +20 bonus to Stealth Tests. If the wearer remains stationary, any Ballistic Skill Tests to target him suffer a –30 penalty.
+Chameleoline material is made up of mimic fibres that blend the coloration of the wearer into their surroundings and are the garb of choice for snipers. A character wearing a chameleoline cloak gains a +20 bonus to [Stealth](../skills/stealth-skill.md) Tests. If the wearer remains stationary, any Ballistic Skill Tests to target him suffer a –30 penalty.
 
 _Source: OW Core Rulebook, p. 198_
 
 #### Dark Heresy (2nd ed.)
 
-Chameleoline material is made up of mimic fibres that blend the coloration of the wearer into their surroundings, and is the garb of choice for snipers. The wearer gains a +20 bonus to Stealth tests. If he remains stationary during his turn, Ballistic Skill tests targeting him suffer a –30 penalty until the beginning of his next turn.
+Chameleoline material is made up of mimic fibres that blend the coloration of the wearer into their surroundings, and is the garb of choice for snipers. The wearer gains a +20 bonus to [Stealth](../skills/stealth-skill.md) tests. If he remains stationary during his turn, Ballistic Skill tests targeting him suffer a –30 penalty until the beginning of his next turn.
 
 _Source: DH2 Core Rulebook, p. 171_
 
@@ -223,7 +223,7 @@ _Source: DW Core Rulebook, p. 172_
 
 ### Description
 
-A compact spool-stored safety line, with a magnetic or hooked clasp. These are ideal for safety on rooftops or rappelling down buildings. A character using a clip harness to descend a vertical surface gains a +30 bonus to Climb Tests and cannot fall if he fails.
+A compact spool-stored safety line, with a magnetic or hooked clasp. These are ideal for safety on rooftops or rappelling down buildings. A character using a clip harness to descend a vertical surface gains a +30 bonus to [Climb](../skills/climb-skill.md) Tests and cannot fall if he fails.
 
 _Source: DH1 Core Rulebook, p. 148 (described under “Clip Harness/Drop Harness”)_
 
@@ -235,7 +235,7 @@ _Source: BC Core Rulebook, p. 180_
 
 #### Only War
 
-These are useful when operating on rooftops or rappelling down buildings and consist of a coiled safety line with a stout magnetic or hook fixture, all attached to a belt or torso harness. A character using a clip harness to descend a vertical surface gains a +30 bonus to Climb Tests and cannot fall if he fails. Common quality harnesses can hold 150kg, while Good quality harnesses can support 200 kg.
+These are useful when operating on rooftops or rappelling down buildings and consist of a coiled safety line with a stout magnetic or hook fixture, all attached to a belt or torso harness. A character using a clip harness to descend a vertical surface gains a +30 bonus to [Climb](../skills/climb-skill.md) Tests and cannot fall if he fails. Common quality harnesses can hold 150kg, while Good quality harnesses can support 200 kg.
 
 _Source: OW Core Rulebook, p. 198_
 
@@ -331,7 +331,7 @@ Same text in: OW Core Rulebook p. 198; DH2 Core Rulebook p. 171.
 
 ### Description
 
-Traditionally given to the aristocratic youth of Nazhdureyah at the age of maturity, the Djesset is a talisman that was worn by that world’s psychic nobility. Taking the form of a single stylised eye, most often inlaid with precious rubies or carnelian, the Djesset was the outward symbol of the supremacy of psykers. The precise origins of the talisman are unclear, but it seems to represent the all-seeing eye of their Crimson God, through whom the ruling class of Nazhdureyah claimed to derive their supernatural powers. Though a hated symbol of tyranny on Nazhdureyah, Djesset talismans are occasionally seen elsewhere as objects of curiosity, and it is rumoured that the few surviving psykers of the ancient Nazhdureyah nobility still wear the Djesset in secret. Djesset talismans act as a psy-focus (see page 146 of the ROGUE TRADER Core Rulebook). Further, its wearer counts as being trained in the Psyniscience Skill.
+Traditionally given to the aristocratic youth of Nazhdureyah at the age of maturity, the Djesset is a talisman that was worn by that world’s psychic nobility. Taking the form of a single stylised eye, most often inlaid with precious rubies or carnelian, the Djesset was the outward symbol of the supremacy of psykers. The precise origins of the talisman are unclear, but it seems to represent the all-seeing eye of their Crimson God, through whom the ruling class of Nazhdureyah claimed to derive their supernatural powers. Though a hated symbol of tyranny on Nazhdureyah, Djesset talismans are occasionally seen elsewhere as objects of curiosity, and it is rumoured that the few surviving psykers of the ancient Nazhdureyah nobility still wear the Djesset in secret. Djesset talismans act as a psy-focus (see page 146 of the ROGUE TRADER Core Rulebook). Further, its wearer counts as being trained in the [Psyniscience](../skills/psyniscience-skill.md) Skill.
 
 _Source: RT Faith and Coin, p. 96_
 
@@ -357,19 +357,19 @@ _Source: RT Faith and Coin, p. 96_
 
 ### Description
 
-These unpleasant devices are most often seen attached to penal legionnaires to serve as an additional incentive in fighting for the Emperor. Collars usually come with a remote trigger that can be used to detonate the collar up to, and sometimes over, ranges of 1,000 metres. When the collar explodes it instantly kills the wearer and inflicts 1d10 Explosive Damage on anyone within three metres. The remote trigger can also be used to remove the collar. Removing the collar without the trigger requires a Hard (–20) Tech-Use Test. A serious or worse failure indicates that the collar explodes.
+These unpleasant devices are most often seen attached to penal legionnaires to serve as an additional incentive in fighting for the Emperor. Collars usually come with a remote trigger that can be used to detonate the collar up to, and sometimes over, ranges of 1,000 metres. When the collar explodes it instantly kills the wearer and inflicts 1d10 Explosive Damage on anyone within three metres. The remote trigger can also be used to remove the collar. Removing the collar without the trigger requires a Hard (–20) [Tech-Use](../skills/tech-use-skill.md) Test. A serious or worse failure indicates that the collar explodes.
 
 _Source: DH1 Core Rulebook, p. 148_
 
 #### Only War
 
-Sometimes used to ensure cooperation from the most unruly of penal legionnaires, an explosive collar leaves the Guardsman with little choice. Fitted around the penal legionnaire’s neck, an explosive collar detonates when triggered remotely, or should it be tampered with. The small, directed charge is more than enough to remove the insubordinate’s head, but inflicts only minor collateral damage. The range of the remote trigger is typically up to 10 km, though conditions can sometimes limit this. When the collar explodes, it instantly kills the wearer and inflicts 1d10 Explosive Damage to anyone within three metres. The remote trigger can also be used to disarm and remove the collar. Removing the collar without the trigger requires a Hard (–20) Tech-Use Test; if the character attempting to remove it fails by three or more Degrees of Failure, the collar explodes.
+Sometimes used to ensure cooperation from the most unruly of penal legionnaires, an explosive collar leaves the Guardsman with little choice. Fitted around the penal legionnaire’s neck, an explosive collar detonates when triggered remotely, or should it be tampered with. The small, directed charge is more than enough to remove the insubordinate’s head, but inflicts only minor collateral damage. The range of the remote trigger is typically up to 10 km, though conditions can sometimes limit this. When the collar explodes, it instantly kills the wearer and inflicts 1d10 Explosive Damage to anyone within three metres. The remote trigger can also be used to disarm and remove the collar. Removing the collar without the trigger requires a Hard (–20) [Tech-Use](../skills/tech-use-skill.md) Test; if the character attempting to remove it fails by three or more Degrees of Failure, the collar explodes.
 
 _Source: OW Hammer of the Emperor, p. 125_
 
 #### Dark Heresy (2nd ed.)
 
-These give penal legionnaires extra incentive to fight and expunge their sins to the Emperor, as well as to keep captured prisoners in line. Each of these heavy collars comes with a remote, usually with a range of 1 km. The remote can either release or explode the collar, which automatically explodes if out of range of the remote for longer than 5 minutes. When triggered, the explosive on the collar detonates. The resulting decapitation instantly kills the wearer, and counts as having a frag grenade detonated at the location (see page 157). Removing an explosive collar without the remote requires a Hard (–20) Tech-Use test. If the character trying to remove the collar fails by two or more degrees of failure, the collar explodes. Askellon Sector represents a wide range of worlds and settings, from the decaying opulence of Juno to the fungal plains of Orsca. The clothing that the endless billions of humans wear on these worlds is even more wide-ranging, with entire fabric-cults in a single hab level on many hives or gang codes that must be followed to the stitch lest death follow. Below is a mere sampling of the countless types and styles to be found in the sector, to be used as guides for Acolytes seeking to blend in or stand out.
+These give penal legionnaires extra incentive to fight and expunge their sins to the Emperor, as well as to keep captured prisoners in line. Each of these heavy collars comes with a remote, usually with a range of 1 km. The remote can either release or explode the collar, which automatically explodes if out of range of the remote for longer than 5 minutes. When triggered, the explosive on the collar detonates. The resulting decapitation instantly kills the wearer, and counts as having a frag grenade detonated at the location (see page 157). Removing an explosive collar without the remote requires a Hard (–20) [Tech-Use](../skills/tech-use-skill.md) test. If the character trying to remove the collar fails by two or more degrees of failure, the collar explodes. Askellon Sector represents a wide range of worlds and settings, from the decaying opulence of Juno to the fungal plains of Orsca. The clothing that the endless billions of humans wear on these worlds is even more wide-ranging, with entire fabric-cults in a single hab level on many hives or gang codes that must be followed to the stitch lest death follow. Below is a mere sampling of the countless types and styles to be found in the sector, to be used as guides for Acolytes seeking to blend in or stand out.
 
 _Source: DH2 Core Rulebook, p. 171_
 
@@ -381,7 +381,7 @@ _Source: DH2 Core Rulebook, p. 171_
 
 ### Description
 
-Worn by too many of those unjustly imprisoned by their Imperium, these collars serve to keep the so-called “penal legionnaires” in check before they are allowed to die for their corpse-god’s amusement. They come with a remote controller that can detonate the collar at ranges up to one kilometre, killing the wearer instantly and inflicting 1d10 Explosive Damage to anyone within three meters. The control unit can also remove the collar but removing the collar without the controller requires a Hard (–20) Tech-Use Test. A failure of three or more Degrees indicates the collar explodes.
+Worn by too many of those unjustly imprisoned by their Imperium, these collars serve to keep the so-called “penal legionnaires” in check before they are allowed to die for their corpse-god’s amusement. They come with a remote controller that can detonate the collar at ranges up to one kilometre, killing the wearer instantly and inflicting 1d10 Explosive Damage to anyone within three meters. The control unit can also remove the collar but removing the collar without the controller requires a Hard (–20) [Tech-Use](../skills/tech-use-skill.md) Test. A failure of three or more Degrees indicates the collar explodes.
 
 _Source: BC Core Rulebook, p. 181_
 
@@ -706,7 +706,7 @@ _Source: RT Into the Storm, p. 134 (described under “Lathe-pattern “Rockhoun
 
 ### Description
 
-About the size of a pocket chrono, the salvation auger is designed to detect the presence of harmful radiation, airborne 127 toxins and pollutants. These devices are common on most hive worlds, particularly for up-hivers venturing into the depths. Augers alert the wearer when danger is encountered, coming in a variety of patterns and makes, varying from ornate hololithic dials to utilitarian lapel-boxes that shriek alarms when triggered. Basic models do nothing more than signal danger, while the better models can be read with a Ordinary (+10) Tech-Use Test to determine the exact nature of the hazard.
+About the size of a pocket chrono, the salvation auger is designed to detect the presence of harmful radiation, airborne 127 toxins and pollutants. These devices are common on most hive worlds, particularly for up-hivers venturing into the depths. Augers alert the wearer when danger is encountered, coming in a variety of patterns and makes, varying from ornate hololithic dials to utilitarian lapel-boxes that shriek alarms when triggered. Basic models do nothing more than signal danger, while the better models can be read with a Ordinary (+10) [Tech-Use](../skills/tech-use-skill.md) Test to determine the exact nature of the hazard.
 
 _Source: DH1 The Inquisitor's Handbook, p. 128 (described under “Salvation Auger”)_
 
@@ -718,7 +718,7 @@ _Source: DH1 The Inquisitor's Handbook, p. 128 (described under “Salvation Aug
 
 ### Description
 
-About the size of a pocket chrono, the salvation auger is designed to detect the presence of harmful radiation, airborne 127 toxins and pollutants. These devices are common on most hive worlds, particularly for up-hivers venturing into the depths. Augers alert the wearer when danger is encountered, coming in a variety of patterns and makes, varying from ornate hololithic dials to utilitarian lapel-boxes that shriek alarms when triggered. Basic models do nothing more than signal danger, while the better models can be read with a Ordinary (+10) Tech-Use Test to determine the exact nature of the hazard.
+About the size of a pocket chrono, the salvation auger is designed to detect the presence of harmful radiation, airborne 127 toxins and pollutants. These devices are common on most hive worlds, particularly for up-hivers venturing into the depths. Augers alert the wearer when danger is encountered, coming in a variety of patterns and makes, varying from ornate hololithic dials to utilitarian lapel-boxes that shriek alarms when triggered. Basic models do nothing more than signal danger, while the better models can be read with a Ordinary (+10) [Tech-Use](../skills/tech-use-skill.md) Test to determine the exact nature of the hazard.
 
 _Source: DH1 The Inquisitor's Handbook, p. 128 (described under “Salvation Auger”)_
 
@@ -791,31 +791,31 @@ _Source: DH2 Core Rulebook, p. 173_
 
 ### Description
 
-Synskin is a bio-reactive bodyglove with an inert non-reflective surface that moulds itself to the wearer’s form. Synskin adds 2 Armour Points to all locations and the wearer gains a +10 bonus to Concealment and Silent Move Tests. In addition, synskin renders the wearer invisible to the effects of infra-red goggles and Dark Sight.
+Synskin is a bio-reactive bodyglove with an inert non-reflective surface that moulds itself to the wearer’s form. Synskin adds 2 Armour Points to all locations and the wearer gains a +10 bonus to [Concealment](../skills/concealment-skill.md) and [Silent Move](../skills/silent-move-skill.md) Tests. In addition, synskin renders the wearer invisible to the effects of infra-red goggles and Dark Sight.
 
 _Source: DH1 Core Rulebook, p. 148_
 
 #### Rogue Trader
 
-Synskin is a bio-reactive bodyglove with an inert nonreflective surface that moulds itself to the wearer’s form. Synskin adds 2 Armour Points to all locations (these Armour Points do not stack with other worn armour) and the wearer gains a +10 bonus to Concealment and Silent Move Tests. In addition, synskin renders the wearer invisible to the effects of Preysense goggles and Dark Sight. Synskin does not stack with other armour. If worn under other armour, the wearer does not benefit from the bonus to Concealment and Silent Move Tests, but is still rendered invisible to infa-red goggles and Dark Sight unless he is wearing power armour.
+Synskin is a bio-reactive bodyglove with an inert nonreflective surface that moulds itself to the wearer’s form. Synskin adds 2 Armour Points to all locations (these Armour Points do not stack with other worn armour) and the wearer gains a +10 bonus to [Concealment](../skills/concealment-skill.md) and [Silent Move](../skills/silent-move-skill.md) Tests. In addition, synskin renders the wearer invisible to the effects of Preysense goggles and Dark Sight. Synskin does not stack with other armour. If worn under other armour, the wearer does not benefit from the bonus to Concealment and Silent Move Tests, but is still rendered invisible to infa-red goggles and Dark Sight unless he is wearing power armour.
 
 _Source: RT Core Rulebook, p. 142_
 
 #### Black Crusade
 
-Synskin is a bio-reactive body glove with an inert nonreflective surface that moulds itself to the wearers form. It grants 2 armour points to all locations not already armoured and the wearer gains a +10 bonus to Stealth Tests. It also renders the wearer invisible to the use of infra-red goggles and Dark Sight.
+Synskin is a bio-reactive body glove with an inert nonreflective surface that moulds itself to the wearers form. It grants 2 armour points to all locations not already armoured and the wearer gains a +10 bonus to [Stealth](../skills/stealth-skill.md) Tests. It also renders the wearer invisible to the use of infra-red goggles and Dark Sight.
 
 _Source: BC Core Rulebook, p. 182_
 
 #### Only War
 
-Synskin is a bio-reactive body glove with an inert non-reflective surface that moulds itself to the wearers form. It grants 2 Armour Points to all locations not already armoured and the wearer gains a +10 bonus to Stealth Tests. It also renders the wearer invisible to the use of infra-red goggles and Dark Sight.
+Synskin is a bio-reactive body glove with an inert non-reflective surface that moulds itself to the wearers form. It grants 2 Armour Points to all locations not already armoured and the wearer gains a +10 bonus to [Stealth](../skills/stealth-skill.md) Tests. It also renders the wearer invisible to the use of infra-red goggles and Dark Sight.
 
 _Source: OW Core Rulebook, p. 199_
 
 #### Dark Heresy (2nd ed.)
 
-Synskin is a bio-reactive body glove with an inert non-reflective surface that moulds itself to the wearer’s form. It grants 2 Armour points to all locations not already armoured and the wearer gains a +10 bonus to Stealth tests. It also renders the wearer invisible to the use of preysense goggles and those with the Dark-sight trait.
+Synskin is a bio-reactive body glove with an inert non-reflective surface that moulds itself to the wearer’s form. It grants 2 Armour points to all locations not already armoured and the wearer gains a +10 bonus to [Stealth](../skills/stealth-skill.md) tests. It also renders the wearer invisible to the use of preysense goggles and those with the Dark-sight trait.
 
 _Source: DH2 Core Rulebook, p. 173_
 
@@ -827,7 +827,7 @@ _Source: DH2 Core Rulebook, p. 173_
 
 ### Description
 
-For a Rogue Trader, image is everything, both in terms of what it projects and what it conceals. A Targeting Monocle does both—it gives the impression of someone more willing to wear a cumbersome affectation than receive normal ocular augmentics, while secretly providing a dazzling display of information to the user via translucent projections directly to the eye. Distances, wind velocity, infra-red detections, target movement, and more are visible overlaying the normal visual image. Advanced models can link into specially upgraded guns to also include precise firing solutions, ammunition count, and weapon status. A targeting monocle can either be a Motion Predictor, Photo Sight, Preysense Sight, or Telescopic Sight (this is determined when the monocle is acquired). However, it requires a Very Hard (–30) Scrutiny Test to determine this is anything but a Monocle. The Monocle must be linked (usually via a low-power vox connection) with a weapon, and counts as a weapon’s sight.
+For a Rogue Trader, image is everything, both in terms of what it projects and what it conceals. A Targeting Monocle does both—it gives the impression of someone more willing to wear a cumbersome affectation than receive normal ocular augmentics, while secretly providing a dazzling display of information to the user via translucent projections directly to the eye. Distances, wind velocity, infra-red detections, target movement, and more are visible overlaying the normal visual image. Advanced models can link into specially upgraded guns to also include precise firing solutions, ammunition count, and weapon status. A targeting monocle can either be a Motion Predictor, Photo Sight, Preysense Sight, or Telescopic Sight (this is determined when the monocle is acquired). However, it requires a Very Hard (–30) [Scrutiny](../skills/scrutiny-skill.md) Test to determine this is anything but a Monocle. The Monocle must be linked (usually via a low-power vox connection) with a weapon, and counts as a weapon’s sight.
 
 _Source: RT Into the Storm, p. 134_
 
@@ -839,7 +839,7 @@ _Source: RT Into the Storm, p. 134_
 
 ### Description
 
-Many champions of Chaos proudly carry the marks of their victories on elaborate racks mounted to their armour or backpacks, such as banners representing their Legion or the powers they worship or to which they owe their allegiance. These often include the skulls or helmets of their vanquished foes, readily visible for all to see the might of the true powers and weakness of the False Emperor. Opponents making melee attacks against the wearer suffer a –5 to Weapon Skill Tests due to terror upon seeing the trophies (at a GM’s discretion, certain opponents, primarily those immune to Fear, beasts, or mechanical constructs, are immune to the effects of the trophies). The user also gains +10 to Intimidation Tests but suffers a –10 to any Stealth Tests.
+Many champions of Chaos proudly carry the marks of their victories on elaborate racks mounted to their armour or backpacks, such as banners representing their Legion or the powers they worship or to which they owe their allegiance. These often include the skulls or helmets of their vanquished foes, readily visible for all to see the might of the true powers and weakness of the False Emperor. Opponents making melee attacks against the wearer suffer a –5 to Weapon Skill Tests due to terror upon seeing the trophies (at a GM’s discretion, certain opponents, primarily those immune to Fear, beasts, or mechanical constructs, are immune to the effects of the trophies). The user also gains +10 to [Intimidation](../skills/intimidate-skill.md) Tests but suffers a –10 to any [Stealth](../skills/stealth-skill.md) Tests.
 
 _Source: BC Core Rulebook, p. 182_
 
@@ -851,7 +851,7 @@ _Source: BC Core Rulebook, p. 182_
 
 ### Description
 
-On rare occasions, some Imperial Guard squads are issued helmet- or shoulder-mounted vid-casters, allowing a dispersed squad to coordinate their activities much more accurately than verbal communication alone would allow. In many cases, however, the truth is that vid-casters allow a commanding officer to lead a dangerous mission, perhaps a suicide mission, from the safety of his command bunker. The other half of the vid-relay system consists of a receiver, which can take the form of a helmet-mounted visor or “flip-out” eyepiece. [Common-Craftsmanship](../qualities/craftsmanship.md) vid-relays have a maximum range of about 10 km, while Good-Craftsmanship units can often reach 50 km or more. Best-craftsmanship units can maintain a connection between a planetary surface and a ship in orbit, with only minor delay. The effective range of a vid-relay, and the quality of the signal, can be greatly impacted by dense, intervening material or environmental conditions (such as operating underground or in the midst of a gravitic storm.) Vid-relays are usually accompanied by a vox-system. If a Player Character and his Comrade are equipped with a vid-relay, the Player Character gains a +10 bonus to Awareness Tests. Additionally, the Player Character might be able to issue certain instructions or Orders to his Comrade while outside of Cohesion, at the GM’s discretion.
+On rare occasions, some Imperial Guard squads are issued helmet- or shoulder-mounted vid-casters, allowing a dispersed squad to coordinate their activities much more accurately than verbal communication alone would allow. In many cases, however, the truth is that vid-casters allow a commanding officer to lead a dangerous mission, perhaps a suicide mission, from the safety of his command bunker. The other half of the vid-relay system consists of a receiver, which can take the form of a helmet-mounted visor or “flip-out” eyepiece. [Common-Craftsmanship](../qualities/craftsmanship.md) vid-relays have a maximum range of about 10 km, while Good-Craftsmanship units can often reach 50 km or more. Best-craftsmanship units can maintain a connection between a planetary surface and a ship in orbit, with only minor delay. The effective range of a vid-relay, and the quality of the signal, can be greatly impacted by dense, intervening material or environmental conditions (such as operating underground or in the midst of a gravitic storm.) Vid-relays are usually accompanied by a vox-system. If a Player Character and his Comrade are equipped with a vid-relay, the Player Character gains a +10 bonus to [Awareness](../skills/awareness-skill.md) Tests. Additionally, the Player Character might be able to issue certain instructions or Orders to his Comrade while outside of Cohesion, at the GM’s discretion.
 
 _Source: OW Hammer of the Emperor, p. 125_
 
@@ -927,7 +927,7 @@ _Source: DH1 The Inquisitor's Handbook, p. 129 (described under “Vox-Phonograp
 
 ### Description
 
-This complex device of the Omnissiah’s arts is designed to pick up, store and analyse both vox and data transmissions in the surrounding area. They can either be used by an operator or can be covertly hidden to record in a particular area. Using a vox-thief ’s basic functions requires a successful Difficult (–10) Tech-Use Test and may be made considerably harder by the nature of the task. Additionally, heavily encrypted signals need further analysis to break their code. Short-range vox-thieves are the size of a data-slate and have a range of about two to three kilometres, while long-range models are larger units, containing a powerful in-built cogitator and are comparable to military vox-casters in size (a large backpack), with a range of up to 50 kilometres. In both cases, this range can be reduced dramatically by local conditions.
+This complex device of the Omnissiah’s arts is designed to pick up, store and analyse both vox and data transmissions in the surrounding area. They can either be used by an operator or can be covertly hidden to record in a particular area. Using a vox-thief ’s basic functions requires a successful Difficult (–10) [Tech-Use](../skills/tech-use-skill.md) Test and may be made considerably harder by the nature of the task. Additionally, heavily encrypted signals need further analysis to break their code. Short-range vox-thieves are the size of a data-slate and have a range of about two to three kilometres, while long-range models are larger units, containing a powerful in-built cogitator and are comparable to military vox-casters in size (a large backpack), with a range of up to 50 kilometres. In both cases, this range can be reduced dramatically by local conditions.
 
 _Source: DH1 The Inquisitor's Handbook, p. 129 (described under “Vox-Thief”)_
 
@@ -939,7 +939,7 @@ _Source: DH1 The Inquisitor's Handbook, p. 129 (described under “Vox-Thief”)
 
 ### Description
 
-This complex device of the Omnissiah’s arts is designed to pick up, store and analyse both vox and data transmissions in the surrounding area. They can either be used by an operator or can be covertly hidden to record in a particular area. Using a vox-thief ’s basic functions requires a successful Difficult (–10) Tech-Use Test and may be made considerably harder by the nature of the task. Additionally, heavily encrypted signals need further analysis to break their code. Short-range vox-thieves are the size of a data-slate and have a range of about two to three kilometres, while long-range models are larger units, containing a powerful in-built cogitator and are comparable to military vox-casters in size (a large backpack), with a range of up to 50 kilometres. In both cases, this range can be reduced dramatically by local conditions.
+This complex device of the Omnissiah’s arts is designed to pick up, store and analyse both vox and data transmissions in the surrounding area. They can either be used by an operator or can be covertly hidden to record in a particular area. Using a vox-thief ’s basic functions requires a successful Difficult (–10) [Tech-Use](../skills/tech-use-skill.md) Test and may be made considerably harder by the nature of the task. Additionally, heavily encrypted signals need further analysis to break their code. Short-range vox-thieves are the size of a data-slate and have a range of about two to three kilometres, while long-range models are larger units, containing a powerful in-built cogitator and are comparable to military vox-casters in size (a large backpack), with a range of up to 50 kilometres. In both cases, this range can be reduced dramatically by local conditions.
 
 _Source: DH1 The Inquisitor's Handbook, p. 129 (described under “Vox-Thief”)_
 
@@ -963,6 +963,6 @@ _Source: DH1 The Inquisitor's Handbook, p. 129_
 
 ### Description
 
-Frequently worn by thieves and assassins, whisper boots contain sound dampeners in their soles, which hush the wearer’s footsteps. Though regulated on several planets in the Calixis Sector, whisper boots are popular in the Expanse among those who prefer not to attract too much attention. Whisper boots grant their wearer an additional two Degrees of Success on successful Silent Move Tests.
+Frequently worn by thieves and assassins, whisper boots contain sound dampeners in their soles, which hush the wearer’s footsteps. Though regulated on several planets in the Calixis Sector, whisper boots are popular in the Expanse among those who prefer not to attract too much attention. Whisper boots grant their wearer an additional two Degrees of Success on successful [Silent Move](../skills/silent-move-skill.md) Tests.
 
 _Source: RT Faith and Coin, p. 96_

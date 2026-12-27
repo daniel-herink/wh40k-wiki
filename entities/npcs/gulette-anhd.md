@@ -3,7 +3,7 @@ title: "Gulette Anhd"
 slug: gulette-anhd
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [rt]
 tags: [npc, people-of-the-imperium, line-rt]
 sources:
@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 2
 
-**Skills:** Awareness (Per) +10, Common Lore (Adeptus Astra
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +10, [Common Lore](../skills/common-lore-skill.md) (Adeptus Astra
 
 _Source: RT Twilight Crusade, p. 105_
 

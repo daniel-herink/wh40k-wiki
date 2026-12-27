@@ -3,7 +3,7 @@ title: "Sister Dialogous (DH1)"
 slug: sister-dialogous-dh1
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh1]
 tags: [alternate-rank, line-dh1]
 sources:
@@ -55,22 +55,22 @@ Tasked with the care of holy relics reclaimed from the clutches of renegades and
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Common Lore (Imperium) | 100 | Skill | — |
-| Drive (Ground Vehicle) | 100 | Skill | — |
-| Lip Reading | 100 | Skill | — |
-| Scholastic Lore (Imperial Creed) | 100 | Skill | — |
-| Secret Tongue (Ecclesiarchy) | 100 | Skill | — |
-| Swim | 100 | Skill | — |
-| Trade (Copyist) +10 | 100 | Skill | Trade (Copyist) |
-| Lip Reading +10 | 200 | Skill | Lip Reading |
-| Scholastic Lore (Cryptology) | 200 | Skill | — |
-| Scholastic Lore (Philosophy) | 200 | Skill | — |
-| Speak Language (Hive Dialect) | 200 | Skill | — |
-| Trade (Copyist) +20 | 200 | Skill | Trade (Copyist) +10 |
-| Scholastic Lore (Cryptology) +10 | 300 | Skill | Scholastic Lore (Cryptology) |
+| [Common Lore](../skills/common-lore-skill.md) (Imperium) | 100 | Skill | — |
+| [Drive](../skills/drive-skill.md) (Ground Vehicle) | 100 | Skill | — |
+| [Lip Reading](../skills/lip-reading-skill.md) | 100 | Skill | — |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Imperial Creed) | 100 | Skill | — |
+| [Secret Tongue](../skills/secret-tongue-skill.md) (Ecclesiarchy) | 100 | Skill | — |
+| [Swim](../skills/swim-skill.md) | 100 | Skill | — |
+| [Trade](../skills/trade-skill.md) (Copyist) +10 | 100 | Skill | Trade (Copyist) |
+| [Lip Reading](../skills/lip-reading-skill.md) +10 | 200 | Skill | Lip Reading |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Cryptology) | 200 | Skill | — |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Philosophy) | 200 | Skill | — |
+| [Speak Language](../skills/speak-language-skill.md) (Hive Dialect) | 200 | Skill | — |
+| [Trade](../skills/trade-skill.md) (Copyist) +20 | 200 | Skill | Trade (Copyist) +10 |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Cryptology) +10 | 300 | Skill | Scholastic Lore (Cryptology) |
 | [Faith Talent](../talents/faith-talents.md) | 300 | Talent | Pure Faith |
 | [Foresight](../talents/foresight.md) | 300 | Talent | Int 30 |
-| Forbidden Lore (Xenos) | 400 | Skill | — |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Xenos) | 400 | Skill | — |
 | [Pure Faith](../talents/pure-faith.md) | 400 | Talent | — |
 | [Total Recall](../talents/total-recall.md) | 400 | Talent | Int 30 |
 

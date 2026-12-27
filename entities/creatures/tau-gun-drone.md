@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 15
 
-**Skills:** Acrobatics (Ag), Awareness (Per), Dodge (Ag)
+**Skills:** [Acrobatics](../skills/acrobatics-skill.md) (Ag), [Awareness](../skills/awareness-skill.md) (Per), [Dodge](../skills/dodge-skill.md) (Ag)
 
 **Talents:** [Fearless](../talents/fearless.md), [Weapon Training](../talents/weapon-training.md) (Pulse Carbine) (may only use integrated weapon system)
 

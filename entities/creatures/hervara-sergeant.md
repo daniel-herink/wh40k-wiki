@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 3
 
-**Skills:** Athletics (S), Awareness (Per), Command (Fel), Common Lore (Severan Dominate) (Int), Dodge (Ag), Linguistics (Low Gothic) (Int), Navigate (Surface) (Int), Operate (Ground) (Ag), Stealth (Ag)
+**Skills:** [Athletics](../skills/athletics-skill.md) (S), [Awareness](../skills/awareness-skill.md) (Per), [Command](../skills/command-skill.md) (Fel), [Common Lore](../skills/common-lore-skill.md) (Severan Dominate) (Int), [Dodge](../skills/dodge-skill.md) (Ag), [Linguistics](../skills/linguistics-skill.md) (Low Gothic) (Int), [Navigate](../skills/navigate-skill.md) (Surface) (Int), [Operate](../skills/operate-skill.md) (Ground) (Ag), [Stealth](../skills/stealth-skill.md) (Ag)
 
 **Talents:** [Rapid Reload](../talents/rapid-reload.md), [Takedown](../talents/takedown.md), [Sidearm](../talents/sidearm.md), [Two-Weapon Wielder](../talents/two-weapon-wielder.md) (Melee, Ranged)
 

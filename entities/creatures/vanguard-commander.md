@@ -26,7 +26,7 @@ sources:
 
 **Armour:** Command-variant XV-46 Vanguard Battlesuit (All 9)
 
-**Skills:** Acrobatics (Ag) +20, Awareness (Per) +10, Command (Fel) +10, Dodge (Ag) +10, Lore: Common (Tau) (Int) +10, Search (Per), Speak Language (Tau) +10, Tech-Use (Int) +20
+**Skills:** [Acrobatics](../skills/acrobatics-skill.md) (Ag) +20, [Awareness](../skills/awareness-skill.md) (Per) +10, [Command](../skills/command-skill.md) (Fel) +10, [Dodge](../skills/dodge-skill.md) (Ag) +10, [Lore: Common](../skills/common-lore-skill.md) (Tau) (Int) +10, [Search](../skills/search-skill.md) (Per), [Speak Language](../skills/speak-language-skill.md) (Tau) +10, [Tech-Use](../skills/tech-use-skill.md) (Int) +20
 
 **Talents:** [Air of Authority](../talents/air-of-authority.md), [Ambidextrous](../talents/ambidextrous.md), [Cleanse and Purify](../talents/cleanse-and-purify.md), [Combat Formation](../talents/combat-formation.md), [Gunslinger](../talents/gunslinger.md), [Hip Shooting](../talents/hip-shooting.md), [Independent Targeting](../talents/independent-targeting.md), [Iron Discipline](../talents/iron-discipline.md), [Leap Up](../talents/leap-up.md), [Mighty Shot](../talents/mighty-shot.md), [Nerves of Steel](../talents/nerves-of-steel.md), [Two-Weapon Wielder](../talents/two-weapon-wielder.md) (Ballistic)
 

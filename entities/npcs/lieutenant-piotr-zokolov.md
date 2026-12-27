@@ -27,7 +27,7 @@ sources:
 
 **Fate Points:** 2
 
-**Skills:** Carouse (T), Climb (S), Common Lore (Imperial Creed, Imperial Guard, Imperium, War) (Int), Command (Fel) +20, Demolition (Int), Dodge (Ag), Drive (Ground Vehicle) (Ag), Intimidate (S) +10, Medicae (Int), Scholastic Lore (Tactica Imperialis) (Int) +10, Secret Tongue (Military), Speak Language (Hive Dialect (Canopus), Low Gothic) (Int), Survival (Int)
+**Skills:** [Carouse](../skills/carouse-skill.md) (T), [Climb](../skills/climb-skill.md) (S), [Common Lore](../skills/common-lore-skill.md) (Imperial Creed, Imperial Guard, Imperium, War) (Int), [Command](../skills/command-skill.md) (Fel) +20, [Demolition](../skills/demolition-skill.md) (Int), [Dodge](../skills/dodge-skill.md) (Ag), [Drive](../skills/drive-skill.md) (Ground Vehicle) (Ag), [Intimidate](../skills/intimidate-skill.md) (S) +10, [Medicae](../skills/medicae-skill.md) (Int), [Scholastic Lore](../skills/scholastic-lore-skill.md) (Tactica Imperialis) (Int) +10, [Secret Tongue](../skills/secret-tongue-skill.md) (Military), [Speak Language](../skills/speak-language-skill.md) (Hive Dialect (Canopus), Low Gothic) (Int), [Survival](../skills/survival-skill.md) (Int)
 
 **Talents:** [Die Hard](../talents/die-hard.md), [Fearless](../talents/fearless.md), [Into the Jaws of Hell](../talents/into-the-jaws-of-hell.md), [Iron Discipline](../talents/iron-discipline.md), [Iron Jaw](../talents/iron-jaw.md), [Nerves of Steel](../talents/nerves-of-steel.md), [Rapid Reload](../talents/rapid-reload.md), [True Grit](../talents/true-grit.md), [Touched by the Fates](../talents/touched-by-the-fates.md)
 

@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 6
 
-**Skills:** Awareness (Per) +10, Command (Fel) +20, Dodge (Ag) +10, Interrogation (WP) +10, Intimidate (WP) +10, Street Fighting (WS), Survival (Per) +20
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +10, [Command](../skills/command-skill.md) (Fel) +20, [Dodge](../skills/dodge-skill.md) (Ag) +10, [Interrogation](../skills/interrogation-skill.md) (WP) +10, [Intimidate](../skills/intimidate-skill.md) (WP) +10, Street Fighting (WS), [Survival](../skills/survival-skill.md) (Per) +20
 
 **Talents:** [Air of Authority](../talents/air-of-authority.md), [Berserk Charge](../talents/berserk-charge.md), [Cold Hearted](../talents/cold-hearted.md), [Demagogue](../talents/demagogue.md), [Disturbing Voice](../talents/disturbing-voice.md), [Frenzy](../talents/frenzy.md), [Inspire Wrath](../talents/inspire-wrath.md), [Jaded](../talents/jaded.md), [Peer](../talents/peer.md) (True Believers of Mammon), [Swift Attack](../talents/swift-attack.md), [Unarmed Warrior](../talents/unarmed-warrior.md)
 

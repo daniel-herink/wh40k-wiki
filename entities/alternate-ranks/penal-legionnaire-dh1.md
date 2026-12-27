@@ -3,7 +3,7 @@ title: "Penal Legionnaire (DH1)"
 slug: penal-legionnaire-dh1
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh1]
 tags: [alternate-rank, line-dh1]
 sources:
@@ -40,12 +40,12 @@ The Hive world of Merov is home to an infamous unit of the Imperial Guard culled
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
 | [Berserk Charge](../talents/berserk-charge.md) | 100 | Talent | — |
-| Deceive | 100 | Skill | — |
-| Deceive +10 | 200 | Skill | Deceive |
+| [Deceive](../skills/deceive-skill.md) | 100 | Skill | — |
+| [Deceive](../skills/deceive-skill.md) +10 | 200 | Skill | Deceive |
 | [Hatred (pick any one)](../talents/hatred.md) | 100 | Talent | — |
-| Intimidate | 100 | Skill | — |
-| Intimidate +10 | 200 | Skill | Intimidate |
-| Intimidate +20 | 300 | Skill | Intimidate +10 |
+| [Intimidate](../skills/intimidate-skill.md) | 100 | Skill | — |
+| [Intimidate](../skills/intimidate-skill.md) +10 | 200 | Skill | Intimidate |
+| [Intimidate](../skills/intimidate-skill.md) +20 | 300 | Skill | Intimidate +10 |
 | [Jaded](../talents/jaded.md) | 100 | Talent | — |
 | [Light Sleeper](../talents/light-sleeper.md) | 100 | Talent | Per 30 |
 | [Nerves of Steel](../talents/nerves-of-steel.md) | 100 | Talent | — |

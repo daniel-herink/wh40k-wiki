@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 4
 
-**Skills:** Athletics (S), Awareness (Per), Command (Fel) +20, Common Lore (Adeptus Arbites, Administratum, Ecclesiarchy, Imperial Creed, Imperium) (Int), Dodge (Ag), Inquiry (Fel) +30, Interrogation (WP) +20, Intimidate (WP) +20, Linguistics (High Gothic, Low Gothic, Imperial Codes, Underworld) (Int), Logic (Int) +20, Parry (WS), Scholastic Lore (Imperial Creed, Judgement) (Int), Scrutiny (Per) +30
+**Skills:** [Athletics](../skills/athletics-skill.md) (S), [Awareness](../skills/awareness-skill.md) (Per), [Command](../skills/command-skill.md) (Fel) +20, [Common Lore](../skills/common-lore-skill.md) (Adeptus Arbites, Administratum, Ecclesiarchy, Imperial Creed, Imperium) (Int), [Dodge](../skills/dodge-skill.md) (Ag), [Inquiry](../skills/inquiry-skill.md) (Fel) +30, [Interrogation](../skills/interrogation-skill.md) (WP) +20, [Intimidate](../skills/intimidate-skill.md) (WP) +20, [Linguistics](../skills/linguistics-skill.md) (High Gothic, Low Gothic, Imperial Codes, Underworld) (Int), [Logic](../skills/logic-skill.md) (Int) +20, [Parry](../skills/parry-skill.md) (WS), [Scholastic Lore](../skills/scholastic-lore-skill.md) (Imperial Creed, Judgement) (Int), [Scrutiny](../skills/scrutiny-skill.md) (Per) +30
 
 **Talents:** [Air of Authority](../talents/air-of-authority.md), [Cold Hearted](../talents/cold-hearted.md), [Crack Shot](../talents/crack-shot.md), [Disarm](../talents/disarm.md), [Double Team](../talents/double-team.md), [Iron Discipline](../talents/iron-discipline.md), [Pity the Weak](../talents/pity-the-weak.md), [Rapid Reload](../talents/rapid-reload.md), [Street Fighting](../talents/street-fighting.md), [Takedown](../talents/takedown.md), [True Grit](../talents/true-grit.md)
 

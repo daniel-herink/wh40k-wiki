@@ -3,7 +3,7 @@ title: "Techsorcist (DH1)"
 slug: techsorcist-dh1
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh1]
 tags: [alternate-rank, line-dh1]
 sources:
@@ -37,17 +37,17 @@ Talents and traits introduced here: [Mechadendrite Use](../talents/mechadendrite
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Common Lore (Imperial Creed) +10 | 100 | Skill | Common Lore (Imperial Creed) |
-| Common Lore (Imperium) +10 | 100 | Skill | Common Lore (Imperium) |
-| Forbidden Lore (Tech-Heresy) | 100 | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) (Imperial Creed) +10 | 100 | Skill | Common Lore (Imperial Creed) |
+| [Common Lore](../skills/common-lore-skill.md) (Imperium) +10 | 100 | Skill | Common Lore (Imperium) |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Tech-Heresy) | 100 | Skill | — |
 | [Armour of Contempt](../talents/armour-of-contempt.md) | 100 | Talent | WP 40 |
 | [Autosanguine](../talents/autosanguine.md) | 100 | Talent | — |
 | [Mechadendrite Use (Techsorcist)](../talents/mechadendrite-use.md) | 100 | Talent | Tech-Priest, |
 | [Sound Constitution](../talents/sound-constitution.md) | 100 | Talent | — |
-| Forbidden Lore (Adeptus Mechanicus) | 200 | Skill | — |
-| Forbidden Lore (Archeotech) + 10 | 200 | Skill | Forbidden Lore (Archeotech) |
-| Forbidden Lore (Ordo Malleus) | 200 | Skill | — |
-| Forbidden Lore (Tech-Heresy) +10 | 200 | Skill | — |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Adeptus Mechanicus) | 200 | Skill | — |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Archeotech) + 10 | 200 | Skill | Forbidden Lore (Archeotech) |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Ordo Malleus) | 200 | Skill | — |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Tech-Heresy) +10 | 200 | Skill | — |
 | [Fearless](../talents/fearless.md) | 200 | Talent | — |
 | [Furious Assault](../talents/furious-assault.md) | 200 | Talent | WS 35 |
 | [Independent Targeting](../talents/independent-targeting.md) | 200 | Talent | BS 40 |

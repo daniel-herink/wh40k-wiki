@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 15
 
-**Skills:** Awareness (Per), Ciphers (War Cant), Climb (S), Dodge (Ag), Intimidate (S), Literacy (Int), Scrutiny (Per), Search (Per), Secret Tongue (Military, House Drajkon Cant) (Int), Speak Language (High Gothic, Low Gothic, Hive Tertiam Dialect) (Int), Tech-Use (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Ciphers](../skills/ciphers-skill.md) (War Cant), [Climb](../skills/climb-skill.md) (S), [Dodge](../skills/dodge-skill.md) (Ag), [Intimidate](../skills/intimidate-skill.md) (S), [Literacy](../skills/literacy-skill.md) (Int), [Scrutiny](../skills/scrutiny-skill.md) (Per), [Search](../skills/search-skill.md) (Per), [Secret Tongue](../skills/secret-tongue-skill.md) (Military, House Drajkon Cant) (Int), [Speak Language](../skills/speak-language-skill.md) (High Gothic, Low Gothic, Hive Tertiam Dialect) (Int), [Tech-Use](../skills/tech-use-skill.md) (Int)
 
 **Talents:** [Chem Geld](../talents/chem-geld.md), [Combat Master](../talents/combat-master.md), [Double Team](../talents/double-team.md), [Fearless](../talents/fearless.md), [Takedown](../talents/takedown.md), [Technical Knock](../talents/technical-knock.md)
 

@@ -21,7 +21,7 @@ Only War [regiment](regiments.md). The rules are those of the Scintillan 17th �
 
 **Characteristic Modifiers:** +3 Fellowship, +3 Intelligence.
 
-**Starting Skills:** Command, Common Lore (Administratum), Inquiry, Linguistics (High Gothic), Operate (Surface).
+**Starting Skills:** [Command](../skills/command-skill.md), [Common Lore](../skills/common-lore-skill.md) (Administratum), [Inquiry](../skills/inquiry-skill.md), [Linguistics](../skills/linguistics-skill.md) (High Gothic), [Operate](../skills/operate-skill.md) (Surface).
 
 **Starting Talents:** [Air of Authority](../talents/air-of-authority.md) or [Peer](../talents/peer.md) (Nobility), [Technical Knock](../talents/technical-knock.md).
 
@@ -35,11 +35,11 @@ Only War [regiment](regiments.md). The rules are those of the Scintillan 17th �
 
 ### Fluency
 
-Although members of the Scintillan 17th might occasionally deign to speak a few words of Low Gothic to fellow Guardsmen from other regiments, they insist that they can hardly be expected to lower themselves to learn this vulgar tongue or the supposed written language that accompanies it. They do not start with the Linguistics (Low Gothic) Skill at Character Creation, although they are still capable of engaging in any verbal communication in Low Gothic that does not require a Skill Test.
+Although members of the Scintillan 17th might occasionally deign to speak a few words of Low Gothic to fellow Guardsmen from other regiments, they insist that they can hardly be expected to lower themselves to learn this vulgar tongue or the supposed written language that accompanies it. They do not start with the [Linguistics](../skills/linguistics-skill.md) (Low Gothic) Skill at Character Creation, although they are still capable of engaging in any verbal communication in Low Gothic that does not require a Skill Test.
 
 ### Duty and Honour
 
-The rank and file of the Scintillan 17th are drawn from the scions of the great houses of Scintilla, capitol world of the Calixis Sector. Having been brought up in luxury, and isolated from the day–to–day toil and suffering of the average Imperial citizen, these blue–blooded troopers are more comfortable among members of their own rank and class than among their lower born brothers–in–arms. Members of the Scintillan 17th suffer a –10 penalty on all Charm, Inquiry, and Deceive Tests made to interact with characters who are not themselves highborn. However, they gain a +10 bonus on those same Skill Tests when interacting with nobles and high authority in formal situations.
+The rank and file of the Scintillan 17th are drawn from the scions of the great houses of Scintilla, capitol world of the Calixis Sector. Having been brought up in luxury, and isolated from the day–to–day toil and suffering of the average Imperial citizen, these blue–blooded troopers are more comfortable among members of their own rank and class than among their lower born brothers–in–arms. Members of the Scintillan 17th suffer a –10 penalty on all [Charm](../skills/charm-skill.md), [Inquiry](../skills/inquiry-skill.md), and [Deceive](../skills/deceive-skill.md) Tests made to interact with characters who are not themselves highborn. However, they gain a +10 bonus on those same Skill Tests when interacting with nobles and high authority in formal situations.
 
 ### Extremely Abundant Resources
 

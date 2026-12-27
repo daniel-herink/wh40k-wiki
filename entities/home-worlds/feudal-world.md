@@ -3,7 +3,7 @@ title: "Feudal World"
 slug: feudal-world
 type: home-world
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [ow, dh2]
 tags: [home-world, line-ow, line-dh2]
 sources:
@@ -31,7 +31,7 @@ Named worlds that change these rules: [Hrax](#hrax-dh2).
 
 **Characteristic Modifiers:** +3 to any two of the following Characteristics—Weapon Skill, Strength, Toughness.
 
-**Skills:** All feudal world characters start with Athletics and Common Lore (War).
+**Skills:** All feudal world characters start with [Athletics](../skills/athletics-skill.md) and [Common Lore](../skills/common-lore-skill.md) (War).
 
 **Starting Wounds:** Feudal world characters begin play with +1 starting Wound.
 
@@ -39,7 +39,7 @@ Named worlds that change these rules: [Hrax](#hrax-dh2).
 
 #### Fluency
 
-Few feudal worlders take the time to learn to read and write, consumed as their lives are by toil and warfare, with written language largely the domain of scribes and other specialists. Because of this, feudal world characters do not start with the Linguistics (Low Gothic) Skill at character creation, although they are still capable of engaging in any verbal communication in Low Gothic that does not require a Skill Test.
+Few feudal worlders take the time to learn to read and write, consumed as their lives are by toil and warfare, with written language largely the domain of scribes and other specialists. Because of this, feudal world characters do not start with the [Linguistics](../skills/linguistics-skill.md) (Low Gothic) Skill at character creation, although they are still capable of engaging in any verbal communication in Low Gothic that does not require a Skill Test.
 
 #### Fealty
 
@@ -47,7 +47,7 @@ The majority of feudal world troopers are brought up in a society with a very cl
 
 #### Suspicious of Machine Spirits
 
-The beliefs and general understanding of the galaxy possessed by the average feudal worlder seems woefully backward and benighted to many other Guardsmen. While most believe in the God-Emperor as the saviour of Man and his church as the one true religion, especially those that have been visited by Ecclesiarchy missionaries, many have other, more esoteric beliefs that are tolerated only thanks to their battlefield prowess. In addition, feudal worlds are by their nature millennia behind many worlds that provide soldiers to the Imperial Guard when it comes to technological advancement, and their wars are still fought with sword and shield, longbow and catapult. Feudal world characters suffer an additional –10 penalty to Common Lore (Tech), Medicae, and Tech-Use Skill Tests unless they are trained in that Skill.
+The beliefs and general understanding of the galaxy possessed by the average feudal worlder seems woefully backward and benighted to many other Guardsmen. While most believe in the God-Emperor as the saviour of Man and his church as the one true religion, especially those that have been visited by Ecclesiarchy missionaries, many have other, more esoteric beliefs that are tolerated only thanks to their battlefield prowess. In addition, feudal worlds are by their nature millennia behind many worlds that provide soldiers to the Imperial Guard when it comes to technological advancement, and their wars are still fought with sword and shield, longbow and catapult. Feudal world characters suffer an additional –10 penalty to [Common Lore](../skills/common-lore-skill.md) (Tech), [Medicae](../skills/medicae-skill.md), and [Tech-Use](../skills/tech-use-skill.md) Skill Tests unless they are trained in that Skill.
 
 ### Life and background
 

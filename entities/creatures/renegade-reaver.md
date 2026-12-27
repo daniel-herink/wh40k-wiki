@@ -26,7 +26,7 @@ sources:
 
 **Armour:** Armoured Voidsuit (All 5, Horde 5)
 
-**Skills:** Awareness (Per), Intimidate (S), Lore: Forbidden (Heresy) (Int), Speak Language (Low Gothic) (Int), Tech-Use (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Intimidate](../skills/intimidate-skill.md) (S), [Lore: Forbidden](../skills/forbidden-lore-skill.md) (Heresy) (Int), [Speak Language](../skills/speak-language-skill.md) (Low Gothic) (Int), [Tech-Use](../skills/tech-use-skill.md) (Int)
 
 **Talents:** None
 

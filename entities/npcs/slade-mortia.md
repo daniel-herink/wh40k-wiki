@@ -26,7 +26,7 @@ sources:
 
 **Fate Points:** 3
 
-**Skills:** Awareness (Per), Barter (Fel), Carouse (T) +10, Ciphers (Underworld, Chaos Reaver) (Int), Command (Fel) +10, Common Lore (Imperium, Koronus Expanse, Merchant Underworld) (Int), Deceive (Fel) +10, Dodge (Ag), Forbidden Lore (Chaos, Heresy, Pirates), Intimidate (S) +20, Interrogation (Fel) +10, Inquiry (Fel), Navigation (Stellar) (Int) +20, Pilot (Space Craft) (Ag) +20, Tech-Use (Int), Speak Language (Low Gothic, Void Cant)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Barter](../skills/barter-skill.md) (Fel), [Carouse](../skills/carouse-skill.md) (T) +10, [Ciphers](../skills/ciphers-skill.md) (Underworld, Chaos Reaver) (Int), [Command](../skills/command-skill.md) (Fel) +10, [Common Lore](../skills/common-lore-skill.md) (Imperium, Koronus Expanse, Merchant Underworld) (Int), [Deceive](../skills/deceive-skill.md) (Fel) +10, [Dodge](../skills/dodge-skill.md) (Ag), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Chaos, Heresy, Pirates), [Intimidate](../skills/intimidate-skill.md) (S) +20, [Interrogation](../skills/interrogation-skill.md) (Fel) +10, [Inquiry](../skills/inquiry-skill.md) (Fel), [Navigation](../skills/navigation-skill.md) (Stellar) (Int) +20, [Pilot](../skills/pilot-skill.md) (Space Craft) (Ag) +20, [Tech-Use](../skills/tech-use-skill.md) (Int), [Speak Language](../skills/speak-language-skill.md) (Low Gothic, Void Cant)
 
 **Talents:** [Air of Authority](../talents/air-of-authority.md), [Basic Weapon Training](../talents/basic-weapon-training.md) (Universal), [Decadence](../talents/decadence.md), [Die Hard](../talents/die-hard.md), [Jaded](../talents/jaded.md), [Last Man Standing](../talents/last-man-standing.md), [Leap Up](../talents/leap-up.md), [Light Sleeper](../talents/light-sleeper.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Universal), [Paranoia](../talents/paranoia.md), [Peer](../talents/peer.md) (Chaos Reavers), [Pistol Weapon Training](../talents/pistol-weapon-training.md) (Universal), [Resistance](../talents/resistance.md) (Fear), [Swift Attack](../talents/swift-attack.md), [Touched by the Fates](../talents/touched-by-the-fates.md)
 
@@ -42,7 +42,7 @@ sources:
 
 ### Special rules
 
-**Abject Cruelty:** [Chaos Reaver](../creatures/chaos-reaver.md) captains keep their officers and crew in line more through violence and fear than through command and leadership. Aboard a ship under their command, or when directly leading their underlings in battle, a Reaver captain receives a +10 bonus to all Intimidate and Interrogation Tests used against his men.
+**Abject Cruelty:** [Chaos Reaver](../creatures/chaos-reaver.md) captains keep their officers and crew in line more through violence and fear than through command and leadership. Aboard a ship under their command, or when directly leading their underlings in battle, a Reaver captain receives a +10 bonus to all [Intimidate](../skills/intimidate-skill.md) and [Interrogation](../skills/interrogation-skill.md) Tests used against his men.
 
 _Source: RT Warpstorm 2: Citadel of Skulls, p. 57_
 

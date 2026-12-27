@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 3
 
-**Skills:** Charm (Fel) +40, Deceive (Fel) +40, Stealth (Ag) +30
+**Skills:** [Charm](../skills/charm-skill.md) (Fel) +40, [Deceive](../skills/deceive-skill.md) (Fel) +40, [Stealth](../skills/stealth-skill.md) (Ag) +30
 
 **Talents:** [Hard Target](../talents/hard-target.md), [Strong Minded](../talents/strong-minded.md)
 

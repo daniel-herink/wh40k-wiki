@@ -26,7 +26,7 @@ sources:
 
 **Wounds:** 40
 
-**Skills:** Awareness (Per) +10, Dodge (Ag), Search (Per) +20, Security (Ag) +20, Scrutiny (Per) +10
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +10, [Dodge](../skills/dodge-skill.md) (Ag), [Search](../skills/search-skill.md) (Per) +20, [Security](../skills/security-skill.md) (Ag) +20, [Scrutiny](../skills/scrutiny-skill.md) (Per) +10
 
 **Talents:** [Astartes Weapon Training](../talents/astartes-weapon-training.md), [Fearless](../talents/fearless.md)
 

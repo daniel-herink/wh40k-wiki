@@ -30,7 +30,7 @@ sources:
 
 **Armour:** none, total defence 4
 
-**Skills:** Medicae (Int) +10
+**Skills:** [Medicae](../skills/medicae-skill.md) (Int) +10
 
 **Gear:** Dirty robes
 

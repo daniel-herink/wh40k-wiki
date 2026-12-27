@@ -3,7 +3,7 @@ title: "Auran Quarantine Perimeter Guard"
 slug: auran-quarantine-perimeter-guard
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [creature, people-of-the-imperium, line-dw]
 sources:
@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 24
 
-**Skills:** Awareness (Per) +10, Climb (S), Concealment (Ag), Dodge (Ag) +20, Intimidate (S), Silent Move (Ag), Survival (Int) +10, Swim (S), Tracking (Int), Wrangling (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +10, [Climb](../skills/climb-skill.md) (S), [Concealment](../skills/concealment-skill.md) (Ag), [Dodge](../skills/dodge-skill.md) (Ag) +20, [Intimidate](../skills/intimidate-skill.md) (S), [Silent Move](../skills/silent-move-skill.md) (Ag), [Survival](../skills/survival-skill.md) (Int) +10, [Swim](../skills/swim-skill.md) (S), [Tracking](../skills/tracking-skill.md) (Int), [Wrangling](../skills/wrangling-skill.md) (Int)
 
 **Talents:** [Basic Weapon Training](../talents/basic-weapon-training.md) (Primitive), [Heightened Senses](../talents/heightened-senses.md) (Sight), [Melee Weapon Training](../talents/melee-weapon-training.md) (Primitive), [Swift Attack](../talents/swift-attack.md)
 

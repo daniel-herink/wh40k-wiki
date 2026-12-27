@@ -33,7 +33,7 @@ sources:
 | Armour | — | 1 | 1 | 3 | 1 | 1 |
 | Total defence | 3 | 4 | 4 | 6 | 4 | 4 |
 
-**Skills:** Deceive (Fel), Dodge (Ag), Forbidden Lore (Warp) (Int)
+**Skills:** [Deceive](../skills/deceive-skill.md) (Fel), [Dodge](../skills/dodge-skill.md) (Ag), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Warp) (Int)
 
 **Talents:** [Resistance](../talents/resistance.md) (Fear)
 

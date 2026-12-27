@@ -3,7 +3,7 @@ title: "Hive Gang (DH1)"
 slug: hive-gang-dh1
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh1]
 tags: [cell-directive, line-dh1]
 sources:
@@ -28,11 +28,11 @@ Blending In: Hive Worlder's gain Tech-Use as a trained Skill. Other Acolytes gai
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Common Lore (Underworld) | 100 | Skill | — |
-| Deceive | 100 | Skill | — |
-| Disguise | 100 | Skill | — |
-| Search | 100 | Skill | — |
-| Tech-Use +10 | 200 | Skill | Tech-Use |
+| [Common Lore](../skills/common-lore-skill.md) (Underworld) | 100 | Skill | — |
+| [Deceive](../skills/deceive-skill.md) | 100 | Skill | — |
+| [Disguise](../skills/disguise-skill.md) | 100 | Skill | — |
+| [Search](../skills/search-skill.md) | 100 | Skill | — |
+| [Tech-Use](../skills/tech-use-skill.md) +10 | 200 | Skill | Tech-Use |
 | [Concealed Cavity](../talents/concealed-cavity.md) | 100 | Talent | — |
 | [Heavy Weapon Training (SP)](../talents/heavy-weapon-training.md) | 200 | Talent | — |
 | [Mimic](../talents/mimic.md) | 200 | Talent | — |

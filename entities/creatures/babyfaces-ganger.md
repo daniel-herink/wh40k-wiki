@@ -34,7 +34,7 @@ sources:
 | Armour | — | 3 | 3 | 3 | 3 | 3 |
 | Total defence | 3 | 6 | 6 | 6 | 6 | 6 |
 
-**Skills:** Charm (Fel)
+**Skills:** [Charm](../skills/charm-skill.md) (Fel)
 
 **Talents:** [Jaded](../talents/jaded.md)
 

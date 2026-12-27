@@ -3,7 +3,7 @@ title: "Stormboy (RT)"
 slug: stormboy-rt
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt]
 tags: [alternate-rank, line-rt, fan-made]
 authority: fan
@@ -33,15 +33,15 @@ Talents and traits introduced here: [Thunda-Krash!](../talents/thunda-krash.md).
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Acrobatics | 200 | Skill | — |
-| Acrobatics +10 | 200 | Skill | — |
-| Acrobatics +20 | 200 | Skill | — |
-| Pilot (Personal) | 200 | Skill | — |
-| Pilot (Personal) +10 | 200 | Skill | — |
-| Pilot (Personal) +20 | 200 | Skill | — |
-| Logic | 200 | Skill | — |
-| Logic +10 | 200 | Skill | — |
-| Trade (Cook) | 200 | Skill | — |
+| [Acrobatics](../skills/acrobatics-skill.md) | 200 | Skill | — |
+| [Acrobatics](../skills/acrobatics-skill.md) +10 | 200 | Skill | — |
+| [Acrobatics](../skills/acrobatics-skill.md) +20 | 200 | Skill | — |
+| [Pilot](../skills/pilot-skill.md) (Personal) | 200 | Skill | — |
+| [Pilot](../skills/pilot-skill.md) (Personal) +10 | 200 | Skill | — |
+| [Pilot](../skills/pilot-skill.md) (Personal) +20 | 200 | Skill | — |
+| [Logic](../skills/logic-skill.md) | 200 | Skill | — |
+| [Logic](../skills/logic-skill.md) +10 | 200 | Skill | — |
+| [Trade](../skills/trade-skill.md) (Cook) | 200 | Skill | — |
 | [Talented (Pilot (Personal))](../talents/talented.md) | 500 | Talent | — |
 | [Combat Formation](../talents/combat-formation.md) | 500 | Talent | Int 40 |
 | [Ded ‘Ard](../talents/ded-ard.md) | 500 | Talent | ‘Ard, T 50 |

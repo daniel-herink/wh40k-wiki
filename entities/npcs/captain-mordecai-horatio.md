@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 3
 
-**Skills:** Athletics (S), Awareness (Per), Command (Fel), Common Lore (Imperium, Imperial Guard, Imperial Navy, War) (Int), Dodge (Ag), Intimidate (S), Linguistics (Low Gothic, Imperial Codes) (Int), Navigation (Stellar), Operate (Aeronautica) (Ag) +20, Scholastic Lore (Tactica Imperialis)
+**Skills:** [Athletics](../skills/athletics-skill.md) (S), [Awareness](../skills/awareness-skill.md) (Per), [Command](../skills/command-skill.md) (Fel), [Common Lore](../skills/common-lore-skill.md) (Imperium, Imperial Guard, Imperial Navy, War) (Int), [Dodge](../skills/dodge-skill.md) (Ag), [Intimidate](../skills/intimidate-skill.md) (S), [Linguistics](../skills/linguistics-skill.md) (Low Gothic, Imperial Codes) (Int), [Navigation](../skills/navigation-skill.md) (Stellar), [Operate](../skills/operate-skill.md) (Aeronautica) (Ag) +20, [Scholastic Lore](../skills/scholastic-lore-skill.md) (Tactica Imperialis)
 
 **Talents:** [Deadeye Shot](../talents/deadeye-shot.md), [Hotshot Pilot](../talents/hotshot-pilot.md), [Lightning Reflexes](../talents/lightning-reflexes.md), [Mighty Shot](../talents/mighty-shot.md), [Nerves of Steel](../talents/nerves-of-steel.md), [Rapid Reaction](../talents/rapid-reaction.md)
 

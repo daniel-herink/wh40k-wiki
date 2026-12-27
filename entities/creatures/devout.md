@@ -33,7 +33,7 @@ sources:
 | Armour | — | 1 | 1 | 1 | 1 | 1 |
 | Total defence | 3 | 4 | 4 | 4 | 4 | 4 |
 
-**Skills:** Common Lore (Ecclesiarchy, Imperial Creed) (Int) +10, Survival (Per)
+**Skills:** [Common Lore](../skills/common-lore-skill.md) (Ecclesiarchy, Imperial Creed) (Int) +10, [Survival](../skills/survival-skill.md) (Per)
 
 **Talents:** [Resistance](../talents/resistance.md) (Fear)
 

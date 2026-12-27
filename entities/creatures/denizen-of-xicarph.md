@@ -27,7 +27,7 @@ sources:
 
 **Wounds:** 10
 
-**Skills:** Carouse (T), Common Lore (Imperium) (Int), Speak Language (Low Gothic) (Int)
+**Skills:** [Carouse](../skills/carouse-skill.md) (T), [Common Lore](../skills/common-lore-skill.md) (Imperium) (Int), [Speak Language](../skills/speak-language-skill.md) (Low Gothic) (Int)
 
 **Talents:** None
 
@@ -41,7 +41,7 @@ Xicarph is not only home to the high elite of the Calixis Sector but also to a r
 
 Gamblers are those who chance all they have on the turn of a card or a roll of dice. Sly and untrustworthy, most have come to Quaddis with nothing to lose and everything to gain, and they are often willing to do so by any means, no matter how underhanded. Characteristics: –5 to Strength and Toughness, –10 to Willpower.
 
-**Skills:** As above plus Evaluate (Int), Gamble (Int) +10, Slight of Hand (Ag) +10, and Scrutiny (Per) +10.
+**Skills:** As above plus [Evaluate](../skills/evaluate-skill.md) (Int), [Gamble](../skills/gamble-skill.md) (Int) +10, [Slight of Hand](../skills/sleight-of-hand-skill.md) (Ag) +10, and [Scrutiny](../skills/scrutiny-skill.md) (Per) +10.
 
 **Talents:** As Denizen. Weapons: 25% chance of a compact stub revolver (15m; S/–/–; 1d10+2 I; Pen 0; Clip 6; Rld Full; Reliable).
 
@@ -69,7 +69,7 @@ The equerries are the professional servants who are the bridge between the wants
 
 **Characteristics:** +5 to Intelligence and +10 to Fellowship.
 
-**Skills:** As Denizen, plus Awareness (Per), Charm (Fel), Literacy (Int) +10, Scholastic Lore (Heraldry) (Int), Speak Language (High Gothic) (Int), Trade (Servant) (Fel) +10, Trade (Copyist) (Int) +10.
+**Skills:** As Denizen, plus [Awareness](../skills/awareness-skill.md) (Per), [Charm](../skills/charm-skill.md) (Fel), [Literacy](../skills/literacy-skill.md) (Int) +10, [Scholastic Lore](../skills/scholastic-lore-skill.md) (Heraldry) (Int), [Speak Language](../skills/speak-language-skill.md) (High Gothic) (Int), [Trade](../skills/trade-skill.md) (Servant) (Fel) +10, [Trade](../skills/trade-skill.md) (Copyist) (Int) +10.
 
 **Talents:** As Denizen, plus Pistol Training (Las).
 
@@ -85,7 +85,7 @@ Petty nobles gather around the presence of the truly great and powerful. Dressed
 
 **Characteristics:** As Denizen.
 
-**Skills:** As Denizen, plus Carouse (T), Deceive (Fel) +10, Literacy (Int), and Speak Language (High Gothic) (Int).
+**Skills:** As Denizen, plus [Carouse](../skills/carouse-skill.md) (T), [Deceive](../skills/deceive-skill.md) (Fel) +10, [Literacy](../skills/literacy-skill.md) (Int), and [Speak Language](../skills/speak-language-skill.md) (High Gothic) (Int).
 
 **Talents:** As Denizen, plus Melee Weapon Training (Primitive) and Pistol Training (Las).
 

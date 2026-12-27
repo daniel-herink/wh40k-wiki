@@ -3,7 +3,7 @@ title: "Cardinal Llorus"
 slug: cardinal-llorus
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [npc, people-of-the-imperium, line-dw]
 sources:
@@ -20,7 +20,7 @@ sources:
 |---|---|---|---|---|---|---|---|---|
 | 35 | 35 | 35 | 35 | 35 | 50 | 40 | 60 | 65 |
 
-**Skills:** Awareness (Per) +10, Charm (Fel) +20, Command (Fel) + 20, Deceive (Fel) +10, Inquiry (Fel), Lore: Common (All) (Int) +20, Lore: Forbidden (All) (Int) +20, Lore: Scholastic (All) (Int) +20, Scrutiny (Per) +20, Search (Per) +20, Speak Language (High Gothic, Low Gothic)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +10, [Charm](../skills/charm-skill.md) (Fel) +20, [Command](../skills/command-skill.md) (Fel) + 20, [Deceive](../skills/deceive-skill.md) (Fel) +10, [Inquiry](../skills/inquiry-skill.md) (Fel), [Lore: Common](../skills/common-lore-skill.md) (All) (Int) +20, [Lore: Forbidden](../skills/forbidden-lore-skill.md) (All) (Int) +20, [Lore: Scholastic](../skills/scholastic-lore-skill.md) (All) (Int) +20, [Scrutiny](../skills/scrutiny-skill.md) (Per) +20, [Search](../skills/search-skill.md) (Per) +20, [Speak Language](../skills/speak-language-skill.md) (High Gothic, Low Gothic)
 
 **Talents:** [Air of Authority](../talents/air-of-authority.md), [Master Orator](../talents/master-orator.md), Touched by Fates (3)
 

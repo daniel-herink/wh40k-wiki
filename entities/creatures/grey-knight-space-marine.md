@@ -28,7 +28,7 @@ sources:
 
 **Armour:** 14 on all locations, total defence 22
 
-**Skills:** Athletics (S) +10, Awareness (Per) +10, Common Lore (War) (Int), Forbidden Lore (Adeptus Astartes) (Int) +10, Intimidate (S) +20, Linguistics (Chapter Runes, High Gothic) (Int), Parry (WS) +20, Psyniscience (Per) +20
+**Skills:** [Athletics](../skills/athletics-skill.md) (S) +10, [Awareness](../skills/awareness-skill.md) (Per) +10, [Common Lore](../skills/common-lore-skill.md) (War) (Int), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Adeptus Astartes) (Int) +10, [Intimidate](../skills/intimidate-skill.md) (S) +20, [Linguistics](../skills/linguistics-skill.md) (Chapter Runes, High Gothic) (Int), [Parry](../skills/parry-skill.md) (WS) +20, [Psyniscience](../skills/psyniscience-skill.md) (Per) +20
 
 **Talents:** [Adamantium Faith](../talents/adamantium-faith.md), [Bulging Biceps](../talents/bulging-biceps.md), [Hatred](../talents/hatred.md) (Daemons, Chaos Space Marines), [Heightened Senses](../talents/heightened-senses.md) (Hearing, Sight), [Peer](../talents/peer.md) (Adeptus Astartes, Inquisition), [Quick Draw](../talents/quick-draw.md), [Resistance](../talents/resistance.md) (Cold, Heat, Poisons, Psychic Powers), [Swift Attack](../talents/swift-attack.md), [True Grit](../talents/true-grit.md), [Two-Weapon Wielder](../talents/two-weapon-wielder.md) (Melee, Ranged), [Unarmed Specialist](../talents/unarmed-specialist.md), [Weapon Training](../talents/weapon-training.md) (Bolter, Force)
 

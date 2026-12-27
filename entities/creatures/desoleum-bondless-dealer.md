@@ -33,7 +33,7 @@ sources:
 | Armour | — | 2 | 2 | 2 | 2 | 2 |
 | Total defence | 3 | 5 | 5 | 5 | 5 | 5 |
 
-**Skills:** Commerce (Int) +20, Common Lore (Underworld) (Int) +10, Deceive (Fel), Sleight of Hand (Ag), Tech-Use (Int)
+**Skills:** [Commerce](../skills/commerce-skill.md) (Int) +20, [Common Lore](../skills/common-lore-skill.md) (Underworld) (Int) +10, [Deceive](../skills/deceive-skill.md) (Fel), [Sleight of Hand](../skills/sleight-of-hand-skill.md) (Ag), [Tech-Use](../skills/tech-use-skill.md) (Int)
 
 **Talents:** [Face in a Crowd](../talents/face-in-a-crowd.md), [Jaded](../talents/jaded.md)
 

@@ -56,7 +56,7 @@ sources:
 
 **Skimmer:** See above.
 
-**Bladevanes:** A Reaver jetbike is a weapon in its own right, and in the hands of a skilled rider can be deadly indeed. When attempting a Ram Action against a creature, a Reaver jetbike deals 1d10+5 R Damage, Pen 4, increasing to 2d10+5 R Damage if travelling at least twice its tactical speed. It may continue to move, using any remaining movement, after hitting such a creature. If the pilot chooses to take an additional –20 penalty on the Drive (Skimmers) Test to perform this Ram Action, he may choose the location struck, as if the attack were a Called Shot. Note that this means that a Reaver can potentially strike down the passengers and crew of open-topped vehicles.
+**Bladevanes:** A Reaver jetbike is a weapon in its own right, and in the hands of a skilled rider can be deadly indeed. When attempting a Ram Action against a creature, a Reaver jetbike deals 1d10+5 R Damage, Pen 4, increasing to 2d10+5 R Damage if travelling at least twice its tactical speed. It may continue to move, using any remaining movement, after hitting such a creature. If the pilot chooses to take an additional –20 penalty on the [Drive](../skills/drive-skill.md) (Skimmers) Test to perform this Ram Action, he may choose the location struck, as if the attack were a Called Shot. Note that this means that a Reaver can potentially strike down the passengers and crew of open-topped vehicles.
 
 **Exposed:** Enemies may target the pilot of a Reaver jetbike with a Called Shot Attack Action. In addition, when an enemy makes a Fully Automatic Attack Action against a Reaver jetbike, every third hit strikes the pilot instead of the vehicle itself.
 

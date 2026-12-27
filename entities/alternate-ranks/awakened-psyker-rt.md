@@ -3,7 +3,7 @@ title: "Awakened Psyker (RT)"
 slug: awakened-psyker-rt
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [rt]
 tags: [alternate-rank, line-rt]
 sources:
@@ -43,16 +43,16 @@ Talents and traits introduced here: [Psychic Awakening](../talents/psychic-awake
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Awareness | 100 | Skill | — |
-| Concealment | 100 | Skill | — |
-| Forbidden Lore (Psykers) | 100 | Skill | — |
-| Psyniscience | 100 | Skill | — |
-| Charm | 200 | Skill | — |
-| Concealment +10 | 200 | Skill | Concealment |
-| Deceive | 200 | Skill | — |
-| Forbidden Lore (Heresy) | 200 | Skill | — |
-| Forbidden Lore (The Warp) | 200 | Skill | — |
-| Psyniscience + 10 | 200 | Skill | Psyniscience |
+| [Awareness](../skills/awareness-skill.md) | 100 | Skill | — |
+| [Concealment](../skills/concealment-skill.md) | 100 | Skill | — |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Psykers) | 100 | Skill | — |
+| [Psyniscience](../skills/psyniscience-skill.md) | 100 | Skill | — |
+| [Charm](../skills/charm-skill.md) | 200 | Skill | — |
+| [Concealment](../skills/concealment-skill.md) +10 | 200 | Skill | Concealment |
+| [Deceive](../skills/deceive-skill.md) | 200 | Skill | — |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Heresy) | 200 | Skill | — |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (The Warp) | 200 | Skill | — |
+| [Psyniscience](../skills/psyniscience-skill.md) + 10 | 200 | Skill | Psyniscience |
 | [Blind Fighting](../talents/blind-fighting.md) | 200 | Talent | Per 30 |
 | [Dark Soul](../talents/dark-soul.md) | 200 | Talent | — |
 | [Light Sleeper](../talents/light-sleeper.md) | 200 | Talent | Per 30 |

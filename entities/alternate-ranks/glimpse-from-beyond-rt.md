@@ -3,7 +3,7 @@ title: "Glimpse from Beyond (RT)"
 slug: glimpse-from-beyond-rt
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [rt]
 tags: [elite-advance, line-rt]
 sources:
@@ -40,9 +40,9 @@ Some endure with their minds clear, possessed of a strength and focus that is of
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Forbidden Lore (Daemonology, Heresy, Mutants, Psykers, the Warp, or Xenos) | 200 | Skill | — |
-| Forbidden Lore (Daemonology, Heresy, Mutants, Psykers, the Warp, or Xenos) +10 | 300 | Skill | Forbidden Lore (Daemonology, Heresy, Mutants, Psykers, the Warp, or Xenos) |
-| Forbidden Lore (Daemonology, Heresy, Mutants, Psykers, the Warp, or Xenos) +20 | 400 | Skill | Forbidden Lore (Daemonology, Heresy, Mutants, Psykers, the Warp, or Xenos) +10 |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Daemonology, Heresy, Mutants, Psykers, the Warp, or Xenos) | 200 | Skill | — |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Daemonology, Heresy, Mutants, Psykers, the Warp, or Xenos) +10 | 300 | Skill | Forbidden Lore (Daemonology, Heresy, Mutants, Psykers, the Warp, or Xenos) |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Daemonology, Heresy, Mutants, Psykers, the Warp, or Xenos) +20 | 400 | Skill | Forbidden Lore (Daemonology, Heresy, Mutants, Psykers, the Warp, or Xenos) +10 |
 | [Disturbing Voice](../talents/disturbing-voice.md) | 200 | Talent | — |
 | [Paranoia](../talents/paranoia.md) | 200 | Talent | — |
 | [Peer (The Insane)](../talents/peer.md) | 200 | Talent | — |

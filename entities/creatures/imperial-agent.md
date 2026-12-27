@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 12
 
-**Skills:** Awareness (Per), Barter (Fel) +10, Charm (Fel) +10, Command (Fel), Common Lore (Imperium, one or more others as relevant) (Int), Evaluate (Int) +10, Literacy (Int), Security (Ag), Speak Language (High Gothic, Low Gothic) (Int) +10, Scrutiny (Per) +10, and Logic (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Barter](../skills/barter-skill.md) (Fel) +10, [Charm](../skills/charm-skill.md) (Fel) +10, [Command](../skills/command-skill.md) (Fel), [Common Lore](../skills/common-lore-skill.md) (Imperium, one or more others as relevant) (Int), [Evaluate](../skills/evaluate-skill.md) (Int) +10, [Literacy](../skills/literacy-skill.md) (Int), [Security](../skills/security-skill.md) (Ag), [Speak Language](../skills/speak-language-skill.md) (High Gothic, Low Gothic) (Int) +10, [Scrutiny](../skills/scrutiny-skill.md) (Per) +10, and [Logic](../skills/logic-skill.md) (Int)
 
 **Talents:** [Basic Weapon Training](../talents/basic-weapon-training.md) (Las, SP), [Melee Weapon Training](../talents/melee-weapon-training.md) (Primitive), [Pistol Training](../talents/pistol-training.md) (Las, SP)
 

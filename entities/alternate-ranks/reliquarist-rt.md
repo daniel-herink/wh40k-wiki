@@ -3,7 +3,7 @@ title: "Reliquarist (RT)"
 slug: reliquarist-rt
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [rt]
 tags: [alternate-rank, line-rt]
 sources:
@@ -45,27 +45,27 @@ Talents and traits introduced here: [Discerning Eye](../talents/discerning-eye.m
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Common Lore (Ecclesiarchy) | 100 | Skill | — |
-| Common Lore (Imperial Creed) | 100 | Skill | — |
-| Evaluate | 100 | Skill | — |
-| Scholastic Lore (Archaic) | 100 | Skill | — |
-| Scholastic Lore (Cryptology) | 100 | Skill | — |
-| Scholastic Lore (Heraldry) | 100 | Skill | — |
-| Scholastic Lore (Imperial Creed) | 100 | Skill | — |
-| Scholastic Lore (Legend) | 100 | Skill | — |
-| Trade (Archaeologist) | 100 | Skill | — |
-| Evaluate +10 | 200 | Skill | Evaluate |
-| Search | 200 | Skill | — |
-| Scrutiny | 200 | Skill | — |
-| Scholastic Lore (Archaic) +10 | 200 | Skill | Scholastic Lore (Archaic) |
-| Scholastic Lore (Cryptology) +10 | 200 | Skill | Scholastic Lore (Cryptology) |
-| Scholastic Lore (Heraldry) +10 | 200 | Skill | Scholastic Lore (Heraldry) |
-| Scholastic Lore (Imperial Creed) +10 | 200 | Skill | Scholastic Lore (Imperial Creed) |
-| Scholastic Lore (Legend) +10 | 200 | Skill | Scholastic Lore (Legend) |
+| [Common Lore](../skills/common-lore-skill.md) (Ecclesiarchy) | 100 | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) (Imperial Creed) | 100 | Skill | — |
+| [Evaluate](../skills/evaluate-skill.md) | 100 | Skill | — |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Archaic) | 100 | Skill | — |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Cryptology) | 100 | Skill | — |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Heraldry) | 100 | Skill | — |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Imperial Creed) | 100 | Skill | — |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Legend) | 100 | Skill | — |
+| [Trade](../skills/trade-skill.md) (Archaeologist) | 100 | Skill | — |
+| [Evaluate](../skills/evaluate-skill.md) +10 | 200 | Skill | Evaluate |
+| [Search](../skills/search-skill.md) | 200 | Skill | — |
+| [Scrutiny](../skills/scrutiny-skill.md) | 200 | Skill | — |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Archaic) +10 | 200 | Skill | Scholastic Lore (Archaic) |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Cryptology) +10 | 200 | Skill | Scholastic Lore (Cryptology) |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Heraldry) +10 | 200 | Skill | Scholastic Lore (Heraldry) |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Imperial Creed) +10 | 200 | Skill | Scholastic Lore (Imperial Creed) |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Legend) +10 | 200 | Skill | Scholastic Lore (Legend) |
 | [Total Recall](../talents/total-recall.md) | 200 | Talent | Int 30 |
 | [Unremarkable](../talents/unremarkable.md) | 200 | Talent | — |
 | [Light Sleeper](../talents/light-sleeper.md) | 200 | Talent | Per 30 |
-| Evaluate +20 | 300 | Skill | Evaluate + 10 |
+| [Evaluate](../skills/evaluate-skill.md) +20 | 300 | Skill | Evaluate + 10 |
 | [Peer (Ecclesiarchy)](../talents/peer.md) | 300 | Talent | Fel 30 |
 | [Peer (Underworld)](../talents/peer.md) | 300 | Talent | Fel 30 |
 | [Combat Sense](../talents/combat-sense.md) | 400 | Talent | Per 40 |

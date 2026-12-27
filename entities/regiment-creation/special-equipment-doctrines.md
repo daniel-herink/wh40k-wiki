@@ -103,7 +103,7 @@ _Source: OW Core Rulebook, p. 68_
 
 **Cost:** 3
 
-**Starting Skills:** Parry
+**Starting Skills:** [Parry](../skills/parry-skill.md)
 
 **Standard Kit:** The regiment exchanges their Main Weapon for a Common (or more available) Low-Tech weapon and a laspistol with two charge packs.
 

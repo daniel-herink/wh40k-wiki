@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 14
 
-**Skills:** Awareness (Per), Common Lore (Tech) (Int), Drive (Ground Vehicle) (Ag), Interrogation (WP), Logic (Int) +10, Scholastic Lore (Judgement), Speak Language (Low Gothic) (Int), Secret Tongue (Techno-Cant) (Int), Scrutiny (Ag), Search (Ag), Tech-Use (Int) +10
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Common Lore](../skills/common-lore-skill.md) (Tech) (Int), [Drive](../skills/drive-skill.md) (Ground Vehicle) (Ag), [Interrogation](../skills/interrogation-skill.md) (WP), [Logic](../skills/logic-skill.md) (Int) +10, [Scholastic Lore](../skills/scholastic-lore-skill.md) (Judgement), [Speak Language](../skills/speak-language-skill.md) (Low Gothic) (Int), [Secret Tongue](../skills/secret-tongue-skill.md) (Techno-Cant) (Int), [Scrutiny](../skills/scrutiny-skill.md) (Ag), [Search](../skills/search-skill.md) (Ag), [Tech-Use](../skills/tech-use-skill.md) (Int) +10
 
 **Talents:** [Basic Weapon Training](../talents/basic-weapon-training.md) (Las, SP), [Binary Chatter](../talents/binary-chatter.md), [Chem Geld](../talents/chem-geld.md), [Electrical Succour](../talents/electrical-succour.md), [Energy Cache](../talents/energy-cache.md), [Gun Blessing](../talents/gun-blessing.md), [Luminen Charge](../talents/luminen-charge.md), [Meditation](../talents/meditation.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Chain), [Pistol Training](../talents/pistol-training.md) (Las, SP)
 

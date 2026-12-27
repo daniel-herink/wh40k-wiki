@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 16
 
-**Skills:** Awareness (Per) +10, Carouse (T), Ciphers (Acolyte) (Int), Climb (S), Common Lore (Imperium) (Int), Common Lore (War, Imperial Guard) (Int) +10, Drive (Ground Vehicles) (Ag) +10, Forbidden Lore (the Inquisition) (Int), Intimidate (S) +10, Literacy (Int), Secret Tongue (Acolyte) (Int) +10, Speak Language (Low Gothic) (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +10, [Carouse](../skills/carouse-skill.md) (T), [Ciphers](../skills/ciphers-skill.md) (Acolyte) (Int), [Climb](../skills/climb-skill.md) (S), [Common Lore](../skills/common-lore-skill.md) (Imperium) (Int), [Common Lore](../skills/common-lore-skill.md) (War, Imperial Guard) (Int) +10, [Drive](../skills/drive-skill.md) (Ground Vehicles) (Ag) +10, [Forbidden Lore](../skills/forbidden-lore-skill.md) (the Inquisition) (Int), [Intimidate](../skills/intimidate-skill.md) (S) +10, [Literacy](../skills/literacy-skill.md) (Int), [Secret Tongue](../skills/secret-tongue-skill.md) (Acolyte) (Int) +10, [Speak Language](../skills/speak-language-skill.md) (Low Gothic) (Int)
 
 **Talents:** [Basic Weapon Training](../talents/basic-weapon-training.md) (SP, Las, Bolt), [Hatred](../talents/hatred.md) (Daemons), [Iron Jaw](../talents/iron-jaw.md), [Jaded](../talents/jaded.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Chain, Primitive), [Paranoia](../talents/paranoia.md), [Pistol Training](../talents/pistol-training.md) (Las, SP), [Rapid Reload](../talents/rapid-reload.md), [Resistance](../talents/resistance.md) (Psychics), [True Grit](../talents/true-grit.md)
 

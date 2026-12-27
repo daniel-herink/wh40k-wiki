@@ -42,7 +42,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Total TB:** 8
 
-**Skills:** Awareness (Per) +10, Chem-Use (Int) +20, Common Lore (Dark Eldar) (Int) +10, Dodge (Ag), Interrogate (Int) +10, Intimidate (S) +20, Medicae (Int) +10, Sleight of Hand (Ag)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +10, [Chem-Use](../skills/chem-use-skill.md) (Int) +20, [Common Lore](../skills/common-lore-skill.md) (Dark Eldar) (Int) +10, [Dodge](../skills/dodge-skill.md) (Ag), Interrogate (Int) +10, [Intimidate](../skills/intimidate-skill.md) (S) +20, [Medicae](../skills/medicae-skill.md) (Int) +10, [Sleight of Hand](../skills/sleight-of-hand-skill.md) (Ag)
 
 **Talents:** [Ambidextrous](../talents/ambidextrous.md), [Autosanguine](../talents/autosanguine.md), [Catfall](../talents/catfall.md), [Crushing Blow](../talents/crushing-blow.md), [Dark Soul](../talents/dark-soul.md), [Disturbing Voice](../talents/disturbing-voice.md), [Heightened Senses](../talents/heightened-senses.md) (Hearing, Sight), [Jaded](../talents/jaded.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Primitive), [Pity the Weak](../talents/pity-the-weak.md), [Two-Weapon Wielder](../talents/two-weapon-wielder.md) (Melee)
 
@@ -82,7 +82,7 @@ _Source: RT The Soul Reaver, p. 127_
 
 **Total TB:** 5
 
-**Skills:** Athletics (S), Awareness (Per), Dodge (Ag) +10, Interrogation (WP) +10, Medicae (Int) +20, Parry (WS), Scholastic Lore (Chymistry) (Int), Tech-Use (Int) +10, Trade (Chymist) (Int)
+**Skills:** [Athletics](../skills/athletics-skill.md) (S), [Awareness](../skills/awareness-skill.md) (Per), [Dodge](../skills/dodge-skill.md) (Ag) +10, [Interrogation](../skills/interrogation-skill.md) (WP) +10, [Medicae](../skills/medicae-skill.md) (Int) +20, [Parry](../skills/parry-skill.md) (WS), [Scholastic Lore](../skills/scholastic-lore-skill.md) (Chymistry) (Int), [Tech-Use](../skills/tech-use-skill.md) (Int) +10, [Trade](../skills/trade-skill.md) (Chymist) (Int)
 
 **Talents:** [Jaded](../talents/jaded.md), [Nerves of Steel](../talents/nerves-of-steel.md)
 
@@ -131,7 +131,7 @@ _Source: OW Core Rulebook, p. 360_
 
 **Armour:** 2 on all locations, total defence 7
 
-**Skills:** Athletics (S), Awareness (Per), Dodge (Ag) +10, Interrogation (WP) +10, Medicae (Int) +20, Parry (WS)
+**Skills:** [Athletics](../skills/athletics-skill.md) (S), [Awareness](../skills/awareness-skill.md) (Per), [Dodge](../skills/dodge-skill.md) (Ag) +10, [Interrogation](../skills/interrogation-skill.md) (WP) +10, [Medicae](../skills/medicae-skill.md) (Int) +20, [Parry](../skills/parry-skill.md) (WS)
 
 **Talents:** [Blind Fighting](../talents/blind-fighting.md), [Killing Strike](../talents/killing-strike.md), [Frenzy](../talents/frenzy.md), [Hardy](../talents/hardy.md)
 

@@ -3,7 +3,7 @@ title: "Refractor Field"
 slug: refractor-field
 type: force-field
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [rt, bc, ow, dh2]
 tags: [force-field, line-rt, line-bc, line-ow, line-dh2]
 sources:
@@ -38,12 +38,12 @@ _Source: BC Core Rulebook, p. 179_
 
 ### Only War
 
-Refractor fields are generally the size of an eyepiece and can easily be worn as a disguised ornamentation. When active, they disperse an attack through the wide area of the field, effectively negating it. When active, though, they surround the wearer with a soft haze of light, making them easily noticeable in low lighting or darkness. They impose a –10 penalty on all Stealth Tests.
+Refractor fields are generally the size of an eyepiece and can easily be worn as a disguised ornamentation. When active, they disperse an attack through the wide area of the field, effectively negating it. When active, though, they surround the wearer with a soft haze of light, making them easily noticeable in low lighting or darkness. They impose a –10 penalty on all [Stealth](../skills/stealth-skill.md) Tests.
 
 _Source: OW Core Rulebook, p. 197_
 
 ### Dark Heresy (2nd ed.)
 
-Refractor fields are small enough to be disguised as jewellery or other ornamentation. While active, they can disperse an attack across the field’s entire surface area to negate the damage, but they also constantly envelop users with a soft halo as their energies interact with the surrounding air. The glow of an active refractor field makes the user more noticeable in low lighting or darkness, and imposes a –20 penalty on all Stealth tests he takes.
+Refractor fields are small enough to be disguised as jewellery or other ornamentation. While active, they can disperse an attack across the field’s entire surface area to negate the damage, but they also constantly envelop users with a soft halo as their energies interact with the surrounding air. The glow of an active refractor field makes the user more noticeable in low lighting or darkness, and imposes a –20 penalty on all [Stealth](../skills/stealth-skill.md) tests he takes.
 
 _Source: DH2 Core Rulebook, p. 170_

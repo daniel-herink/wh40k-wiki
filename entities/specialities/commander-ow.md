@@ -54,7 +54,7 @@ The Commander assigns any number of his Comrades to assist any number of Player 
 
 **Cost:** 500 xp
 
-As part of this order, the Commander must make a Challenging (+0) Command Test. If he succeeds, Comrades scurry to pull makeshift fortifications into place by moving kit packs, sandbags, ration crates, or any other available resources. Until they leave the fortified position, each Player Character gains 2 additional APs of cover and a +10 bonus to Tests to resist the effects of Pinning for each Comrade he has in Cohesion and his Comrades count as benefitting from the Take Cover! Order (see page 271 of the Only War Core Rulebook).
+As part of this order, the Commander must make a Challenging (+0) [Command](../skills/command-skill.md) Test. If he succeeds, Comrades scurry to pull makeshift fortifications into place by moving kit packs, sandbags, ration crates, or any other available resources. Until they leave the fortified position, each Player Character gains 2 additional APs of cover and a +10 bonus to Tests to resist the effects of Pinning for each Comrade he has in Cohesion and his Comrades count as benefitting from the Take Cover! Order (see page 271 of the Only War Core Rulebook).
 
 ### Flank Them!
 
@@ -62,7 +62,7 @@ As part of this order, the Commander must make a Challenging (+0) Command Test. 
 
 **Cost:** 500 xp
 
-As part of this order, the Commander must make a Challenging (+0) Command Test. If he succeeds, Comrades swing wide to support their allies, firing from unexpected angles to pin down their targets in a crossfire. Until the end of the Round, each Player Character imposes a –10 penalty to Dodge and Parry Tests to avoid his attacks for each Comrade he has in Cohesion (to a maximum of –30).
+As part of this order, the Commander must make a Challenging (+0) [Command](../skills/command-skill.md) Test. If he succeeds, Comrades swing wide to support their allies, firing from unexpected angles to pin down their targets in a crossfire. Until the end of the Round, each Player Character imposes a –10 penalty to [Dodge](../skills/dodge-skill.md) and [Parry](../skills/parry-skill.md) Tests to avoid his attacks for each Comrade he has in Cohesion (to a maximum of –30).
 
 _Source: OW Hammer of the Emperor, p. 63–66_
 

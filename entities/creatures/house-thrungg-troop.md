@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 8
 
-**Skills:** Speak Language (Low Gothic), Awareness (Per), Intimidate (S)
+**Skills:** [Speak Language](../skills/speak-language-skill.md) (Low Gothic), [Awareness](../skills/awareness-skill.md) (Per), [Intimidate](../skills/intimidate-skill.md) (S)
 
 **Talents:** [Melee Weapon Training](../talents/melee-weapon-training.md) (Primitive), [Basic Weapon Training](../talents/basic-weapon-training.md) (SP)
 

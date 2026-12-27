@@ -3,7 +3,7 @@ title: "Demagogue"
 slug: demagogue
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-26
 lines: [bc]
 tags: [talent, line-bc]
 sources:
@@ -22,7 +22,7 @@ sources:
 
 ## Rules text
 
-The character has learned the techniques required to influence large audiences. When the character uses the Charm or Intimidate Skill to affect more than one person they may affect up to a 100 times his Fellowship Bonus. In addition such is the character’s natural magnetism and charisma that he adds +10 to the loyalty of all his Minions.
+The character has learned the techniques required to influence large audiences. When the character uses the [Charm](../skills/charm-skill.md) or [Intimidate](../skills/intimidate-skill.md) Skill to affect more than one person they may affect up to a 100 times his Fellowship Bonus. In addition such is the character’s natural magnetism and charisma that he adds +10 to the loyalty of all his Minions.
 
 _Source: BC Core Rulebook, p. 123_
 

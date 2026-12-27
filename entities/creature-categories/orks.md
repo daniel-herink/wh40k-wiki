@@ -187,7 +187,7 @@ Like Orks themselves, Ork Melee Weapons are large, extremely durable, and very d
 
 #### Common Ork Traits
 
-Make It Work: Unreliable Ork weapons are not Unreliable in an Ork’s hands. Might Makes Right: Amongst Orks, a Kaptin can use Intimidate whenever he must make a Command Test. Mob Rule: All Orks are latently psychic, an ability that increases in strength the more of them there are in one place, bolstering their confidence and courage to near fearless levels when they gather en masse. For every additional Ork within 10m, the Ork’s Willpower is increased by +10 to resist the effects of Fear and Pinning.
+Make It Work: Unreliable Ork weapons are not Unreliable in an Ork’s hands. Might Makes Right: Amongst Orks, a Kaptin can use Intimidate whenever he must make a [Command](../skills/command-skill.md) Test. Mob Rule: All Orks are latently psychic, an ability that increases in strength the more of them there are in one place, bolstering their confidence and courage to near fearless levels when they gather en masse. For every additional Ork within 10m, the Ork’s Willpower is increased by +10 to resist the effects of Fear and Pinning.
 
 _Source: RT The Koronus Bestiary, p. 66–71_
 

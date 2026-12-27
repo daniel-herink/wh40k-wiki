@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 10
 
-**Skills:** Awareness, Forbidden Lore (The Long War), Intimidate (+10), Linguistics (Low Gothic), Parry
+**Skills:** [Awareness](../skills/awareness-skill.md), [Forbidden Lore](../skills/forbidden-lore-skill.md) (The Long War), [Intimidate](../skills/intimidate-skill.md) (+10), [Linguistics](../skills/linguistics-skill.md) (Low Gothic), [Parry](../skills/parry-skill.md)
 
 **Talents:** [Ambidextrous](../talents/ambidextrous.md), [Bolter Drill](../talents/bolter-drill.md), [Bulging Biceps](../talents/bulging-biceps.md), [Cold Hearted](../talents/cold-hearted.md), [Crack Shot](../talents/crack-shot.md), [Dead-Eye Shot](../talents/deadeye-shot.md), [Hardy](../talents/hardy.md), [Rapid Reload](../talents/rapid-reload.md), [Unarmed Warrior](../talents/unarmed-warrior.md)
 

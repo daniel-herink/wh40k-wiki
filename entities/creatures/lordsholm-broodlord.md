@@ -3,7 +3,7 @@ title: "Lordsholm Broodlord"
 slug: lordsholm-broodlord
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [creature, tyranids, line-dw]
 sources:
@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 80
 
-**Skills:** Awareness (Per), Climb (S), Swim (S)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Climb](../skills/climb-skill.md) (S), [Swim](../skills/swim-skill.md) (S)
 
 **Traits:** [Unnatural Strength](../traits/unnatural-characteristic.md) (×2), [Unnatural Toughness](../traits/unnatural-characteristic.md) (×2)
 
@@ -36,7 +36,7 @@ sources:
 
 ### Special rules
 
-**Stealth:** As masters of stalking their prey, Broodlords are hard to spot even in open terrain. If a Broodlord moves at half speed and does not attack, nearby beings must pass a Challenging (+0) Awareness Test to detect its presence.
+**Stealth:** As masters of stalking their prey, Broodlords are hard to spot even in open terrain. If a Broodlord moves at half speed and does not attack, nearby beings must pass a Challenging (+0) [Awareness](../skills/awareness-skill.md) Test to detect its presence.
 
 **Rending Claws:** The claws of a Broodlord are razor sharp and a well placed blow can cut right through even the toughest armours. When rolling to attack with this weapon, if the attack roll results in two or more Degrees of Success, double its Penetration.
 

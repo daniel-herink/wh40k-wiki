@@ -32,7 +32,7 @@ sources:
 
 **Total TB:** 6
 
-**Skills:** Acrobatics (Ag), Athletics (S), Awareness (Per) +10, Charm (Fel) +20, Command (Fel) +20, Deceive (Fel) +20
+**Skills:** [Acrobatics](../skills/acrobatics-skill.md) (Ag), [Athletics](../skills/athletics-skill.md) (S), [Awareness](../skills/awareness-skill.md) (Per) +10, [Charm](../skills/charm-skill.md) (Fel) +20, [Command](../skills/command-skill.md) (Fel) +20, [Deceive](../skills/deceive-skill.md) (Fel) +20
 
 **Talents:** [Cold Hearted](../talents/cold-hearted.md), [Heightened Senses](../talents/heightened-senses.md) (Touch), [Radiant Presence](../talents/radiant-presence.md)
 

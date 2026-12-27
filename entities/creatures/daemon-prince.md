@@ -40,7 +40,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Wounds:** 80
 
-**Skills:** Awareness (Per) +10, Climb (S), Command (Fel) +20, Dodge (Ag) +10, Forbidden Lore (Daemons, Psykers, Warp) (Int) +20, Intimidate (S) +20, Literacy (Int), Scrutiny (Per) +20, Speak Language (Low Gothic, Unholy Tongue) (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +10, [Climb](../skills/climb-skill.md) (S), [Command](../skills/command-skill.md) (Fel) +20, [Dodge](../skills/dodge-skill.md) (Ag) +10, [Forbidden Lore](../skills/forbidden-lore-skill.md) (Daemons, Psykers, Warp) (Int) +20, [Intimidate](../skills/intimidate-skill.md) (S) +20, [Literacy](../skills/literacy-skill.md) (Int), [Scrutiny](../skills/scrutiny-skill.md) (Per) +20, [Speak Language](../skills/speak-language-skill.md) (Low Gothic, Unholy Tongue) (Int)
 
 **Talents:** [Ambidextrous](../talents/ambidextrous.md), [Astartes Weapon Training](../talents/astartes-weapon-training.md), [Combat Master](../talents/combat-master.md), [Crippling Strike](../talents/crippling-strike.md), [Crushing Blow](../talents/crushing-blow.md), [Hammer Blow](../talents/hammer-blow.md), [Hatred](../talents/hatred.md) (Loyalist Space Marines), [Heightened Senses](../talents/heightened-senses.md) (All), [Killing Strike](../talents/killing-strike.md), [Preternatural Speed](../talents/preternatural-speed.md), [Swift Attack](../talents/swift-attack.md), [Thunder Charge](../talents/thunder-charge.md), [Two Weapon Wielder](../talents/two-weapon-wielder.md) (Melee)
 
@@ -118,7 +118,7 @@ _Source: DW Core Rulebook, p. 363–364_
 
 **Total TB:** 12
 
-**Skills:** Athletics +20, Awareness (Per), Command (Fel) +20, Dodge (Ag), Forbidden Lore (Daemons, Warp) (Int), Intimidate (S) +20, Literacy (Any) (Int) +20, Scrutiny (Per), Survival (Int)
+**Skills:** [Athletics](../skills/athletics-skill.md) +20, [Awareness](../skills/awareness-skill.md) (Per), [Command](../skills/command-skill.md) (Fel) +20, [Dodge](../skills/dodge-skill.md) (Ag), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Daemons, Warp) (Int), [Intimidate](../skills/intimidate-skill.md) (S) +20, [Literacy](../skills/literacy-skill.md) (Any) (Int) +20, [Scrutiny](../skills/scrutiny-skill.md) (Per), [Survival](../skills/survival-skill.md) (Int)
 
 **Talents:** [Die Hard](../talents/die-hard.md), [Heightened Senses](../talents/heightened-senses.md) (Hearing, Sight, Smell), [Lightning Attack](../talents/lightning-attack.md), [Never Die](../talents/never-die.md), [Swift Attack](../talents/swift-attack.md), [Touched by the Fates](../talents/touched-by-the-fates.md) (2), [True Grit](../talents/true-grit.md)
 
@@ -185,7 +185,7 @@ _Source: OW Enemies of the Imperium, p. 119–120_
 | Armour | 5 | 8 | 8 | 10 | 8 | 8 |
 | Total defence | 18 | 21 | 21 | 23 | 21 | 21 |
 
-**Skills:** Athletics (S) +30, Command (Fel) +20, Parry (WS) +20, Psyniscience (Per) +20
+**Skills:** [Athletics](../skills/athletics-skill.md) (S) +30, [Command](../skills/command-skill.md) (Fel) +20, [Parry](../skills/parry-skill.md) (WS) +20, [Psyniscience](../skills/psyniscience-skill.md) (Per) +20
 
 **Talents:** [Combat Master](../talents/combat-master.md), [Lightning Attack](../talents/lightning-attack.md), [Thunder Charge](../talents/thunder-charge.md), [True Grit](../talents/true-grit.md), [Warp Sense](../talents/warp-sense.md)
 

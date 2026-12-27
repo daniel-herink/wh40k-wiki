@@ -3,7 +3,7 @@ title: "Psychometry"
 slug: psychometry
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh1, rt, dw]
 tags: [psychic-power, divination, line-dh1, line-rt, line-dw]
 sources:
@@ -57,7 +57,7 @@ _Source: DH1 Core Rulebook, p. 173_
 
 ### Rogue Trader
 
-Learning to read the Tarot is in part the act of learning to divine the Emperor’s word from psychic impressions. Refining this skill allows the psyker to learn more about others from the crude psychic traces they leave behind on objects and places in the world around them. In its simplest form, the psyker can gain rough impressions from an object or a general area by maintaining physical contact and making a Psyniscience Test. More information beyond the strongest emotions requires time, and the longer the psyker stays in a given area, the more information he can ascertain. These numbers are modified by the raw strength of the psyker, and he may subtract a number of rounds equal to his Psy Rating from each result level. Example: A psyker with Psy Rating 5 will get the first result in 5 rounds, the second result in 10, etc.
+Learning to read the Tarot is in part the act of learning to divine the Emperor’s word from psychic impressions. Refining this skill allows the psyker to learn more about others from the crude psychic traces they leave behind on objects and places in the world around them. In its simplest form, the psyker can gain rough impressions from an object or a general area by maintaining physical contact and making a [Psyniscience](../skills/psyniscience-skill.md) Test. More information beyond the strongest emotions requires time, and the longer the psyker stays in a given area, the more information he can ascertain. These numbers are modified by the raw strength of the psyker, and he may subtract a number of rounds equal to his Psy Rating from each result level. Example: A psyker with Psy Rating 5 will get the first result in 5 rounds, the second result in 10, etc.
 
 **Table 6–14: Psychometry**
 

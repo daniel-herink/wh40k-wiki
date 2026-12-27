@@ -29,7 +29,7 @@ sources:
 
 **Total TB:** 12
 
-**Skills:** Awareness (Ag), Dodge (Ag), Intimidate (S)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Ag), [Dodge](../skills/dodge-skill.md) (Ag), [Intimidate](../skills/intimidate-skill.md) (S)
 
 **Talents:** [Blade Master](../talents/blademaster.md), [Combat Master](../talents/combat-master.md), [Crushing Blow](../talents/crushing-blow.md), [Furious Assault](../talents/furious-assault.md), [Lightning Attack](../talents/lightning-attack.md), [Swift Attack](../talents/swift-attack.md)
 

@@ -44,7 +44,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Wounds:** 10
 
-**Skills:** Awareness (Per), Climb (S), Common Lore (War), Speak Language (Low Gothic) (Int), Swim (S), Survival (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Climb](../skills/climb-skill.md) (S), [Common Lore](../skills/common-lore-skill.md) (War), [Speak Language](../skills/speak-language-skill.md) (Low Gothic) (Int), [Swim](../skills/swim-skill.md) (S), [Survival](../skills/survival-skill.md) (Int)
 
 **Talents:** [Basic Weapon Training](../talents/basic-weapon-training.md) (Las, SP), [Melee Weapon Training](../talents/melee-weapon-training.md) (Primitive), [Pistol Training](../talents/pistol-training.md) (Las, SP)
 
@@ -83,7 +83,7 @@ _Source: DW Core Rulebook, p. 376–377_
 
 **Total TB:** 3
 
-**Skills:** Awareness (Per), Athletics (S), Common Lore (Imperium, War) (Int), Dodge (Ag), Operate (Ground) (Ag), Speak Language (Low Gothic) (Int), Stealth (Ag)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Athletics](../skills/athletics-skill.md) (S), [Common Lore](../skills/common-lore-skill.md) (Imperium, War) (Int), [Dodge](../skills/dodge-skill.md) (Ag), [Operate](../skills/operate-skill.md) (Ground) (Ag), [Speak Language](../skills/speak-language-skill.md) (Low Gothic) (Int), [Stealth](../skills/stealth-skill.md) (Ag)
 
 **Talents:** [Nerves of Steel](../talents/nerves-of-steel.md), [Rapid Reload](../talents/rapid-reload.md), [Takedown](../talents/takedown.md)
 
@@ -123,7 +123,7 @@ _Source: BC Core Rulebook, p. 365_
 
 **Total TB:** 3
 
-**Skills:** Awareness (Per), Athletics (S), Common Lore (Imperium, War) (Int), Dodge (Ag), Operate (Ground) (Ag), Speak Language (Low Gothic) (Int), Stealth (Ag)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Athletics](../skills/athletics-skill.md) (S), [Common Lore](../skills/common-lore-skill.md) (Imperium, War) (Int), [Dodge](../skills/dodge-skill.md) (Ag), [Operate](../skills/operate-skill.md) (Ground) (Ag), [Speak Language](../skills/speak-language-skill.md) (Low Gothic) (Int), [Stealth](../skills/stealth-skill.md) (Ag)
 
 **Talents:** [Nerves of Steel](../talents/nerves-of-steel.md), [Rapid Reload](../talents/rapid-reload.md), [Takedown](../talents/takedown.md)
 
@@ -151,11 +151,11 @@ Hailing from the fractious hive world of Malfi, the 81st Light Infantry makes up
 
 #### Drusus’ Own Hussars
 
-The Hussars are a mechanised infantry unit from the hive world Laskin, under the command of Captain Althea Harskin. Specialising in lightning attacks mounted on armoured fighting vehicles, the Hussars make heavy use of the Chimera APC and its numerous variants. Guardsmen of the Hussars use the Imperial Guardsman stats found previously with the following alterations: replace the standard Lasgun with a Las Carbine (75m; S/2/–; 1d10+3 E; Pen 0; Clip 40; Rld Half; Reliable), add the skill Tech–Use, and add +20 to the Operate (Surface) Skill. One in 10 Hussars can be armed with a Grenade Launcher loaded with Frag Grenades (Basic; 60m; S/–/–; 2d10 X; Pen 0; Clip 6; Rld 2 Full; Blast [3]), a Flamer (Basic; 20m; S/–/–; 1d10+4 E; Pen 2; Clip 6; Rld 2 Full; Flame, Spray), or a Meltagun (Basic; 20m; S/–/–; 2d10+10E; Pen 12; Clip 5; Rld 2 Full; Melta).
+The Hussars are a mechanised infantry unit from the hive world Laskin, under the command of Captain Althea Harskin. Specialising in lightning attacks mounted on armoured fighting vehicles, the Hussars make heavy use of the Chimera APC and its numerous variants. Guardsmen of the Hussars use the Imperial Guardsman stats found previously with the following alterations: replace the standard Lasgun with a Las Carbine (75m; S/2/–; 1d10+3 E; Pen 0; Clip 40; Rld Half; Reliable), add the skill Tech–Use, and add +20 to the [Operate](../skills/operate-skill.md) (Surface) Skill. One in 10 Hussars can be armed with a Grenade Launcher loaded with Frag Grenades (Basic; 60m; S/–/–; 2d10 X; Pen 0; Clip 6; Rld 2 Full; Blast [3]), a Flamer (Basic; 20m; S/–/–; 1d10+4 E; Pen 2; Clip 6; Rld 2 Full; Flame, Spray), or a Meltagun (Basic; 20m; S/–/–; 2d10+10E; Pen 12; Clip 5; Rld 2 Full; Melta).
 
 #### 9th Canopus Engineers
 
-The Engineers of the Canopus Heavy Foot Regiment are a highly trained body of veteran Imperial Guardsmen hailing from the bustling hive world of Canopus. Led by the dashing Captain Bail Ordh, the Engineers are masters of fortification and siege warfare with a reputation for professionalism and coolness under fire. Guardsmen of the 9th Canopus Engineers use the Imperial Guardsman stats found previously with the following alterations: add the Tech–Use Skill at +20, the Trade (Building) Skill at +20, and equip them with Demolition Charges and Demolition Kits found on page 184 of the Black Crusade Core Rulebook. One in five Guardsmen may be armed with a Meltagun (Basic; 20m; S/–/–; 2d10+10E; Pen 12; Clip 5; Rld 2 Full; Melta), or a Plasma Gun (Basic; 90m; S/2/–; 1d10+8 E; Pen 10; Clip 20; Rld 5 Full; Maximal, Overheats). Two in 10 Guardsmen may form a Heavy Weapons Team armed with a Heavy Flamer (Heavy; 30m; S/–/–; 1d10+8 E; Pen 5; Clip 10; Rld 2 Full; Flame, Spray), a Heavy Bolter (Heavy; 150m; –/–/6; 1d10+8 X; Pen 5; Clip 60; Rld Full; Tearing), or a Missile Launcher armed with Krak Missiles (Heavy; 300m; S/–/–; 3d10+8 X; Pen 8; Clip 1; Rld Full; Concussive [3], Proven [2]).
+The Engineers of the Canopus Heavy Foot Regiment are a highly trained body of veteran Imperial Guardsmen hailing from the bustling hive world of Canopus. Led by the dashing Captain Bail Ordh, the Engineers are masters of fortification and siege warfare with a reputation for professionalism and coolness under fire. Guardsmen of the 9th Canopus Engineers use the Imperial Guardsman stats found previously with the following alterations: add the [Tech–Use](../skills/tech-use-skill.md) Skill at +20, the [Trade](../skills/trade-skill.md) (Building) Skill at +20, and equip them with Demolition Charges and Demolition Kits found on page 184 of the Black Crusade Core Rulebook. One in five Guardsmen may be armed with a Meltagun (Basic; 20m; S/–/–; 2d10+10E; Pen 12; Clip 5; Rld 2 Full; Melta), or a Plasma Gun (Basic; 90m; S/2/–; 1d10+8 E; Pen 10; Clip 20; Rld 5 Full; Maximal, Overheats). Two in 10 Guardsmen may form a Heavy Weapons Team armed with a Heavy Flamer (Heavy; 30m; S/–/–; 1d10+8 E; Pen 5; Clip 10; Rld 2 Full; Flame, Spray), a Heavy Bolter (Heavy; 150m; –/–/6; 1d10+8 X; Pen 5; Clip 60; Rld Full; Tearing), or a Missile Launcher armed with Krak Missiles (Heavy; 300m; S/–/–; 3d10+8 X; Pen 8; Clip 1; Rld Full; Concussive [3], Proven [2]).
 
 _Source: BC Hand of Corruption, p. 131_
 
@@ -175,7 +175,7 @@ _Source: BC Hand of Corruption, p. 131_
 
 **Total TB:** 3
 
-**Skills:** Athletics (S), Awareness (Per), Common Lore (Imperium, War) (Int), Dodge (Ag), Linguistics (Low Gothic), Operate (Ground) (Ag), Scholastic Lore (Tactica Imperialis), Stealth (Ag)
+**Skills:** [Athletics](../skills/athletics-skill.md) (S), [Awareness](../skills/awareness-skill.md) (Per), [Common Lore](../skills/common-lore-skill.md) (Imperium, War) (Int), [Dodge](../skills/dodge-skill.md) (Ag), [Linguistics](../skills/linguistics-skill.md) (Low Gothic), [Operate](../skills/operate-skill.md) (Ground) (Ag), [Scholastic Lore](../skills/scholastic-lore-skill.md) (Tactica Imperialis), [Stealth](../skills/stealth-skill.md) (Ag)
 
 **Talents:** [Nerves of Steel](../talents/nerves-of-steel.md), [Rapid Reload](../talents/rapid-reload.md), [Takedown](../talents/takedown.md)
 
@@ -221,7 +221,7 @@ _Source: OW Core Rulebook, p. 372–373_
 
 **Total TB:** 3
 
-**Skills:** Athletics (S), Awareness (Per), Evasion (Ag)
+**Skills:** [Athletics](../skills/athletics-skill.md) (S), [Awareness](../skills/awareness-skill.md) (Per), Evasion (Ag)
 
 **Gear:** Imperial Guard Uniform, micro-bead, respirator, 4 clips for Lasgun, Imperial Infantryman’s Uplifting Primer
 

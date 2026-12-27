@@ -3,7 +3,7 @@ title: "Tranch War Veteran"
 slug: tranch-war-veteran
 type: background-package
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dh1]
 tags: [background-package, line-dh1]
 sources:
@@ -21,7 +21,7 @@ Dark Heresy [background package](background-packages.md), chosen at character cr
 
 ## Effects
 
-**Skills:** You gain the Search (Per) skill.
+**Skills:** You gain the [Search](../skills/search-skill.md) (Per) skill.
 
 **Talents:** You start the game with the [Hatred](../talents/hatred.md) (Mutants) and [Light Sleeper](../talents/light-sleeper.md) talents.
 

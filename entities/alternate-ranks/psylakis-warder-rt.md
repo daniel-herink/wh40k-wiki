@@ -3,7 +3,7 @@ title: "Psylakis Warder (RT)"
 slug: psylakis-warder-rt
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [rt]
 tags: [alternate-rank, line-rt]
 sources:
@@ -35,20 +35,20 @@ Talents and traits introduced here: [Mindlinked](../traits/mindlinked.md).
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Awareness | 100 | Skill | — |
-| Awareness +10 | 200 | Skill | Awareness |
-| Medicae | 200 | Skill | — |
-| Silent Move | 200 | Skill | — |
-| Scrutiny | 200 | Skill | — |
-| Scrutiny +10 | 200 | Skill | Scrutiny |
-| Search +10 | 200 | Skill | Search |
+| [Awareness](../skills/awareness-skill.md) | 100 | Skill | — |
+| [Awareness](../skills/awareness-skill.md) +10 | 200 | Skill | Awareness |
+| [Medicae](../skills/medicae-skill.md) | 200 | Skill | — |
+| [Silent Move](../skills/silent-move-skill.md) | 200 | Skill | — |
+| [Scrutiny](../skills/scrutiny-skill.md) | 200 | Skill | — |
+| [Scrutiny](../skills/scrutiny-skill.md) +10 | 200 | Skill | Scrutiny |
+| [Search](../skills/search-skill.md) +10 | 200 | Skill | Search |
 | [Blind Fighting](../talents/blind-fighting.md) | 200 | Talent | Per 30 |
 | [Combat Sense](../talents/combat-sense.md) | 200 | Talent | Per 40 |
 | [Heightened Senses (Choose One)](../talents/heightened-senses.md) | 200 | Talent | — |
 | [Light Sleeper](../talents/light-sleeper.md) | 200 | Talent | Per 30 |
 | [Paranoia](../talents/paranoia.md) | 200 | Talent | — |
-| Security | 300 | Skill | — |
-| Shadowing | 300 | Skill | — |
+| [Security](../skills/security-skill.md) | 300 | Skill | — |
+| [Shadowing](../skills/shadowing-skill.md) | 300 | Skill | — |
 | [Disarm](../talents/disarm.md) | 300 | Talent | Ag 30 |
 | [Leap Up](../talents/leap-up.md) | 300 | Talent | Ag 30 |
 | [Takedown](../talents/takedown.md) | 300 | Talent | — |

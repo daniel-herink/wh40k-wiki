@@ -31,7 +31,7 @@ sources:
 
 **Total TB:** 12
 
-**Skills:** Awareness (Per), Dodge (Ag), Forbidden Lore (Archaeotech, Warp, Daemonology, Traitor Legions) (Int) +10, Intimidate (S), Parry (WS) +10
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Dodge](../skills/dodge-skill.md) (Ag), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Archaeotech, Warp, Daemonology, Traitor Legions) (Int) +10, [Intimidate](../skills/intimidate-skill.md) (S), [Parry](../skills/parry-skill.md) (WS) +10
 
 **Talents:** [Ambidextrous](../talents/ambidextrous.md), [Ancient Warrior](../talents/ancient-warrior.md), [Battle Rage](../talents/battle-rage.md), [Berserk Charge](../talents/berserk-charge.md), [Combat Master](../talents/combat-master.md), [Counter Attack](../talents/counter-attack.md), [Crushing Blow](../talents/crushing-blow.md), [Flesh Render](../talents/flesh-render.md), [Frenzy](../talents/frenzy.md), [Killing Strike](../talents/killing-strike.md), [Two Weapon Wielder](../talents/two-weapon-wielder.md)
 

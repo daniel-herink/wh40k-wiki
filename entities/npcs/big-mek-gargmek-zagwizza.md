@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 6
 
-**Skills:** Awareness (Per) +10, Command (Fel), Common Lore (Ork) (Int) +10, Intimidate (S) +20
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +10, [Command](../skills/command-skill.md) (Fel), [Common Lore](../skills/common-lore-skill.md) (Ork) (Int) +10, [Intimidate](../skills/intimidate-skill.md) (S) +20
 
 **Talents:** [Air of Authority](../talents/air-of-authority.md), [Basic Weapon Training](../talents/basic-weapon-training.md) (Lowtech, Solid Projectile), [Combat Master](../talents/combat-master.md), [Crushing Blow](../talents/crushing-blow.md), [Iron Jaw](../talents/iron-jaw.md), [Lightning Reflexes](../talents/lightning-reflexes.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Low-tech, Power), Speak Language (Low Gothic, Ork)
 

@@ -3,7 +3,7 @@ title: "Sister of Battle (DH2)"
 slug: sister-of-battle-dh2
 type: dh2-elite-advance
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dh2]
 tags: [elite-advance, line-dh2]
 sources:
@@ -25,7 +25,7 @@ Dark Heresy 2nd edition [elite advance](elite-advances.md).
 - **Willpower:** 40
 - **[Adepta Sororitas](../backgrounds/adepta-sororitas-dh2.md) Background:** Only members of the Adepta Sororitas can undertake the harsh training to become Sisters of Battle.
 
-**Instant Changes:** Gain the [Peer](../talents/peer.md) (Adepta Sororitas) and [Weapon Training](../talents/weapon-training.md) (Bolt) talents, the Scholastic Lore (Tactica Imperialis) skill, and the Willpower aptitude.
+**Instant Changes:** Gain the [Peer](../talents/peer.md) (Adepta Sororitas) and [Weapon Training](../talents/weapon-training.md) (Bolt) talents, the [Scholastic Lore](../skills/scholastic-lore-skill.md) (Tactica Imperialis) skill, and the Willpower aptitude.
 
 **Equipment:** Gain Adepta Sororitas power armour, and Godwyn-De’az bolt pistol or flamer.
 

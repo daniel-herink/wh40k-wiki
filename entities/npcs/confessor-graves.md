@@ -34,7 +34,7 @@ sources:
 | Armour | 2 | 3 | 3 | 3 | 3 | 3 |
 | Total defence | 5 | 6 | 6 | 6 | 6 | 6 |
 
-**Skills:** Command (Fel) +10, Intimidate (S) +20, Peer (Ecclesiarchy)
+**Skills:** [Command](../skills/command-skill.md) (Fel) +10, [Intimidate](../skills/intimidate-skill.md) (S) +20, Peer (Ecclesiarchy)
 
 **Talents:** [Crushing Blow](../talents/crushing-blow.md) (included in profile), [Hatred](../talents/hatred.md) (Heretics)
 

@@ -36,7 +36,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Wounds:** 10
 
-**Skills:** Awareness (Per), Carouse (T), Common Lore (Imperium) (Int), Deceive (Fel), Intimidate (S), Speak Language (Low Gothic) (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Carouse](../skills/carouse-skill.md) (T), [Common Lore](../skills/common-lore-skill.md) (Imperium) (Int), [Deceive](../skills/deceive-skill.md) (Fel), [Intimidate](../skills/intimidate-skill.md) (S), [Speak Language](../skills/speak-language-skill.md) (Low Gothic) (Int)
 
 **Talents:** [Basic Weapon Training](../talents/basic-weapon-training.md) (SP), [Iron Jaw](../talents/iron-jaw.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Chain, Primitive), [Pistol Training](../talents/pistol-training.md) (Las, SP)
 
@@ -78,7 +78,7 @@ _Source: DH1 Core Rulebook, p. 342_
 | Armour | — | — | — | 3 | — | — |
 | Total defence | 4 | 4 | 4 | 7 | 4 | 4 |
 
-**Skills:** Athletics (S) +10, Intimidate (S) +10
+**Skills:** [Athletics](../skills/athletics-skill.md) (S) +10, [Intimidate](../skills/intimidate-skill.md) (S) +10
 
 **Talents:** [Crushing Blow](../talents/crushing-blow.md)
 

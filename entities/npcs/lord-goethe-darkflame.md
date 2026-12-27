@@ -26,7 +26,7 @@ sources:
 
 **Armour:** Chaos Space Marine Terminator Armour (All 14)
 
-**Skills:** Awareness (Per) +10, Climb (S), Command (Fel) +20, Dodge (Ag) +10, Intimidate (S) +20, Literacy (Int), Lore: Common (War) (Int) +10), Lore: Forbidden (Daemons, Warp) (Int), Scrutiny (Per) +10, Silent Move (Ag), Speak Language (Low Gothic, Unholy Tongue) (Int), Survival (Int), Swim (S)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +10, [Climb](../skills/climb-skill.md) (S), [Command](../skills/command-skill.md) (Fel) +20, [Dodge](../skills/dodge-skill.md) (Ag) +10, [Intimidate](../skills/intimidate-skill.md) (S) +20, [Literacy](../skills/literacy-skill.md) (Int), [Lore: Common](../skills/common-lore-skill.md) (War) (Int) +10), [Lore: Forbidden](../skills/forbidden-lore-skill.md) (Daemons, Warp) (Int), [Scrutiny](../skills/scrutiny-skill.md) (Per) +10, [Silent Move](../skills/silent-move-skill.md) (Ag), [Speak Language](../skills/speak-language-skill.md) (Low Gothic, Unholy Tongue) (Int), [Survival](../skills/survival-skill.md) (Int), [Swim](../skills/swim-skill.md) (S)
 
 **Talents:** [Bolter Drill](../talents/bolter-drill.md), [Die Hard](../talents/die-hard.md), [Fearless](../talents/fearless.md), [Hatred](../talents/hatred.md) (Loyalist Space Marines), [Heightened Senses](../talents/heightened-senses.md) (Sight, Sound, Smell), [Jaded](../talents/jaded.md), [Killing Strike](../talents/killing-strike.md), [Lightning Attack](../talents/lightning-attack.md), [Quick Draw](../talents/quick-draw.md), [Rapid Reload](../talents/rapid-reload.md), [Swift Attack](../talents/swift-attack.md), [True Grit](../talents/true-grit.md)
 

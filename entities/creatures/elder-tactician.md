@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 10
 
-**Skills:** Awareness (Per), Charm (Fel), Command (Fel) +10, Deceive (Fel), Inquiry (Fel), Navigation (Surface) (Int) +20, Speak Language (Low Gothic) (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Charm](../skills/charm-skill.md) (Fel), [Command](../skills/command-skill.md) (Fel) +10, [Deceive](../skills/deceive-skill.md) (Fel), [Inquiry](../skills/inquiry-skill.md) (Fel), [Navigation](../skills/navigation-skill.md) (Surface) (Int) +20, [Speak Language](../skills/speak-language-skill.md) (Low Gothic) (Int)
 
 **Talents:** [Air of Authority](../talents/air-of-authority.md), [Combat Formation](../talents/combat-formation.md), [Iron Discipline](../talents/iron-discipline.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Primitive, Chain), [Pistol Training](../talents/pistol-training.md) (Bolt, SP)
 

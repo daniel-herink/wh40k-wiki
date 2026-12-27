@@ -29,7 +29,7 @@ sources:
 
 **Total TB:** 3
 
-**Skills:** Acrobatics (Ag), Awareness (Per) +10, Barter (Fel), Deceive (Fel) +10, Dodge (Ag), Evaluate (Int) +10, Forbidden Lore (The Black Library, Xenos, The Warp) (Int), Gamble (Int), Navigation (Stellar) (Int), Pilot (Jump Pack) (Ag), Medicae (Int), Silent Move (Ag) +10, Speak Language (Eldar, Low Gothic, Void Cant (Corsairs only)) +10
+**Skills:** [Acrobatics](../skills/acrobatics-skill.md) (Ag), [Awareness](../skills/awareness-skill.md) (Per) +10, [Barter](../skills/barter-skill.md) (Fel), [Deceive](../skills/deceive-skill.md) (Fel) +10, [Dodge](../skills/dodge-skill.md) (Ag), [Evaluate](../skills/evaluate-skill.md) (Int) +10, [Forbidden Lore](../skills/forbidden-lore-skill.md) (The Black Library, Xenos, The Warp) (Int), [Gamble](../skills/gamble-skill.md) (Int), [Navigation](../skills/navigation-skill.md) (Stellar) (Int), [Pilot](../skills/pilot-skill.md) (Jump Pack) (Ag), [Medicae](../skills/medicae-skill.md) (Int), [Silent Move](../skills/silent-move-skill.md) (Ag) +10, [Speak Language](../skills/speak-language-skill.md) (Eldar, Low Gothic, Void Cant (Corsairs only)) +10
 
 **Talents:** [Catfall](../talents/catfall.md), [Leap Up](../talents/leap-up.md), [Quick Draw](../talents/quick-draw.md), [Resistance](../talents/resistance.md) (Fear, Psychic Techniques), [Sprint](../talents/sprint.md)
 

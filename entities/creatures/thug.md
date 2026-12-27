@@ -33,7 +33,7 @@ sources:
 | Armour | — | 1 | 1 | 1 | — | — |
 | Total defence | 3 | 4 | 4 | 4 | 3 | 3 |
 
-**Skills:** Athletics (S) +10, Dodge (Ag), Intimidate (S)
+**Skills:** [Athletics](../skills/athletics-skill.md) (S) +10, [Dodge](../skills/dodge-skill.md) (Ag), [Intimidate](../skills/intimidate-skill.md) (S)
 
 **Gear:** Hive leathers
 

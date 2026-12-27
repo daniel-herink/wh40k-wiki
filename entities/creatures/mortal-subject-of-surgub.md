@@ -28,11 +28,11 @@ sources:
 
 **Total TB:** 3
 
-**Skills:** Awareness (Per), Common Lore: Screaming Vortex (Int), Scholastic Lore (any one) or Trade (any one)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Common Lore](../skills/common-lore-skill.md): Screaming Vortex (Int), [Scholastic Lore](../skills/scholastic-lore-skill.md) (any one) or [Trade](../skills/trade-skill.md) (any one)
 
 **Talents:** None
 
-**Gear:** Robes, tools appropriate to station (according to Trade or Scholastic Lore Skill)
+**Gear:** Robes, tools appropriate to station (according to [Trade](../skills/trade-skill.md) or [Scholastic Lore](../skills/scholastic-lore-skill.md) Skill)
 
 **Threat Rating:** Troop
 

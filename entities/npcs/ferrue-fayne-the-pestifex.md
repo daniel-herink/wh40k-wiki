@@ -33,7 +33,7 @@ sources:
 | Armour | 3 | 4 | 4 | 4 | 4 | 4 |
 | Total defence | 9 | 10 | 10 | 10 | 10 | 10 |
 
-**Skills:** Command (Fel) +10, Deceive (Fel) +10, Dodge (Ag) +0, Awareness (Per) +10, Psyniscience (Per) +10
+**Skills:** [Command](../skills/command-skill.md) (Fel) +10, [Deceive](../skills/deceive-skill.md) (Fel) +10, [Dodge](../skills/dodge-skill.md) (Ag) +0, [Awareness](../skills/awareness-skill.md) (Per) +10, [Psyniscience](../skills/psyniscience-skill.md) (Per) +10
 
 **Talents:** [Bastion of Iron Will](../talents/bastion-of-iron-will.md), Deceptive, [Resistance](../talents/resistance.md) (Disease, Psychic Powers), [Strong Minded](../talents/strong-minded.md)
 

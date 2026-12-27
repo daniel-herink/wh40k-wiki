@@ -3,7 +3,7 @@ title: "Ariadne Helspider"
 slug: ariadne-helspider
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [rt]
 tags: [creature, beasts-and-monsters, line-rt]
 sources:
@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 3
 
-**Skills:** Acrobatic (Ag), Awareness (Per) +10, Concealment (Ag), Climb (S) +20, Dodge (Ag), Psyniscience (Per), Silent Move (Ag)
+**Skills:** [Acrobatic](../skills/acrobatics-skill.md) (Ag), [Awareness](../skills/awareness-skill.md) (Per) +10, [Concealment](../skills/concealment-skill.md) (Ag), [Climb](../skills/climb-skill.md) (S) +20, [Dodge](../skills/dodge-skill.md) (Ag), [Psyniscience](../skills/psyniscience-skill.md) (Per), [Silent Move](../skills/silent-move-skill.md) (Ag)
 
 **Talents:** [Assassin Strike](../talents/assassin-strike.md), [Heightened Senses](../talents/heightened-senses.md) (Sight), [Improved Warp Sense](../talents/improved-warp-sense.md), [Rapid Reaction](../talents/rapid-reaction.md), [Sure Strike](../talents/sure-strike.md), [Talented](../talents/talented.md) (Climb), [Step Aside](../talents/step-aside.md), [Warp Sense](../talents/warp-sense.md)
 
@@ -41,7 +41,7 @@ sources:
 
 ### Special rules
 
-**Temporal Predator:** An Ariadne Helspider seems capable of re-weaving time as it hunts, finding futures in which it struck true and was not harmed in return. Each turn, an Ariadne Helspider may re-roll a single missed attack roll or Dodge Test. Those who encounter a Helspider in battle find themselves becoming confused by conflicting memories as time alters around them, and at the end of any combat involving Ariadne Helspiders, a character must pass an Ordinary (+10) Willpower Test or a Difficult (–10) Intelligence Test. Any sentient creature that fails this Test gains 1 Insanity Point, plus one additional Insanity Point per Degree of Failure.
+**Temporal Predator:** An Ariadne Helspider seems capable of re-weaving time as it hunts, finding futures in which it struck true and was not harmed in return. Each turn, an Ariadne Helspider may re-roll a single missed attack roll or [Dodge](../skills/dodge-skill.md) Test. Those who encounter a Helspider in battle find themselves becoming confused by conflicting memories as time alters around them, and at the end of any combat involving Ariadne Helspiders, a character must pass an Ordinary (+10) Willpower Test or a Difficult (–10) Intelligence Test. Any sentient creature that fails this Test gains 1 Insanity Point, plus one additional Insanity Point per Degree of Failure.
 
 **Time-Rending Mandibles:** Thanks to the anachronistic quirks of its physiology, the Ariadne Helspider’s grasp sometimes exceeds its reach. It can make melee attacks against foes up to 10 metres away as if it was adjacent to them. Due to the paradoxical nature of these strikes, attempts to Dodge or Parry them suffer a –10 penalty.
 

@@ -46,17 +46,17 @@ Deathwing Terminators are renowned for always taking to the field in their bone-
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Command | 200 | Skill | – |
-| Command +10 | 300 | Skill | Command |
-| Command +20 | 400 | Skill | Command +10 |
-| Lore: Forbidden (Astartes) | 300 | Skill | – |
-| Lore: Forbidden (Chapter Secrets) | 500 | Skill | – |
-| Lore: Scholastic (Legend) | 300 | Skill | – |
-| Lore: Scholastic (Archaic) | 200 | Skill | – |
-| Survival | 200 | Skill | – |
-| Survival +10 | 300 | Skill | Survival |
-| Tactics (any) | 400 | Skill | – |
-| Tactics (any) +10 | 400 | Skill | Tactics (any) |
+| [Command](../skills/command-skill.md) | 200 | Skill | – |
+| [Command](../skills/command-skill.md) +10 | 300 | Skill | Command |
+| [Command](../skills/command-skill.md) +20 | 400 | Skill | Command +10 |
+| [Lore: Forbidden](../skills/forbidden-lore-skill.md) (Astartes) | 300 | Skill | – |
+| [Lore: Forbidden](../skills/forbidden-lore-skill.md) (Chapter Secrets) | 500 | Skill | – |
+| [Lore: Scholastic](../skills/scholastic-lore-skill.md) (Legend) | 300 | Skill | – |
+| [Lore: Scholastic](../skills/scholastic-lore-skill.md) (Archaic) | 200 | Skill | – |
+| [Survival](../skills/survival-skill.md) | 200 | Skill | – |
+| [Survival](../skills/survival-skill.md) +10 | 300 | Skill | Survival |
+| [Tactics](../skills/tactics-skill.md) (any) | 400 | Skill | – |
+| [Tactics](../skills/tactics-skill.md) (any) +10 | 400 | Skill | Tactics (any) |
 | [Combat Formation](../talents/combat-formation.md) | 1,000 | Talent | Int 40 |
 | [Foresight](../talents/foresight.md) | 600 | Talent | Int 30 |
 | [Sound Constitution (x2)](../talents/sound-constitution.md) | 1,000 | Talent | – |

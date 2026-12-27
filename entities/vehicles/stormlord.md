@@ -50,7 +50,7 @@ A Stormlord can also feature a pintle-mounted heavy stubber.
 
 ### Special rules
 
-**More Power!:** By diverting power from its advanced engines, the Stormlord can overtax its Vulcan mega-bolter, temporarily increasing its rate of fire. During a Turn which the Stormlord does not move, the driver may expend a Full Action to redirect power, requiring an Ordinary (+10) Tech-Use Test. If he succeeds, for one Round the Vulcan mega-bolter’inflicts an additional two hits for every Degree of Success (so, including its [Storm](../qualities/storm-quality.md) Quality every Degree of Success inflicts a total of four hits.
+**More Power!:** By diverting power from its advanced engines, the Stormlord can overtax its Vulcan mega-bolter, temporarily increasing its rate of fire. During a Turn which the Stormlord does not move, the driver may expend a Full Action to redirect power, requiring an Ordinary (+10) [Tech-Use](../skills/tech-use-skill.md) Test. If he succeeds, for one Round the Vulcan mega-bolter’inflicts an additional two hits for every Degree of Success (so, including its [Storm](../qualities/storm-quality.md) Quality every Degree of Success inflicts a total of four hits.
 
 **Fighting Platform:** The fighting platform located directly above the Stormlord’s troop bay is directly accessible by passengers, with room for up to twenty individuals to effectively fire without obstruction. Soldiers on the fighting platform benefit from 30 AP of cover on the Body and Leg locations. Two passengers on the fighting platform can operate the heavy stubbers.
 

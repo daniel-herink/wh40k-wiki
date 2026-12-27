@@ -3,7 +3,7 @@ title: "Void Dreamer (RT)"
 slug: void-dreamer-rt
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt]
 tags: [alternate-rank, line-rt, fan-made]
 authority: fan
@@ -35,15 +35,15 @@ Talents and traits introduced here: [Eldritch Mastery](../traits/eldritch-master
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Navigate (Webway) | 200 | Skill | — |
-| Navigate (Webway) +10 | 200 | Skill | Navigate (Webway) |
-| Navigate (Webway) +20 | 200 | Skill | Navigate (Webway) +10 |
-| Psyniscience | 200 | Skill | — |
-| Psyniscience +10 | 200 | Skill | Psyniscience |
-| Psyniscience +20 | 200 | Skill | Psyniscience +10 |
-| Tracking | 200 | Skill | — |
-| Tracking +10 | 200 | Skill | Tracking |
-| Invocation | 200 | Skill | — |
+| [Navigate](../skills/navigate-skill.md) (Webway) | 200 | Skill | — |
+| [Navigate](../skills/navigate-skill.md) (Webway) +10 | 200 | Skill | Navigate (Webway) |
+| [Navigate](../skills/navigate-skill.md) (Webway) +20 | 200 | Skill | Navigate (Webway) +10 |
+| [Psyniscience](../skills/psyniscience-skill.md) | 200 | Skill | — |
+| [Psyniscience](../skills/psyniscience-skill.md) +10 | 200 | Skill | Psyniscience |
+| [Psyniscience](../skills/psyniscience-skill.md) +20 | 200 | Skill | Psyniscience +10 |
+| [Tracking](../skills/tracking-skill.md) | 200 | Skill | — |
+| [Tracking](../skills/tracking-skill.md) +10 | 200 | Skill | Tracking |
+| [Invocation](../skills/invocation-skill.md) | 200 | Skill | — |
 | [Psy Rating +1 x8](../talents/psy-rating.md) | 200 | Talent | — |
 | [Favoured by the Warp](../talents/favoured-by-the-warp.md) | 500 | Talent | WP 35 |
 | [Improved Warp Sense](../talents/improved-warp-sense.md) | 500 | Talent | Warp Sense |

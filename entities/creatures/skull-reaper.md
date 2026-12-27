@@ -31,7 +31,7 @@ sources:
 
 **Total TB:** 18
 
-**Skills:** Awareness (Per) +10, Dodge (Ag) (against attacks from similarly sized foes), Parry (WS) +10 (against Titansized weapons only)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +10, [Dodge](../skills/dodge-skill.md) (Ag) (against attacks from similarly sized foes), [Parry](../skills/parry-skill.md) (WS) +10 (against Titansized weapons only)
 
 **Talents:** [Berserk Charge](../talents/berserk-charge.md), [Lightning Attack](../talents/lightning-attack.md)
 

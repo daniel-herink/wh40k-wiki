@@ -3,7 +3,7 @@ title: "Thy Name I Keep"
 slug: thy-name-i-keep
 type: background-package
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dh1]
 tags: [background-package, line-dh1]
 sources:
@@ -21,7 +21,7 @@ Dark Heresy [background package](background-packages.md), chosen at character cr
 
 ## Effects
 
-**Skills:** Forbidden Lore (Daemonology) (Int).
+**Skills:** [Forbidden Lore](../skills/forbidden-lore-skill.md) (Daemonology) (Int).
 
 **Talents:** You start the game with [Resistance](../talents/resistance.md) (Psychic Powers) and [Talented](../talents/talented.md) (Forbidden Lore [Daemonology]).
 

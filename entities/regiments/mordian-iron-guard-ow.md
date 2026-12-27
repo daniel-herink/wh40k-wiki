@@ -3,7 +3,7 @@ title: "Mordian Iron Guard (OW)"
 slug: mordian-iron-guard-ow
 type: ow-regiment
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [ow]
 tags: [regiment, line-ow]
 sources:
@@ -19,7 +19,7 @@ Only War [regiment](regiments.md). The rules are those of the Mordian 12th Armou
 
 **Characteristic Modifiers:** +3 Agility, +3 Intelligence, +3 Perception, –3 Weapon Skill.
 
-**Starting Skills:** Common Lore (Imperial Guard), Common Lore (Imperium), Common Lore (War), Deceive, Linguistics (Low Gothic), Operate (Surface).
+**Starting Skills:** [Common Lore](../skills/common-lore-skill.md) (Imperial Guard), [Common Lore](../skills/common-lore-skill.md) (Imperium), [Common Lore](../skills/common-lore-skill.md) (War), [Deceive](../skills/deceive-skill.md), [Linguistics](../skills/linguistics-skill.md) (Low Gothic), [Operate](../skills/operate-skill.md) (Surface).
 
 **Starting Talents:** [Combat Formation](../talents/combat-formation.md) or [Double Team](../talents/double-team.md), [Heightened Senses](../talents/heightened-senses.md) (Hearing) or [Paranoia](../talents/paranoia.md) or [Unremarkable](../talents/unremarkable.md), [Technical Knock](../talents/technical-knock.md).
 
@@ -37,7 +37,7 @@ Mordians grow up surrounded by crowds, and they are used to weaving through even
 
 ### Hivebound
 
-Mordians seldom endure the horrors of the open sky or suffer the indignities of the great outdoors. Whilst outside of an enclosed or artificial environment (such as a hive city, starship or similar), they suffer a –10 penalty to all Survival Tests due to their continued unfamiliarity with such places.
+Mordians seldom endure the horrors of the open sky or suffer the indignities of the great outdoors. Whilst outside of an enclosed or artificial environment (such as a hive city, starship or similar), they suffer a –10 penalty to all [Survival](../skills/survival-skill.md) Tests due to their continued unfamiliarity with such places.
 
 ## How it was created
 

@@ -40,7 +40,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Total TB:** 3
 
-**Skills:** Athletics (S), Awareness (Per), Command (Fel) +10, Common Lore (Spinward Front, War) (Int), Dodge (Ag), Linguistics (Low Gothic, Severan Dominate Codes) (Int), Operate (Ground) (Ag), Parry (WS) +10, Scholastic Lore (Tactica Imperialis) (Int) +10, Stealth (Ag)
+**Skills:** [Athletics](../skills/athletics-skill.md) (S), [Awareness](../skills/awareness-skill.md) (Per), [Command](../skills/command-skill.md) (Fel) +10, [Common Lore](../skills/common-lore-skill.md) (Spinward Front, War) (Int), [Dodge](../skills/dodge-skill.md) (Ag), [Linguistics](../skills/linguistics-skill.md) (Low Gothic, Severan Dominate Codes) (Int), [Operate](../skills/operate-skill.md) (Ground) (Ag), [Parry](../skills/parry-skill.md) (WS) +10, [Scholastic Lore](../skills/scholastic-lore-skill.md) (Tactica Imperialis) (Int) +10, [Stealth](../skills/stealth-skill.md) (Ag)
 
 **Talents:** [Deadeye Shot](../talents/deadeye-shot.md), [Nerves of Steel](../talents/nerves-of-steel.md), [Rapid Reload](../talents/rapid-reload.md), [Sidearm](../talents/sidearm.md), [Street Fighting](../talents/street-fighting.md), [Takedown](../talents/takedown.md), [Two-Weapon Wielder](../talents/two-weapon-wielder.md) (Melee, Ranged)
 
@@ -84,7 +84,7 @@ _Source: OW No Surrender, p. 122_
 
 **Total TB:** 3
 
-**Skills:** Athletics (S), Awareness (Per), Command (Fel) +10, Common Lore (Spinward Front, War) (Int), Dodge (Ag), Linguistics (Low Gothic, Severan Codes), Operate (Ground) (Ag), Parry (WS) +10, Scholastic Lore (Tactica Imperialis) (Int) +10, Stealth (Ag), Survival (Per)
+**Skills:** [Athletics](../skills/athletics-skill.md) (S), [Awareness](../skills/awareness-skill.md) (Per), [Command](../skills/command-skill.md) (Fel) +10, [Common Lore](../skills/common-lore-skill.md) (Spinward Front, War) (Int), [Dodge](../skills/dodge-skill.md) (Ag), [Linguistics](../skills/linguistics-skill.md) (Low Gothic, Severan Codes), [Operate](../skills/operate-skill.md) (Ground) (Ag), [Parry](../skills/parry-skill.md) (WS) +10, [Scholastic Lore](../skills/scholastic-lore-skill.md) (Tactica Imperialis) (Int) +10, [Stealth](../skills/stealth-skill.md) (Ag), [Survival](../skills/survival-skill.md) (Per)
 
 **Talents:** [Deadeye Shot](../talents/deadeye-shot.md), [Nerves of Steel](../talents/nerves-of-steel.md), [Rapid Reload](../talents/rapid-reload.md), [Sidearm](../talents/sidearm.md), [Street Fighting](../talents/street-fighting.md), [Takedown](../talents/takedown.md), [Two-Weapon Wielder](../talents/two-weapon-wielder.md) (Melee, Ranged)
 

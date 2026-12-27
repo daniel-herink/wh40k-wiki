@@ -3,7 +3,7 @@ title: "Boss Pole"
 slug: boss-pole
 type: armour
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [rt]
 tags: [armour, line-rt]
 sources:
@@ -20,6 +20,6 @@ sources:
 
 ## Description
 
-Many nobz and warbosses wear a big pole strapped to their back adorned with skulls, sharp bits, and metal Ork glyphs, to show other Orks they’re not to be messed with. Boss poles grant a +10 Bonus to all Command Tests made when interacting with other Orks.
+Many nobz and warbosses wear a big pole strapped to their back adorned with skulls, sharp bits, and metal Ork glyphs, to show other Orks they’re not to be messed with. Boss poles grant a +10 Bonus to all [Command](../skills/command-skill.md) Tests made when interacting with other Orks.
 
 _Source: RT Into the Storm, p. 146_

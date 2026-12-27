@@ -3,7 +3,7 @@ title: "Tankbusta (RT)"
 slug: tankbusta-rt
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt]
 tags: [alternate-rank, line-rt, fan-made]
 authority: fan
@@ -33,15 +33,15 @@ Talents and traits introduced here: [Bombardier](../talents/bombardier.md), [Glo
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Demolition | 200 | Skill | — |
-| Demolition +10 | 200 | Skill | Demolition |
-| Demolition +20 | 200 | Skill | Demolition +10 |
-| Navigate (Surface) | 200 | Skill | — |
-| Navigate (Surface) +10 | 200 | Skill | Navigate (Surface) |
-| Navigate (Surface) | 200 | Skill | Navigate (Surface) +10 |
-| Evaluate | 200 | Skill | — |
-| Evaluate +10 | 200 | Skill | Evaluate |
-| Tech Use | 200 | Skill | — |
+| [Demolition](../skills/demolition-skill.md) | 200 | Skill | — |
+| [Demolition](../skills/demolition-skill.md) +10 | 200 | Skill | Demolition |
+| [Demolition](../skills/demolition-skill.md) +20 | 200 | Skill | Demolition +10 |
+| [Navigate](../skills/navigate-skill.md) (Surface) | 200 | Skill | — |
+| [Navigate](../skills/navigate-skill.md) (Surface) +10 | 200 | Skill | Navigate (Surface) |
+| [Navigate](../skills/navigate-skill.md) (Surface) | 200 | Skill | Navigate (Surface) +10 |
+| [Evaluate](../skills/evaluate-skill.md) | 200 | Skill | — |
+| [Evaluate](../skills/evaluate-skill.md) +10 | 200 | Skill | Evaluate |
+| [Tech Use](../skills/tech-use-skill.md) | 200 | Skill | — |
 | [Bombardier](../talents/bombardier.md) | 300 | Talent | BS40, Tech Use |
 | [Heavy Weapon Training (Choose One)](../talents/heavy-weapon-training.md) | 300 | Talent | — |
 | [Ded ‘Ard](../talents/ded-ard.md) | 500 | Talent | ‘Ard, T 50 |

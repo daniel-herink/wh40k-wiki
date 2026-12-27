@@ -3,7 +3,7 @@ title: "Non-Imperial"
 slug: non-imperial
 type: trait
 created: 2026-12-22
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dh1, rt]
 tags: [trait, creature-trait, line-dh1, line-rt]
 sources:
@@ -30,7 +30,7 @@ sources:
 
 This character was not raised among humans, and knows little about the culture and history of the Imperium. The laws, traditions, religion, and superstitions of Mankind are unfamiliar and alien to characters with this trait.
 
-The character suffers a –10 penalty on all Common Lore, Forbidden Lore, and Scholastic Lore Tests relating to the Imperium of Man.
+The character suffers a –10 penalty on all [Common Lore](../skills/common-lore-skill.md), [Forbidden Lore](../skills/forbidden-lore-skill.md), and [Scholastic Lore](../skills/scholastic-lore-skill.md) Tests relating to the Imperium of Man.
 
 _Source: RT Tau Character Guide, p. 11_
 

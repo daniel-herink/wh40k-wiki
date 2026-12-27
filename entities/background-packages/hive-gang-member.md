@@ -3,7 +3,7 @@ title: "Hive Gang Member"
 slug: hive-gang-member
 type: background-package
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dh1]
 tags: [background-package, line-dh1]
 sources:
@@ -22,7 +22,7 @@ Dark Heresy [background package](background-packages.md), chosen at character cr
 
 ## Effects
 
-**Skills:** The character is trained in two of the following skills: Awareness, Dodge, Concealment, Gamble, Evaluate, or Tech-Use.
+**Skills:** The character is trained in two of the following skills: [Awareness](../skills/awareness-skill.md), [Dodge](../skills/dodge-skill.md), [Concealment](../skills/concealment-skill.md), [Gamble](../skills/gamble-skill.md), [Evaluate](../skills/evaluate-skill.md), or [Tech-Use](../skills/tech-use-skill.md).
 
 **Talents:** The character gains one of the following Talents: [Basic Weapon Training](../talents/basic-weapon-training.md) (SP), [Heavy Weapon Training](../talents/heavy-weapon-training.md) (SP), [Pistol Training](../talents/pistol-training.md) (SP), or [Melee Weapon Training](../talents/melee-weapon-training.md) (Primitive).
 

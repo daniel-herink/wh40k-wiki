@@ -3,7 +3,7 @@ title: "The Sons of Dispater"
 slug: the-sons-of-dispater
 type: background-package
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dh1]
 tags: [background-package, line-dh1]
 sources:
@@ -21,7 +21,7 @@ Dark Heresy [background package](background-packages.md), chosen at character cr
 
 ## Effects
 
-**Skills:** You gain Common Lore (Underworld) (Int), Intimidate (S) and Security (Ag) as starting Skills.
+**Skills:** You gain [Common Lore](../skills/common-lore-skill.md) (Underworld) (Int), [Intimidate](../skills/intimidate-skill.md) (S) and Security (Ag) as starting Skills.
 
 **Equipment:** Exchange the sword that Assassins normally gain for a stub automatic, a silencer and two clips of ammunition.
 

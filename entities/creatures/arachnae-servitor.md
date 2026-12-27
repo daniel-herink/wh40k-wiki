@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 6
 
-**Skills:** Awareness (Per), Concealment (Ag) +10, Silent Move (Ag) +10
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Concealment](../skills/concealment-skill.md) (Ag) +10, [Silent Move](../skills/silent-move-skill.md) (Ag) +10
 
 **Talents:** [Fearless](../talents/fearless.md), [Heightened Senses](../talents/heightened-senses.md) (Sound), [Swift Attack](../talents/swift-attack.md)
 

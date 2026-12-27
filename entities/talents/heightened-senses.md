@@ -3,7 +3,7 @@ title: "Heightened Senses"
 slug: heightened-senses
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-26
 lines: [dh1, rt, dw, bc, ow]
 tags: [talent, talent-group, line-dh1, line-rt, line-dw, line-bc, line-ow]
 sources:
@@ -42,7 +42,7 @@ _Source: DH1 Core Rulebook, p. 118_
 
 ### Rogue Trader
 
-Either genetics or augmetics have made one of the Explorer’s senses superior to others. When he gains this Talent, select one of the five senses. The character gains a +10 bonus to any Tests specifically involving this sense. Thus, Heightened Senses (Sight) would apply to an Awareness Test to see a distant flock of shale crows, but not to something as general as a Ballistic Skill Test with any ranged weapon or a Weapon Skill Test simply because the character is using his eyes.
+Either genetics or augmetics have made one of the Explorer’s senses superior to others. When he gains this Talent, select one of the five senses. The character gains a +10 bonus to any Tests specifically involving this sense. Thus, Heightened Senses (Sight) would apply to an [Awareness](../skills/awareness-skill.md) Test to see a distant flock of shale crows, but not to something as general as a Ballistic Skill Test with any ranged weapon or a Weapon Skill Test simply because the character is using his eyes.
 
 _Source: RT Core Rulebook, p. 101_
 
@@ -50,7 +50,7 @@ Same text in: DW Core Rulebook, p. 121.
 
 ### Black Crusade
 
-Either genetics or augmetics have rendered one of the character’s senses superior to others. When the character gains this Talent, select one of the five senses: The character gains a +10 bonus to any tests specifically involving this sense. Thus, Heightened Senses (Sight) would apply to an Awareness Test to see a flock of Shale Crows, but not to a Ballistic Skill Test simply because the character is using his eyes. This talent may be taken more than once, each time with a different specialisation.
+Either genetics or augmetics have rendered one of the character’s senses superior to others. When the character gains this Talent, select one of the five senses: The character gains a +10 bonus to any tests specifically involving this sense. Thus, Heightened Senses (Sight) would apply to an [Awareness](../skills/awareness-skill.md) Test to see a flock of Shale Crows, but not to a Ballistic Skill Test simply because the character is using his eyes. This talent may be taken more than once, each time with a different specialisation.
 
 _Source: BC Core Rulebook, p. 126_
 

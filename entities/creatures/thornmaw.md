@@ -29,7 +29,7 @@ sources:
 
 **Total TB:** 10
 
-**Skills:** Awareness (Per), Climb (S), Concealment (Ag) +10, Dodge (Ag), Silent Move (Ag)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Climb](../skills/climb-skill.md) (S), [Concealment](../skills/concealment-skill.md) (Ag) +10, [Dodge](../skills/dodge-skill.md) (Ag), [Silent Move](../skills/silent-move-skill.md) (Ag)
 
 **Talents:** [Ambidextrous](../talents/ambidextrous.md), [Combat Master](../talents/combat-master.md), [Heightened Senses](../talents/heightened-senses.md) (Sight), [Swift Attack](../talents/swift-attack.md)
 

@@ -25,7 +25,7 @@ sources:
 
 **Wounds:** 20
 
-**Skills:** Awareness (Per), Concealment (Ag) +10, Silent Move (Ag) +10, Swim (S) +30
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Concealment](../skills/concealment-skill.md) (Ag) +10, [Silent Move](../skills/silent-move-skill.md) (Ag) +10, [Swim](../skills/swim-skill.md) (S) +30
 
 **Talents:** [Crushing Blow](../talents/crushing-blow.md), [Frenzy](../talents/frenzy.md), [Furious Assault](../talents/furious-assault.md), [Fearless](../talents/fearless.md), [Heightened Senses](../talents/heightened-senses.md) (Taste), [True Grit](../talents/true-grit.md)
 
@@ -46,7 +46,7 @@ sources:
 
 **Frenzy:** A Crotalid can enter Frenzy automatically without taking an action if it is wounded or able to taste blood within 30 metres.
 
-**Warp Swimmers:** When in a Horde, Crotalids are capable of travelling through warp space under the right conditions. A minimum sized group of four or more Crotalids is required to make the transition, with increasing numbers adding to the range of the migration. Time and distance are mutable within the warp, thus the distance that a group of Crotalids can traverse whilst migrating is at the GM’s discretion. The Horde will instinctively find a world within range to emerge on, but there’s no guarantee that it will be suitable for them. The Horde of Crotalid phase in or out together from the warp, taking one Full Action to do so. Succeeding at a Challenging (+0) Psyniscience Test will be able to detect the arrival of Crotalids a turn before their emergence from the warp.
+**Warp Swimmers:** When in a Horde, Crotalids are capable of travelling through warp space under the right conditions. A minimum sized group of four or more Crotalids is required to make the transition, with increasing numbers adding to the range of the migration. Time and distance are mutable within the warp, thus the distance that a group of Crotalids can traverse whilst migrating is at the GM’s discretion. The Horde will instinctively find a world within range to emerge on, but there’s no guarantee that it will be suitable for them. The Horde of Crotalid phase in or out together from the warp, taking one Full Action to do so. Succeeding at a Challenging (+0) [Psyniscience](../skills/psyniscience-skill.md) Test will be able to detect the arrival of Crotalids a turn before their emergence from the warp.
 
 _Source: DW Mark of the Xenos, p. 69_
 

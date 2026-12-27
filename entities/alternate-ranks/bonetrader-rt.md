@@ -3,7 +3,7 @@ title: "Bonetrader (RT)"
 slug: bonetrader-rt
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [rt]
 tags: [alternate-rank, line-rt]
 sources:
@@ -45,21 +45,21 @@ Talents and traits introduced here: [Profit by the Witch](../talents/profit-by-t
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Awareness | 100 | Skill | — |
-| Blather | 100 | Skill | — |
-| Ciphers (Underworld) | 100 | Skill | — |
-| Concealment | 200 | Skill | — |
-| Deceive | 200 | Skill | — |
-| Dodge | 200 | Skill | — |
-| Evaluate | 200 | Skill | — |
-| Forbidden Lore (Psykers) | 200 | Skill | — |
-| Forbidden Lore (Psykers) +10 | 200 | Skill | Forbidden Lore (Psykers) |
-| Silent Move | 200 | Skill | — |
-| Trade (Archaeologist) | 200 | Skill | — |
+| [Awareness](../skills/awareness-skill.md) | 100 | Skill | — |
+| [Blather](../skills/blather-skill.md) | 100 | Skill | — |
+| [Ciphers](../skills/ciphers-skill.md) (Underworld) | 100 | Skill | — |
+| [Concealment](../skills/concealment-skill.md) | 200 | Skill | — |
+| [Deceive](../skills/deceive-skill.md) | 200 | Skill | — |
+| [Dodge](../skills/dodge-skill.md) | 200 | Skill | — |
+| [Evaluate](../skills/evaluate-skill.md) | 200 | Skill | — |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Psykers) | 200 | Skill | — |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Psykers) +10 | 200 | Skill | Forbidden Lore (Psykers) |
+| [Silent Move](../skills/silent-move-skill.md) | 200 | Skill | — |
+| [Trade](../skills/trade-skill.md) (Archaeologist) | 200 | Skill | — |
 | [Resistance (Psychic Techniques)](../talents/resistance.md) | 200 | Talent | — |
 | [Sprint](../talents/sprint.md) | 200 | Talent | — |
-| Forbidden Lore (Xenos) | 300 | Skill | — |
-| Forbidden Lore (Xenos) +10 | 300 | Skill | Forbidden Lore (Xenos) |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Xenos) | 300 | Skill | — |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Xenos) +10 | 300 | Skill | Forbidden Lore (Xenos) |
 | [Hard Target](../talents/hard-target.md) | 300 | Talent | Ag 40 |
 | [Strong Minded](../talents/strong-minded.md) | 300 | Talent | WP 30, Resistance (Psychic Techniques) |
 | [Jaded](../talents/jaded.md) | 300 | Talent | WP 30 |

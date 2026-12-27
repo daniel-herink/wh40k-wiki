@@ -3,7 +3,7 @@ title: "Frateris Militia (DH1)"
 slug: frateris-militia-dh1
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh1]
 tags: [alternate-rank, line-dh1]
 sources:
@@ -45,13 +45,13 @@ While reviled as a useless and disorganised pitchfork-wielding mob by profession
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Awareness | 100 | Skill | — |
-| Common Lore (Ecclesiarchy) | 100 | Skill | — |
-| Common Lore (Imperial Creed) | 100 | Skill | — |
-| Common Lore (Imperium) | 100 | Skill | — |
-| Common Lore (War) | 100 | Skill | — |
-| Dodge | 100 | Skill | — |
-| Swim | 100 | Skill | — |
+| [Awareness](../skills/awareness-skill.md) | 100 | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) (Ecclesiarchy) | 100 | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) (Imperial Creed) | 100 | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) (Imperium) | 100 | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) (War) | 100 | Skill | — |
+| [Dodge](../skills/dodge-skill.md) | 100 | Skill | — |
+| [Swim](../skills/swim-skill.md) | 100 | Skill | — |
 | [Basic Weapon Training (Primitive)](../talents/basic-weapon-training.md) | 100 | Talent | — |
 | [Basic Weapon Training (SP)](../talents/basic-weapon-training.md) | 100 | Talent | — |
 | [Melee Weapon Training (Primitive)](../talents/melee-weapon-training.md) | 100 | Talent | — |

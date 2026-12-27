@@ -3,7 +3,7 @@ title: "Explorator (RT)"
 slug: explorator-rt
 type: career
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt]
 tags: [career, career-path, line-rt]
 sources:
@@ -28,7 +28,7 @@ _Source: RT Core Rulebook, p. 53_
 
 ## Starting package
 
-**Starting Skills:** Common Lore (Machine Cult, Tech) (Int), Forbidden Lore (Archeotech, Adeptus Mechanicus) (Int), Literacy (Int), Logic (Int), Speak Language (Explorator Binary, Low Gothic, Techna-lingua) (Int), Tech-Use (Int), Trade (Technomat) (Int).
+**Starting Skills:** [Common Lore](../skills/common-lore-skill.md) (Machine Cult, Tech) (Int), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Archeotech, Adeptus Mechanicus) (Int), [Literacy](../skills/literacy-skill.md) (Int), [Logic](../skills/logic-skill.md) (Int), [Speak Language](../skills/speak-language-skill.md) (Explorator Binary, Low Gothic, Techna-lingua) (Int), [Tech-Use](../skills/tech-use-skill.md) (Int), [Trade](../skills/trade-skill.md) (Technomat) (Int).
 
 **Starting Trait:** Mechanicus Implants (see page 366).
 
@@ -66,20 +66,20 @@ Rank 1, 5,000–6,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Awareness | 100 | Skill | — |
-| Common Lore (Machine Cult) | 100 | Skill | — |
-| Common Lore (Tech) | 100 | Skill | — |
-| Drive (Ground Vehicle) | 100 | Skill | — |
-| Forbidden Lore (Archeotech) | 100 | Skill | — |
-| Forbidden Lore (Adeptus Mechanicus) | 100 | Skill | — |
-| Literacy | 100 | Skill | — |
-| Logic | 100 | Skill | — |
-| Scholastic Lore (Astromancy) | 100 | Skill | — |
-| Secret Tongue (Rogue Trader) | 100 | Skill | — |
-| Secret Tongue (Tech) | 100 | Skill | — |
-| Tech-Use | 100 | Skill | — |
-| Trade (Armourer) | 100 | Skill | — |
-| Trade (Technomat) | 100 | Skill | — |
+| [Awareness](../skills/awareness-skill.md) | 100 | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) (Machine Cult) | 100 | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) (Tech) | 100 | Skill | — |
+| [Drive](../skills/drive-skill.md) (Ground Vehicle) | 100 | Skill | — |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Archeotech) | 100 | Skill | — |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Adeptus Mechanicus) | 100 | Skill | — |
+| [Literacy](../skills/literacy-skill.md) | 100 | Skill | — |
+| [Logic](../skills/logic-skill.md) | 100 | Skill | — |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Astromancy) | 100 | Skill | — |
+| [Secret Tongue](../skills/secret-tongue-skill.md) (Rogue Trader) | 100 | Skill | — |
+| [Secret Tongue](../skills/secret-tongue-skill.md) (Tech) | 100 | Skill | — |
+| [Tech-Use](../skills/tech-use-skill.md) | 100 | Skill | — |
+| [Trade](../skills/trade-skill.md) (Armourer) | 100 | Skill | — |
+| [Trade](../skills/trade-skill.md) (Technomat) | 100 | Skill | — |
 | [Autosanguine](../talents/autosanguine.md) | 200 | Talent | — |
 | [Logis Implant](../talents/logis-implant.md) | 200 | Talent | — |
 | [Sound Constitution (x2)](../talents/sound-constitution.md) | 200 | Talent | — |
@@ -93,16 +93,16 @@ Rank 2, 7,000–9,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Awareness +10 | 200 | Skill | Awareness |
-| Common Lore (Machine Cult) +10 | 200 | Skill | Common Lore (Machine Cult) |
-| Common Lore (Tech) +10 | 200 | Skill | Common Lore (Tech) |
-| Forbidden Lore (Archeotech) +10 | 200 | Skill | Forbidden Lore (Archeotech) |
-| Forbidden Lore (Adeptus Mechanicus) +10 | 200 | Skill | Forbidden Lore (Adeptus Mechanicus) |
-| Dodge | 200 | Skill | — |
-| Logic +10 | 200 | Skill | Logic |
-| Medicae | 200 | Skill | — |
-| Scholastic Lore (Astromancy) +10 | 200 | Skill | Scholastic Lore (Astromancy) |
-| Tech-Use +10 | 200 | Skill | Tech-Use |
+| [Awareness](../skills/awareness-skill.md) +10 | 200 | Skill | Awareness |
+| [Common Lore](../skills/common-lore-skill.md) (Machine Cult) +10 | 200 | Skill | Common Lore (Machine Cult) |
+| [Common Lore](../skills/common-lore-skill.md) (Tech) +10 | 200 | Skill | Common Lore (Tech) |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Archeotech) +10 | 200 | Skill | Forbidden Lore (Archeotech) |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Adeptus Mechanicus) +10 | 200 | Skill | Forbidden Lore (Adeptus Mechanicus) |
+| [Dodge](../skills/dodge-skill.md) | 200 | Skill | — |
+| [Logic](../skills/logic-skill.md) +10 | 200 | Skill | Logic |
+| [Medicae](../skills/medicae-skill.md) | 200 | Skill | — |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Astromancy) +10 | 200 | Skill | Scholastic Lore (Astromancy) |
+| [Tech-Use](../skills/tech-use-skill.md) +10 | 200 | Skill | Tech-Use |
 | [Binary Chatter](../talents/binary-chatter.md) | 200 | Talent | — |
 | [Electro Graft Use](../talents/electro-graft-use.md) | 200 | Talent | — |
 | [Ferric Lure](../talents/ferric-lure.md) | 200 | Talent | Mechanicus Implants |
@@ -120,18 +120,18 @@ Rank 3, 10,000–12,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Chem-Use | 200 | Skill | — |
-| Common Lore (Koronus Expanse) | 200 | Skill | — |
-| Common Lore (Machine Cult) +20 | 200 | Skill | Common Lore (Machine Cult) +10 |
-| Common Lore (Tech) +20 | 200 | Skill | Common Lore (Tech) +10 |
-| Common Lore (War) | 200 | Skill | — |
-| Dodge +10 | 200 | Skill | Dodge |
-| Forbidden Lore (Adeptus Mechanicus) +20 | 200 | Skill | Forbidden Lore (Adeptus Mechancicus) +10 |
-| Forbidden Lore (Archeotech) +20 | 200 | Skill | Forbidden Lore (Archeotech) +10 |
-| Medicae +10 | 200 | Skill | Medicae |
-| Navigation (Surface) | 200 | Skill | — |
-| Tech-Use +20 | 200 | Skill | Tech-Use +10 |
-| Trade (Explorator) | 200 | Skill | — |
+| [Chem-Use](../skills/chem-use-skill.md) | 200 | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) (Koronus Expanse) | 200 | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) (Machine Cult) +20 | 200 | Skill | Common Lore (Machine Cult) +10 |
+| [Common Lore](../skills/common-lore-skill.md) (Tech) +20 | 200 | Skill | Common Lore (Tech) +10 |
+| [Common Lore](../skills/common-lore-skill.md) (War) | 200 | Skill | — |
+| [Dodge](../skills/dodge-skill.md) +10 | 200 | Skill | Dodge |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Adeptus Mechanicus) +20 | 200 | Skill | Forbidden Lore (Adeptus Mechancicus) +10 |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Archeotech) +20 | 200 | Skill | Forbidden Lore (Archeotech) +10 |
+| [Medicae](../skills/medicae-skill.md) +10 | 200 | Skill | Medicae |
+| [Navigation](../skills/navigation-skill.md) (Surface) | 200 | Skill | — |
+| [Tech-Use](../skills/tech-use-skill.md) +20 | 200 | Skill | Tech-Use +10 |
+| [Trade](../skills/trade-skill.md) (Explorator) | 200 | Skill | — |
 | [Feedback Screech](../talents/feedback-screech.md) | 200 | Talent | Mechanicus Implants |
 | [Luminen Shock](../talents/luminen-shock.md) | 200 | Talent | Mechanicus Implants |
 | [Nerves of Steel](../talents/nerves-of-steel.md) | 200 | Talent | — |
@@ -147,16 +147,16 @@ Rank 4, 13,000–16,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Chem-Use +10 | 200 | Skill | Chem-Use |
-| Common Lore (Imperial Guard) | 200 | Skill | — |
-| Common Lore (Koronus Expanse) +10 | 200 | Skill | Common Lore (Koronus Expanse) |
-| Common Lore (War) +10 | 200 | Skill | Common Lore (War) |
-| Drive (Ground Vehicle) +10 | 200 | Skill | Drive (Ground Vehicle) |
-| Drive (Skimmer/Hover) | 200 | Skill | — |
-| Medicae +20 | 200 | Skill | Medicae +10 |
-| Scholastic Lore (Astromancy) +10 | 200 | Skill | Scholastic Lore (Astromancy) |
-| Scholastic Lore (Chymistry) | 200 | Skill | — |
-| Trade (Voidfarer) | 200 | Skill | — |
+| [Chem-Use](../skills/chem-use-skill.md) +10 | 200 | Skill | Chem-Use |
+| [Common Lore](../skills/common-lore-skill.md) (Imperial Guard) | 200 | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) (Koronus Expanse) +10 | 200 | Skill | Common Lore (Koronus Expanse) |
+| [Common Lore](../skills/common-lore-skill.md) (War) +10 | 200 | Skill | Common Lore (War) |
+| [Drive](../skills/drive-skill.md) (Ground Vehicle) +10 | 200 | Skill | Drive (Ground Vehicle) |
+| [Drive](../skills/drive-skill.md) (Skimmer/Hover) | 200 | Skill | — |
+| [Medicae](../skills/medicae-skill.md) +20 | 200 | Skill | Medicae +10 |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Astromancy) +10 | 200 | Skill | Scholastic Lore (Astromancy) |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Chymistry) | 200 | Skill | — |
+| [Trade](../skills/trade-skill.md) (Voidfarer) | 200 | Skill | — |
 | [Concealed Cavity](../talents/concealed-cavity.md) | 200 | Talent | — |
 | [Luminen Blast](../talents/luminen-blast.md) | 200 | Talent | Mechanicus Implants |
 | [Sound Constitution (x2)](../talents/sound-constitution.md) | 200 | Talent | — |
@@ -174,17 +174,17 @@ Rank 5, 17,000–20,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Chem-Use +20 | 200 | Skill | Chem-Use +10 |
-| Common Lore (Imperial Guard) +10 | 200 | Skill | Common Lore (Imperial Guard) |
-| Common Lore (Imperial Navy) | 200 | Skill | — |
-| Navigation (Surface) +10 | 200 | Skill | Navigation (Surface) |
-| Pilot (Flyers) | 200 | Skill | — |
-| Scholastic Lore (Astromancy) +20 | 200 | Skill | Scholastic Lore (Astromancy) +10 |
-| Scholastic Lore (Chymistry) +10 | 200 | Skill | Scholastic Lore (Chymistry) |
-| Scholastic Lore (Tactica Imperialis) | 200 | Skill | — |
-| Trade (Archaeologist) | 200 | Skill | — |
-| Trade (Explorator) +10 | 200 | Skill | Trade (Explorator) |
-| Trade (Voidfarer) +10 | 200 | Skill | Trade (Voidfarer) |
+| [Chem-Use](../skills/chem-use-skill.md) +20 | 200 | Skill | Chem-Use +10 |
+| [Common Lore](../skills/common-lore-skill.md) (Imperial Guard) +10 | 200 | Skill | Common Lore (Imperial Guard) |
+| [Common Lore](../skills/common-lore-skill.md) (Imperial Navy) | 200 | Skill | — |
+| [Navigation](../skills/navigation-skill.md) (Surface) +10 | 200 | Skill | Navigation (Surface) |
+| [Pilot](../skills/pilot-skill.md) (Flyers) | 200 | Skill | — |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Astromancy) +20 | 200 | Skill | Scholastic Lore (Astromancy) +10 |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Chymistry) +10 | 200 | Skill | Scholastic Lore (Chymistry) |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Tactica Imperialis) | 200 | Skill | — |
+| [Trade](../skills/trade-skill.md) (Archaeologist) | 200 | Skill | — |
+| [Trade](../skills/trade-skill.md) (Explorator) +10 | 200 | Skill | Trade (Explorator) |
+| [Trade](../skills/trade-skill.md) (Voidfarer) +10 | 200 | Skill | Trade (Voidfarer) |
 | [Electrical Succour](../talents/electrical-succour.md) | 200 | Talent | Mechanicus Implants |
 | [Rapid Reload](../talents/rapid-reload.md) | 200 | Talent | — |
 | [Sound Constitution (x2)](../talents/sound-constitution.md) | 200 | Talent | — |
@@ -201,17 +201,17 @@ Rank 6, 21,000–24,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Common Lore (Imperial Guard) +20 | 200 | Skill | Common Lore (Imperial Guard) +10 |
-| Common Lore (Imperial Navy) +10 | 200 | Skill | Common Lore (Imperial Navy) |
-| Navigation (Surface) +20 | 200 | Skill | Navigation (Surface) +10 |
-| Pilot (Flyers) +10 | 200 | Skill | Pilot (Flyers) |
-| Pilot (Space Craft) | 200 | Skill | — |
-| Scholastic Lore (Chymistry) +20 | 200 | Skill | Scholastic Lore (Chymistry) +10 |
-| Scholastic Lore (Tactica Imperialis) +10 | 200 | Skill | Scholastic Lore (Tactica Imperialis) |
-| Trade (Archaeologist) +10 | 200 | Skill | Trade (Archaeologist) |
-| Trade (Explorator) +20 | 200 | Skill | Trade (Explorator) +10 |
-| Trade (Shipwright) | 200 | Skill | — |
-| Trade (Voidfarer) +20 | 200 | Skill | Trade (Voidfarer) +10 |
+| [Common Lore](../skills/common-lore-skill.md) (Imperial Guard) +20 | 200 | Skill | Common Lore (Imperial Guard) +10 |
+| [Common Lore](../skills/common-lore-skill.md) (Imperial Navy) +10 | 200 | Skill | Common Lore (Imperial Navy) |
+| [Navigation](../skills/navigation-skill.md) (Surface) +20 | 200 | Skill | Navigation (Surface) +10 |
+| [Pilot](../skills/pilot-skill.md) (Flyers) +10 | 200 | Skill | Pilot (Flyers) |
+| [Pilot](../skills/pilot-skill.md) (Space Craft) | 200 | Skill | — |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Chymistry) +20 | 200 | Skill | Scholastic Lore (Chymistry) +10 |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Tactica Imperialis) +10 | 200 | Skill | Scholastic Lore (Tactica Imperialis) |
+| [Trade](../skills/trade-skill.md) (Archaeologist) +10 | 200 | Skill | Trade (Archaeologist) |
+| [Trade](../skills/trade-skill.md) (Explorator) +20 | 200 | Skill | Trade (Explorator) +10 |
+| [Trade](../skills/trade-skill.md) (Shipwright) | 200 | Skill | — |
+| [Trade](../skills/trade-skill.md) (Voidfarer) +20 | 200 | Skill | Trade (Voidfarer) +10 |
 | [Counter Attack](../talents/counter-attack.md) | 200 | Talent | WS 40 |
 | [Iron Jaw](../talents/iron-jaw.md) | 200 | Talent | T 40 |
 | [Sound Constitution](../talents/sound-constitution.md) | 200 | Talent | — |
@@ -228,15 +228,15 @@ Rank 7, 25,000–29,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Awareness +20 | 200 | Skill | Awareness +10 |
-| Command | 200 | Skill | — |
-| Common Lore (Rogue Traders) | 200 | Skill | — |
-| Dodge +20 | 200 | Skill | Dodge +10 |
-| Drive (Walker) | 200 | Skill | — |
-| Evaluate | 200 | Skill | — |
-| Intimidate | 200 | Skill | — |
-| Navigation (Stellar) | 200 | Skill | — |
-| Scholastic Lore (Numerology) | 200 | Skill | — |
+| [Awareness](../skills/awareness-skill.md) +20 | 200 | Skill | Awareness +10 |
+| [Command](../skills/command-skill.md) | 200 | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) (Rogue Traders) | 200 | Skill | — |
+| [Dodge](../skills/dodge-skill.md) +20 | 200 | Skill | Dodge +10 |
+| [Drive](../skills/drive-skill.md) (Walker) | 200 | Skill | — |
+| [Evaluate](../skills/evaluate-skill.md) | 200 | Skill | — |
+| [Intimidate](../skills/intimidate-skill.md) | 200 | Skill | — |
+| [Navigation](../skills/navigation-skill.md) (Stellar) | 200 | Skill | — |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Numerology) | 200 | Skill | — |
 | [Ambidextrous](../talents/ambidextrous.md) | 200 | Talent | Ag 30 |
 | [Crushing Blow](../talents/crushing-blow.md) | 200 | Talent | S 40 |
 | [Good Reputation (Adeptus Mechanicus)](../talents/good-reputation.md) | 200 | Talent | Fel 50, Peer (Adeptus Mechanicus) |
@@ -255,13 +255,13 @@ Rank 8, 30,000–34,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Command +10 | 200 | Skill | Command |
-| Common Lore (Rogue Traders) +10 | 200 | Skill | Common Lore (Rogue Traders) |
-| Drive (Walker) +10 | 200 | Skill | Drive (Walker) |
-| Evaluate +10 | 200 | Skill | Evaluate |
-| Intimidate +10 | 200 | Skill | Intimidate |
-| Navigation (Stellar) +10 | 200 | Skill | Navigation (Stellar) |
-| Scholastic Lore (Numerology) +10 | 200 | Skill | Scholastic Lore (Numerology) |
+| [Command](../skills/command-skill.md) +10 | 200 | Skill | Command |
+| [Common Lore](../skills/common-lore-skill.md) (Rogue Traders) +10 | 200 | Skill | Common Lore (Rogue Traders) |
+| [Drive](../skills/drive-skill.md) (Walker) +10 | 200 | Skill | Drive (Walker) |
+| [Evaluate](../skills/evaluate-skill.md) +10 | 200 | Skill | Evaluate |
+| [Intimidate](../skills/intimidate-skill.md) +10 | 200 | Skill | Intimidate |
+| [Navigation](../skills/navigation-skill.md) (Stellar) +10 | 200 | Skill | Navigation (Stellar) |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Numerology) +10 | 200 | Skill | Scholastic Lore (Numerology) |
 | Heightened Senses (Choose One) | 200 | Skill | — |
 | [Iron Discipline](../talents/iron-discipline.md) | 200 | Talent | WP 30, Command |
 | [Sound Constitution (x2)](../talents/sound-constitution.md) | 200 | Talent | — |

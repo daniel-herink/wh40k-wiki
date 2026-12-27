@@ -3,7 +3,7 @@ title: "Redemptionist (DH1)"
 slug: redemptionist-dh1
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh1]
 tags: [alternate-rank, line-dh1]
 sources:
@@ -47,8 +47,8 @@ The Drusus Shrine World (also known as Sentinel) is home to a sect of Redemption
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Awareness | 100 | Skill | — |
-| Intimidate | 100 | Skill | — |
+| [Awareness](../skills/awareness-skill.md) | 100 | Skill | — |
+| [Intimidate](../skills/intimidate-skill.md) | 100 | Skill | — |
 | [Basic Weapon Training (Primitive)](../talents/basic-weapon-training.md) | 100 | Talent | — |
 | [Basic Weapon Training (Flame)](../talents/basic-weapon-training.md) | 100 | Talent | — |
 | [Melee Weapon Training (Chain)](../talents/melee-weapon-training.md) | 100 | Talent | — |
@@ -57,8 +57,8 @@ The Drusus Shrine World (also known as Sentinel) is home to a sect of Redemption
 | [Frenzy](../talents/frenzy.md) | 100 | Talent | — |
 | [Hatred (Any, Pick One)](../talents/hatred.md) | 100 | Talent | — |
 | [Sound Constitution](../talents/sound-constitution.md) | 100 | Talent | — |
-| Dodge | 200 | Skill | — |
-| Scrutiny | 200 | Skill | — |
+| [Dodge](../skills/dodge-skill.md) | 200 | Skill | — |
+| [Scrutiny](../skills/scrutiny-skill.md) | 200 | Skill | — |
 | Pure Faith | 200 | Skill | — |
 | [Chain Weapon Expert](../talents/chain-weapon-expert.md) | 300 | Talent | Melee Weapon Training (Chain) |
 | [Flame Weapon Expert](../talents/flame-weapon-expert.md) | 300 | Talent | Basic Weapon Training (Flame) |

@@ -3,7 +3,7 @@ title: "Tainted Psyker (DH1)"
 slug: tainted-psyker-dh1
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh1]
 tags: [alternate-rank, line-dh1]
 sources:
@@ -43,14 +43,14 @@ Careers: [Imperial Psyker](../careers/imperial-psyker-dh1.md).
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Forbidden Lore (Warp) | 100 | Skill | — |
-| Forbidden Lore (Warp) +10 | 200 | Skill | Forbidden Lore (Warp) |
-| Forbidden Lore (Daemonology) | 100 | Skill | — |
-| Forbidden Lore (Daemonology) +10 | 200 | Skill | Forbidden Lore |
-| Forbidden Lore (Psykers) | 100 | Skill | — |
-| Forbidden Lore (Psykers) +10 | 200 | Skill | Forbidden Lore (Warp) |
-| Scholastic Lore (Occult) | 100 | Skill | — |
-| Scholastic Lore (Occult) +10 | 200 | Skill | Forbidden Lore (Occult) |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Warp) | 100 | Skill | — |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Warp) +10 | 200 | Skill | Forbidden Lore (Warp) |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Daemonology) | 100 | Skill | — |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Daemonology) +10 | 200 | Skill | Forbidden Lore |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Psykers) | 100 | Skill | — |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Psykers) +10 | 200 | Skill | Forbidden Lore (Warp) |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Occult) | 100 | Skill | — |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Occult) +10 | 200 | Skill | Forbidden Lore (Occult) |
 | [Psychic Spite](../talents/psychic-spite.md) | 200 | Talent | Psy Rating 4, Corpus Conversion. |
 | [Psychic Vampire](../talents/psychic-vampire.md) | 200 | Talent | Corruption 1+, one or more Psychic Powers that can be used to directly |
 | [Psychic Power](../talents/psychic-power.md) | 200 | Talent | — |

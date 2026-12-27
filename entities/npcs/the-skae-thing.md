@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 37
 
-**Skills:** Awareness (Per), Charm (Fel), Command (Fel), Deceive (Fel) +10, Dodge (Ag), Forbidden Lore (Warp) (Int), Psyniscience (Per), Scholastic Lore (any as needed) (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Charm](../skills/charm-skill.md) (Fel), [Command](../skills/command-skill.md) (Fel), [Deceive](../skills/deceive-skill.md) (Fel) +10, [Dodge](../skills/dodge-skill.md) (Ag), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Warp) (Int), [Psyniscience](../skills/psyniscience-skill.md) (Per), [Scholastic Lore](../skills/scholastic-lore-skill.md) (any as needed) (Int)
 
 **Talents:** [Hard Target](../talents/hard-target.md), [Lightning Reflexes](../talents/lightning-reflexes.md), [Sprint](../talents/sprint.md), [Swift Attack](../talents/swift-attack.md)
 

@@ -25,7 +25,7 @@ sources:
 
 **Wounds:** 12
 
-**Skills:** Climb (S), Intimidate (S), Survival (Int), Trade (labourer or scavenger) (Int)
+**Skills:** [Climb](../skills/climb-skill.md) (S), [Intimidate](../skills/intimidate-skill.md) (S), [Survival](../skills/survival-skill.md) (Int), [Trade](../skills/trade-skill.md) (labourer or scavenger) (Int)
 
 **Talents:** [Basic Weapon Training](../talents/basic-weapon-training.md) (Primitive), [Frenzy](../talents/frenzy.md), [Jaded](../talents/jaded.md), [Resistance](../talents/resistance.md) (Poisons)
 

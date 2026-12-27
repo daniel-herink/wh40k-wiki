@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 29
 
-**Skills:** Awareness (Per), Deceive (Fel) +20, Forbidden Lore (Cults, Daemonology, the Warp) (Int) +20, Intimidate (S) +20, Literacy (Int), Logic (Int) +20, Scrutiny (Per) +10, Speak Language (High Gothic, Low Gothic, Secret Tongue (Razored Wing)) (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Deceive](../skills/deceive-skill.md) (Fel) +20, [Forbidden Lore](../skills/forbidden-lore-skill.md) (Cults, Daemonology, the Warp) (Int) +20, [Intimidate](../skills/intimidate-skill.md) (S) +20, [Literacy](../skills/literacy-skill.md) (Int), [Logic](../skills/logic-skill.md) (Int) +20, [Scrutiny](../skills/scrutiny-skill.md) (Per) +10, [Speak Language](../skills/speak-language-skill.md) (High Gothic, Low Gothic, [Secret Tongue](../skills/secret-tongue-skill.md) (Razored Wing)) (Int)
 
 **Talents:** [Swift Attack](../talents/swift-attack.md), [Psy Rating](../talents/psy-rating.md) 4
 

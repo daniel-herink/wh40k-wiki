@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 1
 
-**Skills:** Awareness (Per) +20, Concealment (Ag) +10, Dodge (Ag), Psyniscience (Per)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +20, [Concealment](../skills/concealment-skill.md) (Ag) +10, [Dodge](../skills/dodge-skill.md) (Ag), [Psyniscience](../skills/psyniscience-skill.md) (Per)
 
 **Talents:** [Heightened Senses](../talents/heightened-senses.md) (Sight), [Natural Weapons](../traits/natural-weapons.md) (Razor beak and talons), [Swift Attack](../talents/swift-attack.md)
 

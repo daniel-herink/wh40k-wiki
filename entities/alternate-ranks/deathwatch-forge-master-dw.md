@@ -3,7 +3,7 @@ title: "Deathwatch Forge Master (DW)"
 slug: deathwatch-forge-master-dw
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dw]
 tags: [advanced-speciality, line-dw]
 sources:
@@ -59,9 +59,9 @@ The Battle-Brother is adept at manufacturing weapons, armour and countless other
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Trade (Forge Master) † | 400 | Skill | — |
-| Trade (Forge Master) +10† | 400 | Skill | Trade (Forge Master) |
-| Trade (Forge Master) +20† | 400 | Skill | Trade (Forge Master) +10 |
+| [Trade](../skills/trade-skill.md) (Forge Master) † | 400 | Skill | — |
+| [Trade](../skills/trade-skill.md) (Forge Master) +10† | 400 | Skill | Trade (Forge Master) |
+| [Trade](../skills/trade-skill.md) (Forge Master) +20† | 400 | Skill | Trade (Forge Master) +10 |
 | [Armour-Monger](../talents/armour-monger.md) | 500 | Talent | Techmarine |
 | [Electrical Succour](../talents/electrical-succour.md) | 1000 | Talent | Techmarine |
 | [Energy Cache](../talents/energy-cache.md) | 1200 | Talent | Techmarine |

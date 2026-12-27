@@ -3,7 +3,7 @@ title: "Imperial Navy (DH2)"
 slug: imperial-navy-dh2
 type: dh2-background
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dh2]
 tags: [background, line-dh2]
 sources:
@@ -19,7 +19,7 @@ Carrying the Emperor’s Divine Will across the stars; they are the officers, pi
 
 ## Rules
 
-**Starting Skills:** Athletics, Command or Intimidate, Common Lore (Imperial Navy), Navigate (Stellar), Operate (Aeronautica or Voidship)
+**Starting Skills:** [Athletics](../skills/athletics-skill.md), [Command](../skills/command-skill.md) or [Intimidate](../skills/intimidate-skill.md), [Common Lore](../skills/common-lore-skill.md) (Imperial Navy), [Navigate](../skills/navigate-skill.md) (Stellar), [Operate](../skills/operate-skill.md) (Aeronautica or Voidship)
 
 **Starting Talents:** [Weapon Training](../talents/weapon-training.md) (Chain or Shock, Solid Projectile)
 

@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 16
 
-**Skills:** Concealment (Ag) +20, Silent Move (Ag) +20
+**Skills:** [Concealment](../skills/concealment-skill.md) (Ag) +20, [Silent Move](../skills/silent-move-skill.md) (Ag) +20
 
 **Talents:** [Berserk Charge](../talents/berserk-charge.md)
 

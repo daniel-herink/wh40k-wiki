@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 4
 
-**Skills:** Awareness (Per)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per)
 
 **Traits:** [Bestial](../traits/bestial.md), [Dark Sight](../traits/dark-sight.md), [Toxic](../traits/toxic.md), [Size](../traits/size.md) (Varies), [Strange Physiology](../traits/strange-physiology.md), [Swarm](../traits/swarm.md) (see Swarm (Trait))
 

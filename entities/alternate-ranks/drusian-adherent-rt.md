@@ -3,7 +3,7 @@ title: "Drusian Adherent (RT)"
 slug: drusian-adherent-rt
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [rt]
 tags: [alternate-rank, line-rt]
 sources:
@@ -39,7 +39,7 @@ For men of faith, becoming a Drusian Adherent is a simple matter. One need only 
 
 ## Scholastic lore (drusian chronicles)
 
-Adherents are expected to study the life and times of Saint Drusus that they might better model their lives upon his own. A successful Scholastic Lore (Drusian Chronicles) Test allows the Explorer to recall specific information about Saint Drusus, his role in the Angevin Crusade, miraculous deeds, his process of beatification, and sundry apocryphal tales espoused by the Drusian movement. This skill also confers knowledge of countless Ecclesiarchal prayers and rituals that invoke or even simply mention the Saint.
+Adherents are expected to study the life and times of Saint Drusus that they might better model their lives upon his own. A successful [Scholastic Lore](../skills/scholastic-lore-skill.md) (Drusian Chronicles) Test allows the Explorer to recall specific information about Saint Drusus, his role in the Angevin Crusade, miraculous deeds, his process of beatification, and sundry apocryphal tales espoused by the Drusian movement. This skill also confers knowledge of countless Ecclesiarchal prayers and rituals that invoke or even simply mention the Saint.
 
 Adherents of a pragmatic nature typically answer that their Saint was forced to end the crusade prematurely by order of the High Lords of Terra, making the cessation a political necessity. Others posit that Saint Drusus intentionally left worlds unconquered so that future generations could be tested in the crucible of war. A third explanation claims that the declaration of the end of the Angevin Crusade was meant to be temporary, Drusus intending to resume his conquest after consolidating his gains in the Calyx Expanse, and that the Saint’s death prevented a glorious return to the field of battle.
 
@@ -53,15 +53,15 @@ Adherent of high standing there is a charlatan eager to exploit the faithful for
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Common Lore (Imperial Creed) | 100 | Skill | — |
-| Scholastic Lore (Drusian Chronicles) | 100 | Skill | — |
-| Intimidate | 200 | Skill | — |
-| Literacy | 200 | Skill | — |
-| Scholastic Lore (Drusian Chronicles) +10 | 200 | Skill | Scholastic Lore (Drusian Chronicles) |
-| Scholastic Lore (Drusian Chronicles) +20 | 200 | Skill | Scholastic Lore (Drusian Chronicles) +10 |
-| Secret Tongue (Military) | 200 | Skill | — |
-| Survival | 300 | Skill | — |
-| Scholastic Lore (Imperial Creed) | 300 | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) (Imperial Creed) | 100 | Skill | — |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Drusian Chronicles) | 100 | Skill | — |
+| [Intimidate](../skills/intimidate-skill.md) | 200 | Skill | — |
+| [Literacy](../skills/literacy-skill.md) | 200 | Skill | — |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Drusian Chronicles) +10 | 200 | Skill | Scholastic Lore (Drusian Chronicles) |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Drusian Chronicles) +20 | 200 | Skill | Scholastic Lore (Drusian Chronicles) +10 |
+| [Secret Tongue](../skills/secret-tongue-skill.md) (Military) | 200 | Skill | — |
+| [Survival](../skills/survival-skill.md) | 300 | Skill | — |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Imperial Creed) | 300 | Skill | — |
 | [Peer (Ecclesiarchy)](../talents/peer.md) | 100 | Talent | — |
 | [Basic Weapon Training (Flame)](../talents/basic-weapon-training.md) | 200 | Talent | — |
 | [Hatred (choose one xenos race) (x3)](../talents/hatred.md) | 200 | Talent | — |

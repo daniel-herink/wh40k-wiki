@@ -3,7 +3,7 @@ title: "Penitent"
 slug: penitent
 type: home-world
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [ow]
 tags: [home-world, line-ow]
 sources:
@@ -24,7 +24,7 @@ sources:
 
 **Characteristic Modifiers:** +3 to any two of the following Characteristics—Fellowship, Toughness, Willpower.
 
-**Skills:** All penitent characters start with Common Lore (Ecclesiarchy), Common Lore (Imperial Creed), Intimidate, and Linguistics (Low Gothic).
+**Skills:** All penitent characters start with [Common Lore](../skills/common-lore-skill.md) (Ecclesiarchy), [Common Lore](../skills/common-lore-skill.md) (Imperial Creed), [Intimidate](../skills/intimidate-skill.md), and [Linguistics](../skills/linguistics-skill.md) (Low Gothic).
 
 **Starting Wounds:** Penitent characters increase their starting Wounds by +2.
 
@@ -40,7 +40,7 @@ So driven to martyrdom are the penitent, that it can drive them to take unnecess
 
 #### Untempered Zeal
 
-The pious spirit of the penitent is almost unmatched in its ferocity, and while their faith is closer to the violent ardour of the fanatic than the divine clarity of the Adepta Sororitas, it is nonetheless inspiring to behold. Penitent characters may re-roll any failed Charm Test to inspire religious fervour or righteous hatred in others.
+The pious spirit of the penitent is almost unmatched in its ferocity, and while their faith is closer to the violent ardour of the fanatic than the divine clarity of the Adepta Sororitas, it is nonetheless inspiring to behold. Penitent characters may re-roll any failed [Charm](../skills/charm-skill.md) Test to inspire religious fervour or righteous hatred in others.
 
 ### Life and background
 

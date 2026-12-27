@@ -26,7 +26,7 @@ sources:
 
 **Wounds:** 23
 
-**Skills:** Awareness (Per), Blather (Fel), Carouse (T), Ciphers (Occult) (Int), Command (Fel), Common Lore (Imperial Creed, Imperium) (Int), Deceive (Fel) +10, Forbidden Lore (Cults, Daemonology) (Int) +10, Intimidate (S) +10, Invocation (WP) +10, Psyniscience (Per), Secret Tongue (Crowfather) (Int), Speak Language (Low Gothic) (Int), Trade (Skinner, Seer) (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Blather](../skills/blather-skill.md) (Fel), [Carouse](../skills/carouse-skill.md) (T), [Ciphers](../skills/ciphers-skill.md) (Occult) (Int), [Command](../skills/command-skill.md) (Fel), [Common Lore](../skills/common-lore-skill.md) (Imperial Creed, Imperium) (Int), [Deceive](../skills/deceive-skill.md) (Fel) +10, [Forbidden Lore](../skills/forbidden-lore-skill.md) (Cults, Daemonology) (Int) +10, [Intimidate](../skills/intimidate-skill.md) (S) +10, [Invocation](../skills/invocation-skill.md) (WP) +10, [Psyniscience](../skills/psyniscience-skill.md) (Per), [Secret Tongue](../skills/secret-tongue-skill.md) (Crowfather) (Int), [Speak Language](../skills/speak-language-skill.md) (Low Gothic) (Int), [Trade](../skills/trade-skill.md) (Skinner, Seer) (Int)
 
 **Talents:** [Melee Weapon Training](../talents/melee-weapon-training.md) (Primitive), [Pistol Training](../talents/pistol-training.md) (SP), [Resistance](../talents/resistance.md) (Disease, Poisons, Psychic), Sorcery (effective Psy Rating 2), [Strong Minded](../talents/strong-minded.md), [Unshakeable Faith](../talents/unshakeable-faith.md)
 

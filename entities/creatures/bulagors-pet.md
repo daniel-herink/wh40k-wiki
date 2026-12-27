@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 20
 
-**Skills:** Awareness (Per), Swim (S)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Swim](../skills/swim-skill.md) (S)
 
 **Traits:** [Dark Sight](../traits/dark-sight.md), [Natural Armour](../traits/natural-armour.md) (2), [Natural Weapons](../traits/natural-weapons.md) (Teeth), [Size](../traits/size.md) (Hulking), [Sturdy](../traits/sturdy.md), [Unnatural Speed](../traits/unnatural-speed.md) (x2)
 

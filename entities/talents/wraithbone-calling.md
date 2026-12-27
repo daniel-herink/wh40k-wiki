@@ -3,7 +3,7 @@ title: "Wraithbone Calling"
 slug: wraithbone-calling
 type: talent
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt]
 tags: [talent, line-rt, fan-made]
 authority: fan
@@ -23,6 +23,6 @@ sources:
 
 ## Rules text
 
-This talent allows the Bonesinger to call forth Wraithbone from the Warp, then shape it into the various arms and armaments utilized by the Eldar. An appropriate Trade skill test is still required, and the appropriate amount of time must be taken as per the crafting rules.
+This talent allows the Bonesinger to call forth Wraithbone from the Warp, then shape it into the various arms and armaments utilized by the Eldar. An appropriate [Trade](../skills/trade-skill.md) skill test is still required, and the appropriate amount of time must be taken as per the crafting rules.
 
 _Source: RT Eldar Character Guide, p. 83 (fan)_

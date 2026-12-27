@@ -21,7 +21,7 @@ Only War [regiment](regiments.md). The rules are those of the Cyprian 5th Light 
 
 **Characteristic Modifiers:** +2 Ballistic Skill, +10 Perception, +5 Fellowship, +8 Agility, –5 Strength, –13 Toughness, and an additional +3 Perception, Fellowship, or Agility
 
-**Starting Skills:** Awareness or Stealth, Deceive, Linguistics (Low Gothic), Navigate (Surface), and Trade (Cook)
+**Starting Skills:** [Awareness](../skills/awareness-skill.md) or [Stealth](../skills/stealth-skill.md), [Deceive](../skills/deceive-skill.md), [Linguistics](../skills/linguistics-skill.md) (Low Gothic), [Navigate](../skills/navigate-skill.md) (Surface), and [Trade](../skills/trade-skill.md) (Cook)
 
 **Starting Talents:** [Deadeye Shot](../talents/deadeye-shot.md), [Foresight](../talents/foresight.md), [Heightened Senses](../talents/heightened-senses.md) (Sight, Smell, Taste), [Sprint](../talents/sprint.md)
 

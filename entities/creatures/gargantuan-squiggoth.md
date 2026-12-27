@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 20
 
-**Skills:** Athletics (S), Awareness (Per)
+**Skills:** [Athletics](../skills/athletics-skill.md) (S), [Awareness](../skills/awareness-skill.md) (Per)
 
 **Talents:** [Berserk Charge](../talents/berserk-charge.md), [Crushing Blow](../talents/crushing-blow.md), [Hardy](../talents/hardy.md), [True Grit](../talents/true-grit.md)
 

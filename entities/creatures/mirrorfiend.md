@@ -30,7 +30,7 @@ sources:
 
 **Crew:** Daemonic Essence.
 
-**Skills:** Awareness (Per) +20, Dodge (Ag), Invocation (WP) +20, Psyniscience (WP) +20
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +20, [Dodge](../skills/dodge-skill.md) (Ag), [Invocation](../skills/invocation-skill.md) (WP) +20, [Psyniscience](../skills/psyniscience-skill.md) (WP) +20
 
 **Talents:** [Ambidextrous](../talents/ambidextrous.md), [Independent Targeting](../talents/independent-targeting.md), [Two Weapon Wielder](../talents/two-weapon-wielder.md) (Melee & Ranged)
 

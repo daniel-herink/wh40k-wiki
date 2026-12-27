@@ -33,7 +33,7 @@ sources:
 | Armour | — | 4 | 4 | 4 | 4 | 4 |
 | Total defence | 3 | 7 | 7 | 7 | 7 | 7 |
 
-**Skills:** Awareness (Per), Charm (Fel) +20, Command (Fel), Common Lore (Askellon Sector, Imperium) (Int) +10, Deceive (Fel) +10, Linguistics (High Gothic) (Int), Parry (WS) +10
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Charm](../skills/charm-skill.md) (Fel) +20, [Command](../skills/command-skill.md) (Fel), [Common Lore](../skills/common-lore-skill.md) (Askellon Sector, Imperium) (Int) +10, [Deceive](../skills/deceive-skill.md) (Fel) +10, [Linguistics](../skills/linguistics-skill.md) (High Gothic) (Int), [Parry](../skills/parry-skill.md) (WS) +10
 
 **Talents:** [Halo of Command](../talents/halo-of-command.md), [Peer](../talents/peer.md) (Imperial Nobility)
 

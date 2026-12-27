@@ -36,7 +36,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Wounds:** 12
 
-**Skills:** Awareness (Per), Climb (S), Common Lore (Imperium, War) (Int), Concealment (Ag), Drive (Land, Walker) (Ag), Search (Per), Silent Move (Ag)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Climb](../skills/climb-skill.md) (S), [Common Lore](../skills/common-lore-skill.md) (Imperium, War) (Int), [Concealment](../skills/concealment-skill.md) (Ag), [Drive](../skills/drive-skill.md) (Land, Walker) (Ag), [Search](../skills/search-skill.md) (Per), [Silent Move](../skills/silent-move-skill.md) (Ag)
 
 **Talents:** [Basic Weapon Training](../talents/basic-weapon-training.md) (Universal), [Heavy Weapon Training](../talents/heavy-weapon-training.md) (SP, Launcher, Las), [Melee Weapon Training](../talents/melee-weapon-training.md) (Chain, Primitive), [Pistol Training](../talents/pistol-training.md) (Universal), [Resistance](../talents/resistance.md) (Fear)
 
@@ -72,7 +72,7 @@ _Source: RT Lure of the Expanse, p. 130_
 
 **Wounds:** 12
 
-**Skills:** Awareness (Per), Climb (S), Common Lore (Imperium, War) (Int), Concealment (Ag), Common Lore (War) +10, Drive (Land, Walker) (Ag), Dodge (Ag), Search (Per), Silent Move (Ag)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Climb](../skills/climb-skill.md) (S), [Common Lore](../skills/common-lore-skill.md) (Imperium, War) (Int), [Concealment](../skills/concealment-skill.md) (Ag), [Common Lore](../skills/common-lore-skill.md) (War) +10, [Drive](../skills/drive-skill.md) (Land, Walker) (Ag), [Dodge](../skills/dodge-skill.md) (Ag), [Search](../skills/search-skill.md) (Per), [Silent Move](../skills/silent-move-skill.md) (Ag)
 
 **Talents:** [Basic Weapon Training](../talents/basic-weapon-training.md) (Flame, Universal), [Heavy Weapon Training](../talents/heavy-weapon-training.md) (SP, Launcher, Las), [Melee Weapon Training](../talents/melee-weapon-training.md) (Primitive, Universal), [Nerves of Steel](../talents/nerves-of-steel.md), [Pistol Training](../talents/pistol-training.md) (Universal), [Resistance](../talents/resistance.md) (Fear)
 

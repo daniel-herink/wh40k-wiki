@@ -3,7 +3,7 @@ title: "House Operative (RT)"
 slug: house-operative-rt
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [rt]
 tags: [alternate-rank, line-rt]
 sources:
@@ -37,27 +37,27 @@ Talents and traits introduced here: [Operative Conditioning](../talents/operativ
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Awareness | 200 | Skill | — |
-| Awareness +10 | 200 | Skill | Awareness |
-| Ciphers (Nobilite Encoding) | 200 | Skill | — |
-| Ciphers (Rogue Trader) | 200 | Skill | — |
-| Common Lore (Navis Nobilite) | 200 | Skill | — |
-| Common Lore (Rogue Trader) | 200 | Skill | — |
-| Deceive | 200 | Skill | — |
-| Inquiry | 200 | Skill | — |
-| Interrogation | 200 | Skill | — |
-| Interrogation +10 | 200 | Skill | Interrogation |
-| Literacy | 200 | Skill | — |
-| Scrutiny | 200 | Skill | — |
-| Secret Tongue (Navis Nobilite) | 200 | Skill | — |
-| Security | 200 | Skill | — |
-| Shadowing | 200 | Skill | — |
-| Deceive +10 | 300 | Skill | Deceive |
-| Inquiry +10 | 300 | Skill | Inquiry |
-| Scrutiny +10 | 300 | Skill | Scrutiny |
-| Security +10 | 300 | Skill | Security |
-| Shadowing +10 | 300 | Skill | Shadowing |
-| Deceive +20 | 500 | Skill | Deceive +10 |
+| [Awareness](../skills/awareness-skill.md) | 200 | Skill | — |
+| [Awareness](../skills/awareness-skill.md) +10 | 200 | Skill | Awareness |
+| [Ciphers](../skills/ciphers-skill.md) (Nobilite Encoding) | 200 | Skill | — |
+| [Ciphers](../skills/ciphers-skill.md) (Rogue Trader) | 200 | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) (Navis Nobilite) | 200 | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) (Rogue Trader) | 200 | Skill | — |
+| [Deceive](../skills/deceive-skill.md) | 200 | Skill | — |
+| [Inquiry](../skills/inquiry-skill.md) | 200 | Skill | — |
+| [Interrogation](../skills/interrogation-skill.md) | 200 | Skill | — |
+| [Interrogation](../skills/interrogation-skill.md) +10 | 200 | Skill | Interrogation |
+| [Literacy](../skills/literacy-skill.md) | 200 | Skill | — |
+| [Scrutiny](../skills/scrutiny-skill.md) | 200 | Skill | — |
+| [Secret Tongue](../skills/secret-tongue-skill.md) (Navis Nobilite) | 200 | Skill | — |
+| [Security](../skills/security-skill.md) | 200 | Skill | — |
+| [Shadowing](../skills/shadowing-skill.md) | 200 | Skill | — |
+| [Deceive](../skills/deceive-skill.md) +10 | 300 | Skill | Deceive |
+| [Inquiry](../skills/inquiry-skill.md) +10 | 300 | Skill | Inquiry |
+| [Scrutiny](../skills/scrutiny-skill.md) +10 | 300 | Skill | Scrutiny |
+| [Security](../skills/security-skill.md) +10 | 300 | Skill | Security |
+| [Shadowing](../skills/shadowing-skill.md) +10 | 300 | Skill | Shadowing |
+| [Deceive](../skills/deceive-skill.md) +20 | 500 | Skill | Deceive +10 |
 | [Foresight](../talents/foresight.md) | 500 | Talent | Int 30 |
 | [Mimic](../talents/mimic.md) | 500 | Talent | — |
 | [Total Recall](../talents/total-recall.md) | 500 | Talent | Int 30 |

@@ -30,7 +30,7 @@ sources:
 
 **Armour:** 3 on all locations, total defence 7
 
-**Skills:** Athletics (S), Dodge (Ag), Intimidate (S) (+10), Operate (Void) (Ag), Tech-Use (Int) +10
+**Skills:** [Athletics](../skills/athletics-skill.md) (S), [Dodge](../skills/dodge-skill.md) (Ag), [Intimidate](../skills/intimidate-skill.md) (S) (+10), [Operate](../skills/operate-skill.md) (Void) (Ag), [Tech-Use](../skills/tech-use-skill.md) (Int) +10
 
 **Talents:** [Rapid Reload](../talents/rapid-reload.md), [Takedown](../talents/takedown.md)
 

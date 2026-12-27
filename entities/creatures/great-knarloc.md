@@ -40,7 +40,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Wounds:** 120
 
-**Skills:** Awareness (Per)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per)
 
 **Traits:** [Fieldcraft](../traits/fieldcraft-trait.md), [Unnatural Strength](../traits/unnatural-characteristic.md) x3, [Unnatural Toughness](../traits/unnatural-characteristic.md) (x2), [Size](../traits/size.md) (Enormous), [Stampede](../traits/stampede.md)
 
@@ -92,7 +92,7 @@ _Source: DW Mark of the Xenos, p. 27–28_
 
 **Armour:** None
 
-**Skills:** Awareness (Per)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per)
 
 **Traits:** [Fieldcraft](../traits/fieldcraft-trait.md), Irascible, [Size](../traits/size.md) (Enormous), [Stampede](../traits/stampede.md), [Unnatural Strength](../traits/unnatural-characteristic.md) (x3), [Unnatural Toughness](../traits/unnatural-characteristic.md) (x2)
 
@@ -128,7 +128,7 @@ _Source: DW Rising Tempest, p. 124_
 
 **Total TB:** 8
 
-**Skills:** Athletics (S) +30, Awareness (Per)
+**Skills:** [Athletics](../skills/athletics-skill.md) (S) +30, [Awareness](../skills/awareness-skill.md) (Per)
 
 **Talents:** [Frenzy](../talents/frenzy.md), [Thunder Charge](../talents/thunder-charge.md)
 

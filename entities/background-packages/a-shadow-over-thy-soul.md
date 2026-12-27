@@ -3,7 +3,7 @@ title: "A Shadow Over Thy Soul"
 slug: a-shadow-over-thy-soul
 type: background-package
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dh1]
 tags: [background-package, line-dh1]
 sources:
@@ -21,7 +21,7 @@ Dark Heresy [background package](background-packages.md), chosen at character cr
 
 ## Effects
 
-**Skills:** You start the game with Forbidden Lore (Daemonology) (Int).
+**Skills:** You start the game with [Forbidden Lore](../skills/forbidden-lore-skill.md) (Daemonology) (Int).
 
 **Talents:** You gain the [Dark Soul](../talents/dark-soul.md) talent.
 

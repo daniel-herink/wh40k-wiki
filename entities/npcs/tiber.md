@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 15
 
-**Skills:** Awareness (Per), Carouse (T), Common Lore (Underworld) (Int) +20, Common Lore (Imperium) (Int), Command (Fel) +10, Deceive (Fel), Intimidate (S) +20, Secret Tongue (Undertow) (Int) +20, Speak Language (Low Gothic) (Int), Trade (Tanner) (S)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Carouse](../skills/carouse-skill.md) (T), [Common Lore](../skills/common-lore-skill.md) (Underworld) (Int) +20, [Common Lore](../skills/common-lore-skill.md) (Imperium) (Int), [Command](../skills/command-skill.md) (Fel) +10, [Deceive](../skills/deceive-skill.md) (Fel), [Intimidate](../skills/intimidate-skill.md) (S) +20, [Secret Tongue](../skills/secret-tongue-skill.md) (Undertow) (Int) +20, [Speak Language](../skills/speak-language-skill.md) (Low Gothic) (Int), [Trade](../skills/trade-skill.md) (Tanner) (S)
 
 **Armour:** Patched carapace (Arms 4, Body 5, Legs 4)
 

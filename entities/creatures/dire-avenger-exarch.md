@@ -27,7 +27,7 @@ sources:
 
 **Mastered Skills:** Athletic Mastery.
 
-**Skills:** Command (Fel) +20, Demolition (Int), Drive (Military Vehicles) (Ag), Forbidden Lore (Xenos) (Int), Medicae (int), Pilot (Military Craft) (Ag), Scholastic Lore (Legend) (Int), Scrutiny (Per), Search (Per), Silent Move +10 (Ag)
+**Skills:** [Command](../skills/command-skill.md) (Fel) +20, [Demolition](../skills/demolition-skill.md) (Int), [Drive](../skills/drive-skill.md) (Military Vehicles) (Ag), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Xenos) (Int), [Medicae](../skills/medicae-skill.md) (int), [Pilot](../skills/pilot-skill.md) (Military Craft) (Ag), [Scholastic Lore](../skills/scholastic-lore-skill.md) (Legend) (Int), [Scrutiny](../skills/scrutiny-skill.md) (Per), [Search](../skills/search-skill.md) (Per), [Silent Move](../skills/silent-move-skill.md) +10 (Ag)
 
 **Paragon Talents:** Gunfighter Saint, Blade Dancer, Heroic Leadership, Unassailable Grace.
 

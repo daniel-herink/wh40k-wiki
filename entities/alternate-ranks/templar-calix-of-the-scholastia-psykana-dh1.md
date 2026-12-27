@@ -3,7 +3,7 @@ title: "Templar Calix of the Scholastia Psykana (DH1)"
 slug: templar-calix-of-the-scholastia-psykana-dh1
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh1]
 tags: [alternate-rank, line-dh1]
 sources:
@@ -43,14 +43,14 @@ Any Advances purchased for these Characteristics prior to taking the Alternative
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Acrobatics | 100 | Skill | — |
-| Acrobatics +10 | 100 | Skill | Acrobatics |
-| Dodge +10 | 100 | Skill | Dodge |
+| [Acrobatics](../skills/acrobatics-skill.md) | 100 | Skill | — |
+| [Acrobatics](../skills/acrobatics-skill.md) +10 | 100 | Skill | Acrobatics |
+| [Dodge](../skills/dodge-skill.md) +10 | 100 | Skill | Dodge |
 | [Meditation](../talents/meditation.md) | 100 | Talent | — |
-| Psyniscience +10 | 100 | Skill | Psyniscience |
-| Secret Tongue (Temple Calix) | 100 | Skill | — |
-| Secret Tongue (Temple Calix) +10 | 100 | Skill | Secret Tongue (Temple Calix) |
-| Secret Tongue (Temple Calix) +20 | 100 | Skill | Secret Tongue (Temple Calix) +10 |
+| [Psyniscience](../skills/psyniscience-skill.md) +10 | 100 | Skill | Psyniscience |
+| [Secret Tongue](../skills/secret-tongue-skill.md) (Temple Calix) | 100 | Skill | — |
+| [Secret Tongue](../skills/secret-tongue-skill.md) (Temple Calix) +10 | 100 | Skill | Secret Tongue (Temple Calix) |
+| [Secret Tongue](../skills/secret-tongue-skill.md) (Temple Calix) +20 | 100 | Skill | Secret Tongue (Temple Calix) +10 |
 | [Ambidextrous](../talents/ambidextrous.md) | 100 | Talent | Ag 30 |
 | [Armour of Contempt](../talents/armour-of-contempt.md) | 100 | Talent | WP 40 |
 | [Blademaster](../talents/blademaster.md) | 100 | Talent | WS 35, Melee Weapon Training (any) |
@@ -72,8 +72,8 @@ Any Advances purchased for these Characteristics prior to taking the Alternative
 | [Street Fighting](../talents/street-fighting.md) | 100 | Talent | — |
 | [Sure Strike](../talents/sure-strike.md) | 100 | Talent | WS 30 |
 | [Two-Weapon Wielder (Melee)](../talents/two-weapon-wielder.md) | 100 | Talent | WS 35 |
-| Acrobatics +20 | 200 | Skill | Acrobatics +10 |
-| Dodge +20 | 200 | Skill | Dodge +10 |
+| [Acrobatics](../skills/acrobatics-skill.md) +20 | 200 | Skill | Acrobatics +10 |
+| [Dodge](../skills/dodge-skill.md) +20 | 200 | Skill | Dodge +10 |
 | [Combat Master](../talents/combat-master.md) | 200 | Talent | WS 30 |
 | [Counter Attack](../talents/counter-attack.md) | 200 | Talent | WS 40 |
 | [Discipline Focus](../talents/discipline-focus.md) | 200 | Talent | Psy Rating 3 |
@@ -85,7 +85,7 @@ Any Advances purchased for these Characteristics prior to taking the Alternative
 | [Psy Rating 3](../talents/psy-rating.md) | 200 | Talent | Psy Rating 2 |
 | [Psychic Power](../talents/psychic-power.md) | 200 | Talent | — |
 | [Psychic Power](../talents/psychic-power.md) | 200 | Talent | — |
-| Forbidden Lore (Psykers) +10 | 300 | Skill | Forbidden Lore (Psykers) |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Psykers) +10 | 300 | Skill | Forbidden Lore (Psykers) |
 | [Assassin Strike](../talents/assassin-strike.md) | 300 | Talent | Ag 40, Acrobatics |
 | [Lightning Attack](../talents/lightning-attack.md) | 300 | Talent | Swift Attack |
 | [Peer (Noble)](../talents/peer.md) | 300 | Talent | — |

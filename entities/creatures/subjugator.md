@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 16
 
-**Skills:** Awareness (Per), Dodge (Ag)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Dodge](../skills/dodge-skill.md) (Ag)
 
 **Talents:** [Ambidextrous](../talents/ambidextrous.md), [Blade Dancer](../talents/blade-dancer.md), [Hard Target](../talents/hard-target.md), [Sprint](../talents/sprint.md), Step Aside; Two Weapon Wielder (Melee)
 

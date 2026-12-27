@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 6
 
-**Skills:** Awareness (Per)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per)
 
 **Traits:** [Dark Sight](../traits/dark-sight.md), [Improved Natural Weapons](../traits/improved-natural-weapons.md), [Size](../traits/size.md) (Hulking), [Toxic](../traits/toxic.md), [Unnatural Strength](../traits/unnatural-characteristic.md) (x2), [Unnatural Toughness](../traits/unnatural-characteristic.md) (x2)
 

@@ -33,7 +33,7 @@ sources:
 | Armour | — | — | — | 4 | — | — |
 | Total defence | 4 | 4 | 4 | 8 | 4 | 4 |
 
-**Skills:** Charm (Fel), Command (Fel), Linguistics (High Gothic, Rundeen) (Int), Scholastic Lore (Ecclesiarchy, Imperial Creed, Rundeen Shamanism) (Int) +20
+**Skills:** [Charm](../skills/charm-skill.md) (Fel), [Command](../skills/command-skill.md) (Fel), [Linguistics](../skills/linguistics-skill.md) (High Gothic, Rundeen) (Int), [Scholastic Lore](../skills/scholastic-lore-skill.md) (Ecclesiarchy, Imperial Creed, Rundeen Shamanism) (Int) +20
 
 **Talents:** [Frenzy](../talents/frenzy.md), [Hatred](../talents/hatred.md) (Heretics), [Peer](../talents/peer.md) (Ecclesiarchy)
 
@@ -46,7 +46,7 @@ sources:
 
 ### Special rules
 
-**Convert the Heathen:** Ardentii Proselytisers gain a +20 bonus when using the Charm or Command skill on feral natives.
+**Convert the Heathen:** Ardentii Proselytisers gain a +20 bonus when using the [Charm](../skills/charm-skill.md) or [Command](../skills/command-skill.md) skill on feral natives.
 
 _Source: DH2 Enemies Within, p. 107_
 

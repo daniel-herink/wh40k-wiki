@@ -33,7 +33,7 @@ sources:
 | Armour | 4 | 3 | 3 | 3 | 3 | 3 |
 | Total defence | 8 | 7 | 7 | 7 | 7 | 7 |
 
-**Skills:** Athletics (S), Dodge (Ag), Survival (Per)
+**Skills:** [Athletics](../skills/athletics-skill.md) (S), [Dodge](../skills/dodge-skill.md) (Ag), [Survival](../skills/survival-skill.md) (Per)
 
 **Talents:** None
 

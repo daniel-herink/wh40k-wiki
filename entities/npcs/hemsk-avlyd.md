@@ -30,7 +30,7 @@ sources:
 
 **Total TB:** 16
 
-**Skills:** Acrobatics (Ag), Awareness (Per) +20, Charm (Fel) +20, Deceive (Fel) +20, Dodge (Ag) +20, Forbidden Lore (Daemonology, Heresy, The Warp) (Int), Parry (Ag) +20
+**Skills:** [Acrobatics](../skills/acrobatics-skill.md) (Ag), [Awareness](../skills/awareness-skill.md) (Per) +20, [Charm](../skills/charm-skill.md) (Fel) +20, [Deceive](../skills/deceive-skill.md) (Fel) +20, [Dodge](../skills/dodge-skill.md) (Ag) +20, [Forbidden Lore](../skills/forbidden-lore-skill.md) (Daemonology, Heresy, The Warp) (Int), [Parry](../skills/parry-skill.md) (Ag) +20
 
 **Talents:** [Ambidextrous](../talents/ambidextrous.md), [Ancient Warrior](../talents/ancient-warrior.md), [Blade Dancer](../talents/blade-dancer.md), [Blademaster](../talents/blademaster.md), [Blind Fighting](../talents/blind-fighting.md), [Combat Master](../talents/combat-master.md), [Hard Target](../talents/hard-target.md), [Lightning Attack](../talents/lightning-attack.md), [Lightning Reflexes](../talents/lightning-reflexes.md), [Killing Strike](../talents/killing-strike.md), [Never Die](../talents/never-die.md), [Preternatural Speed](../talents/preternatural-speed.md), [Rapid Reaction](../talents/rapid-reaction.md), [Sprint](../talents/sprint.md), [Step Aside](../talents/step-aside.md), [Sturdy](../traits/sturdy.md), [Two Weapon Wielder](../talents/two-weapon-wielder.md) (Melee), [Whirlwind of Death](../talents/whirlwind-of-death.md)
 

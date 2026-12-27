@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 4
 
-**Skills:** Awareness (Per) +20, Athletics (S), Dodge (Ag) +10, Command (Fel) +20, Common Lore (Imperium, War) Int +20, Intimidate (S) +10, Navigation (Surface), Scrutiny (Per) +10, Speak Language (Low Gothic, High Gothic) (Int) +10, Scholastic Lore (Tactica Imperialis) (Int) +10, Survival (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +20, [Athletics](../skills/athletics-skill.md) (S), [Dodge](../skills/dodge-skill.md) (Ag) +10, [Command](../skills/command-skill.md) (Fel) +20, [Common Lore](../skills/common-lore-skill.md) (Imperium, War) Int +20, [Intimidate](../skills/intimidate-skill.md) (S) +10, [Navigation](../skills/navigation-skill.md) (Surface), [Scrutiny](../skills/scrutiny-skill.md) (Per) +10, [Speak Language](../skills/speak-language-skill.md) (Low Gothic, High Gothic) (Int) +10, [Scholastic Lore](../skills/scholastic-lore-skill.md) (Tactica Imperialis) (Int) +10, [Survival](../skills/survival-skill.md) (Int)
 
 **Talents:** [Iron Jaw](../talents/iron-jaw.md), [Iron Discipline](../talents/iron-discipline.md), [Nerves of Steel](../talents/nerves-of-steel.md), [Sidearm](../talents/sidearm.md), [Two Weapon Wielder](../talents/two-weapon-wielder.md) (Melee, Ballistic)
 

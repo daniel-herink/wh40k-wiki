@@ -21,7 +21,7 @@ Only War [regiment](regiments.md). The rules are those of the Orcan 97th Stonecr
 
 **Characteristic Modifiers:** +3 Weapon Skill, +10 Strength, +10 Toughness, –18 Intelligence, –10 Agility, and an additional +3 to either Strength or Toughness
 
-**Starting Skills:** Intimidate, Survival, Dodge or Parry
+**Starting Skills:** [Intimidate](../skills/intimidate-skill.md), [Survival](../skills/survival-skill.md), [Dodge](../skills/dodge-skill.md) or [Parry](../skills/parry-skill.md)
 
 **Starting Talents:** [Die Hard](../talents/die-hard.md), [Iron Jaw](../talents/iron-jaw.md), [Lightning Reflexes](../talents/lightning-reflexes.md)
 
@@ -37,7 +37,7 @@ Only War [regiment](regiments.md). The rules are those of the Orcan 97th Stonecr
 
 ### Fluency
 
-Though they are likely to speak a debased version of their ancestral language, or else learn to upon their induction into the Imperial Guard, Ogryn world characters lack the intellectual capacity to learn how to read or write the universal language of the Imperium. Because of this, Ogryn world characters do not start with the Linguistics (Low Gothic) Skill at creation. They are still capable of engaging in any verbal communication in Low Gothic that does not require a Skill Test. However, even Ogryns who have undergone Bone ’ead surgery still speak and comprehend slowly, and verbal communication with humans who lack experience dealing with Ogryns is prone to some difficulty, at least until they come to an understanding of the Ogryns’ primitive use of the language.
+Though they are likely to speak a debased version of their ancestral language, or else learn to upon their induction into the Imperial Guard, Ogryn world characters lack the intellectual capacity to learn how to read or write the universal language of the Imperium. Because of this, Ogryn world characters do not start with the [Linguistics](../skills/linguistics-skill.md) (Low Gothic) Skill at creation. They are still capable of engaging in any verbal communication in Low Gothic that does not require a Skill Test. However, even Ogryns who have undergone Bone ’ead surgery still speak and comprehend slowly, and verbal communication with humans who lack experience dealing with Ogryns is prone to some difficulty, at least until they come to an understanding of the Ogryns’ primitive use of the language.
 
 ### Abhumans
 

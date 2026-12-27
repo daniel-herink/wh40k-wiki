@@ -3,7 +3,7 @@ title: "Raven Guard Chapter Advances (DW)"
 slug: raven-guard-chapter-advances-dw
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dw]
 tags: [chapter-advances, line-dw]
 sources:
@@ -20,15 +20,15 @@ Solo and Squad Mode abilities: [Raven Guard](../mode-abilities/raven-guard-solo-
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Concealment | 200 | Skill | — |
-| Concealment +10 | 300 | Skill | Concealment |
-| Concealment +20 | 300 | Skill | Concealment +10 |
-| Silent Move | 200 | Skill | — |
-| Silent Move +10 | 300 | Skill | Silent Move |
-| Silent Move +20 | 300 | Skill | Silent Move +10 |
-| Tactics (Recon and Stealth) | 200 | Skill | — |
-| Tactics (Recon and Stealth) +10 | 300 | Skill | Tactics (Recon and Stealth) |
-| Tactics (Recon and Stealth) +20 | 300 | Skill | Tactics (Recon and Stealth) +10 |
+| [Concealment](../skills/concealment-skill.md) | 200 | Skill | — |
+| [Concealment](../skills/concealment-skill.md) +10 | 300 | Skill | Concealment |
+| [Concealment](../skills/concealment-skill.md) +20 | 300 | Skill | Concealment +10 |
+| [Silent Move](../skills/silent-move-skill.md) | 200 | Skill | — |
+| [Silent Move](../skills/silent-move-skill.md) +10 | 300 | Skill | Silent Move |
+| [Silent Move](../skills/silent-move-skill.md) +20 | 300 | Skill | Silent Move +10 |
+| [Tactics](../skills/tactics-skill.md) (Recon and Stealth) | 200 | Skill | — |
+| [Tactics](../skills/tactics-skill.md) (Recon and Stealth) +10 | 300 | Skill | Tactics (Recon and Stealth) |
+| [Tactics](../skills/tactics-skill.md) (Recon and Stealth) +20 | 300 | Skill | Tactics (Recon and Stealth) +10 |
 | [Guerilla Training](../talents/guerilla-training.md) | 400 | Talent | — |
 | [Hatred (Traitor Legions)](../talents/hatred.md) | 200 | Talent | — |
 | [Hard Target](../talents/hard-target.md) | 500 | Talent | AG 40 |

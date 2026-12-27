@@ -20,6 +20,6 @@ sources:
 
 ## Rules text
 
-The Acolyte has become practiced at escaping weapons that cover an area to deadly effect, from flamers to strange xenos devices. When he would make an Agility test to avoid attacks from weapons with the [Spray](../qualities/spray-quality.md) quality, he may make the test using his Dodge (Ag) skill instead.
+The Acolyte has become practiced at escaping weapons that cover an area to deadly effect, from flamers to strange xenos devices. When he would make an Agility test to avoid attacks from weapons with the [Spray](../qualities/spray-quality.md) quality, he may make the test using his [Dodge](../skills/dodge-skill.md) (Ag) skill instead.
 
 _Source: DH2 Enemies Without, p. 65_

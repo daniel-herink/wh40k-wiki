@@ -26,7 +26,7 @@ sources:
 
 **Armour:** Mesh Woven Dress Uniform (Arms 3, Body 3, Legs 3)
 
-**Skills:** Awareness (Per) +10, Climb (S), Command (Fel) +20, Deceive (Fel), Intimidate (S), Lore: Common (Jericho Reach, Imperium, War) (Int) +10, Lore: Scholastic (Tactica Imperialis) (Int) +20, Scrutiny (Per) +10, Speak Language (Low Gothic, High Gothic) (Int) +10, Tactics (Assault Doctrine) (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +10, [Climb](../skills/climb-skill.md) (S), [Command](../skills/command-skill.md) (Fel) +20, [Deceive](../skills/deceive-skill.md) (Fel), [Intimidate](../skills/intimidate-skill.md) (S), [Lore: Common](../skills/common-lore-skill.md) (Jericho Reach, Imperium, War) (Int) +10, [Lore: Scholastic](../skills/scholastic-lore-skill.md) (Tactica Imperialis) (Int) +20, [Scrutiny](../skills/scrutiny-skill.md) (Per) +10, [Speak Language](../skills/speak-language-skill.md) (Low Gothic, High Gothic) (Int) +10, [Tactics](../skills/tactics-skill.md) (Assault Doctrine) (Int)
 
 **Talents:** None
 

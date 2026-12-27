@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 18
 
-**Skills:** Awareness (Per), Climb (S), Command (Fel) +20, Common Lore (Imperium, War) (Int) +20, Deceive (Fel), Evaluate (Int), Intimidate (S) +10, Scrutiny (Per) +10, Speak Language (Low Gothic, High Gothic) (Int) +10, Scholastic Lore (Tactica Imperialis) (Int) +20, Swim (S)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Climb](../skills/climb-skill.md) (S), [Command](../skills/command-skill.md) (Fel) +20, [Common Lore](../skills/common-lore-skill.md) (Imperium, War) (Int) +20, [Deceive](../skills/deceive-skill.md) (Fel), [Evaluate](../skills/evaluate-skill.md) (Int), [Intimidate](../skills/intimidate-skill.md) (S) +10, [Scrutiny](../skills/scrutiny-skill.md) (Per) +10, [Speak Language](../skills/speak-language-skill.md) (Low Gothic, High Gothic) (Int) +10, [Scholastic Lore](../skills/scholastic-lore-skill.md) (Tactica Imperialis) (Int) +20, [Swim](../skills/swim-skill.md) (S)
 
 **Talents:** [Basic Weapon Training](../talents/basic-weapon-training.md) (Las, SP), [Melee Weapon Training](../talents/melee-weapon-training.md) (Power, Primitive), [Pistol Training](../talents/pistol-training.md) (Las, SP)
 

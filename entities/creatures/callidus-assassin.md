@@ -28,7 +28,7 @@ sources:
 
 **Armour:** 3 on all locations, total defence 9
 
-**Skills:** Acrobatics (Ag) +10, Athletics (S) +10, Awareness (Per) +20, Charm (Fel) +20, Deceive (Fel) +20, Dodge (Ag) +20, Intimidate (S) +10, Parry (WS) +10, Security (Int) +20, Stealth (Ag) +20, Survival (Per) +10, Trade (Chymist) (Int) +20
+**Skills:** [Acrobatics](../skills/acrobatics-skill.md) (Ag) +10, [Athletics](../skills/athletics-skill.md) (S) +10, [Awareness](../skills/awareness-skill.md) (Per) +20, [Charm](../skills/charm-skill.md) (Fel) +20, [Deceive](../skills/deceive-skill.md) (Fel) +20, [Dodge](../skills/dodge-skill.md) (Ag) +20, [Intimidate](../skills/intimidate-skill.md) (S) +10, [Parry](../skills/parry-skill.md) (WS) +10, [Security](../skills/security-skill.md) (Int) +20, [Stealth](../skills/stealth-skill.md) (Ag) +20, [Survival](../skills/survival-skill.md) (Per) +10, [Trade](../skills/trade-skill.md) (Chymist) (Int) +20
 
 **Talents:** [Ambidextrous](../talents/ambidextrous.md), [Assassin Strike](../talents/assassin-strike.md), [Blademaster](../talents/blademaster.md), [Catfall](../talents/catfall.md), [Combat Master](../talents/combat-master.md), [Constant Vigilance](../talents/constant-vigilance.md), [Counter Attack](../talents/counter-attack.md), [Cover-Up](../talents/cover-up.md), [Deathdealer](../talents/deathdealer.md) (Melee), [Deny the Witch](../talents/deny-the-witch.md), [Exotic Weapon Training](../talents/exotic-weapon-training.md) (Neural Shredder, Phase Sword), [Face in a Crowd](../talents/face-in-a-crowd.md), [Killing Strike](../talents/killing-strike.md), Temple Assassin, [Two-Weapon Master](../talents/two-weapon-master.md) (Melee, Ranged), [Two-Weapon Wielder](../talents/two-weapon-wielder.md) (Melee, Ranged), [Unarmed Specialist](../talents/unarmed-specialist.md)
 
@@ -46,7 +46,7 @@ sources:
 
 ### Special rules
 
-**Temple Assassin:** A Callidus Assassin has supreme physical and martial training, allowing her to re-roll any Acrobatics or Athletics tests. Additionally, she has a number of additional Reactions each round equal to her Agility bonus (6) that can only be used to make Evasion tests. She can still only attempt to Evade a given attack once. At the GM’s discretion, this talent also allows her to attempt Evasion tests when they might not otherwise be possible, letting her Dodge massive explosions, a descending Warlord Titan’s foot, or an invisible psychic attack.
+**Temple Assassin:** A Callidus Assassin has supreme physical and martial training, allowing her to re-roll any [Acrobatics](../skills/acrobatics-skill.md) or [Athletics](../skills/athletics-skill.md) tests. Additionally, she has a number of additional Reactions each round equal to her Agility bonus (6) that can only be used to make Evasion tests. She can still only attempt to Evade a given attack once. At the GM’s discretion, this talent also allows her to attempt Evasion tests when they might not otherwise be possible, letting her Dodge massive explosions, a descending Warlord Titan’s foot, or an invisible psychic attack.
 
 **Polymorphine:** This exotic drug, when combined with the extensive Callidus training, allows the assassin to change her flesh to adopt the appearance of almost any human or even a humanoid alien. It can be used to adopt a specific appearance so long as the user has seen and studied the target, or that of a more general disguise when detailed change is not necessary.
 

@@ -31,7 +31,7 @@ sources:
 
 **Fate Points:** 3
 
-**Skills:** Awareness (Per) +10, Chem-Use (Int), Command (Fel) +20, Common Lore (Adeptus Astra Telepathica, Ecclesiarchy, Imperial Creed, Imperium, Koronus Expanse, Rogue Traders, War) (Int), Deceive (Fel) +20, Dodge (Ag), Drive (Ground Vehicles) (Ag), Forbidden Lore (Heresy, The Inquisition, Psykers) (Int), Inquiry (Fel) +20, Interrogation (WP) +20, Intimidate (S) +10, Literacy (Int), Logic (Int), Navigation (Surface) (Int), Performer (Storyteller) (Fel) +20, Scrutiny (Per)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +10, [Chem-Use](../skills/chem-use-skill.md) (Int), [Command](../skills/command-skill.md) (Fel) +20, [Common Lore](../skills/common-lore-skill.md) (Adeptus Astra Telepathica, Ecclesiarchy, Imperial Creed, Imperium, Koronus Expanse, Rogue Traders, War) (Int), [Deceive](../skills/deceive-skill.md) (Fel) +20, [Dodge](../skills/dodge-skill.md) (Ag), [Drive](../skills/drive-skill.md) (Ground Vehicles) (Ag), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Heresy, The Inquisition, Psykers) (Int), [Inquiry](../skills/inquiry-skill.md) (Fel) +20, [Interrogation](../skills/interrogation-skill.md) (WP) +20, [Intimidate](../skills/intimidate-skill.md) (S) +10, [Literacy](../skills/literacy-skill.md) (Int), [Logic](../skills/logic-skill.md) (Int), [Navigation](../skills/navigation-skill.md) (Surface) (Int), [Performer](../skills/performer-skill.md) (Storyteller) (Fel) +20, [Scrutiny](../skills/scrutiny-skill.md) (Per)
 
 ### Special rules
 

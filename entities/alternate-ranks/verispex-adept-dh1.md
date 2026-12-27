@@ -3,7 +3,7 @@ title: "Verispex Adept (DH1)"
 slug: verispex-adept-dh1
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh1]
 tags: [alternate-rank, line-dh1]
 sources:
@@ -37,15 +37,15 @@ Talents and traits introduced here: [Unparalleled Proficiency](../talents/unpara
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Awareness | 100 | Skill | — |
-| Awareness +10 | 100 | Skill | Awareness |
-| Chem-Use | 100 | Skill | — |
-| Common Lore (Tech) | 100 | Skill | — |
-| Logic | 100 | Skill | — |
-| Medicae | 100 | Skill | — |
-| Scholastic Lore (Any) | 100 | Skill | — |
-| Search | 100 | Skill | — |
-| Tech-Use | 100 | Skill | — |
+| [Awareness](../skills/awareness-skill.md) | 100 | Skill | — |
+| [Awareness](../skills/awareness-skill.md) +10 | 100 | Skill | Awareness |
+| [Chem-Use](../skills/chem-use-skill.md) | 100 | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) (Tech) | 100 | Skill | — |
+| [Logic](../skills/logic-skill.md) | 100 | Skill | — |
+| [Medicae](../skills/medicae-skill.md) | 100 | Skill | — |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Any) | 100 | Skill | — |
+| [Search](../skills/search-skill.md) | 100 | Skill | — |
+| [Tech-Use](../skills/tech-use-skill.md) | 100 | Skill | — |
 | [Foresight](../talents/foresight.md) | 100 | Talent | Int 30 |
 | [Heightened Senses (Sight)](../talents/heightened-senses.md) | 100 | Talent | — |
 | [Heightened Senses (Hearing)](../talents/heightened-senses.md) | 100 | Talent | — |

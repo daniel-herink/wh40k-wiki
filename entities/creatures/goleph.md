@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 20
 
-**Skills:** Acrobatics (Ag) +10, Awareness (Per) + 20, Climb (Str), Concealment (Ag) +10, Dodge (Ag) +20, Forbidden Lore (Archeotech) (Int), Search (Per) +20, Shadowing (Ag) +20, Silent Move (Ag) +20
+**Skills:** [Acrobatics](../skills/acrobatics-skill.md) (Ag) +10, [Awareness](../skills/awareness-skill.md) (Per) + 20, [Climb](../skills/climb-skill.md) (Str), [Concealment](../skills/concealment-skill.md) (Ag) +10, [Dodge](../skills/dodge-skill.md) (Ag) +20, [Forbidden Lore](../skills/forbidden-lore-skill.md) (Archeotech) (Int), [Search](../skills/search-skill.md) (Per) +20, [Shadowing](../skills/shadowing-skill.md) (Ag) +20, [Silent Move](../skills/silent-move-skill.md) (Ag) +20
 
 **Talents:** [Melee Weapon Training](../talents/melee-weapon-training.md) (Power), [Exotic Weapon Training](../talents/exotic-weapon-training.md) (Blade thrower)
 

@@ -39,7 +39,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Mastered Skills:** Athletics Mastery, Driving Mastery, Fieldcraft Mastery, Observation Mastery, Stealth Mastery, Tech Lore Mastery.
 
-**Skills:** Lip Reading, Pilot (flyers), Security
+**Skills:** [Lip Reading](../skills/lip-reading-skill.md), [Pilot](../skills/pilot-skill.md) (flyers), [Security](../skills/security-skill.md)
 
 **Paragon Talents:** Basic Weapon Expertise, Berserker, Blade Dancer, Death Blow, Heavy Weapon Expertise, Heightened Reactions, Indomitable Fortitude, Melee Weapon Expertise, Pistol Expertise, Storm of Blows, Thrown Weapon Expertise, Unassailable Grace.
 
@@ -98,7 +98,7 @@ _Source: DH1 Ascension, p. 199–200_
 
 **Armour:** 3 on all locations, total defence 10
 
-**Skills:** Athletics (S) +30, Awareness (Per) +20, Dodge (Ag) +20, Operate (Ag) +20, Security (Int) +20, Stealth (Ag) +20, Tech-Use (Int) +20
+**Skills:** [Athletics](../skills/athletics-skill.md) (S) +30, [Awareness](../skills/awareness-skill.md) (Per) +20, [Dodge](../skills/dodge-skill.md) (Ag) +20, [Operate](../skills/operate-skill.md) (Ag) +20, [Security](../skills/security-skill.md) (Int) +20, [Stealth](../skills/stealth-skill.md) (Ag) +20, [Tech-Use](../skills/tech-use-skill.md) (Int) +20
 
 **Talents:** [Deathdealer](../talents/deathdealer.md) (Melee), [Constant Vigilance](../talents/constant-vigilance.md), Temple Assassin, [Unarmed Specialist](../talents/unarmed-specialist.md), [Two-Weapon Master](../talents/two-weapon-master.md) (Melee, Ranged), [Two-Weapon Wielder](../talents/two-weapon-wielder.md) (Melee, Ranged), [Weapon Training](../talents/weapon-training.md) (Exotic [Executor Pistol], Power)
 
@@ -118,14 +118,14 @@ _Source: DH1 Ascension, p. 199–200_
 
 #### Special rules
 
-**Temple Assassin:** An Imperial Assassin has supreme physical and martial training, allowing him to re-roll on any Acrobatics or Athletics tests. Additionally, he has a number of additional Reactions each round equal to his Agility bonus (5) that can only be used to make Evasion tests. He can still only attempt to Evade a given attack once. At the GM’s discretion, this talent also allows him to attempt Evasion tests when they might not otherwise be possible, letting him Dodge massive explosions, a descending Warlord Titan’s foot, or an invisible psychic attack.
+**Temple Assassin:** An Imperial Assassin has supreme physical and martial training, allowing him to re-roll on any [Acrobatics](../skills/acrobatics-skill.md) or [Athletics](../skills/athletics-skill.md) tests. Additionally, he has a number of additional Reactions each round equal to his Agility bonus (5) that can only be used to make Evasion tests. He can still only attempt to Evade a given attack once. At the GM’s discretion, this talent also allows him to attempt Evasion tests when they might not otherwise be possible, letting him Dodge massive explosions, a descending Warlord Titan’s foot, or an invisible psychic attack.
 
 **Eversor Combat Drugs:** The Eversor has autorig injectors filled with potent combat drugs designed to boost his performance. These injectors use minute amounts of extremely potent drugs (meaning he does not run out of drugs unless cut off from supplies for months). If he is ever killed, his body explodes from the biotoxins erupting from his metabolism, inflicting 2d10+5 Energy damage with the [Blast](../qualities/blast-quality.md) (5) and [Toxic](../qualities/toxic-quality.md) qualities. At the beginning of each of his turns, he may choose one of the following effects:
 
 - **Hyper-metabolics:** The Eversor can perform one additional Full Action (or two additional Half Actions) this turn. He can still only perform one action with the Attack subtype this turn.
 - **Berserker-Slaught:** The Eversor gains the Brutal Charge (3) trait until the end of his turn. Until the end of his turn, whenever he uses the Charge action, he inflicts 1 additional hit on a target in range per degree of success after the first on the Weapon Skill test.
 - **Auto-coagulants:** He makes a Challenging (+0) Toughness test. If he succeeds, he immediately removes 4 damage.
-- **Shock-stims:** The Eversor ignores all penalties from Fatigue, Critical Effects, or being Heavily Damaged until the end of the turn. ††Sentinel Array: This highly advanced sensor pack is tied directly into the Eversor’s brain, and combines motion trackers, heat sensors, and other target acquisition systems. While active, the user gains +30 to Awareness tests and the Unnatural Senses (50m) trait, can “see” in all directions, and can detect targets through walls, undergrowth, trees, or other obstructions. Solid walls at least one metre thick (and without openings) block the array. The user may also use the array to “lock on” to a specific target as a Half Action (or he may load a specific bio-metric readout into the array beforehand, in which case the array locks on automatically). The array can track that target up to 100m away, and always distinguishes between it and other targets. Due to the mental strain caused by this invasive device, when activated, the user must immediately make an Ordinary (+10) Willpower test. Should he fail, he suffers 1 level of Fatigue.
+- **Shock-stims:** The Eversor ignores all penalties from Fatigue, Critical Effects, or being Heavily Damaged until the end of the turn. ††Sentinel Array: This highly advanced sensor pack is tied directly into the Eversor’s brain, and combines motion trackers, heat sensors, and other target acquisition systems. While active, the user gains +30 to [Awareness](../skills/awareness-skill.md) tests and the Unnatural Senses (50m) trait, can “see” in all directions, and can detect targets through walls, undergrowth, trees, or other obstructions. Solid walls at least one metre thick (and without openings) block the array. The user may also use the array to “lock on” to a specific target as a Half Action (or he may load a specific bio-metric readout into the array beforehand, in which case the array locks on automatically). The array can track that target up to 100m away, and always distinguishes between it and other targets. Due to the mental strain caused by this invasive device, when activated, the user must immediately make an Ordinary (+10) Willpower test. Should he fail, he suffers 1 level of Fatigue.
 
 _Source: DH2 Core Rulebook, p. 299_
 

@@ -33,7 +33,7 @@ sources:
 | Armour | — | 1 | 1 | 1 | 1 | 1 |
 | Total defence | 3 | 4 | 4 | 4 | 4 | 4 |
 
-**Skills:** Charm (Fel) +10, Commerce (Int), Common Lore (Underworld) (Int), Deceive (Fel) +10, Sleight of Hand (Ag), Tech-Use (Int)
+**Skills:** [Charm](../skills/charm-skill.md) (Fel) +10, [Commerce](../skills/commerce-skill.md) (Int), [Common Lore](../skills/common-lore-skill.md) (Underworld) (Int), [Deceive](../skills/deceive-skill.md) (Fel) +10, [Sleight of Hand](../skills/sleight-of-hand-skill.md) (Ag), [Tech-Use](../skills/tech-use-skill.md) (Int)
 
 **Talents:** [Constant Vigilance](../talents/constant-vigilance.md) (Per), Face in the Crowd
 
@@ -45,7 +45,7 @@ sources:
 
 ### Special rules
 
-**Smooth Talker:** Once per conversation, the oiler can re-roll one Charm or Deceive test.
+**Smooth Talker:** Once per conversation, the oiler can re-roll one [Charm](../skills/charm-skill.md) or [Deceive](../skills/deceive-skill.md) test.
 
 _Source: DH2 Core Rulebook, p. 389_
 

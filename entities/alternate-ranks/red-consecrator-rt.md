@@ -3,7 +3,7 @@ title: "Red Consecrator (RT)"
 slug: red-consecrator-rt
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [rt]
 tags: [alternate-rank, line-rt]
 sources:
@@ -39,18 +39,18 @@ Talents and traits introduced here: [Rage of the Zealot](../talents/rage-of-the-
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Command | 100 | Skill | — |
-| Intimidate | 100 | Skill | — |
+| [Command](../skills/command-skill.md) | 100 | Skill | — |
+| [Intimidate](../skills/intimidate-skill.md) | 100 | Skill | — |
 | [Melee Weapon Training (Primitive)](../talents/melee-weapon-training.md) | 100 | Talent | — |
-| Awareness | 200 | Skill | — |
-| Common Lore (Imperial Creed) | 200 | Skill | — |
-| Common Lore (War) | 200 | Skill | — |
+| [Awareness](../skills/awareness-skill.md) | 200 | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) (Imperial Creed) | 200 | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) (War) | 200 | Skill | — |
 | [Melee Weapon Training (Universal)](../talents/melee-weapon-training.md) | 200 | Talent | — |
 | [Paranoia](../talents/paranoia.md) | 200 | Talent | — |
-| Scholastic Lore (Tactica Imperialis) | 200 | Skill | — |
-| Literacy | 250 | Skill | — |
-| Common Lore (War) +10 | 300 | Skill | Common Lore (War) |
-| Dodge | 300 | Skill | — |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Tactica Imperialis) | 200 | Skill | — |
+| [Literacy](../skills/literacy-skill.md) | 250 | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) (War) +10 | 300 | Skill | Common Lore (War) |
+| [Dodge](../skills/dodge-skill.md) | 300 | Skill | — |
 | [Hatred (Mutants)](../talents/hatred.md) | 300 | Talent | — |
 | [Hatred (Psykers)](../talents/hatred.md) | 300 | Talent | — |
 | [Hatred (Criminals)](../talents/hatred.md) | 400 | Talent | — |

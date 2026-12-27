@@ -33,7 +33,7 @@ The Land Raider Prometheus removes the top-mounted heavy bolters and replaces th
 
 ### Special rules
 
-**Improved Command and Control:** The special features of a Land Raider Prometheus allow a character using them to use his Command skill to affect a number of squads, units (such as a Thunderhawk or Predator Tank) or Kill-teams (in any combination) equal to his Fellowship bonus. This effect combines with Fellowship-based Talents such as Iron Discipline, Master Orator, and the like. Any character using this equipment also gains a +20 bonus to Command Skill Tests and may re-roll any failed Command Skill Tests. These systems are often used to coordinate the actions of large forces, up to the size of a Space Marine Battle Company.
+**Improved Command and Control:** The special features of a Land Raider Prometheus allow a character using them to use his [Command](../skills/command-skill.md) skill to affect a number of squads, units (such as a Thunderhawk or Predator Tank) or Kill-teams (in any combination) equal to his Fellowship bonus. This effect combines with Fellowship-based Talents such as Iron Discipline, Master Orator, and the like. Any character using this equipment also gains a +20 bonus to Command Skill Tests and may re-roll any failed Command Skill Tests. These systems are often used to coordinate the actions of large forces, up to the size of a Space Marine Battle Company.
 
 ## Description
 

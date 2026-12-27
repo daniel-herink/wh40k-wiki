@@ -104,7 +104,7 @@ Once implanted into the cortex of a potential slave, Excruciators interface with
 
 #### Personal Phase Reality Shifter
 
-The Stryxis have developed a technology that creates a barrier that conceals all items and life signs behind it. This effectively hides whatever the phase shifter’s shield envelopes from all augury attempts save for those of the most powerful of psykers. No one, save the Stryxis TechSight Masters, claims completely certainty concerning the true workings of this xeno-tech. Those dubious Masters of Stryxis technology have developed these devices to work onboard ships as well as for individual, high ranking Stryxis; although, ship sized “shifting” devices are bulky and beyond rare. These devices cause Scrutiny Tests and Augury Sweep Tests to suffer a –30 penalty.
+The Stryxis have developed a technology that creates a barrier that conceals all items and life signs behind it. This effectively hides whatever the phase shifter’s shield envelopes from all augury attempts save for those of the most powerful of psykers. No one, save the Stryxis TechSight Masters, claims completely certainty concerning the true workings of this xeno-tech. Those dubious Masters of Stryxis technology have developed these devices to work onboard ships as well as for individual, high ranking Stryxis; although, ship sized “shifting” devices are bulky and beyond rare. These devices cause [Scrutiny](../skills/scrutiny-skill.md) Tests and Augury Sweep Tests to suffer a –30 penalty.
 
 _Source: RT The Koronus Bestiary, p. 95–98_
 

@@ -22,7 +22,7 @@ Only War [Support Specialist speciality](specialities.md).
 
 **Starting Aptitudes:** Agility, Ballistic Skill, Fellowship, Fieldcraft, Finesse, Perception, Social.
 
-**Starting Skills:** Awareness or Stealth, Deceive, Trade (Cook).
+**Starting Skills:** [Awareness](../skills/awareness-skill.md) or [Stealth](../skills/stealth-skill.md), [Deceive](../skills/deceive-skill.md), [Trade](../skills/trade-skill.md) (Cook).
 
 **Starting Talents:** [Deadeye Shot](../talents/deadeye-shot.md), [Heightened Senses](../talents/heightened-senses.md) (Sight, Smell, Taste) or [Light Sleeper](../talents/light-sleeper.md), [Weapon Training](../talents/weapon-training.md) (Las, Solid Projectile).
 
@@ -66,16 +66,16 @@ The Ratling’s Comrade fires off a shot that distracts the Ratling’s target f
 | Fellowship – Intermediate | Characteristic | Fellowship – Simple |
 | Perception – Simple | Characteristic | — |
 | Perception – Intermediate | Characteristic | Perception – Simple |
-| Acrobatics | Skill | — |
-| Acrobatics +10 | Skill | Acrobatics |
-| Awareness† | Skill | — |
-| Awareness +10 | Skill | Awareness |
-| Deceive +10 | Skill | Deceive |
-| Sleight of Hand | Skill | — |
-| Sleight of Hand +10 | Skill | Sleight of Hand |
-| Stealth† | Skill | — |
-| Stealth +10 | Skill | Stealth |
-| Trade (Cook) +10 | Skill | Trade (Cook) |
+| [Acrobatics](../skills/acrobatics-skill.md) | Skill | — |
+| [Acrobatics](../skills/acrobatics-skill.md) +10 | Skill | Acrobatics |
+| [Awareness](../skills/awareness-skill.md)† | Skill | — |
+| [Awareness](../skills/awareness-skill.md) +10 | Skill | Awareness |
+| [Deceive](../skills/deceive-skill.md) +10 | Skill | Deceive |
+| [Sleight of Hand](../skills/sleight-of-hand-skill.md) | Skill | — |
+| [Sleight of Hand](../skills/sleight-of-hand-skill.md) +10 | Skill | Sleight of Hand |
+| [Stealth](../skills/stealth-skill.md)† | Skill | — |
+| [Stealth](../skills/stealth-skill.md) +10 | Skill | Stealth |
+| [Trade](../skills/trade-skill.md) (Cook) +10 | Skill | Trade (Cook) |
 | [Crack Shot](../talents/crack-shot.md) | Talent | BS 50 |
 | [Eye of Vengeance](../talents/eye-of-vengeance.md) | Talent | BS 50 |
 | [Heightened Senses (Sight)](../talents/heightened-senses.md)† | Talent | — |

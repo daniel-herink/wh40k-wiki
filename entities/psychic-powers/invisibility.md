@@ -3,7 +3,7 @@ title: "Invisibility"
 slug: invisibility
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [ow, dh2]
 tags: [psychic-power, telepathy, line-ow, line-dh2]
 sources:
@@ -31,7 +31,7 @@ Discipline: [Telepathy](../psychic-disciplines/telepathy.md)
 
 ### Only War
 
-The psyker worms his way into his opponents’ senses, causing even their sight to betray them. Using this control he can bend their vision around a target, rendering it all but invisible to their eyes. The psyker nominates a single target within range and line of sight, this could be the psyker himself. For the duration of the power, the target counts as being Trained in the Stealth Skill, and gains a bonus to Stealth Tests equal to +5 times the psyker’s Psy Rating. Additionally, all ranged attacks made against the target suffer a penalty equal to –5 times the psyker’s Psy Rating. The target loses this power’s benefits as soon as it moves out of range.
+The psyker worms his way into his opponents’ senses, causing even their sight to betray them. Using this control he can bend their vision around a target, rendering it all but invisible to their eyes. The psyker nominates a single target within range and line of sight, this could be the psyker himself. For the duration of the power, the target counts as being Trained in the [Stealth](../skills/stealth-skill.md) Skill, and gains a bonus to Stealth Tests equal to +5 times the psyker’s Psy Rating. Additionally, all ranged attacks made against the target suffer a penalty equal to –5 times the psyker’s Psy Rating. The target loses this power’s benefits as soon as it moves out of range.
 
 _Source: OW Core Rulebook, p. 239_
 
@@ -39,6 +39,6 @@ _Source: OW Core Rulebook, p. 239_
 
 Clouding enemy minds, the psyker obscures his allies from their foes’ senses. Though eyes and other senses detect them as normal, their minds do not perceive them, save for a slight distortion in their vision.
 
-The psyker nominates a single target within range and line of sight (this can be the psyker himself). For the duration of the power, the target counts having the Stealth skill at Known (rank 1), and gains a bonus to Stealth tests equal to +5 times the psyker’s psy rating. Additionally, all ranged attacks made against the target suffer a penalty equal to –5 times the psyker’s psy rating. If the target moves beyond the power’s range, he loses this power’s benefits.
+The psyker nominates a single target within range and line of sight (this can be the psyker himself). For the duration of the power, the target counts having the [Stealth](../skills/stealth-skill.md) skill at Known (rank 1), and gains a bonus to Stealth tests equal to +5 times the psyker’s psy rating. Additionally, all ranged attacks made against the target suffer a penalty equal to –5 times the psyker’s psy rating. If the target moves beyond the power’s range, he loses this power’s benefits.
 
 _Source: DH2 Core Rulebook, p. 213_

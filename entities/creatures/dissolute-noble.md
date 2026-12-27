@@ -36,7 +36,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Wounds:** 10
 
-**Skills:** Awareness (Per), Blather (Fel), Carouse (T), Charm (Fel), Command (Fel), Common Lore (Imperium) (Int), Deceive (Fel) +10, Forbidden Lore (any one) (Int), Gamble (Int), Interrogation (WP), Literacy (Int), Sleight of Hand (Ag), Speak Language (High Gothic, Low Gothic) (Int), Trade (any one)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Blather](../skills/blather-skill.md) (Fel), [Carouse](../skills/carouse-skill.md) (T), [Charm](../skills/charm-skill.md) (Fel), [Command](../skills/command-skill.md) (Fel), [Common Lore](../skills/common-lore-skill.md) (Imperium) (Int), [Deceive](../skills/deceive-skill.md) (Fel) +10, [Forbidden Lore](../skills/forbidden-lore-skill.md) (any one) (Int), [Gamble](../skills/gamble-skill.md) (Int), [Interrogation](../skills/interrogation-skill.md) (WP), [Literacy](../skills/literacy-skill.md) (Int), [Sleight of Hand](../skills/sleight-of-hand-skill.md) (Ag), [Speak Language](../skills/speak-language-skill.md) (High Gothic, Low Gothic) (Int), [Trade](../skills/trade-skill.md) (any one)
 
 **Talents:** [Melee Weapon Training](../talents/melee-weapon-training.md) (Power, Primitive, Shock), [Pistol Training](../talents/pistol-training.md) (Las, SP), [Quick Draw](../talents/quick-draw.md), [Street Fighting](../talents/street-fighting.md)
 
@@ -82,7 +82,7 @@ _Source: DH1 Core Rulebook, p. 340_
 | Armour | — | 1 | 1 | 1 | 1 | 1 |
 | Total defence | 3 | 4 | 4 | 4 | 4 | 4 |
 
-**Skills:** Acrobatics (Ag), Deceive (Fel) +20, Parry (WS), Sleight of Hand (Ag) +10
+**Skills:** [Acrobatics](../skills/acrobatics-skill.md) (Ag), [Deceive](../skills/deceive-skill.md) (Fel) +20, [Parry](../skills/parry-skill.md) (WS), [Sleight of Hand](../skills/sleight-of-hand-skill.md) (Ag) +10
 
 **Talents:** [Face in a Crowd](../talents/face-in-a-crowd.md), [Keen Intuition](../talents/keen-intuition.md)
 
@@ -95,7 +95,7 @@ _Source: DH1 Core Rulebook, p. 340_
 
 #### Special rules
 
-**Do You Know Who I Was?:** The dissolute noble can, as a Full Action, make an Ordinary (+10) Deceive test. If he succeeds on the test, a number of characters in line of sight and earshot (up to his Fellowship bonus in metres) suffers one level of temporary Fatigue from his sordid presence. This effect lasts for a number of rounds equal to his Fellowship bonus and does not stack with multiple uses. When used in narrative time, this action can be taken as part of conversation.
+**Do You Know Who I Was?:** The dissolute noble can, as a Full Action, make an Ordinary (+10) [Deceive](../skills/deceive-skill.md) test. If he succeeds on the test, a number of characters in line of sight and earshot (up to his Fellowship bonus in metres) suffers one level of temporary Fatigue from his sordid presence. This effect lasts for a number of rounds equal to his Fellowship bonus and does not stack with multiple uses. When used in narrative time, this action can be taken as part of conversation.
 
 _Source: DH2 Core Rulebook, p. 399_
 

@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 12
 
-**Skills:** Awareness Common Lore (Underworld), Dodge, Deceive, Speak Language (Low Gothic)
+**Skills:** [Awareness](../skills/awareness-skill.md) [Common Lore](../skills/common-lore-skill.md) (Underworld), [Dodge](../skills/dodge-skill.md), [Deceive](../skills/deceive-skill.md), [Speak Language](../skills/speak-language-skill.md) (Low Gothic)
 
 **Talents:** [Quick Draw](../talents/quick-draw.md)
 

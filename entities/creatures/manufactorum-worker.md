@@ -30,7 +30,7 @@ sources:
 
 **Armour:** none, total defence 4
 
-**Skills:** Athletics (S) +10, Tech-Use (Int), Trade (Manufactor) (Int)
+**Skills:** [Athletics](../skills/athletics-skill.md) (S) +10, [Tech-Use](../skills/tech-use-skill.md) (Int), [Trade](../skills/trade-skill.md) (Manufactor) (Int)
 
 **Talents:** [Resistance](../talents/resistance.md) (Heat)
 

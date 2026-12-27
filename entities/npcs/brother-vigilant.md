@@ -3,7 +3,7 @@ title: "Brother Vigilant"
 slug: brother-vigilant
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [npc, people-of-the-imperium, line-dw]
 sources:
@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 23
 
-**Skills:** Awareness (Per), Charm (Fel), Ciphers (Xenos Markings) (Int) +20, Ciphers (Chapter Runes) (Int) +10, Ciphers (Deathwatch) (Int), Climb (S), Common Lore (Adeptus Astartes) (Int), Common Lore (Deathwatch) (Int), Common Lore (Imperium) (Int), Common Lore (War) (Int), Concealment (Ag), Dodge (Ag), Drive (Ground Vehicle) (Ag), Forbidden Lore (Deathwatch) (Int), Forbidden Lore (Xenos) (Int), Interrogation (WP) +20, Intimidate (S) +20, Literacy (Int), Navigation (Surface) (Int), Pilot (Personal) (Ag), Scholastic Lore (Codex Astartes) (Int), Search (Per), Silent Move (Ag), Speak Language (High
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Charm](../skills/charm-skill.md) (Fel), [Ciphers](../skills/ciphers-skill.md) (Xenos Markings) (Int) +20, [Ciphers](../skills/ciphers-skill.md) (Chapter Runes) (Int) +10, [Ciphers](../skills/ciphers-skill.md) (Deathwatch) (Int), [Climb](../skills/climb-skill.md) (S), [Common Lore](../skills/common-lore-skill.md) (Adeptus Astartes) (Int), [Common Lore](../skills/common-lore-skill.md) (Deathwatch) (Int), [Common Lore](../skills/common-lore-skill.md) (Imperium) (Int), [Common Lore](../skills/common-lore-skill.md) (War) (Int), [Concealment](../skills/concealment-skill.md) (Ag), [Dodge](../skills/dodge-skill.md) (Ag), [Drive](../skills/drive-skill.md) (Ground Vehicle) (Ag), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Deathwatch) (Int), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Xenos) (Int), [Interrogation](../skills/interrogation-skill.md) (WP) +20, [Intimidate](../skills/intimidate-skill.md) (S) +20, [Literacy](../skills/literacy-skill.md) (Int), [Navigation](../skills/navigation-skill.md) (Surface) (Int), [Pilot](../skills/pilot-skill.md) (Personal) (Ag), [Scholastic Lore](../skills/scholastic-lore-skill.md) (Codex Astartes) (Int), [Search](../skills/search-skill.md) (Per), [Silent Move](../skills/silent-move-skill.md) (Ag), [Speak Language](../skills/speak-language-skill.md) (High
 
 _Source: DW The Jericho Reach, p. 79_
 

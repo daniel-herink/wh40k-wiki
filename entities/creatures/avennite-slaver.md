@@ -33,7 +33,7 @@ sources:
 | Armour | — | 2 | 2 | 2 | 2 | 2 |
 | Total defence | 2 | 4 | 4 | 4 | 4 | 4 |
 
-**Skills:** Dodge (Ag), Intimidate (S) +10, Survival (Per)
+**Skills:** [Dodge](../skills/dodge-skill.md) (Ag), [Intimidate](../skills/intimidate-skill.md) (S) +10, [Survival](../skills/survival-skill.md) (Per)
 
 **Talents:** [Jaded](../talents/jaded.md), [Takedown](../talents/takedown.md)
 
@@ -46,7 +46,7 @@ sources:
 
 ### Special rules
 
-**Heartless:** Avennite Slavers gain a +10 bonus to resist Charm or Intimidation skill tests made attempts against them.
+**Heartless:** Avennite Slavers gain a +10 bonus to resist [Charm](../skills/charm-skill.md) or [Intimidation](../skills/intimidate-skill.md) skill tests made attempts against them.
 
 _Source: DH2 Enemies Within, p. 107_
 

@@ -3,7 +3,7 @@ title: "Salamanders Chapter Advances (DW)"
 slug: salamanders-chapter-advances-dw
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dw]
 tags: [chapter-advances, line-dw]
 sources:
@@ -20,12 +20,12 @@ Solo and Squad Mode abilities: [Salamanders](../mode-abilities/salamanders-solo-
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Lore: Common (Tech) | 200 | Skill | – |
-| Lore: Common (Tech) +10 | 200 | Skill | Lore: Common (Tech) |
-| Lore: Common (Tech) +20 | 200 | Skill | Lore: Common (Tech) +10 |
-| Tech-Use | 600 | Skill | – |
-| Tech-Use +10 | 800 | Skill | Tech-Use |
-| Tech-Use +20 | 800 | Skill | Tech-Use +10 |
+| [Lore: Common](../skills/common-lore-skill.md) (Tech) | 200 | Skill | – |
+| [Lore: Common](../skills/common-lore-skill.md) (Tech) +10 | 200 | Skill | Lore: Common (Tech) |
+| [Lore: Common](../skills/common-lore-skill.md) (Tech) +20 | 200 | Skill | Lore: Common (Tech) +10 |
+| [Tech-Use](../skills/tech-use-skill.md) | 600 | Skill | – |
+| [Tech-Use](../skills/tech-use-skill.md) +10 | 800 | Skill | Tech-Use |
+| [Tech-Use](../skills/tech-use-skill.md) +20 | 800 | Skill | Tech-Use +10 |
 | [Cleanse and Purify](../talents/cleanse-and-purify.md) | 400 | Talent | – |
 | [Duty Unto Death](../talents/duty-unto-death.md) | 800 | Talent | WP 45 |
 | [Good Reputation (any)](../talents/good-reputation.md) | 800 | Talent | Fel 50, Peer (same group) |

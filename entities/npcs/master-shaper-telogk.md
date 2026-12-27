@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 4
 
-**Skills:** Acrobatics (Ag), Awareness (Per), Barter (Fel), Climb (S) +10, Command (Fel) +20, Commerce (Fel) +10, Concealment (Ag) +20, Dodge (Ag) +20, Forbidden Lore (the Warp) (Int), Intimidate (S), Silent Move (Ag) +20, Speak Language (Low Gothic, Kroot, Tau) (Int), Survival (Int) +20), Tracking (Int) +10
+**Skills:** [Acrobatics](../skills/acrobatics-skill.md) (Ag), [Awareness](../skills/awareness-skill.md) (Per), [Barter](../skills/barter-skill.md) (Fel), [Climb](../skills/climb-skill.md) (S) +10, [Command](../skills/command-skill.md) (Fel) +20, [Commerce](../skills/commerce-skill.md) (Fel) +10, [Concealment](../skills/concealment-skill.md) (Ag) +20, [Dodge](../skills/dodge-skill.md) (Ag) +20, [Forbidden Lore](../skills/forbidden-lore-skill.md) (the Warp) (Int), [Intimidate](../skills/intimidate-skill.md) (S), [Silent Move](../skills/silent-move-skill.md) (Ag) +20, [Speak Language](../skills/speak-language-skill.md) (Low Gothic, Kroot, Tau) (Int), [Survival](../skills/survival-skill.md) (Int) +20), [Tracking](../skills/tracking-skill.md) (Int) +10
 
 **Talents:** [Air of Authority](../talents/air-of-authority.md), [Basic Weapon Training](../talents/basic-weapon-training.md) (Universal), [Berserk Charge](../talents/berserk-charge.md), [Combat Sense](../talents/combat-sense.md), [Exotic Weapon Training](../talents/exotic-weapon-training.md) (Kroot, Pulse), [Furious Assault](../talents/furious-assault.md), [Heightened Senses](../talents/heightened-senses.md) (Hearing, Sight), [Iron Jaw](../talents/iron-jaw.md), [Leap Up](../talents/leap-up.md), [Lightning Attack](../talents/lightning-attack.md), [Lightning Reflexes](../talents/lightning-reflexes.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Universal), [Pistol Weapon Training](../talents/pistol-weapon-training.md) (Universal), [Nerves of Steel](../talents/nerves-of-steel.md), [Resistance](../talents/resistance.md) (Fear), [Sprint](../talents/sprint.md), [Step Aside](../talents/step-aside.md), [Swift Attack](../talents/swift-attack.md), [True Grit](../talents/true-grit.md)
 
@@ -47,7 +47,7 @@ sources:
 
 ### Special rules
 
-**Fieldcraft:** Kroot gain a +10 bonus to all Concealment, Shadowing, and Silent Move Tests. In addition, Kroot treat forests, jungles, and similar environments as clear terrain.
+**Fieldcraft:** Kroot gain a +10 bonus to all [Concealment](../skills/concealment-skill.md), [Shadowing](../skills/shadowing-skill.md), and [Silent Move](../skills/silent-move-skill.md) Tests. In addition, Kroot treat forests, jungles, and similar environments as clear terrain.
 
 _Source: RT Stars of Inequity, p. 140_
 

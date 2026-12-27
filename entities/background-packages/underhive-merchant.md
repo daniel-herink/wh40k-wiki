@@ -3,7 +3,7 @@ title: "Underhive Merchant"
 slug: underhive-merchant
 type: background-package
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dh1]
 tags: [background-package, line-dh1]
 sources:
@@ -22,7 +22,7 @@ Dark Heresy [background package](background-packages.md), chosen at character cr
 
 ## Effects
 
-**Skills:** The character is trained in one of the following skills: Barter, Evaluate, Trade (Armourer), or Trade (Merchant).
+**Skills:** The character is trained in one of the following skills: [Barter](../skills/barter-skill.md), [Evaluate](../skills/evaluate-skill.md), [Trade](../skills/trade-skill.md) (Armourer), or [Trade](../skills/trade-skill.md) (Merchant).
 
 **Talents:** The character gains a [Basic Weapon Training](../talents/basic-weapon-training.md) Talent of his choice.
 

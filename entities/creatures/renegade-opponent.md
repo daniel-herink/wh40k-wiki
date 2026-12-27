@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 12
 
-**Skills:** Awareness (Per), Common Lore (Expanse, Imperium) (Int), Chem-Use (Int), Intimidate (S) +10, Speak Language (Low Gothic) (Int), either Deceive (Fel) and Tech-Use (Int) or Forbidden Lore (pick one) (Int) and Secret Tongue (as appropriate) (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Common Lore](../skills/common-lore-skill.md) (Expanse, Imperium) (Int), [Chem-Use](../skills/chem-use-skill.md) (Int), [Intimidate](../skills/intimidate-skill.md) (S) +10, [Speak Language](../skills/speak-language-skill.md) (Low Gothic) (Int), either [Deceive](../skills/deceive-skill.md) (Fel) and [Tech-Use](../skills/tech-use-skill.md) (Int) or [Forbidden Lore](../skills/forbidden-lore-skill.md) (pick one) (Int) and Secret Tongue (as appropriate) (Int)
 
 **Talents:** [Basic Weapon Training](../talents/basic-weapon-training.md) (SP), [Jaded](../talents/jaded.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Chain, Primitive, Thrown), [Pistol Training](../talents/pistol-training.md) (Las, SP), [Peer](../talents/peer.md) (Criminal or Renegade)
 

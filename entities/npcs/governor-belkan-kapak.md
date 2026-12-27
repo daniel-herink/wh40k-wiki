@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 12
 
-**Skills:** Awareness (Per) +10, Blather (Fel) +10, Carouse (T) +20, Charm (Fel) +20, Command (Fel), Common Lore (Imperium) (Int), Deceive (Fel) +20, Gamble (Int) +20, Literacy (Int), Scrutiny (Per) +20, Sleight of Hand (Ag), Speak Language (High Gothic, Low Gothic) (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +10, [Blather](../skills/blather-skill.md) (Fel) +10, [Carouse](../skills/carouse-skill.md) (T) +20, [Charm](../skills/charm-skill.md) (Fel) +20, [Command](../skills/command-skill.md) (Fel), [Common Lore](../skills/common-lore-skill.md) (Imperium) (Int), [Deceive](../skills/deceive-skill.md) (Fel) +20, [Gamble](../skills/gamble-skill.md) (Int) +20, [Literacy](../skills/literacy-skill.md) (Int), [Scrutiny](../skills/scrutiny-skill.md) (Per) +20, [Sleight of Hand](../skills/sleight-of-hand-skill.md) (Ag), [Speak Language](../skills/speak-language-skill.md) (High Gothic, Low Gothic) (Int)
 
 **Talents:** [Air of Authority](../talents/air-of-authority.md), [Decadence](../talents/decadence.md), [Good Reputation](../talents/good-reputation.md) (Administratum), [Light Sleeper](../talents/light-sleeper.md), [Master Orator](../talents/master-orator.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Primitive, Universal), [Paranoia](../talents/paranoia.md), [Peer](../talents/peer.md) (Administratum, Nobles), [Pistol Weapon Training](../talents/pistol-weapon-training.md) (Universal), [Total Recall](../talents/total-recall.md)
 

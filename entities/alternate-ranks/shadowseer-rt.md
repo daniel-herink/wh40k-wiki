@@ -3,7 +3,7 @@ title: "Shadowseer (RT)"
 slug: shadowseer-rt
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt]
 tags: [alternate-rank, line-rt, fan-made]
 authority: fan
@@ -33,15 +33,15 @@ Careers: [Aeldari Harlequin](../careers/aeldari-harlequin-rt.md).
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Navigate (Webway) | 200 | Skill | — |
-| Navigate (Webway) +10 | 200 | Skill | Navigate (Webway) |
-| Navigate (Webway) +20 | 200 | Skill | Navigate (Webway) +10 |
-| Psyniscience | 200 | Skill | — |
-| Psyniscience +10 | 200 | Skill | Psyniscience |
-| Psyniscience +20 | 200 | Skill | Psyniscience +10 |
-| Invocation | 200 | Skill | — |
-| Invocation +10 | 200 | Skill | Invocation |
-| Invocation +20 | 200 | Skill | Invocation +10 |
+| [Navigate](../skills/navigate-skill.md) (Webway) | 200 | Skill | — |
+| [Navigate](../skills/navigate-skill.md) (Webway) +10 | 200 | Skill | Navigate (Webway) |
+| [Navigate](../skills/navigate-skill.md) (Webway) +20 | 200 | Skill | Navigate (Webway) +10 |
+| [Psyniscience](../skills/psyniscience-skill.md) | 200 | Skill | — |
+| [Psyniscience](../skills/psyniscience-skill.md) +10 | 200 | Skill | Psyniscience |
+| [Psyniscience](../skills/psyniscience-skill.md) +20 | 200 | Skill | Psyniscience +10 |
+| [Invocation](../skills/invocation-skill.md) | 200 | Skill | — |
+| [Invocation](../skills/invocation-skill.md) +10 | 200 | Skill | Invocation |
+| [Invocation](../skills/invocation-skill.md) +20 | 200 | Skill | Invocation +10 |
 | [Psy Rating +1 x8](../talents/psy-rating.md) | 200 | Talent | — |
 | [Favoured by the Warp](../talents/favoured-by-the-warp.md) | 500 | Talent | WP 35 |
 | [Improved Warp Sense](../talents/improved-warp-sense.md) | 500 | Talent | Warp Sense |

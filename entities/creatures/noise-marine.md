@@ -25,7 +25,7 @@ sources:
 
 **Wounds:** 28
 
-**Skills:** Awareness (Per), Command (Fel) +10, Dodge (Ag) +10, Forbidden Lore (Daemons, Warp) (Int), Intimidate (S) +20, Lip Reading (Per), Literacy (Int), Performer (Fel) +10, Psyniscience (Per), Scrutiny (Per), Speak Language (Low Gothic) (Int), Survival (Int), Swim (S)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Command](../skills/command-skill.md) (Fel) +10, [Dodge](../skills/dodge-skill.md) (Ag) +10, [Forbidden Lore](../skills/forbidden-lore-skill.md) (Daemons, Warp) (Int), [Intimidate](../skills/intimidate-skill.md) (S) +20, [Lip Reading](../skills/lip-reading-skill.md) (Per), [Literacy](../skills/literacy-skill.md) (Int), [Performer](../skills/performer-skill.md) (Fel) +10, [Psyniscience](../skills/psyniscience-skill.md) (Per), [Scrutiny](../skills/scrutiny-skill.md) (Per), [Speak Language](../skills/speak-language-skill.md) (Low Gothic) (Int), [Survival](../skills/survival-skill.md) (Int), [Swim](../skills/swim-skill.md) (S)
 
 **Talents:** [Astartes Weapon Training](../talents/astartes-weapon-training.md), [Diehard](../talents/die-hard.md), [Fearless](../talents/fearless.md), [Feedback Screech](../talents/feedback-screech.md), [Hatred](../talents/hatred.md) (Loyalist Space Marines), [Heightened Senses](../talents/heightened-senses.md) (All), [Jaded](../talents/jaded.md), [Lightning Reflexes](../talents/lightning-reflexes.md), [Litany of Hate](../talents/litany-of-hate.md), [Quick Draw](../talents/quick-draw.md), [Rapid Reload](../talents/rapid-reload.md), [Swift Attack](../talents/swift-attack.md), [True Grit](../talents/true-grit.md)
 

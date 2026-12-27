@@ -33,7 +33,7 @@ sources:
 | Armour | — | — | — | 3 | 2 | 2 |
 | Total defence | 5 | 5 | 5 | 8 | 7 | 7 |
 
-**Skills:** Athletics (S), Dodge (Ag), Intimidate (S) +10, Commerce (Int), Survival (Per)
+**Skills:** [Athletics](../skills/athletics-skill.md) (S), [Dodge](../skills/dodge-skill.md) (Ag), [Intimidate](../skills/intimidate-skill.md) (S) +10, [Commerce](../skills/commerce-skill.md) (Int), [Survival](../skills/survival-skill.md) (Per)
 
 **Talents:** [Crushing Blow](../talents/crushing-blow.md), [Technical Knock](../talents/technical-knock.md)
 

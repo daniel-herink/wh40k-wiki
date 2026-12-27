@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 4
 
-**Skills:** Athletics (S), Awareness (Per) +20, Charm (Fel) +10, Command (Fel) +20, Common Lore (Imperium, Imperial Guard, Imperial Navy, War) (Int), Dodge (Ag), Inquiry (Fel) +10, Interrogation (WP) +10, Intimidate (S) +20, Scholastic Lore (Judgement, Tactica Imperialis) (Int) +10, Scrutiny (Per) +10
+**Skills:** [Athletics](../skills/athletics-skill.md) (S), [Awareness](../skills/awareness-skill.md) (Per) +20, [Charm](../skills/charm-skill.md) (Fel) +10, [Command](../skills/command-skill.md) (Fel) +20, [Common Lore](../skills/common-lore-skill.md) (Imperium, Imperial Guard, Imperial Navy, War) (Int), [Dodge](../skills/dodge-skill.md) (Ag), [Inquiry](../skills/inquiry-skill.md) (Fel) +10, [Interrogation](../skills/interrogation-skill.md) (WP) +10, [Intimidate](../skills/intimidate-skill.md) (S) +20, [Scholastic Lore](../skills/scholastic-lore-skill.md) (Judgement, Tactica Imperialis) (Int) +10, [Scrutiny](../skills/scrutiny-skill.md) (Per) +10
 
 **Talents:** [Ambidextrous](../talents/ambidextrous.md), [Air of Authority](../talents/air-of-authority.md), [Crack Shot](../talents/crack-shot.md), [Deadeye Shot](../talents/deadeye-shot.md), [Die Hard](../talents/die-hard.md), [Fearless](../talents/fearless.md), [Nerves of Steel](../talents/nerves-of-steel.md), [Hatred](../talents/hatred.md) (Traitors), [Lightning Attack](../talents/lightning-attack.md), [Quick Draw](../talents/quick-draw.md), [Rapid Reload](../talents/rapid-reload.md), [Sharpshooter](../talents/sharpshooter.md), [Sidearm](../talents/sidearm.md), Summary Execution, [Swift Attack](../talents/swift-attack.md), [Two-weapon Wielder](../talents/two-weapon-wielder.md) (Melee, Ranged), [Unshakeable Faith](../talents/unshakeable-faith.md)
 

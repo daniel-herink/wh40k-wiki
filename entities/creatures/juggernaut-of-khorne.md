@@ -40,7 +40,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Wounds:** 20
 
-**Skills:** Awareness (Per) +20
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +20
 
 **Talents:** [Berserk Charge](../talents/berserk-charge.md), [Frenzy](../talents/frenzy.md)
 
@@ -88,7 +88,7 @@ _Source: DH1 Creatures Anathema, p. 121_
 
 **Wounds:** 20
 
-**Skills:** Awareness (Per) +20
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +20
 
 **Talents:** [Berserk Charge](../talents/berserk-charge.md), [Frenzy](../talents/frenzy.md)
 
@@ -132,7 +132,7 @@ _Source: DH1 Daemon Hunter, p. 101_
 
 **Total TB:** 10
 
-**Skills:** Awareness (Per) +20
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +20
 
 **Talents:** [Berserk Charge](../talents/berserk-charge.md), [Frenzy](../talents/frenzy.md)
 
@@ -180,7 +180,7 @@ _Source: BC Core Rulebook, p. 356_
 
 **Armour:** 6 on all locations, total defence 16
 
-**Skills:** Awareness (Per) +20
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +20
 
 **Talents:** [Devastating Assault](../talents/devastating-assault.md), [Frenzy](../talents/frenzy.md), [Hammer Blow](../talents/hammer-blow.md), [Iron Jaw](../talents/iron-jaw.md), [Thunder Charge](../talents/thunder-charge.md)
 
@@ -192,7 +192,7 @@ _Source: BC Core Rulebook, p. 356_
 
 #### Special rules
 
-**Bloodcrushers:** Bloodletters, Heralds of Khorne, and even some mortals who have gained the Blood God's favour may be granted a Juggernaut to use as a mount. If the rider ever fails the special Wrangling use of the Survival skill test to control its Juggernaut steed, the beast automatically becomes Frenzied per the Frenzy talent (see page 127 of the Dark Heresy Core Rulebook). During each of its turns, it must perform a Charge action towards the nearest character, friend or foe, until its rider restrains it through a successful Survival test.
+**Bloodcrushers:** Bloodletters, Heralds of Khorne, and even some mortals who have gained the Blood God's favour may be granted a Juggernaut to use as a mount. If the rider ever fails the special Wrangling use of the [Survival](../skills/survival-skill.md) skill test to control its Juggernaut steed, the beast automatically becomes Frenzied per the Frenzy talent (see page 127 of the Dark Heresy Core Rulebook). During each of its turns, it must perform a Charge action towards the nearest character, friend or foe, until its rider restrains it through a successful Survival test.
 
 _Source: DH2 Enemies Beyond, p. 109_
 

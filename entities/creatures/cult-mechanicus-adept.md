@@ -30,7 +30,7 @@ sources:
 
 **Armour:** 1 on all locations, total defence 4
 
-**Skills:** Tech-Use (Int)
+**Skills:** [Tech-Use](../skills/tech-use-skill.md) (Int)
 
 **Talents:** [Technical Knock](../talents/technical-knock.md)
 

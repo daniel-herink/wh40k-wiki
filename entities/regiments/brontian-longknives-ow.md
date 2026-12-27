@@ -19,7 +19,7 @@ Only War [regiment](regiments.md). The rules are those of the Brontian Longknive
 
 **Characteristic Modifiers:** +3 Agility, +3 Fellowship, –3 Intelligence +3 Strength, +2 Weapon Skill.
 
-**Starting Skills:** Athletics, Deceive, Common Lore (Imperium).
+**Starting Skills:** [Athletics](../skills/athletics-skill.md), [Deceive](../skills/deceive-skill.md), [Common Lore](../skills/common-lore-skill.md) (Imperium).
 
 **Starting Talents:** [Die Hard](../talents/die-hard.md), [Heightened Senses](../talents/heightened-senses.md) (Hearing) or [Paranoia](../talents/paranoia.md) or [Unremarkable](../talents/unremarkable.md), [Rapid Reload](../talents/rapid-reload.md), Street Fighter.
 
@@ -37,7 +37,7 @@ The people of Bront grow up surrounded by crowds, and they are used to weaving t
 
 ### Hive-bound
 
-Brontians seldom endure the horrors of the open sky or suffer the indignities of the great outdoors. Whilst outside of an enclosed or artificial environment (such as a hive city, starship or similar), they suffer a –10 penalty to all Survival Tests due to their continued unfamiliarity with such places.
+Brontians seldom endure the horrors of the open sky or suffer the indignities of the great outdoors. Whilst outside of an enclosed or artificial environment (such as a hive city, starship or similar), they suffer a –10 penalty to all [Survival](../skills/survival-skill.md) Tests due to their continued unfamiliarity with such places.
 
 ## How it was created
 

@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 5
 
-**Skills:** Forbidden Lore (Daemonology) (Int), Forbidden Lore (Heresy) (Int), Intimidate (S), Parry (WS)
+**Skills:** [Forbidden Lore](../skills/forbidden-lore-skill.md) (Daemonology) (Int), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Heresy) (Int), [Intimidate](../skills/intimidate-skill.md) (S), [Parry](../skills/parry-skill.md) (WS)
 
 **Talents:** [Frenzy](../talents/frenzy.md), [Lightning Attack](../talents/lightning-attack.md)
 

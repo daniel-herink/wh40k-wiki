@@ -33,7 +33,7 @@ sources:
 | Armour | 1 | 2 | 2 | 2 | 2 | 2 |
 | Total defence | 4 | 5 | 5 | 5 | 5 | 5 |
 
-**Skills:** Charm (Fel) +10, Commerce (Int) +30, Deceive (Fel) +20, Survival (Per) +10
+**Skills:** [Charm](../skills/charm-skill.md) (Fel) +10, [Commerce](../skills/commerce-skill.md) (Int) +30, [Deceive](../skills/deceive-skill.md) (Fel) +20, [Survival](../skills/survival-skill.md) (Per) +10
 
 **Talents:** [Disarm](../talents/disarm.md), [Peer](../talents/peer.md) (Desoleum Waste Dwellers)
 
@@ -46,7 +46,7 @@ sources:
 
 ### Special rules
 
-**Everything for Everyone:** Should an Acolyte succeed in a Commerce test with Trels in order to obtain an item (see “The Emperor Provides” on page 143 of the Dark Heresy Core Rulebook), he gains a +20 bonus on his Requisition test rather than the standard +10 bonus. The GM should make the final determination as to what items Trels has on hand, however, and their Availability.
+**Everything for Everyone:** Should an Acolyte succeed in a [Commerce](../skills/commerce-skill.md) test with Trels in order to obtain an item (see “The Emperor Provides” on page 143 of the Dark Heresy Core Rulebook), he gains a +20 bonus on his Requisition test rather than the standard +10 bonus. The GM should make the final determination as to what items Trels has on hand, however, and their Availability.
 
 _Source: DH2 Forgotten Gods, p. 48_
 

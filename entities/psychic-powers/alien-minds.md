@@ -3,7 +3,7 @@ title: "Alien Minds"
 slug: alien-minds
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dw]
 tags: [psychic-power, telepathy, line-dw]
 sources:
@@ -28,6 +28,6 @@ Discipline: [Telepathy](../psychic-disciplines/telepathy.md)
 
 ### Deathwatch
 
-By reading the moods and surface thoughts of nearby aliens the Librarian can anticipate their actions and gain insight into their intentions. The Librarian chooses a number of xenos in range, equal to or less than his PR, to be affected by this power. Each affected alien must then make an Opposed Willpower Test with the Librarian to hide their thoughts from him. Those that fail suffer a –5 x PR penalty to Dodge and Parry Tests against the Librarian in the following Turn. In addition, the GM can provide the player with some limited insight into the affected aliens’ actions on the following Turn such as where they intend to move, which weapons they are going to use or if they are planning on attacking or retreating.
+By reading the moods and surface thoughts of nearby aliens the Librarian can anticipate their actions and gain insight into their intentions. The Librarian chooses a number of xenos in range, equal to or less than his PR, to be affected by this power. Each affected alien must then make an Opposed Willpower Test with the Librarian to hide their thoughts from him. Those that fail suffer a –5 x PR penalty to [Dodge](../skills/dodge-skill.md) and [Parry](../skills/parry-skill.md) Tests against the Librarian in the following Turn. In addition, the GM can provide the player with some limited insight into the affected aliens’ actions on the following Turn such as where they intend to move, which weapons they are going to use or if they are planning on attacking or retreating.
 
 _Source: DW Rites of Battle, p. 117_

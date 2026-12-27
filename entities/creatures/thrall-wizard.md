@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 2
 
-**Skills:** Forbidden Lore (Daemonology, Heresy, The Warp) (Int), Linguistics (Chaos Marks, Low Gothic) (Int)
+**Skills:** [Forbidden Lore](../skills/forbidden-lore-skill.md) (Daemonology, Heresy, The Warp) (Int), [Linguistics](../skills/linguistics-skill.md) (Chaos Marks, Low Gothic) (Int)
 
 **Talents:** Soul-Tap (see below)
 

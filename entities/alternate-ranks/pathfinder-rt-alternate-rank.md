@@ -3,7 +3,7 @@ title: "Pathfinder (RT, alternate rank)"
 slug: pathfinder-rt-alternate-rank
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [rt]
 tags: [alternate-rank, line-rt]
 sources:
@@ -45,27 +45,27 @@ Talents and traits introduced here: [Guided Precision](../talents/guided-precisi
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Awareness +10 | 100 | Skill | Awareness |
-| Concealment | 100 | Skill | — |
-| Silent Move +10 | 100 | Skill | Silent Move |
-| Sleight of Hand | 100 | Skill | — |
-| Tracking | 100 | Skill | — |
-| Concealment +10 | 200 | Skill | Concealment |
-| Dodge +10 | 200 | Skill | Dodge |
-| Navigate (Surface) +10 | 200 | Skill | Navigate (Surface) |
-| Tracking +10 | 200 | Skill | Tracking |
+| [Awareness](../skills/awareness-skill.md) +10 | 100 | Skill | Awareness |
+| [Concealment](../skills/concealment-skill.md) | 100 | Skill | — |
+| [Silent Move](../skills/silent-move-skill.md) +10 | 100 | Skill | Silent Move |
+| [Sleight of Hand](../skills/sleight-of-hand-skill.md) | 100 | Skill | — |
+| [Tracking](../skills/tracking-skill.md) | 100 | Skill | — |
+| [Concealment](../skills/concealment-skill.md) +10 | 200 | Skill | Concealment |
+| [Dodge](../skills/dodge-skill.md) +10 | 200 | Skill | Dodge |
+| [Navigate](../skills/navigate-skill.md) (Surface) +10 | 200 | Skill | Navigate (Surface) |
+| [Tracking](../skills/tracking-skill.md) +10 | 200 | Skill | Tracking |
 | [Combat Sense](../talents/combat-sense.md) | 200 | Talent | Per 40 |
 | [Paranoia](../talents/paranoia.md) | 200 | Talent | — |
 | [Unremarkable](../talents/unremarkable.md) | 200 | Talent | — |
-| Demolitions | 300 | Skill | — |
-| Navigate (Surface) +20 | 300 | Skill | Navigate (Surface) +10 |
-| Security | 300 | Skill | — |
-| Shadowing | 300 | Skill | — |
+| [Demolitions](../skills/demolition-skill.md) | 300 | Skill | — |
+| [Navigate](../skills/navigate-skill.md) (Surface) +20 | 300 | Skill | Navigate (Surface) +10 |
+| [Security](../skills/security-skill.md) | 300 | Skill | — |
+| [Shadowing](../skills/shadowing-skill.md) | 300 | Skill | — |
 | [Deadeye Shot](../talents/deadeye-shot.md) | 300 | Talent | BS 30 |
 | [Guided Precision](../talents/guided-precision.md) | 300 | Talent | BS 40, Deadeye Shot |
 | [Hard Target](../talents/hard-target.md) | 300 | Talent | Ag 40 |
-| Demolition +10 | 400 | Skill | Demolition |
-| Silent Move +20 | 400 | Skill | Silent Move +10 |
+| [Demolition](../skills/demolition-skill.md) +10 | 400 | Skill | Demolition |
+| [Silent Move](../skills/silent-move-skill.md) +20 | 400 | Skill | Silent Move +10 |
 | [Hip Shooting](../talents/hip-shooting.md) | 500 | Talent | BS 40, Ag 40 |
 | [Last Man Standing](../talents/last-man-standing.md) | 500 | Talent | Nerves of Steel |
 | [Talented (Silent Move)](../talents/talented.md) | 500 | Talent | — |

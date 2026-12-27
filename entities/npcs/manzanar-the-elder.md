@@ -3,7 +3,7 @@ title: "Manzanar the Elder"
 slug: manzanar-the-elder
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [npc, chaos-space-marines, line-dw]
 sources:
@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** –
 
-**Skills:** Awareness (Per), Command (Fel) +10, Dodge (Ag) +10, Forbidden Lore (Daemonology, The Warp) (Int), Intimidate (S) +20, Literacy (Int), Scrutiny (Per), Speak Language (Low Gothic, Unholy Tongue) (Int), Survival (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Command](../skills/command-skill.md) (Fel) +10, [Dodge](../skills/dodge-skill.md) (Ag) +10, [Forbidden Lore](../skills/forbidden-lore-skill.md) (Daemonology, The Warp) (Int), [Intimidate](../skills/intimidate-skill.md) (S) +20, [Literacy](../skills/literacy-skill.md) (Int), [Scrutiny](../skills/scrutiny-skill.md) (Per), [Speak Language](../skills/speak-language-skill.md) (Low Gothic, Unholy Tongue) (Int), [Survival](../skills/survival-skill.md) (Int)
 
 **Talents:** [Bolter Drill](../talents/bolter-drill.md), [Crack Shot](../talents/crack-shot.md), [Die Hard](../talents/die-hard.md), [Fearless](../talents/fearless.md), [Frenzy](../talents/frenzy.md), [Hatred](../talents/hatred.md) (Loyalist Space Marines), [Jaded](../talents/jaded.md), [Killing Strike](../talents/killing-strike.md), [Legion Weapon Training](../talents/legion-weapon-training.md), [Swift Attack](../talents/swift-attack.md)
 

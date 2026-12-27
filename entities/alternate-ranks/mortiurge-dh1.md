@@ -46,11 +46,11 @@ Effects: The weapon loses the [Scatter](../qualities/scatter-quality.md) Quality
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
 | [Marksman](../talents/marksman.md) | 100 | Talent | BS 35 |
-| Shadowing | 100 | Skill | — |
-| Shadowing +10 | 100 | Skill | Shadowing |
-| Shadowing +20 | 100 | Skill | Shadowing +10 |
-| Scholastic Lore (Judgment) +10 | 200 | Skill | Scholastic Lore (Judgement) |
-| Scholastic Lore (Judgment) +20 | 300 | Skill | Scholastic Lore (Judgement) +10 |
+| [Shadowing](../skills/shadowing-skill.md) | 100 | Skill | — |
+| [Shadowing](../skills/shadowing-skill.md) +10 | 100 | Skill | Shadowing |
+| [Shadowing](../skills/shadowing-skill.md) +20 | 100 | Skill | Shadowing +10 |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Judgment) +10 | 200 | Skill | Scholastic Lore (Judgement) |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Judgment) +20 | 300 | Skill | Scholastic Lore (Judgement) +10 |
 | [Talented (Security)](../talents/talented.md) | 200 | Talent | — |
 | [Talented (Shadowing)](../talents/talented.md) | 200 | Talent | — |
 | [Crack Shot](../talents/crack-shot.md) | 200 | Talent | BS 40 |

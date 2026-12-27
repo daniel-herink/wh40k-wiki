@@ -26,7 +26,7 @@ sources:
 
 **Wounds:** 160
 
-**Skills:** Awareness (Per), Psyniscience (Per) +10, Swim (S), Tracking (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Psyniscience](../skills/psyniscience-skill.md) (Per) +10, [Swim](../skills/swim-skill.md) (S), [Tracking](../skills/tracking-skill.md) (Int)
 
 **Talents:** [Ambidextrous](../talents/ambidextrous.md), [Combat Master](../talents/combat-master.md), [Fearless](../talents/fearless.md), [Furious Assault](../talents/furious-assault.md), [Heightened Senses](../talents/heightened-senses.md) (Hearing, Touch), [Lightning Attack](../talents/lightning-attack.md), [Psy Rating](../talents/psy-rating.md) (5), [Swift Attack](../talents/swift-attack.md), [Two weapon Wielder](../talents/two-weapon-wielder.md) (Melee), [Warp Sense](../talents/warp-sense.md)
 

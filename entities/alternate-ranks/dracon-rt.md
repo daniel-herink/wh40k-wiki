@@ -3,7 +3,7 @@ title: "Dracon (RT)"
 slug: dracon-rt
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt]
 tags: [alternate-rank, line-rt, fan-made]
 authority: fan
@@ -35,15 +35,15 @@ Talents and traits introduced here: [Ancient Nemesis](../talents/ancient-nemesis
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Command | 200 | Skill | — |
-| Command +10 | 200 | Skill | Command |
-| Command +20 | 200 | Skill | Command +10 |
-| Logic | 200 | Skill | — |
-| Logic +10 | 200 | Skill | Logic |
-| Logic +20 | 200 | Skill | Logic +10 |
-| Survival | 200 | Skill | — |
-| Survival +10 | 200 | Skill | Survival |
-| Charm | 200 | Skill | — |
+| [Command](../skills/command-skill.md) | 200 | Skill | — |
+| [Command](../skills/command-skill.md) +10 | 200 | Skill | Command |
+| [Command](../skills/command-skill.md) +20 | 200 | Skill | Command +10 |
+| [Logic](../skills/logic-skill.md) | 200 | Skill | — |
+| [Logic](../skills/logic-skill.md) +10 | 200 | Skill | Logic |
+| [Logic](../skills/logic-skill.md) +20 | 200 | Skill | Logic +10 |
+| [Survival](../skills/survival-skill.md) | 200 | Skill | — |
+| [Survival](../skills/survival-skill.md) +10 | 200 | Skill | Survival |
+| [Charm](../skills/charm-skill.md) | 200 | Skill | — |
 | [Blademaster](../talents/blademaster.md) | 300 | Talent | WS 30 |
 | [Air of Authority](../talents/air-of-authority.md) | 500 | Talent | Fel 30 |
 | [Agony from Afar](../talents/agony-from-afar.md) | 500 | Talent | Deadeye Shot, Per 45, Power through Pain |

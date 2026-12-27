@@ -3,7 +3,7 @@ title: "Marines Errant Chapter Advances (DW)"
 slug: marines-errant-chapter-advances-dw
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dw]
 tags: [chapter-advances, line-dw]
 sources:
@@ -20,15 +20,15 @@ Solo and Squad Mode abilities: [Marines Errant](../mode-abilities/marines-errant
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Command | 100 | Skill | — |
-| Command +10 | 200 | Skill | Command |
-| Command +20 | 300 | Skill | Command +10 |
-| Navigation (Stellar) | 100 | Skill | — |
-| Navigation (Stellar) +10 | 200 | Skill | Navigation (Stellar) |
-| Navigation (Stellar) +20 | 300 | Skill | Navigation (Stellar) +10 |
-| Pilot (Space Craft) | 100 | Skill | — |
-| Pilot (Space Craft) +10 | 200 | Skill | Pilot (Space Craft) |
-| Pilot (Space Craft) +20 | 300 | Skill | Pilot (Space Craft) +10 |
+| [Command](../skills/command-skill.md) | 100 | Skill | — |
+| [Command](../skills/command-skill.md) +10 | 200 | Skill | Command |
+| [Command](../skills/command-skill.md) +20 | 300 | Skill | Command +10 |
+| [Navigation](../skills/navigation-skill.md) (Stellar) | 100 | Skill | — |
+| [Navigation](../skills/navigation-skill.md) (Stellar) +10 | 200 | Skill | Navigation (Stellar) |
+| [Navigation](../skills/navigation-skill.md) (Stellar) +20 | 300 | Skill | Navigation (Stellar) +10 |
+| [Pilot](../skills/pilot-skill.md) (Space Craft) | 100 | Skill | — |
+| [Pilot](../skills/pilot-skill.md) (Space Craft) +10 | 200 | Skill | Pilot (Space Craft) |
+| [Pilot](../skills/pilot-skill.md) (Space Craft) +20 | 300 | Skill | Pilot (Space Craft) +10 |
 | [Good Reputation (Imperial Navy)](../talents/good-reputation.md) | 300 | Talent | Fel 50, Peer (Imperial Navy) |
 | [Peer (Imperial Navy)](../talents/peer.md) | 300 | Talent | Fel 30 |
 | [Talented (Pilot)](../talents/talented.md) | 500 | Talent | — |

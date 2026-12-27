@@ -31,7 +31,7 @@ sources:
 
 **Total TB:** 13
 
-**Skills:** Awareness (Int), Survival (Per) +20
+**Skills:** [Awareness](../skills/awareness-skill.md) (Int), [Survival](../skills/survival-skill.md) (Per) +20
 
 **Talents:** [Berserk Charge](../talents/berserk-charge.md), [Fearless](../talents/fearless.md), [Furious Assault](../talents/furious-assault.md), [Sprint](../talents/sprint.md)
 

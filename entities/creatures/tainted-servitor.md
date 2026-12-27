@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 13
 
-**Skills:** Athletics (+10), Awareness (+0), Parry (+10), Stealth (+0)
+**Skills:** [Athletics](../skills/athletics-skill.md) (+10), [Awareness](../skills/awareness-skill.md) (+0), [Parry](../skills/parry-skill.md) (+10), [Stealth](../skills/stealth-skill.md) (+0)
 
 **Talents:** [Berserk Charge](../talents/berserk-charge.md), [Flesh Render](../talents/flesh-render.md), [Frenzy](../talents/frenzy.md), [Sound Constitution](../talents/sound-constitution.md) (1), Two Weapon Fighting, [Weapon Training](../talents/weapon-training.md) (Chain), [Crushing Blow](../talents/crushing-blow.md)
 

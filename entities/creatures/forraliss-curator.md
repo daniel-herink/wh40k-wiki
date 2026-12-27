@@ -33,7 +33,7 @@ sources:
 | Armour | — | 3 | 3 | 3 | 3 | 3 |
 | Total defence | 3 | 6 | 6 | 6 | 6 | 6 |
 
-**Skills:** Charm (Fel), Commerce (Int)
+**Skills:** [Charm](../skills/charm-skill.md) (Fel), [Commerce](../skills/commerce-skill.md) (Int)
 
 **Talents:** [Jaded](../talents/jaded.md)
 
@@ -45,7 +45,7 @@ sources:
 
 ### Special rules
 
-**Going Blue:** Any Curator can also be used as a Cerulean Pact smuggler, or accomplice to these Faceless Traders. In such cases, the NPC could be equipped with Eldar or other xenos gear as well as the Forbidden Lore (Xenos-Craftworld Eldar) skill.
+**Going Blue:** Any Curator can also be used as a Cerulean Pact smuggler, or accomplice to these Faceless Traders. In such cases, the NPC could be equipped with Eldar or other xenos gear as well as the [Forbidden Lore](../skills/forbidden-lore-skill.md) (Xenos-Craftworld Eldar) skill.
 
 _Source: DH2 Enemies Without, p. 80_
 

@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 3
 
-**Skills:** Athletics (S), Awareness (Per), Command (Fel), Common Lore (War), Deceive (Fel) +10, Dodge (Ag), Linguistics (Low Gothic) (Int), Navigate (Surface) (Int), Operate (Ground) (Ag), Parry (WS), Scrutiny (Per), Stealth (Ag), Survival (Per) +10
+**Skills:** [Athletics](../skills/athletics-skill.md) (S), [Awareness](../skills/awareness-skill.md) (Per), [Command](../skills/command-skill.md) (Fel), [Common Lore](../skills/common-lore-skill.md) (War), [Deceive](../skills/deceive-skill.md) (Fel) +10, [Dodge](../skills/dodge-skill.md) (Ag), [Linguistics](../skills/linguistics-skill.md) (Low Gothic) (Int), [Navigate](../skills/navigate-skill.md) (Surface) (Int), [Operate](../skills/operate-skill.md) (Ground) (Ag), [Parry](../skills/parry-skill.md) (WS), [Scrutiny](../skills/scrutiny-skill.md) (Per), [Stealth](../skills/stealth-skill.md) (Ag), [Survival](../skills/survival-skill.md) (Per) +10
 
 **Talents:** [Quick Draw](../talents/quick-draw.md), [Rapid Reload](../talents/rapid-reload.md), [Swift Attack](../talents/swift-attack.md), [Takedown](../talents/takedown.md), [Two-Weapon Wielder](../talents/two-weapon-wielder.md) (Melee, Ranged)
 

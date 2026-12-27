@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 3
 
-**Skills:** Charm (Fel) +20, Ciphers (Underworld) (Int) +10, Common Lore (Administratum, Koronus Expanse) (Int), Deceive (Fel) +20, Forbidden Lore (Pirates, Xenos) (Int), Forbidden Lore (Daemonology, Heresy, The Warp) (Int) +10, Inquiry (Fel) +10, Interrogation (WP), Scholastic Lore (Bureaucracy, Heraldry) (Int), Scrutiny (Per), Speak Language (High Gothic, Low Gothic) (Int)
+**Skills:** [Charm](../skills/charm-skill.md) (Fel) +20, [Ciphers](../skills/ciphers-skill.md) (Underworld) (Int) +10, [Common Lore](../skills/common-lore-skill.md) (Administratum, Koronus Expanse) (Int), [Deceive](../skills/deceive-skill.md) (Fel) +20, [Forbidden Lore](../skills/forbidden-lore-skill.md) (Pirates, Xenos) (Int), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Daemonology, Heresy, The Warp) (Int) +10, [Inquiry](../skills/inquiry-skill.md) (Fel) +10, [Interrogation](../skills/interrogation-skill.md) (WP), [Scholastic Lore](../skills/scholastic-lore-skill.md) (Bureaucracy, Heraldry) (Int), [Scrutiny](../skills/scrutiny-skill.md) (Per), [Speak Language](../skills/speak-language-skill.md) (High Gothic, Low Gothic) (Int)
 
 **Talents:** [Air of Authority](../talents/air-of-authority.md), [Jaded](../talents/jaded.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Universal), [Peer](../talents/peer.md) (Nobility, Administratum, Underworld), [Pistol Weapon Training](../talents/pistol-weapon-training.md) (Universal), [Resistance](../talents/resistance.md) (Fear)
 
@@ -43,6 +43,6 @@ _Source: RT Hostile Acquisitions, p. 128_
 
 ## Description
 
-Both the Nemesis’ origins and motivations are hidden from the world at large and as such are not represented by any equipment or other readily visible means. They are however present in the large number of Forbidden Lore skills. Interactions with the Rak’Gol and the creatures of the warp has made the adversary Jaded and resistant to fear. As a Politico archetype, the villain has several social and manipulation skills, and a high Fellowship attribute.
+Both the Nemesis’ origins and motivations are hidden from the world at large and as such are not represented by any equipment or other readily visible means. They are however present in the large number of [Forbidden Lore](../skills/forbidden-lore-skill.md) skills. Interactions with the Rak’Gol and the creatures of the warp has made the adversary Jaded and resistant to fear. As a Politico archetype, the villain has several social and manipulation skills, and a high Fellowship attribute.
 
 _Source: RT Hostile Acquisitions, p. 128_

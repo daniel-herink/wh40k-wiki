@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 4
 
-**Skills:** Awareness (Per) +10, Medicae (Int) +20
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +10, [Medicae](../skills/medicae-skill.md) (Int) +20
 
 **Talents:** [Fearless](../talents/fearless.md), Master Chiurgeon
 

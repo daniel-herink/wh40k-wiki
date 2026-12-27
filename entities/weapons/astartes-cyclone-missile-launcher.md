@@ -3,7 +3,7 @@ title: "Astartes Cyclone Missile Launcher"
 slug: astartes-cyclone-missile-launcher
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dw]
 tags: [weapon, line-dw]
 sources:
@@ -27,7 +27,7 @@ _Source: DW Core Rulebook, p. 153_
 
 ## Category notes
 
-**Launchers** (DW Core Rulebook, p. 153): With their super-human strength, Space Marines are capable of throwing projectiles further than some Imperial weapons can shoot. This relegates grenade launchers to a secondary weapon, usually affixed to a bolter or similar convenient location. Missile launchers are the more frequent choice when a Mission calls for long-range firepower. Requisitioning a missile launcher includes the requisition of frag and/or krak missiles sufficient to keep the weapon loaded with whatever configuration of the two missile types is desired. Alternative missile types must be Requisitioned as normal. To use the various classes of launchers, a character must have the Pistol Training (Launcher), Basic Weapon Training (Launcher), or Heavy Weapon Training (Launcher) Talents. Setting explosives requires the Demolition skill (see Chapter III: Skills, pages 97-98).
+**Launchers** (DW Core Rulebook, p. 153): With their super-human strength, Space Marines are capable of throwing projectiles further than some Imperial weapons can shoot. This relegates grenade launchers to a secondary weapon, usually affixed to a bolter or similar convenient location. Missile launchers are the more frequent choice when a Mission calls for long-range firepower. Requisitioning a missile launcher includes the requisition of frag and/or krak missiles sufficient to keep the weapon loaded with whatever configuration of the two missile types is desired. Alternative missile types must be Requisitioned as normal. To use the various classes of launchers, a character must have the Pistol Training (Launcher), Basic Weapon Training (Launcher), or Heavy Weapon Training (Launcher) Talents. Setting explosives requires the [Demolition](../skills/demolition-skill.md) skill (see Chapter III: Skills, pages 97-98).
 
 ## Table notes
 

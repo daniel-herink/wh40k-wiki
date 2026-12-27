@@ -3,7 +3,7 @@ title: "Electro Graft Use"
 slug: electro-graft-use
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-26
 lines: [dh1, rt, dw]
 tags: [talent, line-dh1, line-rt, line-dw]
 sources:
@@ -24,13 +24,13 @@ sources:
 
 ## Rules text
 
-You have the ability to use an electro graft to access data points and commune with machine spirits. This grants you a +10 bonus to Common Lore, Inquiry or Tech-Use Tests whilst connected to a data point.
+You have the ability to use an electro graft to access data points and commune with machine spirits. This grants you a +10 bonus to [Common Lore](../skills/common-lore-skill.md), [Inquiry](../skills/inquiry-skill.md) or [Tech-Use](../skills/tech-use-skill.md) Tests whilst connected to a data point.
 
 _Source: DH1 Core Rulebook, p. 116_
 
 ### Rogue Trader
 
-The Explorer may use his Electro Graft to access data ports and commune with machine spirits. This grants a +10 bonus to Common Lore, Inquiry, or Tech-Use Tests whilst connected to a data port.
+The Explorer may use his Electro Graft to access data ports and commune with machine spirits. This grants a +10 bonus to [Common Lore](../skills/common-lore-skill.md), [Inquiry](../skills/inquiry-skill.md), or [Tech-Use](../skills/tech-use-skill.md) Tests whilst connected to a data port.
 
 _Source: RT Core Rulebook, p. 98_
 

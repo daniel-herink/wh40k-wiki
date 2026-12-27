@@ -33,7 +33,7 @@ sources:
 | Armour | — | 2 | 2 | 2 | 2 | 2 |
 | Total defence | 16 | 18 | 18 | 18 | 18 | 18 |
 
-**Skills:** Athletics (S) +30, Parry (WS) +20, Psyniscience (Per) +20
+**Skills:** [Athletics](../skills/athletics-skill.md) (S) +30, [Parry](../skills/parry-skill.md) (WS) +20, [Psyniscience](../skills/psyniscience-skill.md) (Per) +20
 
 **Talents:** [Combat Master](../talents/combat-master.md), [Iron Jaw](../talents/iron-jaw.md), [Killing Strike](../talents/killing-strike.md), [True Grit](../talents/true-grit.md), [Thunder Charge](../talents/thunder-charge.md)
 

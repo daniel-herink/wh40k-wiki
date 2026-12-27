@@ -3,7 +3,7 @@ title: "Chosen (BC)"
 slug: chosen-bc
 type: bc-archetype
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [bc]
 tags: [archetype, line-bc]
 sources:
@@ -20,7 +20,7 @@ Black Crusade [archetype](archetypes.md).
 
 **Race:** Chaos Space Marine ([starting abilities](archetypes.md#chaos-space-marine-starting-abilities))
 
-**Starting Skills:** Intimidate, Stealth, Dodge (+10) or Parry (+10)
+**Starting Skills:** [Intimidate](../skills/intimidate-skill.md), [Stealth](../skills/stealth-skill.md), [Dodge](../skills/dodge-skill.md) (+10) or [Parry](../skills/parry-skill.md) (+10)
 
 **Starting Talents:** [Lightning Reflexes](../talents/lightning-reflexes.md), [Quick Draw](../talents/quick-draw.md) or [Rapid Reload](../talents/rapid-reload.md), [Disarm](../talents/disarm.md) or [Double Team](../talents/double-team.md), [Sure Strike](../talents/sure-strike.md) or [Deadeye Shot](../talents/deadeye-shot.md) _(changed by the errata, see below)_
 

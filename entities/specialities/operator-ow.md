@@ -21,7 +21,7 @@ Only War [Guardsman speciality](specialities.md).
 
 **Starting Aptitudes:** Agility, Ballistic Skill, Fellowship, Fieldcraft, Intelligence, Tech.
 
-**Starting Skills:** Common Lore (Tech) or Navigate (Surface), Operate (Surface), Tech-Use.
+**Starting Skills:** [Common Lore](../skills/common-lore-skill.md) (Tech) or [Navigate](../skills/navigate-skill.md) (Surface), [Operate](../skills/operate-skill.md) (Surface), [Tech-Use](../skills/tech-use-skill.md).
 
 **Starting Talents:** [Technical Knock](../talents/technical-knock.md), [Weapon Training](../talents/weapon-training.md) (Las or Solid Projectile, Low-Tech).
 
@@ -61,16 +61,16 @@ If the Operator’s vehicle catches fire, the Operator’s Comrade jumps into ac
 | Ballistic Skill – Intermediate | Characteristic | Ballistic Skill – Simple |
 | Intelligence – Simple | Characteristic | — |
 | Intelligence – Intermediate | Characteristic | Intelligence – Simple |
-| Common Lore (Tech)† | Skill | — |
-| Common Lore (Tech) +10 | Skill | Common Lore (Tech) |
-| Dodge | Skill | — |
-| Dodge +10 | Skill | Dodge |
-| Navigate (Surface)† | Skill | — |
-| Navigate (Surface) +10 | Skill | Navigate (Surface) |
-| Operate (Surface) +10 | Skill | Operate (Surface) |
-| Security | Skill | — |
-| Security +10 | Skill | Security |
-| Tech-Use +10 | Skill | Tech-Use |
+| [Common Lore](../skills/common-lore-skill.md) (Tech)† | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) (Tech) +10 | Skill | Common Lore (Tech) |
+| [Dodge](../skills/dodge-skill.md) | Skill | — |
+| [Dodge](../skills/dodge-skill.md) +10 | Skill | Dodge |
+| [Navigate](../skills/navigate-skill.md) (Surface)† | Skill | — |
+| [Navigate](../skills/navigate-skill.md) (Surface) +10 | Skill | Navigate (Surface) |
+| [Operate](../skills/operate-skill.md) (Surface) +10 | Skill | Operate (Surface) |
+| [Security](../skills/security-skill.md) | Skill | — |
+| [Security](../skills/security-skill.md) +10 | Skill | Security |
+| [Tech-Use](../skills/tech-use-skill.md) +10 | Skill | Tech-Use |
 | [Armour-Monger](../talents/armour-monger.md) | Talent | Int 35, Tech-Use, Trade (Armourer) |
 | [Hard Target](../talents/hard-target.md) | Talent | Ag 50 |
 | [Hotshot Pilot](../talents/hotshot-pilot.md) | Talent | Ag 40, Operate (any) |

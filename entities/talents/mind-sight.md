@@ -3,7 +3,7 @@ title: "Mind Sight"
 slug: mind-sight
 type: talent
 created: 2026-12-22
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [rt]
 tags: [talent, line-rt]
 sources:
@@ -20,6 +20,6 @@ sources:
 
 ## Rules text
 
-The Explorer has honed his mind to the unholy traces of the witch, and possesses a preternatural ability to detect psykers and the influence of Warp entities. This Explorer may spend a Fate Point to automatically succeed on a Psyniscience Test with a number of Degrees of Success equal to his Perception Bonus.
+The Explorer has honed his mind to the unholy traces of the witch, and possesses a preternatural ability to detect psykers and the influence of Warp entities. This Explorer may spend a Fate Point to automatically succeed on a [Psyniscience](../skills/psyniscience-skill.md) Test with a number of Degrees of Success equal to his Perception Bonus.
 
 _Source: RT Faith and Coin, p. 72_

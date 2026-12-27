@@ -3,7 +3,7 @@ title: "Magos Dominus (RT)"
 slug: magos-dominus-rt
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt]
 tags: [alternate-rank, line-rt, fan-made]
 authority: fan
@@ -76,16 +76,16 @@ The Battle Automata may reroll failed Weapon Skill tests, and adds +10 to its Ag
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Common Lore (Tech) +20 | 200 | Skill | — |
-| Common Lore (Machine Cult) +20 | 200 | Skill | — |
-| Tech Use +20 | 200 | Skill | — |
-| Dodge +10 | 200 | Skill | — |
-| Common Lore (War) | 200 | Skill | — |
-| Common Lore (Your Sector Here) | 200 | Skill | — |
-| Trade (Explorator) | 200 | Skill | — |
-| Forbidden Lore (Cybernetica) | 200 | Skill | — |
-| Forbidden Lore (Cybernetica) +10 | 300 | Skill | Forbidden Lore (Cybernetica) |
-| Forbidden Lore (Cybernetica) +20 | 300 | Skill | Forbidden Lore (Cybernetica) +10 |
+| [Common Lore](../skills/common-lore-skill.md) (Tech) +20 | 200 | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) (Machine Cult) +20 | 200 | Skill | — |
+| [Tech Use](../skills/tech-use-skill.md) +20 | 200 | Skill | — |
+| [Dodge](../skills/dodge-skill.md) +10 | 200 | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) (War) | 200 | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) (Your Sector Here) | 200 | Skill | — |
+| [Trade](../skills/trade-skill.md) (Explorator) | 200 | Skill | — |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Cybernetica) | 200 | Skill | — |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Cybernetica) +10 | 300 | Skill | Forbidden Lore (Cybernetica) |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Cybernetica) +20 | 300 | Skill | Forbidden Lore (Cybernetica) +10 |
 | [Feedback Screech](../talents/feedback-screech.md) | 200 | Talent | Mechanicus Implants |
 | [Luminen Shock](../talents/luminen-shock.md) | 200 | Talent | Mechanicus Implants |
 | [Nerves of Steel](../talents/nerves-of-steel.md) | 200 | Talent | — |

@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 5
 
-**Skills:** Intimidate (S), Parry (WS)
+**Skills:** [Intimidate](../skills/intimidate-skill.md) (S), [Parry](../skills/parry-skill.md) (WS)
 
 **Talents:** [Frenzy](../talents/frenzy.md)
 

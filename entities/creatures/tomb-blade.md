@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 10
 
-**Skills:** Intimidate (S) +10, Logic (Int) +20, Operate (Aeronautica) (Ag), Tech-Use (Int) +20
+**Skills:** [Intimidate](../skills/intimidate-skill.md) (S) +10, [Logic](../skills/logic-skill.md) (Int) +20, [Operate](../skills/operate-skill.md) (Aeronautica) (Ag), [Tech-Use](../skills/tech-use-skill.md) (Int) +20
 
 **Talents:** [Crack Shot](../talents/crack-shot.md), [Hard Target](../talents/hard-target.md), [Hip Shooting](../talents/hip-shooting.md)
 

@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 14
 
-**Skills:** Awareness (Per), Common Lore (Int) (Machine Cult, Tech) +10, Common Lore (Int) (Imperium), Deceive (Fel) +10, Dodge (Ag), Forbidden Lore (Int) (Adeptus Mechanicus, Archeotech) +10, Forbidden Lore (Int) (Inquisition), Literacy (Int), Logic (Int) +10, Scholastic Lore (Archaic, Cryptology, Legend), Search (Per) +10, Secret Tongue (Int) (Tech), Speak Language (Int) (High Gothic, Low Gothic), Tech-Use (Int) +10
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Common Lore](../skills/common-lore-skill.md) (Int) (Machine Cult, Tech) +10, [Common Lore](../skills/common-lore-skill.md) (Int) (Imperium), [Deceive](../skills/deceive-skill.md) (Fel) +10, [Dodge](../skills/dodge-skill.md) (Ag), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Int) (Adeptus Mechanicus, Archeotech) +10, [Forbidden Lore](../skills/forbidden-lore-skill.md) (Int) (Inquisition), [Literacy](../skills/literacy-skill.md) (Int), [Logic](../skills/logic-skill.md) (Int) +10, [Scholastic Lore](../skills/scholastic-lore-skill.md) (Archaic, Cryptology, Legend), [Search](../skills/search-skill.md) (Per) +10, [Secret Tongue](../skills/secret-tongue-skill.md) (Int) (Tech), [Speak Language](../skills/speak-language-skill.md) (Int) (High Gothic, Low Gothic), [Tech-Use](../skills/tech-use-skill.md) (Int) +10
 
 **Traits:** [Mechanicus Implants](../traits/mechanicus-implants.md)
 

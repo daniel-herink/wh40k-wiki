@@ -3,7 +3,7 @@ title: "Shrine World"
 slug: shrine-world
 type: home-world
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dh1, ow, dh2]
 tags: [home-world, line-dh1, line-ow, line-dh2]
 sources:
@@ -54,7 +54,7 @@ See also: [Monastic Upbringing](monastic-upbringing.md), [Famulous Protégé](fa
 
 Such was the strict observance of the Imperial Creed during your youth that you, even now, feel an instinctive and automatic revulsion towards that which is tainted by the wiles of the enemies of mankind. Regardless of your views about Imperial religion, it has marked you with a fundamental if entirely unconscious hatred of the malefic.
 
-**Effect:** Your hatred of the unholy imposes a –10 penalty on Forbidden Lore (Int) Tests.
+**Effect:** Your hatred of the unholy imposes a –10 penalty on [Forbidden Lore](../skills/forbidden-lore-skill.md) (Int) Tests.
 
 #### The Power of Hate
 
@@ -92,7 +92,7 @@ _Source: DH1 Blood of Martyrs, p. 51–52_
 
 **Characteristic Modifiers:** +3 to Fellowship, and +3 to Weapon Skill or Willpower
 
-**Starting Skills:** All shrine world characters start with Common Lore (Ecclesiarchy), Common Lore (Imperial Creed), Linguistics (Low Gothic).
+**Starting Skills:** All shrine world characters start with [Common Lore](../skills/common-lore-skill.md) (Ecclesiarchy), [Common Lore](../skills/common-lore-skill.md) (Imperial Creed), [Linguistics](../skills/linguistics-skill.md) (Low Gothic).
 
 **Wounds:** Shrine world characters generate their starting wounds normally.
 
@@ -104,7 +104,7 @@ Characters from Shrine Worlds have been raised amidst the word of the Emperor an
 
 #### Virtuous Ignorance
 
-The citizens of shrine worlds learn many lessons in virtue from the pious sermons and teachings of the Ecclesiarchy. Amongst these is the lesson that ignorance is a virtue not easily disdained by the wise. Heresy, blasphemy, and death are the just rewards of curiosity, for those who look beyond the teachings of the Adeptus Ministorum for knowledge walk a dangerous path. Due to their wise and wilful narrowness of mind, shrine world characters suffer a –10 penalty on all Forbidden Lore Tests.
+The citizens of shrine worlds learn many lessons in virtue from the pious sermons and teachings of the Ecclesiarchy. Amongst these is the lesson that ignorance is a virtue not easily disdained by the wise. Heresy, blasphemy, and death are the just rewards of curiosity, for those who look beyond the teachings of the Adeptus Ministorum for knowledge walk a dangerous path. Due to their wise and wilful narrowness of mind, shrine world characters suffer a –10 penalty on all [Forbidden Lore](../skills/forbidden-lore-skill.md) Tests.
 
 #### The Gift of Hate
 

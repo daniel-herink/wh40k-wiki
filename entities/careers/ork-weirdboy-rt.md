@@ -3,7 +3,7 @@ title: "Ork Weirdboy (RT)"
 slug: ork-weirdboy-rt
 type: career
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt]
 tags: [career, career-path, line-rt]
 sources:
@@ -25,7 +25,7 @@ _Source: RT The Navis Primer, p. 61_
 
 ## Starting package
 
-**Starting Skills:** Awareness (Per), Common Lore (War) (Int), Psyniscience, Speak Language (Low Gothic) (Int), Survival (Int).
+**Starting Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Common Lore](../skills/common-lore-skill.md) (War) (Int), [Psyniscience](../skills/psyniscience-skill.md), [Speak Language](../skills/speak-language-skill.md) (Low Gothic) (Int), [Survival](../skills/survival-skill.md) (Int).
 
 **Starting Talents:** Peer (Own Clan), Psy Rating (1), Da Power of Waaagh!
 
@@ -56,8 +56,8 @@ Rank 1, 5,000–6,999 xp.
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
 | Peer (Any Ork) | 100 | Skill | — |
-| Common Lore (Koronus Expanse) | 200 | Skill | — |
-| Psyniscience | 200 | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) (Koronus Expanse) | 200 | Skill | — |
+| [Psyniscience](../skills/psyniscience-skill.md) | 200 | Skill | — |
 | [Heightened Senses (Smell)](../talents/heightened-senses.md) | 200 | Talent | — |
 | [Psychic Techniques (x2)](../talents/psychic-technique.md) | 200 | Talent | — |
 | [Resistance (Cold)](../talents/resistance.md) | 200 | Talent | — |
@@ -74,13 +74,13 @@ Rank 2, 7,000–9,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Carouse | 100 | Skill | — |
-| Speak Language (Ork) +10 | 100 | Skill | Speak Language (Ork) |
-| Common Lore (Imperium) | 200 | Skill | — |
-| Dodge | 200 | Skill | — |
-| Drive (Ground Vehicle) | 200 | Skill | — |
-| Forbidden Lore (Xenos) | 200 | Skill | — |
-| Psyniscience +10 | 200 | Skill | Psyniscience |
+| [Carouse](../skills/carouse-skill.md) | 100 | Skill | — |
+| [Speak Language](../skills/speak-language-skill.md) (Ork) +10 | 100 | Skill | Speak Language (Ork) |
+| [Common Lore](../skills/common-lore-skill.md) (Imperium) | 200 | Skill | — |
+| [Dodge](../skills/dodge-skill.md) | 200 | Skill | — |
+| [Drive](../skills/drive-skill.md) (Ground Vehicle) | 200 | Skill | — |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Xenos) | 200 | Skill | — |
+| [Psyniscience](../skills/psyniscience-skill.md) +10 | 200 | Skill | Psyniscience |
 | [Exotic Weapon Training (Any One Ork)](../talents/exotic-weapon-training.md) | 200 | Talent | — |
 | [Sound Constitution (x2)](../talents/sound-constitution.md) | 200 | Talent | — |
 | [Disturbing Voice](../talents/disturbing-voice.md) | 300 | Talent | — |
@@ -96,11 +96,11 @@ Rank 3, 10,000–12,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Awareness +10 | 100 | Skill | Awareness |
-| Common Lore (Ork) +10 | 100 | Skill | Common Lore (Ork) |
-| Common Lore (War) +10 | 100 | Skill | Common Lore (War) |
-| Intimidate +10 | 200 | Skill | Intimidate |
-| Psyniscience +20 | 200 | Skill | Psyniscience +10 |
+| [Awareness](../skills/awareness-skill.md) +10 | 100 | Skill | Awareness |
+| [Common Lore](../skills/common-lore-skill.md) (Ork) +10 | 100 | Skill | Common Lore (Ork) |
+| [Common Lore](../skills/common-lore-skill.md) (War) +10 | 100 | Skill | Common Lore (War) |
+| [Intimidate](../skills/intimidate-skill.md) +10 | 200 | Skill | Intimidate |
+| [Psyniscience](../skills/psyniscience-skill.md) +20 | 200 | Skill | Psyniscience +10 |
 | [Die Hard](../talents/die-hard.md) | 200 | Talent | WP 40 |
 | [Hardy](../talents/hardy.md) | 200 | Talent | T 40 |
 | [Psy Rating 2](../talents/psy-rating.md) | 200 | Talent | Psy Rating 1 |
@@ -120,13 +120,13 @@ Rank 4, 13,000–16,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Common Lore (Orks) +20 | 200 | Skill | Common Lore (Orks) +10 |
-| Common Lore (War) +20 | 200 | Skill | Common Lore (War) +10 |
-| Forbidden Lore (Psykers) | 200 | Skill | — |
-| Forbidden Lore (Warp) | 200 | Skill | — |
-| Forbidden Lore (Xenos) +10 | 200 | Skill | Forbidden Lore (Xenos) |
-| Speak Language (Ork) +20 | 200 | Skill | Speak Language (Ork) +10 |
-| Command | 300 | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) (Orks) +20 | 200 | Skill | Common Lore (Orks) +10 |
+| [Common Lore](../skills/common-lore-skill.md) (War) +20 | 200 | Skill | Common Lore (War) +10 |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Psykers) | 200 | Skill | — |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Warp) | 200 | Skill | — |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Xenos) +10 | 200 | Skill | Forbidden Lore (Xenos) |
+| [Speak Language](../skills/speak-language-skill.md) (Ork) +20 | 200 | Skill | Speak Language (Ork) +10 |
+| [Command](../skills/command-skill.md) | 300 | Skill | — |
 | [Annuva Powa](../talents/annuva-power.md) | 300 | Talent | Ork, Da Power of Waaagh!, Da Nekst Best Fing |
 | [Sound Constitution (x2)](../talents/sound-constitution.md) | 300 | Talent | — |
 | [Oh Zog!](../talents/oh-zog.md) | 400 | Talent | Ork, Da Power of Waaagh!, Runtz |
@@ -141,11 +141,11 @@ Rank 5, 17,000–20,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Awareness +20 | 200 | Skill | Awareness +10 |
-| Dodge +10 | 200 | Skill | Dodge |
-| Drive (Ground Vehicles) +10 | 200 | Skill | Drive (Ground Vehicles) |
-| Intimidate +20 | 200 | Skill | Intimidate +10 |
-| Speak Language (Low Gothic) +10 | 200 | Skill | Speak Language (Low Gothic) |
+| [Awareness](../skills/awareness-skill.md) +20 | 200 | Skill | Awareness +10 |
+| [Dodge](../skills/dodge-skill.md) +10 | 200 | Skill | Dodge |
+| [Drive](../skills/drive-skill.md) (Ground Vehicles) +10 | 200 | Skill | Drive (Ground Vehicles) |
+| [Intimidate](../skills/intimidate-skill.md) +20 | 200 | Skill | Intimidate +10 |
+| [Speak Language](../skills/speak-language-skill.md) (Low Gothic) +10 | 200 | Skill | Speak Language (Low Gothic) |
 | [Resistance (Psychic Techniques)](../talents/resistance.md) | 200 | Talent | — |
 | [Runtz](../talents/runtz.md) | 300 | Talent | Ork |
 | [Sound Constitution (x2)](../talents/sound-constitution.md) | 300 | Talent | — |
@@ -160,9 +160,9 @@ Rank 6, 21,000–24,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Climb | 100 | Skill | — |
-| Common Lore (Imperium) +10 | 200 | Skill | — |
-| Forbidden Lore (Xenos) +20 | 200 | Skill | — |
+| [Climb](../skills/climb-skill.md) | 100 | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) (Imperium) +10 | 200 | Skill | — |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Xenos) +20 | 200 | Skill | — |
 | [Jaded](../talents/jaded.md) | 200 | Talent | WP 30 |
 | [Sound Constitution (x2)](../talents/sound-constitution.md) | 200 | Talent | — |
 | [Talented (Psyniscience)](../talents/talented.md) | 200 | Talent | — |
@@ -182,10 +182,10 @@ Rank 7, 25,000–29,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Swim | 100 | Skill | — |
+| [Swim](../skills/swim-skill.md) | 100 | Skill | — |
 | [Peer (Any Ork)](../talents/peer.md) | 200 | Talent | — |
 | [Peer (The Insane)](../talents/peer.md) | 200 | Talent | — |
-| Command +10 | 300 | Skill | Command |
+| [Command](../skills/command-skill.md) +10 | 300 | Skill | Command |
 | [Combat Sense](../talents/combat-sense.md) | 300 | Talent | Per 40 |
 | [Crippling Strike](../talents/crippling-strike.md) | 500 | Talent | WS 50 |
 | [Improved Warp Sense](../talents/improved-warp-sense.md) | 500 | Talent | Warp Sense |
@@ -203,12 +203,12 @@ Rank 8, 30,000–34,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Climb +10 | 200 | Skill | Climb |
-| Command +20 | 200 | Skill | Command +10 |
-| Swim +10 | 200 | Skill | Swim |
+| [Climb](../skills/climb-skill.md) +10 | 200 | Skill | Climb |
+| [Command](../skills/command-skill.md) +20 | 200 | Skill | Command +10 |
+| [Swim](../skills/swim-skill.md) +10 | 200 | Skill | Swim |
 | [Sprint](../talents/sprint.md) | 200 | Talent | — |
-| Blather | 300 | Skill | — |
-| Common Lore (Imperium) +20 | 300 | Skill | Common Lore (Imperium) +10 |
+| [Blather](../skills/blather-skill.md) | 300 | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) (Imperium) +20 | 300 | Skill | Common Lore (Imperium) +10 |
 | [Counter Attack](../talents/counter-attack.md) | 500 | Talent | WS 40 |
 | [Into the Jaws of Hell](../talents/into-the-jaws-of-hell.md) | 500 | Talent | Iron Discipline |
 | [Lightning Attack](../talents/lightning-attack.md) | 500 | Talent | Swift Attack |

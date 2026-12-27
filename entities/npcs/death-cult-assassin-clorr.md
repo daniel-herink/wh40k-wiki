@@ -26,7 +26,7 @@ sources:
 
 **Armour:** Synskin bodyglove (All 3)
 
-**Skills:** Acrobatics (Ag) +20, Awareness (Per) +20, Climb (Str) +20, Concealment (Ag) +20, Contortionist (Ag) +20, Dodge (Ag) +20, Scrutiny (Per) +10, Search (Per) +10, Security (Ag), Silent Move (Ag), Shadowing (Ag) +20, Speak Language (High Gothic, Low Gothic) (Int), Survival (Int), Tracking (Int) +20
+**Skills:** [Acrobatics](../skills/acrobatics-skill.md) (Ag) +20, [Awareness](../skills/awareness-skill.md) (Per) +20, [Climb](../skills/climb-skill.md) (Str) +20, [Concealment](../skills/concealment-skill.md) (Ag) +20, [Contortionist](../skills/contortionist-skill.md) (Ag) +20, [Dodge](../skills/dodge-skill.md) (Ag) +20, [Scrutiny](../skills/scrutiny-skill.md) (Per) +10, [Search](../skills/search-skill.md) (Per) +10, [Security](../skills/security-skill.md) (Ag), [Silent Move](../skills/silent-move-skill.md) (Ag), [Shadowing](../skills/shadowing-skill.md) (Ag) +20, [Speak Language](../skills/speak-language-skill.md) (High Gothic, Low Gothic) (Int), [Survival](../skills/survival-skill.md) (Int), [Tracking](../skills/tracking-skill.md) (Int) +20
 
 **Talents:** [Ambidextrous](../talents/ambidextrous.md), [Assassin Strike](../talents/assassin-strike.md), [Blademaster](../talents/blademaster.md), [Catfall](../talents/catfall.md), [Combat Master](../talents/combat-master.md), [Counter Attack](../talents/counter-attack.md), [Fearless](../talents/fearless.md), [Hard Target](../talents/hard-target.md), [Jaded](../talents/jaded.md), [Lightning Reflexes](../talents/lightning-reflexes.md), [Quick Draw](../talents/quick-draw.md), [Sprint](../talents/sprint.md), [Step Aside](../talents/step-aside.md), [Swift Attack](../talents/swift-attack.md), [Two Weapon Wielder](../talents/two-weapon-wielder.md)
 

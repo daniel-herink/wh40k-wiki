@@ -3,7 +3,7 @@ title: "Cold Trade Broker (RT)"
 slug: cold-trade-broker-rt
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [rt]
 tags: [alternate-rank, line-rt]
 sources:
@@ -45,22 +45,22 @@ Talents and traits introduced here: [Cold Trader](../traits/cold-trader.md).
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Barter | 200 | Skill | — |
-| Barter +10 | 200 | Skill | Barter |
-| Blather | 200 | Skill | — |
-| Blather +10 | 200 | Skill | Blather |
-| Blather +20 | 200 | Skill | Blather +10 |
-| Commerce | 200 | Skill | — |
-| Commerce +10 | 200 | Skill | Commerce |
-| Deceive | 200 | Skill | — |
-| Deceive +10 | 200 | Skill | Deceive |
-| Evaluate | 200 | Skill | — |
-| Evaluate +10 | 200 | Skill | Evaluate |
-| Forbidden Lore (Xenos) | 200 | Skill | — |
-| Forbidden Lore (Xenos) +10 | 200 | Skill | Forbidden Lore (Xenos) |
-| Speak Language (Eldar) | 200 | Skill | — |
-| Speak Language (Ork) | 200 | Skill | — |
-| Speak Language (Trader’s Cant) | 200 | Skill | — |
+| [Barter](../skills/barter-skill.md) | 200 | Skill | — |
+| [Barter](../skills/barter-skill.md) +10 | 200 | Skill | Barter |
+| [Blather](../skills/blather-skill.md) | 200 | Skill | — |
+| [Blather](../skills/blather-skill.md) +10 | 200 | Skill | Blather |
+| [Blather](../skills/blather-skill.md) +20 | 200 | Skill | Blather +10 |
+| [Commerce](../skills/commerce-skill.md) | 200 | Skill | — |
+| [Commerce](../skills/commerce-skill.md) +10 | 200 | Skill | Commerce |
+| [Deceive](../skills/deceive-skill.md) | 200 | Skill | — |
+| [Deceive](../skills/deceive-skill.md) +10 | 200 | Skill | Deceive |
+| [Evaluate](../skills/evaluate-skill.md) | 200 | Skill | — |
+| [Evaluate](../skills/evaluate-skill.md) +10 | 200 | Skill | Evaluate |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Xenos) | 200 | Skill | — |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Xenos) +10 | 200 | Skill | Forbidden Lore (Xenos) |
+| [Speak Language](../skills/speak-language-skill.md) (Eldar) | 200 | Skill | — |
+| [Speak Language](../skills/speak-language-skill.md) (Ork) | 200 | Skill | — |
+| [Speak Language](../skills/speak-language-skill.md) (Trader’s Cant) | 200 | Skill | — |
 | [Exotic Weapon Training (Choose One) x2](../talents/exotic-weapon-training.md) | 200 | Talent | — |
 | [Jaded](../talents/jaded.md) | 200 | Talent | — |
 | [Paranoia](../talents/paranoia.md) | 200 | Talent | — |

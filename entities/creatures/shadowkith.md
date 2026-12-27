@@ -29,7 +29,7 @@ sources:
 
 **Total TB:** 3
 
-**Skills:** Awareness (Per), Climb (S), Concealment (Ag), Deceive (Fel), Dodge (Ag), Forbidden Lore (Criminal Networks or Hidden Secrets of the Nobility) (Int), Search (Per), Silent Move (Ag), Speak Language (Low Gothic, High Gothic) (Int), Survival (Int) +20
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Climb](../skills/climb-skill.md) (S), [Concealment](../skills/concealment-skill.md) (Ag), [Deceive](../skills/deceive-skill.md) (Fel), [Dodge](../skills/dodge-skill.md) (Ag), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Criminal Networks or Hidden Secrets of the Nobility) (Int), [Search](../skills/search-skill.md) (Per), [Silent Move](../skills/silent-move-skill.md) (Ag), [Speak Language](../skills/speak-language-skill.md) (Low Gothic, High Gothic) (Int), [Survival](../skills/survival-skill.md) (Int) +20
 
 **Talents:** [Blind Fighting](../talents/blind-fighting.md), [Hatred](../talents/hatred.md) (Rogue Traders)
 

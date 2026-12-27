@@ -30,7 +30,7 @@ sources:
 
 **Armour:** 2 on all locations, total defence 6
 
-**Skills:** Athletics (S) +10, Dodge (Ag), Stealth (Ag) +20
+**Skills:** [Athletics](../skills/athletics-skill.md) (S) +10, [Dodge](../skills/dodge-skill.md) (Ag), [Stealth](../skills/stealth-skill.md) (Ag) +20
 
 **Traits:** [Amphibious](../traits/amphibious.md), [Dark-sight](../traits/dark-sight.md), [Deadly Natural Weapons](../traits/deadly-natural-weapons.md), [Multiple Arms](../traits/multiple-arms.md) (6), [Natural Armour](../traits/natural-armour.md) (2), [Size](../traits/size.md) (5), [Unnatural Senses](../traits/unnatural-senses.md) (50)
 

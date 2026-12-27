@@ -29,7 +29,7 @@ sources:
 
 **Total TB:** 10
 
-**Skills:** Awareness (Per) +10, Dodge (Ag) +10, Piloting Mastery (Int), Psyniscience (WP) +10
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +10, [Dodge](../skills/dodge-skill.md) (Ag) +10, Piloting Mastery (Int), [Psyniscience](../skills/psyniscience-skill.md) (WP) +10
 
 **Talents:** None
 

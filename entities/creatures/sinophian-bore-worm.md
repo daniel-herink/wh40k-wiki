@@ -3,7 +3,7 @@ title: "Sinophian Bore Worm"
 slug: sinophian-bore-worm
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dh1]
 tags: [creature, beasts-and-monsters, line-dh1]
 sources:
@@ -25,7 +25,7 @@ sources:
 
 **Wounds:** 3
 
-**Skills:** Climb (S), Concealment (Ag), Contortionist (Ag)
+**Skills:** [Climb](../skills/climb-skill.md) (S), [Concealment](../skills/concealment-skill.md) (Ag), [Contortionist](../skills/contortionist-skill.md) (Ag)
 
 **Talents:** [Fearless](../talents/fearless.md)
 
@@ -43,7 +43,7 @@ sources:
 
 **Burrowing Teeth:** If a boreworm successfully hits its prey with a melee attack, it latches on and starts to burrow into exposed flesh. A boreworm can easily burrow through Primitive Armour with an AP of 2 or less. Once it starts to burrow, the bore worm automatically does 1 point of Damage per hour regardless of the creature’s Toughness. (Depending on where the boreworm is burrowing, the GM may determine Damage actually occurs earlier in that hour rather than at the end of it.) A boreworm can be removed from a victim by winning an Opposed Strength Test if the attempt is made within 3 Rounds. The victim may gain the benefits of Assistance from others (see page 185 in Dark Heresy). Others that attempt to assist the victim must first succeed at a Challenging (+0) Agility Test in order to grasp the squirming worm. The boreworm gets +5 Strength on the first Round, +10 on the second, and +15 on the third. Afterwards, it has burrowed inside the victim and can only be removed via surgery.
 
-**Independent Segments:** Once inside a victim, a boreworm starts to break apart, each segment becoming a new boreworm. Roughly once every hour after entering the victim’s body, the boreworm loses a segment (an average worm has 8–12 segments), which starts eating on its own after five minutes. Each segment comes equipped with Burrowing Teeth and causes damage on its own. Victims are almost always already dead by the time the new boreworms are large enough to begin to split into segments themselves. The boreworm can be also be removed with a successful Hard (-10) Medicae Test. Removing the boreworm takes one hour.
+**Independent Segments:** Once inside a victim, a boreworm starts to break apart, each segment becoming a new boreworm. Roughly once every hour after entering the victim’s body, the boreworm loses a segment (an average worm has 8–12 segments), which starts eating on its own after five minutes. Each segment comes equipped with Burrowing Teeth and causes damage on its own. Victims are almost always already dead by the time the new boreworms are large enough to begin to split into segments themselves. The boreworm can be also be removed with a successful Hard (-10) [Medicae](../skills/medicae-skill.md) Test. Removing the boreworm takes one hour.
 
 _Source: DH1 Creatures Anathema, p. 63_
 

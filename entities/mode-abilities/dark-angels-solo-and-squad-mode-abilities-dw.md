@@ -3,7 +3,7 @@ title: "Dark Angels Solo and Squad Mode Abilities (DW)"
 slug: dark-angels-solo-and-squad-mode-abilities-dw
 type: mode-abilities
 created: 2026-12-23
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dw]
 tags: [solo-mode, squad-mode, chapter, line-dw]
 sources:
@@ -74,15 +74,15 @@ _Source: DW Core Rulebook, p. 223_
 
 The Dark Angels’ righteous disdain for their foes and their urgent fervour to demonstrate their devotion and loyalty to the Emperor makes them decisive and ruthless in battle. There are few things that can stand before so driven and focussed an assault. While this ability remains in effect, all attempts to Dodge or Parry the attacks of the Battle-Brother and those in Support Range suffer a –10 penalty.
 
-**Improvements:** If the Battle-Brother is Rank 4 or above, the penalty to Dodge and Parry Tests increases to –20.
+**Improvements:** If the Battle-Brother is Rank 4 or above, the penalty to [Dodge](../skills/dodge-skill.md) and [Parry](../skills/parry-skill.md) Tests increases to –20.
 
 _Source: DW First Founding, p. 54_
 
 ### Immovable Defence
 
-Stubbornness is a valued trait among the Dark Angels, especially in battle where they seldom give ground to their foes even in the face of overwhelming odds. While this ability is in effect, the Battle-Brother and those in Support Range of him gain a +10 to all Ballistic Skill Tests, a +10 to all Dodge Tests, and an additional +4 Armour Points to all locations as long as they remain stationary.
+Stubbornness is a valued trait among the Dark Angels, especially in battle where they seldom give ground to their foes even in the face of overwhelming odds. While this ability is in effect, the Battle-Brother and those in Support Range of him gain a +10 to all Ballistic Skill Tests, a +10 to all [Dodge](../skills/dodge-skill.md) Tests, and an additional +4 Armour Points to all locations as long as they remain stationary.
 
-**Improvement:** If the Battle-Brother is Rank 4 or more, the bonus to Ballistic Skill Tests and Dodge Tests is increased to +20.
+**Improvement:** If the Battle-Brother is Rank 4 or more, the bonus to Ballistic Skill Tests and [Dodge](../skills/dodge-skill.md) Tests is increased to +20.
 
 _Source: DW Core Rulebook, p. 226_
 

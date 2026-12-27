@@ -3,7 +3,7 @@ title: "Farseer Serrenon"
 slug: farseer-serrenon
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [rt]
 tags: [npc, eldar, line-rt]
 sources:
@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 30
 
-**Skills:** Acrobatics (Ag), Awareness +20 (Per), Climb (S), Concealment (Ag) +10, Deceive (Fel), Dodge +10 (Ag), Forbidden Lore (Xenos) (Int) +20, Inquiry (Fel), Psyniscience (Per) +20, Scrutiny (Per), Search (Per), Silent Move (Ag), Speak Language (Eldar, Low Gothic)
+**Skills:** [Acrobatics](../skills/acrobatics-skill.md) (Ag), [Awareness](../skills/awareness-skill.md) +20 (Per), [Climb](../skills/climb-skill.md) (S), [Concealment](../skills/concealment-skill.md) (Ag) +10, [Deceive](../skills/deceive-skill.md) (Fel), [Dodge](../skills/dodge-skill.md) +10 (Ag), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Xenos) (Int) +20, [Inquiry](../skills/inquiry-skill.md) (Fel), [Psyniscience](../skills/psyniscience-skill.md) (Per) +20, [Scrutiny](../skills/scrutiny-skill.md) (Per), [Search](../skills/search-skill.md) (Per), [Silent Move](../skills/silent-move-skill.md) (Ag), [Speak Language](../skills/speak-language-skill.md) (Eldar, Low Gothic)
 
 **Talents:** [Basic Weapon Training](../talents/basic-weapon-training.md) (Las), [Blademaster](../talents/blademaster.md), [Exotic Weapon Training](../talents/exotic-weapon-training.md) (Shuriken Pistol, Witchblade), [Improved Warp Sense](../talents/improved-warp-sense.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Universal), [Pistol Training](../talents/pistol-training.md) (Las), [Psy Rating](../talents/psy-rating.md) 8, Psy
 

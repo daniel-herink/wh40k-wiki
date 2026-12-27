@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 4
 
-**Skills:** Acrobatics (Ag), Awareness (Per) +10, Barter (Fel), Climb (S) +10, Common Lore (Koronus Expanse Tau Empire), Concealment (Ag) +10, Dodge (Ag) +10, Navigation (Surface, Stellar), (Int), Shadowing (Ag) +10, Silent Move (Ag) +20, Speak Language (Kroot, Low Gothic) (Int), Survival (Int) +10, Tracking (Int)
+**Skills:** [Acrobatics](../skills/acrobatics-skill.md) (Ag), [Awareness](../skills/awareness-skill.md) (Per) +10, [Barter](../skills/barter-skill.md) (Fel), [Climb](../skills/climb-skill.md) (S) +10, [Common Lore](../skills/common-lore-skill.md) (Koronus Expanse Tau Empire), [Concealment](../skills/concealment-skill.md) (Ag) +10, [Dodge](../skills/dodge-skill.md) (Ag) +10, [Navigation](../skills/navigation-skill.md) (Surface, Stellar), (Int), [Shadowing](../skills/shadowing-skill.md) (Ag) +10, [Silent Move](../skills/silent-move-skill.md) (Ag) +20, [Speak Language](../skills/speak-language-skill.md) (Kroot, Low Gothic) (Int), [Survival](../skills/survival-skill.md) (Int) +10, [Tracking](../skills/tracking-skill.md) (Int)
 
 **Talents:** [Assassin Strike](../talents/assassin-strike.md), [Blind Fighting](../talents/blind-fighting.md), [Counter Attack](../talents/counter-attack.md), [Exotic Weapon Training](../talents/exotic-weapon-training.md) (Kroot Rifle), [Furious Assault](../talents/furious-assault.md), [Hard Target](../talents/hard-target.md), [Leap Up](../talents/leap-up.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Primitive), [Resistance](../talents/resistance.md) (Fear), [Sure Strike](../talents/sure-strike.md), [Swift Attack](../talents/swift-attack.md), [Takedown](../talents/takedown.md)
 

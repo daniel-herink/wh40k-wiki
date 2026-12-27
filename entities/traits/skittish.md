@@ -30,6 +30,6 @@ _Source: BC Tome of Excess, p. 46_
 
 ### Only War
 
-The Mount is nervous and takes flight easily when faced with unfamiliar or high-stress situations. A Mount with the Skittish Trait grants its rider a +20 bonus to Survival Tests to use the Evasive Riding and Sidestep Mounted Special Actions. However, it inflicts a –20 penalty to its rider’s Survival Tests to use the Crushing Charge and Soaring Leap Mounted Special Actions. A Mount with this Trait cannot be given the Irritable Trait.
+The Mount is nervous and takes flight easily when faced with unfamiliar or high-stress situations. A Mount with the Skittish Trait grants its rider a +20 bonus to [Survival](../skills/survival-skill.md) Tests to use the Evasive Riding and Sidestep Mounted Special Actions. However, it inflicts a –20 penalty to its rider’s Survival Tests to use the Crushing Charge and Soaring Leap Mounted Special Actions. A Mount with this Trait cannot be given the Irritable Trait.
 
 _Source: OW Hammer of the Emperor, p. 138_

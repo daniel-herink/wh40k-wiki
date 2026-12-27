@@ -42,7 +42,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Total TB:** 12
 
-**Skills:** Awareness (Per) +20, Dodge +20, Psyniscience (Per) +10, Scholastic Lore (Numerology) (Int), Speak Language (Any One, Miren) (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +20, [Dodge](../skills/dodge-skill.md) +20, [Psyniscience](../skills/psyniscience-skill.md) (Per) +10, [Scholastic Lore](../skills/scholastic-lore-skill.md) (Numerology) (Int), [Speak Language](../skills/speak-language-skill.md) (Any One, Miren) (Int)
 
 **Talents:** [Crippling Strike](../talents/crippling-strike.md)
 
@@ -92,7 +92,7 @@ _Source: BC Tome of Decay, p. 116_
 | Armour | 3 | 4 | 4 | 4 | 4 | 4 |
 | Total defence | 16 | 17 | 17 | 17 | 17 | 17 |
 
-**Skills:** Athletics (S) +20
+**Skills:** [Athletics](../skills/athletics-skill.md) (S) +20
 
 **Talents:** [Iron Jaw](../talents/iron-jaw.md), [True Grit](../talents/true-grit.md)
 

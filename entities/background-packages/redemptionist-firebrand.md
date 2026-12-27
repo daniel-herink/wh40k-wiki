@@ -3,7 +3,7 @@ title: "Redemptionist Firebrand"
 slug: redemptionist-firebrand
 type: background-package
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dh1]
 tags: [background-package, line-dh1]
 sources:
@@ -24,7 +24,7 @@ Dark Heresy [background package](background-packages.md), chosen at character cr
 
 **Characteristics:** Reduce starting Fellowship by –5.
 
-**Skills:** You begin play with Interrogation (WP) and Intimidate (S).
+**Skills:** You begin play with [Interrogation](../skills/interrogation-skill.md) (WP) and [Intimidate](../skills/intimidate-skill.md) (S).
 
 **Talents:** You start with [Unshakable Faith](../talents/unshakeable-faith.md) and [Basic Weapon Training](../talents/basic-weapon-training.md) (Flame) or [Melee Weapon Training](../talents/melee-weapon-training.md) (Chain).
 

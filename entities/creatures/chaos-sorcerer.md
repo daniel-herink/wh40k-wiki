@@ -37,7 +37,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Wounds:** 15
 
-**Skills:** Awareness (Per), Climb (S), Common Lore (Imperium, Koronus Expanse) (Int), Concealment (Ag) +10, Contortionist (Ag) +10, Deceive (Fel) +20, Dodge (Ag), Forbidden Lore (Chaos, Cults, Daemonology, Heresy, Sorcerers, The Warp) (Int) +10, Intimidate (S), Invocation (WP) +20, Psyniscience (Per) +10, Scrutiny (Per), Search (Per), Secret Tongue (Chaos Sorcerers), Silent Move (Ag) +10, Speak Language (High Gothic, Low Gothic)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Climb](../skills/climb-skill.md) (S), [Common Lore](../skills/common-lore-skill.md) (Imperium, Koronus Expanse) (Int), [Concealment](../skills/concealment-skill.md) (Ag) +10, [Contortionist](../skills/contortionist-skill.md) (Ag) +10, [Deceive](../skills/deceive-skill.md) (Fel) +20, [Dodge](../skills/dodge-skill.md) (Ag), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Chaos, Cults, Daemonology, Heresy, Sorcerers, The Warp) (Int) +10, [Intimidate](../skills/intimidate-skill.md) (S), [Invocation](../skills/invocation-skill.md) (WP) +20, [Psyniscience](../skills/psyniscience-skill.md) (Per) +10, [Scrutiny](../skills/scrutiny-skill.md) (Per), [Search](../skills/search-skill.md) (Per), [Secret Tongue](../skills/secret-tongue-skill.md) (Chaos Sorcerers), [Silent Move](../skills/silent-move-skill.md) (Ag) +10, [Speak Language](../skills/speak-language-skill.md) (High Gothic, Low Gothic)
 
 **Mutations and Malignancies:** Witch Mark (Brand in the shape of the sigil of Slaanesh).
 
@@ -78,7 +78,7 @@ _Source: RT Warpstorm 2: Citadel of Skulls, p. 59_
 
 **Wounds:** 15
 
-**Skills:** Awareness (Per), Climb (S), Common Lore (Imperium, Koronus Expanse) (Int), Concealment (Ag) +10, Contortionist (Ag) +10, Deceive (Fel) +20, Dodge (Ag), Forbidden Lore (Chaos, Cults, Daemonology, Heresy, Sorcerers, The Warp) (Int) +10, Intimidate (S), Invocation (WP) +20, Psyniscience (Per) +10, Scrutiny (Per), Search (Per), Secret Tongue (Chaos Sorcerers) (Int), Silent Move (Ag) +10, Speak Language (High Gothic, Low Gothic) (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Climb](../skills/climb-skill.md) (S), [Common Lore](../skills/common-lore-skill.md) (Imperium, Koronus Expanse) (Int), [Concealment](../skills/concealment-skill.md) (Ag) +10, [Contortionist](../skills/contortionist-skill.md) (Ag) +10, [Deceive](../skills/deceive-skill.md) (Fel) +20, [Dodge](../skills/dodge-skill.md) (Ag), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Chaos, Cults, Daemonology, Heresy, Sorcerers, The Warp) (Int) +10, [Intimidate](../skills/intimidate-skill.md) (S), [Invocation](../skills/invocation-skill.md) (WP) +20, [Psyniscience](../skills/psyniscience-skill.md) (Per) +10, [Scrutiny](../skills/scrutiny-skill.md) (Per), [Search](../skills/search-skill.md) (Per), [Secret Tongue](../skills/secret-tongue-skill.md) (Chaos Sorcerers) (Int), [Silent Move](../skills/silent-move-skill.md) (Ag) +10, [Speak Language](../skills/speak-language-skill.md) (High Gothic, Low Gothic) (Int)
 
 **Mutations and Malignancies:** Witch Mark.
 

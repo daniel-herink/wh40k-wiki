@@ -33,7 +33,7 @@ sources:
 | Armour | 3 | 4 | 4 | 4 | 4 | 4 |
 | Total defence | 19 | 20 | 20 | 20 | 20 | 20 |
 
-**Skills:** Athletics (S) +20, Awareness (Per) +10, Command (Fel) +10, Intimidate (S) +20, Logic (Int), Medicae (Int), Parry (WS), Psyniscience (Per) +20, Scrutiny (Per), Survival (Per)
+**Skills:** [Athletics](../skills/athletics-skill.md) (S) +20, [Awareness](../skills/awareness-skill.md) (Per) +10, [Command](../skills/command-skill.md) (Fel) +10, [Intimidate](../skills/intimidate-skill.md) (S) +20, [Logic](../skills/logic-skill.md) (Int), [Medicae](../skills/medicae-skill.md) (Int), [Parry](../skills/parry-skill.md) (WS), [Psyniscience](../skills/psyniscience-skill.md) (Per) +20, [Scrutiny](../skills/scrutiny-skill.md) (Per), [Survival](../skills/survival-skill.md) (Per)
 
 **Talents:** [Iron Jaw](../talents/iron-jaw.md), [Thunder Charge](../talents/thunder-charge.md), [True Grit](../talents/true-grit.md)
 

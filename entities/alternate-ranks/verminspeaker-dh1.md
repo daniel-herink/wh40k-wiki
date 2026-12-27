@@ -3,7 +3,7 @@ title: "Verminspeaker (DH1)"
 slug: verminspeaker-dh1
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh1]
 tags: [elite-advance, line-dh1]
 sources:
@@ -27,21 +27,21 @@ All sinners fear the Emperor’s wrath.
 
 **Advance Cost:** 200 xp
 
-**Effect:** Verminspeakers gain the Unsanctioned Trait as well as the Primitive Trait as per someone from a Feral World. (If the Verminspeaker is already from a Feral World, this has no further effect.) They gain the Survival and Awareness skills and gain the Call Creatures Psychic Power (in addition to any other minor Psychic Powers they may have at Character Creation). They are also able to take the Advances listed below at any point during their career. If a Verminspeaker is from a hive world, they do not gain the benefits of Caves of Steel. Unsanctioned: Unlike most psykers, the Verminspeaker has not been taken aboard the dreaded Black Ships to travel to Holy Terra. He does not add 3d10 years to his starting age and does not roll on the Sanctioning Side Effects table in the Dark Heresy Core Rulebook. This, however, has its own dangers. If authority figures in the Imperium learn the character is unsanctioned, they will endeavour to have him burnt as a witch or simply hunted down by a kill team. Even the power of the Inquisition may not be able to save him from this fate (In fact, it may be factions within the Inquisition that are doing the hunting!). Radical Inquisitors are far more likely to employ the services of a Verminspeaker.
+**Effect:** Verminspeakers gain the Unsanctioned Trait as well as the Primitive Trait as per someone from a Feral World. (If the Verminspeaker is already from a Feral World, this has no further effect.) They gain the [Survival](../skills/survival-skill.md) and [Awareness](../skills/awareness-skill.md) skills and gain the Call Creatures Psychic Power (in addition to any other minor Psychic Powers they may have at Character Creation). They are also able to take the Advances listed below at any point during their career. If a Verminspeaker is from a hive world, they do not gain the benefits of Caves of Steel. Unsanctioned: Unlike most psykers, the Verminspeaker has not been taken aboard the dreaded Black Ships to travel to Holy Terra. He does not add 3d10 years to his starting age and does not roll on the Sanctioning Side Effects table in the Dark Heresy Core Rulebook. This, however, has its own dangers. If authority figures in the Imperium learn the character is unsanctioned, they will endeavour to have him burnt as a witch or simply hunted down by a kill team. Even the power of the Inquisition may not be able to save him from this fate (In fact, it may be factions within the Inquisition that are doing the hunting!). Radical Inquisitors are far more likely to employ the services of a Verminspeaker.
 
 ## Advances
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Common Lore (Underworld) | 100 | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) (Underworld) | 100 | Skill | — |
 | [Disturbing Voice](../talents/disturbing-voice.md) | 100 | Talent | — |
 | [Heightened Senses](../talents/heightened-senses.md) | 100 | Talent | — |
 | [Minor Psychic Power (Verminspeaking)](../talents/minor-psychic-power.md) | 100 | Talent | — |
 | [Sound Constitution](../talents/sound-constitution.md) | 100 | Talent | — |
-| Survival +10 | 100 | Skill | — |
-| Tracking | 100 | Skill | — |
+| [Survival](../skills/survival-skill.md) +10 | 100 | Skill | — |
+| [Tracking](../skills/tracking-skill.md) | 100 | Skill | — |
 | [Dark Soul](../talents/dark-soul.md) | 200 | Talent | — |
-| Deceive | 200 | Skill | — |
+| [Deceive](../skills/deceive-skill.md) | 200 | Skill | — |
 | [Hardy](../talents/hardy.md) | 200 | Talent | — |
 | [Iron Jaw](../talents/iron-jaw.md) | 200 | Talent | — |
 | [Jaded](../talents/jaded.md) | 200 | Talent | — |

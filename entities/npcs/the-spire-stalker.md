@@ -25,7 +25,7 @@ sources:
 
 **Wounds:** 11
 
-**Skills:** Acrobatics (Ag), Awareness (Per), Climb (S), Concealment (Ag), Dodge (Ag), Shadowing (Ag), Silent Move (Ag)
+**Skills:** [Acrobatics](../skills/acrobatics-skill.md) (Ag), [Awareness](../skills/awareness-skill.md) (Per), [Climb](../skills/climb-skill.md) (S), [Concealment](../skills/concealment-skill.md) (Ag), [Dodge](../skills/dodge-skill.md) (Ag), [Shadowing](../skills/shadowing-skill.md) (Ag), [Silent Move](../skills/silent-move-skill.md) (Ag)
 
 **Talents:** [Ambidextrous](../talents/ambidextrous.md), [Assassin Strike](../talents/assassin-strike.md), [Catfall](../talents/catfall.md), [Dual Strike](../talents/dual-strike.md), [Frenzy](../talents/frenzy.md), [Leap Up](../talents/leap-up.md), [Lightning Reflexes](../talents/lightning-reflexes.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Power, Primitive), [Sprint](../talents/sprint.md), [Step Aside](../talents/step-aside.md), [Street Fighting](../talents/street-fighting.md), [Two-Weapon Wielder](../talents/two-weapon-wielder.md)
 

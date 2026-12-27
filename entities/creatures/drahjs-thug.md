@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 18
 
-**Skills:** Awareness (Per) +10, Climb (S), Dodge (Ag) +10, Intimidate (S) +10, Shadowing (Ag), Silent Move (Ag)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +10, [Climb](../skills/climb-skill.md) (S), [Dodge](../skills/dodge-skill.md) (Ag) +10, [Intimidate](../skills/intimidate-skill.md) (S) +10, [Shadowing](../skills/shadowing-skill.md) (Ag), [Silent Move](../skills/silent-move-skill.md) (Ag)
 
 **Talents:** [Basic Weapon Training](../talents/basic-weapon-training.md) (Las, SP), [Melee Weapon Training](../talents/melee-weapon-training.md) (Primitive), [Pistol Weapon Training](../talents/pistol-weapon-training.md) (Las, SP)
 

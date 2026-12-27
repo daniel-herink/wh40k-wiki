@@ -34,7 +34,7 @@ sources:
 | Armour | — | 2 | 2 | 3 | 3 | 3 |
 | Total defence | 3 | 5 | 5 | 6 | 5 | 5 |
 
-**Skills:** Acrobatics (Ag) +10, Command (Fel), Intimidate (S) +10
+**Skills:** [Acrobatics](../skills/acrobatics-skill.md) (Ag) +10, [Command](../skills/command-skill.md) (Fel), [Intimidate](../skills/intimidate-skill.md) (S) +10
 
 **Talents:** [Combat Master](../talents/combat-master.md), [Jaded](../talents/jaded.md), [Swift Attack](../talents/swift-attack.md)
 

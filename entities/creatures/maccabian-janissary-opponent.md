@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 12
 
-**Skills:** Awareness (Per) +10, Climb (S), Common Lore (Imperial Guard) (Int) +10, Common Lore (Imperium, War) (Int), Intimidate (S) +10, Literacy (Int), Navigation (Surface) (Int), Secret Tongue (Military) (Int), Speak Language (Low Gothic) (Int), Swim (S)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +10, [Climb](../skills/climb-skill.md) (S), [Common Lore](../skills/common-lore-skill.md) (Imperial Guard) (Int) +10, [Common Lore](../skills/common-lore-skill.md) (Imperium, War) (Int), [Intimidate](../skills/intimidate-skill.md) (S) +10, [Literacy](../skills/literacy-skill.md) (Int), [Navigation](../skills/navigation-skill.md) (Surface) (Int), [Secret Tongue](../skills/secret-tongue-skill.md) (Military) (Int), [Speak Language](../skills/speak-language-skill.md) (Low Gothic) (Int), [Swim](../skills/swim-skill.md) (S)
 
 **Talents:** [Basic Weapon Training](../talents/basic-weapon-training.md) (Las, SP, special weapon troopers also have either Flamer or Plasma), [Insanely Faithful](../talents/insanely-faithful.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Primitive), [Nerves of Steel](../talents/nerves-of-steel.md), [Pistol Training](../talents/pistol-training.md) (Las, SP), [Resistance](../talents/resistance.md) (Cold, Heat, Fear)
 

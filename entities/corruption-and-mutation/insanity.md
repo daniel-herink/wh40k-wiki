@@ -341,7 +341,7 @@ The Dark Angels have a shadowy past hidden by the weight of history and shrouded
 
 **Level 1 (Dark Dreams):** The Battle-Brother is beset with memories of past times and deep, hidden secrets that cast a shadow over periods of rest and meditation. At the start of any mission, the Battle-Brother must pass a Challenging (+0) Toughness Test or begin play with a level of Fatigue.
 
-**Level 2 (Scorn of Outsiders):** The Dark Angel has grown to view those outside the Chapter as misguided or ignorant of the truth and cannot bring himself to deal with them any more than necessary. The Battle-Brother cannot use the Command Skill on anyone who is not either a member of his Kill-team or a fellow Dark Angel.
+**Level 2 (Scorn of Outsiders):** The Dark Angel has grown to view those outside the Chapter as misguided or ignorant of the truth and cannot bring himself to deal with them any more than necessary. The Battle-Brother cannot use the [Command](../skills/command-skill.md) Skill on anyone who is not either a member of his Kill-team or a fellow Dark Angel.
 
 **Level 3 (Deep Suspicions):** Trained in an atmosphere of silence and secrets, the Dark Angel has become very distrustful of anyone outside his Chapter and cannot take the words or promises of others at face value. Unless the Battle-Brother’s Kill-team is solely comprised of Dark Angels, its Cohesion is reduced by 2.
 

@@ -3,7 +3,7 @@ title: "The Astral Knives"
 slug: the-astral-knives
 type: background-package
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dh1]
 tags: [background-package, line-dh1]
 sources:
@@ -22,7 +22,7 @@ Dark Heresy [background package](background-packages.md), chosen at character cr
 
 ## Effects
 
-**Skills:** You begin play with Ciphers (Secret Society—Astral Knives) (Int) and Deceive (Fel). You may also treat Forbidden Lore (Warp) (Int) and Tech Use (Int) as Basic Skills.
+**Skills:** You begin play with [Ciphers](../skills/ciphers-skill.md) (Secret Society—Astral Knives) (Int) and [Deceive](../skills/deceive-skill.md) (Fel). You may also treat [Forbidden Lore](../skills/forbidden-lore-skill.md) (Warp) (Int) and [Tech Use](../skills/tech-use-skill.md) (Int) as Basic Skills.
 
 **Corruption:** You start the game with 1d5 Corruption Points.
 

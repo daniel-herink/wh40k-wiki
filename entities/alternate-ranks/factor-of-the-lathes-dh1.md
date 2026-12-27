@@ -3,7 +3,7 @@ title: "Factor of the Lathes (DH1)"
 slug: factor-of-the-lathes-dh1
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dh1]
 tags: [alternate-rank, line-dh1]
 sources:
@@ -41,28 +41,28 @@ Talents and traits introduced here: [Fabricated Flesh](../traits/fabricated-fles
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Blather | 100 | Skill | — |
-| Blather +10 | 100 | Skill | Blather |
-| Carouse | 100 | Skill | — |
-| Charm | 100 | Skill | — |
-| Deceive | 100 | Skill | — |
-| Diplomacy | 100 | Skill | Fel 30 |
-| Disguise | 100 | Skill | — |
-| Inquiry | 100 | Skill | — |
-| Inquiry +10 | 100 | Skill | Inquiry |
-| Logic | 100 | Skill | — |
-| Scholastic Lore (Bureaucracy) | 100 | Skill | — |
-| Scholastic Lore (Heraldry) | 100 | Skill | — |
-| Scholastic Lore (Imperial Creed) | 100 | Skill | — |
+| [Blather](../skills/blather-skill.md) | 100 | Skill | — |
+| [Blather](../skills/blather-skill.md) +10 | 100 | Skill | Blather |
+| [Carouse](../skills/carouse-skill.md) | 100 | Skill | — |
+| [Charm](../skills/charm-skill.md) | 100 | Skill | — |
+| [Deceive](../skills/deceive-skill.md) | 100 | Skill | — |
+| [Diplomacy](../skills/diplomacy-skill.md) | 100 | Skill | Fel 30 |
+| [Disguise](../skills/disguise-skill.md) | 100 | Skill | — |
+| [Inquiry](../skills/inquiry-skill.md) | 100 | Skill | — |
+| [Inquiry](../skills/inquiry-skill.md) +10 | 100 | Skill | Inquiry |
+| [Logic](../skills/logic-skill.md) | 100 | Skill | — |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Bureaucracy) | 100 | Skill | — |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Heraldry) | 100 | Skill | — |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Imperial Creed) | 100 | Skill | — |
 | [Mimic](../talents/mimic.md) | 100 | Talent | — |
 | [Peer (Administratum)](../talents/peer.md) | 100 | Talent | — |
 | [Peer (Government)](../talents/peer.md) | 100 | Talent | — |
 | [Peer (Military)](../talents/peer.md) | 100 | Talent | — |
 | [Peer (Nobility)](../talents/peer.md) | 100 | Talent | — |
-| Charm +10 | 200 | Skill | Charm |
-| Deceive +10 | 200 | Skill | Deceive |
-| Diplomacy +10 | 200 | Skill | Diplomacy |
-| Scrutiny | 200 | Skill | — |
+| [Charm](../skills/charm-skill.md) +10 | 200 | Skill | Charm |
+| [Deceive](../skills/deceive-skill.md) +10 | 200 | Skill | Deceive |
+| [Diplomacy](../skills/diplomacy-skill.md) +10 | 200 | Skill | Diplomacy |
+| [Scrutiny](../skills/scrutiny-skill.md) | 200 | Skill | — |
 | [Master Orator](../talents/master-orator.md) | 300 | Talent | Fel 30 |
 | [Talented (Diplomacy)](../talents/talented.md) | 400 | Talent | Diplomacy +10 |
 

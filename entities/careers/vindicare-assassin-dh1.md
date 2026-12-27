@@ -3,7 +3,7 @@ title: "Vindicare Assassin (DH1)"
 slug: vindicare-assassin-dh1
 type: career
 created: 2026-12-23
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dh1]
 tags: [career, ascended-career, line-dh1]
 sources:
@@ -37,7 +37,7 @@ When you take up the path of the Vindicare Assassin, you automatically gain the 
 
 ### [Temple Assassin](../traits/temple-assassin.md)
 
-Imperial Assassins are trained and augmented to be ultimate killing machines. They exist for this single purpose and so are bred for combat, their minds and meat carved into forms useful to the Emperor and the power of the Imperium. This physical superiority grants the Assassin two main benefits. The first is physical perfection which grants him a re-roll on any Acrobatics, Climb, Contortionist and Swim Test. The second is a preternatural grace which allows the Assassin a number of extra Reactions equal to his Agility Bonus. These bonus reactions may only be used to make Dodge or Parry tests. The Assassin may still only attempt a single Dodge or Parry against each attack made against him. Additionally, the Assassin may attempt to Dodge any attack, including attacks that are not normally eligible for a Dodge Test, such as massive explosions, a descending titan’s foot, or an invisible psychic attack (The GM should make the final decision on which attacks may not be Dodged, and at his discretion, this ability may not apply).
+Imperial Assassins are trained and augmented to be ultimate killing machines. They exist for this single purpose and so are bred for combat, their minds and meat carved into forms useful to the Emperor and the power of the Imperium. This physical superiority grants the Assassin two main benefits. The first is physical perfection which grants him a re-roll on any [Acrobatics](../skills/acrobatics-skill.md), [Climb](../skills/climb-skill.md), [Contortionist](../skills/contortionist-skill.md) and [Swim](../skills/swim-skill.md) Test. The second is a preternatural grace which allows the Assassin a number of extra Reactions equal to his Agility Bonus. These bonus reactions may only be used to make [Dodge](../skills/dodge-skill.md) or [Parry](../skills/parry-skill.md) tests. The Assassin may still only attempt a single Dodge or Parry against each attack made against him. Additionally, the Assassin may attempt to Dodge any attack, including attacks that are not normally eligible for a Dodge Test, such as massive explosions, a descending titan’s foot, or an invisible psychic attack (The GM should make the final decision on which attacks may not be Dodged, and at his discretion, this ability may not apply).
 
 ### Choose One…
 
@@ -77,11 +77,11 @@ Rank 9, 13,000–16,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Forbidden Lore (Inquisition) | 500 | Skill | — |
-| Forbidden Lore (Officio Assassinorum) | 500 | Skill | — |
-| Secret Tongue (Throne Agent) | 500 | Skill | — |
-| Scholastic Lore (Tactica Imperialis) | 500 | Skill | — |
-| Speak Language (High Gothic) | 500 | Skill | — |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Inquisition) | 500 | Skill | — |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Officio Assassinorum) | 500 | Skill | — |
+| [Secret Tongue](../skills/secret-tongue-skill.md) (Throne Agent) | 500 | Skill | — |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Tactica Imperialis) | 500 | Skill | — |
+| [Speak Language](../skills/speak-language-skill.md) (High Gothic) | 500 | Skill | — |
 | Athletic Mastery | 800 | Mastered Skills | — |
 | [Fearless](../talents/fearless.md) | 700 | Talent | — |
 | [Sound Constitution](../talents/sound-constitution.md) | 700 | Talent | — |
@@ -96,10 +96,10 @@ Rank 10, 17,000–20,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Ciphers (Throne Agent) | 500 | Skill | — |
-| Scholastic Lore (Chymistry) +10 | 700 | Skill | Scholastic Lore (Chymistry) |
-| Scholastic Lore (Judgement) | 700 | Skill | — |
-| Scholastic Lore (Tactica Imperialis) +10 | 700 | Skill | Scholastic Lore (Tactica Imperialis) |
+| [Ciphers](../skills/ciphers-skill.md) (Throne Agent) | 500 | Skill | — |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Chymistry) +10 | 700 | Skill | Scholastic Lore (Chymistry) |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Judgement) | 700 | Skill | — |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Tactica Imperialis) +10 | 700 | Skill | Scholastic Lore (Tactica Imperialis) |
 | Stealth Mastery | 800 | Mastered Skill | — |
 | [Unarmed Warrior](../talents/unarmed-warrior.md) | 800 | Talent | WS 35, Ag 35 |
 | [Sound Constitution](../talents/sound-constitution.md) | 700 | Talent | — |
@@ -113,9 +113,9 @@ Rank 11, 21,000–24,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Scholastic Lore (Judgement) +10 | 400 | Skill | Scholastic Lore (Judgement) |
-| Scholastic Lore (Tactica Imperialis) +20 | 400 | Skill | Scholastic Lore (Tactica Imperialis) +10 |
-| Sleight of Hand +20 | 400 | Skill | Sleight of Hand +10 |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Judgement) +10 | 400 | Skill | Scholastic Lore (Judgement) |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Tactica Imperialis) +20 | 400 | Skill | Scholastic Lore (Tactica Imperialis) +10 |
+| [Sleight of Hand](../skills/sleight-of-hand-skill.md) +20 | 400 | Skill | Sleight of Hand +10 |
 | [Perfect Shot](../talents/perfect-shot.md) | 400 | Talent | — |
 | [Sound Constitution](../talents/sound-constitution.md) | 700 | Talent | — |
 | [Talented (Concealment)](../talents/talented.md) | 700 | Talent | — |
@@ -128,8 +128,8 @@ Rank 12, 25,000–29,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Forbidden Lore (Officio Assassinorum) +10 | 800 | Skill | Forbidden Lore (Officio Assassinorum) |
-| Scholastic Lore (Imperial Creed) | 400 | Skill | — |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Officio Assassinorum) +10 | 800 | Skill | Forbidden Lore (Officio Assassinorum) |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Imperial Creed) | 400 | Skill | — |
 | Observation Mastery | 500 | Mastered Skill | — |
 | [Autosanguine](../talents/autosanguine.md) | 700 | Talent | — |
 | [Exotic Weapon Training (Choose One)](../talents/exotic-weapon-training.md) | 700 | Talent | — |
@@ -144,8 +144,8 @@ Rank 13, 30,000–34,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Forbidden Lore (Inquisition) +10 | 500 | Skill | Forbidden Lore (Inquisition) |
-| Pilot (Military Craft) +20 | 700 | Skill | Pilot (Military Craft) +10 |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Inquisition) +10 | 500 | Skill | Forbidden Lore (Inquisition) |
+| [Pilot](../skills/pilot-skill.md) (Military Craft) +20 | 700 | Skill | Pilot (Military Craft) +10 |
 | [Sound Constitution](../talents/sound-constitution.md) | 700 | Talent | — |
 | [Talented (Silent Move)](../talents/talented.md) | 700 | Talent | — |
 | [Unarmed Master](../talents/unarmed-master.md) | 800 | Talent | WS 45, Ag 40, Unarmed Warrior |
@@ -159,10 +159,10 @@ Rank 14, 35,000–39,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Forbidden Lore (Inquisition) +20 | 700 | Skill | Forbidden Lore (Inquisition) +10 |
-| Scholastic Lore (Chymistry) +20 | 700 | Skill | Scholastic Lore (Chymistry) +10 |
-| Scholastic Lore (Imperial Creed) +10 | 700 | Skill | Scholastic Lore (Imperial Creed) |
-| Scholastic Lore (Imperial Creed) +20 | 700 | Skill | Scholastic Lore (Imperial Creed) +10 |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Inquisition) +20 | 700 | Skill | Forbidden Lore (Inquisition) +10 |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Chymistry) +20 | 700 | Skill | Scholastic Lore (Chymistry) +10 |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Imperial Creed) +10 | 700 | Skill | Scholastic Lore (Imperial Creed) |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Imperial Creed) +20 | 700 | Skill | Scholastic Lore (Imperial Creed) +10 |
 | [Exotic Weapon Training (Choose One)](../talents/exotic-weapon-training.md) | 700 | Talent | — |
 | [Peer (Inquisition)](../talents/peer.md) | 700 | Talent | — |
 | [Sound Constitution](../talents/sound-constitution.md) | 700 | Talent | — |
@@ -174,11 +174,11 @@ Rank 15, 40,000–44,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Ciphers (Throne Agent) +10 | 700 | Skill | Ciphers (Throne Agent) |
-| Forbidden Lore (Officio Assassinorum) +20 | 700 | Skill | Forbidden Lore (Officio Assassinorum) +10 |
-| Secret Tongue (Throne Agent) +10 | 700 | Skill | Secret Tongue (Throne Agent) |
-| Scholastic Lore (Judgement) +20 | 700 | Skill | Scholastic Lore (Judgement) +10 |
-| Speak Language (High Gothic) +10 | 700 | Skill | Speak Language (High Gothic) |
+| [Ciphers](../skills/ciphers-skill.md) (Throne Agent) +10 | 700 | Skill | Ciphers (Throne Agent) |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Officio Assassinorum) +20 | 700 | Skill | Forbidden Lore (Officio Assassinorum) +10 |
+| [Secret Tongue](../skills/secret-tongue-skill.md) (Throne Agent) +10 | 700 | Skill | Secret Tongue (Throne Agent) |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Judgement) +20 | 700 | Skill | Scholastic Lore (Judgement) +10 |
+| [Speak Language](../skills/speak-language-skill.md) (High Gothic) +10 | 700 | Skill | Speak Language (High Gothic) |
 | [Exotic Weapon Training (Choose One)](../talents/exotic-weapon-training.md) | 700 | Talent | — |
 | [Sound Constitution](../talents/sound-constitution.md) | 700 | Talent | — |
 
@@ -188,9 +188,9 @@ Rank 16, 45,000–49,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Ciphers (Throne Agent) +20 | 700 | Skill | Ciphers (Throne Agent) +10 |
-| Secret Tongue (Throne Agent) +20 | 700 | Skill | Secret Tongue (Throne Agent) +10 |
-| Speak Language (High Gothic) +20 | 700 | Skill | Speak Language (High Gothic) +10 |
+| [Ciphers](../skills/ciphers-skill.md) (Throne Agent) +20 | 700 | Skill | Ciphers (Throne Agent) +10 |
+| [Secret Tongue](../skills/secret-tongue-skill.md) (Throne Agent) +20 | 700 | Skill | Secret Tongue (Throne Agent) +10 |
+| [Speak Language](../skills/speak-language-skill.md) (High Gothic) +20 | 700 | Skill | Speak Language (High Gothic) +10 |
 | [Good Reputation (Inquisition)](../talents/good-reputation.md) | 700 | Talent | — |
 | [Exotic Weapon Training (Choose One)](../talents/exotic-weapon-training.md) | 700 | Talent | — |
 | [Sound Constitution](../talents/sound-constitution.md) | 700 | Talent | — |

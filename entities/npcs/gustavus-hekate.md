@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 22
 
-**Skills:** Awareness (Per) +10, Common Lore (Imperium) (Int), Deceive (Fel) +10, Forbidden Lore (Daemonology) (Int), +20 Interrogation (WP, Intimidate (S), Scrunity (Per), Literacy (Int), Speak Language (High Gothic, Low Gothic)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +10, [Common Lore](../skills/common-lore-skill.md) (Imperium) (Int), [Deceive](../skills/deceive-skill.md) (Fel) +10, [Forbidden Lore](../skills/forbidden-lore-skill.md) (Daemonology) (Int), +20 [Interrogation](../skills/interrogation-skill.md) (WP, [Intimidate](../skills/intimidate-skill.md) (S), Scrunity (Per), [Literacy](../skills/literacy-skill.md) (Int), [Speak Language](../skills/speak-language-skill.md) (High Gothic, Low Gothic)
 
 **Talents:** [Crushing Blow](../talents/crushing-blow.md), [Fearless](../talents/fearless.md), [Frenzy](../talents/frenzy.md), [Iron Jaw](../talents/iron-jaw.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Primitive), [Basic Weapon Training](../talents/basic-weapon-training.md) (SP, Pistol Weapon Training (SP)
 
@@ -38,7 +38,7 @@ sources:
 
 ### Special rules
 
-**Warp Apparition:** Gustavus's substance can be made incorporeal at his whim, allowing him to both fight in combat and allow incoming attacks to pass harmlessly through him. This works like the Dodge skill, except it uses Gustavus' Perception attribute instead of Agility. Gustavus cannot use her perception attribute to dodge weapons with the Sanctified trait.
+**Warp Apparition:** Gustavus's substance can be made incorporeal at his whim, allowing him to both fight in combat and allow incoming attacks to pass harmlessly through him. This works like the [Dodge](../skills/dodge-skill.md) skill, except it uses Gustavus' Perception attribute instead of Agility. Gustavus cannot use her perception attribute to dodge weapons with the Sanctified trait.
 
 _Source: DH1 Apostasy Gambit 1: The Black Sepulchre, p. 32_
 

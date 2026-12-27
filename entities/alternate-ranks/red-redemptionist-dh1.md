@@ -3,7 +3,7 @@ title: "Red Redemptionist (DH1)"
 slug: red-redemptionist-dh1
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh1]
 tags: [elite-advance, line-dh1]
 sources:
@@ -23,7 +23,7 @@ In taking this Advance, you aren’t simply entering a cult but are subscribing 
 
 **Advance Cost:** 150 xp.
 
-**Effect:** You gain the Flagellant and Frenzy talents, and the Secret Tongue (the Redemption) skill. You also gain the True Believer trait. Additionally, from this point on, you can spend xp on the cult based Advances shown in the table on page 88.
+**Effect:** You gain the Flagellant and Frenzy talents, and the [Secret Tongue](../skills/secret-tongue-skill.md) (the Redemption) skill. You also gain the True Believer trait. Additionally, from this point on, you can spend xp on the cult based Advances shown in the table on page 88.
 
 Talents and traits introduced here: [True Believer](../traits/true-believer.md).
 
@@ -43,9 +43,9 @@ Archdeacon Ludmilla is the self-styled leader of the Redemption in the Calixis S
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Secret Tongue (the Redemption) | 100 | Skill | — |
-| Secret Tongue (the Redemption) +10 | 100 | Skill | Secret Tongue (the Redemption) |
-| Secret Tongue (the Redemption) +20 | 100 | Skill | Secret Tongue (the Redemption) +10 |
+| [Secret Tongue](../skills/secret-tongue-skill.md) (the Redemption) | 100 | Skill | — |
+| [Secret Tongue](../skills/secret-tongue-skill.md) (the Redemption) +10 | 100 | Skill | Secret Tongue (the Redemption) |
+| [Secret Tongue](../skills/secret-tongue-skill.md) (the Redemption) +20 | 100 | Skill | Secret Tongue (the Redemption) +10 |
 | [Berserk Charge](../talents/berserk-charge.md) | 100 | Talent | — |
 | [Chem Geld](../talents/chem-geld.md) | 100 | Talent | — |
 | [Hatred (Heretics)](../talents/hatred.md) | 100 | Talent | — |

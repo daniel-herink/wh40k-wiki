@@ -3,7 +3,7 @@ title: "Legate Investigator (DH1)"
 slug: legate-investigator-dh1
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh1]
 tags: [alternate-rank, line-dh1]
 sources:
@@ -27,7 +27,7 @@ Becoming a Legate Investigator is as much about acknowledgement of capability an
 
 **Alternate Rank:** Rank 4 or higher (2,000 xp).
 
-**Other Requirements:** You must have the Literacy skill. In addition, you can only select this Alternate Rank if your Inquisitor offers it to you.
+**Other Requirements:** You must have the [Literacy](../skills/literacy-skill.md) skill. In addition, you can only select this Alternate Rank if your Inquisitor offers it to you.
 
 Careers: [Adept](../careers/adept-dh1.md), [Arbitrator](../careers/arbitrator-dh1.md), [Cleric](../careers/cleric-dh1.md), [Guardsman](../careers/guardsman-dh1.md), [Imperial Psyker](../careers/imperial-psyker-dh1.md).
 
@@ -53,26 +53,26 @@ All Legate Investigators bear a formal carta of inquiry (their Legature) and a S
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Command | 100 | Skill | — |
-| Forbidden Lore (Cults) | 100 | Skill | — |
-| Forbidden Lore (Heresy) | 100 | Skill | — |
-| Forbidden Lore (Mutants) | 100 | Skill | — |
-| Forbidden Lore (Psykers) | 100 | Skill | — |
-| Inquiry | 100 | Skill | — |
-| Inquiry +10 | 100 | Skill | Inquiry |
+| [Command](../skills/command-skill.md) | 100 | Skill | — |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Cults) | 100 | Skill | — |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Heresy) | 100 | Skill | — |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Mutants) | 100 | Skill | — |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Psykers) | 100 | Skill | — |
+| [Inquiry](../skills/inquiry-skill.md) | 100 | Skill | — |
+| [Inquiry](../skills/inquiry-skill.md) +10 | 100 | Skill | Inquiry |
 | Interrogate | 100 | Skill | — |
 | Interrogate +10 | 100 | Skill | Interrogate |
-| Scrutiny | 100 | Skill | — |
-| Scrutiny +10 | 100 | Skill | Scrutiny |
-| Ciphers (Inquisition) | 200 | Skill | — |
-| Forbidden Lore (Cults) +10 | 200 | Skill | Forbidden Lore (Cults) |
-| Forbidden Lore (Heresy) +10 | 200 | Skill | Forbidden Lore (Heresy) |
-| Forbidden Lore (Mutants) +10 | 200 | Skill | Forbidden Lore (Mutants) |
-| Forbidden Lore (Psykers) +10 | 200 | Skill | Forbidden Lore (Psykers) |
-| Inquiry +20 | 200 | Skill | Inquiry +10 |
+| [Scrutiny](../skills/scrutiny-skill.md) | 100 | Skill | — |
+| [Scrutiny](../skills/scrutiny-skill.md) +10 | 100 | Skill | Scrutiny |
+| [Ciphers](../skills/ciphers-skill.md) (Inquisition) | 200 | Skill | — |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Cults) +10 | 200 | Skill | Forbidden Lore (Cults) |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Heresy) +10 | 200 | Skill | Forbidden Lore (Heresy) |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Mutants) +10 | 200 | Skill | Forbidden Lore (Mutants) |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Psykers) +10 | 200 | Skill | Forbidden Lore (Psykers) |
+| [Inquiry](../skills/inquiry-skill.md) +20 | 200 | Skill | Inquiry +10 |
 | Interrogate +20 | 200 | Skill | Interrogate +10 |
-| Scholastic Lore (Judgement) | 200 | Skill | — |
-| Scrutiny +20 | 200 | Skill | Scrutiny +10 |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Judgement) | 200 | Skill | — |
+| [Scrutiny](../skills/scrutiny-skill.md) +20 | 200 | Skill | Scrutiny +10 |
 | [Air of Authority](../talents/air-of-authority.md) | 200 | Talent | Fel 30 |
 | [Talented (Inquiry)](../talents/talented.md) | 200 | Talent | Inquiry |
 | [Talented (Interrogation)](../talents/talented.md) | 200 | Talent | Interrogation |

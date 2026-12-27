@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 20
 
-**Skills:** Acrobatics (Ag), Awareness (Per), Dodge (Ag)
+**Skills:** [Acrobatics](../skills/acrobatics-skill.md) (Ag), [Awareness](../skills/awareness-skill.md) (Per), [Dodge](../skills/dodge-skill.md) (Ag)
 
 **Talents:** [Exotic Weapon Training](../talents/exotic-weapon-training.md) (Burst Cannon, Markerlight) (may only use integrated weapon systems)
 

@@ -33,7 +33,7 @@ sources:
 | Armour | — | — | — | 3 | — | — |
 | Total defence | 4 | 4 | 4 | 7 | 4 | 4 |
 
-**Skills:** Athletics (S), Awareness (Per) +10, Dodge (Ag) +10, Intimidate (S), Linguistics (Clan Dialect) (Int) +10, Navigate (Surface) (Int) +10, Parry (WS), Stealth (Ag), Survival (Per) +20
+**Skills:** [Athletics](../skills/athletics-skill.md) (S), [Awareness](../skills/awareness-skill.md) (Per) +10, [Dodge](../skills/dodge-skill.md) (Ag) +10, [Intimidate](../skills/intimidate-skill.md) (S), [Linguistics](../skills/linguistics-skill.md) (Clan Dialect) (Int) +10, [Navigate](../skills/navigate-skill.md) (Surface) (Int) +10, [Parry](../skills/parry-skill.md) (WS), [Stealth](../skills/stealth-skill.md) (Ag), [Survival](../skills/survival-skill.md) (Per) +20
 
 **Talents:** [Combat Master](../talents/combat-master.md), [Devastating Assault](../talents/devastating-assault.md), [Hard Target](../talents/hard-target.md), [Iron Jaw](../talents/iron-jaw.md), [Quick Draw](../talents/quick-draw.md), [Resistance](../talents/resistance.md) (Fear)
 

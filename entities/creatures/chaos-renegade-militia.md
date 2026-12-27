@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 3
 
-**Skills:** Athletics (S), Awareness (Per), Common Lore (War) (Int), Dodge (Ag), Forbidden Lore (Heresy) (Int), Operate (Surface) (Ag), Speak Language (Low Gothic)
+**Skills:** [Athletics](../skills/athletics-skill.md) (S), [Awareness](../skills/awareness-skill.md) (Per), [Common Lore](../skills/common-lore-skill.md) (War) (Int), [Dodge](../skills/dodge-skill.md) (Ag), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Heresy) (Int), [Operate](../skills/operate-skill.md) (Surface) (Ag), [Speak Language](../skills/speak-language-skill.md) (Low Gothic)
 
 **Talents:** [Enemy](../talents/enemy.md) (Imperium), [Hatred](../talents/hatred.md) (Imperium), [Nerves of Steel](../talents/nerves-of-steel.md), [Rapid Reload](../talents/rapid-reload.md)
 

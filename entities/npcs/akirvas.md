@@ -25,7 +25,7 @@ sources:
 
 **Wounds:** 16
 
-**Skills:** Awareness (Per), Forbidden Lore (Dark Eldar) (Int) +10, Interrogation (WP) +20, Scrutiny (Per), Speak Language (Low Gothic, Dark Eldar) (Int), Concealment (Ag), Silent Move (Ag), Chem-Use (Int), Deceive (Fel), Tech-Use (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Dark Eldar) (Int) +10, [Interrogation](../skills/interrogation-skill.md) (WP) +20, [Scrutiny](../skills/scrutiny-skill.md) (Per), [Speak Language](../skills/speak-language-skill.md) (Low Gothic, Dark Eldar) (Int), [Concealment](../skills/concealment-skill.md) (Ag), [Silent Move](../skills/silent-move-skill.md) (Ag), [Chem-Use](../skills/chem-use-skill.md) (Int), [Deceive](../skills/deceive-skill.md) (Fel), [Tech-Use](../skills/tech-use-skill.md) (Int)
 
 **Talents:** [Ambidextrous](../talents/ambidextrous.md), [Basic Weapon Training](../talents/basic-weapon-training.md) (Las, SP, Exotic), [Blademaster](../talents/blademaster.md), [Crippling Strike](../talents/crippling-strike.md), [Disarm](../talents/disarm.md), [Fearless](../talents/fearless.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Primitive, Power, Exotic), [Pistol Training](../talents/pistol-training.md) (Las, SP, Exotic), [Two-Weapon Wielder](../talents/two-weapon-wielder.md) (Melee, Ballistic), [Iron Discipline](../talents/iron-discipline.md), [Unnatural Agility](../traits/unnatural-characteristic.md) (×2)
 
@@ -50,7 +50,7 @@ If any of the Acolytes show themselves or speak, he turns to address them and it
 
 “Allow me to introduce myself, I am Akirvas, principle Truth Seeker of the Kabal of Crimson Woes. Let us not mince words, for your time is fairly short, is it not mon-keigh? Your lives do not matter to us in the slightest, whether you live or die is of no consequence. Therefore, we have no objections to letting you go, provided you let us inspect your possessions as you leave and allow us to take what we wish.”
 
-Regardless of what the Acolytes say or do, Akirvas remains polite. Once further speech seems irrelevant, Akirvas shrugs, “So be it.” The holosphere explodes in a shower of flechettes that will cause 1d10+6 (R) Damage to everyone in the open who doesn’t make a successful Difficult (–10) Agility Test or Challenging Dodge Test.
+Regardless of what the Acolytes say or do, Akirvas remains polite. Once further speech seems irrelevant, Akirvas shrugs, “So be it.” The holosphere explodes in a shower of flechettes that will cause 1d10+6 (R) Damage to everyone in the open who doesn’t make a successful Difficult (–10) Agility Test or Challenging [Dodge](../skills/dodge-skill.md) Test.
 
 A minute passes before the whine starts again, only this time it is deep and shakes the very walls of the Black Ship. Several holes open in realspace as the Dark Eldar raiders leap out of Haemonculi are foul and twisted beings, Dark Eldar who have abandoned all pursuits other than perfecting the affliction of pain and death, usually via complex forms of torture. Akirvas is no different from most of his kind, though he shows a great deal more willingness to work with other (lesser) species than most of his ilk. Akirvas acts as a raider for hire and has frequently assisted the Serrated Query. His strike force has come to the Twilight at the Query’s behest in order to acquire the Liber Daemonica for them. Akirvas has no intentions of dying this day and will certainly return to plague the Acolytes for years to come.
 

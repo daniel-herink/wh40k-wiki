@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 35
 
-**Skills:** Awareness (Per) +20, Concealment (Ag) +20
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +20, [Concealment](../skills/concealment-skill.md) (Ag) +20
 
 **Traits:** [Bestial](../traits/bestial.md), [Crawler](../traits/crawler.md), [Dark Sight](../traits/dark-sight.md), [Natural Armour](../traits/natural-armour.md) (4), [Improved Natural Weapons](../traits/improved-natural-weapons.md), [Natural Weapons](../traits/natural-weapons.md) (Bite), [Size](../traits/size.md) (Hulking), [Unnatural Strength](../traits/unnatural-characteristic.md) (x2), [Unnatural Senses](../traits/unnatural-senses.md) (Smell) (15m)
 

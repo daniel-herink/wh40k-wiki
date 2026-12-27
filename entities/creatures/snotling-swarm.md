@@ -3,7 +3,7 @@ title: "Snotling Swarm"
 slug: snotling-swarm
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [ow]
 tags: [creature, orks, line-ow]
 sources:
@@ -29,7 +29,7 @@ sources:
 
 **Total TB:** 2
 
-**Skills:** Athletics (S), Stealth (Ag)
+**Skills:** [Athletics](../skills/athletics-skill.md) (S), [Stealth](../skills/stealth-skill.md) (Ag)
 
 **Talents:** [Fearless](../talents/fearless.md)
 

@@ -3,7 +3,7 @@ title: "Light Sleeper"
 slug: light-sleeper
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-26
 lines: [dh1, rt, dw, bc, ow]
 tags: [talent, line-dh1, line-rt, line-dw, line-bc, line-ow]
 sources:
@@ -28,13 +28,13 @@ sources:
 
 ## Rules text
 
-You are a light sleeper and remain alert when most would be fast asleep. You are always assumed to be awake, even if you are asleep, for the purposes of making Awareness Tests, being Surprised or getting up in a hurry. The downside is that you often feel tired during the day and as a result are grumpy or distracted.
+You are a light sleeper and remain alert when most would be fast asleep. You are always assumed to be awake, even if you are asleep, for the purposes of making [Awareness](../skills/awareness-skill.md) Tests, being Surprised or getting up in a hurry. The downside is that you often feel tired during the day and as a result are grumpy or distracted.
 
 _Source: DH1 Core Rulebook, p. 118_
 
 ### Rogue Trader
 
-The slightest change in conditions or disturbance brings the Explorer from sleep to full awareness, remaining alert even in slumber. He is always assumed to be awake, even when asleep, for the purposes of Awareness Tests or surprise. Unfortunately, the character’s sleep is not deep and can be frequently interrupted, resulting in a less-than-cheery disposition when awake.
+The slightest change in conditions or disturbance brings the Explorer from sleep to full awareness, remaining alert even in slumber. He is always assumed to be awake, even when asleep, for the purposes of [Awareness](../skills/awareness-skill.md) Tests or surprise. Unfortunately, the character’s sleep is not deep and can be frequently interrupted, resulting in a less-than-cheery disposition when awake.
 
 _Source: RT Core Rulebook, p. 102_
 

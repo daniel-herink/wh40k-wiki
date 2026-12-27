@@ -26,7 +26,7 @@ sources:
 
 **Armour:** None
 
-**Skills:** Awareness (Per), Climb (S), Command (Fel) +10, Lore: Common (Imperium) (Imperial Navy) (War) (Int), Speak Language (High Gothic, Low Gothic) (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Climb](../skills/climb-skill.md) (S), [Command](../skills/command-skill.md) (Fel) +10, [Lore: Common](../skills/common-lore-skill.md) (Imperium) (Imperial Navy) (War) (Int), [Speak Language](../skills/speak-language-skill.md) (High Gothic, Low Gothic) (Int)
 
 **Talents:** [Paranoia](../talents/paranoia.md)
 

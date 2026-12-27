@@ -19,7 +19,7 @@ Only War [regiment](regiments.md). The rules are those of the Maccabian Janissar
 
 **Characteristic Modifiers:** +3 Fellowship, –3 Intelligence, +3 Strength, +2 Weapon Skill, +3 Willpower.
 
-**Starting Skills:** Athletics, Common Lore (Ecclesiarchy), Common Lore (Imperial Creed), Intimidate, Linguistics (Low Gothic).
+**Starting Skills:** [Athletics](../skills/athletics-skill.md), [Common Lore](../skills/common-lore-skill.md) (Ecclesiarchy), [Common Lore](../skills/common-lore-skill.md) (Imperial Creed), [Intimidate](../skills/intimidate-skill.md), [Linguistics](../skills/linguistics-skill.md) (Low Gothic).
 
 **Starting Talents:** [Combat Formation](../talents/combat-formation.md) or [Double Team](../talents/double-team.md), [Nerves of Steel](../talents/nerves-of-steel.md) or [Orthoproxy](../talents/orthoproxy.md) or [Unshakeable Faith](../talents/unshakeable-faith.md), [Paranoia](../talents/paranoia.md), [Rapid Reload](../talents/rapid-reload.md), [Street Fighting](../talents/street-fighting.md).
 
@@ -37,7 +37,7 @@ So driven to martyrdom are the Janissaries, that it can cause them to take unnec
 
 ### Untempered Zeal
 
-The pious spirit of the Janissaries is almost unmatched in its ferocity, and while their faith is closer to the violent ardour of the fanatic than the divine clarity of the Adepta Sororitas, it is nonetheless inspiring to behold. Janissary characters can re-roll any failed Charm Test to inspire religious fervour or righteous hatred in others.
+The pious spirit of the Janissaries is almost unmatched in its ferocity, and while their faith is closer to the violent ardour of the fanatic than the divine clarity of the Adepta Sororitas, it is nonetheless inspiring to behold. Janissary characters can re-roll any failed [Charm](../skills/charm-skill.md) Test to inspire religious fervour or righteous hatred in others.
 
 ## How it was created
 

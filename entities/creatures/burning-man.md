@@ -29,7 +29,7 @@ sources:
 
 **Total TB:** 9
 
-**Skills:** Dodge
+**Skills:** [Dodge](../skills/dodge-skill.md)
 
 **Talents:** [Combat Master](../talents/combat-master.md), [Preternatural Speed](../talents/preternatural-speed.md)
 

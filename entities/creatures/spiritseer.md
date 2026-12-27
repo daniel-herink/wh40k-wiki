@@ -33,7 +33,7 @@ sources:
 | Armour | 4 | 4 | 4 | 5 | 5 | 5 |
 | Total defence | 7 | 7 | 7 | 8 | 8 | 8 |
 
-**Skills:** Awareness (Per) +10, Dodge (Ag) +20, Forbidden Lore (Psykers, The Warp) (Int) +20, Parry (WS) +10, Psyniscience (Per) +30, Stealth (Ag) +10
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +10, [Dodge](../skills/dodge-skill.md) (Ag) +20, [Forbidden Lore](../skills/forbidden-lore-skill.md) (Psykers, The Warp) (Int) +20, [Parry](../skills/parry-skill.md) (WS) +10, [Psyniscience](../skills/psyniscience-skill.md) (Per) +30, [Stealth](../skills/stealth-skill.md) (Ag) +10
 
 **Talents:** [Bastion of Iron Will](../talents/bastion-of-iron-will.md), [Resistance](../talents/resistance.md) (Psychic Powers), [Step Aside](../talents/step-aside.md), [Strong Minded](../talents/strong-minded.md), [Warp Lock](../talents/warp-lock.md), [Warp Sense](../talents/warp-sense.md)
 
@@ -57,9 +57,9 @@ sources:
 - **Range:** 10 metres x psy rating
 - **Sustained:** Free Action
 - **Subtype:** Concentration
-- **Effect:** This power affects the Spiritseer and a number of allies equal to PR. For the duration of the power, ranged attacks and Perception tests targeting affected characters suffer a penalty of –5 x PR. In addition, in a turn in which the character does not take an action with the Movement subtype, others cannot perceive him from more than five metres away unless they pass an Awareness or Psyniscience test with a penalty equal to 10 x the pysker’s DoS when manifesting the power.
+- **Effect:** This power affects the Spiritseer and a number of allies equal to PR. For the duration of the power, ranged attacks and Perception tests targeting affected characters suffer a penalty of –5 x PR. In addition, in a turn in which the character does not take an action with the Movement subtype, others cannot perceive him from more than five metres away unless they pass an [Awareness](../skills/awareness-skill.md) or [Psyniscience](../skills/psyniscience-skill.md) test with a penalty equal to 10 x the pysker’s DoS when manifesting the power.
 
-**Spirit Mark:** As a Full Action, the Spiritseer can make a Hard (–20) Psyniscience test. All allied Wraithguards, Wraithblades, and other wraithbone constructs within his WPB in metres receive a +5 bonus for each degree of success to Ballistic Skill, Weapon Skill, and Perception tests until the start of the Spiritseer’s next turn.
+**Spirit Mark:** As a Full Action, the Spiritseer can make a Hard (–20) [Psyniscience](../skills/psyniscience-skill.md) test. All allied Wraithguards, Wraithblades, and other wraithbone constructs within his WPB in metres receive a +5 bonus for each degree of success to Ballistic Skill, Weapon Skill, and Perception tests until the start of the Spiritseer’s next turn.
 
 _Source: DH2 Enemies Without, p. 111_
 

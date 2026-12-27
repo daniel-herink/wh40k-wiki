@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 3
 
-**Skills:** Awareness (Per), Climb (S), Command (Fel) +20, Common Lore (Imperium) (Int), Common Lore (Imperial Navy) (Int) +10, Common Lore (War) (Int) +10, Forbidden Lore (Pirates) (Int), Literacy (Int) +10, Navigation (Stellar) (Int), Speak Language (High Gothic) (Int), Speak Language (Low Gothic) (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Climb](../skills/climb-skill.md) (S), [Command](../skills/command-skill.md) (Fel) +20, [Common Lore](../skills/common-lore-skill.md) (Imperium) (Int), [Common Lore](../skills/common-lore-skill.md) (Imperial Navy) (Int) +10, [Common Lore](../skills/common-lore-skill.md) (War) (Int) +10, [Forbidden Lore](../skills/forbidden-lore-skill.md) (Pirates) (Int), [Literacy](../skills/literacy-skill.md) (Int) +10, [Navigation](../skills/navigation-skill.md) (Stellar) (Int), [Speak Language](../skills/speak-language-skill.md) (High Gothic) (Int), [Speak Language](../skills/speak-language-skill.md) (Low Gothic) (Int)
 
 **Talents:** [Air of Authority](../talents/air-of-authority.md), [Basic Weapons Training](../talents/basic-weapon-training.md) (Las, SP), [Iron Discipline](../talents/iron-discipline.md), [Master & Commander](../talents/master-commander.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Universal), [Nerves of Steel](../talents/nerves-of-steel.md), [Peer](../talents/peer.md) (Imperial Navy), [Pistol Training](../talents/pistol-training.md) (Universal)
 

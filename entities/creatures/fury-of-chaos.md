@@ -45,7 +45,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Wounds:** 15
 
-**Skills:** Awareness (Per), Psyniscience (Per), Speak Language (any one) (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Psyniscience](../skills/psyniscience-skill.md) (Per), [Speak Language](../skills/speak-language-skill.md) (any one) (Int)
 
 **Talents:** [Furious Assault](../talents/furious-assault.md)
 
@@ -81,7 +81,7 @@ _Source: DH1 Core Rulebook, p. 353_
 
 **Wounds:** 15
 
-**Skills:** Awareness (Per), Psyniscience (Per), Speak Language (any one) (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Psyniscience](../skills/psyniscience-skill.md) (Per), [Speak Language](../skills/speak-language-skill.md) (any one) (Int)
 
 **Talents:** [Furious Assault](../talents/furious-assault.md)
 
@@ -119,7 +119,7 @@ _Source: DH1 Apostasy Gambit 1: The Black Sepulchre, p. 59_
 
 **Total TB:** 8
 
-**Skills:** Awareness (Per), Dodge (Ag), Psyniscience (Per), Speak Language (any one) (Per)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Dodge](../skills/dodge-skill.md) (Ag), [Psyniscience](../skills/psyniscience-skill.md) (Per), [Speak Language](../skills/speak-language-skill.md) (any one) (Per)
 
 **Talents:** [Heightened Senses](../talents/heightened-senses.md) (Touch), [Sprint](../talents/sprint.md), [Swift Attack](../talents/swift-attack.md)
 
@@ -155,7 +155,7 @@ _Source: RT The Koronus Bestiary, p. 121_
 
 **Wounds:** 13
 
-**Skills:** Awareness (Per), Intimidate (S), Dodge (Ag), Psyniscience (Per)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Intimidate](../skills/intimidate-skill.md) (S), [Dodge](../skills/dodge-skill.md) (Ag), [Psyniscience](../skills/psyniscience-skill.md) (Per)
 
 **Talents:** [Berserk Charge](../talents/berserk-charge.md), [Fearless](../talents/fearless.md), [Furious Assault](../talents/furious-assault.md)
 
@@ -199,7 +199,7 @@ _Source: DW Ark of Lost Souls, p. 134_
 
 **Total TB:** 4
 
-**Skills:** Awareness (Per), Dodge (Ag) +20, Psyniscience (Per)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Dodge](../skills/dodge-skill.md) (Ag) +20, [Psyniscience](../skills/psyniscience-skill.md) (Per)
 
 **Talents:** [Heightened Sense](../talents/heightened-senses.md) (Smell)
 
@@ -245,7 +245,7 @@ _Source: BC Tome of Decay, p. 109–110_
 
 **Armour:** none, total defence 5
 
-**Skills:** Acrobatics (Ag) +20, Dodge (Ag) +10
+**Skills:** [Acrobatics](../skills/acrobatics-skill.md) (Ag) +20, [Dodge](../skills/dodge-skill.md) (Ag) +10
 
 **Talents:** [Assassin Strike](../talents/assassin-strike.md)
 

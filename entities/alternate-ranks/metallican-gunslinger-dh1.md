@@ -3,7 +3,7 @@ title: "Metallican Gunslinger (DH1)"
 slug: metallican-gunslinger-dh1
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh1]
 tags: [alternate-rank, line-dh1]
 sources:
@@ -37,7 +37,7 @@ Talents and traits introduced here: [Knave of Pistols](../traits/knave-of-pistol
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Dodge | 100 | Skill | — |
+| [Dodge](../skills/dodge-skill.md) | 100 | Skill | — |
 | [Ambidextrous](../talents/ambidextrous.md) | 100 | Talent | Ag 30 |
 | [Blind Fighting](../talents/blind-fighting.md) | 100 | Talent | Per 30 |
 | [Crack Shot](../talents/crack-shot.md) | 100 | Talent | BS 40 |
@@ -45,7 +45,7 @@ Talents and traits introduced here: [Knave of Pistols](../traits/knave-of-pistol
 | [Rapid Reaction](../talents/rapid-reaction.md) | 100 | Talent | Ag 40 |
 | [Rapid Reload](../talents/rapid-reload.md) | 100 | Talent | — |
 | [Two-Weapon Wielder (Ballistic)](../talents/two-weapon-wielder.md) | 100 | Talent | BS 35, Ag 35 |
-| Sleight of Hand | 200 | Skill | — |
+| [Sleight of Hand](../skills/sleight-of-hand-skill.md) | 200 | Skill | — |
 | [Deadeye Shot](../talents/deadeye-shot.md) | 200 | Talent | BS 30 |
 | [Independent Targeting](../talents/independent-targeting.md) | 200 | Talent | BS 40 |
 | [Lightning Reflexes](../talents/lightning-reflexes.md) | 200 | Talent | — |

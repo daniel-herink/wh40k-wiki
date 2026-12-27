@@ -33,7 +33,7 @@ sources:
 | Armour | — | — | — | 4 | — | — |
 | Total defence | 3 | 3 | 3 | 7 | 3 | 3 |
 
-**Skills:** Awareness (Per), Charm (Fel) +10, Commerce (Int), Linguistics (High Gothic) (Int), Logic (Int), Medicae (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Charm](../skills/charm-skill.md) (Fel) +10, [Commerce](../skills/commerce-skill.md) (Int), [Linguistics](../skills/linguistics-skill.md) (High Gothic) (Int), [Logic](../skills/logic-skill.md) (Int), [Medicae](../skills/medicae-skill.md) (Int)
 
 **Talents:** [Peer](../talents/peer.md) (Imperial Nobility), [Disarm](../talents/disarm.md)
 
@@ -45,7 +45,7 @@ sources:
 
 ### Special rules
 
-**Do You Know Who I Am?:** The Apex noble can, as a Full Action, make an Ordinary (+10) Charm test. If he succeeds on the test, a number of characters in line of sight and earshot (up to the noble’s Fellowship bonus in metres) suffer one level of temporary Fatigue from his overpowering presence. This lasts for a number of rounds equal to the noble’s Fellowship bonus and does not stack with multiple uses. When used in narrative time, this action can be taken as part of conversation.
+**Do You Know Who I Am?:** The Apex noble can, as a Full Action, make an Ordinary (+10) [Charm](../skills/charm-skill.md) test. If he succeeds on the test, a number of characters in line of sight and earshot (up to the noble’s Fellowship bonus in metres) suffer one level of temporary Fatigue from his overpowering presence. This lasts for a number of rounds equal to the noble’s Fellowship bonus and does not stack with multiple uses. When used in narrative time, this action can be taken as part of conversation.
 
 _Source: DH2 Core Rulebook, p. 398_
 

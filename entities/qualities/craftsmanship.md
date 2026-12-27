@@ -130,7 +130,7 @@ _Source: BC Core Rulebook, p. 148_
 
 **Poor:** Badly fitted, designed or damaged, Poor armour is difficult to wear. Characters wearing Poor armour take a –10 penalty to all Agility Tests.
 
-**Good:** Well constructed and better fitting, this armour is easier to wear. It also aids the wearer in non-combat situations, granting him +5 to the social test of his choice whilst wearing it. This could include +5 to a Charm Test for a gleaming suit of brass armour, or +5 to an Intimidation Test when interrogating a captured official for particularly horrific symbols carved into the plating.
+**Good:** Well constructed and better fitting, this armour is easier to wear. It also aids the wearer in non-combat situations, granting him +5 to the social test of his choice whilst wearing it. This could include +5 to a [Charm](../skills/charm-skill.md) Test for a gleaming suit of brass armour, or +5 to an [Intimidation](../skills/intimidate-skill.md) Test when interrogating a captured official for particularly horrific symbols carved into the plating.
 
 **Best:** This finely wrought and perfectly fitted armour is like donning a second skin. This armour has the same bonus as Good Quality plus weighs half the normal amount and increases the AP by 1.
 

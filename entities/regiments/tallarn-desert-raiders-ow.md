@@ -3,7 +3,7 @@ title: "Tallarn Desert Raiders (OW)"
 slug: tallarn-desert-raiders-ow
 type: ow-regiment
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [ow]
 tags: [regiment, line-ow]
 sources:
@@ -21,7 +21,7 @@ Only War [regiment](regiments.md). The rules are those of the Tallarn 11th Deser
 
 **Starting Aptitudes:** Ballistic Skill.
 
-**Starting Skills:** Navigate (Surface), Survival.
+**Starting Skills:** [Navigate](../skills/navigate-skill.md) (Surface), [Survival](../skills/survival-skill.md).
 
 **Starting Talents:** [Deadeye Shot](../talents/deadeye-shot.md), [Foresight](../talents/foresight.md), [Sprint](../talents/sprint.md).
 
@@ -35,7 +35,7 @@ Only War [regiment](regiments.md). The rules are those of the Tallarn 11th Deser
 
 ### Fluency
 
-While Tallarns have learned to speak Low Gothic, they do not have time in their violent lives to learn how to read or write the universal language of the Imperium. Because of this, Tallarns do not start with the Linguistics (Low Gothic) Skill at creation, although they are still capable of engaging in any verbal communication in Low Gothic that does not require a Skill Test.
+While Tallarns have learned to speak Low Gothic, they do not have time in their violent lives to learn how to read or write the universal language of the Imperium. Because of this, Tallarns do not start with the [Linguistics](../skills/linguistics-skill.md) (Low Gothic) Skill at creation, although they are still capable of engaging in any verbal communication in Low Gothic that does not require a Skill Test.
 
 ### Guerrilla Warfare
 

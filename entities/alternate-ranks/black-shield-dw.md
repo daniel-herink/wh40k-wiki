@@ -3,7 +3,7 @@ title: "Black Shield (DW)"
 slug: black-shield-dw
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dw]
 tags: [advanced-speciality, line-dw]
 sources:
@@ -57,24 +57,24 @@ Part of being a Black Shield means keeping your Chapter and your origins a secre
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Awareness | 800 | Skill | — |
-| Carouse | 200 | Skill | — |
-| Climb | 400 | Skill | — |
-| Concealment | 800 | Skill | — |
-| Concealment +10 | 800 | Skill | Concealment |
-| Drive (any) | 800 | Skill | — |
-| Intimidate | 400 | Skill | — |
-| Literacy | 200 | Skill | — |
-| Lore: Common (Adeptus Astartes) | 400 | Skill | — |
-| Lore: Common (Imperium) | 400 | Skill | — |
-| Lore: Common (War) | 400 | Skill | — |
-| Search | 400 | Skill | — |
-| Silent Move | 800 | Skill | — |
-| Silent Move +10 | 800 | Skill | Silent Move |
-| Speak Language (any) | 200 | Skill | — |
-| Survival | 800 | Skill | — |
-| Swim | 200 | Skill | — |
-| Trade (any) | 400 | Skill | — |
+| [Awareness](../skills/awareness-skill.md) | 800 | Skill | — |
+| [Carouse](../skills/carouse-skill.md) | 200 | Skill | — |
+| [Climb](../skills/climb-skill.md) | 400 | Skill | — |
+| [Concealment](../skills/concealment-skill.md) | 800 | Skill | — |
+| [Concealment](../skills/concealment-skill.md) +10 | 800 | Skill | Concealment |
+| [Drive](../skills/drive-skill.md) (any) | 800 | Skill | — |
+| [Intimidate](../skills/intimidate-skill.md) | 400 | Skill | — |
+| [Literacy](../skills/literacy-skill.md) | 200 | Skill | — |
+| [Lore: Common](../skills/common-lore-skill.md) (Adeptus Astartes) | 400 | Skill | — |
+| [Lore: Common](../skills/common-lore-skill.md) (Imperium) | 400 | Skill | — |
+| [Lore: Common](../skills/common-lore-skill.md) (War) | 400 | Skill | — |
+| [Search](../skills/search-skill.md) | 400 | Skill | — |
+| [Silent Move](../skills/silent-move-skill.md) | 800 | Skill | — |
+| [Silent Move](../skills/silent-move-skill.md) +10 | 800 | Skill | Silent Move |
+| [Speak Language](../skills/speak-language-skill.md) (any) | 200 | Skill | — |
+| [Survival](../skills/survival-skill.md) | 800 | Skill | — |
+| [Swim](../skills/swim-skill.md) | 200 | Skill | — |
+| [Trade](../skills/trade-skill.md) (any) | 400 | Skill | — |
 | [Ambidextrous](../talents/ambidextrous.md) | 1000 | Talent | Ag 30 |
 | [Astartes Weapon Specialisation](../talents/astartes-weapon-specialisation.md) | 1500 | Talent | Signature Gear |
 | [Sound Constitution (x3)](../talents/sound-constitution.md) | 1000 | Talent | — |

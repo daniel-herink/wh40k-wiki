@@ -3,7 +3,7 @@ title: "Master Orator"
 slug: master-orator
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-26
 lines: [dh1, rt, dw, ow]
 tags: [talent, line-dh1, line-rt, line-dw, line-ow]
 sources:
@@ -44,6 +44,6 @@ _Source: DW Core Rulebook, p. 124_
 
 ### Only War
 
-The character has learned the techniques required to influence large audiences. When the character uses the Charm or Intimidate Skill to affect more than one person, they may affect a number of people up to a 100 times their Fellowship Bonus rather than just 10.
+The character has learned the techniques required to influence large audiences. When the character uses the [Charm](../skills/charm-skill.md) or [Intimidate](../skills/intimidate-skill.md) Skill to affect more than one person, they may affect a number of people up to a 100 times their Fellowship Bonus rather than just 10.
 
 _Source: OW Core Rulebook, p. 149_

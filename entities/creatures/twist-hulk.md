@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 22
 
-**Skills:** Climb (S), Survival (Int) +10
+**Skills:** [Climb](../skills/climb-skill.md) (S), [Survival](../skills/survival-skill.md) (Int) +10
 
 **Talents:** [Berserk Charge](../talents/berserk-charge.md), [Fearless](../talents/fearless.md), [Swift Attack](../talents/swift-attack.md)
 

@@ -41,7 +41,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Wounds:** 9
 
-**Skills:** Awareness (Per), Climb (S), Dodge (Ag), Silent Move (Ag), Swim (S) +10
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Climb](../skills/climb-skill.md) (S), [Dodge](../skills/dodge-skill.md) (Ag), [Silent Move](../skills/silent-move-skill.md) (Ag), [Swim](../skills/swim-skill.md) (S) +10
 
 **Talents:** [Leap Up](../talents/leap-up.md)
 
@@ -88,7 +88,7 @@ _Source: DW Core Rulebook, p. 372–373_
 
 **Wounds:** Magnitude 30
 
-**Skills:** Awareness (Per)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per)
 
 **Armour:** Chitinous carapace (All 3)
 
@@ -125,7 +125,7 @@ _Source: DW Oblivion's Edge, p. 7_
 
 **Total TB:** 6
 
-**Skills:** Athletics (S), Awareness (Per), Dodge (Ag), Stealth (Ag)
+**Skills:** [Athletics](../skills/athletics-skill.md) (S), [Awareness](../skills/awareness-skill.md) (Per), [Dodge](../skills/dodge-skill.md) (Ag), [Stealth](../skills/stealth-skill.md) (Ag)
 
 **Talents:** [Leap Up](../talents/leap-up.md)
 
@@ -176,7 +176,7 @@ _Source: BC Binding Contacts, p. 17_
 
 **Total TB:** 6
 
-**Skills:** Athletics (S) +10, Awareness (Per), Dodge (Ag), Stealth (Ag)
+**Skills:** [Athletics](../skills/athletics-skill.md) (S) +10, [Awareness](../skills/awareness-skill.md) (Per), [Dodge](../skills/dodge-skill.md) (Ag), [Stealth](../skills/stealth-skill.md) (Ag)
 
 **Traits:** [Dark Sight](../traits/dark-sight.md), [Improved Natural Weapons](../traits/improved-natural-weapons.md) (Teeth and Claws), [Instinctive Behaviour](../traits/instinctive-behaviour.md) (Lurk), [Natural Armour](../traits/natural-armour.md) (3), [Size](../traits/size.md) (4), [Tyranid](../traits/tyranid.md)
 

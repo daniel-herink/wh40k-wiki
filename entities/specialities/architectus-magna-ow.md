@@ -3,7 +3,7 @@ title: "Architectus Magna (OW)"
 slug: architectus-magna-ow
 type: ow-speciality
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [ow]
 tags: [speciality, advanced, line-ow]
 sources:
@@ -37,7 +37,7 @@ The Architectus Magna may purchase the following Advances to enhance his own abi
 
 **Cost:** 300 xp
 
-While the Architectus Magna is linked with a vehicle via his mind impulse unit, he may use his Intelligence Characteristic in place of his Agility Characteristic for Operate (Surface), Operate (Aeronautica), and Operate (Voidship) Tests. Whenever the vehicle suffers Critical Damage while the Architectus Magna is linked this way, he gains 1 level of Fatigue from the associated mental strain.
+While the Architectus Magna is linked with a vehicle via his mind impulse unit, he may use his Intelligence Characteristic in place of his Agility Characteristic for [Operate](../skills/operate-skill.md) (Surface), Operate (Aeronautica), and Operate (Voidship) Tests. Whenever the vehicle suffers Critical Damage while the Architectus Magna is linked this way, he gains 1 level of Fatigue from the associated mental strain.
 
 ### Stir, Spirits of Iron!
 
@@ -45,7 +45,7 @@ While the Architectus Magna is linked with a vehicle via his mind impulse unit, 
 
 **Cost:** 400 xp
 
-While the Architectus Magna is linked with a multi-passenger vehicle via his mind impulse unit, so long as his Servitor is also within the vehicle, he can call upon it to temporarily enhance one of the vehicle’s systems. The Architectus Magna makes a Challenging (+0) Tech-Use Test; if he succeeds, he can either boost the vehicle’s engines or overcharge one of its weapons. If he chooses to enhance its engines, he increases the vehicle’s Manoeuvrability by +5 per Degree of Success; if he decides to enhance a weapon, he increases the Damage of that weapon by +1 per Degree of Success. This effect persists for a number of Rounds equal to his Intelligence Bonus. He can only use this ability once per combat encounter.
+While the Architectus Magna is linked with a multi-passenger vehicle via his mind impulse unit, so long as his Servitor is also within the vehicle, he can call upon it to temporarily enhance one of the vehicle’s systems. The Architectus Magna makes a Challenging (+0) [Tech-Use](../skills/tech-use-skill.md) Test; if he succeeds, he can either boost the vehicle’s engines or overcharge one of its weapons. If he chooses to enhance its engines, he increases the vehicle’s Manoeuvrability by +5 per Degree of Success; if he decides to enhance a weapon, he increases the Damage of that weapon by +1 per Degree of Success. This effect persists for a number of Rounds equal to his Intelligence Bonus. He can only use this ability once per combat encounter.
 
 _Source: OW Shield of Humanity, p. 46–49_
 
@@ -103,13 +103,13 @@ The final challenge is the Chaos force’s own heavyweight—a powerful and vete
 
 The next time the Player Characters encounter a group of Imperial Guard machines—either their own or that of another regiment—one of the vehicles suddenly begins acting very strangely. The machine backs up, lurches forward, lights switch on and off, and turrets traverse seemingly at random. After a few seconds of this behaviour, the machine actively begins attacking the Player Characters, weapons firing one or two at a time and the main hull trying to run down at least one of the Player Characters (for maximum fun, the GM should target the slowest or least agile character and give other Player Characters a chance to rescue him from the vehicle’s treads).
 
-The Player Characters can attempt to destroy the tank or commune with its machine spirit (if one of the Player Characters is an Enginseer, he may make a Very Hard (–20) Tech-Use Test to shut the machine down). If nothing else works, another Tech-Priest arrives at an appropriate time (at the GM’s discretion) to shut down the machine with an expertly-timed burst of techna-lingua chanting.
+The Player Characters can attempt to destroy the tank or commune with its machine spirit (if one of the Player Characters is an Enginseer, he may make a Very Hard (–20) [Tech-Use](../skills/tech-use-skill.md) Test to shut the machine down). If nothing else works, another Tech-Priest arrives at an appropriate time (at the GM’s discretion) to shut down the machine with an expertly-timed burst of techna-lingua chanting.
 
 The newly arrived Tech-Priest is Cavvus, an Architechtus Magna who has been investigating a number of similar incidents across the warzone. Regardless of whether he helped defeat the rampaging vehicle or not, Cavvus approaches the Player Characters and explains his interest in finding out the source of these problems. Cavvus has a theory that there is some kind of erratic signal being broadcast from somewhere in the warzone that is causing severe damage to the machine spirits of many war engines, although the atmospherics have made it difficult to track down the signal’s point of origin. It should be clear to the Player Characters that Cavvus is taking this situation seriously; he considers any attempt to damage the machine-spirits to be a personal affront to the Machine God, and he has made it his own righteous mission to seek out and destroy whoever dares to meddle in affairs best left to the Omnissiah’s chosen.
 
 Complicating matters is the fact that the Departmento Munitorum has a very large shipment of supplies heading through this region in ten hours’ time, a convoy escorted by a significant presence of Imperial Guard armoured vehicles. If the signal is not located and shut down before then, the convoy is in serious danger of destroying itself as the machine spirits rampage unchecked.
 
-Tracking the signal involves making a series of appropriate Tests. The GM should determine which Skills and Talents are most appropriate based on the Player Character’s decisions. Tech-Use Tests are definitely appropriate if the Player Characters wish to assist Cavvus with his investigation, and doing so should be at least one step easier than any other approach.
+Tracking the signal involves making a series of appropriate Tests. The GM should determine which Skills and Talents are most appropriate based on the Player Character’s decisions. [Tech-Use](../skills/tech-use-skill.md) Tests are definitely appropriate if the Player Characters wish to assist Cavvus with his investigation, and doing so should be at least one step easier than any other approach.
 
 However they accomplish it, the Player Characters should eventually discover that the signal is coming from an Ork encampment in a nearby range of mountains. A massive, ramshackle tower with a sparking, swaying transmitter dish is hidden in a small pass between two peaks. Further investigation reveals that an Ork mekboy has put together this bizarre contraption and that it is somehow responsible for damaging the Imperial machine-spirits. It is up to the Player Characters and Cavvus to find a way to defeat the Orks and destroy the mekboy’s unusual machine before the Imperial Guard convoy comes into range. The GM should try and keep the pressure on the Player Characters and keep the pace of the adventure moving quickly. In addition, it is up to the GM whether this mekboy’s contraption is just the first in a series of strange devices that Grimtoof has deployed against the Imperial Guard in this region, acting as the source of further adventures.
 

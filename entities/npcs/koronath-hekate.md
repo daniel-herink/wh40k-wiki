@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 20
 
-**Skills:** Awareness (Per), Common Knowledge (Imperium) (Int), Forbidden Lore (The Warp) +20, Literacy (Int), Logic (Int) +10, Scholastic Lore (Archaic, Astromancy, Numerology, Occult)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Common Knowledge](../skills/common-lore-skill.md) (Imperium) (Int), [Forbidden Lore](../skills/forbidden-lore-skill.md) (The Warp) +20, [Literacy](../skills/literacy-skill.md) (Int), [Logic](../skills/logic-skill.md) (Int) +10, [Scholastic Lore](../skills/scholastic-lore-skill.md) (Archaic, Astromancy, Numerology, Occult)
 
 **Talents:** [Melee Weapon Training](../talents/melee-weapon-training.md) (Primitive), [Deadeye Shot](../talents/deadeye-shot.md), [Fearless](../talents/fearless.md), [Sharpshooter](../talents/sharpshooter.md)
 

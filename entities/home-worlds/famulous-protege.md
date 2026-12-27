@@ -3,7 +3,7 @@ title: "Famulous Prot\u00e9g\u00e9"
 slug: famulous-protege
 type: home-world
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dh1]
 tags: [home-world, line-dh1]
 sources:
@@ -43,7 +43,7 @@ sources:
 
 Your tutors have trained you to act with the highest standards of decorum, the better to serve the Emperor.
 
-**Effect:** You gain a +10 bonus on Charm, Deceive and Scrutiny Tests when dealing with high authority and in formal situations.
+**Effect:** You gain a +10 bonus on [Charm](../skills/charm-skill.md), [Deceive](../skills/deceive-skill.md) and [Scrutiny](../skills/scrutiny-skill.md) Tests when dealing with high authority and in formal situations.
 
 #### Famulous Network
 

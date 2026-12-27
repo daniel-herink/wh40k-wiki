@@ -30,7 +30,7 @@ sources:
 
 **Armour:** 4 on all locations, total defence 14
 
-**Skills:** Athletics (Ag) +20, Parry (WS)
+**Skills:** [Athletics](../skills/athletics-skill.md) (Ag) +20, [Parry](../skills/parry-skill.md) (WS)
 
 **Talents:** [Ambidextrous](../talents/ambidextrous.md), [True Grit](../talents/true-grit.md), [Two-Weapon Wielder](../talents/two-weapon-wielder.md) (Melee)
 

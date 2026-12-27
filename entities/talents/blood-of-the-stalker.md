@@ -3,7 +3,7 @@ title: "Blood of the Stalker"
 slug: blood-of-the-stalker
 type: talent
 created: 2026-12-22
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [rt]
 tags: [talent, line-rt]
 sources:
@@ -20,6 +20,6 @@ sources:
 
 ## Rules text
 
-The Shaper daubs the blood of a local predator upon his exposed skin and those of his allies, cawing a prayer to gain the favour of his ancestors in the coming hunt. The Shaper may apply this Talent to himself and a number of Kroot equal to his Willpower Bonus. The Shaper may apply the benefits of this Talent to non-Kroot allies, but he must first pass a Challenging (+0) Willpower Test. Those who benefit from this ritual gain an additional degree of success on any passed Concealment, Shadowing, or Silent Move Tests.
+The Shaper daubs the blood of a local predator upon his exposed skin and those of his allies, cawing a prayer to gain the favour of his ancestors in the coming hunt. The Shaper may apply this Talent to himself and a number of Kroot equal to his Willpower Bonus. The Shaper may apply the benefits of this Talent to non-Kroot allies, but he must first pass a Challenging (+0) Willpower Test. Those who benefit from this ritual gain an additional degree of success on any passed [Concealment](../skills/concealment-skill.md), [Shadowing](../skills/shadowing-skill.md), or [Silent Move](../skills/silent-move-skill.md) Tests.
 
 _Source: RT Into the Storm, p. 51_

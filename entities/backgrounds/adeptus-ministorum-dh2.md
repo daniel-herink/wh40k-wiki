@@ -3,7 +3,7 @@ title: "Adeptus Ministorum (DH2)"
 slug: adeptus-ministorum-dh2
 type: dh2-background
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dh2]
 tags: [background, line-dh2]
 sources:
@@ -19,7 +19,7 @@ The great religious agency of the Emperor of Mankind; with shrines and cathedral
 
 ## Rules
 
-**Starting Skills:** Charm, Command, Common Lore (Adeptus Ministorum), Inquiry or Scrutiny, Linguistics (High Gothic)
+**Starting Skills:** [Charm](../skills/charm-skill.md), [Command](../skills/command-skill.md), [Common Lore](../skills/common-lore-skill.md) (Adeptus Ministorum), [Inquiry](../skills/inquiry-skill.md) or [Scrutiny](../skills/scrutiny-skill.md), [Linguistics](../skills/linguistics-skill.md) (High Gothic)
 
 **Starting Talents:** [Weapon Training](../talents/weapon-training.md) (Flame) or Weapon Training (Low-Tech, Solid Projectile)
 

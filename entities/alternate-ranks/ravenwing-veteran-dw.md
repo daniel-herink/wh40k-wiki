@@ -3,7 +3,7 @@ title: "Ravenwing Veteran (DW)"
 slug: ravenwing-veteran-dw
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dw]
 tags: [advanced-speciality, line-dw]
 sources:
@@ -41,16 +41,16 @@ The Ravenwing excel at roaming ahead of their allies and seeking out their foes,
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Awareness +10 | 200 | Skill | Awareness |
-| Awareness +20 | 500 | Skill | Awareness +10 |
-| Drive (Ground Vehicle) +10 | 500 | Skill | Drive (Ground Vehicle) |
-| Drive (Ground Vehicle) +20 | 500 | Skill | Drive (Ground Vehicle) +10 |
-| Drive (Skimmer) | 500 | Skill | – |
-| Drive (Skimmer) +10 | 500 | Skill | Drive (Skimmer) |
-| Drive (Skimmer) +20 | 500 | Skill | Drive (Skimmer) +10 |
-| Tactics (Recon and Stealth) | 400 | Skill | – |
-| Tactics (Recon and Stealth) +10 | 400 | Skill | Tactics (Recon and Stealth) |
-| Tactics (Recon and Stealth) +20 | 400 | Skill | Tactics (Recon and Stealth) +10 |
+| [Awareness](../skills/awareness-skill.md) +10 | 200 | Skill | Awareness |
+| [Awareness](../skills/awareness-skill.md) +20 | 500 | Skill | Awareness +10 |
+| [Drive](../skills/drive-skill.md) (Ground Vehicle) +10 | 500 | Skill | Drive (Ground Vehicle) |
+| [Drive](../skills/drive-skill.md) (Ground Vehicle) +20 | 500 | Skill | Drive (Ground Vehicle) +10 |
+| [Drive](../skills/drive-skill.md) (Skimmer) | 500 | Skill | – |
+| [Drive](../skills/drive-skill.md) (Skimmer) +10 | 500 | Skill | Drive (Skimmer) |
+| [Drive](../skills/drive-skill.md) (Skimmer) +20 | 500 | Skill | Drive (Skimmer) +10 |
+| [Tactics](../skills/tactics-skill.md) (Recon and Stealth) | 400 | Skill | – |
+| [Tactics](../skills/tactics-skill.md) (Recon and Stealth) +10 | 400 | Skill | Tactics (Recon and Stealth) |
+| [Tactics](../skills/tactics-skill.md) (Recon and Stealth) +20 | 400 | Skill | Tactics (Recon and Stealth) +10 |
 | [Mental Fortitude](../talents/mental-fortitude.md) | 800 | Talent | – |
 | [Lightning Reflexes](../talents/lightning-reflexes.md) | 500 | Talent | – |
 | [Talented (Drive (Skimmer))](../talents/talented.md) | 500 | Talent | – |

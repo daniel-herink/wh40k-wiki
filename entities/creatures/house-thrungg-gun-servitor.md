@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 10
 
-**Skills:** Trade (Armourer) +10
+**Skills:** [Trade](../skills/trade-skill.md) (Armourer) +10
 
 **Talents:** [Basic Weapon Training](../talents/basic-weapon-training.md) (SP), [Heightened Senses](../talents/heightened-senses.md) (Vision), Melee Weapon Traning (Primitive)
 
@@ -41,7 +41,7 @@ sources:
 
 ### Special rules
 
-**Killswitch:** The gun-servitor has a quick shutdown mechanism in case of accidental activation. The servitor can be deactivated with a Challenging (+0) Tech-Use Test. Making this Test is a Full Action, and the character making it must be adjacent to the servitor and may not make any Dodge or Parry Reactions that Round. Any Tech-Priest or another Acolyte with the Tech-Use +10 Skill would know about the kill switch.
+**Killswitch:** The gun-servitor has a quick shutdown mechanism in case of accidental activation. The servitor can be deactivated with a Challenging (+0) [Tech-Use](../skills/tech-use-skill.md) Test. Making this Test is a Full Action, and the character making it must be adjacent to the servitor and may not make any Dodge or Parry Reactions that Round. Any Tech-Priest or another Acolyte with the Tech-Use +10 Skill would know about the kill switch.
 
 _Source: DH1 Apostasy Gambit 1: The Black Sepulchre, p. 12_
 

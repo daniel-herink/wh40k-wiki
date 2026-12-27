@@ -28,7 +28,7 @@ sources:
 
 **Wounds:** 35
 
-**Skills:** Awareness (Per), Climb (S), Tracking (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Climb](../skills/climb-skill.md) (S), [Tracking](../skills/tracking-skill.md) (Int)
 
 **Talents:** [Fearless](../talents/fearless.md), [Hardy](../talents/hardy.md), [Heightened Senses](../talents/heightened-senses.md) (Touch), [Iron Jaw](../talents/iron-jaw.md)
 
@@ -46,7 +46,7 @@ _Includes Strength Bonus._
 
 ### Special rules
 
-**Ground Sense:** An Osedex has no eyes; instead, it hunts by detecting vibrations through the surface of the planet. It can easily detect nearly anything upon the ground within 15 metres, and receives a +10 bonus to Tracking Tests involving prey in constant motion. Large vehicles and the like can give greater bonuses. Anything that is not directly in contact with the ground or which remains perfectly still beyond 15 metres cannot be sensed by the Osedex.
+**Ground Sense:** An Osedex has no eyes; instead, it hunts by detecting vibrations through the surface of the planet. It can easily detect nearly anything upon the ground within 15 metres, and receives a +10 bonus to [Tracking](../skills/tracking-skill.md) Tests involving prey in constant motion. Large vehicles and the like can give greater bonuses. Anything that is not directly in contact with the ground or which remains perfectly still beyond 15 metres cannot be sensed by the Osedex.
 
 _Source: DH1 Creatures Anathema, p. 45_
 

@@ -37,7 +37,7 @@ The Gun Lugger may purchase the following Advances to enhance his own abilities 
 
 **Cost:** 300 xp
 
-The Gun Lugger can wield Heavy ranged weapons that do not have the [Ogryn-Proof](../qualities/ogryn-proof-quality.md) Quality as though he did not have the Clumsy Trait. However, whenever a ranged weapon without the [Ogryn-Proof](../qualities/ogryn-proof-quality.md) Quality the Gun Lugger is wielding Jams, the Gun Lugger breaks the weapon in his exuberance unless his Comrade is within Cohesion to calm him. A broken weapon must be repaired with a Hard (–20) Tech-Use Test that requires at least several minutes before it can be fired again.
+The Gun Lugger can wield Heavy ranged weapons that do not have the [Ogryn-Proof](../qualities/ogryn-proof-quality.md) Quality as though he did not have the Clumsy Trait. However, whenever a ranged weapon without the [Ogryn-Proof](../qualities/ogryn-proof-quality.md) Quality the Gun Lugger is wielding Jams, the Gun Lugger breaks the weapon in his exuberance unless his Comrade is within Cohesion to calm him. A broken weapon must be repaired with a Hard (–20) [Tech-Use](../skills/tech-use-skill.md) Test that requires at least several minutes before it can be fired again.
 
 ### Guiding Fire
 

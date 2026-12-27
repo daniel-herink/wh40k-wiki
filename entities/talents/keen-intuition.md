@@ -3,7 +3,7 @@ title: "Keen Intuition"
 slug: keen-intuition
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-26
 lines: [dh2]
 tags: [talent, line-dh2]
 sources:
@@ -20,6 +20,6 @@ sources:
 
 ## Rules text
 
-The Acolyte has trained extensively to notice objects that seem out of place or hidden. This can bring the smallest irregularity to prominence, revealing the heresy festering beneath the surface. After failing an Awareness skill test, the character can re-roll the test with a –10 modifier.
+The Acolyte has trained extensively to notice objects that seem out of place or hidden. This can bring the smallest irregularity to prominence, revealing the heresy festering beneath the surface. After failing an [Awareness](../skills/awareness-skill.md) skill test, the character can re-roll the test with a –10 modifier.
 
 _Source: DH2 Core Rulebook, p. 130_

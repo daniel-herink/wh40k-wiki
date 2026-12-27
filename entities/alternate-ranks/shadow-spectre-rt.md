@@ -3,7 +3,7 @@ title: "Shadow Spectre (RT)"
 slug: shadow-spectre-rt
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt]
 tags: [alternate-rank, line-rt, fan-made]
 authority: fan
@@ -35,15 +35,15 @@ Talents and traits introduced here: [Cynosure](../talents/cynosure.md).
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Shadowing | 200 | Skill | — |
-| Shadowing +10 | 200 | Skill | Shadowing |
-| Shadowing +20 | 200 | Skill | Shadowing +10 |
-| Silent Move | 200 | Skill | — |
-| Silent Move +10 | 200 | Skill | Silent Move |
-| Silent Move +20 | 200 | Skill | Silent Move +10 |
-| Scrutiny | 200 | Skill | — |
-| Scrutiny +10 | 200 | Skill | Scrutiny |
-| Concealment | 200 | Skill | — |
+| [Shadowing](../skills/shadowing-skill.md) | 200 | Skill | — |
+| [Shadowing](../skills/shadowing-skill.md) +10 | 200 | Skill | Shadowing |
+| [Shadowing](../skills/shadowing-skill.md) +20 | 200 | Skill | Shadowing +10 |
+| [Silent Move](../skills/silent-move-skill.md) | 200 | Skill | — |
+| [Silent Move](../skills/silent-move-skill.md) +10 | 200 | Skill | Silent Move |
+| [Silent Move](../skills/silent-move-skill.md) +20 | 200 | Skill | Silent Move +10 |
+| [Scrutiny](../skills/scrutiny-skill.md) | 200 | Skill | — |
+| [Scrutiny](../skills/scrutiny-skill.md) +10 | 200 | Skill | Scrutiny |
+| [Concealment](../skills/concealment-skill.md) | 200 | Skill | — |
 | [Crack Shot](../talents/crack-shot.md) | 500 | Talent | BS 40 |
 | [Fearless](../talents/fearless.md) | 500 | Talent | — |
 | [Hard Target](../talents/hard-target.md) | 500 | Talent | Ag 40 |

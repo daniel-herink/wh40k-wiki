@@ -25,7 +25,7 @@ sources:
 
 **Wounds:** 70
 
-**Skills:** Awareness (Per), Command (Fel) +10, Deceive (Fel), Intimidate (S) +20, Logic (Int) +20, Speak Language (High Gothic, Low Gothic, Necrontyr) (Int), Tactics (Air Combat, Assault Doctrine, Defensive Doctrine) (Int), Speak Language (High Gothic, Low Gothic, Necrontyr) (Int), Tech-Use (Int) +20
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Command](../skills/command-skill.md) (Fel) +10, [Deceive](../skills/deceive-skill.md) (Fel), [Intimidate](../skills/intimidate-skill.md) (S) +20, [Logic](../skills/logic-skill.md) (Int) +20, [Speak Language](../skills/speak-language-skill.md) (High Gothic, Low Gothic, Necrontyr) (Int), [Tactics](../skills/tactics-skill.md) (Air Combat, Assault Doctrine, Defensive Doctrine) (Int), [Speak Language](../skills/speak-language-skill.md) (High Gothic, Low Gothic, Necrontyr) (Int), [Tech-Use](../skills/tech-use-skill.md) (Int) +20
 
 **Talents:** [Combat Master](../talents/combat-master.md), [Combat Sense](../talents/combat-sense.md), [Counter Attack](../talents/counter-attack.md), [Crack Shot](../talents/crack-shot.md), [Crippling Strike](../talents/crippling-strike.md), [Crushing Blow](../talents/crushing-blow.md), Exotic Weapon Proficiency (All Necron Weapons), [Hatred](../talents/hatred.md) (All), [Lightning Attack](../talents/lightning-attack.md), [Sure Strike](../talents/sure-strike.md), [Swift Attack](../talents/swift-attack.md), [Wall of Steel](../talents/wall-of-steel.md)
 

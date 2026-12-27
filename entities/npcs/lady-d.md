@@ -25,7 +25,7 @@ sources:
 
 **Wounds:** 12
 
-**Skills:** Awareness (Per) +10, Common Lore (Imperium) (Int), Common Lore (Underworld) (Int), Concealment (Ag), Dodge (Ag) +10, Drive (Ground Vehicle) (Ag), Inquiry (Fel), Security (Ag), Silent Move (Ag), Speak Language (Low Gothic) (Int), Carouse (T), Climb (S), Evaluate (Int), Gamble (Per)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +10, [Common Lore](../skills/common-lore-skill.md) (Imperium) (Int), [Common Lore](../skills/common-lore-skill.md) (Underworld) (Int), [Concealment](../skills/concealment-skill.md) (Ag), [Dodge](../skills/dodge-skill.md) (Ag) +10, [Drive](../skills/drive-skill.md) (Ground Vehicle) (Ag), [Inquiry](../skills/inquiry-skill.md) (Fel), [Security](../skills/security-skill.md) (Ag), [Silent Move](../skills/silent-move-skill.md) (Ag), [Speak Language](../skills/speak-language-skill.md) (Low Gothic) (Int), [Carouse](../skills/carouse-skill.md) (T), [Climb](../skills/climb-skill.md) (S), [Evaluate](../skills/evaluate-skill.md) (Int), [Gamble](../skills/gamble-skill.md) (Per)
 
 **Talents:** [Basic Weapon Training](../talents/basic-weapon-training.md) (SP), [Melee Weapon Training](../talents/melee-weapon-training.md) (Primitive), [Pistol Training](../talents/pistol-training.md) (Las, SP), [Rapid Reaction](../talents/rapid-reaction.md), [Sprint](../talents/sprint.md), [Catfall](../talents/catfall.md)
 

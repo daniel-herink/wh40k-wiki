@@ -100,7 +100,7 @@ _Source: RT Hostile Acquisitions, p. 64_
 
 ### Description
 
-Consisting of a complicated array of sensors and scanners networked into the user’s helmet, Auto-Senses both aid in tracking targets and detecting ambushing foes. Effect: As long as the user wears the upgraded helmet, the wearer gains a +5 bonus to his Ballistic Skill and a +10 bonus to all Awareness tests based on Sight and Hearing. Used With: Power armour.
+Consisting of a complicated array of sensors and scanners networked into the user’s helmet, Auto-Senses both aid in tracking targets and detecting ambushing foes. Effect: As long as the user wears the upgraded helmet, the wearer gains a +5 bonus to his Ballistic Skill and a +10 bonus to all [Awareness](../skills/awareness-skill.md) tests based on Sight and Hearing. Used With: Power armour.
 
 _Source: DH2 Enemies Within, p. 50_
 
@@ -112,7 +112,7 @@ _Source: DH2 Enemies Within, p. 50_
 
 ### Description
 
-A common item among Ecclesiarchy priests, Sisters of Battle, and devoted Inquisitors of the Ordo Hereticus, braziers serve little practical purpose, but act as beacons of inspiration for the faithful. Most Askellian braziers include the iconography of Saint Roberto—a martyred priest said to have faced down an army of mutants with nothing but a knife and his faith—and feature either his holy seal or a representation of his blade. Effect: A brazier must be affixed to a backpack, helmet, or similarly worn item. Setting it aflame requires a Half Action and it can burn for 2 hours. Whilst alight, it acts as a glow-globe and grants a +30 bonus to all Charm and Command tests, a +10 bonus to Intimidate tests, and a –40 penalty to all Stealth tests. If the wearer is ever knocked Prone while it is lit, he must pass an Ordinary (+10) Agility test to avoid setting himself on fire. Used With: Any armour, helmet, or backpack.
+A common item among Ecclesiarchy priests, Sisters of Battle, and devoted Inquisitors of the Ordo Hereticus, braziers serve little practical purpose, but act as beacons of inspiration for the faithful. Most Askellian braziers include the iconography of Saint Roberto—a martyred priest said to have faced down an army of mutants with nothing but a knife and his faith—and feature either his holy seal or a representation of his blade. Effect: A brazier must be affixed to a backpack, helmet, or similarly worn item. Setting it aflame requires a Half Action and it can burn for 2 hours. Whilst alight, it acts as a glow-globe and grants a +30 bonus to all [Charm](../skills/charm-skill.md) and [Command](../skills/command-skill.md) tests, a +10 bonus to [Intimidate](../skills/intimidate-skill.md) tests, and a –40 penalty to all [Stealth](../skills/stealth-skill.md) tests. If the wearer is ever knocked Prone while it is lit, he must pass an Ordinary (+10) Agility test to avoid setting himself on fire. Used With: Any armour, helmet, or backpack.
 
 _Source: DH2 Enemies Within, p. 50_
 
@@ -172,7 +172,7 @@ _Source: RT Hostile Acquisitions, p. 64_
 
 ### Description
 
-Devotional iconography takes many forms, including sanctified scrolls, purity seals, large metal halos, and even entire suits of armour covered in barely visible micro-etching. Effect: The wearer gains a +10 bonus to Command tests when dealing with those faithful to the Imperium, but suffers a –10 penalty to Fellowship tests when dealing with those not loyal to the Emperor. Used With: Any armour.
+Devotional iconography takes many forms, including sanctified scrolls, purity seals, large metal halos, and even entire suits of armour covered in barely visible micro-etching. Effect: The wearer gains a +10 bonus to [Command](../skills/command-skill.md) tests when dealing with those faithful to the Imperium, but suffers a –10 penalty to Fellowship tests when dealing with those not loyal to the Emperor. Used With: Any armour.
 
 _Source: DH2 Enemies Within, p. 50_
 
@@ -262,7 +262,7 @@ _Source: DH1 Power Armour, p. 7 (fan)_
 
 ### Description
 
-The astronomical and gravitational alignment of the Lathe worlds creates the conditions for the production of metal alloys of rare and singular properties. Lathe armour is strong and light, flexible enough to withstand the most powerful blows, and even resistant to intense heat or the crackling edge of a power weapon. The cost and rarity of such armour is beyond the means of most individuals, with maybe only half a dozen suits of Lathe-wrought armour constructed in a decade, each created under commission for a specific wearer. Effect: A suit of Lathe-wrought armour weighs half the normal amount and increases the AP by 1, as each suit of Lathewrought armour is inherently of [Best Craftsmanship](../qualities/craftsmanship.md). In addition, the Pen value of any attack made against a character wearing a suit of Lathe-wrought armour is halved, rounding up. The improved AP from this upgrade does not count for purposes of armour penalties to Silent Move and Concealment Tests. Upgrades: Any Carapace or Power Armour.
+The astronomical and gravitational alignment of the Lathe worlds creates the conditions for the production of metal alloys of rare and singular properties. Lathe armour is strong and light, flexible enough to withstand the most powerful blows, and even resistant to intense heat or the crackling edge of a power weapon. The cost and rarity of such armour is beyond the means of most individuals, with maybe only half a dozen suits of Lathe-wrought armour constructed in a decade, each created under commission for a specific wearer. Effect: A suit of Lathe-wrought armour weighs half the normal amount and increases the AP by 1, as each suit of Lathewrought armour is inherently of [Best Craftsmanship](../qualities/craftsmanship.md). In addition, the Pen value of any attack made against a character wearing a suit of Lathe-wrought armour is halved, rounding up. The improved AP from this upgrade does not count for purposes of armour penalties to [Silent Move](../skills/silent-move-skill.md) and [Concealment](../skills/concealment-skill.md) Tests. Upgrades: Any Carapace or Power Armour.
 
 _Source: RT Hostile Acquisitions, p. 64_
 
@@ -274,7 +274,7 @@ _Source: RT Hostile Acquisitions, p. 64_
 
 ### Description
 
-The surface of the armour is covered in shifting, dynamic patterns of luminescent colour, creating shapes and images that flow as the wearer moves and fights. Beloved by the ostentatious and those who seek to leave a strong impression, lumen-heraldry depicts animated murals of grand or terrifying imagery. Effect: The imagery on the armour grants the wearer a +10 bonus to Intimidate and Command Tests, but also imposes a –30 penalty on Concealment Tests, as the luminous shapes make it difficult to hide. The heraldry contains a power source, which must be recharged after 5 days of use (if the armour already has a power source, it can be connected to that instead with no noticeable drawback). Upgrades: Any armour.
+The surface of the armour is covered in shifting, dynamic patterns of luminescent colour, creating shapes and images that flow as the wearer moves and fights. Beloved by the ostentatious and those who seek to leave a strong impression, lumen-heraldry depicts animated murals of grand or terrifying imagery. Effect: The imagery on the armour grants the wearer a +10 bonus to [Intimidate](../skills/intimidate-skill.md) and [Command](../skills/command-skill.md) Tests, but also imposes a –30 penalty on [Concealment](../skills/concealment-skill.md) Tests, as the luminous shapes make it difficult to hide. The heraldry contains a power source, which must be recharged after 5 days of use (if the armour already has a power source, it can be connected to that instead with no noticeable drawback). Upgrades: Any armour.
 
 _Source: RT Hostile Acquisitions, p. 64_
 
@@ -486,7 +486,7 @@ _Source: BC Core Rulebook, p. 179_
 
 ### Description
 
-The suit incorporates small directional thrusters allowing it to manoeuvre through the Void or on airless, zero-gravity worlds. These move the suit a walking pace and require an Acrobatics skill test to change direction.
+The suit incorporates small directional thrusters allowing it to manoeuvre through the Void or on airless, zero-gravity worlds. These move the suit a walking pace and require an [Acrobatics](../skills/acrobatics-skill.md) skill test to change direction.
 
 _Source: DH1 Power Armour, p. 7 (fan)_
 

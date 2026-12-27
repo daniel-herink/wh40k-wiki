@@ -28,7 +28,7 @@ sources:
 
 **Armour:** 7 on all locations, total defence 11
 
-**Skills:** Awareness (Per) +10, Charm (Fel), Command (Fel) +20, Dodge (Ag) +10, Linguistics (High Gothic), (Int), Common Lore (Ecclesiarchy, Imperial Creed) (Int) +20, Forbidden Lore (Heresy) (Int) +10, Lore: Scholastic (Imperial Creed +10), Scrutiny (Per)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +10, [Charm](../skills/charm-skill.md) (Fel), [Command](../skills/command-skill.md) (Fel) +20, [Dodge](../skills/dodge-skill.md) (Ag) +10, [Linguistics](../skills/linguistics-skill.md) (High Gothic), (Int), [Common Lore](../skills/common-lore-skill.md) (Ecclesiarchy, Imperial Creed) (Int) +20, [Forbidden Lore](../skills/forbidden-lore-skill.md) (Heresy) (Int) +10, [Lore: Scholastic](../skills/scholastic-lore-skill.md) (Imperial Creed +10), [Scrutiny](../skills/scrutiny-skill.md) (Per)
 
 **Talents:** [Adamantium Faith](../talents/adamantium-faith.md), [Ambidextrous](../talents/ambidextrous.md), [Faith Talents](../talents/faith-talents.md), [Hatred](../talents/hatred.md) (Heretics, Psykers), [Hip Shooting](../talents/hip-shooting.md), [Halo of Command](../talents/halo-of-command.md), [Peer](../talents/peer.md) (Adepta Sororitas, Ecclesiarchy), [Lightning Attack](../talents/lightning-attack.md), [Mighty Shot](../talents/mighty-shot.md), [Resistance](../talents/resistance.md) (Psychic Powers), [Strong-Minded](../talents/strong-minded.md), [Two-Weapon Wielder](../talents/two-weapon-wielder.md) (Melee, Ranged), [Weapon Training](../talents/weapon-training.md) (Bolter, Power)
 

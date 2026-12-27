@@ -3,7 +3,7 @@ title: "Personal Augury"
 slug: personal-augury
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh1, bc]
 tags: [psychic-power, divination, line-dh1, line-bc]
 sources:
@@ -32,7 +32,7 @@ Discipline: [Divination](../psychic-disciplines/divination.md)
 
 ### Dark Heresy (1st ed.)
 
-Personal Augury allows you to peer into the fate of a single, willing target. You may warn the querant of impending dangers, opportunities and even divine specific advice for your client. To begin the augury, you clasp the hands of your client, and ask them to specify a circumstance that they wish divined. This may be as detailed as, “What terrors does the headquarters of the Barbed Chalice hold?” or as vague as, “How can I please my Inquisitor?” The more precise the question, the more specific the reading may be. Once the question is established, the diviner and client spend the next thirty minutes using his Psychic-foci. This may be reading the Imperial Tarot, casting runes, examining entrails, or any other such act. At the end of this time, you may make a Psyniscience Test to accurately sense the weave of the client’s future. Each degree of success reveals more information.
+Personal Augury allows you to peer into the fate of a single, willing target. You may warn the querant of impending dangers, opportunities and even divine specific advice for your client. To begin the augury, you clasp the hands of your client, and ask them to specify a circumstance that they wish divined. This may be as detailed as, “What terrors does the headquarters of the Barbed Chalice hold?” or as vague as, “How can I please my Inquisitor?” The more precise the question, the more specific the reading may be. Once the question is established, the diviner and client spend the next thirty minutes using his Psychic-foci. This may be reading the Imperial Tarot, casting runes, examining entrails, or any other such act. At the end of this time, you may make a [Psyniscience](../skills/psyniscience-skill.md) Test to accurately sense the weave of the client’s future. Each degree of success reveals more information.
 
 **Personal Augury results**
 

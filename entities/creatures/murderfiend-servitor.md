@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 6
 
-**Skills:** Acrobatics (Ag), Awareness (Per), Dodge (Ag), Intimidate (S) +20
+**Skills:** [Acrobatics](../skills/acrobatics-skill.md) (Ag), [Awareness](../skills/awareness-skill.md) (Per), [Dodge](../skills/dodge-skill.md) (Ag), [Intimidate](../skills/intimidate-skill.md) (S) +20
 
 **Talents:** [Ambidextrous](../talents/ambidextrous.md), [Autosanguine](../talents/autosanguine.md), [Catfall](../talents/catfall.md), [Crippling Strike](../talents/crippling-strike.md), [Frenzy](../talents/frenzy.md), [Hard Target](../talents/hard-target.md), [Heightened Senses](../talents/heightened-senses.md) (Sight, Hearing), [Sprint](../talents/sprint.md), [Swift Attack](../talents/swift-attack.md)
 

@@ -3,7 +3,7 @@ title: "Skrynne Autochthon"
 slug: skrynne-autochthon
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [ow]
 tags: [creature, people-of-the-imperium, line-ow]
 sources:
@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 2
 
-**Skills:** Awareness (Per), Climb (S), Speak Language (Low Gothic) (Int), Survival (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Climb](../skills/climb-skill.md) (S), [Speak Language](../skills/speak-language-skill.md) (Low Gothic) (Int), [Survival](../skills/survival-skill.md) (Int)
 
 **Talents:** [Basic Weapon Training](../talents/basic-weapon-training.md) (Solid Projectile), [Melee Weapon Training](../talents/melee-weapon-training.md) (Low-tech)
 

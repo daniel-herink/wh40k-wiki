@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 6
 
-**Skills:** Acrobatics (Ag) +10, Athletics (S) +20, Awareness (Per), Dodge (Ag) +10, Psyniscience (Per)
+**Skills:** [Acrobatics](../skills/acrobatics-skill.md) (Ag) +10, [Athletics](../skills/athletics-skill.md) (S) +20, [Awareness](../skills/awareness-skill.md) (Per), [Dodge](../skills/dodge-skill.md) (Ag) +10, [Psyniscience](../skills/psyniscience-skill.md) (Per)
 
 **Talents:** [Assassin Strike](../talents/assassin-strike.md), [Hard Target](../talents/hard-target.md), [Heightened Senses](../talents/heightened-senses.md) (smell, taste), [Leap Up](../talents/leap-up.md), [Lightning Reflexes](../talents/lightning-reflexes.md), [Preternatural Speed](../talents/preternatural-speed.md), [Step Aside](../talents/step-aside.md)
 

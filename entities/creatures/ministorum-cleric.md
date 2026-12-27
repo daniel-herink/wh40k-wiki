@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 4
 
-**Skills:** Awareness (Per), Charm (Fel), Common Lore (Imperial Creed) (Int), Linguistics (Int), Parry (WS) +10, Scholastic Lore (Imperial Creed) (Int) +10, Speak Language (High Gothic, Low Gothic) (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Charm](../skills/charm-skill.md) (Fel), [Common Lore](../skills/common-lore-skill.md) (Imperial Creed) (Int), [Linguistics](../skills/linguistics-skill.md) (Int), [Parry](../skills/parry-skill.md) (WS) +10, [Scholastic Lore](../skills/scholastic-lore-skill.md) (Imperial Creed) (Int) +10, [Speak Language](../skills/speak-language-skill.md) (High Gothic, Low Gothic) (Int)
 
 **Talents:** [Air of Authority](../talents/air-of-authority.md), [Demagogue](../talents/demagogue.md), [Hatred](../talents/hatred.md) (Chaos Space Marines, Daemons, Heretics, Mutants, Psykers, Renegades, Xenos [All]), [Unshakable Faith](../talents/unshakeable-faith.md) (counts as Unshakable Will)
 

@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 15
 
-**Skills:** Awareness (Per) +10, Charm (Fel), Common Lore (Machine Cult, Tech) (Int) +10, Common Lore (Underworld) (Int), Deceive (Fel), Disguise (Fel), Dodge (Ag), Forbidden Lore (Heresy, Adeptus Mechanicus, Any One) (Int), Intimidation (S), Literacy (Int), Scholastic Lore (Occult) (Int) +10, Scrutiny (Per), Secret Tongue (Tech) (Int), Speak Language (Low Gothic), Tech-Use (Int) +10
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +10, [Charm](../skills/charm-skill.md) (Fel), [Common Lore](../skills/common-lore-skill.md) (Machine Cult, Tech) (Int) +10, [Common Lore](../skills/common-lore-skill.md) (Underworld) (Int), [Deceive](../skills/deceive-skill.md) (Fel), [Disguise](../skills/disguise-skill.md) (Fel), [Dodge](../skills/dodge-skill.md) (Ag), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Heresy, Adeptus Mechanicus, Any One) (Int), [Intimidation](../skills/intimidate-skill.md) (S), [Literacy](../skills/literacy-skill.md) (Int), [Scholastic Lore](../skills/scholastic-lore-skill.md) (Occult) (Int) +10, [Scrutiny](../skills/scrutiny-skill.md) (Per), [Secret Tongue](../skills/secret-tongue-skill.md) (Tech) (Int), [Speak Language](../skills/speak-language-skill.md) (Low Gothic), [Tech-Use](../skills/tech-use-skill.md) (Int) +10
 
 **Talents:** [Binary Chatter](../talents/binary-chatter.md), [Die Hard](../talents/die-hard.md), [Feedback Screech](../talents/feedback-screech.md), [Mighty Shot](../talents/mighty-shot.md), [Nerves of Steel](../talents/nerves-of-steel.md), [Paranoia](../talents/paranoia.md), [Resistance](../talents/resistance.md) (Fear, Psychic Powers), [Strong Minded](../talents/strong-minded.md), [Technical Knock](../talents/technical-knock.md), Warped Logic
 

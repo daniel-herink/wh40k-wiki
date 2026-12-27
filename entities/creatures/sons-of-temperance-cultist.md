@@ -30,7 +30,7 @@ sources:
 
 **Armour:** 1 on all locations, total defence 4
 
-**Skills:** Charm (Fel) +10, Common Lore (Askellon Sector) (Int) +10, Dodge (Ag), Deceive (Fel) +10, Scholastic Lore (Heraldry, Legend) (Int) +10
+**Skills:** [Charm](../skills/charm-skill.md) (Fel) +10, [Common Lore](../skills/common-lore-skill.md) (Askellon Sector) (Int) +10, [Dodge](../skills/dodge-skill.md) (Ag), [Deceive](../skills/deceive-skill.md) (Fel) +10, [Scholastic Lore](../skills/scholastic-lore-skill.md) (Heraldry, Legend) (Int) +10
 
 **Talents:** [Frenzy](../talents/frenzy.md)
 

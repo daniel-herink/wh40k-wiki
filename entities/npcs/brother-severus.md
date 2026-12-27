@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 12
 
-**Skills:** Awareness (Per), Common Lore (Imperial Creed, Imperium) (Int), Climb (Ag) +10, Dodge (Ag) +10, Drive (Ground Vehicle) (Ag), Silent Move (Ag) +10, Speak Language (Montressan Dialect, Low Gothic) (Int), Survival (Int) +10
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Common Lore](../skills/common-lore-skill.md) (Imperial Creed, Imperium) (Int), [Climb](../skills/climb-skill.md) (Ag) +10, [Dodge](../skills/dodge-skill.md) (Ag) +10, [Drive](../skills/drive-skill.md) (Ground Vehicle) (Ag), [Silent Move](../skills/silent-move-skill.md) (Ag) +10, [Speak Language](../skills/speak-language-skill.md) (Montressan Dialect, Low Gothic) (Int), [Survival](../skills/survival-skill.md) (Int) +10
 
 **Talents:** [Basic Weapon Training](../talents/basic-weapon-training.md) (SP, Las), [Heightened Senses](../talents/heightened-senses.md) (Sight), [Melee Weapon Training](../talents/melee-weapon-training.md) (Primitive, Chain), [Pistol Training](../talents/pistol-training.md) (Las), [Rapid Reload](../talents/rapid-reload.md), [Sound Constitution](../talents/sound-constitution.md) (×2)
 

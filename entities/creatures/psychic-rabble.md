@@ -25,7 +25,7 @@ sources:
 
 **Wounds:** 10
 
-**Skills:** Awareness (Per), Common Lore (Samech) (Int) +10, Common Lore (Technology) (Int), Psyniscience (Per), Speak Language (Low Gothic) (Int), Tech-Use (Int),
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Common Lore](../skills/common-lore-skill.md) (Samech) (Int) +10, [Common Lore](../skills/common-lore-skill.md) (Technology) (Int), [Psyniscience](../skills/psyniscience-skill.md) (Per), [Speak Language](../skills/speak-language-skill.md) (Low Gothic) (Int), [Tech-Use](../skills/tech-use-skill.md) (Int),
 
 **Talents:** [Psy Rating](../talents/psy-rating.md) (1), [Resistance](../talents/resistance.md) (Heat)
 

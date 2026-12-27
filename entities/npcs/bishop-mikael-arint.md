@@ -3,7 +3,7 @@ title: "Bishop Mikael Arint"
 slug: bishop-mikael-arint
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [rt]
 tags: [npc, people-of-the-imperium, line-rt]
 sources:
@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 8
 
-**Skills:** Awareness (Per), Blather (Fel), Charm (Fel)+10, Command (Fel), Common Lore (Adeptus Arbites, Administratum, Ecclesiarchy, Imperial Creed, Imperium) (Int), Inquiry (Fel), Literacy (Int), Medicae (Int), Secret Tongue (Ecclesiarchy) (Int), Scholastic Lore (Archaic, Imperial Creed, Judgement, Legend) (Int) +10, Speak Language (High Gothic, Low Gothic) (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Blather](../skills/blather-skill.md) (Fel), [Charm](../skills/charm-skill.md) (Fel)+10, [Command](../skills/command-skill.md) (Fel), [Common Lore](../skills/common-lore-skill.md) (Adeptus Arbites, Administratum, Ecclesiarchy, Imperial Creed, Imperium) (Int), [Inquiry](../skills/inquiry-skill.md) (Fel), [Literacy](../skills/literacy-skill.md) (Int), [Medicae](../skills/medicae-skill.md) (Int), [Secret Tongue](../skills/secret-tongue-skill.md) (Ecclesiarchy) (Int), [Scholastic Lore](../skills/scholastic-lore-skill.md) (Archaic, Imperial Creed, Judgement, Legend) (Int) +10, [Speak Language](../skills/speak-language-skill.md) (High Gothic, Low Gothic) (Int)
 
 **Talents:** [Air of Authority](../talents/air-of-authority.md), [Armour of Contempt](../talents/armour-of-contempt.md), [Good Reputation](../talents/good-reputation.md) (Ecclesiarchy), [Master Orator](../talents/master-orator.md), [Peer](../talents/peer.md) (Ecclesiarchy), [Melee Weapon Training](../talents/melee-weapon-training.md) (Universal), [Pure Faith](../talents/pure-faith.md), [Unshakeable Faith](../talents/unshakeable-faith.md)
 

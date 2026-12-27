@@ -32,7 +32,7 @@ sources:
 
 **Infamy Points:** 3
 
-**Skills:** Awareness (Per), Charm (Fel), Command (Fel) +10, Commerce (Int) +10, Common Lore (Imperial Navy, Imperium, Screaming Vortex) (Int), Deceive (Fel), Dodge (Ag), Intimidate (S), Inquiry (Fel), Linguistics (High Gothic, Low Gothic, Void Cant), Navigation (Stellar) (Int) +10, Operate (Voidships) (Int), Parry (WS)+10, Psyniscience (Per), Tech-Use (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Charm](../skills/charm-skill.md) (Fel), [Command](../skills/command-skill.md) (Fel) +10, [Commerce](../skills/commerce-skill.md) (Int) +10, [Common Lore](../skills/common-lore-skill.md) (Imperial Navy, Imperium, Screaming Vortex) (Int), [Deceive](../skills/deceive-skill.md) (Fel), [Dodge](../skills/dodge-skill.md) (Ag), [Intimidate](../skills/intimidate-skill.md) (S), [Inquiry](../skills/inquiry-skill.md) (Fel), [Linguistics](../skills/linguistics-skill.md) (High Gothic, Low Gothic, Void Cant), [Navigation](../skills/navigation-skill.md) (Stellar) (Int) +10, [Operate](../skills/operate-skill.md) (Voidships) (Int), [Parry](../skills/parry-skill.md) (WS)+10, [Psyniscience](../skills/psyniscience-skill.md) (Per), [Tech-Use](../skills/tech-use-skill.md) (Int)
 
 **Talents:** [Air of Authority](../talents/air-of-authority.md), [Iron Jaw](../talents/iron-jaw.md), [Foresight](../talents/foresight.md), [Light Sleeper](../talents/light-sleeper.md), [Quick Draw](../talents/quick-draw.md), [Lightning Attack](../talents/lightning-attack.md), [Peer](../talents/peer.md) (Criminals), [Resistance](../talents/resistance.md) (Fear), [Strong Minded](../talents/strong-minded.md), [Swift Attack](../talents/swift-attack.md)
 
@@ -40,7 +40,7 @@ sources:
 
 **Gear:** Glass Talisman
 
-**Gifts of the Gods:** Chaos Organ, Eye of Chaos. Vycraft’s gifts have given him an unnatural resilience (listed in Traits), and the Psyniscience Skill.
+**Gifts of the Gods:** Chaos Organ, Eye of Chaos. Vycraft’s gifts have given him an unnatural resilience (listed in Traits), and the [Psyniscience](../skills/psyniscience-skill.md) Skill.
 
 **Threat Rating:** Master
 

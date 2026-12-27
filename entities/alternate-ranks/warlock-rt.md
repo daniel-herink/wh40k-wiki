@@ -37,15 +37,15 @@ Careers: [Eldar Corsair](../careers/eldar-corsair-rt.md).
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Intimidate | 200 | Skill | — |
-| Intimidate +10 | 200 | Skill | Intimidate |
-| Intimidate +20 | 200 | Skill | Intimidate +10 |
-| Psyniscience | 200 | Skill | — |
-| Psyniscience +10 | 200 | Skill | Psyniscience |
-| Psyniscience +20 | 200 | Skill | Psyniscience +10 |
-| Command | 200 | Skill | — |
-| Command +10 | 200 | Skill | Tracking |
-| Scrutiny | 200 | Skill | — |
+| [Intimidate](../skills/intimidate-skill.md) | 200 | Skill | — |
+| [Intimidate](../skills/intimidate-skill.md) +10 | 200 | Skill | Intimidate |
+| [Intimidate](../skills/intimidate-skill.md) +20 | 200 | Skill | Intimidate +10 |
+| [Psyniscience](../skills/psyniscience-skill.md) | 200 | Skill | — |
+| [Psyniscience](../skills/psyniscience-skill.md) +10 | 200 | Skill | Psyniscience |
+| [Psyniscience](../skills/psyniscience-skill.md) +20 | 200 | Skill | Psyniscience +10 |
+| [Command](../skills/command-skill.md) | 200 | Skill | — |
+| [Command](../skills/command-skill.md) +10 | 200 | Skill | Tracking |
+| [Scrutiny](../skills/scrutiny-skill.md) | 200 | Skill | — |
 | [Psy Rating +1 x6](../talents/psy-rating.md) | 200 | Talent | — |
 | [Duty Unto Death](../talents/duty-unto-death.md) | 500 | Talent | WP 45 |
 | [Improved Warp Sense](../talents/improved-warp-sense.md) | 500 | Talent | Warp Sense |

@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 15
 
-**Skills:** Awareness (Per) +10, Climb (S) +10, Dodge (Ag) +10
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +10, [Climb](../skills/climb-skill.md) (S) +10, [Dodge](../skills/dodge-skill.md) (Ag) +10
 
 **Talents:** [Ambidextrous](../talents/ambidextrous.md), [Combat Master](../talents/combat-master.md), [Fearless](../talents/fearless.md), [Resistance](../talents/resistance.md) (Heat)
 

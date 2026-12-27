@@ -3,7 +3,7 @@ title: "Tactical Marine (DW)"
 slug: tactical-marine-dw
 type: career
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dw]
 tags: [career, speciality, line-dw]
 sources:
@@ -40,7 +40,7 @@ The Tactical Marine gains a +10 bonus to all Ballistic Skill Tests and +2 to Dam
 
 #### Tactical Expertise
 
-When initiating a Squad Mode ability, the Tactical Marine may share the benefits of his Chapter’s Squad Mode abilities with the members of his Kill-team as if they were part of his Chapter. This requires a successful Hard (-20) Command Test. At Rank 3, the Command Test becomes Challenging (+0). At Rank 7, the Command Test becomes Routine (+20).
+When initiating a Squad Mode ability, the Tactical Marine may share the benefits of his Chapter’s Squad Mode abilities with the members of his Kill-team as if they were part of his Chapter. This requires a successful Hard (-20) [Command](../skills/command-skill.md) Test. At Rank 3, the Command Test becomes Challenging (+0). At Rank 7, the Command Test becomes Routine (+20).
 
 _Source: DW Core Rulebook, p. 86_
 

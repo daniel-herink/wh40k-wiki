@@ -3,7 +3,7 @@ title: "Heretek Savant (DH1)"
 slug: heretek-savant-dh1
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh1]
 tags: [alternate-rank, line-dh1]
 sources:
@@ -30,7 +30,7 @@ Becoming a Heretek Savant is a matter of choice and opportunity rather than indu
 
 **Alternate Rank:** Rank 6 or higher (6,000 xp).
 
-**Other Requirements:** WP 35+, at least one Forbidden Lore Skill.
+**Other Requirements:** WP 35+, at least one [Forbidden Lore](../skills/forbidden-lore-skill.md) Skill.
 
 Careers: [Tech-Priest](../careers/tech-priest-dh1.md).
 
@@ -56,24 +56,24 @@ You can use the power of your Potentia Coil to power a hidden lattice of techno-
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Forbidden Lore (Archeotech) | 100 | Skill | — |
-| Forbidden Lore (Archeotech) +10 | 200 | Skill | Forbidden Lore (Archeotech) |
-| Forbidden Lore (Archeotech) +20 | 300 | Skill | Forbidden Lore (Archeotech) +10 |
-| Forbidden Lore (Adeptus Mechanicus) | 100 | Skill | — |
-| Forbidden Lore (Adeptus Mechanicus) +10 | 200 | Skill | Forbidden Lore (Adeptus Mechanicus) |
-| Forbidden Lore (Adeptus Mechanicus) +20 | 300 | Skill | Forbidden Lore (Adeptus Mechanicus) +10 |
-| Forbidden Lore (Warp) | 100 | Skill | — |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Archeotech) | 100 | Skill | — |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Archeotech) +10 | 200 | Skill | Forbidden Lore (Archeotech) |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Archeotech) +20 | 300 | Skill | Forbidden Lore (Archeotech) +10 |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Adeptus Mechanicus) | 100 | Skill | — |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Adeptus Mechanicus) +10 | 200 | Skill | Forbidden Lore (Adeptus Mechanicus) |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Adeptus Mechanicus) +20 | 300 | Skill | Forbidden Lore (Adeptus Mechanicus) +10 |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Warp) | 100 | Skill | — |
 | [Exotic Weapon Training (choose one)](../talents/exotic-weapon-training.md) | 100 | Talent | — |
 | [Exotic Weapon Training (choose one)](../talents/exotic-weapon-training.md) | 100 | Talent | — |
 | [Exotic Weapon Training (choose one)](../talents/exotic-weapon-training.md) | 100 | Talent | — |
-| Forbidden Lore (Warp) +10 | 200 | Skill | Forbidden Lore (Warp) |
-| Forbidden Lore (Warp) +20 | 300 | Skill | Forbidden Lore (Warp) +10 |
-| Forbidden Lore (Psykers) | 100 | Skill | — |
-| Forbidden Lore (Psykers) +10 | 200 | Skill | Forbidden Lore (Psykers) |
-| Forbidden Lore (Psykers) +20 | 300 | Skill | Forbidden Lore (Psykers) +10 |
-| Forbidden Lore (Xenos) | 200 | Skill | — |
-| Forbidden Lore (Xenos) +10 | 200 | Skill | Forbidden Lore (Xenos) |
-| Forbidden Lore (Xenos) +20 | 300 | Skill | Forbidden Lore (Xenos) +10 |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Warp) +10 | 200 | Skill | Forbidden Lore (Warp) |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Warp) +20 | 300 | Skill | Forbidden Lore (Warp) +10 |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Psykers) | 100 | Skill | — |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Psykers) +10 | 200 | Skill | Forbidden Lore (Psykers) |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Psykers) +20 | 300 | Skill | Forbidden Lore (Psykers) +10 |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Xenos) | 200 | Skill | — |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Xenos) +10 | 200 | Skill | Forbidden Lore (Xenos) |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Xenos) +20 | 300 | Skill | Forbidden Lore (Xenos) +10 |
 | [Nightmare Field](../talents/nightmare-field.md) | 300 | Talent | Tech-Priest |
 | [Anima Aura](../talents/anima-aura.md) | 400 | Talent | Tech-Priest |
 | [Aetheric Resonator](../talents/aetheric-resonator.md) | 500 | Talent | Tech-Priest |

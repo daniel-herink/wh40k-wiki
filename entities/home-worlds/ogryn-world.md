@@ -3,7 +3,7 @@ title: "Ogryn World"
 slug: ogryn-world
 type: home-world
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dh1, ow]
 tags: [home-world, line-dh1, line-ow]
 sources:
@@ -48,7 +48,7 @@ sources:
 
 #### Non-Imperial
 
-This Character was not raised amongst humans, and knows little about the culture and history of the Imperium. The laws, traditions, religion and superstitions of Mankind are unfamiliar and alien to Characters with this trait. The character suffers a -10 penalty on all Common Lore, Forbidden Lore and Scholastic Lore tests relating to the Imperium of Man.
+This Character was not raised amongst humans, and knows little about the culture and history of the Imperium. The laws, traditions, religion and superstitions of Mankind are unfamiliar and alien to Characters with this trait. The character suffers a -10 penalty on all [Common Lore](../skills/common-lore-skill.md), [Forbidden Lore](../skills/forbidden-lore-skill.md) and [Scholastic Lore](../skills/scholastic-lore-skill.md) tests relating to the Imperium of Man.
 
 #### Not Quite Human
 
@@ -58,7 +58,7 @@ Abhuman characters count all Fellowship based tests as being one step more diffi
 
 #### Claustrophobic
 
-Despite their fearsome and fearless nature, Ogryns are extremely claustrophobic. They will not enter caves, basements, ruins, infantry fighting vehicles like the Chimera, or even smaller than average buildings, of their own free will. Commanding Officers can order them into such places, but suffer a –10 penalty to any Command Skill Tests to do so, and Ogryns suffer a –10 to all Tests when so confined.
+Despite their fearsome and fearless nature, Ogryns are extremely claustrophobic. They will not enter caves, basements, ruins, infantry fighting vehicles like the Chimera, or even smaller than average buildings, of their own free will. Commanding Officers can order them into such places, but suffer a –10 penalty to any [Command](../skills/command-skill.md) Skill Tests to do so, and Ogryns suffer a –10 to all Tests when so confined.
 
 #### Clumsy
 
@@ -84,7 +84,7 @@ _Source: DH1 Humanity's Shield (5-6-17) (fan), p. 24_
 
 **Characteristics:** see the table (p. 6).
 
-**Starting skills:** Ogryns are natural survivors, able to endure in the harshest environments with little difficulty. Ogryns gain the Survival skill.
+**Starting skills:** Ogryns are natural survivors, able to endure in the harshest environments with little difficulty. Ogryns gain the [Survival](../skills/survival-skill.md) skill.
 
 **Starting wounds:** 1d5+16 (p. 6).
 
@@ -104,7 +104,7 @@ The size and undeveloped mind of an Ogryn makes him reluctant to enter small, da
 
 Ogryns are slow to learn new skills.
 
-**Benefit:** You must pay twice the normal experience cost to learn Intelligence and Fellowship-based skills, with the exception of the Survival skill (see below), and cannot ever use or learn the Logic, Scholastic Lore or Forbidden Lore skills. This trait is removed should you gain the Bone’ead augmentation.
+**Benefit:** You must pay twice the normal experience cost to learn Intelligence and Fellowship-based skills, with the exception of the [Survival](../skills/survival-skill.md) skill (see below), and cannot ever use or learn the [Logic](../skills/logic-skill.md), [Scholastic Lore](../skills/scholastic-lore-skill.md) or [Forbidden Lore](../skills/forbidden-lore-skill.md) skills. This trait is removed should you gain the Bone’ead augmentation.
 
 #### Densely Built
 
@@ -122,7 +122,7 @@ Ogryns survive with a natural ease quite at odds with their otherwise dull wits.
 
 Ogryns typically stand about three meters tall, and a little more than half that wide, towering over even Space Marines.
 
-**Benefit:** You gain the Hulking trait, meaning that your movement is based on your Agility Bonus +1, you suffer a -10 penalty to Concealment tests, and enemies attacking you gain a +10 bonus. This also means that it can be difficult to use some items and weapons built for human use, at the GMs discretion. As a guideline, treat Ogryn-sized weapons and armour as twice the normal cost for human-sized equivalents.
+**Benefit:** You gain the Hulking trait, meaning that your movement is based on your Agility Bonus +1, you suffer a -10 penalty to [Concealment](../skills/concealment-skill.md) tests, and enemies attacking you gain a +10 bonus. This also means that it can be difficult to use some items and weapons built for human use, at the GMs discretion. As a guideline, treat Ogryn-sized weapons and armour as twice the normal cost for human-sized equivalents.
 
 ### Build (Table 1–3)
 
@@ -204,7 +204,7 @@ _Source: DH1 Something Other than Human (fan), p. 1–2_
 
 **Characteristic Modifiers:** +10 Strength, +10 Toughness, –15 Intelligence, –10 Agility, and an additional +3 to either Strength or Toughness
 
-**Starting Skills:** All Ogryn world characters come from conditions so inhospitable as to be fatal to ordinary humans. Ogryn world characters start with Survival and Intimidate.
+**Starting Skills:** All Ogryn world characters come from conditions so inhospitable as to be fatal to ordinary humans. Ogryn world characters start with [Survival](../skills/survival-skill.md) and [Intimidate](../skills/intimidate-skill.md).
 
 **Wounds:** Ogryn characters gain +15 starting wounds.
 
@@ -216,7 +216,7 @@ Ogryns are notoriously resilient to injury, fighting on despite their wounds eit
 
 #### Fluency
 
-Though they are likely to speak a debased version of their ancestral language, or else learn to upon their induction into the Imperial Guard, Ogryn world characters lack the intellectual capacity to learn how to read or write the universal language of the Imperium. Because of this, Ogryn world characters do not start with the Linguistics (Low Gothic) Skill at creation. They are still capable of engaging in any verbal communication in Low Gothic that does not require a Skill Test. However, even Ogryns who have undergone Bone ’ead surgery still speak and comprehend slowly, and verbal communication with humans who lack experience dealing with Ogryns is prone to some difficulty, at least until they come to an understanding of the Ogryns’ primitive use of the language.
+Though they are likely to speak a debased version of their ancestral language, or else learn to upon their induction into the Imperial Guard, Ogryn world characters lack the intellectual capacity to learn how to read or write the universal language of the Imperium. Because of this, Ogryn world characters do not start with the [Linguistics](../skills/linguistics-skill.md) (Low Gothic) Skill at creation. They are still capable of engaging in any verbal communication in Low Gothic that does not require a Skill Test. However, even Ogryns who have undergone Bone ’ead surgery still speak and comprehend slowly, and verbal communication with humans who lack experience dealing with Ogryns is prone to some difficulty, at least until they come to an understanding of the Ogryns’ primitive use of the language.
 
 #### Ogryn
 

@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 9
 
-**Skills:** Awareness (Per), Common Lore (Administratum, Imperium) (Int), Speak Language (High Gothic, Low Gothic) (Int), Trade (any one) (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Common Lore](../skills/common-lore-skill.md) (Administratum, Imperium) (Int), [Speak Language](../skills/speak-language-skill.md) (High Gothic, Low Gothic) (Int), [Trade](../skills/trade-skill.md) (any one) (Int)
 
 **Talents:** None
 

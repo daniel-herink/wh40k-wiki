@@ -3,7 +3,7 @@ title: "Incubus Initiate (RT)"
 slug: incubus-initiate-rt
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt]
 tags: [alternate-rank, line-rt]
 sources:
@@ -53,8 +53,8 @@ Talents and traits introduced here: [Master Duellist](../talents/master-duellist
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Common Lore (War) +10 | 200 | Skill | Common Lore (War) |
-| Common Lore (War) +20 | 200 | Skill | Common Lore (War) +10 |
+| [Common Lore](../skills/common-lore-skill.md) (War) +10 | 200 | Skill | Common Lore (War) |
+| [Common Lore](../skills/common-lore-skill.md) (War) +20 | 200 | Skill | Common Lore (War) +10 |
 | [Blind Fighting](../talents/blind-fighting.md) | 200 | Talent | Per 30 |
 | [Chem Geld](../talents/chem-geld.md) | 200 | Talent | — |
 | [Counter-Attack](../talents/counter-attack.md) | 200 | Talent | WS 40 |

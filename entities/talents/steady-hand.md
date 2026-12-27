@@ -3,7 +3,7 @@ title: "Steady Hand"
 slug: steady-hand
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-26
 lines: [rt]
 tags: [talent, line-rt, fan-made]
 authority: fan
@@ -23,6 +23,6 @@ sources:
 
 ## Rules text
 
-The Sapper reduces Degrees of Failure on failed Demolition tests by her Agility Bonus.
+The Sapper reduces Degrees of Failure on failed [Demolition](../skills/demolition-skill.md) tests by her Agility Bonus.
 
 _Source: RT The Fringe is Yours, p. 60 (fan)_

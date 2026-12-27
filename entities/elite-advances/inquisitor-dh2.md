@@ -3,7 +3,7 @@ title: "Inquisitor (DH2)"
 slug: inquisitor-dh2
 type: dh2-elite-advance
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dh2]
 tags: [elite-advance, line-dh2]
 sources:
@@ -26,7 +26,7 @@ Dark Heresy 2nd edition [elite advance](elite-advances.md).
 - **Emperor’s Blessing:** A character elevates to this rank through the decree of an existing Inquisitor or some other suitably momentous occasion. Only an exceptional individual, who has performed mighty deeds and displayed sufficient courage, might be gifted such power and authority; it is not something that is offered lightly. See Becoming an Inquisitor on this page for more information on this unique event.
 - **GM Guidance:** This advance should only be considered for a character not only of high Influence but who has also displayed through his actions that he is ready for the office. It not only changes the character, but also the group dynamic and the roleplaying experience as well. One or more characters playing an Inquisitor can have a range of effects on any campaign narrative, and the GM should carefully consider whether having an Inquisitor PC fits with the campaign he wants to run. Complete guidance on including an Inquisitor in a campaign can be found in Chapter XI: The Game Master.
 
-**Instant Changes:** Gains the [Peer](../talents/peer.md) (Inquisition) talent, the Forbidden Lore (Pick One) skill, and the Leadership Aptitude.
+**Instant Changes:** Gains the [Peer](../talents/peer.md) (Inquisition) talent, the [Forbidden Lore](../skills/forbidden-lore-skill.md) (Pick One) skill, and the Leadership Aptitude.
 
 **Unlocked Advances:** An Inquisitor character gains access to a special set of talents. These talents are available only to an Inquisitor character, and are purchased with experience in the same manner as regular talents are purchased.
 
@@ -48,7 +48,7 @@ Only a character with the Inquisitor elite advance can buy these.
 
 ## Errata and FAQ
 
-**Question:** Could the Inquisitor talents Jack of All Trades and Master of All Trades (page 89) allow a character who does not have the Psyker trait to gain the Psyniscience skill, as that is not a Specialist skill?
+**Question:** Could the Inquisitor talents Jack of All Trades and Master of All Trades (page 89) allow a character who does not have the Psyker trait to gain the [Psyniscience](../skills/psyniscience-skill.md) skill, as that is not a Specialist skill?
 
 **Answer:** Yes, they can allow an Inquisitor who is not a psyker to gain 2 ranks in the skill. This could represent his extensive experience in hunting witches or dealing with xenos psykers, rather than actual psychic abilities.
 

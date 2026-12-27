@@ -30,7 +30,7 @@ sources:
 
 **Armour:** 2 on all locations, total defence 5
 
-**Skills:** Athletics (S) +10, Awareness (Per), Intimidate (S), Tech-Use (Int) +10
+**Skills:** [Athletics](../skills/athletics-skill.md) (S) +10, [Awareness](../skills/awareness-skill.md) (Per), [Intimidate](../skills/intimidate-skill.md) (S), [Tech-Use](../skills/tech-use-skill.md) (Int) +10
 
 **Talents:** [Quick Draw](../talents/quick-draw.md), [Technical Knock](../talents/technical-knock.md)
 

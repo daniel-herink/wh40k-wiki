@@ -33,7 +33,7 @@ sources:
 | Armour | — | 4 | 4 | 4 | 4 | 4 |
 | Total defence | 4 | 7 | 7 | 7 | 7 | 7 |
 
-**Skills:** Athletics (S), Command (Fel) +20, Navigate (Surface) (Int), Parry (WS) +10
+**Skills:** [Athletics](../skills/athletics-skill.md) (S), [Command](../skills/command-skill.md) (Fel) +20, [Navigate](../skills/navigate-skill.md) (Surface) (Int), [Parry](../skills/parry-skill.md) (WS) +10
 
 **Talents:** [Counter Attack](../talents/counter-attack.md), [Halo of Command](../talents/halo-of-command.md)
 
@@ -46,7 +46,7 @@ sources:
 
 ### Special rules
 
-**Dig In:** As a Half Action, the Cadre Officer may make an Ordinary (+10) Command test to instruct his allies to take cover. If he succeeds, a number of allies in line of sight and earshot of the character (up to his Intelligence bonus) increase the armour granted to them by their current cover by 2. This bonus lasts until those characters leave their current cover, and does not stack with multiple uses.
+**Dig In:** As a Half Action, the Cadre Officer may make an Ordinary (+10) [Command](../skills/command-skill.md) test to instruct his allies to take cover. If he succeeds, a number of allies in line of sight and earshot of the character (up to his Intelligence bonus) increase the armour granted to them by their current cover by 2. This bonus lasts until those characters leave their current cover, and does not stack with multiple uses.
 
 _Source: DH2 Core Rulebook, p. 396_
 

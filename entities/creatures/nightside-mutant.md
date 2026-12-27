@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 9
 
-**Skills:** Athletics (S), Survival +10 (Per)
+**Skills:** [Athletics](../skills/athletics-skill.md) (S), [Survival](../skills/survival-skill.md) +10 (Per)
 
 **Talents:** [Takedown](../talents/takedown.md)
 

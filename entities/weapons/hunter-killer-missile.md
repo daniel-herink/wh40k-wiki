@@ -3,7 +3,7 @@ title: "Hunter-Killer Missile"
 slug: hunter-killer-missile
 type: weapon
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [rt, ow]
 tags: [weapon, line-rt, line-ow]
 sources:
@@ -37,4 +37,4 @@ _Source: OW Core Rulebook, p. 183_
 
 **Launchers** (RT Into the Storm, p. 116): Launchers are a very broad category of weapons designed to fire a wide variety of projectiles, from explosives to stun rounds to poison gas.
 
-**Launchers** (OW Core Rulebook, p. 183): In a galaxy raked by war and disorder there is a high demand for extremely destructive ordnance. To that end, the forge worlds of the Imperium send out a steady stream of explosives, grenades, and similar weaponry, some of which may find its way into the hands of the Guardsmen and their foes. To use the various classes of launchers, a character must have the Weapon Training (Launcher) Talent. Setting explosives requires the Demolition special use of the Tech-Use Skill (see Chapter IV: Skills, page 133).
+**Launchers** (OW Core Rulebook, p. 183): In a galaxy raked by war and disorder there is a high demand for extremely destructive ordnance. To that end, the forge worlds of the Imperium send out a steady stream of explosives, grenades, and similar weaponry, some of which may find its way into the hands of the Guardsmen and their foes. To use the various classes of launchers, a character must have the Weapon Training (Launcher) Talent. Setting explosives requires the Demolition special use of the [Tech-Use](../skills/tech-use-skill.md) Skill (see Chapter IV: Skills, page 133).

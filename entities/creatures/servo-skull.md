@@ -3,7 +3,7 @@ title: "Servo-skull"
 slug: servo-skull
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [rt, dw]
 tags: [creature, servitors-and-servo-skulls, line-rt, line-dw]
 sources:
@@ -36,7 +36,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Wounds:** 4
 
-**Skills:** Awareness (Per) +10, Concealment (Ag) +10, Dodge (Ag), Silent Move (Ag) +10, One other skill to suit its function (Int etc) +20
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +10, [Concealment](../skills/concealment-skill.md) (Ag) +10, [Dodge](../skills/dodge-skill.md) (Ag), [Silent Move](../skills/silent-move-skill.md) (Ag) +10, One other skill to suit its function (Int etc) +20
 
 **Talents:** [Fearless](../talents/fearless.md)
 
@@ -66,7 +66,7 @@ _Source: RT Core Rulebook, p. 376_
 
 **Wounds:** 4
 
-**Skills:** Awareness (Per)+10, Concealment (Ag) +10, Dodge (Ag), Silent Move (Ag) +10, One other skill to suit its function (Int, etc.) +20
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per)+10, [Concealment](../skills/concealment-skill.md) (Ag) +10, [Dodge](../skills/dodge-skill.md) (Ag), [Silent Move](../skills/silent-move-skill.md) (Ag) +10, One other skill to suit its function (Int, etc.) +20
 
 **Talents:** [Fearless](../talents/fearless.md)
 

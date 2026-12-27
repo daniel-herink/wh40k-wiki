@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 8
 
-**Skills:** Awareness (Per) +10, Climb (Str), Common Lore (Secret Ways of the Ship) (Int), Concealment (Ag) +10, Silent Move (Ag), Speak Language (Low Gothic, Ship Cant) (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +10, [Climb](../skills/climb-skill.md) (Str), [Common Lore](../skills/common-lore-skill.md) (Secret Ways of the Ship) (Int), [Concealment](../skills/concealment-skill.md) (Ag) +10, [Silent Move](../skills/silent-move-skill.md) (Ag), [Speak Language](../skills/speak-language-skill.md) (Low Gothic, Ship Cant) (Int)
 
 **Talents:** [Blind-Fighting](../talents/blind-fighting.md), [Hatred](../talents/hatred.md) (Humans), [Melee Weapon Training](../talents/melee-weapon-training.md) (Primitive), [Resistance](../talents/resistance.md) (Cold, Toxins)
 

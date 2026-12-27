@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 5
 
-**Skills:** Athletics (S) +10, Awareness (Per) +20, Dodge (Ag) +20, Survival (Per) +20
+**Skills:** [Athletics](../skills/athletics-skill.md) (S) +10, [Awareness](../skills/awareness-skill.md) (Per) +20, [Dodge](../skills/dodge-skill.md) (Ag) +20, [Survival](../skills/survival-skill.md) (Per) +20
 
 **Talents:** [Fearless](../talents/fearless.md), [Heightened Senses](../talents/heightened-senses.md) (Sight, Smell), [True Grit](../talents/true-grit.md)
 

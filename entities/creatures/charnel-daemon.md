@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 30
 
-**Skills:** Awareness (Per), Dodge (Ag)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Dodge](../skills/dodge-skill.md) (Ag)
 
 **Talents:** [Frenzy](../talents/frenzy.md), [Hard Target](../talents/hard-target.md), [Lightning Attack](../talents/lightning-attack.md), [Lightning Reflexes](../talents/lightning-reflexes.md), [Sprint](../talents/sprint.md), [Swift Attack](../talents/swift-attack.md)
 

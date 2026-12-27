@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 12
 
-**Skills:** Awareness (Per), ChemUse (Int) +10, Speak Language (Low Gothic, Tech) (Int), Trade (Butchery)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [ChemUse](../skills/chem-use-skill.md) (Int) +10, [Speak Language](../skills/speak-language-skill.md) (Low Gothic, Tech) (Int), [Trade](../skills/trade-skill.md) (Butchery)
 
 **Talents:** [Melee Weapon Training](../talents/melee-weapon-training.md) (Chain), [Fearless](../talents/fearless.md)
 

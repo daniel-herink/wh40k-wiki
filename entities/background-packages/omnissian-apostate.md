@@ -3,7 +3,7 @@ title: "Omnissian Apostate"
 slug: omnissian-apostate
 type: background-package
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dh1]
 tags: [background-package, line-dh1]
 sources:
@@ -21,9 +21,9 @@ Dark Heresy [background package](background-packages.md), chosen at character cr
 
 ## Effects
 
-**Skills:** Deceive (Fel) and Common Lore (Imperial Creed).
+**Skills:** [Deceive](../skills/deceive-skill.md) (Fel) and Common Lore (Imperial Creed).
 
-**Rational Liar:** You are adept at crafting logical half truths that seem plausible to all but the most careful and thoughtful observer. Use Intelligence in place of Fellowship on all Deceive Tests.
+**Rational Liar:** You are adept at crafting logical half truths that seem plausible to all but the most careful and thoughtful observer. Use Intelligence in place of Fellowship on all [Deceive](../skills/deceive-skill.md) Tests.
 
 **Condemned In the Eyes of the Omnissiah:** Supplication to the Imperial Cult would mark you as an apostate in the eyes of the Calixian Cult Mechanicus. You must live a secretive life of furtive worship, snatching moments to commune with the God-Emperor away from the gaze of your peers. Such behaviour means that you may never gain the following Talents: [Peer](../talents/peer.md) (Adeptus Mechanicus) or [Good Reputation](../talents/good-reputation.md) (Adeptus Mechanicus). Furthermore, if you are discovered you will be punished severely.
 

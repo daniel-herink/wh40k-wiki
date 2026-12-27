@@ -3,7 +3,7 @@ title: "Frontier World"
 slug: frontier-world
 type: home-world
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [rt, ow, dh2]
 tags: [home-world, line-rt, line-ow, line-dh2]
 sources:
@@ -33,7 +33,7 @@ Named worlds that change these rules: [Temperance](#temperance-dh2).
 
 **Characteristic Modifiers:** +5 Strength; –5 Intelligence
 
-**Starting Skills:** Frontier world characters begin with Survival (Int) and Wrangling (Int) as trained Skills.
+**Starting Skills:** Frontier world characters begin with [Survival](../skills/survival-skill.md) (Int) and [Wrangling](../skills/wrangling-skill.md) (Int) as trained Skills.
 
 **Starting Wounds:** Frontier world characters double their starting Toughness Bonus and add 1d5+2 to the result to determine their starting number of Wounds.
 
@@ -83,7 +83,7 @@ _Source: RT Into the Storm, p. 10_
 
 **Characteristic Modifiers:** +3 to any two of the following Characteristics—Agility, Ballistic Skill, and Perception.
 
-**Skills:** All frontier world characters start with Awareness, Linguistics (Low Gothic), Navigate (Surface), and Survival.
+**Skills:** All frontier world characters start with [Awareness](../skills/awareness-skill.md), [Linguistics](../skills/linguistics-skill.md) (Low Gothic), [Navigate](../skills/navigate-skill.md) (Surface), and [Survival](../skills/survival-skill.md).
 
 **Starting Wounds:** Frontier world characters generate their starting Wounds normally.
 
@@ -125,7 +125,7 @@ _Source: OW Hammer of the Emperor, p. 39–40_
 
 #### Rely on None but Yourself
 
-A frontier world character gains a +20 bonus to Tech-Use tests when applying personal weapon modifications, and a +10 bonus when repairing damaged items.
+A frontier world character gains a +20 bonus to [Tech-Use](../skills/tech-use-skill.md) tests when applying personal weapon modifications, and a +10 bonus when repairing damaged items.
 
 ### Life and background
 

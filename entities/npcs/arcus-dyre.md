@@ -25,7 +25,7 @@ sources:
 
 **Wounds:** 18
 
-**Skills:** Awareness (Per), Carousing (T) +10, Charm (Fel) +10, Command (Fel), Deceive (Fel)+10, Dodge (Ag) +10, Forbidden Lore (Psykers, Warp) (Int), Invocation (WP) +10, Literacy (Int), Psyniscience (Per) +10, Speak Language (Low Gothic) (Int), Tech-Use (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), Carousing (T) +10, [Charm](../skills/charm-skill.md) (Fel) +10, [Command](../skills/command-skill.md) (Fel), [Deceive](../skills/deceive-skill.md) (Fel)+10, [Dodge](../skills/dodge-skill.md) (Ag) +10, [Forbidden Lore](../skills/forbidden-lore-skill.md) (Psykers, Warp) (Int), [Invocation](../skills/invocation-skill.md) (WP) +10, [Literacy](../skills/literacy-skill.md) (Int), [Psyniscience](../skills/psyniscience-skill.md) (Per) +10, [Speak Language](../skills/speak-language-skill.md) (Low Gothic) (Int), [Tech-Use](../skills/tech-use-skill.md) (Int)
 
 **Talents:** Psychic Alacrity, [Favoured by the Warp](../talents/favoured-by-the-warp.md), [Jaded](../talents/jaded.md), [Master Orator](../talents/master-orator.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Primitive), [Pistol Weapon Training](../talents/pistol-weapon-training.md) (Las, SP), [Psy Rating](../talents/psy-rating.md) (6), [Resistance](../talents/resistance.md) (Heat), [Swift Attack](../talents/swift-attack.md), [Warp Conduit](../talents/warp-conduit.md)
 

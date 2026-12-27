@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 10
 
-**Skills:** Awareness +10, Blather, Deceive, Dodge, Intimidate, Scrutiny, Search, Speak Language (Low Gothic)
+**Skills:** [Awareness](../skills/awareness-skill.md) +10, [Blather](../skills/blather-skill.md), [Deceive](../skills/deceive-skill.md), [Dodge](../skills/dodge-skill.md), [Intimidate](../skills/intimidate-skill.md), [Scrutiny](../skills/scrutiny-skill.md), [Search](../skills/search-skill.md), [Speak Language](../skills/speak-language-skill.md) (Low Gothic)
 
 **Talents:** [Unremarkable](../talents/unremarkable.md)
 

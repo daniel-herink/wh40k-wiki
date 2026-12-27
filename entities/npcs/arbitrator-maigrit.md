@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 16
 
-**Skills:** Acrobatics (Ag), Awareness (Per), Common Lore (Donaris) (Int), Interrogation (WP), Scholastic Lore (Judgement) (Int) +10, Scrutiny (Per) +10, Speak Language (Low Gothic) (Int)
+**Skills:** [Acrobatics](../skills/acrobatics-skill.md) (Ag), [Awareness](../skills/awareness-skill.md) (Per), [Common Lore](../skills/common-lore-skill.md) (Donaris) (Int), [Interrogation](../skills/interrogation-skill.md) (WP), [Scholastic Lore](../skills/scholastic-lore-skill.md) (Judgement) (Int) +10, [Scrutiny](../skills/scrutiny-skill.md) (Per) +10, [Speak Language](../skills/speak-language-skill.md) (Low Gothic) (Int)
 
 **Talents:** [Basic Weapon Training](../talents/basic-weapon-training.md) (Las, SP), [Disarm](../talents/disarm.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Shock), [Pistol Training](../talents/pistol-training.md) (Las, SP), [Takedown](../talents/takedown.md)
 

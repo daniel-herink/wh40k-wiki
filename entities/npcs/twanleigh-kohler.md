@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 3
 
-**Skills:** Awareness (Per), Charm (Fel) +20, Common Lore (Adeptus Arbites, Administratum, Imperial Creed, Imperial Navy, Imperium) (Int), Deceive (Fel), Inquiry (Int), Linguistics (High Gothic, Low Gothic) (Int), Scholastic Lore (Bureaucracy) (Int), Scrutiny (Per), Tech-Use (Int), Trade (Voidfarer) (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Charm](../skills/charm-skill.md) (Fel) +20, [Common Lore](../skills/common-lore-skill.md) (Adeptus Arbites, Administratum, Imperial Creed, Imperial Navy, Imperium) (Int), [Deceive](../skills/deceive-skill.md) (Fel), [Inquiry](../skills/inquiry-skill.md) (Int), [Linguistics](../skills/linguistics-skill.md) (High Gothic, Low Gothic) (Int), [Scholastic Lore](../skills/scholastic-lore-skill.md) (Bureaucracy) (Int), [Scrutiny](../skills/scrutiny-skill.md) (Per), [Tech-Use](../skills/tech-use-skill.md) (Int), [Trade](../skills/trade-skill.md) (Voidfarer) (Int)
 
 **Talents:** [Polyglot](../talents/polyglot.md)
 

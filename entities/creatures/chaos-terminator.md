@@ -26,7 +26,7 @@ sources:
 
 **Armour:** Terminator Armour (All 14; Protection 35)
 
-**Skills:** Awareness (Per) +10, Command (Fel) +10, Intimidate (S) +20, Literacy (Int), Lore: Forbidden (Daemons, Warp) (Int), Scrutiny (Per), Survival (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +10, [Command](../skills/command-skill.md) (Fel) +10, [Intimidate](../skills/intimidate-skill.md) (S) +20, [Literacy](../skills/literacy-skill.md) (Int), [Lore: Forbidden](../skills/forbidden-lore-skill.md) (Daemons, Warp) (Int), [Scrutiny](../skills/scrutiny-skill.md) (Per), [Survival](../skills/survival-skill.md) (Int)
 
 **Talents:** [Bolter Drill](../talents/bolter-drill.md), [Bulging Biceps](../talents/bulging-biceps.md), [Die Hard](../talents/die-hard.md), [Fearless](../talents/fearless.md), [Hatred](../talents/hatred.md) (Loyalist Space Marines), [Heightened Senses](../talents/heightened-senses.md) (Sight, Hearing), [Hammer Blow](../talents/hammer-blow.md), [Jaded](../talents/jaded.md), [Lightning Attack](../talents/lightning-attack.md), [Quick Draw](../talents/quick-draw.md), [Rapid Reload](../talents/rapid-reload.md), [Swift Attack](../talents/swift-attack.md), [True Grit](../talents/true-grit.md)
 

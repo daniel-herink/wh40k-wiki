@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 3
 
-**Skills:** Athletics (S), Awareness (Per) +20, Common Lore (Adeptus Arbites, Imperial Navy, Imperium) (Int), Dodge (Ag), Inquiry (Int) +10, Interrogation (WP) +20, Intimidate (WP), Linguistics (Low Gothic, Imperial Codes) (Int), Parry (WS), Scrutiny (Per) +10, Security (Int), Tech-Use (Int) +10
+**Skills:** [Athletics](../skills/athletics-skill.md) (S), [Awareness](../skills/awareness-skill.md) (Per) +20, [Common Lore](../skills/common-lore-skill.md) (Adeptus Arbites, Imperial Navy, Imperium) (Int), [Dodge](../skills/dodge-skill.md) (Ag), [Inquiry](../skills/inquiry-skill.md) (Int) +10, [Interrogation](../skills/interrogation-skill.md) (WP) +20, [Intimidate](../skills/intimidate-skill.md) (WP), [Linguistics](../skills/linguistics-skill.md) (Low Gothic, Imperial Codes) (Int), [Parry](../skills/parry-skill.md) (WS), [Scrutiny](../skills/scrutiny-skill.md) (Per) +10, [Security](../skills/security-skill.md) (Int), [Tech-Use](../skills/tech-use-skill.md) (Int) +10
 
 **Talents:** [Iron Jaw](../talents/iron-jaw.md), [Nerves of Steel](../talents/nerves-of-steel.md), [Paranoia](../talents/paranoia.md), [Street Fighting](../talents/street-fighting.md), [Unarmed Warrior](../talents/unarmed-warrior.md), [Unshakeable Will](../talents/unshakeable-will.md)
 

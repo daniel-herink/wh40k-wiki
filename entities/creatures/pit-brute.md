@@ -29,7 +29,7 @@ sources:
 
 **Total TB:** 8
 
-**Skills:** Dodge (Ag), Intimidate (S) +20, Parry (WS), Survival (Per) +20
+**Skills:** [Dodge](../skills/dodge-skill.md) (Ag), [Intimidate](../skills/intimidate-skill.md) (S) +20, [Parry](../skills/parry-skill.md) (WS), [Survival](../skills/survival-skill.md) (Per) +20
 
 **Talents:** [Berserk Charge](../talents/berserk-charge.md), [Deflect Shot](../talents/deflect-shot.md), [Flesh Render](../talents/flesh-render.md), [Furious Assault](../talents/furious-assault.md), [Frenzy](../talents/frenzy.md), [Sure Strike](../talents/sure-strike.md), [Two Weapon Wielder](../talents/two-weapon-wielder.md)
 

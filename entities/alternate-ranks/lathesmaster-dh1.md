@@ -3,7 +3,7 @@ title: "Lathesmaster (DH1)"
 slug: lathesmaster-dh1
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dh1]
 tags: [alternate-rank, line-dh1]
 sources:
@@ -61,12 +61,12 @@ Lathesmasters are naturally strong and quite sturdy, and tend to get stronger as
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Intimidate | 100 | Skill | — |
-| Survival +10 | 100 | Skill | Survival |
-| Tech-Use +10 | 100 | Skill | Tech-Use |
-| Tech-Use +20 | 100 | Skill | Tech-Use +10 |
-| Trade (Any One) † | 100 | Skill | — |
-| Trade (Any One) +10 † | 100 | Skill | The same Trade Skill |
+| [Intimidate](../skills/intimidate-skill.md) | 100 | Skill | — |
+| [Survival](../skills/survival-skill.md) +10 | 100 | Skill | Survival |
+| [Tech-Use](../skills/tech-use-skill.md) +10 | 100 | Skill | Tech-Use |
+| [Tech-Use](../skills/tech-use-skill.md) +20 | 100 | Skill | Tech-Use +10 |
+| [Trade](../skills/trade-skill.md) (Any One) † | 100 | Skill | — |
+| [Trade](../skills/trade-skill.md) (Any One) +10 † | 100 | Skill | The same Trade Skill |
 | [Basic Weapon Training (Las)](../talents/basic-weapon-training.md) | 100 | Talent | — |
 | [Blind Fighting](../talents/blind-fighting.md) | 100 | Talent | Perception 30 |
 | [Bulging Biceps](../talents/bulging-biceps.md) | 100 | Talent | Strength 45 |
@@ -81,10 +81,10 @@ Lathesmasters are naturally strong and quite sturdy, and tend to get stronger as
 | [Strength of the Lathes](../talents/strength-of-the-lathes.md) | 100 | Talent | — |
 | [Talented (Trade) (Any One) †](../talents/talented.md) | 100 | Talent | The same Trade Skill |
 | [True Grit](../talents/true-grit.md) | 100 | Talent | Toughness 40 |
-| Awareness | 200 | Skill | — |
-| Demolition | 200 | Skill | — |
-| Logic | 200 | Skill | — |
-| Trade (Pick One) +20 † | 200 | Skill | The same Trade Skill +10 |
+| [Awareness](../skills/awareness-skill.md) | 200 | Skill | — |
+| [Demolition](../skills/demolition-skill.md) | 200 | Skill | — |
+| [Logic](../skills/logic-skill.md) | 200 | Skill | — |
+| [Trade](../skills/trade-skill.md) (Pick One) +20 † | 200 | Skill | The same Trade Skill +10 |
 | [Binary Chatter](../talents/binary-chatter.md) | 200 | Talent | — |
 | [Crushing Blow](../talents/crushing-blow.md) | 200 | Talent | Strength 40 |
 | [The Flesh is Weak ††](../talents/the-flesh-is-weak.md) | 200 | Talent | — |

@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 13
 
-**Skills:** Awareness (Per), Chem-Use (Int), Common Lore (Machine Cult, Tech) (Int) +10, Logic (Int) +10, Forbidden Lore (Warp) (Int) +20, Scholastic Lore (Astromancy) (Int), Speak Language (Low Gothic, High Gothic) (Int), Secret Tongue (Tech) (Int) +10, Tech-Use (Int) +20
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Chem-Use](../skills/chem-use-skill.md) (Int), [Common Lore](../skills/common-lore-skill.md) (Machine Cult, Tech) (Int) +10, [Logic](../skills/logic-skill.md) (Int) +10, [Forbidden Lore](../skills/forbidden-lore-skill.md) (Warp) (Int) +20, [Scholastic Lore](../skills/scholastic-lore-skill.md) (Astromancy) (Int), [Speak Language](../skills/speak-language-skill.md) (Low Gothic, High Gothic) (Int), [Secret Tongue](../skills/secret-tongue-skill.md) (Tech) (Int) +10, [Tech-Use](../skills/tech-use-skill.md) (Int) +20
 
 **Talents:** [Binary Chatter](../talents/binary-chatter.md), [Chem Geld](../talents/chem-geld.md), [Electrical Succour](../talents/electrical-succour.md), [Electro Graft Use](../talents/electro-graft-use.md), [Energy Cache](../talents/energy-cache.md), [Fearless](../talents/fearless.md), [Luminen Blast](../talents/luminen-blast.md), [Luminen Charge](../talents/luminen-charge.md), [Maglev Grace](../talents/maglev-grace.md), [Meditation](../talents/meditation.md), [Mechadendrite Use](../talents/mechadendrite-use.md)
 
@@ -44,7 +44,7 @@ sources:
 
 ### Special rules
 
-**Hidden Rider:** Magos Ætheric who have spent too long within the Immaterium often attract unwanted attention from those within. Any of these Tech-Priests have a 30% chance of Possession (see page 331 of the DARK HERESY Core Rulebook), though of a subtle nature. Acolytes must pass a Very Hard (–30) Scrutiny Test or a Hard (–20) Psyniscience Test to detect that another will now controls that body.
+**Hidden Rider:** Magos Ætheric who have spent too long within the Immaterium often attract unwanted attention from those within. Any of these Tech-Priests have a 30% chance of Possession (see page 331 of the DARK HERESY Core Rulebook), though of a subtle nature. Acolytes must pass a Very Hard (–30) [Scrutiny](../skills/scrutiny-skill.md) Test or a Hard (–20) [Psyniscience](../skills/psyniscience-skill.md) Test to detect that another will now controls that body.
 
 _Source: DH1 The Lathe Worlds, p. 98_
 

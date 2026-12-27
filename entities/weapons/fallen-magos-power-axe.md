@@ -21,7 +21,7 @@ class: ["Melee"]
 
 ## Description
 
-Those Tech-priests who renounce the False Omnissiah sometimes keep their Cult Mechanicus Power Axes, but transform them into even more powerful weapons as a sign of their proper allegiance. These axes count as containing a combi-tool. The user may also attempt to corrupt Imperial technologies and their Machine Spirits while interfacing with them on a successful Very Hard (–30) Tech-Use Test, rendering them damaged and unusable except by fellow Hereteks. This is a two-handed melee weapon.
+Those Tech-priests who renounce the False Omnissiah sometimes keep their Cult Mechanicus Power Axes, but transform them into even more powerful weapons as a sign of their proper allegiance. These axes count as containing a combi-tool. The user may also attempt to corrupt Imperial technologies and their Machine Spirits while interfacing with them on a successful Very Hard (–30) [Tech-Use](../skills/tech-use-skill.md) Test, rendering them damaged and unusable except by fellow Hereteks. This is a two-handed melee weapon.
 
 _Source: BC Core Rulebook, p. 163_
 

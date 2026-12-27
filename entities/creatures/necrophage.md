@@ -33,7 +33,7 @@ sources:
 | Armour | — | 1 | 1 | 1 | — | — |
 | Total defence | 3 | 4 | 4 | 4 | 3 | 3 |
 
-**Skills:** Acrobatics (Ag) +10, Dodge (Ag) +10, Survival (Per) +10
+**Skills:** [Acrobatics](../skills/acrobatics-skill.md) (Ag) +10, [Dodge](../skills/dodge-skill.md) (Ag) +10, [Survival](../skills/survival-skill.md) (Per) +10
 
 **Talents:** [Assassin Strike](../talents/assassin-strike.md), [Constant Vigilance](../talents/constant-vigilance.md) (Per)
 

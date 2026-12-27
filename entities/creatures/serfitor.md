@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 10
 
-**Skills:** Trade (any one) +20
+**Skills:** [Trade](../skills/trade-skill.md) (any one) +20
 
 **Talents:** [Iron Jaw](../talents/iron-jaw.md), [Resistance](../talents/resistance.md) (Heat, Cold)
 

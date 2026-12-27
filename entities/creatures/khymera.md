@@ -43,7 +43,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Total TB:** 6
 
-**Skills:** Awareness (Per), Dodge (Ag), Tracking (Int) +20, Silent Move (Ag)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Dodge](../skills/dodge-skill.md) (Ag), [Tracking](../skills/tracking-skill.md) (Int) +20, [Silent Move](../skills/silent-move-skill.md) (Ag)
 
 **Talents:** [Furious Assault](../talents/furious-assault.md), [Hard Target](../talents/hard-target.md), [Heightened Senses](../talents/heightened-senses.md) (all), [Swift Attack](../talents/swift-attack.md)
 
@@ -92,7 +92,7 @@ _Source: RT The Koronus Bestiary, p. 13–14_
 
 **Total TB:** 6
 
-**Skills:** Awareness (Per), Tracking (Int), Silent Movie (Ag)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Tracking](../skills/tracking-skill.md) (Int), [Silent Movie](../skills/silent-move-skill.md) (Ag)
 
 **Talents:** [Furious Assault](../talents/furious-assault.md), [Hard Target](../talents/hard-target.md), [Heightened Senses](../talents/heightened-senses.md) (all), [Swift Attack](../talents/swift-attack.md)
 
@@ -133,7 +133,7 @@ _Source: RT The Soul Reaver, p. 135_
 
 **Total TB:** 6
 
-**Skills:** Awareness (Per), Stealth (Ag), Survival (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Stealth](../skills/stealth-skill.md) (Ag), [Survival](../skills/survival-skill.md) (Int)
 
 **Talents:** [Furious Assault](../talents/furious-assault.md), [Hard Target](../talents/hard-target.md), [Heightened Senses](../talents/heightened-senses.md) (all), [Swift Attack](../talents/swift-attack.md)
 

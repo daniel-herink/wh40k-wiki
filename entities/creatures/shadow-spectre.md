@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 3
 
-**Skills:** Acrobatics (Ag) +20, Awareness (Per) +10, Climb (S) +10, Concealment (Ag) +10, Dodge (Ag) +20, Forbidden Lore (The Black Library, Xenos, The Warp) (Int), Pilot (Spectre Jet Pack) (Ag) +20, Scrutiny (Per) +20, Search (Per), Silent Move (Ag), Speak Language (Eldar, Low Gothic)
+**Skills:** [Acrobatics](../skills/acrobatics-skill.md) (Ag) +20, [Awareness](../skills/awareness-skill.md) (Per) +10, [Climb](../skills/climb-skill.md) (S) +10, [Concealment](../skills/concealment-skill.md) (Ag) +10, [Dodge](../skills/dodge-skill.md) (Ag) +20, [Forbidden Lore](../skills/forbidden-lore-skill.md) (The Black Library, Xenos, The Warp) (Int), [Pilot](../skills/pilot-skill.md) (Spectre Jet Pack) (Ag) +20, [Scrutiny](../skills/scrutiny-skill.md) (Per) +20, [Search](../skills/search-skill.md) (Per), [Silent Move](../skills/silent-move-skill.md) (Ag), [Speak Language](../skills/speak-language-skill.md) (Eldar, Low Gothic)
 
 **Talents:** [Catfall](../talents/catfall.md), [Crack Shot](../talents/crack-shot.md), [Disturbing Voice](../talents/disturbing-voice.md), [Fearless](../talents/fearless.md), [Hard Target](../talents/hard-target.md), [Heightened Senses](../talents/heightened-senses.md) (Sight and Sound), [Jaded](../talents/jaded.md), [Leap up](../talents/leap-up.md), [Marksman](../talents/marksman.md), [Mighty Shot](../talents/mighty-shot.md), [Nerves of Steel](../talents/nerves-of-steel.md), [Rapid Reaction](../talents/rapid-reaction.md), [Sharpshooter](../talents/sharpshooter.md), [Sprint](../talents/sprint.md), [Step Aside](../talents/step-aside.md)
 
@@ -46,7 +46,7 @@ sources:
 
 **†Prism Rifle Ghostlight:** Multiple Shadow Spectres may use the sophisticated targeting matrices in their Prism Rifles, called Ghostlights, to combine their weapons for one devastating attack. All Shadow Spectres must spend their turn joining their weapons into this unified mode; when the final Shadow Spectre’s initiative turn arrives, it fires the Ghostlightaimed merged shot as it would make a normal shooting attack. Each prism rifle involved in the attack increases the Range of the attack by 30m and the Damage by 1d5+3.
 
-**††Personal Holo-field:** These exotic devices break up the image of the wearer as he moves, making him difficult to target with any accuracy. Enemies suffer a –20 to all Weapon Skill and Ballistic Skill Tests when attacking the wearer. Additionally, when stationary the holo-suit user gains +30 bonus to any Concealment Tests.
+**††Personal Holo-field:** These exotic devices break up the image of the wearer as he moves, making him difficult to target with any accuracy. Enemies suffer a –20 to all Weapon Skill and Ballistic Skill Tests when attacking the wearer. Additionally, when stationary the holo-suit user gains +30 bonus to any [Concealment](../skills/concealment-skill.md) Tests.
 
 _Source: RT The Koronus Bestiary, p. 53_
 

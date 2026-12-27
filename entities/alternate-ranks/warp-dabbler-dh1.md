@@ -3,7 +3,7 @@ title: "Warp Dabbler (DH1)"
 slug: warp-dabbler-dh1
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh1]
 tags: [alternate-rank, line-dh1]
 sources:
@@ -35,19 +35,19 @@ It is better that a thousand innocents suffer death than a single guilty man be 
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Ciphers (Occult) | 100 | Skill | — |
-| Forbidden Lore (Warp) | 100 | Skill | — |
-| Forbidden Lore (Warp) +10 | 200 | Skill | Forbidden Lore (Warp) |
-| Forbidden Lore (Daemonology) | 100 | Skill | — |
-| Forbidden Lore (Daemonology) +10 | 200 | Skill | Forbidden Lore |
-| Invocation | 100 | Skill | — |
-| Invocation +10 | 100 | Skill | Invocation |
-| Scholastic Lore (Occult) | 100 | Skill | — |
-| Scholastic Lore (Occult) +10 | 200 | Skill | Forbidden Lore (Occult) |
+| [Ciphers](../skills/ciphers-skill.md) (Occult) | 100 | Skill | — |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Warp) | 100 | Skill | — |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Warp) +10 | 200 | Skill | Forbidden Lore (Warp) |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Daemonology) | 100 | Skill | — |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Daemonology) +10 | 200 | Skill | Forbidden Lore |
+| [Invocation](../skills/invocation-skill.md) | 100 | Skill | — |
+| [Invocation](../skills/invocation-skill.md) +10 | 100 | Skill | Invocation |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Occult) | 100 | Skill | — |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Occult) +10 | 200 | Skill | Forbidden Lore (Occult) |
 | [Decadence](../talents/decadence.md) | 100 | Talent | T 30 |
 | [Minor Arcana](../talents/minor-arcana.md) | 200 | Talent | Sorcerer |
 | [Minor Arcana](../talents/minor-arcana.md) | 200 | Talent | Sorcerer |
-| Psyniscience | 200 | Skill | — |
+| [Psyniscience](../skills/psyniscience-skill.md) | 200 | Skill | — |
 | [Fuelled by Flesh](../talents/fuelled-by-flesh.md) | 200 | Talent | Sorcerer |
 | [Major Arcana](../talents/major-arcana.md) | 300 | Talent | Wp 45, Sorcerer |
 | [Dark Soul](../talents/dark-soul.md) | 400 | Talent | — |

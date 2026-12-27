@@ -3,7 +3,7 @@ title: "Ambull"
 slug: ambull
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dh1]
 tags: [creature, beasts-and-monsters, line-dh1]
 sources:
@@ -25,7 +25,7 @@ sources:
 
 **Wounds:** 22
 
-**Skills:** Awareness (Per), Climb (S)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Climb](../skills/climb-skill.md) (S)
 
 **Talents:** [Bestial](../traits/bestial.md), [Burrower](../traits/burrower.md), [Dark Sight](../traits/dark-sight.md), [Fear](../traits/fear.md) 1 (Disturbing), [Hardy](../talents/hardy.md), [Improved Natural Weapons](../traits/improved-natural-weapons.md), [Natural Armour](../traits/natural-armour.md) (All 8), [Natural Weapons](../traits/natural-weapons.md) (Claws and Mandibles), [Size](../traits/size.md) (Hulking), [Sturdy](../traits/sturdy.md), [Swift Attack](../talents/swift-attack.md), [Unnatural Strength](../traits/unnatural-characteristic.md) (×2)
 

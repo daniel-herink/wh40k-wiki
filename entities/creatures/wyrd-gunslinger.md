@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 4
 
-**Skills:** Acrobatics (Ag), Awareness (Per) +10, Barter (Fel), Charm (Fel), Common Lore (Koronus Expanse, War) (Int), Contortionist (Ag), Deceive (Fel) +10, Dodge (Ag), Psyniscience (Per), Scrutiny (Per), Speak Language (Low Gothic), Survival (Int), Tech-Use (Int)
+**Skills:** [Acrobatics](../skills/acrobatics-skill.md) (Ag), [Awareness](../skills/awareness-skill.md) (Per) +10, [Barter](../skills/barter-skill.md) (Fel), [Charm](../skills/charm-skill.md) (Fel), [Common Lore](../skills/common-lore-skill.md) (Koronus Expanse, War) (Int), [Contortionist](../skills/contortionist-skill.md) (Ag), [Deceive](../skills/deceive-skill.md) (Fel) +10, [Dodge](../skills/dodge-skill.md) (Ag), [Psyniscience](../skills/psyniscience-skill.md) (Per), [Scrutiny](../skills/scrutiny-skill.md) (Per), [Speak Language](../skills/speak-language-skill.md) (Low Gothic), [Survival](../skills/survival-skill.md) (Int), [Tech-Use](../skills/tech-use-skill.md) (Int)
 
 **Talents:** [Ambidextrous](../talents/ambidextrous.md), [Basic Weapon Training](../talents/basic-weapon-training.md) (Universal), [Blind Fighting](../talents/blind-fighting.md), [Catfall](../talents/catfall.md), Combat
 

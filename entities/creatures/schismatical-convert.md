@@ -26,7 +26,7 @@ sources:
 
 **Wounds:** 12 (Tech-priest) / 12 (Schismatical)
 
-**Skills:** Awareness (Per), Tech-Use (Int) +30
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Tech-Use](../skills/tech-use-skill.md) (Int) +30
 
 **Talents:** [Electrical Succour](../talents/electrical-succour.md), [Energy Cache](../talents/energy-cache.md), [Luminen Charge](../talents/luminen-charge.md)
 
@@ -47,7 +47,7 @@ _Includes Strength Bonus._
 
 ### Special rules
 
-**Machine Contagion:** With a Difficult (–10) Willpower Test, the schismatical can convert any machine spirit linked to a cogitator designed to listen to data broadcasts. It may also attempt to convert machine spirits through a dataline cable. Conversion takes 1d10 Rounds to complete, after which the machine spirit is an independent schismatical echo, capable of creating further converts itself. Machines that are not governed by a cogitator (such as doors, weapons, or vox–casters) instead fall under the Schismatical’s control; the schismatical may control one machine per degree of success for one round, provided that the target machine is within 10 metres of the schismatical. It is left to the GM’s discretion to decide whether or not a given piece of technology is cogitator–operated. Against a character with cybernetic implants, Schismaticals engage in an opposed Willpower Test with any target they can reach through data broadcast or dataline cable. The Schismatical continues these tests until it has achieved four degrees of success, at which time the Schismatical is in complete control of the character’s cybernetic implants. A character can banish a Schismatical with the aid of the correct data-cants, incense, and a successful Hard (-20) Tech-Use Test.
+**Machine Contagion:** With a Difficult (–10) Willpower Test, the schismatical can convert any machine spirit linked to a cogitator designed to listen to data broadcasts. It may also attempt to convert machine spirits through a dataline cable. Conversion takes 1d10 Rounds to complete, after which the machine spirit is an independent schismatical echo, capable of creating further converts itself. Machines that are not governed by a cogitator (such as doors, weapons, or vox–casters) instead fall under the Schismatical’s control; the schismatical may control one machine per degree of success for one round, provided that the target machine is within 10 metres of the schismatical. It is left to the GM’s discretion to decide whether or not a given piece of technology is cogitator–operated. Against a character with cybernetic implants, Schismaticals engage in an opposed Willpower Test with any target they can reach through data broadcast or dataline cable. The Schismatical continues these tests until it has achieved four degrees of success, at which time the Schismatical is in complete control of the character’s cybernetic implants. A character can banish a Schismatical with the aid of the correct data-cants, incense, and a successful Hard (-20) [Tech-Use](../skills/tech-use-skill.md) Test.
 
 **Irrelevant Flesh:** Damage done to fleshy locations counts only to the Tech-priest victim’s wound total. Damage done to augmetic locations counts against both the Tech-priest and schismatical wound total. Even after the schismatical is too damaged to move and attack, its echoes remain: so long as potentia coils supply power, intact implants thrash about, and the micro-bead attempts to spread schismatical echos.
 

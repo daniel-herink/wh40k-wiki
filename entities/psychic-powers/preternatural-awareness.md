@@ -3,7 +3,7 @@ title: "Preternatural Awareness"
 slug: preternatural-awareness
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh1, rt, bc]
 tags: [psychic-power, divination, line-dh1, line-rt, line-bc]
 sources:
@@ -35,7 +35,7 @@ Discipline: [Divination](../psychic-disciplines/divination.md)
 
 ### Dark Heresy (1st ed.)
 
-Casting your perception from the limited vessel of your bodily senses, you gain an unnatural awareness of the world around you. Your eyes roll white within their sockets and your senses roam about you, at once glancing above, behind, before and sideways. You also gain impressions of future events, granting you uncanny accuracy in anticipating them. You gain a +20 bonus on all Awareness Tests. In addition, you add your Willpower Bonus to your Initiative count.
+Casting your perception from the limited vessel of your bodily senses, you gain an unnatural awareness of the world around you. Your eyes roll white within their sockets and your senses roam about you, at once glancing above, behind, before and sideways. You also gain impressions of future events, granting you uncanny accuracy in anticipating them. You gain a +20 bonus on all [Awareness](../skills/awareness-skill.md) Tests. In addition, you add your Willpower Bonus to your Initiative count.
 
 **Overbleed:** For every 10 points by which you exceed the power’s Threshold, you may add your Willpower bonus to your Initiative again.
 
@@ -43,7 +43,7 @@ _Source: DH1 Core Rulebook, p. 173_
 
 ### Rogue Trader
 
-While sustained, you gain a 5 x this Technique’s Psy Rating bonus to your Awareness Tests, and increase your Initiative by this Technique’s Psy Rating. Overbleed 10: You may increase your Initiative by this Technique’s Psy Rating again, or further increase the bonus to your Awareness Tests by 5 x this Technique’s Psy Rating.
+While sustained, you gain a 5 x this Technique’s Psy Rating bonus to your [Awareness](../skills/awareness-skill.md) Tests, and increase your Initiative by this Technique’s Psy Rating. Overbleed 10: You may increase your Initiative by this Technique’s Psy Rating again, or further increase the bonus to your Awareness Tests by 5 x this Technique’s Psy Rating.
 
 _Source: RT Converted Dark Heresy Psychic Powers (fan), p. 2_
 

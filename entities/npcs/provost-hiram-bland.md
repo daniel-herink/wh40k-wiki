@@ -25,7 +25,7 @@ sources:
 
 **Wounds:** 10
 
-**Skills:** Awareness (Per), Barter (Fel), Charm (Fel), Ciphers (Chancellery Court) (Int), Command (Fel), Common Lore (Administratum, Imperium) (Int) +10, Deceive (Fel), Evaluate (Int) +10, Literacy (Int), Logic (Int), Scrutiny (Per), Speak Language (High Gothic, Low Gothic) (Int), Trade (Assessor, Auctioneer, Copyist) (Int) +10
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Barter](../skills/barter-skill.md) (Fel), [Charm](../skills/charm-skill.md) (Fel), [Ciphers](../skills/ciphers-skill.md) (Chancellery Court) (Int), [Command](../skills/command-skill.md) (Fel), [Common Lore](../skills/common-lore-skill.md) (Administratum, Imperium) (Int) +10, [Deceive](../skills/deceive-skill.md) (Fel), [Evaluate](../skills/evaluate-skill.md) (Int) +10, [Literacy](../skills/literacy-skill.md) (Int), [Logic](../skills/logic-skill.md) (Int), [Scrutiny](../skills/scrutiny-skill.md) (Per), [Speak Language](../skills/speak-language-skill.md) (High Gothic, Low Gothic) (Int), [Trade](../skills/trade-skill.md) (Assessor, Auctioneer, Copyist) (Int) +10
 
 **Talents:** [Pistol Training](../talents/pistol-training.md) (Las)
 

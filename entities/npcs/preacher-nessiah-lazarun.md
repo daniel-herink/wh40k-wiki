@@ -33,7 +33,7 @@ sources:
 | Armour | 1 | 2 | 2 | 3 | 3 | 3 |
 | Total defence | 3 | 4 | 4 | 5 | 4 | 4 |
 
-**Skills:** Charm (Fel) +20, Command (Fel), Linguistics (High Gothic) (Int) +20, Scholastic Lore (Imperial Creed) +30
+**Skills:** [Charm](../skills/charm-skill.md) (Fel) +20, [Command](../skills/command-skill.md) (Fel), [Linguistics](../skills/linguistics-skill.md) (High Gothic) (Int) +20, [Scholastic Lore](../skills/scholastic-lore-skill.md) (Imperial Creed) +30
 
 **Talents:** [Halo of Command](../talents/halo-of-command.md), [Jaded](../talents/jaded.md), [Peer](../talents/peer.md) (Ecclesiarchy)
 

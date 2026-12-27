@@ -3,7 +3,7 @@ title: "Calixian Privateer (RT)"
 slug: calixian-privateer-rt
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [rt]
 tags: [alternate-rank, line-rt]
 sources:
@@ -49,20 +49,20 @@ Careers: [Rogue Trader](../careers/rogue-trader-rt.md).
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Scholastic Lore (Imperial Warrants) | 100 | Skill | — |
-| Carouse | 200 | Skill | — |
-| Ciphers (Underworld) | 200 | Skill | — |
-| Deceive | 200 | Skill | — |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Imperial Warrants) | 100 | Skill | — |
+| [Carouse](../skills/carouse-skill.md) | 200 | Skill | — |
+| [Ciphers](../skills/ciphers-skill.md) (Underworld) | 200 | Skill | — |
+| [Deceive](../skills/deceive-skill.md) | 200 | Skill | — |
 | Deceive +10 | 200 | Skil | — |
-| Forbidden Lore (Pirates) | 200 | Skill | — |
-| Forbidden Lore (Pirates) +10 | 200 | Skill | Forbidden Lore (Pirates) |
-| Gamble | 200 | Skill | — |
-| Intimidate | 200 | Skill | — |
-| Pilot (Space Craft) +10 | 200 | Skill | Pilot (Space Craft) |
-| Scholastic Lore (Judgement) | 200 | Skill | — |
-| Charm +10 | 300 | Skill | Charm |
-| Command +10 | 400 | Skill | Command |
-| Secret Tongue (Underdecks) | 300 | Skill | — |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Pirates) | 200 | Skill | — |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Pirates) +10 | 200 | Skill | Forbidden Lore (Pirates) |
+| [Gamble](../skills/gamble-skill.md) | 200 | Skill | — |
+| [Intimidate](../skills/intimidate-skill.md) | 200 | Skill | — |
+| [Pilot](../skills/pilot-skill.md) (Space Craft) +10 | 200 | Skill | Pilot (Space Craft) |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Judgement) | 200 | Skill | — |
+| [Charm](../skills/charm-skill.md) +10 | 300 | Skill | Charm |
+| [Command](../skills/command-skill.md) +10 | 400 | Skill | Command |
+| [Secret Tongue](../skills/secret-tongue-skill.md) (Underdecks) | 300 | Skill | — |
 | [Peer (Nobility)](../talents/peer.md) | 100 | Talent | Fel 30 |
 | [Peer (Underworld)](../talents/peer.md) | 100 | Talent | Fel 30 |
 | [Hatred (Rogue Trader)](../talents/hatred.md) | 200 | Talent | — |

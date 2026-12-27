@@ -3,7 +3,7 @@ title: "Colchite Servo-Master (RT)"
 slug: colchite-servo-master-rt
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [rt]
 tags: [alternate-rank, line-rt]
 sources:
@@ -33,18 +33,18 @@ Talents and traits introduced here: [Mastermind](../traits/mastermind.md).
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Awareness | 100 | Skill | — |
-| Ciphers (Underworld) | 100 | Skill | — |
-| Speak Language (Techna Lingua) | 100 | Skill | — |
-| Concealment | 200 | Skill | — |
-| Deceive | 200 | Skill | — |
-| Dodge | 200 | Skill | — |
-| Forbidden Lore (Xenos) | 200 | Skill | — |
-| Intimidate | 200 | Skill | — |
-| Shadowing | 200 | Skill | — |
+| [Awareness](../skills/awareness-skill.md) | 100 | Skill | — |
+| [Ciphers](../skills/ciphers-skill.md) (Underworld) | 100 | Skill | — |
+| [Speak Language](../skills/speak-language-skill.md) (Techna Lingua) | 100 | Skill | — |
+| [Concealment](../skills/concealment-skill.md) | 200 | Skill | — |
+| [Deceive](../skills/deceive-skill.md) | 200 | Skill | — |
+| [Dodge](../skills/dodge-skill.md) | 200 | Skill | — |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Xenos) | 200 | Skill | — |
+| [Intimidate](../skills/intimidate-skill.md) | 200 | Skill | — |
+| [Shadowing](../skills/shadowing-skill.md) | 200 | Skill | — |
 | [Binary Chatter](../talents/binary-chatter.md) | 200 | Talent | — |
 | [Sprint](../talents/sprint.md) | 200 | Talent | — |
-| Tech-Use | 300 | Skill | — |
+| [Tech-Use](../skills/tech-use-skill.md) | 300 | Skill | — |
 | [Double Team](../talents/double-team.md) | 300 | Talent | — |
 | [Hard Target](../talents/hard-target.md) | 300 | Talent | Ag 40 |
 | [Jaded](../talents/jaded.md) | 300 | Talent | WP 30 |

@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 18
 
-**Skills:** Dodge (Ag), Psyniscience (Per), Concealment (Ag) +20, Silent Move (Ag) +20
+**Skills:** [Dodge](../skills/dodge-skill.md) (Ag), [Psyniscience](../skills/psyniscience-skill.md) (Per), [Concealment](../skills/concealment-skill.md) (Ag) +20, [Silent Move](../skills/silent-move-skill.md) (Ag) +20
 
 **Talents:** [Heightened Senses](../talents/heightened-senses.md) (all), [Swift Attack](../talents/swift-attack.md), [Lightning Attack](../talents/lightning-attack.md)
 

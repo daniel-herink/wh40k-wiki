@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 6
 
-**Skills:** Awareness (Per), Dodge (Ag) +10, Stealth (Ag) +20
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Dodge](../skills/dodge-skill.md) (Ag) +10, [Stealth](../skills/stealth-skill.md) (Ag) +20
 
 **Talents:** [Fearless](../talents/fearless.md), [Preternatural Speed](../talents/preternatural-speed.md), [Swift Attack](../talents/swift-attack.md)
 

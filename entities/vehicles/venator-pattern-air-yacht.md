@@ -46,7 +46,7 @@ sources:
 
 **Open-topped:** Enemies may target the crew and passengers of the vehicle by using a Called Shot Attack Action.
 
-**Predator Auspex:** Sophisticated onboard radar, sonar, and thermal auger arrays, combined with sensitive chem-sniffers, allow a Venator’s crew to track prey with unerring accuracy over vast distances. The Predator Auspex counts as an Auspex with a range of 500 metres that also grants a +20 to Tracking Tests made to search for, track, and identify prey.
+**Predator Auspex:** Sophisticated onboard radar, sonar, and thermal auger arrays, combined with sensitive chem-sniffers, allow a Venator’s crew to track prey with unerring accuracy over vast distances. The Predator Auspex counts as an Auspex with a range of 500 metres that also grants a +20 to [Tracking](../skills/tracking-skill.md) Tests made to search for, track, and identify prey.
 
 **Life Support:** When operating in toxic or extreme environment, the exposed sections of a Venator can be sealed with thick transparent plates to protect the passengers. This feature does not negate the Venator’s vulnerability as an Open-topped vehicle.
 

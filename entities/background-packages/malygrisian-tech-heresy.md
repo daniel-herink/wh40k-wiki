@@ -3,7 +3,7 @@ title: "Malygrisian Tech Heresy"
 slug: malygrisian-tech-heresy
 type: background-package
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dh1]
 tags: [background-package, line-dh1]
 sources:
@@ -22,7 +22,7 @@ Dark Heresy [background package](background-packages.md), chosen at character cr
 
 ## Effects
 
-**Skills:** You begin play with Ciphers (Malygris Codex) (Int), Forbidden Lore (Warp) (Int), Forbidden Lore (Xenos) (Int), Scholastic Lore (Legend) (Int) and Scholastic Lore (Numerology) (Int).
+**Skills:** You begin play with [Ciphers](../skills/ciphers-skill.md) (Malygris Codex) (Int), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Warp) (Int), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Xenos) (Int), [Scholastic Lore](../skills/scholastic-lore-skill.md) (Legend) (Int) and Scholastic Lore (Numerology) (Int).
 
 **Corruption:** You start play with 1d5 Corruption Points.
 

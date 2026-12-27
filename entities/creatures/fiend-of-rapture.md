@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 18
 
-**Skills:** Ambidextrous, Dodge (Ag), Psyniscience (Per)
+**Skills:** Ambidextrous, [Dodge](../skills/dodge-skill.md) (Ag), [Psyniscience](../skills/psyniscience-skill.md) (Per)
 
 **Talents:** [Heightened Senses](../talents/heightened-senses.md) (all), [Lightning Attack](../talents/lightning-attack.md), [Swift Attack](../talents/swift-attack.md)
 

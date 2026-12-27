@@ -25,7 +25,7 @@ sources:
 
 **Wounds:** 11
 
-**Skills:** Awareness (Per) +10, Barter (Fel) +10, Charm (Fel), Ciphers (Chancellery Court, Inquisition) (Int) +10,), Common Lore (Administratum, Imperium) (Int) +10, Deceive (Fel) +20, Evaluate (Int) +10, Literacy (Int) +10, Logic (Int), Scrutiny (Per) +10, Scholastic law (Judgement) (Int), Security (Ag), Search (Per), Speak Language (High Gothic, Low Gothic) (Int), Trade (Advocate) (Int) +10
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +10, [Barter](../skills/barter-skill.md) (Fel) +10, [Charm](../skills/charm-skill.md) (Fel), [Ciphers](../skills/ciphers-skill.md) (Chancellery Court, Inquisition) (Int) +10,), [Common Lore](../skills/common-lore-skill.md) (Administratum, Imperium) (Int) +10, [Deceive](../skills/deceive-skill.md) (Fel) +20, [Evaluate](../skills/evaluate-skill.md) (Int) +10, [Literacy](../skills/literacy-skill.md) (Int) +10, [Logic](../skills/logic-skill.md) (Int), [Scrutiny](../skills/scrutiny-skill.md) (Per) +10, Scholastic law (Judgement) (Int), [Security](../skills/security-skill.md) (Ag), [Search](../skills/search-skill.md) (Per), [Speak Language](../skills/speak-language-skill.md) (High Gothic, Low Gothic) (Int), [Trade](../skills/trade-skill.md) (Advocate) (Int) +10
 
 **Talents:** [Paranoia](../talents/paranoia.md), [Pistol Training](../talents/pistol-training.md) (Las)
 

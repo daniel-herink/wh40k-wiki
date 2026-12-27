@@ -3,7 +3,7 @@ title: "Tactical Flexibility"
 slug: tactical-flexibility
 type: talent
 created: 2026-12-22
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [rt]
 tags: [talent, line-rt]
 sources:
@@ -24,7 +24,7 @@ sources:
 
 Unlike many other races that the Tau Empire has encountered, the Tau find no fault in retreating from a hopeless situation in favour of saving strength for a better occasion.
 
-Once per encounter, as a Half Action, the Explorer may make a Challenging (+0) Scholastic Lore (Tau Empire) Test. If he succeeds, he and each other Tau ally within 20 metres may immediately make a Disengage Action as a Free Action.
+Once per encounter, as a Half Action, the Explorer may make a Challenging (+0) [Scholastic Lore](../skills/scholastic-lore-skill.md) (Tau Empire) Test. If he succeeds, he and each other Tau ally within 20 metres may immediately make a Disengage Action as a Free Action.
 
 _Source: RT Tau Character Guide, p. 11_
 

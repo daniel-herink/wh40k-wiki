@@ -51,11 +51,11 @@ It is a Desperado’s business to understand the way thrones move and flow throu
 
 ### [Shady Reputation](../traits/shady-reputation.md)
 
-Many criminals draw a web of respect, fear, and awe around themselves and value their reputations almost as much as their own lives. Death can come from anywhere in the underworld— it can leap out at the most unexpected times, and those who survive have a seemingly preternatural awareness of danger. The Throne Agent gains the Rapid Reaction Talent if he did not already possess it, and may automatically succeed at any one Dodge Test (instead of rolling) once per game session. Should degrees of success be a factor, then the Desperado is considered to have rolled a 01 on this test.
+Many criminals draw a web of respect, fear, and awe around themselves and value their reputations almost as much as their own lives. Death can come from anywhere in the underworld— it can leap out at the most unexpected times, and those who survive have a seemingly preternatural awareness of danger. The Throne Agent gains the Rapid Reaction Talent if he did not already possess it, and may automatically succeed at any one [Dodge](../skills/dodge-skill.md) Test (instead of rolling) once per game session. Should degrees of success be a factor, then the Desperado is considered to have rolled a 01 on this test.
 
 ### [Master of Locks and Tricks](../traits/master-of-locks-and-tricks.md)
 
-While those that reach the heights of Desperado seldom do their own dirty work, there are still those who revel in their skill at thievery. Such men and women are never content to simply stand by and let others have all the fun; not when they still crave the challenge of swindling others and lifting their goods. Once per gaming session, the Desperado can automatically pass a Concealment, Disguise, Security, Silent Move or Sleight of Hand Test. Should degrees of success be a factor, then the Desperado is considered to have rolled a 01 on this test.
+While those that reach the heights of Desperado seldom do their own dirty work, there are still those who revel in their skill at thievery. Such men and women are never content to simply stand by and let others have all the fun; not when they still crave the challenge of swindling others and lifting their goods. Once per gaming session, the Desperado can automatically pass a [Concealment](../skills/concealment-skill.md), [Disguise](../skills/disguise-skill.md), [Security](../skills/security-skill.md), [Silent Move](../skills/silent-move-skill.md) or [Sleight of Hand](../skills/sleight-of-hand-skill.md) Test. Should degrees of success be a factor, then the Desperado is considered to have rolled a 01 on this test.
 
 _Source: DH1 Ascension, p. 59, 60_
 
@@ -81,8 +81,8 @@ Rank 9, 13,000–16,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Inquiry +20 | 500 | Skill | Inquiry +10 |
-| Intimidate +20 | 500 | Skill | Intimidate +10 |
+| [Inquiry](../skills/inquiry-skill.md) +20 | 500 | Skill | Inquiry +10 |
+| [Intimidate](../skills/intimidate-skill.md) +20 | 500 | Skill | Intimidate +10 |
 | Shadow Craft Mastery | 700 | Mastered Skill | — |
 | [Combat Master](../talents/combat-master.md) | 700 | Talent | WS 30 |
 | [Lightning Reflexes](../talents/lightning-reflexes.md) | 700 | Talent | — |
@@ -98,7 +98,7 @@ Rank 9, 13,000–16,999 xp.
 | [Peer (Government)](../talents/peer.md) | 700 | Influence Talent | Fel 30 |
 | Decadent Mastery | 500 | Mastered Skill | — |
 | [Rival (Enforcers)](../talents/rival.md) | –100 | Influence Talent | — |
-| Secret Tongue (Throne Agent) | 500 | Skill | — |
+| [Secret Tongue](../skills/secret-tongue-skill.md) (Throne Agent) | 500 | Skill | — |
 | [Sound Constitution](../talents/sound-constitution.md) | 700 | Talent | — |
 
 ### Rank 10

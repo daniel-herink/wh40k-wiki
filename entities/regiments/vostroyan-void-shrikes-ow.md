@@ -23,7 +23,7 @@ Only War [regiment](regiments.md). The rules are those of the Vostroyan 1054th V
 
 **Starting Aptitudes:** Willpower.
 
-**Starting Skills:** Common Lore (Imperial Creed, Imperial Guard, Imperium, War), Linguistics (Low Gothic), and Tech-Use.
+**Starting Skills:** [Common Lore](../skills/common-lore-skill.md) (Imperial Creed, Imperial Guard, Imperium, War), [Linguistics](../skills/linguistics-skill.md) (Low Gothic), and [Tech-Use](../skills/tech-use-skill.md).
 
 **Starting Talents:** [Nerves of Steel](../talents/nerves-of-steel.md).
 
@@ -37,7 +37,7 @@ Only War [regiment](regiments.md). The rules are those of the Vostroyan 1054th V
 
 ### Blessed Ignorance
 
-Imperial citizens know that the proper ways of living are those tried and tested by the generations that have gone before. Horror, pain, and death are the just rewards of curiosity, for those that look too deeply into the mysteries of the universe are all too likely to find malefic beings looking back at them. Their wise blindness imposes a –5 penalty on all Forbidden Lore (Int) Tests.
+Imperial citizens know that the proper ways of living are those tried and tested by the generations that have gone before. Horror, pain, and death are the just rewards of curiosity, for those that look too deeply into the mysteries of the universe are all too likely to find malefic beings looking back at them. Their wise blindness imposes a –5 penalty on all [Forbidden Lore](../skills/forbidden-lore-skill.md) (Int) Tests.
 
 ### Void Specialist
 

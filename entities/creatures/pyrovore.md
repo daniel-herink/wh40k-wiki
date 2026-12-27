@@ -25,7 +25,7 @@ sources:
 
 **Wounds:** 45
 
-**Skills:** Awareness (Per), Swim (S)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Swim](../skills/swim-skill.md) (S)
 
 **Talents:** [Cleanse and Purify](../talents/cleanse-and-purify.md), [Combat Sense](../talents/combat-sense.md), [Crushing Blow](../talents/crushing-blow.md)
 
@@ -40,7 +40,7 @@ sources:
 
 ### Special rules
 
-**Acid Blood:** The blood of a Pyrovore is a vile, caustic fluid nearly as deadly as its digestive juices. Any attacker inflicting Wounds on a Pyrovore with a melee weapon must make a Challenging (+0) Dodge Test to avoid being caught in the spray. Note that using Dodge in this manner does not require use of a Reaction. Failure inflicts 2d10 Energy damage on the attacker, ignoring Armour.
+**Acid Blood:** The blood of a Pyrovore is a vile, caustic fluid nearly as deadly as its digestive juices. Any attacker inflicting Wounds on a Pyrovore with a melee weapon must make a Challenging (+0) [Dodge](../skills/dodge-skill.md) Test to avoid being caught in the spray. Note that using Dodge in this manner does not require use of a Reaction. Failure inflicts 2d10 Energy damage on the attacker, ignoring Armour.
 
 **Flamespurt Weapon-Symbiote:** The Pyrovore’s Flamespurt weapon is, as with many Tyranid armaments, a separate creature bonded to its wielder. However, in the case of the Pyrovore, the weapon retains a greater independence and cunning than its carrier. The Flamespurt has occasionally been known to attack foes without its host so much as noticing their presence. As such, the Flamespurt may fire when the Pyrovore is Stunned or Grappled.
 

@@ -25,7 +25,7 @@ sources:
 
 **Wounds:** 8
 
-**Skills:** Awareness (Per) +10, Dodge (Ag), Trade (Vivisection) (Int) +20
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +10, [Dodge](../skills/dodge-skill.md) (Ag), [Trade](../skills/trade-skill.md) (Vivisection) (Int) +20
 
 **Talents:** [Sprint](../talents/sprint.md), [Swift Attack](../talents/swift-attack.md) (it may strike twice as an attack Action), [Fearless](../talents/fearless.md)
 

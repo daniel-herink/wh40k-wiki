@@ -38,7 +38,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Wounds:** 20
 
-**Skills:** Awareness (Per)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per)
 
 **Talents:** [Melee Weapon Training](../talents/melee-weapon-training.md) (Primitive, Unarmed)
 
@@ -89,7 +89,7 @@ _Source: DH1 Creatures Anathema, p. 17–19_
 
 **Wounds:** 20
 
-**Skills:** Awareness (Per)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per)
 
 **Talents:** None
 

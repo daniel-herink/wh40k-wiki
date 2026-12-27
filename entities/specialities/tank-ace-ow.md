@@ -37,7 +37,7 @@ These are the Advances that the Tank Ace can purchase to enhance the abilities o
 
 **Cost:** 400 xp
 
-The Tank Ace and his Comrade work together with the smooth ease of practice, one calling out incoming threats as the other moves to avoid them. As long as both the Tank Ace and his Comrade are in the same multi-passenger vehicle, the vehicle’s operator (who can be the Tank Ace) can make a Hard (–20) Operate Test in response to any incoming fire as a Free Action. If he succeeds, the incoming fire strikes the armour facing of the operator’s choice instead of the armour facing it would originally have hit.
+The Tank Ace and his Comrade work together with the smooth ease of practice, one calling out incoming threats as the other moves to avoid them. As long as both the Tank Ace and his Comrade are in the same multi-passenger vehicle, the vehicle’s operator (who can be the Tank Ace) can make a Hard (–20) [Operate](../skills/operate-skill.md) Test in response to any incoming fire as a Free Action. If he succeeds, the incoming fire strikes the armour facing of the operator’s choice instead of the armour facing it would originally have hit.
 
 ### Line Up the Shot
 
@@ -45,7 +45,7 @@ The Tank Ace and his Comrade work together with the smooth ease of practice, one
 
 **Cost:** 400 xp
 
-The Tank Ace and his Comrade bark updates back and forth, giving the driver key information to help him bring the vehicle into the perfect position for a gutting salvo against a single target. The Tank Ace chooses a single target, and as a Free Action, the driver (who can be the Tank Ace) makes a Challenging (+0) Operate Test. If the vehicle has undertaken any Movement Action other than Tactical Manoeuvring during this Round, this Test is Very Hard (–30) instead. If the driver succeeds on his Test, the vehicle’s weapons gain a +2 bonus to their Penetration for every Degree of Success the driver scored on his Operate Test when firing on the chosen target. This bonus persists until either vehicle moves. Both the Tank Ace and his Comrade must be within the vehicle to enact this Order.
+The Tank Ace and his Comrade bark updates back and forth, giving the driver key information to help him bring the vehicle into the perfect position for a gutting salvo against a single target. The Tank Ace chooses a single target, and as a Free Action, the driver (who can be the Tank Ace) makes a Challenging (+0) [Operate](../skills/operate-skill.md) Test. If the vehicle has undertaken any Movement Action other than Tactical Manoeuvring during this Round, this Test is Very Hard (–30) instead. If the driver succeeds on his Test, the vehicle’s weapons gain a +2 bonus to their Penetration for every Degree of Success the driver scored on his Operate Test when firing on the chosen target. This bonus persists until either vehicle moves. Both the Tank Ace and his Comrade must be within the vehicle to enact this Order.
 
 _Source: OW Hammer of the Emperor, p. 87–90_
 

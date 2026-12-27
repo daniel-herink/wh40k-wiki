@@ -3,7 +3,7 @@ title: "Scourge Solarite (RT)"
 slug: scourge-solarite-rt
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt]
 tags: [alternate-rank, line-rt, fan-made]
 authority: fan
@@ -33,15 +33,15 @@ Talents and traits introduced here: [Scourge Augmentation](../talents/scourge-au
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Inquiry | 200 | Skill | — |
-| Inquiry +10 | 200 | Skill | Inquiry |
-| Inquiry +20 | 200 | Skill | Inquiry +10 |
-| Security | 200 | Skill | — |
-| Security +10 | 200 | Skill | Security |
-| Security +20 | 200 | Skill | Security +10 |
-| Scrutiny | 200 | Skill | — |
-| Scrutiny +10 | 200 | Skill | Scrutiny |
-| Command | 200 | Skill | — |
+| [Inquiry](../skills/inquiry-skill.md) | 200 | Skill | — |
+| [Inquiry](../skills/inquiry-skill.md) +10 | 200 | Skill | Inquiry |
+| [Inquiry](../skills/inquiry-skill.md) +20 | 200 | Skill | Inquiry +10 |
+| [Security](../skills/security-skill.md) | 200 | Skill | — |
+| [Security](../skills/security-skill.md) +10 | 200 | Skill | Security |
+| [Security](../skills/security-skill.md) +20 | 200 | Skill | Security +10 |
+| [Scrutiny](../skills/scrutiny-skill.md) | 200 | Skill | — |
+| [Scrutiny](../skills/scrutiny-skill.md) +10 | 200 | Skill | Scrutiny |
+| [Command](../skills/command-skill.md) | 200 | Skill | — |
 | [Talented (Acrobatics)](../talents/talented.md) | 200 | Talent | — |
 | [Assassin Strike](../talents/assassin-strike.md) | 500 | Talent | Ag 40, Acrobatics |
 | [Cruelty](../talents/cruelty.md) | 500 | Talent | Pity the Weak, WS40 |

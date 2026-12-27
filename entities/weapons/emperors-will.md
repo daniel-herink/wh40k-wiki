@@ -21,6 +21,6 @@ class: ["Pistol"]
 
 ## Description
 
-Mostly seen in the hands of Commissars across the Spinward Front, this unusual pattern of heavy laspistol has a fearful reputation not amongst the enemies of the Imperium, but within the Imperial Guard itself. Made for the type of Commissar who prefers precision to destruction, simply brandishing an Emperor’s Will pistol is often enough to keep wayward and cowardly infantry in line. An Emperor’s Will laspistol grants the wielder an additional Degree of Success on any successful Intimidate Test.
+Mostly seen in the hands of Commissars across the Spinward Front, this unusual pattern of heavy laspistol has a fearful reputation not amongst the enemies of the Imperium, but within the Imperial Guard itself. Made for the type of Commissar who prefers precision to destruction, simply brandishing an Emperor’s Will pistol is often enough to keep wayward and cowardly infantry in line. An Emperor’s Will laspistol grants the wielder an additional Degree of Success on any successful [Intimidate](../skills/intimidate-skill.md) Test.
 
 _Source: OW Shield of Humanity, p. 127 (described under ““Emperor’s Will” Officer’s Laspistol”)_

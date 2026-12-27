@@ -31,7 +31,7 @@ sources:
 
 **Total TB:** 8
 
-**Skills:** Acrobatics (Ag) +20, Athletics (S) +20, Awareness (Per) +20, Common Lore (Tech, War) (Int), Dodge (Ag) +20, Forbidden Lore (Adeptus Mechanicus, the Warp) (Int), Interrogation (WP), Logic (Int), Linguistics (Techna-lingua) (Int), Navigation (Surface) (Int), Operate (Aeronautica) (Ag), Parry (WS), Scrutiny (Per), Security (Int) +10, Stealth (Ag) +20, Survival (Per) +10, Tech-Use (Int) +20
+**Skills:** [Acrobatics](../skills/acrobatics-skill.md) (Ag) +20, [Athletics](../skills/athletics-skill.md) (S) +20, [Awareness](../skills/awareness-skill.md) (Per) +20, [Common Lore](../skills/common-lore-skill.md) (Tech, War) (Int), [Dodge](../skills/dodge-skill.md) (Ag) +20, [Forbidden Lore](../skills/forbidden-lore-skill.md) (Adeptus Mechanicus, the Warp) (Int), [Interrogation](../skills/interrogation-skill.md) (WP), [Logic](../skills/logic-skill.md) (Int), [Linguistics](../skills/linguistics-skill.md) (Techna-lingua) (Int), [Navigation](../skills/navigation-skill.md) (Surface) (Int), [Operate](../skills/operate-skill.md) (Aeronautica) (Ag), [Parry](../skills/parry-skill.md) (WS), [Scrutiny](../skills/scrutiny-skill.md) (Per), [Security](../skills/security-skill.md) (Int) +10, [Stealth](../skills/stealth-skill.md) (Ag) +20, [Survival](../skills/survival-skill.md) (Per) +10, [Tech-Use](../skills/tech-use-skill.md) (Int) +20
 
 **Talents:** [Ambidextrous](../talents/ambidextrous.md), [Assassin Strike](../talents/assassin-strike.md), [Blade Dancer](../talents/blade-dancer.md), [Cold Hearted](../talents/cold-hearted.md), [Combat Master](../talents/combat-master.md), [Deadeye Shot](../talents/deadeye-shot.md), [Disturbing Voice](../talents/disturbing-voice.md), [Hard Target](../talents/hard-target.md), [Leap Up](../talents/leap-up.md), [Lightning Attack](../talents/lightning-attack.md), [Lightning Reflexes](../talents/lightning-reflexes.md), [Rapid Reaction](../talents/rapid-reaction.md), [Step Aside](../talents/step-aside.md), [Swift Attack](../talents/swift-attack.md), [Total Recall](../talents/total-recall.md), [Two-Weapon Wielder](../talents/two-weapon-wielder.md) (Melee), [Whirlwind of Death](../talents/whirlwind-of-death.md)
 
@@ -53,7 +53,7 @@ sources:
 
 ### Special rules
 
-**Quantum Field:** The quantum field makes the Tech-Assassin difficult to locate or target for ranged fire. The Tech-Assassin gains a +20 bonus to all Stealth Tests and may make a Stealth Test even whilst being directly observed. In addition, all ranged attacks against the Tech-assassin suffer a -20 penalty.
+**Quantum Field:** The quantum field makes the Tech-Assassin difficult to locate or target for ranged fire. The Tech-Assassin gains a +20 bonus to all [Stealth](../skills/stealth-skill.md) Tests and may make a Stealth Test even whilst being directly observed. In addition, all ranged attacks against the Tech-assassin suffer a -20 penalty.
 
 _Source: BC Core Rulebook, p. 363_
 

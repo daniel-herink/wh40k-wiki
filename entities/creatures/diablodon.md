@@ -37,7 +37,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Wounds:** 75
 
-**Skills:** Awareness (Per)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per)
 
 **Talents:** [Combat Master](../talents/combat-master.md), [Fearless](../talents/fearless.md), [Heightened Senses](../talents/heightened-senses.md) (Smell)
 
@@ -90,7 +90,7 @@ _Source: DW Mark of the Xenos, p. 70–71_
 
 **Wounds:** 75
 
-**Skills:** Awareness (Per)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per)
 
 **Talents:** [Combat Master](../talents/combat-master.md), [Fearless](../talents/fearless.md), [Heightened Senses](../talents/heightened-senses.md) (Smell)
 

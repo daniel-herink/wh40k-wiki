@@ -25,7 +25,7 @@ sources:
 
 **Wounds:** 15
 
-**Skills:** Acrobatics (Ag), Awareness (Per) +20, Climb (S), Concealment (Ag) +10, Deceive (Fel), Dodge (Ag) +10, Forbidden Lore (The Black Library, Xenos, The Warp, The Webway, Psykers) (Int), Inquiry (Fel), Psyniscience (Per) +20, Scrutiny (Per), Search (Per), Silent Move (Ag), Speak Language (Eldar, Low Gothic) (Int), Survival (Int)
+**Skills:** [Acrobatics](../skills/acrobatics-skill.md) (Ag), [Awareness](../skills/awareness-skill.md) (Per) +20, [Climb](../skills/climb-skill.md) (S), [Concealment](../skills/concealment-skill.md) (Ag) +10, [Deceive](../skills/deceive-skill.md) (Fel), [Dodge](../skills/dodge-skill.md) (Ag) +10, [Forbidden Lore](../skills/forbidden-lore-skill.md) (The Black Library, Xenos, The Warp, The Webway, Psykers) (Int), [Inquiry](../skills/inquiry-skill.md) (Fel), [Psyniscience](../skills/psyniscience-skill.md) (Per) +20, [Scrutiny](../skills/scrutiny-skill.md) (Per), [Search](../skills/search-skill.md) (Per), [Silent Move](../skills/silent-move-skill.md) (Ag), [Speak Language](../skills/speak-language-skill.md) (Eldar, Low Gothic) (Int), [Survival](../skills/survival-skill.md) (Int)
 
 **Talents:** [Basic Weapon Training](../talents/basic-weapon-training.md) (Universal), [Blademaster](../talents/blademaster.md), [Exotic Weapon Training](../talents/exotic-weapon-training.md) (Shuriken Pistol, Witchblade), [Improved Warp Sense](../talents/improved-warp-sense.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Universal), [Pistol Weapon Training](../talents/pistol-weapon-training.md) (Universal), [Psy Rating](../talents/psy-rating.md) (6)
 

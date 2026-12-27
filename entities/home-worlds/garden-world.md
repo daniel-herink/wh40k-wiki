@@ -86,6 +86,6 @@ Each uses the rules above for its game line, with the changes given here.
 
 #### The Perfect Host
 
-A character from Forraliss scores an extra degree of success on successful Charm and Deceive tests.
+A character from Forraliss scores an extra degree of success on successful [Charm](../skills/charm-skill.md) and [Deceive](../skills/deceive-skill.md) tests.
 
 _Source: DH2 Enemies Without, p. 78_

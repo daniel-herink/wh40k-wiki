@@ -1718,7 +1718,7 @@ _Source: BC Tome of Excess, p. 40_
 
 ### Description
 
-Scourge Shells have many names across the Screaming Vortex—Tox Slugs, V-Rounds, and so on—but all variants retain similar methods of construction and use. Scourge Shells are hollow, allowing their users to fill them with various toxic concoctions. Shotguns using Scourge Shells lose the [Scatter](../qualities/scatter-quality.md) Quality, but increase their Penetration by 2 and gain the [Razor Sharp](../qualities/razor-sharp-quality.md) Quality. Additionally, a Heretic may load a clip of Scourge Shells with any Disease or toxin he has on hand as a Full Action by making a Routine (+20) Medicae Test (using the Chem-Use Special Use of the Skill). If he succeeds, any character who suffers Damage from the Scourge Shell also suffers any effects of the Disease or poison planted in it.
+Scourge Shells have many names across the Screaming Vortex—Tox Slugs, V-Rounds, and so on—but all variants retain similar methods of construction and use. Scourge Shells are hollow, allowing their users to fill them with various toxic concoctions. Shotguns using Scourge Shells lose the [Scatter](../qualities/scatter-quality.md) Quality, but increase their Penetration by 2 and gain the [Razor Sharp](../qualities/razor-sharp-quality.md) Quality. Additionally, a Heretic may load a clip of Scourge Shells with any Disease or toxin he has on hand as a Full Action by making a Routine (+20) [Medicae](../skills/medicae-skill.md) Test (using the Chem-Use Special Use of the Skill). If he succeeds, any character who suffers Damage from the Scourge Shell also suffers any effects of the Disease or poison planted in it.
 
 _Source: BC Tome of Decay, p. 45_
 
@@ -1935,7 +1935,7 @@ _No description in source._
 
 ### Description
 
-Stalker rounds were designed for sniping use in Stalker-pattern boltguns, and that is still where they achieve maximum efficacy. However, they may be used in other bolt weapons to reduce their report. A stalker round’s core is replaced with gas propellant and the mass-reactive explosive replaced with solid mercury. Effects: Awareness Tests to hear shots made with stalker rounds suffer an additional –30 penalty and can only be attempted at half the normal distance. Reduce the weapon’s Damage by 2. When used in a Stalker-pattern Boltgun, this damage penalty does not apply. Additionally in such a weapon, no Tests to detect the shot are possible (however, depending on the situation, the appropriate Opposed Skill Test may be required for the firer himself to remain hidden). Used With: All bolt weapons.
+Stalker rounds were designed for sniping use in Stalker-pattern boltguns, and that is still where they achieve maximum efficacy. However, they may be used in other bolt weapons to reduce their report. A stalker round’s core is replaced with gas propellant and the mass-reactive explosive replaced with solid mercury. Effects: [Awareness](../skills/awareness-skill.md) Tests to hear shots made with stalker rounds suffer an additional –30 penalty and can only be attempted at half the normal distance. Reduce the weapon’s Damage by 2. When used in a Stalker-pattern Boltgun, this damage penalty does not apply. Additionally in such a weapon, no Tests to detect the shot are possible (however, depending on the situation, the appropriate Opposed Skill Test may be required for the firer himself to remain hidden). Used With: All bolt weapons.
 
 _Source: DW Core Rulebook, p. 161_
 

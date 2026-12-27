@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 21
 
-**Skills:** Awareness (Per), Pilot (Exo-armour) +10, Tech-Use (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Pilot](../skills/pilot-skill.md) (Exo-armour) +10, [Tech-Use](../skills/tech-use-skill.md) (Int)
 
 **Talents:** [Chem Geld](../talents/chem-geld.md), [Fearless](../talents/fearless.md), [Heavy Weapon Training](../talents/heavy-weapon-training.md) (Melta), [Melee Weapon Training](../talents/melee-weapon-training.md) (Power)
 

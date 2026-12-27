@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 10
 
-**Skills:** Awareness (Per), Climb (S), Common Lore (Imperium) (Int), Concealment (Ag), Dodge (Ag), Drive (Land, Walker) (Ag), Search (Per), Silent Move (Ag)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Climb](../skills/climb-skill.md) (S), [Common Lore](../skills/common-lore-skill.md) (Imperium) (Int), [Concealment](../skills/concealment-skill.md) (Ag), [Dodge](../skills/dodge-skill.md) (Ag), [Drive](../skills/drive-skill.md) (Land, Walker) (Ag), [Search](../skills/search-skill.md) (Per), [Silent Move](../skills/silent-move-skill.md) (Ag)
 
 **Talents:** [Basic Weapon Training](../talents/basic-weapon-training.md) (Flame, Universal), [Heavy Weapon Training](../talents/heavy-weapon-training.md) (Bolt, Las, Launcher, or SP), [Melee Weapon Training](../talents/melee-weapon-training.md) (Primitive), [Nerves of Steel](../talents/nerves-of-steel.md), [Pistol Training](../talents/pistol-training.md) (Universal)
 

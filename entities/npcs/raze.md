@@ -25,7 +25,7 @@ sources:
 
 **Wounds:** 13
 
-**Skills:** Awareness (Per), Common Knowledge (Imperium) (Int), Deceive (Fel), Dodge (Ag), Invocation (WP) +10, Psyniscience (Per), Scrutiny (Per), Speak Language (Low Gothic) (Int), Survival (Int), Silent Move (Ag), Concealment (Ag)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Common Knowledge](../skills/common-lore-skill.md) (Imperium) (Int), [Deceive](../skills/deceive-skill.md) (Fel), [Dodge](../skills/dodge-skill.md) (Ag), [Invocation](../skills/invocation-skill.md) (WP) +10, [Psyniscience](../skills/psyniscience-skill.md) (Per), [Scrutiny](../skills/scrutiny-skill.md) (Per), [Speak Language](../skills/speak-language-skill.md) (Low Gothic) (Int), [Survival](../skills/survival-skill.md) (Int), [Silent Move](../skills/silent-move-skill.md) (Ag), [Concealment](../skills/concealment-skill.md) (Ag)
 
 **Talents:** [Melee Weapon Training](../talents/melee-weapon-training.md) (Primitive), [Pistol Training](../talents/pistol-training.md) (Las, SP), [Psy Rating](../talents/psy-rating.md) 3
 

@@ -25,7 +25,7 @@ sources:
 
 **Wounds:** 10
 
-**Skills:** Awareness (Per), Common Lore (Machine Cult) (Int) +10, Climb (S), Dodge (Ag), Secret Tongue (Uziel Cant) (Int), Speak Language (Low Gothic) (Int), Tracking (Int), Wrangling (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Common Lore](../skills/common-lore-skill.md) (Machine Cult) (Int) +10, [Climb](../skills/climb-skill.md) (S), [Dodge](../skills/dodge-skill.md) (Ag), [Secret Tongue](../skills/secret-tongue-skill.md) (Uziel Cant) (Int), [Speak Language](../skills/speak-language-skill.md) (Low Gothic) (Int), [Tracking](../skills/tracking-skill.md) (Int), [Wrangling](../skills/wrangling-skill.md) (Int)
 
 **Talents:** [Chem Geld](../talents/chem-geld.md), [Double Team](../talents/double-team.md)
 

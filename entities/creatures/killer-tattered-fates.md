@@ -27,7 +27,7 @@ sources:
 
 **Wounds:** 10
 
-**Skills:** Awareness (Per), Carouse (T), Common Lore (Imperium) (Int), Intimidate (S), Speak Language (Low Gothic) (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Carouse](../skills/carouse-skill.md) (T), [Common Lore](../skills/common-lore-skill.md) (Imperium) (Int), [Intimidate](../skills/intimidate-skill.md) (S), [Speak Language](../skills/speak-language-skill.md) (Low Gothic) (Int)
 
 **Talents:** [Melee Weapon Training](../talents/melee-weapon-training.md) (Primitive), [Pistol Weapon Training](../talents/pistol-weapon-training.md) (Las, SP)
 
@@ -59,7 +59,7 @@ Sadistic butchers who put their knowledge of anatomy and alchemistry to vile use
 
 **Characteristics:** +10 to Toughness, –5 to Agility and Fellowship.
 
-**Skills:** As Killer, plus Chem-Use (Int) +10, Common Lore (Tech) (Int), Craft (Dissection) (Int) +10, Interrogation (WP), and Medicae (Int).
+**Skills:** As Killer, plus [Chem-Use](../skills/chem-use-skill.md) (Int) +10, [Common Lore](../skills/common-lore-skill.md) (Tech) (Int), Craft (Dissection) (Int) +10, [Interrogation](../skills/interrogation-skill.md) (WP), and [Medicae](../skills/medicae-skill.md) (Int).
 
 **Talents:** As Killer.
 
@@ -75,7 +75,7 @@ Manse guards are ubiquitous in Xicarph, protecting the sprawling manses and hold
 
 **Characteristics:** +5 to Ballistic Skill,Weapon Skill, and Willpower.
 
-**Skills:** As Killer, plus Awareness (Per) +10, Literacy (Int), Search (Per) +10.
+**Skills:** As Killer, plus [Awareness](../skills/awareness-skill.md) (Per) +10, [Literacy](../skills/literacy-skill.md) (Int), [Search](../skills/search-skill.md) (Per) +10.
 
 **Talents:** As Killer, plus Basic Weapon Training (SP) and Take Down.
 
@@ -89,7 +89,7 @@ Manse guards are ubiquitous in Xicarph, protecting the sprawling manses and hold
 
 Even on a world like Quaddis, there are scum who arrive like rats on cargo ships or flee service of the great and powerful. Cowardly, such thugs prey on what weak pickings they can find. While armed only with crude weapons, they can prove dangerous in large numbers. Characteristics: –10 to Willpower.
 
-**Skills:** As Killer, plus Common Lore (Underworld).
+**Skills:** As Killer, plus [Common Lore](../skills/common-lore-skill.md) (Underworld).
 
 **Talents:** As Killer, plus Street Fighting.
 
@@ -137,7 +137,7 @@ Redjacks are red-handed killers who indulge their desires for spilt blood and pa
 
 **Characteristics:** +10 to Weapon Skill and to Agility.
 
-**Skills:** As Killer, plus Dodge (Ag) and Literacy (Int).
+**Skills:** As Killer, plus [Dodge](../skills/dodge-skill.md) (Ag) and [Literacy](../skills/literacy-skill.md) (Int).
 
 **Talents:** As Killer, plus Fearless.
 
@@ -153,7 +153,7 @@ The slavers of the Red Cages are sadistic, muscled brutes who feed the beasts, k
 
 **Characteristics:** +5 to Strength and Toughness, –5 to Willpower and Fellowship.
 
-**Skills:** As Killer, plus Tracking (Int) and Wrangling (Int).
+**Skills:** As Killer, plus [Tracking](../skills/tracking-skill.md) (Int) and [Wrangling](../skills/wrangling-skill.md) (Int).
 
 **Talents:** As Killer, plus Basic Weapon Training (SP) and Iron Jaw.
 

@@ -26,7 +26,7 @@ sources:
 
 **Wounds:** 35
 
-**Skills:** Awareness (Per) +10, Chem-Use (Int) +20, Common Lore (Adeptus Astartes, Adeptus Mechanicus, Deathwatch, Tech) (Int) +20, Dodge (Ag), Forbidden Lore (Adeptus Astartes, Adeptus Mechanicus, Archeotech, Mutants, Tech) (Int) +20, Logic (Int)+20, Scholastic Lore (Chymistry, Heraldry, Legend) (Int) +10, Tech-Use (Int) +20
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +10, [Chem-Use](../skills/chem-use-skill.md) (Int) +20, [Common Lore](../skills/common-lore-skill.md) (Adeptus Astartes, Adeptus Mechanicus, Deathwatch, Tech) (Int) +20, [Dodge](../skills/dodge-skill.md) (Ag), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Adeptus Astartes, Adeptus Mechanicus, Archeotech, Mutants, Tech) (Int) +20, [Logic](../skills/logic-skill.md) (Int)+20, [Scholastic Lore](../skills/scholastic-lore-skill.md) (Chymistry, Heraldry, Legend) (Int) +10, [Tech-Use](../skills/tech-use-skill.md) (Int) +20
 
 **Talents:** [Arms Master](../talents/arms-master.md), [Bulging Biceps](../talents/bulging-biceps.md), [Combat Master](../talents/combat-master.md), [Ferric Lure](../talents/ferric-lure.md), [The Flesh is Weak](../talents/the-flesh-is-weak.md) (3)
 

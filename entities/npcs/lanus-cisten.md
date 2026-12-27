@@ -26,7 +26,7 @@ sources:
 
 **Wounds:** 11
 
-**Skills:** Awareness (Per), Charm (Fel), Common Lore (Administratum, Imperium, Tech, War) (Int) +10, Evaluate (Int), Forbidden Lore (Cults, Heresy, Xenos) (Int), Literacy (Int) +10, Medicae (Int), Navigation (Stellar) (Int), Pilot (Civilian Craft) (Ag), Speak Language (High Gothic, Low Gothic) (Int), Scholastic Lore (Archaic, Cryptology, Heraldry, Legend, Philosophy) (Int) +10, Trade (Archivist, Author, Copyist) (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Charm](../skills/charm-skill.md) (Fel), [Common Lore](../skills/common-lore-skill.md) (Administratum, Imperium, Tech, War) (Int) +10, [Evaluate](../skills/evaluate-skill.md) (Int), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Cults, Heresy, Xenos) (Int), [Literacy](../skills/literacy-skill.md) (Int) +10, [Medicae](../skills/medicae-skill.md) (Int), [Navigation](../skills/navigation-skill.md) (Stellar) (Int), [Pilot](../skills/pilot-skill.md) (Civilian Craft) (Ag), [Speak Language](../skills/speak-language-skill.md) (High Gothic, Low Gothic) (Int), [Scholastic Lore](../skills/scholastic-lore-skill.md) (Archaic, Cryptology, Heraldry, Legend, Philosophy) (Int) +10, [Trade](../skills/trade-skill.md) (Archivist, Author, Copyist) (Int)
 
 **Talents:** [Foresight](../talents/foresight.md), [Peer](../talents/peer.md) (Academic, Government), [Pistol Training](../talents/pistol-training.md) (SP)
 

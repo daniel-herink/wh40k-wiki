@@ -29,7 +29,7 @@ sources:
 
 **Total TB:** 4
 
-**Skills:** Concealment (Ag), Dodge (Ag), Search (Int), Shadowing (Ag), Speak Language (Ork) (Int), Silent Move (Ag), Tracking (Int)
+**Skills:** [Concealment](../skills/concealment-skill.md) (Ag), [Dodge](../skills/dodge-skill.md) (Ag), [Search](../skills/search-skill.md) (Int), [Shadowing](../skills/shadowing-skill.md) (Ag), [Speak Language](../skills/speak-language-skill.md) (Ork) (Int), [Silent Move](../skills/silent-move-skill.md) (Ag), [Tracking](../skills/tracking-skill.md) (Int)
 
 **Talents:** [Basic Weapon Training](../talents/basic-weapon-training.md) (Primitive), [Heightened Senses](../talents/heightened-senses.md) (Hearing), [Melee Weapon Training](../talents/melee-weapon-training.md) (Primitive)
 

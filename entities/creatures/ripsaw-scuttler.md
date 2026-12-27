@@ -25,7 +25,7 @@ sources:
 
 **Wounds:** 13
 
-**Skills:** Awareness (Per), Climb (S) +20, Concealment (Ag) +10, Dodge (Ag) +10, Silent Move (Ag) +10
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Climb](../skills/climb-skill.md) (S) +20, [Concealment](../skills/concealment-skill.md) (Ag) +10, [Dodge](../skills/dodge-skill.md) (Ag) +10, [Silent Move](../skills/silent-move-skill.md) (Ag) +10
 
 **Talents:** [Catfall](../talents/catfall.md), [Furious Assault](../talents/furious-assault.md), [Hard Target](../talents/hard-target.md), [Heightened Senses](../talents/heightened-senses.md) (Vision), [Swift Attack](../talents/swift-attack.md)
 

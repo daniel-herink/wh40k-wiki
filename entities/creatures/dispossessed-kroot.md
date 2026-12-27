@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 4
 
-**Skills:** Acrobatics (Ag), Awareness (Per), Barter (Fel), Climb (S) +10, Concealment (Ag) +20, Dodge (Ag) +10, Silent Move (Ag) +20, Speak Language (Low Gothic, Kroot) (Int), Tracking (Int) +20, Survival (Int) +20
+**Skills:** [Acrobatics](../skills/acrobatics-skill.md) (Ag), [Awareness](../skills/awareness-skill.md) (Per), [Barter](../skills/barter-skill.md) (Fel), [Climb](../skills/climb-skill.md) (S) +10, [Concealment](../skills/concealment-skill.md) (Ag) +20, [Dodge](../skills/dodge-skill.md) (Ag) +10, [Silent Move](../skills/silent-move-skill.md) (Ag) +20, [Speak Language](../skills/speak-language-skill.md) (Low Gothic, Kroot) (Int), [Tracking](../skills/tracking-skill.md) (Int) +20, [Survival](../skills/survival-skill.md) (Int) +20
 
 **Talents:** [Blademaster](../talents/blademaster.md), Furious Attack, [Leap Up](../talents/leap-up.md), [Lightning Reflexes](../talents/lightning-reflexes.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Primitive), [Paranoia](../talents/paranoia.md), [Resistance](../talents/resistance.md) (Fear), [Sprint](../talents/sprint.md), [Swift Attack](../talents/swift-attack.md)
 
@@ -45,6 +45,6 @@ _Source: RT Hostile Acquisitions, p. 127_
 
 ## Description
 
-To represent a constant state of awareness regarding his own place outside Imperial acceptance, the Nemesis has the Paranoia talent. The Tracking +20 Skill represent the thirst for vengeance possessed by those with the Vendetta motivation. To make him a truly ferocious combatant, the Nemesis has the Blademaster talent, and higher-than-average Weapon Skill and Ballistic Skill.
+To represent a constant state of awareness regarding his own place outside Imperial acceptance, the Nemesis has the Paranoia talent. The [Tracking](../skills/tracking-skill.md) +20 Skill represent the thirst for vengeance possessed by those with the Vendetta motivation. To make him a truly ferocious combatant, the Nemesis has the Blademaster talent, and higher-than-average Weapon Skill and Ballistic Skill.
 
 _Source: RT Hostile Acquisitions, p. 127_

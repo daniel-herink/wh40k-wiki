@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 1
 
-**Skills:** Awareness (Per) +20, Athletics (S), Survival (Per) +20
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +20, [Athletics](../skills/athletics-skill.md) (S), [Survival](../skills/survival-skill.md) (Per) +20
 
 **Traits:** [Bestial](../traits/bestial.md), [Dark Sight](../traits/dark-sight.md), [Size](../traits/size.md) (Miniscule), [Swarm](../traits/swarm.md)
 

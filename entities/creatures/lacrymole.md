@@ -25,7 +25,7 @@ sources:
 
 **Wounds:** 30
 
-**Skills:** Awareness (Per), Climb (S), Concealment (Ag) +10, Contortionist (Ag) +20, Dodge (Ag), Security (Ag), Silent Move (Ag) +10, Shadowing (Ag), Slight of Hand (Ag), Swim (S), Tracking (Int) +20
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Climb](../skills/climb-skill.md) (S), [Concealment](../skills/concealment-skill.md) (Ag) +10, [Contortionist](../skills/contortionist-skill.md) (Ag) +20, [Dodge](../skills/dodge-skill.md) (Ag), [Security](../skills/security-skill.md) (Ag), [Silent Move](../skills/silent-move-skill.md) (Ag) +10, [Shadowing](../skills/shadowing-skill.md) (Ag), [Slight of Hand](../skills/sleight-of-hand-skill.md) (Ag), [Swim](../skills/swim-skill.md) (S), [Tracking](../skills/tracking-skill.md) (Int) +20
 
 **Talents:** [Ambidextrous](../talents/ambidextrous.md), [Blind Fighting](../talents/blind-fighting.md), [Catfall](../talents/catfall.md), [Mimic](../talents/mimic.md), [Rapid Reaction](../talents/rapid-reaction.md), [Swift Attack](../talents/swift-attack.md)
 

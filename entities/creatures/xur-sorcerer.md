@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 3
 
-**Skills:** Acrobatics (Ag), Awareness (Per) +10, Deceive (Fel), Dodge (Ag), Forbidden Lore (Daemonology, Heresy) (Int), Intimidate (WP), Psyniscience (Per) +10, Survival (Per) +10
+**Skills:** [Acrobatics](../skills/acrobatics-skill.md) (Ag), [Awareness](../skills/awareness-skill.md) (Per) +10, [Deceive](../skills/deceive-skill.md) (Fel), [Dodge](../skills/dodge-skill.md) (Ag), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Daemonology, Heresy) (Int), [Intimidate](../skills/intimidate-skill.md) (WP), [Psyniscience](../skills/psyniscience-skill.md) (Per) +10, [Survival](../skills/survival-skill.md) (Per) +10
 
 **Talents:** [Psy Rating](../talents/psy-rating.md) 4, [Warp Sense](../talents/warp-sense.md)
 

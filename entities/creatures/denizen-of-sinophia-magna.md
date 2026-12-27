@@ -26,7 +26,7 @@ sources:
 
 **Wounds:** 10
 
-**Skills:** Carouse (T), Common Lore (Imperium) (Int), Deceive (Fel), Speak Language (Low Gothic) (Int)
+**Skills:** [Carouse](../skills/carouse-skill.md) (T), [Common Lore](../skills/common-lore-skill.md) (Imperium) (Int), [Deceive](../skills/deceive-skill.md) (Fel), [Speak Language](../skills/speak-language-skill.md) (Low Gothic) (Int)
 
 **Talents:** None
 
@@ -40,7 +40,7 @@ Sinophia Magna’s population is as numerous and diverse as any other long-settl
 
 In Sinophia Magna there is little hope, and many find what they can at the bottom of a bottle. Befuddled and confused drunks are well disposed (perhaps a little too much so) towards those who buy them more drink and are always willing to talk and share rumours. Characteristics: –10 WS, Ag, and WP.
 
-**Skills:** As Denizen, plus Carouse (T) +20.
+**Skills:** As Denizen, plus [Carouse](../skills/carouse-skill.md) (T) +20.
 
 **Talents:** None.
 
@@ -70,7 +70,7 @@ Rioters are ordinary citizens of Sinophia Magna who have been driven by fear and
 
 The nobility of Sinophia is ridden with lost fortunes and pawned inheritances. Many scions of what were great and worthy families are now reduced to little more than beggars clothed in the tattered finery of their more fortunate forefathers. Characteristics: –15 WP.
 
-**Skills:** As Denizen, plus Blather (Fel), Charm (Fel), Deceive (Fel) +10, Gamble (Int), Literacy (Int), Sleight of Hand (Ag), Speak Language (High Gothic) (Int).
+**Skills:** As Denizen, plus [Blather](../skills/blather-skill.md) (Fel), [Charm](../skills/charm-skill.md) (Fel), [Deceive](../skills/deceive-skill.md) (Fel) +10, [Gamble](../skills/gamble-skill.md) (Int), [Literacy](../skills/literacy-skill.md) (Int), [Sleight of Hand](../skills/sleight-of-hand-skill.md) (Ag), [Speak Language](../skills/speak-language-skill.md) (High Gothic) (Int).
 
 **Talents:** [Jaded](../talents/jaded.md).
 

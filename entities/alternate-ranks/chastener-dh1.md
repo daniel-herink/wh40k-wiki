@@ -3,7 +3,7 @@ title: "Chastener (DH1)"
 slug: chastener-dh1
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh1]
 tags: [alternate-rank, line-dh1]
 sources:
@@ -29,7 +29,7 @@ Joining the ranks of the Chasteners is as much a choice as joining the cadre of 
 
 **Alternate Rank:** Rank 3 or higher (1,000 xp)
 
-**Requirements:** Inquiry and Interrogation Skills.
+**Requirements:** [Inquiry](../skills/inquiry-skill.md) and [Interrogation](../skills/interrogation-skill.md) Skills.
 
 Careers: [Arbitrator](../careers/arbitrator-dh1.md), [Assassin](../careers/assassin-dh1.md), [Guardsman](../careers/guardsman-dh1.md).
 
@@ -37,21 +37,21 @@ Careers: [Arbitrator](../careers/arbitrator-dh1.md), [Assassin](../careers/assas
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Chem-Use | 100 | Skill | — |
-| Common Lore (Underworld) | 100 | Skill | — |
-| Common Lore (Underworld) +10 | 200 | Skill | Common Lore (Underworld) |
-| Concealment | 100 | Skill | — |
-| Concealment +10 | 200 | Skill | Concealment |
-| Inquiry +10 | 200 | Skill | Inquiry |
-| Interrogation +10 | 100 | Skill | Interrogation |
-| Intimidate | 100 | Skill | — |
-| Intimidate +10 | 100 | Skill | Intimidate |
-| Scholastic Lore (Judgement) | 100 | Skill | — |
-| Scrutiny | 100 | Skill | — |
-| Scrutiny +10 | 100 | Skill | — |
-| Shadowing | 100 | Skill | — |
-| Silent Move | 100 | Skill | — |
-| Silent Move +10 | 200 | Skill | Silent Move |
+| [Chem-Use](../skills/chem-use-skill.md) | 100 | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) (Underworld) | 100 | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) (Underworld) +10 | 200 | Skill | Common Lore (Underworld) |
+| [Concealment](../skills/concealment-skill.md) | 100 | Skill | — |
+| [Concealment](../skills/concealment-skill.md) +10 | 200 | Skill | Concealment |
+| [Inquiry](../skills/inquiry-skill.md) +10 | 200 | Skill | Inquiry |
+| [Interrogation](../skills/interrogation-skill.md) +10 | 100 | Skill | Interrogation |
+| [Intimidate](../skills/intimidate-skill.md) | 100 | Skill | — |
+| [Intimidate](../skills/intimidate-skill.md) +10 | 100 | Skill | Intimidate |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Judgement) | 100 | Skill | — |
+| [Scrutiny](../skills/scrutiny-skill.md) | 100 | Skill | — |
+| [Scrutiny](../skills/scrutiny-skill.md) +10 | 100 | Skill | — |
+| [Shadowing](../skills/shadowing-skill.md) | 100 | Skill | — |
+| [Silent Move](../skills/silent-move-skill.md) | 100 | Skill | — |
+| [Silent Move](../skills/silent-move-skill.md) +10 | 200 | Skill | Silent Move |
 | [Disarm](../talents/disarm.md) | 200 | Talent | Ag 30 |
 | [Iron Jaw](../talents/iron-jaw.md) | 200 | Talent | T 40 |
 | [Melee Weapon Training (Shock)](../talents/melee-weapon-training.md) | 200 | Talent | — |

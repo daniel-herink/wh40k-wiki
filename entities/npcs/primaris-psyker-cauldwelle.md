@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 3
 
-**Skills:** Awareness (Per), Common Lore (Adeptus Astra Telepathica, Calixis Sector, Imperial Guard, Imperial Navy, Imperium, Spinward Front, War) (Int), Dodge (Ag), Forbidden Lore (Mutants, Psykers, The Warp), Interrogation (WP), Linguistics (High Gothic, Imperial Codes, Low Gothic), Psyniscience (Per) +20, Scrutiny (Per), Tech-Use (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Common Lore](../skills/common-lore-skill.md) (Adeptus Astra Telepathica, Calixis Sector, Imperial Guard, Imperial Navy, Imperium, Spinward Front, War) (Int), [Dodge](../skills/dodge-skill.md) (Ag), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Mutants, Psykers, The Warp), [Interrogation](../skills/interrogation-skill.md) (WP), [Linguistics](../skills/linguistics-skill.md) (High Gothic, Imperial Codes, Low Gothic), [Psyniscience](../skills/psyniscience-skill.md) (Per) +20, [Scrutiny](../skills/scrutiny-skill.md) (Per), [Tech-Use](../skills/tech-use-skill.md) (Int)
 
 **Talents:** [Lightning Reflexes](../talents/lightning-reflexes.md), [Psy Rating](../talents/psy-rating.md) 5, [Warp Sense](../talents/warp-sense.md)
 

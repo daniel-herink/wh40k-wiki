@@ -28,7 +28,7 @@ sources:
 
 **Armour:** 7 on all locations, total defence 15
 
-**Skills:** Awareness (Per) +20, Deceive (Fel) +30, Forbidden Lore (Daemonology, Heresy, the Warp), Psyniscience (Per) +20
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +20, [Deceive](../skills/deceive-skill.md) (Fel) +30, [Forbidden Lore](../skills/forbidden-lore-skill.md) (Daemonology, Heresy, the Warp), [Psyniscience](../skills/psyniscience-skill.md) (Per) +20
 
 **Talents:** [Warp Sense](../talents/warp-sense.md)
 
@@ -58,6 +58,6 @@ _Source: DH2 Enemies Beyond, p. 40_
 
 **Influence Cost:** 5
 
-The PC who calls for this Reinforcement Character must possess the Forbidden Lore (Daemonology) skill at the Trained level, and gains 1d5 Corruption points. A Daemonhost is a Daemon bound by unholy rite and ceremony to the body of a mortal, often intended to serve cult leaders or even Radical Inquisitors. It is a terrifying combatant, able to manifest all manner of otherworldly abilities in its master’s service. Yet, for all the power it offers, it is perhaps an even greater threat to any who would create it. A Daemon does not serve willingly, and the chains and wards to bind one into the host body can never be perfect. Should a Daemon break free of its binding, it takes great delight in avenging itself upon any nearby—especially the one who sought to fetter it. The more powerful the bindings, though, the less powerful the Daemonhost, making a thrice-bound creation the weakest but most controllable of these unholy creatures.
+The PC who calls for this Reinforcement Character must possess the [Forbidden Lore](../skills/forbidden-lore-skill.md) (Daemonology) skill at the Trained level, and gains 1d5 Corruption points. A Daemonhost is a Daemon bound by unholy rite and ceremony to the body of a mortal, often intended to serve cult leaders or even Radical Inquisitors. It is a terrifying combatant, able to manifest all manner of otherworldly abilities in its master’s service. Yet, for all the power it offers, it is perhaps an even greater threat to any who would create it. A Daemon does not serve willingly, and the chains and wards to bind one into the host body can never be perfect. Should a Daemon break free of its binding, it takes great delight in avenging itself upon any nearby—especially the one who sought to fetter it. The more powerful the bindings, though, the less powerful the Daemonhost, making a thrice-bound creation the weakest but most controllable of these unholy creatures.
 
 _Source: DH2 Enemies Beyond, p. 40_

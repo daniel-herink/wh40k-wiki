@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 3
 
-**Skills:** Athletics (S), Awareness (Per), Common Lore (Screaming Vortex, War) (Int), Dodge (Ag) +10, Navigate (Surface) (Int) +20, Survival (Per) +30
+**Skills:** [Athletics](../skills/athletics-skill.md) (S), [Awareness](../skills/awareness-skill.md) (Per), [Common Lore](../skills/common-lore-skill.md) (Screaming Vortex, War) (Int), [Dodge](../skills/dodge-skill.md) (Ag) +10, [Navigate](../skills/navigate-skill.md) (Surface) (Int) +20, [Survival](../skills/survival-skill.md) (Per) +30
 
 **Talents:** [Die Hard](../talents/die-hard.md), [Hardy](../talents/hardy.md), Helbrute Hunter, [Jaded](../talents/jaded.md), [Light Sleeper](../talents/light-sleeper.md), [Paranoia](../talents/paranoia.md), [Target Selection](../talents/target-selection.md)
 
@@ -43,7 +43,7 @@ sources:
 
 ### Special rules
 
-**Helbrute Hunter:** Well versed in the art of fighting Helbrutes, Helwyr tribesmen weave in an out of combat in a way that easily disorientates the insane machines. Helwyr tribesmen do not Test for Fear against them, and may re-roll any Dodge Tests made against Helbrute attacks whilst on foot. Against Helbrutes, the tribesman’s razor rifle rolls 2d10 Agility Damage rather than standard Damage, reduced by the Helbrute’s Willpower Bonus. Helbrutes reduced to 0 Agility are not destroyed, but are instead ensnared and captured by the tribesman.
+**Helbrute Hunter:** Well versed in the art of fighting Helbrutes, Helwyr tribesmen weave in an out of combat in a way that easily disorientates the insane machines. Helwyr tribesmen do not Test for Fear against them, and may re-roll any [Dodge](../skills/dodge-skill.md) Tests made against Helbrute attacks whilst on foot. Against Helbrutes, the tribesman’s razor rifle rolls 2d10 Agility Damage rather than standard Damage, reduced by the Helbrute’s Willpower Bonus. Helbrutes reduced to 0 Agility are not destroyed, but are instead ensnared and captured by the tribesman.
 
 **Riding Beasts:** Any Helwyr Tribesmen can ride a colossal Scale-Drake. See page 46 for details.
 

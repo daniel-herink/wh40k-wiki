@@ -40,7 +40,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Total TB:** 8
 
-**Skills:** Concealment (Ag) +10, Intimidate (S), Shadowing (Ag) +10, Silent Move (Ag), Survival (Int)
+**Skills:** [Concealment](../skills/concealment-skill.md) (Ag) +10, [Intimidate](../skills/intimidate-skill.md) (S), [Shadowing](../skills/shadowing-skill.md) (Ag) +10, [Silent Move](../skills/silent-move-skill.md) (Ag), [Survival](../skills/survival-skill.md) (Int)
 
 **Talents:** [Bulging Biceps](../talents/bulging-biceps.md), [Crushing Blow](../talents/crushing-blow.md), [Furious Assault](../talents/furious-assault.md), [Hardy](../talents/hardy.md), [Iron Jaw](../talents/iron-jaw.md), [True Grit](../talents/true-grit.md)
 
@@ -84,7 +84,7 @@ _Source: RT The Koronus Bestiary, p. 75_
 
 **Total TB:** 6
 
-**Skills:** Intimidate (S), Navigate (Surface) (Int), Stealth (Ag) +10
+**Skills:** [Intimidate](../skills/intimidate-skill.md) (S), [Navigate](../skills/navigate-skill.md) (Surface) (Int), [Stealth](../skills/stealth-skill.md) (Ag) +10
 
 **Talents:** [Ambidextrous](../talents/ambidextrous.md), [Bulging Biceps](../talents/bulging-biceps.md), [Crippling Strike](../talents/crippling-strike.md), [Crushing Blow](../talents/crushing-blow.md), [Furious Assault](../talents/furious-assault.md), [Hardy](../talents/hardy.md), [Iron Jaw](../talents/iron-jaw.md), [Lightning Reflexes](../talents/lightning-reflexes.md), [Street Fighting](../talents/street-fighting.md), [True Grit](../talents/true-grit.md), [Unarmed Warrior](../talents/unarmed-warrior.md)
 

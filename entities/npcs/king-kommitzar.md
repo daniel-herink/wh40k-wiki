@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 20
 
-**Skills:** Awareness (Per), Charm (Fel), Dodge (Ag), Barter (Fel), Command (Fel) +10, Common Lore (Imperium, Underworld, Merchant) (Int), Deceive (Fel), Intimidate (S), Interrogation (Fel) +10, Inquiry (Fel), Navigation (Stellar) (Int) +10, Pilot (Void), Tech-Use (Int), Speak Language (Void Cant) (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Charm](../skills/charm-skill.md) (Fel), [Dodge](../skills/dodge-skill.md) (Ag), [Barter](../skills/barter-skill.md) (Fel), [Command](../skills/command-skill.md) (Fel) +10, [Common Lore](../skills/common-lore-skill.md) (Imperium, Underworld, Merchant) (Int), [Deceive](../skills/deceive-skill.md) (Fel), [Intimidate](../skills/intimidate-skill.md) (S), [Interrogation](../skills/interrogation-skill.md) (Fel) +10, [Inquiry](../skills/inquiry-skill.md) (Fel), [Navigation](../skills/navigation-skill.md) (Stellar) (Int) +10, [Pilot](../skills/pilot-skill.md) (Void), [Tech-Use](../skills/tech-use-skill.md) (Int), [Speak Language](../skills/speak-language-skill.md) (Void Cant) (Int)
 
 **Talents:** [Air of Authority](../talents/air-of-authority.md), [Basic Weapon Training](../talents/basic-weapon-training.md) (Las, Bolt, SP), [Decadence](../talents/decadence.md), [Jaded](../talents/jaded.md), [Light Sleeper](../talents/light-sleeper.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Chain, Power, Primitive, Thrown), [Paranoia](../talents/paranoia.md), [Pistol Training](../talents/pistol-training.md) (Bolt, Las, SP), [Resistance](../talents/resistance.md) (Fear), [Swift Attack](../talents/swift-attack.md)
 
@@ -39,7 +39,7 @@ sources:
 
 ### Special rules
 
-**Psychic Command:** King Kommitzar’s jewel grants him strange latent psychic powers that provide a measure of control over his subjects. When dealing with inhabitants of Sabrine, Kommitzar gains a +20 bonus to Command and Intimidate Tests.
+**Psychic Command:** King Kommitzar’s jewel grants him strange latent psychic powers that provide a measure of control over his subjects. When dealing with inhabitants of Sabrine, Kommitzar gains a +20 bonus to [Command](../skills/command-skill.md) and [Intimidate](../skills/intimidate-skill.md) Tests.
 
 _Source: RT Lure of the Expanse: Traitor's Nexus, p. 9_
 

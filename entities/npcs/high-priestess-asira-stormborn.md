@@ -28,7 +28,7 @@ sources:
 
 **Disciplines:** Telepathy, Telekinesis.
 
-**Skills:** Awareness (Per), Ciphers (Occult) (Int), Common Lore (Koronus Expanse) (Int), Command (Fel), Deceive (Fel) +10, Forbidden Lore (Warp) (Int) +10, Intimidate (S) +10, Invocation (WP) +10, Psyniscience (Per), Speak Language (Low Gothic) (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Ciphers](../skills/ciphers-skill.md) (Occult) (Int), [Common Lore](../skills/common-lore-skill.md) (Koronus Expanse) (Int), [Command](../skills/command-skill.md) (Fel), [Deceive](../skills/deceive-skill.md) (Fel) +10, [Forbidden Lore](../skills/forbidden-lore-skill.md) (Warp) (Int) +10, [Intimidate](../skills/intimidate-skill.md) (S) +10, [Invocation](../skills/invocation-skill.md) (WP) +10, [Psyniscience](../skills/psyniscience-skill.md) (Per), [Speak Language](../skills/speak-language-skill.md) (Low Gothic) (Int)
 
 **Talents:** [Fearless](../talents/fearless.md), [Jaded](../talents/jaded.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Primitive), [Resistance](../talents/resistance.md) (Psychic)
 

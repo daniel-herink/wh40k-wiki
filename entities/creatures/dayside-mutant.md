@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 5
 
-**Skills:** Athletics (S), Awareness +10 (Per), Dodge (Ag), Intimidate (WP), Survival +10 (Per)
+**Skills:** [Athletics](../skills/athletics-skill.md) (S), [Awareness](../skills/awareness-skill.md) +10 (Per), [Dodge](../skills/dodge-skill.md) (Ag), [Intimidate](../skills/intimidate-skill.md) (WP), [Survival](../skills/survival-skill.md) +10 (Per)
 
 **Talents:** [Berserk Charge](../talents/berserk-charge.md), [Double Team](../talents/double-team.md), [Frenzy](../talents/frenzy.md), [Furious Assault](../talents/furious-assault.md), [Lightning Reflexes](../talents/lightning-reflexes.md)
 

@@ -3,7 +3,7 @@ title: "Skilled Rider"
 slug: skilled-rider
 type: talent
 created: 2026-12-22
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [rt, ow, dh2]
 tags: [talent, line-rt, line-ow, line-dh2]
 sources:
@@ -28,7 +28,7 @@ sources:
 
 The character is an accomplished rider, as home in the saddle as on his own two feet. As such, he long ago learned how to stay in the saddle—and when to get out as quickly as possible.
 
-If the character would be thrown from his Mount for any reason, he may make an Ordinary (+10) Survival Test. If he succeeds, he may either remain on his Mount or fall safely to the ground, landing on his feet. Additionally, this character can perform the Mount/Dismount Mounted Special Action as a Half Action.
+If the character would be thrown from his Mount for any reason, he may make an Ordinary (+10) [Survival](../skills/survival-skill.md) Test. If he succeeds, he may either remain on his Mount or fall safely to the ground, landing on his feet. Additionally, this character can perform the Mount/Dismount Mounted Special Action as a Half Action.
 
 _Source: OW Hammer of the Emperor, p. 104_
 
@@ -42,7 +42,7 @@ _Source: DH2 Enemies Without, p. 65_
 
 ### Rogue Trader (fan)
 
-The Scar Veteran becomes more adept at controlling his mount, and recovering from mishaps. If the character would be thrown or forced off his mount for any reason, he may make an Ordinary (+10) Wrangling test. If he succeeds, he may either remain on his Mount or fall safely to the ground, landing on his feet. Additionally, this character can mount or dismount as a Half Action.
+The Scar Veteran becomes more adept at controlling his mount, and recovering from mishaps. If the character would be thrown or forced off his mount for any reason, he may make an Ordinary (+10) [Wrangling](../skills/wrangling-skill.md) test. If he succeeds, he may either remain on his Mount or fall safely to the ground, landing on his feet. Additionally, this character can mount or dismount as a Half Action.
 
 _Source: RT The Fringe is Yours, p. 19 (fan)_
 

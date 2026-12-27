@@ -33,7 +33,7 @@ sources:
 | Armour | 4 | 5 | 5 | 5 | 5 | 5 |
 | Total defence | 7 | 8 | 8 | 8 | 10 | 8 |
 
-**Skills:** Charm (Fel) +30, Command (Fel) +30, Commerce (Int) +20, Deceive (Fel) +30, Dodge (Ag) +30, Navigate (Stellar) +30, Operate (Voidship) +20, Parry (WS) +20
+**Skills:** [Charm](../skills/charm-skill.md) (Fel) +30, [Command](../skills/command-skill.md) (Fel) +30, [Commerce](../skills/commerce-skill.md) (Int) +20, [Deceive](../skills/deceive-skill.md) (Fel) +30, [Dodge](../skills/dodge-skill.md) (Ag) +30, [Navigate](../skills/navigate-skill.md) (Stellar) +30, [Operate](../skills/operate-skill.md) (Voidship) +20, [Parry](../skills/parry-skill.md) (WS) +20
 
 **Talents:** [Blademaster](../talents/blademaster.md), [Combat Master](../talents/combat-master.md), [Disarm](../talents/disarm.md), [Halo of Command](../talents/halo-of-command.md), [Hip Shooting](../talents/hip-shooting.md), [Lightning Attack](../talents/lightning-attack.md), [Peer](../talents/peer.md) (Rogue Traders), [Quick Draw](../talents/quick-draw.md), [Step Aside](../talents/step-aside.md), [Swift Attack](../talents/swift-attack.md), [Two-Weapon Wielder](../talents/two-weapon-wielder.md) (Melee, Ranged)
 

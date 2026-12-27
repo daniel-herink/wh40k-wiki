@@ -3,7 +3,7 @@ title: "Push the Limit"
 slug: push-the-limit
 type: talent
 created: 2026-12-22
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [rt, ow, dh2]
 tags: [talent, line-rt, line-ow, line-dh2]
 sources:
@@ -34,7 +34,7 @@ _Source: OW Hammer of the Emperor, p. 103_
 
 Whether through study, practice, or sheer intuition, the Acolyte is aware of the limits of his vehicle or steed, and knows how to push it to those limits and beyond. Although overtaxing a beast or executing wheel-tearing turns can provide a great advantage in combat or pursuit, a single wrong move can prove catastrophic, injuring the pilot or even ripping his vehicle apart.
 
-Once per round, the character may add +20 to an Operate test (or Survival test in the case of living steeds); however, if he fails the test by 4 or more degrees of failure, immediately roll 1d5 on Table 7–32: Motive Systems Critical Hit Effects on page 257 of the Dark Heresy Core Rulebook and apply the result. If he is riding a living mount, roll 1d5 on Table 7–18: Impact Critical Effects – Leg on page 239 of the Dark Heresy Core Rulebook and apply the result.
+Once per round, the character may add +20 to an [Operate](../skills/operate-skill.md) test (or [Survival](../skills/survival-skill.md) test in the case of living steeds); however, if he fails the test by 4 or more degrees of failure, immediately roll 1d5 on Table 7–32: Motive Systems Critical Hit Effects on page 257 of the Dark Heresy Core Rulebook and apply the result. If he is riding a living mount, roll 1d5 on Table 7–18: Impact Critical Effects – Leg on page 239 of the Dark Heresy Core Rulebook and apply the result.
 
 _Source: DH2 Enemies Without, p. 65_
 

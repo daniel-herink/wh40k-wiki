@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 12
 
-**Skills:** Awareness (Per), Barter (Fel) +10, Common Lore (Imperium, Merchant) (Int), Navigation (Stellar) (Int), Speak Language (High Gothic, Low Gothic) (Int), Trade (Merchant, Voidfarer) (Int) +10
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Barter](../skills/barter-skill.md) (Fel) +10, [Common Lore](../skills/common-lore-skill.md) (Imperium, Merchant) (Int), [Navigation](../skills/navigation-skill.md) (Stellar) (Int), [Speak Language](../skills/speak-language-skill.md) (High Gothic, Low Gothic) (Int), [Trade](../skills/trade-skill.md) (Merchant, Voidfarer) (Int) +10
 
 **Talents:** [Basic Weapon Training](../talents/basic-weapon-training.md) (Las, SP), [Melee Weapon Training](../talents/melee-weapon-training.md) (Primitive, Universal), [Peer](../talents/peer.md) (void born), [Pistol Training](../talents/pistol-training.md) (Universal)
 

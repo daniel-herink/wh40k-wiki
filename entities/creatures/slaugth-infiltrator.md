@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 27
 
-**Skills:** Barter (Fel), Chem-Use (Int), Climb (Ag), Concealment (Ag), Deceive (Fel), Dodge (Ag), Evaluate (Int), Logic (Int), Intimidation (S+20), Medicae (Int), Security (Ag), Shadowing (Ag) Silent Move (Ag), Tech-Use (All) (Int)
+**Skills:** [Barter](../skills/barter-skill.md) (Fel), [Chem-Use](../skills/chem-use-skill.md) (Int), [Climb](../skills/climb-skill.md) (Ag), [Concealment](../skills/concealment-skill.md) (Ag), [Deceive](../skills/deceive-skill.md) (Fel), [Dodge](../skills/dodge-skill.md) (Ag), [Evaluate](../skills/evaluate-skill.md) (Int), [Logic](../skills/logic-skill.md) (Int), [Intimidation](../skills/intimidate-skill.md) (S+20), [Medicae](../skills/medicae-skill.md) (Int), [Security](../skills/security-skill.md) (Ag), [Shadowing](../skills/shadowing-skill.md) (Ag) Silent Move (Ag), [Tech-Use](../skills/tech-use-skill.md) (All) (Int)
 
 **Talents:** [Ambidextrous](../talents/ambidextrous.md), [Fearless](../talents/fearless.md), [Leap Up](../talents/leap-up.md), [Rapid Reaction](../talents/rapid-reaction.md), [Exotic Weapon Training](../talents/exotic-weapon-training.md)
 
@@ -41,7 +41,7 @@ sources:
 
 ### Special rules
 
-**Elasticity:** The Slaugth can flatten their bodies down or stretch them out to over three times their normal length, increasing their reach and providing a +20 bonus on Grapple and Climb tests).
+**Elasticity:** The Slaugth can flatten their bodies down or stretch them out to over three times their normal length, increasing their reach and providing a +20 bonus on Grapple and [Climb](../skills/climb-skill.md) tests).
 
 **Undying:** Slaugth cannot be Stunned and ignore penalties for being injured—they are only stopped by Critical effects that inflict “killing” results. They are immune to toxins and diseases.
 
@@ -49,7 +49,7 @@ sources:
 
 **Necrotic:** At will, Slaugth are able to exude a necrotic fluid from their body tissues. This bile is filled with flesheating bacteria and molecular acids that liquefy flesh and even burn through metal. As a result their natural close combat attacks inflict damage classed as both Tearing and Toxic. Wounds so inflicted automatically become infected should the victim survive. Additionally, anyone inflicting Critical Damage on a Slaugth in close combat has a 25% chance of being splashed with the creature’s necrotic fluids, inflicting 1d10 R Toxic Damage. This splash may be Dodged but not Parried.
 
-**Shroud Cloak:** In order to pass unseen and conceal their horrific nature, these multi-layered robes and mantles absorb light and seem to move and twitch of their own accord. They provide 3 Armour Points on all locations, and increase the Difficulty of detecting the wearer on scanners by –30, and grants them a +10 bonus on Concealment Tests. By constraining their bodies and commanding the shrouds to conceal them, the Slaugth can pass for misshapen humans.
+**Shroud Cloak:** In order to pass unseen and conceal their horrific nature, these multi-layered robes and mantles absorb light and seem to move and twitch of their own accord. They provide 3 Armour Points on all locations, and increase the Difficulty of detecting the wearer on scanners by –30, and grants them a +10 bonus on [Concealment](../skills/concealment-skill.md) Tests. By constraining their bodies and commanding the shrouds to conceal them, the Slaugth can pass for misshapen humans.
 
 **Enunciator:** Held in front of the creature’s many-tendrilled mouth, this jagged metal orb translates its gurgling rasps into audible speech using sampled fragments of the voices of its many victims, as well as using tailored sub-harmonics to work upon the emotion centres of the human brain. The device lets them speak any language at will, and adds +20 bonus on any test to influence, frighten or interrogate humans.
 

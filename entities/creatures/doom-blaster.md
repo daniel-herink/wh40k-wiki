@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 14
 
-**Skills:** Awareness (Per) +10
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +10
 
 **Talents:** [Marksman](../talents/marksman.md)
 

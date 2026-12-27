@@ -33,7 +33,7 @@ sources:
 | Armour | 2 | 2 | 2 | 3 | 2 | 2 |
 | Total defence | 5 | 5 | 5 | 6 | 5 | 5 |
 
-**Skills:** Acrobatics (Ag), Charm (Fel) +10, Deceive (Fel) +10, Logic (Int) +0, Parry (WS) +10, Survival (Per) +10
+**Skills:** [Acrobatics](../skills/acrobatics-skill.md) (Ag), [Charm](../skills/charm-skill.md) (Fel) +10, [Deceive](../skills/deceive-skill.md) (Fel) +10, [Logic](../skills/logic-skill.md) (Int) +0, [Parry](../skills/parry-skill.md) (WS) +10, [Survival](../skills/survival-skill.md) (Per) +10
 
 **Talents:** [Counter Attack](../talents/counter-attack.md), [Disarm](../talents/disarm.md), [Resistance](../talents/resistance.md) (Psychic Powers)
 

@@ -30,7 +30,7 @@ sources:
 
 **Fate Points:** 3
 
-**Skills:** Acrobatics (Ag), Awareness (Per), Blather (Fel) +10, Charm (Fel) +10, Common Lore (Imperium, Koronus Expanse) (Int), Contortionist (Ag) +10, Deceive (Fel) +20, Disguise (Fel) +20, Dodge (Ag), Forbidden Lore (Chaos, Daemonology, Psykers, The Warp) (Int), Inquiry (Fel) +10, Psyniscience (WP), Scholastic Lore () (Int), Scrutiny (Per), Shadowing (Ag) +10, Silent Move (Ag) +20, Speak Language (Daemonic Tongue, Low Gothic, High Gothic)
+**Skills:** [Acrobatics](../skills/acrobatics-skill.md) (Ag), [Awareness](../skills/awareness-skill.md) (Per), [Blather](../skills/blather-skill.md) (Fel) +10, [Charm](../skills/charm-skill.md) (Fel) +10, [Common Lore](../skills/common-lore-skill.md) (Imperium, Koronus Expanse) (Int), [Contortionist](../skills/contortionist-skill.md) (Ag) +10, [Deceive](../skills/deceive-skill.md) (Fel) +20, [Disguise](../skills/disguise-skill.md) (Fel) +20, [Dodge](../skills/dodge-skill.md) (Ag), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Chaos, Daemonology, Psykers, The Warp) (Int), [Inquiry](../skills/inquiry-skill.md) (Fel) +10, [Psyniscience](../skills/psyniscience-skill.md) (WP), [Scholastic Lore](../skills/scholastic-lore-skill.md) () (Int), [Scrutiny](../skills/scrutiny-skill.md) (Per), [Shadowing](../skills/shadowing-skill.md) (Ag) +10, [Silent Move](../skills/silent-move-skill.md) (Ag) +20, [Speak Language](../skills/speak-language-skill.md) (Daemonic Tongue, Low Gothic, High Gothic)
 
 **Talents:** [Assassin Strike](../talents/assassin-strike.md), [Catfall](../talents/catfall.md), [Heightened Senses](../talents/heightened-senses.md) (All), [Psy Rating](../talents/psy-rating.md) (5), [Swift Attack](../talents/swift-attack.md), [Touched by the Fates](../talents/touched-by-the-fates.md)
 
@@ -46,7 +46,7 @@ sources:
 
 ### Special rules
 
-**Soporific Musk:** As a Daemonette, The Chosen has a tantalizing allure that entrances and beguiles mortals. All Dodge and Parry Tests made against The Chosen suffer a –10 penalty.
+**Soporific Musk:** As a Daemonette, The Chosen has a tantalizing allure that entrances and beguiles mortals. All [Dodge](../skills/dodge-skill.md) and [Parry](../skills/parry-skill.md) Tests made against The Chosen suffer a –10 penalty.
 
 _Source: RT The Navis Primer, p. 138_
 

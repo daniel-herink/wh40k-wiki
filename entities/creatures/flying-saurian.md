@@ -29,7 +29,7 @@ sources:
 
 **Total TB:** 6
 
-**Skills:** Awareness (Per) +20, Survival (Per) +20
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +20, [Survival](../skills/survival-skill.md) (Per) +20
 
 **Talents:** [Fearless](../talents/fearless.md), [Heightened Senses](../talents/heightened-senses.md) (Sight, Smell), [True Grit](../talents/true-grit.md)
 
@@ -44,7 +44,7 @@ sources:
 
 ### Special rules
 
-**Venom:** A typical flying Saurian’s saliva contains a powerful blood-borne neurotoxin that quickly paralyses its victims, allowing the creature to feed at its leisure. If a flying Saurian makes a successful attack on a Heretic, that Heretic must make a Challenging (+0) Toughness Test. Those who succeed take 1d5 points of temporary Ag damage and gain a level of fatigue. Those who fail are wracked with pain and suffer 1d10 Agility Damage per round. If a Heretic isn’t treated quickly with anti-venom and a Hard (–10) Medicae Test, he loses all of his Agility Points and becomes paralysed. Once all of the victim’s Agility points are gone, he takes 1d10 Toughness Damage per round as his organs fail. Once all Toughness points are gone, the Heretic dies.
+**Venom:** A typical flying Saurian’s saliva contains a powerful blood-borne neurotoxin that quickly paralyses its victims, allowing the creature to feed at its leisure. If a flying Saurian makes a successful attack on a Heretic, that Heretic must make a Challenging (+0) Toughness Test. Those who succeed take 1d5 points of temporary Ag damage and gain a level of fatigue. Those who fail are wracked with pain and suffer 1d10 Agility Damage per round. If a Heretic isn’t treated quickly with anti-venom and a Hard (–10) [Medicae](../skills/medicae-skill.md) Test, he loses all of his Agility Points and becomes paralysed. Once all of the victim’s Agility points are gone, he takes 1d10 Toughness Damage per round as his organs fail. Once all Toughness points are gone, the Heretic dies.
 
 _Source: BC Hand of Corruption, p. 134_
 

@@ -33,7 +33,7 @@ sources:
 | Armour | — | 3 | 3 | 3 | 3 | 3 |
 | Total defence | 9 | 12 | 12 | 12 | 12 | 12 |
 
-**Skills:** Awareness (Per) +10, Charm (Fel) +20, Deceive (Fel) +30, Dodge (Ag), Forbidden Lore (All) (Int) +20, Psyniscience (Per) +30
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +10, [Charm](../skills/charm-skill.md) (Fel) +20, [Deceive](../skills/deceive-skill.md) (Fel) +30, [Dodge](../skills/dodge-skill.md) (Ag), [Forbidden Lore](../skills/forbidden-lore-skill.md) (All) (Int) +20, [Psyniscience](../skills/psyniscience-skill.md) (Per) +30
 
 **Talents:** [Bastion of Iron Will](../talents/bastion-of-iron-will.md), [Constant Vigilance](../talents/constant-vigilance.md) (Intelligence), [Favoured by the Warp](../talents/favoured-by-the-warp.md), [Swift Attack](../talents/swift-attack.md), [Warp Sense](../talents/warp-sense.md)
 
@@ -51,7 +51,7 @@ sources:
 
 **Innate Sorcerer:** The Daemon may reroll any failed Focus Power test. However, if the result of either die on the second roll is a 9, it causes Psychic Phenomena. If Psychic Phenomena would be triggered regardless, each 9 instead adds +10 to the result.
 
-**Arch Corrupter:** As a Full Action, the Daemon gloats and uses its beatific appearance as a saint to undermine the faith of its foes. The Daemon makes a Challenging (+0) Deceive test. Those who hear the blasphemous sermon oppose it with a Challenging (+0) Willpower test or gain 1 Corruption point for each degree of success on the Daemon’s test.
+**Arch Corrupter:** As a Full Action, the Daemon gloats and uses its beatific appearance as a saint to undermine the faith of its foes. The Daemon makes a Challenging (+0) [Deceive](../skills/deceive-skill.md) test. Those who hear the blasphemous sermon oppose it with a Challenging (+0) Willpower test or gain 1 Corruption point for each degree of success on the Daemon’s test.
 
 _Source: DH2 Enemies Beyond, p. 93_
 

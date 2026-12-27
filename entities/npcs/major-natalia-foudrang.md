@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 4.
 
-**Skills:** Athletics (S), Awareness (Per) +10, Charm (Fel), Command (Fel) +20, Common Lore (Imperium, Spinward Front War) (Int), Dodge (Ag), Linguistics (High Gothic, Low Gothic, Imperial Codes) (Int), Navigate (Surface) (Int), Operate (Ground) (Ag), Parry (WS) +10, Scholastic Lore (Tactica Imperialis) (Int)
+**Skills:** [Athletics](../skills/athletics-skill.md) (S), [Awareness](../skills/awareness-skill.md) (Per) +10, [Charm](../skills/charm-skill.md) (Fel), [Command](../skills/command-skill.md) (Fel) +20, [Common Lore](../skills/common-lore-skill.md) (Imperium, Spinward Front War) (Int), [Dodge](../skills/dodge-skill.md) (Ag), [Linguistics](../skills/linguistics-skill.md) (High Gothic, Low Gothic, Imperial Codes) (Int), [Navigate](../skills/navigate-skill.md) (Surface) (Int), [Operate](../skills/operate-skill.md) (Ground) (Ag), [Parry](../skills/parry-skill.md) (WS) +10, [Scholastic Lore](../skills/scholastic-lore-skill.md) (Tactica Imperialis) (Int)
 
 **Talents:** [Ambidextrous](../talents/ambidextrous.md), [Blademaster](../talents/blademaster.md), [Counter Attack](../talents/counter-attack.md), [Crushing Blow](../talents/crushing-blow.md), [Heightened Senses](../talents/heightened-senses.md) (Hearing), [Nerves of Steel](../talents/nerves-of-steel.md), [Paranoia](../talents/paranoia.md), [Quick Draw](../talents/quick-draw.md), [Rapid Reaction](../talents/rapid-reaction.md), [Sidearm](../talents/sidearm.md), [Sprint](../talents/sprint.md), [Street Fighting](../talents/street-fighting.md), [Swift Attack](../talents/swift-attack.md), [Two-Weapon Wielder](../talents/two-weapon-wielder.md) (Melee, Ranged)
 

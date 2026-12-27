@@ -3,7 +3,7 @@ title: "Acceptor of Mammon"
 slug: acceptor-of-mammon
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [creature, heretics-and-cultists, line-bc]
 sources:
@@ -29,7 +29,7 @@ sources:
 
 **Total TB:** 5
 
-**Skills:** Awareness (Per), Interrogation (WP), Street Fighting (WS), Survival (Per) +10
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Interrogation](../skills/interrogation-skill.md) (WP), Street Fighting (WS), [Survival](../skills/survival-skill.md) (Per) +10
 
 **Talents:** [Cold Hearted](../talents/cold-hearted.md), [Double Team](../talents/double-team.md), [Frenzy](../talents/frenzy.md), [Jaded](../talents/jaded.md), [Swift Attack](../talents/swift-attack.md), [Unarmed Warrior](../talents/unarmed-warrior.md)
 

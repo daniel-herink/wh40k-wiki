@@ -25,7 +25,7 @@ sources:
 
 **Wounds:** 14
 
-**Skills:** Awareness (Per), Common Lore (Imperial Creed) (Int), Common Lore (Imperial Navy) (Int), Common Knowledge (Imperium) (Int), Dodge (Ag), Inquiry (Fel), Literacy (Int), Scrutiny (Per), Speak Language (Low Gothic) (Int), Command (Fel) +10, Intimidation (S), Tech-Use (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Common Lore](../skills/common-lore-skill.md) (Imperial Creed) (Int), [Common Lore](../skills/common-lore-skill.md) (Imperial Navy) (Int), [Common Knowledge](../skills/common-lore-skill.md) (Imperium) (Int), [Dodge](../skills/dodge-skill.md) (Ag), [Inquiry](../skills/inquiry-skill.md) (Fel), [Literacy](../skills/literacy-skill.md) (Int), [Scrutiny](../skills/scrutiny-skill.md) (Per), [Speak Language](../skills/speak-language-skill.md) (Low Gothic) (Int), [Command](../skills/command-skill.md) (Fel) +10, [Intimidation](../skills/intimidate-skill.md) (S), [Tech-Use](../skills/tech-use-skill.md) (Int)
 
 **Talents:** [Melee Weapon Training](../talents/melee-weapon-training.md) (Primitive, Power), [Pistol Training](../talents/pistol-training.md) (Las, SP, Plasma), [Basic Weapon Training](../talents/basic-weapon-training.md) (Las, SP), [Air of Authority](../talents/air-of-authority.md), [Hardy](../talents/hardy.md), [Iron Discipline](../talents/iron-discipline.md), [Peer](../talents/peer.md) (Nobility), [Peer](../talents/peer.md) (Imperial Navy)
 

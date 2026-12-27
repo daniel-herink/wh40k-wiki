@@ -3,7 +3,7 @@ title: "Agri-World"
 slug: agri-world
 type: home-world
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [ow, dh2]
 tags: [home-world, line-ow, line-dh2]
 sources:
@@ -30,7 +30,7 @@ Named worlds that change these rules: [Kalto](#kalto-dh2).
 
 **Characteristic Modifiers:** +3 to any two of the following Characteristics—Fellowship, Strength, Toughness.
 
-**Skills:** All agri-world characters start with Linguistics (Low Gothic), Operate (Surface), and Scholastic Lore (Beasts).
+**Skills:** All agri-world characters start with [Linguistics](../skills/linguistics-skill.md) (Low Gothic), [Operate](../skills/operate-skill.md) (Surface), and [Scholastic Lore](../skills/scholastic-lore-skill.md) (Beasts).
 
 **Starting Wounds:** Agri-world characters begin play with +2 starting Wounds.
 
@@ -38,11 +38,11 @@ Named worlds that change these rules: [Kalto](#kalto-dh2).
 
 #### One With the Land
 
-The regiment was raised from a world steeped in agricultural tradition, raising crops and food animals for the teeming billions of the Calixis Sector. Men and women who grow up on these pastoral worlds gain a deep understanding of both flora and fauna, and can use those skills on the field of battle to their advantage and to the advantage of their comrades. These characters can get food to grow in even the harshest conditions, and are an incredible asset to regiments embroiled in long, planet-bound campaigns. Agri-world characters gain a +10 bonus to any Knowledge, Survival, or Trade Tests made to identify or otherwise interact with domesticated beasts or those with potential to be domesticated. They also gain a +10 bonus to any Knowledge, Survival, or Trade Tests made to identify, harvest, or cultivate food crops.
+The regiment was raised from a world steeped in agricultural tradition, raising crops and food animals for the teeming billions of the Calixis Sector. Men and women who grow up on these pastoral worlds gain a deep understanding of both flora and fauna, and can use those skills on the field of battle to their advantage and to the advantage of their comrades. These characters can get food to grow in even the harshest conditions, and are an incredible asset to regiments embroiled in long, planet-bound campaigns. Agri-world characters gain a +10 bonus to any Knowledge, [Survival](../skills/survival-skill.md), or [Trade](../skills/trade-skill.md) Tests made to identify or otherwise interact with domesticated beasts or those with potential to be domesticated. They also gain a +10 bonus to any Knowledge, Survival, or Trade Tests made to identify, harvest, or cultivate food crops.
 
 #### Blind to the Horror
 
-Those men and women raised on bucolic and backwater agricultural worlds have little to no experience with Imperial society at large. Most have never left their village or city, let alone their home world, and those that have possess even less awareness of the wider realm of the Imperium than most of their counterparts. These innocents make easy marks for grifters, con-men, and others who take advantage of the confused and ignorant. Agri-world characters suffer a –10 penalty to Scrutiny when using it to Oppose the Deceive Skill. Additionally, the first time an Agri-world character gains Insanity Points, he gains twice the normal amount instead.
+Those men and women raised on bucolic and backwater agricultural worlds have little to no experience with Imperial society at large. Most have never left their village or city, let alone their home world, and those that have possess even less awareness of the wider realm of the Imperium than most of their counterparts. These innocents make easy marks for grifters, con-men, and others who take advantage of the confused and ignorant. Agri-world characters suffer a –10 penalty to Scrutiny when using it to Oppose the [Deceive](../skills/deceive-skill.md) Skill. Additionally, the first time an Agri-world character gains Insanity Points, he gains twice the normal amount instead.
 
 ### Life and background
 

@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 18
 
-**Skills:** Awareness (Per) +10, Tracking (Int) +20, Swim (S)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +10, [Tracking](../skills/tracking-skill.md) (Int) +20, [Swim](../skills/swim-skill.md) (S)
 
 **Talents:** [Fearless](../talents/fearless.md)
 

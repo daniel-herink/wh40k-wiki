@@ -3,7 +3,7 @@ title: "Schola Progenium"
 slug: schola-progenium
 type: home-world
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dh1, ow]
 tags: [home-world, line-dh1, line-ow]
 sources:
@@ -62,7 +62,7 @@ All progena are instructed by grizzled drill abbots in the arts needed to defend
 
 Despite their extremely well-rounded education, the progena are largely ignorant of the Imperium’s worse elements, breeding a distain they can’t ever seem to manage to hide.
 
-**Effect:** You take a –10 penalty on all Charm, Command, Deceive and Scrutiny Tests when dealing with the worst of examples of humanity (cultists, traitors, narco-addicts, gutter scum, mutants and the like).
+**Effect:** You take a –10 penalty on all [Charm](../skills/charm-skill.md), [Command](../skills/command-skill.md), [Deceive](../skills/deceive-skill.md) and [Scrutiny](../skills/scrutiny-skill.md) Tests when dealing with the worst of examples of humanity (cultists, traitors, narco-addicts, gutter scum, mutants and the like).
 
 #### Tempered Will
 
@@ -110,7 +110,7 @@ _Source: DH1 The Inquisitor's Handbook, p. 19–21_
 
 **Characteristic Modifiers:** +3 to Willpower, and +3 to either Weapon Skill or Ballistic Skill.
 
-**Skills:** All Progena characters are Trained in Common Lore (Imperial Guard), Common Lore (Imperium), Common Lore (War), and Linguistics (High Gothic, Low Gothic).
+**Skills:** All Progena characters are Trained in [Common Lore](../skills/common-lore-skill.md) (Imperial Guard), [Common Lore](../skills/common-lore-skill.md) (Imperium), [Common Lore](../skills/common-lore-skill.md) (War), and [Linguistics](../skills/linguistics-skill.md) (High Gothic, Low Gothic).
 
 **Starting Wounds:** Progena characters begin play with +1 starting Wound.
 
@@ -142,7 +142,7 @@ Each uses the rules above for its game line, with the changes given here.
 
 While true progena are tutored in the many skills and areas of knowledge that will make them useful servants of the Imperium, the products of the Blighted Schola were equipped with knowledge of things that should not be known.
 
-**Effects:** The Acolyte gains the Forbidden Lore (Cults, Daemonology, Heresy, Psykers, and Warp) Skills as Basic Skills and begins play with 1d5+5 Corruption Points.
+**Effects:** The Acolyte gains the [Forbidden Lore](../skills/forbidden-lore-skill.md) (Cults, Daemonology, Heresy, Psykers, and Warp) Skills as Basic Skills and begins play with 1d5+5 Corruption Points.
 
 #### Conditioned Mind
 

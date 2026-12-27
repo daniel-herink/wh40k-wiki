@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 3
 
-**Skills:** Charm (Fel) +10, Command (Fel), Commerce (Int), Common Lore: Screaming Vortex (Int) +10, Deceive (Fel), Scholastic Lore (Bureaucracy) (Int), Scholastic Lore (Judgement) (Int) Scrutiny (Per)
+**Skills:** [Charm](../skills/charm-skill.md) (Fel) +10, [Command](../skills/command-skill.md) (Fel), [Commerce](../skills/commerce-skill.md) (Int), [Common Lore](../skills/common-lore-skill.md): Screaming Vortex (Int) +10, [Deceive](../skills/deceive-skill.md) (Fel), [Scholastic Lore](../skills/scholastic-lore-skill.md) (Bureaucracy) (Int), [Scholastic Lore](../skills/scholastic-lore-skill.md) (Judgement) (Int) Scrutiny (Per)
 
 **Talents:** [Cold Hearted](../talents/cold-hearted.md)
 

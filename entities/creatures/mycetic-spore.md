@@ -25,7 +25,7 @@ sources:
 
 **Wounds:** 52
 
-**Skills:** Awareness (Per) +10, Dodge (Ag) +10, Pilot (Mycetic Spore) (Ag) +20, Survival (Int) +10, Swim (S), Tracking (Int) +20
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +10, [Dodge](../skills/dodge-skill.md) (Ag) +10, [Pilot](../skills/pilot-skill.md) (Mycetic Spore) (Ag) +20, [Survival](../skills/survival-skill.md) (Int) +10, [Swim](../skills/swim-skill.md) (S), [Tracking](../skills/tracking-skill.md) (Int) +20
 
 **Talents:** [Fearless](../talents/fearless.md), [Heightened Sense](../talents/heightened-senses.md) (Hearing, Smell)
 
@@ -44,7 +44,7 @@ sources:
 
 **Plummeting Spore:** Mycetic Spores are incapable of movement once they impact with the planet’s surface. While falling, some may have the ability to angle various spines and protrusions to slightly modify their flight path. As a consequence, if encountered during flight, the Game Master should consider using the Vehicle Movement rules from RiTes of BATTle. If using these rules, the Spores are considered to have a Tactical Speed of 100 AUs. The only actions they may perform are Dodge, Tactical Manoeuvring (Half Action), or Ram. As the Spores lack a propulsion system, they may not actively adjust their speed.
 
-**Brutal Impact:** These Tyranid creatures are specifically designed to survive their impact with a prey planet. As a consequence, they do not suffer any falling damage when they impact with the ground. Further, as it approaches the planet’s surface, a Mycetic Spore may attempt to impact directly upon a nearby target. To hit the target, it must make a Challenging (+0) Pilot Test. If it succeeds, it deals 4d10 +6 damage to whatever it strikes. Targets struck by this attack become buried beneath the Mycetic Spore.
+**Brutal Impact:** These Tyranid creatures are specifically designed to survive their impact with a prey planet. As a consequence, they do not suffer any falling damage when they impact with the ground. Further, as it approaches the planet’s surface, a Mycetic Spore may attempt to impact directly upon a nearby target. To hit the target, it must make a Challenging (+0) [Pilot](../skills/pilot-skill.md) Test. If it succeeds, it deals 4d10 +6 damage to whatever it strikes. Targets struck by this attack become buried beneath the Mycetic Spore.
 
 **Limited Sentience:** Mycetic Spores have extremely primitive minds, even by Tyranid standards. Further, they are immobile once they make impact. On the ground, these creatures are insufficiently advanced to possess an instinctive behaviour. Rather, they simply attack any non-Tyranid creature that comes within range of their weapons.
 

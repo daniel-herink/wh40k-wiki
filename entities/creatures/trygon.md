@@ -25,7 +25,7 @@ sources:
 
 **Wounds:** 160
 
-**Skills:** Awareness (Per), Swim (S), Tracking (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Swim](../skills/swim-skill.md) (S), [Tracking](../skills/tracking-skill.md) (Int)
 
 **Talents:** [Ambidextrous](../talents/ambidextrous.md), [Combat Master](../talents/combat-master.md), [Fearless](../talents/fearless.md), [Furious Assault](../talents/furious-assault.md), [Heightened Senses](../talents/heightened-senses.md) (Touch), [Swift Attack](../talents/swift-attack.md), [Twoweapon Wielder](../talents/two-weapon-wielder.md) (Melee)
 

@@ -78,7 +78,7 @@ _Source: DH1 Daemon Hunter, p. 99_
 
 **Total TB:** 12
 
-**Skills:** Awareness (Per), Climb (S)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Climb](../skills/climb-skill.md) (S)
 
 **Talents:** None
 
@@ -126,7 +126,7 @@ _Source: RT The Koronus Bestiary, p. 119_
 
 **Total TB:** 12
 
-**Skills:** Athletics (S), Awareness (Per)
+**Skills:** [Athletics](../skills/athletics-skill.md) (S), [Awareness](../skills/awareness-skill.md) (Per)
 
 **Talents:** None
 
@@ -179,7 +179,7 @@ _Source: BC Tome of Decay, p. 115_
 | Armour | 1 | 2 | 2 | 4 | 2 | 2 |
 | Total defence | 13 | 14 | 14 | 16 | 14 | 14 |
 
-**Skills:** Athletics (S), Awareness (Per)
+**Skills:** [Athletics](../skills/athletics-skill.md) (S), [Awareness](../skills/awareness-skill.md) (Per)
 
 **Talents:** [Thunder Charge](../talents/thunder-charge.md)
 

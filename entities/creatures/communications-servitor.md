@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 12
 
-**Skills:** Secret Tongue (any), Speak Language (any)
+**Skills:** [Secret Tongue](../skills/secret-tongue-skill.md) (any), [Speak Language](../skills/speak-language-skill.md) (any)
 
 **Talents:** None
 

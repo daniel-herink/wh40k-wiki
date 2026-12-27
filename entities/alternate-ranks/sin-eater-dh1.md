@@ -3,7 +3,7 @@ title: "Sin Eater (DH1)"
 slug: sin-eater-dh1
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh1]
 tags: [alternate-rank, line-dh1]
 sources:
@@ -61,10 +61,10 @@ Your flesh has been covered with tattoos, brands and ritual scars. These marks, 
 | Sound Constitution | 100 | Skill | — |
 | Sound Constitution | 100 | Skill | — |
 | Sound Constitution | 100 | Skill | — |
-| Forbidden Lore (Warp) | 200 | Skill | — |
-| Forbidden Lore (Daemonology) | 200 | Skill | — |
-| Forbidden Lore (Psykers) | 200 | Skill | — |
-| Scholastic Lore (Occult) | 200 | Skill | — |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Warp) | 200 | Skill | — |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Daemonology) | 200 | Skill | — |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Psykers) | 200 | Skill | — |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Occult) | 200 | Skill | — |
 | [Strong Minded](../talents/strong-minded.md) | 200 | Talent | Wp 30, Resistance (Psychic Powers) |
 | [Fearless](../talents/fearless.md) | 300 | Talent | — |
 | [Mental Fortress](../talents/mental-fortress.md) | 300 | Talent | Wp 50, Strong Minded |

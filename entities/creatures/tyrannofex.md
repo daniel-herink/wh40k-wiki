@@ -3,7 +3,7 @@ title: "Tyrannofex"
 slug: tyrannofex
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [creature, tyranids, line-dw]
 sources:
@@ -26,7 +26,7 @@ sources:
 
 **Wounds:** 128
 
-**Skills:** Awareness (Per), Climb (S), Swim (S)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Climb](../skills/climb-skill.md) (S), [Swim](../skills/swim-skill.md) (S)
 
 **Talents:** [Crushing Blow](../talents/crushing-blow.md), [Fearless](../talents/fearless.md)
 

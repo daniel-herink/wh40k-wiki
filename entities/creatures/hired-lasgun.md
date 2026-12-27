@@ -30,7 +30,7 @@ sources:
 
 **Armour:** 4 on all locations, total defence 8
 
-**Skills:** Athletics (S), Dodge (Ag)
+**Skills:** [Athletics](../skills/athletics-skill.md) (S), [Dodge](../skills/dodge-skill.md) (Ag)
 
 **Talents:** [Nowhere to Hide](../talents/nowhere-to-hide.md)
 

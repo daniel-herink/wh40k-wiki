@@ -58,7 +58,7 @@ sources:
 
 ### Special rules
 
-The Salamander incorporates a multi-spectral auspex surveyor, accessible to the driver. This system is capable of scanning for energy emissions, motion, as well as signs of biological life. Due to the vehicle’s energy sources and the surveyor’s additional inputs, the device has a greater effective range and sensitivity than standard auspexes. A character using the surveyor gains a +30 bonus to Awareness Tests, and may make an Ordinary (+10) Tech-Use Test to detect things not normally possible with human senses, such as invisible gases, nearby signs of life, non-visible radiation, and so on. The standard range for a surveyor is 500m, though walls more than 1 m thick and certain shielding materials block the scanner.
+The Salamander incorporates a multi-spectral auspex surveyor, accessible to the driver. This system is capable of scanning for energy emissions, motion, as well as signs of biological life. Due to the vehicle’s energy sources and the surveyor’s additional inputs, the device has a greater effective range and sensitivity than standard auspexes. A character using the surveyor gains a +30 bonus to [Awareness](../skills/awareness-skill.md) Tests, and may make an Ordinary (+10) [Tech-Use](../skills/tech-use-skill.md) Test to detect things not normally possible with human senses, such as invisible gases, nearby signs of life, non-visible radiation, and so on. The standard range for a surveyor is 500m, though walls more than 1 m thick and certain shielding materials block the scanner.
 
 ## Description
 

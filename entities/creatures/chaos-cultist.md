@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 3
 
-**Skills:** Athletics (S), Awareness (Per), Common Lore (Imperium) (Int), Dodge (Ag), Linguistics (Low Gothic) (Int), Operate (Ground) (Ag), Stealth (Ag)
+**Skills:** [Athletics](../skills/athletics-skill.md) (S), [Awareness](../skills/awareness-skill.md) (Per), [Common Lore](../skills/common-lore-skill.md) (Imperium) (Int), [Dodge](../skills/dodge-skill.md) (Ag), [Linguistics](../skills/linguistics-skill.md) (Low Gothic) (Int), [Operate](../skills/operate-skill.md) (Ground) (Ag), [Stealth](../skills/stealth-skill.md) (Ag)
 
 **Talents:** [Hatred](../talents/hatred.md) (Imperial Guard)
 

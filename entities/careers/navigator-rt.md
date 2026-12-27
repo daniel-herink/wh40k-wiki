@@ -28,7 +28,7 @@ _Source: RT Core Rulebook, p. 61_
 
 ## Starting package
 
-**Starting Skills:** Common Lore (Navis Nobilite) (Int), Forbidden Lore (Navigators, Warp) (Int), Literacy (Int), Navigation (Stellar, Warp) (Int), Psyniscience (Per), Scholastic Lore (Astromancy) (Int), Speak Language (High Gothic, Low Gothic) (Int).
+**Starting Skills:** [Common Lore](../skills/common-lore-skill.md) (Navis Nobilite) (Int), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Navigators, Warp) (Int), [Literacy](../skills/literacy-skill.md) (Int), [Navigation](../skills/navigation-skill.md) (Stellar, Warp) (Int), [Psyniscience](../skills/psyniscience-skill.md) (Per), [Scholastic Lore](../skills/scholastic-lore-skill.md) (Astromancy) (Int), [Speak Language](../skills/speak-language-skill.md) (High Gothic, Low Gothic) (Int).
 
 **Starting Talents:** Navigator, Pistol Weapon Training (Universal).
 
@@ -64,21 +64,21 @@ Rank 1, 5,000–6,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Awareness | 100 | Skill | — |
-| Ciphers (Nobilite Family) | 100 | Skill | — |
-| Common Lore (Navis Nobilite) | 100 | Skill | — |
-| Common Lore (Imperial Navy) | 100 | Skill | — |
-| Forbidden Lore (Navigators) | 100 | Skill | — |
-| Forbidden Lore (Warp) | 100 | Skill | — |
-| Intimidate | 100 | Skill | — |
-| Literacy | 100 | Skill | — |
-| Navigation (Stellar) | 100 | Skill | — |
-| Navigation (Warp) | 100 | Skill | — |
-| Psyniscience | 100 | Skill | — |
-| Scholastic Lore (Astromancy) | 100 | Skill | — |
-| Secret Tongue (Rogue Trader) | 100 | Skill | — |
-| Secret Tongue (Navigator) | 100 | Skill | Fel 30 |
-| Trade (Astrographer) | 100 | Skill | — |
+| [Awareness](../skills/awareness-skill.md) | 100 | Skill | — |
+| [Ciphers](../skills/ciphers-skill.md) (Nobilite Family) | 100 | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) (Navis Nobilite) | 100 | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) (Imperial Navy) | 100 | Skill | — |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Navigators) | 100 | Skill | — |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Warp) | 100 | Skill | — |
+| [Intimidate](../skills/intimidate-skill.md) | 100 | Skill | — |
+| [Literacy](../skills/literacy-skill.md) | 100 | Skill | — |
+| [Navigation](../skills/navigation-skill.md) (Stellar) | 100 | Skill | — |
+| [Navigation](../skills/navigation-skill.md) (Warp) | 100 | Skill | — |
+| [Psyniscience](../skills/psyniscience-skill.md) | 100 | Skill | — |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Astromancy) | 100 | Skill | — |
+| [Secret Tongue](../skills/secret-tongue-skill.md) (Rogue Trader) | 100 | Skill | — |
+| [Secret Tongue](../skills/secret-tongue-skill.md) (Navigator) | 100 | Skill | Fel 30 |
+| [Trade](../skills/trade-skill.md) (Astrographer) | 100 | Skill | — |
 | [Melee Weapon Training (Primitive)](../talents/melee-weapon-training.md) | 100 | Talent | — |
 | [Resistance (Fear)](../talents/resistance.md) | 200 | Talent | — |
 | [Sound Constitution](../talents/sound-constitution.md) | 200 | Talent | — |
@@ -91,19 +91,19 @@ Rank 2, 7,000–9,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Awareness +10 | 200 | Skill | Awareness |
-| Common Lore (Navis Nobilite) +10 | 200 | Skill | Common Lore (Navis Nobilite) |
-| Common Lore (Imperial Navy) +10 | 200 | Skill | Common Lore (Imperial Navy) |
-| Contortionist | 200 | Skill | — |
-| Deceive | 200 | Skill | — |
-| Dodge | 200 | Skill | — |
-| Forbidden Lore (Navigators) +10 | 200 | Skill | Forbidden Lore (Navigators) |
-| Forbidden Lore (Warp) +10 | 200 | Skill | Forbidden Lore (Warp) |
-| Intimidate +10 | 200 | Skill | Intimidate |
-| Navigation (Stellar) +10 | 200 | Skill | Navigation (Stellar) |
-| Navigation (Warp) +10 | 200 | Skill | Navigation (Warp) |
-| Psyniscience +10 | 200 | Skill | Psyniscience |
-| Trade (Scrimshawer) | 200 | Skill | — |
+| [Awareness](../skills/awareness-skill.md) +10 | 200 | Skill | Awareness |
+| [Common Lore](../skills/common-lore-skill.md) (Navis Nobilite) +10 | 200 | Skill | Common Lore (Navis Nobilite) |
+| [Common Lore](../skills/common-lore-skill.md) (Imperial Navy) +10 | 200 | Skill | Common Lore (Imperial Navy) |
+| [Contortionist](../skills/contortionist-skill.md) | 200 | Skill | — |
+| [Deceive](../skills/deceive-skill.md) | 200 | Skill | — |
+| [Dodge](../skills/dodge-skill.md) | 200 | Skill | — |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Navigators) +10 | 200 | Skill | Forbidden Lore (Navigators) |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Warp) +10 | 200 | Skill | Forbidden Lore (Warp) |
+| [Intimidate](../skills/intimidate-skill.md) +10 | 200 | Skill | Intimidate |
+| [Navigation](../skills/navigation-skill.md) (Stellar) +10 | 200 | Skill | Navigation (Stellar) |
+| [Navigation](../skills/navigation-skill.md) (Warp) +10 | 200 | Skill | Navigation (Warp) |
+| [Psyniscience](../skills/psyniscience-skill.md) +10 | 200 | Skill | Psyniscience |
+| [Trade](../skills/trade-skill.md) (Scrimshawer) | 200 | Skill | — |
 | [Disturbing Voice](../talents/disturbing-voice.md) | 200 | Talent | — |
 | [Jaded](../talents/jaded.md) | 200 | Talent | WP 30 |
 | [Meditation](../talents/meditation.md) | 200 | Talent | — |
@@ -118,17 +118,17 @@ Rank 3, 10,000–12,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Awareness +20 | 200 | Skill | Awareness +10 |
-| Common Lore (Navis Nobilite) +20 | 200 | Skill | Common Lore (Navis Nobilite) +10 |
-| Common Lore (Imperial Navy) +20 | 200 | Skill | Common Lore (Imperial Navy) +10 |
-| Forbidden Lore (Mutants) | 200 | Skill | — |
-| Forbidden Lore (Navigators) +20 | 200 | Skill | Forbidden Lore (Navigators) +10 |
-| Forbidden Lore (Warp) +20 | 200 | Skill | Forbidden Lore (Warp) +10 |
-| Intimidate +20 | 200 | Skill | Intimidate +10 |
-| Psyniscience +20 | 200 | Skill | Psyniscience +10 |
-| Scholastic Lore (Astromancy) +10 | 200 | Skill | Scholastic Lore (Astromancy) |
-| Secret Tongue (Underdeck) | 200 | Skill | — |
-| Trade (Astrographer) +10 | 200 | Skill | Trade (Astrographer) |
+| [Awareness](../skills/awareness-skill.md) +20 | 200 | Skill | Awareness +10 |
+| [Common Lore](../skills/common-lore-skill.md) (Navis Nobilite) +20 | 200 | Skill | Common Lore (Navis Nobilite) +10 |
+| [Common Lore](../skills/common-lore-skill.md) (Imperial Navy) +20 | 200 | Skill | Common Lore (Imperial Navy) +10 |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Mutants) | 200 | Skill | — |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Navigators) +20 | 200 | Skill | Forbidden Lore (Navigators) +10 |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Warp) +20 | 200 | Skill | Forbidden Lore (Warp) +10 |
+| [Intimidate](../skills/intimidate-skill.md) +20 | 200 | Skill | Intimidate +10 |
+| [Psyniscience](../skills/psyniscience-skill.md) +20 | 200 | Skill | Psyniscience +10 |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Astromancy) +10 | 200 | Skill | Scholastic Lore (Astromancy) |
+| [Secret Tongue](../skills/secret-tongue-skill.md) (Underdeck) | 200 | Skill | — |
+| [Trade](../skills/trade-skill.md) (Astrographer) +10 | 200 | Skill | Trade (Astrographer) |
 | [Dark Soul](../talents/dark-soul.md) | 200 | Talent | — |
 | [Decadence](../talents/decadence.md) | 200 | Talent | T 30 |
 | [Foresight](../talents/foresight.md) | 200 | Talent | Int 30 |
@@ -145,18 +145,18 @@ Rank 4, 13,000–16,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Command | 200 | Skill | — |
-| Contortionist +10 | 200 | Skill | Contortionist |
-| Deceive +10 | 200 | Skill | Deceive |
-| Dodge +10 | 200 | Skill | Dodge |
-| Evaluate | 200 | Skill | — |
-| Forbidden Lore (Mutants) +10 | 200 | Skill | Forbidden Lore (Mutants) |
-| Forbidden Lore (Pirates) | 200 | Skill | — |
-| Interrogation | 200 | Skill | — |
-| Navigation (Surface) | 200 | Skill | — |
-| Scholastic Lore (Astromancy) +20 | 200 | Skill | Scholastic Lore (Astromancy) +10 |
-| Trade (Astrographer) +20 | 200 | Skill | Trade (Astrographer) +10 |
-| Trade (Scrimshawer) | 200 | Skill | — |
+| [Command](../skills/command-skill.md) | 200 | Skill | — |
+| [Contortionist](../skills/contortionist-skill.md) +10 | 200 | Skill | Contortionist |
+| [Deceive](../skills/deceive-skill.md) +10 | 200 | Skill | Deceive |
+| [Dodge](../skills/dodge-skill.md) +10 | 200 | Skill | Dodge |
+| [Evaluate](../skills/evaluate-skill.md) | 200 | Skill | — |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Mutants) +10 | 200 | Skill | Forbidden Lore (Mutants) |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Pirates) | 200 | Skill | — |
+| [Interrogation](../skills/interrogation-skill.md) | 200 | Skill | — |
+| [Navigation](../skills/navigation-skill.md) (Surface) | 200 | Skill | — |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Astromancy) +20 | 200 | Skill | Scholastic Lore (Astromancy) +10 |
+| [Trade](../skills/trade-skill.md) (Astrographer) +20 | 200 | Skill | Trade (Astrographer) +10 |
+| [Trade](../skills/trade-skill.md) (Scrimshawer) | 200 | Skill | — |
 | [Light Sleeper](../talents/light-sleeper.md) | 200 | Talent | Per 30 |
 | [Navigator Power](../talents/navigator-power.md) | 200 | Talent | — |
 | [Peer (Nobility)](../talents/peer.md) | 200 | Talent | Fel 30 |
@@ -172,18 +172,18 @@ Rank 5, 17,000–20,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Command +10 | 200 | Skill | Command |
-| Common Lore (Koronus Expanse) | 200 | Skill | — |
-| Common Lore (Rogue Traders) | 200 | Skill | — |
-| Contortionist +20 | 200 | Skill | Contortionist +10 |
-| Deceive +20 | 200 | Skill | Deceive +10 |
-| Dodge +20 | 200 | Skill | Dodge +10 |
-| Evaluate +10 | 200 | Skill | Evaluate |
-| Forbidden Lore (Mutants) +20 | 200 | Skill | Forbidden Lore (Mutants) +10 |
-| Forbidden Lore (Pirates) +10 | 200 | Skill | Forbidden Lore (Pirates) |
-| Forbidden Lore (Xenos) | 200 | Skill | — |
-| Interrogation +10 | 200 | Skill | Interrogation |
-| Scholastic Lore (Legend) | 200 | Skill | — |
+| [Command](../skills/command-skill.md) +10 | 200 | Skill | Command |
+| [Common Lore](../skills/common-lore-skill.md) (Koronus Expanse) | 200 | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) (Rogue Traders) | 200 | Skill | — |
+| [Contortionist](../skills/contortionist-skill.md) +20 | 200 | Skill | Contortionist +10 |
+| [Deceive](../skills/deceive-skill.md) +20 | 200 | Skill | Deceive +10 |
+| [Dodge](../skills/dodge-skill.md) +20 | 200 | Skill | Dodge +10 |
+| [Evaluate](../skills/evaluate-skill.md) +10 | 200 | Skill | Evaluate |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Mutants) +20 | 200 | Skill | Forbidden Lore (Mutants) +10 |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Pirates) +10 | 200 | Skill | Forbidden Lore (Pirates) |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Xenos) | 200 | Skill | — |
+| [Interrogation](../skills/interrogation-skill.md) +10 | 200 | Skill | Interrogation |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Legend) | 200 | Skill | — |
 | [Air of Authority](../talents/air-of-authority.md) | 200 | Talent | Fel 30 |
 | [Armour of Contempt](../talents/armour-of-contempt.md) | 200 | Talent | WP 40 |
 | [Navigator Power](../talents/navigator-power.md) | 200 | Talent | — |
@@ -199,20 +199,20 @@ Rank 6, 21,000–24,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Command +20 | 200 | Skill | Command +10 |
-| Common Lore (Imperium) | 200 | Skill | — |
-| Common Lore (Koronus Expanse) +10 | 200 | Skill | Common Lore (Koronus Expanse) |
-| Common Lore (Rogue Traders) +10 | 200 | Skill | Common Lore (Rogue Traders) |
-| Evaluate +20 | 200 | Skill | Evaluate +10 |
-| Forbidden Lore (Pirates) +20 | 200 | Skill | Forbidden Lore (Pirates) +10 |
-| Forbidden Lore (Xenos) +10 | 200 | Skill | Forbidden Lore (Xenos) |
-| Interrogation +20 | 200 | Skill | Interrogation +10 |
-| Pilot (Space Craft) | 200 | Skill | — |
-| Scholastic Lore (Legend ) +10 | 200 | Skill | Scholastic Lore (Legend) |
-| Scholastic Lore (Occult) | 200 | Skill | — |
-| Scrutiny | 200 | Skill | — |
-| Sleight of Hand | 200 | Skill | — |
-| Swim | 200 | Skill | — |
+| [Command](../skills/command-skill.md) +20 | 200 | Skill | Command +10 |
+| [Common Lore](../skills/common-lore-skill.md) (Imperium) | 200 | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) (Koronus Expanse) +10 | 200 | Skill | Common Lore (Koronus Expanse) |
+| [Common Lore](../skills/common-lore-skill.md) (Rogue Traders) +10 | 200 | Skill | Common Lore (Rogue Traders) |
+| [Evaluate](../skills/evaluate-skill.md) +20 | 200 | Skill | Evaluate +10 |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Pirates) +20 | 200 | Skill | Forbidden Lore (Pirates) +10 |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Xenos) +10 | 200 | Skill | Forbidden Lore (Xenos) |
+| [Interrogation](../skills/interrogation-skill.md) +20 | 200 | Skill | Interrogation +10 |
+| [Pilot](../skills/pilot-skill.md) (Space Craft) | 200 | Skill | — |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Legend ) +10 | 200 | Skill | Scholastic Lore (Legend) |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Occult) | 200 | Skill | — |
+| [Scrutiny](../skills/scrutiny-skill.md) | 200 | Skill | — |
+| [Sleight of Hand](../skills/sleight-of-hand-skill.md) | 200 | Skill | — |
+| [Swim](../skills/swim-skill.md) | 200 | Skill | — |
 | [Die Hard](../talents/die-hard.md) | 200 | Talent | WP 40 |
 | [Navigator Power](../talents/navigator-power.md) | 200 | Talent | — |
 | [Nerves of Steel](../talents/nerves-of-steel.md) | 200 | Talent | — |
@@ -226,17 +226,17 @@ Rank 7, 25,000–29,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Common Lore (Imperium) +10 | 200 | Skill | Common Lore (Imperium) |
-| Common Lore (Koronus Expanse) +20 | 200 | Skill | Common Lore (Koronus Expanse) +10 |
-| Common Lore (Rogue Traders) +20 | 200 | Skill | Common Lore (Rogue Traders) +10 |
-| Forbidden Lore (Xenos) +20 | 200 | Skill | Forbidden Lore (Xenos) +10 |
-| Pilot (Space Craft) +10 | 200 | Skill | Pilot (Space Craft) |
-| Scholastic Lore (Legend ) +20 | 200 | Skill | Scholastic Lore (Legend) +10 |
-| Scholastic Lore (Occult) +10 | 200 | Skill | Scholastic Lore (Occult) |
-| Scrutiny +10 | 200 | Skill | Scrutiny |
-| Sleight of Hand +10 | 200 | Skill | Sleight of Hand |
-| Survival | 200 | Skill | — |
-| Swim +10 | 200 | Skill | Swim |
+| [Common Lore](../skills/common-lore-skill.md) (Imperium) +10 | 200 | Skill | Common Lore (Imperium) |
+| [Common Lore](../skills/common-lore-skill.md) (Koronus Expanse) +20 | 200 | Skill | Common Lore (Koronus Expanse) +10 |
+| [Common Lore](../skills/common-lore-skill.md) (Rogue Traders) +20 | 200 | Skill | Common Lore (Rogue Traders) +10 |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Xenos) +20 | 200 | Skill | Forbidden Lore (Xenos) +10 |
+| [Pilot](../skills/pilot-skill.md) (Space Craft) +10 | 200 | Skill | Pilot (Space Craft) |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Legend ) +20 | 200 | Skill | Scholastic Lore (Legend) +10 |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Occult) +10 | 200 | Skill | Scholastic Lore (Occult) |
+| [Scrutiny](../skills/scrutiny-skill.md) +10 | 200 | Skill | Scrutiny |
+| [Sleight of Hand](../skills/sleight-of-hand-skill.md) +10 | 200 | Skill | Sleight of Hand |
+| [Survival](../skills/survival-skill.md) | 200 | Skill | — |
+| [Swim](../skills/swim-skill.md) +10 | 200 | Skill | Swim |
 | [Blind Fighting](../talents/blind-fighting.md) | 200 | Talent | Per 30 |
 | [Double Team](../talents/double-team.md) | 200 | Talent | — |
 | [Iron Discipline](../talents/iron-discipline.md) | 200 | Talent | WP 30, Command |
@@ -253,13 +253,13 @@ Rank 8, 30,000–34,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Common Lore (Imperium) +20 | 200 | Skill | Common Lore (Imperium) +10 |
-| Pilot (Space Craft) +20 | 200 | Skill | Pilot (Space Craft) +10 |
-| Scholastic Lore (Occult) +20 | 200 | Skill | Scholastic Lore (Occult) +10 |
-| Scrutiny +20 | 200 | Skill | Scrutiny +10 |
-| Sleight of Hand +20 | 200 | Skill | Sleight of Hand +10 |
-| Survival +10 | 200 | Skill | Survival |
-| Swim +20 | 200 | Skill | Swim +10 |
+| [Common Lore](../skills/common-lore-skill.md) (Imperium) +20 | 200 | Skill | Common Lore (Imperium) +10 |
+| [Pilot](../skills/pilot-skill.md) (Space Craft) +20 | 200 | Skill | Pilot (Space Craft) +10 |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Occult) +20 | 200 | Skill | Scholastic Lore (Occult) +10 |
+| [Scrutiny](../skills/scrutiny-skill.md) +20 | 200 | Skill | Scrutiny +10 |
+| [Sleight of Hand](../skills/sleight-of-hand-skill.md) +20 | 200 | Skill | Sleight of Hand +10 |
+| [Survival](../skills/survival-skill.md) +10 | 200 | Skill | Survival |
+| [Swim](../skills/swim-skill.md) +20 | 200 | Skill | Swim +10 |
 | [Navigator Power](../talents/navigator-power.md) | 200 | Talent | — |
 | [Heightened Senses (Sight)](../talents/heightened-senses.md) | 200 | Talent | — |
 | [Marksman](../talents/marksman.md) | 200 | Talent | BS 35 |

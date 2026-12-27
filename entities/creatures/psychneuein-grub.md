@@ -3,7 +3,7 @@ title: "Psychneuein Grub"
 slug: psychneuein-grub
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [creature, beasts-and-monsters, line-dw]
 sources:
@@ -26,7 +26,7 @@ sources:
 
 **Armour:** None
 
-**Skills:** Concealment (Ag)
+**Skills:** [Concealment](../skills/concealment-skill.md) (Ag)
 
 **Talents:** None
 
@@ -52,7 +52,7 @@ Psychneuein grubs are typically around a metre long and ooze a greyish mucous as
 
 ### Psychneuein Infestation
 
-Those unfortunate enough to be host to a clutch of Psychneuein eggs have an extremely short life expectancy, and can look forward to an agonising and maddening demise as their brain and nervous system are devoured by ravenous larvae. A character suffering from Psychneuein Infestation will die after a number of hours equal to his Toughness characteristic. As long as the final stages have not begun, this can be averted with delicate neurosurgery, requiring an Arduous (–40) Medicae Test taking 1d5 hours to successfully locate and remove the eggs. Failure means that some or all of the eggs remain. This Test can only be attempted once—repeated brain surgery in a short space of time is inadvisable at the best of times.
+Those unfortunate enough to be host to a clutch of Psychneuein eggs have an extremely short life expectancy, and can look forward to an agonising and maddening demise as their brain and nervous system are devoured by ravenous larvae. A character suffering from Psychneuein Infestation will die after a number of hours equal to his Toughness characteristic. As long as the final stages have not begun, this can be averted with delicate neurosurgery, requiring an Arduous (–40) [Medicae](../skills/medicae-skill.md) Test taking 1d5 hours to successfully locate and remove the eggs. Failure means that some or all of the eggs remain. This Test can only be attempted once—repeated brain surgery in a short space of time is inadvisable at the best of times.
 
 ### The Agony of Birth
 

@@ -26,7 +26,7 @@ sources:
 
 **Armour:** None
 
-**Skills:** Dodge (Ag), Navigation (Interplanetary, System Specific) (Int) +20, Pilot (Spacecraft) (Ag) +20, Scholastic Lore (Astrography) (Int) +10, Scrutiny (Per), Tech Use (Int)
+**Skills:** [Dodge](../skills/dodge-skill.md) (Ag), [Navigation](../skills/navigation-skill.md) (Interplanetary, System Specific) (Int) +20, [Pilot](../skills/pilot-skill.md) (Spacecraft) (Ag) +20, [Scholastic Lore](../skills/scholastic-lore-skill.md) (Astrography) (Int) +10, [Scrutiny](../skills/scrutiny-skill.md) (Per), [Tech Use](../skills/tech-use-skill.md) (Int)
 
 **Talents:** [Lightning Reflexes](../talents/lightning-reflexes.md), [Rapid Reaction](../talents/rapid-reaction.md), [Total Recall](../talents/total-recall.md)
 
@@ -42,7 +42,7 @@ sources:
 
 **Rudimentary MIU:** The Mind Impulse Units provided to Lathe-Pilots are only of the simplest, most basic design. They are only capable of interfacing with their designated vessel’s machine spirit.
 
-**Native Guide:** Lathe-pilots specialise in navigating through their home systems, or any system for which they have been prepared. They gain a +20 bonus to all Navigation (Space) Tests while guiding their vessel through familiar areas. Furthermore, the Lathe-pilot adds an additional two Degrees of Success to any successful Navigation (Space Test) and ignores the Hazards of Navigation special rule when navigating within the Lathes System.
+**Native Guide:** Lathe-pilots specialise in navigating through their home systems, or any system for which they have been prepared. They gain a +20 bonus to all [Navigation](../skills/navigation-skill.md) (Space) Tests while guiding their vessel through familiar areas. Furthermore, the Lathe-pilot adds an additional two Degrees of Success to any successful Navigation (Space Test) and ignores the Hazards of Navigation special rule when navigating within the Lathes System.
 
 _Source: DH1 The Lost Dataslate (The Lathe Worlds Companion), p. 7_
 

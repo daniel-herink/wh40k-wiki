@@ -3,7 +3,7 @@ title: "Banisher (DH1)"
 slug: banisher-dh1
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh1]
 tags: [alternate-rank, line-dh1]
 sources:
@@ -45,17 +45,17 @@ To be a Banisher is to seek out knowledge many believe is best left buried. They
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Awareness | 100 | Skill | — |
-| Common Lore (Ecclesiarchy) | 100 | Skill | — |
-| Common Lore (Imperial Creed) | 100 | Skill | — |
-| Inquiry | 100 | Skill | — |
-| Literacy | 100 | Skill | — |
+| [Awareness](../skills/awareness-skill.md) | 100 | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) (Ecclesiarchy) | 100 | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) (Imperial Creed) | 100 | Skill | — |
+| [Inquiry](../skills/inquiry-skill.md) | 100 | Skill | — |
+| [Literacy](../skills/literacy-skill.md) | 100 | Skill | — |
 | [Hatred (Daemons)](../talents/hatred.md) | 100 | Talent | — |
 | [Melee Weapon Training (Primitive)](../talents/melee-weapon-training.md) | 100 | Talent | — |
 | [Pistol Training (Primitive)](../talents/pistol-training.md) | 100 | Talent | — |
-| Drive (Ground Vehicle) | 200 | Skill | — |
-| Forbidden Lore (Daemonology) | 200 | Skill | — |
-| Scholastic Lore (Occult) | 200 | Skill | — |
+| [Drive](../skills/drive-skill.md) (Ground Vehicle) | 200 | Skill | — |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Daemonology) | 200 | Skill | — |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Occult) | 200 | Skill | — |
 | [Chem Geld](../talents/chem-geld.md) | 200 | Talent | — |
 | [Speed Reading](../talents/speed-reading.md) | 200 | Talent | — |
 | [Unremarkable](../talents/unremarkable.md) | 200 | Talent | — |

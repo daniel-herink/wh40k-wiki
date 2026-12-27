@@ -29,7 +29,7 @@ sources:
 
 **Total TB:** 3
 
-**Skills:** Awareness (Per) +10, Dodge (Ag) +20
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +10, [Dodge](../skills/dodge-skill.md) (Ag) +20
 
 **Talents:** [Fearless](../talents/fearless.md), [Hard Target](../talents/hard-target.md), [Lightning Reflexes](../talents/lightning-reflexes.md), [Preternatural Speed](../talents/preternatural-speed.md), [Resistance](../talents/resistance.md) (Cold), [Swift Attack](../talents/swift-attack.md)
 

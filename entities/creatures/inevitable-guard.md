@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 4
 
-**Skills:** Awareness (Per) +10, Dodge (Ag), Intimidate (S), Parry (WS) +10, Scrutiny (Per) +10
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +10, [Dodge](../skills/dodge-skill.md) (Ag), [Intimidate](../skills/intimidate-skill.md) (S), [Parry](../skills/parry-skill.md) (WS) +10, [Scrutiny](../skills/scrutiny-skill.md) (Per) +10
 
 **Talents:** [Disturbing Voice](../talents/disturbing-voice.md), [Resistance](../talents/resistance.md) (Psychic Powers), [Weapon Training](../talents/weapon-training.md) (Shocking, Primary, SP)
 

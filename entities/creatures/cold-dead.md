@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 15
 
-**Skills:** Awareness (Per)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per)
 
 **Talents:** [Resistance](../talents/resistance.md) (Psychic), [Melee Weapon Training](../talents/melee-weapon-training.md) (Primitive)
 

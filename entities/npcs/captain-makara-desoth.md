@@ -29,7 +29,7 @@ sources:
 
 **Total TB:** 3
 
-**Skills:** Awareness (Per), Carouse (T), Command (Fel), Concealment (Ag), Dodge +10 (Ag), Intimidate +10 (S), Pilot (Voidship) (Ag), Scrutiny (Per), Shadowing (Ag), Silent Move (Ag)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Carouse](../skills/carouse-skill.md) (T), [Command](../skills/command-skill.md) (Fel), [Concealment](../skills/concealment-skill.md) (Ag), [Dodge](../skills/dodge-skill.md) +10 (Ag), [Intimidate](../skills/intimidate-skill.md) +10 (S), [Pilot](../skills/pilot-skill.md) (Voidship) (Ag), [Scrutiny](../skills/scrutiny-skill.md) (Per), [Shadowing](../skills/shadowing-skill.md) (Ag), [Silent Move](../skills/silent-move-skill.md) (Ag)
 
 **Talents:** [Air of Authority](../talents/air-of-authority.md), [Ambidextrous](../talents/ambidextrous.md), [Basic Weapon Training](../talents/basic-weapon-training.md) (Universal), [Battle Rage](../talents/battle-rage.md), [Berserk Charge](../talents/berserk-charge.md), [Blade Master](../talents/blademaster.md), [Crushing Blow](../talents/crushing-blow.md), [Jaded](../talents/jaded.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Universal), [Pistol Weapon Training](../talents/pistol-weapon-training.md) (Universal), [Swift Attack](../talents/swift-attack.md), [Two Weapon Wielder](../talents/two-weapon-wielder.md) (Melee), [Wall of Steel](../talents/wall-of-steel.md)
 

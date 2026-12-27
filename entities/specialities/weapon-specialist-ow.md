@@ -21,7 +21,7 @@ Only War [Guardsman speciality](specialities.md).
 
 **Starting Aptitudes:** Agility, Ballistic Skill, Fellowship, Fieldcraft, Finesse, Weapon Skill.
 
-**Starting Skills:** Athletics or Survival, Navigate (Surface), Common Lore (Imperial Guard, War).
+**Starting Skills:** [Athletics](../skills/athletics-skill.md) or [Survival](../skills/survival-skill.md), [Navigate](../skills/navigate-skill.md) (Surface), [Common Lore](../skills/common-lore-skill.md) (Imperial Guard, War).
 
 **Starting Talents:** [Lasgun Barrage](../talents/lasgun-barrage.md) or [Rapid Reload](../talents/rapid-reload.md), [Weapon Training](../talents/weapon-training.md) (choose 3 excluding Heavy and Exotic).
 
@@ -61,15 +61,15 @@ With just a look, the Weapon Specialist signals his Comrade to lay down a coordi
 | Ballistic Skill – Intermediate | Characteristic | Ballistic Skill – Simple |
 | Weapon Skill – Simple | Characteristic | — |
 | Weapon Skill – Intermediate | Characteristic | Weapon Skill – Simple |
-| Athletics† | Skill | — |
-| Athletics +10 | Skill | Athletics |
-| Common Lore (Imperial Guard) +10 | Skill | Common Lore (Imperial Guard) |
-| Common Lore (War) +10 | Skill | Common Lore (War) |
-| Dodge | Skill | — |
-| Dodge +10 | Skill | Dodge |
-| Navigate (Surface) +10 | Skill | Navigate (Surface) |
-| Survival† | Skill | — |
-| Survival +10 | Skill | Survival |
+| [Athletics](../skills/athletics-skill.md)† | Skill | — |
+| [Athletics](../skills/athletics-skill.md) +10 | Skill | Athletics |
+| [Common Lore](../skills/common-lore-skill.md) (Imperial Guard) +10 | Skill | Common Lore (Imperial Guard) |
+| [Common Lore](../skills/common-lore-skill.md) (War) +10 | Skill | Common Lore (War) |
+| [Dodge](../skills/dodge-skill.md) | Skill | — |
+| [Dodge](../skills/dodge-skill.md) +10 | Skill | Dodge |
+| [Navigate](../skills/navigate-skill.md) (Surface) +10 | Skill | Navigate (Surface) |
+| [Survival](../skills/survival-skill.md)† | Skill | — |
+| [Survival](../skills/survival-skill.md) +10 | Skill | Survival |
 | [Arms Master](../talents/arms-master.md) | Talent | WS 40, BS 40, Weapon Training (any two) |
 | [Crack Shot](../talents/crack-shot.md) | Talent | BS 50 |
 | [Deadeye Shot](../talents/deadeye-shot.md) | Talent | BS 30 |

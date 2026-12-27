@@ -31,7 +31,7 @@ sources:
 
 **Armour:** 1 on all locations, total defence 9
 
-**Skills:** Awareness (Per) +20, Common Lore (Adeptus Mechanicus) (Int) +20, Command (Fel) +20, Interrogation (WP) +10, Intimidate (S) +10, Scrutiny (Per) +30, Tech-Use (Int) +20
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +20, [Common Lore](../skills/common-lore-skill.md) (Adeptus Mechanicus) (Int) +20, [Command](../skills/command-skill.md) (Fel) +20, [Interrogation](../skills/interrogation-skill.md) (WP) +10, [Intimidate](../skills/intimidate-skill.md) (S) +10, [Scrutiny](../skills/scrutiny-skill.md) (Per) +30, [Tech-Use](../skills/tech-use-skill.md) (Int) +20
 
 **Talents:** [Luminen Shock](../talents/luminen-shock.md), [Mechadendrite Use](../talents/mechadendrite-use.md) (Utility), [Prosanguine](../talents/prosanguine.md), [Weapon Tech](../talents/weapon-tech.md)
 

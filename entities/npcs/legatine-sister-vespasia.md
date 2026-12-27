@@ -25,7 +25,7 @@ sources:
 
 **Wounds:** 22
 
-**Skills:** Awareness (Per) +10, Climb (S), Common Lore (Imperium, Imperial Creed, War) (Int) +10, Command (Fel) +20, Forbidden Lore (Heresy, Mutants), Interrogation (WP), Intimidate (S), Literacy (Int), Medicae (Int), Performer (singer) (Fel), Speak Language (Low Gothic, High Gothic) (Int), Search (Per), Scrutiny (Per)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +10, [Climb](../skills/climb-skill.md) (S), [Common Lore](../skills/common-lore-skill.md) (Imperium, Imperial Creed, War) (Int) +10, [Command](../skills/command-skill.md) (Fel) +20, [Forbidden Lore](../skills/forbidden-lore-skill.md) (Heresy, Mutants), [Interrogation](../skills/interrogation-skill.md) (WP), [Intimidate](../skills/intimidate-skill.md) (S), [Literacy](../skills/literacy-skill.md) (Int), [Medicae](../skills/medicae-skill.md) (Int), [Performer](../skills/performer-skill.md) (singer) (Fel), [Speak Language](../skills/speak-language-skill.md) (Low Gothic, High Gothic) (Int), [Search](../skills/search-skill.md) (Per), [Scrutiny](../skills/scrutiny-skill.md) (Per)
 
 **Talents:** [Basic Weapon Training](../talents/basic-weapon-training.md) (Bolt, Las, SP), [Blademaster](../talents/blademaster.md), [Hatred](../talents/hatred.md) (Heretics, Daemons), [Melee Weapon Training](../talents/melee-weapon-training.md) (Primitive, Chain, Shock, Power), [Iron Discipline](../talents/iron-discipline.md), [Nerves of Steel](../talents/nerves-of-steel.md), [Pistol Training](../talents/pistol-training.md) (Bolt, Las, SP), [Resistance](../talents/resistance.md) (Fear), Unshakeable Faith. Touched by the Fates (2 Fate Points), [Pure Faith](../talents/pure-faith.md), Wrath of the Righteous. See The Inquisitor’s Handbook for more information regarding this
 

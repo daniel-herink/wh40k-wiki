@@ -3,7 +3,7 @@ title: "Saboteur (DH1)"
 slug: saboteur-dh1
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh1]
 tags: [alternate-rank, line-dh1]
 sources:
@@ -34,21 +34,21 @@ Becoming a Saboteur is a matter of willingness and requirement; the service whic
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Chem-Use | 100 | Skill | — |
-| Chem-Use +10 | 200 | Skill | Chem-Use |
-| Chem-Use +20 | 300 | Skill | Chem-Use +10 |
-| Concealment | 100 | Skill | — |
-| Concealment +10 | 200 | Skill | Concealment |
-| Concealment +20 | 300 | Skill | Concealment +10 |
-| Demolition | 100 | Skill | — |
-| Demolition +10 | 200 | Skill | Demolition |
-| Demolition +20 | 300 | Skill | Demolition +10 |
-| Disguise | 100 | Skill | — |
-| Disguise +10 | 200 | Skill | Disguise |
-| Security | 100 | Skill | — |
-| Security +10 | 200 | Skill | Security |
-| Security +20 | 300 | Skill | Security +10 |
-| Tech-Use | 200 | Skill | — |
+| [Chem-Use](../skills/chem-use-skill.md) | 100 | Skill | — |
+| [Chem-Use](../skills/chem-use-skill.md) +10 | 200 | Skill | Chem-Use |
+| [Chem-Use](../skills/chem-use-skill.md) +20 | 300 | Skill | Chem-Use +10 |
+| [Concealment](../skills/concealment-skill.md) | 100 | Skill | — |
+| [Concealment](../skills/concealment-skill.md) +10 | 200 | Skill | Concealment |
+| [Concealment](../skills/concealment-skill.md) +20 | 300 | Skill | Concealment +10 |
+| [Demolition](../skills/demolition-skill.md) | 100 | Skill | — |
+| [Demolition](../skills/demolition-skill.md) +10 | 200 | Skill | Demolition |
+| [Demolition](../skills/demolition-skill.md) +20 | 300 | Skill | Demolition +10 |
+| [Disguise](../skills/disguise-skill.md) | 100 | Skill | — |
+| [Disguise](../skills/disguise-skill.md) +10 | 200 | Skill | Disguise |
+| [Security](../skills/security-skill.md) | 100 | Skill | — |
+| [Security](../skills/security-skill.md) +10 | 200 | Skill | Security |
+| [Security](../skills/security-skill.md) +20 | 300 | Skill | Security +10 |
+| [Tech-Use](../skills/tech-use-skill.md) | 200 | Skill | — |
 | [Unremarkable](../talents/unremarkable.md) | 100 | Talent | — |
 | [Concealed Cavity](../talents/concealed-cavity.md) | 100 | Talent | — |
 

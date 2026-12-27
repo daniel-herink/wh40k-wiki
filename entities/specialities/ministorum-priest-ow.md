@@ -21,7 +21,7 @@ Only War [Support Specialist speciality](specialities.md).
 
 **Starting Aptitudes:** Fellowship, Leadership, Perception, Social, Strength, Weapon Skill, Willpower.
 
-**Starting Skills:** Charm or Inquiry, Common Lore (Ecclesiarchy), Forbidden Lore (Heresy), Scholastic Lore (Imperial Creed).
+**Starting Skills:** [Charm](../skills/charm-skill.md) or [Inquiry](../skills/inquiry-skill.md), [Common Lore](../skills/common-lore-skill.md) (Ecclesiarchy), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Heresy), [Scholastic Lore](../skills/scholastic-lore-skill.md) (Imperial Creed).
 
 **Starting Talents:** [Hatred](../talents/hatred.md) (Any), [Unshakeable Faith](../talents/unshakeable-faith.md), [Weapon Training](../talents/weapon-training.md) (Chain, Las or Solid Projectile, Flame, Low-Tech).
 
@@ -61,14 +61,14 @@ The Ministorum Priest’s Comrade forcefully recites litanies, inspiring all tho
 | Strength – Intermediate | Characteristic | Strength – Simple |
 | Weapon Skill – Simple | Characteristic | — |
 | Weapon Skill – Intermediate | Characteristic | Weapon Skill – Simple |
-| Charm† | Skill | — |
-| Charm +10 | Skill | Charm |
-| Common Lore (Ecclesiarchy) +10 | Skill | Common Lore (Ecclesiarchy) |
-| Forbidden Lore (Heresy) +10 | Skill | Forbidden Lore (Heresy) |
-| Inquiry† | Skill | — |
-| Inquiry +10 | Skill | Inquiry |
-| Parry | Skill | — |
-| Parry +10 | Skill | Parry |
+| [Charm](../skills/charm-skill.md)† | Skill | — |
+| [Charm](../skills/charm-skill.md) +10 | Skill | Charm |
+| [Common Lore](../skills/common-lore-skill.md) (Ecclesiarchy) +10 | Skill | Common Lore (Ecclesiarchy) |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Heresy) +10 | Skill | Forbidden Lore (Heresy) |
+| [Inquiry](../skills/inquiry-skill.md)† | Skill | — |
+| [Inquiry](../skills/inquiry-skill.md) +10 | Skill | Inquiry |
+| [Parry](../skills/parry-skill.md) | Skill | — |
+| [Parry](../skills/parry-skill.md) +10 | Skill | Parry |
 | [Air of Authority](../talents/air-of-authority.md) | Talent | Fel 30 |
 | [Counter Attack](../talents/counter-attack.md) | Talent | WS 40 |
 | [Crushing Blow](../talents/crushing-blow.md) | Talent | WS 40 |

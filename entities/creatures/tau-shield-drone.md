@@ -3,7 +3,7 @@ title: "Tau Shield Drone"
 slug: tau-shield-drone
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [creature, tau-empire, line-dw]
 sources:
@@ -38,7 +38,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Wounds:** 15
 
-**Skills:** Acrobatics (Ag), Awareness (Per), Dodge (Ag)
+**Skills:** [Acrobatics](../skills/acrobatics-skill.md) (Ag), [Awareness](../skills/awareness-skill.md) (Per), [Dodge](../skills/dodge-skill.md) (Ag)
 
 **Talents:** [Fearless](../talents/fearless.md)
 
@@ -48,7 +48,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 #### Special rules
 
-**Slaved Devotion:** Drones are assigned to accompany a single individual and programmed to protect him at all costs. They will always remain within 2 metres of their owner. If the owner is killed another Tau equipped with a Drone Controller may attempt to take control of the Drone by passing a Very Hard (–30) Tech Use Test.
+**Slaved Devotion:** Drones are assigned to accompany a single individual and programmed to protect him at all costs. They will always remain within 2 metres of their owner. If the owner is killed another Tau equipped with a Drone Controller may attempt to take control of the Drone by passing a Very Hard (–30) [Tech Use](../skills/tech-use-skill.md) Test.
 
 **Tau Shield Projector:** The Shield Drone and all characters within two metres of it are protected by its shield projector from attacks originating from more than two metres away. The shield has a Protection Rating of 45 and Overloads on a roll of 01–10.
 
@@ -102,7 +102,7 @@ _Source: DW Mark of the Xenos, p. 17–19_
 
 **Armour:** None (5 All)
 
-**Skills:** Acrobatics (Ag), Awareness (Per), Dodge (Ag)
+**Skills:** [Acrobatics](../skills/acrobatics-skill.md) (Ag), [Awareness](../skills/awareness-skill.md) (Per), [Dodge](../skills/dodge-skill.md) (Ag)
 
 **Talents:** [Fearless](../talents/fearless.md)
 
@@ -112,7 +112,7 @@ _Source: DW Mark of the Xenos, p. 17–19_
 
 #### Special rules
 
-**Slaved Devotion:** Drones are assigned to accompany a single individual and programmed to protect him at all costs. They will always remain within 2 metres of their owner. If the owner is killed, another Tau equipped with a Drone Controller may attempt to take control of the Drone by passing a Very Hard (–30) Tech Use Test.
+**Slaved Devotion:** Drones are assigned to accompany a single individual and programmed to protect him at all costs. They will always remain within 2 metres of their owner. If the owner is killed, another Tau equipped with a Drone Controller may attempt to take control of the Drone by passing a Very Hard (–30) [Tech Use](../skills/tech-use-skill.md) Test.
 
 **Tau Shield Projector:** The Shield Drone and all characters within two metres of it are protected by its shield projector from attacks originating from more than two metres away. The shield has a Protection Rating of 45 and Overloads on a roll of 01-10.
 

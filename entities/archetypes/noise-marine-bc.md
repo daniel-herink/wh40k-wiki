@@ -3,7 +3,7 @@ title: "Noise Marine (BC)"
 slug: noise-marine-bc
 type: bc-archetype
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [bc]
 tags: [archetype, line-bc]
 sources:
@@ -23,7 +23,7 @@ Black Crusade [archetype](archetypes.md).
 
 **Characteristic Bonus:** A Noise Marine gains +5 Perception, +5 Ballistic Skill, 15 Corruption Points, and +9 Infamy
 
-**Starting Skills:** Awareness +10, Common Lore (any one), Dodge +10, Deceive, Forbidden Lore (Daemonology) or (Heresy), Intimidate, Interrogation or Intimidate +10
+**Starting Skills:** [Awareness](../skills/awareness-skill.md) +10, [Common Lore](../skills/common-lore-skill.md) (any one), [Dodge](../skills/dodge-skill.md) +10, [Deceive](../skills/deceive-skill.md), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Daemonology) or (Heresy), [Intimidate](../skills/intimidate-skill.md), [Interrogation](../skills/interrogation-skill.md) or [Intimidate](../skills/intimidate-skill.md) +10
 
 **Starting Talents:** [Ancient Warrior](../talents/ancient-warrior.md), [Deadeye Shot](../talents/deadeye-shot.md), [Disturbing Voice](../talents/disturbing-voice.md) or [Hip Shooting](../talents/hip-shooting.md), [Exotic Weapon Training](../talents/exotic-weapon-training.md) (Sonic Blaster), [Jaded](../talents/jaded.md), [Lightning Reflexes](../talents/lightning-reflexes.md), [Light Sleeper](../talents/light-sleeper.md), [Marksman](../talents/marksman.md) or [Sharpshooter](../talents/sharpshooter.md), [Mimic](../talents/mimic.md)
 

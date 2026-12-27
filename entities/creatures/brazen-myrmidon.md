@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 9
 
-**Skills:** Athletics (S), Awareness (Per), Dodge (Ag), Intimidate (S) +10, Parry (WS) +20, Survival (Per)
+**Skills:** [Athletics](../skills/athletics-skill.md) (S), [Awareness](../skills/awareness-skill.md) (Per), [Dodge](../skills/dodge-skill.md) (Ag), [Intimidate](../skills/intimidate-skill.md) (S) +10, [Parry](../skills/parry-skill.md) (WS) +20, [Survival](../skills/survival-skill.md) (Per)
 
 **Talents:** [Ambidextrous](../talents/ambidextrous.md), [Battle Rage](../talents/battle-rage.md), [Berserk Charge](../talents/berserk-charge.md), [Blademaster](../talents/blademaster.md), [Combat Master](../talents/combat-master.md), [Crippling Strike](../talents/crippling-strike.md), [Crushing Blow](../talents/crushing-blow.md), [Frenzy](../talents/frenzy.md), [Furious Assault](../talents/furious-assault.md), [Lightning Attack](../talents/lightning-attack.md), [Swift Attack](../talents/swift-attack.md), [Two-Weapon Wielder](../talents/two-weapon-wielder.md)
 

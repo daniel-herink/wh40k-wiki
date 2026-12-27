@@ -3,7 +3,7 @@ title: "Soul Sight"
 slug: soul-sight
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh1, rt]
 tags: [psychic-power, divination, line-dh1, line-rt]
 sources:
@@ -33,7 +33,7 @@ Discipline: [Divination](../psychic-disciplines/divination.md)
 
 Diviners are said to be able to read a person’s shifting aura, the ghost self they unconsciously project into the warp. From observing the nature of this aura, they can learn many things about a person’s emotions and feelings: from their current emotions, to habitual moods, to their levels of injury, and even any addictions or madness they may suffer from.
 
-When this power is manifested, the diviner may try to read the aura of any person they can see as a Full Action. This requires a successful Psyniscience Test with each degree of success granting him more information. The diviner must manifest this power each time he wishes to view an additional person’s aura.
+When this power is manifested, the diviner may try to read the aura of any person they can see as a Full Action. This requires a successful [Psyniscience](../skills/psyniscience-skill.md) Test with each degree of success granting him more information. The diviner must manifest this power each time he wishes to view an additional person’s aura.
 
 **Soul Sight results**
 
@@ -48,7 +48,7 @@ _Source: DH1 Core Rulebook, p. 174_
 
 ### Rogue Trader
 
-As a Full Action, you may Test Psyniscience to read the aura of an individual within your line of sight. If your target is aware that you are using this power, he may attempt to resist by making this an Opposed Skill Test, pitting your Psyniscience skill against his Willpower. You gain a bonus to this Test equal to +5 times the Technique’s Psy Rating. Targets with a Dark Pact are always aware of attempts to read their aura, and impose a -30 penalty to Psyniscience Tests to do so as per the Mask of Seeming. Each degree of success on the Psyniscience Test determines how much information you garner:
+As a Full Action, you may Test Psyniscience to read the aura of an individual within your line of sight. If your target is aware that you are using this power, he may attempt to resist by making this an Opposed Skill Test, pitting your [Psyniscience](../skills/psyniscience-skill.md) skill against his Willpower. You gain a bonus to this Test equal to +5 times the Technique’s Psy Rating. Targets with a Dark Pact are always aware of attempts to read their aura, and impose a -30 penalty to Psyniscience Tests to do so as per the Mask of Seeming. Each degree of success on the Psyniscience Test determines how much information you garner:
 
 Basic Success, Hue: Detect the three strongest emotions the target is currently experiencing, race, and if they have any Psychic Discipline Powers. You also gain a general impression of the target’s mental and physical health (though not a precisely quantified value). You may also tell whether the target is an Untouchable or Null.
 

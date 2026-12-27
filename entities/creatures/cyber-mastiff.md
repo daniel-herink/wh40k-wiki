@@ -36,7 +36,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Wounds:** 8
 
-**Skills:** Awareness (Per +10), Concealment (Ag +10), Silent Move (Ag +10), Swim (S), Tracking (Int +20)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per +10), [Concealment](../skills/concealment-skill.md) (Ag +10), [Silent Move](../skills/silent-move-skill.md) (Ag +10), [Swim](../skills/swim-skill.md) (S), [Tracking](../skills/tracking-skill.md) (Int +20)
 
 **Talents:** [Double Team](../talents/double-team.md), [Fearless](../talents/fearless.md)
 
@@ -74,7 +74,7 @@ _Source: DH1 The Inquisitor's Handbook, p. 144_
 
 **Total TB:** 3
 
-**Skills:** Awareness (Per) +20, Dodge (Ag) +10, Stealth (Ag) +20, Survival (Per) +20
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +20, [Dodge](../skills/dodge-skill.md) (Ag) +10, [Stealth](../skills/stealth-skill.md) (Ag) +20, [Survival](../skills/survival-skill.md) (Per) +20
 
 **Talents:** [Fearless](../talents/fearless.md), [Heightened Senses](../talents/heightened-senses.md) (Smell)
 

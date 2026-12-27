@@ -31,7 +31,7 @@ sources:
 
 **Total TB:** 8
 
-**Skills:** Awareness (Per) +20, Forbidden Lore (Adeptus Mechancius, the Warp) (Int), Interrogation (WP) +10, Logic (Int) +10, Linguistics (Techna-lingua) (Int) +10, Navigation (Surface) +10, Operate (Surface) (Ag) +10, Scrutiny (Int) +10, Survival (Per) +10, Tech-Use (Int) +10
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +20, [Forbidden Lore](../skills/forbidden-lore-skill.md) (Adeptus Mechancius, the Warp) (Int), [Interrogation](../skills/interrogation-skill.md) (WP) +10, [Logic](../skills/logic-skill.md) (Int) +10, [Linguistics](../skills/linguistics-skill.md) (Techna-lingua) (Int) +10, [Navigation](../skills/navigation-skill.md) (Surface) +10, [Operate](../skills/operate-skill.md) (Surface) (Ag) +10, [Scrutiny](../skills/scrutiny-skill.md) (Int) +10, [Survival](../skills/survival-skill.md) (Per) +10, [Tech-Use](../skills/tech-use-skill.md) (Int) +10
 
 **Talents:** [Cold Hearted](../talents/cold-hearted.md), [Corpus Conversion](../talents/corpus-conversion.md), [Disturbing Voice](../talents/disturbing-voice.md), [Iron Jaw](../talents/iron-jaw.md), [Total Recall](../talents/total-recall.md), [Two-Weapon Wielder](../talents/two-weapon-wielder.md) (Melee)
 

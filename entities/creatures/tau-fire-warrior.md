@@ -40,7 +40,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Total TB:** 3
 
-**Skills:** Awareness (Per), Command (Fel), Common Lore (Tau Empire) (Int), Dodge (Ag), Medicae (Int), Scholastic Lore (Tau War Doctrine) (Int) +10
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Command](../skills/command-skill.md) (Fel), [Common Lore](../skills/common-lore-skill.md) (Tau Empire) (Int), [Dodge](../skills/dodge-skill.md) (Ag), [Medicae](../skills/medicae-skill.md) (Int), [Scholastic Lore](../skills/scholastic-lore-skill.md) (Tau War Doctrine) (Int) +10
 
 **Talents:** [Bonding Ritual](../talents/bonding-ritual.md), [Combat Formation](../talents/combat-formation.md), [Fire Caste Weapon Training](../talents/fire-caste-weapon-training.md), [Greater than the Sum](../talents/greater-than-the-sum.md), [Supporting Fire](../talents/supporting-fire.md)
 
@@ -75,7 +75,7 @@ _Source: RT Twilight Crusade, p. 115_
 
 **Wounds:** 12
 
-**Skills:** Awareness (Per), Common Lore (Tau Empire) (Int), Speak Language (Tau) (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Common Lore](../skills/common-lore-skill.md) (Tau Empire) (Int), [Speak Language](../skills/speak-language-skill.md) (Tau) (Int)
 
 **Talents:** [Exotic Weapon Training](../talents/exotic-weapon-training.md) (Tau Pulse Weapons)
 

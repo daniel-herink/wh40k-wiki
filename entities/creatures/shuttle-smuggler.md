@@ -33,7 +33,7 @@ sources:
 | Armour | 1 | 1 | 1 | 3 | 1 | 1 |
 | Total defence | 4 | 4 | 4 | 6 | 4 | 4 |
 
-**Skills:** Commerce (Int) +10, Deceive (Fel) +10, Dodge (Ag), Forbidden Lore (Criminal Cartels and Smugglers, Port Aquila), Navigate (Stellar) (Int), Operate (Aeronautica Spacecraft) (Ag), Security (Int) +10, Stealth (Ag)
+**Skills:** [Commerce](../skills/commerce-skill.md) (Int) +10, [Deceive](../skills/deceive-skill.md) (Fel) +10, [Dodge](../skills/dodge-skill.md) (Ag), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Criminal Cartels and Smugglers, Port Aquila), [Navigate](../skills/navigate-skill.md) (Stellar) (Int), [Operate](../skills/operate-skill.md) (Aeronautica Spacecraft) (Ag), [Security](../skills/security-skill.md) (Int) +10, [Stealth](../skills/stealth-skill.md) (Ag)
 
 **Talents:** [Enemy](../talents/enemy.md) (Greater Askellon Trade Combine, Imperial Navy)
 

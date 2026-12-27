@@ -25,7 +25,7 @@ sources:
 
 **Wounds:** 25
 
-**Skills:** Climb (S), Demolition (Int), Dodge (Ag)
+**Skills:** [Climb](../skills/climb-skill.md) (S), [Demolition](../skills/demolition-skill.md) (Int), [Dodge](../skills/dodge-skill.md) (Ag)
 
 **Talents:** [Basic Weapon Training](../talents/basic-weapon-training.md) (Flamer, SP), [Bulging Biceps](../talents/bulging-biceps.md), [Die Hard](../talents/die-hard.md), [Fearless](../talents/fearless.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Primitive), [Pistol Weapon Training](../talents/pistol-weapon-training.md) (Flamer, SP), [True Grit](../talents/true-grit.md), [Sprint](../talents/sprint.md)
 

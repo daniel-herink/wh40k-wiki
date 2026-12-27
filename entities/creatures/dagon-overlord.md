@@ -26,7 +26,7 @@ sources:
 
 **Wounds:** 180
 
-**Skills:** Awareness (Per), Climb (S), Swim (S)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Climb](../skills/climb-skill.md) (S), [Swim](../skills/swim-skill.md) (S)
 
 **Talents:** [Ambidextrous](../talents/ambidextrous.md), [Combat Master](../talents/combat-master.md), [Crushing Blow](../talents/crushing-blow.md), [Fearless](../talents/fearless.md), [Heightened Senses](../talents/heightened-senses.md) (All), [Psy Rating](../talents/psy-rating.md) (8), [Two-Weapon wielder](../talents/two-weapon-wielder.md) (Melee), [Swift Attack](../talents/swift-attack.md), [Lightning Attack](../talents/lightning-attack.md)
 

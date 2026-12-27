@@ -25,7 +25,7 @@ sources:
 
 **Wounds:** 14
 
-**Skills:** Awareness (Per), Charm (Fel), Barter (Fel), Command (Fel), Common Lore (Imperium, Merchant, Underworld) (Int), Deceive (Fel), Evaluate (Int), Intimidate (S), Inquiry (Fel), Literacy (Int), Trade (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Charm](../skills/charm-skill.md) (Fel), [Barter](../skills/barter-skill.md) (Fel), [Command](../skills/command-skill.md) (Fel), [Common Lore](../skills/common-lore-skill.md) (Imperium, Merchant, Underworld) (Int), [Deceive](../skills/deceive-skill.md) (Fel), [Evaluate](../skills/evaluate-skill.md) (Int), [Intimidate](../skills/intimidate-skill.md) (S), [Inquiry](../skills/inquiry-skill.md) (Fel), [Literacy](../skills/literacy-skill.md) (Int), [Trade](../skills/trade-skill.md) (Int)
 
 **Talents:** [Air of Authority](../talents/air-of-authority.md), [Decadence](../talents/decadence.md), [Exotic Weapon Training](../talents/exotic-weapon-training.md) (Needle Pistol), [Jaded](../talents/jaded.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Power, Primitive), [Paranoia](../talents/paranoia.md), [Pistol Training](../talents/pistol-training.md) (Bolt, Las, Primitive), [Peer](../talents/peer.md) (Government, Nobility, Underworld)
 

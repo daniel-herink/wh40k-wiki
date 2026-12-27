@@ -3,7 +3,7 @@ title: "Deathwatch Keeper (DW)"
 slug: deathwatch-keeper-dw
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dw]
 tags: [advanced-speciality, line-dw]
 sources:
@@ -54,25 +54,25 @@ A Keeper holds a special place within the ranks of the Deathwatch and has direct
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Charm | 200 | Skill | — |
-| Charm +10 | 200 | Skill | Charm |
-| Charm +20 | 200 | Skill | Charm +10 |
-| Command | 400 | Skill | — |
-| Command +10 | 400 | Skill | Command |
-| Command +20 | 400 | Skill | Command +10 |
-| Ciphers (Imperial Codes) | 200 | Skill | — |
-| Deceive | 400 | Skill | — |
-| Evaluate | 400 | Skill | — |
-| Evaluate +10 | 400 | Skill | Evaluate |
-| Drive (any) | 800 | Skill | — |
-| Drive (any) +10 | 800 | Skill | Drive (any) |
-| Navigation (Stellar) | 400 | Skill | — |
-| Navigation (Stellar) +10 | 400 | Skill | Navigation (Stellar) |
-| Navigation (Stellar) +20 | 400 | Skill | Navigation (Stellar) +10 |
-| Pilot (any) | 800 | Skill | — |
-| Pilot (any) +10 | 800 | Skill | Pilot (any) |
-| Pilot (any) +20 | 800 | Skill | Pilot (any) +10 |
-| Tactics (Orbital Drop Procedures) | 200 | Skill | — |
+| [Charm](../skills/charm-skill.md) | 200 | Skill | — |
+| [Charm](../skills/charm-skill.md) +10 | 200 | Skill | Charm |
+| [Charm](../skills/charm-skill.md) +20 | 200 | Skill | Charm +10 |
+| [Command](../skills/command-skill.md) | 400 | Skill | — |
+| [Command](../skills/command-skill.md) +10 | 400 | Skill | Command |
+| [Command](../skills/command-skill.md) +20 | 400 | Skill | Command +10 |
+| [Ciphers](../skills/ciphers-skill.md) (Imperial Codes) | 200 | Skill | — |
+| [Deceive](../skills/deceive-skill.md) | 400 | Skill | — |
+| [Evaluate](../skills/evaluate-skill.md) | 400 | Skill | — |
+| [Evaluate](../skills/evaluate-skill.md) +10 | 400 | Skill | Evaluate |
+| [Drive](../skills/drive-skill.md) (any) | 800 | Skill | — |
+| [Drive](../skills/drive-skill.md) (any) +10 | 800 | Skill | Drive (any) |
+| [Navigation](../skills/navigation-skill.md) (Stellar) | 400 | Skill | — |
+| [Navigation](../skills/navigation-skill.md) (Stellar) +10 | 400 | Skill | Navigation (Stellar) |
+| [Navigation](../skills/navigation-skill.md) (Stellar) +20 | 400 | Skill | Navigation (Stellar) +10 |
+| [Pilot](../skills/pilot-skill.md) (any) | 800 | Skill | — |
+| [Pilot](../skills/pilot-skill.md) (any) +10 | 800 | Skill | Pilot (any) |
+| [Pilot](../skills/pilot-skill.md) (any) +20 | 800 | Skill | Pilot (any) +10 |
+| [Tactics](../skills/tactics-skill.md) (Orbital Drop Procedures) | 200 | Skill | — |
 | [Chosen Representative†](../talents/chosen-representative.md) | 1000 | Talent | Fel 30 |
 | [Foresight](../talents/foresight.md) | 500 | Talent | Int 30 |
 | [Good Reputation (Adeptus Astartes)](../talents/good-reputation.md) | 1000 | Talent | Fel 50+, Peer (Adeptus Astartes) |

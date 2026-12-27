@@ -22,7 +22,7 @@ Black Crusade [archetype](archetypes.md).
 
 **Characteristic Bonus:** Apostates gain +5 Fellowship
 
-**Starting Skills:** Awareness, Charm, Command, Deceive, Scholastic Lore (any three), Forbidden Lore (any three), Inquiry, Dodge or Parry, Intimidate or Commerce, Charm +10 or Deceive +10, Command +10 or Inquiry +10, Security or Stealth or Logic
+**Starting Skills:** [Awareness](../skills/awareness-skill.md), [Charm](../skills/charm-skill.md), [Command](../skills/command-skill.md), [Deceive](../skills/deceive-skill.md), [Scholastic Lore](../skills/scholastic-lore-skill.md) (any three), [Forbidden Lore](../skills/forbidden-lore-skill.md) (any three), [Inquiry](../skills/inquiry-skill.md), [Dodge](../skills/dodge-skill.md) or [Parry](../skills/parry-skill.md), [Intimidate](../skills/intimidate-skill.md) or [Commerce](../skills/commerce-skill.md), [Charm](../skills/charm-skill.md) +10 or [Deceive](../skills/deceive-skill.md) +10, [Command](../skills/command-skill.md) +10 or [Inquiry](../skills/inquiry-skill.md) +10, [Security](../skills/security-skill.md) or [Stealth](../skills/stealth-skill.md) or [Logic](../skills/logic-skill.md)
 
 **Starting Talents:** [Air of Authority](../talents/air-of-authority.md), [Hatred](../talents/hatred.md) (any one), [Peer](../talents/peer.md) (any one), [Total Recall](../talents/total-recall.md), [Unshakeable Will](../talents/unshakeable-will.md), [Weapon Training](../talents/weapon-training.md) (Las, Primary), [Disturbing Voice](../talents/disturbing-voice.md) or [Radiant Presence](../talents/radiant-presence.md), [Polyglot](../talents/polyglot.md) or [Mimic](../talents/mimic.md), [Inspire Wrath](../talents/inspire-wrath.md) or [Iron Discipline](../talents/iron-discipline.md) or [Lesser Minion of Chaos](../talents/lesser-minion-of-chaos.md)
 
@@ -34,7 +34,7 @@ Black Crusade [archetype](archetypes.md).
 
 ### Serpent’s Tongue
 
-The Apostate is a master of infiltration, deception, and seduction, allowing him to ingratiate himself with organisations who would normally kill him on sight. Once per game session, the Apostate may make a Challenging Charm or Deceive Test to gain the Peer Talent with one organisation of his choice for the remainder of the session. If the Apostate has a Fellowship of 55 or higher, he can gain the Peer (2) Talent for a chosen organisation instead.
+The Apostate is a master of infiltration, deception, and seduction, allowing him to ingratiate himself with organisations who would normally kill him on sight. Once per game session, the Apostate may make a Challenging [Charm](../skills/charm-skill.md) or [Deceive](../skills/deceive-skill.md) Test to gain the Peer Talent with one organisation of his choice for the remainder of the session. If the Apostate has a Fellowship of 55 or higher, he can gain the Peer (2) Talent for a chosen organisation instead.
 
 _Source: BC Core Rulebook, p. 63–64_
 

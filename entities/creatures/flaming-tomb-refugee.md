@@ -3,7 +3,7 @@ title: "Flaming Tomb Refugee"
 slug: flaming-tomb-refugee
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [creature, heretics-and-cultists, line-bc]
 sources:
@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 3
 
-**Skills:** Acrobatics (Ag) +10, Climb (S) +10, Dodge (Ag) +10, Intimidate (S) +10, Survival (Per) +20
+**Skills:** [Acrobatics](../skills/acrobatics-skill.md) (Ag) +10, [Climb](../skills/climb-skill.md) (S) +10, [Dodge](../skills/dodge-skill.md) (Ag) +10, [Intimidate](../skills/intimidate-skill.md) (S) +10, [Survival](../skills/survival-skill.md) (Per) +20
 
 **Talents:** [Double Team](../talents/double-team.md), [Unremarkable](../talents/unremarkable.md)
 

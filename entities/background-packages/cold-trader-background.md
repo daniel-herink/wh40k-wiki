@@ -3,7 +3,7 @@ title: "Cold Trader"
 slug: cold-trader-background
 type: background-package
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dh1]
 tags: [background-package, line-dh1]
 sources:
@@ -22,7 +22,7 @@ Dark Heresy [background package](background-packages.md), chosen at character cr
 
 ## Effects
 
-**Skills:** The character treats Forbidden Lore (Xenos) and Tech-Use as Basic skills.
+**Skills:** The character treats [Forbidden Lore](../skills/forbidden-lore-skill.md) (Xenos) and [Tech-Use](../skills/tech-use-skill.md) as Basic skills.
 
 **Talents:** The character gains one the following:
 

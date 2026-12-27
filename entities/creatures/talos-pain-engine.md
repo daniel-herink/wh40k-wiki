@@ -29,7 +29,7 @@ sources:
 
 **Total TB:** 9
 
-**Skills:** Awareness (Per), Intimidate (S) +10, Parry (WS)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Intimidate](../skills/intimidate-skill.md) (S) +10, [Parry](../skills/parry-skill.md) (WS)
 
 **Talents:** [Fearless](../talents/fearless.md), [Frenzy](../talents/frenzy.md), [Lightning Attack](../talents/lightning-attack.md)
 

@@ -25,7 +25,7 @@ sources:
 
 **Wounds:** 13
 
-**Skills:** Awareness (Per), Psyniscience (WP) +10
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Psyniscience](../skills/psyniscience-skill.md) (WP) +10
 
 **Talents:** None
 

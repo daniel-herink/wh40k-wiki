@@ -3,7 +3,7 @@ title: "Medicae Dhunn"
 slug: medicae-dhunn
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [npc, people-of-the-imperium, line-dw]
 sources:
@@ -26,7 +26,7 @@ sources:
 
 **Armour:** None
 
-**Skills:** Awareness (Per), Climb (S), Lore: Common (War) (Jericho Reach) (Imperial Guard) (Int), Deceive (Fel) +20, Speak Language (Low Gothic) (Int), Swim (S), Survival (Space Hulk) (Int), Trade (Chymist) (Int) +10, Medicae (Int), Lore: Scholastic (Chymistry) (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Climb](../skills/climb-skill.md) (S), [Lore: Common](../skills/common-lore-skill.md) (War) (Jericho Reach) (Imperial Guard) (Int), [Deceive](../skills/deceive-skill.md) (Fel) +20, [Speak Language](../skills/speak-language-skill.md) (Low Gothic) (Int), [Swim](../skills/swim-skill.md) (S), [Survival](../skills/survival-skill.md) (Space Hulk) (Int), [Trade](../skills/trade-skill.md) (Chymist) (Int) +10, [Medicae](../skills/medicae-skill.md) (Int), [Lore: Scholastic](../skills/scholastic-lore-skill.md) (Chymistry) (Int)
 
 **Talents:** [Orthoproxy](../talents/orthoproxy.md)
 
@@ -38,7 +38,7 @@ sources:
 
 ### Special rules
 
-**Medicae:** Note that Dhunn’s medicae training means little should he be required to provide medical assistance to a [Space Marine](../creatures/space-marine.md). If requested or ordered to do so, he must pass a Challenging (+0) Willpower Test to overcome his awe at such a task. If he fails, he suffers a –20 penalty to the subsequent Medicae Test.
+**Medicae:** Note that Dhunn’s medicae training means little should he be required to provide medical assistance to a [Space Marine](../creatures/space-marine.md). If requested or ordered to do so, he must pass a Challenging (+0) Willpower Test to overcome his awe at such a task. If he fails, he suffers a –20 penalty to the subsequent [Medicae](../skills/medicae-skill.md) Test.
 
 _Source: DW Ark of Lost Souls, p. 143_
 

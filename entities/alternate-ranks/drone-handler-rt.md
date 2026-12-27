@@ -3,7 +3,7 @@ title: "Drone Handler (RT)"
 slug: drone-handler-rt
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [rt]
 tags: [alternate-rank, line-rt]
 sources:
@@ -45,19 +45,19 @@ Talents and traits introduced here: [Priority Fire](../talents/priority-fire.md)
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Awareness +10 | 100 | Skill | Awareness |
-| Blather | 100 | Skill | — |
-| Common Lore (Tech) | 100 | Skill | — |
-| Scholastic Lore (Chymistry) | 100 | Skill | — |
-| Trade (Armourer) | 100 | Skill | — |
-| Trade (Chymist) | 100 | Skill | — |
-| Trade (Technomat) | 100 | Skill | — |
-| Common Lore (Tech) +10 | 200 | Skill | Common Lore (Tech) |
-| Evaluate | 200 | Skill | — |
-| Forbidden Lore (Xenos) | 200 | Skill | — |
+| [Awareness](../skills/awareness-skill.md) +10 | 100 | Skill | Awareness |
+| [Blather](../skills/blather-skill.md) | 100 | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) (Tech) | 100 | Skill | — |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Chymistry) | 100 | Skill | — |
+| [Trade](../skills/trade-skill.md) (Armourer) | 100 | Skill | — |
+| [Trade](../skills/trade-skill.md) (Chymist) | 100 | Skill | — |
+| [Trade](../skills/trade-skill.md) (Technomat) | 100 | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) (Tech) +10 | 200 | Skill | Common Lore (Tech) |
+| [Evaluate](../skills/evaluate-skill.md) | 200 | Skill | — |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Xenos) | 200 | Skill | — |
 | [Technical Knock](../talents/technical-knock.md) | 200 | Talent | Int 30 |
-| Common Lore (Tech) +20 | 300 | Skill | Common Lore (Tech) +10 |
-| Tech-Use +20 | 300 | Skill | Tech-Use +10 |
+| [Common Lore](../skills/common-lore-skill.md) (Tech) +20 | 300 | Skill | Common Lore (Tech) +10 |
+| [Tech-Use](../skills/tech-use-skill.md) +20 | 300 | Skill | Tech-Use +10 |
 | [Master of Technology](../talents/master-of-technology.md) | 300 | Talent | Scholastic Lore (Tau Empire), Common Lore (War) |
 | [Priority Fire](../talents/priority-fire.md) | 300 | Talent | Per 35, Quick Draw |
 | [Quick Draw](../talents/quick-draw.md) | 300 | Talent | — |

@@ -49,7 +49,7 @@ Storm Troopers are skilled with wearing and maintaining their carapace armour—
 
 ### [Specialist: Field Command](../traits/specialist-field-command.md)
 
-All Storm Troopers are trained to use their initiative and be aggressive on the battlefield. Particularly talented Troopers are singled out for field commands and given the extra training and skills to lead men in battle. One per combat, the Storm Trooper may, as a Full Action, choose to direct allies within range of his voice (this could also include those who can hear his voice over a vox or via psychic means) with a successful Challenging (+0) Command Test. Those under his direction gain a +2 to their Initiative scores and may reroll failed Ballistic Skill Tests (for using personal weapons, not those on a vehicle or any other outside source) for that turn.
+All Storm Troopers are trained to use their initiative and be aggressive on the battlefield. Particularly talented Troopers are singled out for field commands and given the extra training and skills to lead men in battle. One per combat, the Storm Trooper may, as a Full Action, choose to direct allies within range of his voice (this could also include those who can hear his voice over a vox or via psychic means) with a successful Challenging (+0) [Command](../skills/command-skill.md) Test. Those under his direction gain a +2 to their Initiative scores and may reroll failed Ballistic Skill Tests (for using personal weapons, not those on a vehicle or any other outside source) for that turn.
 
 ### [Specialist: Drop Trooper](../traits/specialist-drop-trooper.md)
 
@@ -83,13 +83,13 @@ Rank 9, 13,000–16,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Awareness +10 | 700 | Skill | Awareness |
-| Chem Use +10 | 700 | Skill | Chem Use |
-| Command +10 | 700 | Skill | Command |
-| Concealment +10 | 700 | Skill | Concealment |
-| Interrogation +10 | 700 | Skill | Interrogation |
-| Intimidation +10 | 700 | Skill | Intimidation |
-| Silent Move +10 | 700 | Skill | Silent Move |
+| [Awareness](../skills/awareness-skill.md) +10 | 700 | Skill | Awareness |
+| [Chem Use](../skills/chem-use-skill.md) +10 | 700 | Skill | Chem Use |
+| [Command](../skills/command-skill.md) +10 | 700 | Skill | Command |
+| [Concealment](../skills/concealment-skill.md) +10 | 700 | Skill | Concealment |
+| [Interrogation](../skills/interrogation-skill.md) +10 | 700 | Skill | Interrogation |
+| [Intimidation](../skills/intimidate-skill.md) +10 | 700 | Skill | Intimidation |
+| [Silent Move](../skills/silent-move-skill.md) +10 | 700 | Skill | Silent Move |
 | [Swift Attack](../talents/swift-attack.md) | 700 | Talent | WS 35 |
 | [Sound Constitution](../talents/sound-constitution.md) | 700 | Talent | — |
 | Athletic Mastery | 500 | Mastered Skill | — |
@@ -99,7 +99,7 @@ Rank 9, 13,000–16,999 xp.
 | [Peer (Imperial Guard)](../talents/peer.md) | 700 | Influence Talent | Fel 30 |
 | [Exotic Weapon Training (Choose One)](../talents/exotic-weapon-training.md) | 500 | Talent | — |
 | [Strong Minded](../talents/strong-minded.md) | 500 | Talent | WP 30, Resistance (Psychic Powers) |
-| Secret Tongue (Throne Agent) | 500 | Skill | — |
+| [Secret Tongue](../skills/secret-tongue-skill.md) (Throne Agent) | 500 | Skill | — |
 
 ### Rank 10
 
@@ -107,13 +107,13 @@ Rank 10, 17,000–20,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Awareness +20 | 700 | Skill | Awareness +10 |
-| Chem Use +20 | 700 | Skill | Chem Use +10 |
-| Command +20 | 700 | Skill | Command +10 |
-| Concealment +20 | 700 | Skill | Concealment +10 |
-| Interrogation +20 | 700 | Skill | Interrogation +10 |
-| Intimidation +20 | 700 | Skill | Intimidation +10 |
-| Silent Move +20 | 700 | Skill | Silent Move +10 |
+| [Awareness](../skills/awareness-skill.md) +20 | 700 | Skill | Awareness +10 |
+| [Chem Use](../skills/chem-use-skill.md) +20 | 700 | Skill | Chem Use +10 |
+| [Command](../skills/command-skill.md) +20 | 700 | Skill | Command +10 |
+| [Concealment](../skills/concealment-skill.md) +20 | 700 | Skill | Concealment +10 |
+| [Interrogation](../skills/interrogation-skill.md) +20 | 700 | Skill | Interrogation +10 |
+| [Intimidation](../skills/intimidate-skill.md) +20 | 700 | Skill | Intimidation +10 |
+| [Silent Move](../skills/silent-move-skill.md) +20 | 700 | Skill | Silent Move +10 |
 | [Lightning Attack](../talents/lightning-attack.md) | 700 | Talent | Swift Attack |
 | [Sound Constitution](../talents/sound-constitution.md) | 700 | Talent | — |
 | Driving Mastery | 400 | Mastered Skill | — |

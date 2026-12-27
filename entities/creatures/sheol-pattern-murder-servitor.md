@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 14
 
-**Skills:** Acrobatics (Ag) +10, Awareness (Per) +10, Climb (S) +20, Concealment (Ag) +10, Dodge (Ag) +10, Search (Per) +10, Silent Move (Ag) +20, Tracking (Int) +20
+**Skills:** [Acrobatics](../skills/acrobatics-skill.md) (Ag) +10, [Awareness](../skills/awareness-skill.md) (Per) +10, [Climb](../skills/climb-skill.md) (S) +20, [Concealment](../skills/concealment-skill.md) (Ag) +10, [Dodge](../skills/dodge-skill.md) (Ag) +10, [Search](../skills/search-skill.md) (Per) +10, [Silent Move](../skills/silent-move-skill.md) (Ag) +20, [Tracking](../skills/tracking-skill.md) (Int) +20
 
 **Talents:** [Ambidextrous](../talents/ambidextrous.md), [Berserk Charge](../talents/berserk-charge.md), [Crippling Strike](../talents/crippling-strike.md), [Crushing Blow](../talents/crushing-blow.md), [Frenzy](../talents/frenzy.md), [Lightning Reflexes](../talents/lightning-reflexes.md), [Step Aside](../talents/step-aside.md), [Swift Attack](../talents/swift-attack.md), [Two Weapon Wielder](../talents/two-weapon-wielder.md) (Melee)
 

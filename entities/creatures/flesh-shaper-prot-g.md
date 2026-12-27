@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 3
 
-**Skills:** Awareness (Per) +10, Charm (Fel), Common Lore (Melancholia) (Int), Deceive (Fel), Forbidden Lore (Heresy) (Int), Linguistics (Int) +10, Medicae (Int), Navigation (Surface) (Int) +10, Parry (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +10, [Charm](../skills/charm-skill.md) (Fel), [Common Lore](../skills/common-lore-skill.md) (Melancholia) (Int), [Deceive](../skills/deceive-skill.md) (Fel), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Heresy) (Int), [Linguistics](../skills/linguistics-skill.md) (Int) +10, [Medicae](../skills/medicae-skill.md) (Int), [Navigation](../skills/navigation-skill.md) (Surface) (Int) +10, [Parry](../skills/parry-skill.md) (Int)
 
 **Gear:** Enclosed animal skin suit with built-in rebreather, 2 clips rifle ammo, 2 doses of Rose
 

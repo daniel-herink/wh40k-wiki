@@ -3,7 +3,7 @@ title: "Legend of the Expanse (RT)"
 slug: legend-of-the-expanse-rt
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [rt]
 tags: [alternate-rank, line-rt]
 sources:
@@ -48,14 +48,14 @@ Talents and traits introduced here: [Legendary](../talents/legendary.md), [Watch
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
 | [Paranoia](../talents/paranoia.md) | 100 | Talent | — |
-| Charm +20 | 200 | Skill | Charm +10 |
-| Command +20 | 200 | Skill | Command +10 |
-| Commerce +20 | 200 | Skill | Commerce +10 |
-| Intimidate +20 | 200 | Skill | Intimidate +10 |
-| Invocation +20 | 200 | Skill | Invocation +10 |
-| Pilot (Choose One) +20 (x2) | 200 | Skill | Pilot (Choose One) +10 |
-| Psyniscience +20 | 200 | Skill | Psyniscience +10 |
-| Tech-Use +20 | 200 | Skill | Tech-Use +10 |
+| [Charm](../skills/charm-skill.md) +20 | 200 | Skill | Charm +10 |
+| [Command](../skills/command-skill.md) +20 | 200 | Skill | Command +10 |
+| [Commerce](../skills/commerce-skill.md) +20 | 200 | Skill | Commerce +10 |
+| [Intimidate](../skills/intimidate-skill.md) +20 | 200 | Skill | Intimidate +10 |
+| [Invocation](../skills/invocation-skill.md) +20 | 200 | Skill | Invocation +10 |
+| [Pilot](../skills/pilot-skill.md) (Choose One) +20 (x2) | 200 | Skill | Pilot (Choose One) +10 |
+| [Psyniscience](../skills/psyniscience-skill.md) +20 | 200 | Skill | Psyniscience +10 |
+| [Tech-Use](../skills/tech-use-skill.md) +20 | 200 | Skill | Tech-Use +10 |
 | [Air of Authority](../talents/air-of-authority.md) | 200 | Talent | Fellowship 30 |
 | [Light Sleeper](../talents/light-sleeper.md) | 200 | Talent | Perception 30 |
 | [Lightning Reflexes](../talents/lightning-reflexes.md) | 200 | Talent | — |

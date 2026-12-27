@@ -3,7 +3,7 @@ title: "Arch Exorcist (DH1)"
 slug: arch-exorcist-dh1
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh1]
 tags: [alternate-rank, line-dh1]
 sources:
@@ -45,13 +45,13 @@ Careers: [Cleric](../careers/cleric-dh1.md).
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Forbidden Lore (Daemonology) | 100 | Skill | — |
-| Speak Language (High Gothic) +10 | 100 | Skill | Speak Language (High Gothic) |
-| Speak Language (High Gothic) +20 | 100 | Skill | Speak Language (High Gothic) +10 |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Daemonology) | 100 | Skill | — |
+| [Speak Language](../skills/speak-language-skill.md) (High Gothic) +10 | 100 | Skill | Speak Language (High Gothic) |
+| [Speak Language](../skills/speak-language-skill.md) (High Gothic) +20 | 100 | Skill | Speak Language (High Gothic) +10 |
 | [Hatred (Daemons)](../talents/hatred.md) | 100 | Talent | — |
-| Command +20 | 200 | Skill | — |
-| Forbidden Lore (Daemonology) +10 | 200 | Skill | Forbidden Lore (Daemonology) |
-| Scholastic Lore (Occult) +10 | 200 | Skill | Scholastic Lore (Occult) |
+| [Command](../skills/command-skill.md) +20 | 200 | Skill | — |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Daemonology) +10 | 200 | Skill | Forbidden Lore (Daemonology) |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Occult) +10 | 200 | Skill | Scholastic Lore (Occult) |
 | [Armour of Contempt](../talents/armour-of-contempt.md) | 200 | Talent | WP 40 |
 | [Litany of Hate](../talents/litany-of-hate.md) | 200 | Talent | Hatred |
 | [Orthoproxy](../talents/orthoproxy.md) | 200 | Talent | — |
@@ -59,8 +59,8 @@ Careers: [Cleric](../careers/cleric-dh1.md).
 | [Resistance (Fear)](../talents/resistance.md) | 200 | Talent | — |
 | [Resistance (Psychic Powers)](../talents/resistance.md) | 200 | Talent | — |
 | [Strong Minded](../talents/strong-minded.md) | 200 | Talent | WP30, Resistance (Psychic Powers) |
-| Forbidden Lore (Daemonology) +20 | 300 | Skill | Forbidden Lore (Daemonology) +10 |
-| Scholastic Lore (Occult) +20 | 300 | Skill | Scholastic Lore (Occult) +10 |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Daemonology) +20 | 300 | Skill | Forbidden Lore (Daemonology) +10 |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Occult) +20 | 300 | Skill | Scholastic Lore (Occult) +10 |
 | [Faith Talent](../talents/faith-talents.md) | 300 | Talent | Varies |
 | [Fearless](../talents/fearless.md) | 400 | Talent | — |
 

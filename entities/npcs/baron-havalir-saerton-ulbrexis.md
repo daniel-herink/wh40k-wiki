@@ -25,7 +25,7 @@ sources:
 
 **Wounds:** 12
 
-**Skills:** Awareness (Per), Charm (Fel) +10, Command (Fel) +10, Common Lore (Imperium) (Int), Common Lore (Administratum) (Int), Deceive (Fel), Scholastic Lore (Bureaucracy) (Int), Scholastic Lore (Heraldry) (Int), Scholastic Lore (Philosophy) (Int), Literacy (Int), Speak Language (High Gothic, Low Gothic) (Int), Medicae (Int), Scrutiny (Per) +10
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Charm](../skills/charm-skill.md) (Fel) +10, [Command](../skills/command-skill.md) (Fel) +10, [Common Lore](../skills/common-lore-skill.md) (Imperium) (Int), [Common Lore](../skills/common-lore-skill.md) (Administratum) (Int), [Deceive](../skills/deceive-skill.md) (Fel), [Scholastic Lore](../skills/scholastic-lore-skill.md) (Bureaucracy) (Int), [Scholastic Lore](../skills/scholastic-lore-skill.md) (Heraldry) (Int), [Scholastic Lore](../skills/scholastic-lore-skill.md) (Philosophy) (Int), [Literacy](../skills/literacy-skill.md) (Int), [Speak Language](../skills/speak-language-skill.md) (High Gothic, Low Gothic) (Int), [Medicae](../skills/medicae-skill.md) (Int), [Scrutiny](../skills/scrutiny-skill.md) (Per) +10
 
 **Talents:** [Melee Weapon Training](../talents/melee-weapon-training.md) (Power, Primitive), [Pistol Training](../talents/pistol-training.md) (Las, SP), [Air of Authority](../talents/air-of-authority.md), [Master Orator](../talents/master-orator.md)
 

@@ -3,7 +3,7 @@ title: "Assault Marine (DW)"
 slug: assault-marine-dw
 type: career
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dw]
 tags: [career, speciality, line-dw]
 sources:
@@ -42,7 +42,7 @@ In addition, choose one of the following:
 
 #### Wings of Angels
 
-The Assault Marine may add 20 metres the movement rate of his Jump Pack with a successful Challenging (+0) Pilot (Personal) Test. When making a Charge whilst using this ability, the Space Marine adds an additional 1d5 Damage to any melee attacks. This ability only functions when in Solo Mode.
+The Assault Marine may add 20 metres the movement rate of his Jump Pack with a successful Challenging (+0) [Pilot](../skills/pilot-skill.md) (Personal) Test. When making a Charge whilst using this ability, the Space Marine adds an additional 1d5 Damage to any melee attacks. This ability only functions when in Solo Mode.
 
 #### Wrathful Descent
 
@@ -86,7 +86,7 @@ Rank 2, 17,000–20,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Pilot (Personal) +10 | 500 | Skill | Pilot (Personal) |
+| [Pilot](../skills/pilot-skill.md) (Personal) +10 | 500 | Skill | Pilot (Personal) |
 | [Crushing Blow](../talents/crushing-blow.md) | 600 | Talent | S 40 |
 | [Lightning Reflexes](../talents/lightning-reflexes.md) | 500 | Talent | — |
 | [Sure Strike](../talents/sure-strike.md) | 500 | Talent | WS 30 |
@@ -98,8 +98,8 @@ Rank 3, 21,000–24,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Acrobatics | 400 | Skill | — |
-| Pilot (Personal) +20 | 500 | Skill | Pilot (Personal) |
+| [Acrobatics](../skills/acrobatics-skill.md) | 400 | Skill | — |
+| [Pilot](../skills/pilot-skill.md) (Personal) +20 | 500 | Skill | Pilot (Personal) |
 | [Berserk Charge](../talents/berserk-charge.md) | 700 | Talent | — |
 | [Leap Up](../talents/leap-up.md) | 500 | Talent | Ag 30 |
 | [Precise Blow](../talents/precise-blow.md) | 700 | Talent | WS 40, Sure Strike |
@@ -122,7 +122,7 @@ Rank 5, 30,000–34,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Acrobatics +10 | 400 | Skill | Acrobatics |
+| [Acrobatics](../skills/acrobatics-skill.md) +10 | 400 | Skill | Acrobatics |
 | [Assassin Strike](../talents/assassin-strike.md) | 500 | Talent | Ag 40, Acrobatics |
 | [Death From Above](../talents/death-from-above.md) | 900 | Talent | Fly (Jump Pack) |
 | [Disarm](../talents/disarm.md) | 500 | Talent | Ag 30 |
@@ -144,7 +144,7 @@ Rank 7, 40,000–44,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Acrobatics +20 | 400 | Skill | Acrobatics +10 |
+| [Acrobatics](../skills/acrobatics-skill.md) +20 | 400 | Skill | Acrobatics +10 |
 | [Crippling Strike](../talents/crippling-strike.md) | 400 | Talent | WS 50 |
 | [Dual Shot](../talents/dual-shot.md) | 600 | Talent | Ag 40, Two-weapon Wielder (Ballistic) |
 | [Independent Targeting](../talents/independent-targeting.md) | 800 | Talent | BS 40 |

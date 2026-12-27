@@ -3,7 +3,7 @@ title: "Denounced and Condemned"
 slug: denounced-and-condemned
 type: background-package
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dh1]
 tags: [background-package, line-dh1]
 sources:
@@ -27,7 +27,7 @@ Dark Heresy [background package](background-packages.md), chosen at character cr
 
 **Condemned as a Heretic:** Although you now serve the Holy Ordos, you can never return to the fellowship of your sisters nor be seen as anything but contemptible by the Ecclesiarchy. You may never gain the following Talents: [Peer](../talents/peer.md) (The Ecclesiarchy) or [Good Reputation](../talents/good-reputation.md) (The Ecclesiarchy). You may also never draw on the resources or good will of the Ecclesiarchy or Adepta Sororitas by dint of being a member of the sisterhood.
 
-**Witch Sight:** You are gifted with a strange gift that shows you glimpses of peoples’ true nature as if their lies were stripped bare before your eyes. You may spend a Fate Point to discern the nature of someone’s soul. This functions in exactly the same way as the Soul Sight psychic power (see page 173 of the Dark Heresy Rulebook) except it works automatically and does not evoke any psychic phenomena. Rather than Testing using the Psyniscience Skill as indicated by the power, you make a Perception Test and apply the results indicated for your degrees of success.
+**Witch Sight:** You are gifted with a strange gift that shows you glimpses of peoples’ true nature as if their lies were stripped bare before your eyes. You may spend a Fate Point to discern the nature of someone’s soul. This functions in exactly the same way as the Soul Sight psychic power (see page 173 of the Dark Heresy Rulebook) except it works automatically and does not evoke any psychic phenomena. Rather than Testing using the [Psyniscience](../skills/psyniscience-skill.md) Skill as indicated by the power, you make a Perception Test and apply the results indicated for your degrees of success.
 
 **Note:** The Witch Sight ability does not mean that you are considered a psyker, and the effects of the power are not affected by rules that affect psychic powers.
 

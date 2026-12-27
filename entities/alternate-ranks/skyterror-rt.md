@@ -3,7 +3,7 @@ title: "Skyterror (RT)"
 slug: skyterror-rt
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt]
 tags: [alternate-rank, line-rt]
 sources:
@@ -53,22 +53,22 @@ Talents and traits introduced here: [Passing Slash](../talents/passing-slash.md)
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Trade (Voidfarer) | 100 | Skill | — |
-| Common Lore (Dark Eldar) +10 | 200 | Skill | Common Lore (Dark Eldar) |
-| Deceive +10 | 200 | Skill | Deceive |
-| Dodge +10 | 200 | Skill | Dodge |
-| Drive (Skimmer) | 200 | Skill | — |
-| Intimidate +10 | 200 | Skill | Intimidate |
-| Pilot (Flyers) | 200 | Skill | — |
-| Pilot (Personal) +10 | 200 | Skill | Pilot (Personal) |
-| Pilot (Spacecraft) | 200 | Skill | — |
+| [Trade](../skills/trade-skill.md) (Voidfarer) | 100 | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) (Dark Eldar) +10 | 200 | Skill | Common Lore (Dark Eldar) |
+| [Deceive](../skills/deceive-skill.md) +10 | 200 | Skill | Deceive |
+| [Dodge](../skills/dodge-skill.md) +10 | 200 | Skill | Dodge |
+| [Drive](../skills/drive-skill.md) (Skimmer) | 200 | Skill | — |
+| [Intimidate](../skills/intimidate-skill.md) +10 | 200 | Skill | Intimidate |
+| [Pilot](../skills/pilot-skill.md) (Flyers) | 200 | Skill | — |
+| [Pilot](../skills/pilot-skill.md) (Personal) +10 | 200 | Skill | Pilot (Personal) |
+| [Pilot](../skills/pilot-skill.md) (Spacecraft) | 200 | Skill | — |
 | [Leap Up](../talents/leap-up.md) | 200 | Talent | Ag 30 |
 | [Nerves of Steel](../talents/nerves-of-steel.md) | 200 | Talent | — |
 | [Peer (Underworld)](../talents/peer.md) | 200 | Talent | — |
 | [Rapid Reaction](../talents/rapid-reaction.md) | 200 | Talent | Ag 40 |
 | [Exotic Weapon Training (Any Dark Eldar)](../talents/exotic-weapon-training.md) | 300 | Talent | — |
-| Drive (Skimmer) +10 | 300 | Skill | — |
-| Pilot (Personal) +20 | 300 | Skill | Pilot (Personal) +10 |
+| [Drive](../skills/drive-skill.md) (Skimmer) +10 | 300 | Skill | — |
+| [Pilot](../skills/pilot-skill.md) (Personal) +20 | 300 | Skill | Pilot (Personal) +10 |
 | [Passing Slash](../talents/passing-slash.md) | 300 | Talent | WS 35, Pilot (Any One) |
 | [Sure Strike](../talents/sure-strike.md) | 400 | Talent | WS 30 |
 | [Arterial Strike](../talents/arterial-strike.md) | 500 | Talent | WS 40, Passing Slash |

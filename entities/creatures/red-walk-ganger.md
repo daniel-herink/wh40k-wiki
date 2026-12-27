@@ -45,7 +45,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 | Armour | — | 3 | 3 | 3 | 3 | 3 |
 | Total defence | 2 | 5 | 5 | 5 | 5 | 5 |
 
-**Skills:** Acrobatics (Ag) +10, Intimidate (S) +10
+**Skills:** [Acrobatics](../skills/acrobatics-skill.md) (Ag) +10, [Intimidate](../skills/intimidate-skill.md) (S) +10
 
 **Talents:** [Combat Master](../talents/combat-master.md)
 
@@ -88,7 +88,7 @@ _Source: DH2 Forgotten Gods, p. 46_
 | Armour | — | 3 | 3 | 3 | 3 | 3 |
 | Total defence | 2 | 5 | 5 | 5 | 5 | 5 |
 
-**Skills:** Acrobatics (Ag) +10, Intimidate (S) +10
+**Skills:** [Acrobatics](../skills/acrobatics-skill.md) (Ag) +10, [Intimidate](../skills/intimidate-skill.md) (S) +10
 
 **Talents:** [Combat Master](../talents/combat-master.md)
 

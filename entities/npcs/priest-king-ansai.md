@@ -3,7 +3,7 @@ title: "Priest-King Ansai"
 slug: priest-king-ansai
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [rt]
 tags: [npc, people-of-the-imperium, line-rt]
 sources:
@@ -28,7 +28,7 @@ sources:
 
 **Disciplines:** Telepathy Warpcraft Techniques: [Inspire](../psychic-powers/inspire.md), [Delude](../psychic-powers/delude.md), [Compel](../psychic-powers/compel.md), [Dominate](../psychic-powers/dominate.md), [Reprogram](../psychic-powers/reprogram.md).
 
-**Skills:** Awareness (Per) +10, Blather (Fel), Carouse (T) +10, Charm (Fel) +10, Command (Fel) +20, Deceive (Fel) +20, Inquiry (Fel), Intimidate (S), Psyniscience (WP), Scrutiny (Per) +20, Speak Language (Low Gothic) (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +10, [Blather](../skills/blather-skill.md) (Fel), [Carouse](../skills/carouse-skill.md) (T) +10, [Charm](../skills/charm-skill.md) (Fel) +10, [Command](../skills/command-skill.md) (Fel) +20, [Deceive](../skills/deceive-skill.md) (Fel) +20, [Inquiry](../skills/inquiry-skill.md) (Fel), [Intimidate](../skills/intimidate-skill.md) (S), [Psyniscience](../skills/psyniscience-skill.md) (WP), [Scrutiny](../skills/scrutiny-skill.md) (Per) +20, [Speak Language](../skills/speak-language-skill.md) (Low Gothic) (Int)
 
 **Talents:** Absolute Loyalty, [Air of Authority](../talents/air-of-authority.md), [Dark Soul](../talents/dark-soul.md), [Decadence](../talents/decadence.md), [Fearless](../talents/fearless.md), [Enemy](../talents/enemy.md) (Ecclesiarchy), [Foresight](../talents/foresight.md), [Master Orator](../talents/master-orator.md), [Meditation](../talents/meditation.md)
 

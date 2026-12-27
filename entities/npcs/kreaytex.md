@@ -30,7 +30,7 @@ sources:
 
 **Armour:** 1 on all locations, total defence 7
 
-**Skills:** Acrobatics (Ag),Athletics (S), Awareness (Per), Dodge (Ag), Stealth (Ag) +30
+**Skills:** [Acrobatics](../skills/acrobatics-skill.md) (Ag),[Athletics](../skills/athletics-skill.md) (S), [Awareness](../skills/awareness-skill.md) (Per), [Dodge](../skills/dodge-skill.md) (Ag), [Stealth](../skills/stealth-skill.md) (Ag) +30
 
 **Talents:** [Combat Master](../talents/combat-master.md), [Leap Up](../talents/leap-up.md), [Thunder Charge](../talents/thunder-charge.md)
 

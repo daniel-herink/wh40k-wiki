@@ -3,7 +3,7 @@ title: "Master Enginseer"
 slug: master-enginseer
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-26
 lines: [rt, dw, bc, ow]
 tags: [talent, line-rt, line-dw, line-bc, line-ow]
 sources:
@@ -26,24 +26,24 @@ sources:
 
 ## Rules text
 
-The Explorer’s knowledge of starships and their machine spirits surpasses all his planet-bound brethren. The character can almost feel the plasma pulsing through the ship’s conduits as if it were his own veins. He may spend a Fate Point for automatic success on a Tech-Use Test for enhancement, repair, or upgrade of starship systems, taking the minimum amount of time possible on the task.
+The Explorer’s knowledge of starships and their machine spirits surpasses all his planet-bound brethren. The character can almost feel the plasma pulsing through the ship’s conduits as if it were his own veins. He may spend a Fate Point for automatic success on a [Tech-Use](../skills/tech-use-skill.md) Test for enhancement, repair, or upgrade of starship systems, taking the minimum amount of time possible on the task.
 
 _Source: RT Core Rulebook, p. 103_
 
 ### Deathwatch
 
-The character’s knowledge of engines and their machine spirits surpasses all but the most venerable servants of the Machine-God. The character can almost feel the plasma pulsing through a reactor’s conduits as if it were his own veins. The character may spend a Fate Point for automatic success on a Tech Use Test for enhancement, repair, or upgrade of a machine’s system, taking the minimum amount of time possible on the task.
+The character’s knowledge of engines and their machine spirits surpasses all but the most venerable servants of the Machine-God. The character can almost feel the plasma pulsing through a reactor’s conduits as if it were his own veins. The character may spend a Fate Point for automatic success on a [Tech Use](../skills/tech-use-skill.md) Test for enhancement, repair, or upgrade of a machine’s system, taking the minimum amount of time possible on the task.
 
 _Source: DW Core Rulebook, p. 124_
 
 ### Black Crusade
 
-The character’s knowledge of engines and their machine spirits surpasses that of the hidebound savants of the Omnissiah and their blinkered thinking. The character can almost feel the plasma pulsing through a reactor’s conduits as if it were his own veins. The character gains a +10 bonus on Tech-Use Skill Tests. The Heretic may spend an Infamy Point to automatically succeed on a Tech-Use Skill Test for enhancement, repair, or upgrade of a machine’s system, taking the minimum amount of time possible on the task. In addition at the GM’s discretion the character may repair objects without all the parts at hand, jury-rigging a working device as good as the original.
+The character’s knowledge of engines and their machine spirits surpasses that of the hidebound savants of the Omnissiah and their blinkered thinking. The character can almost feel the plasma pulsing through a reactor’s conduits as if it were his own veins. The character gains a +10 bonus on [Tech-Use](../skills/tech-use-skill.md) Skill Tests. The Heretic may spend an Infamy Point to automatically succeed on a Tech-Use Skill Test for enhancement, repair, or upgrade of a machine’s system, taking the minimum amount of time possible on the task. In addition at the GM’s discretion the character may repair objects without all the parts at hand, jury-rigging a working device as good as the original.
 
 _Source: BC Core Rulebook, p. 128_
 
 ### Only War
 
-The character’s knowledge of engines and their machine spirits surpasses all but the most venerable servants of the Machine-God. The character can feel the plasma pulsing through a reactor’s conduits as if it was in his own veins. The character gains a +10 bonus on Tech-Use Skill Tests. The character may spend a Fate Point to automatically succeed on a Tech-Use Skill Test for enhancement, repair, or upgrade of a machine’s system, taking the minimum amount of time possible on the task. In addition, at the GM’s discretion, the character may repair objects without all the parts to hand, jury-rigging a working device as good as the original.
+The character’s knowledge of engines and their machine spirits surpasses all but the most venerable servants of the Machine-God. The character can feel the plasma pulsing through a reactor’s conduits as if it was in his own veins. The character gains a +10 bonus on [Tech-Use](../skills/tech-use-skill.md) Skill Tests. The character may spend a Fate Point to automatically succeed on a Tech-Use Skill Test for enhancement, repair, or upgrade of a machine’s system, taking the minimum amount of time possible on the task. In addition, at the GM’s discretion, the character may repair objects without all the parts to hand, jury-rigging a working device as good as the original.
 
 _Source: OW Core Rulebook, p. 149_

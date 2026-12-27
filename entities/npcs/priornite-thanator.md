@@ -30,7 +30,7 @@ sources:
 
 **Total TB:** 6
 
-**Skills:** Awareness (Per) +0, Forbidden Lore (Nurgle) (Int) +20, Psyniscience (Per) +20
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +0, [Forbidden Lore](../skills/forbidden-lore-skill.md) (Nurgle) (Int) +20, [Psyniscience](../skills/psyniscience-skill.md) (Per) +20
 
 **Talents:** [Psy Rating](../talents/psy-rating.md) (5), [Resistance](../talents/resistance.md) (Poisons)
 

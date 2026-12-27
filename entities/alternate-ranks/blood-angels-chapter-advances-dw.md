@@ -3,7 +3,7 @@ title: "Blood Angels Chapter Advances (DW)"
 slug: blood-angels-chapter-advances-dw
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dw]
 tags: [chapter-advances, line-dw]
 sources:
@@ -20,9 +20,9 @@ Solo and Squad Mode abilities: [Blood Angels](../mode-abilities/blood-angels-sol
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Acrobatics | 200 | Skill | — |
-| Acrobatics +10 | 600 | Skill | Acrobatics |
-| Acrobatics +20 | 600 | Skill | Acrobatics +10 |
+| [Acrobatics](../skills/acrobatics-skill.md) | 200 | Skill | — |
+| [Acrobatics](../skills/acrobatics-skill.md) +10 | 600 | Skill | Acrobatics |
+| [Acrobatics](../skills/acrobatics-skill.md) +20 | 600 | Skill | Acrobatics +10 |
 | [Assassin Strike](../talents/assassin-strike.md) | 500 | Talent | Ag 40, Acrobatics |
 | [Battle Rage](../talents/battle-rage.md) | 400 | Talent | Frenzy |
 | [Berserk Charge](../talents/berserk-charge.md) | 600 | Talent | — |

@@ -43,7 +43,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Wounds:** 16
 
-**Skills:** Awareness (Int) +10, Climb (S) +10, Concealment (Ag), Dodge (Ag) +10, Silent Move (Ag), Swim (S)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Int) +10, [Climb](../skills/climb-skill.md) (S) +10, [Concealment](../skills/concealment-skill.md) (Ag), [Dodge](../skills/dodge-skill.md) (Ag) +10, [Silent Move](../skills/silent-move-skill.md) (Ag), [Swim](../skills/swim-skill.md) (S)
 
 **Talents:** [Ambidextrous](../talents/ambidextrous.md), [Crushing Blow](../talents/crushing-blow.md), [Fearless](../talents/fearless.md), Genestealer’s Kiss, [Hard Target](../talents/hard-target.md), [Leap Up](../talents/leap-up.md), [Lightning Attack](../talents/lightning-attack.md), [Lightning Reflexes](../talents/lightning-reflexes.md), [Resistance](../talents/resistance.md) (Psychic Powers, Cold, Poisons), [Step Aside](../talents/step-aside.md), [Swift Attack](../talents/swift-attack.md)
 
@@ -63,7 +63,7 @@ _Includes Strength Bonus._
 
 #### Special rules
 
-**Genestealer’s Kiss:** A Genestealer possesses an ovipositor within its maw that implants the alien’s DNA into its victim, seeding the target’s body with a parasite that will grow and form into a hybrid creature. Over time, a group of hybrids will eventually breed purestrain Genestealers. In this manner, Genestealers often infiltrate a society from within. The full scope of such an infestation is beyond this book, but some basic guidelines are presented here: Once a target has been bitten by a Genestealer, he must succeed at a Challenging (+0) Toughness Test or become a host for the Genestealer’s DNA. Once a victim has become a host, the victim cares for the growing hybrid as he would for his own child until the hybrid emerges in a matter of months. A Very Hard (–30) Medicae Test can remove the Genestealer’s taint, but doing so requires a week of care in an advanced medicae facility.
+**Genestealer’s Kiss:** A Genestealer possesses an ovipositor within its maw that implants the alien’s DNA into its victim, seeding the target’s body with a parasite that will grow and form into a hybrid creature. Over time, a group of hybrids will eventually breed purestrain Genestealers. In this manner, Genestealers often infiltrate a society from within. The full scope of such an infestation is beyond this book, but some basic guidelines are presented here: Once a target has been bitten by a Genestealer, he must succeed at a Challenging (+0) Toughness Test or become a host for the Genestealer’s DNA. Once a victim has become a host, the victim cares for the growing hybrid as he would for his own child until the hybrid emerges in a matter of months. A Very Hard (–30) [Medicae](../skills/medicae-skill.md) Test can remove the Genestealer’s taint, but doing so requires a week of care in an advanced medicae facility.
 
 _Source: DH1 Creatures Anathema, p. 91_
 
@@ -113,7 +113,7 @@ _Source: DH1 Creatures Anathema, p. 91–93_
 
 **Total TB:** 6
 
-**Skills:** Awareness (Per), Climb (S), Concealment (Ag), Dodge (Ag), Silent Move (Ag) +10, Swim (S)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Climb](../skills/climb-skill.md) (S), [Concealment](../skills/concealment-skill.md) (Ag), [Dodge](../skills/dodge-skill.md) (Ag), [Silent Move](../skills/silent-move-skill.md) (Ag) +10, [Swim](../skills/swim-skill.md) (S)
 
 **Talents:** [Ambidextrous](../talents/ambidextrous.md), [Crushing Blow](../talents/crushing-blow.md), [Fearless](../talents/fearless.md), Genestealer’s Kiss, [Hard Target](../talents/hard-target.md), [Leap Up](../talents/leap-up.md), [Lightning Attack](../talents/lightning-attack.md), [Lightning Reflexes](../talents/lightning-reflexes.md), [Resistance](../talents/resistance.md) (Psychic Powers, Cold, Poisons), [Step Aside](../talents/step-aside.md), [Swift Attack](../talents/swift-attack.md)
 
@@ -125,7 +125,7 @@ _Source: DH1 Creatures Anathema, p. 91–93_
 
 #### Special rules
 
-**Genestealer’s Kiss:** A Genestealer possesses an ovipositor within its maw that implants the alien’s DNA into its victim, seeding the target’s body with a parasite that will grow into a hybrid creature. Once a target has been bitten by a Genestealer, he must succeed at a Challenging (+0) Toughness Test or become the host for the Genestealer’s DNA. Once a victim has become a host, the victim cares for the growing hybrid as he would for his own child until the hybrid emerges in a matter of months. A Very Hard (–30) Medicae Test can remove the Genestealer’s taint, but doing so requires a week of care in an advanced medicae facility.
+**Genestealer’s Kiss:** A Genestealer possesses an ovipositor within its maw that implants the alien’s DNA into its victim, seeding the target’s body with a parasite that will grow into a hybrid creature. Once a target has been bitten by a Genestealer, he must succeed at a Challenging (+0) Toughness Test or become the host for the Genestealer’s DNA. Once a victim has become a host, the victim cares for the growing hybrid as he would for his own child until the hybrid emerges in a matter of months. A Very Hard (–30) [Medicae](../skills/medicae-skill.md) Test can remove the Genestealer’s taint, but doing so requires a week of care in an advanced medicae facility.
 
 _Source: RT Stars of Inequity, p. 80_
 
@@ -151,7 +151,7 @@ _Source: RT Stars of Inequity, p. 79–80_
 
 **Total TB:** 8
 
-**Skills:** Awareness (Per) +10, Climb (S) +10, Dodge (Ag) +10, Swim (S) +10
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +10, [Climb](../skills/climb-skill.md) (S) +10, [Dodge](../skills/dodge-skill.md) (Ag) +10, [Swim](../skills/swim-skill.md) (S) +10
 
 **Talents:** [Ambidextrous](../talents/ambidextrous.md), [Fearless](../talents/fearless.md), [Hard Target](../talents/hard-target.md), [Leap Up](../talents/leap-up.md), [Lightning Attack](../talents/lightning-attack.md), [Lightning Reflexes](../talents/lightning-reflexes.md), [Step Aside](../talents/step-aside.md), [Swift Attack](../talents/swift-attack.md)
 
@@ -191,7 +191,7 @@ _Source: DW Falling Star, p. 16_
 
 **Total TB:** 12
 
-**Skills:** Athletics (S) +10, Awareness (Per) +10, Dodge (Ag) +10, Stealth (Ag) +0
+**Skills:** [Athletics](../skills/athletics-skill.md) (S) +10, [Awareness](../skills/awareness-skill.md) (Per) +10, [Dodge](../skills/dodge-skill.md) (Ag) +10, [Stealth](../skills/stealth-skill.md) (Ag) +0
 
 **Talents:** [Ambidextrous](../talents/ambidextrous.md), [Fearless](../talents/fearless.md), [Furious Assault](../talents/furious-assault.md), [Hard Target](../talents/hard-target.md), [Leap Up](../talents/leap-up.md), [Lightning Attack](../talents/lightning-attack.md), [Lightning Reflexes](../talents/lightning-reflexes.md), [Step Aside](../talents/step-aside.md), [Swift Attack](../talents/swift-attack.md)
 

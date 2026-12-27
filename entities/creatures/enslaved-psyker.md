@@ -3,7 +3,7 @@ title: "Enslaved Psyker"
 slug: enslaved-psyker
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [creature, heretics-and-cultists, line-dw]
 sources:
@@ -26,7 +26,7 @@ sources:
 
 **Armour:** Armoured Voidsuits (All 4)
 
-**Skills:** Awareness (Per) +10, Psyniscience (Per) +20
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +10, [Psyniscience](../skills/psyniscience-skill.md) (Per) +20
 
 **Talents:** [Favoured by the Warp](../talents/favoured-by-the-warp.md), [Psy Rating](../talents/psy-rating.md) (4)
 

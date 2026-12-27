@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 9 (when encountered)
 
-**Skills:** Awareness (Per), Climb (S), Dodge (Ag), Command (Fel) +20, Common Lore (Imperium, War) (Int) +20, Deceive (Fel), Intimidate (S) +10, Navigation (Surface) (Int) +10, Scrutiny (Per) +10, Speak Language (Low Gothic, High Gothic) (Int) +10, Scholastic Lore (Tactica Imperialis, Imperial Creed) (Int), Swim (S), Survival (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Climb](../skills/climb-skill.md) (S), [Dodge](../skills/dodge-skill.md) (Ag), [Command](../skills/command-skill.md) (Fel) +20, [Common Lore](../skills/common-lore-skill.md) (Imperium, War) (Int) +20, [Deceive](../skills/deceive-skill.md) (Fel), [Intimidate](../skills/intimidate-skill.md) (S) +10, [Navigation](../skills/navigation-skill.md) (Surface) (Int) +10, [Scrutiny](../skills/scrutiny-skill.md) (Per) +10, [Speak Language](../skills/speak-language-skill.md) (Low Gothic, High Gothic) (Int) +10, [Scholastic Lore](../skills/scholastic-lore-skill.md) (Tactica Imperialis, Imperial Creed) (Int), [Swim](../skills/swim-skill.md) (S), [Survival](../skills/survival-skill.md) (Int)
 
 **Talents:** [Air of Authority](../talents/air-of-authority.md), [Basic Weapon Training](../talents/basic-weapon-training.md) (Bolt, Las, SP), [Melee Weapon Training](../talents/melee-weapon-training.md) (Chain, Power, Primitive), [Nerves of Steel](../talents/nerves-of-steel.md), [Pistol Training](../talents/pistol-training.md) (Bolt, Las, SP, Plasma), [Unshakable Faith](../talents/unshakeable-faith.md)
 

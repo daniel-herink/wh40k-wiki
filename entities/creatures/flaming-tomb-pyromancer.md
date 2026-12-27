@@ -3,7 +3,7 @@ title: "Flaming Tomb Pyromancer"
 slug: flaming-tomb-pyromancer
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [creature, heretics-and-cultists, line-bc]
 sources:
@@ -30,7 +30,7 @@ sources:
 
 **Total TB:** 3
 
-**Skills:** Forbidden Lore (Daemonology, Heresy) (Int), Intimidate (S), Psyniscience (WP) +10, Command (Fel) +10, Scholastic Lore (Occult)
+**Skills:** [Forbidden Lore](../skills/forbidden-lore-skill.md) (Daemonology, Heresy) (Int), [Intimidate](../skills/intimidate-skill.md) (S), [Psyniscience](../skills/psyniscience-skill.md) (WP) +10, [Command](../skills/command-skill.md) (Fel) +10, [Scholastic Lore](../skills/scholastic-lore-skill.md) (Occult)
 
 **Talents:** [Psy Rating](../talents/psy-rating.md) 4, [Warp Sense](../talents/warp-sense.md), [Resistance](../talents/resistance.md) (Psychic Techniques), [Strong Minded](../talents/strong-minded.md), [Sacrifice](../talents/sacrifice.md), [Bastion of Iron Will](../talents/bastion-of-iron-will.md)
 

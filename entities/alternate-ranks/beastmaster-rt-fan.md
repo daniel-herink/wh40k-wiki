@@ -3,7 +3,7 @@ title: "Beastmaster (RT, fan)"
 slug: beastmaster-rt-fan
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt]
 tags: [alternate-rank, line-rt, fan-made]
 authority: fan
@@ -33,15 +33,15 @@ Talents and traits introduced here: [Shamanic Insights](../talents/shamanic-insi
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Survival | 200 | Skill | — |
-| Survival +10 | 200 | Skill | Survival |
-| Survival +20 | 200 | Skill | Survival +10 |
-| Tracking | 200 | Skill | — |
-| Tracking +10 | 200 | Skill | Tracking |
-| Tracking +20 | 200 | Skill | Tracking +10 |
-| Wrangling | 200 | Skill | — |
-| Wrangling +10 | 200 | Skill | Wrangling |
-| Wrangling +20 | 200 | Skill | Wrangling +10 |
+| [Survival](../skills/survival-skill.md) | 200 | Skill | — |
+| [Survival](../skills/survival-skill.md) +10 | 200 | Skill | Survival |
+| [Survival](../skills/survival-skill.md) +20 | 200 | Skill | Survival +10 |
+| [Tracking](../skills/tracking-skill.md) | 200 | Skill | — |
+| [Tracking](../skills/tracking-skill.md) +10 | 200 | Skill | Tracking |
+| [Tracking](../skills/tracking-skill.md) +20 | 200 | Skill | Tracking +10 |
+| [Wrangling](../skills/wrangling-skill.md) | 200 | Skill | — |
+| [Wrangling](../skills/wrangling-skill.md) +10 | 200 | Skill | Wrangling |
+| [Wrangling](../skills/wrangling-skill.md) +20 | 200 | Skill | Wrangling +10 |
 | [Talented (Wrangling)](../talents/talented.md) | 200 | Talent | — |
 | [Double Team](../talents/double-team.md) | 200 | Talent | — |
 | [Bloodtracker](../talents/bloodtracker.md) | 300 | Talent | — |

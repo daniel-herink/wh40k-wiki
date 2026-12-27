@@ -21,7 +21,7 @@ Only War [Support Specialist speciality](specialities.md).
 
 **Starting Aptitudes:** Ballistic Skill, Defence, Offence, Strength, Toughness, Weapon Skill.
 
-**Starting Skills:** Intimidate or Survival.
+**Starting Skills:** [Intimidate](../skills/intimidate-skill.md) or [Survival](../skills/survival-skill.md).
 
 **Starting Talents:** [Die Hard](../talents/die-hard.md) or [Iron Jaw](../talents/iron-jaw.md), [Weapon Training](../talents/weapon-training.md) (Heavy, Solid Projectile).
 
@@ -35,7 +35,7 @@ Only War [Support Specialist speciality](specialities.md).
 
 ### But It Dark in Dere!
 
-Despite their fearsome and fearless nature, Ogryns are extremely claustrophobic. They will not enter caves, basements, ruins, infantry fighting vehicles like the Chimera, or even smaller than average buildings, of their own free will. Officers and Commissars can order them into such places, but suffer a –10 penalty to any Command Skill Tests to do so, and Ogryns suffer a –10 to all Skill Tests when so confined.
+Despite their fearsome and fearless nature, Ogryns are extremely claustrophobic. They will not enter caves, basements, ruins, infantry fighting vehicles like the Chimera, or even smaller than average buildings, of their own free will. Officers and Commissars can order them into such places, but suffer a –10 penalty to any [Command](../skills/command-skill.md) Skill Tests to do so, and Ogryns suffer a –10 to all Skill Tests when so confined.
 
 ### Clumsy
 
@@ -71,12 +71,12 @@ Ogryns become very attached to those around them, and can gain strong connection
 | Strength – Intermediate | Characteristic | Strength – Simple |
 | Toughness – Simple | Characteristic | — |
 | Toughness – Intermediate | Characteristic | Toughness – Simple |
-| Athletics | Skill | — |
-| Athletics +10 | Skill | Athletics |
-| Intimidate† | Skill | — |
-| Intimidate +10 | Skill | Intimidate |
-| Survival† | Skill | — |
-| Survival +10 | Skill | Survival |
+| [Athletics](../skills/athletics-skill.md) | Skill | — |
+| [Athletics](../skills/athletics-skill.md) +10 | Skill | Athletics |
+| [Intimidate](../skills/intimidate-skill.md)† | Skill | — |
+| [Intimidate](../skills/intimidate-skill.md) +10 | Skill | Intimidate |
+| [Survival](../skills/survival-skill.md)† | Skill | — |
+| [Survival](../skills/survival-skill.md) +10 | Skill | Survival |
 | [Berserk Charge](../talents/berserk-charge.md) | Talent | — |
 | [Crushing Blow](../talents/crushing-blow.md) | Talent | WS 40 |
 | [Die Hard](../talents/die-hard.md)† | Talent | WP 40 |

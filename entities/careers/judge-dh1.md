@@ -79,8 +79,8 @@ Rank 9, 13,000–16,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Command +20 | 700 | Skill | Command+10 |
-| Search +20 | 700 | Skill | Search +10 |
+| [Command](../skills/command-skill.md) +20 | 700 | Skill | Command+10 |
+| [Search](../skills/search-skill.md) +20 | 700 | Skill | Search +10 |
 | [Talented (Interrogation)](../talents/talented.md) | 700 | Talent | — |
 | [Basic Weapons Expertise](../talents/basic-weapons-expertise-ascension.md) | 400 | Paragon Talent | — |
 | [Pistol Expertise](../talents/pistol-expertise-ascension.md) | 400 | Paragon Talent | — |
@@ -91,7 +91,7 @@ Rank 9, 13,000–16,999 xp.
 | [Good Reputation (Adeptus Arbites)](../talents/good-reputation.md) | 700 | Influence Talent | Fel 50 Peer (Adeptus Arbites) |
 | [Good Reputation (Enforcers)](../talents/good-reputation.md) | 700 | Influence Talent | Fel 50 Peer (Enforcers) |
 | [Rival (Underworld)](../talents/rival.md) | –100 | Influence Talent | — |
-| Secret Tongue (Throne Agent) | 500 | Skill | — |
+| [Secret Tongue](../skills/secret-tongue-skill.md) (Throne Agent) | 500 | Skill | — |
 
 ### Rank 10
 
@@ -99,7 +99,7 @@ Rank 10, 17,000–20,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Dodge +20 | 700 | Skill | Dodge +10 |
+| [Dodge](../skills/dodge-skill.md) +20 | 700 | Skill | Dodge +10 |
 | [Talented (Command)](../talents/talented.md) | 700 | Talent | — |
 | [Talented (Intimidation)](../talents/talented.md) | 700 | Talent | — |
 | [Talented (Scrutiny)](../talents/talented.md) | 700 | Talent | — |

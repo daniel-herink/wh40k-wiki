@@ -34,7 +34,7 @@ sources:
 | Armour | 1 | 2 | 2 | 4 | 2 | 2 |
 | Total defence | 3 | 4 | 4 | 6 | 4 | 4 |
 
-**Skills:** Awareness (Per), Charm (Fel), Command (Fel), Deceive (Fel), Scrutiny (Per)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Charm](../skills/charm-skill.md) (Fel), [Command](../skills/command-skill.md) (Fel), [Deceive](../skills/deceive-skill.md) (Fel), [Scrutiny](../skills/scrutiny-skill.md) (Per)
 
 **Talents:** [Peer](../talents/peer.md) (Adeptus Astra Telepathica), [Resistance](../talents/resistance.md) (Psychic Powers), [Warp Sense](../talents/warp-sense.md)
 

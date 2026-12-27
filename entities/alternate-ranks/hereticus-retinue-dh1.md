@@ -3,7 +3,7 @@ title: "Hereticus Retinue (DH1)"
 slug: hereticus-retinue-dh1
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh1]
 tags: [cell-directive, line-dh1]
 sources:
@@ -28,17 +28,17 @@ The Apostates Bane: Trained to battle the enemy within, each member of the Cell 
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Awareness | 100 | Skill | — |
-| Common Lore (Imperial Creed) | 100 | Skill | — |
-| Dodge | 100 | Skill | — |
-| Inquiry | 100 | Skill | — |
+| [Awareness](../skills/awareness-skill.md) | 100 | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) (Imperial Creed) | 100 | Skill | — |
+| [Dodge](../skills/dodge-skill.md) | 100 | Skill | — |
+| [Inquiry](../skills/inquiry-skill.md) | 100 | Skill | — |
 | [Hatred (Heretics or Psykers)](../talents/hatred.md) | 200 | Talent | — |
 | [Paranoia](../talents/paranoia.md) | 200 | Talent | — |
-| Forbidden Lore (Cults) | 300 | Skill | — |
-| Forbidden Lore (Heresy) | 300 | Skill | — |
-| Forbidden Lore (Inquisition) | 300 | Skill | — |
-| Forbidden Lore (Ordo Hereticus) | 300 | Skill | — |
-| Forbidden Lore (Psykers) | 300 | Skill | — |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Cults) | 300 | Skill | — |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Heresy) | 300 | Skill | — |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Inquisition) | 300 | Skill | — |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Ordo Hereticus) | 300 | Skill | — |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Psykers) | 300 | Skill | — |
 | [Armour of Contempt](../talents/armour-of-contempt.md) | 500 | Talent | Willpower 40 |
 
 _Source: DH1 Blood of Martyrs, p. 74_

@@ -3,7 +3,7 @@ title: "Wolf Priest (DW)"
 slug: wolf-priest-dw
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dw]
 tags: [advanced-speciality, line-dw]
 sources:
@@ -31,7 +31,7 @@ Wolf Priests gain a Crozius Arcanum, a Wolf Skull Helm, a Wolf Amulet and a Fang
 
 ## Wolf priest special ability: morkai’s chosen
 
-Wolf Priests are a fearsome sight on the battlefield, clad in black and bone and the fur of beasts and leading his brethren from the front, his grim example spurring other Space Wolves to action. However, their duty is not merely to lead with snarled oaths and ferocious charges; their role is a solemn one as well, for it is their task to gather the gene-seed of the fallen and administer the final rites upon the dying. A Wolf Priest sees all facets of a Space Wolf ’s life, from their earliest days as young aspirants, to their violent lives within the Chapter, to their final breath and the legacy they leave behind. A Wolf Priest is trained in the Medicae Skill, and gains the Fearless, Hatred (choose one) and Litany of Hate Talents. In addition, his presence grants a bonus point of Cohesion to the Kill-Team. Finally, if the Wolf Priest is chosen as Squad Leader, he may perform a special Oath, the Oath of War.
+Wolf Priests are a fearsome sight on the battlefield, clad in black and bone and the fur of beasts and leading his brethren from the front, his grim example spurring other Space Wolves to action. However, their duty is not merely to lead with snarled oaths and ferocious charges; their role is a solemn one as well, for it is their task to gather the gene-seed of the fallen and administer the final rites upon the dying. A Wolf Priest sees all facets of a Space Wolf ’s life, from their earliest days as young aspirants, to their violent lives within the Chapter, to their final breath and the legacy they leave behind. A Wolf Priest is trained in the [Medicae](../skills/medicae-skill.md) Skill, and gains the Fearless, Hatred (choose one) and Litany of Hate Talents. In addition, his presence grants a bonus point of Cohesion to the Kill-Team. Finally, if the Wolf Priest is chosen as Squad Leader, he may perform a special Oath, the Oath of War.
 
 ## Oath of war
 
@@ -47,29 +47,29 @@ Brothers within Support Range of the Wolf Priest gain the Fearless Talent, and t
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Command | 200 | Skill | – |
-| Command +10 | 200 | Skill | Command |
-| Deceive | 200 | Skill | – |
-| Intimidate | 200 | Skill | – |
-| Intimidate +10 | 400 | Skill | Intimidate |
-| Intimidate +20 | 400 | Skill | Intimidate +10 |
-| Lore: Common (Adeptus Astartes) | 200 | Skill | – |
-| Lore: Forbidden (Adeptus Astartes) | 400 | Skill | – |
-| Lore: Forbidden (Adeptus Astartes) +10 | 400 | Skill | Lore: Forbidden (Adeptus Astartes) |
-| Lore: Forbidden (Adeptus Astartes) +20 | 400 | Skill | Lore: Forbidden (Adeptus Astartes) +10 |
-| Lore: Forbidden (Mutants) | 400 | Skill | – |
-| Lore: Forbidden (Mutants) +10 | 400 | Skill | Lore: Forbidden (Mutants) |
-| Lore: Forbidden (The Primarchs) | 400 | Skill | – |
-| Lore: Forbidden (The Primarchs) +10 | 400 | Skill | Lore: Forbidden (The Primarchs) |
-| Lore: Forbidden (The Primarchs) +20 | 400 | Skill | Lore: Forbidden (The Primarchs) +10 |
-| Lore: Scholastic (Beasts) | 200 | Skill | – |
-| Lore: Scholastic (Beasts) +10 | 200 | Skill | Lore: Scholastic (Beasts) |
-| Medicae | 200 | Skill | – |
-| Medicae +10 | 400 | Skill | Medicae |
-| Medicae +20 | 600 | Skill | Medicae +10 |
-| Scrutiny | 200 | Skill | – |
-| Scrutiny +10 | 400 | Skill | Scrutiny |
-| Scrutiny +20 | 400 | Skill | Scrutiny +10 |
+| [Command](../skills/command-skill.md) | 200 | Skill | – |
+| [Command](../skills/command-skill.md) +10 | 200 | Skill | Command |
+| [Deceive](../skills/deceive-skill.md) | 200 | Skill | – |
+| [Intimidate](../skills/intimidate-skill.md) | 200 | Skill | – |
+| [Intimidate](../skills/intimidate-skill.md) +10 | 400 | Skill | Intimidate |
+| [Intimidate](../skills/intimidate-skill.md) +20 | 400 | Skill | Intimidate +10 |
+| [Lore: Common](../skills/common-lore-skill.md) (Adeptus Astartes) | 200 | Skill | – |
+| [Lore: Forbidden](../skills/forbidden-lore-skill.md) (Adeptus Astartes) | 400 | Skill | – |
+| [Lore: Forbidden](../skills/forbidden-lore-skill.md) (Adeptus Astartes) +10 | 400 | Skill | Lore: Forbidden (Adeptus Astartes) |
+| [Lore: Forbidden](../skills/forbidden-lore-skill.md) (Adeptus Astartes) +20 | 400 | Skill | Lore: Forbidden (Adeptus Astartes) +10 |
+| [Lore: Forbidden](../skills/forbidden-lore-skill.md) (Mutants) | 400 | Skill | – |
+| [Lore: Forbidden](../skills/forbidden-lore-skill.md) (Mutants) +10 | 400 | Skill | Lore: Forbidden (Mutants) |
+| [Lore: Forbidden](../skills/forbidden-lore-skill.md) (The Primarchs) | 400 | Skill | – |
+| [Lore: Forbidden](../skills/forbidden-lore-skill.md) (The Primarchs) +10 | 400 | Skill | Lore: Forbidden (The Primarchs) |
+| [Lore: Forbidden](../skills/forbidden-lore-skill.md) (The Primarchs) +20 | 400 | Skill | Lore: Forbidden (The Primarchs) +10 |
+| [Lore: Scholastic](../skills/scholastic-lore-skill.md) (Beasts) | 200 | Skill | – |
+| [Lore: Scholastic](../skills/scholastic-lore-skill.md) (Beasts) +10 | 200 | Skill | Lore: Scholastic (Beasts) |
+| [Medicae](../skills/medicae-skill.md) | 200 | Skill | – |
+| [Medicae](../skills/medicae-skill.md) +10 | 400 | Skill | Medicae |
+| [Medicae](../skills/medicae-skill.md) +20 | 600 | Skill | Medicae +10 |
+| [Scrutiny](../skills/scrutiny-skill.md) | 200 | Skill | – |
+| [Scrutiny](../skills/scrutiny-skill.md) +10 | 400 | Skill | Scrutiny |
+| [Scrutiny](../skills/scrutiny-skill.md) +20 | 400 | Skill | Scrutiny +10 |
 | [Air of Authority](../talents/air-of-authority.md) | 800 | Talent | Fel 30 |
 | [Call to Vengeance](../talents/call-to-vengeance.md) | 800 | Talent | Fel 40 |
 | [Crippling Strike](../talents/crippling-strike.md) | 1,000 | Talent | WS 50 |

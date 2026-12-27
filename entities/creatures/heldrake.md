@@ -100,7 +100,7 @@ _Source: RT Twilight Crusade, p. 111_
 
 #### Special rules
 
-**Bathed in Fire:** Dodge Tests taken to avoid attacks from a Baleflamer suffer a –20 penalty.
+**Bathed in Fire:** [Dodge](../skills/dodge-skill.md) Tests taken to avoid attacks from a Baleflamer suffer a –20 penalty.
 
 **Meteoric Descent:** If the Heldrake has moved as a flyer in the previous round, it can charge an opponent and ram, relying on the edges of its wings to slay its foes. Roll the attack as normal with any Dodge attempts made with a –10 penalty. This can only be done if the Heldrake is not engaged in melee combat in the current or the previous round. When this is done, the Heldrake gains the benefits of the Hard Target Talent but cannot fire any ranged weaponry.
 

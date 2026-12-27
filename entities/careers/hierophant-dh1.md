@@ -90,7 +90,7 @@ Rank 9, 13,000–16,999 xp.
 | [Peer (Pilgrims)](../talents/peer.md) | 500 | Influence Talent | Fel 30 |
 | [Peer (Workers)](../talents/peer.md) | 500 | Influence Talent | Fel 30 |
 | [Polyglot](../talents/polyglot.md) | 1000 | Talent | — |
-| Secret Tongue (Throne Agent) | 500 | Skill | — |
+| [Secret Tongue](../skills/secret-tongue-skill.md) (Throne Agent) | 500 | Skill | — |
 
 ### Rank 10
 

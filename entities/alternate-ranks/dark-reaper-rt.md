@@ -3,7 +3,7 @@ title: "Dark Reaper (RT)"
 slug: dark-reaper-rt
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt]
 tags: [alternate-rank, line-rt, fan-made]
 authority: fan
@@ -37,15 +37,15 @@ Careers: [Eldar Corsair](../careers/eldar-corsair-rt.md).
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Intimidate | 200 | Skill | — |
-| Intimidate +10 | 200 | Skill | Intimidate |
-| Intimidate +20 | 200 | Skill | Intimidate +10 |
-| Scrutiny | 200 | Skill | — |
-| Scrutiny +10 | 200 | Skill | Scrutiny |
-| Scrutiny +20 | 200 | Skill | Scrutiny +10 |
-| Climb | 200 | Skill | — |
-| Climb +10 | 200 | Skill | Climb |
-| Concealment | 200 | Skill | — |
+| [Intimidate](../skills/intimidate-skill.md) | 200 | Skill | — |
+| [Intimidate](../skills/intimidate-skill.md) +10 | 200 | Skill | Intimidate |
+| [Intimidate](../skills/intimidate-skill.md) +20 | 200 | Skill | Intimidate +10 |
+| [Scrutiny](../skills/scrutiny-skill.md) | 200 | Skill | — |
+| [Scrutiny](../skills/scrutiny-skill.md) +10 | 200 | Skill | Scrutiny |
+| [Scrutiny](../skills/scrutiny-skill.md) +20 | 200 | Skill | Scrutiny +10 |
+| [Climb](../skills/climb-skill.md) | 200 | Skill | — |
+| [Climb](../skills/climb-skill.md) +10 | 200 | Skill | Climb |
+| [Concealment](../skills/concealment-skill.md) | 200 | Skill | — |
 | [Marksman](../talents/marksman.md) | 500 | Talent | BS 35 |
 | [Mighty Shot](../talents/mighty-shot.md) | 500 | Talent | BS 40 |
 | [Rapid Reload](../talents/rapid-reload.md) | 500 | Talent | Ag 40 |

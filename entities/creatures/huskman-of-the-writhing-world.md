@@ -3,7 +3,7 @@ title: "Huskman of the Writhing World"
 slug: huskman-of-the-writhing-world
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [creature, heretics-and-cultists, line-bc]
 sources:
@@ -30,7 +30,7 @@ sources:
 
 **Total TB:** 6
 
-**Skills:** Awareness (Per), Survival (Per) +10
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Survival](../skills/survival-skill.md) (Per) +10
 
 **Talents:** [Cold Hearted](../talents/cold-hearted.md), [Double Team](../talents/double-team.md), [Jaded](../talents/jaded.md)
 

@@ -39,7 +39,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Wounds:** 12
 
-**Skills:** Acrobatics (Ag), Awareness (Per) +10, Barter (Fel), Climb (S) +10, Concealment (Ag) +20, Dodge (Ag) +10, Silent Move (Ag) +20, Speak Language (Low Gothic, Kroot, Tau) (Int), Tracking (Int) +10, Survival (Int) +20
+**Skills:** [Acrobatics](../skills/acrobatics-skill.md) (Ag), [Awareness](../skills/awareness-skill.md) (Per) +10, [Barter](../skills/barter-skill.md) (Fel), [Climb](../skills/climb-skill.md) (S) +10, [Concealment](../skills/concealment-skill.md) (Ag) +20, [Dodge](../skills/dodge-skill.md) (Ag) +10, [Silent Move](../skills/silent-move-skill.md) (Ag) +20, [Speak Language](../skills/speak-language-skill.md) (Low Gothic, Kroot, Tau) (Int), [Tracking](../skills/tracking-skill.md) (Int) +10, [Survival](../skills/survival-skill.md) (Int) +20
 
 **Talents:** [Basic Weapon Training](../talents/basic-weapon-training.md) (SP, Primitive), [Exotic Weapon Training](../talents/exotic-weapon-training.md) (Kroot Bolt Launcher, Kroot Bow, Kroot Gun, Kroot Hunting Rifle, Kroot Rifle), [Furious Assault](../talents/furious-assault.md), [Hyperactive Nymune Organ](../talents/hyperactive-nymune-organ.md), [Kroot Leap](../talents/kroot-leap.md), [Leap Up](../talents/leap-up.md), [Lightning Reflexes](../talents/lightning-reflexes.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Universal), [Resistance](../talents/resistance.md) (Fear), [Swift Attack](../talents/swift-attack.md)
 
@@ -79,7 +79,7 @@ Kroot are infamous for their practice of devouring the corpses of their foes. If
 
 #### Fieldcraft
 
-Kroot gain a +10 bonus to all Concealment, Shadowing, and Silent Move Tests. In addition, Kroot treat forests, jungles, and similar environments as open terrain.
+Kroot gain a +10 bonus to all [Concealment](../skills/concealment-skill.md), [Shadowing](../skills/shadowing-skill.md), and [Silent Move](../skills/silent-move-skill.md) Tests. In addition, Kroot treat forests, jungles, and similar environments as open terrain.
 
 #### Kroot Physiology
 
@@ -103,7 +103,7 @@ The following Traits are only for Kroot Shapers.
 
 #### Instinctual Understanding (Trait)
 
-The Shaper may select one target that he can see. If the Shaper has previously devoured an example of the target’s race, the Shaper may make a Challenging (+0) Scrutiny Test against the target as a Half Action. If successful, the Shaper may determine the number of Wounds that the target possesses, and may further determine a number of the target’s characteristic bonuses equal to the degrees of success on the Scrutiny Test. The Shaper may select which characteristic bonuses he discovers when using this ability. The Shaper may use this ability once per target per encounter.
+The Shaper may select one target that he can see. If the Shaper has previously devoured an example of the target’s race, the Shaper may make a Challenging (+0) [Scrutiny](../skills/scrutiny-skill.md) Test against the target as a Half Action. If successful, the Shaper may determine the number of Wounds that the target possesses, and may further determine a number of the target’s characteristic bonuses equal to the degrees of success on the Scrutiny Test. The Shaper may select which characteristic bonuses he discovers when using this ability. The Shaper may use this ability once per target per encounter.
 
 #### Shamanic Powers (Trait)
 
@@ -115,7 +115,7 @@ The Shaper’s rituals are attuned to asking the warrior spirits of his ancestor
 
 #### Blood of the Stalker
 
-The Shaper daubs the blood of a local predator upon his exposed skin and those of his allies, cawing a prayer to gain the favour of his ancestors in the coming hunt. The Shaper may apply this Talent to himself and a number of Kroot equal to his Willpower Bonus. The Shaper may apply the benefits of this Talent to non-Kroot allies, but he must first pass a Challenging (+0) Willpower Test. Those who benefit from this ritual gain an additional degree of success on any passed Concealment, Shadowing, or Silent Move Tests.
+The Shaper daubs the blood of a local predator upon his exposed skin and those of his allies, cawing a prayer to gain the favour of his ancestors in the coming hunt. The Shaper may apply this Talent to himself and a number of Kroot equal to his Willpower Bonus. The Shaper may apply the benefits of this Talent to non-Kroot allies, but he must first pass a Challenging (+0) Willpower Test. Those who benefit from this ritual gain an additional degree of success on any passed [Concealment](../skills/concealment-skill.md), [Shadowing](../skills/shadowing-skill.md), or [Silent Move](../skills/silent-move-skill.md) Tests.
 
 #### Prophetic Dreams
 
@@ -155,7 +155,7 @@ _Source: DW Mark of the Xenos, p. 20–23_
 
 **Armour:** Hide Armour (Body 2; Primitive)
 
-**Skills:** Acrobatics (Ag), Awareness (Per) +10, Barter (Fel), Climb (S) +10, Concealment (Ag) +20, Dodge (Ag) +10, Silent Move (Ag) +20, Speak Language (Low Gothic, Kroot, Tau) (Int), Tracking (Int) +10, Survival (Int) +20
+**Skills:** [Acrobatics](../skills/acrobatics-skill.md) (Ag), [Awareness](../skills/awareness-skill.md) (Per) +10, [Barter](../skills/barter-skill.md) (Fel), [Climb](../skills/climb-skill.md) (S) +10, [Concealment](../skills/concealment-skill.md) (Ag) +20, [Dodge](../skills/dodge-skill.md) (Ag) +10, [Silent Move](../skills/silent-move-skill.md) (Ag) +20, [Speak Language](../skills/speak-language-skill.md) (Low Gothic, Kroot, Tau) (Int), [Tracking](../skills/tracking-skill.md) (Int) +10, [Survival](../skills/survival-skill.md) (Int) +20
 
 **Talents:** [Furious Assault](../talents/furious-assault.md), [Hyperactive Nymune Organ](../talents/hyperactive-nymune-organ.md), [Leap Up](../talents/leap-up.md), [Lightning Reflexes](../talents/lightning-reflexes.md), [Resistance](../talents/resistance.md) (Fear), [Swift Attack](../talents/swift-attack.md)
 

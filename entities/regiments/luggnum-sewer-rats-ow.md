@@ -19,7 +19,7 @@ Only War [regiment](regiments.md). The rules are those of the Luggnum 3rd Light 
 
 **Characteristic Modifiers:** +6 Agility, +3 Perception, –3 Toughness, +2 Weapon Skill
 
-**Starting Skills:** Common Lore (Imperium), Deceive, Navigation (Surface)
+**Starting Skills:** [Common Lore](../skills/common-lore-skill.md) (Imperium), [Deceive](../skills/deceive-skill.md), [Navigation](../skills/navigation-skill.md) (Surface)
 
 **Starting Talents:** [Heightened Senses](../talents/heightened-senses.md) (Hearing), [Paranoia](../talents/paranoia.md), [Sprint](../talents/sprint.md), [Street Fighting](../talents/street-fighting.md)
 

@@ -40,7 +40,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Wounds:** 10
 
-**Skills:** Awareness (Per), Climb (S), Dodge (Ag), Silent Move (Ag), Swim (S), Tracking (Int) +10
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Climb](../skills/climb-skill.md) (S), [Dodge](../skills/dodge-skill.md) (Ag), [Silent Move](../skills/silent-move-skill.md) (Ag), [Swim](../skills/swim-skill.md) (S), [Tracking](../skills/tracking-skill.md) (Int) +10
 
 **Talents:** [Fearless](../talents/fearless.md), [Heightened Senses](../talents/heightened-senses.md) (Smell)
 
@@ -111,7 +111,7 @@ _Source: DW Mark of the Xenos, p. 49–50_
 
 **Armour:** Exoskeleton (All 2, Horde 2)
 
-**Skills:** Awareness (Per), Climb (S), Dodge (Ag), Silent Move (Ag), Swim (S), Tracking (Int) +10
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Climb](../skills/climb-skill.md) (S), [Dodge](../skills/dodge-skill.md) (Ag), [Silent Move](../skills/silent-move-skill.md) (Ag), [Swim](../skills/swim-skill.md) (S), [Tracking](../skills/tracking-skill.md) (Int) +10
 
 **Talents:** [Fearless](../talents/fearless.md), [Heightened Senses](../talents/heightened-senses.md) (Smell)
 
@@ -156,7 +156,7 @@ _Source: DW Ark of Lost Souls, p. 131–132_
 
 **Wounds:** 10
 
-**Skills:** Awareness (Per), Climb (S), Dodge (Ag), Silent Move (Ag), Swim (S), Tracking (Int) +10
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Climb](../skills/climb-skill.md) (S), [Dodge](../skills/dodge-skill.md) (Ag), [Silent Move](../skills/silent-move-skill.md) (Ag), [Swim](../skills/swim-skill.md) (S), [Tracking](../skills/tracking-skill.md) (Int) +10
 
 **Talents:** [Fearless](../talents/fearless.md), [Heightened Senses](../talents/heightened-senses.md) (Smell)
 

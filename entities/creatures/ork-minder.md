@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 8
 
-**Skills:** Awareness (Per), Common Lore (Orks) (Int), Common Lore (War) (Int), Intimidate (S) +10, Speak Language (Ork)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Common Lore](../skills/common-lore-skill.md) (Orks) (Int), [Common Lore](../skills/common-lore-skill.md) (War) (Int), [Intimidate](../skills/intimidate-skill.md) (S) +10, [Speak Language](../skills/speak-language-skill.md) (Ork)
 
 **Talents:** [Bulging Biceps](../talents/bulging-biceps.md), [Exotic Weapon Training](../talents/exotic-weapon-training.md) (Grabba Stikk), [Furious Assault](../talents/furious-assault.md), [Resistance](../talents/resistance.md) (Psychic Techniques), [Takedown](../talents/takedown.md), [True Grit](../talents/true-grit.md), Xenos Weapon Training (Ork)
 
@@ -40,7 +40,7 @@ sources:
 
 **Default Weapons:** Grabba-stikk (Melee; 2m; 1d10+3 I; Pen 0; Shocking, Snare), choppa (1d10+4 R; Pen 2; Unbalanced), slugga (20m; S/3/–; 1d10+4 I; Pen 0; Clip 18; Rld Full; Inaccurate).
 
-**Keep an Eye on ‘Im:** Minderz have been tasked with keeping an eye on the Weirdboy; they make every effort to stay within 5 metres of their charge at all times, and refuse to leave (especially at his own behest) unless convinced with an Intimidate Test as per the Might Makes Right Trait (see page 52) or some other appropriately strenuous form of coercion.
+**Keep an Eye on ‘Im:** Minderz have been tasked with keeping an eye on the Weirdboy; they make every effort to stay within 5 metres of their charge at all times, and refuse to leave (especially at his own behest) unless convinced with an [Intimidate](../skills/intimidate-skill.md) Test as per the Might Makes Right Trait (see page 52) or some other appropriately strenuous form of coercion.
 
 _Source: RT The Navis Primer, p. 58_
 

@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 3
 
-**Skills:** Deceive (Fel), Forbidden Lore (Daemonology) (Int), Forbidden Lore (Heresy) (Int), Intimidate (S)
+**Skills:** [Deceive](../skills/deceive-skill.md) (Fel), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Daemonology) (Int), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Heresy) (Int), [Intimidate](../skills/intimidate-skill.md) (S)
 
 **Talents:** [Double Team](../talents/double-team.md), [Unremarkable](../talents/unremarkable.md)
 

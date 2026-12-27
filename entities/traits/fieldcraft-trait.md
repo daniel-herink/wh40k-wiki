@@ -3,7 +3,7 @@ title: "Fieldcraft"
 slug: fieldcraft-trait
 type: trait
 created: 2026-12-22
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [rt, dw]
 tags: [trait, creature-trait, line-rt, line-dw]
 sources:
@@ -26,7 +26,7 @@ Some books print this as a talent: [Fieldcraft](../talents/fieldcraft.md).
 
 ## Rules text
 
-Kroot gain a +10 bonus to all Concealment, Shadowing, and Silent Move Tests. In addition, Kroot treat forests, jungles, and similar environments as open terrain.
+Kroot gain a +10 bonus to all [Concealment](../skills/concealment-skill.md), [Shadowing](../skills/shadowing-skill.md), and [Silent Move](../skills/silent-move-skill.md) Tests. In addition, Kroot treat forests, jungles, and similar environments as open terrain.
 
 _Source: RT Into the Storm, p. 50_
 

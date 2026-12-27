@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 15
 
-**Skills:** Awareness (Per) +10, Common Lore (Imperium) (Int), Concealment (Ag), Dodge (Ag), Drive (Ground Vehicle) (Ag), Gambling (Int), Inquiry (Fel), Interrogation (WP), Intimidate (S) +10, Security (Ag), Shadowing (Ag), Silent Move (Ag), Scholastic Lore (Heraldry) (Int), Speak Language (High Gothic, Low Gothic, Tracking (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +10, [Common Lore](../skills/common-lore-skill.md) (Imperium) (Int), [Concealment](../skills/concealment-skill.md) (Ag), [Dodge](../skills/dodge-skill.md) (Ag), [Drive](../skills/drive-skill.md) (Ground Vehicle) (Ag), [Gambling](../skills/gamble-skill.md) (Int), [Inquiry](../skills/inquiry-skill.md) (Fel), [Interrogation](../skills/interrogation-skill.md) (WP), [Intimidate](../skills/intimidate-skill.md) (S) +10, [Security](../skills/security-skill.md) (Ag), [Shadowing](../skills/shadowing-skill.md) (Ag), [Silent Move](../skills/silent-move-skill.md) (Ag), [Scholastic Lore](../skills/scholastic-lore-skill.md) (Heraldry) (Int), [Speak Language](../skills/speak-language-skill.md) (High Gothic, Low Gothic, [Tracking](../skills/tracking-skill.md) (Int)
 
 **Talents:** [Basic Weapon Training](../talents/basic-weapon-training.md) (Las, SP), [Disarm](../talents/disarm.md), [Hip Shooting](../talents/hip-shooting.md), [Iron Jaw](../talents/iron-jaw.md), [Jaded](../talents/jaded.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Chain, Primitive, Shock), [Nerves of Steel](../talents/nerves-of-steel.md), [Pistol Training](../talents/pistol-training.md) (Bolt, Las, SP, Plasma)
 

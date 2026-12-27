@@ -3,7 +3,7 @@ title: "Press-ganged"
 slug: press-ganged
 type: origin-path
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [rt]
 tags: [origin-path, trials-and-travails, line-rt]
 sources:
@@ -16,7 +16,7 @@ Origin Path stage: [Trials and Travails](trials-and-travails.md)
 
 ## Effect
 
-**Unwilling Accomplice:** Thanks to your shadowed past, you have picked up some knowledge on the way that you would not normally have access to. You gain a single Skill (as long as it has no prerequisites) for your character. You may also either select a single additional Common Lore Skill or improve a Common Lore Skill you already have by one level.
+**Unwilling Accomplice:** Thanks to your shadowed past, you have picked up some knowledge on the way that you would not normally have access to. You gain a single Skill (as long as it has no prerequisites) for your character. You may also either select a single additional [Common Lore](../skills/common-lore-skill.md) Skill or improve a Common Lore Skill you already have by one level.
 
 **Jealous Freedom:** Having endured captivity once, you have no intention of doing so again. You react violently towards the prospect of imprisonment or loss of your freedom. You may take a Willpower Test to avert this, modified by the provocation and the consequences (set by the GM) of succumbing to your dread.
 

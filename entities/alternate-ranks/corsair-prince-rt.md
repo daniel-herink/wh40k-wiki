@@ -3,7 +3,7 @@ title: "Corsair Prince (RT)"
 slug: corsair-prince-rt
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt]
 tags: [alternate-rank, line-rt, fan-made]
 authority: fan
@@ -32,24 +32,24 @@ Corsair Prince
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Barter +10 | 200 | Skill | Barter |
-| Barter +20 | 200 | Skill | Barter +10 |
-| Charm +20 | 200 | Skill | Charm +10 |
-| Chem Use +10 | 200 | Skill | Chem Use |
-| Chem Use +20 | 200 | Skill | Chem Use +10 |
-| Command +20 | 200 | Skill | Command +10 |
-| Commerce +20 | 200 | Skill | Commerce +10 |
-| Drive (Skimmer) +10 | 200 | Skill | Drive (Skimmer) |
-| Forbidden Lore (Pirates) +10 | 200 | Skill | Forbidden Lore (Pirates) |
-| Forbidden Lore (Pirates) +20 | 200 | Skill | Forbidden Lore (Pirates) +10 |
-| Gamble +10 | 200 | Skill | Gamble |
-| Gamble +20 | 200 | Skill | Gamble +10 |
-| Medicae +10 | 200 | Skill | Medicae |
-| Medicae +20 | 200 | Skill | Medicae +10 |
-| Navigation (Stellar) +10 | 200 | Skill | Navigation (Stellar) |
-| Navigation (Stellar) +20 | 200 | Skill | Navigation (Stellar +10 |
-| Pilot (Flyers) +10 | 200 | Skill | Pilot (Flyers) |
-| Pilot (Personal) +20 | 200 | Skill | Pilot (Personal) +10 |
+| [Barter](../skills/barter-skill.md) +10 | 200 | Skill | Barter |
+| [Barter](../skills/barter-skill.md) +20 | 200 | Skill | Barter +10 |
+| [Charm](../skills/charm-skill.md) +20 | 200 | Skill | Charm +10 |
+| [Chem Use](../skills/chem-use-skill.md) +10 | 200 | Skill | Chem Use |
+| [Chem Use](../skills/chem-use-skill.md) +20 | 200 | Skill | Chem Use +10 |
+| [Command](../skills/command-skill.md) +20 | 200 | Skill | Command +10 |
+| [Commerce](../skills/commerce-skill.md) +20 | 200 | Skill | Commerce +10 |
+| [Drive](../skills/drive-skill.md) (Skimmer) +10 | 200 | Skill | Drive (Skimmer) |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Pirates) +10 | 200 | Skill | Forbidden Lore (Pirates) |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Pirates) +20 | 200 | Skill | Forbidden Lore (Pirates) +10 |
+| [Gamble](../skills/gamble-skill.md) +10 | 200 | Skill | Gamble |
+| [Gamble](../skills/gamble-skill.md) +20 | 200 | Skill | Gamble +10 |
+| [Medicae](../skills/medicae-skill.md) +10 | 200 | Skill | Medicae |
+| [Medicae](../skills/medicae-skill.md) +20 | 200 | Skill | Medicae +10 |
+| [Navigation](../skills/navigation-skill.md) (Stellar) +10 | 200 | Skill | Navigation (Stellar) |
+| [Navigation](../skills/navigation-skill.md) (Stellar) +20 | 200 | Skill | Navigation (Stellar +10 |
+| [Pilot](../skills/pilot-skill.md) (Flyers) +10 | 200 | Skill | Pilot (Flyers) |
+| [Pilot](../skills/pilot-skill.md) (Personal) +20 | 200 | Skill | Pilot (Personal) +10 |
 | [Blademaster](../talents/blademaster.md) | 500 | Talent | WS 30, Melee Weapon Training (Any) |
 | [Blind Fighting](../talents/blind-fighting.md) | 500 | Talent | Per 30 |
 | [Chem Geld](../talents/chem-geld.md) | 500 | Talent | — |

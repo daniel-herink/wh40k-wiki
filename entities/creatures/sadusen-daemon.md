@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 15
 
-**Skills:** Awareness (Per), Psyniscience (WP) +10, Deceive (Fel) +10, -plus as victim last devoured. (In the case of Sydom’s Sadu’sen at the Aleph Carouse (T), Charm (Fel), Common Lore (Imperium), Speak Language (low Gothic), Acrobatics (Ag), Performer (Mime) (Fel)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Psyniscience](../skills/psyniscience-skill.md) (WP) +10, [Deceive](../skills/deceive-skill.md) (Fel) +10, -plus as victim last devoured. (In the case of Sydom’s Sadu’sen at the Aleph [Carouse](../skills/carouse-skill.md) (T), [Charm](../skills/charm-skill.md) (Fel), [Common Lore](../skills/common-lore-skill.md) (Imperium), [Speak Language](../skills/speak-language-skill.md) (low Gothic), [Acrobatics](../skills/acrobatics-skill.md) (Ag), [Performer](../skills/performer-skill.md) (Mime) (Fel)
 
 **Talents:** None
 

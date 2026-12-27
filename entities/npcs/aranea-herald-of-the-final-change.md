@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 25
 
-**Skills:** Acrobatics (Ag) +20, Awareness (Per), Climb (S) +10, Concealment (Ag) +20, Dodge (Ag) +20, Silent Move (Ag) +20, Tracking (Per) +20
+**Skills:** [Acrobatics](../skills/acrobatics-skill.md) (Ag) +20, [Awareness](../skills/awareness-skill.md) (Per), [Climb](../skills/climb-skill.md) (S) +10, [Concealment](../skills/concealment-skill.md) (Ag) +20, [Dodge](../skills/dodge-skill.md) (Ag) +20, [Silent Move](../skills/silent-move-skill.md) (Ag) +20, [Tracking](../skills/tracking-skill.md) (Per) +20
 
 **Talents:** [Ambidextrous](../talents/ambidextrous.md), [Assassin Strike](../talents/assassin-strike.md), [Blade Master](../talents/blademaster.md), [Combat Master](../talents/combat-master.md), [Counter Attack](../talents/counter-attack.md), [Crippling Strike](../talents/crippling-strike.md), [Crushing Blow](../talents/crushing-blow.md), [Disarm](../talents/disarm.md), [Dual Strike](../talents/dual-strike.md), [Furious Assault](../talents/furious-assault.md), [Psy Rating](../talents/psy-rating.md) (4), [Step Aside](../talents/step-aside.md), [Sure Strike](../talents/sure-strike.md), [Swift Attack](../talents/swift-attack.md), [Takedown](../talents/takedown.md), [Two-Weapon Wielder](../talents/two-weapon-wielder.md), [Wall of Steel](../talents/wall-of-steel.md)
 

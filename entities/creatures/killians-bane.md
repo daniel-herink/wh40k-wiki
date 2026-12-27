@@ -29,7 +29,7 @@ sources:
 
 **Total TB:** 8
 
-**Skills:** Awareness (Per), Climb (S), Concealment (Ag), Silent Move (Ag), Swim (S) +20
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Climb](../skills/climb-skill.md) (S), [Concealment](../skills/concealment-skill.md) (Ag), [Silent Move](../skills/silent-move-skill.md) (Ag), [Swim](../skills/swim-skill.md) (S) +20
 
 **Talents:** [Fearless](../talents/fearless.md), [Hardy](../talents/hardy.md)
 

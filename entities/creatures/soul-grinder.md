@@ -30,7 +30,7 @@ sources:
 
 **Total TB:** 12
 
-**Skills:** Awareness (Per) +10, Dodge (Ag), Parry (Ag)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +10, [Dodge](../skills/dodge-skill.md) (Ag), [Parry](../skills/parry-skill.md) (Ag)
 
 **Talents:** Ambidexterous, [Crushing Blow](../talents/crushing-blow.md), [Fearless](../talents/fearless.md), [Independent Targeting](../talents/independent-targeting.md), [Iron Jaw](../talents/iron-jaw.md), [Swift Attack](../talents/swift-attack.md), [Two Weapon Wielder](../talents/two-weapon-wielder.md) (Ballistic & Melee)
 

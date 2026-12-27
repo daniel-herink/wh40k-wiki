@@ -33,7 +33,7 @@ sources:
 | Armour | 2 | 4 | 4 | 4 | 4 | 4 |
 | Total defence | 11 | 13 | 13 | 13 | 13 | 13 |
 
-**Skills:** Acrobatics (Ag) +20, Deceive (Fel) +20, Dodge (Ag) +20
+**Skills:** [Acrobatics](../skills/acrobatics-skill.md) (Ag) +20, [Deceive](../skills/deceive-skill.md) (Fel) +20, [Dodge](../skills/dodge-skill.md) (Ag) +20
 
 **Talents:** [Sprint](../talents/sprint.md), [Step Aside](../talents/step-aside.md), [Swift Attack](../talents/swift-attack.md)
 

@@ -3,7 +3,7 @@ title: "Battlefleet"
 slug: battlefleet
 type: home-world
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [rt]
 tags: [home-world, line-rt]
 sources:
@@ -26,7 +26,7 @@ See also: [Void Born](void-born.md).
 
 **Characteristic Modifiers:** +5 Willpower; +3 Fellowship; –5 Perception
 
-**Starting Skills:** Battlefleet characters begin with Common Lore (Imperial Navy) (Int), and Speak Language (Battlefleet War Cant) (Int) as Trained Skills.
+**Starting Skills:** Battlefleet characters begin with [Common Lore](../skills/common-lore-skill.md) (Imperial Navy) (Int), and [Speak Language](../skills/speak-language-skill.md) (Battlefleet War Cant) (Int) as Trained Skills.
 
 **Starting Wounds:** Battlefleet characters double their starting Toughness Bonus and add 1d5 to the result to determine their starting number of Wounds.
 
@@ -34,7 +34,7 @@ See also: [Void Born](void-born.md).
 
 #### Officer on Deck
 
-Battlefleet characters are generally officers, and as such they are used to giving orders and having those orders obeyed. All Battlefleet characters gain a +5 bonus to all Command Tests while aboard any spacecraft.
+Battlefleet characters are generally officers, and as such they are used to giving orders and having those orders obeyed. All Battlefleet characters gain a +5 bonus to all [Command](../skills/command-skill.md) Tests while aboard any spacecraft.
 
 #### Void-Born Ancestry
 

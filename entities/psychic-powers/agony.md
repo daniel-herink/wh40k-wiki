@@ -3,7 +3,7 @@ title: "Agony"
 slug: agony
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dh1, rt]
 tags: [psychic-power, biomancy, line-dh1, line-rt]
 sources:
@@ -31,7 +31,7 @@ Discipline: [Biomancy](../psychic-disciplines/biomancy.md)
 
 ### Dark Heresy (1st ed.)
 
-Reaching out with your power, you lash out at your enemies with acute and all-consuming pain. The target must make a Challenging (+0) Toughness Test at the beginning of each of its rounds. If it fails the check, it may only take a Half Action that Round. If the target fails by more than three degrees, the target may take no Actions that Round and suffers a level of Fatigue. In addition, if used as part of an interrogation, this power grants a +10 bonus to the psyker’s Interrogation Test. This power has no effect on unliving matter or targets incapable of feeling pain.
+Reaching out with your power, you lash out at your enemies with acute and all-consuming pain. The target must make a Challenging (+0) Toughness Test at the beginning of each of its rounds. If it fails the check, it may only take a Half Action that Round. If the target fails by more than three degrees, the target may take no Actions that Round and suffers a level of Fatigue. In addition, if used as part of an interrogation, this power grants a +10 bonus to the psyker’s [Interrogation](../skills/interrogation-skill.md) Test. This power has no effect on unliving matter or targets incapable of feeling pain.
 
 Overbleed: For every 5 points by which the Threshold is exceeded, a second target within range and line of sight may be affected.
 
@@ -39,6 +39,6 @@ _Source: DH1 Disciples of the Dark Gods, p. 30_
 
 ### Rogue Trader
 
-User inflicts all-consuming agony on a target within Range. The target must make a Challenging (+0) Toughness Test at the beginning of each of its Rounds while this Technique is sustained. If they fail, they may only make up to a Half Action that Round. When used in conjunction with the Interrogation Skill, this Technique provides a +10 bonus to Tests made with that Skill. This Technique has no effect on targets that cannot feel, or are otherwise unaffected by pain. Overbleed 5: Worsen the Difficulty of the Toughness Test by one step, OR increase the bonus to Interrogation Tests by +10, OR You may select another valid target within Range to be affected.
+User inflicts all-consuming agony on a target within Range. The target must make a Challenging (+0) Toughness Test at the beginning of each of its Rounds while this Technique is sustained. If they fail, they may only make up to a Half Action that Round. When used in conjunction with the [Interrogation](../skills/interrogation-skill.md) Skill, this Technique provides a +10 bonus to Tests made with that Skill. This Technique has no effect on targets that cannot feel, or are otherwise unaffected by pain. Overbleed 5: Worsen the Difficulty of the Toughness Test by one step, OR increase the bonus to Interrogation Tests by +10, OR You may select another valid target within Range to be affected.
 
 _Source: RT Converted Dark Heresy Psychic Powers (fan), p. 12_

@@ -37,7 +37,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Wounds:** 15
 
-**Skills:** Acrobatics (Ag), Awareness (Per), Command (Fel) +10, Demolition (Int), Dodge (Ag) +10, Drive (Military Vehicles) (Ag), Forbidden Lore (Xenos) (Int), Medicae (Int), Pilot (Military Craft) (Ag), Scholastic Lore (Legend) (Int), Scrutiny (Per), Search (Per), Silent Move +10 (Ag)
+**Skills:** [Acrobatics](../skills/acrobatics-skill.md) (Ag), [Awareness](../skills/awareness-skill.md) (Per), [Command](../skills/command-skill.md) (Fel) +10, [Demolition](../skills/demolition-skill.md) (Int), [Dodge](../skills/dodge-skill.md) (Ag) +10, [Drive](../skills/drive-skill.md) (Military Vehicles) (Ag), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Xenos) (Int), [Medicae](../skills/medicae-skill.md) (Int), [Pilot](../skills/pilot-skill.md) (Military Craft) (Ag), [Scholastic Lore](../skills/scholastic-lore-skill.md) (Legend) (Int), [Scrutiny](../skills/scrutiny-skill.md) (Per), [Search](../skills/search-skill.md) (Per), [Silent Move](../skills/silent-move-skill.md) +10 (Ag)
 
 **Talents:** [Basic Weapon Training](../talents/basic-weapon-training.md) (Las), [Catfall](../talents/catfall.md), [Combat Master](../talents/combat-master.md), [Counter–attack](../talents/counter-attack.md), [Deflect Shot](../talents/deflect-shot.md), [Double Team](../talents/double-team.md), [Exotic Weapon Training](../talents/exotic-weapon-training.md) (Avenger Shuriken Catapult, Shuriken Pistol), [Foresight](../talents/foresight.md), [Heightened Senses](../talents/heightened-senses.md) (Sight, Sound), [Hard Target](../talents/hard-target.md), [Hip Shooting](../talents/hip-shooting.md), [Leap Up](../talents/leap-up.md), [Lightning Reflexes](../talents/lightning-reflexes.md), [Jaded](../talents/jaded.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Primitive, Power), [Mighty Shot](../talents/mighty-shot.md), [Nerves of Steel](../talents/nerves-of-steel.md), [Pistol Weapon Training](../talents/pistol-weapon-training.md), [Quick Draw](../talents/quick-draw.md), [Rapid Reaction](../talents/rapid-reaction.md), [Sprint](../talents/sprint.md)
 
@@ -92,7 +92,7 @@ _Source: DH1 Creatures Anathema, p. 79–80_
 | Armour | 4 | 4 | 4 | 5 | 5 | 5 |
 | Total defence | 7 | 7 | 7 | 8 | 8 | 8 |
 
-**Skills:** Athletics (S) +20, Awareness (Per) +10, Dodge (Ag) +10, Parry (Ag) +10, Tech-Use (Int)
+**Skills:** [Athletics](../skills/athletics-skill.md) (S) +20, [Awareness](../skills/awareness-skill.md) (Per) +10, [Dodge](../skills/dodge-skill.md) (Ag) +10, [Parry](../skills/parry-skill.md) (Ag) +10, [Tech-Use](../skills/tech-use-skill.md) (Int)
 
 **Talents:** [Counter Attack](../talents/counter-attack.md), [Deathdealer](../talents/deathdealer.md) (Ranged), [Hip Shooting](../talents/hip-shooting.md), [Sprint](../talents/sprint.md), [Target Selection](../talents/target-selection.md)
 

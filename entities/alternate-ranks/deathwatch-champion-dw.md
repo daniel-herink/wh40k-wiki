@@ -37,17 +37,17 @@ Deathwatch Champions excel at killing aliens and are masters of dispatching them
 
 ## Intimidate new special use: distract
 
-The Battle-Brother is skilled in incensing his foes in combat and goading them into making reckless attacks. As a Half Action the Battle-Brother may attempt to Distract any foe which can both see and hear him. The Battle-Brother then makes an Opposed Intimidation Skill Test against the foe who resists, using its Willpower. If the Battle-Brother is successful, the foe must spend its next turn either moving closer to the Battle-Brother or making an attack against him, favouring melee if possible. If the foe makes an attack with a ranged weapon it suffers a –10 to hit. The effects of Distract last for a number of rounds equal to the Battle-Brother’s Fellowship bonus. A foe may not be affected by Distract more than once during an encounter, and a foe that resists Distract may not be targeted again in the same encounter. At the GM’s discretion, enemies with the Machine or From Beyond Trait are immune to this effect. When this effect is used against a Horde, the Horde is affected as above. In melee, the Horde devotes its attacks against the Champion, suffering a –20 penalty to any attacks against any other target.
+The Battle-Brother is skilled in incensing his foes in combat and goading them into making reckless attacks. As a Half Action the Battle-Brother may attempt to Distract any foe which can both see and hear him. The Battle-Brother then makes an Opposed [Intimidation](../skills/intimidate-skill.md) Skill Test against the foe who resists, using its Willpower. If the Battle-Brother is successful, the foe must spend its next turn either moving closer to the Battle-Brother or making an attack against him, favouring melee if possible. If the foe makes an attack with a ranged weapon it suffers a –10 to hit. The effects of Distract last for a number of rounds equal to the Battle-Brother’s Fellowship bonus. A foe may not be affected by Distract more than once during an encounter, and a foe that resists Distract may not be targeted again in the same encounter. At the GM’s discretion, enemies with the Machine or From Beyond Trait are immune to this effect. When this effect is used against a Horde, the Horde is affected as above. In melee, the Horde devotes its attacks against the Champion, suffering a –20 penalty to any attacks against any other target.
 
 ## Advances
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Dodge | 400 | Skill | — |
-| Dodge +10 | 400 | Skill | Dodge |
-| Dodge +20 | 400 | Skill | Dodge +10 |
-| Intimidate | 200 | Skill | — |
-| Intimidate +10 | 200 | Skill | Intimidate |
+| [Dodge](../skills/dodge-skill.md) | 400 | Skill | — |
+| [Dodge](../skills/dodge-skill.md) +10 | 400 | Skill | Dodge |
+| [Dodge](../skills/dodge-skill.md) +20 | 400 | Skill | Dodge +10 |
+| [Intimidate](../skills/intimidate-skill.md) | 200 | Skill | — |
+| [Intimidate](../skills/intimidate-skill.md) +10 | 200 | Skill | Intimidate |
 | [Assassin Strike](../talents/assassin-strike.md) | 1000 | Talent | Ag 40, Acrobatics |
 | [Blademaster](../talents/blademaster.md) | 1500 | Talent | WS 40 |
 | [Blind Fighting](../talents/blind-fighting.md) | 1500 | Talent | Per 30 |

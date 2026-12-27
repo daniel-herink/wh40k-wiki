@@ -3,7 +3,7 @@ title: "Swift Suture"
 slug: swift-suture
 type: talent
 created: 2026-12-22
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [rt, ow]
 tags: [talent, line-rt, line-ow]
 sources:
@@ -24,12 +24,12 @@ sources:
 
 This character knows the deleterious effects of letting blood seep from an injury too long, even a small one, and deftly sews shut any open gashes in and around working to wrap burns, treat toxins, or set bones.
 
-Whenever this character succeeds on a Test to use the First Aid Special Use of the Medicae Skill, he also ends the Blood Loss Condition if the patient is suffering it.
+Whenever this character succeeds on a Test to use the First Aid Special Use of the [Medicae](../skills/medicae-skill.md) Skill, he also ends the Blood Loss Condition if the patient is suffering it.
 
 _Source: OW Hammer of the Emperor, p. 105_
 
 ### Rogue Trader (fan)
 
-Whenever the Painboy succeeds on a Test to use the First Aid Special Use of the Medicae Skill, he also ends the Blood Loss Condition if the patient is suffering it.
+Whenever the Painboy succeeds on a Test to use the First Aid Special Use of the [Medicae](../skills/medicae-skill.md) Skill, he also ends the Blood Loss Condition if the patient is suffering it.
 
 _Source: RT The Fringe is Yours, p. 72 (fan)_

@@ -31,7 +31,7 @@ sources:
 
 **Armour:** 4 on all locations, total defence 8
 
-**Skills:** Athletics (S), Dodge (Ag), Medicae (Int) +10, Operate (Surface) (Ag) +10, Tech-Use (Int) +10
+**Skills:** [Athletics](../skills/athletics-skill.md) (S), [Dodge](../skills/dodge-skill.md) (Ag), [Medicae](../skills/medicae-skill.md) (Int) +10, [Operate](../skills/operate-skill.md) (Surface) (Ag) +10, [Tech-Use](../skills/tech-use-skill.md) (Int) +10
 
 **Talents:** [Rapid Reload](../talents/rapid-reload.md), [Technical Knock](../talents/technical-knock.md)
 

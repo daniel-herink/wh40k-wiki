@@ -25,7 +25,7 @@ sources:
 
 **Wounds:** 18
 
-**Skills:** Awareness (Per) +10, Common Lore (Imperium, Underworld) (Int), Dodge (Ag) +10, Drive (Land Vehicle) (Ag), Inquiry (Int), Intimidate (S) +10, Scrutiny (Per) +10, Security (Ag) +10, Shadowing (Ag) +10, Silent Move (Ag)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +10, [Common Lore](../skills/common-lore-skill.md) (Imperium, Underworld) (Int), [Dodge](../skills/dodge-skill.md) (Ag) +10, [Drive](../skills/drive-skill.md) (Land Vehicle) (Ag), [Inquiry](../skills/inquiry-skill.md) (Int), [Intimidate](../skills/intimidate-skill.md) (S) +10, [Scrutiny](../skills/scrutiny-skill.md) (Per) +10, [Security](../skills/security-skill.md) (Ag) +10, [Shadowing](../skills/shadowing-skill.md) (Ag) +10, [Silent Move](../skills/silent-move-skill.md) (Ag)
 
 **Talents:** [Basic Weapon Training](../talents/basic-weapon-training.md) (Las, SP, Bolt), [Crack Shot](../talents/crack-shot.md), [Disarm](../talents/disarm.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Primitive, Universal), [Nerves of Steel](../talents/nerves-of-steel.md), [Pistol Training](../talents/pistol-training.md) (Universal), [Quick Draw](../talents/quick-draw.md)
 

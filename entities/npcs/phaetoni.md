@@ -31,7 +31,7 @@ sources:
 
 **Total TB:** 2
 
-**Skills:** Awareness (Per) +10, Dodge (Ag) +10, Parry (WS) +10
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +10, [Dodge](../skills/dodge-skill.md) (Ag) +10, [Parry](../skills/parry-skill.md) (WS) +10
 
 **Talents:** [Takedown](../talents/takedown.md), [Unarmed Warrior](../talents/unarmed-warrior.md)
 

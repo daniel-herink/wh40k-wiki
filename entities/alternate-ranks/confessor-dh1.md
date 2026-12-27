@@ -3,7 +3,7 @@ title: "Confessor (DH1)"
 slug: confessor-dh1
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh1]
 tags: [alternate-rank, line-dh1]
 sources:
@@ -29,7 +29,7 @@ The majority of Confessors operating in the Calixis sector are trained at one of
 
 **Alternate Rank:** 1 or higher (0 xp)
 
-**Starting Skills:** A character who replaces Rank 1 with Confessor also replaces his starting skills. A Confessor begins play with: Speak Language (Low Gothic) (Int), Common Lore (Imperial Creed) (Int), Interrogation (WP), Literacy (Int).
+**Starting Skills:** A character who replaces Rank 1 with Confessor also replaces his starting skills. A Confessor begins play with: [Speak Language](../skills/speak-language-skill.md) (Low Gothic) (Int), [Common Lore](../skills/common-lore-skill.md) (Imperial Creed) (Int), [Interrogation](../skills/interrogation-skill.md) (WP), [Literacy](../skills/literacy-skill.md) (Int).
 
 **Starting Equipment:** A character who replaces Rank 1 with Confessor also replaces all starting equipment with a Stub Revolver and 6 bullets, Excruciator Kit, Aquila Necklace, a Charm (Skull), 4 Candles, a backpack and Shield Robes (see page 120).
 
@@ -45,13 +45,13 @@ The world of Veneris is well known for its massive statues of the Emperor and Im
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Awareness | 100 | Skill | — |
-| Chem-Use | 100 | Skill | — |
-| Interrogation | 100 | Skill | — |
-| Intimidate | 100 | Skill | — |
-| Lip Reading | 100 | Skill | — |
-| Medicae | 100 | Skill | — |
-| Scrutiny | 100 | Skill | — |
+| [Awareness](../skills/awareness-skill.md) | 100 | Skill | — |
+| [Chem-Use](../skills/chem-use-skill.md) | 100 | Skill | — |
+| [Interrogation](../skills/interrogation-skill.md) | 100 | Skill | — |
+| [Intimidate](../skills/intimidate-skill.md) | 100 | Skill | — |
+| [Lip Reading](../skills/lip-reading-skill.md) | 100 | Skill | — |
+| [Medicae](../skills/medicae-skill.md) | 100 | Skill | — |
+| [Scrutiny](../skills/scrutiny-skill.md) | 100 | Skill | — |
 | [Sound Constitution](../talents/sound-constitution.md) | 100 | Talent | — |
 | [Disturbing Voice](../talents/disturbing-voice.md) | 200 | Talent | — |
 | [Pure Faith](../talents/pure-faith.md) | 200 | Talent | — |

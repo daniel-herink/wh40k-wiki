@@ -3,7 +3,7 @@ title: "Sword Brother (DW)"
 slug: sword-brother-dw
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dw]
 tags: [advanced-speciality, line-dw]
 sources:
@@ -40,15 +40,15 @@ Sword Brothers are veterans of many battles, with the proven ability and accumul
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Command | 400 | Skill | – |
-| Command +10 | 500 | Skill | Command |
-| Dodge +10 | 400 | Skill | Dodge |
-| Intimidate +10 | 400 | Skill | Intimidate |
-| Intimidate +20 | 400 | Skill | Intimidate +10 |
-| Lore: Common (any) | 200 | Skill | – |
-| Survival | 200 | Skill | – |
-| Survival +10 | 300 | Skill | Survival |
-| Tactics (any) | 400 | Skill | – |
+| [Command](../skills/command-skill.md) | 400 | Skill | – |
+| [Command](../skills/command-skill.md) +10 | 500 | Skill | Command |
+| [Dodge](../skills/dodge-skill.md) +10 | 400 | Skill | Dodge |
+| [Intimidate](../skills/intimidate-skill.md) +10 | 400 | Skill | Intimidate |
+| [Intimidate](../skills/intimidate-skill.md) +20 | 400 | Skill | Intimidate +10 |
+| [Lore: Common](../skills/common-lore-skill.md) (any) | 200 | Skill | – |
+| [Survival](../skills/survival-skill.md) | 200 | Skill | – |
+| [Survival](../skills/survival-skill.md) +10 | 300 | Skill | Survival |
+| [Tactics](../skills/tactics-skill.md) (any) | 400 | Skill | – |
 | [Berserk Charge](../talents/berserk-charge.md) | 600 | Talent | – |
 | [Bolter Drill](../talents/bolter-drill.md) | 1,000 | Talent | – |
 | [Counter Attack](../talents/counter-attack.md) | 600 | Talent | WS 40 |

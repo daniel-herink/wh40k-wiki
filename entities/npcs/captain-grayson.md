@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 18
 
-**Skills:** Awareness (Per), Dodge (Ag)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Dodge](../skills/dodge-skill.md) (Ag)
 
 **Armour:** Storm Trooper Carapace (All 6)
 

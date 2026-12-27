@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 15
 
-**Skills:** Awareness (Per) +20, Common Lore (Machine Cult, Tech) (Int) +10, Dodge (Ag), Forbidden Lore (Archeotech, Xenos Tech) (Int) +10, Intimidate (S), Literacy (Int), Logic (Int) +10, Search (Per) +10, Secret Tongue (Tech) (Int), Speak Language (Low Gothic) (Int), Tech-Use (Int) +10
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +20, [Common Lore](../skills/common-lore-skill.md) (Machine Cult, Tech) (Int) +10, [Dodge](../skills/dodge-skill.md) (Ag), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Archeotech, Xenos Tech) (Int) +10, [Intimidate](../skills/intimidate-skill.md) (S), [Literacy](../skills/literacy-skill.md) (Int), [Logic](../skills/logic-skill.md) (Int) +10, [Search](../skills/search-skill.md) (Per) +10, [Secret Tongue](../skills/secret-tongue-skill.md) (Tech) (Int), [Speak Language](../skills/speak-language-skill.md) (Low Gothic) (Int), [Tech-Use](../skills/tech-use-skill.md) (Int) +10
 
 **Talents:** At One with the Ice, [Binary Chatter](../talents/binary-chatter.md), [Chem Geld](../talents/chem-geld.md), Luminern Charge, [Mechadendrite Use](../talents/mechadendrite-use.md), [Strong Minded](../talents/strong-minded.md), [Technical Knock](../talents/technical-knock.md), [The Flesh is Weak](../talents/the-flesh-is-weak.md) (3), [Unnatural Toughness](../traits/unnatural-characteristic.md) (x2)
 

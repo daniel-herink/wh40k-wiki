@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 4
 
-**Skills:** Awareness (Per), Climb (S), Concealment (Ag) +10, Dodge (Ag), Silent Move (Ag) +10, Speak Language (Low Gothic) (Int), Survival (Int), Tracking (Int) +10
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Climb](../skills/climb-skill.md) (S), [Concealment](../skills/concealment-skill.md) (Ag) +10, [Dodge](../skills/dodge-skill.md) (Ag), [Silent Move](../skills/silent-move-skill.md) (Ag) +10, [Speak Language](../skills/speak-language-skill.md) (Low Gothic) (Int), [Survival](../skills/survival-skill.md) (Int), [Tracking](../skills/tracking-skill.md) (Int) +10
 
 **Talents:** [Frenzy](../talents/frenzy.md), [Swift Attack](../talents/swift-attack.md)
 

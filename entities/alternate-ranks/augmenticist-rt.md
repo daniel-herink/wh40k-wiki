@@ -47,10 +47,10 @@ Talents and traits introduced here: [Physical Perfection](../talents/physical-pe
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Common Lore (Tech) | 200 | Skill | — |
-| Trade (Technomat) | 200 | Skill | — |
-| Forbidden Lore (Archeotech) | 300 | Skill | — |
-| Speak Language (Techna-Lingua) | 300 | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) (Tech) | 200 | Skill | — |
+| [Trade](../skills/trade-skill.md) (Technomat) | 200 | Skill | — |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Archeotech) | 300 | Skill | — |
+| [Speak Language](../skills/speak-language-skill.md) (Techna-Lingua) | 300 | Skill | — |
 | [Autosanguine](../talents/autosanguine.md) | 200 | Talent | — |
 | [Binary Chatter](../talents/binary-chatter.md) | 200 | Talent | — |
 | [Chem Geld](../talents/chem-geld.md) | 200 | Talent | — |

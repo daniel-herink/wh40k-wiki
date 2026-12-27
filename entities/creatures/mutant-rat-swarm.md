@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 2
 
-**Skills:** Awareness (Per) +10, Concealment (Ag) +10, Silent Move (Ag) +20
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +10, [Concealment](../skills/concealment-skill.md) (Ag) +10, [Silent Move](../skills/silent-move-skill.md) (Ag) +20
 
 **Traits:** [Bestial](../traits/bestial.md), [Size](../traits/size.md) (Varies), [Swarm](../traits/swarm.md) (see page 142)
 

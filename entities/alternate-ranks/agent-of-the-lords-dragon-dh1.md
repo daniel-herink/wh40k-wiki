@@ -3,7 +3,7 @@ title: "Agent of the Lords Dragon (DH1)"
 slug: agent-of-the-lords-dragon-dh1
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh1]
 tags: [alternate-rank, line-dh1]
 sources:
@@ -44,34 +44,34 @@ Talents and traits introduced here: [All-Seeing Eye](../talents/all-seeing-eye.m
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Common Lore (Machine Cult) | 100 | Skill | — |
-| Common Lore (Machine Cult) +10 | 100 | Skill | Common Lore (Machine Cult) |
-| Common Lore (Tech) | 100 | Skill | — |
-| Common Lore (Tech) +10 | 100 | Skill | Common Lore (Tech) |
-| Deceive | 100 | Skill | — |
-| Inquiry | 100 | Skill | — |
-| Interrogation | 100 | Skill | — |
-| Scrutiny | 100 | Skill | — |
-| Search | 100 | Skill | — |
-| Shadowing | 100 | Skill | — |
-| Silent Move | 100 | Skill | — |
-| Tech-Use | 100 | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) (Machine Cult) | 100 | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) (Machine Cult) +10 | 100 | Skill | Common Lore (Machine Cult) |
+| [Common Lore](../skills/common-lore-skill.md) (Tech) | 100 | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) (Tech) +10 | 100 | Skill | Common Lore (Tech) |
+| [Deceive](../skills/deceive-skill.md) | 100 | Skill | — |
+| [Inquiry](../skills/inquiry-skill.md) | 100 | Skill | — |
+| [Interrogation](../skills/interrogation-skill.md) | 100 | Skill | — |
+| [Scrutiny](../skills/scrutiny-skill.md) | 100 | Skill | — |
+| [Search](../skills/search-skill.md) | 100 | Skill | — |
+| [Shadowing](../skills/shadowing-skill.md) | 100 | Skill | — |
+| [Silent Move](../skills/silent-move-skill.md) | 100 | Skill | — |
+| [Tech-Use](../skills/tech-use-skill.md) | 100 | Skill | — |
 | [Hatred (Tech-Heretics)](../talents/hatred.md) | 100 | Talent | — |
 | [Resistance (Fear)](../talents/resistance.md) | 100 | Talent | — |
 | [Resistance (Psychic Powers)](../talents/resistance.md) | 100 | Talent | — |
 | [Strong-Minded](../talents/strong-minded.md) | 100 | Talent | Willpower 30, Resistance (Psychic Powers) |
-| Deceive +10 | 200 | Skill | Deceive |
-| Forbidden Lore (Adeptus Mechanicus) | 200 | Skill | — |
-| Forbidden Lore (Adeptus Mechanicus) +10 | 200 | Skill | Forbidden Lore (Adeptus Mechanicus) |
-| Forbidden Lore (Heresy) | 200 | Skill | — |
-| Forbidden Lore (Inquisition) | 200 | Skill | — |
-| Inquiry +10 | 200 | Skill | Inquiry |
-| Interrogation +10 | 200 | Skill | Interrogation |
-| Scrutiny +10 | 200 | Skill | Scrutiny |
-| Search +10 | 200 | Skill | Search |
-| Shadowing +10 | 200 | Skill | Shadowing |
-| Silent Move +10 | 200 | Skill | Silent Move |
-| Tech-Use +10 | 200 | Skill | Tech-Use |
+| [Deceive](../skills/deceive-skill.md) +10 | 200 | Skill | Deceive |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Adeptus Mechanicus) | 200 | Skill | — |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Adeptus Mechanicus) +10 | 200 | Skill | Forbidden Lore (Adeptus Mechanicus) |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Heresy) | 200 | Skill | — |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Inquisition) | 200 | Skill | — |
+| [Inquiry](../skills/inquiry-skill.md) +10 | 200 | Skill | Inquiry |
+| [Interrogation](../skills/interrogation-skill.md) +10 | 200 | Skill | Interrogation |
+| [Scrutiny](../skills/scrutiny-skill.md) +10 | 200 | Skill | Scrutiny |
+| [Search](../skills/search-skill.md) +10 | 200 | Skill | Search |
+| [Shadowing](../skills/shadowing-skill.md) +10 | 200 | Skill | Shadowing |
+| [Silent Move](../skills/silent-move-skill.md) +10 | 200 | Skill | Silent Move |
+| [Tech-Use](../skills/tech-use-skill.md) +10 | 200 | Skill | Tech-Use |
 | [All-Seeing Eye](../talents/all-seeing-eye.md) | 200 | Talent | Willpower 40, Tech-Use |
 | [Mental Fortress](../talents/mental-fortress.md) | 200 | Talent | Willpower 50, Strong-Minded |
 | [Metal Fatigue](../talents/metal-fatigue.md) | 200 | Talent | Interrogation |

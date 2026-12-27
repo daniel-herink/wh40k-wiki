@@ -30,7 +30,7 @@ sources:
 
 **Armour:** 6 on all locations, total defence 13
 
-**Skills:** Awareness (Per) +10, Dodge (Ag) +10, Linguistics (Low Gothic) (Int), Parry (WS), Scrutiny (Per) +10, Security (Int), Tech-Use (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +10, [Dodge](../skills/dodge-skill.md) (Ag) +10, [Linguistics](../skills/linguistics-skill.md) (Low Gothic) (Int), [Parry](../skills/parry-skill.md) (WS), [Scrutiny](../skills/scrutiny-skill.md) (Per) +10, [Security](../skills/security-skill.md) (Int), [Tech-Use](../skills/tech-use-skill.md) (Int)
 
 **Talents:** [Ambidextrous](../talents/ambidextrous.md), [Iron Jaw](../talents/iron-jaw.md), [Jaded](../talents/jaded.md), [Rapid Reload](../talents/rapid-reload.md), [Strong Minded](../talents/strong-minded.md), [Two-Weapon Master](../talents/two-weapon-master.md), [Two-Weapon Wielder](../talents/two-weapon-wielder.md) (Melee, Ranged), [Unarmed Specialist](../talents/unarmed-specialist.md)
 

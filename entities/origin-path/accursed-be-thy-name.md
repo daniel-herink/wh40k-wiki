@@ -3,7 +3,7 @@ title: "Accursed Be Thy Name"
 slug: accursed-be-thy-name
 type: origin-path
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [rt]
 tags: [origin-path, lineage, line-rt]
 sources:
@@ -26,7 +26,7 @@ Pick one of these options and pay its cost from your starting experience.
 
 **Cost:** 300 xp
 
-**Effect:** Gain the [Armour of Contempt](../talents/armour-of-contempt.md) Talent and select two Forbidden Lore skills from the following list to treat as untrained Basic Skills: Daemonology, Heresy, Mutants, Pirates, Psykers, The Warp, or Xenos.
+**Effect:** Gain the [Armour of Contempt](../talents/armour-of-contempt.md) Talent and select two [Forbidden Lore](../skills/forbidden-lore-skill.md) skills from the following list to treat as untrained Basic Skills: Daemonology, Heresy, Mutants, Pirates, Psykers, The Warp, or Xenos.
 
 You stand apart from your predecessors and have made yourself an example of purity to spite their foul memory. When the purges came and claimed your living relatives, you led the Inquisition to their door, glad to see them receive the punishment they deserved. Now free to pursue your own legacy, you hope above all else that you can leave the taint of your lineage behind.
 
@@ -42,7 +42,7 @@ You have long been careful to hide the worst of yourself and your family from ou
 
 **Cost:** 300 xp
 
-**Effect:** Select any three Forbidden Lore skills from the following list: Daemonology, Heresy, Mutants, Pirates, Psykers, The Warp, or Xenos. Gain those as trained Skills. However, the malign nature of your knowledge has touched the character’s mind and soul. Gain 2d5 Insanity Points and 2d5 Corruption Points.
+**Effect:** Select any three [Forbidden Lore](../skills/forbidden-lore-skill.md) skills from the following list: Daemonology, Heresy, Mutants, Pirates, Psykers, The Warp, or Xenos. Gain those as trained Skills. However, the malign nature of your knowledge has touched the character’s mind and soul. Gain 2d5 Insanity Points and 2d5 Corruption Points.
 
 Whether for good or ill, you have seen much that no human ever should. Esoteric and forbidden knowledge was your constant companion through your early life, and your understanding of such subjects is something that would shock most people. Whether you choose to turn that insight to greater things, or are tainted by it, is for the future to decide. For now, you possess great knowledge, and it gives you a decisive edge.
 

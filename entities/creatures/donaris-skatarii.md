@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 12
 
-**Skills:** Awareness (Per), Common Lore (Tech) (Int), Speak Language (Low Gothic) (Int), Secret Tongue (Techno-Cant) (Int), Tech-Use (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Common Lore](../skills/common-lore-skill.md) (Tech) (Int), [Speak Language](../skills/speak-language-skill.md) (Low Gothic) (Int), [Secret Tongue](../skills/secret-tongue-skill.md) (Techno-Cant) (Int), [Tech-Use](../skills/tech-use-skill.md) (Int)
 
 **Talents:** [Basic Weapon Training](../talents/basic-weapon-training.md) (Las, SP), [Melee weapon Training](../talents/melee-weapon-training.md) (Chain, Primitive), [Pistol Training](../talents/pistol-training.md) (Las, SP)
 

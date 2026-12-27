@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 3
 
-**Skills:** Awareness (Per), Barter (Fel), Carouse (T), Command (Fel) +10, Common Lore (Imperial Creed, Imperial Navy, Imperium Jericho Reach), Dodge (Ag), Literacy (Int), Navigation (Stellar) (Int) +10, Pilot (Space Craft) (Ag), Scholastic Lore (Heraldry, Tactica Imperialis) (Int), Secret Tongue (Military), Speak Language (Low Gothic) (Int), Trade (Voidfarer) (Ag)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Barter](../skills/barter-skill.md) (Fel), [Carouse](../skills/carouse-skill.md) (T), [Command](../skills/command-skill.md) (Fel) +10, [Common Lore](../skills/common-lore-skill.md) (Imperial Creed, Imperial Navy, Imperium Jericho Reach), [Dodge](../skills/dodge-skill.md) (Ag), [Literacy](../skills/literacy-skill.md) (Int), [Navigation](../skills/navigation-skill.md) (Stellar) (Int) +10, [Pilot](../skills/pilot-skill.md) (Space Craft) (Ag), [Scholastic Lore](../skills/scholastic-lore-skill.md) (Heraldry, Tactica Imperialis) (Int), [Secret Tongue](../skills/secret-tongue-skill.md) (Military), [Speak Language](../skills/speak-language-skill.md) (Low Gothic) (Int), [Trade](../skills/trade-skill.md) (Voidfarer) (Ag)
 
 **Talents:** [Basic Weapon Training](../talents/basic-weapon-training.md) (Universal), [Die Hard](../talents/die-hard.md), [Iron Discipline](../talents/iron-discipline.md), [Master & Commander](../talents/master-commander.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Universal), [Peer](../talents/peer.md) (Imperial Navy), [Pistol Weapon Training](../talents/pistol-weapon-training.md) (Universal)
 

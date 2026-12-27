@@ -47,11 +47,11 @@ A Sage’s mind is an incredible thing, always working, always in motion, as it 
 
 ### [Cyclopaedic Learning](../traits/cyclopaedic-learning.md)
 
-Sages accumulate a vast store of knowledge over their lives and learn far more about the universe than anyone truly has a right to know. Most Sages also focus on a single area of expertise and become exhaustive encyclopaedias of knowledge on that subject. The Sage can choose a single Common Lore, Scholastic Lore or Forbidden Lore skill (not a Mastered Skill) to master. From now on, all tests against this skill automatically succeed. If degrees of success are required, the Sage is considered to have rolled a 01 on his test.
+Sages accumulate a vast store of knowledge over their lives and learn far more about the universe than anyone truly has a right to know. Most Sages also focus on a single area of expertise and become exhaustive encyclopaedias of knowledge on that subject. The Sage can choose a single [Common Lore](../skills/common-lore-skill.md), [Scholastic Lore](../skills/scholastic-lore-skill.md) or [Forbidden Lore](../skills/forbidden-lore-skill.md) skill (not a Mastered Skill) to master. From now on, all tests against this skill automatically succeed. If degrees of success are required, the Sage is considered to have rolled a 01 on his test.
 
 ### [Unknown and Unnamed](../traits/unknown-and-unnamed.md)
 
-Such is the vast amount of data a Sage gathers during his studies that he is likely to know at least a little about almost anything. The Sage may treat all Common, Scholastic, and Forbidden Lore Skills as Basic Skills. In addition, he may use this trait to make a Lore skill test (using the Lore skill of his choice) to learn about things for which no Lore skill exists. The GM, however, has the final say on what can be learnt using Lore skills. The Sage also gains a bonus degree of success with any successful Investigation Skill Test.
+Such is the vast amount of data a Sage gathers during his studies that he is likely to know at least a little about almost anything. The Sage may treat all Common, Scholastic, and [Forbidden Lore](../skills/forbidden-lore-skill.md) Skills as Basic Skills. In addition, he may use this trait to make a Lore skill test (using the Lore skill of his choice) to learn about things for which no Lore skill exists. The GM, however, has the final say on what can be learnt using Lore skills. The Sage also gains a bonus degree of success with any successful Investigation Skill Test.
 
 ### [Unfazeable](../traits/unfazeable.md)
 
@@ -91,7 +91,7 @@ Rank 9, 13,000–16,999 xp.
 | [Sound Constitution](../talents/sound-constitution.md) | 500 | Talent | — |
 | [Combat Formation](../talents/combat-formation.md) | 800 | Talent | Int 40 |
 | [Polyglot](../talents/polyglot.md) | 500 | Talent | — |
-| Secret Tongue (Throne Agent) | 500 | Skill | — |
+| [Secret Tongue](../skills/secret-tongue-skill.md) (Throne Agent) | 500 | Skill | — |
 
 ### Rank 10
 

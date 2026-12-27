@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 3
 
-**Skills:** Deceive (Fel) +20, Forbidden Lore (Daemonology, Psykers) (Int) +20, Interrogation (WP) +10, Psyniscience (Per) +30, Scholastic Lore (Occult) +20
+**Skills:** [Deceive](../skills/deceive-skill.md) (Fel) +20, [Forbidden Lore](../skills/forbidden-lore-skill.md) (Daemonology, Psykers) (Int) +20, [Interrogation](../skills/interrogation-skill.md) (WP) +10, [Psyniscience](../skills/psyniscience-skill.md) (Per) +30, [Scholastic Lore](../skills/scholastic-lore-skill.md) (Occult) +20
 
 **Talents:** [Blasphemous Incantation](../talents/blasphemous-incantation.md), [Catfall](../talents/catfall.md), [Child of the Warp](../talents/child-of-the-warp.md), [Heightened Senses](../talents/heightened-senses.md) (Touch), [Jaded](../talents/jaded.md), [Meditation](../talents/meditation.md), [Psy Rating](../talents/psy-rating.md) (4), [Sacrifice](../talents/sacrifice.md), [Warp Sense](../talents/warp-sense.md)
 

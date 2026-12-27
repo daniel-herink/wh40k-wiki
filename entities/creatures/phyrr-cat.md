@@ -25,7 +25,7 @@ sources:
 
 **Wounds:** 19
 
-**Skills:** Awareness (Per), Concealment (Ag) +20, Dodge (Ag), Silent Move (Ag) +20, Tracking (Int) +10
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Concealment](../skills/concealment-skill.md) (Ag) +20, [Dodge](../skills/dodge-skill.md) (Ag), [Silent Move](../skills/silent-move-skill.md) (Ag) +20, [Tracking](../skills/tracking-skill.md) (Int) +10
 
 **Talents:** [Catfall](../talents/catfall.md), [Swift Attack](../talents/swift-attack.md)
 
@@ -41,7 +41,7 @@ _Includes Strength Bonus._
 
 ### Special rules
 
-**Psychic Hunter:** The Phyrr Cat possesses a low level psychic awareness of its surroundings. It always counts as sustaining the Sense Presence Minor Power within 60 metres. The Phyrr Cat is never required to make a test to manifest this power and is never required to roll on the Psychic Phenomena Table. Psykers may make a Challenging (-10) Psyniscience Test at the GM’s discretion to detect the Phyrr Cat’s presence. However, to a Phyrr Cat, the mind of a psyker is immensely irritating, and makes it feel as if it were constantly being poked. Unless there is a good reason to do otherwise (determined by the GM), Phyrr Cats will always choose to attack targets with a Psy Rating over any alternative.
+**Psychic Hunter:** The Phyrr Cat possesses a low level psychic awareness of its surroundings. It always counts as sustaining the Sense Presence Minor Power within 60 metres. The Phyrr Cat is never required to make a test to manifest this power and is never required to roll on the Psychic Phenomena Table. Psykers may make a Challenging (-10) [Psyniscience](../skills/psyniscience-skill.md) Test at the GM’s discretion to detect the Phyrr Cat’s presence. However, to a Phyrr Cat, the mind of a psyker is immensely irritating, and makes it feel as if it were constantly being poked. Unless there is a good reason to do otherwise (determined by the GM), Phyrr Cats will always choose to attack targets with a Psy Rating over any alternative.
 
 _Source: DH1 Creatures Anathema, p. 44_
 

@@ -3,7 +3,7 @@ title: "Gland Warrior (RT)"
 slug: gland-warrior-rt
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [rt]
 tags: [alternate-rank, line-rt]
 sources:
@@ -45,10 +45,10 @@ Talents and traits introduced here: [Lostok Augmentation](../traits/lostok-augme
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Chem-Use | 200 | Skill | — |
-| Chem-Use +10 | 200 | Skill | Chem Use |
-| Common Lore (Imperial Guard) +10 | 200 | Skill | Common Lore (Imperial Guard) |
-| Common Lore (Koronus Expanse) | 200 | Skill | — |
+| [Chem-Use](../skills/chem-use-skill.md) | 200 | Skill | — |
+| [Chem-Use](../skills/chem-use-skill.md) +10 | 200 | Skill | Chem Use |
+| [Common Lore](../skills/common-lore-skill.md) (Imperial Guard) +10 | 200 | Skill | Common Lore (Imperial Guard) |
+| [Common Lore](../skills/common-lore-skill.md) (Koronus Expanse) | 200 | Skill | — |
 | [Battle Rage](../talents/battle-rage.md) | 200 | Talent | Frenzy |
 | [Blind Fighting](../talents/blind-fighting.md) | 200 | Talent | Per 30 |
 | [Chem Geld](../talents/chem-geld.md) | 200 | Talent | — |

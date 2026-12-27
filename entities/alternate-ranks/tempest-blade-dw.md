@@ -3,7 +3,7 @@ title: "Tempest Blade (DW)"
 slug: tempest-blade-dw
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dw]
 tags: [advanced-speciality, line-dw]
 sources:
@@ -39,10 +39,10 @@ Tempest Blades believe that the truest expression of a warrior’s existence is 
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Dodge +10 | 400 | Skill | Dodge |
-| Dodge +20 | 400 | Skill | Dodge +10 |
-| Lore: Scholastic (Archaic) | 400 | Skill | – |
-| Lore: Scholastic (Archaic) +10 | 400 | Skill | Lore: Scholastic (Archaic) |
+| [Dodge](../skills/dodge-skill.md) +10 | 400 | Skill | Dodge |
+| [Dodge](../skills/dodge-skill.md) +20 | 400 | Skill | Dodge +10 |
+| [Lore: Scholastic](../skills/scholastic-lore-skill.md) (Archaic) | 400 | Skill | – |
+| [Lore: Scholastic](../skills/scholastic-lore-skill.md) (Archaic) +10 | 400 | Skill | Lore: Scholastic (Archaic) |
 | [Swift Attack](../talents/swift-attack.md) | 500 | Talent | Swift Attack |
 | [Crushing Blow](../talents/crushing-blow.md) | 600 | Talent | Str 40 |
 | [Duty Unto Death](../talents/duty-unto-death.md) | 600 | Talent | WP 45 |

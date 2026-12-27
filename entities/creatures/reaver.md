@@ -42,7 +42,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Total TB:** 3
 
-**Skills:** Awareness (Per) +20, Common Lore (Dark Eldar) (Int) +10, Dodge (Ag) +10, Drive (Skimmer) (Ag) +10, Intimidate (S) +10, Pilot (Flyers) (Ag) +10
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +20, [Common Lore](../skills/common-lore-skill.md) (Dark Eldar) (Int) +10, [Dodge](../skills/dodge-skill.md) (Ag) +10, [Drive](../skills/drive-skill.md) (Skimmer) (Ag) +10, [Intimidate](../skills/intimidate-skill.md) (S) +10, [Pilot](../skills/pilot-skill.md) (Flyers) (Ag) +10
 
 **Talents:** [Catfall](../talents/catfall.md), [Crippling Strike](../talents/crippling-strike.md), [Dark Soul](../talents/dark-soul.md), [Exotic Weapon Training](../talents/exotic-weapon-training.md) (Splinter Pistol, Splinter Rifle), [Heightened Senses](../talents/heightened-senses.md) (Hearing, Sight), [Lightning Reflexes](../talents/lightning-reflexes.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Primitive), [Paranoia](../talents/paranoia.md), [Step Aside](../talents/step-aside.md)
 
@@ -84,7 +84,7 @@ _Source: RT The Soul Reaver, p. 124_
 
 **Total TB:** 3
 
-**Skills:** Acrobatics (Ag) +10, Awareness (Per), Dodge (Ag), Parry (WS), Operate (Surface) +20, Tech-Use (Int) +10
+**Skills:** [Acrobatics](../skills/acrobatics-skill.md) (Ag) +10, [Awareness](../skills/awareness-skill.md) (Per), [Dodge](../skills/dodge-skill.md) (Ag), [Parry](../skills/parry-skill.md) (WS), [Operate](../skills/operate-skill.md) (Surface) +20, [Tech-Use](../skills/tech-use-skill.md) (Int) +10
 
 **Talents:** [Ambidextrous](../talents/ambidextrous.md), [Catfall](../talents/catfall.md), [Hard Target](../talents/hard-target.md), [Nerves of Steel](../talents/nerves-of-steel.md), [Rapid Reaction](../talents/rapid-reaction.md)
 
@@ -151,7 +151,7 @@ _Source: OW Enemies of the Imperium, p. 92_
 
 **Armour:** 4 on all locations, total defence 7
 
-**Skills:** Acrobatics (Ag) +10, Awareness (Per), Dodge (Ag), Parry (WS), Operate (Surface) +20, Tech-Use (Int) +10
+**Skills:** [Acrobatics](../skills/acrobatics-skill.md) (Ag) +10, [Awareness](../skills/awareness-skill.md) (Per), [Dodge](../skills/dodge-skill.md) (Ag), [Parry](../skills/parry-skill.md) (WS), [Operate](../skills/operate-skill.md) (Surface) +20, [Tech-Use](../skills/tech-use-skill.md) (Int) +10
 
 **Talents:** [Ambidextrous](../talents/ambidextrous.md), [Catfall](../talents/catfall.md)
 
@@ -166,7 +166,7 @@ _Source: OW Enemies of the Imperium, p. 92_
 
 #### Special rules
 
-**Screaming Death:** A Reaver can choose to suffer 1 to 5 wounds (ignoring Toughness bonus and armour) to automatically succeed on an Operate test when using his jetbike, with a number of degrees of success on the test equal to the number of wounds he chose to suffer.
+**Screaming Death:** A Reaver can choose to suffer 1 to 5 wounds (ignoring Toughness bonus and armour) to automatically succeed on an [Operate](../skills/operate-skill.md) test when using his jetbike, with a number of degrees of success on the test equal to the number of wounds he chose to suffer.
 
 _Source: DH2 Enemies Without, p. 121_
 

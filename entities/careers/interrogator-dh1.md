@@ -3,7 +3,7 @@ title: "Interrogator (DH1)"
 slug: interrogator-dh1
 type: career
 created: 2026-12-23
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dh1]
 tags: [career, ascended-career, line-dh1]
 sources:
@@ -55,7 +55,7 @@ An Interrogator is a student of his Inquisitor and has learned the secrets and s
 
 ### [Master Questioner](../traits/master-questioner.md)
 
-It is not without reason that Interrogators’ bear their title, and many are well versed in the art of interrogation and finding truth. Once per game session, the Interrogator may automatically pass one Interrogation test, even if penalties would normally make passing such a test impossible. Should degrees of success be a factor, then the Inquisitor is consider to have rolled a 01 on this test. In addition, the GM may allow the Interrogator to use the Interrogation skill on subjects normally immune to its effects.
+It is not without reason that Interrogators’ bear their title, and many are well versed in the art of interrogation and finding truth. Once per game session, the Interrogator may automatically pass one [Interrogation](../skills/interrogation-skill.md) test, even if penalties would normally make passing such a test impossible. Should degrees of success be a factor, then the Inquisitor is consider to have rolled a 01 on this test. In addition, the GM may allow the Interrogator to use the Interrogation skill on subjects normally immune to its effects.
 
 ### [The Psyker’s Gift](../traits/the-psykers-gift.md)
 
@@ -97,7 +97,7 @@ Rank 9, 13,000–16,999 xp.
 | Talent (Any) | 700 | — | Prerequisites must be meet as normal |
 | [Sound Constitution](../talents/sound-constitution.md) | 700 | Talent | — |
 | [Exotic Weapon Proficiency (Choose one)](../talents/exotic-weapon-training.md) | 700 | Talent | — |
-| Secret Tongue (Throne Agent) | 500 | Skill | — |
+| [Secret Tongue](../skills/secret-tongue-skill.md) (Throne Agent) | 500 | Skill | — |
 
 ### Rank 10
 

@@ -30,7 +30,7 @@ sources:
 
 **Total TB:** 3
 
-**Skills:** Athletics (S), Awareness (Per) +10, Charm (Fel) +10, Commerce (Int) +30, Common Lore (Screaming Vortex) (Int) +30, Deceive (Fel) +10, Dodge (Ag), Forbidden Lore (Daemonology, Mutants, Pirates, The Warp) (Int) +20, Interrogation (WP) +30, Intimidate (S), Scrutiny (Per)
+**Skills:** [Athletics](../skills/athletics-skill.md) (S), [Awareness](../skills/awareness-skill.md) (Per) +10, [Charm](../skills/charm-skill.md) (Fel) +10, [Commerce](../skills/commerce-skill.md) (Int) +30, [Common Lore](../skills/common-lore-skill.md) (Screaming Vortex) (Int) +30, [Deceive](../skills/deceive-skill.md) (Fel) +10, [Dodge](../skills/dodge-skill.md) (Ag), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Daemonology, Mutants, Pirates, The Warp) (Int) +20, [Interrogation](../skills/interrogation-skill.md) (WP) +30, [Intimidate](../skills/intimidate-skill.md) (S), [Scrutiny](../skills/scrutiny-skill.md) (Per)
 
 **Talents:** [Jaded](../talents/jaded.md), [Technical Knock](../talents/technical-knock.md)
 

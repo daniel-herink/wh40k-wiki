@@ -3,7 +3,7 @@ title: "Spite Tau Sympathiser"
 slug: spite-tau-sympathiser
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [creature, heretics-and-cultists, line-dw]
 sources:
@@ -26,7 +26,7 @@ sources:
 
 **Armour:** None
 
-**Skills:** Awareness (Per), Lore: Common (Imperium), Deceive (Fel), Shadowing (Ag), Silent Move (Ag), Speak Language (Low Gothic) (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Lore: Common](../skills/common-lore-skill.md) (Imperium), [Deceive](../skills/deceive-skill.md) (Fel), [Shadowing](../skills/shadowing-skill.md) (Ag), [Silent Move](../skills/silent-move-skill.md) (Ag), [Speak Language](../skills/speak-language-skill.md) (Low Gothic) (Int)
 
 **Gear:** Tome of heretical Tau doctrine
 

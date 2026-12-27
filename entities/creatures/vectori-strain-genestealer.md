@@ -27,7 +27,7 @@ sources:
 
 **Armour:** Reinforced Chitin (All 4)
 
-**Skills:** Acrobatics (Ag), Awareness (Per) +10, Concealment (Ag), Contortionist (Ag) +10, Climb (S) +20, Dodge (Ag) +10, Move Silently (Ag) +10, Swim (S) +10, Tracking (Int) +10
+**Skills:** [Acrobatics](../skills/acrobatics-skill.md) (Ag), [Awareness](../skills/awareness-skill.md) (Per) +10, [Concealment](../skills/concealment-skill.md) (Ag), [Contortionist](../skills/contortionist-skill.md) (Ag) +10, [Climb](../skills/climb-skill.md) (S) +20, [Dodge](../skills/dodge-skill.md) (Ag) +10, [Move Silently](../skills/silent-move-skill.md) (Ag) +10, [Swim](../skills/swim-skill.md) (S) +10, [Tracking](../skills/tracking-skill.md) (Int) +10
 
 **Talents:** [Ambidextrous](../talents/ambidextrous.md), [Assassin’s Strike](../talents/assassin-strike.md), [Double Team](../talents/double-team.md), [Fearless](../talents/fearless.md), [Hard Target](../talents/hard-target.md), [Leap Up](../talents/leap-up.md), [Lightning Attack](../talents/lightning-attack.md), [Lightning Reflexes](../talents/lightning-reflexes.md), [Sprint](../talents/sprint.md), [Step Aside](../talents/step-aside.md), [Swift Attack](../talents/swift-attack.md)
 

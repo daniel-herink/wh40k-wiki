@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 18
 
-**Skills:** Awareness (Per), Trade (any one) +10
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Trade](../skills/trade-skill.md) (any one) +10
 
 **Talents:** If the vat-brute is being used for combat it will have the appropriate Weapon Training Talents
 

@@ -21,7 +21,7 @@ class: ["Melee"]
 
 ## Description
 
-Lighting claws are among the most fearsome close combat weapons available. Often wielded in pairs, these power gloves feature razor-sharp, adamantine blades sheathed in a power field, and are capable of impaling a man or slicing through most armour with contemptuous ease. Though difficult to come by in the Koronus Expanse, the sight of an Arch-militant or Witch Finder armed a pair of lightning claws is enough to make most foes think twice. A lightning claw is a one-handed weapon. Unless worn as part of a pair of these weapons by a user with a Strength Bonus of 4 or more, a lightning claw gains the [Unwieldy](../qualities/unwieldy-quality.md) Quality. An Explorer armed with lightning claws also gains a +10 bonus to Intimidate Tests, due to the weapons’ overtly frightening appearance.
+Lighting claws are among the most fearsome close combat weapons available. Often wielded in pairs, these power gloves feature razor-sharp, adamantine blades sheathed in a power field, and are capable of impaling a man or slicing through most armour with contemptuous ease. Though difficult to come by in the Koronus Expanse, the sight of an Arch-militant or Witch Finder armed a pair of lightning claws is enough to make most foes think twice. A lightning claw is a one-handed weapon. Unless worn as part of a pair of these weapons by a user with a Strength Bonus of 4 or more, a lightning claw gains the [Unwieldy](../qualities/unwieldy-quality.md) Quality. An Explorer armed with lightning claws also gains a +10 bonus to [Intimidate](../skills/intimidate-skill.md) Tests, due to the weapons’ overtly frightening appearance.
 
 _Source: RT Faith and Coin, p. 89_
 

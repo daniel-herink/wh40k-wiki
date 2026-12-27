@@ -37,7 +37,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Wounds:** 22
 
-**Skills:** Awareness (Per), Charm (Fel) +20, Climb (S), Command (Fel) +20, Common Lore (Imperium, Void, Imperial Navy, War) (Int), Deceive (Fel) +20, Dodge (Ag) +10, Navigation (Stellar) (Int) +10, Speak Language (High Gothic, Low Gothic) (Int) +10
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Charm](../skills/charm-skill.md) (Fel) +20, [Climb](../skills/climb-skill.md) (S), [Command](../skills/command-skill.md) (Fel) +20, [Common Lore](../skills/common-lore-skill.md) (Imperium, Void, Imperial Navy, War) (Int), [Deceive](../skills/deceive-skill.md) (Fel) +20, [Dodge](../skills/dodge-skill.md) (Ag) +10, [Navigation](../skills/navigation-skill.md) (Stellar) (Int) +10, [Speak Language](../skills/speak-language-skill.md) (High Gothic, Low Gothic) (Int) +10
 
 **Talents:** [Basic Weapon Training](../talents/basic-weapon-training.md) (Las, SP), [Nerves of Steel](../talents/nerves-of-steel.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Primitive, Universal), [Pistol Training](../talents/pistol-training.md) (Universal)
 
@@ -66,7 +66,7 @@ _Source: RT Core Rulebook, p. 393_
 
 **Profit Factor:** 45
 
-**Skills:** Awareness (Per), Barter (Fel), Charm (Fel) +20, Commerce (Fel) +10, Command (Fel) +20, Common Lore (Imperium, Void, Imperial Navy, War) (Int), Deceive (Fel) +20, Dodge (Ag) +10, Intimidate (S), Interrogation (Fel) +10, Inquiry (Fel), Navigation (Stellar) (Int) +10, Speak Language (High Gothic, Low Gothic) +10
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Barter](../skills/barter-skill.md) (Fel), [Charm](../skills/charm-skill.md) (Fel) +20, [Commerce](../skills/commerce-skill.md) (Fel) +10, [Command](../skills/command-skill.md) (Fel) +20, [Common Lore](../skills/common-lore-skill.md) (Imperium, Void, Imperial Navy, War) (Int), [Deceive](../skills/deceive-skill.md) (Fel) +20, [Dodge](../skills/dodge-skill.md) (Ag) +10, [Intimidate](../skills/intimidate-skill.md) (S), [Interrogation](../skills/interrogation-skill.md) (Fel) +10, [Inquiry](../skills/inquiry-skill.md) (Fel), [Navigation](../skills/navigation-skill.md) (Stellar) (Int) +10, [Speak Language](../skills/speak-language-skill.md) (High Gothic, Low Gothic) +10
 
 **Talents:** [Air of Authority](../talents/air-of-authority.md), [Basic Weapon Training](../talents/basic-weapon-training.md) (Las, Bolt, SP), [Decadence](../talents/decadence.md), [Jaded](../talents/jaded.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Universal), [Nerves of Steel](../talents/nerves-of-steel.md), [Pistol Training](../talents/pistol-training.md) (Bolt, Las, SP), [Resistance](../talents/resistance.md) (Fear), [Peer](../talents/peer.md) (Rogue Traders, Criminal), [Swift Attack](../talents/swift-attack.md)
 

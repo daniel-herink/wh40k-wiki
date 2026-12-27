@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 12
 
-**Skills:** Awareness (Per), Command (Fel), Dodge (Ag), Intimidate (Fel), Search (Per), Speak Language (Low Gothic) (Int), Tech-Use (Int), Tracking (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Command](../skills/command-skill.md) (Fel), [Dodge](../skills/dodge-skill.md) (Ag), [Intimidate](../skills/intimidate-skill.md) (Fel), [Search](../skills/search-skill.md) (Per), [Speak Language](../skills/speak-language-skill.md) (Low Gothic) (Int), [Tech-Use](../skills/tech-use-skill.md) (Int), [Tracking](../skills/tracking-skill.md) (Int)
 
 **Talents:** [Air of Authority](../talents/air-of-authority.md), [Basic Weapon Training](../talents/basic-weapon-training.md) (Universal), [Double Team](../talents/double-team.md), [Fearless](../talents/fearless.md), [Hardy](../talents/hardy.md), [Inspire Wrath](../talents/inspire-wrath.md), [Iron Discipline](../talents/iron-discipline.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Universal), [Paranoia](../talents/paranoia.md), [Pistol Weapon Training](../talents/pistol-weapon-training.md) (Universal), [Precise Blow](../talents/precise-blow.md), Sure Shot, [Takedown](../talents/takedown.md), [Unarmed Warrior](../talents/unarmed-warrior.md)
 

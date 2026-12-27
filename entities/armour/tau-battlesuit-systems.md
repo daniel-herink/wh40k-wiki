@@ -42,7 +42,7 @@ Battlesuits are, above all, a very advanced form of armour. A battlesuit behaves
 
 The first time an Explorer wearing a battlesuit would suffer Critical Damage each Turn, roll 1d10; on a result of 9 or higher, he suffers Critical Damage as normal. Otherwise, he does not suffer that Critical Damage; instead, roll on Table 1–5: Battlesuit Critical Effects and apply the result.
 
-Removing a Battlesuit Critical Effect requires a Hard (–20) Tech-Use or Trade (Armourer) Test that takes at least an hour. If the mechanic succeeds on the test, he removes one Battlesuit Critical Effect of his choice, plus one additional Battlesuit Critical Effect per Degree of Success he scored on the Test.
+Removing a Battlesuit Critical Effect requires a Hard (–20) [Tech-Use](../skills/tech-use-skill.md) or [Trade](../skills/trade-skill.md) (Armourer) Test that takes at least an hour. If the mechanic succeeds on the test, he removes one Battlesuit Critical Effect of his choice, plus one additional Battlesuit Critical Effect per Degree of Success he scored on the Test.
 
 _Table 1–5: Battlesuit Critical Effects_
 
@@ -84,7 +84,7 @@ Battlesuits are fully environmentally sealed, and their internal filtration syst
 
 Developed, innovated, and perfected during the period of the Second Sphere Expansion, repulsor jump jets play an incredibly important role in the utility of most battlesuits and the Tau doctrine of war at large. A jet pack allows a skilled warrior to make his battlesuit dance across the battlefield, darting out to deliver a deadly volley of fire before vanishing from his enemies’ line of sight.
 
-An Explorer wearing a battlesuit with this Primary System can make a Routine (+20) Pilot (Personal) Test to make a safe, guided fall from any height or a short jump over intervening terrain (or foes), landing at the end of the move. An Explorer wearing a battlesuit with this system can also make a Challenging (+0) Pilot (Personal) Test as a Half Action to gain the Flyer (12) Trait for up to one minute (or 1d5+10 Rounds in Structured Time).
+An Explorer wearing a battlesuit with this Primary System can make a Routine (+20) [Pilot](../skills/pilot-skill.md) (Personal) Test to make a safe, guided fall from any height or a short jump over intervening terrain (or foes), landing at the end of the move. An Explorer wearing a battlesuit with this system can also make a Challenging (+0) Pilot (Personal) Test as a Half Action to gain the Flyer (12) Trait for up to one minute (or 1d5+10 Rounds in Structured Time).
 
 ### Multi-Tracker
 
@@ -144,7 +144,7 @@ An Explorer using a battlesuit equipped with this Support System gains a Force F
 
 ### Force Fields
 
-When a character wearing an active Force Field is hit by an attack, roll 1d100. If the result is lower than or equal to the field’s Protection Rating, the attack is nullified and has no effect on the protected character. Fields can also Overload. Compare the 1d100 roll to deflect the attack to Table 1–6: Field Craftsmanship. If the result is lower than or equal to the listed number, the field Overloads—it deflects the hit, but then ceases to function until it is recharged or repaired (which requires a successful Very Hard (–30) Tech-Use Test, the use of the Luminen Charge Talent, or another appropriate action).
+When a character wearing an active Force Field is hit by an attack, roll 1d100. If the result is lower than or equal to the field’s Protection Rating, the attack is nullified and has no effect on the protected character. Fields can also Overload. Compare the 1d100 roll to deflect the attack to Table 1–6: Field Craftsmanship. If the result is lower than or equal to the listed number, the field Overloads—it deflects the hit, but then ceases to function until it is recharged or repaired (which requires a successful Very Hard (–30) [Tech-Use](../skills/tech-use-skill.md) Test, the use of the Luminen Charge Talent, or another appropriate action).
 
 _Table 1–6: Field Craftsmanship_
 
@@ -183,7 +183,7 @@ Signature Systems are some of the most experimental technologies available to th
 
 Though the daring heroics of lone individuals often dominate military lore, and even the selfless Tau Empire is not immune to the allure of the singular hero, coordination of the many carries the day at least as often as the daring of the few. Some battlesuit pilots employ a command and control node, a set of AI-assisted systems that allow a pilot to coordinate the fire of his teammates with pinpoint precision. The devastation that a coordinated team can wreak upon their foes often vastly exceeds what a single warrior could ever hope to inflict.
 
-An Explorer using a battlesuit with a command and control node may make a Challenging (+0) Tech-Use Test as a Half Action. If he succeeds, he may choose a number of targets up to his Perception Bonus. He and each ally within 20 metres may re-roll failed Ballistic Skill Tests against the chosen targets until the beginning of the Explorer’s next Turn.
+An Explorer using a battlesuit with a command and control node may make a Challenging (+0) [Tech-Use](../skills/tech-use-skill.md) Test as a Half Action. If he succeeds, he may choose a number of targets up to his Perception Bonus. He and each ally within 20 metres may re-roll failed Ballistic Skill Tests against the chosen targets until the beginning of the Explorer’s next Turn.
 
 ### Failsafe Detonator
 
@@ -195,7 +195,7 @@ When an Explorer wearing a battlesuit with a failsafe detonator perishes, the ba
 
 Like the command and control node, the multi-spectrum sensor suite is a set of systems that allow a warrior to better coordinate his team, directing their fire. The multi-spectrum sensor suite focuses not on target priority, however, but on exposing hidden foes, using its advanced sensors to unveil enemies no matter where they hide.
 
-An Explorer using a battlesuit with a multi-spectrum sensor suite may make a Challenging (+0) Tech-Use Test as a Half Action. If he succeeds, he and each ally within 20 metres ignore a number of APs of Cover until the beginning of the Explorer’s next Turn. This number is equal to his Perception Bonus, plus 1 per Degree of Success he scored on the Test.
+An Explorer using a battlesuit with a multi-spectrum sensor suite may make a Challenging (+0) [Tech-Use](../skills/tech-use-skill.md) Test as a Half Action. If he succeeds, he and each ally within 20 metres ignore a number of APs of Cover until the beginning of the Explorer’s next Turn. This number is equal to his Perception Bonus, plus 1 per Degree of Success he scored on the Test.
 
 _Table 1–7: Tau Battlesuit Weapons Systems_
 
@@ -203,10 +203,10 @@ _Table 1–7: Tau Battlesuit Weapons Systems_
 
 The Tau understand the power of a technological advantage as well as any force in the galaxy. The Earth caste labours not only to create new technological wonders for the Tau Empire, but also to use this superiority to widen the gap over their foes. To this end, the neuroweb system jammer is a prototype device capable of shorting out enemy weapons and machinery with a complex jamming field, denying enemies a chance to even fire before they are cut down.
 
-An Explorer using a battlesuit with a neuroweb jammer may make a Difficult (–10) Tech-Use Test as a Half Action. If he succeeds, one powered device within 15 metres overloads and fails, plus one additional device per Degree of Success he scored on the Test. If that device is a weapon, it gains the [Overheats](../qualities/overheats-quality.md) Quality instead.
+An Explorer using a battlesuit with a neuroweb jammer may make a Difficult (–10) [Tech-Use](../skills/tech-use-skill.md) Test as a Half Action. If he succeeds, one powered device within 15 metres overloads and fails, plus one additional device per Degree of Success he scored on the Test. If that device is a weapon, it gains the [Overheats](../qualities/overheats-quality.md) Quality instead.
 
 ### Repulsor Impact Field
 
 The strange result of an attempt to reverse-engineer Ork tractor beam “technology,” the repulsor impact field is a device that projects a shockwave upon nearby foes. Though only a single working prototype exists so far, this machine’s ability to influence the flow of battle at close quarters make it a promising new weapon.
 
-As a Half Action or Reaction, an Explorer using a battlesuit with a repulsor impact field may make an Ordinary (+10) Tech-Use Test to activate the device. If he succeeds, each other character within 10 metres must make a Hard (–20) Strength Test. If a character fails this Test, he suffers 1d10 Impact Damage ignoring Armour; if he fails with three or more Degrees of Failure, he is also immediately pushed 1d5 metres away from the user and knocked Prone.
+As a Half Action or Reaction, an Explorer using a battlesuit with a repulsor impact field may make an Ordinary (+10) [Tech-Use](../skills/tech-use-skill.md) Test to activate the device. If he succeeds, each other character within 10 metres must make a Hard (–20) Strength Test. If a character fails this Test, he suffers 1d10 Impact Damage ignoring Armour; if he fails with three or more Degrees of Failure, he is also immediately pushed 1d5 metres away from the user and knocked Prone.

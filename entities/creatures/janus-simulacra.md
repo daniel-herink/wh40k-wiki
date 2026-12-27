@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 12
 
-**Skills:** Awareness (Per +10), Dodge (Ag), plus any one Entertainer, Lore, or Trade at +20
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per +10), [Dodge](../skills/dodge-skill.md) (Ag), plus any one Entertainer, Lore, or [Trade](../skills/trade-skill.md) at +20
 
 **Talents:** [Talented](../talents/talented.md) (one programmed Skill)
 

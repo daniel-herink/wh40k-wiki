@@ -40,7 +40,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Total TB:** 3
 
-**Skills:** Acrobatics (Ag) +20, Awareness (Per), Charm (Fel), Chem-Use (Int), Common Lore (Dark Eldar) (Int), Deceive (Fel), Dodge (Ag) +20, Intimidate (S) +10, Silent Move (Ag), Sleight of Hand (Ag)
+**Skills:** [Acrobatics](../skills/acrobatics-skill.md) (Ag) +20, [Awareness](../skills/awareness-skill.md) (Per), [Charm](../skills/charm-skill.md) (Fel), [Chem-Use](../skills/chem-use-skill.md) (Int), [Common Lore](../skills/common-lore-skill.md) (Dark Eldar) (Int), [Deceive](../skills/deceive-skill.md) (Fel), [Dodge](../skills/dodge-skill.md) (Ag) +20, [Intimidate](../skills/intimidate-skill.md) (S) +10, [Silent Move](../skills/silent-move-skill.md) (Ag), [Sleight of Hand](../skills/sleight-of-hand-skill.md) (Ag)
 
 **Talents:** [Assassin Strike](../talents/assassin-strike.md), [Ambidextrous](../talents/ambidextrous.md), [Catfall](../talents/catfall.md), [Combat Master](../talents/combat-master.md), [Dark Soul](../talents/dark-soul.md), [Exotic Weapon Training](../talents/exotic-weapon-training.md) (Splinter Pistol, Hydra Gauntlet, Razorflail, Wych Knife), [Hard Target](../talents/hard-target.md), [Heightened Senses](../talents/heightened-senses.md) (Hearing, Sight), [Lightning Reflexes](../talents/lightning-reflexes.md), [Pity the Weak](../talents/pity-the-weak.md), [Precise Blow](../talents/precise-blow.md), [Sprint](../talents/sprint.md), [Step Aside](../talents/step-aside.md), [Sure Strike](../talents/sure-strike.md), [Swift Attack](../talents/swift-attack.md), [Two-Weapon Wielder](../talents/two-weapon-wielder.md) (Ballistic, Melee), [Unarmed Master](../talents/unarmed-master.md), [Unarmed Warrior](../talents/unarmed-warrior.md)
 
@@ -85,7 +85,7 @@ _Source: RT The Soul Reaver, p. 125_
 
 **Total TB:** 4
 
-**Skills:** Acrobatics (Ag) +30, Athletics (S) +2, Awareness (Per) +20, Charm (Fel), Command (Fel) +10, Deceive (Fel), Dodge (Ag) +20, Intimidate (S) +10, Parry (WS) +20, Scrutiny (Per) +10, Sleight of Hand (Ag) +10, Stealth (Ag) +30
+**Skills:** [Acrobatics](../skills/acrobatics-skill.md) (Ag) +30, [Athletics](../skills/athletics-skill.md) (S) +2, [Awareness](../skills/awareness-skill.md) (Per) +20, [Charm](../skills/charm-skill.md) (Fel), [Command](../skills/command-skill.md) (Fel) +10, [Deceive](../skills/deceive-skill.md) (Fel), [Dodge](../skills/dodge-skill.md) (Ag) +20, [Intimidate](../skills/intimidate-skill.md) (S) +10, [Parry](../skills/parry-skill.md) (WS) +20, [Scrutiny](../skills/scrutiny-skill.md) (Per) +10, [Sleight of Hand](../skills/sleight-of-hand-skill.md) (Ag) +10, [Stealth](../skills/stealth-skill.md) (Ag) +30
 
 **Talents:** [Ambidextrous](../talents/ambidextrous.md), [Assassin Strike](../talents/assassin-strike.md), [Blade Dancer](../talents/blade-dancer.md), [Catfall](../talents/catfall.md), [Combat Master](../talents/combat-master.md), [Disarm](../talents/disarm.md), [Leap Up](../talents/leap-up.md), [Lightning Attack](../talents/lightning-attack.md), [Lightning Reflexes](../talents/lightning-reflexes.md), [Resistance](../talents/resistance.md) (Fear), [Step Aside](../talents/step-aside.md), [Street Fighting](../talents/street-fighting.md), [Sure Strike](../talents/sure-strike.md), [Swift Attack](../talents/swift-attack.md), [Two-Weapon Wielder](../talents/two-weapon-wielder.md) (Melee, Ranged), [Unarmed Master](../talents/unarmed-master.md), [Unarmed Warrior](../talents/unarmed-warrior.md)
 

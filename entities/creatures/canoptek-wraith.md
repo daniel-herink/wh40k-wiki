@@ -42,7 +42,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Total TB:** 8
 
-**Skills:** Concealment (Ag) +10, Dodge (Ag), Silent Move (Ag) +10, Tech-Use (Int) +20
+**Skills:** [Concealment](../skills/concealment-skill.md) (Ag) +10, [Dodge](../skills/dodge-skill.md) (Ag), [Silent Move](../skills/silent-move-skill.md) (Ag) +10, [Tech-Use](../skills/tech-use-skill.md) (Int) +20
 
 **Talents:** [Ambidextrous](../talents/ambidextrous.md), [Step Aside](../talents/step-aside.md), [Swift Attack](../talents/swift-attack.md), [Two-Weapon Wielder](../talents/two-weapon-wielder.md) (Melee)
 
@@ -75,7 +75,7 @@ _Source: RT Shedding Light, p. 15_
 
 **Wounds:** 40
 
-**Skills:** Concealment (Ag) +10, Dodge (Ag), Silent Move (Ag) +10,Tech-Use (Int) +20
+**Skills:** [Concealment](../skills/concealment-skill.md) (Ag) +10, [Dodge](../skills/dodge-skill.md) (Ag), [Silent Move](../skills/silent-move-skill.md) (Ag) +10,[Tech-Use](../skills/tech-use-skill.md) (Int) +20
 
 **Talents:** [Ambidextrous](../talents/ambidextrous.md), [Crippling Strike](../talents/crippling-strike.md), [Swift Attack](../talents/swift-attack.md), [Twoweapon Wielder](../talents/two-weapon-wielder.md) (Melee)
 
@@ -124,7 +124,7 @@ _Source: DW The Outer Reach, p. 134_
 
 **Total TB:** 10
 
-**Skills:** Dodge (Ag) +10, Intimidate (S) +10, Stealth (Ag) +10, Tech-Use (Int) +20
+**Skills:** [Dodge](../skills/dodge-skill.md) (Ag) +10, [Intimidate](../skills/intimidate-skill.md) (S) +10, [Stealth](../skills/stealth-skill.md) (Ag) +10, [Tech-Use](../skills/tech-use-skill.md) (Int) +20
 
 **Talents:** [Ambidextrous](../talents/ambidextrous.md), [Crippling Strike](../talents/crippling-strike.md), [Swift Attack](../talents/swift-attack.md), [Two-Weapon Wielder](../talents/two-weapon-wielder.md) (Melee)
 

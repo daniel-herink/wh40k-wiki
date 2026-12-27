@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 3
 
-**Skills:** Awareness (Per), Dodge (Ag) +20, Stealth (Ag) +20
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Dodge](../skills/dodge-skill.md) (Ag) +20, [Stealth](../skills/stealth-skill.md) (Ag) +20
 
 **Talents:** [Heightened Sense](../talents/heightened-senses.md) (Smell)
 

@@ -3,7 +3,7 @@ title: "Painboy (RT)"
 slug: painboy-rt
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt]
 tags: [alternate-rank, line-rt, fan-made]
 authority: fan
@@ -33,15 +33,15 @@ Talents and traits introduced here: [Swift Suture](../talents/swift-suture.md), 
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Medicae | 200 | Skill | — |
-| Medicae +10 | 200 | Skill | Medicae |
-| Medicae +20 | 200 | Skill | Medicae +10 |
-| Chem Use | 200 | Skill | — |
-| Chem Use +10 | 200 | Skill | Chem Use |
-| Chem Use +20 | 200 | Skill | Chem Use +10 |
-| Tech Use | 200 | Skill | — |
-| Tech Use +10 | 200 | Skill | Tech Use |
-| Sleight of Hand | 200 | Skill | — |
+| [Medicae](../skills/medicae-skill.md) | 200 | Skill | — |
+| [Medicae](../skills/medicae-skill.md) +10 | 200 | Skill | Medicae |
+| [Medicae](../skills/medicae-skill.md) +20 | 200 | Skill | Medicae +10 |
+| [Chem Use](../skills/chem-use-skill.md) | 200 | Skill | — |
+| [Chem Use](../skills/chem-use-skill.md) +10 | 200 | Skill | Chem Use |
+| [Chem Use](../skills/chem-use-skill.md) +20 | 200 | Skill | Chem Use +10 |
+| [Tech Use](../skills/tech-use-skill.md) | 200 | Skill | — |
+| [Tech Use](../skills/tech-use-skill.md) +10 | 200 | Skill | Tech Use |
+| [Sleight of Hand](../skills/sleight-of-hand-skill.md) | 200 | Skill | — |
 | [Swift Suture](../talents/swift-suture.md) | 300 | Talent | Medicae |
 | [Sawbonez](../talents/sawbonez.md) | 400 | Talent | — |
 | [Ded ‘Ard](../talents/ded-ard.md) | 500 | Talent | ‘Ard, T 50 |

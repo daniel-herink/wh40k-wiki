@@ -3,7 +3,7 @@ title: "The Beast Slaver"
 slug: the-beast-slaver
 type: background-package
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dh1]
 tags: [background-package, line-dh1]
 sources:
@@ -22,7 +22,7 @@ Dark Heresy [background package](background-packages.md), chosen at character cr
 
 ## Effects
 
-**Skills:** Gain Forbidden Lore (Mutants) (Int) or Scholastics Lore (Beasts) (Int).
+**Skills:** Gain [Forbidden Lore](../skills/forbidden-lore-skill.md) (Mutants) (Int) or Scholastics Lore (Beasts) (Int).
 
 **Talents:** You start with [Melee Weapon Training](../talents/melee-weapon-training.md) (Shock) and [Peer](../talents/peer.md) (Underworld).
 

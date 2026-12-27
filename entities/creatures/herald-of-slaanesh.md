@@ -33,7 +33,7 @@ sources:
 | Armour | 2 | 4 | 4 | 4 | 4 | 4 |
 | Total defence | 11 | 13 | 13 | 13 | 13 | 13 |
 
-**Skills:** Acrobatics (Ag) +20, Athletics (S) +30, Command (Fel) +10, Deceive (Fel) +20, Dodge (Ag) +20, Psyniscience (Per) +20
+**Skills:** [Acrobatics](../skills/acrobatics-skill.md) (Ag) +20, [Athletics](../skills/athletics-skill.md) (S) +30, [Command](../skills/command-skill.md) (Fel) +10, [Deceive](../skills/deceive-skill.md) (Fel) +20, [Dodge](../skills/dodge-skill.md) (Ag) +20, [Psyniscience](../skills/psyniscience-skill.md) (Per) +20
 
 **Talents:** [Assassin Strike](../talents/assassin-strike.md), [Step Aside](../talents/step-aside.md), [Swift Attack](../talents/swift-attack.md)
 

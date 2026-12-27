@@ -26,7 +26,7 @@ sources:
 
 **Armour:** Sororitas Power Armour (Head, Arms, Legs: 7; Body: 8)
 
-**Skills:** Awareness (Per) +10, Dodge (Ag), Literacy (Int), Lore: Common (Ecclesiarchy +20, Imperial Creed +20, Jericho Reach) (Int), Lore: Forbidden (Heresy), Lore: Scholastic (Imperial Creed +10), Performer (Singer) +10, Scrutiny (Per), Search (Per), Secret Tongue (Sororitas War Cant) (Int), Speak Language (High Gothic, Low Gothic) (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +10, [Dodge](../skills/dodge-skill.md) (Ag), [Literacy](../skills/literacy-skill.md) (Int), [Lore: Common](../skills/common-lore-skill.md) (Ecclesiarchy +20, Imperial Creed +20, Jericho Reach) (Int), [Lore: Forbidden](../skills/forbidden-lore-skill.md) (Heresy), [Lore: Scholastic](../skills/scholastic-lore-skill.md) (Imperial Creed +10), [Performer](../skills/performer-skill.md) (Singer) +10, [Scrutiny](../skills/scrutiny-skill.md) (Per), [Search](../skills/search-skill.md) (Per), [Secret Tongue](../skills/secret-tongue-skill.md) (Sororitas War Cant) (Int), [Speak Language](../skills/speak-language-skill.md) (High Gothic, Low Gothic) (Int)
 
 **Talents:** [Hatred](../talents/hatred.md) (Psykers), [Hip Shooting](../talents/hip-shooting.md), [Holy Light](../talents/holy-light.md), [Mighty Shot](../talents/mighty-shot.md), [Pure Faith](../talents/pure-faith.md), [Unshakeable Faith](../talents/unshakeable-faith.md), [Wrath of the Righteous](../talents/wrath-of-the-righteous.md)
 

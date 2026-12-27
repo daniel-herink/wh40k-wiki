@@ -33,7 +33,7 @@ sources:
 | Armour | 1 | — | — | 3 | — | — |
 | Total defence | 4 | 3 | 3 | 6 | 3 | 3 |
 
-**Skills:** Athletics (S) +10, Awareness (Per), Interrogation (WP)
+**Skills:** [Athletics](../skills/athletics-skill.md) (S) +10, [Awareness](../skills/awareness-skill.md) (Per), [Interrogation](../skills/interrogation-skill.md) (WP)
 
 **Talents:** [Quick Draw](../talents/quick-draw.md), [Takedown](../talents/takedown.md)
 

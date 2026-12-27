@@ -3,7 +3,7 @@ title: "Flight Marshal (RT)"
 slug: flight-marshal-rt
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [rt]
 tags: [alternate-rank, line-rt]
 sources:
@@ -45,13 +45,13 @@ Talents and traits introduced here: [Best of the Best](../talents/best-of-the-be
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Awareness +20 | 200 | Skill | Awareness +10 |
-| Carouse | 200 | Skill | — |
-| Common Lore (Imperial Navy) +10 | 200 | Skill | Common Lore (Imperial Navy) |
-| Drive (Skimmer/Hoverer) +10 | 200 | Skill | Drive (Skimmer/Hoverer) |
-| Scholastic Lore (Tactica Imperialis) | 200 | Skill | — |
-| Command +20 | 200 | Skill | Command +10 |
-| Pilot (Personal) +10 | 200 | Skill | Pilot (Personal) |
+| [Awareness](../skills/awareness-skill.md) +20 | 200 | Skill | Awareness +10 |
+| [Carouse](../skills/carouse-skill.md) | 200 | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) (Imperial Navy) +10 | 200 | Skill | Common Lore (Imperial Navy) |
+| [Drive](../skills/drive-skill.md) (Skimmer/Hoverer) +10 | 200 | Skill | Drive (Skimmer/Hoverer) |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Tactica Imperialis) | 200 | Skill | — |
+| [Command](../skills/command-skill.md) +20 | 200 | Skill | Command +10 |
+| [Pilot](../skills/pilot-skill.md) (Personal) +10 | 200 | Skill | Pilot (Personal) |
 | [Air of Authority](../talents/air-of-authority.md) | 200 | Talent | Fel 30 |
 | [Best of the Best](../talents/best-of-the-best.md) | 400 | Talent | Pilot (Flyers, Space Craft) +20, Pilot (Personal) +10 |
 | Charm +10 | 200 | Talent | Charm |

@@ -28,7 +28,7 @@ sources:
 
 **Wounds:** 20
 
-**Skills:** Awareness (Per), Blather (Fel), Carouse (T), Charm (Fel), Command (Fel), Common Lore (Imperium) (Int), Deceive (Fel) +10, Forbidden Lore (Xenos) (Int), Gamble (Int), Interrogation (WP), Literacy (Int), Sleight of Hand (Ag), Speak Language (High Gothic, Low Gothic) (Int), Trade (Merchant) (Fel)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Blather](../skills/blather-skill.md) (Fel), [Carouse](../skills/carouse-skill.md) (T), [Charm](../skills/charm-skill.md) (Fel), [Command](../skills/command-skill.md) (Fel), [Common Lore](../skills/common-lore-skill.md) (Imperium) (Int), [Deceive](../skills/deceive-skill.md) (Fel) +10, [Forbidden Lore](../skills/forbidden-lore-skill.md) (Xenos) (Int), [Gamble](../skills/gamble-skill.md) (Int), [Interrogation](../skills/interrogation-skill.md) (WP), [Literacy](../skills/literacy-skill.md) (Int), [Sleight of Hand](../skills/sleight-of-hand-skill.md) (Ag), [Speak Language](../skills/speak-language-skill.md) (High Gothic, Low Gothic) (Int), [Trade](../skills/trade-skill.md) (Merchant) (Fel)
 
 **Talents:** [Heightened Senses](../talents/heightened-senses.md) (Sight, Sound, Smell, Taste, Touch), [Melee Weapon Training](../talents/melee-weapon-training.md) (Power, Primitive, Shock), [Pistol Training](../talents/pistol-training.md) (Las, SP), [Quick Draw](../talents/quick-draw.md), [Street Fighting](../talents/street-fighting.md)
 
@@ -59,7 +59,7 @@ _Includes Strength Bonus._
 
 **Wounds:** 30
 
-**Skills:** Awareness (Per), Blather (Fel), Carouse (T), Charm (Fel), Command (Fel), Common Lore (Imperium) (Int), Deceive (Fel) +10, Forbidden Lore (Xenos) (Int) +10, Gamble (Int), Interrogation (WP), Literacy (Int), Sleight of Hand (Ag), Speak Language (High Gothic, Low Gothic) (Int), Trade (Merchant) (Fel)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Blather](../skills/blather-skill.md) (Fel), [Carouse](../skills/carouse-skill.md) (T), [Charm](../skills/charm-skill.md) (Fel), [Command](../skills/command-skill.md) (Fel), [Common Lore](../skills/common-lore-skill.md) (Imperium) (Int), [Deceive](../skills/deceive-skill.md) (Fel) +10, [Forbidden Lore](../skills/forbidden-lore-skill.md) (Xenos) (Int) +10, [Gamble](../skills/gamble-skill.md) (Int), [Interrogation](../skills/interrogation-skill.md) (WP), [Literacy](../skills/literacy-skill.md) (Int), [Sleight of Hand](../skills/sleight-of-hand-skill.md) (Ag), [Speak Language](../skills/speak-language-skill.md) (High Gothic, Low Gothic) (Int), [Trade](../skills/trade-skill.md) (Merchant) (Fel)
 
 **Talents:** [Melee Weapon Training](../talents/melee-weapon-training.md) (Power, Primitive, Shock), [Pistol Training](../talents/pistol-training.md) (Las, SP), [Quick Draw](../talents/quick-draw.md), [Street Fighting](../talents/street-fighting.md), [Heightened Senses](../talents/heightened-senses.md) (Sight, Sound, Smell, Taste, Touch)
 
@@ -88,7 +88,7 @@ _Includes Strength Bonus._
 
 **Wounds:** 40
 
-**Skills:** Awareness (Per), Blather (Fel), Carouse (T), Charm (Fel), Command (Fel), Common Lore (Imperium) (Int), Deceive (Fel) +10, Forbidden Lore (Xenos) +20 (Int), Gamble (Int), Interrogation (WP), Literacy (Int), Sleight of Hand (Ag), Speak Language (High Gothic, Low Gothic) (Int), Trade (Merchant)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Blather](../skills/blather-skill.md) (Fel), [Carouse](../skills/carouse-skill.md) (T), [Charm](../skills/charm-skill.md) (Fel), [Command](../skills/command-skill.md) (Fel), [Common Lore](../skills/common-lore-skill.md) (Imperium) (Int), [Deceive](../skills/deceive-skill.md) (Fel) +10, [Forbidden Lore](../skills/forbidden-lore-skill.md) (Xenos) +20 (Int), [Gamble](../skills/gamble-skill.md) (Int), [Interrogation](../skills/interrogation-skill.md) (WP), [Literacy](../skills/literacy-skill.md) (Int), [Sleight of Hand](../skills/sleight-of-hand-skill.md) (Ag), [Speak Language](../skills/speak-language-skill.md) (High Gothic, Low Gothic) (Int), [Trade](../skills/trade-skill.md) (Merchant)
 
 **Talents:** [Melee Weapon Training](../talents/melee-weapon-training.md) (Power, Primitive, Shock), [Pistol Training](../talents/pistol-training.md) (Las, SP), [Quick Draw](../talents/quick-draw.md), [Street Fighting](../talents/street-fighting.md), [Heightened Senses](../talents/heightened-senses.md) (Sight, Sound, Smell, Taste, Touch)
 

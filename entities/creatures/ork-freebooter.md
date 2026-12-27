@@ -25,7 +25,7 @@ sources:
 
 **Wounds:** 16
 
-**Skills:** Awareness (Per), Barter (Fel), Intimidate (S)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Barter](../skills/barter-skill.md) (Fel), [Intimidate](../skills/intimidate-skill.md) (S)
 
 **Talents:** [Basic Weapon Training](../talents/basic-weapon-training.md) (Primitive, SP), [Bulging Biceps](../talents/bulging-biceps.md), Common Lore (Ork), [Crushing Blow](../talents/crushing-blow.md), [Furious Assault](../talents/furious-assault.md), [Hardy](../talents/hardy.md), [Heavy Weapon Training](../talents/heavy-weapon-training.md) (SP), [Iron Jaw](../talents/iron-jaw.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Chain, Primitive, Power), [Pistol Weapon Training](../talents/pistol-weapon-training.md) (Primitive, SP), Speak Language (Ork, Low Gothic), [True Grit](../talents/true-grit.md)
 

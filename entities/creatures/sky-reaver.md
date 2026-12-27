@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 10
 
-**Skills:** Awareness (Per) +20, Concealment (Ag), Silent Move (Ag) +10, Tracking (Int) +20
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +20, [Concealment](../skills/concealment-skill.md) (Ag), [Silent Move](../skills/silent-move-skill.md) (Ag) +10, [Tracking](../skills/tracking-skill.md) (Int) +20
 
 **Talents:** [Heightened Senses](../talents/heightened-senses.md) (Hearing, Sight, Smell)
 

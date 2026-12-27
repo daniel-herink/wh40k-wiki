@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 12
 
-**Skills:** Carouse (T), Common Lore (Imperium) (Int), Deceive (Fel), Speak Language (Low Gothic, Dusk Cant) (Int), Forbidden Knowledge (Warp), Silent Move (AG) +10, Survival (Int) +10, Tracking (Int)
+**Skills:** [Carouse](../skills/carouse-skill.md) (T), [Common Lore](../skills/common-lore-skill.md) (Imperium) (Int), [Deceive](../skills/deceive-skill.md) (Fel), [Speak Language](../skills/speak-language-skill.md) (Low Gothic, Dusk Cant) (Int), [Forbidden Knowledge](../skills/forbidden-lore-skill.md) (Warp), [Silent Move](../skills/silent-move-skill.md) (AG) +10, [Survival](../skills/survival-skill.md) (Int) +10, [Tracking](../skills/tracking-skill.md) (Int)
 
 **Talents:** [Melee Weapon Training](../talents/melee-weapon-training.md) (Primitive), [Basic Weapons Training](../talents/basic-weapon-training.md) (Primitive)
 

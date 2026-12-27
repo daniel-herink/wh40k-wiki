@@ -29,7 +29,7 @@ sources:
 
 **Total TB:** 6
 
-**Skills:** Athletics (S) +20, Awareness (Per) +20, Dodge (Ag) +30, Stealth (Ag) +20, Survival (Per) +20
+**Skills:** [Athletics](../skills/athletics-skill.md) (S) +20, [Awareness](../skills/awareness-skill.md) (Per) +20, [Dodge](../skills/dodge-skill.md) (Ag) +30, [Stealth](../skills/stealth-skill.md) (Ag) +20, [Survival](../skills/survival-skill.md) (Per) +20
 
 **Talents:** [Assassin Strike](../talents/assassin-strike.md), [Hard Target](../talents/hard-target.md), [Lightning Reflexes](../talents/lightning-reflexes.md), [Swift Attack](../talents/swift-attack.md)
 

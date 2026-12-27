@@ -3,7 +3,7 @@ title: "Theomancer (DH1)"
 slug: theomancer-dh1
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh1]
 tags: [alternate-rank, line-dh1]
 sources:
@@ -41,14 +41,14 @@ Talents and traits introduced here: [Emperor's Tarot](../talents/emperors-tarot.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Deceive | 100 | Skill | — |
-| Psyniscience +10 | 100 | Skill | Psyniscience |
-| Psyniscience +20 | 200 | Skill | Psyniscience +10 |
-| Forbidden Lore (Psyker) +10 | 100 | Skill | Forbidden Lore (Psyker) |
-| Logic | 100 | Skill | — |
-| Medicae | 100 | Skill | — |
-| Search | 100 | Skill | — |
-| Search +10 | 100 | Skill | Search |
+| [Deceive](../skills/deceive-skill.md) | 100 | Skill | — |
+| [Psyniscience](../skills/psyniscience-skill.md) +10 | 100 | Skill | Psyniscience |
+| [Psyniscience](../skills/psyniscience-skill.md) +20 | 200 | Skill | Psyniscience +10 |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Psyker) +10 | 100 | Skill | Forbidden Lore (Psyker) |
+| [Logic](../skills/logic-skill.md) | 100 | Skill | — |
+| [Medicae](../skills/medicae-skill.md) | 100 | Skill | — |
+| [Search](../skills/search-skill.md) | 100 | Skill | — |
+| [Search](../skills/search-skill.md) +10 | 100 | Skill | Search |
 | [Psy Rating 3](../talents/psy-rating.md) | 200 | Talent | Psy Rating 2 |
 | [Discipline Focus (Divination)](../talents/discipline-focus.md) | 200 | Talent | Psy Rating 3 |
 | [Emperor's Tarot](../talents/emperors-tarot.md) | 200 | Talent | — |

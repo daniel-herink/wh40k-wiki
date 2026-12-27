@@ -36,7 +36,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Wounds:** 8
 
-**Skills:** Awareness (Per), Swim (S)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Swim](../skills/swim-skill.md) (S)
 
 **Talents:** None
 
@@ -70,7 +70,7 @@ _Source: DH1 Core Rulebook, p. 350_
 
 **Total TB:** 3
 
-**Skills:** Awareness (Per), Swim (Ag)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Swim](../skills/swim-skill.md) (Ag)
 
 **Traits:** [Bestial](../traits/bestial.md), [Crawler](../traits/crawler.md), [Natural Weapons](../traits/natural-weapons.md), [Size](../traits/size.md) (Puny), [Toxic](../traits/toxic.md)
 

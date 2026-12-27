@@ -30,7 +30,7 @@ sources:
 
 **Armour:** 4 on all locations, total defence 13
 
-**Skills:** Athletics (S) +10, Awareness (Per) +10, Dodge (Ag) +10, Stealth (Ag) +10
+**Skills:** [Athletics](../skills/athletics-skill.md) (S) +10, [Awareness](../skills/awareness-skill.md) (Per) +10, [Dodge](../skills/dodge-skill.md) (Ag) +10, [Stealth](../skills/stealth-skill.md) (Ag) +10
 
 **Talents:** [Combat Master](../talents/combat-master.md), [Devastating Assault](../talents/devastating-assault.md), [Hard Target](../talents/hard-target.md), [Leap Up](../talents/leap-up.md), [Lightning Attack](../talents/lightning-attack.md), [Preternatural Speed](../talents/preternatural-speed.md), [Step Aside](../talents/step-aside.md), [Swift Attack](../talents/swift-attack.md)
 

@@ -3,7 +3,7 @@ title: "Kroot Mercenary (RT)"
 slug: kroot-mercenary-rt
 type: career
 created: 2026-12-23
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [rt]
 tags: [career, career-path, line-rt]
 sources:
@@ -33,7 +33,7 @@ _Source: RT Into the Storm, p. 53_
 
 ## Starting package
 
-**Starting Skills:** Awareness, Concealment, Dodge, Silent Move, Speak Language (Kroot, Low Gothic, Tau)
+**Starting Skills:** [Awareness](../skills/awareness-skill.md), [Concealment](../skills/concealment-skill.md), [Dodge](../skills/dodge-skill.md), [Silent Move](../skills/silent-move-skill.md), [Speak Language](../skills/speak-language-skill.md) (Kroot, Low Gothic, Tau)
 
 **Starting Talents:** Basic Weapon Training (Universal), Exotic Weapon Training (Kroot Rifle), Melee Weapon Training (Universal), Heightened Senses (Sight), Heightened Senses (Hearing), Mercenary
 
@@ -65,17 +65,17 @@ Rank 1, 5,000–6,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Awareness | 100 | Skill | — |
-| Climb | 100 | Skill | — |
-| Common Lore (War) | 100 | Skill | — |
-| Concealment | 100 | Skill | — |
-| Dodge | 100 | Skill | — |
-| Intimidate | 100 | Skill | — |
-| Silent Move | 100 | Skill | — |
-| Tracking | 100 | Skill | — |
-| Survival | 100 | Skill | — |
-| Wrangling | 100 | Skill | — |
-| Forbidden Lore (Xenos) | 200 | Skill | — |
+| [Awareness](../skills/awareness-skill.md) | 100 | Skill | — |
+| [Climb](../skills/climb-skill.md) | 100 | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) (War) | 100 | Skill | — |
+| [Concealment](../skills/concealment-skill.md) | 100 | Skill | — |
+| [Dodge](../skills/dodge-skill.md) | 100 | Skill | — |
+| [Intimidate](../skills/intimidate-skill.md) | 100 | Skill | — |
+| [Silent Move](../skills/silent-move-skill.md) | 100 | Skill | — |
+| [Tracking](../skills/tracking-skill.md) | 100 | Skill | — |
+| [Survival](../skills/survival-skill.md) | 100 | Skill | — |
+| [Wrangling](../skills/wrangling-skill.md) | 100 | Skill | — |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Xenos) | 200 | Skill | — |
 | [Exotic Weapon Training (Kroot Rifle)](../talents/exotic-weapon-training.md) | 100 | Talent | — |
 | [Polyglot](../talents/polyglot.md) | 200 | Talent | — |
 | [Basic Weapon Training (Universal)](../talents/basic-weapon-training.md) | 500 | Talent | — |
@@ -88,17 +88,17 @@ Rank 2, 7,000–9,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Acrobatics | 200 | Skill | — |
-| Barter | 200 | Skill | — |
-| Climb +10 | 200 | Skill | Climb |
-| Concealment +10 | 200 | Skill | Concealment |
-| Contortionist | 200 | Skill | — |
-| Dodge +10 | 200 | Skill | Dodge |
-| Scrutiny | 200 | Skill | — |
-| Search | 200 | Skill | — |
-| Silent Move +10 | 200 | Skill | Silent Move |
-| Survival +10 | 200 | Skill | Survival |
-| Swim | 200 | Skill | — |
+| [Acrobatics](../skills/acrobatics-skill.md) | 200 | Skill | — |
+| [Barter](../skills/barter-skill.md) | 200 | Skill | — |
+| [Climb](../skills/climb-skill.md) +10 | 200 | Skill | Climb |
+| [Concealment](../skills/concealment-skill.md) +10 | 200 | Skill | Concealment |
+| [Contortionist](../skills/contortionist-skill.md) | 200 | Skill | — |
+| [Dodge](../skills/dodge-skill.md) +10 | 200 | Skill | Dodge |
+| [Scrutiny](../skills/scrutiny-skill.md) | 200 | Skill | — |
+| [Search](../skills/search-skill.md) | 200 | Skill | — |
+| [Silent Move](../skills/silent-move-skill.md) +10 | 200 | Skill | Silent Move |
+| [Survival](../skills/survival-skill.md) +10 | 200 | Skill | Survival |
+| [Swim](../skills/swim-skill.md) | 200 | Skill | — |
 | [Exotic Weapon Training (Choose One) (x3)](../talents/exotic-weapon-training.md) | 200 | Talent | — |
 | [Mimic](../talents/mimic.md) | 200 | Talent | — |
 | [Sound Constitution (x3)](../talents/sound-constitution.md) | 200 | Talent | — |
@@ -111,18 +111,18 @@ Rank 3, 10,000–12,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Acrobatics +10 | 200 | Skill | Acrobatics |
-| Awareness +10 | 200 | Skill | Awareness |
-| Barter +10 | 200 | Skill | Barter |
-| Climb +20 | 200 | Skill | Climb +10 |
-| Concealment +20 | 200 | Skill | Concealment +10 |
-| Dodge +20 | 200 | Skill | Dodge +10 |
-| Intimidate +10 | 200 | Skill | Intimidate |
-| Scrutiny +10 | 200 | Skill | Scrutiny |
-| Search +10 | 200 | Skill | Search |
-| Silent Move +20 | 200 | Skill | Silent Move +10 |
-| Survival +20 | 200 | Skill | Survival +10 |
-| Swim +10 | 200 | Skill | Swim |
+| [Acrobatics](../skills/acrobatics-skill.md) +10 | 200 | Skill | Acrobatics |
+| [Awareness](../skills/awareness-skill.md) +10 | 200 | Skill | Awareness |
+| [Barter](../skills/barter-skill.md) +10 | 200 | Skill | Barter |
+| [Climb](../skills/climb-skill.md) +20 | 200 | Skill | Climb +10 |
+| [Concealment](../skills/concealment-skill.md) +20 | 200 | Skill | Concealment +10 |
+| [Dodge](../skills/dodge-skill.md) +20 | 200 | Skill | Dodge +10 |
+| [Intimidate](../skills/intimidate-skill.md) +10 | 200 | Skill | Intimidate |
+| [Scrutiny](../skills/scrutiny-skill.md) +10 | 200 | Skill | Scrutiny |
+| [Search](../skills/search-skill.md) +10 | 200 | Skill | Search |
+| [Silent Move](../skills/silent-move-skill.md) +20 | 200 | Skill | Silent Move +10 |
+| [Survival](../skills/survival-skill.md) +20 | 200 | Skill | Survival +10 |
+| [Swim](../skills/swim-skill.md) +10 | 200 | Skill | Swim |
 | [Greed is Good](../talents/greed-is-good.md) | 500 | Talent | Mercenary Trait |
 | [Ambidextrous](../talents/ambidextrous.md) | 200 | Talent | Ag 30 |
 | [Assassin Strike](../talents/assassin-strike.md) | 200 | Talent | Ag 40, Acrobatics |
@@ -133,15 +133,15 @@ Rank 4, 13,000–16,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Acrobatics +20 | 200 | Skill | Acrobatics +10 |
-| Awareness +20 | 200 | Skill | Awareness +10 |
-| Barter +20 | 200 | Skill | Barter +10 |
-| Common Lore (War) +10 | 200 | Skill | Common Lore (War) |
-| Contortionist +20 | 200 | Skill | Contortionist +10 |
-| Forbidden Lore (Xenos) +10 | 200 | Skill | Forbidden Lore (Xenos) |
-| Gamble | 200 | Skill | — |
-| Scrutiny +20 | 200 | Skill | Scrutiny +10 |
-| Search +20 | 200 | Skill | Search +10 |
+| [Acrobatics](../skills/acrobatics-skill.md) +20 | 200 | Skill | Acrobatics +10 |
+| [Awareness](../skills/awareness-skill.md) +20 | 200 | Skill | Awareness +10 |
+| [Barter](../skills/barter-skill.md) +20 | 200 | Skill | Barter +10 |
+| [Common Lore](../skills/common-lore-skill.md) (War) +10 | 200 | Skill | Common Lore (War) |
+| [Contortionist](../skills/contortionist-skill.md) +20 | 200 | Skill | Contortionist +10 |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Xenos) +10 | 200 | Skill | Forbidden Lore (Xenos) |
+| [Gamble](../skills/gamble-skill.md) | 200 | Skill | — |
+| [Scrutiny](../skills/scrutiny-skill.md) +20 | 200 | Skill | Scrutiny +10 |
+| [Search](../skills/search-skill.md) +20 | 200 | Skill | Search +10 |
 | [Berserk Charge](../talents/berserk-charge.md) | 200 | Talent | — |
 | [Bloodtracker](../talents/bloodtracker.md) | 200 | Talent | — |
 | [Catfall](../talents/catfall.md) | 200 | Talent | Ag 30 |
@@ -155,9 +155,9 @@ Rank 5, 17,000–20,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Ciphers (Mercenary Cant) | 200 | Skill | — |
-| Common Lore (War) +20 | 200 | Skill | Common Lore (War) +10 |
-| Forbidden Lore (Xenos) +20 | 200 | Skill | Forbidden Lore (Xenos) +10 |
+| [Ciphers](../skills/ciphers-skill.md) (Mercenary Cant) | 200 | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) (War) +20 | 200 | Skill | Common Lore (War) +10 |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Xenos) +20 | 200 | Skill | Forbidden Lore (Xenos) +10 |
 | [Combat Sense](../talents/combat-sense.md) | 500 | Talent | Per 40 |
 | [Crushing Blow](../talents/crushing-blow.md) | 500 | Talent | S 40 |
 | [Deadeye Shot](../talents/deadeye-shot.md) | 200 | Talent | BS 30 |
@@ -178,7 +178,7 @@ Rank 6, 21,000–24,999 xp.
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
 | [Brutal Charge](../traits/brutal-charge.md) | 500 | Trait | S 45 |
-| Intimidate +20 | 200 | Skill | Intimidate +10 |
+| [Intimidate](../skills/intimidate-skill.md) +20 | 200 | Skill | Intimidate +10 |
 | [Sure Strike](../talents/sure-strike.md) | 200 | Talent | WS 30 |
 | [Precise Blow](../talents/precise-blow.md) | 500 | Talent | Sure Strike |
 | [Quick Draw](../talents/quick-draw.md) | 200 | Talent | — |
@@ -199,18 +199,18 @@ Rank 7, 25,000–29,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Ciphers (Mercenary Cant) +10 | 200 | Skill | Ciphers (Mercenary Cant) |
-| Deceive | 200 | Skill | — |
+| [Ciphers](../skills/ciphers-skill.md) (Mercenary Cant) +10 | 200 | Skill | Ciphers (Mercenary Cant) |
+| [Deceive](../skills/deceive-skill.md) | 200 | Skill | — |
 | [Sound Constitution (x3)](../talents/sound-constitution.md) | 200 | Talent | — |
 | [Peer (Mercenaries)](../talents/peer.md) | 200 | Talent | — |
-| Gamble +10 | 200 | Skill | Gamble |
-| Wrangling +10 | 200 | Skill | Wrangling |
-| Wrangling +20 | 200 | Skill | Wrangling +10 |
+| [Gamble](../skills/gamble-skill.md) +10 | 200 | Skill | Gamble |
+| [Wrangling](../skills/wrangling-skill.md) +10 | 200 | Skill | Wrangling |
+| [Wrangling](../skills/wrangling-skill.md) +20 | 200 | Skill | Wrangling +10 |
 | [Flame Weapon Training (Universal)](../talents/flame-weapon-training.md) | 500 | Talent | — |
 | [Pistol Weapon Training (Universal)](../talents/pistol-weapon-training.md) | 500 | Talent | — |
 | [Exotic Weapon Training (Choose One) (x2)](../talents/exotic-weapon-training.md) | 200 | Talent | — |
-| Navigation (Surface) | 200 | Skill | — |
-| Navigation (Surface) +10 | 200 | Skill | Navigation (Surface) |
+| [Navigation](../skills/navigation-skill.md) (Surface) | 200 | Skill | — |
+| [Navigation](../skills/navigation-skill.md) (Surface) +10 | 200 | Skill | Navigation (Surface) |
 
 ### Rank 8
 
@@ -218,17 +218,17 @@ Rank 8, 30,000–34,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Ciphers (Mercenary Cant) +20 | 200 | Skill | Ciphers (Mercenary Cant) +10 |
+| [Ciphers](../skills/ciphers-skill.md) (Mercenary Cant) +20 | 200 | Skill | Ciphers (Mercenary Cant) +10 |
 | [Sound Constitution](../talents/sound-constitution.md) | 200 | Talent | — |
-| Deceive +10 | 200 | Skill | Deceive |
-| Deceive +20 | 200 | Skill | Deceive +10 |
-| Carouse | 200 | Skill | — |
-| Carouse +10 | 200 | Skill | Carouse |
+| [Deceive](../skills/deceive-skill.md) +10 | 200 | Skill | Deceive |
+| [Deceive](../skills/deceive-skill.md) +20 | 200 | Skill | Deceive +10 |
+| [Carouse](../skills/carouse-skill.md) | 200 | Skill | — |
+| [Carouse](../skills/carouse-skill.md) +10 | 200 | Skill | Carouse |
 | [Die Hard](../talents/die-hard.md) | 200 | Talent | WP 40 |
 | [Duty Unto Death](../talents/duty-unto-death.md) | 500 | Talent | WP 45 |
-| Gamble +20 | 200 | Skill | Gamble +10 |
-| Navigation (Surface) +20 | 200 | Skill | Navigation (Surface) +10 |
-| Swim +20 | 200 | Skill | Swim +10 |
+| [Gamble](../skills/gamble-skill.md) +20 | 200 | Skill | Gamble +10 |
+| [Navigation](../skills/navigation-skill.md) (Surface) +20 | 200 | Skill | Navigation (Surface) +10 |
+| [Swim](../skills/swim-skill.md) +20 | 200 | Skill | Swim +10 |
 | [Good Reputation (Mercenaries)](../talents/good-reputation.md) | 200 | Talent | — |
 | [Lightning Attack](../talents/lightning-attack.md) | 500 | Talent | Swift Attack |
 | [Unnatural Perception x3](../traits/unnatural-characteristic.md) | 1,000 | Trait | Unnatural Perception (x2) |

@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 13
 
-**Skills:** Carouse (T), Climb (S), Common Lore (Imperial Creed, Imperium, Imperial Guard, War) (Int), Demolition (Int), Dodge (Ag), Drive (Ground Vehicle) (Ag), Medicae (Int), Secret Tongue (Military), Secret Tongue (Military) (Int), Speak Language (Hive Sibellus Dialect, Low Gothic) (Int), Survival (Int)
+**Skills:** [Carouse](../skills/carouse-skill.md) (T), [Climb](../skills/climb-skill.md) (S), [Common Lore](../skills/common-lore-skill.md) (Imperial Creed, Imperium, Imperial Guard, War) (Int), [Demolition](../skills/demolition-skill.md) (Int), [Dodge](../skills/dodge-skill.md) (Ag), [Drive](../skills/drive-skill.md) (Ground Vehicle) (Ag), [Medicae](../skills/medicae-skill.md) (Int), [Secret Tongue](../skills/secret-tongue-skill.md) (Military), [Secret Tongue](../skills/secret-tongue-skill.md) (Military) (Int), [Speak Language](../skills/speak-language-skill.md) (Hive Sibellus Dialect, Low Gothic) (Int), [Survival](../skills/survival-skill.md) (Int)
 
 **Talents:** [Die Hard](../talents/die-hard.md), [Nerves of Steel](../talents/nerves-of-steel.md), [Rapid Reload](../talents/rapid-reload.md), [True Grit](../talents/true-grit.md)
 

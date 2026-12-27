@@ -3,7 +3,7 @@ title: "Unclean Spirit"
 slug: unclean-spirit
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dh1]
 tags: [creature, daemons-unaligned, line-dh1]
 sources:
@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 8
 
-**Skills:** Psyniscience (Per) +10
+**Skills:** [Psyniscience](../skills/psyniscience-skill.md) (Per) +10
 
 **Talents:** None
 
@@ -38,7 +38,7 @@ sources:
 
 ### Special rules
 
-**Spirit Form:** The unclean spirit is invisible to normal sight, although it can be seen normally via Psyniscience, and detected by devices that can register warp disturbance. Those without this ability may still sense the unclean spirit’s presence with a Difficult (-10) Awareness Test if in its immediate area. This registers as a feeling of deep unease, a sudden chill or an unaccountable foul stench.
+**Spirit Form:** The unclean spirit is invisible to normal sight, although it can be seen normally via Psyniscience, and detected by devices that can register warp disturbance. Those without this ability may still sense the unclean spirit’s presence with a Difficult (-10) [Awareness](../skills/awareness-skill.md) Test if in its immediate area. This registers as a feeling of deep unease, a sudden chill or an unaccountable foul stench.
 
 _Source: DH1 Core Rulebook, p. 355_
 

@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 2
 
-**Skills:** Acrobatics (Ag), Awareness (Per), Commerce (Int), Common Lore (Imperial Guard) (Int), Deceive (Fel), Dodge (Ag), Linguistics (Low Gothic), Sleight of Hand (Ag), Stealth (Ag), Survival (Int), Trade (Cook)
+**Skills:** [Acrobatics](../skills/acrobatics-skill.md) (Ag), [Awareness](../skills/awareness-skill.md) (Per), [Commerce](../skills/commerce-skill.md) (Int), [Common Lore](../skills/common-lore-skill.md) (Imperial Guard) (Int), [Deceive](../skills/deceive-skill.md) (Fel), [Dodge](../skills/dodge-skill.md) (Ag), [Linguistics](../skills/linguistics-skill.md) (Low Gothic), [Sleight of Hand](../skills/sleight-of-hand-skill.md) (Ag), [Stealth](../skills/stealth-skill.md) (Ag), [Survival](../skills/survival-skill.md) (Int), [Trade](../skills/trade-skill.md) (Cook)
 
 **Talents:** [Deadeye Shot](../talents/deadeye-shot.md), [Marksman](../talents/marksman.md), [Mighty Shot](../talents/mighty-shot.md), [Rapid Reload](../talents/rapid-reload.md)
 

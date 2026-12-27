@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 12
 
-**Skills:** Literacy, Trade (Copyist) (Int +10)
+**Skills:** [Literacy](../skills/literacy-skill.md), [Trade](../skills/trade-skill.md) (Copyist) (Int +10)
 
 **Talents:** [Talented](../talents/talented.md) (Trade)
 

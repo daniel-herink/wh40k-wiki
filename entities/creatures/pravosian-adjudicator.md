@@ -33,7 +33,7 @@ sources:
 | Armour | — | 2 | 2 | 2 | 2 | 2 |
 | Total defence | 3 | 5 | 5 | 5 | 5 | 5 |
 
-**Skills:** Acrobatics (Ag), Awareness (Per) +10, Charm (Fel) +10, Deceive (Fel) +10, Dodge (Ag), Linguistics (High Gothic) (Int), Medicae (Int), Parry (WS), Scrutiny (Per) +10, Security (Int), Sleight of Hand (Ag), Stealth (Ag)
+**Skills:** [Acrobatics](../skills/acrobatics-skill.md) (Ag), [Awareness](../skills/awareness-skill.md) (Per) +10, [Charm](../skills/charm-skill.md) (Fel) +10, [Deceive](../skills/deceive-skill.md) (Fel) +10, [Dodge](../skills/dodge-skill.md) (Ag), [Linguistics](../skills/linguistics-skill.md) (High Gothic) (Int), [Medicae](../skills/medicae-skill.md) (Int), [Parry](../skills/parry-skill.md) (WS), [Scrutiny](../skills/scrutiny-skill.md) (Per) +10, [Security](../skills/security-skill.md) (Int), [Sleight of Hand](../skills/sleight-of-hand-skill.md) (Ag), [Stealth](../skills/stealth-skill.md) (Ag)
 
 **Talents:** [Ambidextrous](../talents/ambidextrous.md), [Constant Vigilance](../talents/constant-vigilance.md), [Counter Attack](../talents/counter-attack.md), [Quick Draw](../talents/quick-draw.md), [Precision Killer](../talents/precision-killer.md)
 

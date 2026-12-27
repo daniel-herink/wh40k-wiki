@@ -3,7 +3,7 @@ title: "Saurus Scar Veteran (RT)"
 slug: saurus-scar-veteran-rt
 type: career
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt]
 tags: [career, career-path, line-rt, fan-made]
 authority: fan
@@ -37,7 +37,7 @@ _Source: RT The Fringe is Yours, p. 20_
 
 ## Starting package
 
-**Starting Skills:** Awareness, Common Lore (War), Swim, Wrangling, Speak Language (Old Slann, Low Gothic)
+**Starting Skills:** [Awareness](../skills/awareness-skill.md), [Common Lore](../skills/common-lore-skill.md) (War), [Swim](../skills/swim-skill.md), [Wrangling](../skills/wrangling-skill.md), [Speak Language](../skills/speak-language-skill.md) (Old Slann, Low Gothic)
 
 **Starting Talents:** Pistol Weapon Training (Primitive), Basic Weapon Training (Primitive), Melee Weapon Training (Primitive), Guardian, Resistance (Heat), Enemy (Necrons)
 
@@ -69,12 +69,12 @@ Rank 1, 5,000–6,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Dodge | 100 | Skill | — |
-| Intimidate | 100 | Skill | — |
-| Literacy | 100 | Skill | — |
-| Navigate (Surface) | 100 | Skill | — |
-| Secret Tongue (Old Slann) | 100 | Skill | — |
-| Survival | 100 | Skill | — |
+| [Dodge](../skills/dodge-skill.md) | 100 | Skill | — |
+| [Intimidate](../skills/intimidate-skill.md) | 100 | Skill | — |
+| [Literacy](../skills/literacy-skill.md) | 100 | Skill | — |
+| [Navigate](../skills/navigate-skill.md) (Surface) | 100 | Skill | — |
+| [Secret Tongue](../skills/secret-tongue-skill.md) (Old Slann) | 100 | Skill | — |
+| [Survival](../skills/survival-skill.md) | 100 | Skill | — |
 | [Ambidextrous](../talents/ambidextrous.md) | 200 | Talent | Ag 30 |
 | [Frenzy](../talents/frenzy.md) | 200 | Talent | — |
 | [Quick Draw](../talents/quick-draw.md) | 200 | Talent | — |
@@ -90,17 +90,17 @@ Rank 2, 7,000–9,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Awareness +10 | 200 | Skill | Awareness |
-| Intimidate +10 | 200 | Skill | Intimidate |
-| Navigate Surface +10 | 200 | Skill | Navigate Surface |
-| Survival +10 | 200 | Skill | Survival |
-| Swim +10 | 200 | Skill | Swim |
-| Wrangling +10 | 200 | Skill | Wrangling |
-| Barter | 200 | Skill | — |
-| Climb | 200 | Skill | — |
-| Search | 200 | Skill | — |
-| Silent Move | 200 | Skill | — |
-| Tracking | 200 | Skill | — |
+| [Awareness](../skills/awareness-skill.md) +10 | 200 | Skill | Awareness |
+| [Intimidate](../skills/intimidate-skill.md) +10 | 200 | Skill | Intimidate |
+| [Navigate](../skills/navigate-skill.md) Surface +10 | 200 | Skill | Navigate Surface |
+| [Survival](../skills/survival-skill.md) +10 | 200 | Skill | Survival |
+| [Swim](../skills/swim-skill.md) +10 | 200 | Skill | Swim |
+| [Wrangling](../skills/wrangling-skill.md) +10 | 200 | Skill | Wrangling |
+| [Barter](../skills/barter-skill.md) | 200 | Skill | — |
+| [Climb](../skills/climb-skill.md) | 200 | Skill | — |
+| [Search](../skills/search-skill.md) | 200 | Skill | — |
+| [Silent Move](../skills/silent-move-skill.md) | 200 | Skill | — |
+| [Tracking](../skills/tracking-skill.md) | 200 | Skill | — |
 | [Sound Constitution (x2)](../talents/sound-constitution.md) | 200 | Talent | — |
 | [Hatred (Necrons)](../talents/hatred.md) | 300 | Talent | — |
 | [Hardy](../talents/hardy.md) | 300 | Talent | T40 |
@@ -116,16 +116,16 @@ Rank 3, 10,000–12,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Awareness +20 | 200 | Skill | Awareness +10 |
-| Intimidate +20 | 200 | Skill | Intimidate +10 |
-| Survival +20 | 200 | Skill | Survival +10 |
-| Swim +20 | 200 | Skill | Swim +10 |
-| Wrangling +20 | 200 | Skill | Wrangling +10 |
-| Climb +10 | 200 | Skill | Climb |
-| Search +10 | 200 | Skill | Search |
-| Tracking +10 | 200 | Skill | Tracking |
-| Common Lore (War) +10 | 200 | Skill | Common Lore War |
-| Concealment | 200 | Skill | — |
+| [Awareness](../skills/awareness-skill.md) +20 | 200 | Skill | Awareness +10 |
+| [Intimidate](../skills/intimidate-skill.md) +20 | 200 | Skill | Intimidate +10 |
+| [Survival](../skills/survival-skill.md) +20 | 200 | Skill | Survival +10 |
+| [Swim](../skills/swim-skill.md) +20 | 200 | Skill | Swim +10 |
+| [Wrangling](../skills/wrangling-skill.md) +20 | 200 | Skill | Wrangling +10 |
+| [Climb](../skills/climb-skill.md) +10 | 200 | Skill | Climb |
+| [Search](../skills/search-skill.md) +10 | 200 | Skill | Search |
+| [Tracking](../skills/tracking-skill.md) +10 | 200 | Skill | Tracking |
+| [Common Lore](../skills/common-lore-skill.md) (War) +10 | 200 | Skill | Common Lore War |
+| [Concealment](../skills/concealment-skill.md) | 200 | Skill | — |
 | Interrogate | 200 | Skill | — |
 | [Die Hard](../talents/die-hard.md) | 200 | Talent | WP 40 |
 | [Disturbing Voice](../talents/disturbing-voice.md) | 200 | Talent | — |
@@ -144,17 +144,17 @@ Rank 4, 13,000–16,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Climb +20 | 200 | Skill | — |
-| Navigate (Surface) +20 | 200 | Skill | Navigate (Surface) +10 |
-| Search +20 | 200 | Skill | — |
-| Barter +10 | 200 | Skill | — |
+| [Climb](../skills/climb-skill.md) +20 | 200 | Skill | — |
+| [Navigate](../skills/navigate-skill.md) (Surface) +20 | 200 | Skill | Navigate (Surface) +10 |
+| [Search](../skills/search-skill.md) +20 | 200 | Skill | — |
+| [Barter](../skills/barter-skill.md) +10 | 200 | Skill | — |
 | Interrogate +10 | 200 | Skill | — |
-| Silent Move +10 | 200 | Skill | — |
-| Forbidden Lore (Xenos) | 200 | Skill | — |
-| Drive (Ground Vehicle) | 200 | Skill | — |
-| Medicae | 200 | Skill | — |
-| Scrutiny | 200 | Skill | — |
-| Tech Use | 200 | Skill | — |
+| [Silent Move](../skills/silent-move-skill.md) +10 | 200 | Skill | — |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Xenos) | 200 | Skill | — |
+| [Drive](../skills/drive-skill.md) (Ground Vehicle) | 200 | Skill | — |
+| [Medicae](../skills/medicae-skill.md) | 200 | Skill | — |
+| [Scrutiny](../skills/scrutiny-skill.md) | 200 | Skill | — |
+| [Tech Use](../skills/tech-use-skill.md) | 200 | Skill | — |
 | [Blind Fighting](../talents/blind-fighting.md) | 200 | Talent | Per 30 |
 | [Jaded](../talents/jaded.md) | 200 | Talent | WP 30 |
 | [Swift Attack](../talents/swift-attack.md) | 200 | Talent | WS 35 |
@@ -171,17 +171,17 @@ Rank 5, 17,000–20,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Barter +20 | 200 | Skill | Barter +10 |
-| Common Lore (War) +20 | 200 | Skill | Common Lore (War) +10 |
+| [Barter](../skills/barter-skill.md) +20 | 200 | Skill | Barter +10 |
+| [Common Lore](../skills/common-lore-skill.md) (War) +20 | 200 | Skill | Common Lore (War) +10 |
 | Interrogate +20 | 200 | Skill | Interrogate +10 |
-| Dodge +10 | 200 | Skill | Dodge |
-| Forbidden Lore (Xenos) +10 | 200 | Skill | Forbidden Lore (Xenos) |
-| Medicae +10 | 200 | Skill | Medicae |
-| Scrutiny +10 | 200 | Skill | Scrutiny |
-| Carouse | 200 | Skill | — |
-| Chem Use | 200 | Skill | — |
-| Command | 200 | Skill | — |
-| Shadowing | 200 | Skill | — |
+| [Dodge](../skills/dodge-skill.md) +10 | 200 | Skill | Dodge |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Xenos) +10 | 200 | Skill | Forbidden Lore (Xenos) |
+| [Medicae](../skills/medicae-skill.md) +10 | 200 | Skill | Medicae |
+| [Scrutiny](../skills/scrutiny-skill.md) +10 | 200 | Skill | Scrutiny |
+| [Carouse](../skills/carouse-skill.md) | 200 | Skill | — |
+| [Chem Use](../skills/chem-use-skill.md) | 200 | Skill | — |
+| [Command](../skills/command-skill.md) | 200 | Skill | — |
+| [Shadowing](../skills/shadowing-skill.md) | 200 | Skill | — |
 | [Iron Jaw](../talents/iron-jaw.md) | 200 | Talent | T40 |
 | [Talented (Wrangling)](../talents/talented.md) | 200 | Talent | — |
 | [Sound Constitution (x2)](../talents/sound-constitution.md) | 300 | Talent | — |
@@ -198,15 +198,15 @@ Rank 6, 21,000–24,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Forbidden Lore (Xenos) +20 | 200 | Skill | Forbidden Lore (Xenos) +10 |
-| Silent Move +20 | 200 | Skill | Silent Move +10 |
-| Tracking +20 | 200 | Skill | Tracking +10 |
-| Chem Use +10 | 200 | Skill | Chem Use |
-| Concealment +10 | 200 | Skill | Concealment |
-| Shadowing +10 | 200 | Skill | Shadowing |
-| Demolition | 200 | Skill | — |
-| Navigate (Webway) | 200 | Skill | — |
-| Security | 200 | Skill | — |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Xenos) +20 | 200 | Skill | Forbidden Lore (Xenos) +10 |
+| [Silent Move](../skills/silent-move-skill.md) +20 | 200 | Skill | Silent Move +10 |
+| [Tracking](../skills/tracking-skill.md) +20 | 200 | Skill | Tracking +10 |
+| [Chem Use](../skills/chem-use-skill.md) +10 | 200 | Skill | Chem Use |
+| [Concealment](../skills/concealment-skill.md) +10 | 200 | Skill | Concealment |
+| [Shadowing](../skills/shadowing-skill.md) +10 | 200 | Skill | Shadowing |
+| [Demolition](../skills/demolition-skill.md) | 200 | Skill | — |
+| [Navigate](../skills/navigate-skill.md) (Webway) | 200 | Skill | — |
+| [Security](../skills/security-skill.md) | 200 | Skill | — |
 | [Battle Rage](../talents/battle-rage.md) | 200 | Talent | Frenzy |
 | [Leap Up](../talents/leap-up.md) | 200 | Talent | Ag 30 |
 | [Rapid Reload](../talents/rapid-reload.md) | 200 | Talent | — |
@@ -223,17 +223,17 @@ Rank 7, 25,000–29,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Medicae +20 | 200 | Skill | Medicae +10 |
-| Scrutiny +20 | 200 | Skill | Scrutiny +10 |
-| Shadowing +20 | 200 | Skill | Shadowing +10 |
-| Carouse +10 | 200 | Skill | Carouse |
-| Command +10 | 200 | Skill | Command |
-| Demolition +10 | 200 | Skill | Demolition |
-| Drive (Ground Vehicle) +10 | 200 | Skill | Drive (Ground Vehicle) |
-| Security +10 | 200 | Skill | — |
-| Tech Use +10 | 200 | Skill | Tech Use |
-| Evaluate | 200 | Skill | — |
-| Inquiry | 200 | Skill | — |
+| [Medicae](../skills/medicae-skill.md) +20 | 200 | Skill | Medicae +10 |
+| [Scrutiny](../skills/scrutiny-skill.md) +20 | 200 | Skill | Scrutiny +10 |
+| [Shadowing](../skills/shadowing-skill.md) +20 | 200 | Skill | Shadowing +10 |
+| [Carouse](../skills/carouse-skill.md) +10 | 200 | Skill | Carouse |
+| [Command](../skills/command-skill.md) +10 | 200 | Skill | Command |
+| [Demolition](../skills/demolition-skill.md) +10 | 200 | Skill | Demolition |
+| [Drive](../skills/drive-skill.md) (Ground Vehicle) +10 | 200 | Skill | Drive (Ground Vehicle) |
+| [Security](../skills/security-skill.md) +10 | 200 | Skill | — |
+| [Tech Use](../skills/tech-use-skill.md) +10 | 200 | Skill | Tech Use |
+| [Evaluate](../skills/evaluate-skill.md) | 200 | Skill | — |
+| [Inquiry](../skills/inquiry-skill.md) | 200 | Skill | — |
 | [Fearless](../talents/fearless.md) | 200 | Talent | — |
 | [Sound Constitution (x2)](../talents/sound-constitution.md) | 300 | Talent | — |
 | [Last Man Standing](../talents/last-man-standing.md) | 500 | Talent | Nerves of Steel |
@@ -247,14 +247,14 @@ Rank 8, 30,000–34,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Carouse +20 | 200 | Skill | Carouse +10 |
-| Concealment +20 | 200 | Skill | Concealment +10 |
-| Dodge +20 | 200 | Skill | Dodge +10 |
-| Security +20 | 200 | Skill | Security +10 |
-| Inquiry +10 | 200 | Skill | Inquiry |
-| Navigate (Webway) +10 | 200 | Skill | Navigate (Webway) |
-| Acrobatics | 200 | Skill | — |
-| Psyniscience | 200 | Skill | — |
+| [Carouse](../skills/carouse-skill.md) +20 | 200 | Skill | Carouse +10 |
+| [Concealment](../skills/concealment-skill.md) +20 | 200 | Skill | Concealment +10 |
+| [Dodge](../skills/dodge-skill.md) +20 | 200 | Skill | Dodge +10 |
+| [Security](../skills/security-skill.md) +20 | 200 | Skill | Security +10 |
+| [Inquiry](../skills/inquiry-skill.md) +10 | 200 | Skill | Inquiry |
+| [Navigate](../skills/navigate-skill.md) (Webway) +10 | 200 | Skill | Navigate (Webway) |
+| [Acrobatics](../skills/acrobatics-skill.md) | 200 | Skill | — |
+| [Psyniscience](../skills/psyniscience-skill.md) | 200 | Skill | — |
 | [Marksman](../talents/marksman.md) | 300 | Talent | — |
 | [Basic Weapon Training (Universal)](../talents/basic-weapon-training.md) | 500 | Talent | — |
 | [Exotic Weapon Training (Choose One)](../talents/exotic-weapon-training.md) | 500 | Talent | — |

@@ -3,7 +3,7 @@ title: "Kill-Protocol Servitor"
 slug: kill-protocol-servitor
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [creature, servitors-and-servo-skulls, line-dw]
 sources:
@@ -26,7 +26,7 @@ sources:
 
 **Armour:** All 4
 
-**Skills:** Awareness (Per), Trade (Shipwright) +10, Trade (Technomat) +10
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Trade](../skills/trade-skill.md) (Shipwright) +10, [Trade](../skills/trade-skill.md) (Technomat) +10
 
 **Traits:** [Dark Sight](../traits/dark-sight.md), [Machine](../traits/machine.md) (4), [Natural Weapons](../traits/natural-weapons.md) (Servo Fist), [Sturdy](../traits/sturdy.md), [Unnatural Strength](../traits/unnatural-characteristic.md) (x2), [Unnatural Toughness](../traits/unnatural-characteristic.md) (x2)
 

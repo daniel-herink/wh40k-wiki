@@ -33,7 +33,7 @@ sources:
 | Armour | — | 2 | 2 | 2 | — | — |
 | Total defence | 4 | 6 | 6 | 6 | 4 | 4 |
 
-**Skills:** Athletics (S), Dodge (Ag), Intimidate (S), Linguistics (Clan Dialect) (Int) +10, Navigate (Surface) (Int), Survival (Per)
+**Skills:** [Athletics](../skills/athletics-skill.md) (S), [Dodge](../skills/dodge-skill.md) (Ag), [Intimidate](../skills/intimidate-skill.md) (S), [Linguistics](../skills/linguistics-skill.md) (Clan Dialect) (Int) +10, [Navigate](../skills/navigate-skill.md) (Surface) (Int), [Survival](../skills/survival-skill.md) (Per)
 
 **Talents:** [Frenzy](../talents/frenzy.md), [Jaded](../talents/jaded.md)
 

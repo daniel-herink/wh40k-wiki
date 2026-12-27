@@ -25,7 +25,7 @@ sources:
 
 **Wounds:** 12
 
-**Skills:** Awareness (Per), Chem-Use (Int), Common Lore (Tech) (Int) +20, Logic (Int) +10, Scholastic Lore (any one) (Int), (Int) +10, Secret Tongue (Techno-Cant) (Int) +10, Speak Language (Low Gothic), Tech-Use (Int) +10
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Chem-Use](../skills/chem-use-skill.md) (Int), [Common Lore](../skills/common-lore-skill.md) (Tech) (Int) +20, [Logic](../skills/logic-skill.md) (Int) +10, [Scholastic Lore](../skills/scholastic-lore-skill.md) (any one) (Int), (Int) +10, [Secret Tongue](../skills/secret-tongue-skill.md) (Techno-Cant) (Int) +10, [Speak Language](../skills/speak-language-skill.md) (Low Gothic), [Tech-Use](../skills/tech-use-skill.md) (Int) +10
 
 **Talents:** [Binary Chatter](../talents/binary-chatter.md), [Electrical Succour](../talents/electrical-succour.md), [Energy Cache](../talents/energy-cache.md), [Luminen Charge](../talents/luminen-charge.md), [Luminen Shock](../talents/luminen-shock.md), [Mechadendrite Use](../talents/mechadendrite-use.md) (any), [Pistol Training](../talents/pistol-training.md) (Bolt, Las, Plasma, SP)
 

@@ -29,7 +29,7 @@ sources:
 
 **Mastered Skills:** Commerce Mastery, Decadent Mastery, Charismatic Mastery.
 
-**Skills:** Awareness (Per), Common Lore (Imperium, Imperial Guard, Imperial Navy, Administratum, Arbites, Trade, War) +10 (Int), Drive (Ground, Hover Vehicle) (Ag), Inquiry +10 (Fel), Literacy (Int), Logic +10 (Int), Navigation (Surface) (Int), Scholastic Lore (Bureaucracy, Judgement, Tactica Imperialis) +10 (Int), Scrutiny (Per), Tech Use (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Common Lore](../skills/common-lore-skill.md) (Imperium, Imperial Guard, Imperial Navy, Administratum, Arbites, Trade, War) +10 (Int), [Drive](../skills/drive-skill.md) (Ground, Hover Vehicle) (Ag), [Inquiry](../skills/inquiry-skill.md) +10 (Fel), [Literacy](../skills/literacy-skill.md) (Int), [Logic](../skills/logic-skill.md) +10 (Int), [Navigation](../skills/navigation-skill.md) (Surface) (Int), [Scholastic Lore](../skills/scholastic-lore-skill.md) (Bureaucracy, Judgement, Tactica Imperialis) +10 (Int), [Scrutiny](../skills/scrutiny-skill.md) (Per), [Tech Use](../skills/tech-use-skill.md) (Int)
 
 **Paragon Talents:** Conditioned Intellect, Heroic Leadership, Melee Weapon Expertise, Storm of Blows.
 
@@ -50,7 +50,7 @@ sources:
 
 **For Glory and the Governor!:** Governor Vess is beloved by his soldiers, who gladly follow him into any situation, and give their lives to protect him. At the beginning of his turn, Vess may spend a Fate Point to grant all of his allies participating in the Combat the ability to inflict Righteous Fury until the end of his next turn.
 
-**Tactical Mind:** Vess has a sound grasp of unit tactics. As a half action, he may make a Challenging (+0) Command Test. For every degree of success, one of his allies may immediately make a Move Half Action. They still take a full action on their next turn.
+**Tactical Mind:** Vess has a sound grasp of unit tactics. As a half action, he may make a Challenging (+0) [Command](../skills/command-skill.md) Test. For every degree of success, one of his allies may immediately make a Move Half Action. They still take a full action on their next turn.
 
 _Source: DH1 Ascension, p. 200_
 

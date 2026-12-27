@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 75
 
-**Skills:** Awareness (Per) +10, Climb (S), Dodge (Ag), Tech-Use (Int) +20
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +10, [Climb](../skills/climb-skill.md) (S), [Dodge](../skills/dodge-skill.md) (Ag), [Tech-Use](../skills/tech-use-skill.md) (Int) +20
 
 **Talents:** [Combat Master](../talents/combat-master.md), [Swift Attack](../talents/swift-attack.md), [Talented](../talents/talented.md) (Tech-Use)
 

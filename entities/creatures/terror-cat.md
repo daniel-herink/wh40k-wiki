@@ -3,7 +3,7 @@ title: "Terror Cat"
 slug: terror-cat
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [ow]
 tags: [creature, beasts-and-monsters, line-ow]
 sources:
@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 6
 
-**Skills:** Awareness +10 (Per), Stealth +10 (Ag)
+**Skills:** [Awareness](../skills/awareness-skill.md) +10 (Per), [Stealth](../skills/stealth-skill.md) +10 (Ag)
 
 **Talents:** None
 

@@ -35,7 +35,7 @@ _Source: RT The Fringe is Yours, p. 10_
 
 ## Starting package
 
-**Starting Skills:** Acrobatics, Awareness, Dodge, Forbidden Lore (Black Library), Pilot (Personal), Perform (Player’s Choice), Speak Language (Aeldari, Low Gothic, High Gothic)
+**Starting Skills:** [Acrobatics](../skills/acrobatics-skill.md), [Awareness](../skills/awareness-skill.md), [Dodge](../skills/dodge-skill.md), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Black Library), [Pilot](../skills/pilot-skill.md) (Personal), [Perform](../skills/performer-skill.md) (Player’s Choice), [Speak Language](../skills/speak-language-skill.md) (Aeldari, Low Gothic, High Gothic)
 
 **Starting Talents:** Harlequin Weapon Training, Hard Target, Pistol Weapon Training (Universal), Melee Weapon Training (Universal)
 
@@ -67,12 +67,12 @@ Rank 1, 5,000–6,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Common Lore (Your Sector Here) | 100 | Skill | — |
-| Literacy | 100 | Skill | — |
-| Forbidden Lore (Xenos) | 100 | Skill | — |
-| Barter | 100 | Skill | — |
-| Charm | 100 | Skill | — |
-| Contortionist | 100 | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) (Your Sector Here) | 100 | Skill | — |
+| [Literacy](../skills/literacy-skill.md) | 100 | Skill | — |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Xenos) | 100 | Skill | — |
+| [Barter](../skills/barter-skill.md) | 100 | Skill | — |
+| [Charm](../skills/charm-skill.md) | 100 | Skill | — |
+| [Contortionist](../skills/contortionist-skill.md) | 100 | Skill | — |
 | [Ambidextrous](../talents/ambidextrous.md) | 200 | Talent | — |
 | [Nerves of Steel](../talents/nerves-of-steel.md) | 200 | Talent | — |
 | [Leap Up](../talents/leap-up.md) | 200 | Talent | Ag 30 |
@@ -89,18 +89,18 @@ Rank 2, 7,000–9,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Awareness +10 | 200 | Skill | Awareness |
-| Acrobatics +10 | 200 | Skill | Acrobatics |
-| Charm +10 | 200 | Skill | Charm |
-| Contortionist +10 | 200 | Skill | Contortionist |
-| Dodge +10 | 200 | Skill | Dodge |
-| Literacy +10 | 200 | Skill | Literacy |
-| Perform (Player’s Choice) +10 | 200 | Skill | Perform (Player’s Choice) |
-| Blather | 200 | Skill | — |
-| Gamble | 200 | Skill | — |
-| Deceive | 200 | Skill | — |
-| Inquiry | 200 | Skill | — |
-| Navigate (Webway) | 200 | Skill | — |
+| [Awareness](../skills/awareness-skill.md) +10 | 200 | Skill | Awareness |
+| [Acrobatics](../skills/acrobatics-skill.md) +10 | 200 | Skill | Acrobatics |
+| [Charm](../skills/charm-skill.md) +10 | 200 | Skill | Charm |
+| [Contortionist](../skills/contortionist-skill.md) +10 | 200 | Skill | Contortionist |
+| [Dodge](../skills/dodge-skill.md) +10 | 200 | Skill | Dodge |
+| [Literacy](../skills/literacy-skill.md) +10 | 200 | Skill | Literacy |
+| [Perform](../skills/performer-skill.md) (Player’s Choice) +10 | 200 | Skill | Perform (Player’s Choice) |
+| [Blather](../skills/blather-skill.md) | 200 | Skill | — |
+| [Gamble](../skills/gamble-skill.md) | 200 | Skill | — |
+| [Deceive](../skills/deceive-skill.md) | 200 | Skill | — |
+| [Inquiry](../skills/inquiry-skill.md) | 200 | Skill | — |
+| [Navigate](../skills/navigate-skill.md) (Webway) | 200 | Skill | — |
 | [Double Team](../talents/double-team.md) | 200 | Talent | — |
 | [Rapid Reaction](../talents/rapid-reaction.md) | 200 | Talent | Ag 40 |
 | [Sound Constitution](../talents/sound-constitution.md) | 200 | Talent | — |
@@ -116,17 +116,17 @@ Rank 3, 10,000–12,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Acrobatics +20 | 200 | Skill | Acrobatics +10 |
-| Awareness +20 | 200 | Skill | Awareness +10 |
-| Contortionist +20 | 200 | Skill | Contortionist +10 |
-| Dodge +20 | 200 | Skill | Dodge +10 |
-| Literacy +20 | 200 | Skill | Literacy +10 |
-| Perform (Player’s Choice) +20 | 200 | Skill | Perform (Player’s Choice) +10 |
-| Barter +10 | 200 | Skill | Barter |
-| Blather +10 | 200 | Skill | Blather |
-| Common Lore (Your Sector Here) +10 | 200 | Skill | Common Lore (Your Sector Here) |
-| Forbidden Lore (Black Library) +10 | 200 | Skill | Forbidden Lore (Black Library) |
-| Forbidden Lore (Xenos) +10 | 200 | Skill | Forbidden Lore (Xenos) |
+| [Acrobatics](../skills/acrobatics-skill.md) +20 | 200 | Skill | Acrobatics +10 |
+| [Awareness](../skills/awareness-skill.md) +20 | 200 | Skill | Awareness +10 |
+| [Contortionist](../skills/contortionist-skill.md) +20 | 200 | Skill | Contortionist +10 |
+| [Dodge](../skills/dodge-skill.md) +20 | 200 | Skill | Dodge +10 |
+| [Literacy](../skills/literacy-skill.md) +20 | 200 | Skill | Literacy +10 |
+| [Perform](../skills/performer-skill.md) (Player’s Choice) +20 | 200 | Skill | Perform (Player’s Choice) +10 |
+| [Barter](../skills/barter-skill.md) +10 | 200 | Skill | Barter |
+| [Blather](../skills/blather-skill.md) +10 | 200 | Skill | Blather |
+| [Common Lore](../skills/common-lore-skill.md) (Your Sector Here) +10 | 200 | Skill | Common Lore (Your Sector Here) |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Black Library) +10 | 200 | Skill | Forbidden Lore (Black Library) |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Xenos) +10 | 200 | Skill | Forbidden Lore (Xenos) |
 | [Jaded](../talents/jaded.md) | 200 | Talent | — |
 | [Meditation](../talents/meditation.md) | 200 | Talent | — |
 | [Two Weapon Wielder (Melee)](../talents/two-weapon-wielder.md) | 200 | Talent | WS 35, Ag 35 |
@@ -144,17 +144,17 @@ Rank 4, 13,000–16,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Barter +20 | 200 | Skill | Barter +10 |
-| Blather +20 | 200 | Skill | Blather +10 |
-| Charm +20 | 200 | Skill | Charm +10 |
-| Forbidden Lore (Black Library) + 20 | 200 | Skill | Forbidden Lore (Black Library) + 10 |
-| Gamble +10 | 200 | Skill | Gamble |
-| Deceive +10 | 200 | Skill | Deceive |
-| Inquiry +10 | 200 | Skill | Inquiry |
-| Disguise | 200 | Skill | — |
-| Shadowing | 200 | Skill | — |
-| Silent Move | 200 | Skill | — |
-| Tech Use | 200 | Skill | — |
+| [Barter](../skills/barter-skill.md) +20 | 200 | Skill | Barter +10 |
+| [Blather](../skills/blather-skill.md) +20 | 200 | Skill | Blather +10 |
+| [Charm](../skills/charm-skill.md) +20 | 200 | Skill | Charm +10 |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Black Library) + 20 | 200 | Skill | Forbidden Lore (Black Library) + 10 |
+| [Gamble](../skills/gamble-skill.md) +10 | 200 | Skill | Gamble |
+| [Deceive](../skills/deceive-skill.md) +10 | 200 | Skill | Deceive |
+| [Inquiry](../skills/inquiry-skill.md) +10 | 200 | Skill | Inquiry |
+| [Disguise](../skills/disguise-skill.md) | 200 | Skill | — |
+| [Shadowing](../skills/shadowing-skill.md) | 200 | Skill | — |
+| [Silent Move](../skills/silent-move-skill.md) | 200 | Skill | — |
+| [Tech Use](../skills/tech-use-skill.md) | 200 | Skill | — |
 | [Combat Master](../talents/combat-master.md) | 200 | Talent | — |
 | [Dual Strike](../talents/dual-strike.md) | 200 | Talent | Ag 40, Two Weapon Wielder |
 | [Peer (Anhrathe Corsairs)](../talents/peer.md) | 200 | Talent | — |
@@ -172,20 +172,20 @@ Rank 5, 17,000–20,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Common Lore (Your Sector Here) +20 | 200 | Skill | Common Lore (Your Sector Here) +10 |
-| Deceive +20 | 200 | Skill | Deceive +10 |
-| Forbidden Lore (Xenos) +20 | 200 | Skill | Forbidden Lore (Xenos) +10 |
-| Gamble +20 | 200 | Skill | Gamble +10 |
-| Inquiry +20 | 200 | Skill | Inquiry +10 |
-| Navigate (Webway) +10 | 200 | Skill | Navigate (Webway) |
-| Shadowing +10 | 200 | Skill | Shadowing |
-| Silent Move +10 | 200 | Skill | Silent Move |
-| Carouse | 200 | Skill | — |
-| Common Lore (Imperium) | 200 | Skill | — |
-| Concealment | 200 | Skill | — |
-| Evaluate | 200 | Skill | — |
-| Pilot (Skimmer) | 200 | Skill | — |
-| Sleight of Hand | 200 | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) (Your Sector Here) +20 | 200 | Skill | Common Lore (Your Sector Here) +10 |
+| [Deceive](../skills/deceive-skill.md) +20 | 200 | Skill | Deceive +10 |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Xenos) +20 | 200 | Skill | Forbidden Lore (Xenos) +10 |
+| [Gamble](../skills/gamble-skill.md) +20 | 200 | Skill | Gamble +10 |
+| [Inquiry](../skills/inquiry-skill.md) +20 | 200 | Skill | Inquiry +10 |
+| [Navigate](../skills/navigate-skill.md) (Webway) +10 | 200 | Skill | Navigate (Webway) |
+| [Shadowing](../skills/shadowing-skill.md) +10 | 200 | Skill | Shadowing |
+| [Silent Move](../skills/silent-move-skill.md) +10 | 200 | Skill | Silent Move |
+| [Carouse](../skills/carouse-skill.md) | 200 | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) (Imperium) | 200 | Skill | — |
+| [Concealment](../skills/concealment-skill.md) | 200 | Skill | — |
+| [Evaluate](../skills/evaluate-skill.md) | 200 | Skill | — |
+| [Pilot](../skills/pilot-skill.md) (Skimmer) | 200 | Skill | — |
+| [Sleight of Hand](../skills/sleight-of-hand-skill.md) | 200 | Skill | — |
 | [Disarm](../talents/disarm.md) | 200 | Talent | Ag 30 |
 | [Sure Strike](../talents/sure-strike.md) | 200 | Talent | WS 30 |
 | [Talented (Perform)](../talents/talented.md) | 300 | Talent | — |
@@ -201,16 +201,16 @@ Rank 6, 21,000–24,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Navigate (Webway) +20 | 200 | Skill | Navigate (Webway) +10 |
-| Shadowing +20 | 200 | Skill | Shadowing +10 |
-| Silent Move +20 | 200 | Skill | Silent Move +10 |
-| Carouse +10 | 200 | Skill | Carouse |
-| Concealment +10 | 200 | Skill | Concealment |
-| Pilot (Skimmer) +10 | 200 | Skill | Pilot (Skimmer) |
-| Sleight of Hand +10 | 200 | Skill | Sleight of Hand |
-| Command | 200 | Skill | — |
-| Intimidate | 200 | Skill | — |
-| Scrutiny | 200 | Skill | — |
+| [Navigate](../skills/navigate-skill.md) (Webway) +20 | 200 | Skill | Navigate (Webway) +10 |
+| [Shadowing](../skills/shadowing-skill.md) +20 | 200 | Skill | Shadowing +10 |
+| [Silent Move](../skills/silent-move-skill.md) +20 | 200 | Skill | Silent Move +10 |
+| [Carouse](../skills/carouse-skill.md) +10 | 200 | Skill | Carouse |
+| [Concealment](../skills/concealment-skill.md) +10 | 200 | Skill | Concealment |
+| [Pilot](../skills/pilot-skill.md) (Skimmer) +10 | 200 | Skill | Pilot (Skimmer) |
+| [Sleight of Hand](../skills/sleight-of-hand-skill.md) +10 | 200 | Skill | Sleight of Hand |
+| [Command](../skills/command-skill.md) | 200 | Skill | — |
+| [Intimidate](../skills/intimidate-skill.md) | 200 | Skill | — |
+| [Scrutiny](../skills/scrutiny-skill.md) | 200 | Skill | — |
 | [Mimic](../talents/mimic.md) | 200 | Talent | — |
 | [Resistance (Psychic Powers)](../talents/resistance.md) | 200 | Talent | — |
 | [Sound Constitution](../talents/sound-constitution.md) | 300 | Talent | — |
@@ -227,18 +227,18 @@ Rank 7, 25,000–29,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Carouse +20 | 200 | Skill | Carouse +10 |
-| Concealment +20 | 200 | Skill | Concealment +10 |
-| Pilot (Skimmer) +20 | 200 | Skill | Pilot (Skimmer) +10 |
-| Sleight of Hand +20 | 200 | Skill | Sleight of Hand +10 |
-| Command +10 | 200 | Skill | Command |
-| Common Lore (Imperium) +10 | 200 | Skill | Common Lore (Imperium) |
-| Intimidate +10 | 200 | Skill | Intimidate |
-| Scrutiny +10 | 200 | Skill | Scrutiny |
-| Tech Use +10 | 200 | Skill | Tech Use |
-| Logic | 200 | Skill | — |
-| Medicae | 200 | Skill | — |
-| Security | 200 | Skill | — |
+| [Carouse](../skills/carouse-skill.md) +20 | 200 | Skill | Carouse +10 |
+| [Concealment](../skills/concealment-skill.md) +20 | 200 | Skill | Concealment +10 |
+| [Pilot](../skills/pilot-skill.md) (Skimmer) +20 | 200 | Skill | Pilot (Skimmer) +10 |
+| [Sleight of Hand](../skills/sleight-of-hand-skill.md) +20 | 200 | Skill | Sleight of Hand +10 |
+| [Command](../skills/command-skill.md) +10 | 200 | Skill | Command |
+| [Common Lore](../skills/common-lore-skill.md) (Imperium) +10 | 200 | Skill | Common Lore (Imperium) |
+| [Intimidate](../skills/intimidate-skill.md) +10 | 200 | Skill | Intimidate |
+| [Scrutiny](../skills/scrutiny-skill.md) +10 | 200 | Skill | Scrutiny |
+| [Tech Use](../skills/tech-use-skill.md) +10 | 200 | Skill | Tech Use |
+| [Logic](../skills/logic-skill.md) | 200 | Skill | — |
+| [Medicae](../skills/medicae-skill.md) | 200 | Skill | — |
+| [Security](../skills/security-skill.md) | 200 | Skill | — |
 | [Rapid Reload](../talents/rapid-reload.md) | 200 | Talent | — |
 | [Talented (Acrobatics)](../talents/talented.md) | 200 | Talent | — |
 | [Crippling Strike](../talents/crippling-strike.md) | 500 | Talent | WS50 |
@@ -253,14 +253,14 @@ Rank 8, 30,000–34,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Command +20 | 200 | Skill | Command +10 |
-| Intimidate +20 | 200 | Skill | Intimidate +10 |
-| Scrutiny +20 | 200 | Skill | Scrutiny +10 |
-| Evaluate +10 | 200 | Skill | Evaluate |
-| Medicae +10 | 200 | Skill | Medicae |
-| Security +10 | 200 | Skill | Security |
-| Search | 200 | Skill | — |
-| Survival | 200 | Skill | — |
+| [Command](../skills/command-skill.md) +20 | 200 | Skill | Command +10 |
+| [Intimidate](../skills/intimidate-skill.md) +20 | 200 | Skill | Intimidate +10 |
+| [Scrutiny](../skills/scrutiny-skill.md) +20 | 200 | Skill | Scrutiny +10 |
+| [Evaluate](../skills/evaluate-skill.md) +10 | 200 | Skill | Evaluate |
+| [Medicae](../skills/medicae-skill.md) +10 | 200 | Skill | Medicae |
+| [Security](../skills/security-skill.md) +10 | 200 | Skill | Security |
+| [Search](../skills/search-skill.md) | 200 | Skill | — |
+| [Survival](../skills/survival-skill.md) | 200 | Skill | — |
 | [Sound Constitution](../talents/sound-constitution.md) | 300 | Talent | — |
 | [Mighty Shot](../talents/mighty-shot.md) | 500 | Talent | — |
 | [Good Reputation (Any) x2](../talents/good-reputation.md) | 500 | Talent | — |

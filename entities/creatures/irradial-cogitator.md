@@ -3,7 +3,7 @@ title: "Irradial Cogitator"
 slug: irradial-cogitator
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [creature, tech-heresy-and-constructs, line-dw]
 sources:
@@ -25,7 +25,7 @@ sources:
 
 **Wounds:** —
 
-**Skills:** Awareness (Per), Ciphers (Chaos), Charm (Fel), Deceive (Fel) +10, Lip Reading (Per), Literacy (Int) +20, Logic (Int) +20, Lore: Forbidden (Adeptus Mechanicus, Archeotech, Daemonology, Psykers, The Warp, Xenos) (Int) +20, Lore: Scholastic (All), Speak Language (High Gothic, Low Gothic, Miscellaneous Blasphemous Tongues, Techna-Lingua), Tech-Use (Int) +20
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Ciphers](../skills/ciphers-skill.md) (Chaos), [Charm](../skills/charm-skill.md) (Fel), [Deceive](../skills/deceive-skill.md) (Fel) +10, [Lip Reading](../skills/lip-reading-skill.md) (Per), [Literacy](../skills/literacy-skill.md) (Int) +20, [Logic](../skills/logic-skill.md) (Int) +20, [Lore: Forbidden](../skills/forbidden-lore-skill.md) (Adeptus Mechanicus, Archeotech, Daemonology, Psykers, The Warp, Xenos) (Int) +20, [Lore: Scholastic](../skills/scholastic-lore-skill.md) (All), [Speak Language](../skills/speak-language-skill.md) (High Gothic, Low Gothic, Miscellaneous Blasphemous Tongues, Techna-Lingua), [Tech-Use](../skills/tech-use-skill.md) (Int) +20
 
 **Talents:** [Combat Master](../talents/combat-master.md), [Feedback Screech](../talents/feedback-screech.md), [Inspire Wrath](../talents/inspire-wrath.md)
 

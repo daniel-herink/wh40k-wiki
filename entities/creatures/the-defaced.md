@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 20
 
-**Skills:** Awareness (Per), Climb (S) +10, Common Lore (War) (Int), Forbidden Lore (Stigmartus) (Int) +10, Intimidate (S), Silent Move (Ag), Speak Language (Low Gothic, Unholy Tongue) (Int), Survival (Int) +10, Swim (S), Tracking (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Climb](../skills/climb-skill.md) (S) +10, [Common Lore](../skills/common-lore-skill.md) (War) (Int), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Stigmartus) (Int) +10, [Intimidate](../skills/intimidate-skill.md) (S), [Silent Move](../skills/silent-move-skill.md) (Ag), [Speak Language](../skills/speak-language-skill.md) (Low Gothic, Unholy Tongue) (Int), [Survival](../skills/survival-skill.md) (Int) +10, [Swim](../skills/swim-skill.md) (S), [Tracking](../skills/tracking-skill.md) (Int)
 
 **Talents:** [Basic Weapon Training](../talents/basic-weapon-training.md) (Las, SP), [Fearless](../talents/fearless.md), [Frenzy](../talents/frenzy.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Primitive), [Hatred](../talents/hatred.md) (any one: Ecclesiarchy, Imperial Guard, Space Marines), [Heavy Weapon Training](../talents/heavy-weapon-training.md) (Las, Melta)
 

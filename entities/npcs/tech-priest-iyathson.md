@@ -33,7 +33,7 @@ sources:
 | Armour | 2 | 1 | 1 | 1 | 1 | 1 |
 | Total defence | 7 | 8 | 8 | 8 | 10 | 8 |
 
-**Skills:** Awareness (Per) +10, Logic (Int) +20, Forbidden Lore (Int) (Adeptus Mechanicus), Tech-Use (Int) +20
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +10, [Logic](../skills/logic-skill.md) (Int) +20, [Forbidden Lore](../skills/forbidden-lore-skill.md) (Int) (Adeptus Mechanicus), [Tech-Use](../skills/tech-use-skill.md) (Int) +20
 
 **Talents:** [Keen Intuition](../talents/keen-intuition.md), [Luminen Shock](../talents/luminen-shock.md), [Mechadendrite Use](../talents/mechadendrite-use.md) (Utility), [Weapon-Tech](../talents/weapon-tech.md)
 
@@ -50,7 +50,7 @@ sources:
 
 ### Special rules
 
-**Expert Aid:** Tech-Priest Iyathson excells at instructing others, and grants a +30 bonus when Assisting on Tech-Use tests.
+**Expert Aid:** Tech-Priest Iyathson excells at instructing others, and grants a +30 bonus when Assisting on [Tech-Use](../skills/tech-use-skill.md) tests.
 
 _Source: DH2 Forgotten Gods, p. 56_
 

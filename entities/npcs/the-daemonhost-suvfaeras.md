@@ -30,7 +30,7 @@ sources:
 
 **Armour:** 7 on all locations, total defence 14
 
-**Skills:** Psyniscience (Per) +30
+**Skills:** [Psyniscience](../skills/psyniscience-skill.md) (Per) +30
 
 **Talents:** [Furious Assault](../talents/furious-assault.md), [Thunder Charge](../talents/thunder-charge.md), [Warp Sense](../talents/warp-sense.md)
 

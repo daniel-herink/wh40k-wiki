@@ -41,7 +41,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Total TB:** 3
 
-**Skills:** Acrobatics (Ag) +10, Awareness (Per), Chem-Use (Int), Command (Fel) +10, Common Lore (Dark Eldar) (Int), Deceive (Fel), Dodge (Ag) +10, Intimidate (S) +20, Pilot (Personal) (Ag), Silent Move (Ag), Sleight of Hand (Ag), Wrangling (Int) +20
+**Skills:** [Acrobatics](../skills/acrobatics-skill.md) (Ag) +10, [Awareness](../skills/awareness-skill.md) (Per), [Chem-Use](../skills/chem-use-skill.md) (Int), [Command](../skills/command-skill.md) (Fel) +10, [Common Lore](../skills/common-lore-skill.md) (Dark Eldar) (Int), [Deceive](../skills/deceive-skill.md) (Fel), [Dodge](../skills/dodge-skill.md) (Ag) +10, [Intimidate](../skills/intimidate-skill.md) (S) +20, [Pilot](../skills/pilot-skill.md) (Personal) (Ag), [Silent Move](../skills/silent-move-skill.md) (Ag), [Sleight of Hand](../skills/sleight-of-hand-skill.md) (Ag), [Wrangling](../skills/wrangling-skill.md) (Int) +20
 
 **Talents:** [Air of Authority](../talents/air-of-authority.md), [Ambidextrous](../talents/ambidextrous.md), [Catfall](../talents/catfall.md), [Combat Master](../talents/combat-master.md), [Dark Soul](../talents/dark-soul.md), [Disturbing Voice](../talents/disturbing-voice.md), [Exotic Weapon Training](../talents/exotic-weapon-training.md) (Splinter Pod), [Hard Target](../talents/hard-target.md), [Heightened Senses](../talents/heightened-senses.md) (Hearing, Sight), [Iron Jaw](../talents/iron-jaw.md), [Jaded](../talents/jaded.md), [Lightning Reflexes](../talents/lightning-reflexes.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Primitive), [Pity the Weak](../talents/pity-the-weak.md), [Sprint](../talents/sprint.md), [Sure Strike](../talents/sure-strike.md), [Takedown](../talents/takedown.md), [Two-Weapon Wielder](../talents/two-weapon-wielder.md) (Ballistic, Melee), [Unarmed Warrior](../talents/unarmed-warrior.md)
 
@@ -56,7 +56,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 #### Special rules
 
-**Dominion Mask:** The wearer of a dominion mask may re-roll failed Intimidate and Wrangling Tests.
+**Dominion Mask:** The wearer of a dominion mask may re-roll failed [Intimidate](../skills/intimidate-skill.md) and [Wrangling](../skills/wrangling-skill.md) Tests.
 
 _Source: RT The Soul Reaver, p. 126_
 
@@ -82,7 +82,7 @@ _Source: RT The Soul Reaver, p. 126_
 
 **Total TB:** 3
 
-**Skills:** Acrobatics (Ag) +10, Athletics (S) +10, Awareness (Per) +10, Dodge (Ag) +10, Forbidden Lore (Xenos) (Int) +20, Operate (Surface [Hover]) (Ag) +10, Parry (WS), Scholastic Lore (Beasts) (Int) +20, Stealth (Ag) +10, Survival (Int) +20
+**Skills:** [Acrobatics](../skills/acrobatics-skill.md) (Ag) +10, [Athletics](../skills/athletics-skill.md) (S) +10, [Awareness](../skills/awareness-skill.md) (Per) +10, [Dodge](../skills/dodge-skill.md) (Ag) +10, [Forbidden Lore](../skills/forbidden-lore-skill.md) (Xenos) (Int) +20, [Operate](../skills/operate-skill.md) (Surface [Hover]) (Ag) +10, [Parry](../skills/parry-skill.md) (WS), [Scholastic Lore](../skills/scholastic-lore-skill.md) (Beasts) (Int) +20, [Stealth](../skills/stealth-skill.md) (Ag) +10, [Survival](../skills/survival-skill.md) (Int) +20
 
 **Talents:** [Ambidextrous](../talents/ambidextrous.md), [Catfall](../talents/catfall.md), [Two-Weapon Wielder](../talents/two-weapon-wielder.md) (Melee)
 
@@ -101,7 +101,7 @@ _Source: RT The Soul Reaver, p. 126_
 
 **Life Among the Beasts:** Dark Eldar Beastmasters are peerless in their craft. Their control of their charges is so complete that they fearlessly walk alongside the vicious monsters under their command. A Dark Eldar Beastmaster never suffers the threat of being attacked by the creatures he controls. In addition, so long as the Beastmaster is alive and present on the battlefield, the beasts under his command act as though they have the Fearless Talent.
 
-**Bestial Frenzy:** The Beastmaster may make a Difficult (–10) Survival Test as a Half Action to drive his beasts into a killing rage. For each Degree of Success the Beastmaster achieves, he may apply the Frenzy and Berserk Charge Talents to one of the beasts under his control. The effects of a successful Survival Test last for a single Combat Round.
+**Bestial Frenzy:** The Beastmaster may make a Difficult (–10) [Survival](../skills/survival-skill.md) Test as a Half Action to drive his beasts into a killing rage. For each Degree of Success the Beastmaster achieves, he may apply the Frenzy and Berserk Charge Talents to one of the beasts under his control. The effects of a successful Survival Test last for a single Combat Round.
 
 _Source: OW Core Rulebook, p. 358_
 

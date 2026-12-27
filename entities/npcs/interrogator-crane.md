@@ -27,7 +27,7 @@ sources:
 
 **Wounds:** 15
 
-**Skills:** Awareness, Charm, Deceive, Dodge
+**Skills:** [Awareness](../skills/awareness-skill.md), [Charm](../skills/charm-skill.md), [Deceive](../skills/deceive-skill.md), [Dodge](../skills/dodge-skill.md)
 
 **Armour:** Carapace Armour (AP 5)
 

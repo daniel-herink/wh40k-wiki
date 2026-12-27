@@ -25,7 +25,7 @@ sources:
 
 **Wounds:** 78
 
-**Skills:** Awareness (Per), Command (Fel) +20, Intimidate (S) +20, Logic (Int) +20, Tactics (Air Combat, Assault Doctrine, Defensive Doctrine) (Int), Speak Language (Necrontyr) (Int), Tech-Use (Int) +20
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Command](../skills/command-skill.md) (Fel) +20, [Intimidate](../skills/intimidate-skill.md) (S) +20, [Logic](../skills/logic-skill.md) (Int) +20, [Tactics](../skills/tactics-skill.md) (Air Combat, Assault Doctrine, Defensive Doctrine) (Int), [Speak Language](../skills/speak-language-skill.md) (Necrontyr) (Int), [Tech-Use](../skills/tech-use-skill.md) (Int) +20
 
 **Talents:** [Battle-Rage](../talents/battle-rage.md), [Blademaster](../talents/blademaster.md), [Combat Master](../talents/combat-master.md), [Combat Sense](../talents/combat-sense.md), [Counter Attack](../talents/counter-attack.md), [Crack Shot](../talents/crack-shot.md), [Crippling Strike](../talents/crippling-strike.md), [Crushing Blow](../talents/crushing-blow.md), Exotic Weapon Proficiency (All Necron Weapons), [Frenzy](../talents/frenzy.md), [Hatred](../talents/hatred.md) (All), [Lightning Attack](../talents/lightning-attack.md), [Sure Strike](../talents/sure-strike.md), [Swift Attack](../talents/swift-attack.md), [Wall of Steel](../talents/wall-of-steel.md)
 

@@ -33,7 +33,7 @@ sources:
 | Armour | — | 1 | 1 | 1 | 1 | 1 |
 | Total defence | 3 | 4 | 4 | 4 | 4 | 4 |
 
-**Skills:** Awareness (Per), Navigate (Int) +10, Survival (Per)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Navigate](../skills/navigate-skill.md) (Int) +10, [Survival](../skills/survival-skill.md) (Per)
 
 **Gear:** Well-worn robes, assorted religious trinkets
 

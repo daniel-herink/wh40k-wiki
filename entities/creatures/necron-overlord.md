@@ -25,7 +25,7 @@ sources:
 
 **Wounds:** 80
 
-**Skills:** Awareness (Per), Charm (Fel) +10, Command (Fel) +20, Deceive (Fel) +10, Intimidate (S) +10, Logic (Int) +20, Speak Language (High Gothic, Low Gothic, Necrontyr) (Int), Tactics (Air Combat, Assault Doctrine, Defensive Doctrine) (Int), Tech-Use (Int) +20
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Charm](../skills/charm-skill.md) (Fel) +10, [Command](../skills/command-skill.md) (Fel) +20, [Deceive](../skills/deceive-skill.md) (Fel) +10, [Intimidate](../skills/intimidate-skill.md) (S) +10, [Logic](../skills/logic-skill.md) (Int) +20, [Speak Language](../skills/speak-language-skill.md) (High Gothic, Low Gothic, Necrontyr) (Int), [Tactics](../skills/tactics-skill.md) (Air Combat, Assault Doctrine, Defensive Doctrine) (Int), [Tech-Use](../skills/tech-use-skill.md) (Int) +20
 
 **Talents:** [Combat Master](../talents/combat-master.md), [Combat Sense](../talents/combat-sense.md), [Counter Attack](../talents/counter-attack.md), [Crack Shot](../talents/crack-shot.md), [Crippling Strike](../talents/crippling-strike.md), [Crushing Blow](../talents/crushing-blow.md), Exotic Weapon Proficiency (All Necron Weapons), [Lightning Attack](../talents/lightning-attack.md), [Sure Strike](../talents/sure-strike.md), [Swift Attack](../talents/swift-attack.md), [Wall of Steel](../talents/wall-of-steel.md)
 

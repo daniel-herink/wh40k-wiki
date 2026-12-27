@@ -29,7 +29,7 @@ sources:
 
 **Total TB:** 10
 
-**Skills:** Awareness (Per), Stealth (Ag) +30
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Stealth](../skills/stealth-skill.md) (Ag) +30
 
 **Talents:** [Crushing Blow](../talents/crushing-blow.md), [Heightened Senses](../talents/heightened-senses.md) +20, [Lightning Reflexes](../talents/lightning-reflexes.md), [Preternatural Speed](../talents/preternatural-speed.md), [Thunder Charge](../talents/thunder-charge.md), [Two Weapon Wielder](../talents/two-weapon-wielder.md)
 

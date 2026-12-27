@@ -25,7 +25,7 @@ sources:
 
 **Wounds:** 3
 
-**Skills:** Awareness (Per), Concealment (Ag +10), Performer (singing) (Fel +20) or Trade (Copyist, Tailor, or Valet) (Int +10)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Concealment](../skills/concealment-skill.md) (Ag +10), [Performer](../skills/performer-skill.md) (singing) (Fel +20) or [Trade](../skills/trade-skill.md) (Copyist, Tailor, or Valet) (Int +10)
 
 **Talents:** [Talented](../talents/talented.md) (Performer or Trade)
 

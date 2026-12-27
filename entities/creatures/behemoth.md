@@ -29,7 +29,7 @@ sources:
 
 **Total TB:** 6
 
-**Skills:** Awareness (Per)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per)
 
 **Talents:** Combat Master or Fearless or Hardy or Iron Jaw
 
@@ -54,7 +54,7 @@ Some worlds support populations of vast, lumbering creatures, capable of rivalli
 
 - Beyond Challenge: The threats of lesser life forms mean almost nothing to this species. They receive all of the Talents listed in the Profile, instead of choosing one.
 - Impossible Grace: The speed and agility of this species is far beyond what could reasonably be expected of such creatures. Increase the creature’s Agility Characteristic by 20.
-- Leviathan: Even the most incredible and ponderously large creature of the land can be dwarfed by the lurking hulks in the aquatic depths of some worlds. Its Size increases to Massive. Increase its Strength and Toughness by 10, and their Wounds by 4d10. Its aquatic nature means that it automatically passes Swim Tests and it move as if its Agility Bonus was 1 higher while in the water (this is in addition to their increased Movement from Size). However, such creatures must pass an Arduous (–40) Strength Test to move on land, and can only take a Half Action each Turn under such circumstances. Some of these species breathe water and suffocate in air, while others have the ability to hold their breath for a number of hours equal to half their Toughness Bonus.
+- Leviathan: Even the most incredible and ponderously large creature of the land can be dwarfed by the lurking hulks in the aquatic depths of some worlds. Its Size increases to Massive. Increase its Strength and Toughness by 10, and their Wounds by 4d10. Its aquatic nature means that it automatically passes [Swim](../skills/swim-skill.md) Tests and it move as if its Agility Bonus was 1 higher while in the water (this is in addition to their increased Movement from Size). However, such creatures must pass an Arduous (–40) Strength Test to move on land, and can only take a Half Action each Turn under such circumstances. Some of these species breathe water and suffocate in air, while others have the ability to hold their breath for a number of hours equal to half their Toughness Bonus.
 - Megapredator: The power and bulk of the creature allow this species to view all others as appropriate prey, an often necessary consideration to meet the needs of its voracious appetite. Increase the creature’s Weapon Skill by up to 20. Its Natural Weapons no longer count as Primitive.
 - Titanborn: The raw, muscular power of this species is unrivalled. It gains Unnatural Strength (x2) and Unnatural Toughness (x2) and its Size increases to Massive.
 - Unstoppable: Trying to impede the passage of one of these creatures is as futile as it is suicidal. The creature gains +30 on any Weapon Skill Tests made to use its trample attack, and can make such an attack at the beginning of a Charge Action (instead of at the end) if it begins its Turn in melee. In such cases, the attack is applied to all enemies engaging it in melee, rolling to hit and Damage separately for each foe. Enemies hit by this attack are not granted the normal Standard Attack for their opponent attempting to leave melee without using the Disengage Action (enemies missed by the attack can make their Standard Attack as normal).

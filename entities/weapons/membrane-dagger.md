@@ -21,6 +21,6 @@ class: ["Melee"]
 
 ## Description
 
-Expertly crafted, each of these knives is so thin that in the right light it can virtually disappear from view. Made for thrusting rather than slashing or cutting, any wound that a membrane dagger opens is difficult to close and takes a lengthy time to heal. A membrane dagger requires Exotic Weapon Training (Membrane Dagger). Those that it wounds have a 10% chance of suffering Blood Loss each turn until they receive First Aid. Medicae Tests to heal Damage from a membrane dagger are made with a –20 penalty.
+Expertly crafted, each of these knives is so thin that in the right light it can virtually disappear from view. Made for thrusting rather than slashing or cutting, any wound that a membrane dagger opens is difficult to close and takes a lengthy time to heal. A membrane dagger requires Exotic Weapon Training (Membrane Dagger). Those that it wounds have a 10% chance of suffering Blood Loss each turn until they receive First Aid. [Medicae](../skills/medicae-skill.md) Tests to heal Damage from a membrane dagger are made with a –20 penalty.
 
 _Source: BC Tome of Excess, p. 39_

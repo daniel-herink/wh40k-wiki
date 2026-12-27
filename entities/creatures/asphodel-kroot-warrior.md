@@ -29,7 +29,7 @@ sources:
 
 **Total TB:** 4
 
-**Skills:** Acrobatics (Ag), Athletics (S), Awareness (Per) +10, Dodge (Ag) +10, Parry (WS), Stealth (Ag) +20, Survival (Per) +10
+**Skills:** [Acrobatics](../skills/acrobatics-skill.md) (Ag), [Athletics](../skills/athletics-skill.md) (S), [Awareness](../skills/awareness-skill.md) (Per) +10, [Dodge](../skills/dodge-skill.md) (Ag) +10, [Parry](../skills/parry-skill.md) (WS), [Stealth](../skills/stealth-skill.md) (Ag) +20, [Survival](../skills/survival-skill.md) (Per) +10
 
 **Talents:** [Counter-Attack](../talents/counter-attack.md), [Furious Assault](../talents/furious-assault.md), [Lightning Reflexes](../talents/lightning-reflexes.md), [Sure Strike](../talents/sure-strike.md)
 
@@ -55,6 +55,6 @@ _Source: BC Tome of Blood, p. 78_
 
 The Traits listed below are unique to Asphodel Kroot: Eaters of the Dead
 
-A Kroot who devours a fresh corpse gains a number of bonus Wounds equal to the unmodified Toughness Bonus that the corpse possessed when it was alive. These bonus Wounds cannot exceed the Kroot’s own Toughness Bonus and remain for a number of hours equal to the Kroot’s Toughness Bonus or until they are lost, whichever comes first. Damage from any successful attack is applied to these bonus Wounds first before application to the Kroot’s normal Wounds. A Kroot can only receive bonus Wounds from one consumed corpse at a time. Asphodel Fieldcraft These Kroot gain a +10 bonus to Stealth Tests, and may make them as a Free Action even when being observed. They also treat forests, jungles, and similar environments as open terrain.
+A Kroot who devours a fresh corpse gains a number of bonus Wounds equal to the unmodified Toughness Bonus that the corpse possessed when it was alive. These bonus Wounds cannot exceed the Kroot’s own Toughness Bonus and remain for a number of hours equal to the Kroot’s Toughness Bonus or until they are lost, whichever comes first. Damage from any successful attack is applied to these bonus Wounds first before application to the Kroot’s normal Wounds. A Kroot can only receive bonus Wounds from one consumed corpse at a time. Asphodel Fieldcraft These Kroot gain a +10 bonus to [Stealth](../skills/stealth-skill.md) Tests, and may make them as a Free Action even when being observed. They also treat forests, jungles, and similar environments as open terrain.
 
 _Source: BC Tome of Blood, p. 78–79_

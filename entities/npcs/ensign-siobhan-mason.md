@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 3
 
-**Skills:** Common Lore (Imperial Navy, Tech, War), Linguistics (Imperial Codes, Low Gothic) (Int), Navigate (Surface, Stellar) (Int), Operate (Aeronautica, Void) (Ag), Scholastic Lore (Tactica Imperialis) (Int), Trade (Technomat) (Int)
+**Skills:** [Common Lore](../skills/common-lore-skill.md) (Imperial Navy, Tech, War), [Linguistics](../skills/linguistics-skill.md) (Imperial Codes, Low Gothic) (Int), [Navigate](../skills/navigate-skill.md) (Surface, Stellar) (Int), [Operate](../skills/operate-skill.md) (Aeronautica, Void) (Ag), [Scholastic Lore](../skills/scholastic-lore-skill.md) (Tactica Imperialis) (Int), [Trade](../skills/trade-skill.md) (Technomat) (Int)
 
 **Talents:** [Rapid Reaction](../talents/rapid-reaction.md)
 

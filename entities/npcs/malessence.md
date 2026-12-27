@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 25
 
-**Skills:** Awareness (Per) +10, Concealment (Ag) +10, Deceive (Fel) +20, Dodge (Ag) +10, Forbidden Lore (Daemonology, Warp) (Int) +10, Psyniscience (WP) +10, Secret Tongue (Horned Darkness) (Int) +10, Scrutiny (per) +10, Silent Move (Ag) +10, Speak Language (all) (Int), Trade (Valet, Scribe) (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +10, [Concealment](../skills/concealment-skill.md) (Ag) +10, [Deceive](../skills/deceive-skill.md) (Fel) +20, [Dodge](../skills/dodge-skill.md) (Ag) +10, [Forbidden Lore](../skills/forbidden-lore-skill.md) (Daemonology, Warp) (Int) +10, [Psyniscience](../skills/psyniscience-skill.md) (WP) +10, [Secret Tongue](../skills/secret-tongue-skill.md) (Horned Darkness) (Int) +10, [Scrutiny](../skills/scrutiny-skill.md) (per) +10, [Silent Move](../skills/silent-move-skill.md) (Ag) +10, [Speak Language](../skills/speak-language-skill.md) (all) (Int), [Trade](../skills/trade-skill.md) (Valet, Scribe) (Int)
 
 **Talents:** [Hard Target](../talents/hard-target.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Primitive), [Swift Attack](../talents/swift-attack.md)
 

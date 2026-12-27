@@ -33,7 +33,7 @@ sources:
 | Armour | — | 4 | 4 | 4 | 4 | 4 |
 | Total defence | 6 | 10 | 10 | 10 | 10 | 10 |
 
-**Skills:** Awareness (Per), Logic (Int) +10, Medicae (Int) +20, Forbidden Lore (Adeptus Mechanicus, Daemonology) (Int) +20, Tech-Use (Int) +20
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Logic](../skills/logic-skill.md) (Int) +10, [Medicae](../skills/medicae-skill.md) (Int) +20, [Forbidden Lore](../skills/forbidden-lore-skill.md) (Adeptus Mechanicus, Daemonology) (Int) +20, [Tech-Use](../skills/tech-use-skill.md) (Int) +20
 
 **Talents:** [Die Hard](../talents/die-hard.md), [Luminen Shock](../talents/luminen-shock.md), [Technical Knock](../talents/technical-knock.md), [True Grit](../talents/true-grit.md)
 
@@ -50,7 +50,7 @@ sources:
 
 ### Special rules
 
-**Heretek Extremis:** When attacking a character with extensive cybernetic parts (such as a servitor or Tech-Priest) or making a Called Shot to a bionic limb, Somnius Halbrel makes a Tech-Use (WS or BS) test in place of the standard Weapon Skill or Ballistic Skill test.
+**Heretek Extremis:** When attacking a character with extensive cybernetic parts (such as a servitor or Tech-Priest) or making a Called Shot to a bionic limb, Somnius Halbrel makes a [Tech-Use](../skills/tech-use-skill.md) (WS or BS) test in place of the standard Weapon Skill or Ballistic Skill test.
 
 _Source: DH2 Core Rulebook, p. 438_
 

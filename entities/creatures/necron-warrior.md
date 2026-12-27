@@ -47,7 +47,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Total TB:** 6
 
-**Skills:** Intimidate (S) +10, Logic (Int) +20, Tech-Use (Int) +20
+**Skills:** [Intimidate](../skills/intimidate-skill.md) (S) +10, [Logic](../skills/logic-skill.md) (Int) +20, [Tech-Use](../skills/tech-use-skill.md) (Int) +20
 
 **Talents:** [Crack Shot](../talents/crack-shot.md)
 
@@ -86,7 +86,7 @@ _Source: RT Shedding Light, p. 19–20_
 
 **Wounds:** 20
 
-**Skills:** Logic (Int) +20, Tech-Use (Int) +20
+**Skills:** [Logic](../skills/logic-skill.md) (Int) +20, [Tech-Use](../skills/tech-use-skill.md) (Int) +20
 
 **Talents:** [Crack Shot](../talents/crack-shot.md), Exotic Weapon Proficiency (Gauss)
 
@@ -131,7 +131,7 @@ _Source: DW The Outer Reach, p. 129_
 
 **Total TB:** 8
 
-**Skills:** Intimidate (S)+10, Logic (Int)+20, Tech-Use (Int)+20
+**Skills:** [Intimidate](../skills/intimidate-skill.md) (S)+10, [Logic](../skills/logic-skill.md) (Int)+20, [Tech-Use](../skills/tech-use-skill.md) (Int)+20
 
 **Talents:** [Crack Shot](../talents/crack-shot.md)
 
@@ -168,7 +168,7 @@ _Source: BC Core Rulebook, p. 370–371_
 
 **Total TB:** 8
 
-**Skills:** Intimidate (S)+10, Logic (Int)+20, Tech-Use (Int)+20
+**Skills:** [Intimidate](../skills/intimidate-skill.md) (S)+10, [Logic](../skills/logic-skill.md) (Int)+20, [Tech-Use](../skills/tech-use-skill.md) (Int)+20
 
 **Talents:** [Crack Shot](../talents/crack-shot.md)
 

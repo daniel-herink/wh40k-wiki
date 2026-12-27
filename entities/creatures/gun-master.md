@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 16
 
-**Skills:** Awareness (Per), Dodge (Ag), Tech-Use (Int), Speak Language (Low Gothic) (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Dodge](../skills/dodge-skill.md) (Ag), [Tech-Use](../skills/tech-use-skill.md) (Int), [Speak Language](../skills/speak-language-skill.md) (Low Gothic) (Int)
 
 **Talents:** [Arms Master](../talents/arms-master.md), [Basic Weapon Training](../talents/basic-weapon-training.md) (SP), [Bulging Biceps](../talents/bulging-biceps.md), [Heavy Weapon Training](../talents/heavy-weapon-training.md) (SP), [Iron Jaw](../talents/iron-jaw.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Primitive), [Pistol Training](../talents/pistol-training.md) (SP)
 

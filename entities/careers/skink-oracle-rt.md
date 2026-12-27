@@ -3,7 +3,7 @@ title: "Skink Oracle (RT)"
 slug: skink-oracle-rt
 type: career
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt]
 tags: [career, career-path, line-rt, fan-made]
 authority: fan
@@ -37,7 +37,7 @@ _Source: RT The Fringe is Yours, p. 27_
 
 ## Starting package
 
-**Starting Skills:** Forbidden Lore (Psykers), Invocation, Psyniscience, Scholastic Lore (Astromancy), Speak Language (Old Slann, Low Gothic)
+**Starting Skills:** [Forbidden Lore](../skills/forbidden-lore-skill.md) (Psykers), [Invocation](../skills/invocation-skill.md), [Psyniscience](../skills/psyniscience-skill.md), [Scholastic Lore](../skills/scholastic-lore-skill.md) (Astromancy), [Speak Language](../skills/speak-language-skill.md) (Old Slann, Low Gothic)
 
 **Starting Talents:** Pistol Weapon Training (Primitive), Melee Weapon Training (Primitive), Enemy (Necrons), Psy Rating (2)
 
@@ -69,14 +69,14 @@ Rank 1, 5,000–6,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Awareness | 100 | Skill | — |
-| Common Lore (Your Sector Here) | 100 | Skill | — |
-| Dodge | 100 | Skill | — |
-| Forbidden Lore (Warp) | 100 | Skill | — |
-| Literacy | 100 | Skill | — |
-| Scholastic Lore (Occult) | 100 | Skill | — |
-| Survival | 100 | Skill | — |
-| Wrangling | 100 | Skill | — |
+| [Awareness](../skills/awareness-skill.md) | 100 | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) (Your Sector Here) | 100 | Skill | — |
+| [Dodge](../skills/dodge-skill.md) | 100 | Skill | — |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Warp) | 100 | Skill | — |
+| [Literacy](../skills/literacy-skill.md) | 100 | Skill | — |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Occult) | 100 | Skill | — |
+| [Survival](../skills/survival-skill.md) | 100 | Skill | — |
+| [Wrangling](../skills/wrangling-skill.md) | 100 | Skill | — |
 | [Heightened Senses (Sight)](../talents/heightened-senses.md) | 200 | Talent | — |
 | [Psychic Technique](../talents/psychic-technique.md) | 300 | Talent | — |
 | [Resistance (Heat)](../talents/resistance.md) | 300 | Talent | — |
@@ -89,15 +89,15 @@ Rank 2, 7,000–9,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Awareness +10 | 200 | Skill | Awareness |
-| Common Lore (Your Sector Here) +10 | 200 | Skill | Common Lore (Your Sector Here) |
-| Dodge +10 | 200 | Skill | Dodge |
-| Forbidden Lore (Psykers) +10 | 200 | Skill | Forbidden Lore (Psykers) |
-| Forbidden Lore (Xenos) +10 | 200 | Skill | Forbidden Lore (Xenos) |
-| Invocation +10 | 200 | Skill | Invocation |
-| Psyniscience +10 | 200 | Skill | Psyniscience |
-| Scholastic Lore ( Astromancy ) +10 | 200 | Skill | Scholastic Lore (Astromancy) |
-| Scrutiny | 200 | Skill | — |
+| [Awareness](../skills/awareness-skill.md) +10 | 200 | Skill | Awareness |
+| [Common Lore](../skills/common-lore-skill.md) (Your Sector Here) +10 | 200 | Skill | Common Lore (Your Sector Here) |
+| [Dodge](../skills/dodge-skill.md) +10 | 200 | Skill | Dodge |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Psykers) +10 | 200 | Skill | Forbidden Lore (Psykers) |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Xenos) +10 | 200 | Skill | Forbidden Lore (Xenos) |
+| [Invocation](../skills/invocation-skill.md) +10 | 200 | Skill | Invocation |
+| [Psyniscience](../skills/psyniscience-skill.md) +10 | 200 | Skill | Psyniscience |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) ( Astromancy ) +10 | 200 | Skill | Scholastic Lore (Astromancy) |
+| [Scrutiny](../skills/scrutiny-skill.md) | 200 | Skill | — |
 | Combat Sense | 200 | Skill | — |
 | Psychic Technique (x2) | 300 | Skill | — |
 | Dark Soul | 200 | Skill | — |
@@ -115,18 +115,18 @@ Rank 3, 10,000–12,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Awareness +20 | 200 | Skill | Awareness +20 |
-| Forbidden Lore (Psykers) +20 | 200 | Skill | Forbidden Lore (Psykers) +10 |
-| Invocation +20 | 200 | Skill | Invocation +10 |
-| Psyniscience +20 | 200 | Skill | Psyniscience +10 |
-| Scholastic Lore ( Astromancy ) +20 | 200 | Skill | Scholastic Lore (Astromancy ) +10 |
-| Forbidden Lore (Warp) +10 | 200 | Skill | Forbidden Lore (Warp) |
-| Scholastic Lore (Occult) +10 | 200 | Skill | Scholastic Lore (Occult) |
-| Scrutiny +10 | 200 | Skill | Scrutiny |
-| Wrangling +10 | 200 | Skill | Wrangling |
-| Common Lore (War) | 200 | Skill | — |
-| Concealment | 200 | Skill | — |
-| Tracking | 200 | Skill | — |
+| [Awareness](../skills/awareness-skill.md) +20 | 200 | Skill | Awareness +20 |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Psykers) +20 | 200 | Skill | Forbidden Lore (Psykers) +10 |
+| [Invocation](../skills/invocation-skill.md) +20 | 200 | Skill | Invocation +10 |
+| [Psyniscience](../skills/psyniscience-skill.md) +20 | 200 | Skill | Psyniscience +10 |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) ( Astromancy ) +20 | 200 | Skill | Scholastic Lore (Astromancy ) +10 |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Warp) +10 | 200 | Skill | Forbidden Lore (Warp) |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Occult) +10 | 200 | Skill | Scholastic Lore (Occult) |
+| [Scrutiny](../skills/scrutiny-skill.md) +10 | 200 | Skill | Scrutiny |
+| [Wrangling](../skills/wrangling-skill.md) +10 | 200 | Skill | Wrangling |
+| [Common Lore](../skills/common-lore-skill.md) (War) | 200 | Skill | — |
+| [Concealment](../skills/concealment-skill.md) | 200 | Skill | — |
+| [Tracking](../skills/tracking-skill.md) | 200 | Skill | — |
 | [Leap Up](../talents/leap-up.md) | 200 | Talent | — |
 | [Mimic](../talents/mimic.md) | 200 | Talent | — |
 | [Resistance (Poison)](../talents/resistance.md) | 200 | Talent | — |
@@ -142,16 +142,16 @@ Rank 4, 13,000–16,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Dodge +20 | 200 | Skill | Dodge +20 |
-| Forbidden Lore (Xenos) +20 | 200 | Skill | Forbidden Lore (Xenos) +10 |
-| Wrangling +20 | 200 | Skill | Wrangling +10 |
-| Concealment +10 | 200 | Skill | Concealment |
-| Tracking +10 | 200 | Skill | Tracking |
-| Barter | 200 | Skill | — |
-| Blather | 200 | Skill | — |
-| Common Lore (Imperium) | 200 | Skill | — |
-| Navigate (Surface) | 200 | Skill | — |
-| Silent Move | 200 | Skill | — |
+| [Dodge](../skills/dodge-skill.md) +20 | 200 | Skill | Dodge +20 |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Xenos) +20 | 200 | Skill | Forbidden Lore (Xenos) +10 |
+| [Wrangling](../skills/wrangling-skill.md) +20 | 200 | Skill | Wrangling +10 |
+| [Concealment](../skills/concealment-skill.md) +10 | 200 | Skill | Concealment |
+| [Tracking](../skills/tracking-skill.md) +10 | 200 | Skill | Tracking |
+| [Barter](../skills/barter-skill.md) | 200 | Skill | — |
+| [Blather](../skills/blather-skill.md) | 200 | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) (Imperium) | 200 | Skill | — |
+| [Navigate](../skills/navigate-skill.md) (Surface) | 200 | Skill | — |
+| [Silent Move](../skills/silent-move-skill.md) | 200 | Skill | — |
 | [Armour of Contempt](../talents/armour-of-contempt.md) | 200 | Talent | WP 40 |
 | [Paranoia](../talents/paranoia.md) | 200 | Talent | — |
 | [Hatred (Necrons)](../talents/hatred.md) | 200 | Talent | — |
@@ -170,19 +170,19 @@ Rank 5, 17,000–20,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Concealment +20 | 200 | Skill | Concealment +10 |
-| Tracking +20 | 200 | Skill | Tracking +10 |
-| Forbidden Lore (Warp) +20 | 200 | Skill | Forbidden Lore (Warp) +10 |
-| Scrutiny +20 | 200 | Skill | Scrutiny +10 |
-| Barter +10 | 200 | Skill | Barter +10 |
-| Navigate (Surface) +10 | 200 | Skill | Navigate (Surface) |
-| Silent Move +10 | 200 | Skill | Silent Move |
-| Survival +10 | 200 | Skill | Survival |
-| Literacy | 200 | Skill | — |
-| Charm | 200 | Skill | — |
-| Logic | 200 | Skill | — |
-| Scholastic Lore (Beasts) | 200 | Skill | — |
-| Scholastic Lore (Legends) | 200 | Skill | — |
+| [Concealment](../skills/concealment-skill.md) +20 | 200 | Skill | Concealment +10 |
+| [Tracking](../skills/tracking-skill.md) +20 | 200 | Skill | Tracking +10 |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Warp) +20 | 200 | Skill | Forbidden Lore (Warp) +10 |
+| [Scrutiny](../skills/scrutiny-skill.md) +20 | 200 | Skill | Scrutiny +10 |
+| [Barter](../skills/barter-skill.md) +10 | 200 | Skill | Barter +10 |
+| [Navigate](../skills/navigate-skill.md) (Surface) +10 | 200 | Skill | Navigate (Surface) |
+| [Silent Move](../skills/silent-move-skill.md) +10 | 200 | Skill | Silent Move |
+| [Survival](../skills/survival-skill.md) +10 | 200 | Skill | Survival |
+| [Literacy](../skills/literacy-skill.md) | 200 | Skill | — |
+| [Charm](../skills/charm-skill.md) | 200 | Skill | — |
+| [Logic](../skills/logic-skill.md) | 200 | Skill | — |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Beasts) | 200 | Skill | — |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Legends) | 200 | Skill | — |
 | [Rapid Reload](../talents/rapid-reload.md) | 200 | Talent | — |
 | [Talented (Choose One)](../talents/talented.md) | 200 | Talent | — |
 | [Psychic Technique](../talents/psychic-technique.md) | 400 | Talent | — |
@@ -197,16 +197,16 @@ Rank 6, 21,000–24,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Barter +20 | 200 | Skill | Barter +10 |
-| Navigate (Surface) +20 | 200 | Skill | Navigate (Surface) +10 |
-| Survival +20 | 200 | Skill | Survival +10 |
-| Charm +10 | 200 | Skill | Charm |
-| Logic +10 | 200 | Skill | Logic |
-| Scholastic Lore (Beasts) +10 | 200 | Skill | Scholastic Lore (Beasts) |
-| Scholastic Lore (Legends) +10 | 200 | Skill | Scholastic Lore |
-| Evaluate | 200 | Skill | (Legends) |
-| Intimidate | 200 | Skill | — |
-| Shadowing | 200 | Skill | — |
+| [Barter](../skills/barter-skill.md) +20 | 200 | Skill | Barter +10 |
+| [Navigate](../skills/navigate-skill.md) (Surface) +20 | 200 | Skill | Navigate (Surface) +10 |
+| [Survival](../skills/survival-skill.md) +20 | 200 | Skill | Survival +10 |
+| [Charm](../skills/charm-skill.md) +10 | 200 | Skill | Charm |
+| [Logic](../skills/logic-skill.md) +10 | 200 | Skill | Logic |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Beasts) +10 | 200 | Skill | Scholastic Lore (Beasts) |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Legends) +10 | 200 | Skill | Scholastic Lore |
+| [Evaluate](../skills/evaluate-skill.md) | 200 | Skill | (Legends) |
+| [Intimidate](../skills/intimidate-skill.md) | 200 | Skill | — |
+| [Shadowing](../skills/shadowing-skill.md) | 200 | Skill | — |
 | [Ambidextrous](../talents/ambidextrous.md) | 200 | Talent | Ag 30 |
 | [Heightened Senses (Smell)](../talents/heightened-senses.md) | 200 | Talent | — |
 | [Jaded](../talents/jaded.md) | 200 | Talent | WP 30 |
@@ -224,14 +224,14 @@ Rank 7, 25,000–29,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Charm +20 | 200 | Skill | Charm +10 |
-| Logic +20 | 200 | Skill | Logic +10 |
-| Blather +10 | 200 | Skill | Blather |
-| Evaluate +10 | 200 | Skill | Evaluate |
-| Intimidate +10 | 200 | Skill | Intimidate |
-| Shadowing +10 | 200 | Skill | Shadowing |
-| Command | 200 | Skill | — |
-| Deceive | 200 | Skill | — |
+| [Charm](../skills/charm-skill.md) +20 | 200 | Skill | Charm +10 |
+| [Logic](../skills/logic-skill.md) +20 | 200 | Skill | Logic +10 |
+| [Blather](../skills/blather-skill.md) +10 | 200 | Skill | Blather |
+| [Evaluate](../skills/evaluate-skill.md) +10 | 200 | Skill | Evaluate |
+| [Intimidate](../skills/intimidate-skill.md) +10 | 200 | Skill | Intimidate |
+| [Shadowing](../skills/shadowing-skill.md) +10 | 200 | Skill | Shadowing |
+| [Command](../skills/command-skill.md) | 200 | Skill | — |
+| [Deceive](../skills/deceive-skill.md) | 200 | Skill | — |
 | [Quick Draw](../talents/quick-draw.md) | 200 | Talent | — |
 | [Rapid Reaction](../talents/rapid-reaction.md) | 200 | Talent | — |
 | [Talented (Choose One)](../talents/talented.md) | 200 | Talent | — |
@@ -248,14 +248,14 @@ Rank 8, 30,000–34,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Blather +20 | 200 | Skill | — |
-| Scholastic Lore (Legends) +20 | 200 | Skill | Scholastic Lore (Legends) +10 |
-| Silent Move +20 | 200 | Skill | Silent Move +10 |
-| Evaluate +20 | 200 | Skill | Evaluate +10 |
-| Shadowing +20 | 200 | Skill | Shadowing +10 |
-| Command+10 | 200 | Skill | Command |
-| Deceive +10 | 200 | Skill | Deceive |
-| Tech Use | 200 | Skill | — |
+| [Blather](../skills/blather-skill.md) +20 | 200 | Skill | — |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Legends) +20 | 200 | Skill | Scholastic Lore (Legends) +10 |
+| [Silent Move](../skills/silent-move-skill.md) +20 | 200 | Skill | Silent Move +10 |
+| [Evaluate](../skills/evaluate-skill.md) +20 | 200 | Skill | Evaluate +10 |
+| [Shadowing](../skills/shadowing-skill.md) +20 | 200 | Skill | Shadowing +10 |
+| [Command](../skills/command-skill.md)+10 | 200 | Skill | Command |
+| [Deceive](../skills/deceive-skill.md) +10 | 200 | Skill | Deceive |
+| [Tech Use](../skills/tech-use-skill.md) | 200 | Skill | — |
 | [Psychic Technique (x2)](../talents/psychic-technique.md) | 500 | Talent | — |
 | [Duty Unto Death](../talents/duty-unto-death.md) | 500 | Talent | WP 45 |
 | [Fearless](../talents/fearless.md) | 500 | Talent | — |

@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 30
 
-**Skills:** Awareness (Per), Common Lore (Imperium, Tech) (Int), Speak Language (Low Gothic) (Int), Trade (any one) (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Common Lore](../skills/common-lore-skill.md) (Imperium, Tech) (Int), [Speak Language](../skills/speak-language-skill.md) (Low Gothic) (Int), [Trade](../skills/trade-skill.md) (any one) (Int)
 
 **Talents:** [Pistol Training](../talents/pistol-training.md) (Las, SP), [Resistance](../talents/resistance.md) (Psychic)
 

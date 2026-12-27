@@ -3,7 +3,7 @@ title: "Mechadendrite Use"
 slug: mechadendrite-use
 type: talent
 created: 2026-12-22
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [talent, talent-group, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -48,7 +48,7 @@ _Source: DH1 Core Rulebook, p. 119_
 
 ### Dark Heresy (1st ed.) – Daemon Hunter: Mechadendrite Use (Techsorcist)
 
-The Techsorcist has chosen to alter one of his mechadendrites to assist in his duties. This mechadendrite has special electronic wards put in place to resist the effects of corruption from Chaos-infested machine spirits. It also houses a small memory unit for storing proscribed documents and is set to automatically wipe itself upon removal of the mechadendrite or the death of the Techsorcist. When using a mechadendrite the Techsorcist gains a +10 to Forbidden Lore (Tech-Heresy) rolls, and a +10 to all Tech-Use Tests when interfacing with a corrupted machine spirit.
+The Techsorcist has chosen to alter one of his mechadendrites to assist in his duties. This mechadendrite has special electronic wards put in place to resist the effects of corruption from Chaos-infested machine spirits. It also houses a small memory unit for storing proscribed documents and is set to automatically wipe itself upon removal of the mechadendrite or the death of the Techsorcist. When using a mechadendrite the Techsorcist gains a +10 to Forbidden Lore (Tech-Heresy) rolls, and a +10 to all [Tech-Use](../skills/tech-use-skill.md) Tests when interfacing with a corrupted machine spirit.
 
 _Source: DH1 Daemon Hunter, p. 60_
 

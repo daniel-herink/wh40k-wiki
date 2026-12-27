@@ -27,7 +27,7 @@ sources:
 
 **Wounds:** 12
 
-**Skills:** Awareness (Per), Carouse (T), Common Lore (Imperium) (Int), Common Lore (Sinophia) (Int), Deceive (Fel), Intimidate (S), Speak Language (Low Gothic) (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Carouse](../skills/carouse-skill.md) (T), [Common Lore](../skills/common-lore-skill.md) (Imperium) (Int), [Common Lore](../skills/common-lore-skill.md) (Sinophia) (Int), [Deceive](../skills/deceive-skill.md) (Fel), [Intimidate](../skills/intimidate-skill.md) (S), [Speak Language](../skills/speak-language-skill.md) (Low Gothic) (Int)
 
 **Talents:** [Melee Weapon Training](../talents/melee-weapon-training.md) (Primitive), [Pistol Training](../talents/pistol-training.md) (Las, SP), [Basic Weapon Training](../talents/basic-weapon-training.md) (Las, SP)
 
@@ -43,7 +43,7 @@ The Enforcers sworn to the Judiciary’s court have become the agents of the nob
 
 **Characteristics:** As Killer, except +5 to Ballistic Skill, Weapon Skill, and Intelligence.
 
-**Skills:** As Killer, plus Athletics (S), Common Knowledge (Sinophia) (Int) +10, Interrogation (WP).
+**Skills:** As Killer, plus [Athletics](../skills/athletics-skill.md) (S), [Common Knowledge](../skills/common-lore-skill.md) (Sinophia) (Int) +10, [Interrogation](../skills/interrogation-skill.md) (WP).
 
 **Talents:** As Killer.
 
@@ -61,7 +61,7 @@ Family members of Sinophia’s nobility rarely deal directly with outsiders exce
 
 **Characteristics:** As Killer, except +10 Agility, +10 Intelligence, and +10 Fellowship.
 
-**Skills:** As Killer, plus Barter (Fel) +10, Charm (Fel) +10, Command (Fel), Deceive (Fel) +20, Evaluate (Int) +10, Logic (Int), Literacy (Int), Security (Ag), Speak Language (High Gothic) (Int), and Scrutiny (Per) +10.
+**Skills:** As Killer, plus [Barter](../skills/barter-skill.md) (Fel) +10, [Charm](../skills/charm-skill.md) (Fel) +10, [Command](../skills/command-skill.md) (Fel), [Deceive](../skills/deceive-skill.md) (Fel) +20, [Evaluate](../skills/evaluate-skill.md) (Int) +10, [Logic](../skills/logic-skill.md) (Int), [Literacy](../skills/literacy-skill.md) (Int), [Security](../skills/security-skill.md) (Ag), [Speak Language](../skills/speak-language-skill.md) (High Gothic) (Int), and [Scrutiny](../skills/scrutiny-skill.md) (Per) +10.
 
 **Talents:** As Killer, plus Quick Draw.
 
@@ -77,7 +77,7 @@ The Undertow is omnipresent in Sinophia Magna’s lower districts. The so-called
 
 **Characteristics:** As Killer.
 
-**Skills:** As Killer, plus Athletics (S), and Deceive (Fel) +10.
+**Skills:** As Killer, plus [Athletics](../skills/athletics-skill.md) (S), and [Deceive](../skills/deceive-skill.md) (Fel) +10.
 
 **Talents:** As Killer, plus Basic Weapons Training (Flamer).
 

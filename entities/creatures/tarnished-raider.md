@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 13
 
-**Skills:** Awareness (Per), Carouse (T), Common Lore (Tech) (Int), Dodge (Ag), Drive (Ground Vehicle) (Ag) +10, Gamble (Int), Intimidate (S), Search (Per), Survival (Int) +10, Speak Language (Low Gothic) (Int), Tech-use (Int) +10
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Carouse](../skills/carouse-skill.md) (T), [Common Lore](../skills/common-lore-skill.md) (Tech) (Int), [Dodge](../skills/dodge-skill.md) (Ag), [Drive](../skills/drive-skill.md) (Ground Vehicle) (Ag) +10, [Gamble](../skills/gamble-skill.md) (Int), [Intimidate](../skills/intimidate-skill.md) (S), [Search](../skills/search-skill.md) (Per), [Survival](../skills/survival-skill.md) (Int) +10, [Speak Language](../skills/speak-language-skill.md) (Low Gothic) (Int), [Tech-use](../skills/tech-use-skill.md) (Int) +10
 
 **Talents:** [Hardy](../talents/hardy.md), [Resistance](../talents/resistance.md) (Radiation), [Sprint](../talents/sprint.md), [Unshakeable Faith](../talents/unshakeable-faith.md)
 

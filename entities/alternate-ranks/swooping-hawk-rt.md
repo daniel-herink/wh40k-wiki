@@ -3,7 +3,7 @@ title: "Swooping Hawk (RT)"
 slug: swooping-hawk-rt
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt]
 tags: [alternate-rank, line-rt, fan-made]
 authority: fan
@@ -23,7 +23,7 @@ TALENTS AND GEAR (THESE TALENTS ARE REPRINTED FROM ONLY WAR HOTE)
 
 LAS WEAPON EXPERTISE (TALENT)
 
-Prerequisite: Swooping Hawk Alternate Career When firing any Las weapon, he imposes a -5 penalty on Dodge tests for every degree of success (Max -30)
+Prerequisite: Swooping Hawk Alternate Career When firing any Las weapon, he imposes a -5 penalty on [Dodge](../skills/dodge-skill.md) tests for every degree of success (Max -30)
 
 ## Requirements
 
@@ -41,15 +41,15 @@ Talents and traits introduced here: [Las Weapon Mastery](../talents/las-weapon-m
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Navigate (Surface) | 200 | Skill | — |
-| Navigate (Surface) +10 | 200 | Skill | Navigate (Surface) |
-| Navigate (Surface) +20 | 200 | Skill | Navigate (Surface) +10 |
-| Search | 200 | Skill | — |
-| Search +10 | 200 | Skill | Search |
-| Search +20 | 200 | Skill | Search +10 |
-| Climb | 200 | Skill | — |
-| Climb +10 | 200 | Skill | Climb |
-| Silent Move | 200 | Skill | — |
+| [Navigate](../skills/navigate-skill.md) (Surface) | 200 | Skill | — |
+| [Navigate](../skills/navigate-skill.md) (Surface) +10 | 200 | Skill | Navigate (Surface) |
+| [Navigate](../skills/navigate-skill.md) (Surface) +20 | 200 | Skill | Navigate (Surface) +10 |
+| [Search](../skills/search-skill.md) | 200 | Skill | — |
+| [Search](../skills/search-skill.md) +10 | 200 | Skill | Search |
+| [Search](../skills/search-skill.md) +20 | 200 | Skill | Search +10 |
+| [Climb](../skills/climb-skill.md) | 200 | Skill | — |
+| [Climb](../skills/climb-skill.md) +10 | 200 | Skill | Climb |
+| [Silent Move](../skills/silent-move-skill.md) | 200 | Skill | — |
 | [Crack Shot](../talents/crack-shot.md) | 500 | Talent | BS 40 |
 | [Hard Target](../talents/hard-target.md) | 500 | Talent | Ag 40 |
 | [Hip Shooting](../talents/hip-shooting.md) | 500 | Talent | Bs 40, Ag 40 |

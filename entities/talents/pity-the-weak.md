@@ -3,7 +3,7 @@ title: "Pity the Weak"
 slug: pity-the-weak
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-26
 lines: [rt, bc]
 tags: [talent, line-rt, line-bc]
 sources:
@@ -24,13 +24,13 @@ sources:
 
 ## Rules text
 
-Despised are the weak, for they cannot stand alone against the mighty. The character has nothing but contempt for those less powerful than himself and gains a +10 on Command, Commerce, Deception, and Intimidation Skill Tests when opposed by someone with either a Strength or Willpower Characteristic lower than his own, or whose Profit Factor or apparent social status is beneath his own. Unfortunately, the character also has trouble hiding his contempt for such people, and suffers a –10 to Charm Skill Tests when dealing with these individuals.
+Despised are the weak, for they cannot stand alone against the mighty. The character has nothing but contempt for those less powerful than himself and gains a +10 on Command, Commerce, Deception, and [Intimidation](../skills/intimidate-skill.md) Skill Tests when opposed by someone with either a Strength or Willpower Characteristic lower than his own, or whose Profit Factor or apparent social status is beneath his own. Unfortunately, the character also has trouble hiding his contempt for such people, and suffers a –10 to [Charm](../skills/charm-skill.md) Skill Tests when dealing with these individuals.
 
 _Source: RT The Soul Reaver, p. 102_
 
 ### Black Crusade – Core Rulebook
 
-Despised are the weak for they cannot stand alone against the power of the gods. The character has nothing but contempt for those less powerful than himself and gains a +10 on Command, Commerce, Deception, and Intimidation Skill Tests when opposed by someone with either a Strength or Willpower Characteristic lower than themselves. Unfortunately, the character also has trouble hiding his contempt from such people and suffers a –10 to Charm Skill Tests when dealing the same people.
+Despised are the weak for they cannot stand alone against the power of the gods. The character has nothing but contempt for those less powerful than himself and gains a +10 on Command, Commerce, Deception, and [Intimidation](../skills/intimidate-skill.md) Skill Tests when opposed by someone with either a Strength or Willpower Characteristic lower than themselves. Unfortunately, the character also has trouble hiding his contempt from such people and suffers a –10 to [Charm](../skills/charm-skill.md) Skill Tests when dealing the same people.
 
 _Source: BC Core Rulebook, p. 130_
 

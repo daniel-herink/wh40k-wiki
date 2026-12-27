@@ -33,7 +33,7 @@ sources:
 | Armour | 5 | 4 | 4 | 4 | 4 | 4 |
 | Total defence | 8 | 7 | 7 | 7 | 7 | 7 |
 
-**Skills:** Athletics (S), Awareness (Per), Forbidden Lore (Mutants) (Int) +10, Dodge (Ag), Intimidate (S)
+**Skills:** [Athletics](../skills/athletics-skill.md) (S), [Awareness](../skills/awareness-skill.md) (Per), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Mutants) (Int) +10, [Dodge](../skills/dodge-skill.md) (Ag), [Intimidate](../skills/intimidate-skill.md) (S)
 
 **Talents:** [Enemy](../talents/enemy.md) (Mutants), [Hatred](../talents/hatred.md) (Mutants), [Takedown](../talents/takedown.md)
 

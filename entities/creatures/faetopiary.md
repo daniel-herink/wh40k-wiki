@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 8
 
-**Skills:** Dodge (Ag) +10, Stealth (Ag) +30
+**Skills:** [Dodge](../skills/dodge-skill.md) (Ag) +10, [Stealth](../skills/stealth-skill.md) (Ag) +30
 
 **Talents:** [Lightning Attack](../talents/lightning-attack.md), [Rapid Reaction](../talents/rapid-reaction.md), [True Grit](../talents/true-grit.md), [Two Weapon Wielder](../talents/two-weapon-wielder.md)
 

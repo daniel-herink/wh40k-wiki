@@ -31,7 +31,7 @@ sources:
 
 **Total TB:** 12
 
-**Skills:** Awareness (Per) +10, Dodge (Ag), Parry (WS)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +10, [Dodge](../skills/dodge-skill.md) (Ag), [Parry](../skills/parry-skill.md) (WS)
 
 **Talents:** [Berserk Charge](../talents/berserk-charge.md), [Combat Master](../talents/combat-master.md), [Flesh Render](../talents/flesh-render.md), [Swift Attack](../talents/swift-attack.md), [Two-Weapon Wielder](../talents/two-weapon-wielder.md) (Melee & Ranged), [Whirlwind of Death](../talents/whirlwind-of-death.md)
 

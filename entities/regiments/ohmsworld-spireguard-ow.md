@@ -21,7 +21,7 @@ Only War [regiment](regiments.md). The rules are those of the Ohmsworld Spiregua
 
 **Starting Aptitudes:** Willpower.
 
-**Starting Skills:** Athletics, Common Lore (Severan Dominate), Deceive, Linguistics (Low Gothic).
+**Starting Skills:** [Athletics](../skills/athletics-skill.md), [Common Lore](../skills/common-lore-skill.md) (Severan Dominate), [Deceive](../skills/deceive-skill.md), [Linguistics](../skills/linguistics-skill.md) (Low Gothic).
 
 **Starting Talents:** [Foresight](../talents/foresight.md), [Paranoia](../talents/paranoia.md), [Rapid Reload](../talents/rapid-reload.md), [Street Fighting](../talents/street-fighting.md).
 
@@ -39,7 +39,7 @@ Hive worlders grow up surrounded by crowds, and they are used to weaving through
 
 ### Hivebound
 
-Hive worlders seldom endure the horrors of the open sky or suffer the indignities of the great outdoors. Whilst outside of an enclosed or artificial environment (such as a hive city, voidship or similar), they suffer a –10 penalty to all Survival Tests, due to their continued unfamiliarity with such places.
+Hive worlders seldom endure the horrors of the open sky or suffer the indignities of the great outdoors. Whilst outside of an enclosed or artificial environment (such as a hive city, voidship or similar), they suffer a –10 penalty to all [Survival](../skills/survival-skill.md) Tests, due to their continued unfamiliarity with such places.
 
 ## How it was created
 

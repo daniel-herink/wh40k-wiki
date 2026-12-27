@@ -30,7 +30,7 @@ sources:
 
 **Armour:** 4 on all locations, total defence 12
 
-**Skills:** Athletics (S) +30, Awareness (Per) +10, Command (Fel) +10, Dodge (Ag) +20, Psyniscience (Per) +20
+**Skills:** [Athletics](../skills/athletics-skill.md) (S) +30, [Awareness](../skills/awareness-skill.md) (Per) +10, [Command](../skills/command-skill.md) (Fel) +10, [Dodge](../skills/dodge-skill.md) (Ag) +20, [Psyniscience](../skills/psyniscience-skill.md) (Per) +20
 
 **Talents:** [Warp Sense](../talents/warp-sense.md)
 

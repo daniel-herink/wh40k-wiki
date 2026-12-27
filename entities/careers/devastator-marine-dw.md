@@ -120,7 +120,7 @@ Rank 6, 35,000–39,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Tech-Use | 500 | Skill | — |
+| [Tech-Use](../skills/tech-use-skill.md) | 500 | Skill | — |
 | [Rapid Reaction](../talents/rapid-reaction.md) | 500 | Talent | Ag 40 |
 | [Sound Constitution](../talents/sound-constitution.md) | 1,000 | Talent | — |
 
@@ -130,7 +130,7 @@ Rank 7, 40,000–44,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Tech-Use +10 | 700 | Skill | Tech-Use |
+| [Tech-Use](../skills/tech-use-skill.md) +10 | 700 | Skill | Tech-Use |
 | [Eye of Vengeance](../talents/eye-of-vengeance.md) | 1,000 | Talent | BS 50 |
 | [Sound Constitution (x2)](../talents/sound-constitution.md) | 1,000 | Talent | — |
 
@@ -140,7 +140,7 @@ Rank 8, 45,000–49,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Tech-Use +20 | 800 | Skill | Tech-Use +10 |
+| [Tech-Use](../skills/tech-use-skill.md) +20 | 800 | Skill | Tech-Use +10 |
 | [Sound Constitution](../talents/sound-constitution.md) | 800 | Talent | — |
 | [Swift Attack](../talents/swift-attack.md) | 700 | Talent | WS 35 |
 

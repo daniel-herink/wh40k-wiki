@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 15
 
-**Skills:** Awareness (Per) +10, Intimidate (Fel) +30, Logic (Int) +10, Psyniscience (Per)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +10, [Intimidate](../skills/intimidate-skill.md) (Fel) +30, [Logic](../skills/logic-skill.md) (Int) +10, [Psyniscience](../skills/psyniscience-skill.md) (Per)
 
 **Talents:** [Baleful Dirge](../talents/baleful-dirge.md), [Combat Sense](../talents/combat-sense.md), [Whirlwind of Death](../talents/whirlwind-of-death.md)
 

@@ -42,7 +42,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Total TB:** 3
 
-**Skills:** Acrobatics (Ag) +10, Awareness (Per) +10, Chem-Use (Int), Command (Fel), Common Lore (Dark Eldar) (Int), Dodge (Ag) +10, Intimidate (S) +20, Silent Move (Ag), Sleight of Hand (Ag)
+**Skills:** [Acrobatics](../skills/acrobatics-skill.md) (Ag) +10, [Awareness](../skills/awareness-skill.md) (Per) +10, [Chem-Use](../skills/chem-use-skill.md) (Int), [Command](../skills/command-skill.md) (Fel), [Common Lore](../skills/common-lore-skill.md) (Dark Eldar) (Int), [Dodge](../skills/dodge-skill.md) (Ag) +10, [Intimidate](../skills/intimidate-skill.md) (S) +20, [Silent Move](../skills/silent-move-skill.md) (Ag), [Sleight of Hand](../skills/sleight-of-hand-skill.md) (Ag)
 
 **Talents:** [Catfall](../talents/catfall.md), [Combat Master](../talents/combat-master.md), [Dark Soul](../talents/dark-soul.md), [Deadeye Shot](../talents/deadeye-shot.md), [Hard Target](../talents/hard-target.md), [Heightened Senses](../talents/heightened-senses.md) (Hearing, Sight), [Kabalite Weapon Training](../talents/kabalite-weapon-training.md), [Lightning Reflexes](../talents/lightning-reflexes.md), [Mighty Shot](../talents/mighty-shot.md), [Pity the Weak](../talents/pity-the-weak.md), [Sprint](../talents/sprint.md)
 
@@ -82,7 +82,7 @@ _Source: RT The Soul Reaver, p. 124_
 
 **Total TB:** 4
 
-**Skills:** Acrobatics (Ag) +10, Awareness (Per) +20, Command (Fel) +10, Deceive (Fel) +10, Dodge (Ag) +10, Inquiry (Fel), Interrogation (WP), Intimidate (S) +20, Parry (WS) +10, Scrutiny (Per) +10, Sleight of Hand (Ag), Stealth (Ag), Tech-Use (Int)
+**Skills:** [Acrobatics](../skills/acrobatics-skill.md) (Ag) +10, [Awareness](../skills/awareness-skill.md) (Per) +20, [Command](../skills/command-skill.md) (Fel) +10, [Deceive](../skills/deceive-skill.md) (Fel) +10, [Dodge](../skills/dodge-skill.md) (Ag) +10, [Inquiry](../skills/inquiry-skill.md) (Fel), [Interrogation](../skills/interrogation-skill.md) (WP), [Intimidate](../skills/intimidate-skill.md) (S) +20, [Parry](../skills/parry-skill.md) (WS) +10, [Scrutiny](../skills/scrutiny-skill.md) (Per) +10, [Sleight of Hand](../skills/sleight-of-hand-skill.md) (Ag), [Stealth](../skills/stealth-skill.md) (Ag), [Tech-Use](../skills/tech-use-skill.md) (Int)
 
 **Talents:** [Combat Master](../talents/combat-master.md), [Deadeye Shot](../talents/deadeye-shot.md), [Disarm](../talents/disarm.md), [Hard Target](../talents/hard-target.md), [Leap Up](../talents/leap-up.md), [Light Sleeper](../talents/light-sleeper.md), [Lightning Reflexes](../talents/lightning-reflexes.md), [Resistance](../talents/resistance.md) (Fear), [Sure Strike](../talents/sure-strike.md), [Swift Attack](../talents/swift-attack.md)
 

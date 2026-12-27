@@ -37,7 +37,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Wounds:** 30
 
-**Skills:** Awareness (Per), Common Lore (Tau Empire) (Int), Speak Language (Tau, Kroot) (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Common Lore](../skills/common-lore-skill.md) (Tau Empire) (Int), [Speak Language](../skills/speak-language-skill.md) (Tau, Kroot) (Int)
 
 **Traits:** [Auto-Stabilised](../traits/auto-stabilised.md), [Dark-sight](../traits/dark-sight.md), [Unnatural Strength](../traits/unnatural-characteristic.md) (x2), [Size](../traits/size.md) (Enormous), [Unnatural Toughness](../traits/unnatural-characteristic.md) (x2), [Sturdy](../traits/sturdy.md)
 
@@ -88,7 +88,7 @@ _Source: DW Mark of the Xenos, p. 12–13_
 
 **Wounds:** 30
 
-**Skills:** Awareness (Per), Common Lore (Tau Empire) (Int), Speak Language (Kroot, Tau) (Int), Tactics (Defensive Doctrine) (Int) +10
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Common Lore](../skills/common-lore-skill.md) (Tau Empire) (Int), [Speak Language](../skills/speak-language-skill.md) (Kroot, Tau) (Int), [Tactics](../skills/tactics-skill.md) (Defensive Doctrine) (Int) +10
 
 **Talents:** [Crack Shot](../talents/crack-shot.md), [Double Team](../talents/double-team.md), [Dual Shot](../talents/dual-shot.md), [Mighty Shot](../talents/mighty-shot.md), [Nerves of Steel](../talents/nerves-of-steel.md), [Two-Weapon Wielder](../talents/two-weapon-wielder.md)
 

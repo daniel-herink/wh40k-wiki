@@ -25,7 +25,7 @@ sources:
 
 **Wounds:** 8
 
-**Skills:** Awareness (Per) +10, Deceive (Fel) +20, Forbidden Lore (Daemonology, Heresy, Warp) (Int) +20, Psyniscience (WP) +20, Speak Language (all) (Int) +20
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +10, [Deceive](../skills/deceive-skill.md) (Fel) +20, [Forbidden Lore](../skills/forbidden-lore-skill.md) (Daemonology, Heresy, Warp) (Int) +20, [Psyniscience](../skills/psyniscience-skill.md) (WP) +20, [Speak Language](../skills/speak-language-skill.md) (all) (Int) +20
 
 **Talents:** None
 

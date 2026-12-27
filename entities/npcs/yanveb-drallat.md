@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 4
 
-**Skills:** Awareness (Per), Chem-Use (Int), Climb (S), Dodge (Ag), Navigation (Surface) (Int), Shadowing (Ag), Survival (Int), Swim (S)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Chem-Use](../skills/chem-use-skill.md) (Int), [Climb](../skills/climb-skill.md) (S), [Dodge](../skills/dodge-skill.md) (Ag), [Navigation](../skills/navigation-skill.md) (Surface) (Int), [Shadowing](../skills/shadowing-skill.md) (Ag), [Survival](../skills/survival-skill.md) (Int), [Swim](../skills/swim-skill.md) (S)
 
 **Talents:** [Basic Weapon Training](../talents/basic-weapon-training.md) (Universal), [Blind Fighting](../talents/blind-fighting.md), [Bulging Biceps](../talents/bulging-biceps.md), [Die Hard](../talents/die-hard.md), [Disarm](../talents/disarm.md), [Double Team](../talents/double-team.md), [Exotic Weapon Training](../talents/exotic-weapon-training.md) (Eldar Shuriken), [Hardy](../talents/hardy.md), [Heavy Weapon Training](../talents/heavy-weapon-training.md) (Universal), [Hip Shooting](../talents/hip-shooting.md), [Iron Jaw](../talents/iron-jaw.md), [Jaded](../talents/jaded.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Chain, Primitive), [Mighty Shot](../talents/mighty-shot.md), [Nerves of Steel](../talents/nerves-of-steel.md), [Pistol Weapon Training](../talents/pistol-weapon-training.md) (Universal), [Rapid Reload](../talents/rapid-reload.md), [True Grit](../talents/true-grit.md)
 

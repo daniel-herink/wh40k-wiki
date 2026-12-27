@@ -40,7 +40,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Total TB:** 4
 
-**Skills:** Acrobatics (Ag)+20, Athletics (S)+10, Awareness (Per), Charm (Fel)+10, Command (Fel), Deceive (Fel)+20, Dodge (Ag)+20, Forbidden Lore (Daemonology) (Int)+20, Parry (WS), Scrutiny (Per), Slight of Hand (Ag)+20, Stealth (Ag)+20
+**Skills:** [Acrobatics](../skills/acrobatics-skill.md) (Ag)+20, [Athletics](../skills/athletics-skill.md) (S)+10, [Awareness](../skills/awareness-skill.md) (Per), [Charm](../skills/charm-skill.md) (Fel)+10, [Command](../skills/command-skill.md) (Fel), [Deceive](../skills/deceive-skill.md) (Fel)+20, [Dodge](../skills/dodge-skill.md) (Ag)+20, [Forbidden Lore](../skills/forbidden-lore-skill.md) (Daemonology) (Int)+20, [Parry](../skills/parry-skill.md) (WS), [Scrutiny](../skills/scrutiny-skill.md) (Per), [Slight of Hand](../skills/sleight-of-hand-skill.md) (Ag)+20, [Stealth](../skills/stealth-skill.md) (Ag)+20
 
 **Talents:** [Ambidextrous](../talents/ambidextrous.md), [Blade Dancer](../talents/blade-dancer.md), [Blademaster](../talents/blademaster.md), [Combat Master](../talents/combat-master.md), [Hard Target](../talents/hard-target.md), [Leap Up](../talents/leap-up.md), [Lightning Attack](../talents/lightning-attack.md), [Lightning Reflexes](../talents/lightning-reflexes.md), [Psy Rating](../talents/psy-rating.md) 8, Sidearms, [Step Aside](../talents/step-aside.md), [Swift Attack](../talents/swift-attack.md), [Two-Weapon Wielder](../talents/two-weapon-wielder.md) (Ranged, Melee), [Warp Lock](../talents/warp-lock.md)
 
@@ -65,9 +65,9 @@ _The Fear Trait only affects those in melee with the Shadowseer, and does not ta
 
 **Witchblade:** The Witchblade gains Pen equal to Shadowseer’s base Psy Rating.
 
-**Veil of Tears:** This is a psychic power with the subtype of Concentration. It requires an Ordinary (+10) Willpower Test to manifest, and may be manifested and sustained as a Free Action. While this power is active, any enemies wishing to make a ranged attack or ranged Psychic Attack at the Shadowseer or any ally within a radius equal to the power’s Psy Rating must pass a Very Hard (–30) Awareness Test. If they fail, they must still attack but their shots go wild and miss completely (they cannot hit no matter what they roll). This power may not be Pushed, but using it never generates Psychic Phenomena.
+**Veil of Tears:** This is a psychic power with the subtype of Concentration. It requires an Ordinary (+10) Willpower Test to manifest, and may be manifested and sustained as a Free Action. While this power is active, any enemies wishing to make a ranged attack or ranged Psychic Attack at the Shadowseer or any ally within a radius equal to the power’s Psy Rating must pass a Very Hard (–30) [Awareness](../skills/awareness-skill.md) Test. If they fail, they must still attack but their shots go wild and miss completely (they cannot hit no matter what they roll). This power may not be Pushed, but using it never generates Psychic Phenomena.
 
-**Flip Belt:** The flip belt allows the user to manipulate gravity, moving with astounding grace. The user ignores penalties for Difficult Terrain and can reroll failed Dodge Tests.
+**Flip Belt:** The flip belt allows the user to manipulate gravity, moving with astounding grace. The user ignores penalties for Difficult Terrain and can reroll failed [Dodge](../skills/dodge-skill.md) Tests.
 
 **Holo-suit:** The holo-suit generates multiple images of the user. This is treated as a Force Field with a field rating of 35 that cannot be overloaded.
 
@@ -97,7 +97,7 @@ _Source: BC Core Rulebook, p. 373_
 
 **Armour:** 2 on all locations, total defence 5
 
-**Skills:** Acrobatics (Ag) +20, Awareness (Per) +20, Charm (Fel) +10, Deceive (Fel) +20, Dodge (Ag) +20, Forbidden Lore (Daemonology, Psykers, The Warp) (Int) +20, Psynisciennce (Per) +30, Scrutiny (Per), Sleight of Hand (Ag) +10
+**Skills:** [Acrobatics](../skills/acrobatics-skill.md) (Ag) +20, [Awareness](../skills/awareness-skill.md) (Per) +20, [Charm](../skills/charm-skill.md) (Fel) +10, [Deceive](../skills/deceive-skill.md) (Fel) +20, [Dodge](../skills/dodge-skill.md) (Ag) +20, [Forbidden Lore](../skills/forbidden-lore-skill.md) (Daemonology, Psykers, The Warp) (Int) +20, Psynisciennce (Per) +30, [Scrutiny](../skills/scrutiny-skill.md) (Per), [Sleight of Hand](../skills/sleight-of-hand-skill.md) (Ag) +10
 
 **Talents:** [Ambidextrous](../talents/ambidextrous.md), [Bastion of Iron Will](../talents/bastion-of-iron-will.md), [Hard Target](../talents/hard-target.md), [Leap Up](../talents/leap-up.md), [Preternatural Speed](../talents/preternatural-speed.md), [Step Aside](../talents/step-aside.md), [Strong Minded](../talents/strong-minded.md), [Warp Lock](../talents/warp-lock.md), [Warp Sense](../talents/warp-sense.md)
 
@@ -122,7 +122,7 @@ _Source: BC Core Rulebook, p. 373_
 - **Range:** 10 metres x psy rating
 - **Sustained:** Free Action
 - **Subtype:** Concentration
-- **Effect:** All characters, including the user, within range of the power count as being obscured by smoke: an enemy suffers a –20 penalty on his Ballistic skill test to fire at them, and they gain +10 on Stealth tests.
+- **Effect:** All characters, including the user, within range of the power count as being obscured by smoke: an enemy suffers a –20 penalty on his Ballistic skill test to fire at them, and they gain +10 on [Stealth](../skills/stealth-skill.md) tests.
 
 **Face of Fear:** Shadowseers use their mental powers to channel the images of a foe’s greatest nightmares onto their masks, causing their enemies to collapse in terror. While in melee combat with an opponent who can see him, a Shadowseer counts as having the Fear (2) trait against that character.
 

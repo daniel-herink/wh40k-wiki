@@ -3,7 +3,7 @@ title: "Nezgit Slymoon"
 slug: nezgit-slymoon
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [ow]
 tags: [npc, orks, line-ow]
 sources:
@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 8
 
-**Skills:** Athletics (S), Intimidate (S), Stealth (Ag) +20
+**Skills:** [Athletics](../skills/athletics-skill.md) (S), [Intimidate](../skills/intimidate-skill.md) (S), [Stealth](../skills/stealth-skill.md) (Ag) +20
 
 **Weapons:** Slugga and Big Choppa
 

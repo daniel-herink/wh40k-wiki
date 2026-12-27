@@ -29,7 +29,7 @@ sources:
 
 **Total TB:** 4
 
-**Skills:** Climb (S), Concealment (Ag) +20, Silent Move (Ag) +20
+**Skills:** [Climb](../skills/climb-skill.md) (S), [Concealment](../skills/concealment-skill.md) (Ag) +20, [Silent Move](../skills/silent-move-skill.md) (Ag) +20
 
 **Talents:** [Fearless](../talents/fearless.md), [Hardy](../talents/hardy.md), [Resistance](../talents/resistance.md) (Cold)
 
@@ -44,7 +44,7 @@ sources:
 
 **†Burst Of Speed:** By releasing stored energy, a Creeping Stalker is capable of bursts of surprisingly quick movement, adding +20 Agility and updating its Move to 4/8/12/24 for 1d10 Rounds.
 
-**††Cold Dweller:** Whilst stationary in ice or snow, the Creeping Stalker gains +20 to Concealment Tests. It also ignores penalties for moving over ice, snow, and other difficult terrain. Energy weapons, however, do an extra 1d10 of damage to the creature.
+**††Cold Dweller:** Whilst stationary in ice or snow, the Creeping Stalker gains +20 to [Concealment](../skills/concealment-skill.md) Tests. It also ignores penalties for moving over ice, snow, and other difficult terrain. Energy weapons, however, do an extra 1d10 of damage to the creature.
 
 _Source: RT The Koronus Bestiary, p. 12_
 

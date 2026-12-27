@@ -3,7 +3,7 @@ title: "Summoning"
 slug: summoning
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh2]
 tags: [psychic-power, malefic-daemonology, line-dh2]
 sources:
@@ -30,6 +30,6 @@ Discipline: [Malefic Daemonology](../psychic-disciplines/malefic-daemonology.md)
 
 Drawing on his Warp-born powers, the psyker weakens the veil twixt reality and the Immaterium, paving the way to summon forth its unholy denizens.
 
-As long as this power is sustained, the psyker gains a bonus of +10 x psy rating to Forbidden Lore (Daemonology) tests made to summon Daemons.
+As long as this power is sustained, the psyker gains a bonus of +10 x psy rating to [Forbidden Lore](../skills/forbidden-lore-skill.md) (Daemonology) tests made to summon Daemons.
 
 _Source: DH2 Enemies Beyond, p. 59_

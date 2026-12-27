@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 8.
 
-**Skills:** Command (Fel), Intimidate (S), Operate (Aeronautica, Ground), Tech-Use (Int) +20
+**Skills:** [Command](../skills/command-skill.md) (Fel), [Intimidate](../skills/intimidate-skill.md) (S), [Operate](../skills/operate-skill.md) (Aeronautica, Ground), [Tech-Use](../skills/tech-use-skill.md) (Int) +20
 
 **Talents:** [Bulging Biceps](../talents/bulging-biceps.md), [Crushing Blow](../talents/crushing-blow.md), [Furious Assault](../talents/furious-assault.md), [Hardy](../talents/hardy.md), [Iron Jaw](../talents/iron-jaw.md), [Street Fighting](../talents/street-fighting.md), [True Grit](../talents/true-grit.md)
 

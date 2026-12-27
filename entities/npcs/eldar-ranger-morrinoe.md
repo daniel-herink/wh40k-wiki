@@ -30,7 +30,7 @@ sources:
 
 **Armour:** 4 on all locations, total defence 7
 
-**Skills:** Acrobatics (Ag) +10, Awareness (Per) +20, Dodge (Ag) +20, Linguistics (High Gothic, Low Gothic) (Int) +10, Stealth (Ag) +20, Survival (Per) +20
+**Skills:** [Acrobatics](../skills/acrobatics-skill.md) (Ag) +10, [Awareness](../skills/awareness-skill.md) (Per) +20, [Dodge](../skills/dodge-skill.md) (Ag) +20, [Linguistics](../skills/linguistics-skill.md) (High Gothic, Low Gothic) (Int) +10, [Stealth](../skills/stealth-skill.md) (Ag) +20, [Survival](../skills/survival-skill.md) (Per) +20
 
 **Talents:** [Blind Fighting](../talents/blind-fighting.md), [Disarm](../talents/disarm.md), [Marksman](../talents/marksman.md), [Target Selection](../talents/target-selection.md)
 
@@ -45,7 +45,7 @@ sources:
 
 ### Special rules
 
-**Living Ghost:** The Ranger scores two extra degrees of success on successful Stealth tests.
+**Living Ghost:** The Ranger scores two extra degrees of success on successful [Stealth](../skills/stealth-skill.md) tests.
 
 _Source: DH2 Forgotten Gods, p. 106_
 

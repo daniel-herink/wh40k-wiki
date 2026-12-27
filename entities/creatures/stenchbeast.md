@@ -26,7 +26,7 @@ sources:
 
 **Wounds:** 25
 
-**Skills:** Awareness (Per)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per)
 
 **Talents:** [Berserk Charge](../talents/berserk-charge.md), [Fearless](../talents/fearless.md), [Iron Jaw](../talents/iron-jaw.md)
 

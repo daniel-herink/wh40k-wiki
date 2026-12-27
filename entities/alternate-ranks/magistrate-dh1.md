@@ -3,7 +3,7 @@ title: "Magistrate (DH1)"
 slug: magistrate-dh1
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh1]
 tags: [alternate-rank, line-dh1]
 sources:
@@ -29,7 +29,7 @@ When an Adept wishes to journey into the legal libraries, they normally need onl
 
 **Alternate Rank:** Rank 7 or higher (8,000 xp)
 
-**Requirements:** Literacy Skill and either Common Lore (Administratum) or Scholastic Lore (Judgement) Skill
+**Requirements:** [Literacy](../skills/literacy-skill.md) Skill and either [Common Lore](../skills/common-lore-skill.md) (Administratum) or [Scholastic Lore](../skills/scholastic-lore-skill.md) (Judgement) Skill
 
 Careers: [Adept](../careers/adept-dh1.md).
 
@@ -39,20 +39,20 @@ Talents and traits introduced here: [Legalese](../talents/legalese.md).
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Charm | 100 | Skill | — |
-| Charm +10 | 100 | Skill | Charm |
-| Charm +20 | 100 | Skill | Charm +10 |
-| Command | 100 | Skill | — |
-| Command +10 | 100 | Skill | Command |
-| Common Lore (Adeptus Arbites) +10 | 100 | Skill | Common Lore (Adeptus Arbites) +10 |
-| Common Lore (Adeptus Arbites) +20 | 100 | Skill | Common Lore (Adeptus Arbites) +20 |
-| Common Lore (Administratum) +10 | 100 | Skill | Common Lore (Administratum) |
-| Common Lore (Administratum) +20 | 100 | Skill | Common Lore (Administratum) +10 |
-| Scholastic Lore (Bureaucracy) +10 | 100 | Skill | Scholastic Lore (Bureaucracy) |
-| Scholastic Lore (Bureaucracy) +20 | 100 | Skill | Scholastic Lore (Bureaucracy) +10 |
-| Scholastic Lore (Judgement) +10 | 100 | Skill | Scholastic Lore (Judgement) |
-| Scholastic Lore (Judgement) +20 | 100 | Skill | Scholastic Lore (Judgement) +10 |
-| Scrutiny +10 | 100 | Skill | Scrutiny |
+| [Charm](../skills/charm-skill.md) | 100 | Skill | — |
+| [Charm](../skills/charm-skill.md) +10 | 100 | Skill | Charm |
+| [Charm](../skills/charm-skill.md) +20 | 100 | Skill | Charm +10 |
+| [Command](../skills/command-skill.md) | 100 | Skill | — |
+| [Command](../skills/command-skill.md) +10 | 100 | Skill | Command |
+| [Common Lore](../skills/common-lore-skill.md) (Adeptus Arbites) +10 | 100 | Skill | Common Lore (Adeptus Arbites) +10 |
+| [Common Lore](../skills/common-lore-skill.md) (Adeptus Arbites) +20 | 100 | Skill | Common Lore (Adeptus Arbites) +20 |
+| [Common Lore](../skills/common-lore-skill.md) (Administratum) +10 | 100 | Skill | Common Lore (Administratum) |
+| [Common Lore](../skills/common-lore-skill.md) (Administratum) +20 | 100 | Skill | Common Lore (Administratum) +10 |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Bureaucracy) +10 | 100 | Skill | Scholastic Lore (Bureaucracy) |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Bureaucracy) +20 | 100 | Skill | Scholastic Lore (Bureaucracy) +10 |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Judgement) +10 | 100 | Skill | Scholastic Lore (Judgement) |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Judgement) +20 | 100 | Skill | Scholastic Lore (Judgement) +10 |
+| [Scrutiny](../skills/scrutiny-skill.md) +10 | 100 | Skill | Scrutiny |
 | [Sound Constitution](../talents/sound-constitution.md) | 100 | Talent | — |
 | [Chem-Geld](../talents/chem-geld.md) | 100 | Talent | — |
 | [Foresight](../talents/foresight.md) | 100 | Talent | Int 30 |

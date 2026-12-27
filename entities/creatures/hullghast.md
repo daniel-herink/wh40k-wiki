@@ -37,7 +37,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Wounds:** 18
 
-**Skills:** Awareness (Per) +10, Climb (S) +20, Concealment (Ag) +20, Silent Move (Ag) +10, Speak Language (Ship Cant)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +10, [Climb](../skills/climb-skill.md) (S) +20, [Concealment](../skills/concealment-skill.md) (Ag) +20, [Silent Move](../skills/silent-move-skill.md) (Ag) +10, [Speak Language](../skills/speak-language-skill.md) (Ship Cant)
 
 **Talents:** [Berserk Charge](../talents/berserk-charge.md), [Hardy](../talents/hardy.md), [Hatred](../talents/hatred.md) (Humans), [Melee Weapon Training](../talents/melee-weapon-training.md) (Primitive), [Resistance](../talents/resistance.md) (Cold)
 
@@ -98,7 +98,7 @@ _Source: DH1 Creatures Anathema, p. 10–11_
 
 **Armour:** None
 
-**Skills:** Awareness (Per) +10, Climb (S) +20, Concealment (Ag) +20, Silent Move (Ag) +10
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +10, [Climb](../skills/climb-skill.md) (S) +20, [Concealment](../skills/concealment-skill.md) (Ag) +20, [Silent Move](../skills/silent-move-skill.md) (Ag) +10
 
 **Talents:** [Berserk Charge](../talents/berserk-charge.md), [Frenzy](../talents/frenzy.md), [Hatred](../talents/hatred.md) (Humans), [Resistance](../talents/resistance.md) (Cold), [Swift Attack](../talents/swift-attack.md)
 

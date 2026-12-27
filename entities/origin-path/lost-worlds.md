@@ -3,7 +3,7 @@ title: "Lost Worlds"
 slug: lost-worlds
 type: origin-path
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [rt]
 tags: [origin-path, trials-and-travails, line-rt]
 sources:
@@ -42,7 +42,7 @@ The universe is a mysterious place full of darkness and danger. There are forces
 
 **Cost:** 100 xp
 
-**Effect:** Gain +1d5 Corruption Points and +1d5 Insanity Points. In addition, select two Forbidden Lore Skills as Trained Skills (or gain +10 to two Forbidden Lore Skills already possessed).
+**Effect:** Gain +1d5 Corruption Points and +1d5 Insanity Points. In addition, select two [Forbidden Lore](../skills/forbidden-lore-skill.md) Skills as Trained Skills (or gain +10 to two Forbidden Lore Skills already possessed).
 
 You have always been an explorer, travelling to places beyond the edges of the map. This time, however, you may have gone too far. You witnessed something that man was not meant to see and came back changed as a result. Perhaps you somehow survived a warp storm, or maybe you were pulled into some other part of the galaxy where man has yet to set foot. Regardless, the experience has changed you and your perceptions—perhaps not for the better.
 

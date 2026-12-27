@@ -30,7 +30,7 @@ sources:
 
 **Armour:** none, total defence 2
 
-**Skills:** Dodge (Ag) +10
+**Skills:** [Dodge](../skills/dodge-skill.md) (Ag) +10
 
 **Talents:** [Resistance](../talents/resistance.md) (Poison)
 

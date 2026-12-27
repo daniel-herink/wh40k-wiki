@@ -3,7 +3,7 @@ title: "Drill Abbot (DH1)"
 slug: drill-abbot-dh1
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh1]
 tags: [alternate-rank, line-dh1]
 sources:
@@ -39,10 +39,10 @@ Talents and traits introduced here: [Drill Instruction](../talents/drill-instruc
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Command | 100 | Skill | — |
-| Common Lore (Imperial Creed) | 100 | Skill | — |
-| Interrogation +10 | 100 | Skill | Interrogation |
-| Search | 100 | Skill | — |
+| [Command](../skills/command-skill.md) | 100 | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) (Imperial Creed) | 100 | Skill | — |
+| [Interrogation](../skills/interrogation-skill.md) +10 | 100 | Skill | Interrogation |
+| [Search](../skills/search-skill.md) | 100 | Skill | — |
 | [Air of Authority](../talents/air-of-authority.md) | 100 | Talent | Fel 30 |
 | [Heightened senses (Hearing)](../talents/heightened-senses.md) | 100 | Talent | — |
 | [Iron Discipline](../talents/iron-discipline.md) | 100 | Talent | WP30 Command |

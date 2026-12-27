@@ -33,7 +33,7 @@ sources:
 | Armour | — | — | — | 4 | — | — |
 | Total defence | 3 | 3 | 3 | 7 | 3 | 3 |
 
-**Skills:** Charm (Fel), Commerce (Int) +10, Deceive (Fel)
+**Skills:** [Charm](../skills/charm-skill.md) (Fel), [Commerce](../skills/commerce-skill.md) (Int) +10, [Deceive](../skills/deceive-skill.md) (Fel)
 
 **Talents:** [Contact Network](../talents/contact-network.md)
 
@@ -45,7 +45,7 @@ sources:
 
 ### Special rules
 
-**Haggle:** A merchant gains a +20 bonus when making an Opposed Commerce test.
+**Haggle:** A merchant gains a +20 bonus when making an Opposed [Commerce](../skills/commerce-skill.md) test.
 
 _Source: DH2 Core Rulebook, p. 394_
 

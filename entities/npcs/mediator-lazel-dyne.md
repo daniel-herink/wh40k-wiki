@@ -25,7 +25,7 @@ sources:
 
 **Wounds:** 20
 
-**Skills:** Awareness (Per) +10, Ciphers (Inquisition) (Int) +20, Command (Fel) +10, Common Lore (All) (Int) +10, Dodge (Ag) +10, Forbidden Lore (Inquisition, Heresy, Xenos, Psykers, Warp) (Int) +10, Inquiry (Fel) +20, Literacy (Int) +20, Logic (Int) +10, Medicae (Int) +10, Scholastic Lore (All) +20; Scrutiny (Per) +10, Speak Language (Low Gothic, High Gothic and a number of human and xenos tongues) (Int) +10)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +10, [Ciphers](../skills/ciphers-skill.md) (Inquisition) (Int) +20, [Command](../skills/command-skill.md) (Fel) +10, [Common Lore](../skills/common-lore-skill.md) (All) (Int) +10, [Dodge](../skills/dodge-skill.md) (Ag) +10, [Forbidden Lore](../skills/forbidden-lore-skill.md) (Inquisition, Heresy, Xenos, Psykers, Warp) (Int) +10, [Inquiry](../skills/inquiry-skill.md) (Fel) +20, [Literacy](../skills/literacy-skill.md) (Int) +20, [Logic](../skills/logic-skill.md) (Int) +10, [Medicae](../skills/medicae-skill.md) (Int) +10, [Scholastic Lore](../skills/scholastic-lore-skill.md) (All) +20; [Scrutiny](../skills/scrutiny-skill.md) (Per) +10, [Speak Language](../skills/speak-language-skill.md) (Low Gothic, High Gothic and a number of human and xenos tongues) (Int) +10)
 
 **Talents:** [Electro Graft Use](../talents/electro-graft-use.md), [Basic Weapon Training](../talents/basic-weapon-training.md) (Universal), [Concealed Cavity](../talents/concealed-cavity.md), [Exotic Weapon Training](../talents/exotic-weapon-training.md) (Web Pistol), [Foresight](../talents/foresight.md), [Infused Knowledge](../talents/infused-knowledge.md), [Logis Implant](../talents/logis-implant.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Universal), [Peer](../talents/peer.md) (Academics, Inquisition), [Pistol Weapon Training](../talents/pistol-weapon-training.md) (Universal), [Polyglot](../talents/polyglot.md), [Swift Attack](../talents/swift-attack.md), [Total Recall](../talents/total-recall.md), [Unnatural Intelligence](../traits/unnatural-characteristic.md) (x2)
 
@@ -44,7 +44,7 @@ sources:
 
 **Knowledge is Power:** Once per session, Dyne can automatically pass an Intelligence Test or a Skill Test based on Intelligence. This only counts as a standard success.
 
-**Cyclopaedic Learning:** Dyne automatically succeeds at Forbidden Lore (Xenos) Tests. If degrees of success are required, he counts as having rolled 01 on his test.
+**Cyclopaedic Learning:** Dyne automatically succeeds at [Forbidden Lore](../skills/forbidden-lore-skill.md) (Xenos) Tests. If degrees of success are required, he counts as having rolled 01 on his test.
 
 _Source: DW The Emperor Protects, p. 89_
 

@@ -40,7 +40,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Wounds:** 40
 
-**Skills:** Awareness (Per), Forbidden Lore (Archeotech, Warp, Daemonology, Traitor Legions) (Int), Intimidate (S), Tech-Use (Int) +20
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Archeotech, Warp, Daemonology, Traitor Legions) (Int), [Intimidate](../skills/intimidate-skill.md) (S), [Tech-Use](../skills/tech-use-skill.md) (Int) +20
 
 **Talents:** [Ambidextrous](../talents/ambidextrous.md), [Crushing Blow](../talents/crushing-blow.md), [Fearless](../talents/fearless.md), [Independent Targeting](../talents/independent-targeting.md), [Mighty Shot](../talents/mighty-shot.md), [Swift Attack](../talents/swift-attack.md), [Two-Weapon wielder](../talents/two-weapon-wielder.md) (Melee and Ranged)
 
@@ -107,7 +107,7 @@ _Source: DW Mark of the Xenos, p. 120–121_
 
 **Wounds:** 40
 
-**Skills:** Awareness (Per), Forbidden Lore (Archeotech, Warp, Daemonology, Traitor Legions) (Int), Intimidate (S), Tech-Use (Int) +20
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Archeotech, Warp, Daemonology, Traitor Legions) (Int), [Intimidate](../skills/intimidate-skill.md) (S), [Tech-Use](../skills/tech-use-skill.md) (Int) +20
 
 **Talents:** [Ambidextrous](../talents/ambidextrous.md), [Crushing Blow](../talents/crushing-blow.md), [Fearless](../talents/fearless.md), [Independent Targeting](../talents/independent-targeting.md), [Mighty Shot](../talents/mighty-shot.md), [Swift Attack](../talents/swift-attack.md), [Two-Weapon Wielder](../talents/two-weapon-wielder.md) (Melee and Ranged)
 
@@ -158,7 +158,7 @@ _Source: DW The Emperor Protects, p. 140_
 
 **Total TB:** 12
 
-**Skills:** Awareness (Per), Dodge (Ag), Forbidden Lore (Archeotech, Daemonology, Traitor Legions, Warp) (Int), Intimidate (S), Tech Use (Int) +20
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Dodge](../skills/dodge-skill.md) (Ag), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Archeotech, Daemonology, Traitor Legions, Warp) (Int), [Intimidate](../skills/intimidate-skill.md) (S), [Tech Use](../skills/tech-use-skill.md) (Int) +20
 
 **Talents:** [Ambidextrous](../talents/ambidextrous.md), [Bolter Drill](../talents/bolter-drill.md), [Combat Sense](../talents/combat-sense.md), [Deadeye Shot](../talents/deadeye-shot.md), [Heavy Weapon Training](../talents/heavy-weapon-training.md), [Independent Targeting](../talents/independent-targeting.md), [Legion Weapon Training](../talents/legion-weapon-training.md), [Storm of Iron](../talents/storm-of-iron.md), [Target Selection](../talents/target-selection.md), [Technical Knock](../talents/technical-knock.md), [Two-Weapon Wielder](../talents/two-weapon-wielder.md) (Ballistic)
 

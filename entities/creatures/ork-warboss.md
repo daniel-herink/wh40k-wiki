@@ -43,7 +43,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Total TB:** 10
 
-**Skills:** Awareness (Per), Barter (Fel), Command (Fel), Intimidate (S), Speak Language (Ork, Low Gothic) (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Barter](../skills/barter-skill.md) (Fel), [Command](../skills/command-skill.md) (Fel), [Intimidate](../skills/intimidate-skill.md) (S), [Speak Language](../skills/speak-language-skill.md) (Ork, Low Gothic) (Int)
 
 **Talents:** [Air of Authority](../talents/air-of-authority.md), [Battle Rage](../talents/battle-rage.md), Common Lore (Ork), [Crushing Blow](../talents/crushing-blow.md), [Furious Assault](../talents/furious-assault.md), [Hardy](../talents/hardy.md), [Iron Jaw](../talents/iron-jaw.md), [True Grit](../talents/true-grit.md)
 
@@ -79,7 +79,7 @@ _Source: RT Hostile Acquisitions, p. 126_
 
 **Wounds:** 55
 
-**Skills:** Awareness (Per) +10, Command (Fel) +10, Dodge (Ag), Intimidate (S) +20
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +10, [Command](../skills/command-skill.md) (Fel) +10, [Dodge](../skills/dodge-skill.md) (Ag), [Intimidate](../skills/intimidate-skill.md) (S) +20
 
 **Talents:** [Basic Weapon Training](../talents/basic-weapon-training.md) (Primitive, SP), [Bulging Biceps](../talents/bulging-biceps.md), [Crushing Blow](../talents/crushing-blow.md), Exotic Weapon Proficiency (Any Ork Weapon), [Furious Assault](../talents/furious-assault.md), [Hardy](../talents/hardy.md), [Into the Jaws of Hell](../talents/into-the-jaws-of-hell.md), [Iron Discipline](../talents/iron-discipline.md), [Iron Jaw](../talents/iron-jaw.md), [Lightning Attack](../talents/lightning-attack.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Chain, Primitive), [Pistol Weapon Training](../talents/pistol-weapon-training.md) (Primitive, SP), [Swift Attack](../talents/swift-attack.md), [Talented](../talents/talented.md) (Intimidate), [Street Fighting](../talents/street-fighting.md), [True Grit](../talents/true-grit.md)
 
@@ -130,7 +130,7 @@ _Source: DW Mark of the Xenos, p. 64_
 
 **Total TB:** 11
 
-**Skills:** Command (Fel) +10, Intimidate (S) +10, Parry (WS)
+**Skills:** [Command](../skills/command-skill.md) (Fel) +10, [Intimidate](../skills/intimidate-skill.md) (S) +10, [Parry](../skills/parry-skill.md) (WS)
 
 **Talents:** [Air of Authority](../talents/air-of-authority.md), [Bulging Biceps](../talents/bulging-biceps.md), [Crushing Blow](../talents/crushing-blow.md), [Die Hard](../talents/die-hard.md), [Fearless](../talents/fearless.md), [Furious Assault](../talents/furious-assault.md), [Hardy](../talents/hardy.md), [Iron Jaw](../talents/iron-jaw.md), [Paranoia](../talents/paranoia.md), [Street Fighting](../talents/street-fighting.md), [True Grit](../talents/true-grit.md)
 

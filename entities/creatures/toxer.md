@@ -33,7 +33,7 @@ sources:
 | Armour | — | 1 | 1 | 1 | — | — |
 | Total defence | 4 | 5 | 5 | 5 | 4 | 4 |
 
-**Skills:** Survival (Per) +20
+**Skills:** [Survival](../skills/survival-skill.md) (Per) +20
 
 **Talents:** [True Grit](../talents/true-grit.md)
 

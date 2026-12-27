@@ -3,7 +3,7 @@ title: "Bonded Emissary (DH1)"
 slug: bonded-emissary-dh1
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh1]
 tags: [alternate-rank, line-dh1]
 sources:
@@ -35,45 +35,45 @@ Careers: [Adept](../careers/adept-dh1.md), [Tech-Priest](../careers/tech-priest-
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Barter | 100 | Skill | — |
-| Barter +10 | 100 | Skill | Barter |
-| Charm | 100 | Skill | — |
-| Charm +10 | 100 | Skill | Charm |
-| Common Lore (Administratum) | 100 | Skill | — |
-| Deceive | 100 | Skill | — |
-| Deceive +10 | 100 | Skill | Deceive |
-| Disguise | 100 | Skill | — |
-| Dodge | 100 | Skill | — |
-| Evaluate | 100 | Skill | — |
-| Evaluate +10 | 100 | Skill | Evaluate |
-| Inquiry | 100 | Skill | — |
-| Inquiry +10 | 100 | Skill | Inquiry |
-| Medicae | 100 | Skill | — |
-| Scholastic Lore (Heraldry) | 100 | Skill | — |
-| Scholastic Lore (Legends) | 100 | Skill | — |
-| Scholastic Lore (Mercantile) | 100 | Skill | — |
-| Scholastic Lore (Philosophy) | 100 | Skill | — |
-| Scrutiny | 100 | Skill | — |
-| Survival | 100 | Skill | — |
+| [Barter](../skills/barter-skill.md) | 100 | Skill | — |
+| [Barter](../skills/barter-skill.md) +10 | 100 | Skill | Barter |
+| [Charm](../skills/charm-skill.md) | 100 | Skill | — |
+| [Charm](../skills/charm-skill.md) +10 | 100 | Skill | Charm |
+| [Common Lore](../skills/common-lore-skill.md) (Administratum) | 100 | Skill | — |
+| [Deceive](../skills/deceive-skill.md) | 100 | Skill | — |
+| [Deceive](../skills/deceive-skill.md) +10 | 100 | Skill | Deceive |
+| [Disguise](../skills/disguise-skill.md) | 100 | Skill | — |
+| [Dodge](../skills/dodge-skill.md) | 100 | Skill | — |
+| [Evaluate](../skills/evaluate-skill.md) | 100 | Skill | — |
+| [Evaluate](../skills/evaluate-skill.md) +10 | 100 | Skill | Evaluate |
+| [Inquiry](../skills/inquiry-skill.md) | 100 | Skill | — |
+| [Inquiry](../skills/inquiry-skill.md) +10 | 100 | Skill | Inquiry |
+| [Medicae](../skills/medicae-skill.md) | 100 | Skill | — |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Heraldry) | 100 | Skill | — |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Legends) | 100 | Skill | — |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Mercantile) | 100 | Skill | — |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Philosophy) | 100 | Skill | — |
+| [Scrutiny](../skills/scrutiny-skill.md) | 100 | Skill | — |
+| [Survival](../skills/survival-skill.md) | 100 | Skill | — |
 | [Sound Constitution](../talents/sound-constitution.md) | 100 | Talent | — |
 | [Talented (Barter)](../talents/talented.md) | 100 | Talent | Barter |
 | [Talented (Deceive)](../talents/talented.md) | 100 | Talent | Deceive |
-| Barter +20 | 200 | Skill | Barter +10 |
-| Carouse | 200 | Skill | — |
-| Carouse +10 | 200 | Skill | Carouse |
-| Common Lore (Underworld) | 200 | Skill | — |
-| Deceive +20 | 200 | Skill | Deceive +10 |
-| Forbidden Lore (Inquisition) | 200 | Skill | — |
-| Forbidden Lore (Mutants) | 200 | Skill | — |
-| Forbidden Lore (Xenos) | 200 | Skill | — |
-| Inquiry +20 | 200 | Skill | Inquiry +10 |
-| Scholastic Lore (Mercantile) +10 | 200 | Skill | Scholastic Lore (Mercantile) |
-| Scrutiny +10 | 200 | Skill | Scrutiny |
-| Tech Use | 200 | Skill | — |
+| [Barter](../skills/barter-skill.md) +20 | 200 | Skill | Barter +10 |
+| [Carouse](../skills/carouse-skill.md) | 200 | Skill | — |
+| [Carouse](../skills/carouse-skill.md) +10 | 200 | Skill | Carouse |
+| [Common Lore](../skills/common-lore-skill.md) (Underworld) | 200 | Skill | — |
+| [Deceive](../skills/deceive-skill.md) +20 | 200 | Skill | Deceive +10 |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Inquisition) | 200 | Skill | — |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Mutants) | 200 | Skill | — |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Xenos) | 200 | Skill | — |
+| [Inquiry](../skills/inquiry-skill.md) +20 | 200 | Skill | Inquiry +10 |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Mercantile) +10 | 200 | Skill | Scholastic Lore (Mercantile) |
+| [Scrutiny](../skills/scrutiny-skill.md) +10 | 200 | Skill | Scrutiny |
+| [Tech Use](../skills/tech-use-skill.md) | 200 | Skill | — |
 | [Decadence](../talents/decadence.md) | 200 | Talent | T 30 |
 | [Quick Draw](../talents/quick-draw.md) | 200 | Talent | — |
-| Forbidden Lore (Archeotech) | 300 | Skill | — |
-| Sleight of Hand | 300 | Skill | — |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Archeotech) | 300 | Skill | — |
+| [Sleight of Hand](../skills/sleight-of-hand-skill.md) | 300 | Skill | — |
 | [Peer (Noble)](../talents/peer.md) | 300 | Talent | Fel 30 |
 | [Peer (Underworld)](../talents/peer.md) | 300 | Talent | Fel 30 |
 

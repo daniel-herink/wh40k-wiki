@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 13
 
-**Skills:** Awareness (Per), Command (Fel), Common Lore (Imperium, Military, Tech, Underworld) (Int), Deceive (Fel)+10, Demolition (Int), Dodge (Ag) +10, Drive (Ground Vehicle), Inquiry (Fel), Intimidate (S), Interrogation (WP), Scrutiny (Per), Silent Move (Ag), Speak Language (Low Gothic) (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Command](../skills/command-skill.md) (Fel), [Common Lore](../skills/common-lore-skill.md) (Imperium, Military, Tech, Underworld) (Int), [Deceive](../skills/deceive-skill.md) (Fel)+10, [Demolition](../skills/demolition-skill.md) (Int), [Dodge](../skills/dodge-skill.md) (Ag) +10, [Drive](../skills/drive-skill.md) (Ground Vehicle), [Inquiry](../skills/inquiry-skill.md) (Fel), [Intimidate](../skills/intimidate-skill.md) (S), [Interrogation](../skills/interrogation-skill.md) (WP), [Scrutiny](../skills/scrutiny-skill.md) (Per), [Silent Move](../skills/silent-move-skill.md) (Ag), [Speak Language](../skills/speak-language-skill.md) (Low Gothic) (Int)
 
 **Talents:** [Basic Weapon Training](../talents/basic-weapon-training.md) (SP, Las), [Melee Weapon Training](../talents/melee-weapon-training.md) (Primitive), [Pistol Training](../talents/pistol-training.md) (SP, Las)
 

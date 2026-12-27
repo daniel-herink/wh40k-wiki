@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 2
 
-**Skills:** Common Lore (Administratum, Imperial Creed, Imperium) (Int) +20, Inquiry (Int) +20, Linguistics (High Gothic, Low Gothic, Imperial Codes) (Int), Logic (Int), Scholastic Lore (Bureaucracy, Heraldry, Imperial Creed, Judgement, Numerology) (Int) +20, Scrutiny (Per) +20, Tech-Use (Int) +10, Trade (Bureaucrat) (Int) +30
+**Skills:** [Common Lore](../skills/common-lore-skill.md) (Administratum, Imperial Creed, Imperium) (Int) +20, [Inquiry](../skills/inquiry-skill.md) (Int) +20, [Linguistics](../skills/linguistics-skill.md) (High Gothic, Low Gothic, Imperial Codes) (Int), [Logic](../skills/logic-skill.md) (Int), [Scholastic Lore](../skills/scholastic-lore-skill.md) (Bureaucracy, Heraldry, Imperial Creed, Judgement, Numerology) (Int) +20, [Scrutiny](../skills/scrutiny-skill.md) (Per) +20, [Tech-Use](../skills/tech-use-skill.md) (Int) +10, [Trade](../skills/trade-skill.md) (Bureaucrat) (Int) +30
 
 **Talents:** [Cold Hearted](../talents/cold-hearted.md)
 

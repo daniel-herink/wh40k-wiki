@@ -3,7 +3,7 @@ title: "Ace (DH2)"
 slug: ace-dh2
 type: dh2-role
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dh2]
 tags: [role, line-dh2]
 sources:
@@ -23,7 +23,7 @@ Expert drivers, pilots, and operators, skilled at communing with the machine spi
 
 **Role Talent:** [Hard Target](../talents/hard-target.md) or [Hotshot Pilot](../talents/hotshot-pilot.md)
 
-**Role Bonus:** _Right Stuff:_ In addition to the normal uses of Fate points (see page 293 of the Dark Heresy Core Rulebook), an Ace character may spend a Fate point to automatically succeed at an Operate or Survival skill test involving vehicles or living steeds with a number of degrees of success equal to his Agility bonus.
+**Role Bonus:** _Right Stuff:_ In addition to the normal uses of Fate points (see page 293 of the Dark Heresy Core Rulebook), an Ace character may spend a Fate point to automatically succeed at an [Operate](../skills/operate-skill.md) or [Survival](../skills/survival-skill.md) skill test involving vehicles or living steeds with a number of degrees of success equal to his Agility bonus.
 
 **Recommended for these backgrounds:** [Imperial Navy](../backgrounds/imperial-navy-dh2.md), [Rogue Trader Fleet](../backgrounds/rogue-trader-fleet-dh2.md)
 

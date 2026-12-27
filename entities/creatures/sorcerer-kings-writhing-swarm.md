@@ -3,7 +3,7 @@ title: "Sorcerer-King\u2019s Writhing Swarm"
 slug: sorcerer-kings-writhing-swarm
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [creature, beasts-and-monsters, line-bc]
 sources:
@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 2
 
-**Skills:** Awareness (Per), Survival (Per)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Survival](../skills/survival-skill.md) (Per)
 
 **Talents:** [Swift Attack](../talents/swift-attack.md)
 

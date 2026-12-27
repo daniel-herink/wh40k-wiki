@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 1
 
-**Skills:** Speak Language (Low Gothic)
+**Skills:** [Speak Language](../skills/speak-language-skill.md) (Low Gothic)
 
 **Talents:** [Heightened Senses](../talents/heightened-senses.md) (Smell), [Natural Weapons](../traits/natural-weapons.md)
 

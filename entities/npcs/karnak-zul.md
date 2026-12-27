@@ -3,7 +3,7 @@ title: "Karnak Zul"
 slug: karnak-zul
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [npc, chaos-space-marines, line-bc]
 sources:
@@ -26,7 +26,7 @@ sources:
 
 **Wounds:** 10
 
-**Skills:** Awareness, Stealth, Charm, Deceive (+10)
+**Skills:** [Awareness](../skills/awareness-skill.md), [Stealth](../skills/stealth-skill.md), [Charm](../skills/charm-skill.md), [Deceive](../skills/deceive-skill.md) (+10)
 
 **Armour:** Psy Field (AP 6)
 

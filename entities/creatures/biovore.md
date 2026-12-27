@@ -26,7 +26,7 @@ sources:
 
 **Wounds:** 40
 
-**Skills:** Awareness (Per) +10, Swim (S)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +10, [Swim](../skills/swim-skill.md) (S)
 
 **Talents:** [Combat Sense](../talents/combat-sense.md)
 

@@ -25,7 +25,7 @@ sources:
 
 **Wounds:** 40
 
-**Skills:** Concealment
+**Skills:** [Concealment](../skills/concealment-skill.md)
 
 **Talents:** [Ambidextrous](../talents/ambidextrous.md), [Dual Strike](../talents/dual-strike.md), [Lightning Attack](../talents/lightning-attack.md), [Rapid Reaction](../talents/rapid-reaction.md), [Two-Weapon Wielder](../talents/two-weapon-wielder.md) (Melee)
 

@@ -43,7 +43,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Total TB:** 5
 
-**Skills:** Awareness (Per)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per)
 
 **Talents:** [Iron Jaw](../talents/iron-jaw.md), [Hardy](../talents/hardy.md), [Resistance](../talents/resistance.md) (Heat)
 
@@ -101,7 +101,7 @@ _Source: RT The Koronus Bestiary, p. 19–20_
 
 **Total TB:** 5
 
-**Skills:** Awareness (Per)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per)
 
 **Talents:** [Iron Jaw](../talents/iron-jaw.md), [Hardy](../talents/hardy.md), [Resistance](../talents/resistance.md) (Heat)
 
@@ -147,7 +147,7 @@ _Source: OW Final Testament, p. 133_
 
 **Total TB:** 6
 
-**Skills:** Awareness (Per)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per)
 
 **Talents:** [Iron Jaw](../talents/iron-jaw.md), [Hardy](../talents/hardy.md), [Resistance](../talents/resistance.md) (Heat)
 

@@ -3,7 +3,7 @@ title: "Acquisitionist (RT)"
 slug: acquisitionist-rt
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [rt]
 tags: [alternate-rank, line-rt]
 sources:
@@ -51,15 +51,15 @@ Careers: [Seneschal](../careers/seneschal-rt.md).
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Ciphers (Underworld) | 100 | Skill | — |
-| Common Lore (Underworld) +10 | 100 | Skill | Common Lore (Underworld) |
-| Drive (Skimmer) | 200 | Skill | — |
-| Forbidden Lore (Pirates) | 200 | Skill | — |
-| Gamble +10 | 200 | Skill | Gamble |
-| Interrogation | 200 | Skill | — |
-| Intimidate | 200 | Skill | — |
-| Secret Tongue (Underdecks) | 200 | Skill | — |
-| Interrogation +10 | 500 | Skill | Interrogation |
+| [Ciphers](../skills/ciphers-skill.md) (Underworld) | 100 | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) (Underworld) +10 | 100 | Skill | Common Lore (Underworld) |
+| [Drive](../skills/drive-skill.md) (Skimmer) | 200 | Skill | — |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Pirates) | 200 | Skill | — |
+| [Gamble](../skills/gamble-skill.md) +10 | 200 | Skill | Gamble |
+| [Interrogation](../skills/interrogation-skill.md) | 200 | Skill | — |
+| [Intimidate](../skills/intimidate-skill.md) | 200 | Skill | — |
+| [Secret Tongue](../skills/secret-tongue-skill.md) (Underdecks) | 200 | Skill | — |
+| [Interrogation](../skills/interrogation-skill.md) +10 | 500 | Skill | Interrogation |
 | [Decadence](../talents/decadence.md) | 100 | Talent | T 30 |
 | [Disturbing Voice](../talents/disturbing-voice.md) | 200 | Talent | — |
 | [Hatred (Criminals, Pirates, or Rogue Trader)](../talents/hatred.md) | 200 | Talents | — |

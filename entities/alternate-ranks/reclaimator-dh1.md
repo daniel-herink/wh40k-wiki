@@ -3,7 +3,7 @@ title: "Reclaimator (DH1)"
 slug: reclaimator-dh1
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh1]
 tags: [alternate-rank, line-dh1]
 sources:
@@ -43,28 +43,28 @@ The most gifted and reckless Reclaimators learn too much, either through acquiri
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Awareness +10 | 100 | Skill | Awareness |
-| Barter | 100 | Skill | — |
-| Charm | 100 | Skill | — |
-| Dodge | 100 | Skill | — |
-| Dodge +10 | 100 | Skill | Dodge |
-| Drive (Ground Vehicle) | 100 | Skill | — |
-| Evaluate | 100 | Skill | — |
-| Search | 100 | Skill | — |
-| Trade (Technomat) | 100 | Skill | — |
-| Trade (Technomat) +10 | 100 | Skill | Trade (Technomat) |
+| [Awareness](../skills/awareness-skill.md) +10 | 100 | Skill | Awareness |
+| [Barter](../skills/barter-skill.md) | 100 | Skill | — |
+| [Charm](../skills/charm-skill.md) | 100 | Skill | — |
+| [Dodge](../skills/dodge-skill.md) | 100 | Skill | — |
+| [Dodge](../skills/dodge-skill.md) +10 | 100 | Skill | Dodge |
+| [Drive](../skills/drive-skill.md) (Ground Vehicle) | 100 | Skill | — |
+| [Evaluate](../skills/evaluate-skill.md) | 100 | Skill | — |
+| [Search](../skills/search-skill.md) | 100 | Skill | — |
+| [Trade](../skills/trade-skill.md) (Technomat) | 100 | Skill | — |
+| [Trade](../skills/trade-skill.md) (Technomat) +10 | 100 | Skill | Trade (Technomat) |
 | [Pistol Training (Las)](../talents/pistol-training.md) | 100 | Talent | — |
 | [Pistol Training (Primitive)](../talents/pistol-training.md) | 100 | Talent | — |
 | [Unremarkable](../talents/unremarkable.md) | 100 | Talent | — |
 | [Sound Constitution](../talents/sound-constitution.md) | 100 | Talent | — |
 | [Sound Constitution](../talents/sound-constitution.md) | 100 | Talent | — |
-| Barter +10 | 200 | Skill | Barter |
-| Chem Use | 200 | Skill | — |
-| Common Lore (Tech) | 200 | Skill | — |
-| Tech Use | 200 | Skill | — |
+| [Barter](../skills/barter-skill.md) +10 | 200 | Skill | Barter |
+| [Chem Use](../skills/chem-use-skill.md) | 200 | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) (Tech) | 200 | Skill | — |
+| [Tech Use](../skills/tech-use-skill.md) | 200 | Skill | — |
 | [Quick Draw](../talents/quick-draw.md) | 200 | Talent | — |
-| Common Lore (Machine Cult) | 300 | Skill | — |
-| Scholastic Lore (Chymistry) | 300 | Skill | — |
-| Tech Use +10 | 300 | Skill | Tech Use |
+| [Common Lore](../skills/common-lore-skill.md) (Machine Cult) | 300 | Skill | — |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Chymistry) | 300 | Skill | — |
+| [Tech Use](../skills/tech-use-skill.md) +10 | 300 | Skill | Tech Use |
 
 _Source: DH1 The Inquisitor's Handbook, p. 77, 78_

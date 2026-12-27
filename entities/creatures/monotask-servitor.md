@@ -3,7 +3,7 @@ title: "Monotask Servitor"
 slug: monotask-servitor
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [creature, servitors-and-servo-skulls, line-dw]
 sources:
@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 15
 
-**Skills:** Awareness (Per), Trade (any one) +10, Trade (Technomat) +10
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Trade](../skills/trade-skill.md) (any one) +10, [Trade](../skills/trade-skill.md) (Technomat) +10
 
 **Traits:** [Machine](../traits/machine.md) (4), [Natural Weapon](../traits/natural-weapons.md) (servo-fist(s)), [Sturdy](../traits/sturdy.md), [Unnatural Strength](../traits/unnatural-characteristic.md) (x2)
 

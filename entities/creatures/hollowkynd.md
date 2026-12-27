@@ -29,7 +29,7 @@ sources:
 
 **Total TB:** 8
 
-**Skills:** Awareness (Per), Dodge (Ag), Intimidate (WP), Logic (Int) +20, Security (Int) +20, Tech-Use (Int) +20
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Dodge](../skills/dodge-skill.md) (Ag), [Intimidate](../skills/intimidate-skill.md) (WP), [Logic](../skills/logic-skill.md) (Int) +20, [Security](../skills/security-skill.md) (Int) +20, [Tech-Use](../skills/tech-use-skill.md) (Int) +20
 
 **Talents:** [Fearless](../talents/fearless.md), [Ferric Summons](../talents/ferric-summons.md), [Flesh Render](../talents/flesh-render.md), [Mimic](../talents/mimic.md)
 
@@ -46,9 +46,9 @@ sources:
 
 **Binary Wail:** As a Standard Action, a Hollowkynd may issue a Binary Wail, affecting all enemies within 30 metres. The Hollowkynd may choose one of the following effects:
 
-- The Hollowkynd makes an Opposed Tech-Use Test to take over control of any servitor. The servitor may act immediately and is under the Hollowkynd’s control until the servitor is deactivated or the Hollowkynd is slain.
-- The Hollowkynd makes an Opposed Tech-Use Test against enemy foes to Jam any and all of their ranged weapons that do not possess the [Reliable](../qualities/reliable-quality.md) Quality within the affected area.
-- The Hollowkynd makes an Opposed Tech-Use Test to Stun any creature with one or more appropriate cybernetic implants (i.e., Logis Implant, Cerebral Implant, etc.) or any creature with the Machine Trait for 1d5 Rounds. Alternatively, instead of causing the Stun effect, the Hollowkynd can choose to afflict the affected creature with Hallucinogenic Effects (see page 150 in the Black Crusade Core Rulebook). The Hollowkynd affects the entire area with a Haywire Field Effect (see page 151 in the Black Crusade Core Rulebook). Against normal technology, a Hollowkynd using its Binary Wail has the same effect as a Scrap Code Generator (see page 186 in the Black Crusade Core Rulebook).
+- The Hollowkynd makes an Opposed [Tech-Use](../skills/tech-use-skill.md) Test to take over control of any servitor. The servitor may act immediately and is under the Hollowkynd’s control until the servitor is deactivated or the Hollowkynd is slain.
+- The Hollowkynd makes an Opposed [Tech-Use](../skills/tech-use-skill.md) Test against enemy foes to Jam any and all of their ranged weapons that do not possess the [Reliable](../qualities/reliable-quality.md) Quality within the affected area.
+- The Hollowkynd makes an Opposed [Tech-Use](../skills/tech-use-skill.md) Test to Stun any creature with one or more appropriate cybernetic implants (i.e., Logis Implant, Cerebral Implant, etc.) or any creature with the Machine Trait for 1d5 Rounds. Alternatively, instead of causing the Stun effect, the Hollowkynd can choose to afflict the affected creature with Hallucinogenic Effects (see page 150 in the Black Crusade Core Rulebook). The Hollowkynd affects the entire area with a Haywire Field Effect (see page 151 in the Black Crusade Core Rulebook). Against normal technology, a Hollowkynd using its Binary Wail has the same effect as a Scrap Code Generator (see page 186 in the Black Crusade Core Rulebook).
 
 _Source: BC Tome of Fate, p. 93_
 

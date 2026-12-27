@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 3
 
-**Skills:** Athletics (S), Awareness (Per), Dodge +10 (Ag), Forbidden Lore (Daemonology) (Int) +20, Forbidden Lore (Occult) (Int), Intimidate (S), Linguistics (Int) (Low Gothic), Medicae (Int) +10, Parry, (WS), Survival (Per) +10, Tech-Use (Int) +10, Trade (Armourer) (Int) +10, Trade (Technomat) (Int) +10
+**Skills:** [Athletics](../skills/athletics-skill.md) (S), [Awareness](../skills/awareness-skill.md) (Per), [Dodge](../skills/dodge-skill.md) +10 (Ag), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Daemonology) (Int) +20, [Forbidden Lore](../skills/forbidden-lore-skill.md) (Occult) (Int), [Intimidate](../skills/intimidate-skill.md) (S), [Linguistics](../skills/linguistics-skill.md) (Int) (Low Gothic), [Medicae](../skills/medicae-skill.md) (Int) +10, [Parry](../skills/parry-skill.md), (WS), [Survival](../skills/survival-skill.md) (Per) +10, [Tech-Use](../skills/tech-use-skill.md) (Int) +10, [Trade](../skills/trade-skill.md) (Armourer) (Int) +10, [Trade](../skills/trade-skill.md) (Technomat) (Int) +10
 
 **Talents:** [Ambidextrous](../talents/ambidextrous.md), [Armour-Monger](../talents/armour-monger.md), [Flesh Render](../talents/flesh-render.md), [Frenzy](../talents/frenzy.md), [Hatred](../talents/hatred.md) (Followers of Slaanesh), [Heightened Senses](../talents/heightened-senses.md) (Hearing), [Jaded](../talents/jaded.md), [Quick Draw](../talents/quick-draw.md), [Unarmed Warrior](../talents/unarmed-warrior.md)
 

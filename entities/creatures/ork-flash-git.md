@@ -26,7 +26,7 @@ sources:
 
 **Armour:** Kustom Voidsuit with extra armour plates (Body 7, Head 5, Arms 4, Legs 4)
 
-**Skills:** Awareness (Per) +10, Barter (Fel) +10, Command (Fel) +10, Dodge (Ag), Intimidate (S) +20, Lore: Common (Ork) (Int), Sleight of Hand (Ag), Speak Language (Ork) (Int), Tech-Use (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +10, [Barter](../skills/barter-skill.md) (Fel) +10, [Command](../skills/command-skill.md) (Fel) +10, [Dodge](../skills/dodge-skill.md) (Ag), [Intimidate](../skills/intimidate-skill.md) (S) +20, [Lore: Common](../skills/common-lore-skill.md) (Ork) (Int), [Sleight of Hand](../skills/sleight-of-hand-skill.md) (Ag), [Speak Language](../skills/speak-language-skill.md) (Ork) (Int), [Tech-Use](../skills/tech-use-skill.md) (Int)
 
 **Talents:** [Bulging Biceps](../talents/bulging-biceps.md), [Crushing Blow](../talents/crushing-blow.md), [Furious Assault](../talents/furious-assault.md), [Hardy](../talents/hardy.md), [Iron Jaw](../talents/iron-jaw.md), [Street Fighting](../talents/street-fighting.md), [Swift Attack](../talents/swift-attack.md), [Talented](../talents/talented.md) (Intimidate), [True Grit](../talents/true-grit.md)
 
@@ -49,7 +49,7 @@ sources:
 - Shootier: Increase damage to 1d10+12 I.
 - Blasta: Increase Pen to 1d10, change damage type to Energy and add the [Overheats](../qualities/overheats-quality.md) quality.
 
-**Lissen Ta Me Coz I’z Da Biggest!:** Ork Flash Gitz may use the Intimidate Skill in place of the Command Skill when interacting with other greenskins. In addition, as a Full Action, a Flash Git may bellow commands and threaten extreme violence to a single greenskin Horde within 10m, requiring a Challenging (+0) Intimidate Test. If successful, that Horde immediately recovers 1d5 Magnitude, +1 for every Degree of Success.
+**Lissen Ta Me Coz I’z Da Biggest!:** Ork Flash Gitz may use the [Intimidate](../skills/intimidate-skill.md) Skill in place of the [Command](../skills/command-skill.md) Skill when interacting with other greenskins. In addition, as a Full Action, a Flash Git may bellow commands and threaten extreme violence to a single greenskin Horde within 10m, requiring a Challenging (+0) Intimidate Test. If successful, that Horde immediately recovers 1d5 Magnitude, +1 for every Degree of Success.
 
 _Source: DW Ark of Lost Souls, p. 122_
 

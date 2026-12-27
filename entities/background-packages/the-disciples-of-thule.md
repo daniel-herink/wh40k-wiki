@@ -3,7 +3,7 @@ title: "The Disciples of Thule"
 slug: the-disciples-of-thule
 type: background-package
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dh1]
 tags: [background-package, line-dh1]
 sources:
@@ -24,7 +24,7 @@ Dark Heresy [background package](background-packages.md), chosen at character cr
 
 **Characteristics:** Reduce starting Weapon Skill and Perception each by –5.
 
-**Skills:** You gain Common Lore (Machine Cult) (Int), Evaluate (Int), Forbidden Lore (Archaeotech) (Int), Logic (Int), and Scholastic Lore (Cryptology) (Int) as bonus Skills.
+**Skills:** You gain [Common Lore](../skills/common-lore-skill.md) (Machine Cult) (Int), [Evaluate](../skills/evaluate-skill.md) (Int), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Archaeotech) (Int), [Logic](../skills/logic-skill.md) (Int), and [Scholastic Lore](../skills/scholastic-lore-skill.md) (Cryptology) (Int) as bonus Skills.
 
 ## Background
 

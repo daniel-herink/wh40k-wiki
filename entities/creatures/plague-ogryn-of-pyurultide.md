@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 10
 
-**Skills:** Intimidate (S) +10, Survival (Per)
+**Skills:** [Intimidate](../skills/intimidate-skill.md) (S) +10, [Survival](../skills/survival-skill.md) (Per)
 
 **Talents:** [Crushing Blow](../talents/crushing-blow.md), [Die Hard](../talents/die-hard.md), [Fearless](../talents/fearless.md), [Iron Jaw](../talents/iron-jaw.md), [Resistance](../talents/resistance.md) (Poison), [Swift Attack](../talents/swift-attack.md), [True Grit](../talents/true-grit.md)
 

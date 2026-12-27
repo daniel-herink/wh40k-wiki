@@ -104,7 +104,7 @@ Rank 9, 13,000–16,999 xp.
 | [Basic Weapons Expertise](../talents/basic-weapons-expertise-ascension.md) | 500 | Paragon Talent | — |
 | [Heroic Leadership](../talents/heroic-leadership.md) | 700 | Paragon Talent | Fellowship 30, Willpower 30, Command |
 | [Melee Weapon Expertise](../talents/melee-weapon-expertise-ascension.md) | 500 | Paragon Talent | — |
-| Secret Tongue (Throne Agent) | 500 | Skill | — |
+| [Secret Tongue](../skills/secret-tongue-skill.md) (Throne Agent) | 500 | Skill | — |
 | [Exotic Weapon Training (Choose One)](../talents/exotic-weapon-training.md) | 500 | Talent | — |
 | [Faith Talent](../talents/faith-talents.md) | 700 | Talent | — |
 | [Sound Constitution](../talents/sound-constitution.md) | 500 | Talent | — |

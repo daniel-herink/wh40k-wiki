@@ -46,7 +46,7 @@ sources:
 
 ### Special rules
 
-Although it is a Wheeled Vehicle, Tauros Assault Vehicles are treated as Tracked Vehicles for the purposes of Tests involving Difficult Terrain and when determining how much slower they get when suffering critical damage. Additionally they ignore the usual penalties to Operate Tests that Wheeled Vehicles normally suffer when taking Motive Systems Damage.
+Although it is a Wheeled Vehicle, Tauros Assault Vehicles are treated as Tracked Vehicles for the purposes of Tests involving Difficult Terrain and when determining how much slower they get when suffering critical damage. Additionally they ignore the usual penalties to [Operate](../skills/operate-skill.md) Tests that Wheeled Vehicles normally suffer when taking Motive Systems Damage.
 
 ## Description
 

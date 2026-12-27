@@ -3,7 +3,7 @@ title: "Justice, Not Law"
 slug: justice-not-law
 type: background-package
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dh1]
 tags: [background-package, line-dh1]
 sources:
@@ -21,7 +21,7 @@ Dark Heresy [background package](background-packages.md), chosen at character cr
 
 ## Effects
 
-**Skills:** Deceive (Fel) and Intimidate (Str).
+**Skills:** [Deceive](../skills/deceive-skill.md) (Fel) and Intimidate (Str).
 
 **Talents:** You start the game with [Peer](../talents/peer.md) (Underworld).
 

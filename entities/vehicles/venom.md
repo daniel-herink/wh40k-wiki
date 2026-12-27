@@ -59,7 +59,7 @@ sources:
 
 **Passenger-Operated Weaponry:** Weapons noted as passenger-operated may only be fired by characters travelling in the passenger section of the vehicle, using that passenger’s Ballistic Skill.
 
-**Precarious Mount:** When an enemy makes a Fully Automatic Attack Action against a Venom, every third hit strikes one of the passengers instead of the vehicle itself. However, a passenger may disembark from a Venom as a Free Action by making a Challenging (+0) Acrobatics Test; if the passenger fails this Test, then a moment’s hesitation and an awkward landing increase the time taken to disembark to a Half Action.
+**Precarious Mount:** When an enemy makes a Fully Automatic Attack Action against a Venom, every third hit strikes one of the passengers instead of the vehicle itself. However, a passenger may disembark from a Venom as a Free Action by making a Challenging (+0) [Acrobatics](../skills/acrobatics-skill.md) Test; if the passenger fails this Test, then a moment’s hesitation and an awkward landing increase the time taken to disembark to a Half Action.
 
 ### Description
 

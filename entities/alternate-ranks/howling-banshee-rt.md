@@ -3,7 +3,7 @@ title: "Howling Banshee (RT)"
 slug: howling-banshee-rt
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt]
 tags: [alternate-rank, line-rt, fan-made]
 authority: fan
@@ -35,15 +35,15 @@ Talents and traits introduced here: [Shield of Grace](../talents/shield-of-grace
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Acrobatics | 200 | Skill | — |
-| Acrobatics +10 | 200 | Skill | Acrobatics |
-| Acrobatics +20 | 200 | Skill | Acrobatics +10 |
-| Intimidate | 200 | Skill | — |
-| Intimidate +10 | 200 | Skill | Intimidate |
-| Intimidate +20 | 200 | Skill | Intimidate +10 |
-| Dodge +10 | 200 | Skill | Dodge |
-| Contortionist | 200 | Skill | — |
-| Charm | 200 | Skill | — |
+| [Acrobatics](../skills/acrobatics-skill.md) | 200 | Skill | — |
+| [Acrobatics](../skills/acrobatics-skill.md) +10 | 200 | Skill | Acrobatics |
+| [Acrobatics](../skills/acrobatics-skill.md) +20 | 200 | Skill | Acrobatics +10 |
+| [Intimidate](../skills/intimidate-skill.md) | 200 | Skill | — |
+| [Intimidate](../skills/intimidate-skill.md) +10 | 200 | Skill | Intimidate |
+| [Intimidate](../skills/intimidate-skill.md) +20 | 200 | Skill | Intimidate +10 |
+| [Dodge](../skills/dodge-skill.md) +10 | 200 | Skill | Dodge |
+| [Contortionist](../skills/contortionist-skill.md) | 200 | Skill | — |
+| [Charm](../skills/charm-skill.md) | 200 | Skill | — |
 | [Ambidextrous](../talents/ambidextrous.md) | 500 | Talent | Ag 30 |
 | [Assassin Strike](../talents/assassin-strike.md) | 500 | Talent | Ag 40, Acrobatics |
 | [Berserk Charge](../talents/berserk-charge.md) | 500 | Talent | — |

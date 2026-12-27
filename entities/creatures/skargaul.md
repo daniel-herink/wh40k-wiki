@@ -30,7 +30,7 @@ sources:
 
 **Armour:** none, total defence 4
 
-**Skills:** Dodge (Ag), Survival (Per) +10
+**Skills:** [Dodge](../skills/dodge-skill.md) (Ag), [Survival](../skills/survival-skill.md) (Per) +10
 
 **Talents:** [Assassin Strike](../talents/assassin-strike.md), [Hard Target](../talents/hard-target.md), [Step Aside](../talents/step-aside.md)
 

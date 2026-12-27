@@ -3,7 +3,7 @@ title: "Deathwatch Dreadnought (DW)"
 slug: deathwatch-dreadnought-dw
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dw]
 tags: [advanced-speciality, line-dw]
 sources:
@@ -60,10 +60,10 @@ In addition to the Dreadnought-specific advance table above, Dreadnoughts can be
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Lore: Common (Any) | 600 | Skill | — |
-| Lore: Forbidden (Any) | 600 | Skill | — |
-| Lore: Scholastic (Any) | 600 | Skill | — |
-| Tactics (Any) | 600 | Skill | — |
+| [Lore: Common](../skills/common-lore-skill.md) (Any) | 600 | Skill | — |
+| [Lore: Forbidden](../skills/forbidden-lore-skill.md) (Any) | 600 | Skill | — |
+| [Lore: Scholastic](../skills/scholastic-lore-skill.md) (Any) | 600 | Skill | — |
+| [Tactics](../skills/tactics-skill.md) (Any) | 600 | Skill | — |
 | [Berserk Charge](../talents/berserk-charge.md) | 1000 | Talent | — |
 | [Cleanse and Purify](../talents/cleanse-and-purify.md) | 1000 | Talent | — |
 | [Crushing Blow](../talents/crushing-blow.md) | 1000 | Talent | — |

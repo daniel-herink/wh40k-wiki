@@ -46,7 +46,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Wounds:** 35
 
-**Skills:** Acrobatics (Ag) +10, Awareness (Per) +10, Barter (Fel), Climb (S) +10, Command (Fel) +10, Concealment (Ag) +20, Dodge (Ag) +10, Silent Move (Ag) +20, Scrutiny (Per), Speak Language (Low Gothic, Kroot, Tau) (Int), Tracking (Int) +10, Survival (Int) +20
+**Skills:** [Acrobatics](../skills/acrobatics-skill.md) (Ag) +10, [Awareness](../skills/awareness-skill.md) (Per) +10, [Barter](../skills/barter-skill.md) (Fel), [Climb](../skills/climb-skill.md) (S) +10, [Command](../skills/command-skill.md) (Fel) +10, [Concealment](../skills/concealment-skill.md) (Ag) +20, [Dodge](../skills/dodge-skill.md) (Ag) +10, [Silent Move](../skills/silent-move-skill.md) (Ag) +20, [Scrutiny](../skills/scrutiny-skill.md) (Per), [Speak Language](../skills/speak-language-skill.md) (Low Gothic, Kroot, Tau) (Int), [Tracking](../skills/tracking-skill.md) (Int) +10, [Survival](../skills/survival-skill.md) (Int) +20
 
 **Talents:** [Basic Weapon Training](../talents/basic-weapon-training.md) (SP, Primitive), [Combat Sense](../talents/combat-sense.md), [Exotic Weapon Training](../talents/exotic-weapon-training.md) (Kroot Rifle, Tau Pulse Weapons), [Furious Assault](../talents/furious-assault.md), [Hyperactive Nymune Organ](../talents/hyperactive-nymune-organ.md), [Kroot Leap](../talents/kroot-leap.md), [Leap Up](../talents/leap-up.md), [Lightning Attack](../talents/lightning-attack.md), [Lightning Reflexes](../talents/lightning-reflexes.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Universal), [Resistance](../talents/resistance.md) (Fear), [Swift Attack](../talents/swift-attack.md), [Touched by the Fates](../talents/touched-by-the-fates.md) (2 Fate Points)
 
@@ -84,7 +84,7 @@ Kroot are infamous for their practice of devouring the corpses of their foes. If
 
 #### Fieldcraft
 
-Kroot gain a +10 bonus to all Concealment, Shadowing, and Silent Move Tests. In addition, Kroot treat forests, jungles, and similar environments as open terrain.
+Kroot gain a +10 bonus to all [Concealment](../skills/concealment-skill.md), [Shadowing](../skills/shadowing-skill.md), and [Silent Move](../skills/silent-move-skill.md) Tests. In addition, Kroot treat forests, jungles, and similar environments as open terrain.
 
 #### Kroot Physiology
 
@@ -108,7 +108,7 @@ The following Traits are only for Kroot Shapers.
 
 #### Instinctual Understanding (Trait)
 
-The Shaper may select one target that he can see. If the Shaper has previously devoured an example of the target’s race, the Shaper may make a Challenging (+0) Scrutiny Test against the target as a Half Action. If successful, the Shaper may determine the number of Wounds that the target possesses, and may further determine a number of the target’s characteristic bonuses equal to the degrees of success on the Scrutiny Test. The Shaper may select which characteristic bonuses he discovers when using this ability. The Shaper may use this ability once per target per encounter.
+The Shaper may select one target that he can see. If the Shaper has previously devoured an example of the target’s race, the Shaper may make a Challenging (+0) [Scrutiny](../skills/scrutiny-skill.md) Test against the target as a Half Action. If successful, the Shaper may determine the number of Wounds that the target possesses, and may further determine a number of the target’s characteristic bonuses equal to the degrees of success on the Scrutiny Test. The Shaper may select which characteristic bonuses he discovers when using this ability. The Shaper may use this ability once per target per encounter.
 
 #### Shamanic Powers (Trait)
 
@@ -120,7 +120,7 @@ The Shaper’s rituals are attuned to asking the warrior spirits of his ancestor
 
 #### Blood of the Stalker
 
-The Shaper daubs the blood of a local predator upon his exposed skin and those of his allies, cawing a prayer to gain the favour of his ancestors in the coming hunt. The Shaper may apply this Talent to himself and a number of Kroot equal to his Willpower Bonus. The Shaper may apply the benefits of this Talent to non-Kroot allies, but he must first pass a Challenging (+0) Willpower Test. Those who benefit from this ritual gain an additional degree of success on any passed Concealment, Shadowing, or Silent Move Tests.
+The Shaper daubs the blood of a local predator upon his exposed skin and those of his allies, cawing a prayer to gain the favour of his ancestors in the coming hunt. The Shaper may apply this Talent to himself and a number of Kroot equal to his Willpower Bonus. The Shaper may apply the benefits of this Talent to non-Kroot allies, but he must first pass a Challenging (+0) Willpower Test. Those who benefit from this ritual gain an additional degree of success on any passed [Concealment](../skills/concealment-skill.md), [Shadowing](../skills/shadowing-skill.md), or [Silent Move](../skills/silent-move-skill.md) Tests.
 
 #### Prophetic Dreams
 
@@ -160,7 +160,7 @@ _Source: DW Mark of the Xenos, p. 20–23_
 
 **Armour:** Hide Armour (Body 2; Primitive)
 
-**Skills:** Acrobatics (Ag) +10, Awareness (Per) +10, Barter (Fel), Climb (S) +10, Command (Fel) +10, Concealment (Ag) +20, Dodge (Ag) +10, Silent Move (Ag) +20, Scrutiny (Per), Speak Language (Low Gothic, Kroot, Tau) (Int), Tracking (Int) +10, Survival (Int) +20
+**Skills:** [Acrobatics](../skills/acrobatics-skill.md) (Ag) +10, [Awareness](../skills/awareness-skill.md) (Per) +10, [Barter](../skills/barter-skill.md) (Fel), [Climb](../skills/climb-skill.md) (S) +10, [Command](../skills/command-skill.md) (Fel) +10, [Concealment](../skills/concealment-skill.md) (Ag) +20, [Dodge](../skills/dodge-skill.md) (Ag) +10, [Silent Move](../skills/silent-move-skill.md) (Ag) +20, [Scrutiny](../skills/scrutiny-skill.md) (Per), [Speak Language](../skills/speak-language-skill.md) (Low Gothic, Kroot, Tau) (Int), [Tracking](../skills/tracking-skill.md) (Int) +10, [Survival](../skills/survival-skill.md) (Int) +20
 
 **Talents:** [Combat Sense](../talents/combat-sense.md), [Furious Assault](../talents/furious-assault.md), [Hyperactive Nymune Organ](../talents/hyperactive-nymune-organ.md), [Kroot Leap](../talents/kroot-leap.md), [Leap Up](../talents/leap-up.md), [Lightning Attack](../talents/lightning-attack.md), [Lightning Reflexes](../talents/lightning-reflexes.md), [Resistance](../talents/resistance.md) (Fear), [Swift Attack](../talents/swift-attack.md)
 
@@ -198,7 +198,7 @@ _Source: DW Rising Tempest, p. 131_
 
 **Total TB:** 4
 
-**Skills:** Athletics (S), Awareness (Per), Common Lore (Asphodel Myth, Kroot Religion) (Int), Dodge +10 (Ag), Scholastic Lore (Kroot Physiology) (Int) +20, Stealth (Ag) +10, Survival (Per) +20
+**Skills:** [Athletics](../skills/athletics-skill.md) (S), [Awareness](../skills/awareness-skill.md) (Per), [Common Lore](../skills/common-lore-skill.md) (Asphodel Myth, Kroot Religion) (Int), [Dodge](../skills/dodge-skill.md) +10 (Ag), [Scholastic Lore](../skills/scholastic-lore-skill.md) (Kroot Physiology) (Int) +20, [Stealth](../skills/stealth-skill.md) (Ag) +10, [Survival](../skills/survival-skill.md) (Per) +20
 
 **Talents:** [Counter-Attack](../talents/counter-attack.md), [Furious Assault](../talents/furious-assault.md), [Lightning Reflexes](../talents/lightning-reflexes.md), [Sure Strike](../talents/sure-strike.md), [Swift Attack](../talents/swift-attack.md)
 
@@ -238,7 +238,7 @@ _Source: BC Tome of Blood, p. 79_
 
 **Total TB:** 4
 
-**Skills:** Acrobatics (Ag), Athletics (S) +10, Awareness (Per) +10, Command (Fel) +10, Commerce (Int), Dodge (Ag) +10, Linguistics (Kroot, Tau, Low Gothic) (Int), Logic (Int), Stealth (Ag) +20, Survival (Int) +30
+**Skills:** [Acrobatics](../skills/acrobatics-skill.md) (Ag), [Athletics](../skills/athletics-skill.md) (S) +10, [Awareness](../skills/awareness-skill.md) (Per) +10, [Command](../skills/command-skill.md) (Fel) +10, [Commerce](../skills/commerce-skill.md) (Int), [Dodge](../skills/dodge-skill.md) (Ag) +10, [Linguistics](../skills/linguistics-skill.md) (Kroot, Tau, Low Gothic) (Int), [Logic](../skills/logic-skill.md) (Int), [Stealth](../skills/stealth-skill.md) (Ag) +20, [Survival](../skills/survival-skill.md) (Int) +30
 
 **Talents:** [Crippling Strike](../talents/crippling-strike.md), [Exotic Weapons Training](../talents/exotic-weapon-training.md) (Kroot Rifle), [Foresight](../talents/foresight.md), [Furious Assault](../talents/furious-assault.md), [Leap Up](../talents/leap-up.md), [Lightning Attack](../talents/lightning-attack.md), [Lightning Reflexes](../talents/lightning-reflexes.md), [Resistance](../talents/resistance.md) (Fear), [Sprint](../talents/sprint.md), [Weapon Training](../talents/weapon-training.md) (Low Tech)
 
@@ -310,7 +310,7 @@ _Source: OW Enemies of the Imperium, p. 99–100_
 | Armour | — | — | — | 2 | — | — |
 | Total defence | 4 | 4 | 4 | 6 | 4 | 4 |
 
-**Skills:** Acrobatics (Ag), Athletics (S) +10, Awareness (Per) +10, Command (Fel) +10, Dodge (Ag) +10, Stealth (Ag) +20, Survival (Int) +30
+**Skills:** [Acrobatics](../skills/acrobatics-skill.md) (Ag), [Athletics](../skills/athletics-skill.md) (S) +10, [Awareness](../skills/awareness-skill.md) (Per) +10, [Command](../skills/command-skill.md) (Fel) +10, [Dodge](../skills/dodge-skill.md) (Ag) +10, [Stealth](../skills/stealth-skill.md) (Ag) +20, [Survival](../skills/survival-skill.md) (Int) +30
 
 **Talents:** [Furious Assault](../talents/furious-assault.md), [Leap Up](../talents/leap-up.md), [Sprint](../talents/sprint.md), [Swift Attack](../talents/swift-attack.md)
 

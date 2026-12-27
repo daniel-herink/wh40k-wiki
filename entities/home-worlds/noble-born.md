@@ -3,7 +3,7 @@ title: "Noble Born"
 slug: noble-born
 type: home-world
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dh1, rt]
 tags: [home-world, line-dh1, line-rt]
 sources:
@@ -54,7 +54,7 @@ Dark Heresy background packages that require this home world: [Scholar of the Co
 
 Nobles are schooled in how to comport themselves in all manner of formal situations.
 
-**Effect:** You gain a +10 bonus on Charm, Deceive and Scrutiny Tests when dealing with high authority and in formal situations.
+**Effect:** You gain a +10 bonus on [Charm](../skills/charm-skill.md), [Deceive](../skills/deceive-skill.md) and [Scrutiny](../skills/scrutiny-skill.md) Tests when dealing with high authority and in formal situations.
 
 #### Supremely Connected
 
@@ -116,7 +116,7 @@ _Source: DH1 The Inquisitor's Handbook, p. 16–18_
 
 **Characteristic Modifiers:** –5 Willpower, +5 Fellowship
 
-**Starting Skills:** Noble born characters begin play with Literacy (Int), Speak Language (High Gothic) (Int), and Speak Language (Low Gothic) (Int) as untrained Basic Skills.
+**Starting Skills:** Noble born characters begin play with [Literacy](../skills/literacy-skill.md) (Int), [Speak Language](../skills/speak-language-skill.md) (High Gothic) (Int), and [Speak Language](../skills/speak-language-skill.md) (Low Gothic) (Int) as untrained Basic Skills.
 
 **Starting Wounds:** Noble born characters double their starting Toughness Bonus and add 1d5 to the result to determine their starting number of Wounds.
 

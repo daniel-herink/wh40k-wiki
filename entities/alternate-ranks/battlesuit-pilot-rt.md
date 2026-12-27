@@ -3,7 +3,7 @@ title: "Battlesuit Pilot (RT)"
 slug: battlesuit-pilot-rt
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [rt]
 tags: [alternate-rank, line-rt]
 sources:
@@ -43,10 +43,10 @@ Talents and traits introduced here: [Advanced Battlesuit Training](../talents/ad
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Pilot (Personal) | 100 | Skill | — |
-| Pilot (Personal) +10 | 200 | Skill | Pilot (Personal) |
+| [Pilot](../skills/pilot-skill.md) (Personal) | 100 | Skill | — |
+| [Pilot](../skills/pilot-skill.md) (Personal) +10 | 200 | Skill | Pilot (Personal) |
 | [Guardian](../talents/guardian.md) | 200 | Talent | Ag 40 |
-| Pilot (Personal) +20 | 300 | Skill | Pilot (Personal) +10 |
+| [Pilot](../skills/pilot-skill.md) (Personal) +20 | 300 | Skill | Pilot (Personal) +10 |
 | [Advanced Battlesuit Training](../talents/advanced-battlesuit-training.md) | 300 | Talent | Ag 40, Pilot (Personal) +10 |
 | [Cleanse and Purify](../talents/cleanse-and-purify.md) | 300 | Talent | Flame Weapon Training (Universal) |
 | [Dual Shot](../talents/dual-shot.md) | 300 | Talent | Ag 40, Two-Weapon Wielder |

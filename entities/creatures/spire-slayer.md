@@ -26,7 +26,7 @@ sources:
 
 **Wounds:** 80
 
-**Skills:** Acrobatics (Ag) +20, Awareness (Per) +10, Climb (S) +20, Concealment (Ag) +20, Dodge (Ag) +10, Forbidden Lore (Daemons, Warp) Int +20, Security (Int), Silent Move (Ag) +20, Shadowing (Ag) +20, Survival (Int), Swim (S), Tech-Use (Int) +10
+**Skills:** [Acrobatics](../skills/acrobatics-skill.md) (Ag) +20, [Awareness](../skills/awareness-skill.md) (Per) +10, [Climb](../skills/climb-skill.md) (S) +20, [Concealment](../skills/concealment-skill.md) (Ag) +20, [Dodge](../skills/dodge-skill.md) (Ag) +10, [Forbidden Lore](../skills/forbidden-lore-skill.md) (Daemons, Warp) Int +20, [Security](../skills/security-skill.md) (Int), [Silent Move](../skills/silent-move-skill.md) (Ag) +20, [Shadowing](../skills/shadowing-skill.md) (Ag) +20, [Survival](../skills/survival-skill.md) (Int), [Swim](../skills/swim-skill.md) (S), [Tech-Use](../skills/tech-use-skill.md) (Int) +10
 
 **Talents:** [Ambidextrous](../talents/ambidextrous.md), [Assassin Strike](../talents/assassin-strike.md), [Combat Master](../talents/combat-master.md), [Crushing Blow](../talents/crushing-blow.md), [Dual Strike](../talents/dual-strike.md), [Fearless](../talents/fearless.md), [Leap Up](../talents/leap-up.md), [Lightning Attack](../talents/lightning-attack.md), [Lightning Reflexes](../talents/lightning-reflexes.md), [Preternatural Speed](../talents/preternatural-speed.md), [Sprint](../talents/sprint.md), [Step Aside](../talents/step-aside.md), [Swift Attack](../talents/swift-attack.md), [Wall of Steel](../talents/wall-of-steel.md)
 

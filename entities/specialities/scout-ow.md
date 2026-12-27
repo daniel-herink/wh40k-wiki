@@ -37,7 +37,7 @@ These are the Advances that the Scout can purchase to enhance the abilities of h
 
 **Cost:** 300 xp
 
-As long as the Scout’s Comrade is within Cohesion, the Scout gains a +10 bonus to Stealth and Survival Tests and imposes an additional –20 penalty on anyone attempting to use the Tracking Special Use of the Survival Skill to follow him.
+As long as the Scout’s Comrade is within Cohesion, the Scout gains a +10 bonus to [Stealth](../skills/stealth-skill.md) and [Survival](../skills/survival-skill.md) Tests and imposes an additional –20 penalty on anyone attempting to use the Tracking Special Use of the Survival Skill to follow him.
 
 ### Silent Ambush
 

@@ -25,7 +25,7 @@ sources:
 
 **Wounds:** 14
 
-**Skills:** Awareness (Per), Chem-Use (Int), Command (Fel) +20, Literacy (Int), Speak Language (Low Gothic), Tech-Use (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Chem-Use](../skills/chem-use-skill.md) (Int), [Command](../skills/command-skill.md) (Fel) +20, [Literacy](../skills/literacy-skill.md) (Int), [Speak Language](../skills/speak-language-skill.md) (Low Gothic), [Tech-Use](../skills/tech-use-skill.md) (Int)
 
 **Talents:** [Air of Authority](../talents/air-of-authority.md)
 

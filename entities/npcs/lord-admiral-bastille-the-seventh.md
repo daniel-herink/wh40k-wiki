@@ -27,7 +27,7 @@ sources:
 
 **Profit Factor:** 50
 
-**Skills:** Awareness (Per), Climb (S), Command (Fel) +20, Common Lore (Imperium, Void, Imperial Navy, War) (Int) +20, Drive (Ground, Skimmer), Intimidate (S), Navigation (Stellar) (Int) +20, Pilot (Flyers, Star Craft) +20, Speak Language (High Gothic, Low Gothic) (Int) +10, Speak Language (High Gothic, Trader’s Cant) (Int), Tech-Use
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Climb](../skills/climb-skill.md) (S), [Command](../skills/command-skill.md) (Fel) +20, [Common Lore](../skills/common-lore-skill.md) (Imperium, Void, Imperial Navy, War) (Int) +20, [Drive](../skills/drive-skill.md) (Ground, Skimmer), [Intimidate](../skills/intimidate-skill.md) (S), [Navigation](../skills/navigation-skill.md) (Stellar) (Int) +20, [Pilot](../skills/pilot-skill.md) (Flyers, Star Craft) +20, [Speak Language](../skills/speak-language-skill.md) (High Gothic, Low Gothic) (Int) +10, [Speak Language](../skills/speak-language-skill.md) (High Gothic, Trader’s Cant) (Int), [Tech-Use](../skills/tech-use-skill.md)
 
 **Talents:** [Air of Authority](../talents/air-of-authority.md), [Ambidextrous](../talents/ambidextrous.md), [Basic Weapon Training](../talents/basic-weapon-training.md) (Las, SP, Bolt), [Blademaster](../talents/blademaster.md), [Counter Attack](../talents/counter-attack.md), [Iron Discipline](../talents/iron-discipline.md), [Into the Jaws of Hell](../talents/into-the-jaws-of-hell.md), [Nerves of Steel](../talents/nerves-of-steel.md), Master
 

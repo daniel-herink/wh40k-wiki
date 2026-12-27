@@ -3,7 +3,7 @@ title: "Snotling Mob"
 slug: snotling-mob
 type: creature
 created: 2026-12-24
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [rt]
 tags: [creature, orks, line-rt]
 sources:
@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 2
 
-**Skills:** Climb (S), Concealment (Ag)
+**Skills:** [Climb](../skills/climb-skill.md) (S), [Concealment](../skills/concealment-skill.md) (Ag)
 
 **Talents:** [Fearless](../talents/fearless.md)
 

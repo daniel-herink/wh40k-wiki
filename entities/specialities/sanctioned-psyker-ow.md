@@ -22,7 +22,7 @@ Only War [Support Specialist speciality](specialities.md).
 
 **Starting Aptitudes:** Intelligence, Knowledge, Perception, Psyker, Strength, Willpower.
 
-**Starting Skills:** Common Lore (Adeptus Astra Telepathica), Forbidden Lore (Psykers), Psyniscience, Scholastic Lore (Cryptology).
+**Starting Skills:** [Common Lore](../skills/common-lore-skill.md) (Adeptus Astra Telepathica), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Psykers), [Psyniscience](../skills/psyniscience-skill.md), [Scholastic Lore](../skills/scholastic-lore-skill.md) (Cryptology).
 
 **Starting Talents:** [Heightened Senses](../talents/heightened-senses.md) (Hearing), Up to 400 xp worth of Psychic Powers (see Chapter VII: Psychic Powers), [Weapon Training](../talents/weapon-training.md) (Las or Solid Projectile, Low-Tech).
 
@@ -76,9 +76,9 @@ The Sanctioned Psyker’s Comrade keeps him in check, but he also keeps him prot
 | Perception – Intermediate | Characteristic | Perception – Simple |
 | Willpower – Simple | Characteristic | — |
 | Willpower – Intermediate | Characteristic | Willpower – Simple |
-| Common Lore (Adeptus Astra Telepathica) +10 | Skill | Common Lore (Adeptus Astra Telepathica) |
-| Forbidden Lore (Psykers) +10 | Skill | Forbidden Lore (Psykers) |
-| Psyniscience +10 | Skill | Psyniscience |
+| [Common Lore](../skills/common-lore-skill.md) (Adeptus Astra Telepathica) +10 | Skill | Common Lore (Adeptus Astra Telepathica) |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Psykers) +10 | Skill | Forbidden Lore (Psykers) |
+| [Psyniscience](../skills/psyniscience-skill.md) +10 | Skill | Psyniscience |
 | [Bastion of Iron Will](../talents/bastion-of-iron-will.md) | Talent | PR, Strong Minded, WP 40 |
 | [Favoured by the Warp](../talents/favoured-by-the-warp.md) | Talent | WP 35 |
 | [Resistance (Psychic Techniques)](../talents/resistance.md) | Talent | — |

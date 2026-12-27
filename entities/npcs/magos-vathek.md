@@ -29,7 +29,7 @@ sources:
 
 **Mastered Skills:** Common Lore Mastery, Cryptological Mastery, Driving Mastery, Forbidden Lore Mastery, Linguistic Mastery, Piloting Mastery, Scholastic Mastery, Tech Lore Mastery, Warp Lore Mastery.
 
-**Skills:** Interrogation+20, Intimidate+20, Security+10
+**Skills:** [Interrogation](../skills/interrogation-skill.md)+20, [Intimidate](../skills/intimidate-skill.md)+20, [Security](../skills/security-skill.md)+10
 
 **Paragon Talents:** Basic Weapons Expertise, Call of Iron, Conditioned Intellect, Exemplar of Metal, Gravitic Levitation, Indomitable Fortitude, Machine Spirit Empathy, Melee Weapon Expertise, Mental Aegis, Pistol Training Expertise, Purity of the Machine, Voice of the Omnissiah.
 

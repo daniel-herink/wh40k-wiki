@@ -39,7 +39,7 @@ _Source: RT Tau Character Guide, p. 12_
 
 ## Starting package
 
-**Starting Skills:** Common Lore (Tau Empire), Dodge, Logic, Literacy, Speak Language (Tau), Tech-Use.
+**Starting Skills:** [Common Lore](../skills/common-lore-skill.md) (Tau Empire), [Dodge](../skills/dodge-skill.md), [Logic](../skills/logic-skill.md), [Literacy](../skills/literacy-skill.md), [Speak Language](../skills/speak-language-skill.md) (Tau), [Tech-Use](../skills/tech-use-skill.md).
 
 **Starting Talents:** Fire Caste Weapon Training, Marksman, Rapid Reload, Supporting Fire, Unshakeable Faith.
 
@@ -71,22 +71,22 @@ Rank 1, 5,000–6,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Awareness | 100 | Skill | — |
-| Ciphers | 100 | Skill | — |
-| Common Lore (War) | 100 | Skill | — |
-| Literacy +10 | 100 | Skill | Literacy |
-| Scholastic Lore (Tau Empire) | 100 | Skill | — |
-| Speak Language (Kroot) | 100 | Skill | — |
-| Speak Language (Low Gothic) | 100 | Skill | — |
-| Charm | 200 | Skill | — |
-| Command | 200 | Skill | — |
-| Concealment | 200 | Skill | — |
-| Drive (Skimmer) | 200 | Skill | — |
-| Logic +10 | 200 | Skill | Logic |
-| Medicae | 200 | Skill | — |
-| Navigate (Surface) | 200 | Skill | — |
-| Silent Move | 200 | Skill | — |
-| Tech-Use +10 | 300 | Skill | Tech-Use |
+| [Awareness](../skills/awareness-skill.md) | 100 | Skill | — |
+| [Ciphers](../skills/ciphers-skill.md) | 100 | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) (War) | 100 | Skill | — |
+| [Literacy](../skills/literacy-skill.md) +10 | 100 | Skill | Literacy |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Tau Empire) | 100 | Skill | — |
+| [Speak Language](../skills/speak-language-skill.md) (Kroot) | 100 | Skill | — |
+| [Speak Language](../skills/speak-language-skill.md) (Low Gothic) | 100 | Skill | — |
+| [Charm](../skills/charm-skill.md) | 200 | Skill | — |
+| [Command](../skills/command-skill.md) | 200 | Skill | — |
+| [Concealment](../skills/concealment-skill.md) | 200 | Skill | — |
+| [Drive](../skills/drive-skill.md) (Skimmer) | 200 | Skill | — |
+| [Logic](../skills/logic-skill.md) +10 | 200 | Skill | Logic |
+| [Medicae](../skills/medicae-skill.md) | 200 | Skill | — |
+| [Navigate](../skills/navigate-skill.md) (Surface) | 200 | Skill | — |
+| [Silent Move](../skills/silent-move-skill.md) | 200 | Skill | — |
+| [Tech-Use](../skills/tech-use-skill.md) +10 | 300 | Skill | Tech-Use |
 | [New Allies](../talents/new-allies.md) | 300 | Talent | Fel 30 |
 | [Nerves of Steel](../talents/nerves-of-steel.md) | 300 | Talent | — |
 | [Sprint](../talents/sprint.md) | 300 | Talent | — |
@@ -100,18 +100,18 @@ Rank 2, 7,000–9,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Common Lore (Tau Empire) +10 | 100 | Skill | Common Lore (Tau Empire) |
-| Literacy +20 | 100 | Skill | Literacy +10 |
-| Scholastic Lore (Tau Empire) +10 | 100 | Skill | Scholastic Lore (Tau Empire) |
-| Scrutiny | 100 | Skill | — |
-| Swim | 100 | Skill | — |
-| Command +10 | 200 | Skill | Command |
-| Deceive | 200 | Skill | — |
-| Drive (Skimmer) +10 | 200 | Skill | Drive (Skimmer) |
-| Intimidate | 200 | Skill | — |
-| Inquiry | 200 | Skill | — |
-| Logic +20 | 200 | Skill | Logic +10 |
-| Navigate (Stellar) | 200 | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) (Tau Empire) +10 | 100 | Skill | Common Lore (Tau Empire) |
+| [Literacy](../skills/literacy-skill.md) +20 | 100 | Skill | Literacy +10 |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Tau Empire) +10 | 100 | Skill | Scholastic Lore (Tau Empire) |
+| [Scrutiny](../skills/scrutiny-skill.md) | 100 | Skill | — |
+| [Swim](../skills/swim-skill.md) | 100 | Skill | — |
+| [Command](../skills/command-skill.md) +10 | 200 | Skill | Command |
+| [Deceive](../skills/deceive-skill.md) | 200 | Skill | — |
+| [Drive](../skills/drive-skill.md) (Skimmer) +10 | 200 | Skill | Drive (Skimmer) |
+| [Intimidate](../skills/intimidate-skill.md) | 200 | Skill | — |
+| [Inquiry](../skills/inquiry-skill.md) | 200 | Skill | — |
+| [Logic](../skills/logic-skill.md) +20 | 200 | Skill | Logic +10 |
+| [Navigate](../skills/navigate-skill.md) (Stellar) | 200 | Skill | — |
 | [Deadeye Shot](../talents/deadeye-shot.md) | 200 | Talent | BS 30 |
 | [Hard Target](../talents/hard-target.md) | 200 | Talent | Ag 40 |
 | [Meditation](../talents/meditation.md) | 200 | Talent | — |
@@ -129,17 +129,17 @@ Rank 3, 10,000–12,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Common Lore (War) +10 | 100 | Skill | Common Lore (War) |
-| Common Lore (Tau Empire) +20 | 100 | Skill | Common Lore (Tau Empire) +10 |
-| Scholastic Lore (Tau Empire) +20 | 100 | Skill | Scholastic Lore (Tau Empire) +10 |
-| Awareness +10 | 200 | Skill | Awareness |
-| Drive (Skimmers) +10 | 200 | Skill | Drive (Skimmers) |
-| Medicae +10 | 200 | Skill | Medicae |
-| Charm +10 | 300 | Skill | Charm |
-| Demolitions | 300 | Skill | — |
-| Pilot (Flyers) | 300 | Skill | — |
-| Survival | 300 | Skill | — |
-| Tracking | 300 | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) (War) +10 | 100 | Skill | Common Lore (War) |
+| [Common Lore](../skills/common-lore-skill.md) (Tau Empire) +20 | 100 | Skill | Common Lore (Tau Empire) +10 |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Tau Empire) +20 | 100 | Skill | Scholastic Lore (Tau Empire) +10 |
+| [Awareness](../skills/awareness-skill.md) +10 | 200 | Skill | Awareness |
+| [Drive](../skills/drive-skill.md) (Skimmers) +10 | 200 | Skill | Drive (Skimmers) |
+| [Medicae](../skills/medicae-skill.md) +10 | 200 | Skill | Medicae |
+| [Charm](../skills/charm-skill.md) +10 | 300 | Skill | Charm |
+| [Demolitions](../skills/demolition-skill.md) | 300 | Skill | — |
+| [Pilot](../skills/pilot-skill.md) (Flyers) | 300 | Skill | — |
+| [Survival](../skills/survival-skill.md) | 300 | Skill | — |
+| [Tracking](../skills/tracking-skill.md) | 300 | Skill | — |
 | [Air of Authority](../talents/air-of-authority.md) | 300 | Talent | Fel 30 |
 | [Crack Shot](../talents/crack-shot.md) | 300 | Talent | BS 40 |
 | [Double Team](../talents/double-team.md) | 300 | Talent | — |
@@ -158,21 +158,21 @@ Rank 4, 13,000–16,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Literacy +20 | 100 | Skill | Literacy +10 |
-| Scrutiny +10 | 100 | Skill | Scrutiny |
+| [Literacy](../skills/literacy-skill.md) +20 | 100 | Skill | Literacy +10 |
+| [Scrutiny](../skills/scrutiny-skill.md) +10 | 100 | Skill | Scrutiny |
 | [Peer (Kroot or other Tau Empire race)](../talents/peer.md) | 100 | Talent | Fel 30 |
-| Command +20 | 200 | Skill | Command +10 |
-| Deceive +10 | 200 | Skill | Deceive |
-| Navigate (Surface) +10 | 200 | Skill | Navigate (Surface) |
-| Navigate (Stellar) +10 | 200 | Skill | Navigate (Stellar) |
-| Pilot (Flyers) +10 | 200 | Skill | Pilot (Flyers) |
-| Tech-Use +20 | 200 | Skill | Tech-Use +10 |
-| Tracking +10 | 200 | Skill | Tracking |
+| [Command](../skills/command-skill.md) +20 | 200 | Skill | Command +10 |
+| [Deceive](../skills/deceive-skill.md) +10 | 200 | Skill | Deceive |
+| [Navigate](../skills/navigate-skill.md) (Surface) +10 | 200 | Skill | Navigate (Surface) |
+| [Navigate](../skills/navigate-skill.md) (Stellar) +10 | 200 | Skill | Navigate (Stellar) |
+| [Pilot](../skills/pilot-skill.md) (Flyers) +10 | 200 | Skill | Pilot (Flyers) |
+| [Tech-Use](../skills/tech-use-skill.md) +20 | 200 | Skill | Tech-Use +10 |
+| [Tracking](../skills/tracking-skill.md) +10 | 200 | Skill | Tracking |
 | [Blind Fighting](../talents/blind-fighting.md) | 200 | Talent | Per 30 |
 | [Sound Constitution](../talents/sound-constitution.md) | 200 | Talent | — |
 | [Armour of Contempt](../talents/armour-of-contempt.md) | 300 | Talent | WP 40 |
 | [Fearless](../talents/fearless.md) | 300 | Talent | — |
-| Pilot (Personal) | 500 | Skill | — |
+| [Pilot](../skills/pilot-skill.md) (Personal) | 500 | Skill | — |
 | [Envoy of the Greater Good](../talents/envoy-of-the-greater-good.md) | 500 | Talent | Fel 45, Charm +10 |
 | [Furious Fusillade](../talents/furious-fusillade.md) | 500 | Talent | BS 40, Crack Shot |
 | [Guardian](../talents/guardian.md) | 500 | Talent | Ag 40 |
@@ -187,17 +187,17 @@ Rank 5, 17,000–20,999 xp.
 |---|---|---|---|
 | [Catfall](../talents/catfall.md) | 100 | Talent | Ag 30 |
 | [Leap Up](../talents/leap-up.md) | 100 | Talent | Ag 30 |
-| Charm +20 | 200 | Skill | Charm +10 |
-| Concealment +10 | 200 | Skill | Concealment |
-| Silent Move +20 | 200 | Skill | Silent Move +10 |
-| Survival +10 | 200 | Skill | Survival |
-| Swim +10 | 200 | Skill | Swim |
-| Demolition +10 | 300 | Skill | Demolition |
-| Dodge +20 | 300 | Skill | Dodge +10 |
-| Intimidate +10 | 300 | Skill | Intimidate |
-| Medicae +20 | 300 | Skill | Medicae +10 |
-| Pilot (Flyers) +20 | 300 | Skill | Pilot (Flyers) +10 |
-| Shadowing | 300 | Skill | — |
+| [Charm](../skills/charm-skill.md) +20 | 200 | Skill | Charm +10 |
+| [Concealment](../skills/concealment-skill.md) +10 | 200 | Skill | Concealment |
+| [Silent Move](../skills/silent-move-skill.md) +20 | 200 | Skill | Silent Move +10 |
+| [Survival](../skills/survival-skill.md) +10 | 200 | Skill | Survival |
+| [Swim](../skills/swim-skill.md) +10 | 200 | Skill | Swim |
+| [Demolition](../skills/demolition-skill.md) +10 | 300 | Skill | Demolition |
+| [Dodge](../skills/dodge-skill.md) +20 | 300 | Skill | Dodge +10 |
+| [Intimidate](../skills/intimidate-skill.md) +10 | 300 | Skill | Intimidate |
+| [Medicae](../skills/medicae-skill.md) +20 | 300 | Skill | Medicae +10 |
+| [Pilot](../skills/pilot-skill.md) (Flyers) +20 | 300 | Skill | Pilot (Flyers) +10 |
+| [Shadowing](../skills/shadowing-skill.md) | 300 | Skill | — |
 | [Die Hard](../talents/die-hard.md) | 300 | Talent | — |
 | [Rapid Reaction](../talents/rapid-reaction.md) | 300 | Talent | Ag 40 |
 | [Sharpshooter](../talents/sharpshooter.md) | 300 | Talent | BS 40, Deadeye Shot |
@@ -215,17 +215,17 @@ Rank 6, 21,000–24,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Climb | 100 | Skill | — |
-| Common Lore (War) +20 | 100 | Skill | Common Lore (War) +10 |
-| Awareness +20 | 200 | Skill | Awareness +10 |
-| Interrogation | 200 | Skill | — |
-| Navigation (Surface) +20 | 200 | Skill | Navigation (Surface) +10 |
-| Security | 300 | Skill | — |
-| Speak Language (High Gothic) | 200 | Skill | — |
+| [Climb](../skills/climb-skill.md) | 100 | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) (War) +20 | 100 | Skill | Common Lore (War) +10 |
+| [Awareness](../skills/awareness-skill.md) +20 | 200 | Skill | Awareness +10 |
+| [Interrogation](../skills/interrogation-skill.md) | 200 | Skill | — |
+| [Navigation](../skills/navigation-skill.md) (Surface) +20 | 200 | Skill | Navigation (Surface) +10 |
+| [Security](../skills/security-skill.md) | 300 | Skill | — |
+| [Speak Language](../skills/speak-language-skill.md) (High Gothic) | 200 | Skill | — |
 | [Hatred (Orks)](../talents/hatred.md) | 200 | Talent | — |
 | [Light Sleeper](../talents/light-sleeper.md) | 200 | Talent | Per 30 |
-| Deceive +20 | 300 | Skill | Deceive +10 |
-| Scrutiny +20 | 300 | Skill | Scrutiny +10 |
+| [Deceive](../skills/deceive-skill.md) +20 | 300 | Skill | Deceive +10 |
+| [Scrutiny](../skills/scrutiny-skill.md) +20 | 300 | Skill | Scrutiny +10 |
 | [Bulging Biceps](../talents/bulging-biceps.md) | 300 | Talent | S 45 |
 | [Cleanse and Purify](../talents/cleanse-and-purify.md) | 300 | Talent | Flame Weapon Training (Universal) |
 | [Sure Strike](../talents/sure-strike.md) | 400 | Talent | WS 30 |
@@ -244,19 +244,19 @@ Rank 7, 25,000–29,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Climb +10 | 200 | Skill | Climb |
-| Survival +20 | 200 | Skill | Survival +10 |
-| Swim +20 | 200 | Skill | Swim +10 |
-| Tracking +20 | 200 | Skill | Tracking +10 |
-| Interrogation +10 | 300 | Skill | Interrogation |
-| Intimidate +20 | 300 | Skill | Intimidate +10 |
-| Security +10 | 300 | Skill | Security |
-| Shadowing +10 | 300 | Skill | Shadowing |
+| [Climb](../skills/climb-skill.md) +10 | 200 | Skill | Climb |
+| [Survival](../skills/survival-skill.md) +20 | 200 | Skill | Survival +10 |
+| [Swim](../skills/swim-skill.md) +20 | 200 | Skill | Swim +10 |
+| [Tracking](../skills/tracking-skill.md) +20 | 200 | Skill | Tracking +10 |
+| [Interrogation](../skills/interrogation-skill.md) +10 | 300 | Skill | Interrogation |
+| [Intimidate](../skills/intimidate-skill.md) +20 | 300 | Skill | Intimidate +10 |
+| [Security](../skills/security-skill.md) +10 | 300 | Skill | Security |
+| [Shadowing](../skills/shadowing-skill.md) +10 | 300 | Skill | Shadowing |
 | [Gunslinger](../talents/gunslinger.md) | 300 | Talent | BS 40, Two-Weapon Wielder |
 | [Iron Discipline](../talents/iron-discipline.md) | 300 | Talent | WP 30, Command |
 | [Total Recall](../talents/total-recall.md) | 300 | Talent | Int 30 |
-| Concealment +20 | 500 | Skill | Concealment +10 |
-| Demolition +20 | 500 | Skill | Demolition +10 |
+| [Concealment](../skills/concealment-skill.md) +20 | 500 | Skill | Concealment +10 |
+| [Demolition](../skills/demolition-skill.md) +20 | 500 | Skill | Demolition +10 |
 | [Exotic Weapons Training (Choose One)](../talents/exotic-weapon-training.md) | 500 | Talent | — |
 | [Hotshot Pilot](../talents/hotshot-pilot.md) | 500 | Talent | Ag 40, Pilot (Any One) |
 | [Independent Targeting](../talents/independent-targeting.md) | 500 | Talent | BS 40 |
@@ -273,10 +273,10 @@ Rank 8, 30,000–34,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Climb +20 | 200 | Skill | Climb +10 |
-| Interrogation +20 | 300 | Skill | Interrogation +10 |
-| Security +20 | 300 | Skill | Security +10 |
-| Shadowing +20 | 300 | Skill | Shadowing +10 |
+| [Climb](../skills/climb-skill.md) +20 | 200 | Skill | Climb +10 |
+| [Interrogation](../skills/interrogation-skill.md) +20 | 300 | Skill | Interrogation +10 |
+| [Security](../skills/security-skill.md) +20 | 300 | Skill | Security +10 |
+| [Shadowing](../skills/shadowing-skill.md) +20 | 300 | Skill | Shadowing +10 |
 | [Swift Attack](../talents/swift-attack.md) | 400 | Talent | WS 35 |
 | [Exotic Weapons Training (Choose One) x2](../talents/exotic-weapon-training.md) | 500 | Talent | — |
 | [Into the Jaws of Hell](../talents/into-the-jaws-of-hell.md) | 500 | Talent | Iron Discipline |

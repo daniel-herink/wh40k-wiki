@@ -3,7 +3,7 @@ title: "Sandslime"
 slug: sandslime
 type: creature
 created: 2026-12-24
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [rt]
 tags: [creature, yuvath, line-rt]
 sources:
@@ -29,7 +29,7 @@ sources:
 
 **Total TB:** 15
 
-**Skills:** Awareness (Per), Climb (S) +10, Shadowing (Ag) +10
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Climb](../skills/climb-skill.md) (S) +10, [Shadowing](../skills/shadowing-skill.md) (Ag) +10
 
 **Talents:** [Combat Master](../talents/combat-master.md), [Frenzy](../talents/frenzy.md), [Resistance](../talents/resistance.md) (Cold, Heat, Psychic Techniques), [Strong Minded](../talents/strong-minded.md), [Swift Attack](../talents/swift-attack.md)
 

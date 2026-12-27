@@ -37,7 +37,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Wounds:** 30
 
-**Skills:** Awareness (Per), Concealment (Ag) +10, Intimidate (S) +10, Logic (Int) +20, Navigation (Surface) (Int), Silent Move (Ag) +10, Speak Language (Necrontyr), Tech-Use (Int) +20
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Concealment](../skills/concealment-skill.md) (Ag) +10, [Intimidate](../skills/intimidate-skill.md) (S) +10, [Logic](../skills/logic-skill.md) (Int) +20, [Navigation](../skills/navigation-skill.md) (Surface) (Int), [Silent Move](../skills/silent-move-skill.md) (Ag) +10, [Speak Language](../skills/speak-language-skill.md) (Necrontyr), [Tech-Use](../skills/tech-use-skill.md) (Int) +20
 
 **Talents:** [Crack Shot](../talents/crack-shot.md), [Dark Sight](../traits/dark-sight.md), [Deadeye Shot](../talents/deadeye-shot.md), Exotic Weapon Proficiency (Synaptic Disintegrator), [Heightened Senses](../talents/heightened-senses.md) (Sight)
 
@@ -57,7 +57,7 @@ _Psykers who take damage from a Synaptic Disintegrator suffer a –30 to all Foc
 
 #### Special rules
 
-**Marked for Death:** With a gesture of its skeletal hand, a Deathmark can cast its namesake upon a chosen target. This requires a Half Action, and affects one target within 100m, who may attempt a Hard (–20) Dodge Test to avoid the mark. Deathmarks suffer no penalties to hit a marked target due to range, darkness, fog, or even complete concealment such as a solid wall (though cover provides AP as usual). In addition, the time required to Aim is halved, rounding down. Therefore, a Half Action taken to Aim provides a +20 bonus To Hit, while a Free Action taken to Aim provides a +10 bonus. A Deathmark can only have one marked target at a time, and a mark lasts for about one hour.
+**Marked for Death:** With a gesture of its skeletal hand, a Deathmark can cast its namesake upon a chosen target. This requires a Half Action, and affects one target within 100m, who may attempt a Hard (–20) [Dodge](../skills/dodge-skill.md) Test to avoid the mark. Deathmarks suffer no penalties to hit a marked target due to range, darkness, fog, or even complete concealment such as a solid wall (though cover provides AP as usual). In addition, the time required to Aim is halved, rounding down. Therefore, a Half Action taken to Aim provides a +20 bonus To Hit, while a Free Action taken to Aim provides a +10 bonus. A Deathmark can only have one marked target at a time, and a mark lasts for about one hour.
 
 _Source: DW The Outer Reach, p. 131_
 
@@ -87,7 +87,7 @@ _Source: DW The Outer Reach, p. 131_
 
 **Total TB:** 9
 
-**Skills:** Intimidate (S) +10, Logic (Int) +20, Navigate (Surface) (Int), Stealth (Ag) +10, Tech-Use (Int) +20
+**Skills:** [Intimidate](../skills/intimidate-skill.md) (S) +10, [Logic](../skills/logic-skill.md) (Int) +20, [Navigate](../skills/navigate-skill.md) (Surface) (Int), [Stealth](../skills/stealth-skill.md) (Ag) +10, [Tech-Use](../skills/tech-use-skill.md) (Int) +20
 
 **Talents:** [Crack Shot](../talents/crack-shot.md), [Deadeye Shot](../talents/deadeye-shot.md), [Heightened Senses](../talents/heightened-senses.md) (Sight)
 
@@ -101,7 +101,7 @@ _Source: DW The Outer Reach, p. 131_
 
 #### Special rules
 
-**Marked for Death:** With a gesture of its skeletal hand, a Deathmark can cast its namesake upon a chosen target. This requires a Half Action and affects one target within 50m, who may attempt a Hard (–20) Dodge Test to avoid the mark. Deathmarks suffer no penalties to hit a marked target due to range, darkness, fog, or even complete concealment such as a solid wall (though cover provides AP as usual). In addition, the time required to Aim is halved, rounding down. Therefore, a Half Action taken to Aim provides a +20 bonus To Hit, while a Free Action taken to aim provides a +10 bonus. A Deathmark can only have one marked target at a time. A mark lasts for about one hour, unless dismissed by the caster.
+**Marked for Death:** With a gesture of its skeletal hand, a Deathmark can cast its namesake upon a chosen target. This requires a Half Action and affects one target within 50m, who may attempt a Hard (–20) [Dodge](../skills/dodge-skill.md) Test to avoid the mark. Deathmarks suffer no penalties to hit a marked target due to range, darkness, fog, or even complete concealment such as a solid wall (though cover provides AP as usual). In addition, the time required to Aim is halved, rounding down. Therefore, a Half Action taken to Aim provides a +20 bonus To Hit, while a Free Action taken to aim provides a +10 bonus. A Deathmark can only have one marked target at a time. A mark lasts for about one hour, unless dismissed by the caster.
 
 **Dimensional Oubliette:** As a Half Action, a Deathmark can open a portal to a pocket dimension, which appears within 10m. It can be closed with a Free Action. Any creature can pass through an open portal, but the dimension beyond is not intended to support life, and creatures that enter are subject to the effects of suffocation and vacuum as well as a –30 penalty to all tests that rely on sensory perception of their surroundings. While the veil between a Necron pocket dimension and the warp is particularly strong, it still has the same vulnerabilities as the material universe. Psykers who take damage from a Synaptic Disintegrator suffer a –30 to all Focus Power Tests for one round. In addition, any target that takes Damage to the Head location from a Synaptic Disintegrator must pass a Hard (–20) Toughness Test or suffer 1d10 permanent Intelligence Damage.
 

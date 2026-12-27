@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 16
 
-**Skills:** Awareness (Per), Dodge (Ag) +10
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Dodge](../skills/dodge-skill.md) (Ag) +10
 
 **Talents:** [Blind Fighting](../talents/blind-fighting.md), [Two Weapon Wielder](../talents/two-weapon-wielder.md) (Ballistic)
 

@@ -33,7 +33,7 @@ sources:
 | Armour | — | 2 | 2 | 2 | 2 | 2 |
 | Total defence | 3 | 5 | 5 | 5 | 5 | 5 |
 
-**Skills:** Linguistics (High Gothic) (Int), Stealth (Ag)
+**Skills:** [Linguistics](../skills/linguistics-skill.md) (High Gothic) (Int), [Stealth](../skills/stealth-skill.md) (Ag)
 
 **Talents:** [Double Team](../talents/double-team.md), [Hard Target](../talents/hard-target.md)
 

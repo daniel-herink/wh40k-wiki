@@ -36,7 +36,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Wounds:** 10
 
-**Skills:** Awareness (Per), Carouse (T) +20, Common Lore (Imperium, Imperial Navy, Koronus Expanse, Rogue Traders, Tech) (Int), Chem-Use (Int), Dodge (Ag), Forbidden Lore (Chaos, Heresy, Pirates), Gamble (Int), Intimidate (S), Scrutiny (Per) +10, Secret Tongue (Chaos Reavers), Speak Language (Low Gothic, Void Cant) (Int), Tech-Use (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Carouse](../skills/carouse-skill.md) (T) +20, [Common Lore](../skills/common-lore-skill.md) (Imperium, Imperial Navy, Koronus Expanse, Rogue Traders, Tech) (Int), [Chem-Use](../skills/chem-use-skill.md) (Int), [Dodge](../skills/dodge-skill.md) (Ag), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Chaos, Heresy, Pirates), [Gamble](../skills/gamble-skill.md) (Int), [Intimidate](../skills/intimidate-skill.md) (S), [Scrutiny](../skills/scrutiny-skill.md) (Per) +10, [Secret Tongue](../skills/secret-tongue-skill.md) (Chaos Reavers), [Speak Language](../skills/speak-language-skill.md) (Low Gothic, Void Cant) (Int), [Tech-Use](../skills/tech-use-skill.md) (Int)
 
 **Talents:** [Basic Weapon Training](../talents/basic-weapon-training.md) (Universal), [Decadence](../talents/decadence.md), [Die Hard](../talents/die-hard.md), [Jaded](../talents/jaded.md), [Last Man Standing](../talents/last-man-standing.md), [Leap Up](../talents/leap-up.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Universal), [Pistol Weapon Training](../talents/pistol-weapon-training.md) (Universal), [Unarmed Warrior](../talents/unarmed-warrior.md)
 
@@ -69,7 +69,7 @@ _Source: RT Warpstorm 2: Citadel of Skulls, p. 59_
 
 **Wounds:** 10
 
-**Skills:** Awareness (Per), Climb (S), Common Lore (Imperium, Koronus Expanse) (Int), Forbidden Lore (Chaos, Mutants, The Warp, Xenos) (Int), Speak Language (Low Gothic) (Int), Swim (S), Survival (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Climb](../skills/climb-skill.md) (S), [Common Lore](../skills/common-lore-skill.md) (Imperium, Koronus Expanse) (Int), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Chaos, Mutants, The Warp, Xenos) (Int), [Speak Language](../skills/speak-language-skill.md) (Low Gothic) (Int), [Swim](../skills/swim-skill.md) (S), [Survival](../skills/survival-skill.md) (Int)
 
 **Talents:** [Basic Weapon Training](../talents/basic-weapon-training.md) (Universal), [Berserk Charge](../talents/berserk-charge.md), [Decadence](../talents/decadence.md), [Fearless](../talents/fearless.md), [Furious Assault](../talents/furious-assault.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Universal), [Pistol Weapon Training](../talents/pistol-weapon-training.md) (Universal)
 

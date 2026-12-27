@@ -3,7 +3,7 @@ title: "Zoanthrope"
 slug: zoanthrope
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [creature, tyranids, line-dw]
 sources:
@@ -25,7 +25,7 @@ sources:
 
 **Wounds:** 32
 
-**Skills:** Awareness (Per), Psyniscience (Per) +10
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Psyniscience](../skills/psyniscience-skill.md) (Per) +10
 
 **Talents:** [Fearless](../talents/fearless.md), [Improved Natural Weapons](../traits/improved-natural-weapons.md), [Improved Warp Sense](../talents/improved-warp-sense.md), [Psy Rating](../talents/psy-rating.md) (6), [Warp Sense](../talents/warp-sense.md)
 

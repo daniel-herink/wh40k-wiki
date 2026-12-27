@@ -33,7 +33,7 @@ sources:
 | Armour | — | — | — | 1 | — | — |
 | Total defence | 4 | 4 | 4 | 5 | 4 | 4 |
 
-**Skills:** Survival (Per) +10
+**Skills:** [Survival](../skills/survival-skill.md) (Per) +10
 
 **Traits:** [Unnatural Strength](../traits/unnatural-characteristic.md) (1), [Unnatural Toughness](../traits/unnatural-characteristic.md) (1)
 

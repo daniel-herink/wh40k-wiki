@@ -30,7 +30,7 @@ sources:
 
 **Total TB:** 4
 
-**Skills:** Awareness (Per), Charm (Fel) +10, Commerce (Int) +10, Concealment (Ag), Dodge (Ag), Interrogation (WP), Intimidation (S)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Charm](../skills/charm-skill.md) (Fel) +10, [Commerce](../skills/commerce-skill.md) (Int) +10, [Concealment](../skills/concealment-skill.md) (Ag), [Dodge](../skills/dodge-skill.md) (Ag), [Interrogation](../skills/interrogation-skill.md) (WP), [Intimidation](../skills/intimidate-skill.md) (S)
 
 **Talents:** [Disarm](../talents/disarm.md), [Hip Shooting](../talents/hip-shooting.md), [Nerves of Steel](../talents/nerves-of-steel.md), [Takedown](../talents/takedown.md)
 

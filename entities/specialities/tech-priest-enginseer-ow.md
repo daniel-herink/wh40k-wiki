@@ -21,7 +21,7 @@ Only War [Support Specialist speciality](specialities.md).
 
 **Starting Aptitudes:** Ballistic Skill, Intelligence, Knowledge, Strength, Tech, Toughness, Weapon Skill, Willpower.
 
-**Starting Skills:** Common Lore (Adeptus Mechanicus, Tech), Forbidden Lore (Adeptus Mechanicus), Forbidden Lore (Archeotech) or Logic, Tech-Use.
+**Starting Skills:** [Common Lore](../skills/common-lore-skill.md) (Adeptus Mechanicus, Tech), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Adeptus Mechanicus), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Archeotech) or [Logic](../skills/logic-skill.md), [Tech-Use](../skills/tech-use-skill.md).
 
 **Starting Talents:** [Cold Hearted](../talents/cold-hearted.md) or [Technical Knock](../talents/technical-knock.md), [Mechadendrite Use](../talents/mechadendrite-use.md) (Weapon, Utility), [Weapon Training](../talents/weapon-training.md) (Las or Solid Projectile, Power).
 
@@ -47,7 +47,7 @@ After years of training with the Adeptus Mechanicus, and countless bionic surger
 
 **Cost:** 250 xp
 
-The Servitor assists in all repairs the Enginseer performs, acting as a natural extension of his will as he communes with vehicle machine spirits. When assisted by his Servitor, the Enginseer gains a +10 bonus to all Tech-Use Tests to make repairs, and halves the time any repair takes.
+The Servitor assists in all repairs the Enginseer performs, acting as a natural extension of his will as he communes with vehicle machine spirits. When assisted by his Servitor, the Enginseer gains a +10 bonus to all [Tech-Use](../skills/tech-use-skill.md) Tests to make repairs, and halves the time any repair takes.
 
 ### Field Repairs
 
@@ -55,7 +55,7 @@ The Servitor assists in all repairs the Enginseer performs, acting as a natural 
 
 **Cost:** 300 xp
 
-On the battlefield, the Enginseer links to his Servitor, relaying complex data and instructions, and the Servitor enacts those commands with precision. As long as his Servitor is within range of communication, the Enginseer may perform Tech-Use Tests on anything next to the Servitor at a –10 penalty.
+On the battlefield, the Enginseer links to his Servitor, relaying complex data and instructions, and the Servitor enacts those commands with precision. As long as his Servitor is within range of communication, the Enginseer may perform [Tech-Use](../skills/tech-use-skill.md) Tests on anything next to the Servitor at a –10 penalty.
 
 ## Recommended advances
 
@@ -69,14 +69,14 @@ On the battlefield, the Enginseer links to his Servitor, relaying complex data a
 | Strength – Intermediate | Characteristic | Strength – Simple |
 | Toughness – Simple | Characteristic | — |
 | Toughness – Intermediate | Characteristic | Toughness – Simple |
-| Common Lore (Adeptus Mechanicus) +10 | Skill | Common Lore (Adeptus Mechanicus) |
-| Common Lore (Tech) +10 | Skill | Common Lore (Tech) |
-| Forbidden Lore (Adeptus Mechanicus) +10 | Skill | Forbidden Lore (Adeptus Mechanicus) |
-| Forbidden Lore (Archeotech)† | Skill | — |
-| Forbidden Lore (Archeotech) +10 | Skill | Forbidden Lore (Archeotech) |
-| Logic | Skill | — |
-| Logic +10 | Skill | Logic |
-| Tech-Use +10 | Skill | Tech-Use |
+| [Common Lore](../skills/common-lore-skill.md) (Adeptus Mechanicus) +10 | Skill | Common Lore (Adeptus Mechanicus) |
+| [Common Lore](../skills/common-lore-skill.md) (Tech) +10 | Skill | Common Lore (Tech) |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Adeptus Mechanicus) +10 | Skill | Forbidden Lore (Adeptus Mechanicus) |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Archeotech)† | Skill | — |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Archeotech) +10 | Skill | Forbidden Lore (Archeotech) |
+| [Logic](../skills/logic-skill.md) | Skill | — |
+| [Logic](../skills/logic-skill.md) +10 | Skill | Logic |
+| [Tech-Use](../skills/tech-use-skill.md) +10 | Skill | Tech-Use |
 | [Cold Hearted](../talents/cold-hearted.md)† | Talent | — |
 | [Ferric Summons](../talents/ferric-summons.md) | Talent | — |
 | [Luminen Blast](../talents/luminen-blast.md) | Talent | — |

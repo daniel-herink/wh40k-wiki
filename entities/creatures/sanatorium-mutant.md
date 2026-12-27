@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 8
 
-**Skills:** Awareness
+**Skills:** [Awareness](../skills/awareness-skill.md)
 
 **Talents:** [Swift Attack](../talents/swift-attack.md), [Lightning Reflexes](../talents/lightning-reflexes.md)
 
@@ -36,7 +36,7 @@ sources:
 
 ### Special rules
 
-**Wall Crawl:** The Sanatorium Mutants can move along walls and ceilings with no penalty or need to make Climb Tests.
+**Wall Crawl:** The Sanatorium Mutants can move along walls and ceilings with no penalty or need to make [Climb](../skills/climb-skill.md) Tests.
 
 _Source: DH1 Apostasy Gambit 1: The Black Sepulchre, p. 42_
 

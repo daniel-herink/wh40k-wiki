@@ -30,7 +30,7 @@ sources:
 
 **Armour:** 2 on all locations, total defence 5
 
-**Skills:** Acrobatics (Ag) +20, Awareness (Per) +20, Charm (Fel) +10, Dodge (Ag) +20, Forbidden Lore (Daemonology) (Int), Scrutiny (Per), Sleight of Hand (Ag) +10, Stealth (Ag) +20
+**Skills:** [Acrobatics](../skills/acrobatics-skill.md) (Ag) +20, [Awareness](../skills/awareness-skill.md) (Per) +20, [Charm](../skills/charm-skill.md) (Fel) +10, [Dodge](../skills/dodge-skill.md) (Ag) +20, [Forbidden Lore](../skills/forbidden-lore-skill.md) (Daemonology) (Int), [Scrutiny](../skills/scrutiny-skill.md) (Per), [Sleight of Hand](../skills/sleight-of-hand-skill.md) (Ag) +10, [Stealth](../skills/stealth-skill.md) (Ag) +20
 
 **Talents:** [Ambidextrous](../talents/ambidextrous.md), [Combat Master](../talents/combat-master.md), [Hard Target](../talents/hard-target.md), [Leap Up](../talents/leap-up.md), [Preternatural Speed](../talents/preternatural-speed.md), [Step Aside](../talents/step-aside.md), [Swift Attack](../talents/swift-attack.md), [Two-Weapon Wielder](../talents/two-weapon-wielder.md) (Melee, Ranged)
 
@@ -47,7 +47,7 @@ sources:
 
 **Dancer of Death:** When a Harlequin Player uses the Disengage action, he can move a number of metres up to twice his Agility bonus in the Half Action to leave melee combat.
 
-**Troupe Master:** Every Harlequin troupe is led by a [Troupe Master](../creatures/troupe-master.md) (Eldar: athair, meaning “Avatar”), who dances the role of the Laughing God during performances. In battle he directs the Players; in parley he speaks for them. If the Players are gathered into a troupe, a single Harlequin Player should be upgraded to a Troupe Master through adding three ranks in the Command skill and using the following profile and weaponry.
+**Troupe Master:** Every Harlequin troupe is led by a [Troupe Master](../creatures/troupe-master.md) (Eldar: athair, meaning “Avatar”), who dances the role of the Laughing God during performances. In battle he directs the Players; in parley he speaks for them. If the Players are gathered into a troupe, a single Harlequin Player should be upgraded to a Troupe Master through adding three ranks in the [Command](../skills/command-skill.md) skill and using the following profile and weaponry.
 
 _Source: DH2 Enemies Without, p. 125_
 

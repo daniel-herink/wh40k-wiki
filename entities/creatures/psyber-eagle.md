@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 6
 
-**Skills:** Awareness (Per +20), Concealment (Ag +10)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per +20), [Concealment](../skills/concealment-skill.md) (Ag +10)
 
 **Talents:** [Swift Attack](../talents/swift-attack.md)
 

@@ -30,7 +30,7 @@ sources:
 
 **Armour:** 4 on all locations, total defence 8
 
-**Skills:** Athletics (S) +10, Awareness (Per) +10, Command (Fel) +10, Inquiry (Fel) +20, Intimidate (S), Parry (WS)
+**Skills:** [Athletics](../skills/athletics-skill.md) (S) +10, [Awareness](../skills/awareness-skill.md) (Per) +10, [Command](../skills/command-skill.md) (Fel) +10, [Inquiry](../skills/inquiry-skill.md) (Fel) +20, [Intimidate](../skills/intimidate-skill.md) (S), [Parry](../skills/parry-skill.md) (WS)
 
 **Talents:** [Counter Attack](../talents/counter-attack.md), [Crushing Blow](../talents/crushing-blow.md) (included in profile)
 
@@ -44,7 +44,7 @@ sources:
 
 ### Special rules
 
-**Commanding Presence:** Only the most powerful and effective members of the [Mournful Guard](../creatures/mournful-guard.md) are elevated to the position of Warden. These individuals often find themselves in the middle of an explosive situation on the streets, where civil unrest or zealous suspicion might be only a moment from erupting into a fullfledged riot. Once per encounter, a Warden may re-roll a failed Command or Intimidate test.
+**Commanding Presence:** Only the most powerful and effective members of the [Mournful Guard](../creatures/mournful-guard.md) are elevated to the position of Warden. These individuals often find themselves in the middle of an explosive situation on the streets, where civil unrest or zealous suspicion might be only a moment from erupting into a fullfledged riot. Once per encounter, a Warden may re-roll a failed [Command](../skills/command-skill.md) or [Intimidate](../skills/intimidate-skill.md) test.
 
 _Source: DH2 Forgotten Gods, p. 140_
 

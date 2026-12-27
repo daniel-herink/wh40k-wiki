@@ -30,7 +30,7 @@ sources:
 
 **Armour:** 4 on all locations, total defence 7
 
-**Skills:** Athletics (Ag) +30, Awareness (Per) +10, Dodge (Ag), Operate (Surface) (Ag) +20, Stealth (Ag) +20
+**Skills:** [Athletics](../skills/athletics-skill.md) (Ag) +30, [Awareness](../skills/awareness-skill.md) (Per) +10, [Dodge](../skills/dodge-skill.md) (Ag), [Operate](../skills/operate-skill.md) (Surface) (Ag) +20, [Stealth](../skills/stealth-skill.md) (Ag) +20
 
 **Talents:** [Independent Targeting](../talents/independent-targeting.md), [Skilled Rider](../talents/skilled-rider.md), [Sprint](../talents/sprint.md)
 

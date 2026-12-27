@@ -38,7 +38,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Wounds:** 15
 
-**Skills:** Awareness (Per) +20
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +20
 
 **Traits:** [Daemonic](../traits/daemonic.md) (TB 8), [Fear](../traits/fear.md) 1, [From Beyond](../traits/from-beyond.md), [Improved Natural Weapon](../traits/improved-natural-weapons.md), [Natural Weapon](../traits/natural-weapons.md) (Teeth), [Warp Instability](../traits/warp-instability.md)
 
@@ -72,7 +72,7 @@ _Source: DH1 Daemon Hunter, p. 99_
 
 **Total TB:** 7
 
-**Skills:** Athletics (S), Awareness (Per), Dodge (Ag) +10, Psyniscience (Per)
+**Skills:** [Athletics](../skills/athletics-skill.md) (S), [Awareness](../skills/awareness-skill.md) (Per), [Dodge](../skills/dodge-skill.md) (Ag) +10, [Psyniscience](../skills/psyniscience-skill.md) (Per)
 
 **Talents:** [Hard Target](../talents/hard-target.md), [Heightened Senses](../talents/heightened-senses.md) (All), [Swift Attack](../talents/swift-attack.md)
 
@@ -90,7 +90,7 @@ _Source: DH1 Daemon Hunter, p. 99_
 
 **Disruptive Song:** The constant, atonal dirge the Fiend emits causes pain and confusion in anyone fighting it. Any characters engaged in close combat with a Fiend must pass a Difficult (–10) Willpower Test (–20 if he is a Psyker) every turn or suffer a penalty of –10 to all attacks directed at the Fiend.
 
-**Soporific Musk:** The hypnotic scents a Fiend emits can entrance and captivate its foes. Dodge and Parry Tests made against a Fiend’s attacks suffer a –10 penalty.
+**Soporific Musk:** The hypnotic scents a Fiend emits can entrance and captivate its foes. [Dodge](../skills/dodge-skill.md) and [Parry](../skills/parry-skill.md) Tests made against a Fiend’s attacks suffer a –10 penalty.
 
 **Daemonic Presence:** All enemies within 10 metres of a Fiend suffer a –10 penalty to Willpower tests.
 
@@ -126,7 +126,7 @@ _Source: BC Tome of Excess, p. 81_
 
 **Armour:** 3 on all locations, total defence 10
 
-**Skills:** Athletics (S), Awareness(Per), Dodge (Ag) +10
+**Skills:** [Athletics](../skills/athletics-skill.md) (S), [Awareness](../skills/awareness-skill.md)(Per), [Dodge](../skills/dodge-skill.md) (Ag) +10
 
 **Talents:** [Hard Target](../talents/hard-target.md), [Swift Attack](../talents/swift-attack.md)
 

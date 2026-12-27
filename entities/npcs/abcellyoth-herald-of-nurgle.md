@@ -30,7 +30,7 @@ sources:
 
 **Total TB:** 12
 
-**Skills:** Awareness (Per) +10, Dodge (Ag) +10, Psyniscience (Per) +10, Scholastic Lore (Numerology) (Int), Speak Language (Miren) (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +10, [Dodge](../skills/dodge-skill.md) (Ag) +10, [Psyniscience](../skills/psyniscience-skill.md) (Per) +10, [Scholastic Lore](../skills/scholastic-lore-skill.md) (Numerology) (Int), [Speak Language](../skills/speak-language-skill.md) (Miren) (Int)
 
 **Talents:** [Crippling Strike](../talents/crippling-strike.md), [Swift Attack](../talents/swift-attack.md)
 

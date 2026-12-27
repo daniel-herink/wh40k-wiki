@@ -25,7 +25,7 @@ sources:
 
 **Wounds:** 180
 
-**Skills:** Awareness (Per), Climb (S), Swim (S), Tracking (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Climb](../skills/climb-skill.md) (S), [Swim](../skills/swim-skill.md) (S), [Tracking](../skills/tracking-skill.md) (Int)
 
 **Talents:** [Ambidextrous](../talents/ambidextrous.md), [Berserk Charge](../talents/berserk-charge.md), [Combat Master](../talents/combat-master.md), [Fearless](../talents/fearless.md), [Furious Assault](../talents/furious-assault.md), [Heightened Senses](../talents/heightened-senses.md) (Sound, Smell, Touch), [Lightning Attack](../talents/lightning-attack.md), [Swift Attack](../talents/swift-attack.md), [Two weapon Wielder](../talents/two-weapon-wielder.md) (Melee)
 

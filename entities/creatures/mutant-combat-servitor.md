@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 25
 
-**Skills:** Awareness (Per), Trade (any one) +10, Trade (Technomat) +10
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Trade](../skills/trade-skill.md) (any one) +10, [Trade](../skills/trade-skill.md) (Technomat) +10
 
 **Talents:** [Melee Weapon Training](../talents/melee-weapon-training.md) (Universal), [Two-Weapon Wielder](../talents/two-weapon-wielder.md) (Melee)
 

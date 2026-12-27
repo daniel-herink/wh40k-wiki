@@ -41,7 +41,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Wounds:** 80
 
-**Skills:** Climb (S), Concealment (Ag) +10, Silent Move (Ag) +10
+**Skills:** [Climb](../skills/climb-skill.md) (S), [Concealment](../skills/concealment-skill.md) (Ag) +10, [Silent Move](../skills/silent-move-skill.md) (Ag) +10
 
 **Talents:** [Furious Assault](../talents/furious-assault.md), [Leap Up](../talents/leap-up.md), [Resistance](../talents/resistance.md) (Fear)
 
@@ -103,7 +103,7 @@ _Source: DW Mark of the Xenos, p. 24–26_
 
 **Total TB:** 5
 
-**Skills:** Awareness (Per)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per)
 
 **Talents:** [Berserk Charge](../talents/berserk-charge.md), [Crushing Blow](../talents/crushing-blow.md), [Frenzy](../talents/frenzy.md), [Iron Jaw](../talents/iron-jaw.md)
 
@@ -142,7 +142,7 @@ _Source: BC Tome of Blood, p. 80_
 
 **Total TB:** 7
 
-**Skills:** Athletics (S) +10, Stealth (Ag) +10
+**Skills:** [Athletics](../skills/athletics-skill.md) (S) +10, [Stealth](../skills/stealth-skill.md) (Ag) +10
 
 **Talents:** [Furious Assault](../talents/furious-assault.md), [Leap Up](../talents/leap-up.md), [Resistance](../talents/resistance.md) (Fear)
 

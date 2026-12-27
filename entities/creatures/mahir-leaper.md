@@ -3,7 +3,7 @@ title: "Mahir Leaper"
 slug: mahir-leaper
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [creature, beasts-and-monsters, line-dw]
 sources:
@@ -26,7 +26,7 @@ sources:
 
 **Armour:** Reinforced Carapace (All 5)
 
-**Skills:** Acrobatics (Ag) +20, Awareness (Per), Concealment (Ag), Dodge (Ag) +10, Silent Move (Ag), Swim (S) +10
+**Skills:** [Acrobatics](../skills/acrobatics-skill.md) (Ag) +20, [Awareness](../skills/awareness-skill.md) (Per), [Concealment](../skills/concealment-skill.md) (Ag), [Dodge](../skills/dodge-skill.md) (Ag) +10, [Silent Move](../skills/silent-move-skill.md) (Ag), [Swim](../skills/swim-skill.md) (S) +10
 
 **Talents:** [Leap Up](../talents/leap-up.md), [Swift Attack](../talents/swift-attack.md), [Talented](../talents/talented.md) (Acrobatics)
 

@@ -30,7 +30,7 @@ sources:
 
 **Total TB:** 11
 
-**Skills:** Athletics (S), Awareness (Per), Command (Fel), Dodge +20 (Ag), Intimidate +10 (WP), Parry (WS), Survival (Per)
+**Skills:** [Athletics](../skills/athletics-skill.md) (S), [Awareness](../skills/awareness-skill.md) (Per), [Command](../skills/command-skill.md) (Fel), [Dodge](../skills/dodge-skill.md) +20 (Ag), [Intimidate](../skills/intimidate-skill.md) +10 (WP), [Parry](../skills/parry-skill.md) (WS), [Survival](../skills/survival-skill.md) (Per)
 
 **Talents:** [Battle Rage](../talents/battle-rage.md), [Berserk Charge](../talents/berserk-charge.md), [Blood God’s Contempt](../talents/blood-gods-contempt.md), [Combat Master](../talents/combat-master.md), [Combat Sense](../talents/combat-sense.md), [Crippling Strike](../talents/crippling-strike.md), [Disturbing Voice](../talents/disturbing-voice.md), [Frenzy](../talents/frenzy.md), [Furious Assault](../talents/furious-assault.md), [Hard Target](../talents/hard-target.md), [Killing Strike](../talents/killing-strike.md), [Lightning Reflexes](../talents/lightning-reflexes.md), [Preternatural Speed](../talents/preternatural-speed.md), [Step Aside](../talents/step-aside.md), [Street Fighting](../talents/street-fighting.md), [Swift Attack](../talents/swift-attack.md), [Whirlwind of Death](../talents/whirlwind-of-death.md)
 

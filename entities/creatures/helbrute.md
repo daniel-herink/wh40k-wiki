@@ -30,7 +30,7 @@ sources:
 
 **Total TB:** 10
 
-**Skills:** Awareness (Per), Intimidate (S)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Intimidate](../skills/intimidate-skill.md) (S)
 
 **Talents:** [Ambidextrous](../talents/ambidextrous.md), [Berserk Charge](../talents/berserk-charge.md), [Combat Master](../talents/combat-master.md), Crazed (see below), [Crushing Blow](../talents/crushing-blow.md), [Die Hard](../talents/die-hard.md), [Disturbing Voice](../talents/disturbing-voice.md), [Fearless](../talents/fearless.md), [Independent Targeting](../talents/independent-targeting.md), [Thunder Charge](../talents/thunder-charge.md), Two-Weapon Wilder (Ballistic, Melee), [War Cry](../talents/war-cry.md)
 

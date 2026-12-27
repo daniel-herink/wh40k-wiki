@@ -3,7 +3,7 @@ title: "Rogue Trader Fleet (DH2)"
 slug: rogue-trader-fleet-dh2
 type: dh2-background
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dh2]
 tags: [background, line-dh2]
 sources:
@@ -19,7 +19,7 @@ Explorers and privateers under the command of a legendary Rogue Trader; venturin
 
 ## Rules
 
-**Starting Skills:** Charm or Scrutiny, Commerce, Common Lore (Rogue Traders), Linguistics (pick one alien language), Operate (Surface or Aeronautica)
+**Starting Skills:** [Charm](../skills/charm-skill.md) or [Scrutiny](../skills/scrutiny-skill.md), [Commerce](../skills/commerce-skill.md), [Common Lore](../skills/common-lore-skill.md) (Rogue Traders), [Linguistics](../skills/linguistics-skill.md) (pick one alien language), [Operate](../skills/operate-skill.md) (Surface or Aeronautica)
 
 **Starting Talents:** [Weapon Training](../talents/weapon-training.md) (Las or Solid Projectile, Shock)
 

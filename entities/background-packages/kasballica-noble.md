@@ -3,7 +3,7 @@ title: "Kasballica “Noble”"
 slug: kasballica-noble
 type: background-package
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dh1]
 tags: [background-package, line-dh1]
 sources:
@@ -22,9 +22,9 @@ Dark Heresy [background package](background-packages.md), chosen at character cr
 
 ## Effects
 
-**Skills:** The Character gains Blather as a Trained Skill.
+**Skills:** The Character gains [Blather](../skills/blather-skill.md) as a Trained Skill.
 
-**Do You Know Who I Am?:** The Kasballica "Noble" imposes a -10 penalty to any Intimidate Tests that include him as a target.
+**Do You Know Who I Am?:** The Kasballica "Noble" imposes a -10 penalty to any [Intimidate](../skills/intimidate-skill.md) Tests that include him as a target.
 
 **Shady Income:** In addition to his normal Income, the Kasballica "Noble" generates additional income each month using the following chart (like a Scum):
 

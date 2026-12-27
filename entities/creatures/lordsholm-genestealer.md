@@ -3,7 +3,7 @@ title: "Lordsholm Genestealer"
 slug: lordsholm-genestealer
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [creature, tyranids, line-dw]
 sources:
@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 20
 
-**Skills:** Awareness (Per), Climb (S), Dodge (Ag) +10, Swim (S) +10
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Climb](../skills/climb-skill.md) (S), [Dodge](../skills/dodge-skill.md) (Ag) +10, [Swim](../skills/swim-skill.md) (S) +10
 
 **Traits:** [Unnatural Strength](../traits/unnatural-characteristic.md) (×2)
 
@@ -36,7 +36,7 @@ sources:
 
 ### Special rules
 
-**Stealth:** As masters of stalking their prey, Genestealers are hard to spot even in open terrain. If a Genestealer moves at half speed and does not attack, creatures must pass a Challenging (+0) Awareness Test to detect its presence.
+**Stealth:** As masters of stalking their prey, Genestealers are hard to spot even in open terrain. If a Genestealer moves at half speed and does not attack, creatures must pass a Challenging (+0) [Awareness](../skills/awareness-skill.md) Test to detect its presence.
 
 _Source: DW Final Sanction, p. 29_
 

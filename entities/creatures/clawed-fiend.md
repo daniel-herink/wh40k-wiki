@@ -43,7 +43,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Total TB:** 10
 
-**Skills:** Awareness (Per), Climb (S) +10
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Climb](../skills/climb-skill.md) (S) +10
 
 **Talents:** [Berserk Charge](../talents/berserk-charge.md), Bestial Fury†, [Blind Fighting](../talents/blind-fighting.md), [Combat Master](../talents/combat-master.md), [Crushing Blow](../talents/crushing-blow.md), [Iron Jaw](../talents/iron-jaw.md), [Nerves of Steel](../talents/nerves-of-steel.md), [Swift Attack](../talents/swift-attack.md), [Takedown](../talents/takedown.md)
 
@@ -94,7 +94,7 @@ _Source: RT The Koronus Bestiary, p. 9–10_
 
 **Total TB:** 8
 
-**Skills:** Awareness (Per), Climb (Str) +10
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Climb](../skills/climb-skill.md) (Str) +10
 
 **Talents:** [Berserk Charge](../talents/berserk-charge.md), Bestial Fury, [Blind Fighting](../talents/blind-fighting.md), [Combat Master](../talents/combat-master.md), [Crushing Blow](../talents/crushing-blow.md), [Iron Jaw](../talents/iron-jaw.md), [Nerves of Steel](../talents/nerves-of-steel.md), [Takedown](../talents/takedown.md)
 
@@ -133,7 +133,7 @@ _Source: RT The Soul Reaver, p. 135_
 
 **Total TB:** 8
 
-**Skills:** Athletics (Str) +10
+**Skills:** [Athletics](../skills/athletics-skill.md) (Str) +10
 
 **Talents:** [Berserk Charge](../talents/berserk-charge.md), [Blind Fighting](../talents/blind-fighting.md), [Combat Master](../talents/combat-master.md), [Crushing Blow](../talents/crushing-blow.md), [Iron Jaw](../talents/iron-jaw.md), [Nerves of Steel](../talents/nerves-of-steel.md), [Swift Attack](../talents/swift-attack.md), [Takedown](../talents/takedown.md)
 

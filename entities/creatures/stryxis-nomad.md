@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 3
 
-**Skills:** Awareness (Per), Barter (Fel), Deceive (Fel) +10, Gamble (Int), Scholastic Lore (any one) (Int), Forbidden Lore (any one) (Int), Inquiry (Fel), Navigation (Int), Pilot (Ag), Search (Per), Speak Language (Low Gothic, High Gothic, Xenos), Survival (Int), Tech Use (Int), Tracking (Per)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Barter](../skills/barter-skill.md) (Fel), [Deceive](../skills/deceive-skill.md) (Fel) +10, [Gamble](../skills/gamble-skill.md) (Int), [Scholastic Lore](../skills/scholastic-lore-skill.md) (any one) (Int), [Forbidden Lore](../skills/forbidden-lore-skill.md) (any one) (Int), [Inquiry](../skills/inquiry-skill.md) (Fel), [Navigation](../skills/navigation-skill.md) (Int), [Pilot](../skills/pilot-skill.md) (Ag), [Search](../skills/search-skill.md) (Per), [Speak Language](../skills/speak-language-skill.md) (Low Gothic, High Gothic, Xenos), [Survival](../skills/survival-skill.md) (Int), [Tech Use](../skills/tech-use-skill.md) (Int), [Tracking](../skills/tracking-skill.md) (Per)
 
 **Talents:** [Ambidextrous](../talents/ambidextrous.md), [Basic Weapons Training](../talents/basic-weapon-training.md) (Las), [Heightened Senses](../talents/heightened-senses.md) (Sight), [Hard Target](../talents/hard-target.md), [Hatred](../talents/hatred.md) (Eldar or Rak’gol), [Jaded](../talents/jaded.md), [Pistol Training](../talents/pistol-training.md) (Las), [Paranoia](../talents/paranoia.md), [Polyglot](../talents/polyglot.md)
 

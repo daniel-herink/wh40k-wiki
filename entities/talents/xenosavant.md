@@ -3,7 +3,7 @@ title: "Xenosavant"
 slug: xenosavant
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-26
 lines: [dh2]
 tags: [talent, line-dh2]
 sources:
@@ -22,6 +22,6 @@ sources:
 
 In his study and prosecution of the xenos threat, the Acolyte has become well-versed in the ways and forms of the myriad alien races that menace humanity.
 
-The character can attempt any Forbidden Lore (Xenos) test in which he is not trained as an untrained skill test as if it were not a Specialist skill.
+The character can attempt any [Forbidden Lore](../skills/forbidden-lore-skill.md) (Xenos) test in which he is not trained as an untrained skill test as if it were not a Specialist skill.
 
 _Source: DH2 Enemies Without, p. 65_

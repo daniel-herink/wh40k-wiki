@@ -25,7 +25,7 @@ sources:
 
 **Wounds:** 12
 
-**Skills:** Awareness (Per), Chem-Use (Int), Common Lore (Tech) (Int), Drive (Ground Vehicle) (Ag), Logic (Int) +10, Pilot (Civilian Craft) (Ag), Scholastic Lore (Imperial Creed) (Int), Speak Language (Low Gothic) (Int), Secret Tongue (Tech) (Int) +10, Tech-Use (Int) +10
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Chem-Use](../skills/chem-use-skill.md) (Int), [Common Lore](../skills/common-lore-skill.md) (Tech) (Int), [Drive](../skills/drive-skill.md) (Ground Vehicle) (Ag), [Logic](../skills/logic-skill.md) (Int) +10, [Pilot](../skills/pilot-skill.md) (Civilian Craft) (Ag), [Scholastic Lore](../skills/scholastic-lore-skill.md) (Imperial Creed) (Int), [Speak Language](../skills/speak-language-skill.md) (Low Gothic) (Int), [Secret Tongue](../skills/secret-tongue-skill.md) (Tech) (Int) +10, [Tech-Use](../skills/tech-use-skill.md) (Int) +10
 
 **Talents:** [Binary Chatter](../talents/binary-chatter.md), [Chem Geld](../talents/chem-geld.md), [Electrical Succour](../talents/electrical-succour.md), [Energy Cache](../talents/energy-cache.md), [Gun Blessing](../talents/gun-blessing.md), Luminem Charge, [Meditation](../talents/meditation.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Chain, Power, Primitive), [Pistol Training](../talents/pistol-training.md) (Bolt, Las, Plasma, SP), [Mechadendrite Use](../talents/mechadendrite-use.md) (Optical)
 

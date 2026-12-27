@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 17
 
-**Skills:** Awareness (Per), Ciphers (Occult) (Int), Climb (S), Common Lore (Underworld) (Int), Concealment (Ag), Silent Move (Ag), Speak Language (Low Gothic) (Int), Survival (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Ciphers](../skills/ciphers-skill.md) (Occult) (Int), [Climb](../skills/climb-skill.md) (S), [Common Lore](../skills/common-lore-skill.md) (Underworld) (Int), [Concealment](../skills/concealment-skill.md) (Ag), [Silent Move](../skills/silent-move-skill.md) (Ag), [Speak Language](../skills/speak-language-skill.md) (Low Gothic) (Int), [Survival](../skills/survival-skill.md) (Int)
 
 **Talents:** [Basic Weapon Training](../talents/basic-weapon-training.md) (Primitive), [Heightened Senses](../talents/heightened-senses.md) (Sight), [Natural Weapons](../traits/natural-weapons.md) (Fists), [Pistol Training](../talents/pistol-training.md) (SP)
 

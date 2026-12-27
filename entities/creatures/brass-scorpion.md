@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 15
 
-**Skills:** Awareness (Per) +10, Dodge (Ag)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +10, [Dodge](../skills/dodge-skill.md) (Ag)
 
 **Talents:** [Berserk Charge](../talents/berserk-charge.md), [Swift Attack](../talents/swift-attack.md)
 

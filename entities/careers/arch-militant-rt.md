@@ -28,7 +28,7 @@ _Source: RT Core Rulebook, p. 45_
 
 ## Starting package
 
-**Starting Skills:** Common Lore (War) (Int), Dodge (Ag), Intimidate (S), Scholastic Lore (Tactica Imperialis) (Int), Secret Tongue (Military) (Int), Speak Language (Low Gothic) (Int).
+**Starting Skills:** [Common Lore](../skills/common-lore-skill.md) (War) (Int), [Dodge](../skills/dodge-skill.md) (Ag), [Intimidate](../skills/intimidate-skill.md) (S), [Scholastic Lore](../skills/scholastic-lore-skill.md) (Tactica Imperialis) (Int), [Secret Tongue](../skills/secret-tongue-skill.md) (Military) (Int), [Speak Language](../skills/speak-language-skill.md) (Low Gothic) (Int).
 
 **Starting Talents:** Basic Weapon Training (Universal), Pistol Weapon Training (Universal), Melee Weapon Training (Universal), Thrown Weapon Training (Universal), Sound Constitution.
 
@@ -64,19 +64,19 @@ Rank 1, 5,000–6,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Awareness | 100 | Skill | — |
-| Common Lore (Imperial Guard) | 100 | Skill | — |
-| Common Lore (War) | 100 | Skill | — |
-| Dodge | 100 | Skill | — |
-| Intimidate | 100 | Skill | — |
-| Forbidden Lore (Pirates) | 100 | Skill | — |
-| Literacy | 100 | Skill | — |
-| Scholastic Lore (Tactica Imperialis) | 100 | Skill | — |
-| Secret Tongue (Military) | 100 | Skill | — |
-| Secret Tongue (Rogue Trader) | 100 | Skill | — |
+| [Awareness](../skills/awareness-skill.md) | 100 | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) (Imperial Guard) | 100 | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) (War) | 100 | Skill | — |
+| [Dodge](../skills/dodge-skill.md) | 100 | Skill | — |
+| [Intimidate](../skills/intimidate-skill.md) | 100 | Skill | — |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Pirates) | 100 | Skill | — |
+| [Literacy](../skills/literacy-skill.md) | 100 | Skill | — |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Tactica Imperialis) | 100 | Skill | — |
+| [Secret Tongue](../skills/secret-tongue-skill.md) (Military) | 100 | Skill | — |
+| [Secret Tongue](../skills/secret-tongue-skill.md) (Rogue Trader) | 100 | Skill | — |
 | [Ambidextrous](../talents/ambidextrous.md) | 200 | Talent | Ag 30 |
 | [Quick Draw](../talents/quick-draw.md) | 200 | Talent | — |
-| Medicae | 200 | Skill | — |
+| [Medicae](../skills/medicae-skill.md) | 200 | Skill | — |
 | [Melee Weapon Training (Primitive)](../talents/melee-weapon-training.md) | 200 | Talent | — |
 | [Basic Weapon Training (Universal)](../talents/basic-weapon-training.md) | 500 | Talent | — |
 | [Bloodtracker](../talents/bloodtracker.md) | 500 | Talent | — |
@@ -91,13 +91,13 @@ Rank 2, 7,000–9,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Acrobatics | 200 | Skill | — |
-| Awareness +10 | 200 | Skill | Awareness |
-| Common Lore (War) +10 | 200 | Skill | Common Lore (War) |
-| Dodge +10 | 200 | Skill | Dodge |
-| Intimidate +10 | 200 | Skill | Intimidate |
-| Scholastic Lore (Tactica Imperialis) +10 | 200 | Skill | Scholastic Lore (Tactica Imperialis) |
-| Tracking | 200 | Skill | — |
+| [Acrobatics](../skills/acrobatics-skill.md) | 200 | Skill | — |
+| [Awareness](../skills/awareness-skill.md) +10 | 200 | Skill | Awareness |
+| [Common Lore](../skills/common-lore-skill.md) (War) +10 | 200 | Skill | Common Lore (War) |
+| [Dodge](../skills/dodge-skill.md) +10 | 200 | Skill | Dodge |
+| [Intimidate](../skills/intimidate-skill.md) +10 | 200 | Skill | Intimidate |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Tactica Imperialis) +10 | 200 | Skill | Scholastic Lore (Tactica Imperialis) |
+| [Tracking](../skills/tracking-skill.md) | 200 | Skill | — |
 | [Basic Weapon Training (Primitive)](../talents/basic-weapon-training.md) | 100 | Talent | — |
 | [Pistol Weapon Training (Primitive)](../talents/pistol-weapon-training.md) | 100 | Talent | — |
 | [Thrown Weapon Training (Primitive)](../talents/thrown-weapon-training.md) | 100 | Talent | — |
@@ -118,17 +118,17 @@ Rank 3, 10,000–12,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Acrobatics +10 | 200 | Skill | Acrobatics |
-| Awareness +20 | 200 | Skill | Awareness +10 |
-| Command | 200 | Skill | — |
-| Common Lore (Imperial Navy) | 200 | Skill | — |
-| Common Lore (War) +20 | 300 | Skill | Common Lore (War) +10 |
-| Dodge +20 | 300 | Skill | Dodge +10 |
-| Drive (Ground Vehicles) | 200 | Skill | — |
-| Interrogation | 200 | Skill | — |
-| Intimidate +20 | 200 | Skill | Intimidate +10 |
-| Scholastic Lore (Tactica Imperialis) +20 | 300 | Skill | Scholastic Lore (Tactica Imperialis) +10 |
-| Tracking +10 | 200 | Skill | Tracking |
+| [Acrobatics](../skills/acrobatics-skill.md) +10 | 200 | Skill | Acrobatics |
+| [Awareness](../skills/awareness-skill.md) +20 | 200 | Skill | Awareness +10 |
+| [Command](../skills/command-skill.md) | 200 | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) (Imperial Navy) | 200 | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) (War) +20 | 300 | Skill | Common Lore (War) +10 |
+| [Dodge](../skills/dodge-skill.md) +20 | 300 | Skill | Dodge +10 |
+| [Drive](../skills/drive-skill.md) (Ground Vehicles) | 200 | Skill | — |
+| [Interrogation](../skills/interrogation-skill.md) | 200 | Skill | — |
+| [Intimidate](../skills/intimidate-skill.md) +20 | 200 | Skill | Intimidate +10 |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Tactica Imperialis) +20 | 300 | Skill | Scholastic Lore (Tactica Imperialis) +10 |
+| [Tracking](../skills/tracking-skill.md) +10 | 200 | Skill | Tracking |
 | [Die Hard](../talents/die-hard.md) | 200 | Talent | WP 40 |
 | [Double Team](../talents/double-team.md) | 200 | Talent | — |
 | [Hatred (Pirates)](../talents/hatred.md) | 200 | Talent | — |
@@ -145,16 +145,16 @@ Rank 4, 13,000–16,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Acrobatics +20 | 200 | Skill | Acrobatics +10 |
-| Carouse | 200 | Skill | — |
-| Ciphers (Mercenary Cant) | 200 | Skill | — |
-| Command +10 | 200 | Skill | Command |
-| Common Lore (Imperial Guard) +10 | 200 | Skill | Common Lore (Imperial Guard) |
-| Concealment | 200 | Skill | — |
-| Demolition | 200 | Skill | — |
-| Drive (Ground Vehicles) +10 | 300 | Skill | Drive (Ground Vehicles) |
-| Interrogation +10 | 200 | Skill | Intrerrogation |
-| Security | 200 | Skill | — |
+| [Acrobatics](../skills/acrobatics-skill.md) +20 | 200 | Skill | Acrobatics +10 |
+| [Carouse](../skills/carouse-skill.md) | 200 | Skill | — |
+| [Ciphers](../skills/ciphers-skill.md) (Mercenary Cant) | 200 | Skill | — |
+| [Command](../skills/command-skill.md) +10 | 200 | Skill | Command |
+| [Common Lore](../skills/common-lore-skill.md) (Imperial Guard) +10 | 200 | Skill | Common Lore (Imperial Guard) |
+| [Concealment](../skills/concealment-skill.md) | 200 | Skill | — |
+| [Demolition](../skills/demolition-skill.md) | 200 | Skill | — |
+| [Drive](../skills/drive-skill.md) (Ground Vehicles) +10 | 300 | Skill | Drive (Ground Vehicles) |
+| [Interrogation](../skills/interrogation-skill.md) +10 | 200 | Skill | Intrerrogation |
+| [Security](../skills/security-skill.md) | 200 | Skill | — |
 | [Blind Fighting](../talents/blind-fighting.md) | 200 | Talent | Per 30 |
 | [Deadeye Shot](../talents/deadeye-shot.md) | 200 | Talent | BS 30 |
 | [Exotic Weapon Training (Choose One)](../talents/exotic-weapon-training.md) | 200 | Talent | — |
@@ -172,14 +172,14 @@ Rank 5, 17,000–20,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Carouse +10 | 200 | Skill | Carouse |
-| Climb | 200 | Skill | — |
-| Command +20 | 200 | Skill | Command +10 |
-| Concealment +10 | 200 | Skill | Concealment |
-| Demolition +10 | 200 | Skill | Demolition |
-| Drive (Ground Vehicles) +20 | 200 | Skill | Drive (Ground Vehicles) +10 |
-| Interrogation +20 | 200 | Skill | Interrogation +10 |
-| Shadowing | 200 | Skill | — |
+| [Carouse](../skills/carouse-skill.md) +10 | 200 | Skill | Carouse |
+| [Climb](../skills/climb-skill.md) | 200 | Skill | — |
+| [Command](../skills/command-skill.md) +20 | 200 | Skill | Command +10 |
+| [Concealment](../skills/concealment-skill.md) +10 | 200 | Skill | Concealment |
+| [Demolition](../skills/demolition-skill.md) +10 | 200 | Skill | Demolition |
+| [Drive](../skills/drive-skill.md) (Ground Vehicles) +20 | 200 | Skill | Drive (Ground Vehicles) +10 |
+| [Interrogation](../skills/interrogation-skill.md) +20 | 200 | Skill | Interrogation +10 |
+| [Shadowing](../skills/shadowing-skill.md) | 200 | Skill | — |
 | [Nerves of Steel](../talents/nerves-of-steel.md) | 200 | Talent | — |
 | [Paranoia](../talents/paranoia.md) | 200 | Talent | — |
 | [Resistance (Fear)](../talents/resistance.md) | 200 | Talent | — |
@@ -199,16 +199,16 @@ Rank 6, 21,000–24,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Concealment +20 | 200 | Skill | Concealment +10 |
-| Contortionist | 200 | Skill | — |
-| Climb +10 | 200 | Skill | Climb |
-| Demolition +20 | 200 | Skill | Demolition +10 |
-| Forbidden Lore (Pirates) +10 | 200 | Skill | Forbidden Lore (Pirates) |
-| Search | 200 | Skill | — |
-| Shadowing +10 | 200 | Skill | Shadowing |
-| Silent Move | 200 | Skill | — |
-| Survival | 200 | Skill | — |
-| Wrangling | 200 | Skill | — |
+| [Concealment](../skills/concealment-skill.md) +20 | 200 | Skill | Concealment +10 |
+| [Contortionist](../skills/contortionist-skill.md) | 200 | Skill | — |
+| [Climb](../skills/climb-skill.md) +10 | 200 | Skill | Climb |
+| [Demolition](../skills/demolition-skill.md) +20 | 200 | Skill | Demolition +10 |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Pirates) +10 | 200 | Skill | Forbidden Lore (Pirates) |
+| [Search](../skills/search-skill.md) | 200 | Skill | — |
+| [Shadowing](../skills/shadowing-skill.md) +10 | 200 | Skill | Shadowing |
+| [Silent Move](../skills/silent-move-skill.md) | 200 | Skill | — |
+| [Survival](../skills/survival-skill.md) | 200 | Skill | — |
+| [Wrangling](../skills/wrangling-skill.md) | 200 | Skill | — |
 | [Air of Authority](../talents/air-of-authority.md) | 200 | Talent | Fel 30 |
 | [Concealed Cavity](../talents/concealed-cavity.md) | 200 | Talent | — |
 | [Sound Constitution (x2)](../talents/sound-constitution.md) | 200 | Talent | — |
@@ -226,14 +226,14 @@ Rank 7, 25,000–29,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Contortionist +10 | 200 | Skill | Contortionist |
-| Forbidden Lore (Pirates) +20 | 200 | Skill | Forbidden Lore (Pirates) +10 |
-| Search +10 | 200 | Skill | Search |
-| Shadowing +20 | 200 | Skill | Shadowing +10 |
-| Silent Move +10 | 200 | Skill | Silent Move |
-| Survival +10 | 200 | Skill | Survival |
-| Tech-Use | 200 | Skill | — |
-| Trade (Armourer) | 200 | Skill | — |
+| [Contortionist](../skills/contortionist-skill.md) +10 | 200 | Skill | Contortionist |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Pirates) +20 | 200 | Skill | Forbidden Lore (Pirates) +10 |
+| [Search](../skills/search-skill.md) +10 | 200 | Skill | Search |
+| [Shadowing](../skills/shadowing-skill.md) +20 | 200 | Skill | Shadowing +10 |
+| [Silent Move](../skills/silent-move-skill.md) +10 | 200 | Skill | Silent Move |
+| [Survival](../skills/survival-skill.md) +10 | 200 | Skill | Survival |
+| [Tech-Use](../skills/tech-use-skill.md) | 200 | Skill | — |
+| [Trade](../skills/trade-skill.md) (Armourer) | 200 | Skill | — |
 | [Armour of Contempt](../talents/armour-of-contempt.md) | 200 | Talent | WP 40 |
 | [Hard Target](../talents/hard-target.md) | 200 | Talent | Ag 40 |
 | [Peer (Imperial Guard)](../talents/peer.md) | 200 | Talent | Fel 30 |
@@ -253,11 +253,11 @@ Rank 8, 30,000–34,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Contortionist +20 | 200 | Skill | Contortionist +10 |
-| Search +20 | 200 | Skill | Search +10 |
-| Silent Move +20 | 200 | Skill | Silent Move +10 |
-| Survival +20 | 200 | Skill | Survival +10 |
-| Wrangling +10 | 200 | Skill | Wrangling |
+| [Contortionist](../skills/contortionist-skill.md) +20 | 200 | Skill | Contortionist +10 |
+| [Search](../skills/search-skill.md) +20 | 200 | Skill | Search +10 |
+| [Silent Move](../skills/silent-move-skill.md) +20 | 200 | Skill | Silent Move +10 |
+| [Survival](../skills/survival-skill.md) +20 | 200 | Skill | Survival +10 |
+| [Wrangling](../skills/wrangling-skill.md) +10 | 200 | Skill | Wrangling |
 | [Crippling Strike](../talents/crippling-strike.md) | 200 | Talent | WS 50 |
 | [Exotic Weapon Training (Choose One)](../talents/exotic-weapon-training.md) | 200 | Talent | — |
 | [Orthoproxy](../talents/orthoproxy.md) | 200 | Talent | — |

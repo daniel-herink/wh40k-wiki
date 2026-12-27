@@ -42,7 +42,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Total TB:** 4
 
-**Skills:** Awareness +10 (Per), Tracking +20 (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) +10 (Per), [Tracking](../skills/tracking-skill.md) +20 (Int)
 
 **Talents:** [Furious Assault](../talents/furious-assault.md)
 
@@ -76,7 +76,7 @@ _Source: RT The Navis Primer, p. 58_
 
 **Wounds:** 10
 
-**Skills:** Awareness +10 (Per), Tracking +20 (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) +10 (Per), [Tracking](../skills/tracking-skill.md) +20 (Int)
 
 **Talents:** [Furious Assault](../talents/furious-assault.md)
 
@@ -116,7 +116,7 @@ _Source: RT Into the Storm, p. 65_
 
 **Total TB:** 4
 
-**Skills:** Awareness (Per) +10, Survival (Int) +10
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +10, [Survival](../skills/survival-skill.md) (Int) +10
 
 **Talents:** [Furious Assault](../talents/furious-assault.md)
 

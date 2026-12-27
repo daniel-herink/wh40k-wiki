@@ -3,7 +3,7 @@ title: "Malifixer (DH1)"
 slug: malifixer-dh1
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh1]
 tags: [alternate-rank, line-dh1]
 sources:
@@ -41,23 +41,23 @@ While rare in the Calixis Sector, those criminal syndicates that do exist are ex
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Blather | 100 | Skill | — |
-| Blather +10 | 100 | Skill | Blather |
-| Carouse | 100 | Skill | — |
-| Carouse +10 | 100 | Skill | Carouse |
-| Ciphers (Underworld) | 100 | Skill | — |
-| Common Lore ( Adeptus Arbites) | 100 | Skill | – |
-| Common Lore ( Underworld) +10 | 100 | Skill | Common Lore (Underworld) |
-| Common Lore ( Underworld) +20 | 100 | Skill | Common Lore (Underworld) +10 |
-| Deceive | 100 | Skill | — |
-| Deceive +10 | 100 | Skill | Deceive |
-| Inquiry | 100 | Skill | — |
-| Lip Reading | 100 | Skill | Lip Reading |
-| Search | 100 | Skill | — |
-| Scrutiny | 100 | Skill | — |
-| Scrutiny +10 | 100 | Skill | Scrutiny |
-| Security | 100 | Skill | — |
-| Sleight of Hand | 100 | Skill | — |
+| [Blather](../skills/blather-skill.md) | 100 | Skill | — |
+| [Blather](../skills/blather-skill.md) +10 | 100 | Skill | Blather |
+| [Carouse](../skills/carouse-skill.md) | 100 | Skill | — |
+| [Carouse](../skills/carouse-skill.md) +10 | 100 | Skill | Carouse |
+| [Ciphers](../skills/ciphers-skill.md) (Underworld) | 100 | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) ( Adeptus Arbites) | 100 | Skill | – |
+| [Common Lore](../skills/common-lore-skill.md) ( Underworld) +10 | 100 | Skill | Common Lore (Underworld) |
+| [Common Lore](../skills/common-lore-skill.md) ( Underworld) +20 | 100 | Skill | Common Lore (Underworld) +10 |
+| [Deceive](../skills/deceive-skill.md) | 100 | Skill | — |
+| [Deceive](../skills/deceive-skill.md) +10 | 100 | Skill | Deceive |
+| [Inquiry](../skills/inquiry-skill.md) | 100 | Skill | — |
+| [Lip Reading](../skills/lip-reading-skill.md) | 100 | Skill | Lip Reading |
+| [Search](../skills/search-skill.md) | 100 | Skill | — |
+| [Scrutiny](../skills/scrutiny-skill.md) | 100 | Skill | — |
+| [Scrutiny](../skills/scrutiny-skill.md) +10 | 100 | Skill | Scrutiny |
+| [Security](../skills/security-skill.md) | 100 | Skill | — |
+| [Sleight of Hand](../skills/sleight-of-hand-skill.md) | 100 | Skill | — |
 | [Light Sleeper](../talents/light-sleeper.md) | 100 | Talent | Per 30 |
 | [Paranoia](../talents/paranoia.md) | 100 | Talent | — |
 | [Heightened Senses (Hearing)](../talents/heightened-senses.md) | 200 | Talent | — |

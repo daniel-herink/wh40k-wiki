@@ -31,7 +31,7 @@ sources:
 
 **Total TB:** 3
 
-**Skills:** Acrobatics (Ag), Deceive (Fel), Dodge (Ag)
+**Skills:** [Acrobatics](../skills/acrobatics-skill.md) (Ag), [Deceive](../skills/deceive-skill.md) (Fel), [Dodge](../skills/dodge-skill.md) (Ag)
 
 **Talents:** [Catfall](../talents/catfall.md), [Combat Master](../talents/combat-master.md), [Furious Assault](../talents/furious-assault.md), [Lightning Reflexes](../talents/lightning-reflexes.md), [Mimic](../talents/mimic.md), [Psy-Rating](../talents/psy-rating.md) (3), [Two Weapon Wielder](../talents/two-weapon-wielder.md)
 

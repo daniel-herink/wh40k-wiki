@@ -3,7 +3,7 @@ title: "Calixian Malatek (DH1)"
 slug: calixian-malatek-dh1
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh1]
 tags: [alternate-rank, line-dh1]
 sources:
@@ -34,7 +34,7 @@ There is no set process for a Tech-Priest of the Lathes System or from the Lathe
 
 **Alternate Rank:** Rank 6 or higher (6,000 xp)
 
-**Other Requirements:** At least one Forbidden Lore Skill.
+**Other Requirements:** At least one [Forbidden Lore](../skills/forbidden-lore-skill.md) Skill.
 
 Careers: [Tech-Priest](../careers/tech-priest-dh1.md).
 
@@ -44,11 +44,11 @@ Talents and traits introduced here: [Outside Looking in](../traits/outside-looki
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Deceive | 100 | Skill | — |
-| Forbidden Lore (Pick One) † | 100 | Skill | — |
-| Inquiry | 100 | Skill | — |
-| Scholastic Lore (Pick One) † | 100 | Skill | — |
-| Scrutiny | 100 | Skill | — |
+| [Deceive](../skills/deceive-skill.md) | 100 | Skill | — |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Pick One) † | 100 | Skill | — |
+| [Inquiry](../skills/inquiry-skill.md) | 100 | Skill | — |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Pick One) † | 100 | Skill | — |
+| [Scrutiny](../skills/scrutiny-skill.md) | 100 | Skill | — |
 | [Armour of Contempt](../talents/armour-of-contempt.md) | 100 | Talent | Willpower 40 |
 | [Exotic Weapon Training (Pick One) †](../talents/exotic-weapon-training.md) | 100 | Talent | — |
 | [Paranoia](../talents/paranoia.md) | 100 | Talent | — |
@@ -56,14 +56,14 @@ Talents and traits introduced here: [Outside Looking in](../traits/outside-looki
 | [Peer (Astropaths)](../talents/peer.md) | 100 | Talent | Fellowship 20 |
 | [Peer (Inquisition)](../talents/peer.md) | 100 | Talent | Fellowship 20 |
 | [Peer (Underworld)](../talents/peer.md) | 100 | Talent | Fellowship 10 |
-| Forbidden Lore +10 | 200 | Skill | The same Forbidden Lore Skill |
-| Forbidden Lore +20 | 200 | Skill | The same Forbidden Lore +10 Skill |
-| Search | 200 | Skill | — |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) +10 | 200 | Skill | The same Forbidden Lore Skill |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) +20 | 200 | Skill | The same Forbidden Lore +10 Skill |
+| [Search](../skills/search-skill.md) | 200 | Skill | — |
 | [The Power Within ††](../talents/the-power-within.md) | 200 | Talent | Armour of Contempt, Forbidden Lore (Psykers) and/or Forbidden Lore (Warp) |
 | [The Power Without ††](../talents/the-power-without.md) | 200 | Talent | Armour of Contempt, Forbidden Lore (Archeotech) and/or Forbidden Lore (Xenos) |
 | [The Power Beyond ††](../talents/the-power-beyond.md) | 200 | Talent | Armour of Contempt, Forbidden Lore (Daemonology) and/or Scholastic Lore (Occult) |
-| Scholastic Lore +10 | 300 | Skill | The same Scholastic Lore Skill |
-| Scholastic Lore +20 | 300 | Skill | The same Scholastic Lore +10 Skill |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) +10 | 300 | Skill | The same Scholastic Lore Skill |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) +20 | 300 | Skill | The same Scholastic Lore +10 Skill |
 
 †May be taken up to 3 times at this Rank.
 

@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 18
 
-**Skills:** Awareness (Per) +20, Concealment (Ag) +10, Silent Move (Ag), Tracking (Int) +20
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +20, [Concealment](../skills/concealment-skill.md) (Ag) +10, [Silent Move](../skills/silent-move-skill.md) (Ag), [Tracking](../skills/tracking-skill.md) (Int) +20
 
 **Talents:** [Berserk Charge](../talents/berserk-charge.md), [Heightened Senses](../talents/heightened-senses.md) (Hearing, Sight, Smell), [Sprint](../talents/sprint.md), [Talented](../talents/talented.md) (Silent Move), [Takedown](../talents/takedown.md)
 

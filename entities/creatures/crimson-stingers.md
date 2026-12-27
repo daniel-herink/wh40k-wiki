@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 60
 
-**Skills:** Awareness (Per)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per)
 
 **Talents:** None
 

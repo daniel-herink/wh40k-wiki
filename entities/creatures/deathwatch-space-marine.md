@@ -28,7 +28,7 @@ sources:
 
 **Armour:** 8 on all locations, total defence 16
 
-**Skills:** Athletics (S) +10, Awareness (Per) +10, Common Lore (War) (Int), Dodge (Ag) +10, Forbidden Lore (Adeptus Astartes, Xenos) (Int) +10, Intimidate (S) +10, Linguistics (Chapter Runes, High Gothic) (Int), Navigate (Surface) (Int), Operate (Surface) (Ag), Parry (WS) +10
+**Skills:** [Athletics](../skills/athletics-skill.md) (S) +10, [Awareness](../skills/awareness-skill.md) (Per) +10, [Common Lore](../skills/common-lore-skill.md) (War) (Int), [Dodge](../skills/dodge-skill.md) (Ag) +10, [Forbidden Lore](../skills/forbidden-lore-skill.md) (Adeptus Astartes, Xenos) (Int) +10, [Intimidate](../skills/intimidate-skill.md) (S) +10, [Linguistics](../skills/linguistics-skill.md) (Chapter Runes, High Gothic) (Int), [Navigate](../skills/navigate-skill.md) (Surface) (Int), [Operate](../skills/operate-skill.md) (Surface) (Ag), [Parry](../skills/parry-skill.md) (WS) +10
 
 **Talents:** [Adamantium Faith](../talents/adamantium-faith.md), [Ambidextrous](../talents/ambidextrous.md), [Bulging Biceps](../talents/bulging-biceps.md), Deathwatch Training, [Hatred](../talents/hatred.md) (Xenos), [Heightened Senses](../talents/heightened-senses.md) (Hearing, Sight), [Peer](../talents/peer.md) (Adeptus Astartes, Inquisition), [Quick Draw](../talents/quick-draw.md), [Resistance](../talents/resistance.md) (Cold, Heat, Poisons), [True Grit](../talents/true-grit.md), [Unarmed Specialist](../talents/unarmed-specialist.md), [Two-Weapon Wielder](../talents/two-weapon-wielder.md) (Melee, Ranged), [Weapon Training](../talents/weapon-training.md) (Bolter, Chain)
 

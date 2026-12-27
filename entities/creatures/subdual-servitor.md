@@ -30,7 +30,7 @@ sources:
 
 **Armour:** 2 on all locations, total defence 10
 
-**Skills:** Awareness (Per) +20
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +20
 
 **Talents:** [Sturdy](../traits/sturdy.md), [True Grit](../talents/true-grit.md)
 

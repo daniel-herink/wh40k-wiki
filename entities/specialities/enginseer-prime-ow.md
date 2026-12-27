@@ -46,7 +46,7 @@ The Enginseer Prime gains an extra Servitor. He can select this Advance up to a 
 
 **Cost:** 400 xp
 
-The Enginseer Prime optimises his Servitors to assist him in tandem, each mechanical minion acting a cog within a greater machine. When two or more Servitors assist him on a Tech-Use Test via the Servo-Arm Comrade Advance (see page 99 of the Only War Core Rulebook), he gains an additional +5 bonus for each Servitor that assists beyond the first.
+The Enginseer Prime optimises his Servitors to assist him in tandem, each mechanical minion acting a cog within a greater machine. When two or more Servitors assist him on a [Tech-Use](../skills/tech-use-skill.md) Test via the Servo-Arm Comrade Advance (see page 99 of the Only War Core Rulebook), he gains an additional +5 bonus for each Servitor that assists beyond the first.
 
 ### Machine Lord
 
@@ -54,7 +54,7 @@ The Enginseer Prime optimises his Servitors to assist him in tandem, each mechan
 
 **Cost:** 600 xp
 
-The Enginseer Prime can assume precise control over his Servitors, using them to strike down his foes. Once during each of his Turns, the Enginseer Prime may make a Challenging (+0) Tech-Use Test as a Half Action. If he succeeds, he can have up to one of his Servitors, plus one additional Servitor per Degree of Success he scores beyond the first, make a Half Action Melee Attack Action or Ranged Attack Action against a target within range. For this attack, the Servitor uses the Enginseer Prime’s Weapon Skill or Ballistic Skill in place of its own relevant Characteristic.
+The Enginseer Prime can assume precise control over his Servitors, using them to strike down his foes. Once during each of his Turns, the Enginseer Prime may make a Challenging (+0) [Tech-Use](../skills/tech-use-skill.md) Test as a Half Action. If he succeeds, he can have up to one of his Servitors, plus one additional Servitor per Degree of Success he scores beyond the first, make a Half Action Melee Attack Action or Ranged Attack Action against a target within range. For this attack, the Servitor uses the Enginseer Prime’s Weapon Skill or Ballistic Skill in place of its own relevant Characteristic.
 
 _Source: OW Shield of Humanity, p. 54–58_
 

@@ -41,7 +41,7 @@ When you take up the path of the Magos you automatically gain the Soul of Iron T
 
 ### [Soul of Iron](../traits/soul-of-iron.md)
 
-True servants of the Omnissiah inevitably give up humanity in order to embrace the glory of the machine god. This is especially true of most Magos who only vaguely remember a time when the concerns of mortals plagued their mind. All Interaction Skill Tests used against a Magos suffer a –30 penalty. The Magos should choose one appropriate Common Lore, Scholastic Lore, Forbidden Lore, or Trade Skill as his main focus and area of expertise. The Magos gains one bonus degree of success with any of his successful Skill Tests involving Tech-Use or his chosen Skill, and in addition gains +10 to any Opposed Test involving Tech-Use or his chosen Skill.
+True servants of the Omnissiah inevitably give up humanity in order to embrace the glory of the machine god. This is especially true of most Magos who only vaguely remember a time when the concerns of mortals plagued their mind. All Interaction Skill Tests used against a Magos suffer a –30 penalty. The Magos should choose one appropriate [Common Lore](../skills/common-lore-skill.md), [Scholastic Lore](../skills/scholastic-lore-skill.md), [Forbidden Lore](../skills/forbidden-lore-skill.md), or [Trade](../skills/trade-skill.md) Skill as his main focus and area of expertise. The Magos gains one bonus degree of success with any of his successful Skill Tests involving Tech-Use or his chosen Skill, and in addition gains +10 to any Opposed Test involving Tech-Use or his chosen Skill.
 
 ### Choose One…
 
@@ -91,8 +91,8 @@ Rank 9, 13,000–16,999 xp.
 | [The Flesh Is Weak 1](../talents/the-flesh-is-weak.md) | 500 | Talent | — |
 | [Exotic Weapon Training (Choose One)](../talents/exotic-weapon-training.md) | 500 | Talent | — |
 | [Sound Constitution (x3)](../talents/sound-constitution.md) | 500 | Talent | — |
-| Trade (Any) +10 | 500 | Skill | — |
-| Secret Tongue (Throne Agent) | 500 | Skill | — |
+| [Trade](../skills/trade-skill.md) (Any) +10 | 500 | Skill | — |
+| [Secret Tongue](../skills/secret-tongue-skill.md) (Throne Agent) | 500 | Skill | — |
 
 ### Rank 10
 
@@ -110,7 +110,7 @@ Rank 10, 17,000–20,999 xp.
 | [The Flesh Is Weak 2](../talents/the-flesh-is-weak.md) | 500 | Talent | The Flesh Is Weak I |
 | [Heavy Weapon Training (Choose One)](../talents/heavy-weapon-training.md) | 500 | Talent | — |
 | [Sound Constitution (x3)](../talents/sound-constitution.md) | 500 | Talent | — |
-| Trade (Any) +20 | 500 | Skill | — |
+| [Trade](../skills/trade-skill.md) (Any) +20 | 500 | Skill | — |
 | [Machinator Array](../talents/machinator-array.md) | 1000 | Talent | — |
 
 ### Rank 11

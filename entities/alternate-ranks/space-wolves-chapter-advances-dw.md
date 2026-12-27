@@ -3,7 +3,7 @@ title: "Space Wolves Chapter Advances (DW)"
 slug: space-wolves-chapter-advances-dw
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dw]
 tags: [chapter-advances, line-dw]
 sources:
@@ -20,18 +20,18 @@ Solo and Squad Mode abilities: [Space Wolves](../mode-abilities/space-wolves-sol
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Carouse | 200 | Skill | — |
-| Carouse +10 | 200 | Skill | Carouse |
-| Carouse +20 | 200 | Skill | Carouse +10 |
-| Performer (any) | 200 | Skill | — |
-| Performer (any) +10 | 200 | Skill | Performer (same skill group) |
-| Performer (any) +20 | 200 | Skill | Performer (same skill group) +10 |
-| Tracking | 200 | Skill | — |
-| Tracking +10 | 200 | Skill | Tracking |
-| Tracking +20 | 200 | Skill | Tracking +10 |
-| Wrangling | 100 | Skill | — |
-| Wrangling +10 | 100 | Skill | Wrangling |
-| Wrangling +20 | 100 | Skill | Wrangling +10 |
+| [Carouse](../skills/carouse-skill.md) | 200 | Skill | — |
+| [Carouse](../skills/carouse-skill.md) +10 | 200 | Skill | Carouse |
+| [Carouse](../skills/carouse-skill.md) +20 | 200 | Skill | Carouse +10 |
+| [Performer](../skills/performer-skill.md) (any) | 200 | Skill | — |
+| [Performer](../skills/performer-skill.md) (any) +10 | 200 | Skill | Performer (same skill group) |
+| [Performer](../skills/performer-skill.md) (any) +20 | 200 | Skill | Performer (same skill group) +10 |
+| [Tracking](../skills/tracking-skill.md) | 200 | Skill | — |
+| [Tracking](../skills/tracking-skill.md) +10 | 200 | Skill | Tracking |
+| [Tracking](../skills/tracking-skill.md) +20 | 200 | Skill | Tracking +10 |
+| [Wrangling](../skills/wrangling-skill.md) | 100 | Skill | — |
+| [Wrangling](../skills/wrangling-skill.md) +10 | 100 | Skill | Wrangling |
+| [Wrangling](../skills/wrangling-skill.md) +20 | 100 | Skill | Wrangling +10 |
 | [Hardy](../talents/hardy.md) | 400 | Talent | Toughness 40 |
 | [Hatred (Chaos Space Marines)](../talents/hatred.md) | 500 | Talent | — |
 | [Heightened Senses (Taste)](../talents/heightened-senses.md) | 500 | Talent | — |

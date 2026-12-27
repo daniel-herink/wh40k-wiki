@@ -25,7 +25,7 @@ sources:
 
 **Wounds:** 15
 
-**Skills:** Awareness (Per)+20, Concealment (Ag) +20, Contortionist (Ag), Dodge (Ag)+10, Psyniscience (Per), Silent Move (Ag)+20
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per)+20, [Concealment](../skills/concealment-skill.md) (Ag) +20, [Contortionist](../skills/contortionist-skill.md) (Ag), [Dodge](../skills/dodge-skill.md) (Ag)+10, [Psyniscience](../skills/psyniscience-skill.md) (Per), [Silent Move](../skills/silent-move-skill.md) (Ag)+20
 
 **Talents:** [Blademaster](../talents/blademaster.md), [Heightened Senses](../talents/heightened-senses.md) (Hearing), [Lightning Attack](../talents/lightning-attack.md), [Step Aside](../talents/step-aside.md), [Sure Strike](../talents/sure-strike.md), [Swift Attack](../talents/swift-attack.md)
 

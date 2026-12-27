@@ -26,7 +26,7 @@ sources:
 
 **Armour:** Hide Armour (Body 2; Primitive)
 
-**Skills:** Acrobatics (Ag), Awareness (Per), Climb (S), Concealment (Ag), Dodge (Ag) +10, Silent Move (Ag), Speak Language (Kroot, Tau) (Int), Tracking (Int), Survival (Int), Wrangling (Int)
+**Skills:** [Acrobatics](../skills/acrobatics-skill.md) (Ag), [Awareness](../skills/awareness-skill.md) (Per), [Climb](../skills/climb-skill.md) (S), [Concealment](../skills/concealment-skill.md) (Ag), [Dodge](../skills/dodge-skill.md) (Ag) +10, [Silent Move](../skills/silent-move-skill.md) (Ag), [Speak Language](../skills/speak-language-skill.md) (Kroot, Tau) (Int), [Tracking](../skills/tracking-skill.md) (Int), [Survival](../skills/survival-skill.md) (Int), [Wrangling](../skills/wrangling-skill.md) (Int)
 
 **Talents:** [Leap Up](../talents/leap-up.md), [Lightning Reflexes](../talents/lightning-reflexes.md), [Sprint](../talents/sprint.md)
 

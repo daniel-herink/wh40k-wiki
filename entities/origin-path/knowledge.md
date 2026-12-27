@@ -3,7 +3,7 @@ title: "Knowledge"
 slug: knowledge
 type: origin-path
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [rt]
 tags: [origin-path, motivation, line-rt]
 sources:
@@ -27,7 +27,7 @@ Pick one of these options and pay its cost from your starting experience.
 
 **Cost:** 300 xp
 
-**Effect:** Gain any two Scholastic Lore Skills as trained Skills, and the [Total Recall](../talents/total-recall.md) Talent. You may purchase a third Scholastic Lore as a trained Skill for an additional 200xp.
+**Effect:** Gain any two [Scholastic Lore](../skills/scholastic-lore-skill.md) Skills as trained Skills, and the [Total Recall](../talents/total-recall.md) Talent. You may purchase a third Scholastic Lore as a trained Skill for an additional 200xp.
 
 Lore is all-important to you; it is your purpose and your reason, it is your goal and your desire, and it is the one thing above all else that you aspire to possess. There is no ulterior motive to your drive to understand, no hidden purpose to give that curiosity a focus. You simply crave knowledge with every fibre of your being, and you cannot stand the idea of not knowing or not understanding something. Though new insights and revelations cannot hope to sate this bottomless urge, new understanding brings with it new power and new means with which to find yet more knowledge. Each answer leads to still more questions, and every new vista promises a variety of secrets yet to be uncovered.
 

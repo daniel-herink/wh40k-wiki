@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 12
 
-**Skills:** Awareness, Dodge, Intimidate, Search
+**Skills:** [Awareness](../skills/awareness-skill.md), [Dodge](../skills/dodge-skill.md), [Intimidate](../skills/intimidate-skill.md), [Search](../skills/search-skill.md)
 
 **Talents:** [Crushing Blow](../talents/crushing-blow.md)
 

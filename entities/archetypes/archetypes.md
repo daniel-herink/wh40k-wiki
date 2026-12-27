@@ -3,7 +3,7 @@ title: "Archetypes (BC)"
 slug: archetypes
 type: index
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [bc]
 tags: [archetype, index, line-bc]
 sources:
@@ -59,7 +59,7 @@ These archetypes represent veterans of Chaos, so they start out stronger than ot
 
 All Chaos Space Marine characters begin play with the following Skills, Talents, Traits, and Equipment.
 
-**Starting Skills:** Athletics, Awareness, Common Lore (War), Dodge, Forbidden Lore (Adeptus Astartes, The Horus Heresy and the Long War), Linguistics (Low Gothic), Navigate (Surface), Operate (Surface), Parry.
+**Starting Skills:** [Athletics](../skills/athletics-skill.md), [Awareness](../skills/awareness-skill.md), [Common Lore](../skills/common-lore-skill.md) (War), [Dodge](../skills/dodge-skill.md), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Adeptus Astartes, The Horus Heresy and the Long War), [Linguistics](../skills/linguistics-skill.md) (Low Gothic), [Navigate](../skills/navigate-skill.md) (Surface), [Operate](../skills/operate-skill.md) (Surface), [Parry](../skills/parry-skill.md).
 
 **Starting Talents:** [Ambidextrous](../talents/ambidextrous.md), [Bulging Biceps](../talents/bulging-biceps.md), [Legion Weapon Training](../talents/legion-weapon-training.md), [Heightened Senses](../talents/heightened-senses.md) (Hearing, Sight), [Nerves of Steel](../talents/nerves-of-steel.md), [Quick Draw](../talents/quick-draw.md), [Resistance](../talents/resistance.md) (Cold, Heat, Poisons), [Unarmed Warrior](../talents/unarmed-warrior.md).
 
@@ -105,7 +105,7 @@ _Source: BC Core Rulebook, p. 50_
 
 All human characters begin play with the following Skills and Traits at no xp cost.
 
-**Starting Skills:** Common Lore (Any Two), Linguistics (Low Gothic), Trade (Any One)
+**Starting Skills:** [Common Lore](../skills/common-lore-skill.md) (Any Two), [Linguistics](../skills/linguistics-skill.md) (Low Gothic), [Trade](../skills/trade-skill.md) (Any One)
 
 **Starting Trait:** [The Quick and The Dead](../traits/the-quick-and-the-dead.md)
 

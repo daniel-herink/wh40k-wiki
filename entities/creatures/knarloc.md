@@ -37,7 +37,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Wounds:** 50
 
-**Skills:** Awareness (Per) +10
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +10
 
 **Traits:** [Bestial](../traits/bestial.md) (only applies if rider is killed), [Fieldcraft](../traits/fieldcraft-trait.md), [Improved Natural Weapons](../traits/improved-natural-weapons.md), [Natural Weapon](../traits/natural-weapons.md) (Beak), [Size](../traits/size.md) (Hulking), [Unnatural Strength](../traits/unnatural-characteristic.md) (x2)
 
@@ -79,7 +79,7 @@ _Source: DW Mark of the Xenos, p. 26_
 
 **Total TB:** 4
 
-**Skills:** Athletics (S) +20, Awareness (Per)
+**Skills:** [Athletics](../skills/athletics-skill.md) (S) +20, [Awareness](../skills/awareness-skill.md) (Per)
 
 **Talents:** [Frenzy](../talents/frenzy.md), [Thunder Charge](../talents/thunder-charge.md)
 

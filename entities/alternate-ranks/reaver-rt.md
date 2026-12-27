@@ -3,7 +3,7 @@ title: "Reaver (RT)"
 slug: reaver-rt
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [rt]
 tags: [alternate-rank, line-rt]
 sources:
@@ -41,11 +41,11 @@ To become a Reaver is to fall nearly as low as possible. Such men could easily b
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Forbidden Lore (Mutants) | 200 | Skill | — |
-| Forbidden Lore (Pirates) | 200 | Skill | — |
-| Intimidate | 200 | Skill | — |
-| Secret Tongue (Pirates) | 200 | Skill | — |
-| Intimidate +10 | 300 | Skill | Intimidate |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Mutants) | 200 | Skill | — |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Pirates) | 200 | Skill | — |
+| [Intimidate](../skills/intimidate-skill.md) | 200 | Skill | — |
+| [Secret Tongue](../skills/secret-tongue-skill.md) (Pirates) | 200 | Skill | — |
+| [Intimidate](../skills/intimidate-skill.md) +10 | 300 | Skill | Intimidate |
 | [Melee Weapon Training (Primitive)](../talents/melee-weapon-training.md) | 100 | Talent | — |
 | [Pistol Weapons Training (Primitive)](../talents/pistol-weapon-training.md) | 100 | Talent | — |
 | [Disturbing Voice](../talents/disturbing-voice.md) | 200 | Talent | — |

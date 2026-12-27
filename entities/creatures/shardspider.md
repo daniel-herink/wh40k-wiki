@@ -3,7 +3,7 @@ title: "Shardspider"
 slug: shardspider
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [rt]
 tags: [creature, yuvath, line-rt]
 sources:
@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 10
 
-**Skills:** Stealth (Ag)
+**Skills:** [Stealth](../skills/stealth-skill.md) (Ag)
 
 **Talents:** None
 

@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 10
 
-**Skills:** Climb (S), Common Lore (Local) (Int), Speak Language (Low Gothic) (Int), Survival (Int)
+**Skills:** [Climb](../skills/climb-skill.md) (S), [Common Lore](../skills/common-lore-skill.md) (Local) (Int), [Speak Language](../skills/speak-language-skill.md) (Low Gothic) (Int), [Survival](../skills/survival-skill.md) (Int)
 
 **Talents:** [Melee Weapon Training](../talents/melee-weapon-training.md) (Primitive), [Pistol Training](../talents/pistol-training.md) (SP)
 

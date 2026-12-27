@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 18
 
-**Skills:** Awareness (Per), Ciphers (War Cant) (Int), Climb (S) +10, Common Lore (Machine Cult, Tech) (Int) +10, Demolition (Int), Forbidden Lore (Adeptus Mechanicus) (Int), Literacy (Int), Scrutiny (Per), Tech-Use (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Ciphers](../skills/ciphers-skill.md) (War Cant) (Int), [Climb](../skills/climb-skill.md) (S) +10, [Common Lore](../skills/common-lore-skill.md) (Machine Cult, Tech) (Int) +10, [Demolition](../skills/demolition-skill.md) (Int), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Adeptus Mechanicus) (Int), [Literacy](../skills/literacy-skill.md) (Int), [Scrutiny](../skills/scrutiny-skill.md) (Per), [Tech-Use](../skills/tech-use-skill.md) (Int)
 
 **Talents:** [Bulging Biceps](../talents/bulging-biceps.md), [Crushing Blow](../talents/crushing-blow.md), [Die Hard](../talents/die-hard.md), [Double Team](../talents/double-team.md), [Fearless](../talents/fearless.md), [Frenzy](../talents/frenzy.md), [Hardy](../talents/hardy.md), [Jaded](../talents/jaded.md), [Mighty Shot](../talents/mighty-shot.md), [True Grit](../talents/true-grit.md)
 

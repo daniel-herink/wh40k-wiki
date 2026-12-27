@@ -37,7 +37,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Wounds:** 75
 
-**Skills:** Tech-Use (Int) +20
+**Skills:** [Tech-Use](../skills/tech-use-skill.md) (Int) +20
 
 **Talents:** Exotic Weapon Profiency (Particle), [Furious Assault](../talents/furious-assault.md), [Talented](../talents/talented.md) (Tech-Use)
 
@@ -60,7 +60,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Particle Beamer:** Some Canoptek Spyders’ mandibles also house a Twin-linked Particle Beamer.
 
-**Fabricator Array:** In addition to granting a +20 bonus to all Tech-Use tests, as a Half Action a Canoptek Spyder can attempt a Challenging (+0) Tech-Use Test. For each Degree of Success, one Necron within 5m automatically passes its next Regeneration Test and removes twice the normal Damage. When used in proximity to a Horde of Necrons, the Horde automatically passes its next Regeneration Toughness Test and regains an amount of Magnitude equal to twice its Regeneration value plus its Magnitude divided by 10.
+**Fabricator Array:** In addition to granting a +20 bonus to all [Tech-Use](../skills/tech-use-skill.md) tests, as a Half Action a Canoptek Spyder can attempt a Challenging (+0) Tech-Use Test. For each Degree of Success, one Necron within 5m automatically passes its next Regeneration Test and removes twice the normal Damage. When used in proximity to a Horde of Necrons, the Horde automatically passes its next Regeneration Toughness Test and regains an amount of Magnitude equal to twice its Regeneration value plus its Magnitude divided by 10.
 
 **Scarab Hive:** Canoptek Spyders contain internal systems which continuously construct Canoptek Scarabs to assist in their tasks. As a Free Action, a Canoptek Spyder can release these Scarabs to bolster a depleted Canoptek Scarab Horde within 20m, adding 20 to its Magnitude (this can take the horde over its starting Magnitude) or create a new Horde of Magnitude 20. After using this ability, the Spyder must attempt a Difficult (–10) Toughness Test. On a Failure, the Spyder has expended a dangerous amount of energy, and suffers 1d10 E Damage with no reduction for Armour or Toughness. It takes time for the Canoptek Spyder’s internal facilities to construct additional Scarabs, and so this ability can only be used every 1d5 rounds.
 
@@ -92,7 +92,7 @@ _Source: DW The Outer Reach, p. 133–134_
 
 **Total TB:** 12
 
-**Skills:** Tech-Use (Int) +20
+**Skills:** [Tech-Use](../skills/tech-use-skill.md) (Int) +20
 
 **Talents:** [Furious Assault](../talents/furious-assault.md)
 
@@ -111,7 +111,7 @@ _Source: DW The Outer Reach, p. 133–134_
 
 #### Special rules
 
-**Fabricator Array:** A Fabricator Array grants a +20 bonus to all Tech-Use tests. As a Half Action, a Canoptek Spyder may attempt a Challenging (+0) Tech-Use Test. For each Degree of Success, one Necron within 5m automatically passes its next Regeneration Test and removes twice the normal amount of damage.
+**Fabricator Array:** A Fabricator Array grants a +20 bonus to all [Tech-Use](../skills/tech-use-skill.md) tests. As a Half Action, a Canoptek Spyder may attempt a Challenging (+0) Tech-Use Test. For each Degree of Success, one Necron within 5m automatically passes its next Regeneration Test and removes twice the normal amount of damage.
 
 **Gloom Prism:** This green crystal, laced with arcane circuitry, creates an anti-psychic field that severs the connection of daemons and psykers to the warp. Focus Power Tests and Warp Instability Tests within 50m of a Gloom Prism suffer a –30 penalty.
 

@@ -25,7 +25,7 @@ sources:
 
 **Wounds:** 42
 
-**Skills:** Awareness (Per) +10, Chem-Use (Int) +20, Dodge (Ag), Logic (Int) +20, Medicae (Int) +20, Speak Language (High Gothic, Low Gothic, Necrontyr) (Int), Lore: Common (Adeptus Astartes) +10, Lore: Scholastic (Astromancy, Chymistry, Numerology) +20, Tech-Use (Int) +20
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +10, [Chem-Use](../skills/chem-use-skill.md) (Int) +20, [Dodge](../skills/dodge-skill.md) (Ag), [Logic](../skills/logic-skill.md) (Int) +20, [Medicae](../skills/medicae-skill.md) (Int) +20, [Speak Language](../skills/speak-language-skill.md) (High Gothic, Low Gothic, Necrontyr) (Int), [Lore: Common](../skills/common-lore-skill.md) (Adeptus Astartes) +10, [Lore: Scholastic](../skills/scholastic-lore-skill.md) (Astromancy, Chymistry, Numerology) +20, [Tech-Use](../skills/tech-use-skill.md) (Int) +20
 
 **Talents:** [Concealed Cavity](../talents/concealed-cavity.md), Exotic Weapon Proficiency (All Necron Weapons), [Ferric Lure](../talents/ferric-lure.md), [Maglev Grace](../talents/maglev-grace.md), [Swift Attack](../talents/swift-attack.md), [Talented](../talents/talented.md) (Logic, Tech-Use)
 

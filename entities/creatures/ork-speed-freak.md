@@ -40,7 +40,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Total TB:** 8
 
-**Skills:** Drive (Ag) +10, Pilot (Ag) +10
+**Skills:** [Drive](../skills/drive-skill.md) (Ag) +10, [Pilot](../skills/pilot-skill.md) (Ag) +10
 
 **Talents:** [Bulging Biceps](../talents/bulging-biceps.md), [Crushing Blow](../talents/crushing-blow.md), [Fearless](../talents/fearless.md), [Furious Assault](../talents/furious-assault.md), Go Fasta!†, [Hardy](../talents/hardy.md), [Hotshot Pilot](../talents/hotshot-pilot.md), [Iron Jaw](../talents/iron-jaw.md), [True Grit](../talents/true-grit.md)
 
@@ -58,7 +58,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 #### Special rules
 
-**†Go Fasta!:** A Speed Freak gains a +20 bonus to any Pilot or Drive Skill Tests that do not decrease the Speed of his vessel or vehicle (including any Tests to Ram), but –20 to any Tests that decrease his Speed.
+**†Go Fasta!:** A Speed Freak gains a +20 bonus to any [Pilot](../skills/pilot-skill.md) or [Drive](../skills/drive-skill.md) Skill Tests that do not decrease the Speed of his vessel or vehicle (including any Tests to Ram), but –20 to any Tests that decrease his Speed.
 
 _Source: RT The Koronus Bestiary, p. 78_
 
@@ -92,7 +92,7 @@ _Source: RT The Koronus Bestiary, p. 78_
 
 **Total TB:** 6
 
-**Skills:** Intimidate (S), Navigate (Surface) (Int), Operate (Aeronautica, Surface) (Ag)
+**Skills:** [Intimidate](../skills/intimidate-skill.md) (S), [Navigate](../skills/navigate-skill.md) (Surface) (Int), [Operate](../skills/operate-skill.md) (Aeronautica, Surface) (Ag)
 
 **Talents:** [Bulging Biceps](../talents/bulging-biceps.md), [Crushing Blow](../talents/crushing-blow.md), [Furious Assault](../talents/furious-assault.md), [Hardy](../talents/hardy.md), [Iron Jaw](../talents/iron-jaw.md), [Street Fighting](../talents/street-fighting.md), [True Grit](../talents/true-grit.md)
 

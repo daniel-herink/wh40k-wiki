@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 8
 
-**Skills:** Awareness (Per), Tracking (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Tracking](../skills/tracking-skill.md) (Int)
 
 **Talents:** [Berserk Charge](../talents/berserk-charge.md), [Double Team](../talents/double-team.md), [Furious Assault](../talents/furious-assault.md), [Hard Target](../talents/hard-target.md), [Heightened Senses](../talents/heightened-senses.md) (All)
 

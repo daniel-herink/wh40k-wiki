@@ -25,7 +25,7 @@ sources:
 
 **Wounds:** 14
 
-**Skills:** Awareness (Per) +10, Carouse (T), Common Lore (Imperium, Rogue Traders) (Int), Dodge (Ag), Drive (Land Vehicle) (Ag), Inquiry (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +10, [Carouse](../skills/carouse-skill.md) (T), [Common Lore](../skills/common-lore-skill.md) (Imperium, Rogue Traders) (Int), [Dodge](../skills/dodge-skill.md) (Ag), [Drive](../skills/drive-skill.md) (Land Vehicle) (Ag), [Inquiry](../skills/inquiry-skill.md) (Int)
 
 **Talents:** [Basic Weapon Training](../talents/basic-weapon-training.md) (Las, SP, Bolt), [Crack Shot](../talents/crack-shot.md), [Disarm](../talents/disarm.md), Loyal to the End, [Melee Weapon Training](../talents/melee-weapon-training.md) (Chain, Primitive, Shock), [Nerves of Steel](../talents/nerves-of-steel.md), [Pistol Training](../talents/pistol-training.md) (Las, SP, Bolt), [Quick Draw](../talents/quick-draw.md)
 

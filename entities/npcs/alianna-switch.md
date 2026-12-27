@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 13
 
-**Skills:** Athletics (S) +10, Awareness (Per) +10, Climb (S) +10, Concealment (Ag) +10, Ciphers (Acolyte) (Int) +10, Dodge (Ag) +20, Common Lore (Underworld) (Int) +20, Forbidden Lore (the Inquisition) (Int) +10, Literacy (Int), Secret Tongue (Acolyte) (Int) +10, Security (Ag) +10, Silent Move (Ag) +10, Speak Language (High Gothic) (Int), Speak Language (Low Gothic) (Int)
+**Skills:** [Athletics](../skills/athletics-skill.md) (S) +10, [Awareness](../skills/awareness-skill.md) (Per) +10, [Climb](../skills/climb-skill.md) (S) +10, [Concealment](../skills/concealment-skill.md) (Ag) +10, [Ciphers](../skills/ciphers-skill.md) (Acolyte) (Int) +10, [Dodge](../skills/dodge-skill.md) (Ag) +20, [Common Lore](../skills/common-lore-skill.md) (Underworld) (Int) +20, [Forbidden Lore](../skills/forbidden-lore-skill.md) (the Inquisition) (Int) +10, [Literacy](../skills/literacy-skill.md) (Int), [Secret Tongue](../skills/secret-tongue-skill.md) (Acolyte) (Int) +10, [Security](../skills/security-skill.md) (Ag) +10, [Silent Move](../skills/silent-move-skill.md) (Ag) +10, [Speak Language](../skills/speak-language-skill.md) (High Gothic) (Int), [Speak Language](../skills/speak-language-skill.md) (Low Gothic) (Int)
 
 **Talents:** [Basic Weapon Training](../talents/basic-weapon-training.md) (SP, Las, Bolt), [Crack Shot](../talents/crack-shot.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Primitive, Power), [Peer](../talents/peer.md) (Underworld), [Pistol Training](../talents/pistol-training.md) (Bolt, SP, Las), [Sharpshooter](../talents/sharpshooter.md)
 

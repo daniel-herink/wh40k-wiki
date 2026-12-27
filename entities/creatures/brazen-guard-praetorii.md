@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 20
 
-**Skills:** Awareness (Per) +10, Common Lore (Machine Cult, Tech) (Int), Dodge (Ag), Forbidden Lore (Tech-heretic) (Int), Interrogation (WP), Search (Per) +10, Security (Ag), Tech Use (Int), Tracking (Int) +20
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +10, [Common Lore](../skills/common-lore-skill.md) (Machine Cult, Tech) (Int), [Dodge](../skills/dodge-skill.md) (Ag), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Tech-heretic) (Int), [Interrogation](../skills/interrogation-skill.md) (WP), [Search](../skills/search-skill.md) (Per) +10, [Security](../skills/security-skill.md) (Ag), [Tech Use](../skills/tech-use-skill.md) (Int), [Tracking](../skills/tracking-skill.md) (Int) +20
 
 **Talents:** [Binary Chatter](../talents/binary-chatter.md), [Combat Master](../talents/combat-master.md), [Independent Targeting](../talents/independent-targeting.md), [Lightning Reflexes](../talents/lightning-reflexes.md), [Logis Implant](../talents/logis-implant.md), [Swift Attack](../talents/swift-attack.md), [Resistance](../talents/resistance.md) (Fear, Psychic Powers), [The Flesh is Weak](../talents/the-flesh-is-weak.md) (4), [Two Weapon Wielder](../talents/two-weapon-wielder.md) (Melee), [Total Recall](../talents/total-recall.md)
 

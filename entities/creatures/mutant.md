@@ -36,7 +36,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Wounds:** 12
 
-**Skills:** Climb (S), Common Lore (Local) (Int), Speak Language (Low Gothic) (Int), Survival (Int)
+**Skills:** [Climb](../skills/climb-skill.md) (S), [Common Lore](../skills/common-lore-skill.md) (Local) (Int), [Speak Language](../skills/speak-language-skill.md) (Low Gothic) (Int), [Survival](../skills/survival-skill.md) (Int)
 
 **Talents:** [Basic Weapon Training](../talents/basic-weapon-training.md) (Primitive)
 
@@ -72,7 +72,7 @@ _Source: DH1 Core Rulebook, p. 343_
 
 **Armour:** None
 
-**Skills:** Awareness (Per), Speak Language (Low Gothic) (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Speak Language](../skills/speak-language-skill.md) (Low Gothic) (Int)
 
 **Talents:** None
 

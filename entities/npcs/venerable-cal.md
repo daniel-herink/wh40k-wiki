@@ -25,7 +25,7 @@ sources:
 
 **Wounds:** 11
 
-**Skills:** Awareness (Per), Charm (Fel), Ciphers (Malfian Church) (Int), Common Lore (, Imperium, Imperial Creed,) (Int), Command (Fel) +10, Concealment (Ag), Disguise (Fel) +10, Deceive (Fel) +10, Forbidden Lore (Heresy, Cults) (Int), Intimidate (S) +10, Interrogation (WP), Literacy (Int) +10, Scholastic Lore (Imperial Creed) (Int) +20, Secret Tongue (Ecclesiarchy) (Int) +20, Speak Language (High Gothic, Low Gothic) (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Charm](../skills/charm-skill.md) (Fel), [Ciphers](../skills/ciphers-skill.md) (Malfian Church) (Int), [Common Lore](../skills/common-lore-skill.md) (, Imperium, Imperial Creed,) (Int), [Command](../skills/command-skill.md) (Fel) +10, [Concealment](../skills/concealment-skill.md) (Ag), [Disguise](../skills/disguise-skill.md) (Fel) +10, [Deceive](../skills/deceive-skill.md) (Fel) +10, [Forbidden Lore](../skills/forbidden-lore-skill.md) (Heresy, Cults) (Int), [Intimidate](../skills/intimidate-skill.md) (S) +10, [Interrogation](../skills/interrogation-skill.md) (WP), [Literacy](../skills/literacy-skill.md) (Int) +10, [Scholastic Lore](../skills/scholastic-lore-skill.md) (Imperial Creed) (Int) +20, [Secret Tongue](../skills/secret-tongue-skill.md) (Ecclesiarchy) (Int) +20, [Speak Language](../skills/speak-language-skill.md) (High Gothic, Low Gothic) (Int)
 
 **Traits:** [Unnatural Willpower](../traits/unnatural-characteristic.md) (x2), additionally his support chair grants him the Autosanguine Talent and full life support functions
 

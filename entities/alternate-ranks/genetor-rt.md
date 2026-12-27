@@ -3,7 +3,7 @@ title: "Genetor (RT)"
 slug: genetor-rt
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [rt]
 tags: [alternate-rank, line-rt]
 sources:
@@ -45,29 +45,29 @@ Talents and traits introduced here: [A Machine of Flesh](../talents/a-machine-of
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Chem-Use | 200 | Skill | — |
-| Common Lore (Koronus Expanse) | 200 | Skill | — |
-| Common Lore (Machine Cult) +20 | 200 | Skill | Common Lore (Machine Cult) +10 |
-| Common Lore (Tech) +20 | 200 | Skill | Common Lore (Tech) +10 |
-| Common Lore (War) | 200 | Skill | — |
-| Dodge +10 | 200 | Skill | Dodge |
-| Forbidden Lore (Adeptus Mechanicus) +20 | 200 | Skill | Forbidden Lore (Adeptus Mechanicus) +10 |
-| Forbidden Lore (Mutants) | 200 | Skill | — |
-| Forbidden Lore (Xenos) | 200 | Skill | — |
-| Medicae +10 | 200 | Skill | Medicae |
-| Navigation (Surface) | 200 | Skill | — |
-| Scholastic Lore (Beasts) | 200 | Skill | — |
-| Scholastic Lore (Chymistry) | 200 | Skill | — |
-| Tech-Use +20 | 200 | Skill | Tech-Use +10 |
-| Trade (Chymist) | 200 | Skill | — |
-| Trade (Chymist) +10 | 200 | Skill | Trade (Chymist) |
-| Trade (Explorator) | 200 | Skill | — |
-| Forbidden Lore (Mutants) +10 | 300 | Skill | Forbidden Lore (Mutants) |
-| Forbidden Lore (Xenos) +10 | 300 | Skill | Forbidden Lore (Xenos) |
-| Scholastic Lore (Beasts) +10 | 300 | Skill | Scholastic Lore (Beasts) |
-| Forbidden Lore (Mutants) +20 | 500 | Skill | Forbidden Lore (Mutants) +10 |
-| Forbidden Lore (Xenos) +20 | 500 | Skill | Forbidden Lore (Xenos) +10 |
-| Scholastic Lore (Beasts) +20 | 500 | Skill | Scholastic Lore (Beasts) +10 |
+| [Chem-Use](../skills/chem-use-skill.md) | 200 | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) (Koronus Expanse) | 200 | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) (Machine Cult) +20 | 200 | Skill | Common Lore (Machine Cult) +10 |
+| [Common Lore](../skills/common-lore-skill.md) (Tech) +20 | 200 | Skill | Common Lore (Tech) +10 |
+| [Common Lore](../skills/common-lore-skill.md) (War) | 200 | Skill | — |
+| [Dodge](../skills/dodge-skill.md) +10 | 200 | Skill | Dodge |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Adeptus Mechanicus) +20 | 200 | Skill | Forbidden Lore (Adeptus Mechanicus) +10 |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Mutants) | 200 | Skill | — |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Xenos) | 200 | Skill | — |
+| [Medicae](../skills/medicae-skill.md) +10 | 200 | Skill | Medicae |
+| [Navigation](../skills/navigation-skill.md) (Surface) | 200 | Skill | — |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Beasts) | 200 | Skill | — |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Chymistry) | 200 | Skill | — |
+| [Tech-Use](../skills/tech-use-skill.md) +20 | 200 | Skill | Tech-Use +10 |
+| [Trade](../skills/trade-skill.md) (Chymist) | 200 | Skill | — |
+| [Trade](../skills/trade-skill.md) (Chymist) +10 | 200 | Skill | Trade (Chymist) |
+| [Trade](../skills/trade-skill.md) (Explorator) | 200 | Skill | — |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Mutants) +10 | 300 | Skill | Forbidden Lore (Mutants) |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Xenos) +10 | 300 | Skill | Forbidden Lore (Xenos) |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Beasts) +10 | 300 | Skill | Scholastic Lore (Beasts) |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Mutants) +20 | 500 | Skill | Forbidden Lore (Mutants) +10 |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Xenos) +20 | 500 | Skill | Forbidden Lore (Xenos) +10 |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Beasts) +20 | 500 | Skill | Scholastic Lore (Beasts) +10 |
 | [Feedback Screech](../talents/feedback-screech.md) | 200 | Talent | Mechanicus Implants |
 | [Luminen Shock](../talents/luminen-shock.md) | 200 | Talent | Mechanicus Implants |
 | [Nerves of Steel](../talents/nerves-of-steel.md) | 200 | Talent | — |

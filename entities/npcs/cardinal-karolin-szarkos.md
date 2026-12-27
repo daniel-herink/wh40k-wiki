@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 4
 
-**Skills:** Awareness (Per), Command (Fel), Common Lore (Ecclesiarchy, Imperial Creed, Imperium) (Int), Interrogation (WP) +10, Literacy (Int), Speak Language (High Gothic, Low Gothic) (Int), Tech-Use (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Command](../skills/command-skill.md) (Fel), [Common Lore](../skills/common-lore-skill.md) (Ecclesiarchy, Imperial Creed, Imperium) (Int), [Interrogation](../skills/interrogation-skill.md) (WP) +10, [Literacy](../skills/literacy-skill.md) (Int), [Speak Language](../skills/speak-language-skill.md) (High Gothic, Low Gothic) (Int), [Tech-Use](../skills/tech-use-skill.md) (Int)
 
 **Talents:** [Pistol Weapon Training](../talents/pistol-weapon-training.md) (Universal), Cardinal, [Jaded](../talents/jaded.md), [Orthoproxy](../talents/orthoproxy.md), [Quick Draw](../talents/quick-draw.md)
 

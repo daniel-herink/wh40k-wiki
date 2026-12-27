@@ -3,7 +3,7 @@ title: "Suffering Marshal (DH1)"
 slug: suffering-marshal-dh1
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh1]
 tags: [alternate-rank, line-dh1]
 sources:
@@ -29,7 +29,7 @@ The most common means of becoming a Suffering Marshal is through service to the 
 
 **Alternate Rank:** Rank 5 or higher (3,000 xp)
 
-**Requirements:** Tracking and Shadowing Skills
+**Requirements:** [Tracking](../skills/tracking-skill.md) and [Shadowing](../skills/shadowing-skill.md) Skills
 
 Careers: [Arbitrator](../careers/arbitrator-dh1.md), [Assassin](../careers/assassin-dh1.md), [Guardsman](../careers/guardsman-dh1.md), [Scum](../careers/scum-dh1.md).
 
@@ -37,22 +37,22 @@ Careers: [Arbitrator](../careers/arbitrator-dh1.md), [Assassin](../careers/assas
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Awareness +10 | 100 | Skill | Awareness |
-| Awareness +20 | 100 | Skill | Awareness +10 |
-| Common Lore (Underworld) | 100 | Skill | — |
-| Common Lore (Underworld) +10 | 100 | Skill | Common Lore (Underwo rld) |
-| Inquiry | 100 | Skill | — |
-| Inquiry +10 | 100 | Skill | Inquiry |
-| Navigation (Surface) | 100 | Skill | — |
-| Navigation (Surface) +10 | 100 | Skill | Navigation (Surface) |
-| Scrutiny | 100 | Skill | — |
-| Shadowing +10 | 100 | Skill | Shadowing |
-| Survival | 100 | Skill | — |
-| Survival +10 | 100 | Skill | Survival |
-| Tracking +10 | 100 | Skill | Tracking |
-| Tracking +20 | 100 | Skill | Tracking +10 |
-| Wrangling | 100 | Skill | — |
-| Wrangling +10 | 100 | Skill | — |
+| [Awareness](../skills/awareness-skill.md) +10 | 100 | Skill | Awareness |
+| [Awareness](../skills/awareness-skill.md) +20 | 100 | Skill | Awareness +10 |
+| [Common Lore](../skills/common-lore-skill.md) (Underworld) | 100 | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) (Underworld) +10 | 100 | Skill | Common Lore (Underwo rld) |
+| [Inquiry](../skills/inquiry-skill.md) | 100 | Skill | — |
+| [Inquiry](../skills/inquiry-skill.md) +10 | 100 | Skill | Inquiry |
+| [Navigation](../skills/navigation-skill.md) (Surface) | 100 | Skill | — |
+| [Navigation](../skills/navigation-skill.md) (Surface) +10 | 100 | Skill | Navigation (Surface) |
+| [Scrutiny](../skills/scrutiny-skill.md) | 100 | Skill | — |
+| [Shadowing](../skills/shadowing-skill.md) +10 | 100 | Skill | Shadowing |
+| [Survival](../skills/survival-skill.md) | 100 | Skill | — |
+| [Survival](../skills/survival-skill.md) +10 | 100 | Skill | Survival |
+| [Tracking](../skills/tracking-skill.md) +10 | 100 | Skill | Tracking |
+| [Tracking](../skills/tracking-skill.md) +20 | 100 | Skill | Tracking +10 |
+| [Wrangling](../skills/wrangling-skill.md) | 100 | Skill | — |
+| [Wrangling](../skills/wrangling-skill.md) +10 | 100 | Skill | — |
 | [Fearless](../talents/fearless.md) | 200 | Talent | — |
 | [Hatred (Criminals)](../talents/hatred.md) | 200 | Talent | — |
 | [Iron Jaw](../talents/iron-jaw.md) | 200 | Talent | T 40 |

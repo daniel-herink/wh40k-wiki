@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 12
 
-**Skills:** Awareness (Per), Chem-Use (Int), Common Lore (Tech) (Adeptus Mechanicus) (Koronus Expanse) (Int), Drive (Tracked Vehicles) (Walkers) (Ag), Logic (Int) +10, Speak Language (Low Gothic) (Techna-Lingua) (Int), Tech-Use (Int) +20, Trade (Armourer) (Ag) +20
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Chem-Use](../skills/chem-use-skill.md) (Int), [Common Lore](../skills/common-lore-skill.md) (Tech) (Adeptus Mechanicus) (Koronus Expanse) (Int), [Drive](../skills/drive-skill.md) (Tracked Vehicles) (Walkers) (Ag), [Logic](../skills/logic-skill.md) (Int) +10, [Speak Language](../skills/speak-language-skill.md) (Low Gothic) (Techna-Lingua) (Int), [Tech-Use](../skills/tech-use-skill.md) (Int) +20, [Trade](../skills/trade-skill.md) (Armourer) (Ag) +20
 
 **Talents:** [Binary Chatter](../talents/binary-chatter.md), [Chem Geld](../talents/chem-geld.md), [Electrical Succour](../talents/electrical-succour.md), [Energy Cache](../talents/energy-cache.md), [Luminen Charge](../talents/luminen-charge.md), [Meditation](../talents/meditation.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Shock, Primitive), [Pistol Training](../talents/pistol-training.md) (Bolt, Las, Plasma, SP), Rite of Pure Thought/Frenzy
 

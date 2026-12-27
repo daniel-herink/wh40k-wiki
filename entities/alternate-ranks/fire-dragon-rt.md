@@ -3,7 +3,7 @@ title: "Fire Dragon (RT)"
 slug: fire-dragon-rt
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt]
 tags: [alternate-rank, line-rt, fan-made]
 authority: fan
@@ -37,15 +37,15 @@ Talents and traits introduced here: [Melta Weapon Expertise](../talents/melta-we
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Demolition | 200 | Skill | — |
-| Demolition +10 | 200 | Skill | Demolition |
-| Demolition +20 | 200 | Skill | Demolition +10 |
-| Chem Use | 200 | Skill | — |
-| Chem Use +10 | 200 | Skill | Chem Use |
-| Climb | 200 | Skill | — |
-| Climb +10 | 200 | Skill | Climb |
-| Tech Use | 200 | Skill | — |
-| Tech Use +10 | 200 | Skill | Tech Use |
+| [Demolition](../skills/demolition-skill.md) | 200 | Skill | — |
+| [Demolition](../skills/demolition-skill.md) +10 | 200 | Skill | Demolition |
+| [Demolition](../skills/demolition-skill.md) +20 | 200 | Skill | Demolition +10 |
+| [Chem Use](../skills/chem-use-skill.md) | 200 | Skill | — |
+| [Chem Use](../skills/chem-use-skill.md) +10 | 200 | Skill | Chem Use |
+| [Climb](../skills/climb-skill.md) | 200 | Skill | — |
+| [Climb](../skills/climb-skill.md) +10 | 200 | Skill | Climb |
+| [Tech Use](../skills/tech-use-skill.md) | 200 | Skill | — |
+| [Tech Use](../skills/tech-use-skill.md) +10 | 200 | Skill | Tech Use |
 | [Hip Shooting](../talents/hip-shooting.md) | 500 | Talent | BS 40, Ag 40 |
 | [Mighty Shot](../talents/mighty-shot.md) | 500 | Talent | BS 40 |
 | [Technical Knock](../talents/technical-knock.md) | 500 | Talent | Ag 40 |

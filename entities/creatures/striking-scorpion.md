@@ -41,7 +41,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Total TB:** 3
 
-**Skills:** Acrobatics (Ag) +10, Awareness (Per) +10, Climb (S) +20, Concealment (Ag) +20, Dodge (Ag), Forbidden Lore (The Black Library, Xenos, The Warp) (Int), Interrogation (WP) +10, Intimidate (S) +10, Shadowing (Ag) +20, Silent Move (Ag) +20, Tracking (Int) +10
+**Skills:** [Acrobatics](../skills/acrobatics-skill.md) (Ag) +10, [Awareness](../skills/awareness-skill.md) (Per) +10, [Climb](../skills/climb-skill.md) (S) +20, [Concealment](../skills/concealment-skill.md) (Ag) +20, [Dodge](../skills/dodge-skill.md) (Ag), [Forbidden Lore](../skills/forbidden-lore-skill.md) (The Black Library, Xenos, The Warp) (Int), [Interrogation](../skills/interrogation-skill.md) (WP) +10, [Intimidate](../skills/intimidate-skill.md) (S) +10, [Shadowing](../skills/shadowing-skill.md) (Ag) +20, [Silent Move](../skills/silent-move-skill.md) (Ag) +20, [Tracking](../skills/tracking-skill.md) (Int) +10
 
 **Talents:** [Ambidextrous](../talents/ambidextrous.md), [Catfall](../talents/catfall.md), [Combat Master](../talents/combat-master.md), [Crippling Strike](../talents/crippling-strike.md), [Double Team](../talents/double-team.md), [Hard Target](../talents/hard-target.md), [Heightened Senses](../talents/heightened-senses.md) (Sight and Sound), [Jaded](../talents/jaded.md), [Leap Up](../talents/leap-up.md), [Lightning Attack](../talents/lightning-attack.md), [Nerves of Steel](../talents/nerves-of-steel.md), [Quick Draw](../talents/quick-draw.md), [Rapid Reaction](../talents/rapid-reaction.md), Speak Language (Eldar, Low Gothic), [Sprint](../talents/sprint.md), [Two Weapon Wielder](../talents/two-weapon-wielder.md), [Wall of Steel](../talents/wall-of-steel.md)
 
@@ -92,7 +92,7 @@ _Source: RT The Koronus Bestiary, p. 54_
 | Armour | 6 | 6 | 6 | 7 | 7 | 7 |
 | Total defence | 9 | 9 | 9 | 10 | 10 | 10 |
 
-**Skills:** Athletics (Ag) +30, Awareness (Per) +10, Dodge (Ag) +10, Parry (WS) +10, Stealth (Ag) +30
+**Skills:** [Athletics](../skills/athletics-skill.md) (Ag) +30, [Awareness](../skills/awareness-skill.md) (Per) +10, [Dodge](../skills/dodge-skill.md) (Ag) +10, [Parry](../skills/parry-skill.md) (WS) +10, [Stealth](../skills/stealth-skill.md) (Ag) +30
 
 **Talents:** [Ambidextrous](../talents/ambidextrous.md), [Two-Weapon Wielder](../talents/two-weapon-wielder.md) (Melee, Ranged), [Swift Attack](../talents/swift-attack.md)
 

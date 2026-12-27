@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 11
 
-**Skills:** Blather (Fel), Common Lore (Dusk, Clan History) (Int), Deceive (Fel), Deceive (Fel) +10, Forbidden Lore (Daemonology, Psykers, Warp) (Int), Medicae (Int), Psyniscience (WP) +10, Secret Signs (Occult), Sleight of Hand (Ag), Speak Language (Low Gothic, Dusk Cant) (Int), Trade (Int) (Soothsayer, Healer) +10, Survival (Int) +10, Tracking (Int)
+**Skills:** [Blather](../skills/blather-skill.md) (Fel), [Common Lore](../skills/common-lore-skill.md) (Dusk, Clan History) (Int), [Deceive](../skills/deceive-skill.md) (Fel), [Deceive](../skills/deceive-skill.md) (Fel) +10, [Forbidden Lore](../skills/forbidden-lore-skill.md) (Daemonology, Psykers, Warp) (Int), [Medicae](../skills/medicae-skill.md) (Int), [Psyniscience](../skills/psyniscience-skill.md) (WP) +10, Secret Signs (Occult), [Sleight of Hand](../skills/sleight-of-hand-skill.md) (Ag), [Speak Language](../skills/speak-language-skill.md) (Low Gothic, Dusk Cant) (Int), [Trade](../skills/trade-skill.md) (Int) (Soothsayer, Healer) +10, [Survival](../skills/survival-skill.md) (Int) +10, [Tracking](../skills/tracking-skill.md) (Int)
 
 **Talents:** [Melee Weapon Training](../talents/melee-weapon-training.md) (Primitive), [Psy Rating](../talents/psy-rating.md) 2, [Resistance](../talents/resistance.md) (Fear, Psychic Powers)
 

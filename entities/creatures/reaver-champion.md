@@ -26,7 +26,7 @@ sources:
 
 **Armour:** Armoured Voidsuit (All 5, Horde 5)
 
-**Skills:** Awareness (Per), Charm (Fel), Command (Fel), +10 Dodge (Ag), Intimidate (S) +10, Lore: Forbidden (Heresy) (Int), Speak Language (Low Gothic) (Int), Tech-Use (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Charm](../skills/charm-skill.md) (Fel), [Command](../skills/command-skill.md) (Fel), +10 [Dodge](../skills/dodge-skill.md) (Ag), [Intimidate](../skills/intimidate-skill.md) (S) +10, [Lore: Forbidden](../skills/forbidden-lore-skill.md) (Heresy) (Int), [Speak Language](../skills/speak-language-skill.md) (Low Gothic) (Int), [Tech-Use](../skills/tech-use-skill.md) (Int)
 
 **Talents:** [Berserk Charge](../talents/berserk-charge.md), [Disturbing Voice](../talents/disturbing-voice.md), For the Dark Gods!, [Frenzy](../talents/frenzy.md), [Furious Assault](../talents/furious-assault.md), [Hatred](../talents/hatred.md) (Ecclesiarchy, Space Marines), [Inspire Wrath](../talents/inspire-wrath.md), [Into the Jaws of Hell](../talents/into-the-jaws-of-hell.md), [Iron Discipline](../talents/iron-discipline.md)
 
@@ -40,7 +40,7 @@ sources:
 
 ### Special rules
 
-**For The Dark Gods!:** Champions of Chaos are the foremost amongst the screaming and depraved hordes of the Lost and the Damned, and a few words of insane fervour from a Champion can drive their followers into orgies of destruction and desecration. As a Half Action, a reaver champion may attempt an Ordinary (+10) Command Test. If this is successful, a single Horde of [Renegade Reavers](../creatures/renegade-reaver.md) within 10m gains a +20 bonus on their next attack roll.
+**For The Dark Gods!:** Champions of Chaos are the foremost amongst the screaming and depraved hordes of the Lost and the Damned, and a few words of insane fervour from a Champion can drive their followers into orgies of destruction and desecration. As a Half Action, a reaver champion may attempt an Ordinary (+10) [Command](../skills/command-skill.md) Test. If this is successful, a single Horde of [Renegade Reavers](../creatures/renegade-reaver.md) within 10m gains a +20 bonus on their next attack roll.
 
 _Source: DW Ark of Lost Souls, p. 130_
 

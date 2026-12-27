@@ -43,7 +43,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Total TB:** 8
 
-**Skills:** Command (Fel) +10, Intimidate +10 (S), Tech-Use (Int)+20
+**Skills:** [Command](../skills/command-skill.md) (Fel) +10, [Intimidate](../skills/intimidate-skill.md) +10 (S), [Tech-Use](../skills/tech-use-skill.md) (Int)+20
 
 **Talents:** [Air of Authority](../talents/air-of-authority.md), [Bulging Biceps](../talents/bulging-biceps.md), [Crushing Blow](../talents/crushing-blow.md), [Furious Assault](../talents/furious-assault.md), [Hardy](../talents/hardy.md), [Iron Discipline](../talents/iron-discipline.md), [Iron Jaw](../talents/iron-jaw.md), [Lightning Reflexes](../talents/lightning-reflexes.md), [Rapid Reload](../talents/rapid-reload.md), [True Grit](../talents/true-grit.md)
 
@@ -66,7 +66,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **††Make it Betta!:** Tinkering with the weapons in a Mek’s Retinue is very common and any of the Ork Boyz travelling with him has an upgrade to his Shoota or Slugga from [Table 3-4: Make it Betta!](#make-it-betta-table-3-4) below. Each weapon may only be upgraded once this way.
 
-**†††Kustom Force Field:** Many Meks construct Kustom Force Fields to better protect them whilst they tinker away. This has a Protection Rating of 45. Each time the Mekboy or anyone within two metres of him is hit by a ranged attack, roll a d100. If the result is lower than or equal to 45, the attack has no effect on those within that two-metre-radius protective field around the Mek. If the roll is a 5 or less, the field has overloaded and ceases to function until it is recharged or repaired (requiring a successful Very Hard (–30) Tech-Use Test).
+**†††Kustom Force Field:** Many Meks construct Kustom Force Fields to better protect them whilst they tinker away. This has a Protection Rating of 45. Each time the Mekboy or anyone within two metres of him is hit by a ranged attack, roll a d100. If the result is lower than or equal to 45, the attack has no effect on those within that two-metre-radius protective field around the Mek. If the roll is a 5 or less, the field has overloaded and ceases to function until it is recharged or repaired (requiring a successful Very Hard (–30) [Tech-Use](../skills/tech-use-skill.md) Test).
 
 #### Make it Betta! (Table 3-4)
 
@@ -109,7 +109,7 @@ _Source: RT The Koronus Bestiary, p. 77_
 
 **Total TB:** 7
 
-**Skills:** Intimidate (S) +10, Operate (Surface), Operate (Aeronautica), Survival (Per), Tech-Use (Int) +20
+**Skills:** [Intimidate](../skills/intimidate-skill.md) (S) +10, [Operate](../skills/operate-skill.md) (Surface), [Operate](../skills/operate-skill.md) (Aeronautica), [Survival](../skills/survival-skill.md) (Per), [Tech-Use](../skills/tech-use-skill.md) (Int) +20
 
 **Talents:** [Berserk Charge](../talents/berserk-charge.md), [Bulging Biceps](../talents/bulging-biceps.md), [Furious Assault](../talents/furious-assault.md), [Iron Jaw](../talents/iron-jaw.md), [Pity the Weak](../talents/pity-the-weak.md), [True Grit](../talents/true-grit.md), [Unarmed Warrior](../talents/unarmed-warrior.md)
 
@@ -155,7 +155,7 @@ _Source: BC Tome of Blood, p. 83_
 
 **Total TB:** 8
 
-**Skills:** Awareness (Per), Common Lore (Tech), Intimidate (S), Operate (Surface), Tech-Use (Int) +10, Trade (Armourer) +10
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Common Lore](../skills/common-lore-skill.md) (Tech), [Intimidate](../skills/intimidate-skill.md) (S), [Operate](../skills/operate-skill.md) (Surface), [Tech-Use](../skills/tech-use-skill.md) (Int) +10, [Trade](../skills/trade-skill.md) (Armourer) +10
 
 **Talents:** Bodgin’, [Bulging Biceps](../talents/bulging-biceps.md), [Crushing Blow](../talents/crushing-blow.md), [Furious Assault](../talents/furious-assault.md), [Hammer Blow](../talents/hammer-blow.md), [Hardy](../talents/hardy.md), [Iron Jaw](../talents/iron-jaw.md), [Master Enginseer](../talents/master-enginseer.md), [Technical Knock](../talents/technical-knock.md), [Street Fighting](../talents/street-fighting.md), [True Grit](../talents/true-grit.md), [Weapon-Tech](../talents/weapon-tech.md)
 

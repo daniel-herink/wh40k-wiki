@@ -38,7 +38,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Wounds:** 35
 
-**Skills:** Intimidate (S) +10, Logic (Int) +20, Speak Language (High Gothic, Low Gothic, Necrontyr) (Int), Tech-Use (Int) +20
+**Skills:** [Intimidate](../skills/intimidate-skill.md) (S) +10, [Logic](../skills/logic-skill.md) (Int) +20, [Speak Language](../skills/speak-language-skill.md) (High Gothic, Low Gothic, Necrontyr) (Int), [Tech-Use](../skills/tech-use-skill.md) (Int) +20
 
 **Talents:** [Blademaster](../talents/blademaster.md), [Combat Master](../talents/combat-master.md), [Crippling Strike](../talents/crippling-strike.md), [Crushing Blow](../talents/crushing-blow.md), Exotic Weapon Proficiency (All Necron Weapons), [Furious Assault](../talents/furious-assault.md), [Precise Blow](../talents/precise-blow.md), [Sure Strike](../talents/sure-strike.md)
 
@@ -86,7 +86,7 @@ _Source: DW The Outer Reach, p. 132_
 
 **Total TB:** 9
 
-**Skills:** Awareness (Per) +20, Intimidate (WP) +20, Parry (WS) +30
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +20, [Intimidate](../skills/intimidate-skill.md) (WP) +20, [Parry](../skills/parry-skill.md) (WS) +30
 
 **Talents:** [Ambidextrous](../talents/ambidextrous.md), [Blade Dancer](../talents/blade-dancer.md), [Blademaster](../talents/blademaster.md), [Counter Attack](../talents/counter-attack.md), [Crippling Strike](../talents/crippling-strike.md), [Fearless](../talents/fearless.md), [Flesh Render](../talents/flesh-render.md), [Hammer Blow](../talents/hammer-blow.md), [Precise Blow](../talents/precise-blow.md), [Sure Strike](../talents/sure-strike.md), [Swift Attack](../talents/swift-attack.md), [True Grit](../talents/true-grit.md), [Two–Weapon Wielder](../talents/two-weapon-wielder.md) (Melee)
 
@@ -129,7 +129,7 @@ _Source: BC Hand of Corruption, p. 138_
 
 **Total TB:** 11
 
-**Skills:** Intimidate (S) +10, Logic (Int) +20, Parry (WS), Tech-Use (Int) +20
+**Skills:** [Intimidate](../skills/intimidate-skill.md) (S) +10, [Logic](../skills/logic-skill.md) (Int) +20, [Parry](../skills/parry-skill.md) (WS), [Tech-Use](../skills/tech-use-skill.md) (Int) +20
 
 **Talents:** [Blademaster](../talents/blademaster.md), [Combat Master](../talents/combat-master.md), [Crippling Strike](../talents/crippling-strike.md), [Crushing Blow](../talents/crushing-blow.md), [Furious Assault](../talents/furious-assault.md), [Sure Strike](../talents/sure-strike.md)
 

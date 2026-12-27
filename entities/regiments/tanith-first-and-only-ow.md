@@ -23,7 +23,7 @@ Only War [regiment](regiments.md). The rules are those of the Tanith 1st “Gaun
 
 **Starting Aptitudes:** Agility.
 
-**Starting Skills:** Awareness, Linguistics (Low Gothic), Navigate (Surface), Survival, Stealth.
+**Starting Skills:** [Awareness](../skills/awareness-skill.md), [Linguistics](../skills/linguistics-skill.md) (Low Gothic), [Navigate](../skills/navigate-skill.md) (Surface), [Survival](../skills/survival-skill.md), [Stealth](../skills/stealth-skill.md).
 
 **Starting Talents:** [Ambush](../talents/ambush.md), [Combat Sense](../talents/combat-sense.md) or [Quick Draw](../talents/quick-draw.md), [Hatred](../talents/hatred.md) (Servants of Chaos), [Resistance](../talents/resistance.md) (Fear).
 

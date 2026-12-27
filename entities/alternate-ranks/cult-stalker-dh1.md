@@ -3,7 +3,7 @@ title: "Cult-Stalker (DH1)"
 slug: cult-stalker-dh1
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh1]
 tags: [alternate-rank, line-dh1]
 sources:
@@ -43,19 +43,19 @@ Talents and traits introduced here: [Cult Briefing](../talents/cult-briefing.md)
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Blather | 100 | Skill | — |
-| Ciphers (Underworld) | 100 | Skill | — |
-| Deceive | 100 | Skill | — |
-| Inquiry | 100 | Skill | — |
-| Interrogation | 100 | Skill | — |
-| Scholastic Lore ( Judgement) | 100 | Skill | — |
-| Scrutiny | 100 | Skill | — |
-| Forbidden Lore (Cults) | 100 | Skill | — |
+| [Blather](../skills/blather-skill.md) | 100 | Skill | — |
+| [Ciphers](../skills/ciphers-skill.md) (Underworld) | 100 | Skill | — |
+| [Deceive](../skills/deceive-skill.md) | 100 | Skill | — |
+| [Inquiry](../skills/inquiry-skill.md) | 100 | Skill | — |
+| [Interrogation](../skills/interrogation-skill.md) | 100 | Skill | — |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) ( Judgement) | 100 | Skill | — |
+| [Scrutiny](../skills/scrutiny-skill.md) | 100 | Skill | — |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Cults) | 100 | Skill | — |
 | Concealed Cavity | 200 | Skill | — |
 | [Unremarkable](../talents/unremarkable.md) | 200 | Talent | — |
 | [Hatred (Cults)](../talents/hatred.md) | 200 | Talent | — |
-| Forbidden Lore (Cults) +10 | 200 | Skill | Forbidden Lore (Cults) |
-| Inquiry +10 | 200 | Skill | Inquiry |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Cults) +10 | 200 | Skill | Forbidden Lore (Cults) |
+| [Inquiry](../skills/inquiry-skill.md) +10 | 200 | Skill | Inquiry |
 | [Cult Briefing](../talents/cult-briefing.md) | 400 | Talent | — |
 
 _Source: DH1 Daemon Hunter, p. 51, 52_

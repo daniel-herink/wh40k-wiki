@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 5
 
-**Skills:** Athletics (S), Awareness (Per) +30, Charm (Fel) +10, Common Lore (Imperium, Imperial Creed) (Int), Deceive (Fel) +20, Dodge (Ag) +10, Forbidden Lore (Mutants) (Int), Inquiry (Int) +20, Linguistics (Low Gothic) (Int), Scrutiny (Per) +20, Security (Int) +20, Sleight of Hand (Ag) +10, Stealth (Ag) +20, Survival (Per) +10, Trade (Labourer) (Int)
+**Skills:** [Athletics](../skills/athletics-skill.md) (S), [Awareness](../skills/awareness-skill.md) (Per) +30, [Charm](../skills/charm-skill.md) (Fel) +10, [Common Lore](../skills/common-lore-skill.md) (Imperium, Imperial Creed) (Int), [Deceive](../skills/deceive-skill.md) (Fel) +20, [Dodge](../skills/dodge-skill.md) (Ag) +10, [Forbidden Lore](../skills/forbidden-lore-skill.md) (Mutants) (Int), [Inquiry](../skills/inquiry-skill.md) (Int) +20, [Linguistics](../skills/linguistics-skill.md) (Low Gothic) (Int), [Scrutiny](../skills/scrutiny-skill.md) (Per) +20, [Security](../skills/security-skill.md) (Int) +20, [Sleight of Hand](../skills/sleight-of-hand-skill.md) (Ag) +10, [Stealth](../skills/stealth-skill.md) (Ag) +20, [Survival](../skills/survival-skill.md) (Per) +10, [Trade](../skills/trade-skill.md) (Labourer) (Int)
 
 **Talents:** [Catfall](../talents/catfall.md), [Hardy](../talents/hardy.md), [Infused Knowledge](../talents/infused-knowledge.md), [Street Fighting](../talents/street-fighting.md), [Total Recall](../talents/total-recall.md), [True Grit](../talents/true-grit.md), [Unarmed Warrior](../talents/unarmed-warrior.md), [Unarmed Master](../talents/unarmed-master.md), [Unshakeable Will](../talents/unshakeable-will.md)
 

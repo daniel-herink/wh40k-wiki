@@ -33,7 +33,7 @@ sources:
 | Armour | 4 | 4 | 4 | 4 | 2 | 2 |
 | Total defence | 7 | 7 | 7 | 7 | 5 | 5 |
 
-**Skills:** Awareness (Per) +10, Common Lore (Nexum) (Int), Command (Fel), Intimidate (Str) +10, Scrutiny (Per)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +10, [Common Lore](../skills/common-lore-skill.md) (Nexum) (Int), [Command](../skills/command-skill.md) (Fel), [Intimidate](../skills/intimidate-skill.md) (Str) +10, [Scrutiny](../skills/scrutiny-skill.md) (Per)
 
 **Talents:** [Constant Vigilance](../talents/constant-vigilance.md), [Disarm](../talents/disarm.md), [Takedown](../talents/takedown.md)
 

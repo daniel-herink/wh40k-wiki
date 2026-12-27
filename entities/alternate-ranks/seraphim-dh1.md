@@ -3,7 +3,7 @@ title: "Seraphim (DH1)"
 slug: seraphim-dh1
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh1]
 tags: [alternate-rank, line-dh1]
 sources:
@@ -29,7 +29,7 @@ Only the Sisters of Battle with a clarity of purpose and exceptional talent take
 
 **Prerequisites:** BS 35, WS 35, Ambidextrous
 
-**Effects:** You gain the Pilot (Jump Pack) Skill
+**Effects:** You gain the [Pilot](../skills/pilot-skill.md) (Jump Pack) Skill
 
 **Equipment:** Seraphim may requisition a pair of Seraphim Hand Flamers at Rank 6 or a pair of Seraphim Inferno Pistols at rank 7.
 
@@ -49,12 +49,12 @@ After the Space Hulk Pinnacle of Savagery was splintered in space over the world
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Navigation (Surface) | 100 | Skill | — |
+| [Navigation](../skills/navigation-skill.md) (Surface) | 100 | Skill | — |
 | [Two-Weapon Wielder (Ballistic)](../talents/two-weapon-wielder.md) | 100 | Talent | BS 35, Ag 35 |
 | [Two-Weapon Wielder (Melee)](../talents/two-weapon-wielder.md) | 100 | Talent | WS 35, Ag 35 |
-| Dodge +10 | 200 | Skill | — |
-| Navigation (Surface) +10 | 200 | Skill | Navigation (Surface) |
-| Pilot (Jump Pack) +10 | 200 | Skill | Pilot (Jump Pack) |
+| [Dodge](../skills/dodge-skill.md) +10 | 200 | Skill | — |
+| [Navigation](../skills/navigation-skill.md) (Surface) +10 | 200 | Skill | Navigation (Surface) |
+| [Pilot](../skills/pilot-skill.md) (Jump Pack) +10 | 200 | Skill | Pilot (Jump Pack) |
 | [Hit And Run](../talents/hit-and-run.md) | 200 | Talent | — |
 | [Leap Up](../talents/leap-up.md) | 200 | Talent | — |
 | [Melee Weapon Training (Power)](../talents/melee-weapon-training.md) | 200 | Talent | — |
@@ -63,7 +63,7 @@ After the Space Hulk Pinnacle of Savagery was splintered in space over the world
 | [Faith Talent](../talents/faith-talents.md) | 300 | Talent | Varies |
 | [Gunslinger](../talents/gunslinger.md) | 300 | Talent | BS 40, Two Weapon Wielder |
 | [Lightning Reflexes](../talents/lightning-reflexes.md) | 300 | Talent | — |
-| Pilot (Jump Pack) +20 | 400 | Skill | Pilot (Jump Pack) +10 |
+| [Pilot](../skills/pilot-skill.md) (Jump Pack) +20 | 400 | Skill | Pilot (Jump Pack) +10 |
 | [Independent Targeting](../talents/independent-targeting.md) | 400 | Talent | — |
 | [Tests of Faith](../talents/tests-of-faith.md) | 400 | Talent | WP 30 |
 

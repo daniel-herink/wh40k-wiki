@@ -3,7 +3,7 @@ title: "Khorne Berzerker (BC)"
 slug: khorne-berzerker-bc
 type: bc-archetype
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [bc]
 tags: [archetype, line-bc]
 sources:
@@ -23,7 +23,7 @@ Black Crusade [archetype](archetypes.md).
 
 **Characteristic Bonus:** The Berzerker gains +5 Weapon Skill and Strength, 15 Corruption Points, and +9 Infamy
 
-**Starting Skills:** Athletics +10, Common Lore (War), Common Lore (Choose One) or Survival, Forbidden Lore (Pirates) or (Daemonology), Intimidate, Intimidate +10 or Command, Parry +10
+**Starting Skills:** [Athletics](../skills/athletics-skill.md) +10, [Common Lore](../skills/common-lore-skill.md) (War), [Common Lore](../skills/common-lore-skill.md) (Choose One) or [Survival](../skills/survival-skill.md), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Pirates) or (Daemonology), [Intimidate](../skills/intimidate-skill.md), [Intimidate](../skills/intimidate-skill.md) +10 or [Command](../skills/command-skill.md), [Parry](../skills/parry-skill.md) +10
 
 **Starting Talents:** [Ancient Warrior](../talents/ancient-warrior.md) or [Betrayer](../talents/betrayer.md) and [Enemy](../talents/enemy.md) (Inquisition), [Berserk Charge](../talents/berserk-charge.md), [Cold Hearted](../talents/cold-hearted.md), [Disarm](../talents/disarm.md) or [Sure Strike](../talents/sure-strike.md), [Flesh Render](../talents/flesh-render.md), [Fearless](../talents/fearless.md), [Frenzy](../talents/frenzy.md), [Furious Assault](../talents/furious-assault.md), [Lightning Reflexes](../talents/lightning-reflexes.md), [Pity the Weak](../talents/pity-the-weak.md)
 

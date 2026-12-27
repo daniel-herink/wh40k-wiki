@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 5
 
-**Skills:** Acrobatics, Athletics, Awareness +10, Charm +10, Deceive +10, Dodge +10, Inquiry, Linguistics +20, Logic, Psyniscience +10, Sleight of Hand, Stealth +10, Survival, Tech-Use
+**Skills:** [Acrobatics](../skills/acrobatics-skill.md), [Athletics](../skills/athletics-skill.md), [Awareness](../skills/awareness-skill.md) +10, [Charm](../skills/charm-skill.md) +10, [Deceive](../skills/deceive-skill.md) +10, [Dodge](../skills/dodge-skill.md) +10, [Inquiry](../skills/inquiry-skill.md), [Linguistics](../skills/linguistics-skill.md) +20, [Logic](../skills/logic-skill.md), [Psyniscience](../skills/psyniscience-skill.md) +10, [Sleight of Hand](../skills/sleight-of-hand-skill.md), [Stealth](../skills/stealth-skill.md) +10, [Survival](../skills/survival-skill.md), [Tech-Use](../skills/tech-use-skill.md)
 
 **Talents:** [Ambidextrous](../talents/ambidextrous.md), [Cold Hearted](../talents/cold-hearted.md), [Hardy](../talents/hardy.md), [Leap Up](../talents/leap-up.md), [Lightning Reflexes](../talents/lightning-reflexes.md), [Mimic](../talents/mimic.md), [Paranoia](../talents/paranoia.md), [Polyglot](../talents/polyglot.md), [Quick Draw](../talents/quick-draw.md), [Rapid Reaction](../talents/rapid-reaction.md), [Step Aside](../talents/step-aside.md), [Swift Attack](../talents/swift-attack.md)
 

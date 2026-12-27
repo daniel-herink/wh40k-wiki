@@ -21,7 +21,7 @@ Only War [Guardsman speciality](specialities.md).
 
 **Starting Aptitudes:** Defence, Fellowship, Leadership, Perception, Strength, Toughness, Weapon Skill.
 
-**Starting Skills:** Command, Navigate (Surface) or Scholastic Lore (Tactica Imperialis).
+**Starting Skills:** [Command](../skills/command-skill.md), [Navigate](../skills/navigate-skill.md) (Surface) or [Scholastic Lore](../skills/scholastic-lore-skill.md) (Tactica Imperialis).
 
 **Starting Talents:** [Air of Authority](../talents/air-of-authority.md) or [Iron Discipline](../talents/iron-discipline.md), [Weapon Training](../talents/weapon-training.md) (Chain, Las or Solid Projectile, Low-Tech).
 
@@ -47,7 +47,7 @@ The Sergeant is accompanied by a Vox-Tech who can relay orders out to his men ov
 
 **Cost:** 200 xp
 
-All Comrades in communications range fire wildly at the enemy, keeping them pinned down and protecting their fellows from retaliation. For the next Round, all Player Characters with their Comrade in Cohesion gain a +10 to all Dodge Tests.
+All Comrades in communications range fire wildly at the enemy, keeping them pinned down and protecting their fellows from retaliation. For the next Round, all Player Characters with their Comrade in Cohesion gain a +10 to all [Dodge](../skills/dodge-skill.md) Tests.
 
 ### Get Them!
 
@@ -55,7 +55,7 @@ All Comrades in communications range fire wildly at the enemy, keeping them pinn
 
 **Cost:** 200 xp
 
-As part of this order, the Sergeant must make a Challenging (+0) Command Test. If he succeeds, all Comrades in communications range become inspired by the Sergeant’s fervour, charging into battle with a renewed zeal. For the next Round, when performing the Ranged Volley or Close Quarters Orders, the Comrades grant their controlling Player Character an additional +4 Damage to the affected Melee or Ranged Attack.
+As part of this order, the Sergeant must make a Challenging (+0) [Command](../skills/command-skill.md) Test. If he succeeds, all Comrades in communications range become inspired by the Sergeant’s fervour, charging into battle with a renewed zeal. For the next Round, when performing the Ranged Volley or Close Quarters Orders, the Comrades grant their controlling Player Character an additional +4 Damage to the affected Melee or Ranged Attack.
 
 ### Snap Out of It!
 
@@ -63,7 +63,7 @@ As part of this order, the Sergeant must make a Challenging (+0) Command Test. I
 
 **Cost:** 200 xp
 
-As part of this order, the Sergeant must make a Challenging (+0) Intimidate or Command Test. If he succeeds, all Comrades in communication range end any ongoing Fear or Pinning effects. They may act normally in subsequent Turns.
+As part of this order, the Sergeant must make a Challenging (+0) [Intimidate](../skills/intimidate-skill.md) or [Command](../skills/command-skill.md) Test. If he succeeds, all Comrades in communication range end any ongoing Fear or Pinning effects. They may act normally in subsequent Turns.
 
 ## Recommended advances
 
@@ -75,13 +75,13 @@ As part of this order, the Sergeant must make a Challenging (+0) Intimidate or C
 | Fellowship – Intermediate | Characteristic | Fellowship – Simple |
 | Weapon Skill – Simple | Characteristic | — |
 | Weapon Skill – Intermediate | Characteristic | Weapon Skill – Simple |
-| Command +10 | Skill | Command |
-| Navigate (Surface)† | Skill | — |
-| Navigate (Surface) +10 | Skill | Navigate (Surface) |
-| Parry | Skill | — |
-| Parry +10 | Skill | Parry +10 |
-| Scholastic Lore (Tactica Imperialis)† | Skill | — |
-| Scholastic Lore (Tactica Imperialis) +10 | Skill | Scholastic Lore (Tactica Imperialis) +10 |
+| [Command](../skills/command-skill.md) +10 | Skill | Command |
+| [Navigate](../skills/navigate-skill.md) (Surface)† | Skill | — |
+| [Navigate](../skills/navigate-skill.md) (Surface) +10 | Skill | Navigate (Surface) |
+| [Parry](../skills/parry-skill.md) | Skill | — |
+| [Parry](../skills/parry-skill.md) +10 | Skill | Parry +10 |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Tactica Imperialis)† | Skill | — |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Tactica Imperialis) +10 | Skill | Scholastic Lore (Tactica Imperialis) +10 |
 | [Air of Authority](../talents/air-of-authority.md)† | Talent | Fel 30 |
 | [Ambidextrous](../talents/ambidextrous.md) | Talent | Ag 30 |
 | [Combat Formation](../talents/combat-formation.md) | Talent | Int 40 |

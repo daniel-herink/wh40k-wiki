@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 25
 
-**Skills:** Awareness (Per), Climb (Str), Concealment (Ag), Search (Per)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Climb](../skills/climb-skill.md) (Str), [Concealment](../skills/concealment-skill.md) (Ag), [Search](../skills/search-skill.md) (Per)
 
 **Talents:** [Leap Up](../talents/leap-up.md)
 

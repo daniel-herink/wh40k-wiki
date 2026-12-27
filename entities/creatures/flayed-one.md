@@ -37,7 +37,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Wounds:** 25
 
-**Skills:** Concealment (Ag) +10, Intimidate (S) +10, Silent Move (Ag) +10, Tech-Use (Int) +10
+**Skills:** [Concealment](../skills/concealment-skill.md) (Ag) +10, [Intimidate](../skills/intimidate-skill.md) (S) +10, [Silent Move](../skills/silent-move-skill.md) (Ag) +10, [Tech-Use](../skills/tech-use-skill.md) (Int) +10
 
 **Talents:** [Ambidextrous](../talents/ambidextrous.md), [Crippling Strike](../talents/crippling-strike.md), [Double Team](../talents/double-team.md), [Lightning Attack](../talents/lightning-attack.md), [Lightning Reflexes](../talents/lightning-reflexes.md), [Swift Attack](../talents/swift-attack.md), [Twoweapon Wielder](../talents/two-weapon-wielder.md) (Melee)
 
@@ -53,7 +53,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 #### Special rules
 
-**Stench of the Grave:** Flayed Ones indicate no awareness of the odours given off by the bloody skins and fleshy trophies with which they adorn themselves, typically keeping such scraps until completely decayed. Unless the GM rules that conditions mean otherwise (such as on a bloody battlefield), Awareness Tests to detect the presence of Flayed Ones may always be attempted using smell, and Tests based on this sense are considered one step easier than normal. Obviously, this does not apply to characters in environmentally sealed armour or wearing respirators.
+**Stench of the Grave:** Flayed Ones indicate no awareness of the odours given off by the bloody skins and fleshy trophies with which they adorn themselves, typically keeping such scraps until completely decayed. Unless the GM rules that conditions mean otherwise (such as on a bloody battlefield), [Awareness](../skills/awareness-skill.md) Tests to detect the presence of Flayed Ones may always be attempted using smell, and Tests based on this sense are considered one step easier than normal. Obviously, this does not apply to characters in environmentally sealed armour or wearing respirators.
 
 _Source: DW The Outer Reach, p. 138_
 
@@ -79,7 +79,7 @@ _Source: DW The Outer Reach, p. 137–138_
 
 **Total TB:** 8
 
-**Skills:** Intimidate (S)+10, Logic (Int)+20, Stealth (Ag) +20, Tech-Use (Int)+20
+**Skills:** [Intimidate](../skills/intimidate-skill.md) (S)+10, [Logic](../skills/logic-skill.md) (Int)+20, [Stealth](../skills/stealth-skill.md) (Ag) +20, [Tech-Use](../skills/tech-use-skill.md) (Int)+20
 
 **Talents:** [Swift Attack](../talents/swift-attack.md)
 

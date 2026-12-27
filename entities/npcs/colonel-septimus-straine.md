@@ -26,7 +26,7 @@ sources:
 
 **Armour:** None
 
-**Skills:** Awareness (Per) +10, Carouse (T), Charm (Fel) +10, Command (Fel) +20, Deceive (Fel), Dodge (Ag), Literacy (Int), Lore: Common (Imperium, Jericho Reach, War) (Int), Lore: Scholastic (Heraldry, Imperium) (Int), Scrutiny (Per) +10
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +10, [Carouse](../skills/carouse-skill.md) (T), [Charm](../skills/charm-skill.md) (Fel) +10, [Command](../skills/command-skill.md) (Fel) +20, [Deceive](../skills/deceive-skill.md) (Fel), [Dodge](../skills/dodge-skill.md) (Ag), [Literacy](../skills/literacy-skill.md) (Int), [Lore: Common](../skills/common-lore-skill.md) (Imperium, Jericho Reach, War) (Int), [Lore: Scholastic](../skills/scholastic-lore-skill.md) (Heraldry, Imperium) (Int), [Scrutiny](../skills/scrutiny-skill.md) (Per) +10
 
 **Talents:** [Air of Authority](../talents/air-of-authority.md), [Master Orator](../talents/master-orator.md)
 

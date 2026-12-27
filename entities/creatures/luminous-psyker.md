@@ -33,7 +33,7 @@ sources:
 | Armour | — | 2 | 2 | 2 | 2 | 2 |
 | Total defence | 3 | 5 | 5 | 5 | 5 | 5 |
 
-**Skills:** Awareness (Per) +10, Deceive (Fel), Dodge, Forbidden Lore (Psykers) (Int), Psyniscience (Per), Stealth (Ag)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +10, [Deceive](../skills/deceive-skill.md) (Fel), [Dodge](../skills/dodge-skill.md), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Psykers) (Int), [Psyniscience](../skills/psyniscience-skill.md) (Per), [Stealth](../skills/stealth-skill.md) (Ag)
 
 **Talents:** [Warp Sense](../talents/warp-sense.md)
 
@@ -50,7 +50,7 @@ sources:
 
 ### Special rules
 
-**Psychic Bloodhound:** Immediately before using the Psyniscience skill, a Luminous Psyker can spend a Half Action to gain a +20 bonus on the test.
+**Psychic Bloodhound:** Immediately before using the [Psyniscience](../skills/psyniscience-skill.md) skill, a Luminous Psyker can spend a Half Action to gain a +20 bonus on the test.
 
 _Source: DH2 Enemies Within, p. 103_
 

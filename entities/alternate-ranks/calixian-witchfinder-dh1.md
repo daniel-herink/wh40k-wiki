@@ -3,7 +3,7 @@ title: "Calixian Witchfinder (DH1)"
 slug: calixian-witchfinder-dh1
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh1]
 tags: [alternate-rank, line-dh1]
 sources:
@@ -45,31 +45,31 @@ Careers: [Cleric](../careers/cleric-dh1.md).
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Deceive +20 | 100 | Skill | — |
-| Forbidden Lore (Psykers) | 100 | Skill | — |
-| Forbidden Lore (Heresy) +10 | 100 | Skill | Forbidden Lore (Heresy) |
-| Inquiry +20 | 100 | Skill | Inquiry +10 |
-| Intimidate | 100 | Skill | — |
-| Scrutiny +10 | 100 | Skill | Scrutiny |
-| Search | 100 | Skill | — |
-| Interrogation | 100 | Skill | — |
+| [Deceive](../skills/deceive-skill.md) +20 | 100 | Skill | — |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Psykers) | 100 | Skill | — |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Heresy) +10 | 100 | Skill | Forbidden Lore (Heresy) |
+| [Inquiry](../skills/inquiry-skill.md) +20 | 100 | Skill | Inquiry +10 |
+| [Intimidate](../skills/intimidate-skill.md) | 100 | Skill | — |
+| [Scrutiny](../skills/scrutiny-skill.md) +10 | 100 | Skill | Scrutiny |
+| [Search](../skills/search-skill.md) | 100 | Skill | — |
+| [Interrogation](../skills/interrogation-skill.md) | 100 | Skill | — |
 | [Air of Authority](../talents/air-of-authority.md) | 100 | Talent | Fel 30 |
 | [Disturbing Voice](../talents/disturbing-voice.md) | 100 | Talent | — |
 | [Frenzy](../talents/frenzy.md) | 100 | Talent | — |
 | [Hatred (Heretics)](../talents/hatred.md) | 100 | Talent | — |
 | [Litany of Hate](../talents/litany-of-hate.md) | 100 | Talent | Hatred |
 | [Paranoia](../talents/paranoia.md) | 100 | Talent | — |
-| Forbidden Lore (Daemonology) | 200 | Skill | — |
-| Forbidden Lore (Psykers) +10 | 200 | Skill | Forbidden Lore (Psykers) |
-| Forbidden Lore (Heresy) +20 | 200 | Skill | Forbidden Lore (Heresy) +10 |
-| Interrogation +10 | 200 | Skill | Interrogation |
-| Intimidate +10 | 200 | Skill | Intimidate |
-| Intimidate +20 | 200 | Skill | Intimidate +10 |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Daemonology) | 200 | Skill | — |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Psykers) +10 | 200 | Skill | Forbidden Lore (Psykers) |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Heresy) +20 | 200 | Skill | Forbidden Lore (Heresy) +10 |
+| [Interrogation](../skills/interrogation-skill.md) +10 | 200 | Skill | Interrogation |
+| [Intimidate](../skills/intimidate-skill.md) +10 | 200 | Skill | Intimidate |
+| [Intimidate](../skills/intimidate-skill.md) +20 | 200 | Skill | Intimidate +10 |
 | [Armour of Contempt](../talents/armour-of-contempt.md) | 200 | Talent | WP 40 |
 | [Resistance (Psychic Powers)](../talents/resistance.md) | 200 | Talent | — |
 | [Talented (Scrutiny)](../talents/talented.md) | 200 | Talent | — |
 | [Deadey Shot](../talents/deadeye-shot.md) | 300 | Talent | — |
-| Interrogation +20 | 300 | Skill | Interrogation +10 |
+| [Interrogation](../skills/interrogation-skill.md) +20 | 300 | Skill | Interrogation +10 |
 | [Mental Fortress](../talents/mental-fortress.md) | 300 | Talent | WP 50, Strong Minded |
 | [Strong Minded](../talents/strong-minded.md) | 300 | Talent | WP 30, Resistance (Psychic Powers) |
 

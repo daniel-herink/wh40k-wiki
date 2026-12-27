@@ -3,7 +3,7 @@ title: "Imperial Guard (DH2)"
 slug: imperial-guard-dh2
 type: dh2-background
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dh2]
 tags: [background, line-dh2]
 sources:
@@ -19,7 +19,7 @@ Vast armies drawn from countless worlds; skilled warriors and hardened veterans 
 
 ## Rules
 
-**Starting Skills:** Athletics, Command, Common Lore (Imperial Guard), Medicae or Operate (Surface), Navigate (Surface)
+**Starting Skills:** [Athletics](../skills/athletics-skill.md), [Command](../skills/command-skill.md), [Common Lore](../skills/common-lore-skill.md) (Imperial Guard), [Medicae](../skills/medicae-skill.md) or [Operate](../skills/operate-skill.md) (Surface), [Navigate](../skills/navigate-skill.md) (Surface)
 
 **Starting Talents:** [Weapon Training](../talents/weapon-training.md) (Las, Low-Tech)
 

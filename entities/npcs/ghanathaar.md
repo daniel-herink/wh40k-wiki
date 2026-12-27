@@ -26,7 +26,7 @@ sources:
 
 **Armour:** Armoured Robe, Natural Armour (1) (All 3)
 
-**Skills:** Awareness (Per) +10, Charm (Fel) +10, Ciphers (Xenos Markings) (Int), Concealment (Ag), Deceive (Fel) +20, Dodge (Ag) +10, Evaluate (Int), Inquiry (Fel) +10, Psyniscience (Per), Scrutiny (Per) +20, Silent Move (Ag), Speak Language (too many to enumerate) (Int), Tactics (Assault, Defensive) (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +10, [Charm](../skills/charm-skill.md) (Fel) +10, [Ciphers](../skills/ciphers-skill.md) (Xenos Markings) (Int), [Concealment](../skills/concealment-skill.md) (Ag), [Deceive](../skills/deceive-skill.md) (Fel) +20, [Dodge](../skills/dodge-skill.md) (Ag) +10, [Evaluate](../skills/evaluate-skill.md) (Int), [Inquiry](../skills/inquiry-skill.md) (Fel) +10, [Psyniscience](../skills/psyniscience-skill.md) (Per), [Scrutiny](../skills/scrutiny-skill.md) (Per) +20, [Silent Move](../skills/silent-move-skill.md) (Ag), [Speak Language](../skills/speak-language-skill.md) (too many to enumerate) (Int), [Tactics](../skills/tactics-skill.md) (Assault, Defensive) (Int)
 
 **Talents:** Favoured of the Warp, [Feedback Screech](../talents/feedback-screech.md), [Improved Warp Sense](../talents/improved-warp-sense.md), [Polyglot](../talents/polyglot.md), [Psy Rating](../talents/psy-rating.md) (8), [Step Aside](../talents/step-aside.md), [Warp Affinity](../talents/warp-affinity.md), [Warp Conduit](../talents/warp-conduit.md)
 

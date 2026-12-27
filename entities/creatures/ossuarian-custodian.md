@@ -30,7 +30,7 @@ sources:
 
 **Armour:** 3 on all locations, total defence 6
 
-**Skills:** Awareness (Per) +20, Inquiry (Fel) +10, Navigate (Surface) (Int), Tech Use (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +20, [Inquiry](../skills/inquiry-skill.md) (Fel) +10, [Navigate](../skills/navigate-skill.md) (Surface) (Int), [Tech Use](../skills/tech-use-skill.md) (Int)
 
 **Talents:** [Blind Fighting](../talents/blind-fighting.md), [Keen Intuition](../talents/keen-intuition.md), [Nowhere to Hide](../talents/nowhere-to-hide.md)
 

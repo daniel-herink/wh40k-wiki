@@ -26,7 +26,7 @@ sources:
 
 **Wounds:** 25
 
-**Skills:** Awareness (Per), Barter (Fel) +20, Charm (Fel) +20, Deceive (Fel) +20, Evaluate (Int) +20, Intimidate (Fel) +20, Scholastic Lore (Philosophy) (Int), Scrutiny (Per), Search (Per), Speak Language (High Gothic, Low Gothic) +20
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Barter](../skills/barter-skill.md) (Fel) +20, [Charm](../skills/charm-skill.md) (Fel) +20, [Deceive](../skills/deceive-skill.md) (Fel) +20, [Evaluate](../skills/evaluate-skill.md) (Int) +20, [Intimidate](../skills/intimidate-skill.md) (Fel) +20, [Scholastic Lore](../skills/scholastic-lore-skill.md) (Philosophy) (Int), [Scrutiny](../skills/scrutiny-skill.md) (Per), [Search](../skills/search-skill.md) (Per), [Speak Language](../skills/speak-language-skill.md) (High Gothic, Low Gothic) +20
 
 **Traits:** [Daemonic](../traits/daemonic.md) (TB 10), Daemonic Presence, Desire Beyond Reason, [Fear](../traits/fear.md) 3, [From Beyond](../traits/from-beyond.md), [Improved Natural Weapon](../traits/improved-natural-weapons.md), Mask of Seduction, [Natural Weapon](../traits/natural-weapons.md) (Claws and Pincers), Scourge of Sensation, Slave to Refinement, [Unnatural Strength](../traits/unnatural-characteristic.md) (x2), [Warp Instability](../traits/warp-instability.md)
 

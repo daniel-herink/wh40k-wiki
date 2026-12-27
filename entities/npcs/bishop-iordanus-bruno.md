@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 17
 
-**Skills:** Awareness (Per), Charm (Fel), Common Lore (Imperial Creed) (Int), Literacy (Int), Scholastic Lore (Imperial Creed) (Int) +10, Speak Language (High Gothic, Low Gothic)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Charm](../skills/charm-skill.md) (Fel), [Common Lore](../skills/common-lore-skill.md) (Imperial Creed) (Int), [Literacy](../skills/literacy-skill.md) (Int), [Scholastic Lore](../skills/scholastic-lore-skill.md) (Imperial Creed) (Int) +10, [Speak Language](../skills/speak-language-skill.md) (High Gothic, Low Gothic)
 
 **Talents:** [Air of Authority](../talents/air-of-authority.md), [Master Orator](../talents/master-orator.md)
 

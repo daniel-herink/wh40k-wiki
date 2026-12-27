@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 22
 
-**Skills:** Awareness (Per)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per)
 
 **Traits:** [Bestial](../traits/bestial.md), [Brutal Charge](../traits/brutal-charge.md), [Size](../traits/size.md) (Hulking), [Natural Armour](../traits/natural-armour.md) (Scales) 4 (All), [Natural Weapons](../traits/natural-weapons.md) (Clawed Hooves), [Quadruped](../traits/quadruped.md), [Stampede](../traits/stampede.md)
 

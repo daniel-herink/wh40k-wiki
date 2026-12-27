@@ -28,7 +28,7 @@ _Source: RT Core Rulebook, p. 65_
 
 ## Starting package
 
-**Starting Skills:** Barter (Fel), Commerce (Fel), Common Lore (Underworld) (Int), Deceive (Fel), Evaluate (Int), Forbidden Lore (Archeotech) (Int), Inquiry (Fel), Literacy (Int), Speak Language (Low Gothic, Trader’s Cant) (Int).
+**Starting Skills:** [Barter](../skills/barter-skill.md) (Fel), [Commerce](../skills/commerce-skill.md) (Fel), [Common Lore](../skills/common-lore-skill.md) (Underworld) (Int), [Deceive](../skills/deceive-skill.md) (Fel), [Evaluate](../skills/evaluate-skill.md) (Int), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Archeotech) (Int), [Inquiry](../skills/inquiry-skill.md) (Fel), [Literacy](../skills/literacy-skill.md) (Int), [Speak Language](../skills/speak-language-skill.md) (Low Gothic, Trader’s Cant) (Int).
 
 **Starting Talents:** Basic Weapon Training (Universal), Pistol Weapon Training (Universal).
 
@@ -38,7 +38,7 @@ _Source: RT Core Rulebook, p. 66_
 
 ## Special abilities
 
-Seeker of Lore: The Seneschal may spend a Fate Point to automatically succeed at any Ciphers, Lore, or Logic Test. Doing so means that the Test is resolved in the minimum time required. In addition, the Seneschal adds one bonus Degree of Success to any successful Commerce, Inquiry, or Evaluate Test.
+Seeker of Lore: The Seneschal may spend a Fate Point to automatically succeed at any Ciphers, Lore, or [Logic](../skills/logic-skill.md) Test. Doing so means that the Test is resolved in the minimum time required. In addition, the Seneschal adds one bonus Degree of Success to any successful [Commerce](../skills/commerce-skill.md), [Inquiry](../skills/inquiry-skill.md), or [Evaluate](../skills/evaluate-skill.md) Test.
 
 _Source: RT Core Rulebook, p. 73_
 
@@ -64,22 +64,22 @@ Rank 1, 5,000–6,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Awareness | 100 | Skill | — |
-| Barter | 100 | Skill | — |
-| Commerce | 100 | Skill | — |
-| Common Lore (Underworld) | 100 | Skill | — |
-| Charm | 100 | Skill | — |
-| Deceive | 100 | Skill | — |
-| Disguise | 100 | Skill | — |
-| Dodge | 100 | Skill | — |
-| Evaluate | 100 | Skill | — |
-| Forbidden Lore (Archeotech) | 100 | Skill | — |
-| Inquiry | 100 | Skill | — |
-| Literacy | 100 | Skill | — |
-| Performer (Choose One) | 100 | Skill | — |
-| Secret Tongue (Rogue Traders) | 100 | Skill | — |
-| Security | 100 | Skill | — |
-| Silent Move | 100 | Skill | — |
+| [Awareness](../skills/awareness-skill.md) | 100 | Skill | — |
+| [Barter](../skills/barter-skill.md) | 100 | Skill | — |
+| [Commerce](../skills/commerce-skill.md) | 100 | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) (Underworld) | 100 | Skill | — |
+| [Charm](../skills/charm-skill.md) | 100 | Skill | — |
+| [Deceive](../skills/deceive-skill.md) | 100 | Skill | — |
+| [Disguise](../skills/disguise-skill.md) | 100 | Skill | — |
+| [Dodge](../skills/dodge-skill.md) | 100 | Skill | — |
+| [Evaluate](../skills/evaluate-skill.md) | 100 | Skill | — |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Archeotech) | 100 | Skill | — |
+| [Inquiry](../skills/inquiry-skill.md) | 100 | Skill | — |
+| [Literacy](../skills/literacy-skill.md) | 100 | Skill | — |
+| [Performer](../skills/performer-skill.md) (Choose One) | 100 | Skill | — |
+| [Secret Tongue](../skills/secret-tongue-skill.md) (Rogue Traders) | 100 | Skill | — |
+| [Security](../skills/security-skill.md) | 100 | Skill | — |
+| [Silent Move](../skills/silent-move-skill.md) | 100 | Skill | — |
 | [Sound Constitution (x2)](../talents/sound-constitution.md) | 200 | Talent | — |
 | [Unremarkable](../talents/unremarkable.md) | 200 | Talent | — |
 | [Basic Weapon Training (Universal)](../talents/basic-weapon-training.md) | 500 | Talent | — |
@@ -91,25 +91,25 @@ Rank 2, 7,000–9,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Acrobatics | 200 | Skill | — |
-| Barter +10 | 200 | Skill | Barter |
-| Climb | 100 | Skill | — |
-| Commerce +10 | 200 | Skill | Commerce |
-| Common Lore (Administratum) | 200 | Skill | — |
-| Common Lore (Koronus Expanse) | 200 | Skill | — |
-| Concealment | 200 | Skill | — |
-| Forbidden Lore (Xenos) | 200 | Skill | — |
-| Gamble | 200 | Skill | — |
-| Scholastic Lore (Archaic) | 200 | Skill | — |
-| Scholastic Lore (Bureaucracy) | 200 | Skill | — |
-| Scholastic Lore (Legend) | 200 | Skill | — |
-| Scrutiny | 200 | Skill | — |
-| Secret Tongue (Administratum) | 200 | Skill | — |
-| Shadowing | 200 | Skill | — |
-| Sleight of Hand | 200 | Skill | — |
-| Speak Language (High Gothic) | 200 | Skill | — |
-| Tech-Use | 200 | Skill | — |
-| Trade (Archaeologist) | 200 | Skill | — |
+| [Acrobatics](../skills/acrobatics-skill.md) | 200 | Skill | — |
+| [Barter](../skills/barter-skill.md) +10 | 200 | Skill | Barter |
+| [Climb](../skills/climb-skill.md) | 100 | Skill | — |
+| [Commerce](../skills/commerce-skill.md) +10 | 200 | Skill | Commerce |
+| [Common Lore](../skills/common-lore-skill.md) (Administratum) | 200 | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) (Koronus Expanse) | 200 | Skill | — |
+| [Concealment](../skills/concealment-skill.md) | 200 | Skill | — |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Xenos) | 200 | Skill | — |
+| [Gamble](../skills/gamble-skill.md) | 200 | Skill | — |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Archaic) | 200 | Skill | — |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Bureaucracy) | 200 | Skill | — |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Legend) | 200 | Skill | — |
+| [Scrutiny](../skills/scrutiny-skill.md) | 200 | Skill | — |
+| [Secret Tongue](../skills/secret-tongue-skill.md) (Administratum) | 200 | Skill | — |
+| [Shadowing](../skills/shadowing-skill.md) | 200 | Skill | — |
+| [Sleight of Hand](../skills/sleight-of-hand-skill.md) | 200 | Skill | — |
+| [Speak Language](../skills/speak-language-skill.md) (High Gothic) | 200 | Skill | — |
+| [Tech-Use](../skills/tech-use-skill.md) | 200 | Skill | — |
+| [Trade](../skills/trade-skill.md) (Archaeologist) | 200 | Skill | — |
 | [Melee Weapon Training (Primitive)](../talents/melee-weapon-training.md) | 100 | Talent | — |
 
 ### Rank 3
@@ -118,23 +118,23 @@ Rank 3, 10,000–12,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Awareness +10 | 200 | Skill | Awareness |
-| Barter +20 | 200 | Skill | Barter +10 |
-| Blather | 200 | Skill | — |
-| Carouse | 200 | Skill | — |
-| Commerce +20 | 200 | Skill | Commerce +10 |
-| Common Lore (Adeptus Mechanicus) | 200 | Skill | — |
-| Common Lore (Imperium) | 200 | Skill | — |
-| Contortionist | 200 | Skill | — |
-| Forbidden Lore (Pirates) | 200 | Skill | — |
-| Interrogation | 200 | Skill | — |
-| Scholastic Lore (Astromancy) | 200 | Skill | — |
-| Scholastic Lore (Heraldry) | 200 | Skill | — |
-| Search | 200 | Skill | — |
-| Secret Tongue (Underdeck) | 200 | Skill | — |
-| Speak Language (Eldar) | 200 | Skill | — |
-| Tracking | 200 | Skill | — |
-| Trade (Astrographer) | 200 | Skill | — |
+| [Awareness](../skills/awareness-skill.md) +10 | 200 | Skill | Awareness |
+| [Barter](../skills/barter-skill.md) +20 | 200 | Skill | Barter +10 |
+| [Blather](../skills/blather-skill.md) | 200 | Skill | — |
+| [Carouse](../skills/carouse-skill.md) | 200 | Skill | — |
+| [Commerce](../skills/commerce-skill.md) +20 | 200 | Skill | Commerce +10 |
+| [Common Lore](../skills/common-lore-skill.md) (Adeptus Mechanicus) | 200 | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) (Imperium) | 200 | Skill | — |
+| [Contortionist](../skills/contortionist-skill.md) | 200 | Skill | — |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Pirates) | 200 | Skill | — |
+| [Interrogation](../skills/interrogation-skill.md) | 200 | Skill | — |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Astromancy) | 200 | Skill | — |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Heraldry) | 200 | Skill | — |
+| [Search](../skills/search-skill.md) | 200 | Skill | — |
+| [Secret Tongue](../skills/secret-tongue-skill.md) (Underdeck) | 200 | Skill | — |
+| [Speak Language](../skills/speak-language-skill.md) (Eldar) | 200 | Skill | — |
+| [Tracking](../skills/tracking-skill.md) | 200 | Skill | — |
+| [Trade](../skills/trade-skill.md) (Astrographer) | 200 | Skill | — |
 | [Quick Draw](../talents/quick-draw.md) | 200 | Talent | — |
 | [Sound Constitution (x2)](../talents/sound-constitution.md) | 200 | Talent | — |
 | [Exotic Weapon Training (Choose One)](../talents/exotic-weapon-training.md) | 500 | Talent | — |
@@ -145,20 +145,20 @@ Rank 4, 13,000–16,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Charm +10 | 200 | Skill | Charm |
-| Chem-Use | 200 | Skill | — |
-| Ciphers (Rogue Trader) | 200 | Skill | — |
-| Ciphers (Underworld) | 200 | Skill | — |
-| Common Lore (Underworld) +10 | 200 | Skill | Common Lore (Underworld) |
-| Common Lore (War) | 200 | Skill | — |
-| Deceive +10 | 200 | Skill | Deceive |
-| Disguise +10 | 200 | Skill | Disguise |
-| Dodge +10 | 200 | Skill | Dodge |
-| Forbidden Lore (Heresy) | 200 | Skill | — |
-| Drive (Ground Vehicles) | 200 | Skill | — |
-| Logic | 200 | Skill | — |
-| Scholastic Lore (Chymistry) | 200 | Skill | — |
-| Trade (Linguist) | 200 | Skill | — |
+| [Charm](../skills/charm-skill.md) +10 | 200 | Skill | Charm |
+| [Chem-Use](../skills/chem-use-skill.md) | 200 | Skill | — |
+| [Ciphers](../skills/ciphers-skill.md) (Rogue Trader) | 200 | Skill | — |
+| [Ciphers](../skills/ciphers-skill.md) (Underworld) | 200 | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) (Underworld) +10 | 200 | Skill | Common Lore (Underworld) |
+| [Common Lore](../skills/common-lore-skill.md) (War) | 200 | Skill | — |
+| [Deceive](../skills/deceive-skill.md) +10 | 200 | Skill | Deceive |
+| [Disguise](../skills/disguise-skill.md) +10 | 200 | Skill | Disguise |
+| [Dodge](../skills/dodge-skill.md) +10 | 200 | Skill | Dodge |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Heresy) | 200 | Skill | — |
+| [Drive](../skills/drive-skill.md) (Ground Vehicles) | 200 | Skill | — |
+| [Logic](../skills/logic-skill.md) | 200 | Skill | — |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Chymistry) | 200 | Skill | — |
+| [Trade](../skills/trade-skill.md) (Linguist) | 200 | Skill | — |
 | [Decadence](../talents/decadence.md) | 200 | Talent | T 30 |
 | [Talented (Commerce)](../talents/talented.md) | 200 | Talent | — |
 | [Marksman](../talents/marksman.md) | 200 | Talent | BS 35 |
@@ -172,19 +172,19 @@ Rank 5, 17,000–20,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Ciphers (Mercenary Cant) | 200 | Skill | — |
-| Common Lore (Administratum) | 200 | Skill | — |
-| Command | 200 | Skill | — |
-| Concealment +10 | 200 | Skill | Concealment |
-| Drive (Skimmer/Hover) | 200 | Skill | — |
-| Evaluate +10 | 200 | Skill | Evaluate |
-| Forbidden Lore (The Inquisition) | 200 | Skill | — |
-| Scholastic Lore (Beasts) | 200 | Skill | — |
-| Scholastic Lore (Occult) | 200 | Skill | — |
-| Secret Tongue (Military) | 200 | Skill | — |
-| Security +10 | 200 | Skill | Security |
-| Silent Move +10 | 200 | Skill | Silent Move |
-| Trade (Rememberancer) | 200 | Skill | — |
+| [Ciphers](../skills/ciphers-skill.md) (Mercenary Cant) | 200 | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) (Administratum) | 200 | Skill | — |
+| [Command](../skills/command-skill.md) | 200 | Skill | — |
+| [Concealment](../skills/concealment-skill.md) +10 | 200 | Skill | Concealment |
+| [Drive](../skills/drive-skill.md) (Skimmer/Hover) | 200 | Skill | — |
+| [Evaluate](../skills/evaluate-skill.md) +10 | 200 | Skill | Evaluate |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (The Inquisition) | 200 | Skill | — |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Beasts) | 200 | Skill | — |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Occult) | 200 | Skill | — |
+| [Secret Tongue](../skills/secret-tongue-skill.md) (Military) | 200 | Skill | — |
+| [Security](../skills/security-skill.md) +10 | 200 | Skill | Security |
+| [Silent Move](../skills/silent-move-skill.md) +10 | 200 | Skill | Silent Move |
+| [Trade](../skills/trade-skill.md) (Rememberancer) | 200 | Skill | — |
 | [Rapid Reaction](../talents/rapid-reaction.md) | 200 | Talent | Ag 40 |
 | [Rapid Reload](../talents/rapid-reload.md) | 200 | Talent | — |
 | [Sound Constitution (x2)](../talents/sound-constitution.md) | 200 | Talent | — |
@@ -199,14 +199,14 @@ Rank 6, 21,000–24,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Common Lore (Adeptus Arbites) | 200 | Skill | — |
-| Concealment +20 | 200 | Skill | Concealment +10 |
-| Deceive +20 | 200 | Skill | Deceive +10 |
-| Demolition | 200 | Skill | — |
-| Forbidden Lore (Daemonology) | 200 | Skill | — |
-| Pilot (Flyers) | 200 | Skill | — |
-| Scholastic Lore (Judgement) | 200 | Skill | — |
-| Security +20 | 200 | Skill | Security +10 |
+| [Common Lore](../skills/common-lore-skill.md) (Adeptus Arbites) | 200 | Skill | — |
+| [Concealment](../skills/concealment-skill.md) +20 | 200 | Skill | Concealment +10 |
+| [Deceive](../skills/deceive-skill.md) +20 | 200 | Skill | Deceive +10 |
+| [Demolition](../skills/demolition-skill.md) | 200 | Skill | — |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Daemonology) | 200 | Skill | — |
+| [Pilot](../skills/pilot-skill.md) (Flyers) | 200 | Skill | — |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Judgement) | 200 | Skill | — |
+| [Security](../skills/security-skill.md) +20 | 200 | Skill | Security +10 |
 | [Leap Up](../talents/leap-up.md) | 200 | Talent | Ag 30 |
 | [Light Sleeper](../talents/light-sleeper.md) | 200 | Talent | Per 30 |
 | [Jaded](../talents/jaded.md) | 200 | Talent | WP 30 |
@@ -226,19 +226,19 @@ Rank 7, 25,000–29,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Acrobatics +10 | 200 | Skill | Acrobatics |
-| Blather +10 | 200 | Skill | Blather |
-| Common Lore (Koronus Expanse) +10 | 200 | Skill | Common Lore (Koronus Expanse) |
-| Forbidden Lore (Archeotech) +10 | 200 | Skill | Forbidden Lore (Archeotech) |
-| Forbidden Lore (Xenos) +10 | 200 | Skill | Forbidden Lore (Xenos) |
-| Inquiry +10 | 200 | Skill | Inquiry |
-| Logic +10 | 200 | Skill | Logic |
-| Scrutiny +10 | 200 | Skill | Scrutiny |
-| Search +10 | 200 | Skill | Search |
-| Shadowing +10 | 200 | Skill | Shadowing |
-| Silent Move +20 | 200 | Skill | Silent Move +10 |
-| Sleight of Hand +10 | 200 | Skill | Sleight of Hand |
-| Wrangling | 200 | Skill | — |
+| [Acrobatics](../skills/acrobatics-skill.md) +10 | 200 | Skill | Acrobatics |
+| [Blather](../skills/blather-skill.md) +10 | 200 | Skill | Blather |
+| [Common Lore](../skills/common-lore-skill.md) (Koronus Expanse) +10 | 200 | Skill | Common Lore (Koronus Expanse) |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Archeotech) +10 | 200 | Skill | Forbidden Lore (Archeotech) |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Xenos) +10 | 200 | Skill | Forbidden Lore (Xenos) |
+| [Inquiry](../skills/inquiry-skill.md) +10 | 200 | Skill | Inquiry |
+| [Logic](../skills/logic-skill.md) +10 | 200 | Skill | Logic |
+| [Scrutiny](../skills/scrutiny-skill.md) +10 | 200 | Skill | Scrutiny |
+| [Search](../skills/search-skill.md) +10 | 200 | Skill | Search |
+| [Shadowing](../skills/shadowing-skill.md) +10 | 200 | Skill | Shadowing |
+| [Silent Move](../skills/silent-move-skill.md) +20 | 200 | Skill | Silent Move +10 |
+| [Sleight of Hand](../skills/sleight-of-hand-skill.md) +10 | 200 | Skill | Sleight of Hand |
+| [Wrangling](../skills/wrangling-skill.md) | 200 | Skill | — |
 | [Double Team](../talents/double-team.md) | 200 | Talent | — |
 | [Sound Constitution (x2)](../talents/sound-constitution.md) | 200 | Talent | — |
 | [Peer (Choose One)](../talents/peer.md) | 200 | Talent | Fel 30 |
@@ -253,20 +253,20 @@ Rank 8, 30,000–34,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Acrobatics +20 | 200 | Skill | Acrobatics +10 |
-| Awareness +20 | 200 | Skill | Awareness +10 |
-| Blather +20 | 200 | Skill | Blather +10 |
-| Common Lore (Koronus Expanse) +20 | 200 | Skill | Common Lore (Koronus Expanse) +10 |
-| Disguise +20 | 200 | Skill | Disguise +10 |
-| Evaluate +20 | 200 | Skill | Evaluate +10 |
-| Forbidden Lore (Archeotech) +20 | 200 | Skill | Forbidden Lore (Archeotech) +10 |
-| Forbidden Lore (Xenos) +20 | 200 | Skill | Forbidden Lore (Xenos) +10 |
-| Inquiry +20 | 200 | Skill | Inquiry +10 |
-| Logic +20 | 200 | Skill | Logic +10 |
-| Scholastic Lore (Legend) +10 | 200 | Skill | Scholastic Lore (Legend) |
-| Scrutiny +20 | 200 | Skill | Scrutiny +10 |
-| Search +20 | 200 | Skill | Search +10 |
-| Shadowing +20 | 200 | Skill | Shadowing +10 |
+| [Acrobatics](../skills/acrobatics-skill.md) +20 | 200 | Skill | Acrobatics +10 |
+| [Awareness](../skills/awareness-skill.md) +20 | 200 | Skill | Awareness +10 |
+| [Blather](../skills/blather-skill.md) +20 | 200 | Skill | Blather +10 |
+| [Common Lore](../skills/common-lore-skill.md) (Koronus Expanse) +20 | 200 | Skill | Common Lore (Koronus Expanse) +10 |
+| [Disguise](../skills/disguise-skill.md) +20 | 200 | Skill | Disguise +10 |
+| [Evaluate](../skills/evaluate-skill.md) +20 | 200 | Skill | Evaluate +10 |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Archeotech) +20 | 200 | Skill | Forbidden Lore (Archeotech) +10 |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Xenos) +20 | 200 | Skill | Forbidden Lore (Xenos) +10 |
+| [Inquiry](../skills/inquiry-skill.md) +20 | 200 | Skill | Inquiry +10 |
+| [Logic](../skills/logic-skill.md) +20 | 200 | Skill | Logic +10 |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Legend) +10 | 200 | Skill | Scholastic Lore (Legend) |
+| [Scrutiny](../skills/scrutiny-skill.md) +20 | 200 | Skill | Scrutiny +10 |
+| [Search](../skills/search-skill.md) +20 | 200 | Skill | Search +10 |
+| [Shadowing](../skills/shadowing-skill.md) +20 | 200 | Skill | Shadowing +10 |
 | [Talented (Choose One)](../talents/talented.md) | 200 | Talent | — |
 | [Dual Shot](../talents/dual-shot.md) | 500 | Talent | Ag 40, Two-Weapon Wielder (Ballistic) |
 | [Flame Weapon Training (Universal)](../talents/flame-weapon-training.md) | 500 | Talent | — |

@@ -3,7 +3,7 @@ title: "Sanguinary Priest (DW)"
 slug: sanguinary-priest-dw
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dw]
 tags: [advanced-speciality, line-dw]
 sources:
@@ -35,12 +35,12 @@ Within the veins of every Sanguinary Priest runs the blood of Sanguinius, so tha
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Charm | 300 | Skill | – |
-| Command | 300 | Skill | – |
-| Lore: Forbidden (Adeptus Astartes) | 400 | Skill | – |
-| Lore: Forbidden (Mutants) | 400 | Skill | – |
-| Lore: Scholastic (Legend) | 500 | Skill | – |
-| Scrutiny | 400 | Skill | – |
+| [Charm](../skills/charm-skill.md) | 300 | Skill | – |
+| [Command](../skills/command-skill.md) | 300 | Skill | – |
+| [Lore: Forbidden](../skills/forbidden-lore-skill.md) (Adeptus Astartes) | 400 | Skill | – |
+| [Lore: Forbidden](../skills/forbidden-lore-skill.md) (Mutants) | 400 | Skill | – |
+| [Lore: Scholastic](../skills/scholastic-lore-skill.md) (Legend) | 500 | Skill | – |
+| [Scrutiny](../skills/scrutiny-skill.md) | 400 | Skill | – |
 | [Duty Unto Death](../talents/duty-unto-death.md) | 800 | Talent | WP 45 |
 | [Exemplar of Honour](../talents/exemplar-of-honour.md) | 800 | Talent | – |
 

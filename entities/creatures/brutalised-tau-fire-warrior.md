@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 3
 
-**Skills:** Awareness (Per), Common Lore (Tau) (Int), Speak Language (Tau) (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Common Lore](../skills/common-lore-skill.md) (Tau) (Int), [Speak Language](../skills/speak-language-skill.md) (Tau) (Int)
 
 **Talents:** [Exotic Weapon Training](../talents/exotic-weapon-training.md) (Pulse Carbine, Pulse Rifle), [Heightened Senses](../talents/heightened-senses.md) (Smell)
 

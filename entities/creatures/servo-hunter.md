@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 2
 
-**Skills:** Awareness (Per) +20, Tracking (Int) +10, Dodge (Ag) +10, Silent Move (Ag) +10
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +20, [Tracking](../skills/tracking-skill.md) (Int) +10, [Dodge](../skills/dodge-skill.md) (Ag) +10, [Silent Move](../skills/silent-move-skill.md) (Ag) +10
 
 **Talents:** [Fearless](../talents/fearless.md)
 

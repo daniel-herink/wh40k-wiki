@@ -38,7 +38,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Wounds:** 12
 
-**Skills:** Awareness +10 (Per), Tracking +10 (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) +10 (Per), [Tracking](../skills/tracking-skill.md) +10 (Int)
 
 **Talents:** [Furious Assault](../talents/furious-assault.md)
 
@@ -80,7 +80,7 @@ _Source: DH1 Creatures Anathema, p. 102_
 
 **Total TB:** 4
 
-**Skills:** Awareness +10 (Per), Tracking +10 (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) +10 (Per), [Tracking](../skills/tracking-skill.md) +10 (Int)
 
 **Talents:** [Furious Assault](../talents/furious-assault.md)
 
@@ -112,7 +112,7 @@ _Source: RT The Koronus Bestiary, p. 83_
 
 **Wounds:** 12
 
-**Skills:** Awareness (Per) +10, Tracking (Int) +20
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +10, [Tracking](../skills/tracking-skill.md) (Int) +20
 
 **Talents:** [Furious Assault](../talents/furious-assault.md)
 

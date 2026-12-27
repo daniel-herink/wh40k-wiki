@@ -3,7 +3,7 @@ title: "Deferred Executions (DH1)"
 slug: deferred-executions-dh1
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh1]
 tags: [cell-directive, line-dh1]
 sources:
@@ -28,10 +28,10 @@ Nothing To Lose: Acolytes in this cell may spend a Fate Point to ignore the resu
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Common Lore (Adeptus Arbites) | 100 | Skill | — |
-| Scrutiny | 100 | Skill | — |
-| Search | 100 | Skill | — |
-| Shadowing | 200 | Skill | — |
-| Silent Move | 200 | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) (Adeptus Arbites) | 100 | Skill | — |
+| [Scrutiny](../skills/scrutiny-skill.md) | 100 | Skill | — |
+| [Search](../skills/search-skill.md) | 100 | Skill | — |
+| [Shadowing](../skills/shadowing-skill.md) | 200 | Skill | — |
+| [Silent Move](../skills/silent-move-skill.md) | 200 | Skill | — |
 
 _Source: DH1 Book of Judgement, p. 58_

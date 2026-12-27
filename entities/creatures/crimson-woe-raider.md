@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 12
 
-**Skills:** Concealment (Ag), Silent Move (Ag), Common Lore (Dark Eldar) (Int) +10, Speak Language (Dark Eldar) (Int)
+**Skills:** [Concealment](../skills/concealment-skill.md) (Ag), [Silent Move](../skills/silent-move-skill.md) (Ag), [Common Lore](../skills/common-lore-skill.md) (Dark Eldar) (Int) +10, [Speak Language](../skills/speak-language-skill.md) (Dark Eldar) (Int)
 
 **Talents:** [Basic Weapon Training](../talents/basic-weapon-training.md) (Las, SP, Exotic), [Melee Weapon Training](../talents/melee-weapon-training.md) (Primitive), [Pistol Training](../talents/pistol-training.md) (Las, SP, Exotic), [Unnatural Agility](../traits/unnatural-characteristic.md) (×2)
 

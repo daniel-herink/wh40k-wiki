@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 3
 
-**Skills:** Awareness (Per) +10, Climb (S) +20, Concealment (Ag) +20, Silent Move (Ag) +10, Swim (S)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +10, [Climb](../skills/climb-skill.md) (S) +20, [Concealment](../skills/concealment-skill.md) (Ag) +20, [Silent Move](../skills/silent-move-skill.md) (Ag) +10, [Swim](../skills/swim-skill.md) (S)
 
 **Talents:** None
 

@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 3
 
-**Skills:** Awareness (Per), Common Lore (Administratum, Imperium) (Int)+10, Literacy (Int) +10, Scholastic Lore (Bureaucracy) (Int), Speak Language (Low Gothic, High Gothic) (Int), Trade (Remembrancer) (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Common Lore](../skills/common-lore-skill.md) (Administratum, Imperium) (Int)+10, [Literacy](../skills/literacy-skill.md) (Int) +10, [Scholastic Lore](../skills/scholastic-lore-skill.md) (Bureaucracy) (Int), [Speak Language](../skills/speak-language-skill.md) (Low Gothic, High Gothic) (Int), [Trade](../skills/trade-skill.md) (Remembrancer) (Int)
 
 **Talents:** [Light Sleeper](../talents/light-sleeper.md), [Peer](../talents/peer.md) (Administratum), [Pistol Weapon Training](../talents/pistol-weapon-training.md) (SP), Satrap, [Total Recall](../talents/total-recall.md)
 

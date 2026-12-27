@@ -26,7 +26,7 @@ sources:
 
 **Fate Points:** 3
 
-**Skills:** Awareness (Per), Ciphers (Occult) (Int), Common Lore (Imperium, Koronus Expanse) (Int), Command (Fel), Contortionist (Ag) +20, Deceive (Fel), Dodge (Ag) +20, Forbidden Lore (Cults, Daemonology, Heresy, Psykers, The Warp, Chaos) (Int), Intimidate (S) +20, Invocation (WP) +20, Psyniscience (Per), Scholastic Lore (Occult) (Int), Secret Tongue (Chaos Reavers) (Int), Speak Language (Low Gothic, High Gothic) (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Ciphers](../skills/ciphers-skill.md) (Occult) (Int), [Common Lore](../skills/common-lore-skill.md) (Imperium, Koronus Expanse) (Int), [Command](../skills/command-skill.md) (Fel), [Contortionist](../skills/contortionist-skill.md) (Ag) +20, [Deceive](../skills/deceive-skill.md) (Fel), [Dodge](../skills/dodge-skill.md) (Ag) +20, [Forbidden Lore](../skills/forbidden-lore-skill.md) (Cults, Daemonology, Heresy, Psykers, The Warp, Chaos) (Int), [Intimidate](../skills/intimidate-skill.md) (S) +20, [Invocation](../skills/invocation-skill.md) (WP) +20, [Psyniscience](../skills/psyniscience-skill.md) (Per), [Scholastic Lore](../skills/scholastic-lore-skill.md) (Occult) (Int), [Secret Tongue](../skills/secret-tongue-skill.md) (Chaos Reavers) (Int), [Speak Language](../skills/speak-language-skill.md) (Low Gothic, High Gothic) (Int)
 
 **Mutations and Malignancies:** Fanged, Feels no Pain, Hellspawn, Multiple Arms, Venomous, Witch Mark (Brand in the shape of the sigil of Slaanesh), Worm.
 

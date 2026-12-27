@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 9
 
-**Skills:** Awareness (Per), Dodge (Ag), Parry (WS), Stealth (Ag)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Dodge](../skills/dodge-skill.md) (Ag), [Parry](../skills/parry-skill.md) (WS), [Stealth](../skills/stealth-skill.md) (Ag)
 
 **Talents:** [Cold Hearted](../talents/cold-hearted.md), [Disarm](../talents/disarm.md), [Swift Attack](../talents/swift-attack.md), [True Grit](../talents/true-grit.md), [Unarmed Warrior](../talents/unarmed-warrior.md)
 

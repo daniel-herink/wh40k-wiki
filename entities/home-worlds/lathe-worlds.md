@@ -3,7 +3,7 @@ title: "Lathe Worlds"
 slug: lathe-worlds
 type: home-world
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [ow]
 tags: [home-world, line-ow]
 sources:
@@ -26,7 +26,7 @@ See also: [Forge World](forge-world.md).
 
 **Characteristic Modifiers:** +3 to Intelligence and +3 to either Perception or Ballistic Skill
 
-**Starting Skills:** All Lathe Worlds characters start with Common Lore (Adeptus Mechanicus), Common Lore (Tech), Linguistics (Low Gothic), Linguistics (Techna-Lingua), and Logic, and are Trained in Tech-Use.
+**Starting Skills:** All Lathe Worlds characters start with [Common Lore](../skills/common-lore-skill.md) (Adeptus Mechanicus), [Common Lore](../skills/common-lore-skill.md) (Tech), [Linguistics](../skills/linguistics-skill.md) (Low Gothic), [Linguistics](../skills/linguistics-skill.md) (Techna-Lingua), and [Logic](../skills/logic-skill.md), and are Trained in [Tech-Use](../skills/tech-use-skill.md).
 
 **Wounds:** Lathe Worlds characters generate their starting Wounds normally.
 

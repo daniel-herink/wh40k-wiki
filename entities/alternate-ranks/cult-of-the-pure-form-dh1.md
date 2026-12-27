@@ -3,7 +3,7 @@ title: "Cult of the Pure Form (DH1)"
 slug: cult-of-the-pure-form-dh1
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh1]
 tags: [alternate-rank, line-dh1]
 sources:
@@ -38,25 +38,25 @@ Talents and traits introduced here: [Reformed Skin](../talents/reformed-skin.md)
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Blather | 100 | Skill | — |
-| Charm | 100 | Skill | — |
-| Ciphers (Cult of the Pure Form) | 100 | Skill | — |
-| Common Lore (Ecclesiarchy) | 100 | Skill | — |
-| Common Lore (Imperial Creed) | 100 | Skill | — |
+| [Blather](../skills/blather-skill.md) | 100 | Skill | — |
+| [Charm](../skills/charm-skill.md) | 100 | Skill | — |
+| [Ciphers](../skills/ciphers-skill.md) (Cult of the Pure Form) | 100 | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) (Ecclesiarchy) | 100 | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) (Imperial Creed) | 100 | Skill | — |
 | [Basic Weapon Training (Primitive)](../talents/basic-weapon-training.md) | 100 | Talent | — |
 | [Flagellant](../talents/flagellant.md) | 100 | Talent | — |
 | [Hatred (Adeptus Mechanicus)](../talents/hatred.md) | 100 | Talent | — |
 | [Peer (Ecclesiarchy)](../talents/peer.md) | 100 | Talent | Fellowship 30 |
 | [Pistol Training (Primitive)](../talents/pistol-training.md) | 100 | Talent | — |
-| Command | 200 | Skill | — |
-| Common Lore (Machine Cult) | 200 | Skill | — |
-| Deceive | 200 | Skill | — |
-| Intimidate | 200 | Skill | — |
+| [Command](../skills/command-skill.md) | 200 | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) (Machine Cult) | 200 | Skill | — |
+| [Deceive](../skills/deceive-skill.md) | 200 | Skill | — |
+| [Intimidate](../skills/intimidate-skill.md) | 200 | Skill | — |
 | [Basic Weapon Training (Melta)](../talents/basic-weapon-training.md) | 200 | Talent | — |
 | [Air of Authority](../talents/air-of-authority.md) | 200 | Talent | Fellowship 30 |
 | [Iron Discipline](../talents/iron-discipline.md) | 200 | Talent | Willpower 30, Command |
 | [Pistol Training (Melta)](../talents/pistol-training.md) | 200 | Talent | — |
-| Medicae | 300 | Skill | — |
+| [Medicae](../skills/medicae-skill.md) | 300 | Skill | — |
 | [Litany of Hate](../talents/litany-of-hate.md) | 300 | Talent | Hatred |
 | [Peer (Inquisition)](../talents/peer.md) | 300 | Talent | Fellowship 30 |
 

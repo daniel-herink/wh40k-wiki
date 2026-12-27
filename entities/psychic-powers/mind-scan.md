@@ -3,7 +3,7 @@ title: "Mind Scan"
 slug: mind-scan
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh1, rt, dw, dh2]
 tags: [psychic-power, telepathy, astropath-powers, line-dh1, line-rt, line-dw, line-dh2]
 sources:
@@ -60,7 +60,7 @@ _Source: DH1 Core Rulebook, p. 180_
 The psyker extends his mind to contact and identify other sentient minds within range. This technique does not require line of sight, enabling the psyker to garner impressions and information about the consciousnesses within range. The information the psyker receives from this technique is based on the degrees of success from the Focus Power Test:
 
 - **One Success:** The psyker gains a crude impression of the number of conscious minds in his range and his general position in relation to them.
-- **Two Successes:** The psyker knows the number, general location and relative ‘strength’ of conscious minds within the area of effect, and may determine if those minds are themselves psykers with a successful Challenging (+0) Psyniscience Test.
+- **Two Successes:** The psyker knows the number, general location and relative ‘strength’ of conscious minds within the area of effect, and may determine if those minds are themselves psykers with a successful Challenging (+0) [Psyniscience](../skills/psyniscience-skill.md) Test.
 - **Three Successes:** As per two successes, plus the psyker may attempt to initiate telepathic communication with any of the minds he has sensed in the area.
 - **Four or More Successes:** As per three successes, plus the psyker may attempt to carry out a Mind Probe on one of the minds he has sensed in the area.
 

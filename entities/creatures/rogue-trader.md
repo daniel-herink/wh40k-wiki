@@ -33,7 +33,7 @@ sources:
 | Armour | — | 5 | 5 | 5 | 5 | 5 |
 | Total defence | 3 | 8 | 8 | 8 | 8 | 8 |
 
-**Skills:** Charm (Fel) +30, Commerce (Int) +20, Command (Fel) +20, Forbidden Lore (Rogue Traders) (Int) +20, Deceive (Fel) +20, Dodge (Ag) +20, Parry (WS) +20
+**Skills:** [Charm](../skills/charm-skill.md) (Fel) +30, [Commerce](../skills/commerce-skill.md) (Int) +20, [Command](../skills/command-skill.md) (Fel) +20, [Forbidden Lore](../skills/forbidden-lore-skill.md) (Rogue Traders) (Int) +20, [Deceive](../skills/deceive-skill.md) (Fel) +20, [Dodge](../skills/dodge-skill.md) (Ag) +20, [Parry](../skills/parry-skill.md) (WS) +20
 
 **Talents:** [Blade Master](../talents/blademaster.md), [Combat Master](../talents/combat-master.md), [Halo of Command](../talents/halo-of-command.md), [Quick Draw](../talents/quick-draw.md), [Peer](../talents/peer.md) (Rogue Traders), [Two-Weapon Wielder](../talents/two-weapon-wielder.md) (Melee, Ranged)
 

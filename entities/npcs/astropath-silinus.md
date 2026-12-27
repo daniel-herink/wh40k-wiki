@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 10
 
-**Skills:** Common Lore (Imperium) (Int), Forbidden Lore (the Warp) (Int) +10, Psyniscience (Per) +20, Speak Language (High Gothic, Low Gothic +10), Secret Tongue (Acolyte)
+**Skills:** [Common Lore](../skills/common-lore-skill.md) (Imperium) (Int), [Forbidden Lore](../skills/forbidden-lore-skill.md) (the Warp) (Int) +10, [Psyniscience](../skills/psyniscience-skill.md) (Per) +20, [Speak Language](../skills/speak-language-skill.md) (High Gothic, Low Gothic +10), [Secret Tongue](../skills/secret-tongue-skill.md) (Acolyte)
 
 **Talents:** [Meditation](../talents/meditation.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Primitive), [Power Well](../talents/power-well.md), [Psy Rating](../talents/psy-rating.md) 3
 

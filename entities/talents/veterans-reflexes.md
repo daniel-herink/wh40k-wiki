@@ -3,7 +3,7 @@ title: "Veteran's Reflexes"
 slug: veterans-reflexes
 type: talent
 created: 2026-12-22
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [rt]
 tags: [talent, line-rt]
 sources:
@@ -22,6 +22,6 @@ sources:
 
 The greatest Tau battlesuit pilots can use their battlesuits in ways few others can even imagine. Their control of the suit’s motive systems is so precise and their reflexes so sharp that while piloting the massive armour they can actually transcend the limitations of their flesh-and-blood bodies, reacting to the whirling chaos of battle with a grace that they could never achieve outside their battlesuit.
 
-This Explorer may use his Pilot (Personal) Skill in place of his Acrobatics, Dodge, and Parry Skills for any Test he is called upon to make while piloting a battlesuit.
+This Explorer may use his [Pilot](../skills/pilot-skill.md) (Personal) Skill in place of his [Acrobatics](../skills/acrobatics-skill.md), [Dodge](../skills/dodge-skill.md), and [Parry](../skills/parry-skill.md) Skills for any Test he is called upon to make while piloting a battlesuit.
 
 _Source: RT Tau Character Guide, p. 26_

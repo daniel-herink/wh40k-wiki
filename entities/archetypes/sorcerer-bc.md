@@ -3,7 +3,7 @@ title: "Sorcerer (BC)"
 slug: sorcerer-bc
 type: bc-archetype
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [bc]
 tags: [archetype, line-bc]
 sources:
@@ -20,7 +20,7 @@ Black Crusade [archetype](archetypes.md).
 
 **Race:** Chaos Space Marine ([starting abilities](archetypes.md#chaos-space-marine-starting-abilities))
 
-**Starting Skills:** Psyniscience, Scholastic Lore (Occult), Deception or Scrutiny, Forbidden Lore (Daemons) or Forbidden Lore (Psykers)
+**Starting Skills:** [Psyniscience](../skills/psyniscience-skill.md), [Scholastic Lore](../skills/scholastic-lore-skill.md) (Occult), Deception or [Scrutiny](../skills/scrutiny-skill.md), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Daemons) or [Forbidden Lore](../skills/forbidden-lore-skill.md) (Psykers)
 
 **Starting Talents:** [Psy Rating](../talents/psy-rating.md) (x2), Up to 500 xp worth of Psychic Powers chosen from the Unaligned, Divination, Telepathy, or Telekinesis Disciplines (see Chapter VI: The Powers of the Warp), [Meditation](../talents/meditation.md) or [Mimic](../talents/mimic.md) _(changed by the errata, see below)_
 

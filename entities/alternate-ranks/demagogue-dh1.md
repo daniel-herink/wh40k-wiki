@@ -3,7 +3,7 @@ title: "Demagogue (DH1)"
 slug: demagogue-dh1
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh1]
 tags: [alternate-rank, line-dh1]
 sources:
@@ -37,16 +37,16 @@ Talents and traits introduced here: [Inspire Wrath](../talents/inspire-wrath.md)
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Charm | 100 | Skill | — |
-| Charm +10 | 100 | Skill | Charm |
-| Command | 100 | Skill | — |
-| Command +10 | 200 | Skill | Command |
-| Command +20 | 300 | Skill | Command +10 |
-| Deceive | 100 | Skill | — |
-| Deceive +10 | 100 | Skill | Deceive |
-| Deceive +20 | 200 | Skill | Deceive +10 |
-| Disguise | 100 | Skill | — |
-| Disguise +10 | 200 | Skill | Disguise |
+| [Charm](../skills/charm-skill.md) | 100 | Skill | — |
+| [Charm](../skills/charm-skill.md) +10 | 100 | Skill | Charm |
+| [Command](../skills/command-skill.md) | 100 | Skill | — |
+| [Command](../skills/command-skill.md) +10 | 200 | Skill | Command |
+| [Command](../skills/command-skill.md) +20 | 300 | Skill | Command +10 |
+| [Deceive](../skills/deceive-skill.md) | 100 | Skill | — |
+| [Deceive](../skills/deceive-skill.md) +10 | 100 | Skill | Deceive |
+| [Deceive](../skills/deceive-skill.md) +20 | 200 | Skill | Deceive +10 |
+| [Disguise](../skills/disguise-skill.md) | 100 | Skill | — |
+| [Disguise](../skills/disguise-skill.md) +10 | 200 | Skill | Disguise |
 | [Unremarkable](../talents/unremarkable.md) | 100 | Talent | — |
 | [Air of Authority](../talents/air-of-authority.md) | 200 | Talent | Fel 30 |
 | [Master Orator](../talents/master-orator.md) | 200 | Talent | Fel 30 |

@@ -3,7 +3,7 @@ title: "Cryptos Possession"
 slug: cryptos-possession
 type: trait
 created: 2026-12-22
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dh1]
 tags: [trait, creature-trait, line-dh1]
 sources:
@@ -34,7 +34,7 @@ The Cryptos takes complete control, binding itself to its victim’s mind and ne
 - Exchange the possessing entity’s Intelligence, Perception, and Willpower scores for those of the victims.
 - The Crytpos’s Psy Rating and powers also replace any that the victim possesses.
 - Add the Skills and Talents of the Cryptos to that of the possessed victim.
-- The Cryptos also has complete access to the victim’s memories and knowledge, able to flawlessly pass as the person. It gains a +20 to any Deceive Test to imitate its victim with prior acquaintances, etc. Behind this pretence lurks a cold and uncaring alien intelligence, and the “real” mind and soul within is crushed into an utterly oblivious state.
+- The Cryptos also has complete access to the victim’s memories and knowledge, able to flawlessly pass as the person. It gains a +20 to any [Deceive](../skills/deceive-skill.md) Test to imitate its victim with prior acquaintances, etc. Behind this pretence lurks a cold and uncaring alien intelligence, and the “real” mind and soul within is crushed into an utterly oblivious state.
 
 **Casting Off a Body**
 

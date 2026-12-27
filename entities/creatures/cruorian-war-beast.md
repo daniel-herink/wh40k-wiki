@@ -25,7 +25,7 @@ sources:
 
 **Wounds:** 20
 
-**Skills:** Awareness (Int), Climb (Ag)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Int), [Climb](../skills/climb-skill.md) (Ag)
 
 **Talents:** [Berserk Charge](../talents/berserk-charge.md), [Fearless](../talents/fearless.md), [Furious Assault](../talents/furious-assault.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Primitive), [Sprint](../talents/sprint.md)
 

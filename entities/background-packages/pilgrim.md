@@ -3,7 +3,7 @@ title: "Pilgrim"
 slug: pilgrim
 type: background-package
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dh1]
 tags: [background-package, line-dh1]
 sources:
@@ -22,7 +22,7 @@ Dark Heresy [background package](background-packages.md), chosen at character cr
 
 ## Effects
 
-**Skills:** You begin play with the Common Lore (Ecclesiarchy) (Int) and Survival (Int) skill.
+**Skills:** You begin play with the [Common Lore](../skills/common-lore-skill.md) (Ecclesiarchy) (Int) and [Survival](../skills/survival-skill.md) (Int) skill.
 
 **Seasoned Traveller:** You gain the [Hardy](../talents/hardy.md) Talent.
 

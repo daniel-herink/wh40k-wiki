@@ -44,7 +44,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Wounds:** 48
 
-**Skills:** Awareness (Per), Climb (S), Swim (S) +10
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Climb](../skills/climb-skill.md) (S), [Swim](../skills/swim-skill.md) (S) +10
 
 **Talents:** [Fearless](../talents/fearless.md), [Swift Attack](../talents/swift-attack.md)
 
@@ -99,7 +99,7 @@ _Source: DW Core Rulebook, p. 371–372, 393_
 
 **Wounds:** 38
 
-**Skills:** Awareness (Per), Dodge (Ag)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Dodge](../skills/dodge-skill.md) (Ag)
 
 **Traits:** [Unnatural Strength](../traits/unnatural-characteristic.md) (×2), [Unnatural Toughness](../traits/unnatural-characteristic.md) (×2)
 
@@ -143,7 +143,7 @@ _Source: DW Oblivion's Edge, p. 6–7_
 
 **Total TB:** 18
 
-**Skills:** Athletics (S) +10, Awareness (Per)
+**Skills:** [Athletics](../skills/athletics-skill.md) (S) +10, [Awareness](../skills/awareness-skill.md) (Per)
 
 **Talents:** [Fearless](../talents/fearless.md), [Swift Attack](../talents/swift-attack.md)
 
@@ -189,7 +189,7 @@ _Source: BC Binding Contacts, p. 18–19_
 
 **Total TB:** 18
 
-**Skills:** Athletics (S) +10, Awareness (Per)
+**Skills:** [Athletics](../skills/athletics-skill.md) (S) +10, [Awareness](../skills/awareness-skill.md) (Per)
 
 **Talents:** [Fearless](../talents/fearless.md), [Swift Attack](../talents/swift-attack.md)
 

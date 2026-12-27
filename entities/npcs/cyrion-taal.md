@@ -33,7 +33,7 @@ sources:
 
 **Infamy Points:** 2
 
-**Skills:** Awareness (Per), Common Lore (Screaming Vortex, Tech) (Int), Deception (Fel), Dodge (Ag), Forbidden Lore (Psykers) (Int), Linguistics (Low Gothic), Psyniscience (Per) +10
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Common Lore](../skills/common-lore-skill.md) (Screaming Vortex, Tech) (Int), Deception (Fel), [Dodge](../skills/dodge-skill.md) (Ag), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Psykers) (Int), [Linguistics](../skills/linguistics-skill.md) (Low Gothic), [Psyniscience](../skills/psyniscience-skill.md) (Per) +10
 
 **Talents:** [Child of the Warp](../talents/child-of-the-warp.md) (Haunting Breeze), [Jaded](../talents/jaded.md), [Psy Rating](../talents/psy-rating.md) (4), [Weapon Training](../talents/weapon-training.md) (Primary, SP), [Warp Lock](../talents/warp-lock.md)
 

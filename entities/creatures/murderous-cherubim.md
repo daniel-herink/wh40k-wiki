@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 5
 
-**Skills:** Awareness (Per) +10, Concealment (Ag) +10, Silent Move (Ag) +10,
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +10, [Concealment](../skills/concealment-skill.md) (Ag) +10, [Silent Move](../skills/silent-move-skill.md) (Ag) +10,
 
 **Talents:** [Weapon Training](../talents/weapon-training.md) (Primitive), [Talented](../talents/talented.md) (Concealment)
 

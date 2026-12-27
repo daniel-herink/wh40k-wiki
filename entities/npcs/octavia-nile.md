@@ -25,7 +25,7 @@ sources:
 
 **Wounds:** 13
 
-**Skills:** Awareness (Per), Barter (Fel) +10, Charm (Fel) +10, Chem-Use (Int), Ciphers (Logician) (Int) +10, Command (Fel), Common Lore (Imperium, Tech) (Int), Deceive (Fel) +10, Evaluate (Int) +10, Forbidden Lore (Archeaotech, Heresy, Xenos) (Int) +10, Literacy (Int), Logic (Int) +10, Scrutiny (Per) +10, Speak Language (High Gothic, Low Gothic) (Int), Tech-Use (Int), Trade (Merchant) (Int) +10
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Barter](../skills/barter-skill.md) (Fel) +10, [Charm](../skills/charm-skill.md) (Fel) +10, [Chem-Use](../skills/chem-use-skill.md) (Int), [Ciphers](../skills/ciphers-skill.md) (Logician) (Int) +10, [Command](../skills/command-skill.md) (Fel), [Common Lore](../skills/common-lore-skill.md) (Imperium, Tech) (Int), [Deceive](../skills/deceive-skill.md) (Fel) +10, [Evaluate](../skills/evaluate-skill.md) (Int) +10, [Forbidden Lore](../skills/forbidden-lore-skill.md) (Archeaotech, Heresy, Xenos) (Int) +10, [Literacy](../skills/literacy-skill.md) (Int), [Logic](../skills/logic-skill.md) (Int) +10, [Scrutiny](../skills/scrutiny-skill.md) (Per) +10, [Speak Language](../skills/speak-language-skill.md) (High Gothic, Low Gothic) (Int), [Tech-Use](../skills/tech-use-skill.md) (Int), [Trade](../skills/trade-skill.md) (Merchant) (Int) +10
 
 **Talents:** [Jaded](../talents/jaded.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Primitive), [Pistol Training](../talents/pistol-training.md) (Las, SP), [Touched by the Fates](../talents/touched-by-the-fates.md) (2 Fate Points)
 

@@ -33,7 +33,7 @@ sources:
 | Armour | — | 4 | 4 | 4 | 4 | 4 |
 | Total defence | 3 | 7 | 7 | 7 | 7 | 7 |
 
-**Skills:** Charm (Fel) +10, Command (Fel) +10, Commerce (Int), Common Lore (Underworld) (Int) +20, Deceive (Fel) +20, Intimidate (S) +10, Scrutiny (Per) +20, Sleight of Hand (Ag)
+**Skills:** [Charm](../skills/charm-skill.md) (Fel) +10, [Command](../skills/command-skill.md) (Fel) +10, [Commerce](../skills/commerce-skill.md) (Int), [Common Lore](../skills/common-lore-skill.md) (Underworld) (Int) +20, [Deceive](../skills/deceive-skill.md) (Fel) +20, [Intimidate](../skills/intimidate-skill.md) (S) +10, [Scrutiny](../skills/scrutiny-skill.md) (Per) +20, [Sleight of Hand](../skills/sleight-of-hand-skill.md) (Ag)
 
 **Talents:** [Halo of Command](../talents/halo-of-command.md), [Peer](../talents/peer.md) (Criminal Cartels), [Precision Killer](../talents/precision-killer.md) (Ballistic Skill), [Resistance](../talents/resistance.md) (Psychic Powers), [Strong Minded](../talents/strong-minded.md)
 
@@ -46,7 +46,7 @@ sources:
 
 ### Special rules
 
-**Battlefield Coordination:** Once per round, as a Half Action, the character may make an Ordinary (+10) Command test to coordinate the efforts of his allies around him. If the he succeeds, a number of allies up to his Intelligence bonus in line of sight and earshot of the character can immediately make an out-of-turn Half Move action.
+**Battlefield Coordination:** Once per round, as a Half Action, the character may make an Ordinary (+10) [Command](../skills/command-skill.md) test to coordinate the efforts of his allies around him. If the he succeeds, a number of allies up to his Intelligence bonus in line of sight and earshot of the character can immediately make an out-of-turn Half Move action.
 
 _Source: DH2 Core Rulebook, p. 387_
 

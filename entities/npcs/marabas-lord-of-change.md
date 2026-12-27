@@ -30,7 +30,7 @@ sources:
 
 **Mastered Skills:** Commerce Mastery, Common Lore Mastery, Cryptological Mastery, Charismatic Mastery, Forbidden Lore Mastery, Linguistic Mastery, Scholastic Mastery, Warp Lore Mastery.
 
-**Skills:** Awareness (Per), Deceive (Fel) +20, Dodge (Ag), Scrutiny (Per) +20, Search (Per)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Deceive](../skills/deceive-skill.md) (Fel) +20, [Dodge](../skills/dodge-skill.md) (Ag), [Scrutiny](../skills/scrutiny-skill.md) (Per) +20, [Search](../skills/search-skill.md) (Per)
 
 **Paragon Talents:** Conditioned Intellect.
 

@@ -44,7 +44,7 @@ sources:
 
 ### Special rules
 
-**Touched by the Gods:** The Sand-Lynx is well-known across the Wastes, and most Nomads give the vehicle a wide berth. The Acolytes gain a +20 modifier to all Charm, Deceive, and Intimidate tests involving Nomads when in the presence of the pilot or passengers of the Sand-Lynx. A single pintle-mounted boltgun on the roof.
+**Touched by the Gods:** The Sand-Lynx is well-known across the Wastes, and most Nomads give the vehicle a wide berth. The Acolytes gain a +20 modifier to all [Charm](../skills/charm-skill.md), [Deceive](../skills/deceive-skill.md), and [Intimidate](../skills/intimidate-skill.md) tests involving Nomads when in the presence of the pilot or passengers of the Sand-Lynx. A single pintle-mounted boltgun on the roof.
 
 ## Description
 

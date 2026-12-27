@@ -29,7 +29,7 @@ sources:
 
 **Total TB:** 4
 
-**Skills:** Awareness (Per), Climb (S), Concealment (Ag), Survival (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Climb](../skills/climb-skill.md) (S), [Concealment](../skills/concealment-skill.md) (Ag), [Survival](../skills/survival-skill.md) (Int)
 
 **Talents:** [Berserk Charge](../talents/berserk-charge.md), [Chem Geld](../talents/chem-geld.md), [Die Hard](../talents/die-hard.md), [Fearless](../talents/fearless.md), [Frenzy](../talents/frenzy.md), [Hatred](../talents/hatred.md) (All), [Hardy](../talents/hardy.md), [Heightened Senses](../talents/heightened-senses.md) (Hearing), [Iron Jaw](../talents/iron-jaw.md), [Leap Up](../talents/leap-up.md), [Rapid Reaction](../talents/rapid-reaction.md), [Resistance](../talents/resistance.md) (Psychic Techniques, Radiation), [Sprint](../talents/sprint.md), [Swift Attack](../talents/swift-attack.md)
 

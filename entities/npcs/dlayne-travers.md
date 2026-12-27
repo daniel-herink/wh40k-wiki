@@ -33,7 +33,7 @@ sources:
 | Armour | 2 | 3 | 3 | 3 | 3 | 3 |
 | Total defence | 5 | 6 | 6 | 6 | 6 | 6 |
 
-**Skills:** Athletics (S) +10, Deceive (Fel) +10, Operate (Surface) (Ag) +30, Stealth (Ag) +10, Tech Use (Int) +10
+**Skills:** [Athletics](../skills/athletics-skill.md) (S) +10, [Deceive](../skills/deceive-skill.md) (Fel) +10, [Operate](../skills/operate-skill.md) (Surface) (Ag) +30, [Stealth](../skills/stealth-skill.md) (Ag) +10, [Tech Use](../skills/tech-use-skill.md) (Int) +10
 
 **Talents:** [Independent Targeting](../talents/independent-targeting.md), [Quick Draw](../talents/quick-draw.md), [Rapid Reload](../talents/rapid-reload.md)
 

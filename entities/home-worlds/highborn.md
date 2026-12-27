@@ -3,7 +3,7 @@ title: "Highborn"
 slug: highborn
 type: home-world
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [ow, dh2]
 tags: [home-world, line-ow, line-dh2]
 sources:
@@ -29,7 +29,7 @@ See also: [Noble Born](noble-born.md).
 
 **Characteristic Modifiers:** +3 to any two of the following Characteristics—Fellowship, Intelligence, Weapon Skill.
 
-**Skills:** All highborn start with Common Lore (Administratum), Inquiry, and Linguistics (High Gothic).
+**Skills:** All highborn start with [Common Lore](../skills/common-lore-skill.md) (Administratum), [Inquiry](../skills/inquiry-skill.md), and [Linguistics](../skills/linguistics-skill.md) (High Gothic).
 
 **Starting Wounds:** Highborn characters begin play with –1 starting Wound.
 
@@ -37,11 +37,11 @@ See also: [Noble Born](noble-born.md).
 
 #### Fluency
 
-While Highborn characters have learned to speak Low Gothic, they have no reason to learn to read and write the language of the lowly masses. Because of this, Highborn characters do not start with the Linguistics (Low Gothic) Skill at creation, although they are still capable of engaging in any verbal communication in Low Gothic that does not require a Skill Test.
+While Highborn characters have learned to speak Low Gothic, they have no reason to learn to read and write the language of the lowly masses. Because of this, Highborn characters do not start with the [Linguistics](../skills/linguistics-skill.md) (Low Gothic) Skill at creation, although they are still capable of engaging in any verbal communication in Low Gothic that does not require a Skill Test.
 
 #### Duty and Honour
 
-The highborn hold themselves to standards of behaviour and etiquette, their upbringing distinguishing them from the low-born troopers that make up the common bulk of the Imperial Guard. Highborn characters suffer a –10 penalty on all Charm, Inquiry, and Deceive Tests made to interact with characters who are not highborn. However, they gain a +10 bonus on all those same Skill Tests when dealing with the nobility and other high authority in formal situations.
+The highborn hold themselves to standards of behaviour and etiquette, their upbringing distinguishing them from the low-born troopers that make up the common bulk of the Imperial Guard. Highborn characters suffer a –10 penalty on all [Charm](../skills/charm-skill.md), [Inquiry](../skills/inquiry-skill.md), and [Deceive](../skills/deceive-skill.md) Tests made to interact with characters who are not highborn. However, they gain a +10 bonus on all those same Skill Tests when dealing with the nobility and other high authority in formal situations.
 
 #### Abundant Resources
 

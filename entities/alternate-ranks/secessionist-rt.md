@@ -3,7 +3,7 @@ title: "Secessionist (RT)"
 slug: secessionist-rt
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [rt]
 tags: [alternate-rank, line-rt]
 sources:
@@ -47,21 +47,21 @@ Those who secede from the Imperium face only death, for their judgement can come
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Deceive | 100 | Skill | — |
-| Intimidate | 100 | Skill | — |
-| Charm | 200 | Skill | — |
-| Charm +10 | 200 | Skill | Charm |
-| Command | 200 | Skill | Command |
-| Commerce | 200 | Skill | — |
-| Commerce +10 | 200 | Skill | Commerce |
-| Forbidden Lore (Heresy) | 200 | Skill | — |
-| Scholastic Lore (Bureaucracy) | 200 | Skill | — |
-| Scholastic Lore (Imperial Creed) | 200 | Skill | — |
-| Scholastic Lore (Philosophy) | 200 | Skill | — |
-| Command +10 | 400 | Skill | Command |
-| Forbidden Lore (Heresy) +10 | 400 | Skill | Forbidden Lore (Heresy) |
-| Intimidate +10 | 400 | Skill | Intimidate |
-| Charm +20 | 500 | Skill | Charm +10 |
+| [Deceive](../skills/deceive-skill.md) | 100 | Skill | — |
+| [Intimidate](../skills/intimidate-skill.md) | 100 | Skill | — |
+| [Charm](../skills/charm-skill.md) | 200 | Skill | — |
+| [Charm](../skills/charm-skill.md) +10 | 200 | Skill | Charm |
+| [Command](../skills/command-skill.md) | 200 | Skill | Command |
+| [Commerce](../skills/commerce-skill.md) | 200 | Skill | — |
+| [Commerce](../skills/commerce-skill.md) +10 | 200 | Skill | Commerce |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Heresy) | 200 | Skill | — |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Bureaucracy) | 200 | Skill | — |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Imperial Creed) | 200 | Skill | — |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Philosophy) | 200 | Skill | — |
+| [Command](../skills/command-skill.md) +10 | 400 | Skill | Command |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Heresy) +10 | 400 | Skill | Forbidden Lore (Heresy) |
+| [Intimidate](../skills/intimidate-skill.md) +10 | 400 | Skill | Intimidate |
+| [Charm](../skills/charm-skill.md) +20 | 500 | Skill | Charm +10 |
 | [Hatred (Imperial Organisation) x3](../talents/hatred.md) | 200 | Talent | — |
 | [Peer (Seceded Worlds)](../talents/peer.md) | 200 | Talent | Fellowship 30 |
 | [Good Reputation (Seceded World)](../talents/good-reputation.md) | 500 | Talent | Fellowship 50, Peer |

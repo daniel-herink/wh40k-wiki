@@ -3,7 +3,7 @@ title: "Impostor"
 slug: impostor
 type: background-package
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dh1]
 tags: [background-package, line-dh1]
 sources:
@@ -21,7 +21,7 @@ Dark Heresy [background package](background-packages.md), chosen at character cr
 
 ## Effects
 
-**Skills:** The character is trained in Deceive and Disguise.
+**Skills:** The character is trained in [Deceive](../skills/deceive-skill.md) and [Disguise](../skills/disguise-skill.md).
 
 **Talents:** The character gains the following talents: [Talented](../talents/talented.md) (Deceive).
 

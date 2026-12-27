@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 3
 
-**Skills:** Athletics (S), Awareness (Per), Common Lore (Imperium, Imperial Navy, War) (Int), Dodge (Ag), Intimidate (S), Linguistics (Low Gothic, Imperial Codes) (Int), Parry (WS)
+**Skills:** [Athletics](../skills/athletics-skill.md) (S), [Awareness](../skills/awareness-skill.md) (Per), [Common Lore](../skills/common-lore-skill.md) (Imperium, Imperial Navy, War) (Int), [Dodge](../skills/dodge-skill.md) (Ag), [Intimidate](../skills/intimidate-skill.md) (S), [Linguistics](../skills/linguistics-skill.md) (Low Gothic, Imperial Codes) (Int), [Parry](../skills/parry-skill.md) (WS)
 
 **Talents:** [Disarm](../talents/disarm.md), [Double Team](../talents/double-team.md), [Nerves of Steel](../talents/nerves-of-steel.md), [Rapid Reload](../talents/rapid-reload.md), [Takedown](../talents/takedown.md)
 

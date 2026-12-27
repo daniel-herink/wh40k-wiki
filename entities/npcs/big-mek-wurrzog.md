@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 45
 
-**Skills:** Awareness, Command (Fel) +10, Demolitions (Int) +20, Intimidate (S) +20, Security (Int) +10, Tech-Use (Int) +20
+**Skills:** [Awareness](../skills/awareness-skill.md), [Command](../skills/command-skill.md) (Fel) +10, [Demolitions](../skills/demolition-skill.md) (Int) +20, [Intimidate](../skills/intimidate-skill.md) (S) +20, [Security](../skills/security-skill.md) (Int) +10, [Tech-Use](../skills/tech-use-skill.md) (Int) +20
 
 **Talents:** [Basic Weapon Training](../talents/basic-weapon-training.md) (Primitive, SP), [Bulging Biceps](../talents/bulging-biceps.md), [Crushing Blow](../talents/crushing-blow.md), Exotic Weapon Proficiency (Any Ork Weapon), [Furious Assault](../talents/furious-assault.md), [Hardy](../talents/hardy.md), [Iron Jaw](../talents/iron-jaw.md), [Lightning Attack](../talents/lightning-attack.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Chain, Primitive), [Pistol Weapon Training](../talents/pistol-weapon-training.md) (Primitive, SP), [Swift Attack](../talents/swift-attack.md), [Street Fighting](../talents/street-fighting.md), [True Grit](../talents/true-grit.md)
 

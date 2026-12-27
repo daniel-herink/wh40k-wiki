@@ -3,7 +3,7 @@ title: "Twitch"
 slug: twitch
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh1, rt]
 tags: [psychic-power, minor-psychic-powers, telepathy, line-dh1, line-rt]
 sources:
@@ -39,6 +39,6 @@ _Source: DH1 The Radical's Handbook, p. 151_
 
 ### Rogue Trader
 
-The user psychically distracts the target until the end of their next Turn, causing him to suffer a -5 x Psy Rating penalty to all Perception based Tests. Further, characters may attempt a Concealment Test to hide from the target (but not other observers) for the duration of this Technique’s effect, even while being observed by him and/or without proper concealment. Overbleed 10: Increase the Technique’s effective Psy Rating by 1, or increase its duration by 1 Turn.
+The user psychically distracts the target until the end of their next Turn, causing him to suffer a -5 x Psy Rating penalty to all Perception based Tests. Further, characters may attempt a [Concealment](../skills/concealment-skill.md) Test to hide from the target (but not other observers) for the duration of this Technique’s effect, even while being observed by him and/or without proper concealment. Overbleed 10: Increase the Technique’s effective Psy Rating by 1, or increase its duration by 1 Turn.
 
 _Source: RT Converted Dark Heresy Psychic Powers (fan), p. 3_

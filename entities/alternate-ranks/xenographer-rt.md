@@ -3,7 +3,7 @@ title: "Xenographer (RT)"
 slug: xenographer-rt
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [rt]
 tags: [alternate-rank, line-rt]
 sources:
@@ -31,7 +31,7 @@ For a Rogue Trader, a Xenographer is a valuable asset. Who better to advise an e
 
 **Alternate Rank:** 2 or higher (7,000 xp)
 
-**Other Requirements:** An Explorer must have had some direct contact with a xenos breed or prolonged exposure to their creations before selecting this Alternate Career. Additionally, the Explorer must possess both the Literacy and Tech-Use Skills.
+**Other Requirements:** An Explorer must have had some direct contact with a xenos breed or prolonged exposure to their creations before selecting this Alternate Career. Additionally, the Explorer must possess both the [Literacy](../skills/literacy-skill.md) and [Tech-Use](../skills/tech-use-skill.md) Skills.
 
 ## Peer (xenos)
 
@@ -55,24 +55,24 @@ Thankfully, there are Xenographers who are not motivated by outright fascination
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Forbidden Lore (Xenos) | 100 | Skill | — |
-| Scrutiny | 100 | Skill | — |
-| Survival | 100 | Skill | — |
-| Trade (Archeologist) | 100 | Skill | — |
-| Trade (Archeologist) +10 | 200 | Skill | Trade (Archeologist) |
-| Trade (Archeologist) +20 | 200 | Skill | Trade (Archeologist) +10 |
-| Evaluate | 200 | Skill | — |
-| Evaluate +10 | 200 | Skill | — |
-| Forbidden Lore (Xenos) +10 | 200 | Skill | Forbidden Lore (Xenos) |
-| Speak Language (Eldar) | 200 | Skill | — |
-| Speak Language (Kroot) | 200 | Skill | — |
-| Speak Language (Ork) | 200 | Skill | — |
-| Speak Language (Stryxis) | 200 | Skill | — |
-| Forbidden Lore (Xenos) +20 | 250 | Skill | Forbidden Lore (Xenos) +10 |
-| Speak Language (Eldar) +10 | 250 | Skill | Speak Language (Eldar) |
-| Speak Language (Kroot) +10 | 250 | Skill | Speak Language (Kroot) |
-| Speak Language (Ork) +10 | 250 | Skill | Speak Language (Ork) |
-| Speak Language (Stryxis) +10 | 250 | Skill | Speak Language (Stryxis) |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Xenos) | 100 | Skill | — |
+| [Scrutiny](../skills/scrutiny-skill.md) | 100 | Skill | — |
+| [Survival](../skills/survival-skill.md) | 100 | Skill | — |
+| [Trade](../skills/trade-skill.md) (Archeologist) | 100 | Skill | — |
+| [Trade](../skills/trade-skill.md) (Archeologist) +10 | 200 | Skill | Trade (Archeologist) |
+| [Trade](../skills/trade-skill.md) (Archeologist) +20 | 200 | Skill | Trade (Archeologist) +10 |
+| [Evaluate](../skills/evaluate-skill.md) | 200 | Skill | — |
+| [Evaluate](../skills/evaluate-skill.md) +10 | 200 | Skill | — |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Xenos) +10 | 200 | Skill | Forbidden Lore (Xenos) |
+| [Speak Language](../skills/speak-language-skill.md) (Eldar) | 200 | Skill | — |
+| [Speak Language](../skills/speak-language-skill.md) (Kroot) | 200 | Skill | — |
+| [Speak Language](../skills/speak-language-skill.md) (Ork) | 200 | Skill | — |
+| [Speak Language](../skills/speak-language-skill.md) (Stryxis) | 200 | Skill | — |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Xenos) +20 | 250 | Skill | Forbidden Lore (Xenos) +10 |
+| [Speak Language](../skills/speak-language-skill.md) (Eldar) +10 | 250 | Skill | Speak Language (Eldar) |
+| [Speak Language](../skills/speak-language-skill.md) (Kroot) +10 | 250 | Skill | Speak Language (Kroot) |
+| [Speak Language](../skills/speak-language-skill.md) (Ork) +10 | 250 | Skill | Speak Language (Ork) |
+| [Speak Language](../skills/speak-language-skill.md) (Stryxis) +10 | 250 | Skill | Speak Language (Stryxis) |
 | [Exotic Weapon Training (Choose One) (x4)](../talents/exotic-weapon-training.md) | 200 | Talent | — |
 | [Meditation](../talents/meditation.md) | 200 | Talent | — |
 | [Mimic](../talents/mimic.md) | 300 | Talent | — |

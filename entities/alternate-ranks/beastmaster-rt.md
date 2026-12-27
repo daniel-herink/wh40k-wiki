@@ -3,7 +3,7 @@ title: "Beastmaster (RT)"
 slug: beastmaster-rt
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [rt]
 tags: [alternate-rank, line-rt]
 sources:
@@ -45,23 +45,23 @@ The ROGUE TRADER Core Rulebook contains the Grapplehawk, an augmented, cyberneti
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Dodge | 100 | Skill | — |
-| Awareness | 100 | Skill | — |
-| Scholastic Lore (Beasts) | 100 | Skill | — |
-| Wrangling | 100 | Skill | — |
-| Awareness +10 | 200 | Skill | Awareness |
-| Scholastic Lore (Beasts) +10 | 200 | Skill | Scholastic Lore (Beasts) |
-| Tracking | 200 | Skill | — |
-| Wrangling +10 | 200 | Skill | Wrangling |
+| [Dodge](../skills/dodge-skill.md) | 100 | Skill | — |
+| [Awareness](../skills/awareness-skill.md) | 100 | Skill | — |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Beasts) | 100 | Skill | — |
+| [Wrangling](../skills/wrangling-skill.md) | 100 | Skill | — |
+| [Awareness](../skills/awareness-skill.md) +10 | 200 | Skill | Awareness |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Beasts) +10 | 200 | Skill | Scholastic Lore (Beasts) |
+| [Tracking](../skills/tracking-skill.md) | 200 | Skill | — |
+| [Wrangling](../skills/wrangling-skill.md) +10 | 200 | Skill | Wrangling |
 | [Catfall](../talents/catfall.md) | 300 | Talent | Ag 30 |
-| Forbidden Lore (Xenos) | 300 | Skill | — |
-| Medicae | 300 | Skill | — |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Xenos) | 300 | Skill | — |
+| [Medicae](../skills/medicae-skill.md) | 300 | Skill | — |
 | [Peer (Feral Worlders)](../talents/peer.md) | 300 | Talent | Fel 30 |
 | [Resistance (Any One)](../talents/resistance.md) | 300 | Talent | — |
-| Scholastic Lore (Beasts) +20 | 300 | Skill | Scholastic Lore (Beasts) + 10 |
-| Tracking +10 | 300 | Skill | Tracking |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Beasts) +20 | 300 | Skill | Scholastic Lore (Beasts) + 10 |
+| [Tracking](../skills/tracking-skill.md) +10 | 300 | Skill | Tracking |
 | [Takedown](../talents/takedown.md) | 300 | Talent | — |
-| Wrangling +20 | 300 | Skill | Wrangling +10 |
+| [Wrangling](../skills/wrangling-skill.md) +20 | 300 | Skill | Wrangling +10 |
 | [Lightning Reflexes](../talents/lightning-reflexes.md) | 400 | Talent | — |
 | [Polyglot](../talents/polyglot.md) | 400 | Talent | Int 40, Fel 30 |
 | [Talented (Wrangling)](../talents/talented.md) | 400 | Talent | — |

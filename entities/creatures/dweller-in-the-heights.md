@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 35
 
-**Skills:** Awareness (Per), Concealment (Ag) +10
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Concealment](../skills/concealment-skill.md) (Ag) +10
 
 **Talents:** [Swift Attack](../talents/swift-attack.md)
 
@@ -38,7 +38,7 @@ sources:
 
 ### Special rules
 
-**Part of the Landscape:** The Dwellers look just like any other rocks when still, making them almost impossible to detect. An unmoving Dweller gains a +50 bonus to Concealment Tests.
+**Part of the Landscape:** The Dwellers look just like any other rocks when still, making them almost impossible to detect. An unmoving Dweller gains a +50 bonus to [Concealment](../skills/concealment-skill.md) Tests.
 
 **Variable Size:** The profile presented here is for a ‘standard’ Dweller, measuring 3 metres in height, though they do appear in a variety of sizes—much like rocks. The GM can make a Dweller one size category larger or one size category smaller, adding +10 S, +10 T, and +5 Wounds to the larger creature, and subtracting the same amount from the smaller creature.
 

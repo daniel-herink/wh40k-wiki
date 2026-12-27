@@ -33,7 +33,7 @@ sources:
 | Armour | 3 | 4 | 4 | 4 | 4 | 4 |
 | Total defence | 7 | 8 | 8 | 8 | 8 | 8 |
 
-**Skills:** Awareness (Per) +10, Charm (Fel), Command (Fel) +20, Deceive (Fel) +20, Psyniscience (Per) +20, Stealth (Ag) +10
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +10, [Charm](../skills/charm-skill.md) (Fel), [Command](../skills/command-skill.md) (Fel) +20, [Deceive](../skills/deceive-skill.md) (Fel) +20, [Psyniscience](../skills/psyniscience-skill.md) (Per) +20, [Stealth](../skills/stealth-skill.md) (Ag) +10
 
 **Talents:** [Bastion of Iron Will](../talents/bastion-of-iron-will.md), [Resistance](../talents/resistance.md) (Psychic Powers), [Strong Minded](../talents/strong-minded.md), [Warp Sense](../talents/warp-sense.md)
 

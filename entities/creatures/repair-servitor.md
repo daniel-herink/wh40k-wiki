@@ -78,7 +78,7 @@ _Source: DH1 Core Rulebook, p. 342_
 
 **Armour:** none, total defence 8
 
-**Skills:** Tech-Use (Int)
+**Skills:** [Tech-Use](../skills/tech-use-skill.md) (Int)
 
 **Traits:** [Dark Sight](../traits/dark-sight.md), [Machine](../traits/machine.md) (3), [Mind Lock](../traits/mind-lock.md), [Unnatural Strength](../traits/unnatural-characteristic.md) (2), [Unnatural Toughness](../traits/unnatural-characteristic.md) (2)
 

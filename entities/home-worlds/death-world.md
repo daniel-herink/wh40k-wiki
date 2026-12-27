@@ -3,7 +3,7 @@ title: "Death World"
 slug: death-world
 type: home-world
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [rt, ow, dh2]
 tags: [home-world, line-rt, line-ow, line-dh2]
 sources:
@@ -32,7 +32,7 @@ Named worlds that change these rules: [Yanth](#yanth-dh2).
 
 **Characteristic Modifiers:** +5 Strength, +5 Toughness, –5 Willpower, –5 Fellowship
 
-**Starting Skills:** All death worlders are adept at resisting the dangers of a hostile environment. Death worlders gain the Survival Skill.
+**Starting Skills:** All death worlders are adept at resisting the dangers of a hostile environment. Death worlders gain the [Survival](../skills/survival-skill.md) Skill.
 
 **Starting Wounds:** Death world characters double their starting Toughness Bonus and add 1d5+2 to the result to determine their starting number of Wounds.
 
@@ -76,7 +76,7 @@ _Source: RT Core Rulebook, p. 18_
 
 **Characteristic Modifiers:** +3 to any two of the following Characteristics—Perception, Strength, Toughness.
 
-**Skills:** All death world characters are Trained in Survival.
+**Skills:** All death world characters are Trained in [Survival](../skills/survival-skill.md).
 
 **Starting Wounds:** Death world characters begin play with +2 starting Wounds.
 
@@ -84,7 +84,7 @@ _Source: RT Core Rulebook, p. 18_
 
 #### Fluency
 
-While death worlders have learned to speak Low Gothic, they do not have time in their violent lives to learn how to read or write the universal language of the Imperium. Because of this, death worlders do not start with the Linguistics (Low Gothic) Skill at creation, however they are still capable of engaging in any verbal communication in Low Gothic that does not require a Skill Test.
+While death worlders have learned to speak Low Gothic, they do not have time in their violent lives to learn how to read or write the universal language of the Imperium. Because of this, death worlders do not start with the [Linguistics](../skills/linguistics-skill.md) (Low Gothic) Skill at creation, however they are still capable of engaging in any verbal communication in Low Gothic that does not require a Skill Test.
 
 #### Hardened
 
@@ -168,6 +168,6 @@ Each uses the rules above for its game line, with the changes given here.
 
 #### Craftsmaster
 
-A native of this world is instructed from birth on how to turn his surroundings into sustenance, medicines, weapons, and shelter. A character from Yanth gains a +20 bonus to Crafting special uses of the Medicae and Survival skills, and halves the time needed for completion.
+A native of this world is instructed from birth on how to turn his surroundings into sustenance, medicines, weapons, and shelter. A character from Yanth gains a +20 bonus to Crafting special uses of the [Medicae](../skills/medicae-skill.md) and [Survival](../skills/survival-skill.md) skills, and halves the time needed for completion.
 
 _Source: DH2 Enemies Without, p. 100_

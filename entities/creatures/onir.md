@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 12
 
-**Skills:** Awareness (Per) +10
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +10
 
 **Talents:** [Berserk Charge](../talents/berserk-charge.md), [Frenzy](../talents/frenzy.md)
 

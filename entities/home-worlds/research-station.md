@@ -3,7 +3,7 @@ title: "Research Station"
 slug: research-station
 type: home-world
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dh2]
 tags: [home-world, line-dh2]
 sources:
@@ -40,7 +40,7 @@ Named worlds that change these rules: [Dark Echo](#dark-echo-dh2).
 
 #### Pursuit of Data
 
-Whenever a research station character reaches Rank 2 (Trained) in a Scholastic Lore skill, he also gains Rank 1 (Known) in one related or identical Forbidden Lore skill specialisation of his choice. The GM is the final arbiter of whether the two specialisations are related.
+Whenever a research station character reaches Rank 2 (Trained) in a [Scholastic Lore](../skills/scholastic-lore-skill.md) skill, he also gains Rank 1 (Known) in one related or identical [Forbidden Lore](../skills/forbidden-lore-skill.md) skill specialisation of his choice. The GM is the final arbiter of whether the two specialisations are related.
 
 ### Life and background
 
@@ -84,6 +84,6 @@ Each uses the rules above for its game line, with the changes given here.
 
 #### Dark Obsession
 
-To live and work on this station is to become consumed with gathering information, resulting in rigid mentalities inured to the actual reality of the subject. If faced with a Fear-causing subject or situation for which a character from Dark Echo possesses the associated specialisation in the Forbidden, Common, or Scholastic Lore skills, he gains a bonus equal to ten times his ranks in that skill.
+To live and work on this station is to become consumed with gathering information, resulting in rigid mentalities inured to the actual reality of the subject. If faced with a Fear-causing subject or situation for which a character from Dark Echo possesses the associated specialisation in the Forbidden, Common, or [Scholastic Lore](../skills/scholastic-lore-skill.md) skills, he gains a bonus equal to ten times his ranks in that skill.
 
 _Source: DH2 Enemies Without, p. 82_

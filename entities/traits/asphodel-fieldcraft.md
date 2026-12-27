@@ -3,7 +3,7 @@ title: "Asphodel Fieldcraft"
 slug: asphodel-fieldcraft
 type: trait
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-26
 lines: [bc]
 tags: [trait, creature-trait, line-bc]
 sources:
@@ -20,6 +20,6 @@ sources:
 
 ## Rules text
 
-These Kroot gain a +10 bonus to Stealth Tests, and may make them as a Free Action even when being observed. They also treat forests, jungles, and similar environments as open terrain.
+These Kroot gain a +10 bonus to [Stealth](../skills/stealth-skill.md) Tests, and may make them as a Free Action even when being observed. They also treat forests, jungles, and similar environments as open terrain.
 
 _Source: BC Tome of Blood, p. 79_

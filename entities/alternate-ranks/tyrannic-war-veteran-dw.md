@@ -3,7 +3,7 @@ title: "Tyrannic War Veteran (DW)"
 slug: tyrannic-war-veteran-dw
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dw]
 tags: [advanced-speciality, line-dw]
 sources:
@@ -35,14 +35,14 @@ Battle-Brother has purchased. This requires a Full-Round Action and costs a sing
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Acrobatics | 500 | Skill | – |
-| Awareness +10 | 300 | Skill | Awareness |
-| Chem-Use | 500 | Skill | – |
-| Command | 300 | Skill | – |
-| Dodge +10 | 600 | Skill | Dodge |
-| Forbidden Lore (Xenos) | 400 | Skill | – |
-| Forbidden Lore (Xenos) +10 | 600 | Skill | Forbidden Lore (Xenos) |
-| Medicae | 1,000 | Skill | – |
+| [Acrobatics](../skills/acrobatics-skill.md) | 500 | Skill | – |
+| [Awareness](../skills/awareness-skill.md) +10 | 300 | Skill | Awareness |
+| [Chem-Use](../skills/chem-use-skill.md) | 500 | Skill | – |
+| [Command](../skills/command-skill.md) | 300 | Skill | – |
+| [Dodge](../skills/dodge-skill.md) +10 | 600 | Skill | Dodge |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Xenos) | 400 | Skill | – |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Xenos) +10 | 600 | Skill | Forbidden Lore (Xenos) |
+| [Medicae](../skills/medicae-skill.md) | 1,000 | Skill | – |
 | [Fearless](../talents/fearless.md) | 1,000 | Talent | – |
 | [Hunter of Aliens](../talents/hunter-of-aliens.md) | 800 | Talent | – |
 | [Rapid Reaction](../talents/rapid-reaction.md) | 600 | Talent | Ag 40 |

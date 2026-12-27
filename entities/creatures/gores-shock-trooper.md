@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 10
 
-**Skills:** Dodge +10
+**Skills:** [Dodge](../skills/dodge-skill.md) +10
 
 **Talents:** [Frenzy](../talents/frenzy.md), [Swift Attack](../talents/swift-attack.md)
 

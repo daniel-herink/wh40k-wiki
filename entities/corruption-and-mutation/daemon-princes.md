@@ -86,7 +86,7 @@ Daemon Princes of Nurgle increase their Toughness by a further +10. In addition,
 
 Daemon Princes of Slaanesh increase their Fellowship by +10. In addition, they choose one of the following abilities:
 
-- **Beguiling Aura:** All mortals within 20 metres of the Daemon Prince who are not followers of Slaanesh suffer a –10 penalty to Willpower Tests. This is cumulative with the effects of Daemonic Presence. In addition, Dodge and Parry Tests against a Daemon Prince of Slaanesh’s attacks suffer a –10 penalty.
+- **Beguiling Aura:** All mortals within 20 metres of the Daemon Prince who are not followers of Slaanesh suffer a –10 penalty to Willpower Tests. This is cumulative with the effects of Daemonic Presence. In addition, [Dodge](../skills/dodge-skill.md) and [Parry](../skills/parry-skill.md) Tests against a Daemon Prince of Slaanesh’s attacks suffer a –10 penalty.
 - **Impossibly Persuasive:** The Daemon Prince may re-roll any failed Fellowship Test (he must accept the second result).
 
 #### Daemon Prince of Tzeentch
@@ -263,7 +263,7 @@ In addition, when Daemon Princes of Khorne wield a Hellforged Blade, the weapon 
 
 #### Tzeentch (DH2)
 
-Tzeentchian Daemon Princes are master schemers, possessed of an inhuman brilliance along with a store of knowledge only an immortal could gather. Daemon Princes of Tzeentch gain +15 Intelligence, +10 Perception, +10 Willpower, and all Common Lore, Scholastic Lore, and Forbidden Lore skills at Rank 2 (Trained). They also gain the new trait Blessing of Tzeentch (see page 111).
+Tzeentchian Daemon Princes are master schemers, possessed of an inhuman brilliance along with a store of knowledge only an immortal could gather. Daemon Princes of Tzeentch gain +15 Intelligence, +10 Perception, +10 Willpower, and all [Common Lore](../skills/common-lore-skill.md), [Scholastic Lore](../skills/scholastic-lore-skill.md), and [Forbidden Lore](../skills/forbidden-lore-skill.md) skills at Rank 2 (Trained). They also gain the new trait Blessing of Tzeentch (see page 111).
 
 In addition, Daemon Princes of Tzeentch are powerful sorcerers. These Daemon Princes gain the [Psyker](../traits/psyker.md) trait, a psy rating of 8, and up to ten psychic powers from any discipline. This includes minor psychic powers from page 59 of the Dark Heresy supplement Enemies Within.
 
@@ -275,7 +275,7 @@ In addition, Daemon Princes of Nurgle may either add the [Toxic](../qualities/to
 
 #### Slaanesh (DH2)
 
-Daemon Princes of Slaanesh gain a sinuous grace and compelling presence that make them difficult to pin down or oppose. The Daemon Princes serving the Dark Prince gain +20 Agility, +10 Fellowship, and the [Unnatural Agility](../traits/unnatural-characteristic.md) (2) trait, as well gaining the Charm and Deceive Skills at Rank 3 (Experienced). They also gain the new trait Soporific Musk (see page 121).
+Daemon Princes of Slaanesh gain a sinuous grace and compelling presence that make them difficult to pin down or oppose. The Daemon Princes serving the Dark Prince gain +20 Agility, +10 Fellowship, and the [Unnatural Agility](../traits/unnatural-characteristic.md) (2) trait, as well gaining the [Charm](../skills/charm-skill.md) and [Deceive](../skills/deceive-skill.md) Skills at Rank 3 (Experienced). They also gain the new trait Soporific Musk (see page 121).
 
 In addition, Daemon Princes of Slaanesh may gain the [Unnatural Weapon Skill](../traits/unnatural-characteristic.md) (2) Trait and add the [Shocking](../qualities/shocking-quality.md) and [Flexible](../qualities/flexible-quality.md) qualities to their melee attacks. Alternatively, these Daemon Princes may instead gain the [Psyker](../traits/psyker.md) trait with a psy rating of 6 and up to six psychic powers from the Malefic and Telepathy disciplines.
 

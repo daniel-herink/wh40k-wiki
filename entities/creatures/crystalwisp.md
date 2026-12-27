@@ -3,7 +3,7 @@ title: "Crystalwisp"
 slug: crystalwisp
 type: creature
 created: 2026-12-24
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [rt]
 tags: [creature, yuvath, line-rt]
 sources:
@@ -29,7 +29,7 @@ sources:
 
 **Total TB:** 6
 
-**Skills:** Awareness (Per), Dodge (Ag) +10
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Dodge](../skills/dodge-skill.md) (Ag) +10
 
 **Talents:** [Combat Sense](../talents/combat-sense.md), [Marksman](../talents/marksman.md)
 

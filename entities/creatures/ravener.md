@@ -37,7 +37,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Wounds:** 40
 
-**Skills:** Awareness (Per) +20, Climb (S) +20, Concealment (Ag), Silent Move (Ag), Swim (S) +10, Tracking (Int) +20
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +20, [Climb](../skills/climb-skill.md) (S) +20, [Concealment](../skills/concealment-skill.md) (Ag), [Silent Move](../skills/silent-move-skill.md) (Ag), [Swim](../skills/swim-skill.md) (S) +10, [Tracking](../skills/tracking-skill.md) (Int) +20
 
 **Talents:** [Fearless](../talents/fearless.md), [Heightened Sense](../talents/heightened-senses.md) (Hearing, Sight, Smell), [Sprint](../talents/sprint.md), [Swift Attack](../talents/swift-attack.md), [Lightning Attack](../talents/lightning-attack.md)
 
@@ -61,7 +61,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 #### Special rules
 
-**Extraordinary Senses:** Raveners can see in many spectrums of light and also sense changes in the air around them or slight tremors in the ground. Raveners may therefore make Awareness Tests to detect enemies even if they would not normally be able to do so due to intervening terrain or other conditions. In addition, Raveners’ senses are so good that they never suffer more than –30 to Perception Test regardless of modifiers.
+**Extraordinary Senses:** Raveners can see in many spectrums of light and also sense changes in the air around them or slight tremors in the ground. Raveners may therefore make [Awareness](../skills/awareness-skill.md) Tests to detect enemies even if they would not normally be able to do so due to intervening terrain or other conditions. In addition, Raveners’ senses are so good that they never suffer more than –30 to Perception Test regardless of modifiers.
 
 **Surprise Strike:** Raveners can appear from almost anywhere without warning, usually from under the feet of their prey, bursting up and taking entire squads by surprise. If a Ravener attacks by emerging from the ground or wall, it automatically gains Surprise (see page 235 in the Deathwatch Rulebook) over its enemies.
 
@@ -99,7 +99,7 @@ _Source: DW Mark of the Xenos, p. 47–48_
 
 **Armour:** Reinforced Chitin (All 6)
 
-**Skills:** Awareness (Per) +20, Climb (S) +10, Concealment (Ag) +10, Silent Move (Ag) +10, Swim (S), Tracking (Int) +20
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +20, [Climb](../skills/climb-skill.md) (S) +10, [Concealment](../skills/concealment-skill.md) (Ag) +10, [Silent Move](../skills/silent-move-skill.md) (Ag) +10, [Swim](../skills/swim-skill.md) (S), [Tracking](../skills/tracking-skill.md) (Int) +20
 
 **Talents:** [Fearless](../talents/fearless.md), [Heightened Sense](../talents/heightened-senses.md) (Hearing, Smell), [Sprint](../talents/sprint.md), [Swift Attack](../talents/swift-attack.md), [Lightning Attack](../talents/lightning-attack.md)
 
@@ -118,7 +118,7 @@ _Source: DW Mark of the Xenos, p. 47–48_
 
 #### Special rules
 
-**Extraordinary Senses:** Raveners can sense changes in the air around them or slight tremors in the ground. Raveners may therefore make Awareness Tests to detect enemies even if they would not normally be able to do so due to intervening terrain or other conditions. In addition, Raveners’ senses are so good that they never suffer more than –30 to Perception Test regardless of modifiers.
+**Extraordinary Senses:** Raveners can sense changes in the air around them or slight tremors in the ground. Raveners may therefore make [Awareness](../skills/awareness-skill.md) Tests to detect enemies even if they would not normally be able to do so due to intervening terrain or other conditions. In addition, Raveners’ senses are so good that they never suffer more than –30 to Perception Test regardless of modifiers.
 
 **Surprise Strike:** Raveners can appear from almost anywhere without warning, usually from under the feet of their prey, bursting up and taking entire squads by surprise. If a Ravener attacks by emerging from the ground or wall, it automatically gains Surprise (see page 235 of the DEATHWATCH Core Rulebook) over its enemies.
 

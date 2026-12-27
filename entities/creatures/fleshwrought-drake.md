@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 15
 
-**Skills:** Awareness (Per)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per)
 
 **Talents:** [Berserk Charge](../talents/berserk-charge.md), [Die Hard](../talents/die-hard.md), [Fearless](../talents/fearless.md), [Furious Assault](../talents/furious-assault.md), [Heightened Senses](../talents/heightened-senses.md) (Smell), [Iron Jaw](../talents/iron-jaw.md)
 

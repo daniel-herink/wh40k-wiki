@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 10
 
-**Skills:** Awareness (Per), Barter (Fel), Common Lore (Imperium) (Int), Search (Per), Speak Language (Low Gothic) (Int), Trade (exlabourer or exmanufactorum worker etc.) (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Barter](../skills/barter-skill.md) (Fel), [Common Lore](../skills/common-lore-skill.md) (Imperium) (Int), [Search](../skills/search-skill.md) (Per), [Speak Language](../skills/speak-language-skill.md) (Low Gothic) (Int), [Trade](../skills/trade-skill.md) (exlabourer or exmanufactorum worker etc.) (Int)
 
 **Talents:** [Melee Weapon Training](../talents/melee-weapon-training.md) (Primitive)
 

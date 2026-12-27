@@ -25,7 +25,7 @@ sources:
 
 **Wounds:** 10
 
-**Skills:** Blather (Fel), Carouse (T) +20, Common Lore (Imperium) (Int), Deceive (Fel) +10, Speak Language (High Gothic, Low Gothic) (Int), Charm (Fel), Deceive (Fel) +10, Gamble (Int), Literacy (Int), Scholastic Lore (Heraldry, Imperium, Malfian History) (Int), Sleight of Hand (Ag)
+**Skills:** [Blather](../skills/blather-skill.md) (Fel), [Carouse](../skills/carouse-skill.md) (T) +20, [Common Lore](../skills/common-lore-skill.md) (Imperium) (Int), [Deceive](../skills/deceive-skill.md) (Fel) +10, [Speak Language](../skills/speak-language-skill.md) (High Gothic, Low Gothic) (Int), [Charm](../skills/charm-skill.md) (Fel), [Deceive](../skills/deceive-skill.md) (Fel) +10, [Gamble](../skills/gamble-skill.md) (Int), [Literacy](../skills/literacy-skill.md) (Int), [Scholastic Lore](../skills/scholastic-lore-skill.md) (Heraldry, Imperium, Malfian History) (Int), [Sleight of Hand](../skills/sleight-of-hand-skill.md) (Ag)
 
 **Talents:** [Jaded](../talents/jaded.md)
 

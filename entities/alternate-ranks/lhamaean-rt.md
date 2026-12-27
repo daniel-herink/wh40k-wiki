@@ -3,7 +3,7 @@ title: "Lhamaean (RT)"
 slug: lhamaean-rt
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt]
 tags: [alternate-rank, line-rt, fan-made]
 authority: fan
@@ -33,17 +33,17 @@ Talents and traits introduced here: [Artisan of Lhilitu](../talents/artisan-of-l
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Chem Use | 200 | Skill | — |
-| Chem Use +10 | 200 | Skill | Chem Use |
-| Chem Use +20 | 200 | Skill | Chem Use +10 |
-| Scholastic Lore (Chymistry) | 200 | Skill | — |
-| Scholastic Lore (Chymistry) +10 | 200 | Skill | Scholastic Lore (Chymistry) |
-| Scholastic Lore (Chymistry) +20 | 200 | Skill | Scholastic Lore (Chymistry) +10 |
-| Trade (Chymist) | 200 | Skill | — |
-| Trade (Chymist) +10 | 200 | Skill | Trade (Chymist) |
-| Trade (Chymist) +20 | 200 | Skill | Trade (Chymist) +10 |
-| Medicae | 200 | Skill | — |
-| Medicae +10 | 200 | Skill | Medicae |
+| [Chem Use](../skills/chem-use-skill.md) | 200 | Skill | — |
+| [Chem Use](../skills/chem-use-skill.md) +10 | 200 | Skill | Chem Use |
+| [Chem Use](../skills/chem-use-skill.md) +20 | 200 | Skill | Chem Use +10 |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Chymistry) | 200 | Skill | — |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Chymistry) +10 | 200 | Skill | Scholastic Lore (Chymistry) |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Chymistry) +20 | 200 | Skill | Scholastic Lore (Chymistry) +10 |
+| [Trade](../skills/trade-skill.md) (Chymist) | 200 | Skill | — |
+| [Trade](../skills/trade-skill.md) (Chymist) +10 | 200 | Skill | Trade (Chymist) |
+| [Trade](../skills/trade-skill.md) (Chymist) +20 | 200 | Skill | Trade (Chymist) +10 |
+| [Medicae](../skills/medicae-skill.md) | 200 | Skill | — |
+| [Medicae](../skills/medicae-skill.md) +10 | 200 | Skill | Medicae |
 | [Talented (Chem Use)](../talents/talented.md) | 200 | Talent | — |
 | [Autosanguine](../talents/autosanguine.md) | 500 | Talent | — |
 | [Master Chirurgeon](../talents/master-chirurgeon.md) | 500 | Talent | Medicae +10 |

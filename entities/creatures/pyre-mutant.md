@@ -26,7 +26,7 @@ sources:
 
 **Armour:** None
 
-**Skills:** Awareness (Per), Climb (S), Dodge (Ag), Lore: Forbidden (Stigmartus) (Int), Speak Language (Low Gothic) (Int), Survival (Int) +20
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Climb](../skills/climb-skill.md) (S), [Dodge](../skills/dodge-skill.md) (Ag), [Lore: Forbidden](../skills/forbidden-lore-skill.md) (Stigmartus) (Int), [Speak Language](../skills/speak-language-skill.md) (Low Gothic) (Int), [Survival](../skills/survival-skill.md) (Int) +20
 
 **Talents:** [Hatred](../talents/hatred.md) (Space Marines)
 

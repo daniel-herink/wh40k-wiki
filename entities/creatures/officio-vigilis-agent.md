@@ -25,7 +25,7 @@ sources:
 
 **Wounds:** 20
 
-**Skills:** Awareness (Per) +10, Common Lore (Machine Cult, Tech) (Int), Deceive (Fel) +20, Disguise (Fel) +20, Dodge (Ag), Forbidden Lore (Tech-Heresy) (Int), Inquiry (Fel) +20, Search (Per) +10, Shadowing (Ag) +10, Tech Use (Int), Tracking (Int) +20
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +10, [Common Lore](../skills/common-lore-skill.md) (Machine Cult, Tech) (Int), [Deceive](../skills/deceive-skill.md) (Fel) +20, [Disguise](../skills/disguise-skill.md) (Fel) +20, [Dodge](../skills/dodge-skill.md) (Ag), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Tech-Heresy) (Int), [Inquiry](../skills/inquiry-skill.md) (Fel) +20, [Search](../skills/search-skill.md) (Per) +10, [Shadowing](../skills/shadowing-skill.md) (Ag) +10, [Tech Use](../skills/tech-use-skill.md) (Int), [Tracking](../skills/tracking-skill.md) (Int) +20
 
 **Talents:** [Binary Chatter](../talents/binary-chatter.md), [Independent Targeting](../talents/independent-targeting.md), [Lightning Reflexes](../talents/lightning-reflexes.md), [Logis Implant](../talents/logis-implant.md), [Mimic](../talents/mimic.md), [Resistance](../talents/resistance.md) (Fear, Psychic Powers), [The Flesh is Weak](../talents/the-flesh-is-weak.md) (4), [Two Weapon Wielder](../talents/two-weapon-wielder.md) (Ballistic), [Total Recall](../talents/total-recall.md)
 

@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 12
 
-**Skills:** Awareness (Per) +10, (Int), Carouse (T) +10, Common Lore (Imperium, Tech,) (Int), Deceive (Fel), Dodge (Ag), Gamble (Int), Interrogation (WP), Intimidation (S) +10, Inquiry (Int), Literacy (Int), Speak Language (Low Gothic) (Int), Tech-Use (Int), Trade (Bodyguard) (Int), Scrutiny (Per) +10, Survival (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +10, (Int), [Carouse](../skills/carouse-skill.md) (T) +10, [Common Lore](../skills/common-lore-skill.md) (Imperium, Tech,) (Int), [Deceive](../skills/deceive-skill.md) (Fel), [Dodge](../skills/dodge-skill.md) (Ag), [Gamble](../skills/gamble-skill.md) (Int), [Interrogation](../skills/interrogation-skill.md) (WP), [Intimidation](../skills/intimidate-skill.md) (S) +10, [Inquiry](../skills/inquiry-skill.md) (Int), [Literacy](../skills/literacy-skill.md) (Int), [Speak Language](../skills/speak-language-skill.md) (Low Gothic) (Int), [Tech-Use](../skills/tech-use-skill.md) (Int), [Trade](../skills/trade-skill.md) (Bodyguard) (Int), [Scrutiny](../skills/scrutiny-skill.md) (Per) +10, [Survival](../skills/survival-skill.md) (Int)
 
 **Talents:** [Basic Weapon Training](../talents/basic-weapon-training.md) (SP, Las, Bolt), [Disarm](../talents/disarm.md), [Jaded](../talents/jaded.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Primitive, Power, Chain), [Pistol Training](../talents/pistol-training.md) (SP, Las, Bolt, Plasma), [Nerves of Steel](../talents/nerves-of-steel.md)
 

@@ -3,7 +3,7 @@ title: "Kor’o Supreme Admiral (RT)"
 slug: koro-supreme-admiral-rt
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt]
 tags: [alternate-rank, line-rt, fan-made]
 authority: fan
@@ -34,15 +34,15 @@ Talents and traits introduced here: [Fleet Commands](../talents/fleet-commands.m
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Logic | 200 | Skill | — |
-| Logic +10 | 200 | Skill | Logic |
-| Logic +20 | 200 | Skill | Logic +10 |
-| Navigate (Stellar) | 200 | Skill | — |
-| Navigate (Stellar) +10 | 200 | Skill | Navigate (Stellar) |
-| Navigate (Stellar) +20 | 200 | Skill | Navigate (Stellar) +10 |
-| Navigate (ZFR Hyperspace) | 200 | Skill | — |
-| Navigate (ZFR Hyperspace) +10 | 200 | Skill | Navigate (ZFR Hyperspace) |
-| Navigate (Webway) | 200 | Skill | — |
+| [Logic](../skills/logic-skill.md) | 200 | Skill | — |
+| [Logic](../skills/logic-skill.md) +10 | 200 | Skill | Logic |
+| [Logic](../skills/logic-skill.md) +20 | 200 | Skill | Logic +10 |
+| [Navigate](../skills/navigate-skill.md) (Stellar) | 200 | Skill | — |
+| [Navigate](../skills/navigate-skill.md) (Stellar) +10 | 200 | Skill | Navigate (Stellar) |
+| [Navigate](../skills/navigate-skill.md) (Stellar) +20 | 200 | Skill | Navigate (Stellar) +10 |
+| [Navigate](../skills/navigate-skill.md) (ZFR Hyperspace) | 200 | Skill | — |
+| [Navigate](../skills/navigate-skill.md) (ZFR Hyperspace) +10 | 200 | Skill | Navigate (ZFR Hyperspace) |
+| [Navigate](../skills/navigate-skill.md) (Webway) | 200 | Skill | — |
 | [Air of Authority](../talents/air-of-authority.md) | 200 | Talent | Fel 30 |
 | [Talented (Pilot (Spacecraft))](../talents/talented.md) | 200 | Talent | — |
 | [Combat Formation](../talents/combat-formation.md) | 500 | Talent | Int 30 |

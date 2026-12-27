@@ -3,7 +3,7 @@ title: "Sister Oblatia (DH1)"
 slug: sister-oblatia-dh1
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh1]
 tags: [alternate-rank, line-dh1]
 sources:
@@ -37,11 +37,11 @@ Talents and traits introduced here: [Duty Unto Death](../talents/duty-unto-death
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Concealment | 100 | Skill | — |
-| Inquiry | 100 | Skill | — |
-| Interrogation | 100 | Skill | — |
-| Intimidate | 100 | Skill | — |
-| Silent Move | 100 | Skill | — |
+| [Concealment](../skills/concealment-skill.md) | 100 | Skill | — |
+| [Inquiry](../skills/inquiry-skill.md) | 100 | Skill | — |
+| [Interrogation](../skills/interrogation-skill.md) | 100 | Skill | — |
+| [Intimidate](../skills/intimidate-skill.md) | 100 | Skill | — |
+| [Silent Move](../skills/silent-move-skill.md) | 100 | Skill | — |
 | [Ambidextrous](../talents/ambidextrous.md) | 100 | Talent | — |
 | [Blind Fighting](../talents/blind-fighting.md) | 100 | Talent | Per 30 |
 | [Melee Weapon Training (Chain)](../talents/melee-weapon-training.md) | 100 | Talent | — |
@@ -51,9 +51,9 @@ Talents and traits introduced here: [Duty Unto Death](../talents/duty-unto-death
 | [Sound Constitution](../talents/sound-constitution.md) | 100 | Talent | — |
 | [Two-Weapon Wielder (Melee)](../talents/two-weapon-wielder.md) | 100 | Talent | WS 35, Ag 35 |
 | [Two-Weapon Wielder (Ranged)](../talents/two-weapon-wielder.md) | 100 | Talent | BS 35, Ag 35 |
-| Dodge +20 | 200 | Skill | Dodge +10 |
-| Scholastic Lore (Occult) | 200 | Skill | — |
-| Tracking | 200 | Skill | — |
+| [Dodge](../skills/dodge-skill.md) +20 | 200 | Skill | Dodge +10 |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Occult) | 200 | Skill | — |
+| [Tracking](../skills/tracking-skill.md) | 200 | Skill | — |
 | [Crushing Blow](../talents/crushing-blow.md) | 200 | Talent | S 40 |
 | [Die Hard](../talents/die-hard.md) | 200 | Talent | WP 40 |
 | [Frenzy](../talents/frenzy.md) | 200 | Talent | — |
@@ -61,8 +61,8 @@ Talents and traits introduced here: [Duty Unto Death](../talents/duty-unto-death
 | [Lightning Reflexes](../talents/lightning-reflexes.md) | 200 | Talent | Ag 30 |
 | [Rapid Reload](../talents/rapid-reload.md) | 200 | Talent | — |
 | [Swift Attack](../talents/swift-attack.md) | 200 | Talent | WS 35 |
-| Forbidden Lore (Heresy) | 300 | Skill | — |
-| Forbidden Lore (Cults) | 300 | Skill | — |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Heresy) | 300 | Skill | — |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Cults) | 300 | Skill | — |
 | [Duty Unto Death (see sidebar)](../talents/duty-unto-death.md) | 300 | Talent | WP 45 |
 | [Fearless](../talents/fearless.md) | 300 | Talent | — |
 

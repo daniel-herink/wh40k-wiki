@@ -29,7 +29,7 @@ sources:
 
 **Mastered Skills:** Athletic Mastery, Charismatic Mastery, Common Lore Mastery, Investigation Mastery, Observation Mastery, Shadow Craft Mastery, Stealth Mastery.
 
-**Skills:** Chem-Use +10, Cyphers (Pale Throng), Demolition +10, Drive (Ground Vehicle), Evaluate, Forbidden Lore (Cults, Mutants, Psykers) +20, Medicae, Pilot (Civilian Craft), Secret Tongue (Pale Throng, Twist), Survival+20
+**Skills:** [Chem-Use](../skills/chem-use-skill.md) +10, Cyphers (Pale Throng), [Demolition](../skills/demolition-skill.md) +10, [Drive](../skills/drive-skill.md) (Ground Vehicle), [Evaluate](../skills/evaluate-skill.md), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Cults, Mutants, Psykers) +20, [Medicae](../skills/medicae-skill.md), [Pilot](../skills/pilot-skill.md) (Civilian Craft), [Secret Tongue](../skills/secret-tongue-skill.md) (Pale Throng, Twist), [Survival](../skills/survival-skill.md)+20
 
 **Paragon Talents:** Blade Dancer, Heroic Leadership, Heightened Reactions, Mental Aegis, Melee Weapon Expertise, Pistol Expertise, Soul of Stone, Thrown Weapon Expertise, Transcendent Hate, Unarmed Ascendant Mastery
 
@@ -52,7 +52,7 @@ sources:
 
 - **Tentacled Horror:** Zashlun’s left arm is a mass of writhing, tentacles covered in barbed, venomous suckers. Zashlun gains the Improved Natural Weapons Trait, and when she uses a Full Attack Action to make two attacks with her natural weapons (as per the Swift Attack Talent), she doubles that to make four attacks instead. (If she uses Swift Attack with any other weapons, she makes two attacks as normal.) Zashlun may give any of her natural weapon attacks the [Toxic](../qualities/toxic-quality.md) quality at will.
 
-**Sickeningly Agile:** Zashlun’s body (particularly her left arm) is sickeningly malleable, and her reactions are far faster than any normal person. Zashlun gains Unnatural Agility (x2), and has a +20 bonus to Climb, Grapple, and Swim Tests.
+**Sickeningly Agile:** Zashlun’s body (particularly her left arm) is sickeningly malleable, and her reactions are far faster than any normal person. Zashlun gains Unnatural Agility (x2), and has a +20 bonus to Climb, Grapple, and [Swim](../skills/swim-skill.md) Tests.
 
 **Mistress of the Pale Throng:** Zashlun’s role as a Shroud Mistress grants her power and authority in the mutant underworld, to the point where her very word is law. Her inspiring rhetoric can whip her followers into a horrifying frenzy, to the point where nothing can stand against them. When Zashlun uses her Transcendent Hate Paragon Talent to grant her Hatred to her followers, she may also spend one Fate Point. If she does so, until the end of her following turn, all those benefiting from her Hatred (including Zashlun herself) add +2 to melee damage rolls and ignore any negative penalties to their characteristics (such as penalties from fatigue or critical damage).
 

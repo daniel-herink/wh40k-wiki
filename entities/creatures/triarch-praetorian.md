@@ -29,7 +29,7 @@ sources:
 
 **Total TB:** 11
 
-**Skills:** Charm (Fel), Deceive (Fel) +10, Dodge (Ag), Intimidate (S) +10, Logic (Int) +20, Operate (Aeronautica) (Ag) +10, Parry (WS), Tech-Use (Int) +20
+**Skills:** [Charm](../skills/charm-skill.md) (Fel), [Deceive](../skills/deceive-skill.md) (Fel) +10, [Dodge](../skills/dodge-skill.md) (Ag), [Intimidate](../skills/intimidate-skill.md) (S) +10, [Logic](../skills/logic-skill.md) (Int) +20, [Operate](../skills/operate-skill.md) (Aeronautica) (Ag) +10, [Parry](../skills/parry-skill.md) (WS), [Tech-Use](../skills/tech-use-skill.md) (Int) +20
 
 **Talents:** [Ambidextrous](../talents/ambidextrous.md), [Crack Shot](../talents/crack-shot.md), [Hip Shooting](../talents/hip-shooting.md), [Swift Attack](../talents/swift-attack.md), [Two-Weapon Wielder](../talents/two-weapon-wielder.md) (Melee, Ranged)
 

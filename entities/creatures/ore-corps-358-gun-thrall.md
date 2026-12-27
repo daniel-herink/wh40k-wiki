@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 5
 
-**Skills:** Awareness (Per) +20
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +20
 
 **Traits:** [Auto-stabilised](../traits/auto-stabilised.md), [Blind](../traits/blind.md), [Sturdy](../traits/sturdy.md), [Sonar Sense](../traits/sonar-sense.md), [Size](../traits/size.md) (Hulking)
 
@@ -40,7 +40,7 @@ sources:
 
 ### Special rules
 
-**The Word of the Creator:** Should Vassid be slain, all of the Gun-Thralls fall silent and can only be made functional again (and made to obey anyone other than Vassid) on a successful Arduous (–40) Tech-Use or Trade Test.
+**The Word of the Creator:** Should Vassid be slain, all of the Gun-Thralls fall silent and can only be made functional again (and made to obey anyone other than Vassid) on a successful Arduous (–40) [Tech-Use](../skills/tech-use-skill.md) or [Trade](../skills/trade-skill.md) Test.
 
 _Source: BC Tome of Blood, p. 143_
 

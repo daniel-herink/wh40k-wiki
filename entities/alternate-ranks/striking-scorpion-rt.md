@@ -3,7 +3,7 @@ title: "Striking Scorpion (RT)"
 slug: striking-scorpion-rt
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt]
 tags: [alternate-rank, line-rt, fan-made]
 authority: fan
@@ -35,15 +35,15 @@ Talents and traits introduced here: [Stalker](../talents/stalker.md).
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Concealment | 200 | Skill | — |
-| Concealment +10 | 200 | Skill | Concealment |
-| Concealment +20 | 200 | Skill | Concealment +10 |
-| Silent Move | 200 | Skill | — |
-| Silent Move +10 | 200 | Skill | Silent Move |
-| Silent Move +20 | 200 | Skill | Silent Move +10 |
-| Tracking | 200 | Skill | — |
-| Tracking +10 | 200 | Skill | Tracking |
-| Shadowing | 200 | Skill | — |
+| [Concealment](../skills/concealment-skill.md) | 200 | Skill | — |
+| [Concealment](../skills/concealment-skill.md) +10 | 200 | Skill | Concealment |
+| [Concealment](../skills/concealment-skill.md) +20 | 200 | Skill | Concealment +10 |
+| [Silent Move](../skills/silent-move-skill.md) | 200 | Skill | — |
+| [Silent Move](../skills/silent-move-skill.md) +10 | 200 | Skill | Silent Move |
+| [Silent Move](../skills/silent-move-skill.md) +20 | 200 | Skill | Silent Move +10 |
+| [Tracking](../skills/tracking-skill.md) | 200 | Skill | — |
+| [Tracking](../skills/tracking-skill.md) +10 | 200 | Skill | Tracking |
+| [Shadowing](../skills/shadowing-skill.md) | 200 | Skill | — |
 | [Ambidextrous](../talents/ambidextrous.md) | 500 | Talent | Ag 30 |
 | [Ambush](../talents/ambush.md) | 500 | Talent | — |
 | [Blademaster](../talents/blademaster.md) | 500 | Talent | WS 30 |

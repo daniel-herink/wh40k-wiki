@@ -3,7 +3,7 @@ title: "Arbitrator (DH1)"
 slug: arbitrator-dh1
 type: career
 created: 2026-12-23
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dh1]
 tags: [career, career-path, line-dh1]
 sources:
@@ -42,7 +42,7 @@ _Source: DH1 Core Rulebook, p. 51_
 
 ## Starting package
 
-**Starting Skills:** Speak Language (Low Gothic) (Int), Literacy (Int), Common Lore (Adeptus Arbites) (Int), Common Lore (Imperium) (Int), Inquiry (Fel).
+**Starting Skills:** [Speak Language](../skills/speak-language-skill.md) (Low Gothic) (Int), [Literacy](../skills/literacy-skill.md) (Int), [Common Lore](../skills/common-lore-skill.md) (Adeptus Arbites) (Int), [Common Lore](../skills/common-lore-skill.md) (Imperium) (Int), [Inquiry](../skills/inquiry-skill.md) (Fel).
 
 **Starting Talents:** Basic Weapons Training (SP), Melee Weapon Training (Primitive), Quick Draw or Rapid Reload
 
@@ -83,13 +83,13 @@ Rank 1, 0–499 xp. Leads to Enforcer.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Awareness | 100 | Skill | — |
-| Common Lore (Adeptus Arbites) +10 | 100 | Skill | Common Lore (Adeptus Arbites) |
-| Drive (Ground Vehicle) | 100 | Skill | — |
-| Drive (Hover Vehicle) | 100 | Skill | — |
-| Inquiry +10 | 100 | Skill | Inquiry |
-| Scrutiny | 100 | Skill | — |
-| Swim | 100 | Skill | — |
+| [Awareness](../skills/awareness-skill.md) | 100 | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) (Adeptus Arbites) +10 | 100 | Skill | Common Lore (Adeptus Arbites) |
+| [Drive](../skills/drive-skill.md) (Ground Vehicle) | 100 | Skill | — |
+| [Drive](../skills/drive-skill.md) (Hover Vehicle) | 100 | Skill | — |
+| [Inquiry](../skills/inquiry-skill.md) +10 | 100 | Skill | Inquiry |
+| [Scrutiny](../skills/scrutiny-skill.md) | 100 | Skill | — |
+| [Swim](../skills/swim-skill.md) | 100 | Skill | — |
 | [Basic Weapon Training (Primitive)](../talents/basic-weapon-training.md) | 100 | Talent | — |
 | [Basic Weapon Training (SP)](../talents/basic-weapon-training.md) | 100 | Talent | — |
 | [Melee Weapon Training (Primitive)](../talents/melee-weapon-training.md) | 100 | Talent | — |
@@ -106,11 +106,11 @@ Rank 2, 500–999 xp. Leads to Regulator.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Common Lore (Adeptus Arbites) +20 | 100 | Skill | Common Lore (Adeptus Arbites) +10 |
-| Common Lore (Underworld) | 100 | Skill | — |
-| Intimidate | 100 | Skill | — |
-| Security | 100 | Skill | — |
-| Tracking | 100 | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) (Adeptus Arbites) +20 | 100 | Skill | Common Lore (Adeptus Arbites) +10 |
+| [Common Lore](../skills/common-lore-skill.md) (Underworld) | 100 | Skill | — |
+| [Intimidate](../skills/intimidate-skill.md) | 100 | Skill | — |
+| [Security](../skills/security-skill.md) | 100 | Skill | — |
+| [Tracking](../skills/tracking-skill.md) | 100 | Skill | — |
 | [Basic Weapon Training (Las)](../talents/basic-weapon-training.md) | 100 | Talent | — |
 | [Disarm](../talents/disarm.md) | 100 | Talent | Ag 30 |
 | [Double Team](../talents/double-team.md) | 100 | Talent | — |
@@ -122,9 +122,9 @@ Rank 2, 500–999 xp. Leads to Regulator.
 | [Resistance (Heat)](../talents/resistance.md) | 100 | Talent | — |
 | [Sound Constitution](../talents/sound-constitution.md) | 100 | Talent | — |
 | [Takedown](../talents/takedown.md) | 100 | Talent | — |
-| Barter | 200 | Skill | — |
-| Ciphers (Acolyte) | 200 | Skill | — |
-| Tech-Use | 200 | Skill | — |
+| [Barter](../skills/barter-skill.md) | 200 | Skill | — |
+| [Ciphers](../skills/ciphers-skill.md) (Acolyte) | 200 | Skill | — |
+| [Tech-Use](../skills/tech-use-skill.md) | 200 | Skill | — |
 
 ### Regulator
 
@@ -132,16 +132,16 @@ Rank 3, 1,000–1,999 xp. Leads to Investigator.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Ciphers (Underworld) | 100 | Skill | — |
-| Common Lore (Imperium) | 100 | Skill | — |
-| Dodge | 100 | Skill | — |
-| Interrogation | 100 | Skill | — |
-| Scholastic Lore (Judgement) | 100 | Skill | — |
-| Search | 100 | Skill | — |
+| [Ciphers](../skills/ciphers-skill.md) (Underworld) | 100 | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) (Imperium) | 100 | Skill | — |
+| [Dodge](../skills/dodge-skill.md) | 100 | Skill | — |
+| [Interrogation](../skills/interrogation-skill.md) | 100 | Skill | — |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Judgement) | 100 | Skill | — |
+| [Search](../skills/search-skill.md) | 100 | Skill | — |
 | [Die Hard](../talents/die-hard.md) | 100 | Talent | WP 40 |
 | [Sound Constitution](../talents/sound-constitution.md) | 100 | Talent | — |
-| Climb | 200 | Skill | — |
-| Silent Move | 200 | Skill | — |
+| [Climb](../skills/climb-skill.md) | 200 | Skill | — |
+| [Silent Move](../skills/silent-move-skill.md) | 200 | Skill | — |
 | [Basic Weapon Training (Flame)](../talents/basic-weapon-training.md) | 200 | Talent | — |
 | [Basic Weapon Training (Launcher)](../talents/basic-weapon-training.md) | 200 | Talent | — |
 | [Heavy Weapon Training (SP)](../talents/heavy-weapon-training.md) | 200 | Talent | — |
@@ -150,7 +150,7 @@ Rank 3, 1,000–1,999 xp. Leads to Investigator.
 | [Street Fighting](../talents/street-fighting.md) | 200 | Talent | — |
 | [Two-Weapon Wielder (Ballistic)](../talents/two-weapon-wielder.md) | 200 | Talent | BS 35, Ag 35 |
 | [Two-Weapon Wielder (Melee)](../talents/two-weapon-wielder.md) | 200 | Talent | WS 35, Ag 35 |
-| Survival | 300 | Skill | — |
+| [Survival](../skills/survival-skill.md) | 300 | Skill | — |
 | [Crushing Blow](../talents/crushing-blow.md) | 300 | Talent | S 40 |
 
 ### Investigator
@@ -159,13 +159,13 @@ Rank 4, 2,000–2,999 xp. Leads to Arbitrator.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Charm | 100 | Skill | — |
-| Common Lore (Administratum) | 100 | Skill | — |
-| Deceive | 100 | Skill | — |
-| Inquiry +20 | 100 | Skill | Inquiry +10 |
-| Search +10 | 100 | Skill | Search |
-| Security +10 | 100 | Skill | Security |
-| Tracking +10 | 100 | Skill | Tracking |
+| [Charm](../skills/charm-skill.md) | 100 | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) (Administratum) | 100 | Skill | — |
+| [Deceive](../skills/deceive-skill.md) | 100 | Skill | — |
+| [Inquiry](../skills/inquiry-skill.md) +20 | 100 | Skill | Inquiry +10 |
+| [Search](../skills/search-skill.md) +10 | 100 | Skill | Search |
+| [Security](../skills/security-skill.md) +10 | 100 | Skill | Security |
+| [Tracking](../skills/tracking-skill.md) +10 | 100 | Skill | Tracking |
 | [Basic Weapon Training (Bolt)](../talents/basic-weapon-training.md) | 100 | Talent | — |
 | [Decadence](../talents/decadence.md) | 100 | Talent | T 30 |
 | [Hard Target](../talents/hard-target.md) | 100 | Talent | Ag 40 |
@@ -175,11 +175,11 @@ Rank 4, 2,000–2,999 xp. Leads to Arbitrator.
 | [Peer (Underworld)](../talents/peer.md) | 100 | Talent | Fel 30 |
 | [Pistol Training (Bolt)](../talents/pistol-training.md) | 100 | Talent | — |
 | [Rapid Reaction](../talents/rapid-reaction.md) | 100 | Talent | Ag 40 |
-| Blather | 200 | Skill | — |
-| Carouse | 200 | Skill | — |
-| Evaluate | 200 | Skill | — |
+| [Blather](../skills/blather-skill.md) | 200 | Skill | — |
+| [Carouse](../skills/carouse-skill.md) | 200 | Skill | — |
+| [Evaluate](../skills/evaluate-skill.md) | 200 | Skill | — |
 | [Sound Constitution](../talents/sound-constitution.md) | 200 | Talent | — |
-| Tech-Use +10 | 300 | Skill | Tech-Use |
+| [Tech-Use](../skills/tech-use-skill.md) +10 | 300 | Skill | Tech-Use |
 
 ### Arbitrator
 
@@ -187,15 +187,15 @@ Rank 5, 3,000–5,999 xp. Leads to Proctor or Intelligencer.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Charm +10 | 100 | Skill | Charm |
-| Climb +10 | 100 | Skill | Climb |
-| Concealment | 100 | Skill | — |
-| Dodge +10 | 100 | Skill | Dodge |
-| Interrogation +10 | 100 | Skill | Interrogation |
-| Intimidation +10 | 100 | Skill | Intimidation |
-| Scholastic Lore (Tactica Imperialis) | 100 | Skill | — |
-| Scrutiny +10 | 100 | Skill | Scrutiny |
-| Secret Tongue (Gutter) | 100 | Skill | — |
+| [Charm](../skills/charm-skill.md) +10 | 100 | Skill | Charm |
+| [Climb](../skills/climb-skill.md) +10 | 100 | Skill | Climb |
+| [Concealment](../skills/concealment-skill.md) | 100 | Skill | — |
+| [Dodge](../skills/dodge-skill.md) +10 | 100 | Skill | Dodge |
+| [Interrogation](../skills/interrogation-skill.md) +10 | 100 | Skill | Interrogation |
+| [Intimidation](../skills/intimidate-skill.md) +10 | 100 | Skill | Intimidation |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Tactica Imperialis) | 100 | Skill | — |
+| [Scrutiny](../skills/scrutiny-skill.md) +10 | 100 | Skill | Scrutiny |
+| [Secret Tongue](../skills/secret-tongue-skill.md) (Gutter) | 100 | Skill | — |
 | [Ambidextrous](../talents/ambidextrous.md) | 100 | Talent | Ag 30 |
 | [Hardy](../talents/hardy.md) | 100 | Talent | T 40 |
 | [Nerves of Steel](../talents/nerves-of-steel.md) | 100 | Talent | — |
@@ -203,13 +203,13 @@ Rank 5, 3,000–5,999 xp. Leads to Proctor or Intelligencer.
 | [Sure Strike](../talents/sure-strike.md) | 100 | Talent | WS 30 |
 | [Step Aside](../talents/step-aside.md) | 100 | Talent | Ag 40, Dodge |
 | [True Grit](../talents/true-grit.md) | 100 | Talent | T 40 |
-| Forbidden Lore (Cults) | 200 | Skill | — |
-| Forbidden Lore (Mutants) | 200 | Skill | — |
-| Logic | 200 | Skill | — |
-| Scholastic Lore (Occult) | 200 | Skill | — |
-| Shadowing | 200 | Skill | — |
-| Silent Move +10 | 200 | Skill | Silent Move |
-| Sleight of Hand | 200 | Skill | — |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Cults) | 200 | Skill | — |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Mutants) | 200 | Skill | — |
+| [Logic](../skills/logic-skill.md) | 200 | Skill | — |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Occult) | 200 | Skill | — |
+| [Shadowing](../skills/shadowing-skill.md) | 200 | Skill | — |
+| [Silent Move](../skills/silent-move-skill.md) +10 | 200 | Skill | Silent Move |
+| [Sleight of Hand](../skills/sleight-of-hand-skill.md) | 200 | Skill | — |
 | [Basic Weapon Training (Plasma)](../talents/basic-weapon-training.md) | 200 | Talent | — |
 | [Combat Master](../talents/combat-master.md) | 200 | Talent | WS 30 |
 | [Deadeye Shot](../talents/deadeye-shot.md) | 200 | Talent | BS 30 |
@@ -227,16 +227,16 @@ Rank 6, 6,000–7,999 xp. Leads to Marshal.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Climb +20 | 100 | Skill | Climb +10 |
-| Command | 100 | Skill | — |
-| Interrogation +20 | 100 | Skill | Interrogation +10 |
-| Intimidation +20 | 100 | Skill | Intimidation +10 |
-| Survival +10 | 100 | Skill | Survival |
-| Tracking +20 | 100 | Skill | Tracking +10 |
+| [Climb](../skills/climb-skill.md) +20 | 100 | Skill | Climb +10 |
+| [Command](../skills/command-skill.md) | 100 | Skill | — |
+| [Interrogation](../skills/interrogation-skill.md) +20 | 100 | Skill | Interrogation +10 |
+| [Intimidation](../skills/intimidate-skill.md) +20 | 100 | Skill | Intimidation +10 |
+| [Survival](../skills/survival-skill.md) +10 | 100 | Skill | Survival |
+| [Tracking](../skills/tracking-skill.md) +20 | 100 | Skill | Tracking +10 |
 | [Arms Master](../talents/arms-master.md) | 100 | Talent | BS 30, Basic Weapon Training (any two) |
 | [Hip Shooting](../talents/hip-shooting.md) | 100 | Talent | BS 40, Ag 40 |
-| Ciphers (War Cant) | 200 | Skill | — |
-| Secret Tongue (Military) | 200 | Skill | — |
+| [Ciphers](../skills/ciphers-skill.md) (War Cant) | 200 | Skill | — |
+| [Secret Tongue](../skills/secret-tongue-skill.md) (Military) | 200 | Skill | — |
 | [Basic Weapon Training (Melta)](../talents/basic-weapon-training.md) | 200 | Talent | — |
 | [Blind Fighting](../talents/blind-fighting.md) | 200 | Talent | Per 30 |
 | [Heavy Weapon Training (Bolt)](../talents/heavy-weapon-training.md) | 200 | Talent | — |
@@ -255,26 +255,26 @@ Rank 6, 6,000–7,999 xp. Leads to Magistrate.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Common Lore (Administratum) +10 | 100 | Skill | Common Lore (Administratum) |
-| Interrogation +20 | 100 | Skill | Interrogation +10 |
-| Search +20 | 100 | Skill | Search +10 |
-| Security +20 | 100 | Skill | Security +10 |
-| Speak Language (High Gothic) | 100 | Skill | — |
-| Tracking +20 | 100 | Skill | Tracking +10 |
+| [Common Lore](../skills/common-lore-skill.md) (Administratum) +10 | 100 | Skill | Common Lore (Administratum) |
+| [Interrogation](../skills/interrogation-skill.md) +20 | 100 | Skill | Interrogation +10 |
+| [Search](../skills/search-skill.md) +20 | 100 | Skill | Search +10 |
+| [Security](../skills/security-skill.md) +20 | 100 | Skill | Security +10 |
+| [Speak Language](../skills/speak-language-skill.md) (High Gothic) | 100 | Skill | — |
+| [Tracking](../skills/tracking-skill.md) +20 | 100 | Skill | Tracking +10 |
 | [Resistance (Insanity)](../talents/resistance.md) | 100 | Talent | — |
 | [Strong Minded](../talents/strong-minded.md) | 100 | Talent | WP 30, Resistance (Psychic Powers) |
 | [Total Recall](../talents/total-recall.md) | 100 | Talent | Int 30 |
-| Disguise | 200 | Skill | — |
-| Lip Reading | 200 | Skill | — |
-| Scholastic Lore (Bureaucracy) | 200 | Skill | — |
-| Scholastic Lore (Cryptology) | 200 | Skill | — |
+| [Disguise](../skills/disguise-skill.md) | 200 | Skill | — |
+| [Lip Reading](../skills/lip-reading-skill.md) | 200 | Skill | — |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Bureaucracy) | 200 | Skill | — |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Cryptology) | 200 | Skill | — |
 | [Melee Weapon Training (Power)](../talents/melee-weapon-training.md) | 200 | Talent | — |
 | [Blademaster](../talents/blademaster.md) | 200 | Talent | WS 30, Melee Weapon Training (any one) |
 | [Sound Constitution](../talents/sound-constitution.md) | 200 | Talent | — |
 | [Talented (Logic)](../talents/talented.md) | 200 | Talent | Logic |
 | [Talented (Shadowing)](../talents/talented.md) | 200 | Talent | Shadowing |
-| Scholastic Lore (Chymistry) | 300 | Skill | — |
-| Secret Tongue (Administratum) | 300 | Skill | Common Lore (Administratum), Peer (Government) |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Chymistry) | 300 | Skill | — |
+| [Secret Tongue](../skills/secret-tongue-skill.md) (Administratum) | 300 | Skill | Common Lore (Administratum), Peer (Government) |
 | [Counter Attack](../talents/counter-attack.md) | 300 | Talent | WS 40 |
 | [Crippling Strike](../talents/crippling-strike.md) | 300 | Talent | WS 50 |
 | [Resistance (Psychic Powers)](../talents/resistance.md) | 300 | Talent | — |
@@ -285,15 +285,15 @@ Rank 7, 8,000–9,999 xp. Leads to Lord Marshal.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Command +10 | 100 | Skill | Command |
-| Scholastic Lore (Tactica Imperialis) +10 | 100 | Skill | Scholastic Lore (Tactica Imperialis) |
-| Security +20 | 100 | Skill | Security +10 |
+| [Command](../skills/command-skill.md) +10 | 100 | Skill | Command |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Tactica Imperialis) +10 | 100 | Skill | Scholastic Lore (Tactica Imperialis) |
+| [Security](../skills/security-skill.md) +20 | 100 | Skill | Security +10 |
 | [Bulging Biceps](../talents/bulging-biceps.md) | 100 | Talent | S 45 |
 | [Dual Shot](../talents/dual-shot.md) | 100 | Talent | Ag 40, Two-Weapon Wielder (Ballistic) |
 | [Independent Targeting](../talents/independent-targeting.md) | 100 | Talent | BS 40 |
 | [Iron Discipline](../talents/iron-discipline.md) | 100 | Talent | WP 30, Command |
 | [Resistance (Poisons)](../talents/resistance.md) | 100 | Talent | — |
-| Common Lore (War) | 200 | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) (War) | 200 | Skill | — |
 | [Gunslinger](../talents/gunslinger.md) | 200 | Talent | BS 40, Two-Weapon Wielder (Ballistic) |
 | [Heavy Weapon Training (Plasma)](../talents/heavy-weapon-training.md) | 200 | Talent | — |
 | [Peer (Military)](../talents/peer.md) | 200 | Talent | Fel 30 |
@@ -306,26 +306,26 @@ Rank 7, 8,000–9,999 xp. Leads to Justicar.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Charm +20 | 100 | Skill | Charm +10 |
-| Common Lore (Ecclesiarchy) | 100 | Skill | — |
-| Common Lore (Imperial Creed) | 100 | Skill | — |
-| Literacy | 100 | Skill | — |
-| Scholastic Lore (Bureaucracy) +10 | 100 | Skill | Scholastic Lore (Bureaucracy) |
-| Scholastic Lore (Cryptology) +10 | 100 | Skill | Scholastic Lore (Cryptology) |
-| Scholastic Lore (Judgement) +10 | 100 | Skill | Scholastic Lore (Judgement) |
-| Scholastic Lore (Occult) +10 | 100 | Skill | Scholastic Lore (Occult) |
-| Scholastic Lore (Philosophy) | 100 | Skill | — |
-| Speak Language (High Gothic) +10 | 100 | Skill | Speak Language (High Gothic) |
+| [Charm](../skills/charm-skill.md) +20 | 100 | Skill | Charm +10 |
+| [Common Lore](../skills/common-lore-skill.md) (Ecclesiarchy) | 100 | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) (Imperial Creed) | 100 | Skill | — |
+| [Literacy](../skills/literacy-skill.md) | 100 | Skill | — |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Bureaucracy) +10 | 100 | Skill | Scholastic Lore (Bureaucracy) |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Cryptology) +10 | 100 | Skill | Scholastic Lore (Cryptology) |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Judgement) +10 | 100 | Skill | Scholastic Lore (Judgement) |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Occult) +10 | 100 | Skill | Scholastic Lore (Occult) |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Philosophy) | 100 | Skill | — |
+| [Speak Language](../skills/speak-language-skill.md) (High Gothic) +10 | 100 | Skill | Speak Language (High Gothic) |
 | [Blind Fighting](../talents/blind-fighting.md) | 100 | Talent | Per 30 |
 | [Lightning Reflexes](../talents/lightning-reflexes.md) | 100 | Talent | — |
 | [Precise Blow](../talents/precise-blow.md) | 100 | Talent | WS 40, Sure Strike |
 | [Resistance (Fear)](../talents/resistance.md) | 100 | Talent | — |
-| Command | 200 | Skill | — |
-| Forbidden Lore (Heresy) | 200 | Skill | — |
+| [Command](../skills/command-skill.md) | 200 | Skill | — |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Heresy) | 200 | Skill | — |
 | [Air of Authority](../talents/air-of-authority.md) | 200 | Talent | Fel 30 |
 | [Arms Master](../talents/arms-master.md) | 200 | Talent | BS 30, Basic Weapon Training (any two) |
 | [Sound Constitution](../talents/sound-constitution.md) | 200 | Talent | — |
-| Forbidden Lore (Psykers) | 300 | Skill | — |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Psykers) | 300 | Skill | — |
 | [Furious Assault](../talents/furious-assault.md) | 300 | Talent | WS 35 |
 
 ### Lord Marshal
@@ -334,17 +334,17 @@ Rank 8, 10,000–14,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Command +20 | 100 | Skill | Command +10 |
-| Scholastic Lore (Judgement) +10 | 100 | Skill | Scholastic Lore (Judgement) |
-| Scholastic Lore (Judgement) +20 | 100 | Skill | Scholastic Lore (Judgement) +10 |
-| Scholastic Lore (Tactica Imperialis) +20 | 100 | Skill | Scholastic Lore (Tactica Imperialis) +10 |
-| Speak Language (High Gothic) | 100 | Skill | — |
+| [Command](../skills/command-skill.md) +20 | 100 | Skill | Command +10 |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Judgement) +10 | 100 | Skill | Scholastic Lore (Judgement) |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Judgement) +20 | 100 | Skill | Scholastic Lore (Judgement) +10 |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Tactica Imperialis) +20 | 100 | Skill | Scholastic Lore (Tactica Imperialis) +10 |
+| [Speak Language](../skills/speak-language-skill.md) (High Gothic) | 100 | Skill | — |
 | [Into the Jaws of Hell](../talents/into-the-jaws-of-hell.md) | 100 | Talent | Iron Discipline |
-| Common Lore (Administratum) +10 | 200 | Skill | Common Lore (Administratum) |
-| Common Lore (War) +10 | 200 | Skill | Common Lore (War) |
-| Literacy +10 | 200 | Skill | Literacy |
-| Scholastic Lore (Bureaucracy) | 200 | Skill | — |
-| Scholastic Lore (Philosophy) | 200 | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) (Administratum) +10 | 200 | Skill | Common Lore (Administratum) |
+| [Common Lore](../skills/common-lore-skill.md) (War) +10 | 200 | Skill | Common Lore (War) |
+| [Literacy](../skills/literacy-skill.md) +10 | 200 | Skill | Literacy |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Bureaucracy) | 200 | Skill | — |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Philosophy) | 200 | Skill | — |
 | [Cleanse and Purify](../talents/cleanse-and-purify.md) | 200 | Talent | Basic Weapon Training (Flame) |
 | [Counter Attack](../talents/counter-attack.md) | 300 | Talent | WS 40 |
 | [Crippling Strike](../talents/crippling-strike.md) | 300 | Talent | WS 50 |
@@ -359,14 +359,14 @@ Rank 8, 10,000–14,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Literacy +20 | 100 | Skill | Literacy +10 |
-| Scholastic Lore (Judgement) +20 | 100 | Skill | Scholastic Lore (Judgement) +10 |
-| Scholastic Lore (Tactica Imperialis) +10 | 100 | Skill | Scholastic Lore (Tactica Imperialis) |
-| Forbidden Lore (Cults) +10 | 200 | Skill | Forbidden Lore (Cults) |
-| Forbidden Lore (Heresy) +10 | 200 | Skill | Forbidden Lore (Heresy) |
-| Forbidden Lore (Mutants) +10 | 200 | Skill | Forbidden Lore (Mutants) |
-| Forbidden Lore (Psykers) +10 | 200 | Skill | Forbidden Lore (Psykers) |
-| Scrutiny +20 | 200 | Skill | Scrutiny +10 |
+| [Literacy](../skills/literacy-skill.md) +20 | 100 | Skill | Literacy +10 |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Judgement) +20 | 100 | Skill | Scholastic Lore (Judgement) +10 |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Tactica Imperialis) +10 | 100 | Skill | Scholastic Lore (Tactica Imperialis) |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Cults) +10 | 200 | Skill | Forbidden Lore (Cults) |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Heresy) +10 | 200 | Skill | Forbidden Lore (Heresy) |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Mutants) +10 | 200 | Skill | Forbidden Lore (Mutants) |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Psykers) +10 | 200 | Skill | Forbidden Lore (Psykers) |
+| [Scrutiny](../skills/scrutiny-skill.md) +20 | 200 | Skill | Scrutiny +10 |
 | [Basic Weapon Training (Melta)](../talents/basic-weapon-training.md) | 200 | Talent | — |
 | [Dual Shot](../talents/dual-shot.md) | 200 | Talent | Ag 40, Two-Weapon Wielder (Ballistic) |
 | [Dual Strike](../talents/dual-strike.md) | 200 | Talent | Ag 40, Two-Weapon Wielder (Melee) |
@@ -378,7 +378,7 @@ Rank 8, 10,000–14,999 xp.
 | [Pistol Training (Melta)](../talents/pistol-training.md) | 200 | Talent | — |
 | [Talented (Command)](../talents/talented.md) | 200 | Talent | Command |
 | [Wall of Steel](../talents/wall-of-steel.md) | 200 | Talent | Ag 35 |
-| Forbidden Lore (Inquisition) | 300 | Skill | — |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Inquisition) | 300 | Skill | — |
 | [Crack Shot](../talents/crack-shot.md) | 300 | Talent | BS 40 |
 | [Lightning Attack](../talents/lightning-attack.md) | 300 | Talent | Swift Attack |
 | [Sound Constitution](../talents/sound-constitution.md) | 300 | Talent | — |

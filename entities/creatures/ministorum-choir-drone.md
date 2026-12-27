@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 10
 
-**Skills:** Performer (Musician or Singer) (Fel +10) or None
+**Skills:** [Performer](../skills/performer-skill.md) (Musician or Singer) (Fel +10) or None
 
 **Talents:** None
 

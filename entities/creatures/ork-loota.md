@@ -39,7 +39,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Armour:** Crude Voidsuit with extra armour plates (All 5, Horde 5)
 
-**Skills:** Awareness (Per), Barter (Fel), Dodge (Ag), Intimidate (S), Lore: Common (Ork) (Int), Sleight of Hand (Ag), Speak Language (Ork) (Int), Tech-Use (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Barter](../skills/barter-skill.md) (Fel), [Dodge](../skills/dodge-skill.md) (Ag), [Intimidate](../skills/intimidate-skill.md) (S), [Lore: Common](../skills/common-lore-skill.md) (Ork) (Int), [Sleight of Hand](../skills/sleight-of-hand-skill.md) (Ag), [Speak Language](../skills/speak-language-skill.md) (Ork) (Int), [Tech-Use](../skills/tech-use-skill.md) (Int)
 
 **Talents:** [Bulging Biceps](../talents/bulging-biceps.md), [Crushing Blow](../talents/crushing-blow.md), [Furious Assault](../talents/furious-assault.md), [Hardy](../talents/hardy.md), [Iron Jaw](../talents/iron-jaw.md), [Paranoia](../talents/paranoia.md), [Street Fighting](../talents/street-fighting.md), [True Grit](../talents/true-grit.md)
 
@@ -78,7 +78,7 @@ _Source: DW Ark of Lost Souls, p. 122_
 
 **Total TB:** 6
 
-**Skills:** Intimidate (S), Sleight of Hand (Ag)
+**Skills:** [Intimidate](../skills/intimidate-skill.md) (S), [Sleight of Hand](../skills/sleight-of-hand-skill.md) (Ag)
 
 **Talents:** [Bulging Biceps](../talents/bulging-biceps.md), [Crushing Blow](../talents/crushing-blow.md), [Furious Assault](../talents/furious-assault.md), [Hardy](../talents/hardy.md), [Iron Jaw](../talents/iron-jaw.md), [Street Fighting](../talents/street-fighting.md), [True Grit](../talents/true-grit.md)
 

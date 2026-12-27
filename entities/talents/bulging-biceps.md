@@ -3,7 +3,7 @@ title: "Bulging Biceps"
 slug: bulging-biceps
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-26
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [talent, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -44,7 +44,7 @@ Same text in: DW Core Rulebook, p. 115.
 
 ### Black Crusade
 
-Whereas a weaker man would be sent flying when using heavy weapons, the character’s strong physique allows him to remain standing. The character can fire heavy weapons using Semi-Auto Burst or Full Auto Burst without bracing, and he does not suffer the -30 penalty for failing to brace. In addition whenever the character uses the Athletics Heft Special Skill Use (see page 96) he may add +20 to his Athletics Skill Test to reflect his massive muscles.
+Whereas a weaker man would be sent flying when using heavy weapons, the character’s strong physique allows him to remain standing. The character can fire heavy weapons using Semi-Auto Burst or Full Auto Burst without bracing, and he does not suffer the -30 penalty for failing to brace. In addition whenever the character uses the Athletics Heft Special Skill Use (see page 96) he may add +20 to his [Athletics](../skills/athletics-skill.md) Skill Test to reflect his massive muscles.
 
 _Source: BC Core Rulebook, p. 121_
 
@@ -52,6 +52,6 @@ Same text in: OW Core Rulebook, p. 142.
 
 ### Dark Heresy (2nd ed.)
 
-Whereas a weaker man might be sent flying by the recoil of a heavy weapon, this Acolyte’s strong physique allows him to remain standing. He can fire a heavy weapon using Semi-Auto Burst or Full Auto Burst without bracing the weapon, and does not suffer the –30 penalty for failing to brace it. In addition, whenever he uses the Heft special use of the Athletics skill (see page 98) he can add +20 to his Athletics skill test to reflect his powerful musculature.
+Whereas a weaker man might be sent flying by the recoil of a heavy weapon, this Acolyte’s strong physique allows him to remain standing. He can fire a heavy weapon using Semi-Auto Burst or Full Auto Burst without bracing the weapon, and does not suffer the –30 penalty for failing to brace it. In addition, whenever he uses the Heft special use of the [Athletics](../skills/athletics-skill.md) skill (see page 98) he can add +20 to his Athletics skill test to reflect his powerful musculature.
 
 _Source: DH2 Core Rulebook, p. 124_

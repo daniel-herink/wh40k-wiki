@@ -29,7 +29,7 @@ sources:
 
 **Mastered Skills:** Forbidden Lore Mastery, Investigation Mastery
 
-**Skills:** Awareness (Per) +10, Common Lore (Imperium, Administratum) (Int) +20, Common Lore (Ecclesiarchy, Imperial Creed) (Int) +10, Ciphers (Acolyte, Inquisition, Nephren, Adeptus Arbites, Pale Throng) (Int) +10, Common Lore (Adeptus Arbites, Underworld) (Int), Ciphers (Occult) (Int), Literacy (Int) +20, Scholastic Lore (Bureaucracy, Judgement) (Int) +10, Scholastic Lore (Archaic, Philosophy, Occult) (Int), Secret Tongue (Acolyte, Nephren, Volg-Utter, Horned Darkness), Speak Language (High Gothic, Low Gothic) (Int) +20, Trade (Merchant) (Int) +10
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +10, [Common Lore](../skills/common-lore-skill.md) (Imperium, Administratum) (Int) +20, [Common Lore](../skills/common-lore-skill.md) (Ecclesiarchy, Imperial Creed) (Int) +10, [Ciphers](../skills/ciphers-skill.md) (Acolyte, Inquisition, Nephren, Adeptus Arbites, Pale Throng) (Int) +10, [Common Lore](../skills/common-lore-skill.md) (Adeptus Arbites, Underworld) (Int), [Ciphers](../skills/ciphers-skill.md) (Occult) (Int), [Literacy](../skills/literacy-skill.md) (Int) +20, [Scholastic Lore](../skills/scholastic-lore-skill.md) (Bureaucracy, Judgement) (Int) +10, [Scholastic Lore](../skills/scholastic-lore-skill.md) (Archaic, Philosophy, Occult) (Int), [Secret Tongue](../skills/secret-tongue-skill.md) (Acolyte, Nephren, Volg-Utter, Horned Darkness), [Speak Language](../skills/speak-language-skill.md) (High Gothic, Low Gothic) (Int) +20, [Trade](../skills/trade-skill.md) (Merchant) (Int) +10
 
 **Traits:** [Conviction is Strength](../traits/conviction-is-strength.md), The Indomitable Will of the Inquisition
 

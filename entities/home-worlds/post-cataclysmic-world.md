@@ -3,7 +3,7 @@ title: "Post-Cataclysmic World"
 slug: post-cataclysmic-world
 type: home-world
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [ow]
 tags: [home-world, line-ow]
 sources:
@@ -25,7 +25,7 @@ sources:
 
 **Characteristic Modifiers:** +3 to any two of the following Characteristics: Ballistic Skill, Weapon Skill, Perception
 
-**Starting Skills:** Post-cataclysmic world characters start with Awareness, Linguistics (Low Gothic), and Survival.
+**Starting Skills:** Post-cataclysmic world characters start with [Awareness](../skills/awareness-skill.md), [Linguistics](../skills/linguistics-skill.md) (Low Gothic), and [Survival](../skills/survival-skill.md).
 
 **Wounds:** Post-cataclysmic world characters generate their starting Wounds normally.
 
@@ -33,7 +33,7 @@ sources:
 
 #### Resourceful
 
-Characters from post-cataclysmic worlds are used to getting by with whatever is at hand—scavenging food, equipment, and whatever else they might need. Postcataclysmic world Characters gain a +10 bonus to Survival Tests to obtain potable food and water, and to Tech-Use Tests to jury-rig or repair equipment that is not overly advanced, as determined by the GM.
+Characters from post-cataclysmic worlds are used to getting by with whatever is at hand—scavenging food, equipment, and whatever else they might need. Postcataclysmic world Characters gain a +10 bonus to [Survival](../skills/survival-skill.md) Tests to obtain potable food and water, and to [Tech-Use](../skills/tech-use-skill.md) Tests to jury-rig or repair equipment that is not overly advanced, as determined by the GM.
 
 #### Horrors of the Past
 

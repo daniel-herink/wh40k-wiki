@@ -29,7 +29,7 @@ sources:
 
 **Total TB:** 7
 
-**Skills:** Awareness (Per), Concealment (Ag) +10
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Concealment](../skills/concealment-skill.md) (Ag) +10
 
 **Talents:** [Frenzy](../talents/frenzy.md), [Resistance](../talents/resistance.md) (Heat, Psychic Techniques)
 
@@ -48,7 +48,7 @@ sources:
 
 **Berserker:** The Sand Tiger may, as a Full Action, attack with all of its weapons instead of just one, launching itself in a fury of teeth and claws to claim its victim before it can escape. If it does so, it takes a –10 penalty to all attacks.
 
-**Crystal Skeleton:** The true value of the Sand Tiger is its unique crystal endoskeleton, which is exacting to retrieve intact. A character may make a Difficult (–10) Survival Test, with an additional –20 modifier if the creature was killed by weapons dealing Impact or Explosive Damage (the GM may impose additional penalties if the means of killing was even more egregious, such as driving over the Sand Tiger with a Rhino APC). An intact Sand Tiger skeleton has an Availability of Unique. This decreases by one step for every Degree of Failure on the Survival Test.
+**Crystal Skeleton:** The true value of the Sand Tiger is its unique crystal endoskeleton, which is exacting to retrieve intact. A character may make a Difficult (–10) [Survival](../skills/survival-skill.md) Test, with an additional –20 modifier if the creature was killed by weapons dealing Impact or Explosive Damage (the GM may impose additional penalties if the means of killing was even more egregious, such as driving over the Sand Tiger with a Rhino APC). An intact Sand Tiger skeleton has an Availability of Unique. This decreases by one step for every Degree of Failure on the Survival Test.
 
 _Source: RT The Koronus Bestiary, p. 24_
 

@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 8
 
-**Skills:** Awareness (Per), Command (Fel) +10, Dodge (Ag) +20, Intimidate (WP), Parry (WS) +20, Security (Int) +10, Stealth (Ag) +20, Tech-Use (Int) +20
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Command](../skills/command-skill.md) (Fel) +10, [Dodge](../skills/dodge-skill.md) (Ag) +20, [Intimidate](../skills/intimidate-skill.md) (WP), [Parry](../skills/parry-skill.md) (WS) +20, [Security](../skills/security-skill.md) (Int) +10, [Stealth](../skills/stealth-skill.md) (Ag) +20, [Tech-Use](../skills/tech-use-skill.md) (Int) +20
 
 **Talents:** [Air of Authority](../talents/air-of-authority.md), [Baleful Dirge](../talents/baleful-dirge.md), [Combat Master](../talents/combat-master.md), [Disturbing Voice](../talents/disturbing-voice.md), [Lightning Attack](../talents/lightning-attack.md), [Pity the Weak](../talents/pity-the-weak.md), [Step Aside](../talents/step-aside.md), [Swift Attack](../talents/swift-attack.md), [Two-weapon Wielder](../talents/two-weapon-wielder.md) (Melee), [Whirlwind of Death](../talents/whirlwind-of-death.md)
 

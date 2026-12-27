@@ -30,7 +30,7 @@ sources:
 
 **Total TB:** 14
 
-**Skills:** Athletics (S), Dodge (Ag) +10, Intimidate (S) +10, Parry (WS), Survival (Per)
+**Skills:** [Athletics](../skills/athletics-skill.md) (S), [Dodge](../skills/dodge-skill.md) (Ag) +10, [Intimidate](../skills/intimidate-skill.md) (S) +10, [Parry](../skills/parry-skill.md) (WS), [Survival](../skills/survival-skill.md) (Per)
 
 **Talents:** [Ambidextrous](../talents/ambidextrous.md), [Combat Master](../talents/combat-master.md), [Die Hard](../talents/die-hard.md), [Disturbing Voice](../talents/disturbing-voice.md), [Hard Target](../talents/hard-target.md), [Iron Jaw](../talents/iron-jaw.md), [Leap Up](../talents/leap-up.md), [Lightning Attack](../talents/lightning-attack.md), [Lightning Reflexes](../talents/lightning-reflexes.md), [Preternatural Speed](../talents/preternatural-speed.md), [Psy Rating](../talents/psy-rating.md) (6), [Swift Attack](../talents/swift-attack.md)
 

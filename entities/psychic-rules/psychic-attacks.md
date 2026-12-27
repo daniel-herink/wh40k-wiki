@@ -3,7 +3,7 @@ title: "Psychic Attacks"
 slug: psychic-attacks
 type: psychic-rules
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [bc, ow, dh2]
 tags: [psychic-rules, line-bc, line-ow, line-dh2]
 sources:
@@ -22,7 +22,7 @@ Many attack powers are one of four types: Psychic Bolt, Barrage, Storm or Blast.
 
 A number of powers produce blasts or bolts of energy that inflict direct harm in a manner not dissimilar to a weapon. Powers of this type all follow the same basic rules. The psyker must nominate a single target within range and line of sight; if the Focus Power Test is successful, then the target has been successfully hit. There are three further variations on this: Psychic Barrages, Psychic Storms, and Psychic Blasts.
 
-Psychic Bolts of all kinds may be dodged as if they were any other kind of ranged attack. A successful Dodge Test is sufficient to avoid a normal Psychic Bolt. Dodging a Psychic Storm or Psychic Blast is resolved in the same way as dodging Auto-Fire or Area Effect Attacks (see page 235).
+Psychic Bolts of all kinds may be dodged as if they were any other kind of ranged attack. A successful [Dodge](../skills/dodge-skill.md) Test is sufficient to avoid a normal Psychic Bolt. Dodging a Psychic Storm or Psychic Blast is resolved in the same way as dodging Auto-Fire or Area Effect Attacks (see page 235).
 
 ### Psychic Barrage (BC)
 
@@ -42,7 +42,7 @@ _Source: BC Core Rulebook, p. 210_
 
 ### Psychic Bolt (OW)
 
-A number of powers produce blasts or bolts of energy that inflict direct harm in a manner not dissimilar to a weapon. Powers of this type all follow the same basic rules. The psyker must nominate a single target within range and line of sight; if the Focus Power Test is successful, then the target has been successfully hit. There are three further variations on this: Psychic Barrages, Psychic Storms, and Psychic Blasts. Psychic Bolts of all kinds may be dodged as if they were any other kind of ranged attack. A successful Dodge Test is sufficient to avoid a normal Psychic Bolt. Dodging a Psychic Storm or Psychic Blast is resolved in the same way as dodging Auto-Fire or Area Effect Attacks (see page 244).
+A number of powers produce blasts or bolts of energy that inflict direct harm in a manner not dissimilar to a weapon. Powers of this type all follow the same basic rules. The psyker must nominate a single target within range and line of sight; if the Focus Power Test is successful, then the target has been successfully hit. There are three further variations on this: Psychic Barrages, Psychic Storms, and Psychic Blasts. Psychic Bolts of all kinds may be dodged as if they were any other kind of ranged attack. A successful [Dodge](../skills/dodge-skill.md) Test is sufficient to avoid a normal Psychic Bolt. Dodging a Psychic Storm or Psychic Blast is resolved in the same way as dodging Auto-Fire or Area Effect Attacks (see page 244).
 
 ### Psychic Barrage (OW)
 
@@ -62,7 +62,7 @@ _Source: OW Core Rulebook, p. 227_
 
 ### Psychic Bolt (DH2)
 
-A number of powers produce blasts or energy bolts that inflict harm in a manner not dissimilar to a weapon. These powers all follow the same basic rules. The psyker must nominate a single target within range and line of sight; if the Focus Power test is successful, then the target is hit. See page 226 to determine the Hit Location, using the Focus Power test as the attack test. There are three further variations on this: Psychic Barrages, Psychic Storms, and Psychic Blasts. Psychic Bolts of all kinds can be dodged as if they were any other kind of ranged attack. A successful Dodge test is sufficient to avoid a normal Psychic Bolt. Dodging a Psychic Storm or Psychic Blast is resolved in the same way as dodging Auto-Fire or Area Effect attacks, respectively (see page 220).
+A number of powers produce blasts or energy bolts that inflict harm in a manner not dissimilar to a weapon. These powers all follow the same basic rules. The psyker must nominate a single target within range and line of sight; if the Focus Power test is successful, then the target is hit. See page 226 to determine the Hit Location, using the Focus Power test as the attack test. There are three further variations on this: Psychic Barrages, Psychic Storms, and Psychic Blasts. Psychic Bolts of all kinds can be dodged as if they were any other kind of ranged attack. A successful [Dodge](../skills/dodge-skill.md) test is sufficient to avoid a normal Psychic Bolt. Dodging a Psychic Storm or Psychic Blast is resolved in the same way as dodging Auto-Fire or Area Effect attacks, respectively (see page 220).
 
 ### Psychic Barrage (DH2)
 

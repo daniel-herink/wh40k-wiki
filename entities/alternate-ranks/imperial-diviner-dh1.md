@@ -3,7 +3,7 @@ title: "Imperial Diviner (DH1)"
 slug: imperial-diviner-dh1
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh1]
 tags: [alternate-rank, line-dh1]
 sources:
@@ -19,7 +19,7 @@ sources:
 
 Imperial Diviners are Sanctioned Psykers who have focused their powers and abilities on the hazardous and fickle art of prophecy and prediction. This is a dangerous path, fraught not only with the difficulties and inaccuracies of foretelling itself, but also holds great risks to the sanity and soul of the Psyker involved. The rewards however can be great, and for many radical Inquisitors, the chance to detect and purge the guilty before they have the chance to commit their atrocities is more than worth the risk. The prediction of the future, or to be more accurate the foreshadowing of things that may yet come to pass as might be imagined is a thing of great an interest to many within the Inquisition, just as it is to the Chaos Cult, witch, or indeed any other member of the Imperium’s great and powerful who lend credence to the diviner’s abilities. Such prognostications are never fully reliable however, and for many who distrust such arts, particularly those in the Puritan factions of the Holy Ordos, one might as well listen to the lies that pour direct from a Daemon’s mouth as trust a diviner’s visions. Many of those who have gazed long into the Warp for answers and omens have been changed profoundly and come to know things that no mortal mind should for sanity’s sake. Some break and flee in terror from their visions, or succumb to madness, while others endure but come to view their gifts as an agonising curse, and yet one they can neither resist nor escape. A few, despite the assurance of their Imperial sanctioning come to embrace what the Warp shows them, and in doing so may damn their very souls. Of all the radical Calixian factions, the little understood and highly secretive sect known as the Ocularians are singularly obsessed with foretelling and the casting and fulfilment of Prophecies, and many of Imperial Diviners found within the Inquisition’s ranks in the sector count among their number. However, other factions, notably the Xanthites and certain fringe followers of the Istvaanian doctrine, are also known to employ diviners of their own.
 
-Becoming an Imperial Diviner simply requires a conscious choice on the part of a character with a suitable divinatory power to hone their psychic perceptions and open their minds more fully to the Empyrean seas beyond. This of course can prove dangerous. When this career choice is first taken, the character must take a Difficult (–10) Psyniscience Test to represent the meditative and revelatory processes involved. If this is failed they suffer 2d5 Insanity points. (They may then enter this career option regardless of the result of this roll).
+Becoming an Imperial Diviner simply requires a conscious choice on the part of a character with a suitable divinatory power to hone their psychic perceptions and open their minds more fully to the Empyrean seas beyond. This of course can prove dangerous. When this career choice is first taken, the character must take a Difficult (–10) [Psyniscience](../skills/psyniscience-skill.md) Test to represent the meditative and revelatory processes involved. If this is failed they suffer 2d5 Insanity points. (They may then enter this career option regardless of the result of this roll).
 
 To progress as an Imperial Diviner is to have survived gazing into the seething Chaos of the Warp time and again, and the Psyker must become partly inured to its visions or have long since succumbed to madness. Whenever called on to suffer Corruption Points due to Warp Shock (See page 238 of Dark Heresy) or similar circumstances, they reduce the amount taken by –1.
 
@@ -49,15 +49,15 @@ Divination Foci
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Ciphers (Occult) | 100 | Skill | — |
-| Ciphers (Occult) +10 | 200 | Skill | Ciphers (Occult) +10 |
-| Ciphers (Occult) +20 | 300 | Skill | Ciphers (Occult) +20 |
+| [Ciphers](../skills/ciphers-skill.md) (Occult) | 100 | Skill | — |
+| [Ciphers](../skills/ciphers-skill.md) (Occult) +10 | 200 | Skill | Ciphers (Occult) +10 |
+| [Ciphers](../skills/ciphers-skill.md) (Occult) +20 | 300 | Skill | Ciphers (Occult) +20 |
 | [Discipline Focus (Divination)](../talents/discipline-focus.md) | 100 | Talent | Psy Rating 3 |
 | Forbidden Lore (Warp) | 100 | Talent | — |
 | Forbidden Lore (Warp) +10 | 200 | Talent | Forbidden Lore (Warp) |
 | Forbidden Lore (Warp) +20 | 300 | Talent | Forbidden Lore (Warp)+10 |
-| Invocation +10 | 100 | Skill | Invocation |
-| Invocation +20 | 100 | Skill | Invocation +10 |
+| [Invocation](../skills/invocation-skill.md) +10 | 100 | Skill | Invocation |
+| [Invocation](../skills/invocation-skill.md) +20 | 100 | Skill | Invocation +10 |
 | [Psychic Power](../talents/psychic-power.md) | 100 | Talent | — |
 | Scholastic Lore (Numerology) | 100 | Talent | — |
 | Scholastic Lore (Numerology) +10 | 200 | Talent | Scholastic Lore (Numerology) |

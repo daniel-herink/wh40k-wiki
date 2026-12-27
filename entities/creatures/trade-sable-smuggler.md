@@ -30,7 +30,7 @@ sources:
 
 **Armour:** 3 on all locations, total defence 6
 
-**Skills:** Athletics (S), Awareness (Per), Navigate (Surface) (Int) +10
+**Skills:** [Athletics](../skills/athletics-skill.md) (S), [Awareness](../skills/awareness-skill.md) (Per), [Navigate](../skills/navigate-skill.md) (Surface) (Int) +10
 
 **Talents:** [Quick Draw](../talents/quick-draw.md), [Double Team](../talents/double-team.md)
 

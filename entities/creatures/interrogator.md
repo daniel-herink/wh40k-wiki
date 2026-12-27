@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 10
 
-**Skills:** Awareness (Per), Common Lore (Imperium) (Int), Forbidden Lore (Inquisition) (Int), Inquiry (Fel), Interrogation (WP), Intimidate (S), Literacy, Scholastic Lore (Bureaucracy, Imperial Creed) (Int), Scrutiny (Per), Speak Language (High Gothic, Low Gothic) (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Common Lore](../skills/common-lore-skill.md) (Imperium) (Int), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Inquisition) (Int), [Inquiry](../skills/inquiry-skill.md) (Fel), [Interrogation](../skills/interrogation-skill.md) (WP), [Intimidate](../skills/intimidate-skill.md) (S), [Literacy](../skills/literacy-skill.md), [Scholastic Lore](../skills/scholastic-lore-skill.md) (Bureaucracy, Imperial Creed) (Int), [Scrutiny](../skills/scrutiny-skill.md) (Per), [Speak Language](../skills/speak-language-skill.md) (High Gothic, Low Gothic) (Int)
 
 **Talents:** [Armour of Contempt](../talents/armour-of-contempt.md), [Orthoproxy](../talents/orthoproxy.md), [Takedown](../talents/takedown.md)
 

@@ -33,7 +33,7 @@ sources:
 | Armour | — | 3 | 3 | 3 | 3 | 3 |
 | Total defence | 4 | 7 | 7 | 7 | 7 | 7 |
 
-**Skills:** Awareness (Per), Dodge (Ag) +10
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Dodge](../skills/dodge-skill.md) (Ag) +10
 
 **Talents:** [Independent Targeting](../talents/independent-targeting.md), [Quick Draw](../talents/quick-draw.md), [Rapid Reload](../talents/rapid-reload.md), [Two-Weapon Wielder](../talents/two-weapon-wielder.md)
 

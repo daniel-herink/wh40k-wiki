@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 8
 
-**Skills:** Awareness (Per), Concealment (Ag) +10
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Concealment](../skills/concealment-skill.md) (Ag) +10
 
 **Traits:** [Amorphous](../traits/amorphous.md), [Fear](../traits/fear.md) (1), [Improved Natural Weapons](../traits/improved-natural-weapons.md), [Size](../traits/size.md) (Hulking), [Strange Physiology](../traits/strange-physiology.md), [Sturdy](../traits/sturdy.md), [Unnatural Senses](../traits/unnatural-senses.md), [Unnatural Strength](../traits/unnatural-characteristic.md) (x2), [Unnatural Toughness](../traits/unnatural-characteristic.md) (x2)
 

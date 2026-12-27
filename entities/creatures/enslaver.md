@@ -37,7 +37,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Wounds:** 25
 
-**Skills:** Awareness (Per) +10, Psyniscience (Per) +20
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +10, [Psyniscience](../skills/psyniscience-skill.md) (Per) +20
 
 **Talents:** [Favoured by the Warp](../talents/favoured-by-the-warp.md), [Psy Rating](../talents/psy-rating.md) 6
 
@@ -55,7 +55,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Creature of the Warp:** Enslavers never invoke Psychic Phenomena.
 
-**Warp Gate:** Enslavers need a warp-gate to enter the material universe from the Warp. First, an Enslaver must succeed at a Very Hard (-30) Psyniscience Test in order to locate a suitable Psyker upon a single planet. Next, three Enslavers focus their efforts upon this Psyker. One Enslaver makes a single Hard (-20) Willpower Test, assisted by the other two Enslavers. For every degree of success, the target Psyker gains 1 level of Fatigue which cannot be removed. Once the target lapses into permanent unconsciousness, its flesh begins to transform into an Enslaver Gate, mutating over 1d10 rounds until finally forming a stable entryway for three Enslavers to enter the material realm (note that only those three Enslavers can use that Gate, in the case of multiple Gates in play). The Gate has Toughness 40, 20 Wounds, and no Armour for purposes of destruction. Only by total destruction can its use be stopped.
+**Warp Gate:** Enslavers need a warp-gate to enter the material universe from the Warp. First, an Enslaver must succeed at a Very Hard (-30) [Psyniscience](../skills/psyniscience-skill.md) Test in order to locate a suitable Psyker upon a single planet. Next, three Enslavers focus their efforts upon this Psyker. One Enslaver makes a single Hard (-20) Willpower Test, assisted by the other two Enslavers. For every degree of success, the target Psyker gains 1 level of Fatigue which cannot be removed. Once the target lapses into permanent unconsciousness, its flesh begins to transform into an Enslaver Gate, mutating over 1d10 rounds until finally forming a stable entryway for three Enslavers to enter the material realm (note that only those three Enslavers can use that Gate, in the case of multiple Gates in play). The Gate has Toughness 40, 20 Wounds, and no Armour for purposes of destruction. Only by total destruction can its use be stopped.
 
 **Enslavement:** This psychic power works in the same manner as Dominate, but if successful, the target can only break free with another Opposing Willpower Test at a -20 penalty. Once a target is Enslaved, the Enslaver can then target another living creature each at the beginning of each Round (the GM should keep track of which Enslavers are controlling which Acolytes or NPCs). Issuing orders to those Enslaved is a Half Action for the Enslaver, no matter how many are currently under its control.
 
@@ -93,7 +93,7 @@ _Source: DH1 Creatures Anathema, p. 89–90_
 
 **Armour:** None
 
-**Skills:** Awareness (Per) +10, Psyniscience (Per) +20
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +10, [Psyniscience](../skills/psyniscience-skill.md) (Per) +20
 
 **Talents:** [Bastion of Iron Will](../talents/bastion-of-iron-will.md), [Combat Formation](../talents/combat-formation.md), [Improved Warp Sense](../talents/improved-warp-sense.md), [Psy Rating](../talents/psy-rating.md) (6), [Resistance](../talents/resistance.md) (Psychic Powers), [Strong Minded](../talents/strong-minded.md), [Warp Sense](../talents/warp-sense.md)
 

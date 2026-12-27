@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 4
 
-**Skills:** Awareness (Per), Charm (Fel) +30, Deceive (Fel) +20, Dodge (Ag)+20, Inquiry (Fel) +20, Interrogation (WP) +20, Intimidate (WP) +20, Medicae (Int) +10, Psyniscience (Per) +30, Scrutiny (Per) +20, Stealth (Ag) +10
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Charm](../skills/charm-skill.md) (Fel) +30, [Deceive](../skills/deceive-skill.md) (Fel) +20, [Dodge](../skills/dodge-skill.md) (Ag)+20, [Inquiry](../skills/inquiry-skill.md) (Fel) +20, [Interrogation](../skills/interrogation-skill.md) (WP) +20, [Intimidate](../skills/intimidate-skill.md) (WP) +20, [Medicae](../skills/medicae-skill.md) (Int) +10, [Psyniscience](../skills/psyniscience-skill.md) (Per) +30, [Scrutiny](../skills/scrutiny-skill.md) (Per) +20, [Stealth](../skills/stealth-skill.md) (Ag) +10
 
 **Talents:** [Mimic](../talents/mimic.md), [Psy Rating](../talents/psy-rating.md) (6), [Swift Attack](../talents/swift-attack.md)
 

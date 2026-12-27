@@ -41,7 +41,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Total TB:** 4.
 
-**Skills:** Athletics (S), Awareness (Per), Charm (Fel) +10, Command (Fel), Common Lore (Calixis Sector, Severan Dominate, Spinward Front, War) (Int), Deceive (Fel) +10, Dodge (Ag), Inquiry (Fel) +10, Interrogation (WP), Intimidate (S) +10, Linguistics (High Gothic, Low Gothic, Severan Dominate Codes) (Int) +10, Navigate (Surface) (Int), Parry (WS) +10, Scrutiny (Per)
+**Skills:** [Athletics](../skills/athletics-skill.md) (S), [Awareness](../skills/awareness-skill.md) (Per), [Charm](../skills/charm-skill.md) (Fel) +10, [Command](../skills/command-skill.md) (Fel), [Common Lore](../skills/common-lore-skill.md) (Calixis Sector, Severan Dominate, Spinward Front, War) (Int), [Deceive](../skills/deceive-skill.md) (Fel) +10, [Dodge](../skills/dodge-skill.md) (Ag), [Inquiry](../skills/inquiry-skill.md) (Fel) +10, [Interrogation](../skills/interrogation-skill.md) (WP), [Intimidate](../skills/intimidate-skill.md) (S) +10, [Linguistics](../skills/linguistics-skill.md) (High Gothic, Low Gothic, Severan Dominate Codes) (Int) +10, [Navigate](../skills/navigate-skill.md) (Surface) (Int), [Parry](../skills/parry-skill.md) (WS) +10, [Scrutiny](../skills/scrutiny-skill.md) (Per)
 
 **Talents:** [Air of Authority](../talents/air-of-authority.md), [Nerves of Steel](../talents/nerves-of-steel.md), [Quick Draw](../talents/quick-draw.md), [Swift Attack](../talents/swift-attack.md), [Two-Weapon Wielder](../talents/two-weapon-wielder.md) (Melee, Ranged)
 
@@ -84,7 +84,7 @@ _Source: OW Final Testament, p. 127_
 
 **Total TB:** 4.
 
-**Skills:** Athletics (S), Awareness (Per), Charm (Fel) +10, Command +30 (Fel), Common Lore (Calixis Sector, Severan Dominate, Spinward Front, War) (Int), Deceive (Fel) +10, Dodge (Ag), Inquiry (Fel) +10, Interrogation (WP), Intimidate (S) +10, Linguistics (High Gothic, Low Gothic, Severan Dominate Codes) (Int) +10, Navigate (Surface) (Int), Parry (WS) +10, Scrutiny (Per)
+**Skills:** [Athletics](../skills/athletics-skill.md) (S), [Awareness](../skills/awareness-skill.md) (Per), [Charm](../skills/charm-skill.md) (Fel) +10, [Command](../skills/command-skill.md) +30 (Fel), [Common Lore](../skills/common-lore-skill.md) (Calixis Sector, Severan Dominate, Spinward Front, War) (Int), [Deceive](../skills/deceive-skill.md) (Fel) +10, [Dodge](../skills/dodge-skill.md) (Ag), [Inquiry](../skills/inquiry-skill.md) (Fel) +10, [Interrogation](../skills/interrogation-skill.md) (WP), [Intimidate](../skills/intimidate-skill.md) (S) +10, [Linguistics](../skills/linguistics-skill.md) (High Gothic, Low Gothic, Severan Dominate Codes) (Int) +10, [Navigate](../skills/navigate-skill.md) (Surface) (Int), [Parry](../skills/parry-skill.md) (WS) +10, [Scrutiny](../skills/scrutiny-skill.md) (Per)
 
 **Talents:** [Air of Authority](../talents/air-of-authority.md), For Duke and Dominate!, [Nerves of Steel](../talents/nerves-of-steel.md), [Swift Attack](../talents/swift-attack.md), [Two-Weapon Wielder](../talents/two-weapon-wielder.md) (Melee, Ranged)
 

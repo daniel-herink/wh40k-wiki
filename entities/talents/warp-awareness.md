@@ -3,7 +3,7 @@ title: "Warp Awareness"
 slug: warp-awareness
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-26
 lines: [dh2]
 tags: [talent, line-dh2]
 sources:
@@ -22,6 +22,6 @@ sources:
 
 The Astropath’s psychic senses are unparalleled, perceiving the ripples of the Warp as easily as a normal man sees light and dark.
 
-Effect: The Astropath may use his Psyniscience skill in place of his Awareness skill for Awareness tests.
+Effect: The Astropath may use his [Psyniscience](../skills/psyniscience-skill.md) skill in place of his [Awareness](../skills/awareness-skill.md) skill for Awareness tests.
 
 _Source: DH2 Enemies Beyond, p. 38_

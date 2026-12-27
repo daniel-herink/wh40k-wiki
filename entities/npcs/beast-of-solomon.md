@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 36
 
-**Skills:** Awareness (Per) +20, Concealment (Ag) +20, Silent Move (Ag) +20, Climb (S) +20, Tracking (Int) +20
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +20, [Concealment](../skills/concealment-skill.md) (Ag) +20, [Silent Move](../skills/silent-move-skill.md) (Ag) +20, [Climb](../skills/climb-skill.md) (S) +20, [Tracking](../skills/tracking-skill.md) (Int) +20
 
 **Talents:** [Fearless](../talents/fearless.md), [Heightened Sense](../talents/heightened-senses.md) (Hearing, Smell), [Lightning Attack](../talents/lightning-attack.md), [Sprint](../talents/sprint.md), [Swift Attack](../talents/swift-attack.md)
 
@@ -44,7 +44,7 @@ _Includes Strength Bonus._
 
 ### Special rules
 
-**Vulnerable Spot:** The beast is vulnerable to hits to its un- armoured “soft underbelly” between its carapace plates that is only exposed when it rears up. This area can only be noticed with a successful Difficult (–10) Awareness Skill Test and can only be hit by a Called Shot (–20). If the hit is successful, the Damage is applied to the body and is not reduced by the Beast’s armour or Toughness Bonus.
+**Vulnerable Spot:** The beast is vulnerable to hits to its un- armoured “soft underbelly” between its carapace plates that is only exposed when it rears up. This area can only be noticed with a successful Difficult (–10) [Awareness](../skills/awareness-skill.md) Skill Test and can only be hit by a Called Shot (–20). If the hit is successful, the Damage is applied to the body and is not reduced by the Beast’s armour or Toughness Bonus.
 
 **Bodily Elasticity:** Despite its great size, the Beast can force itself bonelessly through far smaller spaces than might be imagined, seeming to ooze and writhe through shattered piping, elevator shafts, and ducting at will. It may pass through apertures as if human sized, it suffers no impediment for rough terrain, and it may climb vertically and cling to any surface it can find purchase on.
 

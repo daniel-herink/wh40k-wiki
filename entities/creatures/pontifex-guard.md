@@ -25,7 +25,7 @@ sources:
 
 **Wounds:** 25
 
-**Skills:** Acrobatics (Ag), Awareness (Per) +20, Command (Fel), Common Lore (Jericho Reach) (Int), Concealment (Ag) +10, Dodge (Ag), Evaluate (Int), Forbidden Lore (Heresy) (Int), Intimidate (Str) +10, Scrutiny (Per) +10, Search (Per) +10, Security (Ag), Silent Move (Ag) +10, Speak Language (High Gothic, Low Gothic) (Int), Tracking (Int)
+**Skills:** [Acrobatics](../skills/acrobatics-skill.md) (Ag), [Awareness](../skills/awareness-skill.md) (Per) +20, [Command](../skills/command-skill.md) (Fel), [Common Lore](../skills/common-lore-skill.md) (Jericho Reach) (Int), [Concealment](../skills/concealment-skill.md) (Ag) +10, [Dodge](../skills/dodge-skill.md) (Ag), [Evaluate](../skills/evaluate-skill.md) (Int), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Heresy) (Int), [Intimidate](../skills/intimidate-skill.md) (Str) +10, [Scrutiny](../skills/scrutiny-skill.md) (Per) +10, [Search](../skills/search-skill.md) (Per) +10, [Security](../skills/security-skill.md) (Ag), [Silent Move](../skills/silent-move-skill.md) (Ag) +10, [Speak Language](../skills/speak-language-skill.md) (High Gothic, Low Gothic) (Int), [Tracking](../skills/tracking-skill.md) (Int)
 
 **Talents:** [Assassin Strike](../talents/assassin-strike.md), [Blademaster](../talents/blademaster.md), [Chem Geld](../talents/chem-geld.md), [Counter Attack](../talents/counter-attack.md), [Crushing Blow](../talents/crushing-blow.md), [Deflect Shot](../talents/deflect-shot.md), [Disarm](../talents/disarm.md), [Double Team](../talents/double-team.md), [Heightened Senses](../talents/heightened-senses.md) (Sound), [Light Sleeper](../talents/light-sleeper.md), [Lightning Reflexes](../talents/lightning-reflexes.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Power), [Nerves of Steel](../talents/nerves-of-steel.md), [Pistol Weapon Training](../talents/pistol-weapon-training.md) (Bolt), [Precise Blow](../talents/precise-blow.md), [Preternatural Speed](../talents/preternatural-speed.md)
 
@@ -41,7 +41,7 @@ sources:
 
 ### Special rules
 
-**Ultimate Sacrifice:** The Pontifex Guard are utterly dedicated to the protection of their master, and if necessary will sacrifice their own lives for his. Any Pontifex Guard within 4 metres of an [Apostate Cardinal](../creatures/apostate-cardinal.md) may use his Combat Shield to make a Parry Test as a Reaction to block an attack made against his master. If successful, the Apostate Cardinal may then disengage and make a Run Move as an immediate Free Action.
+**Ultimate Sacrifice:** The Pontifex Guard are utterly dedicated to the protection of their master, and if necessary will sacrifice their own lives for his. Any Pontifex Guard within 4 metres of an [Apostate Cardinal](../creatures/apostate-cardinal.md) may use his Combat Shield to make a [Parry](../skills/parry-skill.md) Test as a Reaction to block an attack made against his master. If successful, the Apostate Cardinal may then disengage and make a Run Move as an immediate Free Action.
 
 _Source: DW Mark of the Xenos, p. 85_
 

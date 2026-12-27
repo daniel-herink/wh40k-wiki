@@ -26,7 +26,7 @@ sources:
 
 **Armour:** None
 
-**Skills:** Awareness (Per) +10, Concealment (Ag) +20, Dodge (Ag) +20, Intimidate (S) +20, Lore: Forbidden (Daemons) (Int) +10, Psyniscience (Per) +10, Silent Move (Ag) +20, Speak Language (All) (Int) +10
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +10, [Concealment](../skills/concealment-skill.md) (Ag) +20, [Dodge](../skills/dodge-skill.md) (Ag) +20, [Intimidate](../skills/intimidate-skill.md) (S) +20, [Lore: Forbidden](../skills/forbidden-lore-skill.md) (Daemons) (Int) +10, [Psyniscience](../skills/psyniscience-skill.md) (Per) +10, [Silent Move](../skills/silent-move-skill.md) (Ag) +20, [Speak Language](../skills/speak-language-skill.md) (All) (Int) +10
 
 **Talents:** [Assassin’s Strike](../talents/assassin-strike.md), [Crippling Strike](../talents/crippling-strike.md), [Crushing Blow](../talents/crushing-blow.md), [Improved Warp Sense](../talents/improved-warp-sense.md), [Lightning Attack](../talents/lightning-attack.md), [Psy Rating](../talents/psy-rating.md) 6, [Swift Attack](../talents/swift-attack.md), [Warp Sense](../talents/warp-sense.md)
 

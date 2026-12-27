@@ -43,7 +43,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Total TB:** 4
 
-**Skills:** Acrobatics (Ag), Awareness (Per), Command (Fel), Deceive (Fel), Dodge (Ag) +10, Intimidate (S), Parry (WS)+10, Scrutiny (Per), Slight of Hand (Ag), Stealth (Ag)
+**Skills:** [Acrobatics](../skills/acrobatics-skill.md) (Ag), [Awareness](../skills/awareness-skill.md) (Per), [Command](../skills/command-skill.md) (Fel), [Deceive](../skills/deceive-skill.md) (Fel), [Dodge](../skills/dodge-skill.md) (Ag) +10, [Intimidate](../skills/intimidate-skill.md) (S), [Parry](../skills/parry-skill.md) (WS)+10, [Scrutiny](../skills/scrutiny-skill.md) (Per), [Slight of Hand](../skills/sleight-of-hand-skill.md) (Ag), [Stealth](../skills/stealth-skill.md) (Ag)
 
 **Talents:** [Ambidextrous](../talents/ambidextrous.md), [Blademaster](../talents/blademaster.md), [Combat Master](../talents/combat-master.md), [Counter Attack](../talents/counter-attack.md), [Crippling Strike](../talents/crippling-strike.md), [Disarm](../talents/disarm.md), [Hammer Blow](../talents/hammer-blow.md), [Hard Target](../talents/hard-target.md), [Leap Up](../talents/leap-up.md), [Lightning Reflexes](../talents/lightning-reflexes.md), [Pity the Weak](../talents/pity-the-weak.md), [Sure Strike](../talents/sure-strike.md), [Swift Attack](../talents/swift-attack.md)
 
@@ -83,7 +83,7 @@ _Source: BC Core Rulebook, p. 375_
 
 **Total TB:** 4
 
-**Skills:** Athletics (S), Awareness (Per) +10, Command (Fel), Dodge (Ag), Intimidate (S) +20, Parry (WS) +20, Scrutiny (Per) +10, Stealth (Ag)
+**Skills:** [Athletics](../skills/athletics-skill.md) (S), [Awareness](../skills/awareness-skill.md) (Per) +10, [Command](../skills/command-skill.md) (Fel), [Dodge](../skills/dodge-skill.md) (Ag), [Intimidate](../skills/intimidate-skill.md) (S) +20, [Parry](../skills/parry-skill.md) (WS) +20, [Scrutiny](../skills/scrutiny-skill.md) (Per) +10, [Stealth](../skills/stealth-skill.md) (Ag)
 
 **Talents:** [Ambidextrous](../talents/ambidextrous.md), [Cold Hearted](../talents/cold-hearted.md), [Combat Master](../talents/combat-master.md), [Disturbing Voice](../talents/disturbing-voice.md), [Hard Target](../talents/hard-target.md), [Heightened Senses](../talents/heightened-senses.md) (Hearing, Sight), [Jaded](../talents/jaded.md), [Leap Up](../talents/leap-up.md), [Light Sleeper](../talents/light-sleeper.md), [Lightning Attack](../talents/lightning-attack.md), [Lightning Reflexes](../talents/lightning-reflexes.md), [Nerves of Steel](../talents/nerves-of-steel.md), [Paranoia](../talents/paranoia.md), [Precise Blow](../talents/precise-blow.md), [Rapid Reaction](../talents/rapid-reaction.md), [Sure Strike](../talents/sure-strike.md), [Swift Attack](../talents/swift-attack.md), [Two-Weapon Wielder](../talents/two-weapon-wielder.md) (Melee)
 
@@ -149,7 +149,7 @@ _Source: OW Enemies of the Imperium, p. 91–92_
 
 **Armour:** 4 on all locations, total defence 8
 
-**Skills:** Athletics (S), Awareness (Per) +10, Command (Fel), Dodge (Ag), Intimidate (S) +20, Parry (WS) +20, Scrutiny (Per) +10, Stealth (Ag)
+**Skills:** [Athletics](../skills/athletics-skill.md) (S), [Awareness](../skills/awareness-skill.md) (Per) +10, [Command](../skills/command-skill.md) (Fel), [Dodge](../skills/dodge-skill.md) (Ag), [Intimidate](../skills/intimidate-skill.md) (S) +20, [Parry](../skills/parry-skill.md) (WS) +20, [Scrutiny](../skills/scrutiny-skill.md) (Per) +10, [Stealth](../skills/stealth-skill.md) (Ag)
 
 **Talents:** [Ambidextrous](../talents/ambidextrous.md), [Catfall](../talents/catfall.md), [Combat Master](../talents/combat-master.md), [Crushing Blow](../talents/crushing-blow.md), [Disarm](../talents/disarm.md), [Keen Intuition](../talents/keen-intuition.md), [Killing Strike](../talents/killing-strike.md), [Step Aside](../talents/step-aside.md)
 

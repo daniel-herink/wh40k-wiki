@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 7
 
-**Skills:** Awareness (Int), Common Knowledge (Imperium) (Int) +10, Forbidden Knowledge (Warp) (Int) +20, Forbidden Lore (Mutants, Psykers) (Int), Logic (Int) +10, Navigation (Stellar, Warp) (Int) +20, Pilot (Spacecraft) (Ag), Psyniscience (Per) +20, Scholastic Knowledge (Astromancy, Interstellar Cartography) (Int) +20, Speak Language (Low Gothic, High Gothic) (Int) +10, Secret Language (Navis Nobilite) (Int) +10
+**Skills:** [Awareness](../skills/awareness-skill.md) (Int), [Common Knowledge](../skills/common-lore-skill.md) (Imperium) (Int) +10, [Forbidden Knowledge](../skills/forbidden-lore-skill.md) (Warp) (Int) +20, [Forbidden Lore](../skills/forbidden-lore-skill.md) (Mutants, Psykers) (Int), [Logic](../skills/logic-skill.md) (Int) +10, [Navigation](../skills/navigation-skill.md) (Stellar, Warp) (Int) +20, [Pilot](../skills/pilot-skill.md) (Spacecraft) (Ag), [Psyniscience](../skills/psyniscience-skill.md) (Per) +20, [Scholastic Knowledge](../skills/scholastic-lore-skill.md) (Astromancy, Interstellar Cartography) (Int) +20, [Speak Language](../skills/speak-language-skill.md) (Low Gothic, High Gothic) (Int) +10, [Secret Language](../skills/secret-tongue-skill.md) (Navis Nobilite) (Int) +10
 
 **Gear:** Ragged prisoner’s jump suit
 

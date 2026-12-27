@@ -33,7 +33,7 @@ sources:
 | Armour | 2 | 2 | 2 | 3 | 2 | 2 |
 | Total defence | 5 | 5 | 5 | 6 | 5 | 5 |
 
-**Skills:** Command (Fel), Deceive (Fel) +10, Dodge (Ag) +10, Intimidate (S)
+**Skills:** [Command](../skills/command-skill.md) (Fel), [Deceive](../skills/deceive-skill.md) (Fel) +10, [Dodge](../skills/dodge-skill.md) (Ag) +10, [Intimidate](../skills/intimidate-skill.md) (S)
 
 **Talents:** [Double Team](../talents/double-team.md), [Takedown](../talents/takedown.md)
 

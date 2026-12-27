@@ -25,7 +25,7 @@ sources:
 
 **Wounds:** 12
 
-**Skills:** Climb (S), Common Lore (Local) (Int), Speak Language (Low Gothic) (Int), Survival (Int)
+**Skills:** [Climb](../skills/climb-skill.md) (S), [Common Lore](../skills/common-lore-skill.md) (Local) (Int), [Speak Language](../skills/speak-language-skill.md) (Low Gothic) (Int), [Survival](../skills/survival-skill.md) (Int)
 
 **Talents:** [Basic Weapon Training](../talents/basic-weapon-training.md) (Primitive, SP), [Melee Weapon Training](../talents/melee-weapon-training.md) (Primitive)
 
@@ -41,7 +41,7 @@ sources:
 
 **Clawed/Fanged:** The mutant gains razor claws, a fanged maw, barbed flesh or some other form of natural weapon. It gains the Natural Weapon trait (either I or R Damage).
 
-**Multiple Appendages:** The mutant has sprouted additional functioning limbs in the shape of arms, tentacles or a prehensile tail (or tails). It gains the Ambidextrous and Two-Weapon Wielder talents, and a +10 bonus on Climb Tests and Grapple attacks.
+**Multiple Appendages:** The mutant has sprouted additional functioning limbs in the shape of arms, tentacles or a prehensile tail (or tails). It gains the Ambidextrous and Two-Weapon Wielder talents, and a +10 bonus on [Climb](../skills/climb-skill.md) Tests and Grapple attacks.
 
 _Source: DH1 Purge the Unclean, p. 131_
 

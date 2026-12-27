@@ -3,7 +3,7 @@ title: "Chameleon"
 slug: chameleon
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh1]
 tags: [psychic-power, minor-psychic-powers, line-dh1]
 sources:
@@ -28,6 +28,6 @@ Discipline: [Minor Psychic Powers](../psychic-disciplines/minor-psychic-powers.m
 
 ### Dark Heresy (1st ed.)
 
-You cause reality to blur around you, distorting your image and allowing you to blend in with your surroundings. You gain a +30 bonus to Concealment Tests. In addition, all opponents using ranged weapons to attack you suffer a –20 penalty to their Ballistic Skill Tests.
+You cause reality to blur around you, distorting your image and allowing you to blend in with your surroundings. You gain a +30 bonus to [Concealment](../skills/concealment-skill.md) Tests. In addition, all opponents using ranged weapons to attack you suffer a –20 penalty to their Ballistic Skill Tests.
 
 _Source: DH1 Core Rulebook, p. 166_

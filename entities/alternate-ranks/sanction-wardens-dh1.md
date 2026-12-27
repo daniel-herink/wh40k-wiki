@@ -3,7 +3,7 @@ title: "Sanction Wardens (DH1)"
 slug: sanction-wardens-dh1
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh1]
 tags: [cell-directive, line-dh1]
 sources:
@@ -30,9 +30,9 @@ Suffer the Witch: If an Imperial Psyker in the Cell rolls on the Perils of the W
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Awareness | 100 | Skill | — |
-| Common Lore (Imperial Creed) | 100 | Skill | — |
-| Intimidate | 100 | Skill | — |
+| [Awareness](../skills/awareness-skill.md) | 100 | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) (Imperial Creed) | 100 | Skill | — |
+| [Intimidate](../skills/intimidate-skill.md) | 100 | Skill | — |
 | Scholastic Lore (Imperial Creed) | 200 | Talent | — |
 | [Double Team](../talents/double-team.md) | 200 | Talent | — |
 | [Exotic Weapon Training (Mancatcher)](../talents/exotic-weapon-training.md) | 200 | Talent | — |

@@ -30,7 +30,7 @@ sources:
 
 **Total TB:** 3
 
-**Skills:** Logic (Int) +10, Inquiry (Int) +10, Commerce (Int), Deceive (Fel), Forbidden Lore (Psykers) (Int), Psyniscience (Per), Common Lore (Screaming Vortex) (Int), Scholastic Lore (Legend) (Int), Tech Use (Int)+10, Trade (Shipwright) (Int)
+**Skills:** [Logic](../skills/logic-skill.md) (Int) +10, [Inquiry](../skills/inquiry-skill.md) (Int) +10, [Commerce](../skills/commerce-skill.md) (Int), [Deceive](../skills/deceive-skill.md) (Fel), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Psykers) (Int), [Psyniscience](../skills/psyniscience-skill.md) (Per), [Common Lore](../skills/common-lore-skill.md) (Screaming Vortex) (Int), [Scholastic Lore](../skills/scholastic-lore-skill.md) (Legend) (Int), [Tech Use](../skills/tech-use-skill.md) (Int)+10, [Trade](../skills/trade-skill.md) (Shipwright) (Int)
 
 **Talents:** [Fearless](../talents/fearless.md), [Psy Rating](../talents/psy-rating.md) 3, any two psychic powers from Unaligned or Tzeentch lists
 

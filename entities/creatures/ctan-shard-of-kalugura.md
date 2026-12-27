@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 17
 
-**Skills:** Awareness (Per) +20, Intimidate (WP) +30
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +20, [Intimidate](../skills/intimidate-skill.md) (WP) +30
 
 **Talents:** [Ambidextrous](../talents/ambidextrous.md), [Crack Shot](../talents/crack-shot.md), [Crippling Strike](../talents/crippling-strike.md), [Counter Attack](../talents/counter-attack.md), [Crushing Blow](../talents/crushing-blow.md), [Furious Assault](../talents/furious-assault.md), [Hammer Blow](../talents/hammer-blow.md), [Street Fighting](../talents/street-fighting.md), [True Grit](../talents/true-grit.md), [Unarmed Master](../talents/unarmed-master.md), [Unarmed Warrior](../talents/unarmed-warrior.md)
 

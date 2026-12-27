@@ -44,7 +44,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Wounds:** 15
 
-**Skills:** Awareness (Per), Psyniscience (Per), Speak Language (any one) (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Psyniscience](../skills/psyniscience-skill.md) (Per), [Speak Language](../skills/speak-language-skill.md) (any one) (Int)
 
 **Talents:** [Frenzy](../talents/frenzy.md), [Swift Attack](../talents/swift-attack.md)
 
@@ -83,7 +83,7 @@ _Source: DH1 Core Rulebook, p. 352_
 
 **Wounds:** 25
 
-**Skills:** Awareness (Per), Climb (S) +20, Dodge (Ag), Intimidate (S) +20, Psyniscience (Per), Speak Language (any one), Wrangling (Int) +10
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Climb](../skills/climb-skill.md) (S) +20, [Dodge](../skills/dodge-skill.md) (Ag), [Intimidate](../skills/intimidate-skill.md) (S) +20, [Psyniscience](../skills/psyniscience-skill.md) (Per), [Speak Language](../skills/speak-language-skill.md) (any one), [Wrangling](../skills/wrangling-skill.md) (Int) +10
 
 **Talents:** [Battle Rage](../talents/battle-rage.md), [Combat Master](../talents/combat-master.md), [Crushing Blow](../talents/crushing-blow.md), [Fearless](../talents/fearless.md), [Frenzy](../talents/frenzy.md), [Furious Assault](../talents/furious-assault.md), [Swift Attack](../talents/swift-attack.md)
 
@@ -134,7 +134,7 @@ _Source: DW Mark of the Xenos, p. 110_
 
 **Total TB:** 8
 
-**Skills:** Athletics (S), Awareness (Per), Dodge (Ag), Forbidden Lore (Daemonology) (Int), Intimidate (S) +10, Parry (WS) +20, Survival (Per)
+**Skills:** [Athletics](../skills/athletics-skill.md) (S), [Awareness](../skills/awareness-skill.md) (Per), [Dodge](../skills/dodge-skill.md) (Ag), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Daemonology) (Int), [Intimidate](../skills/intimidate-skill.md) (S) +10, [Parry](../skills/parry-skill.md) (WS) +20, [Survival](../skills/survival-skill.md) (Per)
 
 **Talents:** [Battle Rage](../talents/battle-rage.md), [Berserk Charge](../talents/berserk-charge.md), [Blademaster](../talents/blademaster.md), [Combat Master](../talents/combat-master.md), [Crippling Strike](../talents/crippling-strike.md), [Crushing Blow](../talents/crushing-blow.md), [Frenzy](../talents/frenzy.md), [Furious Assault](../talents/furious-assault.md), [Swift Attack](../talents/swift-attack.md)
 
@@ -176,7 +176,7 @@ _Source: BC Core Rulebook, p. 352–353_
 
 **Total TB:** 8
 
-**Skills:** Athletics (S), Awareness (Per), Dodge (Ag), Forbidden Lore (Daemonology) (Int), Intimidate (S) +10, Parry (WS) +20, Survival (Per)
+**Skills:** [Athletics](../skills/athletics-skill.md) (S), [Awareness](../skills/awareness-skill.md) (Per), [Dodge](../skills/dodge-skill.md) (Ag), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Daemonology) (Int), [Intimidate](../skills/intimidate-skill.md) (S) +10, [Parry](../skills/parry-skill.md) (WS) +20, [Survival](../skills/survival-skill.md) (Per)
 
 **Talents:** [Battle Rage](../talents/battle-rage.md), [Berserk Charge](../talents/berserk-charge.md), [Blademaster](../talents/blademaster.md), [Combat Master](../talents/combat-master.md), [Crippling Strike](../talents/crippling-strike.md), [Crushing Blow](../talents/crushing-blow.md), [Frenzy](../talents/frenzy.md), [Furious Assault](../talents/furious-assault.md), [Swift Attack](../talents/swift-attack.md)
 
@@ -223,7 +223,7 @@ _Source: OW Core Rulebook, p. 355_
 | Armour | 3 | 3 | 3 | 6 | 4 | 4 |
 | Total defence | 11 | 11 | 11 | 14 | 12 | 12 |
 
-**Skills:** Athletics (S), Awareness (Per), Dodge (Ag), Forbidden Lore (Daemonology) (Int), Intimidate (S) +10, Parry (WS) +20, Survival (Per)
+**Skills:** [Athletics](../skills/athletics-skill.md) (S), [Awareness](../skills/awareness-skill.md) (Per), [Dodge](../skills/dodge-skill.md) (Ag), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Daemonology) (Int), [Intimidate](../skills/intimidate-skill.md) (S) +10, [Parry](../skills/parry-skill.md) (WS) +20, [Survival](../skills/survival-skill.md) (Per)
 
 **Talents:** [Battle Rage](../talents/battle-rage.md), [Blademaster](../talents/blademaster.md), [Combat Master](../talents/combat-master.md), [Crushing Blow](../talents/crushing-blow.md), [Devastating Assault](../talents/devastating-assault.md), [Frenzy](../talents/frenzy.md), Survival, [Swift Attack](../talents/swift-attack.md)
 

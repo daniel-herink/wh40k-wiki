@@ -3,7 +3,7 @@ title: "Drem"
 slug: drem
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [npc, outlaws-and-renegades, line-dw]
 sources:
@@ -26,7 +26,7 @@ sources:
 
 **Armour:** Flak Vest (AP 4 Body)
 
-**Skills:** Awareness (Per), Carouse (T), Charm (Fel), Command (Fel), Deceive (Fel) +10, Dodge (Ag), Lore: Common (Imperium, Underworld) (Int), Lore: Forbidden (Xenos) (Int), Intimidate (S), Literacy (Int), Scrutiny (Per), Speak Language (Low Gothic) (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Carouse](../skills/carouse-skill.md) (T), [Charm](../skills/charm-skill.md) (Fel), [Command](../skills/command-skill.md) (Fel), [Deceive](../skills/deceive-skill.md) (Fel) +10, [Dodge](../skills/dodge-skill.md) (Ag), [Lore: Common](../skills/common-lore-skill.md) (Imperium, Underworld) (Int), [Lore: Forbidden](../skills/forbidden-lore-skill.md) (Xenos) (Int), [Intimidate](../skills/intimidate-skill.md) (S), [Literacy](../skills/literacy-skill.md) (Int), [Scrutiny](../skills/scrutiny-skill.md) (Per), [Speak Language](../skills/speak-language-skill.md) (Low Gothic) (Int)
 
 **Talents:** [Deadeye Shot](../talents/deadeye-shot.md), [Die Hard](../talents/die-hard.md), [Good Reputation](../talents/good-reputation.md) (Underworld), [Jaded](../talents/jaded.md), [Lightning Reflexes](../talents/lightning-reflexes.md), [Sprint](../talents/sprint.md)
 

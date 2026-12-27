@@ -3,7 +3,7 @@ title: "Cyber-mastiff Handler (DH1)"
 slug: cyber-mastiff-handler-dh1
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh1]
 tags: [alternate-rank, line-dh1]
 sources:
@@ -39,16 +39,16 @@ Talents and traits introduced here: [Pack Hunter](../talents/pack-hunter.md), [W
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Awareness | 100 | Skill | — |
-| Common Lore (Tech) | 100 | Skill | — |
-| Search | 100 | Skill | — |
-| Shadowing | 100 | Skill | — |
-| Tech-Use | 100 | Skill | — |
-| Tracking | 100 | Skill | — |
-| Trade (Technomat) | 100 | Skill | — |
-| Trade (Technomat) +10 | 100 | Skill | Trade (Technomat) |
-| Wrangling | 100 | Skill | — |
-| Wrangling +10 | 100 | Skill | Wrangling |
+| [Awareness](../skills/awareness-skill.md) | 100 | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) (Tech) | 100 | Skill | — |
+| [Search](../skills/search-skill.md) | 100 | Skill | — |
+| [Shadowing](../skills/shadowing-skill.md) | 100 | Skill | — |
+| [Tech-Use](../skills/tech-use-skill.md) | 100 | Skill | — |
+| [Tracking](../skills/tracking-skill.md) | 100 | Skill | — |
+| [Trade](../skills/trade-skill.md) (Technomat) | 100 | Skill | — |
+| [Trade](../skills/trade-skill.md) (Technomat) +10 | 100 | Skill | Trade (Technomat) |
+| [Wrangling](../skills/wrangling-skill.md) | 100 | Skill | — |
+| [Wrangling](../skills/wrangling-skill.md) +10 | 100 | Skill | Wrangling |
 | [Basic Weapon Training (Pistol)](../talents/basic-weapon-training.md) | 100 | Talent | — |
 | [Basic Weapon Training (SP)](../talents/basic-weapon-training.md) | 100 | Talent | — |
 | [Melee Weapon Training (Primitive)](../talents/melee-weapon-training.md) | 100 | Talent | — |

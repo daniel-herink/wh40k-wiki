@@ -19,7 +19,7 @@ Forever tainted in body and soul by their unholy experience; possessing unique k
 
 ## Rules
 
-**Starting Skills:** Awareness, Deceive or Inquiry, Dodge, Forbidden Lore (Daemonology), Intimidate or Scrutiny
+**Starting Skills:** [Awareness](../skills/awareness-skill.md), [Deceive](../skills/deceive-skill.md) or [Inquiry](../skills/inquiry-skill.md), [Dodge](../skills/dodge-skill.md), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Daemonology), [Intimidate](../skills/intimidate-skill.md) or [Scrutiny](../skills/scrutiny-skill.md)
 
 **Starting Talents:** [Hatred](../talents/hatred.md) (Daemons), [Weapon Training](../talents/weapon-training.md) (Solid Projectile, Chain)
 

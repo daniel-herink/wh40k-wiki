@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 4
 
-**Skills:** Awareness (Per), Tracking +10 (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Tracking](../skills/tracking-skill.md) +10 (Int)
 
 **Talents:** Crushing Blow or Frenzy or Swift Attack or Talented (Tracking)
 
@@ -48,7 +48,7 @@ A powerful or vicious species can rise to the peak of the local food chain, domi
 
 - Adapted: The creature hunts along a variety of different strategies, and can overcome almost any kind of prey that draws its attention. Choose one or more additional Talents or Traits from among the options presented in the Profile.
 - Brute: Raw physical power and might are the primary weapons of this species. Increase the creature’s Size to Hulking or Enormous. Increase Strength and Toughness by up to 10 each. The creature gains between 3 and 6 additional Wounds. At the GM’s discretion, he can reduce the Agility of such creatures by –15.
-- Cunning Stalker: Members of this species use every possible advantage in their hunts. The creature gains training in the Concealment, Shadowing, and Silent Move Skills.
+- Cunning Stalker: Members of this species use every possible advantage in their hunts. The creature gains training in the [Concealment](../skills/concealment-skill.md), [Shadowing](../skills/shadowing-skill.md), and [Silent Move](../skills/silent-move-skill.md) Skills.
 - Killing Machine: The threat posed by this species exceeds even the fearsome capabilities of normal predators. The creature can have one or more of the following Traits: Unnatural Speed (x2), Unnatural Strength (x2), Unnatural Toughness (x2). The dominance of such creatures grants them the Fearless or Resistance (Fear) Talents, as well.
 - Living Arsenal: Some physiological quirk provides this species with capabilities rivalling the finest weapons and armours from Imperial creation. The creature’s Natural Weapons no longer count as Primitive, and they increase their Penetration by +2. In addition, increase the Natural Armour Trait of this creature to 8 if it is not already higher.
 - Natural Prowess: The natural capabilities of this species are particularly impressive. Increase the creature’s Strength, Toughness and/or Agility by up to 15 each.

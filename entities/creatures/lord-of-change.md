@@ -40,7 +40,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Wounds:** 180
 
-**Skills:** Awareness (Per), Blather (Fel) +20, Ciphers (All) (Int) +20, Command (Fel) +20, Common Lore (All) (Int) +20, Charm (Fel) +20, Deceive (Fel) +20, Dodge (Ag), Forbidden Lore (All) (Int) +20, Intimidate (S) +20, Logic (Int) +20, Psyniscience (Per) +20, Scholastic Lore (All) (Int) +20, Scrutiny (Per) +20, Search (Per), Speak Language (All known languages) +20
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Blather](../skills/blather-skill.md) (Fel) +20, [Ciphers](../skills/ciphers-skill.md) (All) (Int) +20, [Command](../skills/command-skill.md) (Fel) +20, [Common Lore](../skills/common-lore-skill.md) (All) (Int) +20, [Charm](../skills/charm-skill.md) (Fel) +20, [Deceive](../skills/deceive-skill.md) (Fel) +20, [Dodge](../skills/dodge-skill.md) (Ag), [Forbidden Lore](../skills/forbidden-lore-skill.md) (All) (Int) +20, [Intimidate](../skills/intimidate-skill.md) (S) +20, [Logic](../skills/logic-skill.md) (Int) +20, [Psyniscience](../skills/psyniscience-skill.md) (Per) +20, [Scholastic Lore](../skills/scholastic-lore-skill.md) (All) (Int) +20, [Scrutiny](../skills/scrutiny-skill.md) (Per) +20, [Search](../skills/search-skill.md) (Per), [Speak Language](../skills/speak-language-skill.md) (All known languages) +20
 
 **Talents:** [Blademaster](../talents/blademaster.md), [Combat Master](../talents/combat-master.md), [Lightning Attack](../talents/lightning-attack.md), [Resistance](../talents/resistance.md) (Psychic Powers), [Swift Attack](../talents/swift-attack.md), [Strong Minded](../talents/strong-minded.md)
 
@@ -109,7 +109,7 @@ _Source: DW Mark of the Xenos, p. 107–108_
 
 **Total TB:** 16
 
-**Skills:** Awareness (Per), Command (Fel)+20, Commerce (Int), Common Lore (All) (Int) +20, Deceive (Fel)+20, Dodge (Ag), Forbidden Lore (All) (Int)+20, Inquiry (Fel)+10, Interrogation (WP)+10, Intimidate (S), Logic (Int)+20, Linguistics (Int)+20, Medicae (Int), Parry (WS), Psyniscience (Per), Scholastic Lore (All) (Int)+20, Scrutiny (Per)+20
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Command](../skills/command-skill.md) (Fel)+20, [Commerce](../skills/commerce-skill.md) (Int), [Common Lore](../skills/common-lore-skill.md) (All) (Int) +20, [Deceive](../skills/deceive-skill.md) (Fel)+20, [Dodge](../skills/dodge-skill.md) (Ag), [Forbidden Lore](../skills/forbidden-lore-skill.md) (All) (Int)+20, [Inquiry](../skills/inquiry-skill.md) (Fel)+10, [Interrogation](../skills/interrogation-skill.md) (WP)+10, [Intimidate](../skills/intimidate-skill.md) (S), [Logic](../skills/logic-skill.md) (Int)+20, [Linguistics](../skills/linguistics-skill.md) (Int)+20, [Medicae](../skills/medicae-skill.md) (Int), [Parry](../skills/parry-skill.md) (WS), [Psyniscience](../skills/psyniscience-skill.md) (Per), [Scholastic Lore](../skills/scholastic-lore-skill.md) (All) (Int)+20, [Scrutiny](../skills/scrutiny-skill.md) (Per)+20
 
 **Talents:** [Combat Master](../talents/combat-master.md), [Resistance](../talents/resistance.md) (Psychic Powers), [Swift Attack](../talents/swift-attack.md), [Strong Minded](../talents/strong-minded.md)
 
@@ -156,7 +156,7 @@ _Source: BC Core Rulebook, p. 358–359_
 | Armour | 5 | 8 | 8 | 8 | 8 | 8 |
 | Total defence | 16 | 19 | 19 | 19 | 19 | 19 |
 
-**Skills:** Athletics (S) +10, Awareness (Per) +20, Command (Fel) +20, Dodge (Ag), Forbidden Lore (All) +30, Intimidate (S), Parry (WS) +20
+**Skills:** [Athletics](../skills/athletics-skill.md) (S) +10, [Awareness](../skills/awareness-skill.md) (Per) +20, [Command](../skills/command-skill.md) (Fel) +20, [Dodge](../skills/dodge-skill.md) (Ag), [Forbidden Lore](../skills/forbidden-lore-skill.md) (All) +30, [Intimidate](../skills/intimidate-skill.md) (S), [Parry](../skills/parry-skill.md) (WS) +20
 
 **Talents:** [Ambidextrous](../talents/ambidextrous.md), [Warp Sense](../talents/warp-sense.md)
 

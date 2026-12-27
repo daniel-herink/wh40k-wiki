@@ -3,7 +3,7 @@ title: "Adept-Minoris Roge Halis"
 slug: adept-minoris-roge-halis
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [npc, people-of-the-imperium, line-dw]
 sources:
@@ -25,7 +25,7 @@ sources:
 
 **Wounds:** 8
 
-**Skills:** Awareness (Per), Climb (S), Common Lore (Imperium) (Int), Speak Language (Low Gothic, High Gothic) (Int), Literacy (Int), Trade (Technomat) (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Climb](../skills/climb-skill.md) (S), [Common Lore](../skills/common-lore-skill.md) (Imperium) (Int), [Speak Language](../skills/speak-language-skill.md) (Low Gothic, High Gothic) (Int), [Literacy](../skills/literacy-skill.md) (Int), [Trade](../skills/trade-skill.md) (Technomat) (Int)
 
 **Talents:** None
 

@@ -33,7 +33,7 @@ sources:
 | Armour | — | 1 | 1 | 1 | 1 | 1 |
 | Total defence | 4 | 5 | 5 | 5 | 5 | 5 |
 
-**Skills:** Dodge (Ag) +10, Psyniscience (Per) +30
+**Skills:** [Dodge](../skills/dodge-skill.md) (Ag) +10, [Psyniscience](../skills/psyniscience-skill.md) (Per) +30
 
 **Talents:** [Constant Vigilance](../talents/constant-vigilance.md) (Per), [Warp Sense](../talents/warp-sense.md)
 

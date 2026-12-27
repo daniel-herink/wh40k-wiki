@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 18
 
-**Skills:** Awareness (Per) +10, Carousing (T), Charm (Fel) +10, Climb (S), Command (Fel), Dodge (Ag) +10, Forbidden Lore (Xenos, Heresy) (Int), Scholastic Lore (Occult) (Int) +10, Speak Language (High Gothic, Low Gothic), Survival (Int), Swim (S), Tech Use (Int) +10
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +10, Carousing (T), [Charm](../skills/charm-skill.md) (Fel) +10, [Climb](../skills/climb-skill.md) (S), [Command](../skills/command-skill.md) (Fel), [Dodge](../skills/dodge-skill.md) (Ag) +10, [Forbidden Lore](../skills/forbidden-lore-skill.md) (Xenos, Heresy) (Int), [Scholastic Lore](../skills/scholastic-lore-skill.md) (Occult) (Int) +10, [Speak Language](../skills/speak-language-skill.md) (High Gothic, Low Gothic), [Survival](../skills/survival-skill.md) (Int), [Swim](../skills/swim-skill.md) (S), [Tech Use](../skills/tech-use-skill.md) (Int) +10
 
 **Talents:** [Basic Weapon Training](../talents/basic-weapon-training.md) (Las, SP), [Exotic Weapon Training](../talents/exotic-weapon-training.md) (Cult Artefacts), [Melee Weapon Training](../talents/melee-weapon-training.md) (Universal), [Pistol Training](../talents/pistol-training.md) (Las, SP)
 
@@ -46,7 +46,7 @@ sources:
 
 **Wraithblade:** Attacks from a Wraithblade have the Warp Weapon Trait.
 
-**Temporal Distorter:** This arcane piece of xenotech allows the user to manipulate the passage of time, permitting him to move out of phase with his opponents. The artefact may be activated as a free action and requires a Challenging (+0) Tech Use Test. If successful, the user gains an additional full action during his turn. All normal limits to taking actions during a turn apply, with the exception that he may make an additional attack action with this extra full action.
+**Temporal Distorter:** This arcane piece of xenotech allows the user to manipulate the passage of time, permitting him to move out of phase with his opponents. The artefact may be activated as a free action and requires a Challenging (+0) [Tech Use](../skills/tech-use-skill.md) Test. If successful, the user gains an additional full action during his turn. All normal limits to taking actions during a turn apply, with the exception that he may make an additional attack action with this extra full action.
 
 _Source: DW The Emperor Protects, p. 91_
 

@@ -3,7 +3,7 @@ title: "Penal Colony"
 slug: penal-colony
 type: home-world
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [ow, dh2]
 tags: [home-world, line-ow, line-dh2]
 sources:
@@ -33,7 +33,7 @@ See also: [Penal World](penal-world.md).
 
 **Characteristic Modifiers:** +3 to any two of the following Characteristics—Agility, Strength, Toughness.
 
-**Skills:** All penal colony characters start with Intimidate and Linguistics (Low Gothic).
+**Skills:** All penal colony characters start with [Intimidate](../skills/intimidate-skill.md) and [Linguistics](../skills/linguistics-skill.md) (Low Gothic).
 
 **Starting Wounds:** Penal colony characters begin play with +1 starting Wound.
 
@@ -79,7 +79,7 @@ _Source: OW Core Rulebook, p. 62–63_
 
 #### Finger on the Pulse
 
-One survives a penal colony by instinctively knowing who is in charge and who is a threat. A penal colony character begins with one Rank in the Common Lore (Underworld) and Scrutiny skills, and starts with the [Peer](../talents/peer.md) (Criminal Cartels) talent.
+One survives a penal colony by instinctively knowing who is in charge and who is a threat. A penal colony character begins with one Rank in the [Common Lore](../skills/common-lore-skill.md) (Underworld) and [Scrutiny](../skills/scrutiny-skill.md) skills, and starts with the [Peer](../talents/peer.md) (Criminal Cartels) talent.
 
 ### Life and background
 

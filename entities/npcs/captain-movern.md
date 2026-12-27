@@ -25,7 +25,7 @@ sources:
 
 **Wounds:** 10
 
-**Skills:** Awareness (Per), Climb (S), Common Lore (Imperium) (Int), Interrogation (WP), Speak Language (Low Gothic) (Int), Deceive (Fel) +20, Dodge (Ag), Gamble (Per)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Climb](../skills/climb-skill.md) (S), [Common Lore](../skills/common-lore-skill.md) (Imperium) (Int), [Interrogation](../skills/interrogation-skill.md) (WP), [Speak Language](../skills/speak-language-skill.md) (Low Gothic) (Int), [Deceive](../skills/deceive-skill.md) (Fel) +20, [Dodge](../skills/dodge-skill.md) (Ag), [Gamble](../skills/gamble-skill.md) (Per)
 
 **Talents:** [Basic Weapon Training](../talents/basic-weapon-training.md) (Las, SP, Primitive), [Melee Weapon Training](../talents/melee-weapon-training.md) (Primitive, Chain), [Pistol Training](../talents/pistol-training.md) (SP), [Takedown](../talents/takedown.md)
 

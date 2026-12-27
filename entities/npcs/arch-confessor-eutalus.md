@@ -25,7 +25,7 @@ sources:
 
 **Wounds:** 12
 
-**Skills:** Awareness (Per) +10, Barter (Fel) +10, Charm (Fel) +10, Ciphers (Chancellery Court, Tarsine Church, Scintillan Court) (Int) +10, Command (Fel) +10, Common Lore (Imperial Creed, Imperium, Administratum) (Int) +20, Deceive (Fel) +10, Evaluate (Int) +10, Literacy (Int) +10, Logic (Int), Scrutiny (Per) +10, Scholastic law (Imperial Creed, Ecclesiarchy, Judgement) (Int) +10, Security (Ag), Speak Language (High Gothic, Low Gothic) (Int), Trade (Church Jurist/Confessor) (Int) +10
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +10, [Barter](../skills/barter-skill.md) (Fel) +10, [Charm](../skills/charm-skill.md) (Fel) +10, [Ciphers](../skills/ciphers-skill.md) (Chancellery Court, Tarsine Church, Scintillan Court) (Int) +10, [Command](../skills/command-skill.md) (Fel) +10, [Common Lore](../skills/common-lore-skill.md) (Imperial Creed, Imperium, Administratum) (Int) +20, [Deceive](../skills/deceive-skill.md) (Fel) +10, [Evaluate](../skills/evaluate-skill.md) (Int) +10, [Literacy](../skills/literacy-skill.md) (Int) +10, [Logic](../skills/logic-skill.md) (Int), [Scrutiny](../skills/scrutiny-skill.md) (Per) +10, Scholastic law (Imperial Creed, Ecclesiarchy, Judgement) (Int) +10, [Security](../skills/security-skill.md) (Ag), [Speak Language](../skills/speak-language-skill.md) (High Gothic, Low Gothic) (Int), [Trade](../skills/trade-skill.md) (Church Jurist/Confessor) (Int) +10
 
 **Talents:** [Air of Authority](../talents/air-of-authority.md), [Jaded](../talents/jaded.md), [Master Orator](../talents/master-orator.md), [Paranoia](../talents/paranoia.md), [Peer](../talents/peer.md) (Ecclesiarchy, Scintillan Nobility), [Pistol Training](../talents/pistol-training.md) (Las)
 

@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 20
 
-**Skills:** Awareness (Per) +10, Climb (S), Concealment (Ag), Dodge (Ag) +10, Silent Move (Ag), Survival (Int), Swim (S),
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +10, [Climb](../skills/climb-skill.md) (S), [Concealment](../skills/concealment-skill.md) (Ag), [Dodge](../skills/dodge-skill.md) (Ag) +10, [Silent Move](../skills/silent-move-skill.md) (Ag), [Survival](../skills/survival-skill.md) (Int), [Swim](../skills/swim-skill.md) (S),
 
 **Talents:** [Ambidextrous](../talents/ambidextrous.md), [Crushing Blow](../talents/crushing-blow.md), [Fearless](../talents/fearless.md), [Hard Target](../talents/hard-target.md), [Leap Up](../talents/leap-up.md), [Lightning Attack](../talents/lightning-attack.md), [Lightning Reflexes](../talents/lightning-reflexes.md), [Preternatural Speed](../talents/preternatural-speed.md), [Step Aside](../talents/step-aside.md), [Swift Attack](../talents/swift-attack.md)
 
@@ -41,7 +41,7 @@ sources:
 
 ### Special rules
 
-**Genestealer’s Kiss:** A Genestealer possesses an ovipositor within its maw that implants the alien’s genetic material into its victim, seeding the target’s body with a parasite that will contaminate the victim’s offspring and form into a hybrid creature. Over time, a group of hybrids will eventually breed purestrain Genestealers. In this manner, Genestealers often infiltrate a society from within. If a victim takes 1 or more Wounds from this bite, he must succeed at a Challenging (+0) Toughness Test or become a host for the Genestealer’s corrupting seed. Once a victim reproduces, he cares for the rapidly growing hybrid with a paternal affection induced by the nascent brood telepathy of the growing creature. A Very Hard (–30) Medicae Test can remove the Genestealer’s taint, but doing so requires a week of care in an advanced medicae facility. [Space Marines](../creatures/space-marine.md) are immune to this effect.
+**Genestealer’s Kiss:** A Genestealer possesses an ovipositor within its maw that implants the alien’s genetic material into its victim, seeding the target’s body with a parasite that will contaminate the victim’s offspring and form into a hybrid creature. Over time, a group of hybrids will eventually breed purestrain Genestealers. In this manner, Genestealers often infiltrate a society from within. If a victim takes 1 or more Wounds from this bite, he must succeed at a Challenging (+0) Toughness Test or become a host for the Genestealer’s corrupting seed. Once a victim reproduces, he cares for the rapidly growing hybrid with a paternal affection induced by the nascent brood telepathy of the growing creature. A Very Hard (–30) [Medicae](../skills/medicae-skill.md) Test can remove the Genestealer’s taint, but doing so requires a week of care in an advanced medicae facility. [Space Marines](../creatures/space-marine.md) are immune to this effect.
 
 _Source: DW The Emperor Protects, p. 48_
 

@@ -40,7 +40,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Wounds:** 22
 
-**Skills:** Awareness (Per)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per)
 
 **Traits:** [Bestial](../traits/bestial.md), [Brutal Charge](../traits/brutal-charge.md), [Size](../traits/size.md) (Hulking), [Natural Armour](../traits/natural-armour.md) 2 (Legs), [Natural Armour](../traits/natural-armour.md) 4 (Body, Head), [Natural Weapon](../traits/natural-weapons.md) (Clawed Hooves), [Quadruped](../traits/quadruped.md), [Stampede](../traits/stampede.md)
 
@@ -76,7 +76,7 @@ _Source: DH1 Core Rulebook, p. 348_
 
 **Total TB:** 8
 
-**Skills:** Awareness (Per)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per)
 
 **Talents:** [Frenzy](../talents/frenzy.md)
 

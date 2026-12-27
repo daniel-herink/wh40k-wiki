@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 12
 
-**Skills:** Awareness (Per), Blather (Fel), Carouse (T), Common Lore (Imperium) (Int), Decieve (Fel), Dodge (Ag), Forbidden Lore (Daemonology) +10, Forbidden Lore (Heresy), Forbidden Lore (Cults), Gamble (Int), Literacy (Int), Speak Language (High Gothic, Low Gothic) (Int), Trade (Merchant) (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Blather](../skills/blather-skill.md) (Fel), [Carouse](../skills/carouse-skill.md) (T), [Common Lore](../skills/common-lore-skill.md) (Imperium) (Int), Decieve (Fel), [Dodge](../skills/dodge-skill.md) (Ag), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Daemonology) +10, [Forbidden Lore](../skills/forbidden-lore-skill.md) (Heresy), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Cults), [Gamble](../skills/gamble-skill.md) (Int), [Literacy](../skills/literacy-skill.md) (Int), [Speak Language](../skills/speak-language-skill.md) (High Gothic, Low Gothic) (Int), [Trade](../skills/trade-skill.md) (Merchant) (Int)
 
 **Talents:** [Decadence](../talents/decadence.md), [Exotic Weapon Training](../talents/exotic-weapon-training.md) (Dei-Phage’s Hand), [Melee Weapon Training](../talents/melee-weapon-training.md) (Power, Primitive, Shock), [Pistol Training](../talents/pistol-training.md) (Las, SP), [Quick Draw](../talents/quick-draw.md), [Sure Strike](../talents/sure-strike.md)
 

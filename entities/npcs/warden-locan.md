@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 10
 
-**Skills:** Awareness (Per), Carouse (T), Common Lore (Imperium, Underworld), Inquiry (Fel) and Scholastic Lore (Judgement) (Int), Speak Language (Low Gothic) (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Carouse](../skills/carouse-skill.md) (T), [Common Lore](../skills/common-lore-skill.md) (Imperium, Underworld), [Inquiry](../skills/inquiry-skill.md) (Fel) and Scholastic Lore (Judgement) (Int), [Speak Language](../skills/speak-language-skill.md) (Low Gothic) (Int)
 
 **Talents:** [Melee Weapon Training](../talents/melee-weapon-training.md) (Primitive, Shock), [Basic Weapon Training](../talents/basic-weapon-training.md) (SP), [Pistol Training](../talents/pistol-training.md) (SP)
 

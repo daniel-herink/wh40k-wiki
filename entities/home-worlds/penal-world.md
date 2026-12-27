@@ -3,7 +3,7 @@ title: "Penal World"
 slug: penal-world
 type: home-world
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [rt]
 tags: [home-world, line-rt]
 sources:
@@ -26,7 +26,7 @@ See also: [Penal Colony](penal-colony.md).
 
 **Characteristic Modifiers:** –5 Willpower; +5 Perception; +5 Toughness; –5 Fellowship
 
-**Starting Skills:** Penal world characters gain Security (Ag) as an untrained Basic Skill; they also have a choice of either Deceive (Fel) or Intimidate (S) as a trained Skill.
+**Starting Skills:** Penal world characters gain [Security](../skills/security-skill.md) (Ag) as an untrained Basic Skill; they also have a choice of either [Deceive](../skills/deceive-skill.md) (Fel) or [Intimidate](../skills/intimidate-skill.md) (S) as a trained Skill.
 
 **Starting Wounds:** Penal world characters double their starting Toughness Bonus and add 1d5+1 to the result to determine their starting number of Wounds.
 

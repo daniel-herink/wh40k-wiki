@@ -3,7 +3,7 @@ title: "Librarian (DW)"
 slug: librarian-dw
 type: career
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dw]
 tags: [career, speciality, line-dw]
 sources:
@@ -72,13 +72,13 @@ Rank 1, 13,000–16,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Invocation | 400 | Skill | — |
-| Lore: Common (any) | 400 | Skill | — |
-| Lore: Forbidden (Adeptus Astartes) | 200 | Skill | — |
-| Lore: Forbidden (Psykers) | 400 | Skill | — |
-| Lore: Forbidden (Warp) | 400 | Skill | — |
-| Lore: Scholastic (any) | 400 | Skill | — |
-| Psyniscience | 400 | Skill | — |
+| [Invocation](../skills/invocation-skill.md) | 400 | Skill | — |
+| [Lore: Common](../skills/common-lore-skill.md) (any) | 400 | Skill | — |
+| [Lore: Forbidden](../skills/forbidden-lore-skill.md) (Adeptus Astartes) | 200 | Skill | — |
+| [Lore: Forbidden](../skills/forbidden-lore-skill.md) (Psykers) | 400 | Skill | — |
+| [Lore: Forbidden](../skills/forbidden-lore-skill.md) (Warp) | 400 | Skill | — |
+| [Lore: Scholastic](../skills/scholastic-lore-skill.md) (any) | 400 | Skill | — |
+| [Psyniscience](../skills/psyniscience-skill.md) | 400 | Skill | — |
 | [Foresight](../talents/foresight.md) | 600 | Talent | Int 30 |
 | [Psychic Power (x2)](../talents/psychic-power.md) | Varies* | Talent | Varies* |
 | [Rite of Sanctioning](../talents/rite-of-sanctioning.md) | 400 | Talent | Psy Rating |
@@ -92,14 +92,14 @@ Rank 2, 17,000–20,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Invocation +10 | 400 | Skill | Invocation |
-| Lore: Forbidden (Adeptus Astartes) +10 | 200 | Skill | Lore: Forbidden (Adeptus Astartes) |
-| Lore: Forbidden (Daemonology) | 400 | Skill | — |
-| Lore: Forbidden (Psykers) +10 | 400 | Skill | Lore: Forbidden (Psykers) |
-| Lore: Forbidden (Traitor Legions) | 400 | Skill | — |
-| Lore: Forbidden (Warp) +10 | 400 | Skill | Lore: Forbidden (Warp) |
-| Lore: Scholastic (any) +10 | 400 | Skill | Lore: Scholastic (same skill group) |
-| Psyniscience +10 | 400 | Skill | Psyniscience |
+| [Invocation](../skills/invocation-skill.md) +10 | 400 | Skill | Invocation |
+| [Lore: Forbidden](../skills/forbidden-lore-skill.md) (Adeptus Astartes) +10 | 200 | Skill | Lore: Forbidden (Adeptus Astartes) |
+| [Lore: Forbidden](../skills/forbidden-lore-skill.md) (Daemonology) | 400 | Skill | — |
+| [Lore: Forbidden](../skills/forbidden-lore-skill.md) (Psykers) +10 | 400 | Skill | Lore: Forbidden (Psykers) |
+| [Lore: Forbidden](../skills/forbidden-lore-skill.md) (Traitor Legions) | 400 | Skill | — |
+| [Lore: Forbidden](../skills/forbidden-lore-skill.md) (Warp) +10 | 400 | Skill | Lore: Forbidden (Warp) |
+| [Lore: Scholastic](../skills/scholastic-lore-skill.md) (any) +10 | 400 | Skill | Lore: Scholastic (same skill group) |
+| [Psyniscience](../skills/psyniscience-skill.md) +10 | 400 | Skill | Psyniscience |
 | [Psy Rating 4](../talents/psy-rating.md) | 500 | Talent | Psy Rating 3 |
 | [Psychic Power](../talents/psychic-power.md) | Varies* | Talent | Varies* |
 
@@ -111,17 +111,17 @@ Rank 3, 21,000–24,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Ciphers (any) | 400 | Skill | — |
-| Invocation +20 | 400 | Skill | Invocation +10 |
-| Lore: Common (any) +10 | 400 | Skill | Lore: Common (same skill group) |
-| Lore: Forbidden (Adeptus Astartes) +20 | 200 | Skill | Lore: Forbidden (Adeptus Astartes) +10 |
-| Lore: Forbidden (Daemonology) +10 | 800 | Skill | Lore: Forbidden (Daemonology) |
-| Lore: Forbidden (Heresy) | 800 | Skill | — |
-| Lore: Forbidden (Psykers) +20 | 400 | Skill | Lore: Forbidden (Psykers) +10 |
-| Lore: Forbidden (Traitor Legions) +10 | 400 | Skill | Lore: Forbidden (Traitor Legions) |
-| Lore: Forbidden (Warp) +20 | 400 | Skill | Lore: Forbidden (Warp) +10 |
-| Lore: Scholastic (any) +20 | 400 | Skill | Lore: Scholastic (same skill group) +10 |
-| Psyniscience +20 | 400 | Skill | Psyniscience +10 |
+| [Ciphers](../skills/ciphers-skill.md) (any) | 400 | Skill | — |
+| [Invocation](../skills/invocation-skill.md) +20 | 400 | Skill | Invocation +10 |
+| [Lore: Common](../skills/common-lore-skill.md) (any) +10 | 400 | Skill | Lore: Common (same skill group) |
+| [Lore: Forbidden](../skills/forbidden-lore-skill.md) (Adeptus Astartes) +20 | 200 | Skill | Lore: Forbidden (Adeptus Astartes) +10 |
+| [Lore: Forbidden](../skills/forbidden-lore-skill.md) (Daemonology) +10 | 800 | Skill | Lore: Forbidden (Daemonology) |
+| [Lore: Forbidden](../skills/forbidden-lore-skill.md) (Heresy) | 800 | Skill | — |
+| [Lore: Forbidden](../skills/forbidden-lore-skill.md) (Psykers) +20 | 400 | Skill | Lore: Forbidden (Psykers) +10 |
+| [Lore: Forbidden](../skills/forbidden-lore-skill.md) (Traitor Legions) +10 | 400 | Skill | Lore: Forbidden (Traitor Legions) |
+| [Lore: Forbidden](../skills/forbidden-lore-skill.md) (Warp) +20 | 400 | Skill | Lore: Forbidden (Warp) +10 |
+| [Lore: Scholastic](../skills/scholastic-lore-skill.md) (any) +20 | 400 | Skill | Lore: Scholastic (same skill group) +10 |
+| [Psyniscience](../skills/psyniscience-skill.md) +20 | 400 | Skill | Psyniscience +10 |
 | [Meditation](../talents/meditation.md) | 500 | Talent | — |
 | [Psy Rating 5](../talents/psy-rating.md) | 500 | Talent | Psy Rating 4 |
 | [Swift Attack](../talents/swift-attack.md) | 700 | Talent | WS 35 |
@@ -133,9 +133,9 @@ Rank 4, 25,000–29,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Lore: Forbidden (Daemonology) +20 | 800 | Skill | Lore: Forbidden (Daemonology) +10 |
-| Lore: Forbidden (Heresy) +10 | 800 | Skill | Lore: Forbidden (Heresy) |
-| Lore: Forbidden (Traitor Legions) +20 | 400 | Skill | Lore: Forbidden (Traitor Legions) +10 |
+| [Lore: Forbidden](../skills/forbidden-lore-skill.md) (Daemonology) +20 | 800 | Skill | Lore: Forbidden (Daemonology) +10 |
+| [Lore: Forbidden](../skills/forbidden-lore-skill.md) (Heresy) +10 | 800 | Skill | Lore: Forbidden (Heresy) |
+| [Lore: Forbidden](../skills/forbidden-lore-skill.md) (Traitor Legions) +20 | 400 | Skill | Lore: Forbidden (Traitor Legions) +10 |
 | [Combat Sense](../talents/combat-sense.md) | 1,000 | Talent | Per 40 |
 | [Improved Warp Sense](../talents/improved-warp-sense.md) | 1,500 | Talent | Warp Sense |
 | [Infused Knowledge](../talents/infused-knowledge.md) | 1,000 | Talent | Int 40 |
@@ -152,9 +152,9 @@ Rank 5, 30,000–34,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Ciphers (any) +10 | 400 | Skill | Ciphers (same skill group) |
-| Lore: Common (any) +20 | 400 | Skill | Lore: Common +10 (same skill group) |
-| Lore: Forbidden (Heresy) +20 | 800 | Skill | Lore: Forbidden (Heresy) +10 |
+| [Ciphers](../skills/ciphers-skill.md) (any) +10 | 400 | Skill | Ciphers (same skill group) |
+| [Lore: Common](../skills/common-lore-skill.md) (any) +20 | 400 | Skill | Lore: Common +10 (same skill group) |
+| [Lore: Forbidden](../skills/forbidden-lore-skill.md) (Heresy) +20 | 800 | Skill | Lore: Forbidden (Heresy) +10 |
 | [Psy Rating 7](../talents/psy-rating.md) | 1200 | Talent | Psy Rating 6 |
 
 ### Rank 6
@@ -177,7 +177,7 @@ Rank 7, 40,000–44,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Ciphers (any) +20 | 400 | Skill | Ciphers (same skill group) +10 |
+| [Ciphers](../skills/ciphers-skill.md) (any) +20 | 400 | Skill | Ciphers (same skill group) +10 |
 | [Crushing Blow](../talents/crushing-blow.md) | 800 | Talent | S 40 |
 | [Favoured by the Warp](../talents/favoured-by-the-warp.md) | 800 | Talent | WP 35 |
 | [Lightning Attack](../talents/lightning-attack.md) | 800 | Talent | Swift Attack |

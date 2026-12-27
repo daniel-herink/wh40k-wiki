@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 30
 
-**Skills:** Awareness +10, Deceive +20, Forbidden Lore (Daemonology, Heresy & Warp) +20, Psyniscience +20, Speak Language (All) +20
+**Skills:** [Awareness](../skills/awareness-skill.md) +10, [Deceive](../skills/deceive-skill.md) +20, [Forbidden Lore](../skills/forbidden-lore-skill.md) (Daemonology, Heresy & Warp) +20, [Psyniscience](../skills/psyniscience-skill.md) +20, [Speak Language](../skills/speak-language-skill.md) (All) +20
 
 **Traits:** [Daemonic](../traits/daemonic.md), [Fear](../traits/fear.md) (2), [Flyer](../traits/flyer.md) (1), [From Beyond](../traits/from-beyond.md), [Natural Weapons](../traits/natural-weapons.md) (Claws), [Psy Rating](../talents/psy-rating.md) (5), [Unnatural Strength](../traits/unnatural-characteristic.md) (x2)
 

@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 8
 
-**Skills:** Awareness (Per), Climb (S) +10, Command (Fel) +10, Demolition (Int) +10, Dodge (Ag)+10, Intimidate (S) +10
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Climb](../skills/climb-skill.md) (S) +10, [Command](../skills/command-skill.md) (Fel) +10, [Demolition](../skills/demolition-skill.md) (Int) +10, [Dodge](../skills/dodge-skill.md) (Ag)+10, [Intimidate](../skills/intimidate-skill.md) (S) +10
 
 **Talents:** [Bulging Biceps](../talents/bulging-biceps.md), [Combat Master](../talents/combat-master.md), [Die Hard](../talents/die-hard.md), [Fearless](../talents/fearless.md), [Hard Target](../talents/hard-target.md), [Lightning Reflexes](../talents/lightning-reflexes.md), [True Grit](../talents/true-grit.md), [Sprint](../talents/sprint.md), [Swift Attack](../talents/swift-attack.md)
 

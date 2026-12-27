@@ -37,7 +37,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Wounds:** 15
 
-**Skills:** Acrobatics (Ag)+20, Awareness (Per) +20, Charm (Fel)+10, Command (Fel), Deceive (Fel)+20, Dodge (Ag)+20, Forbidden Lore (Daemonology) (Int), Scrutiny (Per), Sleight of Hand (Ag)+10, Speak Language (Eldar) (Int), Stealth (Ag)+20
+**Skills:** [Acrobatics](../skills/acrobatics-skill.md) (Ag)+20, [Awareness](../skills/awareness-skill.md) (Per) +20, [Charm](../skills/charm-skill.md) (Fel)+10, [Command](../skills/command-skill.md) (Fel), [Deceive](../skills/deceive-skill.md) (Fel)+20, [Dodge](../skills/dodge-skill.md) (Ag)+20, [Forbidden Lore](../skills/forbidden-lore-skill.md) (Daemonology) (Int), [Scrutiny](../skills/scrutiny-skill.md) (Per), [Sleight of Hand](../skills/sleight-of-hand-skill.md) (Ag)+10, [Speak Language](../skills/speak-language-skill.md) (Eldar) (Int), [Stealth](../skills/stealth-skill.md) (Ag)+20
 
 **Talents:** [Ambidextrous](../talents/ambidextrous.md), [Combat Master](../talents/combat-master.md), [Hard Target](../talents/hard-target.md), [Leap Up](../talents/leap-up.md), [Lightning Attack](../talents/lightning-attack.md), [Lightning Reflexes](../talents/lightning-reflexes.md), [Step Aside](../talents/step-aside.md), [Swift Attack](../talents/swift-attack.md), [Talented](../talents/talented.md) (Acrobatics), [Two-Weapon Wielder](../talents/two-weapon-wielder.md) (Ranged, Melee)
 
@@ -52,7 +52,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 #### Special rules
 
-**Flip Belt:** The flip belt allows the user to manipulate gravity, moving with astounding grace. The user ignores penalties for Difficult Terrain and can re-roll failed Dodge Tests.
+**Flip Belt:** The flip belt allows the user to manipulate gravity, moving with astounding grace. The user ignores penalties for Difficult Terrain and can re-roll failed [Dodge](../skills/dodge-skill.md) Tests.
 
 **Holo-suit:** The holo-suit generates multiple images of the user. This is treated as a Force Field with a field rating of 35 that cannot be overloaded.
 
@@ -80,7 +80,7 @@ _Source: RT Warpstorm 3: Fallen Suns, p. 65_
 
 **Total TB:** 3
 
-**Skills:** Acrobatics (Ag)+30, Athletics (S)+20, Awareness (Per) +20, Charm (Fel)+10, Command (Fel), Deceive (Fel)+20, Dodge (Ag)+20, Forbidden Lore (Daemonology) (Int), Parry (WS) +20, Scrutiny (Per), Slight of Hand (Ag)+10, Stealth (Ag)+20
+**Skills:** [Acrobatics](../skills/acrobatics-skill.md) (Ag)+30, [Athletics](../skills/athletics-skill.md) (S)+20, [Awareness](../skills/awareness-skill.md) (Per) +20, [Charm](../skills/charm-skill.md) (Fel)+10, [Command](../skills/command-skill.md) (Fel), [Deceive](../skills/deceive-skill.md) (Fel)+20, [Dodge](../skills/dodge-skill.md) (Ag)+20, [Forbidden Lore](../skills/forbidden-lore-skill.md) (Daemonology) (Int), [Parry](../skills/parry-skill.md) (WS) +20, [Scrutiny](../skills/scrutiny-skill.md) (Per), [Slight of Hand](../skills/sleight-of-hand-skill.md) (Ag)+10, [Stealth](../skills/stealth-skill.md) (Ag)+20
 
 **Talents:** [Ambidextrous](../talents/ambidextrous.md), [Blade Dancer](../talents/blade-dancer.md), [Combat Master](../talents/combat-master.md), [Hard Target](../talents/hard-target.md), [Leap Up](../talents/leap-up.md), [Lightning Attack](../talents/lightning-attack.md), [Lightning Reflexes](../talents/lightning-reflexes.md), Sidearms, [Step Aside](../talents/step-aside.md), [Swift Attack](../talents/swift-attack.md), [Two-Weapon Wielder](../talents/two-weapon-wielder.md) (Ranged, Melee)
 
@@ -95,7 +95,7 @@ _Source: RT Warpstorm 3: Fallen Suns, p. 65_
 
 #### Special rules
 
-**Flip Belt:** The flip belt allows the user to manipulate gravity, moving with astounding grace. The user ignores penalties for Difficult Terrain and can reroll failed Dodge Tests.
+**Flip Belt:** The flip belt allows the user to manipulate gravity, moving with astounding grace. The user ignores penalties for Difficult Terrain and can reroll failed [Dodge](../skills/dodge-skill.md) Tests.
 
 **Holo-suit:** The holo-suit generates multiple images of the user. This is treated as a Force Field with a field rating of 35 that cannot be overloaded.
 

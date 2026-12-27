@@ -3,7 +3,7 @@ title: "Bruul Parasite"
 slug: bruul-parasite
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [creature, other-xenos, line-dw]
 sources:
@@ -19,7 +19,7 @@ sources:
 
 ### Special rules
 
-**Mind Worms:** Bruul Parasites only exist within the body of their host and have no profile of their own. When they choose a host, they try to enter through the eyes, mouth or nose. The host must make a Challenging (+0) Agility Test (unless it is helpless, in which case it fails automatically) to resist becoming infected. Once within the host, the Bruul Parasite nests in 1d5 turns, after which it has complete control of the host. Removing a Bruul Parasite is extremely hard once it has nested and requires a full operating theatre, at least 6 hours and a Hard (–20) Medicae Test. Failure kills the subject, while even success reduces their Intelligence Characteristic by 1d5 points. A successful hit against a Bruul Parasite while it is outside a host, regardless of the weapon used, will kill it.
+**Mind Worms:** Bruul Parasites only exist within the body of their host and have no profile of their own. When they choose a host, they try to enter through the eyes, mouth or nose. The host must make a Challenging (+0) Agility Test (unless it is helpless, in which case it fails automatically) to resist becoming infected. Once within the host, the Bruul Parasite nests in 1d5 turns, after which it has complete control of the host. Removing a Bruul Parasite is extremely hard once it has nested and requires a full operating theatre, at least 6 hours and a Hard (–20) [Medicae](../skills/medicae-skill.md) Test. Failure kills the subject, while even success reduces their Intelligence Characteristic by 1d5 points. A successful hit against a Bruul Parasite while it is outside a host, regardless of the weapon used, will kill it.
 
 **Mixed Memories:** When inhabiting a host, a Bruul Parasite can draw upon its memories to a certain extent, though this level of recall is far from perfect and they can forget things. Whenever a Bruul Parasite wishes to call upon a memory of its host or use a skill based on Intelligence, Perception, Willpower or Fellowship, roll 1d10. On a result of 9 or 10 the Bruul Parasite cannot use the skill or recall the memory for the rest of the encounter. Bruul Parasites cannot use Psychic Powers even if their host possesses them, as they are far too difficult to command.
 

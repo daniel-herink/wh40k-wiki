@@ -3,7 +3,7 @@ title: "Shas\u2019Vre Vior\u2019la Ahu Maau"
 slug: shasvre-viorla-ahu-maau
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [npc, tau-empire, line-dw]
 sources:
@@ -26,7 +26,7 @@ sources:
 
 **Armour:** XV25 Stealth Suit armour (Arms 7, Body 8, Head 8, Legs 7)
 
-**Skills:** Acrobatics (Ag) +20, Awareness (Per) +20, Command (Fel) +10, Lore: Common (Tau Empire) (Int), Concealment (Ag) +20, Deceive (Fel) +20, Demolition (Int), Dodge (Ag) +10, Speak Language (Tau, Kroot) (Int), Security (Ag) +10, Shadowing (Ag) +20, Silent Move (Ag) +20, Tech-Use (Int), Tracking (Int) +10
+**Skills:** [Acrobatics](../skills/acrobatics-skill.md) (Ag) +20, [Awareness](../skills/awareness-skill.md) (Per) +20, [Command](../skills/command-skill.md) (Fel) +10, [Lore: Common](../skills/common-lore-skill.md) (Tau Empire) (Int), [Concealment](../skills/concealment-skill.md) (Ag) +20, [Deceive](../skills/deceive-skill.md) (Fel) +20, [Demolition](../skills/demolition-skill.md) (Int), [Dodge](../skills/dodge-skill.md) (Ag) +10, [Speak Language](../skills/speak-language-skill.md) (Tau, Kroot) (Int), [Security](../skills/security-skill.md) (Ag) +10, [Shadowing](../skills/shadowing-skill.md) (Ag) +20, [Silent Move](../skills/silent-move-skill.md) (Ag) +20, [Tech-Use](../skills/tech-use-skill.md) (Int), [Tracking](../skills/tracking-skill.md) (Int) +10
 
 **Talents:** [Air of Authority](../talents/air-of-authority.md), [Assassin Strike](../talents/assassin-strike.md), [Combat Master](../talents/combat-master.md), [Crippling Strike](../talents/crippling-strike.md), [Hard Target](../talents/hard-target.md), [Into the Jaws of Hell](../talents/into-the-jaws-of-hell.md), [Iron Discipline](../talents/iron-discipline.md), [Leap Up](../talents/leap-up.md), [Lightning Attack](../talents/lightning-attack.md), [Precise Blow](../talents/precise-blow.md), [Rapid Reaction](../talents/rapid-reaction.md), [Sure Strike](../talents/sure-strike.md), [Step Aside](../talents/step-aside.md), [Street Fighting](../talents/street-fighting.md), [Sprint](../talents/sprint.md), [True Grit](../talents/true-grit.md)
 

@@ -22,7 +22,7 @@ Black Crusade [archetype](archetypes.md).
 
 **Characteristic Bonus:** Hereteks gain +5 Intelligence
 
-**Starting Skills:** Logic, Common Lore (Adeptus Mechanicus, Tech), Tech Use, Dodge or Parry, Security or Tech Use +10, Forbidden Lore (Archeotech) or Forbidden Lore (Xenos) or Forbidden Lore (Warp), Scholastic Lore (Astromancy) or Scholastic Lore (Chymistry)
+**Starting Skills:** [Logic](../skills/logic-skill.md), [Common Lore](../skills/common-lore-skill.md) (Adeptus Mechanicus, Tech), [Tech Use](../skills/tech-use-skill.md), [Dodge](../skills/dodge-skill.md) or [Parry](../skills/parry-skill.md), [Security](../skills/security-skill.md) or [Tech Use](../skills/tech-use-skill.md) +10, [Forbidden Lore](../skills/forbidden-lore-skill.md) (Archeotech) or [Forbidden Lore](../skills/forbidden-lore-skill.md) (Xenos) or [Forbidden Lore](../skills/forbidden-lore-skill.md) (Warp), [Scholastic Lore](../skills/scholastic-lore-skill.md) (Astromancy) or [Scholastic Lore](../skills/scholastic-lore-skill.md) (Chymistry)
 
 **Starting Talents:** [Die Hard](../talents/die-hard.md), [Technical Knock](../talents/technical-knock.md), [Weapon Training](../talents/weapon-training.md) (Las, Primary, Shock), Weapon Training (Bolt) or Weapon Training (Plasma) or Weapon Training (Power), [Mechadendrite Training](../talents/mechadendrite-use.md) (Weapon) or Mechadendrite Training (Utility), [Meditation](../talents/meditation.md) or [Total Recall](../talents/total-recall.md), [Armour-Monger](../talents/armour-monger.md) or [Weapon-Tech](../talents/weapon-tech.md), [Lesser Minion of Chaos](../talents/lesser-minion-of-chaos.md) (Must be servitor or servo-skull) or [Cold Hearted](../talents/cold-hearted.md), [Enemy](../talents/enemy.md) (Adeptus Mechanicus)
 

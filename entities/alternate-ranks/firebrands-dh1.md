@@ -3,7 +3,7 @@ title: "Firebrands (DH1)"
 slug: firebrands-dh1
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh1]
 tags: [cell-directive, line-dh1]
 sources:
@@ -30,9 +30,9 @@ Bathed in Promethium: Frequent use of fire grants each member one of the followi
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Common Lore (Imperial Creed) | 100 | Skill | — |
-| Intimidate | 100 | Skill | — |
-| Secret Tongue (Ecclesiarchy) | 100 | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) (Imperial Creed) | 100 | Skill | — |
+| [Intimidate](../skills/intimidate-skill.md) | 100 | Skill | — |
+| [Secret Tongue](../skills/secret-tongue-skill.md) (Ecclesiarchy) | 100 | Skill | — |
 | [Hatred (Heretics, Mutants or Psykers)](../talents/hatred.md) | 200 | Talent | — |
 | [Resistance (Fear)](../talents/resistance.md) | 300 | Talent | — |
 | [Resistance (Heat)](../talents/resistance.md) | 300 | Talent | — |

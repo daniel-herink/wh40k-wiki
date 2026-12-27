@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 3
 
-**Skills:** Athletics (S), Awareness (Per), Interrogation (WP), Operate (Surface craft) (Ag) +20, Security (Int) +10, Survival (Per) +20
+**Skills:** [Athletics](../skills/athletics-skill.md) (S), [Awareness](../skills/awareness-skill.md) (Per), [Interrogation](../skills/interrogation-skill.md) (WP), [Operate](../skills/operate-skill.md) (Surface craft) (Ag) +20, [Security](../skills/security-skill.md) (Int) +10, [Survival](../skills/survival-skill.md) (Per) +20
 
 **Talents:** [Cold Hearted](../talents/cold-hearted.md), [Frenzy](../talents/frenzy.md), [Swift Attack](../talents/swift-attack.md), [Unarmed Warrior](../talents/unarmed-warrior.md)
 

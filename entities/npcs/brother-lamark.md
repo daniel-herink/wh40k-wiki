@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 16
 
-**Skills:** Awareness (Per), Carouse (T), Ciphers (War Cant) (Int), Climb (S), Common Lore (Ecclesiarchy, Tech, Imperial Creed, Imperium) (Int), Drive (Ground Vehicle) (Ag), Gamble (Int), Inquiry (Fel), Intimidate (S), Literacy (Int) +10, Secret Tongue (Military) (Int), Speak Language (Low Gothic, High Gothic) (Int), Survival (Int), Tech-Use (Int), Trade (Copyist, Drill Sergeant) (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Carouse](../skills/carouse-skill.md) (T), [Ciphers](../skills/ciphers-skill.md) (War Cant) (Int), [Climb](../skills/climb-skill.md) (S), [Common Lore](../skills/common-lore-skill.md) (Ecclesiarchy, Tech, Imperial Creed, Imperium) (Int), [Drive](../skills/drive-skill.md) (Ground Vehicle) (Ag), [Gamble](../skills/gamble-skill.md) (Int), [Inquiry](../skills/inquiry-skill.md) (Fel), [Intimidate](../skills/intimidate-skill.md) (S), [Literacy](../skills/literacy-skill.md) (Int) +10, [Secret Tongue](../skills/secret-tongue-skill.md) (Military) (Int), [Speak Language](../skills/speak-language-skill.md) (Low Gothic, High Gothic) (Int), [Survival](../skills/survival-skill.md) (Int), [Tech-Use](../skills/tech-use-skill.md) (Int), [Trade](../skills/trade-skill.md) (Copyist, Drill Sergeant) (Int)
 
 **Talents:** [Basic Weapon Training](../talents/basic-weapon-training.md) (SP, Las), [Melee Weapon Training](../talents/melee-weapon-training.md) (Primitive), [Pistol Training](../talents/pistol-training.md) (Las, SP), [Quick Draw](../talents/quick-draw.md), [Rapid Reload](../talents/rapid-reload.md), [Sound Constitution](../talents/sound-constitution.md) (×3), [Swift Attack](../talents/swift-attack.md), [Takedown](../talents/takedown.md)
 

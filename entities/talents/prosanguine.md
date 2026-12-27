@@ -3,7 +3,7 @@ title: "Prosanguine"
 slug: prosanguine
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-26
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [talent, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -30,31 +30,31 @@ sources:
 
 ## Rules text
 
-By an act of will, you speed the workings of your autosanguinators. Once every twelve hours you may make a Tech-Use Test. On a success, you remove 1d5 points of Damage. If you roll a 96-100 however, in addition to failing, you overstrain your implants. They cease to function for one week. For that time you are unable to use this Talent, and gain none of the benefits of the Autosanguine talent. Once the week is over, both Talents are restored. Prosanguination takes ten minutes of meditation and ritual incantation to activate.
+By an act of will, you speed the workings of your autosanguinators. Once every twelve hours you may make a [Tech-Use](../skills/tech-use-skill.md) Test. On a success, you remove 1d5 points of Damage. If you roll a 96-100 however, in addition to failing, you overstrain your implants. They cease to function for one week. For that time you are unable to use this Talent, and gain none of the benefits of the Autosanguine talent. Once the week is over, both Talents are restored. Prosanguination takes ten minutes of meditation and ritual incantation to activate.
 
 _Source: DH1 Core Rulebook, p. 121_
 
 ### Rogue Trader
 
-Through the Explorer’s iron will or via appeals to the Omnissiah, he is able to speed the function of his Autosanguinators. By spending 10 minutes in meditation and ritual incantation, the character may make a Tech-Use Test, and if successful, remove 1d5 points of Damage. If he rolls a 96–100, he overstrains his implants, losing the ability to use them for one week. During that week, the Explorer may use neither the Autosanguine nor Prosanguine Talents.
+Through the Explorer’s iron will or via appeals to the Omnissiah, he is able to speed the function of his Autosanguinators. By spending 10 minutes in meditation and ritual incantation, the character may make a [Tech-Use](../skills/tech-use-skill.md) Test, and if successful, remove 1d5 points of Damage. If he rolls a 96–100, he overstrains his implants, losing the ability to use them for one week. During that week, the Explorer may use neither the Autosanguine nor Prosanguine Talents.
 
 _Source: RT Core Rulebook, p. 105_
 
 ### Deathwatch
 
-Through the application of his will, the character may speed the function of his Autosanguinators. By spending 10 minutes in meditation and ritual incantation, the character may make a Tech-Use Test, and if successful, remove 1d5 points of Damage. If the character rolls a 96–100, he overstrains his implants, losing the ability to use them for one week. During that week, the character may use neither the Autosanguine nor Prosanguine Talents. Using Prosanguine requires 10 minutes of meditation and ritual incantation.
+Through the application of his will, the character may speed the function of his Autosanguinators. By spending 10 minutes in meditation and ritual incantation, the character may make a [Tech-Use](../skills/tech-use-skill.md) Test, and if successful, remove 1d5 points of Damage. If the character rolls a 96–100, he overstrains his implants, losing the ability to use them for one week. During that week, the character may use neither the Autosanguine nor Prosanguine Talents. Using Prosanguine requires 10 minutes of meditation and ritual incantation.
 
 _Source: DW Core Rulebook, p. 125_
 
 ### Black Crusade
 
-Through iron will or warp-spawned powers, the Heretek may boost his Black Blood implants to greater levels of effort. He must spend 10 minutes in mediation and make a Tech-Use Test. If he succeeds, he heals 1d5 points of Damage plus one additional point of Damage for every two Degrees of Success. If he rolls a 96 or higher, he loses the ability to use his Black Blood implants or the Prosanguine Talent for one week.
+Through iron will or warp-spawned powers, the Heretek may boost his Black Blood implants to greater levels of effort. He must spend 10 minutes in mediation and make a [Tech-Use](../skills/tech-use-skill.md) Test. If he succeeds, he heals 1d5 points of Damage plus one additional point of Damage for every two Degrees of Success. If he rolls a 96 or higher, he loses the ability to use his Black Blood implants or the Prosanguine Talent for one week.
 
 _Source: BC Core Rulebook, p. 130_
 
 ### Only War
 
-Through the character’s iron will, he is able to speed the function of his Autosanguinator. He must spend 10 minutes in mediation and make a Tech-Use Test. If he succeeds, he heals 1d5 points of Damage. If he rolls a 96 or higher, he loses the ability to use his Autosanguinator for one week.
+Through the character’s iron will, he is able to speed the function of his Autosanguinator. He must spend 10 minutes in mediation and make a [Tech-Use](../skills/tech-use-skill.md) Test. If he succeeds, he heals 1d5 points of Damage. If he rolls a 96 or higher, he loses the ability to use his Autosanguinator for one week.
 
 _Source: OW Core Rulebook, p. 151_
 

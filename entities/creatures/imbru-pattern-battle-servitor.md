@@ -26,7 +26,7 @@ sources:
 
 **Armour:** None (6 All)
 
-**Skills:** Awareness (Per) +10
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +10
 
 **Talents:** [Ambidextrous](../talents/ambidextrous.md), [Crack Shot](../talents/crack-shot.md), [Crippling Strike](../talents/crippling-strike.md), [Fearless](../talents/fearless.md), [Iron Jaw](../talents/iron-jaw.md), [Two-Weapon Wielder](../talents/two-weapon-wielder.md) (Ballistic and Melee)
 

@@ -30,7 +30,7 @@ sources:
 
 **Armour:** none, total defence 3
 
-**Skills:** Acrobatics (Ag), Athletics (S), Charm (Fel) +10, Trade (Performancer) (Int) +30
+**Skills:** [Acrobatics](../skills/acrobatics-skill.md) (Ag), [Athletics](../skills/athletics-skill.md) (S), [Charm](../skills/charm-skill.md) (Fel) +10, [Trade](../skills/trade-skill.md) (Performancer) (Int) +30
 
 **Talents:** [Catfall](../talents/catfall.md), [Leap Up](../talents/leap-up.md)
 
@@ -42,7 +42,7 @@ sources:
 
 ### Special rules
 
-**Entertaining:** A performancer can re-roll a Charm test.
+**Entertaining:** A performancer can re-roll a [Charm](../skills/charm-skill.md) test.
 
 _Source: DH2 Core Rulebook, p. 393_
 

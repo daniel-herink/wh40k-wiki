@@ -25,7 +25,7 @@ sources:
 
 **Wounds:** 30
 
-**Skills:** Barter (Fel), Chem-Use (Int) +10, Climb (Ag), Common Lore (Imperium) (Int), Concealment (Ag) Deceive (Fel), Dodge (Ag), Evaluate (Int), Forbidden Lore (Xenos) (Int) +10, Intimidation (S) +20, Logic (Int), Medicae (Int), Security (Ag), Shadowing (Ag) Silent Move (Ag), Tech-Use (Int) +10, and any others appropriate
+**Skills:** [Barter](../skills/barter-skill.md) (Fel), [Chem-Use](../skills/chem-use-skill.md) (Int) +10, [Climb](../skills/climb-skill.md) (Ag), [Common Lore](../skills/common-lore-skill.md) (Imperium) (Int), [Concealment](../skills/concealment-skill.md) (Ag) Deceive (Fel), [Dodge](../skills/dodge-skill.md) (Ag), [Evaluate](../skills/evaluate-skill.md) (Int), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Xenos) (Int) +10, [Intimidation](../skills/intimidate-skill.md) (S) +20, [Logic](../skills/logic-skill.md) (Int), [Medicae](../skills/medicae-skill.md) (Int), [Security](../skills/security-skill.md) (Ag), [Shadowing](../skills/shadowing-skill.md) (Ag) Silent Move (Ag), [Tech-Use](../skills/tech-use-skill.md) (Int) +10, and any others appropriate
 
 **Talents:** [Ambidextrous](../talents/ambidextrous.md), [Leap Up](../talents/leap-up.md), [Rapid Reaction](../talents/rapid-reaction.md), [Swift Attack](../talents/swift-attack.md), [Weapon Training](../talents/weapon-training.md) (Exotic)
 
@@ -46,7 +46,7 @@ _Includes Strength Bonus._
 
 ### Special rules
 
-**Elasticity:** The Slaugth can flatten their bodies down or stretch them out to over three times their normal length, increasing their reach and providing a +20 bonus on Grapple and Climb Tests).
+**Elasticity:** The Slaugth can flatten their bodies down or stretch them out to over three times their normal length, increasing their reach and providing a +20 bonus on Grapple and [Climb](../skills/climb-skill.md) Tests).
 
 **Undying:** Slaugth cannot be harmed by diseases, poisons, or toxic effects. They have no need to breathe and may survive unaided in vacuum.
 

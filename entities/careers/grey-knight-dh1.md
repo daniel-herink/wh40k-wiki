@@ -3,7 +3,7 @@ title: "Grey Knight (DH1)"
 slug: grey-knight-dh1
 type: career
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh1]
 tags: [career, career-path, line-dh1]
 sources:
@@ -43,7 +43,7 @@ _Source: DH1 Daemon Hunter, p. 113_
 
 **Characteristics:** The Grey Knight gains a +5 bonus to Weapon Skill and Willpower.
 
-**Starting Skills:** Awareness, Ciphers (Grey Knight), Climb, Dodge, Common Lore (Adeptus Astartes, Imperium, War), Concealment, Drive (Ground Vehicles), Forbidden Lore (Daemonology, Inquisition), Intimidate, Invocation, Literacy, Navigation (Surface), Psyniscience, Scholastic Lore (Codex Astartes), Silent Move, Speak Language (High Gothic, Low Gothic), Tracking.
+**Starting Skills:** [Awareness](../skills/awareness-skill.md), [Ciphers](../skills/ciphers-skill.md) (Grey Knight), [Climb](../skills/climb-skill.md), [Dodge](../skills/dodge-skill.md), [Common Lore](../skills/common-lore-skill.md) (Adeptus Astartes, Imperium, War), [Concealment](../skills/concealment-skill.md), [Drive](../skills/drive-skill.md) (Ground Vehicles), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Daemonology, Inquisition), [Intimidate](../skills/intimidate-skill.md), [Invocation](../skills/invocation-skill.md), [Literacy](../skills/literacy-skill.md), [Navigation](../skills/navigation-skill.md) (Surface), [Psyniscience](../skills/psyniscience-skill.md), [Scholastic Lore](../skills/scholastic-lore-skill.md) (Codex Astartes), [Silent Move](../skills/silent-move-skill.md), [Speak Language](../skills/speak-language-skill.md) (High Gothic, Low Gothic), [Tracking](../skills/tracking-skill.md).
 
 **Starting Talents:** Ambidextrous, And They Shall Know No Fear, Astartes Weapons Training, Brotherhood of Psykers, Bulging Biceps, Daemon Hunter, Hatred (Daemons), Heightened Senses (Hearing, Sight), Nerves of Steel, Psy Rating 2, Quick Draw, Resistance (Psychic Powers), True Grit, Warp Bane.
 
@@ -79,11 +79,11 @@ Rank 1, 13,000–16,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Carouse | 400 | Skill | — |
-| Drive (any) | 500 | Skill | — |
-| Search | 400 | Skill | — |
-| Silent Move | 800 | Skill | — |
-| Speak Language (any) | 200 | Skill | — |
+| [Carouse](../skills/carouse-skill.md) | 400 | Skill | — |
+| [Drive](../skills/drive-skill.md) (any) | 500 | Skill | — |
+| [Search](../skills/search-skill.md) | 400 | Skill | — |
+| [Silent Move](../skills/silent-move-skill.md) | 800 | Skill | — |
+| [Speak Language](../skills/speak-language-skill.md) (any) | 200 | Skill | — |
 | [And They Shall Know No Fear...](../talents/and-they-shall-know-no-fear.md) | 500 | Talent | — |
 | [Crack Shot](../talents/crack-shot.md) | 1000 | Talent | BS 40 |
 | [Daemon Hunter](../talents/daemonhunter.md) | 500 | Talent | — |
@@ -101,25 +101,25 @@ Rank 2, 17,000–20,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Awareness +10 | 800 | Skill | Awareness |
-| Carouse +10 | 200 | Skill | Carouse |
-| Charm | 800 | Skill | — |
-| Climb +10 | 400 | Skill | Climb |
-| Command | 800 | Skill | — |
-| Common Lore (Imperial Guard) | 200 | Skill | — |
-| Common Lore (Imperial Navy) | 200 | Skill | — |
-| Deceive | 400 | Skill | — |
-| Demolition | 400 | Skill | — |
-| Gamble | 200 | Skill | — |
-| Literacy +10 | 200 | Skill | Literacy |
-| Inquiry | 800 | Skill | — |
-| Logic | 400 | Skill | — |
-| Scrutiny | 400 | Skill | — |
-| Speak Language (any) +10 | 200 | Skill | Speak Language (same Skill group) |
-| Survival | 800 | Skill | — |
-| Swim +10 | 200 | Skill | Swim |
-| Trade (any) +10 | 400 | Skill | Trade (same Skill group) |
-| Wrangling | 200 | Skill | — |
+| [Awareness](../skills/awareness-skill.md) +10 | 800 | Skill | Awareness |
+| [Carouse](../skills/carouse-skill.md) +10 | 200 | Skill | Carouse |
+| [Charm](../skills/charm-skill.md) | 800 | Skill | — |
+| [Climb](../skills/climb-skill.md) +10 | 400 | Skill | Climb |
+| [Command](../skills/command-skill.md) | 800 | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) (Imperial Guard) | 200 | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) (Imperial Navy) | 200 | Skill | — |
+| [Deceive](../skills/deceive-skill.md) | 400 | Skill | — |
+| [Demolition](../skills/demolition-skill.md) | 400 | Skill | — |
+| [Gamble](../skills/gamble-skill.md) | 200 | Skill | — |
+| [Literacy](../skills/literacy-skill.md) +10 | 200 | Skill | Literacy |
+| [Inquiry](../skills/inquiry-skill.md) | 800 | Skill | — |
+| [Logic](../skills/logic-skill.md) | 400 | Skill | — |
+| [Scrutiny](../skills/scrutiny-skill.md) | 400 | Skill | — |
+| [Speak Language](../skills/speak-language-skill.md) (any) +10 | 200 | Skill | Speak Language (same Skill group) |
+| [Survival](../skills/survival-skill.md) | 800 | Skill | — |
+| [Swim](../skills/swim-skill.md) +10 | 200 | Skill | Swim |
+| [Trade](../skills/trade-skill.md) (any) +10 | 400 | Skill | Trade (same Skill group) |
+| [Wrangling](../skills/wrangling-skill.md) | 200 | Skill | — |
 | [Air of Authority](../talents/air-of-authority.md) | 1000 | Talent | Fel 30 |
 | [Nerves of Steel](../talents/nerves-of-steel.md) | 500 | Talent | — |
 | [Sound Constitution (x2)](../talents/sound-constitution.md) | 1000 | Talent | — |
@@ -131,30 +131,30 @@ Rank 3, 21,000–24,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Awareness +20 | 800 | Skill | Awareness +10 |
-| Climb +20 | 400 | Skill | Climb +10 |
-| Ciphers (Grey Knight) +10 | 200 | Skill | Ciphers (Grey Knight) |
-| Common Lore (Adeptus Astartes) +10 | 400 | Skill | Common Lore (Adeptus Astartes) |
-| Common Lore (Ecclesiarchy) | 200 | Skill | — |
-| Common Lore (Imperial Guard) +10 | 200 | Skill | Common Lore (Imperial Guard) |
-| Common Lore (Imperial Navy) +10 | 200 | Skill | Common Lore (Imperial Navy) |
-| Common Lore (Imperium) +10 | 400 | Skill | Common Lore (Imperium) |
-| Common Lore (Tech) | 200 | Skill | — |
-| Common Lore (War) +10 | 400 | Skill | Common Lore (War) |
-| Concealment +10 | 800 | Skill | Concealment |
-| Contortionist | 800 | Skill | — |
-| Drive (any) +10 | 800 | Skill | Drive (same Skill group) |
-| Forbidden Lore (Adeptus Astartes) | 400 | Skill | — |
-| Interrogation | 400 | Skill | — |
-| Intimidate +10 | 400 | Skill | Intimidate |
-| Literacy +20 | 200 | Skill | Literacy +10 |
-| Pilot (any) | 800 | Skill | — |
-| Search +10 | 400 | Skill | Search |
-| Security | 800 | Skill | — |
-| Silent Move +10 | 800 | Skill | Silent Move |
-| Speak Language (any) +20 | 200 | Skill | Speak Language (same Skill group) +10 |
-| Survival +10 | 800 | Skill | Survival |
-| Swim +20 | 200 | Skill | Swim |
+| [Awareness](../skills/awareness-skill.md) +20 | 800 | Skill | Awareness +10 |
+| [Climb](../skills/climb-skill.md) +20 | 400 | Skill | Climb +10 |
+| [Ciphers](../skills/ciphers-skill.md) (Grey Knight) +10 | 200 | Skill | Ciphers (Grey Knight) |
+| [Common Lore](../skills/common-lore-skill.md) (Adeptus Astartes) +10 | 400 | Skill | Common Lore (Adeptus Astartes) |
+| [Common Lore](../skills/common-lore-skill.md) (Ecclesiarchy) | 200 | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) (Imperial Guard) +10 | 200 | Skill | Common Lore (Imperial Guard) |
+| [Common Lore](../skills/common-lore-skill.md) (Imperial Navy) +10 | 200 | Skill | Common Lore (Imperial Navy) |
+| [Common Lore](../skills/common-lore-skill.md) (Imperium) +10 | 400 | Skill | Common Lore (Imperium) |
+| [Common Lore](../skills/common-lore-skill.md) (Tech) | 200 | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) (War) +10 | 400 | Skill | Common Lore (War) |
+| [Concealment](../skills/concealment-skill.md) +10 | 800 | Skill | Concealment |
+| [Contortionist](../skills/contortionist-skill.md) | 800 | Skill | — |
+| [Drive](../skills/drive-skill.md) (any) +10 | 800 | Skill | Drive (same Skill group) |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Adeptus Astartes) | 400 | Skill | — |
+| [Interrogation](../skills/interrogation-skill.md) | 400 | Skill | — |
+| [Intimidate](../skills/intimidate-skill.md) +10 | 400 | Skill | Intimidate |
+| [Literacy](../skills/literacy-skill.md) +20 | 200 | Skill | Literacy +10 |
+| [Pilot](../skills/pilot-skill.md) (any) | 800 | Skill | — |
+| [Search](../skills/search-skill.md) +10 | 400 | Skill | Search |
+| [Security](../skills/security-skill.md) | 800 | Skill | — |
+| [Silent Move](../skills/silent-move-skill.md) +10 | 800 | Skill | Silent Move |
+| [Speak Language](../skills/speak-language-skill.md) (any) +20 | 200 | Skill | Speak Language (same Skill group) +10 |
+| [Survival](../skills/survival-skill.md) +10 | 800 | Skill | Survival |
+| [Swim](../skills/swim-skill.md) +20 | 200 | Skill | Swim |
 | [Rapid Reload](../talents/rapid-reload.md) | 1000 | Talent | — |
 | [Sound Constitution (x2)](../talents/sound-constitution.md) | 1000 | Talent | — |
 
@@ -164,25 +164,25 @@ Rank 4, 25,000–29,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Carouse +20 | 200 | Skill | Carouse +10 |
-| Charm +10 | 800 | Skill | Charm |
-| Command +10 | 800 | Skill | Command |
-| Common Lore (Ecclesiarchy) +10 | 200 | Skill | Common Lore (Ecclesiarchy) |
-| Common Lore (Imperial Guard) +20 | 200 | Skill | Common Lore (Imperial Guard) +10 |
-| Common Lore (Imperial Navy) +20 | 200 | Skill | Common Lore (Imperial Navy) +10 |
-| Common Lore (Tech) +10 | 200 | Skill | Common Lore (Tech) |
-| Deceive +10 | 400 | Skill | Deceive |
-| Demolition +10 | 400 | Skill | Demolition |
-| Evaluate | 400 | Skill | — |
-| Gamble +10 | 200 | Skill | Gamble |
-| Inquiry +10 | 800 | Skill | Inquiry |
-| Logic +10 | 400 | Skill | Logic |
-| Navigation (Surface) | 400 | Skill | — |
-| Performer (any) | 400 | Skill | — |
-| Scrutiny +10 | 400 | Skill | Scrutiny |
-| Survival +20 | 800 | Skill | Survival +10 |
-| Tracking | 400 | Skill | — |
-| Trade (any) +20 | 400 | Skill | Trade (same type) +10 |
+| [Carouse](../skills/carouse-skill.md) +20 | 200 | Skill | Carouse +10 |
+| [Charm](../skills/charm-skill.md) +10 | 800 | Skill | Charm |
+| [Command](../skills/command-skill.md) +10 | 800 | Skill | Command |
+| [Common Lore](../skills/common-lore-skill.md) (Ecclesiarchy) +10 | 200 | Skill | Common Lore (Ecclesiarchy) |
+| [Common Lore](../skills/common-lore-skill.md) (Imperial Guard) +20 | 200 | Skill | Common Lore (Imperial Guard) +10 |
+| [Common Lore](../skills/common-lore-skill.md) (Imperial Navy) +20 | 200 | Skill | Common Lore (Imperial Navy) +10 |
+| [Common Lore](../skills/common-lore-skill.md) (Tech) +10 | 200 | Skill | Common Lore (Tech) |
+| [Deceive](../skills/deceive-skill.md) +10 | 400 | Skill | Deceive |
+| [Demolition](../skills/demolition-skill.md) +10 | 400 | Skill | Demolition |
+| [Evaluate](../skills/evaluate-skill.md) | 400 | Skill | — |
+| [Gamble](../skills/gamble-skill.md) +10 | 200 | Skill | Gamble |
+| [Inquiry](../skills/inquiry-skill.md) +10 | 800 | Skill | Inquiry |
+| [Logic](../skills/logic-skill.md) +10 | 400 | Skill | Logic |
+| [Navigation](../skills/navigation-skill.md) (Surface) | 400 | Skill | — |
+| [Performer](../skills/performer-skill.md) (any) | 400 | Skill | — |
+| [Scrutiny](../skills/scrutiny-skill.md) +10 | 400 | Skill | Scrutiny |
+| [Survival](../skills/survival-skill.md) +20 | 800 | Skill | Survival +10 |
+| [Tracking](../skills/tracking-skill.md) | 400 | Skill | — |
+| [Trade](../skills/trade-skill.md) (any) +20 | 400 | Skill | Trade (same type) +10 |
 | [Disarm](../talents/disarm.md) | 1000 | Talent | WS 30 |
 | [Iron Discipline](../talents/iron-discipline.md) | 1000 | Talent | WP 30, Command |
 | [Iron Jaw](../talents/iron-jaw.md) | 1000 | Talent | T 40 |
@@ -196,26 +196,26 @@ Rank 5, 30,000–34,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Ciphers (Grey Knight) +20 | 200 | Skill | Ciphers (Grey Knight) +10 |
-| Common Lore (Adeptus Astartes) +20 | 400 | Skill | Common Lore (Adeptus Astartes) +10 |
-| Common Lore (Ecclesiarchy) +20 | 200 | Skill | Common Lore (Ecclesiarchy) +10 |
-| Common Lore (Imperium) +20 | 400 | Skill | Common Lore (Imperium) +10 |
-| Common Lore (Tech) +20 | 200 | Skill | Common Lore (Tech) +10 |
-| Common Lore (War) +20 | 400 | Skill | Common Lore (War) +10 |
-| Concealment +20 | 800 | Skill | Concealment +10 |
-| Dodge +10 | 1000 | Skill | Dodge |
-| Drive (any) +20 | 800 | Skill | Drive (same Skill group) +10 |
-| Evaluate +10 | 400 | Skill | Evaluate |
-| Intimidate +20 | 400 | Skill | Intimidate +10 |
-| Navigation (Stellar) | 400 | Skill | — |
-| Performer (any) +10 | 400 | Skill | Performer (same Skill group) |
-| Pilot (any) +10 | 800 | Skill | Pilot (same Skill group) |
-| Scholastic Lore (any) | 800 | Skill | — |
-| Search +20 | 400 | Skill | Search +10 |
-| Security +10 | 800 | Skill | Security |
-| Silent Move +20 | 800 | Skill | Silent Move +10 |
-| Tracking +10 | 400 | Skill | Tracking |
-| Wrangling +10 | 200 | Skill | Wrangling |
+| [Ciphers](../skills/ciphers-skill.md) (Grey Knight) +20 | 200 | Skill | Ciphers (Grey Knight) +10 |
+| [Common Lore](../skills/common-lore-skill.md) (Adeptus Astartes) +20 | 400 | Skill | Common Lore (Adeptus Astartes) +10 |
+| [Common Lore](../skills/common-lore-skill.md) (Ecclesiarchy) +20 | 200 | Skill | Common Lore (Ecclesiarchy) +10 |
+| [Common Lore](../skills/common-lore-skill.md) (Imperium) +20 | 400 | Skill | Common Lore (Imperium) +10 |
+| [Common Lore](../skills/common-lore-skill.md) (Tech) +20 | 200 | Skill | Common Lore (Tech) +10 |
+| [Common Lore](../skills/common-lore-skill.md) (War) +20 | 400 | Skill | Common Lore (War) +10 |
+| [Concealment](../skills/concealment-skill.md) +20 | 800 | Skill | Concealment +10 |
+| [Dodge](../skills/dodge-skill.md) +10 | 1000 | Skill | Dodge |
+| [Drive](../skills/drive-skill.md) (any) +20 | 800 | Skill | Drive (same Skill group) +10 |
+| [Evaluate](../skills/evaluate-skill.md) +10 | 400 | Skill | Evaluate |
+| [Intimidate](../skills/intimidate-skill.md) +20 | 400 | Skill | Intimidate +10 |
+| [Navigation](../skills/navigation-skill.md) (Stellar) | 400 | Skill | — |
+| [Performer](../skills/performer-skill.md) (any) +10 | 400 | Skill | Performer (same Skill group) |
+| [Pilot](../skills/pilot-skill.md) (any) +10 | 800 | Skill | Pilot (same Skill group) |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (any) | 800 | Skill | — |
+| [Search](../skills/search-skill.md) +20 | 400 | Skill | Search +10 |
+| [Security](../skills/security-skill.md) +10 | 800 | Skill | Security |
+| [Silent Move](../skills/silent-move-skill.md) +20 | 800 | Skill | Silent Move +10 |
+| [Tracking](../skills/tracking-skill.md) +10 | 400 | Skill | Tracking |
+| [Wrangling](../skills/wrangling-skill.md) +10 | 200 | Skill | Wrangling |
 | [Double Team](../talents/double-team.md) | 500 | Talent | — |
 | [Hardy](../talents/hardy.md) | 1000 | Talent | T 40 |
 | [Peer (Adeptus Astartes)](../talents/peer.md) | 500 | Talent | Fel 30 |
@@ -227,17 +227,17 @@ Rank 6, 35,000–39,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Charm +20 | 800 | Skill | Charm +10 |
-| Command +20 | 800 | Skill | Command +10 |
-| Deceive +20 | 400 | Skill | Deceive +10 |
-| Demolition +20 | 400 | Skill | Demolition +10 |
-| Gamble +20 | 200 | Skill | Gamble +10 |
-| Inquiry +20 | 800 | Skill | Inquiry +10 |
-| Logic +20 | 400 | Skill | Logic +10 |
-| Navigation (Surface) +10 | 400 | Skill | Navigation (Surface) |
-| Performer (any) +20 | 400 | Skill | Performer (same Skill group) +10 |
-| Scrutiny +20 | 400 | Skill | Scrutiny +10 |
-| Shadowing | 400 | Skill | — |
+| [Charm](../skills/charm-skill.md) +20 | 800 | Skill | Charm +10 |
+| [Command](../skills/command-skill.md) +20 | 800 | Skill | Command +10 |
+| [Deceive](../skills/deceive-skill.md) +20 | 400 | Skill | Deceive +10 |
+| [Demolition](../skills/demolition-skill.md) +20 | 400 | Skill | Demolition +10 |
+| [Gamble](../skills/gamble-skill.md) +20 | 200 | Skill | Gamble +10 |
+| [Inquiry](../skills/inquiry-skill.md) +20 | 800 | Skill | Inquiry +10 |
+| [Logic](../skills/logic-skill.md) +20 | 400 | Skill | Logic +10 |
+| [Navigation](../skills/navigation-skill.md) (Surface) +10 | 400 | Skill | Navigation (Surface) |
+| [Performer](../skills/performer-skill.md) (any) +20 | 400 | Skill | Performer (same Skill group) +10 |
+| [Scrutiny](../skills/scrutiny-skill.md) +20 | 400 | Skill | Scrutiny +10 |
+| [Shadowing](../skills/shadowing-skill.md) | 400 | Skill | — |
 | [Duty Unto Death](../talents/duty-unto-death.md) | 1000 | Talent | — |
 | [Exotic Weapon Training (Pick One)](../talents/exotic-weapon-training.md) | 500 | Talent | — |
 | [Paranoia](../talents/paranoia.md) | 500 | Talent | — |
@@ -250,16 +250,16 @@ Rank 7, 40,000–44,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Chem-Use | 800 | Skill | — |
-| Evaluate +20 | 400 | Skill | Evaluate +10 |
-| Interrogation +10 | 400 | Skill | Interrogation |
-| Forbidden Lore (Adeptus Astartes) +10 | 400 | Skill | Forbidden Lore (Adeptus Astartes) |
-| Navigation (Surface) +20 | 400 | Skill | Navigation (Surface) +10 |
-| Pilot (any) +20 | 800 | Skill | Pilot (same Skill group) +10 |
-| Security +20 | 800 | Skill | Security +10 |
-| Tech-Use | 800 | Skill | — |
-| Tracking +20 | 400 | Skill | Tracking +10 |
-| Wrangling +20 | 200 | Skill | Wrangling +10 |
+| [Chem-Use](../skills/chem-use-skill.md) | 800 | Skill | — |
+| [Evaluate](../skills/evaluate-skill.md) +20 | 400 | Skill | Evaluate +10 |
+| [Interrogation](../skills/interrogation-skill.md) +10 | 400 | Skill | Interrogation |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Adeptus Astartes) +10 | 400 | Skill | Forbidden Lore (Adeptus Astartes) |
+| [Navigation](../skills/navigation-skill.md) (Surface) +20 | 400 | Skill | Navigation (Surface) +10 |
+| [Pilot](../skills/pilot-skill.md) (any) +20 | 800 | Skill | Pilot (same Skill group) +10 |
+| [Security](../skills/security-skill.md) +20 | 800 | Skill | Security +10 |
+| [Tech-Use](../skills/tech-use-skill.md) | 800 | Skill | — |
+| [Tracking](../skills/tracking-skill.md) +20 | 400 | Skill | Tracking +10 |
+| [Wrangling](../skills/wrangling-skill.md) +20 | 200 | Skill | Wrangling +10 |
 | [Blind Fighting](../talents/blind-fighting.md) | 1500 | Talent | Per 30 |
 | [Sound Constitution](../talents/sound-constitution.md) | 1000 | Talent | — |
 
@@ -269,10 +269,10 @@ Rank 8, 45,000–49,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Dodge +20 | 1000 | Skill | Dodge +10 |
-| Interrogation +20 | 400 | Skill | Interrogation +10 |
-| Forbidden Lore (Adeptus Astartes) +20 | 400 | Skill | Forbidden Lore (Adeptus Astartes) +10 |
-| Medicae | 800 | Skill | — |
+| [Dodge](../skills/dodge-skill.md) +20 | 1000 | Skill | Dodge +10 |
+| [Interrogation](../skills/interrogation-skill.md) +20 | 400 | Skill | Interrogation +10 |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Adeptus Astartes) +20 | 400 | Skill | Forbidden Lore (Adeptus Astartes) +10 |
+| [Medicae](../skills/medicae-skill.md) | 800 | Skill | — |
 | [Into the Jaws of Hell](../talents/into-the-jaws-of-hell.md) | 1500 | Talent | Iron Discipline |
 | [Master Orator](../talents/master-orator.md) | 1000 | Talent | Fel 30 |
 | [Sound Constitution](../talents/sound-constitution.md) | 1000 | Talent | — |
@@ -298,7 +298,7 @@ Rank 2, 17,000–20,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Invocation | 400 | Skill | — |
+| [Invocation](../skills/invocation-skill.md) | 400 | Skill | — |
 | [Orthoproxy](../talents/orthoproxy.md) | 500 | Talent | — |
 | [Psychic Power (Nemesis Hammerhand)](../talents/psychic-power.md) | 500 | Talent | — |
 
@@ -308,7 +308,7 @@ Rank 3, 21,000–24,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Forbidden Lore (Warp) | 400 | Skill | — |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Warp) | 400 | Skill | — |
 | [Focus of the Justicar](../talents/focus-of-the-justicar.md) | 500 | Talent | Brotherhood of Psykers |
 | Psyniscience +10 | 1000 | Talent | Psyniscience |
 | [Psy-Weapon Attunement](../talents/psy-weapon-attunement.md) | 1000 | Talent | Psy Rating 2 |
@@ -320,9 +320,9 @@ Rank 4, 25,000–29,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Forbidden Lore (Daemonology) +10 | 400 | Skill | Forbidden Lore (Daemonology) |
-| Forbidden Lore (Psykers) | 400 | Skill | — |
-| Invocation +10 | 400 | Skill | Invocation |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Daemonology) +10 | 400 | Skill | Forbidden Lore (Daemonology) |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Psykers) | 400 | Skill | — |
+| [Invocation](../skills/invocation-skill.md) +10 | 400 | Skill | Invocation |
 | [Psy Rating 3](../talents/psy-rating.md) | 1000 | Talent | Psy Rating 2 |
 
 ### Psychic training, Rank 5
@@ -342,8 +342,8 @@ Rank 6, 35,000–39,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Forbidden Lore (Psykers) +10 | 400 | Skill | Forbidden Lore (Psykers) +10 |
-| Invocation +20 | 1000 | Skill | Invocation +10 |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Psykers) +10 | 400 | Skill | Forbidden Lore (Psykers) +10 |
+| [Invocation](../skills/invocation-skill.md) +20 | 1000 | Skill | Invocation +10 |
 | [Favored by the Warp](../talents/favoured-by-the-warp.md) | 500 | Talent | WP 35 |
 
 ### Psychic training, Rank 7
@@ -352,8 +352,8 @@ Rank 7, 40,000–44,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Forbidden Lore (Daemonology) +20 | 400 | Skill | Forbidden Lore (Daemonology) +10 |
-| Forbidden Lore (Warp) +10 | 400 | Skill | Forbidden Lore (Warp) |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Daemonology) +20 | 400 | Skill | Forbidden Lore (Daemonology) +10 |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Warp) +10 | 400 | Skill | Forbidden Lore (Warp) |
 | [Two-Weapon Wielder (Melee)](../talents/two-weapon-wielder.md) | 1000 | Talent | WS 35, Ag 35 |
 | [Psy Rating 4](../talents/psy-rating.md) | 1000 | Talent | Psy Rating 3 |
 
@@ -381,7 +381,7 @@ While most Adeptus Astartes fight in wars, launch raids, and engage in other tra
 
 ### Angel of death
 
-The Grey Knight gains the Swift Attack Talent and is trained in the Command Skill.
+The Grey Knight gains the Swift Attack Talent and is trained in the [Command](../skills/command-skill.md) Skill.
 
 ### In addition, choose one of the following:
 
@@ -401,7 +401,7 @@ Rank 1, 13,000–16,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Pilot (Personal) | 500 | Skill | — |
+| [Pilot](../skills/pilot-skill.md) (Personal) | 500 | Skill | — |
 | [Double Team](../talents/double-team.md) | 200 | Talent | — |
 | [Takedown](../talents/takedown.md) | 500 | Talent | — |
 
@@ -421,7 +421,7 @@ Rank 3, 21,000–24,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Pilot (Personal) +10 | 500 | Skill | Pilot (Pesonal) |
+| [Pilot](../skills/pilot-skill.md) (Personal) +10 | 500 | Skill | Pilot (Pesonal) |
 | [Marksman](../talents/marksman.md) | 600 | Talent | BS 35 |
 | [Sure Strike](../talents/sure-strike.md) | 500 | Talent | WS 30 |
 
@@ -451,7 +451,7 @@ Rank 6, 35,000–39,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Pilot (Personal) +20 | 500 | Skill | Pilot (Personal) +10 |
+| [Pilot](../skills/pilot-skill.md) (Personal) +20 | 500 | Skill | Pilot (Personal) +10 |
 | [Berserk Charge](../talents/berserk-charge.md) | 700 | Talent | — |
 | [Sharpshooter](../talents/sharpshooter.md) | 600 | Talent | BS 40, Deadeye Shot |
 
@@ -515,7 +515,7 @@ Rank 1, 13,000–16,999 xp.
 |---|---|---|---|
 | [Mighty Shot](../talents/mighty-shot.md) | 500 | Talent | — |
 | [Iron Jaw](../talents/iron-jaw.md) | 500 | Talent | T 40 |
-| Demolition | 400 | Skill | — |
+| [Demolition](../skills/demolition-skill.md) | 400 | Skill | — |
 
 ### Purgation Squad Grey Knight, Rank 2
 
@@ -525,7 +525,7 @@ Rank 2, 17,000–20,999 xp.
 |---|---|---|---|
 | [Deadeye Shot](../talents/deadeye-shot.md) | 500 | Talent | BS 30 |
 | [Hard Target](../talents/hard-target.md) | 500 | Talent | Ag 40 |
-| Awareness +10 | 200 | Skill | Awareness |
+| [Awareness](../skills/awareness-skill.md) +10 | 200 | Skill | Awareness |
 
 ### Purgation Squad Grey Knight, Rank 3
 
@@ -535,7 +535,7 @@ Rank 3, 21,000–24,999 xp.
 |---|---|---|---|
 | [Crack Shot](../talents/crack-shot.md) | 500 | Talent | BS 40 |
 | [Hip Shooting](../talents/hip-shooting.md) | 500 | Talent | BS 40, Ag 40 |
-| Demolition +10 | 400 | Skill | Demolition |
+| [Demolition](../skills/demolition-skill.md) +10 | 400 | Skill | Demolition |
 
 ### Purgation Squad Grey Knight, Rank 4
 
@@ -545,7 +545,7 @@ Rank 4, 25,000–29,999 xp.
 |---|---|---|---|
 | [Cleanse and Purify](../talents/cleanse-and-purify.md) | 500 | Talent | — |
 | [Rapid Reload](../talents/rapid-reload.md) | 500 | Talent | — |
-| Awareness +20 | 200 | Skill | Awareness +10 |
+| [Awareness](../skills/awareness-skill.md) +20 | 200 | Skill | Awareness +10 |
 
 ### Purgation Squad Grey Knight, Rank 5
 
@@ -553,7 +553,7 @@ Rank 5, 30,000–34,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Demolition +20 | 100 | Skill | Demolition +10 |
+| [Demolition](../skills/demolition-skill.md) +20 | 100 | Skill | Demolition +10 |
 | [Marksman](../talents/marksman.md) | 500 | Talent | BS 35 |
 | [Sharpshooter](../talents/sharpshooter.md) | 600 | Talent | BS 40, Deadeye Shot |
 
@@ -563,7 +563,7 @@ Rank 6, 35,000–39,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Tech-Use | 500 | Skill | — |
+| [Tech-Use](../skills/tech-use-skill.md) | 500 | Skill | — |
 | [Rapid Reaction](../talents/rapid-reaction.md) | 500 | Talent | Ag 40 |
 | [Blindfighting](../talents/blind-fighting.md) | 500 | Talent | — |
 
@@ -573,7 +573,7 @@ Rank 7, 40,000–44,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Tech-Use +10 | 700 | Skill | Tech-Use |
+| [Tech-Use](../skills/tech-use-skill.md) +10 | 700 | Skill | Tech-Use |
 | [Autosanguine](../talents/autosanguine.md) | 1000 | Talent | — |
 | [Unnatural Perception (x2)](../traits/unnatural-characteristic.md) | 1000 | Talent | — |
 
@@ -583,7 +583,7 @@ Rank 8, 45,000–49,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Tech-Use +20 | 800 | Skill | Tech-Use +10 |
+| [Tech-Use](../skills/tech-use-skill.md) +20 | 800 | Skill | Tech-Use +10 |
 | [Prosanguine](../talents/prosanguine.md) | 100 | Talent | Autosanguine |
 | [Talented (Awareness)](../talents/talented.md) | 500 | Talent | — |
 
@@ -617,7 +617,7 @@ Purifiers are perfect examples of a Grey Knights’ resistance to the Warp and t
 
 ### Too many secrets
 
-Purifiers are keepers of some of the worst daemons the Grey Knights have ever faced and spend years listening to the constant whispered secrets of the servants of Chaos. The Purifier treats all Common Lore, Forbidden Lore and Scholastic Lore Skills as Basic Skills.
+Purifiers are keepers of some of the worst daemons the Grey Knights have ever faced and spend years listening to the constant whispered secrets of the servants of Chaos. The Purifier treats all [Common Lore](../skills/common-lore-skill.md), [Forbidden Lore](../skills/forbidden-lore-skill.md) and [Scholastic Lore](../skills/scholastic-lore-skill.md) Skills as Basic Skills.
 
 _Source: DH1 Daemon Hunter, p. 127_
 
@@ -628,7 +628,7 @@ Rank 1, 13,000–16,999 xp.
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
 | Schoalastic Lore (Any) x3 | 200 | Skill | — |
-| Forbidden Lore (Any) x3 | 500 | Skill | — |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Any) x3 | 500 | Skill | — |
 | [Cleanse and Purify](../talents/cleanse-and-purify.md) | 500 | Talent | — |
 
 ### Grey Knight Purifier, Rank 2
@@ -637,8 +637,8 @@ Rank 2, 17,000–20,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Interrogation | 200 | Skill | — |
-| Medicae | 400 | Skill | — |
+| [Interrogation](../skills/interrogation-skill.md) | 200 | Skill | — |
+| [Medicae](../skills/medicae-skill.md) | 400 | Skill | — |
 | [Resistance (Psychic Powers)](../talents/resistance.md) | 400 | Talent | — |
 
 ### Grey Knight Purifier, Rank 3
@@ -647,7 +647,7 @@ Rank 3, 21,000–24,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Scholastic Lore (Any) +10 (x3) | 200 | Skill | Scholastic Lore (of the same type) |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Any) +10 (x3) | 200 | Skill | Scholastic Lore (of the same type) |
 | [Unshakeable Faith](../talents/unshakeable-faith.md) | 500 | Talent | — |
 | [Strong Minded](../talents/strong-minded.md) | 1000 | Talent | WP 30, Resistance (Pyschic Powers) |
 
@@ -657,8 +657,8 @@ Rank 4, 25,000–29,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Forbidden Lore (Any) +10 (x3) | 500 | Skill | Forbidden Lore (of the same type) |
-| Interrogation +10 | 200 | Skill | Interrogation |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Any) +10 (x3) | 500 | Skill | Forbidden Lore (of the same type) |
+| [Interrogation](../skills/interrogation-skill.md) +10 | 200 | Skill | Interrogation |
 | [Litany of Hate](../talents/litany-of-hate.md) | 500 | Talent | Hatred (Any) |
 
 ### Grey Knight Purifier, Rank 5
@@ -667,7 +667,7 @@ Rank 5, 30,000–34,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Scholastic Lore (Any) +20 (x3) | 200 | Skill | Scholastic Lore (of the same type) +10 |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Any) +20 (x3) | 200 | Skill | Scholastic Lore (of the same type) +10 |
 | [Fearless](../talents/fearless.md) | 1000 | Talent | — |
 | [Resistance (Heat)](../talents/resistance.md) | 400 | Talent | — |
 
@@ -677,7 +677,7 @@ Rank 6, 35,000–39,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Medicae +10 | 400 | Skill | Medicae |
+| [Medicae](../skills/medicae-skill.md) +10 | 400 | Skill | Medicae |
 | [Master Orator](../talents/master-orator.md) | 700 | Talent | Fel 30 |
 | [Mental Fortress](../talents/mental-fortress.md) | 1000 | Talent | WP 50, Strong Minded |
 
@@ -688,8 +688,8 @@ Rank 7, 40,000–44,999 xp.
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
 | [Peer (Grey Knights)](../talents/peer.md) | 500 | Talent | Fel 30 |
-| Interrogation +20 | 200 | Skill | Interrogation +20 |
-| Forbidden Lore (Any) +20 (x3) | 500 | Skill | Forbidden Lore (of the same type) +10 |
+| [Interrogation](../skills/interrogation-skill.md) +20 | 200 | Skill | Interrogation +20 |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Any) +20 (x3) | 500 | Skill | Forbidden Lore (of the same type) +10 |
 
 ### Grey Knight Purifier, Rank 8
 
@@ -699,6 +699,6 @@ Rank 8, 45,000–49,999 xp.
 |---|---|---|---|
 | [Talented (Forbidden Lore [Any]) (x3)](../talents/talented.md) | 1000 | Talent | — |
 | [Good Reputation (Grey Knights)](../talents/good-reputation.md) | 500 | Talent | Fel 30, Peer (Grey Knights) |
-| Medicae +20 | 400 | Skill | Medicae +10 |
+| [Medicae](../skills/medicae-skill.md) +20 | 400 | Skill | Medicae +10 |
 
 _Source: DH1 Daemon Hunter, p. 128_

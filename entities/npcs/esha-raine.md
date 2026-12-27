@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 12
 
-**Skills:** Awareness (Per) +10, Deceive (Fel), Charm (Fel), Common Lore (Imperial Creed, War Clans) (Int), Forbidden Lore (Warp) (Int), Inquiry (Fel), Invocation (WP), Literacy (Int), Medicae (Int) +10, Performer (Storyteller, Singer) (Fel) +10, Scholastic Lore (Occult, Folk History, Iocanthos) (Int) +10, Speak Language (Low Gothic, High Gothic, Clan Dialect) (Int), Trade (Soothsayer, Herbalist) (Int), Wrangling (Int), Survival (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +10, [Deceive](../skills/deceive-skill.md) (Fel), [Charm](../skills/charm-skill.md) (Fel), [Common Lore](../skills/common-lore-skill.md) (Imperial Creed, War Clans) (Int), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Warp) (Int), [Inquiry](../skills/inquiry-skill.md) (Fel), [Invocation](../skills/invocation-skill.md) (WP), [Literacy](../skills/literacy-skill.md) (Int), [Medicae](../skills/medicae-skill.md) (Int) +10, [Performer](../skills/performer-skill.md) (Storyteller, Singer) (Fel) +10, [Scholastic Lore](../skills/scholastic-lore-skill.md) (Occult, Folk History, Iocanthos) (Int) +10, [Speak Language](../skills/speak-language-skill.md) (Low Gothic, High Gothic, Clan Dialect) (Int), [Trade](../skills/trade-skill.md) (Soothsayer, Herbalist) (Int), [Wrangling](../skills/wrangling-skill.md) (Int), [Survival](../skills/survival-skill.md) (Int)
 
 **Talents:** [Light Sleeper](../talents/light-sleeper.md), [Meditation](../talents/meditation.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Primitive), Paranoid, [Sound Constitution](../talents/sound-constitution.md)
 

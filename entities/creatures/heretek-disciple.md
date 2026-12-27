@@ -3,7 +3,7 @@ title: "Heretek Disciple"
 slug: heretek-disciple
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [rt]
 tags: [creature, tech-heresy-and-constructs, line-rt]
 sources:
@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 4
 
-**Skills:** Awareness (Per), Chem-Use (Int), Common Lore (Adeptus Mechanicus) (Int) +10, Forbidden Lore (Adeptus Mechanicus, Daemonology, The Warp, Xenos) (Int), Literacy (Int) +10, Logic (Int), Medicae (Int) +10, Scholastic Lore (Chymistry, Occult) (Int), Secret Tongue (Tech) (Int), Speak Language (Low Gothic, Techna-Lingua) (Int), Tech-Use (Int) +10
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Chem-Use](../skills/chem-use-skill.md) (Int), [Common Lore](../skills/common-lore-skill.md) (Adeptus Mechanicus) (Int) +10, [Forbidden Lore](../skills/forbidden-lore-skill.md) (Adeptus Mechanicus, Daemonology, The Warp, Xenos) (Int), [Literacy](../skills/literacy-skill.md) (Int) +10, [Logic](../skills/logic-skill.md) (Int), [Medicae](../skills/medicae-skill.md) (Int) +10, [Scholastic Lore](../skills/scholastic-lore-skill.md) (Chymistry, Occult) (Int), [Secret Tongue](../skills/secret-tongue-skill.md) (Tech) (Int), [Speak Language](../skills/speak-language-skill.md) (Low Gothic, Techna-Lingua) (Int), [Tech-Use](../skills/tech-use-skill.md) (Int) +10
 
 **Talents:** [Ambidextrous](../talents/ambidextrous.md), [Autosanguine](../talents/autosanguine.md), [Logis Implant](../talents/logis-implant.md), [Mechadendrite Use](../talents/mechadendrite-use.md) (Utility), [Melee Weapon Training](../talents/melee-weapon-training.md) (Universal), [Pistol Weapon Training](../talents/pistol-weapon-training.md) (Universal)
 

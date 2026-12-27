@@ -3,7 +3,7 @@ title: "Inflict Pain"
 slug: inflict-pain
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh1, rt]
 tags: [psychic-power, minor-psychic-powers, biomancy, line-dh1, line-rt]
 sources:
@@ -39,6 +39,6 @@ _Source: DH1 Core Rulebook, p. 168_
 
 ### Rogue Trader
 
-User inflicts agonizing pain on a target within Range. Those affected must make a Challenging (+0) Willpower Test. If they fail, they suffer a -10 penalty to all Tests for as long as this Technique is sustained. When used in conjunction with the Interrogation Skill, this Technique provides a +5 bonus. This Technique has no effect on targets that cannot feel, or are otherwise unaffected by pain. Overbleed 5: Worsen the Difficulty of the Willpower Test by one step, OR worsen the penalty to all Tests inflicted by this Technique by -10, OR increase the bonus to Interrogation Tests by +5. Overbleed 10: You may select another valid target within Range to be affected.
+User inflicts agonizing pain on a target within Range. Those affected must make a Challenging (+0) Willpower Test. If they fail, they suffer a -10 penalty to all Tests for as long as this Technique is sustained. When used in conjunction with the [Interrogation](../skills/interrogation-skill.md) Skill, this Technique provides a +5 bonus. This Technique has no effect on targets that cannot feel, or are otherwise unaffected by pain. Overbleed 5: Worsen the Difficulty of the Willpower Test by one step, OR worsen the penalty to all Tests inflicted by this Technique by -10, OR increase the bonus to Interrogation Tests by +5. Overbleed 10: You may select another valid target within Range to be affected.
 
 _Source: RT Converted Dark Heresy Psychic Powers (fan), p. 12_

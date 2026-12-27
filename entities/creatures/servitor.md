@@ -3,7 +3,7 @@ title: "Servitor"
 slug: servitor
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [ow]
 tags: [creature, servitors-and-servo-skulls, line-ow]
 sources:
@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 4
 
-**Skills:** Awareness (Per), Trade (any one) +10
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Trade](../skills/trade-skill.md) (any one) +10
 
 **Talents:** None
 

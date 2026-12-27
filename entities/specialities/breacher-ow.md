@@ -3,7 +3,7 @@ title: "Breacher (OW)"
 slug: breacher-ow
 type: ow-speciality
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [ow]
 tags: [speciality, advanced, line-ow]
 sources:
@@ -37,7 +37,7 @@ These are the Advances that the Breacher can purchase to enhance the abilities o
 
 **Cost:** 300 xp
 
-So long as his Comrade is within Cohesion, the Breacher reduces his Degrees of Failure on any failed Tech-Use Test for the Demolitions Special Use by an amount equal to his own Agility Bonus (to a minimum of 1 Degree of Failure on a Failed Test).
+So long as his Comrade is within Cohesion, the Breacher reduces his Degrees of Failure on any failed [Tech-Use](../skills/tech-use-skill.md) Test for the Demolitions Special Use by an amount equal to his own Agility Bonus (to a minimum of 1 Degree of Failure on a Failed Test).
 
 ### Volatile Surprise
 
@@ -45,7 +45,7 @@ So long as his Comrade is within Cohesion, the Breacher reduces his Degrees of F
 
 **Cost:** 400 xp
 
-The Breacher can send his Comrade to plant explosives for him while he deals with other problems. As long as his Comrade is within range of communication, the Breacher may perform Tech-Use Tests for the Demolitions Special Use through him at a –10 penalty.
+The Breacher can send his Comrade to plant explosives for him while he deals with other problems. As long as his Comrade is within range of communication, the Breacher may perform [Tech-Use](../skills/tech-use-skill.md) Tests for the Demolitions Special Use through him at a –10 penalty.
 
 _Source: OW Hammer of the Emperor, p. 59–62_
 

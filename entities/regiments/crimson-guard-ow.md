@@ -23,7 +23,7 @@ Only War [regiment](regiments.md). The rules are those of the Lathe-Hadd 10th Ve
 
 **Starting Aptitudes:** Tech
 
-**Starting Skills:** Common Lore (Adeptus Mechanicus), Common Lore (Tech), Linguistics (Low Gothic, Techna-Lingua), Logic, Operate (Surface), Tech-Use
+**Starting Skills:** [Common Lore](../skills/common-lore-skill.md) (Adeptus Mechanicus), [Common Lore](../skills/common-lore-skill.md) (Tech), [Linguistics](../skills/linguistics-skill.md) (Low Gothic, Techna-Lingua), [Logic](../skills/logic-skill.md), [Operate](../skills/operate-skill.md) (Surface), [Tech-Use](../skills/tech-use-skill.md)
 
 **Starting Talents:** [Paranoia](../talents/paranoia.md), [Resistance](../talents/resistance.md) (Fear)
 

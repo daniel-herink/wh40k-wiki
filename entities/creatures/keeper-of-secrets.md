@@ -40,7 +40,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Wounds:** 180
 
-**Skills:** Acrobatics (Ag), Awareness (Per) +20, Charm (Fel) +20, Command (Fel) +20, Deceive (Fel) +20, Dodge (Ag) +20, Forbidden Lore (Daemons, Warp) (Int), Intimidate (S) +20, Invocation (Will) +10, Psyniscience (Per) +20, Scrutiny (Per) +20, Search (Per), Speak Language (All known languages)
+**Skills:** [Acrobatics](../skills/acrobatics-skill.md) (Ag), [Awareness](../skills/awareness-skill.md) (Per) +20, [Charm](../skills/charm-skill.md) (Fel) +20, [Command](../skills/command-skill.md) (Fel) +20, [Deceive](../skills/deceive-skill.md) (Fel) +20, [Dodge](../skills/dodge-skill.md) (Ag) +20, [Forbidden Lore](../skills/forbidden-lore-skill.md) (Daemons, Warp) (Int), [Intimidate](../skills/intimidate-skill.md) (S) +20, [Invocation](../skills/invocation-skill.md) (Will) +10, [Psyniscience](../skills/psyniscience-skill.md) (Per) +20, [Scrutiny](../skills/scrutiny-skill.md) (Per) +20, [Search](../skills/search-skill.md) (Per), [Speak Language](../skills/speak-language-skill.md) (All known languages)
 
 **Talents:** [Counter Attack](../talents/counter-attack.md), [Crippling Strike](../talents/crippling-strike.md), [Heightened Senses](../talents/heightened-senses.md) (All), [Lightning Attack](../talents/lightning-attack.md), [Lightning Reflexes](../talents/lightning-reflexes.md), [Psy Rating](../talents/psy-rating.md) (8), [Precise Blow](../talents/precise-blow.md), [Preternatural Speed](../talents/preternatural-speed.md), [Sprint](../talents/sprint.md), [Step Aside](../talents/step-aside.md), [Sure Strike](../talents/sure-strike.md), [Swift Attack](../talents/swift-attack.md), [Wall of Steel](../talents/wall-of-steel.md)
 
@@ -101,7 +101,7 @@ _Source: DW Mark of the Xenos, p. 105–106_
 
 **Total TB:** 16
 
-**Skills:** Acrobatics (Ag) +10, Awareness (Per), Charm (Fel) +20, Command (Fel) +20, Dodge (Ag) +10, Forbidden Lore (Daemonology) (Int) +10, Inquiry (Int) +10, Intimidate (WP) +10, Linguistics (Int) (All known languages) +20, Logic, Parry (Ag) +10, Psyniscience (Per) +20, Scrutiny (Per) +20
+**Skills:** [Acrobatics](../skills/acrobatics-skill.md) (Ag) +10, [Awareness](../skills/awareness-skill.md) (Per), [Charm](../skills/charm-skill.md) (Fel) +20, [Command](../skills/command-skill.md) (Fel) +20, [Dodge](../skills/dodge-skill.md) (Ag) +10, [Forbidden Lore](../skills/forbidden-lore-skill.md) (Daemonology) (Int) +10, [Inquiry](../skills/inquiry-skill.md) (Int) +10, [Intimidate](../skills/intimidate-skill.md) (WP) +10, [Linguistics](../skills/linguistics-skill.md) (Int) (All known languages) +20, [Logic](../skills/logic-skill.md), [Parry](../skills/parry-skill.md) (Ag) +10, [Psyniscience](../skills/psyniscience-skill.md) (Per) +20, [Scrutiny](../skills/scrutiny-skill.md) (Per) +20
 
 **Talents:** [Ambidextrous](../talents/ambidextrous.md), [Assassin Strike](../talents/assassin-strike.md), [Combat Master](../talents/combat-master.md), [Counter Attack](../talents/counter-attack.md), [Crippling Strike](../talents/crippling-strike.md), [Hard Target](../talents/hard-target.md), [Heightened Senses](../talents/heightened-senses.md) (All), [Leap Up](../talents/leap-up.md), [Lightning Attack](../talents/lightning-attack.md), [Lightning Reflexes](../talents/lightning-reflexes.md), [Precise Blow](../talents/precise-blow.md), [Preternatural Speed](../talents/preternatural-speed.md), [Sure Strike](../talents/sure-strike.md), [Swift Attack](../talents/swift-attack.md)
 
@@ -122,7 +122,7 @@ _Source: DW Mark of the Xenos, p. 105–106_
 
 **Favoured of Slaanesh:** A Keeper of Secrets may use any Slaanesh Psychic Power and passes the Focus test automatically with 1d5 Degrees of Success. He counts as having a Psy Rating of 6.
 
-**Soporific Musk:** The beguiling scent and spellbinding appearance of the Keeper of Secrets slows it victims’ actions, leaving them easy prey for its sweeping claws. Dodge and Parry tests made against attacks from the Keeper suffer a –20 penalty.
+**Soporific Musk:** The beguiling scent and spellbinding appearance of the Keeper of Secrets slows it victims’ actions, leaving them easy prey for its sweeping claws. [Dodge](../skills/dodge-skill.md) and [Parry](../skills/parry-skill.md) tests made against attacks from the Keeper suffer a –20 penalty.
 
 _Source: BC Tome of Excess, p. 83_
 
@@ -159,7 +159,7 @@ _Source: BC Tome of Excess, p. 82–83_
 | Armour | 3 | 4 | 4 | 4 | 4 | 4 |
 | Total defence | 19 | 20 | 20 | 20 | 20 | 20 |
 
-**Skills:** Awareness (Per) +20, Command (Fel) +20, Forbidden Lore (Daemonology) (Int) +30, Parry (Ag) +10, Psyniscience (Per) +20, Scrutiny (Per) +20
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +20, [Command](../skills/command-skill.md) (Fel) +20, [Forbidden Lore](../skills/forbidden-lore-skill.md) (Daemonology) (Int) +30, [Parry](../skills/parry-skill.md) (Ag) +10, [Psyniscience](../skills/psyniscience-skill.md) (Per) +20, [Scrutiny](../skills/scrutiny-skill.md) (Per) +20
 
 **Talents:** [Ambidextrous](../talents/ambidextrous.md), [Assassin Strike](../talents/assassin-strike.md), [Combat Master](../talents/combat-master.md), [Killing Strike](../talents/killing-strike.md), [Swift Attack](../talents/swift-attack.md), [Two-Weapon Wielder](../talents/two-weapon-wielder.md) (Melee)
 

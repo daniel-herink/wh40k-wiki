@@ -3,7 +3,7 @@ title: "Shape Flesh"
 slug: shape-flesh
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh1, dh2]
 tags: [psychic-power, biomancy, line-dh1, line-dh2]
 sources:
@@ -34,7 +34,7 @@ Discipline: [Biomancy](../psychic-disciplines/biomancy.md)
 Shape Flesh is the point where your flesh and will become indistinguishable—the goal of many a biomancer. Shape Flesh allows you to twist your physical frame in nearly any way you can imagine. Each manifestation of this power produces one of the following effects:
 
 - Gain any one of the following traits—Burrower (1), Crawler, Dark Sight, Flier, Hoverer, Natural Armour (2), Natural Weapons or Quadruped. These traits are described in Chapter XII: Aliens, Heretics & Antagonists, page 329.
-- Assume the appearance of any one creature. You may make Disguise Tests as if you had the Disguise skill and at a +10 bonus. If you already have the Skill, you gain an additional +20 bonus.
+- Assume the appearance of any one creature. You may make [Disguise](../skills/disguise-skill.md) Tests as if you had the Disguise skill and at a +10 bonus. If you already have the Skill, you gain an additional +20 bonus.
 - Gain Natural Weapons (Bite, Claws, and so on) to deal 1d10+SB Damage.
 
 Unlike most powers, you can manifest this power multiple times. Each time, choose a different effect.

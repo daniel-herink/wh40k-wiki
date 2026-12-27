@@ -25,7 +25,7 @@ sources:
 
 **Wounds:** 24
 
-**Skills:** Awareness (Per) +10, Climb (S), Concealment (Ag) +10, Dodge (Ag) +10, Silent Move (Ag) +20
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +10, [Climb](../skills/climb-skill.md) (S), [Concealment](../skills/concealment-skill.md) (Ag) +10, [Dodge](../skills/dodge-skill.md) (Ag) +10, [Silent Move](../skills/silent-move-skill.md) (Ag) +20
 
 **Talents:** [Crushing Blow](../talents/crushing-blow.md), [Lightning Attack](../talents/lightning-attack.md), [Preternatural Speed](../talents/preternatural-speed.md), [Step Aside](../talents/step-aside.md), [Swift Attack](../talents/swift-attack.md)
 

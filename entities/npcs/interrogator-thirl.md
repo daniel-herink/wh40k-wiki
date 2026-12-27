@@ -3,7 +3,7 @@ title: "Interrogator Thirl"
 slug: interrogator-thirl
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [npc, inquisition, line-dw]
 sources:
@@ -26,7 +26,7 @@ sources:
 
 **Armour:** Black Crystal Shards (All 5)
 
-**Skills:** Acrobatics (Ag), Awareness (Per) +20, Command (Fel) +20, Lore: Common (War, Imperium, Jericho Reach) (Int) +20, Lore: Forbidden (Warp, Xenos, Daemons, Psykers, Mutants) (Int), Interrogation (WP) +20, Linguistics (Int), Parry (WS) +20, Psyniscience (Per) +20
+**Skills:** [Acrobatics](../skills/acrobatics-skill.md) (Ag), [Awareness](../skills/awareness-skill.md) (Per) +20, [Command](../skills/command-skill.md) (Fel) +20, [Lore: Common](../skills/common-lore-skill.md) (War, Imperium, Jericho Reach) (Int) +20, [Lore: Forbidden](../skills/forbidden-lore-skill.md) (Warp, Xenos, Daemons, Psykers, Mutants) (Int), [Interrogation](../skills/interrogation-skill.md) (WP) +20, [Linguistics](../skills/linguistics-skill.md) (Int), [Parry](../skills/parry-skill.md) (WS) +20, [Psyniscience](../skills/psyniscience-skill.md) (Per) +20
 
 **Talents:** [Air of Authority](../talents/air-of-authority.md), [Crippling Strike](../talents/crippling-strike.md), [Crushing Blow](../talents/crushing-blow.md), [Iron Discipline](../talents/iron-discipline.md), [Into the Jaws of Hell](../talents/into-the-jaws-of-hell.md), [Lightning Attack](../talents/lightning-attack.md), [Nerves of Steel](../talents/nerves-of-steel.md), [Psy Rating](../talents/psy-rating.md) 4, [Swift Attack](../talents/swift-attack.md), [True Grit](../talents/true-grit.md)
 

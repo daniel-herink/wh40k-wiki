@@ -44,7 +44,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Wounds:** 7
 
-**Skills:** Concealment (Ag), Dodge (Ag), Search (Int), Shadowing (Ag), Silent Move (Ag)
+**Skills:** [Concealment](../skills/concealment-skill.md) (Ag), [Dodge](../skills/dodge-skill.md) (Ag), [Search](../skills/search-skill.md) (Int), [Shadowing](../skills/shadowing-skill.md) (Ag), [Silent Move](../skills/silent-move-skill.md) (Ag)
 
 **Talents:** [Basic Weapon Training](../talents/basic-weapon-training.md) (Primitive, SP), [Heightened Senses](../talents/heightened-senses.md) (Hearing), [Melee Weapon Training](../talents/melee-weapon-training.md) (Primitive), [Pistol Weapon Training](../talents/pistol-weapon-training.md) (Primitive)
 
@@ -95,7 +95,7 @@ _Source: DH1 Creatures Anathema, p. 101_
 
 **Total TB:** 2
 
-**Skills:** Awareness (Per), Concealment (Ag), Dodge (Ag), Search (Int), Shadowing (Ag), Silent Move (Ag)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Concealment](../skills/concealment-skill.md) (Ag), [Dodge](../skills/dodge-skill.md) (Ag), [Search](../skills/search-skill.md) (Int), [Shadowing](../skills/shadowing-skill.md) (Ag), [Silent Move](../skills/silent-move-skill.md) (Ag)
 
 **Talents:** [Heightened Senses](../talents/heightened-senses.md) (Hearing)
 
@@ -131,7 +131,7 @@ _Source: RT The Koronus Bestiary, p. 82_
 
 **Wounds:** 7
 
-**Skills:** Concealment (Ag), Dodge (Ag), Search (Int), Shadowing (Ag), Silent Move (Ag)
+**Skills:** [Concealment](../skills/concealment-skill.md) (Ag), [Dodge](../skills/dodge-skill.md) (Ag), [Search](../skills/search-skill.md) (Int), [Shadowing](../skills/shadowing-skill.md) (Ag), [Silent Move](../skills/silent-move-skill.md) (Ag)
 
 **Talents:** [Basic Weapon Training](../talents/basic-weapon-training.md) (Primitive, SP), [Heightened Senses](../talents/heightened-senses.md) (Hearing), [Melee Weapon Training](../talents/melee-weapon-training.md) (Primitive)
 
@@ -170,7 +170,7 @@ _Source: RT Warpstorm 1: The Frozen Reaches, p. 61_
 
 **Total TB:** 2
 
-**Skills:** Awareness (Per), Concealment (Ag), Dodge (Ag), Search (Int), Shadowing (Ag), Silent Move (Ag)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Concealment](../skills/concealment-skill.md) (Ag), [Dodge](../skills/dodge-skill.md) (Ag), [Search](../skills/search-skill.md) (Int), [Shadowing](../skills/shadowing-skill.md) (Ag), [Silent Move](../skills/silent-move-skill.md) (Ag)
 
 **Talents:** [Heightened Senses](../talents/heightened-senses.md) (Hearing), [Melee Weapon Training](../talents/melee-weapon-training.md) (Primitive), [Pistol Weapon Training](../talents/pistol-weapon-training.md) (Primitive, SP)
 
@@ -200,7 +200,7 @@ _Source: RT The Navis Primer, p. 58_
 
 **Wounds:** 5
 
-**Skills:** Awareness (Per), Concealment (Ag), Dodge (Ag), Search (Int), Shadowing (Ag), Silent Move (Ag)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Concealment](../skills/concealment-skill.md) (Ag), [Dodge](../skills/dodge-skill.md) (Ag), [Search](../skills/search-skill.md) (Int), [Shadowing](../skills/shadowing-skill.md) (Ag), [Silent Move](../skills/silent-move-skill.md) (Ag)
 
 **Talents:** [Heightened Senses](../talents/heightened-senses.md) (Hearing), [Melee Weapon Training](../talents/melee-weapon-training.md) (Primitive), [Pistol Weapon Training](../talents/pistol-weapon-training.md) (Primitive, SP)
 
@@ -240,7 +240,7 @@ _Source: RT Into the Storm, p. 65_
 
 **Total TB:** 2
 
-**Skills:** Awareness (Per), Dodge (Ag), Stealth (Ag)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Dodge](../skills/dodge-skill.md) (Ag), [Stealth](../skills/stealth-skill.md) (Ag)
 
 **Talents:** [Heightened Senses](../talents/heightened-senses.md) (Hearing)
 

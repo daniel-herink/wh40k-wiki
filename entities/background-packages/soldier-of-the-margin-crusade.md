@@ -3,7 +3,7 @@ title: "Soldier of the Margin Crusade"
 slug: soldier-of-the-margin-crusade
 type: background-package
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dh1]
 tags: [background-package, line-dh1]
 sources:
@@ -23,7 +23,7 @@ Dark Heresy [background package](background-packages.md), chosen at character cr
 
 **Characteristics:** Reduce Toughness by –3.
 
-**Skills:** You gain Awareness (Per) and Survival (Int).
+**Skills:** You gain [Awareness](../skills/awareness-skill.md) (Per) and [Survival](../skills/survival-skill.md) (Int).
 
 **Talents:** Gain the [Unshakable Faith](../talents/unshakeable-faith.md) talent.
 

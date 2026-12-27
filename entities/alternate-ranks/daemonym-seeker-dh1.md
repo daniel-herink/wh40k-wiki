@@ -3,7 +3,7 @@ title: "Daemonym Seeker (DH1)"
 slug: daemonym-seeker-dh1
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh1]
 tags: [alternate-rank, line-dh1]
 sources:
@@ -35,19 +35,19 @@ Talents and traits introduced here: [Daemonym](../talents/daemonym.md).
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Ciphers (Occult) | 100 | Skill | Ciphers (Occult) +10 |
-| Evaluate | 100 | Skill | — |
-| Evaluate +10 | 100 | Skill | Evaluate |
-| Forbidden Lore (Daemonology) | 100 | Skill | — |
-| Forbidden Lore (The Black Library) | 100 | Skill | — |
-| Forbidden Lore (The Black Library) +10 | 100 | Skill | Forbidden Lore (The Black Library) |
-| Scholastic Lore (Legend) | 100 | Skill | — |
-| Scholastic Lore (Occult) | 100 | Skill | — |
-| Search | 100 | Skill | — |
+| [Ciphers](../skills/ciphers-skill.md) (Occult) | 100 | Skill | Ciphers (Occult) +10 |
+| [Evaluate](../skills/evaluate-skill.md) | 100 | Skill | — |
+| [Evaluate](../skills/evaluate-skill.md) +10 | 100 | Skill | Evaluate |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Daemonology) | 100 | Skill | — |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (The Black Library) | 100 | Skill | — |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (The Black Library) +10 | 100 | Skill | Forbidden Lore (The Black Library) |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Legend) | 100 | Skill | — |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Occult) | 100 | Skill | — |
+| [Search](../skills/search-skill.md) | 100 | Skill | — |
 | [Minor Daemonym](../talents/daemonym.md) | 100 | Talent | Forbidden Lore (Daemonology) |
 | [Talented (Forbidden Lore (Daemonology))](../talents/talented.md) | 100 | Talent | Forbidden Lore (Daemonology) |
-| Scrutiny | 200 | Skill | Scrut iny |
-| Search +10 | 200 | Skill | Search |
+| [Scrutiny](../skills/scrutiny-skill.md) | 200 | Skill | Scrut iny |
+| [Search](../skills/search-skill.md) +10 | 200 | Skill | Search |
 | [Basic Weapon Training (Bolt)](../talents/basic-weapon-training.md) | 200 | Talent | — |
 | [Deadeye Shot](../talents/deadeye-shot.md) | 200 | Talent | BS 30 |
 | [Die Hard](../talents/die-hard.md) | 200 | Talent | WP 40 |

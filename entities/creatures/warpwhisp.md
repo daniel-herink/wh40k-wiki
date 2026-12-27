@@ -31,7 +31,7 @@ sources:
 
 **Armour:** none, total defence 5
 
-**Skills:** Athletics (S) +10, Psyniscience (Per) +10
+**Skills:** [Athletics](../skills/athletics-skill.md) (S) +10, [Psyniscience](../skills/psyniscience-skill.md) (Per) +10
 
 **Traits:** Baleful Presence (10), [Brutal Charge](../traits/brutal-charge.md), [Daemonic](../traits/daemonic.md) (1), [Fear](../traits/fear.md) (1), [From Beyond](../traits/from-beyond.md), [Incorporeal](../traits/incorporeal.md), [Warp Instability](../traits/warp-instability.md), [Warp Weapons](../traits/warp-weapons.md)
 

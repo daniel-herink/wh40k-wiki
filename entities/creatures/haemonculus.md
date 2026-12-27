@@ -42,7 +42,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Total TB:** 7
 
-**Skills:** Awareness (Per) +10, Command (Fel) +10, Deceive (Fel) +10, Dodge (Ag), Interrogation (WP) +30, Intimidate (S) +20, Medicae (Int) +30, Parry (WS), Scrutiny (Per) +20, Sleight of Hand (Ag) +10, Stealth (Ag), Tech-Use (Int) +20
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +10, [Command](../skills/command-skill.md) (Fel) +10, [Deceive](../skills/deceive-skill.md) (Fel) +10, [Dodge](../skills/dodge-skill.md) (Ag), [Interrogation](../skills/interrogation-skill.md) (WP) +30, [Intimidate](../skills/intimidate-skill.md) (S) +20, [Medicae](../skills/medicae-skill.md) (Int) +30, [Parry](../skills/parry-skill.md) (WS), [Scrutiny](../skills/scrutiny-skill.md) (Per) +20, [Sleight of Hand](../skills/sleight-of-hand-skill.md) (Ag) +10, [Stealth](../skills/stealth-skill.md) (Ag), [Tech-Use](../skills/tech-use-skill.md) (Int) +20
 
 **Talents:** [Ambidextrous](../talents/ambidextrous.md), [Blind Fighting](../talents/blind-fighting.md), [Cold Hearted](../talents/cold-hearted.md), [Combat Master](../talents/combat-master.md), [Die Hard](../talents/die-hard.md), [Deadeye Shot](../talents/deadeye-shot.md), [Disturbing Voice](../talents/disturbing-voice.md), [Heightened Senses](../talents/heightened-senses.md) (All), [Jaded](../talents/jaded.md), [Leap Up](../talents/leap-up.md), [Light Sleeper](../talents/light-sleeper.md), [Lightning Reflexes](../talents/lightning-reflexes.md), [Paranoia](../talents/paranoia.md), [Precise Blow](../talents/precise-blow.md), [Rapid Reaction](../talents/rapid-reaction.md), [Resistance](../talents/resistance.md) (Poisons), [Sharpshooter](../talents/sharpshooter.md), [Step Aside](../talents/step-aside.md), [Sure Strike](../talents/sure-strike.md), [Swift Attack](../talents/swift-attack.md), [Two-Weapon Wielder](../talents/two-weapon-wielder.md) (Melee, Ranged)
 
@@ -137,7 +137,7 @@ _Source: OW Enemies of the Imperium, p. 87–88_
 | Armour | — | 1 | 1 | 1 | 1 | 1 |
 | Total defence | 6 | 7 | 7 | 7 | 7 | 7 |
 
-**Skills:** Awareness (Per) +10, Command (Fel) +10, Deceive (Fel) +10, Dodge (Ag), Interrogation (WP) +30, Intimidate (S) +20, Medicae (Int) +30, Parry (WS), Scrutiny (Per) +20, Sleight of Hand (Ag) +10, Stealth (Ag), Tech-Use (Int) +20
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per) +10, [Command](../skills/command-skill.md) (Fel) +10, [Deceive](../skills/deceive-skill.md) (Fel) +10, [Dodge](../skills/dodge-skill.md) (Ag), [Interrogation](../skills/interrogation-skill.md) (WP) +30, [Intimidate](../skills/intimidate-skill.md) (S) +20, [Medicae](../skills/medicae-skill.md) (Int) +30, [Parry](../skills/parry-skill.md) (WS), [Scrutiny](../skills/scrutiny-skill.md) (Per) +20, [Sleight of Hand](../skills/sleight-of-hand-skill.md) (Ag) +10, [Stealth](../skills/stealth-skill.md) (Ag), [Tech-Use](../skills/tech-use-skill.md) (Int) +20
 
 **Talents:** [Ambidextrous](../talents/ambidextrous.md), [Catfall](../talents/catfall.md), [Leap Up](../talents/leap-up.md)
 

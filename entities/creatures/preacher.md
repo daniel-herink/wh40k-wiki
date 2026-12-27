@@ -33,7 +33,7 @@ sources:
 | Armour | — | 2 | 2 | 2 | 2 | 2 |
 | Total defence | 3 | 5 | 5 | 5 | 5 | 5 |
 
-**Skills:** Charm (Fel) +10, Command (Fel), Intimidate (S), Linguistics (High Gothic) (Int) +10, Scholastic Lore (Ecclesiarchy, Imperial Creed) (Int) +20
+**Skills:** [Charm](../skills/charm-skill.md) (Fel) +10, [Command](../skills/command-skill.md) (Fel), [Intimidate](../skills/intimidate-skill.md) (S), [Linguistics](../skills/linguistics-skill.md) (High Gothic) (Int) +10, [Scholastic Lore](../skills/scholastic-lore-skill.md) (Ecclesiarchy, Imperial Creed) (Int) +20
 
 **Talents:** [Halo of Command](../talents/halo-of-command.md), [Jaded](../talents/jaded.md), [Resistance](../talents/resistance.md) (Psychic Powers), [Strong Minded](../talents/strong-minded.md)
 
@@ -45,7 +45,7 @@ sources:
 
 ### Special rules
 
-**Holy Oration:** Once per encounter, as a Full Action, a preacher may make an Ordinary (+10) Command test to inspire his allies. If he succeeds, a number of allies in line of sight and earshot of the character (up to the character’s Fellowship bonus) immediately gain one temporary Fate point. These points last until the end of the current encounter, and can be spent in the same way as a normal Fate point (see page 293). Characters who normally cannot have Fate points—and those who already have Fate points equal to their thresholds—cannot gain Fate points as a result of this action.
+**Holy Oration:** Once per encounter, as a Full Action, a preacher may make an Ordinary (+10) [Command](../skills/command-skill.md) test to inspire his allies. If he succeeds, a number of allies in line of sight and earshot of the character (up to the character’s Fellowship bonus) immediately gain one temporary Fate point. These points last until the end of the current encounter, and can be spent in the same way as a normal Fate point (see page 293). Characters who normally cannot have Fate points—and those who already have Fate points equal to their thresholds—cannot gain Fate points as a result of this action.
 
 _Source: DH2 Core Rulebook, p. 391_
 

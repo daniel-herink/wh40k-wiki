@@ -3,7 +3,7 @@ title: "Cold Hearted"
 slug: cold-hearted
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-26
 lines: [bc, ow]
 tags: [talent, line-bc, line-ow]
 sources:
@@ -24,7 +24,7 @@ sources:
 
 ## Rules text
 
-The character is almost devoid of sentiment or physical lusts and is seldom swayed by the emotions of others, almost to an unnatural degree. Seduction attempts against him automatically fail, and he gains a +20 to his Willpower when making Opposed Tests against an opponent using the Charm Skill. Taking this Talent gives the character one Corruption Point.
+The character is almost devoid of sentiment or physical lusts and is seldom swayed by the emotions of others, almost to an unnatural degree. Seduction attempts against him automatically fail, and he gains a +20 to his Willpower when making Opposed Tests against an opponent using the [Charm](../skills/charm-skill.md) Skill. Taking this Talent gives the character one Corruption Point.
 
 _Source: BC Core Rulebook, p. 121_
 
@@ -36,6 +36,6 @@ _Source: BC Tome of Excess, p. 65_
 
 ### Only War
 
-Either chemical and surgical treatments or sheer will has rendered the character immune to most mundane temptations. Seduction attempts against him automatically fail and Charm Tests increase their Difficulty by one level. Taking this Talent causes one Insanity Point.
+Either chemical and surgical treatments or sheer will has rendered the character immune to most mundane temptations. Seduction attempts against him automatically fail and [Charm](../skills/charm-skill.md) Tests increase their Difficulty by one level. Taking this Talent causes one Insanity Point.
 
 _Source: OW Core Rulebook, p. 142_

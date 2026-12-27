@@ -41,7 +41,7 @@ _Source: RT Fear and Loathing 1.5.2, p. 9_
 
 ## Starting package
 
-**Starting Skills:** Command, Common Lore (War, Tau, Dark Eldar, Imperium), Dodge, Intimidate, Scholastic Lore (Code of Fire), Secret Tongue (Military), Speak Language (Tau, Dark Eldar, Low Gothic, High Gothic)
+**Starting Skills:** [Command](../skills/command-skill.md), [Common Lore](../skills/common-lore-skill.md) (War, Tau, Dark Eldar, Imperium), [Dodge](../skills/dodge-skill.md), [Intimidate](../skills/intimidate-skill.md), [Scholastic Lore](../skills/scholastic-lore-skill.md) (Code of Fire), [Secret Tongue](../skills/secret-tongue-skill.md) (Military), [Speak Language](../skills/speak-language-skill.md) (Tau, Dark Eldar, Low Gothic, High Gothic)
 
 **Starting Talents:** Basic Weapon Training (Universal), Exotic Weapon Training (Pulse), Pistol Weapon Training (Universal), Thrown Weapon Training (Universal), Sound Constitution, Speak Not Unto the Alien
 
@@ -71,13 +71,13 @@ Rank 1, 5,000–6,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Awareness | 100 | Skill | — |
-| Common Lore (Imperial Guard) | 100 | Skill | — |
-| Forbidden Lore (Pirates) | 100 | Skill | — |
-| Literacy | 100 | Skill | — |
-| Medicae | 200 | Skill | — |
-| Scholastic Lore (Tactica Imperialis) | 100 | Skill | — |
-| Secret Tongue (Rogue Trader) | 100 | Skill | — |
+| [Awareness](../skills/awareness-skill.md) | 100 | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) (Imperial Guard) | 100 | Skill | — |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Pirates) | 100 | Skill | — |
+| [Literacy](../skills/literacy-skill.md) | 100 | Skill | — |
+| [Medicae](../skills/medicae-skill.md) | 200 | Skill | — |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Tactica Imperialis) | 100 | Skill | — |
+| [Secret Tongue](../skills/secret-tongue-skill.md) (Rogue Trader) | 100 | Skill | — |
 | [Ambidextrous](../talents/ambidextrous.md) | 200 | Talent | Ag 30 |
 | [Quick Draw](../talents/quick-draw.md) | 200 | Talent | — |
 | [Bloodtracker](../talents/bloodtracker.md) | 500 | Talent | — |
@@ -93,13 +93,13 @@ Rank 2, 7,000–9,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Acrobatics | 200 | Skill | — |
-| Awareness +10 | 200 | Skill | Awareness |
-| Command +10 | 200 | Skill | Command |
-| Common Lore (War) +10 | 200 | Skill | Common |
-| Dodge +10 | 200 | Skill | Lore (War) Dodge |
-| Intimidate +10 | 200 | Skill | Intimidate |
-| Tracking | 200 | Skill | — |
+| [Acrobatics](../skills/acrobatics-skill.md) | 200 | Skill | — |
+| [Awareness](../skills/awareness-skill.md) +10 | 200 | Skill | Awareness |
+| [Command](../skills/command-skill.md) +10 | 200 | Skill | Command |
+| [Common Lore](../skills/common-lore-skill.md) (War) +10 | 200 | Skill | Common |
+| [Dodge](../skills/dodge-skill.md) +10 | 200 | Skill | Lore (War) Dodge |
+| [Intimidate](../skills/intimidate-skill.md) +10 | 200 | Skill | Intimidate |
+| [Tracking](../skills/tracking-skill.md) | 200 | Skill | — |
 | [Catfall](../talents/catfall.md) | 200 | Talent | Ag 30 |
 | [Leap Up](../talents/leap-up.md) | 200 | Talent | Ag 30 |
 | [Rapid Reload](../talents/rapid-reload.md) | 200 | Talent | — |
@@ -118,17 +118,17 @@ Rank 3, 10,000–12,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Acrobatics +10 | 200 | Skill | Acrobatics |
-| Awareness +20 | 200 | Skill | Awareness +10 |
-| Command +20 | 200 | Skill | Command +10 |
-| Common Lore (Imperial Navy) | 200 | Skill | — |
-| Common Lore (War) +20 | 300 | Skill | Common Lore (War) +20 |
-| Dodge +20 | 300 | Skill | Dodge +10 |
-| Drive (Skimmer) | 200 | Skill | — |
-| Intimidate +20 | 200 | Skill | Intimidate +10 |
-| Scholastic Lore (Tactica Imperialis) +10 | 300 | Skill | Scholastic Lore (Tactica Imperialis) |
-| Scholastic Lore (Code of Fire) +10 | 300 | Skill | Scholastic Lore (Code of Fire) |
-| Tracking +10 | 200 | Skill | Tracking |
+| [Acrobatics](../skills/acrobatics-skill.md) +10 | 200 | Skill | Acrobatics |
+| [Awareness](../skills/awareness-skill.md) +20 | 200 | Skill | Awareness +10 |
+| [Command](../skills/command-skill.md) +20 | 200 | Skill | Command +10 |
+| [Common Lore](../skills/common-lore-skill.md) (Imperial Navy) | 200 | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) (War) +20 | 300 | Skill | Common Lore (War) +20 |
+| [Dodge](../skills/dodge-skill.md) +20 | 300 | Skill | Dodge +10 |
+| [Drive](../skills/drive-skill.md) (Skimmer) | 200 | Skill | — |
+| [Intimidate](../skills/intimidate-skill.md) +20 | 200 | Skill | Intimidate +10 |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Tactica Imperialis) +10 | 300 | Skill | Scholastic Lore (Tactica Imperialis) |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Code of Fire) +10 | 300 | Skill | Scholastic Lore (Code of Fire) |
+| [Tracking](../skills/tracking-skill.md) +10 | 200 | Skill | Tracking |
 | [Die Hard](../talents/die-hard.md) | 200 | Talent | WP 40 |
 | [Rapid Reaction](../talents/rapid-reaction.md) | 200 | Talent | — |
 | [Sound Constitution x3](../talents/sound-constitution.md) | 200 | Talent | — |
@@ -145,14 +145,14 @@ Rank 4, 13,000–16,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Acrobatics +20 | 200 | Skill | Acrobatics +10 |
-| Carouse | 200 | Skill | — |
-| Ciphers (Mercenary Cant) | 200 | Skill | — |
-| Common Lore (Imperial Guard) +10 | 200 | Skill | Common Lore (Imperial Guard) |
-| Concealment | 200 | Skill | — |
-| Demolition | 200 | Skill | — |
+| [Acrobatics](../skills/acrobatics-skill.md) +20 | 200 | Skill | Acrobatics +10 |
+| [Carouse](../skills/carouse-skill.md) | 200 | Skill | — |
+| [Ciphers](../skills/ciphers-skill.md) (Mercenary Cant) | 200 | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) (Imperial Guard) +10 | 200 | Skill | Common Lore (Imperial Guard) |
+| [Concealment](../skills/concealment-skill.md) | 200 | Skill | — |
+| [Demolition](../skills/demolition-skill.md) | 200 | Skill | — |
 | Interrogate +10 | 200 | Skill | Interrogate |
-| Security | 200 | Skill | — |
+| [Security](../skills/security-skill.md) | 200 | Skill | — |
 | [Blind Fighting](../talents/blind-fighting.md) | 200 | Talent | Per 30 |
 | [Deadeye Shot](../talents/deadeye-shot.md) | 200 | Talent | BS 30 |
 | [Exotic Weapon Training (Choose One)](../talents/exotic-weapon-training.md) | 200 | Talent | — |
@@ -170,15 +170,15 @@ Rank 5, 17,000–20,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Carouse +10 | 200 | Skill | Carouse |
-| Climb | 200 | Skill | — |
-| Concealment +10 | 200 | Skill | Concealment |
-| Demolition | 200 | Skill | — |
-| Drive (Skimmer) +10 | 200 | Skill | Drive (Skimmer) |
+| [Carouse](../skills/carouse-skill.md) +10 | 200 | Skill | Carouse |
+| [Climb](../skills/climb-skill.md) | 200 | Skill | — |
+| [Concealment](../skills/concealment-skill.md) +10 | 200 | Skill | Concealment |
+| [Demolition](../skills/demolition-skill.md) | 200 | Skill | — |
+| [Drive](../skills/drive-skill.md) (Skimmer) +10 | 200 | Skill | Drive (Skimmer) |
 | Interrogate +20 | 200 | Skill | Interrogate +10 |
-| Scholastic Lore (Tactica Imperialis) +20 | 300 | Skill | Scholastic Lore (Tactica Imperialis) |
-| Scholastic Lore (Code of Fire) +20 | 300 | Skill | +10 Scholastic Lore (Code of Fire) +10 |
-| Shadowing | 200 | Skill | — |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Tactica Imperialis) +20 | 300 | Skill | Scholastic Lore (Tactica Imperialis) |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Code of Fire) +20 | 300 | Skill | +10 Scholastic Lore (Code of Fire) +10 |
+| [Shadowing](../skills/shadowing-skill.md) | 200 | Skill | — |
 | [Nerves of Steel](../talents/nerves-of-steel.md) | 200 | Talent | — |
 | [Paranoia](../talents/paranoia.md) | 200 | Talent | — |
 | [Combat Master](../talents/combat-master.md) | 500 | Talent | WS 30 |
@@ -195,15 +195,15 @@ Rank 6, 21,000–24,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Concealment +20 | 200 | Skill | Concealment +10 |
-| Contortionist | 200 | Skill | — |
-| Climb +10 | 200 | Skill | Climb |
-| Demolition +20 | 200 | Skill | Demolition +10 |
-| Forbidden Lore (Pirates) +10 | 200 | Skill | Forbidden Lore (Pirates) |
-| Search | 200 | Skill | — |
-| Shadowing +10 | 200 | Skill | Shadowing |
-| Survival | 200 | Skill | — |
-| Wrangling | 200 | Skill | — |
+| [Concealment](../skills/concealment-skill.md) +20 | 200 | Skill | Concealment +10 |
+| [Contortionist](../skills/contortionist-skill.md) | 200 | Skill | — |
+| [Climb](../skills/climb-skill.md) +10 | 200 | Skill | Climb |
+| [Demolition](../skills/demolition-skill.md) +20 | 200 | Skill | Demolition +10 |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Pirates) +10 | 200 | Skill | Forbidden Lore (Pirates) |
+| [Search](../skills/search-skill.md) | 200 | Skill | — |
+| [Shadowing](../skills/shadowing-skill.md) +10 | 200 | Skill | Shadowing |
+| [Survival](../skills/survival-skill.md) | 200 | Skill | — |
+| [Wrangling](../skills/wrangling-skill.md) | 200 | Skill | — |
 | [Concealed Cavity](../talents/concealed-cavity.md) | 200 | Talent | — |
 | [Fearless](../talents/fearless.md) | 500 | Talent | — |
 | [Sound Constitution x2](../talents/sound-constitution.md) | 200 | Talent | — |
@@ -222,14 +222,14 @@ Rank 7, 25,000–29,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Contortionist +10 | 200 | Skill | Contortionist |
-| Forbidden Lore (Pirates) +20 | 200 | Skill | Forbidden Lore (Pirates) +10 |
-| Search +10 | 200 | Skill | Search |
-| Shadowing +20 | 200 | Skill | Shadowing +10 |
-| Silent Move +10 | 200 | Skill | Silent Move |
-| Survival +10 | 200 | Skill | Survival |
-| Tech Use | 200 | Skill | — |
-| Trade (Armourer) | 200 | Skill | — |
+| [Contortionist](../skills/contortionist-skill.md) +10 | 200 | Skill | Contortionist |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Pirates) +20 | 200 | Skill | Forbidden Lore (Pirates) +10 |
+| [Search](../skills/search-skill.md) +10 | 200 | Skill | Search |
+| [Shadowing](../skills/shadowing-skill.md) +20 | 200 | Skill | Shadowing +10 |
+| [Silent Move](../skills/silent-move-skill.md) +10 | 200 | Skill | Silent Move |
+| [Survival](../skills/survival-skill.md) +10 | 200 | Skill | Survival |
+| [Tech Use](../skills/tech-use-skill.md) | 200 | Skill | — |
+| [Trade](../skills/trade-skill.md) (Armourer) | 200 | Skill | — |
 | [Master and Commander](../talents/master-commander.md) | 200 | Talent | Int 35, Fel 35 |
 | [Hard Target](../talents/hard-target.md) | 200 | Talent | Ag 40 |
 | [Sound Constitution x2](../talents/sound-constitution.md) | 200 | Talent | — |
@@ -245,10 +245,10 @@ Rank 8, 30,000–34,999 xp.
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Contortionist +20 | 200 | Skill | Contortionist +10 |
-| Search +20 | 200 | Skill | Search +10 |
-| Silent Move +20 | 200 | Skill | Silent Move +10 |
-| Wrangling +10 | 200 | Skill | Wrangling |
+| [Contortionist](../skills/contortionist-skill.md) +20 | 200 | Skill | Contortionist +10 |
+| [Search](../skills/search-skill.md) +20 | 200 | Skill | Search +10 |
+| [Silent Move](../skills/silent-move-skill.md) +20 | 200 | Skill | Silent Move +10 |
+| [Wrangling](../skills/wrangling-skill.md) +10 | 200 | Skill | Wrangling |
 | [Exotic Weapon Training (Choose One)](../talents/exotic-weapon-training.md) | 200 | Talent | — |
 | [Orthoproxy](../talents/orthoproxy.md) | 200 | Talent | — |
 | [Sound Constitution x2](../talents/sound-constitution.md) | 200 | Talent | — |

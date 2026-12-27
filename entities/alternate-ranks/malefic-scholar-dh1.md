@@ -3,7 +3,7 @@ title: "Malefic Scholar (DH1)"
 slug: malefic-scholar-dh1
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh1]
 tags: [alternate-rank, line-dh1]
 sources:
@@ -33,35 +33,35 @@ Careers: [Adept](../careers/adept-dh1.md).
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Ciphers (Occult) | 100 | Skill | — |
-| Ciphers (Occult) +10 | 200 | Skill | — |
-| Ciphers (Occult) +20 | 300 | Skill | — |
+| [Ciphers](../skills/ciphers-skill.md) (Occult) | 100 | Skill | — |
+| [Ciphers](../skills/ciphers-skill.md) (Occult) +10 | 200 | Skill | — |
+| [Ciphers](../skills/ciphers-skill.md) (Occult) +20 | 300 | Skill | — |
 | [Favoured by the Warp](../talents/favoured-by-the-warp.md) | 100 | Talent | — |
-| Forbidden Lore (Warp) | 100 | Skill | — |
-| Forbidden Lore (Warp) +10 | 200 | Skill | — |
-| Forbidden Lore (Warp) +20 | 300 | Skill | — |
-| Forbidden Lore (Daemonology) | 100 | Skill | — |
-| Forbidden Lore (Daemonology) +10 | 200 | Skill | — |
-| Forbidden Lore (Daemonology) +20 | 300 | Skill | — |
-| Invocation | 100 | Skill | — |
-| Invocation +10 | 200 | Skill | — |
-| Invocation +20 | 300 | Skill | — |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Warp) | 100 | Skill | — |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Warp) +10 | 200 | Skill | — |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Warp) +20 | 300 | Skill | — |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Daemonology) | 100 | Skill | — |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Daemonology) +10 | 200 | Skill | — |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Daemonology) +20 | 300 | Skill | — |
+| [Invocation](../skills/invocation-skill.md) | 100 | Skill | — |
+| [Invocation](../skills/invocation-skill.md) +10 | 200 | Skill | — |
+| [Invocation](../skills/invocation-skill.md) +20 | 300 | Skill | — |
 | [Minor Arcana](../talents/minor-arcana.md) | 100 | Talent | — |
 | [Minor Arcana](../talents/minor-arcana.md) | 100 | Talent | — |
 | [Minor Arcana](../talents/minor-arcana.md) | 100 | Talent | — |
 | [Minor Arcana](../talents/minor-arcana.md) | 100 | Talent | — |
 | [Minor Arcana](../talents/minor-arcana.md) | 100 | Talent | — |
-| Psyniscience | 100 | Skill | — |
-| Psyniscience +10 | 200 | Skill | — |
-| Psyniscience +20 | 300 | Skill | — |
+| [Psyniscience](../skills/psyniscience-skill.md) | 100 | Skill | — |
+| [Psyniscience](../skills/psyniscience-skill.md) +10 | 200 | Skill | — |
+| [Psyniscience](../skills/psyniscience-skill.md) +20 | 300 | Skill | — |
 | [Major Arcana](../talents/major-arcana.md) | 200 | Talent | — |
 | [Major Arcana](../talents/major-arcana.md) | 200 | Talent | — |
 | [Major Arcana](../talents/major-arcana.md) | 200 | Talent | — |
 | [Major Arcana](../talents/major-arcana.md) | 200 | Talent | — |
 | [Major Arcana](../talents/major-arcana.md) | 200 | Talent | — |
-| Scholastic Lore (Occult) | 100 | Skill | — |
-| Scholastic Lore (Occult) +10 | 200 | Skill | — |
-| Scholastic Lore (Occult) +20 | 300 | Skill | — |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Occult) | 100 | Skill | — |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Occult) +10 | 200 | Skill | — |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Occult) +20 | 300 | Skill | — |
 | [Sorcerer](../talents/sorcerer.md) | 200 | Talent | — |
 | [Sublime Arts](../talents/sublime-arts.md) | 300 | Talent | — |
 | [Master Sorcerer](../talents/master-sorcerer.md) | 400 | Talent | — |

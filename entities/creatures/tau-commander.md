@@ -3,7 +3,7 @@ title: "Tau Commander"
 slug: tau-commander
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [creature, tau-empire, line-dw]
 sources:
@@ -25,7 +25,7 @@ sources:
 
 **Wounds:** 90
 
-**Skills:** Acrobatic (Ag), Awareness (Per), Command (+20), Common Lore (Tau Empire) (Int), Dodge (Ag), Speak Language (Tau, Kroot, Low Gothic) (Int)
+**Skills:** [Acrobatic](../skills/acrobatics-skill.md) (Ag), [Awareness](../skills/awareness-skill.md) (Per), [Command](../skills/command-skill.md) (+20), [Common Lore](../skills/common-lore-skill.md) (Tau Empire) (Int), [Dodge](../skills/dodge-skill.md) (Ag), [Speak Language](../skills/speak-language-skill.md) (Tau, Kroot, Low Gothic) (Int)
 
 **Talents:** [Air of Authority](../talents/air-of-authority.md), [Ambidextrous](../talents/ambidextrous.md), [Dual Shot](../talents/dual-shot.md), [Independent Targeting](../talents/independent-targeting.md), [Meditation](../talents/meditation.md), [Rapid Reaction](../talents/rapid-reaction.md), [Sprint](../talents/sprint.md)
 

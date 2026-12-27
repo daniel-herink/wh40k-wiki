@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 3
 
-**Skills:** Acrobatics (Ag) +10, Awareness (Per), Command (Fel) +10, Common Lore (Dark Eldar), (Nexus of Shadows) (Int), Deceive (Fel), Dodge (Ag) +10, Intimidate (S) +20, Medicae (Int), Survival (Int) +20
+**Skills:** [Acrobatics](../skills/acrobatics-skill.md) (Ag) +10, [Awareness](../skills/awareness-skill.md) (Per), [Command](../skills/command-skill.md) (Fel) +10, [Common Lore](../skills/common-lore-skill.md) (Dark Eldar), (Nexus of Shadows) (Int), [Deceive](../skills/deceive-skill.md) (Fel), [Dodge](../skills/dodge-skill.md) (Ag) +10, [Intimidate](../skills/intimidate-skill.md) (S) +20, [Medicae](../skills/medicae-skill.md) (Int), [Survival](../skills/survival-skill.md) (Int) +20
 
 **Talents:** [Air of Authority](../talents/air-of-authority.md), [Ambidextrous](../talents/ambidextrous.md), [Catfall](../talents/catfall.md), [Combat Master](../talents/combat-master.md), [Disturbing Voice](../talents/disturbing-voice.md), [Hard Target](../talents/hard-target.md), [Iron Jaw](../talents/iron-jaw.md), [Jaded](../talents/jaded.md), [Lightning Reflexes](../talents/lightning-reflexes.md), [Pity the Weak](../talents/pity-the-weak.md), [Sprint](../talents/sprint.md), [Sure Strike](../talents/sure-strike.md), [Takedown](../talents/takedown.md), [Two-Weapon Wielder](../talents/two-weapon-wielder.md), [Unarmed Warrior](../talents/unarmed-warrior.md)
 
@@ -45,7 +45,7 @@ sources:
 
 ### Special rules
 
-**Dominar’s Mask:** The wearer of a Dominar’s Mask can reroll failed Intimidate and Survival (Wrangling) Tests.
+**Dominar’s Mask:** The wearer of a Dominar’s Mask can reroll failed [Intimidate](../skills/intimidate-skill.md) and [Survival](../skills/survival-skill.md) (Wrangling) Tests.
 
 _Source: BC Tome of Excess, p. 96_
 

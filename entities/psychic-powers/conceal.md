@@ -3,7 +3,7 @@ title: "Conceal"
 slug: conceal
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt, dh2]
 tags: [psychic-power, eldar-warlock, line-rt, line-dh2]
 sources:
@@ -42,6 +42,6 @@ Same text in: RT Eldar Character Guide (fan), p. 62.
 
 ### Dark Heresy (2nd ed.)
 
-This power affects the Spiritseer and a number of allies equal to PR. For the duration of the power, ranged attacks and Perception tests targeting affected characters suffer a penalty of –5 x PR. In addition, in a turn in which the character does not take an action with the Movement subtype, others cannot perceive him from more than five metres away unless they pass an Awareness or Psyniscience test with a penalty equal to 10 x the pysker’s DoS when manifesting the power.
+This power affects the Spiritseer and a number of allies equal to PR. For the duration of the power, ranged attacks and Perception tests targeting affected characters suffer a penalty of –5 x PR. In addition, in a turn in which the character does not take an action with the Movement subtype, others cannot perceive him from more than five metres away unless they pass an [Awareness](../skills/awareness-skill.md) or [Psyniscience](../skills/psyniscience-skill.md) test with a penalty equal to 10 x the pysker’s DoS when manifesting the power.
 
 _Source: DH2 Enemies Without, p. 111_

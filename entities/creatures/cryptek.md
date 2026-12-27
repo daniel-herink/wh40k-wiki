@@ -43,7 +43,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Total TB:** 6
 
-**Skills:** Awareness (Per), Logic (Int) +20, Tech-Use (Int) +20
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Logic](../skills/logic-skill.md) (Int) +20, [Tech-Use](../skills/tech-use-skill.md) (Int) +20
 
 **Talents:** [Lightning Attack](../talents/lightning-attack.md)
 
@@ -67,7 +67,7 @@ _Source: RT Shedding Light, p. 16_
 
 **Wounds:** 35
 
-**Skills:** Awareness (Per), Dodge (Ag), Logic (Int) +20, Scholastic Lore (Astromancy, Chymistry, Numerology) Speak Language (High Gothic, Low Gothic, Necrontyr) (Int), Tech-Use (Int) +20
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Dodge](../skills/dodge-skill.md) (Ag), [Logic](../skills/logic-skill.md) (Int) +20, [Scholastic Lore](../skills/scholastic-lore-skill.md) (Astromancy, Chymistry, Numerology) Speak Language (High Gothic, Low Gothic, Necrontyr) (Int), [Tech-Use](../skills/tech-use-skill.md) (Int) +20
 
 **Talents:** [Concealed Cavity](../talents/concealed-cavity.md), Exotic Weapon Proficiency (All Necron Weapons), [Swift Attack](../talents/swift-attack.md), [Talented](../talents/talented.md) (Logic, Tech-Use)
 
@@ -108,7 +108,7 @@ The Crypteks have developed countless disciplines of technosorcery, down through
 
 **Characteristics:** +10 Willpower, +5 Perception, and –5 Fellowship.
 
-**Skills:** Intimidate (S) +20.
+**Skills:** [Intimidate](../skills/intimidate-skill.md) (S) +20.
 
 **Talents:** [Disturbing Voice](../talents/disturbing-voice.md).
 
@@ -124,13 +124,13 @@ When this small, black cask is opened, the worst terrors of a thousand aeons are
 
 ###### Veil of Darkness
 
-With a simple wave of its skeletal hand, the Cryptek can summon a billowing sheet of almost tangible shadow, enveloping it and nearby allies before disappearing along with the enshrouded Necrons. Using a Veil of Darkness requires a Full Action. The Cryptek and any number of Necrons within 10m are teleported to any location within 300m. The Cryptek using the Veil of Darkness makes an Ordinary (+10) Tech-Use Test. On a failure, the teleported Necrons arrive 1d10m per Degree of Failure away from the intended destination in a random direction.
+With a simple wave of its skeletal hand, the Cryptek can summon a billowing sheet of almost tangible shadow, enveloping it and nearby allies before disappearing along with the enshrouded Necrons. Using a Veil of Darkness requires a Full Action. The Cryptek and any number of Necrons within 10m are teleported to any location within 300m. The Cryptek using the Veil of Darkness makes an Ordinary (+10) [Tech-Use](../skills/tech-use-skill.md) Test. On a failure, the teleported Necrons arrive 1d10m per Degree of Failure away from the intended destination in a random direction.
 
 ##### Harbinger of Destruction
 
 **Characteristics:** +10 Ballistic Skill, +5 Weapon Skill, and –5 Willpower.
 
-**Skills:** Demolition (Int) +10, Dodge (Ag) +10.
+**Skills:** [Demolition](../skills/demolition-skill.md) (Int) +10, [Dodge](../skills/dodge-skill.md) (Ag) +10.
 
 **Talents:** [Combat Formation](../talents/combat-formation.md), [Crack Shot](../talents/crack-shot.md), [Deadeye Shot](../talents/deadeye-shot.md), [Luminen Blast](../talents/luminen-blast.md).
 
@@ -150,7 +150,7 @@ Often incorporated into an Eldritch Lance, the Solar Pulse unleashes a sizeable 
 
 **Characteristics:** +10 Perception, +5 Intelligence, and –5 Agility.
 
-**Skills:** Deceive (Fel) +20, Scrutiny (Per) +20.
+**Skills:** [Deceive](../skills/deceive-skill.md) (Fel) +20, [Scrutiny](../skills/scrutiny-skill.md) (Per) +20.
 
 **Talents:** [Foresight](../talents/foresight.md), [Step Aside](../talents/step-aside.md).
 
@@ -170,7 +170,7 @@ The most accomplished of chronomancers can weave together disparate strands of t
 
 **Characteristics:** +10 Strength, +5 Agility, and –5 Weapon Skill.
 
-**Skills:** Intimidate (S) +10.
+**Skills:** [Intimidate](../skills/intimidate-skill.md) (S) +10.
 
 **Talents:** [Luminen Shock](../talents/luminen-shock.md).
 
@@ -190,7 +190,7 @@ Energy continuously crackles along the length of this heavy staff, arcing betwee
 
 **Characteristics:** +10 Toughness, +5 Perception, and –5 Ballistic Skill.
 
-**Skills:** Chem-Use (Int) +10.
+**Skills:** [Chem-Use](../skills/chem-use-skill.md) (Int) +10.
 
 **Talents:** [Ferric Summons](../talents/ferric-summons.md), [Maglev Transcendence](../talents/maglev-transcendence.md).
 

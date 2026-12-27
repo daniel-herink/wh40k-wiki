@@ -3,7 +3,7 @@ title: "Agent of the Throne (RT)"
 slug: agent-of-the-throne-rt
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [rt]
 tags: [elite-advance, line-rt]
 sources:
@@ -45,34 +45,34 @@ Houses of the Navigators.
 
 Effect: Gain the Writ of Authority trait, and the Peer talent appropriate to the organisation the character serves, chosen from the following list (additional options available at GM’s discretion): Adeptus Arbites, Adeptus Mechanicus, Administratum, Ecclesiarchy, Government, Inquisition, or Military. In addition,the character may spend xp on the Agent of the Throne advances shown on the table above.
 
-Special: There are a number of Common Lore skills on the Agent of the Throne Advances table, as well as Forbidden Lore (Inquisition). Due to the broad range of organisations an Agent of the Throne may belong to, this list covers many groups and factions within the Imperium. You may, under normal circumstances, only select Common or Forbidden Lore skills from the Agent of the Throne Advances table that directly relate to your chosen organisation.
+Special: There are a number of [Common Lore](../skills/common-lore-skill.md) skills on the Agent of the Throne Advances table, as well as Forbidden Lore (Inquisition). Due to the broad range of organisations an Agent of the Throne may belong to, this list covers many groups and factions within the Imperium. You may, under normal circumstances, only select Common or [Forbidden Lore](../skills/forbidden-lore-skill.md) skills from the Agent of the Throne Advances table that directly relate to your chosen organisation.
 
 ## Advances
 
 | Advance | Cost | Type | Prerequisites |
 |---|---|---|---|
-| Common Lore (Adeptus Arbites) | 200 | Skill | — |
-| Common Lore (Adeptus Astra Telepathica) | 200 | Skill | — |
-| Common Lore (Adeptus Mechanicus) | 200 | Skill | — |
-| Common Lore (Administratum) | 200 | Skill | — |
-| Common Lore (Ecclesiarchy) | 200 | Skill | — |
-| Common Lore (Imperial Guard) | 200 | Skill | — |
-| Common Lore (Imperial Navy) | 200 | Skill | — |
-| Common Lore (Navis Nobilite) | 200 | Skill | — |
-| Ciphers (choose one) (x3) | 300 | Skill | — |
-| Command | 300 | Skill | — |
-| Common Lore (choose one) +10 | 300 | Skill | Common Lore (any one) |
-| Deceive | 300 | Skill | — |
-| Forbidden Lore (The Inquisition) | 300 | Skill | — |
-| Inquiry | 300 | Skill | — |
-| Intimidate | 300 | Skill | — |
-| Scholastic Lore (Bureaucracy) | 300 | Skill | — |
-| Scholastic Lore (Judgement) | 300 | Skill | — |
-| Command +10 | 500 | Skill | Command |
-| Deceive +10 | 500 | Skill | Deceive |
-| Forbidden Lore (The Inquisition) +10 | 500 | Skill | Forbidden Lore (The Inquisition) |
-| Inquiry +10 | 500 | Skill | Inquiry |
-| Intimidate +10 | 500 | Skill | Intimidate |
+| [Common Lore](../skills/common-lore-skill.md) (Adeptus Arbites) | 200 | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) (Adeptus Astra Telepathica) | 200 | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) (Adeptus Mechanicus) | 200 | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) (Administratum) | 200 | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) (Ecclesiarchy) | 200 | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) (Imperial Guard) | 200 | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) (Imperial Navy) | 200 | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) (Navis Nobilite) | 200 | Skill | — |
+| [Ciphers](../skills/ciphers-skill.md) (choose one) (x3) | 300 | Skill | — |
+| [Command](../skills/command-skill.md) | 300 | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) (choose one) +10 | 300 | Skill | Common Lore (any one) |
+| [Deceive](../skills/deceive-skill.md) | 300 | Skill | — |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (The Inquisition) | 300 | Skill | — |
+| [Inquiry](../skills/inquiry-skill.md) | 300 | Skill | — |
+| [Intimidate](../skills/intimidate-skill.md) | 300 | Skill | — |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Bureaucracy) | 300 | Skill | — |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Judgement) | 300 | Skill | — |
+| [Command](../skills/command-skill.md) +10 | 500 | Skill | Command |
+| [Deceive](../skills/deceive-skill.md) +10 | 500 | Skill | Deceive |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (The Inquisition) +10 | 500 | Skill | Forbidden Lore (The Inquisition) |
+| [Inquiry](../skills/inquiry-skill.md) +10 | 500 | Skill | Inquiry |
+| [Intimidate](../skills/intimidate-skill.md) +10 | 500 | Skill | Intimidate |
 | [Air of Authority](../talents/air-of-authority.md) | 500 | Talent | Fel 30 |
 
 _Source: RT Into the Storm, p. 104, 105_

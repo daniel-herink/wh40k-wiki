@@ -3,7 +3,7 @@ title: "Size"
 slug: size
 type: trait
 created: 2026-12-22
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [trait, creature-trait, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -74,12 +74,12 @@ Same text in: OW Core Rulebook, p. 158; DH2 Core Rulebook, p. 139.
 
 ### Dark Heresy (1st ed.) – Something Other than Human: Hulking (fan)
 
-Ogryns typically stand about three meters tall, and a little more than half that wide, towering over even Space Marines. Benefit: You gain the Hulking trait, meaning that your movement is based on your Agility Bonus +1, you suffer a -10 penalty to Concealment tests, and enemies attacking you gain a +10 bonus. This also means that it can be difficult to use some items and weapons built for human use, at the GMs discretion. As a guideline, treat Ogryn-sized weapons and armour as twice the normal cost for human-sized equivalents.
+Ogryns typically stand about three meters tall, and a little more than half that wide, towering over even Space Marines. Benefit: You gain the Hulking trait, meaning that your movement is based on your Agility Bonus +1, you suffer a -10 penalty to [Concealment](../skills/concealment-skill.md) tests, and enemies attacking you gain a +10 bonus. This also means that it can be difficult to use some items and weapons built for human use, at the GMs discretion. As a guideline, treat Ogryn-sized weapons and armour as twice the normal cost for human-sized equivalents.
 
 _Source: DH1 Something Other than Human, p. 2 (fan)_
 
 ### Dark Heresy (1st ed.) – Something Other than Human: Scrawny (fan)
 
-Ratlings are only about half the size of human beings, making them harder to hit and easier to hide. Benefit: You gain the Scrawny trait, meaning that your movement is based on your Agility Bonus -1, you gain a +10 bonus to Concealment tests, and enemies attacking you suffer a -10 penalty. This also means that it can be difficult to use some items and weapons built for human use, at the GMs discretion.
+Ratlings are only about half the size of human beings, making them harder to hit and easier to hide. Benefit: You gain the Scrawny trait, meaning that your movement is based on your Agility Bonus -1, you gain a +10 bonus to [Concealment](../skills/concealment-skill.md) tests, and enemies attacking you suffer a -10 penalty. This also means that it can be difficult to use some items and weapons built for human use, at the GMs discretion.
 
 _Source: DH1 Something Other than Human, p. 3 (fan)_

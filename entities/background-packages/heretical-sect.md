@@ -3,7 +3,7 @@ title: "Heretical Sect"
 slug: heretical-sect
 type: background-package
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dh1]
 tags: [background-package, line-dh1]
 sources:
@@ -21,7 +21,7 @@ Dark Heresy [background package](background-packages.md), chosen at character cr
 
 ## Effects
 
-**Skills:** Forbidden Lore (Heresy) (Int) and Forbidden Lore (Cults) (Int).
+**Skills:** [Forbidden Lore](../skills/forbidden-lore-skill.md) (Heresy) (Int) and Forbidden Lore (Cults) (Int).
 
 **Talents:** You start the game with [Peer](../talents/peer.md) (your sect).
 

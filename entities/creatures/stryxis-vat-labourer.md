@@ -3,7 +3,7 @@ title: "Stryxis Vat-Labourer"
 slug: stryxis-vat-labourer
 type: creature
 created: 2026-12-24
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [rt]
 tags: [creature, stryxis, line-rt]
 sources:
@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 4
 
-**Skills:** Awareness (Per), Trade (Vat-Labour) (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Trade](../skills/trade-skill.md) (Vat-Labour) (Int)
 
 **Talents:** None
 

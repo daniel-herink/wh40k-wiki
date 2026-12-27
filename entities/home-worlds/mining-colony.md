@@ -3,7 +3,7 @@ title: "Mining Colony"
 slug: mining-colony
 type: home-world
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [ow]
 tags: [home-world, line-ow]
 sources:
@@ -24,7 +24,7 @@ sources:
 
 **Characteristic Modifiers:** +3 to any two of the following Characteristics–Agility, Perception, and Toughness.
 
-**Skills:** All mining colony characters start with Awareness, Common Lore (Tech), Linguistics (Low Gothic), and Tech-Use.
+**Skills:** All mining colony characters start with [Awareness](../skills/awareness-skill.md), [Common Lore](../skills/common-lore-skill.md) (Tech), [Linguistics](../skills/linguistics-skill.md) (Low Gothic), and [Tech-Use](../skills/tech-use-skill.md).
 
 **Starting Wounds:** Mining colony characters begin play with +1 starting Wound.
 
@@ -40,7 +40,7 @@ Navigating the twisting warren of tunnels, shafts, and chambers that make up an 
 
 #### Unaccustomed to Light
 
-Unfortunately, their subterranean lifestyle makes them incredibly sensitive to bright light, and they suffer a –10 penalty to all Perception and Awareness Tests made in full daylight or bright artificial light. This penalty can be mitigated with goggles or other types of eye protection at the Game Master’s discretion.
+Unfortunately, their subterranean lifestyle makes them incredibly sensitive to bright light, and they suffer a –10 penalty to all Perception and [Awareness](../skills/awareness-skill.md) Tests made in full daylight or bright artificial light. This penalty can be mitigated with goggles or other types of eye protection at the Game Master’s discretion.
 
 ### Life and background
 

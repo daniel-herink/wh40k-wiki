@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 4
 
-**Skills:** Awareness (Per), Barter (Fel), Dodge (Ag) +10, Forbidden Lore (Ruinous Powers), Intimidate (S) +20, Speak Language (Low Gothic) (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Barter](../skills/barter-skill.md) (Fel), [Dodge](../skills/dodge-skill.md) (Ag) +10, [Forbidden Lore](../skills/forbidden-lore-skill.md) (Ruinous Powers), [Intimidate](../skills/intimidate-skill.md) (S) +20, [Speak Language](../skills/speak-language-skill.md) (Low Gothic) (Int)
 
 **Talents:** [Basic Weapon Training](../talents/basic-weapon-training.md) (Bolt, SP), [Battle Rage](../talents/battle-rage.md), [Berserk Charge](../talents/berserk-charge.md), [Chem Geld](../talents/chem-geld.md), [Counter Attack](../talents/counter-attack.md), [Crippling Strike](../talents/crippling-strike.md), [Crushing Blow](../talents/crushing-blow.md), [Fearless](../talents/fearless.md), [Frenzy](../talents/frenzy.md), [Furious Assault](../talents/furious-assault.md), [Hatred](../talents/hatred.md) (Servants of the Imperium), [Iron Jaw](../talents/iron-jaw.md), [Last Man Standing](../talents/last-man-standing.md), [Lightning Attack](../talents/lightning-attack.md), [Resistance](../talents/resistance.md) (Psychic Techniques), [Swift Attack](../talents/swift-attack.md), [True Grit](../talents/true-grit.md)
 

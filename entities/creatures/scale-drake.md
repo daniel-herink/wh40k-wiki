@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 10
 
-**Skills:** Awareness (Per)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per)
 
 **Talents:** [Thunder Charge](../talents/thunder-charge.md)
 

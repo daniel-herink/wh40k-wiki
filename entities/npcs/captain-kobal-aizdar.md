@@ -25,7 +25,7 @@ sources:
 
 **Wounds:** 14
 
-**Skills:** Awareness (Per), Carouse (T), Command (Fel), Common Lore (Imperium) (Int), Gamble (Int), Literacy (Int), Speak Language (High Gothic, Low Gothic) (Int), Trade (Merchant) (Int), Tech-Use (Int) +10, Dodge (Ag) +10, Drive (Ground Vehicle, Hover Vehicle) (Ag), Pilot (Spaceship) (Ag), Navigation (Stellar) (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Carouse](../skills/carouse-skill.md) (T), [Command](../skills/command-skill.md) (Fel), [Common Lore](../skills/common-lore-skill.md) (Imperium) (Int), [Gamble](../skills/gamble-skill.md) (Int), [Literacy](../skills/literacy-skill.md) (Int), [Speak Language](../skills/speak-language-skill.md) (High Gothic, Low Gothic) (Int), [Trade](../skills/trade-skill.md) (Merchant) (Int), [Tech-Use](../skills/tech-use-skill.md) (Int) +10, [Dodge](../skills/dodge-skill.md) (Ag) +10, [Drive](../skills/drive-skill.md) (Ground Vehicle, Hover Vehicle) (Ag), [Pilot](../skills/pilot-skill.md) (Spaceship) (Ag), [Navigation](../skills/navigation-skill.md) (Stellar) (Int)
 
 **Talents:** [Melee Weapon Training](../talents/melee-weapon-training.md) (Power, Primitive), [Pistol Training](../talents/pistol-training.md) (Las, SP), [Basic Weapon Training](../talents/basic-weapon-training.md) (Bolt, Las, SP), [Peer](../talents/peer.md) (Imperial Navy), [Iron Discipline](../talents/iron-discipline.md), [Swift Attack](../talents/swift-attack.md)
 

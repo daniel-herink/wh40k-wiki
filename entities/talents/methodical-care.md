@@ -3,7 +3,7 @@ title: "Methodical Care"
 slug: methodical-care
 type: talent
 created: 2026-12-22
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [ow]
 tags: [talent, line-ow]
 sources:
@@ -22,6 +22,6 @@ sources:
 
 This character does his utmost to make sure that his comrades do not die on the operating table. Though no medic can save every patient, this character’s drive to preserve every life possible is reflected in his rate of success.
 
-Whenever one of this character’s patients would suffer Damage from a failed Test made as part of the Extended Care Special Use of the Medicae Skill, this character may reduce that Damage by an amount equal to his Intelligence Bonus.
+Whenever one of this character’s patients would suffer Damage from a failed Test made as part of the Extended Care Special Use of the [Medicae](../skills/medicae-skill.md) Skill, this character may reduce that Damage by an amount equal to his Intelligence Bonus.
 
 _Source: OW Hammer of the Emperor, p. 101_

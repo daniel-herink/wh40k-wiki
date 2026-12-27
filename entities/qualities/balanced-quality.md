@@ -40,7 +40,7 @@ Same text in: RT Core Rulebook, p. 116; DW Core Rulebook, p. 143.
 
 ### Black Crusade
 
-Some weapons, such as swords and knives, are designed so that the weight of the hilt balances the weight of the blade, making the weapon easier to wield. Balanced weapons grant a +10 bonus to Parry Tests when using this weapon. Even if the wielder is using multiple Balanced weapons, he only gains the bonus once.
+Some weapons, such as swords and knives, are designed so that the weight of the hilt balances the weight of the blade, making the weapon easier to wield. Balanced weapons grant a +10 bonus to [Parry](../skills/parry-skill.md) Tests when using this weapon. Even if the wielder is using multiple Balanced weapons, he only gains the bonus once.
 
 _Source: BC Core Rulebook, p. 149_
 

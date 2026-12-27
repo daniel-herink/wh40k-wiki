@@ -25,7 +25,7 @@ sources:
 
 **Wounds:** 13
 
-**Skills:** Awareness (Per), Blather (Fel) +10, Common Lore (Imperium) (Int), Dodge (Ag), Literacy (Int), Speak Language (High Gothic, Low Gothic) (Int), Trade (Copyist) (Int)
+**Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Blather](../skills/blather-skill.md) (Fel) +10, [Common Lore](../skills/common-lore-skill.md) (Imperium) (Int), [Dodge](../skills/dodge-skill.md) (Ag), [Literacy](../skills/literacy-skill.md) (Int), [Speak Language](../skills/speak-language-skill.md) (High Gothic, Low Gothic) (Int), [Trade](../skills/trade-skill.md) (Copyist) (Int)
 
 **Talents:** [Light Sleeper](../talents/light-sleeper.md), [Paranoia](../talents/paranoia.md), [Pistol Weapon Training](../talents/pistol-weapon-training.md) (Universal), [Sprint](../talents/sprint.md), [Unremarkable](../talents/unremarkable.md)
 
