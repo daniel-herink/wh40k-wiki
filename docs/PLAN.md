@@ -113,4 +113,4 @@ Goal: extract everything usable: weapons and armour (priority 1), then talents/t
 - Not on the skill pages: the sidebar on Unnatural Characteristics (p. 227) of The Inquisitor's Handbook.
 - General psychic rules (user, 2026-12-26): scripts/build_psychic_rules_pages.py, after build_power_pages.py. The Psychic Strength tables were read from the page images and are checked against the page text; the roll ranges are printed as in the books, misprints included (DH1 "3–5", "5–56"). Errata stand below the printed rules.
 - Links to the psychic rules: psychic() in scripts/rule_links.py. A page of one game line links to that line's table.
-- Not on the psychic pages: the astropathic message rules of The Navis Primer (p. 43-47).
+- Astropathic messages (user, 2026-12-26): entities/psychic-rules/astropathic-messages.md, from The Navis Primer p. 43-47. Its six tables were read from the page images and are checked letter by letter.

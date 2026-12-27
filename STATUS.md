@@ -7,7 +7,7 @@ What is built, what is open and what comes next. Decisions and page layouts are 
 ## At a glance
 
 - 302 files in the collection, 122 included (104 official, 6 errata, 12 fan).
-- 5613 pages in entities/. Lint: 5613 pages checked, 0 problems.
+- 5614 pages in entities/. Lint: 5614 pages checked, 0 problems.
 - Nothing is waiting for the user's review. Vehicles: done (pages, hull pages, rules).
 
 ## Pages
@@ -26,7 +26,7 @@ What is built, what is open and what comes next. Decisions and page layouts are 
 | Solo and Squad Mode abilities | 25 | build_mode_pages.py | done; 2 abilities are flagged as cut short |
 | Psychic powers | 562 | build_power_pages.py | done, official and fan books |
 | Psychic disciplines | 58 | build_power_pages.py | done |
-| Psychic rules | 5, plus an index | build_power_pages.py, build_psychic_rules_pages.py | using powers, Psychic Phenomena and Perils of the Warp, kinds of psyker (six game lines, with errata); Psychic Attacks, Psychic Familiars |
+| Psychic rules | 6, plus an index | build_power_pages.py, build_psychic_rules_pages.py | using powers, Psychic Phenomena and Perils of the Warp, kinds of psyker (six game lines, with errata); Psychic Attacks, Psychic Familiars |
 | Corruption and mutation | 9 | build_corruption_pages.py | mutations, malignancies, Corruption Points, Gifts of the Gods, Daemon Princes, Daemonic Gifts, Path of Damnation, Fear Tests, insanity |
 | Home worlds | 33, plus trait index and DH1 random tables | build_origin_pages.py | done, official and fan books |
 | DH2 backgrounds, roles, elite advances | 13, 12, 5, plus 3 indexes | build_dh2_pages.py | done |

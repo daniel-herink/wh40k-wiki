@@ -21,7 +21,7 @@ from pathlib import Path
 
 import yaml
 
-JUNK = [(re.compile(r"(?<!\bon)(?<!\bconsult)(?<!\bsee)(?<!\bin)(?<!\bfrom)(?<!\bto)(?<!\bby)(?<!\bper)(?<!\buse)(?<!\buses)(?<!\bof)(?<!\bor)(?<!\band)(?<!\bthe)(?<!\bboth)(?<!\beither)(?<!\bhelp you along,)(?<!\bUse)(?<!\busing)(?<!\bwith)(?<!\bexhaustive list,)(?<!\btrying to discern;)(?<!\bextend its range\.)(?<!\bmodify appropriately\.)(?<!\ba look at)(?<!\bon table)(?<!: Under)\s\bTable \d+\s*[–—-]\s*\d+:"), "table caption"),  # not cross-refs
+JUNK = [(re.compile(r"(?<!\bon)(?<!\bconsult)(?<!\bsee)(?<!\bin)(?<!\bfrom)(?<!\bto)(?<!\bby)(?<!\bper)(?<!\buse)(?<!\buses)(?<!\bof)(?<!\bor)(?<!\band)(?<!\bthe)(?<!\bboth)(?<!\beither)(?<!\bhelp you along,)(?<!\bUse)(?<!\busing)(?<!\bwith)(?<!\bexhaustive list,)(?<!\btrying to discern;)(?<!\bextend its range\.)(?<!\bmodify appropriately\.)(?<!\ba look at)(?<!\bon table)(?<!: Under)(?<!the GM refers)\s\bTable \d+\s*[–—-]\s*\d+:"), "table caption"),  # not cross-refs
         # running page footer ("Chapter V: armoury" / "V: Armoury"), not in-text cross references ("see Chapter VII:")
         (re.compile(r"(?<![Ss]ee )(?<!in )(?<!from )\bChapter [IVXL]+:\s*[Aa]rmou?ry\b"), "chapter footer"),
         (re.compile(r"\b(Name|Item|Upgrade|Service|Drug|Consumable) (Class|Cost|Wt\.?|Location\(s\)|Locations|Availability|Can Upgrade)"

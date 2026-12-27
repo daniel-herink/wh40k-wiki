@@ -8,6 +8,7 @@ import datetime
 import json
 import re
 import sys
+from collections import Counter
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -213,6 +214,84 @@ def roll_table(rows, book, page, title, names, rolls):
     return out
 
 
+NAVIS = "rt-the-navis-primer"
+ASTRO = {                                                    # read from the page images: (page, title, goes under, rows)
+    "2–15": (44, "Table 2–15: Astropathic Signals and Broadcasts", "THE PROJECTION", [["Time", "Distance to Recipient", "Required PR", "Base Difficulty (Focused)", "Base Difficulty (Broadcast)"], ["Instant", "Orbit", "2", "Routine (+20)", "Challenging (+0)"],
+        ["1d5 Rounds", "Nearby Solar", "2", "Ordinary (+10)", "Difficult (–10)"], ["1d10 Rounds", "Distant Solar", "3", "Challenging (+0)", "Hard (–20)"], ["1d10 Minutes", "Nearby System", "6", "Difficult (–10)", "Very Hard (–30)"],
+        ["1d5 Hours", "Sub Sector", "10", "Hard (–20)", "Arduous (–40)"], ["1d5 Weeks", "Sector", "15", "Very Hard (–30)", "Punishing (–50)"], ["1d5 Months", "Segmentum", "18", "Arduous (–40)", "Hellish (–60)"]]),
+    "2–16": (45, "Table 2–16: Warp Effects", "Warp Effects", [["1d100", "Result"],
+        ["01–07", "The Astropath remains in calm repose except for the odd twitching finger, a nervous tick above the eye, or drip of spittle from his slack mouth."],
+        ["08–14", "The Astropath sweats an unusual substance: blood, honey, stinking pus, fragrant oil, sour milk, or some other unexpected secretion."],
+        ["15–21", "The Astropath vomits a torrent of anomalous objects from his screaming mouth: for example, a swarm of tiny insects or maggots, a clatter of metal objects such as pins or razors, a flood of gore (not his own), or a seemingly endless flow of long human hair. Anyone else who witnesses this bizarre occurrence must make a Routine (+20) Willpower Test or gain 1 Insanity Point."],
+        ["22–28", "The Astropath’s body lifts itself up and begins dancing liked a crazed marionette. Unless he is secured by others, he suffers 1d5–2 Fatigue (to a minimum of 0) as soon as he emerges from his trance."],
+        ["29–35", "The Astropath claws at his own flesh, screams blasphemous invective, and gnashes his teeth wildly. Unless he is stopped, he suffers 1d5 Rending Damage that is not reduced by Armour or Toughness Bonus by the time he emerges from his trance."],
+        ["36–42", "The Astropath’s flesh erupts in pustules and boils and his body writhes as though in agony. When he emerges from his trance, he suffers a –10 penalty to all Toughness Tests he makes for the next 1d10 days, representing the effects of this mysterious illness."],
+        ["43–49", "The Astropath’s body jerks to its feet and begins flinging itself at walls, smashing into nearby objects as though to dash itself to pieces. Unless restrained, the Astropath suffers 1d10 Impact Damage that is not reduced by Armour or Toughness Bonus by the time he emerges from his trance."],
+        ["50–56", "The Astropath yells out a stream of gibberish in an unknown tongue. Any character listening to the entire diatribe can attempt an Arduous (–40) Logic Test to try to work out the general meaning of the words, but the effort might take a toll on his sanity and he must also take a Fear Test against a Fear Rating of 0 (Disturbing). The GM should decide the meaning, but the words are usually some sort of prophecy that might help or hinder the Explorers as he sees fit."],
+        ["57–63", "The Astropath’s features seem to melt into a horrific parody of a human face. Anyone witnessing this event must make a Fear Test against a Fear Rating of 2 (Horrifying). The Astropath’s features return to normal as soon as he emerges from his meditation."],
+        ["64–75", "The Astropath’s muscles contort in weird angles. His head might slowly swivel 360 degrees, his arms or legs might twist as though he had no bones, his torso might arch until he is literally bent double. Anyone else witnessing these supernatural contortions must take a Fear Test against a Fear Rating of 0 (Disturbing). The Astropath suffers 1d5 Rending Damage that is not reduced by Armour or Toughness Bonus and 1d5 Fatigue as soon as he emerges from his meditation."],
+        ["76–00", "The Astropath’s body begins to rise and levitates on the spot, lifting 1d5 metres off the ground as Warp energy pours from his blind eyes and screaming mouth. The Astropath drops when he emerges from his trance, and may suffer falling Damage unless lowered gently to the floor by others (see page 261 of the ROGUE TRADER Core Rulebook), but anyone who touches the Astropath while he is in this state must make a Hard (–20) Willpower Test or gain 1d5 Insanity Points."]]),
+    "2–17": (46, "Table 2–17: Message Coherency", "Coherency", [["Test Results", "Coherency of Astrotelepathic Message"], ["2+ Degrees of Success", "The message is crystal clear. The recipient Astropath gains a +10 bonus to his test to decipher the message."], ["1 Degree of Success", "The message is clear."],
+        ["Success", "The message is understandable, but a few concepts might be slightly confusing. The recipient Astropath suffers a –5 penalty to his Test to decipher the message."],
+        ["Failure", "The message can be understood only by careful analysis. The recipient Astropath suffers a –10 penalty to his Test to decipher the message and adds 1d5 hours to the time he must spend to decipher it."],
+        ["1 Degree of Failure", "The message is garbled and very difficult to interpret. The recipient Astropath suffers a –20 penalty to his Test to decipher the message and adds 1d5 hours to the time he must spend to decipher it."],
+        ["2+ Degrees of Failure", "The message is almost impossible to understand and requires great effort to unpick the conflicting interpretations. The recipient Astropath suffers a –30 penalty to his Test to decipher the message and adds 1d10 hours to the time he must spend to decipher it."]]),
+    "2–18": (46, "Table 2–18: Message Interception", "Interception", [["Results of Opposed Test", "Effect on Message"],
+        ["Interceptor wins by 2+ Degrees of Success", "The interceptor decodes the message and understands it completely. He (or she, or it) either simply destroys the message or corrupts it, changing as much of the contents as he sees fit."],
+        ["Interceptor wins by 1 Degree of Success", "The interceptor only partially understands the message, and either ensures that it never reaches the intended recipient or changes part of the message as he sees fit."],
+        ["Interceptor wins", "The interceptor does not understand the message, but still ensures that the intended recipient never receives it."], ["Interceptor loses", "No effect."],
+        ["Interceptor loses by 2-3 Degrees of Failure", "The sender is alerted to the interceptor’s presence, and may make a Challenging (+0) Perception Test to learn something about the would-be interceptor’s identity."],
+        ["Interceptor loses by 4+ Degrees of Failure", "The sender becomes aware of the interceptor, and may make a Routine (+20) Perception Test to learn something about the would-be interceptor’s identity and his general position (if he is in the Materium) or make an Opposed Willpower Test against the interceptor. If the sender wins the Opposed Test, he inflicts 1d5 + Willpower Bonus Energy Damage on the interceptor, ignoring Armour and Toughness Bonus."]]),
+    "2–19": (47, "Table 2–19: Deciphering The Message", "Deciphering the Signal", [["Test Results", "Time Required/Other Effects"], ["2+ Degrees of Success", "1d5 hours; the message is clear"], ["1 Degree of Success", "1d10 hours; the message is clear"],
+        ["Success", "2d10 hours; the message is mostly clear with only a few pieces lost"], ["Failure", "2d10 hours; the receiver only understands 1/2 of the message"], ["1 Degree of Failure", "2d10 hours; the receiver only understands 1/4 of the message"],
+        ["2+ Degrees of Failure", "1d10 hours; the Astropath cannot decipher the meaning of the message"]]),
+    "2–20": (47, "Table 2–20: First Responders", "MAYDAY! MAYDAY!", [["1d100 Roll", "Time Elapsed", "Recipient is..."], ["01-10", "1d5 months", "...in a nearby segmentum"], ["11-25", "1d5 weeks", "...in a nearby sector"], ["26-40", "1d5 hours", "...in a nearby sub-sector"],
+        ["41-60", "1d10 minutes", "...in a nearby system"], ["61-80", "1d10 Rounds", "...in a distant solar system"], ["81-100", "1d5 Rounds", "...in a nearby solar system"], ["101+", "Instant", "...in the same orbit"]]),
+}
+
+
+def astropathic(rows):
+    """The Navis Primer p. 43-47 -> markdown lines. What stands in a table on the page has to have the same letters as ASTRO."""
+    parts, table, got = [], False, {p: "" for p in (44, 45, 46, 47)}
+    start = next(n for n, (p, x) in enumerate(rows) if p == 43 and x == "## A Beacon in the Void")
+    for p, x in rows[start:]:
+        if p > 47:
+            break
+        if x.startswith("#"):
+            table = False
+            parts.append((x.startswith("## "), x.lstrip("# "), []))
+            continue
+        table = table or bool(re.match(r"Table 2–\d\d: ", x))
+        late = x.startswith("The Astropath remains in calm repose")      # the rows of Table 2-16 stand under "Warp Effects"
+        table = table or late
+        if x.startswith("he is in a dire situation"):        # goes on behind the tables and the sidebar
+            next(xs for _, h, xs in parts if h == "Broadcast Messages").append(x)
+        elif x.startswith("Power Test for Astral Telepathy"):
+            parts[-1][2].append(x)
+        elif table:
+            got[p] += x
+        else:
+            parts[-1][2].append(x)
+    for p, text in got.items():
+        want = "".join(t + "".join(c for r in rs for c in r) for q, t, _, rs in ASTRO.values() if q == p)
+        a, b = Counter(sq(text)), Counter(sq(want))
+        if a != b:
+            raise SystemExit(f"{NAVIS} p. {p}: letters differ from the page: page has more {dict(a - b)}, table has more {dict(b - a)}")
+    out, used = [], set()
+    for big, h, xs in parts:
+        name = "Mayday! Mayday!" if h.startswith("MAYDAY") else h.title().replace(" Of ", " of ").replace(" The ", " the ") if h.isupper() else h
+        if out:
+            out += [("## " if big or h.isupper() and not h.startswith("MAYDAY") else "### ") + name, ""]
+        out += [y for x in mended(xs) for y in (x, "")]
+        for k, (_, t, under, rs) in ASTRO.items():
+            if under == h:
+                used.add(k)
+                out += [f"**{t}**", ""] + md(rs)
+    if len(used) != len(ASTRO):
+        raise SystemExit(f"tables without a place: {set(ASTRO) - used}")
+    return out
+
+
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--manifest", type=Path, required=True)
@@ -260,9 +339,12 @@ def main() -> int:
     page("using-psychic-powers", "Using Psychic Powers", ["**See also:** [Psychic Phenomena and Perils of the Warp](psychic-phenomena.md), [Psychic Attacks](psychic-attacks.md), [Psykers](psykers.md)"], USING)
     page("psychic-phenomena", "Psychic Phenomena and Perils of the Warp", ["**See also:** [Using Psychic Powers](using-psychic-powers.md)"], PHENOMENA)
     page("psykers", "Psykers", ["Kinds of psyker and their place in the galaxy. The rules are on [Using Psychic Powers](using-psychic-powers.md)."], KINDS)
+    pages["astropathic-messages"] = "\n".join(["---", 'title: "Astropathic Messages"', "slug: astropathic-messages", "type: psychic-rules", f"created: {today}", f"updated: {today}", "lines: [rt]", "tags: [psychic-rules, line-rt]", "sources:",
+                                             *(f'  - "rt/{NAVIS} p{p}"' for p in range(43, 48)), "---", "", "# Astropathic Messages", "", "**See also:** [Using Psychic Powers](using-psychic-powers.md), [Psychic Phenomena and Perils of the Warp](psychic-phenomena.md)", "",
+                                             *astropathic(paragraphs(args.raw_dir, meta[NAVIS])), cite(NAVIS, 43, 47)])
     lines = [meta[b]["line"] for b in BOOKS]
     index = [("Using Psychic Powers", "using-psychic-powers", "DH1, RT, DW, BC, OW, DH2", "Psy Rating, Focus Power, power levels, sustaining, detecting"), ("Psychic Phenomena and Perils of the Warp", "psychic-phenomena", "DH1, RT, DW, BC, OW, DH2", "both tables of each game line"),
-             ("Psychic Attacks", "psychic-attacks", "BC, OW, DH2", "Bolt, Barrage, Storm and Blast"), ("Psychic Familiars", "psychic-familiars", "RT", "familiars from The Navis Primer"), ("Psykers", "psykers", "DH1, RT, DW, BC, OW, DH2", "kinds of psyker")]
+             ("Psychic Attacks", "psychic-attacks", "BC, OW, DH2", "Bolt, Barrage, Storm and Blast"), ("Psychic Familiars", "psychic-familiars", "RT", "familiars from The Navis Primer"), ("Astropathic Messages", "astropathic-messages", "RT", "sending, intercepting and deciphering messages, from The Navis Primer"), ("Psykers", "psykers", "DH1, RT, DW, BC, OW, DH2", "kinds of psyker")]
     pages["psychic-rules"] = "\n".join(["---", 'title: "Psychic Rules"', "slug: psychic-rules", "type: index", f"created: {today}", f"updated: {today}", f"lines: [{', '.join(lines)}]", "tags: [psychic-rules, index]", "sources:", *(f'  - "{meta[b]["line"]}/{b}"' for b in BOOKS), "---", "",
                                         "# Psychic Rules", "", *md([["Page", "Game lines", "Contents"], *([f"[{t}]({s}.md)", g, c] for t, s, g, c in index)])])
     if not args.check:
