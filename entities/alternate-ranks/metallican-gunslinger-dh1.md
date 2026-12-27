@@ -9,9 +9,12 @@ tags: [alternate-rank, line-dh1]
 sources:
   - "dh1/dh1-the-inquisitor-s-handbook p73"
   - "dh1/dh1-the-inquisitor-s-handbook p74"
+  - "dh1/dh1-darkheresy-errata-v3-0 p13"
 ---
 
 # Metallican Gunslinger (DH1)
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 ## Description
 
@@ -57,3 +60,13 @@ Talents and traits introduced here: [Knave of Pistols](../traits/knave-of-pistol
 | [Jaded](../talents/jaded.md) | 300 | Talent | WP 30 |
 
 _Source: DH1 The Inquisitor's Handbook, p. 73, 74_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+Under becoming a Metallican Gunslinger on page 73, the words “as well as benefits” should be removed from the last sentence of the first paragraph.
+
+_Source: DH1 Errata v3.0, p. 13_
+
+<!-- /errata -->

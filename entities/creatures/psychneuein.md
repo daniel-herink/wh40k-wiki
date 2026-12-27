@@ -8,9 +8,12 @@ lines: [dh1]
 tags: [creature, daemons-unaligned, line-dh1]
 sources:
   - "dh1/dh1-core-rulebook p354"
+  - "dh1/dh1-darkheresy-errata-v3-0 p3"
 ---
 
 # Psychneuein
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 **Group:** [Daemons, unaligned](../creature-categories/daemons-unaligned.md)
 
@@ -89,3 +92,13 @@ The victim can be any creature with a Psy Rating of 1 or more. Apply all of the 
 - If the psyker is slain, there is a 25% chance of 1d10 adult Psychneuein appearing. Otherwise, 1d10 larvae erupt instead.
 
 _Source: DH1 Core Rulebook, p. 354_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+The Adult Psychneuein on page 353 should have the psychic power Compel instead of Space Slip, and its feeding tube weapon should not include the [Primitive](../qualities/primitive-quality.md) special quality.
+
+_Source: DH1 Errata v3.0, p. 3_
+
+<!-- /errata -->

@@ -8,9 +8,12 @@ lines: [dh1]
 tags: [creature, outlaws-and-renegades, line-dh1]
 sources:
   - "dh1/dh1-core-rulebook p345"
+  - "dh1/dh1-darkheresy-errata-v3-0 p2"
 ---
 
 # Scum
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 **Group:** [Outlaws and renegades](../creature-categories/outlaws-and-renegades.md)
 
@@ -44,3 +47,13 @@ _Source: DH1 Core Rulebook, p. 345_
 Life in the Imperium is harsh and unforgiving, and breeds a variety of scum that prefer to prey on the weak and make a living by victimising those even worse off than themselves. This entry is appropriate for any number of low-rent thugs, robbers, racketeers, bagmen and malcontents.
 
 _Source: DH1 Core Rulebook, p. 345_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+The Scum on page 344 should have an Intelligence of 20.
+
+_Source: DH1 Errata v3.0, p. 2_
+
+<!-- /errata -->

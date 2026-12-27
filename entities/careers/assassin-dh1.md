@@ -14,9 +14,13 @@ sources:
   - "dh1/dh1-core-rulebook p60"
   - "dh1/dh1-core-rulebook p61"
   - "dh1/dh1-core-rulebook p62"
+  - "dh1/dh1-darkheresy-errata-v3-0 p3"
+  - "dh1/dh1-darkheresy-errata-v3-0 p5"
 ---
 
 # Assassin (DH1)
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 ## Description
 
@@ -398,3 +402,27 @@ These name this career in their requirements; packages open to any career are in
 - [The Astral Knives](../background-packages/the-astral-knives.md)
 - [The Moritat](../background-packages/the-moritat.md)
 - [The Sons of Dispater](../background-packages/the-sons-of-dispater.md)
+
+<!-- errata -->
+
+## Errata and FAQ
+
+ASSASSIN (Page 25) Starting Skills: Speak Language (Low Gothic) (Int) Awareness (Per) Dodge (Ag) Starting Talents: Ambidextrous or Unremarkable Melee Weapon Training (Primitive) Thrown Weapon Training or Pistol Training (Las) Basic Weapon Training (SP) Pistol Training (SP)
+
+_Source: DH1 Errata v3.0, p. 3_
+
+ASSASSIN ADVANCES Sell-Steel Advances on page 57 should include the [Awareness](../skills/awareness-skill.md) skill at a cost of 100 xp, the [Dodge](../skills/dodge-skill.md) skill at a cost of 100 xp, the Ambidextrous talent at a cost of 100 xp, the Melee Weapon Training (Primitive) talent at a cost of 100 xp, and the Unremarkable talent at a cost of 100 xp.
+
+Nighthawk Advances on page 58 should include the [Ciphers](../skills/ciphers-skill.md) (Underworld) skill at a cost of 100 xp, and the [Common Lore](../skills/common-lore-skill.md) (Adeptus Arbites) skill at a cost of 100 xp.
+
+Death Adept Advances on page 59 should not include the Ambidextrous talent.
+
+Freeblade Advances on page 60 should not include the Unremarkable talent.
+
+Assassin Palatine Advances on page 61 should not include the [Deceive](../skills/deceive-skill.md) +10 skill.
+
+Assassin Palatine Advances on page 61 should include the [Deceive](../skills/deceive-skill.md) +20 skill at a cost of 200 xp.
+
+_Source: DH1 Errata v3.0, p. 5_
+
+<!-- /errata -->

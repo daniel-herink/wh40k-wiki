@@ -8,9 +8,12 @@ lines: [dh2]
 tags: [vehicle, adepta-sororitas, line-dh2]
 sources:
   - "dh2/dh2-enemies-within p52"
+  - "dh2/dh2-dark-heresy-2nd-ed-faq-v12 p6"
 ---
 
 # Repressor
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 **Group:** Adepta Sororitas
 
@@ -65,3 +68,29 @@ The Repressor may take a pintle-mounted storm bolter. If the Repressor belongs t
 A rare vehicle seen mostly in the hands of Arbitrators and Battle Sisters, the Repressor acts mainly as a troop transport. Based upon the venerable Rhino chassis, it has a raised hull aligned with ire ports that allow occupants to ight from within the vehicle’s hull. For police actions, riot control, and city ighting, there are few better options than the Repressor.
 
 _Source: DH2 Enemies Within, p. 52_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+Repressor Armoured Transport (page 51): Replace the vehicle’s characteristics block with the following:
+
+**Repressor Tracked**
+
+- **Front armour:** 28
+- **Side armour:** 26
+- **Rear armour:** 18
+- **Cruising Speed:** 55 Kph
+- **Tactical Speed:** 12 M
+- **Manoeuvrability:** –10
+- **Size:** Massive
+- **Avl:** VR
+- **Carrying Capacity:** 10
+- **Integrity:** 32
+- **Threat:** 25
+- **Crew:** Driver, Gunner (Turret)
+- **Vehicle Traits:** Enclosed, Reinforced Armour, Rugged, Tracked
+
+_Source: DH2 Errata and FAQ v1.2, p. 6_
+
+<!-- /errata -->

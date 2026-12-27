@@ -11,9 +11,12 @@ sources:
   - "bc/bc-core-rulebook p144"
   - "ow/ow-core-rulebook p159"
   - "dh2/dh2-core-rulebook p140"
+  - "bc/bc-errata-english-cs3-hq p3"
 ---
 
 # Touched by the Fates
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 Some books print this as a talent: [Touched by the Fates](../talents/touched-by-the-fates.md).
 
@@ -45,3 +48,13 @@ _Source: BC Core Rulebook, p. 144_
 Where the naive might see only luck, those who have glimpsed the true nature of the galaxy can see when powers outside this realm have made their favour known. The NPC has a number of Fate points shown in parentheses (X). It can use these Fate points in exactly the same way as Player Characters and can even burn a Fate point to survive death and destruction at the GM’s discretion. The NPC’s attacks also use the rules for Righteous Fury.
 
 _Source: DH2 Core Rulebook, p. 140_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+Touched By the Fates (X) (page 143): Add the following sentence to the end of this section: “See page 363 for more information on NPCs and Fate Points.”
+
+_Source: BC Errata, p. 3_
+
+<!-- /errata -->

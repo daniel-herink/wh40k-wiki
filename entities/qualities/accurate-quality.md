@@ -13,9 +13,12 @@ sources:
   - "bc/bc-core-rulebook p149"
   - "ow/ow-core-rulebook p170"
   - "dh2/dh2-core-rulebook p146"
+  - "dh1/dh1-darkheresy-errata-v3-0 p8"
 ---
 
 # Accurate
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 Quality of: weapons.
 
@@ -65,3 +68,13 @@ _Source: OW Core Rulebook, p. 170_
 The weapon is crafted for precision attacks, with perfectly crafted las-lenses or finely honed barrels. This grants an additional bonus of +10 to the firer’s Ballistic Skill when used with an Aim action, in addition to the normal bonus granted from Aiming. When a character fires a single shot from a single Basic weapon with the Accurate quality while benefitting from the Aim action, the attack inflicts an additional 1d10 damage for every two degrees of success beyond the first (to a maximum of an extra 2d10). These extra d10s cannot generate Righteous Fury.
 
 _Source: DH2 Core Rulebook, p. 146_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+The description of the Accurate quality on page 128 should include the addition “When firing a single shot from a single Basic Weapon with the Accurate quality benefiting from the Aim action, the attack gains an extra d10 of damage for every two degrees of success to a maximum of two extra d10.”
+
+_Source: DH1 Errata v3.0, p. 8_
+
+<!-- /errata -->

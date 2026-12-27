@@ -22,6 +22,11 @@ sources:
   - "rt/rt-hostileacquisitions"
   - "rt/rt-intothestorm"
   - "rt/rt-the-soul-reaver"
+  - "dh1/dh1-darkheresy-errata-v3-0 p9"
+  - "dh1/dh1-darkheresy-errata-v3-0 p14"
+  - "dh1/dh1-darkheresy-errata-v3-0 p15"
+  - "rt/rt-errata-v-1-4-hq p4"
+  - "dh2/dh2-dark-heresy-2nd-ed-faq-v12 p11"
 ---
 
 # Drugs and Consumables
@@ -752,6 +757,16 @@ _Source: DH1 The Inquisitor's Handbook, p. 185_
 
 - † Cost indicates 1 dose for drugs. (DH1 The Inquisitor's Handbook, p. 185)
 
+<!-- errata -->
+
+### Errata and FAQ
+
+The final sentence of the description for Halo on page 184 should be replaced to read: “A dose of Halo adds +10 on all tests to resist Fear and Pinning, but reduces Perception by –10, effects lasts for 1d10 hours.”
+
+_Source: DH1 Errata v3.0, p. 14_
+
+<!-- /errata -->
+
 ## Haze
 
 | Source | Page | Authority | Wt | Availability |
@@ -970,6 +985,16 @@ A practical item for vessels with no properly trained medicae support, these kit
 
 _Source: RT Core Rulebook, p. 143_
 
+<!-- errata -->
+
+### Errata and FAQ
+
+Medikit (Advanced) (page 142): The final sentence in the item description reads “This item grants a +20 bonus to [Medicae](../skills/medicae-skill.md) Skill Tests and can be used even if the user does not have the Skill.” It should instead read “This item grants a +20 bonus to Medicae Skill Tests and the user may treat Medicae as a Basic Skill if he lacks training in that Skill.”
+
+_Source: RT Living Errata v1.4, p. 4_
+
+<!-- /errata -->
+
 ## Mortis
 
 | Source | Page | Authority | Wt | Availability |
@@ -1024,6 +1049,16 @@ _Source: OW Hammer of the Emperor, p. 126_
 The predatory Nightwings of Dusk produce a potent narcotic dust that they use to subdue their victims, lulling them into a nightmarish stupor, while the haemovoric Nightwing quickly sucks them dry. This substance, harvested from captured or slain creatures and rendered down into a concentrated form, is a powerful and prohibited drug. Usually burned as incense or, for a more powerful effect, dissolved in amasec, the dream-racked stupor that night dust induces can last for days, and the term “dusk dream” has long since become local parlance on Malfi for an unexpected disappearance or bout of madness. A single dose imposes a –20 penalty on all Tests, while the imbiber experiences mild hallucinations and becomes disassociated from their emotions. After 2d10 minutes, the afflicted character slips into a deep feverish slumber filled with vivid and often violent dreams reflecting the darkest facets of their own mind. This state lasts for 1d10 hours and upon wakening the character must succeed on an Ordinary (+10) Willpower Test or gain 1d5 Insanity Points from the experience. Drinking the dust is far more potent and dangerous: the effects last 41d0 hours and the Willpower Test to avoid Insanity Points is Difficult (–10).
 
 _Source: DH1 The Inquisitor's Handbook, p. 130 (described under “Night Dust”)_
+
+<!-- errata -->
+
+### Errata and FAQ
+
+In the Hive Consumables, Drugs and Services table on page 131, the correct cost of Night Dust is 25 per dose.
+
+_Source: DH1 Errata v3.0, p. 14_
+
+<!-- /errata -->
 
 ## Nightmare Philtre
 
@@ -1081,6 +1116,16 @@ _Source: DH2 Core Rulebook, p. 174_
 
 - † Cost indicates 1 dose for drugs or 1 pack/bottle for rations/ (DH1 Core Rulebook, p. 149)
 - † Drug is Addictive (DH2 Core Rulebook, p. 174)
+
+<!-- errata -->
+
+### Errata and FAQ
+
+On Table 5-14: Drugs and Consumables on page 148, Obscura has a price of 285. The price should be 28.
+
+_Source: DH1 Errata v3.0, p. 9_
+
+<!-- /errata -->
 
 ## Pain Suppressant
 
@@ -1634,6 +1679,18 @@ _Source: DH2 Core Rulebook, p. 175_
 - † Cost indicates 1 dose for drugs or 1 pack/bottle for rations/ (DH1 Core Rulebook, p. 149)
 - † Drug is Addictive (DH2 Core Rulebook, p. 174)
 
+<!-- errata -->
+
+### Errata and FAQ
+
+**Question:** If a character uses Spook (page 174) and has the Adeptus Astra Telepathic background, can he adjust the resulting roll on Table 6–2: [Psychic Phenomena](../psychic-rules/psychic-phenomena.md) as per The Constant Threat background bonus?
+
+**Answer:** Yes. This is also the case when using the Favoured by the Warp talent (page 127).
+
+_Source: DH2 Errata and FAQ v1.2, p. 11_
+
+<!-- /errata -->
+
 ## Spur
 
 | Source | Page | Authority | Wt | Availability |
@@ -1699,6 +1756,16 @@ _Source: DH2 Core Rulebook, p. 175_
 The Styger is a beast of burden found on Fervious. Shortly after a Styger gives birth to a whelp, it produces a viscous fluid on which its young feeds. So thick is this vile substance that when a human consumes it, the milk coats the throat, windpipe and stomach for up to a day after being ingested. As well as being full of nutrients and proteins, the people of Fervious have found that the milk engenders resilience to poisons and toxins. The Styger milk is so effective at neutralizing toxins that all Fervious’s nobles, as a matter of course, drink it before eating. This has led to substantial trade for Styger dairy farmers who, before the discovery of the milk’s benefits, were nothing more than just peasants. Now the dairy farmers have grown rich and powerful in their own right, fighting amongst themselves in the hopes of gaining a monopoly. Anyone who drinks a dose of Styger milk gains a +20 Resistance to ingested poisons. The effects of Styger milk last for 1d5 hours, however, its long-term effects can be unpleasant, and aside from degrading the user’s sense of taste, every time it is used the drinker must take a Challenging (+0) Toughness Test or suffer 1 point of permanent Toughness Damage.
 
 _Source: DH1 The Inquisitor's Handbook, p. 106 (described under “Styger Milk, Fervious”)_
+
+<!-- errata -->
+
+### Errata and FAQ
+
+In the Feral and Feudal Consumables and Services table on page 106, the correct cost for Styger Milk is 75 and the correct cost for a Guide is 15 per standard week.
+
+_Source: DH1 Errata v3.0, p. 14_
+
+<!-- /errata -->
 
 ## Sweep
 
@@ -1775,6 +1842,16 @@ _Source: RT Hostile Acquisitions, p. 68_
 Easy to use by untrained personnel, toxin wands work to detect poisons and recommend counter-agents and immunisers. A character can use a toxin wand to determine whether or not someone has been poisoned or not by succeeding at a Challenging (+0) Perception Test or a Routine (+20) [Medicae](../skills/medicae-skill.md) Test. Success by two or more degrees also grants enough information to identify an antidote (if one exists).
 
 _Source: DH1 The Inquisitor's Handbook, p. 185_
+
+<!-- errata -->
+
+### Errata and FAQ
+
+The description of the Toxin Wand on page 184 should have the line which ends “…by making a Perception Test.” changed to: “…by making a Challenging (+0) Perception Test or a Routine (+20) [Medicae](../skills/medicae-skill.md) Test.”
+
+_Source: DH1 Errata v3.0, p. 15_
+
+<!-- /errata -->
 
 ## Tranq
 

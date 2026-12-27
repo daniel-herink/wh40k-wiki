@@ -8,9 +8,12 @@ lines: [rt]
 tags: [creature, cyber-and-psyber-animals, line-rt]
 sources:
   - "rt/rt-corerulebook p376"
+  - "rt/rt-errata-v-1-4-hq p8"
 ---
 
 # Grapplehawk
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 **Group:** [Cyber- and psyber-animals](../creature-categories/cyber-and-psyber-animals.md)
 
@@ -45,3 +48,13 @@ _Source: RT Core Rulebook, p. 376_
 One of the more unusual servitor types, the grapplehawk is a large cyber-converted avian creature used to hunt and capture or kill human and animal prey. They are armoured, fitted with enhanced sensory equipment and grav-assisted flight systems. The Thulian Magos are known to favour this kind of construct both as scouts in the field and aggressive sample “gatherers,” and also have been known to sell examples to various Rogue Traders and Outlander nobles in return for their cooperation and support.
 
 _Source: RT Core Rulebook, p. 376_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+Grapplehawk (Falax-Pattern (page 375): This creature’s Traits list the “Armour Plating” Trait. This Trait should be removed.
+
+_Source: RT Living Errata v1.4, p. 8_
+
+<!-- /errata -->

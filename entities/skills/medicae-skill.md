@@ -24,9 +24,12 @@ sources:
   - "dh1/dh1-the-inquisitor-s-handbook p107"
   - "rt/rt-errata-v-1-4-hq p3"
   - "dw/dw-living-errata-v1-1 p2"
+  - "dw/dw-living-errata-v1-1 p9"
 ---
 
 # Medicae
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 **Covers these skills of earlier game lines:** [Chem-Use](chem-use-skill.md)
 
@@ -358,3 +361,15 @@ The Medicae skill can be used to cover a character’s understanding of drugs, p
 | –30 | Healing a critical wound while under fire in the midst of a combat or in a failing voidship. These are some of the special uses of the Medicae skill: |
 
 _Source: DH2 Core Rulebook, p. 109–110_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+**Question:** How does Medicae skill’s First Aid option work when multiple injuries are received and some are treated successfully and others are treated unsuccessfully?
+
+**Answer:** First Aid is applied to all Damage that the character has taken and that has not been treated yet. A single application of First Aid treats all Damage taken, even if it came from multiple sources. If the First Aid was unsuccessful, or if it did not restore all Damage, the player should note the remaining Damage as being ‘Treated’ – thereafter it can only be treated with Extended Care Medicae Option or natural healing. For example: A Battle-Brother has 20 Wounds and is completely uninjured. He suffers 10 Damage leaving him with 10 Wounds. First Aid is applied and heals 8 Damage, the Space Marine now has 18 Wounds, and 2 points of Treated Damage. The Space Marine suffers another 10 Damage leaving him with 8 Wounds, 10 points of Untreated Damage, and 2 points of Treated Damage. First Aid is applied and heals 12 Damage, which would normally put the Space Marine right back up to 20 Wounds; however, because 2 points of Damage have already been treated, the Space Marine only heals 10 points of Damage (that were Untreated) and now has 18 Wounds. The Battle-Brother still has 2 points of Treated Damage that have not been healed and would need to rely on Extended Care or natural healing to recover these 2 points of Damage.
+
+_Source: DW Living Errata v1.1, p. 9_
+
+<!-- /errata -->

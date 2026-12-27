@@ -10,9 +10,12 @@ sources:
   - "dw/dw-corerulebook p195"
   - "ow/ow-core-rulebook p236"
   - "dh2/dh2-core-rulebook p210"
+  - "dh2/dh2-dark-heresy-2nd-ed-faq-v12 p12"
 ---
 
 # Gate of Infinity
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 Discipline: [Codex Powers](../psychic-disciplines/codex-powers.md), [Telekinesis](../psychic-disciplines/telekinesis.md)
 
@@ -51,3 +54,15 @@ Though it offers no physical attack, this power is nonetheless one of the most d
 The psyker chooses a point anywhere within 5 metres times his psy rating, and opens a gate to the Immaterium at that point. He then chooses a point within range of the power, and opens an exit to the gate at that location. The psyker must be aware of the location in which he is opening the exit to the gate, either having visited it before, seen it from afar, or simply studied it on a map. The gate lasts for a number of rounds equal to the psyker’s psy rating, and has a radius in metres equal to the psyker’s psy rating as well. For the duration of the power, the two sides of the gate are linked, and any person or objects may pass between them freely provided they can fit through the gate. This power is incredibly taxing and requires at least 12 hours of recovery before it may be used again.
 
 _Source: DH2 Core Rulebook, p. 210_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+**Question:** Does the Gate of Infinity power (page 209) require a [Focus Power test](../psychic-rules/using-psychic-powers.md) for each of the three steps in manifestation?
+
+**Answer:** Yes, one per round.
+
+_Source: DH2 Errata and FAQ v1.2, p. 12_
+
+<!-- /errata -->

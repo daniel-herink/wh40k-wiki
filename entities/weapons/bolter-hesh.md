@@ -8,10 +8,14 @@ lines: [dw]
 tags: [weapon, line-dw]
 sources:
   - "dw/dw-ritesofbattle p142"
+  - "dw/dw-living-errata-v1-1 p8"
+  - "dw/dw-living-errata-v1-1 p13"
 class: ["Basic"]
 ---
 
 # Bolter (Hesh)
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 ## Stats by game line
 
@@ -28,3 +32,23 @@ _Source: DW Rites of Battle, p. 135 (described under “Hesh-pattern Bolter”)_
 ## Category notes
 
 **Bolt Weapons** (DW Rites of Battle, p. 135): Bolt weapons fire a mass-reactive, self-propelled shell that penetrates a target before exploding, destroying the opposition with lethal (and often messy) results.
+
+<!-- errata -->
+
+## Errata and FAQ
+
+Hesh-Pattern Bolter (page 134): Change “best Craftsmanship” to “Master Craftmanship”.
+
+_Source: DW Living Errata v1.1, p. 8_
+
+**Optional profile with fewer dice** (the GM decides whether to use this set):
+
+| Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| Bolter (Hesh) | Basic | 50m | S/3/– | 1d10+9 X | 4 | 28 | Full | [Tearing](../qualities/tearing-quality.md), [Accurate](../qualities/accurate-quality.md), [Reliable](../qualities/reliable-quality.md) | 15 | Special†† | Special†† |
+
+†† These weapons cannot be requisitioned and are unique to the Ultramarines in service to Deathwatch. Other Deathwatch Space Marines may only come into possession of one of these weapons through role-playing.
+
+_Source: DW Living Errata v1.1, p. 13_
+
+<!-- /errata -->

@@ -11,9 +11,12 @@ sources:
   - "bc/bc-core-rulebook p149"
   - "ow/ow-core-rulebook p170"
   - "dh2/dh2-core-rulebook p146"
+  - "dh2/dh2-dark-heresy-2nd-ed-faq-v12 p11"
 ---
 
 # Concussive
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 Quality of: weapons.
 
@@ -45,3 +48,15 @@ Same text in: OW Core Rulebook, p. 170.
 Concussive weapons strike with a powerful impact strong enough to temporarily knock a foe senseless. When a target is struck by a Concussive weapon, he must take a Toughness test with a penalty equal to 10 times the number in parentheses (X). For example, a weapon with Concussive (2) would impose a –20 on this Toughness test and Concussive (0) would cause a test with no penalty. If he fails, the target is Stunned for 1 round per degree of failure. If the attack also inflicted an amount of damage greater than the target’s Strength bonus, the target is knocked Prone.
 
 _Source: DH2 Core Rulebook, p. 146_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+**Question:** If a weapon has the Concussive quality (page 145) and the user’s attack gains the Concussive quality, do the values from the quality add together?
+
+**Answer:** Yes. For example, if a character had the Hammer Blow talent (giving his attacks the Concussive [2] quality, and he uses this with a Warhammer (which has the Concussive [1] quality), then his attack would resolve with the Concussive (3) quality. Unless stated otherwise, this carries over to other stacking weapon qualities as well.
+
+_Source: DH2 Errata and FAQ v1.2, p. 11_
+
+<!-- /errata -->

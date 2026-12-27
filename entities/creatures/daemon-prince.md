@@ -12,9 +12,12 @@ sources:
   - "ow/ow-enemies-of-the-imperium p119"
   - "ow/ow-enemies-of-the-imperium p120"
   - "dh2/dh2-enemies-beyond p129"
+  - "dw/dw-living-errata-v1-1 p6"
 ---
 
 # Daemon Prince
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 **Group:** [Daemons, unaligned](../creature-categories/daemons-unaligned.md)
 
@@ -207,3 +210,13 @@ Despite their diversity of origins, Daemon Princes share some common traits—ma
 **† Heightening Threat:** Add 5 to this daemonic NPC's Threat for each Daemonic gift after the third.
 
 _Source: DH2 Enemies Beyond, p. 129_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+Daemon Prince (page 362): Change the Trait Daemonic to Daemonic (TB 8) as per Trait description (see page 130). Add the following sentence at the end of Aura of Despair and Death section: “Cohesion Damage caused by Aura of Despair and Death does not replace the Willpower Test caused by the Daemon Prince’s Fear rating, but is in addition to it.”
+
+_Source: DW Living Errata v1.1, p. 6_
+
+<!-- /errata -->

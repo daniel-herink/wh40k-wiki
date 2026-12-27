@@ -17,9 +17,13 @@ sources:
   - "ow/ow-core-rulebook p310"
   - "dh2/dh2-core-rulebook p292"
   - "dh2/dh2-core-rulebook p293"
+  - "dh1/dh1-darkheresy-errata-v3-0 p2"
+  - "rt/rt-errata-v-1-4-hq p8"
 ---
 
 # Mutations
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 Changes of the body, by pollution or by the Warp. How a character comes to a mutation differs between the game lines; Black Crusade uses the Gifts of the Gods instead.
 
@@ -172,3 +176,21 @@ _Printed as Table 8–16._
 | 100 | **The Warp Made Manifest:** This character becomes a Daemon-like creature, capable of reshaping reality itself at his whim. He gains the [Daemonic](../traits/daemonic.md) (CB), [Fear](../traits/fear.md) (2), [From Beyond](../traits/from-beyond.md), and [Warp Instability](../traits/warp-instability.md) traits. He can also use his Willpower characteristic in place of any other characteristic for any test he is called upon to take. |
 
 _Source: DH2 Core Rulebook, p. 292–293_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+Table 12-4: Major Mutations on page 335 should have the following corrections:
+
+- The description for rolls 51-61, Clawed/Fanged, should include the [Primitive](../qualities/primitive-quality.md) special quality after the listed damage.
+- The description for rolls 95-96, Winged, should include a speed of 1d10+5.
+- The description for roll 00, Hellspawn, should say “…Frightening and Daemonic traits…” instead of “…Frightening and Daemonic Aura traits…”
+
+_Source: DH1 Errata v3.0, p. 2_
+
+Wyrdling Mutation (Page 369): In Table 14-3: Mutations the Wyrdling Mutation found at roll 51-55 should have the following appended to the end of its text: “The mutant still needs to meet the minimum requisites for their chosen Psychic Techniques and both Techniques must be from the same Discipline. They do not gain the Basic Technique of the Discipline.” Battle Servitor (Charron-Pattern) (page 374–375): This creature’s Traits list the “Armour Plated” Trait. This Trait should be removed, and the value of its Machine Trait should be 6 instead of 4.
+
+_Source: RT Living Errata v1.4, p. 8_
+
+<!-- /errata -->

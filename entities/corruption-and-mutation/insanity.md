@@ -27,9 +27,13 @@ sources:
   - "dh2/dh2-core-rulebook p288"
   - "dh2/dh2-core-rulebook p289"
   - "dh2/dh2-core-rulebook p290"
+  - "dh1/dh1-darkheresy-errata-v3-0 p11"
+  - "rt/rt-errata-v-1-4-hq p8"
 ---
 
 # Insanity
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 How characters gain Insanity Points, and the traumas and disorders that follow.
 
@@ -645,3 +649,17 @@ The more insane a character becomes, the less horrific things seem. After all, w
 With the GMs permission, a character may use xp to remove Insanity points. It costs 100 xp to remove a single Insanity point. A character cannot ever go down a degree of Madness, and so can never lose one of his disorders through this method. The removal of Insanity points should be properly represented as time and effort spent by the character in game (long-term palliative care, prayer, fasting, penance, recuperation in quiet and pleasant surroundings, etc.).
 
 _Source: DH2 Core Rulebook, p. 287–290_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+The Gaining Mental Disorders section on page 234 states that “A new disorder…is automatically gained each time the character has enough Insanity Points to increase his degree of madness by one stage…” It should say instead: “A new disorder… is automatically gained when the character reaches the Disturbed degree of madness, and each time the character has enough Insanity Points to increase his degree of madness by one more stage…”
+
+_Source: DH1 Errata v3.0, p. 11_
+
+Gaining Mental Disorders (page 296): In the Example, Rylar Mane actually has a bonus of +10 to his Trauma Test, not a penalty.
+
+_Source: RT Living Errata v1.4, p. 8_
+
+<!-- /errata -->

@@ -18,9 +18,12 @@ sources:
   - "bc/bc-core-rulebook p224"
   - "ow/ow-core-rulebook p238"
   - "dh2/dh2-core-rulebook p213"
+  - "dh1/dh1-darkheresy-errata-v3-0 p10"
 ---
 
 # Telepathy
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 51 powers in 6 game lines. A number is the xp cost. DH1 has no cost per power, so its column gives the Threshold (T).
 
@@ -217,3 +220,13 @@ _Source: OW Core Rulebook, p. 238_
 Perhaps due to Astropaths being amongst the more common types of psyker, many individuals equate all psychic ability with telepathy. In fact, only certain psykers possess the talent to enter the minds of others, and even fewer the strength of will to maintain their own sanity in the face of constant exposure to others’ thoughts. These powers may not inspire awe in the same way as other, less subtle, disciplines, but a skilled telepath can end a battle before a single shot is fired.
 
 _Source: DH2 Core Rulebook, p. 213_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+The Closer Than Flesh box on page 179 ends with “… resulting in the loss of a further d10 Insanity or Corruption points.” This should be changed to “…resulting in the Psyker suffering a further d10 Insanity or Corruption points.”
+
+_Source: DH1 Errata v3.0, p. 10_
+
+<!-- /errata -->

@@ -13,6 +13,7 @@ sources:
   - "dh2/dh2-enemies-beyond"
   - "dh2/dh2-enemies-within"
   - "rt/rt-hostileacquisitions"
+  - "dh2/dh2-dark-heresy-2nd-ed-faq-v12 p6"
 ---
 
 # Armour Upgrades
@@ -79,6 +80,16 @@ _Source: BC Core Rulebook, p. 178_
 Some devoted Imperial servants wrap their armour in heavy links, the added weight acting as a reminder of the burdens Mankind must shoulder on the path to righteousness. The chains also act as a secondary defensive measure, breaking weapons that strike them. Effect: When an enemy uses a melee weapon to strike a character wearing this armour, if the 1s digit of his attack roll is a 1, the weapon is destroyed unless it has the [Power Field](../qualities/power-field-quality.md) or [Warp Weapon](../qualities/warp-weapon-quality.md) quality, or is otherwise immune to being destroyed (such as being granted by the Natural Weapons trait). This upgrade imposes a –5 penalty on the upgraded armour’s Maximum Agility rating due to its bulk. Used With: Any armour.
 
 _Source: DH2 Enemies Within, p. 50_
+
+<!-- errata -->
+
+### Errata and FAQ
+
+Adamantium Chainguard (page 49): Replace the third sentence with the following: “When an enemy successfully inflicts one or more hits with a melee weapon against a character wearing this armour, if the 1s digit of the attack roll is a 1, the weapon is destroyed unless it has the [Power Field](../qualities/power-field-quality.md) or [Warp Weapon](../qualities/warp-weapon-quality.md) quality, or is otherwise immune to being destroyed (such as being granted by the Natural Weapons trait).”
+
+_Source: DH2 Errata and FAQ v1.2, p. 6_
+
+<!-- /errata -->
 
 ## Advanced Materials
 

@@ -13,9 +13,12 @@ sources:
   - "bc/bc-core-rulebook p140"
   - "ow/ow-core-rulebook p155"
   - "dh2/dh2-core-rulebook p135"
+  - "dh2/dh2-dark-heresy-2nd-ed-faq-v12 p3"
 ---
 
 # Blind
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 ## Sources
 
@@ -43,3 +46,13 @@ Blind creatures automatically fail all tests based on vision and automatically f
 _Source: BC Core Rulebook, p. 140_
 
 Same text in: OW Core Rulebook, p. 155; DH2 Core Rulebook, p. 135.
+
+<!-- errata -->
+
+## Errata and FAQ
+
+Blind (page 134): Remove the last sentence.
+
+_Source: DH2 Errata and FAQ v1.2, p. 3_
+
+<!-- /errata -->

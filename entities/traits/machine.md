@@ -13,9 +13,12 @@ sources:
   - "bc/bc-core-rulebook p142"
   - "ow/ow-core-rulebook p157"
   - "dh2/dh2-core-rulebook p137"
+  - "dh2/dh2-dark-heresy-2nd-ed-faq-v12 p3"
 ---
 
 # Machine
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 ## Sources
 
@@ -49,3 +52,13 @@ Same text in: OW Core Rulebook, p. 157.
 A creature with this trait is fashioned from inorganic materials and is generally more rigorous then fleshy beings. Machines do not breathe, are immune to vacuum, extremes of cold, and mind-influencing psychic effects. Machines have a certain number of Armour points (indicated by the number in parentheses). This armour stacks with worn armour, but not with the Natural Armour trait, and can damage from Fire (see page 243).
 
 _Source: DH2 Core Rulebook, p. 137_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+Machine Trait (page 136): Replace the last sentence with “This armour stacks with worn armour, but not with the Natural Armour trait, and provides resistance against damage from Fire (see page 243).”
+
+_Source: DH2 Errata and FAQ v1.2, p. 3_
+
+<!-- /errata -->

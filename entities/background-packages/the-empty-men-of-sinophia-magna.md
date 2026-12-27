@@ -8,9 +8,12 @@ lines: [dh1]
 tags: [background-package, line-dh1]
 sources:
   - "dh1/dh1-the-inquisitor-s-handbook p29"
+  - "dh1/dh1-darkheresy-errata-v3-0 p13"
 ---
 
 # The Empty Men of Sinophia Magna
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 Dark Heresy [background package](background-packages.md), chosen at character creation and paid for with starting experience.
 
@@ -32,3 +35,13 @@ A little over three years ago, reports reached Ordos Calixis of a series of grue
 Many of the loyal arbitrators that fought during the affair where taken into the Inquisition in the days and months that followed. The survivors themselves have been marked by the horrors that they saw. These qualities may be particularly valued by Ordo Xenos Inquisitors of Monodominant leanings, as soldiers in the war to keep mankind from the corruption of the alien and the evil within.
 
 _Source: DH1 The Inquisitor's Handbook, p. 29_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+The Empty Men of Sinophia Magna background package on page 28 should not list a home world requirement.
+
+_Source: DH1 Errata v3.0, p. 13_
+
+<!-- /errata -->

@@ -11,9 +11,13 @@ sources:
   - "dw/dw-corerulebook p223"
   - "dw/dw-corerulebook p225"
   - "dw/dw-firstfounding p45"
+  - "dw/dw-living-errata-v1-1 p4"
+  - "dw/dw-living-errata-v1-1 p5"
 ---
 
 # Blood Angels Solo and Squad Mode Abilities (DW)
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 Special to Battle-Brothers of the Blood Angels. The abilities open to every Chapter are on [Codex](codex-solo-and-squad-mode-abilities-dw.md).
 
@@ -82,3 +86,17 @@ Sanguinius shared the Emperor’s vision for the future of Mankind, and even kno
 **Improvements:** If the Battle-Brother is Rank 4 or above, enemies attempting to charge a member of the Kill-Team must pass a Challenging (+0) Willpower Test or be forced to select the Battle-Brother as their target.
 
 _Source: DW First Founding, p. 45_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+Blood Frenzy (page 217): Blood Frenzy is a Free Action that can be activated at the start of a turn.
+
+_Source: DW Living Errata v1.1, p. 4_
+
+Fury of Sanguinius (page 222): This ability only lasts for the duration of the Battle-Brother’s turn instead of the full combat.
+
+_Source: DW Living Errata v1.1, p. 5_
+
+<!-- /errata -->

@@ -17,10 +17,14 @@ sources:
   - "dh2/dh2-core-rulebook p153"
   - "dh1/dh1-las-weapons3 p4"
   - "dh1/dh1-humanity-s-shield-5-6-17 p59"
+  - "ow/ow-only-war-living-errata-v1-0-hqfin p2"
+  - "dw/dw-living-errata-v1-1 p11"
 aliases: ["Accatran-pattern MkIV Lasgun", "Lucius-pattern Lasgun", "M36 Lasgun", "Mark III", "Mars-pattern Mark III Short Lasgun", "Roth Pattern", "Roth-pattern Lightning Lasgun", "Triplex Pattern Lasgun"]
 ---
 
 # Lasgun
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 ## Description
 
@@ -147,3 +151,21 @@ A highly refined variant of the standard lasgun, the triplex offers alternative 
 _Source: OW Core Rulebook, p. 177 (described under “Triplex Pattern”)_
 
 Same text in: DH1 Humanity's Shield (5-6-17) p. 59 (fan).
+
+<!-- errata -->
+
+## Errata and FAQ
+
+Triplex Pattern Lasgun (page 176): The final sentence of this paragraph begins “When fired in burst mode...” This should instead read: “When fired in incineration mode...”
+
+_Source: OW Living Errata v1.0, p. 2_
+
+**Optional profile with fewer dice** (the GM decides whether to use this set):
+
+| Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| Lasgun | Basic | 100m | S/3/– | 1d10+3 E | 0 | 60 | Full | [Reliable](../qualities/reliable-quality.md) | 4 | N/A | – |
+
+_Source: DW Living Errata v1.1, p. 11_
+
+<!-- /errata -->

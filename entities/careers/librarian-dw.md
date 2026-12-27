@@ -10,9 +10,12 @@ sources:
   - "dw/dw-corerulebook p81"
   - "dw/dw-corerulebook p82"
   - "dw/dw-corerulebook p83"
+  - "dw/dw-living-errata-v1-1 p2"
 ---
 
 # Librarian (DW)
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 ## Description
 
@@ -203,3 +206,13 @@ _Source: DW Core Rulebook, p. 82–83_
 These name this career in their requirements; ranks open to any career are not listed.
 
 - [Deathwatch Epistolary](../alternate-ranks/deathwatch-epistolary-dw.md)
+
+<!-- errata -->
+
+## Errata and FAQ
+
+Librarian Advances (pages 81-83): Replace the Warp Conduit Talent Advance at Rank 3 with the Strong Minded Talent Advance for a cost of 800 xp. Replace the Strong Minded Talent Advance at Rank 4 with Warp Conduit Talent Advance for a cost of 1000 xp.
+
+_Source: DW Living Errata v1.1, p. 2_
+
+<!-- /errata -->

@@ -10,9 +10,12 @@ sources:
   - "dh1/dh1-creatures-anathema p79"
   - "dh1/dh1-creatures-anathema p80"
   - "dh2/dh2-core-rulebook p415"
+  - "dh2/dh2-dark-heresy-2nd-ed-faq-v12 p5"
 ---
 
 # Dire Avenger
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 **Group:** [Eldar](../creature-categories/eldar.md)
 
@@ -118,3 +121,17 @@ Clad in stronger armour and armed with specialised shuriken catapults, Dire Aven
 As the most numerous and tactically flexible of Craftworld Miandrothe’s Aspect Warriors, they are commonly used when Farseer Miandr’thiel’s visions drive the Eldar to act against their foes. With lightning precision, the Dire Avengers leave behind nothing but death, ensuring none within Askellon learn of the craftworld’s presence.
 
 _Source: DH2 Core Rulebook, p. 415_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+Dire Avenger (page 414): Replace the Avenger shuriken catapult weapon profile with the following:
+
+| Weapon | Class | Rng | RoF | Dmg | Pen | Clip | Rld | Wt | Avl | Special |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Avenger Shuriken Catapult | Basic | 120m | S/3/10 | 1d10+4 (R) | 3 | 120 | 1 Full | 3 Kg | NU | [Razor Sharp](../qualities/razor-sharp-quality.md), [Reliable](../qualities/reliable-quality.md) |
+
+_Source: DH2 Errata and FAQ v1.2, p. 5_
+
+<!-- /errata -->

@@ -10,9 +10,12 @@ sources:
   - "dw/dw-ritesofbattle p50"
   - "dw/dw-firstfounding p56"
   - "dw/dw-firstfounding p57"
+  - "dw/dw-living-errata-v1-1 p7"
 ---
 
 # Imperial Fists Solo and Squad Mode Abilities (DW)
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 Special to Battle-Brothers of the Imperial Fists. The abilities open to every Chapter are on [Codex](codex-solo-and-squad-mode-abilities-dw.md).
 
@@ -81,3 +84,13 @@ In holding the line against seemingly impossible odds, the character assumes the
 **Improvements:** This ability cannot be improved.
 
 _Source: DW First Founding, p. 57_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+Siege Master (page 49): Add the following to the end of Effects: “(stationary means the Battle-Brother cannot move or use Dodge.)”
+
+_Source: DW Living Errata v1.1, p. 7_
+
+<!-- /errata -->

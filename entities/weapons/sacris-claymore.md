@@ -8,10 +8,13 @@ lines: [dw]
 tags: [weapon, line-dw]
 sources:
   - "dw/dw-corerulebook p155"
+  - "dw/dw-living-errata-v1-1 p11"
 class: ["Melee"]
 ---
 
 # Sacris Claymore
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 ## Stats by game line
 
@@ -33,3 +36,19 @@ _Source: DW Core Rulebook, p. 171 (described under “Sacris Claymore (Storm War
 
 - ††† For additional weapons beyond standard issue (DW Core Rulebook, p. 155)
 - †††† See Page 170 for description (DW Core Rulebook, p. 155)
+
+<!-- errata -->
+
+## Errata and FAQ
+
+**Optional profile with fewer dice** (the GM decides whether to use this set):
+
+| Name | Class | Dam | Pen | Special | Wt | Req | Renown |
+|---|---|---|---|---|---|---|---|
+| Sacris Claymore | Melee | 2d10+2 R | 2 | [Unbalanced](../qualities/unbalanced-quality.md) | 10 | 3††† | – |
+
+††† For additional weapons beyond standard issue
+
+_Source: DW Living Errata v1.1, p. 11_
+
+<!-- /errata -->

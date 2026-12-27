@@ -11,9 +11,12 @@ sources:
   - "rt/rt-intothestorm p68"
   - "rt/rt-intothestorm p69"
   - "rt/rt-intothestorm p70"
+  - "rt/rt-errata-v-1-4-hq p8"
 ---
 
 # Ork Freebooter (RT)
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 ## Description
 
@@ -277,3 +280,17 @@ These name this career in their requirements; ranks open to any career are not l
 - [Stormboy](../alternate-ranks/stormboy-rt.md) (fan)
 - [Tankbusta](../alternate-ranks/tankbusta-rt.md) (fan)
 - [Warboss](../alternate-ranks/warboss-rt.md) (fan)
+
+<!-- errata -->
+
+## Errata and FAQ
+
+Ork Origins: Mekboy and Painboy (page 52): These Origins grant +5 Intelligence in addition to their other benefits.
+
+Ork Freebooter Characteristics (page 52): Table 2–2: Ork Characteristics has several incorrect values. The following values are correct: Weapon Skill: 35 Ballistic Skill: 15 Strength: 35
+
+Ork Freebooter Advances (pages 67–69): The Ork Freebooter has the Dual Strike Talent listed at both Rank 4 and Rank 7. This Talent should only be available at Rank 4, for the listed 500 xp.
+
+_Source: RT Living Errata v1.4, p. 8_
+
+<!-- /errata -->

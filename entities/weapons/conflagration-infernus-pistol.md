@@ -8,10 +8,13 @@ lines: [dw]
 tags: [weapon, line-dw]
 sources:
   - "dw/dw-ritesofbattle p142"
+  - "dw/dw-living-errata-v1-1 p13"
 class: ["Pistol"]
 ---
 
 # Conflagration Infernus Pistol
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 ## Stats by game line
 
@@ -28,3 +31,17 @@ _Source: DW Rites of Battle, p. 136_
 ## Category notes
 
 **Melta Weapons** (DW Rites of Battle, p. 136): Melta weapons fire a beam of ravening heat, formed of gases ignited into a sub-molecular state. This beam can cut through the thickest armour plate, making them useful anti-vehicle weapons.
+
+<!-- errata -->
+
+## Errata and FAQ
+
+**Optional profile with fewer dice** (the GM decides whether to use this set):
+
+| Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| Conflagration Infernus Pistol | Pistol | 10m | S/–/– | 2d10+14 E | 14 | 2 | Full | – | 5 | 35 | Distinguished |
+
+_Source: DW Living Errata v1.1, p. 13_
+
+<!-- /errata -->

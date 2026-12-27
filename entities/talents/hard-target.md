@@ -13,9 +13,12 @@ sources:
   - "bc/bc-core-rulebook p126"
   - "ow/ow-core-rulebook p146"
   - "dh2/dh2-core-rulebook p129"
+  - "dh2/dh2-dark-heresy-2nd-ed-faq-v12 p9"
 ---
 
 # Hard Target
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 ## Requirements by game line
 
@@ -53,3 +56,15 @@ _Source: BC Core Rulebook, p. 126_
 Light on his feet, the Acolyte dodges and weaves as he moves, skills learned from long years in the line of fire. When he performs a Charge or Run action, opponents suffer a –20 penalty to Ballistic Skill tests made to hit him with ranged attacks. This penalty continues until the start of his next turn.
 
 _Source: DH2 Core Rulebook, p. 129_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+**Question:** If a character with the Hard Target talent (page 128) makes a Run action, do the penalties for attempting to hit him with a ranged attack stack?
+
+**Answer:** Yes. Anyone attempting to hit him with a ranged attack would suffer a –40 penalty on the Ballistic Skill test. The +20 bonus to Weapon Skill tests to hit the Running character still applies as well.
+
+_Source: DH2 Errata and FAQ v1.2, p. 9_
+
+<!-- /errata -->

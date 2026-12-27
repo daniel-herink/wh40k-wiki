@@ -22,9 +22,12 @@ sources:
   - "rt/rt-intothestorm p64"
   - "rt/rt-taucharacterguide p9"
   - "rt/rt-eldar-character-guide p41"
+  - "dh2/dh2-dark-heresy-2nd-ed-faq-v12 p2"
 ---
 
 # Common Lore
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 ## At a glance
 
@@ -274,3 +277,13 @@ The GM can call on a player to use a Common Lore skill when:
 | –30 | Remembering information learned about a specific individual relatively unknown to most people. |
 
 _Source: DH2 Core Rulebook, p. 103–104_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+Table 2–5: Skill Aptitudes (Page 81): Replace the Aptitude 2 for the Common Lore skill with General.
+
+_Source: DH2 Errata and FAQ v1.2, p. 2_
+
+<!-- /errata -->

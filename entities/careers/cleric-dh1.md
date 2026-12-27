@@ -14,9 +14,13 @@ sources:
   - "dh1/dh1-core-rulebook p66"
   - "dh1/dh1-core-rulebook p67"
   - "dh1/dh1-core-rulebook p68"
+  - "dh1/dh1-darkheresy-errata-v3-0 p3"
+  - "dh1/dh1-darkheresy-errata-v3-0 p5"
 ---
 
 # Cleric (DH1)
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 ## Description
 
@@ -426,3 +430,25 @@ These name this career in their requirements; packages open to any career are in
 - [Redemptionist Firebrand](../background-packages/redemptionist-firebrand.md)
 - [The Great Chantries of Tarsus](../background-packages/the-great-chantries-of-tarsus.md)
 - [Underhive Merchant](../background-packages/underhive-merchant.md)
+
+<!-- errata -->
+
+## Errata and FAQ
+
+CLERIC (Page 25) Starting Skills: Speak Language (Low Gothic) (Int) Common Lore (Imperial Creed) (Int) Literacy (Int) Performer (Singer) (Fel) or Trade (Copyist) (Int) Trade (Cook) (Int) or Trade (Valet) (Fel) Starting Talents: Melee Weapon Training (Primitive) Pistol Training (SP) Basic Weapon Training (Primitive) or Thrown Weapon Training (Primitive)
+
+_Source: DH1 Errata v3.0, p. 3_
+
+CLERIC ADVANCES Novice Advances on page 63 should include the [Common Lore](../skills/common-lore-skill.md) (Imperial Creed) skill at a cost of 100 xp, the [Literacy](../skills/literacy-skill.md) skill at a cost of 100 xp, the [Trade](../skills/trade-skill.md) (Valet) skill at a cost of 100 xp, and the Melee Weapon Training (Primitive) talent at a cost of 100 xp.
+
+Priest Advances on page 64 should include the [Secret Tongue](../skills/secret-tongue-skill.md) (Acolyte) skill at a cost of 100 xp.
+
+Preacher Advances on page 64 should include the [Performer](../skills/performer-skill.md) (Storyteller) skill at a cost of 100 xp, and the [Secret Tongue](../skills/secret-tongue-skill.md) (Acolyte) +10 skill at a cost of 100 xp.
+
+Bishop Advances on page 66 should include the Good Reputation (Ecclesiarchy) talent at a cost of 100 xp, and the Peer (Inquisition) talent at a cost of 200 xp.
+
+Zealot Advances on pages 66-67 should include the Good Reputation (Ecclesiarchy) talent at a cost of 200 xp, and the Peer (Inquisition) talent at a cost of 100 xp.
+
+_Source: DH1 Errata v3.0, p. 5_
+
+<!-- /errata -->

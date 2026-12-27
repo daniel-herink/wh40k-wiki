@@ -10,9 +10,12 @@ sources:
   - "bc/bc-core-rulebook p134"
   - "ow/ow-core-rulebook p154"
   - "dh2/dh2-core-rulebook p134"
+  - "dh2/dh2-dark-heresy-2nd-ed-faq-v12 p10"
 ---
 
 # Warp Lock
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 ## Requirements by game line
 
@@ -39,3 +42,15 @@ _Source: OW Core Rulebook, p. 154_
 The Acolyte has learned to swiftly cut himself off from the Warp to protect himself from harm. Once per game session, he may ignore the [Psychic Phenomena](../psychic-rules/psychic-phenomena.md) he has rolled (including the [Perils of the Warp](../psychic-rules/psychic-phenomena.md) result on Table 6–2: Psychic Phenomena, see page 196), completely negating its effects. Such rapid dislocation from the Warp, though, is stressful and traumatic to his mind. He suffers 1d5 Energy damage to the Head location (not reduced by Armour or Toughness) as a result, and cannot make any Focus Power tests or sustain other psychic powers until the beginning of his next turn.
 
 _Source: DH2 Core Rulebook, p. 134_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+**Question:** When a character uses the Warp Lock talent (page 133), does this negate the effects of the psychic power as well as allowing the user to ignore the result from rolling on Table 6–2: [Psychic Phenomena](../psychic-rules/psychic-phenomena.md)?
+
+**Answer:** No. As a side note, though, this talent can also be used whenever the character would have to roll on this table, such as a result from outside effects or powers.
+
+_Source: DH2 Errata and FAQ v1.2, p. 10_
+
+<!-- /errata -->

@@ -9,9 +9,12 @@ tags: [creature, beasts-and-monsters, line-dh1, line-rt]
 sources:
   - "dh1/dh1-core-rulebook p350"
   - "rt/rt-the-navis-primer p110"
+  - "dh1/dh1-darkheresy-errata-v3-0 p3"
 ---
 
 # Flying Creature
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 **Group:** [Beasts and monsters](../creature-categories/beasts-and-monsters.md)
 
@@ -89,3 +92,13 @@ _Source: RT The Navis Primer, p. 110_
 This template could be used to represent cherubim and psybereagles, but also as a base for more exotic things such as Ogryn servo-skulls, Vaporian glass hawks, or some flying xenos creature that may look like nothing previously imagined.
 
 _Source: RT The Navis Primer, p. 110_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+Flying Creature and Walking Creature on page 349 should not include the word “Special” in their damage descriptions, and both should have the Natural Weapon trait.
+
+_Source: DH1 Errata v3.0, p. 3_
+
+<!-- /errata -->

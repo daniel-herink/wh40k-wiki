@@ -8,9 +8,12 @@ lines: [dh2]
 tags: [creature, beasts-and-monsters, line-dh2]
 sources:
   - "dh2/dh2-core-rulebook p403"
+  - "dh2/dh2-dark-heresy-2nd-ed-faq-v12 p4"
 ---
 
 # Smelt-Rat King
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 **Group:** [Beasts and monsters](../creature-categories/beasts-and-monsters.md)
 
@@ -56,3 +59,13 @@ _Source: DH2 Core Rulebook, p. 403_
 Unsubstantiated rumours persist of so-called smelt-rat kings, composite creatures formed of numerous smelt-rats fused together in hideous and unnatural ways. Such tales speak of dozens or even hundreds of individual creatures conjoined by artificial components, with tails, wires, and cables tangled together and cemented with rust and filth. Some sources claim that smelt-rat kings display a kind of gestalt intelligence, the entwined creatures moving with single-minded purpose in the presence of bionic prey.
 
 _Source: DH2 Core Rulebook, p. 403_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+NPC Smelt Rat and Smelt Rat King (page 402): Replace the Armour Points in the Body location with “—”
+
+_Source: DH2 Errata and FAQ v1.2, p. 4_
+
+<!-- /errata -->

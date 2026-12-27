@@ -13,10 +13,13 @@ sources:
   - "rt/rt-corerulebook p119"
   - "ow/ow-core-rulebook p175"
   - "dh2/dh2-core-rulebook p153"
+  - "dh1/dh1-darkheresy-errata-v3-0 p14"
 aliases: ["D'laku Hellgun", "Hellgun (Lucius)", "Hot-shot Lasgun"]
 ---
 
 # Hellgun
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 ## Description
 
@@ -90,3 +93,13 @@ _Source: RT Core Rulebook, p. 120 (described under “Hellpistol & Hellgun (Luci
 Dating back to the Skitarii cohorts that joined in the Angevin Crusade to conquer the Calixis Sector, this pattern of high-power, rapid discharge lasweapon remains unchanged as the standard armament of the elite Skitarii Secutor squads. As well as delivering a larger charge, hellgun blasts are more focused than those of a lasgun and capable of easily punching through light armour, inflicting distinctive “through-and-through” burn wounds on their victims. These matte-black weapons receive energy from a power capacitor usually attached to the backpack of the Secutor’s carapace armour, but can use standard lasgun power packs if needed, although they will only get twelve shots from a pack before exhausting it. The D’laku hellgun as an availability of Scarce in the Lathe system and Very Rare on other Forge Worlds.
 
 _Source: DH1 The Inquisitor's Handbook, p. 134 (described under “D’laku Crusade-Pattern Hellgun”)_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+The description for the D’laku Crusade Pattern Hellgun on page 133 now includes the following information: “The D’laku hellgun has an availability of Scarce in the Lathe system and Very Rare on other Forge Worlds.”
+
+_Source: DH1 Errata v3.0, p. 14_
+
+<!-- /errata -->

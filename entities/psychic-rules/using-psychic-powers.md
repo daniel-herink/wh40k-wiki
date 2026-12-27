@@ -40,9 +40,17 @@ sources:
   - "dh2/dh2-core-rulebook p196"
   - "dh2/dh2-core-rulebook p199"
   - "dh2/dh2-core-rulebook p200"
+  - "rt/rt-errata-v-1-4-hq p5"
+  - "rt/rt-errata-v-1-4-hq p12"
+  - "dw/dw-living-errata-v1-1 p8"
+  - "dw/dw-living-errata-v1-1 p9"
+  - "bc/bc-errata-english-cs3-hq p5"
+  - "dh2/dh2-dark-heresy-2nd-ed-faq-v12 p12"
 ---
 
 # Using Psychic Powers
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 **See also:** [Psychic Phenomena and Perils of the Warp](psychic-phenomena.md), [Psychic Attacks](psychic-attacks.md), [Psykers](psykers.md)
 
@@ -640,3 +648,59 @@ Each psychic power is presented using the following format:
 - **Psychic Phenomena:** Some unusual powers cause alternate or additional Psychic Phenomena. If the power uses only the normal Psychic Phenomena rules, this section will be absent.
 
 _Source: DH2 Core Rulebook, p. 194–200_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+The revisions to the psychic rules in this errata are designed to streamline, simplify, and improve the current rules for Psychic Techniques. The corrections also fix several potential issues with how some of the Psychic Techniques work.
+
+_Source: RT Living Errata v1.4, p. 4_
+
+Astropathic Relay (page 159): The maximum bonus psy rating for an astropathic choir should be +10, rather than +5.
+
+Discipline Mastery (page 159): The Basic Technique for a Discipline does count towards the number of powers required to acquire Discipline Mastery.
+
+Telepathic Connection (page 159): The Telepathic Connection sidebar at the top of this page should be added to page 162.
+
+_Source: RT Living Errata v1.4, p. 5_
+
+**Question:** When using Psychic Techniques that have effects that are modified based on Psy Rating, does the player use his base Psy Rating, or his effective Psy Rating (modified by the Psychic Strength and other potential factors)?
+
+**Answer:** In all cases, you use effective Psy Rating.
+
+_Source: RT Living Errata v1.4, p. 12_
+
+Power Format (page 189): Add the following sentence to the Action entry: “If the power targets an opponent or does damage to an opponent, the power gains the Attack Subtype (see page 237), and thus cannot be combined with other Attack Subtype actions (such as Full-Auto Burst or Semi-Auto Burst, and so on).
+
+_Source: DW Living Errata v1.1, p. 4_
+
+**Question:** Can psychic powers be dodged?
+
+**Answer:** Unless otherwise noted, psychic powers can be dodged like any other attack. At the GM’s discretion, certain psychic powers that have invisible effects or are otherwise too large to evade cannot be dodged.
+
+_Source: DW Living Errata v1.1, p. 8_
+
+**Question:** Where the damage is listed as 1d10xPR, is that 3d10 for a Psy Rating 3 character, or 1d10x3?
+
+**Answer:** 3d10.
+
+_Source: DW Living Errata v1.1, p. 9_
+
+Sacrifice (page 208): Replace the following sentence “A psyker with the Ritual Slaughterer Talent may...” with “A psyker with the Sacrifice Talent may...”
+
+_Source: BC Errata, p. 3_
+
+**Question:** There is an Example right after the Push entry on page 207 that states the character in question’s Focus Power Tests succeed against a difficulty modified by his Psy Rating (6) times 5. Where does the factor come in?
+
+**Answer:** That Example references the Focus Power Test on page 208.
+
+_Source: BC Errata, p. 5_
+
+**Question:** Can a psyker use psychic powers while in close combat?
+
+**Answer:** Yes.
+
+_Source: DH2 Errata and FAQ v1.2, p. 12_
+
+<!-- /errata -->

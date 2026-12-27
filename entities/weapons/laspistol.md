@@ -17,10 +17,15 @@ sources:
   - "ow/ow-hammer-of-the-emperor p112"
   - "dh2/dh2-core-rulebook p153"
   - "dh1/dh1-las-weapons3 p3"
+  - "dh1/dh1-darkheresy-errata-v3-0 p15"
+  - "bc/bc-errata-english-cs3-hq p5"
+  - "dw/dw-living-errata-v1-1 p11"
 aliases: ["Accatran-pattern MkII Heavy Laspistol", "Fury", "Mark IV", "Mark IV “Dervish”", "Mark IV “Dervish” Laspistol", "Mars-pattern Mark IV Command Laspistol", "Triplex-pattern Fury Assault Laspistol"]
 ---
 
 # Laspistol
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 ## Description
 
@@ -139,3 +144,27 @@ _Source: DH1 The Inquisitor's Handbook, p. 174 (described under “Mars Pattern 
 This rare variant is most often utilised by elite assault squads and the Fury is the ideal weapon when facing a horde of foes. They fire in short bursts, designed to clear away enemies without slowing the advance.
 
 _Source: DH1 The Inquisitor's Handbook, p. 173 (described under “Triplex Pattern “Fury” Assault Laspistol”)_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+The Mars Pattern Mark IV Command Laspistol on page 177 and 251 should have its range increased to 70 and should have the [Accurate](../qualities/accurate-quality.md) quality.
+
+_Source: DH1 Errata v3.0, p. 15_
+
+**Question:** If the [Good Craftsmanship](../qualities/craftsmanship.md) laspistol is fired on Overload mode (see page 153), does it now count as Unreliable or does the second Reliable Trait from Good Craftsmanship (see page 147) cancel this out?
+
+**Answer:** No, the [Reliable](../qualities/reliable-quality.md) Quality doesn’t stack.
+
+_Source: BC Errata, p. 5_
+
+**Optional profile with fewer dice** (the GM decides whether to use this set):
+
+| Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| Laspistol | Pistol | 30m | S/–/– | 1d10+3 E | 0 | 30 | Full | [Reliable](../qualities/reliable-quality.md) | 1.5 | N/A | – |
+
+_Source: DW Living Errata v1.1, p. 11_
+
+<!-- /errata -->

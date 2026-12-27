@@ -9,9 +9,12 @@ tags: [trait, vehicle-trait, line-ow, line-dh2]
 sources:
   - "ow/ow-core-rulebook p215"
   - "dh2/dh2-core-rulebook p190"
+  - "dh2/dh2-dark-heresy-2nd-ed-faq-v12 p12"
 ---
 
 # Tracked Vehicle
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 Applies to: vehicles.
 
@@ -34,3 +37,15 @@ The following rules apply to Tracked Vehicles:
 _Source: OW Core Rulebook, p. 215_
 
 Same text in: DH2 Core Rulebook, p. 190.
+
+<!-- errata -->
+
+## Errata and FAQ
+
+**Question:** Do the vehicles on pages 190 & 191 which have the Skimmer, Tracked Vehicle, or Wheeled Vehicle traits already have the modifications that these traits impose to their Manoeuvrability included in their profile?
+
+**Answer:** No, they are not, as it is possible for a vehicle to gain or lose traits, such as the Hectin gaining the Skimmer trait.
+
+_Source: DH2 Errata and FAQ v1.2, p. 12_
+
+<!-- /errata -->

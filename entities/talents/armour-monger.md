@@ -11,9 +11,12 @@ sources:
   - "bc/bc-core-rulebook p119"
   - "ow/ow-core-rulebook p141"
   - "dh2/dh2-core-rulebook p124"
+  - "dh2/dh2-dark-heresy-2nd-ed-faq-v12 p9"
 ---
 
 # Armour-Monger
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 ## Requirements by game line
 
@@ -43,3 +46,15 @@ Same text in: OW Core Rulebook, p. 141.
 The Acolyte is a skilled armourer, and constantly tinkers and improves his armour, or keeps it in pristine shape by repairing the slightest damage it sustains. With years of training, he has even learned to enhance the protection afforded by his armour and how to use it to its optimum. The character gains an extra amount of Armour points equal to his Intelligence bonus, which he can distribute to any locations that his armour would normally cover, as long as he has at least an hour each day to clean and repair it or make minor modifications. This bonus applies only to armour when the Acolyte is wearing it, as it combines his training with his skill at armoury.
 
 _Source: DH2 Core Rulebook, p. 124_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+**Question:** Does each arm & leg count as separate locations for purposes to using the Armour-Monger talent (page 123)?
+
+**Answer:** Yes.
+
+_Source: DH2 Errata and FAQ v1.2, p. 9_
+
+<!-- /errata -->

@@ -47,6 +47,13 @@ sources:
   - "rt/rt-the-fringe-is-yours"
   - "rt/rt-the-navis-primer"
   - "rt/rt-the-soul-reaver"
+  - "dh1/dh1-darkheresy-errata-v3-0 p9"
+  - "dh1/dh1-darkheresy-errata-v3-0 p14"
+  - "dh1/dh1-darkheresy-errata-v3-0 p15"
+  - "rt/rt-errata-v-1-4-hq p4"
+  - "rt/rt-errata-v-1-4-hq p9"
+  - "dw/dw-living-errata-v1-1 p9"
+  - "dw/dw-living-errata-v1-1 p14"
 ---
 
 # Other Gear
@@ -758,6 +765,18 @@ These large rocket thrusters typically attach to the backpack power unit on Asta
 
 _Source: DW Core Rulebook, p. 172_
 
+<!-- errata -->
+
+### Errata and FAQ
+
+**Question:** Can you hover in place with a jump pack?
+
+**Answer:** Yes, a character can hover in place with a jump pack with no action required for a period of time not exceeding one minute. Changing direction or altitude would require a move half-action and possibly a [Pilot](../skills/pilot-skill.md) (Personal) test depending on the conditions specified by the GM.
+
+_Source: DW Living Errata v1.1, p. 9_
+
+<!-- /errata -->
+
 ## Astartes Magboots
 
 | Source | Page | Authority | Wt | Req | Renown |
@@ -867,6 +886,16 @@ _Source: RT Core Rulebook, p. 136_
 Many weapons require larger ammunition sources to function during large battles or when the wearer is away from an extended supply line. A backpack power pack is worn like a normal backpack. For energy weapons, it is a portable source of power in the form of a massive battery or charge-unit. For flame weapons, it is composed of tanks of volatile promethium. Other ammunition packs are simply stacks of regular stubber or bolt rounds with a feeder line that links into the weapon itself. These items hold 80 rounds of ammunition for Plasma, Melta, and Las weapons, 200 rounds of ammunition for Solid Projectile or Bolt weapons, and 60 shots for Flame weapons. A weapon connected to a backpack power pack uses the power pack for its ammunition and ignores its normal clip size. Backpack ammo packs or power packs weigh 25 kg. Used With: Any ranged weapon.
 
 _Source: OW Core Rulebook, p. 193_
+
+<!-- errata -->
+
+### Errata and FAQ
+
+Backpack Ammo Pack/Power Pack (page 135): The description of the Backpack Ammo Pack/Power Pack should be modified to say that the pack can hold 80 rounds of ammunition for a Plasma weapon, Melta weapon, Hellgun or Hellpistol, or 300 shots for any other Las weapon. The Backpack Ammo Pack/Power Pack does not have the capacity to power or carry ammo for Heavy Weapons, with the exception of Heavy Stubbers, Heavy Bolters, and Heavy Flamers.
+
+_Source: RT Living Errata v1.4, p. 4_
+
+<!-- /errata -->
 
 ## Badge of Office
 
@@ -1212,6 +1241,16 @@ Rather than actually providing physical protection, a blurshield creates a fuzzy
 
 _Source: RT Into the Storm, p. 139 (described under “Archeotech Blurshield”)_
 
+<!-- errata -->
+
+### Errata and FAQ
+
+Archeotech Blurshield (page 138–139): The last sentence in this item’s description should read “Blurshields impose a –20 penalty on all Weapon Skill and Ballistic Skill Tests made to attack the wearer.”
+
+_Source: RT Living Errata v1.4, p. 9_
+
+<!-- /errata -->
+
 ## Boarding Armour
 
 | Source | Page | Authority | Wt | Cost | Availability |
@@ -1223,6 +1262,16 @@ _Source: RT Into the Storm, p. 139 (described under “Archeotech Blurshield”)
 When conducting offensive actions or repelling enemy boarders, Naval armsmen often don these armoured kits. Each is a full flak suit, with carapace plating only on the front and a full helmet with faceplate and respirator. Designs can vary from ship to ship, but the overall suit is of common usage in the armed merchant vessels of the sector. Boarding armour covers all locations providing 3 Armour Points of flak armour to the Legs and Arms and 5 Armour Points of carapace armour to the Head and Body. The armour also comes with a built-in Void Suit and photo-visor.
 
 _Source: DH1 The Inquisitor's Handbook, p. 165_
+
+<!-- errata -->
+
+### Errata and FAQ
+
+The Boarding Armour detailed on page 165 provides 5 Armour Points to the head and body. Also, the armour is equipped with a built-in Void Suit instead of a respirator. The correct price for Boarding Armour is 1,225, and it has an availability of Rare.
+
+_Source: DH1 Errata v3.0, p. 14_
+
+<!-- /errata -->
 
 ## Book of Saint Lucius
 
@@ -2845,6 +2894,16 @@ Whether a cunning huntsman, streetwise link-boy or turncoat tribesman, a guide i
 
 _Source: DH1 The Inquisitor's Handbook, p. 107_
 
+<!-- errata -->
+
+### Errata and FAQ
+
+In the Feral and Feudal Consumables and Services table on page 106, the correct cost for Styger Milk is 75 and the correct cost for a Guide is 15 per standard week.
+
+_Source: DH1 Errata v3.0, p. 14_
+
+<!-- /errata -->
+
 ## Gun Drone
 
 > **Fan-made:** this item is not from an official rulebook. It appears only in RT Fear and Loathing 1.5.2.
@@ -3461,6 +3520,16 @@ The astronomical and gravitic alignment of the Lathe worlds creates the conditio
 
 _Source: DH1 The Inquisitor's Handbook, p. 148 (described under “Lathe Blade (Weapon Upgrade)”)_
 
+<!-- errata -->
+
+### Errata and FAQ
+
+The Lathe Blade (Weapon Upgrade) description on page 147 should include the addition: “This upgrade cannot be combined with the Mono upgrade.”
+
+_Source: DH1 Errata v3.0, p. 15_
+
+<!-- /errata -->
+
 ## Lesser
 
 | Source | Page | Authority | Cost | Availability |
@@ -3656,6 +3725,16 @@ Heavy and bulky, these oversized boots contain electromagnets. They allow the we
 
 _Source: DH2 Core Rulebook, p. 177_
 
+<!-- errata -->
+
+### Errata and FAQ
+
+The Magboots shown in Table 5-8: Void Gear on page 165 should have an availability of Average.
+
+_Source: DH1 Errata v3.0, p. 14_
+
+<!-- /errata -->
+
 ## Magnacles
 
 | Source | Page | Authority | Wt | Cost | Availability |
@@ -3731,6 +3810,16 @@ _Source: OW Core Rulebook, p. 195_
 These densely tipped bullets are designed to punch through many forms of personal armour. Effect: Man-stopper bullets add 3 to the weapon’s penetration. Used With: Stub revolvers, stub automatics, hand cannons, sniper rifles, autopistols, and autoguns.
 
 _Source: DH2 Core Rulebook, p. 167_
+
+<!-- errata -->
+
+### Errata and FAQ
+
+Man-Stopper Bullets on page 143 should read: “ A weapon using man-stopper rounds increases its Penetration to 3.” The hunting rifle should be added to the list of weapons that manstopper bullets may be used with.
+
+_Source: DH1 Errata v3.0, p. 9_
+
+<!-- /errata -->
 
 ## Mantle of Ophelia
 
@@ -3924,6 +4013,20 @@ _Source: DH2 Core Rulebook, p. 158_
 
 **Melta Weapons** (DH2 Core Rulebook, p. 156): Melta weapons use intense, short ranged blasts of heat to roast enemies of the Imperium. Most combine highly pressurised gases into an unstable sub-molecular thermal state, forming a focused beam that can turn even tank armour into molten slag. The water vapour in the air is seared away along the path of the shot, creating a distinctive hissing sound as the target melts away.
 
+<!-- errata -->
+
+### Errata and FAQ
+
+**Optional profile with fewer dice** (the GM decides whether to use this set):
+
+| Name | Class | Range | RoF | Dam | Pen | Special | Wt | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|
+| Melta Bomb | Placed Explosive | 5m | S/–/– | 5d10+7 E | 12 | [Blast](../qualities/blast-quality.md) (5) | 4 | 12 | — |
+
+_Source: DW Living Errata v1.1, p. 14_
+
+<!-- /errata -->
+
 ## Melta-drill
 
 | Source | Page | Authority | Wt | Availability |
@@ -4071,6 +4174,16 @@ _Source: RT Fear and Loathing 1.5.2, p. 74 (fan)_
 These are perhaps some of the most valuable items an Explorer can possess, as they outline safe routes through the warp, or at least as safe as warp travel can get. Some cover jump locations and travel times known to many, but others can reveal translation timetable plots known only to a few who guard their secrets with their lives. Even rarer are those maps presumed lost, describing jump passages thought forgotten or only known as hearsay or legend. These are all items that can spur decades-long quests, either establishing new fortunes and houses or wrecking them utterly. These items are exceptionally rare and can be the goals of lifelong pursuits to chase down even the faintest rumour of such a map. [Common-Craftsmanship](../qualities/craftsmanship.md) examples of this item grant no bonus, but Good-Craftsmanship primas grant a +10 to [Navigation](../skills/navigation-skill.md) (Stellar) Tests. Best-Craftsmanship primas increase this bonus to +20.
 
 _Source: RT Core Rulebook, p. 147_
+
+<!-- errata -->
+
+### Errata and FAQ
+
+Navis Prima (page 146): This item should grant its bonuses to both [Navigation](../skills/navigation-skill.md) (Stellar) and Navigation (Warp) Tests.
+
+_Source: RT Living Errata v1.4, p. 4_
+
+<!-- /errata -->
 
 ## Neuroweb System Jammer
 
@@ -6476,6 +6589,16 @@ While the search for priceless archeotech is one of the most profitable endeavou
 
 _Source: RT Into the Storm, p. 141_
 
+<!-- errata -->
+
+### Errata and FAQ
+
+Void Abacus (page 138–139): The Test to use this item should be an Ordinary (+10) [Navigation](../skills/navigation-skill.md) (Warp) Test.
+
+_Source: RT Living Errata v1.4, p. 9_
+
+<!-- /errata -->
+
 ## Void Armor
 
 > **Fan-made:** this item is not from an official rulebook. It appears only in RT The Fringe is Yours.
@@ -6661,6 +6784,16 @@ Rogue Traders are known for the extreme nature of their lives, from risky smuggl
 
 _Source: RT Into the Storm, p. 141 (described under “Teleportation Pack”)_
 
+<!-- errata -->
+
+### Errata and FAQ
+
+Table 3–14: Archeotech and Xenostech (page 140): The item listed as the “Warp Jump Pack” should instead be called a “Teleportation Pack,” to correspond with the Teleportation Pack item on that page.
+
+_Source: RT Living Errata v1.4, p. 9_
+
+<!-- /errata -->
+
 ## Weapon Charm
 
 | Source | Page | Authority | Req | Renown |
@@ -6696,6 +6829,16 @@ _Source: DH1 The Inquisitor's Handbook, p. 184_
 A variety of durable lightweight items used to store items such as ammunition packs, sidearm weapons and grenades. Common forms are hip packs, holsters, bandoliers and vests. Worn over armour, they allow easy storage while keeping the arms free for fighting. Most items a soldier needs quickly are carried in them, especially ammunition clips, grenades and a sidearm. Like uniforms these can vary from regiment to regiment. The harness can hold a maximum of 15 kg worth of small items.
 
 _Source: DH1 The Inquisitor's Handbook, p. 184_
+
+<!-- errata -->
+
+### Errata and FAQ
+
+The description of the Weapon/Gear Storage on page 183 should include the addition: “The harness can hold a maximum of 15 kg worth of small items.”
+
+_Source: DH1 Errata v3.0, p. 15_
+
+<!-- /errata -->
 
 ## Whistle
 

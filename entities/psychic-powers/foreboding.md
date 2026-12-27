@@ -9,9 +9,12 @@ tags: [psychic-power, divination, line-ow, line-dh2]
 sources:
   - "ow/ow-core-rulebook p232"
   - "dh2/dh2-core-rulebook p204"
+  - "dh2/dh2-dark-heresy-2nd-ed-faq-v12 p12"
 ---
 
 # Foreboding
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 Discipline: [Divination](../psychic-disciplines/divination.md)
 
@@ -42,3 +45,15 @@ The psyker gains an unnatural sixth sense. With this inexplicable insight, he kn
 In any situation where the psyker would be called upon to make an Evasion test, he may instead attempt to use this power. If the power is successful, the psyker avoids the attack exactly as if he has passed an Evasion test with the number of degrees of success he scored on the [Focus Power test](../psychic-rules/using-psychic-powers.md).
 
 _Source: DH2 Core Rulebook, p. 204_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+**Question:** If a psyker has the Foreboding power (page 204) as well as the Step Aside talent, could the character use the power twice a round?
+
+**Answer:** Yes.
+
+_Source: DH2 Errata and FAQ v1.2, p. 12_
+
+<!-- /errata -->

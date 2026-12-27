@@ -11,9 +11,12 @@ sources:
   - "bc/bc-core-rulebook p126"
   - "ow/ow-core-rulebook p146"
   - "dh2/dh2-core-rulebook p129"
+  - "dh2/dh2-dark-heresy-2nd-ed-faq-v12 p9"
 ---
 
 # Hammer Blow
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 ## Requirements by game line
 
@@ -43,3 +46,19 @@ _Source: OW Core Rulebook, p. 146_
 The Acolyte strikes a single blow with such focus and force that it breaks armour and pulps flesh as it strikes. When he uses an All Out Attack action to make a single melee attack, he can add half his Strength bonus (rounded up) to the weapon’s penetration. The attack also counts as having the [Concussive](../qualities/concussive-quality.md) (2) weapon quality, to represent the shocking force of the blow’s impact.
 
 _Source: DH2 Core Rulebook, p. 129_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+**Question:** Is the Hammer Blow talent (page 128) valid for unarmed combat?
+
+**Answer:** Yes.
+
+**Question:** If a PC has Hammer Blow and Devastating Assault (page 125), can both the attacks from Devastating Assault benefit from Hammer Blow?
+
+**Answer:** Yes.
+
+_Source: DH2 Errata and FAQ v1.2, p. 9_
+
+<!-- /errata -->

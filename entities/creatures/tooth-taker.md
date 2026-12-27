@@ -8,9 +8,12 @@ lines: [dh2]
 tags: [creature, people-of-the-imperium, line-dh2]
 sources:
   - "dh2/dh2-enemies-within p84"
+  - "dh2/dh2-dark-heresy-2nd-ed-faq-v12 p6"
 ---
 
 # Tooth Taker
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 **Group:** [People of the Imperium](../creature-categories/people-of-the-imperium.md)
 
@@ -59,3 +62,17 @@ Now this tradition lives on in the exploits of these ruthless killers, though a 
 These warriors are also valuable to the Imperial Guard. Though held in high esteem among their comrades, Tooth Takers are also regarded as reckless and dangerous individuals. Many of their fellow guardsmen often react poorly when they see human bicuspids among their collections of mementos and tusks.
 
 _Source: DH2 Enemies Within, p. 84_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+Tooth Taker (page 83): Replace the Heavy Hunting Dagger profile with the following:
+
+| Weapon | Class | Rng | RoF | Dmg | Pen | Clip | Rld | Wt | Avl | Special |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Heavy Hunting Dagger | Melee | — | — | 1d5+5 (R), 1=SB | 1 | — | — | 2 Kg | AV | [Balanced](../qualities/balanced-quality.md), Thrown |
+
+_Source: DH2 Errata and FAQ v1.2, p. 6_
+
+<!-- /errata -->

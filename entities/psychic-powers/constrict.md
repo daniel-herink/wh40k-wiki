@@ -9,9 +9,12 @@ tags: [psychic-power, biomancy, line-dh1, line-rt]
 sources:
   - "dh1/dh1-core-rulebook p171"
   - "rt/rt-converted-dark-heresy-psychic-powers p12"
+  - "dh1/dh1-darkheresy-errata-v3-0 p10"
 ---
 
 # Constrict
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 Discipline: [Biomancy](../psychic-disciplines/biomancy.md)
 
@@ -44,3 +47,13 @@ User constricts the windpipe (or its equivalent) of a target within Range. The t
 Overbleed 10: Worsen the Difficulty of the Willpower and Toughness Tests by one step.
 
 _Source: RT Converted Dark Heresy Psychic Powers (fan), p. 12_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+Constrict on page 170 should read: “With a word, thought, or gesture, you can command the flesh of your target to sharply constrict. The target’s windpipe closes, choking them and cutting off their breath. They begin to suffocate (See Suffocation on page 210). Each Round, the target must spend a Free Action to test Willpower. On a success, the target may act normally (however, the target is still subject to the suffocating effect). On a failure, the target must spend a Full Action to test Toughness. On a success, he regains control over his body and clears his windpipe. On a failure, he continues to suffocate. The target is considered to be engaged in strenous physical activity.”
+
+_Source: DH1 Errata v3.0, p. 10_
+
+<!-- /errata -->

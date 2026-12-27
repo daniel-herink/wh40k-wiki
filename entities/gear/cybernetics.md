@@ -3,7 +3,7 @@ title: "Cybernetics"
 slug: gear/cybernetics
 type: gear-category
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [gear, cybernetics] 
 sources:
@@ -22,9 +22,19 @@ sources:
   - "rt/rt-corerulebook"
   - "rt/rt-hostileacquisitions"
   - "rt/rt-intothestorm"
+  - "dh1/dh1-darkheresy-errata-v3-0 p9"
+  - "rt/rt-errata-v-1-4-hq p12"
+  - "dw/dw-living-errata-v1-1 p3"
+  - "bc/bc-errata-english-cs3-hq p5"
+  - "ow/ow-only-war-living-errata-v1-0-hqfin p3"
+  - "ow/ow-only-war-living-errata-v1-0-hqfin p6"
+  - "dh2/dh2-dark-heresy-2nd-ed-faq-v12 p3"
+  - "dh2/dh2-dark-heresy-2nd-ed-faq-v12 p12"
 ---
 
 # Cybernetics
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 | Item | Lines |
 |---|---|
@@ -319,6 +329,16 @@ _Source: OW Core Rulebook, p. 206_
 
 - † Some cybernetic systems are only provided to tech-tdepts of the (RT Core Rulebook, p. 153)
 
+<!-- errata -->
+
+### Errata and FAQ
+
+The Ballistic Mechadendrite on page 154 states: “As a reaction the Tech-Priest may use this mechadendrite as if it were his off hand, but suffers no penalties to hit.” Instead it should read: “The Tech-Priest may use this mechadendrite as his Reaction for the round or as a Half Action Attack on his own turn, but it can only be fired once per round. The Tech-Priest uses his full Ballistic Skill for the attack.”
+
+_Source: DH1 Errata v3.0, p. 9_
+
+<!-- /errata -->
+
 ## Bionic Arm
 
 | Source | Page | Authority | Cost | Availability | Req | Renown |
@@ -389,6 +409,18 @@ Same text in: OW Core Rulebook p. 206; DH2 Core Rulebook p. 182.
 A Space Marine is quite capable of living through the destruction of one of his two hearts. Naturally if this happens, the organ must be replaced. The necessarily lightweight materials of a bionic heart do not provide quite as much shielding as the thick plating of an external bionic, adding only 1 to the Body location’s Toughness Bonus. Exceptional models can be triggered to pump more rapidly to increase physical capacity, though prolonged operation puts stress on the circulatory system. This provides the Sprint Talent.
 
 _Source: DW Core Rulebook, p. 178_
+
+<!-- errata -->
+
+### Errata and FAQ
+
+**Question:** Do bionic hearts, respiratory systems, or senses (page 181) count as bionic limb replacement and so grant a +2 Toughness bonus to the body or head?
+
+**Answer:** No, as they do not entirely replace that location/limb.
+
+_Source: DH2 Errata and FAQ v1.2, p. 12_
+
+<!-- /errata -->
 
 ## Bionic Legs
 
@@ -595,6 +627,16 @@ Internal cogitator implants which aid in data retention and processing. The user
 _Source: RT Core Rulebook, p. 150_
 
 Same text in: OW Core Rulebook p. 206; DH2 Core Rulebook p. 183.
+
+<!-- errata -->
+
+### Errata and FAQ
+
+Calculus Logi Upgrade (page 182): Replace the last sentence with the following: “This implant grants the user a +10 bonus to [Linguistics](../skills/linguistics-skill.md), [Logic](../skills/logic-skill.md), and [Scholastic Lore](../skills/scholastic-lore-skill.md) tests.”
+
+_Source: DH2 Errata and FAQ v1.2, p. 3_
+
+<!-- /errata -->
 
 ## Cerebral Implants
 
@@ -1025,6 +1067,16 @@ This implant acts as a powerful battery, storing energy for various implants and
 
 _Source: DH2 Core Rulebook, p. 183_
 
+<!-- errata -->
+
+### Errata and FAQ
+
+Table 5–21: Cybernetics (page 182): The entry for Internal Reservoir should be marked †, meaning it is normally available only for tech-adepts of the Adeptus Mechanicus.
+
+_Source: DH2 Errata and FAQ v1.2, p. 3_
+
+<!-- /errata -->
+
 ## Lathes Mechadendrite Stabilisers
 
 | Source | Page | Authority | Cost | Availability |
@@ -1113,6 +1165,16 @@ _Source: DH2 Core Rulebook, p. 184_
 
 - † Some cybernetic systems are only provided to tech-adepts of the (DH2 Core Rulebook, p. 183)
 
+<!-- errata -->
+
+### Errata and FAQ
+
+Luminen Capacitior (page 183): Replace the first paragraph with “This implanted energy source charges internal capacitors, allowing the character to recharge devices or even unleash powerful energy blasts. With a successful Toughness test, the character recharges or powers machinery. This requires one minute of mental focus and meditation. The difficulty of the Toughness test varies depending on the nature of the powered system, and the GM can impose Fatigue upon the user based duration and amount of power used in the effort.”
+
+_Source: DH2 Errata and FAQ v1.2, p. 3_
+
+<!-- /errata -->
+
 ## Maglev Coils
 
 | Source | Page | Authority | Availability |
@@ -1166,6 +1228,16 @@ _Source: OW Core Rulebook, p. 208_
 
 - † Some cybernetic systems are only provided to tech-tdepts of the (RT Core Rulebook, p. 153)
 
+<!-- errata -->
+
+### Errata and FAQ
+
+Manipulator Mechadendrite (page 207): The fourth and fifth sentences of the first paragraph reads: “The character can strike with it as his Reaction for the Round or use it to make a Standard Attack (so long as it is only used once per Round). The manipulator mechadendrite deals 1d10+2 I Damage.” This should instead read: “Once per Round, the character can utilise this mechadendrite as a weapon by spending a Half Action or a Reaction to make a Standard Attack Action with it. A manipulator mechadendrite counts as a weapon with the following profile: Melee; 1d10+2 I; Pen 0.”
+
+_Source: OW Living Errata v1.0, p. 3_
+
+<!-- /errata -->
+
 ## Mechadendrite
 
 | Source | Page | Authority | Availability |
@@ -1182,6 +1254,28 @@ _Source: DH2 Core Rulebook, p. 184_
 
 - † Some cybernetic systems are only provided to tech-adepts of the (DH2 Core Rulebook, p. 183)
 
+<!-- errata -->
+
+### Errata and FAQ
+
+Implant Systems on page 154 should include the addition “Mechadendrites are cybernetic limbs that are usually mounted on the back or shoulder. The maximum number of Mechadendrites a character can have mounted on their body is equal to their Toughness Bonus.”
+
+_Source: DH1 Errata v3.0, p. 9_
+
+**Question:** Does a character add his Strength Bonus to Damage with mechadendrites (such as the manipulator mechadendrite, medicae mechadendrite, and utility mechadendrites found on pages 207–209 of the Only War Core Rulebook) he uses to make Melee Attacks?
+
+**Answer:** Yes. Mechadendrites that can be used as melee weapons are treated as such in all respects.
+
+_Source: OW Living Errata v1.0, p. 6_
+
+**Question:** Does a mechadendrite’s craftsmanship affect attacks made with it? E.g., does a medicae mechadendrite of [Best craftsmanship](../qualities/craftsmanship.md) get a +10 to attack and +1 damage?
+
+**Answer:** Yes.
+
+_Source: DH2 Errata and FAQ v1.2, p. 12_
+
+<!-- /errata -->
+
 ## Mechanicus Assimilation
 
 | Source | Page | Authority | Availability |
@@ -1193,6 +1287,18 @@ _Source: DH2 Core Rulebook, p. 184_
 This process is used either by the truly fanatical or the devastatingly injured, the user’s body is rebuilt with interlaced bionic replacements, augmenting and supporting the biological systems. Now almost as much metal as flesh, the Heretic gains the Machine Trait (see page 141) with Armour points equal to the number of times this replacement upgrade is acquired. When taken multiple times, note the number, as in “Mechanicus Assimilation 3” when taken three times. There are no [Poor Craftsmanship](../qualities/craftsmanship.md) versions of cybernetic, and Good and Best Craftsmanship versions simply make the upgrade less noticeable. Hereteks count this upgrade as Rare, as opposed to Extremely Rare.
 
 _Source: BC Core Rulebook, p. 190_
+
+<!-- errata -->
+
+### Errata and FAQ
+
+**Question:** Is there an upper limit to the number of times the Mechanicus Assimilation replacement upgrade can be taken?
+
+**Answer:** No, but the GM is encouraged to step in should a Heretic take this to the exclusion of other cybernetics or in situations it is not called for.
+
+_Source: BC Errata, p. 5_
+
+<!-- /errata -->
 
 ## Mechatendril
 
@@ -1229,6 +1335,20 @@ Same text in: RT Core Rulebook p. 151; OW Core Rulebook p. 209.
 ### Table notes
 
 - † Some cybernetic systems are only provided to tech-tdepts of the (RT Core Rulebook, p. 153)
+
+<!-- errata -->
+
+### Errata and FAQ
+
+Medicae Mechadendrite (page 208): The seventh sentence of the first paragraph reads: “This blade can be used as an improvised weapon and on a hit it deals 1d5 Rending Damage.” This sentence should be removed. Additionally, there should be an addition at the end of the paragraph that reads: “Once per Round, the character can utilise this mechadendrite as a weapon by spending a Half Action or a Reaction to make a Standard Attack Action with it. A medicae mechadendrite counts as a weapon with the following profile: Melee; 1d5 R; Pen 0; Balanced.”
+
+_Source: OW Living Errata v1.0, p. 3_
+
+Medicae Mechadendrite (page 183): Replace the entry with the following: “This model hosts a variety of medical and surgical tools ideal for combat first aid, and grants a +10 bonus to [Medicae](../skills/medicae-skill.md) and [Interrogation](../skills/interrogation-skill.md) tests. The mechadendrite houses six injector pistons, each of which may be filled with one dose of a drug. In addition to providing first aid, the mechadendrite’s flesh staplers may be used to staunch Blood Loss as a Half Action. Once per round, the character can utilise this mechadendrite as a weapon by spending a Half Action or a Reaction to make a Standard Attack action. It counts as a melee weapon with the [Balanced](../qualities/balanced-quality.md) quality that inflicts 1d5 Rending damage, Pen 0.”
+
+_Source: DH2 Errata and FAQ v1.2, p. 3_
+
+<!-- /errata -->
 
 ## Medicae/Torture Mechadendrite
 
@@ -1300,6 +1420,24 @@ These devices, also known as sense-links, allow the owner to interface directly 
 
 _Source: DH2 Core Rulebook, p. 185_
 
+<!-- errata -->
+
+### Errata and FAQ
+
+The Mind Impulse Unit on page 156 should replace “Weapon Skill Tests” with “Ballistic Skill Tests.”
+
+_Source: DH1 Errata v3.0, p. 9_
+
+**Question:** What is the largest weapon that can be used with an MIU?
+
+**Answer:** This depends on where the weapon is mounted. If on the shoulder, for instance, it is likely that only a Pistol weapon could be used, as anything larger would be too heavy and unwieldy. In general, only Basic and Pistol weapons can be used with MIUs, however if the Explorer found a way to mount a heavy weapon on a mobile platform or vehicle (and didn’t mind being linked to said weapon) he could install an MIU on it.
+
+Question: When can an Explorer fire a weapon he has connected to himself with an MIU? An Explorer using an MIU is still subject to the one Psychic Technique, Navigator Power, or Action with the “Attack” subtype during each of his Turns rule (outlined on page 7 of the Rogue Trader Living Errata). An MIU means that he can dedicate all of his Turn to other Actions (such as making a Full Move Action or assuming a Defensive Stance) and still make a Standard Attack Action with a single MIU-linked weapon as a Free Action at any point during that Turn.
+
+_Source: RT Living Errata v1.4, p. 12_
+
+<!-- /errata -->
+
 ## Mind Impulse Unit (MIU)
 
 | Source | Page | Authority | Availability |
@@ -1311,6 +1449,22 @@ _Source: DH2 Core Rulebook, p. 185_
 Also known as sense-links, these arcane implants allow direct interface with a machine or technological device. A basic MIU rig involves a single spinal or cortex connector, while the advanced variant will also include wrist connector probes (and possibly mechadendrite connectors) in addition to the flesh plug. Common models add a +10 bonus to [Tech-Use](../skills/tech-use-skill.md), [Pilot](../skills/pilot-skill.md) or [Drive](../skills/drive-skill.md) Tests used in conjunction with devices capable of MIU linking. Poor systems are not properly tuned to the user’s brainwaves and require a successful Willpower Test to use. They impose a –10 penalty when attempting to interface with the device. Good models, however, are perfectly tuned and the user feels the interfaced devices as if they were parts of their own body, even to specially modified weapons. They grant a +10 bonus to Tech-Use, Pilot, Drive, Logic, Inquiry and Weapon Skill Tests when interfaced with MIU systems.
 
 _Source: BC Core Rulebook, p. 194_
+
+<!-- errata -->
+
+### Errata and FAQ
+
+**Question:** Can a heavy weapon be mounted with a Mind Impulse Unit (MIU) or MIU Weapon Interface (page 184)?
+
+**Answer:** Yes, though the user would have to perform the Brace Heavy Weapon action as normal. Depending on the size or shape, it could however impart penalties to the user’s Agility and the warband’s Subtlety at the GM’s discretion.
+
+**Question:** Could such weapon mounted with a MIU or MIU Weapon Interface be fired as part of a Two-Weapon Wielder attack, or be used with the Called Shot or Suppressing Fire actions?
+
+**Answer:** Yes.
+
+_Source: DH2 Errata and FAQ v1.2, p. 12_
+
+<!-- /errata -->
 
 ## Mining Helot Augmetics
 
@@ -1519,6 +1673,18 @@ _Source: RT Core Rulebook, p. 152_
 The hand and lower forearm are replaced with specialised and sensitive tools ideal for manipulating parchment, autoscribing, dataslate tuning, and other efforts to record and preserve information. While somewhat disquieting in appearance, they are viewed with favour by hive-world scholars and lexmechanics. This implant gives the user a +10 bonus to all Lore skill tests.
 
 _Source: DH2 Core Rulebook, p. 186_
+
+<!-- errata -->
+
+### Errata and FAQ
+
+**Question:** If a character has the scribe-tines cybernetic replacement (page 185), can he still perform normal actions with that hand?
+
+**Answer:** Yes, though this cybernetic is not designed for combat or industrial activities and actions beyond simply carrying or holding a small item might require an Agility or other test at the GM’s discretion. Holding a stablight, for example, would count as normal. Wielding a power sword in combat in that hand, however, might impart a –10 WS penalty.
+
+_Source: DH2 Errata and FAQ v1.2, p. 12_
+
+<!-- /errata -->
 
 ## Servo-Arm
 
@@ -1729,6 +1895,16 @@ _Source: BC Core Rulebook, p. 194_
 
 - † Some cybernetic systems are only provided to tech-tdepts of the (RT Core Rulebook, p. 153)
 
+<!-- errata -->
+
+### Errata and FAQ
+
+Utility Mechadendrite (page 209): The eighth and ninth sentences of the first paragraph read: “Finally, the mechadendrite contains a cutting blade. This counts as a knife with the [Defensive](../qualities/defensive-quality.md) Quality and a Mono upgrade.” These sentences should be removed. Additionally, there should be an addition at the end of the paragraph that reads: “Once per Round, the character can utilise this mechadendrite as a weapon by spending a Half Action or a Reaction to make a Standard Attack Action with it. A utility mechadendrite counts as a weapon with the following profile: Melee; 1d5 R; Pen 2; Defensive.”
+
+_Source: OW Living Errata v1.0, p. 3_
+
+<!-- /errata -->
+
 ## Vehicle Interface Circuits
 
 | Source | Page | Authority | Cost | Availability |
@@ -1833,3 +2009,15 @@ _Source: RT Core Rulebook, p. 153_
 An articulated, powered network of cables, hydraulic support struts and locking mechanisms are built up the recipient’s arm, beneath the skin and connecting between both muscle and bone all the way up to the shoulder and upper back. All the way along, but concentrated mostly on the forearms and hands, are magnetic clamps that push up beneath or even through the skin, and can affix to specially-altered weapons. The reinforcement spreads the weight of the gun along the arm and absorbs the shock of firing. The system requires no external power source—it runs off of the heat generated by the recipient’s own body—and can accommodate almost any rifle-sized weapon, though ones rebuilt to better fit the bracing (clamping the weapon to the forearm, and relocating the gun’s grip and trigger farther forward) can take better advantage of the structure. A character fitted with weapon bracing can spend a full action connecting a pistol or basic weapon to the external mounts. An affixed weapon can be used in one hand without any penalty that might normally apply, and gains a +20 bonus on all Weapon Skill Tests to resist being disarmed.
 
 _Source: RT Hostile Acquisitions, p. 69_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+Cybernetics (page 176): Table 5–23 should be Table 5-21.
+
+Cybernetics (page 176): add the following sentence: “If two or more implants are installed in the same location (such as the Body location), the +2 Toughness Bonus applies only once.” after: “The robust construction of cybernetics adds 2 to the owner’s Toughness Bonus (after Unnatural Toughness) in the relevant location”
+
+_Source: DW Living Errata v1.1, p. 3_
+
+<!-- /errata -->

@@ -11,9 +11,12 @@ sources:
   - "rt/rt-intothestorm p54"
   - "rt/rt-intothestorm p55"
   - "rt/rt-intothestorm p56"
+  - "rt/rt-errata-v-1-4-hq p8"
 ---
 
 # Kroot Mercenary (RT)
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 ## Description
 
@@ -234,3 +237,15 @@ Rank 8, 30,000–34,999 xp.
 | [Unnatural Perception x3](../traits/unnatural-characteristic.md) | 1,000 | Trait | Unnatural Perception (x2) |
 
 _Source: RT Into the Storm, p. 54–56_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+Kroot Mercenary Starting Talents (page 52): Kroot Mercenaries begin play with Melee Weapon Training (Primitive).
+
+Kroot Mercenary Advances (page 53-55): The Kroot Mercenary should be able to take Shadowing at Rank 3 for 200 xp, and Shadowing +10 at Rank 6 for 200 xp.
+
+_Source: RT Living Errata v1.4, p. 8_
+
+<!-- /errata -->

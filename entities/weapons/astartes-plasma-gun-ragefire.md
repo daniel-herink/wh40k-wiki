@@ -9,11 +9,14 @@ tags: [weapon, line-dw, line-bc]
 sources:
   - "dw/dw-corerulebook p146"
   - "bc/bc-core-rulebook p156"
+  - "dw/dw-living-errata-v1-1 p10"
 aliases: ["Legion Plasma Gun"]
 class: ["Basic"]
 ---
 
 # Astartes Plasma Gun (Ragefire)
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 ## Stats by game line
 
@@ -65,3 +68,17 @@ Applies to: Astartes plasma weapons (Deathwatch).
 Plasma weapons can be used in two firing modes: standard mode (the normal and safest method), or a higher-powered blast with a longer range and higher temperature. The latter requires a short time to replenish the plasma back to firing levels. When an Astartes plasma weapon fires in Maximal mode, it gains an extra 10 metres to range, 1d10 to Damage, and +2 Pen, but uses 3 rounds of ammunition. The Maximal setting also adds the [Recharge](../qualities/recharge-quality.md) and [Overheats](../qualities/overheats-quality.md) Qualities to the weapon, but increases any [Blast](../qualities/blast-quality.md) Quality by +2 (so an Astartes Plasma Cannon would fire a Blast (3) on Maximal).
 
 _Source: DW Core Rulebook, p. 148_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+**Optional profile with fewer dice** (the GM decides whether to use this set):
+
+| Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| Astartes Plasma Gun (Ragefire) | Basic | 100m | S/2/– | 1d10+12 E | 10 | 24 | 4 Full | [Volatile](../qualities/volatile-quality.md) | 27 | 20 | Respected |
+
+_Source: DW Living Errata v1.1, p. 10_
+
+<!-- /errata -->

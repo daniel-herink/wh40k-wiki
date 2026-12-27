@@ -8,9 +8,12 @@ lines: [dh1]
 tags: [creature, daemons-of-khorne, line-dh1]
 sources:
   - "dh1/dh1-core-rulebook p351"
+  - "dh1/dh1-darkheresy-errata-v3-0 p3"
 ---
 
 # Charnel Daemon
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 **Group:** [Daemons of Khorne](../creature-categories/daemons-of-khorne.md)
 
@@ -49,3 +52,13 @@ _Source: DH1 Core Rulebook, p. 351_
 Accounts of encounters with the entity known as the Charnel Daemon are some of the most horrific records held by the Ordos Calixis. Powerful and singularly murderous, in order to gain a foothold in our reality, the Charnel Daemon must be summoned by extraordinarily bloody rituals performed by a powerful cult magus. Once manifested, it is in the form of an uncontrollable berserker, that will seek slaughter without end, working to remake the world in an image more pleasing to the Blood God.
 
 _Source: DH1 Core Rulebook, p. 351_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+The Charnel Daemon on page 350 should have the following profile for its teeth and claws: 1d10+10 R, Pen 3, Tearing.
+
+_Source: DH1 Errata v3.0, p. 3_
+
+<!-- /errata -->

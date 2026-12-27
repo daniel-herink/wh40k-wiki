@@ -15,9 +15,12 @@ sources:
   - "bc/bc-core-rulebook p226"
   - "ow/ow-core-rulebook p235"
   - "dh2/dh2-core-rulebook p210"
+  - "rt/rt-errata-v-1-4-hq p6"
 ---
 
 # Telekinesis
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 32 powers in 5 game lines. A number is the xp cost. DH1 has no cost per power, so its column gives the Threshold (T).
 
@@ -122,3 +125,13 @@ _Source: OW Core Rulebook, p. 235_
 Through the power of the Warp, telekines translate mental impulses into physical force. Powers from the telekinesis discipline can defy gravity, blast opponents with invisible bolts of force, and even tear holes in the very fabric of reality. Such powers offer great utility in a variety of situations, for they allow a psyker to affect the world around him without the constraints of his physical body.
 
 _Source: DH2 Core Rulebook, p. 210_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+Telekinetic Force Techniques (page 171): In Table 6-15: Telekinetic Force Techniques the Precision Telekinesis and Telekinetic Shield [Focus Power Tests](../psychic-rules/using-psychic-powers.md) should be changed to “Willpower.”
+
+_Source: RT Living Errata v1.4, p. 6_
+
+<!-- /errata -->

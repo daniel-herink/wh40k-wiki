@@ -17,9 +17,13 @@ sources:
   - "dh1/dh1-the-inquisitor-s-handbook p49"
   - "dh1/dh1-the-inquisitor-s-handbook p50"
   - "dh1/dh1-the-inquisitor-s-handbook p51"
+  - "dh1/dh1-darkheresy-errata-v3-0 p13"
+  - "dh1/dh1-darkheresy-errata-v3-0 p14"
 ---
 
 # Adepta Sororitas (DH1)
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 Blood of Martyrs has another version of this career: [Battle Sister](battle-sister-dh1.md).
 
@@ -469,3 +473,44 @@ These name this career in their requirements; packages open to any career are in
 
 - [Blessed Birth](../background-packages/blessed-birth.md)
 - [Denounced and Condemned](../background-packages/denounced-and-condemned.md)
+
+<!-- errata -->
+
+## Errata and FAQ
+
+The Adepta Sororitas starting gear should list feudal plate as an option instead of “feral plate.”
+
+The Cantus rank on page 44 should list the [Charm](../skills/charm-skill.md) skill only once, and the Common Lore (Ecclesirachy) advance should instead be Common Lore (Ecclesirachy) +10 with a prerequisite of Common Lore (Ecclesirachy).
+
+The Nunciate rank on page 46 should list Secret Tongue (Administratum) +10 with a prequisite of Secret Tongue (Administratum) instead of Secret Tongue (Administratum) +20.
+
+The Eloheim rank’s Intimidate +10 advance on page 48 should list a prerequisite of Intimidate.
+
+Suffer Not the Unclean on page 50 should not be labeled as a talent.
+
+The chart of Adepta Sororitas Ranks on page 42 is incorrect. It should be as shown here:
+
+| Rank | XP level |
+|---|---|
+| Cantus | 500–999 |
+| Novice | 0–499 |
+| Constantia | 1,000–1,999 |
+| Diologous | 2,000–2,999 |
+| Hospitaller | 2,000–2,999 |
+| Militant | 2,000–2,999 |
+| Famula | 3,000–5,999 |
+| Curia | 3,000–5,999 |
+| Elohiem | 3,000–5,999 |
+| Nunciate | 6,000–7,999 |
+| Almoness | 6,000–7,999 |
+| Celestian | 6,000–7,999 |
+| Superior | 8,000–9,999 |
+| Legatine | 10,000–14,999 |
+
+_Source: DH1 Errata v3.0, p. 13_
+
+The Elohiem Advance Table on page 48 should not have Pure Faith listed as a prerequisite for Silent Move, instead there should be no prerequisite.
+
+_Source: DH1 Errata v3.0, p. 14_
+
+<!-- /errata -->

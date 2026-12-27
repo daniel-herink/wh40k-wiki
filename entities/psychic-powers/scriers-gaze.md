@@ -9,9 +9,12 @@ tags: [psychic-power, divination, line-ow, line-dh2]
 sources:
   - "ow/ow-core-rulebook p233"
   - "dh2/dh2-core-rulebook p205"
+  - "dh2/dh2-dark-heresy-2nd-ed-faq-v12 p12"
 ---
 
 # Scrier's Gaze
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 Discipline: [Divination](../psychic-disciplines/divination.md)
 
@@ -60,3 +63,25 @@ To begin the ritual, the psyker must spend at least thirty minutes using assorte
 | 4+ | Enemy Plans: The psyker breaks through the veil of time, seeing an area and the countless possible outcomes of conflicts within it. He is aware of all previous effects, and also knows details of the plots any enemy leaders are planning. |
 
 _Source: DH2 Core Rulebook, p. 205_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+Concerning the psychic power Scrier’s Gaze (page 204):
+
+**Question:** With 1 degree of success, how far away could the key action or enemy foe be located and still be within the bounds of the power?
+
+**Answer:** It should be nearby, such as within the same hab block or starship deck (roughly several hundred metres).
+
+**Question:** With 2 degrees of success, what defines a wide area?
+
+**Answer:** Tens of kilometres in range roughly, enough to envision an area normally only viewable in its entirety from a high altitude.
+
+**Question:** Would using this power be detectable by others?
+
+**Answer:** Yes. An enemy could determine a psyker is scrying for information through the [Psyniscience](../skills/psyniscience-skill.md) skill for example; the wider the range of the scrying attempt, the more enemies who could detect the psyker’s action. Other nominal allies such as witch hunters could also detect this, with possibly detrimental results.
+
+_Source: DH2 Errata and FAQ v1.2, p. 12_
+
+<!-- /errata -->

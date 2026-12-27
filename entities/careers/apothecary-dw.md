@@ -10,9 +10,12 @@ sources:
   - "dw/dw-corerulebook p69"
   - "dw/dw-corerulebook p70"
   - "dw/dw-corerulebook p71"
+  - "dw/dw-living-errata-v1-1 p2"
 ---
 
 # Apothecary (DW)
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 ## Description
 
@@ -163,3 +166,15 @@ Rank 8, 45,000–49,999 xp.
 | [Sound Constitution](../talents/sound-constitution.md) | 1,000 | Talent | — |
 
 _Source: DW Core Rulebook, p. 70–71_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+Apothecary Advances (pages 69-70): The Hardy Talent advance in the Rank 1 Advances table should cost 100 xp.
+
+Create Toxins (page 69): Add the following to the end of the section: “Toxins created by the Apothecary using this special ability are able to bypass immunities to the [Toxic](../qualities/toxic-quality.md) Quality possessed by some creatures such as Tyranids. This exception only works when the toxin is used against the particular enemy that the Apothecary had selected when creating toxins. Creatures with the Undying Trait and the Machine Trait are immune to toxins created by this ability.”
+
+_Source: DW Living Errata v1.1, p. 2_
+
+<!-- /errata -->

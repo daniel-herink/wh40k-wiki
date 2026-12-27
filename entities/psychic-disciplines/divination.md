@@ -16,9 +16,12 @@ sources:
   - "bc/bc-broken-chains-additional-characters-high-res p2"
   - "ow/ow-core-rulebook p232"
   - "dh2/dh2-core-rulebook p204"
+  - "rt/rt-errata-v-1-4-hq p5"
 ---
 
 # Divination
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 36 powers in 6 game lines. A number is the xp cost. DH1 has no cost per power, so its column gives the Threshold (T).
 
@@ -150,3 +153,13 @@ _Source: DH2 Core Rulebook, p. 204_
 Some Divination powers allow a psyker to see visions of the past or future. Because these powers function primarily in a narrative fashion, their use could pose difficulties; no matter how well he prepares, no GM can be certain of how the events of the game will proceed. GMs have options when it comes to adjudicating players’ use of these powers. It is helpful to first determine what the player is trying to accomplish through using the power. Depending on this it may not be necessary for the GM to describe the character’s visions in detail. In some cases, it is sufficient to grant the psyker a bonus to any tests to which his vision is relevant. Another difficulty comes from the very nature of divination. Investigations are a major part of DARK HERESY, and it would not do to allow an Acolyte to solve a mystery through the single use of a psychic power. Fortunately for the GM, the Warp and fate are fickle and mutable things. The GM can and should be vague in his descriptions of revealed visions; faces, environments, and other details can be hazy and indistinct. Bearing this in mind, the GM can provide enough information to assist the player, without giving away any plot-breaking details. The GM should also remember that the psyker does not necessarily see visions pertaining to his goal. However, GMs should take care to ensure that a player gains something through successful use of Divination powers. Any use of psychic ability includes an element of risk, though; visions are often devoid of context, which poses the danger of acting on incomplete information. In the end, GMs should view players’ use of Divination not as a problem, but as an opportunity. The GM has complete control, ultimately, over what information players obtain. By giving some thought to it, a GM can provide information to keep the players on the right track, or even introduce new plot seeds, without making things too easy.
 
 _Source: DH2 Core Rulebook, p. 205_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+Divination Imperial Tarot Techniques (page 168): In Table 6-9: Divination Imperial Tarot Techniques, the Focus Power Tests should be listed as follows: Psycholocation: Psyniscience Foreshadow: Willpower In Harm’s Way: Willpower Augury: Psyniscience Psychometry: Psyniscience Divining the Future: Psyniscience Walking the Path: Psyniscience Blessed by the Emperor: Psyniscience
+
+_Source: RT Living Errata v1.4, p. 5_
+
+<!-- /errata -->

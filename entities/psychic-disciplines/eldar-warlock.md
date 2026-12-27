@@ -12,9 +12,12 @@ sources:
   - "rt/rt-eldar-character-guide p61"
   - "dh2/dh2-core-rulebook p415"
   - "dh2/dh2-enemies-without p111"
+  - "dh2/dh2-dark-heresy-2nd-ed-faq-v12 p5"
 ---
 
 # Eldar Warlock
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 5 powers in 2 game lines. A number is the xp cost.
 
@@ -53,3 +56,17 @@ The Eldar are a race with immense psychic potential, and the finesse and subtlet
 - **Push:** The psyker uses his full Psy Rating plus a number of his choice up to 4. If he rolls doubles or fails his Focus Power Test, he must roll on Table 6–4: [Perils of the Warp](../psychic-rules/psychic-phenomena.md) (see page 161 of the ROGUE TRADER Core Rulebook), adding +15 per point by which he increased his Psy Rating when he decided to Push.
 
 _Source: RT The Navis Primer, p. 122_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+Eldar Warlock (page 414): Replace the shuriken pistol profile with the following:
+
+| Weapon | Class | Rng | RoF | Dmg | Pen | Clip | Rld | Wt | Avl | Special |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Shuriken Pistol | Pistol | 30m | S/3/– | 1d10+4 (R) | 3 | 60 | 1 Full | 2.5 Kg | VR | [Razor Sharp](../qualities/razor-sharp-quality.md), [Reliable](../qualities/reliable-quality.md) |
+
+_Source: DH2 Errata and FAQ v1.2, p. 5_
+
+<!-- /errata -->

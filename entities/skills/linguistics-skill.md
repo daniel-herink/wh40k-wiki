@@ -13,9 +13,12 @@ sources:
   - "dh2/dh2-core-rulebook p107"
   - "dh2/dh2-core-rulebook p108"
   - "dh2/dh2-dark-heresy-2nd-ed-faq-v12 p2"
+  - "dh2/dh2-dark-heresy-2nd-ed-faq-v12 p9"
 ---
 
 # Linguistics
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 **Covers these skills of earlier game lines:** [Ciphers](ciphers-skill.md), [Literacy](literacy-skill.md), [Secret Tongue](secret-tongue-skill.md), [Speak Language](speak-language-skill.md)
 
@@ -145,3 +148,19 @@ _Source: DH2 Core Rulebook, p. 107–108_
 Linguistics (page 106): Replace the second sentence with “Specialities determine the languages a specific character knows well, such as the Low Gothic of the masses, a feral world’s regional dialect, or even a xenos tongue.”
 
 _Source: DH2 Errata and FAQ v1.2, p. 2_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+**Question:** If a character has no Linguistics skills (page 106), how does he read or write at all? Wouldn’t everyone have the Linguistics (Low Gothic) skill, for example, in order to communicate?
+
+**Answer:** It is assumed all humans in Dark Heresy are functionally literate and able to communicate verbally with other humans at a basic level (unless stated otherwise). This allows for normal conversation and comprehension, such as would be done during the vast majority of an Acolyte’s life. Linguistics as a skill represents levels of expertise in that language, even if it is the common tongue found across the Imperium of Low Gothic. Possessing Linguistics (Low Gothic) would indicate the ability to do more than simply talk normally, such as being able to comprehend a lengthy diatribe found in an underhive or communicate with the survivors of a long-lost colony.
+
+**Question:** How does the Linguistics skill (page 106) and the Trade (Linguist) talent on page 118 differ? They both seem to cover the same ability and subject matter.
+
+**Answer:** The Linguistics skill represents careful study of one specific language or writing of his choosing, which is represented in the Specialisation applied. As a note, this is beyond the functional literacy that essentially every member of the Imperium possesses, so that Guardsmen of the Astra Militarum can obey basic orders, for example. The skill also represents greater mastery of the subject matter, such as following complex literary allusions or crafting a witty rejoinder filled with flowery metaphors. Any hiver can scribble a simple label on an container or vox a warning across his hab that all comprehend, even without any ranks in Linguistics. Trade (Linguist) is more concerning the study and analysis of language itself rather than learning to read and write one specific tongue. With this skill, an Acolyte can detect similarities with one language to others, trace a dead language back to its original source, or deconstruct a language into root origins. Rather than gaining master of a specific language, this skill allows the Acolyte to possibly gain insight into totally unfamiliar languages or even create brand new ones which the warband could use as verbal or written shorthand to confound its enemies.
+
+_Source: DH2 Errata and FAQ v1.2, p. 9_
+
+<!-- /errata -->

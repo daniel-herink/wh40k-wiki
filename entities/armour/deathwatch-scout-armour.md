@@ -8,9 +8,12 @@ lines: [dw]
 tags: [armour, line-dw]
 sources:
   - "dw/dw-ritesofbattle p148"
+  - "dw/dw-living-errata-v1-1 p8"
 ---
 
 # Deathwatch Scout Armour
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 ## Stats by game line
 
@@ -32,3 +35,13 @@ Based on the scout armour fielded by all Space Marine Chapters, Deathwatch Scout
   - If the wearer gets stunned, the cogitator will inject him with a cocktail of stimulants within 1d5 rounds, which will negate the stun effects.
 
 _Source: DW Rites of Battle, p. 143_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+Deathwatch Scout Armour (page 142): Add the following sentence to the end of the description: “Deathwatch Scout Armour does not inflict a penalty to [Silent Move](../skills/silent-move-skill.md) and [Concealment](../skills/concealment-skill.md) Skill Tests based on AP (see page 160 in the Deathwatch Rulebook).”
+
+_Source: DW Living Errata v1.1, p. 8_
+
+<!-- /errata -->

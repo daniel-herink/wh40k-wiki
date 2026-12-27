@@ -14,9 +14,14 @@ sources:
   - "dh1/dh1-core-rulebook p48"
   - "dh1/dh1-core-rulebook p49"
   - "dh1/dh1-core-rulebook p50"
+  - "dh1/dh1-darkheresy-errata-v3-0 p2"
+  - "dh1/dh1-darkheresy-errata-v3-0 p3"
+  - "dh1/dh1-darkheresy-errata-v3-0 p4"
 ---
 
 # Adept (DH1)
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 ## Description
 
@@ -419,3 +424,45 @@ These name this career in their requirements; packages open to any career are in
 - [Thy Name I Keep](../background-packages/thy-name-i-keep.md)
 - [Underhive Merchant](../background-packages/underhive-merchant.md)
 - [Void Commercia](../background-packages/void-commercia.md)
+
+<!-- errata -->
+
+## Errata and FAQ
+
+Scholar Advances on page 47 should include the [Speak Language](../skills/speak-language-skill.md) (High Gothic) +10 skill at a cost of 100 xp.
+
+_Source: DH1 Errata v3.0, p. 2_
+
+ADEPT (Page 24) Starting Skills: Speak Language (Low Gothic) (Int) Literacy (Int) Trade (Copyist) (Int) or Trade (Valet) (Int) Common Lore (Imperium) (Int) Scholastic Lore (Legend) (Int) or Common Lore (Tech) (Int) Starting Talents: Melee Weapon Training (Primitive) or Pistol Training (SP) Light Sleeper or Resistance (Cold) Sprint or Unremarkable
+
+_Source: DH1 Errata v3.0, p. 3_
+
+ADEPT ADVANCES Archivist Advances on page 45 should include the [Common Lore](../skills/common-lore-skill.md) (Imperium) skill at a cost of 100 xp, the Common Lore (Tech) skill at a cost of 100 xp, the [Literacy](../skills/literacy-skill.md) skill at a cost of 100 xp, the [Trade](../skills/trade-skill.md) (Copyist) skill at a cost of 100 xp, and the Light Sleeper talent at a cost of 100 xp.
+
+Scrivener Advances on page 45 should not include the Trade (Copyist) talent.
+
+Scrivener Advances on page 45 should include the [Ciphers](../skills/ciphers-skill.md) (Acolyte) skill at a cost of 100 xp.
+
+Scribe Advances on page 46 should not include the [Common Lore](../skills/common-lore-skill.md) (Tech) skill.
+
+Scribe Advances on page 46 should include the [Ciphers](../skills/ciphers-skill.md) (Acolyte) +10 skill at a cost of 100 xp, and the [Secret Tongue](../skills/secret-tongue-skill.md) (Acolyte) skill at a cost of 100 xp.
+
+Inditor Advances on page 46 should include the [Secret Tongue](../skills/secret-tongue-skill.md) (Acolyte) +10 skill at a cost of 100 xp.
+
+Chirurgeon Advances on page 47 should include the [Secret Tongue](../skills/secret-tongue-skill.md) (Acolyte) +10 skill at a cost of 100 xp.
+
+Scholar Advances on page 47 should include the [Forbidden Lore](../skills/forbidden-lore-skill.md) (The Black Library) skill at a cost of 300 xp.
+
+Lexographer Advances on page 48 should include the [Ciphers](../skills/ciphers-skill.md) (Acolyte) +20 skill at a cost of 100 xp, the [Secret Tongue](../skills/secret-tongue-skill.md) (Acolyte) +20 skill at a cost of 100 xp, and the Good Reputation (Administratum) talent at a cost of 200 xp.
+
+Loremaster Advances on page 48 should include the Peer (Inquisition) talent at a cost of 300 xp.
+
+Comptroller Advances on page 48 should include the [Secret Tongue](../skills/secret-tongue-skill.md) (Acolyte) +20 skill at a cost of 100 xp.
+
+Logister Advances on page 49 should include the Peer (Inquisition) talent at a cost of 200 xp.
+
+Sage Advances on page 49 should include the [Forbidden Lore](../skills/forbidden-lore-skill.md) (The Black Library) +10 skill at a cost of 300 xp.
+
+_Source: DH1 Errata v3.0, p. 4_
+
+<!-- /errata -->

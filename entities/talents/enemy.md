@@ -16,9 +16,12 @@ sources:
   - "bc/bc-core-rulebook p124"
   - "ow/ow-core-rulebook p144"
   - "dh2/dh2-core-rulebook p127"
+  - "dh2/dh2-dark-heresy-2nd-ed-faq-v12 p3"
 ---
 
 # Enemy
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 ## Requirements by game line
 
@@ -81,3 +84,13 @@ Same text in: OW Core Rulebook, p. 144.
 The opposite of Peer (see page 130); the Acolyte is particularly despised and possibly hunted by a specific social group or organisation, heretical cult, or xenos race. He suffers an additional –10 penalty to Fellowship and Influence tests when dealing with this group, and the GM can use them to complicate his life from time to time. Unlike other talents, Enemy does not cost any xp to purchase and cannot be taken as an advance. Instead the GM and player can agree to award it when appropriate to the adventure or campaign. It can be removed with the approval of the GM, if the character has redeemed himself with the group in question. The Enemy talent can be awarded multiple times for the same group, in which case it should be listed as Enemy (X), with X equalling the number of times the talent has been awarded. This can be used to represent groups who particularly hate the Acolyte and want to see him dead. In game terms, the penalty to Fellowship tests increases to –10 times X.
 
 _Source: DH2 Core Rulebook, p. 127_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+Enemy (page 126): Replace the last sentence in the last paragraph with “In game terms, the penalty to Fellowship and Influence tests increases to –10 times X.”
+
+_Source: DH2 Errata and FAQ v1.2, p. 3_
+
+<!-- /errata -->

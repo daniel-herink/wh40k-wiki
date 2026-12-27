@@ -11,9 +11,12 @@ sources:
   - "dh1/dh1-the-inquisitor-s-handbook p13"
   - "dh1/dh1-the-inquisitor-s-handbook p14"
   - "dh1/dh1-the-inquisitor-s-handbook p15"
+  - "dh1/dh1-darkheresy-errata-v3-0 p13"
 ---
 
 # Mind Cleansed
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 ## At a glance
 
@@ -99,3 +102,13 @@ There are things too dangerous to know, lives too heinous to continue and there 
 One day you awoke having been remade at the whim of another. Your mind is little more than a house filled with locked rooms that you cannot enter, and there are a thousand questions about yourself that you simply cannot answer. You cannot remember how you acquired or where you learned the knowledge and skills you possess. Sometimes you are shocked by the things you can do. You have a yawning emptiness inside you where others have memories of their past and, as a result, you feel separated from those around you, cast adrift in social situations as if they are happening to somebody else. The Inquisition’s service is all you know, but you also know they do not really trust you—why should they? After all you don’t trust yourself; for all you know you were once the very kind of monster you now hunt. The shadow in your mind is always there, lurking at the back of your mind, shapeless and formless, visible with horrible clarity for that split second when you awake screaming, only to melt away again to nothingness, like sand through your fingers.
 
 _Source: DH1 The Inquisitor's Handbook, p. 12–15_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+In Table 1-3: Shards of Memory on page 14, “The Throne of Blood” should occur on a d100 roll of 62-71.
+
+_Source: DH1 Errata v3.0, p. 13_
+
+<!-- /errata -->

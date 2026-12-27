@@ -13,9 +13,12 @@ sources:
   - "bc/bc-core-rulebook p141"
   - "ow/ow-core-rulebook p156"
   - "dh2/dh2-core-rulebook p136"
+  - "dh2/dh2-dark-heresy-2nd-ed-faq-v12 p3"
 ---
 
 # Daemonic
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 Trait of the same name with other rules: [Daemonic (Mount)](daemonic-mount.md).
 
@@ -57,3 +60,13 @@ Same text in: OW Core Rulebook, p. 156.
 Daemonic creatures are denizens of the Warp, but can manifest in real space either through sheer strength of will, hunger, or occult rituals. Creatures with this trait increase their Toughness bonus against all damage by the number indicated in the parentheses (X), in the same manner as an Unnatural Characteristic (see page 139), and stack if the latter also increases Toughness. This increase is negated by damage inflicted from force weapons, psychic powers, holy attacks, or other creatures with this trait. Daemonic creatures also have the Undying trait, and gain benefits when using psychic powers as detailed in Chapter VI: Psychic Powers.
 
 _Source: DH2 Core Rulebook, p. 136_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+Daemonic (page 135): Replace the last sentence with the following: “Daemonic creatures are also immune to disease and poison, gain the Undying trait, and gain benefits when using psychic powers as detailed in Chapter VI: Psychic Powers.”
+
+_Source: DH2 Errata and FAQ v1.2, p. 3_
+
+<!-- /errata -->

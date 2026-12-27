@@ -10,9 +10,12 @@ sources:
   - "dh2/dh2-core-rulebook p67"
   - "dh2/dh2-core-rulebook p68"
   - "dh2/dh2-dark-heresy-2nd-ed-faq-v12"
+  - "dh2/dh2-dark-heresy-2nd-ed-faq-v12 p8"
 ---
 
 # Desperado (DH2)
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 Dark Heresy 2nd edition [role](roles.md).
 
@@ -79,3 +82,19 @@ Some people have the ability to survive and thrive in any strata of society. Tha
 - **Talents:** [Catfall](../talents/catfall.md), [Clues from the Crowds](../talents/clues-from-the-crowds.md), [Constant Vigilance](../talents/constant-vigilance.md), [Contact Network](../talents/contact-network.md), [Cover-Up](../talents/cover-up.md), [Face in a Crowd](../talents/face-in-a-crowd.md), [Keen Intuition](../talents/keen-intuition.md), [Leap Up](../talents/leap-up.md)
 
 _Source: DH2 Core Rulebook, p. 67–68_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+**Question:** Could a Desperado use this ability with a pistol weapon that has no single shot RoF value, and could only be fired in semiautomatic or full auto burst?
+
+**Answer:** Yes. He can still only score a single hit however, no matter how many degrees of success he scores.
+
+**Question:** Does the Standard Attack made as part of Move and Shoot count as an action with the Attack subtype?
+
+**Answer:** Yes. Even though it is made as a Free Action, it does indeed count as having the Attack subtype.
+
+_Source: DH2 Errata and FAQ v1.2, p. 8_
+
+<!-- /errata -->

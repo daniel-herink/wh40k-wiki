@@ -11,9 +11,12 @@ sources:
   - "bc/bc-core-rulebook p133"
   - "ow/ow-core-rulebook p153"
   - "dh2/dh2-core-rulebook p133"
+  - "dh2/dh2-dark-heresy-2nd-ed-faq-v12 p10"
 ---
 
 # Thunder Charge
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 ## Requirements by game line
 
@@ -43,3 +46,15 @@ Same text in: OW Core Rulebook, p. 153.
 The Acolyte charges into combat using his body as an additional weapon. Driven by his rage and momentum, the impact of such a charge can knock foes flying or bring them to their knees. When he makes a Charge action, he can barrel through enemies to get to his target. The character makes an Opposed Strength test against each foe in his way (those who his movement would take him past or through). Each foe that loses the Opposed test is knocked Prone. After resolving these Opposed tests, the character’s Charge action resolves against his original target as normal.
 
 _Source: DH2 Core Rulebook, p. 133_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+**Question:** What happens if a character who is using Thunder Charge (page 132) fails one of the Opposed Strength tests against the enemies he is attempting to charge through?
+
+**Answer:** His movement stops immediately, but he can resolve the Charge action against the foe that refused to budge.
+
+_Source: DH2 Errata and FAQ v1.2, p. 10_
+
+<!-- /errata -->

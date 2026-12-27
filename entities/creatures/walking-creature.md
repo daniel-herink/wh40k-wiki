@@ -10,9 +10,12 @@ sources:
   - "dh1/dh1-core-rulebook p350"
   - "dh1/dh1-core-rulebook p351"
   - "rt/rt-the-navis-primer p110"
+  - "dh1/dh1-darkheresy-errata-v3-0 p3"
 ---
 
 # Walking Creature
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 **Group:** [Beasts and monsters](../creature-categories/beasts-and-monsters.md)
 
@@ -92,3 +95,13 @@ _Source: RT The Navis Primer, p. 110_
 Unusually-sized rodents, loyal canids, sinister golden monkeys—these are just the more mundane types of walking creature that can be used as a base into Psychic Familiars.
 
 _Source: RT The Navis Primer, p. 110_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+Flying Creature and Walking Creature on page 349 should not include the word “Special” in their damage descriptions, and both should have the Natural Weapon trait.
+
+_Source: DH1 Errata v3.0, p. 3_
+
+<!-- /errata -->

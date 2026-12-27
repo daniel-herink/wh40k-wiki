@@ -8,9 +8,12 @@ lines: [dh2]
 tags: [creature, heretics-and-cultists, line-dh2]
 sources:
   - "dh2/dh2-enemies-within p89"
+  - "dh2/dh2-dark-heresy-2nd-ed-faq-v12 p6"
 ---
 
 # Bloodborne Auguras
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 **Group:** [Heretics and cultists](../creature-categories/heretics-and-cultists.md)
 
@@ -59,3 +62,17 @@ Some are so wholly consumed that they allow the boneweed to permanently embed it
 Yet such visions come at a terrible price, for they must constantly slake their thirst for fresh blood in order to feed the burrowing parasitic vines. Other afflicted lock to them, recklessly sacrificing themselves to satisfy the calls for slaughter radiating from the corrupted bodies of these twisted and tortured souls.
 
 _Source: DH2 Enemies Within, p. 89_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+Bloodborn Auguras (page 88): Replace the Imbedded Boneweed Whip profile with the following:
+
+| Weapon | Class | Rng | RoF | Dmg | Pen | Clip | Rld | Wt | Avl | Special |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Imbedded Boneweed Whip | Melee | 3m | — | 1d10+4 (R), SB | 1 | — | — | 2 Kg | SC | [Flexible](../qualities/flexible-quality.md), [Razor Sharp](../qualities/razor-sharp-quality.md) |
+
+_Source: DH2 Errata and FAQ v1.2, p. 6_
+
+<!-- /errata -->

@@ -14,9 +14,13 @@ sources:
   - "ow/ow-core-rulebook p355"
   - "dh2/dh2-enemies-beyond p106"
   - "dh2/dh2-enemies-beyond p107"
+  - "dh1/dh1-darkheresy-errata-v3-0 p3"
+  - "bc/bc-errata-english-cs3-hq p4"
 ---
 
 # Bloodletter
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 **Group:** [Daemons of Khorne](../creature-categories/daemons-of-khorne.md)
 
@@ -252,3 +256,17 @@ Each Bloodletter collects skulls for its master through the use of their mighty 
 As with all of Khorne’s influence, there are very few instances of Bloodletters appearing upon the worlds of Askellon beyond the seven Crimson Incursions. The Askellian Ordo Malleus notes several cults that have had some success summoning singular or small groups of Bloodletters—always to the detriment of the summoners—but for the most part the people of the sector know nothing of their existence. The only story that persists is the “Red Men of Saint Daphon,” apparently a tale of a long-dead preacher who once won a great victory when she called eight red-clad warriors to her side. Some tell the story as if the powerful warriors were members of the Adeptus Astartes, whereas many more believe that Daphon called upon darker powers to ensure her victory. Elements of both the Ordo Malleus and the Adeptus Ministorum have tried to suppress the story, but it persists among many of the Low Worlds, often as a tale to frighten children lest the terrible Red Men reappear again.
 
 _Source: DH2 Enemies Beyond, p. 106–107_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+The Bloodletter on page 351 should have the following profile for its great axe: 2d10+5 R, Pen 4, Unwieldy.
+
+_Source: DH1 Errata v3.0, p. 3_
+
+Bloodletter (page 352): Replace the Hellblade profile with “(1d10+15 R; Pen 10; Balanced, Power Field, weapon deals +2 Damage for each foe it kills).”
+
+_Source: BC Errata, p. 4_
+
+<!-- /errata -->

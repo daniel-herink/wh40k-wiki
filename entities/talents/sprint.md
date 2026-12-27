@@ -13,9 +13,12 @@ sources:
   - "bc/bc-core-rulebook p132"
   - "ow/ow-core-rulebook p152"
   - "dh2/dh2-core-rulebook p132"
+  - "dh2/dh2-dark-heresy-2nd-ed-faq-v12 p10"
 ---
 
 # Sprint
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 ## Requirements by game line
 
@@ -53,3 +56,15 @@ Same text in: BC Core Rulebook, p. 132; OW Core Rulebook, p. 152.
 The Acolyte moves at great speeds, and when taking a Full Move action can move an extra number of metres equal to his Agility bonus. Additionally, whenever he takes a Run action, he may move double the normal distance. If he did so in the previous round, however, he suffers 1 level of Fatigue.
 
 _Source: DH2 Core Rulebook, p. 132_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+**Question:** When using the Sprint talent (page 131), does the user gain Fatigue from either use, or just the latter?
+
+**Answer:** Only after Running double distance (second use).
+
+_Source: DH2 Errata and FAQ v1.2, p. 10_
+
+<!-- /errata -->

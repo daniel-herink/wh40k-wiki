@@ -8,9 +8,12 @@ lines: [dh2]
 tags: [vehicle, civilian-and-utility-vehicles, line-dh2]
 sources:
   - "dh2/dh2-forgotten-gods p51"
+  - "dh2/dh2-dark-heresy-2nd-ed-faq-v12 p5"
 ---
 
 # The Black Reaver
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 **Group:** Civilian and utility vehicles
 
@@ -56,3 +59,17 @@ Four shard cannons on modified sponson mounts on either side of the vehicle. Eac
 Frohrn rules his wandering tribe from the deck of a heavilymodified cargo conveyor that serves as a mobile fortress and strongpoint. From it, he attacks less well-guarded caravans with near impunity. The vehicle bristles with weapons, its flanks studded with gun ports housing the muzzles of ancient cannons, modified to use the ubiquitous shards of primordial glass as ammunition. The prow of its armoured and enclosed cockpit thrusts forward like a belligerent jaw, while the below-deck spaces are crammed with ferocious barbarian warriors. The reputation of the barbarian king’s personal vehicle has spread across the wastes, and when the bulky outline of the Reaver appears above the horizon there are few Desoleum caravans that do not abandon their route for immediate evasive manoeuvres.
 
 _Source: DH2 Forgotten Gods, p. 51_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+The Black Reaver (page 50): Replace the Shard Cannon profile with the following:
+
+| Weapon | Class | Rng | RoF | Dmg | Pen | Clip | Rld | Wt | Avl | Special |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Shard Cannon | Heavy | 60m | S/–/– | 1d10+10 (R) | 1 | 10 | 1 Full | 60 Kg | ER | [Inaccurate](../qualities/inaccurate-quality.md), [Recharge](../qualities/recharge-quality.md), [Tearing](../qualities/tearing-quality.md), [Unreliable](../qualities/unreliable-quality.md) |
+
+_Source: DH2 Errata and FAQ v1.2, p. 5_
+
+<!-- /errata -->

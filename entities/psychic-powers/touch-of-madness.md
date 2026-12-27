@@ -9,9 +9,12 @@ tags: [psychic-power, minor-psychic-powers, telepathy, line-dh1, line-rt]
 sources:
   - "dh1/dh1-core-rulebook p169"
   - "rt/rt-converted-dark-heresy-psychic-powers p3"
+  - "dh1/dh1-darkheresy-errata-v3-0 p10"
 ---
 
 # Touch of Madness
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 Discipline: [Minor Psychic Powers](../psychic-disciplines/minor-psychic-powers.md), [Telepathy](../psychic-disciplines/telepathy.md)
 
@@ -42,3 +45,13 @@ _Source: DH1 Core Rulebook, p. 169_
 You reach into the mind of a target within Range and force the target to experience images of utter insanity. The target is entitled to an Opposed Willpower Test to resist this Technique. If he fails, he must roll 1d100 on the Mental Trauma table, adding 10 to his roll for every degree of failure. If he fails by three or more degrees, he is Stunned for a number of Rounds equal to this Technique’s effective Psy Rating, and gains an equal number of Insanity Points. Overbleed 10: Increase this Technique’s effective Psy Rating by 1 OR the user gains a +10 bonus on his Opposed Willpower Test OR you may select an additional target within Range to be affected.
 
 _Source: RT Converted Dark Heresy Psychic Powers (fan), p. 3_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+Touch of Madness on page 168 should have the first sentence of its description replaced with: “You reach into the mind of a target within range and force the target to experience images of utter insanity.”
+
+_Source: DH1 Errata v3.0, p. 10_
+
+<!-- /errata -->

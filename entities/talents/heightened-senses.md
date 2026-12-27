@@ -12,9 +12,12 @@ sources:
   - "dw/dw-corerulebook p121"
   - "bc/bc-core-rulebook p126"
   - "ow/ow-core-rulebook p146"
+  - "dh1/dh1-darkheresy-errata-v3-0 p7"
 ---
 
 # Heightened Senses
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 ## Requirements by game line
 
@@ -55,3 +58,13 @@ Either genetics or augmetics have rendered one of the character’s senses super
 _Source: BC Core Rulebook, p. 126_
 
 Same text in: OW Core Rulebook, p. 146.
+
+<!-- errata -->
+
+## Errata and FAQ
+
+The Heightened Senses talent on page 117 should include the addition: “Note that Heightened Senses (Sight) does not add its bonus to Ballistic Skill tests.”
+
+_Source: DH1 Errata v3.0, p. 7_
+
+<!-- /errata -->

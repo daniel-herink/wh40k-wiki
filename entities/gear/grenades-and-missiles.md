@@ -35,6 +35,13 @@ sources:
   - "rt/rt-the-fringe-is-yours"
   - "rt/rt-the-soul-reaver"
   - "rt/rt-twilight-crusade"
+  - "rt/rt-errata-v-1-4-hq p3"
+  - "rt/rt-errata-v-1-4-hq p4"
+  - "rt/rt-errata-v-1-4-hq p9"
+  - "dw/dw-living-errata-v1-1 p8"
+  - "ow/ow-only-war-living-errata-v1-0-hqfin p2"
+  - "dw/dw-living-errata-v1-1 p12"
+  - "dw/dw-living-errata-v1-1 p14"
 ---
 
 # Grenades, Missiles and Explosives
@@ -253,6 +260,22 @@ _Source: DW Rites of Battle, p. 137 (described under “Astartes Anti-plant Gren
 
 - *Only vs. plant life (DW Rites of Battle, p. 148)
 
+<!-- errata -->
+
+### Errata and FAQ
+
+**Optional profile with fewer dice** (the GM decides whether to use this set):
+
+| Name | Class | Range | RoF | Dam | Pen | Special | Wt | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|
+| Astartes Anti-Plant Grenade | Thrown | SBx3 | S/–/– | 3d10 E† | 0 | [Blast](../qualities/blast-quality.md) (3) | 0.5 | 18 | — |
+
+† Only vs. plant life
+
+_Source: DW Living Errata v1.1, p. 14_
+
+<!-- /errata -->
+
 ## Astartes Anti-Plant Missile
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Req | Renown |
@@ -269,6 +292,22 @@ _Source: DW Rites of Battle, p. 137 (described under “Astartes Anti-plant Gren
 
 - *Only vs. plant life (DW Rites of Battle, p. 148)
 
+<!-- errata -->
+
+### Errata and FAQ
+
+**Optional profile with fewer dice** (the GM decides whether to use this set):
+
+| Name | Class | Range | RoF | Dam | Pen | Special | Wt | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|
+| Astartes Anti-Plant Missile | — | — | — | 5d10 E† | 0 | [Blast](../qualities/blast-quality.md) (5) | 1 | 25 | — |
+
+† Only vs. plant life
+
+_Source: DW Living Errata v1.1, p. 14_
+
+<!-- /errata -->
+
 ## Astartes Blind Grenade
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Req | Renown |
@@ -280,6 +319,20 @@ _Source: DW Rites of Battle, p. 137 (described under “Astartes Anti-plant Gren
 Blind grenades explode with a burst of dense dark grey smoke including IR bafflers and broad-band EM spectrum chaff, all designed to block eyesight and even advanced visual detection. The effect is short-lived, but while it lasts provides excellent cover for advancing forces. The effects of this grenade last for 1d10 Rounds (shorter in conditions such as prevailing winds or industrial ventilation).
 
 _Source: DW Core Rulebook, p. 151_
+
+<!-- errata -->
+
+### Errata and FAQ
+
+**Optional profile with fewer dice** (the GM decides whether to use this set):
+
+| Name | Class | Range | RoF | Dam | Pen | Special | Wt | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|
+| Astartes Blind Grenade | Thrown | SBx3 | S/–/– | – | 0 | [Smoke](../qualities/smoke-quality.md) | 0.8 | 10 | – |
+
+_Source: DW Living Errata v1.1, p. 12_
+
+<!-- /errata -->
 
 ## Astartes Frag Grenade
 
@@ -313,6 +366,22 @@ _Source: BC Core Rulebook, p. 160_
 
 - † Frag and krak grenades are standard issue; frag and krak missile supplies are included with any missile launcher. Requisition value is only for evaluating requests deemed "excessive". (DW Core Rulebook, p. 151)
 
+<!-- errata -->
+
+### Errata and FAQ
+
+**Optional profile with fewer dice** (the GM decides whether to use this set):
+
+| Name | Class | Range | RoF | Dam | Pen | Special | Wt | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|
+| Astartes Frag Grenade | Thrown | SBx3 | S/–/– | 2d10+2 X | 0 | [Blast](../qualities/blast-quality.md) (4) | 0.8 | 1† | – |
+
+† Frag and krak grenades are standard issue; frag and krak missile supplies are included with any missile launcher. Requisition value is only for evaluating requests deemed “excessive”.
+
+_Source: DW Living Errata v1.1, p. 12_
+
+<!-- /errata -->
+
 ## Astartes Frag Missile
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Req | Renown |
@@ -329,6 +398,22 @@ _Source: DW Core Rulebook, p. 151 (described under “Astartes Frag Grenades and
 
 - † Frag and krak grenades are standard issue; frag and krak missile supplies are included with any missile launcher. Requisition value is only for evaluating requests deemed "excessive". (DW Core Rulebook, p. 151)
 
+<!-- errata -->
+
+### Errata and FAQ
+
+**Optional profile with fewer dice** (the GM decides whether to use this set):
+
+| Name | Class | Range | RoF | Dam | Pen | Special | Wt | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|
+| Astartes Frag Missile | – | – | – | 2d10 X | 4 | [Blast](../qualities/blast-quality.md) (5), [Devastating](../qualities/devastating-quality.md) (1) | 2 | 5† | – |
+
+† Frag and krak grenades are standard issue; frag and krak missile supplies are included with any missile launcher. Requisition value is only for evaluating requests deemed “excessive”.
+
+_Source: DW Living Errata v1.1, p. 12_
+
+<!-- /errata -->
+
 ## Astartes Incendiary Grenade
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Req | Renown |
@@ -341,6 +426,20 @@ Incendiary explosives are commonly employed to flush out enemies entrenched behi
 
 _Source: DW Core Rulebook, p. 151 (described under “Astartes Incendiary Grenades and Missiles”)_
 
+<!-- errata -->
+
+### Errata and FAQ
+
+**Optional profile with fewer dice** (the GM decides whether to use this set):
+
+| Name | Class | Range | RoF | Dam | Pen | Special | Wt | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|
+| Astartes Incendiary Grenade | Thrown | SBx3 | S/–/– | 1d10+4 E | 0 | [Blast](../qualities/blast-quality.md) (3) | 1 | 15 | – |
+
+_Source: DW Living Errata v1.1, p. 12_
+
+<!-- /errata -->
+
 ## Astartes Incendiary Missile
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Req | Renown |
@@ -352,6 +451,20 @@ _Source: DW Core Rulebook, p. 151 (described under “Astartes Incendiary Grenad
 Incendiary explosives are commonly employed to flush out enemies entrenched behind cover. These projectiles contain slow-burning promethium distillate that ignites when the grenade explodes. Any target within the Blast radius must succeed on an Agility Test or catch fire. Furthermore, the area remains on fire for another 1d5 Rounds as the promethium continues to burn. Anyone remaining within that area must continue to take Agility Tests or catch fire until the flames die.
 
 _Source: DW Core Rulebook, p. 151 (described under “Astartes Incendiary Grenades and Missiles”)_
+
+<!-- errata -->
+
+### Errata and FAQ
+
+**Optional profile with fewer dice** (the GM decides whether to use this set):
+
+| Name | Class | Range | RoF | Dam | Pen | Special | Wt | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|
+| Astartes Incendiary Missile | – | – | – | 1d10+3 E | 0 | [Blast](../qualities/blast-quality.md) (5) | 2 | 15 | – |
+
+_Source: DW Living Errata v1.1, p. 12_
+
+<!-- /errata -->
 
 ## Astartes Krak Grenade
 
@@ -385,6 +498,22 @@ _Source: BC Core Rulebook, p. 161_
 
 - † Frag and krak grenades are standard issue; frag and krak missile supplies are included with any missile launcher. Requisition value is only for evaluating requests deemed "excessive". (DW Core Rulebook, p. 151)
 
+<!-- errata -->
+
+### Errata and FAQ
+
+**Optional profile with fewer dice** (the GM decides whether to use this set):
+
+| Name | Class | Range | RoF | Dam | Pen | Special | Wt | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|
+| Astartes Krak Grenade | Thrown | SBx3 | S/–/– | 3d10+4 X | 6 | – | 0.8 | 1† | – |
+
+† Frag and krak grenades are standard issue; frag and krak missile supplies are included with any missile launcher. Requisition value is only for evaluating requests deemed “excessive”.
+
+_Source: DW Living Errata v1.1, p. 12_
+
+<!-- /errata -->
+
 ## Astartes Krak Missile
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Req | Renown |
@@ -401,6 +530,22 @@ _Source: DW Core Rulebook, p. 151 (described under “Astartes Krak Grenades and
 
 - † Frag and krak grenades are standard issue; frag and krak missile supplies are included with any missile launcher. Requisition value is only for evaluating requests deemed "excessive". (DW Core Rulebook, p. 151)
 
+<!-- errata -->
+
+### Errata and FAQ
+
+**Optional profile with fewer dice** (the GM decides whether to use this set):
+
+| Name | Class | Range | RoF | Dam | Pen | Special | Wt | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|
+| Astartes Krak Missile | – | – | – | 3d10+10 X | 8 | [Blast](../qualities/blast-quality.md) (1) | 2 | 5† | – |
+
+† Frag and krak grenades are standard issue; frag and krak missile supplies are included with any missile launcher. Requisition value is only for evaluating requests deemed “excessive”.
+
+_Source: DW Living Errata v1.1, p. 12_
+
+<!-- /errata -->
+
 ## Astartes Nova Grenade
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Req | Renown |
@@ -412,6 +557,20 @@ _Source: DW Core Rulebook, p. 151 (described under “Astartes Krak Grenades and
 Photo-visors and similar ocular protection are common among the Deathwatch’s foes. This more powerful version of a flash grenade was designed to overpower standard input filtering. Each sphere contains a minute amount of plasma suspended in carbon gas. When ignited, the resulting fusion is similar to the effect of a collapsing star, and the emitted light achieves an extreme absolute magnitude. However, the ability to thwart auto-senses is a double-edged sword for Battle-Brothers, and nova grenades must be strategically utilised lest they blind their own forces. In addition to taking damage from the shock wave, anyone within the Blast radius must make a Very Hard (–30) Toughness Test or be Blinded (see page 260) for 1d10 Rounds. Photo-visors, autosenses, and similar vision protection decreases this Test to Difficult (–10). Anyone within 20 metres of the detonation point must make a normal Toughness Test or be Blinded for 1d5 Rounds (identical to a flash grenade—vision protection works normally).
 
 _Source: DW Core Rulebook, p. 152_
+
+<!-- errata -->
+
+### Errata and FAQ
+
+**Optional profile with fewer dice** (the GM decides whether to use this set):
+
+| Name | Class | Range | RoF | Dam | Pen | Special | Wt | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|
+| Astartes Nova Grenade | Thrown | SBx3 | S/–/– | 1d10 E | 0 | [Blast](../qualities/blast-quality.md)(3) | 0.8 | 15 | – |
+
+_Source: DW Living Errata v1.1, p. 12_
+
+<!-- /errata -->
 
 ## Astartes Plasma Grenade
 
@@ -425,6 +584,20 @@ These highly lethal grenades use a deliberate plasma containment failure, erupti
 
 _Source: DW Core Rulebook, p. 152_
 
+<!-- errata -->
+
+### Errata and FAQ
+
+**Optional profile with fewer dice** (the GM decides whether to use this set):
+
+| Name | Class | Range | RoF | Dam | Pen | Special | Wt | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|
+| Astartes Plasma Grenade | Thrown | SBx3 | S/–/– | 1d10+12 E | 8 | [Blast](../qualities/blast-quality.md) (1), Special, [Volatile](../qualities/volatile-quality.md) | 2 | 20 | Distinguished |
+
+_Source: DW Living Errata v1.1, p. 12_
+
+<!-- /errata -->
+
 ## Astartes Plasma Missile
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Req | Renown |
@@ -436,6 +609,20 @@ _Source: DW Core Rulebook, p. 152_
 A larger incarnation of the plasma grenade, a salvo of plasma missiles can easily turn enemy troops into a smoking crater. Indeed, a Battle-Brother must take care when firing one of these dangerous weapons that his own Kill-team is sufficiently out of harm’s way. Plasma missiles have the same continuing effect as a plasma grenade. In addition, they pose an additional threat to vehicles. The plasma core can become fused with the hull, leaving no escape. If a plasma missile attack on a vehicle scores 4 or more degrees of success, the Blast radius becomes centred on the vehicle rather than a stationary point.
 
 _Source: DW Core Rulebook, p. 152_
+
+<!-- errata -->
+
+### Errata and FAQ
+
+**Optional profile with fewer dice** (the GM decides whether to use this set):
+
+| Name | Class | Range | RoF | Dam | Pen | Special | Wt | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|
+| Astartes Plasma Missile | – | – | – | 2d10+12 E | 12 | [Blast](../qualities/blast-quality.md) (3), Special, [Volatile](../qualities/volatile-quality.md) | 3 | 25 | Distinguished |
+
+_Source: DW Living Errata v1.1, p. 12_
+
+<!-- /errata -->
 
 ## Astartes Stasis Grenade
 
@@ -449,6 +636,20 @@ Stasis fields are used throughout the Imperium to hold time at bay, essentially 
 
 _Source: DW Core Rulebook, p. 152_
 
+<!-- errata -->
+
+### Errata and FAQ
+
+**Optional profile with fewer dice** (the GM decides whether to use this set):
+
+| Name | Class | Range | RoF | Dam | Pen | Special | Wt | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|
+| Astartes Stasis Grenade | Thrown | SBx3 | S/–/– | – | 0 | – | 1 | N/A | N/A |
+
+_Source: DW Living Errata v1.1, p. 12_
+
+<!-- /errata -->
+
 ## Astartes Stun Grenade
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Req | Renown |
@@ -460,6 +661,20 @@ _Source: DW Core Rulebook, p. 152_
 Stun grenades use a combination of a loud explosive and a flash of light to momentarily incapacitate targets without causing lasting injury before an assault is launched, making them an excellent opener in non-lethal engagements. Anyone caught in a stun grenade’s blast must pass a Challenging (+0) Toughness Test or become Stunned for 1d10 rounds. Photo-visors and sealed armour provide a +20 bonus to this Test, while input filtering renders one completely immune.
 
 _Source: DW Core Rulebook, p. 152_
+
+<!-- errata -->
+
+### Errata and FAQ
+
+**Optional profile with fewer dice** (the GM decides whether to use this set):
+
+| Name | Class | Range | RoF | Dam | Pen | Special | Wt | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|
+| Astartes Stun Grenade | Thrown | SBx3 | S/–/– | – | 0 | [Blast](../qualities/blast-quality.md) (5) | 0.8 | 10 | – |
+
+_Source: DW Living Errata v1.1, p. 12_
+
+<!-- /errata -->
 
 ## Blight Grenade
 
@@ -626,6 +841,20 @@ These are grenades and missiles packed with volatile highexplosives that create 
 
 _Source: DW Rites of Battle, p. 137 (described under “Concussion Grenades & Missiles”)_
 
+<!-- errata -->
+
+### Errata and FAQ
+
+**Optional profile with fewer dice** (the GM decides whether to use this set):
+
+| Name | Class | Range | RoF | Dam | Pen | Special | Wt | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|
+| Concussion Grenade | Thrown | SBx3 | — | 4d10 I | 3 | [Concussive](../qualities/concussive-quality.md), [Blast](../qualities/blast-quality.md) (3) | 0.5 | 18 | — |
+
+_Source: DW Living Errata v1.1, p. 14_
+
+<!-- /errata -->
+
 ## Concussion Missile
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Req | Renown |
@@ -638,6 +867,20 @@ These are grenades and missiles packed with volatile highexplosives that create 
 
 _Source: DW Rites of Battle, p. 137 (described under “Concussion Grenades & Missiles”)_
 
+<!-- errata -->
+
+### Errata and FAQ
+
+**Optional profile with fewer dice** (the GM decides whether to use this set):
+
+| Name | Class | Range | RoF | Dam | Pen | Special | Wt | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|
+| Concussion Missile | — | — | — | 6d10 I | 5 | [Concussive](../qualities/concussive-quality.md), [Blast](../qualities/blast-quality.md) (5) | 1 | 20 | — |
+
+_Source: DW Living Errata v1.1, p. 14_
+
+<!-- /errata -->
+
 ## Cryo Grenade
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Req | Renown |
@@ -649,6 +892,20 @@ _Source: DW Rites of Battle, p. 137 (described under “Concussion Grenades & Mi
 Found only in the armoury of Watch Fortress Erioch, these grenades are packed with a chemical gel that freezes solid upon exposure to air. Cryo grenades flash-freeze enemies when they detonate and are deadly against enemies who are susceptible to cold. When a cryo grenade detonates, it immediately deals 4d10+6 points of energy damage to everything in its blast radius. Any enemy that suffers damage from the attack must make an Arduous (–40) Toughness Test to resist the searing pain as they are splashed with the freezing chemical gel. Those who pass their Toughness Test weather the attack, and receive no further damage. Those who fail continue to take 2d10 Toughness Damage for 1d5 rounds as the gel slowly loses its potency and eventually becomes inert. If a being is reduced to 0 Toughness by a cryo grenade, they are killed and their corpse is frozen solid. Any further damage to the corpse causes it to shatter into dozens of bloody shards.
 
 _Source: DW Rites of Battle, p. 137_
+
+<!-- errata -->
+
+### Errata and FAQ
+
+**Optional profile with fewer dice** (the GM decides whether to use this set):
+
+| Name | Class | Range | RoF | Dam | Pen | Special | Wt | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|
+| Cryo Grenade | Thrown | SBx3 | S/–/– | Special | 3 | [Blast](../qualities/blast-quality.md) (3) | 0.5 | 18 | — |
+
+_Source: DW Living Errata v1.1, p. 14_
+
+<!-- /errata -->
 
 ## Cyclonic Missile
 
@@ -753,6 +1010,20 @@ _Source: RT The Fringe is Yours, p. 150 (fan)_
 A rare example of xenos technology employed in limited capacity by the Deathwatch, the exact form of such a grenade varies with its origin. The function of an EMP grenade is to generate a field of electro-magnetic static that interferes with most technology and generally causes machine spirits to malfunction. There are many appellations for this weapon: EMP, Haywire, Scrambler, and it takes many shapes including those found with the Tau and the Eldar.
 
 _Source: DW Core Rulebook, p. 152_
+
+<!-- errata -->
+
+### Errata and FAQ
+
+**Optional profile with fewer dice** (the GM decides whether to use this set):
+
+| Name | Class | Range | RoF | Dam | Pen | Special | Wt | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|
+| EMP Grenade | Thrown | SBx3 | S/–/– | – | 0 | [Haywire](../qualities/haywire-quality.md) (3) | 0.5 | 30 | Respected |
+
+_Source: DW Living Errata v1.1, p. 12_
+
+<!-- /errata -->
 
 ## EMP Torpedo
 
@@ -1025,6 +1296,16 @@ _Source: DH2 Core Rulebook, p. 158_
 
 **Launchers and Grenades** (DH1 Core Rulebook, p. 137): In a galaxy raked by war and disorder there is a high demand for extremely destructive ordnance. To that end the forge worlds of the Imperium send out a steady stream of explosives, grenades and similar weaponry, some of which may find its way into the hands of Acolytes and their foes. To use the various classes of launchers you must have the Pistol Training (Launcher), Basic Weapon Training (Launcher) or Heavy Weapon Training (Launcher) talents. Setting explosives requires the [Demolition](../skills/demolition-skill.md) skill (see Chapter III: Skills, page 101)
 
+<!-- errata -->
+
+### Errata and FAQ
+
+Hallucinogen Grenades (page 182): The second and third sentences should be removed from the description of this item. The blast radius and effect are determined in the weapon’s profile in Table 6–10: Grenades, Missiles, and Rounds (also on page 182).
+
+_Source: OW Living Errata v1.0, p. 2_
+
+<!-- /errata -->
+
 ## Haywire
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
@@ -1082,6 +1363,24 @@ Leaper mines are a vicious anti-personnel mine unique to the Jericho Reach Death
 
 _Source: DW Rites of Battle, p. 137 (described under “Leaper Mine”)_
 
+<!-- errata -->
+
+### Errata and FAQ
+
+Table 3-5: Mines, Grenades, and Missiles (page 147): “Hopper Mine” should be “Leaper Mine”
+
+_Source: DW Living Errata v1.1, p. 8_
+
+**Optional profile with fewer dice** (the GM decides whether to use this set):
+
+| Name | Class | Range | RoF | Dam | Pen | Special | Wt | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|
+| Hopper Mine | Placed Explosive | 2m | S/–/– | 3d10+9 I | 3 | [Blast](../qualities/blast-quality.md) | 2 | 5 | — |
+
+_Source: DW Living Errata v1.1, p. 14_
+
+<!-- /errata -->
+
 ## Howler
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
@@ -1093,6 +1392,16 @@ _Source: DW Rites of Battle, p. 137 (described under “Leaper Mine”)_
 These grenades are designed to explode with a sustained burst of sonic energy lasting 1d5 rounds, intended more to deafen and disorientate than wound. They generally cause no actual harm except for loss of hearing and are used more for incapacitating enemies, though the piercing noise can also be extremely painful and debilitating. Anyone within 10 metres of the weapon is deafened, and must pass a Challenging (+0) Toughness Test or be Stunned while the grenade is active. This grenade may be thrown, or fired from a grenade launcher.
 
 _Source: RT Into the Storm, p. 117 (described under “Howler Grenade”)_
+
+<!-- errata -->
+
+### Errata and FAQ
+
+Table 3-2: Grenades and Missiles (page 117): The entry of the Howler Grenade has a listed Damage of 3d10 X, a Penetration of 1, and the Qualities Blast (3) and Shocking. This is incorrect: the entry should have a listed Damage of “Special,” a Penetration of 0, and no Special Qualities (the special abilities of the weapon are covered in its entry on page 116).
+
+_Source: RT Living Errata v1.4, p. 9_
+
+<!-- /errata -->
 
 ## Incendiary Torpedo
 
@@ -1141,6 +1450,22 @@ _Source: DW Rites of Battle, p. 137_
 ### Table notes
 
 - **The Inhalation Grernade can be loaded with any form of gas or toxin the GM feels is appropriate. (DW Rites of Battle, p. 148)
+
+<!-- errata -->
+
+### Errata and FAQ
+
+**Optional profile with fewer dice** (the GM decides whether to use this set):
+
+| Name | Class | Range | RoF | Dam | Pen | Special | Wt | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|
+| Inhalation Grenade | Thrown | SBx3 | S/–/– | †† | 0 | [Blast](../qualities/blast-quality.md) (5) | 2 | — | — |
+
+†† The Inhalation Grernade can be loaded with any form of gas or toxin the GM feels is appropriate.
+
+_Source: DW Living Errata v1.1, p. 14_
+
+<!-- /errata -->
 
 ## Iron-Eater Grenade
 
@@ -1387,6 +1712,20 @@ An ancient pattern anti-personnel grenade from deep within the Deathwatch vaults
 
 _Source: DW Rites of Battle, p. 138_
 
+<!-- errata -->
+
+### Errata and FAQ
+
+**Optional profile with fewer dice** (the GM decides whether to use this set):
+
+| Name | Class | Range | RoF | Dam | Pen | Special | Wt | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|
+| Monoball Grenade | Thrown | SBx3 | S/–/– | 4d10+8 R | 8 | [Blast](../qualities/blast-quality.md) (3), [Tearing](../qualities/tearing-quality.md) | 0.5 | 50 | Distinguished |
+
+_Source: DW Living Errata v1.1, p. 14_
+
+<!-- /errata -->
+
 ## Nail Bomb
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
@@ -1477,6 +1816,28 @@ _Source: DH2 Core Rulebook, p. 159_
 ### Category notes
 
 **Launchers and Grenades** (DH1 Core Rulebook, p. 137): In a galaxy raked by war and disorder there is a high demand for extremely destructive ordnance. To that end the forge worlds of the Imperium send out a steady stream of explosives, grenades and similar weaponry, some of which may find its way into the hands of Acolytes and their foes. To use the various classes of launchers you must have the Pistol Training (Launcher), Basic Weapon Training (Launcher) or Heavy Weapon Training (Launcher) talents. Setting explosives requires the [Demolition](../skills/demolition-skill.md) skill (see Chapter III: Skills, page 101)
+
+<!-- errata -->
+
+### Errata and FAQ
+
+Photon Flash Grenade (page 126): The description for this item should end with the following sentence: “Anyone within 15 metres of a detonating photon flash grenade must make a Challenging (+0) Toughness Test or be Blinded for 1d5 Rounds.”
+
+_Source: RT Living Errata v1.4, p. 3_
+
+Photon Flash Grenades (page 183): The second sentence in this description reads: “Anyone within 15 metres of a photon flash grenade when it detonates must succeed on a Ordinary (+10) Agility Test or be blinded for a number of Rounds equal to his Degree of Failure.” It should instead read: “Any character within the blast radius of a photon flash grenade when it detonates must succeed on an Ordinary (+10) Agility Test or be blinded for a number of Rounds equal to his Degree of Failure.”
+
+_Source: OW Living Errata v1.0, p. 2_
+
+**Optional profile with fewer dice** (the GM decides whether to use this set):
+
+| Name | Class | Range | RoF | Dam | Pen | Special | Wt | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|
+| Photon Flash Grenade | Thrown | SBx3 | S/–/– | Special | 0 | – | 0.5 | 5 | – |
+
+_Source: DW Living Errata v1.1, p. 12_
+
+<!-- /errata -->
 
 ## Photon Flash Round
 
@@ -1718,6 +2079,16 @@ Same text in: OW Core Rulebook p. 184.
 ### Table notes
 
 - † Varies with Launcher used (RT Into the Storm, p. 118)
+
+<!-- errata -->
+
+### Errata and FAQ
+
+Scatter Rounds (page 116): The entry for the Scatter Round should include the following sentence: “Determine the point of impact for this weapon following normal rules. Then, using the Scatter Diagram on page 248 of the Rogue Trader Core Rulebook, deviate three additional shots from this weapon 1d10 metres from the point of impact. These shots each deal 2d10 X Damage with the [Blast](../qualities/blast-quality.md) (2) Quality.”
+
+_Source: RT Living Errata v1.4, p. 9_
+
+<!-- /errata -->
 
 ## Smoke Grenade
 
@@ -2034,6 +2405,16 @@ _Source: RT Core Rulebook, p. 127_
 
 - ††† If the grenade causes any Damage, then, each round after the fri st, check for another target at random (friend or foe) within d5 metres to see if any (RT Core Rulebook, p. 128)
 
+<!-- errata -->
+
+### Errata and FAQ
+
+Virus Grenades (page 126): The entry for virus grenades should include this addition. “The toxins from virus grenades are often skin-transmitted and inhaled. Virus Grenades ignore armour. However, at the GM’s discretion, fully sealed armour such as sealed storm-trooper carapace with rebreathers or sealed power armour (or void suits) can allow an individual to be immune to the effects of a virus grenade. Virus grenades have no effect on targets with the Machine (3) Trait (or higher).”
+
+_Source: RT Living Errata v1.4, p. 4_
+
+<!-- /errata -->
+
 ## Vortex Grenade
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability | Req | Renown |
@@ -2056,6 +2437,20 @@ _Source: DW Core Rulebook, p. 153_
 ### Category notes
 
 **Grenades & Missiles** (RT Faith and Coin, p. 86): While thrown or fired explosive devices are common enough in the Koronus Expanse, there are a number of truly exotic and devastating varieties of grenades and missiles that stand out for their strange and immensely destructive properties.
+
+<!-- errata -->
+
+### Errata and FAQ
+
+**Optional profile with fewer dice** (the GM decides whether to use this set):
+
+| Name | Class | Range | RoF | Dam | Pen | Special | Wt | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|
+| Vortex Grenade | Thrown | SBx3 | S/–/– | Special | 0 | – | 1 | N/A | N/A |
+
+_Source: DW Living Errata v1.1, p. 12_
+
+<!-- /errata -->
 
 ## Web
 

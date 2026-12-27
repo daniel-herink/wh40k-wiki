@@ -11,10 +11,13 @@ sources:
   - "rt/rt-lure-of-the-expanse p133"
   - "rt/rt-eldar-character-guide p54"
   - "rt/rt-fear-and-loathing-1-5-2 p87"
+  - "rt/rt-errata-v-1-4-hq p8"
 class: ["Melee"]
 ---
 
 # Witchblade
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 ## Stats by game line
 
@@ -38,3 +41,13 @@ Same text in: RT Eldar Character Guide p. 50 (fan).
 Psychically attuned weapons, the Witchblade only resonates with its fullest power when wielded by one who has studied the secrets of the seers.
 
 _Source: RT Fear and Loathing 1.5.2, p. 87 (fan)_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+Witchblade (page 132): On page 132, the sidebar subsection Witchblades contains a sentence that reads: “Using a Witchblade requires an Exotic Weapon Training talent, and in the hands of a non-Eldar it is simply an unusual power weapon.” Remove this sentence, and replace it with the following: “Using a Witchblade requires an Exotic Weapon Training Talent, and in the hands of anyone other than an Eldar psyker it is simply an unusual power weapon.”
+
+_Source: RT Living Errata v1.4, p. 8_
+
+<!-- /errata -->

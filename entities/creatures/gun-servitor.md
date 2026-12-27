@@ -8,9 +8,12 @@ lines: [dh1]
 tags: [creature, servitors-and-servo-skulls, line-dh1]
 sources:
   - "dh1/dh1-core-rulebook p341"
+  - "dh1/dh1-darkheresy-errata-v3-0 p2"
 ---
 
 # Gun Servitor
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 **Group:** [Servitors and servo-skulls](../creature-categories/servitors-and-servo-skulls.md)
 
@@ -48,3 +51,13 @@ _Source: DH1 Core Rulebook, p. 341_
 Gun servitors are military-grade units equipped with enhanced sensors, programmed with targeting cants and fitted with heavy weaponry.
 
 _Source: DH1 Core Rulebook, p. 341_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+The Gun Servitor on page 340 should have the following stats for its twin autoguns: 90m; –/4/20; 1d10+4 I; Pen 0; Tearing; Clip 30; Reload Full.
+
+_Source: DH1 Errata v3.0, p. 2_
+
+<!-- /errata -->

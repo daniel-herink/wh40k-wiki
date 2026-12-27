@@ -8,9 +8,12 @@ lines: [dh2]
 tags: [creature, people-of-the-imperium, line-dh2]
 sources:
   - "dh2/dh2-enemies-beyond p88"
+  - "dh2/dh2-dark-heresy-2nd-ed-faq-v12 p7"
 ---
 
 # Nexene Turnkey
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 **Group:** [People of the Imperium](../creature-categories/people-of-the-imperium.md)
 
@@ -51,3 +54,17 @@ _Source: DH2 Enemies Beyond, p. 88_
 Despite its precarious position in orbit around a doomed star, Nexum’s prisons have now been occupied for centuries. In this time, it has built up a small enclosed community of Enforcers and guards who have come to regard this virtually uninhabitable hellhole as their home. Generations of these prison guards, who bear the chained-sun emblem of their craft and go by the selfappointed title “Turnkeys,” have now lived and died on the world, knowing nothing other than the harsh glare of Medea and the drudgery of penitentiary life. Many roles within the prison system have now become entirely hereditary, passed from father to son to grandson in turn. While many have been brutalised by their role, or tainted by the peculiar Warp conditions of Nexum’s stellar environs, others are devoted family men and women, content to carry out their duties to the best of their ability, ever watchful for the assault of a snake-crazed inmate, the intermittent klaxons signifying an imminent plasma storm, or, even worse, the constant klaxon heralding evacuation of key personnel and equipment in the face of Medea’s final death throes.
 
 _Source: DH2 Enemies Beyond, p. 88_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+Nexene Turnkey (page 87): Replace the Hand Cannon Revolver profile with the following:.
+
+| Weapon | Class | Rng | RoF | Dmg | Pen | Clip | Rld | Wt | Avl | Special |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Hand Cannon Revolver | Pistol | 30m | S/–/– | 1d5+4 (I) | 2 | 6 | 1 Full | 3.5 Kg | SC | [Reliable](../qualities/reliable-quality.md) |
+
+_Source: DH2 Errata and FAQ v1.2, p. 7_
+
+<!-- /errata -->

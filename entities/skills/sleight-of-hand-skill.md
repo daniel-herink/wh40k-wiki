@@ -14,9 +14,12 @@ sources:
   - "ow/ow-core-rulebook p132"
   - "dh2/dh2-core-rulebook p116"
   - "dh1/dh1-the-inquisitor-s-handbook p238"
+  - "bc/bc-errata-english-cs3-hq p2"
 ---
 
 # Sleight of Hand
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 ## At a glance
 
@@ -134,3 +137,13 @@ Acolytes use the Sleight of Hand skill for any task requiring a combination of d
 | –30 | Lifting a prized knife from a hive ganger’s belt. |
 
 _Source: DH2 Core Rulebook, p. 116_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+Table 3–2: Skill List (page 93): The Skill “Slight of Hand” should read instead “Sleight of Hand.”
+
+_Source: BC Errata, p. 2_
+
+<!-- /errata -->

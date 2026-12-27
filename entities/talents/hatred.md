@@ -15,10 +15,14 @@ sources:
   - "bc/bc-core-rulebook p126"
   - "ow/ow-core-rulebook p146"
   - "dh2/dh2-core-rulebook p129"
+  - "rt/rt-errata-v-1-4-hq p13"
+  - "dh2/dh2-dark-heresy-2nd-ed-faq-v12 p3"
 aliases: ["Hatred (Imperial Organisations)"]
 ---
 
 # Hatred
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 ## Requirements by game line
 
@@ -75,3 +79,19 @@ A group, organisation or race has wronged the character in the past, fuelling th
 _Source: BC Core Rulebook, p. 126_
 
 Same text in: OW Core Rulebook, p. 146; DH2 Core Rulebook, p. 129.
+
+<!-- errata -->
+
+## Errata and FAQ
+
+**Question:** Are the effects of the Hatred Talent ever cumulative?
+
+**Answer:** No, multiple iterations of the Hatred Talent never “stack.” This includes cases where Explorers somehow gain the Hatred Talent multiple times against the same group (having Hatred (Eldar) twice and attacking an Eldar) and when multiple distinct Hatred Talents apply to a single individual (having Hatred (Eldar) and Hatred (Pirates) and attacking an Eldar Corsair). The bonus to Weapon Skill Tests granted by the Hatred Talent never exceeds +10.
+
+_Source: RT Living Errata v1.4, p. 13_
+
+Hatred (page 128): Replace the Specialisations entry with “Chaos Space Marines, Daemons, Mutants, Psykers, Xenos (specific), others including groups from The Powers of Askellon sidebar on page 126.”
+
+_Source: DH2 Errata and FAQ v1.2, p. 3_
+
+<!-- /errata -->

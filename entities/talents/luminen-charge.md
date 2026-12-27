@@ -10,9 +10,12 @@ sources:
   - "dh1/dh1-core-rulebook p119"
   - "rt/rt-corerulebook p102"
   - "dw/dw-corerulebook p123"
+  - "dh1/dh1-darkheresy-errata-v3-0 p8"
 ---
 
 # Luminen Charge
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 ## Requirements by game line
 
@@ -55,3 +58,15 @@ The Explorer must pass a Toughness Test when he uses this ability or gain a leve
 _Source: RT Core Rulebook, p. 102_
 
 Same text in: DW Core Rulebook, p. 123.
+
+<!-- errata -->
+
+## Errata and FAQ
+
+Logis Implant on page 117, Luminen Blast on page 117-118, Luminen Charge on page 118, and Luminen Shock on page 118 all state that the character gains one level of Fatigue when the talent is used. What these talents should say is that the character must pass a Toughness test when the talent is used or gain a level of Fatigue.
+
+Luminen Blast (pages 117-118) and Luminen Charge (page 118) are both Standard Attacks, and thus take a Half Action to perform.
+
+_Source: DH1 Errata v3.0, p. 8_
+
+<!-- /errata -->

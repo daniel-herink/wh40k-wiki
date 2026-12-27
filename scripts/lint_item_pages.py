@@ -71,9 +71,10 @@ def main() -> int:
                 if r.count("|") - r.count("\\|") != ncol:
                     problems.append(f"{rel}: table row column count mismatch: {r[:60]}")
         body = t[m.end():]
+        quoted = "" if rel.parts[0] == "errata" else re.sub(r"<!-- errata -->.*?<!-- /errata -->", "", body, flags=re.S)      # errata name the tables they correct
         for rx, what in JUNK:
-            for hit in rx.finditer(body):
-                problems.append(f"{rel}: {what}: …{body[max(0, hit.start() - 30):hit.end() + 10]!r}")
+            for hit in rx.finditer(quoted if what == "table caption" else body):
+                problems.append(f"{rel}: {what}: …{hit.string[max(0, hit.start() - 30):hit.end() + 10]!r}")
     for s, c in slugs.items():
         if c > 1:
             problems.append(f"duplicate slug {s} ({c} pages)")

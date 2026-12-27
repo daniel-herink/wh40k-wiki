@@ -11,9 +11,12 @@ sources:
   - "dw/dw-corerulebook p223"
   - "dw/dw-corerulebook p226"
   - "dw/dw-honourthechapter p26"
+  - "dw/dw-living-errata-v1-1 p5"
 ---
 
 # Storm Wardens Solo and Squad Mode Abilities (DW)
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 Special to Battle-Brothers of the Storm Wardens. The abilities open to every Chapter are on [Codex](codex-solo-and-squad-mode-abilities-dw.md).
 
@@ -64,3 +67,13 @@ Many Battle-Brothers of the Storm Wardens Chapter favour storm shields and power
 **Improvement:** If the Battle-Brother is Rank 5 or more, all those affected by this ability gain a +20 bonus to [Parry](../skills/parry-skill.md) Tests.
 
 _Source: DW Core Rulebook, p. 226_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+Lightning Strike (page 222): This ability only lasts for the duration of the Battle-Brother’s turn instead of the full combat.
+
+_Source: DW Living Errata v1.1, p. 5_
+
+<!-- /errata -->

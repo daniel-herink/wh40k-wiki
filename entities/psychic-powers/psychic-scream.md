@@ -11,10 +11,14 @@ sources:
   - "dw/dw-corerulebook p371"
   - "dw/dw-markofthexenos p36"
   - "bc/bc-core-rulebook p225"
+  - "rt/rt-errata-v-1-4-hq p5"
+  - "dw/dw-living-errata-v1-1 p7"
 aliases: ["The Banshee’s Wail", "Splinter of Agony", "Soul-killer"]
 ---
 
 # Psychic Scream
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 Discipline: [Telepathy](../psychic-disciplines/telepathy.md), [Tyranid Powers](../psychic-disciplines/tyranid-powers.md)
 
@@ -65,3 +69,17 @@ _Source: BC Core Rulebook, p. 225_
 ## See also
 
 - [Psychic Shriek](psychic-shriek.md)
+
+<!-- errata -->
+
+## Errata and FAQ
+
+Psychic Scream (page 164): Change the description of this power to the following: “By focusing all of his will behind one massive psychic scream, the psyker can injure or stun an opponent out to a range of 5m x Psy Rating. If the psyker succeeds on his Focus Power Test, he deals 1d10 Impact Damage +1 additional Damage per point of effective Psy Rating. This attack ignores Armour. The target must pass a Toughness Test with a penalty equal to 5 x the psyker’s effective Psy Rating, or be Stunned for one Round, plus a number of additional Rounds equal to his Degrees of Failure.”
+
+_Source: RT Living Errata v1.4, p. 5_
+
+Psychic Scream (Psychic Power) (page 370): Add the following sentence to the description of the power: “This damage ignores Armour, but not Toughness Bonus.”
+
+_Source: DW Living Errata v1.1, p. 7_
+
+<!-- /errata -->

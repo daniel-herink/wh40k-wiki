@@ -9,9 +9,12 @@ tags: [creature, mutants, line-dh1, line-dw]
 sources:
   - "dh1/dh1-core-rulebook p343"
   - "dw/dw-arkoflostsouls p118"
+  - "dh1/dh1-darkheresy-errata-v3-0 p2"
 ---
 
 # Mutant
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 **Group:** [Mutants](../creature-categories/mutants.md)
 
@@ -95,3 +98,13 @@ _Source: DW Ark of Lost Souls, p. 118_
 These vile creatures have been caught in the depths of a Space Hulk and represent the flotsam and jetsam, the reavers, outcasts, criminals, and assorted scum of the void. Their minds, bodies, and souls are utterly steeped in the Warp energies at play within the cursed vessel they inhabit.
 
 _Source: DW Ark of Lost Souls, p. 118_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+The Mutant and Mutant Abomination on page 342 should both have Intelligence scores of 18.
+
+_Source: DH1 Errata v3.0, p. 2_
+
+<!-- /errata -->

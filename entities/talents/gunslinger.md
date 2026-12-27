@@ -12,9 +12,12 @@ sources:
   - "dw/dw-corerulebook p120"
   - "bc/bc-core-rulebook p126"
   - "ow/ow-core-rulebook p145"
+  - "dh1/dh1-darkheresy-errata-v3-0 p7"
 ---
 
 # Gunslinger
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 ## Requirements by game line
 
@@ -47,3 +50,13 @@ The character has trained with pistols for so long that they are like extensions
 _Source: BC Core Rulebook, p. 126_
 
 Same text in: OW Core Rulebook, p. 145.
+
+<!-- errata -->
+
+## Errata and FAQ
+
+Under Gunslinger on page 116: “…reduce the penalty for fighting with two weapons by –10” should read “…reduce the penalty for fighting with two weapons by 10.”
+
+_Source: DH1 Errata v3.0, p. 7_
+
+<!-- /errata -->

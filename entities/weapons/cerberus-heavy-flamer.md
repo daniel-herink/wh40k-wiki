@@ -8,10 +8,13 @@ lines: [dh2]
 tags: [weapon, line-dh2]
 sources:
   - "dh2/dh2-enemies-within p44"
+  - "dh2/dh2-dark-heresy-2nd-ed-faq-v12 p6"
 class: ["Heavy"]
 ---
 
 # Cerberus Heavy Flamer
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 ## Stats by game line
 
@@ -24,3 +27,17 @@ class: ["Heavy"]
 The Magnus-Pattern Heavy Flamer—known for its triple-barrelled design—appears in many Askellian militaries as well as witch hunting warbands. Its weight includes the backpack fuel supply.
 
 _Source: DH2 Enemies Within, p. 43 (described under “Magnus-pattern “Cerberus” Heavy Flamer”)_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+Replace the Cerebus Heavy Flamer profile with the following:
+
+| Weapon | Class | Rng | RoF | Dmg | Pen | Clip | Rld | Wt | Avl | Special |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Cerebus Heavy Flamer | Heavy | 40m | S/–/– | 1d10+5 (E) | 3 | 6 | 2 Full | 50 Kg | VR | [Flame](../qualities/flame-quality.md), [Reliable](../qualities/reliable-quality.md), [Spray](../qualities/spray-quality.md), [Vengeful](../qualities/vengeful-quality.md) (9) |
+
+_Source: DH2 Errata and FAQ v1.2, p. 6_
+
+<!-- /errata -->

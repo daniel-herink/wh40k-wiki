@@ -16,9 +16,12 @@ sources:
   - "dh2/dh2-core-rulebook p188"
   - "dh2/dh2-core-rulebook p189"
   - "dh2/dh2-core-rulebook p190"
+  - "dh2/dh2-dark-heresy-2nd-ed-faq-v12 p12"
 ---
 
 # Vehicle traits
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 The traits named in vehicle profiles. Rogue Trader and Deathwatch print the rules of a vehicle on its own page instead.
 
@@ -310,3 +313,15 @@ The following rules apply to a Wheeled vehicle:
 - Wheeled mechanisms are generally far less complex than those belonging to tracked vehicles. Repairing Critical damage to the vehicle’s Motive Systems, as well as any lasting Motive System damage (such as Motive Systems Damaged, Motive Systems Crippled, etc.) takes half as long as normal (see page 259).
 
 _Source: DH2 Core Rulebook, p. 188–191_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+**Question:** Do the vehicles on pages 190 & 191 which have the Skimmer, Tracked Vehicle, or Wheeled Vehicle traits already have the modifications that these traits impose to their Manoeuvrability included in their profile?
+
+**Answer:** No, they are not, as it is possible for a vehicle to gain or lose traits, such as the Hectin gaining the Skimmer trait.
+
+_Source: DH2 Errata and FAQ v1.2, p. 12_
+
+<!-- /errata -->

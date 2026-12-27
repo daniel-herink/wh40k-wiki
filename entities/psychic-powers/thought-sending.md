@@ -9,10 +9,13 @@ tags: [psychic-power, telepathy, line-rt, line-bc]
 sources:
   - "rt/rt-corerulebook p163"
   - "bc/bc-core-rulebook p225"
+  - "rt/rt-errata-v-1-4-hq p5"
 aliases: ["Echo of Thought", "Whispered Will"]
 ---
 
 # Thought Sending
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 Discipline: [Telepathy](../psychic-disciplines/telepathy.md)
 
@@ -45,3 +48,22 @@ The psyker can send his thoughts into the minds of those around him. This is the
 Also known as: Echo of Thought, Whispered Will.
 
 _Source: BC Core Rulebook, p. 225_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+**Telepathic Connection** Many of the powers in this section allow the psyker to establish a “telepathic connection” with a target. The telepathic connection is a variant on the “Thought Sending” technique. However, where Thought Sending only allows a psyker to broadcast, a telepathic connection allows the psyker to engage in back-and-forth communications, even if the target is a non-psyker. The abilities of this telepathic connection depend on the effective Psy Rating used to establish it (these levels are the same as those under Thought Sending):
+
+- Psy Rating 1-2: Psyker and target(s) can send and receive verbal communications only.
+- Psy Rating 3-4: Psyker and target(s) can send and receive blurry, black and white images.
+- Psy Rating 5-6: Psyker and target(s) can send and receive clear colour images, accompanied by other sensory input.
+- Psy Rating 7+: The psyker (not targets) sends so powerfully he sounds like he is shouting.
+
+Certain powers allow a psyker to establish a “Fettered or Unfettered Strength” telepathic connection. This refers to the actual Psy Rating of the psyker if he was operating at Fettered or Unfettered Strength, not the effective Psy Rating the psyker actually used to manifest the technique (which could be different). For example, a psyker with Psy Rating 3 who established a “Fettered Strength telepathic connection” would create a telepathic connection that always operated at Psy Rating 2 (verbal communications only), even if the psyker Pushed (manifested the power at +3 Psy Rating) to establish the connection in the first place.
+
+Basic Technique: Thought Sending (page 162): The range of this Technique should change to 10 metres x Psy Rating, instead of 1 km x Psy Rating. In addition, all instances of the phrase “or receiving” in the power’s description should be deleted— in effect the power only allows the character to send messages (although the character could receive them from another psyker with this or another telepathic ability).
+
+_Source: RT Living Errata v1.4, p. 5_
+
+<!-- /errata -->

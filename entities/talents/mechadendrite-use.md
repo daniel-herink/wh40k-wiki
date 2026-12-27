@@ -14,10 +14,13 @@ sources:
   - "bc/bc-core-rulebook p129"
   - "ow/ow-core-rulebook p149"
   - "dh2/dh2-core-rulebook p131"
+  - "ow/ow-only-war-living-errata-v1-0-hqfin p6"
 aliases: ["Mechadendrite Use (Techsorcist)"]
 ---
 
 # Mechadendrite Use
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 ## Requirements by game line
 
@@ -80,3 +83,15 @@ The Acolyte is trained in the use of a particular kind of mechadendrite (see pag
 - Utility: Including such varied types as Manipulator, Medicae, Utility, Optical, and countless others, these generally require less hardy mountings, but all function in a similar manner.
 
 _Source: DH2 Core Rulebook, p. 131_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+**Question:** How does a character gain the appropriate Weapon Training to use the above mechadendrites as melee weapons?
+
+**Answer:** Via the purchase of the Mechadendrite Use (Weapon) Talent (see page 148 of the Only War Core Rulebook). If he does not possess this Talent, he suffers the penalty for untrained weapon use when using his mechadendrites as melee weapons, even if he is trained in their use as tools via the Mechadendrite Use (Utility) Talent.
+
+_Source: OW Living Errata v1.0, p. 6_
+
+<!-- /errata -->

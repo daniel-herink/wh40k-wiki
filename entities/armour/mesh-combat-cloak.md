@@ -10,9 +10,12 @@ sources:
   - "dh1/dh1-core-rulebook p146"
   - "rt/rt-corerulebook p139"
   - "bc/bc-core-rulebook p175"
+  - "dh1/dh1-darkheresy-errata-v3-0 p9"
 ---
 
 # Mesh Combat Cloak
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 ## Stats by game line
 
@@ -33,3 +36,13 @@ _No description in source._
 **Mesh Armour** (RT Core Rulebook, p. 139): Mesh armour is often of a high tech or even xeno design and is formed from thousands of bonded thermoplas cells linked together to create a fabric-like weave. Lightweight and surprisingly comfortable, it can withstand most impacts or heat energy by becoming briefly rigid, dissipating the force through the now stiff material.
 
 **Mesh Armour** (BC Core Rulebook, p. 175): Mesh armour is made of thousands of linked thermoplas cells forming a fabric like material. Most are sophisticated and lightweight, able to withstand most impacts or heat energy by becoming momentarily ridged, spreading and dissipating the attack.
+
+<!-- errata -->
+
+## Errata and FAQ
+
+The Mesh Combat Cloak on page 145 should cover the following locations: Head, Arms, Legs, Body.
+
+_Source: DH1 Errata v3.0, p. 9_
+
+<!-- /errata -->

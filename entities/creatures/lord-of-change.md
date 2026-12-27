@@ -12,9 +12,12 @@ sources:
   - "bc/bc-core-rulebook p358"
   - "bc/bc-core-rulebook p359"
   - "dh2/dh2-enemies-beyond p116"
+  - "bc/bc-errata-english-cs3-hq p4"
 ---
 
 # Lord of Change
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 **Group:** [Daemons of Tzeentch](../creature-categories/daemons-of-tzeentch.md)
 
@@ -189,3 +192,13 @@ While immensely powerful, the Feathered Lords prefer to operate in the shadows i
 When mortals view a Lord of Change, their sanity is never the same again. More than any other feature, the eyes of these terrifying creatures have the ability to break one’s soul. Behind the eyes of the Daemon lie all the wonders and terrifying knowledge of Tzeentch, and peering into those portals is enough to reduce even the sturdiest and heartiest to a quivering pool of ruin.
 
 _Source: DH2 Enemies Beyond, p. 116_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+Lord of Change (page 358): The NPC characteristics block title should instead read “Lord of Change (Master).”
+
+_Source: BC Errata, p. 4_
+
+<!-- /errata -->

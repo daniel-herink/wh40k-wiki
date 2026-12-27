@@ -8,9 +8,12 @@ lines: [dh2]
 tags: [npc, outlaws-and-renegades, line-dh2]
 sources:
   - "dh2/dh2-core-rulebook p439"
+  - "dh2/dh2-dark-heresy-2nd-ed-faq-v12 p5"
 ---
 
 # Zax Holthane
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 **Group:** [Outlaws and renegades](../creature-categories/outlaws-and-renegades.md)
 
@@ -55,3 +58,21 @@ _Source: DH2 Core Rulebook, p. 439_
 Ruthless and ambitious, Zax Holthane has polluted a dozen worlds with the unholy contraband of the Trade Sable. His business in Hive Desoleum has thus far been quite lucrative, and with the Babyfaces acting as intermediaries, he has sold to numerous wealthy nobles. Although Holthane deals in a variety of goods, as do most traders of his ilk, his specialty is weaponry of xenos origin. Curiously, Holthane never uses xenos weapons himself.
 
 _Source: DH2 Core Rulebook, p. 439_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+NPC Zax Holthane (page 438): Replace the weapon profiles with the following:
+
+| Weapon | Class | Rng | RoF | Dmg | Pen | Clip | Rld | Wt | Avl | Special |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Bolt Pistol | Pistol | 30m | S/2/– | 1d10+5 (X) | 4 | 8 | 1 Full | 3.5 Kg | VR | [Tearing](../qualities/tearing-quality.md) |
+
+| Weapon | Class | Rng | RoF | Dmg | Pen | Clip | Rld | Wt | Avl | Special |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Autopistol | Pistol | 30m | S/–/6 | 1d10+3 (I) | 1 | 18 | 1 Full | 1.5 Kg | AV | — |
+
+_Source: DH2 Errata and FAQ v1.2, p. 5_
+
+<!-- /errata -->

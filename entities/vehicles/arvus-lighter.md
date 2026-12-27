@@ -10,9 +10,12 @@ sources:
   - "rt/rt-warpstorm-2-citadel-of-skulls p67"
   - "rt/rt-intothestorm p181"
   - "dh2/dh2-enemies-without p57"
+  - "rt/rt-errata-v-1-4-hq p9"
 ---
 
 # Arvus Lighter
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 **Group:** Aircraft and attack craft
 
@@ -127,3 +130,13 @@ _Source: RT Into the Storm, p. 181_
 One of the ubiquitous landing craft in the Imperium, the Arvus Lighter is a workhorse design that makes up for its lack of armaments with its versatility. Able to shift heavy loads of cargo, carry passengers to and from space, and in rare situations act as an assault boat, the Arvus Lighter is a reliable and rugged design that any pilot is happy to see.
 
 _Source: DH2 Enemies Without, p. 57_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+Arvus Lighter (page 180): The Arvus Lighter has a listed speed of 22 AUs. It should have a listed speed of 10 AUs.
+
+_Source: RT Living Errata v1.4, p. 9_
+
+<!-- /errata -->

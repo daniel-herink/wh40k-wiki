@@ -8,9 +8,12 @@ lines: [dh2]
 tags: [npc, outlaws-and-renegades, line-dh2]
 sources:
   - "dh2/dh2-forgotten-gods p49"
+  - "dh2/dh2-dark-heresy-2nd-ed-faq-v12 p5"
 ---
 
 # Frohrn the Slayer
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 **Group:** [Outlaws and renegades](../creature-categories/outlaws-and-renegades.md)
 
@@ -56,3 +59,17 @@ Among the most famed of all the barbarian chieftains who prey upon the ground tr
 Whether a natural son of the desert or a fallen servant of the Emperor, one thing is in no doubt; Frohrn the Slayer is no lackey to the Adepts of the Imperium. Frohrn has been known to take extra pains to punish members of the Ecclesiarchy that fall under his sway, accusing them of tempting the men and women of his tribe from the purity of their natural path. His hatred of all things religious does not end with the Creed of the Emperor, however, as he seems to bear an unnatural hatred for any truck with the spiritual realm at all. More than one cult of the Ruinous Powers, fleeing Desoleum Prime and the just fury of the Emperor’s servants has met its final, brutal end at the hands of the Slayer. The slightest hint of religiosity, spirituality, or sorcery is enough to goad the barbarian chieftain into fit of irrational rage that does not wane until the offending objects of his ire are pounded into the glittering dust.
 
 _Source: DH2 Forgotten Gods, p. 49_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+NPC Frohrn the Slayer (page 48): Replace the Shard Hand Cannon profile with the following:
+
+| Weapon | Class | Rng | RoF | Dmg | Pen | Clip | Rld | Wt | Avl | Special |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Shard Hand Cannon | Pistol | 20m | S/–/– | 1d10+8 (R) | 1 | 4 | 2 Full | 3 Kg | VR | [Tearing](../qualities/tearing-quality.md) |
+
+_Source: DH2 Errata and FAQ v1.2, p. 5_
+
+<!-- /errata -->

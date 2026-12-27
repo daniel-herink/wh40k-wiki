@@ -13,9 +13,12 @@ sources:
   - "bc/bc-core-rulebook p142"
   - "ow/ow-core-rulebook p157"
   - "dh2/dh2-core-rulebook p138"
+  - "bc/bc-errata-english-cs3-hq p6"
 ---
 
 # Multiple Arms
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 ## Sources
 
@@ -49,3 +52,15 @@ This creature has more than one pair of arms. The exact number of arms is indica
 _Source: BC Core Rulebook, p. 142_
 
 Same text in: OW Core Rulebook, p. 157; DH2 Core Rulebook, p. 138.
+
+<!-- errata -->
+
+## Errata and FAQ
+
+**Question:** How is Two-Weapon Fighting with the Multiple Arms Trait handled? Does every extra pair of limbs allow an additional Standard Attack, or an entirely new Attack roll that can be combined with Lightning Attack, etc.? Does the Tail Mutation’s additional attack work the same way?
+
+**Answer:** The Latter (it is a new Attack roll), and yes, the Tail Mutation also adds an additional Attack roll.
+
+_Source: BC Errata, p. 6_
+
+<!-- /errata -->

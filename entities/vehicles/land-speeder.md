@@ -10,9 +10,12 @@ sources:
   - "rt/rt-intothestorm p185"
   - "dw/dw-ritesofbattle p175"
   - "dw/dw-ritesofbattle p176"
+  - "dw/dw-living-errata-v1-1 p8"
 ---
 
 # Land Speeder
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 **Group:** Space Marines
 
@@ -103,3 +106,13 @@ These are referred to as Land Speeder Tornadoes.
 It is said that long ago, during the Dark Age of Technology, Mankind’s command of science was such that countless vehicles could repel gravity at whim. Entire fleets could skim through the air on invisible waves of energy, mocking the ground as they flew into combat. Such secrets were for the most part lost forever during the Age of Strife, but due to the successful STC quests of the legendary Techno-Archaeologist Arkham Land, one vehicle’s design was rediscovered and put back into operation. “Land’s Speeder,” as it was called, became a mainstay combat vehicle as the Emperor’s armies swept across the galaxy, but the ravages of the Heresy caused many such precious discoveries to be lost again. Now few remain, and only the Adeptus Astartes regularly field such wonders. Land Speeders are small but powerful craft, designed to carry two Space Marines, one acting as pilot and the other as the commander/gunner. They fly by means of arcane anti-grav plating mounted around the nose to provide primary lift, and twin jet engines to provide thrust. Unlike many air vehicles, Land Speeders have an open cockpit and light armour, as the Space Marines’ own sealed power armour protects the occupants. Rather than heavy armour, the vehicle’s speed as well as the pilot’s skill is used to protect against enemy fire. In the standard configuration for a Land Speeder, one weapon is nose-mounted and operated by the pilot whilst the gunner fires another swivel-weapon set in front of him. Variants can carry extra weapons or even act as small troop transports, but primarily Land Speeders are designed to offer fast-moving fire support using their manoeuvrability and velocity to elude enemy fire. As they cannot overcome gravity enough to reach high altitudes, their pilots normally fly close to the ground in harassing operations, popping out from cover to blast the enemy and to support their battle brothers on the ground.
 
 _Source: DW Rites of Battle, p. 175–176_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+Land Speeder Weapons (page 174): The damage for the Gunner-operated heavy bolter should be 2d10+10 X.
+
+_Source: DW Living Errata v1.1, p. 8_
+
+<!-- /errata -->

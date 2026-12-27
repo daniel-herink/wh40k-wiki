@@ -15,9 +15,12 @@ sources:
   - "ow/ow-core-rulebook p122"
   - "dh2/dh2-core-rulebook p105"
   - "dh1/dh1-the-inquisitor-s-handbook p231"
+  - "dh2/dh2-dark-heresy-2nd-ed-faq-v12 p9"
 ---
 
 # Dodge
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 ## At a glance
 
@@ -135,3 +138,15 @@ If there is cover with a number of metres equal to the character’s Agility bon
 | –30 | Character is unable to see the source of the attack. |
 
 _Source: DH2 Core Rulebook, p. 105_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+**Question:** Is the Dodge Special Use of Dive for Cover (page 104) made instead of a Dodge attempt?
+
+**Answer:** Yes. The Acolyte leaps to a safer location instead of attempting to evade the attack from where he stands.
+
+_Source: DH2 Errata and FAQ v1.2, p. 9_
+
+<!-- /errata -->

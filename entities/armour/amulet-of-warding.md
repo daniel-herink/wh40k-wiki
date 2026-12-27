@@ -8,9 +8,12 @@ lines: [dh1]
 tags: [armour, line-dh1]
 sources:
   - "dh1/dh1-the-inquisitor-s-handbook p138"
+  - "dh1/dh1-darkheresy-errata-v3-0 p15"
 ---
 
 # Amulet of Warding
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 ## Stats by game line
 
@@ -27,3 +30,13 @@ _Source: DH1 The Inquisitor's Handbook, p. 138_
 ## Table notes
 
 - † Reduce Damage by 3d10. (DH1 The Inquisitor's Handbook, p. 138)
+
+<!-- errata -->
+
+## Errata and FAQ
+
+The second last sentence in the description of the Amulet of Warding on page 137 should be extended to: “…one hour without burnout occurring: the amulet requires two hours to recharge once it has been used.”
+
+_Source: DH1 Errata v3.0, p. 15_
+
+<!-- /errata -->

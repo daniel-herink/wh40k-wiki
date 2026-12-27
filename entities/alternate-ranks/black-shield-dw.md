@@ -11,9 +11,12 @@ sources:
   - "dw/dw-ritesofbattle p102"
   - "dw/dw-ritesofbattle p103"
   - "dw/dw-ritesofbattle p104"
+  - "dw/dw-living-errata-v1-1 p8"
 ---
 
 # Black Shield (DW)
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 ## Description
 
@@ -80,3 +83,13 @@ Part of being a Black Shield means keeping your Chapter and your origins a secre
 | [Sound Constitution (x3)](../talents/sound-constitution.md) | 1000 | Talent | — |
 
 _Source: DW Rites of Battle, p. 101, 102, 103, 104_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+Table 2-2: Black Shield Advanced (page 101): The cost of Awareness should be 200xp.
+
+_Source: DW Living Errata v1.1, p. 8_
+
+<!-- /errata -->

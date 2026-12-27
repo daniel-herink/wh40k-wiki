@@ -12,9 +12,12 @@ sources:
   - "dh2/dh2-enemies-within p27"
   - "dh2/dh2-enemies-within p28"
   - "dh2/dh2-enemies-within p81"
+  - "ow/ow-only-war-living-errata-v1-0-hqfin p4"
 ---
 
 # Feudal World
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 ## At a glance
 
@@ -116,3 +119,13 @@ Each uses the rules above for its game line, with the changes given here.
 The first time a character from Hrax inflicts damage on a target with a bladed melee weapon each encounter, he gains a +10 bonus to Weapon Skill tests to attack that target with that weapon until the end of the encounter.
 
 _Source: DH2 Enemies Within, p. 81_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+Fealty (Feudal World) (page 38): The Fealty ability for Feudal World characters ends with the sentence “Feudal world characters gain the Champion or Double Team Talent.” This sentence should instead read “Feudal world characters gain the Double Team or Duelist Talent.” The Duelist Talent is found on page 98.
+
+_Source: OW Living Errata v1.0, p. 4_
+
+<!-- /errata -->

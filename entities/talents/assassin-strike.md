@@ -13,9 +13,14 @@ sources:
   - "bc/bc-core-rulebook p120"
   - "ow/ow-core-rulebook p141"
   - "dh2/dh2-core-rulebook p124"
+  - "dh2/dh2-dark-heresy-2nd-ed-faq-v12 p3"
+  - "dh2/dh2-dark-heresy-2nd-ed-faq-v12 p8"
+  - "dh2/dh2-dark-heresy-2nd-ed-faq-v12 p9"
 ---
 
 # Assassin Strike
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 ## Requirements by game line
 
@@ -59,3 +64,25 @@ _Source: OW Core Rulebook, p. 141_
 The character’s natural agility and graceful martial form turn him into a dervish of death in combat. After making a melee attack, a successful Challenging (+0) [Acrobatics](../skills/acrobatics-skill.md) skill test allows the Acolyte to move at half rate as a Free Action. He may only make this move once per round, and the character’s opponent does not receive a free attack resulting from this move.
 
 _Source: DH2 Core Rulebook, p. 124_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+Assassin’s Strike (page 123): Replace the second sentence with “After making a melee attack, the character may make a Challenging (+0) [Acrobatic](../skills/acrobatics-skill.md) test; if he succeeds, he may move up to his Half Move distance as a Free Action..”
+
+_Source: DH2 Errata and FAQ v1.2, p. 3_
+
+**Question:** If a Desperado used the Assassin Strike talent (page 123), could he use his Move and Shoot bonus to make a pistol shot as part of the Free Action movement?
+
+**Answer:** No. The movement that occurs during the use of the Assassin’s Strike talent is part of an Attack action, and Move and Shoot can only be done in after performing a Move action.
+
+_Source: DH2 Errata and FAQ v1.2, p. 8_
+
+**Question:** Can the Assassin Strike talent’s movement (page 123) be used after using the Counter Attack talent (page 125)?
+
+**Answer:** Yes.
+
+_Source: DH2 Errata and FAQ v1.2, p. 9_
+
+<!-- /errata -->

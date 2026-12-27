@@ -9,9 +9,12 @@ tags: [elite-advance, line-dh1]
 sources:
   - "dh1/dh1-the-inquisitor-s-handbook p89"
   - "dh1/dh1-the-inquisitor-s-handbook p90"
+  - "dh1/dh1-darkheresy-errata-v3-0 p13"
 ---
 
 # Red Redemptionist (DH1)
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 ## Description
 
@@ -58,3 +61,15 @@ Archdeacon Ludmilla is the self-styled leader of the Redemption in the Calixis S
 | [Battle Rage](../talents/battle-rage.md) | 300 | Talent | Frenzy |
 
 _Source: DH1 The Inquisitor's Handbook, p. 89, 90_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+The table of Advances for the Cult of the Red Redemption elite advance package on page 88 should include Secret Tongue (the Redemption) for a cost of 100 xp and no prerequisite.
+
+The last sentence on page 89 which describes the effect of the Cult of the Red Redemption elite advance package should read: “Additionally, from this point on, you can spend xp on the cult based Advances shown in the table on page 88.”
+
+_Source: DH1 Errata v3.0, p. 13_
+
+<!-- /errata -->

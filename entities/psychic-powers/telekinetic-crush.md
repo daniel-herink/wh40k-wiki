@@ -8,9 +8,12 @@ lines: [rt]
 tags: [psychic-power, telekinesis, line-rt]
 sources:
   - "rt/rt-corerulebook p172"
+  - "rt/rt-errata-v-1-4-hq p6"
 ---
 
 # Telekinetic Crush
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 Discipline: [Telekinesis](../psychic-disciplines/telekinesis.md)
 
@@ -31,3 +34,13 @@ Discipline: [Telekinesis](../psychic-disciplines/telekinesis.md)
 The psyker can wrap a target in crushing bands of force. Make an Opposed Test, pitting the psyker’s Willpower against the target’s Toughness. If the psyker wins, he may inflict 1d10 Impact Damage with a bonus of +1 Damage per Psy Rating. The psyker may also Grapple the opponent (see page 240), substituting his Willpower bonus for his Strength bonus.
 
 _Source: RT Core Rulebook, p. 172_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+Telekinetic Crush (page 171): This Technique deals an additional +2 Damage per point of effective Psy Rating. This entry should also include the sentence: “This Technique cannot be dodged.”
+
+_Source: RT Living Errata v1.4, p. 6_
+
+<!-- /errata -->

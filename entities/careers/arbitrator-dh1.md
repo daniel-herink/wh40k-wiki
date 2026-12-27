@@ -14,9 +14,14 @@ sources:
   - "dh1/dh1-core-rulebook p54"
   - "dh1/dh1-core-rulebook p55"
   - "dh1/dh1-core-rulebook p56"
+  - "dh1/dh1-darkheresy-errata-v3-0 p3"
+  - "dh1/dh1-darkheresy-errata-v3-0 p4"
+  - "dh1/dh1-darkheresy-errata-v3-0 p5"
 ---
 
 # Arbitrator (DH1)
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 ## Description
 
@@ -412,3 +417,43 @@ These name this career in their requirements; packages open to any career are in
 - [The Empty Men of Sinophia Magna](../background-packages/the-empty-men-of-sinophia-magna.md)
 - [The Red Vaults of Luggnum](../background-packages/the-red-vaults-of-luggnum.md)
 - [Underhive Merchant](../background-packages/underhive-merchant.md)
+
+<!-- errata -->
+
+## Errata and FAQ
+
+ARBITRATOR (Pages 24-25) Starting Skills: Speak Language (Low Gothic) (Int). Literacy (Int). Common Lore (Adeptus Arbites) (Int). Common Lore (Imperium) (Int).
+
+Inquiry (Fel). Starting Talents: Basic Weapon Training (SP) Melee Weapon Training (Primitive) Quick Draw or Rapid Reload
+
+_Source: DH1 Errata v3.0, p. 3_
+
+Under the Arbitrator Characteristic Advance Scheme sample on page 41, the second paragraph should begin: “Characteristic Advances must be purchased in order” instead of: “The costs for Characteristic Advances are cumulative.”
+
+ARBITRATOR ADVANCES Trooper Advances on page 51 should include the [Common Lore](../skills/common-lore-skill.md) (Adeptus Arbites) skill at a cost of 100 xp, the Common Lore (Imperium) skill at a cost of 100 xp, the [Inquiry](../skills/inquiry-skill.md) skill at a cost of 100 xp, the [Literacy](../skills/literacy-skill.md) skill at a cost of 100 xp, and the Quick Draw talent at a cost of 100 xp.
+
+Enforcer Advances on page 51 should include the [Drive](../skills/drive-skill.md) (Ground Vehicle) +10 skill at a cost of 100 xp.
+
+Regulator Advances on page 52 should not include the [Common Lore](../skills/common-lore-skill.md) (Imperium) skill.
+
+Regulator Advances on page 52 should include the [Awareness](../skills/awareness-skill.md) +10 skill at a cost of 100 xp, the [Drive](../skills/drive-skill.md) (Ground Vehicle) +20 skill at a cost of 100 xp, and the [Secret Tongue](../skills/secret-tongue-skill.md) (Acolyte) skill at a cost of 200 xp.
+
+Investigator Advances on page 52 should include the [Secret Tongue](../skills/secret-tongue-skill.md) (Acolyte) +10 skill at a cost of 200 xp.
+
+Arbitrator Advances on page 53 should include the [Awareness](../skills/awareness-skill.md) +20 skill at a cost of 100 xp, and the [Common Lore](../skills/common-lore-skill.md) (Underworld) +10 skill at a cost of 100 xp.
+
+_Source: DH1 Errata v3.0, p. 4_
+
+Intelligencer Advances on page 53 should include the [Shadowing](../skills/shadowing-skill.md) +10 skill at a cost of 100 xp, and the Talented (Inquiry) talent at a cost of 200 xp.
+
+Magistrate Advances on page 54 should not include the [Literacy](../skills/literacy-skill.md) skill.
+
+Magistrate Advances on page 54 should include the [Literacy](../skills/literacy-skill.md) +10 skill at a cost of 100 xp, and the Peer (Inquisition) talent at a cost of 200 xp.
+
+Proctor Advances on page 55 should include the [Evaluate](../skills/evaluate-skill.md) +10 skill at a cost of 200 xp.
+
+Marshal Advances on page 55 should include the Peer (Inquisition) talent at a cost of 200 xp.
+
+_Source: DH1 Errata v3.0, p. 5_
+
+<!-- /errata -->

@@ -11,9 +11,12 @@ sources:
   - "ow/ow-core-rulebook p219"
   - "dh2/dh2-core-rulebook p192"
   - "dh2/dh2-core-rulebook p193"
+  - "dh2/dh2-dark-heresy-2nd-ed-faq-v12 p4"
 ---
 
 # Chimera
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 **Group:** Imperial Guard
 
@@ -135,3 +138,17 @@ Psykers evince a bewildering array of abilities, for the source of their power i
 A commonly-used military vehicle, the Chimera is found on battlefields across the galaxy, where it acts as the mainstay Imperial Guard personnel carrier. Each features a hull-mounted gun along with a turret-mounted weapon, both designed to soften up foes before the passengers attack. Its ancient design is versatile enough to act as the basic chassis for a number of other tanks, and many other Imperial agencies such as the Adeptus Arbites use it as well. The Desoleum Involute Cadres use them in combat training in the surrounding wastelands. In especially violent uprisings, Chimeras can also be found inside the hive, eradicating all those who would disturb the bonded order.
 
 _Source: DH2 Core Rulebook, p. 192–193_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+Chimera tank (page 191): The heavy flamer weapon profiles should be replaced with the following:
+
+| Weapon | Class | Rng | RoF | Dmg | Pen | Clip | Rld | Wt | Avl | Special |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Heavy Flamer | Heavy | 30m | S/–/– | 1d10+5 (E) | 4 | 20 | 2 full | 45 Kg | RA | [Flame](../qualities/flame-quality.md), [Spray](../qualities/spray-quality.md) |
+
+_Source: DH2 Errata and FAQ v1.2, p. 4_
+
+<!-- /errata -->

@@ -8,9 +8,12 @@ lines: [dh2]
 tags: [vehicle, adepta-sororitas, line-dh2]
 sources:
   - "dh2/dh2-enemies-within p51"
+  - "dh2/dh2-dark-heresy-2nd-ed-faq-v12 p6"
 ---
 
 # Adepta Sororitas Rhino
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 **Group:** Adepta Sororitas
 
@@ -59,3 +62,29 @@ sources:
 The most common transport available to the Adepta Sororitas, the famously-robust Rhino allows for rapid redeployment as well as quick strikes into enemy lines. Sisters of Battle adorn the Rhino with holy symbols, and often display the Sigil Sororitas proudly upon its lanks.
 
 _Source: DH2 Enemies Within, p. 51_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+Adepta Sororitas Rhino (page 50): Replace the vehicle’s characteristics block with the following:
+
+**Adepta Sororitas Rhino Tracked**
+
+- **Front armour:** 25
+- **Side armour:** 22
+- **Rear armour:** 16
+- **Cruising Speed:** 70 Kph
+- **Tactical Speed:** 15 M
+- **Manoeuvrability:** +0
+- **Size:** Massive
+- **Avl:** ER
+- **Carrying Capacity:** 10
+- **Integrity:** 30
+- **Threat:** 20
+- **Crew:** Driver
+- **Vehicle Traits:** Enclosed, Reinforced Armour, Rugged, Tracked
+
+_Source: DH2 Errata and FAQ v1.2, p. 6_
+
+<!-- /errata -->

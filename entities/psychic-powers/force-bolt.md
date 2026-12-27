@@ -11,10 +11,13 @@ sources:
   - "rt/rt-corerulebook p172"
   - "rt/rt-converted-dark-heresy-psychic-powers p6"
   - "bc/bc-core-rulebook p226"
+  - "rt/rt-errata-v-1-4-hq p6"
 aliases: ["Kurnous’ Arrow", "Mind-bullet", "Destructive Impulse", "Furious Echo"]
 ---
 
 # Force Bolt
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 Discipline: [Telekinesis](../psychic-disciplines/telekinesis.md)
 
@@ -63,3 +66,13 @@ The psyker gathers up his will, coalescing it into a fist-sized bolt. The Eldar,
 Also known as: Kurnous’ Arrow, Mind-bullet, Destructive Impulse, Furious Echo.
 
 _Source: BC Core Rulebook, p. 226_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+Force Bolt (page 171): The wording of this Technique should change to “The psyker can hurl a bolt of force at an opponent. If he activates the Technique, he hits the target with a psychic ranged attack that deals 1d10+2 Impact Damage, with a bonus of +2 Damage per point of effective Psy Rating. This attack can be dodged in the same manner as any other ranged attack, but if it hits and the psyker scores at least 3 Degrees of Success, the target is also pushed back 1d5 metres and knocked prone.”
+
+_Source: RT Living Errata v1.4, p. 6_
+
+<!-- /errata -->

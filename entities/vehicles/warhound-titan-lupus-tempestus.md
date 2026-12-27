@@ -8,9 +8,12 @@ lines: [dw]
 tags: [vehicle, titans-and-imperial-knights, line-dw]
 sources:
   - "dw/dw-ritesofbattle p187"
+  - "dw/dw-living-errata-v1-1 p8"
 ---
 
 # Warhound Titan Lupus Tempestus
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 **Group:** Titans and Imperial Knights
 
@@ -75,3 +78,13 @@ These are two additional weapons the Warhound is often equipped with:
 Lupus Tempestus is a renowned machine, a veteran Titan of the Legio Venator. In the Crusade it cut its teeth fighting Tau in the Canis Salient. Lupus and its Princeps, Terrach Vex, used their mobility to full effect and employed the Tau’s Hunter Cadres’ own tactics of lightning strikes and hit and run attacks against them. More than one Tau thrust headed from the front found itself engaged from an unexpected quarter and robbed of momentum by Lupus Tempestus, before being destroyed by a concerted Imperial counterattack. Although the Tau do not use Titan-like vehicles as a rule, Vex has brought down two of their super-heavy warship flyers, the Mantas.
 
 _Source: DW Rites of Battle, p. 187_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+Warhound Titan Lupus Tempestus (page 186): The Structural Integrity should be 100.
+
+_Source: DW Living Errata v1.1, p. 8_
+
+<!-- /errata -->

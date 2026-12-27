@@ -10,10 +10,13 @@ sources:
   - "dw/dw-corerulebook p166"
   - "dw/dw-ritesofbattle p152"
   - "bc/bc-core-rulebook p175"
+  - "dw/dw-living-errata-v1-1 p3"
 aliases: ["Legion Power Armour", "Mk1 “Thunder” Armour", "Mk2 “Crusade” Armour", "Mk3 “Iron” Armour", "Mk4 “Maximus” Armour", "Mk5 “Heresy” Armour", "Mk6 “Corvus” Armour", "Mk7 “Aquila” Armour", "Mk8 “Errant” Armour"]
 ---
 
 # Astartes Power Armour
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 ## Astartes Power Armour
 
@@ -151,3 +154,13 @@ Applies to: Legion weapons and armour (Black Crusade) used by anyone who is not 
 The weapons and armour of the Legion were fashioned for gods, not men, and anyone other than a Chaos Space Marine will have trouble using them. Legion Power Armour can only be used by Chaos Space Marines as other characters, even those of suitable stature, lack the implants and training to use it. Legion Weapons can be used by other characters but count as a Class larger than normal (Pistols count as Basic, Basic as Heavy, Heavy weapons remain Heavy). Legion melee weapons requiring one hand to use would require two hands for a non-Legion warrior to use, while two-handed weapons could not be used at all. In addition, non-Legion characters using Legion weapons incur a –20 to all attack rolls in addition to any penalties for being untrained. This penalty is negated only if a character has Unnatural Strength (+4) or higher.
 
 _Source: BC Core Rulebook, p. 167_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+Astartes Power Armour (pages 160-161): Add the following sentence to the Poor Manual Dexterity section: “The power armour helmet can be donned or removed as a half-action.”
+
+_Source: DW Living Errata v1.1, p. 3_
+
+<!-- /errata -->

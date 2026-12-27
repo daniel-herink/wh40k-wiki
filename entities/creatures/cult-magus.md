@@ -8,9 +8,12 @@ lines: [dh1]
 tags: [creature, heretics-and-cultists, line-dh1]
 sources:
   - "dh1/dh1-core-rulebook p338"
+  - "dh1/dh1-darkheresy-errata-v3-0 p2"
 ---
 
 # Cult Magus
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 **Group:** [Heretics and cultists](../creature-categories/heretics-and-cultists.md)
 
@@ -52,3 +55,13 @@ The higher echelons of many cults venerating the Ruinous Powers are peopled with
 Though not a true psyker, a witch can wield the power of the warp through incantation and sorcery. To reflect the eldritch and esoteric methods they employ, all their Psychic Powers need a Full Action to use (regardless of the actual focus time) and their Psychic Powers have a Psychic Threshold of +2. A Cult Magus must be able to speak and gesture freely in order to use Psychic Powers. Also, the practice of the dark arts is far from safe, even compared to the use of a psyker’s abilities, and they must add +20 to the results of any [Psychic Phenomena](../psychic-rules/psychic-phenomena.md#psychic-phenomena-table-dh1) and [Perils of the Warp](../psychic-rules/psychic-phenomena.md#perils-of-the-warp-table-dh1) rolls that they incur.
 
 _Source: DH1 Core Rulebook, p. 338_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+The Cult Magus on page 337 should have a number of Minor Psychic Powers equal to one-and-a-half its Willpower Bonus (usually six).
+
+_Source: DH1 Errata v3.0, p. 2_
+
+<!-- /errata -->

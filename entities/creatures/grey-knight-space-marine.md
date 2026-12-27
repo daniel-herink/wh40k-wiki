@@ -8,9 +8,12 @@ lines: [dh2]
 tags: [creature, people-of-the-imperium, line-dh2]
 sources:
   - "dh2/dh2-core-rulebook p300"
+  - "dh2/dh2-dark-heresy-2nd-ed-faq-v12 p4"
 ---
 
 # Grey Knight Space Marine
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 **Group:** [People of the Imperium](../creature-categories/people-of-the-imperium.md)
 
@@ -73,3 +76,13 @@ The Grey Knights are shining paladins who defend Mankind against the Daemon, the
 To the common man, the Grey Knights are beyond legend, folk tales told to ease the cares of a fearful populace. Few ever have the chance to witness these mythic figures in the flesh and fewer still live to tell the tale. Amongst the tides of the Immaterium, the Grey Knight is a feared legend, terrifying those to whom fear is otherwise unknown.
 
 _Source: DH2 Core Rulebook, p. 300_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+Grey Knights Space Marine Reinforcement Character (page 299): Remove “Heightened Senses” from the talents list.
+
+_Source: DH2 Errata and FAQ v1.2, p. 4_
+
+<!-- /errata -->

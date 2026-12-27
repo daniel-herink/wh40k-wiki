@@ -14,9 +14,14 @@ sources:
   - "dh1/dh1-core-rulebook p72"
   - "dh1/dh1-core-rulebook p73"
   - "dh1/dh1-core-rulebook p74"
+  - "dh1/dh1-darkheresy-errata-v3-0 p3"
+  - "dh1/dh1-darkheresy-errata-v3-0 p5"
+  - "dh1/dh1-darkheresy-errata-v3-0 p6"
 ---
 
 # Guardsman (DH1)
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 ## Description
 
@@ -405,3 +410,41 @@ These name this career in their requirements; packages open to any career are in
 - [Tranch War Veteran](../background-packages/tranch-war-veteran.md)
 - [Underhive Merchant](../background-packages/underhive-merchant.md)
 - [Witness to the Divine](../background-packages/witness-to-the-divine.md)
+
+<!-- errata -->
+
+## Errata and FAQ
+
+GUARDSMAN (Page 25) Starting Skills: Speak Language (Low Gothic) (Int) Drive (Ground Vehicle) (Ag) or Swim (S) Starting Talents: Melee Weapon Training (Primitive) Pistol Training (Primitive) or Pistol Training (Las) Basic Weapon Training (Las) Basic Weapon Training (Primitive) or Basic Weapon Training (SP)
+
+_Source: DH1 Errata v3.0, p. 3_
+
+GUARDSMAN ADVANCES Conscript Advances on page 69 should include the [Drive](../skills/drive-skill.md) (Walker) skill at a cost of 200 xp, and the Melee Weapon Training (Primitive) talent at a cost of 100 xp.
+
+Guard Advances on page 69 should include the [Ciphers](../skills/ciphers-skill.md) (Acolyte) skill at a cost of 100 xp, and the [Drive](../skills/drive-skill.md) (Walker) +10 skill at a cost of 200 xp.
+
+Armsman Advances on page 70 should include the [Drive](../skills/drive-skill.md) (Walker) +20 skill at a cost of 200 xp, and the [Secret Tongue](../skills/secret-tongue-skill.md) (Acolyte) skill at a cost of 100 xp.
+
+Sergeant Advances on page 70 should include the [Common Lore](../skills/common-lore-skill.md) (Imperial Guard) +10 skill at a cost of 100 xp, the Sure Strike talent at a cost of 200 xp, and the Resistance (Fear) talent at a cost of 100 xp.
+
+Veteran Advances on page 71 should include the [Ciphers](../skills/ciphers-skill.md) (Acolyte) +10 skill at a cost of 100 xp, the Ciphers (War Cant) +20 skill at a cost of 100 xp, the [Secret Tongue](../skills/secret-tongue-skill.md) (Acolyte) +10 skill at a cost of 100 xp, the Arms Master talent at a cost of 100 xp, the Blind Fighting talent at a cost of 100 xp, and the Step Aside talent at a cost of 100 xp.
+
+Assault Veteran Advances on page 71 should include the Counter Attack talent at a cost of 200 xp, the Double Team talent at a cost of 100 xp, and the Precise Blow talent at a cost of 100 xp.
+
+Lieutenant Advances on page 71 should include the [Common Lore](../skills/common-lore-skill.md) (War) +10 skill at a cost of 200 xp.
+
+Captain Advances on page 72 should include the [Common Lore](../skills/common-lore-skill.md) (Imperial Guard) +20 skill at a cost of 100 xp, and the Peer (Military) talent at a cost of 100 xp.
+
+Marksman Advances on page 72 should include the Marksman talent at a cost of 200 xp.
+
+Storm Trooper Advances on page 73 should include the Battle Rage talent at a cost of 100 xp, and the Deflect Shot talent at a cost of 200 xp.
+
+_Source: DH1 Errata v3.0, p. 5_
+
+Commander Advances on page 73 should include the [Common Lore](../skills/common-lore-skill.md) (War) +20 skill at a cost of 200 xp, the [Interrogation](../skills/interrogation-skill.md) +20 skill at a cost of 100 xp, the Good Reputation (Imperial Guard) talent at a cost of 100 xp, and the Peer (Inquisition) talent at a cost of 200 xp.
+
+Sniper Advances on page 73 should include the [Concealment](../skills/concealment-skill.md) +20 skill at a cost of 200 xp.
+
+_Source: DH1 Errata v3.0, p. 6_
+
+<!-- /errata -->

@@ -10,9 +10,12 @@ sources:
   - "bc/bc-core-rulebook p210"
   - "ow/ow-core-rulebook p227"
   - "dh2/dh2-core-rulebook p199"
+  - "dh2/dh2-dark-heresy-2nd-ed-faq-v12 p12"
 ---
 
 # Psychic Attacks
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 Many attack powers are one of four types: Psychic Bolt, Barrage, Storm or Blast. The type says how many hits the power makes and who is hit.
 
@@ -77,3 +80,15 @@ A Psychic Storm comprises many bolts of energy, similar to fully automatic weapo
 A Psychic Blast detonates to cover a wide area, affecting multiple targets simultaneously. The psyker must nominate a single point in space anywhere within range and line of sight. If the Focus Power test is successful, then every target within the radius of the Psychic Blast is hit by the power.
 
 _Source: DH2 Core Rulebook, p. 199_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+**Question:** Can a psychic bolt (page 198) be done using the Called Shot or Aim actions?
+
+**Answer:** No.
+
+_Source: DH2 Errata and FAQ v1.2, p. 12_
+
+<!-- /errata -->

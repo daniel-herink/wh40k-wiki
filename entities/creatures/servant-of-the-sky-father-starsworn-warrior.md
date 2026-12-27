@@ -8,9 +8,12 @@ lines: [dh2]
 tags: [creature, people-of-the-imperium, line-dh2]
 sources:
   - "dh2/dh2-enemies-within p106"
+  - "dh2/dh2-dark-heresy-2nd-ed-faq-v12 p6"
 ---
 
 # Servant of the Sky Father/Starsworn Warrior
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 **Group:** [People of the Imperium](../creature-categories/people-of-the-imperium.md)
 
@@ -57,3 +60,17 @@ In years, the northern tribes of Rund have learned from the wise Sky Priests of 
 The southern Starsworn tribes, who have entered into pacts with offworld slavers, war with the Sky-Servants. Clothed in mud imitations of the slavers’ bodygloves, they carefully burn carved images of starships on great pyres. They raid and pillage the northern isles, seeking captives to sacrifice to the Great Star Boats, and to trade with their slaver allies for lasgun lenses, pict printouts, inoperative dataslates, and other treasures.
 
 _Source: DH2 Enemies Within, p. 106_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+Servant/Starsworn (page 105): Replace the Jellyfish Tendril-Whip profile with the following:
+
+| Weapon | Class | Rng | RoF | Dmg | Pen | Clip | Rld | Wt | Avl | Special |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Jellyfish Tendril-Whip | Melee | 3m | — | 1d10+4 (I), SB | 0 | — | — | 2 Kg | SC | [Crippling](../qualities/crippling-quality.md) (1), [Flexible](../qualities/flexible-quality.md), [Primitive](../qualities/primitive-quality.md) (6) |
+
+_Source: DH2 Errata and FAQ v1.2, p. 6_
+
+<!-- /errata -->

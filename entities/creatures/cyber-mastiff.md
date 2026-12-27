@@ -9,9 +9,12 @@ tags: [creature, cyber-and-psyber-animals, line-dh1, line-bc]
 sources:
   - "dh1/dh1-the-inquisitor-s-handbook p144"
   - "bc/bc-hand-of-corruption p130"
+  - "dh1/dh1-darkheresy-errata-v3-0 p15"
 ---
 
 # Cyber-Mastiff
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 **Group:** [Cyber- and psyber-animals](../creature-categories/cyber-and-psyber-animals.md)
 
@@ -95,3 +98,13 @@ _Source: BC Hand of Corruption, p. 130_
 Used extensively by the Arbites, these loyal constructs combine the finest points of living predatory companion animals and the high machine arts of the Priesthood of Mars. These individuals feature in Chapters II and III.
 
 _Source: BC Hand of Corruption, p. 130_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+The Adeptus Arbites Cyber-Mastiff on page 143 should have the Double Team Talent.
+
+_Source: DH1 Errata v3.0, p. 15_
+
+<!-- /errata -->

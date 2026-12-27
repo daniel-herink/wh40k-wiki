@@ -10,10 +10,13 @@ authority: fan
 sources:
   - "rt/rt-eldar-character-guide p54"
   - "rt/rt-fear-and-loathing-1-5-2 p87"
+  - "rt/rt-errata-v-1-4-hq p11"
 class: ["Melee"]
 ---
 
 # Scorpion Chainsword
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 > **Fan-made:** this item is not from an official rulebook. It appears only in RT Fear and Loathing 1.5.2 and RT Eldar Character Guide.
 
@@ -35,3 +38,13 @@ _Source: RT Eldar Character Guide, p. 49 (fan)_
 Striking Scorpions utilize these noiseless chainswords to ambush their pray from the shadows. The chainsword augments the user’s strength somewhat in battle. The bearer of a scorpion chainsword adds 1.5x his Strength bonus for damage rather than 1x, rounded down. This is calculated from base Strength bonus. For example, a user with SB4 would add 4+2, while a user with SB4 Unnatural x2 would add 4+2+4 as his damage.
 
 _Source: RT Fear and Loathing 1.5.2, p. 87 (fan)_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+Scorpion Chainsword (page 53): The Damage type for this weapon should be listed as “R” (Rending).
+
+_Source: RT Living Errata v1.4, p. 11_
+
+<!-- /errata -->

@@ -3,18 +3,22 @@ title: "Missile Pod (Tau Battlesuit)"
 slug: missile-pod-tau-battlesuit
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [rt, dw]
 tags: [weapon, line-rt, line-dw]
 sources:
   - "rt/rt-taucharacterguide p36"
   - "dw/dw-corerulebook p367"
   - "rt/rt-fear-and-loathing-1-5-2 p81"
+  - "dw/dw-living-errata-v1-1 p7"
+  - "dw/dw-living-errata-v1-1 p12"
 aliases: ["Missile Pod"]
 class: ["Basic", "Crisis", "Heavy"]
 ---
 
 # Missile Pod (Tau Battlesuit)
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 ## Stats by game line
 
@@ -45,3 +49,21 @@ _Source: RT Fear and Loathing 1.5.2, p. 80 (fan)_
 ## Category notes
 
 **Tau Battlesuit Weapon Systems** (DW Core Rulebook, p. 367): The Tau manufacture a staggering range of weaponry, from the compact and efficient pulse pistol, to the devastatingly powerful rail cannon. Many utilise technologies entirely unknown by the Tech-Priests of the Adeptus Mechanicus, and to the order’s horror, the Tau are continuously refining their advancements in an effort to make them lighter, smaller, and more deadly. Tau military doctrine emphasises an ‘allarms’ approach, in which the various types of unit support one another, compensating for any capabilities lacking in one unit. Fire Warrior teams, for example, do not carry their own heavy weapons. Instead, they work very closely with other units, such as Crisis Battlesuit teams and vehicles, and call in fire support with flawless efficiency. The larger weapons are mounted on Battlesuits and vehicles, which are able to supply sufficient power and ammunition to last an entire engagement without the need for replenishment, making such units supremely effective on the battlefield. Integrated Systems: Tau Battlesuit weapons systems are fully integrated and supplied by continuous, high yield power relays and ammunition hoppers. These weapons have no Clip or weight characteristic, as the Battlesuit is assumed to have sufficient ammunition and power to last at least a single encounter. The GM need only keep track of such issues if the Battlesuit is unable to return to a base station in between encounters.
+
+<!-- errata -->
+
+## Errata and FAQ
+
+Table 13-2: Tau Weapons (page 366): Change “Mounted” Special ability of Plasma Rifle and Missile Pod to “Arm Weapon Mounting (see page 156)”.
+
+_Source: DW Living Errata v1.1, p. 7_
+
+**Optional profile with fewer dice** (the GM decides whether to use this set):
+
+| Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special |
+|---|---|---|---|---|---|---|---|---|
+| Missile Pod | Basic | 90m | S/2/– | 3d10+8 X | 6 | — | — | Arm Weapon Mounting |
+
+_Source: DW Living Errata v1.1, p. 12_
+
+<!-- /errata -->

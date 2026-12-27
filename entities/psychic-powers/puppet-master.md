@@ -10,9 +10,12 @@ sources:
   - "rt/rt-corerulebook p167"
   - "ow/ow-core-rulebook p238"
   - "dh2/dh2-core-rulebook p215"
+  - "rt/rt-errata-v-1-4-hq p5"
 ---
 
 # Puppet Master
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 Discipline: [Telepathy](../psychic-disciplines/telepathy.md)
 
@@ -51,3 +54,13 @@ In the ultimate expression of telepathic power, the psyker utterly crushes his t
 The psyker nominates a single target in range and line of sight with total wounds no greater than 3 times the psyker’s psy rating, who opposes this power with a Willpower test. If the target fails to resist the power, it is controlled by the psyker like a puppet. For the duration of the power, the psyker can divide his Actions between himself and the target. The dominated target uses its own Characteristics, but at –10 due to the crudity of the control. If at any point the psyker would make the target perform a potentially suicidal action, the target can attempt a Challenging (+0) Opposed Willpower test to try to break free of the power. Additionally, the power breaks as soon as the target moves out of range.
 
 _Source: DH2 Core Rulebook, p. 215_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+Puppet Master (page 166): This Technique’s xp cost should be “500” not “300.” This should also be reflected in Table 6–7: Telepathic Domination Techniques.
+
+_Source: RT Living Errata v1.4, p. 5_
+
+<!-- /errata -->

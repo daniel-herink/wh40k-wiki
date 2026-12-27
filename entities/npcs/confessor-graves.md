@@ -9,9 +9,12 @@ tags: [npc, heretics-and-cultists, line-dh2]
 sources:
   - "dh2/dh2-forgotten-gods p107"
   - "dh2/dh2-forgotten-gods p108"
+  - "dh2/dh2-dark-heresy-2nd-ed-faq-v12 p5"
 ---
 
 # Confessor Graves
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 **Group:** [Heretics and cultists](../creature-categories/heretics-and-cultists.md)
 
@@ -55,3 +58,17 @@ _Source: DH2 Forgotten Gods, p. 108_
 The Confessor is a marked contrast to his elderly colleague, and is a firebrand noted for preaching the eternal damnation of all enemies of the Emperor. Moving amongst the pilgrims since the Oath Unspoken left Desoleum, Graves has lashed them ceaselessly with sermons ranging from sacrifice and mortification to ceaseless vigilance and the persecution of all blasphemers. Subtlety is not in his arsenal; if the Acolytes do enlist his aid, they might soon come to regret it, as Graves unleashes a mindless and directionless pogrom, inciting the pilgrims to acts of wrath and cleansing.
 
 _Source: DH2 Forgotten Gods, p. 107–108_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+NPC Confessor Graves (page 107): Replace the Ceremonial Crozius profile with the following:
+
+| Weapon | Class | Rng | RoF | Dmg | Pen | Clip | Rld | Wt | Avl | Special |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Ceremonial Crozius | Melee | — | — | 1d10+4 (I), 1+SB | 0 | — | — | 6 Kg | RA | [Balanced](../qualities/balanced-quality.md), [Concussive](../qualities/concussive-quality.md) (2) |
+
+_Source: DH2 Errata and FAQ v1.2, p. 5_
+
+<!-- /errata -->

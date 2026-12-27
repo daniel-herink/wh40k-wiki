@@ -43,9 +43,12 @@ sources:
   - "dw/dw-markofthexenos"
   - "bc/bc-binding-contacts"
   - "ow/ow-salvaging-solace"
+  - "ow/ow-only-war-living-errata-v1-0-hqfin p5"
 ---
 
 # Weapon and armour qualities
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 The words in the Special column of a weapon. A number in brackets, as in Blast (3), is the value called X in the rules. Rules for Poor, Good and Best items: [Craftsmanship](craftsmanship.md).
 
@@ -138,3 +141,15 @@ The words in the Special column of a weapon. A number in brackets, as in Blast (
 | [Torrent](torrent-quality.md) | RT |
 | [Tripod](tripod-quality.md) | DH1 |
 | [Wrecker](wrecker-quality.md) | RT |
+
+<!-- errata -->
+
+## Errata and FAQ
+
+**Question:** Can a weapon possess multiple instances of the same weapon Quality?
+
+**Answer:** No. For instance, if a ranged weapon has the [Reliable](../qualities/reliable-quality.md) Quality and gains the [Reliable](../qualities/reliable-quality.md) Quality from being a [Good Craftsmanship](../qualities/craftsmanship.md) weapon, it only ever has a single instance of the [Reliable](../qualities/reliable-quality.md) Quality. Thus, if it loses this Quality for any reason, it does not retain its “second” instance of the [Reliable](../qualities/reliable-quality.md) Quality (as it never had it in the first place).
+
+_Source: OW Living Errata v1.0, p. 5_
+
+<!-- /errata -->

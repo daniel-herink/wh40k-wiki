@@ -9,9 +9,12 @@ tags: [creature, tau-empire, line-dw]
 sources:
   - "dw/dw-corerulebook p366"
   - "dw/dw-corerulebook p367"
+  - "dw/dw-living-errata-v1-1 p6"
 ---
 
 # Tau Commander
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 **Group:** [Tau Empire](../creature-categories/tau-empire.md)
 
@@ -57,3 +60,13 @@ _Source: DW Core Rulebook, p. 366_
 Tau Commanders are the heroes of the Tau Empire—they have dedicated their lives utterly to the pursuit of the socalled ‘Greater Good’. Each is wise and insightful, and an inspirational figure to his troops. Tau Commanders maintain their heroic presence by wearing, or rather piloting, a suit of the most sophisticated battle armour. Unlike the generals of many other races, Tau leaders do not observe the battle from miles behind the lines. Instead, Tau doctrine states that the Commander must be wherever he is needed, so that if necessary, he can lead from the very front. Under normal circumstances, a general would be in great danger so near the front line, but his battle suit provides unprecedented levels of armour protection, prodigious firepower, and an array of secondary systems that aid him in the command and control of those units under his command. A Tau Commander is a fearsome opponent and one the Deathwatch have learned to respect.
 
 _Source: DW Core Rulebook, p. 366–367_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+Tau Commander (Master) (page 365-366): Add the Two-Weapon Wielder (ranged) Talent and the Touched by the Fates (2) Trait to the Tau Commander Talents and Traits on page 365-366. Remove the Dual Shot Talent from this section.
+
+_Source: DW Living Errata v1.1, p. 6_
+
+<!-- /errata -->

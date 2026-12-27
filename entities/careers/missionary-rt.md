@@ -12,9 +12,12 @@ sources:
   - "rt/rt-corerulebook p59"
   - "rt/rt-corerulebook p60"
   - "rt/rt-corerulebook p73"
+  - "rt/rt-errata-v-1-4-hq p2"
 ---
 
 # Missionary (RT)
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 ## Description
 
@@ -280,3 +283,15 @@ These name this career in their requirements; ranks open to any career are not l
 - [Defender of the Fourth Cipher](../alternate-ranks/defender-of-the-fourth-cipher-rt.md)
 - [Reliquarist](../alternate-ranks/reliquarist-rt.md)
 - [Torchbearer](../alternate-ranks/torchbearer-rt.md)
+
+<!-- errata -->
+
+## Errata and FAQ
+
+Missionary Advances (page 57-59): The Missionary should be able to take the Talent Swift Attack at Rank 4 for a cost of 500 xp.
+
+Missionary Advances (page 57-59): The Missionary should be able to take the Talent Nerves of Steel at Rank 1 for a cost of 500 xp.
+
+_Source: RT Living Errata v1.4, p. 2_
+
+<!-- /errata -->

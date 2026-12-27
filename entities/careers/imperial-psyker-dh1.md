@@ -16,9 +16,13 @@ sources:
   - "dh1/dh1-core-rulebook p80"
   - "dh1/dh1-core-rulebook p81"
   - "dh1/dh1-core-rulebook p82"
+  - "dh1/dh1-darkheresy-errata-v3-0 p3"
+  - "dh1/dh1-darkheresy-errata-v3-0 p6"
 ---
 
 # Imperial Psyker (DH1)
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 ## Description
 
@@ -559,3 +563,31 @@ These name this career in their requirements; packages open to any career are in
 - [Hive Gang Member](../background-packages/hive-gang-member.md)
 - [Living Nightmare](../background-packages/living-nightmare.md)
 - [The Guiding Light of the God-Emperor](../background-packages/the-guiding-light-of-the-god-emperor.md)
+
+<!-- errata -->
+
+## Errata and FAQ
+
+IMPERIAL PSYKER (Page 26) Starting Skills: Speak Language (Low Gothic) (Int) Psyniscience (Per) Invocation (WP) Trade (Merchant) (Fel) or Trade (Soothsayer) (Fel) Literacy (Int) Starting Talents: Melee Weapon Training (Primitive) Pistol Training (SP) or Pistol Training (Las) Psy Rating 1
+
+_Source: DH1 Errata v3.0, p. 3_
+
+IMPERIAL PSYKER ADVANCES Sanctionite Advances on page 75 should include the [Invocation](../skills/invocation-skill.md) skill at a cost of 100 xp, the [Literacy](../skills/literacy-skill.md) skill at a cost of 100 xp, the [Psyniscience](../skills/psyniscience-skill.md) skill at a cost of 100 xp the Trade (Merchant) talent at a cost of 100 xp, the Melee Weapon Training (Primitive) talent at a cost of 100 xp, and the Psi Rating 1 talent at a cost of 100 xp.
+
+Neonate Advances on page 75 should include the [Ciphers](../skills/ciphers-skill.md) (Acolyte) skill at a cost of 100 xp.
+
+Aspirant Advances on page 76 should not include the [Ciphers](../skills/ciphers-skill.md) (Acolyte) skill.
+
+Scholar Medicae Advances on page 77 should not include the [Deceive](../skills/deceive-skill.md) skill, or the Melee Weapon Training (Shock) talent.
+
+Lieutenant Savant Advances on page 78 should not include the [Ciphers](../skills/ciphers-skill.md) (War Cant) skill, or the [Logic](../skills/logic-skill.md) skill.
+
+Lieutenant Savant Advances on page 78 should include the [Ciphers](../skills/ciphers-skill.md) (War Cant) +10 skill at a cost of 100 xp..
+
+Savant Adjunct Advances on page 79 should not include the [Literacy](../skills/literacy-skill.md) +10 skill.
+
+Scholar Empyrean Advances on page 80 should include the [Forbidden Lore](../skills/forbidden-lore-skill.md) (The Black Library) skill at a cost of 300 xp, and the Forbidden Lore (Warp) +20 skill at a cost of 100 xp.
+
+_Source: DH1 Errata v3.0, p. 6_
+
+<!-- /errata -->

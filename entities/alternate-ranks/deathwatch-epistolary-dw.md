@@ -10,9 +10,12 @@ sources:
   - "dw/dw-ritesofbattle p115"
   - "dw/dw-ritesofbattle p116"
   - "dw/dw-ritesofbattle p117"
+  - "dw/dw-living-errata-v1-1 p8"
 ---
 
 # Deathwatch Epistolary (DW)
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 ## Description
 
@@ -72,3 +75,13 @@ The following two new psychic powers are only available to Battle-Brothers who h
 | [Lore: Forbidden](../skills/forbidden-lore-skill.md) (Black Library) | 800 | Skill | — |
 
 _Source: DW Rites of Battle, p. 115, 116, 117_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+Epistolary Wargear (page 116): The entry should read: “Deathwatch Epistolaries gain a psychic hood and an Exceptionalcraftsmanship force weapon (that replaces the force weapon all Librarians start with) as standard issue wargear (see page 28 in the Deathwatch rulebook).”
+
+_Source: DW Living Errata v1.1, p. 8_
+
+<!-- /errata -->

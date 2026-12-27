@@ -9,9 +9,12 @@ tags: [creature, people-of-the-imperium, line-dh1, line-dh2]
 sources:
   - "dh1/dh1-core-rulebook p337"
   - "dh2/dh2-core-rulebook p392"
+  - "dh2/dh2-dark-heresy-2nd-ed-faq-v12 p4"
 ---
 
 # Astropath
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 **Group:** [People of the Imperium](../creature-categories/people-of-the-imperium.md)
 
@@ -104,3 +107,13 @@ The Imperium of Mankind is a vast and scattered realm. Within a single star syst
 Astropaths are far too rare and valuable to be made available to the common people. Indeed, most who dwell in Desoleum have no reason to contact other hives, let alone other worlds. In Hive Desoleum, the tower of the Adeptus Astra Telepathica juts from the high reaches of the Apex. There, Astropaths spend their days in meditation when not engaged in the act of transmitting or receiving messages at the request of the Adeptus Administratum, Adeptus Ministorum, and the other divisions of the Adeptus Terra. Influential members of the nobility and Consortium, those with the right connections, are also able to utilise the Astropaths. At least one Astropath is permanently stationed at the fortress-precinct of the Adeptus Arbites, to allow the Arbitrators to get word out to the wider Imperium should the worst befall Desoleum.
 
 _Source: DH2 Core Rulebook, p. 392_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+Chapter XII: NPCs and Adversaries Astropath (page 391): Replace the list of traits with the following: “Blind, Psyker (PR 3), Soul Bound, Unnatural Senses (50)”
+
+_Source: DH2 Errata and FAQ v1.2, p. 4_
+
+<!-- /errata -->

@@ -16,10 +16,14 @@ sources:
   - "ow/ow-core-rulebook p175"
   - "dh2/dh2-core-rulebook p154"
   - "rt/rt-the-fringe-is-yours p124"
+  - "dh1/dh1-darkheresy-errata-v3-0 p14"
+  - "dh1/dh1-darkheresy-errata-v3-0 p15"
 aliases: ["Asandre Plasma Gun", "Mark III Sunfury", "Mars-pattern Mark III Sunfury Assault Plasma Gun", "Plasma Gun (Mezoa)", "Ryza-pattern Plasma Gun"]
 ---
 
 # Plasma Gun
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 ## Description
 
@@ -130,3 +134,19 @@ _Source: DH1 Ascension, p. 141 (described under “Ryza-pattern Military Plasma 
 Following its acceptance of the Imperial Creed, the world of Asandre underwent a period of radical technological advancement as Jollus Marquette brought the planet into the fold of the Imperium of Man. With the help of adepts of the Mechanicus, Asandre’s already burgeoning industrial capacity was vastly improved and turned to manufacturing arms and military equipment. Among the weapons manufactured on Asandre are plasma guns modelled on the venerable Mezoa-pattern. Unfortunately, some defect in the plans and schematics provided by the Tech-Priests resulted in unforeseen fluctuations in the weapon’s power output, resulting in somewhat irregular blasts. The defect has been noted by the adepts assigned to Asandre, but the manufactorums continue to produce these plasma guns nevertheless.
 
 _Source: RT Faith and Coin, p. 84_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+The Mars Pattern Mark III Sunfury Assault Plasma Gun featured on page 174 has a class of Basic (Plasma).
+
+The table on page 176 should have the following changes: The name of the table should be Table 6-1: War Zone Ranged Weapons, the Hellpistol should have a rate of fire of S/2/–, the Multi-laser, Autocannon and Missile Launcher should each have an availability of Scarce, the Multi-laser’s weight should † be marked with a symbol, the Mark III Sunfury should have a Penetration rating of 6, the Frag Missile should have a Damage of 2d10 X, and the Krak Missile should have a Damage rating of 3d10+10 X.
+
+_Source: DH1 Errata v3.0, p. 14_
+
+The entry for the Mars Pattern Mark III Sunfury Assault Plasma Gun on page 251 should have a range of 80m.
+
+_Source: DH1 Errata v3.0, p. 15_
+
+<!-- /errata -->

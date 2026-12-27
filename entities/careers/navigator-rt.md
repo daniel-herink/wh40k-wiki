@@ -12,9 +12,13 @@ sources:
   - "rt/rt-corerulebook p63"
   - "rt/rt-corerulebook p64"
   - "rt/rt-corerulebook p73"
+  - "rt/rt-errata-v-1-4-hq p2"
+  - "rt/rt-errata-v-1-4-hq p13"
 ---
 
 # Navigator (RT)
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 ## Description
 
@@ -282,3 +286,21 @@ These name this career in their requirements; ranks open to any career are not l
 
 - [Elutrian Devotee](../alternate-ranks/elutrian-devotee-rt.md)
 - [Navis Scion](../alternate-ranks/navis-scion-rt.md)
+
+<!-- errata -->
+
+## Errata and FAQ
+
+Navigator Advances (page 61-63): The Navigator should be able to take the Skill Navigation (Warp) +20 at Rank 4 for 200 xp.
+
+Navigator Advances (page 61-63): Currently, the navigator can take the [Trade](../skills/trade-skill.md) (Scrimshawer) Skill at Rank 2 and Rank 4. The Navigator should only be able to take Trade (Scrimshawer) at Rank 2 (for 200 xp).
+
+_Source: RT Living Errata v1.4, p. 2_
+
+**Question:** Since Navigators wield Warp powers, but do not possess a Psy Rating, can they gain a Psy Rating through the Wyrdling mutation?
+
+**Answer:** No. Navigators are not psykers and can never become psykers or gain a Psy Rating. They have their own mutation chart (Table 7–2: Navigator Mutations, on page 182 of the Rogue Trader Core Rulebook), and should never roll on [Table 14–3: Mutations](../corruption-and-mutation/mutations.md#mutations-rt) on page 369 of the Rogue Trader Core Rulebook. Even if they gain mutations through accumulating Corruption Points or for any other reason, they still roll on Table 7–2: Navigator Mutations instead of Table 14–3: Mutations.
+
+_Source: RT Living Errata v1.4, p. 13_
+
+<!-- /errata -->

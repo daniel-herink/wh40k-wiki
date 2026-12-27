@@ -8,9 +8,12 @@ lines: [dw]
 tags: [npc, people-of-the-imperium, line-dw]
 sources:
   - "dw/dw-corerulebook p393"
+  - "dw/dw-living-errata-v1-1 p7"
 ---
 
 # Commissar Falco Sander
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 **Group:** [People of the Imperium](../creature-categories/people-of-the-imperium.md)
 
@@ -51,3 +54,13 @@ Sander is a young Imperial Guard Commissar on his first active duty deployment w
 See page 376 for the game statistics for Imperial Guardsmen and their officers. Those found in the area of Pyroclast-Gamma-9 should be considered and portrayed as particularly exhausted and desperate. Many are low on ammunition and supplies, and numbed by the horrors they have witnessed. They are all doomed, and know this beyond doubt, but a mixture of hard discipline, ingrained training, faith, and in no small part, Sander’s presence and leadership is keeping them going.
 
 _Source: DW Core Rulebook, p. 393_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+Sander’s Imperial Guardsmen (page 392): Change the first sentence to read “See page 376 for the game statistics for Imperial Guardsmen and their officers. The Guardsmen should comprise a Horde of a Magnitude determined by the GM, but no less than 15.”
+
+_Source: DW Living Errata v1.1, p. 7_
+
+<!-- /errata -->

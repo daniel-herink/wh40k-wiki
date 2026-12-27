@@ -10,9 +10,13 @@ sources:
   - "dw/dw-corerulebook p85"
   - "dw/dw-corerulebook p86"
   - "dw/dw-corerulebook p87"
+  - "dw/dw-living-errata-v1-1 p2"
+  - "dw/dw-living-errata-v1-1 p9"
 ---
 
 # Tactical Marine (DW)
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 ## Description
 
@@ -154,3 +158,19 @@ _Source: DW Core Rulebook, p. 86–87_
 These name this career in their requirements; ranks open to any career are not listed.
 
 - [Wolf Scout](../alternate-ranks/wolf-scout-dw.md)
+
+<!-- errata -->
+
+## Errata and FAQ
+
+Tactical Expertise (page 85): The following should be added to the Tactical Marine Tactical Expertise section: “This [Command](../skills/command-skill.md) Test is rolled once when the Tactical Marine initiates the Squad Mode ability for the first time during the mission (for Sustained Squad Mode abilities) or during the combat encounter (for nonsustained Squad Mode abilities). If the Command Test is successful the Tactical Marine may then share the benefits of his Chapter’s Squad Mode ability freely for the full duration of the Squad Mode ability.”
+
+_Source: DW Living Errata v1.1, p. 2_
+
+**Question:** Does the Tactical Marine’s free clip of Special Issue Ammunition apply only to the standard bolter, or can it be used for another weapon that the Tactical Marine requisitioned?
+
+**Answer:** It can be used for any weapon that the Tactical Marine has requisitioned for the mission, or has Signature Weapon Talent for.
+
+_Source: DW Living Errata v1.1, p. 9_
+
+<!-- /errata -->

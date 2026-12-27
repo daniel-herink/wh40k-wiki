@@ -12,9 +12,13 @@ sources:
   - "bc/bc-core-rulebook p175"
   - "ow/ow-shield-of-humanity p131"
   - "dh2/dh2-core-rulebook p168"
+  - "rt/rt-errata-v-1-4-hq p4"
+  - "dh2/dh2-dark-heresy-2nd-ed-faq-v12 p11"
 ---
 
 # Light Power Armour
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 ## Stats by game line
 
@@ -47,3 +51,19 @@ _Source: OW Shield of Humanity, p. 131_
 - Legion power armour is even larger than regular power armour, and is designed specifically to be used with Legion weapons. Unless they have undergone certain modifications (at the very least the removal or modification of trigger guards!) non-Legion ranged weapons cannot be used with Legion power armour.
 
 **Power Armour** (DH2 Core Rulebook, p. 169): This advanced armour consists of thick, ceramite plates and uses an integral power source to augment the user’s strength and mobility. Many suits are heirloom items hundreds—or even thousands—of years old. They come in a variety of styles, from lighter suits befitting elite Acolytes to heavy versions designed for intense fighting. The huge and ancient versions of the Adeptus Astartes are a separate class of power armour, using special implants to link the armour to the user in a manner no human could wear or operate. Light power armour requires a constant power supply, normally built into the suit, which offsets its weight so it does not count against the user’s normal carrying limit (see page 248). It grants the user the Unnatural Strength (1) trait and increases the value of his Size trait by 1 level. Unless stated otherwise, the power supply functions for 1d5 hours before needing recharging or refuelling. Most suits feature a detachable helmet; when this in place, the wearer benefits from an internal oxygen supply and standard vox systems.
+
+<!-- errata -->
+
+## Errata and FAQ
+
+Light Power Armour and Power Armour Availability (page 138): The Availability for Light Power Armour and Power Armour in Table 5-12: Armour should be changed to Extremely Rare.
+
+_Source: RT Living Errata v1.4, p. 4_
+
+**Question:** Is the Max Ag (page 167) value for an armour set an absolute maximum for the wearer’s Agility, or can this be altered through modifiers? For example, a character with an Agility characteristic of 50 and three ranks in the [Dodge](../skills/dodge-skill.md) skill (+20 bonus) is wearing Light Power Armour has a Max Ag of 40 imposed from the armour. Would this mean he tries to Dodge an attack, the highest he can treat his Agility value is 40 and his ranks in Dodge do not help him?
+
+**Answer:** The Maximum Agility value is only against the base characteristic, setting an upper limit when the character wants to use that characteristic for a test. Modifiers are then applied as normal based on skills, GM decisions, and other factors as normal. So in the example, the character’s base Agility would be 40, but then he could use his bonus from the [Dodge](../skills/dodge-skill.md) skill.
+
+_Source: DH2 Errata and FAQ v1.2, p. 11_
+
+<!-- /errata -->

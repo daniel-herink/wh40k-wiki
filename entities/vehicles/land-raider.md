@@ -8,9 +8,12 @@ lines: [dw]
 tags: [vehicle, space-marines, line-dw]
 sources:
   - "dw/dw-ritesofbattle p173"
+  - "dw/dw-living-errata-v1-1 p8"
 ---
 
 # Land Raider
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 **Group:** Space Marines
 
@@ -54,3 +57,13 @@ sources:
 The STC design of the Land Raider pre-dates the Imperium by many thousands of years. Its original design was lost during the Age of Strife, and remained unknown for centuries before it was re-discovered by legendary Techno-Archaelogist Arkhan Land. Arguably the most advanced and powerful battle tank in current service with the Adeptus Astartes, the Land Raider contains many specialised and complex systems. The tank is hermetically sealed to allow it to operate in nearly any environment, from hard vacuum to underwater depths. Every Land Raider contains a high-functioning machinespirit and command and control equipment. Individual squad status screens allow a commander to observe his squad’s biostatus readouts, relayed through the tank’s communication dish. Land Raiders also contain holographic tactical displays and direct interfaces with the tank’s machine-spirit. These provide the vehicle’s commander with access to vast amounts of battlefield information, meaning that the Land Raider is well suited for a command and control hub in addition to being a front line fighting vehicle and transport. Additional features of the Land Raider include atmospheric sampling gear, rad-counters, ail filtration and purification, multispectral optic periscopes around the turret rings, gene-coded controls for security purposes and slaved remote targeting systems to control the sponson weapons. Protected by bonded ceramite and adamantium armour, the Land Raider is all but impervious to most destructive weaponry. These vehicles are considered blessed artefacts to the Techmarines who oversee its repair and maintenance, due in part to the strength of the tank’s machine-spirit. Many devotees of the Machine Cult believe that a substantial portion of the Omnissiah’s essence resides within the impenetrable adamantium hull of a Land Raider. In fact, there are many legends and stories of Land Raiders continuing to function and fight under the sole direction of their machine-spirits after the death or incapacitation of the crew.
 
 _Source: DW Rites of Battle, p. 173_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+Land Raider (page 172): The Structural Integrity should be 45.
+
+_Source: DW Living Errata v1.1, p. 8_
+
+<!-- /errata -->

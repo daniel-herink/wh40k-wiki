@@ -13,9 +13,13 @@ sources:
   - "bc/bc-core-rulebook p128"
   - "ow/ow-core-rulebook p148"
   - "dh2/dh2-core-rulebook p130"
+  - "dh1/dh1-darkheresy-errata-v3-0 p8"
+  - "bc/bc-errata-english-cs3-hq p3"
 ---
 
 # Lightning Attack
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 ## Requirements by game line
 
@@ -59,3 +63,17 @@ _Source: OW Core Rulebook, p. 148_
 The Acolyte’s speed with weapons is unmatched, allowing him to launch flurries of attacks in melee. He can make the Lightning Attack action (see page 222).
 
 _Source: DH2 Core Rulebook, p. 130_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+Lightning Attack on page 117 should include the additions: “If you have the Two-Weapon Wielder talent and are wielding two melee weapons, you get the advantage of Lightning Attack with only one of the weapons, and a single attack with the other. If you have the Two-Weapon Wielder talent and are wielding a melee weapon in one hand and a pistol in the other, you get the advantage of Lightning Attack with the melee weapon and a single attack with the pistol.
+
+_Source: DH1 Errata v3.0, p. 8_
+
+Lightning Attack (page 127): Add the following sentence to the end of the Lightning Attack entry: “Weapons with the [Unbalanced](../qualities/unbalanced-quality.md) or [Unwieldy](../qualities/unwieldy-quality.md) Quality cannot be used to make Lightning Attacks.”
+
+_Source: BC Errata, p. 3_
+
+<!-- /errata -->

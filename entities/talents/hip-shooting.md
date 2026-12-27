@@ -13,9 +13,12 @@ sources:
   - "bc/bc-core-rulebook p126"
   - "ow/ow-core-rulebook p146"
   - "dh2/dh2-core-rulebook p129"
+  - "dh2/dh2-dark-heresy-2nd-ed-faq-v12 p3"
 ---
 
 # Hip Shooting
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 ## Requirements by game line
 
@@ -55,3 +58,13 @@ Same text in: OW Core Rulebook, p. 146.
 The Acolyte’s prowess with ranged weapons is such that he can still fire accurately without his eye behind the sights. As a Full Action, he can both move up to his Full Move rate and make a single attack with a ranged weapon. This attack can only be a single shot, and so cannot be a semi- or full-automatic ranged attack for example. Characters with the Two-Weapon Fighting talent can use this talent with Hip Shooting to make two single shots, if they are armed with a ranged weapon in each hand.
 
 _Source: DH2 Core Rulebook, p. 129_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+Hip Shooting (page 128): Replace the last sentence with the following: “Characters with the Two-Weapon Wielder talent can use this talent with Hip Shooting to make two single shots, if they are armed with a ranged weapon in each hand.”
+
+_Source: DH2 Errata and FAQ v1.2, p. 3_
+
+<!-- /errata -->

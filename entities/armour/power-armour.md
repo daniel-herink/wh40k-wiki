@@ -11,9 +11,14 @@ sources:
   - "rt/rt-corerulebook p139"
   - "bc/bc-core-rulebook p175"
   - "ow/ow-shield-of-humanity p131"
+  - "dh1/dh1-darkheresy-errata-v3-0 p9"
+  - "rt/rt-errata-v-1-4-hq p4"
+  - "bc/bc-errata-english-cs3-hq p3"
 ---
 
 # Power Armour
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 ## Stats by game line
 
@@ -57,3 +62,21 @@ _Source: OW Shield of Humanity, p. 131_
 ## Table notes
 
 - † Enginseers treat the Availability of power armour as Extremely Rare. (OW Shield of Humanity, p. 131)
+
+<!-- errata -->
+
+## Errata and FAQ
+
+Power Armour on page 145 should include the addition “You must be wearing the body, both arms, and both legs of power armour to benefit from the Strength bonus; the helmet is not required.” In addition, Light Power Armour increases the wearer’s Strength by +10 instead of +20, and does not increase his Size.
+
+_Source: DH1 Errata v3.0, p. 9_
+
+Light Power Armour and Power Armour Availability (page 138): The Availability for Light Power Armour and Power Armour in Table 5-12: Armour should be changed to Extremely Rare.
+
+_Source: RT Living Errata v1.4, p. 4_
+
+Power Armour (Legion and Human) (page 175): Replace the subsection about Strength benefits beginning with “Power armour adds +20 to the wearer’s Strength...” with “Power armour adds +20 to the wearer’s Strength Characteristic and increases his size by one step (for example a human who is Average Size would become Hulking). Note that Chaos Space Marines possess the Black Carapace, meaning that while they still count their Size as one step higher, their enemies gain no bonus to him them.”
+
+_Source: BC Errata, p. 3_
+
+<!-- /errata -->

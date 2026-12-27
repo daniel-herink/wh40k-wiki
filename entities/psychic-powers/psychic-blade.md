@@ -8,9 +8,12 @@ lines: [dh1]
 tags: [psychic-power, telekinesis, line-dh1]
 sources:
   - "dh1/dh1-core-rulebook p178"
+  - "dh1/dh1-darkheresy-errata-v3-0 p10"
 ---
 
 # Psychic Blade
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 Discipline: [Telekinesis](../psychic-disciplines/telekinesis.md)
 
@@ -33,3 +36,13 @@ A phenomenally complicated ability to master, this power allows you to project y
 Once manifested, treat the Psychic Blade as a sword wielded by the Psyker (though it does not require a free hand) that requires no Melee Training to use, but cannot Parry. To strike with the Psychic Blade, the telekine uses their Willpower Characteristic rather than Weapon Skill. On a successful hit, the weapon deals 1d10 Rending Damage, plus 2 additional points of Damage per point of your Willpower Bonus. In addition, the weapon has Penetration equal to twice your Willpower Bonus.
 
 _Source: DH1 Core Rulebook, p. 178_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+Psychic Blade on page 177 should include the addition: “When rolling a 95-00 while attacking with a Psychic Blade, a stray thought causes the psyker to attack and automatically strike the nearest being within melee range. If there are several targets, the psyker strikes the one that is most significant to his emotional state. If there is no one in range, he automatically strikes himself.”
+
+_Source: DH1 Errata v3.0, p. 10_
+
+<!-- /errata -->

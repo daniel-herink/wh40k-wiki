@@ -12,10 +12,13 @@ sources:
   - "rt/rt-corerulebook p105"
   - "dw/dw-corerulebook p125"
   - "bc/bc-core-rulebook p130"
+  - "dh1/dh1-darkheresy-errata-v3-0 p2"
 aliases: ["Psy Rating 1", "Psy Rating 2", "Psy Rating 3", "Psy Rating 4", "Psy Rating 5", "Psy Rating 6"]
 ---
 
 # Psy Rating
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 ## Requirements by game line
 
@@ -98,3 +101,13 @@ _Source: DW Core Rulebook, p. 125_
 The character is a psyker, his power in game terms rated on a scale of 1 to 10, where Psy Rating 1 is the lowest to warrant the attentions of the gods and tap into the warp, and a rating of 10 represents one of the most powerful sorcerers or daemon princes in existence. See Chapter VI: The Powers of the Warp for detailed rules on the game mechanics of this ability. Increasing a character’s Psy Rating represents that character unlocking more of his psychic potential and becoming more and more powerful. A character may take this talent multiples times. Each time this talent is taken the character’s Psy Rating is increased by 1, to a maximum of 10. An increase in Psy Ratings in BLACK CRUSADE does not give additional Psychic Powers. Characters must have the Psyker Trait to take this Talent. This means that only Sorcerers or Wyrds can take Psy Rating, unless a character gains the Psyker Trait by some other means. A character may not purchase a higher Psy Rating than his Willpower Bonus plus his Corruption Bonus. If Heretics start play with a higher Psy Rating (or gain a higher Psy Rating through some other means), this simply means he cannot make further purchases until their combined bonuses increases.
 
 _Source: BC Core Rulebook, p. 130_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+The Psy Rating 2 talent on page 120 should grant a character a number of Minor Psychic Powers equal to one-half his Willpower Bonus (round up).
+
+_Source: DH1 Errata v3.0, p. 2_
+
+<!-- /errata -->

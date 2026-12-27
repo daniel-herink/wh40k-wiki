@@ -13,9 +13,13 @@ sources:
   - "bc/bc-core-rulebook p128"
   - "ow/ow-core-rulebook p148"
   - "dh2/dh2-core-rulebook p130"
+  - "dh1/dh1-darkheresy-errata-v3-0 p8"
+  - "dh2/dh2-dark-heresy-2nd-ed-faq-v12 p10"
 ---
 
 # Luminen Blast
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 ## Requirements by game line
 
@@ -65,3 +69,31 @@ _Source: OW Core Rulebook, p. 148_
 The energies charged in the Acolyte’s Luminen Capacitors can be expelled in a ranged attack. The character always counts as being equipped with a Pistol weapon with a 10m range. This can only be used in single shot mode, and deals 1d10 plus twice his Willpower bonus in Energy damage, with Pen 0 and the [Shocking](../qualities/shocking-quality.md) quality. The character always counts as having Weapon Training for this weapon and after making an attack with it, he must pass a Toughness test or suffer 1 level of Fatigue.
 
 _Source: DH2 Core Rulebook, p. 130_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+Logis Implant on page 117, Luminen Blast on page 117-118, Luminen Charge on page 118, and Luminen Shock on page 118 all state that the character gains one level of Fatigue when the talent is used. What these talents should say is that the character must pass a Toughness test when the talent is used or gain a level of Fatigue.
+
+Luminen Blast (pages 117-118) and Luminen Charge (page 118) are both Standard Attacks, and thus take a Half Action to perform.
+
+_Source: DH1 Errata v3.0, p. 8_
+
+Concerning the talents Luminen Blast and Luminen Shock (page 129):
+
+**Question:** Do these “weapons” used as part of these talents need to be drawn before firing them, and do they require an open hand in order to perform the attack?
+
+**Answer:** They do not need to be drawn but they do require an open hand (and so could not be used if both hands were holding other items).
+
+**Question:** Can these talents be combined with Two Weapon Wielder, or the Move and Shoot ability?
+
+**Answer:** No.
+
+**Question:** Can these talents Jam?
+
+**Answer:** Yes.
+
+_Source: DH2 Errata and FAQ v1.2, p. 10_
+
+<!-- /errata -->

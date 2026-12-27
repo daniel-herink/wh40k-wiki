@@ -12,9 +12,12 @@ sources:
   - "dw/dw-corerulebook p225"
   - "dw/dw-honourthechapter p16"
   - "dw/dw-honourthechapter p17"
+  - "dw/dw-living-errata-v1-1 p5"
 ---
 
 # Black Templars Solo and Squad Mode Abilities (DW)
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 Special to Battle-Brothers of the Black Templars. The abilities open to every Chapter are on [Codex](codex-solo-and-squad-mode-abilities-dw.md).
 
@@ -83,3 +86,13 @@ The Black Templars will never allow a slight to go unpunished, nor see a challen
 **Improvements:** If the Battle-Brother is Rank 4 or above, he may also use Immediate Retribution if a member of his squad is hit by a ranged attack.
 
 _Source: DW Honour the Chapter, p. 17_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+Holy Vengeance (page 222): This ability only lasts for the duration of the Battle-Brother’s turn instead of the full combat.
+
+_Source: DW Living Errata v1.1, p. 5_
+
+<!-- /errata -->

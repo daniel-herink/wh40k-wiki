@@ -24,6 +24,11 @@ sources:
   - "rt/rt-faithandcoin"
   - "rt/rt-hostileacquisitions"
   - "rt/rt-intothestorm"
+  - "dh1/dh1-darkheresy-errata-v3-0 p14"
+  - "dh1/dh1-darkheresy-errata-v3-0 p15"
+  - "rt/rt-errata-v-1-4-hq p4"
+  - "dh2/dh2-dark-heresy-2nd-ed-faq-v12 p3"
+  - "dh2/dh2-dark-heresy-2nd-ed-faq-v12 p12"
 ---
 
 # Tools
@@ -327,6 +332,16 @@ A long protective case of many quick-release compartments and sockets for power 
 
 _Source: RT Core Rulebook, p. 144_
 
+<!-- errata -->
+
+### Errata and FAQ
+
+Arms Coffer (page 143): The Arms Coffer has enough room for two Basic weapons or four Pistol weapons (or one Basic weapon and up to two Pistol weapons). In addition, there is enough room for up to four clips of Basic weapon ammunition, or eight clips of Pistol weapon ammunition (or any combination thereof, where one clip of Basic weapon ammunition takes up the space of two clips of Pistol weapon ammunition).
+
+_Source: RT Living Errata v1.4, p. 4_
+
+<!-- /errata -->
+
 ## Astartes Cluster Mines
 
 | Source | Page | Authority | Wt | Req | Renown |
@@ -601,6 +616,20 @@ The Cestelle Alliance was instrumental in the original creation of a series of c
 
 _Source: DH1 The Inquisitor's Handbook, p. 153 (described under “Beetle Tent”)_
 
+<!-- errata -->
+
+### Errata and FAQ
+
+The Extra Armour item in Table 5-2: Frontier Gear and Tools on page 154 is an optional upgrade for the Beetle Tent and not a separate item.
+
+_Source: DH1 Errata v3.0, p. 14_
+
+The description of the Beetle Tent on page 152 should include the addition: “The Extra Armour upgrade for a beetle tent increases its AP value to 12.”
+
+_Source: DH1 Errata v3.0, p. 15_
+
+<!-- /errata -->
+
 ## Bionic Hand
 
 | Source | Page | Authority | Req | Renown |
@@ -782,6 +811,16 @@ _Source: BC Core Rulebook, p. 185_
 Chronos are small timepieces, and are essential for Acolytes to properly time their actions. Basic versions simply indicate local time and require manual setting, but finer models can synch to external datastreams for the greatest possible accuracy.
 
 _Source: DH2 Core Rulebook, p. 171_
+
+<!-- errata -->
+
+### Errata and FAQ
+
+Table 5–14: Clothing and Personal Gear (page 170): Replace the Weight entry for the chrono with “—”
+
+_Source: DH2 Errata and FAQ v1.2, p. 3_
+
+<!-- /errata -->
 
 ## Cilice
 
@@ -1312,6 +1351,16 @@ _Source: DH1 The Inquisitor's Handbook, p. 127_
 The perfect accessory for a disguise kit, this can help get a Heretic through the most oppressive of Imperial security checks or be used to create “newly found” documents discrediting their simpering saints. They can be used to alter ident cards, create fake work orders, or even produce travel slates allowing transport across the Imperium on official business.
 
 _Source: BC Core Rulebook, p. 186_
+
+<!-- errata -->
+
+### Errata and FAQ
+
+The description of the Forgery Kit on page 126 should include the addition: “A Good Quality kit gives a +20 bonus, while a Best Quality kit provides a +30.”
+
+_Source: DH1 Errata v3.0, p. 15_
+
+<!-- /errata -->
 
 ## Fragment of the Tome of Ammicus Tole
 
@@ -1923,6 +1972,16 @@ No bounty hunter or Enforcer would be without several sets of these solid restra
 
 _Source: DH2 Core Rulebook, p. 177_
 
+<!-- errata -->
+
+### Errata and FAQ
+
+Manacles (page 176): Add the following: “A character bound with manacles suffers a –40 penalty to all Ballistic and Weapon Skill checks.
+
+_Source: DH2 Errata and FAQ v1.2, p. 3_
+
+<!-- /errata -->
+
 ## Mantrap
 
 | Source | Page | Authority | Wt | Availability |
@@ -2257,6 +2316,18 @@ _Source: BC Core Rulebook, p. 186_
 Few things invoke terror as much as a psyker calling on the unholy powers of the Warp to twist reality and rend souls. While faith in the Emperor is always essential, a null rod can also be effective in negating such threats. Most null rods appear as short obsidian cylinders, often crawling with arcane icons and glyphs. Each can dampen the powers of any psykers within 2d10 metres, causing them to take all tests to use any of their psychic powers with a –30 penalty. They also offer an Acolyte personal protection from psychic attacks by granting a +30 bonus to resist any psychic power that directly affects him. A null rod acts as a truncheon with the [Power Field](../qualities/power-field-quality.md) quality when used in close combat.
 
 _Source: DH2 Core Rulebook, p. 178_
+
+<!-- errata -->
+
+### Errata and FAQ
+
+**Question:** When using a Null Rod (page 177) in combat, does it use the same penetration and weapon quality as a truncheon? Also, which Weapon Training talent would be necessary, Power or Low-Tech?
+
+**Answer:** It uses the same profile as a truncheon in combat, and would require Weapon Training (Power).
+
+_Source: DH2 Errata and FAQ v1.2, p. 12_
+
+<!-- /errata -->
 
 ## Occlusive Vault
 

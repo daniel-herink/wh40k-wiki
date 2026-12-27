@@ -8,10 +8,13 @@ lines: [dw]
 tags: [weapon, line-dw]
 sources:
   - "dw/dw-corerulebook p146"
+  - "dw/dw-living-errata-v1-1 p11"
 class: ["n/a"]
 ---
 
 # Auxiliary Grenade Launcher
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 ## Stats by game line
 
@@ -32,3 +35,19 @@ _Source: DW Core Rulebook, p. 153_
 ## Table notes
 
 - ††† Varies with ammunition (DW Core Rulebook, p. 146)
+
+<!-- errata -->
+
+## Errata and FAQ
+
+**Optional profile with fewer dice** (the GM decides whether to use this set):
+
+| Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| Auxiliary Grenade Launcher | n/a | 45m | S/–/– | ††† | ††† | 4 | 2 Full | ††† | +3 | 15 | Respected |
+
+††† Varies with ammunition
+
+_Source: DW Living Errata v1.1, p. 11_
+
+<!-- /errata -->

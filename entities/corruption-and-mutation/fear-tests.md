@@ -20,9 +20,13 @@ sources:
   - "dh2/dh2-core-rulebook p286"
   - "dh2/dh2-core-rulebook p287"
   - "dh2/dh2-core-rulebook p288"
+  - "bc/bc-errata-english-cs3-hq p6"
+  - "ow/ow-only-war-living-errata-v1-0-hqfin p3"
 ---
 
 # Fear Tests
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 Fear Tests, their difficulty and what happens when they fail. The Trait of creatures that cause it: [Fear](../traits/fear.md).
 
@@ -367,3 +371,19 @@ Fear tests in non-combat situations are very much the GM’s call as to when and
 - Fear (4) Terrifying: Experiencing a full-scale daemonic incursion, discovering a personal failure is responsible for the wasted deaths of untold millions or an entire planet, staring unprotected into the Warp.
 
 _Source: DH2 Core Rulebook, p. 286–288_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+**Question:** How are Fear Tests (for both Enemies and Heretics) treated in Combat? Do you simply roll for each source once per encounter, or do you roll for the highest source every round until it goes away?
+
+**Answer:** You only make one roll each round against the most Fear-causing source (see page 277, bottom right paragraph).
+
+_Source: BC Errata, p. 6_
+
+Failing the Fear Test (page 305): The final sentence of this section reads “In addition, if a non-combat Fear Test is failed by 3 or more Degrees of Failure, the character also gains +1d5 Insanity Points.” It should instead read: ““If a character fails a Fear Test by 3 or more Degrees of Failure, he also gains 1d5 Insanity Points.”
+
+_Source: OW Living Errata v1.0, p. 3_
+
+<!-- /errata -->

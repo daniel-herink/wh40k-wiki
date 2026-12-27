@@ -14,9 +14,12 @@ sources:
   - "ow/ow-core-rulebook p62"
   - "dh1/dh1-the-inquisitor-s-handbook p25"
   - "dh1/dh1-the-inquisitor-s-handbook p26"
+  - "dh1/dh1-darkheresy-errata-v3-0 p13"
 ---
 
 # Imperial World
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 ## At a glance
 
@@ -234,3 +237,13 @@ Sinophia was once a world of pivotal destiny and economic power on the very edge
 Malaise, melancholy and corruption (in both the mundane and esoteric senses) are the abiding qualities of the Sinophian people—hope is simply a word, faith and ambition are the subjects of quiet, bitter mockery, and selfishness is viewed as a survival trait. Sinophians are, to put it bluntly, a morose, fearful, self-absorbed and often vicious and untrustworthy lot, and usually assume that everyone else is the same. There are obviously plenty of exceptions to this stereotype, both good and bad, and perhaps the most dangerous of them are the ones who genuinely have found a cause to believe in, because they often take to it with the fanaticism of a true convert.
 
 _Source: DH1 The Inquisitor's Handbook, p. 25–26_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+Characters from the Imperial World of Sinophia, described on pages 24-25, should lose the Superior Origins trait instead of the Liturgical Familiarity trait.
+
+_Source: DH1 Errata v3.0, p. 13_
+
+<!-- /errata -->

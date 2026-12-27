@@ -15,9 +15,12 @@ sources:
   - "bc/bc-core-rulebook p356"
   - "bc/bc-core-rulebook p357"
   - "dh2/dh2-core-rulebook p416"
+  - "dh1/dh1-darkheresy-errata-v3-0 p3"
 ---
 
 # Plaguebearer
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 **Group:** [Daemons of Nurgle](../creature-categories/daemons-of-nurgle.md)
 
@@ -339,3 +342,13 @@ The mere sight of a Plaguebearer is more than enough to induce overwhelming madn
 It is written that Plaguebearers are formed from the souls of mortals who succumbed to Nurgle’s Rot; as the victim’s living body decays in the physical world, so does the soul rot in the Warp, slowly birthing a Daemon to serve the Plague God. Thus does a mortal who receives Nurgle’s greatest gift spend the rest of eternity repaying the debt.
 
 _Source: DH2 Core Rulebook, p. 416_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+The Plaguebearer on page 354 should have the following profile for its sword: 1d10+3 R, Pen 2, Balanced, Toxic (1d10).
+
+_Source: DH1 Errata v3.0, p. 3_
+
+<!-- /errata -->

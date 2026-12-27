@@ -13,9 +13,12 @@ sources:
   - "ow/ow-core-rulebook p118"
   - "dh2/dh2-core-rulebook p99"
   - "dh2/dh2-core-rulebook p100"
+  - "bc/bc-errata-english-cs3-hq p6"
 ---
 
 # Athletics
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 **Covers these skills of earlier game lines:** [Climb](climb-skill.md), [Swim](swim-skill.md)
 
@@ -118,3 +121,15 @@ Athletes are also known for their strength and can lift great weights for short 
 | –30 | Climbing up a slick plasteel bulkhead or swimming rough waters in a violent storm. |
 
 _Source: DH2 Core Rulebook, p. 99–100_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+**Question:** Does Climbing a simple slope require an Athletics Test?
+
+**Answer:** Normally no. A Challenging (+0) Athletics Test would only be necessary when in a hurry, under fire, or similarly stressed.
+
+_Source: BC Errata, p. 6_
+
+<!-- /errata -->

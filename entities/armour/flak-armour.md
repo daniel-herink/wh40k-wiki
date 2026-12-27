@@ -14,10 +14,13 @@ sources:
   - "bc/bc-core-rulebook p175"
   - "ow/ow-core-rulebook p196"
   - "dh2/dh2-core-rulebook p168"
+  - "dh1/dh1-darkheresy-errata-v3-0 p9"
 aliases: ["Flak Cloak", "Flak Coat", "Flak Gauntlets", "Flak Greatcoat", "Flak Helmet", "Flak Jacket", "Flak Vest", "Guard Flak Armour", "Imperial Guard Flak Armour", "Light Flak Cloak", "Light Flak Coat"]
 ---
 
 # Flak Armour
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 ## Description
 
@@ -124,3 +127,13 @@ _Source: DH1 The Inquisitor's Handbook, p. 182_
 | Source | Page | Authority | Locations | AP | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|
 | DH1 Core Rulebook | 146 | official | Arms, Body, Legs | 2 | 4 kg | 80 | Scarce |
+
+<!-- errata -->
+
+## Errata and FAQ
+
+The Flak Cloak on page 145 should cover the following locations: Head, Arms, Legs, Body.
+
+_Source: DH1 Errata v3.0, p. 9_
+
+<!-- /errata -->

@@ -22,9 +22,14 @@ sources:
   - "bc/bc-core-rulebook p302"
   - "bc/bc-core-rulebook p303"
   - "bc/bc-core-rulebook p304"
+  - "bc/bc-errata-english-cs3-hq p2"
+  - "bc/bc-errata-english-cs3-hq p4"
+  - "bc/bc-errata-english-cs3-hq p5"
 ---
 
 # Gifts of the Gods
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 In Black Crusade a character who passes a point on the Corruption Track rolls for a Gift of the Gods, not for mutations or malignancies.
 
@@ -656,3 +661,35 @@ It is assumed that any mutations a Heretic receives appear at some point during 
 Chaos is a gloriously anarchic thing, and it is entirely unshackled by the petty laws of the material universe. It is anachronistic and illogical, and rarely makes sense. However, when it comes to character development this can present some issues, such as seemingly incompatible combinations of mutations. Obviously, a character whose legs and lower torso have been replaced with a maggot form can’t develop cloven hooves, as he has no feet to mutate. Players and Games Masters should always strive to imagine how the characters’ mutations actually manifest and, if a particular result appears not to make any sense and no justification for it can be imagined, simply reroll the result. This should never be used as an excuse to reject undesirable Gifts, however, and the GM’s guidance and permission must be sought first. In addition, players may find that many mutations alter the character’s form to such an extent that they find wearing conventional armour or operating some devices difficult or impossible. A character who likes to wear power armour and who grows an additional head for example will have to have his armour altered by his heretek attendants. This issue should be borne in mind by players and GMs, and the Infamy system used to have the armour, weapon, etc. altered or replaced if necessary.
 
 _Source: BC Core Rulebook, p. 290–304_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+Mark of Khorne (page 82): Under the Benefits subsection, replace the first sentence with “The character gains the Resistance (Psychic Powers) Talent, the Brutal Charge Trait (4), and Unnatural Strength (+2) if he does not already have them.”
+
+_Source: BC Errata, p. 2_
+
+Chaos Organ (page 293): The Daemonette Claw that Slaanesh characters can gain has Pen 2.
+
+Nurgling Infestation (page 301): The Reward should include the following sentence: “Each Nurgling makes a Melee Attack at WS 30 at an enemy within 3 metres, dealing 1d10+1 R, Pen 0 Damage with the [Toxic](../qualities/toxic-quality.md) (1) Quality, then dissipates back into the Warp in a cloud of foul smelling mist.”
+
+Mark of Khorne (page 302): This should be amended to state that the character gains the Brutal Charge (4) Trait.
+
+Ecstatic Duplication (page 303): Replace the Reward’s full description with the following: “The character is granted a most bizarre reward—one that truly befits Tzeentch’s inscrutable ways. Upon his death, the character’s body dissolves and melts, running in greater shimmering rivulets until its mass reforms into two Pink Horrors, the lesser daemons of Tzeentch.
+
+If the character dies, he is immediately replaced by two Pink Horrors (see page 354), which the player may control for the remainder of the Encounter. Don’t forget that these two lesser daemons each become two Blue Horrors should they be slain. The character may still burn Infamy to survive, in which case he returns at the beginning of the next game session after congealing out of the remains of the daemons he became.”
+
+_Source: BC Errata, p. 4_
+
+**Question:** There are several references to Legacy Weapons in the Core Rulebook, such as on page 290 under the Reward of Khorne Flesh-Fused Weapon, but no actual rules for them. What do they do?
+
+**Answer:** These were included in the Core Rulebook in error, and should be ignored in this book.
+
+**Question:** The Reward of Khorne “Collar of Khorne” on page 301 references the Talent “Blood God’s Contempt” which requires at least an hour to perform the ritual of contempt. Does the player gifted with the Collar of Khorne also need to perform this ritual, or does the reward work without it?
+
+**Answer:** No ritual is needed for the Collar to work.
+
+_Source: BC Errata, p. 5_
+
+<!-- /errata -->

@@ -13,9 +13,14 @@ sources:
   - "dw/dw-corerulebook p191"
   - "ow/ow-core-rulebook p238"
   - "dh2/dh2-core-rulebook p213"
+  - "dh1/dh1-darkheresy-errata-v3-0 p10"
+  - "rt/rt-errata-v-1-4-hq p5"
+  - "dh2/dh2-dark-heresy-2nd-ed-faq-v12 p12"
 ---
 
 # Dominate
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 Discipline: [Telepathy](../psychic-disciplines/telepathy.md)
 
@@ -80,3 +85,23 @@ Demonstrating the superiority of his mutant mind, the telepath subverts his foe�
 The psyker nominates a number targets in range and line of sight up to half his psy rating (rounded up) who oppose this power with a Willpower test. Each target that fails to resist the power must follow a simple command given by the psyker. Some example orders include “Flee,” “Fall,” or “Attack your friend.” If the command is a potentially suicidal act, each target receives a +20 to its Willpower test to Oppose the power. In all cases, the command must be achievable in a single round.
 
 _Source: DH2 Core Rulebook, p. 213_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+Dominate on page 178 should grant a +20 bonus to the willpower test to resist commands that would result in a suicidal act. The power’s description should also include the addition: “This power can only be used to force the target to perform physical actions. It cannot, for example, be used to force someone to tell the truth or use a psychic power on your behalf.”
+
+_Source: DH1 Errata v3.0, p. 10_
+
+Dominate (page 165): The following sentence should be added to the end of the Technique’s description: “The psyker may maintain this power for a maximum number of rounds equal to his effective Psy Rating.”
+
+_Source: RT Living Errata v1.4, p. 5_
+
+**Question:** If a character is under outside control via the Dominate power (page 212), can that character still perform actions as normal in his turn?
+
+**Answer:** No. The task he is commanded to perform take up his actions for the turn.
+
+_Source: DH2 Errata and FAQ v1.2, p. 12_
+
+<!-- /errata -->

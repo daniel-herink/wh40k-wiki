@@ -8,9 +8,12 @@ lines: [rt]
 tags: [origin-path, trials-and-travails, line-rt]
 sources:
   - "rt/rt-corerulebook p29"
+  - "rt/rt-errata-v-1-4-hq p13"
 ---
 
 # Press-ganged
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 Origin Path stage: [Trials and Travails](trials-and-travails.md)
 
@@ -46,3 +49,15 @@ You can only combine Press-ganged with these choices, unless your GM allows a fr
 Into the Storm alternative for the same place: [Product of Upbringing](product-of-upbringing.md).
 
 _Source: RT Core Rulebook, p. 16–17; RT Into the Storm, p. 17_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+**Question:** When the “Unwilling Accomplice” ability of a Press-Ganged character (from page 28 of the Origin Path in the Rogue Trader Core Rulebook) says “You gain a single Skill (as long as it has no prerequisites),” does it mean “Talent” instead of “Skill?”
+
+**Answer:** No, this ability is correct as written. Certain Skills, such as Psyniscience, have special requirements, and it reinforces the fact that the character cannot choose an improved level of a Skill (Medicae +10, for instance) with this ability.
+
+_Source: RT Living Errata v1.4, p. 13_
+
+<!-- /errata -->

@@ -13,9 +13,12 @@ sources:
   - "bc/bc-core-rulebook p133"
   - "ow/ow-core-rulebook p153"
   - "dh2/dh2-core-rulebook p133"
+  - "dh2/dh2-dark-heresy-2nd-ed-faq-v12 p10"
 ---
 
 # True Grit
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 ## Requirements by game line
 
@@ -57,3 +60,15 @@ The character is able to shrug off wounds that would fell lesser men. Whenever t
 _Source: BC Core Rulebook, p. 133_
 
 Same text in: OW Core Rulebook, p. 153; DH2 Core Rulebook, p. 133.
+
+<!-- errata -->
+
+## Errata and FAQ
+
+**Question:** If a character who has the True Grit talent (page 132) is struck by an attack that ignores Toughness bonus, does the talent still mitigate any Critical damage he might suffer from the attack?
+
+**Answer:** Yes. This also holds true if the character had the Unnatural Toughness trait and was struck by a weapon with the [Felling](../qualities/felling-quality.md) quality, or was a Daemon and was struck by a weapon with the Demonbane quality (see page 40 of Enemies Beyond), and so on. The character suffers damage as normal, and might not be able to lessen it from his Toughness bonus, but can still lessen Critical damage using the True Grit talent.
+
+_Source: DH2 Errata and FAQ v1.2, p. 10_
+
+<!-- /errata -->

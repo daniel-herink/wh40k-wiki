@@ -14,9 +14,12 @@ sources:
   - "bc/bc-core-rulebook p119"
   - "bc/bc-tome-of-excess p64"
   - "ow/ow-core-rulebook p141"
+  - "dh1/dh1-darkheresy-errata-v3-0 p7"
 ---
 
 # Air of Authority
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 ## Requirements by game line
 
@@ -71,3 +74,13 @@ _Source: BC Tome of Excess, p. 64_
 The character was born to command, either motivating or terrifying those under their charge. When making [Command](../skills/command-skill.md) Skill Tests, the character may affect a number of targets equal to 100 times their Fellowship Bonus rather than just 10. If the character is giving an Order to his Squad, the order’s range is increased by 100 metres. This Talent has no effect on hostile targets and only affects NPCs.
 
 _Source: OW Core Rulebook, p. 141_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+Air of Authority on page 113 should include the following addition: “This talent has no effect on hostile targets, and only affects NPCs.”
+
+_Source: DH1 Errata v3.0, p. 7_
+
+<!-- /errata -->

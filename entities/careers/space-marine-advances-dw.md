@@ -13,9 +13,12 @@ sources:
   - "dw/dw-corerulebook p64"
   - "dw/dw-corerulebook p65"
   - "dw/dw-corerulebook p66"
+  - "dw/dw-living-errata-v1-1 p2"
 ---
 
 # Space Marine Advances (DW)
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 Every Deathwatch Space Marine of the right Rank may buy these, whatever his Speciality.
 
@@ -350,3 +353,15 @@ Rank 8, 45,000–49,999 xp.
 | [Sound Constitution (x2)](../talents/sound-constitution.md) | 1,000 | Talent | — |
 
 _Source: DW Core Rulebook, p. 61–66_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+Starting Talents (page 36): Add the Unarmed Warrior Talent to the list of Space Marine Starting Talents.
+
+General Space Marine Advances (page 63): Add the Two-Weapon Wielder Talent (Ballistic) Talent and the Two-Weapon Wielder (Melee) Talent at Rank 7 for a cost of 800 xp each. Add Pilot (Personal) at Rank 1 for a cost of 100 xp.
+
+_Source: DW Living Errata v1.1, p. 2_
+
+<!-- /errata -->

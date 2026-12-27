@@ -13,9 +13,12 @@ sources:
   - "bc/bc-core-rulebook p123"
   - "ow/ow-core-rulebook p144"
   - "dh2/dh2-core-rulebook p127"
+  - "dh2/dh2-dark-heresy-2nd-ed-faq-v12 p9"
 ---
 
 # Double Team
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 ## Requirements by game line
 
@@ -59,3 +62,15 @@ _Source: BC Core Rulebook, p. 123_
 The Acolyte has experience of fighting in paired teams that work together to take down their enemies. When Ganging Up on an opponent, he gains an additional +10 bonus to Weapon Skill tests. If both the characters that outnumber the enemy have this talent, then both gain an additional +10 bonus, for a total of +20. This bonus is in addition to the normal bonus gained from Ganging Up on an opponent (see page 229).
 
 _Source: DH2 Core Rulebook, p. 127_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+**Question:** If more than two characters have Double Team (page 126) and are attacking a single foe, would each get a +10 WS bonus from this talent for each character (so four attackers who all have Double Team would each get a +40 bonus, for example)?
+
+**Answer:** Yes.
+
+_Source: DH2 Errata and FAQ v1.2, p. 9_
+
+<!-- /errata -->

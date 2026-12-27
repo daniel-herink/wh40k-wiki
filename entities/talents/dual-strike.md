@@ -10,9 +10,12 @@ sources:
   - "dh1/dh1-core-rulebook p116"
   - "rt/rt-corerulebook p98"
   - "dw/dw-corerulebook p117"
+  - "dh1/dh1-darkheresy-errata-v3-0 p7"
 ---
 
 # Dual Strike
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 ## Requirements by game line
 
@@ -39,3 +42,13 @@ _Source: RT Core Rulebook, p. 98_
 The character’s skill with melee weapons can place two blows together to maximise Damage. When armed with two melee weapons, the character may attack with both simultaneously as a Full Action. Make a single Weapon Skill Test. If the test is successful, the character hits the target with both weapons. As the character is swinging both weapons as a single attack, he may take an Aim Action before attacking to get a +10 or +20 bonus to the WS Test. The character does not suffer from the normal –20 WS penalty for wielding two weapons. If the attack hits, the target’s armour gets applied as normal to both hits individually, but Toughness only counts once against the combined Damage rolls of both hits. A single successful [Dodge](../skills/dodge-skill.md) or [Parry](../skills/parry-skill.md) Test from the target avoids both blows.
 
 _Source: DW Core Rulebook, p. 117_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+Dual Strike on page 115 should include the addition: “As you are swinging both weapons as a single attack, you may take an Aim Action before attacking to get a +10 or +20 bonus to the WS Test. You do not suffer from the normal –20 WS penalty for wielding two weapons. If you hit, the target’s armour gets applied as normal to both hits individually, but Toughness only counts once against the combined damage rolls of both hits. A single successful [Dodge](../skills/dodge-skill.md) or [Parry](../skills/parry-skill.md) Test from the target will avoid both blows.”
+
+_Source: DH1 Errata v3.0, p. 7_
+
+<!-- /errata -->

@@ -14,10 +14,14 @@ sources:
   - "bc/bc-core-rulebook p155"
   - "ow/ow-core-rulebook p175"
   - "dh2/dh2-core-rulebook p154"
+  - "rt/rt-errata-v-1-4-hq p3"
+  - "dw/dw-living-errata-v1-1 p11"
 aliases: ["Alcher Mark IV", "Alcher Mark IV Combat Autogun"]
 ---
 
 # Autogun
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 ## Description
 
@@ -93,3 +97,21 @@ _Source: DH2 Core Rulebook, p. 156_
 This weapon is popular with PDF forces across the sector, where the simple setting (one shot or full automatic) fits better with the generally less well-trained soldiers. The larger magazine size helps keep up with the higher rate of shooting.
 
 _Source: DH1 The Inquisitor's Handbook, p. 176 (described under “Alcher Mark IV Combat Autogun”)_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+Autogun (page 118): In Table 5-4: Ranged Weapons, the Autogun should have a reload time of “Full.”
+
+_Source: RT Living Errata v1.4, p. 3_
+
+**Optional profile with fewer dice** (the GM decides whether to use this set):
+
+| Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| Autogun | Basic | 100m | S/3/– | 1d10+3 I | 0 | 30 | 2 Full | – | 3.5 | N/A | – |
+
+_Source: DW Living Errata v1.1, p. 11_
+
+<!-- /errata -->

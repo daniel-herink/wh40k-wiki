@@ -13,9 +13,14 @@ sources:
   - "bc/bc-core-rulebook p133"
   - "ow/ow-core-rulebook p152"
   - "dh2/dh2-core-rulebook p132"
+  - "dh1/dh1-darkheresy-errata-v3-0 p8"
+  - "bc/bc-errata-english-cs3-hq p3"
+  - "bc/bc-errata-english-cs3-hq p6"
 ---
 
 # Swift Attack
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 ## Requirements by game line
 
@@ -63,3 +68,23 @@ _Source: OW Core Rulebook, p. 152_
 The Acolyte’s ability with weapons is legendary, allowing him to attack with amazing speed in melee. He can make the Swift Attack action (see page 225).
 
 _Source: DH2 Core Rulebook, p. 132_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+Swift Attack on page 122 should include the addition “If you have the Two-Weapon Wielder talent and are wielding two melee weapons, you get the advantage of Swift Attack with only one of the weapons, and a single attack with the other. If you have the Two-Weapon Wielder talent and are wielding a melee weapon in one hand and a pistol in the other, you get the advantage of Swift Attack with the melee weapon and a single attack with the pistol.”
+
+_Source: DH1 Errata v3.0, p. 8_
+
+Swift Attack (page 132): Replace the section beginning with “The character’s speed with weapons is legendary...” and ending with “...Melee weapons with the [Unwieldy](../qualities/unwieldy-quality.md) Special Quality cannot be used to make Lightning Attacks.” with the following: “The character can attack with furious speed, landing several attacks when others would only make one. A Heretic with this Talent may make the Swift Attack Combat Action (see page 239).”
+
+_Source: BC Errata, p. 3_
+
+**Question:** How does Swift Attack work with Lightning Claws? If Swift Attack gives another Attack from scoring an additional two Degrees of Success, does the Damage from Lightning Claws increase as well?
+
+**Answer:** Yes. For example, using Swift Attack with a single Lightning Claw and rolling 4 Degrees of Success would mean 3 Attacks altogether with each one dealing 1d10+10 +SB E Damage.
+
+_Source: BC Errata, p. 6_
+
+<!-- /errata -->

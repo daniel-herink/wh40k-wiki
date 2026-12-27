@@ -13,10 +13,13 @@ sources:
   - "dw/dw-corerulebook p367"
   - "dh2/dh2-enemies-without p51"
   - "rt/rt-fear-and-loathing-1-5-2 p74"
+  - "dw/dw-living-errata-v1-1 p12"
 class: ["Basic"]
 ---
 
 # Pulse Rifle
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 ## Stats by game line
 
@@ -50,3 +53,17 @@ _Source: RT Fear and Loathing 1.5.2, p. 72 (fan)_
 **Pulse Weapons** (RT Twilight Crusade, p. 114): Another marvel of Tau technology and the standard arms of the Tau military. Pulse weapons operate by launching an unstable particle, via an induction field, at the target. As the particle leaves the barrel of the weapon it breaks down, generating a plasma pulse of significant size. The
 
 **Pulse Weapons** (DW Core Rulebook, p. 367): These weapons are commonly referred to as Pulse Weapons, as they fire micro-pulses of accelerated plasma at high power and great distance. The specialized Pulse Carbine variant sacrifices range for portability and contains a built-in underslung photon grenade launcher (treat this as an auxiliary grenade launcher with a clip of 1).
+
+<!-- errata -->
+
+## Errata and FAQ
+
+**Optional profile with fewer dice** (the GM decides whether to use this set):
+
+| Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special |
+|---|---|---|---|---|---|---|---|---|
+| Pulse Rifle | Basic | 150m | S/3/– | 1d10+12 E | 4 | 36 | Half | [Gyro-stabilised](../qualities/gyro-stabilised-quality.md) |
+
+_Source: DW Living Errata v1.1, p. 12_
+
+<!-- /errata -->

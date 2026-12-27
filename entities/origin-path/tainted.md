@@ -8,9 +8,12 @@ lines: [rt]
 tags: [origin-path, lure-of-the-void, line-rt]
 sources:
   - "rt/rt-corerulebook p27"
+  - "rt/rt-errata-v-1-4-hq p2"
 ---
 
 # Tainted
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 Origin Path stage: [Lure of the Void](lure-of-the-void.md)
 
@@ -46,3 +49,13 @@ You can only combine Tainted with these choices, unless your GM allows a free ch
 Into the Storm alternative for the same place: [Hunter](hunter.md).
 
 _Source: RT Core Rulebook, p. 16–17; RT Into the Storm, p. 17_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+Tainted (page 26): The mutant option for Tainted should only allow Explorers to select results of 74 or lower, not 76 or lower.
+
+_Source: RT Living Errata v1.4, p. 2_
+
+<!-- /errata -->

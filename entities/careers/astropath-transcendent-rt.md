@@ -12,9 +12,13 @@ sources:
   - "rt/rt-corerulebook p51"
   - "rt/rt-corerulebook p52"
   - "rt/rt-corerulebook p73"
+  - "rt/rt-errata-v-1-4-hq p2"
+  - "rt/rt-errata-v-1-4-hq p5"
 ---
 
 # Astropath Transcendent (RT)
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 ## Description
 
@@ -282,3 +286,23 @@ These name this career in their requirements; ranks open to any career are not l
 
 - [Transubstantial Initiate](../alternate-ranks/transubstantial-initiate-rt.md)
 - [Witness of Dusk](../alternate-ranks/witness-of-dusk-rt.md)
+
+<!-- errata -->
+
+## Errata and FAQ
+
+Astropath Transcendent Advances (page 49-51): Psychic Technique (x2)—these Advances should cost 200 xp, rather than 100. Note: The Advances listed at Rank 1 are the two advances the Astropath receives free as starting Talents. When selecting these starting Psychic Techniques, all prerequisites apply, and neither Technique can cost more than 200 xp.
+
+Astropath Transcendent Advances (page 49-51): The Melee Weapon Training (Primitive) Talent in the Rank 2 Astropath Transcendent Advances should be deleted.
+
+Astropath Transcendent Advances (page 49-51): The Psychic Technique Talent (x2) in Rank 6 should cost 400 xp, rather than 300.
+
+_Source: RT Living Errata v1.4, p. 2_
+
+Unique Fate Point Bonus (page 159): The following box should be added to page 159:
+
+**The Power of Fate** Astropath Trancendents are blessed by being soul-bound to the God-Emperor of Mankind. Among other benefits, this allows them to spend Fate Points in a manner unique to their class. When making a [Focus Power Test](../psychic-rules/using-psychic-powers.md), an Astropath may spend one Fate Point to add +1 to his effective Psy Rating for that Test. An Astropath may only spend 1 Fate Point in this manner per Focus Power Test.
+
+_Source: RT Living Errata v1.4, p. 5_
+
+<!-- /errata -->

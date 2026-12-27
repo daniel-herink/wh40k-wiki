@@ -8,9 +8,12 @@ lines: [dh2]
 tags: [creature, heretics-and-cultists, line-dh2]
 sources:
   - "dh2/dh2-forgotten-gods p55"
+  - "dh2/dh2-dark-heresy-2nd-ed-faq-v12 p5"
 ---
 
 # Inheritor Proselyte
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 **Group:** [Heretics and cultists](../creature-categories/heretics-and-cultists.md)
 
@@ -55,3 +58,17 @@ _Source: DH2 Forgotten Gods, p. 55_
 The Proselytes are the minions of the higher orders within the cult. The most likely to bear arms in open actions against unbelievers, they are the solid core of the sect, maintaining its equipment and supporting the efforts and beliefs of the group through their unquestioning zeal and obedience.
 
 _Source: DH2 Forgotten Gods, p. 55_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+NPC Inheritor Proselyte (page 54): Replace the Ritual Knife profile with the following:
+
+| Weapon | Class | Rng | RoF | Dmg | Pen | Clip | Rld | Wt | Avl | Special |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Ritual Knife | Melee | — | — | 1d10+4 (R), 1+SB | 0 | — | — | 1 Kg | SC | [Toxic](../qualities/toxic-quality.md) (0) |
+
+_Source: DH2 Errata and FAQ v1.2, p. 5_
+
+<!-- /errata -->

@@ -8,10 +8,13 @@ lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
   - "dh1/dh1-the-inquisitor-s-handbook p96"
+  - "dh1/dh1-darkheresy-errata-v3-0 p15"
 class: ["Pistol"]
 ---
 
 # Flick Bow
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 ## Stats by game line
 
@@ -26,3 +29,13 @@ class: ["Pistol"]
 A flick bow is a compact version of the hand bow and is a popular sidearm for coachmen, ladies of negotiable affection and criminal gangs on many medieval worlds, although the finest crafted examples are made by the artisans of Balecaster. Constructed so that its span folds inwards for easy concealment, a flick bow can be hidden in a boot, muffler or sleeve for use in unexpected and unpleasant situations. Before firing this weapon, you must spend a Half Action to “lock” the bow.
 
 _Source: DH1 The Inquisitor's Handbook, p. 94_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+The Flick Bow on page 252 should have a price of 30 Thrones.
+
+_Source: DH1 Errata v3.0, p. 15_
+
+<!-- /errata -->

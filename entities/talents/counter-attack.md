@@ -13,9 +13,12 @@ sources:
   - "bc/bc-core-rulebook p122"
   - "ow/ow-core-rulebook p143"
   - "dh2/dh2-core-rulebook p126"
+  - "dh2/dh2-dark-heresy-2nd-ed-faq-v12 p9"
 ---
 
 # Counter Attack
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 ## Requirements by game line
 
@@ -63,3 +66,19 @@ _Source: OW Core Rulebook, p. 143_
 The Acolyte’s lightning ripostes are things of deadly beauty; swift and invisible as the wind. Once per turn, after successfully Parrying an opponent’s attack, this character may immediately make a Standard Attack action as a Free Action against that opponent using the weapon with which he Parried. The character suffers a –20 penalty on the Weapon Skill test for this attack.
 
 _Source: DH2 Core Rulebook, p. 126_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+**Question:** Is the penalty when using the Counter Attack talent (page 125) –20, or only –10 as the user gains a +10 bonus as it is made with a Standard Attack?
+
+**Answer:** It is a –20 penalty; this replaces the normal Standard Attack bonus.
+
+**Question:** If a character has the Counter Attack talent (page 125) and is using the Defensive Stance combat action, does he gain a penalty to his WS on the attack due to Defensive Stance?
+
+**Answer:** No. He only suffers the –20 WS penalty as per the Combat Attack rules.
+
+_Source: DH2 Errata and FAQ v1.2, p. 9_
+
+<!-- /errata -->

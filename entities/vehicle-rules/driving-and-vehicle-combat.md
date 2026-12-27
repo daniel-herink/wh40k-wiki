@@ -62,9 +62,14 @@ sources:
   - "dh2/dh2-core-rulebook p262"
   - "dh2/dh2-core-rulebook p263"
   - "dh2/dh2-core-rulebook p264"
+  - "rt/rt-errata-v-1-4-hq p9"
+  - "ow/ow-only-war-living-errata-v1-0-hqfin p3"
+  - "dh2/dh2-dark-heresy-2nd-ed-faq-v12 p4"
 ---
 
 # Driving and vehicle combat
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 Rules for driving, vehicle combat, damage and repair in each game line. The traits in the profiles: [Vehicle traits](vehicle-traits.md). The vehicles: [Vehicles](../vehicles/vehicles.md).
 
@@ -1595,3 +1600,27 @@ As noted in a number of results on the Vehicle Critical Effect tables, it is pos
 | 10 | Something explosive ignites, and the vehicle suffers 8 Critical damage to the Hull (ignoring Armour). |
 
 _Source: DH2 Core Rulebook, p. 186–188, 251–264_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+Damaging Vehicles (page 177): The rules for Righteous Fury against vehicles should include the sentence: “An attack may only generate Righteous Fury against vehicles if the attack damages the vehicle.”
+
+_Source: RT Living Errata v1.4, p. 9_
+
+Multiple Hits against Vehicles (page 276): This page should contain the following sidebar:
+
+**Multiple Hits and Vehicles** When a character strikes a vehicle with an attack that inflicts multiple hits (such as a Swift Attack Action or Full-Auto Attack Action), he spreads each hit after the first much as he would against any other target, in the manner described below.
+
+Extra hits beyond the first can either be allocated to the original target or any other targets within range, provided none of the new targets would have been harder to hit than the original target. If extra hits are allocated to the same target, roll on Table 8–24: Vehicle Hit Locations to determine the locations these additional attacks strike. Remember that the location the first hit strikes is made by reversing the dice result made to perform the test (see Attacking Vehicles on page 276 of the Only War Core Rulebook).
+
+_Source: OW Living Errata v1.0, p. 3_
+
+Table 7–28: Vehicle Combat Actions (page 252): Replace the Description for the Tactical Manoeuvring entry with “Move Tactical Speed (Half Action) or twice (Full Action).”
+
+Tactical Manoeuvring (page 253): Replace the last sentence with “The operator drives the vehicle either its Tactical Speed (as a Half Action) or twice its Tactical Speed (as a Full Action), following the standard movement and turning restrictions (see Vehicle Combat Actions on page 251).”
+
+_Source: DH2 Errata and FAQ v1.2, p. 4_
+
+<!-- /errata -->

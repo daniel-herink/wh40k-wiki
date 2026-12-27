@@ -10,9 +10,13 @@ sources:
   - "ow/ow-core-rulebook p76"
   - "ow/ow-hammer-of-the-emperor p54"
   - "ow/ow-shield-of-humanity p44"
+  - "ow/ow-only-war-living-errata-v1-0-hqfin p2"
+  - "ow/ow-only-war-living-errata-v1-0-hqfin p6"
 ---
 
 # Specialities (OW)
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 ## Guardsmen
 
@@ -140,3 +144,25 @@ Alternatively, Support Specialist Player Characters may opt to switch to another
 Finally, any Player Character (both Guardsman and Support Specialist) can choose to dedicate himself to his current Speciality when he reaches one of these Experience milestones instead of switching to a different Speciality. If he does so, he gains a permanent +5 Bonus to any Characteristic with which he shares an Aptitude, but cannot select a new Speciality or Advanced Speciality at this milestone.
 
 _Source: OW Shield of Humanity, p. 44_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+Ammunition and Specialist Equipment (page 33): Under Choose Speciality on page 75, the following sidebar should be included:
+
+**Ammunition and Specialist Equipment** Weapons included as part of the Specialist Equipment of a Specialisation come with 3 clips of ammunition unless another specific value is listed.
+
+_Source: OW Living Errata v1.0, p. 2_
+
+**Question:** If a character takes an Advanced Speciality (or switches to another Speciality) (see page 52 of Hammer of the Emperor), does he have to return any Cybernetics that were part of his previous set of Specialist Equipment?
+
+**Answer:** Although the character’s Specialist Equipment changes when he takes an Advanced Speciality (or switches to another Speciality), typically, he would not be required to return any Cybernetic Replacements or Implant Systems he received from his previous Speciality or Advanced Speciality’s Specialist Equipment due to issues of logistical impracticality. However, if his cybernetics become damaged or are destroyed, he might find it more difficult to replace them, as they are no longer part of his Specialist Equipment.
+
+**Question:** If a character switches to a different Speciality (rather than to an Advanced Speciality), does he gain the Starting Skills and Starting Talents associated with that Speciality when he doe so?
+
+**Answer:** No. As discussed in Gaining Advanced Specialities (see page 52 of Hammer of the Emperor), a character switching to another Speciality for which he is eligible “replaces all of his previous Speciality’s Aptitudes and Specialist Equipment” and “retains any Advances that he received for entering his old Speciality” (which includes those Talents, Traits, and other Advances he received from entering any past Advanced Specialities), but does not gain the Starting Skills or Starting Talents of his new Speciality.
+
+_Source: OW Living Errata v1.0, p. 6_
+
+<!-- /errata -->

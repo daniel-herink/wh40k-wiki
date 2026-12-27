@@ -8,9 +8,12 @@ lines: [dh2]
 tags: [creature, people-of-the-imperium, line-dh2]
 sources:
   - "dh2/dh2-enemies-within p118"
+  - "dh2/dh2-dark-heresy-2nd-ed-faq-v12 p7"
 ---
 
 # Pravosian Adjudicator
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 **Group:** [People of the Imperium](../creature-categories/people-of-the-imperium.md)
 
@@ -57,3 +60,17 @@ A Pravosian Adjudicator is an agent of the Court who specialises in various acts
 As per his profession, a Pravosian Adjudicator is absolutely dedicated to the secrecy of his employer, and few ever have reason to contact one directly. Instead, the agent receives his fees and instructions via a formalised system of compensation and collaboration, using pre-established covert networks and clandestine organisations. In addition to protecting his benefactor’s persona, this system has the added benefit of making the agent a more effective tool of subterfuge, as none can say for certain whether an agent’s orders are compromised before their delivery.
 
 _Source: DH2 Enemies Within, p. 118_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+Provosian Adjucator (page 117): Replace the Poisoned Mono-Stilleto profile with the following:
+
+| Weapon | Class | Rng | RoF | Dmg | Pen | Clip | Rld | Wt | Avl | Special |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Poisoned Mono-Stiletto | Melee | 5m | — | 1d5+4 (R), 1+SB | 2 | — | — | 1 Kg | RA | [Toxic](../qualities/toxic-quality.md) (2), Thrown |
+
+_Source: DH2 Errata and FAQ v1.2, p. 7_
+
+<!-- /errata -->

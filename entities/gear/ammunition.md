@@ -26,9 +26,13 @@ sources:
   - "rt/rt-faithandcoin"
   - "rt/rt-hostileacquisitions"
   - "rt/rt-intothestorm"
+  - "dw/dw-living-errata-v1-1 p3"
+  - "dh2/dh2-dark-heresy-2nd-ed-faq-v12 p3"
 ---
 
 # Ammunition
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 | Item | Lines |
 |---|---|
@@ -1186,6 +1190,16 @@ The superior propellants in kraken rounds provide increased range without sacrif
 
 _Source: DW Core Rulebook, p. 160_
 
+<!-- errata -->
+
+### Errata and FAQ
+
+Special Issue Ammunition (page 159): The correct requisition cost for Kraken rounds is 15, not 5.
+
+_Source: DW Living Errata v1.1, p. 3_
+
+<!-- /errata -->
+
 ## Lasgenerator (MP)
 
 > **Fan-made:** this item is not from an official rulebook. It appears only in DH1 Las Weapons.
@@ -2171,3 +2185,13 @@ _Source: DH2 Enemies Within, p. 48_
 These ungainly shells and arrowheads are filled with promethium or other highly incendiary materials, and ignite with immolating fire on impact. Few heretics can withstand this fury of the righteous made manifest. Effect: A weapon using this ammunition gains the [Flame](../qualities/flame-quality.md) and [Unreliable](../qualities/unreliable-quality.md) qualities, and loses the [Blast](../qualities/blast-quality.md) quality (if it had it). Used With: Bows, Crossbows, Shotguns.
 
 _Source: DH2 Enemies Within, p. 48_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+Standard Ammunition Sidebar (page 166): Replace the second paragraph with the following: “The weapon characteristics listed in this chapter, such as damage and clip size, are for its standard ammunition. Standard ammunition for a weapon has an Availability one level more available than the weapon itself. A clip of 18 standard autopistol rounds, for example, has a Common (+10) Availability because the weapon has an Average (+0) Availability. A successful Requisition test for standard ammunition yields two clips, plus one extra clip per degree of success beyond the first. In the case of arrows and crossbow bolts, unless stated otherwise a successful test yields 12, with 6 more arrows/bolts for each additional degree of success beyond the first. Should it be important to know how much ammunition weighs, consider a weapon’s full clip (or 6 arrows/bolts) to weigh 10% of the weight of the weapon itself.”
+
+_Source: DH2 Errata and FAQ v1.2, p. 3_
+
+<!-- /errata -->

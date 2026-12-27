@@ -18,9 +18,13 @@ sources:
   - "ow/ow-core-rulebook p168"
   - "dh2/dh2-core-rulebook p142"
   - "dh2/dh2-core-rulebook p143"
+  - "dh1/dh1-darkheresy-errata-v3-0 p8"
+  - "dh2/dh2-dark-heresy-2nd-ed-faq-v12 p3"
 ---
 
 # Craftsmanship
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 What Poor, Good and Best craftsmanship (in Deathwatch: Exceptional and Master-Crafted) do to weapons and armour.
 
@@ -205,3 +209,17 @@ _Source: DH2 Core Rulebook, p. 143_
 **Best:** Finely wrought and perfectly fitted, Best armour is like donning a second skin. Its Maximum Agility is increased by 10 and the AP it provides to each covered location is increased by 1.
 
 _Source: DH2 Core Rulebook, p. 143_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+The entry for Good in the Weapon Craftmanship box on page 128 should include the addition “If a weapon normally has the [Unreliable](../qualities/unreliable-quality.md) quality, a good craftsmanship version of that weapon does not become Reliable; the two qualities cancel each other out and the weapon ends up having neither.”
+
+_Source: DH1 Errata v3.0, p. 8_
+
+Armour Craftsmanship (page 142): Replace the Poor entry with “Badly fitted, designed, or damaged, Poor armour is difficult to wear. Its Maximum Agility (see page 167) is lowered by 10.”
+
+_Source: DH2 Errata and FAQ v1.2, p. 3_
+
+<!-- /errata -->

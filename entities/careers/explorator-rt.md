@@ -12,9 +12,12 @@ sources:
   - "rt/rt-corerulebook p55"
   - "rt/rt-corerulebook p56"
   - "rt/rt-corerulebook p73"
+  - "rt/rt-errata-v-1-4-hq p2"
 ---
 
 # Explorator (RT)
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 ## Description
 
@@ -287,3 +290,13 @@ These name this career in their requirements; ranks open to any career are not l
 - [Genetor](../alternate-ranks/genetor-rt.md)
 - [Magos Dominus](../alternate-ranks/magos-dominus-rt.md) (fan)
 - [Reliquarist](../alternate-ranks/reliquarist-rt.md)
+
+<!-- errata -->
+
+## Errata and FAQ
+
+Explorator Advances (page 53-55): The Explorator should be able to take the Skill Security at Rank 1 for a cost of 200 xp.
+
+_Source: RT Living Errata v1.4, p. 2_
+
+<!-- /errata -->

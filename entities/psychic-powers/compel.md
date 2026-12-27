@@ -12,10 +12,13 @@ sources:
   - "rt/rt-converted-dark-heresy-psychic-powers p5"
   - "dw/dw-corerulebook p191"
   - "bc/bc-core-rulebook p224"
+  - "dh1/dh1-darkheresy-errata-v3-0 p10"
 aliases: ["Subversion", "Puppetmaster"]
 ---
 
 # Compel
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 Discipline: [Telepathy](../psychic-disciplines/telepathy.md)
 
@@ -74,3 +77,13 @@ The psyker must nominate a single target within range and line of sight, who may
 Also known as: Subversion, Puppetmaster.
 
 _Source: BC Core Rulebook, p. 224_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+Compel on page 178 should have the bonus that is granted to resist commands that would result in a suicidal act increased to +30. The power’s description should also include the addition: “This power can only compel the target to perform physical actions. It cannot, for example, be used to force someone to tell the truth or use a psychic power on your behalf.”
+
+_Source: DH1 Errata v3.0, p. 10_
+
+<!-- /errata -->

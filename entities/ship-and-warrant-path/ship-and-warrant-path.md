@@ -11,9 +11,12 @@ sources:
   - "rt/rt-intothestorm p35"
   - "rt/rt-intothestorm p36"
   - "rt/rt-intothestorm p44"
+  - "rt/rt-errata-v-1-4-hq p8"
 ---
 
 # Ship and Warrant Path
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 How a Rogue Trader group sets its starting Ship Points and Profit Factor. Make one choice in each stage, from top to bottom.
 
@@ -91,3 +94,13 @@ This option is perfect for a group that would prefer to minimize the involvement
 As it is often rightly said “In the Grim Darkness of the Far Future There is Only War,” and Rogue Traders sometimes have a part to play in the Imperium’s Wars, most particularly when an Imperial campaign or Crusade must strike out into xenos or renegade held space or into the uncharted void that is the Rogue Trader’s true domain. In this option the Rogue Trader is allied or attached to a wider and ongoing war effort, this allows the GM to have some very definite goals and missions in mind for the game, as well as offer assistance such as temporary forces, re-enforcements and repair to the Rogue Trader and crew easily without risking giving them too much, too soon and overbalancing their ongoing games. While this might seem like it does remove something of the Player Character’s freedom to act, this need not be the case, as there’s a lot of profit to be made (both legitimately and by other means) in the chaos of any war zone, not to mention long term friends and enemies alike. This option could also be used quite easily to start off a Rogue Trader campaign and serve to springboard a more open style of play once the Player Characters have settled in just as easily.
 
 _Source: RT Into the Storm, p. 44_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+The Warrant and Ship Origin Path (page 34): On the chart, “Ecclesiarchial Bequest” should be “Ministorum Bequest” and “Bribery” should be “Intrigue.”
+
+_Source: RT Living Errata v1.4, p. 8_
+
+<!-- /errata -->

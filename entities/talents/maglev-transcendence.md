@@ -13,9 +13,12 @@ sources:
   - "bc/bc-core-rulebook p128"
   - "ow/ow-core-rulebook p148"
   - "dh2/dh2-core-rulebook p130"
+  - "dh2/dh2-dark-heresy-2nd-ed-faq-v12 p10"
 ---
 
 # Maglev Transcendence
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 ## Requirements by game line
 
@@ -53,3 +56,15 @@ The Heretic has learned how to better use his inbuilt maglev coils. He may hover
 _Source: BC Core Rulebook, p. 128_
 
 Same text in: OW Core Rulebook, p. 148; DH2 Core Rulebook, p. 130.
+
+<!-- errata -->
+
+## Errata and FAQ
+
+**Question:** How does Maglev Transcendence (page 129) work in higher or lower gravity?
+
+**Answer:** In lower or zero gravity, the user can hover twice as long and move twice as far. In higher gravity, his hovering time and maximum movement is halved.
+
+_Source: DH2 Errata and FAQ v1.2, p. 10_
+
+<!-- /errata -->

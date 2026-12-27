@@ -10,9 +10,12 @@ sources:
   - "dh1/dh1-ascension p199"
   - "dh1/dh1-ascension p200"
   - "dh2/dh2-core-rulebook p299"
+  - "dh2/dh2-dark-heresy-2nd-ed-faq-v12 p4"
 ---
 
 # Eversor Assassin
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 **Group:** [People of the Imperium](../creature-categories/people-of-the-imperium.md)
 
@@ -140,3 +143,13 @@ Peer (Officio Assassinorum) talent lowers Influence Cost by 2.
 The Officio Assassinorum maintains several Temples of assassins, each dedicated to a different art of dealing death. While other temples specialise in infiltration or long-ranged death, the Eversor Temple utilises unparalleled violence to leave a message for all those who would threaten the Imperium. Eversors are used in shock attacks, dispatched to rip the heart out of cults or heretical factions and leave nothing but terror in their wake. They are highly-trained, mind-wiped death machines, crafted to kill as quickly and brutally as possible. They have been neuro-programmed to such an extent that there is little humanity left in them save the darkest vestiges of a berserk killing machine. As likely to eviscerate their allies as their enemies, each Eversor must be imprisoned in cryo-tubes between missions, their bodies kept in a state of imposed stasis while their minds burn with dreams of slaughter and mayhem.
 
 _Source: DH2 Core Rulebook, p. 299_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+Eversor Assassin (page 298): Replace the Skills entry with “Acrobatics (Ag) +10, Athletics (S) +30, Awareness (Per) +20, Dodge (Ag) +20, Operate (Ag) +20, Security (Int) +20, Stealth (Ag) +20, Tech-Use (Int) +20”
+
+_Source: DH2 Errata and FAQ v1.2, p. 4_
+
+<!-- /errata -->

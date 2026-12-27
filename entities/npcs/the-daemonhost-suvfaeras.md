@@ -8,9 +8,12 @@ lines: [dh2]
 tags: [npc, daemons-unaligned, line-dh2]
 sources:
   - "dh2/dh2-core-rulebook p438"
+  - "dh2/dh2-dark-heresy-2nd-ed-faq-v12 p5"
 ---
 
 # The Daemonhost Suvfaeras
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 **Group:** [Daemons, unaligned](../creature-categories/daemons-unaligned.md)
 
@@ -59,3 +62,17 @@ Like all Daemonhosts, Suvfaeras is a foul and unholy thing, the very existence o
 While a Daemon may on rare occasion deign to inhabit the flesh of a moral indefinitely, such a state is akin to imprisonment for most denizens of the Warp. Indeed, Suvfaeras was unwittingly created in its current form by parties unknown who clearly possessed powerful and damnable knowledge. Upon escaping its stasis prison, Suvfaeras is initially weakened, perhaps an after-effect of the psychic choir that kept him subdued. Ever spiteful and bloodthirsty, its first act was to slaughter its wardens. Now, it prowls the undertunnels, slowly regaining its strength and plotting against its captors. Even if this body is destroyed, the Daemon remembers every slight, and surely will return to revisit its vengeance.
 
 _Source: DH2 Core Rulebook, p. 438_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+NPC The Daemonhost Suvfaerus (page 437): Replace the talents entry with “Devastating Assault, Thunder Charge, Warp Sense” Replace the Traits entry with “Baneful Presence (20), Daemonic † (3), Dark-sight, Fear (2), From Beyond, Hover (1), Size (5), Psyker (PR 4), Unnatural Strength (3)” Replace the Claws weapon profile with the following:
+
+| Weapon | Class | Rng | RoF | Dmg | Pen | Clip | Rld | Wt | Avl | Special |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Claws | Melee | — | — | 1d10+10 (R), 2+SB | 2 | — | — | — | — | [Crippling](../qualities/crippling-quality.md) (3) |
+
+_Source: DH2 Errata and FAQ v1.2, p. 5_
+
+<!-- /errata -->

@@ -9,9 +9,12 @@ tags: [psychic-power, telekinesis, line-rt]
 sources:
   - "rt/rt-corerulebook p173"
   - "rt/rt-converted-dark-heresy-psychic-powers p7"
+  - "rt/rt-errata-v-1-4-hq p6"
 ---
 
 # Storm of Force
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 Discipline: [Telekinesis](../psychic-disciplines/telekinesis.md)
 
@@ -40,3 +43,13 @@ _Source: RT Core Rulebook, p. 173_
 Overbleed 10: Increase this Technique’s effective Psy Rating by 1. Otherwise identical to RT entry.
 
 _Source: RT Converted Dark Heresy Psychic Powers (fan), p. 7_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+Storm of Force (page 172): The sentence saying “The psyker must make a Ballistic Skill Test to hit each of the targets” should change to “the psyker must make a Challenging (+0) Willpower Test to hit each of his targets.” In addition, the following sentence should be added to the end of the description: “This attack can be dodged in the same manner as any other ranged attack.” Further, this Technique deals +3 Damage per point of effective Psy Rating, not +2.
+
+_Source: RT Living Errata v1.4, p. 6_
+
+<!-- /errata -->

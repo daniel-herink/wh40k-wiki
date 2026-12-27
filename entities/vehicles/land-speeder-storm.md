@@ -9,9 +9,12 @@ tags: [vehicle, space-marines, line-dw]
 sources:
   - "dw/dw-ritesofbattle p176"
   - "dw/dw-ritesofbattle p177"
+  - "dw/dw-living-errata-v1-1 p8"
 ---
 
 # Land Speeder Storm
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 **Group:** Space Marines
 
@@ -53,3 +56,13 @@ sources:
 The Land Speeder Storm is a significant modification of the original Land Speeder design, trading heavy armament for a modest transport capacity. In most Codex Chapters, the Land Speeder Storm is used to carry a small squad of Space Marine Scouts. In the Deathwatch, it fulfils a similar role, although modified to carry Initiate Battle-Brothers in full armour. The Land Speeder Storm’s baffled engines and sophisticated spy array make it a stealthy vehicle well suited to clandestine operations behind enemy lines. It can be used as a mobile firebase, assault transport, or stealth insertion craft as the needs of the mission require. Many Chapters choose to replace the Land Speeder’s underslung heavy bolter with a cerberus assault launcher to further enhance the vehicle’s effectiveness in strike missions. The cerberus assault launcher fires disorienting volleys of frag, stun, and blind rockets from a tri-barrelled launcher. These weapons are used primarily to assault enemy-held positions that would be otherwise difficult to engage in close assault.
 
 _Source: DW Rites of Battle, p. 176–177_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+Land Speeder Storm Weapons (page 175): The damage for the Gunner-operated heavy bolter should be 2d10+10 X.
+
+_Source: DW Living Errata v1.1, p. 8_
+
+<!-- /errata -->

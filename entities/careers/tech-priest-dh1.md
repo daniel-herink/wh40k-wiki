@@ -15,9 +15,15 @@ sources:
   - "dh1/dh1-core-rulebook p93"
   - "dh1/dh1-core-rulebook p94"
   - "dh1/dh1-core-rulebook p95"
+  - "dh1/dh1-darkheresy-errata-v3-0 p2"
+  - "dh1/dh1-darkheresy-errata-v3-0 p4"
+  - "dh1/dh1-darkheresy-errata-v3-0 p6"
+  - "dh1/dh1-darkheresy-errata-v3-0 p7"
 ---
 
 # Tech-Priest (DH1)
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 ## Description
 
@@ -474,3 +480,33 @@ These name this career in their requirements; packages open to any career are in
 - [The Disciples of Thule](../background-packages/the-disciples-of-thule.md)
 - [The Divine Light of Sollex](../background-packages/the-divine-light-of-sollex.md)
 - [Underhive Merchant](../background-packages/underhive-merchant.md)
+
+<!-- errata -->
+
+## Errata and FAQ
+
+Mech-Deacon on page 93 should include the [Medicae](../skills/medicae-skill.md) +10 skill at a cost of 200 xp.
+
+_Source: DH1 Errata v3.0, p. 2_
+
+TECH-PRIEST (Page 27) Starting Skills: Speak Language (Low Gothic) (Int) Tech-Use (Int) Literacy (Int) Secret Tongue (Tech) (Int) Trade (Scrimshawer) (Ag) or Trade (Copyist) (Int) Starting Talents: Melee Weapon Training (Primitive) Basic Weapon Training (Las) Pistol Training (Las) Electro Graft Use
+
+_Source: DH1 Errata v3.0, p. 4_
+
+TECH-PRIEST ADVANCES Technographer Advances on page 89 should include the [Forbidden Lore](../skills/forbidden-lore-skill.md) (Adeptus Mechanicus) skill at a cost of 100 xp, the [Literacy](../skills/literacy-skill.md) skill at a cost of 100 xp, the [Secret Tongue](../skills/secret-tongue-skill.md) (Tech) skill at a cost of 100 xp, the [Tech-Use](../skills/tech-use-skill.md) skill at a cost of 100 xp, the Basic Weapon Training (Las) talent at a cost of 100 xp, the Electro Graft Use talent at a cost of 100 xp, the Melee Weapon Training (Primitive) talent at a cost of 100 xp, and the Pistol Training (Las) talent at a cost of 100 xp.
+
+Mech-Wright Advances on page 90 should include the [Ciphers](../skills/ciphers-skill.md) (Acolyte) skill at a cost of 100 xp, and the [Trade](../skills/trade-skill.md) (Armourer) skill at a cost of 100 xp.
+
+Electro-Priest Advances on page 90 should not include the [Ciphers](../skills/ciphers-skill.md) (Acolyte) skill.
+
+Electro-Priest Advances on page 90 should include the [Forbidden Lore](../skills/forbidden-lore-skill.md) (Adeptus Mechanicus) +10 skill at a cost of 100 xp, and the Logis Implant talent at a cost of 200 xp.
+
+Enginseer Advances on page 91 should include the [Security](../skills/security-skill.md) +10 skill at a cost of 100 xp, and the [Trade](../skills/trade-skill.md) (Armourer) +10 skill at a cost of 100 xp.
+
+_Source: DH1 Errata v3.0, p. 6_
+
+Tech-Priest Advances on page 91 should include the [Common Lore](../skills/common-lore-skill.md) (Tech) +20 skill at a cost of 100 xp, the [Forbidden Lore](../skills/forbidden-lore-skill.md) (Adeptus Mechanicus) +20 skill at a cost of 100 xp, and the [Trade](../skills/trade-skill.md) (Armourer) +20 skill at a cost of 100 xp.
+
+_Source: DH1 Errata v3.0, p. 7_
+
+<!-- /errata -->

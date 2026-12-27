@@ -3,14 +3,17 @@ title: "Tau Battlesuit Systems"
 slug: tau-battlesuit-systems
 type: rules
 created: 2026-12-24
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [rt]
 tags: [rules, battlesuit, tau, line-rt]
 sources:
   - "rt/rt-taucharacterguide p31-36"
+  - "dw/dw-living-errata-v1-1 p7"
 ---
 
 # Tau Battlesuit Systems
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 _Source: RT Tau Character Guide, pp. 31–36. Battlesuit weapons have their own pages; see the suit pages for each profile._
 
@@ -210,3 +213,13 @@ An Explorer using a battlesuit with a neuroweb jammer may make a Difficult (–1
 The strange result of an attempt to reverse-engineer Ork tractor beam “technology,” the repulsor impact field is a device that projects a shockwave upon nearby foes. Though only a single working prototype exists so far, this machine’s ability to influence the flow of battle at close quarters make it a promising new weapon.
 
 As a Half Action or Reaction, an Explorer using a battlesuit with a repulsor impact field may make an Ordinary (+10) [Tech-Use](../skills/tech-use-skill.md) Test to activate the device. If he succeeds, each other character within 10 metres must make a Hard (–20) Strength Test. If a character fails this Test, he suffers 1d10 Impact Damage ignoring Armour; if he fails with three or more Degrees of Failure, he is also immediately pushed 1d5 metres away from the user and knocked Prone.
+
+<!-- errata -->
+
+## Errata and FAQ
+
+Tau Battlesuit Weapon Systems: Add the following subsection to Integrated Systems section: “Tau weapons mounted on a Battlesuit have the Arm Weapon Mounting upgrade (page 156), but do not suffer the penalty to their range. Tau Battlesuit weapons systems are usually mounted along the forearm or in/on the shoulders, and can be fired one-handed without the –20 penalty, in the same manner as the Astartes Power Armour (page 140).”
+
+_Source: DW Living Errata v1.1, p. 7_
+
+<!-- /errata -->

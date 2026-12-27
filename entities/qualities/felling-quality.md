@@ -15,9 +15,12 @@ sources:
   - "bc/bc-core-rulebook p150"
   - "ow/ow-core-rulebook p170"
   - "dh2/dh2-core-rulebook p146"
+  - "ow/ow-only-war-living-errata-v1-0-hqfin p5"
 ---
 
 # Felling
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 Quality of: weapons.
 
@@ -71,3 +74,15 @@ Same text in: OW Core Rulebook, p. 170.
 Felling weapons make a mockery of even the most resilient enemies, cutting dense tissue and bone with ease. When calculating damage from Felling weapons, reduce the target’s Unnatural Toughness bonus by the number in parentheses (X). Felling only reduces Unnatural Toughness, not the target’s base Toughness bonus, and does not persist once the damage has been calculated.
 
 _Source: DH2 Core Rulebook, p. 146_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+**Question:** How does the Felling Weapon Quality (page 169 of the Only War Core Rulebook) interact with the True Grit Talent (page 152 of the Only War Core Rulebook)?
+
+**Answer:** A stated on page 169, the Felling Quality’s “reduction occurs for calculating Damage only and does not persist.” This includes the calculation of Critical Damage (which the True Grit Talent reduces). Thus, an attack with the Felling Quality decreases the target’s Unnatural Toughness for the purposes of the Critical Damage reduction the True Grit Talent applies.
+
+_Source: OW Living Errata v1.0, p. 5_
+
+<!-- /errata -->

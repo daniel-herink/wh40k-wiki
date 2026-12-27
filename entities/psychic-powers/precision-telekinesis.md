@@ -11,10 +11,13 @@ sources:
   - "rt/rt-corerulebook p172"
   - "rt/rt-converted-dark-heresy-psychic-powers p6"
   - "bc/bc-core-rulebook p227"
+  - "rt/rt-errata-v-1-4-hq p6"
 aliases: ["Subtle Will", "Geisthand", "Iridescent Grasp of Edriané"]
 ---
 
 # Precision Telekinesis
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 Discipline: [Telekinesis](../psychic-disciplines/telekinesis.md)
 
@@ -61,3 +64,13 @@ The true Telekine does not just manipulate large objects with clumsy force. Prec
 Also known as: Subtle Will, Geisthand, Iridescent Grasp of Edriané,.
 
 _Source: BC Core Rulebook, p. 227_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+Precision Telekinesis (page 171): The following sentence should be added to this entry: “If using this Technique to attack with a weapon, the psyker must still spend Actions as he would were he wielding the weapon. He benefits and suffers from all penalties and bonuses he would normally have were he wielding the weapon (including Proficiency penalties), and measures all ranges to targets from himself, not the weapon. If he (not the weapon) does not have line of sight to the target, he suffers the usual penalties for blind firing.”
+
+_Source: RT Living Errata v1.4, p. 6_
+
+<!-- /errata -->

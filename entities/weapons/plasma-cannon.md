@@ -13,10 +13,14 @@ sources:
   - "dw/dw-corerulebook p146"
   - "bc/bc-core-rulebook p156"
   - "ow/ow-core-rulebook p175"
+  - "dh1/dh1-darkheresy-errata-v3-0 p15"
+  - "dw/dw-living-errata-v1-1 p10"
 aliases: ["Astartes Plasma Cannon", "M31 Plasma Cannon", "Plasma Cannon (Ryza)"]
 ---
 
 # Plasma Cannon
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 ## Description
 
@@ -97,3 +101,21 @@ Applies to: Astartes plasma weapons (Deathwatch).
 Plasma weapons can be used in two firing modes: standard mode (the normal and safest method), or a higher-powered blast with a longer range and higher temperature. The latter requires a short time to replenish the plasma back to firing levels. When an Astartes plasma weapon fires in Maximal mode, it gains an extra 10 metres to range, 1d10 to Damage, and +2 Pen, but uses 3 rounds of ammunition. The Maximal setting also adds the [Recharge](../qualities/recharge-quality.md) and [Overheats](../qualities/overheats-quality.md) Qualities to the weapon, but increases any [Blast](../qualities/blast-quality.md) Quality by +2 (so an Astartes Plasma Cannon would fire a Blast (3) on Maximal).
 
 _Source: DW Core Rulebook, p. 148_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+The description of the Plasma Cannon on page 174 should have the line “…fired in maximal mode, which exhausts the fuel…”, changed to “…fired in maximal mode, which consumes 6 shots worth of fuel…”
+
+_Source: DH1 Errata v3.0, p. 15_
+
+**Optional profile with fewer dice** (the GM decides whether to use this set):
+
+| Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| Astartes Plasma Cannon | Heavy | 150m | S/–/– | 2d10+12 E | 10 | 16 | 5 Full | [Blast](../qualities/blast-quality.md) (3), [Volatile](../qualities/volatile-quality.md) | 70 | 30 | Distinguished |
+
+_Source: DW Living Errata v1.1, p. 10_
+
+<!-- /errata -->

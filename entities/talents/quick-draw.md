@@ -13,9 +13,12 @@ sources:
   - "bc/bc-core-rulebook p131"
   - "ow/ow-core-rulebook p151"
   - "dh2/dh2-core-rulebook p132"
+  - "dh1/dh1-darkheresy-errata-v3-0 p8"
 ---
 
 # Quick Draw
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 ## Requirements by game line
 
@@ -53,3 +56,13 @@ Same text in: BC Core Rulebook, p. 131; OW Core Rulebook, p. 151.
 The Acolyte has practised so frequently with his weapons that they practically leap into his hands in response to a simple thought. As a Free Action, the character may draw and ready a Pistol or Basic weapon, or a one-handed Melee weapon.
 
 _Source: DH2 Core Rulebook, p. 132_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+Quick Draw on page 121 should have the final sentence expanded to: “You can Ready as a Free Action when you are armed with a Pistol or Basic class ranged weapon, or a melee weapon that can be wielded in one hand.”
+
+_Source: DH1 Errata v3.0, p. 8_
+
+<!-- /errata -->

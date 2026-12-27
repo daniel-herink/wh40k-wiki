@@ -16,6 +16,8 @@ sources:
 
 # Standard Regimental Kit (OW)
 
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
+
 Part of [regiment creation](regiment-creation.md).
 
 “The lasgun is a great asset to the Imperial Guard. No other weapon amongst all the creations of the Machine God could serve its purpose so perfectly.”
@@ -131,3 +133,15 @@ Additional standard kit items (page 69): The Item or Upgrade entry that reads �
 **Answer:** Yes. Certain intentional modifications were made to the equipment lists to reflect the nature of these regiments.
 
 _Source: OW Living Errata v1.0 (errata), p. 2–6_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+Table 2–6: Additional Standard Kit Items (page 69): The Item or Upgrade entry that reads “Add one Favoured Basic Weapon” should read “Add one Favoured Basic Weapon to the list of the Regiment’s Favoured Weapons.”
+
+Table 2–6: Additional Standard Kit Items (page 69): The Item or Upgrade entry that reads “Add one Favoured Heavy Weapon” should read “Add one Favoured Heavy Weapon to the list of the Regiment’s Favoured Weapons.”
+
+_Source: OW Living Errata v1.0, p. 2_
+
+<!-- /errata -->

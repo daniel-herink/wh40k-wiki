@@ -15,10 +15,13 @@ sources:
   - "dh2/dh2-core-rulebook p153"
   - "rt/rt-the-fringe-is-yours p95"
   - "rt/rt-the-fringe-is-yours p124"
+  - "rt/rt-errata-v-1-4-hq p3"
 aliases: ["Meltagun (Mars)", "Meltagun (Mezoa)", "Ultimo", "Voss-pattern Mark III Ultimo Meltagun"]
 ---
 
 # Meltagun
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 ## Description
 
@@ -112,3 +115,15 @@ Same text as [Meltagun (Mars)](#meltagun-mars).
 Somewhat larger than the standard melta gun, it fires a more accurate and directed heat beam. The longer barrel provides for added directional containment to reduce dispersal, but at the cost of reduced firepower.
 
 _Source: DH1 The Inquisitor's Handbook, p. 175 (described under “Voss Pattern Mark III Ultimo Meltagun”)_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+Mars Melta Gun (page 118): In Table 5-4: Ranged Weapons, the Mars Pattern Meltagun is listed as having a weight of 40 kilograms. This should be 7.5 kilograms.
+
+Mezoa Melta Gun (page 118): In Table 5-4: Ranged Weapons, the Mezoa Pattern Meltagun is listed as having a weight of 46 kilograms. This should be 8.5 kilograms.
+
+_Source: RT Living Errata v1.4, p. 3_
+
+<!-- /errata -->

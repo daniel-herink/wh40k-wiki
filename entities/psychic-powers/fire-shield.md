@@ -9,9 +9,12 @@ tags: [psychic-power, pyromancy, line-ow, line-dh2]
 sources:
   - "ow/ow-core-rulebook p234"
   - "dh2/dh2-core-rulebook p207"
+  - "dh2/dh2-dark-heresy-2nd-ed-faq-v12 p12"
 ---
 
 # Fire Shield
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 Discipline: [Pyromancy](../psychic-disciplines/pyromancy.md)
 
@@ -48,3 +51,15 @@ While this power is in effect, any character in range and line of sight that suc
 | [Psychic Bolt](../psychic-rules/psychic-attacks.md#psychic-bolt-dh2) | 20m x PR | PR (E) | 0 | [Flame](../qualities/flame-quality.md) |
 
 _Source: DH2 Core Rulebook, p. 207_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+**Question:** Does the psychic power Fire Shield (page 206) give multiple retaliatory attacks when struck or just one? For example, if the psyker using that power is attacked with a full auto weapon and is hit four times, would his shield send back four attacks or just one for them all? And can the attacker evade the damage, since it happens during his own turn?
+
+**Answer:** The power only inflicts damage on the attacker once, no matter how many hits strike the psyker in that attack. As it occurs during the attacker’s turn, it cannot be evaded through a Reaction.
+
+_Source: DH2 Errata and FAQ v1.2, p. 12_
+
+<!-- /errata -->

@@ -9,9 +9,12 @@ tags: [speciality, support-specialist, line-ow]
 sources:
   - "ow/ow-core-rulebook p99"
   - "ow/ow-core-rulebook p100"
+  - "ow/ow-only-war-living-errata-v1-0-hqfin p6"
 ---
 
 # Tech-Priest Enginseer (OW)
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 Only War [Support Specialist speciality](specialities.md).
 
@@ -99,3 +102,15 @@ _Source: OW Core Rulebook, p. 99–100_
 Conspicuous among the regiments of the Imperial Guard in their red Mechanicus robes, their bodies twisted by the numerous holy augmetics that bring them closer to their Omnissiah, the tech mystics of the Priesthood of Mars maintain the Imperial Guard’s vast store of weapons, fighting vehicles, and other various and sundry war materiel. They command armies of mono-task servitors, and bear with them arcane tools, and possess an abundance of knowledge of the sacred machine. Always, they move among their regiments’ armouries, soothing machine spirits, and ensuring that all proper obeisance is made to the Omnissiah. Many Tech-Priests carry incense burners and painstakingly prepared oils with which to soothe and prepare the myriad weapons, vehicles, and other machinery of the Imperial Guard. They serve all across the galaxy with the Imperial Guard at the regimental, company, and squad level, and are expected not only to tend to the machinery, but also to take up arms and, if so called upon, to lay down their lives in defence of the Imperium. They are often directly in harm’s way, rushing into the thick of battle to salve the machine spirits of a wounded Chimera, for example, or bringing their copious engineering knowledge to bear on enemy fortifications and armour, to the great benefit of their squad-mates. New Players: Rules on Aptitudes and spending experience to advance your character are provided on page 100 later in this chapter. To help you along, Table 3–12: Tech-Priest Enginseer Recommended Advances offers some suggestions on which Advances to initially work towards as you start your tour of duty in the 41st Millennium.
 
 _Source: OW Core Rulebook, p. 99–100_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+**Question:** Can the Tech-Priest Enginseer’s Servitor Comrade participate in Orders other than the ones that expressly call for a Servitor?
+
+**Answer:** Yes. The Tech-Priest Enginseer’s Servitor is considered a Comrade. However, not all Comrades are considered Servitors, as these are a special subtype of Comrade. Any Comrade can participate in any Order except for those Orders that call for a particular subtype of Comrade (such as the Tech-Priest’s Servitor or the Ministorum Priest’s Curate).
+
+_Source: OW Living Errata v1.0, p. 6_
+
+<!-- /errata -->

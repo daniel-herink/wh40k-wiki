@@ -8,9 +8,12 @@ lines: [dh1]
 tags: [creature, beasts-and-monsters, line-dh1]
 sources:
   - "dh1/dh1-core-rulebook p350"
+  - "dh1/dh1-darkheresy-errata-v3-0 p2"
 ---
 
 # Beast of Burden
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 **Group:** [Beasts and monsters](../creature-categories/beasts-and-monsters.md)
 
@@ -43,3 +46,13 @@ _Source: DH1 Core Rulebook, p. 350_
 Beasts of burden are mostly harmless herbivores and represent any kind of riding beast, horse or horse-like creature.
 
 _Source: DH1 Core Rulebook, p. 350_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+The Beast of Burden on page 349 should have the Natural Weapon trait, and its bite or hoof damage should be 1d10+6 R or I.
+
+_Source: DH1 Errata v3.0, p. 2_
+
+<!-- /errata -->

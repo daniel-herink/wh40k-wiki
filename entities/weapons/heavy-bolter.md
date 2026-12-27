@@ -14,10 +14,13 @@ sources:
   - "dh2/dh2-core-rulebook p153"
   - "dh2/dh2-enemies-within p44"
   - "rt/rt-the-fringe-is-yours p95"
+  - "dh1/dh1-darkheresy-errata-v3-0 p8"
 aliases: ["Godwyn-De'az Heavy Bolter", "Heavy Bolter (Solar)"]
 ---
 
 # Heavy Bolter
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 ## Description
 
@@ -86,3 +89,13 @@ _Source: RT Core Rulebook, p. 123_
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | DH2 Enemies Within | 44 | official | Heavy | 140m | –/–/6 | 1d10+8 X | 5 | 80 | Full | [Reliable](../qualities/reliable-quality.md), [Tearing](../qualities/tearing-quality.md) | 35 kg | Extremely Rare |
+
+<!-- errata -->
+
+## Errata and FAQ
+
+On Table 5-7: Ranged Weapons on page 130, all Bolt Weapons should have the [Tearing](../qualities/tearing-quality.md) quality.
+
+_Source: DH1 Errata v3.0, p. 8_
+
+<!-- /errata -->

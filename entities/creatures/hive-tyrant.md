@@ -9,9 +9,12 @@ tags: [creature, tyranids, line-dw]
 sources:
   - "dw/dw-corerulebook p370"
   - "dw/dw-corerulebook p371"
+  - "dw/dw-living-errata-v1-1 p7"
 ---
 
 # Hive Tyrant
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 **Group:** [Tyranids](../creature-categories/tyranids.md)
 
@@ -60,3 +63,13 @@ _Source: DW Core Rulebook, p. 371_
 The Master of the battle-swarm, the Hive Tyrant is a massively built and powerful creature which serves in some part as a ‘leader’ of the Tyranid attack on the ground. Akin in power to a living tank, able to rip through armour plate like wet paper and wreak indiscriminate slaughter, they are also incredibly fast and lithe. Some may even possess wings and extreme biomorphic mutations, often taking the place of unwholesome weapons which may burn or strangle their victims at range. Each is also a powerful psychic node for the greater Tyranid Hive Mind, not merely providing the swarm with a strategic focus and overriding purpose, but also harnessing the Hive Mind’s raw power offensively to drive fragile human minds insane with fear and burn out the brains of enemy psykers who would match their paltry powers against it.
 
 _Source: DW Core Rulebook, p. 370–371_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+Hive Tyrant (Master) (page 369-370): Add the Touched by the Fates (2) Trait to Hive Tyrant Traits on page 370.
+
+_Source: DW Living Errata v1.1, p. 7_
+
+<!-- /errata -->

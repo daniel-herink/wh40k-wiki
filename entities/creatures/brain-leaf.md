@@ -8,9 +8,12 @@ lines: [dh1]
 tags: [creature, beasts-and-monsters, line-dh1]
 sources:
   - "dh1/dh1-core-rulebook p347"
+  - "dh1/dh1-darkheresy-errata-v3-0 p2"
 ---
 
 # Brain Leaf
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 **Group:** [Beasts and monsters](../creature-categories/beasts-and-monsters.md)
 
@@ -85,3 +88,13 @@ Wounds: Halve. Skills, Talents and Powers: The thrall loses all Skills, Talents 
 Should the leaf be ripped from a thrall, the thrall mmediately lets out a horrific scream of agony and collapses unconscious, as the severing of the plant’s control causes a massive trauma to the victim’s nervous system. Once the leaf is removed, a thrall must pass a Toughness Test or die. If he survives he recovers but retains the reduction of Weapon Skill, Ballistic Skill, Toughness, Agility and Perception as permanent Characteristic Damage. The released thrall also gains 3d10 Insanity Points.
 
 _Source: DH1 Core Rulebook, p. 347_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+A Brain Leaf Thrall, described on page 346, should have the same Strength as the thralled creature. Thus, the Strength entry of Brain Leaf Thrall’s stat block can be treated as “+0.”
+
+_Source: DH1 Errata v3.0, p. 2_
+
+<!-- /errata -->

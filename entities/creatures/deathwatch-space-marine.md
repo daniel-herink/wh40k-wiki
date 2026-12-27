@@ -8,9 +8,12 @@ lines: [dh2]
 tags: [creature, people-of-the-imperium, line-dh2]
 sources:
   - "dh2/dh2-core-rulebook p298"
+  - "dh2/dh2-dark-heresy-2nd-ed-faq-v12 p4"
 ---
 
 # Deathwatch Space Marine
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 **Group:** [People of the Imperium](../creature-categories/people-of-the-imperium.md)
 
@@ -66,3 +69,13 @@ Peer (Adeptus Astartes) talent lowers Influence Cost by 2.
 The Deathwatch is a unique organisation formed from Space Marines from Chapters across the Imperium, each one a mighty warrior hand-selected for this honour. Foremost amongst the myriad threats that imperil the Imperium of Man, it is the vile xenos that draws the attention of the Deathwatch. Each Deathwatch Space Marine is a veteran warrior, a hero with a legend and story of his own. His great accomplishments and strong personality have distinguished him from the Battle-Brothers of his home Chapter, and he has earned the honour of joining the Deathwatch. These Space Marines often work at the side of Inquisitors of the Ordo Xenos to eradicate alien threats across the Imperium and beyond.
 
 _Source: DH2 Core Rulebook, p. 298_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+Deathwatch Space Marine Reinforcement Character (page 297): Remove “Heightened Senses” from the talents list.
+
+_Source: DH2 Errata and FAQ v1.2, p. 4_
+
+<!-- /errata -->

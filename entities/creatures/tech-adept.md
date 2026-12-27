@@ -8,9 +8,12 @@ lines: [dh1]
 tags: [creature, people-of-the-imperium, line-dh1]
 sources:
   - "dh1/dh1-core-rulebook p346"
+  - "dh1/dh1-darkheresy-errata-v3-0 p2"
 ---
 
 # Tech Adept
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 **Group:** [People of the Imperium](../creature-categories/people-of-the-imperium.md)
 
@@ -48,3 +51,13 @@ The ancient priesthood of Mars, the Adeptus Mechanicus are the only sanctioned r
 These are fully initiated acolytes of the Cult Mechanicus and form the bulk of its ordained priesthood.
 
 _Source: DH1 Core Rulebook, p. 346_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+The gear description for the Tech Adept on page 345 should list “Mechanicus Implants” in place of “25% chance of partial augmentation.”
+
+_Source: DH1 Errata v3.0, p. 2_
+
+<!-- /errata -->

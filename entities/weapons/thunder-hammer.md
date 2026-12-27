@@ -10,10 +10,13 @@ sources:
   - "dh1/dh1-daemon-hunter p71"
   - "rt/rt-intothestorm p124"
   - "dh2/dh2-enemies-beyond p43"
+  - "rt/rt-errata-v-1-4-hq p9"
 class: ["Melee"]
 ---
 
 # Thunder Hammer
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 ## Stats by game line
 
@@ -48,3 +51,15 @@ _Source: DH2 Enemies Beyond, p. 44_
 ## Table notes
 
 - † Add the user’s SBx2 to the damage. (DH2 Enemies Beyond, p. 43)
+
+<!-- errata -->
+
+## Errata and FAQ
+
+Table 3-4: Melee Weapons (page 123): The Mezoa Pattern Thunder Hammer should have the [Shocking](../qualities/shocking-quality.md) Quality.
+
+Mezoa-Pattern Thunder Hammer (page 124): The Mezoa-Pattern Thunder Hammer doubles the user’s Strength Bonus when dealing Damage (or, if the user already has Unnatural Strength, it adds one to the user’s Unnatural Strength Modifier).
+
+_Source: RT Living Errata v1.4, p. 9_
+
+<!-- /errata -->

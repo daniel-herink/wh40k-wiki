@@ -15,9 +15,12 @@ sources:
   - "dh1/dh1-the-inquisitor-s-handbook p23"
   - "dh2/dh2-enemies-within p105"
   - "dh2/dh2-enemies-without p87"
+  - "dh2/dh2-dark-heresy-2nd-ed-faq-v12 p7"
 ---
 
 # Feral World
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 ## At a glance
 
@@ -253,3 +256,15 @@ _Source: DH2 Enemies Within, p. 105_
 A character from Gregorn has a highly ingrained sense of honour and custom. Should he discover that another character has lied to him (such as by winning an Opposed Scrutiny versus [Deceive](../skills/deceive-skill.md) test), he gains the [Hatred](../talents/hatred.md) talent against that character.
 
 _Source: DH2 Enemies Without, p. 87_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+**Question:** Would unarmed attacks, natural weapons that could result from mutations, or unpowered high-tech weapons (like a switched off chainsword) benefit from the Feral World The Old Ways bonus (page 32)? What about ranged weapons?
+
+**Answer:** A ranged weapon that is Low-Tech would benefit from it, as would an unpowered weapon, but otherwise no.
+
+_Source: DH2 Errata and FAQ v1.2, p. 7_
+
+<!-- /errata -->

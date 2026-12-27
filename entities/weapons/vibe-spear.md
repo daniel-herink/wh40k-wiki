@@ -8,10 +8,13 @@ lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
   - "dh1/dh1-the-inquisitor-s-handbook p96"
+  - "dh1/dh1-darkheresy-errata-v3-0 p15"
 class: ["Thrown"]
 ---
 
 # Vibe Spear
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 ## Stats by game line
 
@@ -30,3 +33,13 @@ _Source: DH1 The Inquisitor's Handbook, p. 95_
 ## Table notes
 
 - † Plus user’s Strength Bonus. (DH1 The Inquisitor's Handbook, p. 96)
+
+<!-- errata -->
+
+## Errata and FAQ
+
+The first paragraph of the description of the Vibe Spear on page 94 should include the addition: “Successfully removing the spear requires a Challenging (+0) [Medicae](../skills/medicae-skill.md) Test, with failure inflicting a further 1d5 Damage which does not get reduced by Armour or Toughness.
+
+_Source: DH1 Errata v3.0, p. 15_
+
+<!-- /errata -->

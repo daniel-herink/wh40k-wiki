@@ -8,9 +8,12 @@ lines: [dh1]
 tags: [creature, heretics-and-cultists, line-dh1]
 sources:
   - "dh1/dh1-core-rulebook p346"
+  - "dh1/dh1-darkheresy-errata-v3-0 p2"
 ---
 
 # Witch
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 **Group:** [Heretics and cultists](../creature-categories/heretics-and-cultists.md)
 
@@ -58,3 +61,13 @@ Witches have the Sense Presence and White Noise Psychic Powers. Also select one 
 **Giest:** Spectral Hands, Spasm, Float, Force Bolt, Telekinesis, Telekinetic Shield.
 
 _Source: DH1 Core Rulebook, p. 346_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+The Witch on page 345 should have Psy Rating 3.
+
+_Source: DH1 Errata v3.0, p. 2_
+
+<!-- /errata -->

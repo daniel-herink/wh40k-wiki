@@ -10,9 +10,12 @@ sources:
   - "dh1/dh1-core-rulebook p176"
   - "rt/rt-converted-dark-heresy-psychic-powers p9"
   - "dh2/dh2-enemies-beyond p57"
+  - "dh1/dh1-darkheresy-errata-v3-0 p10"
 ---
 
 # Holocaust
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 Discipline: [Pyromancy](../psychic-disciplines/pyromancy.md), [Sanctic Daemonology](../psychic-disciplines/sanctic-daemonology.md)
 
@@ -57,3 +60,13 @@ Each round the psyker sustains Holocaust, he emits a psychic blast centred on hi
 | [Psychic Blast](../psychic-rules/psychic-attacks.md#psychic-blast-dh2) | Self | 1d10 x PR (E) | 0 | [Blast](../qualities/blast-quality.md) (PR), [Flame](../qualities/flame-quality.md), [Warp Weapon](../qualities/warp-weapon-quality.md) |
 
 _Source: DH2 Enemies Beyond, p. 57_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+Holocaust on page 175 should include the addition: “Wounds caused by Holocaust may not be healed by any Psychic Powers.”
+
+_Source: DH1 Errata v3.0, p. 10_
+
+<!-- /errata -->

@@ -9,9 +9,12 @@ tags: [alternate-rank, line-dh1]
 sources:
   - "dh1/dh1-the-inquisitor-s-handbook p81"
   - "dh1/dh1-the-inquisitor-s-handbook p82"
+  - "dh1/dh1-darkheresy-errata-v3-0 p15"
 ---
 
 # Templar Calix of the Scholastia Psykana (DH1)
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 ## Description
 
@@ -95,3 +98,13 @@ Any Advances purchased for these Characteristics prior to taking the Alternative
 | [Wall of Steel](../talents/wall-of-steel.md) | 300 | Talent | Ag 35 |
 
 _Source: DH1 The Inquisitor's Handbook, p. 81, 82_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+The Templar Calix Advance Table on page 81 has Meditation +10 listed as a Skill Option. This line should say that Meditation (no +10) is a Talent and has no prerequisite.
+
+_Source: DH1 Errata v3.0, p. 15_
+
+<!-- /errata -->

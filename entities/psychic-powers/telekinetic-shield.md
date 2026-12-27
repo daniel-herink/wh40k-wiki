@@ -11,10 +11,13 @@ sources:
   - "rt/rt-corerulebook p173"
   - "rt/rt-converted-dark-heresy-psychic-powers p6"
   - "bc/bc-core-rulebook p227"
+  - "dh1/dh1-darkheresy-errata-v3-0 p2"
 aliases: ["Bulwark", "Kineshield", "Bunker of Will"]
 ---
 
 # Telekinetic Shield
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 Discipline: [Telekinesis](../psychic-disciplines/telekinesis.md)
 
@@ -67,3 +70,13 @@ _Source: BC Core Rulebook, p. 227_
 ## See also
 
 - [Telekine Shield](telekine-shield.md)
+
+<!-- errata -->
+
+## Errata and FAQ
+
+The threshold for the Telekinetic Shield described on page 177 should be 17.
+
+_Source: DH1 Errata v3.0, p. 2_
+
+<!-- /errata -->

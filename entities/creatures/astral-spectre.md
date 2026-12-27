@@ -8,9 +8,12 @@ lines: [dh1]
 tags: [creature, daemons-unaligned, line-dh1]
 sources:
   - "dh1/dh1-core-rulebook p351"
+  - "dh1/dh1-darkheresy-errata-v3-0 p3"
 ---
 
 # Astral Spectre
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 **Group:** [Daemons, unaligned](../creature-categories/daemons-unaligned.md)
 
@@ -47,3 +50,13 @@ _Source: DH1 Core Rulebook, p. 351_
 Spectres are powerful entities composed of congealed psychic energy and warp-stuff. When manifest in the physical world, they take the shape of incorporeal spectres: patches of moving darkness, unnatural mists boiling with flickering images, half-transparent figures that cast no shadow and a host of other forms.
 
 _Source: DH1 Core Rulebook, p. 351_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+The Astral Spectre on page 350 should have the Touch of Madness and Weaken Veil psychic powers instead of Enhance Phenomena and Inflict Delusions.
+
+_Source: DH1 Errata v3.0, p. 3_
+
+<!-- /errata -->

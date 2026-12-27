@@ -9,9 +9,12 @@ tags: [psychic-power, biomancy, line-ow, line-dh2]
 sources:
   - "ow/ow-core-rulebook p231"
   - "dh2/dh2-core-rulebook p201"
+  - "dh2/dh2-dark-heresy-2nd-ed-faq-v12 p12"
 ---
 
 # Endurance
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 Discipline: [Biomancy](../psychic-disciplines/biomancy.md)
 
@@ -42,3 +45,15 @@ Focussing his mind on the injured bodies of his allies, the psyker energises the
 A number of allies in range equal to the psyker’s psy rating, plus the psyker himself, recover wounds equal to half the psyker’s psy rating, rounded up. They can also immediately overcome the effects of Pinning. This power is incredibly taxing and requires at least 12 hours of recovery before it may be used again.
 
 _Source: DH2 Core Rulebook, p. 201_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+**Question:** Can the Endurance power (page 200) be used to heal Critical damage, or only recover wounds?
+
+**Answer:** Yes, it can reduce the total amount of damage a character is currently suffering, and possibly take the amount of damage below the character’s wounds number. It won’t actually heal any effects from previous Critical damage (like say an arm that has been blown off), but as it lowers damage it will help mitigate future Critical damage table results. Normally Critical damage is much harder to recover from, but that is based on normal healing methods (and not psychic powers).
+
+_Source: DH2 Errata and FAQ v1.2, p. 12_
+
+<!-- /errata -->

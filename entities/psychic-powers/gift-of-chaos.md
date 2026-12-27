@@ -8,10 +8,13 @@ lines: [bc]
 tags: [psychic-power, unaligned-powers, line-bc]
 sources:
   - "bc/bc-core-rulebook p215"
+  - "bc/bc-errata-english-cs3-hq p6"
 aliases: ["Fleshy Curse", "Indigo Fire of Change", "Festus’ Transfiguration"]
 ---
 
 # Gift of Chaos
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 Discipline: [Unaligned Powers](../psychic-disciplines/unaligned-powers.md)
 
@@ -34,3 +37,15 @@ The Sorcerer tears a miniscule hole in reality for the briefest of moments, expo
 Also known as: Fleshy Curse, Indigo Fire of Change, Festus’ Transfiguration.
 
 _Source: BC Core Rulebook, p. 215_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+**Question:** If the psychic power Gift of Chaos (which can make a target gain a Gift of the Gods mutation) or some other Psychic Power or effect is used on a fellow Heretic, can the Heretic then use Infamy to adjust the roll for his new Gift should he gain one?
+
+**Answer:** Yes, he can (should he survive the original casting!).
+
+_Source: BC Errata, p. 6_
+
+<!-- /errata -->

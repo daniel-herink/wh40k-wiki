@@ -12,10 +12,13 @@ sources:
   - "rt/rt-faithandcoin p90"
   - "ow/ow-core-rulebook p186"
   - "dh2/dh2-core-rulebook p160"
+  - "dh1/dh1-darkheresy-errata-v3-0 p14"
 class: ["Melee"]
 ---
 
 # Eviscerator
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 ## Stats by game line
 
@@ -71,3 +74,13 @@ _Source: DH2 Core Rulebook, p. 160_
 
 - † These weapons require two hands to use (DH1 Blood of Martyrs, p. 117)
 - † Weapon is Two-Handed (DH2 Core Rulebook, p. 160)
+
+<!-- errata -->
+
+## Errata and FAQ
+
+The Eviscerator described on page 188 and in the Collected Melee Weapons table on page 250 should have a damage of 1d10+10 R and the [Tearing](../qualities/tearing-quality.md) quality.
+
+_Source: DH1 Errata v3.0, p. 14_
+
+<!-- /errata -->

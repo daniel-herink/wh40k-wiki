@@ -18,6 +18,8 @@ sources:
   - "rt/rt-corerulebook"
   - "rt/rt-faithandcoin"
   - "rt/rt-intothestorm"
+  - "dh1/dh1-darkheresy-errata-v3-0 p9"
+  - "bc/bc-errata-english-cs3-hq p3"
 ---
 
 # Clothing and Personal Items
@@ -189,6 +191,20 @@ _Source: OW Core Rulebook, p. 198_
 Chameleoline material is made up of mimic fibres that blend the coloration of the wearer into their surroundings, and is the garb of choice for snipers. The wearer gains a +20 bonus to [Stealth](../skills/stealth-skill.md) tests. If he remains stationary during his turn, Ballistic Skill tests targeting him suffer a –30 penalty until the beginning of his next turn.
 
 _Source: DH2 Core Rulebook, p. 171_
+
+<!-- errata -->
+
+### Errata and FAQ
+
+The Cameleoline Cloak on page 146 states: “If the wearer remains stationary, he counts as being at Extreme Range…” but instead it should read: “If the wearer remains stationary, he counts as being one Range Bracket farther away…”
+
+_Source: DH1 Errata v3.0, p. 9_
+
+Cameleoline Cloak (page 179): Replace the sentence “+20 bonus to [Concealment](../skills/concealment-skill.md) Tests” with “+20 bonus to [Stealth](../skills/stealth-skill.md) Tests.”
+
+_Source: BC Errata, p. 3_
+
+<!-- /errata -->
 
 ## Charm
 
@@ -372,6 +388,16 @@ _Source: OW Hammer of the Emperor, p. 125_
 These give penal legionnaires extra incentive to fight and expunge their sins to the Emperor, as well as to keep captured prisoners in line. Each of these heavy collars comes with a remote, usually with a range of 1 km. The remote can either release or explode the collar, which automatically explodes if out of range of the remote for longer than 5 minutes. When triggered, the explosive on the collar detonates. The resulting decapitation instantly kills the wearer, and counts as having a frag grenade detonated at the location (see page 157). Removing an explosive collar without the remote requires a Hard (–20) [Tech-Use](../skills/tech-use-skill.md) test. If the character trying to remove the collar fails by two or more degrees of failure, the collar explodes. Askellon Sector represents a wide range of worlds and settings, from the decaying opulence of Juno to the fungal plains of Orsca. The clothing that the endless billions of humans wear on these worlds is even more wide-ranging, with entire fabric-cults in a single hab level on many hives or gang codes that must be followed to the stitch lest death follow. Below is a mere sampling of the countless types and styles to be found in the sector, to be used as guides for Acolytes seeking to blend in or stand out.
 
 _Source: DH2 Core Rulebook, p. 171_
+
+<!-- errata -->
+
+### Errata and FAQ
+
+The description of the Explosive Collar on page 147 should include the addition: “An explosive collar takes Two Full Actions to fit, and can only be fitted to a passive or restrained target.”
+
+_Source: DH1 Errata v3.0, p. 9_
+
+<!-- /errata -->
 
 ## Explosive Collar & Controller
 
@@ -650,6 +676,16 @@ This heavy gauntlet uses interlocking plates laced with memory wire to stiffen i
 
 _Source: DH2 Core Rulebook, p. 172_
 
+<!-- errata -->
+
+### Errata and FAQ
+
+Recoil Gloves on page 146 should be Rare, not Common.
+
+_Source: DH1 Errata v3.0, p. 9_
+
+<!-- /errata -->
+
 ## Respirator/Gas Mask
 
 | Source | Page | Authority | Wt | Cost | Availability |
@@ -818,6 +854,16 @@ _Source: OW Core Rulebook, p. 199_
 Synskin is a bio-reactive body glove with an inert non-reflective surface that moulds itself to the wearer’s form. It grants 2 Armour points to all locations not already armoured and the wearer gains a +10 bonus to [Stealth](../skills/stealth-skill.md) tests. It also renders the wearer invisible to the use of preysense goggles and those with the Dark-sight trait.
 
 _Source: DH2 Core Rulebook, p. 173_
+
+<!-- errata -->
+
+### Errata and FAQ
+
+Synskin on page 147 should be listed with other armours instead of clothing. As it counts as armour, its +2 Armour Points do not stack with other armour. If worn under other armour, the wearer does not benefit from the bonus to [Concealment](../skills/concealment-skill.md) and [Silent Move](../skills/silent-move-skill.md) tests, but is still rendered invisible to infra-red goggles and Dark Sight unless he is wearing power armour.
+
+_Source: DH1 Errata v3.0, p. 9_
+
+<!-- /errata -->
 
 ## Targeting Monocle
 

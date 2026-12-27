@@ -12,9 +12,12 @@ sources:
   - "dw/dw-corerulebook p121"
   - "bc/bc-core-rulebook p127"
   - "ow/ow-core-rulebook p147"
+  - "dh1/dh1-darkheresy-errata-v3-0 p7"
 ---
 
 # Iron Discipline
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 ## Requirements by game line
 
@@ -55,3 +58,13 @@ _Source: BC Core Rulebook, p. 127_
 Iron sharpens iron. The character does not coddle his squadmates nor motivate them through kindness. The character’s stalwart example and stern leadership exhorts them with steel instead of praise. If the Player Character fails a Fear or Pinning Test, his Comrade only fails if the roll was a double.
 
 _Source: OW Core Rulebook, p. 147_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+Iron Discipline on page 117 should include the addition: “Iron Discipline can affect a number of targets equal to your Willpower Bonus, who must be under your command. PCs can benefit from Iron Discipline if the character with this Talent is the official group leader.”
+
+_Source: DH1 Errata v3.0, p. 7_
+
+<!-- /errata -->

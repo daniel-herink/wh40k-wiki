@@ -13,9 +13,13 @@ sources:
   - "bc/bc-core-rulebook p133"
   - "ow/ow-core-rulebook p153"
   - "dh2/dh2-core-rulebook p133"
+  - "dh2/dh2-dark-heresy-2nd-ed-faq-v12 p3"
+  - "dh2/dh2-dark-heresy-2nd-ed-faq-v12 p13"
 ---
 
 # Two-Weapon Wielder
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 ## Requirements by game line
 
@@ -64,3 +68,19 @@ Intensive training allows the character to use a weapon in each hand when needed
 _Source: OW Core Rulebook, p. 153_
 
 Same text in: DH2 Core Rulebook, p. 133.
+
+<!-- errata -->
+
+## Errata and FAQ
+
+Two-Weapon Wielder (page 132): Replace the second sentence in the first paragraph with the following “When armed with two one-handed weapons (either melee or ranged weapons), after making a Half Action attack (this can be a Standard Attack, a Swift Attack, or a Lightning Attack with a melee weapon, or it can be a single shot, semiauto burst, or full auto burst with a ranged weapon), he can make a single additional Half Action attack following the same restrictions with the other weapon as a Free Action.”
+
+_Source: DH2 Errata and FAQ v1.2, p. 3_
+
+**Question:** If a character makes an Aim action and then uses the Two-Weapon Wielder talent to fire twice, would both hits gain the benefit of the Aim action?
+
+**Answer:** No, only the first test would gain the +10 bonus. Only an attack immediately preceded by the Aim action can ever gain the benefit of the Aim action.
+
+_Source: DH2 Errata and FAQ v1.2, p. 13_
+
+<!-- /errata -->

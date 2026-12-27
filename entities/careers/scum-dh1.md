@@ -14,9 +14,14 @@ sources:
   - "dh1/dh1-core-rulebook p86"
   - "dh1/dh1-core-rulebook p87"
   - "dh1/dh1-core-rulebook p88"
+  - "dh1/dh1-darkheresy-errata-v3-0 p2"
+  - "dh1/dh1-darkheresy-errata-v3-0 p4"
+  - "dh1/dh1-darkheresy-errata-v3-0 p6"
 ---
 
 # Scum (DH1)
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 ## Description
 
@@ -414,3 +419,45 @@ These name this career in their requirements; packages open to any career are in
 - [The Beast Slaver](../background-packages/the-beast-slaver.md)
 - [The Brotherhood of Thollos](../background-packages/the-brotherhood-of-thollos.md)
 - [Underhive Merchant](../background-packages/underhive-merchant.md)
+
+<!-- errata -->
+
+## Errata and FAQ
+
+Outlaw Advances on page 84 should not include the [Barter](../skills/barter-skill.md) skill.
+
+Renegade Advances on page 84 should include the Deadeye Shot talent at a cost of 100 xp.
+
+_Source: DH1 Errata v3.0, p. 2_
+
+SCUM (Page 27) Starting Skills: Speak Language (Low Gothic) (Int) Blather (Fel) Charm (Fel) or Dodge (Ag) Deceive (Fel) Awareness (Per) Common Lore (Imperium) (Int) Starting Talents: Ambidextrous or Unremarkable Melee Weapon Training (Primitive) Pistol Training (SP) Basic Weapon Training (SP)
+
+_Source: DH1 Errata v3.0, p. 4_
+
+SCUM ADVANCES Dreg Advances on page 83 should include the [Awareness](../skills/awareness-skill.md) skill at a cost of 100 xp, the [Blather](../skills/blather-skill.md) skill at a cost of 100 xp, the [Common Lore](../skills/common-lore-skill.md) (Imperium) skill at a cost of 100 xp, the [Deceive](../skills/deceive-skill.md) skill at a cost of 100 xp, the Basic Weapon Training (SP) talent at a cost of 100 xp, the Melee Weapon Training (Primitive) talent at a cost of 100 xp, and the Pistol Training (SP) talent at a cost of 100 xp.
+
+Outcast Advances on page 83 should include the [Ciphers](../skills/ciphers-skill.md) (Underworld) skill at a cost of 100 xp.
+
+Outlaw Advances on page 84 should not include the [Blather](../skills/blather-skill.md) skill.
+
+Outlaw Advances on page 84 should include the [Secret Tongue](../skills/secret-tongue-skill.md) (Acolyte) skill at a cost of 100 xp.
+
+Renegade Advances on page 84 should include the [Ciphers](../skills/ciphers-skill.md) (Underworld) +10 skill at a cost of 100 xp.
+
+Rogue Advances on page 84 should include the [Ciphers](../skills/ciphers-skill.md) (Underworld) +20 skill at a cost of 100 xp, and the [Secret Tongue](../skills/secret-tongue-skill.md) (Acolyte) +10 skill at a cost of 100 xp.
+
+Cutter Advances on page 85 should include the [Command](../skills/command-skill.md) skill at a cost of 100 xp, and the [Contortionist](../skills/contortionist-skill.md) skill at a cost of 100 xp.
+
+Stubjack Advances on page 85 should include the [Command](../skills/command-skill.md) +10 skill at a cost of 100 xp, the [Contortionist](../skills/contortionist-skill.md) +10 skill at a cost of 100 xp, and the [Interrogation](../skills/interrogation-skill.md) +10 skill at a cost of 100 xp.
+
+Gang Lord Advances on page 86 should not include the [Contortionist](../skills/contortionist-skill.md) skill.
+
+Gang Lord Advances on page 86 should include the [Command](../skills/command-skill.md) +20 skill at a cost of 100 xp, the [Contortionist](../skills/contortionist-skill.md) +20 skill at a cost of 100 xp, the [Interrogation](../skills/interrogation-skill.md) +20 skill at a cost of 100 xp, the Air of Authority talent at a cost of 100 xp, the Good Reputation (Underworld) talent at a cost of 100 xp, and the Peer (Inquisition) talent at a cost of 300 xp.
+
+Charlatan Advances on page 87 should not include the [Interrogation](../skills/interrogation-skill.md) +10 skill.
+
+Charlatan Advances on page 87 should include the Peer (Inquisition) talent at a cost of 200 xp.
+
+_Source: DH1 Errata v3.0, p. 6_
+
+<!-- /errata -->

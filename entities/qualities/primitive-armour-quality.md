@@ -9,9 +9,12 @@ tags: [quality, armour-quality, line-dh1, line-rt]
 sources:
   - "dh1/dh1-core-rulebook p145"
   - "rt/rt-corerulebook p139"
+  - "dh1/dh1-darkheresy-errata-v3-0 p9"
 ---
 
 # Primitive (Armour)
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 Quality of: armour.
 
@@ -35,3 +38,13 @@ _Source: DH1 Core Rulebook, p. 145_
 Armour with the Primitive quality only offers full protection against weapons also having the [Primitive](../qualities/primitive-quality.md) quality, otherwise it only provides half its normal AP value (rounding up). Primitive armour’s APs are halved before being reduced for the weapon’s penetration.
 
 _Source: RT Core Rulebook, p. 139_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+Primitive Armour on page 144 should include the addition: “Primitive Armour’s APs are halved before being reduced for the weapon’s Penetration. For example, a suit of Feudal Plate (Primitive, AP 5) hit with a Chainsword (Pen 2) would provide 1 point of armour: (5/2 [rounded up] ) –2.
+
+_Source: DH1 Errata v3.0, p. 9_
+
+<!-- /errata -->

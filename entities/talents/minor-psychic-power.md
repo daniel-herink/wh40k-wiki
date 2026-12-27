@@ -8,9 +8,12 @@ lines: [dh1]
 tags: [talent, talent-group, line-dh1]
 sources:
   - "dh1/dh1-core-rulebook p120"
+  - "dh1/dh1-darkheresy-errata-v3-0 p2"
 ---
 
 # Minor Psychic Power
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 ## Requirements by game line
 
@@ -27,3 +30,13 @@ sources:
 You have acquired an additional psychic ability. You gain one Minor Psychic Power.
 
 _Source: DH1 Core Rulebook, p. 120_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+The Psy Rating 2 talent on page 120 should grant a character a number of Minor Psychic Powers equal to one-half his Willpower Bonus (round up).
+
+_Source: DH1 Errata v3.0, p. 2_
+
+<!-- /errata -->

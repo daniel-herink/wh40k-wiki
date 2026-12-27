@@ -13,9 +13,12 @@ sources:
   - "bc/bc-core-rulebook p151"
   - "ow/ow-core-rulebook p173"
   - "dh2/dh2-core-rulebook p149"
+  - "dh1/dh1-darkheresy-errata-v3-0 p8"
 ---
 
 # Primitive
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 Quality of: weapons.
 
@@ -65,3 +68,13 @@ _Source: OW Core Rulebook, p. 173_
 Crude and basic in design, these kinds of weapons, while still deadly, are less effective against modern armour. When rolling for damage with these weapons, any die result greater than the number in parentheses (X) counts as that number instead. For example, a weapon with Primitive (7) would count all damage rolls of 8, 9 or 10 as 7. These weapons can still generate Righteous Fury (see page 227) as normal, on a damage roll of 10.
 
 _Source: DH2 Core Rulebook, p. 149_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+The Primitive quality on page 129 should include the addition: “Non-primitive armour gets its APs doubled before being reduced for penetration. For example, Guard Flak Armour (AP 4) hit with a Great Weapon (Primitive quality and Pen 2) would provide 6 points of armour: (4x2)-2.
+
+_Source: DH1 Errata v3.0, p. 8_
+
+<!-- /errata -->

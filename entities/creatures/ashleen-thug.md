@@ -8,9 +8,12 @@ lines: [dh1]
 tags: [creature, outlaws-and-renegades, line-dh1]
 sources:
   - "dh1/dh1-core-rulebook p390"
+  - "dh1/dh1-darkheresy-errata-v3-0 p3"
 ---
 
 # Ashleen Thug
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 **Group:** [Outlaws and renegades](../creature-categories/outlaws-and-renegades.md)
 
@@ -37,3 +40,13 @@ sources:
 | [stub revolver](../weapons/stub-revolver.md) | 30m | S/3/– | 1d10+3 I | — | 6 | Full | [Reliable](../qualities/reliable-quality.md) |
 
 _Source: DH1 Core Rulebook, p. 390_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+The Ashleen Thug on page 389 should have an Intelligence of 18.
+
+_Source: DH1 Errata v3.0, p. 3_
+
+<!-- /errata -->

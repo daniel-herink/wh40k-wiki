@@ -13,9 +13,12 @@ sources:
   - "bc/bc-core-rulebook p153"
   - "ow/ow-core-rulebook p174"
   - "dh2/dh2-core-rulebook p151"
+  - "dh2/dh2-dark-heresy-2nd-ed-faq-v12 p11"
 ---
 
 # Toxic
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 Quality of: weapons.
 
@@ -53,3 +56,15 @@ Same text in: OW Core Rulebook, p. 174.
 Filled with malignant chemicals and fast acting poisons, toxic weapons bring down enemies through virulence and sickness. At the end of his turn, if a character has suffered damage (after Armour and Toughness bonus) in the last round from a weapon with this quality, he must make a Toughness test with a penalty equal to 10 times the number in parentheses (X) or suffer 1d10 additional damage (of the same type as the first weapon with this quality to damage him that round). For example, a weapon with Toxic (4) imposes a –40 on the tests to resist its effects. Some weapons or creatures carry additional effects with their toxins or inflict more damage, as indicated in their individual descriptions.
 
 _Source: DH2 Core Rulebook, p. 151_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+**Question:** Is the additional damage from a weapon with the Toxic weapon quality (page 150) only inflicted once, or does it happen for multiple rounds? Also, is this additional damage reduced by the target’s Toughness bonus or armour?
+
+**Answer:** It is inflicted just the one time, unless the weapon has specific rules saying otherwise. It is reduced by the target’s Toughness bonus, but not by armour.
+
+_Source: DH2 Errata and FAQ v1.2, p. 11_
+
+<!-- /errata -->

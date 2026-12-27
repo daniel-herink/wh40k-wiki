@@ -9,9 +9,12 @@ tags: [psychic-power, biomancy, line-dh1, line-rt]
 sources:
   - "dh1/dh1-core-rulebook p171"
   - "rt/rt-converted-dark-heresy-psychic-powers p11"
+  - "dh1/dh1-darkheresy-errata-v3-0 p10"
 ---
 
 # Seal Wounds
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 Discipline: [Biomancy](../psychic-disciplines/biomancy.md)
 
@@ -42,3 +45,13 @@ _Source: DH1 Core Rulebook, p. 171_
 Restores 1d10 Wounds plus the user’s Psy Rating to a living target within Range (Critical Damage is removed first). The target also removes the Blood Loss condition if this Technique restores him to Lightly Wounded status or better. Overbleed 5: Increase the Range of this Technique by 10m, OR, remove an additional 1d10 + user’s Psy Rating Wounds, OR affect another legal target within Range.
 
 _Source: RT Converted Dark Heresy Psychic Powers (fan), p. 11_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+Seal Wounds on page 170 should have a threshold of 20.
+
+_Source: DH1 Errata v3.0, p. 10_
+
+<!-- /errata -->

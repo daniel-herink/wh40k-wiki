@@ -15,9 +15,12 @@ sources:
   - "dh2/dh2-core-rulebook p116"
   - "dh1/dh1-the-inquisitor-s-handbook p237"
   - "dh1/dh1-the-radical-s-handbook p146"
+  - "dh1/dh1-darkheresy-errata-v3-0 p7"
 ---
 
 # Security
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 ## At a glance
 
@@ -157,3 +160,13 @@ A character with the Security skill can fashion and set traps, given enough time
 | –30 | Opening a lock of clearly alien manufacture or one that is fiendishly complex. |
 
 _Source: DH2 Core Rulebook, p. 116_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+The description of the Security skill on page 106 should have the first sentence changed to: “You can use the Security skill to bypass locks and other security systems. Using this skill without proper tools is extremely difficult.” There should also be an additional sentence that reads: “Any attempt to bypass a lock or other security system without using a mutlikey or other set of appropriate tools suffers from a –20 penalty.”
+
+_Source: DH1 Errata v3.0, p. 7_
+
+<!-- /errata -->

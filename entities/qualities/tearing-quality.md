@@ -13,9 +13,12 @@ sources:
   - "bc/bc-core-rulebook p152"
   - "ow/ow-core-rulebook p174"
   - "dh2/dh2-core-rulebook p151"
+  - "dh1/dh1-darkheresy-errata-v3-0 p8"
 ---
 
 # Tearing
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 Quality of: weapons.
 
@@ -61,3 +64,15 @@ _Source: BC Core Rulebook, p. 152_
 These weapons call on spinning chainblades, serrated claws, burrowing projectiles, and other vicious means to rip apart targets. These weapons roll one extra die for damage, and the lowest result is discarded.
 
 _Source: DH2 Core Rulebook, p. 151_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+The entry for Tearing on page 129 should read: “Tearing weapons are vicious devices, often using multitudes of fast-moving jagged teeth or fragmented or explosive ammunition to rip into flesh and bone. These weapons roll one extra die for damage, and the lowest result is discarded.”
+
+On Table 5-7: Ranged Weapons on page 130, all Bolt Weapons should have the Tearing quality.
+
+_Source: DH1 Errata v3.0, p. 8_
+
+<!-- /errata -->

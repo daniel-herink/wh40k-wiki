@@ -9,10 +9,14 @@ tags: [armour, line-dw, line-bc]
 sources:
   - "dw/dw-corerulebook p166"
   - "bc/bc-core-rulebook p175"
+  - "dw/dw-living-errata-v1-1 p9"
+  - "bc/bc-errata-english-cs3-hq p5"
 aliases: ["Legion Terminator Armour"]
 ---
 
 # Astartes Terminator Armour
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 ## Stats by game line
 
@@ -64,3 +68,21 @@ Applies to: Legion weapons and armour (Black Crusade) used by anyone who is not 
 The weapons and armour of the Legion were fashioned for gods, not men, and anyone other than a Chaos Space Marine will have trouble using them. Legion Power Armour can only be used by Chaos Space Marines as other characters, even those of suitable stature, lack the implants and training to use it. Legion Weapons can be used by other characters but count as a Class larger than normal (Pistols count as Basic, Basic as Heavy, Heavy weapons remain Heavy). Legion melee weapons requiring one hand to use would require two hands for a non-Legion warrior to use, while two-handed weapons could not be used at all. In addition, non-Legion characters using Legion weapons incur a –20 to all attack rolls in addition to any penalties for being untrained. This penalty is negated only if a character has Unnatural Strength (+4) or higher.
 
 _Source: BC Core Rulebook, p. 167_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+**Question:** Can a Battle-Brother take Terminator Armour with Signature Wargear (Hero)?
+
+**Answer:** No. Terminator Armour’s total cost includes the integrated systems, totalling over one hundred Requisition, making it out of the range of Signature Wargear (Hero)’s seventy Requisition limit.
+
+_Source: DW Living Errata v1.1, p. 9_
+
+**Question:** Terminator Armour gives the wearer a –20 to Agility when worn. It is entirely possible that this might bring a character to 0 or less Agility. This, according to page 256, renders the character Paralysed and unable to act though. Is this correct?
+
+**Answer:** The dropping Agility to zero and being Paralysed is only from Characteristic Damage, not temporary penalties. Although it could drop one’s Speed to zero (although this should be partially offset by one being Hulking) it does not paralyse them. Remember, Tests can apply all sorts of penalties or benefits, and this is just one more penalty to apply to any Agility Test. If the Test was normally Easy (+30), you’d still be making it at a +10.
+
+_Source: BC Errata, p. 5_
+
+<!-- /errata -->

@@ -13,9 +13,12 @@ sources:
   - "bc/bc-core-rulebook p150"
   - "ow/ow-core-rulebook p170"
   - "dh2/dh2-core-rulebook p146"
+  - "dh1/dh1-darkheresy-errata-v3-0 p8"
 ---
 
 # Flame
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 Quality of: weapons.
 
@@ -67,3 +70,13 @@ _Source: OW Core Rulebook, p. 170_
 Using materials such as promethium and incendiary powders, this weapon ignites with primordial fire. Whenever a target is struck by an attack with this quality (even if he suffers no damage), he must make an Agility test or be set on fire (see page 243). If the target of the Flame attack is a vehicle, the pilot must make the appropriate [Operate](../skills/operate-skill.md) skill test with a bonus equal to the vehicle’s Armour value on the facing hit by the Flame attack. If the pilot fails, the vehicle immediately catches fire (see the On Fire! sidebar on page 263).
 
 _Source: DH2 Core Rulebook, p. 146_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+The description of the Flame quality on page 128 should include the addition: “Normally when a weapon is fired without the appropriate talent or a heavy weapon is fired without bracing, the wielder suffers a –20 or –30 BS penalty respectively. As Flame weapons do not use BS, instead of a –20/–30 to the attack roll, anyone in the area of effect of the flames gains a +20/+30 bonus to their Agility Test to avoid damage.”
+
+_Source: DH1 Errata v3.0, p. 8_
+
+<!-- /errata -->

@@ -13,9 +13,13 @@ sources:
   - "bc/bc-core-rulebook p128"
   - "ow/ow-core-rulebook p148"
   - "dh2/dh2-core-rulebook p130"
+  - "dh1/dh1-darkheresy-errata-v3-0 p8"
+  - "dh2/dh2-dark-heresy-2nd-ed-faq-v12 p10"
 ---
 
 # Luminen Shock
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 ## Requirements by game line
 
@@ -63,3 +67,29 @@ _Source: OW Core Rulebook, p. 148_
 The energies charged in the Acolyte’s Luminen Capacitors can be expelled by touching a foe. The character always counts as being equipped with a melee weapon that inflicts 1d10 plus his WPB in Energy damage, with Pen 0 and the [Shocking](../qualities/shocking-quality.md) quality. He always counts as having Weapon Training for it and after making this attack, he must pass a Toughness test or suffer 1 level of Fatigue.
 
 _Source: DH2 Core Rulebook, p. 130_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+Logis Implant on page 117, Luminen Blast on page 117-118, Luminen Charge on page 118, and Luminen Shock on page 118 all state that the character gains one level of Fatigue when the talent is used. What these talents should say is that the character must pass a Toughness test when the talent is used or gain a level of Fatigue.
+
+_Source: DH1 Errata v3.0, p. 8_
+
+Concerning the talents Luminen Blast and Luminen Shock (page 129):
+
+**Question:** Do these “weapons” used as part of these talents need to be drawn before firing them, and do they require an open hand in order to perform the attack?
+
+**Answer:** They do not need to be drawn but they do require an open hand (and so could not be used if both hands were holding other items).
+
+**Question:** Can these talents be combined with Two Weapon Wielder, or the Move and Shoot ability?
+
+**Answer:** No.
+
+**Question:** Can these talents Jam?
+
+**Answer:** Yes.
+
+_Source: DH2 Errata and FAQ v1.2, p. 10_
+
+<!-- /errata -->

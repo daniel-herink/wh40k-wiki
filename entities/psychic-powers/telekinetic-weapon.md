@@ -10,10 +10,14 @@ sources:
   - "rt/rt-corerulebook p172"
   - "rt/rt-converted-dark-heresy-psychic-powers p6"
   - "bc/bc-core-rulebook p227"
+  - "rt/rt-errata-v-1-4-hq p6"
+  - "rt/rt-errata-v-1-4-hq p12"
 aliases: ["Keenest Edge", "Wyrd-knife", "Ephemeral Razor"]
 ---
 
 # Telekinetic Weapon
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 Discipline: [Telekinesis](../psychic-disciplines/telekinesis.md)
 
@@ -54,3 +58,19 @@ While this power remains in effect, the psyker bears a sword of telekinetic forc
 Also known as: Keenest Edge, Wyrd-knife, Ephemeral Razor.
 
 _Source: BC Core Rulebook, p. 227_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+Telekinetic Weapon (page 171): This Technique deals an additional +3 Damage per point of effective Psy Rating, not +1.
+
+_Source: RT Living Errata v1.4, p. 6_
+
+**Question:** When using the Telekinetic Weapon Psychic Technique, does the pysker add his Strength Bonus to the Damage he deals?
+
+**Answer:** No.
+
+_Source: RT Living Errata v1.4, p. 12_
+
+<!-- /errata -->

@@ -12,9 +12,12 @@ sources:
   - "rt/rt-corerulebook p71"
   - "rt/rt-corerulebook p72"
   - "rt/rt-corerulebook p73"
+  - "rt/rt-errata-v-1-4-hq p3"
 ---
 
 # Void-master (RT)
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 ## Description
 
@@ -282,3 +285,19 @@ These name this career in their requirements; ranks open to any career are not l
 
 - [Flight Marshal](../alternate-ranks/flight-marshal-rt.md)
 - [Reliquarist](../alternate-ranks/reliquarist-rt.md)
+
+<!-- errata -->
+
+## Errata and FAQ
+
+Void Master Advances (page 69-71): Currently, the Voidmaster can take the True Grit Talent at Rank 2 and Rank 5. The Void-master should only be able to take True Grit at Rank 5 (for 200 xp).
+
+Void Master Advances (page 69-71): Currently, the Voidmaster can take the Paranoia Talent at Rank 2 and Rank 6. The Void-master should only be able to take Paranoia at Rank 2 (for 200 xp).
+
+Void Master Advances (page 69-71): The Void-master should be able to take the Two Weapon Wielder (Ballistic) Talent at Rank 6 for 500 xp.
+
+Void Master Advances (page 69-71): The Void-master should be able to take the Ambidextrous Talent at Rank 7 for 200 xp.
+
+_Source: RT Living Errata v1.4, p. 3_
+
+<!-- /errata -->

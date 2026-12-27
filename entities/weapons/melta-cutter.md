@@ -9,10 +9,13 @@ tags: [weapon, line-dh1, line-rt]
 sources:
   - "dh1/dh1-the-inquisitor-s-handbook p121"
   - "rt/rt-hostileacquisitions p50"
+  - "dh1/dh1-darkheresy-errata-v3-0 p15"
 class: ["Basic"]
 ---
 
 # Melta-Cutter
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 ## Stats by game line
 
@@ -42,3 +45,13 @@ _Source: RT Hostile Acquisitions, p. 52_
 ## Table notes
 
 - † The melta-cutter has an absolute maximum range of 10m and gains no bonus for firing at short range. (DH1 The Inquisitor's Handbook, p. 121)
+
+<!-- errata -->
+
+## Errata and FAQ
+
+The second paragraph of the description for the Melta Cutter on page 113 should have its last sentence changed to: “Melta cutters require a Strength Bonus of 4 or more to be used effectively as a weapon. Weaker characters suffer a –10 WS penalty for each point of Strength Bonus below 4.”
+
+_Source: DH1 Errata v3.0, p. 15_
+
+<!-- /errata -->

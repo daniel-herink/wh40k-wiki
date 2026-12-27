@@ -11,9 +11,12 @@ sources:
   - "bc/bc-core-rulebook p135"
   - "ow/ow-core-rulebook p154"
   - "dh2/dh2-core-rulebook p134"
+  - "dh2/dh2-dark-heresy-2nd-ed-faq-v12 p11"
 ---
 
 # Whirlwind of Death
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 ## Requirements by game line
 
@@ -47,3 +50,29 @@ _Source: OW Core Rulebook, p. 154_
 When facing massed opponents in close quarters, the Acolyte becomes a streak of blows, moving, hacking, gutting, and beheading his enemies with ceaseless fury. As a Half Action, the character may make one Standard Attack action (see page 224) with a melee weapon against a foe, plus one additional Standard Attack action with the same weapon targeting each other foe also engaged in melee combat with the character beyond the first (to a maximum number of attacks up to his Weapon Skill bonus).
 
 _Source: DH2 Core Rulebook, p. 134_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+Concerning the Whirlwind of Death talent (page 133):
+
+**Question:** Does using this talent count as the character performing a Standard Attack or should it be considered its own special type of attack action?
+
+**Answer:** It is a Standard Attack, once against the first target and then with additional Standard Attacks against other foes.
+
+**Question:** Can a character combine this talent with the Aim action (page 218)?
+
+**Answer:** Yes. The Aim bonus would only apply to the first Standard Attack however.
+
+**Question:** Can this talent be combined with Devastating Assault talent (page 125)?
+
+**Answer:** No. The latter is done in conjunction with the All Out Attack action.
+
+**Question:** Can this talent be combined with the Two-Weapon Wielder talent (page 132)?
+
+**Answer:** Yes. The attack made using the weapon in each hand can only be done with a Standard Attack however—the user cannot use Lightning Attacks or full auto bursts here.
+
+_Source: DH2 Errata and FAQ v1.2, p. 11_
+
+<!-- /errata -->

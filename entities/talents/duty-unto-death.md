@@ -10,9 +10,12 @@ sources:
   - "dh1/dh1-the-inquisitor-s-handbook p80"
   - "rt/rt-corerulebook p98"
   - "dw/dw-corerulebook p117"
+  - "dh1/dh1-darkheresy-errata-v3-0 p13"
 ---
 
 # Duty Unto Death
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 ## Requirements by game line
 
@@ -35,3 +38,13 @@ The Explorer’s will or faith can sustain him when his flesh is weak. He ignore
 _Source: RT Core Rulebook, p. 98_
 
 Same text in: DW Core Rulebook, p. 117.
+
+<!-- errata -->
+
+## Errata and FAQ
+
+The Duty Unto Death Talent on page 79 should list a prerequisite of Pure Faith. In addition, the second sentence of the talent’s description should read: “You may spend a Fate Point to ignore the effects of injury (including critical hits that do not kill outright), Fatigue and Stunning during an encounter.”
+
+_Source: DH1 Errata v3.0, p. 13_
+
+<!-- /errata -->

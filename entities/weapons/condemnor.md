@@ -8,10 +8,14 @@ lines: [dh2]
 tags: [weapon, line-dh2]
 sources:
   - "dh2/dh2-enemies-within p44"
+  - "dh2/dh2-dark-heresy-2nd-ed-faq-v12 p6"
+  - "dh2/dh2-dark-heresy-2nd-ed-faq-v12 p13"
 class: ["Basic"]
 ---
 
 # Condemnor
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 ## Stats by game line
 
@@ -28,3 +32,19 @@ _Source: DH2 Enemies Within, p. 43 (described under “Condemnor Combi-boltgun�
 ## Table notes
 
 - †The damage, penetration, and special qualities of these weapons are dependent upon the ammunition used. (DH2 Enemies Within, p. 44)
+
+<!-- errata -->
+
+## Errata and FAQ
+
+Table 2–1: Ranged Weapons (page 43): Replace the Availability for the Condemnor combi-weapon with Extremely Rare.
+
+_Source: DH2 Errata and FAQ v1.2, p. 6_
+
+**Question:** Does the entry for the Comdemnor Combi-Bolter in Table 2–1: Ranged Weapons (page 43) represent the crossbow or the bolter?
+
+**Answer:** The profile there represents the crossbow side of things (it’s a very good crossbow, hence the lack of Primitive (X)). The bolter uses the regular characteristics for a bolter weapon from the Dark Heresy Core Rulebook page 152.
+
+_Source: DH2 Errata and FAQ v1.2, p. 13_
+
+<!-- /errata -->

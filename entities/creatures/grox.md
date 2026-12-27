@@ -12,9 +12,12 @@ sources:
   - "ow/ow-hammer-of-the-emperor p140"
   - "dh2/dh2-core-rulebook p401"
   - "dh2/dh2-core-rulebook p402"
+  - "dh2/dh2-dark-heresy-2nd-ed-faq-v12 p4"
 ---
 
 # Grox
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 **Group:** [Beasts and monsters](../creature-categories/beasts-and-monsters.md)
 
@@ -139,3 +142,29 @@ _Source: DH2 Core Rulebook, p. 402_
 Grox are found across the Imperium, raised for food and leather. In addition to being quite palatable, they are able to derive nutrients from nearly anything, and can even live for weeks on nothing save rocks and soil. Consequently, grox are raised on many agri-worlds as a major food source, and are a prized part of many Desoleum meals. They would perhaps be the perfect Imperial beast, were it not for their overly aggressive nature. To overcome this problem, many in Askellon are lobotomised, or kept subdued with chems or shock-units wired directly to their primitive brains. On the agri-world of Hannover, breeding grox are easily identifiable by the control mechanisms bolted to their skulls. Despite these precautions, and their natural mental slowness, herding is still a dangerous occupation. An enraged grox is easily able to toss a man high into the air, or quickly trample him to death. When encountered outside of their enclosures or in the wild, they are best approached with extreme caution. Thanks to their preponderance, “grox” has become a byword for both stupidity and strength across the galaxy.
 
 _Source: DH2 Core Rulebook, p. 401–402_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+Grox (page 401): Replace the NPC profile with the following:
+
+| Wounds | WS | BS | S | T | Ag | Int | Per | WP | Fel | Ifl |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 36 | 34 | — | 46 (5) | 49 (7) | 37 | 04 | 40 | 21 | — | — |
+
+**Movement:** Half 8, Full 16, Charge 24, Run 48
+
+**Threat:** 20
+
+**Armour:** 7 on all locations
+
+| Weapon | Class | Rng | RoF | Dmg | Pen | Clip | Rld | Wt | Avl | Special |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Horns and Claws | Melee | — | — | 2d10+5 (I), SB | 0 | — | — | — | — | [Tearing](../qualities/tearing-quality.md) |
+
+Replace the Traits entry with the following: Bestial, Deadly Natural Weapons, Quadruped, Size (6), Unnatural Strength (1), Unnatural Toughness (3)
+
+_Source: DH2 Errata and FAQ v1.2, p. 4_
+
+<!-- /errata -->

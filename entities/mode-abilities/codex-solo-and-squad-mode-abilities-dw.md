@@ -12,9 +12,14 @@ sources:
   - "dw/dw-corerulebook p224"
   - "dw/dw-corerulebook p225"
   - "dw/dw-honourthechapter p103"
+  - "dw/dw-living-errata-v1-1 p4"
+  - "dw/dw-living-errata-v1-1 p5"
+  - "dw/dw-living-errata-v1-1 p9"
 ---
 
 # Codex Solo and Squad Mode Abilities (DW)
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 Open to every Space Marine who meets the requirements, whatever his Chapter.
 
@@ -200,3 +205,51 @@ Formation and spacing are an important part of a squad’s function on the battl
 **Improvement:** If the Battle-Brother is Rank 5 or more, in addition to being able to share Reactions within the group, all members gain an additional Reaction while this ability is in effect.
 
 _Source: DW Core Rulebook, p. 225_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+Changing Modes (page 214): Add the following sentence at the end of this section: “Entering Squad Mode is an action that effects the group, not just an individual. If a Battle-Brother successfully enters Squad Mode all other Kill-team members within Support Range may (if they choose) immediately enter Squad Mode without using Full Action or passing a Cohesion Challenge.” Add the following sentence to the end of the description: “If the Kill-team becomes separated during the Mission its members may form multiple Squads for the purpose of Squad Mode abilities so long as all the requirements of entering Squad Mode are met and the Support Ranges of the multiple squads do not overlap.”
+
+Maintaining Squad Mode (page 214): Add the following sentence after “Squad Mode can be maintained as long as the Battle-Brother’s Kill-team has at least 1 point of Cohesion”: “A squad may continue to be in Squad Mode and sustain abilities between combat encounters as long as its members remain in Support Range and the Kill-team has at least 1 point of Cohesion.”
+
+Burst of Speed (page 216): Burst of Speed ability is a Free Action that can be activated at the start of a turn.
+
+Emperor’s Grace (page 216): Emperor’s Grace ability can be activated as a Free Action or a Reaction.
+
+Extreme Endurance (page 216): Extreme Endurance can be activated as a Free Action or a Reaction.
+
+Feat of Strength (page 216): Feat of Strength is a Free Action that can be activated at the start of a turn.
+
+Gaining Squad Mode Abilities (page 219): The sentence “Depending on the squad leader’s Speciality and Chapter, he will have access to a different selection of abilities which his Kill-team may then use during the course of the Mission” should change to “Depending on the squad leader’s Speciality, he will have access to a different selection of Codex abilities which his Kill-team may then use during the course of the mission.”
+
+_Source: DW Living Errata v1.1, p. 4_
+
+Using Squad Mode Abilities (page 219): The first paragraph should change to “Squad Mode abilities function just like other Actions and can be activated by any Battle-Brother—not just the squad leader—in his turn or as specified by the ability’s description. There is no test to activate these abilities. However, the Battle-Brother must spend the required amount of Cohesion (as indicated by the ability) and be in Squad Mode. He only needs to spend this cost once, however, and once an ability has been activated, it remains so for the remainder of the Mission (for Sustained abilities, until the Kill-team no longer chooses to sustain it) or for the duration of a single combat, (if the ability is not Sustained) and may be used by either him or any other members of his Kill-team in Squad Mode.” Add the following at the end of the first paragraph of this section: “Some non-sustained Squad Mode abilities have a duration different than single combat and are indicated as such. These abilities can be activated multiple times in the same combat, provided the full Cohesion cost is paid for each activation.”
+
+Using Chapter Specific Abilities (page 219): Add the following sentence to this section: “Battle-Brothers may activate the Chapter abilities of their own Chapter even if the squad leader is not of the same Chapter, but these abilities will still only affect the Battle-Brother and any members of his Kill-Team that belong to the same Chapter.”
+
+Sustaining Squad Mode Abilities (page 220): The sentence “The Battle-Brother may choose to stop sustaining an ability (possibly to active a new Squad Mode ability) as a Free Action at the start of any of his Turns” should change to “The Battle-Brother may choose to stop sustaining an ability (possibly to activate a new Squad Mode ability or benefit from another active Squad Mode ability) as a Free Action at the start of any of his Turns, but does not need to pay the Cohesion cost of the sustained ability if he wants to reactivate it later on in the Mission.” The following sentence should be added to the end of the description: “A Battle-Brother may only sustain or benefit from one Squad Mode ability at a time.”
+
+Bolter Assault (page 221): This ability only lasts for the duration of the Battle-Brother’s turn instead of the full combat.
+
+Furious Charge (page 221): This ability only lasts for the duration of the Battle-Brother’s turn instead of the full combat.
+
+Regroup (page 223): This ability only lasts for the duration of the Battle-Brother’s turn instead of the full combat.
+
+Feel No Pain (page 224): This ability only lasts for the duration of the Battle-Brother’s turn instead of the full combat.
+
+_Source: DW Living Errata v1.1, p. 5_
+
+**Question:** If a player fails the Cohesion Challenge required to activate the Squad Mode, can the next player make the Cohesion Challenge or spend the Full Action to activate Squad Mode, or is the whole squad stuck in Solo Mode for a full round?
+
+**Answer:** Yes, another player can make the Cohesion Challenge or spend the Full Action to activate Squad Mode, there is no limit on the number of times the Kill-team can attempt to form a Squad, although each character can only make one attempt per round.
+
+**Question:** If a Solo Mode or Squad Mode Ability allows a character to take a half-action or full action out of turn or as a free action, can the character still take his normal actions in turn?
+
+**Answer:** Yes. For example, a Battle-Brother uses Bolter Assault to charge and shoot as a free action, he can then spend his regular full action to charge and attack with a melee weapon, or do any other full action or two half-actions.
+
+_Source: DW Living Errata v1.1, p. 9_
+
+<!-- /errata -->

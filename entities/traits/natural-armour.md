@@ -13,9 +13,12 @@ sources:
   - "bc/bc-core-rulebook p143"
   - "ow/ow-core-rulebook p157"
   - "dh2/dh2-core-rulebook p138"
+  - "bc/bc-errata-english-cs3-hq p3"
 ---
 
 # Natural Armour
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 ## Sources
 
@@ -49,3 +52,13 @@ This creature has a naturally tough hide or an exoskeleton, affording it some pr
 _Source: OW Core Rulebook, p. 157_
 
 Same text in: DH2 Core Rulebook, p. 138.
+
+<!-- errata -->
+
+## Errata and FAQ
+
+Natural Armour (page 142): Remove the sentence “This trait does not stack with armour.”
+
+_Source: BC Errata, p. 3_
+
+<!-- /errata -->

@@ -12,10 +12,13 @@ sources:
   - "rt/rt-twilight-crusade p114"
   - "dw/dw-corerulebook p367"
   - "dh2/dh2-enemies-without p51"
+  - "dw/dw-living-errata-v1-1 p12"
 class: ["Pistol"]
 ---
 
 # Pulse Pistol
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 ## Stats by game line
 
@@ -42,3 +45,17 @@ _Source: DH2 Enemies Without, p. 51_
 **Pulse Weapons** (RT Twilight Crusade, p. 114): Another marvel of Tau technology and the standard arms of the Tau military. Pulse weapons operate by launching an unstable particle, via an induction field, at the target. As the particle leaves the barrel of the weapon it breaks down, generating a plasma pulse of significant size. The
 
 **Pulse Weapons** (DW Core Rulebook, p. 367): These weapons are commonly referred to as Pulse Weapons, as they fire micro-pulses of accelerated plasma at high power and great distance. The specialized Pulse Carbine variant sacrifices range for portability and contains a built-in underslung photon grenade launcher (treat this as an auxiliary grenade launcher with a clip of 1).
+
+<!-- errata -->
+
+## Errata and FAQ
+
+**Optional profile with fewer dice** (the GM decides whether to use this set):
+
+| Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special |
+|---|---|---|---|---|---|---|---|---|
+| Pulse Pistol | Pistol | 30m | S/2/– | 1d10+12 E | 4 | 16 | Half | — |
+
+_Source: DW Living Errata v1.1, p. 12_
+
+<!-- /errata -->

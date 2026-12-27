@@ -8,10 +8,13 @@ lines: [dw]
 tags: [weapon, line-dw]
 sources:
   - "dw/dw-ritesofbattle p142"
+  - "dw/dw-living-errata-v1-1 p13"
 class: ["Heavy"]
 ---
 
 # Deathwatch Graviton Cannon
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 ## Stats by game line
 
@@ -28,3 +31,17 @@ _Source: DW Rites of Battle, p. 138_
 ## Category notes
 
 **Exotic Weapons** (DW Rites of Battle, p. 138): The Deathwatch’s armoury contains numerous exotic weapons, some of which were constructed by the Imperium and many other manufactured by alien races via bizarre means. Rarely, a Deathwatch Space Marine will choose to bear one of these strange (but highly effective) weapons during a mission to ensure victory.
+
+<!-- errata -->
+
+## Errata and FAQ
+
+**Optional profile with fewer dice** (the GM decides whether to use this set):
+
+| Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| Deathwatch Graviton Cannon | Heavy | 45m | S/–/– | Special | – | 5 | 3 Full | [Blast](../qualities/blast-quality.md) (5) | 65 | 45 | Distinguished |
+
+_Source: DW Living Errata v1.1, p. 13_
+
+<!-- /errata -->

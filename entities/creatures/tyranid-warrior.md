@@ -15,9 +15,12 @@ sources:
   - "bc/bc-binding-contacts p18"
   - "bc/bc-binding-contacts p19"
   - "ow/ow-salvaging-solace p17"
+  - "dw/dw-living-errata-v1-1 p7"
 ---
 
 # Tyranid Warrior
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 **Group:** [Tyranids](../creature-categories/tyranids.md)
 
@@ -213,3 +216,13 @@ Tyranid Warriors are not the largest of Tyranid fighting organisms, but to an Im
 When using Tyranid Warriors in this and other Only War adventures, GMs should be aware that few personal weapons Guardsmen carry can hope to fell such creatures. Imperial Guard troopers faced with such a horror would do well to think laterally about how to defeat it, using their wits, their coordination as a unit, and the environment to topple a goliath that brute force alone might find insurmountable.
 
 _Source: OW Salvaging Solace, p. 17_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+Tyranid Warrior (page 370-371): Change Devourer weapon entry to (30m; –/–/6; 1d10+6 R; Pen 0; Clip –; Reload –; Living Ammunition, Storm, Tearing).
+
+_Source: DW Living Errata v1.1, p. 7_
+
+<!-- /errata -->

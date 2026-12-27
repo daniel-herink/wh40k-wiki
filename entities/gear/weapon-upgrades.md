@@ -3,7 +3,7 @@ title: "Weapon Upgrades"
 slug: gear/weapon-upgrades
 type: gear-category
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [gear, weapon-upgrades] 
 sources:
@@ -23,9 +23,22 @@ sources:
   - "rt/rt-faithandcoin"
   - "rt/rt-hostileacquisitions"
   - "rt/rt-intothestorm"
+  - "dh1/dh1-darkheresy-errata-v3-0 p8"
+  - "dh1/dh1-darkheresy-errata-v3-0 p9"
+  - "dh1/dh1-darkheresy-errata-v3-0 p14"
+  - "dh1/dh1-darkheresy-errata-v3-0 p15"
+  - "rt/rt-errata-v-1-4-hq p4"
+  - "dw/dw-living-errata-v1-1 p9"
+  - "bc/bc-errata-english-cs3-hq p3"
+  - "ow/ow-only-war-living-errata-v1-0-hqfin p3"
+  - "ow/ow-only-war-living-errata-v1-0-hqfin p5"
+  - "dh2/dh2-dark-heresy-2nd-ed-faq-v12 p3"
+  - "dh2/dh2-dark-heresy-2nd-ed-faq-v12 p11"
 ---
 
 # Weapon Upgrades
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 | Item | Lines |
 |---|---|
@@ -192,6 +205,18 @@ A small, single-shot version of the regular grenade launcher is fitted onto anot
 
 _Source: DH2 Core Rulebook, p. 163_
 
+<!-- errata -->
+
+### Errata and FAQ
+
+**Question:** Could an Auxiliary Grenade Launcher (page 162), Exterminator (page 163), or Melee Attachment (page 163) weapon modifications be used without being attached to a weapon, or removed from a weapon and used separately?
+
+**Answer:** Yes, though depending on the item the GM should impose various penalties on its use. Firing a hand-held exterminator cartridge should be a precarious and painful affair, for example, as it is not designed to shield from the extreme heat of the flames or be easily aimed at a target
+
+_Source: DH2 Errata and FAQ v1.2, p. 11_
+
+<!-- /errata -->
+
 ## Auxiliary Shotgun
 
 | Source | Page | Authority | Wt | Availability |
@@ -322,6 +347,16 @@ _Source: OW Core Rulebook, p. 189_
 This upgrade is ideal in stealth missions, when concealing a weapon is more important than its lethality. This halves the weight of the weapon, but also halves its clip size and range as well as reducing the inflicted damage by 1. Anyone attempting to find a concealed weapon with the Compact upgrade suffers a –20 penalty to any related Skill test (e.g., Awareness, Scrutiny). If this upgrade is forcibly removed the weapon remains smaller, but its range and clip size are reduced by half again, and its damage is reduced by 2. Upgrades: Any Pistol or any Las, Solid Projectile, Flame, Bolt, or Plasma weapon of the Basic class.
 
 _Source: DH2 Core Rulebook, p. 163_
+
+<!-- errata -->
+
+### Errata and FAQ
+
+The Compact upgrade on page 141 should include the addition: “Anyone attempting to find a concealed weapon with the Compact upgrade suffers a –20 penalty to any related Skill Test (e.g. Awareness, Search).”
+
+_Source: DH1 Errata v3.0, p. 8_
+
+<!-- /errata -->
 
 ## Consecrated Filter Canister
 
@@ -515,6 +550,20 @@ Many of the more zealous religious warriors of the Imperium use an exterminator 
 
 _Source: DH2 Core Rulebook, p. 164_
 
+<!-- errata -->
+
+### Errata and FAQ
+
+The Exterminator upgrade on page 141 should include the addition: “You may attach an Exterminator to any weapon that rolls a d10 or more for damage. You cannot attach an Exterminator to a weapon with the [Flexible](../qualities/flexible-quality.md) quality, or to pistols. A Balanced weapon that has an Exterminator attached is no longer considered Balanced.”
+
+_Source: DH1 Errata v3.0, p. 8_
+
+Exterminator (page 163): Replace the second sentence with the following: “This device contains a small one-shot fuel canister that shoots out a sheet of fire.”
+
+_Source: DH2 Errata and FAQ v1.2, p. 3_
+
+<!-- /errata -->
+
 ## Exterminator Cartridge
 
 | Source | Page | Authority | Wt | Availability |
@@ -541,6 +590,16 @@ Also known as a pistol grip, this allows the weapon to be wielded in one hand wi
 _Source: DH1 Core Rulebook, p. 142_
 
 Same text in: OW Core Rulebook p. 189.
+
+<!-- errata -->
+
+### Errata and FAQ
+
+The Extra Grip upgrade on page 141 should include the addition: “You may choose to hold the weapon with two hands, in which case it will have normal range.”
+
+_Source: DH1 Errata v3.0, p. 8_
+
+<!-- /errata -->
 
 ## Feral Manufacture
 
@@ -601,6 +660,18 @@ _Source: BC Core Rulebook, p. 170_
 An ideal upgrade for those using weapons that can take multiple types of ammunition, this device allows the user to swap types without needing to reload the weapon. The weapon can now have up to three different types of ammunition loaded (the total amount of shells not exceeding its clip size); at the start of his turn, the wielder can use the fire selector to select which type of ammunition he fires for his shooting that round. Upgrades: Any Bolt, Launcher, and Solid Projectile weapon of the Pistol or Basic class.
 
 _Source: DH2 Core Rulebook, p. 164_
+
+<!-- errata -->
+
+### Errata and FAQ
+
+Question: Does a Fire Selector hold 3 standard size clips for the weapon it is used with? And, if so, can it be used with a Storm Bolter? Do the Storm Bolter clips cost the same amount of Requisition in that case?
+
+Answer: The Fire Selector holds 3 standard size clips for the weapon it is used with, including a Storm Bolter. The Storm Bolter clips cost the same amount of requisition as standard bolter clips.
+
+_Source: DW Living Errata v1.1, p. 9_
+
+<!-- /errata -->
 
 ## Fluid Action
 
@@ -706,6 +777,16 @@ _Source: OW Hammer of the Emperor, p. 122_
 ### Description
 
 _No description in source._
+
+<!-- errata -->
+
+### Errata and FAQ
+
+The table on page 179 should have the following changes: The name of the table should be Table 6-3: War Zone Weapon Upgrades, and the Hellgun Capacitor should be added with a cost of 50/full clip and an availability of Rare.
+
+_Source: DH1 Errata v3.0, p. 14_
+
+<!-- /errata -->
 
 ## Home Materials
 
@@ -920,6 +1001,22 @@ Mono weapons have extraordinarily sharp edges, making each blade an even greater
 
 _Source: DH2 Core Rulebook, p. 164_
 
+<!-- errata -->
+
+### Errata and FAQ
+
+The Mono upgrade on page 142 should read “Upgrades: Any primitive close combat weapon.”
+
+_Source: DH1 Errata v3.0, p. 8_
+
+The Mono upgrade on page 142 should include the addition “The Mono upgrade can be applied to a power weapon, but it has no effect when the power field is active. If the power field is ever lost or deactivated, the Mono upgrade’s bonuses will then apply.”
+
+There should be an additional special note that reads: “The Mono upgrade may be applied to any melee weapon, but when applied to close-combat weapons that do not use an edge (e.g., hammers, mauls, etc.) it is defined differently. GMs are encouraged to come up with interesting definitions for nonedged weapons. For example, a hammer with the Mono upgrade is defined as having a pneumo-shock enhancement. The in-game effects remain the same.”
+
+_Source: DH1 Errata v3.0, p. 8–9_
+
+<!-- /errata -->
+
 ## Mono-sight
 
 | Source | Page | Authority | Wt | Availability |
@@ -1008,6 +1105,16 @@ This is an enhanced power pack for a las weapon increasing the strength of its f
 _Source: DH1 Core Rulebook, p. 143_
 
 Same text in: RT Core Rulebook p. 135; OW Core Rulebook p. 190.
+
+<!-- errata -->
+
+### Errata and FAQ
+
+The Overcharge Pack on page 142 should be listed as Ammo, not a Weapon Upgrade.
+
+_Source: DH1 Errata v3.0, p. 9_
+
+<!-- /errata -->
 
 ## Overloaded Frame
 
@@ -1197,6 +1304,16 @@ Though the use of cunning compensators and countervelocity breaks, the weapon is
 
 _Source: BC Core Rulebook, p. 171_
 
+<!-- errata -->
+
+### Errata and FAQ
+
+Recoil Baffling (page 170): Replace the sentence “The wielder suffers no penalty to hit when moving and firing the weapon on full auto” with “The weapon only Jams on a roll of 96-00, rather than the normal 94-00 for firing a Full Auto Burst (see page 236).”
+
+_Source: BC Errata, p. 3_
+
+<!-- /errata -->
+
 ## Red Dot Laser Sight
 
 | Source | Page | Authority | Can Upgrade | Wt | Cost | Availability | Req | Renown |
@@ -1355,6 +1472,16 @@ These upgrades use sonic bafflers, blessed coolant oils, and other methods to mu
 
 _Source: DH2 Core Rulebook, p. 165_
 
+<!-- errata -->
+
+### Errata and FAQ
+
+Silencer (134): Under Upgrades, it lists “hunting rifle.” Replace this option with “long–las, needle rifle, and needle pistol.”
+
+_Source: RT Living Errata v1.4, p. 4_
+
+<!-- /errata -->
+
 ## Single Shot
 
 | Source | Page | Authority | Can Upgrade |
@@ -1506,6 +1633,22 @@ Heavy and precious, targeters are highly valuable devices that use a combination
 
 _Source: DH2 Core Rulebook, p. 166_
 
+<!-- errata -->
+
+### Errata and FAQ
+
+The description of the Targeter on page 179 should have the last two lines removed and replaced with “A targeter grants a +10 bonus on all Ballistic Skill Tests made with the weapon.”
+
+_Source: DH1 Errata v3.0, p. 15_
+
+**Question:** Does a targeter (see page 189 of the Only War Core Rulebook) reduce each penalty or the final sum penalty by 10?
+
+**Answer:** It applies only to the final sum penalty (if the final modifier is a penalty). Thus, if a character makes a Standard Attack Action (granting him a +10 bonus) after taking an Aim Action (another +10 bonus), but is firing at a Prone foe (a –10 penalty) hiding in a fog bank (another –20 penalty), his final penalty would be –10, which he reduces to +0 because of his targeter. If, however, he had made a Full Aim Action on the previous Turn, he would receive an additional +10 bonus before applying the targeter’s effects. This would raise the final modifier to +0, and so the targeter would have no penalty to reduce.
+
+_Source: OW Living Errata v1.0, p. 5_
+
+<!-- /errata -->
+
 ## Telescopic Sight
 
 | Source | Page | Authority | Can Upgrade | Wt | Cost | Availability | Req | Renown |
@@ -1597,6 +1740,16 @@ _Source: DH1 The Inquisitor's Handbook, p. 180_
 These attachments are for heavier weapons or those using integral ammunition canisters rather than a backpackmounted source (such as plasma guns or meltaguns). Resting the weapon on the ground increases accuracy but sacrifices mobility, thus making them more common in static defence lines. Bipods and tripods allow a weapon to be braced anywhere there is a reasonably flat surface. A weapon braced on a bipod has a 90-degree fire arc, while one on a tripod has a 180-degree arc. Upgrades: Any Basic or Heavy weapon.
 
 _Source: OW Core Rulebook, p. 191_
+
+<!-- errata -->
+
+### Errata and FAQ
+
+The description of Tripods and Bipods on page 179 should include the addition: “Bracing with a tripod requires a Full Action. Bracing with a bipod requires a Half Action. ”
+
+_Source: DH1 Errata v3.0, p. 15_
+
+<!-- /errata -->
 
 ## Tripod/Bipod
 
@@ -1698,3 +1851,19 @@ _Source: DH2 Enemies Beyond, p. 46_
 As many Imperial Guardsmen are quick to attest, one of the greatest difficulties of using las-weapons is their visibility. Where projectile weapons can have their report dampened with relative ease, the distinctive luminescence and familiar crack of a lasgun are not so easily concealed. The mercenary Whisper-bolt weapons require a replacement for the emitters in the barrel, discharging las-blasts that are all but invisible and which create a far less noticeable sound. Perception-based Tests to notice shots made from a las weapon with this upgrade suffer an additional –20 penalty, and can only be attempted at half the normal distance. However, the necessary changes mean that the discharges are less intense and less deadly, reducing the weapon’s damage by 1. Upgrades: Any Pistol- or Basic-class Las weapon.
 
 _Source: RT Hostile Acquisitions, p. 61_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+Weapon Customisation (page 190): The second sentence of the fourth paragraph in this section reads: “All customisations require a Routine (+20) [Trade](../skills/trade-skill.md) (Armourer) Test.” This sentence should instead read “All customisations require a Routine (+20 Trade (Armourer) Test that takes fifteen minutes (or longer, at the Game Master’s discretion) to complete.”
+
+_Source: OW Living Errata v1.0, p. 3_
+
+**Question:** If a character acquires a weapon with modifications already installed (page 162), how is the Availability for the combined item determined?
+
+**Answer:** The weapon is acquired as normal, then each individual modification would require a separate Requisition test. As always, these should be adjusted based on the location and nature from where the attempt is being made. Alternatively, the GM could determine that the modified weapon could be acquired in a single test. Here, it would have a new Availability equal to at least the hardest Availability level of the modifications and weapon, though the GM should make a final determination on it (especially if the Acolyte then tries to trade it in). Depending on the number and complexity of modifications, it is possible the modified weapon’s Availability is now Unique, for example.
+
+_Source: DH2 Errata and FAQ v1.2, p. 11_
+
+<!-- /errata -->

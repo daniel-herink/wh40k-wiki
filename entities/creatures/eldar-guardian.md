@@ -9,9 +9,12 @@ tags: [creature, eldar, line-dh2]
 sources:
   - "dh2/dh2-core-rulebook p412"
   - "dh2/dh2-core-rulebook p413"
+  - "dh2/dh2-dark-heresy-2nd-ed-faq-v12 p4"
 ---
 
 # Eldar Guardian
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 **Group:** [Eldar](../creature-categories/eldar.md)
 
@@ -58,3 +61,17 @@ They are commonly armed with shuriken catapults— sophisticated weapons that fi
 Even compared to other craftworlds, Miandrothe has a small population, and its citizen-warriors are enlisted only in the direst of circumstances. For its Guardians to travel from their home surely indicates a truly grave prediction by Miandrothe’s Seers.
 
 _Source: DH2 Core Rulebook, p. 412–413_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+Eldar Guardian, Dusk Viper Corsair (page 412): Replace the shuriken catapult weapon profile with the following:
+
+| Weapon | Class | Rng | RoF | Dmg | Pen | Clip | Rld | Wt | Avl | Special |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Shuriken Catapult | Basic | 80m | S/3/10 | 1d10+4 (R) | 3 | 120 | 1 Full | 2.5 Kg | ER | [Razor Sharp](../qualities/razor-sharp-quality.md), [Reliable](../qualities/reliable-quality.md) |
+
+_Source: DH2 Errata and FAQ v1.2, p. 4_
+
+<!-- /errata -->

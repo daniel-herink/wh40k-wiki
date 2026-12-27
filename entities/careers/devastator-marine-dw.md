@@ -10,9 +10,12 @@ sources:
   - "dw/dw-corerulebook p77"
   - "dw/dw-corerulebook p78"
   - "dw/dw-corerulebook p79"
+  - "dw/dw-living-errata-v1-1 p2"
 ---
 
 # Devastator Marine (DW)
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 ## Description
 
@@ -145,3 +148,15 @@ Rank 8, 45,000–49,999 xp.
 | [Swift Attack](../talents/swift-attack.md) | 700 | Talent | WS 35 |
 
 _Source: DW Core Rulebook, p. 78–79_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+Unrelenting Devastation (page 77): The Unrelenting Devastation section should be replaced with the following text: “When the Devastator Marine successfully attacks and damages a Horde with a Heavy weapon, he deals an additional 1d5 damage to the Horde’s Magnitude. This additional damage stacks with any other additional damage dealt to the Horde, such as damage from a Blast weapon or a Flame weapon. This additional damage applies per attack, not per hit (so unless there are exceptional circumstances afoot, it will only apply once per Turn). If the attack deals damage to multiple Hordes, the Marine chooses which Horde takes the extra damage.”
+
+Deathwatch Devastator Marine Advances (page 77-78): The cost of Rapid Reload Talent at Rank 4 should be 200 xp. The cost of Rapid Reaction Talent at Rank 6 should be 200 xp.
+
+_Source: DW Living Errata v1.1, p. 2_
+
+<!-- /errata -->

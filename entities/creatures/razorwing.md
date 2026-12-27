@@ -11,9 +11,12 @@ sources:
   - "rt/rt-thekoronusbestiary p22"
   - "rt/rt-the-soul-reaver p135"
   - "rt/rt-the-soul-reaver p136"
+  - "rt/rt-errata-v-1-4-hq p11"
 ---
 
 # Razorwing
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 **Group:** [Beasts and monsters](../creature-categories/beasts-and-monsters.md)
 
@@ -115,3 +118,13 @@ _Source: RT The Soul Reaver, p. 135_
 Compared with Khymerae and Clawed Fiends, Razorwing flocks seem positively mundane. The large avians do not at first appear to be a threat to a seasoned traveller—and it is this fact that makes them so very deadly. Razorwings are blisteringly fast and agile, capable of outmanoeuvring a flying Hellion ganger on his skyboard, and their hardened talons, beaks, and razor-tipped feathers can strip a body of armour and flesh in an instant. It is not unknown for flocks of Razorwings to reduce their prey to a mess of bones and blood in a single pass before carrying off the skeleton of their victim to devour elsewhere. Anyalra always takes a particular interest when her Beastmasters unleash these graceful, feathered killers in the arena. More information on Razorwings in the Koronus Expanse is available in THE KORONUS BESTIARY.
 
 _Source: RT The Soul Reaver, p. 135–136_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+Razorwing (page 21): The Razorwing’s melee attack for its Wings should be listed as: “(1d10+2; Pen 3; Razor Sharp).”
+
+_Source: RT Living Errata v1.4, p. 11_
+
+<!-- /errata -->

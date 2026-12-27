@@ -8,9 +8,12 @@ lines: [dh2]
 tags: [npc, heretics-and-cultists, line-dh2]
 sources:
   - "dh2/dh2-gamemaster-s-kit-book p23"
+  - "dh2/dh2-dark-heresy-2nd-ed-faq-v12 p5"
 ---
 
 # Ferrue Fayne, the Pestifex
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 **Group:** [Heretics and cultists](../creature-categories/heretics-and-cultists.md)
 
@@ -55,3 +58,13 @@ _Source: DH2 Gamemaster's Kit, p. 23_
 Obsessed with power, the middle of the Fayne brothers has latched onto using mysterious xenos artefacts to bolster his own splinter cult, the Blessed Flesh. With his younger brother dead and his elder brother Tormus seemingly ignoring him, Ferrue is ready to launch a major ritual that could bring the hive to its knees.
 
 _Source: DH2 Gamemaster's Kit, p. 23_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+NPC Ferrue Fayne (page 23): Replace the Talents entry with “Bastion of Iron Will, Deceptive, Resistance (Disease, Psychic Powers), Strong Minded”
+
+_Source: DH2 Errata and FAQ v1.2, p. 5_
+
+<!-- /errata -->

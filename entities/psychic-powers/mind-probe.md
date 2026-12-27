@@ -10,10 +10,13 @@ sources:
   - "rt/rt-corerulebook p165"
   - "dw/dw-corerulebook p192"
   - "bc/bc-core-rulebook p225"
+  - "rt/rt-errata-v-1-4-hq p5"
 aliases: ["Thoughtworm", "Deep Interrogation", "Thief of Memory"]
 ---
 
 # Mind Probe
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 Discipline: [Telepathy](../psychic-disciplines/telepathy.md)
 
@@ -84,3 +87,13 @@ The psyker reaches into the mind of a single creature, unravelling the layers an
 Also known as: Thoughtworm, Deep Interrogation, Thief of Memory.
 
 _Source: BC Core Rulebook, p. 225_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+Mind Probe (page 164): This sentence should be added to the entry: “Although a successful Mind Probe takes five Rounds to complete, it only requires a single Focus Power Test. Failing the Focus Power Test (or losing, as it is an Opposed Test) only takes one Round for the psyker manifesting the power.”
+
+_Source: RT Living Errata v1.4, p. 5_
+
+<!-- /errata -->

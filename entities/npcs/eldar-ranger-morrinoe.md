@@ -8,9 +8,12 @@ lines: [dh2]
 tags: [npc, eldar, line-dh2]
 sources:
   - "dh2/dh2-forgotten-gods p106"
+  - "dh2/dh2-dark-heresy-2nd-ed-faq-v12 p5"
 ---
 
 # Eldar Ranger Morrinoe
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 **Group:** [Eldar](../creature-categories/eldar.md)
 
@@ -60,3 +63,17 @@ Speculation runs rampant through the crew as to her true purpose. Is she trackin
 Whatever the enigmatic Eldar Ranger’s purpose on the ship or her predisposition towards its passengers and crew might be, one thing is for sure: Morrinoe needs the ship for something. Should anything or anyone threaten the vessel, she does her utmost to defend it.
 
 _Source: DH2 Forgotten Gods, p. 106_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+NPC Morrinoe, Eldar Ranger (page 105): Replace the shuriken pistol profile with the following:
+
+| Weapon | Class | Rng | RoF | Dmg | Pen | Clip | Rld | Wt | Avl | Special |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Shuriken Pistol | Pistol | 30m | S/3/– | 1d10+4 (R) | 3 | 60 | 1 Full | 2.5 Kg | VR | [Razor Sharp](../qualities/razor-sharp-quality.md), [Reliable](../qualities/reliable-quality.md) |
+
+_Source: DH2 Errata and FAQ v1.2, p. 5_
+
+<!-- /errata -->

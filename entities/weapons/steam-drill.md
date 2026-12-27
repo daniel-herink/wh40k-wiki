@@ -8,10 +8,13 @@ lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
   - "dh1/dh1-the-inquisitor-s-handbook p100"
+  - "dh1/dh1-darkheresy-errata-v3-0 p15"
 class: ["Melee"]
 ---
 
 # Steam Drill
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 ## Stats by game line
 
@@ -30,3 +33,13 @@ _Source: DH1 The Inquisitor's Handbook, p. 99_
 ## Table notes
 
 - † This weapon requires two hands to use. (DH1 The Inquisitor's Handbook, p. 100)
+
+<!-- errata -->
+
+## Errata and FAQ
+
+The second paragraph of the description for the Steam Drill on page 98 should be changed to: “Steam drills require a Strength Bonus of 4 or more to be used effectively as a weapon. Weaker characters suffer a –10 WS penalty for each point of Strength Bonus below 4. Such is the bulk of a Steam Drill that it imposes a –10 to Agility while carried.”
+
+_Source: DH1 Errata v3.0, p. 15_
+
+<!-- /errata -->

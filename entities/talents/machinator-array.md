@@ -11,9 +11,13 @@ sources:
   - "dh1/dh1-ascension p122"
   - "rt/rt-corerulebook p103"
   - "dw/dw-corerulebook p123"
+  - "dh1/dh1-darkheresy-errata-v3-0 p13"
+  - "dw/dw-living-errata-v1-1 p3"
 ---
 
 # Machinator Array
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 ## Requirements by game line
 
@@ -43,3 +47,17 @@ Same text in: RT Core Rulebook, p. 103.
 The character has returned to the crèches of the Mechanicus so the Priesthood of Mars may bring him closer to the most holy of forms by adding an extensive machinator array to the character’s existing augmetics. The character’s Strength and Toughness Characteristics are increased by +10. Reduce the character’s Agility and Fellowship by –5. The character’s mass increases to three times that of a normal person, and the character may no longer stay afloat or swim in water or similar liquids. The character may mount a single pistol or close combat weapon on any Servo-Arm or Servo-Harness he possesses. The character must still have the proper Talent to use the mounted weapon.
 
 _Source: DW Core Rulebook, p. 123_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+The Machinator Array (Talent) description on page 70 should say the following in its last sentence: “Thanks to your additional augmetics any Ballistic Mechadendrite you possess may mount a single pistol weapon or one-handed melee weapon rather than the usual compact laser design (you must have the appropriate Talent to use it).”
+
+_Source: DH1 Errata v3.0, p. 13_
+
+Machinator Array (page 122): The following sentence should be added to the description of Machinator Array: “Machinator Array counts as a cybernetic, meaning all stat bonuses from this talent are applied after the calculation of Unnatural Characteristics.”
+
+_Source: DW Living Errata v1.1, p. 3_
+
+<!-- /errata -->

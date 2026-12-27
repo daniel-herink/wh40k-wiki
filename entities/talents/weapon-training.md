@@ -10,9 +10,12 @@ sources:
   - "bc/bc-core-rulebook p135"
   - "ow/ow-core-rulebook p154"
   - "dh2/dh2-core-rulebook p134"
+  - "bc/bc-errata-english-cs3-hq p3"
 ---
 
 # Weapon Training
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 ## Requirements by game line
 
@@ -45,3 +48,13 @@ _Source: OW Core Rulebook, p. 154_
 The Acolyte can use all weapons with Class: Pistol, Basic, Melee, Throwing, and Vehicle within the group he has selected with this talent. When a character attempts to use a weapon he does not have the correct Weapon Training talent for, he suffers a –20 penalty to any relevant Weapon Skill or Ballistic Skill test. The character can only use weapons with Class: Heavy without suffering the –20 penalty if he has both Weapon Training in the appropriate group and Weapon Training (Heavy). This talent can be taken more than once, each time with a different Specialisation. Note that a character without the Weapon Training (Low-Tech) talent operating a weapon that functions as a Low-Tech weapon in certain circumstances does not suffer this penalty, so long as he has the applicable Weapon Training talent for the weapon (Power for a power sword, for example).
 
 _Source: DH2 Core Rulebook, p. 134_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+Weapon Training (page 134): Remove the Specialisations “Heavy” and “Throwing” and include “Flame” after “Chain.”
+
+_Source: BC Errata, p. 3_
+
+<!-- /errata -->

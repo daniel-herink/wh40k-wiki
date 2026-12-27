@@ -13,9 +13,12 @@ sources:
   - "bc/bc-core-rulebook p354"
   - "bc/bc-core-rulebook p355"
   - "dh2/dh2-enemies-beyond p123"
+  - "dh1/dh1-darkheresy-errata-v3-0 p3"
 ---
 
 # Daemonette
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 **Group:** [Daemons of Slaanesh](../creature-categories/daemons-of-slaanesh.md)
 
@@ -231,3 +234,13 @@ _Source: DH2 Enemies Beyond, p. 123_
 The most numerous of Slaanesh’s daemonic followers, Daemonettes serve the Dark Prince’s purposes in myriad ways. They fight battles in its name, conduct its rituals, carry its messages, and seduce its rivals. They are courtiers and courtesans, often found lounging on silken cushions within the Palace of Slaanesh, gossiping endlessly over plans to win their lord’s favour. Occasionally, Daemonettes are gifted to Slaanesh’s chosen champions as handmaidens, grooming its followers for potential daemonhood, or ensnaring them with empty promises and sinful caresses. Like their patron god, Daemonettes are possessed of a perverse, unnatural beauty that causes equal parts loathing and longing in all who behold them. They are lithe, dexterous killers, gifting their victims with a confection of excruciating caresses and tender killing strokes.
 
 _Source: DH2 Enemies Beyond, p. 123_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+The Daemonette on page 351 should have the following profile for its pincer claw: 1d10+5 R, Pen 3, Tearing.
+
+_Source: DH1 Errata v3.0, p. 3_
+
+<!-- /errata -->

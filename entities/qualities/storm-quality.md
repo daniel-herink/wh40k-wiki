@@ -16,9 +16,14 @@ sources:
   - "bc/bc-core-rulebook p152"
   - "ow/ow-core-rulebook p174"
   - "dh2/dh2-core-rulebook p150"
+  - "rt/rt-errata-v-1-4-hq p3"
+  - "rt/rt-errata-v-1-4-hq p12"
+  - "dw/dw-living-errata-v1-1 p8"
 ---
 
 # Storm
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 Quality of: weapons.
 
@@ -75,3 +80,33 @@ _Source: OW Core Rulebook, p. 174_
 Firing with a hail of shots, these weapons strike so rapidly that enemies are filled with metal in an instant. This quality doubles the number of hits the weapon inflicts on the target and the amount of ammunition expended. For example, when firing a weapon with the Storm quality in fully automatic mode, each degree of success yields two additional hits (up to the weapon’s firing rate, as normal).
 
 _Source: DH2 Core Rulebook, p. 150_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+Storm Quality (page 117): Add the following sentence: “As every shot with a Storm weapon is actually two shots, the weapon consumes double the amount of ammo the RoF indicates.”
+
+_Source: RT Living Errata v1.4, p. 3_
+
+**Question:** Does a weapon with Storm generate a maximum number of hits equal to the Rate of Fire (RoF) of the weapon, or double the Rate of Fire?
+
+**Answer:** Double the Rate of Fire.
+
+Question: When dodging shots from weapons with Storm, how many shots does each Degree of Success on a [Dodge](../skills/dodge-skill.md) Test allow the defender to avoid?
+
+Answer: In the specific case of Storm weapons, a successful [Dodge](../skills/dodge-skill.md) Test dodges two shots, plus two additional shots for every Degree of Success.
+
+_Source: RT Living Errata v1.4, p. 12_
+
+**Question:** Does a weapon with Storm generate a maximum number of hits equal to the ROF of the weapon, or double the ROF?
+
+**Answer:** Double the ROF.
+
+**Question:** When dodging shots from weapons with Storm, how many shots does each degree of success on a [Dodge](../skills/dodge-skill.md) Test avoid?
+
+**Answer:** In the specific case of Storm weapons, a successful [Dodge](../skills/dodge-skill.md) Test dodges two shots, plus two additional shots for every degree of success.
+
+_Source: DW Living Errata v1.1, p. 8_
+
+<!-- /errata -->

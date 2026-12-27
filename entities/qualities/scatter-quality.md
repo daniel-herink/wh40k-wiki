@@ -13,9 +13,12 @@ sources:
   - "bc/bc-core-rulebook p152"
   - "ow/ow-core-rulebook p174"
   - "dh2/dh2-core-rulebook p149"
+  - "ow/ow-only-war-living-errata-v1-0-hqfin p2"
 ---
 
 # Scatter
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 Quality of: weapons.
 
@@ -55,3 +58,13 @@ _Source: BC Core Rulebook, p. 152_
 The standard ammunition of these weapons spreads out when fired, ripping apart targets at close range but inflicting considerably less harm from afar. When fired at Point Blank range, this weapon gains +10 to hit and deals +3 damage. When fired at Short range, it gains +10 to hit. At any longer ranges, it suffers –3 damage.
 
 _Source: DH2 Core Rulebook, p. 149_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+Scatter Quality (page 173): Instead of the current entry for this weapon Quality, text for the Scatter Quality should read as follows: “At Point Blank Range, this weapon gains +10 to hit and deals +3 Damage. At Short Range, this weapon gains +10 to hit. At any longer ranges, this weapon suffers –3 Damage.”
+
+_Source: OW Living Errata v1.0, p. 2_
+
+<!-- /errata -->

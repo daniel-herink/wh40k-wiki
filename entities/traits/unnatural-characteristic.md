@@ -13,9 +13,12 @@ sources:
   - "bc/bc-core-rulebook p145"
   - "ow/ow-core-rulebook p159"
   - "dh2/dh2-core-rulebook p140"
+  - "dh1/dh1-darkheresy-errata-v3-0 p2"
 ---
 
 # Unnatural Characteristic
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 ## Sources
 
@@ -71,3 +74,13 @@ Same text in: OW Core Rulebook, p. 159.
 One or more of the creature’s characteristics is unnaturally enhanced. This is indicated by a number that is then added directly to the relevant Characteristic bonus. For example, a creature with a Strength of 41 normally has a Strength bonus of 4. If the creature had Unnatural Strength (3) then its Strength bonus increases to 7 (4+3). A creature can have this trait more than once, but each time must be applied to a new characteristic. Successful tests using a characteristic tied to this trait gain a number of bonus degrees of success equal to half the Unnatural Characteristic value.
 
 _Source: DH2 Core Rulebook, p. 140_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+The Unnatural Characteristic trait described on page 333 should specify that when applied to Agility, it does not increase the creature’s movement. The creature’s movement is based on its unmodified Agility bonus.
+
+_Source: DH1 Errata v3.0, p. 2_
+
+<!-- /errata -->

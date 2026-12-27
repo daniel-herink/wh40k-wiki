@@ -8,9 +8,12 @@ lines: [dh2]
 tags: [talent, line-dh2]
 sources:
   - "dh2/dh2-core-rulebook p133"
+  - "dh2/dh2-dark-heresy-2nd-ed-faq-v12 p10"
 ---
 
 # Unarmed Specialist
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 ## Requirements by game line
 
@@ -23,3 +26,15 @@ sources:
 After extensive training, the Acolyte has made his body as dangerous as any Munitorum-issued weapon. He gains the Deadly Natural Weapon trait (see page 135), and counts as armed even when facing weapon-wielding opponents while barehanded. While fighting barehanded, he can also re-roll the damage he inflicts.
 
 _Source: DH2 Core Rulebook, p. 133_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+**Question:** Can a character with natural weapons (such as from a mutation) use them in conjunction with the Unarmed Specialist talent (page 132)?
+
+**Answer:** Yes. Any natural weapons the character possesses count as Deadly Natural Weapons, and when using them he can re-roll the damage they inflict.
+
+_Source: DH2 Errata and FAQ v1.2, p. 10_
+
+<!-- /errata -->

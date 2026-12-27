@@ -9,9 +9,12 @@ tags: [creature, outlaws-and-renegades, line-dh1, line-dh2]
 sources:
   - "dh1/dh1-core-rulebook p339"
   - "dh2/dh2-core-rulebook p395"
+  - "dh1/dh1-darkheresy-errata-v3-0 p2"
 ---
 
 # Dreg
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 **Group:** [Outlaws and renegades](../creature-categories/outlaws-and-renegades.md)
 
@@ -95,3 +98,13 @@ _Source: DH2 Core Rulebook, p. 395_
 Dregs are the refuse of hive society, often mad and hooked on chems. They are oathless, either having forsaken their crushing oath-debts or fallen through cracks in the immense hive bureaucracy. In doing so, they have lost any oath-provided shelter or food, and must survive on their own. As they fall lower in deed and spirit, they sink lower in the hive itself, drifting down like sump-water to the dark and terrible hive depths. Many turn to crime in their desperation for obscura or featherdust. Dregs have little to lose, and are often desperate enough to undertake any action, no matter how vile, for the promise of payment or reward.
 
 _Source: DH2 Core Rulebook, p. 395_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+The Dreg on page 338 should have an Intelligence of 16.
+
+_Source: DH1 Errata v3.0, p. 2_
+
+<!-- /errata -->

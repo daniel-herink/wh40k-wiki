@@ -12,9 +12,12 @@ sources:
   - "rt/rt-corerulebook p43"
   - "rt/rt-corerulebook p44"
   - "rt/rt-corerulebook p73"
+  - "rt/rt-errata-v-1-4-hq p3"
 ---
 
 # Rogue Trader (RT)
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 ## Description
 
@@ -283,3 +286,13 @@ These name this career in their requirements; ranks open to any career are not l
 
 - [Calixian Privateer](../alternate-ranks/calixian-privateer-rt.md)
 - [Reliquarist](../alternate-ranks/reliquarist-rt.md)
+
+<!-- errata -->
+
+## Errata and FAQ
+
+Exceptional Leader (page 72): This sentence should be added to the Rogue Trader Special Ability section: “The Rogue Trader’s Exceptional Leader ability may be used once per Strategic Turn in Space Combat, provided that they can both see and hear the Rogue Trader. Typically, this means they must be in the same location aboard the ship (such as the bridge). “The Rogue Trader may not give himself the bonus from Exceptional Leader.”
+
+_Source: RT Living Errata v1.4, p. 3_
+
+<!-- /errata -->

@@ -12,10 +12,13 @@ sources:
   - "rt/rt-corerulebook p108"
   - "dw/dw-corerulebook p129"
   - "ow/ow-hammer-of-the-emperor p105"
+  - "dw/dw-living-errata-v1-1 p3"
 aliases: ["The Flesh is Weak (X)"]
 ---
 
 # The Flesh is Weak
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 ## Requirements by game line
 
@@ -56,3 +59,13 @@ The character’s body has undergone significant bionic replacement, trading fra
 This character gains the Machine (X) Trait, where X is equal to half of the number of Cybernetics he possesses (rounded up), to a maximum of an amount equal to his Toughness Bonus. If he gains a new Cybernetic, the value of the Trait increases to reflect the new Cybernetic. Note that this only applies to Cybernetics such as bionic replacement limbs and organ replacements, sub-systems, and mechadendrites (see page 204 of the Only War Core Rulebook), and not to Traits and Talents that grant similar effects.
 
 _Source: OW Hammer of the Emperor, p. 105_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+The Flesh is Weak (page 128): Add the following sentence to the description of The Flesh is Weak Talent: “The Armour Points gained through this Talent stack with any Armour Points of the armour the character is wearing, and are considered to be Non-Primitive Armour.”
+
+_Source: DW Living Errata v1.1, p. 3_
+
+<!-- /errata -->

@@ -16,10 +16,13 @@ sources:
   - "ow/ow-hammer-of-the-emperor p113"
   - "dh2/dh2-core-rulebook p153"
   - "dh2/dh2-enemies-within p44"
+  - "dh1/dh1-darkheresy-errata-v3-0 p8"
 aliases: ["Bolt Pistol (Ceres)", "Bolt Pistol (Footfall)", "Garm Pattern", "Garm-pattern Service Bolt Pistol", "Godwyn-De'az Bolt Pistol", "Hesh-pattern M38 MkII Bolt Pistol"]
 ---
 
 # Bolt Pistol
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 ## Description
 
@@ -123,3 +126,13 @@ _Source: DH1 The Inquisitor's Handbook, p. 172 (described under “Garm Pattern 
 Rare outside the ranks of the Adeptus Mechanicus hailing from the shrouded Lathe Worlds of the Calixis Sector, the Hesh-pattern M38 MkII was never widely adopted by the Departmento Munitorum due to its temperamental nature, difficult to maintain even by the standards of bolt weaponry. The M38 MkII almost seems as if it was designed to be used by individuals more knowledgeable of firearms than even those august members of the Imperial Guard who wield such weapons. Nevertheless, the Tech-Priests of the Lathes appreciate the weapon’s effectiveness, and do not have the same trouble with its machine spirit as those less attuned to the mysteries of technology. The MkII’s distinctive drum magazine allows for a higher rate of fire than other bolt pistols, but is also prone to more frequent malfunction. A Hesh-pattern Bolt Pistol gains the [Unreliable](../qualities/unreliable-quality.md) Quality when fired as part of a Semi-Auto Fire Action.
 
 _Source: OW Hammer of the Emperor, p. 113_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+On Table 5-7: Ranged Weapons on page 130, all Bolt Weapons should have the [Tearing](../qualities/tearing-quality.md) quality.
+
+_Source: DH1 Errata v3.0, p. 8_
+
+<!-- /errata -->

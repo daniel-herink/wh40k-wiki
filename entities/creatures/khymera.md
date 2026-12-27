@@ -11,9 +11,12 @@ sources:
   - "rt/rt-thekoronusbestiary p14"
   - "rt/rt-the-soul-reaver p135"
   - "ow/ow-core-rulebook p359"
+  - "ow/ow-only-war-living-errata-v1-0-hqfin p3"
 ---
 
 # Khymera
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 **Group:** [Dark Eldar](../creature-categories/dark-eldar.md)
 
@@ -157,3 +160,13 @@ _Source: OW Core Rulebook, p. 359_
 Looking like nothing so much as an alien panther with its hide skinned off, leaving muscle and bone visible, the Khymera is a creature of shadow coalesced. Ripped from the empyrean by Dark Eldar Beastmasters, Khymera are spirit creatures who form around terror and nightmares the way a cyst forms around a mis-healed injury. They are vile and wholly unnatural creatures who forever live between real space and the Warp, but never fully in both. When in real space, their form is merely a reflection of the fear all sentient beings have of predators and things that stalk in the night. Khymera seek to hunt, to kill, and to utterly devour the souls of their victims.
 
 _Source: OW Core Rulebook, p. 359_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+Khymera (page 358): The value of the Khymera’s Multiple Arms Trait should be 4.
+
+_Source: OW Living Errata v1.0, p. 3_
+
+<!-- /errata -->

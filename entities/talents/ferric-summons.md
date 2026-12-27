@@ -13,9 +13,12 @@ sources:
   - "bc/bc-core-rulebook p125"
   - "ow/ow-core-rulebook p145"
   - "dh2/dh2-core-rulebook p128"
+  - "dh2/dh2-dark-heresy-2nd-ed-faq-v12 p9"
 ---
 
 # Ferric Summons
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 ## Requirements by game line
 
@@ -55,3 +58,15 @@ Same text in: OW Core Rulebook, p. 145.
 The Acolyte has trained himself in better use of his Ferric Lure Implants (see page 182). He can summon to his hand an unsecured metal object weighing up to 2 kilograms per point of his Willpower bonus, and can summon such objects up to 40 metres distant.
 
 _Source: DH2 Core Rulebook, p. 128_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+**Question:** Is the Ferric Summons talent (page 127) affected by gravity? Similarly, what about the Telekinetic Control psychic power (page 211)?
+
+**Answer:** Yes. The GM may have to adjudicate here, depending on the local gravity and the exact item in question, but in general the movements should be expanded for lesser gravity and lowered for higher gravity. As a rule of thumb, half the movements for 2 gees or more and double them for .5 gee or less.
+
+_Source: DH2 Errata and FAQ v1.2, p. 9_
+
+<!-- /errata -->

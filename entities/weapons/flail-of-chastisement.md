@@ -9,10 +9,13 @@ tags: [weapon, line-rt, line-dh2]
 sources:
   - "rt/rt-faithandcoin p90"
   - "dh2/dh2-enemies-within p47"
+  - "dh2/dh2-dark-heresy-2nd-ed-faq-v12 p6"
 class: ["Melee"]
 ---
 
 # Flail of Chastisement
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 ## Stats by game line
 
@@ -36,3 +39,19 @@ _Source: DH2 Enemies Within, p. 46_
 ## Category notes
 
 **Primitive Melee Weapons** (RT Faith and Coin, p. 88): From roughly crafted daggers to works of art with which the wielder can also inflict death, there are countless forms that melee weapons take within the Koronus Expanse. While many of these weapons might lack such features as mounted, rotating blades or the unyielding edge of a power field, almost all are extremely lethal in the right hands.
+
+<!-- errata -->
+
+## Errata and FAQ
+
+Flail of Chastisement (page 45): Replace the second paragraph with the following: “The flail breaks off long strands of barbed metal with each successful attack, tangling the target with painful hooks. A target who escapes from this weapon’s [Snare](../qualities/snare-quality.md) quality is no longer affected by its [Crippling](../qualities/crippling-quality.md) quality.”
+
+Table 2–3: Melee Weapons (page 46): Replace the entry for the Flail of Chastisement with the following:
+
+| Weapon | Class | Rng | RoF | Dmg | Pen | Clip | Rld | Wt | Avl | Special |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Flail of Chastisement | Melee | — | — | 1d10+3 (R) | 2 | — | — | 3 Kg | VR | [Crippling](../qualities/crippling-quality.md) (2), [Flexible](../qualities/flexible-quality.md), [Primitive](../qualities/primitive-quality.md) (8), [Snare](../qualities/snare-quality.md) (0) |
+
+_Source: DH2 Errata and FAQ v1.2, p. 6_
+
+<!-- /errata -->

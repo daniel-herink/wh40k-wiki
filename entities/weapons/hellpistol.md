@@ -12,10 +12,13 @@ sources:
   - "rt/rt-corerulebook p119"
   - "ow/ow-core-rulebook p175"
   - "dh2/dh2-core-rulebook p153"
+  - "dh1/dh1-darkheresy-errata-v3-0 p14"
 aliases: ["Hellpistol (Lucius)", "Hot-shot Laspistol"]
 ---
 
 # Hellpistol
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 ## Description
 
@@ -75,3 +78,13 @@ _Source: DH2 Core Rulebook, p. 155_
 Sometimes also known as “hot-shot” weapons, hellguns are almost exclusively used by high ranking Imperial officers and elite forces who favour the higher power over regular las weapons. While hellguns are rarely seen outside of elite Storm Trooper units, hellpistols can be seen among many of the officer corps and Inquisitorial agencies where the extra hitting power they provide over a regular laspistol often means the difference between their life and failure to the Emperor. Lucius-pattern weapons use a 10 kg backpack power source rather than a standard plug-in pack, even for the smaller hellpistol. Larger power packs mean greater power behind each shot but make reloading more impractical, which is a trade off most are willing to take. Hellguns can also be linked to larger backpack power sources (see page 135).
 
 _Source: RT Core Rulebook, p. 120 (described under “Hellpistol & Hellgun (Lucius-pattern)”)_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+The table on page 176 should have the following changes: The name of the table should be Table 6-1: War Zone Ranged Weapons, the Hellpistol should have a rate of fire of S/2/–, the Multi-laser, Autocannon and Missile Launcher should each have an availability of Scarce, the Multi-laser’s weight should † be marked with a symbol, the Mark III Sunfury should have a Penetration rating of 6, the Frag Missile should have a Damage of 2d10 X, and the Krak Missile should have a Damage rating of 3d10+10 X.
+
+_Source: DH1 Errata v3.0, p. 14_
+
+<!-- /errata -->

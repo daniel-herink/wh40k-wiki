@@ -8,9 +8,12 @@ lines: [dh1]
 tags: [creature, heretics-and-cultists, line-dh1]
 sources:
   - "dh1/dh1-core-rulebook p392"
+  - "dh1/dh1-darkheresy-errata-v3-0 p3"
 ---
 
 # Fanatic Voicer
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 **Group:** [Heretics and cultists](../creature-categories/heretics-and-cultists.md)
 
@@ -48,3 +51,13 @@ _Source: DH1 Core Rulebook, p. 392_
 As above but add +10 WS, +10 T, +2 Wounds, Intimidate +10 (Fel) and flak vest body armour (4), carries a cleaver and a hand cannon.
 
 _Source: DH1 Core Rulebook, p. 392_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+The Fanatic Voicer on page 391 should have an Intelligence of 16.
+
+_Source: DH1 Errata v3.0, p. 3_
+
+<!-- /errata -->

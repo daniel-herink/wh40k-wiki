@@ -13,9 +13,12 @@ sources:
   - "bc/bc-core-rulebook p144"
   - "ow/ow-core-rulebook p159"
   - "dh2/dh2-core-rulebook p140"
+  - "bc/bc-errata-english-cs3-hq p5"
 ---
 
 # Toxic
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 ## Sources
 
@@ -49,3 +52,15 @@ Same text in: OW Core Rulebook, p. 159.
 A creature with this trait has corrosive blood or other exotic defensive mechanisms that inflict harm when it is struck. A character that successfully deals damage to a Toxic creature in melee combat must make a Toughness test at the end of his turn with a penalty equal to 10 times the number in parentheses (X), or suffer 1d10 points of Energy damage not reduced by Armour or Toughness. For example, a creature with Toxic (4) would impose a –40 on Toughness tests. Some creatures carry additional effects with their toxins, or inflict more damage as indicated in their individual descriptions.
 
 _Source: DH2 Core Rulebook, p. 140_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+**Question:** Does the Toxic Trait (page 143) also apply if the creature is is dealt Damage from a Ranged Attack?
+
+**Answer:** Yes, but only if the attacker makes the Attack at Point Blank Range.
+
+_Source: BC Errata, p. 5_
+
+<!-- /errata -->

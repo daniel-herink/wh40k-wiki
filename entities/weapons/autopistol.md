@@ -14,10 +14,13 @@ sources:
   - "bc/bc-core-rulebook p155"
   - "ow/ow-core-rulebook p175"
   - "dh2/dh2-core-rulebook p154"
+  - "dw/dw-living-errata-v1-1 p11"
 aliases: ["Orthlack Mark IV Thollos Autopistol", "Orthlak Mark IV"]
 ---
 
 # Autopistol
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 ## Description
 
@@ -93,3 +96,17 @@ _Source: DH2 Core Rulebook, p. 156_
 Produced by the Fane of Orthlack in Gunmetal City, the “Thollos” or “Tholl” has long been a popular backup weapon for line officers in Calixian Guard units, who favour its stopping power over most regulation sidearms. Indeed, so common has the practice of carrying one become that many old military families often present their sons and daughters with a commemoratively inscribed Thollos to mark their first commission.
 
 _Source: DH1 The Inquisitor's Handbook, p. 176 (described under “Orthlack Mark IV Thollos Autopistol”)_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+**Optional profile with fewer dice** (the GM decides whether to use this set):
+
+| Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| Autopistol | Pistol | 30m | S/2/– | 1d10+3 I | 0 | 18 | Full | – | 2.5 | N/A | – |
+
+_Source: DW Living Errata v1.1, p. 11_
+
+<!-- /errata -->

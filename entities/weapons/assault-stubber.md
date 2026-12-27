@@ -8,10 +8,13 @@ lines: [rt]
 tags: [weapon, line-rt]
 sources:
   - "rt/rt-intothestorm p114"
+  - "rt/rt-errata-v-1-4-hq p9"
 class: ["Basic"]
 ---
 
 # Assault Stubber
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 ## Stats by game line
 
@@ -28,3 +31,13 @@ _Source: RT Into the Storm, p. 112 (described under “Echon Pattern Mark Iii As
 ## Category notes
 
 **Solid Projectile Weapons** (RT Into the Storm, p. 112): The technology for solid projectile weapons dates back to the earliest history of ancient Terra and beyond.
+
+<!-- errata -->
+
+## Errata and FAQ
+
+Table 3-1: Ranged Weapons (page 113): The Assault Stubber has the class “Heavy,” not “Basic.”
+
+_Source: RT Living Errata v1.4, p. 9_
+
+<!-- /errata -->

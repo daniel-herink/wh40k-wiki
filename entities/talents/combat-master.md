@@ -13,9 +13,12 @@ sources:
   - "bc/bc-core-rulebook p122"
   - "ow/ow-core-rulebook p142"
   - "dh2/dh2-core-rulebook p125"
+  - "dh2/dh2-dark-heresy-2nd-ed-faq-v12 p9"
 ---
 
 # Combat Master
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 ## Requirements by game line
 
@@ -53,3 +56,15 @@ Same text in: BC Core Rulebook, p. 122; OW Core Rulebook, p. 142.
 The Acolyte’s weapon seems to be everywhere at once, keeping many more opponents at bay in close combat than would seem possible. Opponents fighting him in hand-to-hand combat gain no bonuses for Ganging Up (see page 229).
 
 _Source: DH2 Core Rulebook, p. 125_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+**Question:** Does the Combat Master talent (page 124) negate the bonus multiple opponent’s with the Double Team talent (page 126) would gain?
+
+**Answer:** No. The opponents would gain the +10 bonus from Double Team, but not any bonuses from Ganging Up.
+
+_Source: DH2 Errata and FAQ v1.2, p. 9_
+
+<!-- /errata -->

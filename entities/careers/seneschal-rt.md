@@ -12,9 +12,12 @@ sources:
   - "rt/rt-corerulebook p67"
   - "rt/rt-corerulebook p68"
   - "rt/rt-corerulebook p73"
+  - "rt/rt-errata-v-1-4-hq p3"
 ---
 
 # Seneschal (RT)
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 ## Description
 
@@ -282,3 +285,13 @@ These name this career in their requirements; ranks open to any career are not l
 
 - [Acquisitionist](../alternate-ranks/acquisitionist-rt.md)
 - [Reliquarist](../alternate-ranks/reliquarist-rt.md)
+
+<!-- errata -->
+
+## Errata and FAQ
+
+Seneschal Advances (page 65-67): The Seneschal’s Rank 5 Advance of Common Lore (Administratum) should be changed to Common Lore (Administratum) +10 with a Prerequisite of Common Lore (Administratum).
+
+_Source: RT Living Errata v1.4, p. 3_
+
+<!-- /errata -->

@@ -10,9 +10,12 @@ sources:
   - "dh1/dh1-core-rulebook p343"
   - "dh1/dh1-core-rulebook p344"
   - "dh1/dh1-shattered-hope-big p25"
+  - "dh1/dh1-darkheresy-errata-v3-0 p2"
 ---
 
 # Mutant Abomination
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 **Group:** [Mutants](../creature-categories/mutants.md)
 
@@ -97,3 +100,13 @@ _Source: DH1 Shattered Hope, p. 25_
 The trick with this encounter is, the promethium tanks. Should the characters miss with one of their ranged attacks, they have a 50% chance of setting off an uncontrollable explosion that will spell the end of them, but also everyone and everything else in this corrupted place. If the characters want to live however, they’re going to have to fight this thing with melee weapons.
 
 _Source: DH1 Shattered Hope, p. 25_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+The Mutant and Mutant Abomination on page 342 should both have Intelligence scores of 18.
+
+_Source: DH1 Errata v3.0, p. 2_
+
+<!-- /errata -->

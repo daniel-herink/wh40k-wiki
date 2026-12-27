@@ -10,9 +10,12 @@ sources:
   - "dw/dw-corerulebook p73"
   - "dw/dw-corerulebook p74"
   - "dw/dw-corerulebook p75"
+  - "dw/dw-living-errata-v1-1 p2"
 ---
 
 # Assault Marine (DW)
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 ## Description
 
@@ -161,3 +164,13 @@ Rank 8, 45,000–49,999 xp.
 | [Whirlwind of Death](../talents/whirlwind-of-death.md) | 1,000 | Talent | — |
 
 _Source: DW Core Rulebook, p. 74–75_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+Wrathful Descent (page 73): The entry should now read: “When making a Charge against a Horde, the Assault Marine may inflict an additional 1d10 damage to the Horde’s Magnitude on his first successful attack. This ability only functions when in Squad Mode.
+
+_Source: DW Living Errata v1.1, p. 2_
+
+<!-- /errata -->

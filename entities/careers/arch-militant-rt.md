@@ -12,9 +12,13 @@ sources:
   - "rt/rt-corerulebook p47"
   - "rt/rt-corerulebook p48"
   - "rt/rt-corerulebook p73"
+  - "rt/rt-errata-v-1-4-hq p2"
+  - "rt/rt-errata-v-1-4-hq p12"
 ---
 
 # Arch-militant (RT)
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 ## Description
 
@@ -282,3 +286,27 @@ These name this career in their requirements; ranks open to any career are not l
 
 - [Defender of the Fourth Cipher](../alternate-ranks/defender-of-the-fourth-cipher-rt.md)
 - [Gland Warrior](../alternate-ranks/gland-warrior-rt.md)
+
+<!-- errata -->
+
+## Errata and FAQ
+
+Arch-militant Advances (pages 45-47): The Archmilitant has the option of starting with a Best Quality Hunting Rifle. This should be a Best Quality Long-Las.
+
+Arch-militant Advances (pages 45-47): The Arch-militant should be able to take the Talent “Two Weapon Wielder (Melee)” at Rank 6, for 500 xp.
+
+Arch-militant Advances (pages 45-47): The Thrown Weapon Training Advance in the Rank 2 Advances table should be deleted.
+
+_Source: RT Living Errata v1.4, p. 2_
+
+**Question:** Can the Arch-militant choose “ship weapons” as the Class of weapons he specialises in?
+
+**Answer:** No. See the following question for a full list of weapon Classes he can select.
+
+**Question:** Which Classes of weapon can an Arch-militant select with the Weapon Master Special Ability (see page 72 of the Rogue Trader Core Rulebook)?
+
+**Answer:** Arch-militants may choose from the list of weapon Classes on page 117 of the Rogue Trader Core Rulebook: Melee, Thrown, Pistol, Basic, and Heavy. Exotic is not a Class of weapon (see page 3 of the Rogue Trader Living Errata).
+
+_Source: RT Living Errata v1.4, p. 12_
+
+<!-- /errata -->

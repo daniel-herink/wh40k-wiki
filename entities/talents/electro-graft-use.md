@@ -10,9 +10,12 @@ sources:
   - "dh1/dh1-core-rulebook p116"
   - "rt/rt-corerulebook p98"
   - "dw/dw-corerulebook p117"
+  - "rt/rt-errata-v-1-4-hq p3"
 ---
 
 # Electro Graft Use
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 ## Requirements by game line
 
@@ -35,3 +38,13 @@ The Explorer may use his Electro Graft to access data ports and commune with mac
 _Source: RT Core Rulebook, p. 98_
 
 Same text in: DW Core Rulebook, p. 117.
+
+<!-- errata -->
+
+## Errata and FAQ
+
+Electro Graft Use (page 91): In Table 4-1: Talents the Prerequisite for Electro Graft Use should be Mechanicus Implants.
+
+_Source: RT Living Errata v1.4, p. 3_
+
+<!-- /errata -->

@@ -14,9 +14,12 @@ sources:
   - "bc/bc-core-rulebook p151"
   - "ow/ow-core-rulebook p173"
   - "dh2/dh2-core-rulebook p149"
+  - "dh2/dh2-dark-heresy-2nd-ed-faq-v12 p11"
 ---
 
 # Razor Sharp
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 Quality of: weapons.
 
@@ -69,3 +72,15 @@ Same text in: OW Core Rulebook, p. 173.
 Certain weapons or ammunition types have the ability to slice right through armour if they hit just right. If the wielder scores three or more degrees of success when attacking with this weapon, the weapon’s penetration value is doubled when resolving any hits from that attack.
 
 _Source: DH2 Core Rulebook, p. 149_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+**Question:** If a weapon has the Razor Sharp quality (page 148), does this quality apply to all hits made with it (such as multiple hits from a full auto burst or the Swift Attack talent)?
+
+**Answer:** Yes. Each hit could gain double penetration, if the original attack scored three or more degrees of success.
+
+_Source: DH2 Errata and FAQ v1.2, p. 11_
+
+<!-- /errata -->

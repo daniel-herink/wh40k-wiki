@@ -13,10 +13,13 @@ sources:
   - "ow/ow-core-rulebook p175"
   - "dh2/dh2-core-rulebook p154"
   - "rt/rt-the-fringe-is-yours p95"
+  - "dh1/dh1-darkheresy-errata-v3-0 p14"
 aliases: ["M34 Autocannon"]
 ---
 
 # Autocannon
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 ## Description
 
@@ -77,3 +80,13 @@ An autocannon is a crew-served heavy weapon, a selfloading high calibre cannon t
 _Source: BC Core Rulebook, p. 157_
 
 Same text in: OW Core Rulebook p. 179.
+
+<!-- errata -->
+
+## Errata and FAQ
+
+The table on page 176 should have the following changes: The name of the table should be Table 6-1: War Zone Ranged Weapons, the Hellpistol should have a rate of fire of S/2/–, the Multi-laser, Autocannon and Missile Launcher should each have an availability of Scarce, the Multi-laser’s weight should † be marked with a symbol, the Mark III Sunfury should have a Penetration rating of 6, the Frag Missile should have a Damage of 2d10 X, and the Krak Missile should have a Damage rating of 3d10+10 X.
+
+_Source: DH1 Errata v3.0, p. 14_
+
+<!-- /errata -->

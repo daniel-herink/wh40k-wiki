@@ -11,9 +11,12 @@ sources:
   - "dw/dw-ritesofbattle p128"
   - "dw/dw-ritesofbattle p129"
   - "dw/dw-ritesofbattle p130"
+  - "dw/dw-living-errata-v1-1 p8"
 ---
 
 # Deathwatch Watch Captain (DW)
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 ## Description
 
@@ -80,3 +83,13 @@ Space Marines are exceptional shock troops; highly trained and extremely organis
 †New Talent
 
 _Source: DW Rites of Battle, p. 127, 128, 129, 130_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+Deathwatch Watch Captain Wargear (page 127): The entry should be: “Deathwatch Watch Captains gain a chainsword as standard issue wargear (see page 28 in the Deathwatch Rulebook). If he already has a chainsword as standard issue wargear, he gains an [Exceptional-craftsmanship](../qualities/craftsmanship.md) chainsword (that replaces their original chainsword) as standard issue wargear instead. Additionally, if the Watch Captain has earned the Iron Halo honour (see page 208), he also gains the Iron Halo wargear as a standard issue.”
+
+_Source: DW Living Errata v1.1, p. 8_
+
+<!-- /errata -->

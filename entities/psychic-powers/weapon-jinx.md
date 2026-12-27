@@ -10,9 +10,12 @@ sources:
   - "dh1/dh1-core-rulebook p169"
   - "rt/rt-converted-dark-heresy-psychic-powers p6"
   - "dh2/dh2-enemies-within p62"
+  - "dh1/dh1-darkheresy-errata-v3-0 p10"
 ---
 
 # Weapon Jinx
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 Discipline: [Minor Psychic Powers](../psychic-disciplines/minor-psychic-powers.md), [Telekinesis](../psychic-disciplines/telekinesis.md)
 
@@ -53,3 +56,13 @@ The psyker reaches out with his power, fouling the mechanisms of nearby weapons.
 The psyker chooses a number of ranged weapons within range up to the psyker’s psy rating, with each [Best craftsmanship](../qualities/craftsmanship.md) weapon counting as two weapons for the purposes of this power. Affected weapons count as Poor craftsmanship until repaired. If the psyker’s degrees of success on the [Focus Power test](../psychic-rules/using-psychic-powers.md) exceed the psy rating of the power, then the affected weapons also jam immediately. Should the psyker fail the test with 2 or more degrees of failure, his own ranged weapons jam immediately.
 
 _Source: DH2 Enemies Within, p. 62_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+Weapon Jinx on page 168 should have the first three sentences of its description replaced with: “You reach into a nearby weapon with your mind to disrupt its function. Any one weapon within range that is not in the primitive weapon category instantly jams.”
+
+_Source: DH1 Errata v3.0, p. 10_
+
+<!-- /errata -->

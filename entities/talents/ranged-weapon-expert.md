@@ -8,9 +8,12 @@ lines: [ow]
 tags: [talent, talent-group, line-ow]
 sources:
   - "ow/ow-hammer-of-the-emperor p103"
+  - "ow/ow-only-war-living-errata-v1-0-hqfin p4"
 ---
 
 # Ranged Weapon Expert
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 ## Requirements by game line
 
@@ -31,3 +34,13 @@ Once per combat encounter, this character may take an Aim Action as a Free Actio
 A character must possess the corresponding Weapon Training in order to select this Talent. A character can select this Talent more than once, each time with a different specialisation.
 
 _Source: OW Hammer of the Emperor, p. 103_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+Table 3–3: New Tier 3 Talents (page 95): The Benefit entry for the Ranged Weapon Expert Talent reads “Once per combat, Aim as a Free Action and roll twice for Damage with a chosen ranged weapon type.” This entry should instead read “Once per combat, Aim as a Free Action with a chosen ranged weapon type.”
+
+_Source: OW Living Errata v1.0, p. 4_
+
+<!-- /errata -->

@@ -9,9 +9,12 @@ tags: [alternate-rank, line-dh1]
 sources:
   - "dh1/dh1-the-inquisitor-s-handbook p55"
   - "dh1/dh1-the-inquisitor-s-handbook p56"
+  - "dh1/dh1-darkheresy-errata-v3-0 p15"
 ---
 
 # Black Priest of Maccabeus (DH1)
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 ## Description
 
@@ -75,3 +78,13 @@ Some Black Priests, in order to aid them as holy exorcists, are subjected to a s
 | Encarta Maleficarum† | 500 | Special | T 40 |
 
 _Source: DH1 The Inquisitor's Handbook, p. 55, 56_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+The Black Priest of Maccabeus Advance Table on page 55 has Forbidden Lore (Cults) listed twice, once for 100 XP and once for 200 XP. The 200 XP option should be for Forbidden Lore (Cults) +10 and have Forbidden Lore (Cults) as a prerequsite.
+
+_Source: DH1 Errata v3.0, p. 15_
+
+<!-- /errata -->

@@ -19,10 +19,13 @@ sources:
   - "bc/bc-tome-of-excess p66"
   - "ow/ow-core-rulebook p150"
   - "dh2/dh2-core-rulebook p131"
+  - "dh2/dh2-dark-heresy-2nd-ed-faq-v12 p3"
 aliases: ["Peer (Seceded Worlds) and Good Reputation (Seceded Worlds)"]
 ---
 
 # Peer
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 ## Requirements by game line
 
@@ -120,3 +123,13 @@ _Source: OW Core Rulebook, p. 150_
 The Acolyte knows how to deal with a particular social group or organisation, or even xenos race. He gains a +10 bonus to all Fellowship and Influence tests when interacting with this chosen group, and at the GM’s discretion can sometimes call upon them for favours. The GM and player may agree to award this talent when appropriate to the adventure or campaign, though the character must still pay the experience cost for the Talent as normal. This talent can be awarded multiple times for the same group, in which case it should be listed as Peer (X), with X equalling the number of times the talent has been awarded. This can be used to represent groups who particularly like the character and may even be staunch allies. In game terms, the bonus to Fellowship tests increases to +10 times X. Additionally, when the character acquires this talent, he increases his Influence by 1.
 
 _Source: DH2 Core Rulebook, p. 131_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+Peer (page 130): Replace the second to the last sentence in the last paragraph with “In game terms, the bonus to Fellowship and Influence tests increases to +10 times X.”
+
+_Source: DH2 Errata and FAQ v1.2, p. 3_
+
+<!-- /errata -->

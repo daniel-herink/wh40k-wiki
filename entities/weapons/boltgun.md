@@ -16,10 +16,13 @@ sources:
   - "ow/ow-core-rulebook p175"
   - "dh2/dh2-core-rulebook p153"
   - "dh2/dh2-enemies-within p44"
+  - "dh1/dh1-darkheresy-errata-v3-0 p8"
 aliases: ["Boltgun (Archeotech)", "Boltgun (Footfall)", "Boltgun (Locke)", "Godwyn-De'az Bolter", "Godwyn-De'az Pattern Bolter", "Scourge Boltgun"]
 ---
 
 # Boltgun
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 ## Description
 
@@ -130,3 +133,13 @@ _Source: DH1 The Inquisitor's Handbook, p. 172 (described under “Mars Pattern 
 While the Godwyn-De’az pattern is standard issue for the Adepta Sororitas, the Mar Pattern MkII “Scourge” boltgun is favoured by the Battle-Sisters of the Order of the Ebon Chalice at the Abbey of the Dawn on Iocanthos. The Scourge has consequently been a favourite among several missionaries in the Koronus Expanse, particularly Genevieve Almace, whose followers have dispatched countless heretics and mutants with these weapons. Scourges come equipped with a sarissa blade, a sharp, serrated bayonet that can tear open foes in handto-hand combat with ease. When used in close combat, the Mars-pattern boltgun has the following profile: Melee; 1d10+2; Pen 0; Unbalanced.
 
 _Source: RT Faith and Coin, p. 83_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+On Table 5-7: Ranged Weapons on page 130, all Bolt Weapons should have the [Tearing](../qualities/tearing-quality.md) quality.
+
+_Source: DH1 Errata v3.0, p. 8_
+
+<!-- /errata -->

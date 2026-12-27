@@ -9,9 +9,12 @@ tags: [alternate-rank, line-dh1]
 sources:
   - "dh1/dh1-the-inquisitor-s-handbook p75"
   - "dh1/dh1-the-inquisitor-s-handbook p76"
+  - "dh1/dh1-darkheresy-errata-v3-0 p15"
 ---
 
 # Moritat Reaper (DH1)
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 ## Description
 
@@ -75,3 +78,13 @@ Talents and traits introduced here: [The Reaping](../talents/the-reaping.md).
 | [The Reaping New Talent, see sidebar.](../talents/the-reaping.md) | 300 | Talent | WS 40, Combat Master |
 
 _Source: DH1 The Inquisitor's Handbook, p. 75, 76_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+The Moritat Reaper Advance Table on page 75 lists Meditation as a Skill. It should be listed as a Talent.
+
+_Source: DH1 Errata v3.0, p. 15_
+
+<!-- /errata -->

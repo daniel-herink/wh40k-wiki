@@ -12,9 +12,13 @@ sources:
   - "dw/dw-corerulebook p226"
   - "dw/dw-firstfounding p53"
   - "dw/dw-firstfounding p54"
+  - "dw/dw-living-errata-v1-1 p4"
+  - "dw/dw-living-errata-v1-1 p5"
 ---
 
 # Dark Angels Solo and Squad Mode Abilities (DW)
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 Special to Battle-Brothers of the Dark Angels. The abilities open to every Chapter are on [Codex](codex-solo-and-squad-mode-abilities-dw.md).
 
@@ -93,3 +97,17 @@ While even a single Dark Angel still stands in defence of the Imperium, no enemy
 **Improvements:** If the Battle-Brother is Rank 5 or above, he and those in Support Range may also ignore the effects of any Critical Hit which does not cause gross physical trauma (loss of an eye or limb) or death.
 
 _Source: DW First Founding, p. 54_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+Stoic Defence (page 217): Stoic Defence is a Free Action that can be activated at the start of a turn.
+
+_Source: DW Living Errata v1.1, p. 4_
+
+Sustained Supression (page 222): Add the following sentence to the end of the Effects section: “The attacks made while using this ability may include single shot and semi-auto fire, but not full-auto bursts.”
+
+_Source: DW Living Errata v1.1, p. 5_
+
+<!-- /errata -->

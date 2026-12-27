@@ -8,10 +8,13 @@ lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
   - "dh1/dh1-the-inquisitor-s-handbook p164"
+  - "dh1/dh1-darkheresy-errata-v3-0 p15"
 class: ["Melee"]
 ---
 
 # Bulkhead Cutters
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 ## Stats by game line
 
@@ -30,3 +33,13 @@ _Source: DH1 The Inquisitor's Handbook, p. 163_
 ## Table notes
 
 - † Two hands required. (DH1 The Inquisitor's Handbook, p. 164)
+
+<!-- errata -->
+
+## Errata and FAQ
+
+Bulkhead Cutters on pages 163 and 254 should have its Penetration value increased to 6.
+
+_Source: DH1 Errata v3.0, p. 15_
+
+<!-- /errata -->
