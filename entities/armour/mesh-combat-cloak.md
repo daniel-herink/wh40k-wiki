@@ -22,6 +22,7 @@ sources:
 | Source | Page | Authority | Locations | AP | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|
 | DH1 Core Rulebook | 146 | official | Arms, Body | 4 | 1.5 kg | 350 | Very Rare |
+| DH1 Core Rulebook, corrected by DH1 Errata v3.0<!--corrected--> | 9 | errata | **Head, Arms, Body, Legs** | 4 | 1.5 kg | 350 | Very Rare |
 | RT Core Rulebook | 139 | official | Arms, Body, Legs | 4 | 1.5 kg | — | Very Rare |
 | BC Core Rulebook | 175 | official | Arms, Body, Legs | 4 | 2 kg | — | Very Rare |
 
@@ -40,6 +41,10 @@ _No description in source._
 <!-- errata -->
 
 ## Errata and FAQ
+
+**What changes:**
+
+- Locations: Arms, Body → Head, Arms, Body, Legs
 
 The Mesh Combat Cloak on page 145 should cover the following locations: Head, Arms, Legs, Body.
 

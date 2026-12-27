@@ -1052,6 +1052,7 @@ _Source: RT Into the Storm, p. 142_
 | BC Core Rulebook | 193 | official | Rare |
 | OW Core Rulebook | 205 | official | Rare |
 | DH2 Core Rulebook | 183 | official | Rare |
+| DH2 Core Rulebook, corrected by DH2 Errata and FAQ v1.2<!--corrected--> | 3 | errata | **Rare †** |
 
 ### Description
 
@@ -1070,6 +1071,10 @@ _Source: DH2 Core Rulebook, p. 183_
 <!-- errata -->
 
 ### Errata and FAQ
+
+**What changes:**
+
+- Availability: Rare → Rare †
 
 Table 5–21: Cybernetics (page 182): The entry for Internal Reservoir should be marked †, meaning it is normally available only for tech-adepts of the Adeptus Mechanicus.
 

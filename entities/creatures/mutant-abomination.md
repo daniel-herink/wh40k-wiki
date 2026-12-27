@@ -105,6 +105,8 @@ _Source: DH1 Shattered Hope, p. 25_
 
 ## Errata and FAQ
 
+The profile or table above already has the corrected values; the edition of the book used here prints them.
+
 The Mutant and Mutant Abomination on page 342 should both have Intelligence scores of 18.
 
 _Source: DH1 Errata v3.0, p. 2_

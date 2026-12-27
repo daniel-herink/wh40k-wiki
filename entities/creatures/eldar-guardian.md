@@ -45,6 +45,7 @@ sources:
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
 | [Shuriken Catapult](../weapons/shuriken-catapult.md) | Basic | 80m | S/3/10 | 1d10+4 (R) | 3 | 100 | 1 Full | [Razor Sharp](../qualities/razor-sharp-quality.md), [Reliable](../qualities/reliable-quality.md) |
+| [Shuriken Catapult](../weapons/shuriken-catapult.md) (errata)<!--corrected--> | Basic | 80m | S/3/10 | 1d10+4 (R) | 3 | **120** | 1 Full | [Razor Sharp](../qualities/razor-sharp-quality.md), [Reliable](../qualities/reliable-quality.md) |
 
 ### Special rules
 
@@ -65,6 +66,10 @@ _Source: DH2 Core Rulebook, p. 412–413_
 <!-- errata -->
 
 ## Errata and FAQ
+
+**What changes:**
+
+- Shuriken Catapult, Clip: 100 → 120
 
 Eldar Guardian, Dusk Viper Corsair (page 412): Replace the shuriken catapult weapon profile with the following:
 

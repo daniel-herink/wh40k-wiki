@@ -89,6 +89,7 @@ _Source: RT Into the Storm, p. 185_
 | Weapon | Mounting | Facing | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|---|
 | [Heavy bolter](../weapons/heavy-bolter.md) | Gunner-operated | Front/Right | 150m | –/–/10 | 3d10+1 X | 6 | 100 | 2 Full | [Tearing](../qualities/tearing-quality.md) |
+| [Heavy bolter](../weapons/heavy-bolter.md) (errata)<!--corrected--> | Gunner-operated | Front/Right | 150m | –/–/10 | **2d10+10 X** | 6 | 100 | 2 Full | [Tearing](../qualities/tearing-quality.md) |
 | [Assault cannon](../weapons/assault-cannon.md) | Driver-operated | Front | 150m | –/–/10 | 3d10+6 I | 6 | 300 | 3 Full | [Tearing](../qualities/tearing-quality.md) |
 
 Some variant patterns are armed with a driver-operated assault cannon.
@@ -110,6 +111,10 @@ _Source: DW Rites of Battle, p. 175–176_
 <!-- errata -->
 
 ## Errata and FAQ
+
+**What changes:**
+
+- Heavy bolter, Damage: 3d10+1 X → 2d10+10 X
 
 Land Speeder Weapons (page 174): The damage for the Gunner-operated heavy bolter should be 2d10+10 X.
 

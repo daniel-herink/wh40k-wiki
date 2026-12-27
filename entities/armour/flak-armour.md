@@ -54,6 +54,7 @@ _Source: DW Core Rulebook, p. 167_
 | Source | Page | Authority | Locations | AP | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|
 | DH1 Core Rulebook | 146 | official | Body | 3 | 8 kg | 80 | Scarce |
+| DH1 Core Rulebook, corrected by DH1 Errata v3.0<!--corrected--> | 9 | errata | **Head, Arms, Body, Legs** | 3 | 8 kg | 80 | Scarce |
 | RT Core Rulebook | 139 | official | Arms, Body, Legs | 3 | 8 kg | — | Scarce |
 | BC Core Rulebook | 175 | official | Arms, Body, Legs | 3 | 8 kg | — | Scarce |
 | OW Core Rulebook | 196 | official | Arms, Body, Legs | 3 | 8 kg | — | Scarce |
@@ -131,6 +132,10 @@ _Source: DH1 The Inquisitor's Handbook, p. 182_
 <!-- errata -->
 
 ## Errata and FAQ
+
+**What changes:**
+
+- Flak Cloak, Locations: Body → Head, Arms, Body, Legs
 
 The Flak Cloak on page 145 should cover the following locations: Head, Arms, Legs, Body.
 

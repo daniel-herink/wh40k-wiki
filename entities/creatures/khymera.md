@@ -142,6 +142,8 @@ _Source: RT The Soul Reaver, p. 135_
 
 **Traits:** [Bestial](../traits/bestial.md), [Daemonic](../traits/daemonic.md) (TB 6), Daemonic Presence, [Dark Sight](../traits/dark-sight.md), [Fear](../traits/fear.md) (3), [From Beyond](../traits/from-beyond.md), [Multiple Arms](../traits/multiple-arms.md), [Natural Weapons](../traits/natural-weapons.md), [Phase](../traits/phase.md), [Quadruped](../traits/quadruped.md), [Size](../traits/size.md) (Hulking), [Unnatural Agility](../traits/unnatural-characteristic.md) (2), [Unnatural Toughness](../traits/unnatural-characteristic.md) (3), [Warp Instability](../traits/warp-instability.md)
 
+**Traits (errata):** [Bestial](../traits/bestial.md), [Daemonic](../traits/daemonic.md) (TB 6), Daemonic Presence, [Dark Sight](../traits/dark-sight.md), [Fear](../traits/fear.md) (3), [From Beyond](../traits/from-beyond.md), [Multiple Arms](../traits/multiple-arms.md) (4), [Natural Weapons](../traits/natural-weapons.md), [Phase](../traits/phase.md), [Quadruped](../traits/quadruped.md), [Size](../traits/size.md) (Hulking), [Unnatural Agility](../traits/unnatural-characteristic.md) (2), [Unnatural Toughness](../traits/unnatural-characteristic.md) (3), [Warp Instability](../traits/warp-instability.md)<!--corrected-->
+
 **Threat Rating:** Minion
 
 | Weapon | Class | Damage | Pen | Special |
@@ -164,6 +166,10 @@ _Source: OW Core Rulebook, p. 359_
 <!-- errata -->
 
 ## Errata and FAQ
+
+**What changes:**
+
+- Traits: Multiple Arms becomes Multiple Arms (4)
 
 Khymera (page 358): The value of the Khymera’s Multiple Arms Trait should be 4.
 

@@ -32,7 +32,11 @@ sources:
 
 **Talents:** [Air of Authority](../talents/air-of-authority.md), [Ambidextrous](../talents/ambidextrous.md), [Dual Shot](../talents/dual-shot.md), [Independent Targeting](../talents/independent-targeting.md), [Meditation](../talents/meditation.md), [Rapid Reaction](../talents/rapid-reaction.md), [Sprint](../talents/sprint.md)
 
+**Talents (errata):** [Air of Authority](../talents/air-of-authority.md), [Ambidextrous](../talents/ambidextrous.md), [Independent Targeting](../talents/independent-targeting.md), [Meditation](../talents/meditation.md), [Rapid Reaction](../talents/rapid-reaction.md), [Sprint](../talents/sprint.md), Two-Weapon Wielder (Ranged)<!--corrected-->
+
 **Traits:** [Auto-stabilised](../traits/auto-stabilised.md), [Dark-sight](../traits/dark-sight.md), [Flier](../traits/flyer.md) (12), [Size](../traits/size.md) (Enormous), [Unnatural Strength](../traits/unnatural-characteristic.md) (x2), [Unnatural Toughness](../traits/unnatural-characteristic.md) (x2)
+
+**Traits (errata):** [Auto-stabilised](../traits/auto-stabilised.md), [Dark-sight](../traits/dark-sight.md), [Flier](../traits/flyer.md) (12), [Size](../traits/size.md) (Enormous), Touched by the Fates (2), [Unnatural Strength](../traits/unnatural-characteristic.md) (x2), [Unnatural Toughness](../traits/unnatural-characteristic.md) (x2)<!--corrected-->
 
 **Armour:** [XV8 Crisis Suit](../armour/xv8-crisis-battlesuit.md) (All 9)
 
@@ -64,6 +68,11 @@ _Source: DW Core Rulebook, p. 366–367_
 <!-- errata -->
 
 ## Errata and FAQ
+
+**What changes:**
+
+- Talents: Dual Shot is removed, Two-Weapon Wielder (Ranged) is added
+- Traits: adds Touched by the Fates (2)
 
 Tau Commander (Master) (page 365-366): Add the Two-Weapon Wielder (ranged) Talent and the Touched by the Fates (2) Trait to the Tau Commander Talents and Traits on page 365-366. Remove the Dual Shot Talent from this section.
 

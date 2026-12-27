@@ -73,6 +73,8 @@ _Source: DH2 Enemies Within, p. 52_
 
 ## Errata and FAQ
 
+The profile or table above already has the corrected values; the edition of the book used here prints them.
+
 Repressor Armoured Transport (page 51): Replace the vehicle’s characteristics block with the following:
 
 **Repressor Tracked**

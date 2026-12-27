@@ -45,6 +45,7 @@ sources:
 |---|---|---|---|---|---|---|---|---|
 | Eldar Long Rifle | Basic | 250m | S/–/– | 1d10+12 (E) | 2 | 18 | 1 Full | [Accurate](../qualities/accurate-quality.md), [Felling](../qualities/felling-quality.md) (2), [Reliable](../qualities/reliable-quality.md) |
 | [Shuriken Pistol](../weapons/shuriken-pistol.md) | Pistol | 30m | S/3/– | 1d10+4 (R) | 3 | 50 | 1 Full | [Razor Sharp](../qualities/razor-sharp-quality.md), [Reliable](../qualities/reliable-quality.md) |
+| [Shuriken Pistol](../weapons/shuriken-pistol.md) (errata)<!--corrected--> | Pistol | 30m | S/3/– | 1d10+4 (R) | 3 | **60** | 1 Full | [Razor Sharp](../qualities/razor-sharp-quality.md), [Reliable](../qualities/reliable-quality.md) |
 
 ### Special rules
 
@@ -67,6 +68,10 @@ _Source: DH2 Forgotten Gods, p. 106_
 <!-- errata -->
 
 ## Errata and FAQ
+
+**What changes:**
+
+- Shuriken Pistol, Clip: 50 → 60
 
 NPC Morrinoe, Eldar Ranger (page 105): Replace the shuriken pistol profile with the following:
 

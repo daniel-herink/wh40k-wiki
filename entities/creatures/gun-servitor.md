@@ -56,6 +56,8 @@ _Source: DH1 Core Rulebook, p. 341_
 
 ## Errata and FAQ
 
+The profile or table above already has the corrected values; the edition of the book used here prints them.
+
 The Gun Servitor on page 340 should have the following stats for its twin autoguns: 90m; –/4/20; 1d10+4 I; Pen 0; Tearing; Clip 30; Reload Full.
 
 _Source: DH1 Errata v3.0, p. 2_

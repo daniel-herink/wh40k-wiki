@@ -22,6 +22,7 @@ class: ["Heavy"]
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | DW Rites of Battle | 142 | official | Heavy | 250m | S/–/– | 1d10+2 R | 0 | 5 | Full | [Accurate](../qualities/accurate-quality.md), [Felling](../qualities/felling-quality.md) (1) [Toxic](../qualities/toxic-quality.md) | 4 kg | 25 | — |
+| DW Rites of Battle, corrected by DW Living Errata v1.1<!--corrected--> | 8 | errata | **Basic** | 250m | S/–/– | 1d10+2 R | 0 | 5 | Full | [Accurate](../qualities/accurate-quality.md), [Felling](../qualities/felling-quality.md) (1) [Toxic](../qualities/toxic-quality.md) | 4 kg | 25 | — |
 
 ## Description
 
@@ -34,6 +35,10 @@ _No description in source._
 <!-- errata -->
 
 ## Errata and FAQ
+
+**What changes:**
+
+- Class: Heavy → Basic
 
 Mk.IX Ultra Pattern Sharpshooter’s Rifle (page 141): Class should be “Basic” instead of “Heavy”.
 

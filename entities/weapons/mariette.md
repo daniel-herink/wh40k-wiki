@@ -34,6 +34,8 @@ _Source: DH1 The Inquisitor's Handbook, p. 117 (described under “Mariette Cyli
 
 ## Errata and FAQ
 
+The profile or table above already has the corrected values; the edition of the book used here prints them.
+
 In Table 4-1 Hive World Ranged Weapons on page 121, the correct damage rating for the Armageddon is 1d10+4. The correct damage rating for the Mariette is 2d5+3. The correct Penetration rating for the Hecuter is 0 instead of 2.
 
 _Source: DH1 Errata v3.0, p. 14_

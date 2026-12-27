@@ -23,6 +23,8 @@ sources:
 |---|---|---|---|---|---|---|---|---|
 | 50 | 12 | 42 | 52 (9) | 30 | 26 | 33 | 20 | 14 |
 
+**S (errata):** 42 (7)<!--corrected-->
+
 **Movement:** 3/6/9/18
 
 **Wounds:** 30
@@ -44,6 +46,7 @@ sources:
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
 | [Hellblade](../weapons/hellblade.md) | 1d10+15 R | 0 | [Balanced](../qualities/balanced-quality.md), [Power Field](../qualities/power-field-quality.md), Special |
+| [Hellblade](../weapons/hellblade.md) (errata)<!--corrected--> | 1d10+15 R | **10** | [Balanced](../qualities/balanced-quality.md), [Power Field](../qualities/power-field-quality.md), Special |
 | Flame-blades | 1d10+7 | 3 | [Flame](../qualities/flame-quality.md), [Razor Sharp](../qualities/razor-sharp-quality.md) |
 
 _This weapon deals +2 damage for every death inflicted in combat, resetting after every encounter._
@@ -59,6 +62,11 @@ _Source: BC Core Rulebook, p. 353_
 <!-- errata -->
 
 ## Errata and FAQ
+
+**What changes:**
+
+- Hellblade, Pen: 0 → 10
+- S: 42 → 42 (7)
 
 Brazen Myrmidon: Replace the Hellblade profile with “(1d10+15 R; Pen 10; Balanced, Power Field, weapon deals +2 Damage for each foe it kills).” The Brazen Myrmidon Characteristics line should also indicate a 7 for his Unnatural Strength (+3) Trait.
 

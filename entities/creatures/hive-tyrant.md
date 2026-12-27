@@ -34,6 +34,8 @@ sources:
 
 **Traits:** [Brutal Charge](../traits/brutal-charge.md), [Dark Sight](../traits/dark-sight.md), [Fear](../traits/fear.md) 4 (Terrifying), [Natural Armour](../traits/natural-armour.md) (Bonded Exoskeleton), [Multiple Arms](../traits/multiple-arms.md), [Unnatural Strength](../traits/unnatural-characteristic.md) (×3), [Unnatural Toughness](../traits/unnatural-characteristic.md) (×3), [Improved Natural Weapons](../traits/improved-natural-weapons.md) (Scything Talons), [Shadow in the Warp](../traits/shadow-in-the-warp.md), [Size](../traits/size.md) (Massive), [Synapse Creature](../traits/synapse-creature.md), [Tyranid](../traits/tyranid.md)
 
+**Traits (errata):** [Brutal Charge](../traits/brutal-charge.md), [Dark Sight](../traits/dark-sight.md), [Fear](../traits/fear.md) 4 (Terrifying), [Natural Armour](../traits/natural-armour.md) (Bonded Exoskeleton), [Multiple Arms](../traits/multiple-arms.md), [Unnatural Strength](../traits/unnatural-characteristic.md) (×3), [Unnatural Toughness](../traits/unnatural-characteristic.md) (×3), [Improved Natural Weapons](../traits/improved-natural-weapons.md) (Scything Talons), [Shadow in the Warp](../traits/shadow-in-the-warp.md), [Size](../traits/size.md) (Massive), [Synapse Creature](../traits/synapse-creature.md), Touched by the Fates (2), [Tyranid](../traits/tyranid.md)<!--corrected-->
+
 **Armour:** Bonded Exoskeleton (All 10)
 
 **Gear:** None
@@ -67,6 +69,10 @@ _Source: DW Core Rulebook, p. 370–371_
 <!-- errata -->
 
 ## Errata and FAQ
+
+**What changes:**
+
+- Traits: adds Touched by the Fates (2)
 
 Hive Tyrant (Master) (page 369-370): Add the Touched by the Fates (2) Trait to Hive Tyrant Traits on page 370.
 

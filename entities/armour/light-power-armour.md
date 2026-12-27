@@ -26,6 +26,7 @@ sources:
 |---|---|---|---|---|---|---|---|
 | DH1 Core Rulebook | 146 | official | All | 7 | 40 kg | 8,500 | Very Rare |
 | RT Core Rulebook | 139 | official | All | 7 | 40 kg | — | Very Rare |
+| RT Core Rulebook, corrected by RT Living Errata v1.4<!--corrected--> | 4 | errata | All | 7 | 40 kg | — | **Extremely Rare** |
 | BC Core Rulebook | 175 | official | All | 7 | 40 kg | — | Very Rare |
 | OW Shield of Humanity | 131 | official | All | 7 | 40 kg | — | Near Unique |
 | DH2 Core Rulebook | 168 | official | All | 7 | 40 kg | — | Very Rare |
@@ -55,6 +56,10 @@ _Source: OW Shield of Humanity, p. 131_
 <!-- errata -->
 
 ## Errata and FAQ
+
+**What changes:**
+
+- Availability: Very Rare → Extremely Rare
 
 Light Power Armour and Power Armour Availability (page 138): The Availability for Light Power Armour and Power Armour in Table 5-12: Armour should be changed to Extremely Rare.
 

@@ -29,6 +29,7 @@ sources:
 |---|---|---|---|---|---|---|---|---|---|
 | [Twin-linked lascannon](../weapons/lascannon.md) | — | All | 300m | S/–/– | 6d10+10 E | 10 | 40 | 4 Full | [Twin-linked](../qualities/twin-linked-quality.md) |
 | [Twin-linked heavy bolter](../weapons/heavy-bolter.md) | — | All | 150m | –/–/10 | 3d10+1 X | 6 | 200 | 2 Full | [Twin-linked](../qualities/twin-linked-quality.md), [Tearing](../qualities/tearing-quality.md) |
+| [Twin-linked heavy bolter](../weapons/heavy-bolter.md) (errata)<!--corrected--> | — | All | 150m | –/–/10 | **2d10+10 X** | 6 | 200 | 2 Full | [Twin-linked](../qualities/twin-linked-quality.md), [Tearing](../qualities/tearing-quality.md) |
 | [Storm bolter](../weapons/storm-bolter.md) | Pintle | All | 100m | S/2/4 | 2d10+5 X | 5 | 100 | 2 Full | [Storm](../qualities/storm-quality.md) [Tearing](../qualities/tearing-quality.md) |
 
 ### Special rules
@@ -46,6 +47,10 @@ _Source: DW Rites of Battle, p. 180_
 <!-- errata -->
 
 ## Errata and FAQ
+
+**What changes:**
+
+- Twin-linked heavy bolter, Damage: 3d10+1 X → 2d10+10 X
 
 Razorback APC Weapons (page 179): The damage for the Twin-linked heavy bolter should be 2d10+10 X.
 

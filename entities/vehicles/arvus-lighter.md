@@ -25,6 +25,7 @@ sources:
 |---|---|---|---|---|---|---|---|
 | RT Warpstorm 2: Citadel of Skulls | Spacecraft | 20m / 22 AUs | 1,600 kph/ 5 VUs per Strategic Turn in space | –15 | 30 | Enormous | 24 / 22 / 22 |
 | RT Into the Storm | Spacecraft | 20 m / 22 AUs | 1,600 kph/5 VUs per Strategic Turn in Space | –15 | 30 | Enormous | 24 / 22 / 22 |
+| RT Into the Storm (errata)<!--corrected--> | Spacecraft | **20 m / 10 AUs** | 1,600 kph/5 VUs per Strategic Turn in Space | –15 | 30 | Enormous | 24 / 22 / 22 |
 | DH2 | Aircraft | 1000 m | 1600 kph | –15 | 25 | Massive | 22 / 20 / 20 |
 
 ## Rogue Trader – Warpstorm 2: Citadel of Skulls
@@ -68,6 +69,8 @@ _Source: RT Warpstorm 2: Citadel of Skulls, p. 67_
 | Tactical Speed | Cruising Speed | Manoeuvrability | Structural Integrity | Size |
 |---|---|---|---|---|
 | 20 m / 22 AUs | 1,600 kph/5 VUs per Strategic Turn in Space | –15 | 30 | Enormous |
+
+**Tactical Speed (errata):** 20 m / 10 AUs<!--corrected-->
 
 | Facing | Front | Side | Rear |
 |---|---|---|---|
@@ -134,6 +137,10 @@ _Source: DH2 Enemies Without, p. 57_
 <!-- errata -->
 
 ## Errata and FAQ
+
+**What changes:**
+
+- Tactical Speed: 20 m / 22 AUs → 20 m / 10 AUs
 
 Arvus Lighter (page 180): The Arvus Lighter has a listed speed of 22 AUs. It should have a listed speed of 10 AUs.
 

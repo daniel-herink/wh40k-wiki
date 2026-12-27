@@ -52,6 +52,8 @@ _Source: DH1 Core Rulebook, p. 345_
 
 ## Errata and FAQ
 
+The profile or table above already has the corrected values; the edition of the book used here prints them.
+
 The Scum on page 344 should have an Intelligence of 20.
 
 _Source: DH1 Errata v3.0, p. 2_

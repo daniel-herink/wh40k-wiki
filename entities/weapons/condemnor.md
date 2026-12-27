@@ -22,6 +22,7 @@ class: ["Basic"]
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | DH2 Enemies Within | 44 | official | Basic | 100m | S/–/– | 1d10+4 R | 2 | 1 | 2 Full | [Accurate](../qualities/accurate-quality.md), [Reliable](../qualities/reliable-quality.md) | 8 kg | Rare |
+| DH2 Enemies Within, corrected by DH2 Errata and FAQ v1.2<!--corrected--> | 6 | errata | Basic | 100m | S/–/– | 1d10+4 R | 2 | 1 | 2 Full | [Accurate](../qualities/accurate-quality.md), [Reliable](../qualities/reliable-quality.md) | 8 kg | **Extremely Rare** |
 
 ## Description
 
@@ -36,6 +37,10 @@ _Source: DH2 Enemies Within, p. 43 (described under “Condemnor Combi-boltgun�
 <!-- errata -->
 
 ## Errata and FAQ
+
+**What changes:**
+
+- Availability: Rare → Extremely Rare
 
 Table 2–1: Ranged Weapons (page 43): Replace the Availability for the Condemnor combi-weapon with Extremely Rare.
 

@@ -65,11 +65,13 @@ _Source: DH2 Enemies Within, p. 106_
 
 ## Errata and FAQ
 
+The profile or table above already has the corrected values; the edition of the book used here prints them.
+
 Servant/Starsworn (page 105): Replace the Jellyfish Tendril-Whip profile with the following:
 
 | Weapon | Class | Rng | RoF | Dmg | Pen | Clip | Rld | Wt | Avl | Special |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Jellyfish Tendril-Whip | Melee | 3m | — | 1d10+4 (I), SB | 0 | — | — | 2 Kg | SC | [Crippling](../qualities/crippling-quality.md) (1), [Flexible](../qualities/flexible-quality.md), [Primitive](../qualities/primitive-quality.md) (6) |
+| Jellyfish Tendril-Whip | Melee | 3m | — | 1d10+4 (I); 4 is SB | 0 | — | — | 2 Kg | SC | [Crippling](../qualities/crippling-quality.md) (1), [Flexible](../qualities/flexible-quality.md), [Primitive](../qualities/primitive-quality.md) (6) |
 
 _Source: DH2 Errata and FAQ v1.2, p. 6_
 

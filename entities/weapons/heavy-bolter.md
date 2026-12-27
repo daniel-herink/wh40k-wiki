@@ -41,6 +41,7 @@ aliases: ["Godwyn-De'az Heavy Bolter", "Heavy Bolter (Solar)"]
 | Source | Page | Authority | Mode | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | DH1 Core Rulebook | 131 | official | — | Heavy | 120m | –/–/10 | 2d10 X | 5 | 60 | 2 Full | — | 40 kg | 2,000 | Very Rare |
+| DH1 Core Rulebook, corrected by DH1 Errata v3.0<!--corrected--> | 8 | errata | — | Heavy | 120m | –/–/10 | 2d10 X | 5 | 60 | 2 Full | **[Tearing](../qualities/tearing-quality.md)** | 40 kg | 2,000 | Very Rare |
 | BC Core Rulebook | 155 | official | — | Heavy | 150m | –/–/6 | 1d10+8X | 5 | 60 | Full | [Tearing](../qualities/tearing-quality.md) | 40 kg | — | Very Rare |
 | OW Core Rulebook | 175 | official | — | Heavy | 150m | –/–/6 | 1d10+8 X | 5 | 60 | Full | [Tearing](../qualities/tearing-quality.md) | 40 kg | — | Very Rare |
 | DH2 Core Rulebook | 153 | official | — | Heavy | 150m | –/–/6 | 1d10+8 X | 5 | 60 | Full | [Tearing](../qualities/tearing-quality.md) | 40 kg | — | Very Rare |
@@ -93,6 +94,10 @@ _Source: RT Core Rulebook, p. 123_
 <!-- errata -->
 
 ## Errata and FAQ
+
+**What changes:**
+
+- Special: — → Tearing
 
 On Table 5-7: Ranged Weapons on page 130, all Bolt Weapons should have the [Tearing](../qualities/tearing-quality.md) quality.
 

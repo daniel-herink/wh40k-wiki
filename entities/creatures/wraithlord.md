@@ -23,6 +23,8 @@ sources:
 |---|---|---|---|---|---|---|---|---|
 | 48 | 49 | 85 (16) | 88 (18) | 35 | — | 30 | 44 | — |
 
+**T (errata):** 88 (16)<!--corrected-->
+
 **Movement:** 6/12/18/36
 
 **Wounds:** 70
@@ -36,6 +38,8 @@ sources:
 **Talents:** [Crushing Blow](../talents/crushing-blow.md)
 
 **Traits:** [Auto-Stabilised](../traits/auto-stabilised.md), [From Beyond](../traits/from-beyond.md), [Machine](../traits/machine.md) (13), [Natural Weapons](../traits/natural-weapons.md), [Size](../traits/size.md) (Massive), [Strange Physiology](../traits/strange-physiology.md), [Unnatural Strength](../traits/unnatural-characteristic.md) (x2), [Unnatural Toughness](../traits/unnatural-characteristic.md) (x3), [Unnatural Senses](../traits/unnatural-senses.md) (Sight, Sound), [Wraithsight](../traits/wraithsight.md)
+
+**Traits (errata):** [Auto-Stabilised](../traits/auto-stabilised.md), [From Beyond](../traits/from-beyond.md), [Machine](../traits/machine.md) (13), [Natural Weapons](../traits/natural-weapons.md), [Size](../traits/size.md) (Massive), [Strange Physiology](../traits/strange-physiology.md), [Unnatural Strength](../traits/unnatural-characteristic.md) (x2), [Unnatural Toughness](../traits/unnatural-characteristic.md) (x2), [Unnatural Senses](../traits/unnatural-senses.md) (Sight, Sound), [Wraithsight](../traits/wraithsight.md)<!--corrected-->
 
 **Weapons:** Shuriken Catapult, Flamer, two Wraithlord Fists or one Wraithlord Fist and one Wraithsword. The Wraithlord can also choose a single weapon from the following options: Bright Lance, Eldar Missile Launcher, Scatter Laser, Shuriken Cannon, Starcannon
 
@@ -62,6 +66,11 @@ _Source: RT The Koronus Bestiary, p. 58_
 <!-- errata -->
 
 ## Errata and FAQ
+
+**What changes:**
+
+- Traits: Unnatural Toughness (x3) becomes (x2)
+- T: 88 (18) → 88 (16)
 
 Wraithlord (page 57): The Wraithlord should possess the Unnatural Toughness (x2) Trait instead of the listed Unnatural Toughness (x3) Trait, and the Toughness Bonus listed with its Characteristics should be (16).
 

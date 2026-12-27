@@ -26,6 +26,7 @@ class: ["Basic", "Crisis", "Heavy"]
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | RT Tau Character Guide (as “Missile Pod”) | 36 | official | — | Heavy | 200m | S/–/3 | 2d10+4 X | 6 | 36 | 2 Full | [Blast](../qualities/blast-quality.md) (2) | 25 kg | Extremely Rare |
 | DW Core Rulebook (as “Missile Pod”) | 367 | official | — | Basic | 90m | S/2/– | 2d10+6 X | 5 | — | — | Mounted | — | — |
+| DW Core Rulebook (as “Missile Pod”), corrected by DW Living Errata v1.1<!--corrected--> | 7 | errata | — | Basic | 90m | S/2/– | 2d10+6 X | 5 | — | — | **Arm Weapon Mounting** | — | — |
 | RT Fear and Loathing 1.5.2 (as “Missile Pod”) | 81 | fan | – | Crisis | 90m | S/2/- | 3d10+8X | 6 | — | — | – | — | Extremely Rare |
 
 ## Mounted on
@@ -53,6 +54,10 @@ _Source: RT Fear and Loathing 1.5.2, p. 80 (fan)_
 <!-- errata -->
 
 ## Errata and FAQ
+
+**What changes:**
+
+- Special: Mounted → Arm Weapon Mounting
 
 Table 13-2: Tau Weapons (page 366): Change “Mounted” Special ability of Plasma Rifle and Missile Pod to “Arm Weapon Mounting (see page 156)”.
 

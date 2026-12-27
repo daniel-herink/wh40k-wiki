@@ -33,6 +33,8 @@ sources:
 
 **Traits:** [Armour Plating](../traits/armour-plating.md), [Dark Sight](../traits/dark-sight.md), [Flier](../traits/flyer.md) 20, [Machine](../traits/machine.md) (4), [Size](../traits/size.md) (Scrawny)
 
+**Traits (errata):** [Dark Sight](../traits/dark-sight.md), [Flier](../traits/flyer.md) 20, [Machine](../traits/machine.md) (4), [Size](../traits/size.md) (Scrawny)<!--corrected-->
+
 **Armour:** All 4
 
 **Gear:** Inbuilt vox and cogitator, auspex. Inbuilt grappling units allow it to lift stunned prey as if it had Unnatural Strength (x2), although its speed will significantly decrease based on its load
@@ -52,6 +54,10 @@ _Source: RT Core Rulebook, p. 376_
 <!-- errata -->
 
 ## Errata and FAQ
+
+**What changes:**
+
+- Traits: Armour Plating is removed
 
 Grapplehawk (Falax-Pattern (page 375): This creature’s Traits list the “Armour Plating” Trait. This Trait should be removed.
 

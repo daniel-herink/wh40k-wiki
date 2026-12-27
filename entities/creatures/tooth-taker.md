@@ -46,6 +46,7 @@ sources:
 |---|---|---|---|---|---|---|---|---|
 | [Musket](../weapons/musket.md) | Basic | 30m | S/–/– | 1d10+3 (I) | 0 | 1 | 2 Full | [Inaccurate](../qualities/inaccurate-quality.md), [Primitive](../qualities/primitive-quality.md) (8), [Unreliable](../qualities/unreliable-quality.md) |
 | Heavy Hunting Dagger | Melee | 5m | — | 1d5+5 (R) | 1 | — | — | [Balanced](../qualities/balanced-quality.md), Thrown |
+| Heavy Hunting Dagger (errata)<!--corrected--> | Melee | **—** | — | 1d5+5 (R) | 1 | — | — | [Balanced](../qualities/balanced-quality.md), Thrown |
 
 ### Special rules
 
@@ -67,11 +68,15 @@ _Source: DH2 Enemies Within, p. 84_
 
 ## Errata and FAQ
 
+**What changes:**
+
+- Heavy Hunting Dagger, Range: 5m → —
+
 Tooth Taker (page 83): Replace the Heavy Hunting Dagger profile with the following:
 
 | Weapon | Class | Rng | RoF | Dmg | Pen | Clip | Rld | Wt | Avl | Special |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Heavy Hunting Dagger | Melee | — | — | 1d5+5 (R), 1=SB | 1 | — | — | 2 Kg | AV | [Balanced](../qualities/balanced-quality.md), Thrown |
+| Heavy Hunting Dagger | Melee | — | — | 1d5+5 (R); 5 is 1+SB | 1 | — | — | 2 Kg | AV | [Balanced](../qualities/balanced-quality.md), Thrown |
 
 _Source: DH2 Errata and FAQ v1.2, p. 6_
 

@@ -47,6 +47,7 @@ aliases: ["Bolt Pistol (Ceres)", "Bolt Pistol (Footfall)", "Garm Pattern", "Garm
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | DH1 Core Rulebook | 131 | official | Pistol | 30m | S/2/– | 1d10+5 X | 4 | 8 | Full | — | 3.5 kg | 250 | Rare |
+| DH1 Core Rulebook, corrected by DH1 Errata v3.0<!--corrected--> | 8 | errata | Pistol | 30m | S/2/– | 1d10+5 X | 4 | 8 | Full | **[Tearing](../qualities/tearing-quality.md)** | 3.5 kg | 250 | Rare |
 | BC Core Rulebook | 155 | official | Pistol | 30m | S/2/– | 1d10+5X | 4 | 8 | Full | [Tearing](../qualities/tearing-quality.md) | 3.5 kg | — | Very Rare |
 | OW Core Rulebook | 175 | official | Pistol | 30m | S/2/– | 1d10+5 X | 4 | 8 | Full | [Tearing](../qualities/tearing-quality.md) | 3.5 kg | — | Very Rare |
 | DH2 Core Rulebook | 153 | official | Pistol | 30m | S/2/– | 1d10+5 X | 4 | 8 | Full | [Tearing](../qualities/tearing-quality.md) | 3.5 kg | — | Very Rare |
@@ -130,6 +131,10 @@ _Source: OW Hammer of the Emperor, p. 113_
 <!-- errata -->
 
 ## Errata and FAQ
+
+**What changes:**
+
+- Special: — → Tearing
 
 On Table 5-7: Ranged Weapons on page 130, all Bolt Weapons should have the [Tearing](../qualities/tearing-quality.md) quality.
 

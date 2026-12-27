@@ -22,6 +22,7 @@ Discipline: [Telepathy](../psychic-disciplines/telepathy.md)
 | Source | Page | Authority | XP cost | Prerequisites | Action | Focus Power | Range | Sustained | Subtype |
 |---|---|---|---|---|---|---|---|---|---|
 | RT Core Rulebook | 164 | official | 200 | — | N/A | None | — | N/A | — |
+| RT Core Rulebook, corrected by RT Living Errata v1.4<!--corrected--> | 5 | errata | 200 | — | **Half Action** | **Willpower** | — | **Yes** | — |
 
 ## Who can take it
 
@@ -38,6 +39,12 @@ _Source: RT Core Rulebook, p. 164_
 <!-- errata -->
 
 ## Errata and FAQ
+
+**What changes:**
+
+- Action: N/A → Half Action
+- Focus Power: None → Willpower
+- Sustained: N/A → Yes
 
 Mind’s Eye (page 163): In Table 6-4: Telepathic Communication Techniques, Mind’s Eye should have a Focus Time of “Half Action,” “Yes” in the Sustain column, and “Willpower” in the [Focus Power Test](../psychic-rules/using-psychic-powers.md) column. In the Technique’s entry on that page, its Focus Power Test should read: “Willpower.”
 

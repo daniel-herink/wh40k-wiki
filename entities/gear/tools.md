@@ -785,6 +785,7 @@ _Source: DH1 Blood of Martyrs, p. 120_
 | DW Core Rulebook | 172 | official | – | — | — | 1 | – |
 | BC Core Rulebook | 187 | official | — | — | Average | — | — |
 | DH2 Core Rulebook | 171 | official | 0 kg | — | Plentiful | — | — |
+| DH2 Core Rulebook, corrected by DH2 Errata and FAQ v1.2<!--corrected--> | 3 | errata | **—** | — | Plentiful | — | — |
 
 ### Description
 
@@ -815,6 +816,10 @@ _Source: DH2 Core Rulebook, p. 171_
 <!-- errata -->
 
 ### Errata and FAQ
+
+**What changes:**
+
+- Wt: 0 kg → —
 
 Table 5–14: Clothing and Personal Gear (page 170): Replace the Weight entry for the chrono with “—”
 

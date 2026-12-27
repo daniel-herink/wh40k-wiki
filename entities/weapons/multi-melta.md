@@ -68,6 +68,7 @@ _Source: OW Core Rulebook, p. 181_
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | RT Core Rulebook | 119 | official | Heavy | 60m | S/3/– | 4d10+5 E | 13 | 10 | 2 Full | [Blast](../qualities/blast-quality.md) (1) | 40 kg | Very Rare |
+| RT Core Rulebook, corrected by RT Living Errata v1.4<!--corrected--> | 3 | errata | Heavy | 60m | **S/–/–** | 4d10+5 E | 13 | 10 | 2 Full | [Blast](../qualities/blast-quality.md) (1) | 40 kg | Very Rare |
 
 ### Description
 
@@ -86,6 +87,10 @@ _Source: DW Core Rulebook, p. 147; same text in DH1 Daemon Hunter, p. 131_
 <!-- errata -->
 
 ## Errata and FAQ
+
+**What changes:**
+
+- RoF: S/3/– → S/–/–
 
 Mars Multi-Melta (page 118): In Table 5-4: Ranged Weapons, the Mars Pattern Multi-Melta is listed as having a Rate of Fire of S/3/—. This should be S/—/—. (It has no Semi-automatic Rate of Fire).
 

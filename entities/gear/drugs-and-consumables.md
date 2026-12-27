@@ -1054,6 +1054,8 @@ _Source: DH1 The Inquisitor's Handbook, p. 130 (described under “Night Dust”
 
 ### Errata and FAQ
 
+The profile or table above already has the corrected values; the edition of the book used here prints them.
+
 In the Hive Consumables, Drugs and Services table on page 131, the correct cost of Night Dust is 25 per dose.
 
 _Source: DH1 Errata v3.0, p. 14_
@@ -1077,6 +1079,7 @@ _Source: RT The Soul Reaver, p. 119_
 | Source | Page | Authority | Wt | Cost | Availability |
 |---|---|---|---|---|---|
 | DH1 Core Rulebook | 149 | official | — | 285 | Rare |
+| DH1 Core Rulebook, corrected by DH1 Errata v3.0<!--corrected--> | 9 | errata | — | **28** | Rare |
 | RT Core Rulebook | 143 | official | — | — | Rare |
 | BC Core Rulebook | 184 | official | — | — | Rare |
 | OW Core Rulebook | 199 | official | – | — | Rare |
@@ -1120,6 +1123,10 @@ _Source: DH2 Core Rulebook, p. 174_
 <!-- errata -->
 
 ### Errata and FAQ
+
+**What changes:**
+
+- Cost: 285 → 28
 
 On Table 5-14: Drugs and Consumables on page 148, Obscura has a price of 285. The price should be 28.
 
@@ -1760,6 +1767,8 @@ _Source: DH1 The Inquisitor's Handbook, p. 106 (described under “Styger Milk, 
 <!-- errata -->
 
 ### Errata and FAQ
+
+The profile or table above already has the corrected values; the edition of the book used here prints them.
 
 In the Feral and Feudal Consumables and Services table on page 106, the correct cost for Styger Milk is 75 and the correct cost for a Guide is 15 per standard week.
 

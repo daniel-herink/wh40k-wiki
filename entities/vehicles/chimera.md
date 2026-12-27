@@ -113,8 +113,10 @@ _Source: OW Core Rulebook, p. 218–219_
 | [Heavy Bolter](../weapons/heavy-bolter.md) † | Heavy | 150m | –/–/6 | 1d10+8 (X) | 5 | 60 | 2 Full | [Tearing](../qualities/tearing-quality.md) |
 | [Autocannon](../weapons/autocannon.md) † | Heavy | 300m | S/3/– | 3d10+8 (I) | 6 | 40 | 2 Full | [Reliable](../qualities/reliable-quality.md) |
 | [Heavy Flamer](../weapons/heavy-flamer.md) † | Heavy | 90m | S/2/4 | 1d10+5 (E) | 4 | 20 | 2 Full | [Flame](../qualities/flame-quality.md), [Spray](../qualities/spray-quality.md) |
+| [Heavy Flamer](../weapons/heavy-flamer.md) † (errata)<!--corrected--> | Heavy | **30m** | **S/–/–** | 1d10+5 (E) | 4 | 20 | 2 Full | [Flame](../qualities/flame-quality.md), [Spray](../qualities/spray-quality.md) |
 | [Heavy Bolter](../weapons/heavy-bolter.md) †† | Heavy | 150m | –/–/6 | 1d10+8 (X) | 5 | 60 | 2 Full | [Tearing](../qualities/tearing-quality.md) |
 | [Heavy Flamer](../weapons/heavy-flamer.md) †† | Heavy | 90m | S/2/4 | 1d10+5 (E) | 4 | 20 | 2 Full | [Flame](../qualities/flame-quality.md), [Spray](../qualities/spray-quality.md) |
+| [Heavy Flamer](../weapons/heavy-flamer.md) †† (errata)<!--corrected--> | Heavy | **30m** | **S/–/–** | 1d10+5 (E) | 4 | 20 | 2 Full | [Flame](../qualities/flame-quality.md), [Spray](../qualities/spray-quality.md) |
 | [Storm Bolter](../weapons/storm-bolter.md) ††† | Basic | 90m | S/2/4 | 1d10+5 (X) | 4 | 60 | Full | [Storm](../qualities/storm-quality.md), [Tearing](../qualities/tearing-quality.md) |
 | [Heavy Stubber](../weapons/heavy-stubber.md) ††† | Heavy | 100m | –/–/8 | 1d10+4 (I) | 3 | 80 | 2 Full | — |
 | [Lasgun](../weapons/lasgun.md) | Basic | 100m | S/3/– | 1d10+3 (E) | 0 | 60 | 1 Full | [Reliable](../qualities/reliable-quality.md) |
@@ -142,6 +144,11 @@ _Source: DH2 Core Rulebook, p. 192–193_
 <!-- errata -->
 
 ## Errata and FAQ
+
+**What changes:**
+
+- Heavy Flamer, Range: 90m → 30m
+- Heavy Flamer, RoF: S/2/4 → S/–/–
 
 Chimera tank (page 191): The heavy flamer weapon profiles should be replaced with the following:
 

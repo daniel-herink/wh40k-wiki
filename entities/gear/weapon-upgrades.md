@@ -782,6 +782,8 @@ _No description in source._
 
 ### Errata and FAQ
 
+The profile or table above already has the corrected values; the edition of the book used here prints them.
+
 The table on page 179 should have the following changes: The name of the table should be Table 6-3: War Zone Weapon Upgrades, and the Hellgun Capacitor should be added with a cost of 50/full clip and an availability of Rare.
 
 _Source: DH1 Errata v3.0, p. 14_

@@ -28,6 +28,7 @@ sources:
 | DH1 | 25 | 0 | 62 | 65 | 11 | 12 | 41 | 38 | 10 | 22 | 4/8/12/24 | None (Head 4, Body 4, Legs 2) | Xenos Minima |
 | OW | 24 | 01 | 61 (8) | 60 (8) | 19 | 11 | 26 | 33 | 08 | 18 | 6/12/18/36 | Thick hide (3) | Minion |
 | DH2 | 34 | — | 46 (5) | 49 (7) | 37 | 04 | 40 | 21 | — | 36 | 5/10/15/30 | — all | Troop, 5 |
+| DH2 (errata)<!--corrected--> | 34 | — | 46 (5) | 49 (7) | 37 | 04 | 40 | 21 | — | 36 | **8/16/24/48** | — all | **Troop, 20** |
 
 A number in brackets is the characteristic bonus printed in the book, where it is not simply the tens digit.
 
@@ -121,15 +122,21 @@ _Source: OW Hammer of the Emperor, p. 139–140_
 
 **Movement:** 5/10/15/30
 
+**Movement (errata):** 8/16/24/48<!--corrected-->
+
 **Wounds:** 36
 
 **Threat:** 5
+
+**Threat (errata):** 20<!--corrected-->
 
 **Armour:** none, total defence 7
 
 **Talents:** [Thunder Charge](../talents/thunder-charge.md)
 
 **Traits:** [Deadly Natural Weapons](../traits/deadly-natural-weapons.md), [Quadruped](../traits/quadruped.md), [Size](../traits/size.md) (6), [Unnatural Strength](../traits/unnatural-characteristic.md) (1), [Unnatural Toughness](../traits/unnatural-characteristic.md) (3)
+
+**Traits (errata):** Bestial, [Deadly Natural Weapons](../traits/deadly-natural-weapons.md), [Quadruped](../traits/quadruped.md), [Size](../traits/size.md) (6), [Unnatural Strength](../traits/unnatural-characteristic.md) (1), [Unnatural Toughness](../traits/unnatural-characteristic.md) (3)<!--corrected-->
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
@@ -147,6 +154,12 @@ _Source: DH2 Core Rulebook, p. 401–402_
 
 ## Errata and FAQ
 
+**What changes:**
+
+- Movement: 5/10/15/30 → 8/16/24/48
+- Threat: 5 → 20
+- Traits: adds Bestial
+
 Grox (page 401): Replace the NPC profile with the following:
 
 | Wounds | WS | BS | S | T | Ag | Int | Per | WP | Fel | Ifl |
@@ -157,11 +170,11 @@ Grox (page 401): Replace the NPC profile with the following:
 
 **Threat:** 20
 
-**Armour:** 7 on all locations
+**Armour:** none, total defence 7
 
 | Weapon | Class | Rng | RoF | Dmg | Pen | Clip | Rld | Wt | Avl | Special |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Horns and Claws | Melee | — | — | 2d10+5 (I), SB | 0 | — | — | — | — | [Tearing](../qualities/tearing-quality.md) |
+| Horns and Claws | Melee | — | — | 2d10+5 (I); 5 is SB | 0 | — | — | — | — | [Tearing](../qualities/tearing-quality.md) |
 
 Replace the Traits entry with the following: Bestial, Deadly Natural Weapons, Quadruped, Size (6), Unnatural Strength (1), Unnatural Toughness (3)
 

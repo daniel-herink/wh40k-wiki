@@ -23,6 +23,7 @@ class: ["Melee"]
 |---|---|---|---|---|---|---|---|---|---|
 | RT Faith and Coin | 90 | official | Melee | 5m | 2d10+3 R | 0 | [Flexible](../qualities/flexible-quality.md), [Primitive](../qualities/primitive-quality.md), [Sanctified](../qualities/sanctified-quality.md), [Snare](../qualities/snare-quality.md), [Tearing](../qualities/tearing-quality.md) | 4 kg | Extremely Rare |
 | DH2 Enemies Within | 47 | official | Melee | – | 1d10+8 R | 2 | [Crippling](../qualities/crippling-quality.md) (2), [Flexible](../qualities/flexible-quality.md), [Primitive](../qualities/primitive-quality.md) (8), [Snare](../qualities/snare-quality.md) (2) | 3 kg | Rare |
+| DH2 Enemies Within, corrected by DH2 Errata and FAQ v1.2<!--corrected--> | 6 | errata | Melee | – | **1d10+3 R** | 2 | **[Crippling](../qualities/crippling-quality.md) (2), [Flexible](../qualities/flexible-quality.md), [Primitive](../qualities/primitive-quality.md) (8), [Snare](../qualities/snare-quality.md) (0)** | 3 kg | **Very Rare** |
 
 ## Description
 
@@ -43,6 +44,12 @@ _Source: DH2 Enemies Within, p. 46_
 <!-- errata -->
 
 ## Errata and FAQ
+
+**What changes:**
+
+- Dam: 1d10+8 R → 1d10+3 R
+- Special: Crippling (2), Flexible, Primitive (8), Snare (2) → Crippling (2), Flexible, Primitive (8), Snare (0)
+- Availability: Rare → Very Rare
 
 Flail of Chastisement (page 45): Replace the second paragraph with the following: “The flail breaks off long strands of barbed metal with each successful attack, tangling the target with painful hooks. A target who escapes from this weapon’s [Snare](../qualities/snare-quality.md) quality is no longer affected by its [Crippling](../qualities/crippling-quality.md) quality.”
 

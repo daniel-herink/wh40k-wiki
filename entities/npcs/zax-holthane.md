@@ -45,7 +45,9 @@ sources:
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
 | [Bolt Pistol](../weapons/bolt-pistol.md) | Pistol | 30m | S/2/– | 1d10+6 (X) | 5 | 8 | 1 Full | [Tearing](../qualities/tearing-quality.md) |
+| [Bolt Pistol](../weapons/bolt-pistol.md) (errata)<!--corrected--> | Pistol | 30m | S/2/– | **1d10+5 (X)** | **4** | 8 | 1 Full | [Tearing](../qualities/tearing-quality.md) |
 | [Autopistol](../weapons/autopistol.md) | Pistol | 30m | S/–/6 | 1d10+2 (I) | 0 | 18 | 1 Full | — |
+| [Autopistol](../weapons/autopistol.md) (errata)<!--corrected--> | Pistol | 30m | S/–/6 | **1d10+3 (I)** | **1** | 18 | 1 Full | — |
 
 ### Special rules
 
@@ -62,6 +64,13 @@ _Source: DH2 Core Rulebook, p. 439_
 <!-- errata -->
 
 ## Errata and FAQ
+
+**What changes:**
+
+- Bolt Pistol, Damage: 1d10+6 (X) → 1d10+5 (X)
+- Bolt Pistol, Pen: 5 → 4
+- Autopistol, Damage: 1d10+2 (I) → 1d10+3 (I)
+- Autopistol, Pen: 0 → 1
 
 NPC Zax Holthane (page 438): Replace the weapon profiles with the following:
 

@@ -106,6 +106,7 @@ _Source: DH1 Creatures Anathema, p. 79–80_
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
 | [Avenger Shuriken Catapult](../weapons/avenger-shuriken-catapult.md) | Basic | 120m | S/3/10 | 1d10+4 (R) | 3 | 100 | 1 Full | [Razor Sharp](../qualities/razor-sharp-quality.md), [Reliable](../qualities/reliable-quality.md) |
+| [Avenger Shuriken Catapult](../weapons/avenger-shuriken-catapult.md) (errata)<!--corrected--> | Basic | 120m | S/3/10 | 1d10+4 (R) | 3 | **120** | 1 Full | [Razor Sharp](../qualities/razor-sharp-quality.md), [Reliable](../qualities/reliable-quality.md) |
 | Eldar Sword | Melee | — | — | 1d10+5 (R) | 1 | — | — | [Balanced](../qualities/balanced-quality.md) |
 
 #### Special rules
@@ -125,6 +126,10 @@ _Source: DH2 Core Rulebook, p. 415_
 <!-- errata -->
 
 ## Errata and FAQ
+
+**What changes:**
+
+- Avenger Shuriken Catapult, Clip: 100 → 120
 
 Dire Avenger (page 414): Replace the Avenger shuriken catapult weapon profile with the following:
 

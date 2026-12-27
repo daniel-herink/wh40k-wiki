@@ -44,6 +44,7 @@ sources:
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
 | Shard [Hand Cannon](../weapons/hand-cannon.md) | Pistol | 60m | S/–/– | 1d10+8 (R) | 2 | 4 | 2 Full | [Tearing](../qualities/tearing-quality.md) |
+| Shard [Hand Cannon](../weapons/hand-cannon.md) (errata)<!--corrected--> | Pistol | **20m** | S/–/– | 1d10+8 (R) | **1** | 4 | 2 Full | [Tearing](../qualities/tearing-quality.md) |
 | Xenos Blade | Melee | — | — | 1d10+6 (R) | 2 | — | — | [Balanced](../qualities/balanced-quality.md), [Felling](../qualities/felling-quality.md) (3) |
 
 ### Special rules
@@ -63,6 +64,11 @@ _Source: DH2 Forgotten Gods, p. 49_
 <!-- errata -->
 
 ## Errata and FAQ
+
+**What changes:**
+
+- Shard Hand Cannon, Range: 60m → 20m
+- Shard Hand Cannon, Pen: 2 → 1
 
 NPC Frohrn the Slayer (page 48): Replace the Shard Hand Cannon profile with the following:
 

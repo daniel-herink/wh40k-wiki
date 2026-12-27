@@ -43,6 +43,8 @@ Same text in: DW Core Rulebook, p. 117.
 
 ## Errata and FAQ
 
+The profile or table above already has the corrected values; the edition of the book used here prints them.
+
 Electro Graft Use (page 91): In Table 4-1: Talents the Prerequisite for Electro Graft Use should be Mechanicus Implants.
 
 _Source: RT Living Errata v1.4, p. 3_

@@ -46,6 +46,7 @@ sources:
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
 | Ceremonial Crozius | Melee | 1d10+7 (I) | 0 | [Balanced](../qualities/balanced-quality.md), [Concussive](../qualities/concussive-quality.md) (1) |
+| Ceremonial Crozius (errata)<!--corrected--> | Melee | **1d10+4 (I)** | 0 | **[Balanced](../qualities/balanced-quality.md), [Concussive](../qualities/concussive-quality.md) (2)** |
 
 ### Special rules
 
@@ -63,11 +64,16 @@ _Source: DH2 Forgotten Gods, p. 107–108_
 
 ## Errata and FAQ
 
+**What changes:**
+
+- Ceremonial Crozius, Damage: 1d10+7 (I) → 1d10+4 (I)
+- Ceremonial Crozius, Special: Balanced, Concussive (1) → Balanced, Concussive (2)
+
 NPC Confessor Graves (page 107): Replace the Ceremonial Crozius profile with the following:
 
 | Weapon | Class | Rng | RoF | Dmg | Pen | Clip | Rld | Wt | Avl | Special |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Ceremonial Crozius | Melee | — | — | 1d10+4 (I), 1+SB | 0 | — | — | 6 Kg | RA | [Balanced](../qualities/balanced-quality.md), [Concussive](../qualities/concussive-quality.md) (2) |
+| Ceremonial Crozius | Melee | — | — | 1d10+4 (I); 4 is 1+SB | 0 | — | — | 6 Kg | RA | [Balanced](../qualities/balanced-quality.md), [Concussive](../qualities/concussive-quality.md) (2) |
 
 _Source: DH2 Errata and FAQ v1.2, p. 5_
 

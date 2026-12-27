@@ -1177,6 +1177,7 @@ _No description in source._
 |---|---|---|---|---|---|
 | RT Faith and Coin | 93 | official | Extremely Rare | — | — |
 | DW Core Rulebook | 160 | official | — | 5 | – |
+| DW Core Rulebook, corrected by DW Living Errata v1.1<!--corrected--> | 3 | errata | — | **15** | – |
 
 ### Description
 
@@ -1193,6 +1194,10 @@ _Source: DW Core Rulebook, p. 160_
 <!-- errata -->
 
 ### Errata and FAQ
+
+**What changes:**
+
+- Req: 5 → 15
 
 Special Issue Ammunition (page 159): The correct requisition cost for Kraken rounds is 15, not 5.
 

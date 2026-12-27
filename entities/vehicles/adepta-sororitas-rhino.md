@@ -67,6 +67,8 @@ _Source: DH2 Enemies Within, p. 51_
 
 ## Errata and FAQ
 
+The profile or table above already has the corrected values; the edition of the book used here prints them.
+
 Adepta Sororitas Rhino (page 50): Replace the vehicle’s characteristics block with the following:
 
 **Adepta Sororitas Rhino Tracked**

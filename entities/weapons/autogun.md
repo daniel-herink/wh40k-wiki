@@ -43,6 +43,7 @@ aliases: ["Alcher Mark IV", "Alcher Mark IV Combat Autogun"]
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | DH1 Core Rulebook | 131 | official | Basic | 90m | S/3/10 | 1d10+3 I | 0 | 30 | Full | — | 3.5 kg | 100 | Average | — | — |
 | RT Core Rulebook | 119 | official | Basic | 90m | S/3/10 | 1d10+3 I | 0 | 30 | 2 Full | – | 3.5 kg | — | Average | — | — |
+| RT Core Rulebook, corrected by RT Living Errata v1.4<!--corrected--> | 3 | errata | Basic | 90m | S/3/10 | 1d10+3 I | 0 | 30 | **Full** | – | 3.5 kg | — | Average | — | — |
 | DW Core Rulebook | 146 | official | Basic | 90m | S/3/10 | 1d10+3 I | 0 | 30 | 2 Full | – | 3.5 kg | — | — | N/A | – |
 | BC Core Rulebook | 155 | official | Basic | 100m | S/3/10 | 1d10+3 I | 0 | 30 | Full | — | 5 kg | — | Average | — | — |
 | OW Core Rulebook | 175 | official | Basic | 100m | S/3/10 | 1d10+3 I | 0 | 30 | Full | — | 5 kg | — | Average | — | — |
@@ -101,6 +102,10 @@ _Source: DH1 The Inquisitor's Handbook, p. 176 (described under “Alcher Mark I
 <!-- errata -->
 
 ## Errata and FAQ
+
+**What changes:**
+
+- Rld: 2 Full → Full
 
 Autogun (page 118): In Table 5-4: Ranged Weapons, the Autogun should have a reload time of “Full.”
 

@@ -21,19 +21,19 @@ from page_io import write_page  # noqa: E402
 ROOT = Path(__file__).resolve().parent.parent
 FIELDS = r"Rng|RoF|Dmg|Pen|Clip|Rld|Wt|Avl|Special"
 GROX = ("| Wounds | WS | BS | S | T | Ag | Int | Per | WP | Fel | Ifl |\n|---|---|---|---|---|---|---|---|---|---|---|\n| 36 | 34 | — | 46 (5) | 49 (7) | 37 | 04 | 40 | 21 | — | — |\n\n"
-        "**Movement:** Half 8, Full 16, Charge 24, Run 48\n\n**Threat:** 20\n\n**Armour:** 7 on all locations\n\n"
-        "| Weapon | Class | Rng | RoF | Dmg | Pen | Clip | Rld | Wt | Avl | Special |\n|---|---|---|---|---|---|---|---|---|---|---|\n| Horns and Claws | Melee | — | — | 2d10+5 (I), SB | 0 | — | — | — | — | Tearing |")      # read from the page image
+        "**Movement:** Half 8, Full 16, Charge 24, Run 48\n\n**Threat:** 20\n\n**Armour:** none, total defence 7\n\n"
+        "| Weapon | Class | Rng | RoF | Dmg | Pen | Clip | Rld | Wt | Avl | Special |\n|---|---|---|---|---|---|---|---|---|---|---|\n| Horns and Claws | Melee | — | — | 2d10+5 (I); 5 is SB | 0 | — | — | — | — | Tearing |")      # read from the page image
 VEHICLE = re.compile(r"(FRONT|SIDE|REAR|Cruising Speed|Tactical Speed|Manoeuvrability|Size|Avl|Carrying Capacity|Integrity|Threat|Crew|Vehicle Traits): ")
 
 
 def weapon(xs):
-    """The lines of a DH2 weapon card -> table. "SB" is printed small beside the damage (page images); the text layer has it in front of Rng."""
+    """The lines of a DH2 weapon card -> table. "SB" is printed small beside the damage (page images) and says what the bonus is made of: "+4" with "1+SB" at SB 3. The text layer has it in front of Rng."""
     t = " ".join(x.strip("*") for x in xs)
     m = re.match(r"(?:Class (Melee|Pistol|Basic|Heavy) (.*?)|(.*?) Class (Melee|Pistol|Basic|Heavy)) (?:(\d?[+=]?SB) )?Rng ", t)
     if not m:
         return None
     v = {k: x.strip() for k, x in re.findall(rf"\b({FIELDS}):? (.*?)(?= (?:{FIELDS}):? |$)", t[m.end() - 4:])}
-    v["Dmg"] = re.sub(r" ?\+ ?", "+", v["Dmg"]) + (f", {m[5]}" if m[5] else "")
+    v["Dmg"] = re.sub(r" ?\+ ?", "+", v["Dmg"]) + (f"; {re.search(r'[+] ?(\d+)', v['Dmg'])[1]} is {m[5].replace('=', '+')}" if m[5] else "")
     cols = FIELDS.split("|")
     return "| Weapon | Class | " + " | ".join(cols) + " |\n" + "|---" * (len(cols) + 2) + f"|\n| {m[2] or m[3]} | {m[1] or m[4]} | " + " | ".join(v.get(c) or "—" for c in cols) + " |"
 

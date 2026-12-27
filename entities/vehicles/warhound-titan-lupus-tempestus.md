@@ -25,6 +25,8 @@ sources:
 |---|---|---|---|---|
 | 16m | 58kph | +0 | 90 | Massive |
 
+**Structural Integrity (errata):** 100<!--corrected-->
+
 | Facing | Front | Side | Rear |
 |---|---|---|---|
 | Armour | 50 | 45 | 45 |
@@ -82,6 +84,10 @@ _Source: DW Rites of Battle, p. 187_
 <!-- errata -->
 
 ## Errata and FAQ
+
+**What changes:**
+
+- Structural Integrity: 90 → 100
 
 Warhound Titan Lupus Tempestus (page 186): The Structural Integrity should be 100.
 

@@ -37,7 +37,11 @@ sources:
 
 **Talents:** [Furious Assault](../talents/furious-assault.md), [Thunder Charge](../talents/thunder-charge.md), [Warp Sense](../talents/warp-sense.md)
 
+**Talents (errata):** Devastating Assault, [Thunder Charge](../talents/thunder-charge.md), [Warp Sense](../talents/warp-sense.md)<!--corrected-->
+
 **Traits:** [Baneful Presence](../traits/baneful-presence.md) (20), [Daemonic](../traits/daemonic.md) (3), [Dark-sight](../traits/dark-sight.md), [Fear](../traits/fear.md) (2), [From Beyond](../traits/from-beyond.md), Hover, [Size](../traits/size.md) (5), [Psyker](../traits/psyker.md) (PR 4), [Unnatural Strength](../traits/unnatural-characteristic.md) (3)
+
+**Traits (errata):** [Baneful Presence](../traits/baneful-presence.md) (20), [Daemonic](../traits/daemonic.md) (3), [Dark-sight](../traits/dark-sight.md), [Fear](../traits/fear.md) (2), [From Beyond](../traits/from-beyond.md), Hover (1), [Size](../traits/size.md) (5), [Psyker](../traits/psyker.md) (PR 4), [Unnatural Strength](../traits/unnatural-characteristic.md) (3)<!--corrected-->
 
 **Gear:** Rune-inscribed flesh armour, chains, and xenos talismans
 
@@ -46,6 +50,7 @@ sources:
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
 | Claws | Melee | 1d10+10 (I) | 2 | [Crippling](../qualities/crippling-quality.md) (3) |
+| Claws (errata)<!--corrected--> | Melee | **1d10+10 (R)** | 2 | [Crippling](../qualities/crippling-quality.md) (3) |
 
 ### Special rules
 
@@ -67,11 +72,17 @@ _Source: DH2 Core Rulebook, p. 438_
 
 ## Errata and FAQ
 
+**What changes:**
+
+- Claws, Damage: 1d10+10 (I) → 1d10+10 (R)
+- Talents: Furious Assault becomes Devastating Assault
+- Traits: Hover becomes Hover (1)
+
 NPC The Daemonhost Suvfaerus (page 437): Replace the talents entry with “Devastating Assault, Thunder Charge, Warp Sense” Replace the Traits entry with “Baneful Presence (20), Daemonic † (3), Dark-sight, Fear (2), From Beyond, Hover (1), Size (5), Psyker (PR 4), Unnatural Strength (3)” Replace the Claws weapon profile with the following:
 
 | Weapon | Class | Rng | RoF | Dmg | Pen | Clip | Rld | Wt | Avl | Special |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Claws | Melee | — | — | 1d10+10 (R), 2+SB | 2 | — | — | — | — | [Crippling](../qualities/crippling-quality.md) (3) |
+| Claws | Melee | — | — | 1d10+10 (R); 10 is 2+SB | 2 | — | — | — | — | [Crippling](../qualities/crippling-quality.md) (3) |
 
 _Source: DH2 Errata and FAQ v1.2, p. 5_
 

@@ -43,6 +43,7 @@ sources:
 | Turbo-laser | Gunner-operated | Front | 750m | S/–/– | 4d10+30 E | 20 | 5 | — | cannot be reloaded in flight, [Blast](../qualities/blast-quality.md) (8), [Felling](../qualities/felling-quality.md) (2) |
 | [Hellstrike missiles](../weapons/hellstrike-missiles.md) | Co-pilot-operated | Front | 1000m | S/–/– | 4d10+6 X | 10 | — | — | each missile can only be fired once, [Blast](../qualities/blast-quality.md) (1) |
 | [Twin-linked heavy bolters](../weapons/heavy-bolter.md) | — | Front/Left or Front/ Right | 150m | –/–/10 | 3d10+1 X | 6 | 200 | 2 Full | [Twin-linked](../qualities/twin-linked-quality.md), [Tearing](../qualities/tearing-quality.md), ** |
+| [Twin-linked heavy bolters](../weapons/heavy-bolter.md) (errata)<!--corrected--> | — | Front/Left or Front/ Right | 150m | –/–/10 | **2d10+10 X** | 6 | 200 | 2 Full | [Twin-linked](../qualities/twin-linked-quality.md), [Tearing](../qualities/tearing-quality.md), ** |
 
 *These weapons can either be operated by the co-pilot, gunner, or the gunship’s Machine Spirit, which has a BS of 40. The co-pilot selects targets for these weapons, and should roll for them, using the Machine Spirit’s Ballistic Skill. **This weapon system counts as two separate weapons in all respects, except that both weapons can be fired by one person and are under the same targeting restrictions as a single weapon. Roll to hit with each weapon separately.
 
@@ -63,6 +64,10 @@ _Source: DW Rites of Battle, p. 184_
 <!-- errata -->
 
 ## Errata and FAQ
+
+**What changes:**
+
+- Twin-linked heavy bolters, Damage: 3d10+1 X → 2d10+10 X
 
 Thunderhawk Gunship Weapons (page 183): The damage for the Twin-linked heavy bolter should be 2d10+10 X.
 

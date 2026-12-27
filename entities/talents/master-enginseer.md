@@ -55,6 +55,8 @@ _Source: OW Core Rulebook, p. 149_
 
 ## Errata and FAQ
 
+The profile or table above already has the corrected values; the edition of the book used here prints them.
+
 Master Enginseer (page 92): The Tech Use Prerequisite for Master Enginseer in is +10. It should be +20.
 
 _Source: RT Living Errata v1.4, p. 3_

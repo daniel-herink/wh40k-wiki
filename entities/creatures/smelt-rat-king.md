@@ -34,6 +34,7 @@ sources:
 | Hit location | Head | Right Arm | Left Arm | Body | Right Leg | Left Leg |
 |---|---|---|---|---|---|---|
 | Armour | — | — | — | 4 | — | — |
+| Armour (errata)<!--corrected--> | — | — | — | **—** | — | — |
 | Total defence | 4 | 4 | 4 | 4 | 4 | 4 |
 
 **Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Survival](../skills/survival-skill.md) (Per)
@@ -63,6 +64,10 @@ _Source: DH2 Core Rulebook, p. 403_
 <!-- errata -->
 
 ## Errata and FAQ
+
+**What changes:**
+
+- Body: 4 → —
 
 NPC Smelt Rat and Smelt Rat King (page 402): Replace the Armour Points in the Body location with “—”
 

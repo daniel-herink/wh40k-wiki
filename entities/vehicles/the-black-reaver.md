@@ -44,6 +44,7 @@ sources:
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
 | Shard Cannon | Heavy | 200m | S/–/– | 1d10+10 (R) | 3 | 1 | 1 Full | [Innacurate](../qualities/inaccurate-quality.md), [Recharge](../qualities/recharge-quality.md), [Tearing](../qualities/tearing-quality.md), [Unreliable](../qualities/unreliable-quality.md) |
+| Shard Cannon (errata)<!--corrected--> | Heavy | **60m** | S/–/– | 1d10+10 (R) | **1** | **10** | 1 Full | **[Inaccurate](../qualities/inaccurate-quality.md), [Recharge](../qualities/recharge-quality.md), [Tearing](../qualities/tearing-quality.md), [Unreliable](../qualities/unreliable-quality.md)** |
 | [Heavy Stubber](../weapons/heavy-stubber.md) † | Heavy | 200m | –/–/8 | 1d10+4 (I) | 3 | 80 | 2 Full | — |
 
 † Two hull-mounted heavy stubbers fired from the command deck.
@@ -63,6 +64,13 @@ _Source: DH2 Forgotten Gods, p. 51_
 <!-- errata -->
 
 ## Errata and FAQ
+
+**What changes:**
+
+- Shard Cannon, Range: 200m → 60m
+- Shard Cannon, Pen: 3 → 1
+- Shard Cannon, Clip: 1 → 10
+- Shard Cannon, Special: Innacurate, Recharge, Tearing, Unreliable → Inaccurate, Recharge, Tearing, Unreliable
 
 The Black Reaver (page 50): Replace the Shard Cannon profile with the following:
 

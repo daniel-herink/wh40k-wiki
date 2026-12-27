@@ -24,6 +24,7 @@ Discipline: [Telepathy](../psychic-disciplines/telepathy.md)
 | Source | Page | Authority | XP cost | Prerequisites | Action | Focus Power | Range | Sustained | Subtype |
 |---|---|---|---|---|---|---|---|---|---|
 | RT Core Rulebook | 163 | official | with the Discipline | — | Free Action | No | 1km x Psy Rating | Yes | — |
+| RT Core Rulebook, corrected by RT Living Errata v1.4<!--corrected--> | 5 | errata | with the Discipline | — | Free Action | No | **10 metres x Psy Rating** | Yes | — |
 | BC Core Rulebook | 225 | official | 100 | — | Free Action | Simple (+40) Opposed Willpower | 1 kilometre per Psy Rating radius | No | None |
 
 ## Who can take it
@@ -52,6 +53,10 @@ _Source: BC Core Rulebook, p. 225_
 <!-- errata -->
 
 ## Errata and FAQ
+
+**What changes:**
+
+- Range: 1km x Psy Rating → 10 metres x Psy Rating
 
 **Telepathic Connection** Many of the powers in this section allow the psyker to establish a “telepathic connection” with a target. The telepathic connection is a variant on the “Thought Sending” technique. However, where Thought Sending only allows a psyker to broadcast, a telepathic connection allows the psyker to engage in back-and-forth communications, even if the target is a non-psyker. The abilities of this telepathic connection depend on the effective Psy Rating used to establish it (these levels are the same as those under Thought Sending):
 

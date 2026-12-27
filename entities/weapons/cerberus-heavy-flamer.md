@@ -21,6 +21,7 @@ class: ["Heavy"]
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | DH2 Enemies Within | 44 | official | Heavy | 30m | S/2/– | 1d10+5 E | 3 | 8 | 2 Full | [Flame](../qualities/flame-quality.md), [Reliable](../qualities/reliable-quality.md), [Spray](../qualities/spray-quality.md) | 40 kg | Very Rare |
+| DH2 Enemies Within, corrected by DH2 Errata and FAQ v1.2<!--corrected--> | 6 | errata | Heavy | **40m** | **S/–/–** | 1d10+5 E | 3 | **6** | 2 Full | **[Flame](../qualities/flame-quality.md), [Reliable](../qualities/reliable-quality.md), [Spray](../qualities/spray-quality.md), [Vengeful](../qualities/vengeful-quality.md) (9)** | **50 kg** | Very Rare |
 
 ## Description
 
@@ -31,6 +32,14 @@ _Source: DH2 Enemies Within, p. 43 (described under “Magnus-pattern “Cerberu
 <!-- errata -->
 
 ## Errata and FAQ
+
+**What changes:**
+
+- Range: 30m → 40m
+- RoF: S/2/– → S/–/–
+- Clip: 8 → 6
+- Special: Flame, Reliable, Spray → Flame, Reliable, Spray, Vengeful (9)
+- Wt: 40 kg → 50 kg
 
 Replace the Cerebus Heavy Flamer profile with the following:
 

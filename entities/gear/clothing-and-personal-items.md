@@ -645,6 +645,7 @@ _Source: DH2 Core Rulebook, p. 172_
 | Source | Page | Authority | Wt | Cost | Availability |
 |---|---|---|---|---|---|
 | DH1 Core Rulebook | 147 | official | 0.5 kg | 85 | Common |
+| DH1 Core Rulebook, corrected by DH1 Errata v3.0<!--corrected--> | 9 | errata | 0.5 kg | 85 | **Rare** |
 | RT Core Rulebook (as “Recoil Gloves”) | 141 | official | 0.5 kg | — | Rare |
 | BC Core Rulebook | 182 | official | 0.5 kg | — | Common |
 | OW Core Rulebook (as “Recoil Gloves”) | 198 | official | 0.5 kg | — | Common |
@@ -679,6 +680,10 @@ _Source: DH2 Core Rulebook, p. 172_
 <!-- errata -->
 
 ### Errata and FAQ
+
+**What changes:**
+
+- Availability: Common → Rare
 
 Recoil Gloves on page 146 should be Rare, not Common.
 

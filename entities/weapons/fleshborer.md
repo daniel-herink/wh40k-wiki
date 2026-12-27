@@ -33,6 +33,8 @@ _Source: DW Core Rulebook, p. 373_
 
 ## Errata and FAQ
 
+The profile or table above already has the corrected values; the edition of the book used here prints them.
+
 Table 13-3: Tyranid Weapons (page 373): Replace Pen 3 in the Fleshborer entry with 3.
 
 _Source: DW Living Errata v1.1, p. 7_

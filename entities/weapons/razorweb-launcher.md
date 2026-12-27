@@ -21,6 +21,7 @@ class: ["Heavy"]
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | RT Into the Storm | 121 | official | Heavy | 10m | S/–/– | 2d10+4 R | 5 | 1 | Full | [Blast](../qualities/blast-quality.md) (1), [Tearing](../qualities/tearing-quality.md) | 3 kg | Extremely Rare |
+| RT Into the Storm, corrected by RT Living Errata v1.4<!--corrected--> | 9 | errata | **Basic** | 10m | S/–/– | 2d10+4 R | 5 | 1 | Full | **[Blast](../qualities/blast-quality.md) (1), [Inaccurate](../qualities/inaccurate-quality.md), [Tearing](../qualities/tearing-quality.md)** | 3 kg | Extremely Rare |
 
 ## Description
 
@@ -31,6 +32,11 @@ _Source: RT Into the Storm, p. 119_
 <!-- errata -->
 
 ## Errata and FAQ
+
+**What changes:**
+
+- Class: Heavy → Basic
+- Special: Blast (1), Tearing → Blast (1), Inaccurate, Tearing
 
 Table 3-3: Exotic Ranged Weapons (page 120): The Razorweb Launcher has the class “Basic,” not “Heavy.” In addition, it has the [Inaccurate](../qualities/inaccurate-quality.md) Quality.
 

@@ -34,6 +34,8 @@ _Source: DH1 The Inquisitor's Handbook, p. 94_
 
 ## Errata and FAQ
 
+The profile or table above already has the corrected values; the edition of the book used here prints them.
+
 The Flick Bow on page 252 should have a price of 30 Thrones.
 
 _Source: DH1 Errata v3.0, p. 15_

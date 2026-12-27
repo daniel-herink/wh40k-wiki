@@ -47,6 +47,7 @@ sources:
 | [Astartes Bolter](../weapons/astartes-bolter-godwyn.md) | 100m | S/3/– | 1d10+9 X | 4 | 24 | Full | [Reliable](../qualities/reliable-quality.md), [Tearing](../qualities/tearing-quality.md) |
 | [Astartes Bolt Pistol](../weapons/astartes-bolt-pistol.md) | 100m | S/2/– | 1d10+9 X | 4 | 8 | Full | [Reliable](../qualities/reliable-quality.md), [Tearing](../qualities/tearing-quality.md) |
 | [Astartes Combat Knife](../weapons/astartes-combat-knife.md) | — | — | 1d10+8 R | 0 | — | — | — |
+| [Astartes Combat Knife](../weapons/astartes-combat-knife.md) (errata)<!--corrected--> | — | — | **1d10+10 R** | 0 | — | — | — |
 
 _Strength includes the bonus from the Space Marine’s Power Armour._
 
@@ -65,6 +66,10 @@ _Source: BC Core Rulebook, p. 367–368_
 <!-- errata -->
 
 ## Errata and FAQ
+
+**What changes:**
+
+- Astartes Combat Knife, Damage: 1d10+8 R → 1d10+10 R
 
 Space Marine (page 367): Replace profile for the Astartes Combat Knife with “(1d10+10 R; Pen 0).”
 

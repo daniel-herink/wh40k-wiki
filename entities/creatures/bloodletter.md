@@ -149,6 +149,7 @@ _Source: DW Mark of the Xenos, p. 110_
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
 | [Hellblade](../weapons/hellblade.md) | 1d10+13 R | 10 | [Balanced](../qualities/balanced-quality.md), [Power Field](../qualities/power-field-quality.md), Special |
+| [Hellblade](../weapons/hellblade.md) (errata)<!--corrected--> | **1d10+15 R** | 10 | [Balanced](../qualities/balanced-quality.md), [Power Field](../qualities/power-field-quality.md), Special |
 
 #### Special rules
 
@@ -260,6 +261,12 @@ _Source: DH2 Enemies Beyond, p. 106–107_
 <!-- errata -->
 
 ## Errata and FAQ
+
+**What changes:**
+
+- Hellblade, Damage: 1d10+13 R → 1d10+15 R
+
+Other corrected values are already in the printed tables above.
 
 The Bloodletter on page 351 should have the following profile for its great axe: 2d10+5 R, Pen 4, Unwieldy.
 

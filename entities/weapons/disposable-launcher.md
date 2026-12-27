@@ -23,6 +23,7 @@ class: ["Heavy"]
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | DH1 The Inquisitor's Handbook | 178 | official | Heavy | 175m | S/–/– | † | † | 1 | — | † | 30 kg | 800 | Rare |
+| DH1 The Inquisitor's Handbook, corrected by DH1 Errata v3.0<!--corrected--> | 15 | errata | **Basic** | 175m | S/–/– | † | † | 1 | — | † | 30 kg | 800 | Rare |
 | RT Into the Storm | 114 | official | Heavy | 200m | S/-/- | 3d10+3 X | 4 | 1 | N/A | — | 10 kg | — | Rare |
 
 ## Description
@@ -50,6 +51,10 @@ _Source: RT Into the Storm, p. 116_
 <!-- errata -->
 
 ## Errata and FAQ
+
+**What changes:**
+
+- Class: Heavy → Basic
 
 The Disposable Grenade Launcher on page 174 should have its entry replaced in full with the following:
 

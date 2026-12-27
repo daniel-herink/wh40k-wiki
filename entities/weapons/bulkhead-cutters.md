@@ -38,6 +38,8 @@ _Source: DH1 The Inquisitor's Handbook, p. 163_
 
 ## Errata and FAQ
 
+The profile or table above already has the corrected values; the edition of the book used here prints them.
+
 Bulkhead Cutters on pages 163 and 254 should have its Penetration value increased to 6.
 
 _Source: DH1 Errata v3.0, p. 15_

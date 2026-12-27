@@ -48,6 +48,7 @@ sources:
 |---|---|---|---|---|---|
 | [Chainaxe](../weapons/chain-axe.md) | Melee | — | 1d10+8 (R) | 2 | [Tearing](../qualities/tearing-quality.md), [Unbalanced](../qualities/unbalanced-quality.md) |
 | Imbedded Boneweed Whip | Melee | 3m | 1d10+5 (R) | 0 | [Flexible](../qualities/flexible-quality.md), [Razor Sharp](../qualities/razor-sharp-quality.md) |
+| Imbedded Boneweed Whip (errata)<!--corrected--> | Melee | 3m | **1d10+4 (R)** | **1** | [Flexible](../qualities/flexible-quality.md), [Razor Sharp](../qualities/razor-sharp-quality.md) |
 
 ### Special rules
 
@@ -67,11 +68,16 @@ _Source: DH2 Enemies Within, p. 89_
 
 ## Errata and FAQ
 
+**What changes:**
+
+- Imbedded Boneweed Whip, Damage: 1d10+5 (R) → 1d10+4 (R)
+- Imbedded Boneweed Whip, Pen: 0 → 1
+
 Bloodborn Auguras (page 88): Replace the Imbedded Boneweed Whip profile with the following:
 
 | Weapon | Class | Rng | RoF | Dmg | Pen | Clip | Rld | Wt | Avl | Special |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Imbedded Boneweed Whip | Melee | 3m | — | 1d10+4 (R), SB | 1 | — | — | 2 Kg | SC | [Flexible](../qualities/flexible-quality.md), [Razor Sharp](../qualities/razor-sharp-quality.md) |
+| Imbedded Boneweed Whip | Melee | 3m | — | 1d10+4 (R); 4 is SB | 1 | — | — | 2 Kg | SC | [Flexible](../qualities/flexible-quality.md), [Razor Sharp](../qualities/razor-sharp-quality.md) |
 
 _Source: DH2 Errata and FAQ v1.2, p. 6_
 

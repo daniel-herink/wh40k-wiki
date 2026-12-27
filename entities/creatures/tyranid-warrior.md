@@ -66,6 +66,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 | [Scything Talons](../weapons/scything-talons.md) | — | — | 1d10+14 R | 3 | — | — | — |
 | [Rending Claws](../weapons/rending-claws.md) | — | — | 1d10+12 | 5 | — | — | [Razor Sharp](../qualities/razor-sharp-quality.md) |
 | [Devourer](../weapons/devourer.md) | 30m | –/–/10 | 1d10+6 R | 0 | — | — | [Living Ammunition](../qualities/living-ammunition-quality.md), [Storm](../qualities/storm-quality.md), [Tearing](../qualities/tearing-quality.md) |
+| [Devourer](../weapons/devourer.md) (errata)<!--corrected--> | 30m | **–/–/6** | 1d10+6 R | 0 | — | — | [Living Ammunition](../qualities/living-ammunition-quality.md), [Storm](../qualities/storm-quality.md), [Tearing](../qualities/tearing-quality.md) |
 | [Death Spitter](../weapons/deathspitter.md) | 40m | S/3/– | 1d10+6 E | 4 | — | — | [Living Ammunition](../qualities/living-ammunition-quality.md), [Tearing](../qualities/tearing-quality.md) |
 
 #### Special rules
@@ -220,6 +221,10 @@ _Source: OW Salvaging Solace, p. 17_
 <!-- errata -->
 
 ## Errata and FAQ
+
+**What changes:**
+
+- Devourer, RoF: –/–/10 → –/–/6
 
 Tyranid Warrior (page 370-371): Change Devourer weapon entry to (30m; –/–/6; 1d10+6 R; Pen 0; Clip –; Reload –; Living Ammunition, Storm, Tearing).
 

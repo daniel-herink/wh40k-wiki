@@ -46,6 +46,7 @@ sources:
 |---|---|---|---|---|---|---|---|---|
 | [Autopistol](../weapons/autopistol.md) | Pistol | 30m | S/–/6 | 1d10+2 (I) | 0 | 18 | 1 Full | — |
 | Ritual Knife | Melee | — | — | 1d10+4 (I) | 0 | 30 | 1 ful | [Toxic](../qualities/toxic-quality.md) (0) |
+| Ritual Knife (errata)<!--corrected--> | Melee | — | — | **1d10+4 (R)** | 0 | **—** | **—** | [Toxic](../qualities/toxic-quality.md) (0) |
 
 ### Special rules
 
@@ -63,11 +64,17 @@ _Source: DH2 Forgotten Gods, p. 55_
 
 ## Errata and FAQ
 
+**What changes:**
+
+- Ritual Knife, Damage: 1d10+4 (I) → 1d10+4 (R)
+- Ritual Knife, Clip: 30 → —
+- Ritual Knife, Reload: 1 ful → —
+
 NPC Inheritor Proselyte (page 54): Replace the Ritual Knife profile with the following:
 
 | Weapon | Class | Rng | RoF | Dmg | Pen | Clip | Rld | Wt | Avl | Special |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Ritual Knife | Melee | — | — | 1d10+4 (R), 1+SB | 0 | — | — | 1 Kg | SC | [Toxic](../qualities/toxic-quality.md) (0) |
+| Ritual Knife | Melee | — | — | 1d10+4 (R); 4 is 1+SB | 0 | — | — | 1 Kg | SC | [Toxic](../qualities/toxic-quality.md) (0) |
 
 _Source: DH2 Errata and FAQ v1.2, p. 5_
 

@@ -24,6 +24,7 @@ class: ["Melee"]
 |---|---|---|---|---|---|---|---|---|---|---|
 | DH1 Daemon Hunter | 71 | official | Melee | — | 2d10+4 E | 10 | [Power Field](../qualities/power-field-quality.md), [Unwieldly](../qualities/unwieldy-quality.md) | 18 kg | 5000 | Very Rare |
 | RT Into the Storm | 124 | official | Melee | — | 2d10+4 E | 10 | [Power Field](../qualities/power-field-quality.md), [Unwieldy](../qualities/unwieldy-quality.md) | 15 kg | — | Very Rare |
+| RT Into the Storm, corrected by RT Living Errata v1.4<!--corrected--> | 9 | errata | Melee | — | 2d10+4 E | 10 | **[Power Field](../qualities/power-field-quality.md), [Shocking](../qualities/shocking-quality.md), [Unwieldy](../qualities/unwieldy-quality.md)** | 15 kg | — | Very Rare |
 | DH2 Enemies Beyond | 43 | official | Melee | – | 2d10+4 E† | 10 | [Concussive](../qualities/concussive-quality.md) (2), [Power Field](../qualities/power-field-quality.md), [Unwieldy](../qualities/unwieldy-quality.md) | 16 kg | — | Very Rare |
 
 ## Description
@@ -55,6 +56,10 @@ _Source: DH2 Enemies Beyond, p. 44_
 <!-- errata -->
 
 ## Errata and FAQ
+
+**What changes:**
+
+- Special: Power Field, Unwieldy → Power Field, Shocking, Unwieldy
 
 Table 3-4: Melee Weapons (page 123): The Mezoa Pattern Thunder Hammer should have the [Shocking](../qualities/shocking-quality.md) Quality.
 

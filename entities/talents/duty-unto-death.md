@@ -43,6 +43,8 @@ Same text in: DW Core Rulebook, p. 117.
 
 ## Errata and FAQ
 
+The profile or table above already has the corrected values; the edition of the book used here prints them.
+
 The Duty Unto Death Talent on page 79 should list a prerequisite of Pure Faith. In addition, the second sentence of the talent’s description should read: “You may spend a Fate Point to ignore the effects of injury (including critical hits that do not kill outright), Fatigue and Stunning during an encounter.”
 
 _Source: DH1 Errata v3.0, p. 13_

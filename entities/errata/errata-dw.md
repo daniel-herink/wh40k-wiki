@@ -317,7 +317,7 @@ Tau Battlesuit Weapon Systems: Add the following subsection to Integrated System
 
 Table 13-2: Tau Weapons (page 366): Change “Mounted” Special ability of Plasma Rifle and Missile Pod to “Arm Weapon Mounting (see page 156)”.
 
-**On:** [Missile Pod (Tau Battlesuit)](../weapons/missile-pod-tau-battlesuit.md)
+**On:** [Missile Pod (Tau Battlesuit)](../weapons/missile-pod-tau-battlesuit.md), [Plasma Rifle (Tau Battlesuit)](../weapons/plasma-rifle-tau-battlesuit.md)
 
 Hive Tyrant (Master) (page 369-370): Add the Touched by the Fates (2) Trait to Hive Tyrant Traits on page 370.
 

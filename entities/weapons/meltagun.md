@@ -85,6 +85,7 @@ _Source: RT The Fringe is Yours, p. 121 (fan)_
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | RT Core Rulebook | 119 | official | Basic | 20m | S/–/– | 2d10+8 E | 13 | 5 | 2 Full | 40 kg | Rare |
+| RT Core Rulebook, corrected by RT Living Errata v1.4<!--corrected--> | 3 | errata | Basic | 20m | S/–/– | 2d10+8 E | 13 | 5 | 2 Full | **7.5 kg** | Rare |
 
 ### Description
 
@@ -97,6 +98,7 @@ _Source: RT Core Rulebook, p. 123 (described under “Meltagun (Mars- and Mezoa-
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | RT Core Rulebook | 119 | official | Basic | 20m | S/–/– | 2d10+8 E | 13 | 10 | 3 Full | 46 kg | Rare |
+| RT Core Rulebook, corrected by RT Living Errata v1.4<!--corrected--> | 3 | errata | Basic | 20m | S/–/– | 2d10+8 E | 13 | 10 | 3 Full | **8.5 kg** | Rare |
 
 ### Description
 
@@ -119,6 +121,11 @@ _Source: DH1 The Inquisitor's Handbook, p. 175 (described under “Voss Pattern 
 <!-- errata -->
 
 ## Errata and FAQ
+
+**What changes:**
+
+- Meltagun (Mars), Wt: 40 kg → 7.5 kg
+- Meltagun (Mezoa), Wt: 46 kg → 8.5 kg
 
 Mars Melta Gun (page 118): In Table 5-4: Ranged Weapons, the Mars Pattern Meltagun is listed as having a weight of 40 kilograms. This should be 7.5 kilograms.
 

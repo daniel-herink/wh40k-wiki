@@ -26,6 +26,7 @@ class: ["Melee, Thrown", "Melee/ Thrown", "Melee/Thrown"]
 |---|---|---|---|---|---|---|---|---|---|---|
 | DH1 Core Rulebook | 140 | official | Melee, Thrown | 3m | 1d5 R | 0 | [Primitive](../qualities/primitive-quality.md) | 0.5 kg | 5 | Abundant |
 | RT Core Rulebook | 132 | official | Melee/Thrown | 5m | 1d5 R | 0 | [Primitive](../qualities/primitive-quality.md) | 1 kg | — | Plentiful |
+| RT Core Rulebook, corrected by RT Living Errata v1.4<!--corrected--> | 4 | errata | Melee/Thrown | 5m | 1d5 R | 0 | [Primitive](../qualities/primitive-quality.md) | 1 kg | — | **Abundant** |
 | BC Core Rulebook | 166 | official | Melee/ Thrown | — | 1d5 R | 0 | — | 1 kg | — | Plentiful |
 | OW Core Rulebook | 186 | official | Melee/Thrown | 5m | 1d5 R | 0 | — | 1 kg | — | Plentiful |
 | DH2 Core Rulebook | 160 | official | Melee/ Thrown | 5m | 1d5 R | 0 | — | 1 kg | — | Plentiful |
@@ -67,6 +68,10 @@ _Source: DH2 Core Rulebook, p. 161_
 <!-- errata -->
 
 ## Errata and FAQ
+
+**What changes:**
+
+- Availability: Plentiful → Abundant
 
 Knife Availability (page 131): The Knife Availability in Table 5-8: Melee Weapons should be changed to Abundant. Overcharge Pack (134): This should be under Ammunition on page 135.
 

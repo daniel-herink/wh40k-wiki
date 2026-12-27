@@ -49,6 +49,8 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Traits:** [Brutal Charge](../traits/brutal-charge.md), [Daemonic](../traits/daemonic.md), [Fear](../traits/fear.md) 4 (Terrifying), [Dark Sight](../traits/dark-sight.md), [From Beyond](../traits/from-beyond.md), [Size](../traits/size.md) (Enormous), [Unnatural Strength](../traits/unnatural-characteristic.md) (x3), [Unnatural Toughness](../traits/unnatural-characteristic.md) (x2), [The Stuff of Nightmares](../traits/the-stuff-of-nightmares.md), [Touched by the Fates](../traits/touched-by-the-fates-trait.md) (3)
 
+**Traits (errata):** [Brutal Charge](../traits/brutal-charge.md), [Daemonic](../traits/daemonic.md) (TB 8), [Fear](../traits/fear.md) 4 (Terrifying), [Dark Sight](../traits/dark-sight.md), [From Beyond](../traits/from-beyond.md), [Size](../traits/size.md) (Enormous), [Unnatural Strength](../traits/unnatural-characteristic.md) (x3), [Unnatural Toughness](../traits/unnatural-characteristic.md) (x2), [The Stuff of Nightmares](../traits/the-stuff-of-nightmares.md), [Touched by the Fates](../traits/touched-by-the-fates-trait.md) (3)<!--corrected-->
+
 **Armour:** Armour of Chaos (All 12)
 
 **Gear:** None
@@ -214,6 +216,10 @@ _Source: DH2 Enemies Beyond, p. 129_
 <!-- errata -->
 
 ## Errata and FAQ
+
+**What changes:**
+
+- Traits: Daemonic becomes Daemonic (TB 8)
 
 Daemon Prince (page 362): Change the Trait Daemonic to Daemonic (TB 8) as per Trait description (see page 130). Add the following sentence at the end of Aura of Despair and Death section: “Cohesion Damage caused by Aura of Despair and Death does not replace the Willpower Test caused by the Daemon Prince’s Fear rating, but is in addition to it.”
 

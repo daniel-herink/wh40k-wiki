@@ -103,6 +103,8 @@ _Source: DH2 Core Rulebook, p. 395_
 
 ## Errata and FAQ
 
+The profile or table above already has the corrected values; the edition of the book used here prints them.
+
 The Dreg on page 338 should have an Intelligence of 16.
 
 _Source: DH1 Errata v3.0, p. 2_

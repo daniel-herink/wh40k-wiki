@@ -149,6 +149,8 @@ _Source: DH1 The Inquisitor's Handbook, p. 173 (described under “Triplex Patte
 
 ## Errata and FAQ
 
+The profile or table above already has the corrected values; the edition of the book used here prints them.
+
 The Mars Pattern Mark IV Command Laspistol on page 177 and 251 should have its range increased to 70 and should have the [Accurate](../qualities/accurate-quality.md) quality.
 
 _Source: DH1 Errata v3.0, p. 15_

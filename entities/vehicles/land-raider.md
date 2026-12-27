@@ -27,6 +27,8 @@ sources:
 |---|---|---|---|---|
 | 15 m | 70 kph | +0 | 95 | Enormous |
 
+**Structural Integrity (errata):** 45<!--corrected-->
+
 | Facing | Front | Side | Rear |
 |---|---|---|---|
 | Armour | 50 | 50 | 50 |
@@ -61,6 +63,10 @@ _Source: DW Rites of Battle, p. 173_
 <!-- errata -->
 
 ## Errata and FAQ
+
+**What changes:**
+
+- Structural Integrity: 95 → 45
 
 Land Raider (page 172): The Structural Integrity should be 45.
 

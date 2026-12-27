@@ -35,6 +35,8 @@ sources:
 
 **Talents:** [Adamantium Faith](../talents/adamantium-faith.md), [Bulging Biceps](../talents/bulging-biceps.md), [Hatred](../talents/hatred.md) (Daemons, Chaos Space Marines), [Heightened Senses](../talents/heightened-senses.md) (Hearing, Sight), [Peer](../talents/peer.md) (Adeptus Astartes, Inquisition), [Quick Draw](../talents/quick-draw.md), [Resistance](../talents/resistance.md) (Cold, Heat, Poisons, Psychic Powers), [Swift Attack](../talents/swift-attack.md), [True Grit](../talents/true-grit.md), [Two-Weapon Wielder](../talents/two-weapon-wielder.md) (Melee, Ranged), [Unarmed Specialist](../talents/unarmed-specialist.md), [Weapon Training](../talents/weapon-training.md) (Bolter, Force)
 
+**Talents (errata):** [Adamantium Faith](../talents/adamantium-faith.md), [Bulging Biceps](../talents/bulging-biceps.md), [Hatred](../talents/hatred.md) (Daemons, Chaos Space Marines), [Peer](../talents/peer.md) (Adeptus Astartes, Inquisition), [Quick Draw](../talents/quick-draw.md), [Resistance](../talents/resistance.md) (Cold, Heat, Poisons, Psychic Powers), [Swift Attack](../talents/swift-attack.md), [True Grit](../talents/true-grit.md), [Two-Weapon Wielder](../talents/two-weapon-wielder.md) (Melee, Ranged), [Unarmed Specialist](../talents/unarmed-specialist.md), [Weapon Training](../talents/weapon-training.md) (Bolter, Force)<!--corrected-->
+
 **Traits:** [Amphibious](../traits/amphibious.md), [Psyker](../traits/psyker.md) (PR 2), [Size](../traits/size.md) (5), [Unnatural Strength](../traits/unnatural-characteristic.md) (4), [Unnatural Toughness](../traits/unnatural-characteristic.md) (4)
 
 **Gear:** 5 storm bolter clips, holy texts, Astartes Terminator Armour
@@ -80,6 +82,10 @@ _Source: DH2 Core Rulebook, p. 300_
 <!-- errata -->
 
 ## Errata and FAQ
+
+**What changes:**
+
+- Talents: Heightened Senses is removed
 
 Grey Knights Space Marine Reinforcement Character (page 299): Remove “Heightened Senses” from the talents list.
 

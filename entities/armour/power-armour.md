@@ -26,6 +26,7 @@ sources:
 |---|---|---|---|---|---|---|---|
 | DH1 Core Rulebook | 146 | official | All | 8 | 65 kg | 15,000 | Very Rare |
 | RT Core Rulebook | 139 | official | All | 8 | 65 kg | — | Very Rare |
+| RT Core Rulebook, corrected by RT Living Errata v1.4<!--corrected--> | 4 | errata | All | 8 | 65 kg | — | **Extremely Rare** |
 | BC Core Rulebook | 175 | official | All | 8 | 65 kg | — | Extremely Rare |
 | OW Shield of Humanity | 131 | official | All | 8 | 65 kg | — | Near Unique† |
 
@@ -66,6 +67,10 @@ _Source: OW Shield of Humanity, p. 131_
 <!-- errata -->
 
 ## Errata and FAQ
+
+**What changes:**
+
+- Availability: Very Rare → Extremely Rare
 
 Power Armour on page 145 should include the addition “You must be wearing the body, both arms, and both legs of power armour to benefit from the Strength bonus; the helmet is not required.” In addition, Light Power Armour increases the wearer’s Strength by +10 instead of +20, and does not increase his Size.
 

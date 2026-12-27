@@ -35,6 +35,8 @@ sources:
 
 **Talents:** [Adamantium Faith](../talents/adamantium-faith.md), [Ambidextrous](../talents/ambidextrous.md), [Bulging Biceps](../talents/bulging-biceps.md), Deathwatch Training, [Hatred](../talents/hatred.md) (Xenos), [Heightened Senses](../talents/heightened-senses.md) (Hearing, Sight), [Peer](../talents/peer.md) (Adeptus Astartes, Inquisition), [Quick Draw](../talents/quick-draw.md), [Resistance](../talents/resistance.md) (Cold, Heat, Poisons), [True Grit](../talents/true-grit.md), [Unarmed Specialist](../talents/unarmed-specialist.md), [Two-Weapon Wielder](../talents/two-weapon-wielder.md) (Melee, Ranged), [Weapon Training](../talents/weapon-training.md) (Bolter, Chain)
 
+**Talents (errata):** [Adamantium Faith](../talents/adamantium-faith.md), [Ambidextrous](../talents/ambidextrous.md), [Bulging Biceps](../talents/bulging-biceps.md), Deathwatch Training, [Hatred](../talents/hatred.md) (Xenos), [Peer](../talents/peer.md) (Adeptus Astartes, Inquisition), [Quick Draw](../talents/quick-draw.md), [Resistance](../talents/resistance.md) (Cold, Heat, Poisons), [True Grit](../talents/true-grit.md), [Unarmed Specialist](../talents/unarmed-specialist.md), [Two-Weapon Wielder](../talents/two-weapon-wielder.md) (Melee, Ranged), [Weapon Training](../talents/weapon-training.md) (Bolter, Chain)<!--corrected-->
+
 **Traits:** [Amphibious](../traits/amphibious.md), [Size](../traits/size.md) (5), [Unnatural Strength](../traits/unnatural-characteristic.md) (4), [Unnatural Toughness](../traits/unnatural-characteristic.md) (4)
 
 **Gear:** 2 Bolt pistol clips, 2 clips Tempest bolt shells, 2 clips Amputator shells, red-dot laser sight and fire selector on bolt pistol (weight included with pistol), Astartes power armour
@@ -73,6 +75,10 @@ _Source: DH2 Core Rulebook, p. 298_
 <!-- errata -->
 
 ## Errata and FAQ
+
+**What changes:**
+
+- Talents: Heightened Senses is removed
 
 Deathwatch Space Marine Reinforcement Character (page 297): Remove “Heightened Senses” from the talents list.
 

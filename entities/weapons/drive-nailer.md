@@ -34,6 +34,8 @@ _No description in source._
 
 ## Errata and FAQ
 
+The profile or table above already has the corrected values; the edition of the book used here prints them.
+
 The Drive Nailer in Table 4-1 on page 120 should have a penetration value of 4.
 
 _Source: DH1 Errata v3.0, p. 15_

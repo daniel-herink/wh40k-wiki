@@ -22,6 +22,7 @@ class: ["Heavy"]
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special |
 |---|---|---|---|---|---|---|---|---|---|---|
 | DW Core Rulebook | 374 | official | Heavy | 80m | S/–/– | 1d10+5 I | 3 | — | — | [Blast](../qualities/blast-quality.md) (10), Deadly Snare, [Tearing](../qualities/tearing-quality.md), [Living Ammunition](../qualities/living-ammunition-quality.md) |
+| DW Core Rulebook, corrected by DW Living Errata v1.1<!--corrected--> | 7 | errata | Heavy | 80m | S/–/– | **2d10+10 I** | 3 | — | — | **[Blast](../qualities/blast-quality.md) (10), Deadly Snare, [Devastating](../qualities/devastating-quality.md) (2), [Living Ammunition](../qualities/living-ammunition-quality.md), [Tearing](../qualities/tearing-quality.md)** |
 
 ## Description
 
@@ -32,6 +33,11 @@ _Source: DW Core Rulebook, p. 373 (described under “Barbed Strangler and Stran
 <!-- errata -->
 
 ## Errata and FAQ
+
+**What changes:**
+
+- Dam: 1d10+5 I → 2d10+10 I
+- Special: Blast (10), Deadly Snare, Tearing, Living Ammunition → Blast (10), Deadly Snare, Devastating (2), Living Ammunition, Tearing
 
 Table 13-3: Tyranid Weapons (page 373): Replace the statistics for the Stranglethorn Cannon with the following: (80m; S/–/–; 2d10+10 I; Pen 3; Blast (10), Deadly Snare, Devastating (2), Living Ammunition, Tearing)
 

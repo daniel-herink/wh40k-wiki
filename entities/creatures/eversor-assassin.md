@@ -3,7 +3,7 @@ title: "Eversor Assassin"
 slug: eversor-assassin
 type: creature
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dh1, dh2]
 tags: [creature, people-of-the-imperium, line-dh1, line-dh2]
 sources:
@@ -103,6 +103,8 @@ _Source: DH1 Ascension, p. 199–200_
 
 **Skills:** [Athletics](../skills/athletics-skill.md) (S) +30, [Awareness](../skills/awareness-skill.md) (Per) +20, [Dodge](../skills/dodge-skill.md) (Ag) +20, [Operate](../skills/operate-skill.md) (Ag) +20, [Security](../skills/security-skill.md) (Int) +20, [Stealth](../skills/stealth-skill.md) (Ag) +20, [Tech-Use](../skills/tech-use-skill.md) (Int) +20
 
+**Skills (errata):** Acrobatics (Ag) +10, [Athletics](../skills/athletics-skill.md) (S) +30, [Awareness](../skills/awareness-skill.md) (Per) +20, [Dodge](../skills/dodge-skill.md) (Ag) +20, [Operate](../skills/operate-skill.md) (Ag) +20, [Security](../skills/security-skill.md) (Int) +20, [Stealth](../skills/stealth-skill.md) (Ag) +20, [Tech-Use](../skills/tech-use-skill.md) (Int) +20<!--corrected-->
+
 **Talents:** [Deathdealer](../talents/deathdealer.md) (Melee), [Constant Vigilance](../talents/constant-vigilance.md), Temple Assassin, [Unarmed Specialist](../talents/unarmed-specialist.md), [Two-Weapon Master](../talents/two-weapon-master.md) (Melee, Ranged), [Two-Weapon Wielder](../talents/two-weapon-wielder.md) (Melee, Ranged), [Weapon Training](../talents/weapon-training.md) (Exotic [Executor Pistol], Power)
 
 **Traits:** [Fear](../traits/fear.md) (2), [From Beyond](../traits/from-beyond.md), [Unnatural Strength](../traits/unnatural-characteristic.md) (3), [Unnatural Toughness](../traits/unnatural-characteristic.md) (3)
@@ -147,6 +149,10 @@ _Source: DH2 Core Rulebook, p. 299_
 <!-- errata -->
 
 ## Errata and FAQ
+
+**What changes:**
+
+- Skills: adds Acrobatics (Ag) +10
 
 Eversor Assassin (page 298): Replace the Skills entry with “Acrobatics (Ag) +10, Athletics (S) +30, Awareness (Per) +20, Dodge (Ag) +20, Operate (Ag) +20, Security (Int) +20, Stealth (Ag) +20, Tech-Use (Int) +20”
 

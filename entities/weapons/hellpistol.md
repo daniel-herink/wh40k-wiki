@@ -83,6 +83,8 @@ _Source: RT Core Rulebook, p. 120 (described under “Hellpistol & Hellgun (Luci
 
 ## Errata and FAQ
 
+The profile or table above already has the corrected values; the edition of the book used here prints them.
+
 The table on page 176 should have the following changes: The name of the table should be Table 6-1: War Zone Ranged Weapons, the Hellpistol should have a rate of fire of S/2/–, the Multi-laser, Autocannon and Missile Launcher should each have an availability of Scarce, the Multi-laser’s weight should † be marked with a symbol, the Mark III Sunfury should have a Penetration rating of 6, the Frag Missile should have a Damage of 2d10 X, and the Krak Missile should have a Damage rating of 3d10+10 X.
 
 _Source: DH1 Errata v3.0, p. 14_

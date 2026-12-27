@@ -37,6 +37,8 @@ sources:
 
 **Traits:** [Natural Weapons](../traits/natural-weapons.md) (Dagger Teeth), [Quadruped](../traits/quadruped.md), [Resistance](../talents/resistance.md) (Poisons, Radiation)
 
+**Traits (errata):** [Natural Weapons](../traits/natural-weapons.md) (Dagger Teeth), [Quadruped](../traits/quadruped.md), [Resistance](../talents/resistance.md) (Poisons, Radiation), Size (6)<!--corrected-->
+
 | Weapon | Class | Damage | Pen |
 |---|---|---|---|
 | Dagger Teeth | Melee | 1d10 + 4 (R) | 1 |
@@ -52,6 +54,10 @@ _Source: DH2 Core Rulebook, p. 191_
 <!-- errata -->
 
 ## Errata and FAQ
+
+**What changes:**
+
+- Traits: adds Size (6)
 
 Glassteed (page 190): Replace the Traits entry with: “Natural Weapons (Dagger Teeth), Quadruped, Resistance (Poisons, Radiation), Size (6)
 

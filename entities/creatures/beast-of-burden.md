@@ -51,6 +51,8 @@ _Source: DH1 Core Rulebook, p. 350_
 
 ## Errata and FAQ
 
+The profile or table above already has the corrected values; the edition of the book used here prints them.
+
 The Beast of Burden on page 349 should have the Natural Weapon trait, and its bite or hoof damage should be 1d10+6 R or I.
 
 _Source: DH1 Errata v3.0, p. 2_

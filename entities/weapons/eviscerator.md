@@ -79,6 +79,8 @@ _Source: DH2 Core Rulebook, p. 160_
 
 ## Errata and FAQ
 
+The profile or table above already has the corrected values; the edition of the book used here prints them.
+
 The Eviscerator described on page 188 and in the Collected Melee Weapons table on page 250 should have a damage of 1d10+10 R and the [Tearing](../qualities/tearing-quality.md) quality.
 
 _Source: DH1 Errata v3.0, p. 14_

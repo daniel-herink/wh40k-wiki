@@ -1289,7 +1289,8 @@
 "armour/tau-battlesuit-systems"
 ],
 "dw p7 Table 13-2: Tau Weapons (page 366): Change “Mounted” Special ability o": [
-"weapons/missile-pod-tau-battlesuit"
+"weapons/missile-pod-tau-battlesuit",
+"weapons/plasma-rifle-tau-battlesuit"
 ],
 "dw p7 Hive Tyrant (Master) (page 369-370): Add the Touched by the Fates (2) ": [
 "creatures/hive-tyrant"
@@ -1803,6 +1804,7 @@
 "creatures/grox"
 ],
 "dh2 p4 NPC Smelt Rat and Smelt Rat King (page 402): Replace the Armour Points": [
+"creatures/smelt-rat-swarm",
 "creatures/smelt-rat-king"
 ],
 "dh2 p4 Eldar Guardian, Dusk Viper Corsair (page 412): Replace the shuriken ca": [

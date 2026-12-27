@@ -1267,6 +1267,8 @@ _Source: DH1 The Inquisitor's Handbook, p. 165_
 
 ### Errata and FAQ
 
+The profile or table above already has the corrected values; the edition of the book used here prints them.
+
 The Boarding Armour detailed on page 165 provides 5 Armour Points to the head and body. Also, the armour is equipped with a built-in Void Suit instead of a respirator. The correct price for Boarding Armour is 1,225, and it has an availability of Rare.
 
 _Source: DH1 Errata v3.0, p. 14_
@@ -2898,6 +2900,8 @@ _Source: DH1 The Inquisitor's Handbook, p. 107_
 
 ### Errata and FAQ
 
+The profile or table above already has the corrected values; the edition of the book used here prints them.
+
 In the Feral and Feudal Consumables and Services table on page 106, the correct cost for Styger Milk is 75 and the correct cost for a Guide is 15 per standard week.
 
 _Source: DH1 Errata v3.0, p. 14_
@@ -3728,6 +3732,8 @@ _Source: DH2 Core Rulebook, p. 177_
 <!-- errata -->
 
 ### Errata and FAQ
+
+The profile or table above already has the corrected values; the edition of the book used here prints them.
 
 The Magboots shown in Table 5-8: Void Gear on page 165 should have an availability of Average.
 

@@ -40,6 +40,7 @@ sources:
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
 | [Shiv](../weapons/shiv.md) | Melee | 1d10+3 (R) | 2 | [Primitive](../qualities/primitive-quality.md) (6) |
+| [Shiv](../weapons/shiv.md) (errata)<!--corrected--> | Melee | **1d5+3 (R)** | **1** | [Primitive](../qualities/primitive-quality.md) (6) |
 
 ### Special rules
 
@@ -57,11 +58,16 @@ _Source: DH2 Enemies Beyond, p. 87_
 
 ## Errata and FAQ
 
+**What changes:**
+
+- Shiv, Damage: 1d10+3 (R) → 1d5+3 (R)
+- Shiv, Pen: 2 → 1
+
 Nexene Inmate (page 86): Replace the Shiv profile with the following:
 
 | Weapon | Class | Rng | RoF | Dmg | Pen | Clip | Rld | Wt | Avl | Special |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Shiv | Melee | — | — | 1d5+3 (R), SB | 1 | — | — | .5 Kg | CM | [Primitive](../qualities/primitive-quality.md) (6) |
+| Shiv | Melee | — | — | 1d5+3 (R); 3 is SB | 1 | — | — | .5 Kg | CM | [Primitive](../qualities/primitive-quality.md) (6) |
 
 _Source: DH2 Errata and FAQ v1.2, p. 7_
 

@@ -21,6 +21,7 @@ class: ["Basic"]
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | RT Into the Storm | 114 | official | Basic | 100m | –/–/6 | 1d10+4 I | 3 | 200 | 2 Full | [Storm](../qualities/storm-quality.md) | 21 kg | Average |
+| RT Into the Storm, corrected by RT Living Errata v1.4<!--corrected--> | 9 | errata | **Heavy** | 100m | –/–/6 | 1d10+4 I | 3 | 200 | 2 Full | [Storm](../qualities/storm-quality.md) | 21 kg | Average |
 
 ## Description
 
@@ -35,6 +36,10 @@ _Source: RT Into the Storm, p. 112 (described under “Echon Pattern Mark Iii As
 <!-- errata -->
 
 ## Errata and FAQ
+
+**What changes:**
+
+- Class: Basic → Heavy
 
 Table 3-1: Ranged Weapons (page 113): The Assault Stubber has the class “Heavy,” not “Basic.”
 

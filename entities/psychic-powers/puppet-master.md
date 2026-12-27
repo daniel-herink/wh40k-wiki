@@ -24,6 +24,7 @@ Discipline: [Telepathy](../psychic-disciplines/telepathy.md)
 | Source | Page | Authority | XP cost | Prerequisites | Action | Focus Power | Range | Sustained | Subtype |
 |---|---|---|---|---|---|---|---|---|---|
 | RT Core Rulebook | 167 | official | 300 | [Dominate](dominate.md) | Full Action | Opposed Willpower | 1 km x Psy Rating | Yes | — |
+| RT Core Rulebook, corrected by RT Living Errata v1.4<!--corrected--> | 5 | errata | **500** | [Dominate](dominate.md) | Full Action | Opposed Willpower | 1 km x Psy Rating | Yes | — |
 | OW Core Rulebook | 238 | official | 400 | [Dominate](dominate.md) | Full Action | Difficult (–10) Opposed Willpower | 10 metres x Psy Rating | Special | Concentration |
 | DH2 Core Rulebook | 215 | official | 400 | Fellowship 55; one of: [Dominate](dominate.md), [Mental Fortitude](mental-fortitude-power.md), [Terrify](terrify.md) | Full Action | Difficult (–10) Opposed Willpower | 10 metres x psy rating | Special | Concentration |
 
@@ -58,6 +59,10 @@ _Source: DH2 Core Rulebook, p. 215_
 <!-- errata -->
 
 ## Errata and FAQ
+
+**What changes:**
+
+- XP cost: 300 → 500
 
 Puppet Master (page 166): This Technique’s xp cost should be “500” not “300.” This should also be reflected in Table 6–7: Telepathic Domination Techniques.
 

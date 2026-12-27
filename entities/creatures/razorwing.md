@@ -55,6 +55,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 |---|---|---|---|
 | Beak & Claws | 1d10+3 R | 2 | [Tearing](../qualities/tearing-quality.md) |
 | Wings | 1d10+3 | 0 | [Razor Sharp](../qualities/razor-sharp-quality.md), [Tearing](../qualities/tearing-quality.md) |
+| Wings (errata)<!--corrected--> | **1d10+2** | **3** | **[Razor Sharp](../qualities/razor-sharp-quality.md)** |
 
 _Source: RT The Koronus Bestiary, p. 22_
 
@@ -122,6 +123,12 @@ _Source: RT The Soul Reaver, p. 135–136_
 <!-- errata -->
 
 ## Errata and FAQ
+
+**What changes:**
+
+- Wings, Damage: 1d10+3 → 1d10+2
+- Wings, Pen: 0 → 3
+- Wings, Special: Razor Sharp, Tearing → Razor Sharp
 
 Razorwing (page 21): The Razorwing’s melee attack for its Wings should be listed as: “(1d10+2; Pen 3; Razor Sharp).”
 

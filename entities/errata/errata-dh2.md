@@ -181,11 +181,11 @@ Grox (page 401): Replace the NPC profile with the following:
 
 **Threat:** 20
 
-**Armour:** 7 on all locations
+**Armour:** none, total defence 7
 
 | Weapon | Class | Rng | RoF | Dmg | Pen | Clip | Rld | Wt | Avl | Special |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Horns and Claws | Melee | — | — | 2d10+5 (I), SB | 0 | — | — | — | — | [Tearing](../qualities/tearing-quality.md) |
+| Horns and Claws | Melee | — | — | 2d10+5 (I); 5 is SB | 0 | — | — | — | — | [Tearing](../qualities/tearing-quality.md) |
 
 Replace the Traits entry with the following: Bestial, Deadly Natural Weapons, Quadruped, Size (6), Unnatural Strength (1), Unnatural Toughness (3)
 
@@ -193,7 +193,7 @@ Replace the Traits entry with the following: Bestial, Deadly Natural Weapons, Qu
 
 NPC Smelt Rat and Smelt Rat King (page 402): Replace the Armour Points in the Body location with “—”
 
-**On:** [Smelt-Rat King](../creatures/smelt-rat-king.md)
+**On:** [Smelt-Rat Swarm](../creatures/smelt-rat-swarm.md), [Smelt-Rat King](../creatures/smelt-rat-king.md)
 
 Eldar Guardian, Dusk Viper Corsair (page 412): Replace the shuriken catapult weapon profile with the following:
 
@@ -223,7 +223,7 @@ NPC The Daemonhost Suvfaerus (page 437): Replace the talents entry with “Devas
 
 | Weapon | Class | Rng | RoF | Dmg | Pen | Clip | Rld | Wt | Avl | Special |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Claws | Melee | — | — | 1d10+10 (R), 2+SB | 2 | — | — | — | — | [Crippling](../qualities/crippling-quality.md) (3) |
+| Claws | Melee | — | — | 1d10+10 (R); 10 is 2+SB | 2 | — | — | — | — | [Crippling](../qualities/crippling-quality.md) (3) |
 
 **On:** [The Daemonhost Suvfaeras](../npcs/the-daemonhost-suvfaeras.md)
 
@@ -277,7 +277,7 @@ NPC Inheritor Proselyte (page 54): Replace the Ritual Knife profile with the fol
 
 | Weapon | Class | Rng | RoF | Dmg | Pen | Clip | Rld | Wt | Avl | Special |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Ritual Knife | Melee | — | — | 1d10+4 (R), 1+SB | 0 | — | — | 1 Kg | SC | [Toxic](../qualities/toxic-quality.md) (0) |
+| Ritual Knife | Melee | — | — | 1d10+4 (R); 4 is 1+SB | 0 | — | — | 1 Kg | SC | [Toxic](../qualities/toxic-quality.md) (0) |
 
 **On:** [Inheritor Proselyte](../creatures/inheritor-proselyte.md)
 
@@ -293,7 +293,7 @@ NPC Confessor Graves (page 107): Replace the Ceremonial Crozius profile with the
 
 | Weapon | Class | Rng | RoF | Dmg | Pen | Clip | Rld | Wt | Avl | Special |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Ceremonial Crozius | Melee | — | — | 1d10+4 (I), 1+SB | 0 | — | — | 6 Kg | RA | [Balanced](../qualities/balanced-quality.md), [Concussive](../qualities/concussive-quality.md) (2) |
+| Ceremonial Crozius | Melee | — | — | 1d10+4 (I); 4 is 1+SB | 0 | — | — | 6 Kg | RA | [Balanced](../qualities/balanced-quality.md), [Concussive](../qualities/concussive-quality.md) (2) |
 
 **On:** [Confessor Graves](../npcs/confessor-graves.md)
 
@@ -397,7 +397,7 @@ Tooth Taker (page 83): Replace the Heavy Hunting Dagger profile with the followi
 
 | Weapon | Class | Rng | RoF | Dmg | Pen | Clip | Rld | Wt | Avl | Special |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Heavy Hunting Dagger | Melee | — | — | 1d5+5 (R), 1=SB | 1 | — | — | 2 Kg | AV | [Balanced](../qualities/balanced-quality.md), Thrown |
+| Heavy Hunting Dagger | Melee | — | — | 1d5+5 (R); 5 is 1+SB | 1 | — | — | 2 Kg | AV | [Balanced](../qualities/balanced-quality.md), Thrown |
 
 **On:** [Tooth Taker](../creatures/tooth-taker.md)
 
@@ -405,7 +405,7 @@ Bloodborn Auguras (page 88): Replace the Imbedded Boneweed Whip profile with the
 
 | Weapon | Class | Rng | RoF | Dmg | Pen | Clip | Rld | Wt | Avl | Special |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Imbedded Boneweed Whip | Melee | 3m | — | 1d10+4 (R), SB | 1 | — | — | 2 Kg | SC | [Flexible](../qualities/flexible-quality.md), [Razor Sharp](../qualities/razor-sharp-quality.md) |
+| Imbedded Boneweed Whip | Melee | 3m | — | 1d10+4 (R); 4 is SB | 1 | — | — | 2 Kg | SC | [Flexible](../qualities/flexible-quality.md), [Razor Sharp](../qualities/razor-sharp-quality.md) |
 
 **On:** [Bloodborne Auguras](../creatures/bloodborne-auguras.md)
 
@@ -413,7 +413,7 @@ Servant/Starsworn (page 105): Replace the Jellyfish Tendril-Whip profile with th
 
 | Weapon | Class | Rng | RoF | Dmg | Pen | Clip | Rld | Wt | Avl | Special |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Jellyfish Tendril-Whip | Melee | 3m | — | 1d10+4 (I), SB | 0 | — | — | 2 Kg | SC | [Crippling](../qualities/crippling-quality.md) (1), [Flexible](../qualities/flexible-quality.md), [Primitive](../qualities/primitive-quality.md) (6) |
+| Jellyfish Tendril-Whip | Melee | 3m | — | 1d10+4 (I); 4 is SB | 0 | — | — | 2 Kg | SC | [Crippling](../qualities/crippling-quality.md) (1), [Flexible](../qualities/flexible-quality.md), [Primitive](../qualities/primitive-quality.md) (6) |
 
 **On:** [Servant of the Sky Father/Starsworn Warrior](../creatures/servant-of-the-sky-father-starsworn-warrior.md)
 
@@ -421,7 +421,7 @@ Provosian Adjucator (page 117): Replace the Poisoned Mono-Stilleto profile with 
 
 | Weapon | Class | Rng | RoF | Dmg | Pen | Clip | Rld | Wt | Avl | Special |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Poisoned Mono-Stiletto | Melee | 5m | — | 1d5+4 (R), 1+SB | 2 | — | — | 1 Kg | RA | [Toxic](../qualities/toxic-quality.md) (2), Thrown |
+| Poisoned Mono-Stiletto | Melee | 5m | — | 1d5+4 (R); 4 is 1+SB | 2 | — | — | 1 Kg | RA | [Toxic](../qualities/toxic-quality.md) (2), Thrown |
 
 **On:** [Pravosian Adjudicator](../creatures/pravosian-adjudicator.md)
 
@@ -439,7 +439,7 @@ Nexene Inmate (page 86): Replace the Shiv profile with the following:
 
 | Weapon | Class | Rng | RoF | Dmg | Pen | Clip | Rld | Wt | Avl | Special |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Shiv | Melee | — | — | 1d5+3 (R), SB | 1 | — | — | .5 Kg | CM | [Primitive](../qualities/primitive-quality.md) (6) |
+| Shiv | Melee | — | — | 1d5+3 (R); 3 is SB | 1 | — | — | .5 Kg | CM | [Primitive](../qualities/primitive-quality.md) (6) |
 
 **On:** [Nexene Inmate](../creatures/nexene-inmate.md)
 

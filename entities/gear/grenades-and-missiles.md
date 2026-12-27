@@ -1386,6 +1386,7 @@ _Source: DW Living Errata v1.1, p. 14_
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|
 | RT Into the Storm | 118 | official | Thrown | SBx3 | 3d10 X | 1 | [Blast](../qualities/blast-quality.md) (3), [Shocking](../qualities/shocking-quality.md) | 0.5 kg | Scarce |
+| RT Into the Storm, corrected by RT Living Errata v1.4<!--corrected--> | 9 | errata | Thrown | SBx3 | **Special** | **0** | **—** | 0.5 kg | Scarce |
 
 ### Description
 
@@ -1396,6 +1397,12 @@ _Source: RT Into the Storm, p. 117 (described under “Howler Grenade”)_
 <!-- errata -->
 
 ### Errata and FAQ
+
+**What changes:**
+
+- Dam: 3d10 X → Special
+- Pen: 1 → 0
+- Special: Blast (3), Shocking → —
 
 Table 3-2: Grenades and Missiles (page 117): The entry of the Howler Grenade has a listed Damage of 3d10 X, a Penetration of 1, and the Qualities Blast (3) and Shocking. This is incorrect: the entry should have a listed Damage of “Special,” a Penetration of 0, and no Special Qualities (the special abilities of the weapon are covered in its entry on page 116).
 

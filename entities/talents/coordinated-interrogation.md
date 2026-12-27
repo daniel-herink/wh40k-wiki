@@ -20,6 +20,7 @@ sources:
 | Source | Page | Authority | Tier | Prerequisites | Aptitudes |
 |---|---|---|---|---|---|
 | DH2 Core Rulebook | 125 | official | 2 | Clues from the Crowds, Strength 40 or Willpower 40 | Intelligence, Social |
+| DH2 Core Rulebook, corrected by DH2 Errata and FAQ v1.2<!--corrected--> | 2 | errata | 2 | **Clues from the Crowds, Strength 40 or Willpower 40, Rank 1 (Known) in the Interrogation skill** | Intelligence, Social |
 
 ## Rules text
 
@@ -30,6 +31,10 @@ _Source: DH2 Core Rulebook, p. 125_
 <!-- errata -->
 
 ## Errata and FAQ
+
+**What changes:**
+
+- Prerequisites: Clues from the Crowds, Strength 40 or Willpower 40 → Clues from the Crowds, Strength 40 or Willpower 40, Rank 1 (Known) in the [Interrogation](../skills/interrogation-skill.md) skill
 
 Coordinated Interrogation (page 124): Replace the Prerequisites entry with “Clues from the Crowds, Strength 40 or Willpower 40, Rank 1 (Known) in the [Interrogation](../skills/interrogation-skill.md) skill.”
 

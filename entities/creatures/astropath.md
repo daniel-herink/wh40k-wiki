@@ -90,6 +90,8 @@ _Source: DH1 Core Rulebook, p. 337_
 
 **Traits:** [Psyker](../traits/psyker.md) (PR 3), [Soul-Bound](../traits/soul-bound.md), [Unnatural Senses](../traits/unnatural-senses.md) (50)
 
+**Traits (errata):** Blind, [Psyker](../traits/psyker.md) (PR 3), Soul Bound, [Unnatural Senses](../traits/unnatural-senses.md) (50)<!--corrected-->
+
 **Gear:** Psy focus, robes
 
 **Psychic Powers:** [Erasure](../psychic-powers/erasure.md), [Psychic Shriek](../psychic-powers/psychic-shriek.md), [Telepathic Link](../psychic-powers/telepathic-link.md)
@@ -111,6 +113,10 @@ _Source: DH2 Core Rulebook, p. 392_
 <!-- errata -->
 
 ## Errata and FAQ
+
+**What changes:**
+
+- Traits: adds Blind
 
 Chapter XII: NPCs and Adversaries Astropath (page 391): Replace the list of traits with the following: “Blind, Psyker (PR 3), Soul Bound, Unnatural Senses (50)”
 

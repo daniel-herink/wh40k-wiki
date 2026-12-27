@@ -11,6 +11,7 @@ sources:
   - "rt/rt-twilight-crusade p77"
   - "dw/dw-corerulebook p367"
   - "rt/rt-fear-and-loathing-1-5-2 p81"
+  - "dw/dw-living-errata-v1-1 p7"
   - "dw/dw-living-errata-v1-1 p12"
 aliases: ["Plasma Rifle"]
 class: ["Basic", "Crisis, Riptide Secondary", "Heavy"]
@@ -27,6 +28,7 @@ class: ["Basic", "Crisis, Riptide Secondary", "Heavy"]
 | RT Tau Character Guide (as “Plasma Rifle”) | 36 | official | — | Heavy | 90m | S/2/4 | 2d10+4 E | 10 | 16 | Full | — | 15 kg | Extremely Rare |
 | RT Twilight Crusade (as “Plasma Rifle”) | 77 | official | — | Heavy | 90m | S/2/4 | 2d10+4 E | 10 | 16 | Full | — | — | — |
 | DW Core Rulebook (as “Plasma Rifle”) | 367 | official | — | Basic | 90m | S/2/– | 2d10+9 E | 8 | — | — | [Tearing](../qualities/tearing-quality.md), Mounted | — | — |
+| DW Core Rulebook (as “Plasma Rifle”), corrected by DW Living Errata v1.1<!--corrected--> | 7 | errata | — | Basic | 90m | S/2/– | 2d10+9 E | 8 | — | — | **[Tearing](../qualities/tearing-quality.md), Arm Weapon Mounting** | — | — |
 | RT Fear and Loathing 1.5.2 (as “Plasma Rifle”) | 81 | fan | – | Crisis, Riptide Secondary | 90m | S/2/- | 2d10+9E | 10 | — | — | [Tearing](../qualities/tearing-quality.md) | — | Extremely Rare |
 
 ## Mounted on
@@ -61,6 +63,14 @@ _Source: RT Fear and Loathing 1.5.2, p. 81 (fan)_
 <!-- errata -->
 
 ## Errata and FAQ
+
+**What changes:**
+
+- Special: Tearing, Mounted → Tearing, Arm Weapon Mounting
+
+Table 13-2: Tau Weapons (page 366): Change “Mounted” Special ability of Plasma Rifle and Missile Pod to “Arm Weapon Mounting (see page 156)”.
+
+_Source: DW Living Errata v1.1, p. 7_
 
 **Optional profile with fewer dice** (the GM decides whether to use this set):
 

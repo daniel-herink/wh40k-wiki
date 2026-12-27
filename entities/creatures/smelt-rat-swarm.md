@@ -8,9 +8,12 @@ lines: [dh2]
 tags: [creature, beasts-and-monsters, line-dh2]
 sources:
   - "dh2/dh2-core-rulebook p403"
+  - "dh2/dh2-dark-heresy-2nd-ed-faq-v12 p4"
 ---
 
 # Smelt-Rat Swarm
+
+**Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
 **Group:** [Beasts and monsters](../creature-categories/beasts-and-monsters.md)
 
@@ -31,6 +34,7 @@ sources:
 | Hit location | Head | Right Arm | Left Arm | Body | Right Leg | Left Leg |
 |---|---|---|---|---|---|---|
 | Armour | — | — | — | 4 | — | — |
+| Armour (errata)<!--corrected--> | — | — | — | **—** | — | — |
 | Total defence | 3 | 3 | 3 | 3 | 3 | 3 |
 
 **Talents:** [Resistance](../talents/resistance.md) (Poison)
@@ -56,3 +60,17 @@ Hive Desoleum hides innumerable mysteries and strange creatures. Smelt-rats, als
 Smelt-rats are most often found in the Gorges, but can lurk in abandoned or ill-maintained areas throughout the hive. They are usually timid, and flee from the light and the presence of humans. However, if individuals with bionics are nearby, smelt-rats are driven into a voracious frenzy, attacking in overwhelming waves of gnashing teeth, whirring servos, and chain-blade claws. Should the smelt-rats succeed in dragging down their prey, they continue to bite and tear, ripping the poor soul apart. Once done, the pack recedes, carrying with it the victim’s cybernetics, while leaving most of the flesh and bone behind.
 
 _Source: DH2 Core Rulebook, p. 403_
+
+<!-- errata -->
+
+## Errata and FAQ
+
+**What changes:**
+
+- Body: 4 → —
+
+NPC Smelt Rat and Smelt Rat King (page 402): Replace the Armour Points in the Body location with “—”
+
+_Source: DH2 Errata and FAQ v1.2, p. 4_
+
+<!-- /errata -->

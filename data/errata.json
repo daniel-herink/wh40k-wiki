@@ -4429,6 +4429,24 @@
    "source": "dw/dw-living-errata-v1-1 p12"
   }
  ],
+ "weapons/plasma-rifle-tau-battlesuit": [
+  {
+   "item": "",
+   "line": "dw",
+   "key": "Table 13-2: Tau Weapons (page 366): Change “Mounted” Special ability of Plasma Rifle and Missile Pod to “Arm W",
+   "text": "Table 13-2: Tau Weapons (page 366): Change “Mounted” Special ability of Plasma Rifle and Missile Pod to “Arm Weapon Mounting (see page 156)”.",
+   "cite": "_Source: DW Living Errata v1.1, p. 7_",
+   "source": "dw/dw-living-errata-v1-1 p7"
+  },
+  {
+   "item": "",
+   "line": "dw",
+   "key": "Plasma Rifle Basic 90m S/2/– 2d10+9 E 10 — — Arm Weapon Mounting, Tearing",
+   "text": "**Optional profile with fewer dice** (the GM decides whether to use this set):\n\n| Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special |\n|---|---|---|---|---|---|---|---|---|\n| Plasma Rifle | Basic | 90m | S/2/– | 2d10+9 E | 10 | — | — | Arm Weapon Mounting, Tearing |",
+   "cite": "_Source: DW Living Errata v1.1, p. 12_",
+   "source": "dw/dw-living-errata-v1-1 p12"
+  }
+ ],
  "creatures/hive-tyrant": [
   {
    "item": "",
@@ -5596,7 +5614,17 @@
    "item": "",
    "line": "dh2",
    "key": "Grox (page 401): Replace the NPC profile with the following:",
-   "text": "Grox (page 401): Replace the NPC profile with the following:\n\n| Wounds | WS | BS | S | T | Ag | Int | Per | WP | Fel | Ifl |\n|---|---|---|---|---|---|---|---|---|---|---|\n| 36 | 34 | — | 46 (5) | 49 (7) | 37 | 04 | 40 | 21 | — | — |\n\n**Movement:** Half 8, Full 16, Charge 24, Run 48\n\n**Threat:** 20\n\n**Armour:** 7 on all locations\n\n| Weapon | Class | Rng | RoF | Dmg | Pen | Clip | Rld | Wt | Avl | Special |\n|---|---|---|---|---|---|---|---|---|---|---|\n| Horns and Claws | Melee | — | — | 2d10+5 (I), SB | 0 | — | — | — | — | Tearing |\n\nReplace the Traits entry with the following: Bestial, Deadly Natural Weapons, Quadruped, Size (6), Unnatural Strength (1), Unnatural Toughness (3)",
+   "text": "Grox (page 401): Replace the NPC profile with the following:\n\n| Wounds | WS | BS | S | T | Ag | Int | Per | WP | Fel | Ifl |\n|---|---|---|---|---|---|---|---|---|---|---|\n| 36 | 34 | — | 46 (5) | 49 (7) | 37 | 04 | 40 | 21 | — | — |\n\n**Movement:** Half 8, Full 16, Charge 24, Run 48\n\n**Threat:** 20\n\n**Armour:** none, total defence 7\n\n| Weapon | Class | Rng | RoF | Dmg | Pen | Clip | Rld | Wt | Avl | Special |\n|---|---|---|---|---|---|---|---|---|---|---|\n| Horns and Claws | Melee | — | — | 2d10+5 (I); 5 is SB | 0 | — | — | — | — | Tearing |\n\nReplace the Traits entry with the following: Bestial, Deadly Natural Weapons, Quadruped, Size (6), Unnatural Strength (1), Unnatural Toughness (3)",
+   "cite": "_Source: DH2 Errata and FAQ v1.2, p. 4_",
+   "source": "dh2/dh2-dark-heresy-2nd-ed-faq-v12 p4"
+  }
+ ],
+ "creatures/smelt-rat-swarm": [
+  {
+   "item": "",
+   "line": "dh2",
+   "key": "NPC Smelt Rat and Smelt Rat King (page 402): Replace the Armour Points in the Body location with “—”",
+   "text": "NPC Smelt Rat and Smelt Rat King (page 402): Replace the Armour Points in the Body location with “—”",
    "cite": "_Source: DH2 Errata and FAQ v1.2, p. 4_",
    "source": "dh2/dh2-dark-heresy-2nd-ed-faq-v12 p4"
   }
@@ -5656,7 +5684,7 @@
    "item": "",
    "line": "dh2",
    "key": "NPC The Daemonhost Suvfaerus (page 437): Replace the talents entry with “Devastating Assault, Thunder Charge, ",
-   "text": "NPC The Daemonhost Suvfaerus (page 437): Replace the talents entry with “Devastating Assault, Thunder Charge, Warp Sense” Replace the Traits entry with “Baneful Presence (20), Daemonic † (3), Dark-sight, Fear (2), From Beyond, Hover (1), Size (5), Psyker (PR 4), Unnatural Strength (3)” Replace the Claws weapon profile with the following:\n\n| Weapon | Class | Rng | RoF | Dmg | Pen | Clip | Rld | Wt | Avl | Special |\n|---|---|---|---|---|---|---|---|---|---|---|\n| Claws | Melee | — | — | 1d10+10 (R), 2+SB | 2 | — | — | — | — | Crippling (3) |",
+   "text": "NPC The Daemonhost Suvfaerus (page 437): Replace the talents entry with “Devastating Assault, Thunder Charge, Warp Sense” Replace the Traits entry with “Baneful Presence (20), Daemonic † (3), Dark-sight, Fear (2), From Beyond, Hover (1), Size (5), Psyker (PR 4), Unnatural Strength (3)” Replace the Claws weapon profile with the following:\n\n| Weapon | Class | Rng | RoF | Dmg | Pen | Clip | Rld | Wt | Avl | Special |\n|---|---|---|---|---|---|---|---|---|---|---|\n| Claws | Melee | — | — | 1d10+10 (R); 10 is 2+SB | 2 | — | — | — | — | Crippling (3) |",
    "cite": "_Source: DH2 Errata and FAQ v1.2, p. 5_",
    "source": "dh2/dh2-dark-heresy-2nd-ed-faq-v12 p5"
   }
@@ -5706,7 +5734,7 @@
    "item": "",
    "line": "dh2",
    "key": "NPC Inheritor Proselyte (page 54): Replace the Ritual Knife profile with the following:",
-   "text": "NPC Inheritor Proselyte (page 54): Replace the Ritual Knife profile with the following:\n\n| Weapon | Class | Rng | RoF | Dmg | Pen | Clip | Rld | Wt | Avl | Special |\n|---|---|---|---|---|---|---|---|---|---|---|\n| Ritual Knife | Melee | — | — | 1d10+4 (R), 1+SB | 0 | — | — | 1 Kg | SC | Toxic (0) |",
+   "text": "NPC Inheritor Proselyte (page 54): Replace the Ritual Knife profile with the following:\n\n| Weapon | Class | Rng | RoF | Dmg | Pen | Clip | Rld | Wt | Avl | Special |\n|---|---|---|---|---|---|---|---|---|---|---|\n| Ritual Knife | Melee | — | — | 1d10+4 (R); 4 is 1+SB | 0 | — | — | 1 Kg | SC | Toxic (0) |",
    "cite": "_Source: DH2 Errata and FAQ v1.2, p. 5_",
    "source": "dh2/dh2-dark-heresy-2nd-ed-faq-v12 p5"
   }
@@ -5726,7 +5754,7 @@
    "item": "",
    "line": "dh2",
    "key": "NPC Confessor Graves (page 107): Replace the Ceremonial Crozius profile with the following:",
-   "text": "NPC Confessor Graves (page 107): Replace the Ceremonial Crozius profile with the following:\n\n| Weapon | Class | Rng | RoF | Dmg | Pen | Clip | Rld | Wt | Avl | Special |\n|---|---|---|---|---|---|---|---|---|---|---|\n| Ceremonial Crozius | Melee | — | — | 1d10+4 (I), 1+SB | 0 | — | — | 6 Kg | RA | Balanced, Concussive (2) |",
+   "text": "NPC Confessor Graves (page 107): Replace the Ceremonial Crozius profile with the following:\n\n| Weapon | Class | Rng | RoF | Dmg | Pen | Clip | Rld | Wt | Avl | Special |\n|---|---|---|---|---|---|---|---|---|---|---|\n| Ceremonial Crozius | Melee | — | — | 1d10+4 (I); 4 is 1+SB | 0 | — | — | 6 Kg | RA | Balanced, Concussive (2) |",
    "cite": "_Source: DH2 Errata and FAQ v1.2, p. 5_",
    "source": "dh2/dh2-dark-heresy-2nd-ed-faq-v12 p5"
   }
@@ -5822,7 +5850,7 @@
    "item": "",
    "line": "dh2",
    "key": "Tooth Taker (page 83): Replace the Heavy Hunting Dagger profile with the following:",
-   "text": "Tooth Taker (page 83): Replace the Heavy Hunting Dagger profile with the following:\n\n| Weapon | Class | Rng | RoF | Dmg | Pen | Clip | Rld | Wt | Avl | Special |\n|---|---|---|---|---|---|---|---|---|---|---|\n| Heavy Hunting Dagger | Melee | — | — | 1d5+5 (R), 1=SB | 1 | — | — | 2 Kg | AV | Balanced, Thrown |",
+   "text": "Tooth Taker (page 83): Replace the Heavy Hunting Dagger profile with the following:\n\n| Weapon | Class | Rng | RoF | Dmg | Pen | Clip | Rld | Wt | Avl | Special |\n|---|---|---|---|---|---|---|---|---|---|---|\n| Heavy Hunting Dagger | Melee | — | — | 1d5+5 (R); 5 is 1+SB | 1 | — | — | 2 Kg | AV | Balanced, Thrown |",
    "cite": "_Source: DH2 Errata and FAQ v1.2, p. 6_",
    "source": "dh2/dh2-dark-heresy-2nd-ed-faq-v12 p6"
   }
@@ -5832,7 +5860,7 @@
    "item": "",
    "line": "dh2",
    "key": "Bloodborn Auguras (page 88): Replace the Imbedded Boneweed Whip profile with the following:",
-   "text": "Bloodborn Auguras (page 88): Replace the Imbedded Boneweed Whip profile with the following:\n\n| Weapon | Class | Rng | RoF | Dmg | Pen | Clip | Rld | Wt | Avl | Special |\n|---|---|---|---|---|---|---|---|---|---|---|\n| Imbedded Boneweed Whip | Melee | 3m | — | 1d10+4 (R), SB | 1 | — | — | 2 Kg | SC | Flexible, Razor Sharp |",
+   "text": "Bloodborn Auguras (page 88): Replace the Imbedded Boneweed Whip profile with the following:\n\n| Weapon | Class | Rng | RoF | Dmg | Pen | Clip | Rld | Wt | Avl | Special |\n|---|---|---|---|---|---|---|---|---|---|---|\n| Imbedded Boneweed Whip | Melee | 3m | — | 1d10+4 (R); 4 is SB | 1 | — | — | 2 Kg | SC | Flexible, Razor Sharp |",
    "cite": "_Source: DH2 Errata and FAQ v1.2, p. 6_",
    "source": "dh2/dh2-dark-heresy-2nd-ed-faq-v12 p6"
   }
@@ -5842,7 +5870,7 @@
    "item": "",
    "line": "dh2",
    "key": "Servant/Starsworn (page 105): Replace the Jellyfish Tendril-Whip profile with the following:",
-   "text": "Servant/Starsworn (page 105): Replace the Jellyfish Tendril-Whip profile with the following:\n\n| Weapon | Class | Rng | RoF | Dmg | Pen | Clip | Rld | Wt | Avl | Special |\n|---|---|---|---|---|---|---|---|---|---|---|\n| Jellyfish Tendril-Whip | Melee | 3m | — | 1d10+4 (I), SB | 0 | — | — | 2 Kg | SC | Crippling (1), Flexible, Primitive (6) |",
+   "text": "Servant/Starsworn (page 105): Replace the Jellyfish Tendril-Whip profile with the following:\n\n| Weapon | Class | Rng | RoF | Dmg | Pen | Clip | Rld | Wt | Avl | Special |\n|---|---|---|---|---|---|---|---|---|---|---|\n| Jellyfish Tendril-Whip | Melee | 3m | — | 1d10+4 (I); 4 is SB | 0 | — | — | 2 Kg | SC | Crippling (1), Flexible, Primitive (6) |",
    "cite": "_Source: DH2 Errata and FAQ v1.2, p. 6_",
    "source": "dh2/dh2-dark-heresy-2nd-ed-faq-v12 p6"
   }
@@ -5852,7 +5880,7 @@
    "item": "",
    "line": "dh2",
    "key": "Provosian Adjucator (page 117): Replace the Poisoned Mono-Stilleto profile with the following:",
-   "text": "Provosian Adjucator (page 117): Replace the Poisoned Mono-Stilleto profile with the following:\n\n| Weapon | Class | Rng | RoF | Dmg | Pen | Clip | Rld | Wt | Avl | Special |\n|---|---|---|---|---|---|---|---|---|---|---|\n| Poisoned Mono-Stiletto | Melee | 5m | — | 1d5+4 (R), 1+SB | 2 | — | — | 1 Kg | RA | Toxic (2), Thrown |",
+   "text": "Provosian Adjucator (page 117): Replace the Poisoned Mono-Stilleto profile with the following:\n\n| Weapon | Class | Rng | RoF | Dmg | Pen | Clip | Rld | Wt | Avl | Special |\n|---|---|---|---|---|---|---|---|---|---|---|\n| Poisoned Mono-Stiletto | Melee | 5m | — | 1d5+4 (R); 4 is 1+SB | 2 | — | — | 1 Kg | RA | Toxic (2), Thrown |",
    "cite": "_Source: DH2 Errata and FAQ v1.2, p. 7_",
    "source": "dh2/dh2-dark-heresy-2nd-ed-faq-v12 p7"
   }
@@ -5872,7 +5900,7 @@
    "item": "",
    "line": "dh2",
    "key": "Nexene Inmate (page 86): Replace the Shiv profile with the following:",
-   "text": "Nexene Inmate (page 86): Replace the Shiv profile with the following:\n\n| Weapon | Class | Rng | RoF | Dmg | Pen | Clip | Rld | Wt | Avl | Special |\n|---|---|---|---|---|---|---|---|---|---|---|\n| Shiv | Melee | — | — | 1d5+3 (R), SB | 1 | — | — | .5 Kg | CM | Primitive (6) |",
+   "text": "Nexene Inmate (page 86): Replace the Shiv profile with the following:\n\n| Weapon | Class | Rng | RoF | Dmg | Pen | Clip | Rld | Wt | Avl | Special |\n|---|---|---|---|---|---|---|---|---|---|---|\n| Shiv | Melee | — | — | 1d5+3 (R); 3 is SB | 1 | — | — | .5 Kg | CM | Primitive (6) |",
    "cite": "_Source: DH2 Errata and FAQ v1.2, p. 7_",
    "source": "dh2/dh2-dark-heresy-2nd-ed-faq-v12 p7"
   }
@@ -6605,16 +6633,6 @@
    "text": "**Optional profile with fewer dice** (the GM decides whether to use this set):\n\n| Name | Class | Dam | Pen | Special | Wt | Req | Renown |\n|---|---|---|---|---|---|---|---|\n| Improvised | Melee | 1d10–2 I | 0 | Primitive, Unbalanced | – | N/A | – |",
    "cite": "_Source: DW Living Errata v1.1, p. 11_",
    "source": "dw/dw-living-errata-v1-1 p11"
-  }
- ],
- "weapons/plasma-rifle-tau-battlesuit": [
-  {
-   "item": "",
-   "line": "dw",
-   "key": "Plasma Rifle Basic 90m S/2/– 2d10+9 E 10 — — Arm Weapon Mounting, Tearing",
-   "text": "**Optional profile with fewer dice** (the GM decides whether to use this set):\n\n| Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special |\n|---|---|---|---|---|---|---|---|---|\n| Plasma Rifle | Basic | 90m | S/2/– | 2d10+9 E | 10 | — | — | Arm Weapon Mounting, Tearing |",
-   "cite": "_Source: DW Living Errata v1.1, p. 12_",
-   "source": "dw/dw-living-errata-v1-1 p12"
   }
  ],
  "weapons/burst-cannon-tau-battlesuit": [

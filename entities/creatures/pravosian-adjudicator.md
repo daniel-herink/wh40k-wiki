@@ -46,6 +46,7 @@ sources:
 |---|---|---|---|---|---|---|---|---|
 | Silenced [Laspistol](../weapons/laspistol.md) | Pistol | 15m | S/2/– | 1d10+1 (E) | 0 | 15 | Half | Compact, [Reliable](../qualities/reliable-quality.md), Silencer |
 | Poisoned Mono-Stiletto | Melee | 5m | — | 1d5+4 (R) | 0 | — | — | [Toxic](../qualities/toxic-quality.md) (3), Thrown |
+| Poisoned Mono-Stiletto (errata)<!--corrected--> | Melee | 5m | — | 1d5+4 (R) | **2** | — | — | **[Toxic](../qualities/toxic-quality.md) (2), Thrown** |
 
 ### Special rules
 
@@ -65,11 +66,16 @@ _Source: DH2 Enemies Within, p. 118_
 
 ## Errata and FAQ
 
+**What changes:**
+
+- Poisoned Mono-Stiletto, Pen: 0 → 2
+- Poisoned Mono-Stiletto, Special: Toxic (3), Thrown → Toxic (2), Thrown
+
 Provosian Adjucator (page 117): Replace the Poisoned Mono-Stilleto profile with the following:
 
 | Weapon | Class | Rng | RoF | Dmg | Pen | Clip | Rld | Wt | Avl | Special |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Poisoned Mono-Stiletto | Melee | 5m | — | 1d5+4 (R), 1+SB | 2 | — | — | 1 Kg | RA | [Toxic](../qualities/toxic-quality.md) (2), Thrown |
+| Poisoned Mono-Stiletto | Melee | 5m | — | 1d5+4 (R); 4 is 1+SB | 2 | — | — | 1 Kg | RA | [Toxic](../qualities/toxic-quality.md) (2), Thrown |
 
 _Source: DH2 Errata and FAQ v1.2, p. 7_
 
