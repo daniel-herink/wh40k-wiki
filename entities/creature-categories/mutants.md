@@ -8,6 +8,7 @@ lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [creature-category, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
   - "dh1/dh1-creatures-anathema p7"
+  - "dh2/dh2-core-rulebook p408"
 ---
 
 # Mutants
@@ -76,3 +77,11 @@ Mutants, also known as twists and chem-dregs, can be found on almost any human w
 Corruption is a strong theme in Dark Heresy, and mutation is one outward method to illustrate it. The lot of a mutant is a sorry one, filled with guilt imposed by the Ecclesiarchy for whatever sin may have caused his body to twist and change. However, it is important to remember that mutants, while bizarrely altered by their cursed “gift,” are essentially humans, and the kinship between mutantkind and mankind can be a potent story element.
 
 _Source: DH1 Creatures Anathema, p. 7_
+
+## Dark Heresy (2nd ed.)
+
+### The Twisted and Monstrous
+
+For those afflicted by mutation, hope is a luxury long since cast aside. It is a constant problem in Hive Desoleum, often the result of toxic manufacturing by-products and ancient radiation hazards in the deep hive. Hivers are taught from birth to hate and shun the mutant, a common decree from the pulpit. They know that mutation is an outward sign of an evil nature, a punishment and mark of sin. Indeed, the touch of Chaos and exposure to the Warp cause mutation at least as surely as any toxic hazards. No matter the source, a hiver with a minor mutation might attempt to hide it and go about his life, but always knows even his family would turn on him should they discover the truth. Mutants are common in the Gorges, where dangerous environmental pollutants combine to result in horrifically unstable genes. Entire mutant populations gather and thrive in these dark reaches. Certain manufactorums in the lowest hive levels, collectively denigrated as blighted factories, tolerate mutants among their workforce. Even by hive standards, these labourers are treated brutally. Within the Main Hive, mutants must be cautious, as wandering into the wrong hab might get them attacked and burned alive. It is no surprise that many discard their oaths and flee far downhive. Isolated in the Dark far below Desoleum, they often become the flesh-eating monsters that hivers assume them to be.
+
+_Source: DH2 Core Rulebook, p. 408_

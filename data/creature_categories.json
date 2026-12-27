@@ -45,6 +45,25 @@
      "page": 369,
      "start": "Xenos",
      "stop": "NECRONS"
+    },
+    {
+     "book": "dh2-core-rulebook",
+     "page": 412,
+     "start": "the enemy Without",
+     "stop": "CraftWorld miandrothe",
+     "title": "The Enemy Without"
+    },
+    {
+     "book": "dh2-enemies-without",
+     "page": 106,
+     "start": "Xenos of the Webway",
+     "stop": "Craftworld Miandrothe"
+    },
+    {
+     "book": "dh2-enemies-without",
+     "page": 130,
+     "start": "Running Xenos NPCs",
+     "stop": "Orks"
     }
    ]
   },
@@ -132,6 +151,18 @@
      "start": "Chaos",
      "title": "Forces of Chaos",
      "stop": "DARK APOSTLES"
+    },
+    {
+     "book": "dh2-enemies-beyond",
+     "page": 105,
+     "start": "The Daemonicon Askellios",
+     "stop": "Warriors of Blood: The Pantheon of Khorne"
+    },
+    {
+     "book": "dh2-enemies-beyond",
+     "page": 133,
+     "start": "Using Daemonic NPCs",
+     "stop": "Daemons of Khorne"
     }
    ]
   },
@@ -142,6 +173,13 @@
      "page": 7,
      "start": "Chapter I: Mutation",
      "last": 7
+    },
+    {
+     "book": "dh2-core-rulebook",
+     "page": 408,
+     "start": "the tWisted and monstrous",
+     "stop": "fleshbent",
+     "title": "The Twisted and Monstrous"
     }
    ]
   },
@@ -199,6 +237,13 @@
      "page": 39,
      "start": "Using Xenos Creatures in Adventures",
      "last": 41
+    },
+    {
+     "book": "dh2-core-rulebook",
+     "page": 401,
+     "start": "flora and fauna of askellon",
+     "stop": "CorPse-CraWler",
+     "title": "Flora and Fauna of Askellon"
     }
    ]
   },
@@ -227,6 +272,37 @@
      "page": 372,
      "start": "ELDAR HARLEQUINS",
      "stop": "HARLEQUINS"
+    },
+    {
+     "book": "dh2-core-rulebook",
+     "page": 412,
+     "start": "CraftWorld miandrothe",
+     "stop": "eldar guardian",
+     "title": "Craftworld Miandrothe"
+    },
+    {
+     "book": "dh2-enemies-without",
+     "page": 107,
+     "start": "Craftworld Miandrothe",
+     "stop": "Striking Scorpion"
+    },
+    {
+     "book": "dh2-enemies-without",
+     "page": 124,
+     "start": "Children of the Laughing God",
+     "stop": "Harlequin Player"
+    },
+    {
+     "book": "dh2-enemies-without",
+     "page": 126,
+     "start": "GM Guidance: Using Harlequins",
+     "stop": "Shadowseer"
+    },
+    {
+     "book": "dh2-enemies-without",
+     "page": 131,
+     "start": "Eldar",
+     "stop": "Kroot"
     }
    ]
   },
@@ -280,6 +356,18 @@
      "page": 143,
      "start": "USING ORKS IN FINAL TESTAMENT",
      "stop": "NOB GUZZMASHA"
+    },
+    {
+     "book": "dh2-enemies-without",
+     "page": 87,
+     "start": "The Green Menace",
+     "stop": "Ork Boy"
+    },
+    {
+     "book": "dh2-enemies-without",
+     "page": 131,
+     "start": "Orks",
+     "stop": "Eldar"
     }
    ]
   },
@@ -315,6 +403,18 @@
      "start": "the Spinward Front",
      "title": "Kroot Kindreds of the Spinward Front: profile changes",
      "stop": "Traitors and Heretics"
+    },
+    {
+     "book": "dh2-enemies-without",
+     "page": 103,
+     "start": "Sole Survivors",
+     "stop": "Kroot Traits"
+    },
+    {
+     "book": "dh2-enemies-without",
+     "page": 132,
+     "start": "Kroot",
+     "stop": "The Many Masks of the Xenos"
     }
    ]
   },
@@ -395,6 +495,12 @@
      "page": 67,
      "start": "On the Presence of the Unseen Enemy",
      "last": 67
+    },
+    {
+     "book": "dh2-enemies-without",
+     "page": 133,
+     "start": "The Many Masks of the Xenos",
+     "last": 133
     }
    ]
   },
@@ -411,6 +517,13 @@
      "page": 361,
      "start": "HERETICS",
      "stop": "CULT ZEALOT"
+    },
+    {
+     "book": "dh2-core-rulebook",
+     "page": 405,
+     "start": "the enemy Within",
+     "stop": "PreCePtor",
+     "title": "The Enemy Within"
     }
    ]
   },
@@ -482,6 +595,34 @@
      "page": 127,
      "start": "1054TH VOSTROYAN VOID SHRIKES",
      "stop": "Void Shrikes Trooper"
+    },
+    {
+     "book": "dh2-core-rulebook",
+     "page": 385,
+     "start": "imPerial servants and CitiZens",
+     "stop": "adePtus arbites arbitrator",
+     "title": "Imperial Servants and Citizens"
+    },
+    {
+     "book": "dh2-core-rulebook",
+     "page": 389,
+     "start": "the faithful of desoleum",
+     "stop": "Pilgrim",
+     "title": "The Faithful of Desoleum"
+    },
+    {
+     "book": "dh2-core-rulebook",
+     "page": 392,
+     "start": "the servants of the emPeror",
+     "stop": "astroPath",
+     "title": "The Servants of the Emperor"
+    },
+    {
+     "book": "dh2-core-rulebook",
+     "page": 398,
+     "start": "the lords of desoleum",
+     "stop": "aPeX noble",
+     "title": "The Lords of Desoleum"
     }
    ]
   },
@@ -520,6 +661,12 @@
      "page": 81,
      "start": "THE ARCHON’S COURT",
      "stop": "Medusae"
+    },
+    {
+     "book": "dh2-enemies-without",
+     "page": 113,
+     "start": "Keepers of Darkness—the Dark Eldar of Askellon",
+     "stop": "Archons"
     }
    ]
   },
@@ -530,6 +677,77 @@
      "page": 125,
      "start": "HERVARA EXCAVATORY WARRIORS AND SEVERAN DOMINATE",
      "stop": "HERVARA EXCAVATORY WARRIORS SOLDIER"
+    },
+    {
+     "book": "dh2-core-rulebook",
+     "page": 387,
+     "start": "the laWless of desoleum",
+     "stop": "Crime lord",
+     "title": "The Lawless of Desoleum"
+    }
+   ]
+  },
+  "Daemons of Khorne": {
+   "sections": [
+    {
+     "book": "dh2-enemies-beyond",
+     "page": 106,
+     "start": "Warriors of Blood: The Pantheon of Khorne",
+     "stop": "New Khorne Traits"
+    },
+    {
+     "book": "dh2-enemies-beyond",
+     "page": 133,
+     "start": "Daemons of Khorne",
+     "stop": "Daemons of Tzeentch"
+    }
+   ]
+  },
+  "Daemons of Tzeentch": {
+   "sections": [
+    {
+     "book": "dh2-enemies-beyond",
+     "page": 112,
+     "start": "Weavers of Fate: The Pantheon of Tzeentch",
+     "stop": "Horror of Tzeentch"
+    },
+    {
+     "book": "dh2-enemies-beyond",
+     "page": 133,
+     "start": "Daemons of Tzeentch",
+     "stop": "Daemons of Nurgle"
+    }
+   ]
+  },
+  "Daemons of Nurgle": {
+   "sections": [
+    {
+     "book": "dh2-enemies-beyond",
+     "page": 118,
+     "start": "Bringers of Decay: The Pantheon of Nurgle",
+     "stop": "New Nurgle Trait"
+    },
+    {
+     "book": "dh2-enemies-beyond",
+     "page": 134,
+     "start": "Daemons of Nurgle",
+     "stop": "Daemons of Slaanesh"
+    }
+   ]
+  },
+  "Daemons of Slaanesh": {
+   "sections": [
+    {
+     "book": "dh2-enemies-beyond",
+     "page": 122,
+     "start": "Masters of Excess: The Pantheon of Slaanesh",
+     "stop": "Daemonette"
+    },
+    {
+     "book": "dh2-enemies-beyond",
+     "page": 134,
+     "start": "Daemons of Slaanesh",
+     "stop": "Bound Daemons"
     }
    ]
   }
@@ -558,6 +776,24 @@
    41,
    "Purge the Deviants",
    "Using Xenos Creatures in Adventures"
+  ],
+  [
+   "dh2-enemies-beyond",
+   112,
+   "The Pandaemonium also holds",
+   "Schemes across Askellon"
+  ],
+  [
+   "dh2-enemies-beyond",
+   122,
+   "All those within the perfumed",
+   "The Junoan Depths"
+  ],
+  [
+   "dh2-enemies-beyond",
+   122,
+   "No sin is too excessive",
+   "The Junoan Depths"
   ]
  ],
  "edits": [
@@ -584,6 +820,30 @@
    10,
    "To Codicier Taelon, by",
    "#### A Letter on the Tau\nTo Codicier Taelon, by"
+  ],
+  [
+   "dh2-enemies-beyond",
+   112,
+   "Blessing of Tzeentch Daemons",
+   "**Blessing of Tzeentch:** Daemons"
+  ],
+  [
+   "dh2-enemies-beyond",
+   122,
+   "Soporific Musk Daemons",
+   "**Soporific Musk:** Daemons"
+  ],
+  [
+   "dh2-enemies-without",
+   108,
+   "Without Warning or Trace To",
+   "#### Without Warning or Trace\nTo"
+  ],
+  [
+   "dh2-enemies-without",
+   133,
+   "st of the 331 Valhallan",
+   "of the 331st Valhallan"
   ]
  ],
  "order": [

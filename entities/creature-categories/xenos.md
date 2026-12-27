@@ -3,15 +3,18 @@ title: "Xenos"
 slug: xenos
 type: creature-category
 created: 2026-12-25
-updated: 2026-12-25
-lines: [dh1, rt, dw, bc]
-tags: [creature-category, line-dh1, line-rt, line-dw, line-bc]
+updated: 2026-12-26
+lines: [dh1, rt, dw, bc, dh2]
+tags: [creature-category, line-dh1, line-rt, line-dw, line-bc, line-dh2]
 sources:
   - "dh1/dh1-creatures-anathema p77"
   - "rt/rt-corerulebook p377"
   - "rt/rt-thekoronusbestiary p43"
   - "dw/dw-markofthexenos p9"
   - "bc/bc-core-rulebook p369"
+  - "dh2/dh2-core-rulebook p412"
+  - "dh2/dh2-enemies-without p106"
+  - "dh2/dh2-enemies-without p130"
 ---
 
 # Xenos
@@ -91,3 +94,47 @@ _Source: DW Mark of the Xenos, p. 9_
 The galaxy is vast, and filled with far more life than simply humans. Strange races walk beneath alien suns, and terrible xenos assault the Imperium from all sides. One might think that those who have forsake the Imperium may make common cause with the xenos that oppose it, however they would be wrong more often than not. Capricious and unknowable are the ways of the xenos.
 
 _Source: BC Core Rulebook, p. 369_
+
+## Dark Heresy (2nd ed.)
+
+### The Enemy Without
+
+“He who provides shelter and aid to the xenos shares its crime of existence.”
+
+–Deacon Loethe
+
+Since Mankind first travelled to the stars, he has faced the threat of the alien. Myriad xenos races populate the galaxy, some old beyond comprehension, others even younger than humanity. Most of these have proved hostile to Mankind and its divine right to rule the galaxy. During the Great Crusade and in the time since, the Imperium has destroyed numerous species, whether in defence of its borders, in the name of conquest, or simply for their crime of existence. Though Askellon faces obvious threats from a variety of alien races, the ancient Eldar represent a more subtle but no less important danger to the sector.
+
+_Source: DH2 Core Rulebook, p. 412_
+
+### Xenos of the Webway
+
+“They travel the stars without the horrible necessities of the Immaterium. I would sacrifice half of Askellon to hold that secret in my hands.”
+
+–Kakistin Dostern, Heretek Lord of the Brass League
+
+There exists a shadowy realm between the harsh dimensions of realspace and the roiling madness of the Warp. This is the webway, a series of labyrinthine passageways used for both travel and existence. The Eldar currently control and inhabit most of this domain, though their legends hold that it was created and bequeathed to them aeons ago by a race they called the Old Ones. The Eldar use it to travel from star to star and world to world, via portals—some so small they barely fit a single figure, others so large that entire starships pass through comfortably.
+
+Webway travel even allows emergence directly onto planetary surfaces, allowing Eldar to rapidly appear and leave anywhere a portal exists. The system once intertwined the galaxy, but when the prideful Eldar fell and Slaanesh was born, the Warp-eruption shattered many of the passages. Eldar still rely on it for interstellar voyages; they could travel through the Warp, but to do so would be to invite the attention of She Who Thirsts. Thus the Eldar and the webway are co-dependent, and perhaps each can only exist with the support of the other.
+
+Only the Harlequins, enigmatic even by Eldar standards, might know the entirety of the webway, through a unique map kept in the Black Library. This repository of lore concerning Chaos and other dark arts is perhaps the most secretive location in the galaxy, and many have given their souls in the attempt to breach it.
+
+Much of the webway is now dark and crumbled, however. Many tunnels are lost, and along the outer reaches, barbed cities fester like cankers where the dark kin gather for cruelty and screams born of it. These Eldar are the cruel, sadistic half of that ancient species. Where other Eldar fight for the survival of their race, these crave only the pleasure of inflicting pain and suffering. These cruel creatures are slavers and torturers, thriving on the chaos and darkness they inflict. Long ago, they discovered that such actions were their only means of staving off the predations of Slaanesh, but for most this has become an ingrained part of their existence.
+
+Other creatures exist in the webway, be they ones who somehow evolved there or who were imported for sport, and now make it their hunting grounds. Most worrisome to the Eldar of both factions are growing instances of their ancient foes stirring in the webway. Creatures of metal, their eyes and weapons glowing with unearthly emerald energies, have been sighted. Though their armoured shells are layered with the patina of millions of years, it has not lessened their deadliness and implacable hatred of all that lives. It is only a matter of time before enough rise from their great sleep to threaten anew, something that would imperil not only the Eldar but all life in the galaxy.
+
+_Source: DH2 Enemies Without, p. 106_
+
+### Running Xenos NPCs
+
+“Aliens must be eradicated from our worlds, purged from the galaxy, destroyed wherever they appear. However, on occasion, they can be a useful tool…”
+
+–Inquisitor Taarn
+
+The Ordo Xenos is devoted to protecting Mankind from the threats of the alien, but situations are rarely simple enough to be reduced to destroying a single target or fighting an obvious enemy. Sometimes, for an Inquisitor to oppose a menace from another species, he needs information or aid that can only come from within the ranks of their foes.
+
+#### Speaking With Aliens
+
+GMs can use xenos NPCs to provide new tools and opportunities to their players. An alliance of convenience with an Eldar Corsair might lead to information lost for millennia, or Kroot mercenaries might be able to provide backup against a threat that would be alerted by the mobilising of Imperial resources. Even as enemies, aliens are not always best confronted with boltgun and flamer. Non-combat interactions with xenos provide new depth to an investigation or adventure, but they can also be difficult for the GM to use without undermining the inherent danger of non-human species. Xenos NPCs are best when they strike a balance between the useful and the dangerous, providing new assets at a great cost or risk. Furthermore, there should be an air of uncertainty in dealings with other species, who do not think, feel, or value as humans do. The sections that follow provide recommendations on how to bring out the inhuman side of alien NPCs to best enhance the atmosphere of an adventure.
+
+_Source: DH2 Enemies Without, p. 130_

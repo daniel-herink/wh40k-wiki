@@ -16,6 +16,7 @@ sources:
   - "rt/rt-thekoronusbestiary p39"
   - "rt/rt-thekoronusbestiary p40"
   - "rt/rt-thekoronusbestiary p41"
+  - "dh2/dh2-core-rulebook p401"
 ---
 
 # Beasts and monsters
@@ -239,3 +240,19 @@ Purge the Deviants: To the horror of the Adeptus Ministorum and others correctly
 Janx IV is a small, temperate world located on the edges of the Egarian Dominion, covered with huge marshes and thin forests separated by deep lakes filled with stagnant water. Few animals roam its surface. Rogue Trader Abram Valmaux claimed the world on discovery, desperately eager to fully plunder the world as his coffers were running low. Initial scans had indicated the planet hosted large promethium deposits buried deep under the swamp waters, and pre-fabricated drilling stations and refinery plants were quickly dropped from orbit along with attendant populations of indentured labourers and servitors. Soon regular shipments of weapons-grade promethium were making their way to Port Wander for transport into the Calixis Sector, but after only a few months these ceased without explanation. Valmaux journeyed back to the planet, only to find his installations in ruins. None of his work force could be found. He assumed it was an attack from a rival Rogue Trader, until routine surveillance pic-captures revealed untold multitudes of creatures emerging from the surrounding waters one night. Millions of pale, worm-like forms had fully overrun the terrified defenders, chewing through anything in their way, be it metal or plasteel, flesh or bone. Masses of the things surged over men in moments, dragging them to the decks in struggling forms that grew still as they were pushed along by the remorseless, fleshy tides. In less than an hour, the complex was devoid of life; even the endless pools of blood were cleansed as the invading waves of creatures scoured the manufactorums bare before disappearing back into the waters. This attack did not occur again, and Valmaux was soon able to repair and re-establish his operation. Magos Biologis investigators have not been able to recover samples of the creatures, and theorise one of the many drilling probes tapped into a pocket where the beasts resided. Additional defences have been added, but all know that should the creatures emerge again there is little that can be done to stop them. It is not known if any of the worms have been transported offworld in any of the promethium shipments; it may be many years before a population grows to sufficient size to become as dangerous as that found on Janx IV.
 
 _Source: RT The Koronus Bestiary, p. 39–41_
+
+## Dark Heresy (2nd ed.)
+
+### Flora and Fauna of Askellon
+
+“What an interesting specimen! Worry not—it is completely harmless.”
+
+–Last words of Adept Machellan Droun
+
+Askellon hosts a wide range of flora and fauna, most of them valued resources on many worlds, but there are also many inimical to Mankind. Some are so deadly that any evidence of their presence is enough to incite a full-scale purge, lest an infestation develop. Even civilised worlds can contain native species still unnoticed or untamed. Hive depths can host strange and unnatural vermin in the dank, unlit reaches amongst the toxic effluent and rad-waste. In the dark, untouched worlds of the sector, even stranger creatures and plants—the distinction sometimes difficult to detect—await discovery.
+
+#### Creatures
+
+A variety of native animals, indigenes, and beasts can be found across the sector, alongside many species introduced by humanity during Askellon’s millennia of existence. Some are even thought to be the result of forbidden gene-sculpting from the Dark Age of Technology.
+
+_Source: DH2 Core Rulebook, p. 401_

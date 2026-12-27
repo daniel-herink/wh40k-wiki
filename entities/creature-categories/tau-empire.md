@@ -14,6 +14,8 @@ sources:
   - "ow/ow-enemies-of-the-imperium p99"
   - "ow/ow-enemies-of-the-imperium p106"
   - "ow/ow-enemies-of-the-imperium p107"
+  - "dh2/dh2-enemies-without p103"
+  - "dh2/dh2-enemies-without p132"
 ---
 
 # Tau Empire
@@ -168,3 +170,39 @@ Mutants) nd Wretched d Traitors a III (Twiste Sub-Section the Spinward Front: CV
 Witch Signs of the e of Unsanctioned us bilities, psychic a y, and foul sorcer eresies other such h uls of threaten the so dealt all, and must be hly and with hars the help swiftly with imental of one’s reg agent Commissar or an rchy. of the Ecclesia following Any of the te the can indica witch: presence of a frost, spontaneous the nasal bleeding, f strange appearance o sleep, glyphs, poor malies, gravitic ano ersion paranoia, av s or to holy symbol mens, and fire, evil o uoyancy. implausible b
 
 _Source: OW Enemies of the Imperium, p. 106–107_
+
+## Dark Heresy (2nd ed.)
+
+### Sole Survivors
+
+Within the thick tree canopies of the Yanthian jungle, something not native to the world has survived and even thrived for countless years. Moving from tree to tree, blending in with the vegetation, a group of survivors have made this harsh climate their home. These tenacious survivors are the alien Kroot, and have existed on Yanth for many years.
+
+Kroot are avian humanoids found on a variety of planets across the galaxy. They have vestigial beaks, and their bones are very light, almost hollow. This allows them to move quickly through the trees and jump distances not possible for most humans. Their skin is dry and rough, ranging in colouration from browns and greens to bright oranges. Their heads are topped with a tight mass of quills, which serve as part of their advanced sensory system. Kroot physiology allows them to absorb traits and abilities from creatures that they eat, providing an interesting evolutionary adaptation. This has allowed the Kroot to thrive on many different worlds.
+
+The Kroot species is thought to have originated on Pech, a world located in the Eastern Fringe of the galaxy. They spread to a number of nearby worlds over time and eventually came in contact with an emergent civilisation known as the Tau Empire. The Kroot allied themselves with the Tau to help combat a growing Ork menace in their area of space, and have been a valuable part of the growing Empire ever since.
+
+How these wayward aliens came to Yanth is unknown, but speculation is that one of their gigantic Warspheres may have crashed on the planet long ago. No signs of this wreckage have ever been found, but since Yanth claims all that touches its surface, this is not surprising.
+
+The Kroot of Yanth make their lairs in the canopies of Deondel trees, one of the few non-carnivorous plants on the planet. The leaves of these trees are very dense, providing adequate cover from both the climate and predators. The Kroot are highly vigilant and always in motion, scouring all areas of their camps for any signs of intrusion. Many areas of their new home are decorated with grisly trophies of their time on the death world, including heads of most of the deadliest predators that stalk the planet. To the Kroot, these displays prove that they are superior and deserving of their place in the ecosystem.
+
+A wizened Shaper, known to his people as Ennuk, leads the Kroot tribe. Once part of a larger council of Shapers, Ennuk is the only surviving member. His strategies have kept the small band alive for decades, all the time using the local fauna as the basis for further genetic development for his flock. Ennuk realised long ago that Yanth could provide a never-ending source of new evolutionary growth, and sees no point in leaving the death world any time soon.
+
+He has met with various Imperial and alien agents, many of whom eagerly seek out Kroot guides for exploring Yanth, or even as mercenaries to fight elsewhere in Askellon. All of Ennuk’s followers return back to him eventually, though, sharing any newlygained genetic enhancements with their Shaper to continue the development of their people.
+
+_Source: DH2 Enemies Without, p. 103_
+
+### Kroot
+
+“You have paid us for our service, Imperial, but we are who we are. If you would deny us our meal, then we would be forced to leave your service. We would, of course, return your payment—but then we would kill you, and we would have our meal anyways.”
+
+–Horgok, Kroot Shaper
+
+In many ways, Kroot culture is almost the exact opposite of Imperial ideals. The Imperium teaches that the form of Man is sacred, that change is perilous, and outside contact is a form of contamination. The Kroot actively seek to reshape their forms, embrace new technologies, and draw on other species for the resources to achieve both of these goals—as employers, and as prey. This is doubly anathema to Imperial thinking, as it not only advocates a policy of change and turmoil, but risks the Kroot taking in some of the holy gene-sequences of Mankind for their own ends.
+
+And yet, despite the philosophical opposites that the two cultures embody, the Kroot are one of the species that authorities in Askellon most consistently tolerate. The basis for this puzzling relationship lies in pure pragmatism. For their part, the Kroot are a practical species, and in most circumstances would rather be paid to fight than fight without being paid to do so. While they hold their ideals of advancement sacred, the Kroot are flexible in most other respects. They only object to being denied their feast, and even then, a simple solution presents itself—kill the employer once the business arrangement is ended, and add him to the meal.
+
+The Askellian elite, in turn, tolerate the Kroot more readily than other species because the Kroot’s behaviour makes them a low priority target among myriad xenos threats. Much of the Kroot population dwells aboard their massive void-bound Warspheres instead of contesting habitable worlds, and the Kroot themselves are willing to assist in the eradication of other species. In essence, typical Askellian across the sector policy regarding the Kroot can be summarised thusly: “Kill them last.”
+
+For GMs, this means that the Kroot can be an excellent way to incorporate xenos characters into adventures without making them an immediate threat. Kroot encountering the Acolytes are more likely to be looking for work than conflict, raising the question of whether the Acolytes are willing to risk resources and danger to cleanse the Kroot simply over principle. Similarly, Kroot can be included on Imperial worlds where a local authority has contracted them, without needing to change the tone of the setting into a wartime narrative. But for all the ease with which Kroot can be included, they are still aliens, and man-eaters at that. The Kroot are an excellent way for the GM to raise the issue of Radicalism, or to prime the players to encounter more bizarre menaces.
+
+_Source: DH2 Enemies Without, p. 132_

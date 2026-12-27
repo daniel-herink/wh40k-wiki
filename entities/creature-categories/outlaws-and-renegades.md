@@ -8,6 +8,7 @@ lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [creature-category, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
   - "ow/ow-final-testament p125"
+  - "dh2/dh2-core-rulebook p387"
 ---
 
 # Outlaws and renegades
@@ -138,3 +139,11 @@ sources:
 As a key source of raw materials, the mining world of Hervara is crucial to the Severan Dominate cause. The unexpected arrival of the Orks—and their even more surprising air superiority— have ensured that Hervara is primarily garrisoned by its own Excavatory Warriors. These soldiers have lived most of their lives underground, some having never seen the sun before volunteering or being drafted. As such, they are capable of laying fiendishly effective ambushes for Imperial forces in the extensive tunnels and caverns below Hervara’s surface. Equipped with the same Departmento Munitorum gear as the Imperial Guard and tasked with the defence of their home world, the Hervara Excavatory Warriors can be a formidable foe. Due to its importance, the Severan Dominate has deployed a number of its officers and agents to oversee and direct the defence of Luggnum. Even more would likely have been posted were it not for the Ork blockade of the planet. The game Characteristics for Hervara Excavatory Warriors Soldiers, Sergeants, and Lieutenants below can be used to represent local Severan Dominate forces, as well as Hervara Excavatory Warriors assisting the Imperial Guard. After all, as many Guardsmen have found, it is often impossible to tell the difference until it is far too late.
 
 _Source: OW Final Testament, p. 125_
+
+## Dark Heresy (2nd ed.)
+
+### The Lawless of Desoleum
+
+Amongst the teeming billions of Hive Desoleum, it is inevitable that some will be unsatisfied with merely fulfilling their oaths through honest service to their betters, as is ordained by the rightful bearers of the Emperor’s Will. These misguided souls violate the edicts of Desoleum law, in their attempts to gain personal wealth and power. From petty thugs and cutpurses to powerful crime barons who command legions of lesser recidivists, criminals infest the underbelly of the Imperial order as it exists in Hive Desoleum. One of the more prominent criminal rings to operate in Hive Desoleum is the Insurrati. This network of thugs, narco-dealers, fences, thieves, paid killers, and worse is involved in everything from extortion to the trade in proscribed armaments. Though based out of the Main Hive, the Insurrati’s reach extends into the Upper Hive and down to the Gorges, and some whisper that they even do business with the most dissolute of Apex nobility. The level of organisation and support possessed by the group makes it much more dangerous than the many independent racketeers and thieves in the hive. In the main, the activities of the Insurrati and the various criminal factions of Hive Desoleum are not of interest to the Inquisition. This is not to say that criminal activities might not become of great concern to an Inquisitor. Crime lords could unknowingly enter into an arrangement with the servants of xenos creatures or even of the Ruinous Powers, and Chaos cults also often begin and grow in the darkness of the underworld.
+
+_Source: DH2 Core Rulebook, p. 387_

@@ -17,6 +17,10 @@ sources:
   - "ow/ow-final-testament p131"
   - "ow/ow-no-surrender p124"
   - "ow/ow-no-surrender p127"
+  - "dh2/dh2-core-rulebook p385"
+  - "dh2/dh2-core-rulebook p389"
+  - "dh2/dh2-core-rulebook p392"
+  - "dh2/dh2-core-rulebook p398"
 ---
 
 # People of the Imperium
@@ -529,3 +533,37 @@ _Source: OW No Surrender, p. 124_
 The 1054th Vostroyan Void Shrikes are similar in overall appearance to other Firstborn regiments, but certain unique aspects of their gear identify the regiment’s unusual specialisation. A typical Void Shrikes squad consists of one sergeant and nine troopers, one of whom carries a meltagun. Two additional troopers sometimes form a heavy weapons team with a single heavy weapon, most commonly a missile launcher. However, the inclusion of a heavy weapon is less common than for many regiments, as the enclosed spaces and safety concerns of void-craft combat outweigh the benefits much of the time. Many Void Shrikes officers prefer for their squads to stay mobile, relying on lighter special weapons for added firepower.
 
 _Source: OW No Surrender, p. 127_
+
+## Dark Heresy (2nd ed.)
+
+### Imperial Servants and Citizens
+
+“Every man is a spark in the darkness. By the time he is noticed, he is gone forever. A retinal after-image that fades and is obscured by newer, brighter lights.”
+
+–Anon
+
+The Askellon Sector is home to billions upon billions of souls. Each Imperial citizen has a duty to fulfil in service to the Imperium, yet not all are content with their lot in life. In order to prosecute their investigations and missions, Acolytes must interact with a wide range of Imperial society, from chemaddled dregs to mighty Rogue Traders. Some of these individuals gladly offer assistance, while others oppose the Acolytes through machinations, obstruction, and direct violence. Hive Desoleum alone is home to billions of people, and each day thousands of travellers pass through Port Gyre and the other surrounding ports, as well as the private landing pads of the Apex nobility. A wise Acolyte soon learns that each person is a potential heretic, and trust is a luxury for the foolish.
+
+#### The Law of Desoleum
+
+In a hive of billions, the rule of law is of paramount importance. It is law and order that separate the industrious Main Hive from the savage Gorges. Justice must be harsh and unforgiving, for to be otherwise invites the innumerable masses to forsake their oaths, and thereby condemn the hive to death. Numerous laws define various degrees of oath violation and provide guidance on punishment, but the final decision is left to the oath-keeper in many cases. Common citizens have no recourse should their oathholder believe them guilty of a crime against him, hence many accused flee to the anarchic Underhive, despite their innocence.
+
+_Source: DH2 Core Rulebook, p. 385_
+
+### The Faithful of Desoleum
+
+The Temple of the Sacramentum Sacrosanctus is the face of the Imperial Creed in Hive Desoleum. It teaches that just as all men owe an oath-debt to their societal betters, so is all Mankind oathbound to the Emperor. All oath debts, they say, ultimately serve to fulfil this greatest of bonds. The labourer that toils in a hive manufactorum to fulfil his oath to the Consortium also works toward his oath to the Emperor, for each cog in the machinery of Hive Desoleum serves in accordance with the Emperor’s wishes. Faith is reinforced through these teachings, making the concept of oath-bonding fundamental and sacrosanct.
+
+_Source: DH2 Core Rulebook, p. 389_
+
+### The Servants of the Emperor
+
+Hive Desoleum is home to many billions who toil endlessly in their assigned tasks, just to keep the hive running and trade flowing. To the masters of the hive, its citizens are just another resource to be used and consumed, no different from the reactor fuel that burns in a manufactorum. Even those possessed of specialised skills, such as Astropaths, must exert themselves until death takes them and another servant takes their place. Such is the Emperor’s plan.
+
+_Source: DH2 Core Rulebook, p. 392_
+
+### The Lords of Desoleum
+
+A wide gulf separates the rulers of Hive Desoleum from the masses who toil below. Whether actively engaged in the running of the hive, or only interested in private affairs and intrigues, these decadent nobles lead lives that common hivers cannot begin to fathom. Most hold a variety of oaths, huge webs of debts that bind millions firmly to their service. They also have tangles of oaths with their fellow lords, based on intricate favours and promises that bind them together just as tightly.
+
+_Source: DH2 Core Rulebook, p. 398_

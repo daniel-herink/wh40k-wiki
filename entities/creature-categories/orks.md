@@ -22,6 +22,9 @@ sources:
   - "ow/ow-enemies-of-the-imperium p49"
   - "ow/ow-final-testament p141"
   - "ow/ow-final-testament p143"
+  - "dh2/dh2-enemies-without p87"
+  - "dh2/dh2-enemies-without p88"
+  - "dh2/dh2-enemies-without p131"
 ---
 
 # Orks
@@ -289,3 +292,33 @@ _Source: OW Final Testament, p. 141_
 At first glance, the Orks might look like an impossible foe for Imperial Guardsmen. After all, the average Ork is tough as nails. Fortunately, the average Ork is also about as tactically aware, insightful, and intelligent as said nails. While some of the higher ranking Orks such as Nobz or Bosses are more intelligent and cunning than the mobs of Boyz, they still lack the training, expertise, and knowledge of Imperial Guard officers. The average Ork is stronger and tougher than a Guardsman, and often equipped with deadlier weaponry. This is not a bad thing! The situation forces Guardsmen, and players, to approach combat more inventively, trying out new tactics and combinations. Not only is this more challenging and interesting than simple, “stand and shoot” combat, but it also keeps combat fresh, even when facing similar mobs of Boyz. Conversely, with a few exceptions, Orks are extremely predictable in combat. Even the more evolved Orks are likely to revert to their savage, animalistic instincts when provoked—a trait that clever Guardsmen can use to their advantage.
 
 _Source: OW Final Testament, p. 143_
+
+## Dark Heresy (2nd ed.)
+
+### The Green Menace
+
+Within the ruined realm abutting the great crater lies a ramshackle collection of low shanties, which belch and steam noxious effluent. These shacks surround a succession of rough orbital landing strips, pits, rough circular dirt tracks, foundries, and scrapyards. Within this battered selection of dwellings resides a portion of one of the many small but highly mobile Ork mercenary clans.
+
+These aliens have had a presence here for as long as any human alive on the world can recall. The details of their arrival are lost to time, but ancient legends among the native Gregornians is that the Orks descended to the world in fire and smoke, bringing misery and death to all.
+
+Ork numbers on Gregorn can vary substantially. At any one time there are always a few hundred, but this changes rapidly as new warbands visit the world, travelling via a variety of vessels, tellyportas, and unreliable bubblefield-shielded Roks or asteroids. Currently, the greenskin population is dominated by the infamous Blood Axe clan, whose militaristic members plague Gregorn and its surrounding stars, raiding and killing across the sub-sector as the mood takes them. Under the leadership of the quixotic and unpredictable warlord Kaptin Gen’ral Kakkbad the ‘Eadbita, this portion of the wider Blood Axe clan has gone from strength to strength, absorbing and assimilating smaller Orkish settlements and tribes under its banner.
+
+Kakkbad has been tremendously successful, having achieved much at a comparatively young age and commanding thousands of Ork boyz. While his rise is a cause for some concern among Imperial authorities, his disparate forces’ raiding activities have not yet reached a frequency and level where a coherent military response is required by the ancient Askellian ordinances governing Naval deployment. Among the planetary governors and merchant fleet officers who are subject to greenskin attack, this indolent official response is a scandalous indictment of the waning capabilities of Battlefleet Askellon.
+
+The Ork warlord visits Gregorn with his entourage on a regular basis, finding the planet’s exotic selection of vicious predators much to his liking. Here, he hunts, fights, and holds court accompanied by a train of lesser warlords, alien mercenaries, and sycophants, drawn by his presence and the promise of a good scrap. In particular, Kakkbad has strong alliances with a large number of piratical Freeboota Krews who see much to admire in the warlord’s ambition and sheer naked avarice.
+
+Like all of his clan, Kakkbad enjoys a conflicted relationship with the Imperium, finding as much within it to admire as to hate; he is drawn to its brutality, violence, and cruelty, repelled by its discipline and obsession with order. Kakkbad and his inner circle crudely ape Imperial military dress and mores, giving each other comically inaccurate military ranks, employing bizarre and meaningless military acronyms and even occasionally saluting each other. Such behaviour is relatively typical within the Blood Axe clan, but Kakkbad, controversially, extends his admiration for “’Umie” militarism beyond the norm by indulgently tolerating the presence of a small band of human mercenaries.
+
+_Source: DH2 Enemies Without, p. 87–88_
+
+### Orks
+
+“The Orks are the pinnacle of creation. For them, the great struggle is won. They have evolved a society which knows no stress or angst. Who are we to judge them? We Eldar who have failed, or the Humans, on the road to ruin in their turn? And why? Because we sought answers to questions an Ork wouldn’t even bother to ask! We see a culture that is strong, and despise it as crude.”
+
+–Uthan the Perverse, Eldar Philosopher
+
+The idea of a non-violent encounter with an Ork is a difficult one to grasp, for a variety of reasons. Ork minds are incredibly simple, tending to direct actions along the path of least resistance until they find an excuse to hit someone. However, despite this narrow focus, Orks are not significantly less intelligent than average humans and can possess a brute cunning that can catch humans by surprise. Their single-minded interest in violence and loud noises simply means that most Orks find an easy path to their goals early on in any decision-making process, and do not need to think much in order to become satisfied. Orks with a longer-term view do exist—Warbosses, Kaptins, and other leaders who are willing to put aside short-team pleasures to find a really good scrap later on. Their goals are rarely more complex than the Boyz serving them, but they have an awareness of scope and magnitude that allows them to sometimes postpone immediately sating their desires. From the perspective of an Inquisitor or his Acolytes, this means that these relatively far-sighted Orks are open to being manipulated or redirected, options which generally cannot be employed against to the rank and file of a greenskin horde.
+
+For GMs, this has certain important implications. The first is that adventures involving Orks can be more complex than a simple combat scenario, provided the Acolytes can find a way to approach the upper ranks of an Ork group. This does not need to mean making contact with the actual leader, as few Warbosses are without a number of ambitious Nobs, ready to challenge their authority when given an excuse. Acolytes can rely on an ambitious Ork’s interest in truly grand mayhem to tempt him into starting an internal conflict, or to turn him in the direction of a more impressive threat than his current target. However, the GM should also remember that an Ork with ambition is also likely to be an unusually intelligent example of his kind, capable of incredibly devious cunning within his area of expertise. Such an Ork may well be able to spot an obvious trick, and is likely to take poorly to the attempt. Potentially worse for the Acolytes is the possibility that the Ork could trick them in turn. In the past, Inquisitors or other Imperial figures have bribed Orks into mercenary work with shipments of weapons, only to see the weapons immediately turned on them once payment has been made.
+
+_Source: DH2 Enemies Without, p. 131_
