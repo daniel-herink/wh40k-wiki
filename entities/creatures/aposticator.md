@@ -3,7 +3,7 @@ title: "Aposticator"
 slug: aposticator
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [creature, heretics-and-cultists, line-bc]
 sources:
@@ -40,12 +40,12 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| Ballistic Mechadendrites | — | 30m | S/2/– | 1d10+5 E | 2 | — | — | Reliable, Storm |
+| Ballistic Mechadendrites | — | 30m | S/2/– | 1d10+5 E | 2 | — | — | [Reliable](../qualities/reliable-quality.md), [Storm](../qualities/storm-quality.md) |
 | Manipulator Mechadendrites | — | — | — | 1d10+12 I | 0 | — | — | — |
-| in-built Powerblades | — | — | — | 1d10+10 E | 6 | — | — | Power Field |
-| [Meltagun](../weapons/meltagun.md) | Basic | 20m | S/–/– | 2d10+13 E | 12 | 6 | 2Full | Melta |
-| [Plasma Gun](../weapons/plasma-gun.md) | Basic | 100m | S/2/– | 1d10+12 E | 10 | 24 | 5 Full | Maximal, Overheats |
-| Warp-Render Cannon | Heavy | 100m | S/–/– | 3d10 E | 0 | 8 | 4 Full | Blast (3), Recharge, Warp Weapon |
+| in-built Powerblades | — | — | — | 1d10+10 E | 6 | — | — | [Power Field](../qualities/power-field-quality.md) |
+| [Meltagun](../weapons/meltagun.md) | Basic | 20m | S/–/– | 2d10+13 E | 12 | 6 | 2Full | [Melta](../qualities/melta-quality.md) |
+| [Plasma Gun](../weapons/plasma-gun.md) | Basic | 100m | S/2/– | 1d10+12 E | 10 | 24 | 5 Full | [Maximal](../qualities/maximal-quality.md), [Overheats](../qualities/overheats-quality.md) |
+| Warp-Render Cannon | Heavy | 100m | S/–/– | 3d10 E | 0 | 8 | 4 Full | [Blast](../qualities/blast-quality.md) (3), [Recharge](../qualities/recharge-quality.md), [Warp Weapon](../qualities/warp-weapon-quality.md) |
 
 ### Special rules
 

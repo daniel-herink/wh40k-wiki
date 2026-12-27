@@ -3,7 +3,7 @@ title: "Trygon"
 slug: trygon
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [creature, tyranids, line-dw]
 sources:
@@ -38,7 +38,7 @@ sources:
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
 | [Scything Talons](../weapons/scything-talons.md) | — | — | — | 1d10+20 R | 3 | — | — | — |
-| Bio-Electric pulse | Basic | 30m | –/–/12 | 2d10+2 E | 4 | — | — | Storm, Living Ammunition |
+| Bio-Electric pulse | Basic | 30m | –/–/12 | 2d10+2 E | 4 | — | — | [Storm](../qualities/storm-quality.md), [Living Ammunition](../qualities/living-ammunition-quality.md) |
 
 ### Special rules
 

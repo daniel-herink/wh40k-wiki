@@ -54,7 +54,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Chaos-forged sword | 2d10+25 choose R or E or I | 6 | Felling, Unwieldy |
+| Chaos-forged sword | 2d10+25 choose R or E or I | 6 | [Felling](../qualities/felling-quality.md), [Unwieldy](../qualities/unwieldy-quality.md) |
 
 #### Special rules
 
@@ -130,7 +130,7 @@ _Source: DW Core Rulebook, p. 363–364_
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| Chaos-forged sword, rune-wrought claws, fanged flail, or other suitably unholy and devastating melee weapon | Melee | — | 12 | 2d10+16 I/R/E, Felling [6], Unwieldy |
+| Chaos-forged sword, rune-wrought claws, fanged flail, or other suitably unholy and devastating melee weapon | Melee | — | 12 | 2d10+16 I/R/E, [Felling](../qualities/felling-quality.md) [6], [Unwieldy](../qualities/unwieldy-quality.md) |
 
 #### Special rules
 
@@ -195,8 +195,8 @@ _Source: OW Enemies of the Imperium, p. 119–120_
 
 | Weapon | Class | Range | RoF | Damage | Pen | Special |
 |---|---|---|---|---|---|---|
-| Hurled Warpfire | Thrown | 33m | S/–/– | 1d10+12 (E) | 3 | Blast (3), Flame |
-| Hellforged Blade | Melee | — | — | 1d10+19 (R) | 5 | Power Field |
+| Hurled Warpfire | Thrown | 33m | S/–/– | 1d10+12 (E) | 3 | [Blast](../qualities/blast-quality.md) (3), [Flame](../qualities/flame-quality.md) |
+| Hellforged Blade | Melee | — | — | 1d10+19 (R) | 5 | [Power Field](../qualities/power-field-quality.md) |
 
 _Source: DH2 Enemies Beyond, p. 129_
 

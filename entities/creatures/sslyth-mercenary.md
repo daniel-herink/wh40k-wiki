@@ -3,7 +3,7 @@ title: "Sslyth Mercenary"
 slug: sslyth-mercenary
 type: creature
 created: 2026-12-24
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [rt]
 tags: [creature, sslyth, line-rt]
 sources:
@@ -41,9 +41,9 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| [Shard Carbine](../weapons/shardcarbine.md) | 60m | S/3/10 | 1d10+2 R | 3 | 80 | 2 Full | Toxic |
-| [Splinter Pistols](../weapons/splinter-pistol.md) | 25m | S/3/– | 1d10+2 R | 3 | 120 | 2 Full | Toxic |
-| xenos blade | — | — | 1d10 R | 2 | — | — | Tearing, Toxic |
+| [Shard Carbine](../weapons/shardcarbine.md) | 60m | S/3/10 | 1d10+2 R | 3 | 80 | 2 Full | [Toxic](../qualities/toxic-quality.md) |
+| [Splinter Pistols](../weapons/splinter-pistol.md) | 25m | S/3/– | 1d10+2 R | 3 | 120 | 2 Full | [Toxic](../qualities/toxic-quality.md) |
+| xenos blade | — | — | 1d10 R | 2 | — | — | [Tearing](../qualities/tearing-quality.md), [Toxic](../qualities/toxic-quality.md) |
 | punch claw | — | — | 1d10 R | 1 | — | — | — |
 | Fangs | — | — | 1d10+3 | 0 | — | — | — |
 

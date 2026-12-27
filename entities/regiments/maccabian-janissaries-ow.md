@@ -3,7 +3,7 @@ title: "Maccabian Janissaries (OW)"
 slug: maccabian-janissaries-ow
 type: ow-regiment
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [ow]
 tags: [regiment, line-ow]
 sources:
@@ -25,7 +25,7 @@ Only War [regiment](regiments.md). The rules are those of the Maccabian Janissar
 
 **Wounds:** Characters from this regiment begin play with +2 starting Wounds.
 
-**Standard Regimental Kit:** 1 Good Craftsmanship M36 lasgun and 4 charge packs, 1 knife, flak armour, 2 frag grenades, 2 krak grenades, uniform, poor weather gear, rucksack, basic toolkit, mess kit and water canteen, blanket and sleep bag, rechargeable lamp-pack, grooming kit, dog tags, Imperial Infantryman’s Uplifting Primer, 2 weeks’ rations, photo-visor, respirator, purity seals.
+**Standard Regimental Kit:** 1 [Good Craftsmanship](../qualities/craftsmanship.md) M36 lasgun and 4 charge packs, 1 knife, flak armour, 2 frag grenades, 2 krak grenades, uniform, poor weather gear, rucksack, basic toolkit, mess kit and water canteen, blanket and sleep bag, rechargeable lamp-pack, grooming kit, dog tags, Imperial Infantryman’s Uplifting Primer, 2 weeks’ rations, photo-visor, respirator, purity seals.
 
 **Favoured Weapons:** Lascannon, plasma gun.
 

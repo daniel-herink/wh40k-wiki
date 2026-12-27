@@ -3,7 +3,7 @@ title: "General Remi Dante"
 slug: general-remi-dante
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [rt]
 tags: [npc, people-of-the-imperium, line-rt]
 sources:
@@ -36,8 +36,8 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| [Bolt Pistol](../weapons/bolt-pistol.md) | 30m | S/2/– | 1d10+5 X | 4 | 8 | Full | Tearing |
-| [Power Sword](../weapons/power-sword.md) | — | — | 1d10+10 E | 5 | — | — | Power Field, Balanced |
+| [Bolt Pistol](../weapons/bolt-pistol.md) | 30m | S/2/– | 1d10+5 X | 4 | 8 | Full | [Tearing](../qualities/tearing-quality.md) |
+| [Power Sword](../weapons/power-sword.md) | — | — | 1d10+10 E | 5 | — | — | [Power Field](../qualities/power-field-quality.md), [Balanced](../qualities/balanced-quality.md) |
 
 _Source: RT Warpstorm 1: The Frozen Reaches, p. 65_
 

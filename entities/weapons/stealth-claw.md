@@ -3,7 +3,7 @@ title: "Stealth Claw"
 slug: stealth-claw
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh2]
 tags: [weapon, line-dh2]
 sources:
@@ -17,7 +17,7 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|
-| DH2 Enemies Beyond | 43 | official | Melee | – | 1d10+4 R | 4 | Felling (2), Razor Sharp, Sanctified | 1.5 kg | Very Rare |
+| DH2 Enemies Beyond | 43 | official | Melee | – | 1d10+4 R | 4 | [Felling](../qualities/felling-quality.md) (2), [Razor Sharp](../qualities/razor-sharp-quality.md), [Sanctified](../qualities/sanctified-quality.md) | 1.5 kg | Very Rare |
 
 ## Description
 

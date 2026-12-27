@@ -3,7 +3,7 @@ title: "Nihl Zee"
 slug: nihl-zee
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [npc, people-of-the-imperium, line-dw]
 sources:
@@ -36,8 +36,8 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| [Exitus Rifle](../weapons/exitus-rifle.md) | 200m | S/–/– | 2d10+4 I | 9 | 10 | 1 Full | Accurate |
-| [Exitus pistol](../weapons/exitus-pistol.md) | 30m | S/3/– | 2d10+4 I | 9 | 5 | 1 Full | Accurate |
+| [Exitus Rifle](../weapons/exitus-rifle.md) | 200m | S/–/– | 2d10+4 I | 9 | 10 | 1 Full | [Accurate](../qualities/accurate-quality.md) |
+| [Exitus pistol](../weapons/exitus-pistol.md) | 30m | S/3/– | 2d10+4 I | 9 | 5 | 1 Full | [Accurate](../qualities/accurate-quality.md) |
 
 ### Special rules
 
@@ -52,7 +52,7 @@ _Source: DW The Emperor Protects, p. 93_
 For more information on this Vindicare Assassin, see page 55.
 
 - Shield Breaker Round: Ignores the Daemonic Trait, any protection from a Psychic Power, and any protection from a Field item. When targeting a Psychic Power and/or Field the power/item ceases to function for 1 Round.
-- Hellfire Round: Inflicts +1d10 damage and may inflict Righteous Fury on a damage die roll of 9 or 10. The attack also has the Tearing Quality.
-- Turbo-penetrator Round: Inflicts +2d10 damage and adds +5 to the Penetration and adds the Felling (2) Quality.
+- Hellfire Round: Inflicts +1d10 damage and may inflict Righteous Fury on a damage die roll of 9 or 10. The attack also has the [Tearing](../qualities/tearing-quality.md) Quality.
+- Turbo-penetrator Round: Inflicts +2d10 damage and adds +5 to the Penetration and adds the [Felling](../qualities/felling-quality.md) (2) Quality.
 
 _Source: DW The Emperor Protects, p. 93_

@@ -39,8 +39,8 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| [Shuriken Pistol](../weapons/shuriken-pistol.md) | 30m | S/3/5 | 1d10+2 R | 4 | 40 | 2 Full | Reliable |
-| [Witchblade](../weapons/witchblade.md) | — | — | 1d10+14 | 6 | — | — | Power Field, Balanced |
+| [Shuriken Pistol](../weapons/shuriken-pistol.md) | 30m | S/3/5 | 1d10+2 R | 4 | 40 | 2 Full | [Reliable](../qualities/reliable-quality.md) |
+| [Witchblade](../weapons/witchblade.md) | — | — | 1d10+14 | 6 | — | — | [Power Field](../qualities/power-field-quality.md), [Balanced](../qualities/balanced-quality.md) |
 
 _Source: RT Warpstorm 3: Fallen Suns, p. 64_
 

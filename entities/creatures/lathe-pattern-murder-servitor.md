@@ -39,8 +39,8 @@ sources:
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
 | Mono-talons | — | — | 1d10+10 R | 2 | — | — | — |
-| Visceratorlimb | — | — | 1d10+14 R | 2 | — | — | Tearing, Unbalanced |
-| Melta-cutter array | 5m | S/–/– | 3d10+8 E | 13 | 10 | 3 Full | Inaccurate, Scatter, Twin-Linked |
+| Visceratorlimb | — | — | 1d10+14 R | 2 | — | — | [Tearing](../qualities/tearing-quality.md), [Unbalanced](../qualities/unbalanced-quality.md) |
+| Melta-cutter array | 5m | S/–/– | 3d10+8 E | 13 | 10 | 3 Full | [Inaccurate](../qualities/inaccurate-quality.md), [Scatter](../qualities/scatter-quality.md), [Twin-Linked](../qualities/twin-linked-quality.md) |
 
 _Source: RT Hostile Acquisitions, p. 88_
 

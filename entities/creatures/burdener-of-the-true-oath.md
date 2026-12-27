@@ -41,8 +41,8 @@ sources:
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| [Eviscerator](../weapons/eviscerator.md) | Melee | 2d10+3 (I) | 9 | Razor Sharp, Tearing, Unwieldy |
-| Fire Bombs | Thrown | 1d10+2 (E) | 0 | Blast (2), Flame |
+| [Eviscerator](../weapons/eviscerator.md) | Melee | 2d10+3 (I) | 9 | [Razor Sharp](../qualities/razor-sharp-quality.md), [Tearing](../qualities/tearing-quality.md), [Unwieldy](../qualities/unwieldy-quality.md) |
+| Fire Bombs | Thrown | 1d10+2 (E) | 0 | [Blast](../qualities/blast-quality.md) (2), [Flame](../qualities/flame-quality.md) |
 
 ### Special rules
 

@@ -34,7 +34,7 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| Blade | — | — | 1d5+3 | — | — | — | Primitive |
+| Blade | — | — | 1d5+3 | — | — | — | [Primitive](../qualities/primitive-quality.md) |
 | [stub revolver](../weapons/stub-revolver.md) | 20m | S/–/– | 1d10+3 | 0 | 6 | 2Full | — |
 | custom [hand cannon](../weapons/hand-cannon.md) | 20m | S/2/– | 1d10+5 | 0 | 4 | 2Full | — |
 

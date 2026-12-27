@@ -36,8 +36,8 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| [Naval Pistol](../weapons/naval-pistol.md) | 20m | S/3/– | 1d10+4 I | — | 6 | Full | Tearing |
-| [Power Sword](../weapons/power-sword.md) | — | — | 1d10+8 E | 5 | — | — | Balanced, Power Field |
+| [Naval Pistol](../weapons/naval-pistol.md) | 20m | S/3/– | 1d10+4 I | — | 6 | Full | [Tearing](../qualities/tearing-quality.md) |
+| [Power Sword](../weapons/power-sword.md) | — | — | 1d10+8 E | 5 | — | — | [Balanced](../qualities/balanced-quality.md), [Power Field](../qualities/power-field-quality.md) |
 
 _Source: RT Hostile Acquisitions, p. 92_
 

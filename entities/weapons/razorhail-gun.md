@@ -3,7 +3,7 @@ title: "Razorhail Gun"
 slug: razorhail-gun
 type: weapon
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -17,7 +17,7 @@ class: ["Basic"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT Hostile Acquisitions | 50 | official | Basic | 35m | S/–/– | 1d10+2 R | 1 | 1 | Full | Scatter, Tearing | 5 kg | Average |
+| RT Hostile Acquisitions | 50 | official | Basic | 35m | S/–/– | 1d10+2 R | 1 | 1 | Full | [Scatter](../qualities/scatter-quality.md), [Tearing](../qualities/tearing-quality.md) | 5 kg | Average |
 
 ## Description
 

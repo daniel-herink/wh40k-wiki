@@ -61,9 +61,9 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| [Slugga](../weapons/slugga.md) | 20m | S/3/– | 1d10+4 I | 0 | 18 | Full | Inaccurate, Unreliable |
-| [Shoota](../weapons/shoota.md) | 60m | S/3/10 | 1d10+4 I | 0 | 30 | Full | Inaccurate, Unreliable |
-| [choppa](../weapons/choppa.md) | — | — | 1d10+5 R | 2 | — | — | Tearing, Unbalanced |
+| [Slugga](../weapons/slugga.md) | 20m | S/3/– | 1d10+4 I | 0 | 18 | Full | [Inaccurate](../qualities/inaccurate-quality.md), [Unreliable](../qualities/unreliable-quality.md) |
+| [Shoota](../weapons/shoota.md) | 60m | S/3/10 | 1d10+4 I | 0 | 30 | Full | [Inaccurate](../qualities/inaccurate-quality.md), [Unreliable](../qualities/unreliable-quality.md) |
+| [choppa](../weapons/choppa.md) | — | — | 1d10+5 R | 2 | — | — | [Tearing](../qualities/tearing-quality.md), [Unbalanced](../qualities/unbalanced-quality.md) |
 
 _Includes Strength Bonus._
 
@@ -113,10 +113,10 @@ _Source: DH1 Creatures Anathema, p. 99_
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| [Slugga](../weapons/slugga.md) | 20m | S/3/– | 1d10+4 I | 0 | 18 | Full | Inaccurate, Unreliable |
-| [Shoota](../weapons/shoota.md) | 60m | S/3/10 | 1d10+4 I | 0 | 30 | Full | Inaccurate, Unreliable |
-| [Big Shoota](../weapons/big-shoota.md) | 80m | S/3/10 | 1d10+6 I | 1 | 40 | Full | Inaccurate, Unreliable |
-| [Choppa](../weapons/choppa.md) | — | — | 1d10+7 R | 2 | — | — | Unbalanced |
+| [Slugga](../weapons/slugga.md) | 20m | S/3/– | 1d10+4 I | 0 | 18 | Full | [Inaccurate](../qualities/inaccurate-quality.md), [Unreliable](../qualities/unreliable-quality.md) |
+| [Shoota](../weapons/shoota.md) | 60m | S/3/10 | 1d10+4 I | 0 | 30 | Full | [Inaccurate](../qualities/inaccurate-quality.md), [Unreliable](../qualities/unreliable-quality.md) |
+| [Big Shoota](../weapons/big-shoota.md) | 80m | S/3/10 | 1d10+6 I | 1 | 40 | Full | [Inaccurate](../qualities/inaccurate-quality.md), [Unreliable](../qualities/unreliable-quality.md) |
+| [Choppa](../weapons/choppa.md) | — | — | 1d10+7 R | 2 | — | — | [Unbalanced](../qualities/unbalanced-quality.md) |
 
 _Source: RT The Koronus Bestiary, p. 80_
 
@@ -178,9 +178,9 @@ _Source: RT The Koronus Bestiary, p. 80–81_
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| [Slugga](../weapons/slugga.md) | 20m | S/3/– | 1d10+9 I | 2 | 18 | Full | Inaccurate, Unreliable |
-| [Shoota](../weapons/shoota.md) | 60m | S/3/10 | 1d10+8 I | 2 | — | Full | Inaccurate, Unreliable |
-| [choppa](../weapons/choppa.md) | — | — | 1d10+7 R | 2 | — | — | Tearing, Unbalanced |
+| [Slugga](../weapons/slugga.md) | 20m | S/3/– | 1d10+9 I | 2 | 18 | Full | [Inaccurate](../qualities/inaccurate-quality.md), [Unreliable](../qualities/unreliable-quality.md) |
+| [Shoota](../weapons/shoota.md) | 60m | S/3/10 | 1d10+8 I | 2 | — | Full | [Inaccurate](../qualities/inaccurate-quality.md), [Unreliable](../qualities/unreliable-quality.md) |
+| [choppa](../weapons/choppa.md) | — | — | 1d10+7 R | 2 | — | — | [Tearing](../qualities/tearing-quality.md), [Unbalanced](../qualities/unbalanced-quality.md) |
 
 #### Special rules
 
@@ -228,8 +228,8 @@ _Source: DW Mark of the Xenos, p. 63_
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Slugga](../weapons/slugga.md) | Pistol | 20m | S/3/– | 1d10+4 I | 0 | 18 | Full | Inaccurate, Unreliable |
-| [choppa](../weapons/choppa.md) | Melee | — | — | 1d10+6 R | 2 | — | — | Tearing, Unbalanced |
+| [Slugga](../weapons/slugga.md) | Pistol | 20m | S/3/– | 1d10+4 I | 0 | 18 | Full | [Inaccurate](../qualities/inaccurate-quality.md), [Unreliable](../qualities/unreliable-quality.md) |
+| [choppa](../weapons/choppa.md) | Melee | — | — | 1d10+6 R | 2 | — | — | [Tearing](../qualities/tearing-quality.md), [Unbalanced](../qualities/unbalanced-quality.md) |
 
 **Shoota Boy**
 
@@ -237,14 +237,14 @@ _Source: DW Mark of the Xenos, p. 63_
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Shoota](../weapons/shoota.md) | Basic | 60m | –/3/10 | 1d10+4 I | 0 | 30 | Full | Inaccurate, Unreliable |
-| [big shoota](../weapons/big-shoota.md) | Heavy | 120m | –/–/10 | 2d10+5 I | 2 | 120 | Full | Inaccurate, Unreliable |
+| [Shoota](../weapons/shoota.md) | Basic | 60m | –/3/10 | 1d10+4 I | 0 | 30 | Full | [Inaccurate](../qualities/inaccurate-quality.md), [Unreliable](../qualities/unreliable-quality.md) |
+| [big shoota](../weapons/big-shoota.md) | Heavy | 120m | –/–/10 | 2d10+5 I | 2 | 120 | Full | [Inaccurate](../qualities/inaccurate-quality.md), [Unreliable](../qualities/unreliable-quality.md) |
 
 **Loota Boy**
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Deffgun](../weapons/deffgun.md) | Heavy | 200m | –/–/10 | 2d10+3 X | 6 | 80 | Full | Tearing, Inaccurate |
+| [Deffgun](../weapons/deffgun.md) | Heavy | 200m | –/–/10 | 2d10+3 X | 6 | 80 | Full | [Tearing](../qualities/tearing-quality.md), [Inaccurate](../qualities/inaccurate-quality.md) |
 
 **Burna Boy**
 
@@ -252,8 +252,8 @@ _Source: DW Mark of the Xenos, p. 63_
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Burna](../weapons/burna.md) | Basic | 20m | S/–/– | 1d10+4 E | 2 | 6 | Full | Flame, Spray, Unreliable |
-| [burna](../weapons/burna.md) | Melee | — | — | 1d10+5 E | 5 | — | — | Power Field, Unwieldy |
+| [Burna](../weapons/burna.md) | Basic | 20m | S/–/– | 1d10+4 E | 2 | 6 | Full | [Flame](../qualities/flame-quality.md), [Spray](../qualities/spray-quality.md), [Unreliable](../qualities/unreliable-quality.md) |
+| [burna](../weapons/burna.md) | Melee | — | — | 1d10+5 E | 5 | — | — | [Power Field](../qualities/power-field-quality.md), [Unwieldy](../qualities/unwieldy-quality.md) |
 
 _Source: OW Core Rulebook, p. 365_
 
@@ -316,7 +316,7 @@ _Source: OW Core Rulebook, p. 364–365_
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Shoota](../weapons/shoota.md) | Basic | 60m | S/3/– | 1d10+4 (I) | 0 | 30 | 1 Full | Inaccurate, Unreliable |
+| [Shoota](../weapons/shoota.md) | Basic | 60m | S/3/– | 1d10+4 (I) | 0 | 30 | 1 Full | [Inaccurate](../qualities/inaccurate-quality.md), [Unreliable](../qualities/unreliable-quality.md) |
 
 _Source: DH2 Enemies Without, p. 88_
 

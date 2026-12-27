@@ -3,7 +3,7 @@ title: "Mole Mortar"
 slug: mole-mortar
 type: weapon
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dh1, rt, ow]
 tags: [weapon, line-dh1, line-rt, line-ow]
 sources:
@@ -19,9 +19,9 @@ class: ["Heavy"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 The Lost Dataslate (The Lathe Worlds Companion) | 9 | official | Heavy | 50- 200m | S/–/– | † | † | 1 | Full | †, Indirect | 60 kg | 8000 | Very Rare |
-| RT Into the Storm | 114 | official | Heavy | 50- 200m | S/-/- | 2d10+2 X | 2 | 1 | Full | Inaccurate, Shocking, Blast (4) | 50 kg | — | Extremely Rare |
-| OW Core Rulebook | 185 | official | Heavy | 50– 200m | S/–/– | 2d10+2 X | 2 | 1 | Full | Inaccurate, Indirect (2), Shocking, Blast (4) | 50 kg | — | Extremely Rare |
+| DH1 The Lost Dataslate (The Lathe Worlds Companion) | 9 | official | Heavy | 50- 200m | S/–/– | † | † | 1 | Full | †, [Indirect](../qualities/indirect-quality.md) | 60 kg | 8000 | Very Rare |
+| RT Into the Storm | 114 | official | Heavy | 50- 200m | S/-/- | 2d10+2 X | 2 | 1 | Full | [Inaccurate](../qualities/inaccurate-quality.md), [Shocking](../qualities/shocking-quality.md), [Blast](../qualities/blast-quality.md) (4) | 50 kg | — | Extremely Rare |
+| OW Core Rulebook | 185 | official | Heavy | 50– 200m | S/–/– | 2d10+2 X | 2 | 1 | Full | [Inaccurate](../qualities/inaccurate-quality.md), [Indirect](../qualities/indirect-quality.md) (2), [Shocking](../qualities/shocking-quality.md), [Blast](../qualities/blast-quality.md) (4) | 50 kg | — | Extremely Rare |
 
 ## Description
 

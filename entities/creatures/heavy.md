@@ -46,8 +46,8 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| [Brass knuckles](../weapons/brass-knuckles.md) | 1d5+3 I | — | Primitive, Unbalanced |
-| [chainsword](../weapons/chainsword.md) | 1d10+6 R | 2 | Balanced, Tearing |
+| [Brass knuckles](../weapons/brass-knuckles.md) | 1d5+3 I | — | [Primitive](../qualities/primitive-quality.md), [Unbalanced](../qualities/unbalanced-quality.md) |
+| [chainsword](../weapons/chainsword.md) | 1d10+6 R | 2 | [Balanced](../qualities/balanced-quality.md), [Tearing](../qualities/tearing-quality.md) |
 
 _Source: DH1 Core Rulebook, p. 342_
 
@@ -86,7 +86,7 @@ _Source: DH1 Core Rulebook, p. 342_
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| [Chainaxe](../weapons/chain-axe.md) | Melee | 1d10+8 (R) | 2 | Tearing |
+| [Chainaxe](../weapons/chain-axe.md) | Melee | 1d10+8 (R) | 2 | [Tearing](../qualities/tearing-quality.md) |
 
 #### Special rules
 

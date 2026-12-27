@@ -3,7 +3,7 @@ title: "Warsmith Zhorisch"
 slug: warsmith-zhorisch
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [npc, chaos-space-marines, line-dw]
 sources:
@@ -40,8 +40,8 @@ sources:
 
 | Weapon | Class | RoF | Damage | Pen | Special |
 |---|---|---|---|---|---|
-| The Atomizer, Thunder Hammer | — | — | 2d10+17 E | 8 | Power Field, Concussive, Unwieldy |
-| EMP Grenades | Thrown | S/–/– | — | 0 | Haywire (4) |
+| The Atomizer, Thunder Hammer | — | — | 2d10+17 E | 8 | [Power Field](../qualities/power-field-quality.md), [Concussive](../qualities/concussive-quality.md), [Unwieldy](../qualities/unwieldy-quality.md) |
+| EMP Grenades | Thrown | S/–/– | — | 0 | [Haywire](../qualities/haywire-quality.md) (4) |
 
 _The Atomizer: See The Atomizer sidebar on page 138. Iron Cage: The Iron Warriors are renowned for building fortifications that can withstand even the most intense siege. Zhorisch has had years to prepare The Obsidian Forge against attack. As a result, the GM may add The Warsmith’s Intelligence Modifier to the cover value of up to 8 pieces of terrain during any battle involving Zhorisch. This bonus stacks with those granted by the Siege Master ability, but the bonus points are added in after those granted by Siege Master. A single piece of cover may benefit from Iron Cage only once and the effects are permanent. Siege Master: When making attacks, the Warsmith can reduce the Armour Points of any cover used by an opponent by half, and any cover used by the Zhorisch is doubled so long as he remains stationary._
 

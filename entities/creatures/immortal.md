@@ -3,7 +3,7 @@ title: "Immortal"
 slug: immortal
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw, bc]
 tags: [creature, necrons, line-dw, line-bc]
 sources:
@@ -52,9 +52,9 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Gauss Blaster](../weapons/gauss-blaster.md) | Basic | 100m | S/4/– | 2d10+5 E | 5 | — | — | Gauss |
-| [Tesla Carbine](../weapons/tesla-carbine.md) | Basic | 75m | S/–/– | 2d10+3 E | 3 | — | — | Shocking, Tesla |
-| Combat Attachment | Melee | — | — | 1d10+10 R | 2 | — | — | Unwieldy |
+| [Gauss Blaster](../weapons/gauss-blaster.md) | Basic | 100m | S/4/– | 2d10+5 E | 5 | — | — | [Gauss](../qualities/gauss-quality.md) |
+| [Tesla Carbine](../weapons/tesla-carbine.md) | Basic | 75m | S/–/– | 2d10+3 E | 3 | — | — | [Shocking](../qualities/shocking-quality.md), [Tesla](../qualities/tesla-quality.md) |
+| Combat Attachment | Melee | — | — | 1d10+10 R | 2 | — | — | [Unwieldy](../qualities/unwieldy-quality.md) |
 
 #### Special rules
 
@@ -94,8 +94,8 @@ _Source: DW The Outer Reach, p. 130_
 
 | Weapon | Range | RoF | Damage | Pen | Special |
 |---|---|---|---|---|---|
-| [Guass Blaster](../weapons/gauss-blaster.md) | 100m | S/4/– | 2d10 E | 5 | Gauss |
-| Weapon Blade | — | — | 1d10+10 R | 2 | Unwieldy |
+| [Guass Blaster](../weapons/gauss-blaster.md) | 100m | S/4/– | 2d10 E | 5 | [Gauss](../qualities/gauss-quality.md) |
+| Weapon Blade | — | — | 1d10+10 R | 2 | [Unwieldy](../qualities/unwieldy-quality.md) |
 
 _Source: BC Core Rulebook, p. 370_
 
@@ -135,8 +135,8 @@ _Source: BC Core Rulebook, p. 370_
 
 | Weapon | Range | RoF | Damage | Pen | Special |
 |---|---|---|---|---|---|
-| [Guass Blaster](../weapons/gauss-blaster.md) | 100m | S/4/– | 2d10 E | 5 | Gauss |
-| Weapon Blade | — | — | 1d10+10 R | 2 | Unwieldy |
+| [Guass Blaster](../weapons/gauss-blaster.md) | 100m | S/4/– | 2d10 E | 5 | [Gauss](../qualities/gauss-quality.md) |
+| Weapon Blade | — | — | 1d10+10 R | 2 | [Unwieldy](../qualities/unwieldy-quality.md) |
 
 _Source: BC Hand of Corruption, p. 137_
 

@@ -3,7 +3,7 @@ title: "Alexei Drahj"
 slug: alexei-drahj
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [npc, outlaws-and-renegades, line-dw]
 sources:
@@ -36,9 +36,9 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| Custom Ryza-Pattern [Plasma Pistol](../weapons/plasma-pistol.md) | — | 30m | S/2/– | 1d10+7 E | 7 | 10 | 3 Full | Overheats, Reliable |
-| Xenocrafted Power Sword | — | — | — | 1d10+16 R | 6 | — | — | Balanced, Power Field |
-| Xeno-Filament Grenades | Thrown | — | S/–/– | 4d10+4 R | 6 | — | — | SBx3m, Blast (1), Tearing |
+| Custom Ryza-Pattern [Plasma Pistol](../weapons/plasma-pistol.md) | — | 30m | S/2/– | 1d10+7 E | 7 | 10 | 3 Full | [Overheats](../qualities/overheats-quality.md), [Reliable](../qualities/reliable-quality.md) |
+| Xenocrafted Power Sword | — | — | — | 1d10+16 R | 6 | — | — | [Balanced](../qualities/balanced-quality.md), [Power Field](../qualities/power-field-quality.md) |
+| Xeno-Filament Grenades | Thrown | — | S/–/– | 4d10+4 R | 6 | — | — | SBx3m, [Blast](../qualities/blast-quality.md) (1), [Tearing](../qualities/tearing-quality.md) |
 
 ### Special rules
 

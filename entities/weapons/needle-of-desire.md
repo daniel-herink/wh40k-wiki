@@ -3,7 +3,7 @@ title: "Needle of Desire"
 slug: needle-of-desire
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [bc]
 tags: [weapon, line-bc]
 sources:
@@ -17,7 +17,7 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|
-| BC Tome of Excess | 39 | official | Melee | – | 2d10 R | 0 | Crippling (6), Toxic (3), Unwieldy | 4 kg | Near Unique |
+| BC Tome of Excess | 39 | official | Melee | – | 2d10 R | 0 | [Crippling](../qualities/crippling-quality.md) (6), [Toxic](../qualities/toxic-quality.md) (3), [Unwieldy](../qualities/unwieldy-quality.md) | 4 kg | Near Unique |
 
 ## Description
 

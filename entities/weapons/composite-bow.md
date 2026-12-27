@@ -3,7 +3,7 @@ title: "Composite Bow"
 slug: composite-bow
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -17,7 +17,7 @@ class: ["Basic"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 The Inquisitor's Handbook | 96 | official | Basic | 40m | S/–/– | 1d10+2 R | 1 | 1 | Half | Accurate, Primitive | 3 kg | 50 | Uncommon |
+| DH1 The Inquisitor's Handbook | 96 | official | Basic | 40m | S/–/– | 1d10+2 R | 1 | 1 | Half | [Accurate](../qualities/accurate-quality.md), [Primitive](../qualities/primitive-quality.md) | 3 kg | 50 | Uncommon |
 
 ## Description
 

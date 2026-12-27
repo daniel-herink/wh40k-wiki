@@ -3,7 +3,7 @@ title: "Daemonic Ammunition"
 slug: daemonic-ammunition
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dh1]
 tags: [creature, daemons-unaligned, line-dh1]
 sources:
@@ -37,7 +37,7 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Claws | 1d10+10 R | — | Tearing, Warp Weapon |
+| Claws | 1d10+10 R | — | [Tearing](../qualities/tearing-quality.md), [Warp Weapon](../qualities/warp-weapon-quality.md) |
 
 _Includes Strength Bonus._
 

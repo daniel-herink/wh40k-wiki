@@ -3,7 +3,7 @@ title: "Marshal Solaria Thrace"
 slug: marshal-solaria-thrace
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [rt]
 tags: [npc, people-of-the-imperium, line-rt]
 sources:
@@ -34,8 +34,8 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| [Hand Cannon](../weapons/hand-cannon.md) with Amputator Shells | 35m | S/–/– | 1d10+8 I | 2 | 8 | Full | Tearing |
-| [Shock Maul](../weapons/shock-maul.md) | — | — | 1d10+3 I | 0 | — | — | Shocking |
+| [Hand Cannon](../weapons/hand-cannon.md) with Amputator Shells | 35m | S/–/– | 1d10+8 I | 2 | 8 | Full | [Tearing](../qualities/tearing-quality.md) |
+| [Shock Maul](../weapons/shock-maul.md) | — | — | 1d10+3 I | 0 | — | — | [Shocking](../qualities/shocking-quality.md) |
 
 _Source: RT Warpstorm 1: The Frozen Reaches, p. 66_
 

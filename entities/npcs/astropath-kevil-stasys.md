@@ -3,7 +3,7 @@ title: "Astropath Kevil Stasys"
 slug: astropath-kevil-stasys
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [rt]
 tags: [npc, people-of-the-imperium, line-rt]
 sources:
@@ -35,7 +35,7 @@ sources:
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
 | Best Craftsmanship Digi-melta | 3m | S/––/–– | 2d10+4 E | 12 | 1 | Full | — |
-| Good Craftsmanship Shock-Staff | — | — | 1d5+6 I | 0 | — | — | Shocking |
+| Good Craftsmanship Shock-Staff | — | — | 1d5+6 I | 0 | — | — | [Shocking](../qualities/shocking-quality.md) |
 
 ### Special rules
 

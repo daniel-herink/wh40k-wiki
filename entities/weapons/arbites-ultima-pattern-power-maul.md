@@ -3,7 +3,7 @@ title: "Arbites Ultima-pattern Power Maul"
 slug: arbites-ultima-pattern-power-maul
 type: weapon
 created: 2026-12-22
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -18,8 +18,8 @@ class: ["Melee"]
 
 | Source | Page | Authority | Mode | Class | Range | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|
-| DH1 Ascension | 142 | official | Low | Melee | — | 1d10 I | 0 | Shocking | 3 kg | Rare |
-| DH1 Ascension | 142 | official | High | Melee | — | 1d10+5 I | 5 | Power Field | 3 kg | Rare |
+| DH1 Ascension | 142 | official | Low | Melee | — | 1d10 I | 0 | [Shocking](../qualities/shocking-quality.md) | 3 kg | Rare |
+| DH1 Ascension | 142 | official | High | Melee | — | 1d10+5 I | 5 | [Power Field](../qualities/power-field-quality.md) | 3 kg | Rare |
 
 ## Description
 

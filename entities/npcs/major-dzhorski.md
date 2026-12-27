@@ -3,7 +3,7 @@ title: "Major Dzhorski"
 slug: major-dzhorski
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [npc, people-of-the-imperium, line-dw]
 sources:
@@ -38,8 +38,8 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Chainsword](../weapons/chainsword.md) | Melee | — | — | 1d10+5 R | 2 | — | — | Balanced, Tearing |
-| [Bolt Pistol](../weapons/bolt-pistol.md) | Pistol | 30m | S/2/– | 1d10+5 X | 4 | 8 | Full | Tearing |
+| [Chainsword](../weapons/chainsword.md) | Melee | — | — | 1d10+5 R | 2 | — | — | [Balanced](../qualities/balanced-quality.md), [Tearing](../qualities/tearing-quality.md) |
+| [Bolt Pistol](../weapons/bolt-pistol.md) | Pistol | 30m | S/2/– | 1d10+5 X | 4 | 8 | Full | [Tearing](../qualities/tearing-quality.md) |
 
 _Source: DW The Emperor's Chosen, p. 140_
 

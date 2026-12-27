@@ -3,7 +3,7 @@ title: "Aeldari Harlequin (RT)"
 slug: aeldari-harlequin-rt
 type: career
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt]
 tags: [career, career-path, line-rt, fan-made]
 authority: fan
@@ -41,7 +41,7 @@ _Source: RT The Fringe is Yours, p. 10_
 
 **Starting Traits:** Keen Senses, Matchless Grace, Unencumbered Performance, Non-Imperial, Speak Not Unto The Alien
 
-**Starting Gear:** Holo-suit, Flip Belt, Best Craftsmanship Shuriken Pistol or common quality Fusion Pistol, Best Craftsmanship Mono-Sword or Common Quality Harlequin’s Kiss, 2 Aeldari Plasma Grenades, 2 Haywire Grenades, 2 Tanglefoot Grenades
+**Starting Gear:** Holo-suit, Flip Belt, [Best Craftsmanship](../qualities/craftsmanship.md) Shuriken Pistol or common quality Fusion Pistol, Best Craftsmanship Mono-Sword or Common Quality Harlequin’s Kiss, 2 Aeldari Plasma Grenades, 2 Haywire Grenades, 2 Tanglefoot Grenades
 
 _Source: RT The Fringe is Yours, p. 10_
 

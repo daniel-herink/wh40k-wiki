@@ -39,7 +39,7 @@ sources:
 
 | Weapon | Mounting | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Heavy flamer](../weapons/heavy-flamer.md) † | Pintle | 30m | S/–/– | 1d10+5 E | 4 | 20 | 2 Full | Flame, Spray |
+| [Heavy flamer](../weapons/heavy-flamer.md) † | Pintle | 30m | S/–/– | 1d10+5 E | 4 | 20 | 2 Full | [Flame](../qualities/flame-quality.md), [Spray](../qualities/spray-quality.md) |
 | Tauros grenade launcher † | Pintle | 90m | S/2/– | — | — | 20 | 2 Full | Damage/Damage Type/Penetration depends on the type of grenade |
 
 † Pintle-mounted weapon (choose one of the following).

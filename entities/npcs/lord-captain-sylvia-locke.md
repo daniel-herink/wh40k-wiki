@@ -47,8 +47,8 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| Best Craftsmanship Naval Pistol with Photo Sight | 20m | S/3/–– | 1d10+4 I | 0 | 6 | Full | Tearing, Never Jams |
-| Best Craftsmanship Officer’s Cutlass | — | — | 1d10+7 R | 0 | — | — | Shocking, +10 WS to Attack |
+| Best Craftsmanship Naval Pistol with Photo Sight | 20m | S/3/–– | 1d10+4 I | 0 | 6 | Full | [Tearing](../qualities/tearing-quality.md), Never Jams |
+| Best Craftsmanship Officer’s Cutlass | — | — | 1d10+7 R | 0 | — | — | [Shocking](../qualities/shocking-quality.md), +10 WS to Attack |
 
 #### Special rules
 
@@ -86,8 +86,8 @@ _Source: RT Warpstorm 1: The Frozen Reaches, p. 65_
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| Best Craftsmanship Naval Pistol with Photo Sight | 20m | S/3/– | 1d10+4 I | 0 | 6 | Full | Tearing, Never Jams |
-| Best Craftsmanship Officer’s Cutlass | — | — | 1d10+4 R | 0 | — | — | Shocking, +10 WS to Attack |
+| Best Craftsmanship Naval Pistol with Photo Sight | 20m | S/3/– | 1d10+4 I | 0 | 6 | Full | [Tearing](../qualities/tearing-quality.md), Never Jams |
+| Best Craftsmanship Officer’s Cutlass | — | — | 1d10+4 R | 0 | — | — | [Shocking](../qualities/shocking-quality.md), +10 WS to Attack |
 
 #### Special rules
 

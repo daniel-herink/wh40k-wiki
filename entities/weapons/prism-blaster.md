@@ -3,7 +3,7 @@ title: "Prism Blaster"
 slug: prism-blaster
 type: weapon
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt]
 tags: [weapon, line-rt, fan-made]
 authority: fan
@@ -20,7 +20,7 @@ class: ["Basic"]
 
 | Source | Page | Authority | Mode | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT Fear and Loathing 1.5.2 | 86 | fan | – | Basic | 30m | S/-/- | 3d10+8E | 12 | 60 | Full | Reliable, Ghostlight | Unique |
+| RT Fear and Loathing 1.5.2 | 86 | fan | – | Basic | 30m | S/-/- | 3d10+8E | 12 | 60 | Full | [Reliable](../qualities/reliable-quality.md), [Ghostlight](../qualities/ghostlight-quality.md) | Unique |
 
 ## Description
 

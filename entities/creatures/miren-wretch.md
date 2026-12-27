@@ -3,7 +3,7 @@ title: "Miren Wretch"
 slug: miren-wretch
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [creature, heretics-and-cultists, line-bc]
 sources:
@@ -38,7 +38,7 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Claws and Teeth | 1d10+3 R | 0 | Primitive [7], Toxic [1] |
+| Claws and Teeth | 1d10+3 R | 0 | [Primitive](../qualities/primitive-quality.md) [7], [Toxic](../qualities/toxic-quality.md) [1] |
 
 _Source: BC Tome of Decay, p. 114_
 

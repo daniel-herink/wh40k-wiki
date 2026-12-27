@@ -36,7 +36,7 @@ sources:
 
 | Weapon | Mounting | Facing | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|---|
-| [Twin-linked bolter](../weapons/bolter.md) | Driver-operated | Front | 100m | S/2/4 | 2d10+5 X | 5 | 40 | Full | Tearing, Twin-linked |
+| [Twin-linked bolter](../weapons/bolter.md) | Driver-operated | Front | 100m | S/2/4 | 2d10+5 X | 5 | 40 | Full | [Tearing](../qualities/tearing-quality.md), [Twin-linked](../qualities/twin-linked-quality.md) |
 
 ### Special rules
 

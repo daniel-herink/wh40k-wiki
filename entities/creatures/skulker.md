@@ -87,7 +87,7 @@ _Source: DH1 Core Rulebook, p. 345_
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
 | [Autopistol](../weapons/autopistol.md) | Pistol | 30m | S/–/6 | 1d10+2 (I) | 0 | 18 | 1 Full | — |
-| [Chainblade](../weapons/chainblade.md) | Melee | — | — | 1d10+3 (R) | 1 | — | — | Tearing |
+| [Chainblade](../weapons/chainblade.md) | Melee | — | — | 1d10+3 (R) | 1 | — | — | [Tearing](../qualities/tearing-quality.md) |
 
 #### Special rules
 

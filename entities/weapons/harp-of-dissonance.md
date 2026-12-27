@@ -3,7 +3,7 @@ title: "Harp of Dissonance"
 slug: harp-of-dissonance
 type: weapon
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [rt, dw]
 tags: [weapon, line-rt, line-dw]
 sources:
@@ -18,8 +18,8 @@ class: ["Basic"]
 
 | Source | Page | Authority | Mode | Class | Range | RoF | Dam | Pen | Special |
 |---|---|---|---|---|---|---|---|---|---|
-| DW The Outer Reach | 125 | official | — | Basic | 700m | S/–/– | 2d10+3I | 0 | Concussive, Special |
-| RT Fear and Loathing 1.5.2 | 97 | fan | – | Basic | – | S/-/- | 2d10+3I | 0 | Concussive |
+| DW The Outer Reach | 125 | official | — | Basic | 700m | S/–/– | 2d10+3I | 0 | [Concussive](../qualities/concussive-quality.md), Special |
+| RT Fear and Loathing 1.5.2 | 97 | fan | – | Basic | – | S/-/- | 2d10+3I | 0 | [Concussive](../qualities/concussive-quality.md) |
 
 ## Description
 

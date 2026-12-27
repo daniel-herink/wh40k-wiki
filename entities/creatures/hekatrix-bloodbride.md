@@ -3,7 +3,7 @@ title: "Hekatrix Bloodbride"
 slug: hekatrix-bloodbride
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [rt, ow]
 tags: [creature, dark-eldar, line-rt, line-ow]
 sources:
@@ -52,9 +52,9 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Splinter pistol](../weapons/splinter-pistol.md) | Pistol | 30m | S/3/– | 1d10+2 R | 3 | 120 | 2 Full | Toxic |
+| [Splinter pistol](../weapons/splinter-pistol.md) | Pistol | 30m | S/3/– | 1d10+2 R | 3 | 120 | 2 Full | [Toxic](../qualities/toxic-quality.md) |
 | or | Melee | — | — | 1d5+5 R | 2 | — | — | — |
-| [wych knife](../weapons/wych-knife.md) | Melee | — | — | 1d10+5 R | 3 | — | — | Razor-Sharp |
+| [wych knife](../weapons/wych-knife.md) | Melee | — | — | 1d10+5 R | 3 | — | — | [Razor-Sharp](../qualities/razor-sharp-quality.md) |
 | unarmed attacks | Melee | — | — | 1d10+5 R | 0 | — | — | — |
 
 _Source: RT The Soul Reaver, p. 125_
@@ -65,7 +65,7 @@ Anyalra’s favoured handmaidens, the Bloodbrides are gladiators at the height o
 
 #### Delicate Lethality (Talent)
 
-The warriors of the Withered Blade are well-versed in the art of slaying with the tiniest wounds, leaving their prey bleeding and crippled upon the ground with only the smallest and most precise cuts. When a character with this Talent makes a Called Shot attack with a melee weapon or unarmed attack, the weapon counts as having the Crippling (5) Quality. In addition, this character’s unarmed attacks deal Rending Damage instead of Impact Damage.
+The warriors of the Withered Blade are well-versed in the art of slaying with the tiniest wounds, leaving their prey bleeding and crippled upon the ground with only the smallest and most precise cuts. When a character with this Talent makes a Called Shot attack with a melee weapon or unarmed attack, the weapon counts as having the [Crippling](../qualities/crippling-quality.md) (5) Quality. In addition, this character’s unarmed attacks deal Rending Damage instead of Impact Damage.
 
 _Source: RT The Soul Reaver, p. 125_
 
@@ -99,14 +99,14 @@ _Source: RT The Soul Reaver, p. 125_
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| Paired wych knives | Melee | — | — | 1d5+6 R | 0 | — | — | Balanced |
-| [wych knife](../weapons/wych-knife.md) | Melee | — | — | 1d15+6 E | 0 | — | — | balanced |
-| [splinter pistol](../weapons/splinter-pistol.md) | Pistol | 30m | S/3/5 | 1d10+2 R | 3 | 50 | 2 Full | Toxic [1] |
-| [shardnet](../weapons/shardnet.md) | Melee | — | — | 1d5+4 R | 0 | — | — | Snare [2] |
-| [impaler](../weapons/impaler.md) | Melee | — | — | 1d10+4 R | 0 | — | — | Toxic [2] |
-| [razorflails](../weapons/razorflail.md) | Melee | — | — | 1d10+6 R | 2 | — | — | Flexible |
+| Paired wych knives | Melee | — | — | 1d5+6 R | 0 | — | — | [Balanced](../qualities/balanced-quality.md) |
+| [wych knife](../weapons/wych-knife.md) | Melee | — | — | 1d15+6 E | 0 | — | — | [balanced](../qualities/balanced-quality.md) |
+| [splinter pistol](../weapons/splinter-pistol.md) | Pistol | 30m | S/3/5 | 1d10+2 R | 3 | 50 | 2 Full | [Toxic](../qualities/toxic-quality.md) [1] |
+| [shardnet](../weapons/shardnet.md) | Melee | — | — | 1d5+4 R | 0 | — | — | [Snare](../qualities/snare-quality.md) [2] |
+| [impaler](../weapons/impaler.md) | Melee | — | — | 1d10+4 R | 0 | — | — | [Toxic](../qualities/toxic-quality.md) [2] |
+| [razorflails](../weapons/razorflail.md) | Melee | — | — | 1d10+6 R | 2 | — | — | [Flexible](../qualities/flexible-quality.md) |
 | [hydra gauntlets](../weapons/hydra-gauntlets.md) | — | — | — | 1d10+4 R | 0 | — | — | Threshing |
-| Eldar [plasma grenades](../gear/grenades-and-missiles.md#eldar-plasma-grenade) | Thrown | 12m | S/–/– | 1d10+6 E | 4 | 1 | — | Blast [4], Shocking |
+| Eldar [plasma grenades](../gear/grenades-and-missiles.md#eldar-plasma-grenade) | Thrown | 12m | S/–/– | 1d10+6 E | 4 | 1 | — | [Blast](../qualities/blast-quality.md) [4], [Shocking](../qualities/shocking-quality.md) |
 
 #### Special rules
 

@@ -36,7 +36,7 @@ _Fan-made material._
 
 | Weapon | Mounting | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Shuriken Cannon](../weapons/shuriken-cannon.md) | Hull, Pilot-operated | 110m | –/–/6 | 2d10+6 R | 6 | 200 | 3 Full | Reliable |
+| [Shuriken Cannon](../weapons/shuriken-cannon.md) | Hull, Pilot-operated | 110m | –/–/6 | 2d10+6 R | 6 | 200 | 3 Full | [Reliable](../qualities/reliable-quality.md) |
 
 ### Special rules
 

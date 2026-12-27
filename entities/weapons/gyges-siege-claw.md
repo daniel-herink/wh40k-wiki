@@ -3,7 +3,7 @@ title: "Gyges Siege Claw"
 slug: gyges-siege-claw
 type: weapon
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt]
 tags: [weapon, line-rt, fan-made]
 authority: fan
@@ -20,7 +20,7 @@ class: ["Moirax"]
 
 | Source | Page | Authority | Mode | Class | Range | RoF | Dam | Pen | Special | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|
-| RT The Fringe is Yours | 96 | fan | – | Moirax | Melee | – | 4d10+5E | 12 | Unwieldy, Power Field, Razor Sharp, Wrecker | Extremely Rare |
+| RT The Fringe is Yours | 96 | fan | – | Moirax | Melee | – | 4d10+5E | 12 | [Unwieldy](../qualities/unwieldy-quality.md), [Power Field](../qualities/power-field-quality.md), [Razor Sharp](../qualities/razor-sharp-quality.md), [Wrecker](../qualities/wrecker-quality.md) | Extremely Rare |
 
 ## Description
 

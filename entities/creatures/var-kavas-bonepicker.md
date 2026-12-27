@@ -36,8 +36,8 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| Hand-Laslock | Pistol | 25m | S/–/– | 1d10+4 (E) | 0 | 6 | Half | Maximal, Unreliable |
-| Honourblade | Melee | — | — | 1d10+3 (R) | 1 | — | — | Balanced |
+| Hand-Laslock | Pistol | 25m | S/–/– | 1d10+4 (E) | 0 | 6 | Half | [Maximal](../qualities/maximal-quality.md), [Unreliable](../qualities/unreliable-quality.md) |
+| Honourblade | Melee | — | — | 1d10+3 (R) | 1 | — | — | [Balanced](../qualities/balanced-quality.md) |
 
 _Source: DH2 Enemies Beyond, p. 81_
 

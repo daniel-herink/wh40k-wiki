@@ -34,9 +34,9 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| [Combat shotgun](../weapons/combat-shotgun.md) | 30m | S/3/– | 1d10+4 I | 0 | 18 | Full | Scatter |
+| [Combat shotgun](../weapons/combat-shotgun.md) | 30m | S/3/– | 1d10+4 I | 0 | 18 | Full | [Scatter](../qualities/scatter-quality.md) |
 | [hand cannon](../weapons/hand-cannon.md) | 35m | S/–/– | 1d10+4 I | 2 | 5 | 2 Full | — |
-| [shock maul](../weapons/shock-maul.md) | — | — | 1d10+5 I | — | — | — | Shocking |
+| [shock maul](../weapons/shock-maul.md) | — | — | 1d10+5 I | — | — | — | [Shocking](../qualities/shocking-quality.md) |
 
 _Source: DH1 Haarlock's Legacy 2: Damned Cities, p. 65_
 

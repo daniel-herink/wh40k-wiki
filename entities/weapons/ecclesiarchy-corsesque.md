@@ -3,7 +3,7 @@ title: "Ecclesiarchy Corsesque"
 slug: ecclesiarchy-corsesque
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -17,7 +17,7 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|
-| DH1 Blood of Martyrs | 117 | official | Melee | — | 1d10 R | 2 | Unbalanced, Holy | 6 kg | — | Issued Only |
+| DH1 Blood of Martyrs | 117 | official | Melee | — | 1d10 R | 2 | [Unbalanced](../qualities/unbalanced-quality.md), Holy | 6 kg | — | Issued Only |
 
 ## Description
 

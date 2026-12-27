@@ -3,7 +3,7 @@ title: "Inquisitor Solace Deschaine"
 slug: inquisitor-solace-deschaine
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [npc, inquisition, line-dw]
 sources:
@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 23
 
-**Armour:** Master Craftsmanship Power Armour (AP 8 / 9 Body)
+**Armour:** [Master Craftsmanship](../qualities/craftsmanship.md) Power Armour (AP 8 / 9 Body)
 
 **Skills:** Awareness (Per)+20, Charm (Fel) +20, Command (Fel) +20, Deceive (Fel)+20, Dodge (Ag) +20, Inquiry (Fel) +20, Interrogation (WP) +20, Lip Reading (Per) +20, Logic (Int) +10, Lore: Common (All) (Int) +20, Lore: Forbidden (All) (Int) +20, Lore: Scholastic (All) (Int) +20, Literacy (Int) +20, Medicae (Int), Scrutiny (Per), Speak Language (Low Gothic, High Gothic, Unholy Tongue) (Int), Tech-Use (Int) +10
 
@@ -36,12 +36,12 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| [Power Sword](../weapons/power-sword.md) | — | — | 1d10+12 E | 6 | — | — | Balanced, Power Field |
-| Ryza-Pattern Storm Bolter | 90m | S/2/4 | 1d10+7 X | 4 | 60 | Full | Storm, Tearing |
+| [Power Sword](../weapons/power-sword.md) | — | — | 1d10+12 E | 6 | — | — | [Balanced](../qualities/balanced-quality.md), [Power Field](../qualities/power-field-quality.md) |
+| Ryza-Pattern Storm Bolter | 90m | S/2/4 | 1d10+7 X | 4 | 60 | Full | [Storm](../qualities/storm-quality.md), [Tearing](../qualities/tearing-quality.md) |
 
 ### Special rules
 
-**Master Craftsmanship Power Armour:** Adds +10 to Strength, +5 to BS. Does not increase Size. Heavy Weapons count as Braced.
+**[Master Craftsmanship](../qualities/craftsmanship.md) Power Armour:** Adds +10 to Strength, +5 to BS. Does not increase Size. Heavy Weapons count as Braced.
 
 **Thy Name I Keep:** Inquisitor Deschaine is cursed to know a portion of a daemon’s name. While this introduces several risks, it also affords a perverse protection. The daemon is determined to have all of her soul—a thing it cannot do if she dies before she succumbs to darkness. The Inquisitor spends two Fate Points to avoid death instead of burning one.
 

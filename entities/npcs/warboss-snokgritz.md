@@ -3,7 +3,7 @@ title: "Warboss Snokgritz"
 slug: warboss-snokgritz
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [rt]
 tags: [npc, orks, line-rt]
 sources:
@@ -40,8 +40,8 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| [Choppas](../weapons/choppa.md) | — | — | 1d10+14 R | 2 | — | — | Tearing |
-| [Slugga](../weapons/slugga.md) | 20m | S/3/– | 1d10+6 I | 0 | 18 | Full | Inaccurate |
+| [Choppas](../weapons/choppa.md) | — | — | 1d10+14 R | 2 | — | — | [Tearing](../qualities/tearing-quality.md) |
+| [Slugga](../weapons/slugga.md) | 20m | S/3/– | 1d10+6 I | 0 | 18 | Full | [Inaccurate](../qualities/inaccurate-quality.md) |
 
 _Source: RT Warpstorm 1: The Frozen Reaches, p. 62_
 

@@ -3,7 +3,7 @@ title: "Domitar Missile Launcher"
 slug: domitar-missile-launcher
 type: weapon
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt]
 tags: [weapon, line-rt, fan-made]
 authority: fan
@@ -21,7 +21,7 @@ class: ["Heavy"]
 | Source | Page | Authority | Mode | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | RT The Fringe is Yours | 124 | fan | Krak | Heavy | 300m | S/-/- | 3d10+10X | 10 | 20 | Half | – | Very Rare |
-| RT The Fringe is Yours | 124 | fan | Ignis Frag | Heavy | 300m | S/-/- | 2d10+3X | 2 | 20 | Half | Blast (3), Flame, Ignores Cover | – |
+| RT The Fringe is Yours | 124 | fan | Ignis Frag | Heavy | 300m | S/-/- | 2d10+3X | 2 | 20 | Half | [Blast](../qualities/blast-quality.md) (3), [Flame](../qualities/flame-quality.md), Ignores Cover | – |
 
 ## Description
 

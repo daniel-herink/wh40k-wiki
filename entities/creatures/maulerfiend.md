@@ -3,7 +3,7 @@ title: "Maulerfiend"
 slug: maulerfiend
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [rt, ow]
 tags: [creature, daemons-unaligned, line-rt, line-ow]
 sources:
@@ -40,9 +40,9 @@ sources:
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| Clawed forelimbs and fanged maw | Melee | 2d10+12 R | 5 | Razor Sharp, Tearing, Natural Weapons |
-| magma cutters | Melee | 2d10+14 E | 24 | Unwieldy |
-| lasher tendrils | Melee | 1d10+12 I | 0 | Flexible, Snare [3] |
+| Clawed forelimbs and fanged maw | Melee | 2d10+12 R | 5 | [Razor Sharp](../qualities/razor-sharp-quality.md), [Tearing](../qualities/tearing-quality.md), Natural Weapons |
+| magma cutters | Melee | 2d10+14 E | 24 | [Unwieldy](../qualities/unwieldy-quality.md) |
+| lasher tendrils | Melee | 1d10+12 I | 0 | [Flexible](../qualities/flexible-quality.md), [Snare](../qualities/snare-quality.md) [3] |
 
 ### Special rules
 
@@ -88,9 +88,9 @@ The same engine or mount under the rules for vehicles.
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| Clawed forelimbs and fanged maw | Melee | 2d10+12 R | 5 | Razor Sharp, Tearing, Natural Weapons |
-| Magma cutters † | Melee | 2d10+14 E | 24 | Unwieldy |
-| Lasher tendrils † | Melee | 1d10+12 I | 0 | Flexible, Snare [3] |
+| Clawed forelimbs and fanged maw | Melee | 2d10+12 R | 5 | [Razor Sharp](../qualities/razor-sharp-quality.md), [Tearing](../qualities/tearing-quality.md), Natural Weapons |
+| Magma cutters † | Melee | 2d10+14 E | 24 | [Unwieldy](../qualities/unwieldy-quality.md) |
+| Lasher tendrils † | Melee | 1d10+12 I | 0 | [Flexible](../qualities/flexible-quality.md), [Snare](../qualities/snare-quality.md) [3] |
 
 † One of the weapons joined by “or”.
 
@@ -132,7 +132,7 @@ _Source: OW No Surrender, p. 144–145_
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| Clawed forelimbs and fanged maw | Melee | 2d10+10 R | 4 | Razor Sharp, Tearing, Natural Weapons |
+| Clawed forelimbs and fanged maw | Melee | 2d10+10 R | 4 | [Razor Sharp](../qualities/razor-sharp-quality.md), [Tearing](../qualities/tearing-quality.md), Natural Weapons |
 
 ##### Special rules
 

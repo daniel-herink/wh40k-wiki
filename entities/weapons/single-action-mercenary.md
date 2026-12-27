@@ -3,7 +3,7 @@ title: "Single Action Mercenary"
 slug: single-action-mercenary
 type: weapon
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt]
 tags: [weapon, line-rt, fan-made]
 authority: fan
@@ -20,7 +20,7 @@ class: ["Pistol"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| RT Fear and Loathing 1.5.2 | 74 | fan | Pistol | 40m | S/2/- | 2d10+3E | 5 | 6 | Full | Tearing, Gyro-stabilized | Extremely Rare |
+| RT Fear and Loathing 1.5.2 | 74 | fan | Pistol | 40m | S/2/- | 2d10+3E | 5 | 6 | Full | [Tearing](../qualities/tearing-quality.md), [Gyro-stabilized](../qualities/gyro-stabilised-quality.md) | Extremely Rare |
 
 ## Description
 

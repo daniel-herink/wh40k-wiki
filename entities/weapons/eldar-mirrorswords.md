@@ -3,7 +3,7 @@ title: "Eldar Mirrorswords"
 slug: eldar-mirrorswords
 type: weapon
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -20,9 +20,9 @@ class: ["Melee"]
 
 | Source | Page | Authority | Mode | Class | Range | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|
-| RT Hostile Acquisitions | 56 | official | — | Melee | – | 1d10+5 E | 8 | Balanced, Power Field | 2 kg | Unique |
-| RT Eldar Character Guide | 54 | fan | — | Melee | — | 1d10+5 E | 8 | Balanced, Power Field, Special | 2 kg | Unique |
-| RT Fear and Loathing 1.5.2 (as “Mirror Swords”) | 87 | fan | – | Melee | — | 1d10+5E | 8 | Balanced, Power Field | — | Unique |
+| RT Hostile Acquisitions | 56 | official | — | Melee | – | 1d10+5 E | 8 | [Balanced](../qualities/balanced-quality.md), [Power Field](../qualities/power-field-quality.md) | 2 kg | Unique |
+| RT Eldar Character Guide | 54 | fan | — | Melee | — | 1d10+5 E | 8 | [Balanced](../qualities/balanced-quality.md), [Power Field](../qualities/power-field-quality.md), Special | 2 kg | Unique |
+| RT Fear and Loathing 1.5.2 (as “Mirror Swords”) | 87 | fan | – | Melee | — | 1d10+5E | 8 | [Balanced](../qualities/balanced-quality.md), [Power Field](../qualities/power-field-quality.md) | — | Unique |
 
 ## Description
 

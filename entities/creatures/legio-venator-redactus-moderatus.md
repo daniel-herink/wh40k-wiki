@@ -37,9 +37,9 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| Legio Pattern Compact [Lasgun](../weapons/lasgun.md) | Basic | 70m | S/4/– | 1d10+2 E | 0 | 30 | Full | Accurate, Compact, Reliable |
-| Civitas [Laspistol](../weapons/laspistol.md) | Pistol | 25m | S/2/– | 1d10+1 E | 0 | 25 | Full | Reliable |
-| [Ceremonial Sword](../weapons/ceremonial-sword.md) | Melee | — | — | — | — | — | — | 1d10+4: Pen 0, Balanced, Mono. |
+| Legio Pattern Compact [Lasgun](../weapons/lasgun.md) | Basic | 70m | S/4/– | 1d10+2 E | 0 | 30 | Full | [Accurate](../qualities/accurate-quality.md), Compact, [Reliable](../qualities/reliable-quality.md) |
+| Civitas [Laspistol](../weapons/laspistol.md) | Pistol | 25m | S/2/– | 1d10+1 E | 0 | 25 | Full | [Reliable](../qualities/reliable-quality.md) |
+| [Ceremonial Sword](../weapons/ceremonial-sword.md) | Melee | — | — | — | — | — | — | 1d10+4: Pen 0, [Balanced](../qualities/balanced-quality.md), Mono. |
 
 ### Special rules
 

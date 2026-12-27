@@ -3,7 +3,7 @@ title: "Ax\u2019senaea the Thrice-Possessed"
 slug: axsenaea-the-thrice-possessed
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [npc, daemons-of-slaanesh, line-bc]
 sources:
@@ -40,8 +40,8 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Claws | 2d10+8 R | 0 | Tearing |
-| Whip of Perverse Agony | 1d10+8 R | 3 | Flexible, Razor Sharp, Special |
+| Claws | 2d10+8 R | 0 | [Tearing](../qualities/tearing-quality.md) |
+| Whip of Perverse Agony | 1d10+8 R | 3 | [Flexible](../qualities/flexible-quality.md), [Razor Sharp](../qualities/razor-sharp-quality.md), Special |
 
 _The Whip of Perverse Agony makes Lightning Attacks at a +10 bonus, rather than a –10 penalty. Ax’senaea may make melee attacks against anyone within 3 meters using the whip._
 

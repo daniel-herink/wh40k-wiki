@@ -18,7 +18,7 @@ class: ["Heavy"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT Tau Character Guide (as “High Yield Missile Pod”) | 36 | official | Heavy | 200m | S/–/6 | 3d10+3 X | 6 | 72 | 2 Full | Blast (3) | 40 kg | Near Unique |
+| RT Tau Character Guide (as “High Yield Missile Pod”) | 36 | official | Heavy | 200m | S/–/6 | 3d10+3 X | 6 | 72 | 2 Full | [Blast](../qualities/blast-quality.md) (3) | 40 kg | Near Unique |
 
 ## Mounted on
 

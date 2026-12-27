@@ -54,7 +54,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Splinter pistol](../weapons/splinter-pistol.md) | Pistol | 30m | S/3/– | 1d10+2 R | 3 | 120 | 2 Full | Toxic |
+| [Splinter pistol](../weapons/splinter-pistol.md) | Pistol | 30m | S/3/– | 1d10+2 R | 3 | 120 | 2 Full | [Toxic](../qualities/toxic-quality.md) |
 | or | Melee | — | — | 1d5+3 R | 2 | — | — | — |
 | mono-knife | Melee | — | — | 1d5+3 R | 2 | — | — | — |
 
@@ -98,10 +98,10 @@ _Source: RT The Soul Reaver, p. 124_
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| Jetbike blade-vanes | Melee | — | — | 1d10+7 R | 4 | — | — | Unwieldy, Hit-and-Run Only |
-| jetbike-mounted splinter rifle | — | 100m | S/3/5 | 1d10+2 R | 3 | 200 | 2 Full | Front-Facing, Toxic [2] |
-| jetbike-mounted blaster | — | 75m | S/–/– | 3d10+7 E | 4 | — | — | Front-Facing, Lance |
-| [Wych Knife](../weapons/wych-knife.md) | Melee | — | — | 1d5+5 R | 0 | — | — | Balanced |
+| Jetbike blade-vanes | Melee | — | — | 1d10+7 R | 4 | — | — | [Unwieldy](../qualities/unwieldy-quality.md), Hit-and-Run Only |
+| jetbike-mounted splinter rifle | — | 100m | S/3/5 | 1d10+2 R | 3 | 200 | 2 Full | Front-Facing, [Toxic](../qualities/toxic-quality.md) [2] |
+| jetbike-mounted blaster | — | 75m | S/–/– | 3d10+7 E | 4 | — | — | Front-Facing, [Lance](../qualities/lance-quality.md) |
+| [Wych Knife](../weapons/wych-knife.md) | Melee | — | — | 1d5+5 R | 0 | — | — | [Balanced](../qualities/balanced-quality.md) |
 
 #### Special rules
 
@@ -161,8 +161,8 @@ _Source: OW Enemies of the Imperium, p. 92_
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Splinter Pistol](../weapons/splinter-pistol.md) | Pistol | 30m | S/3/– | 1d10+2 (R) | 3 | 120 | 2 Full | Toxic (1) |
-| Poisoned Blade | Melee | — | — | 1d5+6 (R) | 2 | — | — | Toxic (2) |
+| [Splinter Pistol](../weapons/splinter-pistol.md) | Pistol | 30m | S/3/– | 1d10+2 (R) | 3 | 120 | 2 Full | [Toxic](../qualities/toxic-quality.md) (1) |
+| Poisoned Blade | Melee | — | — | 1d5+6 (R) | 2 | — | — | [Toxic](../qualities/toxic-quality.md) (2) |
 
 #### Special rules
 

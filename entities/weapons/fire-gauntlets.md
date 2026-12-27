@@ -3,7 +3,7 @@ title: "Fire Gauntlets"
 slug: fire-gauntlets
 type: weapon
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dh2]
 tags: [weapon, line-dh2]
 sources:
@@ -17,7 +17,7 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|
-| DH2 Enemies Within | 47 | official | Melee | – | 1d10 I | 2 | Flame, Unbalanced | 1 kg | Very Rare |
+| DH2 Enemies Within | 47 | official | Melee | – | 1d10 I | 2 | [Flame](../qualities/flame-quality.md), [Unbalanced](../qualities/unbalanced-quality.md) | 1 kg | Very Rare |
 
 ## Description
 

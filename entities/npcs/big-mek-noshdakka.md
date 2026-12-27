@@ -3,7 +3,7 @@ title: "Big Mek Noshdakka"
 slug: big-mek-noshdakka
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [ow]
 tags: [npc, orks, line-ow]
 sources:
@@ -40,8 +40,8 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| Kustom mega-blasta | Basic | 100m | S/–/– | 4d10+7 E | 6 | 10 | 3 Full | Blast [2], Overheats, Recharge, Shocking |
-| [choppa](../weapons/choppa.md) | Melee | — | — | 1d10+10 R | 2 | — | — | Tearing, Unbalanced |
+| Kustom mega-blasta | Basic | 100m | S/–/– | 4d10+7 E | 6 | 10 | 3 Full | [Blast](../qualities/blast-quality.md) [2], [Overheats](../qualities/overheats-quality.md), [Recharge](../qualities/recharge-quality.md), [Shocking](../qualities/shocking-quality.md) |
+| [choppa](../weapons/choppa.md) | Melee | — | — | 1d10+10 R | 2 | — | — | [Tearing](../qualities/tearing-quality.md), [Unbalanced](../qualities/unbalanced-quality.md) |
 
 ### Special rules
 

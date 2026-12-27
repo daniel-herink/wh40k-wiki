@@ -3,7 +3,7 @@ title: "Pontifex Guard"
 slug: pontifex-guard
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [creature, heretics-and-cultists, line-dw]
 sources:
@@ -37,7 +37,7 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| [Power sword](../weapons/power-sword.md) | 1d10+12 E | 6 | Power Field, Balanced |
+| [Power sword](../weapons/power-sword.md) | 1d10+12 E | 6 | [Power Field](../qualities/power-field-quality.md), [Balanced](../qualities/balanced-quality.md) |
 
 ### Special rules
 

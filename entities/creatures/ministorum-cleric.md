@@ -3,7 +3,7 @@ title: "Ministorum Cleric"
 slug: ministorum-cleric
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [creature, people-of-the-imperium, line-bc]
 sources:
@@ -38,8 +38,8 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Chainsword](../weapons/chainsword.md) | — | — | — | 1d10+5 R | 3 | — | — | Balanced, Tearing |
-| [Shotgun](../weapons/shotgun.md) | Basic | 30m | S/–/– | 1d10+4 I | 0 | 8 | 2 Full | Scatter |
+| [Chainsword](../weapons/chainsword.md) | — | — | — | 1d10+5 R | 3 | — | — | [Balanced](../qualities/balanced-quality.md), [Tearing](../qualities/tearing-quality.md) |
+| [Shotgun](../weapons/shotgun.md) | Basic | 30m | S/–/– | 1d10+4 I | 0 | 8 | 2 Full | [Scatter](../qualities/scatter-quality.md) |
 
 _Source: BC Core Rulebook, p. 367_
 

@@ -3,7 +3,7 @@ title: "Armour Upgrades"
 slug: gear/armour-upgrades
 type: gear-category
 created: 2026-12-22
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dh1, rt, bc, dh2]
 tags: [gear, armour-upgrades] 
 sources:
@@ -76,7 +76,7 @@ _Source: BC Core Rulebook, p. 178_
 
 ### Description
 
-Some devoted Imperial servants wrap their armour in heavy links, the added weight acting as a reminder of the burdens Mankind must shoulder on the path to righteousness. The chains also act as a secondary defensive measure, breaking weapons that strike them. Effect: When an enemy uses a melee weapon to strike a character wearing this armour, if the 1s digit of his attack roll is a 1, the weapon is destroyed unless it has the Power Field or Warp Weapon quality, or is otherwise immune to being destroyed (such as being granted by the Natural Weapons trait). This upgrade imposes a –5 penalty on the upgraded armour’s Maximum Agility rating due to its bulk. Used With: Any armour.
+Some devoted Imperial servants wrap their armour in heavy links, the added weight acting as a reminder of the burdens Mankind must shoulder on the path to righteousness. The chains also act as a secondary defensive measure, breaking weapons that strike them. Effect: When an enemy uses a melee weapon to strike a character wearing this armour, if the 1s digit of his attack roll is a 1, the weapon is destroyed unless it has the [Power Field](../qualities/power-field-quality.md) or [Warp Weapon](../qualities/warp-weapon-quality.md) quality, or is otherwise immune to being destroyed (such as being granted by the Natural Weapons trait). This upgrade imposes a –5 penalty on the upgraded armour’s Maximum Agility rating due to its bulk. Used With: Any armour.
 
 _Source: DH2 Enemies Within, p. 50_
 
@@ -136,7 +136,7 @@ _Source: BC Core Rulebook, p. 178_
 
 ### Description
 
-Ceramite protects against heat-based attacks, granting the wearer greater levels of protection against those who would turn fire against him. Effect: Armour upgraded with ceramite plating provides an additional 3 Armour points of protection against attacks with the Flame or Melta qualities and other heat-based attacks. Used With: Carapace and power armour.
+Ceramite protects against heat-based attacks, granting the wearer greater levels of protection against those who would turn fire against him. Effect: Armour upgraded with ceramite plating provides an additional 3 Armour points of protection against attacks with the [Flame](../qualities/flame-quality.md) or [Melta](../qualities/melta-quality.md) qualities and other heat-based attacks. Used With: Carapace and power armour.
 
 _Source: DH2 Enemies Within, p. 50_
 
@@ -198,7 +198,7 @@ _Source: DH1 Power Armour, p. 7 (fan)_
 
 ### Description
 
-This upgrade uses powerful wards and a latticework of nullcircuitry to protect not just the wearer’s body, but also his soul. Effect: The wearer gains a +20 bonus to tests made to resist any psychic attack or manipulation directed at him. The upgraded armour’s Armour points are doubled against hits inflicted by psychic attacks. The Warp Weapon quality does not ignore the AP provided by this armour. Used With: Carapace and power armour.
+This upgrade uses powerful wards and a latticework of nullcircuitry to protect not just the wearer’s body, but also his soul. Effect: The wearer gains a +20 bonus to tests made to resist any psychic attack or manipulation directed at him. The upgraded armour’s Armour points are doubled against hits inflicted by psychic attacks. The [Warp Weapon](../qualities/warp-weapon-quality.md) quality does not ignore the AP provided by this armour. Used With: Carapace and power armour.
 
 _Source: DH2 Enemies Within, p. 50_
 
@@ -262,7 +262,7 @@ _Source: DH1 Power Armour, p. 7 (fan)_
 
 ### Description
 
-The astronomical and gravitational alignment of the Lathe worlds creates the conditions for the production of metal alloys of rare and singular properties. Lathe armour is strong and light, flexible enough to withstand the most powerful blows, and even resistant to intense heat or the crackling edge of a power weapon. The cost and rarity of such armour is beyond the means of most individuals, with maybe only half a dozen suits of Lathe-wrought armour constructed in a decade, each created under commission for a specific wearer. Effect: A suit of Lathe-wrought armour weighs half the normal amount and increases the AP by 1, as each suit of Lathewrought armour is inherently of Best Craftsmanship. In addition, the Pen value of any attack made against a character wearing a suit of Lathe-wrought armour is halved, rounding up. The improved AP from this upgrade does not count for purposes of armour penalties to Silent Move and Concealment Tests. Upgrades: Any Carapace or Power Armour.
+The astronomical and gravitational alignment of the Lathe worlds creates the conditions for the production of metal alloys of rare and singular properties. Lathe armour is strong and light, flexible enough to withstand the most powerful blows, and even resistant to intense heat or the crackling edge of a power weapon. The cost and rarity of such armour is beyond the means of most individuals, with maybe only half a dozen suits of Lathe-wrought armour constructed in a decade, each created under commission for a specific wearer. Effect: A suit of Lathe-wrought armour weighs half the normal amount and increases the AP by 1, as each suit of Lathewrought armour is inherently of [Best Craftsmanship](../qualities/craftsmanship.md). In addition, the Pen value of any attack made against a character wearing a suit of Lathe-wrought armour is halved, rounding up. The improved AP from this upgrade does not count for purposes of armour penalties to Silent Move and Concealment Tests. Upgrades: Any Carapace or Power Armour.
 
 _Source: RT Hostile Acquisitions, p. 64_
 

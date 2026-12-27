@@ -3,7 +3,7 @@ title: "Levincender"
 slug: levincender
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [creature, heretics-and-cultists, line-bc]
 sources:
@@ -46,7 +46,7 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Special |
 |---|---|---|---|---|---|---|---|
-| Chain Shortsword | Melee | — | — | 1d10+4 R | 2 | — | Tearing |
+| Chain Shortsword | Melee | — | — | 1d10+4 R | 2 | — | [Tearing](../qualities/tearing-quality.md) |
 | Lightning Caster | Basic | 60m | S/–/– | — | 7 | N/A | Special |
 
 ### Special rules

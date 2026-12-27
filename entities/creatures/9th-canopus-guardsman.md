@@ -32,14 +32,14 @@ sources:
 
 **Gear:** Backpack, entrenching tool, micro-bead, The Imperial Infantryman’s Uplifting Primer
 
-**Weapons:** Common Craftsmanship Hellgun w/ Melee Attachment, Common Craftsmanship Combat Knife/Bayonet, 1 Krak Grenade, 2 Frag Grenades
+**Weapons:** [Common Craftsmanship](../qualities/craftsmanship.md) Hellgun w/ Melee Attachment, Common Craftsmanship Combat Knife/Bayonet, 1 Krak Grenade, 2 Frag Grenades
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
 | Common Craftsmanship Hellgun w/ Melee Attachment | 110m | S/3/– | 1d10+4 E | 3 | 40 | 3 Full | — |
-| Common Craftsmanship Combat Knife/Bayonet | 3m | — | 1d5+4 R | 2 | — | — | Balanced, Mono |
+| Common Craftsmanship Combat Knife/Bayonet | 3m | — | 1d5+4 R | 2 | — | — | [Balanced](../qualities/balanced-quality.md), Mono |
 | [Krak Grenade](../gear/grenades-and-missiles.md#krak-grenade) | — | — | 2d10+4 X | 6 | — | — | SBx3m |
-| [Frag Grenades](../gear/grenades-and-missiles.md#frag-grenade) | — | — | 2d10 X | 0 | — | — | SBx3, Blast (4) |
+| [Frag Grenades](../gear/grenades-and-missiles.md#frag-grenade) | — | — | 2d10 X | 0 | — | — | SBx3, [Blast](../qualities/blast-quality.md) (4) |
 
 _Includes Strength Bonus._
 

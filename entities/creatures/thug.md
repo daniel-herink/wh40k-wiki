@@ -39,7 +39,7 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Stub Revolver](../weapons/stub-revolver.md) | Pistol | 30m | S/–/– | 1d10+3 (I) | 0 | 6 | 2 Full | Reliable |
+| [Stub Revolver](../weapons/stub-revolver.md) | Pistol | 30m | S/–/– | 1d10+3 (I) | 0 | 6 | 2 Full | [Reliable](../qualities/reliable-quality.md) |
 
 _Source: DH2 Core Rulebook, p. 388_
 

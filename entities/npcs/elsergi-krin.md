@@ -35,9 +35,9 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| [Knife](../weapons/knife.md) | 3m | — | 1d5+2 R | — | — | — | Primitive |
-| compact [laspistol](../weapons/laspistol.md) | 15 | S/–/– | 1d10+1 E | — | 15 | Full | Reliable |
-| [sword](../weapons/sword.md) | — | — | 1d10+3 R | 0 | — | — | Balanced, Primitive |
+| [Knife](../weapons/knife.md) | 3m | — | 1d5+2 R | — | — | — | [Primitive](../qualities/primitive-quality.md) |
+| compact [laspistol](../weapons/laspistol.md) | 15 | S/–/– | 1d10+1 E | — | 15 | Full | [Reliable](../qualities/reliable-quality.md) |
+| [sword](../weapons/sword.md) | — | — | 1d10+3 R | 0 | — | — | [Balanced](../qualities/balanced-quality.md), [Primitive](../qualities/primitive-quality.md) |
 
 _Source: DH1 Purge the Unclean, p. 50_
 

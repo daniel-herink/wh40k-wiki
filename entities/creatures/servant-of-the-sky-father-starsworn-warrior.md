@@ -41,8 +41,8 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| Naklan-Rib Bow | Basic | 30m | S/–/– | 1d10 (R) | 0 | 1 | 1 Half | Primitive (6), Reliable |
-| Jellyfish Tendril-Whip | Melee | 3m | — | 1d10+4 (I) | 0 | — | — | Crippling (1), Flexible, Primitive (6) |
+| Naklan-Rib Bow | Basic | 30m | S/–/– | 1d10 (R) | 0 | 1 | 1 Half | [Primitive](../qualities/primitive-quality.md) (6), [Reliable](../qualities/reliable-quality.md) |
+| Jellyfish Tendril-Whip | Melee | 3m | — | 1d10+4 (I) | 0 | — | — | [Crippling](../qualities/crippling-quality.md) (1), [Flexible](../qualities/flexible-quality.md), [Primitive](../qualities/primitive-quality.md) (6) |
 
 ### Special rules
 

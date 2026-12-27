@@ -19,8 +19,8 @@ class: ["Heavy"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT Tau Character Guide (as “Airbursting Fragmentation Projector”) | 36 | official | Heavy | 60m | S/–/– | 2d10 X | 3 | 12 | 2 Full | Blast (4) | 20 kg | Near Unique |
-| DW Mark of the Xenos (as “Airbursting Fragmentation Launcher”) | 11 | official | Heavy | 60m | S/–/– | 1d10+5 X | 4 | — | — | Arm Weapon Mounting, Blast (5), Devastating (2) | — | — |
+| RT Tau Character Guide (as “Airbursting Fragmentation Projector”) | 36 | official | Heavy | 60m | S/–/– | 2d10 X | 3 | 12 | 2 Full | [Blast](../qualities/blast-quality.md) (4) | 20 kg | Near Unique |
+| DW Mark of the Xenos (as “Airbursting Fragmentation Launcher”) | 11 | official | Heavy | 60m | S/–/– | 1d10+5 X | 4 | — | — | Arm Weapon Mounting, [Blast](../qualities/blast-quality.md) (5), [Devastating](../qualities/devastating-quality.md) (2) | — | — |
 
 ## Mounted on
 

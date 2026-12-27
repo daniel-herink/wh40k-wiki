@@ -38,9 +38,9 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Hand Flamer](../weapons/hand-flamer.md) | Pistol | 10m | S/–/– | 1d10+4 E | 2 | 2 | 2 Full | Flame |
-| [Laspistol](../weapons/laspistol.md) | Pistol | 30m | S/–/– | 1d10+2 E | 0 | 30 | Full | Reliable |
-| [Chainblade](../weapons/chainblade.md) | Melee | — | — | 1d10+5 R | 1 | — | — | Balanced, Tearing |
+| [Hand Flamer](../weapons/hand-flamer.md) | Pistol | 10m | S/–/– | 1d10+4 E | 2 | 2 | 2 Full | [Flame](../qualities/flame-quality.md) |
+| [Laspistol](../weapons/laspistol.md) | Pistol | 30m | S/–/– | 1d10+2 E | 0 | 30 | Full | [Reliable](../qualities/reliable-quality.md) |
+| [Chainblade](../weapons/chainblade.md) | Melee | — | — | 1d10+5 R | 1 | — | — | [Balanced](../qualities/balanced-quality.md), [Tearing](../qualities/tearing-quality.md) |
 
 ### Special rules
 

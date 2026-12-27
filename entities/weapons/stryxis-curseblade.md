@@ -3,7 +3,7 @@ title: "Stryxis Curseblade"
 slug: stryxis-curseblade
 type: weapon
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -17,7 +17,7 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|
-| RT Hostile Acquisitions | 56 | official | Melee | – | 1d10–1 R | 2 | Balanced | 2 kg | Extremely Rare |
+| RT Hostile Acquisitions | 56 | official | Melee | – | 1d10–1 R | 2 | [Balanced](../qualities/balanced-quality.md) | 2 kg | Extremely Rare |
 
 ## Description
 

@@ -3,7 +3,7 @@ title: "Sorcerer-Technocrat of Q\u2019Sal"
 slug: sorcerer-technocrat-of-qsal
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [creature, heretics-and-cultists, line-bc]
 sources:
@@ -44,9 +44,9 @@ sources:
 
 | Weapon | Class | Range | Damage | Pen | Clip | Special |
 |---|---|---|---|---|---|---|
-| [Power Blade](../weapons/power-blade.md) | — | — | 1d10+8 E | 5 | — | Power Field, Balanced |
+| [Power Blade](../weapons/power-blade.md) | — | — | 1d10+8 E | 5 | — | [Power Field](../qualities/power-field-quality.md), [Balanced](../qualities/balanced-quality.md) |
 | [Warp Staff](../weapons/warp-staff.md) | — | — | 1d10 I | 0 | — | — |
-| [Laspistol](../weapons/laspistol.md) | Pistol | 30m | 1d10+2 E | 0 | 30 | Half, Reliable |
+| [Laspistol](../weapons/laspistol.md) | Pistol | 30m | 1d10+2 E | 0 | 30 | Half, [Reliable](../qualities/reliable-quality.md) |
 | [Hand Cannon](../weapons/hand-cannon.md) | Pistol | 35m | 1d10+4 I | 2 | 5 | 2 Full |
 
 _Source: BC Tome of Fate, p. 81_

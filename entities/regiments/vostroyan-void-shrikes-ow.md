@@ -3,7 +3,7 @@ title: "Vostroyan Void Shrikes (OW)"
 slug: vostroyan-void-shrikes-ow
 type: ow-regiment
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [ow]
 tags: [regiment, line-ow]
 sources:
@@ -29,7 +29,7 @@ Only War [regiment](regiments.md). The rules are those of the Vostroyan 1054th V
 
 **Wounds:** Members of the Void Shrikes regiment generate their starting wounds normally.
 
-**Standard Regimental Kit:** 1 M36 lasgun and six charge packs, knife, flak armour, 2 frag grenades, 2 photon grenades, 1 smoke grenade, 1 demolition charge, Good Craftsmanship void suit, uniform, poor weather gear, sling bag, basic toolkit, mess kit and water canteen, blanket and sleep bag, rechargeable lamp pack, grooming kit, cognomen tags, Imperial Infantryman’s Uplifting Primer, 2 weeks’ rations, respirator, micro-bead, drop harness, four empty sandbags, entrenching tool—they are classified as a Siege Regiment, after all.
+**Standard Regimental Kit:** 1 M36 lasgun and six charge packs, knife, flak armour, 2 frag grenades, 2 photon grenades, 1 smoke grenade, 1 demolition charge, [Good Craftsmanship](../qualities/craftsmanship.md) void suit, uniform, poor weather gear, sling bag, basic toolkit, mess kit and water canteen, blanket and sleep bag, rechargeable lamp pack, grooming kit, cognomen tags, Imperial Infantryman’s Uplifting Primer, 2 weeks’ rations, respirator, micro-bead, drop harness, four empty sandbags, entrenching tool—they are classified as a Siege Regiment, after all.
 
 **Favoured Weapons:** Missile launcher, melta gun.
 

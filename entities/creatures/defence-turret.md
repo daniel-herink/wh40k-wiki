@@ -38,6 +38,6 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| [Lasguns](../weapons/lasgun.md) | 100m | S/3/– | 1d10+3 E | 0 | Unlimited | n/a | Reliable |
+| [Lasguns](../weapons/lasgun.md) | 100m | S/3/– | 1d10+3 E | 0 | Unlimited | n/a | [Reliable](../qualities/reliable-quality.md) |
 
 _Source: DH1 Book of Judgement, p. 139_

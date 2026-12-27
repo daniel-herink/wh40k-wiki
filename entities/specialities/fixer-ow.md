@@ -3,7 +3,7 @@ title: "Fixer (OW)"
 slug: fixer-ow
 type: ow-speciality
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [ow]
 tags: [speciality, advanced, line-ow]
 sources:
@@ -25,7 +25,7 @@ Only War [advanced speciality](specialities.md).
 
 **New Talents:** Either [Combat Sense](../talents/combat-sense.md) and [Polyglot](../talents/polyglot.md) or [Ratling Requisitions](../talents/ratling-requisitions.md)
 
-**Specialist Equipment:** Good Craftsmanship longlas with telescopic sight or Good Craftsmanship sniper rifle with telescopic sight, chameleoline cloak, cooking supplies
+**Specialist Equipment:** [Good Craftsmanship](../qualities/craftsmanship.md) longlas with telescopic sight or Good Craftsmanship sniper rifle with telescopic sight, chameleoline cloak, cooking supplies
 
 ## Specialist advances
 

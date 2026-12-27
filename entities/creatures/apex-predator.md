@@ -38,7 +38,7 @@ sources:
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| Claws, fangs, horns, stingers, tentacles, or other deadly adaptation | Melee | 1d10+4 I or R | 0 | Primitive |
+| Claws, fangs, horns, stingers, tentacles, or other deadly adaptation | Melee | 1d10+4 I or R | 0 | [Primitive](../qualities/primitive-quality.md) |
 
 _Source: RT Stars of Inequity, p. 36_
 

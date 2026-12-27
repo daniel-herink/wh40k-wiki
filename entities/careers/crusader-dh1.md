@@ -3,7 +3,7 @@ title: "Crusader (DH1)"
 slug: crusader-dh1
 type: career
 created: 2026-12-23
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dh1]
 tags: [career, ascended-career, line-dh1]
 sources:
@@ -29,7 +29,7 @@ _Source: DH1 Ascension, p. 51_
 
 ## Starting talents and gear
 
-**Gear:** Best-craftsmanship power sword, crusader suppression shield, best-craftsmanship carapace armour, badge of office, micro-bead.
+**Gear:** [Best-craftsmanship](../qualities/craftsmanship.md) power sword, crusader suppression shield, best-craftsmanship carapace armour, badge of office, micro-bead.
 
 _Source: DH1 Ascension, p. 52_
 

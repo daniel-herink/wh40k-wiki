@@ -3,7 +3,7 @@ title: "Bloodfist"
 slug: bloodfist
 type: weapon
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dw]
 tags: [weapon, line-dw]
 sources:
@@ -17,7 +17,7 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Special |
 |---|---|---|---|---|---|---|---|---|---|
-| DW First Founding | 43 | official | Melee | – | – | 2d10+10 E | 6 | – | Power Field, Tearing |
+| DW First Founding | 43 | official | Melee | – | – | 2d10+10 E | 6 | – | [Power Field](../qualities/power-field-quality.md), [Tearing](../qualities/tearing-quality.md) |
 
 ## Description
 

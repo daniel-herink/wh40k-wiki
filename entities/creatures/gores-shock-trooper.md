@@ -34,6 +34,6 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Mutated Claws | 1d10+6 | 0 | Primitive |
+| Mutated Claws | 1d10+6 | 0 | [Primitive](../qualities/primitive-quality.md) |
 
 _Source: DH1 Apostasy Gambit 2: Church of the Damned, p. 48_

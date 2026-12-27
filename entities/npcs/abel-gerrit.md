@@ -41,8 +41,8 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Special |
 |---|---|---|---|---|---|
-| [Bolt pistol](../weapons/bolt-pistol.md) | 30m | S/2/– | 1d10+5 X | — | pen 4, clip 8, reload full, tearing |
-| [power swords](../weapons/power-sword.md) | — | — | 1d10+8 R | — | pen 5, power field, balanced |
+| [Bolt pistol](../weapons/bolt-pistol.md) | 30m | S/2/– | 1d10+5 X | — | pen 4, clip 8, reload full, [tearing](../qualities/tearing-quality.md) |
+| [power swords](../weapons/power-sword.md) | — | — | 1d10+8 R | — | pen 5, [power field](../qualities/power-field-quality.md), [balanced](../qualities/balanced-quality.md) |
 
 _Source: RT Lure of the Expanse, p. 124_
 

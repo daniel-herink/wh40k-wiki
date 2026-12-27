@@ -42,7 +42,7 @@ sources:
 |---|---|---|---|---|---|---|---|---|
 | [Autogun](../weapons/autogun.md) † | Basic | 100m | S/3/10 | 1d10+3 (I) | 0 | 60 | Full | — |
 | [Heavy Stubber](../weapons/heavy-stubber.md) †† | Heavy | 100m | –/–/8 | 1d10+4 (I) | 3 | 80 | 2 Full | — |
-| Flechette Cannon †† | Heavy | 60m | S/2/– | 1d10+2 (R) | 2 | 30 | 3 Full | Crippling (2), Tearing |
+| Flechette Cannon †† | Heavy | 60m | S/2/– | 1d10+2 (R) | 2 | 30 | 3 Full | [Crippling](../qualities/crippling-quality.md) (2), [Tearing](../qualities/tearing-quality.md) |
 
 † One hull-mounted autogun with a forward facing arc.
 

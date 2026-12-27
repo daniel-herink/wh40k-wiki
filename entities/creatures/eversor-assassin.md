@@ -47,7 +47,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Traits:** [Fear](../traits/fear.md) 2, [From Beyond](../traits/from-beyond.md), [Unnatural Strength](../traits/unnatural-characteristic.md) (x2), [Unnatural Toughness](../traits/unnatural-characteristic.md) (x2)
 
-**Armour:** Best craftsmanship synskin bodyglove (AP 3, All) with integrated infa-red goggles, micro-bead, rebreather, and respirator system
+**Armour:** [Best craftsmanship](../qualities/craftsmanship.md) synskin bodyglove (AP 3, All) with integrated infa-red goggles, micro-bead, rebreather, and respirator system
 
 **Gear:** 3 reloads for Executor Pistol (includes both ammo types), Cerebral Plug, Sentinel Array, Magnoculars, personal medikit, Pict-Recorder, Vox-caster
 
@@ -55,11 +55,11 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Neuro-Gauntlet](../weapons/neuro-gauntlet.md) | — | — | — | 1d10+10 R | 8 | — | — | Toxic, Tearing |
-| [Power Sword](../weapons/power-sword.md) | — | — | — | 1d10+15 E | 6 | — | — | Balanced, Power Field |
-| Executor Pistol with Bolts | Pistol | 30m | S/2/– | 1d10+5 X | 4 | 8 | Full | Tearing |
-| Executor Pistol with Needles | Pistol | 30m | S/–/– | 1d10 R | 0 | 6 | Full | Accurate, Toxic |
-| Melta-bombs | — | — | — | 6d10 E | 12 | — | — | Blast (2), Fire |
+| [Neuro-Gauntlet](../weapons/neuro-gauntlet.md) | — | — | — | 1d10+10 R | 8 | — | — | [Toxic](../qualities/toxic-quality.md), [Tearing](../qualities/tearing-quality.md) |
+| [Power Sword](../weapons/power-sword.md) | — | — | — | 1d10+15 E | 6 | — | — | [Balanced](../qualities/balanced-quality.md), [Power Field](../qualities/power-field-quality.md) |
+| Executor Pistol with Bolts | Pistol | 30m | S/2/– | 1d10+5 X | 4 | 8 | Full | [Tearing](../qualities/tearing-quality.md) |
+| Executor Pistol with Needles | Pistol | 30m | S/–/– | 1d10 R | 0 | 6 | Full | [Accurate](../qualities/accurate-quality.md), [Toxic](../qualities/toxic-quality.md) |
+| Melta-bombs | — | — | — | 6d10 E | 12 | — | — | [Blast](../qualities/blast-quality.md) (2), Fire |
 
 #### Special rules
 
@@ -72,7 +72,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 - Hyper-metobolics: The Eversor may perform two full Actions during his turn. Only one of these may be a Combat Action.
 - Berserker-Slaught: The Eversor must perform the Charge Action. When he does this he gains 1d5 additional attacks during the turn he charges. All attacks benefit from the Charge bonus. In addition, he gains the Brutal Charge Trait, granting all attacks made during that round +3 damage.
 - Auto-coagulants: The Eversor gains Regeneration 4 during this turn.
-- Shock-stims: The Eversor ignores all penalties from Fatigue, Critical effects, or being heavily wounded during this turn. In addition, if the Eversor is ever killed, his body explodes. Treat this as a weapon dealing 2d10+5 E damage, with Blast (5) and the Toxic quality. The Blast is centered on the Eversor’s last position before he died.
+- Shock-stims: The Eversor ignores all penalties from Fatigue, Critical effects, or being heavily wounded during this turn. In addition, if the Eversor is ever killed, his body explodes. Treat this as a weapon dealing 2d10+5 E damage, with Blast (5) and the [Toxic](../qualities/toxic-quality.md) quality. The Blast is centered on the Eversor’s last position before he died.
 
 _Source: DH1 Ascension, p. 199_
 
@@ -110,17 +110,17 @@ _Source: DH1 Ascension, p. 199–200_
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Executor Pistol (Bolt)](../weapons/executor-pistol-bolt.md) | Pistol | 30m | S/2/– | 1d10+5 (X) | 4 | 8 | 1 Full | Tearing |
-| [Executor Pistol (Needle)](../weapons/executor-pistol-needle.md) | Pistol | 30m | S/–/– | 1d10 (R) | 0 | 6 | 1 Full | Accurate, Felling (1), Toxic (5) |
-| [Neuro-Gauntlet](../weapons/neuro-gauntlet.md) | Melee | — | — | 1d10+10 (R) | 8 | — | — | Tearing, Toxic (3) |
-| [Power Sword](../weapons/power-sword.md) | Melee | — | — | 1d10+8 (E) | 6 | — | — | Balanced, Power Field |
-| Melta Bombs | Explosive | — | — | 6d10 (E) | 12 | — | — | Blast (2), Flame, Melta |
+| [Executor Pistol (Bolt)](../weapons/executor-pistol-bolt.md) | Pistol | 30m | S/2/– | 1d10+5 (X) | 4 | 8 | 1 Full | [Tearing](../qualities/tearing-quality.md) |
+| [Executor Pistol (Needle)](../weapons/executor-pistol-needle.md) | Pistol | 30m | S/–/– | 1d10 (R) | 0 | 6 | 1 Full | [Accurate](../qualities/accurate-quality.md), [Felling](../qualities/felling-quality.md) (1), [Toxic](../qualities/toxic-quality.md) (5) |
+| [Neuro-Gauntlet](../weapons/neuro-gauntlet.md) | Melee | — | — | 1d10+10 (R) | 8 | — | — | [Tearing](../qualities/tearing-quality.md), [Toxic](../qualities/toxic-quality.md) (3) |
+| [Power Sword](../weapons/power-sword.md) | Melee | — | — | 1d10+8 (E) | 6 | — | — | [Balanced](../qualities/balanced-quality.md), [Power Field](../qualities/power-field-quality.md) |
+| Melta Bombs | Explosive | — | — | 6d10 (E) | 12 | — | — | [Blast](../qualities/blast-quality.md) (2), [Flame](../qualities/flame-quality.md), [Melta](../qualities/melta-quality.md) |
 
 #### Special rules
 
 **Temple Assassin:** An Imperial Assassin has supreme physical and martial training, allowing him to re-roll on any Acrobatics or Athletics tests. Additionally, he has a number of additional Reactions each round equal to his Agility bonus (5) that can only be used to make Evasion tests. He can still only attempt to Evade a given attack once. At the GM’s discretion, this talent also allows him to attempt Evasion tests when they might not otherwise be possible, letting him Dodge massive explosions, a descending Warlord Titan’s foot, or an invisible psychic attack.
 
-**Eversor Combat Drugs:** The Eversor has autorig injectors filled with potent combat drugs designed to boost his performance. These injectors use minute amounts of extremely potent drugs (meaning he does not run out of drugs unless cut off from supplies for months). If he is ever killed, his body explodes from the biotoxins erupting from his metabolism, inflicting 2d10+5 Energy damage with the Blast (5) and Toxic qualities. At the beginning of each of his turns, he may choose one of the following effects:
+**Eversor Combat Drugs:** The Eversor has autorig injectors filled with potent combat drugs designed to boost his performance. These injectors use minute amounts of extremely potent drugs (meaning he does not run out of drugs unless cut off from supplies for months). If he is ever killed, his body explodes from the biotoxins erupting from his metabolism, inflicting 2d10+5 Energy damage with the [Blast](../qualities/blast-quality.md) (5) and [Toxic](../qualities/toxic-quality.md) qualities. At the beginning of each of his turns, he may choose one of the following effects:
 
 - **Hyper-metabolics:** The Eversor can perform one additional Full Action (or two additional Half Actions) this turn. He can still only perform one action with the Attack subtype this turn.
 - **Berserker-Slaught:** The Eversor gains the Brutal Charge (3) trait until the end of his turn. Until the end of his turn, whenever he uses the Charge action, he inflicts 1 additional hit on a target in range per degree of success after the first on the Weapon Skill test.

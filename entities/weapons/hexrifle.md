@@ -3,7 +3,7 @@ title: "Hexrifle"
 slug: hexrifle
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -17,7 +17,7 @@ class: ["Basic"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT The Soul Reaver | 111 | official | Basic | 180m | S/–/– | 1d10+1 I | 2 | 1 | 3 Full | Accurate, Felling (2) | 5 kg | Unique |
+| RT The Soul Reaver | 111 | official | Basic | 180m | S/–/– | 1d10+1 I | 2 | 1 | 3 Full | [Accurate](../qualities/accurate-quality.md), [Felling](../qualities/felling-quality.md) (2) | 5 kg | Unique |
 
 ## Description
 

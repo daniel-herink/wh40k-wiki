@@ -35,7 +35,7 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Monoblades | 1d10 R | 0 | Balanced |
+| Monoblades | 1d10 R | 0 | [Balanced](../qualities/balanced-quality.md) |
 
 ### Special rules
 

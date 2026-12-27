@@ -3,7 +3,7 @@ title: "Flail of Chastisement"
 slug: flail-of-chastisement
 type: weapon
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [rt, dh2]
 tags: [weapon, line-rt, line-dh2]
 sources:
@@ -18,8 +18,8 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|
-| RT Faith and Coin | 90 | official | Melee | 5m | 2d10+3 R | 0 | Flexible, Primitive, Sanctified, Snare, Tearing | 4 kg | Extremely Rare |
-| DH2 Enemies Within | 47 | official | Melee | – | 1d10+8 R | 2 | Crippling (2), Flexible, Primitive (8), Snare (2) | 3 kg | Rare |
+| RT Faith and Coin | 90 | official | Melee | 5m | 2d10+3 R | 0 | [Flexible](../qualities/flexible-quality.md), [Primitive](../qualities/primitive-quality.md), [Sanctified](../qualities/sanctified-quality.md), [Snare](../qualities/snare-quality.md), [Tearing](../qualities/tearing-quality.md) | 4 kg | Extremely Rare |
+| DH2 Enemies Within | 47 | official | Melee | – | 1d10+8 R | 2 | [Crippling](../qualities/crippling-quality.md) (2), [Flexible](../qualities/flexible-quality.md), [Primitive](../qualities/primitive-quality.md) (8), [Snare](../qualities/snare-quality.md) (2) | 3 kg | Rare |
 
 ## Description
 
@@ -29,7 +29,7 @@ _Source: RT Faith and Coin, p. 88_
 
 ### Dark Heresy (2nd ed.)
 
-Barbed with small hooks, the Flail of Chastisement slices at its victim’s flesh as he struggles to escape its constricting lash. A target who escapes from this weapon’s Snare quality is no longer affected by its Crippling quality.
+Barbed with small hooks, the Flail of Chastisement slices at its victim’s flesh as he struggles to escape its constricting lash. A target who escapes from this weapon’s [Snare](../qualities/snare-quality.md) quality is no longer affected by its [Crippling](../qualities/crippling-quality.md) quality.
 
 _Source: DH2 Enemies Within, p. 46_
 

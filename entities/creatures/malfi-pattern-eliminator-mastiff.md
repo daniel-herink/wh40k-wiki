@@ -36,8 +36,8 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| overcharged las-carbines | Basic | 60m | S/2/– | 1d10+4 E | 0 | — | — | Reliable |
-| Chainmaw | Melee | — | — | 1d5+5 R | 2 | — | — | Tearing |
+| overcharged las-carbines | Basic | 60m | S/2/– | 1d10+4 E | 0 | — | — | [Reliable](../qualities/reliable-quality.md) |
+| Chainmaw | Melee | — | — | 1d5+5 R | 2 | — | — | [Tearing](../qualities/tearing-quality.md) |
 
 ### Special rules
 

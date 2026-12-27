@@ -45,7 +45,7 @@ sources:
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| [Force Sword](../weapons/force-sword.md) | Melee | 1d10+7 (E) | 5 | Balanced, Force |
+| [Force Sword](../weapons/force-sword.md) | Melee | 1d10+7 (E) | 5 | [Balanced](../qualities/balanced-quality.md), [Force](../qualities/force-quality.md) |
 
 _Source: DH2 Core Rulebook, p. 406_
 

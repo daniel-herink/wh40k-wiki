@@ -3,7 +3,7 @@ title: "Heldrake"
 slug: heldrake
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [rt, bc, ow]
 tags: [creature, daemons-unaligned, line-rt, line-bc, line-ow]
 sources:
@@ -52,9 +52,9 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 | Weapon | Class | Range | RoF | Damage | Pen | Special |
 |---|---|---|---|---|---|---|
-| Hades autocannon | Heavy | 300m | 3/6/12 | 3d10+8 I | 6 | Storm |
-| baleflamer | Heavy | 45m | S/–/– | 2d10+3 E | 6 | Flame |
-| talons | Melee | — | — | 2d10+10 R | 6 | Tearing |
+| Hades autocannon | Heavy | 300m | 3/6/12 | 3d10+8 I | 6 | [Storm](../qualities/storm-quality.md) |
+| baleflamer | Heavy | 45m | S/–/– | 2d10+3 E | 6 | [Flame](../qualities/flame-quality.md) |
+| talons | Melee | — | — | 2d10+10 R | 6 | [Tearing](../qualities/tearing-quality.md) |
 | wings | Melee | — | — | 3d10+5 R | 6 | — |
 
 _Source: RT Twilight Crusade, p. 111_
@@ -93,10 +93,10 @@ _Source: RT Twilight Crusade, p. 111_
 
 | Weapon | Class | Range | RoF | Damage | Pen | Special |
 |---|---|---|---|---|---|---|
-| Hades autocannon | Heavy | 300m | 3/6/12 | 3d10+8 I | 6 | Devastating [4], Storm |
-| baleflamer | Heavy | 45m | S/–/– | 2d10+3 E | 6 | Bathed in Fire, Devastating [3], Flame, Spray |
-| talons | Melee | — | — | 2d10+10 R | 4 | Razor Sharp, Tearing |
-| wings | Melee | — | — | 3d10+5 R | 6 | Devastating [7], Meteoric Descent |
+| Hades autocannon | Heavy | 300m | 3/6/12 | 3d10+8 I | 6 | [Devastating](../qualities/devastating-quality.md) [4], [Storm](../qualities/storm-quality.md) |
+| baleflamer | Heavy | 45m | S/–/– | 2d10+3 E | 6 | Bathed in Fire, [Devastating](../qualities/devastating-quality.md) [3], [Flame](../qualities/flame-quality.md), [Spray](../qualities/spray-quality.md) |
+| talons | Melee | — | — | 2d10+10 R | 4 | [Razor Sharp](../qualities/razor-sharp-quality.md), [Tearing](../qualities/tearing-quality.md) |
+| wings | Melee | — | — | 3d10+5 R | 6 | [Devastating](../qualities/devastating-quality.md) [7], Meteoric Descent |
 
 #### Special rules
 
@@ -144,9 +144,9 @@ The same engine or mount under the rules for vehicles.
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| Baleflamer † | — | 50m | S/–/– | 2d10+15 E | 8 | — | — | Flame, Soul Blaze†, Spray, Warp Weapon |
-| Hades autocannon † | — | 200m | –/–/10 | 3d10+10 I | 6 | — | — | Proven [2] |
-| [Claws](../weapons/claw.md) | Melee | — | — | 2d10+12 R | 3 | — | — | Razor Sharp |
+| Baleflamer † | — | 50m | S/–/– | 2d10+15 E | 8 | — | — | [Flame](../qualities/flame-quality.md), Soul Blaze†, [Spray](../qualities/spray-quality.md), [Warp Weapon](../qualities/warp-weapon-quality.md) |
+| Hades autocannon † | — | 200m | –/–/10 | 3d10+10 I | 6 | — | — | [Proven](../qualities/proven-quality.md) [2] |
+| [Claws](../weapons/claw.md) | Melee | — | — | 2d10+12 R | 3 | — | — | [Razor Sharp](../qualities/razor-sharp-quality.md) |
 
 † One of the weapons joined by “or”.
 
@@ -158,7 +158,7 @@ A Heldrake possesses the Two-Weapon Wielder (Melee) and Ambidextrous Talents, an
 
 **Winged:** A Heldrake follows the rules for a vehicle with the Skimmer Vehicle Trait, but moves as if it possesses the Flyer Trait with a value equal to its Cruising Speed, rather than as a creature with the Hover Trait. Like a Walker, a Heldrake cannot take the Ram action, but can Charge.
 
-**Soul Blaze:** A target set alight by a baleflamer’s Flame Quality reduces the Damage he suffers for being on fire in subsequent Rounds by his Willpower Bonus instead of his Toughness Bonus (this Damage is not reduced by Armour, as usual). Additionally, he suffers a –10 penalty to the Willpower Test to act normally.
+**Soul Blaze:** A target set alight by a baleflamer’s [Flame](../qualities/flame-quality.md) Quality reduces the Damage he suffers for being on fire in subsequent Rounds by his Willpower Bonus instead of his Toughness Bonus (this Damage is not reduced by Armour, as usual). Additionally, he suffers a –10 penalty to the Willpower Test to act normally.
 
 _Source: OW No Surrender, p. 141_
 
@@ -190,9 +190,9 @@ _Source: OW No Surrender, p. 141_
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| Lesser baleflamer † | — | 30m | S/–/– | 1d10+12 E | 6 | — | — | Flame, Soul Blaze†, Spray, Warp Weapon |
-| [Reaper autocannon](../weapons/reaper-autocannon.md) † | — | 300m | S/4/– | 3d10+8 I | 6 | — | — | Reliable, Twin-Linked |
-| [Claws](../weapons/claw.md) | Melee | — | — | 2d10+10 R | 2 | — | — | Razor Sharp |
+| Lesser baleflamer † | — | 30m | S/–/– | 1d10+12 E | 6 | — | — | [Flame](../qualities/flame-quality.md), Soul Blaze†, [Spray](../qualities/spray-quality.md), [Warp Weapon](../qualities/warp-weapon-quality.md) |
+| [Reaper autocannon](../weapons/reaper-autocannon.md) † | — | 300m | S/4/– | 3d10+8 I | 6 | — | — | [Reliable](../qualities/reliable-quality.md), [Twin-Linked](../qualities/twin-linked-quality.md) |
+| [Claws](../weapons/claw.md) | Melee | — | — | 2d10+10 R | 2 | — | — | [Razor Sharp](../qualities/razor-sharp-quality.md) |
 
 † One of the weapons joined by “or”.
 
@@ -202,6 +202,6 @@ A newly-created Heldrake possesses the Two-Weapon Wielder (Melee) and Ambidextro
 
 **Winged:** A newly-created Heldrake follows the rules for a vehicle with the Skimmer Vehicle Trait, but moves as if it possesses the Flyer Trait with a value equal to its Cruising Speed, rather than as a creature with the Hover Trait. Like a Walker, a newly-created Heldrake cannot take the Ram action, but can Charge.
 
-**Soul Blaze:** A target set alight by a lesser baleflamer’s Flame Quality reduces the Damage he suffers for being on fire in subsequent Rounds by his Willpower Bonus instead of his Toughness Bonus (this Damage is not reduced by Armour, as usual). Additionally, he suffers a –10 penalty to the Willpower Test to act normally.
+**Soul Blaze:** A target set alight by a lesser baleflamer’s [Flame](../qualities/flame-quality.md) Quality reduces the Damage he suffers for being on fire in subsequent Rounds by his Willpower Bonus instead of his Toughness Bonus (this Damage is not reduced by Armour, as usual). Additionally, he suffers a –10 penalty to the Willpower Test to act normally.
 
 _Source: OW No Surrender, p. 141–142_

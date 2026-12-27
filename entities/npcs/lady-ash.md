@@ -3,7 +3,7 @@ title: "Lady Ash"
 slug: lady-ash
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [rt]
 tags: [npc, outlaws-and-renegades, line-rt]
 sources:
@@ -34,10 +34,10 @@ sources:
 
 **Armour:** [Xeno-mesh](../armour/xeno-mesh.md) suit (Arms 4, Body 4, Legs 4)
 
-**Gear:** Good-Craftsmanship clothes, photo-visor, Selenitepattern void suit, respirator
+**Gear:** [Good-Craftsmanship](../qualities/craftsmanship.md) clothes, photo-visor, Selenitepattern void suit, respirator
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| [Bolt pistol](../weapons/bolt-pistol.md) | 30m | S/2/– | 1d10+5 I | 4 | 8 | Full | Tearing |
+| [Bolt pistol](../weapons/bolt-pistol.md) | 30m | S/2/– | 1d10+5 I | 4 | 8 | Full | [Tearing](../qualities/tearing-quality.md) |
 
 _Source: RT Core Rulebook, p. 393_

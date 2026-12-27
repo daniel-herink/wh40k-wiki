@@ -3,7 +3,7 @@ title: "Magos Xenologis Erlan Klute"
 slug: magos-xenologis-erlan-klute
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [npc, people-of-the-imperium, line-dw]
 sources:
@@ -38,8 +38,8 @@ sources:
 
 | Weapon | Class | Range | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| Concealed Hand [Flamer](../weapons/flamer.md) built into right palm | Pistol | 10m | — | 3 | 4 | 2 Full | S/–/– E, Flame |
-| Concealed [Plasma Pistol](../weapons/plasma-pistol.md) built into left palm | Pistol | 30m | — | 8 | 12 | 3 Full | S/2/– E, Volatile |
+| Concealed Hand [Flamer](../weapons/flamer.md) built into right palm | Pistol | 10m | — | 3 | 4 | 2 Full | S/–/– E, [Flame](../qualities/flame-quality.md) |
+| Concealed [Plasma Pistol](../weapons/plasma-pistol.md) built into left palm | Pistol | 30m | — | 8 | 12 | 3 Full | S/2/– E, [Volatile](../qualities/volatile-quality.md) |
 
 _Source: DW The Jericho Reach, p. 236_
 

@@ -3,7 +3,7 @@ title: "Demagogue of Mammon"
 slug: demagogue-of-mammon
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [creature, heretics-and-cultists, line-bc]
 sources:
@@ -38,7 +38,7 @@ sources:
 
 **Threat Rating:** Troop
 
-**Weapons:** Primitive and/or improvised hand weapons. Select Demagogues can be armed with an array of more advanced weapons chosen from any Black Crusade Armoury, but in almost every instance of this, the weapons will be of Poor Craftsmanship
+**Weapons:** Primitive and/or improvised hand weapons. Select Demagogues can be armed with an array of more advanced weapons chosen from any Black Crusade Armoury, but in almost every instance of this, the weapons will be of [Poor Craftsmanship](../qualities/craftsmanship.md)
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|

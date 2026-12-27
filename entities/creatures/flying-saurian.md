@@ -3,7 +3,7 @@ title: "Flying Saurian"
 slug: flying-saurian
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [creature, beasts-and-monsters, line-bc]
 sources:
@@ -39,7 +39,7 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Bite | 1d10+6 R | 2 | Toxic |
+| Bite | 1d10+6 R | 2 | [Toxic](../qualities/toxic-quality.md) |
 | Claws | 1d10+6 R | 0 | — |
 
 ### Special rules

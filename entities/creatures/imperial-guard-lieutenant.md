@@ -3,7 +3,7 @@ title: "Imperial Guard Lieutenant"
 slug: imperial-guard-lieutenant
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [ow]
 tags: [creature, people-of-the-imperium, line-ow]
 sources:
@@ -52,10 +52,10 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Bolt pistol](../weapons/bolt-pistol.md) | Pistol | 30m | S/2/– | 1d10+5 X | 4 | 8 | Full | Tearing |
-| [chainsword](../weapons/chainsword.md) | Melee | — | — | 1d10+5 R | 2 | — | — | Balanced, Tearing |
+| [Bolt pistol](../weapons/bolt-pistol.md) | Pistol | 30m | S/2/– | 1d10+5 X | 4 | 8 | Full | [Tearing](../qualities/tearing-quality.md) |
+| [chainsword](../weapons/chainsword.md) | Melee | — | — | 1d10+5 R | 2 | — | — | [Balanced](../qualities/balanced-quality.md), [Tearing](../qualities/tearing-quality.md) |
 | [combat knife](../weapons/combat-knife.md) | Melee/Thrown | — | — | 1d5+3 R | 0 | — | — | — |
-| [frag grenades](../gear/grenades-and-missiles.md#frag-grenade) | Thrown | 9m | S/–/– | 2d10 X | 0 | 1 | — | Blast [3] |
+| [frag grenades](../gear/grenades-and-missiles.md#frag-grenade) | Thrown | 9m | S/–/– | 2d10 X | 0 | 1 | — | [Blast](../qualities/blast-quality.md) [3] |
 
 _Source: OW Final Testament, p. 128_
 
@@ -93,10 +93,10 @@ _Source: OW Final Testament, p. 128_
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Bolt pistol](../weapons/bolt-pistol.md) | Pistol | 30m | S/2/– | 1d10+5 X | 4 | 8 | Full | Tearing |
-| [chainsword](../weapons/chainsword.md) | Melee | — | — | 1d10+5 R | 2 | — | — | Balanced, Tearing |
+| [Bolt pistol](../weapons/bolt-pistol.md) | Pistol | 30m | S/2/– | 1d10+5 X | 4 | 8 | Full | [Tearing](../qualities/tearing-quality.md) |
+| [chainsword](../weapons/chainsword.md) | Melee | — | — | 1d10+5 R | 2 | — | — | [Balanced](../qualities/balanced-quality.md), [Tearing](../qualities/tearing-quality.md) |
 | [combat knife](../weapons/combat-knife.md) | Melee | — | — | 1d5+3 R | 0 | — | — | — |
-| [frag grenades](../gear/grenades-and-missiles.md#frag-grenade) | Thrown | 9m | S/–/– | 2d10 X | 0 | 1 | — | Blast [3] |
+| [frag grenades](../gear/grenades-and-missiles.md#frag-grenade) | Thrown | 9m | S/–/– | 2d10 X | 0 | 1 | — | [Blast](../qualities/blast-quality.md) [3] |
 
 _Source: OW No Surrender, p. 125_
 

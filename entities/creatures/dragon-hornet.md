@@ -35,7 +35,7 @@ sources:
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
 | Bite | 2d10+8 | — | — |
-| tail lash | 1d10+10 | — | Toxic |
+| tail lash | 1d10+10 | — | [Toxic](../qualities/toxic-quality.md) |
 
 ### Special rules
 

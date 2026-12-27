@@ -37,8 +37,8 @@ sources:
 
 | Weapon | Mounting | Facing | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|---|
-| Whirlwind missile launcher (Vengeance) | Turret | All | 300m | S/–/– | 3d10+5 X | 6 | 10 | 2 Full | Blast [10] |
-| Whirlwind missile launcher (Castellan) | Turret | All | 300m | S/–/– | 2d10+5 E | 4 | 10 | 2 Full | Blast [10], Tearing |
+| Whirlwind missile launcher (Vengeance) | Turret | All | 300m | S/–/– | 3d10+5 X | 6 | 10 | 2 Full | [Blast](../qualities/blast-quality.md) [10] |
+| Whirlwind missile launcher (Castellan) | Turret | All | 300m | S/–/– | 2d10+5 E | 4 | 10 | 2 Full | [Blast](../qualities/blast-quality.md) [10], [Tearing](../qualities/tearing-quality.md) |
 | Whirlwind missile launcher (Hyperios) | Turret | All | 500m | S/–/– | 4d10+15 X | 8 | 10 | 2 Full | — |
 
 *Castellan Missiles may set targets on fire like a Flame weapon (see page 260 in the DEATHWATCH Rulebook)

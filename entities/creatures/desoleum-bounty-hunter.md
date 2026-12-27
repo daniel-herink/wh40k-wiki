@@ -43,7 +43,7 @@ sources:
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
 | [Hand Cannon](../weapons/hand-cannon.md) | Pistol | 35m | S/–/– | 1d10+4 (I) | 5 | 5 | 2 Full | — |
-| [Chainsword](../weapons/chainsword.md) | Melee | — | — | 1d10+5 (R) | 2 | — | — | Balanced, Tearing |
+| [Chainsword](../weapons/chainsword.md) | Melee | — | — | 1d10+5 (R) | 2 | — | — | [Balanced](../qualities/balanced-quality.md), [Tearing](../qualities/tearing-quality.md) |
 
 ### Special rules
 

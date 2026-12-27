@@ -36,7 +36,7 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| Pneumowrench | — | — | 1d10+5 I | — | — | — | Primitive |
+| Pneumowrench | — | — | 1d10+5 I | — | — | — | [Primitive](../qualities/primitive-quality.md) |
 | [autogun](../weapons/autogun.md) | 90m | S/3/10 | 1d10+3 I | 0 | 30 | Full | — |
 
 ### Special rules

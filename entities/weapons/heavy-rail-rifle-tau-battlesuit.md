@@ -18,7 +18,7 @@ class: ["Heavy"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT Tau Character Guide (as “Heavy Rail Rifle”) | 36 | official | Heavy | 300m | S/–/– | 4d10+8 I | 12 | 12 | 2 Full | Felling, Proven (3), Tearing | 60 kg | Near Unique |
+| RT Tau Character Guide (as “Heavy Rail Rifle”) | 36 | official | Heavy | 300m | S/–/– | 4d10+8 I | 12 | 12 | 2 Full | [Felling](../qualities/felling-quality.md), [Proven](../qualities/proven-quality.md) (3), [Tearing](../qualities/tearing-quality.md) | 60 kg | Near Unique |
 
 ## Mounted on
 

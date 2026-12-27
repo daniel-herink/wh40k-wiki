@@ -3,7 +3,7 @@ title: "Chaos Space Marine"
 slug: chaos-space-marine
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [rt, dw, ow]
 tags: [creature, chaos-space-marines, line-rt, line-dw, line-ow]
 sources:
@@ -51,14 +51,14 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| Legion [Bolt Pistol](../weapons/bolt-pistol.md) | 30m | S/2/– | 1d10+11 X | 4 | 8 | Full | Reliable, Tearing |
-| Legion Bolter | 100m | S/3/– | 1d10+11 X | 4 | 24 | Full | Reliable, Tearing |
-| Legion Chain Sword | — | — | 1d10+17 R | 2 | — | — | Balanced, Tearing |
-| Legion [Frag Grenades](../gear/grenades-and-missiles.md#frag-grenade) | — | S/–/– | 2d10 X | 0 | — | — | SBx3, Blast [5] |
-| Legion Heavy Bolter | 150m | –/–/6 | 1d10+14 X | 5 | 60 | Full | Tearing |
-| Legion [Plasma Cannon](../weapons/plasma-cannon.md) | 150m | S/–/– | 2d10+14 E | 10 | 16 | 5 Full | Blast (3), Overheat |
-| Legion Multi-Melta | 60m | S/–/– | 2d10+18 E | 12 | 10 | 2 Full | Blast [1] |
-| Legion Heavy [Flamer](../weapons/flamer.md) | 30 | S/–/– | 1d10+14 E | 6 | 15 | 2 Full | Flame |
+| Legion [Bolt Pistol](../weapons/bolt-pistol.md) | 30m | S/2/– | 1d10+11 X | 4 | 8 | Full | [Reliable](../qualities/reliable-quality.md), [Tearing](../qualities/tearing-quality.md) |
+| Legion Bolter | 100m | S/3/– | 1d10+11 X | 4 | 24 | Full | [Reliable](../qualities/reliable-quality.md), [Tearing](../qualities/tearing-quality.md) |
+| Legion Chain Sword | — | — | 1d10+17 R | 2 | — | — | [Balanced](../qualities/balanced-quality.md), [Tearing](../qualities/tearing-quality.md) |
+| Legion [Frag Grenades](../gear/grenades-and-missiles.md#frag-grenade) | — | S/–/– | 2d10 X | 0 | — | — | SBx3, [Blast](../qualities/blast-quality.md) [5] |
+| Legion Heavy Bolter | 150m | –/–/6 | 1d10+14 X | 5 | 60 | Full | [Tearing](../qualities/tearing-quality.md) |
+| Legion [Plasma Cannon](../weapons/plasma-cannon.md) | 150m | S/–/– | 2d10+14 E | 10 | 16 | 5 Full | [Blast](../qualities/blast-quality.md) (3), [Overheat](../qualities/overheats-quality.md) |
+| Legion Multi-Melta | 60m | S/–/– | 2d10+18 E | 12 | 10 | 2 Full | [Blast](../qualities/blast-quality.md) [1] |
+| Legion Heavy [Flamer](../weapons/flamer.md) | 30 | S/–/– | 1d10+14 E | 6 | 15 | 2 Full | [Flame](../qualities/flame-quality.md) |
 
 #### Special rules
 
@@ -98,10 +98,10 @@ _Source: RT Warpstorm 3: Fallen Suns, p. 62_
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| [Astartes Bolt Pistol](../weapons/astartes-bolt-pistol.md) | 30m | S/3/– | 2d10+5 X | 5 | 12 | Full | Tearing |
-| [Astartes Bolter](../weapons/astartes-bolter-godwyn.md) | 100m | S/2/4 | 2d10+5 X | 5 | 28 | Full | Tearing |
+| [Astartes Bolt Pistol](../weapons/astartes-bolt-pistol.md) | 30m | S/3/– | 2d10+5 X | 5 | 12 | Full | [Tearing](../qualities/tearing-quality.md) |
+| [Astartes Bolter](../weapons/astartes-bolter-godwyn.md) | 100m | S/2/4 | 2d10+5 X | 5 | 28 | Full | [Tearing](../qualities/tearing-quality.md) |
 | Astartes Combat Blade | — | — | 1d10+14 R | 2 | — | — | — |
-| [Astartes Chainsword](../weapons/astartes-chainsword.md) | — | — | 1d10+14 R | 4 | — | — | Balanced, Tearing |
+| [Astartes Chainsword](../weapons/astartes-chainsword.md) | — | — | 1d10+14 R | 4 | — | — | [Balanced](../qualities/balanced-quality.md), [Tearing](../qualities/tearing-quality.md) |
 
 _Source: DW Core Rulebook, p. 364_
 
@@ -145,13 +145,13 @@ _Source: DW Core Rulebook, p. 364_
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| Legion bolter | — | 100m | S/3/– | 1d10+9 X | 4 | 28 | Full | Tearing |
-| legion [bolt pistol](../weapons/bolt-pistol.md) | Pistol | 30m | S/2/– | 1d10+9 X | 4 | 24 | Full | Tearing |
-| ritual combat knife | Melee | — | — | 1d10+10 R | 0 | — | — | Balanced |
-| legion [chainsword](../weapons/chainsword.md) | Melee | — | — | 1d10+11 R | 3 | — | — | Balanced, Tearing |
-| legion chainaxe | Melee | — | — | 1d10+13 R | 3 | — | — | Tearing |
-| legion power sword | Melee | — | — | 1d10+14 E | — | — | — | Balanced, Power Field |
-| [frag grenades](../gear/grenades-and-missiles.md#frag-grenade) | Thrown | 30m | S/–/– | 2d10 X | 0 | 1 | — | Blast [3] |
+| Legion bolter | — | 100m | S/3/– | 1d10+9 X | 4 | 28 | Full | [Tearing](../qualities/tearing-quality.md) |
+| legion [bolt pistol](../weapons/bolt-pistol.md) | Pistol | 30m | S/2/– | 1d10+9 X | 4 | 24 | Full | [Tearing](../qualities/tearing-quality.md) |
+| ritual combat knife | Melee | — | — | 1d10+10 R | 0 | — | — | [Balanced](../qualities/balanced-quality.md) |
+| legion [chainsword](../weapons/chainsword.md) | Melee | — | — | 1d10+11 R | 3 | — | — | [Balanced](../qualities/balanced-quality.md), [Tearing](../qualities/tearing-quality.md) |
+| legion chainaxe | Melee | — | — | 1d10+13 R | 3 | — | — | [Tearing](../qualities/tearing-quality.md) |
+| legion power sword | Melee | — | — | 1d10+14 E | — | — | — | [Balanced](../qualities/balanced-quality.md), [Power Field](../qualities/power-field-quality.md) |
+| [frag grenades](../gear/grenades-and-missiles.md#frag-grenade) | Thrown | 30m | S/–/– | 2d10 X | 0 | 1 | — | [Blast](../qualities/blast-quality.md) [3] |
 | [krak grenades](../gear/grenades-and-missiles.md#krak-grenade) | Thrown | 30m | S/–/– | 2d10+8 X | 6 | 1 | — | — |
 
 _Source: OW Enemies of the Imperium, p. 116_

@@ -3,7 +3,7 @@ title: "Flensing Blade"
 slug: flensing-blade
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [bc]
 tags: [weapon, line-bc]
 sources:
@@ -17,7 +17,7 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|
-| BC Core Rulebook | 165 | official | Melee | — | 1d10+5 R | 3 | Razor Sharp, Balanced | 2 kg | Extremely Rare |
+| BC Core Rulebook | 165 | official | Melee | — | 1d10+5 R | 3 | [Razor Sharp](../qualities/razor-sharp-quality.md), [Balanced](../qualities/balanced-quality.md) | 2 kg | Extremely Rare |
 
 ## Description
 

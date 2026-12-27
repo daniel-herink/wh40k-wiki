@@ -3,7 +3,7 @@ title: "Sanctarch Ruler"
 slug: sanctarch-ruler
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [rt]
 tags: [creature, people-of-the-imperium, line-rt]
 sources:
@@ -34,11 +34,11 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Staff of Office | 1d10+3 I | 0: Balanced | Primitive |
+| Staff of Office | 1d10+3 I | 0: Balanced | [Primitive](../qualities/primitive-quality.md) |
 
 ### Special rules
 
-**Blessings of the Maiden:** The human inhabitants of the Dread Pearl have been altered and evolved by their environment. In addition to a very long life-cycle, the Sanctarch may re-roll any failed Toughness Test, regardless of its source, and is immune to the Toxic quality.
+**Blessings of the Maiden:** The human inhabitants of the Dread Pearl have been altered and evolved by their environment. In addition to a very long life-cycle, the Sanctarch may re-roll any failed Toughness Test, regardless of its source, and is immune to the [Toxic](../qualities/toxic-quality.md) quality.
 
 **Staff of Office:** The Sanctarch Ruler carries a long, twisted staff made of living coral. As a symbol of authority, the Sanctarch ruler can re-roll any failed Command Tests involving the Sanctarchs as long as he hold it in his grasp.
 

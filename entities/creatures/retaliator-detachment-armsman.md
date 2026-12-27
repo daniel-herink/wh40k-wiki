@@ -37,7 +37,7 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| Auto-Shotgun | 30m | S/3/– | 1d10+4 I | — | 30 | 3 Full | Scatter |
+| Auto-Shotgun | 30m | S/3/– | 1d10+4 I | — | 30 | 3 Full | [Scatter](../qualities/scatter-quality.md) |
 | Mono-cutlass | — | — | 1d10+3 R | 2 | — | — | — |
 
 _Source: RT Hostile Acquisitions, p. 93_

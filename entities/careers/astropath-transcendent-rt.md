@@ -3,7 +3,7 @@ title: "Astropath Transcendent (RT)"
 slug: astropath-transcendent-rt
 type: career
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt]
 tags: [career, career-path, line-rt]
 sources:
@@ -32,7 +32,7 @@ _Source: RT Core Rulebook, p. 49_
 
 **Starting Talents:** Pistol Weapon Training (Universal), Heightened Senses (Sound), Psy Rating 2.
 
-**Starting Gear:** Best-Craftsmanship laspistol or best-Craftsmanship stub automatic. Best-Craftsmanship mono-sword or common-Craftsmanship shock staff. Guard flak armour. Charm, void suit, micro-bead, psy-focus.
+**Starting Gear:** [Best-Craftsmanship](../qualities/craftsmanship.md) laspistol or best-Craftsmanship stub automatic. Best-Craftsmanship mono-sword or common-Craftsmanship shock staff. Guard flak armour. Charm, void suit, micro-bead, psy-focus.
 
 _Source: RT Core Rulebook, p. 50_
 

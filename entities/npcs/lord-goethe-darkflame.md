@@ -3,7 +3,7 @@ title: "Lord Goethe Darkflame"
 slug: lord-goethe-darkflame
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [npc, chaos-space-marines, line-dw]
 sources:
@@ -38,12 +38,12 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| Chaos Space Marine Lightning Claw | Melee | — | — | 1d10+20 E | 8 | — | — | Powerfield, Proven [4] |
-| Chaos Space Marine Heavy [Flamer](../weapons/flamer.md) | Heavy | 30m | S/–/– | 1d10+12 E | 6 | 10 | 2 Full | Flame |
+| Chaos Space Marine Lightning Claw | Melee | — | — | 1d10+20 E | 8 | — | — | [Powerfield](../qualities/power-field-quality.md), [Proven](../qualities/proven-quality.md) [4] |
+| Chaos Space Marine Heavy [Flamer](../weapons/flamer.md) | Heavy | 30m | S/–/– | 1d10+12 E | 6 | 10 | 2 Full | [Flame](../qualities/flame-quality.md) |
 
 ### Special rules
 
-**Proven:** Weapons with the Proven Quality have a minimum damage die result equal to the rating. Thus, a weapon with the Proven (4) Weapon Quality has a minimum result of 4 for all damage dice. These dice are not rerolled; any result lower than the rating is considered to instead be equal to the rating.
+**Proven:** Weapons with the [Proven](../qualities/proven-quality.md) Quality have a minimum damage die result equal to the rating. Thus, a weapon with the [Proven](../qualities/proven-quality.md) (4) Weapon Quality has a minimum result of 4 for all damage dice. These dice are not rerolled; any result lower than the rating is considered to instead be equal to the rating.
 
 _Source: DW The Emperor's Chosen, p. 141_
 

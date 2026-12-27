@@ -3,7 +3,7 @@ title: "Drecarus"
 slug: drecarus
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [rt]
 tags: [npc, dark-eldar, line-rt]
 sources:
@@ -42,12 +42,12 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| custom stinger pistols | Pistol | 30m | S/–/– | 1d10+8 R | 3 | 18 | 2 Full | Felling [2], Toxic |
-| [reaver’s fang](../weapons/reavers-fang.md) | Melee | — | — | 2d5+9 R | 2 | — | — | Felling [2], Tearing, Toxic |
+| custom stinger pistols | Pistol | 30m | S/–/– | 1d10+8 R | 3 | 18 | 2 Full | [Felling](../qualities/felling-quality.md) [2], [Toxic](../qualities/toxic-quality.md) |
+| [reaver’s fang](../weapons/reavers-fang.md) | Melee | — | — | 2d5+9 R | 2 | — | — | [Felling](../qualities/felling-quality.md) [2], [Tearing](../qualities/tearing-quality.md), [Toxic](../qualities/toxic-quality.md) |
 
 ### Special rules
 
-**Binary Toxin:** Drecarus’ pistols are loaded with poisons that are virulent enough in their own right, but which in combination cause far more spectacular and gruesome results. If a creature is wounded by both of Drecarus’ stinger pistols in the same turn and fails both Toughness Tests from their Toxic Quality, then ignore the weapons’ normal Toxic Damage—instead, the victim suffers 2d10+5 Explosive Damage that ignores Armour and Toughness, and must roll on Table 5–5: Hallucinogen Effects on page 126 of the ROGUE TRADER Core Rulebook.
+**Binary Toxin:** Drecarus’ pistols are loaded with poisons that are virulent enough in their own right, but which in combination cause far more spectacular and gruesome results. If a creature is wounded by both of Drecarus’ stinger pistols in the same turn and fails both Toughness Tests from their [Toxic](../qualities/toxic-quality.md) Quality, then ignore the weapons’ normal Toxic Damage—instead, the victim suffers 2d10+5 Explosive Damage that ignores Armour and Toughness, and must roll on Table 5–5: Hallucinogen Effects on page 126 of the ROGUE TRADER Core Rulebook.
 
 _Source: RT The Soul Reaver, p. 121_
 

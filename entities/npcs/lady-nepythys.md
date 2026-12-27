@@ -47,7 +47,7 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Axon Razors disguised as feather quills | 1d5 R | 4 | Crippling 5, Razor Sharp |
+| Axon Razors disguised as feather quills | 1d5 R | 4 | [Crippling](../qualities/crippling-quality.md) 5, [Razor Sharp](../qualities/razor-sharp-quality.md) |
 | [Q’Sal Glass Dagger](../weapons/qsal-glass-dagger.md) | — | — | see page 166 of the Black Crusade Core Rulebook |
 
 _Source: BC Tome of Fate, p. 143_

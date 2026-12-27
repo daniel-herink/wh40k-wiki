@@ -3,7 +3,7 @@ title: "Krootor"
 slug: krootor
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [creature, tau-empire, line-bc]
 sources:
@@ -40,7 +40,7 @@ sources:
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| Bite | Melee | 1d10+9 R | 1 | Toxic [2] |
+| Bite | Melee | 1d10+9 R | 1 | [Toxic](../qualities/toxic-quality.md) [2] |
 
 ### Special rules
 

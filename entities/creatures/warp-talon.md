@@ -3,7 +3,7 @@ title: "Warp Talon"
 slug: warp-talon
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [creature, chaos-space-marines, line-bc]
 sources:
@@ -42,7 +42,7 @@ sources:
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| lightning claws | Melee | 1d10+16 E | 8 | Power Field, Proven [4], Special |
+| lightning claws | Melee | 1d10+16 E | 8 | [Power Field](../qualities/power-field-quality.md), [Proven](../qualities/proven-quality.md) [4], Special |
 
 ### Special rules
 

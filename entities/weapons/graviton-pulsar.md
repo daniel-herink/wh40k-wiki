@@ -3,7 +3,7 @@ title: "Graviton Pulsar"
 slug: graviton-pulsar
 type: weapon
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt]
 tags: [weapon, line-rt, fan-made]
 authority: fan
@@ -20,7 +20,7 @@ class: ["Moirax"]
 
 | Source | Page | Authority | Mode | Class | Range | RoF | Dam | Pen | Special | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|
-| RT The Fringe is Yours | 96 | fan | – | Moirax | 100m | S/-/- | 2d10+10I | 10 | Blast (5), Graviton | Unique |
+| RT The Fringe is Yours | 96 | fan | – | Moirax | 100m | S/-/- | 2d10+10I | 10 | [Blast](../qualities/blast-quality.md) (5), [Graviton](../qualities/graviton-quality.md) | Unique |
 
 ## Description
 

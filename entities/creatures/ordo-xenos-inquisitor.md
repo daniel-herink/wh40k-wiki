@@ -39,7 +39,7 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Power sword](../weapons/power-sword.md) | — | — | — | 1d10+8 E | 5 | — | — | Power Field, Balanced |
+| [Power sword](../weapons/power-sword.md) | — | — | — | 1d10+8 E | 5 | — | — | [Power Field](../qualities/power-field-quality.md), [Balanced](../qualities/balanced-quality.md) |
 | Stripped Down Conversion Beamers | Pistol | 50m | S/–/– | 1d10+2 E | 2 | 8 | 2 Full | At between 10-30 metres range, the weapon deals 1d10+7 E damage with a Pen 4, at 30-50 metres range, the weapon deals 2d10+7 E damage with a Pen of 6, at longer ranges the weapon deals 3d10+7 E damage with a Pen of 10 and Blast [2] |
 
 _Source: RT Hostile Acquisitions, p. 128_

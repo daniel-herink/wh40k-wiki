@@ -3,7 +3,7 @@ title: "Hollowkynd"
 slug: hollowkynd
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [creature, daemons-unaligned, line-bc]
 sources:
@@ -39,15 +39,15 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Special |
 |---|---|---|---|---|---|
-| Encoded static discharge | 30m | S/3/– | 1d10+10 E | 4 | Haywire [2], Shocking |
-| metal limbs | — | — | 1d10+8 R | 0 | Concussive [1], Tearing |
+| Encoded static discharge | 30m | S/3/– | 1d10+10 E | 4 | [Haywire](../qualities/haywire-quality.md) [2], [Shocking](../qualities/shocking-quality.md) |
+| metal limbs | — | — | 1d10+8 R | 0 | [Concussive](../qualities/concussive-quality.md) [1], [Tearing](../qualities/tearing-quality.md) |
 
 ### Special rules
 
 **Binary Wail:** As a Standard Action, a Hollowkynd may issue a Binary Wail, affecting all enemies within 30 metres. The Hollowkynd may choose one of the following effects:
 
 - The Hollowkynd makes an Opposed Tech-Use Test to take over control of any servitor. The servitor may act immediately and is under the Hollowkynd’s control until the servitor is deactivated or the Hollowkynd is slain.
-- The Hollowkynd makes an Opposed Tech-Use Test against enemy foes to Jam any and all of their ranged weapons that do not possess the Reliable Quality within the affected area.
+- The Hollowkynd makes an Opposed Tech-Use Test against enemy foes to Jam any and all of their ranged weapons that do not possess the [Reliable](../qualities/reliable-quality.md) Quality within the affected area.
 - The Hollowkynd makes an Opposed Tech-Use Test to Stun any creature with one or more appropriate cybernetic implants (i.e., Logis Implant, Cerebral Implant, etc.) or any creature with the Machine Trait for 1d5 Rounds. Alternatively, instead of causing the Stun effect, the Hollowkynd can choose to afflict the affected creature with Hallucinogenic Effects (see page 150 in the Black Crusade Core Rulebook). The Hollowkynd affects the entire area with a Haywire Field Effect (see page 151 in the Black Crusade Core Rulebook). Against normal technology, a Hollowkynd using its Binary Wail has the same effect as a Scrap Code Generator (see page 186 in the Black Crusade Core Rulebook).
 
 _Source: BC Tome of Fate, p. 93_

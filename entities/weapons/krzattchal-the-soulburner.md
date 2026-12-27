@@ -3,7 +3,7 @@ title: "Krz'at'tchal the Soulburner"
 slug: krzattchal-the-soulburner
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [bc]
 tags: [weapon, line-bc]
 sources:
@@ -17,10 +17,10 @@ class: ["Basic"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Special | Wt |
 |---|---|---|---|---|---|---|---|---|---|
-| BC Core Rulebook | 203 | official | Basic | 30m | S/–/– | 1d10+8 E | 8 | Flame, Reliable, Spray, Warp Weapon | 6 kg |
+| BC Core Rulebook | 203 | official | Basic | 30m | S/–/– | 1d10+8 E | 8 | [Flame](../qualities/flame-quality.md), [Reliable](../qualities/reliable-quality.md), [Spray](../qualities/spray-quality.md), [Warp Weapon](../qualities/warp-weapon-quality.md) | 6 kg |
 
 ## Description
 
-Once a weapon proudly serving the Imperial Guard many thousands of years ago, the flamer now known as Krz’at’tchal has been a daemon weapon for so long that it barely remembers existence beyond the bizarre flesh and steel of its prison. Once a Flamer of Tzeentch, the daemon now projects its many-coloured flames through the mutated nozzle of the flamer it calls home. Krz’at’tchal is a Flamer with a Willpower of 40, a Binding Strength of 2, and the Mutating and Warp Fire attributes, granting the weapon the Reliable and Warp Weapon qualities, and forcing all creatures wounded by the weapon to make a Challenging (+0) Toughness Test or begin to mutate.
+Once a weapon proudly serving the Imperial Guard many thousands of years ago, the flamer now known as Krz’at’tchal has been a daemon weapon for so long that it barely remembers existence beyond the bizarre flesh and steel of its prison. Once a Flamer of Tzeentch, the daemon now projects its many-coloured flames through the mutated nozzle of the flamer it calls home. Krz’at’tchal is a Flamer with a Willpower of 40, a Binding Strength of 2, and the Mutating and Warp Fire attributes, granting the weapon the [Reliable](../qualities/reliable-quality.md) and [Warp Weapon](../qualities/warp-weapon-quality.md) qualities, and forcing all creatures wounded by the weapon to make a Challenging (+0) Toughness Test or begin to mutate.
 
 _Source: BC Core Rulebook, p. 203 (described under “Krz’at’tchal”)_

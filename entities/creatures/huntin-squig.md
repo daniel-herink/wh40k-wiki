@@ -36,7 +36,7 @@ sources:
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| Bite | Melee | 1d10+5 R | 0 | Tearing |
+| Bite | Melee | 1d10+5 R | 0 | [Tearing](../qualities/tearing-quality.md) |
 
 _Source: RT Stars of Inequity, p. 78_
 

@@ -3,7 +3,7 @@ title: "Ripper Clip"
 slug: ripper-clip
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -17,7 +17,7 @@ class: ["Pistol"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 The Inquisitor's Handbook | 122 | official | Pistol | 20m | –/–/6 | 1d10+2 I | 0 | 12 | Full | Inaccurate, Unreliable | 3 kg | 40 | Scarce |
+| DH1 The Inquisitor's Handbook | 122 | official | Pistol | 20m | –/–/6 | 1d10+2 I | 0 | 12 | Full | [Inaccurate](../qualities/inaccurate-quality.md), [Unreliable](../qualities/unreliable-quality.md) | 3 kg | 40 | Scarce |
 
 ## Description
 

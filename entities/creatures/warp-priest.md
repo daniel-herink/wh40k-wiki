@@ -45,7 +45,7 @@ sources:
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| [Force Staff](../weapons/force-staff.md) | Melee | 1d10+8 (E) | 6 | Force |
+| [Force Staff](../weapons/force-staff.md) | Melee | 1d10+8 (E) | 6 | [Force](../qualities/force-quality.md) |
 
 ### Special rules
 

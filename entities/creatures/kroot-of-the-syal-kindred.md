@@ -3,7 +3,7 @@ title: "Kroot of the Syal Kindred"
 slug: kroot-of-the-syal-kindred
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [creature, tau-empire, line-dw]
 sources:
@@ -33,13 +33,13 @@ sources:
 
 **Traits:** [Eaters of the Dead](../traits/eaters-of-the-dead.md), [Fieldcraft](../traits/fieldcraft-trait.md), [Natural Weapon](../traits/natural-weapons.md) (Beak), [Stalker](../traits/stalker-trait.md), [Unnatural Strength](../traits/unnatural-characteristic.md) (x2), [Unnatural Perception](../traits/unnatural-characteristic.md) (x2)
 
-**Gear:** Trophies and talismans, tranquiliser needle ammunition—the weapon loses the Toxic quality but requires anyone who takes Damage from it to make a Challenging (+0) Toughness Test or fall unconscious)
+**Gear:** Trophies and talismans, tranquiliser needle ammunition—the weapon loses the [Toxic](../qualities/toxic-quality.md) quality but requires anyone who takes Damage from it to make a Challenging (+0) Toughness Test or fall unconscious)
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| Syal hunting monoblades | — | — | 1d10+17 R | 3 | — | — | Balanced |
+| Syal hunting monoblades | — | — | 1d10+17 R | 3 | — | — | [Balanced](../qualities/balanced-quality.md) |
 | Kroot beak | — | — | 1d5+10 R | 0 | — | — | — |
-| Needle Rifle with Laser Sight | 180m | S/–/– | 1d10 R | 0 | 6 | 2 Full | Accurate, Toxic |
+| Needle Rifle with Laser Sight | 180m | S/–/– | 1d10 R | 0 | 6 | 2 Full | [Accurate](../qualities/accurate-quality.md), [Toxic](../qualities/toxic-quality.md) |
 
 ### Special rules
 

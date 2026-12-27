@@ -44,8 +44,8 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Chainsword](../weapons/chainsword.md) | Melee | — | — | 1d10+7 R | 2 | — | — | Balanced, Tearing |
-| [chainaxe](../weapons/chain-axe.md) | Melee | — | — | 1d10+9 R | 2 | — | — | Tearing |
+| [Chainsword](../weapons/chainsword.md) | Melee | — | — | 1d10+7 R | 2 | — | — | [Balanced](../qualities/balanced-quality.md), [Tearing](../qualities/tearing-quality.md) |
+| [chainaxe](../weapons/chain-axe.md) | Melee | — | — | 1d10+9 R | 2 | — | — | [Tearing](../qualities/tearing-quality.md) |
 | [hand cannon](../weapons/hand-cannon.md) with amputator rounds | Pistol | 35m | S/2/– | 1d10+6 I | 2 | 8 | 2 Full | — |
 
 _Source: BC Tome of Blood, p. 141_

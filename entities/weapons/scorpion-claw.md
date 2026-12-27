@@ -3,7 +3,7 @@ title: "Scorpion Claw"
 slug: scorpion-claw
 type: weapon
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt]
 tags: [weapon, line-rt, fan-made]
 authority: fan
@@ -20,7 +20,7 @@ class: ["Melee"]
 
 | Source | Page | Authority | Mode | Class | Dam | Pen | Special | Availability |
 |---|---|---|---|---|---|---|---|---|
-| RT Fear and Loathing 1.5.2 | 87 | fan | – | Melee | 2d10E | 9 | Power Field | Unique |
+| RT Fear and Loathing 1.5.2 | 87 | fan | – | Melee | 2d10E | 9 | [Power Field](../qualities/power-field-quality.md) | Unique |
 
 ## Description
 

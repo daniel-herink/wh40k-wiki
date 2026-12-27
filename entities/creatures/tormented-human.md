@@ -3,7 +3,7 @@ title: "Tormented Human"
 slug: tormented-human
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [rt]
 tags: [creature, people-of-the-imperium, line-rt]
 sources:
@@ -36,7 +36,7 @@ sources:
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| Mono-sword | Melee | 1d10+3 R | 2 | Balanced |
+| Mono-sword | Melee | 1d10+3 R | 2 | [Balanced](../qualities/balanced-quality.md) |
 
 _Source: RT The Soul Reaver, p. 130_
 

@@ -39,7 +39,7 @@ sources:
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
 | Welder Torch | Pistol | 3m | S/–/– | 1d10+3 (E) | 1 | 8 | 2 Full | — |
-| Heavy Wrench | Melee | — | — | 1d10+4 (I) | 0 | — | — | Primitive (7) |
+| Heavy Wrench | Melee | — | — | 1d10+4 (I) | 0 | — | — | [Primitive](../qualities/primitive-quality.md) (7) |
 
 _Source: DH2 Core Rulebook, p. 394_
 

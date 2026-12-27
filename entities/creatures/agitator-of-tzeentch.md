@@ -36,8 +36,8 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| [Laspistol](../weapons/laspistol.md) | 30m | S/–/– | 1d10+3 E | — | 30 | Full | Reliable |
-| [Power Sword](../weapons/power-sword.md) | — | — | 1d10+8 E | 5 | — | — | Power Field, Balanced |
+| [Laspistol](../weapons/laspistol.md) | 30m | S/–/– | 1d10+3 E | — | 30 | Full | [Reliable](../qualities/reliable-quality.md) |
+| [Power Sword](../weapons/power-sword.md) | — | — | 1d10+8 E | 5 | — | — | [Power Field](../qualities/power-field-quality.md), [Balanced](../qualities/balanced-quality.md) |
 
 _Source: RT Hostile Acquisitions, p. 128_
 

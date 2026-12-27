@@ -39,7 +39,7 @@ sources:
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| [Staff](../weapons/staff.md) | Melee | 1d10+3 (I) | 0 | Balanced, Primitive (7) |
+| [Staff](../weapons/staff.md) | Melee | 1d10+3 (I) | 0 | [Balanced](../qualities/balanced-quality.md), [Primitive](../qualities/primitive-quality.md) (7) |
 
 _Source: DH2 Core Rulebook, p. 389_
 

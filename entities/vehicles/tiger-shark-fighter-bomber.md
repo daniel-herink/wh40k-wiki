@@ -38,8 +38,8 @@ sources:
 
 | Weapon | Mounting | Facing | Class | Range | RoF | Damage | Pen | Clip | Special |
 |---|---|---|---|---|---|---|---|---|---|
-| [Twin-linked Ion Cannon](../weapons/ion-cannon.md) | Pilot-operated | Front | Heavy | 500m | –/3/– | 4d10+5 E | 7 | 200 | Twin-linked |
-| Twin-linked missile pod | Pilot-operated | Front | — | 200m | –/2/– | 3d10+10 X | 6 | 20 | Twin-linked |
+| [Twin-linked Ion Cannon](../weapons/ion-cannon.md) | Pilot-operated | Front | Heavy | 500m | –/3/– | 4d10+5 E | 7 | 200 | [Twin-linked](../qualities/twin-linked-quality.md) |
+| Twin-linked missile pod | Pilot-operated | Front | — | 200m | –/2/– | 3d10+10 X | 6 | 20 | [Twin-linked](../qualities/twin-linked-quality.md) |
 | Burst cannons | Drone-operated | Front/left and Front/right | — | 60m | –/–/10 | 2d10+2 E | 4 | 500 | — |
 
 ### Special rules

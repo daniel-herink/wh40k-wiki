@@ -3,7 +3,7 @@ title: "Catachan Jungle Fighters (OW)"
 slug: catachan-jungle-fighters-ow
 type: ow-regiment
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [ow]
 tags: [regiment, line-ow]
 sources:
@@ -27,7 +27,7 @@ Only War [regiment](regiments.md). The rules are those of the Catachan 18th “D
 
 **Wounds:** Characters from this regiment begin play with +2 starting Wounds.
 
-**Standard Regimental Kit:** 1 Lascarbine and 4 charge packs, 1 Best Craftsmanship sword, 1 knife, flak vest and flak helmet, 3 frag grenades, 2 smoke grenades, uniform, poor weather gear, rucksack, basic toolkit, mess kit and water canteen, blanket and sleep bag, rechargeable lamp-pack, dog tags, Imperial Infantryman’s Uplifting Primer, 2 weeks’ rations, stummer, grapnel.
+**Standard Regimental Kit:** 1 Lascarbine and 4 charge packs, 1 [Best Craftsmanship](../qualities/craftsmanship.md) sword, 1 knife, flak vest and flak helmet, 3 frag grenades, 2 smoke grenades, uniform, poor weather gear, rucksack, basic toolkit, mess kit and water canteen, blanket and sleep bag, rechargeable lamp-pack, dog tags, Imperial Infantryman’s Uplifting Primer, 2 weeks’ rations, stummer, grapnel.
 
 **Favoured Weapons:** Flamer, heavy bolter.
 

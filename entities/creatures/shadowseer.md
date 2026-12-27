@@ -56,8 +56,8 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Special |
 |---|---|---|---|---|---|---|---|
-| [Witchblade](../weapons/witchblade.md) | — | — | — | 1d10+14 | 8 | — | Power Field, Balanced, Special |
-| Creidann | Thrown | 12m | S/–/– | — | 0 | 1 | Blast [5], Hallucinogenic [4] |
+| [Witchblade](../weapons/witchblade.md) | — | — | — | 1d10+14 | 8 | — | [Power Field](../qualities/power-field-quality.md), [Balanced](../qualities/balanced-quality.md), Special |
+| Creidann | Thrown | 12m | S/–/– | — | 0 | 1 | [Blast](../qualities/blast-quality.md) [5], [Hallucinogenic](../qualities/hallucinogenic-quality.md) [4] |
 
 _The Fear Trait only affects those in melee with the Shadowseer, and does not take affect if for some reason the target cannot see._
 
@@ -109,9 +109,9 @@ _Source: BC Core Rulebook, p. 373_
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Shuriken Pistol](../weapons/shuriken-pistol.md) | Pistol | 30m | S/3/– | 1d10+4 (R) | 3 | 60 | 1 Full | Razor Sharp, Reliable |
-| Grenade Harness | Basic | 15m | S/3/– | — | 0 | 6 | 2 Full | Blast (6), Hallucinogenic |
-| [Force Staff](../weapons/force-staff.md) | Melee | — | — | 1d10+9 (I) | 8 | — | — | Force, Two-Handed |
+| [Shuriken Pistol](../weapons/shuriken-pistol.md) | Pistol | 30m | S/3/– | 1d10+4 (R) | 3 | 60 | 1 Full | [Razor Sharp](../qualities/razor-sharp-quality.md), [Reliable](../qualities/reliable-quality.md) |
+| Grenade Harness | Basic | 15m | S/3/– | — | 0 | 6 | 2 Full | [Blast](../qualities/blast-quality.md) (6), [Hallucinogenic](../qualities/hallucinogenic-quality.md) |
+| [Force Staff](../weapons/force-staff.md) | Melee | — | — | 1d10+9 (I) | 8 | — | — | [Force](../qualities/force-quality.md), Two-Handed |
 
 #### Special rules
 

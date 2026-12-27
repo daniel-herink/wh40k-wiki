@@ -3,7 +3,7 @@ title: "Power Discus"
 slug: power-discus
 type: weapon
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -17,7 +17,7 @@ class: ["Thrown"]
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|
-| RT Into the Storm | 124 | official | Thrown | SBx4 | 1d10+4 E | 5 | Power Field | .2 kg | Extremely Rare |
+| RT Into the Storm | 124 | official | Thrown | SBx4 | 1d10+4 E | 5 | [Power Field](../qualities/power-field-quality.md) | .2 kg | Extremely Rare |
 
 ## Description
 

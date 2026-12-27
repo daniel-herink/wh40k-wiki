@@ -3,7 +3,7 @@ title: "Swooping Hawk Grenade Pack"
 slug: swooping-hawk-grenade-pack
 type: weapon
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt]
 tags: [weapon, line-rt, fan-made]
 authority: fan
@@ -20,7 +20,7 @@ class: ["Special"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT Eldar Character Guide | 54 | fan | Special | Special | S/–/– | 1d10+5 X | 4 | 10 | 2 Full | Reliable, Blast 4, Special | 3 kg | Extremely Rare |
+| RT Eldar Character Guide | 54 | fan | Special | Special | S/–/– | 1d10+5 X | 4 | 10 | 2 Full | [Reliable](../qualities/reliable-quality.md), [Blast](../qualities/blast-quality.md) 4, Special | 3 kg | Extremely Rare |
 
 ## Description
 

@@ -47,7 +47,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Traits:** [Unnatural Agility](../traits/unnatural-characteristic.md) (x2)
 
-**Psychic Powers:** Warlocks have a multitude of divinatory powers and abilities, none of which have any application here. In addition, each Warlock trains extensively to use certain psychic powers, to the point where their manipulation is second nature. Each Warlock in this adventure has one of the following powers: [Destructor](../psychic-powers/destructor-power.md): The warlock concentrates his will into a roiling blast of pure psychic force. This ability functions as an attack that does 1d10+6 E Damage (Pen 0) with the Flame quality, although it does not set targets on fire. It has a 10 metre range, and like all flame weapons, fires in a 30 degree arc. However, the power only harms enemies within the area of effect. Although this ability is a Psychic Power, it works automatically and does not trigger any psychic phenomena.
+**Psychic Powers:** Warlocks have a multitude of divinatory powers and abilities, none of which have any application here. In addition, each Warlock trains extensively to use certain psychic powers, to the point where their manipulation is second nature. Each Warlock in this adventure has one of the following powers: [Destructor](../psychic-powers/destructor-power.md): The warlock concentrates his will into a roiling blast of pure psychic force. This ability functions as an attack that does 1d10+6 E Damage (Pen 0) with the [Flame](../qualities/flame-quality.md) quality, although it does not set targets on fire. It has a 10 metre range, and like all flame weapons, fires in a 30 degree arc. However, the power only harms enemies within the area of effect. Although this ability is a Psychic Power, it works automatically and does not trigger any psychic phenomena.
 
 **Armour:** Rune Armour (all 6; Special: See below)
 
@@ -56,7 +56,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 | Weapon | Range | RoF | Damage | Pen | Special |
 |---|---|---|---|---|---|
 | [Shuriken pistol](../weapons/shuriken-pistol.md) | 20m | S/3/5 | 1d10+2 | — | pen 4, clip 40, reload 2 full |
-| [Witchblade](../weapons/witchblade.md) | special | — | 1d10+14 | — | pen 5, power field, balanced |
+| [Witchblade](../weapons/witchblade.md) | special | — | 1d10+14 | — | pen 5, [power field](../qualities/power-field-quality.md), [balanced](../qualities/balanced-quality.md) |
 
 #### Special rules
 
@@ -106,9 +106,9 @@ _Source: RT Lure of the Expanse, p. 134–135_
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Shuriken pistol](../weapons/shuriken-pistol.md) | Pistol | 30m | S/3/5 | 1d10+2 R | 4 | 40 | 2 Full | Reliable |
-| [witchblade](../weapons/witchblade.md) | Melee | — | — | 1d10+14 | 5 | — | — | Balanced, Power Field, Witch-Edge |
-| [singing spear](../weapons/singing-spear.md) | Melee | — | — | 1d10+14 | 10 | — | — | Power Field, Witch-Edge |
+| [Shuriken pistol](../weapons/shuriken-pistol.md) | Pistol | 30m | S/3/5 | 1d10+2 R | 4 | 40 | 2 Full | [Reliable](../qualities/reliable-quality.md) |
+| [witchblade](../weapons/witchblade.md) | Melee | — | — | 1d10+14 | 5 | — | — | [Balanced](../qualities/balanced-quality.md), [Power Field](../qualities/power-field-quality.md), [Witch-Edge](../qualities/witch-edge-quality.md) |
+| [singing spear](../weapons/singing-spear.md) | Melee | — | — | 1d10+14 | 10 | — | — | [Power Field](../qualities/power-field-quality.md), [Witch-Edge](../qualities/witch-edge-quality.md) |
 
 _Source: RT The Navis Primer, p. 121_
 
@@ -163,8 +163,8 @@ _Source: RT The Navis Primer, p. 121_
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Shuriken Pistol](../weapons/shuriken-pistol.md) | Basic | 30m | S/3/– | 1d10+4 (R) | 3 | 50 | 1 Full | Razor Sharp, Reliable |
-| [Witchblade](../weapons/witchblade.md) | Melee | — | — | 1d10+10 (R) | 8 | — | — | Balanced, Force |
+| [Shuriken Pistol](../weapons/shuriken-pistol.md) | Basic | 30m | S/3/– | 1d10+4 (R) | 3 | 50 | 1 Full | [Razor Sharp](../qualities/razor-sharp-quality.md), [Reliable](../qualities/reliable-quality.md) |
+| [Witchblade](../weapons/witchblade.md) | Melee | — | — | 1d10+10 (R) | 8 | — | — | [Balanced](../qualities/balanced-quality.md), [Force](../qualities/force-quality.md) |
 
 #### Special rules
 

@@ -41,9 +41,9 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| Mono edged great weapon | — | — | 2d10+5 R | 2 | — | — | Unwieldy |
-| [power blade](../weapons/power-blade.md) | — | — | 1d10+8 E | 6 | — | — | Power Field |
-| [shock maul](../weapons/shock-maul.md) | — | — | 1d10+5 I | — | — | — | Shocking |
+| Mono edged great weapon | — | — | 2d10+5 R | 2 | — | — | [Unwieldy](../qualities/unwieldy-quality.md) |
+| [power blade](../weapons/power-blade.md) | — | — | 1d10+8 E | 6 | — | — | [Power Field](../qualities/power-field-quality.md) |
+| [shock maul](../weapons/shock-maul.md) | — | — | 1d10+5 I | — | — | — | [Shocking](../qualities/shocking-quality.md) |
 | [bolt pistol](../weapons/bolt-pistol.md) | 30m | S/2/– | 1d10+5 X | 4 | 8 | Full | — |
 
 _Includes Strength Bonus._

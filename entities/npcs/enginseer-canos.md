@@ -35,7 +35,7 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| [Laspistol](../weapons/laspistol.md) | 30m | S/–/– | 1d10+2 E | 0 | 30 | Full | Reliable |
+| [Laspistol](../weapons/laspistol.md) | 30m | S/–/– | 1d10+2 E | 0 | 30 | Full | [Reliable](../qualities/reliable-quality.md) |
 
 _Source: DH1 Apostasy Gambit 3: The Chaos Commandment, p. 55_
 

@@ -3,7 +3,7 @@ title: "Storm Shield"
 slug: storm-shield
 type: weapon
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -17,7 +17,7 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|
-| RT Faith and Coin | 90 | official | Melee | — | 1d10+1 E | 0 | Defensive, Power Field, Shocking | 10 kg | Extremely Rare |
+| RT Faith and Coin | 90 | official | Melee | — | 1d10+1 E | 0 | [Defensive](../qualities/defensive-quality.md), [Power Field](../qualities/power-field-quality.md), [Shocking](../qualities/shocking-quality.md) | 10 kg | Extremely Rare |
 
 ## Description
 

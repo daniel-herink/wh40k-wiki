@@ -40,7 +40,7 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| Twin-Autoguns | Basic | 100m | S/3/10 | 1d10+3 (I) | 0 | 150 | 2 Full | Twin-Linked |
+| Twin-Autoguns | Basic | 100m | S/3/10 | 1d10+3 (I) | 0 | 150 | 2 Full | [Twin-Linked](../qualities/twin-linked-quality.md) |
 
 ### Special rules
 

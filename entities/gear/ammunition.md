@@ -184,7 +184,7 @@ sources:
 
 ### Description
 
-A refinement of the crude Abyssal Charge grenade, and used by only fearless Radicals, Abyssal Bolts use embedded shards of corrupted metal to shred not just the flesh, but also the soul. Effect: A weapon using this ammunition gains the Crippling (2) and Tainted quality, but loses the Reliable and/or Sanctified qualities (if the weapon has them). Used With: Bolt weapons, crossbows.
+A refinement of the crude Abyssal Charge grenade, and used by only fearless Radicals, Abyssal Bolts use embedded shards of corrupted metal to shred not just the flesh, but also the soul. Effect: A weapon using this ammunition gains the [Crippling](../qualities/crippling-quality.md) (2) and [Tainted](../qualities/tainted-quality.md) quality, but loses the Reliable and/or [Sanctified](../qualities/sanctified-quality.md) qualities (if the weapon has them). Used With: Bolt weapons, crossbows.
 
 _Source: DH2 Enemies Beyond, p. 45_
 
@@ -208,7 +208,7 @@ _Source: RT Into the Storm, p. 129_
 
 ### Description
 
-Whilst regular melta weapons are known for the tight focus of the superheated blasts they generate, Airtorch ammunition allows them to burn even hotter in a barely-controlled reaction that can almost set the air itself on fire. Indeed, the heat is so intense that it generally overwhelms the barrel allowing the blast to escape in a wide swath. Effects: Airtorch canisters fire in a wide swath and gain the Scatter quality, but cause the weapon to suffer from the Overheating quality, as the heat is more than most melta weapons can withstand safely. The more rapid dispersal halves the weapon’s Range as well. Used With: Inferno pistols and meltaguns.
+Whilst regular melta weapons are known for the tight focus of the superheated blasts they generate, Airtorch ammunition allows them to burn even hotter in a barely-controlled reaction that can almost set the air itself on fire. Indeed, the heat is so intense that it generally overwhelms the barrel allowing the blast to escape in a wide swath. Effects: Airtorch canisters fire in a wide swath and gain the [Scatter](../qualities/scatter-quality.md) quality, but cause the weapon to suffer from the Overheating quality, as the heat is more than most melta weapons can withstand safely. The more rapid dispersal halves the weapon’s Range as well. Used With: Inferno pistols and meltaguns.
 
 _Source: RT Into the Storm, p. 129_
 
@@ -314,7 +314,7 @@ _Source: DH2 Core Rulebook, p. 166_
 
 ### Description
 
-Made in small quantities on a handful of Screaming Vortex worlds, the Bloodrot Round contains a few drops of the same noxious brew that fills Foulswarm Grenades. Hand-loaded into Heavy Bolters, these rounds decimate clumps of enemy infantry and render areas too dangerous to pass. Bloodrot Rounds change the Heavy Bolter’s profile to the following: (Heavy; 80m; S/–/–; 3d10 X ; Pen 6; Blast [5], Corrosive, Smoke [1], Toxic [3]). Whenever a creature begins its Turn in the cloud of smoke created by the Smoke Quality of a Bloodrot Round, it suffers a single automatic hit that inflicts 2d10 Impact Damage with the Corrosive and Toxic (3) Qualities.
+Made in small quantities on a handful of Screaming Vortex worlds, the Bloodrot Round contains a few drops of the same noxious brew that fills Foulswarm Grenades. Hand-loaded into Heavy Bolters, these rounds decimate clumps of enemy infantry and render areas too dangerous to pass. Bloodrot Rounds change the Heavy Bolter’s profile to the following: (Heavy; 80m; S/–/–; 3d10 X ; Pen 6; Blast [5], Corrosive, Smoke [1], Toxic [3]). Whenever a creature begins its Turn in the cloud of smoke created by the [Smoke](../qualities/smoke-quality.md) Quality of a Bloodrot Round, it suffers a single automatic hit that inflicts 2d10 Impact Damage with the [Corrosive](../qualities/corrosive-quality.md) and [Toxic](../qualities/toxic-quality.md) (3) Qualities.
 
 _Source: BC Tome of Decay, p. 45_
 
@@ -409,7 +409,7 @@ _Source: OW Core Rulebook, p. 193_
 
 ### Description
 
-Intended to incapacitate rather than kill, capacitor rounds send a high voltage shock through their target. Frequently used by enforcers to put down riots among workers deemed too valuable for lethal measures, capacitor rounds have also found use among bounty hunters who desire to capture rather than kill their targets. Effects: Capacitor rounds grant a weapon the Shocking Quality and reduce its Damage by 4. Used With: Shotguns, bolt pistols, and bolters.
+Intended to incapacitate rather than kill, capacitor rounds send a high voltage shock through their target. Frequently used by enforcers to put down riots among workers deemed too valuable for lethal measures, capacitor rounds have also found use among bounty hunters who desire to capture rather than kill their targets. Effects: Capacitor rounds grant a weapon the [Shocking](../qualities/shocking-quality.md) Quality and reduce its Damage by 4. Used With: Shotguns, bolt pistols, and bolters.
 
 _Source: RT Faith and Coin, p. 93_
 
@@ -559,7 +559,7 @@ _No description in source._
 
 ### Description
 
-Filled with superheated gas that explodes in a gout of flame, cover offers little protection from bolters spewing dragonfire rounds. While they are manufactured on several forge worlds in the segmentum, these bolts are still a rare commodity, sought after by Rogue Traders, militias, renegades, and pirates alike throughout the Koronus Expanse. Effects: Dragonfire bolts grant the weapon the Blast (2) Quality and reduce its Damage by 1. Any creature struck by a dragonfire bolt must make a Routine (+20) Agility Test or catch on fire (see pages 260–261 of the ROGUE TRADER Core Rulebook). Used With: Bolt pistols, bolters, and heavy bolters.
+Filled with superheated gas that explodes in a gout of flame, cover offers little protection from bolters spewing dragonfire rounds. While they are manufactured on several forge worlds in the segmentum, these bolts are still a rare commodity, sought after by Rogue Traders, militias, renegades, and pirates alike throughout the Koronus Expanse. Effects: Dragonfire bolts grant the weapon the [Blast](../qualities/blast-quality.md) (2) Quality and reduce its Damage by 1. Any creature struck by a dragonfire bolt must make a Routine (+20) Agility Test or catch on fire (see pages 260–261 of the ROGUE TRADER Core Rulebook). Used With: Bolt pistols, bolters, and heavy bolters.
 
 _Source: RT Faith and Coin, p. 93_
 
@@ -595,7 +595,7 @@ _No description in source._
 
 ### Description
 
-Though the practice is not officially sanctioned by the Departmento Munitorum, some Imperial Guard regiments find it effective to apply toxins or poisons to their weapons. While generally reserved for melee weapons, some regiments from feral worlds or death worlds apply venom from flora or fauna native to their home world to the ranged weapons utilised by their culture. Even some more “civilised” regiments have found this tactic effective for covert operations, where an envenomed arrow can incapacitate an enemy with almost complete silence and invisibility. To prepare such projectiles generally requires some expertise in chymistry, although Guardsmen hailing from death worlds often consider the application of poison to be a basic life skill. When preparing or wielding envenomed ammunition, a Guardsman must take great care, lest he inadvertently poison himself. Effect: The weapon gains the Toxic (2) Quality. Used with: Any Low-Tech ranged weapon.
+Though the practice is not officially sanctioned by the Departmento Munitorum, some Imperial Guard regiments find it effective to apply toxins or poisons to their weapons. While generally reserved for melee weapons, some regiments from feral worlds or death worlds apply venom from flora or fauna native to their home world to the ranged weapons utilised by their culture. Even some more “civilised” regiments have found this tactic effective for covert operations, where an envenomed arrow can incapacitate an enemy with almost complete silence and invisibility. To prepare such projectiles generally requires some expertise in chymistry, although Guardsmen hailing from death worlds often consider the application of poison to be a basic life skill. When preparing or wielding envenomed ammunition, a Guardsman must take great care, lest he inadvertently poison himself. Effect: The weapon gains the [Toxic](../qualities/toxic-quality.md) (2) Quality. Used with: Any Low-Tech ranged weapon.
 
 _Source: OW Hammer of the Emperor, p. 124_
 
@@ -607,7 +607,7 @@ _Source: OW Hammer of the Emperor, p. 124_
 
 ### Description
 
-These rare and specialised shells (whose use is often limited to the upper echelons such as Judges and important members of the Castigators and Mortiurges of the Adeptus Arbites) contain miniaturised propulsion and stabilisation systems allowing the shell to lock on and track its target. The mechanisms that achieve this are little understood and extremely hard to replicate, and so remain within the purview of those Magos-Munitorium that provide the Arbites with their sanctioned and ordained arms. Effects: The weapon loses the Scatter Quality, but adds +4 to its base Damage and +1 to its base Penetration. Ballistic Skill Tests for shots that miss at short or standard range may be re-rolled, and the defensive value of any cover for your target is ignored. When firing Executioner rounds, the weapon may not be used for Semi-Automatic or Automatic fire. Weapons: Shotgun, Pump Action Shotgun, Combat Shotgun.
+These rare and specialised shells (whose use is often limited to the upper echelons such as Judges and important members of the Castigators and Mortiurges of the Adeptus Arbites) contain miniaturised propulsion and stabilisation systems allowing the shell to lock on and track its target. The mechanisms that achieve this are little understood and extremely hard to replicate, and so remain within the purview of those Magos-Munitorium that provide the Arbites with their sanctioned and ordained arms. Effects: The weapon loses the [Scatter](../qualities/scatter-quality.md) Quality, but adds +4 to its base Damage and +1 to its base Penetration. Ballistic Skill Tests for shots that miss at short or standard range may be re-rolled, and the defensive value of any cover for your target is ignored. When firing Executioner rounds, the weapon may not be used for Semi-Automatic or Automatic fire. Weapons: Shotgun, Pump Action Shotgun, Combat Shotgun.
 
 _Source: DH1 Ascension, p. 148_
 
@@ -732,7 +732,7 @@ _Source: DH2 Core Rulebook, p. 166_
 
 ### Description
 
-Explosive arrows and quarrels might be crudely tipped with shells, or treated with one of a variety of unstable alchemical compounds. Effects: Attacks are made with a –10 penalty, the weapon’s Damage type becomes Explosive, and the weapon loses the Primitive quality. Used With: Bows, crossbows, and hand bows.
+Explosive arrows and quarrels might be crudely tipped with shells, or treated with one of a variety of unstable alchemical compounds. Effects: Attacks are made with a –10 penalty, the weapon’s Damage type becomes Explosive, and the weapon loses the [Primitive](../qualities/primitive-quality.md) quality. Used With: Bows, crossbows, and hand bows.
 
 _Source: RT Core Rulebook, p. 137 (described under “Explosive Arrows and Quarrels”)_
 
@@ -740,7 +740,7 @@ Same text in: OW Core Rulebook p. 194.
 
 #### Dark Heresy (2nd ed.)
 
-Explosive arrows and quarrels can be crudely tipped with shells or treated with one of a variety of unstable alchemical compounds. Effect: Attacks using these rounds suffer a –10 penalty. These rounds change the weapon’s damage type to Explosive, remove the Primitive quality, and grant the weapon the Blast (1) quality. Used With: Bows and crossbows.
+Explosive arrows and quarrels can be crudely tipped with shells or treated with one of a variety of unstable alchemical compounds. Effect: Attacks using these rounds suffer a –10 penalty. These rounds change the weapon’s damage type to Explosive, remove the [Primitive](../qualities/primitive-quality.md) quality, and grant the weapon the [Blast](../qualities/blast-quality.md) (1) quality. Used With: Bows and crossbows.
 
 _Source: DH2 Core Rulebook, p. 167_
 
@@ -748,7 +748,7 @@ _Source: DH2 Core Rulebook, p. 167_
 
 | Source | Page | Authority | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|
-| OW Shield of Humanity | 130 | official | 2d10 X | 0 | Blast (2) | – | Very Rare |
+| OW Shield of Humanity | 130 | official | 2d10 X | 0 | [Blast](../qualities/blast-quality.md) (2) | – | Very Rare |
 
 ### Description
 
@@ -760,7 +760,7 @@ _Source: OW Shield of Humanity, p. 129_
 
 | Source | Page | Authority | Special | Wt | Availability |
 |---|---|---|---|---|---|
-| OW Shield of Humanity | 130 | official | Blast (5) | – | Very Rare |
+| OW Shield of Humanity | 130 | official | [Blast](../qualities/blast-quality.md) (5) | – | Very Rare |
 
 ### Description
 
@@ -887,7 +887,7 @@ _Source: RT Hostile Acquisitions, p. 61_
 
 ### Description
 
-The highly refined version of a sparkling rock found across the Helix, glittershells are designed to drive victims insane. Each fragile round shatters on impact into a kaleidoscope of colours. The chemical dust quickly coats all exposed flesh, and within seconds the victim feels the simultaneous sensations of freezing, burning, numbing terror, and creeping madness. Glittershells reduce Damage to 1d10, but grant the Hallucinogenic (2) Weapon Quality; against psykers, this is increased to Hallucinogenic (4).
+The highly refined version of a sparkling rock found across the Helix, glittershells are designed to drive victims insane. Each fragile round shatters on impact into a kaleidoscope of colours. The chemical dust quickly coats all exposed flesh, and within seconds the victim feels the simultaneous sensations of freezing, burning, numbing terror, and creeping madness. Glittershells reduce Damage to 1d10, but grant the [Hallucinogenic](../qualities/hallucinogenic-quality.md) (2) Weapon Quality; against psykers, this is increased to Hallucinogenic (4).
 
 _Source: BC Tome of Excess, p. 39_
 
@@ -899,7 +899,7 @@ _Source: BC Tome of Excess, p. 39_
 
 | Source | Page | Authority | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|
-| OW Shield of Humanity | 130 | official | 3d10 X | 5 | Concussive (3), Blast (8) | 3 kg | Common |
+| OW Shield of Humanity | 130 | official | 3d10 X | 5 | [Concussive](../qualities/concussive-quality.md) (3), [Blast](../qualities/blast-quality.md) (8) | 3 kg | Common |
 
 ### Description
 
@@ -937,7 +937,7 @@ _No description in source._
 
 | Source | Page | Authority | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|
-| OW Shield of Humanity | 130 | official | 2d10 X | 1 | Blast (1) | 3 kg | Rare |
+| OW Shield of Humanity | 130 | official | 2d10 X | 1 | [Blast](../qualities/blast-quality.md) (1) | 3 kg | Rare |
 
 ### Description
 
@@ -1007,7 +1007,7 @@ _Source: DH1 Las Weapons, p. 7 (fan)_
 
 ### Description
 
-Created to combat threats far from the Koronus Expanse, hellfire rounds have proven their deadly effect on countless battlefields across the galaxy. Hellfire rounds are specially modified to replace the standard explosive shell with an extremely potent bio-acid capable of eating through flesh and bone with frightening efficiency. Effects: Hellfire bolts grant the weapon the Toxic Quality and reduce its Penetration by 2. However, so virulent are the poisons and bio-acids in the shell that targets suffer an additional –30 penalty to their Toughness Test to resist the weapon’s Toxic Quality. Used With: Bolt pistols, bolters, and heavy bolters.
+Created to combat threats far from the Koronus Expanse, hellfire rounds have proven their deadly effect on countless battlefields across the galaxy. Hellfire rounds are specially modified to replace the standard explosive shell with an extremely potent bio-acid capable of eating through flesh and bone with frightening efficiency. Effects: Hellfire bolts grant the weapon the [Toxic](../qualities/toxic-quality.md) Quality and reduce its Penetration by 2. However, so virulent are the poisons and bio-acids in the shell that targets suffer an additional –30 penalty to their Toughness Test to resist the weapon’s [Toxic](../qualities/toxic-quality.md) Quality. Used With: Bolt pistols, bolters, and heavy bolters.
 
 _Source: RT Faith and Coin, p. 93_
 
@@ -1017,7 +1017,7 @@ _Source: RT Faith and Coin, p. 93_
 
 | Source | Page | Authority | Dam | Pen | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|
-| DH1 Bolters v2.2 | 12 | fan | 1d10+8X | 4 | Toxic | 0.25 kg/10 | 24/shot | Very Rare |
+| DH1 Bolters v2.2 | 12 | fan | 1d10+8X | 4 | [Toxic](../qualities/toxic-quality.md) | 0.25 kg/10 | 24/shot | Very Rare |
 
 ### Description
 
@@ -1029,7 +1029,7 @@ _No description in source._
 
 | Source | Page | Authority | Dam | Pen | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|
-| DH1 Bolters v2.2 | 13 | fan | 1d10+12X | 4 | Toxic | 0.5 kg/10 | 54/shot | Very Rare |
+| DH1 Bolters v2.2 | 13 | fan | 1d10+12X | 4 | [Toxic](../qualities/toxic-quality.md) | 0.5 kg/10 | 54/shot | Very Rare |
 
 ### Description
 
@@ -1043,7 +1043,7 @@ _No description in source._
 
 ### Description
 
-Originally designed to combat the Tyranid threat, hellfire rounds have a devastating effect on organic matter. Their cores are replaced with vials of mutagenic acid that eats through any living material with horrific speed. Effects: The weapon ignores Natural Armour and may inflict Righteous Fury on any damage die results of a 9 or 10. In addition, the weapon gains the Tearing Quality (if it did not already possess it). When used in a Heavy Bolter, it changes the weapon’s ROF to S/–/– and adds the Blast (3) Quality. When used against a Horde, Hellfire Rounds add one additional point of damage to the Horde’s Magnitude per hit. Used With: All bolt weapons.
+Originally designed to combat the Tyranid threat, hellfire rounds have a devastating effect on organic matter. Their cores are replaced with vials of mutagenic acid that eats through any living material with horrific speed. Effects: The weapon ignores Natural Armour and may inflict Righteous Fury on any damage die results of a 9 or 10. In addition, the weapon gains the [Tearing](../qualities/tearing-quality.md) Quality (if it did not already possess it). When used in a Heavy Bolter, it changes the weapon’s ROF to S/–/– and adds the [Blast](../qualities/blast-quality.md) (3) Quality. When used against a Horde, Hellfire Rounds add one additional point of damage to the Horde’s Magnitude per hit. Used With: All bolt weapons.
 
 _Source: DW Core Rulebook, p. 160_
 
@@ -1055,7 +1055,7 @@ _Source: DW Core Rulebook, p. 160_
 
 ### Description
 
-Replacing normal solid shot ammunition in autocannons, these shells are filled with high explosives that detonate on impact with a target. While not quite as effective as bolter rounds, high explosive rounds pack a serious punch. Effects: High explosive rounds change an autocannon’s Damage Type to Explosive, grant it the Blast (1) Quality, and reduce the weapon’s Penetration by 2. Used With: Autocannons.
+Replacing normal solid shot ammunition in autocannons, these shells are filled with high explosives that detonate on impact with a target. While not quite as effective as bolter rounds, high explosive rounds pack a serious punch. Effects: High explosive rounds change an autocannon’s Damage Type to Explosive, grant it the [Blast](../qualities/blast-quality.md) (1) Quality, and reduce the weapon’s Penetration by 2. Used With: Autocannons.
 
 _Source: RT Faith and Coin, p. 93_
 
@@ -1067,7 +1067,7 @@ _Source: RT Faith and Coin, p. 93_
 
 ### Description
 
-This is a single powerful charge pack for a las weapon. A weapon using a hot-shot charge adds 1 to its Damage, rolls two dice for its Damage and picks the highest, and gains an Penetration of 4. However the weapon loses its Reliable special quality, and its clip is reduced to 1 (basically hot-shots are one-use charge packs). Used With: Laspistols, las carbines, lasguns, and long las.
+This is a single powerful charge pack for a las weapon. A weapon using a hot-shot charge adds 1 to its Damage, rolls two dice for its Damage and picks the highest, and gains an Penetration of 4. However the weapon loses its [Reliable](../qualities/reliable-quality.md) special quality, and its clip is reduced to 1 (basically hot-shots are one-use charge packs). Used With: Laspistols, las carbines, lasguns, and long las.
 
 _Source: DH1 Core Rulebook, p. 144_
 
@@ -1135,7 +1135,7 @@ _No description in source._
 
 | Source | Page | Authority | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|
-| OW Shield of Humanity | 130 | official | 2d10+4 E | 2 | Blast (8), Flame | 3 kg | Rare |
+| OW Shield of Humanity | 130 | official | 2d10+4 E | 2 | [Blast](../qualities/blast-quality.md) (8), [Flame](../qualities/flame-quality.md) | 3 kg | Rare |
 
 ### Description
 
@@ -1216,7 +1216,7 @@ _No description in source._
 
 | Source | Page | Authority | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|
-| OW Shield of Humanity | 130 | official | 4d10+12 X | 12 | Blast (15+1d10), Concussive (5) | 4000 kg | Rare |
+| OW Shield of Humanity | 130 | official | 4d10+12 X | 12 | [Blast](../qualities/blast-quality.md) (15+1d10), [Concussive](../qualities/concussive-quality.md) (5) | 4000 kg | Rare |
 
 ### Description
 
@@ -1315,7 +1315,7 @@ _No description in source._
 
 ### Description
 
-An exceedingly rare creation, these tiny needles contain miniature explosive charges, which detonate a split second after they embed themselves in the target’s flesh. Some assassins prefer the explosive impact of these needles to the toxic payload of conventional needles, particularly against more resilient targets that may not be as easily felled by envenomed darts. Effect: When loaded with micro-blast needles, a Dartcaster, Needle Pistol, or Needle Rifle loses the Toxic quality, but increases its damage by 4, changes the damage type to Explosive, and gains the Tearing quality. Used With: Dartcasters, Needle Pistols and Needle Rifles.
+An exceedingly rare creation, these tiny needles contain miniature explosive charges, which detonate a split second after they embed themselves in the target’s flesh. Some assassins prefer the explosive impact of these needles to the toxic payload of conventional needles, particularly against more resilient targets that may not be as easily felled by envenomed darts. Effect: When loaded with micro-blast needles, a Dartcaster, Needle Pistol, or Needle Rifle loses the [Toxic](../qualities/toxic-quality.md) quality, but increases its damage by 4, changes the damage type to Explosive, and gains the [Tearing](../qualities/tearing-quality.md) quality. Used With: Dartcasters, Needle Pistols and Needle Rifles.
 
 _Source: RT Hostile Acquisitions, p. 61_
 
@@ -1455,7 +1455,7 @@ _Source: RT Into the Storm, p. 129_
 
 ### Description
 
-Designed to punch through armour, these rounds feature a hardened-adamantine dart contained in a discarding sabot. Effects: Any weapon loaded with Penetrator Rounds increases its penetration by +5. Shotguns loaded with Penetrator Rounds lose their Scatter Quality. Used With: Autoguns, Autopistols, Astartes Shotguns, Astartes Assault Shotguns.
+Designed to punch through armour, these rounds feature a hardened-adamantine dart contained in a discarding sabot. Effects: Any weapon loaded with Penetrator Rounds increases its penetration by +5. Shotguns loaded with Penetrator Rounds lose their [Scatter](../qualities/scatter-quality.md) Quality. Used With: Autoguns, Autopistols, Astartes Shotguns, Astartes Assault Shotguns.
 
 _Source: DW Rites of Battle, p. 141_
 
@@ -1463,7 +1463,7 @@ _Source: DW Rites of Battle, p. 141_
 
 | Source | Page | Authority | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|
-| OW Shield of Humanity | 130 | official | 1d10+3 I | 4 | Proven (4), Razor Sharp | – | Very Rare |
+| OW Shield of Humanity | 130 | official | 1d10+3 I | 4 | [Proven](../qualities/proven-quality.md) (4), [Razor Sharp](../qualities/razor-sharp-quality.md) | – | Very Rare |
 
 ### Description
 
@@ -1584,7 +1584,7 @@ _Source: OW Core Rulebook, p. 194_
 
 ### Description
 
-Psybolts lack the potency of true psycannon ammunition, but can still blast lesser Daemons to pieces with a few well-placed hits. Effect: The weapon using this ammunition gains the Daemonbane and Sanctified qualities, ignores all protective benefits granted by psychic powers, and inflicts +1 damage for every point of the user’s psy rating. Used With: Bolt weapons.
+Psybolts lack the potency of true psycannon ammunition, but can still blast lesser Daemons to pieces with a few well-placed hits. Effect: The weapon using this ammunition gains the [Daemonbane](../qualities/daemonbane-quality.md) and [Sanctified](../qualities/sanctified-quality.md) qualities, ignores all protective benefits granted by psychic powers, and inflicts +1 damage for every point of the user’s psy rating. Used With: Bolt weapons.
 
 _Source: DH2 Enemies Beyond, p. 45_
 
@@ -1596,7 +1596,7 @@ _Source: DH2 Enemies Beyond, p. 45_
 
 ### Description
 
-Manufactured in a similar manner to the fuel that powers the Ordo Malleus incinerator, psyflame ammunition allows Daemon hunters to upgrade even basic flamers for anti-Daemon work. Effect: A weapon using this ammunition gains the Sanctified quality and ignores any protective benefits granted by psychic powers. Targets in its area of effect suffer a penalty to the Agility test to avoid it equal to 5 times the psyker’s psy rating. Used With: Flame weapons.
+Manufactured in a similar manner to the fuel that powers the Ordo Malleus incinerator, psyflame ammunition allows Daemon hunters to upgrade even basic flamers for anti-Daemon work. Effect: A weapon using this ammunition gains the [Sanctified](../qualities/sanctified-quality.md) quality and ignores any protective benefits granted by psychic powers. Targets in its area of effect suffer a penalty to the Agility test to avoid it equal to 5 times the psyker’s psy rating. Used With: Flame weapons.
 
 _Source: DH2 Enemies Beyond, p. 45_
 
@@ -1608,7 +1608,7 @@ _Source: DH2 Enemies Beyond, p. 45_
 
 ### Description
 
-These long stakes are crafted from a silver-adamantium alloy and etched with prayers and invocations that are anathema to the witch and the Daemon alike. The barbed, diamantine tip of the stake breaks open upon impact and releases a well of holy water and sacred oils lethal to creatures bound to the Empyrean. Effects: Purgatus stake-bolts grant the weapon the Sanctified Quality. Further, whenever a Psyker or Warp entity is struck by a Purgatus stake-bolt, it must make a Challenging (+0) Willpower Test. If it fails, it immediately rolls on Table 6–3: Perils of the Warp and applies the result to itself (see page 161 of the ROGUE TRADER Core Rulebook). Used With: Crossbows.
+These long stakes are crafted from a silver-adamantium alloy and etched with prayers and invocations that are anathema to the witch and the Daemon alike. The barbed, diamantine tip of the stake breaks open upon impact and releases a well of holy water and sacred oils lethal to creatures bound to the Empyrean. Effects: Purgatus stake-bolts grant the weapon the [Sanctified](../qualities/sanctified-quality.md) Quality. Further, whenever a Psyker or Warp entity is struck by a Purgatus stake-bolt, it must make a Challenging (+0) Willpower Test. If it fails, it immediately rolls on Table 6–3: Perils of the Warp and applies the result to itself (see page 161 of the ROGUE TRADER Core Rulebook). Used With: Crossbows.
 
 _Source: RT Faith and Coin, p. 94_
 
@@ -1620,7 +1620,7 @@ _Source: RT Faith and Coin, p. 94_
 
 ### Description
 
-Designed specifically for the Purgatus Crossbow, each handcrafted stake features runes and wards that affect the Immaterium on a fundamental level. Effect: A weapon using Purgatus stakes gains the Sanctified quality. Further, whenever a target with eithe the Psyker or Daemon trait is struck by a Purgatus stake-bolt, it must make a Challenging (+0) Willpower test. If it fails, it must immediately roll on Table 6–2: Psychic Phenomena (see page 197 of the DARK HERESY Core Rulebook). Used With: Purgatus Crossbow only.
+Designed specifically for the Purgatus Crossbow, each handcrafted stake features runes and wards that affect the Immaterium on a fundamental level. Effect: A weapon using Purgatus stakes gains the [Sanctified](../qualities/sanctified-quality.md) quality. Further, whenever a target with eithe the Psyker or Daemon trait is struck by a Purgatus stake-bolt, it must make a Challenging (+0) Willpower test. If it fails, it must immediately roll on Table 6–2: Psychic Phenomena (see page 197 of the DARK HERESY Core Rulebook). Used With: Purgatus Crossbow only.
 
 _Source: DH2 Enemies Within, p. 48_
 
@@ -1632,7 +1632,7 @@ _Source: DH2 Enemies Within, p. 48_
 
 ### Description
 
-Peculiar and ornate crossbow bolts rumoured to originate outside the Askellon Sector, these arcane devices contain a small haywire generator that activates on impact. Effect: A weapon using purity bolts gains the Haywire (2) quality. Used With: Crossbows.
+Peculiar and ornate crossbow bolts rumoured to originate outside the Askellon Sector, these arcane devices contain a small haywire generator that activates on impact. Effect: A weapon using purity bolts gains the [Haywire](../qualities/haywire-quality.md) (2) quality. Used With: Crossbows.
 
 _Source: DH2 Enemies Within, p. 48_
 
@@ -1644,7 +1644,7 @@ _Source: DH2 Enemies Within, p. 48_
 
 ### Description
 
-Bullets with a core created from the powdered bones of a nameless saint and with casings inscribed with words of detestation and abjuration of the witch, pyre rounds are incredibly rare shells created expressly for killing psykers. When a pyre round strikes a Warp-dabbler, it immolates the target, burning it alive in the flames of its own heresy. Effects: Pyre rounds grant the weapon the Cleansing Fire and Sanctified Qualities. Further, whenever a psyker is struck by a shot from the weapon, the psyker automatically counts as failing the Willpower Test from its Cleansing Fire Quality to avoid catching fire with 1d5 Degrees of Failure. Whenever the psyker attempts to use a Psychic Technique while ignited this way, he suffers an additional 1d10 Energy Damage, ignoring Armour and Toughness Bonus. Used With: Any Solid Projectile weapon.
+Bullets with a core created from the powdered bones of a nameless saint and with casings inscribed with words of detestation and abjuration of the witch, pyre rounds are incredibly rare shells created expressly for killing psykers. When a pyre round strikes a Warp-dabbler, it immolates the target, burning it alive in the flames of its own heresy. Effects: Pyre rounds grant the weapon the [Cleansing Fire](../qualities/cleansing-fire-quality.md) and [Sanctified](../qualities/sanctified-quality.md) Qualities. Further, whenever a psyker is struck by a shot from the weapon, the psyker automatically counts as failing the Willpower Test from its [Cleansing Fire](../qualities/cleansing-fire-quality.md) Quality to avoid catching fire with 1d5 Degrees of Failure. Whenever the psyker attempts to use a Psychic Technique while ignited this way, he suffers an additional 1d10 Energy Damage, ignoring Armour and Toughness Bonus. Used With: Any Solid Projectile weapon.
 
 _Source: RT Faith and Coin, p. 94_
 
@@ -1694,7 +1694,7 @@ _Source: DH1 Las Weapons, p. 7 (fan)_
 
 ### Description
 
-This specialised ammunition covers a broad spectrum of types, often handmade. Examples include shells laced with psychoconductive filaments, promethium purified through blessings and infusions of sacred oils, and arrowheads covered in microscopic etchings of warding and devotion. Effect: A weapon using this type of fuel or ammunition gains the Sanctified quality. Used With: Bows, Crossbows, Flame, Solid Projectile weapons.
+This specialised ammunition covers a broad spectrum of types, often handmade. Examples include shells laced with psychoconductive filaments, promethium purified through blessings and infusions of sacred oils, and arrowheads covered in microscopic etchings of warding and devotion. Effect: A weapon using this type of fuel or ammunition gains the [Sanctified](../qualities/sanctified-quality.md) quality. Used With: Bows, Crossbows, Flame, Solid Projectile weapons.
 
 _Source: DH2 Enemies Within, p. 48_
 
@@ -1706,7 +1706,7 @@ _Source: DH2 Enemies Within, p. 48_
 
 ### Description
 
-Another attempt by the forges of the Helix to replicate sonic weapons, Scatterscream Rounds are highly modified Screamers. Enhanced through the dark powers of the Helix’s Warp Smiths, each round is now something far greater than a simple alarm system. Weapons that use Scatterscream Rounds lose the Scatter Quality, but gain the Blast (2) and Concussive (2) Qualities.
+Another attempt by the forges of the Helix to replicate sonic weapons, Scatterscream Rounds are highly modified Screamers. Enhanced through the dark powers of the Helix’s Warp Smiths, each round is now something far greater than a simple alarm system. Weapons that use Scatterscream Rounds lose the [Scatter](../qualities/scatter-quality.md) Quality, but gain the [Blast](../qualities/blast-quality.md) (2) and [Concussive](../qualities/concussive-quality.md) (2) Qualities.
 
 _Source: BC Tome of Excess, p. 40_
 
@@ -1718,7 +1718,7 @@ _Source: BC Tome of Excess, p. 40_
 
 ### Description
 
-Scourge Shells have many names across the Screaming Vortex—Tox Slugs, V-Rounds, and so on—but all variants retain similar methods of construction and use. Scourge Shells are hollow, allowing their users to fill them with various toxic concoctions. Shotguns using Scourge Shells lose the Scatter Quality, but increase their Penetration by 2 and gain the Razor Sharp Quality. Additionally, a Heretic may load a clip of Scourge Shells with any Disease or toxin he has on hand as a Full Action by making a Routine (+20) Medicae Test (using the Chem-Use Special Use of the Skill). If he succeeds, any character who suffers Damage from the Scourge Shell also suffers any effects of the Disease or poison planted in it.
+Scourge Shells have many names across the Screaming Vortex—Tox Slugs, V-Rounds, and so on—but all variants retain similar methods of construction and use. Scourge Shells are hollow, allowing their users to fill them with various toxic concoctions. Shotguns using Scourge Shells lose the [Scatter](../qualities/scatter-quality.md) Quality, but increase their Penetration by 2 and gain the [Razor Sharp](../qualities/razor-sharp-quality.md) Quality. Additionally, a Heretic may load a clip of Scourge Shells with any Disease or toxin he has on hand as a Full Action by making a Routine (+20) Medicae Test (using the Chem-Use Special Use of the Skill). If he succeeds, any character who suffers Damage from the Scourge Shell also suffers any effects of the Disease or poison planted in it.
 
 _Source: BC Tome of Decay, p. 45_
 
@@ -1730,7 +1730,7 @@ _Source: BC Tome of Decay, p. 45_
 
 ### Description
 
-Specially designed to disorient and subdue, these rounds take extra time to make ready to fire, but can bring down foes otherwise impervious to regular munitions. Effect: Scrambler rounds add the Hallucinogenic (2) and Recharge qualities to the weapon. Used With: Bolt and Solid Projectile weapons.
+Specially designed to disorient and subdue, these rounds take extra time to make ready to fire, but can bring down foes otherwise impervious to regular munitions. Effect: Scrambler rounds add the [Hallucinogenic](../qualities/hallucinogenic-quality.md) (2) and [Recharge](../qualities/recharge-quality.md) qualities to the weapon. Used With: Bolt and Solid Projectile weapons.
 
 _Source: DH2 Core Rulebook, p. 167_
 
@@ -1780,7 +1780,7 @@ Same text in: RT Core Rulebook p. 136; OW Core Rulebook p. 193.
 
 ### Description
 
-These rounds are packed with shards of razor sharp adamantine and are designed to penetrate light armour and mangle massed hordes. Effects: A shotgun loaded with Shredder Rounds increases its penetration by +1 and gains the Tearing Quality. Used With: Astartes Shotguns, Astartes Assault Shotguns.
+These rounds are packed with shards of razor sharp adamantine and are designed to penetrate light armour and mangle massed hordes. Effects: A shotgun loaded with Shredder Rounds increases its penetration by +1 and gains the [Tearing](../qualities/tearing-quality.md) Quality. Used With: Astartes Shotguns, Astartes Assault Shotguns.
 
 _Source: DW Rites of Battle, p. 141_
 
@@ -1792,7 +1792,7 @@ _Source: DW Rites of Battle, p. 141_
 
 ### Description
 
-These barbed crystalline discs are hollow and filled with a virulent genetic toxin that turns a victim’s biochemistry against itself explosively. The ammunition gets its name from the harrowing noise the discs produce as air is dragged into the poison reservoir to replace the toxin as it floods into the target’s body. The toxin subverts the victim’s genetics, defiling tissues and causing organs to fail spectacularly. The resultant damage often causes the victim to detonate, spraying tainted blood and viscera everywhere—something quite distressing for his allies. Effect: The shot is considered to have the Toxic quality, with the following change: if the Toughness Test is failed, the weapon deals 3d10 Explosive damage. When using Shrieker Ammunition, all RoFs of the weapon (except single shot) are halved (so RoF –/–/6 would become –/–/3) Used With: Shuriken Cannons.
+These barbed crystalline discs are hollow and filled with a virulent genetic toxin that turns a victim’s biochemistry against itself explosively. The ammunition gets its name from the harrowing noise the discs produce as air is dragged into the poison reservoir to replace the toxin as it floods into the target’s body. The toxin subverts the victim’s genetics, defiling tissues and causing organs to fail spectacularly. The resultant damage often causes the victim to detonate, spraying tainted blood and viscera everywhere—something quite distressing for his allies. Effect: The shot is considered to have the [Toxic](../qualities/toxic-quality.md) quality, with the following change: if the Toughness Test is failed, the weapon deals 3d10 Explosive damage. When using Shrieker Ammunition, all RoFs of the weapon (except single shot) are halved (so RoF –/–/6 would become –/–/3) Used With: Shuriken Cannons.
 
 _Source: RT Hostile Acquisitions, p. 62_
 
@@ -1824,7 +1824,7 @@ _No description in source._
 
 | Source | Page | Authority | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|
-| OW Shield of Humanity | 130 | official | 2d10+6 X | 10 | Concussive (2), Blast (3) | 3 kg | Very Rare |
+| OW Shield of Humanity | 130 | official | 2d10+6 X | 10 | [Concussive](../qualities/concussive-quality.md) (2), [Blast](../qualities/blast-quality.md) (3) | 3 kg | Very Rare |
 
 ### Description
 
@@ -1844,7 +1844,7 @@ _Source: OW Shield of Humanity, p. 130_
 
 ### Description
 
-Not nearly as potent as Purgatus stakes, these bolts still make a mockery of those who gain strength from the Warp. Effect: A weapon using silver stakes gains the Sanctified quality and inflicts an additional 1d10 damage against targets with the Daemonic or Psyker trait. Used With: Crossbows.
+Not nearly as potent as Purgatus stakes, these bolts still make a mockery of those who gain strength from the Warp. Effect: A weapon using silver stakes gains the [Sanctified](../qualities/sanctified-quality.md) quality and inflicts an additional 1d10 damage against targets with the Daemonic or Psyker trait. Used With: Crossbows.
 
 _Source: DH2 Enemies Within, p. 48_
 
@@ -1852,11 +1852,11 @@ _Source: DH2 Enemies Within, p. 48_
 
 | Source | Page | Authority | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|
-| OW Shield of Humanity | 130 | official | 4d10+12 X | 12 | Proven (4) | 4000 kg | Very Rare |
+| OW Shield of Humanity | 130 | official | 4d10+12 X | 12 | [Proven](../qualities/proven-quality.md) (4) | 4000 kg | Very Rare |
 
 ### Description
 
-Sky Eagle rockets change the mission capabilities of the Manticore from heavy ground suppression to anti-air support. Sky Eagle Rockets are lethal weapons that track their targets with surprising accuracy, making them far more effective than most “spray and pray” anti-aircraft weapons. Sky Eagle rockets do not have the Indirect (4) Quality and may not be fired Indirectly. They can be fired directly at ground targets, but suffer a Ballistic Skill penalty of –30 when used in this manner.
+Sky Eagle rockets change the mission capabilities of the Manticore from heavy ground suppression to anti-air support. Sky Eagle Rockets are lethal weapons that track their targets with surprising accuracy, making them far more effective than most “spray and pray” anti-aircraft weapons. Sky Eagle rockets do not have the [Indirect](../qualities/indirect-quality.md) (4) Quality and may not be fired Indirectly. They can be fired directly at ground targets, but suffer a Ballistic Skill penalty of –30 when used in this manner.
 
 _Source: OW Shield of Humanity, p. 130_
 
@@ -1868,7 +1868,7 @@ _Source: OW Shield of Humanity, p. 130_
 
 ### Description
 
-A heavy, solid block of adamantine designed to deal massive damage and inflict as much trauma on a victim as possible. Slug rounds also make good close-range anti-materiel rounds. Effects: Shotguns loaded with Slug Rounds lose their Scatter Quality but gain both the Tearing and Felling (1) Qualities. Used With: Astartes Shotgun, Astartes Assault Shotguns.
+A heavy, solid block of adamantine designed to deal massive damage and inflict as much trauma on a victim as possible. Slug rounds also make good close-range anti-materiel rounds. Effects: Shotguns loaded with Slug Rounds lose their [Scatter](../qualities/scatter-quality.md) Quality but gain both the [Tearing](../qualities/tearing-quality.md) and [Felling](../qualities/felling-quality.md) (1) Qualities. Used With: Astartes Shotgun, Astartes Assault Shotguns.
 
 _Source: DW Rites of Battle, p. 141_
 
@@ -1880,7 +1880,7 @@ _Source: DW Rites of Battle, p. 141_
 
 ### Description
 
-These shells contain a fluid similar to that used in webber weapons, and on impact explode in a mass of ensnaring sticky filaments. Contact with air causes them to solidify, making it almost impossible for the target to escape. While not as capable as a proper web gun, snare shells are a handy accessory for any shotgun user as no extra training is needed to use them. Effects: Snare Shells decrease the weapon’s base damage by 2, but give the weapon the Snare Quality. Used With: Shotguns, pump-action shotguns, shotgun pistols, and shotcannons.
+These shells contain a fluid similar to that used in webber weapons, and on impact explode in a mass of ensnaring sticky filaments. Contact with air causes them to solidify, making it almost impossible for the target to escape. While not as capable as a proper web gun, snare shells are a handy accessory for any shotgun user as no extra training is needed to use them. Effects: Snare Shells decrease the weapon’s base damage by 2, but give the weapon the [Snare](../qualities/snare-quality.md) Quality. Used With: Shotguns, pump-action shotguns, shotgun pistols, and shotcannons.
 
 _Source: RT Into the Storm, p. 129_
 
@@ -1893,13 +1893,13 @@ _Source: RT Into the Storm, p. 129_
 
 ### Description
 
-Perhaps the most common alternate form of shotgun ammunition, a solid slug is literally just a solid lump of dense metal. While not quite as devastating at extremely close ranges, the slugs pack a considerable punch and are more effective at longer ranges than the normal cloud of shot. Effect: Shotguns loaded with solid slugs lose the Scatter quality, and increase Damage by 1 and Pen by 2. Used With: Shotguns (all kinds).
+Perhaps the most common alternate form of shotgun ammunition, a solid slug is literally just a solid lump of dense metal. While not quite as devastating at extremely close ranges, the slugs pack a considerable punch and are more effective at longer ranges than the normal cloud of shot. Effect: Shotguns loaded with solid slugs lose the [Scatter](../qualities/scatter-quality.md) quality, and increase Damage by 1 and Pen by 2. Used With: Shotguns (all kinds).
 
 _Source: RT Hostile Acquisitions, p. 62_
 
 #### Only War
 
-Solid slug rounds replace the scattershot of standard shotgun cartridges with a solid lead round, giving up spread for improved damage against both armour and flesh. Effect: A shotgun loaded with slug rounds increases its Damage by +1 and Penetration by +2. It loses the Scatter Quality. Used with: Any shotgun.
+Solid slug rounds replace the scattershot of standard shotgun cartridges with a solid lead round, giving up spread for improved damage against both armour and flesh. Effect: A shotgun loaded with slug rounds increases its Damage by +1 and Penetration by +2. It loses the [Scatter](../qualities/scatter-quality.md) Quality. Used with: Any shotgun.
 
 _Source: OW Hammer of the Emperor, p. 124_
 
@@ -1943,7 +1943,7 @@ _Source: DW Core Rulebook, p. 161_
 
 | Source | Page | Authority | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|
-| OW Shield of Humanity | 130 | official | 6d10 X | 4 | Blast (10), Concussive (6) | 4500 kg | Very Rare |
+| OW Shield of Humanity | 130 | official | 6d10 X | 4 | [Blast](../qualities/blast-quality.md) (10), [Concussive](../qualities/concussive-quality.md) (6) | 4500 kg | Very Rare |
 
 ### Description
 
@@ -1983,7 +1983,7 @@ _No description in source._
 
 ### Description
 
-Used by some enforcers, Arbitrators, bounty hunters and game hunters to subdue targets rather than kill them, these shells contain a small, single-use shock generator connected to a collection of sharp metal prongs. The shell discharges into an enemy struck, expending its entire charge in one go. Effect: Shotguns loaded with stun shells lose the Scatter quality, but gain the Shocking quality. Used With: Shotguns (all kinds).
+Used by some enforcers, Arbitrators, bounty hunters and game hunters to subdue targets rather than kill them, these shells contain a small, single-use shock generator connected to a collection of sharp metal prongs. The shell discharges into an enemy struck, expending its entire charge in one go. Effect: Shotguns loaded with stun shells lose the [Scatter](../qualities/scatter-quality.md) quality, but gain the [Shocking](../qualities/shocking-quality.md) quality. Used With: Shotguns (all kinds).
 
 _Source: RT Hostile Acquisitions, p. 62_
 
@@ -2005,7 +2005,7 @@ Same text in: OW Core Rulebook p. 195.
 
 #### Dark Heresy (2nd ed.)
 
-Tempest bolt shells are perhaps the rarest variety of bolt round, manufactured only in the temples of Mars. Each contains a powerful miniaturised plasma-shock generator that releases a pulse of electromagnetic and thermal energy as the shell detonates. They are particularly effective against machine targets, but obtaining them from the Machine Cult is a nigh-impossible task. Effect: Tempest bolt shells change the weapon’s damage type to Energy and grant it the Shocking quality. They also add 3 to the weapon’s damage against targets with the Machine trait. Used With: Bolt pistols, boltguns, and heavy bolters.
+Tempest bolt shells are perhaps the rarest variety of bolt round, manufactured only in the temples of Mars. Each contains a powerful miniaturised plasma-shock generator that releases a pulse of electromagnetic and thermal energy as the shell detonates. They are particularly effective against machine targets, but obtaining them from the Machine Cult is a nigh-impossible task. Effect: Tempest bolt shells change the weapon’s damage type to Energy and grant it the [Shocking](../qualities/shocking-quality.md) quality. They also add 3 to the weapon’s damage against targets with the Machine trait. Used With: Bolt pistols, boltguns, and heavy bolters.
 
 _Source: DH2 Core Rulebook, p. 167_
 
@@ -2017,7 +2017,7 @@ _Source: DH2 Core Rulebook, p. 167_
 
 ### Description
 
-Rediscovered by the eccentric and outspoken Tech-Priest Magos Dahnnic Rhom, these bolts contain a proximity sensor that explodes a fraction of a second before impact. This detonation creates a micro-singularity that sends a concussive wave of unrelenting force in all directions. Effect: A weapon using this ammunition gains the Blast (5) and Concussive (5) qualities. Additionally, anyone within the blast radius must pass a Hard (–20) Strength test or be thrown 1d5 metres away from the centre of the blast and knocked Prone. Used With: Crossbows.
+Rediscovered by the eccentric and outspoken Tech-Priest Magos Dahnnic Rhom, these bolts contain a proximity sensor that explodes a fraction of a second before impact. This detonation creates a micro-singularity that sends a concussive wave of unrelenting force in all directions. Effect: A weapon using this ammunition gains the [Blast](../qualities/blast-quality.md) (5) and [Concussive](../qualities/concussive-quality.md) (5) qualities. Additionally, anyone within the blast radius must pass a Hard (–20) Strength test or be thrown 1d5 metres away from the centre of the blast and knocked Prone. Used With: Crossbows.
 
 _Source: DH2 Enemies Within, p. 48_
 
@@ -2029,7 +2029,7 @@ _Source: DH2 Enemies Within, p. 48_
 
 ### Description
 
-Another attempt by the Tech-Adepts of Core Theta to marry more advanced technology with the primitive nature of crossbows, these bolts embed several micro-electrical capacitors within a tungsten tip, creating a non-lethal charge designed to incapacitate anything up to a grox in size. Effect: A weapon using shock bolts gains the Shocking quality. In addition, if the target fails its Toughness test from the Shocking effect by three or more degrees, it becomes Unconscious instead of Stunned for a number of rounds equal to his degrees of failure.. Used With: Crossbows.
+Another attempt by the Tech-Adepts of Core Theta to marry more advanced technology with the primitive nature of crossbows, these bolts embed several micro-electrical capacitors within a tungsten tip, creating a non-lethal charge designed to incapacitate anything up to a grox in size. Effect: A weapon using shock bolts gains the [Shocking](../qualities/shocking-quality.md) quality. In addition, if the target fails its Toughness test from the Shocking effect by three or more degrees, it becomes Unconscious instead of Stunned for a number of rounds equal to his degrees of failure.. Used With: Crossbows.
 
 _Source: DH2 Enemies Within, p. 48_
 
@@ -2041,7 +2041,7 @@ _Source: DH2 Enemies Within, p. 48_
 
 ### Description
 
-Some feudal cultures have the unpleasant habit of preparing shot with vermin poison, deadly spores, or worse. Many travellers in the Expanse adopt this practice with more modern weaponry, with horrifying results. Of course, utilising such dangerous substances can be just as risky to the wielder. Effects: The weapon gains the Toxic special quality. If the weapon ever jams, the wielder takes 1d5 damage, ignoring Armour and Toughness. Used With: Any Solid Projectile and Flame Weapons.
+Some feudal cultures have the unpleasant habit of preparing shot with vermin poison, deadly spores, or worse. Many travellers in the Expanse adopt this practice with more modern weaponry, with horrifying results. Of course, utilising such dangerous substances can be just as risky to the wielder. Effects: The weapon gains the [Toxic](../qualities/toxic-quality.md) special quality. If the weapon ever jams, the wielder takes 1d5 damage, ignoring Armour and Toughness. Used With: Any Solid Projectile and Flame Weapons.
 
 _Source: RT Into the Storm, p. 129_
 
@@ -2049,11 +2049,11 @@ _Source: RT Into the Storm, p. 129_
 
 | Source | Page | Authority | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|
-| OW Shield of Humanity | 130 | official | 1d10+1 | 2 | Blast (1), Corrosive, Toxic (2) | – | Extremely Rare |
+| OW Shield of Humanity | 130 | official | 1d10+1 | 2 | [Blast](../qualities/blast-quality.md) (1), [Corrosive](../qualities/corrosive-quality.md), [Toxic](../qualities/toxic-quality.md) (2) | – | Extremely Rare |
 
 ### Description
 
-Hard to manufacture and even harder to aim, toxin slugs sacrifice range due to their heavy construction. However the brutal effects of even a single slug make the sacrifice worthwhile. Toxin slugs halve the range of the Longshot, and gain no benefit from the Accurate Quality.
+Hard to manufacture and even harder to aim, toxin slugs sacrifice range due to their heavy construction. However the brutal effects of even a single slug make the sacrifice worthwhile. Toxin slugs halve the range of the Longshot, and gain no benefit from the [Accurate](../qualities/accurate-quality.md) Quality.
 
 _Source: OW Shield of Humanity, p. 129_
 
@@ -2065,7 +2065,7 @@ _Source: OW Shield of Humanity, p. 129_
 
 ### Description
 
-Dangerous toxic chemicals are mixed with weapons-grade promethium, intended to burn off and produce noxious fumes when a weapon filled with such fuel fires. These fumes are often as deadly as the flames themselves. Flamers loaded with this fuel are frequently used to scour the lower decks of starships of the vermin that often come to infest them, but they are commonly turned against enemies by ruthless armsmen and pirates. Effect: Flame weapons loaded with this fuel gain the Toxic quality. Used With: All Flame weapons.
+Dangerous toxic chemicals are mixed with weapons-grade promethium, intended to burn off and produce noxious fumes when a weapon filled with such fuel fires. These fumes are often as deadly as the flames themselves. Flamers loaded with this fuel are frequently used to scour the lower decks of starships of the vermin that often come to infest them, but they are commonly turned against enemies by ruthless armsmen and pirates. Effect: Flame weapons loaded with this fuel gain the [Toxic](../qualities/toxic-quality.md) quality. Used With: All Flame weapons.
 
 _Source: RT Hostile Acquisitions, p. 62_
 
@@ -2077,7 +2077,7 @@ _Source: RT Hostile Acquisitions, p. 62_
 
 ### Description
 
-Tracer rounds are anointed with a pyrotechnic alchemical compound during construction, so that they burn brightly and visibly in flight, to allow for aiming corrections. Tracer rounds are usually interspersed with regular ammo, with every fourth or fifth round being a tracer. As a side effect of its luminescence, a tracer round can ignite highly combustible materials, and so certain precautions should be observed when firing them. Effect: When making a Full-Auto Attack, the character scores an additional number of Degrees of Success equal to one half of the initial Degrees of Success, rounding up. If a Player Character’s Comrade is equipped with tracer rounds, he adds an additional +5 to Ballistic Skill Tests when using the Ranged Volley Order (for a total of +10). At Point Blank Range, tracer rounds gain the Flame Quality. At the GM’s discretion, tracers may have a chance of igniting inflammable materials at longer ranges, as well. Used with: Any Solid Projectile weapon.
+Tracer rounds are anointed with a pyrotechnic alchemical compound during construction, so that they burn brightly and visibly in flight, to allow for aiming corrections. Tracer rounds are usually interspersed with regular ammo, with every fourth or fifth round being a tracer. As a side effect of its luminescence, a tracer round can ignite highly combustible materials, and so certain precautions should be observed when firing them. Effect: When making a Full-Auto Attack, the character scores an additional number of Degrees of Success equal to one half of the initial Degrees of Success, rounding up. If a Player Character’s Comrade is equipped with tracer rounds, he adds an additional +5 to Ballistic Skill Tests when using the Ranged Volley Order (for a total of +10). At Point Blank Range, tracer rounds gain the [Flame](../qualities/flame-quality.md) Quality. At the GM’s discretion, tracers may have a chance of igniting inflammable materials at longer ranges, as well. Used with: Any Solid Projectile weapon.
 
 _Source: OW Hammer of the Emperor, p. 124_
 
@@ -2101,7 +2101,7 @@ _Source: RT Into the Storm, p. 130_
 
 ### Description
 
-Inferno Bolts are standard Legion bolter shells inscribed with runes of power dedicated to the Changer of Ways. They glow with an inner light as the runes themselves writhe with barely contained might. When fired, the bolts explode in brilliant displays of cobalt and vermilion fire, destroying all nearby with baleful warp energies. The weapon loses its Tearing Quality, but gains the Warp Weapon and Blast (2) Qualities. Inferno Bolts only function when used by someone dedicated to Tzeentch, are too unstable to fire in any mode other than single shot, and lose their Warp Weapon Quality when used against non-living targets.
+Inferno Bolts are standard Legion bolter shells inscribed with runes of power dedicated to the Changer of Ways. They glow with an inner light as the runes themselves writhe with barely contained might. When fired, the bolts explode in brilliant displays of cobalt and vermilion fire, destroying all nearby with baleful warp energies. The weapon loses its [Tearing](../qualities/tearing-quality.md) Quality, but gains the [Warp Weapon](../qualities/warp-weapon-quality.md) and [Blast](../qualities/blast-quality.md) (2) Qualities. Inferno Bolts only function when used by someone dedicated to Tzeentch, are too unstable to fire in any mode other than single shot, and lose their [Warp Weapon](../qualities/warp-weapon-quality.md) Quality when used against non-living targets.
 
 _Source: BC Tome of Fate, p. 41_
 
@@ -2114,13 +2114,13 @@ _Source: BC Tome of Fate, p. 41_
 
 ### Description
 
-Originally designed during the Great Scouring for use against Traitor Marines, Vengeance rounds are incredibly rare bolter shells that utilise unstable flux core technology. Inherently dangerous to discharge, they are nonetheless devastatingly effective at punching through armour and delivering gruesome injury to their target. Effects: A weapon using Vengeance Rounds gains the Unstable Quality and adds +3 to its Damage and Penetration. However, the weapon also gains the Overheats Quality. Used With: Bolt pistols, bolters, and heavy bolters.
+Originally designed during the Great Scouring for use against Traitor Marines, Vengeance rounds are incredibly rare bolter shells that utilise unstable flux core technology. Inherently dangerous to discharge, they are nonetheless devastatingly effective at punching through armour and delivering gruesome injury to their target. Effects: A weapon using Vengeance Rounds gains the [Unstable](../qualities/unstable-quality.md) Quality and adds +3 to its Damage and Penetration. However, the weapon also gains the [Overheats](../qualities/overheats-quality.md) Quality. Used With: Bolt pistols, bolters, and heavy bolters.
 
 _Source: RT Faith and Coin, p. 94_
 
 #### Deathwatch
 
-Vengeance rounds were originally created to combat the Adeptus Astartes’ most bitter foe: Chaos Space Marines. Designed to breach power armour of Space Marine calibre, the core of each round contains a spark of unstable matter that creates a micro-fission explosion upon detonation. Each delicately engineered bolt is supremely effective at thwarting armour and eradicating even the most resilient target, but the technology needed to imbue a bolt shell with such power carries great risks. Effects: The weapon gains the Felling (1) Quality, and its Penetration increases to 9. Vengeance rounds detonate prematurely on an attack roll of 91–100. When this happens, the firer suffers explosive damage equal to the weapon’s damage with a Penetration of 5 to an arm location (the arm holding the weapon if it was fired one-handed, or a random arm if fired with two hands). This automatically causes the weapon to Jam, and happens too quickly to avoid the damage by dropping the weapon. Used With: All bolt weapons.
+Vengeance rounds were originally created to combat the Adeptus Astartes’ most bitter foe: Chaos Space Marines. Designed to breach power armour of Space Marine calibre, the core of each round contains a spark of unstable matter that creates a micro-fission explosion upon detonation. Each delicately engineered bolt is supremely effective at thwarting armour and eradicating even the most resilient target, but the technology needed to imbue a bolt shell with such power carries great risks. Effects: The weapon gains the [Felling](../qualities/felling-quality.md) (1) Quality, and its Penetration increases to 9. Vengeance rounds detonate prematurely on an attack roll of 91–100. When this happens, the firer suffers explosive damage equal to the weapon’s damage with a Penetration of 5 to an arm location (the arm holding the weapon if it was fired one-handed, or a random arm if fired with two hands). This automatically causes the weapon to Jam, and happens too quickly to avoid the damage by dropping the weapon. Used With: All bolt weapons.
 
 _Source: DW Core Rulebook, p. 161_
 
@@ -2144,7 +2144,7 @@ _Source: DW Core Rulebook, p. 161_
 
 ### Description
 
-Although rare on feudal worlds, armoured vehicles are common throughout the Imperium. This ammunition attempts to solve the ineffectiveness of low-tech weapons against armour by fitting small melta charges and magnetic clamps to the front of crossbow bolts. The results are dangerous anti-tank rounds, but ones that suffer from inaccuracy due to weight. Effect: A weapon using thermal bolts loses the Primitive and Accurate qualities (if it has them), but gains +1d10 Energy damage, penetration 6, and the Melta and Inaccurate qualities. These bolts weigh twice as much as regular crossbow bolts. Used With: Crossbows.
+Although rare on feudal worlds, armoured vehicles are common throughout the Imperium. This ammunition attempts to solve the ineffectiveness of low-tech weapons against armour by fitting small melta charges and magnetic clamps to the front of crossbow bolts. The results are dangerous anti-tank rounds, but ones that suffer from inaccuracy due to weight. Effect: A weapon using thermal bolts loses the [Primitive](../qualities/primitive-quality.md) and [Accurate](../qualities/accurate-quality.md) qualities (if it has them), but gains +1d10 Energy damage, penetration 6, and the [Melta](../qualities/melta-quality.md) and [Inaccurate](../qualities/inaccurate-quality.md) qualities. These bolts weigh twice as much as regular crossbow bolts. Used With: Crossbows.
 
 _Source: DH2 Enemies Within, p. 47_
 
@@ -2156,7 +2156,7 @@ _Source: DH2 Enemies Within, p. 47_
 
 ### Description
 
-A cruel device intended to cause maximum lingering damage, a shard bolt is made of a brittle metal that breaks apart after penetration. These shards twist further into the victim’s flesh and are excruciating to remove. Effect: A weapon using shard bolt ammunition gains the Crippling (2) quality. Used With: Crossbows.
+A cruel device intended to cause maximum lingering damage, a shard bolt is made of a brittle metal that breaks apart after penetration. These shards twist further into the victim’s flesh and are excruciating to remove. Effect: A weapon using shard bolt ammunition gains the [Crippling](../qualities/crippling-quality.md) (2) quality. Used With: Crossbows.
 
 _Source: DH2 Enemies Within, p. 48_
 
@@ -2168,6 +2168,6 @@ _Source: DH2 Enemies Within, p. 48_
 
 ### Description
 
-These ungainly shells and arrowheads are filled with promethium or other highly incendiary materials, and ignite with immolating fire on impact. Few heretics can withstand this fury of the righteous made manifest. Effect: A weapon using this ammunition gains the Flame and Unreliable qualities, and loses the Blast quality (if it had it). Used With: Bows, Crossbows, Shotguns.
+These ungainly shells and arrowheads are filled with promethium or other highly incendiary materials, and ignite with immolating fire on impact. Few heretics can withstand this fury of the righteous made manifest. Effect: A weapon using this ammunition gains the [Flame](../qualities/flame-quality.md) and [Unreliable](../qualities/unreliable-quality.md) qualities, and loses the [Blast](../qualities/blast-quality.md) quality (if it had it). Used With: Bows, Crossbows, Shotguns.
 
 _Source: DH2 Enemies Within, p. 48_

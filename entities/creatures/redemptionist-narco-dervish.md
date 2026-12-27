@@ -34,7 +34,7 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Rusty [Chainsword](../weapons/chainsword.md) | 1d10+5 | 0 | Tearing |
+| Rusty [Chainsword](../weapons/chainsword.md) | 1d10+5 | 0 | [Tearing](../qualities/tearing-quality.md) |
 | Ceramite Knife | 1d5+3 | 0 | — |
 
 _Source: DH1 Apostasy Gambit 2: Church of the Damned, p. 58_

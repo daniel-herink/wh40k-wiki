@@ -3,7 +3,7 @@ title: "Sharpshooter (OW)"
 slug: sharpshooter-ow
 type: ow-speciality
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [ow]
 tags: [speciality, advanced, line-ow]
 sources:
@@ -25,7 +25,7 @@ Only War [advanced speciality](specialities.md).
 
 **New Talents:** Either [Heightened Senses](../talents/heightened-senses.md) (Sight) and [Deadeye Shot](../talents/deadeye-shot.md) or [Lasgun Volley](../talents/lasgun-volley.md).
 
-**Specialist Equipment:** Good Craftsmanship Triplex-Pattern lasgun or Good Craftsmanship long-las or Good Craftsmanship missile launcher with 4 krak missiles.
+**Specialist Equipment:** [Good Craftsmanship](../qualities/craftsmanship.md) Triplex-Pattern lasgun or Good Craftsmanship long-las or Good Craftsmanship missile launcher with 4 krak missiles.
 
 ## Comrade advances
 
@@ -45,7 +45,7 @@ The Sharpshooter’s Comrade carries magnoculars and other tools to help line up
 
 **Cost:** 500 xp
 
-The Sharpshooter’s Comrade uses his equipment and experience to help the Sharpshooter set up a deadly shot with any weapon a Sharpshooter might be assigned. For the Sharpshooter’s next single shot Ranged Attack, his weapon counts as having the Accurate Quality. The Sharpshooter’s Comrade must be in Cohesion to enact this Order. This Order cannot be used for weapons with the Blast, Haywire, Inaccurate, Indirect, Scatter, Spray, Storm, or Twin-Linked Qualities, and does not add Damage for weapons that do not normally deal Damage.
+The Sharpshooter’s Comrade uses his equipment and experience to help the Sharpshooter set up a deadly shot with any weapon a Sharpshooter might be assigned. For the Sharpshooter’s next single shot Ranged Attack, his weapon counts as having the [Accurate](../qualities/accurate-quality.md) Quality. The Sharpshooter’s Comrade must be in Cohesion to enact this Order. This Order cannot be used for weapons with the [Blast](../qualities/blast-quality.md), [Haywire](../qualities/haywire-quality.md), [Inaccurate](../qualities/inaccurate-quality.md), [Indirect](../qualities/indirect-quality.md), [Scatter](../qualities/scatter-quality.md), [Spray](../qualities/spray-quality.md), [Storm](../qualities/storm-quality.md), or [Twin-Linked](../qualities/twin-linked-quality.md) Qualities, and does not add Damage for weapons that do not normally deal Damage.
 
 _Source: OW Hammer of the Emperor, p. 83–86_
 

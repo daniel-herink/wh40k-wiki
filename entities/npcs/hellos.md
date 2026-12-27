@@ -35,8 +35,8 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| [Bolt pistol](../weapons/bolt-pistol.md) | 30m | S/2/– | 1d10+5 X | 4 | 8 | Full | Tearing |
-| [power sword](../weapons/power-sword.md) | — | — | 1d10+8 E | 6 | — | — | Balanced, Power Field |
+| [Bolt pistol](../weapons/bolt-pistol.md) | 30m | S/2/– | 1d10+5 X | 4 | 8 | Full | [Tearing](../qualities/tearing-quality.md) |
+| [power sword](../weapons/power-sword.md) | — | — | 1d10+8 E | 6 | — | — | [Balanced](../qualities/balanced-quality.md), [Power Field](../qualities/power-field-quality.md) |
 
 _Source: DH1 Haarlock's Legacy 2: Damned Cities, p. 62_
 

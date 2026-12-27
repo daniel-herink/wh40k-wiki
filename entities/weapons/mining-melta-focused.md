@@ -3,7 +3,7 @@ title: "Mining Melta (Focused)"
 slug: mining-melta-focused
 type: weapon
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -17,7 +17,7 @@ class: ["Heavy"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT Faith and Coin | 82 | official | Heavy | 5m | S/–/– | 3d10+8 E | 13 | 6 | 3 Full | Overheats | 36 kg | Rare |
+| RT Faith and Coin | 82 | official | Heavy | 5m | S/–/– | 3d10+8 E | 13 | 6 | 3 Full | [Overheats](../qualities/overheats-quality.md) | 36 kg | Rare |
 
 ## Description
 

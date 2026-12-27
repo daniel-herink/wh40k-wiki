@@ -36,7 +36,7 @@ sources:
 |---|---|---|---|---|---|---|---|
 | [Hand cannon](../weapons/hand-cannon.md) with dumdum bullets | 35m | S/–/– | 1d10+6 I | 3 | 5 | 2Full | — |
 | mono knife | 3m | — | 1d5+3 R | 2 | — | — | — |
-| electro whip | — | — | 1d10+5 I | — | — | — | Flexible, Shocking |
+| electro whip | — | — | 1d10+5 I | — | — | — | [Flexible](../qualities/flexible-quality.md), [Shocking](../qualities/shocking-quality.md) |
 
 _Includes Strength Bonus._
 

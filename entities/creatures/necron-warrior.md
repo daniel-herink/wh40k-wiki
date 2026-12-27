@@ -3,7 +3,7 @@ title: "Necron Warrior"
 slug: necron-warrior
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [rt, dw, bc]
 tags: [creature, necrons, line-rt, line-dw, line-bc]
 sources:
@@ -55,8 +55,8 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Gauss Flayer](../weapons/gauss-flayer.md) | Basic | 100m | S/2/– | 1d10+6 E | 3 | — | — | Gauss |
-| Weapon Blade | Melee | — | — | 1d10+6 R | 2 | — | — | Unwieldy |
+| [Gauss Flayer](../weapons/gauss-flayer.md) | Basic | 100m | S/2/– | 1d10+6 E | 3 | — | — | [Gauss](../qualities/gauss-quality.md) |
+| Weapon Blade | Melee | — | — | 1d10+6 R | 2 | — | — | [Unwieldy](../qualities/unwieldy-quality.md) |
 
 _Source: RT Shedding Light, p. 19_
 
@@ -68,7 +68,7 @@ Necron Warriors are implacable and utterly deadly. They march forward toward the
 
 The following Traits and Weapon Qualities are used in the NPC and weapon profiles in this adventure. Swarm (New Trait)
 
-While some creatures are too small to do much on their own, Swarms of them can overwhelm their opponents via sheer weight of numbers. A Swarm is often a mass of Miniscule or Puny creatures. Any attack from a weapon that does not have the Blast, Flame, Spray, or Scatter Quality only inflicts half Damage to a creature with this Trait, and these creatures cannot be Grappled, Knocked Down, or Pinned. A Swarm creature can pour through suitable small openings, such as ducts, vents, and the like, but cannot Jump. A Swarm creature is destroyed once all its Wounds are lost. Gauss (New Weapon Quality)
+While some creatures are too small to do much on their own, Swarms of them can overwhelm their opponents via sheer weight of numbers. A Swarm is often a mass of Miniscule or Puny creatures. Any attack from a weapon that does not have the [Blast](../qualities/blast-quality.md), [Flame](../qualities/flame-quality.md), [Spray](../qualities/spray-quality.md), or [Scatter](../qualities/scatter-quality.md) Quality only inflicts half Damage to a creature with this Trait, and these creatures cannot be Grappled, Knocked Down, or Pinned. A Swarm creature can pour through suitable small openings, such as ducts, vents, and the like, but cannot Jump. A Swarm creature is destroyed once all its Wounds are lost. Gauss (New Weapon Quality)
 
 Gauss weapons are terrifying examples of advanced technology. When character attacking with a Gauss weapon scores a 10 on a Damage die, he automatically inflicts Righteous Fury (without making a second attack roll as normal).
 
@@ -100,8 +100,8 @@ _Source: RT Shedding Light, p. 19–20_
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Gauss Flayer](../weapons/gauss-flayer.md) (Ranged) | Basic | 100m | S/2/– | 1d10+8 E | 5 | — | — | Gauss |
-| [Gauss Flayer](../weapons/gauss-flayer.md) (Melee) | Melee | — | — | 1d10+8 R | 2 | — | — | Unwieldy |
+| [Gauss Flayer](../weapons/gauss-flayer.md) (Ranged) | Basic | 100m | S/2/– | 1d10+8 E | 5 | — | — | [Gauss](../qualities/gauss-quality.md) |
+| [Gauss Flayer](../weapons/gauss-flayer.md) (Melee) | Melee | — | — | 1d10+8 R | 2 | — | — | [Unwieldy](../qualities/unwieldy-quality.md) |
 
 #### Special rules
 
@@ -141,8 +141,8 @@ _Source: DW The Outer Reach, p. 129_
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Gauss Flayer](../weapons/gauss-flayer.md) | Basic | 100m | S/2/– | 1d10+8 E | 3 | — | — | Gauss |
-| Weapon Blade | — | — | — | 1d10+8 R | 2 | — | — | Unwieldy |
+| [Gauss Flayer](../weapons/gauss-flayer.md) | Basic | 100m | S/2/– | 1d10+8 E | 3 | — | — | [Gauss](../qualities/gauss-quality.md) |
+| Weapon Blade | — | — | — | 1d10+8 R | 2 | — | — | [Unwieldy](../qualities/unwieldy-quality.md) |
 
 _Source: BC Core Rulebook, p. 371_
 
@@ -178,8 +178,8 @@ _Source: BC Core Rulebook, p. 370–371_
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Gauss Flayer](../weapons/gauss-flayer.md) | Basic | 100m | S/2/– | 1d10+8 E | 3 | — | — | Gauss |
-| Weapon Blade | — | — | — | 1d10+8 R | 2 | — | — | Unwieldy |
+| [Gauss Flayer](../weapons/gauss-flayer.md) | Basic | 100m | S/2/– | 1d10+8 E | 3 | — | — | [Gauss](../qualities/gauss-quality.md) |
+| Weapon Blade | — | — | — | 1d10+8 R | 2 | — | — | [Unwieldy](../qualities/unwieldy-quality.md) |
 
 _Source: BC Hand of Corruption, p. 139_
 

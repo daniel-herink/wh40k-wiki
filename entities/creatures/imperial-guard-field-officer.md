@@ -3,7 +3,7 @@ title: "Imperial Guard Field Officer"
 slug: imperial-guard-field-officer
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [creature, people-of-the-imperium, line-dw]
 sources:
@@ -38,10 +38,10 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| [Boltgun](../weapons/boltgun.md) | 90m | S/2/– | 1d10+5 X | 4 | 24 | Full | Tearing |
-| [Bolt Pistol](../weapons/bolt-pistol.md) | 30m | S/2/– | 1d10+5 X | 4 | 8 | Full | Tearing |
-| [Power Sword](../weapons/power-sword.md) | — | — | 1d10+8 E | 6 | — | — | Balanced, Power Field |
-| [Chainsword](../weapons/chainsword.md) | — | — | 1d10+5 R | 2 | — | — | Balanced, Tearing |
+| [Boltgun](../weapons/boltgun.md) | 90m | S/2/– | 1d10+5 X | 4 | 24 | Full | [Tearing](../qualities/tearing-quality.md) |
+| [Bolt Pistol](../weapons/bolt-pistol.md) | 30m | S/2/– | 1d10+5 X | 4 | 8 | Full | [Tearing](../qualities/tearing-quality.md) |
+| [Power Sword](../weapons/power-sword.md) | — | — | 1d10+8 E | 6 | — | — | [Balanced](../qualities/balanced-quality.md), [Power Field](../qualities/power-field-quality.md) |
+| [Chainsword](../weapons/chainsword.md) | — | — | 1d10+5 R | 2 | — | — | [Balanced](../qualities/balanced-quality.md), [Tearing](../qualities/tearing-quality.md) |
 
 _Source: DW Core Rulebook, p. 376_
 

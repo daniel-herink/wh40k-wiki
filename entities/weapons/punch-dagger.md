@@ -3,7 +3,7 @@ title: "Punch Dagger"
 slug: punch-dagger
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -17,7 +17,7 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|
-| DH1 The Inquisitor's Handbook | 100 | official | Melee | — | 1d5+1 R | 2 | Primitive | 0.5 kg | 4 | Plentiful |
+| DH1 The Inquisitor's Handbook | 100 | official | Melee | — | 1d5+1 R | 2 | [Primitive](../qualities/primitive-quality.md) | 0.5 kg | 4 | Plentiful |
 
 ## Description
 

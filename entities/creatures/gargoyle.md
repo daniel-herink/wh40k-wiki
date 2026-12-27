@@ -3,7 +3,7 @@ title: "Gargoyle"
 slug: gargoyle
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [creature, tyranids, line-dw]
 sources:
@@ -52,8 +52,8 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| [Fleshborer](../weapons/fleshborer.md) | 20m | S/–/– | 1d10+5 R | 3 | — | — | Living Ammunition, Tearing |
-| Teeth and Claws | — | — | 1d10+3 R | 3 | — | — | Primitive |
+| [Fleshborer](../weapons/fleshborer.md) | 20m | S/–/– | 1d10+5 R | 3 | — | — | [Living Ammunition](../qualities/living-ammunition-quality.md), [Tearing](../qualities/tearing-quality.md) |
+| Teeth and Claws | — | — | 1d10+3 R | 3 | — | — | [Primitive](../qualities/primitive-quality.md) |
 
 #### Special rules
 
@@ -93,8 +93,8 @@ _Source: DW Mark of the Xenos, p. 42_
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| [Fleshborer](../weapons/fleshborer.md) | 20m | S/–/– | 1d10+5 R | 3 | na | na | Living Ammunition, Tearing |
-| teeth and claws | — | — | 1d10+3 R | 3 | — | — | Primitive |
+| [Fleshborer](../weapons/fleshborer.md) | 20m | S/–/– | 1d10+5 R | 3 | na | na | [Living Ammunition](../qualities/living-ammunition-quality.md), [Tearing](../qualities/tearing-quality.md) |
+| teeth and claws | — | — | 1d10+3 R | 3 | — | — | [Primitive](../qualities/primitive-quality.md) |
 
 #### Special rules
 
@@ -132,8 +132,8 @@ _Source: DW Oblivion's Edge, p. 8_
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| [Fleshborer](../weapons/fleshborer.md) | 20m | S/–/– | 1d10+5 R | 3 | — | — | Living Ammunition, Tearing |
-| Teeth and Claws | — | — | 1d10+3 R | 3 | — | — | Primitive |
+| [Fleshborer](../weapons/fleshborer.md) | 20m | S/–/– | 1d10+5 R | 3 | — | — | [Living Ammunition](../qualities/living-ammunition-quality.md), [Tearing](../qualities/tearing-quality.md) |
+| Teeth and Claws | — | — | 1d10+3 R | 3 | — | — | [Primitive](../qualities/primitive-quality.md) |
 
 #### Special rules
 

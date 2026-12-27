@@ -1,0 +1,625 @@
+{
+ "_comment": "names: every quality with a page (scripts/build_quality_pages.py). aliases: other spellings in tables -> name. supplements: definitions outside the core rulebooks: book, page, first words (they may stand inside a paragraph), end = the words behind it.",
+ "names": [
+  "Accurate",
+  "Armorbane",
+  "Armoured",
+  "Balanced",
+  "Blast",
+  "Cleansing Fire",
+  "Concussive",
+  "Corrosive",
+  "Crippling",
+  "Customised",
+  "Daemonbane",
+  "Decay",
+  "Defensive",
+  "Deflagrate",
+  "Deharmonization",
+  "Devastating",
+  "Excruciating",
+  "Extra Hefty",
+  "Fast",
+  "Felling",
+  "Flak Plate",
+  "Flame",
+  "Fleshbane",
+  "Flexible",
+  "Force",
+  "Gauss",
+  "Ghostlight",
+  "Graviton",
+  "Graviton Wave",
+  "Gyro-Stabilised",
+  "Hallucinogenic",
+  "Haywire",
+  "Hefty",
+  "Homing",
+  "Inaccurate",
+  "Indirect",
+  "Irradiated",
+  "Lance",
+  "Living Ammunition",
+  "Maximal",
+  "Melta",
+  "Murderous Strike",
+  "Ogryn-Proof",
+  "Overcharge",
+  "Overheats",
+  "Plasma Wave",
+  "Power Field",
+  "Primitive",
+  "Primitive (Armour)",
+  "Proven",
+  "Rad-Phage",
+  "Razor Sharp",
+  "Reactive",
+  "Recharge",
+  "Reliable",
+  "Sanctified",
+  "Scatter",
+  "Setting Selector",
+  "Shieldbreaker",
+  "Shocking",
+  "Smoke",
+  "Snare",
+  "Spray",
+  "Storm",
+  "Tainted",
+  "Tearing",
+  "Tesla",
+  "Torrent",
+  "Toxic",
+  "Tripod",
+  "Twin-Linked",
+  "Unbalanced",
+  "Unreliable",
+  "Unstable",
+  "Unwieldy",
+  "Vengeful",
+  "Volatile",
+  "Warp Weapon",
+  "Witch-Edge",
+  "Wrecker"
+ ],
+ "aliases": {
+  "Overheat": "Overheats",
+  "Innacurate": "Inaccurate",
+  "Unwieldly": "Unwieldy",
+  "Powerfield": "Power Field",
+  "Warp Weapons": "Warp Weapon",
+  "Gryo-Stabilised": "Gyro-Stabilised",
+  "Gyro-Stabilized": "Gyro-Stabilised",
+  "Ogryn Proof": "Ogryn-Proof",
+  "Customized": "Customised",
+  "Radphage": "Rad-Phage",
+  "Armourbane": "Armorbane"
+ },
+ "supplements": [
+  {
+   "name": "Sanctified",
+   "book": "dh1-ascension",
+   "page": 138,
+   "start": "Damage inflicted by a sanctified"
+  },
+  {
+   "name": "Storm",
+   "book": "dh1-ascension",
+   "page": 138,
+   "start": "A weapon with the Storm Quality"
+  },
+  {
+   "name": "Twin-Linked",
+   "book": "dh1-ascension",
+   "page": 138,
+   "start": "A Twin-linked weapon represents"
+  },
+  {
+   "name": "Sanctified",
+   "book": "dh1-blood-of-martyrs",
+   "page": 115,
+   "start": "Any Damage inflicted by a sanctified",
+   "end": " Storm"
+  },
+  {
+   "name": "Storm",
+   "book": "dh1-blood-of-martyrs",
+   "page": 115,
+   "start": "A weapon with the Storm Quality"
+  },
+  {
+   "name": "Felling",
+   "book": "dh1-daemon-hunter",
+   "page": 67,
+   "start": "Designed to puncture",
+   "end": " sancTiFied"
+  },
+  {
+   "name": "Sanctified",
+   "book": "dh1-daemon-hunter",
+   "page": 67,
+   "start": "Any damage inflicted by a Sanctified",
+   "end": " sToRM"
+  },
+  {
+   "name": "Storm",
+   "book": "dh1-daemon-hunter",
+   "page": 67,
+   "start": "A weapon with the Storm Quality"
+  },
+  {
+   "name": "Excruciating",
+   "book": "dh1-daemon-hunter",
+   "page": 103,
+   "start": "The target of this weapon is wracked"
+  },
+  {
+   "name": "Proven",
+   "book": "dh1-daemon-hunter",
+   "page": 133,
+   "start": "Weapons with a Proven rating"
+  },
+  {
+   "name": "Proven",
+   "book": "dh1-heresy-begets-retribution-ascension-and-blood-of-martyrs-companion",
+   "page": 7,
+   "start": "Weapons with a Proven rating"
+  },
+  {
+   "name": "Haywire",
+   "book": "dh1-the-lathe-worlds",
+   "page": 62,
+   "start": "Haywire weapons use blasts"
+  },
+  {
+   "name": "Maximal",
+   "book": "dh1-the-lathe-worlds",
+   "page": 62,
+   "start": "Maximal weapons have two"
+  },
+  {
+   "name": "Proven",
+   "book": "dh1-the-lathe-worlds",
+   "page": 62,
+   "start": "Weapons with a Proven"
+  },
+  {
+   "name": "Razor Sharp",
+   "book": "dh1-the-lathe-worlds",
+   "page": 62,
+   "start": "The edges of these claws"
+  },
+  {
+   "name": "Storm",
+   "book": "dh1-the-lathe-worlds",
+   "page": 62,
+   "start": "The weapon doubles the amount"
+  },
+  {
+   "name": "Twin-Linked",
+   "book": "dh1-the-lathe-worlds",
+   "page": 62,
+   "start": "A twin-linked weapon represents"
+  },
+  {
+   "name": "Fast",
+   "book": "dh1-the-inquisitor-s-handbook",
+   "page": 97,
+   "start": "The size and speed of this weapon"
+  },
+  {
+   "name": "Hefty",
+   "book": "dh1-bolters-v2-2",
+   "page": 14,
+   "start": "Firing the weapon imposes -10BS"
+  },
+  {
+   "name": "Extra Hefty",
+   "book": "dh1-bolters-v2-2",
+   "page": 14,
+   "start": "Firing the weapon imposes -15BS"
+  },
+  {
+   "name": "Tripod",
+   "book": "dh1-bolters-v2-2",
+   "page": 14,
+   "start": "The weapon must be deployed on a tripod",
+   "end": " Flak plate"
+  },
+  {
+   "name": "Flak Plate",
+   "book": "dh1-bolters-v2-2",
+   "page": 14,
+   "start": "The weapon has a flak plat"
+  },
+  {
+   "name": "Hefty",
+   "book": "dh1-las-weapons3",
+   "page": 9,
+   "start": "Firing the weapon imposes -10BS"
+  },
+  {
+   "name": "Extra Hefty",
+   "book": "dh1-las-weapons3",
+   "page": 9,
+   "start": "Firing the weapon imposes -15BS"
+  },
+  {
+   "name": "Tripod",
+   "book": "dh1-las-weapons3",
+   "page": 9,
+   "start": "The weapon must be deployed on a tripod",
+   "end": " Flak plate"
+  },
+  {
+   "name": "Flak Plate",
+   "book": "dh1-las-weapons3",
+   "page": 9,
+   "start": "The weapon has a flak plat"
+  },
+  {
+   "name": "Armoured",
+   "book": "dh1-bolters-v2-2",
+   "page": 14,
+   "start": "Counts as 1AP"
+  },
+  {
+   "name": "Setting Selector",
+   "book": "dh1-las-weapons3",
+   "page": 9,
+   "start": "Certain lasweapons incorporate"
+  },
+  {
+   "name": "Force",
+   "book": "rt-intothestorm",
+   "page": 128,
+   "start": "Force Weapons are unique"
+  },
+  {
+   "name": "Force",
+   "book": "rt-the-navis-primer",
+   "page": 67,
+   "start": "Force weapons are unique"
+  },
+  {
+   "name": "Witch-Edge",
+   "book": "rt-the-navis-primer",
+   "page": 124,
+   "start": "In the hands of a character with the Secrets"
+  },
+  {
+   "name": "Witch-Edge",
+   "book": "rt-eldar-character-guide",
+   "page": 50,
+   "start": "In the hands of a character with the Secrets"
+  },
+  {
+   "name": "Cleansing Fire",
+   "book": "rt-faithandcoin",
+   "page": 81,
+   "start": "The consecrated promethium"
+  },
+  {
+   "name": "Sanctified",
+   "book": "rt-faithandcoin",
+   "page": 81,
+   "start": "Sanctified weapons are blessed"
+  },
+  {
+   "name": "Felling",
+   "book": "rt-twilight-crusade",
+   "page": 114,
+   "start": "To kill powerful foes"
+  },
+  {
+   "name": "Proven",
+   "book": "rt-twilight-crusade",
+   "page": 114,
+   "start": "Weapons with a Proven Quality"
+  },
+  {
+   "name": "Overcharge",
+   "book": "rt-twilight-crusade",
+   "page": 114,
+   "start": "Weapons with the Overcharge"
+  },
+  {
+   "name": "Gyro-Stabilised",
+   "book": "rt-twilight-crusade",
+   "page": 114,
+   "start": "The weapon has a small auto-stab"
+  },
+  {
+   "name": "Felling",
+   "book": "rt-taucharacterguide",
+   "page": 30,
+   "start": "To kill powerful foes"
+  },
+  {
+   "name": "Proven",
+   "book": "rt-taucharacterguide",
+   "page": 30,
+   "start": "Weapons with a Proven Quality"
+  },
+  {
+   "name": "Overcharge",
+   "book": "rt-taucharacterguide",
+   "page": 30,
+   "start": "Weapons with the Overcharge"
+  },
+  {
+   "name": "Gyro-Stabilised",
+   "book": "rt-taucharacterguide",
+   "page": 30,
+   "start": "The weapon has a small auto-stab"
+  },
+  {
+   "name": "Razor Sharp",
+   "book": "rt-thekoronusbestiary",
+   "page": 5,
+   "start": "The edges of these claws"
+  },
+  {
+   "name": "Gauss",
+   "book": "rt-shedding-light",
+   "page": 20,
+   "start": "Gauss weapons are terrifying"
+  },
+  {
+   "name": "Crippling",
+   "book": "rt-the-soul-reaver",
+   "page": 109,
+   "start": "Particularly cruel or deadly",
+   "end": " FELLING (X)"
+  },
+  {
+   "name": "Felling",
+   "book": "rt-the-soul-reaver",
+   "page": 109,
+   "start": "Designed to puncture",
+   "end": " PROVEN (X)"
+  },
+  {
+   "name": "Proven",
+   "book": "rt-the-soul-reaver",
+   "page": 109,
+   "start": "Weapons with the Proven",
+   "end": " RAZOR-SHARP"
+  },
+  {
+   "name": "Razor Sharp",
+   "book": "rt-the-soul-reaver",
+   "page": 109,
+   "start": "The shearing edge"
+  },
+  {
+   "name": "Gauss",
+   "book": "rt-fear-and-loathing-1-5-2",
+   "page": 91,
+   "start": "Gauss: "
+  },
+  {
+   "name": "Tesla",
+   "book": "rt-fear-and-loathing-1-5-2",
+   "page": 91,
+   "start": "Tesla: "
+  },
+  {
+   "name": "Reactive",
+   "book": "rt-fear-and-loathing-1-5-2",
+   "page": 82,
+   "start": "Reactive: "
+  },
+  {
+   "name": "Ghostlight",
+   "book": "rt-fear-and-loathing-1-5-2",
+   "page": 85,
+   "start": "Ghostlight: "
+  },
+  {
+   "name": "Deharmonization",
+   "book": "rt-fear-and-loathing-1-5-2",
+   "page": 100,
+   "start": "Deharmonization: "
+  },
+  {
+   "name": "Homing",
+   "book": "rt-fear-and-loathing-1-5-2",
+   "page": 80,
+   "start": "Homing: "
+  },
+  {
+   "name": "Deflagrate",
+   "book": "rt-the-fringe-is-yours",
+   "page": 98,
+   "start": "Deflagrate: "
+  },
+  {
+   "name": "Fleshbane",
+   "book": "rt-the-fringe-is-yours",
+   "page": 98,
+   "start": "Fleshbane: "
+  },
+  {
+   "name": "Rad-Phage",
+   "book": "rt-the-fringe-is-yours",
+   "page": 98,
+   "start": "Rad-Phage: "
+  },
+  {
+   "name": "Graviton Wave",
+   "book": "rt-the-fringe-is-yours",
+   "page": 98,
+   "start": "Graviton Wave: "
+  },
+  {
+   "name": "Tesla",
+   "book": "rt-the-fringe-is-yours",
+   "page": 99,
+   "start": "Tesla: "
+  },
+  {
+   "name": "Wrecker",
+   "book": "rt-the-fringe-is-yours",
+   "page": 99,
+   "start": "Wrecker: "
+  },
+  {
+   "name": "Graviton",
+   "book": "rt-the-fringe-is-yours",
+   "page": 126,
+   "start": "Graviton: "
+  },
+  {
+   "name": "Plasma Wave",
+   "book": "rt-the-fringe-is-yours",
+   "page": 123,
+   "start": "Plasma Wave: "
+  },
+  {
+   "name": "Torrent",
+   "book": "rt-the-fringe-is-yours",
+   "page": 127,
+   "start": "Torrent: "
+  },
+  {
+   "name": "Murderous Strike",
+   "book": "rt-the-fringe-is-yours",
+   "page": 128,
+   "start": "Murderous Strike: "
+  },
+  {
+   "name": "Armorbane",
+   "book": "rt-the-fringe-is-yours",
+   "page": 150,
+   "start": "Armorbane: "
+  },
+  {
+   "name": "Shieldbreaker",
+   "book": "rt-the-fringe-is-yours",
+   "page": 102,
+   "start": "Shieldbreaker: "
+  },
+  {
+   "name": "Gauss",
+   "book": "dw-outerreach",
+   "page": 120,
+   "start": "Gauss weapons use"
+  },
+  {
+   "name": "Tesla",
+   "book": "dw-outerreach",
+   "page": 120,
+   "start": "Tesla weapons are"
+  },
+  {
+   "name": "Proven",
+   "book": "dw-outerreach",
+   "page": 120,
+   "start": "Weapons with the Proven"
+  },
+  {
+   "name": "Proven",
+   "book": "dw-firstfounding",
+   "page": 97,
+   "start": "Weapons with a Proven"
+  },
+  {
+   "name": "Proven",
+   "book": "dw-living-errata-v1-1",
+   "page": 10,
+   "start": "Weapons with the Proven"
+  },
+  {
+   "name": "Reactive",
+   "book": "dw-markofthexenos",
+   "page": 94,
+   "start": "Collision with other matter"
+  },
+  {
+   "name": "Gauss",
+   "book": "bc-core-rulebook",
+   "page": 370,
+   "start": "Gauss weapons are"
+  },
+  {
+   "name": "Gauss",
+   "book": "bc-hand-of-corruption",
+   "page": 137,
+   "start": "Gauss weapons are"
+  },
+  {
+   "name": "Overcharge",
+   "book": "bc-tome-of-excess",
+   "page": 37,
+   "start": "A weapon with this Quality may"
+  },
+  {
+   "name": "Corrosive",
+   "book": "bc-tome-of-decay",
+   "page": 43,
+   "start": "When a target is struck by"
+  },
+  {
+   "name": "Decay",
+   "book": "bc-tome-of-decay",
+   "page": 43,
+   "start": "Any living creature that suffers"
+  },
+  {
+   "name": "Irradiated",
+   "book": "bc-tome-of-decay",
+   "page": 43,
+   "start": "When a character is struck"
+  },
+  {
+   "name": "Living Ammunition",
+   "book": "bc-binding-contacts",
+   "page": 17,
+   "start": "The ranged weapons of the Tyranids"
+  },
+  {
+   "name": "Living Ammunition",
+   "book": "ow-salvaging-solace",
+   "page": 16,
+   "start": "The ranged weapons of the Tyranids"
+  },
+  {
+   "name": "Spray",
+   "book": "ow-enemies-of-the-imperium",
+   "page": 128,
+   "start": "Spray Weapons: ",
+   "end": " Blast Weapons: "
+  },
+  {
+   "name": "Blast",
+   "book": "ow-enemies-of-the-imperium",
+   "page": 128,
+   "start": "Blast Weapons: "
+  },
+  {
+   "name": "Daemonbane",
+   "book": "dh2-enemies-beyond",
+   "page": 41,
+   "start": "Some weapons receive blessings"
+  },
+  {
+   "name": "Tainted",
+   "book": "dh2-enemies-beyond",
+   "page": 41,
+   "start": "Permeated with the power"
+  },
+  {
+   "name": "Primitive (Armour)",
+   "book": "dh1-core-rulebook",
+   "page": 145,
+   "start": "Often made from basic materials"
+  },
+  {
+   "name": "Primitive (Armour)",
+   "book": "rt-corerulebook",
+   "page": 139,
+   "start": "Armour with the Primitive quality"
+  }
+ ]
+}

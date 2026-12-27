@@ -3,7 +3,7 @@ title: "Magos Forcyz"
 slug: magos-forcyz
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [rt]
 tags: [npc, tech-heresy-and-constructs, line-rt]
 sources:
@@ -55,8 +55,8 @@ Forcyz has become utterly corrupted by the relics gifted to him for study. Unbek
 
 +20, Forbidden Lore (The Warp, Xenos) (Int) +10,
 
-Forbidden Lore (Daemonology) (Int), Interrogation (WP) +10, Intimidate (S) +20, Literacy (Int) +20, Logic (Int) +20, Medicae (Int) +10, Pilot (All) (Ag), Scholastic Lore (Archaic, Chymistry, Occult) (Int) +20, Secret Tongue (Tech) (Int) +20, Speak Language (Explorator Binary, Low Gothic, Techna- Lingua) (Int) +20, Tech Use (Int) +20, Trade (Armourer, Chymist) (Int) +20 Talents: Ambidextrous, Basic Weapon Training (Universal), Binary Chatter, Chem Geld, Electrical Succour, Electro Graft Use, Energy Cache, Enhanced Bionic Frame, Fearless, Feedback Screech, Ferric Lure, Flame Weapon Training, Foresight, Gun Blessing, Infused Knowledge, Iron Jaw, Jaded, Last Man Standing, Logis Implant, Luminen Blast, Luminen Charge, Luminen Shock, Machinator Array, Master Chirugeon, Mechadendrite Use, Melee Weapon Training (Universal), Nerves of Steel, Orthoproxy, Pistol Weapon Training (Universal), Prosanguine, Rite of Awe, Rite of Fear, Rite of Pure Thought, The Flesh is Weak, Total Recall, True Grit Traits: Mechanicus Implants, Machine (4) Weapons: Best Craftsmanship inferno pistol (Pistol; 10m; S/–/–; 2d10+8 E; Pen 13; Clip 3; Reload Full), omnissian axe (Melee; 2d10+8 E; Pen 6; Power Field; Unbalanced)
+Forbidden Lore (Daemonology) (Int), Interrogation (WP) +10, Intimidate (S) +20, Literacy (Int) +20, Logic (Int) +20, Medicae (Int) +10, Pilot (All) (Ag), Scholastic Lore (Archaic, Chymistry, Occult) (Int) +20, Secret Tongue (Tech) (Int) +20, Speak Language (Explorator Binary, Low Gothic, Techna- Lingua) (Int) +20, Tech Use (Int) +20, Trade (Armourer, Chymist) (Int) +20 Talents: Ambidextrous, Basic Weapon Training (Universal), Binary Chatter, Chem Geld, Electrical Succour, Electro Graft Use, Energy Cache, Enhanced Bionic Frame, Fearless, Feedback Screech, Ferric Lure, Flame Weapon Training, Foresight, Gun Blessing, Infused Knowledge, Iron Jaw, Jaded, Last Man Standing, Logis Implant, Luminen Blast, Luminen Charge, Luminen Shock, Machinator Array, Master Chirugeon, Mechadendrite Use, Melee Weapon Training (Universal), Nerves of Steel, Orthoproxy, Pistol Weapon Training (Universal), Prosanguine, Rite of Awe, Rite of Fear, Rite of Pure Thought, The Flesh is Weak, Total Recall, True Grit Traits: Mechanicus Implants, Machine (4) Weapons: [Best Craftsmanship](../qualities/craftsmanship.md) inferno pistol (Pistol; 10m; S/–/–; 2d10+8 E; Pen 13; Clip 3; Reload Full), omnissian axe (Melee; 2d10+8 E; Pen 6; Power Field; Unbalanced)
 
-Equipment: Two Best Craftsmanship bionic arms, Best Craftsmanship bionic respiratory system, good craftsmanship auger array, 2 ballistic mechandendrites, calculus logi upgrade, medicae mechadendrite, utility mechadendrite, 3 inferno pistol reloads
+Equipment: Two [Best Craftsmanship](../qualities/craftsmanship.md) bionic arms, Best Craftsmanship bionic respiratory system, good craftsmanship auger array, 2 ballistic mechandendrites, calculus logi upgrade, medicae mechadendrite, utility mechadendrite, 3 inferno pistol reloads
 
 _Source: RT Twilight Crusade, p. 95–96_

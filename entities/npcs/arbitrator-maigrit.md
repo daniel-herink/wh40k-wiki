@@ -34,8 +34,8 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| [Combat Shotgun](../weapons/combat-shotgun.md) | 30m | S/3/– | 1d10+4 I | 0 | 18 | Full | Scatter |
+| [Combat Shotgun](../weapons/combat-shotgun.md) | 30m | S/3/– | 1d10+4 I | 0 | 18 | Full | [Scatter](../qualities/scatter-quality.md) |
 | [Hand Cannon](../weapons/hand-cannon.md) | 35m | S/–/– | 1d10+4 I | 2 | 5 | 2 Full | — |
-| [Shock Staff](../weapons/shock-staff.md) | — | — | 1d5+1 I | 2 | — | — | Shocking |
+| [Shock Staff](../weapons/shock-staff.md) | — | — | 1d5+1 I | 2 | — | — | [Shocking](../qualities/shocking-quality.md) |
 
 _Source: DH1 Book of Judgement, p. 137_

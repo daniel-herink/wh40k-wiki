@@ -3,7 +3,7 @@ title: "Foul Sceptre"
 slug: foul-sceptre
 type: weapon
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -17,7 +17,7 @@ class: ["Basic"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT Hostile Acquisitions | 54 | official | Basic | 70m | S/–/– | 2d10+5 E | 10 | – | – | Recharge, Shocking, Toxic | 4 kg | Near Unique |
+| RT Hostile Acquisitions | 54 | official | Basic | 70m | S/–/– | 2d10+5 E | 10 | – | – | [Recharge](../qualities/recharge-quality.md), [Shocking](../qualities/shocking-quality.md), [Toxic](../qualities/toxic-quality.md) | 4 kg | Near Unique |
 
 ## Description
 

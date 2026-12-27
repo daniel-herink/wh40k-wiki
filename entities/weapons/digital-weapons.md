@@ -3,7 +3,7 @@ title: "Digital Weapons"
 slug: digital-weapons
 type: weapon
 created: 2026-12-22
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dh1, rt, dh2]
 tags: [weapon, line-dh1, line-rt, line-dh2]
 sources:
@@ -27,10 +27,10 @@ aliases: ["Digi-Weapon", "Digi-flamer", "Digi-las", "Digi-laser", "Digi-melta", 
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 Daemon Hunter | 68 | official | Pistol | 4m | S/–/– | 1d10+3 E | 7 | 1 | Special | Reliable | 0.1 kg | 9000 | Unique |
+| DH1 Daemon Hunter | 68 | official | Pistol | 4m | S/–/– | 1d10+3 E | 7 | 1 | Special | [Reliable](../qualities/reliable-quality.md) | 0.1 kg | 9000 | Unique |
 | DH1 Ascension (as “Digi-las”) | 138 | official | Pistol | 3m | S/–/– | 2d5+5 E | 5 | 1 | Special | — | 0.1 kg | — | Extremely Rare |
-| RT Core Rulebook (as “Digi-laser”) | 129 | official | Pistol | 3m | S/–/– | 1d10+3 E | 7 | 1 | Full | Reliable | 0.5 kg | — | Extremely Rare |
-| DH1 Las Weapons | 3 | fan | Pistol | 10m | S/-/- | by magazine | by magazine | Internal micro-charge | N/A | Reliable, Inaccurate, Recharge | 0 kg | 35,000 | Very Rare |
+| RT Core Rulebook (as “Digi-laser”) | 129 | official | Pistol | 3m | S/–/– | 1d10+3 E | 7 | 1 | Full | [Reliable](../qualities/reliable-quality.md) | 0.5 kg | — | Extremely Rare |
+| DH1 Las Weapons | 3 | fan | Pistol | 10m | S/-/- | by magazine | by magazine | Internal micro-charge | N/A | [Reliable](../qualities/reliable-quality.md), [Inaccurate](../qualities/inaccurate-quality.md), [Recharge](../qualities/recharge-quality.md) | 0 kg | 35,000 | Very Rare |
 
 Equivalent weapon: [Hellpistol (Lucius)](hellpistol.md#hellpistol-lucius).
 
@@ -50,7 +50,7 @@ _Source: DH1 Las Weapons, p. 3 (fan)_
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT Core Rulebook | 129 | official | Pistol | 3m | S/–/– | 1d10+4 E | 2 | 1 | Full | Flame | 0.5 kg | Extremely Rare |
+| RT Core Rulebook | 129 | official | Pistol | 3m | S/–/– | 1d10+4 E | 2 | 1 | Full | [Flame](../qualities/flame-quality.md) | 0.5 kg | Extremely Rare |
 
 Equivalent weapon: [Hand Flamer (Mezoa)](hand-flamer.md#hand-flamer-mezoa).
 
@@ -66,7 +66,7 @@ Equivalent weapon: [Inferno Pistol (Mars)](inferno-pistol.md#inferno-pistol-mars
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT Core Rulebook | 129 | official | Pistol | 3m | S/–/– | 1d10 R | 0 | 1 | Full | Toxic | 0.5 kg | Extremely Rare |
+| RT Core Rulebook | 129 | official | Pistol | 3m | S/–/– | 1d10 R | 0 | 1 | Full | [Toxic](../qualities/toxic-quality.md) | 0.5 kg | Extremely Rare |
 
 Equivalent weapon: [Needle Pistol](needle-pistol.md).
 
@@ -74,7 +74,7 @@ Equivalent weapon: [Needle Pistol](needle-pistol.md).
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH2 Enemies Without | 46 | official | Pistol | 3m | S/–/– | 1d10+2 E | 0 | 1 | – | Reliable | 0.5 kg | Near Unique |
+| DH2 Enemies Without | 46 | official | Pistol | 3m | S/–/– | 1d10+2 E | 0 | 1 | – | [Reliable](../qualities/reliable-quality.md) | 0.5 kg | Near Unique |
 
 ### Description
 
@@ -86,4 +86,4 @@ _Source: DH2 Enemies Without, p. 44_
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|
-| DH1 Ascension | 138 | official | Thrown | SBx3 | S/–/– | 3d10 X | 5 | Blast (3) | 0.1 kg | Extremely Rare |
+| DH1 Ascension | 138 | official | Thrown | SBx3 | S/–/– | 3d10 X | 5 | [Blast](../qualities/blast-quality.md) (3) | 0.1 kg | Extremely Rare |

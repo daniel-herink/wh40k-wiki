@@ -3,7 +3,7 @@ title: "Chainflail"
 slug: chainflail
 type: weapon
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [ow]
 tags: [weapon, line-ow]
 sources:
@@ -17,7 +17,7 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|
-| OW Hammer of the Emperor | 117 | official | Melee | — | 1d10+4 R | 2 | Flexible, Tearing, Unwieldy | 14 kg | Very Rare |
+| OW Hammer of the Emperor | 117 | official | Melee | — | 1d10+4 R | 2 | [Flexible](../qualities/flexible-quality.md), [Tearing](../qualities/tearing-quality.md), [Unwieldy](../qualities/unwieldy-quality.md) | 14 kg | Very Rare |
 
 ## Description
 

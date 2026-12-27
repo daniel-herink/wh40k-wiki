@@ -3,7 +3,7 @@ title: "Tau Battlesuit Systems"
 slug: tau-battlesuit-systems
 type: rules
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [rt]
 tags: [rules, battlesuit, tau, line-rt]
 sources:
@@ -203,7 +203,7 @@ _Table 1–7: Tau Battlesuit Weapons Systems_
 
 The Tau understand the power of a technological advantage as well as any force in the galaxy. The Earth caste labours not only to create new technological wonders for the Tau Empire, but also to use this superiority to widen the gap over their foes. To this end, the neuroweb system jammer is a prototype device capable of shorting out enemy weapons and machinery with a complex jamming field, denying enemies a chance to even fire before they are cut down.
 
-An Explorer using a battlesuit with a neuroweb jammer may make a Difficult (–10) Tech-Use Test as a Half Action. If he succeeds, one powered device within 15 metres overloads and fails, plus one additional device per Degree of Success he scored on the Test. If that device is a weapon, it gains the Overheats Quality instead.
+An Explorer using a battlesuit with a neuroweb jammer may make a Difficult (–10) Tech-Use Test as a Half Action. If he succeeds, one powered device within 15 metres overloads and fails, plus one additional device per Degree of Success he scored on the Test. If that device is a weapon, it gains the [Overheats](../qualities/overheats-quality.md) Quality instead.
 
 ### Repulsor Impact Field
 

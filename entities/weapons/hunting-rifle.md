@@ -17,7 +17,7 @@ class: ["Basic"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 Core Rulebook | 131 | official | Basic | 150m | S/–/– | 1d10+3 I | 0 | 5 | Full | Accurate | 5 kg | 100 | Scarce |
+| DH1 Core Rulebook | 131 | official | Basic | 150m | S/–/– | 1d10+3 I | 0 | 5 | Full | [Accurate](../qualities/accurate-quality.md) | 5 kg | 100 | Scarce |
 
 ## Description
 

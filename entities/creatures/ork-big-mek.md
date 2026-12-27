@@ -3,7 +3,7 @@ title: "Ork Big Mek"
 slug: ork-big-mek
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [creature, orks, line-dw]
 sources:
@@ -38,8 +38,8 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| Kustom Mega Blasta | Heavy | 100m | S/–/– | 3d10+9 E | 9 | 14 | 4 Full | Inaccurate, Overheats, Reliable |
-| Sparky Choppa-Spanna | Melee | — | — | 1d10+16 R | 5 | — | — | Power Field, Tearing, Unwieldy |
+| Kustom Mega Blasta | Heavy | 100m | S/–/– | 3d10+9 E | 9 | 14 | 4 Full | [Inaccurate](../qualities/inaccurate-quality.md), [Overheats](../qualities/overheats-quality.md), [Reliable](../qualities/reliable-quality.md) |
+| Sparky Choppa-Spanna | Melee | — | — | 1d10+16 R | 5 | — | — | [Power Field](../qualities/power-field-quality.md), [Tearing](../qualities/tearing-quality.md), [Unwieldy](../qualities/unwieldy-quality.md) |
 
 ### Special rules
 

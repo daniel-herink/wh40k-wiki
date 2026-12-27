@@ -36,8 +36,8 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Special |
 |---|---|---|---|---|---|---|
-| Integrated Lathe-Laspistol | — | 40m | S/2/– | 1d10+6 E | 2 | Integrated, Tearing |
-| Sicarius Blade | Melee | — | — | 1d5+8 R | 2 | Razor Sharp, Toxic |
+| Integrated Lathe-Laspistol | — | 40m | S/2/– | 1d10+6 E | 2 | Integrated, [Tearing](../qualities/tearing-quality.md) |
+| Sicarius Blade | Melee | — | — | 1d5+8 R | 2 | [Razor Sharp](../qualities/razor-sharp-quality.md), [Toxic](../qualities/toxic-quality.md) |
 | Servo-Fist | Melee | — | — | 1d10+6 | 0 | — |
 
 _Source: DH1 The Lathe Worlds, p. 88_

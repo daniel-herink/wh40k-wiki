@@ -3,7 +3,7 @@ title: "Harridan"
 slug: harridan
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [creature, tyranids, line-dw]
 sources:
@@ -38,7 +38,7 @@ sources:
 | Weapon | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|
 | [Scything Talons](../weapons/scything-talons.md) | — | 1d10+20 R | 3 | — | — | — |
-| Twin-Linked Biocannons | S/–/– | 4d10+6 X | 6 | — | — | Heavy: 200m, Blast (4), Devastating (3), Felling (2), Toxic |
+| Twin-Linked Biocannons | S/–/– | 4d10+6 X | 6 | — | — | Heavy: 200m, [Blast](../qualities/blast-quality.md) (4), [Devastating](../qualities/devastating-quality.md) (3), [Felling](../qualities/felling-quality.md) (2), [Toxic](../qualities/toxic-quality.md) |
 
 ### Special rules
 

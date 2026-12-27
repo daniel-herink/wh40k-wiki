@@ -3,7 +3,7 @@ title: "Tau Fire Warrior"
 slug: tau-fire-warrior
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [rt, dw]
 tags: [creature, tau-empire, line-rt, line-dw]
 sources:
@@ -52,8 +52,8 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Pulse rifle](../weapons/pulse-rifle.md) | Basic | 150m | S/2/4 | 2d10+3 E | 4 | 36 | Half | Gyro-Stabilised |
-| [rail rifle](../weapons/rail-rifle.md) | Basic | 150m | S/–/– | 2d10+3 I | 4 | 12 | Full | Felling, Proven [3] |
+| [Pulse rifle](../weapons/pulse-rifle.md) | Basic | 150m | S/2/4 | 2d10+3 E | 4 | 36 | Half | [Gyro-Stabilised](../qualities/gyro-stabilised-quality.md) |
+| [rail rifle](../weapons/rail-rifle.md) | Basic | 150m | S/–/– | 2d10+3 I | 4 | 12 | Full | [Felling](../qualities/felling-quality.md), [Proven](../qualities/proven-quality.md) [3] |
 
 _Source: RT Twilight Crusade, p. 115_
 

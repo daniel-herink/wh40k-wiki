@@ -3,7 +3,7 @@ title: "Dispersion Shield"
 slug: dispersion-shield
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt, bc]
 tags: [weapon, line-rt, line-bc]
 sources:
@@ -18,8 +18,8 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|
-| BC Tome of Fate | 122 | official | Melee | — | 1d10+25 I | 0 | Defensive, Special††† | 20 kg | Unique |
-| RT Fear and Loathing 1.5.2 | 93 | fan | Melee | — | 1d10+2I | 0 | Defensive | — | Extremely Rare |
+| BC Tome of Fate | 122 | official | Melee | — | 1d10+25 I | 0 | [Defensive](../qualities/defensive-quality.md), Special††† | 20 kg | Unique |
+| RT Fear and Loathing 1.5.2 | 93 | fan | Melee | — | 1d10+2I | 0 | [Defensive](../qualities/defensive-quality.md) | — | Extremely Rare |
 
 ## Description
 

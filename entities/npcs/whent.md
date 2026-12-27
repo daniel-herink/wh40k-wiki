@@ -32,7 +32,7 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| Unarmed | — | — | 1d5 I | — | — | — | Primitive |
+| Unarmed | — | — | 1d5 I | — | — | — | [Primitive](../qualities/primitive-quality.md) |
 | [stub revolver](../weapons/stub-revolver.md) | 30m | S/–/– | 1d10+3 I | 0 | 6 | 2Full | Reliable)—note that he is unskilled in this weapon’s use (–20 BS |
 
 _Includes Strength Bonus._

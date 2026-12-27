@@ -38,8 +38,8 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Stub Revolver](../weapons/stub-revolver.md) | Pistol | 25m | S/–/– | 1d10+3 (I) | 0 | 6 | 2 Full | Reliable |
-| [Chaindagger](../weapons/chain-dagger.md) | Melee | — | — | 1d10+3 (R) | 1 | — | — | Balanced |
+| [Stub Revolver](../weapons/stub-revolver.md) | Pistol | 25m | S/–/– | 1d10+3 (I) | 0 | 6 | 2 Full | [Reliable](../qualities/reliable-quality.md) |
+| [Chaindagger](../weapons/chain-dagger.md) | Melee | — | — | 1d10+3 (R) | 1 | — | — | [Balanced](../qualities/balanced-quality.md) |
 
 ### Special rules
 

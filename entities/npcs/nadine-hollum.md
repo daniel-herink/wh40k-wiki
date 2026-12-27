@@ -3,7 +3,7 @@ title: "Nadine Hollum"
 slug: nadine-hollum
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [npc, people-of-the-imperium, line-bc]
 sources:
@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 30
 
-**Armour:** Good Craftsmanship Guard [Flak Armour](../armour/flak-armour.md) (All 4)
+**Armour:** [Good Craftsmanship](../qualities/craftsmanship.md) Guard [Flak Armour](../armour/flak-armour.md) (All 4)
 
 **Total TB:** 4
 
@@ -40,8 +40,8 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| Good Craftsmanship [Plasma Pistol](../weapons/plasma-pistol.md) | 40m | S/2/– | 1d10+7 E | 8 | 10 | 3 Full | Maximal, Overheats, Reliable |
-| Best Craftsmanship Monoknife | — | — | 1d5+5 R | 2 | — | — | Balanced, +10 WS to use, +10 Parry |
+| Good Craftsmanship [Plasma Pistol](../weapons/plasma-pistol.md) | 40m | S/2/– | 1d10+7 E | 8 | 10 | 3 Full | [Maximal](../qualities/maximal-quality.md), [Overheats](../qualities/overheats-quality.md), [Reliable](../qualities/reliable-quality.md) |
+| Best Craftsmanship Monoknife | — | — | 1d5+5 R | 2 | — | — | [Balanced](../qualities/balanced-quality.md), +10 WS to use, +10 Parry |
 
 ### Special rules
 

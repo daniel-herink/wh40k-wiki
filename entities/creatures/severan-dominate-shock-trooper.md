@@ -3,7 +3,7 @@ title: "Severan Dominate Shock Trooper"
 slug: severan-dominate-shock-trooper
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [ow]
 tags: [creature, outlaws-and-renegades, line-ow]
 sources:
@@ -43,8 +43,8 @@ sources:
 | Hot-shot [lasgun](../weapons/lasgun.md) | Basic | 60m | S/3/– | 1d10+4 E | 7 | 30 | 2 Full | — |
 | [autopistol](../weapons/autopistol.md) with man- stopper bullets | Pistol | 30m | S/–/6 | 1d10+2 I | 3 | 18 | Full | — |
 | [combat knife](../weapons/combat-knife.md) | Melee | — | — | 1d5+3 R | 0 | — | — | — |
-| [frag grenades](../gear/grenades-and-missiles.md#frag-grenade) | Thrown | 9m | S/–/– | 2d10 X | 0 | 1 | — | Blast [3] |
-| [krak grenades](../gear/grenades-and-missiles.md#krak-grenade) | Thrown | 9m | S/–/– | 2d10+4 X | 6 | 1 | — | Concussive [0] |
+| [frag grenades](../gear/grenades-and-missiles.md#frag-grenade) | Thrown | 9m | S/–/– | 2d10 X | 0 | 1 | — | [Blast](../qualities/blast-quality.md) [3] |
+| [krak grenades](../gear/grenades-and-missiles.md#krak-grenade) | Thrown | 9m | S/–/– | 2d10+4 X | 6 | 1 | — | [Concussive](../qualities/concussive-quality.md) [0] |
 
 _Source: OW No Surrender, p. 123_
 

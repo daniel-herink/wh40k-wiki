@@ -3,7 +3,7 @@ title: "Beastmaster (Dark Eldar)"
 slug: beastmaster-dark-eldar
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [rt, ow]
 tags: [creature, dark-eldar, line-rt, line-ow]
 sources:
@@ -51,8 +51,8 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| Skyboard-mounted splinter pods | Heavy | 50m | S/3/– | 1d10+2 R | 3 | 500 | — | Storm, Toxic |
-| [agoniser lash](../weapons/agoniser-lash.md) | Melee | 3m | — | 1d10+7 R | 6 | — | — | Flexible, Shocking, Tearing |
+| Skyboard-mounted splinter pods | Heavy | 50m | S/3/– | 1d10+2 R | 3 | 500 | — | [Storm](../qualities/storm-quality.md), [Toxic](../qualities/toxic-quality.md) |
+| [agoniser lash](../weapons/agoniser-lash.md) | Melee | 3m | — | 1d10+7 R | 6 | — | — | [Flexible](../qualities/flexible-quality.md), [Shocking](../qualities/shocking-quality.md), [Tearing](../qualities/tearing-quality.md) |
 
 #### Special rules
 
@@ -94,8 +94,8 @@ _Source: RT The Soul Reaver, p. 126_
 
 | Weapon | Class | Range | Damage | Pen | Special |
 |---|---|---|---|---|---|
-| [Impaler](../weapons/impaler.md) | Melee | — | 1d10+3 R | 0 | Toxic [2] |
-| [neural whip](../weapons/neural-whip.md) | — | 3m | 1d10+4 R | 0 | Flexible, Shocking |
+| [Impaler](../weapons/impaler.md) | Melee | — | 1d10+3 R | 0 | [Toxic](../qualities/toxic-quality.md) [2] |
+| [neural whip](../weapons/neural-whip.md) | — | 3m | 1d10+4 R | 0 | [Flexible](../qualities/flexible-quality.md), [Shocking](../qualities/shocking-quality.md) |
 
 #### Special rules
 

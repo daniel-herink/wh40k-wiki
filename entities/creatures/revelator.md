@@ -38,7 +38,7 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Warping touch | 2d10+3 R | — | Warp Weapon |
+| Warping touch | 2d10+3 R | — | [Warp Weapon](../qualities/warp-weapon-quality.md) |
 
 _Includes Strength Bonus._
 

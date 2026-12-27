@@ -3,7 +3,7 @@ title: "Vaiuri M\u2019atua"
 slug: vaiuri-matua
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [npc, heretics-and-cultists, line-bc]
 sources:
@@ -47,9 +47,9 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Shuriken pistol](../weapons/shuriken-pistol.md) | Pistol | 30m | S/3/5 | 1d10+2 R | 4 | 40 | 2 Full | Razor Sharp, Reliable |
-| [Witchblade](../weapons/witchblade.md) | Melee | — | — | 1d10+14 R | 8 | — | — | Balanced, Force, Power Field |
-| Creidann | Thrown | — | S/–/– | — | 0 | 1 | — | 12M, Blast [5], Hallucinogenic [4] |
+| [Shuriken pistol](../weapons/shuriken-pistol.md) | Pistol | 30m | S/3/5 | 1d10+2 R | 4 | 40 | 2 Full | [Razor Sharp](../qualities/razor-sharp-quality.md), [Reliable](../qualities/reliable-quality.md) |
+| [Witchblade](../weapons/witchblade.md) | Melee | — | — | 1d10+14 R | 8 | — | — | [Balanced](../qualities/balanced-quality.md), [Force](../qualities/force-quality.md), [Power Field](../qualities/power-field-quality.md) |
+| Creidann | Thrown | — | S/–/– | — | 0 | 1 | — | 12M, [Blast](../qualities/blast-quality.md) [5], [Hallucinogenic](../qualities/hallucinogenic-quality.md) [4] |
 
 ### Special rules
 

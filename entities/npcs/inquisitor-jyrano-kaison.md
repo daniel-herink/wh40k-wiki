@@ -3,7 +3,7 @@ title: "Inquisitor Jyrano Kaison"
 slug: inquisitor-jyrano-kaison
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [rt]
 tags: [npc, inquisition, line-rt]
 sources:
@@ -39,8 +39,8 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| Best Craftsmanship power sword, | Melee | — | — | 1d10+10 E | 5 | — | — | Power Field, Balanced |
-| [Flamer](../weapons/flamer.md) | Basic | 20m | S/–/– | 1d10+4 E | 2 | 6 | 2 Full | Flame |
+| Best Craftsmanship power sword, | Melee | — | — | 1d10+10 E | 5 | — | — | [Power Field](../qualities/power-field-quality.md), [Balanced](../qualities/balanced-quality.md) |
+| [Flamer](../weapons/flamer.md) | Basic | 20m | S/–/– | 1d10+4 E | 2 | 6 | 2 Full | [Flame](../qualities/flame-quality.md) |
 
 _Source: RT Twilight Crusade, p. 109_
 

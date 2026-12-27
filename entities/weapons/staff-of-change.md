@@ -3,7 +3,7 @@ title: "Staff of Change"
 slug: staff-of-change
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [bc]
 tags: [weapon, line-bc]
 sources:
@@ -17,7 +17,7 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|
-| BC Core Rulebook | 165 | official | Melee | — | 1d10+5 I | 5 | Force, Warp Weapon | 4 kg | Unique |
+| BC Core Rulebook | 165 | official | Melee | — | 1d10+5 I | 5 | [Force](../qualities/force-quality.md), [Warp Weapon](../qualities/warp-weapon-quality.md) | 4 kg | Unique |
 
 ## Description
 

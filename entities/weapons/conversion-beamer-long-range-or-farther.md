@@ -3,7 +3,7 @@ title: "Conversion Beamer (Long Range or farther)"
 slug: conversion-beamer-long-range-or-farther
 type: weapon
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -17,7 +17,7 @@ class: ["Heavy"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT Faith and Coin | 84 | official | Heavy | 150m | S/–/– | 3d10+10 E | 12 | 6 | 2 Full | Blast (3), Recharge | 55 kg | Near Unique |
+| RT Faith and Coin | 84 | official | Heavy | 150m | S/–/– | 3d10+10 E | 12 | 6 | 2 Full | [Blast](../qualities/blast-quality.md) (3), [Recharge](../qualities/recharge-quality.md) | 55 kg | Near Unique |
 
 ## Description
 

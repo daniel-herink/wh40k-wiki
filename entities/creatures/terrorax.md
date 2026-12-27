@@ -3,7 +3,7 @@ title: "Terrorax"
 slug: terrorax
 type: creature
 created: 2026-12-24
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [rt]
 tags: [creature, beasts-and-monsters, line-rt]
 sources:
@@ -37,7 +37,7 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Crushing Claws | 1d10+10 R | 2 R | Tearing |
+| Crushing Claws | 1d10+10 R | 2 R | [Tearing](../qualities/tearing-quality.md) |
 | Talon Legs | 1d10+8 I | 4 | — |
 
 ### Special rules

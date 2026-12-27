@@ -3,7 +3,7 @@ title: "Apostate Cardinal"
 slug: apostate-cardinal
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [creature, heretics-and-cultists, line-dw]
 sources:
@@ -38,7 +38,7 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Ceremonial maul containing concealed shock field generator | 1d10+3 I | 4 | Shocking |
+| Ceremonial maul containing concealed shock field generator | 1d10+3 I | 4 | [Shocking](../qualities/shocking-quality.md) |
 
 ### Special rules
 

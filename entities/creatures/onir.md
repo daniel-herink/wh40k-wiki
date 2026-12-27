@@ -3,7 +3,7 @@ title: "Onir"
 slug: onir
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [creature, heretics-and-cultists, line-bc]
 sources:
@@ -41,7 +41,7 @@ sources:
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
 | Slicing talons | Melee | — | — | 1d10+18 R | 2 | — | — | — |
-| dragon’s flame | Heavy | 60m | S/–/– | 1d10+8 E | 5 | 10 | 2 Full | Flame, Spray |
+| dragon’s flame | Heavy | 60m | S/–/– | 1d10+8 E | 5 | 10 | 2 Full | [Flame](../qualities/flame-quality.md), [Spray](../qualities/spray-quality.md) |
 
 _Source: BC Tome of Blood, p. 110_
 

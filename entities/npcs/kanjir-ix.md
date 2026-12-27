@@ -40,7 +40,7 @@ sources:
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| Clawed Tentacles | Melee | 1d10+9 (I) | 0 | Flexible, Snare (1) |
+| Clawed Tentacles | Melee | 1d10+9 (I) | 0 | [Flexible](../qualities/flexible-quality.md), [Snare](../qualities/snare-quality.md) (1) |
 
 ### Special rules
 

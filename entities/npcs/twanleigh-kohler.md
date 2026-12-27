@@ -3,7 +3,7 @@ title: "Twanleigh Kohler"
 slug: twanleigh-kohler
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [npc, people-of-the-imperium, line-bc]
 sources:
@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 9
 
-**Armour:** Common Craftsmanship [Mesh Vest](../armour/mesh-vest.md) (Body 5)
+**Armour:** [Common Craftsmanship](../qualities/craftsmanship.md) [Mesh Vest](../armour/mesh-vest.md) (Body 5)
 
 **Total TB:** 3
 

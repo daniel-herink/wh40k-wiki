@@ -3,7 +3,7 @@ title: "Dark Lance"
 slug: dark-lance
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt]
 tags: [weapon, line-rt, no-description]
 sources:
@@ -17,7 +17,7 @@ class: ["Heavy"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT The Soul Reaver | 111 | official | Heavy | 140m | S/–/– | 2d10+16 X | 16 | 36 | 4 Full | Felling (1), Proven (4) | 16 kg | Very Rare |
+| RT The Soul Reaver | 111 | official | Heavy | 140m | S/–/– | 2d10+16 X | 16 | 36 | 4 Full | [Felling](../qualities/felling-quality.md) (1), [Proven](../qualities/proven-quality.md) (4) | 16 kg | Very Rare |
 
 ## Description
 

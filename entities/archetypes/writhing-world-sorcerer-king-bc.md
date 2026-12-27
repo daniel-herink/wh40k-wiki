@@ -3,7 +3,7 @@ title: "Writhing World Sorcerer-King (BC)"
 slug: writhing-world-sorcerer-king-bc
 type: bc-archetype
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [bc]
 tags: [archetype, line-bc]
 sources:
@@ -29,7 +29,7 @@ Black Crusade [archetype](archetypes.md).
 
 **Starting Traits:** [Psyker](../traits/psyker.md)
 
-**Starting Gear:** Good Craftsmanship Laspistol or Stub Revolver, Force Staff or Neural Whip, Flak Cloak or Best Quality Chainmail Coat, Flesh-Bound Grimoire (filled with wicked lore)
+**Starting Gear:** [Good Craftsmanship](../qualities/craftsmanship.md) Laspistol or Stub Revolver, Force Staff or Neural Whip, Flak Cloak or Best Quality Chainmail Coat, Flesh-Bound Grimoire (filled with wicked lore)
 
 **Wounds:** 8+1d5
 

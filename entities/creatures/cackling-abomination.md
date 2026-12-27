@@ -3,7 +3,7 @@ title: "Cackling Abomination"
 slug: cackling-abomination
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [creature, daemons-unaligned, line-bc]
 sources:
@@ -38,7 +38,7 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Spindle Claws | 1d10+4 R | 0 | Felling (2), Tearing, Warp Weapons |
+| Spindle Claws | 1d10+4 R | 0 | [Felling](../qualities/felling-quality.md) (2), [Tearing](../qualities/tearing-quality.md), [Warp Weapons](../qualities/warp-weapon-quality.md) |
 
 ### Special rules
 

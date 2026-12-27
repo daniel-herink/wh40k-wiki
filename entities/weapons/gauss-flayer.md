@@ -3,7 +3,7 @@ title: "Gauss Flayer"
 slug: gauss-flayer
 type: weapon
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt]
 tags: [weapon, line-rt, fan-made]
 authority: fan
@@ -20,8 +20,8 @@ class: ["Basic", "\u2013"]
 
 | Source | Page | Authority | Mode | Class | Range | RoF | Dam | Pen | Special | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|
-| RT Fear and Loathing 1.5.2 | 92 | fan | – | Basic | 100m | S/2/- | 1d10+8E | 5 | Gauss | Rare |
-| RT Fear and Loathing 1.5.2 | 92 | fan | Melee | – | – | – | 1d10R | 2 | Unwieldy | – |
+| RT Fear and Loathing 1.5.2 | 92 | fan | – | Basic | 100m | S/2/- | 1d10+8E | 5 | [Gauss](../qualities/gauss-quality.md) | Rare |
+| RT Fear and Loathing 1.5.2 | 92 | fan | Melee | – | – | – | 1d10R | 2 | [Unwieldy](../qualities/unwieldy-quality.md) | – |
 
 ## Description
 

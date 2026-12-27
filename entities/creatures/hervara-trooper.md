@@ -3,7 +3,7 @@ title: "Hervara Trooper"
 slug: hervara-trooper
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [ow]
 tags: [creature, people-of-the-imperium, line-ow]
 sources:
@@ -41,12 +41,12 @@ sources:
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
 | [Autogun](../weapons/autogun.md) | Basic | 100m | S/3/10 | 1d10+3 I | 0 | 30 | Full | — |
-| [lascarbine](../weapons/las-carbine.md) | Basic | 75m | S/2/– | 1d10+3 E | 0 | 60 | Half | Reliable |
-| [shotgun](../weapons/shotgun.md) | Basic | 30m | S/–/– | 1d10+4 I | 0 | 8 | 2 Full | Scatter |
+| [lascarbine](../weapons/las-carbine.md) | Basic | 75m | S/2/– | 1d10+3 E | 0 | 60 | Half | [Reliable](../qualities/reliable-quality.md) |
+| [shotgun](../weapons/shotgun.md) | Basic | 30m | S/–/– | 1d10+4 I | 0 | 8 | 2 Full | [Scatter](../qualities/scatter-quality.md) |
 | [autopistol](../weapons/autopistol.md) | Pistol | 30m | S/–/6 | 1d10+2 I | 0 | 18 | Full | — |
-| pickaxe | Melee | — | — | 1d10+3 I | 2 | — | — | Primitive 7, Unwieldy |
+| pickaxe | Melee | — | — | 1d10+3 I | 2 | — | — | [Primitive](../qualities/primitive-quality.md) 7, [Unwieldy](../qualities/unwieldy-quality.md) |
 | [combat knife](../weapons/combat-knife.md) | — | — | — | 1d5+3 R | 0 | — | — | Melee/ Thrown |
-| [frag grenades](../gear/grenades-and-missiles.md#frag-grenade) | Thrown | 9m | S/–/– | 2d10 X | 0 | 1 | — | Blast [3] |
+| [frag grenades](../gear/grenades-and-missiles.md#frag-grenade) | Thrown | 9m | S/–/– | 2d10 X | 0 | 1 | — | [Blast](../qualities/blast-quality.md) [3] |
 
 ### Special rules
 

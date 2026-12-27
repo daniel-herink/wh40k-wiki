@@ -3,7 +3,7 @@ title: "Schismatical Convert"
 slug: schismatical-convert
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dh1]
 tags: [creature, tech-heresy-and-constructs, line-dh1]
 sources:
@@ -40,8 +40,8 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| Mechadendrite | — | — | 1d5+5 | — | — | — | Primitive |
-| [laspistol](../weapons/laspistol.md) | 30m | S/–/– | 1d10+2 E | 0 | 30 | Full | Reliable |
+| Mechadendrite | — | — | 1d5+5 | — | — | — | [Primitive](../qualities/primitive-quality.md) |
+| [laspistol](../weapons/laspistol.md) | 30m | S/–/– | 1d10+2 E | 0 | 30 | Full | [Reliable](../qualities/reliable-quality.md) |
 
 _Includes Strength Bonus._
 

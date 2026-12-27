@@ -3,7 +3,7 @@ title: "Iniquity-Pattern Combat Servitor"
 slug: iniquity-pattern-combat-servitor
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [rt]
 tags: [creature, servitors-and-servo-skulls, line-rt]
 sources:
@@ -39,12 +39,12 @@ sources:
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
 | Servo-fist | — | — | 1d5+8 | — | — | — | — |
-| [Chain Axe](../weapons/chain-axe.md) | — | — | 1d10+12 R | 2 | — | — | Tearing |
+| [Chain Axe](../weapons/chain-axe.md) | — | — | 1d10+12 R | 2 | — | — | [Tearing](../qualities/tearing-quality.md) |
 | [Grenade Launcher](../weapons/grenade-launcher.md) | 60m | S/–/– | — | * | 6 | Full | Dam *, *, innaccurate |
 | [Missile Launcher](../weapons/missile-launcher.md) | 200m | S/–/– | — | * | 6 | 2 Full | Dam *, ** |
-| [Heavy Bolter](../weapons/heavy-bolter.md) | — | –/–/10 | 2d10+2 X | 5 | 60 | Full | 120 m, Tearing |
-| [Heavy Flamer](../weapons/heavy-flamer.md) | 30m | S/–/– | 2d10+4 E | 4 | 10 | 2 Full | Flame |
-| [Multi-Melta](../weapons/multi-melta.md) | 60m | S/3/– | 4d10+5 E | 13 | 10 | 2 Full | Blast [1] |
+| [Heavy Bolter](../weapons/heavy-bolter.md) | — | –/–/10 | 2d10+2 X | 5 | 60 | Full | 120 m, [Tearing](../qualities/tearing-quality.md) |
+| [Heavy Flamer](../weapons/heavy-flamer.md) | 30m | S/–/– | 2d10+4 E | 4 | 10 | 2 Full | [Flame](../qualities/flame-quality.md) |
+| [Multi-Melta](../weapons/multi-melta.md) | 60m | S/3/– | 4d10+5 E | 13 | 10 | 2 Full | [Blast](../qualities/blast-quality.md) [1] |
 
 _Source: RT Warpstorm 2: Citadel of Skulls, p. 62_
 

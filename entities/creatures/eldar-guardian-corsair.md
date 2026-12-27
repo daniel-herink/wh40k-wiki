@@ -3,7 +3,7 @@ title: "Eldar Guardian/Corsair"
 slug: eldar-guardian-corsair
 type: creature
 created: 2026-12-24
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [rt]
 tags: [creature, eldar, line-rt]
 sources:
@@ -41,10 +41,10 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| [Shuriken Catapult](../weapons/shuriken-catapult.md) | 60m | S/3/10 | 1d10+4 R | 6 | 100 | 2 Full | Reliable |
-| [Shuriken Pistol](../weapons/shuriken-pistol.md) | 30m | S/3/5 | 1d10+2 R | 4 | 40 | 2 Full | Reliable |
-| Xeno–crafted [Chainsword](../weapons/chainsword.md) | — | — | 1d10+5 R | 2 | — | — | Tearing |
-| (Corsair only) [Lasblaster](../weapons/lasblaster.md) | 100m | S/2/4 | 1d10+3 E | 4 | 60 | Full | Reliable |
+| [Shuriken Catapult](../weapons/shuriken-catapult.md) | 60m | S/3/10 | 1d10+4 R | 6 | 100 | 2 Full | [Reliable](../qualities/reliable-quality.md) |
+| [Shuriken Pistol](../weapons/shuriken-pistol.md) | 30m | S/3/5 | 1d10+2 R | 4 | 40 | 2 Full | [Reliable](../qualities/reliable-quality.md) |
+| Xeno–crafted [Chainsword](../weapons/chainsword.md) | — | — | 1d10+5 R | 2 | — | — | [Tearing](../qualities/tearing-quality.md) |
+| (Corsair only) [Lasblaster](../weapons/lasblaster.md) | 100m | S/2/4 | 1d10+3 E | 4 | 60 | Full | [Reliable](../qualities/reliable-quality.md) |
 | [Plasma Grenades](../gear/grenades-and-missiles.md#eldar-plasma-grenade) | — | — | — | — | — | — | — |
 | [Blind Grenades](../gear/grenades-and-missiles.md#blind-grenade) | — | — | — | — | — | — | — |
 | xenos fighting knife | — | — | 1d5+4 R | 2 | — | — | — |

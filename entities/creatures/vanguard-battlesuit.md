@@ -3,7 +3,7 @@ title: "Vanguard Battlesuit"
 slug: vanguard-battlesuit
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [creature, tau-empire, line-dw]
 sources:
@@ -38,9 +38,9 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Special |
 |---|---|---|---|---|---|---|
-| Flame Projector | Basic | 30m | S/–/– | 1d10+11 E | 3 | Flame |
+| Flame Projector | Basic | 30m | S/–/– | 1d10+11 E | 3 | [Flame](../qualities/flame-quality.md) |
 | [Burst Cannon](../weapons/burst-cannon-tau-battlesuit.md) | Heavy | 60m | –/–/10 | 1d10+14 E | 4 | — |
-| Fusion Torch | Basic | 20m | S/–/– | 2d10+12 E | 13 | Scatter, x2 Pen at Short Range |
+| Fusion Torch | Basic | 20m | S/–/– | 2d10+12 E | 13 | [Scatter](../qualities/scatter-quality.md), x2 Pen at Short Range |
 
 ### Special rules
 

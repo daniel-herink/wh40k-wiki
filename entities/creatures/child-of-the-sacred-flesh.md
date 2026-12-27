@@ -36,7 +36,7 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Savage metal spear | 1d10+4 R | 0 | Toxic |
+| Savage metal spear | 1d10+4 R | 0 | [Toxic](../qualities/toxic-quality.md) |
 
 _Source: RT Faith and Coin, p. 142_
 

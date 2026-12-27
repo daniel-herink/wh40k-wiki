@@ -34,7 +34,7 @@ sources:
 
 | Weapon | Mounting | Facing | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|---|
-| [Heavy bolter](../weapons/heavy-bolter.md) | Prow | Front | 120m | –/–/10 | 2d10+2 X | 5 | 100 | 3 Full | Tearing |
+| [Heavy bolter](../weapons/heavy-bolter.md) | Prow | Front | 120m | –/–/10 | 2d10+2 X | 5 | 100 | 3 Full | [Tearing](../qualities/tearing-quality.md) |
 
 ### Special rules
 

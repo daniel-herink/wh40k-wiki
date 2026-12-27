@@ -3,7 +3,7 @@ title: "Corrupt Skitarii"
 slug: corrupt-skitarii
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [creature, tech-heresy-and-constructs, line-dw]
 sources:
@@ -36,8 +36,8 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| [Plasma Gun](../weapons/plasma-gun.md) | 100m | S/2/– | 1d10+9 E | 8 | 40 | 4 Full | Volatile |
-| Shock-Lash | — | — | 1d10+6 E | 1 | — | — | Shocking, Snare, Unwieldy |
+| [Plasma Gun](../weapons/plasma-gun.md) | 100m | S/2/– | 1d10+9 E | 8 | 40 | 4 Full | [Volatile](../qualities/volatile-quality.md) |
+| Shock-Lash | — | — | 1d10+6 E | 1 | — | — | [Shocking](../qualities/shocking-quality.md), [Snare](../qualities/snare-quality.md), [Unwieldy](../qualities/unwieldy-quality.md) |
 
 ### Special rules
 

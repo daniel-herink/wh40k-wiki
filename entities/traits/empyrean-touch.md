@@ -3,7 +3,7 @@ title: "Empyrean Touch"
 slug: empyrean-touch
 type: trait
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-26
 lines: [bc]
 tags: [trait, daemon-engine-trait, line-bc]
 sources:
@@ -24,6 +24,6 @@ Applies to: Daemon Engines.
 
 The raw stuff of the Warp seeps from the Daemon Engine’s gun barrels and slides down its blades. Even the thickest armour presents no challenge to a beast so blessed with Tzeentch’s fickle flames.
 
-The Daemon Engine’s weapons gain the Overheats, Flame, and Warp Weapon Qualities.
+The Daemon Engine’s weapons gain the [Overheats](../qualities/overheats-quality.md), [Flame](../qualities/flame-quality.md), and [Warp Weapon](../qualities/warp-weapon-quality.md) Qualities.
 
 _Source: BC Tome of Decay, p. 55_

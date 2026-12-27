@@ -3,7 +3,7 @@ title: "Berin Ork Boy"
 slug: berin-ork-boy
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [creature, orks, line-bc]
 sources:
@@ -41,9 +41,9 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Special |
 |---|---|---|---|---|---|---|---|
-| [Berin choppa](../weapons/berin-choppa.md) | Melee | — | — | 1d10+7 R | 2 | — | Tearing, Unbalanced |
-| [snappa gun](../weapons/snappa-gun.md) | Melee | — | — | 1d10+6 | 0 | — | Living Weapon, Tearing |
-| buzza bomb | Thrown | 18m | S/–/– | 1d10+5 X | 0 | 1 | Blast [4], Crippling [1], Devastating [1], Living Weapon, Primitive [7] |
+| [Berin choppa](../weapons/berin-choppa.md) | Melee | — | — | 1d10+7 R | 2 | — | [Tearing](../qualities/tearing-quality.md), [Unbalanced](../qualities/unbalanced-quality.md) |
+| [snappa gun](../weapons/snappa-gun.md) | Melee | — | — | 1d10+6 | 0 | — | Living Weapon, [Tearing](../qualities/tearing-quality.md) |
+| buzza bomb | Thrown | 18m | S/–/– | 1d10+5 X | 0 | 1 | [Blast](../qualities/blast-quality.md) [4], [Crippling](../qualities/crippling-quality.md) [1], [Devastating](../qualities/devastating-quality.md) [1], Living Weapon, [Primitive](../qualities/primitive-quality.md) [7] |
 
 ### Special rules
 

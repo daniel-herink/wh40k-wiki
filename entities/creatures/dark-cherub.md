@@ -3,7 +3,7 @@ title: "Dark Cherub"
 slug: dark-cherub
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [rt]
 tags: [creature, tech-heresy-and-constructs, line-rt]
 sources:
@@ -34,6 +34,6 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Dirty Claws | 1d10+3 I | — | Toxic |
+| Dirty Claws | 1d10+3 I | — | [Toxic](../qualities/toxic-quality.md) |
 
 _Source: RT Warpstorm 2: Citadel of Skulls, p. 63_

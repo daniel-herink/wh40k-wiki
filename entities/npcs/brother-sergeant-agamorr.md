@@ -38,7 +38,7 @@ sources:
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
 | [Astartes bolt pistol](../weapons/astartes-bolt-pistol.md) | 35m | S/2/– | 2d10+2 X | 5 | 10 | Full | — |
-| [Astartes thunderhammer](../weapons/astartes-thunder-hammer.md) | — | — | 1d10+17 E | 6 | — | — | Shocking, Power Field, Unwieldy |
+| [Astartes thunderhammer](../weapons/astartes-thunder-hammer.md) | — | — | 1d10+17 E | 6 | — | — | [Shocking](../qualities/shocking-quality.md), [Power Field](../qualities/power-field-quality.md), [Unwieldy](../qualities/unwieldy-quality.md) |
 
 _Source: DH1 Purge the Unclean, p. 87_
 

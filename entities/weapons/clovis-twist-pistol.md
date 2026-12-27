@@ -3,7 +3,7 @@ title: "Clovis Twist Pistol"
 slug: clovis-twist-pistol
 type: weapon
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -17,7 +17,7 @@ class: ["Pistol"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT Faith and Coin | 82 | official | Pistol | 20m | S/–/– | 1d10+4 E | 0 | 1 | Full | Unreliable | 0.5 kg | Average |
+| RT Faith and Coin | 82 | official | Pistol | 20m | S/–/– | 1d10+4 E | 0 | 1 | Full | [Unreliable](../qualities/unreliable-quality.md) | 0.5 kg | Average |
 
 ## Description
 

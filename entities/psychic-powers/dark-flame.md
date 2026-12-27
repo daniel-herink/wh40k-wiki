@@ -3,7 +3,7 @@ title: "Dark Flame"
 slug: dark-flame
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh2]
 tags: [psychic-power, malefic-daemonology, line-dh2]
 sources:
@@ -36,6 +36,6 @@ Any character who suffers damage from Dark Flame must succeed at an Easy (+30) W
 
 | Attack type | Range | Damage | Pen | Special |
 |---|---|---|---|---|
-| [Psychic Bolt](../psychic-rules/psychic-attacks.md#psychic-bolt-dh2) | 5m x PR | 1d10+PR+CB (E) | CB | Flame, Spray |
+| [Psychic Bolt](../psychic-rules/psychic-attacks.md#psychic-bolt-dh2) | 5m x PR | 1d10+PR+CB (E) | CB | [Flame](../qualities/flame-quality.md), [Spray](../qualities/spray-quality.md) |
 
 _Source: DH2 Enemies Beyond, p. 58_

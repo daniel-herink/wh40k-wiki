@@ -40,13 +40,13 @@ sources:
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| Bone Club | Melee | 1d10+17 (I) | 0 | Corrosive, Toxic (3) |
+| Bone Club | Melee | 1d10+17 (I) | 0 | [Corrosive](../qualities/corrosive-quality.md), [Toxic](../qualities/toxic-quality.md) (3) |
 
 ### Special rules
 
 **Newly Summoned:** Aynthrexes is fresh from the Warp, and so his power levels are lower than a fully-strengthened Herald. The GM should feel free to adjust his powers if desired to properly challenge the Acolytes and their allies.
 
-**Embodiment of Decay:** Mere exposure to Aynthrexes’ presence can rust and degrade even the strongest materials. While within 10 metres of the Herald, all equipment, weaponry, and armour functions as though it were Poor craftsmanship, regardless of its actual craftsmanship. †Nauseating: A character who fails a Fear test against Aynthrexes does not roll on [Table 8–11: Shock](../corruption-and-mutation/fear-tests.md#the-shock-table-dh2). Instead, the character is Stunned for one round per degree of failure, as he doubles over and retches uncontrollably. The character still suffers all other effects of failing a Fear test, such as possibly gaining Insanity points. If the character succeeds on the Fear test, he suffers one level of Fatigue as he contends with the bile rising in his throat.
+**Embodiment of Decay:** Mere exposure to Aynthrexes’ presence can rust and degrade even the strongest materials. While within 10 metres of the Herald, all equipment, weaponry, and armour functions as though it were [Poor craftsmanship](../qualities/craftsmanship.md), regardless of its actual craftsmanship. †Nauseating: A character who fails a Fear test against Aynthrexes does not roll on [Table 8–11: Shock](../corruption-and-mutation/fear-tests.md#the-shock-table-dh2). Instead, the character is Stunned for one round per degree of failure, as he doubles over and retches uncontrollably. The character still suffers all other effects of failing a Fear test, such as possibly gaining Insanity points. If the character succeeds on the Fear test, he suffers one level of Fatigue as he contends with the bile rising in his throat.
 
 _Source: DH2 Gamemaster's Kit, p. 25_
 

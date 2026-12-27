@@ -3,7 +3,7 @@ title: "Mutant Combat Servitor"
 slug: mutant-combat-servitor
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [creature, mutants, line-dw]
 sources:
@@ -47,9 +47,9 @@ sources:
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
 | Servo-Fist | 1d10+10 I | 6 | — |
-| [Chainblade](../weapons/chainblade.md) | 1d10+14 R | 2 | Tearing |
-| Decapitator Blades | 2d10+12 R | — | Razor Sharp, Tearing, Unwieldy |
-| [Power Scythes](../weapons/power-scythe.md) | 1d10+18 E | 6 | Power Field, Unbalanced |
+| [Chainblade](../weapons/chainblade.md) | 1d10+14 R | 2 | [Tearing](../qualities/tearing-quality.md) |
+| Decapitator Blades | 2d10+12 R | — | [Razor Sharp](../qualities/razor-sharp-quality.md), [Tearing](../qualities/tearing-quality.md), [Unwieldy](../qualities/unwieldy-quality.md) |
+| [Power Scythes](../weapons/power-scythe.md) | 1d10+18 E | 6 | [Power Field](../qualities/power-field-quality.md), [Unbalanced](../qualities/unbalanced-quality.md) |
 
 _Source: DW The Emperor Protects, p. 135_
 

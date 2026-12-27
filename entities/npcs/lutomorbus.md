@@ -3,7 +3,7 @@ title: "Lutomorbus"
 slug: lutomorbus
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [npc, daemons-of-nurgle, line-bc]
 sources:
@@ -38,8 +38,8 @@ sources:
 
 | Weapon | Class | Range | Damage | Pen | Special |
 |---|---|---|---|---|---|
-| Massive fists | Melee | — | 2d10+14 I | 7 | Concussive [2], Felling [7] |
-| corpse projectiles | Heavy | 30m | 1d10+14 I | 3 | Concussive [2], Blast [5], Felling [4] |
+| Massive fists | Melee | — | 2d10+14 I | 7 | [Concussive](../qualities/concussive-quality.md) [2], [Felling](../qualities/felling-quality.md) [7] |
+| corpse projectiles | Heavy | 30m | 1d10+14 I | 3 | [Concussive](../qualities/concussive-quality.md) [2], [Blast](../qualities/blast-quality.md) [5], [Felling](../qualities/felling-quality.md) [4] |
 
 _Source: BC Tome of Decay, p. 115_
 

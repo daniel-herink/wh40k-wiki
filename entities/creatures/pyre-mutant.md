@@ -3,7 +3,7 @@ title: "Pyre Mutant"
 slug: pyre-mutant
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [creature, mutants, line-dw]
 sources:
@@ -39,7 +39,7 @@ sources:
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
 | Samech pattern autogun | Basic | 100m | S/3/– | 1d10+3 I | 0 | 30 | Full | — |
-| Spiked Club | Melee | — | — | 1d10+3 I | 0 | — | — | Primitive |
+| Spiked Club | Melee | — | — | 1d10+3 I | 0 | — | — | [Primitive](../qualities/primitive-quality.md) |
 
 _Source: DW The Emperor's Chosen, p. 141_
 

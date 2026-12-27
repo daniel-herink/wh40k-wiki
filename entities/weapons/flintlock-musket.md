@@ -3,7 +3,7 @@ title: "Flintlock Musket"
 slug: flintlock-musket
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [bc, ow]
 tags: [weapon, line-bc, line-ow]
 sources:
@@ -18,8 +18,8 @@ class: ["Basic"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| BC Core Rulebook | 155 | official | Basic | 30m | S/–/– | 1d10+3 I | 0 | 1 | 5 Full | Primitive (8), Innacurate, Unreliable | 7 kg | Common |
-| OW Core Rulebook | 176 | official | Basic | 30m | S/–/– | 1d10+3 I | 0 | 1 | 5 Full | Primitive (8), Inaccurate, Unreliable | 7 kg | Common |
+| BC Core Rulebook | 155 | official | Basic | 30m | S/–/– | 1d10+3 I | 0 | 1 | 5 Full | [Primitive](../qualities/primitive-quality.md) (8), [Innacurate](../qualities/inaccurate-quality.md), [Unreliable](../qualities/unreliable-quality.md) | 7 kg | Common |
+| OW Core Rulebook | 176 | official | Basic | 30m | S/–/– | 1d10+3 I | 0 | 1 | 5 Full | [Primitive](../qualities/primitive-quality.md) (8), [Inaccurate](../qualities/inaccurate-quality.md), [Unreliable](../qualities/unreliable-quality.md) | 7 kg | Common |
 
 ## Description
 

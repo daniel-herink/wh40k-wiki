@@ -35,6 +35,6 @@ sources:
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
 | [Bolt Pistol](../weapons/bolt-pistol.md) | 30m | S/2/– | 1d10+5 X | 4 | 8 | Full | — |
-| [Power Blade](../weapons/power-blade.md) | — | — | 1d10+3 E | 6 | — | — | Power Field |
+| [Power Blade](../weapons/power-blade.md) | — | — | 1d10+3 E | 6 | — | — | [Power Field](../qualities/power-field-quality.md) |
 
 _Source: DH1 Book of Judgement, p. 140_

@@ -37,7 +37,7 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Dead hands and teeth | 1d5+4 R | — | Primitive, plus infection |
+| Dead hands and teeth | 1d5+4 R | — | [Primitive](../qualities/primitive-quality.md), plus infection |
 
 _Includes Strength Bonus._
 

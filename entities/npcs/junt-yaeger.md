@@ -36,11 +36,11 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| Meat Hammer Scattergun | 30m | S/–/– | 2d5+6 X | 0 | 1 | 3 Full | Scatter, Tearing |
+| Meat Hammer Scattergun | 30m | S/–/– | 2d5+6 X | 0 | 1 | 3 Full | [Scatter](../qualities/scatter-quality.md), [Tearing](../qualities/tearing-quality.md) |
 | [Hand Cannon](../weapons/hand-cannon.md) | 35m | S/–/– | 1d10+4 I | 2 | 5 | 2 Full | — |
-| [Chainsword](../weapons/chainsword.md) | — | — | 1d10+6 R | 2 | — | — | Balanced, Tearing |
-| [Frag Grenades](../gear/grenades-and-missiles.md#frag-grenade) | 12m | S/–/– | 2d10 X | 0 | 1 | — | Blast (4) |
-| [Blind Grenades](../gear/grenades-and-missiles.md#blind-grenade) | 12m | S/–/– | — | — | 1 | — | Smoke |
+| [Chainsword](../weapons/chainsword.md) | — | — | 1d10+6 R | 2 | — | — | [Balanced](../qualities/balanced-quality.md), [Tearing](../qualities/tearing-quality.md) |
+| [Frag Grenades](../gear/grenades-and-missiles.md#frag-grenade) | 12m | S/–/– | 2d10 X | 0 | 1 | — | [Blast](../qualities/blast-quality.md) (4) |
+| [Blind Grenades](../gear/grenades-and-missiles.md#blind-grenade) | 12m | S/–/– | — | — | 1 | — | [Smoke](../qualities/smoke-quality.md) |
 | [Krak Grenades](../gear/grenades-and-missiles.md#krak-grenade) | 12m | S/–/– | 2d10+4 X | 6 | 1 | — | — |
 
 _Source: DH1 Haarlock's Legacy 3: Dead Stars, p. 61_

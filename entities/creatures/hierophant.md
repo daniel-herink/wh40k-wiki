@@ -3,7 +3,7 @@ title: "Hierophant"
 slug: hierophant
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [creature, tyranids, line-dw]
 sources:
@@ -41,10 +41,10 @@ sources:
 
 | Weapon | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|
-| [Scything Talons](../weapons/scything-talons.md) | — | 1d10+38 R | 3 | — | — | Devastating (8) |
-| [Lash Whips](../weapons/lash-whip.md) | — | 1d10+39 R | 3 | — | — | Devastating (8), Flexible, Snare |
-| Claw Stomp | — | 1d10+37 R | 4 | — | — | Devastating (8) |
-| Twin-Linked Biocannons | S/–/– | 4d10+6 X | 6 | — | — | Heavy: 200m, Blast (4), Devastating (3), Felling (2), Toxic |
+| [Scything Talons](../weapons/scything-talons.md) | — | 1d10+38 R | 3 | — | — | [Devastating](../qualities/devastating-quality.md) (8) |
+| [Lash Whips](../weapons/lash-whip.md) | — | 1d10+39 R | 3 | — | — | [Devastating](../qualities/devastating-quality.md) (8), [Flexible](../qualities/flexible-quality.md), [Snare](../qualities/snare-quality.md) |
+| Claw Stomp | — | 1d10+37 R | 4 | — | — | [Devastating](../qualities/devastating-quality.md) (8) |
+| Twin-Linked Biocannons | S/–/– | 4d10+6 X | 6 | — | — | Heavy: 200m, [Blast](../qualities/blast-quality.md) (4), [Devastating](../qualities/devastating-quality.md) (3), [Felling](../qualities/felling-quality.md) (2), [Toxic](../qualities/toxic-quality.md) |
 
 ### Special rules
 
@@ -58,7 +58,7 @@ sources:
 
 **Fear 5 (Paralyzing):** Due to its massive size, immeasurable armaments, and additional threats, the Hierophant exceeds the values presented in the standard Fear Chart (see page 277 in the DeAThwATch rulebook). The Hierophant imposes a –50 Fear Test modifier.
 
-**Size (Gargantuan):** Creatures in this Size category are even larger than those described as Massive. Attacks targeting a Gargantuan sized creatures receive a +40 Modifier to hit, and these creatures receive a –40 penalty to concealment. Their movement is calculated based upon Agility Bonus +4. In addition, all of their Natural Weapons are imbued with the Devastating Quality at a rating equal to their base Toughness attribute.
+**Size (Gargantuan):** Creatures in this Size category are even larger than those described as Massive. Attacks targeting a Gargantuan sized creatures receive a +40 Modifier to hit, and these creatures receive a –40 penalty to concealment. Their movement is calculated based upon Agility Bonus +4. In addition, all of their Natural Weapons are imbued with the [Devastating](../qualities/devastating-quality.md) Quality at a rating equal to their base Toughness attribute.
 
 **Spore Cloud:** The Hierophant emits a thick and choking spore cloud from vents in its armour, that exposes all non-Tyranid beings within 20m of the creature to a poison attack. Unless foes have an airtight system, they are subject to an inhaled Toxic
 

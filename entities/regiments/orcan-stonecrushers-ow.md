@@ -3,7 +3,7 @@ title: "Orcan Stonecrushers (OW)"
 slug: orcan-stonecrushers-ow
 type: ow-regiment
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [ow]
 tags: [regiment, line-ow]
 sources:
@@ -29,7 +29,7 @@ Only War [regiment](regiments.md). The rules are those of the Orcan 97th Stonecr
 
 **Wounds:** Characters of the Orcusian 97th gain +15 starting Wounds.
 
-**Standard Regimental Kit:** 1 ripper gun and 4 clips, 1 suit of Best Craftsmanship Imperial Guard flak armour, 5 frag grenades, 1 mono-great weapon, uniform, poor weather gear, rucksack, basic toolkit, mess kit and water canteen, blanket and sleep bag, rechargeable lamp pack, grooming kit, dog tags, Imperial Infantryman’s Uplifting Primer, and 6 weeks’ rations
+**Standard Regimental Kit:** 1 ripper gun and 4 clips, 1 suit of [Best Craftsmanship](../qualities/craftsmanship.md) Imperial Guard flak armour, 5 frag grenades, 1 mono-great weapon, uniform, poor weather gear, rucksack, basic toolkit, mess kit and water canteen, blanket and sleep bag, rechargeable lamp pack, grooming kit, dog tags, Imperial Infantryman’s Uplifting Primer, and 6 weeks’ rations
 
 **Favoured Weapons:** Ripper gun, autocannon
 

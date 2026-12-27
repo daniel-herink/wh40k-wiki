@@ -25,7 +25,7 @@ sources:
 
 **Wounds:** 16
 
-**Armour:** Best Craftsmanship armoured bodyglove (Arms 4, Body 4, Legs 4)
+**Armour:** [Best Craftsmanship](../qualities/craftsmanship.md) armoured bodyglove (Arms 4, Body 4, Legs 4)
 
 **Total TB:** 3
 
@@ -33,12 +33,12 @@ sources:
 
 **Talents:** [Ambidextrous](../talents/ambidextrous.md), [Basic Weapon Training](../talents/basic-weapon-training.md) (Universal), [Crack Shot](../talents/crack-shot.md), [Deadeye Shot](../talents/deadeye-shot.md), [Die Hard](../talents/die-hard.md), [Good Reputation](../talents/good-reputation.md) (Inquisition, Underworld), [Hardy](../talents/hardy.md), [Hip Shooting](../talents/hip-shooting.md), [Independent Targeting](../talents/independent-targeting.md), [Jaded](../talents/jaded.md), [Light Sleeper](../talents/light-sleeper.md), [Marksman](../talents/marksman.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Universal), [Mighty Shot](../talents/mighty-shot.md), [Nerves of Steel](../talents/nerves-of-steel.md), [Peer](../talents/peer.md) (Adeptus Arbites, Administratum, Imperial Navy, Inquisition, Underworld), [Pistol Training](../talents/pistol-training.md) (Universal), [Quick Draw](../talents/quick-draw.md), [Rapid Reload](../talents/rapid-reload.md), [Sharpshooter](../talents/sharpshooter.md), [Step Aside](../talents/step-aside.md), [Talented](../talents/talented.md) (Inquiry), [True Grit](../talents/true-grit.md), [Unremarkable](../talents/unremarkable.md)
 
-**Gear:** 2 spare bolt pistol clips, multi-key, micro-bead, badge of office, many data-slates, vast network of contacts and agents, Common-Craftsmanship bionic arm
+**Gear:** 2 spare bolt pistol clips, multi-key, micro-bead, badge of office, many data-slates, vast network of contacts and agents, [Common-Craftsmanship](../qualities/craftsmanship.md) bionic arm
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| Custom-modified Zayth Enforcement Rifle | 100m | S/2/– | 1d10+6 X | 3 | 12 | Full | Accurate, Reliable |
-| [Power Sword](../weapons/power-sword.md) | — | — | 1d10+9 E | 5 | — | — | Balanced, Power Field |
+| Custom-modified Zayth Enforcement Rifle | 100m | S/2/– | 1d10+6 X | 3 | 12 | Full | [Accurate](../qualities/accurate-quality.md), [Reliable](../qualities/reliable-quality.md) |
+| [Power Sword](../weapons/power-sword.md) | — | — | 1d10+9 E | 5 | — | — | [Balanced](../qualities/balanced-quality.md), [Power Field](../qualities/power-field-quality.md) |
 
 _Source: RT Hostile Acquisitions, p. 96_
 

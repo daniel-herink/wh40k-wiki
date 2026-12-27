@@ -3,7 +3,7 @@ title: "Vault Guardian"
 slug: vault-guardian
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [rt]
 tags: [creature, heretics-and-cultists, line-rt]
 sources:
@@ -36,7 +36,7 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Matched set of Best Craftsmanship Daemon Swords | 1d10+9 R | 5 | Balanced, Warp Weapon |
+| Matched set of Best Craftsmanship Daemon Swords | 1d10+9 R | 5 | [Balanced](../qualities/balanced-quality.md), [Warp Weapon](../qualities/warp-weapon-quality.md) |
 
 _Source: RT Warpstorm 2: Citadel of Skulls, p. 58_
 

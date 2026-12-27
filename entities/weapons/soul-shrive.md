@@ -3,7 +3,7 @@ title: "Soul Shrive"
 slug: soul-shrive
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [bc]
 tags: [weapon, line-bc]
 sources:
@@ -17,7 +17,7 @@ class: ["Heavy"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Special |
 |---|---|---|---|---|---|---|---|---|
-| BC Tome of Decay | 74 | official | Heavy | 30m | S/–/– | 3d10 E | 0 | Shocking, Tearing, Warp Weapon |
+| BC Tome of Decay | 74 | official | Heavy | 30m | S/–/– | 3d10 E | 0 | [Shocking](../qualities/shocking-quality.md), [Tearing](../qualities/tearing-quality.md), [Warp Weapon](../qualities/warp-weapon-quality.md) |
 
 ## Description
 

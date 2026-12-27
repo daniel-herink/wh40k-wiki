@@ -3,7 +3,7 @@ title: "Krootbow"
 slug: krootbow
 type: weapon
 created: 2026-12-22
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [rt, dw, ow]
 tags: [weapon, line-rt, line-dw, line-ow]
 sources:
@@ -21,10 +21,10 @@ class: ["Basic", "\u2014", "\u2020"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT Edge of the Abyss | 69 | official | Basic | 40m | S/4/8 | 1d10+3 R | 3 | 20 | 2 Full | Tearing, Toxic | — | — |
+| RT Edge of the Abyss | 69 | official | Basic | 40m | S/4/8 | 1d10+3 R | 3 | 20 | 2 Full | [Tearing](../qualities/tearing-quality.md), [Toxic](../qualities/toxic-quality.md) | — | — |
 | RT Into the Storm | 147 | official | † | † | † | † | † | † | † | † | † | † |
-| DW Mark of the Xenos (as “Kroot Bow”) | 11 | official | Basic | 40m | S/4/8 | 1d10+3 R | 3 | 20 | 2 Full | Tearing, Toxic | — | — |
-| OW Enemies of the Imperium | 106 | official | — | 40m | S/4/8 | 1d10+3 R | 3 | 20 | 2 Full | Tearing, Toxic | — | — |
+| DW Mark of the Xenos (as “Kroot Bow”) | 11 | official | Basic | 40m | S/4/8 | 1d10+3 R | 3 | 20 | 2 Full | [Tearing](../qualities/tearing-quality.md), [Toxic](../qualities/toxic-quality.md) | — | — |
+| OW Enemies of the Imperium | 106 | official | — | 40m | S/4/8 | 1d10+3 R | 3 | 20 | 2 Full | [Tearing](../qualities/tearing-quality.md), [Toxic](../qualities/toxic-quality.md) | — | — |
 
 ## Description
 

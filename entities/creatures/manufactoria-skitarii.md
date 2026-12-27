@@ -3,7 +3,7 @@ title: "Manufactoria Skitarii"
 slug: manufactoria-skitarii
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [creature, people-of-the-imperium, line-bc]
 sources:
@@ -44,13 +44,13 @@ sources:
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
 | Hotshot [Lasgun](../weapons/lasgun.md) | 70m | S/3/– | 1d10+4 | 7 | 30 | 2 Full | — |
-| Cog-Halberd | — | — | 1d10+6 R | 2 | — | — | Unbalanced |
-| [Plasma Gun](../weapons/plasma-gun.md) | 90m | S/2/– | 1d10+8 E | 10 | 20 | 5 Full | Maximal, Overheats |
-| [Power Sword](../weapons/power-sword.md) | — | — | 1d10+9 E | 5 | — | — | Power Field, Balanced |
+| Cog-Halberd | — | — | 1d10+6 R | 2 | — | — | [Unbalanced](../qualities/unbalanced-quality.md) |
+| [Plasma Gun](../weapons/plasma-gun.md) | 90m | S/2/– | 1d10+8 E | 10 | 20 | 5 Full | [Maximal](../qualities/maximal-quality.md), [Overheats](../qualities/overheats-quality.md) |
+| [Power Sword](../weapons/power-sword.md) | — | — | 1d10+9 E | 5 | — | — | [Power Field](../qualities/power-field-quality.md), [Balanced](../qualities/balanced-quality.md) |
 
 ### Special rules
 
-**Bionics:** Autosanguine, Good Craftsmanship Bionic Arms, Good Craftsmanship Bionic Legs, Good Craftsmanship Bionic Respiratory System, Good Craftsmanship Cybernetic Eyes with Telescopic Vision, Preysense, and Photo-Visor, Good Craftsmanship Cybernetic Ears with Micro-Bead, Good Craftsmanship Mind Impulse Unit, Mechanicus Assimilation (3).
+**Bionics:** Autosanguine, [Good Craftsmanship](../qualities/craftsmanship.md) Bionic Arms, Good Craftsmanship Bionic Legs, Good Craftsmanship Bionic Respiratory System, Good Craftsmanship Cybernetic Eyes with Telescopic Vision, Preysense, and Photo-Visor, Good Craftsmanship Cybernetic Ears with Micro-Bead, Good Craftsmanship Mind Impulse Unit, Mechanicus Assimilation (3).
 
 _Source: BC Hand of Corruption, p. 131_
 

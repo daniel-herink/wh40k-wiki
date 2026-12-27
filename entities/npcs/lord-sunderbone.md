@@ -32,7 +32,7 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Greatsword | 2d10+5 | 2 | Primitive, Unwieldy |
+| Greatsword | 2d10+5 | 2 | [Primitive](../qualities/primitive-quality.md), [Unwieldy](../qualities/unwieldy-quality.md) |
 
 ### Special rules
 

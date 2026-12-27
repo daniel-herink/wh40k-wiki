@@ -3,7 +3,7 @@ title: "Ghilliam"
 slug: ghilliam
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [creature, beasts-and-monsters, line-dw]
 sources:
@@ -38,8 +38,8 @@ sources:
 
 | Weapon | Class | Range | Damage | Pen | Special |
 |---|---|---|---|---|---|
-| Rusted knife | — | 3m | 1d10+2 R | 0 | Melee or Ranged, Primitive |
-| sharpened teeth | Melee | — | 1d10 R | 0 | Primitive |
+| Rusted knife | — | 3m | 1d10+2 R | 0 | Melee or Ranged, [Primitive](../qualities/primitive-quality.md) |
+| sharpened teeth | Melee | — | 1d10 R | 0 | [Primitive](../qualities/primitive-quality.md) |
 
 _Source: DW Ark of Lost Souls, p. 119_
 

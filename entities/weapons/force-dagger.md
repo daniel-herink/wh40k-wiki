@@ -3,7 +3,7 @@ title: "Force Dagger"
 slug: force-dagger
 type: weapon
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [ow]
 tags: [weapon, line-ow]
 sources:
@@ -17,7 +17,7 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|
-| OW Hammer of the Emperor | 118 | official | Melee | — | 1d5+2 R | 2 | Force | 1.5 kg | Extremely Rare |
+| OW Hammer of the Emperor | 118 | official | Melee | — | 1d5+2 R | 2 | [Force](../qualities/force-quality.md) | 1.5 kg | Extremely Rare |
 
 ## Description
 

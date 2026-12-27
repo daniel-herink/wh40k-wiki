@@ -3,7 +3,7 @@ title: "Thunder Hammer (human)"
 slug: thunder-hammer-human
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [bc]
 tags: [weapon, line-bc]
 sources:
@@ -17,7 +17,7 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|
-| BC Tome of Excess | 39 | official | Melee | – | 2d10+8 E | 8 | Concussive (2), Power Field, Unwieldy | 16 kg | Extremely Rare |
+| BC Tome of Excess | 39 | official | Melee | – | 2d10+8 E | 8 | [Concussive](../qualities/concussive-quality.md) (2), [Power Field](../qualities/power-field-quality.md), [Unwieldy](../qualities/unwieldy-quality.md) | 16 kg | Extremely Rare |
 
 ## Description
 

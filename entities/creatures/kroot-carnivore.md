@@ -3,7 +3,7 @@ title: "Kroot Carnivore"
 slug: kroot-carnivore
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [creature, tau-empire, line-dw]
 sources:
@@ -55,9 +55,9 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| Kroot Beak | — | — | — | 1d5+8 R | 0 | — | — | Primitive |
+| Kroot Beak | — | — | — | 1d5+8 R | 0 | — | — | [Primitive](../qualities/primitive-quality.md) |
 | [Kroot Rifle](../weapons/kroot-rifle.md) (Ranged) | — | 110m | S/2/– | 1d10+5 E | 1 | 6 | 2Full | — |
-| [Kroot Rifle](../weapons/kroot-rifle.md) (Melee) | Melee | — | — | 1d10+8 R | 2 | — | — | Balanced |
+| [Kroot Rifle](../weapons/kroot-rifle.md) (Melee) | Melee | — | — | 1d10+8 R | 2 | — | — | [Balanced](../qualities/balanced-quality.md) |
 
 _Source: DW Mark of the Xenos, p. 21_
 
@@ -165,7 +165,7 @@ _Source: DW Mark of the Xenos, p. 20–23_
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| Kroot Beak | — | — | 1d5+8 R | 0 | — | — | Primitive |
+| Kroot Beak | — | — | 1d5+8 R | 0 | — | — | [Primitive](../qualities/primitive-quality.md) |
 | [Kroot Rifle](../weapons/kroot-rifle.md) | 110m | S/2/– | 1d10+5 E | 1 | 6 | 2 Full | in melee (1d10+8 R; Pen 2; Balanced) |
 
 _Source: DW Rising Tempest, p. 129_

@@ -21,9 +21,9 @@ class: ["Pistol"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT Tau Character Guide | 29 | official | Pistol | 40m | S/2/– | 2d10+2 E | 4 | 16 | Half | Gyro-Stabilised | 3 kg | Very Rare |
-| RT Into the Storm | 121 | official | Pistol | 40m | S/2/– | 2d10+2 E | 4 | 16 | Half | Gyro-Stabilised | 3 kg | Very Rare |
-| RT Twilight Crusade | 114 | official | Pistol | 40m | S/2/– | 2d10+2 E | 4 | 16 | Half | Gyro-Stabilised | 3 kg | Very Rare |
+| RT Tau Character Guide | 29 | official | Pistol | 40m | S/2/– | 2d10+2 E | 4 | 16 | Half | [Gyro-Stabilised](../qualities/gyro-stabilised-quality.md) | 3 kg | Very Rare |
+| RT Into the Storm | 121 | official | Pistol | 40m | S/2/– | 2d10+2 E | 4 | 16 | Half | [Gyro-Stabilised](../qualities/gyro-stabilised-quality.md) | 3 kg | Very Rare |
+| RT Twilight Crusade | 114 | official | Pistol | 40m | S/2/– | 2d10+2 E | 4 | 16 | Half | [Gyro-Stabilised](../qualities/gyro-stabilised-quality.md) | 3 kg | Very Rare |
 | DW Core Rulebook | 367 | official | Pistol | 30m | S/2/– | 2d10+2 E | 4 | 16 | Half | — | — | — |
 | DH2 Enemies Without | 51 | official | Pistol | 40m | S/2/– | 2d10+2 E | 4 | 16 | Half | — | 3 kg | Extremely Rare |
 

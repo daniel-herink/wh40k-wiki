@@ -3,7 +3,7 @@ title: "Xurunsh"
 slug: xurunsh
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [creature, heretics-and-cultists, line-bc]
 sources:
@@ -41,7 +41,7 @@ sources:
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| Goring tusks and teeth | Melee | 1d10+12 R | 4 | Tearing |
+| Goring tusks and teeth | Melee | 1d10+12 R | 4 | [Tearing](../qualities/tearing-quality.md) |
 
 ### Special rules
 

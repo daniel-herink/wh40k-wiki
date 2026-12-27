@@ -3,7 +3,7 @@ title: "Heavy Lasgun (Hellgun)"
 slug: heavy-lasgun-hellgun
 type: weapon
 created: 2026-12-23
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dh1]
 tags: [weapon, line-dh1, no-description, fan-made]
 authority: fan
@@ -20,7 +20,7 @@ class: ["Basic"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 Las Weapons | 5 | fan | Basic | 110m | S/3/- | by magazine | by magazine | Heavy Laspack or Heavy Sabot-rack | Full | Reliable | 6 kg | 250 | Scarce |
+| DH1 Las Weapons | 5 | fan | Basic | 110m | S/3/- | by magazine | by magazine | Heavy Laspack or Heavy Sabot-rack | Full | [Reliable](../qualities/reliable-quality.md) | 6 kg | 250 | Scarce |
 
 ## Description
 

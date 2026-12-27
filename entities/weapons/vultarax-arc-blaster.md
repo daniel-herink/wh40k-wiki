@@ -3,7 +3,7 @@ title: "Vultarax Arc Blaster"
 slug: vultarax-arc-blaster
 type: weapon
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt]
 tags: [weapon, line-rt, fan-made]
 authority: fan
@@ -20,7 +20,7 @@ class: ["Heavy"]
 
 | Source | Page | Authority | Mode | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT The Fringe is Yours | 124 | fan | – | Heavy | 100m | S/2/3 | 2d10+12E | 4 | 30 | 3 Full | Haywire, Tearing | Near Unique |
+| RT The Fringe is Yours | 124 | fan | – | Heavy | 100m | S/2/3 | 2d10+12E | 4 | 30 | 3 Full | [Haywire](../qualities/haywire-quality.md), [Tearing](../qualities/tearing-quality.md) | Near Unique |
 
 ## Description
 

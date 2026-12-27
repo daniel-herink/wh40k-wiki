@@ -3,7 +3,7 @@ title: "Tank Ace (OW)"
 slug: tank-ace-ow
 type: ow-speciality
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [ow]
 tags: [speciality, advanced, line-ow]
 sources:
@@ -25,7 +25,7 @@ Only War [advanced speciality](specialities.md).
 
 **New Talents:** Either [Lightning Reflexes](../talents/lightning-reflexes.md) and [Technical Knock](../talents/technical-knock.md) or [Push the Limit](../talents/push-the-limit.md).
 
-**Specialist Equipment:** Auspex/scanner, combi-tool, data-slate, Good Craftsmanship laspistol.
+**Specialist Equipment:** Auspex/scanner, combi-tool, data-slate, [Good Craftsmanship](../qualities/craftsmanship.md) laspistol.
 
 ## Comrade advances
 

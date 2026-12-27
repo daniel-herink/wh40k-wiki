@@ -3,7 +3,7 @@ title: "Tesla Carbine"
 slug: tesla-carbine
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt, bc]
 tags: [weapon, line-rt, line-bc]
 sources:
@@ -18,8 +18,8 @@ class: ["Basic"]
 
 | Source | Page | Authority | Mode | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| BC Tome of Fate | 122 | official | — | Basic | 75m | S/–/– | 2d10+3 E | 3 | — | — | Shocking, Special†† | 20 kg | Unique |
-| RT Fear and Loathing 1.5.2 | 92 | fan | – | Basic | 75m | S/-/- | 2d10+3E | 3 | — | — | Shocking, Tesla | — | Very Rare |
+| BC Tome of Fate | 122 | official | — | Basic | 75m | S/–/– | 2d10+3 E | 3 | — | — | [Shocking](../qualities/shocking-quality.md), Special†† | 20 kg | Unique |
+| RT Fear and Loathing 1.5.2 | 92 | fan | – | Basic | 75m | S/-/- | 2d10+3E | 3 | — | — | [Shocking](../qualities/shocking-quality.md), [Tesla](../qualities/tesla-quality.md) | — | Very Rare |
 
 ## Description
 

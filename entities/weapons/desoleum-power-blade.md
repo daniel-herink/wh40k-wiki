@@ -3,7 +3,7 @@ title: "Desoleum Power Blade"
 slug: desoleum-power-blade
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh2]
 tags: [weapon, line-dh2]
 sources:
@@ -17,7 +17,7 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH2 Enemies Without | 46 | official | Melee | – | – | 1d10+3 E | 5 | – | – | Power Field | 2 kg | Very Rare |
+| DH2 Enemies Without | 46 | official | Melee | – | – | 1d10+3 E | 5 | – | – | [Power Field](../qualities/power-field-quality.md) | 2 kg | Very Rare |
 
 ## Description
 

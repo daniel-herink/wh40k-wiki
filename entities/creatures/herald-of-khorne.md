@@ -51,8 +51,8 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Great hell-axe | 2d10+12 R | 3 | Unwieldy |
-| hell-swords | 1d10+10 R | 2 | Balanced |
+| Great hell-axe | 2d10+12 R | 3 | [Unwieldy](../qualities/unwieldy-quality.md) |
+| hell-swords | 1d10+10 R | 2 | [Balanced](../qualities/balanced-quality.md) |
 | Teeth and Claws | 1d10+10 R | 0 | — |
 
 #### Special rules
@@ -100,7 +100,7 @@ _Source: DH1 Ascension, p. 204–205_
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| [Hellblade](../weapons/hellblade.md) | Melee | 1d10+17 (R) | 10 | Balanced, Power Field |
+| [Hellblade](../weapons/hellblade.md) | Melee | 1d10+17 (R) | 10 | [Balanced](../qualities/balanced-quality.md), [Power Field](../qualities/power-field-quality.md) |
 
 #### Special rules
 

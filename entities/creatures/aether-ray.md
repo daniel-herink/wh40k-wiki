@@ -3,7 +3,7 @@ title: "\u00c6ther Ray"
 slug: aether-ray
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [creature, beasts-and-monsters, line-bc]
 sources:
@@ -39,8 +39,8 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Special |
 |---|---|---|---|---|---|---|
-| Ram | — | — | — | 3d10+5 I | 2 | Devastating (2), Razor Sharp |
-| Hull-mounted Daemonic Breath | Heavy | 200m | S/–/– | 3d10+10 E | 5 | Devastating (6), Recharge, Spray, Warp Weapon |
+| Ram | — | — | — | 3d10+5 I | 2 | [Devastating](../qualities/devastating-quality.md) (2), [Razor Sharp](../qualities/razor-sharp-quality.md) |
+| Hull-mounted Daemonic Breath | Heavy | 200m | S/–/– | 3d10+10 E | 5 | [Devastating](../qualities/devastating-quality.md) (6), [Recharge](../qualities/recharge-quality.md), [Spray](../qualities/spray-quality.md), [Warp Weapon](../qualities/warp-weapon-quality.md) |
 
 _Source: BC Tome of Fate, p. 82_
 

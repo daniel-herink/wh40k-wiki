@@ -3,7 +3,7 @@ title: "Triskele"
 slug: triskele
 type: weapon
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt]
 tags: [weapon, line-rt, fan-made]
 authority: fan
@@ -20,8 +20,8 @@ class: ["Melee", "Thrown"]
 
 | Source | Page | Authority | Mode | Class | Dam | Pen | Special | Availability |
 |---|---|---|---|---|---|---|---|---|
-| RT Fear and Loathing 1.5.2 | 87 | fan | – | Melee | 1d10+5E | 5 | Power Field | Unique |
-| RT Fear and Loathing 1.5.2 | 87 | fan | Thrown | Thrown | 1d10+5E | 5 | Power Field | – |
+| RT Fear and Loathing 1.5.2 | 87 | fan | – | Melee | 1d10+5E | 5 | [Power Field](../qualities/power-field-quality.md) | Unique |
+| RT Fear and Loathing 1.5.2 | 87 | fan | Thrown | Thrown | 1d10+5E | 5 | [Power Field](../qualities/power-field-quality.md) | – |
 
 ## Description
 

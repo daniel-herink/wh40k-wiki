@@ -3,7 +3,7 @@ title: "Mao Fredericks"
 slug: mao-fredericks
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [npc, people-of-the-imperium, line-bc]
 sources:
@@ -42,7 +42,7 @@ sources:
 
 ### Special rules
 
-**Bionics:** Bionic Locomotion (wheeled chassis), Bionic Arms (Both), Bionic Respiratory System, Mechanicus Assimilation, Good Craftsmanship Cerebral Implants, Good Craftsmanship Mind Impulse Unit.
+**Bionics:** Bionic Locomotion (wheeled chassis), Bionic Arms (Both), Bionic Respiratory System, Mechanicus Assimilation, [Good Craftsmanship](../qualities/craftsmanship.md) Cerebral Implants, Good Craftsmanship Mind Impulse Unit.
 
 _Source: BC Hand of Corruption, p. 126_
 

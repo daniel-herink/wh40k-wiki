@@ -3,7 +3,7 @@ title: "Neural Catalyser"
 slug: neural-catalyser
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh2]
 tags: [weapon, line-dh2]
 sources:
@@ -17,7 +17,7 @@ class: ["Pistol"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH2 Enemies Without | 53 | official | Pistol | 35m | S/–/– | 2d10 X | – | – | – | Concussive (3), Overheats | 3 kg | Extremely Rare |
+| DH2 Enemies Without | 53 | official | Pistol | 35m | S/–/– | 2d10 X | – | – | – | [Concussive](../qualities/concussive-quality.md) (3), [Overheats](../qualities/overheats-quality.md) | 3 kg | Extremely Rare |
 
 ## Description
 

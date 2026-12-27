@@ -55,9 +55,9 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| [Choppa](../weapons/choppa.md) | — | — | 1d10+12 R | 2 | — | — | Tearing |
-| Stikkbombz | 24m | S/–/– | 2d10+5 X | 2 | 1 | — | Blast [1] |
-| [shoota](../weapons/shoota.md) | 60m | S/3/10 | 1d10+4 I | 0 | 30 | Full | Inaccurate, Unreliable |
+| [Choppa](../weapons/choppa.md) | — | — | 1d10+12 R | 2 | — | — | [Tearing](../qualities/tearing-quality.md) |
+| Stikkbombz | 24m | S/–/– | 2d10+5 X | 2 | 1 | — | [Blast](../qualities/blast-quality.md) [1] |
+| [shoota](../weapons/shoota.md) | 60m | S/3/10 | 1d10+4 I | 0 | 30 | Full | [Inaccurate](../qualities/inaccurate-quality.md), [Unreliable](../qualities/unreliable-quality.md) |
 
 _Source: RT Hostile Acquisitions, p. 126_
 
@@ -93,8 +93,8 @@ _Source: RT Hostile Acquisitions, p. 126_
 
 | Weapon | Range | RoF | Damage | Pen | Reload | Special |
 |---|---|---|---|---|---|---|
-| [Shoota](../weapons/shoota.md) | 60m | S/3/10 | 1d10+8 I | 2 | Full | Inaccurate, Unreliable |
-| [power claw](../weapons/power-klaw.md) | — | — | 1d10+20 R | 8 | — | Unbalanced |
+| [Shoota](../weapons/shoota.md) | 60m | S/3/10 | 1d10+8 I | 2 | Full | [Inaccurate](../qualities/inaccurate-quality.md), [Unreliable](../qualities/unreliable-quality.md) |
+| [power claw](../weapons/power-klaw.md) | — | — | 1d10+20 R | 8 | — | [Unbalanced](../qualities/unbalanced-quality.md) |
 
 _Source: DW Mark of the Xenos, p. 64_
 
@@ -142,9 +142,9 @@ _Source: DW Mark of the Xenos, p. 64_
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| Twin–linked big [shoota](../weapons/shoota.md) | Heavy | 80m | S/3/10 | 1d10+6 I | 1 | 40 | 2 Full | Inaccurate, Twin– Linked, Unreliable |
-| [big choppa](../weapons/big-choppa.md) | Melee | — | — | 2d10+14 | 2 | — | — | Tearing, Unbalanced |
-| [power klaw](../weapons/power-klaw.md) | Melee | — | — | 2d10+21 R | 7 | — | — | Power Field, Unwieldy |
+| Twin–linked big [shoota](../weapons/shoota.md) | Heavy | 80m | S/3/10 | 1d10+6 I | 1 | 40 | 2 Full | [Inaccurate](../qualities/inaccurate-quality.md), Twin– Linked, [Unreliable](../qualities/unreliable-quality.md) |
+| [big choppa](../weapons/big-choppa.md) | Melee | — | — | 2d10+14 | 2 | — | — | [Tearing](../qualities/tearing-quality.md), [Unbalanced](../qualities/unbalanced-quality.md) |
+| [power klaw](../weapons/power-klaw.md) | Melee | — | — | 2d10+21 R | 7 | — | — | [Power Field](../qualities/power-field-quality.md), [Unwieldy](../qualities/unwieldy-quality.md) |
 
 #### Special rules
 

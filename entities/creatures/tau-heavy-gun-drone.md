@@ -3,7 +3,7 @@ title: "Tau Heavy Gun Drone"
 slug: tau-heavy-gun-drone
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [creature, tau-empire, line-dw]
 sources:
@@ -36,7 +36,7 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| Twin-linked [Burst Cannon](../weapons/burst-cannon-tau-battlesuit.md) | Mounted | 60m | –/–/10 | 2d10+2 E | 4 | — | — | Twin-Linked |
+| Twin-linked [Burst Cannon](../weapons/burst-cannon-tau-battlesuit.md) | Mounted | 60m | –/–/10 | 2d10+2 E | 4 | — | — | [Twin-Linked](../qualities/twin-linked-quality.md) |
 
 ### Special rules
 

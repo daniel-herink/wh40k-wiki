@@ -3,7 +3,7 @@ title: "Synaptic Disintegrator"
 slug: synaptic-disintegrator
 type: weapon
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt]
 tags: [weapon, line-rt, fan-made]
 authority: fan
@@ -20,7 +20,7 @@ class: ["Basic"]
 
 | Source | Page | Authority | Mode | Class | Range | RoF | Dam | Pen | Special | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|
-| RT Fear and Loathing 1.5.2 | 92 | fan | – | Basic | 120m | S/2/- | 1d10+7E | 4 | Accurate, Mind Burn | Extremely Rare |
+| RT Fear and Loathing 1.5.2 | 92 | fan | – | Basic | 120m | S/2/- | 1d10+7E | 4 | [Accurate](../qualities/accurate-quality.md), Mind Burn | Extremely Rare |
 
 ## Description
 

@@ -3,7 +3,7 @@ title: "Tau Pathfinder"
 slug: tau-pathfinder
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [creature, tau-empire, line-dw]
 sources:
@@ -39,8 +39,8 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| [Pulse Carbine](../weapons/pulse-carbine.md) | 60m | S/–/3 | 2d10+2 E | 4 | 24 | Full | Gyro-Stabilised |
-| [Rail Rifle](../weapons/rail-rifle.md) | 150m | S/–/– | 2d10+10 I | 9 | 16 | Full | Devastating [1], Overheats |
+| [Pulse Carbine](../weapons/pulse-carbine.md) | 60m | S/–/3 | 2d10+2 E | 4 | 24 | Full | [Gyro-Stabilised](../qualities/gyro-stabilised-quality.md) |
+| [Rail Rifle](../weapons/rail-rifle.md) | 150m | S/–/– | 2d10+10 I | 9 | 16 | Full | [Devastating](../qualities/devastating-quality.md) [1], [Overheats](../qualities/overheats-quality.md) |
 
 _Source: DW Mark of the Xenos, p. 31_
 

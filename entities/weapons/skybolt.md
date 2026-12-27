@@ -3,7 +3,7 @@ title: "Skybolt"
 slug: skybolt
 type: weapon
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dw]
 tags: [weapon, line-dw]
 sources:
@@ -17,7 +17,7 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DW Rites of Battle | 159 | official | Melee | — | — | 1d10+4 E | 8 | — | N/A | Power Field, Felling (2) | 15 kg | 50 | Hero |
+| DW Rites of Battle | 159 | official | Melee | — | — | 1d10+4 E | 8 | — | N/A | [Power Field](../qualities/power-field-quality.md), [Felling](../qualities/felling-quality.md) (2) | 15 kg | 50 | Hero |
 
 ## Description
 

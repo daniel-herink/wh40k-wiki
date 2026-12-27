@@ -52,8 +52,8 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 | Weapon | Range | Damage | Pen | Special |
 |---|---|---|---|---|
-| Axe of Khorne | — | 3d10+21 R | 10 | Felling (2), Devastating (3), Razor Sharp, Unbalanced |
-| Whip of Khorne | 10m | 1d10+21 R | 8 | Snare, Tearing |
+| Axe of Khorne | — | 3d10+21 R | 10 | [Felling](../qualities/felling-quality.md) (2), [Devastating](../qualities/devastating-quality.md) (3), [Razor Sharp](../qualities/razor-sharp-quality.md), [Unbalanced](../qualities/unbalanced-quality.md) |
+| Whip of Khorne | 10m | 1d10+21 R | 8 | [Snare](../qualities/snare-quality.md), [Tearing](../qualities/tearing-quality.md) |
 
 #### Special rules
 
@@ -117,8 +117,8 @@ _Source: DW Mark of the Xenos, p. 101–102_
 
 | Weapon | Class | Range | Damage | Pen | Special |
 |---|---|---|---|---|---|
-| Axe of Khorne | Melee | — | 3d10+25 R | 10 | Felling [2], Devastating [3], Razor Sharp, Unbalanced |
-| Whip of Khorne | Melee | 10m | 1d10+25 R | 8 | Snare [3], Tearing |
+| Axe of Khorne | Melee | — | 3d10+25 R | 10 | [Felling](../qualities/felling-quality.md) [2], [Devastating](../qualities/devastating-quality.md) [3], [Razor Sharp](../qualities/razor-sharp-quality.md), [Unbalanced](../qualities/unbalanced-quality.md) |
+| Whip of Khorne | Melee | 10m | 1d10+25 R | 8 | [Snare](../qualities/snare-quality.md) [3], [Tearing](../qualities/tearing-quality.md) |
 
 #### Special rules
 
@@ -169,9 +169,9 @@ _Source: BC Tome of Blood, p. 87–88_
 
 | Weapon | Class | Range | Damage | Pen | Special |
 |---|---|---|---|---|---|
-| [Great Axe of Khorne](../weapons/great-axe-of-khorne.md) | Melee | — | 3d10+36 (R) | 12 | Power Field, Proven (4), Unbalanced |
-| Axe of Khorne | Melee | — | 2d10+26 (R) | 4 | Felling (2), Power Field, Razor Sharp, Vengeful (8) |
-| Bloodflail | Melee | 8m | 1d10+29 (I) | 4 | Blast (3), Concussive (4), Flexible, Inaccurate |
+| [Great Axe of Khorne](../weapons/great-axe-of-khorne.md) | Melee | — | 3d10+36 (R) | 12 | [Power Field](../qualities/power-field-quality.md), [Proven](../qualities/proven-quality.md) (4), [Unbalanced](../qualities/unbalanced-quality.md) |
+| Axe of Khorne | Melee | — | 2d10+26 (R) | 4 | [Felling](../qualities/felling-quality.md) (2), [Power Field](../qualities/power-field-quality.md), [Razor Sharp](../qualities/razor-sharp-quality.md), [Vengeful](../qualities/vengeful-quality.md) (8) |
+| Bloodflail | Melee | 8m | 1d10+29 (I) | 4 | [Blast](../qualities/blast-quality.md) (3), [Concussive](../qualities/concussive-quality.md) (4), [Flexible](../qualities/flexible-quality.md), [Inaccurate](../qualities/inaccurate-quality.md) |
 | Lash of Khorne | Melee | 16m | 1d10+25 (R) | 4 | — |
 
 #### Special rules

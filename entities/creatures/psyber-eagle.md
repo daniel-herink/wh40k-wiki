@@ -32,7 +32,7 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Unarmed | 1d10–3 | — | Primitive |
+| Unarmed | 1d10–3 | — | [Primitive](../qualities/primitive-quality.md) |
 
 _Source: DH1 The Inquisitor's Handbook, p. 144_
 

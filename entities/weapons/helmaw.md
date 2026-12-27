@@ -3,7 +3,7 @@ title: "Helmaw"
 slug: helmaw
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [bc]
 tags: [weapon, line-bc]
 sources:
@@ -17,7 +17,7 @@ class: ["Heavy"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Special |
 |---|---|---|---|---|---|---|---|---|
-| BC Tome of Decay | 56 | official | Heavy | 60m | S/–/3 | 2d10 X | 6 | Blast (3), Crippling (3), Flame, Recharge |
+| BC Tome of Decay | 56 | official | Heavy | 60m | S/–/3 | 2d10 X | 6 | [Blast](../qualities/blast-quality.md) (3), [Crippling](../qualities/crippling-quality.md) (3), [Flame](../qualities/flame-quality.md), [Recharge](../qualities/recharge-quality.md) |
 
 ## Description
 

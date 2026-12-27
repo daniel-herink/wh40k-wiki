@@ -3,7 +3,7 @@ title: "Death Priest of Mire (BC)"
 slug: death-priest-of-mire-bc
 type: bc-archetype
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [bc]
 tags: [archetype, line-bc]
 sources:
@@ -29,7 +29,7 @@ Black Crusade [archetype](archetypes.md).
 
 **Starting Traits:** [Toxic](../traits/toxic.md) (Corruption Bonus)
 
-**Starting Gear:** Good Craftsmanship Autogun or Shotgun or Scavenged Bolter, Good Craftsmanship Stub Revolver or Poor Craftsmanship Bolt Pistol, Good Craftsmanship Sword or Common Craftsmanship Chainsword, 2 Magazines for Selected Weapons, Flak Jacket, Melee Attachment for one Selected Weapon
+**Starting Gear:** [Good Craftsmanship](../qualities/craftsmanship.md) Autogun or Shotgun or Scavenged Bolter, Good Craftsmanship Stub Revolver or Poor Craftsmanship Bolt Pistol, Good Craftsmanship Sword or Common Craftsmanship Chainsword, 2 Magazines for Selected Weapons, Flak Jacket, Melee Attachment for one Selected Weapon
 
 **Wounds:** 12+1d5
 
@@ -39,7 +39,7 @@ Black Crusade [archetype](archetypes.md).
 
 ### Contaminated Blades
 
-Death Priests often smear their weapons with the rancid remnants of their recent kills and other putrid sources of decay in order to better spread the vile maladies of their diseased patron. As a Full Action, a Death Priest of Mire may make a Routine (+10) Survival Test to coat his own melee weapons and solid projectiles ammunition in filth from a suitable source. These weapons gain the Toxic (2), Corrosive, or Irradiated (2) Quality for a number of Rounds equal to the Death Priest’s Degrees of Success on the Survival Test.
+Death Priests often smear their weapons with the rancid remnants of their recent kills and other putrid sources of decay in order to better spread the vile maladies of their diseased patron. As a Full Action, a Death Priest of Mire may make a Routine (+10) Survival Test to coat his own melee weapons and solid projectiles ammunition in filth from a suitable source. These weapons gain the [Toxic](../qualities/toxic-quality.md) (2), [Corrosive](../qualities/corrosive-quality.md), or [Irradiated](../qualities/irradiated-quality.md) (2) Quality for a number of Rounds equal to the Death Priest’s Degrees of Success on the Survival Test.
 
 ### Grotesque Appetite
 

@@ -3,7 +3,7 @@ title: "Lightning Lock"
 slug: lightning-lock
 type: weapon
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt]
 tags: [weapon, line-rt, fan-made]
 authority: fan
@@ -20,7 +20,7 @@ class: ["Moirax"]
 
 | Source | Page | Authority | Mode | Class | Range | RoF | Dam | Pen | Special | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|
-| RT The Fringe is Yours | 96 | fan | – | Moirax | 250m | S/-/- | 2d10+10E | 4 | Tearing, Razor Sharp, Blast (5), Devastating (2), Tesla | Extremely Rare |
+| RT The Fringe is Yours | 96 | fan | – | Moirax | 250m | S/-/- | 2d10+10E | 4 | [Tearing](../qualities/tearing-quality.md), [Razor Sharp](../qualities/razor-sharp-quality.md), [Blast](../qualities/blast-quality.md) (5), [Devastating](../qualities/devastating-quality.md) (2), [Tesla](../qualities/tesla-quality.md) | Extremely Rare |
 
 ## Description
 

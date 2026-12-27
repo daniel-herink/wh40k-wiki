@@ -36,8 +36,8 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| Necrotic grasp | — | — | — | 1d10+5 R | — | — | — | Tearing, Toxic |
-| [ripper ray](../weapons/ripper-ray.md) | Pistol | 20m | S/–/– | 1d10+6 X | — | 15 | Full | AP 4, Reliable |
+| Necrotic grasp | — | — | — | 1d10+5 R | — | — | — | [Tearing](../qualities/tearing-quality.md), [Toxic](../qualities/toxic-quality.md) |
+| [ripper ray](../weapons/ripper-ray.md) | Pistol | 20m | S/–/– | 1d10+6 X | — | 15 | Full | AP 4, [Reliable](../qualities/reliable-quality.md) |
 
 ### Special rules
 

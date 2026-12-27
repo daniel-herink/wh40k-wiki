@@ -34,8 +34,8 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| [Lasgun](../weapons/lasgun.md) | 100m | S/3/– | 1d10+3 E | 0 | 60 | Full | Reliable |
-| [Laspistol](../weapons/laspistol.md) | 30m | S/–/– | 1d10+2 E | 0 | 30 | Full | Reliable |
-| [Chainsword](../weapons/chainsword.md) | — | — | 1d10+2 R | 2 | — | — | Balanced, Tearing |
+| [Lasgun](../weapons/lasgun.md) | 100m | S/3/– | 1d10+3 E | 0 | 60 | Full | [Reliable](../qualities/reliable-quality.md) |
+| [Laspistol](../weapons/laspistol.md) | 30m | S/–/– | 1d10+2 E | 0 | 30 | Full | [Reliable](../qualities/reliable-quality.md) |
+| [Chainsword](../weapons/chainsword.md) | — | — | 1d10+2 R | 2 | — | — | [Balanced](../qualities/balanced-quality.md), [Tearing](../qualities/tearing-quality.md) |
 
 _Source: DH1 Book of Judgement, p. 138_

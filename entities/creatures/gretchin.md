@@ -56,8 +56,8 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| [Slugga](../weapons/slugga.md) | 20m | S/3/– | 1d10+4 I | 0 | 18 | Full | Inaccurate, Unreliable |
-| sneaky boot knife | — | — | 1d5+1 R | — | — | — | Primitive |
+| [Slugga](../weapons/slugga.md) | 20m | S/3/– | 1d10+4 I | 0 | 18 | Full | [Inaccurate](../qualities/inaccurate-quality.md), [Unreliable](../qualities/unreliable-quality.md) |
+| sneaky boot knife | — | — | 1d5+1 R | — | — | — | [Primitive](../qualities/primitive-quality.md) |
 
 _Includes Strength Bonus._
 
@@ -107,8 +107,8 @@ _Source: DH1 Creatures Anathema, p. 101_
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| [Grot Blasta](../weapons/grot-blasta.md) | 30m | S/–/– | 1d10+3 I | 0 | 5 | 2 Full | Inaccurate, Unreliable |
-| [Slugga](../weapons/slugga.md) | 20m | S/3/– | 1d10+4 I | 0 | 18 | Full | Inaccurate, Unreliable |
+| [Grot Blasta](../weapons/grot-blasta.md) | 30m | S/–/– | 1d10+3 I | 0 | 5 | 2 Full | [Inaccurate](../qualities/inaccurate-quality.md), [Unreliable](../qualities/unreliable-quality.md) |
+| [Slugga](../weapons/slugga.md) | 20m | S/3/– | 1d10+4 I | 0 | 18 | Full | [Inaccurate](../qualities/inaccurate-quality.md), [Unreliable](../qualities/unreliable-quality.md) |
 | sneaky boot knife | — | — | 1d5+1 R | 0 | — | — | — |
 
 _Source: RT The Koronus Bestiary, p. 82_
@@ -143,7 +143,7 @@ _Source: RT The Koronus Bestiary, p. 82_
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| [Grot Blasta](../weapons/grot-blasta.md) | 20m | S/–/– | 1d10+3 I | 0 | 18 | Full | Inaccurate, Unreliable |
+| [Grot Blasta](../weapons/grot-blasta.md) | 20m | S/–/– | 1d10+3 I | 0 | 18 | Full | [Inaccurate](../qualities/inaccurate-quality.md), [Unreliable](../qualities/unreliable-quality.md) |
 | Sneaky Boot Knife | — | — | 1d5+1 R | 0 | — | — | — |
 
 _Source: RT Warpstorm 1: The Frozen Reaches, p. 61_
@@ -252,9 +252,9 @@ _Source: RT Into the Storm, p. 65_
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Grot blasta](../weapons/grot-blasta.md) | — | 30m | S/–/– | 1d10+2 I | 0 | 5 | 2 Full | Inaccurate, Unreliable |
-| [slugga](../weapons/slugga.md) | Pistol | 20m | S/3/– | 1d10+4 I | 0 | 18 | Full | Inaccurate, Unreliable |
-| sneaky boot knife | Melee | — | — | 1d5+1 R | — | — | — | Primitive |
+| [Grot blasta](../weapons/grot-blasta.md) | — | 30m | S/–/– | 1d10+2 I | 0 | 5 | 2 Full | [Inaccurate](../qualities/inaccurate-quality.md), [Unreliable](../qualities/unreliable-quality.md) |
+| [slugga](../weapons/slugga.md) | Pistol | 20m | S/3/– | 1d10+4 I | 0 | 18 | Full | [Inaccurate](../qualities/inaccurate-quality.md), [Unreliable](../qualities/unreliable-quality.md) |
+| sneaky boot knife | Melee | — | — | 1d5+1 R | — | — | — | [Primitive](../qualities/primitive-quality.md) |
 
 _Source: OW Core Rulebook, p. 367_
 

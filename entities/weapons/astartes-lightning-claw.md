@@ -19,8 +19,8 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability | Req | Renown |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| DW Core Rulebook | 155 | official | Melee | — | 1d10+6 E | 8 | Power Field, Special, Tearing | 30 kg | — | 30/45 | Distinguished |
-| BC Core Rulebook (as “Lightning Claw”) | 165 | official | Melee | — | 1d10+6 E | 8 | Power Field, Proven (4), Special | 30 kg | Extremely Rare | — | — |
+| DW Core Rulebook | 155 | official | Melee | — | 1d10+6 E | 8 | [Power Field](../qualities/power-field-quality.md), Special, [Tearing](../qualities/tearing-quality.md) | 30 kg | — | 30/45 | Distinguished |
+| BC Core Rulebook (as “Lightning Claw”) | 165 | official | Melee | — | 1d10+6 E | 8 | [Power Field](../qualities/power-field-quality.md), [Proven](../qualities/proven-quality.md) (4), Special | 30 kg | Extremely Rare | — | — |
 
 ## Description
 

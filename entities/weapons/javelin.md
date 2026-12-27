@@ -3,7 +3,7 @@ title: "Javelin"
 slug: javelin
 type: weapon
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dh1, rt, ow]
 tags: [weapon, line-dh1, line-rt, line-ow]
 sources:
@@ -19,9 +19,9 @@ class: ["Thrown"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 The Inquisitor's Handbook | 96 | official | Thrown | 18m | S/–/– | 1d10† R | 1 | 1 | — | Primitive | 1 kg | 8 | Plentiful |
-| RT Into the Storm | 114 | official | Thrown | 10m | S/–/– | 1d10 R | 0 | 1 | — | Primitive | .5 kg | — | Common |
-| OW Hammer of the Emperor | 114 | official | Thrown | SBx3m | S/–/– | 1d10 R | 0 | 1 | — | Primitive (8) | 0.5 kg | — | Common |
+| DH1 The Inquisitor's Handbook | 96 | official | Thrown | 18m | S/–/– | 1d10† R | 1 | 1 | — | [Primitive](../qualities/primitive-quality.md) | 1 kg | 8 | Plentiful |
+| RT Into the Storm | 114 | official | Thrown | 10m | S/–/– | 1d10 R | 0 | 1 | — | [Primitive](../qualities/primitive-quality.md) | .5 kg | — | Common |
+| OW Hammer of the Emperor | 114 | official | Thrown | SBx3m | S/–/– | 1d10 R | 0 | 1 | — | [Primitive](../qualities/primitive-quality.md) (8) | 0.5 kg | — | Common |
 
 ## Description
 
@@ -39,7 +39,7 @@ _Source: RT Into the Storm, p. 116_
 
 ### Only War
 
-Essentially a spear designed to be thrown instead of wielded as a melee weapon, javelins are used by humans on many worlds across the galaxy. Simple in design yet undeniably effective, anyone with appropriate experience can easily craft one of these hunting weapons in the field. Though they can be used as short spears in melee, javelins are not typically designed for use in close quarters, being shorter and lighter than melee spears and thus less suited to this function. If used as a melee weapon, a javelin counts as a spear with the Primitive (7) Quality.
+Essentially a spear designed to be thrown instead of wielded as a melee weapon, javelins are used by humans on many worlds across the galaxy. Simple in design yet undeniably effective, anyone with appropriate experience can easily craft one of these hunting weapons in the field. Though they can be used as short spears in melee, javelins are not typically designed for use in close quarters, being shorter and lighter than melee spears and thus less suited to this function. If used as a melee weapon, a javelin counts as a spear with the [Primitive](../qualities/primitive-quality.md) (7) Quality.
 
 _Source: OW Hammer of the Emperor, p. 114_
 

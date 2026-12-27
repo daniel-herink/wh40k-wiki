@@ -3,7 +3,7 @@ title: "Charnel Daemon"
 slug: charnel-daemon
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dh1]
 tags: [creature, daemons-of-khorne, line-dh1]
 sources:
@@ -34,7 +34,7 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Teeth and claws | 1d10+10 R | 3 | Tearing |
+| Teeth and claws | 1d10+10 R | 3 | [Tearing](../qualities/tearing-quality.md) |
 
 ### Special rules
 

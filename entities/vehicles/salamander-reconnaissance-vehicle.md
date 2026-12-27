@@ -38,9 +38,9 @@ sources:
 
 | Weapon | Mounting | Facing | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|---|
-| [Autocannon](../weapons/autocannon.md) | Fixed | Front | 300m | S/3/– | 3d10+8 I | 6 | 200 | 2 Full | Ogryn-Proof, Reliable |
-| [Heavy bolter](../weapons/heavy-bolter.md) † | Hull | Front | 150m | –/–/6 | 1d10+8 X | 5 | 60 | Full | Tearing |
-| [Heavy flamer](../weapons/heavy-flamer.md) † | Hull | Front | 30m | S/–/– | 1d10+5 E | 4 | 20 | 2 Full | Flame, Spray |
+| [Autocannon](../weapons/autocannon.md) | Fixed | Front | 300m | S/3/– | 3d10+8 I | 6 | 200 | 2 Full | [Ogryn-Proof](../qualities/ogryn-proof-quality.md), [Reliable](../qualities/reliable-quality.md) |
+| [Heavy bolter](../weapons/heavy-bolter.md) † | Hull | Front | 150m | –/–/6 | 1d10+8 X | 5 | 60 | Full | [Tearing](../qualities/tearing-quality.md) |
+| [Heavy flamer](../weapons/heavy-flamer.md) † | Hull | Front | 30m | S/–/– | 1d10+5 E | 4 | 20 | 2 Full | [Flame](../qualities/flame-quality.md), [Spray](../qualities/spray-quality.md) |
 
 † Hull mounted weapon (choose one of the following).
 

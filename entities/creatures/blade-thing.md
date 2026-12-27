@@ -37,7 +37,7 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Far too many blades | 1d10+5 R | 6 | Tearing |
+| Far too many blades | 1d10+5 R | 6 | [Tearing](../qualities/tearing-quality.md) |
 
 ### Special rules
 

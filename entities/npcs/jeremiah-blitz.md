@@ -96,11 +96,11 @@ _Source: RT Lure of the Expanse, p. 125, 27_
 
 **Gear:** 2 pistol clips,1 gold Throne-gelt, lho-sticks, micro-bead
 
-**Weapons:** 2 Best-craftsmanship Bolt Pistols
+**Weapons:** 2 [Best-craftsmanship](../qualities/craftsmanship.md) Bolt Pistols
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| Best-craftsmanship Bolt Pistols | 3m | S/2/– | 1d10+7 X | 4 | 8 | Full | Never Jams, Tearing |
+| Best-craftsmanship Bolt Pistols | 3m | S/2/– | 1d10+7 X | 4 | 8 | Full | Never Jams, [Tearing](../qualities/tearing-quality.md) |
 
 #### Special rules
 

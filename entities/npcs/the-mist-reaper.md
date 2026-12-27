@@ -3,7 +3,7 @@ title: "The Mist Reaper"
 slug: the-mist-reaper
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [npc, tyranids, line-dw]
 sources:
@@ -36,8 +36,8 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| [Scything Talons](../weapons/scything-talons.md) | 1d10+18 R | 3 | Toxic |
-| [Rending Claws](../weapons/rending-claws.md) | 1d10+16 | 5 | Razor Sharp, Toxic |
+| [Scything Talons](../weapons/scything-talons.md) | 1d10+18 R | 3 | [Toxic](../qualities/toxic-quality.md) |
+| [Rending Claws](../weapons/rending-claws.md) | 1d10+16 | 5 | [Razor Sharp](../qualities/razor-sharp-quality.md), [Toxic](../qualities/toxic-quality.md) |
 
 ### Special rules
 

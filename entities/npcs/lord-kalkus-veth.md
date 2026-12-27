@@ -3,7 +3,7 @@ title: "Lord Kalkus Veth"
 slug: lord-kalkus-veth
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [ow]
 tags: [npc, dark-eldar, line-ow]
 sources:
@@ -40,8 +40,8 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Splinter rifle](../weapons/splinter-rifle.md) | Basic | 100m | S/3/5 | 1d10+2 R | 3 | 200 | 2 Full | Toxic [1] |
-| poisoned blade | — | — | — | 1d5+3 R | 2 | — | — | Toxic [1] |
+| [Splinter rifle](../weapons/splinter-rifle.md) | Basic | 100m | S/3/5 | 1d10+2 R | 3 | 200 | 2 Full | [Toxic](../qualities/toxic-quality.md) [1] |
+| poisoned blade | — | — | — | 1d5+3 R | 2 | — | — | [Toxic](../qualities/toxic-quality.md) [1] |
 
 _Source: OW Game Master's Kit, p. 25_
 

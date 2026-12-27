@@ -53,7 +53,7 @@ sources:
 |---|---|---|---|---|---|---|---|---|---|---|
 | [Multi-laser](../weapons/multi-laser.md) † | Driver-operated | Front | Heavy | 250m | –/–/10 | 3d10+3 E | 4 | 100 | 3 Full | — |
 | [Autocannon](../weapons/autocannon.md) † | Driver-operated | Front | Heavy | 300m | S/2/5 | 4d10+5 I | 4 | 60 | 2 Full | — |
-| Powerlifter † | Driver-operated | Front | Melee | — | — | 2d10+10 | 2 | — | — | Unwieldy |
+| Powerlifter † | Driver-operated | Front | Melee | — | — | 2d10+10 | 2 | — | — | [Unwieldy](../qualities/unwieldy-quality.md) |
 
 † Select one—all driver-operated.
 
@@ -93,10 +93,10 @@ _Source: RT Into the Storm, p. 186–187_
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| [Multi-laser](../weapons/multi-laser.md) † | 150m | –/–/5 | 2d10+10 E | 2 | 100 | 2 Full | Reliable |
-| [Heavy Flamer](../weapons/heavy-flamer.md) † | 30m | S/–/– | 1d10+5 E | 4 | 20 | 2 Full | Flame, Spray |
-| [Autocannon](../weapons/autocannon.md) † | 300m | S/3/– | 3d10+8 I | 6 | 40 | 2 Full | Reliable |
-| [Lascannon](../weapons/lascannon.md) † | 300m | S/–/– | 5d10+10 E | 10 | 30 | 2 Full | Proven [3] |
+| [Multi-laser](../weapons/multi-laser.md) † | 150m | –/–/5 | 2d10+10 E | 2 | 100 | 2 Full | [Reliable](../qualities/reliable-quality.md) |
+| [Heavy Flamer](../weapons/heavy-flamer.md) † | 30m | S/–/– | 1d10+5 E | 4 | 20 | 2 Full | [Flame](../qualities/flame-quality.md), [Spray](../qualities/spray-quality.md) |
+| [Autocannon](../weapons/autocannon.md) † | 300m | S/3/– | 3d10+8 I | 6 | 40 | 2 Full | [Reliable](../qualities/reliable-quality.md) |
+| [Lascannon](../weapons/lascannon.md) † | 300m | S/–/– | 5d10+10 E | 10 | 30 | 2 Full | [Proven](../qualities/proven-quality.md) [3] |
 
 † One weapon chosen from the following.
 
@@ -138,11 +138,11 @@ _Source: OW Core Rulebook, p. 220_
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| Powerlifter † | Melee | — | — | 2d10+8 (I) | 4 | — | — | Concussive (2), Primitive (8), Unwieldy |
-| [Autocannon](../weapons/autocannon.md) † | Heavy | 300m | S/3/– | 3d10+8 (I) | 6 | 30 | 2 Full | Reliable |
-| [Heavy Flamer](../weapons/heavy-flamer.md) † | Heavy | 30m | S/–/– | 1d10+5 (E) | 4 | 10 | 2 Full | Flame, Spray |
-| [Lascannon](../weapons/lascannon.md) † | Heavy | 300m | S/–/– | 5d10+10 (E) | 10 | 30 | 2 Full | Proven (3) |
-| [Multilaser](../weapons/multi-laser.md) † | Heavy | 150m | –/–/5 | 2d10+10 (E) | 2 | 100 | 2 Full | Reliable |
+| Powerlifter † | Melee | — | — | 2d10+8 (I) | 4 | — | — | [Concussive](../qualities/concussive-quality.md) (2), [Primitive](../qualities/primitive-quality.md) (8), [Unwieldy](../qualities/unwieldy-quality.md) |
+| [Autocannon](../weapons/autocannon.md) † | Heavy | 300m | S/3/– | 3d10+8 (I) | 6 | 30 | 2 Full | [Reliable](../qualities/reliable-quality.md) |
+| [Heavy Flamer](../weapons/heavy-flamer.md) † | Heavy | 30m | S/–/– | 1d10+5 (E) | 4 | 10 | 2 Full | [Flame](../qualities/flame-quality.md), [Spray](../qualities/spray-quality.md) |
+| [Lascannon](../weapons/lascannon.md) † | Heavy | 300m | S/–/– | 5d10+10 (E) | 10 | 30 | 2 Full | [Proven](../qualities/proven-quality.md) (3) |
+| [Multilaser](../weapons/multi-laser.md) † | Heavy | 150m | –/–/5 | 2d10+10 (E) | 2 | 100 | 2 Full | [Reliable](../qualities/reliable-quality.md) |
 
 † A Sentinel can be equipped with one of the following hullmounted weapons.
 

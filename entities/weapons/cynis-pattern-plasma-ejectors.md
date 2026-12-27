@@ -3,7 +3,7 @@ title: "Cynis-Pattern Plasma Ejectors"
 slug: cynis-pattern-plasma-ejectors
 type: weapon
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt]
 tags: [weapon, line-rt, fan-made]
 authority: fan
@@ -20,7 +20,7 @@ class: ["Heavy"]
 
 | Source | Page | Authority | Mode | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT The Fringe is Yours | 124 | fan | – | Heavy | 60m | -/2/- | 2d10+12E | 10 | 16 | 6 Full | Overheats, Maximal, Blast (3), Plasma Wave | Near Unique |
+| RT The Fringe is Yours | 124 | fan | – | Heavy | 60m | -/2/- | 2d10+12E | 10 | 16 | 6 Full | [Overheats](../qualities/overheats-quality.md), [Maximal](../qualities/maximal-quality.md), [Blast](../qualities/blast-quality.md) (3), [Plasma Wave](../qualities/plasma-wave-quality.md) | Near Unique |
 
 ## Description
 

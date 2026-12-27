@@ -35,7 +35,7 @@ sources:
 | Weapon | Mounting | Facing | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|---|
 | Networked markerlight | Co-pilot-operated | Front | 200m | S/–/– | — | — | — | — | — |
-| [Twin-linked pulse rifle](../weapons/pulse-rifle.md) | Pilot-operated | Front | 150m | S/2/4 | 2d10+2 E | 4 | 100 | Full | Gyro-stabilised |
+| [Twin-linked pulse rifle](../weapons/pulse-rifle.md) | Pilot-operated | Front | 150m | S/2/4 | 2d10+2 E | 4 | 100 | Full | [Gyro-stabilised](../qualities/gyro-stabilised-quality.md) |
 
 ### Special rules
 

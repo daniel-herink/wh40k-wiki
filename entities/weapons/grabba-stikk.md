@@ -17,7 +17,7 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|
-| RT Into the Storm | 145 | official | Melee | 2m ※ | 1d5 | 0 | Snare | 5 kg | Rare/Average |
+| RT Into the Storm | 145 | official | Melee | 2m ※ | 1d5 | 0 | [Snare](../qualities/snare-quality.md) | 5 kg | Rare/Average |
 
 _※ RT Into the Storm p. 145: Range printed as “2”, corrected to “2m” (printing error)._
 

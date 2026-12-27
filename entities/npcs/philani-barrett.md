@@ -3,7 +3,7 @@ title: "Philani Barrett"
 slug: philani-barrett
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [npc, people-of-the-imperium, line-bc]
 sources:
@@ -39,11 +39,11 @@ sources:
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
 | Common Craftsmanship [Hand Cannon](../weapons/hand-cannon.md) | 35m | S/–/– | 1d10+4 I | 2 | 5 | 2 Full | — |
-| Voidman’s Marlinspike | — | — | 1d10+4 R | 4 | — | — | Primitive (8), Unbalanced |
+| Voidman’s Marlinspike | — | — | 1d10+4 R | 4 | — | — | [Primitive](../qualities/primitive-quality.md) (8), [Unbalanced](../qualities/unbalanced-quality.md) |
 
 ### Special rules
 
-**Bionics:** Bionic Arm (Left), Good Craftsmanship Cybernetic Eye (Heightened Senses [Sight]).
+**Bionics:** Bionic Arm (Left), [Good Craftsmanship](../qualities/craftsmanship.md) Cybernetic Eye (Heightened Senses [Sight]).
 
 _Source: BC Hand of Corruption, p. 126_
 

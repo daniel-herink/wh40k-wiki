@@ -3,7 +3,7 @@ title: "Focus Rifle"
 slug: focus-rifle
 type: weapon
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt]
 tags: [weapon, line-rt, fan-made]
 authority: fan
@@ -20,7 +20,7 @@ class: ["Basic"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| RT Fear and Loathing 1.5.2 | 74 | fan | Basic | 60m | S/-/- | 2d10+8X | 16 | 16 | 3Full | Felling(1), Proven(3), Focus | Extremely Rare |
+| RT Fear and Loathing 1.5.2 | 74 | fan | Basic | 60m | S/-/- | 2d10+8X | 16 | 16 | 3Full | [Felling](../qualities/felling-quality.md)(1), [Proven](../qualities/proven-quality.md)(3), Focus | Extremely Rare |
 
 ## Description
 

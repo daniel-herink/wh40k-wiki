@@ -3,7 +3,7 @@ title: "Renegade Reaver"
 slug: renegade-reaver
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [creature, chaos-space-marines, line-dw]
 sources:
@@ -38,7 +38,7 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Combat Shotgun](../weapons/combat-shotgun.md) | Basic | 30m | S/2/– | 1d10+4 I | — | 28 | 2 Full | Scatter |
+| [Combat Shotgun](../weapons/combat-shotgun.md) | Basic | 30m | S/2/– | 1d10+4 I | — | 28 | 2 Full | [Scatter](../qualities/scatter-quality.md) |
 | Mono-Axe | Melee | — | — | 1d10+4 R | 2 | — | — | — |
 
 ### Special rules

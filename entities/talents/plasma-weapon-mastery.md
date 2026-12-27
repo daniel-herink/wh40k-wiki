@@ -3,7 +3,7 @@ title: "Plasma Weapon Mastery"
 slug: plasma-weapon-mastery
 type: talent
 created: 2026-12-22
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [ow]
 tags: [talent, line-ow]
 sources:
@@ -22,6 +22,6 @@ sources:
 
 This character has not only learned to minimise the risk to himself with a plasma gun, but has become exceptionally adept at directing its lethal fury while firing it on its optimal setting.
 
-When this character fires a plasma weapon (such as a plasma pistol, plasma gun, or plasma cannon) with the Maximal Quality on the Maximal setting, the weapon adds an additional +2 bonus to Damage, its Penetration, and its Blast Quality (to a total of an additional 1d10+2 Damage, +4 Penetration, and +4 to its Blast Quality).
+When this character fires a plasma weapon (such as a plasma pistol, plasma gun, or plasma cannon) with the [Maximal](../qualities/maximal-quality.md) Quality on the Maximal setting, the weapon adds an additional +2 bonus to Damage, its Penetration, and its [Blast](../qualities/blast-quality.md) Quality (to a total of an additional 1d10+2 Damage, +4 Penetration, and +4 to its [Blast](../qualities/blast-quality.md) Quality).
 
 _Source: OW Hammer of the Emperor, p. 103_

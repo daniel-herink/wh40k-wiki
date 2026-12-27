@@ -3,7 +3,7 @@ title: "Missionary-Abbot Orland Skae"
 slug: missionary-abbot-orland-skae
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dh1]
 tags: [npc, people-of-the-imperium, line-dh1]
 sources:
@@ -34,6 +34,6 @@ sources:
 
 | Weapon | Range | Damage | Pen | Special |
 |---|---|---|---|---|
-| [Knife](../weapons/knife.md) | 3m | 1d5+2 R | 0 | Primitive |
+| [Knife](../weapons/knife.md) | 3m | 1d5+2 R | 0 | [Primitive](../qualities/primitive-quality.md) |
 
 _Source: DH1 Core Rulebook, p. 390_

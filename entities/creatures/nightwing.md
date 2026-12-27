@@ -3,7 +3,7 @@ title: "Nightwing"
 slug: nightwing
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dh1]
 tags: [creature, beasts-and-monsters, line-dh1]
 sources:
@@ -34,7 +34,7 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Bite | 1d10+3 R | — | Primitive |
+| Bite | 1d10+3 R | — | [Primitive](../qualities/primitive-quality.md) |
 
 ### Special rules
 

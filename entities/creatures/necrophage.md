@@ -43,7 +43,7 @@ sources:
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| Cleaver | Melee | 1d10+4 (R) | 1 | Unbalanced |
+| Cleaver | Melee | 1d10+4 (R) | 1 | [Unbalanced](../qualities/unbalanced-quality.md) |
 
 ### Special rules
 

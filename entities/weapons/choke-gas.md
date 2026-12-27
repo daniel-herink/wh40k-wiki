@@ -3,7 +3,7 @@ title: "Choke Gas"
 slug: choke-gas
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -17,7 +17,7 @@ class: ["Thrown"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 The Inquisitor's Handbook | 122 | official | Thrown | SB×3m | S/–/– | Special | 0 | 1 | — | Blast (1d10+3) | 0.5 kg | 40 | Scarce |
+| DH1 The Inquisitor's Handbook | 122 | official | Thrown | SB×3m | S/–/– | Special | 0 | 1 | — | [Blast](../qualities/blast-quality.md) (1d10+3) | 0.5 kg | 40 | Scarce |
 
 ## Description
 

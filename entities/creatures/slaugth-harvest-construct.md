@@ -35,7 +35,7 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Acid-dripping pincers | 1d10+4 E | 6 | Toxic |
+| Acid-dripping pincers | 1d10+4 E | 6 | [Toxic](../qualities/toxic-quality.md) |
 
 ### Special rules
 

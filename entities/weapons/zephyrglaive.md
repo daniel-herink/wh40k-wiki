@@ -3,7 +3,7 @@ title: "Zephyrglaive"
 slug: zephyrglaive
 type: weapon
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt]
 tags: [weapon, line-rt, fan-made]
 authority: fan
@@ -20,7 +20,7 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| RT The Fringe is Yours | 133 | fan | Melee | – | – | 1d10+4E | 8 | – | – | Power Field | Extremely Rare |
+| RT The Fringe is Yours | 133 | fan | Melee | – | – | 1d10+4E | 8 | – | – | [Power Field](../qualities/power-field-quality.md) | Extremely Rare |
 
 ## Description
 

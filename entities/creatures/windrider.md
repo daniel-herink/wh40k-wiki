@@ -40,8 +40,8 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Shuriken Pistol](../weapons/shuriken-pistol.md) | Pistol | 30m | S/3/– | 1d10+4 (R) | 3 | 60 | 1 Full | Razor Sharp, Reliable |
-| Eldar Sword | Melee | — | — | 1d10+4 (R) | 1 | — | — | Balanced |
+| [Shuriken Pistol](../weapons/shuriken-pistol.md) | Pistol | 30m | S/3/– | 1d10+4 (R) | 3 | 60 | 1 Full | [Razor Sharp](../qualities/razor-sharp-quality.md), [Reliable](../qualities/reliable-quality.md) |
+| Eldar Sword | Melee | — | — | 1d10+4 (R) | 1 | — | — | [Balanced](../qualities/balanced-quality.md) |
 
 ### Special rules
 

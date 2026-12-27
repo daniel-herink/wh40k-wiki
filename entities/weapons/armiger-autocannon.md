@@ -3,7 +3,7 @@ title: "Armiger Autocannon"
 slug: armiger-autocannon
 type: weapon
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt]
 tags: [weapon, line-rt, fan-made]
 authority: fan
@@ -20,8 +20,8 @@ class: ["Armiger", "\u2013"]
 
 | Source | Page | Authority | Mode | Class | Range | RoF | Dam | Pen | Special | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|
-| RT The Fringe is Yours | 96 | fan | AP Rounds | Armiger | 350m | S/3/5 | 3d10+8I | 6 | Reliable, Sunder | Extremely Rare |
-| RT The Fringe is Yours | 96 | fan | Incendiary Rounds | – | 350m | S/3/5 | 3d10+8I | 6 | Reliable, Ignores Cover | – |
+| RT The Fringe is Yours | 96 | fan | AP Rounds | Armiger | 350m | S/3/5 | 3d10+8I | 6 | [Reliable](../qualities/reliable-quality.md), Sunder | Extremely Rare |
+| RT The Fringe is Yours | 96 | fan | Incendiary Rounds | – | 350m | S/3/5 | 3d10+8I | 6 | [Reliable](../qualities/reliable-quality.md), Ignores Cover | – |
 
 ## Description
 

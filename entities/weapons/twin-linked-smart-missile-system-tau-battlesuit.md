@@ -18,7 +18,7 @@ class: ["Heavy"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special |
 |---|---|---|---|---|---|---|---|---|---|---|
-| RT Twilight Crusade (as “Twin-Linked Smart Missile System”) | 78 | official | Heavy | 150m | S/–/6 | 2d10+4 X | 4 | 48 | 2 Full | Twin-linked |
+| RT Twilight Crusade (as “Twin-Linked Smart Missile System”) | 78 | official | Heavy | 150m | S/–/6 | 2d10+4 X | 4 | 48 | 2 Full | [Twin-linked](../qualities/twin-linked-quality.md) |
 
 ## Mounted on
 

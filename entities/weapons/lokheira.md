@@ -3,7 +3,7 @@ title: "Lokheira"
 slug: lokheira
 type: weapon
 created: 2026-12-22
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dw]
 tags: [weapon, line-dw]
 sources:
@@ -17,7 +17,7 @@ class: ["Basic"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DW The Emperor's Chosen | 98 | official | Basic | 300m | S/–/– | 2d10+7 X | 8 | 10 | Full | Accurate, Tearing, Reliable | 17 kg | 60 | Hero |
+| DW The Emperor's Chosen | 98 | official | Basic | 300m | S/–/– | 2d10+7 X | 8 | 10 | Full | [Accurate](../qualities/accurate-quality.md), [Tearing](../qualities/tearing-quality.md), [Reliable](../qualities/reliable-quality.md) | 17 kg | 60 | Hero |
 
 ## Description
 

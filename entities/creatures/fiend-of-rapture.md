@@ -36,7 +36,7 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Pincers and stinging tail | 1d10+4 R | — | Tearing, one strike per Round is also Toxic inflicting 2d5 extra Damage |
+| Pincers and stinging tail | 1d10+4 R | — | [Tearing](../qualities/tearing-quality.md), one strike per Round is also Toxic inflicting 2d5 extra Damage |
 
 _Includes Strength Bonus._
 

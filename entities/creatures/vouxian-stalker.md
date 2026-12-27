@@ -38,7 +38,7 @@ sources:
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| [Rending Claws](../weapons/rending-claws.md) | Melee | 1d10+16 (R) | 5 | Razor Sharp |
+| [Rending Claws](../weapons/rending-claws.md) | Melee | 1d10+16 (R) | 5 | [Razor Sharp](../qualities/razor-sharp-quality.md) |
 
 ### Special rules
 

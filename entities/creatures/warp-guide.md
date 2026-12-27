@@ -39,7 +39,7 @@ sources:
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| Rite knife | Melee | 1d5+3 R | 0 | Primitive |
+| Rite knife | Melee | 1d5+3 R | 0 | [Primitive](../qualities/primitive-quality.md) |
 
 ### Special rules
 

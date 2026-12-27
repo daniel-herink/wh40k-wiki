@@ -3,7 +3,7 @@ title: "Phyrr Cat"
 slug: phyrr-cat
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dh1]
 tags: [creature, beasts-and-monsters, line-dh1]
 sources:
@@ -35,7 +35,7 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Fangs and claws | 1d10+7 R | — | Primitive, Tearing |
+| Fangs and claws | 1d10+7 R | — | [Primitive](../qualities/primitive-quality.md), [Tearing](../qualities/tearing-quality.md) |
 
 _Includes Strength Bonus._
 

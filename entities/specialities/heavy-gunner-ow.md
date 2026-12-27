@@ -3,7 +3,7 @@ title: "Heavy Gunner (OW)"
 slug: heavy-gunner-ow
 type: ow-speciality
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [ow]
 tags: [speciality, guardsman, line-ow]
 sources:
@@ -25,7 +25,7 @@ Only War [Guardsman speciality](specialities.md).
 
 **Starting Talents:** [Iron Jaw](../talents/iron-jaw.md), [Weapon Training](../talents/weapon-training.md) (Las or Solid Projectile, Low-Tech, Heavy, choose 1 excluding Exotic).
 
-**Specialist Equipment:** Common Craftsmanship missile launcher with 5 Frag Missiles or Common Craftsmanship heavy stubber or Common Craftsmanship Regimental Favoured Heavy Weapon.
+**Specialist Equipment:** [Common Craftsmanship](../qualities/craftsmanship.md) missile launcher with 5 Frag Missiles or Common Craftsmanship heavy stubber or Common Craftsmanship Regimental Favoured Heavy Weapon.
 
 **Wounds:** 10+1d5
 

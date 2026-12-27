@@ -3,7 +3,7 @@ title: "Adept Bhrawk"
 slug: adept-bhrawk
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [npc, people-of-the-imperium, line-dw]
 sources:
@@ -36,7 +36,7 @@ sources:
 
 | Weapon | Class | Range | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| [Las Pistol](../weapons/laspistol.md) | Pistol | 30m | — | 0 | 30 | Full | S/–/– E, Reliable |
+| [Las Pistol](../weapons/laspistol.md) | Pistol | 30m | — | 0 | 30 | Full | S/–/– E, [Reliable](../qualities/reliable-quality.md) |
 
 _Source: DW The Jericho Reach, p. 236_
 

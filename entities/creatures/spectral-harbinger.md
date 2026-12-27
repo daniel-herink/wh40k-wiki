@@ -3,7 +3,7 @@ title: "Spectral Harbinger"
 slug: spectral-harbinger
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [creature, heretics-and-cultists, line-dw]
 sources:
@@ -37,7 +37,7 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Bladed Claws | 1d10+9 R | 2 | Tearing, Phase Strike |
+| Bladed Claws | 1d10+9 R | 2 | [Tearing](../qualities/tearing-quality.md), Phase Strike |
 
 ### Special rules
 

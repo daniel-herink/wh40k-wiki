@@ -3,7 +3,7 @@ title: "Plague Tower"
 slug: plague-tower
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [creature, daemons-of-nurgle, line-bc]
 sources:
@@ -40,9 +40,9 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Special |
 |---|---|---|---|---|---|---|
-| Bile cannon | Heavy | 100m | — | 2d10+7 I | 7 | Front Arc, Devastating [8], Spray, Toxic [3] |
-| [Demolisher Cannons](../weapons/demolisher-cannon.md) | Heavy | 200m | S/–/– | 3d10+10 X | 8 | Front Arc, Blast [8], Devastating [4] |
-| Plague Mortar | Heavy | 750m | — | 2d10+6 I | 7 | Blast [10], Concussive [2], Devastating [5], Inaccurate, Recharge, Toxic [3] |
+| Bile cannon | Heavy | 100m | — | 2d10+7 I | 7 | Front Arc, [Devastating](../qualities/devastating-quality.md) [8], [Spray](../qualities/spray-quality.md), [Toxic](../qualities/toxic-quality.md) [3] |
+| [Demolisher Cannons](../weapons/demolisher-cannon.md) | Heavy | 200m | S/–/– | 3d10+10 X | 8 | Front Arc, [Blast](../qualities/blast-quality.md) [8], [Devastating](../qualities/devastating-quality.md) [4] |
+| Plague Mortar | Heavy | 750m | — | 2d10+6 I | 7 | [Blast](../qualities/blast-quality.md) [10], [Concussive](../qualities/concussive-quality.md) [2], [Devastating](../qualities/devastating-quality.md) [5], [Inaccurate](../qualities/inaccurate-quality.md), [Recharge](../qualities/recharge-quality.md), [Toxic](../qualities/toxic-quality.md) [3] |
 
 ### Special rules
 

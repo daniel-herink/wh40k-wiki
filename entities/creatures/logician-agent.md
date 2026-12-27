@@ -36,7 +36,7 @@ sources:
 |---|---|---|---|---|---|---|---|
 | [Autocarbine](../weapons/auto-carbine.md) | 60m | S/3/10 | 1d10+2 | 0 | 30 | Full | — |
 | [stub automatic](../weapons/stub-automatic.md) | 30m | S/3/– | 1d10+3 | 0 | 9 | Full | — |
-| chastisement baton | — | — | 1d10+3 | — | — | — | Primitive |
+| chastisement baton | — | — | 1d10+3 | — | — | — | [Primitive](../qualities/primitive-quality.md) |
 
 _Includes Strength Bonus._
 

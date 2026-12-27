@@ -36,7 +36,7 @@ sources:
 
 | Weapon | Mounting | Facing | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|---|
-| Twin-linked Las-breacher | Co-pilot-operated | Front | 220m (2 AUs) | S/–/– | 3d10+10 E | 15 | 10 | — | Inaccurate, Twin-linked |
+| Twin-linked Las-breacher | Co-pilot-operated | Front | 220m (2 AUs) | S/–/– | 3d10+10 E | 15 | 10 | — | [Inaccurate](../qualities/inaccurate-quality.md), [Twin-linked](../qualities/twin-linked-quality.md) |
 | AP Autocannon | Gunner-operated | All | 300m (3 AUs) | S/2/5 | 4d10+5 I | 8 | 200 | 2 Full | — |
 
 ### Special rules

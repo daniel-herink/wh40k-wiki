@@ -45,7 +45,7 @@ sources:
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
 | Best quality [autopistol](../weapons/autopistol.md) with man-stopper bullets | 30m | S/–/6 | 1d10+2 I | 3 | 18 | Full | — |
-| [power blades](../weapons/power-blade.md) | — | — | 1d10+7 E | 6 | — | — | Balanced, Power Field |
+| [power blades](../weapons/power-blade.md) | — | — | 1d10+7 E | 6 | — | — | [Balanced](../qualities/balanced-quality.md), [Power Field](../qualities/power-field-quality.md) |
 
 _Source: DH1 Purge the Unclean, p. 49_
 

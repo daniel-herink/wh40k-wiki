@@ -54,14 +54,14 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| Paired wych knives | Melee | — | — | 1d5+7 R | 0 | — | — | Balanced |
-| [agoniser](../weapons/agoniser.md) | Melee | — | — | 1d10+7 E | 6 | — | — | Flexible, Power Field, Tearing, Shocking |
-| [splinter pistol](../weapons/splinter-pistol.md) | Pistol | 30m | S/3/5 | 1d10+2 R | 3 | 50 | 2 Full | Toxic [1] |
-| [shardnet](../weapons/shardnet.md) | Melee | — | — | 1d5+5 R | 0 | — | — | Snare [2] |
-| [impaler](../weapons/impaler.md) | Melee | — | — | 1d10+5 R | 0 | — | — | Toxic [2] |
-| [razorflails](../weapons/razorflail.md) | Melee | — | — | 1d10+7 R | 2 | — | — | Flexible |
+| Paired wych knives | Melee | — | — | 1d5+7 R | 0 | — | — | [Balanced](../qualities/balanced-quality.md) |
+| [agoniser](../weapons/agoniser.md) | Melee | — | — | 1d10+7 E | 6 | — | — | [Flexible](../qualities/flexible-quality.md), [Power Field](../qualities/power-field-quality.md), [Tearing](../qualities/tearing-quality.md), [Shocking](../qualities/shocking-quality.md) |
+| [splinter pistol](../weapons/splinter-pistol.md) | Pistol | 30m | S/3/5 | 1d10+2 R | 3 | 50 | 2 Full | [Toxic](../qualities/toxic-quality.md) [1] |
+| [shardnet](../weapons/shardnet.md) | Melee | — | — | 1d5+5 R | 0 | — | — | [Snare](../qualities/snare-quality.md) [2] |
+| [impaler](../weapons/impaler.md) | Melee | — | — | 1d10+5 R | 0 | — | — | [Toxic](../qualities/toxic-quality.md) [2] |
+| [razorflails](../weapons/razorflail.md) | Melee | — | — | 1d10+7 R | 2 | — | — | [Flexible](../qualities/flexible-quality.md) |
 | [hydra gauntlets](../weapons/hydra-gauntlets.md) | — | — | — | 1d10+5 R | 0 | — | — | Threshing |
-| Eldar [plasma grenades](../gear/grenades-and-missiles.md#eldar-plasma-grenade) | Thrown | 12m | S/–/– | 1d10+6 E | 4 | 1 | — | Blast [4], Shocking |
+| Eldar [plasma grenades](../gear/grenades-and-missiles.md#eldar-plasma-grenade) | Thrown | 12m | S/–/– | 1d10+6 E | 4 | 1 | — | [Blast](../qualities/blast-quality.md) [4], [Shocking](../qualities/shocking-quality.md) |
 
 #### Special rules
 
@@ -136,9 +136,9 @@ _Source: OW Enemies of the Imperium, p. 85_
 
 | Weapon | Class | Range | Damage | Pen | Clip | Special |
 |---|---|---|---|---|---|---|
-| [Shardnet](../weapons/shardnet.md) | Melee | — | 1d10+9 (R) | 0 | — | Snare (2) |
-| [Impaler](../weapons/impaler.md) | Melee | — | 1d10+9 (R) | 2 | — | Toxic (2) |
-| Eldar Plasma Grenade | Thrown | 12m | 1d10+8 (E) | 8 | 1 | Blast (4), Shocking |
+| [Shardnet](../weapons/shardnet.md) | Melee | — | 1d10+9 (R) | 0 | — | [Snare](../qualities/snare-quality.md) (2) |
+| [Impaler](../weapons/impaler.md) | Melee | — | 1d10+9 (R) | 2 | — | [Toxic](../qualities/toxic-quality.md) (2) |
+| Eldar Plasma Grenade | Thrown | 12m | 1d10+8 (E) | 8 | 1 | [Blast](../qualities/blast-quality.md) (4), [Shocking](../qualities/shocking-quality.md) |
 
 #### Special rules
 

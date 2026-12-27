@@ -43,7 +43,7 @@ sources:
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| [Sword](../weapons/sword.md) | Melee | 1d10+6 (R) | 0 | Balanced |
+| [Sword](../weapons/sword.md) | Melee | 1d10+6 (R) | 0 | [Balanced](../qualities/balanced-quality.md) |
 
 ### Special rules
 

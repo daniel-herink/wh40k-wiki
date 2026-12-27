@@ -37,7 +37,7 @@ sources:
 |---|---|---|---|---|---|---|---|
 | [Bolt pistol](../weapons/bolt-pistol.md) | 30m | S/2/– | 1d10+5 X | 4 | 8 | Full | — |
 | [hand cannon](../weapons/hand-cannon.md) | 35m | S/–/– | 1d10+4 I | 2 | 5 | 2Full | — |
-| [shock maul](../weapons/shock-maul.md) | — | — | 1d10+3 I | — | — | — | Shocking |
+| [shock maul](../weapons/shock-maul.md) | — | — | 1d10+3 I | — | — | — | [Shocking](../qualities/shocking-quality.md) |
 
 _Source: DH1 Purge the Unclean, p. 49_
 

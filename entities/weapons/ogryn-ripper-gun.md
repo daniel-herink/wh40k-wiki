@@ -3,7 +3,7 @@ title: "Ogryn Ripper Gun"
 slug: ogryn-ripper-gun
 type: weapon
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh1]
 tags: [weapon, line-dh1, fan-made]
 authority: fan
@@ -20,7 +20,7 @@ class: ["Basic"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 Something Other than Human | 6 | fan | Basic | 30m | S/3/- | 2d10 I | 0 | 60 | Full | Scatter, Inaccurate, Reliable | 30 kg | 500 | Rare |
+| DH1 Something Other than Human | 6 | fan | Basic | 30m | S/3/- | 2d10 I | 0 | 60 | Full | [Scatter](../qualities/scatter-quality.md), [Inaccurate](../qualities/inaccurate-quality.md), [Reliable](../qualities/reliable-quality.md) | 30 kg | 500 | Rare |
 
 ## Description
 

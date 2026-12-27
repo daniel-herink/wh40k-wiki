@@ -21,8 +21,8 @@ class: ["Riptide", "\u2013"]
 
 | Source | Page | Authority | Mode | Class | Range | RoF | Dam | Pen | Special | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|
-| RT Fear and Loathing 1.5.2 (as “Void Lance”) | 81 | fan | – | Riptide | 120m | S/-/- | 4d10+15X | 20 | Felling 1, Proven 5 | Unique |
-| RT Fear and Loathing 1.5.2 (as “Void Lance”) | 81 | fan | Novacharge | – | 120m | S/-/- | 5d10+15X | 30 | Felling 1, Proven 5, Reactive | – |
+| RT Fear and Loathing 1.5.2 (as “Void Lance”) | 81 | fan | – | Riptide | 120m | S/-/- | 4d10+15X | 20 | [Felling](../qualities/felling-quality.md) 1, [Proven](../qualities/proven-quality.md) 5 | Unique |
+| RT Fear and Loathing 1.5.2 (as “Void Lance”) | 81 | fan | Novacharge | – | 120m | S/-/- | 5d10+15X | 30 | [Felling](../qualities/felling-quality.md) 1, [Proven](../qualities/proven-quality.md) 5, [Reactive](../qualities/reactive-quality.md) | – |
 
 ## Mounted on
 

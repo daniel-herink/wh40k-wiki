@@ -3,7 +3,7 @@ title: "Heavy Psycannon"
 slug: heavy-psycannon
 type: weapon
 created: 2026-12-22
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -17,7 +17,7 @@ class: ["Heavy"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Min. Rank |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 Daemon Hunter | 135 | official | Heavy | 120m | S/–/– | 2d10+15 | 5 | 40 | 2 Full | Proven (4), Blast (6) | 190 kg | 8 |
+| DH1 Daemon Hunter | 135 | official | Heavy | 120m | S/–/– | 2d10+15 | 5 | 40 | 2 Full | [Proven](../qualities/proven-quality.md) (4), [Blast](../qualities/blast-quality.md) (6) | 190 kg | 8 |
 
 ## Description
 

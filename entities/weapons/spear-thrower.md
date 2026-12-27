@@ -3,7 +3,7 @@ title: "Spear-thrower"
 slug: spear-thrower
 type: weapon
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -17,7 +17,7 @@ class: ["Thrown"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT Faith and Coin | 84 | official | Thrown | 20m | S/–/– | 1d10 R | 2 | 1 | Full | Primitive | 1.5 kg | Average |
+| RT Faith and Coin | 84 | official | Thrown | 20m | S/–/– | 1d10 R | 2 | 1 | Full | [Primitive](../qualities/primitive-quality.md) | 1.5 kg | Average |
 
 ## Description
 

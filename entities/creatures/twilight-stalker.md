@@ -37,7 +37,7 @@ sources:
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
 | Bladed Spars | — | — | 1d10+10 R | — | — | — | — |
-| implanted Bolas Launcher | 30m | S/–/– | — | 0 | 4 | Full | Inaccurate, Primitive, Snare |
+| implanted Bolas Launcher | 30m | S/–/– | — | 0 | 4 | Full | [Inaccurate](../qualities/inaccurate-quality.md), [Primitive](../qualities/primitive-quality.md), [Snare](../qualities/snare-quality.md) |
 
 _Source: DH1 Haarlock's Legacy 3: Dead Stars, p. 68_
 

@@ -3,7 +3,7 @@ title: "Mining Melta (Broad)"
 slug: mining-melta-broad
 type: weapon
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -17,7 +17,7 @@ class: ["Heavy"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT Faith and Coin | 82 | official | Heavy | 10m | S/–/– | 2d10+4 E | 11 | 6 | 3 Full | Scatter | 36 kg | Rare |
+| RT Faith and Coin | 82 | official | Heavy | 10m | S/–/– | 2d10+4 E | 11 | 6 | 3 Full | [Scatter](../qualities/scatter-quality.md) | 36 kg | Rare |
 
 ## Description
 

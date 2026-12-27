@@ -3,7 +3,7 @@ title: "Forearm Powerblade"
 slug: forearm-powerblade
 type: weapon
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -17,7 +17,7 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|
-| RT Into the Storm | 124 | official | Melee | — | 1d10+1 E | 4 | Power Field, Balanced, Defensive | 1.5 kg | Very Rare |
+| RT Into the Storm | 124 | official | Melee | — | 1d10+1 E | 4 | [Power Field](../qualities/power-field-quality.md), [Balanced](../qualities/balanced-quality.md), [Defensive](../qualities/defensive-quality.md) | 1.5 kg | Very Rare |
 
 ## Description
 

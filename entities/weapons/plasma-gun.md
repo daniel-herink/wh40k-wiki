@@ -37,7 +37,7 @@ aliases: ["Asandre Plasma Gun", "Mark III Sunfury", "Mars-pattern Mark III Sunfu
 
 Applies to: Ryza-pattern plasma weapons.
 
-Military plasma weapons can be fired on two modes, normal or maximal fire. The second fires a highertemperature burst of plasma over a greater distance, effectively doing far more damage at longer ranges. The drawback, however, is that firing a plasma weapon on maximal setting temporarily depletes the plasma reserves, necessitating a short recharge time to return the reserves to firing levels. A military plasma weapon’s firing settings may be switched between Normal and Maximal Mode once per turn as a free action. On Normal, the weapon operates per its given profile. On Maximal, the weapon gains +10 metres to range, +1d10 to Damage, and +2 to Penetration. If the weapon has the Blast Quality, it also gains +2 to the Blast. However, each Maximal shot takes 3 rounds of ammunition, and the weapon gains the Recharge Quality whenever fired on Maximal. (Note: once the weapon has been fired on Maximal, it must spend the next turn recharging, even if reset to Normal).
+Military plasma weapons can be fired on two modes, normal or maximal fire. The second fires a highertemperature burst of plasma over a greater distance, effectively doing far more damage at longer ranges. The drawback, however, is that firing a plasma weapon on maximal setting temporarily depletes the plasma reserves, necessitating a short recharge time to return the reserves to firing levels. A military plasma weapon’s firing settings may be switched between Normal and Maximal Mode once per turn as a free action. On Normal, the weapon operates per its given profile. On Maximal, the weapon gains +10 metres to range, +1d10 to Damage, and +2 to Penetration. If the weapon has the [Blast](../qualities/blast-quality.md) Quality, it also gains +2 to the Blast. However, each Maximal shot takes 3 rounds of ammunition, and the weapon gains the [Recharge](../qualities/recharge-quality.md) Quality whenever fired on Maximal. (Note: once the weapon has been fired on Maximal, it must spend the next turn recharging, even if reset to Normal).
 
 _Source: DH1 Ascension, p. 141_
 
@@ -45,11 +45,11 @@ _Source: DH1 Ascension, p. 141_
 
 | Source | Page | Authority | Mode | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 Core Rulebook | 131 | official | — | Basic | 90m | S/2/– | 1d10+6 E | 6 | 20 | 8 Full | Recharge, Overheats | 11 kg | 3,000 | Very Rare |
-| BC Core Rulebook | 156 | official | — | Basic | 90m | S/2/– | 1d10+8E | 10 | 20 | 5 Full | Maximal, Overheats | 18 kg | — | Very Rare |
-| OW Core Rulebook | 175 | official | — | Basic | 90m | S/2/– | 1d10+7 E | 6 | 40 | 5 Full | Maximal, Overheat | 18 kg | — | Very Rare |
-| DH2 Core Rulebook | 154 | official | — | Basic | 90m | S/2/– | 1d10+7 E | 6 | 40 | 5 Full | Maximal, Overheats | 18 kg | — | Very Rare |
-| RT The Fringe is Yours | 124 | fan | – | Basic | 90m | S/2/- | 1d10+8E | 10 | 20 | 5 Full | Overheats, Maximal | — | — | Very Rare |
+| DH1 Core Rulebook | 131 | official | — | Basic | 90m | S/2/– | 1d10+6 E | 6 | 20 | 8 Full | [Recharge](../qualities/recharge-quality.md), [Overheats](../qualities/overheats-quality.md) | 11 kg | 3,000 | Very Rare |
+| BC Core Rulebook | 156 | official | — | Basic | 90m | S/2/– | 1d10+8E | 10 | 20 | 5 Full | [Maximal](../qualities/maximal-quality.md), [Overheats](../qualities/overheats-quality.md) | 18 kg | — | Very Rare |
+| OW Core Rulebook | 175 | official | — | Basic | 90m | S/2/– | 1d10+7 E | 6 | 40 | 5 Full | [Maximal](../qualities/maximal-quality.md), [Overheat](../qualities/overheats-quality.md) | 18 kg | — | Very Rare |
+| DH2 Core Rulebook | 154 | official | — | Basic | 90m | S/2/– | 1d10+7 E | 6 | 40 | 5 Full | [Maximal](../qualities/maximal-quality.md), [Overheats](../qualities/overheats-quality.md) | 18 kg | — | Very Rare |
+| RT The Fringe is Yours | 124 | fan | – | Basic | 90m | S/2/- | 1d10+8E | 10 | 20 | 5 Full | [Overheats](../qualities/overheats-quality.md), [Maximal](../qualities/maximal-quality.md) | — | — | Very Rare |
 
 ### Description
 
@@ -85,7 +85,7 @@ _Source: RT The Fringe is Yours, p. 121 (fan)_
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT Core Rulebook | 119 | official | Basic | 90m | S/2/– | 1d10+7 E | 6 | 40 | 5 Full | Overheat | 18 kg | Very Rare |
+| RT Core Rulebook | 119 | official | Basic | 90m | S/2/– | 1d10+7 E | 6 | 40 | 5 Full | [Overheat](../qualities/overheats-quality.md) | 18 kg | Very Rare |
 
 ### Description
 
@@ -97,7 +97,7 @@ _Source: RT Core Rulebook, p. 124_
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 The Inquisitor's Handbook (as “Mark III Sunfury”) | 178 | official | Basic | 80m | S/2/– | 1d10+10 E | 6 | 10 | 2 Full | Overheats, Recharge | 12 kg | 3,000 | Very Rare |
+| DH1 The Inquisitor's Handbook (as “Mark III Sunfury”) | 178 | official | Basic | 80m | S/2/– | 1d10+10 E | 6 | 10 | 2 Full | [Overheats](../qualities/overheats-quality.md), [Recharge](../qualities/recharge-quality.md) | 12 kg | 3,000 | Very Rare |
 
 ### Description
 
@@ -111,7 +111,7 @@ _Source: DH1 The Inquisitor's Handbook, p. 175 (described under “Mars Pattern 
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 Ascension | 138 | official | Basic | 90m | S/2/– | 1d10+7 E | 7 | 40 | 5 Full | Overheats | 9 kg | Very Rare |
+| DH1 Ascension | 138 | official | Basic | 90m | S/2/– | 1d10+7 E | 7 | 40 | 5 Full | [Overheats](../qualities/overheats-quality.md) | 9 kg | Very Rare |
 
 ### Description
 
@@ -123,7 +123,7 @@ _Source: DH1 Ascension, p. 141 (described under “Ryza-pattern Military Plasma 
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT Faith and Coin | 84 | official | Basic | 90m | S/2/– | 1d10+7 E | 6 | 40 | 5 Full | Overheat, Unstable | 18 kg | Very Rare |
+| RT Faith and Coin | 84 | official | Basic | 90m | S/2/– | 1d10+7 E | 6 | 40 | 5 Full | [Overheat](../qualities/overheats-quality.md), [Unstable](../qualities/unstable-quality.md) | 18 kg | Very Rare |
 
 ### Description
 

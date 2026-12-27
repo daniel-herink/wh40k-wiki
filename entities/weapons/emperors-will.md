@@ -3,7 +3,7 @@ title: "“Emperor's Will”"
 slug: emperors-will
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [ow]
 tags: [weapon, line-ow]
 sources:
@@ -17,7 +17,7 @@ class: ["Pistol"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| OW Shield of Humanity | 127 | official | Pistol | 60m | S/2/– | 1d10+5 E | 2 | 5 | Half | Accurate, Reliable | 3 kg | Very Rare |
+| OW Shield of Humanity | 127 | official | Pistol | 60m | S/2/– | 1d10+5 E | 2 | 5 | Half | [Accurate](../qualities/accurate-quality.md), [Reliable](../qualities/reliable-quality.md) | 3 kg | Very Rare |
 
 ## Description
 

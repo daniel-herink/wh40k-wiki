@@ -3,7 +3,7 @@ title: "Brazen Myrmidon"
 slug: brazen-myrmidon
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [creature, daemons-of-khorne, line-bc]
 sources:
@@ -40,8 +40,8 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| [Hellblade](../weapons/hellblade.md) | 1d10+15 R | 0 | Balanced, Power Field, Special |
-| Flame-blades | 1d10+7 | 3 | Flame, Razor Sharp |
+| [Hellblade](../weapons/hellblade.md) | 1d10+15 R | 0 | [Balanced](../qualities/balanced-quality.md), [Power Field](../qualities/power-field-quality.md), Special |
+| Flame-blades | 1d10+7 | 3 | [Flame](../qualities/flame-quality.md), [Razor Sharp](../qualities/razor-sharp-quality.md) |
 
 _This weapon deals +2 damage for every death inflicted in combat, resetting after every encounter._
 

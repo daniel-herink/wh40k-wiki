@@ -3,7 +3,7 @@ title: "Cadian Shock Troops (OW)"
 slug: cadian-shock-troops-ow
 type: ow-regiment
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [ow]
 tags: [regiment, line-ow]
 sources:
@@ -27,7 +27,7 @@ Only War [regiment](regiments.md). The rules are those of the Cadian 99th Mechan
 
 **Wounds:** Characters from this regiment generate starting Wounds normally.
 
-**Standard Regimental Kit:** 1 Good Craftsmanship M36 lasgun and 4 charge packs, autopistol and 2 clips, knife, flak armour, 2 frag grenades, 2 krak grenades, uniform, poor weather gear, rucksack, basic toolkit, mess kit and water canteen, blanket and sleep bag, rechargeable lamp-pack, grooming kit, dog tags, Imperial Infantryman’s Uplifting Primer, 2 weeks’ rations, gas mask, micro-bead, and a single Chimera Armoured Transport per squad.
+**Standard Regimental Kit:** 1 [Good Craftsmanship](../qualities/craftsmanship.md) M36 lasgun and 4 charge packs, autopistol and 2 clips, knife, flak armour, 2 frag grenades, 2 krak grenades, uniform, poor weather gear, rucksack, basic toolkit, mess kit and water canteen, blanket and sleep bag, rechargeable lamp-pack, grooming kit, dog tags, Imperial Infantryman’s Uplifting Primer, 2 weeks’ rations, gas mask, micro-bead, and a single Chimera Armoured Transport per squad.
 
 **Favoured Weapons:** Autocannon, grenade launcher.
 

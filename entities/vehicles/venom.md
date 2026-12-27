@@ -46,8 +46,8 @@ sources:
 
 | Weapon | Mounting | Facing | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|---|
-| [Twin-linked splinter rifles](../weapons/splinter-rifle.md) | Pilot-operated | Front | 80m | S/3/5 | 1d10+2 R | 3 | 500 | 2 Full | Toxic, Twin-Linked |
-| [Splinter cannon](../weapons/splinter-cannon.md) | Passenger-operated | Front | 110m | –/–/10 | 1d10+5 R | 4 | 300 | 3 Full | Tearing, Toxic |
+| [Twin-linked splinter rifles](../weapons/splinter-rifle.md) | Pilot-operated | Front | 80m | S/3/5 | 1d10+2 R | 3 | 500 | 2 Full | [Toxic](../qualities/toxic-quality.md), [Twin-Linked](../qualities/twin-linked-quality.md) |
+| [Splinter cannon](../weapons/splinter-cannon.md) | Passenger-operated | Front | 110m | –/–/10 | 1d10+5 R | 4 | 300 | 3 Full | [Tearing](../qualities/tearing-quality.md), [Toxic](../qualities/toxic-quality.md) |
 
 #### Special rules
 
@@ -91,8 +91,8 @@ _Source: RT The Soul Reaver, p. 140_
 
 | Weapon | Mounting | Facing | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|---|
-| [Splinter cannon](../weapons/splinter-cannon.md) | Fixed | Front | 150m | –/5/10 | 2d10+2 R | 4 | 300 | 2 Full | Toxic [4] |
-| [Splinter cannon](../weapons/splinter-cannon.md) | Pintle | — | 150m | –/5/10 | 2d10+2 R | 4 | 300 | 2 Full | Toxic [4] |
+| [Splinter cannon](../weapons/splinter-cannon.md) | Fixed | Front | 150m | –/5/10 | 2d10+2 R | 4 | 300 | 2 Full | [Toxic](../qualities/toxic-quality.md) [4] |
+| [Splinter cannon](../weapons/splinter-cannon.md) | Pintle | — | 150m | –/5/10 | 2d10+2 R | 4 | 300 | 2 Full | [Toxic](../qualities/toxic-quality.md) [4] |
 
 #### Special rules
 

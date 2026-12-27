@@ -3,7 +3,7 @@ title: "Prism Rifle"
 slug: prism-rifle
 type: weapon
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt]
 tags: [weapon, line-rt, fan-made]
 authority: fan
@@ -21,9 +21,9 @@ class: ["Basic", "Heavy", "\u2013"]
 
 | Source | Page | Authority | Mode | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT Eldar Character Guide | 54 | fan | — | Heavy | 30m | S/–/– | 2d10+4 E | 12 | 60 | 2 Full | Reliable, Auto-Stabilised, Special | 20 kg | Unique |
-| RT Fear and Loathing 1.5.2 | 86 | fan | Focus | Basic | 30m | S/-/- | 2d10+4E | 12 | 60 | Full | Reliable, Ghostlight | — | Near Unique |
-| RT Fear and Loathing 1.5.2 | 86 | fan | Diffuse | – | 30m | S/-/- | 1d10+9E | 4 | – | – | Blast (3) | — | – |
+| RT Eldar Character Guide | 54 | fan | — | Heavy | 30m | S/–/– | 2d10+4 E | 12 | 60 | 2 Full | [Reliable](../qualities/reliable-quality.md), Auto-Stabilised, Special | 20 kg | Unique |
+| RT Fear and Loathing 1.5.2 | 86 | fan | Focus | Basic | 30m | S/-/- | 2d10+4E | 12 | 60 | Full | [Reliable](../qualities/reliable-quality.md), [Ghostlight](../qualities/ghostlight-quality.md) | — | Near Unique |
+| RT Fear and Loathing 1.5.2 | 86 | fan | Diffuse | – | 30m | S/-/- | 1d10+9E | 4 | – | – | [Blast](../qualities/blast-quality.md) (3) | — | – |
 
 ## Description
 

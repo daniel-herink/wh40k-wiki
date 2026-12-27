@@ -64,7 +64,7 @@ A Knight possesses two major defenses – the first being layers of adamantine a
 
 **Fear:** The Knight possesses the Fear (4) Trait against all enemies, unless the enemy is also in a Knight, Titan, or other Super-Heavy vehicle. If the frame is an Armiger frame, then this is reduced to Fear (3).
 
-**Strikedown:** All ranged and close combat attacks by a Knight possess the Concussive Quality.
+**Strikedown:** All ranged and close combat attacks by a Knight possess the [Concussive](../qualities/concussive-quality.md) Quality.
 
 **Invincible Behemoth:** The Knight is so heavily armored, with plenty of redundant systems, that conventional means of destruction fail to have an effect. Effects that would instantly destroy the Knight instead deal only an additional 1d10 Hull Integrity. In addition, attacks that permanently lower armor (such as Necron Entropic Fields) do not affect the Knight. In addition, the Pilot may fire all the Knight weapons as a single attack action, at different targets if desired, even if the Knight performed the Tactical Maneuver action as a Half Action.. Finally, the Knight is unaffected by the Haywire’s normal qualities, instead taking an additional 1d10 damage to hull integrity, ignoring armor, for every haywire hit.
 

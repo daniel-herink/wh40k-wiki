@@ -161,7 +161,7 @@ The Daemon Prince selects a number of Talents equal to his current Weapon Skill 
 
 Many Khornate Champions bear the Collar of Khorne, but it is a symbol of servitude; an adornment fit for a pet, not a loyal vassal who has proven his ferocity time and time again in blood. Entrusted only to the most dedicated Daemon Princes, the Obsidian Star protects its wearer against the cowardice of psykers far more than any slave’s collar.
 
-Psykers within 64 metres of the Daemon Prince halve their Psy-Rating (to a minimum of 1) and Force Weapons lose the Force Quality. Additionally, any character Aligned to Khorne within 64 metres of the Daemon Prince (including the Daemon Prince himself ) gains a +40 bonus to resisting Psychic Powers.
+Psykers within 64 metres of the Daemon Prince halve their Psy-Rating (to a minimum of 1) and Force Weapons lose the [Force](../qualities/force-quality.md) Quality. Additionally, any character Aligned to Khorne within 64 metres of the Daemon Prince (including the Daemon Prince himself ) gains a +40 bonus to resisting Psychic Powers.
 
 ### Slaaneshi gifts
 
@@ -241,7 +241,7 @@ The Daemon Prince selects a number of Talents/Traits equal to his current Toughn
 
 Riddled with nauseating diseases, touching the Daemon Prince’s skin causes instant infections.
 
-The Daemon Prince gains the [Toxic](../traits/toxic.md) (4) Trait and his unarmed attacks gain the Corrosive, Toxic (4), and Irradiated (4) Qualities.
+The Daemon Prince gains the [Toxic](../traits/toxic.md) (4) Trait and his unarmed attacks gain the [Corrosive](../qualities/corrosive-quality.md), [Toxic](../qualities/toxic-quality.md) (4), and [Irradiated](../qualities/irradiated-quality.md) (4) Qualities.
 
 #### Nurgle’s Favour
 
@@ -303,7 +303,7 @@ The Daemon Prince selects a single Reward of Tzeentch (see pages 302–303 of th
 
 A shining vortex of multicoloured fire whips around the Daemon Prince, protecting him from harm.
 
-The Daemon Prince gains a Force Field with a Protection Rating equal to his current level of Favour (to a minimum of 9). Recalculate the Protection Rating as the Daemon Prince spends and receives Favour. The Field Overloads on any result that is a multiple of 9 (so 9, 18, 27, and so on). While this blazing nimbus surrounds him, the Daemon Prince’s unarmed attacks gain the Flame Quality, but he automatically fails all Stealth Tests with 1d5 Degrees of Failure.
+The Daemon Prince gains a Force Field with a Protection Rating equal to his current level of Favour (to a minimum of 9). Recalculate the Protection Rating as the Daemon Prince spends and receives Favour. The Field Overloads on any result that is a multiple of 9 (so 9, 18, 27, and so on). While this blazing nimbus surrounds him, the Daemon Prince’s unarmed attacks gain the [Flame](../qualities/flame-quality.md) Quality, but he automatically fails all Stealth Tests with 1d5 Degrees of Failure.
 
 ### Daemonic Gift Weapon Profiles
 
@@ -311,10 +311,10 @@ _Printed as Table 3–5._
 
 | Name | Class | Range | RoF | Dam | Pen | Special |
 |---|---|---|---|---|---|---|
-| Hellfire Gaze† | Heavy | 20m | S/–/– | 2d10+16 X | 8 | Felling (4), Flame, Melta, Proven (4), Recharge |
-| Soul Shrive† | Heavy | 30m | S/–/– | 3d10 E | 0 | Shocking, Tearing, Warp Weapon |
+| Hellfire Gaze† | Heavy | 20m | S/–/– | 2d10+16 X | 8 | [Felling](../qualities/felling-quality.md) (4), [Flame](../qualities/flame-quality.md), [Melta](../qualities/melta-quality.md), [Proven](../qualities/proven-quality.md) (4), [Recharge](../qualities/recharge-quality.md) |
+| Soul Shrive† | Heavy | 30m | S/–/– | 3d10 E | 0 | [Shocking](../qualities/shocking-quality.md), [Tearing](../qualities/tearing-quality.md), [Warp Weapon](../qualities/warp-weapon-quality.md) |
 | Death’s Hand† | Melee | – | – | 1d10+7 I | 0 | Decay (7) (see page 42) |
-| Spectral Blade† | Melee | – | – | 1d10+9 R | 9 | Balanced, Force |
+| Spectral Blade† | Melee | – | – | 1d10+9 R | 9 | [Balanced](../qualities/balanced-quality.md), [Force](../qualities/force-quality.md) |
 
 †These weapons never run out of ammunition and have an unlimited Clip Size (if applicable). A Daemon Prince gifted with one of these weapons is always considered trained in its use, and does not suffer a penalty for wielding it untrained.
 
@@ -385,7 +385,7 @@ All attacks against a Daemon Prince with this gift suffer a –10 penalty. Chara
 
 These heavy, brazen collars are inscribed with runes warding against sorcery, forcing anyone being stalked by the wearer to rely upon his prowess at arms instead of cowardly psychic assaults.
 
-The wearer of a Collar of Khorne gains the [Deny the Witch](../talents/deny-the-witch.md) talent, and may make any number of Evasion attempts with Willpower to avoid psychic powers per round as Free Actions (it can still only attempt to Evade each power once). The Collar also grants a +20 bonus to all such tests, and prevents attacks against the wearer from benefitting from the Force quality on weapons.
+The wearer of a Collar of Khorne gains the [Deny the Witch](../talents/deny-the-witch.md) talent, and may make any number of Evasion attempts with Willpower to avoid psychic powers per round as Free Actions (it can still only attempt to Evade each power once). The Collar also grants a +20 bonus to all such tests, and prevents attacks against the wearer from benefitting from the [Force](../qualities/force-quality.md) quality on weapons.
 
 #### Daemonic Wings
 
@@ -407,7 +407,7 @@ GM's should count Favoured by the Gods as two Daemonic Gifts when they calculati
 
 The gifts of Tzeentch are strange, ranging from incomparable sorcerous knowledge to a mastery of fate’s strings imperceptible to mere mortals. In some cases, the gifts are merely impossible, such as bolts of flame that cause reality around them to run like molten wax. Whatever these flames touch is more twisted than burned, if it survives at all.
 
-The Hurled Warpfire attack of a Daemon Prince with this gift gains the Corrosive quality. If the attack deals damage to a character as the result of the Corrosive effect, he must make a Challenging (+0) Toughness test or gain 1d5 Corruption points.
+The Hurled Warpfire attack of a Daemon Prince with this gift gains the [Corrosive](../qualities/corrosive-quality.md) quality. If the attack deals damage to a character as the result of the Corrosive effect, he must make a Challenging (+0) Toughness test or gain 1d5 Corruption points.
 
 #### Mastery of Sorceries
 

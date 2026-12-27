@@ -3,7 +3,7 @@ title: "Sister of the Order of Serenity"
 slug: sister-of-the-order-of-serenity
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [creature, people-of-the-imperium, line-bc]
 sources:
@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 12
 
-**Armour:** Best Craftsmanship Flakweave Robes (All 4)
+**Armour:** [Best Craftsmanship](../qualities/craftsmanship.md) Flakweave Robes (All 4)
 
 **Total TB:** 3
 
@@ -38,7 +38,7 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| Best Craftsmanship [Bolt Pistol](../weapons/bolt-pistol.md) | 30m | S/2/– | 1d10+5 X | 4 | 8 | Full | Tearing, Reliable |
+| Best Craftsmanship [Bolt Pistol](../weapons/bolt-pistol.md) | 30m | S/2/– | 1d10+5 X | 4 | 8 | Full | [Tearing](../qualities/tearing-quality.md), [Reliable](../qualities/reliable-quality.md) |
 
 _Source: BC Hand of Corruption, p. 133_
 

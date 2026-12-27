@@ -3,7 +3,7 @@ title: "Neural Whip"
 slug: neural-whip
 type: weapon
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dh1, rt, bc]
 tags: [weapon, line-dh1, line-rt, line-bc]
 sources:
@@ -19,9 +19,9 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|
-| DH1 The Inquisitor's Handbook | 164 | official | Melee | 3m | 1d10+1 E | 0 | Flexible, Shocking | 4 kg | 500 | Rare |
-| RT Into the Storm | 124 | official | Melee | 3m | 1d10+1 R | 0 | Flexible, Shocking | 4 kg | — | Rare |
-| BC Core Rulebook | 165 | official | Melee | 3m | 1d10+1 R | 0 | Flexible, Shocking | 4 kg | — | Rare |
+| DH1 The Inquisitor's Handbook | 164 | official | Melee | 3m | 1d10+1 E | 0 | [Flexible](../qualities/flexible-quality.md), [Shocking](../qualities/shocking-quality.md) | 4 kg | 500 | Rare |
+| RT Into the Storm | 124 | official | Melee | 3m | 1d10+1 R | 0 | [Flexible](../qualities/flexible-quality.md), [Shocking](../qualities/shocking-quality.md) | 4 kg | — | Rare |
+| BC Core Rulebook | 165 | official | Melee | 3m | 1d10+1 R | 0 | [Flexible](../qualities/flexible-quality.md), [Shocking](../qualities/shocking-quality.md) | 4 kg | — | Rare |
 
 ## Description
 

@@ -3,7 +3,7 @@ title: "Ripper Whip"
 slug: ripper-whip
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dh1]
 tags: [creature, beasts-and-monsters, line-dh1]
 sources:
@@ -37,8 +37,8 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Tentacles | 1d10+5 I | — | Primitive |
-| Maw | 1d10+5 R | — | Primitive |
+| Tentacles | 1d10+5 I | — | [Primitive](../qualities/primitive-quality.md) |
+| Maw | 1d10+5 R | — | [Primitive](../qualities/primitive-quality.md) |
 
 _Includes Strength Bonus._
 

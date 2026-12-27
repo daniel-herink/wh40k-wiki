@@ -40,11 +40,11 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Storm Bolter](../weapons/storm-bolter.md) | Basic | 90M | S/2/4 | 1d10+5 (X) | 4 | 60 | Full | Storm, Tearing |
-| Water Cannon | Heavy | 50M | S/–/– | 2d10 (I) | 0 | 20 | 2 Full | Concussive (3), Primitive (5), Reliable, Spray |
+| [Storm Bolter](../weapons/storm-bolter.md) | Basic | 90M | S/2/4 | 1d10+5 (X) | 4 | 60 | Full | [Storm](../qualities/storm-quality.md), [Tearing](../qualities/tearing-quality.md) |
+| Water Cannon | Heavy | 50M | S/–/– | 2d10 (I) | 0 | 20 | 2 Full | [Concussive](../qualities/concussive-quality.md) (3), [Primitive](../qualities/primitive-quality.md) (5), [Reliable](../qualities/reliable-quality.md), [Spray](../qualities/spray-quality.md) |
 | Riot Grenade Launcher | Heavy | 100M | S/3/– | † | † | 30 | 2 Full | † Varies With Grenade Type Selected |
-| [Storm Bolter](../weapons/storm-bolter.md) | Basic | 90M | S/2/4 | 1d10+5 (X) | 4 | 60 | Full | Storm, Tearing |
-| [Heavy Flamer](../weapons/heavy-flamer.md) | Heavy | 30M | S/–/– | 1d10+5 (E) | 4 | 10 | 2 Full | Flame, Spray |
+| [Storm Bolter](../weapons/storm-bolter.md) | Basic | 90M | S/2/4 | 1d10+5 (X) | 4 | 60 | Full | [Storm](../qualities/storm-quality.md), [Tearing](../qualities/tearing-quality.md) |
+| [Heavy Flamer](../weapons/heavy-flamer.md) | Heavy | 30M | S/–/– | 1d10+5 (E) | 4 | 10 | 2 Full | [Flame](../qualities/flame-quality.md), [Spray](../qualities/spray-quality.md) |
 
 ### Special rules
 

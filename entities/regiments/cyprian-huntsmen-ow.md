@@ -3,7 +3,7 @@ title: "Cyprian Huntsmen (OW)"
 slug: cyprian-huntsmen-ow
 type: ow-regiment
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [ow]
 tags: [regiment, line-ow]
 sources:
@@ -27,7 +27,7 @@ Only War [regiment](regiments.md). The rules are those of the Cyprian 5th Light 
 
 **Starting Traits:** [Size](../traits/size.md) (3)
 
-**Standard Regimental Kit:** 1 Good Craftsmanship long las and 4 charge packs or 1 Good Craftsmanship sniper rifle and 4 clips (Main Weapon), 1 stub revolver and 12 bullets, 1 knife, 1 flak vest and flak helmet, 1 chameleoline cloak, 2 frag grenades and 2 smoke grenades, chrono, magnoculars, uniform, poor weather gear, rucksack, basic toolkit, mess kit and water canteen, blanket and sleep bag, rechargeable lamp pack, grooming kit, dog tags, Imperial Infantryman’s Uplifting Primer, and 8 weeks’ rations (by Ratling standards)
+**Standard Regimental Kit:** 1 [Good Craftsmanship](../qualities/craftsmanship.md) long las and 4 charge packs or 1 Good Craftsmanship sniper rifle and 4 clips (Main Weapon), 1 stub revolver and 12 bullets, 1 knife, 1 flak vest and flak helmet, 1 chameleoline cloak, 2 frag grenades and 2 smoke grenades, chrono, magnoculars, uniform, poor weather gear, rucksack, basic toolkit, mess kit and water canteen, blanket and sleep bag, rechargeable lamp pack, grooming kit, dog tags, Imperial Infantryman’s Uplifting Primer, and 8 weeks’ rations (by Ratling standards)
 
 **Favoured Weapons:** Long las, sniper rifle
 

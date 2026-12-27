@@ -3,7 +3,7 @@ title: "Cruorian War Beast"
 slug: cruorian-war-beast
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dh1]
 tags: [creature, beasts-and-monsters, line-dh1]
 sources:
@@ -37,7 +37,7 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Teeth and claws | 1d10+8 R | — | Primitive, Tearing |
+| Teeth and claws | 1d10+8 R | — | [Primitive](../qualities/primitive-quality.md), [Tearing](../qualities/tearing-quality.md) |
 
 _Includes Strength Bonus._
 

@@ -51,7 +51,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Needle Fingers | 1d10+3 R | 5 | Toxic |
+| Needle Fingers | 1d10+3 R | 5 | [Toxic](../qualities/toxic-quality.md) |
 
 _Source: RT Shedding Light, p. 16_
 
@@ -81,8 +81,8 @@ _Source: RT Shedding Light, p. 16_
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Staff of Light](../weapons/staff-of-light.md) (Ranged) | Basic | 25m | S/4/– | 1d10+8 E | 7 | — | — | Volatile |
-| [Staff of Light](../weapons/staff-of-light.md) (Melee) | Melee | — | — | 1d10+9 I | 4 | — | — | Balanced, Power Field |
+| [Staff of Light](../weapons/staff-of-light.md) (Ranged) | Basic | 25m | S/4/– | 1d10+8 E | 7 | — | — | [Volatile](../qualities/volatile-quality.md) |
+| [Staff of Light](../weapons/staff-of-light.md) (Melee) | Melee | — | — | 1d10+9 I | 4 | — | — | [Balanced](../qualities/balanced-quality.md), [Power Field](../qualities/power-field-quality.md) |
 
 _Source: DW The Outer Reach, p. 123_
 
@@ -116,7 +116,7 @@ The Crypteks have developed countless disciplines of technosorcery, down through
 
 ###### Abyssal Staff
 
-As dark as onyx and decorated with symbols designed to prey on the subconscious fears of mortals, an Abyssal Staff blasts the sanity of a Psychomancer’s foes. When used, an Abyssal Staff emits a gout of shadow out to the weapon’s range, and is otherwise treated as a weapon with the Flame Quality except that it cannot set targets on fire. Any characters caught in the cloud of darkness suffer 1d10+3 Willpower Damage and 1d5 Insanity Points, both reduced by the target’s WP Bonus to a minimum of 1.
+As dark as onyx and decorated with symbols designed to prey on the subconscious fears of mortals, an Abyssal Staff blasts the sanity of a Psychomancer’s foes. When used, an Abyssal Staff emits a gout of shadow out to the weapon’s range, and is otherwise treated as a weapon with the [Flame](../qualities/flame-quality.md) Quality except that it cannot set targets on fire. Any characters caught in the cloud of darkness suffer 1d10+3 Willpower Damage and 1d5 Insanity Points, both reduced by the target’s WP Bonus to a minimum of 1.
 
 ###### Nightmare Shroud
 
@@ -140,7 +140,7 @@ This long stave is laced with arcane circuitry, its flared tip studded with focu
 
 ###### Gaze of Flame
 
-Some Plasmancers choose to implant hidden weaponry within their own bodies. Many Necrons find this practice unsavoury, at best. Few, however, would question a Harbinger of Destruction to his face, particularly when that face may conceal all manner of terrifying weaponry. When in battle, the eyes of a Cryptek who has granted himself the Gaze of Flame burn with an unnatural, ghostly fire. In addition to granting the Cryptek Fear (2), each round that a character spends engaged in Melee with the Cryptek he must pass a Challenging (+0) Agility Test or catch fire. The emerald flames function as Fire on page 260 of the DEATHWATCH Core Rulebook, except that damage counts as having the Felling (1) Quality.
+Some Plasmancers choose to implant hidden weaponry within their own bodies. Many Necrons find this practice unsavoury, at best. Few, however, would question a Harbinger of Destruction to his face, particularly when that face may conceal all manner of terrifying weaponry. When in battle, the eyes of a Cryptek who has granted himself the Gaze of Flame burn with an unnatural, ghostly fire. In addition to granting the Cryptek Fear (2), each round that a character spends engaged in Melee with the Cryptek he must pass a Challenging (+0) Agility Test or catch fire. The emerald flames function as Fire on page 260 of the DEATHWATCH Core Rulebook, except that damage counts as having the [Felling](../qualities/felling-quality.md) (1) Quality.
 
 ###### Solar Pulse
 
@@ -176,15 +176,15 @@ The most accomplished of chronomancers can weave together disparate strands of t
 
 ###### Ether Crystal
 
-An Ether Crystal can control the fundamental forces of nature, summoning storms from tranquillity and lightning from clear skies. In seconds, the chosen area is assaulted by gale-force winds from nowhere as black storm clouds gather to block out the sky. The storm inflicts a –20 penalty on all ranged and melee attacks, and a –30 (or more, at the GM’s discretion) on Perception-based Tests, and forces characters to move as if in a treacherous environment with a corresponding test difficulty of Ordinary (+10) (see page 206 of the DEATHWATCH Core Rulebook). The Ethermancer using the Crystal sits in the eye of the storm, unaffected by the surrounding chaos. Each Round the storm is sustained, on a successful Willpower Test, the Cryptek may choose a target, plus an additional target for each Degree of Success, to be struck by a bolt of overcharged lightning. Unless the target successfully Dodges, it is struck for 3d10 Energy Damage with the Shocking and Haywire (1) Qualities. Sustaining the storm requires a Full Action each Round, including the first. The storm takes 1d5 Rounds to dissipate.
+An Ether Crystal can control the fundamental forces of nature, summoning storms from tranquillity and lightning from clear skies. In seconds, the chosen area is assaulted by gale-force winds from nowhere as black storm clouds gather to block out the sky. The storm inflicts a –20 penalty on all ranged and melee attacks, and a –30 (or more, at the GM’s discretion) on Perception-based Tests, and forces characters to move as if in a treacherous environment with a corresponding test difficulty of Ordinary (+10) (see page 206 of the DEATHWATCH Core Rulebook). The Ethermancer using the Crystal sits in the eye of the storm, unaffected by the surrounding chaos. Each Round the storm is sustained, on a successful Willpower Test, the Cryptek may choose a target, plus an additional target for each Degree of Success, to be struck by a bolt of overcharged lightning. Unless the target successfully Dodges, it is struck for 3d10 Energy Damage with the [Shocking](../qualities/shocking-quality.md) and [Haywire](../qualities/haywire-quality.md) (1) Qualities. Sustaining the storm requires a Full Action each Round, including the first. The storm takes 1d5 Rounds to dissipate.
 
 ###### Lightning Field
 
-A Cryptek equipped with a Lightning Field is surrounded by crackling, incandescent electricity that arcs across his body and any nearby Necrons. The Lightning Field is treated as a Force Field in most respects, but works differently against melee and ranged attacks. Against melee attacks, it is treated as a Field with a Rating of 75 and an Overload Roll of 01-05, except that a successful roll, rather than stopping an attack, inflicts 2d10+7 Energy Damage with the Shocking and Devastating (1) Qualities against the attacker’s Body Location. Against ranged attacks, the Lightning Field functions as a Field with a Rating of 45 and an Overload Roll of 01-05, plus makes a spectacular light show when struck. All friendly Necrons within 5 metres also benefit from the Lightning Field.
+A Cryptek equipped with a Lightning Field is surrounded by crackling, incandescent electricity that arcs across his body and any nearby Necrons. The Lightning Field is treated as a Force Field in most respects, but works differently against melee and ranged attacks. Against melee attacks, it is treated as a Field with a Rating of 75 and an Overload Roll of 01-05, except that a successful roll, rather than stopping an attack, inflicts 2d10+7 Energy Damage with the [Shocking](../qualities/shocking-quality.md) and [Devastating](../qualities/devastating-quality.md) (1) Qualities against the attacker’s Body Location. Against ranged attacks, the Lightning Field functions as a Field with a Rating of 45 and an Overload Roll of 01-05, plus makes a spectacular light show when struck. All friendly Necrons within 5 metres also benefit from the Lightning Field.
 
 ###### Voltaic Staff
 
-Energy continuously crackles along the length of this heavy staff, arcing between exposed storage crystals. An ideal weapon for the Cryptek who wishes to demonstrate the superiority of Necron technology, the impossibly high voltages emitted by the staff are enough to fry even the most sophisticated Imperial technology. A Voltaic Staff can be used in melee or at range with the profiles listed in [Table 3-2: Cryptek Weapons](#cryptek-weapons-table-3-2). Note that Necrons are not affected by the weapon’s Haywire Quality.
+Energy continuously crackles along the length of this heavy staff, arcing between exposed storage crystals. An ideal weapon for the Cryptek who wishes to demonstrate the superiority of Necron technology, the impossibly high voltages emitted by the staff are enough to fry even the most sophisticated Imperial technology. A Voltaic Staff can be used in melee or at range with the profiles listed in [Table 3-2: Cryptek Weapons](#cryptek-weapons-table-3-2). Note that Necrons are not affected by the weapon’s [Haywire](../qualities/haywire-quality.md) Quality.
 
 ##### Harbinger of Transmogrification
 
@@ -204,18 +204,18 @@ A skilled geomancer with a Seismic Crucible may command the very earth beneath h
 
 ###### Tremorstave
 
-A large staff enclosing numerous gyro-engines, grav-flux generators, and other sophisticated devices, a Tremorstave is as deadly a weapon as it is unconventional. When a Cryptek drives the tip of his Tremorstave into the ground, a wave of energy is released, travelling in a straight line directly towards his intended target, splitting the very ground open and sending shards of stone and sprays of dirt blasting out with deadly velocity. The fissure created by the Tremorstave is approximately one metre wide; all characters standing within two metres of the fissure who fail to Dodge are hit by the invisible energy wave for 2d10 Impact Damage with the Concussive Quality, ignoring Armour. When the wave reaches its target point within 50 metres of the Cryptek, it explodes with fantastic force, inflicting 4d10 Impact Damage with the Concussive Quality to all characters with 5 metres and leaving an impressive crater. The effects of a Tremorstave may vary based on the terrain, at the GM’s discretion.
+A large staff enclosing numerous gyro-engines, grav-flux generators, and other sophisticated devices, a Tremorstave is as deadly a weapon as it is unconventional. When a Cryptek drives the tip of his Tremorstave into the ground, a wave of energy is released, travelling in a straight line directly towards his intended target, splitting the very ground open and sending shards of stone and sprays of dirt blasting out with deadly velocity. The fissure created by the Tremorstave is approximately one metre wide; all characters standing within two metres of the fissure who fail to Dodge are hit by the invisible energy wave for 2d10 Impact Damage with the [Concussive](../qualities/concussive-quality.md) Quality, ignoring Armour. When the wave reaches its target point within 50 metres of the Cryptek, it explodes with fantastic force, inflicting 4d10 Impact Damage with the [Concussive](../qualities/concussive-quality.md) Quality to all characters with 5 metres and leaving an impressive crater. The effects of a Tremorstave may vary based on the terrain, at the GM’s discretion.
 
 ##### Cryptek Weapons (Table 3-2)
 
 | Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special |
 |---|---|---|---|---|---|---|---|---|
 | [Abyssal Staff](../weapons/abyssal-staff.md) | Basic | 35m | S/–/– | Special | 0 | — | — | Special |
-| [Eldritch Lance](../weapons/eldritch-lance.md) (Ranged) | Basic | 200m | S/–/– | 2d10+8 E | 8 | — | — | Accurate, Felling (1), Volatile |
-| [Harp of Dissonance](../weapons/harp-of-dissonance.md) | Basic | 700m | S/–/– | 2d10+3 I | 0 | — | — | Concussive, Special |
-| [Voltaic Staff](../weapons/voltaic-staff.md) (Ranged) | Basic | 30m | S/3/5 | 1d10+10 E | 0 | — | — | Haywire (1), Shocking |
+| [Eldritch Lance](../weapons/eldritch-lance.md) (Ranged) | Basic | 200m | S/–/– | 2d10+8 E | 8 | — | — | [Accurate](../qualities/accurate-quality.md), [Felling](../qualities/felling-quality.md) (1), [Volatile](../qualities/volatile-quality.md) |
+| [Harp of Dissonance](../weapons/harp-of-dissonance.md) | Basic | 700m | S/–/– | 2d10+3 I | 0 | — | — | [Concussive](../qualities/concussive-quality.md), Special |
+| [Voltaic Staff](../weapons/voltaic-staff.md) (Ranged) | Basic | 30m | S/3/5 | 1d10+10 E | 0 | — | — | [Haywire](../qualities/haywire-quality.md) (1), [Shocking](../qualities/shocking-quality.md) |
 | [Aeonstave](../weapons/aeonstave.md) | Melee | — | — | 1d10+4 I | 0 | — | — | Special |
-| [Eldritch Lance](../weapons/eldritch-lance.md) (Melee) | Melee | — | — | 1d10+4 E | 6 | — | — | Felling (1), Power Field |
-| [Voltaic Staff](../weapons/voltaic-staff.md) (Melee) | Melee | — | — | 1d10+5 E | 0 | — | — | Haywire (1), Shocking |
+| [Eldritch Lance](../weapons/eldritch-lance.md) (Melee) | Melee | — | — | 1d10+4 E | 6 | — | — | [Felling](../qualities/felling-quality.md) (1), [Power Field](../qualities/power-field-quality.md) |
+| [Voltaic Staff](../weapons/voltaic-staff.md) (Melee) | Melee | — | — | 1d10+5 E | 0 | — | — | [Haywire](../qualities/haywire-quality.md) (1), [Shocking](../qualities/shocking-quality.md) |
 
 _Source: DW The Outer Reach, p. 123–126_

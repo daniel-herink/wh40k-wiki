@@ -40,13 +40,13 @@ sources:
 
 | Weapon | Facing | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|---|
-| [Big shoota](../weapons/big-shoota.md) † | Front | — | 120m | –/–/10 | 2d10+5 I | 2 | 120 | Full | Inaccurate, Unreliable |
-| [Rokkit launcha](../weapons/rokkit-launcha.md) † | Front | — | 150m | S/–/– | 3d10+6 X | 9 | 1 | Half | Inaccurate, Unreliable |
-| Kustom mega-blasta † | Front | — | 100m | S/2/– | 4d10+7 E | 6 | 10 | 3 Full | Blast (2), Inaccurate, Overheats, Shocking, Unreliable |
-| Skorcha † | Front | — | 30m | S/–/– | 1d10+7 E | 3 | — | — | Flame, Spray, Unreliable |
-| [Burna](../weapons/burna.md) † | Front | — | 40m | S/–/– | 1d10+4 E | 2 | — | — | Flame, Spray, Unreliable |
-| [Power klaw](../weapons/power-klaw.md) † | — | Melee | — | — | 2d10+16 R | 7 | — | — | Power Field, Unwieldy |
-| Buzz saw † | — | Melee | — | — | 2d10+12 R | 3 | — | — | Tearing, Unwieldy |
+| [Big shoota](../weapons/big-shoota.md) † | Front | — | 120m | –/–/10 | 2d10+5 I | 2 | 120 | Full | [Inaccurate](../qualities/inaccurate-quality.md), [Unreliable](../qualities/unreliable-quality.md) |
+| [Rokkit launcha](../weapons/rokkit-launcha.md) † | Front | — | 150m | S/–/– | 3d10+6 X | 9 | 1 | Half | [Inaccurate](../qualities/inaccurate-quality.md), [Unreliable](../qualities/unreliable-quality.md) |
+| Kustom mega-blasta † | Front | — | 100m | S/2/– | 4d10+7 E | 6 | 10 | 3 Full | [Blast](../qualities/blast-quality.md) (2), [Inaccurate](../qualities/inaccurate-quality.md), [Overheats](../qualities/overheats-quality.md), [Shocking](../qualities/shocking-quality.md), [Unreliable](../qualities/unreliable-quality.md) |
+| Skorcha † | Front | — | 30m | S/–/– | 1d10+7 E | 3 | — | — | [Flame](../qualities/flame-quality.md), [Spray](../qualities/spray-quality.md), [Unreliable](../qualities/unreliable-quality.md) |
+| [Burna](../weapons/burna.md) † | Front | — | 40m | S/–/– | 1d10+4 E | 2 | — | — | [Flame](../qualities/flame-quality.md), [Spray](../qualities/spray-quality.md), [Unreliable](../qualities/unreliable-quality.md) |
+| [Power klaw](../weapons/power-klaw.md) † | — | Melee | — | — | 2d10+16 R | 7 | — | — | [Power Field](../qualities/power-field-quality.md), [Unwieldy](../qualities/unwieldy-quality.md) |
+| Buzz saw † | — | Melee | — | — | 2d10+12 R | 3 | — | — | [Tearing](../qualities/tearing-quality.md), [Unwieldy](../qualities/unwieldy-quality.md) |
 
 † A Deff Dread has four of the following.
 

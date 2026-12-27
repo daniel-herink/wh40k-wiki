@@ -3,7 +3,7 @@ title: "Web Gun"
 slug: web-gun
 type: weapon
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -17,7 +17,7 @@ class: ["Basic"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT Into the Storm | 121 | official | Basic | 50m | S/–/– | — | 0 | 1 | Full | Snare, Blast (2) | 6 kg | Rare |
+| RT Into the Storm | 121 | official | Basic | 50m | S/–/– | — | 0 | 1 | Full | [Snare](../qualities/snare-quality.md), [Blast](../qualities/blast-quality.md) (2) | 6 kg | Rare |
 
 ## Description
 

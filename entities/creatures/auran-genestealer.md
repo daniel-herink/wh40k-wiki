@@ -3,7 +3,7 @@ title: "Auran Genestealer"
 slug: auran-genestealer
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [creature, tyranids, line-dw]
 sources:
@@ -36,7 +36,7 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Claws | 1d10+14 R | 7 | Razor Sharp, Tearing |
+| Claws | 1d10+14 R | 7 | [Razor Sharp](../qualities/razor-sharp-quality.md), [Tearing](../qualities/tearing-quality.md) |
 | Genestealer’s Kiss* | 1d10+5 R | 6 | — |
 
 ### Special rules

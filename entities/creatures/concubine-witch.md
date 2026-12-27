@@ -3,7 +3,7 @@ title: "Concubine-Witch"
 slug: concubine-witch
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [creature, heretics-and-cultists, line-bc]
 sources:
@@ -41,8 +41,8 @@ sources:
 
 | Weapon | Class | Range | Damage | Pen | Special |
 |---|---|---|---|---|---|
-| Veil of pain | Melee | 3m | 1d10+4 R | 0 | Crippling [2], Flexible, Toxic [1] |
-| vicious claws | Melee | — | 1d10+3 R | 1 | Toxic [2] |
+| Veil of pain | Melee | 3m | 1d10+4 R | 0 | [Crippling](../qualities/crippling-quality.md) [2], [Flexible](../qualities/flexible-quality.md), [Toxic](../qualities/toxic-quality.md) [1] |
+| vicious claws | Melee | — | 1d10+3 R | 1 | [Toxic](../qualities/toxic-quality.md) [2] |
 
 ### Special rules
 

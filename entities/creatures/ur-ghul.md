@@ -3,7 +3,7 @@ title: "Ur-Ghul"
 slug: ur-ghul
 type: creature
 created: 2026-12-24
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [rt, ow]
 tags: [creature, dark-eldar, line-rt, line-ow]
 sources:
@@ -49,7 +49,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Claws | 1d10+3 R | 1 | Tearing |
+| Claws | 1d10+3 R | 1 | [Tearing](../qualities/tearing-quality.md) |
 | Teeth | 1d10+3 R | 0 | — |
 
 _Source: RT The Koronus Bestiary, p. 36_
@@ -104,7 +104,7 @@ _Source: RT The Koronus Bestiary, p. 35–36_
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| Scabrous claws | Melee | 1d10+7 R | 0 | Tearing |
+| Scabrous claws | Melee | 1d10+7 R | 0 | [Tearing](../qualities/tearing-quality.md) |
 
 _Source: OW Enemies of the Imperium, p. 82_
 

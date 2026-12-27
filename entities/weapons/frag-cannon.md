@@ -3,7 +3,7 @@ title: "Frag Cannon"
 slug: frag-cannon
 type: weapon
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dw]
 tags: [weapon, line-dw]
 sources:
@@ -17,7 +17,7 @@ class: ["Mounted"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Special |
 |---|---|---|---|---|---|---|---|---|---|
-| DW First Founding | 43 | official | Mounted | 20m | S/2/– | 3d10+5 R | 4 | 40 | Blast (3), Razor-Sharp, Scatter |
+| DW First Founding | 43 | official | Mounted | 20m | S/2/– | 3d10+5 R | 4 | 40 | [Blast](../qualities/blast-quality.md) (3), [Razor-Sharp](../qualities/razor-sharp-quality.md), [Scatter](../qualities/scatter-quality.md) |
 
 ## Description
 

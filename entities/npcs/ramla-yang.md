@@ -3,7 +3,7 @@ title: "Ramla Yang"
 slug: ramla-yang
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [npc, outlaws-and-renegades, line-bc]
 sources:
@@ -26,7 +26,7 @@ sources:
 
 **Wounds:** 15
 
-**Armour:** Common Craftsmanship [Mesh Vest](../armour/mesh-vest.md) (Body 4)
+**Armour:** [Common Craftsmanship](../qualities/craftsmanship.md) [Mesh Vest](../armour/mesh-vest.md) (Body 4)
 
 **Total TB:** 5
 
@@ -40,11 +40,11 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Common Craftsmanship Eviscerator | 1d10+18 R | 5 | Tearing, Unwieldy, Roll of 96-00 to hit means the wielder hits himself |
+| Common Craftsmanship Eviscerator | 1d10+18 R | 5 | [Tearing](../qualities/tearing-quality.md), [Unwieldy](../qualities/unwieldy-quality.md), Roll of 96-00 to hit means the wielder hits himself |
 
 ### Special rules
 
-**Bionics:** Common Craftsmanship Bionic Eye with Preysense.
+**Bionics:** [Common Craftsmanship](../qualities/craftsmanship.md) Bionic Eye with Preysense.
 
 _Source: BC Hand of Corruption, p. 127_
 

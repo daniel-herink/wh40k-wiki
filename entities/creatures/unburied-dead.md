@@ -34,7 +34,7 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Begrimed Claws | 1d10+2 R | — | Primitive |
+| Begrimed Claws | 1d10+2 R | — | [Primitive](../qualities/primitive-quality.md) |
 
 _Source: DH1 Apostasy Gambit 1: The Black Sepulchre, p. 28_
 

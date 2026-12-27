@@ -41,7 +41,7 @@ sources:
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| Tymarch bears a concealed electro-flail | Melee | 1d10+4 I | 0 | Flexible, Shocking |
+| Tymarch bears a concealed electro-flail | Melee | 1d10+4 I | 0 | [Flexible](../qualities/flexible-quality.md), [Shocking](../qualities/shocking-quality.md) |
 
 _Source: BC Tome of Excess, p. 143_
 

@@ -3,7 +3,7 @@ title: "Deflect Shot"
 slug: deflect-shot
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-26
 lines: [dh1, dw, bc, ow]
 tags: [talent, line-dh1, line-dw, line-bc, line-ow]
 sources:
@@ -38,7 +38,7 @@ _Source: DW Core Rulebook, p. 116_
 
 ### Black Crusade
 
-The character’s weapons move with such speed that they can deflect thrown weapons and shots fired from primitive weapons. When the character is armed with a readied melee weapon they add his Weapon Skill Bonus to his armour points on all locations (even unarmed locations) when calculating Damage from hits from ranged weapons with the Primitive Special Quality or Thrown weapons.
+The character’s weapons move with such speed that they can deflect thrown weapons and shots fired from primitive weapons. When the character is armed with a readied melee weapon they add his Weapon Skill Bonus to his armour points on all locations (even unarmed locations) when calculating Damage from hits from ranged weapons with the [Primitive](../qualities/primitive-quality.md) Special Quality or Thrown weapons.
 
 _Source: BC Core Rulebook, p. 123_
 

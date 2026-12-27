@@ -59,8 +59,8 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Claws and teeth | 1d10+3 R | — | Primitive, Tearing |
-| [sword](../weapons/sword.md) | 1d10+3 R | 2 | Balanced, Toxic (1d10) |
+| Claws and teeth | 1d10+3 R | — | [Primitive](../qualities/primitive-quality.md), [Tearing](../qualities/tearing-quality.md) |
+| [sword](../weapons/sword.md) | 1d10+3 R | 2 | [Balanced](../qualities/balanced-quality.md), [Toxic](../qualities/toxic-quality.md) (1d10) |
 
 #### Special rules
 
@@ -96,7 +96,7 @@ _Source: DH1 Core Rulebook, p. 355_
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Claws and Teeth | 1d10+3 | — | Primitive |
+| Claws and Teeth | 1d10+3 | — | [Primitive](../qualities/primitive-quality.md) |
 
 _Source: DH1 Shattered Hope, p. 27_
 
@@ -148,8 +148,8 @@ _Source: DH1 Shattered Hope, p. 27_
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| [Plaguesword](../weapons/plague-sword.md) | Melee | 1d10+13 | 1 | Toxic |
-| Claws | Melee | 1d10+8 | 2 | Toxic |
+| [Plaguesword](../weapons/plague-sword.md) | Melee | 1d10+13 | 1 | [Toxic](../qualities/toxic-quality.md) |
+| Claws | Melee | 1d10+8 | 2 | [Toxic](../qualities/toxic-quality.md) |
 
 #### Special rules
 
@@ -187,8 +187,8 @@ _Source: RT The Navis Primer, p. 142_
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| [Plaguesword](../weapons/plague-sword.md) | 1d10+13 | 1 | Felling 1, Toxic |
-| Claws | 1d10+8 | 2 | Toxic |
+| [Plaguesword](../weapons/plague-sword.md) | 1d10+13 | 1 | [Felling](../qualities/felling-quality.md) 1, [Toxic](../qualities/toxic-quality.md) |
+| Claws | 1d10+8 | 2 | [Toxic](../qualities/toxic-quality.md) |
 
 #### Special rules
 
@@ -230,8 +230,8 @@ _Source: DW Mark of the Xenos, p. 113_
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Teeth | 1d10+10 R | — | Tearing, Toxic |
-| [Plague Sword](../weapons/plague-sword.md) | 1d10+12 R | — | Balanced, Tearing, Toxic |
+| Teeth | 1d10+10 R | — | [Tearing](../qualities/tearing-quality.md), [Toxic](../qualities/toxic-quality.md) |
+| [Plague Sword](../weapons/plague-sword.md) | 1d10+12 R | — | [Balanced](../qualities/balanced-quality.md), [Tearing](../qualities/tearing-quality.md), [Toxic](../qualities/toxic-quality.md) |
 
 #### Special rules
 
@@ -275,8 +275,8 @@ _Source: DW Rising Tempest, p. 135_
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Claws and teeth | 1d10+7 R | — | Primitive (6), Tearing, Toxic |
-| [Plague Sword](../weapons/plague-sword.md) | 1d10+8 R | 4 | Balanced, Toxic [2] |
+| Claws and teeth | 1d10+7 R | — | [Primitive](../qualities/primitive-quality.md) (6), [Tearing](../qualities/tearing-quality.md), [Toxic](../qualities/toxic-quality.md) |
+| [Plague Sword](../weapons/plague-sword.md) | 1d10+8 R | 4 | [Balanced](../qualities/balanced-quality.md), [Toxic](../qualities/toxic-quality.md) [2] |
 
 #### Special rules
 
@@ -325,8 +325,8 @@ _Source: BC Core Rulebook, p. 356–357_
 
 | Weapon | Class | Range | RoF | Damage | Pen | Special |
 |---|---|---|---|---|---|---|
-| Vomit Attack | Pistol | 5m | S/–/– | 1d10+2 (E) | 2 | Corrosive, Spray, Toxic (2) |
-| [Plague Sword](../weapons/plague-sword.md) | Melee | — | — | 1d10+13 (R) | 0 | Toxic (2) |
+| Vomit Attack | Pistol | 5m | S/–/– | 1d10+2 (E) | 2 | [Corrosive](../qualities/corrosive-quality.md), [Spray](../qualities/spray-quality.md), [Toxic](../qualities/toxic-quality.md) (2) |
+| [Plague Sword](../weapons/plague-sword.md) | Melee | — | — | 1d10+13 (R) | 0 | [Toxic](../qualities/toxic-quality.md) (2) |
 
 _Source: DH2 Core Rulebook, p. 416_
 

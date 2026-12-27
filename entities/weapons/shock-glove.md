@@ -3,7 +3,7 @@ title: "Shock Glove"
 slug: shock-glove
 type: weapon
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [rt, ow]
 tags: [weapon, line-rt, line-ow]
 sources:
@@ -18,8 +18,8 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|
-| RT Core Rulebook | 132 | official | Melee | — | 1d10 I | 0 | Shocking | 1.5 kg | Rare |
-| OW Hammer of the Emperor | 119 | official | Melee | — | 1d10 I | 0 | Shocking | 1 kg | Extremely Rare |
+| RT Core Rulebook | 132 | official | Melee | — | 1d10 I | 0 | [Shocking](../qualities/shocking-quality.md) | 1.5 kg | Rare |
+| OW Hammer of the Emperor | 119 | official | Melee | — | 1d10 I | 0 | [Shocking](../qualities/shocking-quality.md) | 1 kg | Extremely Rare |
 
 ## Description
 

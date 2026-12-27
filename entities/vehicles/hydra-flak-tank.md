@@ -36,9 +36,9 @@ sources:
 
 | Weapon | Mounting | Facing | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|---|
-| Hydra autocannons | Turret | — | 1500m | S/–/6 | 3d10+8 I | 6 | 200 | 4 Full | Reliable, Tearing, Twin-Linked |
-| [Heavy bolter](../weapons/heavy-bolter.md) † | Hull | Front | 150m | –/–/6 | 1d10+8 X | 5 | 60 | Full | Tearing |
-| [Heavy flamer](../weapons/heavy-flamer.md) † | Hull | Front | 30m | S/–/– | 1d10+5 E | 4 | 20 | 2 Full | Flame, Spray |
+| Hydra autocannons | Turret | — | 1500m | S/–/6 | 3d10+8 I | 6 | 200 | 4 Full | [Reliable](../qualities/reliable-quality.md), [Tearing](../qualities/tearing-quality.md), [Twin-Linked](../qualities/twin-linked-quality.md) |
+| [Heavy bolter](../weapons/heavy-bolter.md) † | Hull | Front | 150m | –/–/6 | 1d10+8 X | 5 | 60 | Full | [Tearing](../qualities/tearing-quality.md) |
+| [Heavy flamer](../weapons/heavy-flamer.md) † | Hull | Front | 30m | S/–/– | 1d10+5 E | 4 | 20 | 2 Full | [Flame](../qualities/flame-quality.md), [Spray](../qualities/spray-quality.md) |
 
 † Hull mounted weapon (choose one of the following).
 
@@ -47,7 +47,7 @@ sources:
 | Weapon | Mounting | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
 | [Heavy stubber](../weapons/heavy-stubber.md) † | Pintle | 100m | –/–/8 | 1d10+4 I | 3 | 75 | 2 Full | — |
-| [Storm bolter](../weapons/storm-bolter.md) † | Pintle | 90m | S/2/4 | 1d10+5 X | 4 | 60 | Full | Storm, Tearing |
+| [Storm bolter](../weapons/storm-bolter.md) † | Pintle | 90m | S/2/4 | 1d10+5 X | 4 | 60 | Full | [Storm](../qualities/storm-quality.md), [Tearing](../qualities/tearing-quality.md) |
 
 † The Hydra may take one pintle-mounted weapon mounted at the front of the vehicle (choose one of the following).
 

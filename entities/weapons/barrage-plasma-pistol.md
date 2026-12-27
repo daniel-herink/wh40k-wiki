@@ -3,7 +3,7 @@ title: "Barrage Plasma Pistol"
 slug: barrage-plasma-pistol
 type: weapon
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dw]
 tags: [weapon, line-dw]
 sources:
@@ -17,7 +17,7 @@ class: ["Pistol"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DW Rites of Battle | 142 | official | Pistol | 40m | S/3/– | 1d10+6 E | 8 | 9 | 3 Full | Overheats, Volatile | 7 kg | 32 | Famed |
+| DW Rites of Battle | 142 | official | Pistol | 40m | S/3/– | 1d10+6 E | 8 | 9 | 3 Full | [Overheats](../qualities/overheats-quality.md), [Volatile](../qualities/volatile-quality.md) | 7 kg | 32 | Famed |
 
 ## Description
 

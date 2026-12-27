@@ -38,11 +38,11 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| Expulsus [Flamer](../weapons/flamer.md) | Basic | 30m | S/–/– | 1d10+5 E | 3 | 20 | 2 Full | Flame |
-| Rend-Pattern Shotgun | Basic | 40m | –/2/4 | 1d10+5 I | 0 | 30 | 1 Full | Scatter, Tearing |
+| Expulsus [Flamer](../weapons/flamer.md) | Basic | 30m | S/–/– | 1d10+5 E | 3 | 20 | 2 Full | [Flame](../qualities/flame-quality.md) |
+| Rend-Pattern Shotgun | Basic | 40m | –/2/4 | 1d10+5 I | 0 | 30 | 1 Full | [Scatter](../qualities/scatter-quality.md), [Tearing](../qualities/tearing-quality.md) |
 | Mono-Blade Attachment | Melee | — | — | 1d5+10 R | 0 | — | — | Mono |
-| Flechette Charges | — | — | S/–/– | 1d10+6 X | 0 | — | — | Grenade, SBx3m, Blast [3], Tearing |
-| [Shield](../weapons/shield.md) | Melee | — | — | — | — | — | — | 1d5+10 I: Pen 0, Defensive, Primitive |
+| Flechette Charges | — | — | S/–/– | 1d10+6 X | 0 | — | — | Grenade, SBx3m, [Blast](../qualities/blast-quality.md) [3], [Tearing](../qualities/tearing-quality.md) |
+| [Shield](../weapons/shield.md) | Melee | — | — | — | — | — | — | 1d5+10 I: Pen 0, [Defensive](../qualities/defensive-quality.md), [Primitive](../qualities/primitive-quality.md) |
 
 ### Special rules
 

@@ -3,7 +3,7 @@ title: "C\u2019tan Shard of Kalugura"
 slug: ctan-shard-of-kalugura
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [creature, necrons, line-bc]
 sources:
@@ -38,14 +38,14 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| Fists | — | — | 2d10+17 I | 6 | — | — | Deadly Natural Weapons, Power Field |
-| Transdimensional Thunderbolt | 75m | S/–/– | 3d10+10 | 8 | — | — | Concussive (3), Haywire (4), Recharge |
+| Fists | — | — | 2d10+17 I | 6 | — | — | Deadly Natural Weapons, [Power Field](../qualities/power-field-quality.md) |
+| Transdimensional Thunderbolt | 75m | S/–/– | 3d10+10 | 8 | — | — | [Concussive](../qualities/concussive-quality.md) (3), [Haywire](../qualities/haywire-quality.md) (4), [Recharge](../qualities/recharge-quality.md) |
 
 ### Special rules
 
 **Necrodermis:** The C’tan Shard is bound by a living metal Necrodermis that both protects and contains its essence. This grants the C’tan its Regeneration Trait and also provides it with more potent protection. This works as a force field as described on page 178 of the Black Crusade Core Rulebook with a Protection Rating of 50.
 
-**Entropic Touch:** The merest touch of the C’tan Shard’s blasphemous, living metal Necrodermis destroys the molecular bonds in lesser metals and alloys, causing them to break down and eventually crumble into dust. When parrying an attacker’s weapon, the C’tan Shard may, instead of dealing damage, use its counter attack to damage its opponent’s weapon. If the Counter Attack Test is successful, the opponent’s weapon sees its Craftsmanship Rating reduced by one step. Once a weapon is reduced to Poor Craftsmanship, or if it began the combat at that Craftsmanship Rating, a subsequent Entropic Touch Attack shatters the weapon, destroying it outright. The C’tan Shard can also target ranged weapons with its Entropic Touch attack. This requires the creature to make a successful Melee Attack against the weapon, and has the same effect as it does against melee weapons with the added effect of granting the weapon the Unreliable Trait after the first successful attack. In addition, the attack can be used against armour and even cover. When used against armour, the armour loses one Armour Point for every successful attack until its AP are exhausted and the armour becomes useless. When used against cover, attacks that penetrate the cover’s AP reduce the cover’s total AP by half the C’tan Shard’s WS Bonus.
+**Entropic Touch:** The merest touch of the C’tan Shard’s blasphemous, living metal Necrodermis destroys the molecular bonds in lesser metals and alloys, causing them to break down and eventually crumble into dust. When parrying an attacker’s weapon, the C’tan Shard may, instead of dealing damage, use its counter attack to damage its opponent’s weapon. If the Counter Attack Test is successful, the opponent’s weapon sees its Craftsmanship Rating reduced by one step. Once a weapon is reduced to [Poor Craftsmanship](../qualities/craftsmanship.md), or if it began the combat at that Craftsmanship Rating, a subsequent Entropic Touch Attack shatters the weapon, destroying it outright. The C’tan Shard can also target ranged weapons with its Entropic Touch attack. This requires the creature to make a successful Melee Attack against the weapon, and has the same effect as it does against melee weapons with the added effect of granting the weapon the Unreliable Trait after the first successful attack. In addition, the attack can be used against armour and even cover. When used against armour, the armour loses one Armour Point for every successful attack until its AP are exhausted and the armour becomes useless. When used against cover, attacks that penetrate the cover’s AP reduce the cover’s total AP by half the C’tan Shard’s WS Bonus.
 
 **Immune to Natural Law:** The C’tan Shard’s very existence is anathema to natural law and it is not bound by petty rules such as gravity or the solidity of matter. The C’tan Shard ignores penalties for difficult terrain and can move through material such as solid rock without penalty (use its Hover speed). The C’tan always Hovers when it moves.
 

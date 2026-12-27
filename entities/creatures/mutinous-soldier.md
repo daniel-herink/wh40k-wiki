@@ -3,7 +3,7 @@ title: "Mutinous Soldier"
 slug: mutinous-soldier
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [rt]
 tags: [creature, outlaws-and-renegades, line-rt]
 sources:
@@ -37,7 +37,7 @@ sources:
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
 | Worn-down [lasgun](../weapons/lasgun.md) | — | 60m | S/3/– | 1d10+3 E | 0 | 30 | Full | — |
-| compound bow | Basic | 30m | S/–/– | 1d10 R | 0 | 1 | Half | Accurate, Reliable |
+| compound bow | Basic | 30m | S/–/– | 1d10 R | 0 | 1 | Half | [Accurate](../qualities/accurate-quality.md), [Reliable](../qualities/reliable-quality.md) |
 | improvised hand weapon | — | — | — | 1d5+3 R | 0 | — | — | — |
 
 ### Special rules

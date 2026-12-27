@@ -3,7 +3,7 @@ title: "Graviton Singularity Cannon"
 slug: graviton-singularity-cannon
 type: weapon
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt]
 tags: [weapon, line-rt, fan-made]
 authority: fan
@@ -20,7 +20,7 @@ class: ["Knight"]
 
 | Source | Page | Authority | Mode | Class | Range | RoF | Dam | Pen | Special | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|
-| RT The Fringe is Yours | 95 | fan | – | Knight | 250m | S/-/- | 3d10+10I | 12 | Blast (10), Armorbane, Collapsing Singularity | Unique |
+| RT The Fringe is Yours | 95 | fan | – | Knight | 250m | S/-/- | 3d10+10I | 12 | [Blast](../qualities/blast-quality.md) (10), [Armorbane](../qualities/armorbane-quality.md), Collapsing Singularity | Unique |
 
 ## Description
 

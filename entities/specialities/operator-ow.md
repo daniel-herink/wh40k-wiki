@@ -3,7 +3,7 @@ title: "Operator (OW)"
 slug: operator-ow
 type: ow-speciality
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [ow]
 tags: [speciality, guardsman, line-ow]
 sources:
@@ -25,7 +25,7 @@ Only War [Guardsman speciality](specialities.md).
 
 **Starting Talents:** [Technical Knock](../talents/technical-knock.md), [Weapon Training](../talents/weapon-training.md) (Las or Solid Projectile, Low-Tech).
 
-**Specialist Equipment:** Auspex/scanner, Common Craftsmanship mind impulse unit, combi–tool, data– slate, lascutter.
+**Specialist Equipment:** Auspex/scanner, [Common Craftsmanship](../qualities/craftsmanship.md) mind impulse unit, combi–tool, data– slate, lascutter.
 
 **Wounds:** 6+1d5
 

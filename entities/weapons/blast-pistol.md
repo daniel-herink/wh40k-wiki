@@ -3,7 +3,7 @@ title: "Blast Pistol"
 slug: blast-pistol
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -18,8 +18,8 @@ class: ["Pistol"]
 
 | Source | Page | Authority | Mode | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT The Soul Reaver | 111 | official | — | Pistol | 20m | S/–/– | 2d10+5 X | 16 | 6 | 3 Full | Felling (1), Proven (2) | 2 kg | Rare |
-| RT The Fringe is Yours | 129 | fan | – | Pistol | 15m | S/-/- | 2d10+3E | 0 | 5 | 2 Full | LVS, Twin-Linked, Overheats | — | Extremely Rare |
+| RT The Soul Reaver | 111 | official | — | Pistol | 20m | S/–/– | 2d10+5 X | 16 | 6 | 3 Full | [Felling](../qualities/felling-quality.md) (1), [Proven](../qualities/proven-quality.md) (2) | 2 kg | Rare |
+| RT The Fringe is Yours | 129 | fan | – | Pistol | 15m | S/-/- | 2d10+3E | 0 | 5 | 2 Full | LVS, [Twin-Linked](../qualities/twin-linked-quality.md), [Overheats](../qualities/overheats-quality.md) | — | Extremely Rare |
 
 ## Description
 

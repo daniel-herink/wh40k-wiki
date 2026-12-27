@@ -36,7 +36,7 @@ sources:
 
 | Weapon | Mounting | Facing | Class | Damage | Pen | Special |
 |---|---|---|---|---|---|---|
-| Rotary power cutters/melta-cutter | Fixed | Forward | Melee | 3d10+20 R | 16 | Concussive [2], Felling [4], Tearing, Unwieldy |
+| Rotary power cutters/melta-cutter | Fixed | Forward | Melee | 3d10+20 R | 16 | [Concussive](../qualities/concussive-quality.md) [2], [Felling](../qualities/felling-quality.md) [4], [Tearing](../qualities/tearing-quality.md), [Unwieldy](../qualities/unwieldy-quality.md) |
 
 ### Special rules
 

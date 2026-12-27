@@ -19,9 +19,9 @@ class: ["Pistol"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 Core Rulebook | 132 | official | Pistol | 30m | S/–/– | — | 0 | 1 | Full | Snare | 3.5 kg | 1,200 | Rare |
-| RT Into the Storm | 121 | official | Pistol | 30m | S/–/– | — | 0 | 1 | Full | Snare | 3.5 kg | — | Rare |
-| DH2 Core Rulebook | 154 | official | Pistol | 30m | S/–/– | — | 0 | 1 | Full | Snare (0) | 3.5 kg | — | Very Rare |
+| DH1 Core Rulebook | 132 | official | Pistol | 30m | S/–/– | — | 0 | 1 | Full | [Snare](../qualities/snare-quality.md) | 3.5 kg | 1,200 | Rare |
+| RT Into the Storm | 121 | official | Pistol | 30m | S/–/– | — | 0 | 1 | Full | [Snare](../qualities/snare-quality.md) | 3.5 kg | — | Rare |
+| DH2 Core Rulebook | 154 | official | Pistol | 30m | S/–/– | — | 0 | 1 | Full | [Snare](../qualities/snare-quality.md) (0) | 3.5 kg | — | Very Rare |
 
 ## Description
 

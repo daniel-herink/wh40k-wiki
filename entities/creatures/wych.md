@@ -56,10 +56,10 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Splinter pistol](../weapons/splinter-pistol.md) | Pistol | 30m | S/3/– | 1d10+2 R | 3 | 120 | 2 Full | Toxic |
+| [Splinter pistol](../weapons/splinter-pistol.md) | Pistol | 30m | S/3/– | 1d10+2 R | 3 | 120 | 2 Full | [Toxic](../qualities/toxic-quality.md) |
 | or | Melee | — | — | 1d5+4 R | 2 | — | — | — |
-| [wych knife](../weapons/wych-knife.md) | Melee | — | — | 1d10+4 R | 3 | — | — | Razor-Sharp |
-| unarmed attacks | Melee | — | — | 1d10+1 R | — | — | — | Primitive |
+| [wych knife](../weapons/wych-knife.md) | Melee | — | — | 1d10+4 R | 3 | — | — | [Razor-Sharp](../qualities/razor-sharp-quality.md) |
+| unarmed attacks | Melee | — | — | 1d10+1 R | — | — | — | [Primitive](../qualities/primitive-quality.md) |
 
 _Source: RT The Soul Reaver, p. 125_
 
@@ -99,13 +99,13 @@ _Source: RT The Soul Reaver, p. 125_
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| Poisoned Arena Blade | Melee | — | — | 1d10+3 R | 3 | — | — | Crippling [2], Razor Sharp, Toxic [4] |
-| [splinter pistol](../weapons/splinter-pistol.md) | Pistol | 30m | S/3/5 | 1d10+2 R | 3 | 40 | 2 Full | Toxic [4] |
-| [shardnet](../weapons/shardnet.md) | Melee | 2m | — | 1d5+3 R | 0 | — | — | Flexible, Snare [3] |
-| [impaler](../weapons/impaler.md) | Melee | 2m | — | 1d10+3 R | 3 | — | — | Proven [4], Tearing |
-| hydra gauntlets | Melee | — | — | 1d10+3 R | 2 | — | — | Razor Sharp, Toxic [2] |
-| [razor flail](../weapons/razorflail.md) | Melee | 3m | — | 1d10+3 R | 4 | — | — | Flexible, Razor Sharp, Crippling [4] |
-| [agoniser](../weapons/agoniser.md) | Melee | 3m | — | 1d10+7 R | 6 | — | — | Flexible, Shocking, Tearing |
+| Poisoned Arena Blade | Melee | — | — | 1d10+3 R | 3 | — | — | [Crippling](../qualities/crippling-quality.md) [2], [Razor Sharp](../qualities/razor-sharp-quality.md), [Toxic](../qualities/toxic-quality.md) [4] |
+| [splinter pistol](../weapons/splinter-pistol.md) | Pistol | 30m | S/3/5 | 1d10+2 R | 3 | 40 | 2 Full | [Toxic](../qualities/toxic-quality.md) [4] |
+| [shardnet](../weapons/shardnet.md) | Melee | 2m | — | 1d5+3 R | 0 | — | — | [Flexible](../qualities/flexible-quality.md), [Snare](../qualities/snare-quality.md) [3] |
+| [impaler](../weapons/impaler.md) | Melee | 2m | — | 1d10+3 R | 3 | — | — | [Proven](../qualities/proven-quality.md) [4], [Tearing](../qualities/tearing-quality.md) |
+| hydra gauntlets | Melee | — | — | 1d10+3 R | 2 | — | — | [Razor Sharp](../qualities/razor-sharp-quality.md), [Toxic](../qualities/toxic-quality.md) [2] |
+| [razor flail](../weapons/razorflail.md) | Melee | 3m | — | 1d10+3 R | 4 | — | — | [Flexible](../qualities/flexible-quality.md), [Razor Sharp](../qualities/razor-sharp-quality.md), [Crippling](../qualities/crippling-quality.md) [4] |
+| [agoniser](../weapons/agoniser.md) | Melee | 3m | — | 1d10+7 R | 6 | — | — | [Flexible](../qualities/flexible-quality.md), [Shocking](../qualities/shocking-quality.md), [Tearing](../qualities/tearing-quality.md) |
 
 #### Special rules
 
@@ -151,12 +151,12 @@ _Source: BC Tome of Excess, p. 97_
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Splinter pistol](../weapons/splinter-pistol.md) | Pistol | 30m | S/3/5 | 1d10+2 R | 3 | 50 | 2 full | Toxic [1] |
-| [wych knife](../weapons/wych-knife.md) | Melee | — | — | 1d5+5 R | 0 | — | — | Balanced |
-| [razorflails](../weapons/razorflail.md) | Melee | — | — | 1d10+5 R | 2 | — | — | Flexible |
+| [Splinter pistol](../weapons/splinter-pistol.md) | Pistol | 30m | S/3/5 | 1d10+2 R | 3 | 50 | 2 full | [Toxic](../qualities/toxic-quality.md) [1] |
+| [wych knife](../weapons/wych-knife.md) | Melee | — | — | 1d5+5 R | 0 | — | — | [Balanced](../qualities/balanced-quality.md) |
+| [razorflails](../weapons/razorflail.md) | Melee | — | — | 1d10+5 R | 2 | — | — | [Flexible](../qualities/flexible-quality.md) |
 | [hydra gauntlets](../weapons/hydra-gauntlets.md) | Melee | — | — | 1d10+3 | 2 | — | — | Threshing |
-| [impaler](../weapons/impaler.md) | Melee | — | — | 1d10+3 R | 0 | — | — | Toxic [2] |
-| [shardnet](../weapons/shardnet.md) | Melee | — | — | 1d5+3 R | 0 | — | — | Snare [2] |
+| [impaler](../weapons/impaler.md) | Melee | — | — | 1d10+3 R | 0 | — | — | [Toxic](../qualities/toxic-quality.md) [2] |
+| [shardnet](../weapons/shardnet.md) | Melee | — | — | 1d5+3 R | 0 | — | — | [Snare](../qualities/snare-quality.md) [2] |
 
 #### Special rules
 
@@ -201,8 +201,8 @@ _Source: OW Core Rulebook, p. 357_
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| [Razorflail](../weapons/razorflail.md) | Melee | 1d10+11 (R) | 2 | Flexible |
-| Hydra Gauntlet | Melee | 1d10+9 (R) | 0 | Tearing |
+| [Razorflail](../weapons/razorflail.md) | Melee | 1d10+11 (R) | 2 | [Flexible](../qualities/flexible-quality.md) |
+| Hydra Gauntlet | Melee | 1d10+9 (R) | 0 | [Tearing](../qualities/tearing-quality.md) |
 
 #### Special rules
 

@@ -3,7 +3,7 @@ title: "The Headsman of Cellebos"
 slug: the-headsman-of-cellebos
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [npc, chaos-space-marines, line-dw]
 sources:
@@ -36,8 +36,8 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| [Astartes Bolt Pistol](../weapons/astartes-bolt-pistol.md) | 30m | S/3/– | 2d10+5 X | 5 | 12 | Full | Tearing |
-| The Headsman’s Chainaxe | — | — | 2d10+15 R | 5 | — | — | Tearing |
+| [Astartes Bolt Pistol](../weapons/astartes-bolt-pistol.md) | 30m | S/3/– | 2d10+5 X | 5 | 12 | Full | [Tearing](../qualities/tearing-quality.md) |
+| The Headsman’s Chainaxe | — | — | 2d10+15 R | 5 | — | — | [Tearing](../qualities/tearing-quality.md) |
 
 ### Special rules
 

@@ -3,7 +3,7 @@ title: "Spine Fist"
 slug: spine-fist
 type: weapon
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dw]
 tags: [weapon, line-dw]
 sources:
@@ -17,7 +17,7 @@ class: ["Pistol"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special |
 |---|---|---|---|---|---|---|---|---|---|---|
-| DW Mark of the Xenos | 35 | official | Pistol | 25m | Special† | 1d10 R | 4 | — | — | Twin-linked |
+| DW Mark of the Xenos | 35 | official | Pistol | 25m | Special† | 1d10 R | 4 | — | — | [Twin-linked](../qualities/twin-linked-quality.md) |
 
 ## Description
 

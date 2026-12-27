@@ -38,7 +38,7 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Special |
 |---|---|---|---|---|---|---|
-| Web Blasts | Basic | 20m | S/–/– | 1d10 (I) | 0 | Snare (1) |
+| Web Blasts | Basic | 20m | S/–/– | 1d10 (I) | 0 | [Snare](../qualities/snare-quality.md) (1) |
 | Mandibles | Melee | — | — | 1d10+4 (R) | 1 | Rending |
 
 _Source: DH2 Enemies Without, p. 101_

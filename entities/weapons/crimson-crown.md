@@ -3,7 +3,7 @@ title: "Crimson Crown"
 slug: crimson-crown
 type: weapon
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -17,7 +17,7 @@ class: ["Thrown"]
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|
-| RT Into the Storm | 124 | official | Thrown | SBx4 | 1d10+2 R | 2 | Tearing | 0.5 kg | Very Rare |
+| RT Into the Storm | 124 | official | Thrown | SBx4 | 1d10+2 R | 2 | [Tearing](../qualities/tearing-quality.md) | 0.5 kg | Very Rare |
 
 ## Description
 

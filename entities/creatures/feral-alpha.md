@@ -32,6 +32,6 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Wicked Club | 1d10+6 R | 3 | Primitive |
+| Wicked Club | 1d10+6 R | 3 | [Primitive](../qualities/primitive-quality.md) |
 
 _Source: DH1 Apostasy Gambit 2: Church of the Damned, p. 40_

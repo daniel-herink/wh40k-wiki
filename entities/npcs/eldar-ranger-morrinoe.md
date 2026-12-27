@@ -40,8 +40,8 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| Eldar Long Rifle | Basic | 250m | S/–/– | 1d10+12 (E) | 2 | 18 | 1 Full | Accurate, Felling (2), Reliable |
-| [Shuriken Pistol](../weapons/shuriken-pistol.md) | Pistol | 30m | S/3/– | 1d10+4 (R) | 3 | 50 | 1 Full | Razor Sharp, Reliable |
+| Eldar Long Rifle | Basic | 250m | S/–/– | 1d10+12 (E) | 2 | 18 | 1 Full | [Accurate](../qualities/accurate-quality.md), [Felling](../qualities/felling-quality.md) (2), [Reliable](../qualities/reliable-quality.md) |
+| [Shuriken Pistol](../weapons/shuriken-pistol.md) | Pistol | 30m | S/3/– | 1d10+4 (R) | 3 | 50 | 1 Full | [Razor Sharp](../qualities/razor-sharp-quality.md), [Reliable](../qualities/reliable-quality.md) |
 
 ### Special rules
 

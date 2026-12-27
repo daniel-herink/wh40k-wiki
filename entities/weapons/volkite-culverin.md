@@ -3,7 +3,7 @@ title: "Volkite Culverin"
 slug: volkite-culverin
 type: weapon
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt]
 tags: [weapon, line-rt, fan-made]
 authority: fan
@@ -21,8 +21,8 @@ class: ["Heavy"]
 
 | Source | Page | Authority | Mode | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT The Fringe is Yours | 95 | fan | – | Heavy | 280m | S/2/4 | 2d10+9E | 4 | — | — | Deflagrate | Extremely Rare |
-| RT The Fringe is Yours | 129 | fan | – | Heavy | 280m | S/2/4 | 2d10+9E | 4 | 40 | 5 Full | Deflagrate | Extremely Rare |
+| RT The Fringe is Yours | 95 | fan | – | Heavy | 280m | S/2/4 | 2d10+9E | 4 | — | — | [Deflagrate](../qualities/deflagrate-quality.md) | Extremely Rare |
+| RT The Fringe is Yours | 129 | fan | – | Heavy | 280m | S/2/4 | 2d10+9E | 4 | 40 | 5 Full | [Deflagrate](../qualities/deflagrate-quality.md) | Extremely Rare |
 
 ## Description
 

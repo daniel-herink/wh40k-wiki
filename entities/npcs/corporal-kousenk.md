@@ -3,7 +3,7 @@ title: "Corporal Kousenk"
 slug: corporal-kousenk
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [ow]
 tags: [npc, people-of-the-imperium, line-ow]
 sources:
@@ -40,11 +40,11 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Shotgun](../weapons/shotgun.md) | Basic | 30m | S/–/– | 1d10+4 I | 0 | 8 | 2 Full | Scatter |
-| [laspistol](../weapons/laspistol.md) | Pistol | 30m | S/2/– | 1d10+2 E | 0 | 30 | Half | Reliable |
-| [chainsword](../weapons/chainsword.md) | Melee | — | — | 1d10+6 R | 2 | — | — | Balanced, Tearing |
-| [frag grenades](../gear/grenades-and-missiles.md#frag-grenade) | Thrown | 9m | S/–/– | 2d10 X | 0 | 1 | — | Blast [3] |
-| smoke grenades | Thrown | 9m | S/–/– | — | 0 | 1 | — | No Damage, Smoke [6] |
+| [Shotgun](../weapons/shotgun.md) | Basic | 30m | S/–/– | 1d10+4 I | 0 | 8 | 2 Full | [Scatter](../qualities/scatter-quality.md) |
+| [laspistol](../weapons/laspistol.md) | Pistol | 30m | S/2/– | 1d10+2 E | 0 | 30 | Half | [Reliable](../qualities/reliable-quality.md) |
+| [chainsword](../weapons/chainsword.md) | Melee | — | — | 1d10+6 R | 2 | — | — | [Balanced](../qualities/balanced-quality.md), [Tearing](../qualities/tearing-quality.md) |
+| [frag grenades](../gear/grenades-and-missiles.md#frag-grenade) | Thrown | 9m | S/–/– | 2d10 X | 0 | 1 | — | [Blast](../qualities/blast-quality.md) [3] |
+| smoke grenades | Thrown | 9m | S/–/– | — | 0 | 1 | — | No Damage, [Smoke](../qualities/smoke-quality.md) [6] |
 
 _Source: OW Final Testament, p. 135_
 

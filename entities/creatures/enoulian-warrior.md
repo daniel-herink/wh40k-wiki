@@ -3,7 +3,7 @@ title: "Enoulian Warrior"
 slug: enoulian-warrior
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dh1]
 tags: [creature, other-xenos, line-dh1]
 sources:
@@ -40,9 +40,9 @@ sources:
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
 | Acid Saliva | 3m | S/–/– | 1d5 R | 3 | — | — | — |
-| [Shard pistol](../weapons/shard-pistol.md) | 20m | S/–/– | 1d10+1 R | 1 | 100 | 2Full | Tearing |
-| [Shard rifle](../weapons/shard-rifle.md) | 70m | S/3/– | 1d10+2 I | 1 | 100 | 2Full | Tearing |
-| [whisper line](../weapons/whisper-line.md) | — | — | 1d10+7 R | 4 | — | — | Flexible, Tearing |
+| [Shard pistol](../weapons/shard-pistol.md) | 20m | S/–/– | 1d10+1 R | 1 | 100 | 2Full | [Tearing](../qualities/tearing-quality.md) |
+| [Shard rifle](../weapons/shard-rifle.md) | 70m | S/3/– | 1d10+2 I | 1 | 100 | 2Full | [Tearing](../qualities/tearing-quality.md) |
+| [whisper line](../weapons/whisper-line.md) | — | — | 1d10+7 R | 4 | — | — | [Flexible](../qualities/flexible-quality.md), [Tearing](../qualities/tearing-quality.md) |
 
 _Includes Strength Bonus._
 

@@ -3,7 +3,7 @@ title: "Hollow Man Exo-wrecker"
 slug: hollow-man-exo-wrecker
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [rt]
 tags: [creature, people-of-the-imperium, line-rt]
 sources:
@@ -37,7 +37,7 @@ sources:
 | Weapon | Range | RoF | Damage | Pen | Special |
 |---|---|---|---|---|---|
 | Thermic cutting torch | 10m | S/–/– | 2d10+10 E | — | pen 12, clip unlimited, reload – |
-| power cutter | — | — | 1d10+11 E | — | pen 5, power field, unwieldy |
+| power cutter | — | — | 1d10+11 E | — | pen 5, [power field](../qualities/power-field-quality.md), [unwieldy](../qualities/unwieldy-quality.md) |
 
 ### Special rules
 

@@ -3,7 +3,7 @@ title: "Angelus Bolter"
 slug: angelus-bolter
 type: weapon
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dw]
 tags: [weapon, line-dw]
 sources:
@@ -17,7 +17,7 @@ class: ["Basic"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DW First Founding | 98 | official | Basic | 50m | S/3/– | 1d10+9 X | 6 | 36 | 2 Full | Tearing | 16 kg | 25 | Respected |
+| DW First Founding | 98 | official | Basic | 50m | S/3/– | 1d10+9 X | 6 | 36 | 2 Full | [Tearing](../qualities/tearing-quality.md) | 16 kg | 25 | Respected |
 
 ## Description
 

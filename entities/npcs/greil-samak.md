@@ -46,8 +46,8 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| Custom [Laspistol](../weapons/laspistol.md) | Pistol | 20m | S/3/– | 1d10+3 (E) | 2 | 30 | Half | Reliable |
-| [Force Staff](../weapons/force-staff.md) | Melee | 3m | — | 1d10+5 (E) | 5 | — | — | Force |
+| Custom [Laspistol](../weapons/laspistol.md) | Pistol | 20m | S/3/– | 1d10+3 (E) | 2 | 30 | Half | [Reliable](../qualities/reliable-quality.md) |
+| [Force Staff](../weapons/force-staff.md) | Melee | 3m | — | 1d10+5 (E) | 5 | — | — | [Force](../qualities/force-quality.md) |
 
 _Source: DH2 Enemies Beyond, p. 97_
 

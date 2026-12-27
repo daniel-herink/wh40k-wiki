@@ -3,7 +3,7 @@ title: "Rogue Trader Companion"
 slug: rogue-trader-companion
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [rt]
 tags: [creature, people-of-the-imperium, line-rt]
 sources:
@@ -35,9 +35,9 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Special |
 |---|---|---|---|---|---|
-| [Bolt pistol](../weapons/bolt-pistol.md) | 30m | S/2/– | 1d10+5 X | — | pen 4, clip 8, reload full, tearing |
+| [Bolt pistol](../weapons/bolt-pistol.md) | 30m | S/2/– | 1d10+5 X | — | pen 4, clip 8, reload full, [tearing](../qualities/tearing-quality.md) |
 | compact [laspistol](../weapons/laspistol.md) | — | S/2/– | 1d10+2 I | — | 25 m, pen 0, clip 25, reload full |
-| [shock maul](../weapons/shock-maul.md) | — | — | 1d10+6 I | — | shocking |
+| [shock maul](../weapons/shock-maul.md) | — | — | 1d10+6 I | — | [shocking](../qualities/shocking-quality.md) |
 
 ### Special rules
 

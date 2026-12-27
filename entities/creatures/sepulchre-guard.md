@@ -3,7 +3,7 @@ title: "Sepulchre Guard"
 slug: sepulchre-guard
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [creature, people-of-the-imperium, line-dw]
 sources:
@@ -34,8 +34,8 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| Purgation-Pattern Lascarbine | 60m | S/3/– | 1d10+4 E | 0 | 40 | 1 Full | Reliable |
-| Guard Detail Pole-Axe | — | — | 1d10+7 R | 2 | — | — | Unbalanced |
+| Purgation-Pattern Lascarbine | 60m | S/3/– | 1d10+4 E | 0 | 40 | 1 Full | [Reliable](../qualities/reliable-quality.md) |
+| Guard Detail Pole-Axe | — | — | 1d10+7 R | 2 | — | — | [Unbalanced](../qualities/unbalanced-quality.md) |
 
 _Source: DW Rising Tempest, p. 122_
 

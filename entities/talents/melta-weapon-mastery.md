@@ -3,7 +3,7 @@ title: "Melta Weapon Mastery"
 slug: melta-weapon-mastery
 type: talent
 created: 2026-12-22
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [rt, ow]
 tags: [talent, line-rt, line-ow]
 sources:
@@ -24,7 +24,7 @@ sources:
 
 When engaging vehicles or war engines of flesh and blood, Imperial Guardsmen look to special weapons such as the meltagun to bring down these behemoths that their lasguns cannot fell. As such, mastering the use of the meltagun can be critical to the survival of not only the individual Guardsman assigned to wield it, but to his entire squad.
 
-Whenever this character makes an attack with a melta weapon (such as an inferno pistol, meltagun, and multi-melta), he deals +2 additional Penetration for every two Degrees of Success he scores on the Ballistic Skill Test beyond the first. This bonus applies after the doubling of Penetration for the Melta Quality whenever that Quality takes effect.
+Whenever this character makes an attack with a melta weapon (such as an inferno pistol, meltagun, and multi-melta), he deals +2 additional Penetration for every two Degrees of Success he scores on the Ballistic Skill Test beyond the first. This bonus applies after the doubling of Penetration for the [Melta](../qualities/melta-quality.md) Quality whenever that Quality takes effect.
 
 _Source: OW Hammer of the Emperor, p. 101_
 

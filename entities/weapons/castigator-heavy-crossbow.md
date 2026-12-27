@@ -3,7 +3,7 @@ title: "Castigator Heavy Crossbow"
 slug: castigator-heavy-crossbow
 type: weapon
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dh2]
 tags: [weapon, line-dh2]
 sources:
@@ -17,7 +17,7 @@ class: ["Heavy"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH2 Enemies Within | 44 | official | Heavy | 70m | S/–/– | 1d10+6 I | 1 | 14 | 2 Full | Concussive (2), Reliable | 12 kg | Scarce |
+| DH2 Enemies Within | 44 | official | Heavy | 70m | S/–/– | 1d10+6 I | 1 | 14 | 2 Full | [Concussive](../qualities/concussive-quality.md) (2), [Reliable](../qualities/reliable-quality.md) | 12 kg | Scarce |
 
 ## Description
 

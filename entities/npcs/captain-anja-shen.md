@@ -3,7 +3,7 @@ title: "Captain Anja Shen"
 slug: captain-anja-shen
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [rt]
 tags: [npc, people-of-the-imperium, line-rt]
 sources:
@@ -33,12 +33,12 @@ sources:
 
 **Talents:** [Air of Authority](../talents/air-of-authority.md), [Basic Weapon Training](../talents/basic-weapon-training.md) (Universal), [Concealed Cavity](../talents/concealed-cavity.md), [Decadence](../talents/decadence.md), [Exotic Weapon Training](../talents/exotic-weapon-training.md) (Digi-Laser), [Hatred](../talents/hatred.md) (Dark Eldar, Imperial Navy), [Iron Discipline](../talents/iron-discipline.md), [Jaded](../talents/jaded.md), [Light Sleeper](../talents/light-sleeper.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Primitive, Universal), [Nerves of Steel](../talents/nerves-of-steel.md), [Paranoia](../talents/paranoia.md), [Peer](../talents/peer.md) (Criminals), [Pistol Training](../talents/pistol-training.md) (Las, SP), [Resistance](../talents/resistance.md) (Fear), [Swift Attack](../talents/swift-attack.md)
 
-**Gear:** Good Craftsmanship bionic arm with small compartment, 3 digi-laser charge packs, one small effigy of Anyalra filled with sharp objects
+**Gear:** [Good Craftsmanship](../qualities/craftsmanship.md) bionic arm with small compartment, 3 digi-laser charge packs, one small effigy of Anyalra filled with sharp objects
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| Mono-sword | Melee | — | — | 1d10+3 R | 2 | — | — | Balanced |
-| concealed [digi-laser](../weapons/digital-weapons.md) | Pistol | 3m | S/–/– | 1d10+3 E | 7 | 1 | Full | Reliable |
+| Mono-sword | Melee | — | — | 1d10+3 R | 2 | — | — | [Balanced](../qualities/balanced-quality.md) |
+| concealed [digi-laser](../weapons/digital-weapons.md) | Pistol | 3m | S/–/– | 1d10+3 E | 7 | 1 | Full | [Reliable](../qualities/reliable-quality.md) |
 
 _Source: RT The Soul Reaver, p. 131_
 

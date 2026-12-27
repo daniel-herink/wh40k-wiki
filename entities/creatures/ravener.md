@@ -3,7 +3,7 @@ title: "Ravener"
 slug: ravener
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [creature, tyranids, line-dw]
 sources:
@@ -54,9 +54,9 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
 | [Scything Talons](../weapons/scything-talons.md) | — | — | 1d10+14 R | 3 | — | — | — |
-| [Rending Claws](../weapons/rending-claws.md) | — | — | 1d10+12 R | 5 | — | — | Razor Sharp |
-| [Devourer](../weapons/devourer.md) | 30m | –/–/6 | 1d10+6 R | 0 | — | — | Living Ammunition, Storm, Tearing |
-| [Death Spitter](../weapons/deathspitter.md) | 40m | S/3/– | 1d10+6 E | 4 | — | — | Living Ammunition, Tearing |
+| [Rending Claws](../weapons/rending-claws.md) | — | — | 1d10+12 R | 5 | — | — | [Razor Sharp](../qualities/razor-sharp-quality.md) |
+| [Devourer](../weapons/devourer.md) | 30m | –/–/6 | 1d10+6 R | 0 | — | — | [Living Ammunition](../qualities/living-ammunition-quality.md), [Storm](../qualities/storm-quality.md), [Tearing](../qualities/tearing-quality.md) |
+| [Death Spitter](../weapons/deathspitter.md) | 40m | S/3/– | 1d10+6 E | 4 | — | — | [Living Ammunition](../qualities/living-ammunition-quality.md), [Tearing](../qualities/tearing-quality.md) |
 | [Spine Fists](../weapons/spine-fist.md) | 20m | S/2/4 | 1d10+12 R | 2 | — | — | — |
 
 #### Special rules
@@ -114,7 +114,7 @@ _Source: DW Mark of the Xenos, p. 47–48_
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
 | [Scything Talons](../weapons/scything-talons.md) | Melee | — | — | 1d10+14 R | 3 | — | — | — |
-| [Devourer](../weapons/devourer.md) | Basic | 30m | –/–/6 | 1d10+6 R | 0 | — | — | Living Ammunition, Storm, Tearing |
+| [Devourer](../weapons/devourer.md) | Basic | 30m | –/–/6 | 1d10+6 R | 0 | — | — | [Living Ammunition](../qualities/living-ammunition-quality.md), [Storm](../qualities/storm-quality.md), [Tearing](../qualities/tearing-quality.md) |
 
 #### Special rules
 

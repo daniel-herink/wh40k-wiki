@@ -3,7 +3,7 @@ title: "Scorpion Chainsword"
 slug: scorpion-chainsword
 type: weapon
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt]
 tags: [weapon, line-rt, fan-made]
 authority: fan
@@ -21,8 +21,8 @@ class: ["Melee"]
 
 | Source | Page | Authority | Mode | Class | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|
-| RT Eldar Character Guide | 54 | fan | — | Melee | 1d10+3 R | 3 | Tearing, Balanced | 3 kg | Extremely Rare |
-| RT Fear and Loathing 1.5.2 | 87 | fan | – | Melee | 1d10+3R | 3 | Balanced, Tearing | — | Near Unique |
+| RT Eldar Character Guide | 54 | fan | — | Melee | 1d10+3 R | 3 | [Tearing](../qualities/tearing-quality.md), [Balanced](../qualities/balanced-quality.md) | 3 kg | Extremely Rare |
+| RT Fear and Loathing 1.5.2 | 87 | fan | – | Melee | 1d10+3R | 3 | [Balanced](../qualities/balanced-quality.md), [Tearing](../qualities/tearing-quality.md) | — | Near Unique |
 
 ## Description
 

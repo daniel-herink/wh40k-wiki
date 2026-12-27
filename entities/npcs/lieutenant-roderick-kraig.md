@@ -3,7 +3,7 @@ title: "Lieutenant Roderick Kraig"
 slug: lieutenant-roderick-kraig
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [ow]
 tags: [npc, outlaws-and-renegades, line-ow]
 sources:
@@ -40,10 +40,10 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Naval pistol](../weapons/naval-pistol.md) | Pistol | 20m | S/3/– | 1d10+4 I | 0 | 6 | Full | Tearing |
-| [chainsword](../weapons/chainsword.md) | Melee | — | — | 1d10+5 R | 2 | — | — | Balanced, Tearing |
+| [Naval pistol](../weapons/naval-pistol.md) | Pistol | 20m | S/3/– | 1d10+4 I | 0 | 6 | Full | [Tearing](../qualities/tearing-quality.md) |
+| [chainsword](../weapons/chainsword.md) | Melee | — | — | 1d10+5 R | 2 | — | — | [Balanced](../qualities/balanced-quality.md), [Tearing](../qualities/tearing-quality.md) |
 | [combat knife](../weapons/combat-knife.md) | Melee | — | — | 1d5+3 R | 0 | — | — | — |
-| [frag grenades](../gear/grenades-and-missiles.md#frag-grenade) | Thrown | 9m | S/–/– | 2d10 X | 0 | 1 | — | Blast [3] |
+| [frag grenades](../gear/grenades-and-missiles.md#frag-grenade) | Thrown | 9m | S/–/– | 2d10 X | 0 | 1 | — | [Blast](../qualities/blast-quality.md) [3] |
 
 _Source: OW No Surrender, p. 134_
 

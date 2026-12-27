@@ -39,8 +39,8 @@ sources:
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
 | Integrated Servo Fist | Melee | 1d10+6 I | 6 | — |
-| Integrated Chain Blade | Melee | 1d5+9 R | 2 | Tearing |
-| [Breacher](../weapons/breacher.md) | Melee | 1d10+11 R | 4 | Tearing |
+| Integrated Chain Blade | Melee | 1d5+9 R | 2 | [Tearing](../qualities/tearing-quality.md) |
+| [Breacher](../weapons/breacher.md) | Melee | 1d10+11 R | 4 | [Tearing](../qualities/tearing-quality.md) |
 
 ### Special rules
 

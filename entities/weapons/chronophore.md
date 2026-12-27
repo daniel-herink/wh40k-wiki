@@ -3,7 +3,7 @@ title: "Chronophore"
 slug: chronophore
 type: weapon
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt]
 tags: [weapon, line-rt, fan-made]
 authority: fan
@@ -20,7 +20,7 @@ class: ["Basic"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| RT Fear and Loathing 1.5.2 | 100 | fan | Basic | 100m | S/3/- | 2d10+8E | 8 | 36 | 2 Full | Deharmonization, Reliable | Near Unique |
+| RT Fear and Loathing 1.5.2 | 100 | fan | Basic | 100m | S/3/- | 2d10+8E | 8 | 36 | 2 Full | [Deharmonization](../qualities/deharmonization-quality.md), [Reliable](../qualities/reliable-quality.md) | Near Unique |
 
 ## Description
 

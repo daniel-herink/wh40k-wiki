@@ -41,13 +41,13 @@ sources:
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
 | Silenced [autopistol](../weapons/autopistol.md) with red-dot sight | 30m | S/–/6 | 1d10+2 I | 0 | 18 | Full | — |
-| MIU controlled shoulder rig with needle pistol | 30m | S/–/– | 1d10 R | 0 | 6 | Full | Accurate, Toxic |
+| MIU controlled shoulder rig with needle pistol | 30m | S/–/– | 1d10 R | 0 | 6 | Full | [Accurate](../qualities/accurate-quality.md), [Toxic](../qualities/toxic-quality.md) |
 | mono sword | — | — | 1d10+4 R | 2 | — | — | — |
 | mono knives | 3m | — | 1d5+4 R | 2 | — | — | — |
 | [frag grenades](../gear/grenades-and-missiles.md#frag-grenade) | — | — | — | — | — | — | — |
 | [blind grenades](../gear/grenades-and-missiles.md#blind-grenade) | — | — | — | — | — | — | — |
 | [krak grenade](../gear/grenades-and-missiles.md#krak-grenade) | — | — | — | — | — | — | — |
-| Natural unarmed attacks | — | — | 1d5+5 I | — | — | — | Primitive |
+| Natural unarmed attacks | — | — | 1d5+5 I | — | — | — | [Primitive](../qualities/primitive-quality.md) |
 
 _Includes Strength Bonus._
 

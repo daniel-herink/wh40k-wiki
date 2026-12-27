@@ -21,8 +21,8 @@ class: ["Melee, Thrown", "Melee/ Thrown", "Melee/Thrown"]
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|
-| DH1 Core Rulebook | 140 | official | Melee, Thrown | 3m | 1d5 R | 0 | Primitive | 0.5 kg | 5 | Abundant |
-| RT Core Rulebook | 132 | official | Melee/Thrown | 5m | 1d5 R | 0 | Primitive | 1 kg | — | Plentiful |
+| DH1 Core Rulebook | 140 | official | Melee, Thrown | 3m | 1d5 R | 0 | [Primitive](../qualities/primitive-quality.md) | 0.5 kg | 5 | Abundant |
+| RT Core Rulebook | 132 | official | Melee/Thrown | 5m | 1d5 R | 0 | [Primitive](../qualities/primitive-quality.md) | 1 kg | — | Plentiful |
 | BC Core Rulebook | 166 | official | Melee/ Thrown | — | 1d5 R | 0 | — | 1 kg | — | Plentiful |
 | OW Core Rulebook | 186 | official | Melee/Thrown | 5m | 1d5 R | 0 | — | 1 kg | — | Plentiful |
 | DH2 Core Rulebook | 160 | official | Melee/ Thrown | 5m | 1d5 R | 0 | — | 1 kg | — | Plentiful |

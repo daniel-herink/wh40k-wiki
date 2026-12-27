@@ -3,7 +3,7 @@ title: "Corrupted Skitarii Tribune"
 slug: corrupted-skitarii-tribune
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [creature, tech-heresy-and-constructs, line-dw]
 sources:
@@ -37,11 +37,11 @@ sources:
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
 | [Hellpistol](../weapons/hellpistol.md) | Pistol | 35m | S/2/– | 1d10+4 E | 7 | 40 | 2Full | — |
-| Power Glaive | — | — | — | 1d10+13 E | 7 | — | — | Power Field |
+| Power Glaive | — | — | — | 1d10+13 E | 7 | — | — | [Power Field](../qualities/power-field-quality.md) |
 
 ### Special rules
 
-**Augmentations:** Best-craftsmanship Synthetic Muscle Grafts, Augmented Senses (Eyes and Hearing), Subskin Armour, Vox Implant.
+**Augmentations:** [Best-craftsmanship](../qualities/craftsmanship.md) Synthetic Muscle Grafts, Augmented Senses (Eyes and Hearing), Subskin Armour, Vox Implant.
 
 _Source: DW The Emperor Protects, p. 136_
 

@@ -62,7 +62,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| Channelling rod | Melee | 1d10+8 | 0 | Primitive |
+| Channelling rod | Melee | 1d10+8 | 0 | [Primitive](../qualities/primitive-quality.md) |
 
 _Source: RT The Navis Primer, p. 131_
 
@@ -100,7 +100,7 @@ _Source: RT The Navis Primer, p. 131_
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| [Berin choppa](../weapons/berin-choppa.md) | Melee | 1d10+6 R | 2 | Tearing, Unbalanced |
+| [Berin choppa](../weapons/berin-choppa.md) | Melee | 1d10+6 R | 2 | [Tearing](../qualities/tearing-quality.md), [Unbalanced](../qualities/unbalanced-quality.md) |
 
 #### Special rules
 
@@ -112,7 +112,7 @@ _Source: RT The Navis Primer, p. 131_
 
 **Ork Powers:** Weirdboyz know the following Psychic Powers: Hatestorm, Doombolt, and Hellish Blast.
 
-**Bang Squig:** If a Weirdboy suffers an ‘Eadbang as described above, he can spend his Reaction to try to force the psychic backlash into a Bang Squig, if he has one. The Weirdboy makes a Hard (–20) Willpower Test; if he succeeds, he does not suffer the ‘Eadbang effect and instead throws the doomed Squig away, hopefully at his enemies. The Squig explodes, dealing 2d10 + Psy Rating Explosive Damage with the Blast (2), Concussive (3), and Devastating (1) Qualities.
+**Bang Squig:** If a Weirdboy suffers an ‘Eadbang as described above, he can spend his Reaction to try to force the psychic backlash into a Bang Squig, if he has one. The Weirdboy makes a Hard (–20) Willpower Test; if he succeeds, he does not suffer the ‘Eadbang effect and instead throws the doomed Squig away, hopefully at his enemies. The Squig explodes, dealing 2d10 + Psy Rating Explosive Damage with the [Blast](../qualities/blast-quality.md) (2), [Concussive](../qualities/concussive-quality.md) (3), and [Devastating](../qualities/devastating-quality.md) (1) Qualities.
 
 _Source: BC Tome of Blood, p. 84_
 
@@ -154,7 +154,7 @@ _Source: BC Tome of Blood, p. 83–84_
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| Copper thumpin’ staff | Melee | 1d10+7 I | (variable, see Lightning Rod) | Balanced, Primitive [7] |
+| Copper thumpin’ staff | Melee | 1d10+7 I | (variable, see Lightning Rod) | [Balanced](../qualities/balanced-quality.md), [Primitive](../qualities/primitive-quality.md) [7] |
 
 #### Special rules
 
@@ -180,7 +180,7 @@ Ork Weirdboyz manifest hugely destructive psychic powers as they channel the Waa
 |---|---|---|---|
 | Half Action | Challenging (+0) Willpower Test | 100m | No |
 
-Thunderbolts of crackling green energy arc into the ranks of the Weirdboy’s enemies, scorching their flesh and boiling their blood. Treat this power as a [Psychic Barrage](../psychic-rules/psychic-attacks.md#psychic-barrage-ow). An enemy struck by this power takes 1d10+5 Energy Damage with a Penetration of 8. This attack has the Shocking Quality.
+Thunderbolts of crackling green energy arc into the ranks of the Weirdboy’s enemies, scorching their flesh and boiling their blood. Treat this power as a [Psychic Barrage](../psychic-rules/psychic-attacks.md#psychic-barrage-ow). An enemy struck by this power takes 1d10+5 Energy Damage with a Penetration of 8. This attack has the [Shocking](../qualities/shocking-quality.md) Quality.
 
 Power page: [Frazzle](../psychic-powers/frazzle.md)
 
@@ -200,7 +200,7 @@ Power page: [Warpath](../psychic-powers/warpath.md)
 |---|---|---|---|
 | Half Action | Very Hard (–30) Willpower Test | 150m | No |
 
-A beam of incandescent green Waaagh! energy erupts from the eyes of the Weirdboy, reducing those in its wake to a smouldering heap and liquefying even the hardest armour. Treat this power as a [Psychic Bolt](../psychic-rules/psychic-attacks.md#psychic-bolt-ow). An enemy struck by this attack takes 1d10 Energy Damage +3 per point of Psy Rating with a Penetration of 3 per Psy Rating. This attack has the Melta Quality.
+A beam of incandescent green Waaagh! energy erupts from the eyes of the Weirdboy, reducing those in its wake to a smouldering heap and liquefying even the hardest armour. Treat this power as a [Psychic Bolt](../psychic-rules/psychic-attacks.md#psychic-bolt-ow). An enemy struck by this attack takes 1d10 Energy Damage +3 per point of Psy Rating with a Penetration of 3 per Psy Rating. This attack has the [Melta](../qualities/melta-quality.md) Quality.
 
 Power page: [Zzap](../psychic-powers/zzap.md)
 

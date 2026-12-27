@@ -61,9 +61,9 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
 | [Scything Talons](../weapons/scything-talons.md) | — | — | 1d10+14 R | 3 | — | — | — |
-| [Rending Claws](../weapons/rending-claws.md) | — | — | 1d10+12 | 5 | — | — | Razor Sharp |
-| [Devourer](../weapons/devourer.md) | 30m | –/–/10 | 1d10+6 R | 0 | — | — | Living Ammunition, Storm, Tearing |
-| [Death Spitter](../weapons/deathspitter.md) | 40m | S/3/– | 1d10+6 E | 4 | — | — | Living Ammunition, Tearing |
+| [Rending Claws](../weapons/rending-claws.md) | — | — | 1d10+12 | 5 | — | — | [Razor Sharp](../qualities/razor-sharp-quality.md) |
+| [Devourer](../weapons/devourer.md) | 30m | –/–/10 | 1d10+6 R | 0 | — | — | [Living Ammunition](../qualities/living-ammunition-quality.md), [Storm](../qualities/storm-quality.md), [Tearing](../qualities/tearing-quality.md) |
+| [Death Spitter](../weapons/deathspitter.md) | 40m | S/3/– | 1d10+6 E | 4 | — | — | [Living Ammunition](../qualities/living-ammunition-quality.md), [Tearing](../qualities/tearing-quality.md) |
 
 #### Special rules
 
@@ -111,7 +111,7 @@ _Source: DW Core Rulebook, p. 371–372, 393_
 |---|---|---|---|---|---|---|---|
 | [Scything talons](../weapons/scything-talons.md) | — | — | 1d10+14 R | 3 | — | — | — |
 | [rending claws](../weapons/rending-claws.md) | — | — | 1d10+12 | 5 | — | — | — |
-| [Deathspitter](../weapons/deathspitter.md) | 40m | S/3/– | 1d10+6 E | 4 | na | na | Living Ammunition, Tearing |
+| [Deathspitter](../weapons/deathspitter.md) | 40m | S/3/– | 1d10+6 E | 4 | na | na | [Living Ammunition](../qualities/living-ammunition-quality.md), [Tearing](../qualities/tearing-quality.md) |
 
 #### Special rules
 
@@ -154,8 +154,8 @@ _Source: DW Oblivion's Edge, p. 6–7_
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
 | [Scything Talons](../weapons/scything-talons.md) | Melee | 1d10+14 R | 3 | — |
-| [Bone Sword](../weapons/bonesword.md) | Melee | 1d10+12 R | 6 | Felling [4] |
-| [Lash Whip](../weapons/lash-whip.md) | Melee | 1d10+14 R | 3 | Flexible, Snare [2] |
+| [Bone Sword](../weapons/bonesword.md) | Melee | 1d10+12 R | 6 | [Felling](../qualities/felling-quality.md) [4] |
+| [Lash Whip](../weapons/lash-whip.md) | Melee | 1d10+14 R | 3 | [Flexible](../qualities/flexible-quality.md), [Snare](../qualities/snare-quality.md) [2] |
 
 _Source: BC Binding Contacts, p. 18_
 
@@ -200,7 +200,7 @@ _Source: BC Binding Contacts, p. 18–19_
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
 | [Scything talons](../weapons/scything-talons.md) | Melee | — | — | 1d10+14 R | 3 | — | — | — |
-| [deathspitter](../weapons/deathspitter.md) | Basic | 40m | S/3/– | 1d10+6 E | 4 | — | — | Living Ammunition, Tearing |
+| [deathspitter](../weapons/deathspitter.md) | Basic | 40m | S/3/– | 1d10+6 E | 4 | — | — | [Living Ammunition](../qualities/living-ammunition-quality.md), [Tearing](../qualities/tearing-quality.md) |
 
 _Source: OW Salvaging Solace, p. 17_
 

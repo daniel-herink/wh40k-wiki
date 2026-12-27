@@ -3,7 +3,7 @@ title: "Ordo Malleus Power Glaive"
 slug: ordo-malleus-power-glaive
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh2]
 tags: [weapon, line-dh2]
 sources:
@@ -17,7 +17,7 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|
-| DH2 Enemies Beyond | 43 | official | Melee | 3m | 1d10+8 E | 5 | Balanced, Power Field, Proven (4), Sanctified | 4.5 kg | Extremely Rare |
+| DH2 Enemies Beyond | 43 | official | Melee | 3m | 1d10+8 E | 5 | [Balanced](../qualities/balanced-quality.md), [Power Field](../qualities/power-field-quality.md), [Proven](../qualities/proven-quality.md) (4), [Sanctified](../qualities/sanctified-quality.md) | 4.5 kg | Extremely Rare |
 
 ## Description
 

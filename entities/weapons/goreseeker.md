@@ -3,7 +3,7 @@ title: "Goreseeker"
 slug: goreseeker
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [bc]
 tags: [weapon, line-bc]
 sources:
@@ -17,7 +17,7 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Special | Wt |
 |---|---|---|---|---|---|---|---|---|---|
-| BC Core Rulebook | 203 | official | Melee | – | – | 1d10+6 R | 4 | Unbalanced | 4 kg |
+| BC Core Rulebook | 203 | official | Melee | – | – | 1d10+6 R | 4 | [Unbalanced](../qualities/unbalanced-quality.md) | 4 kg |
 
 ## Description
 

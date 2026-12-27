@@ -38,8 +38,8 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Hand Cannon](../weapons/hand-cannon.md) | Pistol | 35m | S/–/– | 1d10+4 (I) | 2 | 5 | 2 Full | Tearing |
-| Xenos Knife | Melee | — | — | 1d10+3 (R) | 0 | — | — | Felling (1) |
+| [Hand Cannon](../weapons/hand-cannon.md) | Pistol | 35m | S/–/– | 1d10+4 (I) | 2 | 5 | 2 Full | [Tearing](../qualities/tearing-quality.md) |
+| Xenos Knife | Melee | — | — | 1d10+3 (R) | 0 | — | — | [Felling](../qualities/felling-quality.md) (1) |
 
 ### Special rules
 

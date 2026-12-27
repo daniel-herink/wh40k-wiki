@@ -32,7 +32,7 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| [Sword](../weapons/sword.md) | 2d10+2 | 2 | Primitive, Unwieldy |
+| [Sword](../weapons/sword.md) | 2d10+2 | 2 | [Primitive](../qualities/primitive-quality.md), [Unwieldy](../qualities/unwieldy-quality.md) |
 
 _Source: DH1 Apostasy Gambit 2: Church of the Damned, p. 48_
 

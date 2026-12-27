@@ -3,7 +3,7 @@ title: "Dreaming Dead"
 slug: dreaming-dead
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dh1]
 tags: [creature, tech-heresy-and-constructs, line-dh1]
 sources:
@@ -39,8 +39,8 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Unarmed | 1d5+5 I | — | Primitive |
-| long knife | 1d5+8 R | — | Primitive |
+| Unarmed | 1d5+5 I | — | [Primitive](../qualities/primitive-quality.md) |
+| long knife | 1d5+8 R | — | [Primitive](../qualities/primitive-quality.md) |
 
 _Includes Strength Bonus._
 

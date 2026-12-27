@@ -3,7 +3,7 @@ title: "Heart-Ripper"
 slug: heart-ripper
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [bc]
 tags: [weapon, line-bc]
 sources:
@@ -17,7 +17,7 @@ class: ["Heavy"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| BC Tome of Blood | 43 | official | Heavy | 300m | S/4/– | 3d10+8 I | 6 | 80 | 2 Full | Reliable, Tearing, Twin-Linked + Howling, Skull Taker, Vicious | 55 kg |
+| BC Tome of Blood | 43 | official | Heavy | 300m | S/4/– | 3d10+8 I | 6 | 80 | 2 Full | [Reliable](../qualities/reliable-quality.md), [Tearing](../qualities/tearing-quality.md), Twin-Linked + Howling, Skull Taker, Vicious | 55 kg |
 
 ## Description
 

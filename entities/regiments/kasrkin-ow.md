@@ -3,7 +3,7 @@ title: "Kasrkin (OW)"
 slug: kasrkin-ow
 type: ow-regiment
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [ow]
 tags: [regiment, line-ow]
 sources:
@@ -27,7 +27,7 @@ Only War [regiment](regiments.md).
 
 **Wounds:** Characters from this Regiment generate their starting Wounds normally.
 
-**Standard Regimental Kit:** 1 Good craftsmanship hot-shot lasgun, environmentally-sealed carapace armour with helmet, backpack power generator, combat knife, grenades, 3 frag grenades, 3 krak grenades, 1 field kit (uniform, poor weather gear, rucksack, basic toolkit, mess kit and water canteen, blanket and sleep bag, rechargeable lamp-pack, grooming kit, ident-tags, Imperial Infantryman’s Uplifting Primer, 2 weeks’ rations) per Player Character, 1 environmentally-sealed helmet with vox-bead per Player Character, one anointed toolkit per Player Character, one lascutter per Squad, six demolitions charges per Squad, one siege auspex per Squad, and a single Chimera Armoured Transport per Squad armed with a turret–mounted autocannon, a hull– mounted heavy flamer, and a pintle–mounted heavy stubber, as well as a dozer blade and camouflage netting.
+**Standard Regimental Kit:** 1 [Good craftsmanship](../qualities/craftsmanship.md) hot-shot lasgun, environmentally-sealed carapace armour with helmet, backpack power generator, combat knife, grenades, 3 frag grenades, 3 krak grenades, 1 field kit (uniform, poor weather gear, rucksack, basic toolkit, mess kit and water canteen, blanket and sleep bag, rechargeable lamp-pack, grooming kit, ident-tags, Imperial Infantryman’s Uplifting Primer, 2 weeks’ rations) per Player Character, 1 environmentally-sealed helmet with vox-bead per Player Character, one anointed toolkit per Player Character, one lascutter per Squad, six demolitions charges per Squad, one siege auspex per Squad, and a single Chimera Armoured Transport per Squad armed with a turret–mounted autocannon, a hull– mounted heavy flamer, and a pintle–mounted heavy stubber, as well as a dozer blade and camouflage netting.
 
 **Favoured Weapons:** Grenade launcher, plasma gun
 

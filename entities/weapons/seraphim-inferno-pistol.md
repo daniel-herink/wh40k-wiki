@@ -3,7 +3,7 @@ title: "Seraphim Inferno Pistol"
 slug: seraphim-inferno-pistol
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -17,7 +17,7 @@ class: ["Pistol"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 Blood of Martyrs | 115 | official | Pistol | 10m | S/—/— | 2d10+2 E | 10 | 6 | Full | Reliable | 2 kg | 9,000 | Extremely Rare |
+| DH1 Blood of Martyrs | 115 | official | Pistol | 10m | S/—/— | 2d10+2 E | 10 | 6 | Full | [Reliable](../qualities/reliable-quality.md) | 2 kg | 9,000 | Extremely Rare |
 
 ## Description
 

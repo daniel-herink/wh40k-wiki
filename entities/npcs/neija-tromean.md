@@ -3,7 +3,7 @@ title: "Neija Tromean"
 slug: neija-tromean
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [rt]
 tags: [npc, eldar, line-rt]
 sources:
@@ -41,7 +41,7 @@ sources:
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| Mono-sword | Melee | 1d10+3 R | 2 | Balanced |
+| Mono-sword | Melee | 1d10+3 R | 2 | [Balanced](../qualities/balanced-quality.md) |
 
 ### Special rules
 

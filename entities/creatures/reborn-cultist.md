@@ -3,7 +3,7 @@ title: "Reborn Cultist"
 slug: reborn-cultist
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [creature, heretics-and-cultists, line-dw]
 sources:
@@ -34,8 +34,8 @@ sources:
 
 | Weapon | Range | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|
-| Ritual Knife | — | 1d5+6 R | — | — | — | Primitive |
-| [Flintlock Musket](../weapons/flintlock-musket.md) | 30m | — | 0 | 1 | 5 Full | S/–/– 1d10+2 I, Primitive |
+| Ritual Knife | — | 1d5+6 R | — | — | — | [Primitive](../qualities/primitive-quality.md) |
+| [Flintlock Musket](../weapons/flintlock-musket.md) | 30m | — | 0 | 1 | 5 Full | S/–/– 1d10+2 I, [Primitive](../qualities/primitive-quality.md) |
 
 _Source: DW The Emperor Protects, p. 94_
 

@@ -3,7 +3,7 @@ title: "Crux Beam Gun"
 slug: crux-beam-gun
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -17,7 +17,7 @@ class: ["Basic"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT Core Rulebook | 129 | official | Basic | 80m | S/3/– | 2d10+5 E | 6 | 25 | 4 Full | Scatter | 4 kg | Near Unique |
+| RT Core Rulebook | 129 | official | Basic | 80m | S/3/– | 2d10+5 E | 6 | 25 | 4 Full | [Scatter](../qualities/scatter-quality.md) | 4 kg | Near Unique |
 
 ## Description
 

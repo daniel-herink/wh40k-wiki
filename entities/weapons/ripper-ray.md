@@ -3,7 +3,7 @@ title: "Ripper Ray"
 slug: ripper-ray
 type: weapon
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -17,7 +17,7 @@ class: ["Pistol"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT Hostile Acquisitions | 54 | official | Pistol | 20m | S/–/– | 1d10+6 X | 4 | 15 | Full | Reliable, Tearing | 1 kg | Rare |
+| RT Hostile Acquisitions | 54 | official | Pistol | 20m | S/–/– | 1d10+6 X | 4 | 15 | Full | [Reliable](../qualities/reliable-quality.md), [Tearing](../qualities/tearing-quality.md) | 1 kg | Rare |
 
 ## Description
 

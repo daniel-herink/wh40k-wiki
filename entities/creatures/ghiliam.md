@@ -36,8 +36,8 @@ sources:
 
 | Weapon | Range | Damage | Pen | Special |
 |---|---|---|---|---|
-| Rusted knife | 3m | 1d5+2 R | 0 | Primitive |
-| sharpened teeth | — | 1d5–1 R | — | Primitive |
+| Rusted knife | 3m | 1d5+2 R | 0 | [Primitive](../qualities/primitive-quality.md) |
+| sharpened teeth | — | 1d5–1 R | — | [Primitive](../qualities/primitive-quality.md) |
 
 _Source: DH1 The Inquisitor's Handbook, p. 168_
 

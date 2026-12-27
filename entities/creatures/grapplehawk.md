@@ -36,7 +36,7 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Shock-pulse claws | 1d10+3 E | — | Shocking |
+| Shock-pulse claws | 1d10+3 E | — | [Shocking](../qualities/shocking-quality.md) |
 
 _Source: RT Core Rulebook, p. 376_
 

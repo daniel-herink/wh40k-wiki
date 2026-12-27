@@ -3,7 +3,7 @@ title: "Sanctioned Psyker (OW)"
 slug: sanctioned-psyker-ow
 type: ow-speciality
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [ow]
 tags: [speciality, support-specialist, line-ow]
 sources:
@@ -28,7 +28,7 @@ Only War [Support Specialist speciality](specialities.md).
 
 **Starting Traits:** [Psyker](../traits/psyker.md).
 
-**Specialist Equipment:** Data-slate, psy focus, Best Craftsmanship staff.
+**Specialist Equipment:** Data-slate, psy focus, [Best Craftsmanship](../qualities/craftsmanship.md) staff.
 
 **Wounds:** 8+1d5
 

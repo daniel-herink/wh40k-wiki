@@ -41,9 +41,9 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| [Shuriken catapult](../weapons/shuriken-catapult.md) | 60m | S/3/10 | 1d10+4 R | 6 | 100 | 2 Full | Reliable |
-| xenos-crafted [laspistol](../weapons/laspistol.md) | 30m | S/–/– | 1d10+2 E | 0 | 30 | Full | Reliable |
-| xenos-crafted mono-sword | — | — | 1d10+3 R | 2 | — | — | Balanced |
+| [Shuriken catapult](../weapons/shuriken-catapult.md) | 60m | S/3/10 | 1d10+4 R | 6 | 100 | 2 Full | [Reliable](../qualities/reliable-quality.md) |
+| xenos-crafted [laspistol](../weapons/laspistol.md) | 30m | S/–/– | 1d10+2 E | 0 | 30 | Full | [Reliable](../qualities/reliable-quality.md) |
+| xenos-crafted mono-sword | — | — | 1d10+3 R | 2 | — | — | [Balanced](../qualities/balanced-quality.md) |
 | [plasma grenades](../gear/grenades-and-missiles.md#eldar-plasma-grenade) | — | — | — | — | — | — | — |
 | [blind grenades](../gear/grenades-and-missiles.md#blind-grenade) | — | — | — | — | — | — | — |
 

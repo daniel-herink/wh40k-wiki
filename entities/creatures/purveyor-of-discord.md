@@ -43,8 +43,8 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Bolt Pistol](../weapons/bolt-pistol.md) | Pistol | 30m | S/2/– | 1d10+5 (X) | 4 | 8 | 1 Full | Tearing |
-| [Chainsword](../weapons/chainsword.md) | Melee | — | — | 1d10+5 (R) | 2 | — | — | Balanced, Tearing |
+| [Bolt Pistol](../weapons/bolt-pistol.md) | Pistol | 30m | S/2/– | 1d10+5 (X) | 4 | 8 | 1 Full | [Tearing](../qualities/tearing-quality.md) |
+| [Chainsword](../weapons/chainsword.md) | Melee | — | — | 1d10+5 (R) | 2 | — | — | [Balanced](../qualities/balanced-quality.md), [Tearing](../qualities/tearing-quality.md) |
 
 ### Special rules
 

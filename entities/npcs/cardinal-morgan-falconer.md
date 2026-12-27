@@ -3,7 +3,7 @@ title: "Cardinal Morgan Falconer"
 slug: cardinal-morgan-falconer
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [npc, people-of-the-imperium, line-bc]
 sources:
@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 10
 
-**Armour:** Best Craftsmanship Flakweave Ecclesiarchacal Robes (Arms 5, Body 5, Legs 5)
+**Armour:** [Best Craftsmanship](../qualities/craftsmanship.md) Flakweave Ecclesiarchacal Robes (Arms 5, Body 5, Legs 5)
 
 **Total TB:** 5
 
@@ -36,15 +36,15 @@ sources:
 
 **Traits:** [Touched by the Fates](../traits/touched-by-the-fates-trait.md) (3)
 
-**Gear:** Book of Scripture, priestly vestments, Rosarius (counts as a Best Craftsmanship Conversion Field without the Photon Flash Grenade effect, see page 178 of the Black Crusade Core Rulebook)
+**Gear:** Book of Scripture, priestly vestments, Rosarius (counts as a [Best Craftsmanship](../qualities/craftsmanship.md) Conversion Field without the Photon Flash Grenade effect, see page 178 of the Black Crusade Core Rulebook)
 
 **Threat Rating:** Master
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| Best Craftsmanship Hand [Flamer](../weapons/flamer.md) loaded with High–Grade Promethium | 30m | S/–/– | 1d10+4 E | 2 | 2 | Full | Flame, Spray, Reliable |
-| Best Craftsmanship Sanctified Digi–Melta | 3m | S/–/– | 2d10+5 E | 12 | 1 | Full | Melta, Reliable, Sanctified |
-| Best Craftsmanship Power Mace | — | — | 1d10+10 E | 4 | — | — | Power Field, +10 to Parry |
+| Best Craftsmanship Hand [Flamer](../weapons/flamer.md) loaded with High–Grade Promethium | 30m | S/–/– | 1d10+4 E | 2 | 2 | Full | [Flame](../qualities/flame-quality.md), [Spray](../qualities/spray-quality.md), [Reliable](../qualities/reliable-quality.md) |
+| Best Craftsmanship Sanctified Digi–Melta | 3m | S/–/– | 2d10+5 E | 12 | 1 | Full | [Melta](../qualities/melta-quality.md), [Reliable](../qualities/reliable-quality.md), [Sanctified](../qualities/sanctified-quality.md) |
+| Best Craftsmanship Power Mace | — | — | 1d10+10 E | 4 | — | — | [Power Field](../qualities/power-field-quality.md), +10 to Parry |
 
 ### Special rules
 

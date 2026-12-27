@@ -3,7 +3,7 @@ title: "Plaguemeister (BC)"
 slug: plaguemeister-bc
 type: bc-archetype
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [bc]
 tags: [archetype, line-bc]
 sources:
@@ -27,7 +27,7 @@ Black Crusade [archetype](archetypes.md).
 
 **Starting Talents:** [Disturbing Voice](../talents/disturbing-voice.md) or [Radiant Presence](../talents/radiant-presence.md) or [Unremarkable](../talents/unremarkable.md), [Foresight](../talents/foresight.md), [Furious Assault](../talents/furious-assault.md), [Hardy](../talents/hardy.md), [Jaded](../talents/jaded.md), [Lightning Reflexes](../talents/lightning-reflexes.md) or [Light Sleeper](../talents/light-sleeper.md), [Mimic](../talents/mimic.md) or [Polyglot](../talents/polyglot.md) or [Total Recall](../talents/total-recall.md), [Paranoia](../talents/paranoia.md), [Quick Draw](../talents/quick-draw.md) or [Sound Constitution](../talents/sound-constitution.md), [Resistance](../talents/resistance.md) (Poisons, Fear), [Street Fighting](../talents/street-fighting.md) or [Sure Strike](../talents/sure-strike.md), Total Recall, [Unshakeable Will](../talents/unshakeable-will.md), [Weapon Training](../talents/weapon-training.md) (Primary, Chain, Power), Weapon Training (Las) or (SP)
 
-**Starting Gear:** Good Craftsmanship Laspistol or Autopistol, Good Craftsmanship Sword or Common Craftsmanship Chain Dagger or Power Blade, 2 Magazines for Chosen Weapon, Light Carapace Armour or Mesh Combat Cloak, Injector, Medi-Kit, 5 doses of any one Disease (see pages 46–47), Filtration Plugs, Dataslate
+**Starting Gear:** [Good Craftsmanship](../qualities/craftsmanship.md) Laspistol or Autopistol, Good Craftsmanship Sword or Common Craftsmanship Chain Dagger or Power Blade, 2 Magazines for Chosen Weapon, Light Carapace Armour or Mesh Combat Cloak, Injector, Medi-Kit, 5 doses of any one Disease (see pages 46–47), Filtration Plugs, Dataslate
 
 **Wounds:** 10+1d5
 

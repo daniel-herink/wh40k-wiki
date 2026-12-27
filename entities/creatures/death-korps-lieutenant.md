@@ -3,7 +3,7 @@ title: "Death Korps Lieutenant"
 slug: death-korps-lieutenant
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [ow]
 tags: [creature, people-of-the-imperium, line-ow]
 sources:
@@ -40,10 +40,10 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Bolt pistol](../weapons/bolt-pistol.md) | Pistol | 30m | S/2/– | — | 4 | 8 | Full | 1 d10+5 X, Tearing |
-| [chainsword](../weapons/chainsword.md) | Melee | — | — | 1d10+5 R | 2 | — | — | Balanced, Tearing |
-| [frag grenades](../gear/grenades-and-missiles.md#frag-grenade) | Thrown | 9m | S/–/– | 2d10 X | 0 | 1 | — | Blast [3] |
-| [krak grenades](../gear/grenades-and-missiles.md#krak-grenade) | Thrown | 9m | S/–/– | 2d10+4 X | 6 | 1 | — | Concussive [0] |
+| [Bolt pistol](../weapons/bolt-pistol.md) | Pistol | 30m | S/2/– | — | 4 | 8 | Full | 1 d10+5 X, [Tearing](../qualities/tearing-quality.md) |
+| [chainsword](../weapons/chainsword.md) | Melee | — | — | 1d10+5 R | 2 | — | — | [Balanced](../qualities/balanced-quality.md), [Tearing](../qualities/tearing-quality.md) |
+| [frag grenades](../gear/grenades-and-missiles.md#frag-grenade) | Thrown | 9m | S/–/– | 2d10 X | 0 | 1 | — | [Blast](../qualities/blast-quality.md) [3] |
+| [krak grenades](../gear/grenades-and-missiles.md#krak-grenade) | Thrown | 9m | S/–/– | 2d10+4 X | 6 | 1 | — | [Concussive](../qualities/concussive-quality.md) [0] |
 
 _Source: OW Final Testament, p. 131_
 

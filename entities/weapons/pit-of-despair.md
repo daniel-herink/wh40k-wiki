@@ -3,7 +3,7 @@ title: "Pit of Despair"
 slug: pit-of-despair
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [bc]
 tags: [weapon, line-bc]
 sources:
@@ -17,7 +17,7 @@ class: ["Heavy"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Special |
 |---|---|---|---|---|---|---|---|---|
-| BC Tome of Decay | 56 | official | Heavy | 10m | S/–/– | 1d10 E | 0 | Spray |
+| BC Tome of Decay | 56 | official | Heavy | 10m | S/–/– | 1d10 E | 0 | [Spray](../qualities/spray-quality.md) |
 
 ## Description
 

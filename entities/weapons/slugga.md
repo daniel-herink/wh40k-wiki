@@ -18,8 +18,8 @@ class: ["Pistol"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 Creatures Anathema | 103 | official | Pistol | 20m | S/3/– | 1d10+4 I | 0 | 18 | Full | Inaccurate, Unreliable | 2 kg | 100 | Scarce/Common† |
-| DH2 Enemies Without | 49 | official | Pistol | 20m | S/3/– | 1d10+4 I | 0 | 18 | Full | Inaccurate, Unreliable† | 2 kg | — | Rare |
+| DH1 Creatures Anathema | 103 | official | Pistol | 20m | S/3/– | 1d10+4 I | 0 | 18 | Full | [Inaccurate](../qualities/inaccurate-quality.md), [Unreliable](../qualities/unreliable-quality.md) | 2 kg | 100 | Scarce/Common† |
+| DH2 Enemies Without | 49 | official | Pistol | 20m | S/3/– | 1d10+4 I | 0 | 18 | Full | [Inaccurate](../qualities/inaccurate-quality.md), [Unreliable](../qualities/unreliable-quality.md)† | 2 kg | — | Rare |
 
 ## Description
 
@@ -35,4 +35,4 @@ _Source: DH2 Enemies Without, p. 50_
 
 ## Table notes
 
-- † When used by an Ork, this weapon loses the Unreliable special quality. (DH2 Enemies Without, p. 49)
+- † When used by an Ork, this weapon loses the [Unreliable](../qualities/unreliable-quality.md) special quality. (DH2 Enemies Without, p. 49)

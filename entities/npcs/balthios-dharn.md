@@ -41,7 +41,7 @@ sources:
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| Ceremonial Crozius | Melee | 1d10+4 (I) | — | Balanced, Concussive (2) |
+| Ceremonial Crozius | Melee | 1d10+4 (I) | — | [Balanced](../qualities/balanced-quality.md), [Concussive](../qualities/concussive-quality.md) (2) |
 
 ### Special rules
 

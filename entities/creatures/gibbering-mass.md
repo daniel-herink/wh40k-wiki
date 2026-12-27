@@ -3,7 +3,7 @@ title: "Gibbering Mass"
 slug: gibbering-mass
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [creature, daemons-unaligned, line-bc]
 sources:
@@ -38,7 +38,7 @@ sources:
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| Tiny Claws and Mouths | Melee | 1d10+2 R | 2 | Corrosive, Crippling [2] |
+| Tiny Claws and Mouths | Melee | 1d10+2 R | 2 | [Corrosive](../qualities/corrosive-quality.md), [Crippling](../qualities/crippling-quality.md) [2] |
 
 ### Special rules
 

@@ -3,7 +3,7 @@ title: "Sacris Claymore"
 slug: sacris-claymore
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dw]
 tags: [weapon, line-dw]
 sources:
@@ -17,7 +17,7 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Dam | Pen | Special | Wt | Req | Renown |
 |---|---|---|---|---|---|---|---|---|---|
-| DW Core Rulebook | 155 | official | Melee | 2d10+2 R | 2 | Unbalanced | 10 kg | 3††† | – |
+| DW Core Rulebook | 155 | official | Melee | 2d10+2 R | 2 | [Unbalanced](../qualities/unbalanced-quality.md) | 10 kg | 3††† | – |
 
 ## Description
 

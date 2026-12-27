@@ -45,7 +45,7 @@ sources:
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| Pincer Claws | Melee | 1d10+9 (R) | 3 | Hallucinogenic (2), Razor Sharp, Tearing |
+| Pincer Claws | Melee | 1d10+9 (R) | 3 | [Hallucinogenic](../qualities/hallucinogenic-quality.md) (2), [Razor Sharp](../qualities/razor-sharp-quality.md), [Tearing](../qualities/tearing-quality.md) |
 
 ### Special rules
 

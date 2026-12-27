@@ -23,12 +23,12 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Cost | Availability | Req | Renown |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 Core Rulebook | 140 | official | Melee | — | 1d10–2 I | 0 | Primitive, Unbalanced | — | — | — | — | — |
-| RT Core Rulebook | 132 | official | Melee | — | 1d10–2 I | 0 | Primitive, Unbalanced | — | — | — | — | — |
-| DW Core Rulebook | 155 | official | Melee | — | 1d10–2 I | 0 | Primitive, Unbalanced | – | — | — | N/A | – |
-| BC Core Rulebook | 166 | official | Melee | — | 1d10 I | 0 | Primitive (7), Unbalanced | Varies | — | Plentiful | — | — |
-| OW Core Rulebook | 186 | official | Melee | — | 1d10–2 I | 0 | Ogryn-Proof, Primitive (7), Unbalanced | — | — | — | — | — |
-| DH2 Core Rulebook | 160 | official | Melee | — | 1d10–2 I | 0 | Primitive (7), Unbalanced | — | — | — | — | — |
+| DH1 Core Rulebook | 140 | official | Melee | — | 1d10–2 I | 0 | [Primitive](../qualities/primitive-quality.md), [Unbalanced](../qualities/unbalanced-quality.md) | — | — | — | — | — |
+| RT Core Rulebook | 132 | official | Melee | — | 1d10–2 I | 0 | [Primitive](../qualities/primitive-quality.md), [Unbalanced](../qualities/unbalanced-quality.md) | — | — | — | — | — |
+| DW Core Rulebook | 155 | official | Melee | — | 1d10–2 I | 0 | [Primitive](../qualities/primitive-quality.md), [Unbalanced](../qualities/unbalanced-quality.md) | – | — | — | N/A | – |
+| BC Core Rulebook | 166 | official | Melee | — | 1d10 I | 0 | [Primitive](../qualities/primitive-quality.md) (7), [Unbalanced](../qualities/unbalanced-quality.md) | Varies | — | Plentiful | — | — |
+| OW Core Rulebook | 186 | official | Melee | — | 1d10–2 I | 0 | [Ogryn-Proof](../qualities/ogryn-proof-quality.md), [Primitive](../qualities/primitive-quality.md) (7), [Unbalanced](../qualities/unbalanced-quality.md) | — | — | — | — | — |
+| DH2 Core Rulebook | 160 | official | Melee | — | 1d10–2 I | 0 | [Primitive](../qualities/primitive-quality.md) (7), [Unbalanced](../qualities/unbalanced-quality.md) | — | — | — | — | — |
 
 ## Description
 

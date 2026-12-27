@@ -20,10 +20,10 @@ class: ["Basic"]
 
 | Source | Page | Authority | Mode | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT Core Rulebook | 129 | official | — | Basic | 60m | S/3/10 | 1d10+4 R | 6 | 100 | 2 Full | Reliable | 2.5 kg | Very Rare |
-| DH2 Enemies Without | 48 | official | — | Basic | 80m | S/3/10 | 1d10+4 R | 3 | 120 | Full | Razor Sharp, Reliable | 2.5 kg | Extremely Rare |
-| RT Eldar Character Guide | 54 | fan | — | Basic | 60m | S/3/10 | 1d10+4 R | 6 | 100 | 2 Full | Reliable | 2.5 kg | Common |
-| RT Fear and Loathing 1.5.2 | 86 | fan | – | Basic | 60m | S/3/10 | 1d10+4R | 6 | 100 | 2 Full | Reliable | — | Very Rare |
+| RT Core Rulebook | 129 | official | — | Basic | 60m | S/3/10 | 1d10+4 R | 6 | 100 | 2 Full | [Reliable](../qualities/reliable-quality.md) | 2.5 kg | Very Rare |
+| DH2 Enemies Without | 48 | official | — | Basic | 80m | S/3/10 | 1d10+4 R | 3 | 120 | Full | [Razor Sharp](../qualities/razor-sharp-quality.md), [Reliable](../qualities/reliable-quality.md) | 2.5 kg | Extremely Rare |
+| RT Eldar Character Guide | 54 | fan | — | Basic | 60m | S/3/10 | 1d10+4 R | 6 | 100 | 2 Full | [Reliable](../qualities/reliable-quality.md) | 2.5 kg | Common |
+| RT Fear and Loathing 1.5.2 | 86 | fan | – | Basic | 60m | S/3/10 | 1d10+4R | 6 | 100 | 2 Full | [Reliable](../qualities/reliable-quality.md) | — | Very Rare |
 
 ## Description
 

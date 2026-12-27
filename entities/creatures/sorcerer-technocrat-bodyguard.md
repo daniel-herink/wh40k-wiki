@@ -3,7 +3,7 @@ title: "Sorcerer-Technocrat Bodyguard"
 slug: sorcerer-technocrat-bodyguard
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [creature, heretics-and-cultists, line-bc]
 sources:
@@ -38,8 +38,8 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Assault Shotgun](../weapons/assault-shotgun.md) | Basic | 30m | S/3/– | 1d10+4 I | 0 | 12 | Full | Scatter |
-| ceremonial Chain Halberd | Melee | — | — | 1d10+3 R | 3 | — | — | Tearing |
+| [Assault Shotgun](../weapons/assault-shotgun.md) | Basic | 30m | S/3/– | 1d10+4 I | 0 | 12 | Full | [Scatter](../qualities/scatter-quality.md) |
+| ceremonial Chain Halberd | Melee | — | — | 1d10+3 R | 3 | — | — | [Tearing](../qualities/tearing-quality.md) |
 
 _Source: BC Tome of Fate, p. 144_
 

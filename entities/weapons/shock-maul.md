@@ -19,9 +19,9 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|
-| DH1 Core Rulebook | 140 | official | Melee | — | 1d10 I | 0 | Shocking | 2.5 kg | 150 | Scarce |
-| BC Core Rulebook | 165 | official | Melee | — | 1d10 I | 0 | Shocking | 3 kg | — | Scarce |
-| DH2 Core Rulebook | 160 | official | Melee | — | 1d10+3 I | 0 | Shocking | 2.5 kg | — | Scarce |
+| DH1 Core Rulebook | 140 | official | Melee | — | 1d10 I | 0 | [Shocking](../qualities/shocking-quality.md) | 2.5 kg | 150 | Scarce |
+| BC Core Rulebook | 165 | official | Melee | — | 1d10 I | 0 | [Shocking](../qualities/shocking-quality.md) | 3 kg | — | Scarce |
+| DH2 Core Rulebook | 160 | official | Melee | — | 1d10+3 I | 0 | [Shocking](../qualities/shocking-quality.md) | 2.5 kg | — | Scarce |
 
 ## Description
 

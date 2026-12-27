@@ -53,7 +53,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| Cleaver | Melee | 2d10+14 R | 2 | Unbalanced |
+| Cleaver | Melee | 2d10+14 R | 2 | [Unbalanced](../qualities/unbalanced-quality.md) |
 
 #### Special rules
 
@@ -95,8 +95,8 @@ _Source: RT The Soul Reaver, p. 128_
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| Implanted blades | Melee | — | — | 1d10+8 | 3 | — | — | Tearing |
-| liquefier gun | Basic | 20m | S/–/– | 1d10+2 E | 2d5 | 6 | 2 Full | Spray, Corrosive |
+| Implanted blades | Melee | — | — | 1d10+8 | 3 | — | — | [Tearing](../qualities/tearing-quality.md) |
+| liquefier gun | Basic | 20m | S/–/– | 1d10+2 E | 2d5 | 6 | 2 Full | [Spray](../qualities/spray-quality.md), [Corrosive](../qualities/corrosive-quality.md) |
 
 #### Special rules
 
@@ -138,8 +138,8 @@ _Source: OW Core Rulebook, p. 360–361_
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Liquifier Gun](../weapons/liquifier-gun.md) | Basic | 20m | S/–/– | 1d10+2 (E) | 2d5 | 6 | 2 Full | Spray, Corrosive |
-| Implanted Blade | Melee | — | — | 1d10+15 (R) | 3 | — | — | Tearing |
+| [Liquifier Gun](../weapons/liquifier-gun.md) | Basic | 20m | S/–/– | 1d10+2 (E) | 2d5 | 6 | 2 Full | [Spray](../qualities/spray-quality.md), [Corrosive](../qualities/corrosive-quality.md) |
+| Implanted Blade | Melee | — | — | 1d10+15 (R) | 3 | — | — | [Tearing](../qualities/tearing-quality.md) |
 
 #### Special rules
 

@@ -3,7 +3,7 @@ title: "Asphodel Kroot Warrior"
 slug: asphodel-kroot-warrior
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [creature, tau-empire, line-bc]
 sources:
@@ -43,9 +43,9 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Hook staff](../weapons/hook-staff.md) | Melee | — | — | 1d10+7 R | 0 | — | — | Primitive [8], Toxic [2] |
-| [Kroot short-bow](../weapons/kroot-shortbow.md) | Basic | 30m | S/–/– | 1d10+4 R | 0 | 1 | Half | Primitive [7], Reliable, Toxic [2] |
-| [claw net](../weapons/claw-net.md) | Thrown | 12m | S/–/– | 1d5 R | 0 | — | — | Snare [2], Toxic [2] |
+| [Hook staff](../weapons/hook-staff.md) | Melee | — | — | 1d10+7 R | 0 | — | — | [Primitive](../qualities/primitive-quality.md) [8], [Toxic](../qualities/toxic-quality.md) [2] |
+| [Kroot short-bow](../weapons/kroot-shortbow.md) | Basic | 30m | S/–/– | 1d10+4 R | 0 | 1 | Half | [Primitive](../qualities/primitive-quality.md) [7], [Reliable](../qualities/reliable-quality.md), [Toxic](../qualities/toxic-quality.md) [2] |
+| [claw net](../weapons/claw-net.md) | Thrown | 12m | S/–/– | 1d5 R | 0 | — | — | [Snare](../qualities/snare-quality.md) [2], [Toxic](../qualities/toxic-quality.md) [2] |
 
 _Source: BC Tome of Blood, p. 78_
 

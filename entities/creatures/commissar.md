@@ -3,7 +3,7 @@ title: "Commissar"
 slug: commissar
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [ow]
 tags: [creature, people-of-the-imperium, line-ow]
 sources:
@@ -40,8 +40,8 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Power fist](../weapons/power-fist.md) | Melee | — | — | 2d10+6 E | 9 | — | — | Power Field, Unwieldy |
-| [bolt pistol](../weapons/bolt-pistol.md) | Pistol | 30m | S/2/– | 1d10+5 X | 4 | 8 | Full | Tearing |
+| [Power fist](../weapons/power-fist.md) | Melee | — | — | 2d10+6 E | 9 | — | — | [Power Field](../qualities/power-field-quality.md), [Unwieldy](../qualities/unwieldy-quality.md) |
+| [bolt pistol](../weapons/bolt-pistol.md) | Pistol | 30m | S/2/– | 1d10+5 X | 4 | 8 | Full | [Tearing](../qualities/tearing-quality.md) |
 
 _Source: OW Core Rulebook, p. 375_
 

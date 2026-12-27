@@ -3,7 +3,7 @@ title: "Regimental Drawbacks (OW)"
 slug: drawbacks
 type: ow-regiment-creation
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [ow]
 tags: [regiment-creation, line-ow]
 sources:
@@ -158,7 +158,7 @@ _Source: OW Hammer of the Emperor, p. 47_
 
 **Special:** This Drawback cannot be taken by regiments with the Well-Provisioned Doctrine.
 
-**Overworked and Underfed:** Poorly provisioned units receive half the usual number of clips or charge packs for their main weapons and half the number of rations that their regiment rules would normally provide. If the regiment includes vehicles, its members suffer a –10 Penalty on all Logistics Tests made to acquire fuel, ammunition, and spare parts for their vehicles. If it is a Rough Rider regiment, its members suffer the same penalty to acquire materiel related to the care and feeding of their mounts. In addition, whenever a member of a Poorly Provisioned regiment successfully acquires equipment, the Game Master rolls 1d10; on a result of 4 or lower, the equipment that they receive is of Poor Craftsmanship, regardless of what its Craftsmanship would otherwise have been.
+**Overworked and Underfed:** Poorly provisioned units receive half the usual number of clips or charge packs for their main weapons and half the number of rations that their regiment rules would normally provide. If the regiment includes vehicles, its members suffer a –10 Penalty on all Logistics Tests made to acquire fuel, ammunition, and spare parts for their vehicles. If it is a Rough Rider regiment, its members suffer the same penalty to acquire materiel related to the care and feeding of their mounts. In addition, whenever a member of a Poorly Provisioned regiment successfully acquires equipment, the Game Master rolls 1d10; on a result of 4 or lower, the equipment that they receive is of [Poor Craftsmanship](../qualities/craftsmanship.md), regardless of what its Craftsmanship would otherwise have been.
 
 While the officials in the Departmento Munitorum are known far and wide for their fecklessness and capriciousness, and while every unit that has ever born arms in the Emperor’s service has suffered supply shortages and incorrect shipments at their hands, the poorly provisioned regiment is worse off than most. Perhaps the regiment is stationed on a planet far off the normal resupply lines, or they have been embroiled in their campaign for so long and at so great a cost that they are reduced to throwing chunks of rockcrete at their enemies and messing on grass and boiled boot leather. Whatever the case, this regiment has precious little of what it needs to operate in theatre and what equipment they do possess is in a sad state of disrepair. Poorly provisioned regiments can rarely, if ever, get resupplied in any meaningful way, suffer a loss of morale and combat effectiveness due to hunger and lack of working equipment, and many turn to thieving and raiding to fill their bellies and their empty weapon magazines.
 

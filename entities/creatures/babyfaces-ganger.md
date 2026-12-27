@@ -43,7 +43,7 @@ sources:
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
 | [Autopistol](../weapons/autopistol.md) | Pistol | 30m | S/–/6 | 1d10+2 (I) | 0 | 18 | 1 Full | — |
-| [Sword](../weapons/sword.md) | Melee | — | — | 1d10+3 (R) | 0 | — | — | Balanced |
+| [Sword](../weapons/sword.md) | Melee | — | — | 1d10+3 (R) | 0 | — | — | [Balanced](../qualities/balanced-quality.md) |
 
 _Source: DH2 Core Rulebook, p. 440_
 

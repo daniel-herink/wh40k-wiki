@@ -34,8 +34,8 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Special |
 |---|---|---|---|---|---|---|
-| [Laspistol](../weapons/laspistol.md) | — | 30m | S/–/– | 1d10+2 E | 0 | Reliable |
-| Mechanicus Power Axe | Melee | — | — | 1d10+5 E | 6 | Power Field |
+| [Laspistol](../weapons/laspistol.md) | — | 30m | S/–/– | 1d10+2 E | 0 | [Reliable](../qualities/reliable-quality.md) |
+| Mechanicus Power Axe | Melee | — | — | 1d10+5 E | 6 | [Power Field](../qualities/power-field-quality.md) |
 
 _Source: DH1 The Lathe Worlds, p. 123_
 

@@ -3,7 +3,7 @@ title: "Kabalite Warrior (RT)"
 slug: kabalite-warrior-rt
 type: career
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt]
 tags: [career, career-path, line-rt]
 sources:
@@ -34,7 +34,7 @@ _Source: RT The Soul Reaver, p. 103_
 
 **Starting Traits:** Keen Senses, Non-Imperial, Matchless Grace, Power Through Pain, Speak Not Unto the Alien, Soul’s Nemesis.
 
-**Starting Gear:** Best Craftsmanship splinter pistol or Good Craftsmanship splinter rifle or Common Craftsmanship shardcarbine, Best Craftsmanship mono-sword or Common Craftsmanship power sword, Kabalite armour, micro-bead, translator unit, gruesome trophy or kill-recorder, 2 doses of any one poison or 3 doses of any one combat drug.
+**Starting Gear:** [Best Craftsmanship](../qualities/craftsmanship.md) splinter pistol or Good Craftsmanship splinter rifle or Common Craftsmanship shardcarbine, Best Craftsmanship mono-sword or Common Craftsmanship power sword, Kabalite armour, micro-bead, translator unit, gruesome trophy or kill-recorder, 2 doses of any one poison or 3 doses of any one combat drug.
 
 _Source: RT The Soul Reaver, p. 103_
 

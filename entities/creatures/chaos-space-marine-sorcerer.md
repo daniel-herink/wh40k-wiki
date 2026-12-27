@@ -3,7 +3,7 @@ title: "Chaos Space Marine Sorcerer"
 slug: chaos-space-marine-sorcerer
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [creature, chaos-space-marines, line-dw]
 sources:
@@ -43,8 +43,8 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| [Force Sword](../weapons/force-sword.md) | — | — | 1d10+19 R | 7 | — | — | Balanced, Special |
-| [Astartes Bolt Pistol](../weapons/astartes-bolt-pistol.md) | 30m | S/3/– | 2d10+5 X | 5 | 12 | Full | Tearing |
+| [Force Sword](../weapons/force-sword.md) | — | — | 1d10+19 R | 7 | — | — | [Balanced](../qualities/balanced-quality.md), Special |
+| [Astartes Bolt Pistol](../weapons/astartes-bolt-pistol.md) | 30m | S/3/– | 2d10+5 X | 5 | 12 | Full | [Tearing](../qualities/tearing-quality.md) |
 | Astartes Combat Blade | — | — | 1d10+14 R | 2 | — | — | — |
 
 ### Special rules

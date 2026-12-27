@@ -46,7 +46,7 @@ _Fan-made material._
 
 | Weapon | Mounting | Facing | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|---|
-| [Twin-linked Shuriken Catapult](../weapons/shuriken-catapult.md) | Pilot-operated | Front | 60m | S/3/10 | 1d10+4 R | 6 | 100 | 2 Full | Reliable, Twin-Link |
+| [Twin-linked Shuriken Catapult](../weapons/shuriken-catapult.md) | Pilot-operated | Front | 60m | S/3/10 | 1d10+4 R | 6 | 100 | 2 Full | [Reliable](../qualities/reliable-quality.md), Twin-Link |
 
 #### Special rules
 
@@ -86,7 +86,7 @@ _Source: RT Fear and Loathing 1.5.2, p. 90_
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| Twin-Shuriken Catapult † | Basic | 80m | S/3/10 | 1d10+3 (I) | 3 | 180 | 2 Full | Razor Sharp, Reliable, Twin-Linked |
+| Twin-Shuriken Catapult † | Basic | 80m | S/3/10 | 1d10+3 (I) | 3 | 180 | 2 Full | [Razor Sharp](../qualities/razor-sharp-quality.md), [Reliable](../qualities/reliable-quality.md), [Twin-Linked](../qualities/twin-linked-quality.md) |
 
 † One Hull-mounted, forward facing twin-linked shuriken catapult.
 

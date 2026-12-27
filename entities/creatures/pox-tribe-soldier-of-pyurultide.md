@@ -3,7 +3,7 @@ title: "Pox Tribe Soldier of Pyurultide"
 slug: pox-tribe-soldier-of-pyurultide
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [creature, heretics-and-cultists, line-bc]
 sources:
@@ -42,10 +42,10 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| Battered Autogun | Basic | 100m | S/3/10 | 1d10+2 I | 0 | 30 | Full | Noxious Discharge, Unreliable |
-| Corroded [Lasgun](../weapons/lasgun.md) | Basic | 100m | S/3/– | 1d10+3 E | 0 | 60 | Full | Ammo Glutton, Recharge |
-| Rusted Bayonet | Melee | — | — | 1d5+3 R | 0 | — | — | Toxic [1] |
-| Blight Grenade | Thrown | 9m | S/–/– | 2d10 E | 0 | 1 | — | Toxic [2], Blast [6] |
+| Battered Autogun | Basic | 100m | S/3/10 | 1d10+2 I | 0 | 30 | Full | Noxious Discharge, [Unreliable](../qualities/unreliable-quality.md) |
+| Corroded [Lasgun](../weapons/lasgun.md) | Basic | 100m | S/3/– | 1d10+3 E | 0 | 60 | Full | Ammo Glutton, [Recharge](../qualities/recharge-quality.md) |
+| Rusted Bayonet | Melee | — | — | 1d5+3 R | 0 | — | — | [Toxic](../qualities/toxic-quality.md) [1] |
+| Blight Grenade | Thrown | 9m | S/–/– | 2d10 E | 0 | 1 | — | [Toxic](../qualities/toxic-quality.md) [2], [Blast](../qualities/blast-quality.md) [6] |
 
 _Source: BC Tome of Decay, p. 90_
 

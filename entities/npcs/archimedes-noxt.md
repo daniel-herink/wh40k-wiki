@@ -3,7 +3,7 @@ title: "Archimedes Noxt"
 slug: archimedes-noxt
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dh1]
 tags: [npc, mutants, line-dh1]
 sources:
@@ -50,9 +50,9 @@ sources:
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
 | [Hand cannon](../weapons/hand-cannon.md) with red-dot laser sight | 35m | S/–/– | 1d10+4 I | 2 | 5 | 2 Full | — |
-| unarmed | — | — | 1d5+3 I | — | — | — | Primitive |
-| [chainsword](../weapons/chainsword.md) | — | — | 1d10+8 R | 2 | — | — | Balanced, Tearing |
-| weighted leather gloves | — | — | 1d5+5 I | — | — | — | treat as brass knuckles, Primitive |
+| unarmed | — | — | 1d5+3 I | — | — | — | [Primitive](../qualities/primitive-quality.md) |
+| [chainsword](../weapons/chainsword.md) | — | — | 1d10+8 R | 2 | — | — | [Balanced](../qualities/balanced-quality.md), [Tearing](../qualities/tearing-quality.md) |
+| weighted leather gloves | — | — | 1d5+5 I | — | — | — | treat as brass knuckles, [Primitive](../qualities/primitive-quality.md) |
 
 _Includes Strength Bonus._
 

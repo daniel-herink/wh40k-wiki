@@ -33,7 +33,7 @@ sources:
 
 **Armour:** Implanted ceramic plates and stone-like hide (5 Arms, 8 Body, 6 Head, 5 Legs)
 
-**Gear:** [Bionic respiratory system](../gear/cybernetics.md#bionic-respiratory-system) (Good Craftsmanship), implanted vox, photo-visor, and suicide device (as bomb collar, self-detonated), spare ammo drum for heavy stubber
+**Gear:** [Bionic respiratory system](../gear/cybernetics.md#bionic-respiratory-system) ([Good Craftsmanship](../qualities/craftsmanship.md)), implanted vox, photo-visor, and suicide device (as bomb collar, self-detonated), spare ammo drum for heavy stubber
 
 **Weapons:** Implanted mono-blades, Rak’Gol Razor Gun or Rak’Gol pattern heavy stubber or Rak’Gol pattern hand–flamer, 3 frag grenades, 1 krak grenade
 
@@ -42,7 +42,7 @@ sources:
 | Implanted mono-blades | — | — | 1d10+12 R | 4 | — | — | — |
 | [Rak’Gol Razor Gun](../weapons/rakgol-razor-gun.md) | 40m | S/–/– | 1d10+5 R | 0 | 10 | Full | — |
 | Rak’Gol pattern heavy stubber | 120m | –/–/10 | 1d10+5 I | 3 | 40 | Full | — |
-| Rak’Gol pattern hand–[flamer](../weapons/flamer.md) | 10m | S/–/– | 1d10+4 E | 2 | 2 | 2 Full | Flame |
+| Rak’Gol pattern hand–[flamer](../weapons/flamer.md) | 10m | S/–/– | 1d10+4 E | 2 | 2 | 2 Full | [Flame](../qualities/flame-quality.md) |
 | [frag grenades](../gear/grenades-and-missiles.md#frag-grenade) | — | — | — | — | — | — | — |
 | [krak grenade](../gear/grenades-and-missiles.md#krak-grenade) | — | — | — | — | — | — | — |
 

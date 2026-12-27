@@ -36,7 +36,7 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| [Club](../weapons/club.md) | 1d10+3 I | — | Primitive |
+| [Club](../weapons/club.md) | 1d10+3 I | — | [Primitive](../qualities/primitive-quality.md) |
 
 _Source: DH1 Purge the Unclean, p. 130_
 

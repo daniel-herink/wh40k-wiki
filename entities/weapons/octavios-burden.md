@@ -3,7 +3,7 @@ title: "Octavio's Burden"
 slug: octavios-burden
 type: weapon
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dw]
 tags: [weapon, line-dw]
 sources:
@@ -17,7 +17,7 @@ class: ["Basic"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DW Rites of Battle | 159 | official | Basic | 100m | S/2/4 | 2d10+5 X | 5 | 28 | Full | Tearing | 18 kg | 25 | Distinguished |
+| DW Rites of Battle | 159 | official | Basic | 100m | S/2/4 | 2d10+5 X | 5 | 28 | Full | [Tearing](../qualities/tearing-quality.md) | 18 kg | 25 | Distinguished |
 
 ## Description
 

@@ -3,7 +3,7 @@ title: "Orthos Korrell"
 slug: orthos-korrell
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [rt]
 tags: [npc, heretics-and-cultists, line-rt]
 sources:
@@ -38,7 +38,7 @@ sources:
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| [Chainaxe](../weapons/chain-axe.md) | Melee | 2d10+8 R | 2 | Tearing, Unwieldy |
+| [Chainaxe](../weapons/chain-axe.md) | Melee | 2d10+8 R | 2 | [Tearing](../qualities/tearing-quality.md), [Unwieldy](../qualities/unwieldy-quality.md) |
 
 _Source: RT Twilight Crusade, p. 107_
 

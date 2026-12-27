@@ -3,7 +3,7 @@ title: "Astartes Incinerator"
 slug: astartes-incinerator
 type: weapon
 created: 2026-12-22
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -17,7 +17,7 @@ class: ["Basic"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Min. Rank |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 Daemon Hunter | 133 | official | Basic | 30m | S/–/– | 2d10+6 E | 6 | 10 | 2 Full | Flame, Sanctified | 65 kg | 3 |
+| DH1 Daemon Hunter | 133 | official | Basic | 30m | S/–/– | 2d10+6 E | 6 | 10 | 2 Full | [Flame](../qualities/flame-quality.md), [Sanctified](../qualities/sanctified-quality.md) | 65 kg | 3 |
 
 ## Description
 

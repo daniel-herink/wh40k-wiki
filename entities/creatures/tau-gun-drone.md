@@ -3,7 +3,7 @@ title: "Tau Gun Drone"
 slug: tau-gun-drone
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [creature, tau-empire, line-dw]
 sources:
@@ -38,7 +38,7 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| [Pulse Carbines](../weapons/pulse-carbine.md) | — | — | Twin-linked |
+| [Pulse Carbines](../weapons/pulse-carbine.md) | — | — | [Twin-linked](../qualities/twin-linked-quality.md) |
 
 ### Special rules
 

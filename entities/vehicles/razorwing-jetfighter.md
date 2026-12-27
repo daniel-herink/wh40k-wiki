@@ -37,8 +37,8 @@ sources:
 
 | Weapon | Mounting | Facing | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|---|
-| [Twin-linked splinter rifles](../weapons/splinter-rifle.md) | Pilot-operated | Front | 80m | S/3/5 | 1d10+2 R | 3 | 500 | 2 Full | Toxic, Twin-Linked |
-| [Dark lances](../weapons/dark-lance.md) | Pilot-operated | Front | 160m | S/–/– | 3d10+10 X | 20 | 50 | 3 Full | Felling, Proven [4] |
+| [Twin-linked splinter rifles](../weapons/splinter-rifle.md) | Pilot-operated | Front | 80m | S/3/5 | 1d10+2 R | 3 | 500 | 2 Full | [Toxic](../qualities/toxic-quality.md), [Twin-Linked](../qualities/twin-linked-quality.md) |
+| [Dark lances](../weapons/dark-lance.md) | Pilot-operated | Front | 160m | S/–/– | 3d10+10 X | 20 | 50 | 3 Full | [Felling](../qualities/felling-quality.md), [Proven](../qualities/proven-quality.md) [4] |
 
 And four pilot-operated missiles chosen from the following list: monoscythe missiles, necrotoxin missiles, shatterfield missiles.
 

@@ -3,7 +3,7 @@ title: "Epistolary Zadkiel"
 slug: epistolary-zadkiel
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [npc, people-of-the-imperium, line-dw]
 sources:
@@ -37,7 +37,7 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| [Force Sword](../weapons/force-sword.md) | 1d10+10 E | 2 | Balanced, Special |
+| [Force Sword](../weapons/force-sword.md) | 1d10+10 E | 2 | [Balanced](../qualities/balanced-quality.md), Special |
 
 _Source: DW The Jericho Reach, p. 22_
 

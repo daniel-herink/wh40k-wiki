@@ -39,9 +39,9 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| Personally designed needle pistol | 25m | S/–/– | 1d10+2 R | 4 | 8 | Full | Accurate, Toxic |
-| Khayer-Addin duelling [laspistol](../weapons/laspistol.md) | 30m | S/–/– | 1d10+4 E | 4 | 1 | Full | Accurate, Tearing |
-| Serpentine Power Blade | — | — | 1d0+4 E | 6 | — | — | Power Field |
+| Personally designed needle pistol | 25m | S/–/– | 1d10+2 R | 4 | 8 | Full | [Accurate](../qualities/accurate-quality.md), [Toxic](../qualities/toxic-quality.md) |
+| Khayer-Addin duelling [laspistol](../weapons/laspistol.md) | 30m | S/–/– | 1d10+4 E | 4 | 1 | Full | [Accurate](../qualities/accurate-quality.md), [Tearing](../qualities/tearing-quality.md) |
+| Serpentine Power Blade | — | — | 1d0+4 E | 6 | — | — | [Power Field](../qualities/power-field-quality.md) |
 
 _Source: DH1 Ascension, p. 249_
 

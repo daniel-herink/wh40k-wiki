@@ -3,7 +3,7 @@ title: "Cyluk"
 slug: cyluk
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [npc, tech-heresy-and-constructs, line-dw]
 sources:
@@ -36,8 +36,8 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Colossal Chainblade | 1d10+20 R | 5 | Tearing, Unbalanced |
-| Scourge | 1d10+12 R | 0 | Tearing, Primitive, Flexible |
+| Colossal Chainblade | 1d10+20 R | 5 | [Tearing](../qualities/tearing-quality.md), [Unbalanced](../qualities/unbalanced-quality.md) |
+| Scourge | 1d10+12 R | 0 | [Tearing](../qualities/tearing-quality.md), [Primitive](../qualities/primitive-quality.md), [Flexible](../qualities/flexible-quality.md) |
 
 ### Special rules
 

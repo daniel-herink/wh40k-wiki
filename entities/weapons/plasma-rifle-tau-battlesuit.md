@@ -23,8 +23,8 @@ class: ["Basic", "Crisis, Riptide Secondary", "Heavy"]
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | RT Tau Character Guide (as “Plasma Rifle”) | 36 | official | — | Heavy | 90m | S/2/4 | 2d10+4 E | 10 | 16 | Full | — | 15 kg | Extremely Rare |
 | RT Twilight Crusade (as “Plasma Rifle”) | 77 | official | — | Heavy | 90m | S/2/4 | 2d10+4 E | 10 | 16 | Full | — | — | — |
-| DW Core Rulebook (as “Plasma Rifle”) | 367 | official | — | Basic | 90m | S/2/– | 2d10+9 E | 8 | — | — | Tearing, Mounted | — | — |
-| RT Fear and Loathing 1.5.2 (as “Plasma Rifle”) | 81 | fan | – | Crisis, Riptide Secondary | 90m | S/2/- | 2d10+9E | 10 | — | — | Tearing | — | Extremely Rare |
+| DW Core Rulebook (as “Plasma Rifle”) | 367 | official | — | Basic | 90m | S/2/– | 2d10+9 E | 8 | — | — | [Tearing](../qualities/tearing-quality.md), Mounted | — | — |
+| RT Fear and Loathing 1.5.2 (as “Plasma Rifle”) | 81 | fan | – | Crisis, Riptide Secondary | 90m | S/2/- | 2d10+9E | 10 | — | — | [Tearing](../qualities/tearing-quality.md) | — | Extremely Rare |
 
 ## Mounted on
 

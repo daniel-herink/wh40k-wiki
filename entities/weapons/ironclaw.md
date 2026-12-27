@@ -3,7 +3,7 @@ title: "Ironclaw"
 slug: ironclaw
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh1]
 tags: [weapon, line-dh1, no-description]
 sources:
@@ -17,7 +17,7 @@ class: ["Basic"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 The Inquisitor's Handbook | 162 | official | Basic | 30m | S/2/– | 1d10+4 I | 0 | 12 | Full | Reliable, Scatter | 6.5 kg | 80 | Scarce |
+| DH1 The Inquisitor's Handbook | 162 | official | Basic | 30m | S/2/– | 1d10+4 I | 0 | 12 | Full | [Reliable](../qualities/reliable-quality.md), [Scatter](../qualities/scatter-quality.md) | 6.5 kg | 80 | Scarce |
 
 ## Description
 

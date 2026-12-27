@@ -38,8 +38,8 @@ sources:
 
 | Weapon | Mounting | Facing | Class | Range | RoF | Damage | Pen | Clip | Special |
 |---|---|---|---|---|---|---|---|---|---|
-| [Twin-linked Heavy Bolters](../weapons/heavy-bolter.md) | Turret | Front/Side | Heavy | 150m | –/–/10 | 2d10+10 X | 6 | 400 | Tearing, Twin-linked |
-| [Twin-linked Lascannons](../weapons/lascannon.md) | Sponson | Front, Sides, Rear | Heavy | 300m | S/–/– | 6d10+10 E | 10 | 30 | Twin-linked |
+| [Twin-linked Heavy Bolters](../weapons/heavy-bolter.md) | Turret | Front/Side | Heavy | 150m | –/–/10 | 2d10+10 X | 6 | 400 | [Tearing](../qualities/tearing-quality.md), [Twin-linked](../qualities/twin-linked-quality.md) |
+| [Twin-linked Lascannons](../weapons/lascannon.md) | Sponson | Front, Sides, Rear | Heavy | 300m | S/–/– | 6d10+10 E | 10 | 30 | [Twin-linked](../qualities/twin-linked-quality.md) |
 
 ### Special rules
 

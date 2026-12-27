@@ -34,7 +34,7 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Medicae tools | 1d10+4 R | 2 | Toxic |
+| Medicae tools | 1d10+4 R | 2 | [Toxic](../qualities/toxic-quality.md) |
 
 _Includes Strength Bonus._
 

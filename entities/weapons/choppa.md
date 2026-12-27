@@ -18,8 +18,8 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 Creatures Anathema | 103 | official | Melee | – | – | 1d10+1 R | 2 | – | – | Tearing, Unbalanced | 5 kg | 600 | Scarce/Common† |
-| DH2 Enemies Without | 49 | official | Melee | – | – | 1d10+1 R | 2 | – | – | Unbalanced | 1 kg | — | Rare |
+| DH1 Creatures Anathema | 103 | official | Melee | – | – | 1d10+1 R | 2 | – | – | [Tearing](../qualities/tearing-quality.md), [Unbalanced](../qualities/unbalanced-quality.md) | 5 kg | 600 | Scarce/Common† |
+| DH2 Enemies Without | 49 | official | Melee | – | – | 1d10+1 R | 2 | – | – | [Unbalanced](../qualities/unbalanced-quality.md) | 1 kg | — | Rare |
 
 ## Description
 

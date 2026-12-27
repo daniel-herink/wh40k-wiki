@@ -3,7 +3,7 @@ title: "Blunderbuss"
 slug: blunderbuss
 type: weapon
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dh1, rt]
 tags: [weapon, line-dh1, line-rt]
 sources:
@@ -19,8 +19,8 @@ class: ["Basic"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 The Inquisitor's Handbook | 96 | official | Basic | 10m | S/–/– | 1d10+1 I | 0 | 1 | 5 Full | Inaccurate, Primitive, Scatter, Unreliable | 4 kg | 35 | Rare |
-| RT Into the Storm | 114 | official | Basic | 30m | S/–/– | 1d10+2 I | 0 | 1 | 2 Full | Primitive, Unreliable, Inaccurate | 4 kg | — | Plentiful |
+| DH1 The Inquisitor's Handbook | 96 | official | Basic | 10m | S/–/– | 1d10+1 I | 0 | 1 | 5 Full | [Inaccurate](../qualities/inaccurate-quality.md), [Primitive](../qualities/primitive-quality.md), [Scatter](../qualities/scatter-quality.md), [Unreliable](../qualities/unreliable-quality.md) | 4 kg | 35 | Rare |
+| RT Into the Storm | 114 | official | Basic | 30m | S/–/– | 1d10+2 I | 0 | 1 | 2 Full | [Primitive](../qualities/primitive-quality.md), [Unreliable](../qualities/unreliable-quality.md), [Inaccurate](../qualities/inaccurate-quality.md) | 4 kg | — | Plentiful |
 
 ## Description
 

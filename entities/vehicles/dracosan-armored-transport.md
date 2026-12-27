@@ -38,10 +38,10 @@ _Fan-made material._
 
 | Weapon | Mounting | Facing | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|---|
-| [Lascannon](../weapons/lascannon.md) † | Hull | — | 300m | S/–/– | 5d10+10 E | 10 | 30 | 2 Full | Proven (3), Twin-Linked |
-| [Demolisher Cannon](../weapons/demolisher-cannon.md) † | Hull | — | 50m | S/–/– | 4d10+20 X | 10 | 2 | Full | Blast (10), Concussive (3) |
-| [Multi-Laser](../weapons/multi-laser.md) †† | Pintle | — | 150m | –/–/5 | 2d10+10 E | 2 | 60 | Full | Reliable |
-| [Heavy Flamer](../weapons/heavy-flamer.md) †† | Pintle | Front | 30m | S/–/– | 2d10+4 E | 4 | 20 | 2 Full | Flame, Spray |
+| [Lascannon](../weapons/lascannon.md) † | Hull | — | 300m | S/–/– | 5d10+10 E | 10 | 30 | 2 Full | [Proven](../qualities/proven-quality.md) (3), [Twin-Linked](../qualities/twin-linked-quality.md) |
+| [Demolisher Cannon](../weapons/demolisher-cannon.md) † | Hull | — | 50m | S/–/– | 4d10+20 X | 10 | 2 | Full | [Blast](../qualities/blast-quality.md) (10), [Concussive](../qualities/concussive-quality.md) (3) |
+| [Multi-Laser](../weapons/multi-laser.md) †† | Pintle | — | 150m | –/–/5 | 2d10+10 E | 2 | 60 | Full | [Reliable](../qualities/reliable-quality.md) |
+| [Heavy Flamer](../weapons/heavy-flamer.md) †† | Pintle | Front | 30m | S/–/– | 2d10+4 E | 4 | 20 | 2 Full | [Flame](../qualities/flame-quality.md), [Spray](../qualities/spray-quality.md) |
 
 † One Hull Mounted Weapon (Selected at purchase).
 

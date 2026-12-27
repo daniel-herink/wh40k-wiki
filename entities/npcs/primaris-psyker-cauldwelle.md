@@ -3,7 +3,7 @@ title: "Primaris Psyker Cauldwelle"
 slug: primaris-psyker-cauldwelle
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [ow]
 tags: [npc, people-of-the-imperium, line-ow]
 sources:
@@ -42,8 +42,8 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Laspistol](../weapons/laspistol.md) | Pistol | 30m | S/2/– | 1d10+2 E | 0 | 30 | Half | Reliable |
-| [force staff](../weapons/force-staff.md) | Melee | — | — | 1d10+9 I | 7 | — | — | Force |
+| [Laspistol](../weapons/laspistol.md) | Pistol | 30m | S/2/– | 1d10+2 E | 0 | 30 | Half | [Reliable](../qualities/reliable-quality.md) |
+| [force staff](../weapons/force-staff.md) | Melee | — | — | 1d10+9 I | 7 | — | — | [Force](../qualities/force-quality.md) |
 
 ### Special rules
 

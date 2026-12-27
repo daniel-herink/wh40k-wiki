@@ -3,7 +3,7 @@ title: "Flying Claw"
 slug: flying-claw
 type: weapon
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -17,7 +17,7 @@ class: ["Melee/ Thrown"]
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|
-| RT Faith and Coin | 90 | official | Melee/ Thrown | —/10m | 1d10+3 R | 2 | Flexible, Primitive, Snare, Tearing | 1.5 kg | Rare |
+| RT Faith and Coin | 90 | official | Melee/ Thrown | —/10m | 1d10+3 R | 2 | [Flexible](../qualities/flexible-quality.md), [Primitive](../qualities/primitive-quality.md), [Snare](../qualities/snare-quality.md), [Tearing](../qualities/tearing-quality.md) | 1.5 kg | Rare |
 
 ## Description
 

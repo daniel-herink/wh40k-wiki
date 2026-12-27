@@ -48,12 +48,12 @@ sources:
 
 | Weapon | Mounting | Facing | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|---|
-| [Multi-laser](../weapons/multi-laser.md) † | Turret | — | 150m | –/–/5 | 2d10+10 E | 2 | 100 | 2 Full | Reliable |
-| [Heavy Bolter](../weapons/heavy-bolter.md) † | Turret | — | 150m | –/–/6 | 1d10+8 X | 5 | 60 | Full | Tearing |
-| [Heavy Flamer](../weapons/heavy-flamer.md) † | Turret | — | 30m | S/–/– | 1d10+5 E | 4 | 20 | 2 Full | Flame, Spray |
-| [Autocannon](../weapons/autocannon.md) † | Turret | — | 300m | S/3/– | 3d10+8 I | 6 | 40 | 2 Full | Reliable |
-| [Heavy Bolter](../weapons/heavy-bolter.md) †† | Hull | Front | 150m | –/–/6 | 1d10+8 X | 5 | 60 | Full | Tearing |
-| [Heavy Flamer](../weapons/heavy-flamer.md) †† | Hull | Front | 30m | S/–/– | 1d10+5 E | 4 | 20 | 2 Full | Flame, Spray |
+| [Multi-laser](../weapons/multi-laser.md) † | Turret | — | 150m | –/–/5 | 2d10+10 E | 2 | 100 | 2 Full | [Reliable](../qualities/reliable-quality.md) |
+| [Heavy Bolter](../weapons/heavy-bolter.md) † | Turret | — | 150m | –/–/6 | 1d10+8 X | 5 | 60 | Full | [Tearing](../qualities/tearing-quality.md) |
+| [Heavy Flamer](../weapons/heavy-flamer.md) † | Turret | — | 30m | S/–/– | 1d10+5 E | 4 | 20 | 2 Full | [Flame](../qualities/flame-quality.md), [Spray](../qualities/spray-quality.md) |
+| [Autocannon](../weapons/autocannon.md) † | Turret | — | 300m | S/3/– | 3d10+8 I | 6 | 40 | 2 Full | [Reliable](../qualities/reliable-quality.md) |
+| [Heavy Bolter](../weapons/heavy-bolter.md) †† | Hull | Front | 150m | –/–/6 | 1d10+8 X | 5 | 60 | Full | [Tearing](../qualities/tearing-quality.md) |
+| [Heavy Flamer](../weapons/heavy-flamer.md) †† | Hull | Front | 30m | S/–/– | 1d10+5 E | 4 | 20 | 2 Full | [Flame](../qualities/flame-quality.md), [Spray](../qualities/spray-quality.md) |
 
 † Turret-mounted weapon (choose one of the following).
 
@@ -64,7 +64,7 @@ sources:
 | Weapon | Mounting | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
 | [Heavy Stubber](../weapons/heavy-stubber.md) † | Pintle | 100m | –/–/8 | 1d10+4 I | 3 | 80 | 2 Full | — |
-| [Storm Bolter](../weapons/storm-bolter.md) † | Pintle | 90m | S/2/4 | 1d10+5 X | 4 | 60 | Full | Storm, Tearing |
+| [Storm Bolter](../weapons/storm-bolter.md) † | Pintle | 90m | S/2/4 | 1d10+5 X | 4 | 60 | Full | [Storm](../qualities/storm-quality.md), [Tearing](../qualities/tearing-quality.md) |
 
 † The Chimera may take one Pintle-mounted weapon mounted atop the turret (choose one of the following).
 
@@ -106,15 +106,15 @@ _Source: OW Core Rulebook, p. 218–219_
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Multilaser](../weapons/multi-laser.md) † | Vehicle | 150m | –/–/5 | 2d10+10 (E) | 2 | 100 | 2 Full | Reliable |
-| [Heavy Bolter](../weapons/heavy-bolter.md) † | Heavy | 150m | –/–/6 | 1d10+8 (X) | 5 | 60 | 2 Full | Tearing |
-| [Autocannon](../weapons/autocannon.md) † | Heavy | 300m | S/3/– | 3d10+8 (I) | 6 | 40 | 2 Full | Reliable |
-| [Heavy Flamer](../weapons/heavy-flamer.md) † | Heavy | 90m | S/2/4 | 1d10+5 (E) | 4 | 20 | 2 Full | Flame, Spray |
-| [Heavy Bolter](../weapons/heavy-bolter.md) †† | Heavy | 150m | –/–/6 | 1d10+8 (X) | 5 | 60 | 2 Full | Tearing |
-| [Heavy Flamer](../weapons/heavy-flamer.md) †† | Heavy | 90m | S/2/4 | 1d10+5 (E) | 4 | 20 | 2 Full | Flame, Spray |
-| [Storm Bolter](../weapons/storm-bolter.md) ††† | Basic | 90m | S/2/4 | 1d10+5 (X) | 4 | 60 | Full | Storm, Tearing |
+| [Multilaser](../weapons/multi-laser.md) † | Vehicle | 150m | –/–/5 | 2d10+10 (E) | 2 | 100 | 2 Full | [Reliable](../qualities/reliable-quality.md) |
+| [Heavy Bolter](../weapons/heavy-bolter.md) † | Heavy | 150m | –/–/6 | 1d10+8 (X) | 5 | 60 | 2 Full | [Tearing](../qualities/tearing-quality.md) |
+| [Autocannon](../weapons/autocannon.md) † | Heavy | 300m | S/3/– | 3d10+8 (I) | 6 | 40 | 2 Full | [Reliable](../qualities/reliable-quality.md) |
+| [Heavy Flamer](../weapons/heavy-flamer.md) † | Heavy | 90m | S/2/4 | 1d10+5 (E) | 4 | 20 | 2 Full | [Flame](../qualities/flame-quality.md), [Spray](../qualities/spray-quality.md) |
+| [Heavy Bolter](../weapons/heavy-bolter.md) †† | Heavy | 150m | –/–/6 | 1d10+8 (X) | 5 | 60 | 2 Full | [Tearing](../qualities/tearing-quality.md) |
+| [Heavy Flamer](../weapons/heavy-flamer.md) †† | Heavy | 90m | S/2/4 | 1d10+5 (E) | 4 | 20 | 2 Full | [Flame](../qualities/flame-quality.md), [Spray](../qualities/spray-quality.md) |
+| [Storm Bolter](../weapons/storm-bolter.md) ††† | Basic | 90m | S/2/4 | 1d10+5 (X) | 4 | 60 | Full | [Storm](../qualities/storm-quality.md), [Tearing](../qualities/tearing-quality.md) |
 | [Heavy Stubber](../weapons/heavy-stubber.md) ††† | Heavy | 100m | –/–/8 | 1d10+4 (I) | 3 | 80 | 2 Full | — |
-| [Lasgun](../weapons/lasgun.md) | Basic | 100m | S/3/– | 1d10+3 (E) | 0 | 60 | 1 Full | Reliable |
+| [Lasgun](../weapons/lasgun.md) | Basic | 100m | S/3/– | 1d10+3 (E) | 0 | 60 | 1 Full | [Reliable](../qualities/reliable-quality.md) |
 
 † One turret-mounted weapon (choose one of the following).
 

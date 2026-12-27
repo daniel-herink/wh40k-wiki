@@ -31,13 +31,13 @@ sources:
 
 **Traits:** [Touched by the Fates](../traits/touched-by-the-fates-trait.md) (3)
 
-**Armour:** Good Craftsmanship Flak Coat (Arms 3; Body 3; Legs 3)
+**Armour:** [Good Craftsmanship](../qualities/craftsmanship.md) Flak Coat (Arms 3; Body 3; Legs 3)
 
 **Gear:** Administratum robes, auto-quill, chrono, dataslate, rebreather
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| Good Craftsmanship [Laspistol](../weapons/laspistol.md) | 30m | S/–/– | 1d10+2 E | 0 | 30 | Full | Reliable |
+| Good Craftsmanship [Laspistol](../weapons/laspistol.md) | 30m | S/–/– | 1d10+2 E | 0 | 30 | Full | [Reliable](../qualities/reliable-quality.md) |
 
 _Source: RT Warpstorm 3: Fallen Suns, p. 59_
 

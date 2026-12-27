@@ -3,7 +3,7 @@ title: "Deadly Natural Weapons"
 slug: deadly-natural-weapons
 type: trait
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-26
 lines: [bc, ow, dh2]
 tags: [trait, creature-trait, line-bc, line-ow, line-dh2]
 sources:
@@ -24,7 +24,7 @@ sources:
 
 ## Rules text
 
-This creature’s natural attacks are powerful enough to crush plasteel or punch through armour. The creature gains all the benefits of the Natural Weapons Trait, except that its attacks no longer have the Primitive Special Quality.
+This creature’s natural attacks are powerful enough to crush plasteel or punch through armour. The creature gains all the benefits of the Natural Weapons Trait, except that its attacks no longer have the [Primitive](../qualities/primitive-quality.md) Special Quality.
 
 _Source: BC Core Rulebook, p. 142_
 

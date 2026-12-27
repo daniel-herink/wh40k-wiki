@@ -3,7 +3,7 @@ title: "Soul Blade"
 slug: soul-blade
 type: weapon
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -17,7 +17,7 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|
-| RT Faith and Coin | 90 | official | Melee | — | 2d10 R | 2 | Primitive, Unbalanced, Sanctified | 5.5 kg | Near Unique |
+| RT Faith and Coin | 90 | official | Melee | — | 2d10 R | 2 | [Primitive](../qualities/primitive-quality.md), [Unbalanced](../qualities/unbalanced-quality.md), [Sanctified](../qualities/sanctified-quality.md) | 5.5 kg | Near Unique |
 
 ## Description
 

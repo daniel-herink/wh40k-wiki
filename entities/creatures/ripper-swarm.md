@@ -3,7 +3,7 @@ title: "Ripper Swarm"
 slug: ripper-swarm
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [creature, tyranids, line-dw]
 sources:
@@ -56,7 +56,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 #### Special rules
 
-**Horde:** Rippers can be used as a Horde (see the Horde rules on page 359 of the Deathwatch Rulebook). While in a Horde, Rippers gain the Rampage, Relentless, and Overwhelming Traits, the Swift Attack Talent, and their attacks gain the Tearing quality. A Horde of Rippers has the Fear 1 (Disturbing) Trait. Alter the Size Trait as appropriate for Horde magnitude.
+**Horde:** Rippers can be used as a Horde (see the Horde rules on page 359 of the Deathwatch Rulebook). While in a Horde, Rippers gain the Rampage, Relentless, and Overwhelming Traits, the Swift Attack Talent, and their attacks gain the [Tearing](../qualities/tearing-quality.md) quality. A Horde of Rippers has the Fear 1 (Disturbing) Trait. Alter the Size Trait as appropriate for Horde magnitude.
 
 **Biomorphs:** At the GM’s discretion, Rippers may be given any of the following Traits:
 
@@ -125,7 +125,7 @@ _Source: DW Mark of the Xenos, p. 49–50_
 
 #### Special rules
 
-**Horde:** Rippers can be used as a Horde (see the Horde rules on page 359 of the DEATHWATCH Core Rulebook). When in a Horde, Rippers gain the Relentless and Overwhelming Traits, the Swift Attack Talent, and all their attacks gain the Tearing quality. A Horde of Rippers has the Fear (1) Trait. Alter the Size Trait as appropriate for Horde magnitude.
+**Horde:** Rippers can be used as a Horde (see the Horde rules on page 359 of the DEATHWATCH Core Rulebook). When in a Horde, Rippers gain the Relentless and Overwhelming Traits, the Swift Attack Talent, and all their attacks gain the [Tearing](../qualities/tearing-quality.md) quality. A Horde of Rippers has the Fear (1) Trait. Alter the Size Trait as appropriate for Horde magnitude.
 
 **Biomorphs:** At the GM’s discretion, Rippers may be given any of the following biomorphs:
 
@@ -170,7 +170,7 @@ _Source: DW Ark of Lost Souls, p. 131–132_
 
 #### Special rules
 
-**Horde:** Rippers can be used as a Horde (see page 359 of the Deathwatch rulebook for the rules for Hordes). While in a Horde, Rippers gain the Rampage, Relentless and Overwhelming Traits, the Swift Attack Talent, and their attacks gain the Tearing quality. A Horde of Rippers has the Fear 1 (Disturbing) Trait. Alter the Size Trait as appropriate for Horde magnitude.
+**Horde:** Rippers can be used as a Horde (see page 359 of the Deathwatch rulebook for the rules for Hordes). While in a Horde, Rippers gain the Rampage, Relentless and Overwhelming Traits, the Swift Attack Talent, and their attacks gain the [Tearing](../qualities/tearing-quality.md) quality. A Horde of Rippers has the Fear 1 (Disturbing) Trait. Alter the Size Trait as appropriate for Horde magnitude.
 
 **Biomorphs:** At the GM’s discretion, Rippers may be given any of the following Traits:
 

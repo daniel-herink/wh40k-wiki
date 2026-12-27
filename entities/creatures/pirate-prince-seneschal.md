@@ -3,7 +3,7 @@ title: "Pirate Prince Seneschal"
 slug: pirate-prince-seneschal
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [creature, outlaws-and-renegades, line-bc]
 sources:
@@ -34,14 +34,14 @@ sources:
 
 **Talents:** [Disarm](../talents/disarm.md), [Hip Shooting](../talents/hip-shooting.md), [Nerves of Steel](../talents/nerves-of-steel.md), [Takedown](../talents/takedown.md)
 
-**Gear:** A Seneschal’s gear is highly individualised, but all of it is at least of Good Craftsmanship. He also likely has some form of narcotics. Obscura is one common option, but there are a wide variety of other, more exotic flavours from the Screaming Vortex that he might possess
+**Gear:** A Seneschal’s gear is highly individualised, but all of it is at least of [Good Craftsmanship](../qualities/craftsmanship.md). He also likely has some form of narcotics. Obscura is one common option, but there are a wide variety of other, more exotic flavours from the Screaming Vortex that he might possess
 
 **Threat Rating:** Elite
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Special |
 |---|---|---|---|---|---|---|---|
-| [Inferno pistol](../weapons/inferno-pistol.md) | Pistol | 10m | S/–/– | 2d10+10 E | 12 | 3 | Melta |
-| power rapier with duellist’s grip | Melee | — | — | 1d10+6 E | 3 | — | Balanced, Power Field |
+| [Inferno pistol](../weapons/inferno-pistol.md) | Pistol | 10m | S/–/– | 2d10+10 E | 12 | 3 | [Melta](../qualities/melta-quality.md) |
+| power rapier with duellist’s grip | Melee | — | — | 1d10+6 E | 3 | — | [Balanced](../qualities/balanced-quality.md), [Power Field](../qualities/power-field-quality.md) |
 
 Each seneschal carries his own unique weapons; and so these can be exchanged for similar weapons as desired.
 

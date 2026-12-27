@@ -3,7 +3,7 @@ title: "Thermal Cannon"
 slug: thermal-cannon
 type: weapon
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt]
 tags: [weapon, line-rt, fan-made]
 authority: fan
@@ -20,7 +20,7 @@ class: ["Knight"]
 
 | Source | Page | Authority | Mode | Class | Range | RoF | Dam | Pen | Special | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|
-| RT The Fringe is Yours | 95 | fan | – | Knight | 200m | S/-/- | 3d10+10E | 15 | Melta | Extremely Rare |
+| RT The Fringe is Yours | 95 | fan | – | Knight | 200m | S/-/- | 3d10+10E | 15 | [Melta](../qualities/melta-quality.md) | Extremely Rare |
 
 ## Description
 

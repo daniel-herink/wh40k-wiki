@@ -52,15 +52,15 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Shrieker cannon](../weapons/shrieker-cannon.md) | Heavy | 100m | –/3/10 | 2d10 R | 4 | 60 | 2 Full | Bio-Explosive, Razor Sharp, Reliable, Toxic [3] |
-| [shuriken pistol](../weapons/shuriken-pistol.md) | Pistol | 30m | S/3/5 | 1d10+2 R | 4 | 40 | 2 Full | Razor Sharp, Reliable |
+| [Shrieker cannon](../weapons/shrieker-cannon.md) | Heavy | 100m | –/3/10 | 2d10 R | 4 | 60 | 2 Full | Bio-Explosive, [Razor Sharp](../qualities/razor-sharp-quality.md), [Reliable](../qualities/reliable-quality.md), [Toxic](../qualities/toxic-quality.md) [3] |
+| [shuriken pistol](../weapons/shuriken-pistol.md) | Pistol | 30m | S/3/5 | 1d10+2 R | 4 | 40 | 2 Full | [Razor Sharp](../qualities/razor-sharp-quality.md), [Reliable](../qualities/reliable-quality.md) |
 | harlequin blade | Melee | — | — | 1d10+5 R | 0 | — | — | — |
 
 #### Special rules
 
 **Flip Belt:** The flip belt allows the user to manipulate gravity, moving with astounding grace. The user ignores penalties for Difficult Terrain and can re-roll failed Dodge Tests.
 
-**Holo-suit:** The holo-suit generates multiple images of the user. This is treated as a Force Field with a Protective Rating of 35 that never Overloads. A character who suffers one or more wounds from the Toxic quality of the shrieker cannon has been subject to the virulent gene-toxins within the cannon’s ammunition. Every turn the character must pass a Difficult (–10) Toughness Test or suffer an additional 1d10 Wounds with no reduction for Armour or Toughness Bonus. If a character takes Critical damage because of this toxin, immediately roll 1d5+5 and consult Table 7–12: Explosive Critical Effects – Body (see page 250 of the Black Crusade Core Rulebook) and apply the result. A successful Hard (–20) Medicine Test stops further toxin effects, but does not repair any of the damage already done from both from the initial weapon strike and toxin result.
+**Holo-suit:** The holo-suit generates multiple images of the user. This is treated as a Force Field with a Protective Rating of 35 that never Overloads. A character who suffers one or more wounds from the [Toxic](../qualities/toxic-quality.md) quality of the shrieker cannon has been subject to the virulent gene-toxins within the cannon’s ammunition. Every turn the character must pass a Difficult (–10) Toughness Test or suffer an additional 1d10 Wounds with no reduction for Armour or Toughness Bonus. If a character takes Critical damage because of this toxin, immediately roll 1d5+5 and consult Table 7–12: Explosive Critical Effects – Body (see page 250 of the Black Crusade Core Rulebook) and apply the result. A successful Hard (–20) Medicine Test stops further toxin effects, but does not repair any of the damage already done from both from the initial weapon strike and toxin result.
 
 _Source: BC Tome of Excess, p. 115_
 
@@ -102,8 +102,8 @@ _Source: BC Tome of Excess, p. 115_
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Shrieker Cannon](../weapons/shrieker-cannon.md) | Heavy | 150m | S/–/8 | 1d10+5 (R) | 4 | 160 | 1 Full | Reliable, Toxic (3) |
-| [Harlequin’s Kiss](../weapons/harlequins-kiss.md) | Melee | — | — | 1d10+8 (R) | 10 | — | — | Felling (4), Tearing |
+| [Shrieker Cannon](../weapons/shrieker-cannon.md) | Heavy | 150m | S/–/8 | 1d10+5 (R) | 4 | 160 | 1 Full | [Reliable](../qualities/reliable-quality.md), [Toxic](../qualities/toxic-quality.md) (3) |
+| [Harlequin’s Kiss](../weapons/harlequins-kiss.md) | Melee | — | — | 1d10+8 (R) | 10 | — | — | [Felling](../qualities/felling-quality.md) (4), [Tearing](../qualities/tearing-quality.md) |
 
 #### Special rules
 

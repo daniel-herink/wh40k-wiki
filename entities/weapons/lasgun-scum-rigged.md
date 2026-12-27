@@ -3,7 +3,7 @@ title: "Lasgun (Scum-rigged)"
 slug: lasgun-scum-rigged
 type: weapon
 created: 2026-12-23
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dh1]
 tags: [weapon, line-dh1, fan-made]
 authority: fan
@@ -20,7 +20,7 @@ class: ["Basic"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 Las Weapons | 4 | fan | Basic | 70m | S/-/- | by magazine | by magazine | Laspack or Sabot-rack | Full | Unreliable, Inaccurate, Recharge; uses 2 charges per shot | 5.5 kg | 65 | Plentiful |
+| DH1 Las Weapons | 4 | fan | Basic | 70m | S/-/- | by magazine | by magazine | Laspack or Sabot-rack | Full | [Unreliable](../qualities/unreliable-quality.md), [Inaccurate](../qualities/inaccurate-quality.md), [Recharge](../qualities/recharge-quality.md); uses 2 charges per shot | 5.5 kg | 65 | Plentiful |
 
 ## Description
 

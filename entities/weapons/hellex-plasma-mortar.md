@@ -3,7 +3,7 @@ title: "Hellex Plasma Mortar"
 slug: hellex-plasma-mortar
 type: weapon
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt]
 tags: [weapon, line-rt, fan-made]
 authority: fan
@@ -20,7 +20,7 @@ class: ["Heavy"]
 
 | Source | Page | Authority | Mode | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT The Fringe is Yours | 124 | fan | – | Heavy | 30m - 300m | S/-/- | 3d10+10X | 12 | 20 | 6 Full | Blast (8), Plasma Wave, Stable Firing Platform | Near Unique |
+| RT The Fringe is Yours | 124 | fan | – | Heavy | 30m - 300m | S/-/- | 3d10+10X | 12 | 20 | 6 Full | [Blast](../qualities/blast-quality.md) (8), [Plasma Wave](../qualities/plasma-wave-quality.md), Stable Firing Platform | Near Unique |
 
 ## Description
 

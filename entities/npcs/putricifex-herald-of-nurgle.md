@@ -45,11 +45,11 @@ sources:
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| Rotgifter Sword | Melee | 1d10+15 (I) | 2 | Corrosive, Toxic (3) |
+| Rotgifter Sword | Melee | 1d10+15 (I) | 2 | [Corrosive](../qualities/corrosive-quality.md), [Toxic](../qualities/toxic-quality.md) (3) |
 
 ### Special rules
 
-**Embodiment of Decay:** Mere exposure to Putricifex’s presence can rust and degrade even the strongest materials. While within 10 metres of Putricifex, all equipment, weaponry, and armour functions as though it were Poor Craftsmanship, regardless of its actual craftsmanship.
+**Embodiment of Decay:** Mere exposure to Putricifex’s presence can rust and degrade even the strongest materials. While within 10 metres of Putricifex, all equipment, weaponry, and armour functions as though it were [Poor Craftsmanship](../qualities/craftsmanship.md), regardless of its actual craftsmanship.
 
 _Source: DH2 Core Rulebook, p. 417_
 

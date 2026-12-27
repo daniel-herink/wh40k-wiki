@@ -36,7 +36,7 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Claws | 1d10+8 R | 7 | Tearing |
+| Claws | 1d10+8 R | 7 | [Tearing](../qualities/tearing-quality.md) |
 
 ### Special rules
 

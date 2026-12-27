@@ -3,7 +3,7 @@ title: "Battle Cannon"
 slug: battle-cannon
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [ow]
 tags: [weapon, line-ow]
 sources:
@@ -17,7 +17,7 @@ class: ["Vehicle"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| OW Core Rulebook | 175 | official | Vehicle | 750m | S/–/– | 3d10+10 X | 8 | 12 | 3 Full | Blast (10), Concussive (3), Reliable | 350 kg | Average |
+| OW Core Rulebook | 175 | official | Vehicle | 750m | S/–/– | 3d10+10 X | 8 | 12 | 3 Full | [Blast](../qualities/blast-quality.md) (10), [Concussive](../qualities/concussive-quality.md) (3), [Reliable](../qualities/reliable-quality.md) | 350 kg | Average |
 
 ## Description
 

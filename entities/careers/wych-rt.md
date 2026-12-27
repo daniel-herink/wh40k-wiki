@@ -3,7 +3,7 @@ title: "Wych (RT)"
 slug: wych-rt
 type: career
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt]
 tags: [career, career-path, line-rt]
 sources:
@@ -42,7 +42,7 @@ _Source: RT The Dark Kin (Soul Reaver Companion), p. 3_
 
 **Starting Traits:** Keen Senses, Non-Imperial, Matchless Grace, Power Through Pain, Speak Not Unto the Alien, Soul’s Nemesis.
 
-**Starting Gear:** Best Craftsmanship splinter pistol or Common Craftsmanship shardnet, Best Craftsmanship wychknife or Common Craftsmanship impaler or Common Craftsmanship razorflail, wychsuit, microbead, translator unit, gruesome trophy or kill-recorder, 2 doses of any one poison or 3 doses of any one combat drug, 2 Eldar plasma grenades.
+**Starting Gear:** [Best Craftsmanship](../qualities/craftsmanship.md) splinter pistol or Common Craftsmanship shardnet, Best Craftsmanship wychknife or Common Craftsmanship impaler or Common Craftsmanship razorflail, wychsuit, microbead, translator unit, gruesome trophy or kill-recorder, 2 doses of any one poison or 3 doses of any one combat drug, 2 Eldar plasma grenades.
 
 _Source: RT The Dark Kin (Soul Reaver Companion), p. 3_
 

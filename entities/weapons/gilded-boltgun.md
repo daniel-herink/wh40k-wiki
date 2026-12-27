@@ -3,7 +3,7 @@ title: "Gilded Boltgun"
 slug: gilded-boltgun
 type: weapon
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dw]
 tags: [weapon, line-dw]
 sources:
@@ -17,7 +17,7 @@ class: ["Basic"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DW First Founding | 98 | official | Basic | 100m | S/2/4 | 1d10+9 X | 4 | 30 | Full | Tearing | 20 kg | 20 | Distinguished |
+| DW First Founding | 98 | official | Basic | 100m | S/2/4 | 1d10+9 X | 4 | 30 | Full | [Tearing](../qualities/tearing-quality.md) | 20 kg | 20 | Distinguished |
 
 ## Description
 

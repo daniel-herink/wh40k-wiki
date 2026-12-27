@@ -35,7 +35,7 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| [Knife](../weapons/knife.md) | 3m | — | 1d5+2 R | — | — | — | Primitive |
+| [Knife](../weapons/knife.md) | 3m | — | 1d5+2 R | — | — | — | [Primitive](../qualities/primitive-quality.md) |
 | compact stub automatic | 15m | S/3/– | 1d10+2 I | 0 | 4 | Full | — |
 
 _Source: DH1 Purge the Unclean, p. 49_

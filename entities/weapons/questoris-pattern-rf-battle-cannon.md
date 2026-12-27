@@ -3,7 +3,7 @@ title: "Questoris-Pattern RF Battle Cannon"
 slug: questoris-pattern-rf-battle-cannon
 type: weapon
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt]
 tags: [weapon, line-rt, fan-made]
 authority: fan
@@ -20,7 +20,7 @@ class: ["Knight"]
 
 | Source | Page | Authority | Mode | Class | Range | RoF | Dam | Pen | Special | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|
-| RT The Fringe is Yours | 95 | fan | – | Knight | 700m | S/3/- | 2d10+10X | 8 | Blast (10), Concussive (3), Reliable | Extremely Rare |
+| RT The Fringe is Yours | 95 | fan | – | Knight | 700m | S/3/- | 2d10+10X | 8 | [Blast](../qualities/blast-quality.md) (10), [Concussive](../qualities/concussive-quality.md) (3), [Reliable](../qualities/reliable-quality.md) | Extremely Rare |
 
 ## Description
 

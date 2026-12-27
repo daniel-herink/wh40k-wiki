@@ -3,7 +3,7 @@ title: "Auberon Sheol"
 slug: auberon-sheol
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [rt]
 tags: [npc, heretics-and-cultists, line-rt]
 sources:
@@ -38,7 +38,7 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| Compact [laspistol](../weapons/laspistol.md) | Pistol | 15m | S/–/– | 1d10+1 E | 0 | 15 | Full | Reliable |
+| Compact [laspistol](../weapons/laspistol.md) | Pistol | 15m | S/–/– | 1d10+1 E | 0 | 15 | Full | [Reliable](../qualities/reliable-quality.md) |
 
 _Source: RT Twilight Crusade, p. 108_
 

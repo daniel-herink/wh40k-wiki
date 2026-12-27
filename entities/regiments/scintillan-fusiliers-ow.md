@@ -3,7 +3,7 @@ title: "Scintillan Fusiliers (OW)"
 slug: scintillan-fusiliers-ow
 type: ow-regiment
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [ow]
 tags: [regiment, line-ow]
 sources:
@@ -27,7 +27,7 @@ Only War [regiment](regiments.md). The rules are those of the Scintillan 17th �
 
 **Wounds:** Characters from this regiment begin play with –1 starting Wounds.
 
-**Standard Regimental Kit:** 1 Good Craftsmanship lascarbine and 4 charge packs or 1 Best Craftsmanship laspistol and 4 charge packs per Player Character, 1 Good Craftsmanship knife per Player Character, 1 suit of Best Craftsmanship ornamented light carapace armour per Player Character, 1 anointed maintenance kit per Player Character, 1 set of field gear (dress uniform, poor weather gear, rucksack, basic tool kit, mess kit and water canteen, blanket and sleep bag, rechargeable lamp–pack, grooming kit, dog tags, Imperial Infantryman’s Uplifting Primer, 6 weeks’ rations) per Player Character, 1 gas mask per Player Character, and a single Leman Russ battle tank with smoke launchers, a searchlight, and track guards per Squad.
+**Standard Regimental Kit:** 1 [Good Craftsmanship](../qualities/craftsmanship.md) lascarbine and 4 charge packs or 1 Best Craftsmanship laspistol and 4 charge packs per Player Character, 1 Good Craftsmanship knife per Player Character, 1 suit of Best Craftsmanship ornamented light carapace armour per Player Character, 1 anointed maintenance kit per Player Character, 1 set of field gear (dress uniform, poor weather gear, rucksack, basic tool kit, mess kit and water canteen, blanket and sleep bag, rechargeable lamp–pack, grooming kit, dog tags, Imperial Infantryman’s Uplifting Primer, 6 weeks’ rations) per Player Character, 1 gas mask per Player Character, and a single Leman Russ battle tank with smoke launchers, a searchlight, and track guards per Squad.
 
 **Favoured Weapons:** Bolt pistol, power sword.
 

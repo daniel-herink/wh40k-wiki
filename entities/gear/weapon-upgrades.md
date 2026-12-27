@@ -166,7 +166,7 @@ _Source: BC Core Rulebook, p. 172_
 
 ### Description
 
-A defensive system mounted on high priority vehicles, the Anbaric Claw offers an added layer of defense against enemy assaults. As a Reaction, the Driver may trigger the Anbaric Claw when subject to the Charge action or attacked in Melee. The claw discharges a storm of energy, inflicting a single hit on all enemies within 2m, dealing 2d10+3E Pen 6 with the Shocking and Haywire qualities.
+A defensive system mounted on high priority vehicles, the Anbaric Claw offers an added layer of defense against enemy assaults. As a Reaction, the Driver may trigger the Anbaric Claw when subject to the Charge action or attacked in Melee. The claw discharges a storm of energy, inflicting a single hit on all enemies within 2m, dealing 2d10+3E Pen 6 with the [Shocking](../qualities/shocking-quality.md) and [Haywire](../qualities/haywire-quality.md) qualities.
 
 _Source: RT The Fringe is Yours, p. 148 (fan)_
 
@@ -180,7 +180,7 @@ _Source: RT The Fringe is Yours, p. 148 (fan)_
 
 ### Description
 
-Additional ceramite plates allow a vehicle to survive blasts of intense heat and radiation. Vehicles with Armored Ceramite ignore the Melta Quality from Melta weapons.
+Additional ceramite plates allow a vehicle to survive blasts of intense heat and radiation. Vehicles with Armored Ceramite ignore the [Melta](../qualities/melta-quality.md) Quality from Melta weapons.
 
 _Source: RT The Fringe is Yours, p. 148 (fan)_
 
@@ -192,7 +192,7 @@ _Source: RT The Fringe is Yours, p. 148 (fan)_
 
 ### Description
 
-The value of a bayonet or similar combat attachment on a ranged weapon is unquestioned, giving the wielder versatility to deal with enemies close-up without having to change weapons. However, the common spear-like attachments made for normal human weapons would be an insult to both a Space Marine and his weapon. The Adeptus Astartes utilize fine, mono-edged blades and whirring chain attachments that are almost as effective in melee combat as a dedicated sword. Melee attachments are available that allow the weapon to count as either a Combat Knife or a Chainsword in close combat, although in the latter case it lacks the Balanced Quality. Upgrades: Any Basic ranged weapon
+The value of a bayonet or similar combat attachment on a ranged weapon is unquestioned, giving the wielder versatility to deal with enemies close-up without having to change weapons. However, the common spear-like attachments made for normal human weapons would be an insult to both a Space Marine and his weapon. The Adeptus Astartes utilize fine, mono-edged blades and whirring chain attachments that are almost as effective in melee combat as a dedicated sword. Melee attachments are available that allow the weapon to count as either a Combat Knife or a Chainsword in close combat, although in the latter case it lacks the [Balanced](../qualities/balanced-quality.md) Quality. Upgrades: Any Basic ranged weapon
 
 _Source: DW Core Rulebook, p. 157 (described under “Astartes Melee Attachment”)_
 
@@ -204,7 +204,7 @@ _Source: DW Core Rulebook, p. 157 (described under “Astartes Melee Attachment�
 
 ### Description
 
-The value of a bayonet or similar combat attachment on a ranged weapon is unquestioned, giving the wielder versatility to deal with enemies close-up without having to change weapons. However, the common spear-like attachments made for normal human weapons would be an insult to both a Space Marine and his weapon. The Adeptus Astartes utilize fine, mono-edged blades and whirring chain attachments that are almost as effective in melee combat as a dedicated sword. Melee attachments are available that allow the weapon to count as either a Combat Knife or a Chainsword in close combat, although in the latter case it lacks the Balanced Quality. Upgrades: Any Basic ranged weapon
+The value of a bayonet or similar combat attachment on a ranged weapon is unquestioned, giving the wielder versatility to deal with enemies close-up without having to change weapons. However, the common spear-like attachments made for normal human weapons would be an insult to both a Space Marine and his weapon. The Adeptus Astartes utilize fine, mono-edged blades and whirring chain attachments that are almost as effective in melee combat as a dedicated sword. Melee attachments are available that allow the weapon to count as either a Combat Knife or a Chainsword in close combat, although in the latter case it lacks the [Balanced](../qualities/balanced-quality.md) Quality. Upgrades: Any Basic ranged weapon
 
 _Source: DW Core Rulebook, p. 157 (described under “Astartes Melee Attachment”)_
 
@@ -273,7 +273,7 @@ _Source: DH2 Core Rulebook, p. 163_
 
 ### Description
 
-The weapons conventional magazine has been removed and replaced with a belt feed attachment and open bolt mechanism. This allows both increased rate of fire and clip size but makes it more prone to jamming. The weapon adds 2 to its full auto RoF (though only if it has a full auto RoF of at least 1 before being upgraded) and increases its clip size to 100 unless it is already higher. It gains the Unreliable Special Quality and loses the Reliable Special Quality if it has it.
+The weapons conventional magazine has been removed and replaced with a belt feed attachment and open bolt mechanism. This allows both increased rate of fire and clip size but makes it more prone to jamming. The weapon adds 2 to its full auto RoF (though only if it has a full auto RoF of at least 1 before being upgraded) and increases its clip size to 100 unless it is already higher. It gains the [Unreliable](../qualities/unreliable-quality.md) Special Quality and loses the [Reliable](../qualities/reliable-quality.md) Special Quality if it has it.
 
 _Source: BC Core Rulebook, p. 170_
 
@@ -285,7 +285,7 @@ _Source: BC Core Rulebook, p. 170_
 
 ### Description
 
-A melee weapon can be consecrated, dipped in sacred oils and unguents or inscribed with tiny, immaculate marks of purity. It might even have the tooth of a martyred saint worked in an ornate reliquary on its hilt, or be wrapped in pages of scripture when not in use. Regardless of the methods the smiths and priests who labour over this weapon employ, the end result is a melee weapon meant to devastate the foes of humanity wherever they might lurk. A melee weapon with this upgrade gains the Sanctified Quality.
+A melee weapon can be consecrated, dipped in sacred oils and unguents or inscribed with tiny, immaculate marks of purity. It might even have the tooth of a martyred saint worked in an ornate reliquary on its hilt, or be wrapped in pages of scripture when not in use. Regardless of the methods the smiths and priests who labour over this weapon employ, the end result is a melee weapon meant to devastate the foes of humanity wherever they might lurk. A melee weapon with this upgrade gains the [Sanctified](../qualities/sanctified-quality.md) Quality.
 
 _Source: RT Faith and Coin, p. 92_
 
@@ -297,7 +297,7 @@ _Source: RT Faith and Coin, p. 92_
 
 ### Description
 
-One attempt to compensate for the dangers of plasma weaponry (or other weapons that overheat or overload), socalled “calamity vents” are emergency purge vents designed to direct the superheated exhaust away from the firer. They have never become widely popular, as their new and somewhat inferior design interferes with the ancient and superior workings of certain weapons, such as plasma weaponry (sometimes with disastrous results). If a weapon with a Calamity Vent overheats and the bearer chooses not to drop it, roll 1d10. On a 4 or higher, the vent operates as designed. The bearer takes no damage, and the weapon does not need to spend a round cooling. On a 3 or lower, however, the bearer counts as being hit with a shot from the weapon in his body, as the vent misdirects the backblast. Unlike regular overheating, this hit has a Pen equal to the Pen of the weapon, not 0. The weapon still does not need to spend a round cooling. This may be equipped to any weapon with the Overheat Quality.
+One attempt to compensate for the dangers of plasma weaponry (or other weapons that overheat or overload), socalled “calamity vents” are emergency purge vents designed to direct the superheated exhaust away from the firer. They have never become widely popular, as their new and somewhat inferior design interferes with the ancient and superior workings of certain weapons, such as plasma weaponry (sometimes with disastrous results). If a weapon with a Calamity Vent overheats and the bearer chooses not to drop it, roll 1d10. On a 4 or higher, the vent operates as designed. The bearer takes no damage, and the weapon does not need to spend a round cooling. On a 3 or lower, however, the bearer counts as being hit with a shot from the weapon in his body, as the vent misdirects the backblast. Unlike regular overheating, this hit has a Pen equal to the Pen of the weapon, not 0. The weapon still does not need to spend a round cooling. This may be equipped to any weapon with the [Overheat](../qualities/overheats-quality.md) Quality.
 
 _Source: RT Into the Storm, p. 128_
 
@@ -380,7 +380,7 @@ _Source: DH2 Core Rulebook, p. 163_
 
 ### Description
 
-This small canister can be attached to almost any flamer and contains scared oils and blessed promethium consecrated by the Ecclesiarchy. A single shot from a flamer with this attachment can unleash a torrent of holy fire, searing not only the flesh, but the soul of its target as well. A character wielding a flamer equipped with a consecrated filter canister can use it to have the weapon gain the Cleansing Fire and Sanctified Qualities for 1d5 Rounds. Once used, the canister must be replaced before it can be fired again this way.
+This small canister can be attached to almost any flamer and contains scared oils and blessed promethium consecrated by the Ecclesiarchy. A single shot from a flamer with this attachment can unleash a torrent of holy fire, searing not only the flesh, but the soul of its target as well. A character wielding a flamer equipped with a consecrated filter canister can use it to have the weapon gain the [Cleansing Fire](../qualities/cleansing-fire-quality.md) and [Sanctified](../qualities/sanctified-quality.md) Qualities for 1d5 Rounds. Once used, the canister must be replaced before it can be fired again this way.
 
 _Source: RT Faith and Coin, p. 92_
 
@@ -474,7 +474,7 @@ _Source: DW Core Rulebook, p. 158_
 
 ### Description
 
-A relatively simply device that can be affixed to nearly any melee weapon, a discharge pack is little more than a primary cell and electrode. With a flip of a switch, the user can charge the weapon with a potentially lethal surge of electricity. A character wielding a melee weapon equipped with a discharge pack can use it to have the weapon gain the Shocking Quality for 1d5 Rounds. Once used, the discharge pack is drained and must be replaced or recharged (a process that takes a suitable power source or an ability such as the Luminen Charge Talent) before it can be used again.
+A relatively simply device that can be affixed to nearly any melee weapon, a discharge pack is little more than a primary cell and electrode. With a flip of a switch, the user can charge the weapon with a potentially lethal surge of electricity. A character wielding a melee weapon equipped with a discharge pack can use it to have the weapon gain the [Shocking](../qualities/shocking-quality.md) Quality for 1d5 Rounds. Once used, the discharge pack is drained and must be replaced or recharged (a process that takes a suitable power source or an ability such as the Luminen Charge Talent) before it can be used again.
 
 _Source: RT Faith and Coin, p. 93_
 
@@ -512,7 +512,7 @@ _Source: DH1 The Inquisitor's Handbook, p. 179 (described under “Duplus Ammo C
 
 ### Description
 
-By hermetically sealing the vehicle, it can operate in a wide variety of battlefield and exotic conditions. The vehicle has a PR20 defensive “field” against weapons with the Blast, Spray, or Flame Quality. This field, being a representation of sealed spaces, does not overload. The vehicle is capable of operating in the void or lack of atmosphere, containing 6 hours of air. The crew and passengers are protected from toxic gas or other environmental effects. The vehicle treats all terrain as open terrain. However, the vehicle is incapable of mounting sponsons.
+By hermetically sealing the vehicle, it can operate in a wide variety of battlefield and exotic conditions. The vehicle has a PR20 defensive “field” against weapons with the [Blast](../qualities/blast-quality.md), [Spray](../qualities/spray-quality.md), or [Flame](../qualities/flame-quality.md) Quality. This field, being a representation of sealed spaces, does not overload. The vehicle is capable of operating in the void or lack of atmosphere, containing 6 hours of air. The crew and passengers are protected from toxic gas or other environmental effects. The vehicle treats all terrain as open terrain. However, the vehicle is incapable of mounting sponsons.
 
 _Source: RT The Fringe is Yours, p. 148 (fan)_
 
@@ -627,7 +627,7 @@ Same text in: OW Core Rulebook p. 189.
 
 ### Description
 
-The weapon has been created by primitives on a feral world; cobbled together from half-understood plans using crude local components. The weapon gains the Primitive (7) Quality.
+The weapon has been created by primitives on a feral world; cobbled together from half-understood plans using crude local components. The weapon gains the [Primitive](../qualities/primitive-quality.md) (7) Quality.
 
 _Source: BC Core Rulebook, p. 172_
 
@@ -806,7 +806,7 @@ _Source: DH1 Humanity's Shield (5-6-17), p. 61 (fan)_
 
 ### Description
 
-Re-chambered by some forgotten armourer, the weapon has been designed to be used with an outdated or hard-to-find ammo. This means the majority of the rounds its uses will be crafted from crude modifications or poor replacements. The weapon reduces the Damage it deals by –1 and gains the Unreliable Quality, or loses the Reliable Quality instead if it possesses that Quality. Characters can, of course, try to find the specific ammo for their unusual weapon using the rules below for Special Ammunition, counting a clip for the weapon as Average Availability, which will negate the effects of the downgrade when used.
+Re-chambered by some forgotten armourer, the weapon has been designed to be used with an outdated or hard-to-find ammo. This means the majority of the rounds its uses will be crafted from crude modifications or poor replacements. The weapon reduces the Damage it deals by –1 and gains the [Unreliable](../qualities/unreliable-quality.md) Quality, or loses the [Reliable](../qualities/reliable-quality.md) Quality instead if it possesses that Quality. Characters can, of course, try to find the specific ammo for their unusual weapon using the rules below for Special Ammunition, counting a clip for the weapon as Average Availability, which will negate the effects of the downgrade when used.
 
 _Source: BC Core Rulebook, p. 172_
 
@@ -892,7 +892,7 @@ _Source: RT Hostile Acquisitions, p. 58_
 
 ### Description
 
-Expert marksmen sometimes disdain the use of automatic weapons, believing that a single, well-placed shot is far preferable. As a result of this thinking, some veterans modify their weapons to fire only single shots. While this may partially be for simple bragging rights, such modifications do reduce the wear on the weapon, maintaining its efficiency over longer periods of time. A weapon with this customisation changes its fire mode to S/–/– and gains the Reliable Quality, or loses the Unreliable Quality, if it had it. Applies to: Any Solid Projectile or Bolt weapon capable of Semi-Auto or Full Auto fire.
+Expert marksmen sometimes disdain the use of automatic weapons, believing that a single, well-placed shot is far preferable. As a result of this thinking, some veterans modify their weapons to fire only single shots. While this may partially be for simple bragging rights, such modifications do reduce the wear on the weapon, maintaining its efficiency over longer periods of time. A weapon with this customisation changes its fire mode to S/–/– and gains the [Reliable](../qualities/reliable-quality.md) Quality, or loses the [Unreliable](../qualities/unreliable-quality.md) Quality, if it had it. Applies to: Any Solid Projectile or Bolt weapon capable of Semi-Auto or Full Auto fire.
 
 _Source: DH1 Humanity's Shield (5-6-17), p. 61 (fan)_
 
@@ -981,7 +981,7 @@ _Source: RT Core Rulebook, p. 135_
 
 #### Black Crusade
 
-Mono weapons have specially-fashioned blades with superfine edges, which can easily cut through armour and never lose their edge. Mono weapons lose the Primitive Quality and add a +2 bonus to their Penetration. The Mono upgrade can be applied to a power weapon, but it has no effect whilst the power field is active. If the power field is ever lost or deactivated, the Mono upgrade’s bonuses will then apply. The Mono upgrade may be applied to any melee weapon, but when applied to close combat weapons that do not use an edge (e.g., hammers, mauls, etc.), it should be described in a different way. GMs are encouraged to come up with interesting definitions for non-edged weapons with the Mono upgrade. For example, a hammer with the Mono upgrade could be defined as having a pneumoshock enhancement. The in-game effects remain the same.
+Mono weapons have specially-fashioned blades with superfine edges, which can easily cut through armour and never lose their edge. Mono weapons lose the [Primitive](../qualities/primitive-quality.md) Quality and add a +2 bonus to their Penetration. The Mono upgrade can be applied to a power weapon, but it has no effect whilst the power field is active. If the power field is ever lost or deactivated, the Mono upgrade’s bonuses will then apply. The Mono upgrade may be applied to any melee weapon, but when applied to close combat weapons that do not use an edge (e.g., hammers, mauls, etc.), it should be described in a different way. GMs are encouraged to come up with interesting definitions for non-edged weapons with the Mono upgrade. For example, a hammer with the Mono upgrade could be defined as having a pneumoshock enhancement. The in-game effects remain the same.
 
 _Source: BC Core Rulebook, p. 171_
 
@@ -993,7 +993,7 @@ _Source: OW Core Rulebook, p. 189_
 
 #### Dark Heresy (2nd ed.)
 
-Mono weapons have extraordinarily sharp edges, making each blade an even greater threat. Melee weapons without an actual edge, such as mauls or hammers, can also use this upgrade; for these weapons the effect can be due to pneumo-shocks, inertial multipliers, or some other more fitting enhancement. A weapon with this modification loses the Primitive quality (if it had it) and has its penetration increased by 2. This upgrade can be applied to a power weapon, but it has no effect whilst the power field is active. If the power field is ever lost or deactivated, the mono upgrade’s bonuses then apply. Upgrades: Any Low-Tech or Power Melee weapon.
+Mono weapons have extraordinarily sharp edges, making each blade an even greater threat. Melee weapons without an actual edge, such as mauls or hammers, can also use this upgrade; for these weapons the effect can be due to pneumo-shocks, inertial multipliers, or some other more fitting enhancement. A weapon with this modification loses the [Primitive](../qualities/primitive-quality.md) quality (if it had it) and has its penetration increased by 2. This upgrade can be applied to a power weapon, but it has no effect whilst the power field is active. If the power field is ever lost or deactivated, the mono upgrade’s bonuses then apply. Upgrades: Any Low-Tech or Power Melee weapon.
 
 _Source: DH2 Core Rulebook, p. 164_
 
@@ -1348,7 +1348,7 @@ _Source: DH1 Humanity's Shield (5-6-17), p. 61 (fan)_
 
 ### Description
 
-Most combat veterans know that no matter their ranged skill, there are always occasions where the enemy closes and there is no time to reload. A suitably modified gun can be a surprisingly effective weapon in these situations, and turn a charging heretic into the makings for new CS Rations. A weapon’s weight is increased by 20% when it becomes reinforced. If it is a ranged weapon, it receives an additional +1 bonus to damage when used as an improvised weapon. A melee weapon with this upgrade is only destroyed on a result of 41 or higher when Parried by a weapon with the Power Field quality. Upgrades: Any weapon.
+Most combat veterans know that no matter their ranged skill, there are always occasions where the enemy closes and there is no time to reload. A suitably modified gun can be a surprisingly effective weapon in these situations, and turn a charging heretic into the makings for new CS Rations. A weapon’s weight is increased by 20% when it becomes reinforced. If it is a ranged weapon, it receives an additional +1 bonus to damage when used as an improvised weapon. A melee weapon with this upgrade is only destroyed on a result of 41 or higher when Parried by a weapon with the [Power Field](../qualities/power-field-quality.md) quality. Upgrades: Any weapon.
 
 _Source: DH2 Core Rulebook, p. 165_
 
@@ -1399,7 +1399,7 @@ _Source: DH1 Humanity's Shield (5-6-17), p. 62 (fan)_
 
 ### Description
 
-In the Vortex, bone-pickers constantly scavenge the endless fields of war for weapons, hammering them back into shape so they may be sold back to warlords to spread further carnage. A scavenged weapon is made of mismatched parts or has been poorly repaired. Scavenged ranged weapons gain the Unreliable Special Quality and lose the Reliable Quality if they have it. Scavenged melee weapons become Unbalanced and lose the Balanced Quality if they have it. In addition, if a Scavenged weapon ever rolls an unmodified 00 on an attack roll it is destroyed, as it simply falls apart.
+In the Vortex, bone-pickers constantly scavenge the endless fields of war for weapons, hammering them back into shape so they may be sold back to warlords to spread further carnage. A scavenged weapon is made of mismatched parts or has been poorly repaired. Scavenged ranged weapons gain the [Unreliable](../qualities/unreliable-quality.md) Special Quality and lose the [Reliable](../qualities/reliable-quality.md) Quality if they have it. Scavenged melee weapons become Unbalanced and lose the [Balanced](../qualities/balanced-quality.md) Quality if they have it. In addition, if a Scavenged weapon ever rolls an unmodified 00 on an attack roll it is destroyed, as it simply falls apart.
 
 _Source: BC Core Rulebook, p. 172_
 
@@ -1454,7 +1454,7 @@ _Source: DH2 Core Rulebook, p. 165_
 
 ### Description
 
-Quite often the easiest way to make a weapon easier and cheaper to manufacture is to simplify its design. Like the well known Las-Lock, a single shot weapon is a version capable of only firing a single round at a time, sacrificing rapid fire and reload speed for ease of use. A single shot weapon reduces its RoF to S/-/- and its clip size to 1. As some compensation it gains the Reliable Special Quality if it does not have it.
+Quite often the easiest way to make a weapon easier and cheaper to manufacture is to simplify its design. Like the well known Las-Lock, a single shot weapon is a version capable of only firing a single round at a time, sacrificing rapid fire and reload speed for ease of use. A single shot weapon reduces its RoF to S/-/- and its clip size to 1. As some compensation it gains the [Reliable](../qualities/reliable-quality.md) Special Quality if it does not have it.
 
 _Source: BC Core Rulebook, p. 172_
 
@@ -1466,7 +1466,7 @@ _Source: BC Core Rulebook, p. 172_
 
 ### Description
 
-Poor power supply or damaged conduits means the weapon fires slower than it normally would as it needs time between shots to build back up its power. The weapon gains the Recharge Special Quality.
+Poor power supply or damaged conduits means the weapon fires slower than it normally would as it needs time between shots to build back up its power. The weapon gains the [Recharge](../qualities/recharge-quality.md) Special Quality.
 
 _Source: BC Core Rulebook, p. 172_
 
@@ -1526,7 +1526,7 @@ _Source: RT Hostile Acquisitions, p. 59_
 
 ### Description
 
-A power weapon can be fitted with an overcharged generator to increase the output of its power field, though it is not without risk as the cracking halo of energy can sometime be as dangerous to the user as his foes. The weapon increases its Damage and Penetration by 2 and any weapon without the Power Field, Force, Natural Weapon, or Warp Weapon Quality or Trait which parries or is parried by a weapon with a Storm Field is automatically destroyed. If the wielder rolls an unmodified 91-00 when making attacks with the weapon he has been touched by the field and takes one hit from the weapon that cannot be evaded (do not add the bearer’s Strength Bonus to this damage roll).
+A power weapon can be fitted with an overcharged generator to increase the output of its power field, though it is not without risk as the cracking halo of energy can sometime be as dangerous to the user as his foes. The weapon increases its Damage and Penetration by 2 and any weapon without the Power Field, Force, Natural Weapon, or [Warp Weapon](../qualities/warp-weapon-quality.md) Quality or Trait which parries or is parried by a weapon with a Storm Field is automatically destroyed. If the wielder rolls an unmodified 91-00 when making attacks with the weapon he has been touched by the field and takes one hit from the weapon that cannot be evaded (do not add the bearer’s Strength Bonus to this damage roll).
 
 _Source: BC Core Rulebook, p. 171_
 
@@ -1644,7 +1644,7 @@ _Source: DH2 Core Rulebook, p. 166_
 
 ### Description
 
-The custom of lining a blade with deadly toxins has been with humanity since the dawn of recorded time. Although smearing a poison on the blade has the advantage of simplicity, technology has since provided a better solution. A series of micro-dispensers allow a wielder to coat his weapon with poisons by simply pushing a button. As a free action, a character with a weapon equipped with a tox dispenser may cause his weapon to gain the Toxic Quality for one Round. Most Tox Dispensers may be used 10 times before requiring refilling. This may be equipped to any Primitive or Chain melee weapon.
+The custom of lining a blade with deadly toxins has been with humanity since the dawn of recorded time. Although smearing a poison on the blade has the advantage of simplicity, technology has since provided a better solution. A series of micro-dispensers allow a wielder to coat his weapon with poisons by simply pushing a button. As a free action, a character with a weapon equipped with a tox dispenser may cause his weapon to gain the [Toxic](../qualities/toxic-quality.md) Quality for one Round. Most Tox Dispensers may be used 10 times before requiring refilling. This may be equipped to any Primitive or Chain melee weapon.
 
 _Source: RT Into the Storm, p. 128_
 
@@ -1652,7 +1652,7 @@ Same text in: OW Core Rulebook p. 190.
 
 #### Dark Heresy (2nd ed.)
 
-The custom of lining a blade with deadly toxins has been with humanity since the dawn of recorded time. Although smearing a poison on the blade has the advantage of simplicity, technology has since provided a better solution. A series of micro-dispensers allow a wielder to coat his weapon with poisons by simply pushing a button. As a Free Action, a character with a weapon equipped with a tox dispenser may cause his weapon to gain the Toxic (2) quality for one round. A tox dispenser can be used 10 times before requiring refilling; no Requisition test in needed as long as the character is in a location the ingredients would be available. Upgrades: Any Low-Tech or Chain melee weapon.
+The custom of lining a blade with deadly toxins has been with humanity since the dawn of recorded time. Although smearing a poison on the blade has the advantage of simplicity, technology has since provided a better solution. A series of micro-dispensers allow a wielder to coat his weapon with poisons by simply pushing a button. As a Free Action, a character with a weapon equipped with a tox dispenser may cause his weapon to gain the [Toxic](../qualities/toxic-quality.md) (2) quality for one round. A tox dispenser can be used 10 times before requiring refilling; no Requisition test in needed as long as the character is in a location the ingredients would be available. Upgrades: Any Low-Tech or Chain melee weapon.
 
 _Source: DH2 Core Rulebook, p. 166_
 
@@ -1733,7 +1733,7 @@ _Source: DH2 Enemies Beyond, p. 46_
 
 ### Description
 
-Many servants of the Dark Gods, especially followers of Father Nurgle, are eager to share their latest toxic creations with their foes. A Venom Drip will continually secrete the stored liquids across the blade, ensuring that it will seep into any cut and bring even more suffering to the wretched lackeys of the corpse-god. This upgrade gives the weapon the Toxic (0) Quality, though this may change depending on the specific venom used.
+Many servants of the Dark Gods, especially followers of Father Nurgle, are eager to share their latest toxic creations with their foes. A Venom Drip will continually secrete the stored liquids across the blade, ensuring that it will seep into any cut and bring even more suffering to the wretched lackeys of the corpse-god. This upgrade gives the weapon the [Toxic](../qualities/toxic-quality.md) (0) Quality, though this may change depending on the specific venom used.
 
 _Source: BC Core Rulebook, p. 171_
 
@@ -1774,7 +1774,7 @@ _Source: DH2 Core Rulebook, p. 166_
 
 ### Description
 
-A warpleech canister coats each expended round with a liquid of unknown origin, giving each shot added potency against the Daemons of Chaos. Some believe the liquid comes from the distilled blood of the exorcised, whereas others postulate more sinister origins. Effect: A weapon with this upgrade gains the Crippling (2) quality against targets with the Daemonic trait. Each canister contains enough liquid to last for 40 rounds. Used With: Any Solid Projectile weapon without a silencer.
+A warpleech canister coats each expended round with a liquid of unknown origin, giving each shot added potency against the Daemons of Chaos. Some believe the liquid comes from the distilled blood of the exorcised, whereas others postulate more sinister origins. Effect: A weapon with this upgrade gains the [Crippling](../qualities/crippling-quality.md) (2) quality against targets with the Daemonic trait. Each canister contains enough liquid to last for 40 rounds. Used With: Any Solid Projectile weapon without a silencer.
 
 _Source: DH2 Enemies Beyond, p. 46_
 

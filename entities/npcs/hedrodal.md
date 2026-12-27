@@ -3,7 +3,7 @@ title: "Hedrodal"
 slug: hedrodal
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dh1]
 tags: [npc, daemons-unaligned, line-dh1]
 sources:
@@ -36,7 +36,7 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Claws and Fangs | 1d10+8 R | — | Primitive |
+| Claws and Fangs | 1d10+8 R | — | [Primitive](../qualities/primitive-quality.md) |
 
 _Source: DH1 Core Rulebook, p. 359_
 

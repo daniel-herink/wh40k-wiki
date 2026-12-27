@@ -47,7 +47,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| [Bolt pistol](../weapons/bolt-pistol.md) with red-dot laser sight | 30m | S/2/– | 1d10+5 X | 4 | 8 | Full | Tearing |
+| [Bolt pistol](../weapons/bolt-pistol.md) with red-dot laser sight | 30m | S/2/– | 1d10+5 X | 4 | 8 | Full | [Tearing](../qualities/tearing-quality.md) |
 | best-Craftsmanship mono-sword | — | — | 1d10+3 R | 2 | — | — | — |
 
 _Source: RT Core Rulebook, p. 393_
@@ -78,8 +78,8 @@ _Source: RT Core Rulebook, p. 393_
 
 | Weapon | Range | RoF | Damage | Pen | Special |
 |---|---|---|---|---|---|
-| [Bolt pistol](../weapons/bolt-pistol.md) with red-dot laser sight | 30m | S/2/– | 1d10+5 X | — | pen 4, clip 8, reload full, tearing |
-| bestcraftsmanship mono-sword | — | — | 1d10+4 R | — | pen 2, balanced |
+| [Bolt pistol](../weapons/bolt-pistol.md) with red-dot laser sight | 30m | S/2/– | 1d10+5 X | — | pen 4, clip 8, reload full, [tearing](../qualities/tearing-quality.md) |
+| bestcraftsmanship mono-sword | — | — | 1d10+4 R | — | pen 2, [balanced](../qualities/balanced-quality.md) |
 
 _Source: RT Lure of the Expanse, p. 124_
 

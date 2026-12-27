@@ -3,7 +3,7 @@ title: "Heavy Webber"
 slug: heavy-webber
 type: weapon
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -17,7 +17,7 @@ class: ["Heavy"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT Into the Storm | 121 | official | Heavy | 70m | S/–/– | — | 0 | 3 | Full | Snare, Blast (5) | 14 kg | Rare |
+| RT Into the Storm | 121 | official | Heavy | 70m | S/–/– | — | 0 | 3 | Full | [Snare](../qualities/snare-quality.md), [Blast](../qualities/blast-quality.md) (5) | 14 kg | Rare |
 
 ## Description
 

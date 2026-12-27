@@ -3,7 +3,7 @@ title: "Tech-Assassin"
 slug: tech-assassin
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [creature, tech-heresy-and-constructs, line-bc]
 sources:
@@ -47,9 +47,9 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| Implanted power-blades | — | — | — | 1d10+8 E | 8 | — | — | Balanced, Power Field |
-| MIU-linked shoulder-mounted hellgun | Basic | 50m | S/2/– | 1d10+4 E | 7 | 40 | Full | Reliable, Tearing |
-| Tesseract Bomb | Thrown | 24m | S/–/– | 4d10+6 E | 6 | — | — | Blast [5], Concussive [2], Crippling [1d5] |
+| Implanted power-blades | — | — | — | 1d10+8 E | 8 | — | — | [Balanced](../qualities/balanced-quality.md), [Power Field](../qualities/power-field-quality.md) |
+| MIU-linked shoulder-mounted hellgun | Basic | 50m | S/2/– | 1d10+4 E | 7 | 40 | Full | [Reliable](../qualities/reliable-quality.md), [Tearing](../qualities/tearing-quality.md) |
+| Tesseract Bomb | Thrown | 24m | S/–/– | 4d10+6 E | 6 | — | — | [Blast](../qualities/blast-quality.md) [5], [Concussive](../qualities/concussive-quality.md) [2], [Crippling](../qualities/crippling-quality.md) [1d5] |
 
 ### Special rules
 

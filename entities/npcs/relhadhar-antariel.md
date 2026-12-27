@@ -3,7 +3,7 @@ title: "Relhadhar Antariel"
 slug: relhadhar-antariel
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [rt]
 tags: [npc, people-of-the-imperium, line-rt]
 sources:
@@ -40,10 +40,10 @@ sources:
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| stolen wych knives | Melee | 1d10+4 R | 3 | Razor-Sharp |
+| stolen wych knives | Melee | 1d10+4 R | 3 | [Razor-Sharp](../qualities/razor-sharp-quality.md) |
 
 ### Special rules
 
-**Touched by the Bloody Hand:** This Eldar has been exposed to unending battle, and no creature can endure such a thing unscathed. To survive, he has embraced the rage and ferocity of Kaela Mensha Khaine, and succumbed to its lure. As a Full Action, the Eldar may draw upon the ageless fury of the Bloody Handed War God of the Eldar, gaining +10 to Weapon Skill and Agility until the end of the combat, and all of his melee attacks count as having the Tearing Quality, but he also suffers a –10 penalty to Ballistic Skill, Intelligence, and Fellowship during that time and for 1d5 hours afterwards.
+**Touched by the Bloody Hand:** This Eldar has been exposed to unending battle, and no creature can endure such a thing unscathed. To survive, he has embraced the rage and ferocity of Kaela Mensha Khaine, and succumbed to its lure. As a Full Action, the Eldar may draw upon the ageless fury of the Bloody Handed War God of the Eldar, gaining +10 to Weapon Skill and Agility until the end of the combat, and all of his melee attacks count as having the [Tearing](../qualities/tearing-quality.md) Quality, but he also suffers a –10 penalty to Ballistic Skill, Intelligence, and Fellowship during that time and for 1d5 hours afterwards.
 
 _Source: RT The Soul Reaver, p. 133_

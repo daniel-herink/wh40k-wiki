@@ -59,7 +59,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Teeth | 1d10+4 R | — | Primitive |
+| Teeth | 1d10+4 R | — | [Primitive](../qualities/primitive-quality.md) |
 
 _Includes Strength Bonus._
 
@@ -294,7 +294,7 @@ _Source: BC Tome of Fate, p. 105_
 
 | Weapon | Class | Range | RoF | Damage | Pen | Special |
 |---|---|---|---|---|---|---|
-| Warpflame | Basic | 20m | –/–/6 | 1d10+3 (E) | 4 | Flame, Spray, Warp Weapon |
+| Warpflame | Basic | 20m | –/–/6 | 1d10+3 (E) | 4 | [Flame](../qualities/flame-quality.md), [Spray](../qualities/spray-quality.md), [Warp Weapon](../qualities/warp-weapon-quality.md) |
 | Fiery Claws | Melee | — | — | 1d10+4 (R) | 1 | — |
 
 #### Special rules

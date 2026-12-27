@@ -42,10 +42,10 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| Bejewelled knife | 3m | — | 1d5+2 R | — | — | — | Primitive |
+| Bejewelled knife | 3m | — | 1d5+2 R | — | — | — | [Primitive](../qualities/primitive-quality.md) |
 | compact stub automatic | 15m | S/3/– | 1d10+2 I | 0 | 4 | Full | — |
-| compact [laspistol](../weapons/laspistol.md) | 15m | S/–/– | 1d10+1 E | — | 15 | Full | Reliable |
-| [power sword](../weapons/power-sword.md) | — | — | 1d10+8 E | 6 | — | — | Balanced, Power Field |
+| compact [laspistol](../weapons/laspistol.md) | 15m | S/–/– | 1d10+1 E | — | 15 | Full | [Reliable](../qualities/reliable-quality.md) |
+| [power sword](../weapons/power-sword.md) | — | — | 1d10+8 E | 6 | — | — | [Balanced](../qualities/balanced-quality.md), [Power Field](../qualities/power-field-quality.md) |
 
 _Includes Strength Bonus._
 
@@ -73,8 +73,8 @@ _Includes Strength Bonus._
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| Compact [laspistol](../weapons/laspistol.md) | 15m | S/–/– | 1d10+1 E | — | 15 | Full | Reliable |
-| [power sword](../weapons/power-sword.md) | — | — | 1d10+11 E | 6 | — | — | Balanced, Power Field |
+| Compact [laspistol](../weapons/laspistol.md) | 15m | S/–/– | 1d10+1 E | — | 15 | Full | [Reliable](../qualities/reliable-quality.md) |
+| [power sword](../weapons/power-sword.md) | — | — | 1d10+11 E | 6 | — | — | [Balanced](../qualities/balanced-quality.md), [Power Field](../qualities/power-field-quality.md) |
 
 _Includes Strength Bonus._
 

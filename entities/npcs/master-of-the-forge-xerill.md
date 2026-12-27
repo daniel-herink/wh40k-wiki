@@ -3,7 +3,7 @@ title: "Master of the Forge Xerill"
 slug: master-of-the-forge-xerill
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [npc, people-of-the-imperium, line-dw]
 sources:
@@ -37,8 +37,8 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| Exceptional Astartes Combi-flamer with fire selector | 100m | S/3/5 | 2d10+6 X | 5 | 28 | Full | Reliable, Tearing |
-| [Flamer](../weapons/flamer.md) of the Combi-flamer | 20m | S/–/– | 2d10+3 E | 3 | 1 | — | Flame |
+| Exceptional Astartes Combi-flamer with fire selector | 100m | S/3/5 | 2d10+6 X | 5 | 28 | Full | [Reliable](../qualities/reliable-quality.md), [Tearing](../qualities/tearing-quality.md) |
+| [Flamer](../weapons/flamer.md) of the Combi-flamer | 20m | S/–/– | 2d10+3 E | 3 | 1 | — | [Flame](../qualities/flame-quality.md) |
 
 _Source: DW The Outer Reach, p. 21_
 

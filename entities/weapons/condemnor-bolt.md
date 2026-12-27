@@ -3,7 +3,7 @@ title: "Condemnor (Bolt)"
 slug: condemnor-bolt
 type: weapon
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -17,7 +17,7 @@ class: ["Basic"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT Faith and Coin | 82 | official | Basic | 90m | S/2/4 | 1d10+5 X | 4 | 24 | 2 Full | Tearing, Sanctified | 7.5 kg | Extremely Rare |
+| RT Faith and Coin | 82 | official | Basic | 90m | S/2/4 | 1d10+5 X | 4 | 24 | 2 Full | [Tearing](../qualities/tearing-quality.md), [Sanctified](../qualities/sanctified-quality.md) | 7.5 kg | Extremely Rare |
 
 ## Description
 

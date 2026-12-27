@@ -3,7 +3,7 @@ title: "Warden Phineas Morn"
 slug: warden-phineas-morn
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [npc, people-of-the-imperium, line-bc]
 sources:
@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 16
 
-**Armour:** Best Craftsmanship Heavy Carapace (7 All)
+**Armour:** [Best Craftsmanship](../qualities/craftsmanship.md) Heavy Carapace (7 All)
 
 **Total TB:** 5
 
@@ -38,8 +38,8 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| Best Craftsmanship Assault Shotgun | 30m | S/3/– | 1d10+4 I | 0 | 12 | 2 Full | Reliable, Scatter, Spread Limiter |
-| Best Craftsmanship [Plasma Pistol](../weapons/plasma-pistol.md) | 40m | S/2/– | 1d10+7 E | 8 | 10 | 3 Full | Maximal, Overheats, Reliable |
+| Best Craftsmanship Assault Shotgun | 30m | S/3/– | 1d10+4 I | 0 | 12 | 2 Full | [Reliable](../qualities/reliable-quality.md), [Scatter](../qualities/scatter-quality.md), Spread Limiter |
+| Best Craftsmanship [Plasma Pistol](../weapons/plasma-pistol.md) | 40m | S/2/– | 1d10+7 E | 8 | 10 | 3 Full | [Maximal](../qualities/maximal-quality.md), [Overheats](../qualities/overheats-quality.md), [Reliable](../qualities/reliable-quality.md) |
 
 ### Special rules
 

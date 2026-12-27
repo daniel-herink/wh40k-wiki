@@ -3,7 +3,7 @@ title: "Tech Priest Overseer"
 slug: tech-priest-overseer
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [creature, people-of-the-imperium, line-bc]
 sources:
@@ -40,12 +40,12 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| Best Craftsmanship [Plasma Pistol](../weapons/plasma-pistol.md) | 40m | S/2/– | 1d10+7 E | 8 | 10 | 3 Full | Maximal, Overheats, Reliable |
-| Best Craftsmanship Omnissian Axe | — | — | 2d10+4 E | 6 | — | — | Power Field, Unbalanced |
+| Best Craftsmanship [Plasma Pistol](../weapons/plasma-pistol.md) | 40m | S/2/– | 1d10+7 E | 8 | 10 | 3 Full | [Maximal](../qualities/maximal-quality.md), [Overheats](../qualities/overheats-quality.md), [Reliable](../qualities/reliable-quality.md) |
+| Best Craftsmanship Omnissian Axe | — | — | 2d10+4 E | 6 | — | — | [Power Field](../qualities/power-field-quality.md), [Unbalanced](../qualities/unbalanced-quality.md) |
 
 ### Special rules
 
-**Bionics:** Autosanguine, Good Craftsmanship Bionic Arms, Good Craftsmanship Bionic Legs, Good Craftsmanship Bionic Respiratory System, Good Craftsmanship Cybernetic Eyes with Telescopic Vision, Preysense, and Photo–Visor, Good Craftsmanship Cybernetic Ears with Micro–Bead, Good Craftsmanship Embedded Auspex, Good Craftsmanship Mind Impulse Unit, Good Craftsmanship Neural Implant, Mechanicus Assimilation (5), Manipulator Mechadendrite. Servo–Arm, Utility Mechadendrite.
+**Bionics:** Autosanguine, [Good Craftsmanship](../qualities/craftsmanship.md) Bionic Arms, Good Craftsmanship Bionic Legs, Good Craftsmanship Bionic Respiratory System, Good Craftsmanship Cybernetic Eyes with Telescopic Vision, Preysense, and Photo–Visor, Good Craftsmanship Cybernetic Ears with Micro–Bead, Good Craftsmanship Embedded Auspex, Good Craftsmanship Mind Impulse Unit, Good Craftsmanship Neural Implant, Mechanicus Assimilation (5), Manipulator Mechadendrite. Servo–Arm, Utility Mechadendrite.
 
 _Source: BC Hand of Corruption, p. 133_
 

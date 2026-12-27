@@ -3,7 +3,7 @@ title: "Graviton Hammer"
 slug: graviton-hammer
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt, dh2]
 tags: [weapon, line-rt, line-dh2]
 sources:
@@ -18,8 +18,8 @@ class: ["Melee"]
 
 | Source | Page | Authority | Mode | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH2 Enemies Without | 46 | official | — | Melee | – | – | 2d10+5 I | 7 | – | – | Concussive (3), Graviton | 8 kg | Near Unique |
-| RT The Fringe is Yours | 124 | fan | – | Melee | – | – | 2d10I | 15 | – | – | Concussive, Unwieldy, Graviton Wall, Structural Collapse | — | Extremely Rare |
+| DH2 Enemies Without | 46 | official | — | Melee | – | – | 2d10+5 I | 7 | – | – | [Concussive](../qualities/concussive-quality.md) (3), [Graviton](../qualities/graviton-quality.md) | 8 kg | Near Unique |
+| RT The Fringe is Yours | 124 | fan | – | Melee | – | – | 2d10I | 15 | – | – | [Concussive](../qualities/concussive-quality.md), [Unwieldy](../qualities/unwieldy-quality.md), Graviton Wall, Structural Collapse | — | Extremely Rare |
 
 ## Description
 

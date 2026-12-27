@@ -3,7 +3,7 @@ title: "Molecular Blade"
 slug: molecular-blade
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh2]
 tags: [weapon, line-dh2]
 sources:
@@ -17,7 +17,7 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH2 Enemies Without | 52 | official | Melee | – | – | 1d10 R | 5 | – | – | Corrosive, Razor Sharp, Tearing | 15 kg | Near Unique |
+| DH2 Enemies Without | 52 | official | Melee | – | – | 1d10 R | 5 | – | – | [Corrosive](../qualities/corrosive-quality.md), [Razor Sharp](../qualities/razor-sharp-quality.md), [Tearing](../qualities/tearing-quality.md) | 15 kg | Near Unique |
 
 ## Description
 

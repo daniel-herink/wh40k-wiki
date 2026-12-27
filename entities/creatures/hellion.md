@@ -3,7 +3,7 @@ title: "Hellion"
 slug: hellion
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [rt, ow]
 tags: [creature, dark-eldar, line-rt, line-ow]
 sources:
@@ -50,8 +50,8 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| Skyboard-mounted splinter pods | Heavy | 50m | S/3/– | 1d10+2 R | 3 | 500 | — | Storm, Toxic |
-| [hellglaive](../weapons/hellglaive.md) | Melee | — | — | 1d10+7 R | 3 | — | — | Razor-Sharp |
+| Skyboard-mounted splinter pods | Heavy | 50m | S/3/– | 1d10+2 R | 3 | 500 | — | [Storm](../qualities/storm-quality.md), [Toxic](../qualities/toxic-quality.md) |
+| [hellglaive](../weapons/hellglaive.md) | Melee | — | — | 1d10+7 R | 3 | — | — | [Razor-Sharp](../qualities/razor-sharp-quality.md) |
 
 _Source: RT The Soul Reaver, p. 126_
 
@@ -95,8 +95,8 @@ _Source: RT The Soul Reaver, p. 126_
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Hellglaive](../weapons/hellglaive.md) | Melee | — | — | 1d10+8 R | 3 | — | — | Razor Sharp |
-| skyboard-mounted splinter pods | — | 75m | S/5/7 | 1d10+2 R | 3 | 200 | 2 Full | Front-Facing, Toxic [1] |
+| [Hellglaive](../weapons/hellglaive.md) | Melee | — | — | 1d10+8 R | 3 | — | — | [Razor Sharp](../qualities/razor-sharp-quality.md) |
+| skyboard-mounted splinter pods | — | 75m | S/5/7 | 1d10+2 R | 3 | 200 | 2 Full | Front-Facing, [Toxic](../qualities/toxic-quality.md) [1] |
 
 _Source: OW Enemies of the Imperium, p. 90_
 

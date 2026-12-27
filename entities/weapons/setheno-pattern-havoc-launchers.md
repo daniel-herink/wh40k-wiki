@@ -3,7 +3,7 @@ title: "Setheno-Pattern Havoc Launchers"
 slug: setheno-pattern-havoc-launchers
 type: weapon
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt]
 tags: [weapon, line-rt, fan-made]
 authority: fan
@@ -20,7 +20,7 @@ class: ["Heavy"]
 
 | Source | Page | Authority | Mode | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT The Fringe is Yours | 124 | fan | – | Heavy | 100m | S/2/- | 2d10+3X | 4 | 20 | 3 Full | Blast (4), Devastating (2), Twin-Linked, Setheno-Djinn | Extremely Rare |
+| RT The Fringe is Yours | 124 | fan | – | Heavy | 100m | S/2/- | 2d10+3X | 4 | 20 | 3 Full | [Blast](../qualities/blast-quality.md) (4), [Devastating](../qualities/devastating-quality.md) (2), [Twin-Linked](../qualities/twin-linked-quality.md), Setheno-Djinn | Extremely Rare |
 
 ## Description
 

@@ -3,7 +3,7 @@ title: "Hemsk Av\u2019Lyd"
 slug: hemsk-avlyd
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [npc, heretics-and-cultists, line-bc]
 sources:
@@ -40,8 +40,8 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| Blades of Hemsk | Melee | — | — | 2d10+9 | 6 | — | — | Balanced, Razor Sharp |
-| Hemsk’s Voice | Heavy | 50m | S/–/– | 2d10+5 E | 5 | — | — | Concussive [2], Devastating [3], Felling [4], Recharge, Spray |
+| Blades of Hemsk | Melee | — | — | 2d10+9 | 6 | — | — | [Balanced](../qualities/balanced-quality.md), [Razor Sharp](../qualities/razor-sharp-quality.md) |
+| Hemsk’s Voice | Heavy | 50m | S/–/– | 2d10+5 E | 5 | — | — | [Concussive](../qualities/concussive-quality.md) [2], [Devastating](../qualities/devastating-quality.md) [3], [Felling](../qualities/felling-quality.md) [4], [Recharge](../qualities/recharge-quality.md), [Spray](../qualities/spray-quality.md) |
 
 _Source: BC Tome of Excess, p. 90_
 

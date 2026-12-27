@@ -3,7 +3,7 @@ title: "Slaughterman"
 slug: slaughterman
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dh1]
 tags: [creature, people-of-the-imperium, line-dh1]
 sources:
@@ -35,7 +35,7 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| [Chain axe](../weapons/chain-axe.md) | 1d10+7 R | 2 | Tearing |
+| [Chain axe](../weapons/chain-axe.md) | 1d10+7 R | 2 | [Tearing](../qualities/tearing-quality.md) |
 
 _Source: DH1 Core Rulebook, p. 345_
 

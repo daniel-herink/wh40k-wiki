@@ -3,7 +3,7 @@ title: "Splinter Rifle"
 slug: splinter-rifle
 type: weapon
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dh1, rt, bc, dh2]
 tags: [weapon, line-dh1, line-rt, line-bc, line-dh2]
 sources:
@@ -23,11 +23,11 @@ class: ["Basic", "Exotic"]
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | DH1 Purge the Unclean | 90 | official | Exotic | 80m | S/3/10 | 1d10 +1 R | 3 | 200 | 2 Full | Hail of Splinters2.5kg | — | — |
-| RT Into the Storm | 121 | official | Basic | 80m | S/3/5 | 1d10+2 R | 3 | 200 | 2 Full | Toxic | 2.5 kg | Extremely Rare |
-| RT The Soul Reaver | 110 | official | Basic | 80m | S/3/5 | 1d10+2 R | 3 | 200 | 2 Full | Toxic | 2.5 kg | Average |
-| BC Core Rulebook | 162 | official | Basic | 100m | S/3/5 | 1d10+2 R | 3 | 200 | 2 Full | Toxic (4) | 2.5 kg | Extremely Rare |
-| DH2 Enemies Without | 48 | official | Basic | 80m | S/3/5 | 1d10+2 R | 3 | 180 | 2 Full | Toxic (2) | 2 kg | Extremely Rare |
-| RT Eldar Character Guide | 54 | fan | Basic | 80m | S/3/5 | 1d10+2 R | 3 | 200 | 2 Full | Toxic | 2.5 kg | Extremely Rare |
+| RT Into the Storm | 121 | official | Basic | 80m | S/3/5 | 1d10+2 R | 3 | 200 | 2 Full | [Toxic](../qualities/toxic-quality.md) | 2.5 kg | Extremely Rare |
+| RT The Soul Reaver | 110 | official | Basic | 80m | S/3/5 | 1d10+2 R | 3 | 200 | 2 Full | [Toxic](../qualities/toxic-quality.md) | 2.5 kg | Average |
+| BC Core Rulebook | 162 | official | Basic | 100m | S/3/5 | 1d10+2 R | 3 | 200 | 2 Full | [Toxic](../qualities/toxic-quality.md) (4) | 2.5 kg | Extremely Rare |
+| DH2 Enemies Without | 48 | official | Basic | 80m | S/3/5 | 1d10+2 R | 3 | 180 | 2 Full | [Toxic](../qualities/toxic-quality.md) (2) | 2 kg | Extremely Rare |
+| RT Eldar Character Guide | 54 | fan | Basic | 80m | S/3/5 | 1d10+2 R | 3 | 200 | 2 Full | [Toxic](../qualities/toxic-quality.md) | 2.5 kg | Extremely Rare |
 
 ## Description
 

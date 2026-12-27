@@ -45,8 +45,8 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Plasma Pistol](../weapons/plasma-pistol.md) | Pistol | 30m | S/2/– | 1d10+8 (E) | 6 | 10 | 3 Full | Maximal, Overheats |
-| [Power Maul](../weapons/power-maul.md) | Melee | — | — | 1d10+8 (E) | 4 | — | — | Power Field, Shocking |
+| [Plasma Pistol](../weapons/plasma-pistol.md) | Pistol | 30m | S/2/– | 1d10+8 (E) | 6 | 10 | 3 Full | [Maximal](../qualities/maximal-quality.md), [Overheats](../qualities/overheats-quality.md) |
+| [Power Maul](../weapons/power-maul.md) | Melee | — | — | 1d10+8 (E) | 4 | — | — | [Power Field](../qualities/power-field-quality.md), [Shocking](../qualities/shocking-quality.md) |
 
 ### Special rules
 

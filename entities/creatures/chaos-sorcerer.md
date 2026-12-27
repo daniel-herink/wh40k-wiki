@@ -3,7 +3,7 @@ title: "Chaos Sorcerer"
 slug: chaos-sorcerer
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [rt]
 tags: [creature, heretics-and-cultists, line-rt]
 sources:
@@ -50,7 +50,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
 | Good Craftsmanship Stub Automatic | 30m | S/3/– | 1d10+3 I | 0 | 9 | Full | — |
-| Good Craftsmanship Mono-sword | — | — | 1d10+3 R | 2 | — | — | Balanced, Mono |
+| Good Craftsmanship Mono-sword | — | — | 1d10+3 R | 2 | — | — | [Balanced](../qualities/balanced-quality.md), Mono |
 
 #### Special rules
 
@@ -91,7 +91,7 @@ _Source: RT Warpstorm 2: Citadel of Skulls, p. 59_
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
 | [Stub Automatic](../weapons/stub-automatic.md) | 30m | S/3/– | 1d10+3 I | 0 | 9 | Full | — |
-| Monosword | — | — | 1d10+3 R | 2 | — | — | Balanced, Mono |
+| Monosword | — | — | 1d10+3 R | 2 | — | — | [Balanced](../qualities/balanced-quality.md), Mono |
 
 _See the Sorcery section on pages 84-86 of EDGE OF THE ABYSS._
 

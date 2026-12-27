@@ -37,8 +37,8 @@ sources:
 
 | Weapon | Mounting | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Twin-linked heavy bolter](../weapons/heavy-bolter.md) † | Turret | 150m | –/–/6 | 1d10+8 X | 5 | 600 | Full | Tearing, Twin-Linked |
-| [Twin-linked lascannon](../weapons/lascannon.md) † | Turret | 300m | S/–/– | 5d10+10 E | 10 | 100 | 2 Full | Proven [3], Twin-Linked |
+| [Twin-linked heavy bolter](../weapons/heavy-bolter.md) † | Turret | 150m | –/–/6 | 1d10+8 X | 5 | 600 | Full | [Tearing](../qualities/tearing-quality.md), [Twin-Linked](../qualities/twin-linked-quality.md) |
+| [Twin-linked lascannon](../weapons/lascannon.md) † | Turret | 300m | S/–/– | 5d10+10 E | 10 | 100 | 2 Full | [Proven](../qualities/proven-quality.md) [3], [Twin-Linked](../qualities/twin-linked-quality.md) |
 
 † Additionally the Tarantula has one turret mounted weapon (choose one of the following).
 

@@ -3,7 +3,7 @@ title: "Volkite Chieorovile"
 slug: volkite-chieorovile
 type: weapon
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt]
 tags: [weapon, line-rt, fan-made]
 authority: fan
@@ -20,7 +20,7 @@ class: ["Knight"]
 
 | Source | Page | Authority | Mode | Class | Range | RoF | Dam | Pen | Special | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|
-| RT The Fringe is Yours | 95 | fan | – | Knight | 280m | -/-/5 | 3d10+10E | 8 | Deflagrate | Unique |
+| RT The Fringe is Yours | 95 | fan | – | Knight | 280m | -/-/5 | 3d10+10E | 8 | [Deflagrate](../qualities/deflagrate-quality.md) | Unique |
 
 ## Description
 

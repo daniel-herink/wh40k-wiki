@@ -3,7 +3,7 @@ title: "Ceremonial Sword"
 slug: ceremonial-sword
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dw]
 tags: [weapon, line-dw]
 sources:
@@ -17,7 +17,7 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Dam | Pen | Special | Wt | Req | Renown |
 |---|---|---|---|---|---|---|---|---|---|
-| DW Core Rulebook | 155 | official | Melee | 1d10+3 R | 2 | Balanced | 5 kg | 3††† | – |
+| DW Core Rulebook | 155 | official | Melee | 1d10+3 R | 2 | [Balanced](../qualities/balanced-quality.md) | 5 kg | 3††† | – |
 
 ## Description
 

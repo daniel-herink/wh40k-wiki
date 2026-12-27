@@ -3,7 +3,7 @@ title: "General Frederique Constantine"
 slug: general-frederique-constantine
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [ow]
 tags: [npc, outlaws-and-renegades, line-ow]
 sources:
@@ -42,10 +42,10 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Plasma pistol](../weapons/plasma-pistol.md) | Pistol | 30m | S/2/– | 1d10+6 E | 6 | 10 | 3 Full | Maximal, Overheat |
-| [power sword](../weapons/power-sword.md) | Melee | — | — | 1d10+8 E | 5 | — | — | Balanced, Power Field |
+| [Plasma pistol](../weapons/plasma-pistol.md) | Pistol | 30m | S/2/– | 1d10+6 E | 6 | 10 | 3 Full | [Maximal](../qualities/maximal-quality.md), [Overheat](../qualities/overheats-quality.md) |
+| [power sword](../weapons/power-sword.md) | Melee | — | — | 1d10+8 E | 5 | — | — | [Balanced](../qualities/balanced-quality.md), [Power Field](../qualities/power-field-quality.md) |
 | [combat knife](../weapons/combat-knife.md) | Melee | — | — | 1d5+3 R | 0 | — | — | — |
-| [frag grenades](../gear/grenades-and-missiles.md#frag-grenade) | Thrown | 9m | S/–/– | 2d10 X | 0 | 1 | — | Blast [3] |
+| [frag grenades](../gear/grenades-and-missiles.md#frag-grenade) | Thrown | 9m | S/–/– | 2d10 X | 0 | 1 | — | [Blast](../qualities/blast-quality.md) [3] |
 
 _Source: OW No Surrender, p. 134_
 

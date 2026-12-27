@@ -33,9 +33,9 @@ aliases: ["M34 Autocannon"]
 | Source | Page | Authority | Mode | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | DH1 The Inquisitor's Handbook | 178 | official | — | Heavy | 300m | S/2/5 | 4d10+5 I | 4 | 20 | 2 Full | — | 55 kg | 1,000 | Scarce |
-| RT Faith and Coin | 82 | official | — | Heavy | 300m | S/3/– | 3d10+8 I | 6 | 20 | 2 Full | Reliable | 40 kg | — | Very Rare |
-| DH2 Core Rulebook | 154 | official | — | Heavy | 300m | S/3/– | 3d10+8 I | 6 | 24 | 2 Full | Reliable | 40 kg | — | Very Rare |
-| RT The Fringe is Yours | 95 | fan | – | Heavy | 300m | S/3/- | 3d10+8I | 6 | — | — | Reliable | — | — | Very Rare |
+| RT Faith and Coin | 82 | official | — | Heavy | 300m | S/3/– | 3d10+8 I | 6 | 20 | 2 Full | [Reliable](../qualities/reliable-quality.md) | 40 kg | — | Very Rare |
+| DH2 Core Rulebook | 154 | official | — | Heavy | 300m | S/3/– | 3d10+8 I | 6 | 24 | 2 Full | [Reliable](../qualities/reliable-quality.md) | 40 kg | — | Very Rare |
+| RT The Fringe is Yours | 95 | fan | – | Heavy | 300m | S/3/- | 3d10+8I | 6 | — | — | [Reliable](../qualities/reliable-quality.md) | — | — | Very Rare |
 
 ### Description
 
@@ -67,8 +67,8 @@ _Source: RT The Fringe is Yours, p. 98 (fan)_
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| BC Core Rulebook | 155 | official | Heavy | 300m | S/3/– | 3d10+8 I | 6 | 20 | 2 Full | Reliable | 40 kg | Very Rare |
-| OW Core Rulebook | 175 | official | Heavy | 300m | S/3/– | 3d10+8 I | 6 | 20 | 2 Full | Ogryn-Proof, Reliable | 40 kg | Very Rare |
+| BC Core Rulebook | 155 | official | Heavy | 300m | S/3/– | 3d10+8 I | 6 | 20 | 2 Full | [Reliable](../qualities/reliable-quality.md) | 40 kg | Very Rare |
+| OW Core Rulebook | 175 | official | Heavy | 300m | S/3/– | 3d10+8 I | 6 | 20 | 2 Full | [Ogryn-Proof](../qualities/ogryn-proof-quality.md), [Reliable](../qualities/reliable-quality.md) | 40 kg | Very Rare |
 
 ### Description
 

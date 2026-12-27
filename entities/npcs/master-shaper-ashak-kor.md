@@ -39,10 +39,10 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Krootbow](../weapons/krootbow.md) | Basic | 40m | S/4/8 | 1d10+3 R | 3 | 20 | 2 Full | Tearing, Toxic |
-| Mono-Edged Groxwhip | — | 3m | — | 1d10+13 R | 2 | — | — | Flexible, Tearing |
+| [Krootbow](../weapons/krootbow.md) | Basic | 40m | S/4/8 | 1d10+3 R | 3 | 20 | 2 Full | [Tearing](../qualities/tearing-quality.md), [Toxic](../qualities/toxic-quality.md) |
+| Mono-Edged Groxwhip | — | 3m | — | 1d10+13 R | 2 | — | — | [Flexible](../qualities/flexible-quality.md), [Tearing](../qualities/tearing-quality.md) |
 | assortment of long mono-edged knives | — | 5m | — | 1d5+10 R | 2 | — | — | — |
-| Beak | — | — | — | 1d5+10 R | — | — | — | Primitive |
+| Beak | — | — | — | 1d5+10 R | — | — | — | [Primitive](../qualities/primitive-quality.md) |
 
 ### Special rules
 

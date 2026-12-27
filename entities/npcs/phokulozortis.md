@@ -3,7 +3,7 @@ title: "Phokulozortis"
 slug: phokulozortis
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [npc, daemons-of-tzeentch, line-bc]
 sources:
@@ -40,7 +40,7 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Shimmerblade | 1d10+9 E | 6 | Balanced, Crippling, Force Weapon, Razor Sharp, Tearing |
+| Shimmerblade | 1d10+9 E | 6 | [Balanced](../qualities/balanced-quality.md), [Crippling](../qualities/crippling-quality.md), Force Weapon, [Razor Sharp](../qualities/razor-sharp-quality.md), [Tearing](../qualities/tearing-quality.md) |
 
 ### Special rules
 

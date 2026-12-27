@@ -17,7 +17,7 @@ class: ["Basic"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT The Koronus Bestiary | 71 | official | Basic | 30m | S/–/– | 1d10+3 I | 0 | 5 | 2 Full | Inaccurate, Unreliable | 7 kg | Common |
+| RT The Koronus Bestiary | 71 | official | Basic | 30m | S/–/– | 1d10+3 I | 0 | 5 | 2 Full | [Inaccurate](../qualities/inaccurate-quality.md), [Unreliable](../qualities/unreliable-quality.md) | 7 kg | Common |
 
 ## Description
 

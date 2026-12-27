@@ -3,7 +3,7 @@ title: "Stryxis Nomad"
 slug: stryxis-nomad
 type: creature
 created: 2026-12-24
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [rt]
 tags: [creature, stryxis, line-rt]
 sources:
@@ -40,9 +40,9 @@ sources:
 
 | Weapon | Class | Range | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| Light Pistol | — | 30m | 1d10+2 E | 0 | 30 | Full | Accurate |
+| Light Pistol | — | 30m | 1d10+2 E | 0 | 30 | Full | [Accurate](../qualities/accurate-quality.md) |
 | [Truncheon](../weapons/truncheon.md) | Melee | — | 1d10+3 | 0 | — | — | — |
-| [Parrying Dagger](../weapons/parrying-dagger.md) | — | — | 1d5+3 R | 0 | — | — | Defensive |
+| [Parrying Dagger](../weapons/parrying-dagger.md) | — | — | 1d5+3 R | 0 | — | — | [Defensive](../qualities/defensive-quality.md) |
 
 _Source: RT The Koronus Bestiary, p. 98_
 

@@ -21,11 +21,11 @@ class: ["Basic"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 Core Rulebook | 132 | official | Basic | 30m | S/–/– | 1d10 R | 0 | 1 | 2 Full | Primitive | 3 kg | 10 | Common |
-| RT Core Rulebook | 120 | official | Basic | 30m | S/–/– | 1d10 R | 0 | 1 | 2 Full | Primitive | 3 kg | — | Common |
-| BC Core Rulebook | 155 | official | Basic | 30m | S/–/– | 1d10+1 R | 0 | 1 | 2 Full | Primitive (7) | 3 kg | — | Average |
-| OW Core Rulebook | 176 | official | Basic | 30m | S/–/– | 1d10 R | 0 | 1 | 2 Full | Primitive (7) | 3 kg | — | Common |
-| DH2 Core Rulebook | 153 | official | Basic | 30m | S/–/– | 1d10 R | 0 | 1 | 2 Full | Primitive (7) | 3 kg | — | Common |
+| DH1 Core Rulebook | 132 | official | Basic | 30m | S/–/– | 1d10 R | 0 | 1 | 2 Full | [Primitive](../qualities/primitive-quality.md) | 3 kg | 10 | Common |
+| RT Core Rulebook | 120 | official | Basic | 30m | S/–/– | 1d10 R | 0 | 1 | 2 Full | [Primitive](../qualities/primitive-quality.md) | 3 kg | — | Common |
+| BC Core Rulebook | 155 | official | Basic | 30m | S/–/– | 1d10+1 R | 0 | 1 | 2 Full | [Primitive](../qualities/primitive-quality.md) (7) | 3 kg | — | Average |
+| OW Core Rulebook | 176 | official | Basic | 30m | S/–/– | 1d10 R | 0 | 1 | 2 Full | [Primitive](../qualities/primitive-quality.md) (7) | 3 kg | — | Common |
+| DH2 Core Rulebook | 153 | official | Basic | 30m | S/–/– | 1d10 R | 0 | 1 | 2 Full | [Primitive](../qualities/primitive-quality.md) (7) | 3 kg | — | Common |
 
 ## Description
 

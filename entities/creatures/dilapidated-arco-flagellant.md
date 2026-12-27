@@ -34,7 +34,7 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Implanted Cutting Claws | 1d10+10 R | 0 | Primitive |
+| Implanted Cutting Claws | 1d10+10 R | 0 | [Primitive](../qualities/primitive-quality.md) |
 
 ### Special rules
 

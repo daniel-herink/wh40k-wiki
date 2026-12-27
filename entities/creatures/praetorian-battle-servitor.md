@@ -36,7 +36,7 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Unarmed | 1d5+10 | — | Primitive |
+| Unarmed | 1d5+10 | — | [Primitive](../qualities/primitive-quality.md) |
 
 ### Special rules
 

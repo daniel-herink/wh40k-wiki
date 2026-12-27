@@ -3,7 +3,7 @@ title: "Flameburst"
 slug: flameburst
 type: weapon
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -17,7 +17,7 @@ class: ["Basic"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT Hostile Acquisitions | 50 | official | Basic | 40m | S/–/– | 1d10+4 E | 2 | 6 | 2 Full | Flame, Recharge | 7 kg | Rare |
+| RT Hostile Acquisitions | 50 | official | Basic | 40m | S/–/– | 1d10+4 E | 2 | 6 | 2 Full | [Flame](../qualities/flame-quality.md), [Recharge](../qualities/recharge-quality.md) | 7 kg | Rare |
 
 ## Description
 

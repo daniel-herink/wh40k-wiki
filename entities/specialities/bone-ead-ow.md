@@ -3,7 +3,7 @@ title: "Bone \u2019ead (OW)"
 slug: bone-ead-ow
 type: ow-speciality
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [ow]
 tags: [speciality, advanced, line-ow]
 sources:
@@ -25,7 +25,7 @@ Only War [advanced speciality](specialities.md).
 
 **New Talents:** Either [Ambidextrous](../talents/ambidextrous.md) and [Resistance](../talents/resistance.md) (Fear) or [Loyal Demeanour](../talents/loyal-demeanour.md)
 
-**Specialist Equipment:** Good Craftsmanship cerebral implants, Good Craftsmanship ripper gun or Good Craftsmanship shock maul and Common Craftsmanship bolter, 2 frag grenades, 1 krak grenade
+**Specialist Equipment:** [Good Craftsmanship](../qualities/craftsmanship.md) cerebral implants, Good Craftsmanship ripper gun or Good Craftsmanship shock maul and Common Craftsmanship bolter, 2 frag grenades, 1 krak grenade
 
 ## Specialist advances
 

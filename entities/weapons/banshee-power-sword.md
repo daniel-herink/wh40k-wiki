@@ -3,7 +3,7 @@ title: "Banshee Power Sword"
 slug: banshee-power-sword
 type: weapon
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt]
 tags: [weapon, line-rt, fan-made]
 authority: fan
@@ -21,8 +21,8 @@ class: ["Melee"]
 
 | Source | Page | Authority | Mode | Class | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|
-| RT Eldar Character Guide | 54 | fan | — | Melee | 1d10+6 E | 6 | Power Field, Balanced | 8 kg | Near Unique |
-| RT Fear and Loathing 1.5.2 | 87 | fan | – | Melee | 1d10+6E | 6 | Balanced, Power Field | — | Near Unique |
+| RT Eldar Character Guide | 54 | fan | — | Melee | 1d10+6 E | 6 | [Power Field](../qualities/power-field-quality.md), [Balanced](../qualities/balanced-quality.md) | 8 kg | Near Unique |
+| RT Fear and Loathing 1.5.2 | 87 | fan | – | Melee | 1d10+6E | 6 | [Balanced](../qualities/balanced-quality.md), [Power Field](../qualities/power-field-quality.md) | — | Near Unique |
 
 ## Description
 

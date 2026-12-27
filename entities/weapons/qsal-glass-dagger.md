@@ -3,7 +3,7 @@ title: "Q'sal Glass Dagger"
 slug: qsal-glass-dagger
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [bc]
 tags: [weapon, line-bc]
 sources:
@@ -17,7 +17,7 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|
-| BC Core Rulebook | 165 | official | Melee | — | 1d10+2 R | 6 | Toxic (1) | 1 kg | Extremely Rare |
+| BC Core Rulebook | 165 | official | Melee | — | 1d10+2 R | 6 | [Toxic](../qualities/toxic-quality.md) (1) | 1 kg | Extremely Rare |
 
 ## Description
 

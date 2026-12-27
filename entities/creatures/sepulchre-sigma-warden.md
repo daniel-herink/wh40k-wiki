@@ -3,7 +3,7 @@ title: "Sepulchre Sigma Warden"
 slug: sepulchre-sigma-warden
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [creature, people-of-the-imperium, line-dw]
 sources:
@@ -34,8 +34,8 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| Purgation-Pattern [Laspistol](../weapons/laspistol.md) | 30m | S/–/– | 1d10+4 E | 0 | 30 | Full | Reliable |
-| Monoblade Sabre | — | — | 1d10+6 R | 2 | — | — | Balanced |
+| Purgation-Pattern [Laspistol](../weapons/laspistol.md) | 30m | S/–/– | 1d10+4 E | 0 | 30 | Full | [Reliable](../qualities/reliable-quality.md) |
+| Monoblade Sabre | — | — | 1d10+6 R | 2 | — | — | [Balanced](../qualities/balanced-quality.md) |
 
 _Source: DW Rising Tempest, p. 122_
 

@@ -3,7 +3,7 @@ title: "Devastator Marine (DW)"
 slug: devastator-marine-dw
 type: career
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dw]
 tags: [career, speciality, line-dw]
 sources:
@@ -38,7 +38,7 @@ When the Devastator Marine is wielding a Heavy weapon and behind cover, he gains
 
 #### Unrelenting Devastation
 
-When firing a Heavy weapon, the Devastator Marine inflicts 1 extra point of damage to a Horde’s Magnitude for every hit. If using a weapon with the Blast Quality, he instead inflicts 1d5 extra points of damage to a Horde’s Magnitude (after all other hits have been applied). This ability only functions in Squad Mode.
+When firing a Heavy weapon, the Devastator Marine inflicts 1 extra point of damage to a Horde’s Magnitude for every hit. If using a weapon with the [Blast](../qualities/blast-quality.md) Quality, he instead inflicts 1d5 extra points of damage to a Horde’s Magnitude (after all other hits have been applied). This ability only functions in Squad Mode.
 
 _Source: DW Core Rulebook, p. 78_
 

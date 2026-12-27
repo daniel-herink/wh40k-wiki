@@ -3,7 +3,7 @@ title: "Brawler (OW)"
 slug: brawler-ow
 type: ow-speciality
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [ow]
 tags: [speciality, advanced, line-ow]
 sources:
@@ -25,7 +25,7 @@ Only War [advanced speciality](specialities.md).
 
 **New Talents:** Either [Ambidextrous](../talents/ambidextrous.md) and [Street Fighting](../talents/street-fighting.md) or [Pugilist](../talents/pugilist.md).
 
-**Specialist Equipment:** Best Craftsmanship great weapon or Good Craftsmanship chainsword or Common Craftsmanship power maul, Best Craftsmanship mono knife.
+**Specialist Equipment:** [Best Craftsmanship](../qualities/craftsmanship.md) great weapon or Good Craftsmanship chainsword or Common Craftsmanship power maul, Best Craftsmanship mono knife.
 
 ## Comrade advances
 

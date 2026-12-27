@@ -3,7 +3,7 @@ title: "Hunting Lance"
 slug: hunting-lance
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [ow, dh2]
 tags: [weapon, line-ow, line-dh2]
 sources:
@@ -18,8 +18,8 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|
-| OW Core Rulebook | 186 | official | Melee | — | 2d10+3 X | 7 | Concussive (3) | 4 kg | Scarce |
-| DH2 Core Rulebook | 160 | official | Melee | — | 2d10+3 X | 7 | Concussive (3) | 4 kg | Scarce |
+| OW Core Rulebook | 186 | official | Melee | — | 2d10+3 X | 7 | [Concussive](../qualities/concussive-quality.md) (3) | 4 kg | Scarce |
+| DH2 Core Rulebook | 160 | official | Melee | — | 2d10+3 X | 7 | [Concussive](../qualities/concussive-quality.md) (3) | 4 kg | Scarce |
 
 ## Description
 

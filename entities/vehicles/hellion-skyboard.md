@@ -36,7 +36,7 @@ sources:
 
 | Weapon | Mounting | Facing | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|---|
-| Splinter pod | Fixed | Front | 75m | S/5/7 | 1d10+2 R | 3 | 200 | 2 Full | Toxic [1] |
+| Splinter pod | Fixed | Front | 75m | S/5/7 | 1d10+2 R | 3 | 200 | 2 Full | [Toxic](../qualities/toxic-quality.md) [1] |
 
 ## Description
 

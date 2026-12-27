@@ -3,7 +3,7 @@ title: "Murderfiend Servitor"
 slug: murderfiend-servitor
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [rt]
 tags: [creature, dark-eldar, line-rt]
 sources:
@@ -38,7 +38,7 @@ sources:
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| Implanted eviscerator blades | Melee | 1d10+6 R | 3 | Razor-Sharp, Tearing |
+| Implanted eviscerator blades | Melee | 1d10+6 R | 3 | [Razor-Sharp](../qualities/razor-sharp-quality.md), [Tearing](../qualities/tearing-quality.md) |
 
 ### Special rules
 

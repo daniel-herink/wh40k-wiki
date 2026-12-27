@@ -31,17 +31,17 @@ sources:
 
 **Traits:** [Touched by the Fates](../traits/touched-by-the-fates-trait.md) (2)
 
-**Armour:** Best Craftsmanship Light Carapace (Arms 6; Body 6; Head 6; Legs 6)
+**Armour:** [Best Craftsmanship](../qualities/craftsmanship.md) Light Carapace (Arms 6; Body 6; Head 6; Legs 6)
 
 **Gear:** Chrono, uniforms (dress, un-dress, and working), respirator, dataslate, void suit
 
-**Weapons:** Two Best Craftsmanship Bolt Pistols with Red-Dot Laser Sights, Best Craftsmanship Ryza- pattern Wrath Plasma Pistol, Best Craftsmanship Mordian-pattern Power Sword
+**Weapons:** Two [Best Craftsmanship](../qualities/craftsmanship.md) Bolt Pistols with Red-Dot Laser Sights, Best Craftsmanship Ryza- pattern Wrath Plasma Pistol, Best Craftsmanship Mordian-pattern Power Sword
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| Best Craftsmanship Bolt Pistols with Red-Dot Laser Sights | 30m | S/2/– | 1d10+5 X | 4 | 8 | Full | Tearing, +10 bonus to strike on single shots |
-| Best Craftsmanship Ryza- pattern Wrath [Plasma Pistol](../weapons/plasma-pistol.md) | 40m | S/–/– | 1d10+8 E | 6 | 8 | 3 Full | Overheat, Accurate |
-| Best Craftsmanship Mordian-pattern Power Sword | — | — | 1d10+9 E | 5 | — | — | Power Field, Balanced, +15 to parry, +10 to attack |
+| Best Craftsmanship Bolt Pistols with Red-Dot Laser Sights | 30m | S/2/– | 1d10+5 X | 4 | 8 | Full | [Tearing](../qualities/tearing-quality.md), +10 bonus to strike on single shots |
+| Best Craftsmanship Ryza- pattern Wrath [Plasma Pistol](../weapons/plasma-pistol.md) | 40m | S/–/– | 1d10+8 E | 6 | 8 | 3 Full | [Overheat](../qualities/overheats-quality.md), [Accurate](../qualities/accurate-quality.md) |
+| Best Craftsmanship Mordian-pattern Power Sword | — | — | 1d10+9 E | 5 | — | — | [Power Field](../qualities/power-field-quality.md), [Balanced](../qualities/balanced-quality.md), +15 to parry, +10 to attack |
 
 ### Special rules
 

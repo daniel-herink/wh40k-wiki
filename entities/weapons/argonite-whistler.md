@@ -3,7 +3,7 @@ title: "Argonite Whistler"
 slug: argonite-whistler
 type: weapon
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -17,7 +17,7 @@ class: ["Pistol"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT Into the Storm | 121 | official | Pistol | 40m | S/–/– | 3d10 E | 6 | 8 | 2 Full | Recharge | 2 kg | Near Unique |
+| RT Into the Storm | 121 | official | Pistol | 40m | S/–/– | 3d10 E | 6 | 8 | 2 Full | [Recharge](../qualities/recharge-quality.md) | 2 kg | Near Unique |
 
 ## Description
 

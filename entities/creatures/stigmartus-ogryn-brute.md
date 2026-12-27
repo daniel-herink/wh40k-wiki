@@ -3,7 +3,7 @@ title: "Stigmartus Ogryn Brute"
 slug: stigmartus-ogryn-brute
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [creature, heretics-and-cultists, line-dw]
 sources:
@@ -38,13 +38,13 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Special |
 |---|---|---|---|---|---|
-| Massive hooked cleaver | — | — | 2d10+16 R | 2 | Concussive, Unwieldy |
+| Massive hooked cleaver | — | — | 2d10+16 R | 2 | [Concussive](../qualities/concussive-quality.md), [Unwieldy](../qualities/unwieldy-quality.md) |
 | [heavy stubber](../weapons/heavy-stubber.md) | 100m | –/–/8 | 1d10+5 I | 3 | — |
-| huge fists | — | — | 1d10+14 I | 0 | Concussive |
+| huge fists | — | — | 1d10+14 I | 0 | [Concussive](../qualities/concussive-quality.md) |
 
 ### Special rules
 
-**Powerful Blows:** Stigmartus Ogryn Brutes are huge masses of genebulked muscle and heavygrav bone. All melee attacks from a Stigmartus Ogryn Brute gain the Concussive Quality (already added in) and the Stigmartus Ogryn gains the Auto-Stabilised Trait when wielding a ranged weapon.
+**Powerful Blows:** Stigmartus Ogryn Brutes are huge masses of genebulked muscle and heavygrav bone. All melee attacks from a Stigmartus Ogryn Brute gain the [Concussive](../qualities/concussive-quality.md) Quality (already added in) and the Stigmartus Ogryn gains the Auto-Stabilised Trait when wielding a ranged weapon.
 
 _Source: DW The Achilus Assault, p. 74_
 

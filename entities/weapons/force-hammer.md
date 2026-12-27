@@ -3,7 +3,7 @@ title: "Force Hammer"
 slug: force-hammer
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh2]
 tags: [weapon, line-dh2]
 sources:
@@ -17,7 +17,7 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|
-| DH2 Enemies Beyond | 43 | official | Melee | — | 2d10 R | 0 | Force, Unbalanced | 10 kg | Extremely Rare |
+| DH2 Enemies Beyond | 43 | official | Melee | — | 2d10 R | 0 | [Force](../qualities/force-quality.md), [Unbalanced](../qualities/unbalanced-quality.md) | 10 kg | Extremely Rare |
 
 ## Description
 

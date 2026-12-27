@@ -3,7 +3,7 @@ title: "Pit Brute"
 slug: pit-brute
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [creature, mutants, line-bc]
 sources:
@@ -43,11 +43,11 @@ sources:
 
 | Weapon | Class | Range | Damage | Pen | Special |
 |---|---|---|---|---|---|
-| [Chain halberd](../weapons/chain-halberd.md) | Melee | — | 1d10+11 R | 3 | Tearing |
-| [chainaxes](../weapons/chain-axe.md) | Melee | — | 1d10+12 R | 3 | Tearing |
-| [chain spear](../weapons/chain-spear.md) | Melee | — | 1d10+11 R | 3 | Tearing |
-| [pit net](../weapons/pit-net.md) | Melee | 3m | 1d5+8 R | 0 | Snare [2], Balanced |
-| [chain hammer](../weapons/chain-hammer.md) | Melee | — | 2d10+14 R | 4 | Concussive [2], Tearing, Unwieldy |
+| [Chain halberd](../weapons/chain-halberd.md) | Melee | — | 1d10+11 R | 3 | [Tearing](../qualities/tearing-quality.md) |
+| [chainaxes](../weapons/chain-axe.md) | Melee | — | 1d10+12 R | 3 | [Tearing](../qualities/tearing-quality.md) |
+| [chain spear](../weapons/chain-spear.md) | Melee | — | 1d10+11 R | 3 | [Tearing](../qualities/tearing-quality.md) |
+| [pit net](../weapons/pit-net.md) | Melee | 3m | 1d5+8 R | 0 | [Snare](../qualities/snare-quality.md) [2], [Balanced](../qualities/balanced-quality.md) |
+| [chain hammer](../weapons/chain-hammer.md) | Melee | — | 2d10+14 R | 4 | [Concussive](../qualities/concussive-quality.md) [2], [Tearing](../qualities/tearing-quality.md), [Unwieldy](../qualities/unwieldy-quality.md) |
 
 ### Special rules
 

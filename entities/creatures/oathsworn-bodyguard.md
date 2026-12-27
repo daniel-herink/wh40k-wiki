@@ -3,7 +3,7 @@ title: "Oathsworn Bodyguard"
 slug: oathsworn-bodyguard
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [rt]
 tags: [creature, people-of-the-imperium, line-rt]
 sources:
@@ -36,8 +36,8 @@ sources:
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
 | [Autopistol](../weapons/autopistol.md) with manstopper rounds and a red-dot laser sight | 30m | S/–/6 | 1d10+2 I | 3 | 18 | Full | — |
-| compact [laspistol](../weapons/laspistol.md) | 15m | S/–/– | 1d10+1 E | 0 | 15 | Full | Reliable |
-| [shock glove](../weapons/shock-glove.md) | — | — | 1d10+3 I | — | — | — | Shocking |
+| compact [laspistol](../weapons/laspistol.md) | 15m | S/–/– | 1d10+1 E | 0 | 15 | Full | [Reliable](../qualities/reliable-quality.md) |
+| [shock glove](../weapons/shock-glove.md) | — | — | 1d10+3 I | — | — | — | [Shocking](../qualities/shocking-quality.md) |
 
 _Source: RT Core Rulebook, p. 373_
 

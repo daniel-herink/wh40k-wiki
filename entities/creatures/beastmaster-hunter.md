@@ -3,7 +3,7 @@ title: "Beastmaster Hunter"
 slug: beastmaster-hunter
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [creature, dark-eldar, line-bc]
 sources:
@@ -40,8 +40,8 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Agoniser](../weapons/agoniser.md) | Melee | 3m | — | 1d10+7 R | 6 | — | — | Flexible, Shocking Tearing |
-| [splinter pistol](../weapons/splinter-pistol.md) | Pistol | 30m | S/3/5 | 1d10+2 R | 3 | 40 | 2 Full | Toxic [4] |
+| [Agoniser](../weapons/agoniser.md) | Melee | 3m | — | 1d10+7 R | 6 | — | — | [Flexible](../qualities/flexible-quality.md), [Shocking](../qualities/shocking-quality.md) [Tearing](../qualities/tearing-quality.md) |
+| [splinter pistol](../weapons/splinter-pistol.md) | Pistol | 30m | S/3/5 | 1d10+2 R | 3 | 40 | 2 Full | [Toxic](../qualities/toxic-quality.md) [4] |
 
 ### Special rules
 

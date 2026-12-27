@@ -30,8 +30,8 @@ sources:
 
 | Weapon | Mounting | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|---|
-| Integral Twin-Linked Autogun | — | Basic | 100m | S/3/10 | 1d10+3 I | 0 | 120 | 3 Full | Twin-Linked |
-| Harvester Support Gun | Pintle | Heavy | 120m | –/–/6 | 1d10+5 R | 0 | 200 | 2 Full | Crippling [2], Primitive [8], Tearing |
+| Integral Twin-Linked Autogun | — | Basic | 100m | S/3/10 | 1d10+3 I | 0 | 120 | 3 Full | [Twin-Linked](../qualities/twin-linked-quality.md) |
+| Harvester Support Gun | Pintle | Heavy | 120m | –/–/6 | 1d10+5 R | 0 | 200 | 2 Full | [Crippling](../qualities/crippling-quality.md) [2], [Primitive](../qualities/primitive-quality.md) [8], [Tearing](../qualities/tearing-quality.md) |
 
 (Sidecar)
 

@@ -3,7 +3,7 @@ title: "Samech Redemption Servitor"
 slug: samech-redemption-servitor
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [creature, tech-heresy-and-constructs, line-dw]
 sources:
@@ -39,13 +39,13 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| Climbing Spindles | — | — | 1d10+12 R | 4 | — | — | Unbalanced |
-| Plasma Cutters | 10m | S/2/– | 1d10+8 E | 8 | N/A | N/A | Volatile |
-| [Techxorcism Cannon](../weapons/techxorcism-cannon.md) | 60m | S/–/– | 2d10+6 E | Special | — | — | Haywire(1), Recharge, Shocking, Special |
+| Climbing Spindles | — | — | 1d10+12 R | 4 | — | — | [Unbalanced](../qualities/unbalanced-quality.md) |
+| Plasma Cutters | 10m | S/2/– | 1d10+8 E | 8 | N/A | N/A | [Volatile](../qualities/volatile-quality.md) |
+| [Techxorcism Cannon](../weapons/techxorcism-cannon.md) | 60m | S/–/– | 2d10+6 E | Special | — | — | [Haywire](../qualities/haywire-quality.md)(1), [Recharge](../qualities/recharge-quality.md), [Shocking](../qualities/shocking-quality.md), Special |
 
 _A Redemption Servitor uses its Perception rather than its Intelligence on the Evaluate Skill._
 
-_The Techxorcism Cannon ignores all armour. If a target hit by this weapon has any cybernetics, his Toughness Test against the Shocking Quality is at a –20 penalty._
+_The Techxorcism Cannon ignores all armour. If a target hit by this weapon has any cybernetics, his Toughness Test against the [Shocking](../qualities/shocking-quality.md) Quality is at a –20 penalty._
 
 ### Special rules
 

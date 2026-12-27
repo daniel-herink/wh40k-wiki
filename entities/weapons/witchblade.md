@@ -3,7 +3,7 @@ title: "Witchblade"
 slug: witchblade
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -20,10 +20,10 @@ class: ["Melee"]
 
 | Source | Page | Authority | Mode | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT The Navis Primer | 124 | official | — | Melee | — | — | 1d10+5 R | 0 | — | — | Power Field, Balanced, Witch-Edge | 1.5 kg | Near Unique |
-| RT Lure of the Expanse | 133 | official | — | Melee | - | - | 1d10+5 | Special | - | - | Power Field, Balanced | 40 kg | — |
-| RT Eldar Character Guide | 54 | fan | — | Melee | — | — | 1d10+5 R | 0 | — | — | Power Field, Balanced, Witch Edge, Special | 1.5 kg | Near Unique |
-| RT Fear and Loathing 1.5.2 | 87 | fan | – | Melee | — | — | 1d10+5R | 0 | — | — | Power Field, Balanced, Witch Edge | — | Near Unique |
+| RT The Navis Primer | 124 | official | — | Melee | — | — | 1d10+5 R | 0 | — | — | [Power Field](../qualities/power-field-quality.md), [Balanced](../qualities/balanced-quality.md), [Witch-Edge](../qualities/witch-edge-quality.md) | 1.5 kg | Near Unique |
+| RT Lure of the Expanse | 133 | official | — | Melee | - | - | 1d10+5 | Special | - | - | [Power Field](../qualities/power-field-quality.md), [Balanced](../qualities/balanced-quality.md) | 40 kg | — |
+| RT Eldar Character Guide | 54 | fan | — | Melee | — | — | 1d10+5 R | 0 | — | — | [Power Field](../qualities/power-field-quality.md), [Balanced](../qualities/balanced-quality.md), [Witch Edge](../qualities/witch-edge-quality.md), Special | 1.5 kg | Near Unique |
+| RT Fear and Loathing 1.5.2 | 87 | fan | – | Melee | — | — | 1d10+5R | 0 | — | — | [Power Field](../qualities/power-field-quality.md), [Balanced](../qualities/balanced-quality.md), [Witch Edge](../qualities/witch-edge-quality.md) | — | Near Unique |
 
 ## Description
 

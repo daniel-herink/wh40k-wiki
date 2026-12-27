@@ -3,7 +3,7 @@ title: "Autarch"
 slug: autarch
 type: creature
 created: 2026-12-24
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [rt]
 tags: [creature, eldar, line-rt]
 sources:
@@ -44,19 +44,19 @@ sources:
 | [Shuriken Pistol](../weapons/shuriken-pistol.md) | 30m | S/3/5 | 1d10+2 R | 4 | 40 | 2 Full | — |
 | xenos fighting knife | — | — | 1d5+4 R | 2 | — | — | — |
 | [Plasma Grenades](../gear/grenades-and-missiles.md#eldar-plasma-grenade) | — | — | — | — | — | — | — |
-| [Banshee Power Sword](../weapons/banshee-power-sword.md) | — | — | 1d10+9 E | 6 | — | — | Power Field, Balanced |
-| [Diresword](../weapons/diresword.md) | — | — | 1d10+3 E | 6 | — | — | Best Quality, Balanced, Special |
-| [Scorpion Chainsword](../weapons/scorpion-chainsword.md) | — | — | 1d10+6 R | 2 | — | — | Tearing, Balanced |
-| [Avenger Shuriken Catapult](../weapons/avenger-shuriken-catapult.md) | 80m | S/3/10 | 1d10+4 R | 4 | 30 | Full | Reliable, Tearing |
-| Death Spinner | 30m | S/3/– | 1d10+6 R | 0 | 20 | Full | Reliable |
-| [Fusion Gun](../weapons/fusion-gun.md) | 20m | S/–/– | 2d10+9 E | 13 | 6 | Full | Reliable |
-| [Lasblaster](../weapons/lasblaster.md) | 100m | S/2/4 | 1d10+3 E | 4 | 60 | Full | Reliable |
-| [Reaper Launcher](../weapons/reaper-launcher.md) | 275m | –/–/6 | 2d10+2 X | 7 | 60 | 2 Full | Reliable |
-| [Prism Rifle](../weapons/prism-rifle.md) | 30m | S/–/– | 2d10+4 E | 12 | 60 | Full | Reliable |
+| [Banshee Power Sword](../weapons/banshee-power-sword.md) | — | — | 1d10+9 E | 6 | — | — | [Power Field](../qualities/power-field-quality.md), [Balanced](../qualities/balanced-quality.md) |
+| [Diresword](../weapons/diresword.md) | — | — | 1d10+3 E | 6 | — | — | Best Quality, [Balanced](../qualities/balanced-quality.md), Special |
+| [Scorpion Chainsword](../weapons/scorpion-chainsword.md) | — | — | 1d10+6 R | 2 | — | — | [Tearing](../qualities/tearing-quality.md), [Balanced](../qualities/balanced-quality.md) |
+| [Avenger Shuriken Catapult](../weapons/avenger-shuriken-catapult.md) | 80m | S/3/10 | 1d10+4 R | 4 | 30 | Full | [Reliable](../qualities/reliable-quality.md), [Tearing](../qualities/tearing-quality.md) |
+| Death Spinner | 30m | S/3/– | 1d10+6 R | 0 | 20 | Full | [Reliable](../qualities/reliable-quality.md) |
+| [Fusion Gun](../weapons/fusion-gun.md) | 20m | S/–/– | 2d10+9 E | 13 | 6 | Full | [Reliable](../qualities/reliable-quality.md) |
+| [Lasblaster](../weapons/lasblaster.md) | 100m | S/2/4 | 1d10+3 E | 4 | 60 | Full | [Reliable](../qualities/reliable-quality.md) |
+| [Reaper Launcher](../weapons/reaper-launcher.md) | 275m | –/–/6 | 2d10+2 X | 7 | 60 | 2 Full | [Reliable](../qualities/reliable-quality.md) |
+| [Prism Rifle](../weapons/prism-rifle.md) | 30m | S/–/– | 2d10+4 E | 12 | 60 | Full | [Reliable](../qualities/reliable-quality.md) |
 
 ### Special rules
 
-**†Personal Forceshield:** In addition to their intricate armour, Autarchs rely upon personal forceshields for protection. An Eldar Personal Forceshield has a Protection Rating of 55. Each time the Autarch is attacked roll a d100. If the result is lower than or equal to 55 the attack is nullified and has no effect on the Autarch (although the attack may have an impact on the Autarch’s surroundings or other nearby characters, such as weapons with the Blast quality). If the roll is a 02 or lower, the field has overloaded and ceases to function until it is recharged or repaired (requiring a successful Very Hard (–30) Tech-Use Test).
+**†Personal Forceshield:** In addition to their intricate armour, Autarchs rely upon personal forceshields for protection. An Eldar Personal Forceshield has a Protection Rating of 55. Each time the Autarch is attacked roll a d100. If the result is lower than or equal to 55 the attack is nullified and has no effect on the Autarch (although the attack may have an impact on the Autarch’s surroundings or other nearby characters, such as weapons with the [Blast](../qualities/blast-quality.md) quality). If the roll is a 02 or lower, the field has overloaded and ceases to function until it is recharged or repaired (requiring a successful Very Hard (–30) Tech-Use Test).
 
 _Source: RT The Koronus Bestiary, p. 60_
 

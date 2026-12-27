@@ -3,7 +3,7 @@ title: "Pyrovore"
 slug: pyrovore
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [creature, tyranids, line-dw]
 sources:
@@ -35,8 +35,8 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| Acid Maw | — | — | — | 1d10+10 E | 15 | — | — | Tearing |
-| Flamespurt | Heavy | 30m | S/–/– | 2d10+5 E | 8 | — | — | Flame |
+| Acid Maw | — | — | — | 1d10+10 E | 15 | — | — | [Tearing](../qualities/tearing-quality.md) |
+| Flamespurt | Heavy | 30m | S/–/– | 2d10+5 E | 8 | — | — | [Flame](../qualities/flame-quality.md) |
 
 ### Special rules
 

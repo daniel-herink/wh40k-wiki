@@ -3,7 +3,7 @@ title: "Alasiel Belanir"
 slug: alasiel-belanir
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [rt]
 tags: [npc, eldar, line-rt]
 sources:
@@ -39,8 +39,8 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| Best Craftsmanship Eldar power sword | — | — | — | 1d10+7 E | 8 | — | — | melee, Power Field, Balanced |
-| Best Craftsmanship [shuriken pistol](../weapons/shuriken-pistol.md) | Pistol | 30m | S/3/5 | 1d10+2 R | 4 | 40 | 2 Full | Reliable |
+| Best Craftsmanship Eldar power sword | — | — | — | 1d10+7 E | 8 | — | — | melee, [Power Field](../qualities/power-field-quality.md), [Balanced](../qualities/balanced-quality.md) |
+| Best Craftsmanship [shuriken pistol](../weapons/shuriken-pistol.md) | Pistol | 30m | S/3/5 | 1d10+2 R | 4 | 40 | 2 Full | [Reliable](../qualities/reliable-quality.md) |
 
 _Source: RT Twilight Crusade, p. 103_
 

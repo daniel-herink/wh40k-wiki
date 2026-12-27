@@ -3,7 +3,7 @@ title: "Destroyer Lord"
 slug: destroyer-lord
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [creature, necrons, line-dw]
 sources:
@@ -33,7 +33,7 @@ sources:
 
 **Armour:** All 10
 
-**Gear:** A Destroyer Lord may carry a Resurrection Orb (see Necron Lord, page 121). Melee attacks made with a Gauntlet of Fire can set enemies on fire. Whether caused by a Ranged or Melee Attack, the damage suffered in subsequent rounds for being on fire is treated as possessing the Felling (1) Quality. All WS tests made with a Gauntlet of Fire receive a +10 bonus
+**Gear:** A Destroyer Lord may carry a Resurrection Orb (see Necron Lord, page 121). Melee attacks made with a Gauntlet of Fire can set enemies on fire. Whether caused by a Ranged or Melee Attack, the damage suffered in subsequent rounds for being on fire is treated as possessing the [Felling](../qualities/felling-quality.md) (1) Quality. All WS tests made with a Gauntlet of Fire receive a +10 bonus
 
 **Threat Rating:** Master
 
@@ -41,13 +41,13 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Staff of Light](../weapons/staff-of-light.md) (Ranged) | Basic | 25m | S/4/– | 1d10+8 E | 7 | — | — | Volatile |
-| [Staff of Light](../weapons/staff-of-light.md) (Melee) | Melee | — | — | 1d10+15 I | 4 | — | — | Balanced, Power Field |
-| [Warscythe](../weapons/warscythe.md) | — | — | — | 2d10+20 E | 9 | — | — | Felling [2], Power Field, Unwieldy |
-| [Hyperphase Sword](../weapons/hyperphase-sword.md) | — | — | — | 1d10+20 E | 6 | — | — | Balanced, Power Field |
-| [Voidblade](../weapons/void-blade.md) | — | — | — | 1d10+14 R | 4 | — | — | Felling [1], Razor Sharp, Tearing, Unbalanced |
-| [Gauntlet of Fire](../weapons/gauntlet-of-fire.md) (Ranged) | Pistol | 15m | S/–/– | 1d10+9 E | 5 | — | — | Flame, Special |
-| [Gauntlet of Fire](../weapons/gauntlet-of-fire.md) (Melee) | Melee | — | — | 1d10+19 E | 5 | — | — | Tearing, Special |
+| [Staff of Light](../weapons/staff-of-light.md) (Ranged) | Basic | 25m | S/4/– | 1d10+8 E | 7 | — | — | [Volatile](../qualities/volatile-quality.md) |
+| [Staff of Light](../weapons/staff-of-light.md) (Melee) | Melee | — | — | 1d10+15 I | 4 | — | — | [Balanced](../qualities/balanced-quality.md), [Power Field](../qualities/power-field-quality.md) |
+| [Warscythe](../weapons/warscythe.md) | — | — | — | 2d10+20 E | 9 | — | — | [Felling](../qualities/felling-quality.md) [2], [Power Field](../qualities/power-field-quality.md), [Unwieldy](../qualities/unwieldy-quality.md) |
+| [Hyperphase Sword](../weapons/hyperphase-sword.md) | — | — | — | 1d10+20 E | 6 | — | — | [Balanced](../qualities/balanced-quality.md), [Power Field](../qualities/power-field-quality.md) |
+| [Voidblade](../weapons/void-blade.md) | — | — | — | 1d10+14 R | 4 | — | — | [Felling](../qualities/felling-quality.md) [1], [Razor Sharp](../qualities/razor-sharp-quality.md), [Tearing](../qualities/tearing-quality.md), [Unbalanced](../qualities/unbalanced-quality.md) |
+| [Gauntlet of Fire](../weapons/gauntlet-of-fire.md) (Ranged) | Pistol | 15m | S/–/– | 1d10+9 E | 5 | — | — | [Flame](../qualities/flame-quality.md), Special |
+| [Gauntlet of Fire](../weapons/gauntlet-of-fire.md) (Melee) | Melee | — | — | 1d10+19 E | 5 | — | — | [Tearing](../qualities/tearing-quality.md), Special |
 
 _Source: DW The Outer Reach, p. 137_
 

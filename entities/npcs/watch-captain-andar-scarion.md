@@ -3,7 +3,7 @@ title: "Watch Captain Andar Scarion"
 slug: watch-captain-andar-scarion
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [npc, people-of-the-imperium, line-dw]
 sources:
@@ -39,10 +39,10 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| Exceptional [Astartes Bolter](../weapons/astartes-bolter-godwyn.md)-Meltagun Combi-Weapon | 100m | S/3/5 | 2d10+9 X | 5 | 28 | Full | Reliable, Tearing |
+| Exceptional [Astartes Bolter](../weapons/astartes-bolter-godwyn.md)-Meltagun Combi-Weapon | 100m | S/3/5 | 2d10+9 X | 5 | 28 | Full | [Reliable](../qualities/reliable-quality.md), [Tearing](../qualities/tearing-quality.md) |
 | [Meltagun](../weapons/meltagun.md) of the Combi-Weapon | 20m | S/–/– | 2d10+12 E | 13 | 1 | — | — |
-| [Astartes Bolt Pistol](../weapons/astartes-bolt-pistol.md) | 30m | S/4/– | 2d10+7 X | 5 | 14 | Full | Tearing |
-| Tiger’s Claw Relic Lightning Claw | — | — | 1d10+25 E | 8 | — | — | Power Field, Razor-Sharp, Special, Tearing |
+| [Astartes Bolt Pistol](../weapons/astartes-bolt-pistol.md) | 30m | S/4/– | 2d10+7 X | 5 | 14 | Full | [Tearing](../qualities/tearing-quality.md) |
+| Tiger’s Claw Relic Lightning Claw | — | — | 1d10+25 E | 8 | — | — | [Power Field](../qualities/power-field-quality.md), [Razor-Sharp](../qualities/razor-sharp-quality.md), Special, [Tearing](../qualities/tearing-quality.md) |
 | Astartes Combat Blade | — | — | 1d10+16 R | 2 | — | — | — |
 | [Frag Grenades](../gear/grenades-and-missiles.md#frag-grenade) | — | — | — | — | — | — | — |
 | [Krak Grenades](../gear/grenades-and-missiles.md#krak-grenade) | — | — | — | — | — | — | — |

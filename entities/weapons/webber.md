@@ -18,8 +18,8 @@ class: ["Basic"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 Core Rulebook | 132 | official | Basic | 50m | S/–/– | — | 0 | 1 | Full | Blast (5), Snare | 8 kg | 1,800 | Rare |
-| DH2 Core Rulebook | 154 | official | Basic | 50m | S/–/– | — | 0 | 1 | Full | Blast (5), Snare (1) | 8 kg | — | Rare |
+| DH1 Core Rulebook | 132 | official | Basic | 50m | S/–/– | — | 0 | 1 | Full | [Blast](../qualities/blast-quality.md) (5), [Snare](../qualities/snare-quality.md) | 8 kg | 1,800 | Rare |
+| DH2 Core Rulebook | 154 | official | Basic | 50m | S/–/– | — | 0 | 1 | Full | [Blast](../qualities/blast-quality.md) (5), [Snare](../qualities/snare-quality.md) (1) | 8 kg | — | Rare |
 
 ## Description
 

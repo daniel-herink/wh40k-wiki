@@ -3,7 +3,7 @@ title: "Fire Shield"
 slug: fire-shield
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [ow, dh2]
 tags: [psychic-power, pyromancy, line-ow, line-dh2]
 sources:
@@ -45,6 +45,6 @@ While this power is in effect, any character in range and line of sight that suc
 
 | Attack type | Range | Damage | Pen | Special |
 |---|---|---|---|---|
-| [Psychic Bolt](../psychic-rules/psychic-attacks.md#psychic-bolt-dh2) | 20m x PR | PR (E) | 0 | Flame |
+| [Psychic Bolt](../psychic-rules/psychic-attacks.md#psychic-bolt-dh2) | 20m x PR | PR (E) | 0 | [Flame](../qualities/flame-quality.md) |
 
 _Source: DH2 Core Rulebook, p. 207_

@@ -3,7 +3,7 @@ title: "Pandemonium Stave"
 slug: pandemonium-stave
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [bc]
 tags: [weapon, line-bc]
 sources:
@@ -17,7 +17,7 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|
-| BC Tome of Fate | 40 | official | Melee | — | 2d10+8 I | 8 | Balanced, Felling (4) | 6 kg | Near Unique |
+| BC Tome of Fate | 40 | official | Melee | — | 2d10+8 I | 8 | [Balanced](../qualities/balanced-quality.md), [Felling](../qualities/felling-quality.md) (4) | 6 kg | Near Unique |
 
 ## Description
 

@@ -3,7 +3,7 @@ title: "Destroyer Lord Thulekh"
 slug: destroyer-lord-thulekh
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [npc, necrons, line-dw]
 sources:
@@ -39,7 +39,7 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Master-Crafted Warscythe | 2d10+22 E | 9 | Felling [2], Power Field, Unwieldy |
+| Master-Crafted Warscythe | 2d10+22 E | 9 | [Felling](../qualities/felling-quality.md) [2], [Power Field](../qualities/power-field-quality.md), [Unwieldy](../qualities/unwieldy-quality.md) |
 
 _Source: DW The Outer Reach, p. 114_
 

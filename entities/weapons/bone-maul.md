@@ -3,7 +3,7 @@ title: "Bone Maul"
 slug: bone-maul
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [bc]
 tags: [weapon, line-bc]
 sources:
@@ -17,7 +17,7 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|
-| BC Core Rulebook | 165 | official | Melee | — | 2d10 I | 2 | Unbalanced, Tainted | 7 kg | Near Unique |
+| BC Core Rulebook | 165 | official | Melee | — | 2d10 I | 2 | [Unbalanced](../qualities/unbalanced-quality.md), [Tainted](../qualities/tainted-quality.md) | 7 kg | Near Unique |
 
 ## Description
 

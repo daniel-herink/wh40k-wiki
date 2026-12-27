@@ -3,7 +3,7 @@ title: "Daemonhammer"
 slug: daemonhammer
 type: weapon
 created: 2026-12-22
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -17,7 +17,7 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|
-| DH1 Ascension | 142 | official | Melee | — | 2d10+1 I†† | 8 | Power Field, Sanctified, Unwieldy | 5 kg | Extremely Rare |
+| DH1 Ascension | 142 | official | Melee | — | 2d10+1 I†† | 8 | [Power Field](../qualities/power-field-quality.md), [Sanctified](../qualities/sanctified-quality.md), [Unwieldy](../qualities/unwieldy-quality.md) | 5 kg | Extremely Rare |
 
 ## Description
 

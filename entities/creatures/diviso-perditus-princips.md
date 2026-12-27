@@ -36,9 +36,9 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| Best Quality Power Sword | Melee | — | — | 1d10+9 E | 6 | — | — | Balanced, Power Field |
-| Best Quality Mark IV [Laspistol](../weapons/laspistol.md) | Pistol | 70m | S/2/– | 1d10+3 E | 0 | 15 | Full | Accurate, Reliable |
-| [Ceremonial Sword](../weapons/ceremonial-sword.md) | Melee | — | — | — | — | — | — | 1d10+4: Pen 0, Balanced, Mono |
+| Best Quality Power Sword | Melee | — | — | 1d10+9 E | 6 | — | — | [Balanced](../qualities/balanced-quality.md), [Power Field](../qualities/power-field-quality.md) |
+| Best Quality Mark IV [Laspistol](../weapons/laspistol.md) | Pistol | 70m | S/2/– | 1d10+3 E | 0 | 15 | Full | [Accurate](../qualities/accurate-quality.md), [Reliable](../qualities/reliable-quality.md) |
+| [Ceremonial Sword](../weapons/ceremonial-sword.md) | Melee | — | — | — | — | — | — | 1d10+4: Pen 0, [Balanced](../qualities/balanced-quality.md), Mono |
 
 ### Special rules
 

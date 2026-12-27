@@ -3,7 +3,7 @@ title: "Cegorach's Rose"
 slug: cegorachs-rose
 type: weapon
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt]
 tags: [weapon, line-rt, fan-made]
 authority: fan
@@ -20,7 +20,7 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special |
 |---|---|---|---|---|---|---|---|---|---|---|
-| RT The Fringe is Yours | 135 | fan | Melee | – | – | 1d10+12R | 10 | – | – | Tearing, Murderous Strike |
+| RT The Fringe is Yours | 135 | fan | Melee | – | – | 1d10+12R | 10 | – | – | [Tearing](../qualities/tearing-quality.md), [Murderous Strike](../qualities/murderous-strike-quality.md) |
 
 ## Description
 

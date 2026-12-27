@@ -3,7 +3,7 @@ title: "Commissar Falco Sander"
 slug: commissar-falco-sander
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [npc, people-of-the-imperium, line-dw]
 sources:
@@ -36,9 +36,9 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| [Chainsword](../weapons/chainsword.md) | — | — | 1d10+5 R | 2 | — | — | Balanced, Tearing |
-| [plasma pistol](../weapons/plasma-pistol.md) | 30m | S/–/– | 1d10+7 E | 6 | 10 | Full | Recharge, Overheats |
-| compact [laspistol](../weapons/laspistol.md) | 15m | S/–/– | 1d10+1 E | — | 15 | Full | Reliable |
+| [Chainsword](../weapons/chainsword.md) | — | — | 1d10+5 R | 2 | — | — | [Balanced](../qualities/balanced-quality.md), [Tearing](../qualities/tearing-quality.md) |
+| [plasma pistol](../weapons/plasma-pistol.md) | 30m | S/–/– | 1d10+7 E | 6 | 10 | Full | [Recharge](../qualities/recharge-quality.md), [Overheats](../qualities/overheats-quality.md) |
+| compact [laspistol](../weapons/laspistol.md) | 15m | S/–/– | 1d10+1 E | — | 15 | Full | [Reliable](../qualities/reliable-quality.md) |
 
 _Source: DW Core Rulebook, p. 393_
 

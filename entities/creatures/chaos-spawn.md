@@ -3,7 +3,7 @@ title: "Chaos Spawn"
 slug: chaos-spawn
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc, ow]
 tags: [creature, mutants, line-bc, line-ow]
 sources:
@@ -51,7 +51,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| Claws, pincers, beaks, vicious maws, etc. | Melee | 1d10+12 R | 0 | Tearing |
+| Claws, pincers, beaks, vicious maws, etc. | Melee | 1d10+12 R | 0 | [Tearing](../qualities/tearing-quality.md) |
 
 #### Special rules
 
@@ -97,7 +97,7 @@ The most pitiable of Spawn, Firewyrms seek nothing but an end to their malformed
 
 **Writhing Transformation:** Unlike other Spawn, a Firewyrm does not have the Regeneration Trait (remove this Trait from the list of its Traits), and its Wounds is lowered to 18. However, at the start of each of its Turns, remove all Damage from the Firewyrm.
 
-**Fiery Demise:** 1d5 Rounds after a Firewyrm dies, its corpse detonates in a pillar of shimmering flame; it inflicts a single hit for 6d10 Damage with a Penetration of 24 and the Flame Quality upon each target within 3 metres.
+**Fiery Demise:** 1d5 Rounds after a Firewyrm dies, its corpse detonates in a pillar of shimmering flame; it inflicts a single hit for 6d10 Damage with a Penetration of 24 and the [Flame](../qualities/flame-quality.md) Quality upon each target within 3 metres.
 
 #### Chaos Spawn as Minions
 
@@ -143,7 +143,7 @@ _Source: BC Tome of Decay, p. 121–122_
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| Claws, pincers, beaks, vicious maws, etc. | Melee | 1d10+12 R | 0 | Tearing |
+| Claws, pincers, beaks, vicious maws, etc. | Melee | 1d10+12 R | 0 | [Tearing](../qualities/tearing-quality.md) |
 
 _Source: OW Enemies of the Imperium, p. 119_
 

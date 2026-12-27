@@ -3,7 +3,7 @@ title: "Father of Blades"
 slug: father-of-blades
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [bc]
 tags: [weapon, line-bc]
 sources:
@@ -17,7 +17,7 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|
-| BC Tome of Decay | 44 | official | Melee | – | 2d10+3 R | 4 | Toxic (7), Unbalanced | 7 kg | Near Unique |
+| BC Tome of Decay | 44 | official | Melee | – | 2d10+3 R | 4 | [Toxic](../qualities/toxic-quality.md) (7), [Unbalanced](../qualities/unbalanced-quality.md) | 7 kg | Near Unique |
 
 ## Description
 

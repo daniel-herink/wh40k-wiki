@@ -42,7 +42,7 @@ sources:
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
 | Holdout [Laspistol](../weapons/laspistol.md) | Pistol | 20m | S/–/– | 1d10+3 (E) | 0 | 8 | Half | — |
-| Shock Cane | Melee | — | — | 1d10+3 (E) | 1 | — | — | Concussive (1), Shocking |
+| Shock Cane | Melee | — | — | 1d10+3 (E) | 1 | — | — | [Concussive](../qualities/concussive-quality.md) (1), [Shocking](../qualities/shocking-quality.md) |
 
 ### Special rules
 

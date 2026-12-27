@@ -3,7 +3,7 @@ title: "The Needle of Truth"
 slug: the-needle-of-truth
 type: weapon
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dw]
 tags: [weapon, line-dw]
 sources:
@@ -17,7 +17,7 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Dam | Pen | Special | Wt | Req | Renown |
 |---|---|---|---|---|---|---|---|---|---|
-| DW First Founding | 100 | official | Melee | 1d10+7 E | 6 | Balanced, Power Field | 5 kg | 30 | Distinguished |
+| DW First Founding | 100 | official | Melee | 1d10+7 E | 6 | [Balanced](../qualities/balanced-quality.md), [Power Field](../qualities/power-field-quality.md) | 5 kg | 30 | Distinguished |
 
 ## Description
 

@@ -99,9 +99,9 @@ Exposure to the raw stuff of Chaos twists and alters the character’s brain che
 
 The growth of additional limbs is common amongst those who seek to wield the power of Chaos as a weapon, and such a gift allows the character to fight more effectively and carry more weapons. Some notable renegades receive the gift several times over, taking on the appearance of some multi-armed or many-legged spider god able to wield a small arsenal of guns or use their limbs to climb otherwise unscaleable heights. The character gains the [Multiple Arms](../traits/multiple-arms.md) Trait, with a value equal to the number of limbs he started out with, plus one for each time this gift is applied. He may choose what type it is and whether it has a hand, claw, or other appendage attached. Roll on Table 9-2: Limb Table to determine where the limb is located.
 
-- **Khorne:** The limb is bristling with bony spikes. Any unarmed attacks made using the limb have the Tearing Quality.
+- **Khorne:** The limb is bristling with bony spikes. Any unarmed attacks made using the limb have the [Tearing](../qualities/tearing-quality.md) Quality.
 - **Slaanesh:** The limb is unnaturally lithe and dextrous. Any unarmed attacks made using the limb are carried out at +10 to the character’s Weapon Skill.
-- **Nurgle:** The limb oozes necrotic slime and terminates in a drooling orifice. Any unarmed attacks made with the limb has the Toxic (1) Quality.
+- **Nurgle:** The limb oozes necrotic slime and terminates in a drooling orifice. Any unarmed attacks made with the limb has the [Toxic](../qualities/toxic-quality.md) (1) Quality.
 - **Tzeentch:** The limb writhes and darts in an unpredictable manner, granting the character the [Disarm](../talents/disarm.md) Talent, which he may use as a Free Action so long as he is making an unarmed attack using the limb.
 
 #### Animal Hybrid
@@ -129,9 +129,9 @@ The character is prone to bouts of severe seizures—shaking uncontrollably, fro
 
 Something other than blood pumps through the character’s veins, though the exact substance is dependent upon his own character or that of his patron. Ordinarily, the exact nature of the blood substitution has little relevance and may even be unknown to the character until he is wounded. When that happens, the warptinged fluid spews forth, forming a weapon in its own right. Should the character ever be wounded and suffer Damage that leads to Blood Loss (see page 257), one randomly determined character within 1 metre immediately takes 1d10 Impact Damage unless he can pass a Difficult (–10) Agility Test.
 
-- **Khorne:** Lava courses through the character’s veins. The Damage described above has the Flame Quality.
-- **Slaanesh:** The substance in the character’s veins is highly corrosive. The Damage described above has the Tearing Quality.
-- **Nurgle:** Ravening maggots spill from the wound. The Damage described above has the Toxic Quality.
+- **Khorne:** Lava courses through the character’s veins. The Damage described above has the [Flame](../qualities/flame-quality.md) Quality.
+- **Slaanesh:** The substance in the character’s veins is highly corrosive. The Damage described above has the [Tearing](../qualities/tearing-quality.md) Quality.
+- **Nurgle:** Ravening maggots spill from the wound. The Damage described above has the [Toxic](../qualities/toxic-quality.md) Quality.
 - **Tzeentch:** Upon being wounded, the character’s body emits a wave of warp energy. The Agility Test to avoid the damage is Hard (–20).
 
 #### Boneless
@@ -161,7 +161,7 @@ The character’s entire lower body has been replaced with that of a hoofed quad
 This gift confers upon the character an organ or appendage normally only found attached to a daemon of one of the Ruinous Powers. Such a gift is sure to be regarded with awe by other mortals, who will regard it as a sure sign of the character’s favour in the eyes of his otherworldly patrons. The character gains some aspect of one of the many daemons of Chaos. This could take the form of unnatural eyes burning with daemonic fire, long grasping talons replacing hands, cloven hooves, or other, more insidious mutations. The Heretic may select one of the following Traits: [Natural Weapons](../traits/natural-weapons.md), [Heightened Senses](../talents/heightened-senses.md) (any one), or [Unnatural Characteristic](../traits/unnatural-characteristic.md) (+1) (any one). He and the GM then determine what daemonic organ contributed this Trait—a Bloodletter’s eyes, a Flesh Hound’s nose, the rending claws of a Horror, or something altogether stranger.
 
 - **Khorne:** The character sprouts a set of horns resembling those of a Bloodletter. The character gains the [Furious Assault](../talents/furious-assault.md) Talent.
-- **Slaanesh:** One of the character’s hands (randomly determined) is replaced by the razor-sharp crab claw of a Daemonette. The character gains the [Natural Weapons](../traits/natural-weapons.md) (Claws) Trait, in addition this weapon has the Razor Sharp Quality. However, the Heretic may not hold or wield anything in that hand.
+- **Slaanesh:** One of the character’s hands (randomly determined) is replaced by the razor-sharp crab claw of a Daemonette. The character gains the [Natural Weapons](../traits/natural-weapons.md) (Claws) Trait, in addition this weapon has the [Razor Sharp](../qualities/razor-sharp-quality.md) Quality. However, the Heretic may not hold or wield anything in that hand.
 - **Nurgle:** The character’s belly swells with fetid corpse gas, his entrails pushing horribly through the distended rupture. The character gains the [Regeneration](../traits/regeneration.md) (1) Trait.
 - **Tzeentch:** The character gains an additional arm, topped with a distended claw like those of a Horror of Tzeentch. The character gains the [Multiple Limbs](../traits/multiple-arms.md) Trait, with the exception that this additional limb can melt into his body and vanish or reappear at the Heretic’s whim (a Full Action in game terms).
 
@@ -294,10 +294,10 @@ A drastic imbalance in the character’s humours brought about by prolonged expo
 
 The character is gifted with the ability to summon forth a stream of unreal matter brewed from the raw stuff of Chaos. The stream is generally projected from the recipient’s mouth, and the exact nature this matter assumes upon leaving the character’s body varies enormously. The character may make a Standard Attack Half Action to unleash a projectile attack with the following profile; Range: 10m; Rate of Fire: S/-/-; Damage: 1d10+5; Penetration 3; Spray, Smoke. Obviously, the character may not make this attack if he is wearing an enclosed helmet!
 
-- **Khorne:** The matter forms a sheet of raging fire. The attack gains the Flame Quality.
-- **Slaanesh:** The stream of matter twists and writhes as incorporeal limbs entwine the victim. The attack gains the Shocking Quality.
-- **Nurgle:** The nature of the substance spewing forth from the character’s innards is best left unsaid. The attack gains the Toxic Quality.
-- **Tzeentch:** The character vomits the raw stuff of the warp itself. The attack gains the Warp Weapon Quality.
+- **Khorne:** The matter forms a sheet of raging fire. The attack gains the [Flame](../qualities/flame-quality.md) Quality.
+- **Slaanesh:** The stream of matter twists and writhes as incorporeal limbs entwine the victim. The attack gains the [Shocking](../qualities/shocking-quality.md) Quality.
+- **Nurgle:** The nature of the substance spewing forth from the character’s innards is best left unsaid. The attack gains the [Toxic](../qualities/toxic-quality.md) Quality.
+- **Tzeentch:** The character vomits the raw stuff of the warp itself. The attack gains the [Warp Weapon](../qualities/warp-weapon-quality.md) Quality.
 
 #### Pseudo-Daemonhood
 
@@ -312,10 +312,10 @@ A gift held by many as both a curse and a blessing, the recipient’s body is tw
 
 One of the character’s limbs fuses with a weapon, either one he already owns or a new weapon granted as part of the gift. The limb becomes a twisted mass of metal and flesh, mechanisms and muscles flowing together while blood vessels and ammunition feeds become as one. Any trigger mechanism the character had before is bypassed and it operates with but a thought. The character’s metabolism hybridises with the working of the weapon, and the two become as one, such that it can even derive power or ammunition from his body. The player must choose one weapon carried by his character to become fused with his body. The weapon conjoins with a single limb of the player’s choice, replacing it from the elbow (or equivalent joint) down (and therefore replacing any hands). The weapon may be of any type, and henceforth never requires reloading or any other type of maintenance. If the character is Aligned to a God, his weapon may gain additional Qualities if it does not already have them.
 
-- **Khorne:** The weapon gains the Tearing Quality.
-- **Slaanesh:** The weapon gains the Crippling (1d5) Quality.
-- **Nurgle:** The weapon gains the Toxic (1) Quality.
-- **Tzeentch:** The weapon gains the Warp Weapon Quality.
+- **Khorne:** The weapon gains the [Tearing](../qualities/tearing-quality.md) Quality.
+- **Slaanesh:** The weapon gains the [Crippling](../qualities/crippling-quality.md) (1d5) Quality.
+- **Nurgle:** The weapon gains the [Toxic](../qualities/toxic-quality.md) (1) Quality.
+- **Tzeentch:** The weapon gains the [Warp Weapon](../qualities/warp-weapon-quality.md) Quality.
 
 #### Steel-Hearted
 
@@ -338,7 +338,7 @@ Any number of afflictions could result in the character suffering from a strange
 
 The powers of the warp have granted the character the gift of an impressive tail. More than a mere status symbol, the tail makes a formidable weapon too. The character gains an additional attack, made using the tail and counting as a normal, unarmed attack.
 
-- **Khorne:** The gift takes the form of a scorpion’s tail and has the Toxic Quality.
+- **Khorne:** The gift takes the form of a scorpion’s tail and has the [Toxic](../qualities/toxic-quality.md) Quality.
 - **Slaanesh:** The tail takes the form of a writhing, darting tentacle, and attacks made with it add +20 to the character’s Weapon Skill.
 - **Nurgle:** The tail resembles the gristly abdomen of a huge fly, the tip of which seeps a noxious gruel of vile liquid. The effect is to reduce the Initiative of all enemies within 20 metres by 20.
 - **Tzeentch:** The tail is prehensile and dextrous, and may be used to carry and operate a weapon, just like a normal arm.
@@ -357,7 +357,7 @@ Physical sustenance tastes as ashes to the character and, instead of imbibing no
 
 - **Khorne:** Followers of Khorne may assuage their warp hunger by slaying the foes of the Blood God. For every foe slain throughout the month, the character gains a +5 bonus to the Toughness Test.
 - **Slaanesh:** Those who serve the Dark Prince of Chaos may slake their thirst through acts of blasphemy and excess. For every such deed committed, the character gains a +10 bonus to the Toughness Test.
-- **Nurgle:** By gifting mortals with the delights of Nurgle, the character may keep his hunger at bay. For every victim he infects with disease, or kills with an attack with the Toxic Quality, the character gains a +5 bonus to the Toughness Test.
+- **Nurgle:** By gifting mortals with the delights of Nurgle, the character may keep his hunger at bay. For every victim he infects with disease, or kills with an attack with the [Toxic](../qualities/toxic-quality.md) Quality, the character gains a +5 bonus to the Toughness Test.
 - **Tzeentch:** To the followers of the Great Schemer, lies and deceit are more delicious than the finest wine. For every lie of consequence told to further one’s own goals, the character gains a +10 bonus to the Toughness Test.
 
 #### Warp-Touched
@@ -482,7 +482,7 @@ The Blood God bestows upon the character something of his own visage—or a mani
 
 #### Flesh-Fused Weapon
 
-The Blood God answers the champion’s prayers by instilling one of his favoured weapons with a portion of his power and fusing it with the champion’s own body. One of the character’s primary weapons fuses with one of the character’s arms. This weapon may not be removed, but it counts as Best-Craftsmanship if it did not previously, never requires maintenance, cannot be destroyed, and never runs out of ammunition. This weapon may be made into a Legacy Weapon.
+The Blood God answers the champion’s prayers by instilling one of his favoured weapons with a portion of his power and fusing it with the champion’s own body. One of the character’s primary weapons fuses with one of the character’s arms. This weapon may not be removed, but it counts as [Best-Craftsmanship](../qualities/craftsmanship.md) if it did not previously, never requires maintenance, cannot be destroyed, and never runs out of ammunition. This weapon may be made into a Legacy Weapon.
 
 #### Hand of Khorne
 
@@ -575,7 +575,7 @@ The character is branded as a servant of Grandfather Nurgle and a place in the e
 
 #### Nurgle’s Rot
 
-Nurgle’s Rot is the most virulent and pleasing of all of Nurgle’s countless plagues, and the character is blessed to be its host. While the character himself does not fall victim to the rot, his very touch can bestow it upon another, consuming and destroying it. The character may spend a Full Action and roll a d100. If he rolls equal to or under his Corruption Point Total (in effect, he Tests Corruption) everyone within a number of metres equal to his Corruption Point bonus suffers 1d10 Damage with the Tainted and Toxic (4) qualities. The Damage from this power ignores Armour unless it is environmentally sealed. Those Devoted to Nurgle are unaffected by this power.
+Nurgle’s Rot is the most virulent and pleasing of all of Nurgle’s countless plagues, and the character is blessed to be its host. While the character himself does not fall victim to the rot, his very touch can bestow it upon another, consuming and destroying it. The character may spend a Full Action and roll a d100. If he rolls equal to or under his Corruption Point Total (in effect, he Tests Corruption) everyone within a number of metres equal to his Corruption Point bonus suffers 1d10 Damage with the [Tainted](../qualities/tainted-quality.md) and [Toxic](../qualities/toxic-quality.md) (4) qualities. The Damage from this power ignores Armour unless it is environmentally sealed. Those Devoted to Nurgle are unaffected by this power.
 
 #### Nurgling Infestation
 

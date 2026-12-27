@@ -3,7 +3,7 @@ title: "Disciple of Crox"
 slug: disciple-of-crox
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [creature, heretics-and-cultists, line-bc]
 sources:
@@ -41,7 +41,7 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Two-handed Chainaxe | 2d10+5 R | 2 | Tearing, Unbalanced |
+| Two-handed Chainaxe | 2d10+5 R | 2 | [Tearing](../qualities/tearing-quality.md), [Unbalanced](../qualities/unbalanced-quality.md) |
 
 ### Special rules
 

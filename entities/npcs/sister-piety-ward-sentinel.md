@@ -3,7 +3,7 @@ title: "Sister Piety, Ward Sentinel"
 slug: sister-piety-ward-sentinel
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [npc, people-of-the-imperium, line-dw]
 sources:
@@ -37,8 +37,8 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| Godwyn De’Az Pattern Bolter | 90m | S/2/– | 1d10+7 X | 4 | 30 | Full | Reliable, Tearing |
-| Sarissa | — | — | 1d10+6 R | 0 | — | — | Unbalanced |
+| Godwyn De’Az Pattern Bolter | 90m | S/2/– | 1d10+7 X | 4 | 30 | Full | [Reliable](../qualities/reliable-quality.md), [Tearing](../qualities/tearing-quality.md) |
+| Sarissa | — | — | 1d10+6 R | 0 | — | — | [Unbalanced](../qualities/unbalanced-quality.md) |
 
 _The Sentry’s Eye: This small crystal prism is somehow connected to the oculus lens at Javar’s Watch. Its crystalline surface darkens whenever the Ghanathaar trapped behind the Javar Ward in the Forbidden Minaret project their psychic manipulations. It also reacts when the bearer is in the presence of someone under the influence of the Ghanathaar. The Sentry’s Eye give the Ward Sentinel a +20 bonus on all Scrutiny Tests when interacting with someone under the influence of the Ghanathaar._
 

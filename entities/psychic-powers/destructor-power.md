@@ -3,7 +3,7 @@ title: "Destructor"
 slug: destructor-power
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [rt, dh2]
 tags: [psychic-power, eldar-warlock, line-rt, line-dh2]
 sources:
@@ -45,7 +45,7 @@ Same text in: RT Eldar Character Guide (fan), p. 61.
 
 ### Rogue Trader: Lure of the Expanse
 
-The warlock concentrates his will into a roiling blast of pure psychic force. This ability functions as an attack that does 1d10+6 E Damage (Pen 0) with the Flame quality, although it does not set targets on fire. It has a 10 metre range, and like all flame weapons, fires in a 30 degree arc. However, the power only harms enemies within the area of effect. Although this ability is a Psychic Power, it works automatically and does not trigger any psychic phenomena.
+The warlock concentrates his will into a roiling blast of pure psychic force. This ability functions as an attack that does 1d10+6 E Damage (Pen 0) with the [Flame](../qualities/flame-quality.md) quality, although it does not set targets on fire. It has a 10 metre range, and like all flame weapons, fires in a 30 degree arc. However, the power only harms enemies within the area of effect. Although this ability is a Psychic Power, it works automatically and does not trigger any psychic phenomena.
 
 _Source: RT Lure of the Expanse, p. 134_
 
@@ -57,6 +57,6 @@ The Warlock draws forth his anger and inner desire for destruction, focusing it 
 
 | Attack type | Range | Damage | Pen | Special |
 |---|---|---|---|---|
-| [Psychic Blast](../psychic-rules/psychic-attacks.md#psychic-blast-dh2) | 10m x PR | 1d10+10 (5+PR) E | 1 | Spray |
+| [Psychic Blast](../psychic-rules/psychic-attacks.md#psychic-blast-dh2) | 10m x PR | 1d10+10 (5+PR) E | 1 | [Spray](../qualities/spray-quality.md) |
 
 _Source: DH2 Core Rulebook, p. 415_

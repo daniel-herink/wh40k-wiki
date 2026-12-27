@@ -3,7 +3,7 @@ title: "Stranglethorn Cannon"
 slug: stranglethorn-cannon
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dw]
 tags: [weapon, line-dw]
 sources:
@@ -17,7 +17,7 @@ class: ["Heavy"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special |
 |---|---|---|---|---|---|---|---|---|---|---|
-| DW Core Rulebook | 374 | official | Heavy | 80m | S/–/– | 1d10+5 I | 3 | — | — | Blast (10), Deadly Snare, Tearing, Living Ammunition |
+| DW Core Rulebook | 374 | official | Heavy | 80m | S/–/– | 1d10+5 I | 3 | — | — | [Blast](../qualities/blast-quality.md) (10), Deadly Snare, [Tearing](../qualities/tearing-quality.md), [Living Ammunition](../qualities/living-ammunition-quality.md) |
 
 ## Description
 

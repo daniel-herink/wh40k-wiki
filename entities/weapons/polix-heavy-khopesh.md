@@ -3,7 +3,7 @@ title: "Polix Heavy Khopesh"
 slug: polix-heavy-khopesh
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [bc]
 tags: [weapon, line-bc]
 sources:
@@ -17,7 +17,7 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|
-| BC Tome of Fate | 40 | official | Melee | — | 1d10+8 E | 8 | Balanced, Concussive (1)†††, Power Field | 6 kg | Very Rare |
+| BC Tome of Fate | 40 | official | Melee | — | 1d10+8 E | 8 | [Balanced](../qualities/balanced-quality.md), [Concussive](../qualities/concussive-quality.md) (1)†††, [Power Field](../qualities/power-field-quality.md) | 6 kg | Very Rare |
 
 ## Description
 

@@ -3,7 +3,7 @@ title: "Heavy Laspistol (Hellpistol)"
 slug: heavy-laspistol-hellpistol
 type: weapon
 created: 2026-12-23
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dh1]
 tags: [weapon, line-dh1, no-description, fan-made]
 authority: fan
@@ -20,7 +20,7 @@ class: ["Pistol"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 Las Weapons | 3 | fan | Pistol | 35m | S/-/- | by magazine | by magazine | Heavy Pistol Laspack or Heavy Pistol Sabot-rack | Full | Reliable | 2 kg | 250 | Scarce |
+| DH1 Las Weapons | 3 | fan | Pistol | 35m | S/-/- | by magazine | by magazine | Heavy Pistol Laspack or Heavy Pistol Sabot-rack | Full | [Reliable](../qualities/reliable-quality.md) | 2 kg | 250 | Scarce |
 
 ## Description
 

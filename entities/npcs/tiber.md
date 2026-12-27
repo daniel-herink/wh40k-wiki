@@ -34,8 +34,8 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| [Brass knuckles](../weapons/brass-knuckles.md) | — | — | 1d5+3 I | — | — | — | Primitive, Unbalanced |
-| [chainaxe](../weapons/chain-axe.md) | — | — | 1d10+8 R | 2 | — | — | Tearing |
+| [Brass knuckles](../weapons/brass-knuckles.md) | — | — | 1d5+3 I | — | — | — | [Primitive](../qualities/primitive-quality.md), [Unbalanced](../qualities/unbalanced-quality.md) |
+| [chainaxe](../weapons/chain-axe.md) | — | — | 1d10+8 R | 2 | — | — | [Tearing](../qualities/tearing-quality.md) |
 | [hand cannon](../weapons/hand-cannon.md) | 35m | S/–/– | 1d10+4 I | 2 | 5 | Full | — |
 
 _Source: DH1 Haarlock's Legacy 2: Damned Cities, p. 61_

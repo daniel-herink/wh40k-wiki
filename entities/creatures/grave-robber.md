@@ -3,7 +3,7 @@ title: "Grave Robber"
 slug: grave-robber
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [creature, outlaws-and-renegades, line-dw]
 sources:
@@ -36,7 +36,7 @@ sources:
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| Shovel | — | 1d10+1 I | — | Primitive, Unbalanced |
-| Thrown Shovel | Thrown | 1d10+1 I | — | SBx3m, Primitive |
+| Shovel | — | 1d10+1 I | — | [Primitive](../qualities/primitive-quality.md), [Unbalanced](../qualities/unbalanced-quality.md) |
+| Thrown Shovel | Thrown | 1d10+1 I | — | SBx3m, [Primitive](../qualities/primitive-quality.md) |
 
 _Source: DW The Emperor Protects, p. 94_

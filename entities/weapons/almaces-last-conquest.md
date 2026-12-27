@@ -3,7 +3,7 @@ title: "Almace's Last Conquest"
 slug: almaces-last-conquest
 type: weapon
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -17,7 +17,7 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|
-| RT Faith and Coin | 104 | official | Melee | 2d10+5 R | 7 | Tearing, Unbalanced | 16 kg | Unique |
+| RT Faith and Coin | 104 | official | Melee | 2d10+5 R | 7 | [Tearing](../qualities/tearing-quality.md), [Unbalanced](../qualities/unbalanced-quality.md) | 16 kg | Unique |
 
 ## Description
 

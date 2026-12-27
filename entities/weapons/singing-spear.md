@@ -3,7 +3,7 @@ title: "Singing Spear"
 slug: singing-spear
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -20,12 +20,12 @@ class: ["Melee", "Melee\u2020\u2020", "Thrown", "Thrown\u2020\u2020"]
 
 | Source | Page | Authority | Mode | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT The Navis Primer | 124 | official | — | Melee†† | — | — | 1d10+5 R | 5 | — | — | Power Field, Witch-Edge | 3 kg | Near Unique |
-| RT The Navis Primer | 124 | official | — | Thrown†† | Psy Rating x 2m | — | 1d10+5 R | 5 | — | — | Power Field, Witch-Edge | 3 kg | Near Unique |
-| RT Eldar Character Guide | 54 | fan | Thrown | Thrown | Psy Rating x2 | S/–/– | 1d10+5 R | 5 | — | — | Power Field, Witch Edge, Special | 3 kg | Near Unique |
-| RT Eldar Character Guide | 54 | fan | — | Melee | — | — | 1d10+5 R | 5 | — | — | Power Field, Witch Edge, Special | 3 kg | Near Unique |
-| RT Fear and Loathing 1.5.2 | 87 | fan | – | Melee | — | — | 1d10+5R | 5 | — | — | Power Field, Witch Edge | — | Near Unique |
-| RT Fear and Loathing 1.5.2 | 87 | fan | Thrown | Thrown | — | — | 1d10+5R | 5 | — | — | Power Field, Witch Edge | — | – |
+| RT The Navis Primer | 124 | official | — | Melee†† | — | — | 1d10+5 R | 5 | — | — | [Power Field](../qualities/power-field-quality.md), [Witch-Edge](../qualities/witch-edge-quality.md) | 3 kg | Near Unique |
+| RT The Navis Primer | 124 | official | — | Thrown†† | Psy Rating x 2m | — | 1d10+5 R | 5 | — | — | [Power Field](../qualities/power-field-quality.md), [Witch-Edge](../qualities/witch-edge-quality.md) | 3 kg | Near Unique |
+| RT Eldar Character Guide | 54 | fan | Thrown | Thrown | Psy Rating x2 | S/–/– | 1d10+5 R | 5 | — | — | [Power Field](../qualities/power-field-quality.md), [Witch Edge](../qualities/witch-edge-quality.md), Special | 3 kg | Near Unique |
+| RT Eldar Character Guide | 54 | fan | — | Melee | — | — | 1d10+5 R | 5 | — | — | [Power Field](../qualities/power-field-quality.md), [Witch Edge](../qualities/witch-edge-quality.md), Special | 3 kg | Near Unique |
+| RT Fear and Loathing 1.5.2 | 87 | fan | – | Melee | — | — | 1d10+5R | 5 | — | — | [Power Field](../qualities/power-field-quality.md), [Witch Edge](../qualities/witch-edge-quality.md) | — | Near Unique |
+| RT Fear and Loathing 1.5.2 | 87 | fan | Thrown | Thrown | — | — | 1d10+5R | 5 | — | — | [Power Field](../qualities/power-field-quality.md), [Witch Edge](../qualities/witch-edge-quality.md) | — | – |
 
 ## Description
 

@@ -3,7 +3,7 @@ title: "Blastmaster (Explosive Crescendo)"
 slug: blastmaster-explosive-crescendo
 type: weapon
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dw, bc]
 tags: [weapon, line-dw, line-bc]
 sources:
@@ -19,8 +19,8 @@ class: ["Heavy"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DW Mark of the Xenos | 127 | official | Heavy | 250m | S/–/– | 3d10+10 E | 8 | — | — | Blast (5), Devastating (2) | — | — |
-| BC Core Rulebook (as “Noise Marine Blastmaster (Explosive Crescendo)”) | 162 | official | Heavy | 250m | S/–/– | 3d10+10 | 8 | — | — | Blast (4), Devastating (2) | 41 kg | Near Unique |
+| DW Mark of the Xenos | 127 | official | Heavy | 250m | S/–/– | 3d10+10 E | 8 | — | — | [Blast](../qualities/blast-quality.md) (5), [Devastating](../qualities/devastating-quality.md) (2) | — | — |
+| BC Core Rulebook (as “Noise Marine Blastmaster (Explosive Crescendo)”) | 162 | official | Heavy | 250m | S/–/– | 3d10+10 | 8 | — | — | [Blast](../qualities/blast-quality.md) (4), [Devastating](../qualities/devastating-quality.md) (2) | 41 kg | Near Unique |
 
 ## Description
 

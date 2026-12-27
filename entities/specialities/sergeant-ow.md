@@ -3,7 +3,7 @@ title: "Sergeant (OW)"
 slug: sergeant-ow
 type: ow-speciality
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [ow]
 tags: [speciality, guardsman, line-ow]
 sources:
@@ -25,7 +25,7 @@ Only War [Guardsman speciality](specialities.md).
 
 **Starting Talents:** [Air of Authority](../talents/air-of-authority.md) or [Iron Discipline](../talents/iron-discipline.md), [Weapon Training](../talents/weapon-training.md) (Chain, Las or Solid Projectile, Low-Tech).
 
-**Specialist Equipment:** Common Craftsmanship las pistol, Common Craftsmanship chainsword.
+**Specialist Equipment:** [Common Craftsmanship](../qualities/craftsmanship.md) las pistol, Common Craftsmanship chainsword.
 
 **Wounds:** 10+1d5
 

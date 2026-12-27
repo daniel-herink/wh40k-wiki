@@ -30,9 +30,9 @@ aliases: ["Power Sword (Mordian)"]
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|
-| DH1 Core Rulebook | 140 | official | Melee | — | 1d10+5 E | 6 | Balanced, Power Field | 3.5 kg | 2,500 | Very Rare |
-| OW Core Rulebook | 186 | official | Melee | — | 1d10+5 E | 5 | Power Field, Balanced | 3 kg | — | Very Rare |
-| DH2 Core Rulebook | 160 | official | Melee | — | 1d10+5 E | 5 | Balanced, Power Field | 3 kg | — | Very Rare |
+| DH1 Core Rulebook | 140 | official | Melee | — | 1d10+5 E | 6 | [Balanced](../qualities/balanced-quality.md), [Power Field](../qualities/power-field-quality.md) | 3.5 kg | 2,500 | Very Rare |
+| OW Core Rulebook | 186 | official | Melee | — | 1d10+5 E | 5 | [Power Field](../qualities/power-field-quality.md), [Balanced](../qualities/balanced-quality.md) | 3 kg | — | Very Rare |
+| DH2 Core Rulebook | 160 | official | Melee | — | 1d10+5 E | 5 | [Balanced](../qualities/balanced-quality.md), [Power Field](../qualities/power-field-quality.md) | 3 kg | — | Very Rare |
 
 ### Description
 
@@ -56,7 +56,7 @@ _Source: DH2 Core Rulebook, p. 162_
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|
-| RT Core Rulebook | 132 | official | Melee | — | 1d10+5 E | 5 | Power Field, Balanced | 3 kg | Very Rare |
+| RT Core Rulebook | 132 | official | Melee | — | 1d10+5 E | 5 | [Power Field](../qualities/power-field-quality.md), [Balanced](../qualities/balanced-quality.md) | 3 kg | Very Rare |
 
 ### Description
 

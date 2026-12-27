@@ -3,7 +3,7 @@ title: "Nadueshi Twinblade"
 slug: nadueshi-twinblade
 type: weapon
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -17,7 +17,7 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|
-| RT Hostile Acquisitions | 56 | official | Melee | – | 1d10+6 R | 0 | Balanced, Tearing | 5 kg | Rare |
+| RT Hostile Acquisitions | 56 | official | Melee | – | 1d10+6 R | 0 | [Balanced](../qualities/balanced-quality.md), [Tearing](../qualities/tearing-quality.md) | 5 kg | Rare |
 
 ## Description
 

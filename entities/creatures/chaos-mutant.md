@@ -3,7 +3,7 @@ title: "Chaos Mutant"
 slug: chaos-mutant
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [ow]
 tags: [creature, mutants, line-ow]
 sources:
@@ -42,9 +42,9 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| Chitinous appendage | Melee | — | — | 1d10+6 I | 0 | — | — | Primitive [7] |
-| venomous barb | Melee | — | — | 1d10+4 R | 3 | — | — | Primitive [7], Toxic |
-| shoddy shotgun | Basic | 20m | S/–/– | 1d10+4 I | 0 | 6 | Full | Inaccurate, Scatter, Unreliable |
+| Chitinous appendage | Melee | — | — | 1d10+6 I | 0 | — | — | [Primitive](../qualities/primitive-quality.md) [7] |
+| venomous barb | Melee | — | — | 1d10+4 R | 3 | — | — | [Primitive](../qualities/primitive-quality.md) [7], [Toxic](../qualities/toxic-quality.md) |
+| shoddy shotgun | Basic | 20m | S/–/– | 1d10+4 I | 0 | 6 | Full | [Inaccurate](../qualities/inaccurate-quality.md), [Scatter](../qualities/scatter-quality.md), [Unreliable](../qualities/unreliable-quality.md) |
 
 _Source: OW Core Rulebook, p. 354_
 

@@ -3,7 +3,7 @@ title: "Eldar Power Sword"
 slug: eldar-power-sword
 type: weapon
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [rt, dh2]
 tags: [weapon, line-rt, line-dh2]
 sources:
@@ -20,9 +20,9 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT Into the Storm (as “Eldar Powersword”) | 124 | official | Melee | — | — | 1d10+4 E | 8 | — | — | Power Field, Balanced | 2 kg | Near Unique |
-| DH2 Enemies Without | 48 | official | Melee | – | – | 1d10+5 E | 4 | – | – | Balanced, Power Field | 1 kg | Extremely Rare |
-| RT Eldar Character Guide (as “Eldar Powersword”) | 54 | fan | Melee | — | — | 1d10+4 E | 8 | — | — | Power Field, Balanced, Special | 2 kg | Near Unique |
+| RT Into the Storm (as “Eldar Powersword”) | 124 | official | Melee | — | — | 1d10+4 E | 8 | — | — | [Power Field](../qualities/power-field-quality.md), [Balanced](../qualities/balanced-quality.md) | 2 kg | Near Unique |
+| DH2 Enemies Without | 48 | official | Melee | – | – | 1d10+5 E | 4 | – | – | [Balanced](../qualities/balanced-quality.md), [Power Field](../qualities/power-field-quality.md) | 1 kg | Extremely Rare |
+| RT Eldar Character Guide (as “Eldar Powersword”) | 54 | fan | Melee | — | — | 1d10+4 E | 8 | — | — | [Power Field](../qualities/power-field-quality.md), [Balanced](../qualities/balanced-quality.md), Special | 2 kg | Near Unique |
 
 ## Description
 

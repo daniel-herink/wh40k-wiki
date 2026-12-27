@@ -36,7 +36,7 @@ sources:
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| Fieldwork Armatures | Melee | 1d5+8 R | 1 | Tearing |
+| Fieldwork Armatures | Melee | 1d5+8 R | 1 | [Tearing](../qualities/tearing-quality.md) |
 
 _Source: DH1 The Lathe Worlds, p. 104_
 

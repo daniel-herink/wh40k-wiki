@@ -50,7 +50,7 @@ sources:
 
 | Weapon | Mounting | Facing | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|---|
-| [Splinter rifle](../weapons/splinter-rifle.md) | Pilot-operated | Front | 80m | S/3/5 | 1d10+2 R | 3 | 200 | 2 Full | Toxic |
+| [Splinter rifle](../weapons/splinter-rifle.md) | Pilot-operated | Front | 80m | S/3/5 | 1d10+2 R | 3 | 200 | 2 Full | [Toxic](../qualities/toxic-quality.md) |
 
 #### Special rules
 
@@ -90,8 +90,8 @@ _Source: RT The Soul Reaver, p. 140–141_
 
 | Weapon | Mounting | Facing | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|---|
-| Splinter rfle † | Fixed | Front | 100m | S/3/5 | 1d10+2 R | 3 | 200 | 2 Full | Toxic [2] |
-| [Blaster](../weapons/blaster.md) † | Fixed | Front | 75m | S/–/– | 3d10+7 E | 4 | — | — | Lance |
+| Splinter rfle † | Fixed | Front | 100m | S/3/5 | 1d10+2 R | 3 | 200 | 2 Full | [Toxic](../qualities/toxic-quality.md) [2] |
+| [Blaster](../weapons/blaster.md) † | Fixed | Front | 75m | S/–/– | 3d10+7 E | 4 | — | — | [Lance](../qualities/lance-quality.md) |
 
 † Fixed weapon (choose one from the following).
 
@@ -133,8 +133,8 @@ _Source: OW Core Rulebook, p. 362–363_
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Splinter Rifle](../weapons/splinter-rifle.md) † | Basic | 80m | S/3/5 | 1d10+2 (R) | 3 | 210 | 3 Full | Toxic (2) |
-| Blade-Vanes | Melee | — | — | 1d10+7 (R) | 4 | — | — | Unwieldy, Hit & Run Attacks Only |
+| [Splinter Rifle](../weapons/splinter-rifle.md) † | Basic | 80m | S/3/5 | 1d10+2 (R) | 3 | 210 | 3 Full | [Toxic](../qualities/toxic-quality.md) (2) |
+| Blade-Vanes | Melee | — | — | 1d10+7 (R) | 4 | — | — | [Unwieldy](../qualities/unwieldy-quality.md), Hit & Run Attacks Only |
 
 † One Hull-mounted splinter rifle with a forward facing arc.
 

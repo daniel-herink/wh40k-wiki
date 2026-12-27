@@ -3,7 +3,7 @@ title: "Hredrian Shock-Staff"
 slug: hredrian-shock-staff
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -17,7 +17,7 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Dam | Pen | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|
-| DH1 Book of Judgement | 63 | official | Melee | 1d10 I | 0 | Balanced, Shocking | 4 kg | 325 | Rare |
+| DH1 Book of Judgement | 63 | official | Melee | 1d10 I | 0 | [Balanced](../qualities/balanced-quality.md), [Shocking](../qualities/shocking-quality.md) | 4 kg | 325 | Rare |
 
 ## Description
 

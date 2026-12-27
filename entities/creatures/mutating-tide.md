@@ -3,7 +3,7 @@ title: "Mutating Tide"
 slug: mutating-tide
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [creature, daemons-of-tzeentch, line-bc]
 sources:
@@ -36,7 +36,7 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Seeping Pseudopodia | 1d10+6 I | 0 | Primitive (9) Toxic |
+| Seeping Pseudopodia | 1d10+6 I | 0 | [Primitive](../qualities/primitive-quality.md) (9) [Toxic](../qualities/toxic-quality.md) |
 
 _Source: BC Tome of Fate, p. 143_
 

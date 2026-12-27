@@ -3,7 +3,7 @@ title: "Brother Aleksandr"
 slug: brother-aleksandr
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [npc, people-of-the-imperium, line-dw]
 sources:
@@ -35,10 +35,10 @@ sources:
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
 | [Astartes Combat Knife](../weapons/astartes-combat-knife.md) | — | — | 1d10+16 R | 2 | — | — | — |
-| Guardian [Bolt Pistol](../weapons/bolt-pistol.md) with Red-Dot Laser Sight | 30m | S/3/– | 2d10+5 X | 5 | 14 | Full | Accurate, Reliable, Tearing |
+| Guardian [Bolt Pistol](../weapons/bolt-pistol.md) with Red-Dot Laser Sight | 30m | S/3/– | 2d10+5 X | 5 | 14 | Full | [Accurate](../qualities/accurate-quality.md), [Reliable](../qualities/reliable-quality.md), [Tearing](../qualities/tearing-quality.md) |
 | Exceptional Craftsmanship Astartes [Chainsword](../weapons/chainsword.md) | — | — | 1d10+18 R | 4 | — | — | — |
-| Astartes [Stun Grenades](../gear/grenades-and-missiles.md#stun-grenade) (2) | — | S/–/– | — | 0 | — | — | Special, Blast (5) |
-| Astartes [Frag Grenades](../gear/grenades-and-missiles.md#frag-grenade) (2) | — | S/–/– | 2d10 X | 0 | — | — | Blast (5) |
+| Astartes [Stun Grenades](../gear/grenades-and-missiles.md#stun-grenade) (2) | — | S/–/– | — | 0 | — | — | Special, [Blast](../qualities/blast-quality.md) (5) |
+| Astartes [Frag Grenades](../gear/grenades-and-missiles.md#frag-grenade) (2) | — | S/–/– | 2d10 X | 0 | — | — | [Blast](../qualities/blast-quality.md) (5) |
 
 _Source: DW Rising Tempest, p. 132_
 

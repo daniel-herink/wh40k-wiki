@@ -35,7 +35,7 @@ sources:
 
 | Weapon | Facing | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| Arrays of five Gauss Flayers each | Sides | 100m | S/4/8 | 1d10+8 E | 5 | — | — | Gauss, Storm |
+| Arrays of five Gauss Flayers each | Sides | 100m | S/4/8 | 1d10+8 E | 5 | — | — | [Gauss](../qualities/gauss-quality.md), [Storm](../qualities/storm-quality.md) |
 
 ### Special rules
 

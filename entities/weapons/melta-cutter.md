@@ -3,7 +3,7 @@ title: "Melta-Cutter"
 slug: melta-cutter
 type: weapon
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dh1, rt]
 tags: [weapon, line-dh1, line-rt]
 sources:
@@ -19,7 +19,7 @@ class: ["Basic"]
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | DH1 The Inquisitor's Handbook | 121 | official | Basic | 10m† | S/–/– | 2d10+4 E | 10 | 5 | 3 Full | — | 30 kg | 600 | Scarce |
-| RT Hostile Acquisitions | 50 | official | Basic | 5m | S/–/– | 3d10+8 E | 13 | 5 | 2 Full | Inaccurate, Scatter | 8 kg | — | Rare |
+| RT Hostile Acquisitions | 50 | official | Basic | 5m | S/–/– | 3d10+8 E | 13 | 5 | 2 Full | [Inaccurate](../qualities/inaccurate-quality.md), [Scatter](../qualities/scatter-quality.md) | 8 kg | — | Rare |
 
 ## Description
 

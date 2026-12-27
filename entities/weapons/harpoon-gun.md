@@ -3,7 +3,7 @@ title: "Harpoon Gun"
 slug: harpoon-gun
 type: weapon
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [rt, bc]
 tags: [weapon, line-rt, line-bc]
 sources:
@@ -18,8 +18,8 @@ class: ["Basic", "Heavy"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT Hostile Acquisitions | 50 | official | Basic | 60m | S/–/– | 1d10+4 R | 2 | 1 | Full | Snare, Tearing | 5 kg | Rare |
-| BC Core Rulebook | 155 | official | Heavy | 40m | S/–/– | 2d10+2 R | 0 | 1 | 4 Full | Crippling (5), Primitive (9), Snare (1) | 18 kg | Scarce |
+| RT Hostile Acquisitions | 50 | official | Basic | 60m | S/–/– | 1d10+4 R | 2 | 1 | Full | [Snare](../qualities/snare-quality.md), [Tearing](../qualities/tearing-quality.md) | 5 kg | Rare |
+| BC Core Rulebook | 155 | official | Heavy | 40m | S/–/– | 2d10+2 R | 0 | 1 | 4 Full | [Crippling](../qualities/crippling-quality.md) (5), [Primitive](../qualities/primitive-quality.md) (9), [Snare](../qualities/snare-quality.md) (1) | 18 kg | Scarce |
 
 ## Description
 

@@ -3,7 +3,7 @@ title: "Blood Slaughterer"
 slug: blood-slaughterer
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc, ow]
 tags: [creature, daemons-of-khorne, line-bc, line-ow]
 sources:
@@ -42,8 +42,8 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| titan blades | Melee | — | — | 2d10+17 R | 8 | — | — | Tearing |
-| titan blade and impaler | Heavy | 50m | S/–/– | 1d10+8 R | 10 | — | — | Felling [4], Snare [4] |
+| titan blades | Melee | — | — | 2d10+17 R | 8 | — | — | [Tearing](../qualities/tearing-quality.md) |
+| titan blade and impaler | Heavy | 50m | S/–/– | 1d10+8 R | 10 | — | — | [Felling](../qualities/felling-quality.md) [4], [Snare](../qualities/snare-quality.md) [4] |
 
 ### Special rules
 
@@ -89,7 +89,7 @@ The same engine or mount under the rules for vehicles.
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| Thrashing claws | Melee | 2d10+12 R | 8 | Tearing, Unwieldy |
+| Thrashing claws | Melee | 2d10+12 R | 8 | [Tearing](../qualities/tearing-quality.md), [Unwieldy](../qualities/unwieldy-quality.md) |
 
 ##### Special rules
 

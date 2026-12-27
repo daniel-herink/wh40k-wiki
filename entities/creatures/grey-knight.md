@@ -3,7 +3,7 @@ title: "Grey Knight"
 slug: grey-knight
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [creature, people-of-the-imperium, line-bc]
 sources:
@@ -42,8 +42,8 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| [Astartes Storm Bolter](../weapons/astartes-storm-bolter.md) | 100m | S/2/4 | 1d10+9 X | 4 | 60 | Full | Reliable, Tearing, Storm |
-| [Nemesis Force Sword](../weapons/nemesis-force-sword.md) | — | — | 1d10+13 R | 8 | — | — | Balanced, Force, Sanctified |
+| [Astartes Storm Bolter](../weapons/astartes-storm-bolter.md) | 100m | S/2/4 | 1d10+9 X | 4 | 60 | Full | [Reliable](../qualities/reliable-quality.md), [Tearing](../qualities/tearing-quality.md), [Storm](../qualities/storm-quality.md) |
+| [Nemesis Force Sword](../weapons/nemesis-force-sword.md) | — | — | 1d10+13 R | 8 | — | — | [Balanced](../qualities/balanced-quality.md), [Force](../qualities/force-quality.md), [Sanctified](../qualities/sanctified-quality.md) |
 
 _The Grey Knight’s Strength includes the +30 Strength from the Grey Knight’s Terminator Armour._
 

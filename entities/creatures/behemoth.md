@@ -39,12 +39,12 @@ sources:
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| Oversized claws, fangs, horns, or other natural weapons | Melee | 1d10+7 I or R | 0 | Primitive |
+| Oversized claws, fangs, horns, or other natural weapons | Melee | 1d10+7 I or R | 0 | [Primitive](../qualities/primitive-quality.md) |
 | trample | Melee | 2d10+7 | 2 | Overbearing |
 
 ### Special rules
 
-**Overbearing:** This attack can only be used on enemies smaller than the Behemoth, as it represents the creature attempting to squash its opponent underfoot. For each size category by which the Behemoth exceeds its target, this attack increases its Damage and Penetration by 1 (typically providing a bonus of +3 to Damage and Penetration against Explorers and other Average sized creatures). This Size-based bonus is doubled when the Behemoth attempts to Trample a foe as part of a Charge attack. It should be noted that this attack never counts as having the Primitive quality, as even the most advanced armours do very little to protect their wearer from being crushed inside of them.
+**Overbearing:** This attack can only be used on enemies smaller than the Behemoth, as it represents the creature attempting to squash its opponent underfoot. For each size category by which the Behemoth exceeds its target, this attack increases its Damage and Penetration by 1 (typically providing a bonus of +3 to Damage and Penetration against Explorers and other Average sized creatures). This Size-based bonus is doubled when the Behemoth attempts to Trample a foe as part of a Charge attack. It should be noted that this attack never counts as having the [Primitive](../qualities/primitive-quality.md) quality, as even the most advanced armours do very little to protect their wearer from being crushed inside of them.
 
 _Source: RT Stars of Inequity, p. 37_
 

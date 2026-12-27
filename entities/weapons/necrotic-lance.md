@@ -3,7 +3,7 @@ title: "Necrotic Lance"
 slug: necrotic-lance
 type: weapon
 created: 2026-12-22
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -17,8 +17,8 @@ aliases: ["Necrotic Lance (Melee)", "Necrotic Lance (Ranged)"]
 
 | Source | Page | Authority | Mode | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 Ascension | 211 | official | Ranged | 100m | S/–/– | 2d10+10 E | 8 | — | — | Disintigrate, Reliable | 15 kg | Unique |
-| DH1 Ascension | 211 | official | Melee | — | — | 2d10+2 | 8 | — | — | Disintigrate, Power Field, Unbalanced | — | — |
+| DH1 Ascension | 211 | official | Ranged | 100m | S/–/– | 2d10+10 E | 8 | — | — | Disintigrate, [Reliable](../qualities/reliable-quality.md) | 15 kg | Unique |
+| DH1 Ascension | 211 | official | Melee | — | — | 2d10+2 | 8 | — | — | Disintigrate, [Power Field](../qualities/power-field-quality.md), [Unbalanced](../qualities/unbalanced-quality.md) | — | — |
 
 ## Description
 

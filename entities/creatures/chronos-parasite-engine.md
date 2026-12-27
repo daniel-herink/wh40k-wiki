@@ -3,7 +3,7 @@ title: "Chronos Parasite Engine"
 slug: chronos-parasite-engine
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [rt, ow]
 tags: [creature, dark-eldar, line-rt, line-ow]
 sources:
@@ -49,15 +49,15 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 | Weapon | Class | Range | Damage | Pen | Special |
 |---|---|---|---|---|---|
-| Spirit Probes | Melee | — | 1d10+12 | 4 | Shocking, Temporal Leech |
-| Spirit Siphon | Basic | 20m | 1d10+8 | 4 | Spray, Temporal Leech |
-| Spirit Vortex | Basic | 30m | 1d10+6 | 4 | Blast [5], Temporal Leech |
+| Spirit Probes | Melee | — | 1d10+12 | 4 | [Shocking](../qualities/shocking-quality.md), Temporal Leech |
+| Spirit Siphon | Basic | 20m | 1d10+8 | 4 | [Spray](../qualities/spray-quality.md), Temporal Leech |
+| Spirit Vortex | Basic | 30m | 1d10+6 | 4 | [Blast](../qualities/blast-quality.md) [5], Temporal Leech |
 
 #### Special rules
 
 **Temporal Leech:** Whenever the Cronos Parasite Engine deals Damage (after reductions for Toughness Bonus and Armour have been applied) to a living being in excess of that creature’s Willpower Bonus, that character must make a Very Hard (–30) Test with a Characteristic of its choice. For every Degree of Failure on the Test, that creature suffers 1d10 Characteristic Damage to that Characteristic. At the end of any Round in which a creature suffered Damage in this way, every creature with the Power Through Pain Trait that the Cronos Parasite Engine did not attack within 20 metres of it gains a Pain Token.
 
-**Spray:** The Spirit Siphon fires as if it was a weapon with the Flame Quality in all respects except that it does not count as being heat-based and it does not ignite targets that it hits.
+**Spray:** The Spirit Siphon fires as if it was a weapon with the [Flame](../qualities/flame-quality.md) Quality in all respects except that it does not count as being heat-based and it does not ignite targets that it hits.
 
 _Source: RT The Soul Reaver, p. 128_
 
@@ -94,8 +94,8 @@ _Source: RT The Soul Reaver, p. 128_
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
 | Spirit probe | Melee | — | — | 1d10+6 R | 2 | — | — | — |
-| spirit syphon | Heavy | 20m | S/–/– | 1d10+5 E | 7 | — | — | Spray |
-| spirit vortex | Heavy | 40m | S/–/– | 1d10+2 E | 7 | — | — | Blast [5] |
+| spirit syphon | Heavy | 20m | S/–/– | 1d10+5 E | 7 | — | — | [Spray](../qualities/spray-quality.md) |
+| spirit vortex | Heavy | 40m | S/–/– | 1d10+2 E | 7 | — | — | [Blast](../qualities/blast-quality.md) [5] |
 
 #### Special rules
 

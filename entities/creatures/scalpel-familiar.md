@@ -37,7 +37,7 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Various surgical blades, needles, drills and saws | 1d10+4 | — | Tearing |
+| Various surgical blades, needles, drills and saws | 1d10+4 | — | [Tearing](../qualities/tearing-quality.md) |
 
 _Includes Strength Bonus._
 

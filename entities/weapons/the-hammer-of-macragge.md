@@ -3,7 +3,7 @@ title: "The Hammer of Macragge"
 slug: the-hammer-of-macragge
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dw]
 tags: [weapon, line-dw]
 sources:
@@ -17,7 +17,7 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Dam | Pen | Special | Req | Renown |
 |---|---|---|---|---|---|---|---|---|
-| DW Ultramarines Extra Characters | 3 | official | Melee | 2d10+10 E | 8 | Concussive, Power Field, Special*, Unwieldy | 40 | Hero |
+| DW Ultramarines Extra Characters | 3 | official | Melee | 2d10+10 E | 8 | [Concussive](../qualities/concussive-quality.md), [Power Field](../qualities/power-field-quality.md), Special*, [Unwieldy](../qualities/unwieldy-quality.md) | 40 | Hero |
 
 ## Description
 

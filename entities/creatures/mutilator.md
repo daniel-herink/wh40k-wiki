@@ -3,7 +3,7 @@ title: "Mutilator"
 slug: mutilator
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [creature, chaos-space-marines, line-bc]
 sources:
@@ -47,7 +47,7 @@ sources:
 
 **Violent Metamorphosis:** Mutilators can form a number of weapons from their Warp-touched bodies, each an unholy amalgam of their original flesh, ancient armour, and the stuff of Daemons. Mutilators manifest two weapons at any given time, chosen from the list below. As a Half Action, a Mutilator can reform one of their current weapons to one other weapon, also chosen from the list. GMs are free to adopt other weapons should circumstances dictate. Standard Mutilator weapons are the following: Legion chainaxe (Melee; 1d10+17 R; Pen 3; Tearing), Legion chainfist (Melee: 2d10+17 E: Pen 10; Powerfield, Tearing, Unwieldy), eviscerator chainblade (Melee; 1d10+17 R; Pen 5; Tearing, Unbalanced), lightning claw (Melee; 1d10+18 E; Pen 8; Power Field, Proven [4]), Legion power axe (Melee; 1d10+20 E; Pen 7; Power Field, Unbalanced), Legion power fist (Melee; 2d10+17 E; Pen 9; Power Field, Unwieldy), power mace (Melee; 1d10+18 E; Pen 4; Power Field), or Legion power sword (Melee; 1d10+18 E; Pen 6; Power Field, Balanced), Aura of Pain: Mutilators are completely covered in razor sharp spikes, chainblade extrusions, and other implements of violence. In combat, the Mutilator automatically inflicts an Incidental Hit (Melee; 1d10+10; Pen 3; Rending) against any opponent making direct physical contact with the vicious killer, such as a Grapple Action.
 
-**The Limits of Steel:** Even the arcane powers of the Mutilators know their confines. If, when in battle, a Mutilator’s weapon is destroyed, he cannot manifest that weapon again during that encounter. If the Mutilator manifests nothing but a single, two-handed Power Mace, the massive weapon gains the Concussive (1) Quality.
+**The Limits of Steel:** Even the arcane powers of the Mutilators know their confines. If, when in battle, a Mutilator’s weapon is destroyed, he cannot manifest that weapon again during that encounter. If the Mutilator manifests nothing but a single, two-handed Power Mace, the massive weapon gains the [Concussive](../qualities/concussive-quality.md) (1) Quality.
 
 _Source: BC Tome of Blood, p. 101_
 

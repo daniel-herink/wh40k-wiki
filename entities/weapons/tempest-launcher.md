@@ -3,7 +3,7 @@ title: "Tempest Launcher"
 slug: tempest-launcher
 type: weapon
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt]
 tags: [weapon, line-rt, fan-made]
 authority: fan
@@ -20,7 +20,7 @@ class: ["Heavy"]
 
 | Source | Page | Authority | Mode | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT Fear and Loathing 1.5.2 | 86 | fan | – | Heavy | 275m | -/-/8 | 2d10+8X | 7 | 60 | 2 Full | Accurate, Reliable, Blast (4) | Unique |
+| RT Fear and Loathing 1.5.2 | 86 | fan | – | Heavy | 275m | -/-/8 | 2d10+8X | 7 | 60 | 2 Full | [Accurate](../qualities/accurate-quality.md), [Reliable](../qualities/reliable-quality.md), [Blast](../qualities/blast-quality.md) (4) | Unique |
 
 ## Description
 

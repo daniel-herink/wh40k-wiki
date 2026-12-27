@@ -3,7 +3,7 @@ title: "Ntharian Falx"
 slug: ntharian-falx
 type: weapon
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -17,7 +17,7 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|
-| RT Faith and Coin | 90 | official | Melee | — | 1d10+4 R | 2 | Primitive, Tearing, Unbalanced | 6.5 kg | Rare |
+| RT Faith and Coin | 90 | official | Melee | — | 1d10+4 R | 2 | [Primitive](../qualities/primitive-quality.md), [Tearing](../qualities/tearing-quality.md), [Unbalanced](../qualities/unbalanced-quality.md) | 6.5 kg | Rare |
 
 ## Description
 

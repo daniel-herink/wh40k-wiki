@@ -38,10 +38,10 @@ _Fan-made material._
 
 | Weapon | Mounting | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Bolter](../weapons/bolter.md) † | Pilot-operated | 100m | S/2/– | 1d10+5 X | 4 | 40 | Full | Tearing, Twin-Linked |
-| [Flamer](../weapons/flamer.md) † | Pilot-operated | 20m | S/–/– | 1d10+4 E | 3 | 20 | 2 Full | Flame, Spray, Twin-Linked |
-| [Meltagun](../weapons/meltagun.md) † | Pilot-operated | 20m | S/–/– | 2d10+10 E | 12 | 25 | Full | Melta, Twin-Linked |
-| [Plasma Gun](../weapons/plasma-gun.md) † | Pilot-operated | 90m | S/2/– | 1d10+8 E | 10 | 40 | 5 Full | Overheats, Maximal, Twin-Linked |
+| [Bolter](../weapons/bolter.md) † | Pilot-operated | 100m | S/2/– | 1d10+5 X | 4 | 40 | Full | [Tearing](../qualities/tearing-quality.md), [Twin-Linked](../qualities/twin-linked-quality.md) |
+| [Flamer](../weapons/flamer.md) † | Pilot-operated | 20m | S/–/– | 1d10+4 E | 3 | 20 | 2 Full | [Flame](../qualities/flame-quality.md), [Spray](../qualities/spray-quality.md), [Twin-Linked](../qualities/twin-linked-quality.md) |
+| [Meltagun](../weapons/meltagun.md) † | Pilot-operated | 20m | S/–/– | 2d10+10 E | 12 | 25 | Full | [Melta](../qualities/melta-quality.md), [Twin-Linked](../qualities/twin-linked-quality.md) |
+| [Plasma Gun](../weapons/plasma-gun.md) † | Pilot-operated | 90m | S/2/– | 1d10+8 E | 10 | 40 | 5 Full | [Overheats](../qualities/overheats-quality.md), [Maximal](../qualities/maximal-quality.md), [Twin-Linked](../qualities/twin-linked-quality.md) |
 
 † One Pilot-operated Twin-Linked weapon (Selected at purchase).
 

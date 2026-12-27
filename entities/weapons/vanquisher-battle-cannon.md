@@ -3,7 +3,7 @@ title: "Vanquisher Battle Cannon"
 slug: vanquisher-battle-cannon
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [ow]
 tags: [weapon, line-ow]
 sources:
@@ -17,11 +17,11 @@ class: ["Vehicle"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| OW Core Rulebook | 175 | official | Vehicle | 900m | S/–/– | 3d10+10 X | 16 | 6 | 2 Full | Accurate | 400 kg | Very Rare |
+| OW Core Rulebook | 175 | official | Vehicle | 900m | S/–/– | 3d10+10 X | 16 | 6 | 2 Full | [Accurate](../qualities/accurate-quality.md) | 400 kg | Very Rare |
 
 ## Description
 
-Veteran tank commanders highly respect this rare pattern battle cannon for its unique efficacy in battles against heavily armoured opponents. While few forge worlds remain capable of producing it, the legends of its ability to penetrate any known armour make its extended profile immediately recognisable. The vanquisher battle cannon gains the extra Damage granted by Accurate Quality as if it were a Basic weapon.
+Veteran tank commanders highly respect this rare pattern battle cannon for its unique efficacy in battles against heavily armoured opponents. While few forge worlds remain capable of producing it, the legends of its ability to penetrate any known armour make its extended profile immediately recognisable. The vanquisher battle cannon gains the extra Damage granted by [Accurate](../qualities/accurate-quality.md) Quality as if it were a Basic weapon.
 
 _Source: OW Core Rulebook, p. 179_
 

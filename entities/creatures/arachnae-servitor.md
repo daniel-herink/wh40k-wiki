@@ -36,7 +36,7 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Venomous bite | 1d5+1 R | 2 | Toxic |
+| Venomous bite | 1d5+1 R | 2 | [Toxic](../qualities/toxic-quality.md) |
 
 _Includes Strength Bonus._
 

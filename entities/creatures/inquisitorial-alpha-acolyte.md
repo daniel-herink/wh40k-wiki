@@ -3,7 +3,7 @@ title: "Inquisitorial Alpha Acolyte"
 slug: inquisitorial-alpha-acolyte
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [creature, inquisition, line-bc]
 sources:
@@ -34,7 +34,7 @@ sources:
 |---|---|---|---|---|---|
 | [Lasgun](../weapons/lasgun.md) | 100m | S/3/– | 1d10+3 | 0 | — |
 | Long Rifle | 150m | S/–/– | 1d10+5 | 2 | — |
-| Hotshot [Lasgun](../weapons/lasgun.md) | 100m | S/2/– | 1d10+4 | 7 | Tearing |
+| Hotshot [Lasgun](../weapons/lasgun.md) | 100m | S/2/– | 1d10+4 | 7 | [Tearing](../qualities/tearing-quality.md) |
 | [Power Blade](../weapons/power-blade.md) | — | — | 1d10+5 | 6 | — |
 
 ### Special rules

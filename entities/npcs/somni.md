@@ -43,7 +43,7 @@ sources:
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| [Axon Razor](../weapons/axon-razor.md) | Melee | 1d5+1 R | 4 | Crippling [5], Razor Sharp |
+| [Axon Razor](../weapons/axon-razor.md) | Melee | 1d5+1 R | 4 | [Crippling](../qualities/crippling-quality.md) [5], [Razor Sharp](../qualities/razor-sharp-quality.md) |
 
 _Source: BC Tome of Excess, p. 143_
 

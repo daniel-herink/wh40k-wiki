@@ -3,7 +3,7 @@ title: "Agoniser Talon"
 slug: agoniser-talon
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -17,11 +17,11 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|
-| RT The Soul Reaver | 113 | official | Melee | – | 1d10+4 E | 7 | Power Field, Tearing, Shocking | 2 kg | Rare |
+| RT The Soul Reaver | 113 | official | Melee | – | 1d10+4 E | 7 | [Power Field](../qualities/power-field-quality.md), [Tearing](../qualities/tearing-quality.md), [Shocking](../qualities/shocking-quality.md) | 2 kg | Rare |
 
 ## Description
 
-These exceptionally sophisticated close combat weapons overwhelm a target’s senses and can even cause long-term damage to the central nervous system through intense pain. Agonisers come in a variety of forms, with the most common being whips and barbed flails, though talonfingered gauntlets are also favoured. Best Craftsmanship agonisers also cause 1d5 permanent Perception Damage in addition to their other effects whenever they inflict Critical Damage on a living creature.
+These exceptionally sophisticated close combat weapons overwhelm a target’s senses and can even cause long-term damage to the central nervous system through intense pain. Agonisers come in a variety of forms, with the most common being whips and barbed flails, though talonfingered gauntlets are also favoured. [Best Craftsmanship](../qualities/craftsmanship.md) agonisers also cause 1d5 permanent Perception Damage in addition to their other effects whenever they inflict Critical Damage on a living creature.
 
 _Source: RT The Soul Reaver, p. 113 (described under “Agoniser”)_
 

@@ -34,7 +34,7 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| Compact [plasma pistol](../weapons/plasma-pistol.md) | 15m | S/–/– | 1d10+5 E | 6 | 6 | 4 Full | Recharge, Overheats |
-| [power sword](../weapons/power-sword.md) | — | — | 1d10+8 E | 6 | — | — | Balanced, Power Field |
+| Compact [plasma pistol](../weapons/plasma-pistol.md) | 15m | S/–/– | 1d10+5 E | 6 | 6 | 4 Full | [Recharge](../qualities/recharge-quality.md), [Overheats](../qualities/overheats-quality.md) |
+| [power sword](../weapons/power-sword.md) | — | — | 1d10+8 E | 6 | — | — | [Balanced](../qualities/balanced-quality.md), [Power Field](../qualities/power-field-quality.md) |
 
 _Source: DH1 Ascension, p. 249_

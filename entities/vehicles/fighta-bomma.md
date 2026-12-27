@@ -36,8 +36,8 @@ sources:
 
 | Weapon | Mounting | Facing | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|---|
-| [Big Shootas](../weapons/big-shoota.md) | Pilot-operated | Front | 400m (4 AUs) | S/3/10 | 1d10+6 I | 4 | 1000 | — | Inaccurate, Unreliable |
-| Bigga Big Shoota Turret | Grot-operated | Left/Right/Rear | 400m (4 AUs) | S/3/10 | 2d10+10 I | 5 | 1000 | — | Inaccurate, Unreliable, Twin-Linked |
+| [Big Shootas](../weapons/big-shoota.md) | Pilot-operated | Front | 400m (4 AUs) | S/3/10 | 1d10+6 I | 4 | 1000 | — | [Inaccurate](../qualities/inaccurate-quality.md), [Unreliable](../qualities/unreliable-quality.md) |
+| Bigga Big Shoota Turret | Grot-operated | Left/Right/Rear | 400m (4 AUs) | S/3/10 | 2d10+10 I | 5 | 1000 | — | [Inaccurate](../qualities/inaccurate-quality.md), [Unreliable](../qualities/unreliable-quality.md), [Twin-Linked](../qualities/twin-linked-quality.md) |
 
 ### Special rules
 

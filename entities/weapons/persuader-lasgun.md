@@ -3,7 +3,7 @@ title: "Persuader Lasgun"
 slug: persuader-lasgun
 type: weapon
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -17,7 +17,7 @@ class: ["Basic"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT Faith and Coin | 82 | official | Basic | 40m | S/3/10 | 1d10+2 E | 0 | 30† | Full | Inaccurate | 3.5 kg | Scarce |
+| RT Faith and Coin | 82 | official | Basic | 40m | S/3/10 | 1d10+2 E | 0 | 30† | Full | [Inaccurate](../qualities/inaccurate-quality.md) | 3.5 kg | Scarce |
 
 ## Description
 

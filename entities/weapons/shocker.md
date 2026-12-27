@@ -3,7 +3,7 @@ title: "Shocker"
 slug: shocker
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -17,7 +17,7 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Dam | Pen | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|
-| DH1 Book of Judgement | 63 | official | Melee | 1d5-2 E | 0 | Shocking | .75 kg | 90 | Scarce |
+| DH1 Book of Judgement | 63 | official | Melee | 1d5-2 E | 0 | [Shocking](../qualities/shocking-quality.md) | .75 kg | 90 | Scarce |
 
 ## Description
 

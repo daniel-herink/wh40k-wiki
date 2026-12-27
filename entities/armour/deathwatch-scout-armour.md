@@ -3,7 +3,7 @@ title: "Deathwatch Scout Armour"
 slug: deathwatch-scout-armour
 type: armour
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dw]
 tags: [armour, line-dw]
 sources:
@@ -27,7 +27,7 @@ Based on the scout armour fielded by all Space Marine Chapters, Deathwatch Scout
 - **Scout’s Vox:** Each suit of Infiltrator armour carries a long-range, encrypted, multi-band vox system that allows the wearer to stay in constant contact with his unit. The transmitter is housed in the armour’s back mounted storage unit, and is heavily insulated from shock and damage. The unit is voice activated, and is operated via a headpiece featuring a headphone/microphone combo. It also allows the wearer to communicate with other units as well as any Deathwatch armour or aerospace units. The Scout’s Vox has a range of 35 kilometres, which can be stretched indefinitely with signal relays like other Scouts or vehicle and power armour mounted vox systems, and can transmit both voice and data.
 - **Interlocutor Beacon:** An Infiltrator suit’s interlocutor beacon helps identify the wearer as an ally to all friendly forces he fights with. Broadcasting on a narrow-band, highly-encrypted frequency with a range often kilometres, the interlocutor beacon not only identifies the wearer as a Space Marine, but also acts as an emergency distress beacon if he becomes trapped or incapacitated. Each chapter has a unique frequency that all of their beacons broadcast on, and this frequency is constantly changed by the chapter’s Tech-Priests in the interests of security.
 - **Auto-injector Cuff:** Worn beneath one of the infiltrator armour’s armoured gauntlets, the auto-injector cuff is a scaled-down version of the same item found on standard Astartes power armour. It consists of a number of small vials and an auto-injector system run by a small cogitator array with built-in bio-monitor. Like the power armour unit, when the bio-monitor detects a problem with the wearer’s life signs, the cogitator immediately administers the proper drug to counteract whatever ails the Space Marine wearing it. This unit provides the following benefits:
-  - +5 to all Tests resisting the Toxic Quality and similar poison effects.
+  - +5 to all Tests resisting the [Toxic](../qualities/toxic-quality.md) Quality and similar poison effects.
   - Two doses of pain suppressing drugs that allow a Space Marine wearing the armour to ignore the effects of critical damage for 1d10 rounds. These doses can be used in succession or staggered.
   - If the wearer gets stunned, the cogitator will inject him with a cocktail of stimulants within 1d5 rounds, which will negate the stun effects.
 

@@ -34,7 +34,7 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| Stout wooden pole | — | — | 1d10+3 I | — | — | — | Primitive |
+| Stout wooden pole | — | — | 1d10+3 I | — | — | — | [Primitive](../qualities/primitive-quality.md) |
 | [hand cannon](../weapons/hand-cannon.md) | 35m | S/–/– | 1d10+4 I | 2 | 5 | 2Full | — |
 
 _Includes Strength Bonus._

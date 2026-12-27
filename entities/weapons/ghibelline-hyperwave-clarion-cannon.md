@@ -3,7 +3,7 @@ title: "Ghibelline Hyperwave Clarion Cannon"
 slug: ghibelline-hyperwave-clarion-cannon
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [bc]
 tags: [weapon, line-bc]
 sources:
@@ -17,7 +17,7 @@ class: ["Heavy"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| BC Tome of Excess | 38 | official | Heavy | 40m | S/–/– | 6d10 E | 6 | 24 | 6 Full | Concussive (1), Devastating (3), Melta, Overcharge, Overheats, Spray | 45 kg | Very Rare |
+| BC Tome of Excess | 38 | official | Heavy | 40m | S/–/– | 6d10 E | 6 | 24 | 6 Full | [Concussive](../qualities/concussive-quality.md) (1), [Devastating](../qualities/devastating-quality.md) (3), [Melta](../qualities/melta-quality.md), [Overcharge](../qualities/overcharge-quality.md), [Overheats](../qualities/overheats-quality.md), [Spray](../qualities/spray-quality.md) | 45 kg | Very Rare |
 
 ## Description
 

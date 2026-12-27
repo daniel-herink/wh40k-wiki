@@ -3,7 +3,7 @@ title: "The Moritat"
 slug: the-moritat
 type: background-package
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dh1]
 tags: [background-package, line-dh1]
 sources:
@@ -32,7 +32,7 @@ Dark Heresy [background package](background-packages.md), chosen at character cr
 
 **Equipment:** Replace your normal starting equipment with the following: mono-sword, six throwing knives, crossbow pistol and twenty bolts, grapnel and line, equipment harness, 3 doses of stimm, and a protective bodyglove (2 points Primitive armour to the Body, Arms and Legs).
 
-**The Bloody Edge (Trait):** the Moritat disdain many modern weapons as crude and spiritually unfulfilling, preferring instead the sacred edge of the blade. As a result, they must pass a Hard (–20) Willpower Test to use any weapon lacking an “edge” in combat (thrown blades, knives and arrows are fine) unless they obviously have no chance of harming their enemy otherwise. However, such is their deadly artistry at bloodletting, any edged weapon wielded by them counts as having the Tearing quality when used against living targets.
+**The Bloody Edge (Trait):** the Moritat disdain many modern weapons as crude and spiritually unfulfilling, preferring instead the sacred edge of the blade. As a result, they must pass a Hard (–20) Willpower Test to use any weapon lacking an “edge” in combat (thrown blades, knives and arrows are fine) unless they obviously have no chance of harming their enemy otherwise. However, such is their deadly artistry at bloodletting, any edged weapon wielded by them counts as having the [Tearing](../qualities/tearing-quality.md) quality when used against living targets.
 
 ## Background
 

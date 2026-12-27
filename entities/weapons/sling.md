@@ -19,9 +19,9 @@ class: ["Basic"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 Core Rulebook | 132 | official | Basic | 15m | S/–/– | 1d10–2 I | 0 | 1 | Full | Primitive | 0.5 kg | 10 | Plentiful |
-| RT Core Rulebook | 120 | official | Basic | 15m | S/–/– | 1d10–2 I | 0 | 1 | Full | Primitive | 0.5 kg | — | Plentiful |
-| OW Core Rulebook | 176 | official | Basic | 15m | S/–/– | 1d10–2 I | 0 | 1 | Full | Primitive (5) | 0.5 kg | — | Plentiful |
+| DH1 Core Rulebook | 132 | official | Basic | 15m | S/–/– | 1d10–2 I | 0 | 1 | Full | [Primitive](../qualities/primitive-quality.md) | 0.5 kg | 10 | Plentiful |
+| RT Core Rulebook | 120 | official | Basic | 15m | S/–/– | 1d10–2 I | 0 | 1 | Full | [Primitive](../qualities/primitive-quality.md) | 0.5 kg | — | Plentiful |
+| OW Core Rulebook | 176 | official | Basic | 15m | S/–/– | 1d10–2 I | 0 | 1 | Full | [Primitive](../qualities/primitive-quality.md) (5) | 0.5 kg | — | Plentiful |
 
 ## Description
 

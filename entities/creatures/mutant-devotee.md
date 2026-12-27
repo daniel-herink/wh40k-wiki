@@ -3,7 +3,7 @@ title: "Mutant Devotee"
 slug: mutant-devotee
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [creature, mutants, line-bc]
 sources:
@@ -42,9 +42,9 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| Chitinous Appendage | — | — | — | 1d10+6 I | 0 | — | — | Primitive [9] |
-| Venamous Barb | — | — | — | 1d10+4 R | 3 | — | — | Primitive [8], Toxic |
-| Shoddy Shotgun | Basic | 20m | S/–/– | 1d10+4 I | 0 | 6 | Full | Innacurate, Scatter, Unreliable |
+| Chitinous Appendage | — | — | — | 1d10+6 I | 0 | — | — | [Primitive](../qualities/primitive-quality.md) [9] |
+| Venamous Barb | — | — | — | 1d10+4 R | 3 | — | — | [Primitive](../qualities/primitive-quality.md) [8], [Toxic](../qualities/toxic-quality.md) |
+| Shoddy Shotgun | Basic | 20m | S/–/– | 1d10+4 I | 0 | 6 | Full | [Innacurate](../qualities/inaccurate-quality.md), [Scatter](../qualities/scatter-quality.md), [Unreliable](../qualities/unreliable-quality.md) |
 
 _Note that a Mutant Devotee may not make a Swift Attack._
 

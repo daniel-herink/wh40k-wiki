@@ -39,12 +39,12 @@ sources:
 
 **Armour:** 7 All (includes Machine 5 and Armour Plating)
 
-**Gear:** Good craftsmanship auger array implants, Good craftsmanship cybernetic vision and hearing (also counts as a telescopic sight, Good craftsmanship photo visor, and internal micro-bead), Good craftsmanship [cortex implants](../gear/cybernetics.md#cortex-implants), servoarm, [ballistic mechadendrite](../gear/cybernetics.md#ballistic-mechadendrite), plasma-cutter mechadendrite, [medicae mechadendrite](../gear/cybernetics.md#medicae-mechadendrite), 2x [utility mechadendrites](../gear/cybernetics.md#utility-mechadendrite), good craftsmanship mind-impulse unit, sacrosan wave generator
+**Gear:** [Good craftsmanship](../qualities/craftsmanship.md) auger array implants, Good craftsmanship cybernetic vision and hearing (also counts as a telescopic sight, Good craftsmanship photo visor, and internal micro-bead), Good craftsmanship [cortex implants](../gear/cybernetics.md#cortex-implants), servoarm, [ballistic mechadendrite](../gear/cybernetics.md#ballistic-mechadendrite), plasma-cutter mechadendrite, [medicae mechadendrite](../gear/cybernetics.md#medicae-mechadendrite), 2x [utility mechadendrites](../gear/cybernetics.md#utility-mechadendrite), good craftsmanship mind-impulse unit, sacrosan wave generator
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| Scalpel-claws | — | — | — | — | 6 | — | — | counts as power blades: 1d10+7 E, Power Field |
-| [Ripper Autopistol](../weapons/ripper-autopistol.md) | Pistol | 25m | 1/–/6 | 1d10+2 | 3 | 50 | 2Full | Twin-linked, Tearing, Toxic |
+| Scalpel-claws | — | — | — | — | 6 | — | — | counts as power blades: 1d10+7 E, [Power Field](../qualities/power-field-quality.md) |
+| [Ripper Autopistol](../weapons/ripper-autopistol.md) | Pistol | 25m | 1/–/6 | 1d10+2 | 3 | 50 | 2Full | [Twin-linked](../qualities/twin-linked-quality.md), [Tearing](../qualities/tearing-quality.md), [Toxic](../qualities/toxic-quality.md) |
 
 ### Special rules
 

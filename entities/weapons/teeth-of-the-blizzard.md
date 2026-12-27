@@ -3,7 +3,7 @@ title: "Teeth of the Blizzard"
 slug: teeth-of-the-blizzard
 type: weapon
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dw]
 tags: [weapon, line-dw]
 sources:
@@ -17,7 +17,7 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DW Rites of Battle | 159 | official | Melee | — | — | 1d10+12 E | 9 | — | N/A | Balanced, Power Field, Tearing | 10 kg | 75 | Hero |
+| DW Rites of Battle | 159 | official | Melee | — | — | 1d10+12 E | 9 | — | N/A | [Balanced](../qualities/balanced-quality.md), [Power Field](../qualities/power-field-quality.md), [Tearing](../qualities/tearing-quality.md) | 10 kg | 75 | Hero |
 
 ## Description
 

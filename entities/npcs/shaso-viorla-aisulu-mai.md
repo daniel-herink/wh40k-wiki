@@ -3,7 +3,7 @@ title: "Shas\u2019O Vior\u2019La Aisulu Mai"
 slug: shaso-viorla-aisulu-mai
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [npc, tau-empire, line-dw]
 sources:
@@ -36,8 +36,8 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Plasma Rifle](../weapons/plasma-rifle-tau-battlesuit.md) (Two, Arm-Mounted) | Mounted | 90m | S/2/– | 2d10+11 E | 8 | — | — | Tearing |
-| Airbursting Fragmentation Launcher (Back Mounted) | Mounted | 60m | S/–/– | 1d10+7 X | 4 | — | — | Blast (5), Devastating (2) |
+| [Plasma Rifle](../weapons/plasma-rifle-tau-battlesuit.md) (Two, Arm-Mounted) | Mounted | 90m | S/2/– | 2d10+11 E | 8 | — | — | [Tearing](../qualities/tearing-quality.md) |
+| Airbursting Fragmentation Launcher (Back Mounted) | Mounted | 60m | S/–/– | 1d10+7 X | 4 | — | — | [Blast](../qualities/blast-quality.md) (5), [Devastating](../qualities/devastating-quality.md) (2) |
 
 ### Special rules
 

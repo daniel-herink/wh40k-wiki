@@ -3,7 +3,7 @@ title: "Grynix"
 slug: grynix
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [rt]
 tags: [npc, outlaws-and-renegades, line-rt]
 sources:
@@ -34,7 +34,7 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Claws | 1d5+1 R | — | primitive |
+| Claws | 1d5+1 R | — | [primitive](../qualities/primitive-quality.md) |
 
 ### Special rules
 

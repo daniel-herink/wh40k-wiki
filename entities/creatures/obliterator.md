@@ -3,7 +3,7 @@ title: "Obliterator"
 slug: obliterator
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw, bc]
 tags: [creature, chaos-space-marines, line-dw, line-bc]
 sources:
@@ -54,14 +54,14 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| [Power Fist](../weapons/power-fist.md) | — | — | 2d10+22 E | 9 | — | — | Power Field, Unwieldy |
-| [Eviscerator Chainblade](../weapons/eviscerator.md) | — | — | 1d10+22 R | 5 | — | — | Tearing, Unbalanced |
+| [Power Fist](../weapons/power-fist.md) | — | — | 2d10+22 E | 9 | — | — | [Power Field](../qualities/power-field-quality.md), [Unwieldy](../qualities/unwieldy-quality.md) |
+| [Eviscerator Chainblade](../weapons/eviscerator.md) | — | — | 1d10+22 R | 5 | — | — | [Tearing](../qualities/tearing-quality.md), [Unbalanced](../qualities/unbalanced-quality.md) |
 | [Lascannon](../weapons/lascannon.md) | 300m | S/–/– | 6d10+12 E | 10 | X | X | — |
-| [Multi-Melta](../weapons/multi-melta.md) | 60m | S/–/– | 4d10+8 E | 13 | X | X | Blast (1) |
-| [Plasma Cannon](../weapons/plasma-cannon.md) | 150m | S/–/– | 2d10+13 E | 10 | X | X | Volatile, Blast (1) |
-| Twin-Linked [Plasma Gun](../weapons/plasma-gun.md) | 100m | S/2/– | 1d10+11 E | 8 | X | X | Volatile, Twin-Linked |
-| Twin-Linked [Meltagun](../weapons/meltagun.md) | 20m | S/–/– | 2d10+10 E | 13 | X | X | Twin-Linked |
-| Twin-Linked [Flamer](../weapons/flamer.md) | 20m | S/–/– | 2d10+4 E | 3 | X | X | Flame, Twin-Linked |
+| [Multi-Melta](../weapons/multi-melta.md) | 60m | S/–/– | 4d10+8 E | 13 | X | X | [Blast](../qualities/blast-quality.md) (1) |
+| [Plasma Cannon](../weapons/plasma-cannon.md) | 150m | S/–/– | 2d10+13 E | 10 | X | X | [Volatile](../qualities/volatile-quality.md), [Blast](../qualities/blast-quality.md) (1) |
+| Twin-Linked [Plasma Gun](../weapons/plasma-gun.md) | 100m | S/2/– | 1d10+11 E | 8 | X | X | [Volatile](../qualities/volatile-quality.md), [Twin-Linked](../qualities/twin-linked-quality.md) |
+| Twin-Linked [Meltagun](../weapons/meltagun.md) | 20m | S/–/– | 2d10+10 E | 13 | X | X | [Twin-Linked](../qualities/twin-linked-quality.md) |
+| Twin-Linked [Flamer](../weapons/flamer.md) | 20m | S/–/– | 2d10+4 E | 3 | X | X | [Flame](../qualities/flame-quality.md), [Twin-Linked](../qualities/twin-linked-quality.md) |
 
 #### Special rules
 
@@ -119,14 +119,14 @@ _Source: DW Mark of the Xenos, p. 120–121_
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| [Power Fist](../weapons/power-fist.md) | — | — | 2d10+22 E | 9 | — | — | Power Field, Unwieldy |
-| [Eviscerator Chainblade](../weapons/eviscerator.md) | — | — | 1d10+22 R | 5 | — | — | Tearing, Unbalanced |
+| [Power Fist](../weapons/power-fist.md) | — | — | 2d10+22 E | 9 | — | — | [Power Field](../qualities/power-field-quality.md), [Unwieldy](../qualities/unwieldy-quality.md) |
+| [Eviscerator Chainblade](../weapons/eviscerator.md) | — | — | 1d10+22 R | 5 | — | — | [Tearing](../qualities/tearing-quality.md), [Unbalanced](../qualities/unbalanced-quality.md) |
 | [Lascannon](../weapons/lascannon.md) | 300m | S/–/– | 6d10+12 E | 10 | X | X | — |
-| [Multi-Melta](../weapons/multi-melta.md) | 60m | S/–/– | 4d10+8 E | 13 | X | X | Blast (1) |
-| [Plasma Cannon](../weapons/plasma-cannon.md) | 150m | S/–/– | 2d10+13 E | 10 | X | X | Volatile, Blast (1) |
-| Twin-Linked [Plasma Gun](../weapons/plasma-gun.md) | 100m | S/2/– | 1d10+11 E | 8 | X | X | Volatile, Twin-Linked |
-| Twin-Linked [Meltagun](../weapons/meltagun.md) | 20m | S/–/– | 2d10+10 E | 13 | X | X | Twin-Linked |
-| Twin-Linked [Flamer](../weapons/flamer.md) | 20m | S/–/– | 2d10+4 E | 3 | X | X | Flame, Twin-Linked |
+| [Multi-Melta](../weapons/multi-melta.md) | 60m | S/–/– | 4d10+8 E | 13 | X | X | [Blast](../qualities/blast-quality.md) (1) |
+| [Plasma Cannon](../weapons/plasma-cannon.md) | 150m | S/–/– | 2d10+13 E | 10 | X | X | [Volatile](../qualities/volatile-quality.md), [Blast](../qualities/blast-quality.md) (1) |
+| Twin-Linked [Plasma Gun](../weapons/plasma-gun.md) | 100m | S/2/– | 1d10+11 E | 8 | X | X | [Volatile](../qualities/volatile-quality.md), [Twin-Linked](../qualities/twin-linked-quality.md) |
+| Twin-Linked [Meltagun](../weapons/meltagun.md) | 20m | S/–/– | 2d10+10 E | 13 | X | X | [Twin-Linked](../qualities/twin-linked-quality.md) |
+| Twin-Linked [Flamer](../weapons/flamer.md) | 20m | S/–/– | 2d10+4 E | 3 | X | X | [Flame](../qualities/flame-quality.md), [Twin-Linked](../qualities/twin-linked-quality.md) |
 
 #### Special rules
 

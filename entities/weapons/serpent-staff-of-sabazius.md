@@ -3,7 +3,7 @@ title: "Serpent Staff of Sabazius"
 slug: serpent-staff-of-sabazius
 type: weapon
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dw]
 tags: [weapon, line-dw]
 sources:
@@ -17,7 +17,7 @@ class: ["Melee (Force)"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DW The Emperor's Chosen | 49 | official | Melee (Force) | – | – | 1d10+13 I | 0 | – | – | Balanced, Special | 5 kg | 55 | Famed |
+| DW The Emperor's Chosen | 49 | official | Melee (Force) | – | – | 1d10+13 I | 0 | – | – | [Balanced](../qualities/balanced-quality.md), Special | 5 kg | 55 | Famed |
 
 ## Description
 

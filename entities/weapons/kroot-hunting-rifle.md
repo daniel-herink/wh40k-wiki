@@ -19,9 +19,9 @@ class: ["Basic", "\u2020"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT Tau Character Guide | 29 | official | Basic | 150m | S/–/– | 1d10+5 E | 3 | 8 | Full | Accurate | 4 kg | Extremely Rare |
+| RT Tau Character Guide | 29 | official | Basic | 150m | S/–/– | 1d10+5 E | 3 | 8 | Full | [Accurate](../qualities/accurate-quality.md) | 4 kg | Extremely Rare |
 | RT Into the Storm | 147 | official | † | † | † | † | † | † | † | † | † | † |
-| DW Mark of the Xenos | 11 | official | Basic | 150m | S/–/– | 1d10+5 E | 3 | 8 | Full | Accurate | — | — |
+| DW Mark of the Xenos | 11 | official | Basic | 150m | S/–/– | 1d10+5 E | 3 | 8 | Full | [Accurate](../qualities/accurate-quality.md) | — | — |
 
 ## Description
 

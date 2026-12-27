@@ -3,7 +3,7 @@ title: "Exploratory Drone"
 slug: exploratory-drone
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [creature, tau-empire, line-dw]
 sources:
@@ -38,7 +38,7 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Pulse Carbine](../weapons/pulse-carbine.md) | Basic | 60m | S/–/3 | 2d10+2 E | 4 | 24 | Full | Gyro-Stabilised |
+| [Pulse Carbine](../weapons/pulse-carbine.md) | Basic | 60m | S/–/3 | 2d10+2 E | 4 | 24 | Full | [Gyro-Stabilised](../qualities/gyro-stabilised-quality.md) |
 
 ### Special rules
 

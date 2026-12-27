@@ -55,10 +55,10 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Agoniser](../weapons/agoniser.md) | Melee | — | — | 1d10+7 E | 6 | — | — | Flexible, Power Field, Tearing, Shocking |
-| [venomblade](../weapons/venomblade.md) | Melee | — | — | 1d10+8 R | 2 | — | — | Felling [2], Toxic [4] |
-| [blast pistol](../weapons/blast-pistol.md) | Pistol | 20m | S/–/– | 2d10+7 E | 4 | 6 | 3 Full | Lance |
-| Eldar [plasma grenades](../gear/grenades-and-missiles.md#eldar-plasma-grenade) | Thrown | 12m | S/–/– | 1d10+6 E | 4 | 1 | — | Blast [4], Shocking |
+| [Agoniser](../weapons/agoniser.md) | Melee | — | — | 1d10+7 E | 6 | — | — | [Flexible](../qualities/flexible-quality.md), [Power Field](../qualities/power-field-quality.md), [Tearing](../qualities/tearing-quality.md), [Shocking](../qualities/shocking-quality.md) |
+| [venomblade](../weapons/venomblade.md) | Melee | — | — | 1d10+8 R | 2 | — | — | [Felling](../qualities/felling-quality.md) [2], [Toxic](../qualities/toxic-quality.md) [4] |
+| [blast pistol](../weapons/blast-pistol.md) | Pistol | 20m | S/–/– | 2d10+7 E | 4 | 6 | 3 Full | [Lance](../qualities/lance-quality.md) |
+| Eldar [plasma grenades](../gear/grenades-and-missiles.md#eldar-plasma-grenade) | Thrown | 12m | S/–/– | 1d10+6 E | 4 | 1 | — | [Blast](../qualities/blast-quality.md) [4], [Shocking](../qualities/shocking-quality.md) |
 
 #### Special rules
 
@@ -137,15 +137,15 @@ _Source: OW Enemies of the Imperium, p. 78–79_
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Blast Pistol](../weapons/blast-pistol.md) | Pistol | 20m | S/–/– | 2d10+7 (E) | 4 | 6 | 3 Full | Lance |
-| [Venomblade](../weapons/venomblade.md) | Melee | — | — | 1d10+12 (E) | 2 | — | — | Felling (2), Toxic (2) |
-| Eldar Plasma Grenade | Thrown | 12m | — | 1d10+8 (E) | 8 | 1 | — | Blast (4), Shocking |
+| [Blast Pistol](../weapons/blast-pistol.md) | Pistol | 20m | S/–/– | 2d10+7 (E) | 4 | 6 | 3 Full | [Lance](../qualities/lance-quality.md) |
+| [Venomblade](../weapons/venomblade.md) | Melee | — | — | 1d10+12 (E) | 2 | — | — | [Felling](../qualities/felling-quality.md) (2), [Toxic](../qualities/toxic-quality.md) (2) |
+| Eldar Plasma Grenade | Thrown | 12m | — | 1d10+8 (E) | 8 | 1 | — | [Blast](../qualities/blast-quality.md) (4), [Shocking](../qualities/shocking-quality.md) |
 
 #### Special rules
 
 **Ghostplate:** The cunningly constructed armour favoured by many Archons includes an integrated force field, operating by principles beyond the grasp of the Adeptus Mechanicus. An individual wearing Ghostplate benefits from a force field with a Protection Rating of 20 that Overloads on a result of 1–5.
 
-**Master of Pain:** An Archon who scores three degrees of success or higher in a Ballistic or Weapon Skill test gains the Crippling (X) quality for the attack, with X equal to the number of degrees of success.
+**Master of Pain:** An Archon who scores three degrees of success or higher in a Ballistic or Weapon Skill test gains the [Crippling](../qualities/crippling-quality.md) (X) quality for the attack, with X equal to the number of degrees of success.
 
 _Source: DH2 Enemies Without, p. 115_
 

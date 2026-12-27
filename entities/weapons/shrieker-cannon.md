@@ -3,7 +3,7 @@ title: "Shrieker Cannon"
 slug: shrieker-cannon
 type: weapon
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt]
 tags: [weapon, line-rt, fan-made]
 authority: fan
@@ -20,7 +20,7 @@ class: ["Heavy"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| RT The Fringe is Yours | 133 | fan | Heavy | 110m | -/-/6 | 2d10+5R | 8 | 200 | 3 Full | Reliable, Toxic | Extremely Rare |
+| RT The Fringe is Yours | 133 | fan | Heavy | 110m | -/-/6 | 2d10+5R | 8 | 200 | 3 Full | [Reliable](../qualities/reliable-quality.md), [Toxic](../qualities/toxic-quality.md) | Extremely Rare |
 
 ## Description
 

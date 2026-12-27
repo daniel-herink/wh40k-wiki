@@ -42,7 +42,7 @@ sources:
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
 | Implanted Mono-Talons | Melee | 1d10+9 (R) | 2 | — |
-| Implanted Neural Whip | Melee | 1d10+6 (I) | 0 | Shocking |
+| Implanted Neural Whip | Melee | 1d10+6 (I) | 0 | [Shocking](../qualities/shocking-quality.md) |
 
 ### Special rules
 

@@ -43,8 +43,8 @@ sources:
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| Femurspur | Basic | 1d10+6 (R) | 0 | Primitive (8), Unbalanced |
-| Tumorous Horns | Melee | 1d10+4 (I) | 0 | Primitive (7) |
+| Femurspur | Basic | 1d10+6 (R) | 0 | [Primitive](../qualities/primitive-quality.md) (8), [Unbalanced](../qualities/unbalanced-quality.md) |
+| Tumorous Horns | Melee | 1d10+4 (I) | 0 | [Primitive](../qualities/primitive-quality.md) (7) |
 
 ### Special rules
 

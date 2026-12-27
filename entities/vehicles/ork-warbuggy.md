@@ -44,8 +44,8 @@ sources:
 
 | Weapon | Mounting | Facing | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|---|
-| [Twin-linked Big Shoota](../weapons/big-shoota.md) † | Gunner-operated | All | 80m | S/3/10 | 1d10+6 I | 1 | 200 | Full | Inaccurate, Twin-linked, Unreliable |
-| [Twin-linked Rokkit-launcha](../weapons/rokkit-launcha.md) † | Gunner-operated | All | 120m | S/–/– | 3d10+5 X | 6 | 20 | Full | Inaccurate, Twin-linked, Unreliable |
+| [Twin-linked Big Shoota](../weapons/big-shoota.md) † | Gunner-operated | All | 80m | S/3/10 | 1d10+6 I | 1 | 200 | Full | [Inaccurate](../qualities/inaccurate-quality.md), [Twin-linked](../qualities/twin-linked-quality.md), [Unreliable](../qualities/unreliable-quality.md) |
+| [Twin-linked Rokkit-launcha](../weapons/rokkit-launcha.md) † | Gunner-operated | All | 120m | S/–/– | 3d10+5 X | 6 | 20 | Full | [Inaccurate](../qualities/inaccurate-quality.md), [Twin-linked](../qualities/twin-linked-quality.md), [Unreliable](../qualities/unreliable-quality.md) |
 
 † Choose one.
 
@@ -87,9 +87,9 @@ _Source: RT Warpstorm 1: The Frozen Reaches, p. 67_
 
 | Weapon | Mounting | Facing | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|---|
-| [Big shootas](../weapons/big-shoota.md) † | Pintle | Front | 120m | –/–/10 | 2d10+5 I | 2 | 120 | Full | Inaccurate, Unreliable, Twin-Linked |
-| [Rokkit launcha](../weapons/rokkit-launcha.md) † | Pintle | Front | 150m | S/–/– | 3d10+6 X | 9 | 1 | Half | Inaccurate, Unreliable, Twin-Linked |
-| Skorcha † | Pintle | Front | 30m | S/–/– | 1d10+7 E | 3 | — | — | Flame, Spray, Unreliable |
+| [Big shootas](../weapons/big-shoota.md) † | Pintle | Front | 120m | –/–/10 | 2d10+5 I | 2 | 120 | Full | [Inaccurate](../qualities/inaccurate-quality.md), [Unreliable](../qualities/unreliable-quality.md), [Twin-Linked](../qualities/twin-linked-quality.md) |
+| [Rokkit launcha](../weapons/rokkit-launcha.md) † | Pintle | Front | 150m | S/–/– | 3d10+6 X | 9 | 1 | Half | [Inaccurate](../qualities/inaccurate-quality.md), [Unreliable](../qualities/unreliable-quality.md), [Twin-Linked](../qualities/twin-linked-quality.md) |
+| Skorcha † | Pintle | Front | 30m | S/–/– | 1d10+7 E | 3 | — | — | [Flame](../qualities/flame-quality.md), [Spray](../qualities/spray-quality.md), [Unreliable](../qualities/unreliable-quality.md) |
 
 † Pintle-mounted weapon (choose one of the following).
 

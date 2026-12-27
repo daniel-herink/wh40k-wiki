@@ -3,7 +3,7 @@ title: "Ork Loota"
 slug: ork-loota
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw, ow]
 tags: [creature, orks, line-dw, line-ow]
 sources:
@@ -51,8 +51,8 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Deffgun](../weapons/deffgun.md) | Heavy | 90m | S/4/8 | 1d10+10 I | 2 | 50 | 2 Full | Innacurate, Storm |
-| [choppa](../weapons/choppa.md) | Melee | — | — | 1d10+7 R | 2 | — | — | Tearing, Unbalanced |
+| [Deffgun](../weapons/deffgun.md) | Heavy | 90m | S/4/8 | 1d10+10 I | 2 | 50 | 2 Full | [Innacurate](../qualities/inaccurate-quality.md), [Storm](../qualities/storm-quality.md) |
+| [choppa](../weapons/choppa.md) | Melee | — | — | 1d10+7 R | 2 | — | — | [Tearing](../qualities/tearing-quality.md), [Unbalanced](../qualities/unbalanced-quality.md) |
 
 _Source: DW Ark of Lost Souls, p. 122_
 
@@ -92,11 +92,11 @@ _Source: DW Ark of Lost Souls, p. 122_
 
 | Weapon | Class | Range | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| [Deffgun](../weapons/deffgun.md) | Heavy | 90m | Special | 1d5 | 50 | 1d5 Full | Inaccurate, Special |
+| [Deffgun](../weapons/deffgun.md) | Heavy | 90m | Special | 1d5 | 50 | 1d5 Full | [Inaccurate](../qualities/inaccurate-quality.md), Special |
 
 #### Special rules
 
-**Other weapons:** Any single weapon of the GM’s choice gains the Unreliable Quality if it does not already possess it.
+**Other weapons:** Any single weapon of the GM’s choice gains the [Unreliable](../qualities/unreliable-quality.md) Quality if it does not already possess it.
 
 **Deffgun:** Deffguns are unique constructions, cobbled together by Meks from the wide assortment of weapons acquired by Lootas. The effect of a pull on a deffgun’s trigger is unpredictable. Each Round after a Loota selects his target, roll 1d10. On a 1, the Loota makes a Standard Ranged Attack, on a 2-5, the weapon fires a Semi-Auto burst with a value equal to the roll, and on a 6-10 the weapon fires the indicated number of shots in a Full Auto burst. A successful attack inflicts Xd10 I Damage with a Penetration of X, where X is equal to 1d5–1 (to a minimum of 0).
 

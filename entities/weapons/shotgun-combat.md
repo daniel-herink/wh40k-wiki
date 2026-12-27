@@ -17,7 +17,7 @@ class: ["Basic"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH2 Core Rulebook | 154 | official | Basic | 30m | S/3/– | 1d10+4 I | 0 | 18 | Full | Scatter | 6.5 kg | Scarce |
+| DH2 Core Rulebook | 154 | official | Basic | 30m | S/3/– | 1d10+4 I | 0 | 18 | Full | [Scatter](../qualities/scatter-quality.md) | 6.5 kg | Scarce |
 
 ## Description
 

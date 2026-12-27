@@ -3,7 +3,7 @@ title: "Broken Spear"
 slug: broken-spear
 type: weapon
 created: 2026-12-22
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dw]
 tags: [weapon, line-dw]
 sources:
@@ -18,8 +18,8 @@ class: ["Melee", "Thrown"]
 
 | Source | Page | Authority | Mode | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DW The Emperor's Chosen | 42 | official | Melee | Melee | – | – | 1d10+8 E | 7 | – | – | Power Field, Special | 8 kg | 65 | Hero |
-| DW The Emperor's Chosen | 42 | official | Thrown | Thrown | SBx3m | S/–/– | 1d10+8 E | 7 | – | – | Power Field, Special | 8 kg | 65 | Hero |
+| DW The Emperor's Chosen | 42 | official | Melee | Melee | – | – | 1d10+8 E | 7 | – | – | [Power Field](../qualities/power-field-quality.md), Special | 8 kg | 65 | Hero |
+| DW The Emperor's Chosen | 42 | official | Thrown | Thrown | SBx3m | S/–/– | 1d10+8 E | 7 | – | – | [Power Field](../qualities/power-field-quality.md), Special | 8 kg | 65 | Hero |
 
 ## Description
 

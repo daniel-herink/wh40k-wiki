@@ -19,8 +19,8 @@ class: ["Crisis", "Melee"]
 
 | Source | Page | Authority | Mode | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT Tau Character Guide (as “Fusion Blade”) | 36 | official | — | Melee | – | – | 2d10+8 E | 12 | – | – | Unstable | 10 kg | Unique |
-| RT Fear and Loathing 1.5.2 (as “Fusion Blade”) | 81 | fan | – | Crisis | Melee | – | 2d10+12E | 24 | — | — | Fast, Power Outage | — | Extremely Rare |
+| RT Tau Character Guide (as “Fusion Blade”) | 36 | official | — | Melee | – | – | 2d10+8 E | 12 | – | – | [Unstable](../qualities/unstable-quality.md) | 10 kg | Unique |
+| RT Fear and Loathing 1.5.2 (as “Fusion Blade”) | 81 | fan | – | Crisis | Melee | – | 2d10+12E | 24 | — | — | [Fast](../qualities/fast-quality.md), Power Outage | — | Extremely Rare |
 
 ## Mounted on
 

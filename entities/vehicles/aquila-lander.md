@@ -87,9 +87,9 @@ _Source: RT Into the Storm, p. 181_
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Autocannon](../weapons/autocannon.md) † | Heavy | 300m | S/3/– | 3d10+8 (I) | 6 | 48 | 2 Full | Reliable |
-| [Heavy Bolter](../weapons/heavy-bolter.md) † | Heavy | 150m | –/–/6 | 1d10+8 (X) | 5 | 120 | 2 Full | Tearing |
-| [Multi-Laser](../weapons/multi-laser.md) † | Heavy | 150m | –/–/5 | 2d10+10 (E) | 2 | 100 | 2 Full | Reliable |
+| [Autocannon](../weapons/autocannon.md) † | Heavy | 300m | S/3/– | 3d10+8 (I) | 6 | 48 | 2 Full | [Reliable](../qualities/reliable-quality.md) |
+| [Heavy Bolter](../weapons/heavy-bolter.md) † | Heavy | 150m | –/–/6 | 1d10+8 (X) | 5 | 120 | 2 Full | [Tearing](../qualities/tearing-quality.md) |
+| [Multi-Laser](../weapons/multi-laser.md) † | Heavy | 150m | –/–/5 | 2d10+10 (E) | 2 | 100 | 2 Full | [Reliable](../qualities/reliable-quality.md) |
 
 † An Aquila Lander has one of the following hull-mounted weapons.
 
@@ -97,7 +97,7 @@ _Source: RT Into the Storm, p. 181_
 
 **Aerospace Vehicle:** An Aquila Lander can reach Orbital Altitude.
 
-**Ceramite Hull:** Designed to leave and re-enter the atmosphere very quickly, the Aquila’s ceramite plating makes it more resistant to heat-based weaponry. Attacks made against it with weapons with the Melta quality do not benefit from that quality.
+**Ceramite Hull:** Designed to leave and re-enter the atmosphere very quickly, the Aquila’s ceramite plating makes it more resistant to heat-based weaponry. Attacks made against it with weapons with the [Melta](../qualities/melta-quality.md) quality do not benefit from that quality.
 
 ### Description
 

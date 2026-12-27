@@ -3,7 +3,7 @@ title: "Commander Flamewing"
 slug: commander-flamewing
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [npc, tau-empire, line-dw]
 sources:
@@ -40,9 +40,9 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Special |
 |---|---|---|---|---|---|---|
-| Airbursting Fragmentation Launcher | — | 60m | S/–/– | 1d10+5 X | 4 | Arm Weapon Mounting, Blast [5], Devastating [2] |
+| Airbursting Fragmentation Launcher | — | 60m | S/–/– | 1d10+5 X | 4 | Arm Weapon Mounting, [Blast](../qualities/blast-quality.md) [5], [Devastating](../qualities/devastating-quality.md) [2] |
 | [missile pod](../weapons/missile-pod-tau-battlesuit.md) | Mounted | 90m | S/2/– | 2d10+6 X | 5 | — |
-| [plasma rifle](../weapons/plasma-rifle-tau-battlesuit.md) | — | 90m | S/2/– | 2d10+9 E | 8 | Arm Weapon Mounting, Tearing |
+| [plasma rifle](../weapons/plasma-rifle-tau-battlesuit.md) | — | 90m | S/2/– | 2d10+9 E | 8 | Arm Weapon Mounting, [Tearing](../qualities/tearing-quality.md) |
 
 ### Special rules
 

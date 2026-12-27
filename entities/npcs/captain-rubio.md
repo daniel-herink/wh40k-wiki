@@ -36,7 +36,7 @@ sources:
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
 | Xeno-las pistol | 40m | S/3/– | 1d10+3 E | 2 | 12 | Half | — |
-| [power sword](../weapons/power-sword.md) | — | — | 1d10+8 E | 6 | — | — | Balanced, Power Field |
+| [power sword](../weapons/power-sword.md) | — | — | 1d10+8 E | 6 | — | — | [Balanced](../qualities/balanced-quality.md), [Power Field](../qualities/power-field-quality.md) |
 
 _Includes Strength Bonus._
 

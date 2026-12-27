@@ -3,7 +3,7 @@ title: "Star of Chaos"
 slug: star-of-chaos
 type: weapon
 created: 2026-12-22
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [bc]
 tags: [weapon, line-bc]
 sources:
@@ -18,8 +18,8 @@ class: ["Heavy", "Melee"]
 
 | Source | Page | Authority | Mode | Class | Range | RoF | Dam | Pen | Special |
 |---|---|---|---|---|---|---|---|---|---|
-| BC Tome of Decay | 56 | official | Melee | Melee | – | – | 2d10 I | 4 | Felling (4), Power Field, Shocking, Unwieldy |
-| BC Tome of Decay | 56 | official | Ranged | Heavy | 20m | S/–/– | 2d10 I | 4 | Blast (6), Felling (4), Shocking |
+| BC Tome of Decay | 56 | official | Melee | Melee | – | – | 2d10 I | 4 | [Felling](../qualities/felling-quality.md) (4), [Power Field](../qualities/power-field-quality.md), [Shocking](../qualities/shocking-quality.md), [Unwieldy](../qualities/unwieldy-quality.md) |
+| BC Tome of Decay | 56 | official | Ranged | Heavy | 20m | S/–/– | 2d10 I | 4 | [Blast](../qualities/blast-quality.md) (6), [Felling](../qualities/felling-quality.md) (4), [Shocking](../qualities/shocking-quality.md) |
 
 ## Description
 

@@ -3,7 +3,7 @@ title: "Boarding Gun"
 slug: boarding-gun
 type: weapon
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -17,7 +17,7 @@ class: ["Basic"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT Hostile Acquisitions | 50 | official | Basic | 30m | S/3/– | 1d10+5 I | 1 | 3 | 2 Full | Inaccurate, Reliable, Scatter | 6 kg | Scarce |
+| RT Hostile Acquisitions | 50 | official | Basic | 30m | S/3/– | 1d10+5 I | 1 | 3 | 2 Full | [Inaccurate](../qualities/inaccurate-quality.md), [Reliable](../qualities/reliable-quality.md), [Scatter](../qualities/scatter-quality.md) | 6 kg | Scarce |
 
 ## Description
 

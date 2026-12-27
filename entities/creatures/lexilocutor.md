@@ -40,8 +40,8 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| Binary Las Pistol | Pistol | 30m | S/2/– | 1d10+2 (E) | 0 | 30 | Half | Reliable, Twin Linked |
-| [Power Sword](../weapons/power-sword.md) | Melee | — | — | 1d10+9 (E) | 5 | — | — | Balanced, Power Field |
+| Binary Las Pistol | Pistol | 30m | S/2/– | 1d10+2 (E) | 0 | 30 | Half | [Reliable](../qualities/reliable-quality.md), [Twin Linked](../qualities/twin-linked-quality.md) |
+| [Power Sword](../weapons/power-sword.md) | Melee | — | — | 1d10+9 (E) | 5 | — | — | [Balanced](../qualities/balanced-quality.md), [Power Field](../qualities/power-field-quality.md) |
 
 ### Special rules
 

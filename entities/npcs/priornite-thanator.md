@@ -3,7 +3,7 @@ title: "Priornite Thanator"
 slug: priornite-thanator
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [npc, daemons-of-nurgle, line-bc]
 sources:
@@ -42,7 +42,7 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Plague-Cauldron Staff | 2d10+5 | 5 | Decay [1] [see page 42], Force |
+| Plague-Cauldron Staff | 2d10+5 | 5 | Decay [1] [see page 42], [Force](../qualities/force-quality.md) |
 
 _Source: BC Tome of Decay, p. 117_
 

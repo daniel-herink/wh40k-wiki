@@ -35,8 +35,8 @@ sources:
 | Weapon | Mounting | Facing | Class | Range | RoF | Damage | Pen | Clip | Special |
 |---|---|---|---|---|---|---|---|---|---|
 | [Autocannon](../weapons/autocannon.md) | Gunner-operated | Front | Heavy | 300m | S/2/5 | 4d10+5 I | 4 | 200 | — |
-| [Twin-linked lascannon](../weapons/lascannon.md) | Gunner-operated | Front | Heavy | 300m | S/–/– | 6d10+10 E | 10 | 30 | Twin-linked |
-| Bomb Rack | Commander-operated | Down | — | 30m | S/–/– | 3d10+10 X | 6 | 1 | Blast [15] |
+| [Twin-linked lascannon](../weapons/lascannon.md) | Gunner-operated | Front | Heavy | 300m | S/–/– | 6d10+10 E | 10 | 30 | [Twin-linked](../qualities/twin-linked-quality.md) |
+| Bomb Rack | Commander-operated | Down | — | 30m | S/–/– | 3d10+10 X | 6 | 1 | [Blast](../qualities/blast-quality.md) [15] |
 
 ### Special rules
 

@@ -34,7 +34,7 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Leach Teeth | 2d5+1 R | 1 | Tearing |
+| Leach Teeth | 2d5+1 R | 1 | [Tearing](../qualities/tearing-quality.md) |
 
 ### Special rules
 

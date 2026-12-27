@@ -3,7 +3,7 @@ title: "Stormboy"
 slug: stormboy
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [ow]
 tags: [creature, orks, line-ow]
 sources:
@@ -40,8 +40,8 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Slugga](../weapons/slugga.md) | Pistol | 20m | S/3/– | 1d10+4 I | 0 | 18 | Full | Inaccurate, Unreliable |
-| [choppa](../weapons/choppa.md) | Melee | — | — | 1d10+7 R | 2 | — | — | Tearing, Unbalanced |
+| [Slugga](../weapons/slugga.md) | Pistol | 20m | S/3/– | 1d10+4 I | 0 | 18 | Full | [Inaccurate](../qualities/inaccurate-quality.md), [Unreliable](../qualities/unreliable-quality.md) |
+| [choppa](../weapons/choppa.md) | Melee | — | — | 1d10+7 R | 2 | — | — | [Tearing](../qualities/tearing-quality.md), [Unbalanced](../qualities/unbalanced-quality.md) |
 
 ### Special rules
 

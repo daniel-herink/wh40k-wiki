@@ -3,7 +3,7 @@ title: "Lightning Storm"
 slug: lightning-storm
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh1]
 tags: [psychic-power, ascended-powers, line-dh1]
 sources:
@@ -28,7 +28,7 @@ Discipline: [Ascended Powers](../psychic-disciplines/ascended-powers.md)
 
 ### Dark Heresy (1st ed.)
 
-With charged air and the stench of ozone, the psyker reaches into the warp and lets forth a blast of etheric lightning. Bolts arc in all directions, striking all those the psyker chooses. Every opponent of the psyker’s choice within the range of the power is targeted by a shooting attack doing 2d10+10 Energy damage with a Penetration of 5 and the Shocking Quality.
+With charged air and the stench of ozone, the psyker reaches into the warp and lets forth a blast of etheric lightning. Bolts arc in all directions, striking all those the psyker chooses. Every opponent of the psyker’s choice within the range of the power is targeted by a shooting attack doing 2d10+10 Energy damage with a Penetration of 5 and the [Shocking](../qualities/shocking-quality.md) Quality.
 
 Overbleed: For every 2 points by which the psyker exceeds the threshold, he may extend the range of Lightning Storm by 1 metre.
 

@@ -3,7 +3,7 @@ title: "Graviton Gun"
 slug: graviton-gun
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh1, rt, dh2]
 tags: [weapon, line-dh1, line-rt, line-dh2]
 sources:
@@ -21,11 +21,11 @@ class: ["Basic", "Exotic", "Heavy"]
 
 | Source | Page | Authority | Mode | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 The Inquisitor's Handbook | 135 | official | — | Exotic | 30m | S/–/– | special | — | 3 | 2 Full | Blast (5) | 5 kg | 3,500 | Very Rare |
-| RT Core Rulebook | 129 | official | — | Basic | 30m | S/–/– | Special | — | 3 | 2 Full | Blast (5) | 5 kg | — | Near Unique |
-| DH2 Core Rulebook | 154 | official | — | Basic | 30m | S/3/– | 1d10+6 I | 8 | 9 | 2 Full | Concussive (2), Graviton | 6 kg | — | Extremely Rare |
-| RT The Fringe is Yours | 95 | fan | – | Heavy | 30m | S/-/- | – | – | — | — | Concussive, Graviton Wave, Blast (5), Haywire | — | — | Near Unique |
-| RT The Fringe is Yours | 124 | fan | – | Heavy | 30m | S/-/- | – | – | 3 | 2 Full | Blast (5), Concussive, Graviton Wave, Haywire | — | — | Near Unique |
+| DH1 The Inquisitor's Handbook | 135 | official | — | Exotic | 30m | S/–/– | special | — | 3 | 2 Full | [Blast](../qualities/blast-quality.md) (5) | 5 kg | 3,500 | Very Rare |
+| RT Core Rulebook | 129 | official | — | Basic | 30m | S/–/– | Special | — | 3 | 2 Full | [Blast](../qualities/blast-quality.md) (5) | 5 kg | — | Near Unique |
+| DH2 Core Rulebook | 154 | official | — | Basic | 30m | S/3/– | 1d10+6 I | 8 | 9 | 2 Full | [Concussive](../qualities/concussive-quality.md) (2), [Graviton](../qualities/graviton-quality.md) | 6 kg | — | Extremely Rare |
+| RT The Fringe is Yours | 95 | fan | – | Heavy | 30m | S/-/- | – | – | — | — | [Concussive](../qualities/concussive-quality.md), [Graviton Wave](../qualities/graviton-wave-quality.md), [Blast](../qualities/blast-quality.md) (5), [Haywire](../qualities/haywire-quality.md) | — | — | Near Unique |
+| RT The Fringe is Yours | 124 | fan | – | Heavy | 30m | S/-/- | – | – | 3 | 2 Full | [Blast](../qualities/blast-quality.md) (5), [Concussive](../qualities/concussive-quality.md), [Graviton Wave](../qualities/graviton-wave-quality.md), [Haywire](../qualities/haywire-quality.md) | — | — | Near Unique |
 
 ## Description
 

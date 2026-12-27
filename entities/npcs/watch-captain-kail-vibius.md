@@ -3,7 +3,7 @@ title: "Watch Captain Kail Vibius"
 slug: watch-captain-kail-vibius
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [npc, people-of-the-imperium, line-dw]
 sources:
@@ -38,8 +38,8 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Master crafted Power Axe | 1d10+20 E | 6 | Unbalanced, Power Field, signature wargear |
-| [Storm Shield](../weapons/storm-shield.md) | 1d10+12 I | 0 | Defensive, -20 to hit |
+| Master crafted Power Axe | 1d10+20 E | 6 | [Unbalanced](../qualities/unbalanced-quality.md), [Power Field](../qualities/power-field-quality.md), signature wargear |
+| [Storm Shield](../weapons/storm-shield.md) | 1d10+12 I | 0 | [Defensive](../qualities/defensive-quality.md), -20 to hit |
 
 ### Special rules
 

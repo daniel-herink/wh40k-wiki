@@ -32,16 +32,16 @@ sources:
 
 **Gear:** Backpack, entrenching tool, micro-bead, The Imperial Infantryman’s Uplifting Primer
 
-**Weapons:** Common Craftsmanship Chainsword, Common Craftsmanship Hellpistol, Common Craftsmanship Hellgun w/ Melee Attachment, Common Craftsmanship Combat Knife/Bayonet, 2 Krak Grenades, 2 Frag Grenades
+**Weapons:** [Common Craftsmanship](../qualities/craftsmanship.md) Chainsword, Common Craftsmanship Hellpistol, Common Craftsmanship Hellgun w/ Melee Attachment, Common Craftsmanship Combat Knife/Bayonet, 2 Krak Grenades, 2 Frag Grenades
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| Common Craftsmanship [Chainsword](../weapons/chainsword.md) | — | — | 1d10+6 R | 2 | — | — | Balanced, Tearing, +10 to Parry |
+| Common Craftsmanship [Chainsword](../weapons/chainsword.md) | — | — | 1d10+6 R | 2 | — | — | [Balanced](../qualities/balanced-quality.md), [Tearing](../qualities/tearing-quality.md), +10 to Parry |
 | Common Craftsmanship Hellpistol | 35m | S/2/– | 1d10+3 E | 3 | 20 | 2 Full | — |
 | Common Craftsmanship Hellgun w/ Melee Attachment | 110m | S/3/– | 1d10+4 E | 3 | 40 | 3 Full | — |
-| Common Craftsmanship Combat Knife/Bayonet | 3m | — | 1d5+4 R | 2 | — | — | Balanced, Mono |
+| Common Craftsmanship Combat Knife/Bayonet | 3m | — | 1d5+4 R | 2 | — | — | [Balanced](../qualities/balanced-quality.md), Mono |
 | [Krak Grenades](../gear/grenades-and-missiles.md#krak-grenade) | — | — | 2d10+4 X | 6 | — | — | SBx3m |
-| [Frag Grenades](../gear/grenades-and-missiles.md#frag-grenade) | — | — | 2d10 X | 0 | — | — | SBx3, Blast (4) |
+| [Frag Grenades](../gear/grenades-and-missiles.md#frag-grenade) | — | — | 2d10 X | 0 | — | — | SBx3, [Blast](../qualities/blast-quality.md) (4) |
 
 _Includes Strength Bonus._
 

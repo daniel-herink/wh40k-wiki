@@ -38,7 +38,7 @@ sources:
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| Servo-lifter | Melee | 2d10+16 I | 4 | Unwieldy |
+| Servo-lifter | Melee | 2d10+16 I | 4 | [Unwieldy](../qualities/unwieldy-quality.md) |
 
 ### Special rules
 

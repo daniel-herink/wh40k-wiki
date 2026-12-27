@@ -40,8 +40,8 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Lasgun](../weapons/lasgun.md) | Basic | 100m | S/3/– | 1d10+3 (E) | 0 | 60 | 1 Full | Reliable |
-| [Great Weapon](../weapons/great-weapon.md) | Melee | — | — | 2d10+3 (R) | 0 | — | — | Unbalanced |
+| [Lasgun](../weapons/lasgun.md) | Basic | 100m | S/3/– | 1d10+3 (E) | 0 | 60 | 1 Full | [Reliable](../qualities/reliable-quality.md) |
+| [Great Weapon](../weapons/great-weapon.md) | Melee | — | — | 2d10+3 (R) | 0 | — | — | [Unbalanced](../qualities/unbalanced-quality.md) |
 
 _Source: DH2 Core Rulebook, p. 440_
 

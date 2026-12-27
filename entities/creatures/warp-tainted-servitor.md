@@ -3,7 +3,7 @@ title: "Warp-tainted Servitor"
 slug: warp-tainted-servitor
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dh1]
 tags: [creature, tech-heresy-and-constructs, line-dh1]
 sources:
@@ -40,8 +40,8 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Special |
 |---|---|---|---|---|---|
-| Industrial metal shears | — | — | 1d10+10 R | — | Primitive |
-| gas-compression rivet gun | 15m | S/3/– | 1d10+8 I | 0 | Primitive |
+| Industrial metal shears | — | — | 1d10+10 R | — | [Primitive](../qualities/primitive-quality.md) |
+| gas-compression rivet gun | 15m | S/3/– | 1d10+8 I | 0 | [Primitive](../qualities/primitive-quality.md) |
 
 _Includes Strength Bonus._
 

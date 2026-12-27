@@ -3,7 +3,7 @@ title: "Prelate-at-Arms (OW)"
 slug: prelate-at-arms-ow
 type: ow-speciality
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [ow]
 tags: [speciality, advanced, line-ow]
 sources:
@@ -25,7 +25,7 @@ Only War [advanced speciality](specialities.md).
 
 **New Talents:** Either [Combat Formation](../talents/combat-formation.md) and [Weapon Training](../talents/weapon-training.md) (Bolt) or [Strength in the Creed](../talents/strength-in-the-creed.md)
 
-**Specialist Equipment:** Sanctified vestments, either Best Craftsmanship bolter or Good Craftsmanship power sword and Best Craftsmanship bolt pistol, book of scripture, laud hailer
+**Specialist Equipment:** Sanctified vestments, either [Best Craftsmanship](../qualities/craftsmanship.md) bolter or Good Craftsmanship power sword and Best Craftsmanship bolt pistol, book of scripture, laud hailer
 
 ## Specialist advances
 

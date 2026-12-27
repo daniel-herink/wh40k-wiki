@@ -3,7 +3,7 @@ title: "Theratryx"
 slug: theratryx
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [creature, beasts-and-monsters, line-dw]
 sources:
@@ -36,7 +36,7 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Talons | 1d10+5 R | 4 | Tearing |
+| Talons | 1d10+5 R | 4 | [Tearing](../qualities/tearing-quality.md) |
 
 _Source: DW The Emperor Protects, p. 51_
 

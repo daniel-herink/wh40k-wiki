@@ -3,7 +3,7 @@ title: "Scout (OW)"
 slug: scout-ow
 type: ow-speciality
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [ow]
 tags: [speciality, advanced, line-ow]
 sources:
@@ -25,7 +25,7 @@ Only War [advanced speciality](specialities.md).
 
 **New Talents:** Either [Sure Strike](../talents/sure-strike.md) and [Quick Draw](../talents/quick-draw.md) or [Ambush](../talents/ambush.md).
 
-**Specialist Equipment:** 4 smoke grenades, cameleoline cloak, magnoculars, Best Craftsmanship mono knife.
+**Specialist Equipment:** 4 smoke grenades, cameleoline cloak, magnoculars, [Best Craftsmanship](../qualities/craftsmanship.md) mono knife.
 
 ## Comrade advances
 
@@ -45,7 +45,7 @@ As long as the Scout’s Comrade is within Cohesion, the Scout gains a +10 bonus
 
 **Cost:** 400 xp
 
-Striking together, the Scout and his Comrade can quickly eliminate almost any lone infantry target without rustling a single leaf or letting a single scream slip out. As long as the Scout’s Comrade is within Cohesion, the next time the Scout makes a Melee Attack against an Unaware target, the attack inflicts an additional 1d10 Damage and gains the Concussive (2) Quality.
+Striking together, the Scout and his Comrade can quickly eliminate almost any lone infantry target without rustling a single leaf or letting a single scream slip out. As long as the Scout’s Comrade is within Cohesion, the next time the Scout makes a Melee Attack against an Unaware target, the attack inflicts an additional 1d10 Damage and gains the [Concussive](../qualities/concussive-quality.md) (2) Quality.
 
 _Source: OW Hammer of the Emperor, p. 75–78_
 

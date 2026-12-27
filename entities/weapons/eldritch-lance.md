@@ -3,7 +3,7 @@ title: "Eldritch Lance"
 slug: eldritch-lance
 type: weapon
 created: 2026-12-22
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [rt, dw]
 tags: [weapon, line-rt, line-dw]
 sources:
@@ -19,10 +19,10 @@ class: ["Basic", "Melee", "\u2013"]
 
 | Source | Page | Authority | Mode | Class | Range | RoF | Dam | Pen | Clip | Rld | Special |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| DW The Outer Reach | 125 | official | Ranged | Basic | 200m | S/–/– | 2d10+8 E | 8 | – | – | Accurate, Felling (1), Volatile |
-| DW The Outer Reach | 125 | official | Melee | Melee | — | — | 1d10+4 E | 6 | — | — | Felling (1), Power Field |
-| RT Fear and Loathing 1.5.2 | 97 | fan | – | Basic | 200m | S/-/- | 2d10+8E | 8 | — | — | Accurate, Felling, Volatile |
-| RT Fear and Loathing 1.5.2 | 97 | fan | Melee | – | – | – | 1d10+4E | 6 | — | — | Felling, Power Field |
+| DW The Outer Reach | 125 | official | Ranged | Basic | 200m | S/–/– | 2d10+8 E | 8 | – | – | [Accurate](../qualities/accurate-quality.md), [Felling](../qualities/felling-quality.md) (1), [Volatile](../qualities/volatile-quality.md) |
+| DW The Outer Reach | 125 | official | Melee | Melee | — | — | 1d10+4 E | 6 | — | — | [Felling](../qualities/felling-quality.md) (1), [Power Field](../qualities/power-field-quality.md) |
+| RT Fear and Loathing 1.5.2 | 97 | fan | – | Basic | 200m | S/-/- | 2d10+8E | 8 | — | — | [Accurate](../qualities/accurate-quality.md), [Felling](../qualities/felling-quality.md), [Volatile](../qualities/volatile-quality.md) |
+| RT Fear and Loathing 1.5.2 | 97 | fan | Melee | – | – | – | 1d10+4E | 6 | — | — | [Felling](../qualities/felling-quality.md), [Power Field](../qualities/power-field-quality.md) |
 
 ## Description
 

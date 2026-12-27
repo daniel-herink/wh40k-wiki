@@ -3,7 +3,7 @@ title: "Captain Makara De\u2019Soth"
 slug: captain-makara-desoth
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [rt]
 tags: [npc, people-of-the-imperium, line-rt]
 sources:
@@ -39,9 +39,9 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Chainaxe](../weapons/chain-axe.md) | Melee | — | — | 1d10+8 R | 2 | — | — | Tearing |
-| pitaxe | Melee | — | — | 1d10+5 R | 0 | — | — | Toxic |
-| shot-raker gun | Basic | 20m | S/–/2 | 2d10 I | 1 | 10 | Full | Scatter |
+| [Chainaxe](../weapons/chain-axe.md) | Melee | — | — | 1d10+8 R | 2 | — | — | [Tearing](../qualities/tearing-quality.md) |
+| pitaxe | Melee | — | — | 1d10+5 R | 0 | — | — | [Toxic](../qualities/toxic-quality.md) |
+| shot-raker gun | Basic | 20m | S/–/2 | 2d10 I | 1 | 10 | Full | [Scatter](../qualities/scatter-quality.md) |
 
 _Source: RT Twilight Crusade, p. 100_
 

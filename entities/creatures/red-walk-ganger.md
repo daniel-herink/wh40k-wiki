@@ -53,7 +53,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| [Sword](../weapons/sword.md) | Melee | 1d10+3 (R) | 0 | Balanced |
+| [Sword](../weapons/sword.md) | Melee | 1d10+3 (R) | 0 | [Balanced](../qualities/balanced-quality.md) |
 
 #### Special rules
 
@@ -96,7 +96,7 @@ _Source: DH2 Forgotten Gods, p. 46_
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| [Sword](../weapons/sword.md) | Melee | 1d10+3 (R) | 0 | Balanced |
+| [Sword](../weapons/sword.md) | Melee | 1d10+3 (R) | 0 | [Balanced](../qualities/balanced-quality.md) |
 
 #### Special rules
 

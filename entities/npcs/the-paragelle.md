@@ -3,7 +3,7 @@ title: "The Paragelle"
 slug: the-paragelle
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [npc, tech-heresy-and-constructs, line-dw]
 sources:
@@ -36,7 +36,7 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Bloodsong Axes | 2d10+25 R | 6 | Balanced, Felling, Tearing |
+| Bloodsong Axes | 2d10+25 R | 6 | [Balanced](../qualities/balanced-quality.md), [Felling](../qualities/felling-quality.md), [Tearing](../qualities/tearing-quality.md) |
 
 ### Special rules
 

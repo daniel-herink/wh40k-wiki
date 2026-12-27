@@ -41,16 +41,16 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| Improved Natural Weapons | — | — | — | — | 0 | — | — | Writhing tentacles: 1d10+4 I, Tearing, Toxic |
-| [Chainsword](../weapons/chainsword.md) | — | — | — | 1d10+6 R | 2 | — | — | Balanced, Tearing |
-| [Ripper Autopistol](../weapons/ripper-autopistol.md) | Pistol | 25m | S/–/6 | 1d10+2 | 3 | 50 | 2Full | Twin-linked, Tearing, Toxic |
-| [Hand Flamer](../weapons/hand-flamer.md) | Pistol | 10m | S/–/– | 1d10+4 E | 2 | 2 | 2Full | Flame |
+| Improved Natural Weapons | — | — | — | — | 0 | — | — | Writhing tentacles: 1d10+4 I, [Tearing](../qualities/tearing-quality.md), [Toxic](../qualities/toxic-quality.md) |
+| [Chainsword](../weapons/chainsword.md) | — | — | — | 1d10+6 R | 2 | — | — | [Balanced](../qualities/balanced-quality.md), [Tearing](../qualities/tearing-quality.md) |
+| [Ripper Autopistol](../weapons/ripper-autopistol.md) | Pistol | 25m | S/–/6 | 1d10+2 | 3 | 50 | 2Full | [Twin-linked](../qualities/twin-linked-quality.md), [Tearing](../qualities/tearing-quality.md), [Toxic](../qualities/toxic-quality.md) |
+| [Hand Flamer](../weapons/hand-flamer.md) | Pistol | 10m | S/–/– | 1d10+4 E | 2 | 2 | 2Full | [Flame](../qualities/flame-quality.md) |
 
 ### Special rules
 
 **See Tentacled Horror, below Mutations:** Zashlun’s body is extensively mutated, gaining the following benefits:
 
-- **Tentacled Horror:** Zashlun’s left arm is a mass of writhing, tentacles covered in barbed, venomous suckers. Zashlun gains the Improved Natural Weapons Trait, and when she uses a Full Attack Action to make two attacks with her natural weapons (as per the Swift Attack Talent), she doubles that to make four attacks instead. (If she uses Swift Attack with any other weapons, she makes two attacks as normal.) Zashlun may give any of her natural weapon attacks the Toxic quality at will.
+- **Tentacled Horror:** Zashlun’s left arm is a mass of writhing, tentacles covered in barbed, venomous suckers. Zashlun gains the Improved Natural Weapons Trait, and when she uses a Full Attack Action to make two attacks with her natural weapons (as per the Swift Attack Talent), she doubles that to make four attacks instead. (If she uses Swift Attack with any other weapons, she makes two attacks as normal.) Zashlun may give any of her natural weapon attacks the [Toxic](../qualities/toxic-quality.md) quality at will.
 
 **Sickeningly Agile:** Zashlun’s body (particularly her left arm) is sickeningly malleable, and her reactions are far faster than any normal person. Zashlun gains Unnatural Agility (x2), and has a +20 bonus to Climb, Grapple, and Swim Tests.
 

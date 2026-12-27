@@ -3,7 +3,7 @@ title: "Apsis Shield"
 slug: apsis-shield
 type: weapon
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -17,7 +17,7 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|
-| RT Faith and Coin | 90 | official | Melee | — | 1d5+2 | 0 | Defensive, Primitive | 4 kg | Scarce |
+| RT Faith and Coin | 90 | official | Melee | — | 1d5+2 | 0 | [Defensive](../qualities/defensive-quality.md), [Primitive](../qualities/primitive-quality.md) | 4 kg | Scarce |
 
 ## Description
 

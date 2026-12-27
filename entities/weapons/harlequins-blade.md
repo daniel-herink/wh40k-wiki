@@ -3,7 +3,7 @@ title: "Harlequin's Blade"
 slug: harlequins-blade
 type: weapon
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt]
 tags: [weapon, line-rt, fan-made]
 authority: fan
@@ -20,7 +20,7 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| RT The Fringe is Yours | 133 | fan | Melee | – | – | 1d10+4R | 6 | – | – | Power Field, Balanced | Very Rare |
+| RT The Fringe is Yours | 133 | fan | Melee | – | – | 1d10+4R | 6 | – | – | [Power Field](../qualities/power-field-quality.md), [Balanced](../qualities/balanced-quality.md) | Very Rare |
 
 ## Description
 

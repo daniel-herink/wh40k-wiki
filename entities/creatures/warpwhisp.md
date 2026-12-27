@@ -37,7 +37,7 @@ sources:
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| Claws and Teeth | Melee | 1d10+3 (R) | — | Warp Weapons |
+| Claws and Teeth | Melee | 1d10+3 (R) | — | [Warp Weapons](../qualities/warp-weapon-quality.md) |
 
 ### Special rules
 

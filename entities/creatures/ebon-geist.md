@@ -3,7 +3,7 @@ title: "Ebon Geist"
 slug: ebon-geist
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [rt]
 tags: [creature, daemons-unaligned, line-rt]
 sources:
@@ -32,7 +32,7 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Chill talons | 1d10+3 R | — | Tearing, Toxic, Warp Weapon |
+| Chill talons | 1d10+3 R | — | [Tearing](../qualities/tearing-quality.md), [Toxic](../qualities/toxic-quality.md), [Warp Weapon](../qualities/warp-weapon-quality.md) |
 
 ### Special rules
 

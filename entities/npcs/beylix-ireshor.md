@@ -3,7 +3,7 @@ title: "Beylix Ireshor"
 slug: beylix-ireshor
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [npc, dark-eldar, line-bc]
 sources:
@@ -44,7 +44,7 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| Agonizer | — | — | 1d10+8 E | 5 | — | — | Felling (8), Power Field |
-| [Splinter Pistol](../weapons/splinter-pistol.md) | 30m | S/5/10 | 1d10 R | 2 | 40 | 2 Full | Reliable, Toxic |
+| Agonizer | — | — | 1d10+8 E | 5 | — | — | [Felling](../qualities/felling-quality.md) (8), [Power Field](../qualities/power-field-quality.md) |
+| [Splinter Pistol](../weapons/splinter-pistol.md) | 30m | S/5/10 | 1d10 R | 2 | 40 | 2 Full | [Reliable](../qualities/reliable-quality.md), [Toxic](../qualities/toxic-quality.md) |
 
 _Source: BC Game Master's Kit, p. 24_

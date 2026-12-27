@@ -3,7 +3,7 @@ title: "Guard Squig"
 slug: guard-squig
 type: creature
 created: 2026-12-24
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [rt]
 tags: [creature, orks, line-rt]
 sources:
@@ -36,7 +36,7 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Bite | 1d10+6 R | 0 | Tearing |
+| Bite | 1d10+6 R | 0 | [Tearing](../qualities/tearing-quality.md) |
 
 _Source: RT The Koronus Bestiary, p. 83_
 

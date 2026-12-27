@@ -38,12 +38,12 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| Ossugun | Basic | 20m | S/–/– | 1d10+6 (R) | 0 | 1 | Half | Scatter, Proven (4), Tearing |
-| Aduroglaive | Melee | — | — | 1d10+7 (R) | 2 | — | — | Felling (2), Flame, Unbalanced |
+| Ossugun | Basic | 20m | S/–/– | 1d10+6 (R) | 0 | 1 | Half | [Scatter](../qualities/scatter-quality.md), [Proven](../qualities/proven-quality.md) (4), [Tearing](../qualities/tearing-quality.md) |
+| Aduroglaive | Melee | — | — | 1d10+7 (R) | 2 | — | — | [Felling](../qualities/felling-quality.md) (2), [Flame](../qualities/flame-quality.md), [Unbalanced](../qualities/unbalanced-quality.md) |
 
 ### Special rules
 
-**Righteous Blaze:** An aduroglaive normally uses a small promethium reservoir to coat the blade with fire, the better to light the way through the catacombs as well as smite those who should not inhabit these holy depths. In an emergency, though, an Ossuarian Custodian can use his expert skill with the weapon to have it erupt in an inferno. Once per encounter, after normal damage is inflicted in an attack, the weapon can be used to deal an additional 1d10+5 Energy damage that ignores armour. The weapon then loses the Flame quality until the Custodian can spend a day repairing it.
+**Righteous Blaze:** An aduroglaive normally uses a small promethium reservoir to coat the blade with fire, the better to light the way through the catacombs as well as smite those who should not inhabit these holy depths. In an emergency, though, an Ossuarian Custodian can use his expert skill with the weapon to have it erupt in an inferno. Once per encounter, after normal damage is inflicted in an attack, the weapon can be used to deal an additional 1d10+5 Energy damage that ignores armour. The weapon then loses the [Flame](../qualities/flame-quality.md) quality until the Custodian can spend a day repairing it.
 
 _Source: DH2 Forgotten Gods, p. 141_
 

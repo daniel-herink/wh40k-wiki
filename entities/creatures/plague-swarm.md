@@ -35,7 +35,7 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| A thousand gnawing maws | 1d10 R | 1d5 | Tearing |
+| A thousand gnawing maws | 1d10 R | 1d5 | [Tearing](../qualities/tearing-quality.md) |
 
 _Includes Strength Bonus._
 

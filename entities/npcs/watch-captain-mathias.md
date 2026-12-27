@@ -3,7 +3,7 @@ title: "Watch Captain Mathias"
 slug: watch-captain-mathias
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [npc, people-of-the-imperium, line-dw]
 sources:
@@ -39,9 +39,9 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| Master-crafted Astartes [plasma pistol](../weapons/plasma-pistol.md) | 30m | S/2/– | 1d10+12 E | 8 | 12 | 3 Full | Volatile |
-| Master-Crafted Astartes power sword | — | — | 1d10+20 E | 6 | — | — | Balanced, Power Field |
-| Astartes combat blade | — | — | 1d10+16 R | 2 | — | — | Balanced |
+| Master-crafted Astartes [plasma pistol](../weapons/plasma-pistol.md) | 30m | S/2/– | 1d10+12 E | 8 | 12 | 3 Full | [Volatile](../qualities/volatile-quality.md) |
+| Master-Crafted Astartes power sword | — | — | 1d10+20 E | 6 | — | — | [Balanced](../qualities/balanced-quality.md), [Power Field](../qualities/power-field-quality.md) |
+| Astartes combat blade | — | — | 1d10+16 R | 2 | — | — | [Balanced](../qualities/balanced-quality.md) |
 | [frag grenades](../gear/grenades-and-missiles.md#frag-grenade) | — | — | — | — | — | — | — |
 | [krak grenades](../gear/grenades-and-missiles.md#krak-grenade) | — | — | — | — | — | — | — |
 

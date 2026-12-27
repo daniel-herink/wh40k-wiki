@@ -3,7 +3,7 @@ title: "Nemesis Daemon Hammer"
 slug: nemesis-daemon-hammer
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh2]
 tags: [weapon, line-dh2]
 sources:
@@ -17,11 +17,11 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|
-| DH2 Enemies Beyond | 43 | official | Melee | – | 2d10+1 E† | 8 | Daemonbane, Force, Power Field, Unwieldy | 10 kg | Near Unique |
+| DH2 Enemies Beyond | 43 | official | Melee | – | 2d10+1 E† | 8 | [Daemonbane](../qualities/daemonbane-quality.md), [Force](../qualities/force-quality.md), [Power Field](../qualities/power-field-quality.md), [Unwieldy](../qualities/unwieldy-quality.md) | 10 kg | Near Unique |
 
 ## Description
 
-No single weapon encapsulates the Ordo Malleus quite like the nemesis hammer. Each handcrafted weapon is unique in some way, displaying fine artistry and destructive brutality in equal share. Consecrated and warded in a complex series of rituals that take years to complete, it is anathema to the daemonic; a single blow is often enough to send a Daemon screaming back into the Warp. A nemesis hammer is a one-handed weapon, but when used with two hands it gains the Concussive (X) quality, where X equals the user’s psy rating.
+No single weapon encapsulates the Ordo Malleus quite like the nemesis hammer. Each handcrafted weapon is unique in some way, displaying fine artistry and destructive brutality in equal share. Consecrated and warded in a complex series of rituals that take years to complete, it is anathema to the daemonic; a single blow is often enough to send a Daemon screaming back into the Warp. A nemesis hammer is a one-handed weapon, but when used with two hands it gains the [Concussive](../qualities/concussive-quality.md) (X) quality, where X equals the user’s psy rating.
 
 _Source: DH2 Enemies Beyond, p. 44_
 

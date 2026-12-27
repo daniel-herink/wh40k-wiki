@@ -3,7 +3,7 @@ title: "Euryale Ceto"
 slug: euryale-ceto
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [rt]
 tags: [npc, heretics-and-cultists, line-rt]
 sources:
@@ -40,8 +40,8 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Best Craftsmanship Fractal Blade | 1d10+5 R | 7 | Power Field, Balanced |
-| Best Craftsmanship Power Sword | 1d10+9 E | 5 | Power Field, Balanced |
+| Best Craftsmanship Fractal Blade | 1d10+5 R | 7 | [Power Field](../qualities/power-field-quality.md), [Balanced](../qualities/balanced-quality.md) |
+| Best Craftsmanship Power Sword | 1d10+9 E | 5 | [Power Field](../qualities/power-field-quality.md), [Balanced](../qualities/balanced-quality.md) |
 | Fangs | 1d10+6 R | 0 | — |
 
 ### Special rules

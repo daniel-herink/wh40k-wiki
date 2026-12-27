@@ -3,7 +3,7 @@ title: "Make It Work"
 slug: make-it-work
 type: trait
 created: 2026-12-22
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [rt, dw, ow]
 tags: [trait, creature-trait, line-rt, line-dw, line-ow]
 sources:
@@ -28,7 +28,7 @@ sources:
 
 ## Rules text
 
-For reasons still baffling to the Imperium, Orks seem to be able to make their own technology function when by all rights it shouldn’t. Any Ork weapon with the Unreliable Quality is not considered to be Unreliable when wielded by an Ork.
+For reasons still baffling to the Imperium, Orks seem to be able to make their own technology function when by all rights it shouldn’t. Any Ork weapon with the [Unreliable](../qualities/unreliable-quality.md) Quality is not considered to be Unreliable when wielded by an Ork.
 
 _Source: RT The Navis Primer, p. 53_
 

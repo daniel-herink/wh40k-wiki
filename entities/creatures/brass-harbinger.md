@@ -3,7 +3,7 @@ title: "Brass Harbinger"
 slug: brass-harbinger
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [creature, daemons-of-khorne, line-bc]
 sources:
@@ -40,14 +40,14 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Special |
 |---|---|---|---|---|---|---|
-| Hellish Blast | Basic | 15m | S/–/– | 1d10+9 E | 4 | Flame, Spray, Tainted |
-| pair of Rune Swords | Melee | — | — | 1d10+15 R | 0 | Balanced, Tainted, Tearing |
+| Hellish Blast | Basic | 15m | S/–/– | 1d10+9 E | 4 | [Flame](../qualities/flame-quality.md), [Spray](../qualities/spray-quality.md), [Tainted](../qualities/tainted-quality.md) |
+| pair of Rune Swords | Melee | — | — | 1d10+15 R | 0 | [Balanced](../qualities/balanced-quality.md), [Tainted](../qualities/tainted-quality.md), [Tearing](../qualities/tearing-quality.md) |
 
 ### Special rules
 
 **Challenge:** Brass Harbingers are known for proclaims the dominance of their masters before entering the fight, but often challenge foes they see as unworthy of their master’s attention. Once per combat a Brass Harbinger may issue a challenge to a single enemy within line of sight. The Brass Harbinger only attacks the challenged foe, and must move towards and engage the target as quickly and directly as possible. During the challenge the Brass Harbinger gains +10 to Weapon Skill Tests against that enemy and re-rolls any failed Dodge or Parry Tests. The target suffers a –10 penalty to Weapon Skill Tests and cannot leave combat without first passing an Opposed Challenging (+0) Willpower Test.
 
-**Wall of Brass:** Brass Harbingers do more for their master than simply call out his victories and fight his battles; they act as unrelenting bodyguards always ready to sacrifice themselves for the glory of Khorne’s champions. During combat, and as long as the Brass Harbinger is within 4 metres of their master, they may either make a Parry Test as a Reaction to block an attack made against their master, or sacrifice their next turn to take all of the Damage from a single hit just suffered by their master. A Brass Harbinger is assumed to have Corruption 90 for the purposes of the Tainted Quality. The additional Damage from the Tainted Quality is included in the Damage listings above.
+**Wall of Brass:** Brass Harbingers do more for their master than simply call out his victories and fight his battles; they act as unrelenting bodyguards always ready to sacrifice themselves for the glory of Khorne’s champions. During combat, and as long as the Brass Harbinger is within 4 metres of their master, they may either make a Parry Test as a Reaction to block an attack made against their master, or sacrifice their next turn to take all of the Damage from a single hit just suffered by their master. A Brass Harbinger is assumed to have Corruption 90 for the purposes of the [Tainted](../qualities/tainted-quality.md) Quality. The additional Damage from the [Tainted](../qualities/tainted-quality.md) Quality is included in the Damage listings above.
 
 _Source: BC Tome of Blood, p. 47_
 

@@ -50,8 +50,8 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Etherblade | 2d10+18 R | 8 | Unwieldy, Warp Weapon |
-| Daemonic Claws | 1d10+20 R | 4 | Warp Weapon |
+| Etherblade | 2d10+18 R | 8 | [Unwieldy](../qualities/unwieldy-quality.md), [Warp Weapon](../qualities/warp-weapon-quality.md) |
+| Daemonic Claws | 1d10+20 R | 4 | [Warp Weapon](../qualities/warp-weapon-quality.md) |
 
 #### Special rules
 
@@ -111,8 +111,8 @@ _Source: DW Mark of the Xenos, p. 105–106_
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| Ætherblade | Melee | 2d10+16 R | 8 | Unwieldy, Warp Weapon |
-| claws | Melee | 2d10+14 R | 6 | Crippling [6], Razor Sharp, Tearing |
+| Ætherblade | Melee | 2d10+16 R | 8 | [Unwieldy](../qualities/unwieldy-quality.md), [Warp Weapon](../qualities/warp-weapon-quality.md) |
+| claws | Melee | 2d10+14 R | 6 | [Crippling](../qualities/crippling-quality.md) [6], [Razor Sharp](../qualities/razor-sharp-quality.md), [Tearing](../qualities/tearing-quality.md) |
 
 #### Special rules
 
@@ -171,8 +171,8 @@ _Source: BC Tome of Excess, p. 82–83_
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| Ætherblade | Melee | 2d10+18 (R) | 4 | Flexible, Lance, Power Field |
-| Pincer Claws | Melee | 1d10+14 (R) | 6 | Crippling (6), Hallucinogenic (3), Razor Sharp, Tearing |
+| Ætherblade | Melee | 2d10+18 (R) | 4 | [Flexible](../qualities/flexible-quality.md), [Lance](../qualities/lance-quality.md), [Power Field](../qualities/power-field-quality.md) |
+| Pincer Claws | Melee | 1d10+14 (R) | 6 | [Crippling](../qualities/crippling-quality.md) (6), [Hallucinogenic](../qualities/hallucinogenic-quality.md) (3), [Razor Sharp](../qualities/razor-sharp-quality.md), [Tearing](../qualities/tearing-quality.md) |
 
 #### Special rules
 

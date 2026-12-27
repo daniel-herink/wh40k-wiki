@@ -3,7 +3,7 @@ title: "General Harvax Scarus"
 slug: general-harvax-scarus
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [ow]
 tags: [npc, outlaws-and-renegades, line-ow]
 sources:
@@ -38,8 +38,8 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Bolt pistol](../weapons/bolt-pistol.md) | Pistol | 30m | S/2/– | 1d10+5 X | 4 | 8 | Full | Tearing |
-| [power sword](../weapons/power-sword.md) | — | — | — | 1d10+5 E | 5 | — | — | Power Field, Balanced |
+| [Bolt pistol](../weapons/bolt-pistol.md) | Pistol | 30m | S/2/– | 1d10+5 X | 4 | 8 | Full | [Tearing](../qualities/tearing-quality.md) |
+| [power sword](../weapons/power-sword.md) | — | — | — | 1d10+5 E | 5 | — | — | [Power Field](../qualities/power-field-quality.md), [Balanced](../qualities/balanced-quality.md) |
 
 _Source: OW Game Master's Kit, p. 25_
 

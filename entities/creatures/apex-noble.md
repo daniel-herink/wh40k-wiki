@@ -41,7 +41,7 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Bolt Pistol](../weapons/bolt-pistol.md) | Pistol | 30m | S/2/– | 1d10+5 (X) | 4 | 8 | 1 Full | Tearing |
+| [Bolt Pistol](../weapons/bolt-pistol.md) | Pistol | 30m | S/2/– | 1d10+5 (X) | 4 | 8 | 1 Full | [Tearing](../qualities/tearing-quality.md) |
 
 ### Special rules
 

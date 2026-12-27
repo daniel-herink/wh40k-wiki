@@ -40,8 +40,8 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Shuriken Catapult](../weapons/shuriken-catapult.md) | Basic | 80m | S/3/10 | 1d10+4 (R) | 3 | 100 | 1 Full | Razor Sharp, Reliable |
-| Eldar Sword | Melee | — | — | 1d10+5 (R) | 1 | — | — | Balanced |
+| [Shuriken Catapult](../weapons/shuriken-catapult.md) | Basic | 80m | S/3/10 | 1d10+4 (R) | 3 | 100 | 1 Full | [Razor Sharp](../qualities/razor-sharp-quality.md), [Reliable](../qualities/reliable-quality.md) |
+| Eldar Sword | Melee | — | — | 1d10+5 (R) | 1 | — | — | [Balanced](../qualities/balanced-quality.md) |
 
 ### Special rules
 

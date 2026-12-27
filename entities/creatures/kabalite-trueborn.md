@@ -3,7 +3,7 @@ title: "Kabalite Trueborn"
 slug: kabalite-trueborn
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [rt, ow]
 tags: [creature, dark-eldar, line-rt, line-ow]
 sources:
@@ -50,13 +50,13 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Gear:** Assorted grisly trophies, 2 clips of shardcarbine rounds
 
-**Weapons:** Shardcarbine, Best Craftsmanship monosword, 3 Eldar plasma grenades
+**Weapons:** Shardcarbine, [Best Craftsmanship](../qualities/craftsmanship.md) monosword, 3 Eldar plasma grenades
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Shardcarbine](../weapons/shardcarbine.md) | Basic | 60m | S/3/5 | 1d10+4 R | 3 | 200 | 2 Full | Storm, Toxic |
-| Best Craftsmanship monosword | Melee | — | — | 1d10+5 R | 2 | — | — | Balanced |
-| Eldar [plasma grenades](../gear/grenades-and-missiles.md#eldar-plasma-grenade) | Thrown | 12m | — | 1d10+8 E | 4 | — | — | Blast [3], Shocking |
+| [Shardcarbine](../weapons/shardcarbine.md) | Basic | 60m | S/3/5 | 1d10+4 R | 3 | 200 | 2 Full | [Storm](../qualities/storm-quality.md), [Toxic](../qualities/toxic-quality.md) |
+| Best Craftsmanship monosword | Melee | — | — | 1d10+5 R | 2 | — | — | [Balanced](../qualities/balanced-quality.md) |
+| Eldar [plasma grenades](../gear/grenades-and-missiles.md#eldar-plasma-grenade) | Thrown | 12m | — | 1d10+8 E | 4 | — | — | [Blast](../qualities/blast-quality.md) [3], [Shocking](../qualities/shocking-quality.md) |
 
 _Source: RT The Soul Reaver, p. 124_
 
@@ -92,19 +92,19 @@ _Source: RT The Soul Reaver, p. 124_
 
 **Threat Rating:** Elite
 
-**Weapons:** Poisoned blade, Eldar plasma grenades, and one of the following choices: Good Craftsmanship splinter pistol and Good Craftsmanship mono sword, or Shardcarbine, or Shredder, or Blaster, or Splinter cannon, or Dark lance
+**Weapons:** Poisoned blade, Eldar plasma grenades, and one of the following choices: [Good Craftsmanship](../qualities/craftsmanship.md) splinter pistol and Good Craftsmanship mono sword, or Shardcarbine, or Shredder, or Blaster, or Splinter cannon, or Dark lance
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| Poisoned blade | Melee | — | — | 1d5+3 R | 2 | — | — | Toxic [2] |
-| Eldar [plasma grenades](../gear/grenades-and-missiles.md#eldar-plasma-grenade) | Thrown | 12m | S/–/– | 1d10+6 E | 4 | 1 | — | Blast [4], Shocking |
-| Good Craftsmanship splinter pistol | Pistol | 30m | S/3/5 | 1d10+2 R | 3 | 50 | 2 Full | Reliable, Toxic [1] |
+| Poisoned blade | Melee | — | — | 1d5+3 R | 2 | — | — | [Toxic](../qualities/toxic-quality.md) [2] |
+| Eldar [plasma grenades](../gear/grenades-and-missiles.md#eldar-plasma-grenade) | Thrown | 12m | S/–/– | 1d10+6 E | 4 | 1 | — | [Blast](../qualities/blast-quality.md) [4], [Shocking](../qualities/shocking-quality.md) |
+| Good Craftsmanship splinter pistol | Pistol | 30m | S/3/5 | 1d10+2 R | 3 | 50 | 2 Full | [Reliable](../qualities/reliable-quality.md), [Toxic](../qualities/toxic-quality.md) [1] |
 | Good Craftsmanship mono sword | Melee | — | — | 1d10+3 R | 2 | — | — | — |
-| [Shardcarbine](../weapons/shardcarbine.md) | Basic | 60m | S/3/5 | 1d10+2 R | — | 50 | 2 Full | Storm, Toxic [1] |
-| [Shredder](../weapons/shredder.md) | Basic | 40m | S/–/– | 2d10+5 R | 2 | 12 | 2 Full | Blast [3], Reliable, Tearing |
-| [Blaster](../weapons/blaster.md) | Basic | 75m | S/–/– | 3d10+7 E | 4 | 12 | 2 Full | Lance |
-| [Splinter cannon](../weapons/splinter-cannon.md) | Heavy | 150m | –/5/10 | 2d10+2 R | 4 | 300 | 2 Full | Toxic [4] |
-| [Dark lance](../weapons/dark-lance.md) | Heavy | 200m | S/–/– | 3d10+7 E | 4 | 9 | 2 Full | Lance |
+| [Shardcarbine](../weapons/shardcarbine.md) | Basic | 60m | S/3/5 | 1d10+2 R | — | 50 | 2 Full | [Storm](../qualities/storm-quality.md), [Toxic](../qualities/toxic-quality.md) [1] |
+| [Shredder](../weapons/shredder.md) | Basic | 40m | S/–/– | 2d10+5 R | 2 | 12 | 2 Full | [Blast](../qualities/blast-quality.md) [3], [Reliable](../qualities/reliable-quality.md), [Tearing](../qualities/tearing-quality.md) |
+| [Blaster](../weapons/blaster.md) | Basic | 75m | S/–/– | 3d10+7 E | 4 | 12 | 2 Full | [Lance](../qualities/lance-quality.md) |
+| [Splinter cannon](../weapons/splinter-cannon.md) | Heavy | 150m | –/5/10 | 2d10+2 R | 4 | 300 | 2 Full | [Toxic](../qualities/toxic-quality.md) [4] |
+| [Dark lance](../weapons/dark-lance.md) | Heavy | 200m | S/–/– | 3d10+7 E | 4 | 9 | 2 Full | [Lance](../qualities/lance-quality.md) |
 
 _Source: OW Enemies of the Imperium, p. 80_
 

@@ -3,7 +3,7 @@ title: "Large Saurian"
 slug: large-saurian
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [creature, beasts-and-monsters, line-bc]
 sources:
@@ -38,8 +38,8 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Teeth | 1d10+11 R | 0 | Tearing |
-| Claws | 1d10+11 R | 0 | Primitive (7), Tearing |
+| Teeth | 1d10+11 R | 0 | [Tearing](../qualities/tearing-quality.md) |
+| Claws | 1d10+11 R | 0 | [Primitive](../qualities/primitive-quality.md) (7), [Tearing](../qualities/tearing-quality.md) |
 
 _Source: BC Hand of Corruption, p. 134_
 

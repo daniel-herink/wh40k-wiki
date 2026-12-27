@@ -39,9 +39,9 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Lasgun](../weapons/lasgun.md) | Basic | 100m | S/3/– | 1d10+3 (E) | 0 | 60 | 1 Full | Reliable |
-| [Frag Grenades](../gear/grenades-and-missiles.md#frag-grenade) | Thrown | — | — | 2d10 (X) | 0 | — | — | Blast (3) |
-| [Krak Grenades](../gear/grenades-and-missiles.md#krak-grenade) | Thrown | — | — | 2d10+4 (X) | 6 | — | — | Concussive (0) |
+| [Lasgun](../weapons/lasgun.md) | Basic | 100m | S/3/– | 1d10+3 (E) | 0 | 60 | 1 Full | [Reliable](../qualities/reliable-quality.md) |
+| [Frag Grenades](../gear/grenades-and-missiles.md#frag-grenade) | Thrown | — | — | 2d10 (X) | 0 | — | — | [Blast](../qualities/blast-quality.md) (3) |
+| [Krak Grenades](../gear/grenades-and-missiles.md#krak-grenade) | Thrown | — | — | 2d10+4 (X) | 6 | — | — | [Concussive](../qualities/concussive-quality.md) (0) |
 
 _Source: DH2 Core Rulebook, p. 396_
 

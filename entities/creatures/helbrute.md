@@ -3,7 +3,7 @@ title: "Helbrute"
 slug: helbrute
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc, ow]
 tags: [creature, chaos-space-marines, line-bc, line-ow]
 sources:
@@ -41,17 +41,17 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| power fists | Melee | — | — | 2d10+30 E | 9 | — | — | Power Field, Unwieldy |
-| [heavy flamer](../weapons/heavy-flamer.md) | Heavy | 30m | S/–/– | 1d10+12 E | 6 | 15 | 2 Full | Flame, Spray |
-| [combi-bolter](../weapons/combi-bolter.md) | Basic | 80m | S/3/– | 1d10+5 X | 4 | 32 | 2 Full | Tearing, Twin-linked |
+| power fists | Melee | — | — | 2d10+30 E | 9 | — | — | [Power Field](../qualities/power-field-quality.md), [Unwieldy](../qualities/unwieldy-quality.md) |
+| [heavy flamer](../weapons/heavy-flamer.md) | Heavy | 30m | S/–/– | 1d10+12 E | 6 | 15 | 2 Full | [Flame](../qualities/flame-quality.md), [Spray](../qualities/spray-quality.md) |
+| [combi-bolter](../weapons/combi-bolter.md) | Basic | 80m | S/3/– | 1d10+5 X | 4 | 32 | 2 Full | [Tearing](../qualities/tearing-quality.md), [Twin-linked](../qualities/twin-linked-quality.md) |
 | Missile launcher with frag and krak missiles | Heavy | 300m | S/–/– | — | — | 12 | 4 Full | — |
-| [multi-melta](../weapons/multi-melta.md) | Heavy | 60m | S/–/– | 2d10+16 E | 12 | 36 | 2 Full | Blast [1], Melta |
-| [plasma cannon](../weapons/plasma-cannon.md) | Heavy | 150m | S/–/– | 2d10+12 E | 10 | 48 | 5 Full | Blast [3], Maximal, Overheats |
-| power scourge | Melee | — | — | 1d10+26 E | 6 | — | — | Flexible, Power Field, Tearing, Unwieldy |
-| [reaper autocannon](../weapons/reaper-autocannon.md) | Heavy | 300m | S/4/– | 3d10+8 I | 6 | 120 | 2 Full | Reliable, Twin-Linked |
-| [thunder hammer](../weapons/thunder-hammer.md) | Melee | — | — | 2d10+25 E | 9 | — | — | Concussive [4], Power Field, Unwieldy |
-| twin-linked heavy bolter | Heavy | 150m | –/–/6 | 1d10+12 X | 5 | 180 | Full | Tearing |
-| twin-linked lascannon | Heavy | 300m | S/–/– | 5d10+10 E | 10 | 15 | 2 Full | Proven [3] |
+| [multi-melta](../weapons/multi-melta.md) | Heavy | 60m | S/–/– | 2d10+16 E | 12 | 36 | 2 Full | [Blast](../qualities/blast-quality.md) [1], [Melta](../qualities/melta-quality.md) |
+| [plasma cannon](../weapons/plasma-cannon.md) | Heavy | 150m | S/–/– | 2d10+12 E | 10 | 48 | 5 Full | [Blast](../qualities/blast-quality.md) [3], [Maximal](../qualities/maximal-quality.md), [Overheats](../qualities/overheats-quality.md) |
+| power scourge | Melee | — | — | 1d10+26 E | 6 | — | — | [Flexible](../qualities/flexible-quality.md), [Power Field](../qualities/power-field-quality.md), [Tearing](../qualities/tearing-quality.md), [Unwieldy](../qualities/unwieldy-quality.md) |
+| [reaper autocannon](../weapons/reaper-autocannon.md) | Heavy | 300m | S/4/– | 3d10+8 I | 6 | 120 | 2 Full | [Reliable](../qualities/reliable-quality.md), [Twin-Linked](../qualities/twin-linked-quality.md) |
+| [thunder hammer](../weapons/thunder-hammer.md) | Melee | — | — | 2d10+25 E | 9 | — | — | [Concussive](../qualities/concussive-quality.md) [4], [Power Field](../qualities/power-field-quality.md), [Unwieldy](../qualities/unwieldy-quality.md) |
+| twin-linked heavy bolter | Heavy | 150m | –/–/6 | 1d10+12 X | 5 | 180 | Full | [Tearing](../qualities/tearing-quality.md) |
+| twin-linked lascannon | Heavy | 300m | S/–/– | 5d10+10 E | 10 | 15 | 2 Full | [Proven](../qualities/proven-quality.md) [3] |
 
 ### Special rules
 
@@ -99,7 +99,7 @@ The same engine or mount under the rules for vehicles.
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| Crushing stomp | Melee | 1d10+14 I | 4 | Unwieldy |
+| Crushing stomp | Melee | 1d10+14 I | 4 | [Unwieldy](../qualities/unwieldy-quality.md) |
 
 Note that a Hellbrute cannot reload its own ranged weapons, which must be resupplied after the Hellbrute exhausts its ammunition.
 
@@ -107,15 +107,15 @@ Note that a Hellbrute cannot reload its own ranged weapons, which must be resupp
 
 | Weapon | Facing | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|---|
-| Hellbrute Power Scourge † | — | Melee | — | — | 2d10+22 E | 6 | — | — | Flexible, Power Field, Unbalanced |
-| Hellbrute Power Fist † | — | Melee | — | — | 2d10+24 R | 10 | — | — | Power Field, Tearing, Unwieldy |
-| Hellbrute Thunder Hammer † | — | Melee | — | — | 2d10+24 R | 10 | — | — | Concussive (2), Power Field, Unwieldy |
-| [Twin-linked Heavy Bolter](../weapons/heavy-bolter.md) † | Front | — | 150m | –/–/6 | 1d10+12 X | 5 | 60 | Full | Tearing, Twin-linked |
-| [Twin-linked Autocannon](../weapons/autocannon.md) † | Front | — | 300m | S/3/– | 3d10+8 I | 6 | 20 | 2 Full | Reliable, Twin-linked |
-| [Twin-linked Lascannon](../weapons/lascannon.md) † | Front | — | 300m | S/–/– | 5d10+10 E | 10 | 5 | 2 Full | Proven [3], Twin-linked |
-| [Plasma Cannon](../weapons/plasma-cannon.md) † | Front | — | 150m | S/–/– | 2d10+12 E | 10 | 16 | 5 Full | Blast [3], Maximal, Overheats |
+| Hellbrute Power Scourge † | — | Melee | — | — | 2d10+22 E | 6 | — | — | [Flexible](../qualities/flexible-quality.md), [Power Field](../qualities/power-field-quality.md), [Unbalanced](../qualities/unbalanced-quality.md) |
+| Hellbrute Power Fist † | — | Melee | — | — | 2d10+24 R | 10 | — | — | [Power Field](../qualities/power-field-quality.md), [Tearing](../qualities/tearing-quality.md), [Unwieldy](../qualities/unwieldy-quality.md) |
+| Hellbrute Thunder Hammer † | — | Melee | — | — | 2d10+24 R | 10 | — | — | [Concussive](../qualities/concussive-quality.md) (2), [Power Field](../qualities/power-field-quality.md), [Unwieldy](../qualities/unwieldy-quality.md) |
+| [Twin-linked Heavy Bolter](../weapons/heavy-bolter.md) † | Front | — | 150m | –/–/6 | 1d10+12 X | 5 | 60 | Full | [Tearing](../qualities/tearing-quality.md), [Twin-linked](../qualities/twin-linked-quality.md) |
+| [Twin-linked Autocannon](../weapons/autocannon.md) † | Front | — | 300m | S/3/– | 3d10+8 I | 6 | 20 | 2 Full | [Reliable](../qualities/reliable-quality.md), [Twin-linked](../qualities/twin-linked-quality.md) |
+| [Twin-linked Lascannon](../weapons/lascannon.md) † | Front | — | 300m | S/–/– | 5d10+10 E | 10 | 5 | 2 Full | [Proven](../qualities/proven-quality.md) [3], [Twin-linked](../qualities/twin-linked-quality.md) |
+| [Plasma Cannon](../weapons/plasma-cannon.md) † | Front | — | 150m | S/–/– | 2d10+12 E | 10 | 16 | 5 Full | [Blast](../qualities/blast-quality.md) [3], [Maximal](../qualities/maximal-quality.md), [Overheats](../qualities/overheats-quality.md) |
 | [Missile Launcher](../weapons/missile-launcher.md) † | — | Heavy | 300m | S/–/– | — | — | 10 | Full | damage and penetration by missile: any of the missiles listed on page 182–183 of the Only War Core Rulebook |
-| [Multi-melta](../weapons/multi-melta.md) † | Front | — | 60m | S/–/– | 2d10+16 E | 12 | 12 | 2 Full | Blast [1], Melta |
+| [Multi-melta](../weapons/multi-melta.md) † | Front | — | 60m | S/–/– | 2d10+16 E | 12 | 12 | 2 Full | [Blast](../qualities/blast-quality.md) [1], [Melta](../qualities/melta-quality.md) |
 
 † A Hellbrute has any two of the following weapons.
 

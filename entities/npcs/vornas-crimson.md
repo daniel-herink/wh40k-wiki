@@ -53,8 +53,8 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Bolt Pistol](../weapons/bolt-pistol.md) | Pistol | 30m | S/2/– | 1d10+5 (X) | 4 | 8 | 1 Full | Tearing |
-| [Power Sword](../weapons/power-sword.md) | Melee | — | — | 1d10+8 (E) | 5 | — | — | Balanced, Power Field |
+| [Bolt Pistol](../weapons/bolt-pistol.md) | Pistol | 30m | S/2/– | 1d10+5 (X) | 4 | 8 | 1 Full | [Tearing](../qualities/tearing-quality.md) |
+| [Power Sword](../weapons/power-sword.md) | Melee | — | — | 1d10+8 (E) | 5 | — | — | [Balanced](../qualities/balanced-quality.md), [Power Field](../qualities/power-field-quality.md) |
 
 #### Special rules
 
@@ -97,8 +97,8 @@ _Source: DH2 Forgotten Gods, p. 45_
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Bolt Pistol](../weapons/bolt-pistol.md) | Pistol | 30m | S/2/– | 1d10+5 (X) | 4 | 8 | 1 Full | Tearing |
-| [Power Sword](../weapons/power-sword.md) | Melee | — | — | 1d10+8 (E) | 5 | — | — | Balanced, Power Field |
+| [Bolt Pistol](../weapons/bolt-pistol.md) | Pistol | 30m | S/2/– | 1d10+5 (X) | 4 | 8 | 1 Full | [Tearing](../qualities/tearing-quality.md) |
+| [Power Sword](../weapons/power-sword.md) | Melee | — | — | 1d10+8 (E) | 5 | — | — | [Balanced](../qualities/balanced-quality.md), [Power Field](../qualities/power-field-quality.md) |
 
 #### Special rules
 

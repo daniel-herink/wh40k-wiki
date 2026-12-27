@@ -3,7 +3,7 @@ title: "Drexis Skar"
 slug: drexis-skar
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [rt]
 tags: [npc, heretics-and-cultists, line-rt]
 sources:
@@ -38,7 +38,7 @@ Drexis Skar is a Chaos Reaver captain who has recently fallen on hard times. Tal
 
 Abject Cruelty: Chaos Reaver captains keep their officers and crew in line more through violence and fear than through command and leadership. Aboard a ship under their command, or when directly leading their underlings in battle, a Reaver captain receives a +10 bonus to all Intimidate and Interrogation Tests used against his men. Mutations and Malignancies: Ill-Fortuned, witch-mark (Brand in the shape of the sigil of Slaanesh), baleful aura (see sidebar).
 
-Talents: Air of Authority, Basic Weapon Training (Universal), Decadence, Disturbing Voice, Exotic Weapon Training (Ghost Sword), Jaded, Light Sleeper, Melee Weapon Training (Universal), Paranoia, Pistol Weapon Training (Universal), Psy Rating (4), Resistance (Fear), Peer (Criminals, Renegades, Chaos Reavers), Strong Minded, Swift Attack, Touched by the Fates. Disciplines: Telepathy, Telekinesis. Psychic Techniques: Compel, Delude, Dark Curse*, Dominate, Force Bolt, Force Shards, Mind Link, Mind Probe, Mind Scan, Psychic Scream, Sensory Deprivation, Storm of Force, Telekinetic Crush, Telekinetic Shield, Terrify, Tide of Lies*, Warpfire.* Armour: Ragged Hardened Void Suit (Arms 2; Body 2; Head 3; Legs 2). Weapons: Best Craftsmanship Bolt Pistol (30m; S/2/–; 1d10+5 X; Pen 4; Clp 8; Rld Full; Tearing), Good Craftsmanship Ghost Sword (1d10+7 E; Pen 6; Power Field, Balanced, Additional +5 to Parry). Gear: Respirator, Micro-bead, Dwindling Rations, Chaos Charm. * See the Psykana Malifica section on pages 82-84 of EDGE OF THE ABYSS.
+Talents: Air of Authority, Basic Weapon Training (Universal), Decadence, Disturbing Voice, Exotic Weapon Training (Ghost Sword), Jaded, Light Sleeper, Melee Weapon Training (Universal), Paranoia, Pistol Weapon Training (Universal), Psy Rating (4), Resistance (Fear), Peer (Criminals, Renegades, Chaos Reavers), Strong Minded, Swift Attack, Touched by the Fates. Disciplines: Telepathy, Telekinesis. Psychic Techniques: Compel, Delude, Dark Curse*, Dominate, Force Bolt, Force Shards, Mind Link, Mind Probe, Mind Scan, Psychic Scream, Sensory Deprivation, Storm of Force, Telekinetic Crush, Telekinetic Shield, Terrify, Tide of Lies*, Warpfire.* Armour: Ragged Hardened Void Suit (Arms 2; Body 2; Head 3; Legs 2). Weapons: [Best Craftsmanship](../qualities/craftsmanship.md) Bolt Pistol (30m; S/2/–; 1d10+5 X; Pen 4; Clp 8; Rld Full; Tearing), Good Craftsmanship Ghost Sword (1d10+7 E; Pen 6; Power Field, Balanced, Additional +5 to Parry). Gear: Respirator, Micro-bead, Dwindling Rations, Chaos Charm. * See the Psykana Malifica section on pages 82-84 of EDGE OF THE ABYSS.
 
 ### An Ill-Favoured Countenance
 

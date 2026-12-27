@@ -48,7 +48,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Various claws, pincers, beaks, gaping maws, etc. | 1d10+12 R | — | Primitive, Tearing |
+| Various claws, pincers, beaks, gaping maws, etc. | 1d10+12 R | — | [Primitive](../qualities/primitive-quality.md), [Tearing](../qualities/tearing-quality.md) |
 
 _Includes Strength Bonus._
 
@@ -99,7 +99,7 @@ _Source: DH1 Disciples of the Dark Gods, p. 159_
 
 | Weapon | Class | Range | Damage | Pen | Special |
 |---|---|---|---|---|---|
-| Clawed Tentacles | Melee | 2m | 1d10+† (I) | 1 | Flexible, Snare (1), Toxic (1) |
+| Clawed Tentacles | Melee | 2m | 1d10+† (I) | 1 | [Flexible](../qualities/flexible-quality.md), [Snare](../qualities/snare-quality.md) (1), [Toxic](../qualities/toxic-quality.md) (1) |
 
 _Source: DH2 Core Rulebook, p. 411_
 

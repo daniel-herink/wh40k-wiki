@@ -38,8 +38,8 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Laspistol](../weapons/laspistol.md) | Pistol | 30m | S/2/– | 1d10+2 (E) | 0 | 30 | Half | Reliable |
-| [Silver Shield](../weapons/silver-shield.md) | Melee | — | — | 1d5+4 (I) | 1 | — | — | Defensive |
+| [Laspistol](../weapons/laspistol.md) | Pistol | 30m | S/2/– | 1d10+2 (E) | 0 | 30 | Half | [Reliable](../qualities/reliable-quality.md) |
+| [Silver Shield](../weapons/silver-shield.md) | Melee | — | — | 1d5+4 (I) | 1 | — | — | [Defensive](../qualities/defensive-quality.md) |
 
 ### Special rules
 

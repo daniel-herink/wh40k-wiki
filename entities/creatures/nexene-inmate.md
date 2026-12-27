@@ -36,7 +36,7 @@ sources:
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| [Shiv](../weapons/shiv.md) | Melee | 1d10+3 (R) | 2 | Primitive (6) |
+| [Shiv](../weapons/shiv.md) | Melee | 1d10+3 (R) | 2 | [Primitive](../qualities/primitive-quality.md) (6) |
 
 ### Special rules
 

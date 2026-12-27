@@ -35,7 +35,7 @@ sources:
 | Weapon | Range | RoF | Damage | Pen | Special |
 |---|---|---|---|---|---|
 | Ætheric fire | 20m | –/2/– | 1d10+1 E | 5 | Unlimited |
-| flaming maws | — | — | 1d10+3 R | — | Tearing, Warp Weapon |
+| flaming maws | — | — | 1d10+3 R | — | [Tearing](../qualities/tearing-quality.md), [Warp Weapon](../qualities/warp-weapon-quality.md) |
 
 ### Special rules
 

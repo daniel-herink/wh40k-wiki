@@ -36,13 +36,13 @@ sources:
 
 | Weapon | Mounting | Facing | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|---|
-| Vulcan mega-bolter | Hull | Front | 500m | –/–/20 | 3d10+5 X | 6 | 3 | — | 000, Storm, Tearing |
-| [Twin-linked heavy bolters](../weapons/heavy-bolter.md) | Hull | Front | 150m | –/–/6 | 1d10+8 X | 5 | 200 | Full | Tearing, Twin-Linked |
-| [Lascannons](../weapons/lascannon.md) | Turret | — | 300m | S/–/– | 5d10+10 E | 10 | 80 | 2 Full | Proven [3] |
-| Left and right twin-linked heavy flamers | Sponson | Front/Side | 30m | S/–/– | 1d10+5 E | 4 | 80 | 2 Full | Flame, Spray, Twin-Linked |
+| Vulcan mega-bolter | Hull | Front | 500m | –/–/20 | 3d10+5 X | 6 | 3 | — | 000, [Storm](../qualities/storm-quality.md), [Tearing](../qualities/tearing-quality.md) |
+| [Twin-linked heavy bolters](../weapons/heavy-bolter.md) | Hull | Front | 150m | –/–/6 | 1d10+8 X | 5 | 200 | Full | [Tearing](../qualities/tearing-quality.md), [Twin-Linked](../qualities/twin-linked-quality.md) |
+| [Lascannons](../weapons/lascannon.md) | Turret | — | 300m | S/–/– | 5d10+10 E | 10 | 80 | 2 Full | [Proven](../qualities/proven-quality.md) [3] |
+| Left and right twin-linked heavy flamers | Sponson | Front/Side | 30m | S/–/– | 1d10+5 E | 4 | 80 | 2 Full | [Flame](../qualities/flame-quality.md), [Spray](../qualities/spray-quality.md), [Twin-Linked](../qualities/twin-linked-quality.md) |
 | Left and right passenger-fired heavy stubbers | — | Side | 100m | –/–/8 | 1d10+4 I | 3 | 200 | 2 Full | — |
 | [Heavy stubber](../weapons/heavy-stubber.md) † | Pintle | — | 100m | –/–/8 | 1d10+4 I | 3 | 80 | 2 Full | — |
-| [Storm bolter](../weapons/storm-bolter.md) † | — | — | 90m | S/2/4 | 1d10+5 X | 4 | 60 | Full | Storm, Tearing |
+| [Storm bolter](../weapons/storm-bolter.md) † | — | — | 90m | S/2/4 | 1d10+5 X | 4 | 60 | Full | [Storm](../qualities/storm-quality.md), [Tearing](../qualities/tearing-quality.md) |
 
 † One of the weapons joined by “or”.
 
@@ -50,7 +50,7 @@ A Stormlord can also feature a pintle-mounted heavy stubber.
 
 ### Special rules
 
-**More Power!:** By diverting power from its advanced engines, the Stormlord can overtax its Vulcan mega-bolter, temporarily increasing its rate of fire. During a Turn which the Stormlord does not move, the driver may expend a Full Action to redirect power, requiring an Ordinary (+10) Tech-Use Test. If he succeeds, for one Round the Vulcan mega-bolter’inflicts an additional two hits for every Degree of Success (so, including its Storm Quality every Degree of Success inflicts a total of four hits.
+**More Power!:** By diverting power from its advanced engines, the Stormlord can overtax its Vulcan mega-bolter, temporarily increasing its rate of fire. During a Turn which the Stormlord does not move, the driver may expend a Full Action to redirect power, requiring an Ordinary (+10) Tech-Use Test. If he succeeds, for one Round the Vulcan mega-bolter’inflicts an additional two hits for every Degree of Success (so, including its [Storm](../qualities/storm-quality.md) Quality every Degree of Success inflicts a total of four hits.
 
 **Fighting Platform:** The fighting platform located directly above the Stormlord’s troop bay is directly accessible by passengers, with room for up to twenty individuals to effectively fire without obstruction. Soldiers on the fighting platform benefit from 30 AP of cover on the Body and Leg locations. Two passengers on the fighting platform can operate the heavy stubbers.
 

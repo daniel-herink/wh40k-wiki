@@ -3,7 +3,7 @@ title: "Rapier"
 slug: rapier
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -17,7 +17,7 @@ class: ["Heavy"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 The Lathe Worlds | 64 | official | Heavy | 200m | S/–/– | 6d10+12 E | 14 | 15 | 2 Full | Reliable, Proven (4) | 100 kg | 15,000 | Very Rare |
+| DH1 The Lathe Worlds | 64 | official | Heavy | 200m | S/–/– | 6d10+12 E | 14 | 15 | 2 Full | [Reliable](../qualities/reliable-quality.md), [Proven](../qualities/proven-quality.md) (4) | 100 kg | 15,000 | Very Rare |
 
 ## Description
 

@@ -32,7 +32,7 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| Modified Hunting Rifle | 100m | S/–/– | 1d10+5 I | 2 | 3 | Full | Unreliable |
+| Modified Hunting Rifle | 100m | S/–/– | 1d10+5 I | 2 | 3 | Full | [Unreliable](../qualities/unreliable-quality.md) |
 
 _Source: DH1 Apostasy Gambit 2: Church of the Damned, p. 32_
 

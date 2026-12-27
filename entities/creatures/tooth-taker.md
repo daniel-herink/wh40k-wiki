@@ -41,8 +41,8 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Musket](../weapons/musket.md) | Basic | 30m | S/–/– | 1d10+3 (I) | 0 | 1 | 2 Full | Inaccurate, Primitive (8), Unreliable |
-| Heavy Hunting Dagger | Melee | 5m | — | 1d5+5 (R) | 1 | — | — | Balanced, Thrown |
+| [Musket](../weapons/musket.md) | Basic | 30m | S/–/– | 1d10+3 (I) | 0 | 1 | 2 Full | [Inaccurate](../qualities/inaccurate-quality.md), [Primitive](../qualities/primitive-quality.md) (8), [Unreliable](../qualities/unreliable-quality.md) |
+| Heavy Hunting Dagger | Melee | 5m | — | 1d5+5 (R) | 1 | — | — | [Balanced](../qualities/balanced-quality.md), Thrown |
 
 ### Special rules
 

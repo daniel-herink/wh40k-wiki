@@ -3,7 +3,7 @@ title: "Shadow Host"
 slug: shadow-host
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [creature, daemons-unaligned, line-bc]
 sources:
@@ -38,8 +38,8 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Special |
 |---|---|---|---|---|---|---|
-| Ætheric Blade | Melee | — | — | 1d10+6 E | 8 | Crippling [3], Warp Weapon |
-| Coldfire Blast | Basic | 15m | –/3/– | 1d10+4 E | 0 | Felling [2], Warp Weapon |
+| Ætheric Blade | Melee | — | — | 1d10+6 E | 8 | [Crippling](../qualities/crippling-quality.md) [3], [Warp Weapon](../qualities/warp-weapon-quality.md) |
+| Coldfire Blast | Basic | 15m | –/3/– | 1d10+4 E | 0 | [Felling](../qualities/felling-quality.md) [2], [Warp Weapon](../qualities/warp-weapon-quality.md) |
 
 ### Special rules
 

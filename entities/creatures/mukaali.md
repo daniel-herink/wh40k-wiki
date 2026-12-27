@@ -3,7 +3,7 @@ title: "Mukaali"
 slug: mukaali
 type: creature
 created: 2026-12-24
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [rt, ow]
 tags: [creature, beasts-and-monsters, line-rt, line-ow]
 sources:
@@ -111,7 +111,7 @@ _Source: RT The Koronus Bestiary, p. 19–20_
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| Hooves | Melee | — | 0 | 1d10+ I, Primitive [7] |
+| Hooves | Melee | — | 0 | 1d10+ I, [Primitive](../qualities/primitive-quality.md) [7] |
 
 #### Special rules
 
@@ -159,7 +159,7 @@ _Source: OW Final Testament, p. 133_
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| Hooves | Melee | 1d10+7 I | 0 | Primitive [7] |
+| Hooves | Melee | 1d10+7 I | 0 | [Primitive](../qualities/primitive-quality.md) [7] |
 
 #### Special rules
 

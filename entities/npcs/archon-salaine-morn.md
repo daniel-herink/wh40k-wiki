@@ -3,7 +3,7 @@ title: "Archon Salaine Morn"
 slug: archon-salaine-morn
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [rt]
 tags: [npc, dark-eldar, line-rt]
 sources:
@@ -38,14 +38,14 @@ sources:
 
 **Gear:** Shadow field (Protection 80, Overloads upon failure), 3 doses of Corpse Obmulen, soul trap
 
-**Weapons:** Blast pistol, Best Craftsmanship agoniser lash, husk blade, 3 Eldar plasma grenades
+**Weapons:** Blast pistol, [Best Craftsmanship](../qualities/craftsmanship.md) agoniser lash, husk blade, 3 Eldar plasma grenades
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Blast pistol](../weapons/blast-pistol.md) | Pistol | 20m | S/–/– | 2d10+7 X | 20 | 8 | 2 Full | Felling [1], Proven [2] |
-| Best Craftsmanship agoniser lash | Melee | 3m | — | 1d10+10 E | 6 | — | — | Flexible, Shocking, Tearing |
-| [husk blade](../weapons/husk-blade.md) | Melee | — | — | 1d10+8 R | 7 | — | — | Balanced, Felling [1] |
-| Eldar [plasma grenades](../gear/grenades-and-missiles.md#eldar-plasma-grenade) | Thrown | 12m | — | 1d10+8 E | 4 | — | — | Blast [3], Shocking |
+| [Blast pistol](../weapons/blast-pistol.md) | Pistol | 20m | S/–/– | 2d10+7 X | 20 | 8 | 2 Full | [Felling](../qualities/felling-quality.md) [1], [Proven](../qualities/proven-quality.md) [2] |
+| Best Craftsmanship agoniser lash | Melee | 3m | — | 1d10+10 E | 6 | — | — | [Flexible](../qualities/flexible-quality.md), [Shocking](../qualities/shocking-quality.md), [Tearing](../qualities/tearing-quality.md) |
+| [husk blade](../weapons/husk-blade.md) | Melee | — | — | 1d10+8 R | 7 | — | — | [Balanced](../qualities/balanced-quality.md), [Felling](../qualities/felling-quality.md) [1] |
+| Eldar [plasma grenades](../gear/grenades-and-missiles.md#eldar-plasma-grenade) | Thrown | 12m | — | 1d10+8 E | 4 | — | — | [Blast](../qualities/blast-quality.md) [3], [Shocking](../qualities/shocking-quality.md) |
 
 ### Special rules
 

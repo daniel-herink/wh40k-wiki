@@ -3,7 +3,7 @@ title: "Enslaver"
 slug: enslaver
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dh1, dw]
 tags: [creature, other-xenos, line-dh1, line-dw]
 sources:
@@ -105,7 +105,7 @@ _Source: DH1 Creatures Anathema, p. 89–90_
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| Tendrils | Melee | 1d5+7 I | — | Primitive |
+| Tendrils | Melee | 1d5+7 I | — | [Primitive](../qualities/primitive-quality.md) |
 
 #### Special rules
 

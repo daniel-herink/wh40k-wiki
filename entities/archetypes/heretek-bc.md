@@ -3,7 +3,7 @@ title: "Heretek (BC)"
 slug: heretek-bc
 type: bc-archetype
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [bc]
 tags: [archetype, line-bc]
 sources:
@@ -28,7 +28,7 @@ Black Crusade [archetype](archetypes.md).
 
 **Starting Traits:** [Mechanicus Implants](../traits/mechanicus-implants.md) (see page 144)
 
-**Starting Gear:** Best-Craftsmanship Lascarbine, Common-Craftsmanship Power Axe or Good Craftsmanship Great Weapon (Greataxe), Light Carapace Armour, any two Good Craftsmanship cybernetics, unholy unguents, combi-tool, dataslate, Optical Mechadendrite or Utility Mechadendrite or Ballistic Mechadendrite with Laspistol, Lumenin Capacitors or Maglev Coils or Ferric Lure Implants _(changed by the errata, see below)_
+**Starting Gear:** [Best-Craftsmanship](../qualities/craftsmanship.md) Lascarbine, Common-Craftsmanship Power Axe or Good Craftsmanship Great Weapon (Greataxe), Light Carapace Armour, any two Good Craftsmanship cybernetics, unholy unguents, combi-tool, dataslate, Optical Mechadendrite or Utility Mechadendrite or Ballistic Mechadendrite with Laspistol, Lumenin Capacitors or Maglev Coils or Ferric Lure Implants _(changed by the errata, see below)_
 
 **Wounds:** 12+1d5
 
@@ -36,13 +36,13 @@ Black Crusade [archetype](archetypes.md).
 
 ### Traitor to Mars
 
-The Heretek was once a Tech-Priest of Mars (or has been equipped by those who were). He still possesses the tools of his former life. The Heretek gains the Mechanicus Implants Trait (listed above), as well as two Good Craftsmanship Cybernetics of his choice (also listed above). In addition, he gains the Binary Chatter ability. This ability increases the loyalty of all minions who are servitors or other cybernetic constructions by 10.
+The Heretek was once a Tech-Priest of Mars (or has been equipped by those who were). He still possesses the tools of his former life. The Heretek gains the Mechanicus Implants Trait (listed above), as well as two [Good Craftsmanship](../qualities/craftsmanship.md) Cybernetics of his choice (also listed above). In addition, he gains the Binary Chatter ability. This ability increases the loyalty of all minions who are servitors or other cybernetic constructions by 10.
 
 _Source: BC Core Rulebook, p. 65–66_
 
 ## Errata and FAQ
 
-Heretek: Starting Skills, Talents, and Gear (page 65): The Starting Gear subsection should be replaced with “Best-Craftsmanship Lascarbine, Common-Craftsmanship Power Axe or Good Craftsmanship Great Weapon (Greataxe), Light Carapace Armour, any two Good Craftsmanship cybernetics, Ligature Oils, combi-tool, dataslate, Optical Mechadendrite or Utility Mechadendrite or Ballistic Mechadendrite with Laspistol, Lumenin Capacitors or Maglev Coils or Ferric Lure Implants, two lascarbine magazines.
+Heretek: Starting Skills, Talents, and Gear (page 65): The Starting Gear subsection should be replaced with “[Best-Craftsmanship](../qualities/craftsmanship.md) Lascarbine, Common-Craftsmanship Power Axe or Good Craftsmanship Great Weapon (Greataxe), Light Carapace Armour, any two Good Craftsmanship cybernetics, Ligature Oils, combi-tool, dataslate, Optical Mechadendrite or Utility Mechadendrite or Ballistic Mechadendrite with Laspistol, Lumenin Capacitors or Maglev Coils or Ferric Lure Implants, two lascarbine magazines.
 
 **Question:** When creating a Heretek, can the player select the Armour Monger Talent even though he cannot start with Trade (Armourer), or the Weapon-Tech Talent even though he cannot start with Tech Use +10?
 

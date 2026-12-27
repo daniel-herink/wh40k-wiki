@@ -40,8 +40,8 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| Shard [Hand Cannon](../weapons/hand-cannon.md) | Pistol | 60m | S/–/– | 1d10+8 (R) | 2 | 4 | 2 Full | Tearing |
-| Xenos Blade | Melee | — | — | 1d10+6 (R) | 2 | — | — | Balanced, Felling (3) |
+| Shard [Hand Cannon](../weapons/hand-cannon.md) | Pistol | 60m | S/–/– | 1d10+8 (R) | 2 | 4 | 2 Full | [Tearing](../qualities/tearing-quality.md) |
+| Xenos Blade | Melee | — | — | 1d10+6 (R) | 2 | — | — | [Balanced](../qualities/balanced-quality.md), [Felling](../qualities/felling-quality.md) (3) |
 
 ### Special rules
 

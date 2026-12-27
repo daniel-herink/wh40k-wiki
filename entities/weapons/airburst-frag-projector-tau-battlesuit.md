@@ -21,7 +21,7 @@ class: ["Crisis"]
 
 | Source | Page | Authority | Mode | Class | Range | RoF | Dam | Pen | Special | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|
-| RT Fear and Loathing 1.5.2 (as “Airburst Frag Projector”) | 81 | fan | – | Crisis | 60m | S/-/- | 1d10+5X | 4 | Blast 5, Devastating 2 | Near Unique |
+| RT Fear and Loathing 1.5.2 (as “Airburst Frag Projector”) | 81 | fan | – | Crisis | 60m | S/-/- | 1d10+5X | 4 | [Blast](../qualities/blast-quality.md) 5, [Devastating](../qualities/devastating-quality.md) 2 | Near Unique |
 
 ## Mounted on
 

@@ -3,7 +3,7 @@ title: "Drill Nomad"
 slug: drill-nomad
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [creature, heretics-and-cultists, line-bc]
 sources:
@@ -42,7 +42,7 @@ sources:
 |---|---|---|---|---|---|---|---|---|
 | [Knife](../weapons/knife.md) | Melee | — | — | 1d5+2 R | 0 | — | — | — |
 | [stub automatic](../weapons/stub-automatic.md) | Pistol | 30m | S/3/– | 1d10+3 I | 0 | 9 | Full | — |
-| [shotgun](../weapons/shotgun.md) | Basic | 30m | S/–/– | 1d10+4 I | 0 | 8 | 2 Full | Scatter |
+| [shotgun](../weapons/shotgun.md) | Basic | 30m | S/–/– | 1d10+4 I | 0 | 8 | 2 Full | [Scatter](../qualities/scatter-quality.md) |
 
 _Source: BC Tome of Blood, p. 105_
 

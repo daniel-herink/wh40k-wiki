@@ -3,7 +3,7 @@ title: "Raunek Ka, The Holder of Keys"
 slug: raunek-ka-the-holder-of-keys
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [npc, necrons, line-bc]
 sources:
@@ -42,7 +42,7 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Voidstave | 1d10+18 E | 5 | Balanced, Power Field, Special |
+| Voidstave | 1d10+18 E | 5 | [Balanced](../qualities/balanced-quality.md), [Power Field](../qualities/power-field-quality.md), Special |
 
 _Source: BC Tome of Fate, p. 119_
 

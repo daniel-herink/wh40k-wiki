@@ -70,8 +70,10 @@ def cite(a, meta) -> str:
     return f"{source_label(a, meta)}, p. {a['page']}" + ("" if a["authority"] == "official" else f" ({a['authority']})")
 
 
-def render(name, apps, slug, meta, today, noun="talent", tags=(), intro=()) -> str:
-    """Also used by build_trait_pages.py (noun="trait"; tags and intro: extra tags and lines under the title)."""
+def render(name, apps, slug, meta, today, noun="talent", tags=(), intro=(), alike=None) -> str:
+    """Also used by build_trait_pages.py (noun="trait"; tags and intro: extra tags and lines under the title)
+    and build_quality_pages.py (alike: its own test for "same text")."""
+    alike = alike or (lambda a, b: word_sim(a, b) >= REPRINT)
     lines = sorted({a["line"] for a in apps}, key=LINE_ORDER.index)
     fan = all(a["authority"] == "fan" for a in apps)
     groups = [a for a in apps if value(a.get("groups"))]
@@ -108,7 +110,7 @@ def render(name, apps, slug, meta, today, noun="talent", tags=(), intro=()) -> s
         if shown and a["slug"] in FAN.get(name, {}):
             shown[0][2].append(a)
             continue
-        same = next((x for x in shown if x[1]["printed"] == a["printed"] and word_sim(x[0], text) >= REPRINT), None)
+        same = next((x for x in shown if x[1]["printed"] == a["printed"] and alike(x[0], text)), None)
         if same:
             same[2].append(a)
         else:

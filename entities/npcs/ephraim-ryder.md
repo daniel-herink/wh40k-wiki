@@ -36,9 +36,9 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| Serrated Knife | — | 3m | — | 1d5+3 R | — | — | — | Primitive |
-| Hatchet | — | — | — | 1d10+2 R | — | — | — | Primitive, Unbalanced |
-| double barrelled musket | Basic | 30m | S/–/– | 1d10+2 I | 0 | 2 | 5 Full | Primitive, inaccurate, unreliable |
+| Serrated Knife | — | 3m | — | 1d5+3 R | — | — | — | [Primitive](../qualities/primitive-quality.md) |
+| Hatchet | — | — | — | 1d10+2 R | — | — | — | [Primitive](../qualities/primitive-quality.md), [Unbalanced](../qualities/unbalanced-quality.md) |
+| double barrelled musket | Basic | 30m | S/–/– | 1d10+2 I | 0 | 2 | 5 Full | [Primitive](../qualities/primitive-quality.md), [inaccurate](../qualities/inaccurate-quality.md), [unreliable](../qualities/unreliable-quality.md) |
 
 _Source: DH1 Haarlock's Legacy 3: Dead Stars, p. 65_
 

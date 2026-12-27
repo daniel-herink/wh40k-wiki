@@ -3,7 +3,7 @@ title: "Iron Warrior"
 slug: iron-warrior
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [creature, chaos-space-marines, line-dw]
 sources:
@@ -38,10 +38,10 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| Legion Bolter | 100m | S/2/4 | 2d10+7 X | 5 | 28 | Full | Tearing |
+| Legion Bolter | 100m | S/2/4 | 2d10+7 X | 5 | 28 | Full | [Tearing](../qualities/tearing-quality.md) |
 | Legion Combat Blade | — | — | 1d10+16 R | 2 | — | — | — |
 | Legion [Krak Grenades](../gear/grenades-and-missiles.md#krak-grenade) (2) | — | S/–/– | 3d10+4 X | 6 | — | — | — |
-| Legion [Frag Grenades](../gear/grenades-and-missiles.md#frag-grenade) (2) | — | S/–/– | 2d10 X | 0 | — | — | Blast (5) |
+| Legion [Frag Grenades](../gear/grenades-and-missiles.md#frag-grenade) (2) | — | S/–/– | 2d10 X | 0 | — | — | [Blast](../qualities/blast-quality.md) (5) |
 
 ### Special rules
 

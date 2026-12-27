@@ -42,7 +42,7 @@ sources:
 
 **Vortex of the Abyss:** Any Psychic power used within 35 metres of the Daemon automatically causes Psychic Phenomena (see ROGUE TRADER, page 160). The Daemon may vomit forth 1d5 Warp Predators as a full action, but if it does so, it immediately loses a number of wounds equal to twice the number of Warp Predators generated, not reduced by Armour or Toughness Bonus.
 
-**Warp Fire:** As a Full Action the Daemon may choose to hurl a blast of warp fire. This is a ranged attack and the daemon must roll to hit normally. The attack inflicts 2d10+3 E damage with a Blast (2) and the Warp Weapon quality.
+**Warp Fire:** As a Full Action the Daemon may choose to hurl a blast of warp fire. This is a ranged attack and the daemon must roll to hit normally. The attack inflicts 2d10+3 E damage with a Blast (2) and the [Warp Weapon](../qualities/warp-weapon-quality.md) quality.
 
 _Source: RT Edge of the Abyss, p. 88_
 

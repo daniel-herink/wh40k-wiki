@@ -3,7 +3,7 @@ title: "Tyranid Warrior Prime"
 slug: tyranid-warrior-prime
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [creature, tyranids, line-dw]
 sources:
@@ -42,12 +42,12 @@ sources:
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
 | [Scything Talons](../weapons/scything-talons.md) | — | — | 1d10+14 R | 3 | — | — | — |
-| [Rending Claws](../weapons/rending-claws.md) | — | — | 1d10+12 R | 5 | — | — | Razor Sharp |
+| [Rending Claws](../weapons/rending-claws.md) | — | — | 1d10+12 R | 5 | — | — | [Razor Sharp](../qualities/razor-sharp-quality.md) |
 | [Boneswords](../weapons/bonesword.md) | — | — | 1d10+12 R | 6 | — | — | Drain Life |
 | [Bonesword](../weapons/bonesword.md) | — | — | 1d10+12 R | 6 | — | — | Drain Life |
-| [Lashwhip](../weapons/lash-whip.md) | — | — | 1d10+15 R | 3 | — | — | Flexible, Snare |
-| [Devourer](../weapons/devourer.md) | 30m | –/–/6 | 1d10+6 R | 0 | — | — | Living Ammunition, Storm, Tearing |
-| [Death Spitter](../weapons/deathspitter.md) | 40m | S/3/– | 1d10+6 E | 4 | — | — | Living Ammunition, Tearing |
+| [Lashwhip](../weapons/lash-whip.md) | — | — | 1d10+15 R | 3 | — | — | [Flexible](../qualities/flexible-quality.md), [Snare](../qualities/snare-quality.md) |
+| [Devourer](../weapons/devourer.md) | 30m | –/–/6 | 1d10+6 R | 0 | — | — | [Living Ammunition](../qualities/living-ammunition-quality.md), [Storm](../qualities/storm-quality.md), [Tearing](../qualities/tearing-quality.md) |
+| [Death Spitter](../weapons/deathspitter.md) | 40m | S/3/– | 1d10+6 E | 4 | — | — | [Living Ammunition](../qualities/living-ammunition-quality.md), [Tearing](../qualities/tearing-quality.md) |
 | [Spine Fists](../weapons/spine-fist.md) | 20m | S/2/– | 1d10+12 R | 2 | — | — | — |
 
 ### Special rules

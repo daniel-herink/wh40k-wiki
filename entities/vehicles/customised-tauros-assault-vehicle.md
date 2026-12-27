@@ -38,7 +38,7 @@ sources:
 
 | Weapon | Mounting | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Heavy Bolter](../weapons/heavy-bolter.md) | Turret | 150m | –/–/6 | 1d10+8 X | 5 | 60 | Full | Tearing |
+| [Heavy Bolter](../weapons/heavy-bolter.md) | Turret | 150m | –/–/6 | 1d10+8 X | 5 | 60 | Full | [Tearing](../qualities/tearing-quality.md) |
 
 ### Special rules
 

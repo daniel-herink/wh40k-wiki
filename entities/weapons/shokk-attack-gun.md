@@ -3,7 +3,7 @@ title: "Shokk Attack Gun"
 slug: shokk-attack-gun
 type: weapon
 created: 2026-12-23
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -17,7 +17,7 @@ class: ["Heavy"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT The Koronus Bestiary | 71 | official | Heavy | 200m | S/–/– | 3d10†† X | 1d10 | 8 | 2 Full | Blast (3), Inaccurate, Overheat, Unreliable, Unstable | 40 kg | Near Unique |
+| RT The Koronus Bestiary | 71 | official | Heavy | 200m | S/–/– | 3d10†† X | 1d10 | 8 | 2 Full | [Blast](../qualities/blast-quality.md) (3), [Inaccurate](../qualities/inaccurate-quality.md), [Overheat](../qualities/overheats-quality.md), [Unreliable](../qualities/unreliable-quality.md), [Unstable](../qualities/unstable-quality.md) | 40 kg | Near Unique |
 
 ## Description
 

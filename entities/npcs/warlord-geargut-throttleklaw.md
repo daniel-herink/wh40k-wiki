@@ -3,7 +3,7 @@ title: "Warlord Geargut ThrottleKlaw"
 slug: warlord-geargut-throttleklaw
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [npc, orks, line-dw]
 sources:
@@ -39,8 +39,8 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| [Big Shoota](../weapons/big-shoota.md) | Heavy | 60m | S/3/10 | 1d10+8 I | 2 | Full | Inaccurate, Unreliable |
-| [Power Klaw](../weapons/power-klaw.md) | Melee | — | — | 2d10+22 E | 10 | — | Power Field, Tearing, Unwieldy |
+| [Big Shoota](../weapons/big-shoota.md) | Heavy | 60m | S/3/10 | 1d10+8 I | 2 | Full | [Inaccurate](../qualities/inaccurate-quality.md), [Unreliable](../qualities/unreliable-quality.md) |
+| [Power Klaw](../weapons/power-klaw.md) | Melee | — | — | 2d10+22 E | 10 | — | [Power Field](../qualities/power-field-quality.md), [Tearing](../qualities/tearing-quality.md), [Unwieldy](../qualities/unwieldy-quality.md) |
 
 ### Special rules
 

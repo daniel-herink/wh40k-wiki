@@ -41,8 +41,8 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Shotgun](../weapons/shotgun.md) | Basic | 30m | S/–/– | 1d10+4 (I) | 0 | 8 | 2 Full | Scatter |
-| [Hand Flamer](../weapons/hand-flamer.md) | Pistol | 10m | S/–/– | 1d10+4 (E) | 2 | 2 | 2 Full | Flame, Spray |
+| [Shotgun](../weapons/shotgun.md) | Basic | 30m | S/–/– | 1d10+4 (I) | 0 | 8 | 2 Full | [Scatter](../qualities/scatter-quality.md) |
+| [Hand Flamer](../weapons/hand-flamer.md) | Pistol | 10m | S/–/– | 1d10+4 (E) | 2 | 2 | 2 Full | [Flame](../qualities/flame-quality.md), [Spray](../qualities/spray-quality.md) |
 
 ### Special rules
 

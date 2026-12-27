@@ -3,7 +3,7 @@ title: "Rubis"
 slug: rubis
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [npc, heretics-and-cultists, line-bc]
 sources:
@@ -47,8 +47,8 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| Enslaved [Plasma Gun](../weapons/plasma-gun.md) | Basic | 90m | S/2/– | 1d10+8 E | 10 | 20 | 5 Full | Maximal |
-| Luminen Capacitors | Melee | — | — | 1d10+4 E | 2 | — | — | Shocking |
+| Enslaved [Plasma Gun](../weapons/plasma-gun.md) | Basic | 90m | S/2/– | 1d10+8 E | 10 | 20 | 5 Full | [Maximal](../qualities/maximal-quality.md) |
+| Luminen Capacitors | Melee | — | — | 1d10+4 E | 2 | — | — | [Shocking](../qualities/shocking-quality.md) |
 
 _Source: BC Game Master's Kit, p. 25_
 

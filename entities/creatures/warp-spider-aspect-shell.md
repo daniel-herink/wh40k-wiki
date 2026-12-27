@@ -3,7 +3,7 @@ title: "Warp Spider Aspect Shell"
 slug: warp-spider-aspect-shell
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [rt]
 tags: [creature, eldar, line-rt]
 sources:
@@ -36,7 +36,7 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| Death Spinner | 40m | S/–/– | 4d10+5 R | 2 | 30 | 2 Full | Blast (2), Reliable, Tearing |
+| Death Spinner | 40m | S/–/– | 4d10+5 R | 2 | 30 | 2 Full | [Blast](../qualities/blast-quality.md) (2), [Reliable](../qualities/reliable-quality.md), [Tearing](../qualities/tearing-quality.md) |
 
 _Source: RT Warpstorm 3: Fallen Suns, p. 66_
 

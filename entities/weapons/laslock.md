@@ -3,7 +3,7 @@ title: "Laslock"
 slug: laslock
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh1, rt, ow, dh2]
 tags: [weapon, line-dh1, line-rt, line-ow, line-dh2]
 sources:
@@ -20,9 +20,9 @@ class: ["Basic"]
 
 | Source | Page | Authority | Mode | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 The Inquisitor's Handbook | 178 | official | — | Basic | 70m | S/–/– | 1d10+4 E | 0 | 1 | Full | Unreliable | 4 kg | 40 | Plentiful |
-| OW Core Rulebook | 175 | official | — | Basic | 70m | S/–/ | 1d10+4 E | 0 | 1 | Half | Unreliable | 4 kg | — | Plentiful |
-| DH2 Core Rulebook | 153 | official | — | Basic | 70m | S/–/ | 1d10+4 E | 0 | 1 | Half | Unreliable | 4 kg | — | Plentiful |
+| DH1 The Inquisitor's Handbook | 178 | official | — | Basic | 70m | S/–/– | 1d10+4 E | 0 | 1 | Full | [Unreliable](../qualities/unreliable-quality.md) | 4 kg | 40 | Plentiful |
+| OW Core Rulebook | 175 | official | — | Basic | 70m | S/–/ | 1d10+4 E | 0 | 1 | Half | [Unreliable](../qualities/unreliable-quality.md) | 4 kg | — | Plentiful |
+| DH2 Core Rulebook | 153 | official | — | Basic | 70m | S/–/ | 1d10+4 E | 0 | 1 | Half | [Unreliable](../qualities/unreliable-quality.md) | 4 kg | — | Plentiful |
 | RT The Fringe is Yours | 129 | fan | – | Basic | 60m | S/-/- | 1d10+6E | 2 | – | – | Integrated | — | — | Scarce |
 
 ## Description

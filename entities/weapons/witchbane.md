@@ -3,7 +3,7 @@ title: "Witchbane"
 slug: witchbane
 type: weapon
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dw]
 tags: [weapon, line-dw]
 sources:
@@ -17,7 +17,7 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DW Rites of Battle | 159 | official | Melee | — | — | 1d10+5 R | 4 | — | N/A | Balanced, Tearing | 8 kg | 10 | Famed |
+| DW Rites of Battle | 159 | official | Melee | — | — | 1d10+5 R | 4 | — | N/A | [Balanced](../qualities/balanced-quality.md), [Tearing](../qualities/tearing-quality.md) | 8 kg | 10 | Famed |
 
 ## Description
 

@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 20
 
-**Armour:** Best Craftsmanship [xeno mesh](../armour/xeno-mesh.md)
+**Armour:** [Best Craftsmanship](../qualities/craftsmanship.md) [xeno mesh](../armour/xeno-mesh.md)
 
 **Total TB:** 4
 
@@ -36,9 +36,9 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Archeotech laspistol](../weapons/archeotech-laspistol.md) | Pistol | 90m | S/3/– | 1d10+3 E | 2 | 70 | Full | Accurate, Reliable |
+| [Archeotech laspistol](../weapons/archeotech-laspistol.md) | Pistol | 90m | S/3/– | 1d10+3 E | 2 | 70 | Full | [Accurate](../qualities/accurate-quality.md), [Reliable](../qualities/reliable-quality.md) |
 | digi-melta | Pistol | 3m | S/–/– | 2d10+4 E | 12 | 1 | Full | — |
-| Best Craftsmanship power sword | Melee | — | — | 1d10+9 E | 5 | — | — | Balanced, Power Field |
+| Best Craftsmanship power sword | Melee | — | — | 1d10+9 E | 5 | — | — | [Balanced](../qualities/balanced-quality.md), [Power Field](../qualities/power-field-quality.md) |
 | baleful eye concealed behind eyepatch | Pistol | 10m | S/2/– | 1d10+4 E | 7 | 40 | 2 Full | — |
 
 ### Special rules

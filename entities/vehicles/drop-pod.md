@@ -48,7 +48,7 @@ sources:
 
 | Weapon | Facing | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|---|
-| [Storm bolter](../weapons/storm-bolter.md) | All | Basic | 90m | –/–/6 | 1d10+5 X | 4 | 120 | Full | Storm, Tearing |
+| [Storm bolter](../weapons/storm-bolter.md) | All | Basic | 90m | –/–/6 | 1d10+5 X | 4 | 120 | Full | [Storm](../qualities/storm-quality.md), [Tearing](../qualities/tearing-quality.md) |
 
 This weapon may only be used after the Drop Pod has landed, and is controlled by the drop pod’s machine spirit (BS 40)
 
@@ -86,7 +86,7 @@ _Source: RT Into the Storm, p. 183_
 
 | Weapon | Facing | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Storm bolter](../weapons/storm-bolter.md) | All | 100m | S/2/4 | 2d10+5 X | 5 | 100 | 2 Full | Storm, Tearing |
+| [Storm bolter](../weapons/storm-bolter.md) | All | 100m | S/2/4 | 2d10+5 X | 5 | 100 | 2 Full | [Storm](../qualities/storm-quality.md), [Tearing](../qualities/tearing-quality.md) |
 
 #### Special rules
 

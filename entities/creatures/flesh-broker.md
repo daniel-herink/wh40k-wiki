@@ -3,7 +3,7 @@ title: "Flesh Broker"
 slug: flesh-broker
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [creature, outlaws-and-renegades, line-bc]
 sources:
@@ -38,8 +38,8 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Special |
 |---|---|---|---|---|---|---|
-| [Sword](../weapons/sword.md) | Melee | — | — | 1d10+4 R | 0 | Balanced |
-| Scrap-Gun | Basic | 25m | S/–/– | 1d10+7 R | 0 | Crippling [1], Inaccurate, Primitive [7], Unreliable |
+| [Sword](../weapons/sword.md) | Melee | — | — | 1d10+4 R | 0 | [Balanced](../qualities/balanced-quality.md) |
+| Scrap-Gun | Basic | 25m | S/–/– | 1d10+7 R | 0 | [Crippling](../qualities/crippling-quality.md) [1], [Inaccurate](../qualities/inaccurate-quality.md), [Primitive](../qualities/primitive-quality.md) [7], [Unreliable](../qualities/unreliable-quality.md) |
 
 _Source: BC Tome of Decay, p. 124_
 

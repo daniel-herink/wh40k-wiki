@@ -3,7 +3,7 @@ title: "Statuary of Dionaea"
 slug: statuary-of-dionaea
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [creature, daemons-of-slaanesh, line-bc]
 sources:
@@ -40,7 +40,7 @@ sources:
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| Stone Fists | Melee | 1d10+6 I | 0 | Concussive, Felling [2] |
+| Stone Fists | Melee | 1d10+6 I | 0 | [Concussive](../qualities/concussive-quality.md), [Felling](../qualities/felling-quality.md) [2] |
 
 _Source: BC Tome of Excess, p. 121_
 

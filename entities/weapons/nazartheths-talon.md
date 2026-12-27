@@ -3,7 +3,7 @@ title: "Nazartheth's Talon"
 slug: nazartheths-talon
 type: weapon
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dw]
 tags: [weapon, line-dw]
 sources:
@@ -17,7 +17,7 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Dam | Pen | Special | Wt | Req | Renown |
 |---|---|---|---|---|---|---|---|---|---|
-| DW The Emperor's Chosen | 57 | official | Melee | 1d10+7 E | 6 | Power Field, Special | 2 kg | 35 | Famed |
+| DW The Emperor's Chosen | 57 | official | Melee | 1d10+7 E | 6 | [Power Field](../qualities/power-field-quality.md), Special | 2 kg | 35 | Famed |
 
 ## Description
 

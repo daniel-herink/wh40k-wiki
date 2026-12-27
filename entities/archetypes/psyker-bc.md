@@ -3,7 +3,7 @@ title: "Psyker (BC)"
 slug: psyker-bc
 type: bc-archetype
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [bc]
 tags: [archetype, line-bc]
 sources:
@@ -28,7 +28,7 @@ Black Crusade [archetype](archetypes.md).
 
 **Starting Traits:** [Psyker](../traits/psyker.md)
 
-**Starting Gear:** Common Craftsmanship Laspistol or Common Craftsmanship Stub Revolver, Good Craftsmanship Sword or Common Craftsmanship Neural Whip, Flak Cloak, Psy-focus, dataslate filled with arcane lore _(changed by the errata, see below)_
+**Starting Gear:** [Common Craftsmanship](../qualities/craftsmanship.md) Laspistol or Common Craftsmanship Stub Revolver, Good Craftsmanship Sword or Common Craftsmanship Neural Whip, Flak Cloak, Psy-focus, dataslate filled with arcane lore _(changed by the errata, see below)_
 
 **Wounds:** 8+1d5
 

@@ -3,7 +3,7 @@ title: "Steam Drill"
 slug: steam-drill
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -17,7 +17,7 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|
-| DH1 The Inquisitor's Handbook | 100 | official | Melee | — | 2d10 I | 3 | Primitive, Unbalanced, Unwieldy | 18 kg | 100 | Very Rare |
+| DH1 The Inquisitor's Handbook | 100 | official | Melee | — | 2d10 I | 3 | [Primitive](../qualities/primitive-quality.md), [Unbalanced](../qualities/unbalanced-quality.md), [Unwieldy](../qualities/unwieldy-quality.md) | 18 kg | 100 | Very Rare |
 
 ## Description
 

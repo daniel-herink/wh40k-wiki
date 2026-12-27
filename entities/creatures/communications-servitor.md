@@ -38,7 +38,7 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Unarmed | 1d5+4 | — | Primitive |
+| Unarmed | 1d5+4 | — | [Primitive](../qualities/primitive-quality.md) |
 
 _Source: DH1 The Radical's Handbook, p. 207_
 

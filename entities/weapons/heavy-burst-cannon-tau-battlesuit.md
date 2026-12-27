@@ -19,9 +19,9 @@ class: ["Heavy", "Riptide", "\u2013"]
 
 | Source | Page | Authority | Mode | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT Tau Character Guide (as “Heavy Burst Cannon”) | 36 | official | — | Heavy | 80m | –/6/12 | 2d10+7 E | 6 | 120 | 4 Full | Tearing | 35 kg | Very Rare |
+| RT Tau Character Guide (as “Heavy Burst Cannon”) | 36 | official | — | Heavy | 80m | –/6/12 | 2d10+7 E | 6 | 120 | 4 Full | [Tearing](../qualities/tearing-quality.md) | 35 kg | Very Rare |
 | RT Fear and Loathing 1.5.2 (as “Heavy Burst Cannon”) | 81 | fan | – | Riptide | 90m | -/-/6 | 210+5E | 5 | — | — | – | — | Near Unique |
-| RT Fear and Loathing 1.5.2 (as “Heavy Burst Cannon”) | 81 | fan | Novacharge | – | 90m | -/-/6 | 2d10+5E | 5 | — | — | Overheats, Storm, Tearing | — | – |
+| RT Fear and Loathing 1.5.2 (as “Heavy Burst Cannon”) | 81 | fan | Novacharge | – | 90m | -/-/6 | 2d10+5E | 5 | — | — | [Overheats](../qualities/overheats-quality.md), [Storm](../qualities/storm-quality.md), [Tearing](../qualities/tearing-quality.md) | — | – |
 
 ## Mounted on
 

@@ -3,7 +3,7 @@ title: "Interrogator Crane"
 slug: interrogator-crane
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [npc, inquisition, line-bc]
 sources:
@@ -33,7 +33,7 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Special |
 |---|---|---|---|---|---|
-| [Bolt Pistol](../weapons/bolt-pistol.md) | 30m | S/2/– | 1d10+5 | 4 | Tearing |
+| [Bolt Pistol](../weapons/bolt-pistol.md) | 30m | S/2/– | 1d10+5 | 4 | [Tearing](../qualities/tearing-quality.md) |
 | [Power Sword](../weapons/power-sword.md) | — | — | 1d10+9 | 5 | — |
 
 ### Special rules

@@ -50,7 +50,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Fist | 1d10+15 E | — | I, or R, Primitive |
+| Fist | 1d10+15 E | — | I, or R, [Primitive](../qualities/primitive-quality.md) |
 
 _Source: DH1 Core Rulebook, p. 342_
 
@@ -87,7 +87,7 @@ _Source: DH1 Core Rulebook, p. 342_
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
 | Implanted Lascutter | Heavy | 2m | S/–/– | 2d10+16 (E) | 10 | 5 | 2 Full | Can only be used on stationary targets |
-| Implanted Servo-Fist | Melee | — | — | 1d10+9 (R) | 0 | — | — | Tearing |
+| Implanted Servo-Fist | Melee | — | — | 1d10+9 (R) | 0 | — | — | [Tearing](../qualities/tearing-quality.md) |
 
 _Source: DH2 Core Rulebook, p. 398_
 

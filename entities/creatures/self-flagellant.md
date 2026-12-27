@@ -34,7 +34,7 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Balled Fist | — | — | 1d5-2 I, Primitive |
+| Balled Fist | — | — | 1d5-2 I, [Primitive](../qualities/primitive-quality.md) |
 | [Scoriada](../weapons/scoriada.md) | — | — | — |
 
 ### Special rules

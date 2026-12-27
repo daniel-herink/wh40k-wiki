@@ -34,7 +34,7 @@ sources:
 
 | Weapon | Class | Range | Damage | Pen | Special |
 |---|---|---|---|---|---|
-| Rending bite | Melee | — | 2d10+8 | 2 | Tearing, Toxic |
+| Rending bite | Melee | — | 2d10+8 | 2 | [Tearing](../qualities/tearing-quality.md), [Toxic](../qualities/toxic-quality.md) |
 | tongue lash | Pistol | 15m | 1d10+4 | — | Ensnaring Grasp |
 
 ### Special rules

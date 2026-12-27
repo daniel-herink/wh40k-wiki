@@ -38,10 +38,10 @@ aliases: ["Godwyn-De'az Heavy Bolter", "Heavy Bolter (Solar)"]
 | Source | Page | Authority | Mode | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | DH1 Core Rulebook | 131 | official | — | Heavy | 120m | –/–/10 | 2d10 X | 5 | 60 | 2 Full | — | 40 kg | 2,000 | Very Rare |
-| BC Core Rulebook | 155 | official | — | Heavy | 150m | –/–/6 | 1d10+8X | 5 | 60 | Full | Tearing | 40 kg | — | Very Rare |
-| OW Core Rulebook | 175 | official | — | Heavy | 150m | –/–/6 | 1d10+8 X | 5 | 60 | Full | Tearing | 40 kg | — | Very Rare |
-| DH2 Core Rulebook | 153 | official | — | Heavy | 150m | –/–/6 | 1d10+8 X | 5 | 60 | Full | Tearing | 40 kg | — | Very Rare |
-| RT The Fringe is Yours | 95 | fan | – | Heavy | 150m | -/-/6 | 1d10+8X | 5 | — | — | Tearing | — | — | Very Rare |
+| BC Core Rulebook | 155 | official | — | Heavy | 150m | –/–/6 | 1d10+8X | 5 | 60 | Full | [Tearing](../qualities/tearing-quality.md) | 40 kg | — | Very Rare |
+| OW Core Rulebook | 175 | official | — | Heavy | 150m | –/–/6 | 1d10+8 X | 5 | 60 | Full | [Tearing](../qualities/tearing-quality.md) | 40 kg | — | Very Rare |
+| DH2 Core Rulebook | 153 | official | — | Heavy | 150m | –/–/6 | 1d10+8 X | 5 | 60 | Full | [Tearing](../qualities/tearing-quality.md) | 40 kg | — | Very Rare |
+| RT The Fringe is Yours | 95 | fan | – | Heavy | 150m | -/-/6 | 1d10+8X | 5 | — | — | [Tearing](../qualities/tearing-quality.md) | — | — | Very Rare |
 
 ### Description
 
@@ -73,7 +73,7 @@ _Source: RT The Fringe is Yours, p. 98 (fan)_
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT Core Rulebook | 119 | official | Heavy | 120m | –/–/10 | 2d10+2 X | 5 | 60 | Full | Tearing | 40 kg | Very Rare |
+| RT Core Rulebook | 119 | official | Heavy | 120m | –/–/10 | 2d10+2 X | 5 | 60 | Full | [Tearing](../qualities/tearing-quality.md) | 40 kg | Very Rare |
 
 ### Description
 
@@ -85,4 +85,4 @@ _Source: RT Core Rulebook, p. 123_
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH2 Enemies Within | 44 | official | Heavy | 140m | –/–/6 | 1d10+8 X | 5 | 80 | Full | Reliable, Tearing | 35 kg | Extremely Rare |
+| DH2 Enemies Within | 44 | official | Heavy | 140m | –/–/6 | 1d10+8 X | 5 | 80 | Full | [Reliable](../qualities/reliable-quality.md), [Tearing](../qualities/tearing-quality.md) | 35 kg | Extremely Rare |

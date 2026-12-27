@@ -34,7 +34,7 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Teeth | 1d5+3 R | — | Primitive |
+| Teeth | 1d5+3 R | — | [Primitive](../qualities/primitive-quality.md) |
 
 ### Special rules
 

@@ -3,7 +3,7 @@ title: "Vespid Stingwing"
 slug: vespid-stingwing
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [creature, tau-empire, line-dw]
 sources:
@@ -40,7 +40,7 @@ sources:
 | Weapon | Range | RoF | Damage | Pen | Special |
 |---|---|---|---|---|---|
 | Claws | — | — | 1d10+3 | 4 | — |
-| [neutron blaster](../weapons/vespid-neutron-blaster.md) | 30m | S/–/– | 1d10+12 E | 8 | Toxic |
+| [neutron blaster](../weapons/vespid-neutron-blaster.md) | 30m | S/–/– | 1d10+12 E | 8 | [Toxic](../qualities/toxic-quality.md) |
 
 ### Special rules
 

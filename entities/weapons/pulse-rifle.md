@@ -22,12 +22,12 @@ class: ["Basic"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT Tau Character Guide | 29 | official | Basic | 150m | S/2/4 | 2d10+3 E | 4 | 36 | Half | Gyro-Stabilised | 8 kg | Very Rare |
-| RT Into the Storm | 121 | official | Basic | 150m | S/2/4 | 2d10+3 E | 4 | 36 | Half | Gyro-Stabilised | 8 kg | Very Rare |
-| RT Twilight Crusade | 114 | official | Basic | 150m | S/2/4 | 2d10+3 E | 4 | 36 | Half | Gyro-Stabilised | 8 kg | Very Rare |
-| DW Core Rulebook | 367 | official | Basic | 150m | S/2/4 | 2d10+2 E | 4 | 36 | Half | Gyro-stabilised | — | — |
+| RT Tau Character Guide | 29 | official | Basic | 150m | S/2/4 | 2d10+3 E | 4 | 36 | Half | [Gyro-Stabilised](../qualities/gyro-stabilised-quality.md) | 8 kg | Very Rare |
+| RT Into the Storm | 121 | official | Basic | 150m | S/2/4 | 2d10+3 E | 4 | 36 | Half | [Gyro-Stabilised](../qualities/gyro-stabilised-quality.md) | 8 kg | Very Rare |
+| RT Twilight Crusade | 114 | official | Basic | 150m | S/2/4 | 2d10+3 E | 4 | 36 | Half | [Gyro-Stabilised](../qualities/gyro-stabilised-quality.md) | 8 kg | Very Rare |
+| DW Core Rulebook | 367 | official | Basic | 150m | S/2/4 | 2d10+2 E | 4 | 36 | Half | [Gyro-stabilised](../qualities/gyro-stabilised-quality.md) | — | — |
 | DH2 Enemies Without | 51 | official | Basic | 150m | S/2/4 | 2d10+3 E | 4 | 36 | Half | — | 8 kg | Extremely Rare |
-| RT Fear and Loathing 1.5.2 | 74 | fan | Basic | 150m | S/2/4 | 2d10+3E | 4 | 36 | Half | Gyro-stabilized | — | Very Rare |
+| RT Fear and Loathing 1.5.2 | 74 | fan | Basic | 150m | S/2/4 | 2d10+3E | 4 | 36 | Half | [Gyro-stabilized](../qualities/gyro-stabilised-quality.md) | — | Very Rare |
 
 ## Description
 

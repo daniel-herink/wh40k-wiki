@@ -3,7 +3,7 @@ title: "Corposant Stave"
 slug: corposant-stave
 type: weapon
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt]
 tags: [weapon, line-rt, fan-made]
 authority: fan
@@ -20,7 +20,7 @@ class: ["Melee"]
 
 | Source | Page | Authority | Mode | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT The Fringe is Yours | 129 | fan | – | Melee | – | – | 1d10+8E | 6 | – | – | Concussive, Haywire | Extremely Rare |
+| RT The Fringe is Yours | 129 | fan | – | Melee | – | – | 1d10+8E | 6 | – | – | [Concussive](../qualities/concussive-quality.md), [Haywire](../qualities/haywire-quality.md) | Extremely Rare |
 
 ## Description
 

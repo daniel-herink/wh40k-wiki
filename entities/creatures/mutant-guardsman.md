@@ -36,6 +36,6 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Fists | 1d10+5 | — | Primitive |
+| Fists | 1d10+5 | — | [Primitive](../qualities/primitive-quality.md) |
 
 _Source: DH1 Shattered Hope, p. 22_

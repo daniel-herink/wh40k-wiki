@@ -78,7 +78,7 @@ _Source: DH1 Core Rulebook, p. 350_
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| Claws or fangs | Melee | 1d10+1 R | — | Primitive, Toxic |
+| Claws or fangs | Melee | 1d10+1 R | — | [Primitive](../qualities/primitive-quality.md), [Toxic](../qualities/toxic-quality.md) |
 
 _Source: RT The Navis Primer, p. 110_
 

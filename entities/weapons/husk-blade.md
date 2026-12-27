@@ -3,7 +3,7 @@ title: "Husk Blade"
 slug: husk-blade
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -17,7 +17,7 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|
-| RT The Soul Reaver | 113 | official | Melee | – | 1d10+ 3 R | 7 | Balanced, Felling (1), Power Field | 3 kg | Unique |
+| RT The Soul Reaver | 113 | official | Melee | – | 1d10+ 3 R | 7 | [Balanced](../qualities/balanced-quality.md), [Felling](../qualities/felling-quality.md) (1), [Power Field](../qualities/power-field-quality.md) | 3 kg | Unique |
 
 ## Description
 

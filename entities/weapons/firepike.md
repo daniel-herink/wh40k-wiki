@@ -3,7 +3,7 @@ title: "Firepike"
 slug: firepike
 type: weapon
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -20,9 +20,9 @@ class: ["Basic"]
 
 | Source | Page | Authority | Mode | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT Hostile Acquisitions | 54 | official | — | Basic | 60m | S/–/– | 2d10+10 E | 13 | 20 | 4 Full | Reliable | 6 kg | Unique |
-| RT Eldar Character Guide (as “Eldar Firepike”) | 54 | fan | — | Basic | 60m | S/–/– | 2d10+10 E | 13 | 20 | 4 Full | Reliable | 6 kg | Unique |
-| RT Fear and Loathing 1.5.2 | 86 | fan | – | Basic | 40m | S/-/- | 2d10+12E | 13 | 6 | Full | Reliable, Melta | — | Unique |
+| RT Hostile Acquisitions | 54 | official | — | Basic | 60m | S/–/– | 2d10+10 E | 13 | 20 | 4 Full | [Reliable](../qualities/reliable-quality.md) | 6 kg | Unique |
+| RT Eldar Character Guide (as “Eldar Firepike”) | 54 | fan | — | Basic | 60m | S/–/– | 2d10+10 E | 13 | 20 | 4 Full | [Reliable](../qualities/reliable-quality.md) | 6 kg | Unique |
+| RT Fear and Loathing 1.5.2 | 86 | fan | – | Basic | 40m | S/-/- | 2d10+12E | 13 | 6 | Full | [Reliable](../qualities/reliable-quality.md), [Melta](../qualities/melta-quality.md) | — | Unique |
 
 ## Description
 

@@ -3,7 +3,7 @@ title: "Broadside Battlesuit"
 slug: broadside-battlesuit
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [creature, tau-empire, line-dw]
 sources:
@@ -51,10 +51,10 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 | Weapon | Class | Range | RoF | Damage | Pen | Special |
 |---|---|---|---|---|---|---|
-| Twin-linked [Broadside Railgun](../weapons/broadside-railgun.md) | Mounted | 500m | S/–/– | 3d10+30 I | 15 | Twin-linked |
-| Twin-linked [Ion Cannon](../weapons/ion-cannon.md) | Mounted | 200m | S/–/3 | 3d10+10 E | 9 | Twin-linked |
+| Twin-linked [Broadside Railgun](../weapons/broadside-railgun.md) | Mounted | 500m | S/–/– | 3d10+30 I | 15 | [Twin-linked](../qualities/twin-linked-quality.md) |
+| Twin-linked [Ion Cannon](../weapons/ion-cannon.md) | Mounted | 200m | S/–/3 | 3d10+10 E | 9 | [Twin-linked](../qualities/twin-linked-quality.md) |
 | [Smart Missile System](../weapons/smart-missile-system-tau-battlesuit.md) | — | 90m | –/–/4 | 1d10+12 X | 4 | Arm Weapon Mounting |
-| Twin-linked [Plasma Rifle](../weapons/plasma-rifle-tau-battlesuit.md) | — | 90m | S/2/– | 2d10+9 E | 10 | Arm Weapon Mounting, Tearing, Twin-linked |
+| Twin-linked [Plasma Rifle](../weapons/plasma-rifle-tau-battlesuit.md) | — | 90m | S/2/– | 2d10+9 E | 10 | Arm Weapon Mounting, [Tearing](../qualities/tearing-quality.md), [Twin-linked](../qualities/twin-linked-quality.md) |
 
 _Source: DW Mark of the Xenos, p. 12_
 
@@ -100,7 +100,7 @@ _Source: DW Mark of the Xenos, p. 12–13_
 
 | Weapon | Class | Range | RoF | Damage | Pen | Special |
 |---|---|---|---|---|---|---|
-| Twin-linked [Broadside Railgun](../weapons/broadside-railgun.md) | Mounted | 500m | S/–/– | 3d10+32 I | 15 | Twin-linked |
+| Twin-linked [Broadside Railgun](../weapons/broadside-railgun.md) | Mounted | 500m | S/–/– | 3d10+32 I | 15 | [Twin-linked](../qualities/twin-linked-quality.md) |
 | [Smart Missile System](../weapons/smart-missile-system-tau-battlesuit.md) | — | 90m | –/–/4 | 1d10+14 X | 4 | Arm Weapon Mounting |
 
 _Source: DW Rising Tempest, p. 141_

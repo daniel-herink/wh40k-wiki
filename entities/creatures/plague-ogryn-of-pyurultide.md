@@ -3,7 +3,7 @@ title: "Plague Ogryn of Pyurultide"
 slug: plague-ogryn-of-pyurultide
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [creature, mutants, line-bc]
 sources:
@@ -40,8 +40,8 @@ sources:
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| Claws and Tusks | Melee | 1d10+10 R | 0 | Toxic [3] |
-| Massive Club | Melee | 2d10+10 I | 0 | Unbalanced |
+| Claws and Tusks | Melee | 1d10+10 R | 0 | [Toxic](../qualities/toxic-quality.md) [3] |
+| Massive Club | Melee | 2d10+10 I | 0 | [Unbalanced](../qualities/unbalanced-quality.md) |
 
 _Source: BC Tome of Decay, p. 91_
 

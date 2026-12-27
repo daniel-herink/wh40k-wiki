@@ -35,8 +35,8 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| Compact needle pistol | 15m | S/–/– | — | 0 | 3 | Full | 1d10-1 R, Accurate, Toxic |
-| serpentine power blade | — | — | 1d0+4 E | 6 | — | — | Fast, Power Field |
+| Compact needle pistol | 15m | S/–/– | — | 0 | 3 | Full | 1d10-1 R, [Accurate](../qualities/accurate-quality.md), [Toxic](../qualities/toxic-quality.md) |
+| serpentine power blade | — | — | 1d0+4 E | 6 | — | — | [Fast](../qualities/fast-quality.md), [Power Field](../qualities/power-field-quality.md) |
 
 _Source: DH1 Haarlock's Legacy 2: Damned Cities, p. 61_
 

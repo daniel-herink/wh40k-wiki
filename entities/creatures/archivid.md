@@ -36,7 +36,7 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| Torso-Mounted Compact Webber | — | 25m | S/–/– | — | 0 | 10 | 2 Full | Exotic, Dam 0, Blast [5], Snare |
+| Torso-Mounted Compact Webber | — | 25m | S/–/– | — | 0 | 10 | 2 Full | Exotic, Dam 0, [Blast](../qualities/blast-quality.md) [5], [Snare](../qualities/snare-quality.md) |
 | Servo-Fist | Melee | — | — | 1d10+4 I | 2 | — | — | — |
 
 _Source: DH1 The Lathe Worlds, p. 121_

@@ -3,7 +3,7 @@ title: "Lascannon"
 slug: lascannon
 type: weapon
 created: 2026-12-23
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dh1, rt]
 tags: [weapon, line-dh1, line-rt, fan-made]
 authority: fan
@@ -21,8 +21,8 @@ class: ["Heavy"]
 
 | Source | Page | Authority | Mode | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 Las Weapons | 6 | fan | — | Heavy | 600m | S/-/- | by magazine | by magazine | Heavy Lasgenerator | 8 Full | Reliable, Tripod, Flak plate | 75 kg | 8500 | Very Rare |
-| RT The Fringe is Yours | 95 | fan | – | Heavy | 300m | S/-/- | 5d10+10E | 10 | — | — | Proven (3) | — | — | Very Rare |
+| DH1 Las Weapons | 6 | fan | — | Heavy | 600m | S/-/- | by magazine | by magazine | Heavy Lasgenerator | 8 Full | [Reliable](../qualities/reliable-quality.md), [Tripod](../qualities/tripod-quality.md), [Flak plate](../qualities/flak-plate-quality.md) | 75 kg | 8500 | Very Rare |
+| RT The Fringe is Yours | 95 | fan | – | Heavy | 300m | S/-/- | 5d10+10E | 10 | — | — | [Proven](../qualities/proven-quality.md) (3) | — | — | Very Rare |
 
 ## Description
 

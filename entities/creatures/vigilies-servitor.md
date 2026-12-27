@@ -38,12 +38,12 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Power Lance](../weapons/power-lance.md) | Melee/Thrown | 10m | — | 1d10+14 E | 6 | — | — | Power field |
+| [Power Lance](../weapons/power-lance.md) | Melee/Thrown | 10m | — | 1d10+14 E | 6 | — | — | [Power field](../qualities/power-field-quality.md) |
 | Servo-Fist (x2) | Melee | — | — | 1d10+10 I | 0 | — | — | — |
-| Sunder Shield (Adamantine) | Melee | — | — | 1d5+14 I | 2 | — | — | Defensive, Power Field |
-| Integrated Catalytic Mass Driver | Basic | 120m | S/–/5 | 1d10 R | 12 | — | — | Reliable |
-| Integrated Grenade Launcher with Fire Selector for Haywire Grenades | Basic | 45m | S/–/– | — | — | 8 | Full | N/A, Haywire (3), Storm, Reliable |
-| Integrated Grenade Launcher with Fire Selector for [Krak Grenades](../gear/grenades-and-missiles.md#krak-grenade) | Basic | 45m | S/–/– | 2d10+4 X | 6 | 8 | Full | Storm, Reliable |
+| Sunder Shield (Adamantine) | Melee | — | — | 1d5+14 I | 2 | — | — | [Defensive](../qualities/defensive-quality.md), [Power Field](../qualities/power-field-quality.md) |
+| Integrated Catalytic Mass Driver | Basic | 120m | S/–/5 | 1d10 R | 12 | — | — | [Reliable](../qualities/reliable-quality.md) |
+| Integrated Grenade Launcher with Fire Selector for Haywire Grenades | Basic | 45m | S/–/– | — | — | 8 | Full | N/A, [Haywire](../qualities/haywire-quality.md) (3), [Storm](../qualities/storm-quality.md), [Reliable](../qualities/reliable-quality.md) |
+| Integrated Grenade Launcher with Fire Selector for [Krak Grenades](../gear/grenades-and-missiles.md#krak-grenade) | Basic | 45m | S/–/– | 2d10+4 X | 6 | 8 | Full | [Storm](../qualities/storm-quality.md), [Reliable](../qualities/reliable-quality.md) |
 
 ### Special rules
 

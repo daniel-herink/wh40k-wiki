@@ -3,7 +3,7 @@ title: "Ork Flash Git"
 slug: ork-flash-git
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [creature, orks, line-dw]
 sources:
@@ -39,7 +39,7 @@ sources:
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
 | [Snazzgun](../weapons/snazzgun.md) | Heavy | 90m | S/2/– | 1d10+9 I | 1d5 | 20 | 2 Full | — |
-| Kustom Choppa | Melee | — | — | 1d10+13 R | 2 | — | — | Tearing, Unbalanced |
+| Kustom Choppa | Melee | — | — | 1d10+13 R | 2 | — | — | [Tearing](../qualities/tearing-quality.md), [Unbalanced](../qualities/unbalanced-quality.md) |
 
 ### Special rules
 
@@ -47,7 +47,7 @@ sources:
 
 - More Dakka: Change Rate of Fire to S/2/4.
 - Shootier: Increase damage to 1d10+12 I.
-- Blasta: Increase Pen to 1d10, change damage type to Energy and add the Overheats quality.
+- Blasta: Increase Pen to 1d10, change damage type to Energy and add the [Overheats](../qualities/overheats-quality.md) quality.
 
 **Lissen Ta Me Coz I’z Da Biggest!:** Ork Flash Gitz may use the Intimidate Skill in place of the Command Skill when interacting with other greenskins. In addition, as a Full Action, a Flash Git may bellow commands and threaten extreme violence to a single greenskin Horde within 10m, requiring a Challenging (+0) Intimidate Test. If successful, that Horde immediately recovers 1d5 Magnitude, +1 for every Degree of Success.
 

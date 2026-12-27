@@ -38,7 +38,7 @@ sources:
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
 | Best Quality Boltgun | 90m | S/2/– | 1d10+5 X | 4 | 24 | Full | Never Jams |
-| spare clip, good quality power sword | — | — | 1d10+8 E | 6 | — | — | Balanced, Powerfield, +5 to attack Tests |
+| spare clip, good quality power sword | — | — | 1d10+8 E | 6 | — | — | [Balanced](../qualities/balanced-quality.md), [Powerfield](../qualities/power-field-quality.md), +5 to attack Tests |
 
 _Includes Strength Bonus._
 

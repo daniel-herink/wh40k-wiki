@@ -33,7 +33,7 @@ sources:
 
 **Traits:** [Touched by the Fates](../traits/touched-by-the-fates-trait.md) 2
 
-**Armour:** Best-craftsmanship jade light power armour (all 8)
+**Armour:** [Best-craftsmanship](../qualities/craftsmanship.md) jade light power armour (all 8)
 
 **Gear:** 2 las-gauntlet clips, best-craftsmanship robes of shifting fabric, 3 plasma grenades
 
@@ -41,8 +41,8 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Special |
 |---|---|---|---|---|---|
-| concealed las gauntlet built into the power armour | 50m | S/4/– | 1d10+4 E | — | pen 1, clip 20, reload full, reliable |
-| best-craftsmanship archeotech power sword | — | — | — | — | 1d10+9* E, pen 10, power field, balanced |
+| concealed las gauntlet built into the power armour | 50m | S/4/– | 1d10+4 E | — | pen 1, clip 20, reload full, [reliable](../qualities/reliable-quality.md) |
+| best-craftsmanship archeotech power sword | — | — | — | — | 1d10+9* E, pen 10, [power field](../qualities/power-field-quality.md), [balanced](../qualities/balanced-quality.md) |
 
 _Source: RT Lure of the Expanse, p. 125_
 

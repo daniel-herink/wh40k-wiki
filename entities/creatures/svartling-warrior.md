@@ -3,7 +3,7 @@ title: "Svartling Warrior"
 slug: svartling-warrior
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [creature, heretics-and-cultists, line-bc]
 sources:
@@ -40,8 +40,8 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| Fungal musket | Basic | 30m | S/–/– | 1d10+4 I | 6 | 1 | 2 Full | Hallucinogenic [1] |
-| dust grenades | Thrown | 6m | S/–/– | 1d10+2 X | 0 | 1 | — | Toxic [1], Blast [3], Smoke |
+| Fungal musket | Basic | 30m | S/–/– | 1d10+4 I | 6 | 1 | 2 Full | [Hallucinogenic](../qualities/hallucinogenic-quality.md) [1] |
+| dust grenades | Thrown | 6m | S/–/– | 1d10+2 X | 0 | 1 | — | [Toxic](../qualities/toxic-quality.md) [1], [Blast](../qualities/blast-quality.md) [3], [Smoke](../qualities/smoke-quality.md) |
 
 ### Special rules
 

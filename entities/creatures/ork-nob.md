@@ -59,9 +59,9 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| [Slugga](../weapons/slugga.md) | 20m | S/3/– | 1d10+4 I | 0 | 18 | Full | Inaccurate, Unreliable |
-| [shoota](../weapons/shoota.md) | 60m | S/3/10 | 1d10+4 I | 0 | 30 | Full | Inaccurate, Unreliable |
-| [choppa](../weapons/choppa.md) | — | — | 1d10+9 R | 2 | — | — | Tearing, Unbalanced |
+| [Slugga](../weapons/slugga.md) | 20m | S/3/– | 1d10+4 I | 0 | 18 | Full | [Inaccurate](../qualities/inaccurate-quality.md), [Unreliable](../qualities/unreliable-quality.md) |
+| [shoota](../weapons/shoota.md) | 60m | S/3/10 | 1d10+4 I | 0 | 30 | Full | [Inaccurate](../qualities/inaccurate-quality.md), [Unreliable](../qualities/unreliable-quality.md) |
+| [choppa](../weapons/choppa.md) | — | — | 1d10+9 R | 2 | — | — | [Tearing](../qualities/tearing-quality.md), [Unbalanced](../qualities/unbalanced-quality.md) |
 | [snazzguns](../weapons/snazzgun.md) | — | — | — | — | — | — | — |
 
 _Includes Strength Bonus._
@@ -108,10 +108,10 @@ _Source: DH1 Creatures Anathema, p. 100_
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| [Snazzgun](../weapons/snazzgun.md) | 100m | S/2/– | 2d10 I or E | 1d10 | — | — | Inaccurate, Overheats, Unreliable |
-| [Slugga](../weapons/slugga.md) | 20m | S/3/– | 1d10+4 I | 0 | 18 | Full | Inaccurate, Unreliable |
-| [Shoota](../weapons/shoota.md) | 60m | S/3/10 | 1d10+4 I | 0 | 30 | Full | Inaccurate, Unreliable |
-| [Choppa](../weapons/choppa.md) | — | — | 1d10+11 R | 2 | — | — | Unbalanced |
+| [Snazzgun](../weapons/snazzgun.md) | 100m | S/2/– | 2d10 I or E | 1d10 | — | — | [Inaccurate](../qualities/inaccurate-quality.md), [Overheats](../qualities/overheats-quality.md), [Unreliable](../qualities/unreliable-quality.md) |
+| [Slugga](../weapons/slugga.md) | 20m | S/3/– | 1d10+4 I | 0 | 18 | Full | [Inaccurate](../qualities/inaccurate-quality.md), [Unreliable](../qualities/unreliable-quality.md) |
+| [Shoota](../weapons/shoota.md) | 60m | S/3/10 | 1d10+4 I | 0 | 30 | Full | [Inaccurate](../qualities/inaccurate-quality.md), [Unreliable](../qualities/unreliable-quality.md) |
+| [Choppa](../weapons/choppa.md) | — | — | 1d10+11 R | 2 | — | — | [Unbalanced](../qualities/unbalanced-quality.md) |
 
 _Source: RT The Koronus Bestiary, p. 72_
 
@@ -159,10 +159,10 @@ _Source: RT The Koronus Bestiary, p. 72_
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Snazzgun](../weapons/snazzgun.md) | — | 100m | S/2/– | 2d10 I or E | 1d10 | — | — | Inaccurate, Overheats, Unreliable |
-| [slugga](../weapons/slugga.md) | — | 20m | S/3/– | 1d10+4 I | 0 | 18 | Full | Inaccurate, Unreliable |
-| [shoota](../weapons/shoota.md) | — | 60m | S/3/10 | 1d10+4 I | 0 | 30 | Full | Inaccurate, Unreliable |
-| [choppa](../weapons/choppa.md) | Melee | — | — | 1d10+11 R | 2 | — | — | Tearing, Unbalanced |
+| [Snazzgun](../weapons/snazzgun.md) | — | 100m | S/2/– | 2d10 I or E | 1d10 | — | — | [Inaccurate](../qualities/inaccurate-quality.md), [Overheats](../qualities/overheats-quality.md), [Unreliable](../qualities/unreliable-quality.md) |
+| [slugga](../weapons/slugga.md) | — | 20m | S/3/– | 1d10+4 I | 0 | 18 | Full | [Inaccurate](../qualities/inaccurate-quality.md), [Unreliable](../qualities/unreliable-quality.md) |
+| [shoota](../weapons/shoota.md) | — | 60m | S/3/10 | 1d10+4 I | 0 | 30 | Full | [Inaccurate](../qualities/inaccurate-quality.md), [Unreliable](../qualities/unreliable-quality.md) |
+| [choppa](../weapons/choppa.md) | Melee | — | — | 1d10+11 R | 2 | — | — | [Tearing](../qualities/tearing-quality.md), [Unbalanced](../qualities/unbalanced-quality.md) |
 
 _Source: OW Core Rulebook, p. 365_
 
@@ -222,8 +222,8 @@ _Source: OW Core Rulebook, p. 364–365_
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Power klaw](../weapons/power-klaw.md) | Melee | — | — | 2d10+19 R | 7 | — | — | Power Field, Unwieldy |
-| twin-linked big [shoota](../weapons/shoota.md) | Heavy | 80m | S/3/10 | 1d10+6 I | 1 | 40 | 2 Full | Inaccurate, Twin-linked, Unreliable |
+| [Power klaw](../weapons/power-klaw.md) | Melee | — | — | 2d10+19 R | 7 | — | — | [Power Field](../qualities/power-field-quality.md), [Unwieldy](../qualities/unwieldy-quality.md) |
+| twin-linked big [shoota](../weapons/shoota.md) | Heavy | 80m | S/3/10 | 1d10+6 I | 1 | 40 | 2 Full | [Inaccurate](../qualities/inaccurate-quality.md), [Twin-linked](../qualities/twin-linked-quality.md), [Unreliable](../qualities/unreliable-quality.md) |
 
 _Source: OW Enemies of the Imperium, p. 53_
 
@@ -274,9 +274,9 @@ _Source: OW Enemies of the Imperium, p. 53_
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Slugga](../weapons/slugga.md) | Pistol | 20m | S/3/– | 1d10+4 (I) | 0 | 18 | 1 Full | Inaccurate, Unreliable |
-| [Choppa](../weapons/choppa.md) | Melee | — | — | 1d10+7 (R) | 2 | — | — | Unbalanced |
-| [Stikkbomb](../weapons/stikkbomb.md) | Thrown | 18m | S/–/– | 2d10+5 (X) | 2 | 1 | — | Blast (2) |
+| [Slugga](../weapons/slugga.md) | Pistol | 20m | S/3/– | 1d10+4 (I) | 0 | 18 | 1 Full | [Inaccurate](../qualities/inaccurate-quality.md), [Unreliable](../qualities/unreliable-quality.md) |
+| [Choppa](../weapons/choppa.md) | Melee | — | — | 1d10+7 (R) | 2 | — | — | [Unbalanced](../qualities/unbalanced-quality.md) |
+| [Stikkbomb](../weapons/stikkbomb.md) | Thrown | 18m | S/–/– | 2d10+5 (X) | 2 | 1 | — | [Blast](../qualities/blast-quality.md) (2) |
 
 #### Special rules
 

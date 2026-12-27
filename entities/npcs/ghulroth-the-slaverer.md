@@ -3,7 +3,7 @@ title: "Ghulroth the Slaverer"
 slug: ghulroth-the-slaverer
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [npc, daemons-of-nurgle, line-dw]
 sources:
@@ -35,7 +35,7 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Fists | 1d10+14 I | 7 | Tearing, Toxic |
+| Fists | 1d10+14 I | 7 | [Tearing](../qualities/tearing-quality.md), [Toxic](../qualities/toxic-quality.md) |
 
 ### Special rules
 

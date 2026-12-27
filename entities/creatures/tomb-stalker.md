@@ -3,7 +3,7 @@ title: "Tomb Stalker"
 slug: tomb-stalker
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [rt, bc]
 tags: [creature, necrons, line-rt, line-bc]
 sources:
@@ -57,7 +57,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 |---|---|---|---|---|---|---|---|---|
 | Brutal Blades | Melee | — | — | 2d10+12 R | 12 | — | — | — |
 | Crushing Legs | Melee | — | — | 1d10+12 I | 6 | — | — | — |
-| Gauss Flayers | Basic | 100m | S/2/– | 1d10+8 E | 3 | — | — | Gauss |
+| Gauss Flayers | Basic | 100m | S/2/– | 1d10+8 E | 3 | — | — | [Gauss](../qualities/gauss-quality.md) |
 
 #### Special rules
 
@@ -113,9 +113,9 @@ _Source: RT Shedding Light, p. 20–21_
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| Brutal Blades | — | — | — | 2d10+12 R | 12 | — | — | Razor Sharp |
+| Brutal Blades | — | — | — | 2d10+12 R | 12 | — | — | [Razor Sharp](../qualities/razor-sharp-quality.md) |
 | Crushing Legs | — | — | — | 1d10+12 | 6 | — | — | — |
-| Gauss Flayers | Basic | 100m | S/2/– | 1d10+8 E | 3 | — | — | Gauss |
+| Gauss Flayers | Basic | 100m | S/2/– | 1d10+8 E | 3 | — | — | [Gauss](../qualities/gauss-quality.md) |
 
 #### Special rules
 
@@ -163,9 +163,9 @@ _Source: BC Core Rulebook, p. 371–372_
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| Brutal Blades | — | — | — | 2d10+12 R | 12 | — | — | Razor Sharp |
+| Brutal Blades | — | — | — | 2d10+12 R | 12 | — | — | [Razor Sharp](../qualities/razor-sharp-quality.md) |
 | Crushing Legs | — | — | — | 1d10+12 | 6 | — | — | — |
-| Gauss Flayers | Basic | 100m | S/2/– | 1d10+8 E | 3 | — | — | Gauss |
+| Gauss Flayers | Basic | 100m | S/2/– | 1d10+8 E | 3 | — | — | [Gauss](../qualities/gauss-quality.md) |
 
 #### Special rules
 

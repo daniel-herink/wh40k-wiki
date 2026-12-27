@@ -3,7 +3,7 @@ title: "Navigator (RT)"
 slug: navigator-rt
 type: career
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt]
 tags: [career, career-path, line-rt]
 sources:
@@ -32,7 +32,7 @@ _Source: RT Core Rulebook, p. 61_
 
 **Starting Talents:** Navigator, Pistol Weapon Training (Universal).
 
-**Starting Gear:** Best-Craftsmanship hellpistol or good-Craftsmanship hand cannon, best-Craftsmanship metal staff, best-Craftsmanship xeno-mesh armour, Emperor’s tarot deck, silk headscarf, Nobilite robes, charm, micro-bead.
+**Starting Gear:** [Best-Craftsmanship](../qualities/craftsmanship.md) hellpistol or good-Craftsmanship hand cannon, best-Craftsmanship metal staff, best-Craftsmanship xeno-mesh armour, Emperor’s tarot deck, silk headscarf, Nobilite robes, charm, micro-bead.
 
 _Source: RT Core Rulebook, p. 62_
 

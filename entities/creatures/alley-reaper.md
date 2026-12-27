@@ -3,7 +3,7 @@ title: "Alley Reaper"
 slug: alley-reaper
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dh1]
 tags: [creature, daemons-unaligned, line-dh1]
 sources:
@@ -39,7 +39,7 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Huge industrial shears | 1d10+10 R | — | Tearing, Unbalanced |
+| Huge industrial shears | 1d10+10 R | — | [Tearing](../qualities/tearing-quality.md), [Unbalanced](../qualities/unbalanced-quality.md) |
 
 _Includes Strength Bonus._
 

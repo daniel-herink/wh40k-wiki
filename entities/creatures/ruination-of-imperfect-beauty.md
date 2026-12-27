@@ -3,7 +3,7 @@ title: "Ruination of Imperfect Beauty"
 slug: ruination-of-imperfect-beauty
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dh1]
 tags: [creature, daemons-of-slaanesh, line-dh1]
 sources:
@@ -36,7 +36,7 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Claws and pincers | 1d10+10 R | — | Tearing |
+| Claws and pincers | 1d10+10 R | — | [Tearing](../qualities/tearing-quality.md) |
 
 _Includes Strength Bonus._
 

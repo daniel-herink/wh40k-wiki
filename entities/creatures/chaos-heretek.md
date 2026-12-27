@@ -3,7 +3,7 @@ title: "Chaos Heretek"
 slug: chaos-heretek
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [rt]
 tags: [creature, tech-heresy-and-constructs, line-rt]
 sources:
@@ -37,7 +37,7 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| Archaeotech [Laspistol](../weapons/laspistol.md) | 90m | S/3/– | 1d10+3 E | 2 | 70 | Full | Accurate, Reliable |
+| Archaeotech [Laspistol](../weapons/laspistol.md) | 90m | S/3/– | 1d10+3 E | 2 | 70 | Full | [Accurate](../qualities/accurate-quality.md), [Reliable](../qualities/reliable-quality.md) |
 | Mono-Knife | 5m | — | 1d5+3 R | 2 | — | — | — |
 
 _Source: RT Warpstorm 2: Citadel of Skulls, p. 62_

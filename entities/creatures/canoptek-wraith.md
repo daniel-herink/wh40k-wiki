@@ -3,7 +3,7 @@ title: "Canoptek Wraith"
 slug: canoptek-wraith
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [rt, dw, bc]
 tags: [creature, necrons, line-rt, line-dw, line-bc]
 sources:
@@ -53,7 +53,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
 | Claws | 1d10+8 R | 2 | — |
-| Whip Coils | 1d10+4 I | 0 | Flexible, Snare |
+| Whip Coils | 1d10+4 I | 0 | [Flexible](../qualities/flexible-quality.md), [Snare](../qualities/snare-quality.md) |
 
 #### Special rules
 
@@ -89,8 +89,8 @@ _Source: RT Shedding Light, p. 15_
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Claws | 1d10+12 R | 4 | Razor Sharp |
-| Whip Coils | 1d10+10 I | 0 | Flexible, Snare |
+| Claws | 1d10+12 R | 4 | [Razor Sharp](../qualities/razor-sharp-quality.md) |
+| Whip Coils | 1d10+10 I | 0 | [Flexible](../qualities/flexible-quality.md), [Snare](../qualities/snare-quality.md) |
 
 #### Special rules
 
@@ -139,7 +139,7 @@ _Source: DW The Outer Reach, p. 134_
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
 | Claws | 1d10+12 R | 3 | — |
-| Whip Coils | 1d10+10 I | 0 | Flexible, Primitive (8), Snare (2) |
+| Whip Coils | 1d10+10 I | 0 | [Flexible](../qualities/flexible-quality.md), [Primitive](../qualities/primitive-quality.md) (8), [Snare](../qualities/snare-quality.md) (2) |
 
 #### Special rules
 

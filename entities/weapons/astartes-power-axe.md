@@ -3,7 +3,7 @@ title: "Astartes Power Axe"
 slug: astartes-power-axe
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dw, bc]
 tags: [weapon, line-dw, line-bc]
 sources:
@@ -19,8 +19,8 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability | Req | Renown |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| DW Core Rulebook | 155 | official | Melee | — | 1d10+8 E | 6 | Power Field, Unbalanced | 10 kg | — | 20 | Respected |
-| BC Core Rulebook (as “Power Axe (Legion)”) | 165 | official | Melee | — | 1d10+8 E | 7 | Power Field, Unbalanced | 10 kg | Extremely Rare | — | — |
+| DW Core Rulebook | 155 | official | Melee | — | 1d10+8 E | 6 | [Power Field](../qualities/power-field-quality.md), [Unbalanced](../qualities/unbalanced-quality.md) | 10 kg | — | 20 | Respected |
+| BC Core Rulebook (as “Power Axe (Legion)”) | 165 | official | Melee | — | 1d10+8 E | 7 | [Power Field](../qualities/power-field-quality.md), [Unbalanced](../qualities/unbalanced-quality.md) | 10 kg | Extremely Rare | — | — |
 
 ## Description
 

@@ -3,7 +3,7 @@ title: "Skull Reaper"
 slug: skull-reaper
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [creature, daemons-of-khorne, line-bc]
 sources:
@@ -41,8 +41,8 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| Turbo-melta cannon | Heavy | 100m | S/–/– | 4d10+20 E | 10 | — | — | Blast [5], Devastating [5], Melta, Recharge |
-| massive chainaxe | Melee | — | — | 3d10+24 R | 8 | — | — | Tearing |
+| Turbo-melta cannon | Heavy | 100m | S/–/– | 4d10+20 E | 10 | — | — | [Blast](../qualities/blast-quality.md) [5], [Devastating](../qualities/devastating-quality.md) [5], [Melta](../qualities/melta-quality.md), [Recharge](../qualities/recharge-quality.md) |
+| massive chainaxe | Melee | — | — | 3d10+24 R | 8 | — | — | [Tearing](../qualities/tearing-quality.md) |
 
 _Source: BC Tome of Blood, p. 119_
 

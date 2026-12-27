@@ -3,7 +3,7 @@ title: "Ailill Nuada"
 slug: ailill-nuada
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [npc, eldar, line-dw]
 sources:
@@ -41,9 +41,9 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| Best-Quality custom fusion pistol | Pistol | 10m | S/–/– | 1d10+18 E | 16 | 3 | 1 Full | Volatile |
-| Staff of Scathach | Melee | — | — | 1d10+13 E | 6 | — | — | Balanced, Shocking, Volatile |
-| haywire grenades | Thrown | 12m | S/–/– | — | 0 | — | — | Haywire [3] |
+| Best-Quality custom fusion pistol | Pistol | 10m | S/–/– | 1d10+18 E | 16 | 3 | 1 Full | [Volatile](../qualities/volatile-quality.md) |
+| Staff of Scathach | Melee | — | — | 1d10+13 E | 6 | — | — | [Balanced](../qualities/balanced-quality.md), [Shocking](../qualities/shocking-quality.md), [Volatile](../qualities/volatile-quality.md) |
+| haywire grenades | Thrown | 12m | S/–/– | — | 0 | — | — | [Haywire](../qualities/haywire-quality.md) [3] |
 
 ### Special rules
 

@@ -3,7 +3,7 @@ title: "Xenos Flechette Blaster"
 slug: xenos-flechette-blaster
 type: weapon
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -17,7 +17,7 @@ class: ["Basic"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT Into the Storm | 121 | official | Basic | 20m | S/–/– | 3d10 R | 2 | 40 | 2 Full | Tearing, Blast (2) | 2 kg | Very Rare |
+| RT Into the Storm | 121 | official | Basic | 20m | S/–/– | 3d10 R | 2 | 40 | 2 Full | [Tearing](../qualities/tearing-quality.md), [Blast](../qualities/blast-quality.md) (2) | 2 kg | Very Rare |
 
 ## Description
 

@@ -17,7 +17,7 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|
-| DH1 Core Rulebook | 140 | official | Melee | — | 1d10 I | 0 | Primitive | 2 kg | 5 | Abundant |
+| DH1 Core Rulebook | 140 | official | Melee | — | 1d10 I | 0 | [Primitive](../qualities/primitive-quality.md) | 2 kg | 5 | Abundant |
 
 ## Description
 

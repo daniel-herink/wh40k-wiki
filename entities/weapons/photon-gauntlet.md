@@ -3,7 +3,7 @@ title: "Photon Gauntlet"
 slug: photon-gauntlet
 type: weapon
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt]
 tags: [weapon, line-rt, fan-made]
 authority: fan
@@ -20,7 +20,7 @@ class: ["Pistol"]
 
 | Source | Page | Authority | Mode | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT The Fringe is Yours | 129 | fan | – | Pistol | 30m | S/2/- | 2d10+3E | 12 | – | – | Proven (2), Overheats, Integrated | Very Rare |
+| RT The Fringe is Yours | 129 | fan | – | Pistol | 30m | S/2/- | 2d10+3E | 12 | – | – | [Proven](../qualities/proven-quality.md) (2), [Overheats](../qualities/overheats-quality.md), Integrated | Very Rare |
 
 ## Description
 

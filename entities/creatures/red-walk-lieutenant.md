@@ -42,7 +42,7 @@ sources:
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| Customised Sword | Melee | 1d10+3 (R) | 1 | Balanced |
+| Customised Sword | Melee | 1d10+3 (R) | 1 | [Balanced](../qualities/balanced-quality.md) |
 
 ### Special rules
 

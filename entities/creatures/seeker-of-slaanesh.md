@@ -43,7 +43,7 @@ sources:
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| Pincer Claws | Melee | 1d10+8 (R) | 3 | Razor Sharp, Tearing |
+| Pincer Claws | Melee | 1d10+8 (R) | 3 | [Razor Sharp](../qualities/razor-sharp-quality.md), [Tearing](../qualities/tearing-quality.md) |
 
 _Source: DH2 Enemies Beyond, p. 124_
 

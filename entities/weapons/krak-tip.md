@@ -3,7 +3,7 @@ title: "Krak Tip"
 slug: krak-tip
 type: weapon
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [ow]
 tags: [weapon, line-ow]
 sources:
@@ -17,7 +17,7 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|
-| OW Hammer of the Emperor | 121 | official | Melee | — | 2d10+5 X | 8 | Concussive (3), Proven (2), Unbalanced | 5 kg | Rare |
+| OW Hammer of the Emperor | 121 | official | Melee | — | 2d10+5 X | 8 | [Concussive](../qualities/concussive-quality.md) (3), [Proven](../qualities/proven-quality.md) (2), [Unbalanced](../qualities/unbalanced-quality.md) | 5 kg | Rare |
 
 ## Description
 

@@ -3,7 +3,7 @@ title: "Feral World"
 slug: feral-world
 type: home-world
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dh1, ow, dh2]
 tags: [home-world, line-dh1, line-ow, line-dh2]
 sources:
@@ -158,7 +158,7 @@ _Source: OW Hammer of the Emperor, p. 38_
 
 #### The Old Ways
 
-In the hands of a feral world character, any Low-Tech weapon loses the Primitive quality (if it had it) and gains the Proven (3) quality.
+In the hands of a feral world character, any Low-Tech weapon loses the [Primitive](../qualities/primitive-quality.md) quality (if it had it) and gains the [Proven](../qualities/proven-quality.md) (3) quality.
 
 ### Life and background
 

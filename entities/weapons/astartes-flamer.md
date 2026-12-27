@@ -3,7 +3,7 @@ title: "Astartes Flamer"
 slug: astartes-flamer
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dw, bc]
 tags: [weapon, line-dw, line-bc]
 sources:
@@ -19,8 +19,8 @@ class: ["Basic"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability | Req | Renown |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DW Core Rulebook | 146 | official | Basic | 20m | S/–/– | 2d10+2 E | 3 | 6 | 2 Full | Flame | 15 kg | — | 10 | – |
-| BC Core Rulebook (as “Legion Flamer”) | 156 | official | Basic | 20m | S/–/– | 1d10+9E | 4 | 6 | 2 Full | Flame, Spray | 10 kg | Scarce | — | — |
+| DW Core Rulebook | 146 | official | Basic | 20m | S/–/– | 2d10+2 E | 3 | 6 | 2 Full | [Flame](../qualities/flame-quality.md) | 15 kg | — | 10 | – |
+| BC Core Rulebook (as “Legion Flamer”) | 156 | official | Basic | 20m | S/–/– | 1d10+9E | 4 | 6 | 2 Full | [Flame](../qualities/flame-quality.md), [Spray](../qualities/spray-quality.md) | 10 kg | Scarce | — | — |
 
 ## Description
 

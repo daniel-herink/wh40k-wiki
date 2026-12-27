@@ -34,7 +34,7 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| Godwyn-De’az bolter | 90m | S/2/– | 1d10+5 X | 4 | 20 | Full | Tearing |
+| Godwyn-De’az bolter | 90m | S/2/– | 1d10+5 X | 4 | 20 | Full | [Tearing](../qualities/tearing-quality.md) |
 | mono-blade | — | — | 1d5+5 R | 2 | — | — | — |
 
 _Source: DH1 Ascension, p. 248_

@@ -42,10 +42,10 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| Twin Heavy Flamer † | Heavy | 30M | S/–/– | 1d10+5 (E) | 4 | 20 | 2 Full | Flame, Spray, Twin-Linked |
-| Twin Heavy Bolter † | Heavy | 150M | –/–/6 | 1d10+8 (X) | 5 | 120 | 2 Full | Tearing, Twin-Linked |
-| Twin Multi-Melta † | Heavy | 60M | S/–/– | 2d10+16 (E) | 12 | 24 | 2 Full | Blast (1), Melta, Twin-Linked |
-| [Storm Bolter](../weapons/storm-bolter.md) †† | Basic | 90M | S/2/4 | 1d10+5 (X) | 4 | 60 | Full | Storm, Tearing |
+| Twin Heavy Flamer † | Heavy | 30M | S/–/– | 1d10+5 (E) | 4 | 20 | 2 Full | [Flame](../qualities/flame-quality.md), [Spray](../qualities/spray-quality.md), [Twin-Linked](../qualities/twin-linked-quality.md) |
+| Twin Heavy Bolter † | Heavy | 150M | –/–/6 | 1d10+8 (X) | 5 | 120 | 2 Full | [Tearing](../qualities/tearing-quality.md), [Twin-Linked](../qualities/twin-linked-quality.md) |
+| Twin Multi-Melta † | Heavy | 60M | S/–/– | 2d10+16 (E) | 12 | 24 | 2 Full | [Blast](../qualities/blast-quality.md) (1), [Melta](../qualities/melta-quality.md), [Twin-Linked](../qualities/twin-linked-quality.md) |
+| [Storm Bolter](../weapons/storm-bolter.md) †† | Basic | 90M | S/2/4 | 1d10+5 (X) | 4 | 60 | Full | [Storm](../qualities/storm-quality.md), [Tearing](../qualities/tearing-quality.md) |
 
 † One turret-mounted weapon chosen from the following.
 

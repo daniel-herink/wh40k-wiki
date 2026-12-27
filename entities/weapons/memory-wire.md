@@ -3,7 +3,7 @@ title: "Memory Wire"
 slug: memory-wire
 type: weapon
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [rt]
 tags: [weapon, line-rt, no-description]
 sources:
@@ -17,7 +17,7 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|
-| RT Into the Storm | 124 | official | Melee | 2m | 1d5-1 I | 0 | Primitive | 1 kg | Rare |
+| RT Into the Storm | 124 | official | Melee | 2m | 1d5-1 I | 0 | [Primitive](../qualities/primitive-quality.md) | 1 kg | Rare |
 
 ## Description
 

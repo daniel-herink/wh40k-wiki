@@ -35,7 +35,7 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Two-Handed Talon Blade | 2d10+7 R | 0 | Unbalanced |
+| Two-Handed Talon Blade | 2d10+7 R | 0 | [Unbalanced](../qualities/unbalanced-quality.md) |
 
 _Source: DW The Emperor Protects, p. 47_
 

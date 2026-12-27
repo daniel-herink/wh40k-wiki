@@ -50,8 +50,8 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Unarmed | 1d5+7 I | — | Primitive |
-| medical implements | 1d10+8 R | 2 | Unbalanced |
+| Unarmed | 1d5+7 I | — | [Primitive](../qualities/primitive-quality.md) |
+| medical implements | 1d10+8 R | 2 | [Unbalanced](../qualities/unbalanced-quality.md) |
 
 _Includes Strength Bonus._
 
@@ -100,7 +100,7 @@ _Source: DH1 Creatures Anathema, p. 17–19_
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
 | Unarmed | 1d5+7 I | — | — |
-| Medical Implements | 1d10+8 R | 2 | Unbalanced, Toxic |
+| Medical Implements | 1d10+8 R | 2 | [Unbalanced](../qualities/unbalanced-quality.md), [Toxic](../qualities/toxic-quality.md) |
 
 _Includes Strength Bonus._
 

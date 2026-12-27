@@ -3,7 +3,7 @@ title: "Venumex"
 slug: venumex
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [ow]
 tags: [creature, beasts-and-monsters, line-ow]
 sources:
@@ -40,10 +40,10 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Special |
 |---|---|---|---|---|---|---|
-| Slashing claws | Melee | — | — | 1d10+3 R | 0 | Primitive [7], Toxic [2] |
-| venomous spit | Basic | 15m | S/–/– | 1d10+4 I | 4 | Toxic [2] |
+| Slashing claws | Melee | — | — | 1d10+3 R | 0 | [Primitive](../qualities/primitive-quality.md) [7], [Toxic](../qualities/toxic-quality.md) [2] |
+| venomous spit | Basic | 15m | S/–/– | 1d10+4 I | 4 | [Toxic](../qualities/toxic-quality.md) [2] |
 
-_The Toxic Quality of this creature’s attacks works in accordance with the Paralytic Venom Trait, rather than the usual rules for the Toxic weapon Quality._
+_The [Toxic](../qualities/toxic-quality.md) Quality of this creature’s attacks works in accordance with the Paralytic Venom Trait, rather than the usual rules for the [Toxic](../qualities/toxic-quality.md) weapon Quality._
 
 _Source: OW Hammer of the Emperor, p. 142_
 

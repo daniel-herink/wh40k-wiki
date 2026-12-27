@@ -3,7 +3,7 @@ title: "Imperial Agent"
 slug: imperial-agent
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [creature, people-of-the-imperium, line-dw]
 sources:
@@ -34,8 +34,8 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| Compact [Laspistol](../weapons/laspistol.md) | 15 | S/–/– | 1d10+1 E | — | 15 | Full | Reliable |
-| Mono Sword | — | — | 1d10+3 R | 2 | — | — | Balanced |
+| Compact [Laspistol](../weapons/laspistol.md) | 15 | S/–/– | 1d10+1 E | — | 15 | Full | [Reliable](../qualities/reliable-quality.md) |
+| Mono Sword | — | — | 1d10+3 R | 2 | — | — | [Balanced](../qualities/balanced-quality.md) |
 
 _Source: DW Core Rulebook, p. 375_
 

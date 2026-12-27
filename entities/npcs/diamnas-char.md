@@ -3,7 +3,7 @@ title: "Diamnas Char"
 slug: diamnas-char
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [rt]
 tags: [npc, people-of-the-imperium, line-rt]
 sources:
@@ -40,7 +40,7 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Chainsword](../weapons/chainsword.md) | Melee | — | — | 1d10+6 R | 2: Tearing | — | — | Balanced |
+| [Chainsword](../weapons/chainsword.md) | Melee | — | — | 1d10+6 R | 2: Tearing | — | — | [Balanced](../qualities/balanced-quality.md) |
 | [hellpistols](../weapons/hellpistol.md) | Pistol | 35m | S/2/– | 1d10+4 E | 7 | 40 | 2 Full | — |
 
 _Source: RT Twilight Crusade, p. 104_

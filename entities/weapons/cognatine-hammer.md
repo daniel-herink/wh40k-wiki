@@ -3,7 +3,7 @@ title: "Cognatine Hammer"
 slug: cognatine-hammer
 type: weapon
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -17,7 +17,7 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|
-| RT Faith and Coin | 90 | official | Melee | — | 1d10+8 E | 5 | Power Field, Unwieldy | 14 kg | Very Rare |
+| RT Faith and Coin | 90 | official | Melee | — | 1d10+8 E | 5 | [Power Field](../qualities/power-field-quality.md), [Unwieldy](../qualities/unwieldy-quality.md) | 14 kg | Very Rare |
 
 ## Description
 

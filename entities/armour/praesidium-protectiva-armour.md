@@ -3,7 +3,7 @@ title: "Praesidium Protectiva"
 slug: praesidium-protectiva-armour
 type: armour
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh1]
 tags: [armour, line-dh1]
 sources:
@@ -26,4 +26,4 @@ _Source: DH1 Blood of Martyrs, p. 118_
 
 ## Table notes
 
-- † The Praesidium Protectiva has the Defensive Special Quality. (DH1 Blood of Martyrs, p. 119)
+- † The Praesidium Protectiva has the [Defensive](../qualities/defensive-quality.md) Special Quality. (DH1 Blood of Martyrs, p. 119)

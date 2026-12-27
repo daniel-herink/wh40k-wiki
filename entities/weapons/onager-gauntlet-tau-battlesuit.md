@@ -18,7 +18,7 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT Tau Character Guide (as “Onager Gauntlet”) | 36 | official | Melee | – | – | 3d10+10 E | 10 | – | – | Power Field, Unwieldy, Shocking | 20 kg | Unique |
+| RT Tau Character Guide (as “Onager Gauntlet”) | 36 | official | Melee | – | – | 3d10+10 E | 10 | – | – | [Power Field](../qualities/power-field-quality.md), [Unwieldy](../qualities/unwieldy-quality.md), [Shocking](../qualities/shocking-quality.md) | 20 kg | Unique |
 
 ## Mounted on
 

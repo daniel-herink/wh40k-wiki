@@ -53,7 +53,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Sickle Blade | 1d10+9 R | 3 | Razor Sharp, Tearing |
+| Sickle Blade | 1d10+9 R | 3 | [Razor Sharp](../qualities/razor-sharp-quality.md), [Tearing](../qualities/tearing-quality.md) |
 
 #### Special rules
 
@@ -97,7 +97,7 @@ _Source: BC Core Rulebook, p. 374–375_
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| Sickle blade or wickedly-honed knife | Melee | 1d10+7 R | 3 | Crippling [3], Tearing |
+| Sickle blade or wickedly-honed knife | Melee | 1d10+7 R | 3 | [Crippling](../qualities/crippling-quality.md) [3], [Tearing](../qualities/tearing-quality.md) |
 
 #### Special rules
 
@@ -166,7 +166,7 @@ _Source: OW Enemies of the Imperium, p. 93_
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| Mandrake Blade | Melee | 1d10+14 (R) | 3 | Crippling (3), Tearing |
+| Mandrake Blade | Melee | 1d10+14 (R) | 3 | [Crippling](../qualities/crippling-quality.md) (3), [Tearing](../qualities/tearing-quality.md) |
 
 #### Special rules
 

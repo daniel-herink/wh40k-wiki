@@ -3,7 +3,7 @@ title: "Militant Rebel Cultist"
 slug: militant-rebel-cultist
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [creature, heretics-and-cultists, line-dw]
 sources:
@@ -36,12 +36,12 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| Ritual Knife | — | — | 1d5+3 R | — | — | — | Primitive |
+| Ritual Knife | — | — | 1d5+3 R | — | — | — | [Primitive](../qualities/primitive-quality.md) |
 | [Autogun](../weapons/autogun.md) | 90m | S/3/10 | 1d10+3 I | 0 | 30 | Full | — |
 | [Lasgun](../weapons/lasgun.md) | 100m | S/3/– | 1d10+3 I | 0 | 60 | Full | — |
-| Flayer Rifle | 200m | S/2/– | 2d10+5 E | 8 | Unlimited | — | Recharge, Volatile, Special |
-| Particle Emitter | 45m | S/2/5 | 3d10+8 E | 12 | Unlimited | — | Recharge, Tearing |
-| Wraithblade | — | — | — | Special | — | — | 1d10+5+SB R, Tearing |
+| Flayer Rifle | 200m | S/2/– | 2d10+5 E | 8 | Unlimited | — | [Recharge](../qualities/recharge-quality.md), [Volatile](../qualities/volatile-quality.md), Special |
+| Particle Emitter | 45m | S/2/5 | 3d10+8 E | 12 | Unlimited | — | [Recharge](../qualities/recharge-quality.md), [Tearing](../qualities/tearing-quality.md) |
+| Wraithblade | — | — | — | Special | — | — | 1d10+5+SB R, [Tearing](../qualities/tearing-quality.md) |
 
 ### Special rules
 

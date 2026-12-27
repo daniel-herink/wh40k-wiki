@@ -3,7 +3,7 @@ title: "Disc of Tzeentch"
 slug: disc-of-tzeentch
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [creature, daemons-of-tzeentch, line-bc]
 sources:
@@ -37,7 +37,7 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Warp Blades | 1d10+5 R | 12 | Felling (3), Razor Sharp |
+| Warp Blades | 1d10+5 R | 12 | [Felling](../qualities/felling-quality.md) (3), [Razor Sharp](../qualities/razor-sharp-quality.md) |
 
 ### Special rules
 

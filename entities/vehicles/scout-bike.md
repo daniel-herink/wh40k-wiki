@@ -36,8 +36,8 @@ sources:
 
 | Weapon | Mounting | Facing | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|---|---|
-| [Twin-linked Boltguns](../weapons/boltgun.md) † | Driver-operated | Front | Basic | 90m | S/2/4 | 1d10+5 | 4 | 48 | 3 Full | Twin-linked |
-| † † Automatic Grenade Launcher † | Driver-operated | Front | Basic | 60m | S/2/– | — | — | 12 | 2 Full | Inaccurate |
+| [Twin-linked Boltguns](../weapons/boltgun.md) † | Driver-operated | Front | Basic | 90m | S/2/4 | 1d10+5 | 4 | 48 | 3 Full | [Twin-linked](../qualities/twin-linked-quality.md) |
+| † † Automatic Grenade Launcher † | Driver-operated | Front | Basic | 60m | S/2/– | — | — | 12 | 2 Full | [Inaccurate](../qualities/inaccurate-quality.md) |
 
 † Select one—all driver-operated.
 

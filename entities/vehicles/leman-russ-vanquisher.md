@@ -39,10 +39,10 @@ sources:
 
 | Weapon | Mounting | Facing | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|---|
-| Vanquisher Cannon | Turret | — | 900m | S/–/– | 3d10+5 X | 16 | 6 | 2 Full | Accurate |
-| [Heavy Bolter](../weapons/heavy-bolter.md) † | Hull | Front | 150m | –/–/6 | 1d10+8 X | 5 | 60 | Full | Tearing |
-| [Lascannon](../weapons/lascannon.md) † | Hull | Front | 300m | S/–/– | 5d10+10 E | 10 | 30 | 2 Full | Proven [3] |
-| [Heavy Flamer](../weapons/heavy-flamer.md) † | Hull | Front | 30m | S/–/– | 1d10+5 E | 4 | 20 | 2 Full | Flame, Spray |
+| Vanquisher Cannon | Turret | — | 900m | S/–/– | 3d10+5 X | 16 | 6 | 2 Full | [Accurate](../qualities/accurate-quality.md) |
+| [Heavy Bolter](../weapons/heavy-bolter.md) † | Hull | Front | 150m | –/–/6 | 1d10+8 X | 5 | 60 | Full | [Tearing](../qualities/tearing-quality.md) |
+| [Lascannon](../weapons/lascannon.md) † | Hull | Front | 300m | S/–/– | 5d10+10 E | 10 | 30 | 2 Full | [Proven](../qualities/proven-quality.md) [3] |
+| [Heavy Flamer](../weapons/heavy-flamer.md) † | Hull | Front | 30m | S/–/– | 1d10+5 E | 4 | 20 | 2 Full | [Flame](../qualities/flame-quality.md), [Spray](../qualities/spray-quality.md) |
 
 † Hull-mounted weapon (choose one of the following).
 
@@ -50,11 +50,11 @@ sources:
 
 | Weapon | Mounting | Facing | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|---|
-| [Heavy Bolters](../weapons/heavy-bolter.md) † | Sponson | Left/Right | 150m | –/–/6 | 1d10+8 X | 5 | 60 | Full | Tearing |
-| [Heavy Flamers](../weapons/heavy-flamer.md) † | Sponson | Left/Right | 30m | S/–/– | 1d10+5 E | 4 | 20 | 2 Full | Flame, Spray |
-| [Plasma Cannons](../weapons/plasma-cannon.md) † | Sponson | Left/Right | 120m | S/–/– | 2d10+10 E | 8 | 32 | 5 Full | Blast [1], Maximal, Overheat |
+| [Heavy Bolters](../weapons/heavy-bolter.md) † | Sponson | Left/Right | 150m | –/–/6 | 1d10+8 X | 5 | 60 | Full | [Tearing](../qualities/tearing-quality.md) |
+| [Heavy Flamers](../weapons/heavy-flamer.md) † | Sponson | Left/Right | 30m | S/–/– | 1d10+5 E | 4 | 20 | 2 Full | [Flame](../qualities/flame-quality.md), [Spray](../qualities/spray-quality.md) |
+| [Plasma Cannons](../weapons/plasma-cannon.md) † | Sponson | Left/Right | 120m | S/–/– | 2d10+10 E | 8 | 32 | 5 Full | [Blast](../qualities/blast-quality.md) [1], [Maximal](../qualities/maximal-quality.md), [Overheat](../qualities/overheats-quality.md) |
 | [Heavy Stubber](../weapons/heavy-stubber.md) †† | Pintle | — | 100m | –/–/8 | 1d10+4 I | 3 | 80 | 2 Full | — |
-| [Storm Bolter](../weapons/storm-bolter.md) †† | Pintle | — | 90m | S/2/4 | 1d10+5 X | 4 | 60 | Full | Storm, Tearing |
+| [Storm Bolter](../weapons/storm-bolter.md) †† | Pintle | — | 90m | S/2/4 | 1d10+5 X | 4 | 60 | Full | [Storm](../qualities/storm-quality.md), [Tearing](../qualities/tearing-quality.md) |
 
 † The Leman Russ Vanquisher may take two Sponson-mounted weapons (choose one of the following).
 

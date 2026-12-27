@@ -3,7 +3,7 @@ title: "Dragon Breath Flamer"
 slug: dragon-breath-flamer
 type: weapon
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt]
 tags: [weapon, line-rt, fan-made]
 authority: fan
@@ -20,7 +20,7 @@ class: ["Basic"]
 
 | Source | Page | Authority | Mode | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT Fear and Loathing 1.5.2 | 86 | fan | – | Basic | 30m | S/-/- | 2d10+2E | 3 | 8 | Full | Flame | Unique |
+| RT Fear and Loathing 1.5.2 | 86 | fan | – | Basic | 30m | S/-/- | 2d10+2E | 3 | 8 | Full | [Flame](../qualities/flame-quality.md) | Unique |
 
 ## Description
 

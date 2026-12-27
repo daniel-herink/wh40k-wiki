@@ -38,8 +38,8 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Laspistol](../weapons/laspistol.md) | Pistol | 30m | S/2/– | 1d10+2 (E) | 0 | 30 | Half | Reliable |
-| [Shock Maul](../weapons/shock-maul.md) | Melee | — | — | 1d10+6 (I) | 0 | — | — | Shocking |
+| [Laspistol](../weapons/laspistol.md) | Pistol | 30m | S/2/– | 1d10+2 (E) | 0 | 30 | Half | [Reliable](../qualities/reliable-quality.md) |
+| [Shock Maul](../weapons/shock-maul.md) | Melee | — | — | 1d10+6 (I) | 0 | — | — | [Shocking](../qualities/shocking-quality.md) |
 
 ### Special rules
 

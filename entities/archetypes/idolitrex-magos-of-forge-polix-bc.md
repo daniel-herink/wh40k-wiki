@@ -3,7 +3,7 @@ title: "Idolitrex Magos of Forge Polix (BC)"
 slug: idolitrex-magos-of-forge-polix-bc
 type: bc-archetype
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [bc]
 tags: [archetype, line-bc]
 sources:
@@ -29,7 +29,7 @@ Black Crusade [archetype](archetypes.md).
 
 **Starting Traits:** Blasphemous Studies, [Mechanicus Implants](../traits/mechanicus-implants.md), [Psyker](../traits/psyker.md)
 
-**Starting Gear:** Best Craftsmanship Lascarbine with Red-dot Laser Sight or Spread Limiter, Common Craftsmanship Fallen Magos Power Axe, Light Carapace Armour, One Good Craftsmanship Cybernetic and One Best Quality Cybernetic, Unholy Unguents, Dataslate, Optical Mechadendrite or Utility Mechadendrite or Ballistic Mechadendrite with Las-Pistol, Luminin Capacitors or Maglev Coils or Ferric Lure Implants
+**Starting Gear:** [Best Craftsmanship](../qualities/craftsmanship.md) Lascarbine with Red-dot Laser Sight or Spread Limiter, Common Craftsmanship Fallen Magos Power Axe, Light Carapace Armour, One Good Craftsmanship Cybernetic and One Best Quality Cybernetic, Unholy Unguents, Dataslate, Optical Mechadendrite or Utility Mechadendrite or Ballistic Mechadendrite with Las-Pistol, Luminin Capacitors or Maglev Coils or Ferric Lure Implants
 
 **Wounds:** 13+1d5
 
@@ -43,7 +43,7 @@ Idolitrex Magi view sorcery as yet another tool to be used in their never-ending
 
 ### Necessary Modifications
 
-Heretical members of the machine cult all share the desire to rid themselves of the weaknesses of their organic bodies. While some are more extreme in this practice than others, all Hereteks have extensively modified their physiques to better suit their needs. The Idolitrex Magos gains the Mechanicus Implants Trait (listed above), as well as one Good Craftsmanship Cybernetic and one Best Quality Cybernetic of his choice (also listed above). In addition, he gets the Binary Chatter ability. This ability increases the loyalty of all minions who are servitors or other cybernetic constructions by 10. Idolitrex Magi of Forge Polix begin play Unaligned.
+Heretical members of the machine cult all share the desire to rid themselves of the weaknesses of their organic bodies. While some are more extreme in this practice than others, all Hereteks have extensively modified their physiques to better suit their needs. The Idolitrex Magos gains the Mechanicus Implants Trait (listed above), as well as one [Good Craftsmanship](../qualities/craftsmanship.md) Cybernetic and one Best Quality Cybernetic of his choice (also listed above). In addition, he gets the Binary Chatter ability. This ability increases the loyalty of all minions who are servitors or other cybernetic constructions by 10. Idolitrex Magi of Forge Polix begin play Unaligned.
 
 _Source: BC Tome of Fate, p. 37–38_
 

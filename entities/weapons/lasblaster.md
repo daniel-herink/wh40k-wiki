@@ -3,7 +3,7 @@ title: "Lasblaster"
 slug: lasblaster
 type: weapon
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt]
 tags: [weapon, line-rt, fan-made]
 authority: fan
@@ -20,7 +20,7 @@ class: ["Basic"]
 
 | Source | Page | Authority | Mode | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT Fear and Loathing 1.5.2 | 86 | fan | – | Basic | 120m | S/3/6 | 1d10+4E | 4 | 90 | Full | Reliable | Near Unique |
+| RT Fear and Loathing 1.5.2 | 86 | fan | – | Basic | 120m | S/3/6 | 1d10+4E | 4 | 90 | Full | [Reliable](../qualities/reliable-quality.md) | Near Unique |
 
 ## Description
 

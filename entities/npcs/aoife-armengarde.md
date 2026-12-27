@@ -35,11 +35,11 @@ sources:
 
 **Armour:** Concealed Xenos-mesh (Arms 4, Body 4, Legs 4)
 
-**Gear:** Chrono, micro-bead, Best Craftsmanship uniform, Best Craftsmanship bionic arm, data-slate, multicompass. Best Craftsmanship refractor field (see INTO THE STORM page 130)
+**Gear:** Chrono, micro-bead, [Best Craftsmanship](../qualities/craftsmanship.md) uniform, Best Craftsmanship bionic arm, data-slate, multicompass. Best Craftsmanship refractor field (see INTO THE STORM page 130)
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| The Mourning’s Edge—Unique Eldar [Powersword](../weapons/eldar-power-sword.md) | — | — | 1d10+10 E | 7 | — | — | Balanced, Power Field, +20 total to Parry attempts |
+| The Mourning’s Edge—Unique Eldar [Powersword](../weapons/eldar-power-sword.md) | — | — | 1d10+10 E | 7 | — | — | [Balanced](../qualities/balanced-quality.md), [Power Field](../qualities/power-field-quality.md), +20 total to Parry attempts |
 | [Hand Flamer](../weapons/hand-flamer.md) | 10m | S/–/– | 1d10+4 E | 2 | 2 | 2 Full | — |
 
 ### Special rules

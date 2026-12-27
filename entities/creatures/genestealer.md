@@ -57,7 +57,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Claws | 1d10+7 R | 7 | Tearing |
+| Claws | 1d10+7 R | 7 | [Tearing](../qualities/tearing-quality.md) |
 
 _Includes Strength Bonus._
 
@@ -121,7 +121,7 @@ _Source: DH1 Creatures Anathema, p. 91–93_
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| Claws | Melee | 1d10+7 R | 7 | Tearing |
+| Claws | Melee | 1d10+7 R | 7 | [Tearing](../qualities/tearing-quality.md) |
 
 #### Special rules
 
@@ -161,7 +161,7 @@ _Source: RT Stars of Inequity, p. 79–80_
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| [Rending Claws](../weapons/rending-claws.md) | 1d10+12 R | 5 | Razor Sharp |
+| [Rending Claws](../weapons/rending-claws.md) | 1d10+12 R | 5 | [Razor Sharp](../qualities/razor-sharp-quality.md) |
 
 #### Special rules
 
@@ -201,7 +201,7 @@ _Source: DW Falling Star, p. 16_
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| [Rending claws](../weapons/rending-claws.md) | Melee | 1d10+12 R | 5 | Razor Sharp |
+| [Rending claws](../weapons/rending-claws.md) | Melee | 1d10+12 R | 5 | [Razor Sharp](../qualities/razor-sharp-quality.md) |
 
 #### Special rules
 

@@ -40,8 +40,8 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Special |
 |---|---|---|---|---|---|---|
-| [Wraithcannon](../weapons/wraithcannon.md) | Heavy | 45m | S/–/– | 5d10 (E) | 6 | Blast (1), Felling (6), Inaccurate, Recharge, Warp Weapon |
-| [Ghostsword](../weapons/ghost-sword.md) | Melee | — | — | 1d10+10 (R) | 5 | Accurate, Balanced, Vengeful (8) |
+| [Wraithcannon](../weapons/wraithcannon.md) | Heavy | 45m | S/–/– | 5d10 (E) | 6 | [Blast](../qualities/blast-quality.md) (1), [Felling](../qualities/felling-quality.md) (6), [Inaccurate](../qualities/inaccurate-quality.md), [Recharge](../qualities/recharge-quality.md), [Warp Weapon](../qualities/warp-weapon-quality.md) |
+| [Ghostsword](../weapons/ghost-sword.md) | Melee | — | — | 1d10+10 (R) | 5 | [Accurate](../qualities/accurate-quality.md), [Balanced](../qualities/balanced-quality.md), [Vengeful](../qualities/vengeful-quality.md) (8) |
 
 ### Special rules
 

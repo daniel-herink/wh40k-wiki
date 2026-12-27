@@ -36,7 +36,7 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Razorwinged Staff | 1d10+4 R | — | Balanced, Primitive |
+| Razorwinged Staff | 1d10+4 R | — | [Balanced](../qualities/balanced-quality.md), [Primitive](../qualities/primitive-quality.md) |
 
 _Source: DH1 Apostasy Gambit 1: The Black Sepulchre, p. 26_
 

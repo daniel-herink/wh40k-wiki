@@ -44,9 +44,9 @@ aliases: ["Bolt Pistol (Ceres)", "Bolt Pistol (Footfall)", "Garm Pattern", "Garm
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | DH1 Core Rulebook | 131 | official | Pistol | 30m | S/2/– | 1d10+5 X | 4 | 8 | Full | — | 3.5 kg | 250 | Rare |
-| BC Core Rulebook | 155 | official | Pistol | 30m | S/2/– | 1d10+5X | 4 | 8 | Full | Tearing | 3.5 kg | — | Very Rare |
-| OW Core Rulebook | 175 | official | Pistol | 30m | S/2/– | 1d10+5 X | 4 | 8 | Full | Tearing | 3.5 kg | — | Very Rare |
-| DH2 Core Rulebook | 153 | official | Pistol | 30m | S/2/– | 1d10+5 X | 4 | 8 | Full | Tearing | 3.5 kg | — | Very Rare |
+| BC Core Rulebook | 155 | official | Pistol | 30m | S/2/– | 1d10+5X | 4 | 8 | Full | [Tearing](../qualities/tearing-quality.md) | 3.5 kg | — | Very Rare |
+| OW Core Rulebook | 175 | official | Pistol | 30m | S/2/– | 1d10+5 X | 4 | 8 | Full | [Tearing](../qualities/tearing-quality.md) | 3.5 kg | — | Very Rare |
+| DH2 Core Rulebook | 153 | official | Pistol | 30m | S/2/– | 1d10+5 X | 4 | 8 | Full | [Tearing](../qualities/tearing-quality.md) | 3.5 kg | — | Very Rare |
 
 ### Description
 
@@ -72,7 +72,7 @@ _Source: DH2 Core Rulebook, p. 152_
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT Core Rulebook | 119 | official | Pistol | 30m | S/2/– | 1d10+5 X | 4 | 8 | Full | Tearing | 3.5 kg | Rare |
+| RT Core Rulebook | 119 | official | Pistol | 30m | S/2/– | 1d10+5 X | 4 | 8 | Full | [Tearing](../qualities/tearing-quality.md) | 3.5 kg | Rare |
 
 ### Description
 
@@ -84,7 +84,7 @@ _Source: RT Core Rulebook, p. 123_
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT Hostile Acquisitions | 50 | official | Pistol | 25m | S/2/– | 1d10+4 X | 2 | 6 | Full | Tearing, Unreliable | 4.5 kg | Scarce |
+| RT Hostile Acquisitions | 50 | official | Pistol | 25m | S/2/– | 1d10+4 X | 2 | 6 | Full | [Tearing](../qualities/tearing-quality.md), [Unreliable](../qualities/unreliable-quality.md) | 4.5 kg | Scarce |
 
 ### Description
 
@@ -110,16 +110,16 @@ _Source: DH1 The Inquisitor's Handbook, p. 172 (described under “Garm Pattern 
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH2 Enemies Within | 44 | official | Pistol | 40m | S/2/– | 1d10+5 X | 4 | 10 | Full | Reliable, Tearing | 3 kg | Extremely Rare |
+| DH2 Enemies Within | 44 | official | Pistol | 40m | S/2/– | 1d10+5 X | 4 | 10 | Full | [Reliable](../qualities/reliable-quality.md), [Tearing](../qualities/tearing-quality.md) | 3 kg | Extremely Rare |
 
 ## Hesh-pattern M38 MkII Bolt Pistol
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| OW Hammer of the Emperor | 113 | official | Pistol | 25m | S/3/– | 1d10+5 X | 4 | 12 | 2 Full | Tearing | 4 kg | Very Rare |
+| OW Hammer of the Emperor | 113 | official | Pistol | 25m | S/3/– | 1d10+5 X | 4 | 12 | 2 Full | [Tearing](../qualities/tearing-quality.md) | 4 kg | Very Rare |
 
 ### Description
 
-Rare outside the ranks of the Adeptus Mechanicus hailing from the shrouded Lathe Worlds of the Calixis Sector, the Hesh-pattern M38 MkII was never widely adopted by the Departmento Munitorum due to its temperamental nature, difficult to maintain even by the standards of bolt weaponry. The M38 MkII almost seems as if it was designed to be used by individuals more knowledgeable of firearms than even those august members of the Imperial Guard who wield such weapons. Nevertheless, the Tech-Priests of the Lathes appreciate the weapon’s effectiveness, and do not have the same trouble with its machine spirit as those less attuned to the mysteries of technology. The MkII’s distinctive drum magazine allows for a higher rate of fire than other bolt pistols, but is also prone to more frequent malfunction. A Hesh-pattern Bolt Pistol gains the Unreliable Quality when fired as part of a Semi-Auto Fire Action.
+Rare outside the ranks of the Adeptus Mechanicus hailing from the shrouded Lathe Worlds of the Calixis Sector, the Hesh-pattern M38 MkII was never widely adopted by the Departmento Munitorum due to its temperamental nature, difficult to maintain even by the standards of bolt weaponry. The M38 MkII almost seems as if it was designed to be used by individuals more knowledgeable of firearms than even those august members of the Imperial Guard who wield such weapons. Nevertheless, the Tech-Priests of the Lathes appreciate the weapon’s effectiveness, and do not have the same trouble with its machine spirit as those less attuned to the mysteries of technology. The MkII’s distinctive drum magazine allows for a higher rate of fire than other bolt pistols, but is also prone to more frequent malfunction. A Hesh-pattern Bolt Pistol gains the [Unreliable](../qualities/unreliable-quality.md) Quality when fired as part of a Semi-Auto Fire Action.
 
 _Source: OW Hammer of the Emperor, p. 113_

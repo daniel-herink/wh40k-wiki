@@ -3,7 +3,7 @@ title: "Concussion Mace"
 slug: concussion-mace
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -17,7 +17,7 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Dam | Pen | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|
-| DH1 Daemon Hunter | 71 | official | Melee | 1d10+3 I | 4 | Unwieldly, Volatile, Blast (1) | 15 kg | 200 | Scarce |
+| DH1 Daemon Hunter | 71 | official | Melee | 1d10+3 I | 4 | [Unwieldly](../qualities/unwieldy-quality.md), [Volatile](../qualities/volatile-quality.md), [Blast](../qualities/blast-quality.md) (1) | 15 kg | 200 | Scarce |
 
 ## Description
 

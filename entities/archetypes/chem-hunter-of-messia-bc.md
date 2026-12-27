@@ -3,7 +3,7 @@ title: "Chem-Hunter of Messia (BC)"
 slug: chem-hunter-of-messia-bc
 type: bc-archetype
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [bc]
 tags: [archetype, line-bc]
 sources:
@@ -27,7 +27,7 @@ Black Crusade [archetype](archetypes.md).
 
 **Starting Talents:** [Berserk Charge](../talents/berserk-charge.md) or [Street Fighting](../talents/street-fighting.md) or [Unarmed Warrior](../talents/unarmed-warrior.md), [Cold Hearted](../talents/cold-hearted.md), [Counter-Attack](../talents/counter-attack.md) or [Furious Assault](../talents/furious-assault.md) or [Hardy](../talents/hardy.md) or [Nerves of Steel](../talents/nerves-of-steel.md), [Hatred](../talents/hatred.md) (Mutants), [Jaded](../talents/jaded.md), [Lightning Reflexes](../talents/lightning-reflexes.md), [Light Sleeper](../talents/light-sleeper.md), [Quick Draw](../talents/quick-draw.md), [Rapid Reload](../talents/rapid-reload.md), [Resistance](../talents/resistance.md) (Poisons), [Weapon Training](../talents/weapon-training.md) (Chain, Las, Primary, SP), [Sure Strike](../talents/sure-strike.md) or [Deadeye Shot](../talents/deadeye-shot.md) or [Marksman](../talents/marksman.md), [Disarm](../talents/disarm.md) or [Takedown](../talents/takedown.md), [Technical Knock](../talents/technical-knock.md)
 
-**Starting Gear:** A Good Craftsmanship autogun or lasgun, Good Craftsmanship stub automatic or Best Craftsmanship stub revolver, Good Craftsmanship chainsword or chainaxe, Good Craftsmanship knife, magnoculars, injector, Common Craftsmanship respirator/gas mask, 2 magazines for each weapon
+**Starting Gear:** A [Good Craftsmanship](../qualities/craftsmanship.md) autogun or lasgun, Good Craftsmanship stub automatic or Best Craftsmanship stub revolver, Good Craftsmanship chainsword or chainaxe, Good Craftsmanship knife, magnoculars, injector, Common Craftsmanship respirator/gas mask, 2 magazines for each weapon
 
 **Wounds:** 12+1d5
 
@@ -41,7 +41,7 @@ Chem-Hunters encounter toxins so often that their bodies have become quite resil
 
 ### Taste of Home
 
-Chem-Hunters are permanently addicted to a unique combination of pollutants that they have learned to combine or synthesize through necessity and trial and error. A dose of these chemicals is treated as Common for the purposes of Acquisition Tests and require one hour for the Heretic to combine and manufacture. Once administered, each dose of the drug grants the Chem-Hunter the Unnatural Strength (+1) and Unnatural Toughness (+1) Traits for 2d10 minutes. Two doses at once also grants the Frenzy Talent but requires a Routine (+20) Toughness Check to avoid taking 1d10 E Damage. Each subsequent dose imposes a cumulative –10 Penalty to this Check. This drug is dangerous to others and causes 2d10 Energy Damage with the Toxic (3) Quality if they consume it. A Chem-Hunter of Messia begins play as Unaligned.
+Chem-Hunters are permanently addicted to a unique combination of pollutants that they have learned to combine or synthesize through necessity and trial and error. A dose of these chemicals is treated as Common for the purposes of Acquisition Tests and require one hour for the Heretic to combine and manufacture. Once administered, each dose of the drug grants the Chem-Hunter the Unnatural Strength (+1) and Unnatural Toughness (+1) Traits for 2d10 minutes. Two doses at once also grants the Frenzy Talent but requires a Routine (+20) Toughness Check to avoid taking 1d10 E Damage. Each subsequent dose imposes a cumulative –10 Penalty to this Check. This drug is dangerous to others and causes 2d10 Energy Damage with the [Toxic](../qualities/toxic-quality.md) (3) Quality if they consume it. A Chem-Hunter of Messia begins play as Unaligned.
 
 _Source: BC Tome of Blood, p. 35–36_
 

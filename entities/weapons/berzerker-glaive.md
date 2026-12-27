@@ -3,7 +3,7 @@ title: "Berzerker Glaive"
 slug: berzerker-glaive
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [bc]
 tags: [weapon, line-bc]
 sources:
@@ -17,7 +17,7 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| BC Tome of Blood | 43 | official | Melee | — | — | 1d10+6 R | 6 | — | — | Devastating (2), Unbalanced + Bloodlust, Impervious, Thirsting | 8 kg |
+| BC Tome of Blood | 43 | official | Melee | — | — | 1d10+6 R | 6 | — | — | [Devastating](../qualities/devastating-quality.md) (2), Unbalanced + Bloodlust, Impervious, Thirsting | 8 kg |
 
 ## Description
 

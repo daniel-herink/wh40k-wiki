@@ -3,7 +3,7 @@ title: "Fallon Marquese"
 slug: fallon-marquese
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [rt]
 tags: [npc, heretics-and-cultists, line-rt]
 sources:
@@ -32,13 +32,13 @@ sources:
 
 **Mutations and Malignancies:** Corrupted Flesh, Malleable.
 
-**Armour:** Good Craftsmanship [Flak Armour](../armour/flak-armour.md) (Arms 4; Body 4; Legs 4)
+**Armour:** [Good Craftsmanship](../qualities/craftsmanship.md) [Flak Armour](../armour/flak-armour.md) (Arms 4; Body 4; Legs 4)
 
 **Gear:** Backpack, chrono, clip harness, preysense goggles, cameleoline cloak, medkit, hand-held auspex, dataslate, combi-tool, lamp pack, grapnel, micro-bead, multikey, multicompass
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| Best Craftsmanship Long-las with Omni-scope | 150m | S/–/– | 1d10+3 E | 1 | 40 | Full | Accurate, Reliable |
+| Best Craftsmanship Long-las with Omni-scope | 150m | S/–/– | 1d10+3 E | 1 | 40 | Full | [Accurate](../qualities/accurate-quality.md), [Reliable](../qualities/reliable-quality.md) |
 | Good Craftsmanship Stub Automatic | 30m | S/3/– | 1d10+3 I | 0 | 9 | Full | — |
 | Good Craftsmanship Mono Knife | 5m | — | 1d5+3 R | 2 | — | — | — |
 

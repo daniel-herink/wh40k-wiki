@@ -3,7 +3,7 @@ title: "Forgefiend/Maulerfiend"
 slug: forgefiend-maulerfiend
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [creature, daemons-unaligned, line-bc]
 sources:
@@ -44,12 +44,12 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Special |
 |---|---|---|---|---|---|---|
-| Ectoplasma Cannons | Heavy | 200m | S/–/– | 3d10 E | 10 | Blast [3], Devastating [3], Overheats |
-| Hades Autocannons | Heavy | 300m | 3/6/12 | 3d10+8 I | 6 | Devastating [4], Storm |
+| Ectoplasma Cannons | Heavy | 200m | S/–/– | 3d10 E | 10 | [Blast](../qualities/blast-quality.md) [3], [Devastating](../qualities/devastating-quality.md) [3], [Overheats](../qualities/overheats-quality.md) |
+| Hades Autocannons | Heavy | 300m | 3/6/12 | 3d10+8 I | 6 | [Devastating](../qualities/devastating-quality.md) [4], [Storm](../qualities/storm-quality.md) |
 
 **Maulerfiend Options:** Choose one:
 
-- 2 Power Fists (Melee; 2d10+11 E; Pen 9; Power Field, Unwieldy) and Magma Cutters (the Maulerfiend’s melee attacks inflict an additional 1d10 Damage and gain the Flame Quality).
+- 2 Power Fists (Melee; 2d10+11 E; Pen 9; Power Field, Unwieldy) and Magma Cutters (the Maulerfiend’s melee attacks inflict an additional 1d10 Damage and gain the [Flame](../qualities/flame-quality.md) Quality).
 - 2 Power Fists (Melee; 2d10+11 E; Pen 9; Power Field, Unwieldy) and Lasher Tendrils (whenever an attack would inflict more than one hit on the Maulerfiend, it inflicts only the first hit instead; any hits beyond the first are negated).
 
 _Source: BC Tome of Decay, p. 98_

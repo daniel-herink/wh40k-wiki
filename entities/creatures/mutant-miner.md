@@ -34,7 +34,7 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| Crowbars | — | — | — | 1d10+3 | — | — | — | Primitive |
+| Crowbars | — | — | — | 1d10+3 | — | — | — | [Primitive](../qualities/primitive-quality.md) |
 | [Stub Revolver](../weapons/stub-revolver.md) | Pistol | 30m | S/–/– | 1d10+3 | 0 | 6 | 2 Full | — |
 
 _Source: DH1 Shattered Hope, p. 24_

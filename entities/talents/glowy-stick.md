@@ -3,7 +3,7 @@ title: "Glowy Stick"
 slug: glowy-stick
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-26
 lines: [rt]
 tags: [talent, line-rt]
 sources:
@@ -20,6 +20,6 @@ sources:
 
 ## Rules text
 
-The Weirdboy’s barely-constrained power seeps into the battered copper rod he constantly clutches. The Weirdboy’s staff, or any other Melee weapon, he holds, so long as it is in his hands, gains the Force Quality (see page 66). If the Weirdboy is not carrying a weapon, his unarmed Melee Attacks gain the Force Quality.
+The Weirdboy’s barely-constrained power seeps into the battered copper rod he constantly clutches. The Weirdboy’s staff, or any other Melee weapon, he holds, so long as it is in his hands, gains the [Force](../qualities/force-quality.md) Quality (see page 66). If the Weirdboy is not carrying a weapon, his unarmed Melee Attacks gain the [Force](../qualities/force-quality.md) Quality.
 
 _Source: RT The Navis Primer, p. 56_

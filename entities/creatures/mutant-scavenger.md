@@ -3,7 +3,7 @@ title: "Mutant Scavenger"
 slug: mutant-scavenger
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [rt]
 tags: [creature, mutants, line-rt]
 sources:
@@ -33,8 +33,8 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| Firearms | Basic | 40m | S/–/– | 1d10+4 I | 0 | 3 | 1 Full | Overheats |
-| claws and bone-spikes | Melee | — | — | 1d10+4 R | 0 | — | — | Tearing |
+| Firearms | Basic | 40m | S/–/– | 1d10+4 I | 0 | 3 | 1 Full | [Overheats](../qualities/overheats-quality.md) |
+| claws and bone-spikes | Melee | — | — | 1d10+4 R | 0 | — | — | [Tearing](../qualities/tearing-quality.md) |
 
 ### Special rules
 

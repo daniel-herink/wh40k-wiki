@@ -3,7 +3,7 @@ title: "Void-master (RT)"
 slug: void-master-rt
 type: career
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt]
 tags: [career, career-path, line-rt]
 sources:
@@ -32,7 +32,7 @@ _Source: RT Core Rulebook, p. 69_
 
 **Starting Talents:** Pistol Weapon Training (Universal), Melee Weapon Training (Universal), Nerves of Steel.
 
-**Starting Gear:** Best-Craftsmanship mono-sword or common-Craftsmanship power sword. Best-Craftsmanship hand cannon or common-Craftsmanship bolt pistol. Guard flak armour. Micro-bead, void suit, blessed ship token, re-breather, Imperial Navy uniform or beggar’s cloak, 2 bottles of amasec, pict-recorder, vox-caster.
+**Starting Gear:** [Best-Craftsmanship](../qualities/craftsmanship.md) mono-sword or common-Craftsmanship power sword. Best-Craftsmanship hand cannon or common-Craftsmanship bolt pistol. Guard flak armour. Micro-bead, void suit, blessed ship token, re-breather, Imperial Navy uniform or beggar’s cloak, 2 bottles of amasec, pict-recorder, vox-caster.
 
 _Source: RT Core Rulebook, p. 70_
 

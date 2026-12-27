@@ -53,8 +53,8 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| [Scorpion Chainsword](../weapons/scorpion-chainsword.md) | — | — | 1d10+6 | 3 | — | — | Tearing, Balanced |
-| [Mandiblasters](../weapons/mandiblasters.md)† | 3m | S/–/– | 1d10+3 E | 2 | 30 | Full | Reliable |
+| [Scorpion Chainsword](../weapons/scorpion-chainsword.md) | — | — | 1d10+6 | 3 | — | — | [Tearing](../qualities/tearing-quality.md), [Balanced](../qualities/balanced-quality.md) |
+| [Mandiblasters](../weapons/mandiblasters.md)† | 3m | S/–/– | 1d10+3 E | 2 | 30 | Full | [Reliable](../qualities/reliable-quality.md) |
 | [Shuriken Pistol](../weapons/shuriken-pistol.md) | 30m | S/3/5 | 1d10+2 R | 4 | 40 | 2 Full | — |
 | [Plasma Grenades](../gear/grenades-and-missiles.md#eldar-plasma-grenade) | — | — | — | — | — | — | — |
 | [demolition charges](../gear/tools.md#demolition-charge) | — | — | — | — | — | — | — |
@@ -102,9 +102,9 @@ _Source: RT The Koronus Bestiary, p. 54_
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Shuriken Pistol](../weapons/shuriken-pistol.md) | Pistol | 30m | S/3/– | 1d10+4 (R) | 3 | 60 | 1 Full | Razor Sharp, Reliable |
-| [Mandiblasters](../weapons/mandiblasters.md) | Pistol | 3m | S/4/– | 1d10+2 (E) | 3 | 40 | — | Reliable, Shocking, Twin-Linked |
-| [Scorpion Chainsword](../weapons/scorpion-chainsword.md) | Melee | — | — | 1d10+8 (R) | 3 | — | — | Balanced, Tearing |
+| [Shuriken Pistol](../weapons/shuriken-pistol.md) | Pistol | 30m | S/3/– | 1d10+4 (R) | 3 | 60 | 1 Full | [Razor Sharp](../qualities/razor-sharp-quality.md), [Reliable](../qualities/reliable-quality.md) |
+| [Mandiblasters](../weapons/mandiblasters.md) | Pistol | 3m | S/4/– | 1d10+2 (E) | 3 | 40 | — | [Reliable](../qualities/reliable-quality.md), [Shocking](../qualities/shocking-quality.md), [Twin-Linked](../qualities/twin-linked-quality.md) |
+| [Scorpion Chainsword](../weapons/scorpion-chainsword.md) | Melee | — | — | 1d10+8 (R) | 3 | — | — | [Balanced](../qualities/balanced-quality.md), [Tearing](../qualities/tearing-quality.md) |
 
 #### Special rules
 

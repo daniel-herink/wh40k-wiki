@@ -3,7 +3,7 @@ title: "Korvaskan Mutant"
 slug: korvaskan-mutant
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [creature, mutants, line-bc]
 sources:
@@ -40,7 +40,7 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Natural Weapons (claws/spines) | 1d10+4 R | 0 | Primitive (8) |
+| Natural Weapons (claws/spines) | 1d10+4 R | 0 | [Primitive](../qualities/primitive-quality.md) (8) |
 
 _Source: BC Tome of Fate, p. 99_
 

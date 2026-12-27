@@ -3,7 +3,7 @@ title: "Poison Tip"
 slug: poison-tip
 type: weapon
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [ow]
 tags: [weapon, line-ow]
 sources:
@@ -17,7 +17,7 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|
-| OW Hammer of the Emperor | 121 | official | Melee | — | 1d10+6 R | 4 | Razor Sharp, Toxic (3) | 4 kg | Rare |
+| OW Hammer of the Emperor | 121 | official | Melee | — | 1d10+6 R | 4 | [Razor Sharp](../qualities/razor-sharp-quality.md), [Toxic](../qualities/toxic-quality.md) (3) | 4 kg | Rare |
 
 ## Description
 

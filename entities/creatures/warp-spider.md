@@ -3,7 +3,7 @@ title: "Warp Spider"
 slug: warp-spider
 type: creature
 created: 2026-12-24
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [rt, dw]
 tags: [creature, eldar, line-rt, line-dw]
 sources:
@@ -52,7 +52,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| Death Spinner | 30m | S/3/– | 2d10+8 R | 0 | 20 | Full | Blast (1), Reliable |
+| Death Spinner | 30m | S/3/– | 2d10+8 R | 0 | 20 | Full | [Blast](../qualities/blast-quality.md) (1), [Reliable](../qualities/reliable-quality.md) |
 | [Shuriken Pistol](../weapons/shuriken-pistol.md) | 30m | S/3/5 | 1d10+2 R | 4 | 40 | 2 Full | — |
 | xenos fighting knife | — | — | 1d5+4 R | 2 | — | — | — |
 
@@ -94,8 +94,8 @@ _Source: RT The Koronus Bestiary, p. 56_
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| Death Spinner | Basic | 30m | S/2/4 | 1d10+15 R | 0 | 20 | Full | Blast [1], Devastating [1], Reliable, Tearing |
-| [Shuriken Pistol](../weapons/shuriken-pistol.md) | Pistol | 30m | S/3/5 | 1d10+4 R | 4 | 40 | 2 Full | Razor-Sharp, Reliable |
+| Death Spinner | Basic | 30m | S/2/4 | 1d10+15 R | 0 | 20 | Full | [Blast](../qualities/blast-quality.md) [1], [Devastating](../qualities/devastating-quality.md) [1], [Reliable](../qualities/reliable-quality.md), [Tearing](../qualities/tearing-quality.md) |
+| [Shuriken Pistol](../weapons/shuriken-pistol.md) | Pistol | 30m | S/3/5 | 1d10+4 R | 4 | 40 | 2 Full | [Razor-Sharp](../qualities/razor-sharp-quality.md), [Reliable](../qualities/reliable-quality.md) |
 | Mastercrafted Xenos Combat Blade | Melee | — | — | 1d5+5 R | 2 | — | — | — |
 
 #### Special rules
@@ -140,8 +140,8 @@ _Source: DW Ark of Lost Souls, p. 128_
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| Death Spinner | Basic | 30m | S/2/4 | 1d10+17 R | 0 | 20 | Full | Blast [1], Devastating [1], Reliable, Tearing |
-| [Shuriken Pistol](../weapons/shuriken-pistol.md) | Pistol | 30m | S/3/5 | 1d10+4 R | 4 | 40 | 2 Full | Razor-Sharp, Reliable |
+| Death Spinner | Basic | 30m | S/2/4 | 1d10+17 R | 0 | 20 | Full | [Blast](../qualities/blast-quality.md) [1], [Devastating](../qualities/devastating-quality.md) [1], [Reliable](../qualities/reliable-quality.md), [Tearing](../qualities/tearing-quality.md) |
+| [Shuriken Pistol](../weapons/shuriken-pistol.md) | Pistol | 30m | S/3/5 | 1d10+4 R | 4 | 40 | 2 Full | [Razor-Sharp](../qualities/razor-sharp-quality.md), [Reliable](../qualities/reliable-quality.md) |
 | Master-crafted Xenos Combat Blade | Melee | — | — | 1d5+5 R | 2 | — | — | — |
 
 #### Special rules

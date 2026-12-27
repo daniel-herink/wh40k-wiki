@@ -34,7 +34,7 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| [Stub revolver](../weapons/stub-revolver.md) | 30m | S/–/– | 1d10+3 I | 0 | 6 | 2 Full | Reliable |
+| [Stub revolver](../weapons/stub-revolver.md) | 30m | S/–/– | 1d10+3 I | 0 | 6 | 2 Full | [Reliable](../qualities/reliable-quality.md) |
 
 _Source: DH1 Game Master's Kit, p. 16_
 

@@ -42,8 +42,8 @@ sources:
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| Best Quality copper channelling rod | Melee | 1d10+10 | 0 | Primitive |
-| [Tusk squigknife](../weapons/tusk-squigknife.md) | Melee | 1d5+8 R | 0 | Tearing |
+| Best Quality copper channelling rod | Melee | 1d10+10 | 0 | [Primitive](../qualities/primitive-quality.md) |
+| [Tusk squigknife](../weapons/tusk-squigknife.md) | Melee | 1d5+8 R | 0 | [Tearing](../qualities/tearing-quality.md) |
 
 _Source: RT The Navis Primer, p. 132_
 

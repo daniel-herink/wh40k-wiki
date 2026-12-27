@@ -3,7 +3,7 @@ title: "Ork Kommando"
 slug: ork-kommando
 type: creature
 created: 2026-12-24
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [rt, ow]
 tags: [creature, orks, line-rt, line-ow]
 sources:
@@ -52,9 +52,9 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| [Slugga](../weapons/slugga.md) | 20m | S/3/– | 1d10+4 I | 0 | 18 | Full | Inaccurate, Unreliable |
-| [Shoota](../weapons/shoota.md) | 60m | S/3/10 | 1d10+4 I | 0 | 30 | Full | Inaccurate, Unreliable |
-| [Choppa](../weapons/choppa.md) | — | — | 1d10+7 R | 2 | — | — | Unbalanced |
+| [Slugga](../weapons/slugga.md) | 20m | S/3/– | 1d10+4 I | 0 | 18 | Full | [Inaccurate](../qualities/inaccurate-quality.md), [Unreliable](../qualities/unreliable-quality.md) |
+| [Shoota](../weapons/shoota.md) | 60m | S/3/10 | 1d10+4 I | 0 | 30 | Full | [Inaccurate](../qualities/inaccurate-quality.md), [Unreliable](../qualities/unreliable-quality.md) |
+| [Choppa](../weapons/choppa.md) | — | — | 1d10+7 R | 2 | — | — | [Unbalanced](../qualities/unbalanced-quality.md) |
 
 _Source: RT The Koronus Bestiary, p. 75_
 
@@ -98,9 +98,9 @@ _Source: RT The Koronus Bestiary, p. 75_
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Slugga](../weapons/slugga.md) | Pistol | 20m | S/3/– | 1d10+4 I | 0 | 18 | Full | Inaccurate, Unreliable |
-| [choppa](../weapons/choppa.md) | Melee | — | — | 1d10+6 R | 2 | — | — | Tearing, Unbalanced |
-| [stikkbombs](../weapons/stikkbomb.md) | Thrown | 12m | S/–/– | 2d10+2 X | 0 | 1 | — | Blast [3], Ogryn-Proof, Unreliable |
+| [Slugga](../weapons/slugga.md) | Pistol | 20m | S/3/– | 1d10+4 I | 0 | 18 | Full | [Inaccurate](../qualities/inaccurate-quality.md), [Unreliable](../qualities/unreliable-quality.md) |
+| [choppa](../weapons/choppa.md) | Melee | — | — | 1d10+6 R | 2 | — | — | [Tearing](../qualities/tearing-quality.md), [Unbalanced](../qualities/unbalanced-quality.md) |
+| [stikkbombs](../weapons/stikkbomb.md) | Thrown | 12m | S/–/– | 2d10+2 X | 0 | 1 | — | [Blast](../qualities/blast-quality.md) [3], [Ogryn-Proof](../qualities/ogryn-proof-quality.md), [Unreliable](../qualities/unreliable-quality.md) |
 
 _Source: OW Final Testament, p. 141_
 

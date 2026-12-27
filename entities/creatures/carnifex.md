@@ -3,7 +3,7 @@ title: "Carnifex"
 slug: carnifex
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [creature, tyranids, line-dw]
 sources:
@@ -39,11 +39,11 @@ sources:
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
 | [Scything Talons](../weapons/scything-talons.md) | — | — | 1d10+23 R | 3 | — | — | — |
-| Bio-Plasma | 30m | S/–/– | 3d10+10 E | 9 | — | — | Blast (5) |
+| Bio-Plasma | 30m | S/–/– | 3d10+10 E | 9 | — | — | [Blast](../qualities/blast-quality.md) (5) |
 
 ### Special rules
 
-**Living Battering Ram:** During a Turn in which it charged, the Carnifex’s melee attacks gain the Concussive Quality.
+**Living Battering Ram:** During a Turn in which it charged, the Carnifex’s melee attacks gain the [Concussive](../qualities/concussive-quality.md) Quality.
 
 **Biomorphs:** At the GM’s discretion, a Carnifex may be given the following changes to represent a different Carnifex variant.
 

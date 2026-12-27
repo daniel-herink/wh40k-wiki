@@ -39,10 +39,10 @@ _Fan-made material._
 
 | Weapon | Mounting | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Heavy Bolter](../weapons/heavy-bolter.md) † | Pilot-operated | 150m | –/–/6 | 1d10+8 X | 5 | 120 | Full | Tearing |
-| [Plasma Cannon](../weapons/plasma-cannon.md) † | Pilot-operated | 150m | S/–/– | 2d10+12 E | 10 | 32 | 5 Full | Overheats, Maximal, Blast (3) |
-| [Multi-Melta](../weapons/multi-melta.md) † | Pilot-operated | 60m | S/–/– | 2d10+16 E | 12 | 24 | Full | Melta, Blast (1) |
-| [Volkite Culverin](../weapons/volkite-culverin.md) † | Pilot-operated | 280m | S/2/4 | 2d10+9 E | 4 | 40 | 5 Full | Deflagrate |
+| [Heavy Bolter](../weapons/heavy-bolter.md) † | Pilot-operated | 150m | –/–/6 | 1d10+8 X | 5 | 120 | Full | [Tearing](../qualities/tearing-quality.md) |
+| [Plasma Cannon](../weapons/plasma-cannon.md) † | Pilot-operated | 150m | S/–/– | 2d10+12 E | 10 | 32 | 5 Full | [Overheats](../qualities/overheats-quality.md), [Maximal](../qualities/maximal-quality.md), [Blast](../qualities/blast-quality.md) (3) |
+| [Multi-Melta](../weapons/multi-melta.md) † | Pilot-operated | 60m | S/–/– | 2d10+16 E | 12 | 24 | Full | [Melta](../qualities/melta-quality.md), [Blast](../qualities/blast-quality.md) (1) |
+| [Volkite Culverin](../weapons/volkite-culverin.md) † | Pilot-operated | 280m | S/2/4 | 2d10+9 E | 4 | 40 | 5 Full | [Deflagrate](../qualities/deflagrate-quality.md) |
 
 † One Pilot-operated weapon (Selected at purchase).
 

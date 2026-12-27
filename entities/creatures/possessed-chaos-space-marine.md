@@ -3,7 +3,7 @@ title: "Possessed Chaos Space Marine"
 slug: possessed-chaos-space-marine
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [creature, chaos-space-marines, line-dw]
 sources:
@@ -77,7 +77,7 @@ Possessed Chaos Space Marines are an Elite-level enemy. While they will be a cha
 
 ### Power Aura
 
-Through some little-understood warp method, the daemon within is able to surround the Chaos Space Marine and his weapons with a powerful energy field. This means that all melee weapons are treated as having the Power Field Quality and increase their Penetration to 8.
+Through some little-understood warp method, the daemon within is able to surround the Chaos Space Marine and his weapons with a powerful energy field. This means that all melee weapons are treated as having the [Power Field](../qualities/power-field-quality.md) Quality and increase their Penetration to 8.
 
 ### Powerful Legs
 

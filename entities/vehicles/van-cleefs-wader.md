@@ -40,7 +40,7 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| Spore Flamer † | Heavy | 30M | S/–/– | 1d10+4 (E) | 2 | 18 | 2 Full | Flame, Spray |
+| Spore Flamer † | Heavy | 30M | S/–/– | 1d10+4 (E) | 2 | 18 | 2 Full | [Flame](../qualities/flame-quality.md), [Spray](../qualities/spray-quality.md) |
 
 † Two pintle-mounted spore lamers (one on either side).
 

@@ -3,7 +3,7 @@ title: "Longshooter (OW)"
 slug: longshooter-ow
 type: ow-speciality
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [ow]
 tags: [speciality, advanced, line-ow]
 sources:
@@ -25,7 +25,7 @@ Only War [advanced speciality](specialities.md).
 
 **New Talents:** Either [Leap Up](../talents/leap-up.md) and [Meditation](../talents/meditation.md) or [The Bigger They Are](../talents/the-bigger-they-are.md)
 
-**Specialist Equipment:** Good Craftsmanship needle rifle or Best Craftsmanship long-las with telescopic sight or Best Craftsmanship sniper rifle with telescopic sight, chameleoline cloak, magnoculars
+**Specialist Equipment:** [Good Craftsmanship](../qualities/craftsmanship.md) needle rifle or Best Craftsmanship long-las with telescopic sight or Best Craftsmanship sniper rifle with telescopic sight, chameleoline cloak, magnoculars
 
 ## Specialist advances
 

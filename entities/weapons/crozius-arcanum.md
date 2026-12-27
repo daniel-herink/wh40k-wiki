@@ -3,7 +3,7 @@ title: "Crozius Arcanum"
 slug: crozius-arcanum
 type: weapon
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dw]
 tags: [weapon, line-dw]
 sources:
@@ -17,7 +17,7 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Dam | Pen | Special | Wt | Req | Renown |
 |---|---|---|---|---|---|---|---|---|---|
-| DW Rites of Battle | 148 | official | Melee | 1d10+7 E | 7 | Balanced, Power Field | 10 kg | — | — |
+| DW Rites of Battle | 148 | official | Melee | 1d10+7 E | 7 | [Balanced](../qualities/balanced-quality.md), [Power Field](../qualities/power-field-quality.md) | 10 kg | — | — |
 
 ## Description
 

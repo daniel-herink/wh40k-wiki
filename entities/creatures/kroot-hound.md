@@ -3,7 +3,7 @@ title: "Kroot Hound"
 slug: kroot-hound
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw, bc, ow]
 tags: [creature, tau-empire, line-dw, line-bc, line-ow]
 sources:
@@ -135,7 +135,7 @@ _Source: DW Rising Tempest, p. 131_
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| Jaws | Melee | 1d10+4 R | 1 | Primitive [7] |
+| Jaws | Melee | 1d10+4 R | 1 | [Primitive](../qualities/primitive-quality.md) [7] |
 
 _Source: BC Tome of Blood, p. 79_
 
@@ -171,7 +171,7 @@ _Source: BC Tome of Blood, p. 79–80_
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| Ripping beak | Melee | 1d10+8 R | — | Tearing |
+| Ripping beak | Melee | 1d10+8 R | — | [Tearing](../qualities/tearing-quality.md) |
 
 _Source: OW Enemies of the Imperium, p. 102_
 

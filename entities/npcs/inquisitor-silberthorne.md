@@ -3,7 +3,7 @@ title: "Inquisitor Silberthorne"
 slug: inquisitor-silberthorne
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [rt]
 tags: [npc, inquisition, line-rt]
 sources:
@@ -39,9 +39,9 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| Best Craftsmanship [plasma pistol](../weapons/plasma-pistol.md) | Pistol | 30m | S/2/– | 1d10+6 E | 6 | 10 | 3 Full | Overheat |
-| Best Craftsmanship power sword | Melee | — | — | 1d10+9 E | 5 | — | — | Power Field, Balanced |
-| [digi-laser](../weapons/digital-weapons.md) | Pistol | 3m | S/–/– | 1d10+3 E | 7 | 1 | Full | Reliable |
+| Best Craftsmanship [plasma pistol](../weapons/plasma-pistol.md) | Pistol | 30m | S/2/– | 1d10+6 E | 6 | 10 | 3 Full | [Overheat](../qualities/overheats-quality.md) |
+| Best Craftsmanship power sword | Melee | — | — | 1d10+9 E | 5 | — | — | [Power Field](../qualities/power-field-quality.md), [Balanced](../qualities/balanced-quality.md) |
+| [digi-laser](../weapons/digital-weapons.md) | Pistol | 3m | S/–/– | 1d10+3 E | 7 | 1 | Full | [Reliable](../qualities/reliable-quality.md) |
 
 _Source: RT Twilight Crusade, p. 91_
 

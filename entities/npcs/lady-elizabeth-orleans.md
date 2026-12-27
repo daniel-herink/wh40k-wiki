@@ -3,7 +3,7 @@ title: "Lady Elizabeth Orleans"
 slug: lady-elizabeth-orleans
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [rt]
 tags: [npc, people-of-the-imperium, line-rt]
 sources:
@@ -33,13 +33,13 @@ sources:
 
 **Gear:** Micro-bead, Voidsuit, Wardrobe of fine clothing, Dress Uniform, Working Uniform, Filtration Plugs, Auto quill, Data-Slate, Multicompass
 
-**Weapons:** Archeotech Laspistol, Best-craftsmanship Power Maul on High Setting or Best-craftsmanship Power Maul on Low Setting
+**Weapons:** Archeotech Laspistol, [Best-craftsmanship](../qualities/craftsmanship.md) Power Maul on High Setting or Best-craftsmanship Power Maul on Low Setting
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| [Archeotech Laspistol](../weapons/archeotech-laspistol.md) | 90m | S/3/–– | 1d10+3 E | 2 | 70 | Full | Accurate, Reliable |
-| Best-craftsmanship Power Maul on High Setting | — | — | 1d10+9 E | 4 | — | — | Power Field, Shocking |
-| Best-craftsmanship Power Maul on Low Setting | — | — | 1d10+5 E | 2 | — | — | Shocking |
+| [Archeotech Laspistol](../weapons/archeotech-laspistol.md) | 90m | S/3/–– | 1d10+3 E | 2 | 70 | Full | [Accurate](../qualities/accurate-quality.md), [Reliable](../qualities/reliable-quality.md) |
+| Best-craftsmanship Power Maul on High Setting | — | — | 1d10+9 E | 4 | — | — | [Power Field](../qualities/power-field-quality.md), [Shocking](../qualities/shocking-quality.md) |
+| Best-craftsmanship Power Maul on Low Setting | — | — | 1d10+5 E | 2 | — | — | [Shocking](../qualities/shocking-quality.md) |
 
 ### Special rules
 

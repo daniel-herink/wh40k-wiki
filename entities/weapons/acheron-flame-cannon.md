@@ -3,7 +3,7 @@ title: "Acheron Flame Cannon"
 slug: acheron-flame-cannon
 type: weapon
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt]
 tags: [weapon, line-rt, fan-made]
 authority: fan
@@ -20,7 +20,7 @@ class: ["Knight"]
 
 | Source | Page | Authority | Mode | Class | Range | RoF | Dam | Pen | Special | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|
-| RT The Fringe is Yours | 95 | fan | – | Knight | 60m | S/-/2 | 3d10+5E | 8 | Flame, Spray, Cleansing Fire, Ignores Cover | Near Unique |
+| RT The Fringe is Yours | 95 | fan | – | Knight | 60m | S/-/2 | 3d10+5E | 8 | [Flame](../qualities/flame-quality.md), [Spray](../qualities/spray-quality.md), [Cleansing Fire](../qualities/cleansing-fire-quality.md), Ignores Cover | Near Unique |
 
 ## Description
 

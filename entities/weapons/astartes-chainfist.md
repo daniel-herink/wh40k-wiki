@@ -3,7 +3,7 @@ title: "Astartes Chainfist"
 slug: astartes-chainfist
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dw, bc]
 tags: [weapon, line-dw, line-bc]
 sources:
@@ -19,8 +19,8 @@ class: ["Melee", "Mounted"]
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability | Req | Renown |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| DW Core Rulebook | 155 | official | Mounted | — | 2d10† E | 10 | Power Field, Tearing | 48 kg | — | 40 | Famed |
-| BC Core Rulebook (as “Legion Chainfist”) | 165 | official | Melee | — | 2d10† E | 10 | Power Field, Tearing, Unwieldy | 48 kg | Extremely Rare | — | — |
+| DW Core Rulebook | 155 | official | Mounted | — | 2d10† E | 10 | [Power Field](../qualities/power-field-quality.md), [Tearing](../qualities/tearing-quality.md) | 48 kg | — | 40 | Famed |
+| BC Core Rulebook (as “Legion Chainfist”) | 165 | official | Melee | — | 2d10† E | 10 | [Power Field](../qualities/power-field-quality.md), [Tearing](../qualities/tearing-quality.md), [Unwieldy](../qualities/unwieldy-quality.md) | 48 kg | Extremely Rare | — | — |
 
 ## Description
 

@@ -36,7 +36,7 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| [Shock Maul](../weapons/shock-maul.md) | 1d10+7 I | 0 | Shocking |
+| [Shock Maul](../weapons/shock-maul.md) | 1d10+7 I | 0 | [Shocking](../qualities/shocking-quality.md) |
 
 _Includes Strength Bonus._
 

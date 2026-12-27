@@ -3,7 +3,7 @@ title: "Wrathful Augment"
 slug: wrathful-augment
 type: weapon
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dw]
 tags: [weapon, line-dw]
 sources:
@@ -17,7 +17,7 @@ class: ["Basic"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DW The Emperor's Chosen | 49 | official | Basic | 100m | S/3/– | 1d10+11 X | 4 | 28 | Full | Special, Tearing | 18 kg | 60 | Famed |
+| DW The Emperor's Chosen | 49 | official | Basic | 100m | S/3/– | 1d10+11 X | 4 | 28 | Full | Special, [Tearing](../qualities/tearing-quality.md) | 18 kg | 60 | Famed |
 
 ## Description
 

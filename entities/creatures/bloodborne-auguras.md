@@ -43,8 +43,8 @@ sources:
 
 | Weapon | Class | Range | Damage | Pen | Special |
 |---|---|---|---|---|---|
-| [Chainaxe](../weapons/chain-axe.md) | Melee | — | 1d10+8 (R) | 2 | Tearing, Unbalanced |
-| Imbedded Boneweed Whip | Melee | 3m | 1d10+5 (R) | 0 | Flexible, Razor Sharp |
+| [Chainaxe](../weapons/chain-axe.md) | Melee | — | 1d10+8 (R) | 2 | [Tearing](../qualities/tearing-quality.md), [Unbalanced](../qualities/unbalanced-quality.md) |
+| Imbedded Boneweed Whip | Melee | 3m | 1d10+5 (R) | 0 | [Flexible](../qualities/flexible-quality.md), [Razor Sharp](../qualities/razor-sharp-quality.md) |
 
 ### Special rules
 

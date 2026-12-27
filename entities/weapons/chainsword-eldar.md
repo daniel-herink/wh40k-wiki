@@ -3,7 +3,7 @@ title: "Chainsword (Eldar)"
 slug: chainsword-eldar
 type: weapon
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -19,8 +19,8 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|
-| RT Hostile Acquisitions | 56 | official | Melee | – | 1d10+4 R | 3 | Balanced, Tearing | 3 kg | Near Unique |
-| RT Eldar Character Guide (as “Eldar Chainsword”) | 54 | fan | Melee | — | 1d10+4 R | 3 | Balanced, Tearing | 3 kg | Very Rare |
+| RT Hostile Acquisitions | 56 | official | Melee | – | 1d10+4 R | 3 | [Balanced](../qualities/balanced-quality.md), [Tearing](../qualities/tearing-quality.md) | 3 kg | Near Unique |
+| RT Eldar Character Guide (as “Eldar Chainsword”) | 54 | fan | Melee | — | 1d10+4 R | 3 | [Balanced](../qualities/balanced-quality.md), [Tearing](../qualities/tearing-quality.md) | 3 kg | Very Rare |
 
 ## Description
 

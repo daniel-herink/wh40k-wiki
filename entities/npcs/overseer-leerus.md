@@ -35,8 +35,8 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| Best Quality Customised Boltgun with Motion Predictor, Silencer and Lamp Pack | 90m | S/2/4 | 1d10+5 X | 4 | 24 | Half | Tearing |
-| [chainsword](../weapons/chainsword.md) | — | — | 1d10+6 R | 2 | — | — | Balanced, Tearing |
+| Best Quality Customised Boltgun with Motion Predictor, Silencer and Lamp Pack | 90m | S/2/4 | 1d10+5 X | 4 | 24 | Half | [Tearing](../qualities/tearing-quality.md) |
+| [chainsword](../weapons/chainsword.md) | — | — | 1d10+6 R | 2 | — | — | [Balanced](../qualities/balanced-quality.md), [Tearing](../qualities/tearing-quality.md) |
 
 _Source: RT Edge of the Abyss, p. 143_
 

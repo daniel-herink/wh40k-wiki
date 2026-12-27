@@ -3,7 +3,7 @@ title: "Warp Staff"
 slug: warp-staff
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh1, bc]
 tags: [weapon, line-dh1, line-bc]
 sources:
@@ -18,8 +18,8 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|
-| DH1 Daemon Hunter | 103 | official | Melee | — | 1d10 I | 0 | Balanced, Special† | 3 kg | — | Very Rare |
-| BC Tome of Fate | 40 | official | Melee | — | 1d10 I | 0 | Balanced | 3 kg | — | Extremely Rare |
+| DH1 Daemon Hunter | 103 | official | Melee | — | 1d10 I | 0 | [Balanced](../qualities/balanced-quality.md), Special† | 3 kg | — | Very Rare |
+| BC Tome of Fate | 40 | official | Melee | — | 1d10 I | 0 | [Balanced](../qualities/balanced-quality.md) | 3 kg | — | Extremely Rare |
 
 ## Description
 

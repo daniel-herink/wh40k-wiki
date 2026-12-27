@@ -3,7 +3,7 @@ title: "Auran Broodlord"
 slug: auran-broodlord
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [creature, tyranids, line-dw]
 sources:
@@ -38,7 +38,7 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Claws | 1d10+16 R | 9 | Razor Sharp, Tearing |
+| Claws | 1d10+16 R | 9 | [Razor Sharp](../qualities/razor-sharp-quality.md), [Tearing](../qualities/tearing-quality.md) |
 | Genestealer’s Kiss** | 1d10+7 R | 6 | — |
 
 ### Special rules

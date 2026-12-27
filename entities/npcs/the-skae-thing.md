@@ -3,7 +3,7 @@ title: "The Skae-Thing"
 slug: the-skae-thing
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dh1]
 tags: [npc, daemons-unaligned, line-dh1]
 sources:
@@ -32,7 +32,7 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Brute strength | 1d5+10 I | — | Primitive |
+| Brute strength | 1d5+10 I | — | [Primitive](../qualities/primitive-quality.md) |
 
 ### Special rules
 

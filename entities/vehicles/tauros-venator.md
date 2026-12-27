@@ -38,8 +38,8 @@ sources:
 
 | Weapon | Mounting | Facing | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|---|
-| [Twin-linked multi-lasers](../weapons/multi-laser.md) † | Turret | — | 150m | –/–/5 | 2d10+10 E | 2 | 400 | 2 Full | Reliable, Twin-Linked |
-| [Twin-linked lascannons](../weapons/lascannon.md) † | Turret | — | 300m | S/–/– | 5d10+10 E | 10 | 30 | 2 Full | Proven [3] |
+| [Twin-linked multi-lasers](../weapons/multi-laser.md) † | Turret | — | 150m | –/–/5 | 2d10+10 E | 2 | 400 | 2 Full | [Reliable](../qualities/reliable-quality.md), [Twin-Linked](../qualities/twin-linked-quality.md) |
+| [Twin-linked lascannons](../weapons/lascannon.md) † | Turret | — | 300m | S/–/– | 5d10+10 E | 10 | 30 | 2 Full | [Proven](../qualities/proven-quality.md) [3] |
 | [Hunter-killer missiles](../weapons/hunter-killer-missile.md) † | Fixed | Front | 350m | S/–/– | 3d10+6 X | 6 | 1 | — | — |
 
 † Turret-mounted weapon (choose one of the following).

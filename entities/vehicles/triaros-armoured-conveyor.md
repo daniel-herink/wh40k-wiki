@@ -39,14 +39,14 @@ _Fan-made material._
 
 | Weapon | Mounting | Range | RoF | Damage | Pen | Special |
 |---|---|---|---|---|---|---|
-| [Mauler Bolt Cannon](../weapons/mauler-bolt-cannon.md) | Hull | 90m | –/–/6 | 2d10+8 X | 8 | Tearing |
-| Volkite Sentinels | Sponson | 55m | S/2/– | 2d10+3 E | 4 | Deflagrate, Sentinel Protocols |
+| [Mauler Bolt Cannon](../weapons/mauler-bolt-cannon.md) | Hull | 90m | –/–/6 | 2d10+8 X | 8 | [Tearing](../qualities/tearing-quality.md) |
+| Volkite Sentinels | Sponson | 55m | S/2/– | 2d10+3 E | 4 | [Deflagrate](../qualities/deflagrate-quality.md), Sentinel Protocols |
 
 ### Special rules
 
 **Named without text:** Galvanic Traction Drive, Flare Shield, Blessed Autosimulacra, Environmentally Sealed, Reinforced Hull
 
-**Shock Ram:** Employing an anbaric ram akin to a giant power weapon, the Shock Ram destroys all it comes in contact with. When executing the Ram Full Action, the Triaros counts its armor value as 50, and the Ram attack has the Haywire quality. When executing the Ram Full action against non-vehicle targets, the Shock Ram inflicts 1d5 hits (allocated to the closest enemy first, one hit per enemy) for 2d10+8E Pen 4 with the Shocking Quality. If buying from a Forge World, the availability becomes Extremely Rare.
+**Shock Ram:** Employing an anbaric ram akin to a giant power weapon, the Shock Ram destroys all it comes in contact with. When executing the Ram Full Action, the Triaros counts its armor value as 50, and the Ram attack has the [Haywire](../qualities/haywire-quality.md) quality. When executing the Ram Full action against non-vehicle targets, the Shock Ram inflicts 1d5 hits (allocated to the closest enemy first, one hit per enemy) for 2d10+8E Pen 4 with the [Shocking](../qualities/shocking-quality.md) Quality. If buying from a Forge World, the availability becomes Extremely Rare.
 
 ## Description
 

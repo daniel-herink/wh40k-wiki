@@ -3,7 +3,7 @@ title: "Prognosticator Rennin Tri\u2019el"
 slug: prognosticator-rennin-triel
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [npc, people-of-the-imperium, line-dw]
 sources:
@@ -39,7 +39,7 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Astartes force sword | 1d10+19 E | 9 | Balanced, Special, see the DEATHWATCH Core Rulebook, pages 155-156 |
+| Astartes force sword | 1d10+19 E | 9 | [Balanced](../qualities/balanced-quality.md), Special, see the DEATHWATCH Core Rulebook, pages 155-156 |
 
 _Source: DW The Outer Reach, p. 23_
 

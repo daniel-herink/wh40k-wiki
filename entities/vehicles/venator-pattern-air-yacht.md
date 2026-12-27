@@ -36,9 +36,9 @@ sources:
 
 | Weapon | Facing | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|---|
-| Gunner Harpoon Gun | Front | Heavy | 120m | S/–/– | 1d10+5 R | 8 | 1 | 2 Full | Snare, Tearing |
-| Tracker Net Launcher | Front or Rear | Heavy | 90m | S/–/– | — | 0 | 1 | 2 Full | No Damage, Snare, Flexible |
-| Gunner Tranq Gun | Front or Rear | Heavy | 130m | S/–/– | — | 2 | 1 | 1 Full | Special, Accurate |
+| Gunner Harpoon Gun | Front | Heavy | 120m | S/–/– | 1d10+5 R | 8 | 1 | 2 Full | [Snare](../qualities/snare-quality.md), [Tearing](../qualities/tearing-quality.md) |
+| Tracker Net Launcher | Front or Rear | Heavy | 90m | S/–/– | — | 0 | 1 | 2 Full | No Damage, [Snare](../qualities/snare-quality.md), [Flexible](../qualities/flexible-quality.md) |
+| Gunner Tranq Gun | Front or Rear | Heavy | 130m | S/–/– | — | 2 | 1 | 1 Full | Special, [Accurate](../qualities/accurate-quality.md) |
 
 ### Special rules
 

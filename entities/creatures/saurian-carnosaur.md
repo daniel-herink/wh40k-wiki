@@ -3,7 +3,7 @@ title: "Saurian Carnosaur"
 slug: saurian-carnosaur
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dh1]
 tags: [creature, beasts-and-monsters, line-dh1]
 sources:
@@ -36,11 +36,11 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Bite | 1d10+14 R | — | Primitive, Tearing |
+| Bite | 1d10+14 R | — | [Primitive](../qualities/primitive-quality.md), [Tearing](../qualities/tearing-quality.md) |
 
 ### Special rules
 
-**Huge Jaws:** A carnosaur’s bite deals 1d10+SB+2 R Damage that has the Tearing quality. Its bite attacks cannot be Parried.
+**Huge Jaws:** A carnosaur’s bite deals 1d10+SB+2 R Damage that has the [Tearing](../qualities/tearing-quality.md) quality. Its bite attacks cannot be Parried.
 
 _Source: DH1 Core Rulebook, p. 349_
 

@@ -3,7 +3,7 @@ title: "Sorcerer-Technocrat Courtier"
 slug: sorcerer-technocrat-courtier
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [creature, heretics-and-cultists, line-bc]
 sources:
@@ -40,8 +40,8 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Laspistol](../weapons/laspistol.md) | Pistol | 30m | S/2/– | 1d10+2 E | 0 | 30 | Half | Reliable |
-| [Q’Sal Glass Dagger](../weapons/qsal-glass-dagger.md) | Melee | — | — | 1d10+2 R | 6 | — | — | Toxic 1 |
+| [Laspistol](../weapons/laspistol.md) | Pistol | 30m | S/2/– | 1d10+2 E | 0 | 30 | Half | [Reliable](../qualities/reliable-quality.md) |
+| [Q’Sal Glass Dagger](../weapons/qsal-glass-dagger.md) | Melee | — | — | 1d10+2 R | 6 | — | — | [Toxic](../qualities/toxic-quality.md) 1 |
 | conventional knife | Melee/Thrown | — | — | 1d5 R | 0 | — | — | — |
 
 ### Special rules

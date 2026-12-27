@@ -3,7 +3,7 @@ title: "Astartes Meltagun (Vulkan)"
 slug: astartes-meltagun-vulkan
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dw, bc]
 tags: [weapon, line-dw, line-bc]
 sources:
@@ -20,7 +20,7 @@ class: ["Basic"]
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability | Req | Renown |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | DW Core Rulebook | 146 | official | Basic | 20m | S/–/– | 2d10+8 E | 13 | 6 | 2 Full | – | 14 kg | — | 20 | Respected |
-| BC Core Rulebook (as “Legion Meltagun”) | 155 | official | Basic | 20m | S/–/– | 2d10+13E | 12 | 6 | 2 Full | Melta | 17 kg | Extremely Rare | — | — |
+| BC Core Rulebook (as “Legion Meltagun”) | 155 | official | Basic | 20m | S/–/– | 2d10+13E | 12 | 6 | 2 Full | [Melta](../qualities/melta-quality.md) | 17 kg | Extremely Rare | — | — |
 
 ## Description
 

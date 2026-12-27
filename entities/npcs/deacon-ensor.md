@@ -33,7 +33,7 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Chainglave | 2d5+5 R | 2 | Tearing, Unwieldy |
+| Chainglave | 2d5+5 R | 2 | [Tearing](../qualities/tearing-quality.md), [Unwieldy](../qualities/unwieldy-quality.md) |
 
 ### Special rules
 

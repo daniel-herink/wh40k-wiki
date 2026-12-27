@@ -3,7 +3,7 @@ title: "Lightning Field"
 slug: lightning-field
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh1]
 tags: [psychic-power, ascended-powers, line-dh1]
 sources:
@@ -28,7 +28,7 @@ Discipline: [Ascended Powers](../psychic-disciplines/ascended-powers.md)
 
 ### Dark Heresy (1st ed.)
 
-The psyker surrounds himself in a cracking, sparking nimbus of electricity, daring his enemies to strike him. Whenever an opponent hits the psyker in melee, he takes Energy damage with the Shocking Quality equal to 1d10 plus the psyker’s Willpower Bonus. If the psyker is hit by a weapon that has the Shocking Quality while manifesting this power, he automatically passes the Toughness Test to see if he is stunned.
+The psyker surrounds himself in a cracking, sparking nimbus of electricity, daring his enemies to strike him. Whenever an opponent hits the psyker in melee, he takes Energy damage with the [Shocking](../qualities/shocking-quality.md) Quality equal to 1d10 plus the psyker’s Willpower Bonus. If the psyker is hit by a weapon that has the [Shocking](../qualities/shocking-quality.md) Quality while manifesting this power, he automatically passes the Toughness Test to see if he is stunned.
 
 Overbleed: None.
 

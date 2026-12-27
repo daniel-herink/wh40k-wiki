@@ -3,7 +3,7 @@ title: "Master Apothecary Kregor Thann"
 slug: master-apothecary-kregor-thann
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [npc, people-of-the-imperium, line-dw]
 sources:
@@ -39,16 +39,16 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| [Astartes Bolter](../weapons/astartes-bolter-godwyn.md) with Fire Selector | 100m | S/2/4 | 2d10+5 X | 5 | 28 | Full | Tearing, Toxic |
-| [Bolt Pistol](../weapons/bolt-pistol.md) | 30m | S/3/– | 2d10+5 X | 5 | 14 | Full | Tearing, Toxic |
-| Exceptional [Chainsword](../weapons/chainsword.md) | — | — | 1d10+14 R | 4 | — | — | Balanced, Tearing, Toxic |
-| Combat Blade | — | — | 1d10+12 R | 2 | — | — | Balanced, Toxic |
+| [Astartes Bolter](../weapons/astartes-bolter-godwyn.md) with Fire Selector | 100m | S/2/4 | 2d10+5 X | 5 | 28 | Full | [Tearing](../qualities/tearing-quality.md), [Toxic](../qualities/toxic-quality.md) |
+| [Bolt Pistol](../weapons/bolt-pistol.md) | 30m | S/3/– | 2d10+5 X | 5 | 14 | Full | [Tearing](../qualities/tearing-quality.md), [Toxic](../qualities/toxic-quality.md) |
+| Exceptional [Chainsword](../weapons/chainsword.md) | — | — | 1d10+14 R | 4 | — | — | [Balanced](../qualities/balanced-quality.md), [Tearing](../qualities/tearing-quality.md), [Toxic](../qualities/toxic-quality.md) |
+| Combat Blade | — | — | 1d10+12 R | 2 | — | — | [Balanced](../qualities/balanced-quality.md), [Toxic](../qualities/toxic-quality.md) |
 | [Frag Grenades](../gear/grenades-and-missiles.md#frag-grenade) | — | — | — | — | — | — | — |
 | [Krak Grenades](../gear/grenades-and-missiles.md#krak-grenade) | — | — | — | — | — | — | — |
 
 ### Special rules
 
-**Master of Poisons:** Kregor Thann is extremely skilled in the art of poisoncraft, having studied the physiologies of a great many foes and the deadly toxins that are employed by xenos reavers like the Scythians and the Dark Eldar. There are few creatures his concoctions cannot slay. Kregor Thann has the Create Toxins Special Ability from the Deathwatch Apothecary Speciality, and consequently has the Toxic Quality on all his weapons. In addition, any weapon that gains the Toxic Quality due to his Create Toxins ability may affect creatures (though not Daemons or Machines) that are normally immune to poisons.
+**Master of Poisons:** Kregor Thann is extremely skilled in the art of poisoncraft, having studied the physiologies of a great many foes and the deadly toxins that are employed by xenos reavers like the Scythians and the Dark Eldar. There are few creatures his concoctions cannot slay. Kregor Thann has the Create Toxins Special Ability from the Deathwatch Apothecary Speciality, and consequently has the [Toxic](../qualities/toxic-quality.md) Quality on all his weapons. In addition, any weapon that gains the [Toxic](../qualities/toxic-quality.md) Quality due to his Create Toxins ability may affect creatures (though not Daemons or Machines) that are normally immune to poisons.
 
 _Source: DW The Jericho Reach, p. 141_
 

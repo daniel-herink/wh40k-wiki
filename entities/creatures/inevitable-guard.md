@@ -3,7 +3,7 @@ title: "Inevitable Guard"
 slug: inevitable-guard
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [creature, heretics-and-cultists, line-bc]
 sources:
@@ -38,7 +38,7 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| Ensorceled Glaive | Melee | — | — | 1d10+6 E | 3 | — | — | Shocking, Felling (2) |
+| Ensorceled Glaive | Melee | — | — | 1d10+6 E | 3 | — | — | [Shocking](../qualities/shocking-quality.md), [Felling](../qualities/felling-quality.md) (2) |
 | [Hand Cannon](../weapons/hand-cannon.md) with Ensorceled Rounds | Pistol | 30m | S/–/– | 1d10+5 I | 4 | 5 | 2Full | — |
 
 _The Ensorceled Glaves have a disconcerting habit of crushing the toughness of the most resolute foe. If the Inevitable Guard hits with at least 3 Degrees of Success, the weapon becomes Felling (4) instead of Felling (2)._

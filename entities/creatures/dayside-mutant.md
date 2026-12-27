@@ -3,7 +3,7 @@ title: "Dayside Mutant"
 slug: dayside-mutant
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [creature, mutants, line-bc]
 sources:
@@ -39,7 +39,7 @@ sources:
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
 | Claws | Melee | 1d10+6 R | 0 | — |
-| [great weapon](../weapons/great-weapon.md) | Melee | 2d10+6 | 0 | Unbalanced |
+| [great weapon](../weapons/great-weapon.md) | Melee | 2d10+6 | 0 | [Unbalanced](../qualities/unbalanced-quality.md) |
 
 _Source: BC Tome of Blood, p. 104_
 

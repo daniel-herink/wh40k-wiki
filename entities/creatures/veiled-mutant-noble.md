@@ -41,7 +41,7 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| Heirloom [Laspistol](../weapons/laspistol.md) | Pistol | 30m | S/2/– | 1d10+3 (E) | 1 | 20 | Half | Reliable |
+| Heirloom [Laspistol](../weapons/laspistol.md) | Pistol | 30m | S/2/– | 1d10+3 (E) | 1 | 20 | Half | [Reliable](../qualities/reliable-quality.md) |
 
 ### Special rules
 

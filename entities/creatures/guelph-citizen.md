@@ -3,7 +3,7 @@ title: "Guelph Citizen"
 slug: guelph-citizen
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [creature, heretics-and-cultists, line-bc]
 sources:
@@ -41,7 +41,7 @@ sources:
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
 | [Hand Cannon](../weapons/hand-cannon.md) | Pistol | 35m | S/–/– | 1d10+4 I | 2 | 5 | 2 Full | — |
-| Electrified Bludgeon | Melee | — | — | 1d10+6 | 0 | — | — | Shocking |
+| Electrified Bludgeon | Melee | — | — | 1d10+6 | 0 | — | — | [Shocking](../qualities/shocking-quality.md) |
 
 _Source: BC Tome of Decay, p. 96_
 

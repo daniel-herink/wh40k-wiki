@@ -28,9 +28,9 @@ aliases: ["Power Fist (Mezoa)"]
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|
-| DH1 The Inquisitor's Handbook | 181 | official | Melee | — | 2d10† E | 8 | Power Field, Unwieldy | 12 kg | 3,100 | Very Rare |
-| OW Core Rulebook | 186 | official | Melee | — | 2d10† E | 9 | Power Field, Unwieldy | 13 kg | — | Very Rare |
-| DH2 Core Rulebook | 160 | official | Melee | — | 2d10 E††† | 9 | Power Field, Unwieldy | 13 kg | — | Very Rare |
+| DH1 The Inquisitor's Handbook | 181 | official | Melee | — | 2d10† E | 8 | [Power Field](../qualities/power-field-quality.md), [Unwieldy](../qualities/unwieldy-quality.md) | 12 kg | 3,100 | Very Rare |
+| OW Core Rulebook | 186 | official | Melee | — | 2d10† E | 9 | [Power Field](../qualities/power-field-quality.md), [Unwieldy](../qualities/unwieldy-quality.md) | 13 kg | — | Very Rare |
+| DH2 Core Rulebook | 160 | official | Melee | — | 2d10 E††† | 9 | [Power Field](../qualities/power-field-quality.md), [Unwieldy](../qualities/unwieldy-quality.md) | 13 kg | — | Very Rare |
 
 ### Description
 
@@ -60,7 +60,7 @@ _Source: DH2 Core Rulebook, p. 162_
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|
-| RT Core Rulebook | 132 | official | Melee | — | 2d10E† | 9 | Power Field, Unwieldy | 13 kg | Very Rare |
+| RT Core Rulebook | 132 | official | Melee | — | 2d10E† | 9 | [Power Field](../qualities/power-field-quality.md), [Unwieldy](../qualities/unwieldy-quality.md) | 13 kg | Very Rare |
 
 ### Description
 

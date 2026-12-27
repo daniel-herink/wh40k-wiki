@@ -3,7 +3,7 @@ title: "Assessor of the Black Tontine"
 slug: assessor-of-the-black-tontine
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dh1]
 tags: [creature, heretics-and-cultists, line-dh1]
 sources:
@@ -39,8 +39,8 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Claws | 1d10+3 R | — | Primitive, Tearing |
-| Long-Gaff | 1d10+7 R | — | Unbalanced |
+| Claws | 1d10+3 R | — | [Primitive](../qualities/primitive-quality.md), [Tearing](../qualities/tearing-quality.md) |
+| Long-Gaff | 1d10+7 R | — | [Unbalanced](../qualities/unbalanced-quality.md) |
 
 _Includes Strength Bonus._
 

@@ -39,8 +39,8 @@ sources:
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
 | [Stomp](../weapons/stomp.md) | Melee | — | — | 1d10+5 | 6 | — | — | — |
-| [chain axe](../weapons/chain-axe.md) | Melee | — | — | 1d10+11 R | 1 | — | — | Tearing |
-| [heavy flamer](../weapons/heavy-flamer.md) | — | 30m | S/–/– | 2d10+4 E | 4 | 1 | Full | Flame |
+| [chain axe](../weapons/chain-axe.md) | Melee | — | — | 1d10+11 R | 1 | — | — | [Tearing](../qualities/tearing-quality.md) |
+| [heavy flamer](../weapons/heavy-flamer.md) | — | 30m | S/–/– | 2d10+4 E | 4 | 1 | Full | [Flame](../qualities/flame-quality.md) |
 
 _Source: RT Faith and Coin, p. 143_
 

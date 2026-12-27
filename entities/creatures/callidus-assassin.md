@@ -40,9 +40,9 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Neural Shredder](../weapons/neural-shredder.md) | Pistol | 20m | S/–/– | 2d10+5 (E) | 0 | 8 | 1 Full | Reliable, Shocking, Spray |
-| Poison Blades | Melee | 18m | — | 1d10+6 (R) | 1 | — | — | Razor Sharp, Toxic (4) |
-| Phase Sword | Melee | — | — | 1d10+10 (R) | †† | — | — | Balanced, Felling (4), Proven (5) |
+| [Neural Shredder](../weapons/neural-shredder.md) | Pistol | 20m | S/–/– | 2d10+5 (E) | 0 | 8 | 1 Full | [Reliable](../qualities/reliable-quality.md), [Shocking](../qualities/shocking-quality.md), [Spray](../qualities/spray-quality.md) |
+| Poison Blades | Melee | 18m | — | 1d10+6 (R) | 1 | — | — | [Razor Sharp](../qualities/razor-sharp-quality.md), [Toxic](../qualities/toxic-quality.md) (4) |
+| Phase Sword | Melee | — | — | 1d10+10 (R) | †† | — | — | [Balanced](../qualities/balanced-quality.md), [Felling](../qualities/felling-quality.md) (4), [Proven](../qualities/proven-quality.md) (5) |
 
 ### Special rules
 

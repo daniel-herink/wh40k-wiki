@@ -3,7 +3,7 @@ title: "Cult Fanatic"
 slug: cult-fanatic
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dh1]
 tags: [creature, heretics-and-cultists, line-dh1]
 sources:
@@ -36,7 +36,7 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| Sacrificial blade | 3m | — | 1d5+3 R | — | — | — | Primitive |
+| Sacrificial blade | 3m | — | 1d5+3 R | — | — | — | [Primitive](../qualities/primitive-quality.md) |
 | [hand cannon](../weapons/hand-cannon.md) | 35m | S/–/– | 1d10+4 I | 2 | 5 | 2 Full | — |
 
 _Source: DH1 Core Rulebook, p. 338_

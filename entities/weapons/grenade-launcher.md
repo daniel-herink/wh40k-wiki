@@ -87,7 +87,7 @@ _Source: RT Core Rulebook, p. 126 (described under “Grenade Launcher”)_
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT Core Rulebook | 120 | official | Basic | 60m | S/–/– | † | † | 6 | Full | †, Inaccurate | 12.5 kg | Scarce |
+| RT Core Rulebook | 120 | official | Basic | 60m | S/–/– | † | † | 6 | Full | †, [Inaccurate](../qualities/inaccurate-quality.md) | 12.5 kg | Scarce |
 
 ### Description
 
@@ -101,7 +101,7 @@ Same text as [Grenade Launcher (Mezoa)](#grenade-launcher-mezoa).
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| OW Hammer of the Emperor | 115 | official | Basic | 40m | S/3/– | † | † | 6 | 2 Full | Inaccurate† | 12.5 kg | Scarce |
+| OW Hammer of the Emperor | 115 | official | Basic | 40m | S/3/– | † | † | 6 | 2 Full | [Inaccurate](../qualities/inaccurate-quality.md)† | 12.5 kg | Scarce |
 
 ### Description
 

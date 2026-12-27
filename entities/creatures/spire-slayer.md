@@ -3,7 +3,7 @@ title: "Spire Slayer"
 slug: spire-slayer
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [creature, tech-heresy-and-constructs, line-dw]
 sources:
@@ -40,7 +40,7 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Empyrean-forged pinions | 1d10+14 R | — | Warp Weapon |
+| Empyrean-forged pinions | 1d10+14 R | — | [Warp Weapon](../qualities/warp-weapon-quality.md) |
 
 _As normal, the Minoris Spire Slayer can only benefit from one field at a time. However, its twin projectors mean that it continues to be protected if one field overloads._
 

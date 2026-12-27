@@ -36,8 +36,8 @@ sources:
 
 | Weapon | Mounting | Facing | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Twin-linked long barrelled lascannon | Gunner-operated | Front/Left/Right | Heavy | 600m (6 AUs) | S/–/– | 5d10+10 E | 10 | 250 | — | Twin-linked |
-| Long-barrelled lascannon banks | Pilot-operated | Front | Heavy | 600m (6 AUs) | S/–/5 | 5d10+10 E | 10 | 250 | — | Innacurate |
+| Twin-linked long barrelled lascannon | Gunner-operated | Front/Left/Right | Heavy | 600m (6 AUs) | S/–/– | 5d10+10 E | 10 | 250 | — | [Twin-linked](../qualities/twin-linked-quality.md) |
+| Long-barrelled lascannon banks | Pilot-operated | Front | Heavy | 600m (6 AUs) | S/–/5 | 5d10+10 E | 10 | 250 | — | [Innacurate](../qualities/inaccurate-quality.md) |
 | Void-capable Missiles | Co-pilot-operated | Front | Heavy | 75 km (750 AUs) | S/–/– | 3d10+20 X | 15 | 1 | — | — |
 
 Each of these weapons is actually five lascannons linked for rapid fire.

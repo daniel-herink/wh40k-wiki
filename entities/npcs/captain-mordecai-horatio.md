@@ -3,7 +3,7 @@ title: "Captain Mordecai Horatio"
 slug: captain-mordecai-horatio
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [ow]
 tags: [npc, people-of-the-imperium, line-ow]
 sources:
@@ -40,7 +40,7 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Laspistol](../weapons/laspistol.md) | Pistol | 30m | S/2/– | 1d10+4 E | 0 | 30 | Full | Reliable |
+| [Laspistol](../weapons/laspistol.md) | Pistol | 30m | S/2/– | 1d10+4 E | 0 | 30 | Full | [Reliable](../qualities/reliable-quality.md) |
 | [knife](../weapons/knife.md) | Melee | — | — | 1d5+3 R | 0 | — | — | — |
 
 _Source: OW No Surrender, p. 130_

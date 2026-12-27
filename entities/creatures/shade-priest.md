@@ -36,7 +36,7 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| Compact [laspistol](../weapons/laspistol.md) | 15 | S/–/– | 1d10+1 E | — | 15 | Full | Reliable |
+| Compact [laspistol](../weapons/laspistol.md) | 15 | S/–/– | 1d10+1 E | — | 15 | Full | [Reliable](../qualities/reliable-quality.md) |
 
 _Source: DH1 Disciples of the Dark Gods, p. 39_
 

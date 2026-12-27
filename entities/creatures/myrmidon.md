@@ -39,10 +39,10 @@ sources:
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
 | Integrated Phased [Plasma Rifle](../weapons/plasma-rifle-tau-battlesuit.md) | — | 100m | S/2/4 | 2d10 E | 6 | — | — | Integrated |
-| Nuada Pattern Aurora Cannon | Heavy | 450m | S/–/– | 8d10+10 E | 12 | 4 | 2 Full | Accurate, Integrated, Reliable |
-| Taranis Siege Battery | Heavy | 250m | S/3/– | 5d10+8 X | 8 | 12 | 2 Full | Blast (2), Integrated, Reliable |
-| Disruption Maul | Melee | — | — | 1d10+16 E | 8 | — | — | Integrated, Power Field, Haywire (Contact) |
-| Siege Hammer | Melee | — | — | 2d10+19 I | 10 | — | — | Proven (3), Unbalanced, Unwieldy |
+| Nuada Pattern Aurora Cannon | Heavy | 450m | S/–/– | 8d10+10 E | 12 | 4 | 2 Full | [Accurate](../qualities/accurate-quality.md), Integrated, [Reliable](../qualities/reliable-quality.md) |
+| Taranis Siege Battery | Heavy | 250m | S/3/– | 5d10+8 X | 8 | 12 | 2 Full | [Blast](../qualities/blast-quality.md) (2), Integrated, [Reliable](../qualities/reliable-quality.md) |
+| Disruption Maul | Melee | — | — | 1d10+16 E | 8 | — | — | Integrated, [Power Field](../qualities/power-field-quality.md), [Haywire](../qualities/haywire-quality.md) (Contact) |
+| Siege Hammer | Melee | — | — | 2d10+19 I | 10 | — | — | [Proven](../qualities/proven-quality.md) (3), [Unbalanced](../qualities/unbalanced-quality.md), [Unwieldy](../qualities/unwieldy-quality.md) |
 | Servo-Fists | Melee | — | — | 1d10+12 R | 2 | — | — | — |
 
 ### Special rules

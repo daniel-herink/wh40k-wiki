@@ -3,7 +3,7 @@ title: "Corrupted Hexalid"
 slug: corrupted-hexalid
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dh1]
 tags: [creature, daemons-unaligned, line-dh1]
 sources:
@@ -34,6 +34,6 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Barbed tongue | 1d10+6 R | — | Primitive, may be used for grapple attacks |
+| Barbed tongue | 1d10+6 R | — | [Primitive](../qualities/primitive-quality.md), may be used for grapple attacks |
 
 _Source: DH1 Core Rulebook, p. 391_

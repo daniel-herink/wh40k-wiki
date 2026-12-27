@@ -3,7 +3,7 @@ title: "Shadowkith"
 slug: shadowkith
 type: creature
 created: 2026-12-24
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [rt]
 tags: [creature, beasts-and-monsters, line-rt]
 sources:
@@ -42,7 +42,7 @@ sources:
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
 | [Primitive Weapons](../weapons/primitive-weapons.md) | — | — | — | 1d10+3 I | 0 | — | — | — |
-| Salvaged [Lasgun](../weapons/lasgun.md) | Basic | 40m | S/2/– | 1d10+3 E | 0 | 10 | Full | Unreliable |
+| Salvaged [Lasgun](../weapons/lasgun.md) | Basic | 40m | S/2/– | 1d10+3 E | 0 | 10 | Full | [Unreliable](../qualities/unreliable-quality.md) |
 | Teeth | — | — | — | 1d5 R | 0 | — | — | — |
 
 ### Special rules

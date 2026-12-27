@@ -3,7 +3,7 @@ title: "Combi Bolter Mk.I Conquest Pattern"
 slug: combi-bolter-mk-i-conquest-pattern
 type: weapon
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh1]
 tags: [weapon, line-dh1, no-description, fan-made]
 authority: fan
@@ -20,7 +20,7 @@ class: ["Basic"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 Bolters v2.2 | 16 | fan | Basic | 80m | -/4/10 | by bolt | by bolt | – | 2Full | Inaccurate, Unreliable, Hefty, Armoured. Calibre 0.75 | 6 kg | 1600 | Very Rare |
+| DH1 Bolters v2.2 | 16 | fan | Basic | 80m | -/4/10 | by bolt | by bolt | – | 2Full | [Inaccurate](../qualities/inaccurate-quality.md), [Unreliable](../qualities/unreliable-quality.md), [Hefty](../qualities/hefty-quality.md), Armoured. Calibre 0.75 | 6 kg | 1600 | Very Rare |
 
 ## Description
 

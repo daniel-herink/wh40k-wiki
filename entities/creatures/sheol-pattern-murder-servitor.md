@@ -36,9 +36,9 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| Mono-talons | Melee | — | — | 1d10+10 R | 2 | — | — | Razor Sharp |
-| Viscerator-limb | Melee | — | — | 1d10+14 R | 2 | — | — | Tearing, Unbalanced |
-| Bio-solvent Jet | Basic | 15m | S/–/– | 1d10+4 E | 2 | 8 | 2 Full | Flame, Toxic |
+| Mono-talons | Melee | — | — | 1d10+10 R | 2 | — | — | [Razor Sharp](../qualities/razor-sharp-quality.md) |
+| Viscerator-limb | Melee | — | — | 1d10+14 R | 2 | — | — | [Tearing](../qualities/tearing-quality.md), [Unbalanced](../qualities/unbalanced-quality.md) |
+| Bio-solvent Jet | Basic | 15m | S/–/– | 1d10+4 E | 2 | 8 | 2 Full | [Flame](../qualities/flame-quality.md), [Toxic](../qualities/toxic-quality.md) |
 
 _The weapon uses this Trait only for attack effect purposes, but does not set targets on Fire._
 

@@ -3,7 +3,7 @@ title: "Acid-Spitting Leach"
 slug: acid-spitting-leach
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [creature, beasts-and-monsters, line-bc]
 sources:
@@ -36,8 +36,8 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| Acid bite | Melee | — | — | 1d10+4 E | 4 | — | — | Tearing, Toxic [2] |
-| acid spray | Basic | 10m | S/–/– | 1d10+2 E | 5 | — | — | Spray, Toxic [4] |
+| Acid bite | Melee | — | — | 1d10+4 E | 4 | — | — | [Tearing](../qualities/tearing-quality.md), [Toxic](../qualities/toxic-quality.md) [2] |
+| acid spray | Basic | 10m | S/–/– | 1d10+2 E | 5 | — | — | [Spray](../qualities/spray-quality.md), [Toxic](../qualities/toxic-quality.md) [4] |
 
 _Source: BC Tome of Blood, p. 143_
 

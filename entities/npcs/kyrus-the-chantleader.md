@@ -3,7 +3,7 @@ title: "Kyrus the Chantleader"
 slug: kyrus-the-chantleader
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [npc, chaos-space-marines, line-dw]
 sources:
@@ -36,8 +36,8 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Special |
 |---|---|---|---|---|---|
-| Hateblazer | 30m | S/–/– | 2d10+8 E | 8 | Overheat |
-| Corruptis | — | — | 1d10+16 R | — | Warp Weapon |
+| Hateblazer | 30m | S/–/– | 2d10+8 E | 8 | [Overheat](../qualities/overheats-quality.md) |
+| Corruptis | — | — | 1d10+16 R | — | [Warp Weapon](../qualities/warp-weapon-quality.md) |
 
 ### Special rules
 

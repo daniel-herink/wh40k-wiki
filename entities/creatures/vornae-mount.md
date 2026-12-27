@@ -41,7 +41,7 @@ sources:
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| Venomous Fangs | Melee | 1d10+3 (I) | 2 | Toxic (2) |
+| Venomous Fangs | Melee | 1d10+3 (I) | 2 | [Toxic](../qualities/toxic-quality.md) (2) |
 | Claws | Melee | 1d10+4 (R) | 0 | — |
 
 _Source: DH2 Enemies Within, p. 83_

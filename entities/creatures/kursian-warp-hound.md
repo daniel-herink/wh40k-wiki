@@ -3,7 +3,7 @@ title: "Kursian Warp Hound"
 slug: kursian-warp-hound
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [creature, beasts-and-monsters, line-bc]
 sources:
@@ -38,8 +38,8 @@ sources:
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| Adamantine talons | Melee | 1d10+10 R | 2 | Razor Sharp, Tearing |
-| dagger-fanged jaws | Melee | 2d10+14 R | 4 | Crippling (2), Razor Sharp, Tearing, Toxic [1] |
+| Adamantine talons | Melee | 1d10+10 R | 2 | [Razor Sharp](../qualities/razor-sharp-quality.md), [Tearing](../qualities/tearing-quality.md) |
+| dagger-fanged jaws | Melee | 2d10+14 R | 4 | [Crippling](../qualities/crippling-quality.md) (2), [Razor Sharp](../qualities/razor-sharp-quality.md), [Tearing](../qualities/tearing-quality.md), [Toxic](../qualities/toxic-quality.md) [1] |
 
 ### Special rules
 

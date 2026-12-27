@@ -39,7 +39,7 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Needle Teeth | 1d10+2 R | — | Tearing, Primitive |
+| Needle Teeth | 1d10+2 R | — | [Tearing](../qualities/tearing-quality.md), [Primitive](../qualities/primitive-quality.md) |
 
 _Includes Strength Bonus._
 

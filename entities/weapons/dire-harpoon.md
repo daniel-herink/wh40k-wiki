@@ -3,7 +3,7 @@ title: "Dire Harpoon"
 slug: dire-harpoon
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [bc]
 tags: [weapon, line-bc]
 sources:
@@ -17,7 +17,7 @@ class: ["Heavy"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Special |
 |---|---|---|---|---|---|---|---|---|
-| BC Tome of Decay | 56 | official | Heavy | 20m | S/–/– | 1d10+9 I | 4 | Concussive (2), Inaccurate |
+| BC Tome of Decay | 56 | official | Heavy | 20m | S/–/– | 1d10+9 I | 4 | [Concussive](../qualities/concussive-quality.md) (2), [Inaccurate](../qualities/inaccurate-quality.md) |
 
 ## Description
 

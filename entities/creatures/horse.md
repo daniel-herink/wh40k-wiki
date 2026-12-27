@@ -3,7 +3,7 @@ title: "Horse"
 slug: horse
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [ow]
 tags: [creature, beasts-and-monsters, line-ow]
 sources:
@@ -40,7 +40,7 @@ sources:
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| Hooves | Melee | 1d10+5 I | 0 | Primitive [6] |
+| Hooves | Melee | 1d10+5 I | 0 | [Primitive](../qualities/primitive-quality.md) [6] |
 
 _Source: OW Hammer of the Emperor, p. 140_
 

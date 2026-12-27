@@ -3,7 +3,7 @@ title: "Senior Commander Arbitrator"
 slug: senior-commander-arbitrator
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [creature, people-of-the-imperium, line-bc]
 sources:
@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 25
 
-**Armour:** Common Craftsmanship Heavy Carapace (6 All)
+**Armour:** [Common Craftsmanship](../qualities/craftsmanship.md) Heavy Carapace (6 All)
 
 **Total TB:** 4
 
@@ -38,10 +38,10 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| Common Craftsmanship Assault Shotgun | 30m | S/3/– | 1d10+4 I | 0 | 12 | 2 Full | Scatter |
-| Best Craftsmanship [Hand Cannon](../weapons/hand-cannon.md) with Red–Dot Laser Sight and Extended Magazine loaded with Amputator Shells | 35m | S/–/– | 1d10+6 I | 2 | 6 | 2 Full | Reliable, +10 BS to hit |
-| Common Craftsmanship Shock Maul | — | — | 1d10+4 I | 0 | — | — | Shocking |
-| Common Craftsmanship Arbites Riot Shield | — | — | 1d10+3 I | 0 | — | — | Primitive (6), Defensive |
+| Common Craftsmanship Assault Shotgun | 30m | S/3/– | 1d10+4 I | 0 | 12 | 2 Full | [Scatter](../qualities/scatter-quality.md) |
+| Best Craftsmanship [Hand Cannon](../weapons/hand-cannon.md) with Red–Dot Laser Sight and Extended Magazine loaded with Amputator Shells | 35m | S/–/– | 1d10+6 I | 2 | 6 | 2 Full | [Reliable](../qualities/reliable-quality.md), +10 BS to hit |
+| Common Craftsmanship Shock Maul | — | — | 1d10+4 I | 0 | — | — | [Shocking](../qualities/shocking-quality.md) |
+| Common Craftsmanship Arbites Riot Shield | — | — | 1d10+3 I | 0 | — | — | [Primitive](../qualities/primitive-quality.md) (6), [Defensive](../qualities/defensive-quality.md) |
 
 ### Special rules
 

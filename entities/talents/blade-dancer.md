@@ -3,7 +3,7 @@ title: "Blade Dancer"
 slug: blade-dancer
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-26
 lines: [dh1, rt, bc, ow]
 tags: [talent, line-dh1, line-rt, line-bc, line-ow]
 sources:
@@ -32,7 +32,7 @@ _Source: DH1 Ascension, p. 107_
 
 ### Black Crusade
 
-The character has mastered the difficult ability to wield a blade or other melee weapon in either hand making expert simultaneous attacks as he weaves a deadly pattern of steel. When armed with two singled handed melee weapons with the Balanced Quality, the character reduces the penalties for Two-Weapon Fighting (see page 243) by 10 (so –20 would drop to –10). If taken with the Ambidextrous Talent, this drops the penalty to +0.
+The character has mastered the difficult ability to wield a blade or other melee weapon in either hand making expert simultaneous attacks as he weaves a deadly pattern of steel. When armed with two singled handed melee weapons with the [Balanced](../qualities/balanced-quality.md) Quality, the character reduces the penalties for Two-Weapon Fighting (see page 243) by 10 (so –20 would drop to –10). If taken with the Ambidextrous Talent, this drops the penalty to +0.
 
 _Source: BC Core Rulebook, p. 120_
 
@@ -40,7 +40,7 @@ Same text in: OW Core Rulebook, p. 142.
 
 ### Rogue Trader (fan)
 
-When armed with two single-handed melee weapons with the Balanced Quality, the character reduces the penalties for Two-Weapon Fighting (see page 252)
+When armed with two single-handed melee weapons with the [Balanced](../qualities/balanced-quality.md) Quality, the character reduces the penalties for Two-Weapon Fighting (see page 252)
 
 by 10 (so –20 would drop to –10). If taken with the Ambidextrous Talent, this drops the penalty to +0.
 

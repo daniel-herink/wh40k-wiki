@@ -18,8 +18,8 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|
-| DH1 Core Rulebook | 140 | official | Melee | — | 1d10+3 E | 6 | Power Field | 1.5 kg | 1,750 | Very Rare |
-| BC Core Rulebook | 165 | official | Melee | — | 1d10+3 E | 5 | Power Field | 3 kg | — | Very Rare |
+| DH1 Core Rulebook | 140 | official | Melee | — | 1d10+3 E | 6 | [Power Field](../qualities/power-field-quality.md) | 1.5 kg | 1,750 | Very Rare |
+| BC Core Rulebook | 165 | official | Melee | — | 1d10+3 E | 5 | [Power Field](../qualities/power-field-quality.md) | 3 kg | — | Very Rare |
 
 ## Description
 

@@ -3,7 +3,7 @@ title: "Cerberus Heavy Flamer"
 slug: cerberus-heavy-flamer
 type: weapon
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dh2]
 tags: [weapon, line-dh2]
 sources:
@@ -17,7 +17,7 @@ class: ["Heavy"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH2 Enemies Within | 44 | official | Heavy | 30m | S/2/– | 1d10+5 E | 3 | 8 | 2 Full | Flame, Reliable, Spray | 40 kg | Very Rare |
+| DH2 Enemies Within | 44 | official | Heavy | 30m | S/2/– | 1d10+5 E | 3 | 8 | 2 Full | [Flame](../qualities/flame-quality.md), [Reliable](../qualities/reliable-quality.md), [Spray](../qualities/spray-quality.md) | 40 kg | Very Rare |
 
 ## Description
 

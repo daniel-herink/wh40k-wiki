@@ -3,7 +3,7 @@ title: "Thornmaw"
 slug: thornmaw
 type: creature
 created: 2026-12-24
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [rt]
 tags: [creature, beasts-and-monsters, line-rt]
 sources:
@@ -37,7 +37,7 @@ sources:
 
 | Weapon | Range | Damage | Pen | Special |
 |---|---|---|---|---|
-| Bone Talons | 3m | 1d10+4 R | 0 | Flexible, Mono, Snare, Tearing |
+| Bone Talons | 3m | 1d10+4 R | 0 | [Flexible](../qualities/flexible-quality.md), Mono, [Snare](../qualities/snare-quality.md), [Tearing](../qualities/tearing-quality.md) |
 | Grinding Teeth | — | 1d10+4 R | 2 | — |
 
 ### Special rules

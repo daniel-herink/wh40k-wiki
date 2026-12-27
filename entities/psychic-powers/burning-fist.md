@@ -3,7 +3,7 @@ title: "Burning Fist"
 slug: burning-fist
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh1, rt]
 tags: [psychic-power, pyromancy, line-dh1, line-rt]
 sources:
@@ -31,12 +31,12 @@ Discipline: [Pyromancy](../psychic-disciplines/pyromancy.md)
 
 ### Dark Heresy (1st ed.)
 
-With intense concentration, you wreathe your hands in waves of shimmering flame. Your unarmed attacks deal 1d10+SB Energy Damage. In addition, your unarmed strikes do not count as having the Primitive special quality.
+With intense concentration, you wreathe your hands in waves of shimmering flame. Your unarmed attacks deal 1d10+SB Energy Damage. In addition, your unarmed strikes do not count as having the [Primitive](../qualities/primitive-quality.md) special quality.
 
 _Source: DH1 Core Rulebook, p. 175_
 
 ### Rogue Trader
 
-Your unarmed attacks deal 1d10+SB E damage, and do not have the Primitive quality. Overbleed 5: Increase the Damage and Penetration of your unarmed attacks by 1.
+Your unarmed attacks deal 1d10+SB E damage, and do not have the [Primitive](../qualities/primitive-quality.md) quality. Overbleed 5: Increase the Damage and Penetration of your unarmed attacks by 1.
 
 _Source: RT Converted Dark Heresy Psychic Powers (fan), p. 7_

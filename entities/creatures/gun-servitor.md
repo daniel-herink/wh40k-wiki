@@ -3,7 +3,7 @@ title: "Gun Servitor"
 slug: gun-servitor
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dh1]
 tags: [creature, servitors-and-servo-skulls, line-dh1]
 sources:
@@ -38,8 +38,8 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| Fist | — | — | 1d10+5 I | — | — | — | Primitive |
-| twin autoguns | 90m | –/4/20 | 1d10+4 I | 0 | 30 | Full | Tearing |
+| Fist | — | — | 1d10+5 I | — | — | — | [Primitive](../qualities/primitive-quality.md) |
+| twin autoguns | 90m | –/4/20 | 1d10+4 I | 0 | 30 | Full | [Tearing](../qualities/tearing-quality.md) |
 
 _Source: DH1 Core Rulebook, p. 341_
 

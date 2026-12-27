@@ -3,7 +3,7 @@ title: "Xur Sorcerer"
 slug: xur-sorcerer
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [creature, heretics-and-cultists, line-bc]
 sources:
@@ -42,7 +42,7 @@ sources:
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| [Spear](../weapons/spear.md) | Melee | 1d10+3 R | 0 | Primitive [8] |
+| [Spear](../weapons/spear.md) | Melee | 1d10+3 R | 0 | [Primitive](../qualities/primitive-quality.md) [8] |
 
 ### Special rules
 

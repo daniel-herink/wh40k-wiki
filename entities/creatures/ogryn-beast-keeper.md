@@ -40,9 +40,9 @@ sources:
 
 | Weapon | Range | Damage | Pen | Special |
 |---|---|---|---|---|
-| Oversized fist | — | 1d10+8 I | — | Primitive |
-| huge meat axe | — | 2d10+9 R | — | Primitive, Unwieldy |
-| hook-gaff | 10m | 1d10+8 R | — | Primitive |
+| Oversized fist | — | 1d10+8 I | — | [Primitive](../qualities/primitive-quality.md) |
+| huge meat axe | — | 2d10+9 R | — | [Primitive](../qualities/primitive-quality.md), [Unwieldy](../qualities/unwieldy-quality.md) |
+| hook-gaff | 10m | 1d10+8 R | — | [Primitive](../qualities/primitive-quality.md) |
 | oversized shock maul | — | 2d5+8 I | — | Shock |
 
 _Includes Strength Bonus._

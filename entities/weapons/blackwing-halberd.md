@@ -3,7 +3,7 @@ title: "Blackwing Halberd"
 slug: blackwing-halberd
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -17,7 +17,7 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Dam | Pen | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|
-| DH1 Daemon Hunter | 71 | official | Melee | 1d10+3 R | 4 | Balanced | 5 kg | 500 | Rare |
+| DH1 Daemon Hunter | 71 | official | Melee | 1d10+3 R | 4 | [Balanced](../qualities/balanced-quality.md) | 5 kg | 500 | Rare |
 
 ## Description
 

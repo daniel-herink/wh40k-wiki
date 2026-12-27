@@ -39,7 +39,7 @@ sources:
 
 | Weapon | Range | Damage | Pen | Special |
 |---|---|---|---|---|
-| Hedonist’s Blade | 5m | 1d10+8 R | 4 | Balanced, Tearing |
+| Hedonist’s Blade | 5m | 1d10+8 R | 4 | [Balanced](../qualities/balanced-quality.md), [Tearing](../qualities/tearing-quality.md) |
 | Claws | — | 1d10+8 R | — | — |
 
 _Source: RT Warpstorm 2: Citadel of Skulls, p. 65_

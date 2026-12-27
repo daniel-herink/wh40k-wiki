@@ -535,7 +535,7 @@ _Source: DH1 The Inquisitor's Handbook, p. 183_
 
 #### Only War
 
-A key component of the standard kit of the Imperial Guard, the 9-70 entrenching tool is intended primarily for filling sandbags. This small, folding spade is invaluable for digging trenches, shoring up earthen mounds, and preparing other basic defensive structures. The heavy blade of the 9-70 also makes for an excellent improvised weapon, and many Guardsmen believe that a well-sharpened entrenching tool makes for a better melee weapon than their standard-issue knife. A properly sharpened 9-70 entrenching tool can be used in melee combat with the profile of a warknife (see page 119), with the Primitive (8) and Unwieldy Qualities.
+A key component of the standard kit of the Imperial Guard, the 9-70 entrenching tool is intended primarily for filling sandbags. This small, folding spade is invaluable for digging trenches, shoring up earthen mounds, and preparing other basic defensive structures. The heavy blade of the 9-70 also makes for an excellent improvised weapon, and many Guardsmen believe that a well-sharpened entrenching tool makes for a better melee weapon than their standard-issue knife. A properly sharpened 9-70 entrenching tool can be used in melee combat with the profile of a warknife (see page 119), with the [Primitive](../qualities/primitive-quality.md) (8) and [Unwieldy](../qualities/unwieldy-quality.md) Qualities.
 
 _Source: OW Hammer of the Emperor, p. 126_
 
@@ -664,7 +664,7 @@ Same text in: OW Core Rulebook p. 194.
 
 #### Black Crusade
 
-Explosive and filled with micro-shrapnel, these bullets are designed to shear flesh and shatter bone, shredding bodies and blowing limbs away. Amputator Shells add +2 to Damage rolls. When used in any weapon with the Scatter Quality, the weapon loses the Scatter Quality.
+Explosive and filled with micro-shrapnel, these bullets are designed to shear flesh and shatter bone, shredding bodies and blowing limbs away. Amputator Shells add +2 to Damage rolls. When used in any weapon with the [Scatter](../qualities/scatter-quality.md) Quality, the weapon loses the [Scatter](../qualities/scatter-quality.md) Quality.
 
 _Source: BC Core Rulebook, p. 173_
 
@@ -929,7 +929,7 @@ _Source: DH1 Blood of Martyrs, p. 127_
 
 ### Description
 
-Barbed rounds are hollow shells or glass-tipped bullets filled with hundreds of tiny razor filaments which scatter within the wound and continue to rip and cut the target until removed. The weapon gains the Crippling (1) Quality.
+Barbed rounds are hollow shells or glass-tipped bullets filled with hundreds of tiny razor filaments which scatter within the wound and continue to rip and cut the target until removed. The weapon gains the [Crippling](../qualities/crippling-quality.md) (1) Quality.
 
 _Source: BC Core Rulebook, p. 173_
 
@@ -992,13 +992,13 @@ _Source: RT Into the Storm, p. 145_
 
 ### Description
 
-Upgrading the rounds of a Heavy Stubber with biocorrosive acids greatly increase their lethality. Heavy Stubbers on the Knight armor gain the Toxic and Corrosive quality, but halve the range of the weapon.
+Upgrading the rounds of a Heavy Stubber with biocorrosive acids greatly increase their lethality. Heavy Stubbers on the Knight armor gain the [Toxic](../qualities/toxic-quality.md) and [Corrosive](../qualities/corrosive-quality.md) quality, but halve the range of the weapon.
 
 _Source: RT The Fringe is Yours, p. 103 (fan)_
 
 #### Rogue Trader – The Fringe is Yours (fan)
 
-Rotor Cannons are capable of great rates of fire, but often sacrifice stopping power. Bio-corrosive rounds seek to fix that, allowing a way to strike at heavy armor. This upgrade may be applied to a Vorax’s Rotor Cannons. Vorax Rotor Cannons gain the Toxic and Corrosive quality, but halve the range of the weapon.
+Rotor Cannons are capable of great rates of fire, but often sacrifice stopping power. Bio-corrosive rounds seek to fix that, allowing a way to strike at heavy armor. This upgrade may be applied to a Vorax’s Rotor Cannons. Vorax Rotor Cannons gain the [Toxic](../qualities/toxic-quality.md) and [Corrosive](../qualities/corrosive-quality.md) quality, but halve the range of the weapon.
 
 _Source: RT The Fringe is Yours, p. 125 (fan)_
 
@@ -1082,7 +1082,7 @@ _Source: BC Tome of Excess, p. 40_
 
 ### Description
 
-These shells are packed with pyrotechnic materials, so when fired a huge gout of flame is produced for several seconds. While not as lethal as regular rounds, a volley excels at frightening off most enemies. As they can also be used in standard shotguns, they offer excellent tactical flexibility without the need for specialised flamer weapons. The duration of the discharge means it can only be used in single-shot mode. Blazer shotgun shells may be used with any shotgun and, when fired, reduce the weapon’s Range to 15 metres unless that would be greater than its actual Range. In addition, they change the weapon’s Damage type to Energy (E) and give it the Flame and Primitive qualities.
+These shells are packed with pyrotechnic materials, so when fired a huge gout of flame is produced for several seconds. While not as lethal as regular rounds, a volley excels at frightening off most enemies. As they can also be used in standard shotguns, they offer excellent tactical flexibility without the need for specialised flamer weapons. The duration of the discharge means it can only be used in single-shot mode. Blazer shotgun shells may be used with any shotgun and, when fired, reduce the weapon’s Range to 15 metres unless that would be greater than its actual Range. In addition, they change the weapon’s Damage type to Energy (E) and give it the [Flame](../qualities/flame-quality.md) and [Primitive](../qualities/primitive-quality.md) qualities.
 
 _Source: DH1 The Inquisitor's Handbook, p. 165 (described under “Blazer Shells Ignitius Shotgun Shells”)_
 
@@ -1203,7 +1203,7 @@ _Source: DW First Founding, p. 102 (described under “Blood of Heroes (Blood An
 
 ### Description
 
-Worn around the neck on an ornate brass chain that sizzles with relentless fury, the Bloodskull Pendant is as black as night and hums with power. On command the black swells to a luminous red and a faint glow surrounds the wearer. Slowly he begins to hover as unholy energies wrack his body. The buildup of power reaches its crescendo and the wearer’s arms flail outwards as a shockwave of blood-red lightning lashes at all nearby. The wearer collapses to the ground as the Bloodskull Pendant returns to its flat black colour, giving the wearer time to recover as the bones of his victims litter the ground. A Heretic with a Bloodskull Pendant can activate it as a Full Action, even if the user is Engaged in Melee. Everyone, friend or foe, within a 4 metre radius suffers 2d10 plus the user’s Corruption Bonus in Energy Damage with the Concussive (2) and Felling (4) Qualities. This Damage ignores Toughness Bonus and Armour, but is instead reduced by the victim’s Willpower Bonus. The Heretic must pass a Difficult (–10) Toughness Test each time he uses the Pendant, however, or become Stunned for 1d5 rounds. The Bloodskull Pendant takes 1 Round to recharge between uses, and only functions when the owning character is dedicated to Khorne.
+Worn around the neck on an ornate brass chain that sizzles with relentless fury, the Bloodskull Pendant is as black as night and hums with power. On command the black swells to a luminous red and a faint glow surrounds the wearer. Slowly he begins to hover as unholy energies wrack his body. The buildup of power reaches its crescendo and the wearer’s arms flail outwards as a shockwave of blood-red lightning lashes at all nearby. The wearer collapses to the ground as the Bloodskull Pendant returns to its flat black colour, giving the wearer time to recover as the bones of his victims litter the ground. A Heretic with a Bloodskull Pendant can activate it as a Full Action, even if the user is Engaged in Melee. Everyone, friend or foe, within a 4 metre radius suffers 2d10 plus the user’s Corruption Bonus in Energy Damage with the [Concussive](../qualities/concussive-quality.md) (2) and [Felling](../qualities/felling-quality.md) (4) Qualities. This Damage ignores Toughness Bonus and Armour, but is instead reduced by the victim’s Willpower Bonus. The Heretic must pass a Difficult (–10) Toughness Test each time he uses the Pendant, however, or become Stunned for 1d5 rounds. The Bloodskull Pendant takes 1 Round to recharge between uses, and only functions when the owning character is dedicated to Khorne.
 
 _Source: BC Tome of Blood, p. 45_
 
@@ -1337,7 +1337,7 @@ _Source: DH1 Blood of Martyrs, p. 124 (described under “Calligraphus Servitor�
 
 ### Description
 
-The caltrop is a small, four-pointed spike, left on the ground for intended targets to step upon. Fervious caltrops are often coated in the venom of the feared Fervious serpent. Should the target step on the caltrops, they face a prolonged and agonising death unless anti-venom is nearby. Caltrops are sold in quantities enough to blanket a two metre by two metre area. Anyone walking on Fervious caltrops without at least 1 Armour Point on their feet counts as being hit by a weapon with the Toxic special quality. In addition, those walking across caltrops must succeed on a Difficult (–10) Agility Test. A success halves movement, while a failed Test quarters movement. The reduced speed lasts until the victim receives medical treatment.
+The caltrop is a small, four-pointed spike, left on the ground for intended targets to step upon. Fervious caltrops are often coated in the venom of the feared Fervious serpent. Should the target step on the caltrops, they face a prolonged and agonising death unless anti-venom is nearby. Caltrops are sold in quantities enough to blanket a two metre by two metre area. Anyone walking on Fervious caltrops without at least 1 Armour Point on their feet counts as being hit by a weapon with the [Toxic](../qualities/toxic-quality.md) special quality. In addition, those walking across caltrops must succeed on a Difficult (–10) Agility Test. A success halves movement, while a failed Test quarters movement. The reduced speed lasts until the victim receives medical treatment.
 
 _Source: DH1 The Inquisitor's Handbook, p. 103 (described under “Caltrops, Fervious”)_
 
@@ -2418,7 +2418,7 @@ _Source: DW The Outer Reach, p. 36_
 
 ### Description
 
-An Ether Crystal can control the fundamental forces of nature, summoning storms from tranquility and lightning from clear skies. The storm inflicts a –20 penalty on all ranged and melee attacks, and a –30 (or more, at the GM’s discretion) on Perception-based Tests, and forces characters to move as if in a treacherous environment with a corresponding test difficulty of Ordinary (+10). The Ethermancer using the Crystal sits in the eye of the storm, unaffected by the surrounding chaos. Each Round the storm is sustained, on a successful Willpower Test, the Cryptek may choose a target, plus an additional target for each Degree of Success, to be struck by a bolt of overcharged lightning. Unless the target successfully Dodges, it is struck for 3d10 Energy Damage with the Shocking and Haywire (1) Qualities. Sustaining the storm requires a Full Action each Round, including the first. The storm takes 1d5 Rounds to dissipate.
+An Ether Crystal can control the fundamental forces of nature, summoning storms from tranquility and lightning from clear skies. The storm inflicts a –20 penalty on all ranged and melee attacks, and a –30 (or more, at the GM’s discretion) on Perception-based Tests, and forces characters to move as if in a treacherous environment with a corresponding test difficulty of Ordinary (+10). The Ethermancer using the Crystal sits in the eye of the storm, unaffected by the surrounding chaos. Each Round the storm is sustained, on a successful Willpower Test, the Cryptek may choose a target, plus an additional target for each Degree of Success, to be struck by a bolt of overcharged lightning. Unless the target successfully Dodges, it is struck for 3d10 Energy Damage with the [Shocking](../qualities/shocking-quality.md) and [Haywire](../qualities/haywire-quality.md) (1) Qualities. Sustaining the storm requires a Full Action each Round, including the first. The storm takes 1d5 Rounds to dissipate.
 
 _Source: RT Fear and Loathing 1.5.2, p. 98 (fan)_
 
@@ -2449,7 +2449,7 @@ _Source: RT Faith and Coin, p. 100_
 
 ### Description
 
-Built to meet the exacting standards of the Priesthood of Mars, an exploration mechadendrite offers peerless investigation and collection skills to the excavation-minded Explorator. Specialized, extraordinarily delicate servo-arms and collection pods all coordinate together to allow for perfect observation, collection, measurement, and archiving of up to ten separate samples. These samples are then fed through a series of filters and processes all within specially built chambers, allowing for full analysis of their properties and market worth. In addition, as part of a backup system to flush out and sterilize the sample chambers, each can be forcefully ejected from a spout on the end of the arm if needed. This mechadendrite also contains a built-in auspex, chrono, glow-lamp, and compass, and specialized sensors spread throughout the limb. In addition to the samples that it can store, this mechadendrite grants its user a +5 bonus to Awareness and Search Tests, and a +10 bonus to Chem-Use and Trade (Chymist) Tests. Further, the user can, in a pinch, eject any samples it contains for a Ranged Attack with the following profile: (Pistol; 5m; S/–/–; 1d5+2 I; Pen 0 Clip 1; Reload 2 Full). Depending on the sample, this attack might also have the Toxic, Snare, or Unstable Qualities, at the GM’s discretion.
+Built to meet the exacting standards of the Priesthood of Mars, an exploration mechadendrite offers peerless investigation and collection skills to the excavation-minded Explorator. Specialized, extraordinarily delicate servo-arms and collection pods all coordinate together to allow for perfect observation, collection, measurement, and archiving of up to ten separate samples. These samples are then fed through a series of filters and processes all within specially built chambers, allowing for full analysis of their properties and market worth. In addition, as part of a backup system to flush out and sterilize the sample chambers, each can be forcefully ejected from a spout on the end of the arm if needed. This mechadendrite also contains a built-in auspex, chrono, glow-lamp, and compass, and specialized sensors spread throughout the limb. In addition to the samples that it can store, this mechadendrite grants its user a +5 bonus to Awareness and Search Tests, and a +10 bonus to Chem-Use and Trade (Chymist) Tests. Further, the user can, in a pinch, eject any samples it contains for a Ranged Attack with the following profile: (Pistol; 5m; S/–/–; 1d5+2 I; Pen 0 Clip 1; Reload 2 Full). Depending on the sample, this attack might also have the [Toxic](../qualities/toxic-quality.md), [Snare](../qualities/snare-quality.md), or [Unstable](../qualities/unstable-quality.md) Qualities, at the GM’s discretion.
 
 _Source: RT Stars of Inequity, p. 97_
 
@@ -2461,7 +2461,7 @@ _Source: RT Stars of Inequity, p. 97_
 
 ### Description
 
-Explosive arrows and quarrels might be crudely tipped with shells or treated with a variety of unstable alchemical compounds. Attacks with these arrows suffer a –10 to hit, Damage becomes Explosive (X), and the weapon loses the Primitive Quality.
+Explosive arrows and quarrels might be crudely tipped with shells or treated with a variety of unstable alchemical compounds. Attacks with these arrows suffer a –10 to hit, Damage becomes Explosive (X), and the weapon loses the [Primitive](../qualities/primitive-quality.md) Quality.
 
 _Source: BC Core Rulebook, p. 173_
 
@@ -2546,7 +2546,7 @@ _Source: DW First Founding, p. 103 (described under “First Company Relic (Ultr
 
 ### Description
 
-Well known for its force fields, Cerix Magnus retains many templates from before the Compliance. The flare shield, originally designed to protect the forge world’s vehicles, is one such device, and Inquisitors with strong ties to the Tech-Magi of that planet sometimes gain access to this excellent form of protection. A flare shield has a protection rating of 25, which is doubled against weapons with the Blast or Spray qualities. If the shield overloads, it inflicts 1d10 Energy damage to the wearer that ignores Toughness bonus and Armour.
+Well known for its force fields, Cerix Magnus retains many templates from before the Compliance. The flare shield, originally designed to protect the forge world’s vehicles, is one such device, and Inquisitors with strong ties to the Tech-Magi of that planet sometimes gain access to this excellent form of protection. A flare shield has a protection rating of 25, which is doubled against weapons with the [Blast](../qualities/blast-quality.md) or [Spray](../qualities/spray-quality.md) qualities. If the shield overloads, it inflicts 1d10 Energy damage to the wearer that ignores Toughness bonus and Armour.
 
 _Source: DH2 Enemies Without, p. 45 (described under “Flare Shield (Magnus-Pattern)”)_
 
@@ -2566,7 +2566,7 @@ _Source: RT The Fringe is Yours, p. 148 (fan)_
 
 ### Description
 
-These tiny scarabs surge over a melee weapon in battle, adding to the weapon’s ability to rend flesh and tear through enemies. When the bearer has Flensing Scarabs, his melee weapons gain the Tearing quality. If the weapon already has Tearing, then the bearer gains the Flesh Render talent. They also have the curious tendency to gift their owner with murder presents, such as small rodents or birds, collected when the owner isn’t looking.
+These tiny scarabs surge over a melee weapon in battle, adding to the weapon’s ability to rend flesh and tear through enemies. When the bearer has Flensing Scarabs, his melee weapons gain the [Tearing](../qualities/tearing-quality.md) quality. If the weapon already has Tearing, then the bearer gains the Flesh Render talent. They also have the curious tendency to gift their owner with murder presents, such as small rodents or birds, collected when the owner isn’t looking.
 
 _Source: RT Fear and Loathing 1.5.2, p. 95 (fan)_
 
@@ -2604,7 +2604,7 @@ _Source: DW The Emperor's Chosen, p. 51_
 
 ### Description
 
-When in battle, the eyes of a Cryptek who has granted himself the Gaze of Flame burn with an unnatural, ghostly fire. In addition to granting the Cryptek Fear (2), each round that a character spends engaged in Melee with the Cryptek he must pass a Challenging (+0) Agility Test or catch fire. The emerald flames function as Fire, except that damage counts as having the Felling (1) Quality.
+When in battle, the eyes of a Cryptek who has granted himself the Gaze of Flame burn with an unnatural, ghostly fire. In addition to granting the Cryptek Fear (2), each round that a character spends engaged in Melee with the Cryptek he must pass a Challenging (+0) Agility Test or catch fire. The emerald flames function as Fire, except that damage counts as having the [Felling](../qualities/felling-quality.md) (1) Quality.
 
 _Source: RT Fear and Loathing 1.5.2, p. 97 (fan)_
 
@@ -2640,7 +2640,7 @@ _Source: DH1 The Radical's Handbook, p. 157 (described under “Gill Filter”)_
 
 ### Description
 
-Available only in Velklir and rumoured to be mined from Glimmerwing nests deep within the Ragged Helix, Glimmerstone is a type of porous grey rock often shaved into tiny spherical stones. It is used as a form of psychic ward. The grey stones burst on impact into a cloud of dust that shifts colours as it descends, disrupting the flow of psychic energy. Glimmerstone comes in bags of 10 pieces. A wielder can throw a single stone directly at his feet as a Half Action. This creates a dust cloud 2 metres wide with the Smoke Quality, and anyone within the cloud gains a +20 bonus to resist Psychic Powers. Alternatively, it can be thrown at a distant target, although this must be done with some force and thus the range is reduced to the thrower’s Strength Bonus in metres. Any character with the Psyker Trait that is within the resulting dust cloud from impact suffers –20 to all Focus Power and Psyniscience Tests. The cloud dissipates quickly, lasting only 1d5 rounds.
+Available only in Velklir and rumoured to be mined from Glimmerwing nests deep within the Ragged Helix, Glimmerstone is a type of porous grey rock often shaved into tiny spherical stones. It is used as a form of psychic ward. The grey stones burst on impact into a cloud of dust that shifts colours as it descends, disrupting the flow of psychic energy. Glimmerstone comes in bags of 10 pieces. A wielder can throw a single stone directly at his feet as a Half Action. This creates a dust cloud 2 metres wide with the [Smoke](../qualities/smoke-quality.md) Quality, and anyone within the cloud gains a +20 bonus to resist Psychic Powers. Alternatively, it can be thrown at a distant target, although this must be done with some force and thus the range is reduced to the thrower’s Strength Bonus in metres. Any character with the Psyker Trait that is within the resulting dust cloud from impact suffers –20 to all Focus Power and Psyniscience Tests. The cloud dissipates quickly, lasting only 1d5 rounds.
 
 _Source: BC Tome of Fate, p. 42_
 
@@ -2919,7 +2919,7 @@ _Source: DH1 Bolters v2.2, p. 14 (fan)_
 
 ### Description
 
-Originally created by the Imperium to combat the Tyranid threat, these bolt rounds contain a powerful mutagenic acid that eats through living material with horrific speed. Several Chaos Space Marine warbands in the Vortex have taken these rounds from the bodies of Loyalist Space Marines and used them in turn. The weapon gains the Toxic (3) Quality and inflicts Zealous Hatred on a 9 or 10 when used against living targets. When used with a Heavy Bolter, these rounds change the weapon’s RoF to S/–/– and add the Blast (3) Quality. When used against a Horde, each Hit from a Hellfire Round deals 1 additional damage to the Horde’s Magnitude.
+Originally created by the Imperium to combat the Tyranid threat, these bolt rounds contain a powerful mutagenic acid that eats through living material with horrific speed. Several Chaos Space Marine warbands in the Vortex have taken these rounds from the bodies of Loyalist Space Marines and used them in turn. The weapon gains the [Toxic](../qualities/toxic-quality.md) (3) Quality and inflicts Zealous Hatred on a 9 or 10 when used against living targets. When used with a Heavy Bolter, these rounds change the weapon’s RoF to S/–/– and add the [Blast](../qualities/blast-quality.md) (3) Quality. When used against a Horde, each Hit from a Hellfire Round deals 1 additional damage to the Horde’s Magnitude.
 
 _Source: BC Core Rulebook, p. 173_
 
@@ -2957,7 +2957,7 @@ _Source: DW Core Rulebook, p. 169 (described under “Helm of Varthion (Ultramar
 
 ### Description
 
-While a basic helmet will offer simple cranial protection, specific upgrades can also add advanced vox links, targeting feeds, visual augmentations, combat data readouts, and more. These can include the benefits of wearing such items as preysense goggles, a rebreather, photo-visor, vox-caster, or micro-bead, with standard upgrades containing all but preysense goggles. Good Craftsmanship models contain the goggles as well, while the user can only choose two of the above for Poor models.
+While a basic helmet will offer simple cranial protection, specific upgrades can also add advanced vox links, targeting feeds, visual augmentations, combat data readouts, and more. These can include the benefits of wearing such items as preysense goggles, a rebreather, photo-visor, vox-caster, or micro-bead, with standard upgrades containing all but preysense goggles. [Good Craftsmanship](../qualities/craftsmanship.md) models contain the goggles as well, while the user can only choose two of the above for Poor models.
 
 _Source: BC Core Rulebook, p. 188_
 
@@ -3072,7 +3072,7 @@ _Source: DH1 The Inquisitor's Handbook, p. 183_
 
 ### Description
 
-This is a powerful charge pack for a las weapon, favoured by snipers in some Imperial Guard regiments. Each hot-shot charge pack is good for only a single shot. Effects: A weapon using a hot-shot charge adds 1 to its Damage, rolls two dice for its Damage and picks the highest, and gains a Penetration of 4. However the weapon loses its Reliable special quality, and its clip is reduced to 1. Used With: Laspistols, lascarbines, lasguns, and long-las.
+This is a powerful charge pack for a las weapon, favoured by snipers in some Imperial Guard regiments. Each hot-shot charge pack is good for only a single shot. Effects: A weapon using a hot-shot charge adds 1 to its Damage, rolls two dice for its Damage and picks the highest, and gains a Penetration of 4. However the weapon loses its [Reliable](../qualities/reliable-quality.md) special quality, and its clip is reduced to 1. Used With: Laspistols, lascarbines, lasguns, and long-las.
 
 _Source: RT Core Rulebook, p. 137_
 
@@ -3080,13 +3080,13 @@ Same text in: OW Core Rulebook p. 195.
 
 #### Black Crusade
 
-This is a powerful charge pack for a las weapon, favoured by snipers. Each hot-shot charge pack is good for only a single shot. A weapon using a hot-shot charge adds 3 to its Damage, gains the Tearing Special Quality, and gains a Penetration of 4. However, the weapon loses its Reliable Quality, and its clip is reduced to one.
+This is a powerful charge pack for a las weapon, favoured by snipers. Each hot-shot charge pack is good for only a single shot. A weapon using a hot-shot charge adds 3 to its Damage, gains the [Tearing](../qualities/tearing-quality.md) Special Quality, and gains a Penetration of 4. However, the weapon loses its [Reliable](../qualities/reliable-quality.md) Quality, and its clip is reduced to one.
 
 _Source: BC Core Rulebook, p. 174_
 
 #### Dark Heresy (2nd ed.)
 
-This is a powerful charge pack for a las weapon, favoured by snipers in some Imperial Guard regiments. Each hot-shot charge pack is good for only a single shot. Effect: A weapon using a hot-shot charge adds 1 to its damage, gains the Tearing quality, and gains a penetration of 4. The weapon also loses its Reliable quality, and its clip size is reduced to 1. Used With: Laspistols, lascarbines, lasguns, and long las weapons.
+This is a powerful charge pack for a las weapon, favoured by snipers in some Imperial Guard regiments. Each hot-shot charge pack is good for only a single shot. Effect: A weapon using a hot-shot charge adds 1 to its damage, gains the [Tearing](../qualities/tearing-quality.md) quality, and gains a penetration of 4. The weapon also loses its [Reliable](../qualities/reliable-quality.md) quality, and its clip size is reduced to 1. Used With: Laspistols, lascarbines, lasguns, and long las weapons.
 
 _Source: DH2 Core Rulebook, p. 167_
 
@@ -3122,7 +3122,7 @@ _Source: DH1 The Inquisitor's Handbook, p. 104_
 
 ### Description
 
-Famously nicknamed “Lathe Body-Blowers” for their appalling effect of ploughing through vulnerable flesh, these bullets are cast from a unique dense metal alloy only made possible by exploiting the strange gravitational forces within the Lathe System. Because of their great mass, they must be propelled by a far more powerful explosive charge than a normal round, and so are limited only to the sturdiest firearms capable of handling them. Effects: Reduce the base range of the weapon by half. Increase its Penetration by 2. The weapon gains the Tearing Quality. Finally, an average man-sized target hit by one of these rounds must succeed on an Ordinary (+10) Toughness Test or be knocked off its feet from the impact. Weapons: Hand cannon, hunting rifles, shotguns (lose the Scatter effect), bolt pistols and boltguns (weapon Damage type changes from X to I).
+Famously nicknamed “Lathe Body-Blowers” for their appalling effect of ploughing through vulnerable flesh, these bullets are cast from a unique dense metal alloy only made possible by exploiting the strange gravitational forces within the Lathe System. Because of their great mass, they must be propelled by a far more powerful explosive charge than a normal round, and so are limited only to the sturdiest firearms capable of handling them. Effects: Reduce the base range of the weapon by half. Increase its Penetration by 2. The weapon gains the [Tearing](../qualities/tearing-quality.md) Quality. Finally, an average man-sized target hit by one of these rounds must succeed on an Ordinary (+10) Toughness Test or be knocked off its feet from the impact. Weapons: Hand cannon, hunting rifles, shotguns (lose the Scatter effect), bolt pistols and boltguns (weapon Damage type changes from X to I).
 
 _Source: DH1 The Inquisitor's Handbook, p. 148 (described under “Hyper-Density Penetrators (Ammo)”)_
 
@@ -3222,19 +3222,19 @@ _Source: RT Core Rulebook, p. 138_
 
 #### Black Crusade
 
-These shells contain a volatile, clinging gel that ignites on contact with the target. The weapon gains the Flame Special Quality.
+These shells contain a volatile, clinging gel that ignites on contact with the target. The weapon gains the [Flame](../qualities/flame-quality.md) Special Quality.
 
 _Source: BC Core Rulebook, p. 174_
 
 #### Only War
 
-These shells contain a volatile, clinging gel that ignites on contact with the target. Effects: A weapon using inferno shells gains the Flame Quality. Used With: Shotguns, pump-action shotguns, combat shotguns, and all bolt weapons.
+These shells contain a volatile, clinging gel that ignites on contact with the target. Effects: A weapon using inferno shells gains the [Flame](../qualities/flame-quality.md) Quality. Used With: Shotguns, pump-action shotguns, combat shotguns, and all bolt weapons.
 
 _Source: OW Core Rulebook, p. 195_
 
 #### Dark Heresy (2nd ed.)
 
-Filled with promethium and other highly flammable agents, inferno shells ignite on impact to cover their targets with an adhesive gel of fire. Effect: A weapon using inferno shells gains the Flame quality. Used With: Shotguns and all Bolt weapons.
+Filled with promethium and other highly flammable agents, inferno shells ignite on impact to cover their targets with an adhesive gel of fire. Effect: A weapon using inferno shells gains the [Flame](../qualities/flame-quality.md) quality. Used With: Shotguns and all Bolt weapons.
 
 _Source: DH2 Core Rulebook, p. 167_
 
@@ -3246,7 +3246,7 @@ _Source: DH2 Core Rulebook, p. 167_
 
 ### Description
 
-These shells replace the standard high explosive contents of a normal artillery shell with incendiary material, commonly phosphorine or thermite. While the initial blast is substantially less damaging than a normal artillery shell, its victims are almost invariably set aflame. Effects: The weapon’s stat line changes as follows: Damage 2d10+10 E, Pen 6. It loses the Concussive Quality but gains the Flame Quality.
+These shells replace the standard high explosive contents of a normal artillery shell with incendiary material, commonly phosphorine or thermite. While the initial blast is substantially less damaging than a normal artillery shell, its victims are almost invariably set aflame. Effects: The weapon’s stat line changes as follows: Damage 2d10+10 E, Pen 6. It loses the [Concussive](../qualities/concussive-quality.md) Quality but gains the [Flame](../qualities/flame-quality.md) Quality.
 
 _Source: OW Core Rulebook, p. 195_
 
@@ -3337,7 +3337,7 @@ _Source: DH1 The Inquisitor's Handbook, p. 148_
 
 ### Description
 
-One of numerous machine devices implanted into the body of the Techmarine Brother Ixion, this potentia coil appears no different from any other example of its type, yet is held in great reverence by many Techmarines serving in the Jericho Reach. The device was removed from the body of Brother Ixion when his remains were returned to Watch Fortress Erioch, and examined at great length by those inducted into the mysteries of the Cult Mechanicus. Despite the efforts of dozens of Techmarines and techno-savants, none have been able to explain the device’s ability to absorb such a staggeringly powerful bolt of energy, though they did discover that much of that energy remains within the capacitor still. After much debate, the senior Techmarines of Watch Fortress Erioch determined that Brother Ixion’s Potentia Coil should be allowed to be borne by future generations, and to date, a dozen Techmarines have done so. In each case, the Techmarine had the device implanted into his body, drawing upon it as he would any other of the numerous implants such warriors commonly bear. It has been found, however, that the device still carries a formidable charge, which may be drawn upon when needed most. This is a perilous course, however, for once the coil is opened, the power within is all but impossible to master, granting the Techmarine a potent, if unpredictable, source of energy to be used when death or mission failure is the only alternative. This relic replaces the potentia coil already possessed by a Techmarine and is integrated into his Mechanicus Implants for the duration of the Mission for which it is requisitioned; as such, Brother Ixion’s Potentia Coil can only be requisitioned by a Techmarine. Brother Ixion’s Potentia Coil provides any Battle-Brother currently bearing it with a unique force field. This field has a Protection Rating of 35 and no Overload Roll. This field can only be used to nullify attacks that deal Energy Damage. Each time this field nullifies an attack, it generates a Power Charge. Power Charges last until the end of the encounter, as determined by the Game Master or until discharged. For each Power charge stored in the Potentia Coil, the amount by which the Battle-Brother’s armour increases his Strength is increased by +5. In addition, attacks made by the Battle-Brother that deal Energy Damage gain the Proven Quality with a value equal to the number of Power Charges stored in the Potentia Coil. Furthermore, while the Battle-Brother bearing Brother Ixion’s Potentia Coil fills an Offensive Role in an active Heroic Legacy, he may, as a Standard Action, discharge all of the Power Charges stored in the potentia coil. Discharging the stored Power Charges creates a shock wave of raw kinetic energy that radiates out from the Battle-Brother in all directions. This shock wave is treated as an attack from a weapon with the Blast Quality, with a Blast rating equal to the number of Power Charges discharged. This attack is centred on the Techmarine and deals 1d10 Energy Damage per Power Charge discharged, with a Penetration value equal to the number of Power Charges discharged.
+One of numerous machine devices implanted into the body of the Techmarine Brother Ixion, this potentia coil appears no different from any other example of its type, yet is held in great reverence by many Techmarines serving in the Jericho Reach. The device was removed from the body of Brother Ixion when his remains were returned to Watch Fortress Erioch, and examined at great length by those inducted into the mysteries of the Cult Mechanicus. Despite the efforts of dozens of Techmarines and techno-savants, none have been able to explain the device’s ability to absorb such a staggeringly powerful bolt of energy, though they did discover that much of that energy remains within the capacitor still. After much debate, the senior Techmarines of Watch Fortress Erioch determined that Brother Ixion’s Potentia Coil should be allowed to be borne by future generations, and to date, a dozen Techmarines have done so. In each case, the Techmarine had the device implanted into his body, drawing upon it as he would any other of the numerous implants such warriors commonly bear. It has been found, however, that the device still carries a formidable charge, which may be drawn upon when needed most. This is a perilous course, however, for once the coil is opened, the power within is all but impossible to master, granting the Techmarine a potent, if unpredictable, source of energy to be used when death or mission failure is the only alternative. This relic replaces the potentia coil already possessed by a Techmarine and is integrated into his Mechanicus Implants for the duration of the Mission for which it is requisitioned; as such, Brother Ixion’s Potentia Coil can only be requisitioned by a Techmarine. Brother Ixion’s Potentia Coil provides any Battle-Brother currently bearing it with a unique force field. This field has a Protection Rating of 35 and no Overload Roll. This field can only be used to nullify attacks that deal Energy Damage. Each time this field nullifies an attack, it generates a Power Charge. Power Charges last until the end of the encounter, as determined by the Game Master or until discharged. For each Power charge stored in the Potentia Coil, the amount by which the Battle-Brother’s armour increases his Strength is increased by +5. In addition, attacks made by the Battle-Brother that deal Energy Damage gain the [Proven](../qualities/proven-quality.md) Quality with a value equal to the number of Power Charges stored in the Potentia Coil. Furthermore, while the Battle-Brother bearing Brother Ixion’s Potentia Coil fills an Offensive Role in an active Heroic Legacy, he may, as a Standard Action, discharge all of the Power Charges stored in the potentia coil. Discharging the stored Power Charges creates a shock wave of raw kinetic energy that radiates out from the Battle-Brother in all directions. This shock wave is treated as an attack from a weapon with the [Blast](../qualities/blast-quality.md) Quality, with a Blast rating equal to the number of Power Charges discharged. This attack is centred on the Techmarine and deals 1d10 Energy Damage per Power Charge discharged, with a Penetration value equal to the number of Power Charges discharged.
 
 _Source: DW The Emperor's Chosen, p. 43 (described under “Brother Ixion’s Potentia Coil”)_
 
@@ -3423,7 +3423,7 @@ _Source: DH1 The Inquisitor's Handbook, p. 104 (described under “Kill Sticks, 
 
 ### Description
 
-This is not so much an upgrade as two weapons welded together. Unlike human weapons, Twin-linked Ork weapons need not be identical. When a weapon receives this upgrade, it may be combined with any other ranged weapon possessed by the Ork. If the two combined weapons are the same, this weapon receives the Twin-Linked Quality. If they are different, this follows the rules for making Combi-weapons found on page 112. Upgrades: Any ranged weapon.
+This is not so much an upgrade as two weapons welded together. Unlike human weapons, Twin-linked Ork weapons need not be identical. When a weapon receives this upgrade, it may be combined with any other ranged weapon possessed by the Ork. If the two combined weapons are the same, this weapon receives the [Twin-Linked](../qualities/twin-linked-quality.md) Quality. If they are different, this follows the rules for making Combi-weapons found on page 112. Upgrades: Any ranged weapon.
 
 _Source: RT Into the Storm, p. 145_
 
@@ -3435,7 +3435,7 @@ _Source: RT Into the Storm, p. 145_
 
 ### Description
 
-Some Kroot Carnivores working within the Tau military have taken to using these highly specialised sniper rounds in their rifles. Designed for increased accuracy and stopping power, they have proven extremely popular with the Kroot fighting style of disruption and disorganisation. A Kroot rifle loaded with sniper rounds changes its Rate of Fire to S/–/–, increases its Damage to 1d10+7 E, increases its Penetration to 5, decreases its Clip Size to 1, and gains the Accurate Quality.
+Some Kroot Carnivores working within the Tau military have taken to using these highly specialised sniper rounds in their rifles. Designed for increased accuracy and stopping power, they have proven extremely popular with the Kroot fighting style of disruption and disorganisation. A Kroot rifle loaded with sniper rounds changes its Rate of Fire to S/–/–, increases its Damage to 1d10+7 E, increases its Penetration to 5, decreases its Clip Size to 1, and gains the [Accurate](../qualities/accurate-quality.md) Quality.
 
 _Source: RT Tau Character Guide, p. 28_
 
@@ -3459,7 +3459,7 @@ _Source: RT Faith and Coin, p. 100_
 
 ### Description
 
-The weapon is retooled to the user’s specifications or broken in by years of use. The weapon is granted the Customised Quality. Upgrades: Any ranged weapon.
+The weapon is retooled to the user’s specifications or broken in by years of use. The weapon is granted the [Customised](../qualities/customised-quality.md) Quality. Upgrades: Any ranged weapon.
 
 _Source: RT Into the Storm, p. 145_
 
@@ -3471,7 +3471,7 @@ _Source: RT Into the Storm, p. 145_
 
 ### Description
 
-The astronomical and gravitic alignment of the Lathe worlds creates the conditions for the production of metal alloys of rare and singular properties. Such a strange metal is used to fashion the legendary Lathe blade. So phenomenal is their strength and structure that they can have paper thin edges yet be flexible enough for the blade to resist breaking under the impact of the most powerful blows, and can even be unaffected by the devastating action of a power field. Some, including Lord Hax himself, favour a Lathe-forged blade over a power weapon such is their quality and repute. Effects: A Lathe-bladed weapon loses the Primitive quality. Increase the weapon’s Damage by 2 and its Penetration by +3. Wielders of these weapons gain a +10 bonus on Weapon Skill Tests. A Lathe blade cannot be destroyed by the effects of a power field and counts as having an Armour value of 25 if directly attacked. A Lathe blade is automatically of the Best Craftsmanship (the effects of this have already been included in these rules). This upgrade cannot be combined with the Mono upgrade. Weapons: Knives, throwing knives, swords, axes and great weapons.
+The astronomical and gravitic alignment of the Lathe worlds creates the conditions for the production of metal alloys of rare and singular properties. Such a strange metal is used to fashion the legendary Lathe blade. So phenomenal is their strength and structure that they can have paper thin edges yet be flexible enough for the blade to resist breaking under the impact of the most powerful blows, and can even be unaffected by the devastating action of a power field. Some, including Lord Hax himself, favour a Lathe-forged blade over a power weapon such is their quality and repute. Effects: A Lathe-bladed weapon loses the [Primitive](../qualities/primitive-quality.md) quality. Increase the weapon’s Damage by 2 and its Penetration by +3. Wielders of these weapons gain a +10 bonus on Weapon Skill Tests. A Lathe blade cannot be destroyed by the effects of a power field and counts as having an Armour value of 25 if directly attacked. A Lathe blade is automatically of the [Best Craftsmanship](../qualities/craftsmanship.md) (the effects of this have already been included in these rules). This upgrade cannot be combined with the Mono upgrade. Weapons: Knives, throwing knives, swords, axes and great weapons.
 
 _Source: DH1 The Inquisitor's Handbook, p. 148 (described under “Lathe Blade (Weapon Upgrade)”)_
 
@@ -3523,7 +3523,7 @@ _Source: RT Stars of Inequity, p. 95_
 
 ### Description
 
-A Cryptek equipped with a Lightning Field is surrounded by crackling, incandescent electricity that arcs across his body and any nearby Necrons. The Lightning Field is treated as a Force Field in most respects, but works differently against melee and ranged attacks. Against melee attacks, it is treated as a Field with a Rating of 75 and an Overload Roll of 01-05, except that a successful roll, rather than stopping an attack, inflicts 2d10+7 Energy Damage with the Shocking and Devastating (1) Qualities against the attacker’s Body Location. Against ranged attacks, the Lightning Field functions as a Field with a Rating of 45 and an Overload Roll of 01-05, plus makes a spectacular light show when struck. All friendly Necrons within 5 meters also benefit from the Lightning Field.
+A Cryptek equipped with a Lightning Field is surrounded by crackling, incandescent electricity that arcs across his body and any nearby Necrons. The Lightning Field is treated as a Force Field in most respects, but works differently against melee and ranged attacks. Against melee attacks, it is treated as a Field with a Rating of 75 and an Overload Roll of 01-05, except that a successful roll, rather than stopping an attack, inflicts 2d10+7 Energy Damage with the [Shocking](../qualities/shocking-quality.md) and [Devastating](../qualities/devastating-quality.md) (1) Qualities against the attacker’s Body Location. Against ranged attacks, the Lightning Field functions as a Field with a Rating of 45 and an Overload Roll of 01-05, plus makes a spectacular light show when struck. All friendly Necrons within 5 meters also benefit from the Lightning Field.
 
 _Source: RT Fear and Loathing 1.5.2, p. 98 (fan)_
 
@@ -3571,7 +3571,7 @@ _Source: DW Honour the Chapter, p. 130 (described under “the Lion’s Mane (Di
 
 ### Description
 
-A simple two-handed cylinder with a salvaged grav-plate generator built in, the lock-punch is designed to quickly disable door locks. The user presses the cylinder against the lock and triggers the plate, which generates a localized maelstrom of gravitic energies that tear the lock (or occasionally the entire door) apart. The user must be wary, however, as the temperamental mechanism may backfire and throw the user across a room—or into the ceiling. The most common form of the lock-punch is crafted from stolen grav-plating found in long forgotten corridors of Hive Subrique. It is rumoured that the entire Hive was built on the remnants of a Rogue Trader’s vessel, but more level heads point to deep sea pressures as a reason to install grav-plates deep within the Hive’s infrastructure. Using the lock-punch is a Full Round Action. The user must press the device’s barrel against the lock and make a Challenging (+0) Tech-Use Test. Success destroys a lock on a standard door of AP 16 or less (this usually includes thin rockcrete, iron, and steel). Particularly flimsy doors, such as wooden ones, are blown apart in their entirity. Tough doors such as adamantium hatches or ceramite vault doors cannot be affected by the lock-punch. If the user rolls 4 or more Degrees of Failure, the device misfires and it throws him 2d10 metres away. This deals damage as if he had fallen from the same height, and may have other adverse environmental effects as well (such as if the user is standing on a ledge!). Good and Best Craftsmanship versions throw the user on 5 and 6 Degrees of Failure, respectively. Poor Craftsmanship versions impose a –10 on Tech-Use Tests.
+A simple two-handed cylinder with a salvaged grav-plate generator built in, the lock-punch is designed to quickly disable door locks. The user presses the cylinder against the lock and triggers the plate, which generates a localized maelstrom of gravitic energies that tear the lock (or occasionally the entire door) apart. The user must be wary, however, as the temperamental mechanism may backfire and throw the user across a room—or into the ceiling. The most common form of the lock-punch is crafted from stolen grav-plating found in long forgotten corridors of Hive Subrique. It is rumoured that the entire Hive was built on the remnants of a Rogue Trader’s vessel, but more level heads point to deep sea pressures as a reason to install grav-plates deep within the Hive’s infrastructure. Using the lock-punch is a Full Round Action. The user must press the device’s barrel against the lock and make a Challenging (+0) Tech-Use Test. Success destroys a lock on a standard door of AP 16 or less (this usually includes thin rockcrete, iron, and steel). Particularly flimsy doors, such as wooden ones, are blown apart in their entirity. Tough doors such as adamantium hatches or ceramite vault doors cannot be affected by the lock-punch. If the user rolls 4 or more Degrees of Failure, the device misfires and it throws him 2d10 metres away. This deals damage as if he had fallen from the same height, and may have other adverse environmental effects as well (such as if the user is standing on a ledge!). Good and [Best Craftsmanship](../qualities/craftsmanship.md) versions throw the user on 5 and 6 Degrees of Failure, respectively. Poor Craftsmanship versions impose a –10 on Tech-Use Tests.
 
 _Source: DH1 Book of Judgement, p. 68_
 
@@ -3806,7 +3806,7 @@ _Source: RT Tau Character Guide, p. 28_
 
 ### Description
 
-In a long history of clashes with the Velk’Han Sept of the alien Tau forces, the Deathwatch has captured a limited number of their prized stealth field generators. While the Crucible Resolviate has been unable to produce a perfect equivalent purged of alien taint, painstaking research has created a functionally similar device, if not quite as potent. It combines light refraction with noise dampeners to hide the subject from most senses, even at close range. The emanator is typically a small, translucent polyhedron that affixes at the shoulder. When it is active, the user appears wrapped in a mirage-like haze as the screen obstructs sound and light wave transmissions through its area. This makes it valuable for covert operations, particularly those performed in otherwise noisy power armour. It also provides an additional measure of defence in combat, but the technology is not perfectly unidirectional, and many warriors do not find it worth the side effects in combat. An active masking screen provides the user a +30 bonus to Concealment, Shadowing, and Silent Move Tests, but imposes a –10 on all Perception-based Tests. Attack rolls on a character using a Masking Screen suffer a –10 Penalty. At distances over 30 yards, this penalty increases to –20, but the distortion affects the protected character as well, who suffers a –10 to Attack opponents at that distance or further. The field may be activated or de-activated as a Ready Action. All the types of armour detailed here are of Common craftsmanship for the groups that regularly employ them. For example, the Astartes power armour entry details power armour craftsmanship that is common to the Adeptus Astartes (although the actual craftsmanship of Space Marine power armour far outstrips any “common” standard elsewhere in the Imperium), while the flak armour entry details flak craftsmanship common to the Imperial Guard and general Imperial citizenry. Armour of better manufacture uses the following modifiers. Exceptional: Well constructed and better fitting, this armour is easier to wear. Against the first attack in any round, the armour increases its AP by 1. Master: Finely wrought and perfectly fitted, Master-Crafted armour is like donning a second skin. Master-Crafted armour weighs half the normal amount and increases AP by 1.
+In a long history of clashes with the Velk’Han Sept of the alien Tau forces, the Deathwatch has captured a limited number of their prized stealth field generators. While the Crucible Resolviate has been unable to produce a perfect equivalent purged of alien taint, painstaking research has created a functionally similar device, if not quite as potent. It combines light refraction with noise dampeners to hide the subject from most senses, even at close range. The emanator is typically a small, translucent polyhedron that affixes at the shoulder. When it is active, the user appears wrapped in a mirage-like haze as the screen obstructs sound and light wave transmissions through its area. This makes it valuable for covert operations, particularly those performed in otherwise noisy power armour. It also provides an additional measure of defence in combat, but the technology is not perfectly unidirectional, and many warriors do not find it worth the side effects in combat. An active masking screen provides the user a +30 bonus to Concealment, Shadowing, and Silent Move Tests, but imposes a –10 on all Perception-based Tests. Attack rolls on a character using a Masking Screen suffer a –10 Penalty. At distances over 30 yards, this penalty increases to –20, but the distortion affects the protected character as well, who suffers a –10 to Attack opponents at that distance or further. The field may be activated or de-activated as a Ready Action. All the types of armour detailed here are of [Common craftsmanship](../qualities/craftsmanship.md) for the groups that regularly employ them. For example, the Astartes power armour entry details power armour craftsmanship that is common to the Adeptus Astartes (although the actual craftsmanship of Space Marine power armour far outstrips any “common” standard elsewhere in the Imperium), while the flak armour entry details flak craftsmanship common to the Imperial Guard and general Imperial citizenry. Armour of better manufacture uses the following modifiers. Exceptional: Well constructed and better fitting, this armour is easier to wear. Against the first attack in any round, the armour increases its AP by 1. Master: Finely wrought and perfectly fitted, Master-Crafted armour is like donning a second skin. Master-Crafted armour weighs half the normal amount and increases AP by 1.
 
 _Source: DW Core Rulebook, p. 166_
 
@@ -3883,10 +3883,10 @@ _Source: DH1 The Inquisitor's Handbook, p. 166_
 | DH1 The Inquisitor's Handbook | 179 | official | — | — | — | 4 kg | 100 | Rare | — | — |
 | RT Core Rulebook | 144 | official | — | — | — | 12 kg | — | Very Rare | — | — |
 | DW Core Rulebook | 175 | official | — | — | — | 12 kg | — | — | 25 | – |
-| DW Rites of Battle | 148 | official | 6d10+7 E | 15 | Blast (5) | 4 kg | — | — | 12 | — |
+| DW Rites of Battle | 148 | official | 6d10+7 E | 15 | [Blast](../qualities/blast-quality.md) (5) | 4 kg | — | — | 12 | — |
 | BC Core Rulebook | 189 | official | — | — | — | 12 kg | — | Very Rare | — | — |
 | OW Core Rulebook | 202 | official | — | — | — | 12 kg | — | Very Rare | — | — |
-| DH2 Core Rulebook | 158 | official | 6d10 E | 12 | Blast (2), Flame, Melta | 12 kg | — | Very Rare | — | — |
+| DH2 Core Rulebook | 158 | official | 6d10 E | 12 | [Blast](../qualities/blast-quality.md) (2), [Flame](../qualities/flame-quality.md), [Melta](../qualities/melta-quality.md) | 12 kg | — | Very Rare | — | — |
 
 ### Description
 
@@ -3920,7 +3920,7 @@ _Source: BC Core Rulebook, p. 188_
 
 #### Only War
 
-Perhaps the most powerful portable explosive in existence, melta bombs use magna-adhesives to adhere to metallic surfaces where they detonate with a lethal shaped charge of intense heat, similar in effect to a melta weapon. They are ideal for destroying bulkheads, vehicle hulls, and other heavily armoured targets. The common Imperial variety is roughly domed in shape but heavy and unwieldy. Handles on the casing allow the user to heft the bomb and slap it into place against the target surface, but it is not practical to throw (especially should the explosive side be facing the user when it detonates). A melta bomb explodes for 6d10 E Damage, Penetration 12, with a range of two metres and the Flame and Melta Qualities.
+Perhaps the most powerful portable explosive in existence, melta bombs use magna-adhesives to adhere to metallic surfaces where they detonate with a lethal shaped charge of intense heat, similar in effect to a melta weapon. They are ideal for destroying bulkheads, vehicle hulls, and other heavily armoured targets. The common Imperial variety is roughly domed in shape but heavy and unwieldy. Handles on the casing allow the user to heft the bomb and slap it into place against the target surface, but it is not practical to throw (especially should the explosive side be facing the user when it detonates). A melta bomb explodes for 6d10 E Damage, Penetration 12, with a range of two metres and the [Flame](../qualities/flame-quality.md) and [Melta](../qualities/melta-quality.md) Qualities.
 
 _Source: OW Core Rulebook, p. 203_
 
@@ -3985,13 +3985,13 @@ _Source: DH1 The Inquisitor's Handbook, p. 183_
 
 ### Description
 
-Metal storm rounds are tipped with proximity triggers, causing them to detonate sooner than standard bolt shells and release their payload of explosive frag before fully penetrating the target. When employed in a bolter with a high rate of fire, they can decimate groups of lightly armoured enemies. Effects: The weapon’s Damage and Penetration are each reduced by 2, but it gains the Blast (2) Quality. Used With: All bolt weapons.
+Metal storm rounds are tipped with proximity triggers, causing them to detonate sooner than standard bolt shells and release their payload of explosive frag before fully penetrating the target. When employed in a bolter with a high rate of fire, they can decimate groups of lightly armoured enemies. Effects: The weapon’s Damage and Penetration are each reduced by 2, but it gains the [Blast](../qualities/blast-quality.md) (2) Quality. Used With: All bolt weapons.
 
 _Source: DW Core Rulebook, p. 160_
 
 #### Black Crusade
 
-Tipped with proximity detonators, these rounds explode after leaving the barrel, spraying out cones of shrapnel and making them ideal for dealing with massed foes or those behind cover. The weapon’s Damage and Penetration are both reduced by 2 but it gains the Blast (2) Quality.
+Tipped with proximity detonators, these rounds explode after leaving the barrel, spraying out cones of shrapnel and making them ideal for dealing with massed foes or those behind cover. The weapon’s Damage and Penetration are both reduced by 2 but it gains the [Blast](../qualities/blast-quality.md) (2) Quality.
 
 _Source: BC Core Rulebook, p. 174_
 
@@ -4082,7 +4082,7 @@ _Source: RT Fear and Loathing 1.5.2, p. 74 (fan)_
 
 ### Description
 
-These are perhaps some of the most valuable items an Explorer can possess, as they outline safe routes through the warp, or at least as safe as warp travel can get. Some cover jump locations and travel times known to many, but others can reveal translation timetable plots known only to a few who guard their secrets with their lives. Even rarer are those maps presumed lost, describing jump passages thought forgotten or only known as hearsay or legend. These are all items that can spur decades-long quests, either establishing new fortunes and houses or wrecking them utterly. These items are exceptionally rare and can be the goals of lifelong pursuits to chase down even the faintest rumour of such a map. Common-Craftsmanship examples of this item grant no bonus, but Good-Craftsmanship primas grant a +10 to Navigation (Stellar) Tests. Best-Craftsmanship primas increase this bonus to +20.
+These are perhaps some of the most valuable items an Explorer can possess, as they outline safe routes through the warp, or at least as safe as warp travel can get. Some cover jump locations and travel times known to many, but others can reveal translation timetable plots known only to a few who guard their secrets with their lives. Even rarer are those maps presumed lost, describing jump passages thought forgotten or only known as hearsay or legend. These are all items that can spur decades-long quests, either establishing new fortunes and houses or wrecking them utterly. These items are exceptionally rare and can be the goals of lifelong pursuits to chase down even the faintest rumour of such a map. [Common-Craftsmanship](../qualities/craftsmanship.md) examples of this item grant no bonus, but Good-Craftsmanship primas grant a +10 to Navigation (Stellar) Tests. Best-Craftsmanship primas increase this bonus to +20.
 
 _Source: RT Core Rulebook, p. 147_
 
@@ -4160,7 +4160,7 @@ _Source: RT Faith and Coin, p. 101_
 
 ### Description
 
-The Necrons learned the perfect ways to fight the psychic might of the Old Ones through various ancient weapons, such as the Aeonic Forges or Sigma Harmonics. One “humble” technology, the Null Field Generator, was a constant and reliable way to shut down psykers. All Focus Power tests and Warp Instability tests within 30m suffer a -20 penalty. In addition, the NFG provides a PR 50 Force Field, Overload 1-5, which only protects against psychic powers, attacks from Daemons / creatures with Warp Instability, and the Warp Weapon quality.
+The Necrons learned the perfect ways to fight the psychic might of the Old Ones through various ancient weapons, such as the Aeonic Forges or Sigma Harmonics. One “humble” technology, the Null Field Generator, was a constant and reliable way to shut down psykers. All Focus Power tests and Warp Instability tests within 30m suffer a -20 penalty. In addition, the NFG provides a PR 50 Force Field, Overload 1-5, which only protects against psychic powers, attacks from Daemons / creatures with Warp Instability, and the [Warp Weapon](../qualities/warp-weapon-quality.md) quality.
 
 _Source: RT Fear and Loathing 1.5.2, p. 94 (fan)_
 
@@ -4172,7 +4172,7 @@ _Source: RT Fear and Loathing 1.5.2, p. 94 (fan)_
 
 ### Description
 
-Sometimes seen as a boon, Nurgle’s Breath is popular among many Plague Cults for its ability to propagate quickly. However, those who understand the infection know that death lurks around the corner each time the afflicted use this most contagious “gift.” Effects: A character infected by Nurgle’s Breath gains a new attack with the following profile: (Pistol; 10m; S/–/–; Dam 2d10 E; Pen 2; Corrosive, Spray, Toxic [2]). This attack cannot Jam, but if the character ever rolls two results of 7 on the Damage dice, he immediately explodes in a disgusting shower of pus and slimy gore. Obviously, he dies, and each character within 3d10 metres suffers an immediate hit from the weapon. Any character who fails a Toughness Test to resist the Toxic Quality from Nurgle’s Breath contracts the Disease. Characters dedicated to Nurgle suffer the effects of this Disease as normal, though they rarely view it as “suffering.” Treatment: Curing Nurgle’s Rot requires constant rest for at least two weeks and a successful Hard (–20) Medicae Check on the part of the character or a healer.
+Sometimes seen as a boon, Nurgle’s Breath is popular among many Plague Cults for its ability to propagate quickly. However, those who understand the infection know that death lurks around the corner each time the afflicted use this most contagious “gift.” Effects: A character infected by Nurgle’s Breath gains a new attack with the following profile: (Pistol; 10m; S/–/–; Dam 2d10 E; Pen 2; Corrosive, Spray, Toxic [2]). This attack cannot Jam, but if the character ever rolls two results of 7 on the Damage dice, he immediately explodes in a disgusting shower of pus and slimy gore. Obviously, he dies, and each character within 3d10 metres suffers an immediate hit from the weapon. Any character who fails a Toughness Test to resist the [Toxic](../qualities/toxic-quality.md) Quality from Nurgle’s Breath contracts the Disease. Characters dedicated to Nurgle suffer the effects of this Disease as normal, though they rarely view it as “suffering.” Treatment: Curing Nurgle’s Rot requires constant rest for at least two weeks and a successful Hard (–20) Medicae Check on the part of the character or a healer.
 
 _Source: BC Tome of Decay, p. 48_
 
@@ -4346,7 +4346,7 @@ _Source: DH1 The Radical's Handbook, p. 158_
 
 ### Description
 
-Scintilla’s Arbites make extensive use of magnetic latches and holsters to carry their gear and secure prisoners. To help foil their operations, certain factions of the Kasballica have invested in devices called pinners. These coil-generators emit a charged fluctuating mag-field. Though it does not magnetically charge items itself, it greatly amplifies the power of existing magnets. Once activated, the device affects all magnetic devices within 30 metres for 2d10 Rounds, supercharging them. Any attempt to separate the magnet from the surface they are attached to requires a Hellish (–60) Strength Test. Good and Best Craftsmanship versions increase the radius by 5 metres and 10 metres, respectively. Poor Craftsmanship versions decrease the radius by 10 metres.
+Scintilla’s Arbites make extensive use of magnetic latches and holsters to carry their gear and secure prisoners. To help foil their operations, certain factions of the Kasballica have invested in devices called pinners. These coil-generators emit a charged fluctuating mag-field. Though it does not magnetically charge items itself, it greatly amplifies the power of existing magnets. Once activated, the device affects all magnetic devices within 30 metres for 2d10 Rounds, supercharging them. Any attempt to separate the magnet from the surface they are attached to requires a Hellish (–60) Strength Test. Good and [Best Craftsmanship](../qualities/craftsmanship.md) versions increase the radius by 5 metres and 10 metres, respectively. Poor Craftsmanship versions decrease the radius by 10 metres.
 
 _Source: DH1 Book of Judgement, p. 69_
 
@@ -4429,7 +4429,7 @@ _Source: RT Tau Character Guide, p. 28_
 
 ### Description
 
-Created by the death cults of Fervious, an ignited powder bomb unleashes a white powder throughout a 30-metre radius. The powder reduces visibility and the pollens used to make the powder are toxic to humans. Inhaling the powder is rarely lethal. However, it will inflame the eyes, nose and throat, and induces serious nausea, all of which takes a good few hours to clear. The cloud of powder disperses at a rate appropriate to the environmental conditions. A strong wind clears the area in 1 Round. Indoors, the powder settles after 2d10 Rounds. Powder bombs are Thrown weapons with a Range of 10m and have the Smoke quality. Those caught within the blast must Test Toughness or gain one level of Fatigue.
+Created by the death cults of Fervious, an ignited powder bomb unleashes a white powder throughout a 30-metre radius. The powder reduces visibility and the pollens used to make the powder are toxic to humans. Inhaling the powder is rarely lethal. However, it will inflame the eyes, nose and throat, and induces serious nausea, all of which takes a good few hours to clear. The cloud of powder disperses at a rate appropriate to the environmental conditions. A strong wind clears the area in 1 Round. Indoors, the powder settles after 2d10 Rounds. Powder bombs are Thrown weapons with a Range of 10m and have the [Smoke](../qualities/smoke-quality.md) quality. Those caught within the blast must Test Toughness or gain one level of Fatigue.
 
 _Source: DH1 The Inquisitor's Handbook, p. 104 (described under “Powder Bombs, Fervious”)_
 
@@ -4465,7 +4465,7 @@ _Source: DH1 The Radical's Handbook, p. 158_
 
 ### Description
 
-Chain and power weapons are often deadly enough, especially in the hands of the Astartes, but Chapters sometimes modify these weapons to enhance their already impressive effects. One such modified device is known as Promethean’s Blessing. Gifted to the armoury of Watch Fortress Erioch in a forgotten age, this device is an inverse heat sink, which uses the excess power generated by the motor of a chain blade or the charge core of a power weapon to project flame along its edge. This has little extra effect on the weapon’s damage (a few flames are only a distraction when adamantine teeth are tearing open your flesh), but does have a chance of setting the target on fire, just as if the weapon had the Flame Special Quality. Promethean’s Blessing is a weapon upgrade which can be applied to any chain or power melee weapon.
+Chain and power weapons are often deadly enough, especially in the hands of the Astartes, but Chapters sometimes modify these weapons to enhance their already impressive effects. One such modified device is known as Promethean’s Blessing. Gifted to the armoury of Watch Fortress Erioch in a forgotten age, this device is an inverse heat sink, which uses the excess power generated by the motor of a chain blade or the charge core of a power weapon to project flame along its edge. This has little extra effect on the weapon’s damage (a few flames are only a distraction when adamantine teeth are tearing open your flesh), but does have a chance of setting the target on fire, just as if the weapon had the [Flame](../qualities/flame-quality.md) Special Quality. Promethean’s Blessing is a weapon upgrade which can be applied to any chain or power melee weapon.
 
 _Source: DW First Founding, p. 104 (described under “Promethean’s Blessing (Salamanders)”)_
 
@@ -4632,7 +4632,7 @@ _Source: BC Tome of Fate, p. 42_
 
 ### Description
 
-In the same vein as the Scyllax, some Magos contain within them a burning Irad furnace that can weaken friend and foe alike. Allies and enemies in the same melee as the bearer of the Rad Furnace suffer -1 to their base Toughness Bonus. This can reduce Unnatural Toughness according to the modifier (for example, TB4 Unnatural x2 for TB8 will become TB3 Unnatural x2 for TB6). Only other bearers of a Rad Furnace are immune to this effect. In addition, the bearer of a Rad Furnace gains a +30 bonus to Toughness tests caused by weapons with the Toxic or Rad-Phage Qualities.
+In the same vein as the Scyllax, some Magos contain within them a burning Irad furnace that can weaken friend and foe alike. Allies and enemies in the same melee as the bearer of the Rad Furnace suffer -1 to their base Toughness Bonus. This can reduce Unnatural Toughness according to the modifier (for example, TB4 Unnatural x2 for TB8 will become TB3 Unnatural x2 for TB6). Only other bearers of a Rad Furnace are immune to this effect. In addition, the bearer of a Rad Furnace gains a +30 bonus to Toughness tests caused by weapons with the [Toxic](../qualities/toxic-quality.md) or [Rad-Phage](../qualities/rad-phage-quality.md) Qualities.
 
 _Source: RT The Fringe is Yours, p. 131 (fan)_
 
@@ -5433,7 +5433,7 @@ _Source: DH1 The Inquisitor's Handbook, p. 105 (described under “Spark Rocks�
 
 ### Description
 
-The weapon has been fitted with capacitors and a cluster of prongs that release massive electrical discharges on contact. This weapon gains the Shocking quality. Upgrades: Any melee weapon.
+The weapon has been fitted with capacitors and a cluster of prongs that release massive electrical discharges on contact. This weapon gains the [Shocking](../qualities/shocking-quality.md) quality. Upgrades: Any melee weapon.
 
 _Source: RT Into the Storm, p. 146_
 
@@ -5571,7 +5571,7 @@ _Source: DH1 Ascension, p. 147_
 
 #### Only War
 
-Reserved only for elite forces, these archeotech miracles contain sophisticated spoor-sniffers and micro-cogitators linked directly to the attached weapon. These systems inhibit the gun from firing when pointed directly at someone recognised by the micro-cogitators as an ally, making it nigh impossible for the user to shoot his comrades in the swirling confusion of combat, barring an unfortunate ricochet. Spoor targeters are particularly valuable when dealing with close-quarters fire fights, and are rarely assigned to anyone deemed more expendable than the ancient and irreplaceable technology of the targeter itself. Through an esoteric arcane rite, a spoor targeter can be imprinted with the bio-profiles of up to 10 individuals, a process that takes 10 minutes and a Routine (+20) Tech-Use Test. Once an ally’s signature has been implanted into the targeter, it prevents the attached weapon from triggering so long as there is a risk of hitting that ally. Even if pointed directly at the ally, the weapon’s spirit loyally refuses to fire. A character with a spoor targeter can shoot into melee involving anyone whose bio-profile is loaded into the targeter with no penalty and never hits such individuals when doing so. Attaching a spoor targeter to a weapon takes one hour and requires a Difficult (–10) Tech-Use Test. Upgrades: Any Pistol, Basic, or Heavy weapon that does not have the Blast or Spray Quality, or any other Quality that would cause it to affect an area rather than a single target. A spoor targeter counts as a sight, and a gun can have only one sight.
+Reserved only for elite forces, these archeotech miracles contain sophisticated spoor-sniffers and micro-cogitators linked directly to the attached weapon. These systems inhibit the gun from firing when pointed directly at someone recognised by the micro-cogitators as an ally, making it nigh impossible for the user to shoot his comrades in the swirling confusion of combat, barring an unfortunate ricochet. Spoor targeters are particularly valuable when dealing with close-quarters fire fights, and are rarely assigned to anyone deemed more expendable than the ancient and irreplaceable technology of the targeter itself. Through an esoteric arcane rite, a spoor targeter can be imprinted with the bio-profiles of up to 10 individuals, a process that takes 10 minutes and a Routine (+20) Tech-Use Test. Once an ally’s signature has been implanted into the targeter, it prevents the attached weapon from triggering so long as there is a risk of hitting that ally. Even if pointed directly at the ally, the weapon’s spirit loyally refuses to fire. A character with a spoor targeter can shoot into melee involving anyone whose bio-profile is loaded into the targeter with no penalty and never hits such individuals when doing so. Attaching a spoor targeter to a weapon takes one hour and requires a Difficult (–10) Tech-Use Test. Upgrades: Any Pistol, Basic, or Heavy weapon that does not have the [Blast](../qualities/blast-quality.md) or [Spray](../qualities/spray-quality.md) Quality, or any other Quality that would cause it to affect an area rather than a single target. A spoor targeter counts as a sight, and a gun can have only one sight.
 
 _Source: OW Hammer of the Emperor, p. 123_
 
@@ -5678,7 +5678,7 @@ _Source: DH1 Book of Judgement, p. 69_
 
 #### Rogue Trader
 
-Once prisoners (or bounties) are caught, strait-capes are often used to secure them. Made from heavy, durable fabric, each is lined with memory wire so that when thrown over a body and activated they constrict and wrap the foe into a tight bundle. Once locked, they are almost escape-proof and allow for easy transport of the now-mummified target. Strait-capes can be used as a thrown weapon with the Inaccurate and Snare Qualities, and impose a –10 penalty on all tests to escape its coils, no matter what variety.
+Once prisoners (or bounties) are caught, strait-capes are often used to secure them. Made from heavy, durable fabric, each is lined with memory wire so that when thrown over a body and activated they constrict and wrap the foe into a tight bundle. Once locked, they are almost escape-proof and allow for easy transport of the now-mummified target. Strait-capes can be used as a thrown weapon with the [Inaccurate](../qualities/inaccurate-quality.md) and [Snare](../qualities/snare-quality.md) Qualities, and impose a –10 penalty on all tests to escape its coils, no matter what variety.
 
 _Source: RT Into the Storm, p. 139_
 
@@ -6009,7 +6009,7 @@ _Source: DW First Founding, p. 103 (described under “the Glorious Standard (De
 
 ### Description
 
-Legends of Keefe’s journeys throughout the Koronus Expanse describe how Keefe’s devotion to the spreading the Imperial Creed was such that true followers could actually see a visible halo flicker into being over his head whenever he found himself in danger. Supposedly, this halo provided him the Emperor’s protection during his darkest hours, driving away bullets, blades, and even the baleful fire of tainted psykers. In truth, the phenomena thought to be Keefe’s halo was another piece of archeotechnology that he discovered shortly after beginning his investigations into St. Cognatius. The device appears to respond to its bearer’s distress, and provides its protection only in the most dire of circumstances. Only further fuelling his beliefs in the benefits of studying the Saint and discovering his tomb, Keefe named the device “The Halo of the Devoted” and came to rely upon the protection that it offered, perhaps too much given the mysterious circumstances surrounding his death. It too has come to rest in the monastery on Foulstone, though given the underwhelming appearance of the device and the monk’s considerable resistance to anyone attempting to use Keefe’s artefacts without their permission, it is unknown whether this is the original Halo. A simple silver chain worn around the neck, the Halo of the Devoted is an extraordinarily powerful protective force field. The Halo of the Devoted is a Best Craftsmanship Force Field with a Protection Rating of 65 (see page 90). However, the Halo is not always active, and must be selectively powered on by the wearer to take effect. To engage it, the Explorer wearing the Halo must spend a Fate Point and intone a prayer to the Emperor for protection. Doing so activates the Halo for 1d10+5 Rounds, and causes his head to glow with a soft radiance for as long as the Force Field is active.
+Legends of Keefe’s journeys throughout the Koronus Expanse describe how Keefe’s devotion to the spreading the Imperial Creed was such that true followers could actually see a visible halo flicker into being over his head whenever he found himself in danger. Supposedly, this halo provided him the Emperor’s protection during his darkest hours, driving away bullets, blades, and even the baleful fire of tainted psykers. In truth, the phenomena thought to be Keefe’s halo was another piece of archeotechnology that he discovered shortly after beginning his investigations into St. Cognatius. The device appears to respond to its bearer’s distress, and provides its protection only in the most dire of circumstances. Only further fuelling his beliefs in the benefits of studying the Saint and discovering his tomb, Keefe named the device “The Halo of the Devoted” and came to rely upon the protection that it offered, perhaps too much given the mysterious circumstances surrounding his death. It too has come to rest in the monastery on Foulstone, though given the underwhelming appearance of the device and the monk’s considerable resistance to anyone attempting to use Keefe’s artefacts without their permission, it is unknown whether this is the original Halo. A simple silver chain worn around the neck, the Halo of the Devoted is an extraordinarily powerful protective force field. The Halo of the Devoted is a [Best Craftsmanship](../qualities/craftsmanship.md) Force Field with a Protection Rating of 65 (see page 90). However, the Halo is not always active, and must be selectively powered on by the wearer to take effect. To engage it, the Explorer wearing the Halo must spend a Fate Point and intone a prayer to the Emperor for protection. Doing so activates the Halo for 1d10+5 Rounds, and causes his head to glow with a soft radiance for as long as the Force Field is active.
 
 _Source: RT Faith and Coin, p. 105_
 
@@ -6047,7 +6047,7 @@ _Source: DH1 The Inquisitor's Handbook, p. 183_
 
 ### Description
 
-A pendant of rune-carved wraithbone, this artifact draws the watchful eye of Cegorach himself. Psychic powers flicker and die in its presence, for the Laughing God will not have any warp-based harm beset his children. When suffering damage from a Psychic attack or attack with the Warp Weapon quality, the bearer and allies within 15m may roll 1d10. On an 8+, that damage is ignored.
+A pendant of rune-carved wraithbone, this artifact draws the watchful eye of Cegorach himself. Psychic powers flicker and die in its presence, for the Laughing God will not have any warp-based harm beset his children. When suffering damage from a Psychic attack or attack with the [Warp Weapon](../qualities/warp-weapon-quality.md) quality, the bearer and allies within 15m may roll 1d10. On an 8+, that damage is ignored.
 
 _Source: RT The Fringe is Yours, p. 135 (fan)_
 
@@ -6224,13 +6224,13 @@ _Source: DW First Founding, p. 104 (described under “Totem of Subetai (White S
 
 ### Description
 
-Tox rounds are either covered in biological contaminates or are radioactive and can cause excessive tissue damage if they find their way to flesh. The weapon gains the Toxic (2) Quality.
+Tox rounds are either covered in biological contaminates or are radioactive and can cause excessive tissue damage if they find their way to flesh. The weapon gains the [Toxic](../qualities/toxic-quality.md) (2) Quality.
 
 _Source: BC Core Rulebook, p. 174_
 
 #### Dark Heresy (2nd ed.)
 
-Tipped with deadly poisons or loaded with pungent fungi, tox rounds inflict terrible harm when they pierce flesh. Effect: Tox rounds add the Toxic (1) quality to the weapon but reduce its damage by 2. Used With: Bolt and Solid Projectile weapons.
+Tipped with deadly poisons or loaded with pungent fungi, tox rounds inflict terrible harm when they pierce flesh. Effect: Tox rounds add the [Toxic](../qualities/toxic-quality.md) (1) quality to the weapon but reduce its damage by 2. Used With: Bolt and Solid Projectile weapons.
 
 _Source: DH2 Core Rulebook, p. 167_
 
@@ -6422,7 +6422,7 @@ _Source: BC Tome of Blood, p. 46_
 
 ### Description
 
-The outer walls of hive cities are often nightmarish drops that can see an unfortunate buffeted by howling winds and toxic gas emissions before falling for kilometres and smashing to death on their armoured flanks. However, the very inhospitable nature of this environment can prove appealing, as it can often provide an unexpected means of access to restricted areas. The need to operate on a hive’s outer shell gave rise to the invention of the spindle-set. Originally said to have been invented by menial tech-wights of the Vertical Hives of far-distant Hilraxis, the design travelled to the Calixis Sector with a succession of Chartist Captains. Currently, tech-wight menials and Reclaimators produce varying versions of spindle sets in several different hives. These devices have proven particularly popular on Ambulon (given that the entire hive exists on a mobile shell hundreds of metres above the ground) and Sibellus. They have not caught on in Hive Tarsus, on the other hand, as the burning desert sun heats the outer shell of the hive to unbearable levels. Spindle sets consist of heavy, reinforced gloves and boots, connected with feed-lines and power leads to a central unit worn on the user’s back. The gloves and boot toes have blunt plates attached to them—powerful electro-magnets, activating when pressed against metal surfaces and deactivating when pulled from the attached surface in a specific fashion. In addition, the plates can detach from the spindle set, allowing the wearer to lower himself on adamantium-weave monoline. Anywhere from one to all four of the plates (both hands and feet) can detach in this manner. This device allows the user to climb any ferromagnetic surfaces (such as most iron alloys) without using the Climb Skill at 25 percent of their standard speed, even upside down. Unfortunately, the clanking of metal on metal, however soft, does impose a –5 penalty to any Silent Move Tests. By detaching from the magnetic plates, the user can also lower himself up to 50 metres. Good Craftsmanship versions of spindle sets have inbuilt compressor launchers that allow the user to fire the magnetic plates at distant surfaces and pull himself in. This is a Half Action requiring a Challenging (+0) Ballistic Skill Test, although in the case of particularly large targets (such as a wall) the GM can grant a size modifier or waive the Test entirely. Best Craftsmanship versions use monofibre hairs on the plates that burrow into surfaces, allowing the user to climb any surface. Poor Craftsmanship versions do not have detachable plates or monoline at all.
+The outer walls of hive cities are often nightmarish drops that can see an unfortunate buffeted by howling winds and toxic gas emissions before falling for kilometres and smashing to death on their armoured flanks. However, the very inhospitable nature of this environment can prove appealing, as it can often provide an unexpected means of access to restricted areas. The need to operate on a hive’s outer shell gave rise to the invention of the spindle-set. Originally said to have been invented by menial tech-wights of the Vertical Hives of far-distant Hilraxis, the design travelled to the Calixis Sector with a succession of Chartist Captains. Currently, tech-wight menials and Reclaimators produce varying versions of spindle sets in several different hives. These devices have proven particularly popular on Ambulon (given that the entire hive exists on a mobile shell hundreds of metres above the ground) and Sibellus. They have not caught on in Hive Tarsus, on the other hand, as the burning desert sun heats the outer shell of the hive to unbearable levels. Spindle sets consist of heavy, reinforced gloves and boots, connected with feed-lines and power leads to a central unit worn on the user’s back. The gloves and boot toes have blunt plates attached to them—powerful electro-magnets, activating when pressed against metal surfaces and deactivating when pulled from the attached surface in a specific fashion. In addition, the plates can detach from the spindle set, allowing the wearer to lower himself on adamantium-weave monoline. Anywhere from one to all four of the plates (both hands and feet) can detach in this manner. This device allows the user to climb any ferromagnetic surfaces (such as most iron alloys) without using the Climb Skill at 25 percent of their standard speed, even upside down. Unfortunately, the clanking of metal on metal, however soft, does impose a –5 penalty to any Silent Move Tests. By detaching from the magnetic plates, the user can also lower himself up to 50 metres. [Good Craftsmanship](../qualities/craftsmanship.md) versions of spindle sets have inbuilt compressor launchers that allow the user to fire the magnetic plates at distant surfaces and pull himself in. This is a Half Action requiring a Challenging (+0) Ballistic Skill Test, although in the case of particularly large targets (such as a wall) the GM can grant a size modifier or waive the Test entirely. Best Craftsmanship versions use monofibre hairs on the plates that burrow into surfaces, allowing the user to climb any surface. Poor Craftsmanship versions do not have detachable plates or monoline at all.
 
 _Source: DH1 Book of Judgement, p. 69_
 
@@ -6458,7 +6458,7 @@ _Source: DH1 Ascension, p. 148_
 
 ### Description
 
-This item of wargear appears as a matte-black bodyglove, specially fitted for the individual Assassin. The Vindicare Temple has a long-standing pact with the Adeptus Mechanicus to craft these exquisite suits, each one combining Cameleolinelaced materials with a complex version of “synskin.” This material bonds with the Assassin’s body, enhancing his reflexes and protecting him from poisons, gases, and other hazards of the battlefield. Each suit is supple and silent, allowing the Assassin to move with perfect freedom whilst still retaining its protective qualities. The Stealth Suit may not be worn under any form of armour. It provides 3 points of Armour to all locations and incorporates all the benefits of synskin. The Stealth Suit grants a +10 bonus to Dodge Tests and to Toughness tests to resist any form of toxin, and a +20 bonus to Concealment and Silent Move Tests. The wearer may attempt a Concealment Test as a Half Action instead of a Full Action, and may make the attempt even whilst being observed. If the wearer remains stationary, he counts as being one range bracket further away for all ranged attacks against him. The Stealth Suit makes the wearer invisible to the Dark Sight Trait, preysense, and infared sensors of all kinds. This item is manufactured at the Best craftsmanship level. It should be noted that the equipment of a Vindicare Assassin is often gene-coded to that individual and no other, and that it would take a great deal of effort—and a Very Hard (–30) Tech-Use and Medicae Test—to adjust the gene-coding for another user.
+This item of wargear appears as a matte-black bodyglove, specially fitted for the individual Assassin. The Vindicare Temple has a long-standing pact with the Adeptus Mechanicus to craft these exquisite suits, each one combining Cameleolinelaced materials with a complex version of “synskin.” This material bonds with the Assassin’s body, enhancing his reflexes and protecting him from poisons, gases, and other hazards of the battlefield. Each suit is supple and silent, allowing the Assassin to move with perfect freedom whilst still retaining its protective qualities. The Stealth Suit may not be worn under any form of armour. It provides 3 points of Armour to all locations and incorporates all the benefits of synskin. The Stealth Suit grants a +10 bonus to Dodge Tests and to Toughness tests to resist any form of toxin, and a +20 bonus to Concealment and Silent Move Tests. The wearer may attempt a Concealment Test as a Half Action instead of a Full Action, and may make the attempt even whilst being observed. If the wearer remains stationary, he counts as being one range bracket further away for all ranged attacks against him. The Stealth Suit makes the wearer invisible to the Dark Sight Trait, preysense, and infared sensors of all kinds. This item is manufactured at the [Best craftsmanship](../qualities/craftsmanship.md) level. It should be noted that the equipment of a Vindicare Assassin is often gene-coded to that individual and no other, and that it would take a great deal of effort—and a Very Hard (–30) Tech-Use and Medicae Test—to adjust the gene-coding for another user.
 
 _Source: DH1 Ascension, p. 148_
 
@@ -6539,7 +6539,7 @@ _Source: RT Eldar Character Guide, p. 53 (fan)_
 
 ### Description
 
-Specialised void rounds can be created by using selfigniting chemicals such that the weapon can be used in void environments without the risk of misfiring or rapid overheating. Weapons using void rounds gain the Reliable quality in void conditions. Available For: SP weapons (all).
+Specialised void rounds can be created by using selfigniting chemicals such that the weapon can be used in void environments without the risk of misfiring or rapid overheating. Weapons using void rounds gain the [Reliable](../qualities/reliable-quality.md) quality in void conditions. Available For: SP weapons (all).
 
 _Source: DH1 The Inquisitor's Handbook, p. 166_
 
@@ -6633,7 +6633,7 @@ _Source: DH1 Book of Judgement, p. 70_
 
 ### Description
 
-It is one thing to invent a corrosive substance that only reacts with biological tissues, but inventing an acid that leaves flesh untouched while devouring stone and steel is another matter entirely. Creating the substance is merely the first problem to overcome—storing it is just as difficult. On the Hive world of Landunder, the noted chymist and savant Maris Pascure invented such a compound, distilled and processed from Landunder’s chemical seas. Though the genius in devising the compound was impressive in and of itself, his design for containing it was far more creative. Pascure tampered with the genetic structure of insectoid hive vermin, creating a creature that would generate the acid within its body and dispense it through its mandibles. He sold it to a local criminal syndicate just before being arrested and executed by the local enforcers for devising materials that could critically destabilize a hive’s structural integrity. The wall eater is an insectoid creature the size of a man’s thumb. The user squeezes the creature’s bloated thorax, forcing the acid through its mandibles and onto the desired surface. One creature can generate enough acid to draw a two metre line, and the acid eats through up to 30 centimeters of adamantium before dissipating. It takes a week for a wall eater to replenish its acid reserves. It is completely harmless to humans, but the wall eaters must be kept in wooden, bone, or ivory cages lest they eat through the bars. There are no Poor, Good, or Best Craftsmanship versions of this item.
+It is one thing to invent a corrosive substance that only reacts with biological tissues, but inventing an acid that leaves flesh untouched while devouring stone and steel is another matter entirely. Creating the substance is merely the first problem to overcome—storing it is just as difficult. On the Hive world of Landunder, the noted chymist and savant Maris Pascure invented such a compound, distilled and processed from Landunder’s chemical seas. Though the genius in devising the compound was impressive in and of itself, his design for containing it was far more creative. Pascure tampered with the genetic structure of insectoid hive vermin, creating a creature that would generate the acid within its body and dispense it through its mandibles. He sold it to a local criminal syndicate just before being arrested and executed by the local enforcers for devising materials that could critically destabilize a hive’s structural integrity. The wall eater is an insectoid creature the size of a man’s thumb. The user squeezes the creature’s bloated thorax, forcing the acid through its mandibles and onto the desired surface. One creature can generate enough acid to draw a two metre line, and the acid eats through up to 30 centimeters of adamantium before dissipating. It takes a week for a wall eater to replenish its acid reserves. It is completely harmless to humans, but the wall eaters must be kept in wooden, bone, or ivory cages lest they eat through the bars. There are no Poor, Good, or [Best Craftsmanship](../qualities/craftsmanship.md) versions of this item.
 
 _Source: DH1 Book of Judgement, p. 70_
 
@@ -6683,7 +6683,7 @@ _Source: RT Into the Storm, p. 141 (described under “Teleportation Pack”)_
 
 ### Description
 
-Among the Deathwing, Battle-Brothers sometimes adorn their weapons with fetishes, bird feathers and charms, in respect for their ancient ancestors and the roots of their brotherhood. These fetishes seem to appease the machine spirits of their weapons and connect them to the Battle-Brother, making them as reliable and unrelenting as the Deathwing themselves. A Weapon Fetish is a weapon upgrade which can be applied to any weapon. A weapon with this upgrade will only ever jam on an unmodified roll of 00 and gains the Accurate Quality.
+Among the Deathwing, Battle-Brothers sometimes adorn their weapons with fetishes, bird feathers and charms, in respect for their ancient ancestors and the roots of their brotherhood. These fetishes seem to appease the machine spirits of their weapons and connect them to the Battle-Brother, making them as reliable and unrelenting as the Deathwing themselves. A Weapon Fetish is a weapon upgrade which can be applied to any weapon. A weapon with this upgrade will only ever jam on an unmodified roll of 00 and gains the [Accurate](../qualities/accurate-quality.md) Quality.
 
 _Source: DW First Founding, p. 104 (described under “Weapon Charm (Dark Angels)”)_
 
@@ -6767,7 +6767,7 @@ _Source: DW First Founding, p. 105 (described under “Wings of the Raven (Raven
 
 ### Description
 
-This set of stylised black pinions was worn by Librarian Tyrannus, one mounted upon each shoulder pauldron. The exact relevance of the wings remains a mystery, for the Knights of the Raven are a notoriously secretive Chapter, but some in the Deathwatch hold them to relate to the culture from which the Chapter recruits. Regardless of the truth, the wings afforded the Librarian a dark and sinister aspect, which was often made all the more intense when his prodigious psychic powers were called into play. There are several accounts of Librarian Tyrannus facing large numbers of primitive warriors upon the benighted worlds of the Jericho Reach and reducing them to gibbering wrecks, his form exaggerated by his powers so that he came to resemble, even to nearby Battle-Brothers, some dark and terrible being from pre-history. At the time of the infiltration of Watch Fortress Erioch, Librarian Tyrannus was engaged upon a training mission within the Hunting Grounds, the vast training decks of the facility, and not wearing his distinctive wings. It was only much later that they were recovered from his sleeping cell along with the remainder of his few personal effects. The Knights of the Raven were informed of the loss of the Librarian, but as yet no reply has been forthcoming. Until such time as the Knights of the Raven request the return of the Wings of Tyrannus, they remain at Watch Fortress Erioch, a powerful relic often borne into battle by those Librarians of a similarly fearsome nature as Brother Tyrannus. When performing a Charge with this Astartes Jump Pack, all attacks made by the Battle-Brother gain the Concussive Quality. In addition, when performing a Charge using the Wings of Tyrannus, a Battle-Brother filling an Offensive Role in an active Heroic Legacy gains the Fear trait with a rating equal to the Degrees of Success attained on the Pilot (Personal) Test.
+This set of stylised black pinions was worn by Librarian Tyrannus, one mounted upon each shoulder pauldron. The exact relevance of the wings remains a mystery, for the Knights of the Raven are a notoriously secretive Chapter, but some in the Deathwatch hold them to relate to the culture from which the Chapter recruits. Regardless of the truth, the wings afforded the Librarian a dark and sinister aspect, which was often made all the more intense when his prodigious psychic powers were called into play. There are several accounts of Librarian Tyrannus facing large numbers of primitive warriors upon the benighted worlds of the Jericho Reach and reducing them to gibbering wrecks, his form exaggerated by his powers so that he came to resemble, even to nearby Battle-Brothers, some dark and terrible being from pre-history. At the time of the infiltration of Watch Fortress Erioch, Librarian Tyrannus was engaged upon a training mission within the Hunting Grounds, the vast training decks of the facility, and not wearing his distinctive wings. It was only much later that they were recovered from his sleeping cell along with the remainder of his few personal effects. The Knights of the Raven were informed of the loss of the Librarian, but as yet no reply has been forthcoming. Until such time as the Knights of the Raven request the return of the Wings of Tyrannus, they remain at Watch Fortress Erioch, a powerful relic often borne into battle by those Librarians of a similarly fearsome nature as Brother Tyrannus. When performing a Charge with this Astartes Jump Pack, all attacks made by the Battle-Brother gain the [Concussive](../qualities/concussive-quality.md) Quality. In addition, when performing a Charge using the Wings of Tyrannus, a Battle-Brother filling an Offensive Role in an active Heroic Legacy gains the Fear trait with a rating equal to the Degrees of Success attained on the Pilot (Personal) Test.
 
 _Source: DW The Emperor's Chosen, p. 64_
 

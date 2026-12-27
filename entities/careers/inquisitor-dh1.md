@@ -3,7 +3,7 @@ title: "Inquisitor (DH1)"
 slug: inquisitor-dh1
 type: career
 created: 2026-12-23
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dh1]
 tags: [career, ascended-career, line-dh1]
 sources:
@@ -32,7 +32,7 @@ _Source: DH1 Ascension, p. 95_
 
 **Talents:** Peer (Inquisition) (Influence Talent)
 
-**Gear:** Best-craftsmanship autopistol or bolt pistol, common-craftsmanship power sword or best-craftsmanship chainsword, Inquisitional Rosette, one digital weapon of choice, micro-bead.
+**Gear:** [Best-craftsmanship](../qualities/craftsmanship.md) autopistol or bolt pistol, common-craftsmanship power sword or best-craftsmanship chainsword, Inquisitional Rosette, one digital weapon of choice, micro-bead.
 
 _Source: DH1 Ascension, p. 95_
 

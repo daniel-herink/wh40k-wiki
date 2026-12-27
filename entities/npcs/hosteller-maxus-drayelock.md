@@ -35,7 +35,7 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Hatchet | 1d10+2 | — | Primitive |
+| Hatchet | 1d10+2 | — | [Primitive](../qualities/primitive-quality.md) |
 
 _Includes Strength Bonus._
 

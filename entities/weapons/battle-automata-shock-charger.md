@@ -3,7 +3,7 @@ title: "Battle Automata Shock Charger"
 slug: battle-automata-shock-charger
 type: weapon
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt]
 tags: [weapon, line-rt, fan-made]
 authority: fan
@@ -20,7 +20,7 @@ class: ["Melee"]
 
 | Source | Page | Authority | Mode | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT The Fringe is Yours | 124 | fan | – | Melee | – | – | 1d10+2E | 10 | – | – | Concussive, Unwieldy | Very Rare |
+| RT The Fringe is Yours | 124 | fan | – | Melee | – | – | 1d10+2E | 10 | – | – | [Concussive](../qualities/concussive-quality.md), [Unwieldy](../qualities/unwieldy-quality.md) | Very Rare |
 
 ## Description
 

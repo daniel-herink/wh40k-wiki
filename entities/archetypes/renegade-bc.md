@@ -3,7 +3,7 @@ title: "Renegade (BC)"
 slug: renegade-bc
 type: bc-archetype
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [bc]
 tags: [archetype, line-bc]
 sources:
@@ -26,7 +26,7 @@ Black Crusade [archetype](archetypes.md).
 
 **Starting Talents:** [Jaded](../talents/jaded.md), [Quick Draw](../talents/quick-draw.md), [Rapid Reload](../talents/rapid-reload.md), [Weapon Training](../talents/weapon-training.md) (Chain, Las, Primary, SP, SP), [Heavy Weapon Training](../talents/heavy-weapon-training.md) (Any One), Weapon Training (Bolt) or Weapon Training (Shock), [Catfall](../talents/catfall.md) or [Combat Sense](../talents/combat-sense.md), [Sure Strike](../talents/sure-strike.md) or [Deadeye Shot](../talents/deadeye-shot.md) or [Marksman](../talents/marksman.md), [Double Team](../talents/double-team.md) or [Disarm](../talents/disarm.md) or [Takedown](../talents/takedown.md), [Ambidextrous](../talents/ambidextrous.md) or [Hip Shooting](../talents/hip-shooting.md) _(changed by the errata, see below)_
 
-**Starting Gear:** Best-Craftsmanship Lasgun or Good Craftsmanship Boltgun or Common Craftsmanship Plasma Gun or Common Craftsmanship Heavy Flamer, Best-Craftsmanship Laspistol or Common Craftsmanship Bolt Pistol, Best Craftsmanship Chainsword or Common-Craftsmanship Power Mace, Carapace Armour, medikit, dataslate with annotated version of Tactica Imperialis _(changed by the errata, see below)_
+**Starting Gear:** [Best-Craftsmanship](../qualities/craftsmanship.md) Lasgun or Good Craftsmanship Boltgun or Common Craftsmanship Plasma Gun or Common Craftsmanship Heavy Flamer, Best-Craftsmanship Laspistol or Common Craftsmanship Bolt Pistol, Best Craftsmanship Chainsword or Common-Craftsmanship Power Mace, Carapace Armour, medikit, dataslate with annotated version of Tactica Imperialis _(changed by the errata, see below)_
 
 **Wounds:** 10+1d5
 

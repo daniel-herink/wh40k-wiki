@@ -3,7 +3,7 @@ title: "Strangler (Iniquity)"
 slug: strangler-iniquity
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [rt]
 tags: [creature, beasts-and-monsters, line-rt]
 sources:
@@ -32,7 +32,7 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Bite | 1d10+10 R | — | Tearing |
+| Bite | 1d10+10 R | — | [Tearing](../qualities/tearing-quality.md) |
 
 ### Special rules
 

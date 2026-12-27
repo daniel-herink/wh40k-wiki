@@ -3,7 +3,7 @@ title: "Furia Castaway"
 slug: furia-castaway
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [creature, heretics-and-cultists, line-bc]
 sources:
@@ -40,15 +40,15 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| Battered autogun | Basic | 100m | S/3/10 | 1d10+3 I | 0 | 30 | Full | Unreliable, Scavenged |
+| Battered autogun | Basic | 100m | S/3/10 | 1d10+3 I | 0 | 30 | Full | [Unreliable](../qualities/unreliable-quality.md), Scavenged |
 | similar Unreliable Basic Weapons | — | — | — | — | — | — | — | — |
-| Castaway [chainsword](../weapons/chainsword.md) | Melee | — | — | 1d10+5 R | 2 | — | — | Tearing, Scavenged |
-| Castaway Improvised Melee Weapon | Melee | — | — | 1d10+4 | 0 | — | — | Unbalanced |
+| Castaway [chainsword](../weapons/chainsword.md) | Melee | — | — | 1d10+5 R | 2 | — | — | [Tearing](../qualities/tearing-quality.md), Scavenged |
+| Castaway Improvised Melee Weapon | Melee | — | — | 1d10+4 | 0 | — | — | [Unbalanced](../qualities/unbalanced-quality.md) |
 | [knife](../weapons/knife.md) | Melee/Thrown | — | — | 1d5 R | 0 | — | — | — |
-| [lascannon](../weapons/lascannon.md) | Heavy | 300m | S/–/– | 5d10+10 E | 10 | 5 | 2 Full | Unreliable |
-| [autocannon](../weapons/autocannon.md) | Heavy | 300m | S/3/– | 3d10+8 I | 6 | 20 | 2 Full | Unreliable |
-| [heavy stubber](../weapons/heavy-stubber.md) | Heavy | 100m | –/–/10 | 1d10+5 I | 3 | 75 | 2 Full | Unreliable |
-| [harpoon gun](../weapons/harpoon-gun.md) | Heavy | 40m | S/–/– | 2d10+2 R | 0 | 1 | 4 Full | Crippling [5], Primitive [9], Snare [1] |
+| [lascannon](../weapons/lascannon.md) | Heavy | 300m | S/–/– | 5d10+10 E | 10 | 5 | 2 Full | [Unreliable](../qualities/unreliable-quality.md) |
+| [autocannon](../weapons/autocannon.md) | Heavy | 300m | S/3/– | 3d10+8 I | 6 | 20 | 2 Full | [Unreliable](../qualities/unreliable-quality.md) |
+| [heavy stubber](../weapons/heavy-stubber.md) | Heavy | 100m | –/–/10 | 1d10+5 I | 3 | 75 | 2 Full | [Unreliable](../qualities/unreliable-quality.md) |
+| [harpoon gun](../weapons/harpoon-gun.md) | Heavy | 40m | S/–/– | 2d10+2 R | 0 | 1 | 4 Full | [Crippling](../qualities/crippling-quality.md) [5], [Primitive](../qualities/primitive-quality.md) [9], [Snare](../qualities/snare-quality.md) [1] |
 
 ### Special rules
 

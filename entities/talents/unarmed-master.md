@@ -3,7 +3,7 @@ title: "Unarmed Master"
 slug: unarmed-master
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-26
 lines: [dh1, rt, dw, bc, ow]
 tags: [talent, line-dh1, line-rt, line-dw, line-bc, line-ow]
 sources:
@@ -28,7 +28,7 @@ sources:
 
 ## Rules text
 
-The Throne Agent has developed unequalled mastery of unarmed combat techniques. His unarmed combat attacks do 1d10+SB (I) Damage and his attacks no longer have the Primitive quality.
+The Throne Agent has developed unequalled mastery of unarmed combat techniques. His unarmed combat attacks do 1d10+SB (I) Damage and his attacks no longer have the [Primitive](../qualities/primitive-quality.md) quality.
 
 _Source: DH1 Ascension, p. 123_
 
@@ -36,7 +36,7 @@ Same text in: RT Core Rulebook, p. 108.
 
 ### Deathwatch
 
-The character has developed unequalled mastery of unarmed combat techniques. The character’s unarmed combat attacks do 1d10 + Strength Bonus in Impact Damage, and these attacks no longer have the Primitive quality.
+The character has developed unequalled mastery of unarmed combat techniques. The character’s unarmed combat attacks do 1d10 + Strength Bonus in Impact Damage, and these attacks no longer have the [Primitive](../qualities/primitive-quality.md) quality.
 
 _Source: DW Core Rulebook, p. 129_
 

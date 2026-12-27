@@ -3,7 +3,7 @@ title: "Bio-Lightning"
 slug: bio-lightning
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh1, rt]
 tags: [psychic-power, biomancy, line-dh1, line-rt]
 sources:
@@ -39,7 +39,7 @@ _Source: DH1 Core Rulebook, p. 170_
 
 ### Rogue Trader
 
-This Technique discharges a bolt of bio-electric energy at a target within Range. Make a Challenging (+0) Willpower Test to strike the target; this otherwise acts as a normal ranged attack. On a hit, the bolt deals 1d10 E Damage, plus the Technique’s Psy Rating, has Penetration equal to the Technique’s Psy Rating, and has the Shocking Quality. This attack can be dodged in the same manner as any other ranged attack. Overbleed 5: Increase the effective Psy Rating of this Technique by 1.
+This Technique discharges a bolt of bio-electric energy at a target within Range. Make a Challenging (+0) Willpower Test to strike the target; this otherwise acts as a normal ranged attack. On a hit, the bolt deals 1d10 E Damage, plus the Technique’s Psy Rating, has Penetration equal to the Technique’s Psy Rating, and has the [Shocking](../qualities/shocking-quality.md) Quality. This attack can be dodged in the same manner as any other ranged attack. Overbleed 5: Increase the effective Psy Rating of this Technique by 1.
 
 Overbleed 10: Fire another bolt of energy at a target within Range of your choice, either from your position, or that of a prior target.
 

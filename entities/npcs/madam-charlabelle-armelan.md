@@ -39,8 +39,8 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Special |
 |---|---|---|---|---|---|
-| [Harlequin’s Kiss](../weapons/harlequins-kiss.md) | — | — | 1d10+8 R | 10 | tearing |
-| [plasma pistol](../weapons/plasma-pistol.md) | 30m | S/2/– | 1d10+6 E | 6 | clip 10, reload 3 full, overheat |
+| [Harlequin’s Kiss](../weapons/harlequins-kiss.md) | — | — | 1d10+8 R | 10 | [tearing](../qualities/tearing-quality.md) |
+| [plasma pistol](../weapons/plasma-pistol.md) | 30m | S/2/– | 1d10+6 E | 6 | clip 10, reload 3 full, [overheat](../qualities/overheats-quality.md) |
 
 _Source: RT Lure of the Expanse, p. 126_
 

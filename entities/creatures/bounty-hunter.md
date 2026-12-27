@@ -3,7 +3,7 @@ title: "Bounty Hunter"
 slug: bounty-hunter
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dh1, bc]
 tags: [creature, people-of-the-imperium, line-dh1, line-bc]
 sources:
@@ -50,9 +50,9 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| [Chainsword](../weapons/chainsword.md) | — | — | 1d10+5 R | 2 | — | — | Balanced, Tearing |
+| [Chainsword](../weapons/chainsword.md) | — | — | 1d10+5 R | 2 | — | — | [Balanced](../qualities/balanced-quality.md), [Tearing](../qualities/tearing-quality.md) |
 | [hand cannon](../weapons/hand-cannon.md) | 35m | S/–/– | 1d10+4 I | 2 | 5 | 2 Full | — |
-| [shock maul](../weapons/shock-maul.md) | — | — | 1d10+3 I | — | — | — | Shocking |
+| [shock maul](../weapons/shock-maul.md) | — | — | 1d10+3 I | — | — | — | [Shocking](../qualities/shocking-quality.md) |
 
 _Source: DH1 Core Rulebook, p. 337_
 
@@ -82,7 +82,7 @@ _Source: DH1 Core Rulebook, p. 337–338_
 
 **Talents:** [Deadeye Shot](../talents/deadeye-shot.md), [Disarm](../talents/disarm.md), [Hip Shooting](../talents/hip-shooting.md), [Quick Draw](../talents/quick-draw.md), [Marksman](../talents/marksman.md), [Nerves of Steel](../talents/nerves-of-steel.md), [Rapid Reaction](../talents/rapid-reaction.md), [Sharpshooter](../talents/sharpshooter.md), [Swift Attack](../talents/swift-attack.md), [Takedown](../talents/takedown.md), [Unarmed Warrior](../talents/unarmed-warrior.md)
 
-**Gear:** 3 clips for ranged weapon, respirator, manacles, data slate of bounties, Good Craftsmanship bionic eye
+**Gear:** 3 clips for ranged weapon, respirator, manacles, data slate of bounties, [Good Craftsmanship](../qualities/craftsmanship.md) bionic eye
 
 **Threat Rating:** Elite
 
@@ -90,14 +90,14 @@ _Source: DH1 Core Rulebook, p. 337–338_
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Chainsword](../weapons/chainsword.md) | — | — | — | 1d10+6 R | 2 | — | — | Balanced, Tearing |
+| [Chainsword](../weapons/chainsword.md) | — | — | — | 1d10+6 R | 2 | — | — | [Balanced](../qualities/balanced-quality.md), [Tearing](../qualities/tearing-quality.md) |
 | Semi-Auto [Hand Cannon](../weapons/hand-cannon.md) with amputator rounds | Pistol | 35m | S/2/– | 1d10+6 I | 2 | 8 | 2 Full | — |
-| [Splinter Rifle](../weapons/splinter-rifle.md) | Basic | 60m | S/3/5 | 1d10+2 R | 3 | 200 | 2 Full | Toxic [4] |
-| [Stun Grenades](../gear/grenades-and-missiles.md#stun-grenade) | Thrown | 12m | S/–/– | — | — | — | — | Blast [3], Concussive [2] |
+| [Splinter Rifle](../weapons/splinter-rifle.md) | Basic | 60m | S/3/5 | 1d10+2 R | 3 | 200 | 2 Full | [Toxic](../qualities/toxic-quality.md) [4] |
+| [Stun Grenades](../gear/grenades-and-missiles.md#stun-grenade) | Thrown | 12m | S/–/– | — | — | — | — | [Blast](../qualities/blast-quality.md) [3], [Concussive](../qualities/concussive-quality.md) [2] |
 
 #### Special rules
 
-**Low Blow:** Bounty Hunters are practiced in hitting their opponents in their vitals. Whenever they make a Called Shot Attack, their attack gains the Razor Sharp and Tearing Qualities (if it didn’t have them already).
+**Low Blow:** Bounty Hunters are practiced in hitting their opponents in their vitals. Whenever they make a Called Shot Attack, their attack gains the [Razor Sharp](../qualities/razor-sharp-quality.md) and [Tearing](../qualities/tearing-quality.md) Qualities (if it didn’t have them already).
 
 _Source: BC Core Rulebook, p. 365_
 

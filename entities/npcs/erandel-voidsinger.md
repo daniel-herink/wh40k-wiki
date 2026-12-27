@@ -3,7 +3,7 @@ title: "Erandel Voidsinger"
 slug: erandel-voidsinger
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [npc, eldar, line-dw]
 sources:
@@ -37,13 +37,13 @@ sources:
 
 **Psychic Powers:** Erandel Voidsinger knows all Psychic Powers from the Telepathy and [Divination](../psychic-powers/divination-power.md) Disciplines, as well as the [Crystal Prophet](../psychic-powers/crystal-prophet.md), [Decree of Doom](../psychic-powers/decree-of-doom.md), and [Twist Fate](../psychic-powers/twist-fate.md) Powers.
 
-**Weapons:** Best-Craftsmanship custom shuriken pistol, Best-Craftsmanship singing spear
+**Weapons:** [Best-Craftsmanship](../qualities/craftsmanship.md) custom shuriken pistol, Best-Craftsmanship singing spear
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| Best-Craftsmanship custom [shuriken pistol](../weapons/shuriken-pistol.md) | Pistol | 30m | S/3/5 | 1d10+6 R | 6 | 40 | 2 Full | Reliable |
-| Best-Craftsmanship singing spear (Melee) | Melee | — | — | 1d10+17 R | 14 | — | — | Power Field |
-| Best-Craftsmanship singing spear (Ranged) | Thrown | 16m | — | 1d10+17 R | — | — | — | Power Field, Returns after being Thrown |
+| Best-Craftsmanship custom [shuriken pistol](../weapons/shuriken-pistol.md) | Pistol | 30m | S/3/5 | 1d10+6 R | 6 | 40 | 2 Full | [Reliable](../qualities/reliable-quality.md) |
+| Best-Craftsmanship singing spear (Melee) | Melee | — | — | 1d10+17 R | 14 | — | — | [Power Field](../qualities/power-field-quality.md) |
+| Best-Craftsmanship singing spear (Ranged) | Thrown | 16m | — | 1d10+17 R | — | — | — | [Power Field](../qualities/power-field-quality.md), Returns after being Thrown |
 
 ### Special rules
 

@@ -34,7 +34,7 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Warp-Fire Blades | 2d10+10 R | — | Special, Tearing |
+| Warp-Fire Blades | 2d10+10 R | — | Special, [Tearing](../qualities/tearing-quality.md) |
 
 ### Special rules
 
@@ -42,7 +42,7 @@ sources:
 
 **Warp-Fire Blades:** Aranea uses these daemonic blades to great effect against its prey. They are elegant weapons, each with a long, thin, curved blade roughly a half-metre long made of chromatic warp-flame. The blades are finely serrated and inscribed with blasphemous litanies and daemonic symbols, which are dim against the bright fire. Each blade has following characteristics (Strength Bonus also included in profile):
 
-- Sharp as Sin: Grants the weapon the Tearing Quality.
+- Sharp as Sin: Grants the weapon the [Tearing](../qualities/tearing-quality.md) Quality.
 - Hungering: Grants the weapon +5 to all Critical Hits.
 - Warp Touched: The weapon has the Warp Weapon Trait.
 

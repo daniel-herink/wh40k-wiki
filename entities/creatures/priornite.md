@@ -3,7 +3,7 @@ title: "Priornite"
 slug: priornite
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [creature, daemons-of-nurgle, line-bc]
 sources:
@@ -42,7 +42,7 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Rotmind Rod | 1d10+5 I | 3 | Force, Toxic (7) |
+| Rotmind Rod | 1d10+5 I | 3 | [Force](../qualities/force-quality.md), [Toxic](../qualities/toxic-quality.md) (7) |
 
 _Source: BC Tome of Decay, p. 114_
 

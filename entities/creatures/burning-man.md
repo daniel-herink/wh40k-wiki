@@ -3,7 +3,7 @@ title: "Burning Man"
 slug: burning-man
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [creature, daemons-unaligned, line-bc]
 sources:
@@ -39,12 +39,12 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| Burning Grasp | — | — | — | 1d10+13 E | 4 | — | — | Flame |
-| Magma Spray | Basic | 20m | S/–/– | 1d10+8 E | 6 | — | — | Flame, Melta, Spray |
+| Burning Grasp | — | — | — | 1d10+13 E | 4 | — | — | [Flame](../qualities/flame-quality.md) |
+| Magma Spray | Basic | 20m | S/–/– | 1d10+8 E | 6 | — | — | [Flame](../qualities/flame-quality.md), [Melta](../qualities/melta-quality.md), [Spray](../qualities/spray-quality.md) |
 
 ### Special rules
 
-**Body of Flame:** Anyone attacking a Burning Man in melee must make a Very Hard (–30) Agility Test or suffer 1d10+6 points of Energy Damage as if hit with a weapon with the Flame Special Quality.
+**Body of Flame:** Anyone attacking a Burning Man in melee must make a Very Hard (–30) Agility Test or suffer 1d10+6 points of Energy Damage as if hit with a weapon with the [Flame](../qualities/flame-quality.md) Special Quality.
 
 **Blessings of a Dark Power:** Some power within the warp favours the Burning Men. This Blessing has the same effect as a Force Field with a Strength of 20 that does not overload.
 

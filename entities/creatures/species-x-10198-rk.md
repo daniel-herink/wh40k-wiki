@@ -3,7 +3,7 @@ title: "Species x-10198.rk"
 slug: species-x-10198-rk
 type: creature
 created: 2026-12-24
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [rt]
 tags: [creature, beasts-and-monsters, line-rt]
 sources:
@@ -39,8 +39,8 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Xenos “Clubs” | 1d10+3 R | 2 | Unwieldy |
-| Claws and Teeth | 1d5+3 R | 0 | Tearing |
+| Xenos “Clubs” | 1d10+3 R | 2 | [Unwieldy](../qualities/unwieldy-quality.md) |
+| Claws and Teeth | 1d5+3 R | 0 | [Tearing](../qualities/tearing-quality.md) |
 
 _Source: RT The Koronus Bestiary, p. 28_
 

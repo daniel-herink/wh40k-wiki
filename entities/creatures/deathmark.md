@@ -3,7 +3,7 @@ title: "Deathmark"
 slug: deathmark
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw, bc]
 tags: [creature, necrons, line-dw, line-bc]
 sources:
@@ -49,7 +49,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Synaptic Disintegrator](../weapons/synaptic-disintegrator.md) | Basic | 120m | S/2/– | 1d10+7 E | 4 | — | — | Accurate, Special |
+| [Synaptic Disintegrator](../weapons/synaptic-disintegrator.md) | Basic | 120m | S/2/– | 1d10+7 E | 4 | — | — | [Accurate](../qualities/accurate-quality.md), Special |
 
 _New Trait, see sidebar on page 119._
 
@@ -97,7 +97,7 @@ _Source: DW The Outer Reach, p. 131_
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Synaptic Disintegrator](../weapons/synaptic-disintegrator.md) | Basic | 120m | S/2/– | 1d10+6 E | 4 | — | — | Accurate, Shocking, Special |
+| [Synaptic Disintegrator](../weapons/synaptic-disintegrator.md) | Basic | 120m | S/2/– | 1d10+6 E | 4 | — | — | [Accurate](../qualities/accurate-quality.md), [Shocking](../qualities/shocking-quality.md), Special |
 
 #### Special rules
 

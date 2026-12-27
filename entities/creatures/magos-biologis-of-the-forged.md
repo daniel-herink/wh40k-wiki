@@ -40,8 +40,8 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| Selvanian Needle Pistol | Pistol | 30m | S/–/– | 1d10 (R) | 1 | 6 | 1 Full | Accurate, Felling (1), Reliable, Toxic (5) |
-| Selvanian Power Maul | Melee | — | — | 1d10+11 (E) | 4 | — | — | Balanced, Power Field, Shocking |
+| Selvanian Needle Pistol | Pistol | 30m | S/–/– | 1d10 (R) | 1 | 6 | 1 Full | [Accurate](../qualities/accurate-quality.md), [Felling](../qualities/felling-quality.md) (1), [Reliable](../qualities/reliable-quality.md), [Toxic](../qualities/toxic-quality.md) (5) |
+| Selvanian Power Maul | Melee | — | — | 1d10+11 (E) | 4 | — | — | [Balanced](../qualities/balanced-quality.md), [Power Field](../qualities/power-field-quality.md), [Shocking](../qualities/shocking-quality.md) |
 
 ### Special rules
 

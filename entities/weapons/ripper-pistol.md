@@ -3,7 +3,7 @@ title: "Ripper Pistol"
 slug: ripper-pistol
 type: weapon
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [rt, ow]
 tags: [weapon, line-rt, line-ow]
 sources:
@@ -18,8 +18,8 @@ class: ["Pistol"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT Into the Storm | 114 | official | Pistol | 30m | S/2/– | 1d10+3 I | 7 | 8 | Full | Tearing, Toxic | 4 kg | Extremely Rare |
-| OW Hammer of the Emperor | 112 | official | Pistol | 30m | S/2/– | 1d10+3 I | 5 | 8 | Full | Tearing, Toxic (2) | 4 kg | Extremely Rare |
+| RT Into the Storm | 114 | official | Pistol | 30m | S/2/– | 1d10+3 I | 7 | 8 | Full | [Tearing](../qualities/tearing-quality.md), [Toxic](../qualities/toxic-quality.md) | 4 kg | Extremely Rare |
+| OW Hammer of the Emperor | 112 | official | Pistol | 30m | S/2/– | 1d10+3 I | 5 | 8 | Full | [Tearing](../qualities/tearing-quality.md), [Toxic](../qualities/toxic-quality.md) (2) | 4 kg | Extremely Rare |
 
 ## Description
 

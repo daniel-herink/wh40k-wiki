@@ -48,7 +48,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 | Weapon | Range | RoF | Damage | Pen | Special |
 |---|---|---|---|---|---|
-| [Ranger long rifle](../weapons/ranger-long-rifle.md) | 200m | S/–/– | 1d10+3 E | — | pen 2, clip 40, reload full, accurate, reliable |
+| [Ranger long rifle](../weapons/ranger-long-rifle.md) | 200m | S/–/– | 1d10+3 E | — | pen 2, clip 40, reload full, [accurate](../qualities/accurate-quality.md), [reliable](../qualities/reliable-quality.md) |
 | [Shuriken pistol](../weapons/shuriken-pistol.md) | 20m | S/3/5 | 1d10+2 | — | pen 4, clip 40, reload 2 full |
 | best craftsmanship mono–knife | — | — | 1d5+4 R | — | pen 2 |
 
@@ -94,7 +94,7 @@ _Source: RT Lure of the Expanse, p. 132_
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| Eldar Long Rifle | Basic | 250m | S/–/– | 1d10+12 (E) | 2 | 18 | 1 Full | Accurate, Felling (2), Reliable |
+| Eldar Long Rifle | Basic | 250m | S/–/– | 1d10+12 (E) | 2 | 18 | 1 Full | [Accurate](../qualities/accurate-quality.md), [Felling](../qualities/felling-quality.md) (2), [Reliable](../qualities/reliable-quality.md) |
 
 #### Special rules
 

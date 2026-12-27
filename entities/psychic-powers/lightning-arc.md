@@ -3,7 +3,7 @@ title: "Lightning Arc"
 slug: lightning-arc
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh1]
 tags: [psychic-power, ascended-powers, line-dh1]
 sources:
@@ -28,7 +28,7 @@ Discipline: [Ascended Powers](../psychic-disciplines/ascended-powers.md)
 
 ### Dark Heresy (1st ed.)
 
-The psyker channels the warp into electric energy that crackles from his fingertips, burning through his foes. The psyker launches a number of lightning bolts equal to his Willpower Bonus at his target(s). Each bolt is treated as a shooting attack dealing 1d10+10 Energy damage with a Penetration of 3 and the Shocking Quality.
+The psyker channels the warp into electric energy that crackles from his fingertips, burning through his foes. The psyker launches a number of lightning bolts equal to his Willpower Bonus at his target(s). Each bolt is treated as a shooting attack dealing 1d10+10 Energy damage with a Penetration of 3 and the [Shocking](../qualities/shocking-quality.md) Quality.
 
 Overbleed: For every 5 points by which the psyker exceeds the threshold, he may launch one additional bolt or boost the power’s range by 5 metres.
 

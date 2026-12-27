@@ -3,7 +3,7 @@ title: "Crescendo"
 slug: crescendo
 type: weapon
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt]
 tags: [weapon, line-rt, fan-made]
 authority: fan
@@ -20,7 +20,7 @@ class: ["Pistol"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special |
 |---|---|---|---|---|---|---|---|---|---|---|
-| RT The Fringe is Yours | 135 | fan | Pistol | 30m | S/3/5 | 1d10+6R | 10 | 80 | 2 Full | Reliable, Storm |
+| RT The Fringe is Yours | 135 | fan | Pistol | 30m | S/3/5 | 1d10+6R | 10 | 80 | 2 Full | [Reliable](../qualities/reliable-quality.md), [Storm](../qualities/storm-quality.md) |
 
 ## Description
 

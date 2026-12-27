@@ -3,7 +3,7 @@ title: "Siege Wrecker"
 slug: siege-wrecker
 type: weapon
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt]
 tags: [weapon, line-rt, fan-made]
 authority: fan
@@ -20,7 +20,7 @@ class: ["Melee"]
 
 | Source | Page | Authority | Mode | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT The Fringe is Yours | 124 | fan | – | Melee | – | – | 2d10+7I | 10 | – | – | Power Field, Proven (3), Unwieldy, Structural Collapse | Extremely Rare |
+| RT The Fringe is Yours | 124 | fan | – | Melee | – | – | 2d10+7I | 10 | – | – | [Power Field](../qualities/power-field-quality.md), [Proven](../qualities/proven-quality.md) (3), [Unwieldy](../qualities/unwieldy-quality.md), Structural Collapse | Extremely Rare |
 
 ## Description
 

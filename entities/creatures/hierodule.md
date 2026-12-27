@@ -3,7 +3,7 @@ title: "Hierodule"
 slug: hierodule
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [creature, tyranids, line-dw]
 sources:
@@ -37,14 +37,14 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Scything Talons](../weapons/scything-talons.md) | — | — | — | 1d10+26 R | 3 | — | — | Devastating (8) |
-| Bio-Acid Spray | Basic | 30m | S/–/– | 3d10+6 E | 4 | — | — | Living Ammunition, Tearing, Toxic |
+| [Scything Talons](../weapons/scything-talons.md) | — | — | — | 1d10+26 R | 3 | — | — | [Devastating](../qualities/devastating-quality.md) (8) |
+| Bio-Acid Spray | Basic | 30m | S/–/– | 3d10+6 E | 4 | — | — | [Living Ammunition](../qualities/living-ammunition-quality.md), [Tearing](../qualities/tearing-quality.md), [Toxic](../qualities/toxic-quality.md) |
 
 ### Special rules
 
-**Size (Gargantuan):** Creatures in this Size category are even larger than those described as Massive. Attacks targeting a Gargantuan sized creatures receive a +40 Modifier to hit, and these creatures receive a –40 penalty to concealment. Their movement is calculated based upon Agility Bonus +4. In addition, all of their Natural Weapons are imbued with the Devastating Quality at a rating equal to their base Toughness attribute.
+**Size (Gargantuan):** Creatures in this Size category are even larger than those described as Massive. Attacks targeting a Gargantuan sized creatures receive a +40 Modifier to hit, and these creatures receive a –40 penalty to concealment. Their movement is calculated based upon Agility Bonus +4. In addition, all of their Natural Weapons are imbued with the [Devastating](../qualities/devastating-quality.md) Quality at a rating equal to their base Toughness attribute.
 
-**Bio-Acid Spray:** The symbiote that launches this potent spray of lethal acid maintains an astronomical respiration rate. In this manner, it isolates reducing agents from the planet’s atmosphere, which can be used to generate the extremely potent acidic spray. The acid’s component elements are then stored in separate vesicles within the symbiote. When it launches its deadly stream, these reagents are combined with pathogenic microbes from several biological passages constructed near the symbiote’s surface. The various components only combine into their lethal form during an exothermic reaction as the stream leaves the Tyranid creature’s body. This weapon uses the Flame Quality rules (see page 142 in the DeAThwATch rulebook) for targeting purposes, but does not set anyone on fire.
+**Bio-Acid Spray:** The symbiote that launches this potent spray of lethal acid maintains an astronomical respiration rate. In this manner, it isolates reducing agents from the planet’s atmosphere, which can be used to generate the extremely potent acidic spray. The acid’s component elements are then stored in separate vesicles within the symbiote. When it launches its deadly stream, these reagents are combined with pathogenic microbes from several biological passages constructed near the symbiote’s surface. The various components only combine into their lethal form during an exothermic reaction as the stream leaves the Tyranid creature’s body. This weapon uses the [Flame](../qualities/flame-quality.md) Quality rules (see page 142 in the DeAThwATch rulebook) for targeting purposes, but does not set anyone on fire.
 
 _Source: DW The Jericho Reach, p. 203_
 

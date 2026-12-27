@@ -3,7 +3,7 @@ title: "Power Axe"
 slug: power-axe
 type: weapon
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [rt, ow, dh2]
 tags: [weapon, line-rt, line-ow, line-dh2]
 sources:
@@ -30,8 +30,8 @@ aliases: ["Loi Pattern Power Axe", "Power Axe (Mezoa)"]
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|
-| OW Core Rulebook | 186 | official | Melee | — | 1d10+7 E | 7 | Power Field, Unbalanced | 6 kg | Very Rare |
-| DH2 Core Rulebook | 160 | official | Melee | — | 1d10+7 E | 7 | Power Field, Unbalanced | 6 kg | Very Rare |
+| OW Core Rulebook | 186 | official | Melee | — | 1d10+7 E | 7 | [Power Field](../qualities/power-field-quality.md), [Unbalanced](../qualities/unbalanced-quality.md) | 6 kg | Very Rare |
+| DH2 Core Rulebook | 160 | official | Melee | — | 1d10+7 E | 7 | [Power Field](../qualities/power-field-quality.md), [Unbalanced](../qualities/unbalanced-quality.md) | 6 kg | Very Rare |
 
 ### Description
 
@@ -53,7 +53,7 @@ _Source: DH2 Core Rulebook, p. 162_
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|
-| RT Core Rulebook | 132 | official | Melee | — | 1d10+7 E | 7 | Power Field, Unbalanced | 6 kg | Very Rare |
+| RT Core Rulebook | 132 | official | Melee | — | 1d10+7 E | 7 | [Power Field](../qualities/power-field-quality.md), [Unbalanced](../qualities/unbalanced-quality.md) | 6 kg | Very Rare |
 
 ### Description
 
@@ -65,7 +65,7 @@ _Source: RT Core Rulebook, p. 131_
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|
-| RT Into the Storm | 124 | official | Melee | — | 1d10+7 E | 9 | Power Field, Unbalanced | 9 kg | Extremely Rare |
+| RT Into the Storm | 124 | official | Melee | — | 1d10+7 E | 9 | [Power Field](../qualities/power-field-quality.md), [Unbalanced](../qualities/unbalanced-quality.md) | 9 kg | Extremely Rare |
 
 ### Description
 

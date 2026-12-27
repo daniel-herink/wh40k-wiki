@@ -50,7 +50,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| Grossly oversized maw | Melee | 1d10+6 R | 0 | Tearing |
+| Grossly oversized maw | Melee | 1d10+6 R | 0 | [Tearing](../qualities/tearing-quality.md) |
 
 #### Special rules
 
@@ -84,7 +84,7 @@ _Source: RT The Navis Primer, p. 58_
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Grossly oversized maw | 1d10+6 R | — | Tearing |
+| Grossly oversized maw | 1d10+6 R | — | [Tearing](../qualities/tearing-quality.md) |
 
 #### Special rules
 
@@ -126,7 +126,7 @@ _Source: RT Into the Storm, p. 65_
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| Bite | Melee | 1d10+6 R | — | Primitive (8), Tearing |
+| Bite | Melee | 1d10+6 R | — | [Primitive](../qualities/primitive-quality.md) (8), [Tearing](../qualities/tearing-quality.md) |
 
 _Source: OW Core Rulebook, p. 368_
 

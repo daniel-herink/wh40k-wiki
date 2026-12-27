@@ -3,7 +3,7 @@ title: "Gargoff \u2018Eadbreaka"
 slug: gargoff-eadbreaka
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [rt]
 tags: [npc, orks, line-rt]
 sources:
@@ -39,8 +39,8 @@ sources:
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| [Choppa](../weapons/choppa.md) | Melee | 1d10+6 R | 2 | Tearing, Unbalanced |
-| [power klaw](../weapons/power-klaw.md) | Melee | 2d10+5 E | 10 | Power Field, Tearing, Unwieldy |
+| [Choppa](../weapons/choppa.md) | Melee | 1d10+6 R | 2 | [Tearing](../qualities/tearing-quality.md), [Unbalanced](../qualities/unbalanced-quality.md) |
+| [power klaw](../weapons/power-klaw.md) | Melee | 2d10+5 E | 10 | [Power Field](../qualities/power-field-quality.md), [Tearing](../qualities/tearing-quality.md), [Unwieldy](../qualities/unwieldy-quality.md) |
 
 ### Special rules
 

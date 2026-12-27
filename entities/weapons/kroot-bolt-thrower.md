@@ -3,7 +3,7 @@ title: "Kroot Bolt Thrower"
 slug: kroot-bolt-thrower
 type: weapon
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dw]
 tags: [weapon, line-dw]
 sources:
@@ -17,7 +17,7 @@ class: ["Heavy"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special |
 |---|---|---|---|---|---|---|---|---|---|---|
-| DW Mark of the Xenos | 11 | official | Heavy | 150m | S/–/– | 2d10+10 X | 2 | 20 | Full | Blast (3), Mounted |
+| DW Mark of the Xenos | 11 | official | Heavy | 150m | S/–/– | 2d10+10 X | 2 | 20 | Full | [Blast](../qualities/blast-quality.md) (3), Mounted |
 
 ## Description
 

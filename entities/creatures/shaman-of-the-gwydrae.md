@@ -41,7 +41,7 @@ sources:
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| Xenos Longknife | Basic | 1d10+4 (R) | 1 | Balanced, Felling (1) |
+| Xenos Longknife | Basic | 1d10+4 (R) | 1 | [Balanced](../qualities/balanced-quality.md), [Felling](../qualities/felling-quality.md) (1) |
 
 ### Special rules
 

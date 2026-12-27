@@ -3,7 +3,7 @@ title: "Armed Chapter Serf"
 slug: armed-chapter-serf
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [creature, people-of-the-imperium, line-dw]
 sources:
@@ -34,10 +34,10 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| Assault Shotgun with Red-Dot Laser Sight | 30m | S/3/– | 1d10+4 I | 0 | 18 | Full | Reliable, Scatter |
-| [Shock Maul](../weapons/shock-maul.md) | — | — | 1d10+4 I | 0 | — | — | Shocking |
-| Astartes [Stun Grenades](../gear/grenades-and-missiles.md#stun-grenade) (2) | — | S/–/– | — | 0 | — | — | Special, Blast (5) |
-| Astartes [Frag Grenades](../gear/grenades-and-missiles.md#frag-grenade) (2) | — | S/–/– | 2d10 X | 0 | — | — | Blast (5) |
+| Assault Shotgun with Red-Dot Laser Sight | 30m | S/3/– | 1d10+4 I | 0 | 18 | Full | [Reliable](../qualities/reliable-quality.md), [Scatter](../qualities/scatter-quality.md) |
+| [Shock Maul](../weapons/shock-maul.md) | — | — | 1d10+4 I | 0 | — | — | [Shocking](../qualities/shocking-quality.md) |
+| Astartes [Stun Grenades](../gear/grenades-and-missiles.md#stun-grenade) (2) | — | S/–/– | — | 0 | — | — | Special, [Blast](../qualities/blast-quality.md) (5) |
+| Astartes [Frag Grenades](../gear/grenades-and-missiles.md#frag-grenade) (2) | — | S/–/– | 2d10 X | 0 | — | — | [Blast](../qualities/blast-quality.md) (5) |
 | Includes Strength bonus | — | — | — | — | — | — | — |
 
 _Source: DW Rising Tempest, p. 132_

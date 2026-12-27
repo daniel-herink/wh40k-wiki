@@ -36,7 +36,7 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Claws and fangs | 1d10+5 | — | Warp Weapon |
+| Claws and fangs | 1d10+5 | — | [Warp Weapon](../qualities/warp-weapon-quality.md) |
 
 ### Special rules
 

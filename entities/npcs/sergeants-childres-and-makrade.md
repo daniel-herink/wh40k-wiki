@@ -39,9 +39,9 @@ sources:
 |---|---|---|---|---|---|---|---|
 | Sollex “Death Light” [Lasgun](../weapons/lasgun.md) | 80m | S/3/– | 1d10+5 E | 2 | 18 | Full | — |
 | [Autopistol](../weapons/autopistol.md) | 30m | S/–/6 | 1d10+2 I | 0 | 18 | Full | — |
-| [Plasma Pistol](../weapons/plasma-pistol.md) | 30m | S/–/– | 1d10+6 E | 6 | 10 | 4 Full | Recharge, Overheats |
-| Mono-Sword | — | — | 1d10+3 R | 2 | — | — | Balanced |
-| [Frag Grenades](../gear/grenades-and-missiles.md#frag-grenade) | 9m | S/–/– | 2d10 X | 0 | 1 | — | Blast (4) |
+| [Plasma Pistol](../weapons/plasma-pistol.md) | 30m | S/–/– | 1d10+6 E | 6 | 10 | 4 Full | [Recharge](../qualities/recharge-quality.md), [Overheats](../qualities/overheats-quality.md) |
+| Mono-Sword | — | — | 1d10+3 R | 2 | — | — | [Balanced](../qualities/balanced-quality.md) |
+| [Frag Grenades](../gear/grenades-and-missiles.md#frag-grenade) | 9m | S/–/– | 2d10 X | 0 | 1 | — | [Blast](../qualities/blast-quality.md) (4) |
 | Photon Flash Grenade | 9m | S/–/– | — | 0 | 1 | — | Special |
 
 _Source: DH1 Haarlock's Legacy 3: Dead Stars, p. 61_

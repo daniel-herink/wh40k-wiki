@@ -39,7 +39,7 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Doom siren](../weapons/doom-siren.md) | Basic | 30m | S/–/– | 1d10+12 E | 9 | — | — | Spray |
+| [Doom siren](../weapons/doom-siren.md) | Basic | 30m | S/–/– | 1d10+12 E | 9 | — | — | [Spray](../qualities/spray-quality.md) |
 
 ### Special rules
 

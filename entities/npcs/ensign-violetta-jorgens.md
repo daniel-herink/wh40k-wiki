@@ -3,7 +3,7 @@ title: "Ensign Violetta Jorgens"
 slug: ensign-violetta-jorgens
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [ow]
 tags: [npc, people-of-the-imperium, line-ow]
 sources:
@@ -38,8 +38,8 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Naval pistol](../weapons/naval-pistol.md) | Pistol | 20m | S/3/– | 1d10+4 I | 0 | 6 | Full | Tearing |
-| [chainsword](../weapons/chainsword.md) | Melee | — | — | 1d10+5 R | 2 | — | — | Balanced, Tearing |
+| [Naval pistol](../weapons/naval-pistol.md) | Pistol | 20m | S/3/– | 1d10+4 I | 0 | 6 | Full | [Tearing](../qualities/tearing-quality.md) |
+| [chainsword](../weapons/chainsword.md) | Melee | — | — | 1d10+5 R | 2 | — | — | [Balanced](../qualities/balanced-quality.md), [Tearing](../qualities/tearing-quality.md) |
 | [knife](../weapons/knife.md) | Melee | — | — | 1d5+3 R | 0 | — | — | — |
 
 _Source: OW No Surrender, p. 131_

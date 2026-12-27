@@ -3,7 +3,7 @@ title: "Canoptek Spyder"
 slug: canoptek-spyder
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw, bc]
 tags: [creature, necrons, line-dw, line-bc]
 sources:
@@ -53,8 +53,8 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| Fabricator Claws | Melee | — | — | 2d10+15 R | 4 | — | — | Tearing |
-| Twin-linked Particle Beamer | Heavy | 70m | S/–/– | 3d10+8 X | 5 | — | — | Blast [4], Concussive, Reliable, Twin-linked |
+| Fabricator Claws | Melee | — | — | 2d10+15 R | 4 | — | — | [Tearing](../qualities/tearing-quality.md) |
+| Twin-linked Particle Beamer | Heavy | 70m | S/–/– | 3d10+8 X | 5 | — | — | [Blast](../qualities/blast-quality.md) [4], [Concussive](../qualities/concussive-quality.md), [Reliable](../qualities/reliable-quality.md), [Twin-linked](../qualities/twin-linked-quality.md) |
 
 #### Special rules
 
@@ -106,8 +106,8 @@ _Source: DW The Outer Reach, p. 133–134_
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| Fabricator Claws | — | — | — | 2d10+12 R | 4 | — | — | Tearing |
-| Twin-linked Particle Beamer | Heavy | 70m | S/–/– | 3d10+8 X | 5 | — | — | Blast (4), Concussive (3), Reliable, Twin-linked |
+| Fabricator Claws | — | — | — | 2d10+12 R | 4 | — | — | [Tearing](../qualities/tearing-quality.md) |
+| Twin-linked Particle Beamer | Heavy | 70m | S/–/– | 3d10+8 X | 5 | — | — | [Blast](../qualities/blast-quality.md) (4), [Concussive](../qualities/concussive-quality.md) (3), [Reliable](../qualities/reliable-quality.md), [Twin-linked](../qualities/twin-linked-quality.md) |
 
 #### Special rules
 

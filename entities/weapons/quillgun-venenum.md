@@ -3,7 +3,7 @@ title: "Quillgun (Venenum)"
 slug: quillgun-venenum
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh2]
 tags: [weapon, line-dh2]
 sources:
@@ -17,7 +17,7 @@ class: ["\u2013"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH2 Enemies Without | 46 | official | – | – | – | 1d10+1 I | 3 | – | – | Reliable, Toxic (4) | – | Scarce |
+| DH2 Enemies Without | 46 | official | – | – | – | 1d10+1 I | 3 | – | – | [Reliable](../qualities/reliable-quality.md), [Toxic](../qualities/toxic-quality.md) (4) | – | Scarce |
 
 ## Description
 

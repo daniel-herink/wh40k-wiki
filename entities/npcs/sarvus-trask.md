@@ -33,17 +33,17 @@ sources:
 
 **Talents:** [Air of Authority](../talents/air-of-authority.md), [Ambidextrous](../talents/ambidextrous.md), [Enemy](../talents/enemy.md) (House Krin), [Exotic Weapon Training](../talents/exotic-weapon-training.md) (digital weapon), [Iron Discipline](../talents/iron-discipline.md), [Jaded](../talents/jaded.md), [Master & Commander](../talents/master-commander.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Universal), [Nerves of Steel](../talents/nerves-of-steel.md), [Pistol Weapon Training](../talents/pistol-weapon-training.md) (Universal), [Quick Draw](../talents/quick-draw.md), [Resistance](../talents/resistance.md) (Fear), [Sprint](../talents/sprint.md), [Touched by the Fates](../talents/touched-by-the-fates.md), [Two-Weapon Wielder](../talents/two-weapon-wielder.md) (Ballistic, Melee)
 
-**Armour:** Best Craftsmanship Power Armour (All 9)
+**Armour:** [Best Craftsmanship](../qualities/craftsmanship.md) Power Armour (All 9)
 
-**Gear:** Chrono, best-craftsmanship clothing, lord-captain’s baton, Mefonte’s orthodoxy, micro-bead, photo-visor, void-suit, Common Craftsmanship [Bionic Heart](../gear/cybernetics.md#bionic-heart), Best Craftsmanship Bionic Eye
+**Gear:** Chrono, best-craftsmanship clothing, lord-captain’s baton, Mefonte’s orthodoxy, micro-bead, photo-visor, void-suit, [Common Craftsmanship](../qualities/craftsmanship.md) [Bionic Heart](../gear/cybernetics.md#bionic-heart), Best Craftsmanship Bionic Eye
 
-**Weapons:** Best Craftsmanship power sword, two las-gauntlets with motion trackers; Best Craftsmanship plasma pistol with red-dot laser sight
+**Weapons:** [Best Craftsmanship](../qualities/craftsmanship.md) power sword, two las-gauntlets with motion trackers; Best Craftsmanship plasma pistol with red-dot laser sight
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| Best Craftsmanship power sword | — | — | 1d10+11 E | 6 | — | — | Balanced |
-| las-gauntlets with motion trackers | 50m | S/4/– | 1d10+4 E | 1 | 20 | Full | Reliable |
-| Best Craftsmanship [plasma pistol](../weapons/plasma-pistol.md) with red-dot laser sight | 30m | S/2/– | 1d10+6 E | 6 | 10 | 3 Full | Overheat |
+| Best Craftsmanship power sword | — | — | 1d10+11 E | 6 | — | — | [Balanced](../qualities/balanced-quality.md) |
+| las-gauntlets with motion trackers | 50m | S/4/– | 1d10+4 E | 1 | 20 | Full | [Reliable](../qualities/reliable-quality.md) |
+| Best Craftsmanship [plasma pistol](../weapons/plasma-pistol.md) with red-dot laser sight | 30m | S/2/– | 1d10+6 E | 6 | 10 | 3 Full | [Overheat](../qualities/overheats-quality.md) |
 
 ### Special rules
 

@@ -38,7 +38,7 @@ sources:
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| Razored Claws | Melee | 2d10+12 (I) | 3 | Tearing |
+| Razored Claws | Melee | 2d10+12 (I) | 3 | [Tearing](../qualities/tearing-quality.md) |
 
 _Source: DH2 Enemies Without, p. 100_
 

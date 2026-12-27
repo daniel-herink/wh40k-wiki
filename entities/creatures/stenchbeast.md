@@ -3,7 +3,7 @@ title: "Stenchbeast"
 slug: stenchbeast
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dh1]
 tags: [creature, beasts-and-monsters, line-dh1]
 sources:
@@ -38,7 +38,7 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Unarmed | 1d5+7 I | — | Primitive, Toxic |
+| Unarmed | 1d5+7 I | — | [Primitive](../qualities/primitive-quality.md), [Toxic](../qualities/toxic-quality.md) |
 
 _Includes Strength Bonus._
 

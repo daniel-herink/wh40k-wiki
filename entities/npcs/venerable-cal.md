@@ -37,7 +37,7 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| MIU-linked Malleus psycannon | 120m | S/–/5 | 2d10+5 X | 5 | 40 | 3 Full | Tearing, Reliable, Sanctified |
+| MIU-linked Malleus psycannon | 120m | S/–/5 | 2d10+5 X | 5 | 40 | 3 Full | [Tearing](../qualities/tearing-quality.md), [Reliable](../qualities/reliable-quality.md), [Sanctified](../qualities/sanctified-quality.md) |
 
 ### Special rules
 

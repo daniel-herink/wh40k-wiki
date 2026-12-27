@@ -3,7 +3,7 @@ title: "Void Sabre"
 slug: void-sabre
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -19,9 +19,9 @@ class: ["Melee"]
 
 | Source | Page | Authority | Mode | Class | Range | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|
-| RT The Navis Primer | 124 | official | — | Melee | — | 1d10+8 R | 2 | Balanced, Tearing | 2 kg | Extremely Rare |
-| RT Eldar Character Guide | 54 | fan | — | Melee | — | 1d10+8 R | 2 | Balanced, Tearing | 2 kg | Extremely Rare |
-| RT Fear and Loathing 1.5.2 | 87 | fan | – | Melee | — | 1d10+8R | 2 | Balanced, Tearing, Void Edge | — | Extremely Rare |
+| RT The Navis Primer | 124 | official | — | Melee | — | 1d10+8 R | 2 | [Balanced](../qualities/balanced-quality.md), [Tearing](../qualities/tearing-quality.md) | 2 kg | Extremely Rare |
+| RT Eldar Character Guide | 54 | fan | — | Melee | — | 1d10+8 R | 2 | [Balanced](../qualities/balanced-quality.md), [Tearing](../qualities/tearing-quality.md) | 2 kg | Extremely Rare |
+| RT Fear and Loathing 1.5.2 | 87 | fan | – | Melee | — | 1d10+8R | 2 | [Balanced](../qualities/balanced-quality.md), [Tearing](../qualities/tearing-quality.md), Void Edge | — | Extremely Rare |
 
 ## Description
 

@@ -35,8 +35,8 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| [Lasgun](../weapons/lasgun.md) | 100m | S/3/– | 1d10+3 E | 0 | 60 | Full | Reliable |
-| [chainsword](../weapons/chainsword.md) | — | — | 1d10+5 R | 2 | — | — | Balanced, Tearing |
+| [Lasgun](../weapons/lasgun.md) | 100m | S/3/– | 1d10+3 E | 0 | 60 | Full | [Reliable](../qualities/reliable-quality.md) |
+| [chainsword](../weapons/chainsword.md) | — | — | 1d10+5 R | 2 | — | — | [Balanced](../qualities/balanced-quality.md), [Tearing](../qualities/tearing-quality.md) |
 
 _Source: DH1 Purge the Unclean, p. 130_
 

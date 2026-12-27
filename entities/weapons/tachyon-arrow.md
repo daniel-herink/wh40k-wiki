@@ -3,7 +3,7 @@ title: "Tachyon Arrow"
 slug: tachyon-arrow
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt, bc]
 tags: [weapon, line-rt, line-bc]
 sources:
@@ -18,8 +18,8 @@ class: ["Basic"]
 
 | Source | Page | Authority | Mode | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| BC Tome of Fate | 122 | official | — | Basic | 300m | S/–/– | 10d10 I | 20 | 1 | N/A | Concussive (6), Proven (3) | 5 kg | Unique |
-| RT Fear and Loathing 1.5.2 | 92 | fan | – | Basic | 300m | S/-/- | 10d10I | 20 | — | — | Concussive, Proven (3) | — | Unique |
+| BC Tome of Fate | 122 | official | — | Basic | 300m | S/–/– | 10d10 I | 20 | 1 | N/A | [Concussive](../qualities/concussive-quality.md) (6), [Proven](../qualities/proven-quality.md) (3) | 5 kg | Unique |
+| RT Fear and Loathing 1.5.2 | 92 | fan | – | Basic | 300m | S/-/- | 10d10I | 20 | — | — | [Concussive](../qualities/concussive-quality.md), [Proven](../qualities/proven-quality.md) (3) | — | Unique |
 
 ## Description
 

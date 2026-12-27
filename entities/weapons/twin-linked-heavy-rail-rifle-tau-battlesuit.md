@@ -18,7 +18,7 @@ class: ["Heavy"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special |
 |---|---|---|---|---|---|---|---|---|---|---|
-| RT Twilight Crusade (as “Twin-Linked Heavy Rail Rifle”) | 78 | official | Heavy | 300m | S/–/– | 4d10+8 I | 12 | 12 | 2 Full | Felling, Proven (3), Tearing, Twin-linked |
+| RT Twilight Crusade (as “Twin-Linked Heavy Rail Rifle”) | 78 | official | Heavy | 300m | S/–/– | 4d10+8 I | 12 | 12 | 2 Full | [Felling](../qualities/felling-quality.md), [Proven](../qualities/proven-quality.md) (3), [Tearing](../qualities/tearing-quality.md), [Twin-linked](../qualities/twin-linked-quality.md) |
 
 ## Mounted on
 

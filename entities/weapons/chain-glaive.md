@@ -3,7 +3,7 @@ title: "Chain Glaive"
 slug: chain-glaive
 type: weapon
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [ow]
 tags: [weapon, line-ow]
 sources:
@@ -17,7 +17,7 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|
-| OW Hammer of the Emperor | 117 | official | Melee | — | 1d10+3 R | 2 | Razor-Sharp, Tearing, Unbalanced | 12 kg | Very Rare |
+| OW Hammer of the Emperor | 117 | official | Melee | — | 1d10+3 R | 2 | [Razor-Sharp](../qualities/razor-sharp-quality.md), [Tearing](../qualities/tearing-quality.md), [Unbalanced](../qualities/unbalanced-quality.md) | 12 kg | Very Rare |
 
 ## Description
 

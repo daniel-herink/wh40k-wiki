@@ -3,7 +3,7 @@ title: "Flesh Shaper of Melancholia (BC)"
 slug: flesh-shaper-of-melancholia-bc
 type: bc-archetype
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [bc]
 tags: [archetype, line-bc]
 sources:
@@ -27,7 +27,7 @@ Black Crusade [archetype](archetypes.md).
 
 **Starting Talents:** [Berserk Charge](../talents/berserk-charge.md) or [Frenzy](../talents/frenzy.md), [Die Hard](../talents/die-hard.md), [Hardy](../talents/hardy.md), [Heightened Senses](../talents/heightened-senses.md) (any two), [Jaded](../talents/jaded.md), [Lesser Minion of Chaos](../talents/lesser-minion-of-chaos.md) (Sculpulyte), [Resistance](../talents/resistance.md) (Fear) or (Poison), [Sound Constitution](../talents/sound-constitution.md) or [Iron Jaw](../talents/iron-jaw.md), [Sure Strike](../talents/sure-strike.md), [Weapon Training](../talents/weapon-training.md) (Las, Primary, SP, Chain), Weapon Training (Shock) or (Power)
 
-**Starting Gear:** Best Craftsmanship laspistol or autopistol, Good Craftsmanship chainsword or power blade, light carapace armour, injector, medi-kit, torture tools
+**Starting Gear:** [Best Craftsmanship](../qualities/craftsmanship.md) laspistol or autopistol, Good Craftsmanship chainsword or power blade, light carapace armour, injector, medi-kit, torture tools
 
 **Wounds:** 10+1d5
 

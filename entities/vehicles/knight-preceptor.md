@@ -36,7 +36,7 @@ _Fan-made material._
 
 ### Special rules
 
-**Ionic Flare Shield:** The Ionic Flare shield acts as a normal Ion Shield. However, enemy ranged attacks against the shield’s aligned facing roll one less damage die for damage. Enemy ranged attacks with the Blast or Spray quality are reduced by a further damage die. For example, a Lascannon shot against an Ionic Flare Shield would be reduced from 5d10+10 Pen 10 to 4d10+10 Pen 10. This has no effect on attacks made in melee, point blank explosives such as melta bombs, Haywire attacks, or extremely powerful destroyer weapons such as the Volcano Cannon.
+**Ionic Flare Shield:** The Ionic Flare shield acts as a normal Ion Shield. However, enemy ranged attacks against the shield’s aligned facing roll one less damage die for damage. Enemy ranged attacks with the [Blast](../qualities/blast-quality.md) or [Spray](../qualities/spray-quality.md) quality are reduced by a further damage die. For example, a Lascannon shot against an Ionic Flare Shield would be reduced from 5d10+10 Pen 10 to 4d10+10 Pen 10. This has no effect on attacks made in melee, point blank explosives such as melta bombs, Haywire attacks, or extremely powerful destroyer weapons such as the Volcano Cannon.
 
 **Blessed Autosimulacra:** At the end of the character’s turn, roll a 1d10. On a 9+, the character’s Knight recovers a number of lost structural integrity equal to the character’s unmodified Intelligence bonus.
 

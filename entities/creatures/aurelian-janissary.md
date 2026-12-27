@@ -38,8 +38,8 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Crossbow](../weapons/crossbow.md) | Basic | 30m | S/–/– | 1d10 (I) | 0 | 1 | 2 Full | Primitive (7) |
-| Aurellian Redblade | Melee | — | — | 1d10+4 (I) | 1 | — | — | Balanced |
+| [Crossbow](../weapons/crossbow.md) | Basic | 30m | S/–/– | 1d10 (I) | 0 | 1 | 2 Full | [Primitive](../qualities/primitive-quality.md) (7) |
+| Aurellian Redblade | Melee | — | — | 1d10+4 (I) | 1 | — | — | [Balanced](../qualities/balanced-quality.md) |
 
 ### Special rules
 

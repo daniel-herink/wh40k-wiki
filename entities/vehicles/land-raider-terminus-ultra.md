@@ -26,7 +26,7 @@ sources:
 
 | Weapon | Facing | Class | Range | RoF | Damage | Pen | Clip | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Twin-linked lascannons](../weapons/lascannon.md) † | Front, Front/Right | Heavy | 300m | S/–/– | 6d10+10 E | 10 | 30 | and Front/Left, Twin-linked |
+| [Twin-linked lascannons](../weapons/lascannon.md) † | Front, Front/Right | Heavy | 300m | S/–/– | 6d10+10 E | 10 | 30 | and Front/Left, [Twin-linked](../qualities/twin-linked-quality.md) |
 | [Lascannons](../weapons/lascannon.md) † | Right, Left | Heavy | 300m | S/–/– | 6d10+10 E | 10 | 30 | — |
 
 † The Land Raider Terminus Ultra replaces all of its weapons with the following.

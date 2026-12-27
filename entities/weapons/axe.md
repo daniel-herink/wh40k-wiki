@@ -19,9 +19,9 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|
-| DH1 Core Rulebook | 140 | official | Melee | — | 1d10+1 R | 0 | Primitive, Unbalanced | 4 kg | 20 | Average |
-| BC Core Rulebook | 166 | official | Melee | — | 1d10+1 R | 0 | Unwieldy | 4 kg | — | Average |
-| OW Hammer of the Emperor | 120 | official | Melee | — | 1d10+1 R | 0 | Unbalanced | 4 kg | — | Common |
+| DH1 Core Rulebook | 140 | official | Melee | — | 1d10+1 R | 0 | [Primitive](../qualities/primitive-quality.md), [Unbalanced](../qualities/unbalanced-quality.md) | 4 kg | 20 | Average |
+| BC Core Rulebook | 166 | official | Melee | — | 1d10+1 R | 0 | [Unwieldy](../qualities/unwieldy-quality.md) | 4 kg | — | Average |
+| OW Hammer of the Emperor | 120 | official | Melee | — | 1d10+1 R | 0 | [Unbalanced](../qualities/unbalanced-quality.md) | 4 kg | — | Common |
 
 ## Description
 

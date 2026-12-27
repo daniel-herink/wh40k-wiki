@@ -3,7 +3,7 @@ title: "Killian\u2019s Bane"
 slug: killians-bane
 type: creature
 created: 2026-12-24
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [rt]
 tags: [creature, beasts-and-monsters, line-rt]
 sources:
@@ -37,13 +37,13 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Extendable Jaws | 1d10+8 R | 4 R | Tearing |
+| Extendable Jaws | 1d10+8 R | 4 R | [Tearing](../qualities/tearing-quality.md) |
 
 ### Special rules
 
 **†Amphibious:** This creature survives equally well on water or land, and can Swim at its full Speed (see page 267 of the ROGUE TRADER Core Rulebook). It may also breathe underwater for six hours.
 
-**††Gulp Attack:** If the Bane’s attack succeeds and gains three or more Degrees of Success, it may instead swallow its target whole rather than determining damage. The prey must be of a Size at least one level smaller than the Bane (for example, Hulking for a Bane of Enormous Size). The victim is now inside the belly of the beast and immobilised as if struck by a weapon with the Snare quality until he frees himself (by making an Arduous (–40) Strength Test), or is rescued. Any subsequent attacks that do Damage to the Bane’s Body location deal a quarter of that Damage to the victim as well. Whilst interred, the victim suffers from Suffocation (see page 261 of the ROGUE TRADER Core Rulebook).
+**††Gulp Attack:** If the Bane’s attack succeeds and gains three or more Degrees of Success, it may instead swallow its target whole rather than determining damage. The prey must be of a Size at least one level smaller than the Bane (for example, Hulking for a Bane of Enormous Size). The victim is now inside the belly of the beast and immobilised as if struck by a weapon with the [Snare](../qualities/snare-quality.md) quality until he frees himself (by making an Arduous (–40) Strength Test), or is rescued. Any subsequent attacks that do Damage to the Bane’s Body location deal a quarter of that Damage to the victim as well. Whilst interred, the victim suffers from Suffocation (see page 261 of the ROGUE TRADER Core Rulebook).
 
 _Source: RT The Koronus Bestiary, p. 16_
 

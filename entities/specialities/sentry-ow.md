@@ -3,7 +3,7 @@ title: "Sentry (OW)"
 slug: sentry-ow
 type: ow-speciality
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [ow]
 tags: [speciality, advanced, line-ow]
 sources:
@@ -25,7 +25,7 @@ Only War [advanced speciality](specialities.md).
 
 **New Talents:** Either [Combat Sense](../talents/combat-sense.md) and [Weapon Training](../talents/weapon-training.md) (Heavy) or [Vigilant](../talents/vigilant.md).
 
-**Specialist Equipment:** Best Craftsmanship autogun, Best Craftsmanship heavy stubber or Good Craftsmanship heavy bolter or Common Craftsmanship M41 multi-laser.
+**Specialist Equipment:** [Best Craftsmanship](../qualities/craftsmanship.md) autogun, Best Craftsmanship heavy stubber or Good Craftsmanship heavy bolter or Common Craftsmanship M41 multi-laser.
 
 ## Comrade advances
 

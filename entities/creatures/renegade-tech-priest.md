@@ -38,10 +38,10 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| Ballistic mechadendrite | 15m | S/–/– | 1d10+1 E | 0 | — | — | Unlimited, Reliable |
-| [chain axe](../weapons/chain-axe.md) | — | — | 1d10+9 R | 2 | — | — | Tearing |
-| [plasma pistol](../weapons/plasma-pistol.md) | 30m | S/–/– | 1d10+6 E | 6 | 10 | 4 Full | Recharge, Overheats |
-| mechanised hands | — | — | 1d5+4 I | — | — | — | Primitive |
+| Ballistic mechadendrite | 15m | S/–/– | 1d10+1 E | 0 | — | — | Unlimited, [Reliable](../qualities/reliable-quality.md) |
+| [chain axe](../weapons/chain-axe.md) | — | — | 1d10+9 R | 2 | — | — | [Tearing](../qualities/tearing-quality.md) |
+| [plasma pistol](../weapons/plasma-pistol.md) | 30m | S/–/– | 1d10+6 E | 6 | 10 | 4 Full | [Recharge](../qualities/recharge-quality.md), [Overheats](../qualities/overheats-quality.md) |
+| mechanised hands | — | — | 1d5+4 I | — | — | — | [Primitive](../qualities/primitive-quality.md) |
 
 _Includes Strength and Augmetic Bonus._
 

@@ -3,7 +3,7 @@ title: "Scythian Fury Talon"
 slug: scythian-fury-talon
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -17,7 +17,7 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 The Radical's Handbook | 202 | official | Melee | — | — | 1d5+3 R | 3 | — | — | Toxic | 1 kg | 1,000 | Very Rare |
+| DH1 The Radical's Handbook | 202 | official | Melee | — | — | 1d5+3 R | 3 | — | — | [Toxic](../qualities/toxic-quality.md) | 1 kg | 1,000 | Very Rare |
 
 ## Description
 

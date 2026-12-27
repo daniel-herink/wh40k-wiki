@@ -36,7 +36,7 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| A pair of Coil-Whips | 1d10+13 E | 4 | Flexible, Shocking |
+| A pair of Coil-Whips | 1d10+13 E | 4 | [Flexible](../qualities/flexible-quality.md), [Shocking](../qualities/shocking-quality.md) |
 
 ### Special rules
 

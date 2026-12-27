@@ -3,7 +3,7 @@ title: "Corbin Worldsbane"
 slug: corbin-worldsbane
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [npc, chaos-space-marines, line-bc]
 sources:
@@ -43,9 +43,9 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| [Plasma Gun](../weapons/plasma-gun.md) | 90m | S/2/– | 1d10+8 E | 10 | 20 | 5 Full | Maximal, Overheats |
-| Best Craftsmanship [Bolt Pistol](../weapons/bolt-pistol.md) | 30m | S/2/– | 1d10+5 X | 4 | 8 | Full | Tearing, Reliable |
-| [Chainsword](../weapons/chainsword.md) | — | — | 1d10+6 R | 2 | — | — | Tearing, Balanced, +5 WS |
+| [Plasma Gun](../weapons/plasma-gun.md) | 90m | S/2/– | 1d10+8 E | 10 | 20 | 5 Full | [Maximal](../qualities/maximal-quality.md), [Overheats](../qualities/overheats-quality.md) |
+| Best Craftsmanship [Bolt Pistol](../weapons/bolt-pistol.md) | 30m | S/2/– | 1d10+5 X | 4 | 8 | Full | [Tearing](../qualities/tearing-quality.md), [Reliable](../qualities/reliable-quality.md) |
+| [Chainsword](../weapons/chainsword.md) | — | — | 1d10+6 R | 2 | — | — | [Tearing](../qualities/tearing-quality.md), [Balanced](../qualities/balanced-quality.md), +5 WS |
 
 _Source: BC Hand of Corruption, p. 123_
 

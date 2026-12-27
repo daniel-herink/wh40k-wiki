@@ -3,7 +3,7 @@ title: "Shockwave"
 slug: shockwave
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [ow, dh2]
 tags: [psychic-power, telekinesis, line-ow, line-dh2]
 sources:
@@ -45,6 +45,6 @@ Each character in the area of effect (other than the psyker) suffers the damage 
 
 | Attack type | Range | Damage | Pen | Special |
 |---|---|---|---|---|
-| [Psychic Blast](../psychic-rules/psychic-attacks.md#psychic-blast-dh2) | (Self) | 1d10+PR (X) | 0 | Blast (PR) |
+| [Psychic Blast](../psychic-rules/psychic-attacks.md#psychic-blast-dh2) | (Self) | 1d10+PR (X) | 0 | [Blast](../qualities/blast-quality.md) (PR) |
 
 _Source: DH2 Core Rulebook, p. 211_

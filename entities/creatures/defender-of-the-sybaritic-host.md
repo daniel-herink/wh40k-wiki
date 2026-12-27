@@ -3,7 +3,7 @@ title: "Defender of the Sybaritic Host"
 slug: defender-of-the-sybaritic-host
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [creature, chaos-space-marines, line-bc]
 sources:
@@ -38,8 +38,8 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| Scavenged Assault Shotgun | Basic | 30m | S/3/– | 1d10+4 I | 0 | 12 | 2 Full | Scatter, Unreliable |
-| Monosword | — | — | — | 1d10+3 R | 2 | — | — | Balanced |
+| Scavenged Assault Shotgun | Basic | 30m | S/3/– | 1d10+4 I | 0 | 12 | 2 Full | [Scatter](../qualities/scatter-quality.md), [Unreliable](../qualities/unreliable-quality.md) |
+| Monosword | — | — | — | 1d10+3 R | 2 | — | — | [Balanced](../qualities/balanced-quality.md) |
 
 _Source: BC Hand of Corruption, p. 130_
 

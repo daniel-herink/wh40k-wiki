@@ -32,6 +32,6 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Makeshift Clubs | 1d10+3 I | 0 | Primitive |
+| Makeshift Clubs | 1d10+3 I | 0 | [Primitive](../qualities/primitive-quality.md) |
 
 _Source: DH1 Apostasy Gambit 2: Church of the Damned, p. 40_

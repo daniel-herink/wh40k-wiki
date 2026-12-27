@@ -36,7 +36,7 @@ sources:
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| Heavy wrench | Melee | 1d10+3 I | — | Primitive |
+| Heavy wrench | Melee | 1d10+3 I | — | [Primitive](../qualities/primitive-quality.md) |
 
 ### Special rules
 

@@ -31,20 +31,20 @@ sources:
 
 **Talents:** [Die Hard](../talents/die-hard.md), [Fearless](../talents/fearless.md), [Into the Jaws of Hell](../talents/into-the-jaws-of-hell.md), [Iron Discipline](../talents/iron-discipline.md), [Iron Jaw](../talents/iron-jaw.md), [Nerves of Steel](../talents/nerves-of-steel.md), [Rapid Reload](../talents/rapid-reload.md), [True Grit](../talents/true-grit.md), [Touched by the Fates](../talents/touched-by-the-fates.md)
 
-**Armour:** Best Craftsmanship Guard [Flak Armour](../armour/flak-armour.md) (All 5)
+**Armour:** [Best Craftsmanship](../qualities/craftsmanship.md) Guard [Flak Armour](../armour/flak-armour.md) (All 5)
 
 **Gear:** Backpack, entrenching tool, micro-bead, gas mask, one wellworn copy of The Imperial Infantryman’s Uplifting Primer. “What?” Lieutenant Zokolov shouts into the vox-mic. “Say again, command! No! By the Throne!” He listens for a moment more then slowly hangs the vox-mic back on its cradle. He turns to you, a mixed look of disbelief and grudging respect on his face, and shouts over the engine and the clatter of bolter fire: “Fenksworld 3rd Mechanized and Drusian Militia have taken the airfield, those Grox-loving dogs! We’ve got no air support. I suppose we’ll have to do it the old fashioned way!” The Salamander lurches to a halt and the other vehicles in the column move up to protect it. The the red-gold light of a Fenksworld sunrise burnishes the fortified bunker complex ahead of you. You prepare to move out and Lieutenant Zokolov turns his stern, grinning face towards you. Heavy bolter fire roars from the bunker, tearing up the ground surrounding the ramp. “End of the line, ladies and gentlemen. There are too many tank traps ahead and the road is impassable, except on foot.” He shoulders his hellgun and fastens his helmet. “Come on, it’s a hell of a morning for a walk!”
 
-**Weapons:** Common Craftsmanship Bolt Pistol, Common Craftsmanship Hellgun w/Melee Attachment, Best Craftsmanship Chainsword, Common Craftsmanship Combat Knife/ Bayonet, 2 Krak Grenades, 2 Frag Grenades
+**Weapons:** [Common Craftsmanship](../qualities/craftsmanship.md) Bolt Pistol, Common Craftsmanship Hellgun w/Melee Attachment, Best Craftsmanship Chainsword, Common Craftsmanship Combat Knife/ Bayonet, 2 Krak Grenades, 2 Frag Grenades
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| Common Craftsmanship [Bolt Pistol](../weapons/bolt-pistol.md) | 30m | S/2/– | 1d10+5 X | 4 | 8 | — | 4 Full, Tearing |
+| Common Craftsmanship [Bolt Pistol](../weapons/bolt-pistol.md) | 30m | S/2/– | 1d10+5 X | 4 | 8 | — | 4 Full, [Tearing](../qualities/tearing-quality.md) |
 | Common Craftsmanship Hellgun w/Melee Attachment | 110m | S/3/– | 1d10+4 E | 3 | 40 | 3 Full | — |
-| Best Craftsmanship [Chainsword](../weapons/chainsword.md) | — | — | 1d10+7 R | 2 | — | — | Balanced, Tearing, +10 to Parry |
-| Common Craftsmanship Combat Knife/ Bayonet | 3m | — | 1d5+4 R | 2 | — | — | Balanced, Mono |
+| Best Craftsmanship [Chainsword](../weapons/chainsword.md) | — | — | 1d10+7 R | 2 | — | — | [Balanced](../qualities/balanced-quality.md), [Tearing](../qualities/tearing-quality.md), +10 to Parry |
+| Common Craftsmanship Combat Knife/ Bayonet | 3m | — | 1d5+4 R | 2 | — | — | [Balanced](../qualities/balanced-quality.md), Mono |
 | [Krak Grenades](../gear/grenades-and-missiles.md#krak-grenade) | — | — | 2d10+4 X | 6 | — | — | SBx3m |
-| [Frag Grenades](../gear/grenades-and-missiles.md#frag-grenade) | — | — | 2d10 X | 0 | — | — | SBx3, Blast (4) |
+| [Frag Grenades](../gear/grenades-and-missiles.md#frag-grenade) | — | — | 2d10 X | 0 | — | — | SBx3, [Blast](../qualities/blast-quality.md) (4) |
 
 _Includes Strength Bonus._
 

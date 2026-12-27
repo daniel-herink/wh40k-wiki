@@ -39,7 +39,7 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Dead hands | 1d10+10 I | — | Primitive |
+| Dead hands | 1d10+10 I | — | [Primitive](../qualities/primitive-quality.md) |
 
 ### Special rules
 

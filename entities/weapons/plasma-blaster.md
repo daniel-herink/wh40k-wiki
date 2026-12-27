@@ -3,7 +3,7 @@ title: "Plasma Blaster"
 slug: plasma-blaster
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh1, rt]
 tags: [weapon, line-dh1, line-rt]
 sources:
@@ -18,8 +18,8 @@ class: ["Basic"]
 
 | Source | Page | Authority | Mode | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 The Inquisitor's Handbook | 178 | official | — | Basic | 60m | S/–/– | 2d10+6 E | 6 | 6 | 2 Full | Overheats, Recharge, Unreliable | 20 kg | 7,500 | Very Rare |
-| RT The Fringe is Yours | 124 | fan | – | Basic | 60m | S/2/- | 2d10+8E | 12 | 6 | 2 Full | Volatile, Maximal | — | — | Very Rare |
+| DH1 The Inquisitor's Handbook | 178 | official | — | Basic | 60m | S/–/– | 2d10+6 E | 6 | 6 | 2 Full | [Overheats](../qualities/overheats-quality.md), [Recharge](../qualities/recharge-quality.md), [Unreliable](../qualities/unreliable-quality.md) | 20 kg | 7,500 | Very Rare |
+| RT The Fringe is Yours | 124 | fan | – | Basic | 60m | S/2/- | 2d10+8E | 12 | 6 | 2 Full | [Volatile](../qualities/volatile-quality.md), [Maximal](../qualities/maximal-quality.md) | — | — | Very Rare |
 
 ## Description
 

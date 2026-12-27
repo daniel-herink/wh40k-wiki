@@ -3,7 +3,7 @@ title: "Crimson Exemplar (OW)"
 slug: crimson-exemplar-ow
 type: ow-speciality
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [ow]
 tags: [speciality, advanced, line-ow]
 sources:
@@ -25,7 +25,7 @@ Only War [advanced speciality](specialities.md).
 
 **New Talents:** Either [Meditation](../talents/meditation.md) and [Weapon-Tech](../talents/weapon-tech.md) or [Integrated Weapon Expertise](../talents/integrated-weapon-expertise.md)
 
-**Specialist Equipment:** Sacred unguents, Omnissian axe, ballistic mechadendrite or utility mechadendrite, (servo arm), Crimson Armour, MIU weapon interface, Best Craftsmanship Lathe-lasrifle
+**Specialist Equipment:** Sacred unguents, Omnissian axe, ballistic mechadendrite or utility mechadendrite, (servo arm), Crimson Armour, MIU weapon interface, [Best Craftsmanship](../qualities/craftsmanship.md) Lathe-lasrifle
 
 ## Specialist advances
 

@@ -40,8 +40,8 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| Combine Harvester Array † | Melee | — | — | 8d10+8 (R) | 6 | — | — | Felling (8), Inaccurate, Razor Sharp, Unwieldy |
-| Digging Shear †† | Melee | — | — | 6d10+4 (R) | 12 | — | — | Concussive (6), Inaccurate, Unwieldy |
+| Combine Harvester Array † | Melee | — | — | 8d10+8 (R) | 6 | — | — | [Felling](../qualities/felling-quality.md) (8), [Inaccurate](../qualities/inaccurate-quality.md), [Razor Sharp](../qualities/razor-sharp-quality.md), [Unwieldy](../qualities/unwieldy-quality.md) |
+| Digging Shear †† | Melee | — | — | 6d10+4 (R) | 12 | — | — | [Concussive](../qualities/concussive-quality.md) (6), [Inaccurate](../qualities/inaccurate-quality.md), [Unwieldy](../qualities/unwieldy-quality.md) |
 
 † Harvesters mount a single ventral combine harvester array.
 

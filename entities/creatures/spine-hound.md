@@ -3,7 +3,7 @@ title: "Spine-Hound"
 slug: spine-hound
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [creature, beasts-and-monsters, line-bc]
 sources:
@@ -38,7 +38,7 @@ sources:
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| Claws | Melee | 1d10+5 I | 2 | Primitive [6], Tearing |
+| Claws | Melee | 1d10+5 I | 2 | [Primitive](../qualities/primitive-quality.md) [6], [Tearing](../qualities/tearing-quality.md) |
 
 _Source: BC Tome of Excess, p. 47_
 

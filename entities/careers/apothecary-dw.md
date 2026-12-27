@@ -3,7 +3,7 @@ title: "Apothecary (DW)"
 slug: apothecary-dw
 type: career
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dw]
 tags: [career, speciality, line-dw]
 sources:
@@ -42,7 +42,7 @@ The Apothecary’s careful monitoring of his Battle-Brothers’ gene-seed means 
 
 #### Create Toxins
 
-Once per day, the Apothecary can create a virulent poison that he can hand out to the members of his Kill-team to help destroy a particular enemy. The Apothecary needs a tissue sample of a particular enemy, his narthecium, and one hour to create the toxins. Once the toxin is applied, the Kill-team’s attacks in the next combat all have the Toxic quality against the enemy type (Tyranid, Tau, etc.) for a number of rounds equal to the Apothecary’s Intelligence Bonus. Creatures with the Daemonic Trait are not affected by this ability. In order to benefit from this ability, the Space Marines in the Kill-team must be in Squad Mode.
+Once per day, the Apothecary can create a virulent poison that he can hand out to the members of his Kill-team to help destroy a particular enemy. The Apothecary needs a tissue sample of a particular enemy, his narthecium, and one hour to create the toxins. Once the toxin is applied, the Kill-team’s attacks in the next combat all have the [Toxic](../qualities/toxic-quality.md) quality against the enemy type (Tyranid, Tau, etc.) for a number of rounds equal to the Apothecary’s Intelligence Bonus. Creatures with the Daemonic Trait are not affected by this ability. In order to benefit from this ability, the Space Marines in the Kill-team must be in Squad Mode.
 
 #### Enhance Healing
 

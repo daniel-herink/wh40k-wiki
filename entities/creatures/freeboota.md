@@ -43,7 +43,7 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| Sawn-off Snazzgun | Basic | 50m | S/4/8 | 2d10+2 (X) | 1d5 | 40 | 2 Full | Gitfinda (photo sight), Inaccurate, Overheats, Unreliable |
+| Sawn-off Snazzgun | Basic | 50m | S/4/8 | 2d10+2 (X) | 1d5 | 40 | 2 Full | Gitfinda (photo sight), [Inaccurate](../qualities/inaccurate-quality.md), [Overheats](../qualities/overheats-quality.md), [Unreliable](../qualities/unreliable-quality.md) |
 | Kustom Choppa | Melee | — | — | 1d10+6 (R) | 2 | — | — | — |
 
 _Source: DH2 Enemies Without, p. 89_

@@ -3,7 +3,7 @@ title: "Leviathan"
 slug: leviathan
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [creature, beasts-and-monsters, line-bc]
 sources:
@@ -41,8 +41,8 @@ sources:
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| Fanged tentacles | Melee | 2d10+12 R | 5 | Felling [2], Crippling [2], Razor Sharp, Snare [2], Toxic [2] |
-| gaping maw | Melee | 4d10+12 R | 8 | Felling [8], Crippling [8], Razor Sharp, Toxic [2] |
+| Fanged tentacles | Melee | 2d10+12 R | 5 | [Felling](../qualities/felling-quality.md) [2], [Crippling](../qualities/crippling-quality.md) [2], [Razor Sharp](../qualities/razor-sharp-quality.md), [Snare](../qualities/snare-quality.md) [2], [Toxic](../qualities/toxic-quality.md) [2] |
+| gaping maw | Melee | 4d10+12 R | 8 | [Felling](../qualities/felling-quality.md) [8], [Crippling](../qualities/crippling-quality.md) [8], [Razor Sharp](../qualities/razor-sharp-quality.md), [Toxic](../qualities/toxic-quality.md) [2] |
 
 ### Special rules
 

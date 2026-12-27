@@ -3,7 +3,7 @@ title: "Aetehk the Watcher"
 slug: aetehk-the-watcher
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [npc, necrons, line-bc]
 sources:
@@ -44,10 +44,10 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Rod of Night](../weapons/rod-of-night.md) | Basic | 50m | — | — | 0 | — | — | S/3/– E, Haywire (1), Special |
-| [Hyperphase Sword](../weapons/hyperphase-sword.md) | — | — | — | 1d10+28 E | 6 | — | — | Balanced, Power Field |
-| [Gauntlet of Fire](../weapons/gauntlet-of-fire.md) (Ranged) | Pistol | 15m | S/–/– | 1d10+9 E | 5 | — | — | Flame, Spray |
-| [Gauntlet of Fire](../weapons/gauntlet-of-fire.md) (Melee) | Melee | — | — | 1d10+17 E | 5 | — | — | Flame, Tearing |
+| [Rod of Night](../weapons/rod-of-night.md) | Basic | 50m | — | — | 0 | — | — | S/3/– E, [Haywire](../qualities/haywire-quality.md) (1), Special |
+| [Hyperphase Sword](../weapons/hyperphase-sword.md) | — | — | — | 1d10+28 E | 6 | — | — | [Balanced](../qualities/balanced-quality.md), [Power Field](../qualities/power-field-quality.md) |
+| [Gauntlet of Fire](../weapons/gauntlet-of-fire.md) (Ranged) | Pistol | 15m | S/–/– | 1d10+9 E | 5 | — | — | [Flame](../qualities/flame-quality.md), [Spray](../qualities/spray-quality.md) |
+| [Gauntlet of Fire](../weapons/gauntlet-of-fire.md) (Melee) | Melee | — | — | 1d10+17 E | 5 | — | — | [Flame](../qualities/flame-quality.md), [Tearing](../qualities/tearing-quality.md) |
 
 _Source: BC Tome of Fate, p. 118_
 

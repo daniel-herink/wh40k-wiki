@@ -3,7 +3,7 @@ title: "Ore Corps 358 Gun-Thrall"
 slug: ore-corps-358-gun-thrall
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [creature, servitors-and-servo-skulls, line-bc]
 sources:
@@ -36,7 +36,7 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| Razor cannon | Heavy | 100m | –/–/6 | 1d10+8 R | 3 | 80 | Full | Razor Sharp, Scatter, Tearing |
+| Razor cannon | Heavy | 100m | –/–/6 | 1d10+8 R | 3 | 80 | Full | [Razor Sharp](../qualities/razor-sharp-quality.md), [Scatter](../qualities/scatter-quality.md), [Tearing](../qualities/tearing-quality.md) |
 
 ### Special rules
 

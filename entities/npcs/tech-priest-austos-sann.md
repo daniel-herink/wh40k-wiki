@@ -34,7 +34,7 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| [Las Carbine](../weapons/las-carbine.md) | 60m | S/2/– | 1d10+2 E | 0 | 40 | Full | Reliable |
-| [Laspistol](../weapons/laspistol.md) | 30m | S/–/– | 1d10+2 E | 0 | 30 | Full | Reliable |
+| [Las Carbine](../weapons/las-carbine.md) | 60m | S/2/– | 1d10+2 E | 0 | 40 | Full | [Reliable](../qualities/reliable-quality.md) |
+| [Laspistol](../weapons/laspistol.md) | 30m | S/–/– | 1d10+2 E | 0 | 30 | Full | [Reliable](../qualities/reliable-quality.md) |
 
 _Source: DH1 Book of Judgement, p. 138_

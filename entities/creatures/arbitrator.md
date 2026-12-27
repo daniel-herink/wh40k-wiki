@@ -50,9 +50,9 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| [Combat shotgun](../weapons/combat-shotgun.md) | 30m | S/3/– | 1d10+4 I | 0 | 18 | Full | Scatter |
+| [Combat shotgun](../weapons/combat-shotgun.md) | 30m | S/3/– | 1d10+4 I | 0 | 18 | Full | [Scatter](../qualities/scatter-quality.md) |
 | [hand cannon](../weapons/hand-cannon.md) | 35m | S/–/– | 1d10+4 I | 2 | 5 | 2 Full | — |
-| [shock maul](../weapons/shock-maul.md) | — | — | 1d10+3 I | — | — | — | Shocking |
+| [shock maul](../weapons/shock-maul.md) | — | — | 1d10+3 I | — | — | — | [Shocking](../qualities/shocking-quality.md) |
 
 _Source: DH1 Core Rulebook, p. 337_
 
@@ -88,13 +88,13 @@ _Source: DH1 Core Rulebook, p. 337_
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| Persecutor-pattern Combat Shotgun | 35m | S/3/– | 1d10+4 I | 0 | 20 | Full | Scatter |
-| [Power Maul](../weapons/power-maul.md) (High Setting) | — | — | 1d10+9 E | 4 | — | — | Power Field, Shocking |
-| [Power Maul](../weapons/power-maul.md) (Low Setting) | — | — | 1d10+5 E | 2 | — | — | Shocking |
+| Persecutor-pattern Combat Shotgun | 35m | S/3/– | 1d10+4 I | 0 | 20 | Full | [Scatter](../qualities/scatter-quality.md) |
+| [Power Maul](../weapons/power-maul.md) (High Setting) | — | — | 1d10+9 E | 4 | — | — | [Power Field](../qualities/power-field-quality.md), [Shocking](../qualities/shocking-quality.md) |
+| [Power Maul](../weapons/power-maul.md) (Low Setting) | — | — | 1d10+5 E | 2 | — | — | [Shocking](../qualities/shocking-quality.md) |
 
 #### Special rules
 
-**Suppression Shield:** Common equipment for the Adeptus Arbites, Suppression shields are massive ceramite slabs used both for defence and for striking. They count as a one handed melee weapon with the following profile—including the Arbitrator’s Strength bonus (1d10+3 E; Pen 0; Defensive, Recharge, Shocking). The shield has the Recharge Quality, since the shock-plate built into the centre takes a while to recharge. On rounds during which the shield is recharging, it loses the Shocking Quality and gains the Primitive Quality. A suppression shield requires one hand to use, and provides +4 APs to that arm and the torso of the wielder. It also includes a light source and a weapon lock clip, allowing the user to fire a shotgun one-handed without penalty.
+**Suppression Shield:** Common equipment for the Adeptus Arbites, Suppression shields are massive ceramite slabs used both for defence and for striking. They count as a one handed melee weapon with the following profile—including the Arbitrator’s Strength bonus (1d10+3 E; Pen 0; Defensive, Recharge, Shocking). The shield has the [Recharge](../qualities/recharge-quality.md) Quality, since the shock-plate built into the centre takes a while to recharge. On rounds during which the shield is recharging, it loses the [Shocking](../qualities/shocking-quality.md) Quality and gains the [Primitive](../qualities/primitive-quality.md) Quality. A suppression shield requires one hand to use, and provides +4 APs to that arm and the torso of the wielder. It also includes a light source and a weapon lock clip, allowing the user to fire a shotgun one-handed without penalty.
 
 _Source: RT Hostile Acquisitions, p. 84_
 
@@ -130,12 +130,12 @@ _Source: RT Hostile Acquisitions, p. 84_
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| Persecutor-pattern Combat Shotgun | 35m | S/3/– | 1d10+4 I | 0 | 20 | Full | Scatter |
-| [Shock Maul](../weapons/shock-maul.md) | — | — | 1d10+4 E | 0 | — | — | Shocking |
+| Persecutor-pattern Combat Shotgun | 35m | S/3/– | 1d10+4 I | 0 | 20 | Full | [Scatter](../qualities/scatter-quality.md) |
+| [Shock Maul](../weapons/shock-maul.md) | — | — | 1d10+4 E | 0 | — | — | [Shocking](../qualities/shocking-quality.md) |
 
 #### Special rules
 
-**Suppression Shield:** Common equipment for the Adeptus Arbites, Suppression shields are massive ceramite slabs used both for defence and for striking. They count as one handed melee weapons with the following profile—including the Arbitrator’s Strength bonus (1d10+3 E; Pen 0; Defensive, Recharge, Shocking). The shield has the Recharge Quality, since the shock-plate built into the centre takes a while to recharge. On rounds during which the shield is recharging, it loses the Shocking Quality and gains the Primitive Quality. A suppression shield requires one hand to use, and provides +4 APs to that arm and the torso of the wielder. It also includes a light source and a weapon lock clip, allowing the user to fire a shotgun one-handed without penalty.
+**Suppression Shield:** Common equipment for the Adeptus Arbites, Suppression shields are massive ceramite slabs used both for defence and for striking. They count as one handed melee weapons with the following profile—including the Arbitrator’s Strength bonus (1d10+3 E; Pen 0; Defensive, Recharge, Shocking). The shield has the [Recharge](../qualities/recharge-quality.md) Quality, since the shock-plate built into the centre takes a while to recharge. On rounds during which the shield is recharging, it loses the [Shocking](../qualities/shocking-quality.md) Quality and gains the [Primitive](../qualities/primitive-quality.md) Quality. A suppression shield requires one hand to use, and provides +4 APs to that arm and the torso of the wielder. It also includes a light source and a weapon lock clip, allowing the user to fire a shotgun one-handed without penalty.
 
 _Source: BC Hand of Corruption, p. 129_
 

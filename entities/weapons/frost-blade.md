@@ -3,7 +3,7 @@ title: "Frost Blade"
 slug: frost-blade
 type: weapon
 created: 2026-12-21
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dw]
 tags: [weapon, line-dw]
 sources:
@@ -17,7 +17,7 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DW Core Rulebook | 168 | official | Melee | – | – | 1d10+11 E | 9 | – | N/A | Balanced, Power Field, Tearing | 10 kg | 60 | Hero |
+| DW Core Rulebook | 168 | official | Melee | – | – | 1d10+11 E | 9 | – | N/A | [Balanced](../qualities/balanced-quality.md), [Power Field](../qualities/power-field-quality.md), [Tearing](../qualities/tearing-quality.md) | 10 kg | 60 | Hero |
 
 ## Description
 

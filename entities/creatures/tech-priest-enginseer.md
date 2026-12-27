@@ -3,7 +3,7 @@ title: "Tech-Priest Enginseer"
 slug: tech-priest-enginseer
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [ow]
 tags: [creature, people-of-the-imperium, line-ow]
 sources:
@@ -42,8 +42,8 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Laspistol](../weapons/laspistol.md) | Pistol | 30m | S/2/– | 1d10+2 E | 0 | 30 | Full | Reliable |
-| [Omnissian Axe](../weapons/omnissian-axe.md) | Melee | — | — | 1d10+8 E | 6 | — | — | Power Field, Unbalanced |
+| [Laspistol](../weapons/laspistol.md) | Pistol | 30m | S/2/– | 1d10+2 E | 0 | 30 | Full | [Reliable](../qualities/reliable-quality.md) |
+| [Omnissian Axe](../weapons/omnissian-axe.md) | Melee | — | — | 1d10+8 E | 6 | — | — | [Power Field](../qualities/power-field-quality.md), [Unbalanced](../qualities/unbalanced-quality.md) |
 
 _Source: OW No Surrender, p. 126_
 

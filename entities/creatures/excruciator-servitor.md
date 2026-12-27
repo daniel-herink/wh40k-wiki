@@ -36,7 +36,7 @@ sources:
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| Excruciatus Array | Melee | 1d5+8 R | 2 | Special, Tearing, Toxic |
+| Excruciatus Array | Melee | 1d5+8 R | 2 | Special, [Tearing](../qualities/tearing-quality.md), [Toxic](../qualities/toxic-quality.md) |
 
 ### Special rules
 

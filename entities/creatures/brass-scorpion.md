@@ -3,7 +3,7 @@ title: "Brass Scorpion"
 slug: brass-scorpion
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [creature, daemons-of-khorne, line-bc]
 sources:
@@ -40,10 +40,10 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| Crushing claws | Melee | — | — | 2d10+24 R | 8 | — | — | Tearing |
-| hellmaw cannons | Heavy | 30m | S/–/– | 1d10+6 E | 3 | — | — | Flame, Spray |
-| [demolisher cannon](../weapons/demolisher-cannon.md) | Heavy | 50m | S/–/– | 4d10+10 X | 8 | — | — | Blast [10], Concussive [3] |
-| scorpion cannon | Heavy | 180m | 3/6/10 | 2d10+5 E | 4 | — | — | Storm |
+| Crushing claws | Melee | — | — | 2d10+24 R | 8 | — | — | [Tearing](../qualities/tearing-quality.md) |
+| hellmaw cannons | Heavy | 30m | S/–/– | 1d10+6 E | 3 | — | — | [Flame](../qualities/flame-quality.md), [Spray](../qualities/spray-quality.md) |
+| [demolisher cannon](../weapons/demolisher-cannon.md) | Heavy | 50m | S/–/– | 4d10+10 X | 8 | — | — | [Blast](../qualities/blast-quality.md) [10], [Concussive](../qualities/concussive-quality.md) [3] |
+| scorpion cannon | Heavy | 180m | 3/6/10 | 2d10+5 E | 4 | — | — | [Storm](../qualities/storm-quality.md) |
 
 _Source: BC Tome of Blood, p. 118_
 

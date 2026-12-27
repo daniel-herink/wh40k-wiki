@@ -3,7 +3,7 @@ title: "Holocaust"
 slug: holocaust
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh1, rt, dh2]
 tags: [psychic-power, pyromancy, sanctic-daemonology, line-dh1, line-rt, line-dh2]
 sources:
@@ -54,6 +54,6 @@ Each round the psyker sustains Holocaust, he emits a psychic blast centred on hi
 
 | Attack type | Range | Damage | Pen | Special |
 |---|---|---|---|---|
-| [Psychic Blast](../psychic-rules/psychic-attacks.md#psychic-blast-dh2) | Self | 1d10 x PR (E) | 0 | Blast (PR), Flame, Warp Weapon |
+| [Psychic Blast](../psychic-rules/psychic-attacks.md#psychic-blast-dh2) | Self | 1d10 x PR (E) | 0 | [Blast](../qualities/blast-quality.md) (PR), [Flame](../qualities/flame-quality.md), [Warp Weapon](../qualities/warp-weapon-quality.md) |
 
 _Source: DH2 Enemies Beyond, p. 57_

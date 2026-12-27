@@ -37,9 +37,9 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| [Power sword](../weapons/power-sword.md) | — | — | 1d10+8 E | 6 | — | — | Balanced, Power Field |
-| Compact [Laspistol](../weapons/laspistol.md) | 15m | S/–/– | 1d10+1 E | — | 15 | Full | Reliable |
-| Digital Laser | 3m | S/–/– | 1d10+3 E | 7 | 1 | Full | Reliable |
+| [Power sword](../weapons/power-sword.md) | — | — | 1d10+8 E | 6 | — | — | [Balanced](../qualities/balanced-quality.md), [Power Field](../qualities/power-field-quality.md) |
+| Compact [Laspistol](../weapons/laspistol.md) | 15m | S/–/– | 1d10+1 E | — | 15 | Full | [Reliable](../qualities/reliable-quality.md) |
+| Digital Laser | 3m | S/–/– | 1d10+3 E | 7 | 1 | Full | [Reliable](../qualities/reliable-quality.md) |
 
 _Source: DW Rising Tempest, p. 118_
 

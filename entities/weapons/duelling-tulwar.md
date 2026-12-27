@@ -3,7 +3,7 @@ title: "Duelling Tulwar"
 slug: duelling-tulwar
 type: weapon
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dw]
 tags: [weapon, line-dw]
 sources:
@@ -17,7 +17,7 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Dam | Pen | Special | Wt | Req | Renown |
 |---|---|---|---|---|---|---|---|---|---|
-| DW First Founding | 100 | official | Melee | 1d10+2 R | 0 | Balanced, Primitive | 2 kg | 5 | — |
+| DW First Founding | 100 | official | Melee | 1d10+2 R | 0 | [Balanced](../qualities/balanced-quality.md), [Primitive](../qualities/primitive-quality.md) | 2 kg | 5 | — |
 
 ## Description
 

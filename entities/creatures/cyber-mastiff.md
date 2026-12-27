@@ -86,7 +86,7 @@ _Source: DH1 The Inquisitor's Handbook, p. 144_
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Bite | 1d10+4 R | 0 | Tearing |
+| Bite | 1d10+4 R | 0 | [Tearing](../qualities/tearing-quality.md) |
 
 _Source: BC Hand of Corruption, p. 130_
 

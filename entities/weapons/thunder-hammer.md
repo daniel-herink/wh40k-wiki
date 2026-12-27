@@ -3,7 +3,7 @@ title: "Thunder Hammer"
 slug: thunder-hammer
 type: weapon
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dh1, rt, dh2]
 tags: [weapon, line-dh1, line-rt, line-dh2]
 sources:
@@ -19,9 +19,9 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|
-| DH1 Daemon Hunter | 71 | official | Melee | — | 2d10+4 E | 10 | Power Field, Unwieldly | 18 kg | 5000 | Very Rare |
-| RT Into the Storm | 124 | official | Melee | — | 2d10+4 E | 10 | Power Field, Unwieldy | 15 kg | — | Very Rare |
-| DH2 Enemies Beyond | 43 | official | Melee | – | 2d10+4 E† | 10 | Concussive (2), Power Field, Unwieldy | 16 kg | — | Very Rare |
+| DH1 Daemon Hunter | 71 | official | Melee | — | 2d10+4 E | 10 | [Power Field](../qualities/power-field-quality.md), [Unwieldly](../qualities/unwieldy-quality.md) | 18 kg | 5000 | Very Rare |
+| RT Into the Storm | 124 | official | Melee | — | 2d10+4 E | 10 | [Power Field](../qualities/power-field-quality.md), [Unwieldy](../qualities/unwieldy-quality.md) | 15 kg | — | Very Rare |
+| DH2 Enemies Beyond | 43 | official | Melee | – | 2d10+4 E† | 10 | [Concussive](../qualities/concussive-quality.md) (2), [Power Field](../qualities/power-field-quality.md), [Unwieldy](../qualities/unwieldy-quality.md) | 16 kg | — | Very Rare |
 
 ## Description
 

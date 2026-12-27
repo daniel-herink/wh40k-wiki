@@ -33,15 +33,15 @@ sources:
 
 **Talents:** [Air of Authority](../talents/air-of-authority.md), [Decadence](../talents/decadence.md), [Foresight](../talents/foresight.md), [Good Reputation](../talents/good-reputation.md) (Ecclesiarchy, Government, Nobility), [Jaded](../talents/jaded.md), [Light Sleeper](../talents/light-sleeper.md), Master and Commander, [Master Orator](../talents/master-orator.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Universal), [Nerves of Steel](../talents/nerves-of-steel.md), [Peer](../talents/peer.md) (Academics, Administratum, Ecclesiarchy, Government, Nobility), [Pistol Weapon Training](../talents/pistol-weapon-training.md) (Universal), [Quick Draw](../talents/quick-draw.md), [Renowned Warrant](../talents/renowned-warrant.md), [Talented](../talents/talented.md) (Barter, Charm, Commerce, Evaluate), [Touched by the Fates](../talents/touched-by-the-fates.md)
 
-**Armour:** Best-Craftsmanship Enforcer Light Carapace (Arms 6, Body 6, Legs 6)
+**Armour:** [Best-Craftsmanship](../qualities/craftsmanship.md) Enforcer Light Carapace (Arms 6, Body 6, Legs 6)
 
 **Gear:** Micro-bead, Voidsuit, Wardrobe of fine clothing, Dress Uniform, Working Uniform, Charm, Filtration Plugs, Auto quill, Data-Slate, Multicompass
 
-**Weapons:** Reliant—Best Craftsmanship Archeotech Laspistol, two spare clips, Best Craftsmanship Power Maul
+**Weapons:** Reliant—[Best Craftsmanship](../qualities/craftsmanship.md) Archeotech Laspistol, two spare clips, Best Craftsmanship Power Maul
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| Reliant—Best Craftsmanship Archeotech [Laspistol](../weapons/laspistol.md) | 90m | S/3/– | 1d10+3 E | 2 | 70 | Full | Accurate, Reliable, Never Jams |
+| Reliant—Best Craftsmanship Archeotech [Laspistol](../weapons/laspistol.md) | 90m | S/3/– | 1d10+3 E | 2 | 70 | Full | [Accurate](../qualities/accurate-quality.md), [Reliable](../qualities/reliable-quality.md), Never Jams |
 | spare clips, Best Craftsmanship Power Maul | — | — | — | 2 or Pen 6 | — | — | 1d10+5 E or 1d10+9 E, Shocking or Shocking and Power Field |
 
 ### Special rules

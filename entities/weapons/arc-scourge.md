@@ -3,7 +3,7 @@ title: "Arc Scourge"
 slug: arc-scourge
 type: weapon
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt]
 tags: [weapon, line-rt, fan-made]
 authority: fan
@@ -20,7 +20,7 @@ class: ["Melee"]
 
 | Source | Page | Authority | Mode | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT The Fringe is Yours | 124 | fan | – | Melee | – | – | 1d10+2E | 12 | – | – | Power Field, Armorbane, Concussive, Flexible | Extremely Rare |
+| RT The Fringe is Yours | 124 | fan | – | Melee | – | – | 1d10+2E | 12 | – | – | [Power Field](../qualities/power-field-quality.md), [Armorbane](../qualities/armorbane-quality.md), [Concussive](../qualities/concussive-quality.md), [Flexible](../qualities/flexible-quality.md) | Extremely Rare |
 
 ## Description
 

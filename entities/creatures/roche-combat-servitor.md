@@ -38,6 +38,6 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| [Chain Swords](../weapons/chainsword.md) | 1d10+2 R | 2 | Balanced, Tearing |
+| [Chain Swords](../weapons/chainsword.md) | 1d10+2 R | 2 | [Balanced](../qualities/balanced-quality.md), [Tearing](../qualities/tearing-quality.md) |
 
 _Source: DH1 Book of Judgement, p. 139_

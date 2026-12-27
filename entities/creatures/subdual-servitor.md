@@ -38,8 +38,8 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| Integral Subdual Webber | Basic | 50m | S/–/– | — | 0 | 6 | 2 Full | Blast (3), Snare (2) |
-| Implanted Subdual Claw | Melee | — | — | 1d10+10 (R) | 0 | — | — | Concussive (0) |
+| Integral Subdual Webber | Basic | 50m | S/–/– | — | 0 | 6 | 2 Full | [Blast](../qualities/blast-quality.md) (3), [Snare](../qualities/snare-quality.md) (2) |
+| Implanted Subdual Claw | Melee | — | — | 1d10+10 (R) | 0 | — | — | [Concussive](../qualities/concussive-quality.md) (0) |
 
 ### Special rules
 

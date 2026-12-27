@@ -157,7 +157,7 @@ sources:
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|
-| DH2 Enemies Beyond | 42 | official | Thrown | SBx3 | 1d10+4 X | 4 | Blast (3), Crippling (2), Tainted | 0.5 kg | Extremely Rare |
+| DH2 Enemies Beyond | 42 | official | Thrown | SBx3 | 1d10+4 X | 4 | [Blast](../qualities/blast-quality.md) (3), [Crippling](../qualities/crippling-quality.md) (2), [Tainted](../qualities/tainted-quality.md) | 0.5 kg | Extremely Rare |
 
 ### Description
 
@@ -169,7 +169,7 @@ _Source: DH2 Enemies Beyond, p. 41_
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|
-| RT Hostile Acquisitions | 53 | official | Thrown | SBx3 | 1d10+6 E | 0 | Blast (4) | 1 kg | Near-Unique |
+| RT Hostile Acquisitions | 53 | official | Thrown | SBx3 | 1d10+6 E | 0 | [Blast](../qualities/blast-quality.md) (4) | 1 kg | Near-Unique |
 
 ### Description
 
@@ -181,7 +181,7 @@ _Source: RT Hostile Acquisitions, p. 53 (described under “Stryxis Aetherflare�
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|
-| DH1 The Lost Dataslate (The Lathe Worlds Companion) | 9 | official | — | — | 1d10+2 X | 0 | Blast (8), Tearing, † | 3 kg | 200 | Rare |
+| DH1 The Lost Dataslate (The Lathe Worlds Companion) | 9 | official | — | — | 1d10+2 X | 0 | [Blast](../qualities/blast-quality.md) (8), [Tearing](../qualities/tearing-quality.md), † | 3 kg | 200 | Rare |
 
 ### Description
 
@@ -201,8 +201,8 @@ _Source: DH1 The Lost Dataslate (The Lathe Worlds Companion), p. 10_
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|
-| RT Core Rulebook (as “Anti-Plant”) | 128 | official | Thrown | SBx3 | 3d10 E† | 0 | Blast (3) | 0.5 kg | Very Rare |
-| OW Core Rulebook | 184 | official | Thrown | SBx3 | 3d10 E† | 0 | Blast (3) | 0.5 kg | Scarce |
+| RT Core Rulebook (as “Anti-Plant”) | 128 | official | Thrown | SBx3 | 3d10 E† | 0 | [Blast](../qualities/blast-quality.md) (3) | 0.5 kg | Very Rare |
+| OW Core Rulebook | 184 | official | Thrown | SBx3 | 3d10 E† | 0 | [Blast](../qualities/blast-quality.md) (3) | 0.5 kg | Scarce |
 
 ### Description
 
@@ -221,7 +221,7 @@ Same text in: OW Core Rulebook p. 183.
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|
-| OW Core Rulebook | 184 | official | — | — | 3d10 E† | 0 | Blast (5) | 1 kg | Rare |
+| OW Core Rulebook | 184 | official | — | — | 3d10 E† | 0 | [Blast](../qualities/blast-quality.md) (5) | 1 kg | Rare |
 
 ### Description
 
@@ -241,7 +241,7 @@ _Source: OW Core Rulebook, p. 183 (described under “Anti-plant”)_
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Req | Renown |
 |---|---|---|---|---|---|---|---|---|---|---|
-| DW Rites of Battle | 148 | official | Thrown | SBx3 | 3d10 E* | 0 | Blast (3) | 0.5 kg | 18 | — |
+| DW Rites of Battle | 148 | official | Thrown | SBx3 | 3d10 E* | 0 | [Blast](../qualities/blast-quality.md) (3) | 0.5 kg | 18 | — |
 
 ### Description
 
@@ -257,7 +257,7 @@ _Source: DW Rites of Battle, p. 137 (described under “Astartes Anti-plant Gren
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Req | Renown |
 |---|---|---|---|---|---|---|---|---|---|---|
-| DW Rites of Battle | 148 | official | — | — | 5d10 E* | 0 | Blast (5) | 1 kg | 25 | — |
+| DW Rites of Battle | 148 | official | — | — | 5d10 E* | 0 | [Blast](../qualities/blast-quality.md) (5) | 1 kg | 25 | — |
 
 ### Description
 
@@ -273,7 +273,7 @@ _Source: DW Rites of Battle, p. 137 (described under “Astartes Anti-plant Gren
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Req | Renown |
 |---|---|---|---|---|---|---|---|---|---|---|
-| DW Core Rulebook | 151 | official | Thrown | SBx3 | – | 0 | Smoke | 0.8 kg | 10 | – |
+| DW Core Rulebook | 151 | official | Thrown | SBx3 | – | 0 | [Smoke](../qualities/smoke-quality.md) | 0.8 kg | 10 | – |
 
 ### Description
 
@@ -285,9 +285,9 @@ _Source: DW Core Rulebook, p. 151_
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability | Req | Renown |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| DW Core Rulebook | 151 | official | Thrown | SBx3 | 2d10 X | 0 | Blast (5) | 0.8 kg | — | 1† | – |
-| DW Final Sanction (as “Frag Grenade”) | 20 | official | — | SB x 3 | 2d10 | 0 | Blast (5) | — | — | — | — |
-| BC Core Rulebook (as “Legion Frag Grenade”) | 160 | official | Thrown | SBx3 | 2d10+2 X | 0 | Blast (4) | .7 kg | Scarce | — | — |
+| DW Core Rulebook | 151 | official | Thrown | SBx3 | 2d10 X | 0 | [Blast](../qualities/blast-quality.md) (5) | 0.8 kg | — | 1† | – |
+| DW Final Sanction (as “Frag Grenade”) | 20 | official | — | SB x 3 | 2d10 | 0 | [Blast](../qualities/blast-quality.md) (5) | — | — | — | — |
+| BC Core Rulebook (as “Legion Frag Grenade”) | 160 | official | Thrown | SBx3 | 2d10+2 X | 0 | [Blast](../qualities/blast-quality.md) (4) | .7 kg | Scarce | — | — |
 
 ### Description
 
@@ -317,7 +317,7 @@ _Source: BC Core Rulebook, p. 160_
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Req | Renown |
 |---|---|---|---|---|---|---|---|---|---|---|
-| DW Core Rulebook | 151 | official | – | – | 2d10 X | 4 | Blast (8), Devastating (1) | 2 kg | 5† | – |
+| DW Core Rulebook | 151 | official | – | – | 2d10 X | 4 | [Blast](../qualities/blast-quality.md) (8), [Devastating](../qualities/devastating-quality.md) (1) | 2 kg | 5† | – |
 
 ### Description
 
@@ -333,7 +333,7 @@ _Source: DW Core Rulebook, p. 151 (described under “Astartes Frag Grenades and
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Req | Renown |
 |---|---|---|---|---|---|---|---|---|---|---|
-| DW Core Rulebook | 151 | official | Thrown | SBx3 | 1d10+4 E | 0 | Blast (3) | 1 kg | 15 | – |
+| DW Core Rulebook | 151 | official | Thrown | SBx3 | 1d10+4 E | 0 | [Blast](../qualities/blast-quality.md) (3) | 1 kg | 15 | – |
 
 ### Description
 
@@ -345,7 +345,7 @@ _Source: DW Core Rulebook, p. 151 (described under “Astartes Incendiary Grenad
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Req | Renown |
 |---|---|---|---|---|---|---|---|---|---|---|
-| DW Core Rulebook | 151 | official | – | – | 1d10+3 E | 0 | Blast (5) | 2 kg | 15 | – |
+| DW Core Rulebook | 151 | official | – | – | 1d10+3 E | 0 | [Blast](../qualities/blast-quality.md) (5) | 2 kg | 15 | – |
 
 ### Description
 
@@ -389,7 +389,7 @@ _Source: BC Core Rulebook, p. 161_
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Req | Renown |
 |---|---|---|---|---|---|---|---|---|---|---|
-| DW Core Rulebook | 151 | official | – | – | 4d10+6 X | 10 | Blast (1) | 2 kg | 5† | – |
+| DW Core Rulebook | 151 | official | – | – | 4d10+6 X | 10 | [Blast](../qualities/blast-quality.md) (1) | 2 kg | 5† | – |
 
 ### Description
 
@@ -405,7 +405,7 @@ _Source: DW Core Rulebook, p. 151 (described under “Astartes Krak Grenades and
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Req | Renown |
 |---|---|---|---|---|---|---|---|---|---|---|
-| DW Core Rulebook | 151 | official | Thrown | SBx3 | 1d10 E | 0 | Blast (3) | 0.8 kg | 15 | – |
+| DW Core Rulebook | 151 | official | Thrown | SBx3 | 1d10 E | 0 | [Blast](../qualities/blast-quality.md) (3) | 0.8 kg | 15 | – |
 
 ### Description
 
@@ -417,7 +417,7 @@ _Source: DW Core Rulebook, p. 152_
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Req | Renown |
 |---|---|---|---|---|---|---|---|---|---|---|
-| DW Core Rulebook | 151 | official | Thrown | SBx3 | 1d10+12 E | 8 | Blast (1), Special, Volatile | 2 kg | 20 | Distinguished |
+| DW Core Rulebook | 151 | official | Thrown | SBx3 | 1d10+12 E | 8 | [Blast](../qualities/blast-quality.md) (1), Special, [Volatile](../qualities/volatile-quality.md) | 2 kg | 20 | Distinguished |
 
 ### Description
 
@@ -429,7 +429,7 @@ _Source: DW Core Rulebook, p. 152_
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Req | Renown |
 |---|---|---|---|---|---|---|---|---|---|---|
-| DW Core Rulebook | 151 | official | – | – | 2d10+12 E | 12 | Blast (3), Special, Volatile | 3 kg | 25 | Distinguished |
+| DW Core Rulebook | 151 | official | – | – | 2d10+12 E | 12 | [Blast](../qualities/blast-quality.md) (3), Special, [Volatile](../qualities/volatile-quality.md) | 3 kg | 25 | Distinguished |
 
 ### Description
 
@@ -453,7 +453,7 @@ _Source: DW Core Rulebook, p. 152_
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Req | Renown |
 |---|---|---|---|---|---|---|---|---|---|---|
-| DW Core Rulebook | 151 | official | Thrown | SBx3 | – | 0 | Blast (5) | 0.8 kg | 10 | – |
+| DW Core Rulebook | 151 | official | Thrown | SBx3 | – | 0 | [Blast](../qualities/blast-quality.md) (5) | 0.8 kg | 10 | – |
 
 ### Description
 
@@ -465,8 +465,8 @@ _Source: DW Core Rulebook, p. 152_
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|
-| DW Mark of the Xenos (as “Blight Grenades”) | 127 | official | Thrown | SBx3 | 3d10+5 I | 0 | Blast (), Devastating (3), Toxic† | — | — |
-| BC Core Rulebook | 160 | official | Thrown | SBx3 | 2d10 E | 0 | Toxic (2), Blast (6) | .5 kg | Scarce |
+| DW Mark of the Xenos (as “Blight Grenades”) | 127 | official | Thrown | SBx3 | 3d10+5 I | 0 | [Blast](../qualities/blast-quality.md) (), [Devastating](../qualities/devastating-quality.md) (3), [Toxic](../qualities/toxic-quality.md)† | — | — |
+| BC Core Rulebook | 160 | official | Thrown | SBx3 | 2d10 E | 0 | [Toxic](../qualities/toxic-quality.md) (2), [Blast](../qualities/blast-quality.md) (6) | .5 kg | Scarce |
 
 ### Description
 
@@ -476,7 +476,7 @@ _Source: DW Mark of the Xenos, p. 127_
 
 #### Black Crusade
 
-Most commonly created using radioactive or biological waste, a Blight Grenade is a crude but deadly grenade which can poison an area and everything within it. These weapons are particularly popular amongst the followers of Nurgle, who delight in the use of poisons and contamination. These weapons ignore armour unless it is environmentally sealed. When used the cloud of noxious fumes and poisons remains in effect for 1d10 Rounds. Anyone entering the blast area takes 1d10 Energy damage with the Toxic Quality. Again, this damage ignores armour unless environmentally sealed.
+Most commonly created using radioactive or biological waste, a Blight Grenade is a crude but deadly grenade which can poison an area and everything within it. These weapons are particularly popular amongst the followers of Nurgle, who delight in the use of poisons and contamination. These weapons ignore armour unless it is environmentally sealed. When used the cloud of noxious fumes and poisons remains in effect for 1d10 Rounds. Anyone entering the blast area takes 1d10 Energy damage with the [Toxic](../qualities/toxic-quality.md) Quality. Again, this damage ignores armour unless environmentally sealed.
 
 _Source: BC Core Rulebook, p. 160_
 
@@ -484,10 +484,10 @@ _Source: BC Core Rulebook, p. 160_
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|
-| DH1 Core Rulebook (as “Blind”) | 132 | official | Thrown | SB×3 | — | 0 | Smoke | 0.5 kg | 25 | Scarce |
-| RT Core Rulebook (as “Blind”) | 128 | official | Thrown | SBx3 | — | 0 | Smoke | 0.5 kg | — | Rare |
-| OW Core Rulebook | 184 | official | Thrown | SBx3 | 2d10 E | 0 | Smoke (3) | 0.5 kg | — | Scarce |
-| DH2 Core Rulebook | 158 | official | Thrown | SBx3 | — | 0 | Smoke (2) | 0.5 kg | — | Scarce |
+| DH1 Core Rulebook (as “Blind”) | 132 | official | Thrown | SB×3 | — | 0 | [Smoke](../qualities/smoke-quality.md) | 0.5 kg | 25 | Scarce |
+| RT Core Rulebook (as “Blind”) | 128 | official | Thrown | SBx3 | — | 0 | [Smoke](../qualities/smoke-quality.md) | 0.5 kg | — | Rare |
+| OW Core Rulebook | 184 | official | Thrown | SBx3 | 2d10 E | 0 | [Smoke](../qualities/smoke-quality.md) (3) | 0.5 kg | — | Scarce |
+| DH2 Core Rulebook | 158 | official | Thrown | SBx3 | — | 0 | [Smoke](../qualities/smoke-quality.md) (2) | 0.5 kg | — | Scarce |
 
 ### Description
 
@@ -521,7 +521,7 @@ _Source: DH2 Core Rulebook, p. 158_
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|
-| OW Core Rulebook | 184 | official | — | — | 2d10 E | 0 | Smoke (6) | 1 kg | Rare |
+| OW Core Rulebook | 184 | official | — | — | 2d10 E | 0 | [Smoke](../qualities/smoke-quality.md) (6) | 1 kg | Rare |
 
 ### Description
 
@@ -541,7 +541,7 @@ _Source: OW Core Rulebook, p. 183 (described under “Blind”)_
 
 ### Description
 
-This poisonous gas attacks the nervous system, causing terrible burning sensations and convulsive paralysis which are both extremely painful and potentially lethal. Anyone within 10 metres of a detonating Bloodfire grenade must pass a Difficult (–10) Toughness Test or suffer 1d10+3 damage (this damage also has the Toxic quality), bypassing armour and Toughness. Respirators and sealed armour provide a +20 bonus to this Test. This grenade may be thrown, or fired from a grenade launcher.
+This poisonous gas attacks the nervous system, causing terrible burning sensations and convulsive paralysis which are both extremely painful and potentially lethal. Anyone within 10 metres of a detonating Bloodfire grenade must pass a Difficult (–10) Toughness Test or suffer 1d10+3 damage (this damage also has the [Toxic](../qualities/toxic-quality.md) quality), bypassing armour and Toughness. Respirators and sealed armour provide a +20 bonus to this Test. This grenade may be thrown, or fired from a grenade launcher.
 
 _Source: RT Into the Storm, p. 117_
 
@@ -549,7 +549,7 @@ _Source: RT Into the Storm, p. 117_
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|
-| RT Into the Storm | 144 | official | Thrown | 3d10m | 4d10+5 | 0 | Accurate, Blast (1d5) | 5 kg | Extremely Rare/Rare |
+| RT Into the Storm | 144 | official | Thrown | 3d10m | 4d10+5 | 0 | [Accurate](../qualities/accurate-quality.md), [Blast](../qualities/blast-quality.md) (1d5) | 5 kg | Extremely Rare/Rare |
 
 ### Description
 
@@ -561,7 +561,7 @@ _Source: RT Into the Storm, p. 144_
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|
-| BC Tome of Blood | 84 | official | Thrown | SBx3 | 1d10+5 R | 0 | Blast (4), Crippling (1), Devastating (1), Living Weapon††, Primitive (7) | 1 kg | Scarce |
+| BC Tome of Blood | 84 | official | Thrown | SBx3 | 1d10+5 R | 0 | [Blast](../qualities/blast-quality.md) (4), [Crippling](../qualities/crippling-quality.md) (1), [Devastating](../qualities/devastating-quality.md) (1), Living Weapon††, [Primitive](../qualities/primitive-quality.md) (7) | 1 kg | Scarce |
 
 ### Description
 
@@ -571,14 +571,14 @@ _Source: BC Tome of Blood, p. 82_
 
 ### Table notes
 
-- †Any Ork weapons in the hands of a non-Ork also gains the Unreliable Quality. (BC Tome of Blood, p. 84)
+- †Any Ork weapons in the hands of a non-Ork also gains the [Unreliable](../qualities/unreliable-quality.md) Quality. (BC Tome of Blood, p. 84)
 - ††Living Weapons inflict one additional hit for each Degree of Success on the attack roll. (BC Tome of Blood, p. 84)
 
 ## Cataclysmus Device
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|
-| DH1 The Lost Dataslate (The Lathe Worlds Companion) | 9 | official | Thrown | SBx3 | 4d10+20 X | 12 | Blast (12), † | 1 kg | 1000 | Near Unqiue |
+| DH1 The Lost Dataslate (The Lathe Worlds Companion) | 9 | official | Thrown | SBx3 | 4d10+20 X | 12 | [Blast](../qualities/blast-quality.md) (12), † | 1 kg | 1000 | Near Unqiue |
 
 ### Description
 
@@ -606,7 +606,7 @@ _Source: RT Into the Storm, p. 117_
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|
-| DH2 Core Rulebook | 158 | official | Thrown | SBx3 | Special | 0 | Blast (3) | 0.5 kg | Scarce |
+| DH2 Core Rulebook | 158 | official | Thrown | SBx3 | Special | 0 | [Blast](../qualities/blast-quality.md) (3) | 0.5 kg | Scarce |
 
 ### Description
 
@@ -618,7 +618,7 @@ _Source: DH2 Core Rulebook, p. 158 (described under “Choke”)_
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Req | Renown |
 |---|---|---|---|---|---|---|---|---|---|---|
-| DW Rites of Battle | 148 | official | Thrown | SBx3 | 4d10 I | 3 | Concussive, Blast (3) | 0.5 kg | 18 | — |
+| DW Rites of Battle | 148 | official | Thrown | SBx3 | 4d10 I | 3 | [Concussive](../qualities/concussive-quality.md), [Blast](../qualities/blast-quality.md) (3) | 0.5 kg | 18 | — |
 
 ### Description
 
@@ -630,7 +630,7 @@ _Source: DW Rites of Battle, p. 137 (described under “Concussion Grenades & Mi
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Req | Renown |
 |---|---|---|---|---|---|---|---|---|---|---|
-| DW Rites of Battle | 148 | official | — | — | 6d10 I | 5 | Concussive, Blast (5) | 1 kg | 20 | — |
+| DW Rites of Battle | 148 | official | — | — | 6d10 I | 5 | [Concussive](../qualities/concussive-quality.md), [Blast](../qualities/blast-quality.md) (5) | 1 kg | 20 | — |
 
 ### Description
 
@@ -642,7 +642,7 @@ _Source: DW Rites of Battle, p. 137 (described under “Concussion Grenades & Mi
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Req | Renown |
 |---|---|---|---|---|---|---|---|---|---|---|
-| DW Rites of Battle | 148 | official | Thrown | SBx3 | Special | 3 | Blast (3) | 0.5 kg | 18 | — |
+| DW Rites of Battle | 148 | official | Thrown | SBx3 | Special | 3 | [Blast](../qualities/blast-quality.md) (3) | 0.5 kg | 18 | — |
 
 ### Description
 
@@ -654,7 +654,7 @@ _Source: DW Rites of Battle, p. 137_
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|
-| RT Faith and Coin | 87 | official | — | — | 5d10+10 X | 1 | Blast (15) | 1 kg | Near Unique |
+| RT Faith and Coin | 87 | official | — | — | 5d10+10 X | 1 | [Blast](../qualities/blast-quality.md) (15) | 1 kg | Near Unique |
 
 ### Description
 
@@ -681,7 +681,7 @@ _Source: DH1 The Inquisitor's Handbook, p. 179 (described under “Det-Cord and 
 
 #### Rogue Trader
 
-The two most common types of explosives timer used in the Imperial Guard due to their reliability and simplicity, often used in conjunction with tube-charges. The delay is set by either pealing back the tape or cutting the cord to the desired length. Both can be used as a low-grade explosive material in an emergency as well, inflicting 1d5 X Damage per kilogram used, and a blast radius of five metres per their weight in kilograms. Best Craftsmanship Detcord does 1d5+1 X damage, instead.
+The two most common types of explosives timer used in the Imperial Guard due to their reliability and simplicity, often used in conjunction with tube-charges. The delay is set by either pealing back the tape or cutting the cord to the desired length. Both can be used as a low-grade explosive material in an emergency as well, inflicting 1d5 X Damage per kilogram used, and a blast radius of five metres per their weight in kilograms. [Best Craftsmanship](../qualities/craftsmanship.md) Detcord does 1d5+1 X damage, instead.
 
 _Source: RT Into the Storm, p. 136_
 
@@ -695,7 +695,7 @@ _Source: RT Into the Storm, p. 136_
 
 ### Description
 
-For when that bunker really needs to go, the Eldar use their Melta Bombs. They lack the power of Imperial versions but have an outward blast. They have a range of SBx2, and deal 5d10+10E Pen 10 with the Blast (2) quality.
+For when that bunker really needs to go, the Eldar use their Melta Bombs. They lack the power of Imperial versions but have an outward blast. They have a range of SBx2, and deal 5d10+10E Pen 10 with the [Blast](../qualities/blast-quality.md) (2) quality.
 
 _Source: RT Fear and Loathing 1.5.2, p. 89 (fan) (described under “Melta Bomb”)_
 
@@ -703,9 +703,9 @@ _Source: RT Fear and Loathing 1.5.2, p. 89 (fan) (described under “Melta Bomb�
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|
-| RT The Soul Reaver | 110 | official | Thrown | SBx3 | 1d10+6 E | 4 | Blast (4), Shocking | 0.5 kg | Common |
-| DH2 Enemies Without | 48 | official | Thrown | SBx3 | 1d10+8 E | 8 | Blast (4), Shocking | 0.5 kg | Very Rare |
-| RT Eldar Character Guide | 54 | fan | Thrown | SBx3 | 1d10+6 E | 4 | Blast 4, Shocking | 0.5 kg | Common |
+| RT The Soul Reaver | 110 | official | Thrown | SBx3 | 1d10+6 E | 4 | [Blast](../qualities/blast-quality.md) (4), [Shocking](../qualities/shocking-quality.md) | 0.5 kg | Common |
+| DH2 Enemies Without | 48 | official | Thrown | SBx3 | 1d10+8 E | 8 | [Blast](../qualities/blast-quality.md) (4), [Shocking](../qualities/shocking-quality.md) | 0.5 kg | Very Rare |
+| RT Eldar Character Guide | 54 | fan | Thrown | SBx3 | 1d10+6 E | 4 | [Blast](../qualities/blast-quality.md) 4, [Shocking](../qualities/shocking-quality.md) | 0.5 kg | Common |
 | RT Fear and Loathing 1.5.2 (as “Plasma Grenades”) | 89 | fan | — | — | — | — | — | — | Common |
 
 ### Description
@@ -724,7 +724,7 @@ _Source: DH2 Enemies Without, p. 47_
 
 #### Rogue Trader – Fear and Loathing 1.5.2 (fan)
 
-These grenades pack a punch equivalent to Imperial Frag grenades. They have a range of SBx3, and deal 1d10+6E Pen 4 with the Blast (4) and Shocking qualities. They have an Availability of Common.
+These grenades pack a punch equivalent to Imperial Frag grenades. They have a range of SBx3, and deal 1d10+6E Pen 4 with the [Blast](../qualities/blast-quality.md) (4) and [Shocking](../qualities/shocking-quality.md) qualities. They have an Availability of Common.
 
 _Source: RT Fear and Loathing 1.5.2, p. 89 (fan)_
 
@@ -734,7 +734,7 @@ _Source: RT Fear and Loathing 1.5.2, p. 89 (fan)_
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Availability |
 |---|---|---|---|---|---|---|---|---|
-| RT The Fringe is Yours | 149 | fan | Missile | 200m | 1d10+3E | 6 | Blast (10), Haywire | Very Rare |
+| RT The Fringe is Yours | 149 | fan | Missile | 200m | 1d10+3E | 6 | [Blast](../qualities/blast-quality.md) (10), [Haywire](../qualities/haywire-quality.md) | Very Rare |
 
 ### Description
 
@@ -746,7 +746,7 @@ _Source: RT The Fringe is Yours, p. 150 (fan)_
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Req | Renown |
 |---|---|---|---|---|---|---|---|---|---|---|
-| DW Core Rulebook | 151 | official | Thrown | SBx3 | – | 0 | Haywire (3) | 0.5 kg | 30 | Respected |
+| DW Core Rulebook | 151 | official | Thrown | SBx3 | – | 0 | [Haywire](../qualities/haywire-quality.md) (3) | 0.5 kg | 30 | Respected |
 
 ### Description
 
@@ -758,7 +758,7 @@ _Source: DW Core Rulebook, p. 152_
 
 | Source | Page | Authority | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|
-| DH1 The Lost Dataslate (The Lathe Worlds Companion) | 9 | official | Haywire (6) | 5 kg | 1150 | Very Rare |
+| DH1 The Lost Dataslate (The Lathe Worlds Companion) | 9 | official | [Haywire](../qualities/haywire-quality.md) (6) | 5 kg | 1150 | Very Rare |
 
 ### Description
 
@@ -774,8 +774,8 @@ _Source: DH1 The Lost Dataslate (The Lathe Worlds Companion), p. 10_
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|
-| RT Core Rulebook | 128 | official | Thrown | SBx3 | 4d10+4 R | 6 | Blast (1), Tearing | 0.5 kg | Extremely Rare |
-| RT Eldar Character Guide (as “Xenofilament Grenade”) | 54 | fan | Thrown | SBx3 | 4d10+4 R | 6 | Blast 1, Tearing | 0.5 kg | Extremely Rare |
+| RT Core Rulebook | 128 | official | Thrown | SBx3 | 4d10+4 R | 6 | [Blast](../qualities/blast-quality.md) (1), [Tearing](../qualities/tearing-quality.md) | 0.5 kg | Extremely Rare |
+| RT Eldar Character Guide (as “Xenofilament Grenade”) | 54 | fan | Thrown | SBx3 | 4d10+4 R | 6 | [Blast](../qualities/blast-quality.md) 1, [Tearing](../qualities/tearing-quality.md) | 0.5 kg | Extremely Rare |
 
 ### Description
 
@@ -793,9 +793,9 @@ _Source: RT Eldar Character Guide, p. 47 (fan)_
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|
-| DH1 Core Rulebook | 132 | official | Thrown | SB×3 | 1d10+3 E | 6 | Blast (3) | 0.5 kg | 5 | Plentiful |
-| OW Core Rulebook (as “Fire Bomb Grenade”) | 184 | official | Thrown | SBx3 | 1d10+3 E | 6 | Blast (3), Flame | 0.5 kg | — | Plentiful |
-| DH2 Core Rulebook | 158 | official | Thrown | SBx3 | 1d10+2 E | 0 | Blast (2), Flame | 0.5 kg | — | Plentiful |
+| DH1 Core Rulebook | 132 | official | Thrown | SB×3 | 1d10+3 E | 6 | [Blast](../qualities/blast-quality.md) (3) | 0.5 kg | 5 | Plentiful |
+| OW Core Rulebook (as “Fire Bomb Grenade”) | 184 | official | Thrown | SBx3 | 1d10+3 E | 6 | [Blast](../qualities/blast-quality.md) (3), [Flame](../qualities/flame-quality.md) | 0.5 kg | — | Plentiful |
+| DH2 Core Rulebook | 158 | official | Thrown | SBx3 | 1d10+2 E | 0 | [Blast](../qualities/blast-quality.md) (2), [Flame](../qualities/flame-quality.md) | 0.5 kg | — | Plentiful |
 
 ### Description
 
@@ -825,11 +825,11 @@ _Source: DH2 Core Rulebook, p. 158_
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|
-| BC Tome of Decay | 45 | official | Thrown | SBx3 | 2d10 X | 6 | Blast (3), Corrosive, Smoke (6), Toxic (3) | 1.5 kg | Extremely Rare |
+| BC Tome of Decay | 45 | official | Thrown | SBx3 | 2d10 X | 6 | [Blast](../qualities/blast-quality.md) (3), [Corrosive](../qualities/corrosive-quality.md), [Smoke](../qualities/smoke-quality.md) (6), [Toxic](../qualities/toxic-quality.md) (3) | 1.5 kg | Extremely Rare |
 
 ### Description
 
-As lethal to create as they are to use, Foulswarm Grenades contain a foul concoction whose true nature is known only to the most pox-blessed Plaguemeisters of the Screaming Vortex. Sealed with wicked alchemy and fell curses of rot, these weapons produce an acrid, seething haze upon detonation that drifts outward like a ravenous cloud of flies, inexorably enveloping and putrefying everything it touches. Whenever a creature begins its Turn in the cloud of smoke created by the Smoke Quality of a Foulswarm Grenade, it suffers a single automatic hit that inflicts 2d10 Impact Damage with the Corrosive and Toxic (3) Qualities.
+As lethal to create as they are to use, Foulswarm Grenades contain a foul concoction whose true nature is known only to the most pox-blessed Plaguemeisters of the Screaming Vortex. Sealed with wicked alchemy and fell curses of rot, these weapons produce an acrid, seething haze upon detonation that drifts outward like a ravenous cloud of flies, inexorably enveloping and putrefying everything it touches. Whenever a creature begins its Turn in the cloud of smoke created by the [Smoke](../qualities/smoke-quality.md) Quality of a Foulswarm Grenade, it suffers a single automatic hit that inflicts 2d10 Impact Damage with the [Corrosive](../qualities/corrosive-quality.md) and [Toxic](../qualities/toxic-quality.md) (3) Qualities.
 
 _Source: BC Tome of Decay, p. 45_
 
@@ -841,11 +841,11 @@ _Source: BC Tome of Decay, p. 45_
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|
-| DH1 Core Rulebook (as “Frag”) | 132 | official | Thrown | SB×3 | 2d10 X | 0 | Blast (4) | 0.5 kg | 10 | Common |
-| RT Core Rulebook (as “Frag”) | 128 | official | Thrown | SBx3 | 2d10 X | 0 | Blast (4) | 0.5 kg | — | Common |
-| BC Core Rulebook | 160 | official | Thrown | SBx3 | 2d10 X | 0 | Blast (3) | .5 kg | — | Common |
-| OW Core Rulebook | 184 | official | Thrown | SBx3 | 2d10 X | 0 | Blast (3), Ogryn-Proof | 0.5 kg | — | Common |
-| DH2 Core Rulebook | 158 | official | Thrown | SBx3 | 2d10 X | 0 | Blast (3) | 0.5 kg | — | Common |
+| DH1 Core Rulebook (as “Frag”) | 132 | official | Thrown | SB×3 | 2d10 X | 0 | [Blast](../qualities/blast-quality.md) (4) | 0.5 kg | 10 | Common |
+| RT Core Rulebook (as “Frag”) | 128 | official | Thrown | SBx3 | 2d10 X | 0 | [Blast](../qualities/blast-quality.md) (4) | 0.5 kg | — | Common |
+| BC Core Rulebook | 160 | official | Thrown | SBx3 | 2d10 X | 0 | [Blast](../qualities/blast-quality.md) (3) | .5 kg | — | Common |
+| OW Core Rulebook | 184 | official | Thrown | SBx3 | 2d10 X | 0 | [Blast](../qualities/blast-quality.md) (3), [Ogryn-Proof](../qualities/ogryn-proof-quality.md) | 0.5 kg | — | Common |
+| DH2 Core Rulebook | 158 | official | Thrown | SBx3 | 2d10 X | 0 | [Blast](../qualities/blast-quality.md) (3) | 0.5 kg | — | Common |
 
 ### Description
 
@@ -881,11 +881,11 @@ _Source: DH2 Core Rulebook, p. 158_
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|
-| DH1 The Inquisitor's Handbook | 178 | official | — | — | 2d10 X | 4 | Blast (6) | 0.5 kg | 75 | Average |
-| RT Core Rulebook | 128 | official | — | — | 2d10 X | 4 | Blast (6) | 1 kg | — | Average |
-| BC Core Rulebook | 160 | official | — | — | 2d10+2 X | 2 | Blast (5), Devastating (1) | .5 kg | — | Average |
-| OW Core Rulebook | 184 | official | — | — | 2D10+2 X | 2 | Blast (5), | 0.5 kg | — | Average |
-| DH2 Core Rulebook | 158 | official | — | — | 2d10+2 X | 2 | Blast (5) | 1 kg | — | Average |
+| DH1 The Inquisitor's Handbook | 178 | official | — | — | 2d10 X | 4 | [Blast](../qualities/blast-quality.md) (6) | 0.5 kg | 75 | Average |
+| RT Core Rulebook | 128 | official | — | — | 2d10 X | 4 | [Blast](../qualities/blast-quality.md) (6) | 1 kg | — | Average |
+| BC Core Rulebook | 160 | official | — | — | 2d10+2 X | 2 | [Blast](../qualities/blast-quality.md) (5), [Devastating](../qualities/devastating-quality.md) (1) | .5 kg | — | Average |
+| OW Core Rulebook | 184 | official | — | — | 2D10+2 X | 2 | [Blast](../qualities/blast-quality.md) (5), | 0.5 kg | — | Average |
+| DH2 Core Rulebook | 158 | official | — | — | 2d10+2 X | 2 | [Blast](../qualities/blast-quality.md) (5) | 1 kg | — | Average |
 
 ### Description
 
@@ -921,7 +921,7 @@ _Source: DH2 Core Rulebook, p. 158_
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|
-| OW Core Rulebook | 184 | official | — | — | 2d10 X | 3 | Blast (5) | 1 kg | Common |
+| OW Core Rulebook | 184 | official | — | — | 2d10 X | 3 | [Blast](../qualities/blast-quality.md) (5) | 1 kg | Common |
 
 ### Description
 
@@ -949,7 +949,7 @@ _Source: DH1 The Inquisitor's Handbook, p. 179_
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|
-| RT Core Rulebook | 128 | official | Thrown | SBx3 | 2d10+3 R | 4 | Blast (3) | 0.5 kg | Extremely Rare |
+| RT Core Rulebook | 128 | official | Thrown | SBx3 | 2d10+3 R | 4 | [Blast](../qualities/blast-quality.md) (3) | 0.5 kg | Extremely Rare |
 
 ### Description
 
@@ -961,7 +961,7 @@ _Source: RT Core Rulebook, p. 126 (described under “Egerian Geode”)_
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|
-| DH2 Enemies Without | 46 | official | Thrown | SBx3 | 1d10+7 I | 7 | Blast (3), Concussive (3), Graviton | 1 kg | Near Unique |
+| DH2 Enemies Without | 46 | official | Thrown | SBx3 | 1d10+7 I | 7 | [Blast](../qualities/blast-quality.md) (3), [Concussive](../qualities/concussive-quality.md) (3), [Graviton](../qualities/graviton-quality.md) | 1 kg | Near Unique |
 
 ### Description
 
@@ -973,7 +973,7 @@ _Source: DH2 Enemies Without, p. 45_
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|
-| DH1 The Inquisitor's Handbook (as “Mark III FG”) | 178 | official | Thrown | SB×3m | 2d10 X | 0 | Blast (5) | 0.8 kg | 10 | Scarce |
+| DH1 The Inquisitor's Handbook (as “Mark III FG”) | 178 | official | Thrown | SB×3m | 2d10 X | 0 | [Blast](../qualities/blast-quality.md) (5) | 0.8 kg | 10 | Scarce |
 
 ### Description
 
@@ -987,9 +987,9 @@ _Source: DH1 The Inquisitor's Handbook, p. 177 (described under “Gunmetal Soli
 |---|---|---|---|---|---|---|---|---|---|---|
 | DH1 Core Rulebook (as “Hallucinogen”) | 132 | official | Thrown | SB×3 | Special | 0 | — | 0.5 kg | 40 | Rare |
 | RT Core Rulebook (as “Hallucinogen”) | 128 | official | Thrown | SBx3 | — | 0 | — | 0.5 kg | — | Rare |
-| BC Core Rulebook | 160 | official | Thrown | SBx3 | — | 0 | Hallucinogenic (2), Blast (6) | .5 kg | — | Scarce |
-| OW Core Rulebook | 184 | official | Thrown | SBx3 | — | 0 | Hallucinogenic (2), Blast (6) | 0.5 kg | — | Scarce |
-| DH2 Core Rulebook | 158 | official | Thrown | SBx3 | — | 0 | Blast (6), Hallucinogenic (2) | 0.5 kg | — | Scarce |
+| BC Core Rulebook | 160 | official | Thrown | SBx3 | — | 0 | [Hallucinogenic](../qualities/hallucinogenic-quality.md) (2), [Blast](../qualities/blast-quality.md) (6) | .5 kg | — | Scarce |
+| OW Core Rulebook | 184 | official | Thrown | SBx3 | — | 0 | [Hallucinogenic](../qualities/hallucinogenic-quality.md) (2), [Blast](../qualities/blast-quality.md) (6) | 0.5 kg | — | Scarce |
+| DH2 Core Rulebook | 158 | official | Thrown | SBx3 | — | 0 | [Blast](../qualities/blast-quality.md) (6), [Hallucinogenic](../qualities/hallucinogenic-quality.md) (2) | 0.5 kg | — | Scarce |
 
 ### Description
 
@@ -1029,7 +1029,7 @@ _Source: DH2 Core Rulebook, p. 158_
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|
-| RT Into the Storm | 118 | official | Thrown | SBx3 | Special | 1 | Blast (2) | 0.5 kg | Near Unique |
+| RT Into the Storm | 118 | official | Thrown | SBx3 | Special | 1 | [Blast](../qualities/blast-quality.md) (2) | 0.5 kg | Near Unique |
 
 ### Description
 
@@ -1041,9 +1041,9 @@ _Source: RT Into the Storm, p. 117_
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|
-| DH1 The Lathe Worlds | 66 | official | Thrown | SBx3 | — | 0 | Haywire (3) | 0.5 kg | 200 | Very Rare |
-| BC Core Rulebook | 160 | official | Thrown | SBx3 | — | 0 | Haywire (3) | .5 kg | — | Rare |
-| DH2 Core Rulebook | 158 | official | Thrown | SBx3 | — | 0 | Haywire (2) | 0.5 kg | — | Very Rare |
+| DH1 The Lathe Worlds | 66 | official | Thrown | SBx3 | — | 0 | [Haywire](../qualities/haywire-quality.md) (3) | 0.5 kg | 200 | Very Rare |
+| BC Core Rulebook | 160 | official | Thrown | SBx3 | — | 0 | [Haywire](../qualities/haywire-quality.md) (3) | .5 kg | — | Rare |
+| DH2 Core Rulebook | 158 | official | Thrown | SBx3 | — | 0 | [Haywire](../qualities/haywire-quality.md) (2) | 0.5 kg | — | Very Rare |
 | RT Fear and Loathing 1.5.2 (as “Haywire Grenades”) | 88 | fan | — | — | — | — | — | — | — | Rare |
 
 ### Description
@@ -1074,7 +1074,7 @@ _Source: RT Fear and Loathing 1.5.2, p. 88 (fan)_
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Req | Renown |
 |---|---|---|---|---|---|---|---|---|---|---|
-| DW Rites of Battle | 148 | official | Placed Explosive | 2m | 4d10+5 I | 3 | Blast | 2 kg | 5 | — |
+| DW Rites of Battle | 148 | official | Placed Explosive | 2m | 4d10+5 I | 3 | [Blast](../qualities/blast-quality.md) | 2 kg | 5 | — |
 
 ### Description
 
@@ -1086,7 +1086,7 @@ _Source: DW Rites of Battle, p. 137 (described under “Leaper Mine”)_
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|
-| RT Into the Storm | 118 | official | Thrown | SBx3 | 3d10 X | 1 | Blast (3), Shocking | 0.5 kg | Scarce |
+| RT Into the Storm | 118 | official | Thrown | SBx3 | 3d10 X | 1 | [Blast](../qualities/blast-quality.md) (3), [Shocking](../qualities/shocking-quality.md) | 0.5 kg | Scarce |
 
 ### Description
 
@@ -1098,7 +1098,7 @@ _Source: RT Into the Storm, p. 117 (described under “Howler Grenade”)_
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|
-| DH1 The Lost Dataslate (The Lathe Worlds Companion) | 9 | official | — | — | 2d10 E | 0 | Blast (4), † | 3 kg | 300 | Very Rare |
+| DH1 The Lost Dataslate (The Lathe Worlds Companion) | 9 | official | — | — | 2d10 E | 0 | [Blast](../qualities/blast-quality.md) (4), † | 3 kg | 300 | Very Rare |
 
 ### Description
 
@@ -1118,7 +1118,7 @@ _Source: DH1 The Lost Dataslate (The Lathe Worlds Companion), p. 10_
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|
-| RT Into the Storm | 118 | official | Thrown | SBx3 | 1d10+3 E | 6 | Blast (2), Flame | 0.5 kg | Rare |
+| RT Into the Storm | 118 | official | Thrown | SBx3 | 1d10+3 E | 6 | [Blast](../qualities/blast-quality.md) (2), [Flame](../qualities/flame-quality.md) | 0.5 kg | Rare |
 
 ### Description
 
@@ -1130,7 +1130,7 @@ _Source: RT Into the Storm, p. 117 (described under “Inferno Grenade”)_
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Req | Renown |
 |---|---|---|---|---|---|---|---|---|---|---|
-| DW Rites of Battle | 148 | official | Thrown | SBx3 | ** | 0 | Blast (5) | 2 kg | — | — |
+| DW Rites of Battle | 148 | official | Thrown | SBx3 | ** | 0 | [Blast](../qualities/blast-quality.md) (5) | 2 kg | — | — |
 
 ### Description
 
@@ -1146,7 +1146,7 @@ _Source: DW Rites of Battle, p. 137_
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|
-| OW Hammer of the Emperor | 116 | official | Thrown | SBx3 | 2d10 E | 5 | Blast (2), Corrosive | 0.5 kg | Very Rare |
+| OW Hammer of the Emperor | 116 | official | Thrown | SBx3 | 2d10 E | 5 | [Blast](../qualities/blast-quality.md) (2), [Corrosive](../qualities/corrosive-quality.md) | 0.5 kg | Very Rare |
 
 ### Description
 
@@ -1158,7 +1158,7 @@ _Source: OW Hammer of the Emperor, p. 116_
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|
-| RT Into the Storm | 118 | official | Thrown | SBx3 | Special | 0 | Blast (2) | 0.5 kg | Extremely Rare |
+| RT Into the Storm | 118 | official | Thrown | SBx3 | Special | 0 | [Blast](../qualities/blast-quality.md) (2) | 0.5 kg | Extremely Rare |
 
 ### Description
 
@@ -1172,9 +1172,9 @@ _Source: RT Into the Storm, p. 117 (described under “Kinetic Grenade”)_
 |---|---|---|---|---|---|---|---|---|---|---|
 | DH1 Core Rulebook (as “Krak”) | 132 | official | Thrown | SB×3 | 2d10+4 X | 6 | — | 0.5 kg | 50 | Rare |
 | RT Core Rulebook (as “Krak”) | 128 | official | Thrown | SBx3 | 2d10+4 X | 6 | — | 0.5 kg | — | Rare |
-| BC Core Rulebook | 160 | official | Thrown | SBx3 | 2d10+4 X | 6 | Concussive (0) | .5 kg | — | Rare |
-| OW Core Rulebook | 184 | official | Thrown | SBx3 | 2d10+4 X | 6 | Concussive (0) | 0.5 kg | — | Rare |
-| DH2 Core Rulebook | 158 | official | Thrown | SBx3 | 2d10+4 X | 6 | Concussive (0) | 0.5 kg | — | Rare |
+| BC Core Rulebook | 160 | official | Thrown | SBx3 | 2d10+4 X | 6 | [Concussive](../qualities/concussive-quality.md) (0) | .5 kg | — | Rare |
+| OW Core Rulebook | 184 | official | Thrown | SBx3 | 2d10+4 X | 6 | [Concussive](../qualities/concussive-quality.md) (0) | 0.5 kg | — | Rare |
+| DH2 Core Rulebook | 158 | official | Thrown | SBx3 | 2d10+4 X | 6 | [Concussive](../qualities/concussive-quality.md) (0) | 0.5 kg | — | Rare |
 
 ### Description
 
@@ -1202,7 +1202,7 @@ _Source: OW Core Rulebook, p. 184_
 
 #### Dark Heresy (2nd ed.)
 
-Designed more for armour penetration, these weapons focus their explosion into a concentrated effect that can punch holes in most tanks or bunker walls. Krak weapons gain the Vengeful (9) quality when used against vehicles.
+Designed more for armour penetration, these weapons focus their explosion into a concentrated effect that can punch holes in most tanks or bunker walls. Krak weapons gain the [Vengeful](../qualities/vengeful-quality.md) (9) quality when used against vehicles.
 
 _Source: DH2 Core Rulebook, p. 158_
 
@@ -1214,11 +1214,11 @@ _Source: DH2 Core Rulebook, p. 158_
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|
-| DH1 The Inquisitor's Handbook | 178 | official | — | — | 3d10+10 X | 10 | Blast (1) | 1.5 kg | 150 | Average |
-| RT Core Rulebook | 128 | official | — | — | 3d10+10 X | 10 | Blast (1) | 1 kg | — | Scarce |
-| BC Core Rulebook | 160 | official | — | — | 3d10+8 X | 8 | Concussive (3), Proven (2) | .5 kg | — | Scarce |
-| OW Core Rulebook | 184 | official | — | — | 3d10+8 X | 8 | Concussive (3), Proven (2) | 0.5 kg | — | Scarce |
-| DH2 Core Rulebook | 158 | official | — | — | 3d10+8 X | 8 | Concussive (3), Proven (2) | 1 kg | — | Scarce |
+| DH1 The Inquisitor's Handbook | 178 | official | — | — | 3d10+10 X | 10 | [Blast](../qualities/blast-quality.md) (1) | 1.5 kg | 150 | Average |
+| RT Core Rulebook | 128 | official | — | — | 3d10+10 X | 10 | [Blast](../qualities/blast-quality.md) (1) | 1 kg | — | Scarce |
+| BC Core Rulebook | 160 | official | — | — | 3d10+8 X | 8 | [Concussive](../qualities/concussive-quality.md) (3), [Proven](../qualities/proven-quality.md) (2) | .5 kg | — | Scarce |
+| OW Core Rulebook | 184 | official | — | — | 3d10+8 X | 8 | [Concussive](../qualities/concussive-quality.md) (3), [Proven](../qualities/proven-quality.md) (2) | 0.5 kg | — | Scarce |
+| DH2 Core Rulebook | 158 | official | — | — | 3d10+8 X | 8 | [Concussive](../qualities/concussive-quality.md) (3), [Proven](../qualities/proven-quality.md) (2) | 1 kg | — | Scarce |
 
 ### Description
 
@@ -1246,7 +1246,7 @@ _Source: OW Core Rulebook, p. 184_
 
 #### Dark Heresy (2nd ed.)
 
-Designed more for armour penetration, these weapons focus their explosion into a concentrated effect that can punch holes in most tanks or bunker walls. Krak weapons gain the Vengeful (9) quality when used against vehicles.
+Designed more for armour penetration, these weapons focus their explosion into a concentrated effect that can punch holes in most tanks or bunker walls. Krak weapons gain the [Vengeful](../qualities/vengeful-quality.md) (9) quality when used against vehicles.
 
 _Source: DH2 Core Rulebook, p. 158_
 
@@ -1256,7 +1256,7 @@ _Source: DH2 Core Rulebook, p. 158_
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Availability |
 |---|---|---|---|---|---|---|---|---|
-| RT The Fringe is Yours | 149 | fan | Missile | 300m | 3d10+10X | 20 | Armorbane | Extremely Rare |
+| RT The Fringe is Yours | 149 | fan | Missile | 300m | 3d10+10X | 20 | [Armorbane](../qualities/armorbane-quality.md) | Extremely Rare |
 
 ### Description
 
@@ -1268,7 +1268,7 @@ _Source: RT The Fringe is Yours, p. 150 (fan)_
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|
-| DH2 Enemies Without | 53 | official | Thrown | 3xSB | 1d10+6 R | 10 | Razor Sharp | 1 kg | Very Rare |
+| DH2 Enemies Without | 53 | official | Thrown | 3xSB | 1d10+6 R | 10 | [Razor Sharp](../qualities/razor-sharp-quality.md) | 1 kg | Very Rare |
 
 ### Description
 
@@ -1280,7 +1280,7 @@ _Source: DH2 Enemies Without, p. 53_
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|
-| RT Faith and Coin | 87 | official | — | — | 2d10+4 X | 8 | Blast (1) | 1 kg | Very Rare |
+| RT Faith and Coin | 87 | official | — | — | 2d10+4 X | 8 | [Blast](../qualities/blast-quality.md) (1) | 1 kg | Very Rare |
 
 ### Description
 
@@ -1308,11 +1308,11 @@ _Source: DH1 The Inquisitor's Handbook, p. 179 (described under “Cressin Patte
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|
-| OW Hammer of the Emperor | 116 | official | Thrown | SBx3 | 2d10+1 X | 0 | Blast (3), Sanctified | 0.5 kg | Rare |
+| OW Hammer of the Emperor | 116 | official | Thrown | SBx3 | 2d10+1 X | 0 | [Blast](../qualities/blast-quality.md) (3), [Sanctified](../qualities/sanctified-quality.md) | 0.5 kg | Rare |
 
 ### Description
 
-With blessed soil from the Shrine World of Maccabeus Quintus mixed into its payload, these frag grenades are considered holy, and highly sought after by devout Imperial Guardsmen. Unavailable through normal Departmento Munitorum channels, it is usually left to Priests of the Adeptus Ministorum to provide these weapons. While Maccabian frag grenades are most representative of the type, many Guardsmen take soil or fragments of rock and masonry from any shrine world that they defend, that it might be incorporated into their armaments. As such, distribution of these weapons often has a positive effect has on the morale of troops, since they carry with them a part of a sacred place. So that wielder has time to whisper a prayer honouring the Emperor, Maccabeus Quintus, and the Emperor once again, Maccabian frag grenades are traditionally constructed with a three-second fuse. The presence of one or more sacred Maccabian frag grenades in a Squad grants all Squad members a +5 bonus to Willpower Tests to resist the effects of Fear and Pinning. Once the last of these sanctified frag grenades has been used, this bonus is lost. However, if the last grenade is used as part of an attack kills or inflicts Critical Damage upon at least one enemy, the bonus persists until the end of the game session even if all of the grenades have been expended. Maccabian frag grenades are always of Good or Best Craftsmanship.
+With blessed soil from the Shrine World of Maccabeus Quintus mixed into its payload, these frag grenades are considered holy, and highly sought after by devout Imperial Guardsmen. Unavailable through normal Departmento Munitorum channels, it is usually left to Priests of the Adeptus Ministorum to provide these weapons. While Maccabian frag grenades are most representative of the type, many Guardsmen take soil or fragments of rock and masonry from any shrine world that they defend, that it might be incorporated into their armaments. As such, distribution of these weapons often has a positive effect has on the morale of troops, since they carry with them a part of a sacred place. So that wielder has time to whisper a prayer honouring the Emperor, Maccabeus Quintus, and the Emperor once again, Maccabian frag grenades are traditionally constructed with a three-second fuse. The presence of one or more sacred Maccabian frag grenades in a Squad grants all Squad members a +5 bonus to Willpower Tests to resist the effects of Fear and Pinning. Once the last of these sanctified frag grenades has been used, this bonus is lost. However, if the last grenade is used as part of an attack kills or inflicts Critical Damage upon at least one enemy, the bonus persists until the end of the game session even if all of the grenades have been expended. Maccabian frag grenades are always of Good or [Best Craftsmanship](../qualities/craftsmanship.md).
 
 _Source: OW Hammer of the Emperor, p. 116_
 
@@ -1320,7 +1320,7 @@ _Source: OW Hammer of the Emperor, p. 116_
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|
-| RT Hostile Acquisitions | 53 | official | Thrown | SBx3 | 2d10 X | 0 | Blast (2) | 0.5 kg | Extremely Rare |
+| RT Hostile Acquisitions | 53 | official | Thrown | SBx3 | 2d10 X | 0 | [Blast](../qualities/blast-quality.md) (2) | 0.5 kg | Extremely Rare |
 
 ### Description
 
@@ -1344,7 +1344,7 @@ _Source: RT Hostile Acquisitions, p. 52 (from the surrounding text; the book giv
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|
-| OW Core Rulebook | 184 | official | — | — | 2d10 X | 1 | Blast (1) | 0.5 kg | Rare |
+| OW Core Rulebook | 184 | official | — | — | 2d10 X | 1 | [Blast](../qualities/blast-quality.md) (1) | 0.5 kg | Rare |
 
 ### Description
 
@@ -1356,8 +1356,8 @@ _Source: OW Core Rulebook, p. 184 (described under “Minefield”)_
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|
-| RT Into the Storm | 118 | official | † | † | 2d10 X | 1 | Blast (1) | 2 kg | Rare |
-| OW Core Rulebook | 184 | official | — | — | 2d10 X | 1 | Blast (1) | 1 kg | Rare |
+| RT Into the Storm | 118 | official | † | † | 2d10 X | 1 | [Blast](../qualities/blast-quality.md) (1) | 2 kg | Rare |
+| OW Core Rulebook | 184 | official | — | — | 2d10 X | 1 | [Blast](../qualities/blast-quality.md) (1) | 1 kg | Rare |
 
 ### Description
 
@@ -1379,7 +1379,7 @@ Same text in: OW Core Rulebook p. 184.
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Req | Renown |
 |---|---|---|---|---|---|---|---|---|---|---|
-| DW Rites of Battle | 148 | official | Thrown | SBx3 | 5d10+5 R | 6 | Blast (3), Tearing | 0.5 kg | 50 | Distinguished |
+| DW Rites of Battle | 148 | official | Thrown | SBx3 | 5d10+5 R | 6 | [Blast](../qualities/blast-quality.md) (3), [Tearing](../qualities/tearing-quality.md) | 0.5 kg | 50 | Distinguished |
 
 ### Description
 
@@ -1391,7 +1391,7 @@ _Source: DW Rites of Battle, p. 138_
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|
-| DH1 The Inquisitor's Handbook | 122 | official | Thrown | SB×3m | 1d10+1 X | 0 | Blast (2), Unreliable | 1 kg | 20 | Average |
+| DH1 The Inquisitor's Handbook | 122 | official | Thrown | SB×3m | 1d10+1 X | 0 | [Blast](../qualities/blast-quality.md) (2), [Unreliable](../qualities/unreliable-quality.md) | 1 kg | 20 | Average |
 
 ### Description
 
@@ -1405,11 +1405,11 @@ _Source: DH1 The Inquisitor's Handbook, p. 123 (described under “Nail Bomb”)
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Availability |
 |---|---|---|---|---|---|---|---|---|
-| RT The Fringe is Yours | 129 | fan | Thrown | SBx3 | 2d10+5E | 12 | Blast (5), Corrosive, Toxic*, Lingering Death, Crawling Fire | Near Unique |
+| RT The Fringe is Yours | 129 | fan | Thrown | SBx3 | 2d10+5E | 12 | [Blast](../qualities/blast-quality.md) (5), [Corrosive](../qualities/corrosive-quality.md), [Toxic](../qualities/toxic-quality.md)*, Lingering Death, Crawling Fire | Near Unique |
 
 ### Description
 
-A corrosive and incendiary compound that even the Imperium feels should have remained dead and buried in the turbulent past, Phosphex burns with an eerie blue-green flame, and cannot be extinguished in anything short of vacuum. If this was not bad enough, the cloud of flame MOVES, seeking out movement around it to feed its unstoppable path of incineration. Worse than even Rad Weaponry, to resurrect Phosphex is to contaminate a place with the taint of death itself. Phosphex Bombs inflict their base damage, ignoring armor and toughness, if the enemy fails a Hard (-20) Toughness test from the Toxic quality. Lingering Death: After resolving the Phosphex Bomb attack, make note of the blast’s final location. The blast cloud does not dissipate, but rather remains active at that location. Crawling Fire: At the start of every round, the GM may move any Phosphex Bomb clouds from the Lingering Death rule up to 3m in any direction, as long as that direction is closer to a living organism – be it ally or enemy to the party. The GM must immediately resolve a Phosphex Bomb hit against anything that falls under the Phosphex Bomb cloud’s new location. This will cause damage, but no new blasts are created (the only way to create more clouds is to chuck more Bombs).
+A corrosive and incendiary compound that even the Imperium feels should have remained dead and buried in the turbulent past, Phosphex burns with an eerie blue-green flame, and cannot be extinguished in anything short of vacuum. If this was not bad enough, the cloud of flame MOVES, seeking out movement around it to feed its unstoppable path of incineration. Worse than even Rad Weaponry, to resurrect Phosphex is to contaminate a place with the taint of death itself. Phosphex Bombs inflict their base damage, ignoring armor and toughness, if the enemy fails a Hard (-20) Toughness test from the [Toxic](../qualities/toxic-quality.md) quality. Lingering Death: After resolving the Phosphex Bomb attack, make note of the blast’s final location. The blast cloud does not dissipate, but rather remains active at that location. Crawling Fire: At the start of every round, the GM may move any Phosphex Bomb clouds from the Lingering Death rule up to 3m in any direction, as long as that direction is closer to a living organism – be it ally or enemy to the party. The GM must immediately resolve a Phosphex Bomb hit against anything that falls under the Phosphex Bomb cloud’s new location. This will cause damage, but no new blasts are created (the only way to create more clouds is to chuck more Bombs).
 
 _Source: RT The Fringe is Yours, p. 127 (fan)_
 
@@ -1419,7 +1419,7 @@ _Source: RT The Fringe is Yours, p. 127 (fan)_
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Availability |
 |---|---|---|---|---|---|---|---|---|
-| RT The Fringe is Yours | 149 | fan | Missile | 200m | 2d10+5E | 12 | Crawling Fire, Lingering Death, Blast (5) | Unique |
+| RT The Fringe is Yours | 149 | fan | Missile | 200m | 2d10+5E | 12 | Crawling Fire, Lingering Death, [Blast](../qualities/blast-quality.md) (5) | Unique |
 
 ### Description
 
@@ -1434,9 +1434,9 @@ _Source: RT The Fringe is Yours, p. 150 (fan)_
 | DH1 Core Rulebook (as “Photon Flash”) | 132 | official | Thrown | SB×3 | Special | 0 | — | 0.5 kg | 60 | Scarce | — | — |
 | RT Core Rulebook (as “Photon Flash”) | 128 | official | Thrown | SBx3 | Special | 0 | — | 0.5 kg | — | Rare | — | — |
 | DW Core Rulebook | 151 | official | Thrown | SBx3 | Special | 0 | – | 0.5 kg | — | — | 5 | – |
-| BC Core Rulebook (as “Photon Flash”) | 160 | official | Thrown | SBx3 | — | 0 | Blast (10) | .5 kg | — | Rare | — | — |
-| OW Core Rulebook | 184 | official | Thrown | SBx3 | — | 0 | Blast (10) | 0.5 kg | — | Rare | — | — |
-| DH2 Core Rulebook | 158 | official | Thrown | SBx3 | — | 0 | Blast (6) | 0.5 kg | — | Rare | — | — |
+| BC Core Rulebook (as “Photon Flash”) | 160 | official | Thrown | SBx3 | — | 0 | [Blast](../qualities/blast-quality.md) (10) | .5 kg | — | Rare | — | — |
+| OW Core Rulebook | 184 | official | Thrown | SBx3 | — | 0 | [Blast](../qualities/blast-quality.md) (10) | 0.5 kg | — | Rare | — | — |
+| DH2 Core Rulebook | 158 | official | Thrown | SBx3 | — | 0 | [Blast](../qualities/blast-quality.md) (6) | 0.5 kg | — | Rare | — | — |
 
 ### Description
 
@@ -1482,7 +1482,7 @@ _Source: DH2 Core Rulebook, p. 159_
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|
-| OW Core Rulebook | 184 | official | — | — | — | 0 | Blast (12) | 1 kg | Rare |
+| OW Core Rulebook | 184 | official | — | — | — | 0 | [Blast](../qualities/blast-quality.md) (12) | 1 kg | Rare |
 
 ### Description
 
@@ -1498,9 +1498,9 @@ _Source: OW Core Rulebook, p. 184 (described under “Photon Flash”)_
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|
-| RT Tau Character Guide (as “Tau Photon Grenade”) | 29 | official | Thrown | SBx3m | – | – | Blast (12) | 0.5 kg | Rare |
-| RT Twilight Crusade (as “Tau Photon Grenade”) | 114 | official | Thrown | SBx3m | — | — | Blast (12) | 0.5 kg | Rare |
-| DH2 Enemies Without | 51 | official | Thrown | 3xSB | – | — | Blast (12) | 0.5 kg | Very Rare |
+| RT Tau Character Guide (as “Tau Photon Grenade”) | 29 | official | Thrown | SBx3m | – | – | [Blast](../qualities/blast-quality.md) (12) | 0.5 kg | Rare |
+| RT Twilight Crusade (as “Tau Photon Grenade”) | 114 | official | Thrown | SBx3m | — | — | [Blast](../qualities/blast-quality.md) (12) | 0.5 kg | Rare |
+| DH2 Enemies Without | 51 | official | Thrown | 3xSB | – | — | [Blast](../qualities/blast-quality.md) (12) | 0.5 kg | Very Rare |
 | RT Fear and Loathing 1.5.2 (as “Photon Grenades”) | 75 | fan | — | — | — | — | — | — | Scarce |
 
 ### Description
@@ -1531,7 +1531,7 @@ _Source: RT Fear and Loathing 1.5.2, p. 75 (fan)_
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|
-| RT Core Rulebook (as “Plasma”) | 128 | official | Thrown | SBx3 | 1d10+6 | 6 | Blast (1) | 4 kg | Very Rare |
+| RT Core Rulebook (as “Plasma”) | 128 | official | Thrown | SBx3 | 1d10+6 | 6 | [Blast](../qualities/blast-quality.md) (1) | 4 kg | Very Rare |
 
 ### Description
 
@@ -1547,8 +1547,8 @@ _Source: RT Core Rulebook, p. 127_
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|
-| DH1 Daemon Hunter (as “Psykotroke Grenades”) | 68 | official | Thrown | SBx3m | † | † | Blast (3) | 1 kg | 500 | Rare |
-| DH2 Enemies Within | 45 | official | Thrown | SBx3 | — | — | Blast (3), Hallucinogenic (4) | 1 kg | — | Rare |
+| DH1 Daemon Hunter (as “Psykotroke Grenades”) | 68 | official | Thrown | SBx3m | † | † | [Blast](../qualities/blast-quality.md) (3) | 1 kg | 500 | Rare |
+| DH2 Enemies Within | 45 | official | Thrown | SBx3 | — | — | [Blast](../qualities/blast-quality.md) (3), [Hallucinogenic](../qualities/hallucinogenic-quality.md) (4) | 1 kg | — | Rare |
 
 ### Description
 
@@ -1566,10 +1566,10 @@ _Source: DH2 Enemies Within, p. 45_
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|
-| DH1 Daemon Hunter | 68 | official | Thrown | SBx3m | 1d10 X† | 0 | Blast (3) | 1 kg | 5000 | Very Rare |
-| RT Faith and Coin | 87 | official | Thrown | SBx3 | — | 0 | Blast (3), Stun | 0.5 kg | — | Extremely Rare |
-| DH2 Enemies Beyond | 42 | official | Thrown | SBx3 | 1d10 X | 0 | Blast (3), Smoke (3) | 1 kg | — | Extremely Rare |
-| DH2 Enemies Within | 45 | official | Thrown | SBx3 | 1d10 X | 0 | Blast (3), Smoke (3) | 1 kg | — | Extremely Rare |
+| DH1 Daemon Hunter | 68 | official | Thrown | SBx3m | 1d10 X† | 0 | [Blast](../qualities/blast-quality.md) (3) | 1 kg | 5000 | Very Rare |
+| RT Faith and Coin | 87 | official | Thrown | SBx3 | — | 0 | [Blast](../qualities/blast-quality.md) (3), Stun | 0.5 kg | — | Extremely Rare |
+| DH2 Enemies Beyond | 42 | official | Thrown | SBx3 | 1d10 X | 0 | [Blast](../qualities/blast-quality.md) (3), [Smoke](../qualities/smoke-quality.md) (3) | 1 kg | — | Extremely Rare |
+| DH2 Enemies Within | 45 | official | Thrown | SBx3 | 1d10 X | 0 | [Blast](../qualities/blast-quality.md) (3), [Smoke](../qualities/smoke-quality.md) (3) | 1 kg | — | Extremely Rare |
 
 ### Description
 
@@ -1591,7 +1591,7 @@ _Source: DH2 Enemies Beyond, p. 42_
 
 #### Dark Heresy (2nd ed.)
 
-These grenades disperse a cloud of psi-refractive particles thought to have been created as a by-product of the processes that sustain the Astronomican, and disrupt a psyker’s connection to the Warp. Any psyker caught within the grenade’s blast radius, or who enters the cloud created by its Smoke quality before it dissipates (1d5 rounds), must take a Very Hard (–30) Willpower test or have his psy rating temporarily reduced by 1 for every degree of failure. If a psyker fails the test by two or more degrees of failure, he must also immediately roll on Table 6–2: Psychic Phenomena (see page 196 of the DARK HERESY Core Rulebook). Every six hours, a psyker automatically recovers 1 point of psy rating lost this way. Additionally, any attempt to manifest a psychic power from within the cloud automatically fails.
+These grenades disperse a cloud of psi-refractive particles thought to have been created as a by-product of the processes that sustain the Astronomican, and disrupt a psyker’s connection to the Warp. Any psyker caught within the grenade’s blast radius, or who enters the cloud created by its [Smoke](../qualities/smoke-quality.md) quality before it dissipates (1d5 rounds), must take a Very Hard (–30) Willpower test or have his psy rating temporarily reduced by 1 for every degree of failure. If a psyker fails the test by two or more degrees of failure, he must also immediately roll on Table 6–2: Psychic Phenomena (see page 196 of the DARK HERESY Core Rulebook). Every six hours, a psyker automatically recovers 1 point of psy rating lost this way. Additionally, any attempt to manifest a psychic power from within the cloud automatically fails.
 
 _Source: DH2 Enemies Within, p. 45_
 
@@ -1603,7 +1603,7 @@ _Source: DH2 Enemies Within, p. 45_
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|
-| DH1 The Lathe Worlds | 66 | official | — | — | — | — | Haywire (2) | — | 300 | Very Rare |
+| DH1 The Lathe Worlds | 66 | official | — | — | — | — | [Haywire](../qualities/haywire-quality.md) (2) | — | 300 | Very Rare |
 
 ### Description
 
@@ -1615,7 +1615,7 @@ _Source: DH1 The Lathe Worlds, p. 65_
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|
-| RT Hostile Acquisitions | 53 | official | Thrown | SBx3 | 1d10 E | 0 | Blast (10) | 1 kg | Extremely Rare |
+| RT Hostile Acquisitions | 53 | official | Thrown | SBx3 | 1d10 E | 0 | [Blast](../qualities/blast-quality.md) (10) | 1 kg | Extremely Rare |
 
 ### Description
 
@@ -1627,10 +1627,10 @@ _Source: RT Hostile Acquisitions, p. 52_
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|
-| DH1 Daemon Hunter (as “Rad Grenades”) | 68 | official | Thrown | SBx3m | 1d10 E | 0 | Blast (2) | 1 kg | 500 | Rare |
-| RT Faith and Coin | 87 | official | Thrown | SBx3 | 2d10 X | 0 | Blast (3), Toxic | 1 kg | — | Rare |
-| BC Tome of Decay | 45 | official | Thrown | SBx3 | 1d10 E | 0 | Blast (2), Irradiated (2) | 1 kg | — | Very Rare |
-| DH2 Enemies Within | 45 | official | Thrown | SBx3 | 1d10 E | 0 | Blast (2) | 1 kg | — | Very Rare |
+| DH1 Daemon Hunter (as “Rad Grenades”) | 68 | official | Thrown | SBx3m | 1d10 E | 0 | [Blast](../qualities/blast-quality.md) (2) | 1 kg | 500 | Rare |
+| RT Faith and Coin | 87 | official | Thrown | SBx3 | 2d10 X | 0 | [Blast](../qualities/blast-quality.md) (3), [Toxic](../qualities/toxic-quality.md) | 1 kg | — | Rare |
+| BC Tome of Decay | 45 | official | Thrown | SBx3 | 1d10 E | 0 | [Blast](../qualities/blast-quality.md) (2), [Irradiated](../qualities/irradiated-quality.md) (2) | 1 kg | — | Very Rare |
+| DH2 Enemies Within | 45 | official | Thrown | SBx3 | 1d10 E | 0 | [Blast](../qualities/blast-quality.md) (2) | 1 kg | — | Very Rare |
 
 ### Description
 
@@ -1664,7 +1664,7 @@ _Source: DH2 Enemies Within, p. 45_
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|
-| BC Tome of Decay | 45 | official | — | — | 1d10+4 E | 2 | Blast (4), Irradiated (4) | 2 kg | Extremely Rare |
+| BC Tome of Decay | 45 | official | — | — | 1d10+4 E | 2 | [Blast](../qualities/blast-quality.md) (4), [Irradiated](../qualities/irradiated-quality.md) (4) | 2 kg | Extremely Rare |
 
 ### Description
 
@@ -1688,7 +1688,7 @@ _Source: RT Hostile Acquisitions, p. 53_
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|
-| OW Core Rulebook | 184 | official | — | — | 2d10 X | 0 | Blast (10) | 0.5 kg | Rare |
+| OW Core Rulebook | 184 | official | — | — | 2d10 X | 0 | [Blast](../qualities/blast-quality.md) (10) | 0.5 kg | Rare |
 
 ### Description
 
@@ -1700,8 +1700,8 @@ _Source: OW Core Rulebook, p. 184 (described under “Scatter”)_
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|
-| RT Into the Storm | 118 | official | † | † | 2d10 X | 0 | Blast (4) | 2 kg | Very Rare |
-| OW Core Rulebook | 184 | official | — | — | 1d10+3 X | 0 | Blast (7) | 1 kg | Very Rare |
+| RT Into the Storm | 118 | official | † | † | 2d10 X | 0 | [Blast](../qualities/blast-quality.md) (4) | 2 kg | Very Rare |
+| OW Core Rulebook | 184 | official | — | — | 1d10+3 X | 0 | [Blast](../qualities/blast-quality.md) (7) | 1 kg | Very Rare |
 
 ### Description
 
@@ -1723,10 +1723,10 @@ Same text in: OW Core Rulebook p. 184.
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|
-| RT Core Rulebook (as “Smoke”) | 128 | official | Thrown | SBx3 | — | 0 | Smoke†† | 0.5 kg | Common |
-| BC Core Rulebook | 160 | official | Thrown | SBx3 | — | 0 | Smoke | .5 kg | Common |
-| OW Core Rulebook | 184 | official | Thrown | SBx3 | — | 0 | Smoke (6)†† | 0.5 kg | Common |
-| DH2 Core Rulebook | 158 | official | Thrown | SBx3 | — | 0 | Smoke (4) | 0.5 kg | Common |
+| RT Core Rulebook (as “Smoke”) | 128 | official | Thrown | SBx3 | — | 0 | [Smoke](../qualities/smoke-quality.md)†† | 0.5 kg | Common |
+| BC Core Rulebook | 160 | official | Thrown | SBx3 | — | 0 | [Smoke](../qualities/smoke-quality.md) | .5 kg | Common |
+| OW Core Rulebook | 184 | official | Thrown | SBx3 | — | 0 | [Smoke](../qualities/smoke-quality.md) (6)†† | 0.5 kg | Common |
+| DH2 Core Rulebook | 158 | official | Thrown | SBx3 | — | 0 | [Smoke](../qualities/smoke-quality.md) (4) | 0.5 kg | Common |
 
 ### Description
 
@@ -1756,7 +1756,7 @@ _Source: DH2 Core Rulebook, p. 159_
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|
-| OW Core Rulebook | 184 | official | — | — | — | 0 | Smoke (9)†† | 1 kg | Scarce |
+| OW Core Rulebook | 184 | official | — | — | — | 0 | [Smoke](../qualities/smoke-quality.md) (9)†† | 1 kg | Scarce |
 
 ### Description
 
@@ -1776,7 +1776,7 @@ _Source: OW Core Rulebook, p. 184 (described under “Smoke”)_
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|
-| DH2 Enemies Within | 45 | official | Thrown | SBx3 | — | — | Blast (5) | 2 kg | Very Rare |
+| DH2 Enemies Within | 45 | official | Thrown | SBx3 | — | — | [Blast](../qualities/blast-quality.md) (5) | 2 kg | Very Rare |
 
 ### Description
 
@@ -1788,7 +1788,7 @@ _Source: DH2 Enemies Within, p. 46_
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|
-| DH1 The Lost Dataslate (The Lathe Worlds Companion) | 9 | official | — | — | 1d10+12 I | 4 | Blast (2), † | 3 kg | 150 | Rare |
+| DH1 The Lost Dataslate (The Lathe Worlds Companion) | 9 | official | — | — | 1d10+12 I | 4 | [Blast](../qualities/blast-quality.md) (2), † | 3 kg | 150 | Rare |
 
 ### Description
 
@@ -1840,7 +1840,7 @@ _Source: OW Core Rulebook, p. 185 (described under “Starflare”)_
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|
-| DH1 The Lost Dataslate (The Lathe Worlds Companion) | 9 | official | Thrown | SBx3 | † | † | Indirect, † | 0.5 kg | 8000 | Very Rare |
+| DH1 The Lost Dataslate (The Lathe Worlds Companion) | 9 | official | Thrown | SBx3 | † | † | [Indirect](../qualities/indirect-quality.md), † | 0.5 kg | 8000 | Very Rare |
 
 ### Description
 
@@ -1856,11 +1856,11 @@ _Source: DH1 The Lost Dataslate (The Lathe Worlds Companion), p. 9 (described un
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|
-| DH1 The Lost Dataslate (The Lathe Worlds Companion) | 9 | official | — | — | † | † | Blast (6), † | 20 kg | 19000 | Very Rare |
+| DH1 The Lost Dataslate (The Lathe Worlds Companion) | 9 | official | — | — | † | † | [Blast](../qualities/blast-quality.md) (6), † | 20 kg | 19000 | Very Rare |
 
 ### Description
 
-An excellent defensive measure for those able to afford them, the Stasis Mines of forge world Belecane make fantastic alarm systems. Far larger than a Stasis Grenade, the power systems within the Stasis Mine can hold their victims for almost an hour, and can even be recharged and reused. Stasis Mines have a variable detection radius of up to 5 metres and can be set to detect creatures of a specific size (e.g., it can be set to detect Size (Hulking) and above, but ignore smaller-sized creatures). Once they detect the preset target they activate automatically, interrupting the Actions of whatever character triggered the mine. The radius for a Stasis Mine is 6 metres, and anything within this radius is trapped and unable to take any Actions for 3d10 minutes. Those outside cannot attack or interact with anyone within the stasis field’s radius. Good-Craftsmanship Stasis Mines come with a remote detonator that allows the user to activate and deactivate the stasis field at will. Once used, a stasis field can be recharged with a Difficult (–10) Tech-Use Test. Three or more Degrees of Failure means that the field generator has burnt out and the mine is now useless. Stasis Mines are considered Exotic Weapons, and an Acolyte must have the appropriate Talent before he is able to use them effectively.
+An excellent defensive measure for those able to afford them, the Stasis Mines of forge world Belecane make fantastic alarm systems. Far larger than a Stasis Grenade, the power systems within the Stasis Mine can hold their victims for almost an hour, and can even be recharged and reused. Stasis Mines have a variable detection radius of up to 5 metres and can be set to detect creatures of a specific size (e.g., it can be set to detect Size (Hulking) and above, but ignore smaller-sized creatures). Once they detect the preset target they activate automatically, interrupting the Actions of whatever character triggered the mine. The radius for a Stasis Mine is 6 metres, and anything within this radius is trapped and unable to take any Actions for 3d10 minutes. Those outside cannot attack or interact with anyone within the stasis field’s radius. [Good-Craftsmanship](../qualities/craftsmanship.md) Stasis Mines come with a remote detonator that allows the user to activate and deactivate the stasis field at will. Once used, a stasis field can be recharged with a Difficult (–10) Tech-Use Test. Three or more Degrees of Failure means that the field generator has burnt out and the mine is now useless. Stasis Mines are considered Exotic Weapons, and an Acolyte must have the appropriate Talent before he is able to use them effectively.
 
 _Source: DH1 The Lost Dataslate (The Lathe Worlds Companion), p. 9 (described under “Belecane-Pattern Stasis Mines”)_
 
@@ -1872,7 +1872,7 @@ _Source: DH1 The Lost Dataslate (The Lathe Worlds Companion), p. 9 (described un
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|
-| RT Into the Storm | 144 | official | Thrown | SBx3 | 2d10+5 X | 2 | Blast (1) | 1 kg | Scarce/Common |
+| RT Into the Storm | 144 | official | Thrown | SBx3 | 2d10+5 X | 2 | [Blast](../qualities/blast-quality.md) (1) | 1 kg | Scarce/Common |
 
 ### Description
 
@@ -1884,7 +1884,7 @@ _Source: RT Into the Storm, p. 144 (described under “Stikkbombz”)_
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|
-| RT Into the Storm | 144 | official | Thrown | SBx3 | Special | 0 | Smoke | 1.5 kg | Rare/Average |
+| RT Into the Storm | 144 | official | Thrown | SBx3 | Special | 0 | [Smoke](../qualities/smoke-quality.md) | 1.5 kg | Rare/Average |
 
 ### Description
 
@@ -1896,11 +1896,11 @@ _Source: RT Into the Storm, p. 144 (described under “Stinkbombz”)_
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|
-| DH1 The Inquisitor's Handbook (as “Stun”) | 178 | official | Thrown | SB×3m | special | 0 | Blast (3) | 0.2 kg | 40 | Scarce |
-| RT Core Rulebook (as “Stun”) | 128 | official | Thrown | SBx3 | — | 0 | Blast (3) | 0.2 kg | — | Scarce |
-| BC Core Rulebook | 160 | official | Thrown | SBx3 | — | 0 | Blast (3), Concussive (2) | .5 kg | — | Common |
-| OW Core Rulebook | 184 | official | Thrown | SBx3 | — | 0 | Blast (3), Concussive (2) | 0.5 kg | — | Common |
-| DH2 Core Rulebook | 158 | official | Thrown | SBx3 | — | 0 | Blast (3), Concussive (2) | 0.5 kg | — | Common |
+| DH1 The Inquisitor's Handbook (as “Stun”) | 178 | official | Thrown | SB×3m | special | 0 | [Blast](../qualities/blast-quality.md) (3) | 0.2 kg | 40 | Scarce |
+| RT Core Rulebook (as “Stun”) | 128 | official | Thrown | SBx3 | — | 0 | [Blast](../qualities/blast-quality.md) (3) | 0.2 kg | — | Scarce |
+| BC Core Rulebook | 160 | official | Thrown | SBx3 | — | 0 | [Blast](../qualities/blast-quality.md) (3), [Concussive](../qualities/concussive-quality.md) (2) | .5 kg | — | Common |
+| OW Core Rulebook | 184 | official | Thrown | SBx3 | — | 0 | [Blast](../qualities/blast-quality.md) (3), [Concussive](../qualities/concussive-quality.md) (2) | 0.5 kg | — | Common |
+| DH2 Core Rulebook | 158 | official | Thrown | SBx3 | — | 0 | [Blast](../qualities/blast-quality.md) (3), [Concussive](../qualities/concussive-quality.md) (2) | 0.5 kg | — | Common |
 
 ### Description
 
@@ -1950,7 +1950,7 @@ _Source: RT Into the Storm, p. 118_
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Availability |
 |---|---|---|---|---|---|---|---|---|
-| RT The Fringe is Yours | 149 | fan | Missile | 300m | 2d10+9E | 8 | Blast (10) | Very Rare |
+| RT The Fringe is Yours | 149 | fan | Missile | 300m | 2d10+9E | 8 | [Blast](../qualities/blast-quality.md) (10) | Very Rare |
 
 ### Description
 
@@ -1962,7 +1962,7 @@ _Source: RT The Fringe is Yours, p. 149 (fan)_
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|
-| RT Into the Storm | 118 | official | Thrown | SBx3 | — | 0 | Blast (2) Snare | 0.5 kg | Extremely Rare |
+| RT Into the Storm | 118 | official | Thrown | SBx3 | — | 0 | [Blast](../qualities/blast-quality.md) (2) [Snare](../qualities/snare-quality.md) | 0.5 kg | Extremely Rare |
 
 ### Description
 
@@ -1974,7 +1974,7 @@ _Source: RT Into the Storm, p. 118_
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|
-| DH2 Enemies Within | 45 | official | Thrown | SBx3 | 1d10 X | 0 | Blast (2), Sanctified | – | Near Unique |
+| DH2 Enemies Within | 45 | official | Thrown | SBx3 | 1d10 X | 0 | [Blast](../qualities/blast-quality.md) (2), [Sanctified](../qualities/sanctified-quality.md) | – | Near Unique |
 
 ### Description
 
@@ -1990,7 +1990,7 @@ _Source: DH2 Enemies Within, p. 46_
 
 ### Description
 
-Deadly and fast acting, toxin grenades use lethal chemicals and viral agents which can permeate skin and even light protective gear. Anyone within 10 metres of a detonating Toxin grenade must succeed on a Difficult (–10) Toughness Test or suffer 2d10+4 damage (this damage also has the Toxic quality), bypassing armour and Toughness. Respirators and sealed armour provide a +20 bonus to this Test. This grenade can only be thrown.
+Deadly and fast acting, toxin grenades use lethal chemicals and viral agents which can permeate skin and even light protective gear. Anyone within 10 metres of a detonating Toxin grenade must succeed on a Difficult (–10) Toughness Test or suffer 2d10+4 damage (this damage also has the [Toxic](../qualities/toxic-quality.md) quality), bypassing armour and Toughness. Respirators and sealed armour provide a +20 bonus to this Test. This grenade can only be thrown.
 
 _Source: RT Into the Storm, p. 118_
 
@@ -1998,11 +1998,11 @@ _Source: RT Into the Storm, p. 118_
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|
-| OW Hammer of the Emperor | 116 | official | Thrown | SBx2 | 3d10 X | 0 | Blast (4) | 1 kg | Scarce |
+| OW Hammer of the Emperor | 116 | official | Thrown | SBx2 | 3d10 X | 0 | [Blast](../qualities/blast-quality.md) (4) | 1 kg | Scarce |
 
 ### Description
 
-More powerful than a frag grenade and better suited for combat use than the bulky demolition charge, the versatile tube charge, or frag pipe, is used to great effect by many veteran guardsmen. While lacking the range of a grenade or the sheer destructive power of a demolition charge, the tube charge finds a middle ground that appeals to many regiments favouring mobility, stealth, and sabotage tactics. These relatively simple explosives are much easier to acquire—and use—than melta bombs, but can pose a significant threat to light vehicles, as well as infantry. A standard tube charge is armed by ripping off a small patch, which leaves about 5 seconds to detonation. One or more tube charges can be linked to a timer or detonator, which is often done for purposes of sabotage and trap-setting. Setting tube charge requires a Routine (+10) Tech-Use Test. For each additional tube charge, increase the Damage inflicted by the explosion by +2 and the Blast Quality by 1. The weapon profile listed in Table 3–10: Grenades, Missiles, and Rounds represents a single tube charge, but linked charges held in a pack or satchel can be thrown following the rules for Throwing Objects on page 37 of the Only War Core Rulebook.
+More powerful than a frag grenade and better suited for combat use than the bulky demolition charge, the versatile tube charge, or frag pipe, is used to great effect by many veteran guardsmen. While lacking the range of a grenade or the sheer destructive power of a demolition charge, the tube charge finds a middle ground that appeals to many regiments favouring mobility, stealth, and sabotage tactics. These relatively simple explosives are much easier to acquire—and use—than melta bombs, but can pose a significant threat to light vehicles, as well as infantry. A standard tube charge is armed by ripping off a small patch, which leaves about 5 seconds to detonation. One or more tube charges can be linked to a timer or detonator, which is often done for purposes of sabotage and trap-setting. Setting tube charge requires a Routine (+10) Tech-Use Test. For each additional tube charge, increase the Damage inflicted by the explosion by +2 and the [Blast](../qualities/blast-quality.md) Quality by 1. The weapon profile listed in Table 3–10: Grenades, Missiles, and Rounds represents a single tube charge, but linked charges held in a pack or satchel can be thrown following the rules for Throwing Objects on page 37 of the Only War Core Rulebook.
 
 _Source: OW Hammer of the Emperor, p. 116_
 
@@ -2010,7 +2010,7 @@ _Source: OW Hammer of the Emperor, p. 116_
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|
-| RT Core Rulebook | 128 | official | Thrown | SBx3 | 3d10 I | 0 | Toxic††† | 0.5 kg | Extremely Rare |
+| RT Core Rulebook | 128 | official | Thrown | SBx3 | 3d10 I | 0 | [Toxic](../qualities/toxic-quality.md)††† | 0.5 kg | Extremely Rare |
 
 ### Description
 
@@ -2026,7 +2026,7 @@ _Source: RT Core Rulebook, p. 127_
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability | Req | Renown |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| RT Faith and Coin | 87 | official | Thrown | SBx3 | — | 0 | Blast (3) | 1.5 kg | Near Unique | — | — |
+| RT Faith and Coin | 87 | official | Thrown | SBx3 | — | 0 | [Blast](../qualities/blast-quality.md) (3) | 1.5 kg | Near Unique | — | — |
 | DW Core Rulebook | 151 | official | Thrown | SBx3 | Special | 0 | – | 1 kg | — | N/A | N/A |
 
 ### Description
@@ -2049,7 +2049,7 @@ _Source: DW Core Rulebook, p. 153_
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|
-| RT Hostile Acquisitions | 53 | official | Thrown | SBx3 | – | – | Blast (4), Snare | 1 kg | Scarce |
+| RT Hostile Acquisitions | 53 | official | Thrown | SBx3 | – | – | [Blast](../qualities/blast-quality.md) (4), [Snare](../qualities/snare-quality.md) | 1 kg | Scarce |
 
 ### Description
 
@@ -2061,8 +2061,8 @@ _Source: RT Hostile Acquisitions, p. 53_
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|
-| BC Core Rulebook | 160 | official | Thrown | SBx3 | — | 0 | Snare (2) | .5 kg | Rare |
-| DH2 Core Rulebook | 158 | official | Thrown | SBx3 | — | 0 | Blast (3), Snare (2) | 0.5 kg | Rare |
+| BC Core Rulebook | 160 | official | Thrown | SBx3 | — | 0 | [Snare](../qualities/snare-quality.md) (2) | .5 kg | Rare |
+| DH2 Core Rulebook | 158 | official | Thrown | SBx3 | — | 0 | [Blast](../qualities/blast-quality.md) (3), [Snare](../qualities/snare-quality.md) (2) | 0.5 kg | Rare |
 
 ### Description
 
@@ -2080,7 +2080,7 @@ _Source: DH2 Core Rulebook, p. 159_
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|
-| RT Hostile Acquisitions | 53 | official | – | – | – | – | Blast (6), Snare | 2 kg | Rare |
+| RT Hostile Acquisitions | 53 | official | – | – | – | – | [Blast](../qualities/blast-quality.md) (6), [Snare](../qualities/snare-quality.md) | 2 kg | Rare |
 
 ### Description
 
@@ -2092,11 +2092,11 @@ _Source: RT Hostile Acquisitions, p. 53 (described under “Web”)_
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|
-| DH2 Enemies Within | 45 | official | Thrown | SBx3 | 1d10+4 X | 3 | Blast (3), Corrosive, Flame, Smoke (5), Toxic (2) | 1 kg | Extremely Rare |
+| DH2 Enemies Within | 45 | official | Thrown | SBx3 | 1d10+4 X | 3 | [Blast](../qualities/blast-quality.md) (3), [Corrosive](../qualities/corrosive-quality.md), [Flame](../qualities/flame-quality.md), [Smoke](../qualities/smoke-quality.md) (5), [Toxic](../qualities/toxic-quality.md) (2) | 1 kg | Extremely Rare |
 
 ### Description
 
-Whitefire is a terrifying substance that burns exposed flesh more quickly than promethium. It also creates a caustic smoke that both obscures vision and poisons the air. Used throughout the Askellon Sector for both crowd control and to quickly eliminate massed hordes of foul mutants, this grenade has built up a reputation as a weapon of divine retribution. Whenever a character begins his turn in the cloud of smoke created by the Smoke quality of the grenade, he suffers a single automatic hit that inflicts 1d10 Impact damage with the Corrosive and Toxic (2) qualities and must test for suffocation (see page 243 of the DARK HERESY Core Rulebook).
+Whitefire is a terrifying substance that burns exposed flesh more quickly than promethium. It also creates a caustic smoke that both obscures vision and poisons the air. Used throughout the Askellon Sector for both crowd control and to quickly eliminate massed hordes of foul mutants, this grenade has built up a reputation as a weapon of divine retribution. Whenever a character begins his turn in the cloud of smoke created by the [Smoke](../qualities/smoke-quality.md) quality of the grenade, he suffers a single automatic hit that inflicts 1d10 Impact damage with the [Corrosive](../qualities/corrosive-quality.md) and [Toxic](../qualities/toxic-quality.md) (2) qualities and must test for suffocation (see page 243 of the DARK HERESY Core Rulebook).
 
 _Source: DH2 Enemies Within, p. 46_
 
@@ -2104,7 +2104,7 @@ _Source: DH2 Enemies Within, p. 46_
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|
-| RT Into the Storm | 144 | official | Thrown | SBx3 | 2d10 R | 0 | Blast (2) | 1 kg | Extremely Rare/Rare |
+| RT Into the Storm | 144 | official | Thrown | SBx3 | 2d10 R | 0 | [Blast](../qualities/blast-quality.md) (2) | 1 kg | Extremely Rare/Rare |
 
 ### Description
 
@@ -2116,7 +2116,7 @@ _Source: RT Into the Storm, p. 144_
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|
-| DH2 Enemies Beyond | 42 | official | Thrown | SBx3 | 1d10 X | 0 | Daemonbane, Sanctified, Smoke (3) | 0.5 kg | Rare |
+| DH2 Enemies Beyond | 42 | official | Thrown | SBx3 | 1d10 X | 0 | [Daemonbane](../qualities/daemonbane-quality.md), [Sanctified](../qualities/sanctified-quality.md), [Smoke](../qualities/smoke-quality.md) (3) | 0.5 kg | Rare |
 
 ### Description
 

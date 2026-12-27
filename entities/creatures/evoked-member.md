@@ -3,7 +3,7 @@ title: "Evoked Member"
 slug: evoked-member
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [creature, heretics-and-cultists, line-bc]
 sources:
@@ -39,8 +39,8 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Special |
 |---|---|---|---|---|---|---|---|
-| [Stub rifle](../weapons/stub-rifle.md) | Basic | 120m | S/–/– | 1d10+3 I | 1 | 5 | Full, Accurate |
-| [chain dagger](../weapons/chain-dagger.md) | Melee | — | — | 1d10+1 R | 2 | — | Tearing |
+| [Stub rifle](../weapons/stub-rifle.md) | Basic | 120m | S/–/– | 1d10+3 I | 1 | 5 | Full, [Accurate](../qualities/accurate-quality.md) |
+| [chain dagger](../weapons/chain-dagger.md) | Melee | — | — | 1d10+1 R | 2 | — | [Tearing](../qualities/tearing-quality.md) |
 
 _Source: BC Tome of Excess, p. 104_
 

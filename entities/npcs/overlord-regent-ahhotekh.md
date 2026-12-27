@@ -3,7 +3,7 @@ title: "Overlord-Regent Ahhotekh"
 slug: overlord-regent-ahhotekh
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [npc, necrons, line-dw]
 sources:
@@ -41,8 +41,8 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Staff of Light](../weapons/staff-of-light.md) (Ranged) | Basic | 25m | S/4/– | 1d10+8 E | 7 | — | — | Volatile |
-| [Staff of Light](../weapons/staff-of-light.md) (Melee) | Melee | — | — | 1d10+13 E | 4 | — | — | Balanced, Power Field |
+| [Staff of Light](../weapons/staff-of-light.md) (Ranged) | Basic | 25m | S/4/– | 1d10+8 E | 7 | — | — | [Volatile](../qualities/volatile-quality.md) |
+| [Staff of Light](../weapons/staff-of-light.md) (Melee) | Melee | — | — | 1d10+13 E | 4 | — | — | [Balanced](../qualities/balanced-quality.md), [Power Field](../qualities/power-field-quality.md) |
 
 _Source: DW The Outer Reach, p. 111_
 

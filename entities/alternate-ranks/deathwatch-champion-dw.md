@@ -3,7 +3,7 @@ title: "Deathwatch Champion (DW)"
 slug: deathwatch-champion-dw
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dw]
 tags: [advanced-speciality, line-dw]
 sources:
@@ -33,7 +33,7 @@ Deathwatch Champions gain a power sword and a combat shield as standard issue wa
 
 ## Champion special ability: xenos bane
 
-Deathwatch Champions excel at killing aliens and are masters of dispatching them in close combat with expert blade thrusts and crushing blows. As a result of this fearsome martial prowess the Champion has the ability to outright kill xenos with a single well-placed blow. Whenever the Champion scores Righteous Fury against an alien enemy with equal or fewer Wounds than he has (using his total rather than his current) the enemy must make a Challenging (+0) Toughness Test or be instantly slain. In addition, such is the champion’s skill at killing aliens that he knows just where to strike to cause lasting damage and the maximum amount of pain. To reflect this, all attacks (even unarmed ones) made by the champion against xenos creature count as having the Toxic Special Quality (see page 144 in the DEATHWATCH Rulebook). Because this is not a true poison but rather a cruel understanding of alien physiology, creatures normally immune to Toxic attacks will still be affected by it.
+Deathwatch Champions excel at killing aliens and are masters of dispatching them in close combat with expert blade thrusts and crushing blows. As a result of this fearsome martial prowess the Champion has the ability to outright kill xenos with a single well-placed blow. Whenever the Champion scores Righteous Fury against an alien enemy with equal or fewer Wounds than he has (using his total rather than his current) the enemy must make a Challenging (+0) Toughness Test or be instantly slain. In addition, such is the champion’s skill at killing aliens that he knows just where to strike to cause lasting damage and the maximum amount of pain. To reflect this, all attacks (even unarmed ones) made by the champion against xenos creature count as having the [Toxic](../qualities/toxic-quality.md) Special Quality (see page 144 in the DEATHWATCH Rulebook). Because this is not a true poison but rather a cruel understanding of alien physiology, creatures normally immune to Toxic attacks will still be affected by it.
 
 ## Intimidate new special use: distract
 

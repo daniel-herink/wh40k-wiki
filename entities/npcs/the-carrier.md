@@ -42,11 +42,11 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| Corrupted [hand cannon](../weapons/hand-cannon.md) | Pistol | 35m | S/–/– | 1d10+6 I | 2 | 5: | 2 Full | Toxic, Infectious |
+| Corrupted [hand cannon](../weapons/hand-cannon.md) | Pistol | 35m | S/–/– | 1d10+6 I | 2 | 5: | 2 Full | [Toxic](../qualities/toxic-quality.md), Infectious |
 
 ### Special rules
 
-**Infectious:** Whenever a living creature suffers Damage from the Toxic Quality of this weapon, it also suffers 1d5 Toughness Damage. Any creature slain by this weapon rises as a Plaguebearer (see page 141).
+**Infectious:** Whenever a living creature suffers Damage from the [Toxic](../qualities/toxic-quality.md) Quality of this weapon, it also suffers 1d5 Toughness Damage. Any creature slain by this weapon rises as a Plaguebearer (see page 141).
 
 _Source: RT The Navis Primer, p. 139_
 

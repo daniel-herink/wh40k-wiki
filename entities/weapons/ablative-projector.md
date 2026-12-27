@@ -3,7 +3,7 @@ title: "Ablative Projector"
 slug: ablative-projector
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh2]
 tags: [weapon, line-dh2]
 sources:
@@ -17,7 +17,7 @@ class: ["Basic"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH2 Enemies Without | 52 | official | Basic | 100m | S/2/– | 1d10+8 E | 5 | – | – | Reliable, Vengeful (9) | 10 kg | Extremely Rare |
+| DH2 Enemies Without | 52 | official | Basic | 100m | S/2/– | 1d10+8 E | 5 | – | – | [Reliable](../qualities/reliable-quality.md), [Vengeful](../qualities/vengeful-quality.md) (9) | 10 kg | Extremely Rare |
 
 ## Description
 

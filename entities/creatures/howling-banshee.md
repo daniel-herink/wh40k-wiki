@@ -3,7 +3,7 @@ title: "Howling Banshee"
 slug: howling-banshee
 type: creature
 created: 2026-12-24
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [rt]
 tags: [creature, eldar, line-rt]
 sources:
@@ -38,7 +38,7 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| [Banshee Power Sword](../weapons/banshee-power-sword.md) | — | — | 1d10+9 E | 6 | — | — | Power Field, Balanced |
+| [Banshee Power Sword](../weapons/banshee-power-sword.md) | — | — | 1d10+9 E | 6 | — | — | [Power Field](../qualities/power-field-quality.md), [Balanced](../qualities/balanced-quality.md) |
 | [Shuriken Pistol](../weapons/shuriken-pistol.md) | 30m | S/3/5 | 1d10+2 R | 4 | 40 | 2 Full | — |
 
 ### Special rules

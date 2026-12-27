@@ -3,7 +3,7 @@ title: "Imperial Guardsman"
 slug: imperial-guardsman
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw, bc, ow]
 tags: [creature, people-of-the-imperium, line-dw, line-bc, line-ow]
 sources:
@@ -56,8 +56,8 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| [Combat Knife](../weapons/combat-knife.md) | — | — | 1d5+6 R | — | — | — | Primitive |
-| [Lasgun](../weapons/lasgun.md) | 100m | S/3/– | 1d10+3 E | 0 | 60 | Full | Reliable |
+| [Combat Knife](../weapons/combat-knife.md) | — | — | 1d5+6 R | — | — | — | [Primitive](../qualities/primitive-quality.md) |
+| [Lasgun](../weapons/lasgun.md) | 100m | S/3/– | 1d10+3 E | 0 | 60 | Full | [Reliable](../qualities/reliable-quality.md) |
 
 _Source: DW Core Rulebook, p. 377_
 
@@ -97,7 +97,7 @@ _Source: DW Core Rulebook, p. 376–377_
 |---|---|---|---|---|---|---|---|---|
 | Guard Issue [Lasgun](../weapons/lasgun.md) | Basic | 100m | S/3/– | 1d10+3 E | 0 | 60 | Full | Variable Setting |
 | [Combat Knife](../weapons/combat-knife.md) | — | — | — | 1d5+3 | 0 | — | — | — |
-| [Frag Grenades](../gear/grenades-and-missiles.md#frag-grenade) | Thrown | 9m | S/–/– | 2d10 X | 0 | 1 | — | Blast [3] |
+| [Frag Grenades](../gear/grenades-and-missiles.md#frag-grenade) | Thrown | 9m | S/–/– | 2d10 X | 0 | 1 | — | [Blast](../qualities/blast-quality.md) [3] |
 
 _Source: BC Core Rulebook, p. 365_
 
@@ -137,7 +137,7 @@ _Source: BC Core Rulebook, p. 365_
 |---|---|---|---|---|---|---|---|---|
 | Guard Issue [Lasgun](../weapons/lasgun.md) | Basic | 100m | S/3/– | 1d10+3 E | 0 | 60 | Full | Variable Setting |
 | [Combat Knife](../weapons/combat-knife.md) | — | — | — | 1d5+3 | 0 | — | — | — |
-| [Frag Grenades](../gear/grenades-and-missiles.md#frag-grenade) | Thrown | 9m | S/–/– | 2d10 X | 0 | 1 | — | Blast [3] |
+| [Frag Grenades](../gear/grenades-and-missiles.md#frag-grenade) | Thrown | 9m | S/–/– | 2d10 X | 0 | 1 | — | [Blast](../qualities/blast-quality.md) [3] |
 
 _Source: BC Hand of Corruption, p. 131_
 
@@ -187,9 +187,9 @@ _Source: BC Hand of Corruption, p. 131_
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| M36 [lasgun](../weapons/lasgun.md) | Basic | 100m | S/3/– | 1d10+3 E | 0 | 60 | Full | Reliable |
+| M36 [lasgun](../weapons/lasgun.md) | Basic | 100m | S/3/– | 1d10+3 E | 0 | 60 | Full | [Reliable](../qualities/reliable-quality.md) |
 | [combat knife](../weapons/combat-knife.md) | Melee | — | — | 1d5+3 | 0 | — | — | — |
-| [frag grenades](../gear/grenades-and-missiles.md#frag-grenade) | Thrown | 9m | S/–/– | 2d10 X | 0 | 1 | — | Blast [3] |
+| [frag grenades](../gear/grenades-and-missiles.md#frag-grenade) | Thrown | 9m | S/–/– | 2d10 X | 0 | 1 | — | [Blast](../qualities/blast-quality.md) [3] |
 
 _Source: OW Core Rulebook, p. 373_
 

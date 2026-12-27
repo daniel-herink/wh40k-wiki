@@ -53,9 +53,9 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Shardcarbine](../weapons/shardcarbine.md) | Basic | 60m | S/3/5 | 1d10+2 R | — | 50 | 2 Full | Storm, Toxic [1] |
-| [splinter pistol](../weapons/splinter-pistol.md) | Pistol | 30m | S/3/5 | 1d10+2 R | 3 | 50 | 2 Full | Toxic [1] |
-| xenos blade | Melee | — | — | 1d10+9 R | 2 | — | — | Balanced, Razor Sharp |
+| [Shardcarbine](../weapons/shardcarbine.md) | Basic | 60m | S/3/5 | 1d10+2 R | — | 50 | 2 Full | [Storm](../qualities/storm-quality.md), [Toxic](../qualities/toxic-quality.md) [1] |
+| [splinter pistol](../weapons/splinter-pistol.md) | Pistol | 30m | S/3/5 | 1d10+2 R | 3 | 50 | 2 Full | [Toxic](../qualities/toxic-quality.md) [1] |
+| xenos blade | Melee | — | — | 1d10+9 R | 2 | — | — | [Balanced](../qualities/balanced-quality.md), [Razor Sharp](../qualities/razor-sharp-quality.md) |
 
 _Source: OW Enemies of the Imperium, p. 84_
 
@@ -116,9 +116,9 @@ _Source: OW Enemies of the Imperium, p. 83–84_
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Shardcarbine](../weapons/shardcarbine.md) | Basic | 60m | S/3/5 | 1d10+2 (R) | 3 | 150 | 2 Full | Storm, Toxic (1) |
-| [Splinter Pistol](../weapons/splinter-pistol.md) | Pistol | 30m | S/3/– | 1d10+2 (R) | 3 | 120 | 2 Full | Toxic (1) |
-| Xenos Blade | Melee | — | — | 1d10+14 (R) | 2 | — | — | Balanced, Razor Sharp |
+| [Shardcarbine](../weapons/shardcarbine.md) | Basic | 60m | S/3/5 | 1d10+2 (R) | 3 | 150 | 2 Full | [Storm](../qualities/storm-quality.md), [Toxic](../qualities/toxic-quality.md) (1) |
+| [Splinter Pistol](../weapons/splinter-pistol.md) | Pistol | 30m | S/3/– | 1d10+2 (R) | 3 | 120 | 2 Full | [Toxic](../qualities/toxic-quality.md) (1) |
+| Xenos Blade | Melee | — | — | 1d10+14 (R) | 2 | — | — | [Balanced](../qualities/balanced-quality.md), [Razor Sharp](../qualities/razor-sharp-quality.md) |
 
 #### Special rules
 

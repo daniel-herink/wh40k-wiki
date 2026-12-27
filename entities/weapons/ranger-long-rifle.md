@@ -3,7 +3,7 @@ title: "Ranger Long Rifle"
 slug: ranger-long-rifle
 type: weapon
 created: 2026-12-22
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh1, rt]
 tags: [weapon, line-dh1, line-rt]
 sources:
@@ -18,8 +18,8 @@ class: ["Basic"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 Creatures Anathema | 86 | official | Basic | 200m | S/–/– | 1d10+3 E | 2† | 40 | Full | Accurate, Reliable | 2 kg | 8,500 | Very Rare |
-| RT Eldar Character Guide | 54 | fan | Basic | 200m | S/–/– | 1d10+3 E | 2 | 40 | Full | Accurate, Reliable | 4 kg | — | Very Rare |
+| DH1 Creatures Anathema | 86 | official | Basic | 200m | S/–/– | 1d10+3 E | 2† | 40 | Full | [Accurate](../qualities/accurate-quality.md), [Reliable](../qualities/reliable-quality.md) | 2 kg | 8,500 | Very Rare |
+| RT Eldar Character Guide | 54 | fan | Basic | 200m | S/–/– | 1d10+3 E | 2 | 40 | Full | [Accurate](../qualities/accurate-quality.md), [Reliable](../qualities/reliable-quality.md) | 4 kg | — | Very Rare |
 
 ## Description
 

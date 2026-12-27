@@ -3,7 +3,7 @@ title: "Scum"
 slug: scum
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dh1]
 tags: [creature, outlaws-and-renegades, line-dh1]
 sources:
@@ -34,7 +34,7 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| [Knife](../weapons/knife.md) | 3m | — | 1d5+3 R | — | — | — | Primitive |
+| [Knife](../weapons/knife.md) | 3m | — | 1d5+3 R | — | — | — | [Primitive](../qualities/primitive-quality.md) |
 | [stub automatic](../weapons/stub-automatic.md) | 30m | S/3/– | 1d10+3 I | 0 | 9 | Full | — |
 
 _Source: DH1 Core Rulebook, p. 345_

@@ -37,7 +37,7 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Cyclops demolition charge | 4d10+10 X | 8 | Blast [1d10+10], Concussive [5], Special [see below] |
+| Cyclops demolition charge | 4d10+10 X | 8 | [Blast](../qualities/blast-quality.md) [1d10+10], [Concussive](../qualities/concussive-quality.md) [5], Special [see below] |
 
 ### Special rules
 

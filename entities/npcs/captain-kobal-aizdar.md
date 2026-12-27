@@ -36,7 +36,7 @@ sources:
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
 | [Hand cannon](../weapons/hand-cannon.md) | 35m | S/–/– | 1d10+4 I | 2 | 5 | 2Full | — |
-| [power sword](../weapons/power-sword.md) | — | — | 1d10+9 E | 6 | — | — | Balanced, Power Field |
+| [power sword](../weapons/power-sword.md) | — | — | 1d10+9 E | 6 | — | — | [Balanced](../qualities/balanced-quality.md), [Power Field](../qualities/power-field-quality.md) |
 
 _Source: DH1 Purge the Unclean, p. 130_
 

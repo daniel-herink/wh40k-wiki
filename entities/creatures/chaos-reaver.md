@@ -3,7 +3,7 @@ title: "Chaos Reaver"
 slug: chaos-reaver
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [rt]
 tags: [creature, heretics-and-cultists, line-rt]
 sources:
@@ -46,7 +46,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| [Pump-Action Shotgun](../weapons/pump-action-shotgun.md) | 30m | S/–/– | 1d10+4 I | 0 | 8 | 2 Full | Scatter |
+| [Pump-Action Shotgun](../weapons/pump-action-shotgun.md) | 30m | S/–/– | 1d10+4 I | 0 | 8 | 2 Full | [Scatter](../qualities/scatter-quality.md) |
 | [Hand Cannon](../weapons/hand-cannon.md) | 35m | S/–/– | 1d10+4 I | 2 | 5 | 2 Full | — |
 
 _Source: RT Warpstorm 2: Citadel of Skulls, p. 59_
@@ -77,13 +77,13 @@ _Source: RT Warpstorm 2: Citadel of Skulls, p. 59_
 
 **Gear:** Respirator, Chaos Charm, 4 extra clips for weapon
 
-**Weapons:** Autogun or Good Craftsmanship Combat Shotgun, Good Quality Monosword
+**Weapons:** Autogun or [Good Craftsmanship](../qualities/craftsmanship.md) Combat Shotgun, Good Quality Monosword
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
 | [Autogun](../weapons/autogun.md) | 90m | S/3/10 | 1d10+3 I | 0 | 30 | 2 Full | — |
-| Good Craftsmanship Combat Shotgun | 30m | S/3/– | 1d10+4 I | 0 | 18 | Full | Scatter |
-| Good Quality Monosword | — | — | 1d10+3 R | 2 | — | — | Balanced |
+| Good Craftsmanship Combat Shotgun | 30m | S/3/– | 1d10+4 I | 0 | 18 | Full | [Scatter](../qualities/scatter-quality.md) |
+| Good Quality Monosword | — | — | 1d10+3 R | 2 | — | — | [Balanced](../qualities/balanced-quality.md) |
 
 _Source: RT Warpstorm 3: Fallen Suns, p. 62_
 

@@ -37,8 +37,8 @@ sources:
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
 | [Bolt pistol](../weapons/bolt-pistol.md) | 30m | S/2/– | 1d10+5 X | 4 | 12 | Full | — |
-| compact [laspistol](../weapons/laspistol.md) | 15 | S/–/– | 1d10+1 E | — | 15 | Full | Reliable |
-| [chainsword](../weapons/chainsword.md) | — | — | 1d10+5 R | 2 | — | — | Balanced, Tearing |
+| compact [laspistol](../weapons/laspistol.md) | 15 | S/–/– | 1d10+1 E | — | 15 | Full | [Reliable](../qualities/reliable-quality.md) |
+| [chainsword](../weapons/chainsword.md) | — | — | 1d10+5 R | 2 | — | — | [Balanced](../qualities/balanced-quality.md), [Tearing](../qualities/tearing-quality.md) |
 
 _Includes Strength Bonus._
 

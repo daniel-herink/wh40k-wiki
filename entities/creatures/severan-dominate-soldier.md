@@ -3,7 +3,7 @@ title: "Severan Dominate Soldier"
 slug: severan-dominate-soldier
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [ow]
 tags: [creature, outlaws-and-renegades, line-ow]
 sources:
@@ -55,11 +55,11 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| M36 [lasgun](../weapons/lasgun.md) | Basic | 100m | S/3/– | 1d10+3 E | 0 | 60 | Full | Reliable |
+| M36 [lasgun](../weapons/lasgun.md) | Basic | 100m | S/3/– | 1d10+3 E | 0 | 60 | Full | [Reliable](../qualities/reliable-quality.md) |
 | [autogun](../weapons/autogun.md) | Basic | 100m | S/3/10 | 1d10+3 I | 0 | 30 | Full | — |
-| [shotgun](../weapons/shotgun.md) | Basic | 30m | S/–/– | 1d10+4 I | 0 | 8 | 2 Full | Scatter |
+| [shotgun](../weapons/shotgun.md) | Basic | 30m | S/–/– | 1d10+4 I | 0 | 8 | 2 Full | [Scatter](../qualities/scatter-quality.md) |
 | [combat knife](../weapons/combat-knife.md) | Melee | — | — | 1d5+3 R | 0 | — | — | — |
-| [frag grenades](../gear/grenades-and-missiles.md#frag-grenade) | Thrown | 9m | S/–/– | 2d10 X | 0 | 1 | — | Blast [3] |
+| [frag grenades](../gear/grenades-and-missiles.md#frag-grenade) | Thrown | 9m | S/–/– | 2d10 X | 0 | 1 | — | [Blast](../qualities/blast-quality.md) [3] |
 
 _Source: OW No Surrender, p. 121_
 
@@ -106,10 +106,10 @@ _Source: OW No Surrender, p. 121_
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
 | [Autogun](../weapons/autogun.md) | Basic | 100m | S/3/10 | 1d10+3 I | 0 | 30 | Full | — |
-| [lascarbine](../weapons/las-carbine.md) | Basic | 75m | S/2/– | 1d10+3 E | 0 | 60 | Half | Reliable |
+| [lascarbine](../weapons/las-carbine.md) | Basic | 75m | S/2/– | 1d10+3 E | 0 | 60 | Half | [Reliable](../qualities/reliable-quality.md) |
 | [shotgun](../weapons/shotgun.md) | Basic | 30m | S/–/– | 1d10+4 I | 0 | 8 | 2 Full | — |
 | [combat knife](../weapons/combat-knife.md) | Melee | — | — | 1d5+3 R | 0 | — | — | — |
-| [frag grenades](../gear/grenades-and-missiles.md#frag-grenade) | Thrown | 9m | S/–/– | 2d10 X | 0 | 1 | — | Blast [3] |
+| [frag grenades](../gear/grenades-and-missiles.md#frag-grenade) | Thrown | 9m | S/–/– | 2d10 X | 0 | 1 | — | [Blast](../qualities/blast-quality.md) [3] |
 
 _Source: OW Enemies of the Imperium, p. 29_
 
@@ -173,7 +173,7 @@ _Source: OW Enemies of the Imperium, p. 29–30_
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Lasgun](../weapons/lasgun.md) | Basic | 100m | S/3/– | 1d10+3 E | 0 | 60 | Full | Reliable |
+| [Lasgun](../weapons/lasgun.md) | Basic | 100m | S/3/– | 1d10+3 E | 0 | 60 | Full | [Reliable](../qualities/reliable-quality.md) |
 | [combat knife](../weapons/combat-knife.md) | — | — | — | 1d5+3 | 0 | — | — | — |
 
 #### Special rules

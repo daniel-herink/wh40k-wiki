@@ -34,8 +34,8 @@ aliases: ["Godwyn-De'az Storm Bolter", "Ryza-pattern Storm Bolter", "Storm Bolte
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| OW Core Rulebook | 175 | official | Basic | 90m | S/2/4 | 1d10+5 X | 4 | 60 | Full | Storm, Tearing | 9 kg | Extremely Rare |
-| DH2 Core Rulebook | 153 | official | Basic | 90m | S/2/4 | 1d10+5 X | 4 | 60 | Full | Storm, Tearing | 9 kg | Extremely Rare |
+| OW Core Rulebook | 175 | official | Basic | 90m | S/2/4 | 1d10+5 X | 4 | 60 | Full | [Storm](../qualities/storm-quality.md), [Tearing](../qualities/tearing-quality.md) | 9 kg | Extremely Rare |
+| DH2 Core Rulebook | 153 | official | Basic | 90m | S/2/4 | 1d10+5 X | 4 | 60 | Full | [Storm](../qualities/storm-quality.md), [Tearing](../qualities/tearing-quality.md) | 9 kg | Extremely Rare |
 
 ### Description
 
@@ -53,7 +53,7 @@ _Source: DH2 Core Rulebook, p. 152_
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT Core Rulebook | 119 | official | Basic | 90m | S/2/4 | 1d10+5 X | 4 | 60 | Full | Storm, Tearing | 9 kg | Extremely Rare |
+| RT Core Rulebook | 119 | official | Basic | 90m | S/2/4 | 1d10+5 X | 4 | 60 | Full | [Storm](../qualities/storm-quality.md), [Tearing](../qualities/tearing-quality.md) | 9 kg | Extremely Rare |
 
 ### Description
 
@@ -63,8 +63,8 @@ Same text as [Storm Bolter](#storm-bolter).
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 Blood of Martyrs | 115 | official | Basic | 90m | S/2/4 | 1d10+5 X | 4 | 60 | Full | Reliable, Tearing, Storm | 12 kg | 9,000 | Extremely Rare |
-| DH2 Enemies Within | 44 | official | Basic | 80m | S/2/4 | 1d10+5 X | 4 | 60 | Full | Reliable, Storm, Tearing | 8 kg | — | Near Unique |
+| DH1 Blood of Martyrs | 115 | official | Basic | 90m | S/2/4 | 1d10+5 X | 4 | 60 | Full | [Reliable](../qualities/reliable-quality.md), [Tearing](../qualities/tearing-quality.md), [Storm](../qualities/storm-quality.md) | 12 kg | 9,000 | Extremely Rare |
+| DH2 Enemies Within | 44 | official | Basic | 80m | S/2/4 | 1d10+5 X | 4 | 60 | Full | [Reliable](../qualities/reliable-quality.md), [Storm](../qualities/storm-quality.md), [Tearing](../qualities/tearing-quality.md) | 8 kg | — | Near Unique |
 
 ### Description
 
@@ -76,7 +76,7 @@ _Source: DH1 Blood of Martyrs, p. 115_
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 Ascension | 138 | official | Basic | 90m | S/2/4 | 1d10+5 X | 4 | 60 | Full | Storm, Tearing | 9 kg | Extremely Rare |
+| DH1 Ascension | 138 | official | Basic | 90m | S/2/4 | 1d10+5 X | 4 | 60 | Full | [Storm](../qualities/storm-quality.md), [Tearing](../qualities/tearing-quality.md) | 9 kg | Extremely Rare |
 
 ### Description
 

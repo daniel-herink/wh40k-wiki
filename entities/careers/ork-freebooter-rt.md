@@ -3,7 +3,7 @@ title: "Ork Freebooter (RT)"
 slug: ork-freebooter-rt
 type: career
 created: 2026-12-23
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [rt]
 tags: [career, career-path, line-rt]
 sources:
@@ -41,7 +41,7 @@ _Source: RT Into the Storm, p. 67_
 
 **Starting Traits:** ‘Ard, Made Fer Fightin’, Make It Work, Might Makes Right, Mob Rule
 
-**Starting Gear:** Common-Craftsmanship Shoota, or Good-Craftsmanship Slugga, plus one Best-Craftsmanship Choppa or Good-Craftsmanship Big Choppa. Ork style void suit, Squig-hide Coat and Squig-hide Leggings. Helmet or skull taken from fallen foe. 1d5 Teef.
+**Starting Gear:** [Common-Craftsmanship](../qualities/craftsmanship.md) Shoota, or Good-Craftsmanship Slugga, plus one Best-Craftsmanship Choppa or Good-Craftsmanship Big Choppa. Ork style void suit, Squig-hide Coat and Squig-hide Leggings. Helmet or skull taken from fallen foe. 1d5 Teef.
 
 _Source: RT Into the Storm, p. 67_
 

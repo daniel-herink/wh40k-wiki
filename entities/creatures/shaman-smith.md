@@ -3,7 +3,7 @@ title: "Shaman-Smith"
 slug: shaman-smith
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [creature, heretics-and-cultists, line-bc]
 sources:
@@ -40,7 +40,7 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Chain dagger](../weapons/chain-dagger.md) | Melee | — | — | 1d10+4 R | 2 | — | — | Tearing |
+| [Chain dagger](../weapons/chain-dagger.md) | Melee | — | — | 1d10+4 R | 2 | — | — | [Tearing](../qualities/tearing-quality.md) |
 | [hand cannon](../weapons/hand-cannon.md) | Pistol | 35m | S/–/– | 1d10+4 R | 2 | 5 | 2 Full | — |
 | sacrificial knife | Melee | — | — | 1d5+3 R | 0 | — | — | — |
 

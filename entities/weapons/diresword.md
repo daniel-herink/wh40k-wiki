@@ -3,7 +3,7 @@ title: "Diresword"
 slug: diresword
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh1, rt]
 tags: [weapon, line-dh1, line-rt]
 sources:
@@ -18,8 +18,8 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 Ascension | 211 | official | — | — | — | 1d10+3 | 6 | — | — | Balanced | 4 kg | Near Unique |
-| RT Eldar Character Guide | 54 | fan | Melee | — | — | 1d10 E | 6 | — | — | Balanced, Special | 5 kg | Unique |
+| DH1 Ascension | 211 | official | — | — | — | 1d10+3 | 6 | — | — | [Balanced](../qualities/balanced-quality.md) | 4 kg | Near Unique |
+| RT Eldar Character Guide | 54 | fan | Melee | — | — | 1d10 E | 6 | — | — | [Balanced](../qualities/balanced-quality.md), Special | 5 kg | Unique |
 
 ## Description
 

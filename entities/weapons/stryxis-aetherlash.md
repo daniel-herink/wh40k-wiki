@@ -3,7 +3,7 @@ title: "Stryxis Aetherlash"
 slug: stryxis-aetherlash
 type: weapon
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -17,7 +17,7 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|
-| RT Hostile Acquisitions | 56 | official | Melee | 3m | 2d5 R | 0 | Flexible | 1 kg | Near Unique |
+| RT Hostile Acquisitions | 56 | official | Melee | 3m | 2d5 R | 0 | [Flexible](../qualities/flexible-quality.md) | 1 kg | Near Unique |
 
 ## Description
 

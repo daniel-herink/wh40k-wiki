@@ -37,7 +37,7 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Claws | 1d10+4 | — | Primitive |
+| Claws | 1d10+4 | — | [Primitive](../qualities/primitive-quality.md) |
 
 _Source: DH1 Purge the Unclean, p. 89_
 

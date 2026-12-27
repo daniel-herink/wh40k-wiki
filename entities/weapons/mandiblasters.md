@@ -3,7 +3,7 @@ title: "Mandiblasters"
 slug: mandiblasters
 type: weapon
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt]
 tags: [weapon, line-rt, fan-made]
 authority: fan
@@ -22,8 +22,8 @@ class: ["Basic", "Pistol"]
 
 | Source | Page | Authority | Mode | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT Eldar Character Guide | 54 | fan | — | Pistol | 3m | S/–/– | 1d10+3 R | 2 | 30 | Full | Reliable, Special | 1 kg | Near Unique |
-| RT Fear and Loathing 1.5.2 (as “Mandiblaster”) | 86 | fan | – | Basic | 3m | S/-/- | 1d10+3E | 2 | 30 | Full | Reliable | — | Near Unique |
+| RT Eldar Character Guide | 54 | fan | — | Pistol | 3m | S/–/– | 1d10+3 R | 2 | 30 | Full | [Reliable](../qualities/reliable-quality.md), Special | 1 kg | Near Unique |
+| RT Fear and Loathing 1.5.2 (as “Mandiblaster”) | 86 | fan | – | Basic | 3m | S/-/- | 1d10+3E | 2 | 30 | Full | [Reliable](../qualities/reliable-quality.md) | — | Near Unique |
 
 ## Description
 

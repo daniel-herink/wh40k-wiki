@@ -3,7 +3,7 @@ title: "Xur Warrior"
 slug: xur-warrior
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [creature, heretics-and-cultists, line-bc]
 sources:
@@ -39,8 +39,8 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Lance goad](../weapons/lance-goad.md) | Melee | — | — | 1d10+6 R | 1 | — | — | Primitive [7], Shocking, Unbalanced |
-| [bow](../weapons/bow.md) | Basic | 40m | S/–/– | 1d10 R | 0 | 1 | Half | Primitive [6], Reliable |
+| [Lance goad](../weapons/lance-goad.md) | Melee | — | — | 1d10+6 R | 1 | — | — | [Primitive](../qualities/primitive-quality.md) [7], [Shocking](../qualities/shocking-quality.md), [Unbalanced](../qualities/unbalanced-quality.md) |
+| [bow](../weapons/bow.md) | Basic | 40m | S/–/– | 1d10 R | 0 | 1 | Half | [Primitive](../qualities/primitive-quality.md) [6], [Reliable](../qualities/reliable-quality.md) |
 
 ### Special rules
 

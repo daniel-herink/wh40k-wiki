@@ -89,7 +89,7 @@ _Source: RT Into the Storm, p. 187–188_
 
 | Weapon | Mounting | Facing | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|---|
-| Dakkagun | Fixed | Front | 75m | –/3/5 | 2d10+4 I | 4 | 80 | 2 Full | Inaccurate, Unreliable |
+| Dakkagun | Fixed | Front | 75m | –/3/5 | 2d10+4 I | 4 | 80 | 2 Full | [Inaccurate](../qualities/inaccurate-quality.md), [Unreliable](../qualities/unreliable-quality.md) |
 
 #### Special rules
 

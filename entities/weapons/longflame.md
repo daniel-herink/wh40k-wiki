@@ -3,7 +3,7 @@ title: "Longflame"
 slug: longflame
 type: weapon
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dh2]
 tags: [weapon, line-dh2]
 sources:
@@ -17,7 +17,7 @@ class: ["Heavy"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH2 Enemies Within | 44 | official | Heavy | 200m | S/–/– | 1d10 R | 0 | 1 | — | Blast (4), Flame, Inaccurate, Primitive (8) | 6 kg | Rare |
+| DH2 Enemies Within | 44 | official | Heavy | 200m | S/–/– | 1d10 R | 0 | 1 | — | [Blast](../qualities/blast-quality.md) (4), [Flame](../qualities/flame-quality.md), [Inaccurate](../qualities/inaccurate-quality.md), [Primitive](../qualities/primitive-quality.md) (8) | 6 kg | Rare |
 
 ## Description
 

@@ -20,9 +20,9 @@ class: ["Hazard", "Heavy"]
 
 | Source | Page | Authority | Mode | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT Tau Character Guide (as “Phased Ion Gun”) | 36 | official | — | Heavy | 40m | S/4/8 | 1d10+9 E | 4 | 150 | 2 Full | Overcharge (6) | 35 kg | Near Unique |
-| RT Twilight Crusade (as “Phased Ion Gun”) | 93 | official | — | Heavy | 40m | S/4/8 | 1d10+9 E | 4 | 150 | 2 Full | Overcharge (6)† | 35 kg | Near Unique |
-| RT Fear and Loathing 1.5.2 (as “Phased Ion Gun”) | 81 | fan | – | Hazard | 60m | -/-/10 | 1d10+5E | 5 | — | — | Tearing, Razor Sharp | — | Extremely Rare |
+| RT Tau Character Guide (as “Phased Ion Gun”) | 36 | official | — | Heavy | 40m | S/4/8 | 1d10+9 E | 4 | 150 | 2 Full | [Overcharge](../qualities/overcharge-quality.md) (6) | 35 kg | Near Unique |
+| RT Twilight Crusade (as “Phased Ion Gun”) | 93 | official | — | Heavy | 40m | S/4/8 | 1d10+9 E | 4 | 150 | 2 Full | [Overcharge](../qualities/overcharge-quality.md) (6)† | 35 kg | Near Unique |
+| RT Fear and Loathing 1.5.2 (as “Phased Ion Gun”) | 81 | fan | – | Hazard | 60m | -/-/10 | 1d10+5E | 5 | — | — | [Tearing](../qualities/tearing-quality.md), [Razor Sharp](../qualities/razor-sharp-quality.md) | — | Extremely Rare |
 
 ## Mounted on
 

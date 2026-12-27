@@ -3,7 +3,7 @@ title: "Helwyr Tribesman"
 slug: helwyr-tribesman
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [creature, heretics-and-cultists, line-bc]
 sources:
@@ -38,8 +38,8 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| Barkweed whip | Melee | — | — | 1d10+6 R | 2 | — | — | Crippling [2], Primitive [7], Tearing |
-| razor rifle | Basic | 80m | S/–/– | 2d10 R | 4 | 16 | Full | Crippling [2], Razor Sharp, Shocking, Tearing |
+| Barkweed whip | Melee | — | — | 1d10+6 R | 2 | — | — | [Crippling](../qualities/crippling-quality.md) [2], [Primitive](../qualities/primitive-quality.md) [7], [Tearing](../qualities/tearing-quality.md) |
+| razor rifle | Basic | 80m | S/–/– | 2d10 R | 4 | 16 | Full | [Crippling](../qualities/crippling-quality.md) [2], [Razor Sharp](../qualities/razor-sharp-quality.md), [Shocking](../qualities/shocking-quality.md), [Tearing](../qualities/tearing-quality.md) |
 
 ### Special rules
 

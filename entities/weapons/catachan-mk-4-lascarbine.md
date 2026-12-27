@@ -3,7 +3,7 @@ title: "Catachan Mk.4 Lascarbine"
 slug: catachan-mk-4-lascarbine
 type: weapon
 created: 2026-12-23
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dh1]
 tags: [weapon, line-dh1, fan-made]
 authority: fan
@@ -20,7 +20,7 @@ class: ["Basic"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 Las Weapons | 11 | fan | Basic | 60m | S/2/- | by magazine | by magazine | Laspack | Full | Reliable, Setting selector | 3 kg | 75 | Common |
+| DH1 Las Weapons | 11 | fan | Basic | 60m | S/2/- | by magazine | by magazine | Laspack | Full | [Reliable](../qualities/reliable-quality.md), [Setting selector](../qualities/setting-selector-quality.md) | 3 kg | 75 | Common |
 
 ## Description
 

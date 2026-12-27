@@ -3,7 +3,7 @@ title: "Shardcaster"
 slug: shardcaster
 type: weapon
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -17,7 +17,7 @@ class: ["Basic"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT Hostile Acquisitions | 54 | official | Basic | 40m | S/3/– | 1d10+4 R | 4 | 60 | 6 Full | Scatter, Tearing | 5 kg | Very Rare |
+| RT Hostile Acquisitions | 54 | official | Basic | 40m | S/3/– | 1d10+4 R | 4 | 60 | 6 Full | [Scatter](../qualities/scatter-quality.md), [Tearing](../qualities/tearing-quality.md) | 5 kg | Very Rare |
 
 ## Description
 

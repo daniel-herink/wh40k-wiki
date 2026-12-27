@@ -38,7 +38,7 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Talons and jaws | 1d10+12 R | — | Tearing |
+| Talons and jaws | 1d10+12 R | — | [Tearing](../qualities/tearing-quality.md) |
 
 _Includes Strength Bonus._
 

@@ -3,7 +3,7 @@ title: "Mutant Outcast"
 slug: mutant-outcast
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [rt]
 tags: [creature, mutants, line-rt]
 sources:
@@ -35,7 +35,7 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Improvised club | 1d10+1 I | — | Primitive |
+| Improvised club | 1d10+1 I | — | [Primitive](../qualities/primitive-quality.md) |
 
 _Source: RT Core Rulebook, p. 373_
 

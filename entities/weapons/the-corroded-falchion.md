@@ -3,7 +3,7 @@ title: "The Corroded Falchion"
 slug: the-corroded-falchion
 type: weapon
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dw]
 tags: [weapon, line-dw]
 sources:
@@ -17,7 +17,7 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DW Rites of Battle | 161 | official | Melee | — | — | 1d10+5 R | 3 | — | N/A | Balanced, Devastating (1), Toxic | 8 kg | 30 | Hero |
+| DW Rites of Battle | 161 | official | Melee | — | — | 1d10+5 R | 3 | — | N/A | [Balanced](../qualities/balanced-quality.md), [Devastating](../qualities/devastating-quality.md) (1), [Toxic](../qualities/toxic-quality.md) | 8 kg | 30 | Hero |
 
 ## Description
 

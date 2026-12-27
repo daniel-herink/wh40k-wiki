@@ -3,7 +3,7 @@ title: "Void Shrikes Sergeant"
 slug: void-shrikes-sergeant
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [ow]
 tags: [creature, people-of-the-imperium, line-ow]
 sources:
@@ -32,7 +32,7 @@ sources:
 
 **Talents:** [Deadeye Shot](../talents/deadeye-shot.md), [Nerves of Steel](../talents/nerves-of-steel.md), [Rapid Reload](../talents/rapid-reload.md), [Takedown](../talents/takedown.md), [Two-Weapon Wielder](../talents/two-weapon-wielder.md) (Melee, Ranged)
 
-**Gear:** Vostroyan Firstborn uniform, rebreather, micro-bead, 6 charge packs, 1kg demolition charge, Good Craftsmanship void suit, drop harness, Imperial Infantryman’s Uplifting Primer
+**Gear:** Vostroyan Firstborn uniform, rebreather, micro-bead, 6 charge packs, 1kg demolition charge, [Good Craftsmanship](../qualities/craftsmanship.md) void suit, drop harness, Imperial Infantryman’s Uplifting Primer
 
 **Threat Rating:** Elite
 
@@ -40,11 +40,11 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Laspistol](../weapons/laspistol.md) | Pistol | 30m | S/2/– | 1d10+2 E | 0 | 30 | Full | Reliable |
-| [chainsword](../weapons/chainsword.md) | Melee | — | — | 1d10+5 R | 2 | — | — | Balanced, Tearing |
+| [Laspistol](../weapons/laspistol.md) | Pistol | 30m | S/2/– | 1d10+2 E | 0 | 30 | Full | [Reliable](../qualities/reliable-quality.md) |
+| [chainsword](../weapons/chainsword.md) | Melee | — | — | 1d10+5 R | 2 | — | — | [Balanced](../qualities/balanced-quality.md), [Tearing](../qualities/tearing-quality.md) |
 | [combat knife](../weapons/combat-knife.md) | Melee | — | — | 1d5+3 R | 0 | — | — | — |
-| photon flash grenades | — | 9m | S/–/– | — | — | — | — | Blast [10] |
-| smoke grenades | — | 9m | S/–/– | — | — | — | — | Smoke [6] |
+| photon flash grenades | — | 9m | S/–/– | — | — | — | — | [Blast](../qualities/blast-quality.md) [10] |
+| smoke grenades | — | 9m | S/–/– | — | — | — | — | [Smoke](../qualities/smoke-quality.md) [6] |
 
 ### Special rules
 

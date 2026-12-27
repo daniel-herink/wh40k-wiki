@@ -3,7 +3,7 @@ title: "Argrax"
 slug: argrax
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [npc, chaos-space-marines, line-dw]
 sources:
@@ -34,7 +34,7 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Clawed Hooves | 1d10+6 I | 0 | Primitive |
+| Clawed Hooves | 1d10+6 I | 0 | [Primitive](../qualities/primitive-quality.md) |
 
 _Source: DW The Emperor Protects, p. 47_
 

@@ -3,7 +3,7 @@ title: "Scarlet Creeper"
 slug: scarlet-creeper
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [creature, beasts-and-monsters, line-bc]
 sources:
@@ -38,7 +38,7 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Mandibles | 1d10+1 R | 1d5 | Tearing, Primitive (7) |
+| Mandibles | 1d10+1 R | 1d5 | [Tearing](../qualities/tearing-quality.md), [Primitive](../qualities/primitive-quality.md) (7) |
 
 ### Special rules
 

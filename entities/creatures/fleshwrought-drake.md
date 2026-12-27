@@ -3,7 +3,7 @@ title: "Fleshwrought Drake"
 slug: fleshwrought-drake
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [rt]
 tags: [creature, beasts-and-monsters, line-rt]
 sources:
@@ -36,8 +36,8 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Special |
 |---|---|---|---|---|---|---|
-| Augmented bite | Melee | — | — | 1d10+14 R | 4 | Tearing, Toxic |
-| maw-mounted liquifier gun | Basic | 20m | S/–/– | 2d10+2 E | 2 | Flame, Toxic |
+| Augmented bite | Melee | — | — | 1d10+14 R | 4 | [Tearing](../qualities/tearing-quality.md), [Toxic](../qualities/toxic-quality.md) |
+| maw-mounted liquifier gun | Basic | 20m | S/–/– | 2d10+2 E | 2 | [Flame](../qualities/flame-quality.md), [Toxic](../qualities/toxic-quality.md) |
 
 ### Special rules
 

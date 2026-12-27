@@ -3,7 +3,7 @@ title: "Maxim Bolter"
 slug: maxim-bolter
 type: weapon
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt]
 tags: [weapon, line-rt, fan-made]
 authority: fan
@@ -20,7 +20,7 @@ class: ["Basic"]
 
 | Source | Page | Authority | Mode | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT The Fringe is Yours | 129 | fan | – | Basic | 30m | -/-/5 | 1d10+5X | 4 | 25 | 2 Full | Tearing | Extremely Rare |
+| RT The Fringe is Yours | 129 | fan | – | Basic | 30m | -/-/5 | 1d10+5X | 4 | 25 | 2 Full | [Tearing](../qualities/tearing-quality.md) | Extremely Rare |
 
 ## Description
 

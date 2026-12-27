@@ -43,7 +43,7 @@ sources:
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| Huge Choppa | Melee | 1d10+8 (I) | 2 | Unbalanced |
+| Huge Choppa | Melee | 1d10+8 (I) | 2 | [Unbalanced](../qualities/unbalanced-quality.md) |
 
 ### Special rules
 

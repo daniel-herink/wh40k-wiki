@@ -3,7 +3,7 @@ title: "Executioner"
 slug: executioner
 type: weapon
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt]
 tags: [weapon, line-rt, fan-made]
 authority: fan
@@ -20,7 +20,7 @@ class: ["Melee"]
 
 | Source | Page | Authority | Mode | Class | Dam | Pen | Special | Availability |
 |---|---|---|---|---|---|---|---|---|
-| RT Fear and Loathing 1.5.2 | 87 | fan | – | Melee | 1d10+10R | 5 | Tearing, Unbalanced | Unique |
+| RT Fear and Loathing 1.5.2 | 87 | fan | – | Melee | 1d10+10R | 5 | [Tearing](../qualities/tearing-quality.md), [Unbalanced](../qualities/unbalanced-quality.md) | Unique |
 
 ## Description
 

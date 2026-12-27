@@ -3,7 +3,7 @@ title: "Quillgun (Ataractic)"
 slug: quillgun-ataractic
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh2]
 tags: [weapon, line-dh2]
 sources:
@@ -17,7 +17,7 @@ class: ["\u2013"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH2 Enemies Without | 46 | official | – | – | – | – | 0 | – | – | Concussive (5), Reliable | – | Very Rare |
+| DH2 Enemies Without | 46 | official | – | – | – | – | 0 | – | – | [Concussive](../qualities/concussive-quality.md) (5), [Reliable](../qualities/reliable-quality.md) | – | Very Rare |
 
 ## Description
 

@@ -47,8 +47,8 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Harlequin’s Kiss](../weapons/harlequins-kiss.md) | — | — | — | 1d10+8 R | 10 | — | — | Tearing |
-| [Shuriken Pistol](../weapons/shuriken-pistol.md) | Pistol | 30m | S/3/5 | 1d10+2 R | 4 | 40 | 2 Full | Reliable |
+| [Harlequin’s Kiss](../weapons/harlequins-kiss.md) | — | — | — | 1d10+8 R | 10 | — | — | [Tearing](../qualities/tearing-quality.md) |
+| [Shuriken Pistol](../weapons/shuriken-pistol.md) | Pistol | 30m | S/3/5 | 1d10+2 R | 4 | 40 | 2 Full | [Reliable](../qualities/reliable-quality.md) |
 
 #### Special rules
 
@@ -90,8 +90,8 @@ _Source: RT Warpstorm 3: Fallen Suns, p. 65_
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Harlequin’s Kiss](../weapons/harlequins-kiss.md) | — | — | — | 1d10+8 R | 10 | — | — | Tearing |
-| [Shuriken Pistol](../weapons/shuriken-pistol.md) | Pistol | 30m | S/3/5 | 1d10+2 R | 4 | 40 | 2 Full | Razor Sharp, Reliable |
+| [Harlequin’s Kiss](../weapons/harlequins-kiss.md) | — | — | — | 1d10+8 R | 10 | — | — | [Tearing](../qualities/tearing-quality.md) |
+| [Shuriken Pistol](../weapons/shuriken-pistol.md) | Pistol | 30m | S/3/5 | 1d10+2 R | 4 | 40 | 2 Full | [Razor Sharp](../qualities/razor-sharp-quality.md), [Reliable](../qualities/reliable-quality.md) |
 
 #### Special rules
 

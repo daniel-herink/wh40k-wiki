@@ -3,7 +3,7 @@ title: "Drahj\u2019s Thug"
 slug: drahjs-thug
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [creature, outlaws-and-renegades, line-dw]
 sources:
@@ -36,6 +36,6 @@ sources:
 |---|---|---|---|---|---|---|
 | Monoblade | — | 1d10+4 R | 2 | — | — | — |
 | [Hand Cannon](../weapons/hand-cannon.md) | 35m | — | 2 | 5 | 2 Full | S/–/– 1d10+4 I |
-| [Lascarbine](../weapons/las-carbine.md) | 35m | — | 0 | 40 | 2 Full | S/2/– 1d10+3 E, Reliable |
+| [Lascarbine](../weapons/las-carbine.md) | 35m | — | 0 | 40 | 2 Full | S/2/– 1d10+3 E, [Reliable](../qualities/reliable-quality.md) |
 
 _Source: DW The Emperor Protects, p. 89_

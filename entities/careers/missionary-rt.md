@@ -3,7 +3,7 @@ title: "Missionary (RT)"
 slug: missionary-rt
 type: career
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt]
 tags: [career, career-path, line-rt]
 sources:
@@ -32,7 +32,7 @@ _Source: RT Core Rulebook, p. 57_
 
 **Starting Talents:** Basic Weapon Training (Universal), Melee Weapon Training (Universal), Pure Faith, Unshakeable Faith.
 
-**Starting Gear:** Good-Craftsmanship chainsword or best-Craftsmanship staff, good-Craftsmanship flamer or best-Craftsmanship lasgun, best-Craftsmanship guard flak armour, Ecclesiarchal robes, aquila pendant, sepulchre, censer and incense, micro-bead.
+**Starting Gear:** [Good-Craftsmanship](../qualities/craftsmanship.md) chainsword or best-Craftsmanship staff, good-Craftsmanship flamer or best-Craftsmanship lasgun, best-Craftsmanship guard flak armour, Ecclesiarchal robes, aquila pendant, sepulchre, censer and incense, micro-bead.
 
 _Source: RT Core Rulebook, p. 58_
 

@@ -3,7 +3,7 @@ title: "Captain Ontkean Hesteron"
 slug: captain-ontkean-hesteron
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [rt]
 tags: [npc, people-of-the-imperium, line-rt]
 sources:
@@ -38,8 +38,8 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Naval pistol](../weapons/naval-pistol.md) | Pistol | 20m | S/3/– | 1d10+4 I | 0 | 6 | Full | Tearing |
-| [officer’s cutlass](../weapons/officers-cutlass.md) | Melee | — | — | 1d10+3 R | 0 | — | — | Shocking |
+| [Naval pistol](../weapons/naval-pistol.md) | Pistol | 20m | S/3/– | 1d10+4 I | 0 | 6 | Full | [Tearing](../qualities/tearing-quality.md) |
+| [officer’s cutlass](../weapons/officers-cutlass.md) | Melee | — | — | 1d10+3 R | 0 | — | — | [Shocking](../qualities/shocking-quality.md) |
 
 _Source: RT Twilight Crusade, p. 103_
 

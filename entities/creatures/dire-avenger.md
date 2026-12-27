@@ -51,7 +51,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| [Avenger Shuriken Catapult](../weapons/avenger-shuriken-catapult.md) | 80m | S/3/10 | 1d10+4 R | 4 | 30 | Full | Reliable, Tearing |
+| [Avenger Shuriken Catapult](../weapons/avenger-shuriken-catapult.md) | 80m | S/3/10 | 1d10+4 R | 4 | 30 | Full | [Reliable](../qualities/reliable-quality.md), [Tearing](../qualities/tearing-quality.md) |
 | [Shuriken Pistol](../weapons/shuriken-pistol.md) | 20m | S/3/5 | 1d10+2 | 4 | 40 | 2Full | — |
 | best quality mono–knife | — | — | 1d5+4 R | 2 | — | — | — |
 
@@ -102,12 +102,12 @@ _Source: DH1 Creatures Anathema, p. 79–80_
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Avenger Shuriken Catapult](../weapons/avenger-shuriken-catapult.md) | Basic | 120m | S/3/10 | 1d10+4 (R) | 3 | 100 | 1 Full | Razor Sharp, Reliable |
-| Eldar Sword | Melee | — | — | 1d10+5 (R) | 1 | — | — | Balanced |
+| [Avenger Shuriken Catapult](../weapons/avenger-shuriken-catapult.md) | Basic | 120m | S/3/10 | 1d10+4 (R) | 3 | 100 | 1 Full | [Razor Sharp](../qualities/razor-sharp-quality.md), [Reliable](../qualities/reliable-quality.md) |
+| Eldar Sword | Melee | — | — | 1d10+5 (R) | 1 | — | — | [Balanced](../qualities/balanced-quality.md) |
 
 #### Special rules
 
-**Bladestorm:** Once per round, as a Half Action, the Dire Avenger can apply the Spray quality to the next attack he makes with his Avenger Shuriken Catapult.
+**Bladestorm:** Once per round, as a Half Action, the Dire Avenger can apply the [Spray](../qualities/spray-quality.md) quality to the next attack he makes with his Avenger Shuriken Catapult.
 
 _Source: DH2 Core Rulebook, p. 415_
 

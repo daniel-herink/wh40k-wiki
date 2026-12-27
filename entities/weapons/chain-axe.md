@@ -21,10 +21,10 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|
-| DH1 Core Rulebook | 140 | official | Melee | — | 1d10+4 R | 2 | Tearing | 13 kg | 450 | Very Rare |
-| RT Core Rulebook | 132 | official | Melee | — | 1d10+4 R | 2 | Tearing | 13 kg | — | Average |
-| OW Hammer of the Emperor (as “Chainaxe”) | 117 | official | Melee | — | 1d10+3 R | 2 | Tearing, Unbalanced | 11 kg | — | Rare |
-| DH2 Core Rulebook (as “Chainaxe”) | 160 | official | Melee | — | 1d10+4 R | 2 | Tearing | 13 kg | — | Scarce |
+| DH1 Core Rulebook | 140 | official | Melee | — | 1d10+4 R | 2 | [Tearing](../qualities/tearing-quality.md) | 13 kg | 450 | Very Rare |
+| RT Core Rulebook | 132 | official | Melee | — | 1d10+4 R | 2 | [Tearing](../qualities/tearing-quality.md) | 13 kg | — | Average |
+| OW Hammer of the Emperor (as “Chainaxe”) | 117 | official | Melee | — | 1d10+3 R | 2 | [Tearing](../qualities/tearing-quality.md), [Unbalanced](../qualities/unbalanced-quality.md) | 11 kg | — | Rare |
+| DH2 Core Rulebook (as “Chainaxe”) | 160 | official | Melee | — | 1d10+4 R | 2 | [Tearing](../qualities/tearing-quality.md) | 13 kg | — | Scarce |
 
 ## Description
 
@@ -40,7 +40,7 @@ _Source: RT Core Rulebook, p. 130_
 
 ### Only War
 
-Rarely seen amongst the Imperial Guard, but not uncommonly wielded by renegades and traitors, the chainaxe forgoes the defensive capabilities and balance of the chain sword in favour of raw destructive potential. The broad head of a chainaxe, filled with whirring rows of monomolecular-edged teeth, is easily capable of lopping off limbs and splitting open even the strongest body armour. A chainaxe is a one-handed melee weapon, but if its user wields it in two hands, it gains +2 Penetration, loses the Unbalanced Quality, and gains the Unwieldy Quality.
+Rarely seen amongst the Imperial Guard, but not uncommonly wielded by renegades and traitors, the chainaxe forgoes the defensive capabilities and balance of the chain sword in favour of raw destructive potential. The broad head of a chainaxe, filled with whirring rows of monomolecular-edged teeth, is easily capable of lopping off limbs and splitting open even the strongest body armour. A chainaxe is a one-handed melee weapon, but if its user wields it in two hands, it gains +2 Penetration, loses the [Unbalanced](../qualities/unbalanced-quality.md) Quality, and gains the [Unwieldy](../qualities/unwieldy-quality.md) Quality.
 
 _Source: OW Hammer of the Emperor, p. 117_
 

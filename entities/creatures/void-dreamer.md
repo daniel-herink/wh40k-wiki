@@ -95,9 +95,9 @@ _Source: RT The Navis Primer, p. 129_
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Shuriken Pistol](../weapons/shuriken-pistol.md) | Pistol | 20m | S/3/6 | 1d10+2 E | 4 | 40 | 2 Full | Razor-Sharp, Reliable |
-| [Witchblade](../weapons/witchblade.md) | Melee | — | — | 1d10+14 R | 5 | — | — | Balanced, Power Field |
-| Haywire Grenades | — | 9m | — | — | — | — | — | Grenade, Haywire [3] |
+| [Shuriken Pistol](../weapons/shuriken-pistol.md) | Pistol | 20m | S/3/6 | 1d10+2 E | 4 | 40 | 2 Full | [Razor-Sharp](../qualities/razor-sharp-quality.md), [Reliable](../qualities/reliable-quality.md) |
+| [Witchblade](../weapons/witchblade.md) | Melee | — | — | 1d10+14 R | 5 | — | — | [Balanced](../qualities/balanced-quality.md), [Power Field](../qualities/power-field-quality.md) |
+| Haywire Grenades | — | 9m | — | — | — | — | — | Grenade, [Haywire](../qualities/haywire-quality.md) [3] |
 
 #### Special rules
 

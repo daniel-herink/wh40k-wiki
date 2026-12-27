@@ -3,7 +3,7 @@ title: "Brother Lamark"
 slug: brother-lamark
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dh1]
 tags: [npc, people-of-the-imperium, line-dh1]
 sources:
@@ -35,6 +35,6 @@ sources:
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
 | Mono knife | 3m | — | 1d5+2 R | 2 | — | — | — |
-| [lasgun](../weapons/lasgun.md) | 100m | S/3/– | 1d10+3 E | 0 | 60 | Half | Reliable |
+| [lasgun](../weapons/lasgun.md) | 100m | S/3/– | 1d10+3 E | 0 | 60 | Half | [Reliable](../qualities/reliable-quality.md) |
 
 _Source: DH1 Core Rulebook, p. 391_

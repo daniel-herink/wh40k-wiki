@@ -38,7 +38,7 @@ sources:
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| Slicing Claws | Melee | 1d10+5 (I) | 5 | Felling (2) |
+| Slicing Claws | Melee | 1d10+5 (I) | 5 | [Felling](../qualities/felling-quality.md) (2) |
 
 _Source: DH2 Enemies Without, p. 102_
 

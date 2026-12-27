@@ -3,7 +3,7 @@ title: "Augmenticist (RT)"
 slug: augmenticist-rt
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [rt]
 tags: [alternate-rank, line-rt]
 sources:
@@ -39,7 +39,7 @@ Your devoted mother, Lord-Captain Aoife Armengarde, Bearer of the Armengarde War
 
 **Alternate Rank:** 2 or higher (7,000 xp)
 
-**Other Requirements:** The Explorer must have at least 1 bionic replacement limb and 1 implant system when this Alternate Rank is taken. Additionally, he may possess no cybernetic gear of Poor quality, and at least one implant must be of Best Craftsmanship.
+**Other Requirements:** The Explorer must have at least 1 bionic replacement limb and 1 implant system when this Alternate Rank is taken. Additionally, he may possess no cybernetic gear of Poor quality, and at least one implant must be of [Best Craftsmanship](../qualities/craftsmanship.md).
 
 Talents and traits introduced here: [Physical Perfection](../talents/physical-perfection.md).
 

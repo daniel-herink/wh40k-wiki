@@ -3,7 +3,7 @@ title: "Veiled Deceit"
 slug: veiled-deceit
 type: creature
 created: 2026-12-24
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [rt]
 tags: [creature, daemons-unaligned, line-rt]
 sources:
@@ -39,7 +39,7 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Endless Teeth | 1d10+2 R | 0 | Tearing, Warp Weapon |
+| Endless Teeth | 1d10+2 R | 0 | [Tearing](../qualities/tearing-quality.md), [Warp Weapon](../qualities/warp-weapon-quality.md) |
 
 ### Special rules
 

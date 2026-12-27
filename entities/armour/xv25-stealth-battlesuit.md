@@ -3,7 +3,7 @@ title: "XV25 Stealth Battlesuit"
 slug: xv25-stealth-battlesuit
 type: armour
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [rt]
 tags: [armour, battlesuit, tau, line-rt]
 sources:

@@ -25,7 +25,7 @@ sources:
 
 | Weapon | Mounting | Facing | Class | Range | RoF | Damage | Pen | Clip | Special |
 |---|---|---|---|---|---|---|---|---|---|
-| [Twin-linked heavy bolters](../weapons/heavy-bolter.md) | Sponson | Front/Side | Heavy | 150m | –/–/10 | 2d10+10 X | 6 | 400 | Tearing, Twin-linked |
+| [Twin-linked heavy bolters](../weapons/heavy-bolter.md) | Sponson | Front/Side | Heavy | 150m | –/–/10 | 2d10+10 X | 6 | 400 | [Tearing](../qualities/tearing-quality.md), [Twin-linked](../qualities/twin-linked-quality.md) |
 
 The Land Raider Prometheus replaces the twin-linked lascannon sponsons with two twin-linked heavy bolters:
 

@@ -3,7 +3,7 @@ title: "Rogue Trader Household Trooper"
 slug: rogue-trader-household-trooper
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [rt]
 tags: [creature, people-of-the-imperium, line-rt]
 sources:
@@ -48,8 +48,8 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 | Weapon | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|
-| [Lasgun](../weapons/lasgun.md) | S/3/– | 1d10+3 E | 0 | 60 | full | Reliable |
-| [frag grenades](../gear/grenades-and-missiles.md#frag-grenade) | S/–/– | 2d10 X | 0 | — | — | 9 m, Blast [4] |
+| [Lasgun](../weapons/lasgun.md) | S/3/– | 1d10+3 E | 0 | 60 | full | [Reliable](../qualities/reliable-quality.md) |
+| [frag grenades](../gear/grenades-and-missiles.md#frag-grenade) | S/–/– | 2d10 X | 0 | — | — | 9 m, [Blast](../qualities/blast-quality.md) [4] |
 | mono knife | — | 1d5+3 R | 2 | — | — | — |
 
 _Source: RT Lure of the Expanse, p. 130_
@@ -84,13 +84,13 @@ _Source: RT Lure of the Expanse, p. 130_
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| [Lasgun](../weapons/lasgun.md) | 100m | S/3/– | 1d10+4 E | 0 | 30 | Full | Reliable |
-| [Frag Grenades](../gear/grenades-and-missiles.md#frag-grenade) | 9m | S/–/– | 2d10 X | 0 | — | — | Blast [4] |
-| mono short-sword | — | — | 1d10+4 R | 2 | — | — | Balanced |
-| [Flamer](../weapons/flamer.md) | 20m | S/–/– | 1d10+4 E | 2 | 6 | 2 Full | Flame |
-| Grenade Launcher with [Frag Grenades](../gear/grenades-and-missiles.md#frag-grenade) | 60m | S/–/– | 2d10 X | 0 | 20 | Full | Blast (4), Inaccurate |
-| Grenade Launcher with [Krak Grenades](../gear/grenades-and-missiles.md#krak-grenade) | 60m | S/–/– | 2d10+4 X | 6 | 20 | Full | Inaccurate |
-| Lathe-pattern Storm Bolter | 90m | S/2/4 | 1d10+5 X | 4 | 24 | Full | Storm, Tearing |
+| [Lasgun](../weapons/lasgun.md) | 100m | S/3/– | 1d10+4 E | 0 | 30 | Full | [Reliable](../qualities/reliable-quality.md) |
+| [Frag Grenades](../gear/grenades-and-missiles.md#frag-grenade) | 9m | S/–/– | 2d10 X | 0 | — | — | [Blast](../qualities/blast-quality.md) [4] |
+| mono short-sword | — | — | 1d10+4 R | 2 | — | — | [Balanced](../qualities/balanced-quality.md) |
+| [Flamer](../weapons/flamer.md) | 20m | S/–/– | 1d10+4 E | 2 | 6 | 2 Full | [Flame](../qualities/flame-quality.md) |
+| Grenade Launcher with [Frag Grenades](../gear/grenades-and-missiles.md#frag-grenade) | 60m | S/–/– | 2d10 X | 0 | 20 | Full | [Blast](../qualities/blast-quality.md) (4), [Inaccurate](../qualities/inaccurate-quality.md) |
+| Grenade Launcher with [Krak Grenades](../gear/grenades-and-missiles.md#krak-grenade) | 60m | S/–/– | 2d10+4 X | 6 | 20 | Full | [Inaccurate](../qualities/inaccurate-quality.md) |
+| Lathe-pattern Storm Bolter | 90m | S/2/4 | 1d10+5 X | 4 | 24 | Full | [Storm](../qualities/storm-quality.md), [Tearing](../qualities/tearing-quality.md) |
 | [Meltagun](../weapons/meltagun.md) | 20m | S/–/– | 2d10+8 E | 13 | 10 | 3 Full | — |
 
 #### Special rules

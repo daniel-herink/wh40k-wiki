@@ -35,8 +35,8 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| Monoblade | — | — | 1d10+3 R | 2 | — | — | Balanced |
-| Duelling [Laspistol](../weapons/laspistol.md) | 30m | S/–/– | 1d10+3 E | 7 | 1 | 1 Full | Accurate, Tearing |
+| Monoblade | — | — | 1d10+3 R | 2 | — | — | [Balanced](../qualities/balanced-quality.md) |
+| Duelling [Laspistol](../weapons/laspistol.md) | 30m | S/–/– | 1d10+3 E | 7 | 1 | 1 Full | [Accurate](../qualities/accurate-quality.md), [Tearing](../qualities/tearing-quality.md) |
 
 _Source: DW The Emperor Protects, p. 89_
 

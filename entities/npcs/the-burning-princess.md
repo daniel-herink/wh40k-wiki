@@ -39,7 +39,7 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| [Laspistol](../weapons/laspistol.md) | 30m | S/–/– | 1d10+2 E | — | 30 | Full | Reliable |
+| [Laspistol](../weapons/laspistol.md) | 30m | S/–/– | 1d10+2 E | — | 30 | Full | [Reliable](../qualities/reliable-quality.md) |
 
 ### Special rules
 

@@ -37,13 +37,13 @@ sources:
 
 **Gear:** Waystone gem, 3 pistol reloads, xenos-crafted medikit, xenos-crafted long-range encrypted vox, Webway Key
 
-**Weapons:** (note that Ilistaneth is skilled in the use of a great many different weapons) Pair of Best Craftsmanship Eldar Power Swords, Pair of Gauntlet-mounted Shuriken Pistols, 3 Plasma Grenades
+**Weapons:** (note that Ilistaneth is skilled in the use of a great many different weapons) Pair of [Best Craftsmanship](../qualities/craftsmanship.md) Eldar Power Swords, Pair of Gauntlet-mounted Shuriken Pistols, 3 Plasma Grenades
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| — | — | — | — | 8 | — | — | note that Ilistaneth is skilled in the use of a great many different weapons) Pair of Best Craftsmanship Eldar Power Swords (1d10+9 E, Balanced, Power Field |
-| Pair of Gauntlet-mounted Shuriken Pistols | 21m | S/3/5 | 1d10+4 R | 4 | 40 | Full | Reliable |
-| [Plasma Grenades](../gear/grenades-and-missiles.md#eldar-plasma-grenade) | 12m | S/–/– | 1d10+6 E | 6 | — | — | Blast (1) |
+| — | — | — | — | 8 | — | — | note that Ilistaneth is skilled in the use of a great many different weapons) Pair of Best Craftsmanship Eldar Power Swords (1d10+9 E, [Balanced](../qualities/balanced-quality.md), [Power Field](../qualities/power-field-quality.md) |
+| Pair of Gauntlet-mounted Shuriken Pistols | 21m | S/3/5 | 1d10+4 R | 4 | 40 | Full | [Reliable](../qualities/reliable-quality.md) |
+| [Plasma Grenades](../gear/grenades-and-missiles.md#eldar-plasma-grenade) | 12m | S/–/– | 1d10+6 E | 6 | — | — | [Blast](../qualities/blast-quality.md) (1) |
 
 ### Special rules
 

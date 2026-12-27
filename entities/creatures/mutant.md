@@ -3,7 +3,7 @@ title: "Mutant"
 slug: mutant
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dh1, dw]
 tags: [creature, mutants, line-dh1, line-dw]
 sources:
@@ -48,7 +48,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| [Club](../weapons/club.md) | 1d10+3 I | — | Primitive |
+| [Club](../weapons/club.md) | 1d10+3 I | — | [Primitive](../qualities/primitive-quality.md) |
 
 _Source: DH1 Core Rulebook, p. 343_
 
@@ -82,7 +82,7 @@ _Source: DH1 Core Rulebook, p. 343_
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| Improvised clubs | Melee | 1d10+2 I | 0 | Primitive, Unbalanced |
+| Improvised clubs | Melee | 1d10+2 I | 0 | [Primitive](../qualities/primitive-quality.md), [Unbalanced](../qualities/unbalanced-quality.md) |
 
 #### Special rules
 

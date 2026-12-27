@@ -42,12 +42,12 @@ aliases: ["Accatran-pattern MkIV Lasgun", "Lucius-pattern Lasgun", "M36 Lasgun",
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability | Req | Renown |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 Core Rulebook | 131 | official | Basic | 100m | S/3/– | 1d10+3 E | 0 | 60 | Full | Reliable | 4 kg | 75 | Common | — | — |
-| RT Core Rulebook | 119 | official | Basic | 100m | S/3/– | 1d10+3 E | 0 | 60 | Full | Reliable | 4 kg | — | Common | — | — |
-| DW Core Rulebook | 146 | official | Basic | 100m | S/3/– | 1d10+3 E | 0 | 60 | Full | Reliable | 4 kg | — | — | N/A | – |
-| BC Core Rulebook | 155 | official | Basic | 100m | S/3/– | 1d10+3 E | 0 | 60 | Full | Reliable | 4 kg | — | Common | — | — |
-| DH2 Core Rulebook | 153 | official | Basic | 100m | S/3/– | 1d10+3 E | 0 | 60 | Full | Reliable | 4 kg | — | Common | — | — |
-| DH1 Las Weapons | 4 | fan | Basic | 100m | S/3/- | by magazine | by magazine | Laspack or Sabot-rack | Full | Reliable, Setting selector | 4 kg | 85 | Common | — | — |
+| DH1 Core Rulebook | 131 | official | Basic | 100m | S/3/– | 1d10+3 E | 0 | 60 | Full | [Reliable](../qualities/reliable-quality.md) | 4 kg | 75 | Common | — | — |
+| RT Core Rulebook | 119 | official | Basic | 100m | S/3/– | 1d10+3 E | 0 | 60 | Full | [Reliable](../qualities/reliable-quality.md) | 4 kg | — | Common | — | — |
+| DW Core Rulebook | 146 | official | Basic | 100m | S/3/– | 1d10+3 E | 0 | 60 | Full | [Reliable](../qualities/reliable-quality.md) | 4 kg | — | — | N/A | – |
+| BC Core Rulebook | 155 | official | Basic | 100m | S/3/– | 1d10+3 E | 0 | 60 | Full | [Reliable](../qualities/reliable-quality.md) | 4 kg | — | Common | — | — |
+| DH2 Core Rulebook | 153 | official | Basic | 100m | S/3/– | 1d10+3 E | 0 | 60 | Full | [Reliable](../qualities/reliable-quality.md) | 4 kg | — | Common | — | — |
+| DH1 Las Weapons | 4 | fan | Basic | 100m | S/3/- | by magazine | by magazine | Laspack or Sabot-rack | Full | [Reliable](../qualities/reliable-quality.md), [Setting selector](../qualities/setting-selector-quality.md) | 4 kg | 85 | Common | — | — |
 
 ### Description
 
@@ -73,7 +73,7 @@ _Source: DH2 Core Rulebook, p. 154_
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| OW Core Rulebook | 175 | official | Basic | 100m | S/3/– | 1d10+3 E | 0 | 60 | Full | Reliable | 4 kg | Common |
+| OW Core Rulebook | 175 | official | Basic | 100m | S/3/– | 1d10+3 E | 0 | 60 | Full | [Reliable](../qualities/reliable-quality.md) | 4 kg | Common |
 
 ### Description
 
@@ -85,7 +85,7 @@ _Source: OW Core Rulebook, p. 176_
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| OW Hammer of the Emperor | 112 | official | Basic | 80m | S/3/– | 1d10+3 E | 0 | 60 | Full | Reliable | 4 kg | Average |
+| OW Hammer of the Emperor | 112 | official | Basic | 80m | S/3/– | 1d10+3 E | 0 | 60 | Full | [Reliable](../qualities/reliable-quality.md) | 4 kg | Average |
 
 ### Description
 
@@ -101,7 +101,7 @@ _Source: OW Hammer of the Emperor, p. 112_
 
 ### Description
 
-The signature weapon of the Death Korps of Krieg, the Lucius-pattern lasgun operates in the 21 megathoule range, but is designed to draw from a standard Munitorum-issue power pack. Consequently, the Lucius lasgun discharges a more powerful shot, but drains the power pack at a correspondingly increased rate. This also puts a great strain on the weapon, limiting the rate of fire and requiring such features as additional heat sink rings lining the exterior of the barrel. Even with such considerations, an over-taxed Lucius lasgun can quickly overheat. The added danger of the weapon overheating does not perturb the famously stoic Krieg. A Lucius lasgun benefits from the Lasgun Variable Setting rule (see page 175 of the Only War Core Rulebook). However, when fired in overcharge mode, a Lucius lasgun gains the Unreliable Quality. Further, it gains the Overheats and Unreliable Qualities when fired in overload mode.
+The signature weapon of the Death Korps of Krieg, the Lucius-pattern lasgun operates in the 21 megathoule range, but is designed to draw from a standard Munitorum-issue power pack. Consequently, the Lucius lasgun discharges a more powerful shot, but drains the power pack at a correspondingly increased rate. This also puts a great strain on the weapon, limiting the rate of fire and requiring such features as additional heat sink rings lining the exterior of the barrel. Even with such considerations, an over-taxed Lucius lasgun can quickly overheat. The added danger of the weapon overheating does not perturb the famously stoic Krieg. A Lucius lasgun benefits from the Lasgun Variable Setting rule (see page 175 of the Only War Core Rulebook). However, when fired in overcharge mode, a Lucius lasgun gains the [Unreliable](../qualities/unreliable-quality.md) Quality. Further, it gains the [Overheats](../qualities/overheats-quality.md) and [Unreliable](../qualities/unreliable-quality.md) Qualities when fired in overload mode.
 
 _Source: OW Hammer of the Emperor, p. 112 (described under “Lucius-pattern No. 98 Lasgun”)_
 
@@ -109,7 +109,7 @@ _Source: OW Hammer of the Emperor, p. 112 (described under “Lucius-pattern No.
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 The Inquisitor's Handbook (as “Mark III”) | 178 | official | Basic | 100m | S/3/– | 1d10+3 E | 0 | 60 | Full | Reliable | 4 kg | 75 | Average |
+| DH1 The Inquisitor's Handbook (as “Mark III”) | 178 | official | Basic | 100m | S/3/– | 1d10+3 E | 0 | 60 | Full | [Reliable](../qualities/reliable-quality.md) | 4 kg | 75 | Average |
 
 ### Description
 
@@ -123,7 +123,7 @@ _Source: DH1 The Inquisitor's Handbook, p. 174 (described under “Mars Pattern 
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 The Inquisitor's Handbook (as “Roth Pattern”) | 178 | official | Basic | 120m | S/2/– | 1d10+2 E | 0 | 60 | Full | Reliable | 4 kg | 175 | Rare |
+| DH1 The Inquisitor's Handbook (as “Roth Pattern”) | 178 | official | Basic | 120m | S/2/– | 1d10+2 E | 0 | 60 | Full | [Reliable](../qualities/reliable-quality.md) | 4 kg | 175 | Rare |
 
 ### Description
 
@@ -142,7 +142,7 @@ _Source: DH1 The Inquisitor's Handbook, p. 174 (described under “Roth Pattern 
 
 ### Description
 
-A highly refined variant of the standard lasgun, the triplex offers alternative firing modes that make the weapon more versatile on the battlefield. When fired in standard mode, the weapon uses the Rate of Fire, Range, and Damage listed. When fired in precision mode, the Rate of Fire is changed to S/–/–, the Range is changed to 150m, and the weapon gains the Accurate Quality. When fired in burst mode, the Rate of Fire is changed to S/–/–, the Range is changed to 50m, and the weapon gains Proven (5) and Felling (4).
+A highly refined variant of the standard lasgun, the triplex offers alternative firing modes that make the weapon more versatile on the battlefield. When fired in standard mode, the weapon uses the Rate of Fire, Range, and Damage listed. When fired in precision mode, the Rate of Fire is changed to S/–/–, the Range is changed to 150m, and the weapon gains the [Accurate](../qualities/accurate-quality.md) Quality. When fired in burst mode, the Rate of Fire is changed to S/–/–, the Range is changed to 50m, and the weapon gains Proven (5) and Felling (4).
 
 _Source: OW Core Rulebook, p. 177 (described under “Triplex Pattern”)_
 

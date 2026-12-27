@@ -3,7 +3,7 @@ title: "Lacrymole"
 slug: lacrymole
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [creature, other-xenos, line-dw]
 sources:
@@ -39,7 +39,7 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Mandibles | 1d10+4 R | 4 | Razor Sharp, Tearing |
+| Mandibles | 1d10+4 R | 4 | [Razor Sharp](../qualities/razor-sharp-quality.md), [Tearing](../qualities/tearing-quality.md) |
 
 ### Special rules
 

@@ -3,7 +3,7 @@ title: "Cerastus-Pattern Shock Lance"
 slug: cerastus-pattern-shock-lance
 type: weapon
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt]
 tags: [weapon, line-rt, fan-made]
 authority: fan
@@ -20,8 +20,8 @@ class: ["Knight", "\u2013"]
 
 | Source | Page | Authority | Mode | Class | Range | RoF | Dam | Pen | Special | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|
-| RT The Fringe is Yours | 95 | fan | – | Knight | 60m | S/3/6 | 3d10+8E | 10 | Concussive (3) | Unique |
-| RT The Fringe is Yours | 95 | fan | Melee | – | Melee | – | 7d10+5E | 20 | Swift Strike, Power Field | – |
+| RT The Fringe is Yours | 95 | fan | – | Knight | 60m | S/3/6 | 3d10+8E | 10 | [Concussive](../qualities/concussive-quality.md) (3) | Unique |
+| RT The Fringe is Yours | 95 | fan | Melee | – | Melee | – | 7d10+5E | 20 | Swift Strike, [Power Field](../qualities/power-field-quality.md) | – |
 
 ## Description
 

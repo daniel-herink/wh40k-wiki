@@ -18,8 +18,8 @@ class: ["Heavy"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT The Koronus Bestiary | 71 | official | Heavy | 90m | S/4/8 | 1d10+10 I | 2 | 50 | 2 Full | Inaccurate, Unreliable, Unwieldy, Storm | 45 kg | Extremely Rare |
-| RT Into the Storm | 144 | official | Heavy | 90m | S/4/8 | 1d10+10 I | 2 | 50 | 2 Full | Inaccurate, Unreliable, Unwieldy, Storm | 45 kg | Extremely Rare/ Rare |
+| RT The Koronus Bestiary | 71 | official | Heavy | 90m | S/4/8 | 1d10+10 I | 2 | 50 | 2 Full | [Inaccurate](../qualities/inaccurate-quality.md), [Unreliable](../qualities/unreliable-quality.md), [Unwieldy](../qualities/unwieldy-quality.md), [Storm](../qualities/storm-quality.md) | 45 kg | Extremely Rare |
+| RT Into the Storm | 144 | official | Heavy | 90m | S/4/8 | 1d10+10 I | 2 | 50 | 2 Full | [Inaccurate](../qualities/inaccurate-quality.md), [Unreliable](../qualities/unreliable-quality.md), [Unwieldy](../qualities/unwieldy-quality.md), [Storm](../qualities/storm-quality.md) | 45 kg | Extremely Rare/ Rare |
 
 ## Description
 

@@ -3,7 +3,7 @@ title: "Watch Captain Marius Avincus"
 slug: watch-captain-marius-avincus
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [npc, people-of-the-imperium, line-dw]
 sources:
@@ -39,11 +39,11 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| Exceptional [Astartes Bolter](../weapons/astartes-bolter-godwyn.md)/[Flamer](../weapons/flamer.md) Combi-Weapon with Fire Selector | 100m | S/3/5 | 2d10+8 X | 5 | 28 | Full | Reliable, Tearing |
-| [Flamer](../weapons/flamer.md) of the Combi-Weapon | 20m | S/–/– | 2d10+5 E | 3 | 1 | — | Flame |
-| Astartes Master-Crafted [Plasma Pistol](../weapons/plasma-pistol.md) | 30m | S/2/– | 1d10+12 E | 8 | 12 | 3 Full | Never Jams, Volatile |
-| Master-Crafted Power Sword | — | — | 1d10+20 E | 6 | — | — | Balanced, Power Field |
-| Combat Blade | — | — | 1d10+14 R | 2 | — | — | Balanced |
+| Exceptional [Astartes Bolter](../weapons/astartes-bolter-godwyn.md)/[Flamer](../weapons/flamer.md) Combi-Weapon with Fire Selector | 100m | S/3/5 | 2d10+8 X | 5 | 28 | Full | [Reliable](../qualities/reliable-quality.md), [Tearing](../qualities/tearing-quality.md) |
+| [Flamer](../weapons/flamer.md) of the Combi-Weapon | 20m | S/–/– | 2d10+5 E | 3 | 1 | — | [Flame](../qualities/flame-quality.md) |
+| Astartes Master-Crafted [Plasma Pistol](../weapons/plasma-pistol.md) | 30m | S/2/– | 1d10+12 E | 8 | 12 | 3 Full | Never Jams, [Volatile](../qualities/volatile-quality.md) |
+| Master-Crafted Power Sword | — | — | 1d10+20 E | 6 | — | — | [Balanced](../qualities/balanced-quality.md), [Power Field](../qualities/power-field-quality.md) |
+| Combat Blade | — | — | 1d10+14 R | 2 | — | — | [Balanced](../qualities/balanced-quality.md) |
 | [Frag Grenades](../gear/grenades-and-missiles.md#frag-grenade) | — | — | — | — | — | — | — |
 | [Krak Grenades](../gear/grenades-and-missiles.md#krak-grenade) | — | — | — | — | — | — | — |
 

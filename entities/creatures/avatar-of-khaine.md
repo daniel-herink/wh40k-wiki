@@ -3,7 +3,7 @@ title: "Avatar of Khaine"
 slug: avatar-of-khaine
 type: creature
 created: 2026-12-24
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [rt]
 tags: [creature, eldar, line-rt]
 sources:
@@ -39,7 +39,7 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Special |
 |---|---|---|---|---|---|---|
-| The Wailing Doom† (Melee) | — | — | 3d10+20 R | 9 | — | Power Field |
+| The Wailing Doom† (Melee) | — | — | 3d10+20 R | 9 | — | [Power Field](../qualities/power-field-quality.md) |
 | The Wailing Doom† (Ranged) | 20m | S/–/– | 5d10+8 R | 13 | unlimited | — |
 
 ### Special rules

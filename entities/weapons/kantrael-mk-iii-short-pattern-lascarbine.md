@@ -3,7 +3,7 @@ title: "Kantrael Mk.III Short Pattern Lascarbine"
 slug: kantrael-mk-iii-short-pattern-lascarbine
 type: weapon
 created: 2026-12-23
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dh1]
 tags: [weapon, line-dh1, fan-made]
 authority: fan
@@ -20,7 +20,7 @@ class: ["Basic"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 Las Weapons | 10 | fan | Basic | 60m | S/2/- | by magazine | by magazine | Laspack or Sabot-rack | Full | Accurate, Reliable, Setting selector | 3.5 kg | 90 | Average |
+| DH1 Las Weapons | 10 | fan | Basic | 60m | S/2/- | by magazine | by magazine | Laspack or Sabot-rack | Full | [Accurate](../qualities/accurate-quality.md), [Reliable](../qualities/reliable-quality.md), [Setting selector](../qualities/setting-selector-quality.md) | 3.5 kg | 90 | Average |
 
 ## Description
 

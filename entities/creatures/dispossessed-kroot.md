@@ -39,7 +39,7 @@ sources:
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
 | [Kroot Rifle](../weapons/kroot-rifle.md) | 110m | S/–/– | 1d10+5 E | 1 | 6 | 2 Full | — |
-| beak | — | — | 1d5+6 R | — | — | — | Primitive |
+| beak | — | — | 1d5+6 R | — | — | — | [Primitive](../qualities/primitive-quality.md) |
 
 _Source: RT Hostile Acquisitions, p. 127_
 

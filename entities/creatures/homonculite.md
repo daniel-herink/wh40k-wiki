@@ -34,7 +34,7 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Chain Cutter | 1d10+2 | — | Tearing |
+| Chain Cutter | 1d10+2 | — | [Tearing](../qualities/tearing-quality.md) |
 
 _Includes Strength Bonus._
 

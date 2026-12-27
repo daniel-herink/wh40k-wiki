@@ -3,7 +3,7 @@ title: "Slave Overseer"
 slug: slave-overseer
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [rt]
 tags: [creature, heretics-and-cultists, line-rt]
 sources:
@@ -32,12 +32,12 @@ sources:
 
 **Gear:** Mocro-bead, vox-caster, recoil glove
 
-**Weapons:** Good Craftsmanship Shock Staff or Good Craftsmanship Groxwhip, Good Craftsmanship Hand Cannon
+**Weapons:** [Good Craftsmanship](../qualities/craftsmanship.md) Shock Staff or Good Craftsmanship Groxwhip, Good Craftsmanship Hand Cannon
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| Good Craftsmanship Shock Staff | — | — | 1d5+7 I | 0 | — | — | Shocking |
-| Good Craftsmanship Groxwhip | 3m | — | — | 0 | — | — | 1d10+7* R, Flexible, Tearing |
+| Good Craftsmanship Shock Staff | — | — | 1d5+7 I | 0 | — | — | [Shocking](../qualities/shocking-quality.md) |
+| Good Craftsmanship Groxwhip | 3m | — | — | 0 | — | — | 1d10+7* R, [Flexible](../qualities/flexible-quality.md), [Tearing](../qualities/tearing-quality.md) |
 | Good Craftsmanship [Hand Cannon](../weapons/hand-cannon.md) | 35m | S/–/– | 1d10+4 I | 2 | 5 | 2 Full | — |
 
 _Source: RT Warpstorm 2: Citadel of Skulls, p. 60_

@@ -30,22 +30,22 @@ sources:
 
 **Traits:** [Dark Sight](../traits/dark-sight.md), [Heightened Senses](../talents/heightened-senses.md) (Sight), [Heightened Senses](../talents/heightened-senses.md) (Hearing), [Machine](../traits/machine.md) (2)
 
-**Armour:** Best Craftsmanship Storm Trooper Carapace (All 7)
+**Armour:** [Best Craftsmanship](../qualities/craftsmanship.md) Storm Trooper Carapace (All 7)
 
-**Weapons:** Best Craftsmanship Combat Shotgun, Best Craftsmanship Best Craftsmanship Plasma Pistol, Best Craftsmanship Chainsword, 1 Photon Flash Grenade, 2 Blind Grenades (SBx3; Smoke)
+**Weapons:** [Best Craftsmanship](../qualities/craftsmanship.md) Combat Shotgun, Best Craftsmanship Best Craftsmanship Plasma Pistol, Best Craftsmanship Chainsword, 1 Photon Flash Grenade, 2 Blind Grenades (SBx3; Smoke)
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| Best Craftsmanship Combat Shotgun | 30m | S/3/– | 1d10+2 I | 3 | 18 | Full | Reliable, Scatter |
-| Best Craftsmanship Best Craftsmanship [Plasma Pistol](../weapons/plasma-pistol.md) | 30m | S/–/– | 1d10+6 E | 6 | 10 | 4 Full | Recharge, Overheats |
-| Best Craftsmanship [Chainsword](../weapons/chainsword.md) | — | — | 1d10+6 R | 2 | — | — | Balanced, Tearing |
+| Best Craftsmanship Combat Shotgun | 30m | S/3/– | 1d10+2 I | 3 | 18 | Full | [Reliable](../qualities/reliable-quality.md), [Scatter](../qualities/scatter-quality.md) |
+| Best Craftsmanship Best Craftsmanship [Plasma Pistol](../weapons/plasma-pistol.md) | 30m | S/–/– | 1d10+6 E | 6 | 10 | 4 Full | [Recharge](../qualities/recharge-quality.md), [Overheats](../qualities/overheats-quality.md) |
+| Best Craftsmanship [Chainsword](../weapons/chainsword.md) | — | — | 1d10+6 R | 2 | — | — | [Balanced](../qualities/balanced-quality.md), [Tearing](../qualities/tearing-quality.md) |
 | Photon Flash Grenade | — | — | — | — | — | — | SBx3, Toughness Test or Blind for 1d5 Rounds |
-| [Blind Grenades](../gear/grenades-and-missiles.md#blind-grenade) | — | — | — | — | — | — | SBx3, Smoke |
+| [Blind Grenades](../gear/grenades-and-missiles.md#blind-grenade) | — | — | — | — | — | — | SBx3, [Smoke](../qualities/smoke-quality.md) |
 
 _Includes Strength Bonus._
 
 ### Special rules
 
-**Bionics:** Bionic Arm, Good Craftsmanship Augur Array, Good Craftsmanship Cybernetic Eyes (Dark Sight, Telescopic Sight), Good Craftsmanship Cybernetic Hearing (Built-In Micro-bead), Good Craftsmanship Mind Impulse Unit.
+**Bionics:** Bionic Arm, [Good Craftsmanship](../qualities/craftsmanship.md) Augur Array, Good Craftsmanship Cybernetic Eyes (Dark Sight, Telescopic Sight), Good Craftsmanship Cybernetic Hearing (Built-In Micro-bead), Good Craftsmanship Mind Impulse Unit.
 
 _Source: DH1 Apostasy Gambit 3: The Chaos Commandment, p. 39_

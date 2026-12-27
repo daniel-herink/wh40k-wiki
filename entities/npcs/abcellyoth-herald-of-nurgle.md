@@ -40,8 +40,8 @@ sources:
 
 | Weapon | Class | Range | Damage | Pen | Special |
 |---|---|---|---|---|---|
-| Claws and Teeth | — | — | 1d10+7 R | 5 | Tearing, Toxic [4] |
-| Daemonic Vomit | Pistol | 77m | 2d10+5 I | 4 | Toxic [5] |
+| Claws and Teeth | — | — | 1d10+7 R | 5 | [Tearing](../qualities/tearing-quality.md), [Toxic](../qualities/toxic-quality.md) [4] |
+| Daemonic Vomit | Pistol | 77m | 2d10+5 I | 4 | [Toxic](../qualities/toxic-quality.md) [5] |
 
 ### Special rules
 

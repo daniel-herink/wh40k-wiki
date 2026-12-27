@@ -44,7 +44,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Unarmed | 1d10–3 | — | Primitive |
+| Unarmed | 1d10–3 | — | [Primitive](../qualities/primitive-quality.md) |
 
 _Source: DH1 Core Rulebook, p. 350_
 
@@ -80,7 +80,7 @@ _Source: DH1 Core Rulebook, p. 350_
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| Claws or fangs | Melee | 1d10+1 | — | Primitive |
+| Claws or fangs | Melee | 1d10+1 | — | [Primitive](../qualities/primitive-quality.md) |
 
 _Source: RT The Navis Primer, p. 110_
 

@@ -36,7 +36,7 @@ sources:
 
 | Weapon | Mounting | Facing | Range | RoF | Damage | Pen | Clip | Special |
 |---|---|---|---|---|---|---|---|---|
-| Supa Shootas | Fixed | Front | 120m | –/–/10 | 2d10+5 I | 2 | 500 | Inaccurate, Twin-Linked |
+| Supa Shootas | Fixed | Front | 120m | –/–/10 | 2d10+5 I | 2 | 500 | [Inaccurate](../qualities/inaccurate-quality.md), [Twin-Linked](../qualities/twin-linked-quality.md) |
 
 ## Description
 

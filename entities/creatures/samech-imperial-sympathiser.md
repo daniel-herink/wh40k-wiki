@@ -3,7 +3,7 @@ title: "Samech Imperial Sympathiser"
 slug: samech-imperial-sympathiser
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [creature, people-of-the-imperium, line-dw]
 sources:
@@ -34,7 +34,7 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Tool | 1d10+1 I | — | Primitive, Unbalanced |
+| Tool | 1d10+1 I | — | [Primitive](../qualities/primitive-quality.md), [Unbalanced](../qualities/unbalanced-quality.md) |
 
 _Source: DW The Emperor Protects, p. 136_
 

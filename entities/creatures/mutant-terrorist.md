@@ -35,8 +35,8 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| Poor quality autogun | 90m | S/3/10 | 1d10+3 I | 0 | 30 | Full | Unreliable |
-| [club](../weapons/club.md) | — | — | 1d10+3 I | — | — | — | Primitive |
+| Poor quality autogun | 90m | S/3/10 | 1d10+3 I | 0 | 30 | Full | [Unreliable](../qualities/unreliable-quality.md) |
+| [club](../weapons/club.md) | — | — | 1d10+3 I | — | — | — | [Primitive](../qualities/primitive-quality.md) |
 
 _Source: DH1 Purge the Unclean, p. 131_
 

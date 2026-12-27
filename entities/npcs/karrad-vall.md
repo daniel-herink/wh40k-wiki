@@ -34,15 +34,15 @@ sources:
 
 **Traits:** [Unnatural Strength](../traits/unnatural-characteristic.md) (x2), [Unnatural Agility](../traits/unnatural-characteristic.md) (x2)
 
-**Armour:** Best Craftsmanship Storm Trooper Carapace (Arms 7, Body 7, Legs 7)
+**Armour:** [Best Craftsmanship](../qualities/craftsmanship.md) Storm Trooper Carapace (Arms 7, Body 7, Legs 7)
 
-**Weapons:** Bane, 3 Best Craftsmanship Shotgun Pistols, Best Craftsmanship Fractal Blade
+**Weapons:** Bane, 3 [Best Craftsmanship](../qualities/craftsmanship.md) Shotgun Pistols, Best Craftsmanship Fractal Blade
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| Bane | — | — | 2d10+12 E | 0 | — | — | Balanced, Tearing, Special |
-| Best Craftsmanship Shotgun Pistols | 10m | S/–/– | 1d10+4 I | 0 | 1 | Full | Reliable, Scatter |
-| Best Craftsmanship Fractal Blade | — | — | 1d10+14 R | 7 | — | — | Power Field, Balanced |
+| Bane | — | — | 2d10+12 E | 0 | — | — | [Balanced](../qualities/balanced-quality.md), [Tearing](../qualities/tearing-quality.md), Special |
+| Best Craftsmanship Shotgun Pistols | 10m | S/–/– | 1d10+4 I | 0 | 1 | Full | [Reliable](../qualities/reliable-quality.md), [Scatter](../qualities/scatter-quality.md) |
+| Best Craftsmanship Fractal Blade | — | — | 1d10+14 R | 7 | — | — | [Power Field](../qualities/power-field-quality.md), [Balanced](../qualities/balanced-quality.md) |
 
 ### Legionnaire
 
@@ -66,8 +66,8 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| Legion [Plasma Pistol](../weapons/plasma-pistol.md) | 30m | S/2/– | 1d10+12 E | 10 | 24 | 5 Full | Maximal, Overheats |
-| Vall’s Lightning Claw | — | — | 1d10+18 E | 8 | — | — | Power Field |
+| Legion [Plasma Pistol](../weapons/plasma-pistol.md) | 30m | S/2/– | 1d10+12 E | 10 | 24 | 5 Full | [Maximal](../qualities/maximal-quality.md), [Overheats](../qualities/overheats-quality.md) |
+| Vall’s Lightning Claw | — | — | 1d10+18 E | 8 | — | — | [Power Field](../qualities/power-field-quality.md) |
 | Legion [Krak Grenades](../gear/grenades-and-missiles.md#krak-grenade) | — | S/–/– | 3d10+4 X | 6 | — | — | SBx3 |
 
 ### Destroyer
@@ -108,7 +108,7 @@ More information on Karrad Vall can be found on page 356 of the ROGUE TRADER Rul
 
 Karrad Vall’s Reaver aspect carries a deadly and beautiful Daemon Weapon known as Bane. Little is known about this weapon other than its name and appearance. At first glance it appears as a relatively normal, if not ornate, cavalry sabre with a silver hilt inlaid with garnet and onyx. Once drawn, however, its heavy, rune-etched, singleedged blade bursts into blue-black flames that crackle and keen in an extremely disconcerting way. This weapon is extremely dangerous, and is inhabited by a particularly canny and bloody-minded daemon who dearly loves the taste of man-flesh. Bane has the following special abilities:
 
-- Sharp as Sin: Grants the weapon the Tearing Quality.
+- Sharp as Sin: Grants the weapon the [Tearing](../qualities/tearing-quality.md) Quality.
 - Hungering: When Bane deals Critical Damage, it deals 5 additional points of Damage.
 - Dark Fire: On a successful attack, the victim must make an Challenging (+0) Agility Test or be set on fire. See Page 260 of ROGUE TRADER for more information on fire damage.
 - Aetheric Render: Bane’s lust for the flesh of mankind cannot be stopped by mundane technology or weak mortal psychic powers. Attacks from this weapon bypass all armour, psychic defences, and forcefields, and all living creatures struck must pass a Challenging (+0) Toughness Test or be immediately killed.

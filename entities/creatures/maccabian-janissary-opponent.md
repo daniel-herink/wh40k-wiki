@@ -37,7 +37,7 @@ sources:
 | Sollex “Death Light” [Lasgun](../weapons/lasgun.md) | 80m | S/3/– | 1d10+5 E | 2 | 18 | Full | — |
 | [Autopistol](../weapons/autopistol.md) | 30m | S/–/6 | 1d10+2 I | 0 | 18 | Full | — |
 | Mono-Knife | 3m | — | 1d5+3 R | 2 | — | — | — |
-| [Frag Grenades](../gear/grenades-and-missiles.md#frag-grenade) | 9m | S/–/– | 2d10 X | 0 | 1 | — | Blast (4) |
+| [Frag Grenades](../gear/grenades-and-missiles.md#frag-grenade) | 9m | S/–/– | 2d10 X | 0 | 1 | — | [Blast](../qualities/blast-quality.md) (4) |
 | Photon Flash Grenade | 9m | S/–/– | — | 0 | 1 | — | Special |
 
 _Source: DH1 Haarlock's Legacy 3: Dead Stars, p. 66_

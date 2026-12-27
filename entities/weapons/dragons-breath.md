@@ -3,7 +3,7 @@ title: "Dragon's Breath"
 slug: dragons-breath
 type: weapon
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -18,8 +18,8 @@ class: ["Basic"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT Into the Storm | 121 | official | Basic | 30m | S/–/– | 2d10+2 E | 3 | 20 | Full | Flame | 4 kg | Unique |
-| RT Eldar Character Guide | 54 | fan | Basic | 30m | S/–/– | 2d10+2 E | 3 | 20 | Full | Flame | 4 kg | Unique |
+| RT Into the Storm | 121 | official | Basic | 30m | S/–/– | 2d10+2 E | 3 | 20 | Full | [Flame](../qualities/flame-quality.md) | 4 kg | Unique |
+| RT Eldar Character Guide | 54 | fan | Basic | 30m | S/–/– | 2d10+2 E | 3 | 20 | Full | [Flame](../qualities/flame-quality.md) | 4 kg | Unique |
 
 ## Description
 

@@ -3,7 +3,7 @@ title: "An'garrach"
 slug: angarrach
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [bc]
 tags: [weapon, line-bc]
 sources:
@@ -17,7 +17,7 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Special | Wt |
 |---|---|---|---|---|---|---|---|---|---|
-| BC Core Rulebook | 203 | official | Melee | – | – | 1d10+5 R | 6 | Balanced, Tearing | 10 kg |
+| BC Core Rulebook | 203 | official | Melee | – | – | 1d10+5 R | 6 | [Balanced](../qualities/balanced-quality.md), [Tearing](../qualities/tearing-quality.md) | 10 kg |
 
 ## Description
 

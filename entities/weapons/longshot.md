@@ -3,7 +3,7 @@ title: "“Longshot”"
 slug: longshot
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [ow]
 tags: [weapon, line-ow]
 sources:
@@ -17,7 +17,7 @@ class: ["Heavy"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| OW Shield of Humanity | 127 | official | Heavy | 350m | S/–/– | †† | †† | 1 | Full | Accurate, †† | 6 kg | Extremely Rare |
+| OW Shield of Humanity | 127 | official | Heavy | 350m | S/–/– | †† | †† | 1 | Full | [Accurate](../qualities/accurate-quality.md), †† | 6 kg | Extremely Rare |
 
 ## Description
 

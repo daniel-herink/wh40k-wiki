@@ -3,7 +3,7 @@ title: "Wraithlord"
 slug: wraithlord
 type: creature
 created: 2026-12-24
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [rt]
 tags: [creature, eldar, line-rt]
 sources:
@@ -41,9 +41,9 @@ sources:
 | [Shuriken Catapult](../weapons/shuriken-catapult.md) | 60m | S/3/10 | 1d10+4 R | 6 | 100 | 2 Full | — |
 | [Flamer](../weapons/flamer.md) | 25m | S/–/– | 1d10+4 E | — | 10 | 2 Full | — |
 | Wraithlord Fists | — | — | each 2d10+18 I | 10 | — | — | — |
-| Wraithlord Fist and one Wraithsword | — | — | 2d10+22 E | 10 | — | — | Power Field, Balanced |
+| Wraithlord Fist and one Wraithsword | — | — | 2d10+22 E | 10 | — | — | [Power Field](../qualities/power-field-quality.md), [Balanced](../qualities/balanced-quality.md) |
 | Bright Lance | 120m | S/–/– | 4d10+10 E | 13 | 35 | 2 Full | — |
-| Eldar Missile Launcher | 280m | S/–/– | 1d10+6 E | 6 | 5 | 2 Full | Blast (3) |
+| Eldar Missile Launcher | 280m | S/–/– | 1d10+6 E | 6 | 5 | 2 Full | [Blast](../qualities/blast-quality.md) (3) |
 | Scatter Laser | 100m | –/–/12 | 1d10+7 E | 2 | 120 | 2 Full | — |
 | [Shuriken Cannon](../weapons/shuriken-cannon.md) | 120m | S/–/10 | 1d10+7 R | 6 | 60 | 2 Full | — |
 | Starcannon | 120m | S/3/– | 1d10+6 E | 12 | — | 2 Full | — |

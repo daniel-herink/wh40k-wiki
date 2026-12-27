@@ -3,7 +3,7 @@ title: "Secrets of the Seers"
 slug: secrets-of-the-seers-trait
 type: trait
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-26
 lines: [rt]
 tags: [trait, creature-trait, line-rt, fan-made]
 authority: fan
@@ -25,6 +25,6 @@ Some books print this as a talent: [Secrets of the Seers](../talents/secrets-of-
 
 ## Rules text
 
-Allows access to Witch Edge Quality of weapons
+Allows access to [Witch Edge](../qualities/witch-edge-quality.md) Quality of weapons
 
 _Source: RT Fear and Loathing 1.5.2, p. 69 (fan)_

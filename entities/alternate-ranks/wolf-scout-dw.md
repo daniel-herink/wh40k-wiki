@@ -3,7 +3,7 @@ title: "Wolf Scout (DW)"
 slug: wolf-scout-dw
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dw]
 tags: [advanced-speciality, line-dw]
 sources:
@@ -42,7 +42,7 @@ Fellowship Characteristic, as a prerequisite. This Special Ability must be taken
 
 ## Stalker pattern silenced bolt pistol
 
-The bolt pistols used by Wolf Scouts are a modified version of the common Godwyn pattern in use by Astartes across the Imperium. Fitted with a suppressor unit to dampen its sound and muzzle flash, and an optical sight to augment the user’s aim, the Stalker pattern Bolt Pistol is intended for the sort of covert operations performed by Scouts. A Stalker pattern Bolt Pistol is identical to a normal Astartes Bolt Pistol with the following changes: the weapon gains the Accurate quality, and Awareness Tests to hear shots made with a Stalker pattern Bolt Pistol suffer an additional –30 penalty and can only be attempted at half the normal range. Additionally, a Stalker pattern Bolt Pistol loaded with Stalker Rounds suffers no reduction in damage and no Tests to detect the shot are possible, in the same manner as with a Stalker pattern Bolter. Stalker Pattern Silenced Bolt Pistols have a requisition value of 10. rAIment oF tHe sIlent WolF
+The bolt pistols used by Wolf Scouts are a modified version of the common Godwyn pattern in use by Astartes across the Imperium. Fitted with a suppressor unit to dampen its sound and muzzle flash, and an optical sight to augment the user’s aim, the Stalker pattern Bolt Pistol is intended for the sort of covert operations performed by Scouts. A Stalker pattern Bolt Pistol is identical to a normal Astartes Bolt Pistol with the following changes: the weapon gains the [Accurate](../qualities/accurate-quality.md) quality, and Awareness Tests to hear shots made with a Stalker pattern Bolt Pistol suffer an additional –30 penalty and can only be attempted at half the normal range. Additionally, a Stalker pattern Bolt Pistol loaded with Stalker Rounds suffers no reduction in damage and no Tests to detect the shot are possible, in the same manner as with a Stalker pattern Bolter. Stalker Pattern Silenced Bolt Pistols have a requisition value of 10. rAIment oF tHe sIlent WolF
 
 Under most circumstances, Wolf Scouts eschew their power armour in favour of the carapace armour and duracloth panoply commonly used by Scouts and neophytes in other Chapters. However, the rites and rituals of the Deathwatch, and the diverse missions that a Kill-Team may be called upon to perform, do sometimes require the potency of Astartes warplate. As a result, a Wolf Scout is considered to keep his power armour, and may choose between that and his Scout Armour at the beginning of every mission. In most cases, a Wolf Scout is better suited to roaming ahead of his team, performing recon, sabotage and assassination work while they engage heavier targets and work to achieve more overt objectives.
 

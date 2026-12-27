@@ -41,8 +41,8 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Hand Cannon](../weapons/hand-cannon.md) Revolver | Pistol | 30m | S/–/– | 1d10+e (I) | 2 | 6 | 1 Full | Reliable |
-| Shock-Chain Flail | Melee | 3m | — | 1d10+5 (R) | 0 | — | — | Flexible, Shocking, Tearing |
+| [Hand Cannon](../weapons/hand-cannon.md) Revolver | Pistol | 30m | S/–/– | 1d10+e (I) | 2 | 6 | 1 Full | [Reliable](../qualities/reliable-quality.md) |
+| Shock-Chain Flail | Melee | 3m | — | 1d10+5 (R) | 0 | — | — | [Flexible](../qualities/flexible-quality.md), [Shocking](../qualities/shocking-quality.md), [Tearing](../qualities/tearing-quality.md) |
 
 _Source: DH2 Enemies Beyond, p. 88_
 

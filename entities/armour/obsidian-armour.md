@@ -3,7 +3,7 @@ title: "Obsidian Armour"
 slug: obsidian-armour
 type: armour
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [bc]
 tags: [armour, line-bc]
 sources:
@@ -30,4 +30,4 @@ _Source: BC Core Rulebook, p. 178_
 
 ## Table notes
 
-- † Obsidian Armour negates the Force Quality in any weapons used against its wearer (BC Core Rulebook, p. 175)
+- † Obsidian Armour negates the [Force](../qualities/force-quality.md) Quality in any weapons used against its wearer (BC Core Rulebook, p. 175)

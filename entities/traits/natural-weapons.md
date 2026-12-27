@@ -3,7 +3,7 @@ title: "Natural Weapons"
 slug: natural-weapons
 type: trait
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-26
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [trait, creature-trait, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -38,7 +38,7 @@ Same text in: RT Core Rulebook, p. 367; DW Core Rulebook, p. 134.
 
 ### Black Crusade
 
-This creature has sharp claws, teeth, spines or some other natural weapon with which it can slice and dice its foes. It counts as being armed even when not wielding weapons. Its attacks deal 1d10 points of Damage plus its Strength Bonus. The creature may make attacks with its Natural Weapons using its Weapon Skill, though it cannot parry with its natural weapons, nor can it be disarmed—unless, of course its limbs are hacked off ! (In general, creatures with Natural Weapons are immune to the Power Field quality, as it’s assumed they have enough teeth, claws, or spines to ignore a few being removed.) Natural weapons have the Primitive (7) Special Quality, unless stated otherwise in the profile.
+This creature has sharp claws, teeth, spines or some other natural weapon with which it can slice and dice its foes. It counts as being armed even when not wielding weapons. Its attacks deal 1d10 points of Damage plus its Strength Bonus. The creature may make attacks with its Natural Weapons using its Weapon Skill, though it cannot parry with its natural weapons, nor can it be disarmed—unless, of course its limbs are hacked off ! (In general, creatures with Natural Weapons are immune to the [Power Field](../qualities/power-field-quality.md) quality, as it’s assumed they have enough teeth, claws, or spines to ignore a few being removed.) Natural weapons have the [Primitive](../qualities/primitive-quality.md) (7) Special Quality, unless stated otherwise in the profile.
 
 _Source: BC Core Rulebook, p. 143_
 

@@ -38,7 +38,7 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Special |
 |---|---|---|---|---|---|
-| Built-in wraith-gun | 30m | S/–/– | 3d10+3 E | 0 | Unstable, Warp Weapon |
+| Built-in wraith-gun | 30m | S/–/– | 3d10+3 E | 0 | [Unstable](../qualities/unstable-quality.md), [Warp Weapon](../qualities/warp-weapon-quality.md) |
 | Fist | — | — | 1d5+10 I | — | — |
 
 _Source: DH1 The Radical's Handbook, p. 214_

@@ -3,7 +3,7 @@ title: "Hollow Land Revenant"
 slug: hollow-land-revenant
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [creature, beasts-and-monsters, line-dw]
 sources:
@@ -32,7 +32,7 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Revenant’s Touch | 1d10+5 E | — | Warp Weapon |
+| Revenant’s Touch | 1d10+5 E | — | [Warp Weapon](../qualities/warp-weapon-quality.md) |
 
 ### Special rules
 

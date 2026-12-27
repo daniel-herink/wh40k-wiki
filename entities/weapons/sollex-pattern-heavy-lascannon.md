@@ -3,7 +3,7 @@ title: "Sollex Pattern Heavy Lascannon"
 slug: sollex-pattern-heavy-lascannon
 type: weapon
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt]
 tags: [weapon, line-rt, fan-made]
 authority: fan
@@ -20,7 +20,7 @@ class: ["Heavy"]
 
 | Source | Page | Authority | Mode | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT The Fringe is Yours | 124 | fan | – | Heavy | 350m | S/-/- | 3d10+30E | 12 | 12 | 5 Full | Proven (4) | Near Unique |
+| RT The Fringe is Yours | 124 | fan | – | Heavy | 350m | S/-/- | 3d10+30E | 12 | 12 | 5 Full | [Proven](../qualities/proven-quality.md) (4) | Near Unique |
 
 ## Description
 

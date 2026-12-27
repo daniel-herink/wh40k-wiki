@@ -3,7 +3,7 @@ title: "Unarmed Warrior"
 slug: unarmed-warrior
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-26
 lines: [dh1, rt, dw, bc, ow]
 tags: [talent, line-dh1, line-rt, line-dw, line-bc, line-ow]
 sources:
@@ -28,7 +28,7 @@ sources:
 
 ## Rules text
 
-Due to extensive training in unarmed combat, the Throne Agent’s unarmed combat attacks do 1d10–3 (+SB) I Damage instead of 1d5–3. Because of his advanced training against both armed and unarmed foes, he does not count as Unarmed, as defined on page 199 of the Dark Heresy Rulebook, when making attacks against armed opponents. The character’s attacks still count as having the Primitive quality.
+Due to extensive training in unarmed combat, the Throne Agent’s unarmed combat attacks do 1d10–3 (+SB) I Damage instead of 1d5–3. Because of his advanced training against both armed and unarmed foes, he does not count as Unarmed, as defined on page 199 of the Dark Heresy Rulebook, when making attacks against armed opponents. The character’s attacks still count as having the [Primitive](../qualities/primitive-quality.md) quality.
 
 _Source: DH1 Ascension, p. 123_
 
@@ -36,7 +36,7 @@ Same text in: RT Core Rulebook, p. 108.
 
 ### Deathwatch
 
-Due to extensive training in unarmed combat, the character’s unarmed combat attacks do 1d10–3 + Strength Bonus in Damage instead of 1d5–3. Because of the character’s advanced training against both armed and unarmed foes, he does not count as Unarmed, as defined on page 245, when making attacks against armed opponents. The character’s unarmed attacks still count as having the Primitive quality.
+Due to extensive training in unarmed combat, the character’s unarmed combat attacks do 1d10–3 + Strength Bonus in Damage instead of 1d5–3. Because of the character’s advanced training against both armed and unarmed foes, he does not count as Unarmed, as defined on page 245, when making attacks against armed opponents. The character’s unarmed attacks still count as having the [Primitive](../qualities/primitive-quality.md) quality.
 
 _Source: DW Core Rulebook, p. 130_
 

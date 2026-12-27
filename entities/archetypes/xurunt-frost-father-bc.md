@@ -3,7 +3,7 @@ title: "Xurunt Frost Father (BC)"
 slug: xurunt-frost-father-bc
 type: bc-archetype
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [bc]
 tags: [archetype, line-bc]
 sources:
@@ -27,7 +27,7 @@ Black Crusade [archetype](archetypes.md).
 
 **Starting Talents:** [Air of Authority](../talents/air-of-authority.md), [Battle Rage](../talents/battle-rage.md) or [Swift Attack](../talents/swift-attack.md), [Berserk Charge](../talents/berserk-charge.md), [Catfall](../talents/catfall.md) or [Combat Sense](../talents/combat-sense.md), [Combat Master](../talents/combat-master.md), [Double Team](../talents/double-team.md) or [Disarm](../talents/disarm.md) or [Takedown](../talents/takedown.md), [Frenzy](../talents/frenzy.md), [Furious Assault](../talents/furious-assault.md), [Greater Minion of Chaos](../talents/greater-minion-of-chaos.md) (must be a Xurunsh, see page 108), [Sure Strike](../talents/sure-strike.md), [Hardy](../talents/hardy.md) or [Nerves of Steel](../talents/nerves-of-steel.md) or [Unshakeable Will](../talents/unshakeable-will.md), [Jaded](../talents/jaded.md), [Lightning Reflexes](../talents/lightning-reflexes.md), [Peer](../talents/peer.md) (Xur), [Pity the Weak](../talents/pity-the-weak.md), [Quick Draw](../talents/quick-draw.md), [Resistance](../talents/resistance.md) (Cold, Fear), [Weapon Training](../talents/weapon-training.md) (Primary, SP)
 
-**Starting Gear:** Good Craftsmanship great weapon with the Mono upgrade or Best Craftsmanship axe or Best Craftsmanship sword with the Mono upgrade, Good Craftsmanship lance-goad, Good Craftsmanship bow and 30 arrows with the Mono Quality, Best Craftsmanship knife with the Mono Quality, beast fur armour, 1d5+3 trophy skulls
+**Starting Gear:** [Good Craftsmanship](../qualities/craftsmanship.md) great weapon with the Mono upgrade or Best Craftsmanship axe or Best Craftsmanship sword with the Mono upgrade, Good Craftsmanship lance-goad, Good Craftsmanship bow and 30 arrows with the Mono Quality, Best Craftsmanship knife with the Mono Quality, beast fur armour, 1d5+3 trophy skulls
 
 **Wounds:** 11+1d5
 

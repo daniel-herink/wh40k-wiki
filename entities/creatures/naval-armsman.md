@@ -3,7 +3,7 @@ title: "Naval Armsman"
 slug: naval-armsman
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [ow]
 tags: [creature, people-of-the-imperium, line-ow]
 sources:
@@ -40,9 +40,9 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Combat shotgun](../weapons/combat-shotgun.md) | Basic | 30 | S/3/– | 1d10+4 I | 0 | 18 | Full | Scatter |
-| [shock maul](../weapons/shock-maul.md) | Melee | — | — | 1d10+3 I | 0 | — | — | Shocking |
-| boarding shield | Melee | — | — | 1d10+1 I | 0 | — | — | Defensive |
+| [Combat shotgun](../weapons/combat-shotgun.md) | Basic | 30 | S/3/– | 1d10+4 I | 0 | 18 | Full | [Scatter](../qualities/scatter-quality.md) |
+| [shock maul](../weapons/shock-maul.md) | Melee | — | — | 1d10+3 I | 0 | — | — | [Shocking](../qualities/shocking-quality.md) |
+| boarding shield | Melee | — | — | 1d10+1 I | 0 | — | — | [Defensive](../qualities/defensive-quality.md) |
 
 _Source: OW No Surrender, p. 125_
 

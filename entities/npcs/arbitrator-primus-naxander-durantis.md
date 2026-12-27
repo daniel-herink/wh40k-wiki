@@ -39,8 +39,8 @@ sources:
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
 | [Hand Cannon](../weapons/hand-cannon.md) | 35m | S/–/– | 1d10+6 I | 2 | 5 | 5 | — |
-| [Power Maul](../weapons/power-maul.md) (High Setting) | — | — | 1d10+8 E | 4 | — | — | Power Field, Shocking |
-| [Power Maul](../weapons/power-maul.md) (Low Setting) | — | — | 1d10+4 E | 2 | — | — | Shocking |
+| [Power Maul](../weapons/power-maul.md) (High Setting) | — | — | 1d10+8 E | 4 | — | — | [Power Field](../qualities/power-field-quality.md), [Shocking](../qualities/shocking-quality.md) |
+| [Power Maul](../weapons/power-maul.md) (Low Setting) | — | — | 1d10+4 E | 2 | — | — | [Shocking](../qualities/shocking-quality.md) |
 
 _Source: RT Hostile Acquisitions, p. 84_
 

@@ -39,11 +39,11 @@ sources:
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
 | Manipulator Claw | Melee | — | — | 1d10+5 I | 0 | — | — | — |
-| Servo-Claw | Melee | — | — | 1d10+10 I | 4 | — | — | Tearing, Unwieldy |
-| Integrated Arc-Welder | Melee | — | — | 1d10+5 E | 10 | — | — | Unwieldy |
-| Poor Quality Stub Automatic | Pistol | 30m | S/3/– | 1d10+3 I | 0 | 9 | Full | Unreliable |
-| [Laslock](../weapons/laslock.md) | Basic | 70m | S/–/– | 1d10+4 E | 0 | 1 | Full | Unreliable |
-| Poor Quality Autogun | Basic | 90m | S/3/10 | 1d10+3 I | 0 | 30 | Full | Unreliable |
+| Servo-Claw | Melee | — | — | 1d10+10 I | 4 | — | — | [Tearing](../qualities/tearing-quality.md), [Unwieldy](../qualities/unwieldy-quality.md) |
+| Integrated Arc-Welder | Melee | — | — | 1d10+5 E | 10 | — | — | [Unwieldy](../qualities/unwieldy-quality.md) |
+| Poor Quality Stub Automatic | Pistol | 30m | S/3/– | 1d10+3 I | 0 | 9 | Full | [Unreliable](../qualities/unreliable-quality.md) |
+| [Laslock](../weapons/laslock.md) | Basic | 70m | S/–/– | 1d10+4 E | 0 | 1 | Full | [Unreliable](../qualities/unreliable-quality.md) |
+| Poor Quality Autogun | Basic | 90m | S/3/10 | 1d10+3 I | 0 | 30 | Full | [Unreliable](../qualities/unreliable-quality.md) |
 
 ### Special rules
 

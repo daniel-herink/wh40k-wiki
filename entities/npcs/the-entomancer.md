@@ -3,7 +3,7 @@ title: "The Entomancer"
 slug: the-entomancer
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [npc, heretics-and-cultists, line-bc]
 sources:
@@ -42,9 +42,9 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| Ballistic Mechandendrite (Bolt) | Pistol | 15m | S/2/– | 1d10+4 X | 4 | 4 | Full | Tearing |
-| [Plasma Pistol](../weapons/plasma-pistol.md) | Pistol | 40m | S/2/– | 1d10+7 E | 8 | 10 | 3 Full | Maximal, Overheats |
-| Venomous Power Axe | Melee | — | — | 1d10+11 E | 6 | — | — | Power Field, Unbalanced, Toxic [7] |
+| Ballistic Mechandendrite (Bolt) | Pistol | 15m | S/2/– | 1d10+4 X | 4 | 4 | Full | [Tearing](../qualities/tearing-quality.md) |
+| [Plasma Pistol](../weapons/plasma-pistol.md) | Pistol | 40m | S/2/– | 1d10+7 E | 8 | 10 | 3 Full | [Maximal](../qualities/maximal-quality.md), [Overheats](../qualities/overheats-quality.md) |
+| Venomous Power Axe | Melee | — | — | 1d10+11 E | 6 | — | — | [Power Field](../qualities/power-field-quality.md), [Unbalanced](../qualities/unbalanced-quality.md), [Toxic](../qualities/toxic-quality.md) [7] |
 
 ### Special rules
 

@@ -3,7 +3,7 @@ title: "Astartes Power Armour"
 slug: astartes-power-armour
 type: armour
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dw, bc]
 tags: [armour, line-dw, line-bc]
 sources:
@@ -30,7 +30,7 @@ Astartes power armour is the high standard against which other forms of Imperial
 - **Enhanced Strength:** Increase the Battle-Brother’s Strength by +20. The effect on SB is calculated after the Unnatural Strength multiplier.
 - **Auto-senses:** The Space Marine gains the Dark Sight Trait, and Heightened Senses (+10 to relevant Tests) for Sight and Sound. Input filtering provides immunity to photon flash grenades and stun grenades. Note that these benefits only apply whilst the Space Marine is wearing his helmet, and the benefits from the Auto-senses stack with the benefits of the Space Marine’s Lyman’s Ear and Occulobe implants (meaning that Space Marines have a +20 to Sight- and Sound-based Awareness Tests). Additionally, the Auto-Senses make the Called Shot Action (see page 238) into a Half Action.
 - **Osmotic Gill Life Sustainer:** With the helmet on, the armour is environmentally sealed and can maintain an adequate oxygen supply as long as the unit is powered. Bio-monitor and Injectors: If the internal cogitator detects a problem with the wearer’s bio-signs, it can administer pain suppressors, combat stimms, and anti-toxins. This provides the following benefits:
-  - +10 to Tests resisting the Toxic Quality and similar poison effects.
+  - +10 to Tests resisting the [Toxic](../qualities/toxic-quality.md) Quality and similar poison effects.
   - The pain suppressor reservoir has a total of 6 doses, each of which can be used to ignore Critical Effects for 1d10 rounds. The doses may be used in succession or staggered.
   - If the wearer is Stunned, the effect lasts a maximum of one Round before the bio-monitor detects and negates it.
 

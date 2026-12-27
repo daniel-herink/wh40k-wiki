@@ -38,7 +38,7 @@ sources:
 
 | Weapon | Class | Range | Damage | Pen | Special |
 |---|---|---|---|---|---|
-| Whip Tail | Melee | 2m | 1d10+4 (I) | 1 | Flexible, Razor Sharp |
+| Whip Tail | Melee | 2m | 1d10+4 (I) | 1 | [Flexible](../qualities/flexible-quality.md), [Razor Sharp](../qualities/razor-sharp-quality.md) |
 | Claws and Fangs | Melee | — | 1d5+4 (I) | 0 | — |
 
 ### Special rules

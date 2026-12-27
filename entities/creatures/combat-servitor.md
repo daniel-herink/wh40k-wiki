@@ -50,8 +50,8 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Fist | 1d10+5 I | — | Primitive |
-| [chain axe](../weapons/chain-axe.md) | 1d10+9 R | 2 | Tearing |
+| Fist | 1d10+5 I | — | [Primitive](../qualities/primitive-quality.md) |
+| [chain axe](../weapons/chain-axe.md) | 1d10+9 R | 2 | [Tearing](../qualities/tearing-quality.md) |
 
 _Source: DH1 Core Rulebook, p. 339_
 
@@ -89,8 +89,8 @@ _Source: DH1 Core Rulebook, p. 339_
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| Implanted Heavy Stubber | Heavy | 100m | –/–/8 | 1d10+4 (I) | 3 | 400 | 2 Full | Reliable |
-| Implanted Chainaxe | Melee | — | — | 1d10+10 (R) | 2 | — | — | Tearing |
+| Implanted Heavy Stubber | Heavy | 100m | –/–/8 | 1d10+4 (I) | 3 | 400 | 2 Full | [Reliable](../qualities/reliable-quality.md) |
+| Implanted Chainaxe | Melee | — | — | 1d10+10 (R) | 2 | — | — | [Tearing](../qualities/tearing-quality.md) |
 
 _Source: DH2 Core Rulebook, p. 397_
 

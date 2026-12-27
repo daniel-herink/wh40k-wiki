@@ -38,11 +38,11 @@ aliases: ["Flamer (Mezoa)", "Hades Assault Flamer", "Voss Pattern", "Voss-patter
 
 | Source | Page | Authority | Mode | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 Core Rulebook | 132 | official | — | Basic | 20m | S/–/– | 1d10+4 E | 3 | 3 | 2 Full | Flame | 6 kg | 300 | Scarce |
-| BC Core Rulebook | 156 | official | — | Basic | 20m | S/–/– | 1d10+4E | 2 | 6 | 2 Full | Flame, Spray | 6 kg | — | Common |
-| OW Core Rulebook | 176 | official | — | Basic | 20m | S/–/– | 1d10+4 E | 2 | 6 | 2 Full | Flame, Spray | 6 kg | — | Scarce |
-| DH2 Core Rulebook | 153 | official | — | Basic | 20m | S/–/– | 1d10+4 E | 2 | 6 | 2 Full | Flame, Spray | 6 kg | — | Scarce |
-| RT The Fringe is Yours | 124 | fan | – | Basic | 20m | S/-/- | 1d10+4E | 2 | 6 | 2 Full | Flame, Spray | — | — | Scarce |
+| DH1 Core Rulebook | 132 | official | — | Basic | 20m | S/–/– | 1d10+4 E | 3 | 3 | 2 Full | [Flame](../qualities/flame-quality.md) | 6 kg | 300 | Scarce |
+| BC Core Rulebook | 156 | official | — | Basic | 20m | S/–/– | 1d10+4E | 2 | 6 | 2 Full | [Flame](../qualities/flame-quality.md), [Spray](../qualities/spray-quality.md) | 6 kg | — | Common |
+| OW Core Rulebook | 176 | official | — | Basic | 20m | S/–/– | 1d10+4 E | 2 | 6 | 2 Full | [Flame](../qualities/flame-quality.md), [Spray](../qualities/spray-quality.md) | 6 kg | — | Scarce |
+| DH2 Core Rulebook | 153 | official | — | Basic | 20m | S/–/– | 1d10+4 E | 2 | 6 | 2 Full | [Flame](../qualities/flame-quality.md), [Spray](../qualities/spray-quality.md) | 6 kg | — | Scarce |
+| RT The Fringe is Yours | 124 | fan | – | Basic | 20m | S/-/- | 1d10+4E | 2 | 6 | 2 Full | [Flame](../qualities/flame-quality.md), [Spray](../qualities/spray-quality.md) | — | — | Scarce |
 
 ### Description
 
@@ -78,7 +78,7 @@ _Source: RT The Fringe is Yours, p. 121 (fan)_
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT Core Rulebook | 119 | official | Basic | 20m | S/–/– | 1d10+4 E | 2 | 6 | 2 Full | Flame | 6 kg | Scarce |
+| RT Core Rulebook | 119 | official | Basic | 20m | S/–/– | 1d10+4 E | 2 | 6 | 2 Full | [Flame](../qualities/flame-quality.md) | 6 kg | Scarce |
 
 ### Description
 
@@ -90,7 +90,7 @@ _Source: RT Core Rulebook, p. 125_
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| OW Hammer of the Emperor | 113 | official | Basic | 20m | S/–/– | 1d10+4 E | 2 | 10 | 2 Full | Flame, Spray, Reliable | 12 kg | Scarce |
+| OW Hammer of the Emperor | 113 | official | Basic | 20m | S/–/– | 1d10+4 E | 2 | 10 | 2 Full | [Flame](../qualities/flame-quality.md), [Spray](../qualities/spray-quality.md), [Reliable](../qualities/reliable-quality.md) | 12 kg | Scarce |
 
 ### Description
 
@@ -102,7 +102,7 @@ _Source: OW Hammer of the Emperor, p. 114 (described under “Hades-pattern Mkii
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 The Inquisitor's Handbook (as “Voss Pattern”) | 178 | official | Basic | 20m | S/–/– | 1d10+5 E | 2 | 3 | 2 Full | Flame, Toxic | 6 kg | 400 | Very Rare |
+| DH1 The Inquisitor's Handbook (as “Voss Pattern”) | 178 | official | Basic | 20m | S/–/– | 1d10+5 E | 2 | 3 | 2 Full | [Flame](../qualities/flame-quality.md), [Toxic](../qualities/toxic-quality.md) | 6 kg | 400 | Very Rare |
 
 ### Description
 

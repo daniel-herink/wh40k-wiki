@@ -3,7 +3,7 @@ title: "Arch-militant (RT)"
 slug: arch-militant-rt
 type: career
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt]
 tags: [career, career-path, line-rt]
 sources:
@@ -32,7 +32,7 @@ _Source: RT Core Rulebook, p. 45_
 
 **Starting Talents:** Basic Weapon Training (Universal), Pistol Weapon Training (Universal), Melee Weapon Training (Universal), Thrown Weapon Training (Universal), Sound Constitution.
 
-**Starting Gear:** Good-Craftsmanship hellgun or best-Craftsmanship hunting rifle or two bolt pistols, plus one good-Craftsmanship primitive melee weapon of choice with the mono upgrade. Micro-bead, void suit, enforcer light carapace armour, bolt shell keepsake, medikit, manacles. Data-slate full of wanted bounties or arms coffer or 3 doses of stimm.
+**Starting Gear:** [Good-Craftsmanship](../qualities/craftsmanship.md) hellgun or best-Craftsmanship hunting rifle or two bolt pistols, plus one good-Craftsmanship primitive melee weapon of choice with the mono upgrade. Micro-bead, void suit, enforcer light carapace armour, bolt shell keepsake, medikit, manacles. Data-slate full of wanted bounties or arms coffer or 3 doses of stimm.
 
 _Source: RT Core Rulebook, p. 46_
 

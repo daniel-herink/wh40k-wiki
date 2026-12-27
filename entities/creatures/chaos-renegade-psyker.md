@@ -3,7 +3,7 @@ title: "Chaos Renegade Psyker"
 slug: chaos-renegade-psyker
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [ow]
 tags: [creature, heretics-and-cultists, line-ow]
 sources:
@@ -41,8 +41,8 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Las pistol](../weapons/laspistol.md) | Pistol | 30m | S/2/– | 1d10+2 E | 0 | 30 | Half | Reliable |
-| [staff](../weapons/staff.md) | Melee | — | — | 1d10+3 I | 0 | — | — | Balanced, Primitive [7] |
+| [Las pistol](../weapons/laspistol.md) | Pistol | 30m | S/2/– | 1d10+2 E | 0 | 30 | Half | [Reliable](../qualities/reliable-quality.md) |
+| [staff](../weapons/staff.md) | Melee | — | — | 1d10+3 I | 0 | — | — | [Balanced](../qualities/balanced-quality.md), [Primitive](../qualities/primitive-quality.md) [7] |
 
 ### Special rules
 

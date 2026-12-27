@@ -3,7 +3,7 @@ title: "Brother-Sergeant Ludvos Tarn"
 slug: brother-sergeant-ludvos-tarn
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [rt]
 tags: [npc, people-of-the-imperium, line-rt]
 sources:
@@ -40,7 +40,7 @@ sources:
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| mono-swords | Melee | 1d10+10 R | 2 | Balanced |
+| mono-swords | Melee | 1d10+10 R | 2 | [Balanced](../qualities/balanced-quality.md) |
 | unarmed attacks | Melee | 1d10+10 I | 0 | — |
 
 _Source: RT The Soul Reaver, p. 131_

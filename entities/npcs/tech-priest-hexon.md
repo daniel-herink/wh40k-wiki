@@ -3,7 +3,7 @@ title: "Tech-Priest Hexon"
 slug: tech-priest-hexon
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [ow]
 tags: [npc, people-of-the-imperium, line-ow]
 sources:
@@ -34,14 +34,14 @@ sources:
 
 **Traits:** [Mechanicus Implants](../traits/mechanicus-implants.md), [Touched by the Fates](../traits/touched-by-the-fates-trait.md) (2)
 
-**Cybernetics:** Good Craftsmanship Bionic Left and Right Arms, Good Craftsmanship [Bionic Legs](../gear/cybernetics.md#bionic-legs), [Ferric Lure Implants](../gear/cybernetics.md#ferric-lure-implants), [Luminen Capacitors](../gear/cybernetics.md#luminen-capacitor), [Utility Mechadendrite](../gear/cybernetics.md#utility-mechadendrite).
+**Cybernetics:** [Good Craftsmanship](../qualities/craftsmanship.md) Bionic Left and Right Arms, Good Craftsmanship [Bionic Legs](../gear/cybernetics.md#bionic-legs), [Ferric Lure Implants](../gear/cybernetics.md#ferric-lure-implants), [Luminen Capacitors](../gear/cybernetics.md#luminen-capacitor), [Utility Mechadendrite](../gear/cybernetics.md#utility-mechadendrite).
 
 **Gear:** Mechanicus robes, sacred unguents, dataslate, combi-tool
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Omnissian axe](../weapons/omnissian-axe.md) | Melee | — | — | 1d10+8 E | 6 | — | — | Power Field, Unbalanced |
-| [laspistol](../weapons/laspistol.md) | Pistol | 30m | S/2/– | 1d10+2 E | 0 | 30 | Half | Reliable |
+| [Omnissian axe](../weapons/omnissian-axe.md) | Melee | — | — | 1d10+8 E | 6 | — | — | [Power Field](../qualities/power-field-quality.md), [Unbalanced](../qualities/unbalanced-quality.md) |
+| [laspistol](../weapons/laspistol.md) | Pistol | 30m | S/2/– | 1d10+2 E | 0 | 30 | Half | [Reliable](../qualities/reliable-quality.md) |
 
 _Source: OW Final Testament, p. 139_
 

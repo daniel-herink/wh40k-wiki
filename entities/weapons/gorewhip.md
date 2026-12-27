@@ -3,7 +3,7 @@ title: "Gorewhip"
 slug: gorewhip
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [bc]
 tags: [weapon, line-bc]
 sources:
@@ -17,7 +17,7 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| BC Tome of Blood | 43 | official | Melee | 2m | — | 1d10+3 R | 3 | — | — | Crippling (4), Felling (2), Flexible + Spiteful, Wounding | 5 kg |
+| BC Tome of Blood | 43 | official | Melee | 2m | — | 1d10+3 R | 3 | — | — | [Crippling](../qualities/crippling-quality.md) (4), [Felling](../qualities/felling-quality.md) (2), Flexible + Spiteful, Wounding | 5 kg |
 
 ## Description
 

@@ -20,10 +20,10 @@ class: ["Basic", "Heavy"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT Tau Character Guide | 29 | official | Basic | 150m | S/–/– | 3d10+2 I | 12 | 12 | Full | Felling, Proven (2) | 8 kg | Near Unique |
-| RT Twilight Crusade | 114 | official | Basic | 150m | S/–/– | 3d10+2 I | 12 | 12 | Full | Felling, Proven (2) | 8 kg | Near Unique |
-| DW Mark of the Xenos | 11 | official | Heavy | 150m | S/–/– | 2d10+10 I | 9 | 16 | Full | Devastating (1), Overheats | — | — |
-| RT Fear and Loathing 1.5.2 | 74 | fan | Basic | 120m | S/-/- | 2d10+8I | 8 | 16 | Full | Devastating(1) Razor Sharp | — | Extremely Rare |
+| RT Tau Character Guide | 29 | official | Basic | 150m | S/–/– | 3d10+2 I | 12 | 12 | Full | [Felling](../qualities/felling-quality.md), [Proven](../qualities/proven-quality.md) (2) | 8 kg | Near Unique |
+| RT Twilight Crusade | 114 | official | Basic | 150m | S/–/– | 3d10+2 I | 12 | 12 | Full | [Felling](../qualities/felling-quality.md), [Proven](../qualities/proven-quality.md) (2) | 8 kg | Near Unique |
+| DW Mark of the Xenos | 11 | official | Heavy | 150m | S/–/– | 2d10+10 I | 9 | 16 | Full | [Devastating](../qualities/devastating-quality.md) (1), [Overheats](../qualities/overheats-quality.md) | — | — |
+| RT Fear and Loathing 1.5.2 | 74 | fan | Basic | 120m | S/-/- | 2d10+8I | 8 | 16 | Full | [Devastating](../qualities/devastating-quality.md)(1) [Razor Sharp](../qualities/razor-sharp-quality.md) | — | Extremely Rare |
 
 ## Description
 

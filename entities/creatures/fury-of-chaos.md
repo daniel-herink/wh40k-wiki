@@ -55,7 +55,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Claws and teeth | 1d10+4 R | — | Primitive, Tearing |
+| Claws and teeth | 1d10+4 R | — | [Primitive](../qualities/primitive-quality.md), [Tearing](../qualities/tearing-quality.md) |
 
 #### Special rules
 
@@ -89,7 +89,7 @@ _Source: DH1 Core Rulebook, p. 353_
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Claws and teeth | 1d10+4 R | — | Primitive, Tearing |
+| Claws and teeth | 1d10+4 R | — | [Primitive](../qualities/primitive-quality.md), [Tearing](../qualities/tearing-quality.md) |
 
 #### Special rules
 
@@ -127,7 +127,7 @@ _Source: DH1 Apostasy Gambit 1: The Black Sepulchre, p. 59_
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Claws and Teeth | 1d10+4 R | 0 | Tearing |
+| Claws and Teeth | 1d10+4 R | 0 | [Tearing](../qualities/tearing-quality.md) |
 
 #### Special rules
 
@@ -165,7 +165,7 @@ _Source: RT The Koronus Bestiary, p. 121_
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| Vicious Talons | Melee | 1d10+6 R | — | Tearing |
+| Vicious Talons | Melee | 1d10+6 R | — | [Tearing](../qualities/tearing-quality.md) |
 
 #### Special rules
 
@@ -209,7 +209,7 @@ _Source: DW Ark of Lost Souls, p. 134_
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Claws and Fangs | 2d10+3 R | 1d5 | Tearing |
+| Claws and Fangs | 2d10+3 R | 1d5 | [Tearing](../qualities/tearing-quality.md) |
 
 #### Special rules
 
@@ -253,13 +253,13 @@ _Source: BC Tome of Decay, p. 109–110_
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| Claws and Fangs | Melee | 1d10+6 (I) | 2 | Tearing |
+| Claws and Fangs | Melee | 1d10+6 (I) | 2 | [Tearing](../qualities/tearing-quality.md) |
 
 #### Special rules
 
-**Dive Attack:** If the Fury is flying when it performs the Charge action, it gains a +20 bonus to the Weapon Skill test and its attack gains the Crippling (3) quality.
+**Dive Attack:** If the Fury is flying when it performs the Charge action, it gains a +20 bonus to the Weapon Skill test and its attack gains the [Crippling](../qualities/crippling-quality.md) (3) quality.
 
-**Furies of Nurgle:** The Furies summoned by the Callers of Sorrow, deliberately or not, often bear the blessings of the Plague Father. Furies of this type gain the Nauseating trait (see page 415) and their attacks gain the Toxic (1) weapon quality.
+**Furies of Nurgle:** The Furies summoned by the Callers of Sorrow, deliberately or not, often bear the blessings of the Plague Father. Furies of this type gain the Nauseating trait (see page 415) and their attacks gain the [Toxic](../qualities/toxic-quality.md) (1) weapon quality.
 
 _Source: DH2 Core Rulebook, p. 418_
 

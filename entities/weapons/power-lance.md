@@ -3,7 +3,7 @@ title: "Power Lance"
 slug: power-lance
 type: weapon
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dw]
 tags: [weapon, line-dw]
 sources:
@@ -17,7 +17,7 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Dam | Pen | Special | Wt | Req | Renown |
 |---|---|---|---|---|---|---|---|---|---|
-| DW First Founding | 100 | official | Melee | 1d10+6E | 7 | Power Field | 9 kg | 10 | — |
+| DW First Founding | 100 | official | Melee | 1d10+6E | 7 | [Power Field](../qualities/power-field-quality.md) | 9 kg | 10 | — |
 
 ## Description
 

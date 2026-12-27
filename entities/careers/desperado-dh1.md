@@ -3,7 +3,7 @@ title: "Desperado (DH1)"
 slug: desperado-dh1
 type: career
 created: 2026-12-23
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dh1]
 tags: [career, ascended-career, line-dh1]
 sources:
@@ -29,7 +29,7 @@ _Source: DH1 Ascension, p. 59_
 
 ## Starting talents and gear
 
-**Gear:** Two common-craftsmanship bolt pistols or two best-craftsmanship laspistols with overcharge packs (or stub automatics with man-stopper ammunition). Best-craftsmanship flak armour, multikey, badge of office, microbead.
+**Gear:** Two common-craftsmanship bolt pistols or two best-craftsmanship laspistols with overcharge packs (or stub automatics with man-stopper ammunition). [Best-craftsmanship](../qualities/craftsmanship.md) flak armour, multikey, badge of office, microbead.
 
 _Source: DH1 Ascension, p. 59_
 

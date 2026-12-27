@@ -164,7 +164,7 @@ _Source: RT The Soul Reaver, p. 117_
 
 ### Description
 
-Alcohol is perhaps the oldest drug used by mankind and perhaps the most diverse in form, and as mankind moved across the galaxy discovering new plant life even more methods of fermentation were invented. In its cheapest form, rotgut booze is the catchall term for the foul tasting but powerful brews that are also useful as industrial solvents and impromptu explosives. More refined distillations such as amasec and raenka represent the other end of the spectrum and are usually reserved for the foppish elite rather than the workers who toil to produce them. Alcohol grants the user +10 to any Toughness tests, and may also be used in some first aid situations to deaden pain or cleanse a wound. Users may suffer from drunkenness if they are not wary, and must take an Ordinary (+10) Toughness Test after imbibing with modifiers based on the beverage (Poor Craftsmanship is a Challenging (+0) Toughness Test, while Good and Best are a Routine (+20) and Easy (+30) Test, respectively). Failure means they suffer a –10 penalty to Agility, Perception, Intelligence, and Willpower based tests for the next hour plus one additional hour for every Degree of Failure.
+Alcohol is perhaps the oldest drug used by mankind and perhaps the most diverse in form, and as mankind moved across the galaxy discovering new plant life even more methods of fermentation were invented. In its cheapest form, rotgut booze is the catchall term for the foul tasting but powerful brews that are also useful as industrial solvents and impromptu explosives. More refined distillations such as amasec and raenka represent the other end of the spectrum and are usually reserved for the foppish elite rather than the workers who toil to produce them. Alcohol grants the user +10 to any Toughness tests, and may also be used in some first aid situations to deaden pain or cleanse a wound. Users may suffer from drunkenness if they are not wary, and must take an Ordinary (+10) Toughness Test after imbibing with modifiers based on the beverage ([Poor Craftsmanship](../qualities/craftsmanship.md) is a Challenging (+0) Toughness Test, while Good and Best are a Routine (+20) and Easy (+30) Test, respectively). Failure means they suffer a –10 penalty to Agility, Perception, Intelligence, and Willpower based tests for the next hour plus one additional hour for every Degree of Failure.
 
 _Source: BC Core Rulebook, p. 182_
 
@@ -424,7 +424,7 @@ _Source: DH1 The Inquisitor's Handbook, p. 185 (described under “Counterseptic
 
 ### Description
 
-Imbibed as part of dark rituals, Cursewine is an insane combination of dangerous chemicals and fine wine. The power of the mixed chemicals and alcohol reportedly grants the favour of the Warp, but the risk is incredibly high. Effects: Cursewine grants a +30 bonus to performing a Curse. Side Effects: Cursewine is extremely poisonous and, when ingested, the Heretic suffers 1d5 Energy Damage with the Toxic (3) Quality, ignoring Armour but not Toughness Bonus.
+Imbibed as part of dark rituals, Cursewine is an insane combination of dangerous chemicals and fine wine. The power of the mixed chemicals and alcohol reportedly grants the favour of the Warp, but the risk is incredibly high. Effects: Cursewine grants a +30 bonus to performing a Curse. Side Effects: Cursewine is extremely poisonous and, when ingested, the Heretic suffers 1d5 Energy Damage with the [Toxic](../qualities/toxic-quality.md) (3) Quality, ignoring Armour but not Toughness Bonus.
 
 _Source: BC Tome of Excess, p. 42_
 
@@ -615,7 +615,7 @@ _Source: RT The Soul Reaver, p. 118_
 
 ### Description
 
-Distilled from the last gasps of chaste Imperial servants as they are slowly suffocated, Final Kiss has an exquisite bouquet of despair and desperation. Effects: Final Kiss counts as Good Craftsmanship alcohol that never causes drunkenness. It allows the Heretic to re-roll all failed Toughness Tests for a number of hours equal to half his Toughness Bonus. Side Effects: Final Kiss is not addictive.
+Distilled from the last gasps of chaste Imperial servants as they are slowly suffocated, Final Kiss has an exquisite bouquet of despair and desperation. Effects: Final Kiss counts as [Good Craftsmanship](../qualities/craftsmanship.md) alcohol that never causes drunkenness. It allows the Heretic to re-roll all failed Toughness Tests for a number of hours equal to half his Toughness Bonus. Side Effects: Final Kiss is not addictive.
 
 _Source: BC Tome of Excess, p. 42_
 
@@ -978,7 +978,7 @@ _Source: RT Core Rulebook, p. 143_
 
 ### Description
 
-Mortis acts to shut down metabolic processes to a near death level, rendering the user a corpse to all but the most dedicated of examiners. Users who have taken Mortis are so near death for the following 4d10 minutes that any Tests to determine the user’s status suffer a –30 penalty, with failure indicating the user is dead. Good Craftsmanship doses can be administered so the user can specify how long they last (up to 1 hour), while Poor doses only offer a –10 penalty to Tests.
+Mortis acts to shut down metabolic processes to a near death level, rendering the user a corpse to all but the most dedicated of examiners. Users who have taken Mortis are so near death for the following 4d10 minutes that any Tests to determine the user’s status suffer a –30 penalty, with failure indicating the user is dead. [Good Craftsmanship](../qualities/craftsmanship.md) doses can be administered so the user can specify how long they last (up to 1 hour), while Poor doses only offer a –10 penalty to Tests.
 
 _Source: BC Core Rulebook, p. 183_
 
@@ -990,7 +990,7 @@ _Source: BC Core Rulebook, p. 183_
 
 ### Description
 
-Distilled from the cranial fluid of slaves who have been poisoned with a combination of other drugs and toxins including Corpse Obmulen and Liquid Agony, Murder’s Boon amplifies a warrior’s killer instincts. The warrior gains the Proven (4) Quality on all melee attacks for the duration of the drug’s effect. After the effect ends, the character gains a level of Fatigue and must make a Challenging (+0) Willpower Test or lose himself in the suffering he has imbibed, suffering a –20 penalty to Fellowship, Intelligence, and Willpower for the next 1d5 hours.
+Distilled from the cranial fluid of slaves who have been poisoned with a combination of other drugs and toxins including Corpse Obmulen and Liquid Agony, Murder’s Boon amplifies a warrior’s killer instincts. The warrior gains the [Proven](../qualities/proven-quality.md) (4) Quality on all melee attacks for the duration of the drug’s effect. After the effect ends, the character gains a level of Fatigue and must make a Challenging (+0) Willpower Test or lose himself in the suffering he has imbibed, suffering a –20 penalty to Fellowship, Intelligence, and Willpower for the next 1d5 hours.
 
 _Source: RT The Soul Reaver, p. 117_
 
@@ -1009,7 +1009,7 @@ _Source: DW Core Rulebook, p. 174_
 
 #### Only War
 
-A sophisticated wrist-mounted medi-pack, a narthecium includes three auto-injectors and a powerful, diamantinetipped saw for cutting through armour to provide emergency treatment to a wounded Guardsman. Consequently, narthecium are typically reserved for very well-supplied regiments, or medics attendant to an officer and his command squad. As well as providing all the benefits of a Good-Craftsmanship medi-pack, the user of a narthecium may administer a dose of a drug from one of the auto-injectors as a Free Action, when done in conjunction with a Medicae Test. Each auto-injector can be used to store a different type of drug. Though not authorised for such use, a narthecium may be used in melee with the profile of a chain knife (see page 116 with the Unwieldy Quality.
+A sophisticated wrist-mounted medi-pack, a narthecium includes three auto-injectors and a powerful, diamantinetipped saw for cutting through armour to provide emergency treatment to a wounded Guardsman. Consequently, narthecium are typically reserved for very well-supplied regiments, or medics attendant to an officer and his command squad. As well as providing all the benefits of a [Good-Craftsmanship](../qualities/craftsmanship.md) medi-pack, the user of a narthecium may administer a dose of a drug from one of the auto-injectors as a Free Action, when done in conjunction with a Medicae Test. Each auto-injector can be used to store a different type of drug. Though not authorised for such use, a narthecium may be used in melee with the profile of a chain knife (see page 116 with the [Unwieldy](../qualities/unwieldy-quality.md) Quality.
 
 _Source: OW Hammer of the Emperor, p. 126_
 
@@ -1126,7 +1126,7 @@ _Source: DH1 The Radical's Handbook, p. 161_
 
 ### Description
 
-Most wastrels of the nobility use this biomorphic chemical to mildly alter their facial features for such frivolities as romantic assignation or humour. Others apply it in stronger doses to let them meld their flesh more painfully, rearranging the flesh into new forms and new identities for clandestine rendezvous’ or other more serious applications. When applied to the skin, plas softens it to the consistency of soft wax for roughly five minutes, allowing the user to reshape it into new forms. Multiple applications allow even the flesh underneath to be moulded but with intense pain. These will gradually ware off in 1d5 days causing pain proportional to the extent of modification. This gives the subject a +30 against any Perception tests to determine his true identity and also to fool anyone into believing the false one. Poor doses will only do +10 to the same, while Good Craftsmanship applications will last 1-10 days as desired.
+Most wastrels of the nobility use this biomorphic chemical to mildly alter their facial features for such frivolities as romantic assignation or humour. Others apply it in stronger doses to let them meld their flesh more painfully, rearranging the flesh into new forms and new identities for clandestine rendezvous’ or other more serious applications. When applied to the skin, plas softens it to the consistency of soft wax for roughly five minutes, allowing the user to reshape it into new forms. Multiple applications allow even the flesh underneath to be moulded but with intense pain. These will gradually ware off in 1d5 days causing pain proportional to the extent of modification. This gives the subject a +30 against any Perception tests to determine his true identity and also to fool anyone into believing the false one. Poor doses will only do +10 to the same, while [Good Craftsmanship](../qualities/craftsmanship.md) applications will last 1-10 days as desired.
 
 _Source: BC Core Rulebook, p. 184_
 

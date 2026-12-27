@@ -3,7 +3,7 @@ title: "Judge (DH1)"
 slug: judge-dh1
 type: career
 created: 2026-12-23
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dh1]
 tags: [career, ascended-career, line-dh1]
 sources:
@@ -31,7 +31,7 @@ _Source: DH1 Ascension, p. 71, 72_
 
 ## Starting talents and gear
 
-**Gear:** Best-craftsmanship combat shotgun with Executioner rounds, common-craftsmanship bolt pistol, commoncraftsmanship Arbites carapace armour, power maul, badge of office, Arbites badge.
+**Gear:** [Best-craftsmanship](../qualities/craftsmanship.md) combat shotgun with Executioner rounds, common-craftsmanship bolt pistol, commoncraftsmanship Arbites carapace armour, power maul, badge of office, Arbites badge.
 
 _Source: DH1 Ascension, p. 72_
 

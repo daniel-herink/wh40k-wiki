@@ -3,7 +3,7 @@ title: "Transfigured"
 slug: transfigured
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dh1]
 tags: [creature, mutants, line-dh1]
 sources:
@@ -39,7 +39,7 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Unarmed | 1d5+1 I | — | Primitive |
+| Unarmed | 1d5+1 I | — | [Primitive](../qualities/primitive-quality.md) |
 
 _Includes Strength Bonus._
 

@@ -3,7 +3,7 @@ title: "Tallarn Guardsman"
 slug: tallarn-guardsman
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [ow]
 tags: [creature, people-of-the-imperium, line-ow]
 sources:
@@ -40,10 +40,10 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| M36 [lasgun](../weapons/lasgun.md) | Basic | 100m | S/3/– | 1d10+3 E | 0 | 60 | Full | Reliable |
+| M36 [lasgun](../weapons/lasgun.md) | Basic | 100m | S/3/– | 1d10+3 E | 0 | 60 | Full | [Reliable](../qualities/reliable-quality.md) |
 | mono-knife | Melee/Thrown | — | — | 1d5+3 R | 2 | — | — | — |
-| [frag grenades](../gear/grenades-and-missiles.md#frag-grenade) | Thrown | 9m | S/–/– | 2d10 X | 0 | 1 | — | Blast [3] |
-| smoke grenades | Thrown | 9m | S/–/– | — | 0 | 1 | — | No Damage, Smoke [6] |
+| [frag grenades](../gear/grenades-and-missiles.md#frag-grenade) | Thrown | 9m | S/–/– | 2d10 X | 0 | 1 | — | [Blast](../qualities/blast-quality.md) [3] |
+| smoke grenades | Thrown | 9m | S/–/– | — | 0 | 1 | — | No Damage, [Smoke](../qualities/smoke-quality.md) [6] |
 
 _Source: OW Final Testament, p. 132_
 

@@ -36,10 +36,10 @@ sources:
 
 | Weapon | Mounting | Facing | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|---|
-| [Big shoota](../weapons/big-shoota.md) † | Pintle | Front | 120m | –/–/10 | 2d10+5 I | 2 | 120 | Full | Inaccurate, Unreliable |
-| [Rokkit launcha](../weapons/rokkit-launcha.md) † | Pintle | Front | 150m | S/–/– | 3d10+6 X | 9 | 1 | Half | Inaccurate, Unreliable |
-| Kannon † | Fixed | Front | 200m | S/–/– | 3d10+6 X | 6 | 1 | Full | Blast [4], Concussive [2], Inaccurate, Unreliable |
-| Lobba † | Fixed | Front | 30-200m | S/–/– | 2d10 X | 1 | 1 | Full | Blast [6], Concussive [4], Inaccurate, Indirect [2], Unreliable |
+| [Big shoota](../weapons/big-shoota.md) † | Pintle | Front | 120m | –/–/10 | 2d10+5 I | 2 | 120 | Full | [Inaccurate](../qualities/inaccurate-quality.md), [Unreliable](../qualities/unreliable-quality.md) |
+| [Rokkit launcha](../weapons/rokkit-launcha.md) † | Pintle | Front | 150m | S/–/– | 3d10+6 X | 9 | 1 | Half | [Inaccurate](../qualities/inaccurate-quality.md), [Unreliable](../qualities/unreliable-quality.md) |
+| Kannon † | Fixed | Front | 200m | S/–/– | 3d10+6 X | 6 | 1 | Full | [Blast](../qualities/blast-quality.md) [4], [Concussive](../qualities/concussive-quality.md) [2], [Inaccurate](../qualities/inaccurate-quality.md), [Unreliable](../qualities/unreliable-quality.md) |
+| Lobba † | Fixed | Front | 30-200m | S/–/– | 2d10 X | 1 | 1 | Full | [Blast](../qualities/blast-quality.md) [6], [Concussive](../qualities/concussive-quality.md) [4], [Inaccurate](../qualities/inaccurate-quality.md), [Indirect](../qualities/indirect-quality.md) [2], [Unreliable](../qualities/unreliable-quality.md) |
 
 † (choose from one of the following).
 
@@ -55,9 +55,9 @@ On top of the Kill Kannon turret.
 
 | Weapon | Mounting | Facing | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|---|
-| [Big Shootas](../weapons/big-shoota.md) | Sponson | Left/Right | 120m | –/–/10 | 2d10+5 I | 2 | 120 | Full | Inaccurate, Unreliable |
-| Kill Kannon | Turret | — | 100m | S/–/– | 3d10+8 X | 8 | 1 | Full | Blast [8], Concussive [3], Inaccurate, Unreliable |
-| [Big Shoota](../weapons/big-shoota.md) | Pintle | — | 120m | –/–/10 | 2d10+5 I | 2 | 120 | Full | Inaccurate, Unreliable |
+| [Big Shootas](../weapons/big-shoota.md) | Sponson | Left/Right | 120m | –/–/10 | 2d10+5 I | 2 | 120 | Full | [Inaccurate](../qualities/inaccurate-quality.md), [Unreliable](../qualities/unreliable-quality.md) |
+| Kill Kannon | Turret | — | 100m | S/–/– | 3d10+8 X | 8 | 1 | Full | [Blast](../qualities/blast-quality.md) [8], [Concussive](../qualities/concussive-quality.md) [3], [Inaccurate](../qualities/inaccurate-quality.md), [Unreliable](../qualities/unreliable-quality.md) |
+| [Big Shoota](../weapons/big-shoota.md) | Pintle | — | 120m | –/–/10 | 2d10+5 I | 2 | 120 | Full | [Inaccurate](../qualities/inaccurate-quality.md), [Unreliable](../qualities/unreliable-quality.md) |
 
 ## Description
 

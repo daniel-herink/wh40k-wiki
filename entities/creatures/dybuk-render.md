@@ -35,7 +35,7 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Savage fangs and hooked claws | 1d10+9 R | 3 | Tearing |
+| Savage fangs and hooked claws | 1d10+9 R | 3 | [Tearing](../qualities/tearing-quality.md) |
 
 _Source: DH1 Haarlock's Legacy 3: Dead Stars, p. 66_
 

@@ -20,10 +20,10 @@ class: ["Thrown"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 Core Rulebook | 132 | official | Thrown | 10m | S/–/– | — | 0 | 1 | — | Primitive, Snare,Inaccurate | 1.5 kg | 10 | Average |
-| RT Core Rulebook | 120 | official | Thrown | 10m | S/–/– | — | 0 | 1 | — | Primitive, Snare, Inaccurate | 1.5 kg | — | Average |
-| OW Core Rulebook | 176 | official | Thrown | 10m | S/–/– | — | 0 | 1 | — | Primitive (1), Snare (1), Inaccurate | 1.5 kg | — | Average |
-| DH2 Core Rulebook | 153 | official | Thrown | 10m | S/–/– | — | 0 | 1 | — | Inaccurate, Snare (1) | 1.5 kg | — | Average |
+| DH1 Core Rulebook | 132 | official | Thrown | 10m | S/–/– | — | 0 | 1 | — | [Primitive](../qualities/primitive-quality.md), [Snare](../qualities/snare-quality.md),[Inaccurate](../qualities/inaccurate-quality.md) | 1.5 kg | 10 | Average |
+| RT Core Rulebook | 120 | official | Thrown | 10m | S/–/– | — | 0 | 1 | — | [Primitive](../qualities/primitive-quality.md), [Snare](../qualities/snare-quality.md), [Inaccurate](../qualities/inaccurate-quality.md) | 1.5 kg | — | Average |
+| OW Core Rulebook | 176 | official | Thrown | 10m | S/–/– | — | 0 | 1 | — | [Primitive](../qualities/primitive-quality.md) (1), [Snare](../qualities/snare-quality.md) (1), [Inaccurate](../qualities/inaccurate-quality.md) | 1.5 kg | — | Average |
+| DH2 Core Rulebook | 153 | official | Thrown | 10m | S/–/– | — | 0 | 1 | — | [Inaccurate](../qualities/inaccurate-quality.md), [Snare](../qualities/snare-quality.md) (1) | 1.5 kg | — | Average |
 
 ## Description
 

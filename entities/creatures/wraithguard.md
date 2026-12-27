@@ -48,7 +48,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| [Wraithcannon](../weapons/wraithcannon.md)† | 50m | S/–/– | Special | Special | Special | Special | Reliable |
+| [Wraithcannon](../weapons/wraithcannon.md)† | 50m | S/–/– | Special | Special | Special | Special | [Reliable](../qualities/reliable-quality.md) |
 | Fist | — | — | 1d10+10 I | 3 | — | — | — |
 
 #### Special rules

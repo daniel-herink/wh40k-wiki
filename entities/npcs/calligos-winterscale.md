@@ -38,13 +38,13 @@ sources:
 
 **Armour:** Enforcer Light Carapace (All 5)
 
-**Gear:** Chrono, Micro-bead, Best Craftsmanship Uniform Jacket and Clothing, Data-Slate, Multicompass, Recoil Gloves, Best Craftsmanship Conversion Field (see INTO THE STORM page 130), one storm bolter reload
+**Gear:** Chrono, Micro-bead, [Best Craftsmanship](../qualities/craftsmanship.md) Uniform Jacket and Clothing, Data-Slate, Multicompass, Recoil Gloves, Best Craftsmanship Conversion Field (see INTO THE STORM page 130), one storm bolter reload
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| Breaker—Best Craftsmanship Power Axe | — | — | 1d10+16 E | 7 | — | — | Unbalanced, Power Field, +5 to WS |
-| Hostile Argument—Best Craftsmanship Storm Bolter with Tempest Shells | 90m | S/2/4 | 1d10+7 E | 4 | 60 | Full | Storm, Tearing, Shocking, Never Jams |
-| Voss Pattern Grenade Launcher with [Krak Grenades](../gear/grenades-and-missiles.md#krak-grenade) | 60m | S/–/– | 2d10+6 X | 6 | 6 | Full | Inaccurate |
+| Breaker—Best Craftsmanship Power Axe | — | — | 1d10+16 E | 7 | — | — | [Unbalanced](../qualities/unbalanced-quality.md), [Power Field](../qualities/power-field-quality.md), +5 to WS |
+| Hostile Argument—Best Craftsmanship Storm Bolter with Tempest Shells | 90m | S/2/4 | 1d10+7 E | 4 | 60 | Full | [Storm](../qualities/storm-quality.md), [Tearing](../qualities/tearing-quality.md), [Shocking](../qualities/shocking-quality.md), Never Jams |
+| Voss Pattern Grenade Launcher with [Krak Grenades](../gear/grenades-and-missiles.md#krak-grenade) | 60m | S/–/– | 2d10+6 X | 6 | 6 | Full | [Inaccurate](../qualities/inaccurate-quality.md) |
 | Fair Point— Best Craftsmanship Mono-knife | — | — | 1d5+9 R | 2 | — | — | +5 WS |
 
 ### Special rules

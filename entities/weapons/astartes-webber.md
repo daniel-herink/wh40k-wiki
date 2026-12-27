@@ -3,7 +3,7 @@ title: "Astartes Webber"
 slug: astartes-webber
 type: weapon
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dw]
 tags: [weapon, line-dw]
 sources:
@@ -17,7 +17,7 @@ class: ["Basic"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DW Rites of Battle | 142 | official | Basic | 80m | S/–/– | — | 0 | 5 | Full | Blast (5) Snare | 8 kg | 10 | Distinguished |
+| DW Rites of Battle | 142 | official | Basic | 80m | S/–/– | — | 0 | 5 | Full | [Blast](../qualities/blast-quality.md) (5) [Snare](../qualities/snare-quality.md) | 8 kg | 10 | Distinguished |
 
 ## Description
 

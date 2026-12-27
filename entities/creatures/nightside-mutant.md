@@ -3,7 +3,7 @@ title: "Nightside Mutant"
 slug: nightside-mutant
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [creature, mutants, line-bc]
 sources:
@@ -40,7 +40,7 @@ sources:
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| Improvised clubs | Melee | 1d10+9 I | 0 | Primitive [7], Unbalanced |
+| Improvised clubs | Melee | 1d10+9 I | 0 | [Primitive](../qualities/primitive-quality.md) [7], [Unbalanced](../qualities/unbalanced-quality.md) |
 | claws | Melee | 1d10+8 R | 0 | — |
 
 _Source: BC Tome of Blood, p. 105_

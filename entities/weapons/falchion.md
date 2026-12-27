@@ -3,7 +3,7 @@ title: "Falchion"
 slug: falchion
 type: weapon
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -17,7 +17,7 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|
-| RT Into the Storm | 124 | official | Melee | — | 1d5+3 R | 0 | Primitive | 2 kg | Average |
+| RT Into the Storm | 124 | official | Melee | — | 1d5+3 R | 0 | [Primitive](../qualities/primitive-quality.md) | 2 kg | Average |
 
 ## Description
 

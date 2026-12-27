@@ -38,8 +38,8 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Ripper Pistol](../weapons/ripper-pistol.md) | Pistol | 30m | S/2/– | 1d10+3 I | 7 | 8 | Full | Tearing, Toxic |
-| Power Knife | Melee | — | — | 1d10+5 E | 5 | — | — | Balanced, Power Field |
+| [Ripper Pistol](../weapons/ripper-pistol.md) | Pistol | 30m | S/2/– | 1d10+3 I | 7 | 8 | Full | [Tearing](../qualities/tearing-quality.md), [Toxic](../qualities/toxic-quality.md) |
+| Power Knife | Melee | — | — | 1d10+5 E | 5 | — | — | [Balanced](../qualities/balanced-quality.md), [Power Field](../qualities/power-field-quality.md) |
 | [Blind Grenades](../gear/grenades-and-missiles.md#blind-grenade) | — | — | — | — | — | — | — | — |
 | Photon Flash Grenades | — | — | — | — | — | — | — | — |
 

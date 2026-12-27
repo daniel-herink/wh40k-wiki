@@ -3,7 +3,7 @@ title: "Volkite Serpenta"
 slug: volkite-serpenta
 type: weapon
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt]
 tags: [weapon, line-rt, fan-made]
 authority: fan
@@ -20,7 +20,7 @@ class: ["Pistol"]
 
 | Source | Page | Authority | Mode | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT The Fringe is Yours | 129 | fan | – | Pistol | 25m | S/-/- | 2d10+2E | 4 | 10 | 2 Full | Deflagrate | Very Rare |
+| RT The Fringe is Yours | 129 | fan | – | Pistol | 25m | S/-/- | 2d10+2E | 4 | 10 | 2 Full | [Deflagrate](../qualities/deflagrate-quality.md) | Very Rare |
 
 ## Description
 

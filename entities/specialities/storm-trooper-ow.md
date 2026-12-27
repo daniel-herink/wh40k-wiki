@@ -3,7 +3,7 @@ title: "Storm Trooper (OW)"
 slug: storm-trooper-ow
 type: ow-speciality
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [ow]
 tags: [speciality, support-specialist, line-ow]
 sources:
@@ -26,7 +26,7 @@ Only War [Support Specialist speciality](specialities.md).
 
 **Starting Talents:** [Quick Draw](../talents/quick-draw.md) or [Rapid Reload](../talents/rapid-reload.md), [Takedown](../talents/takedown.md), [Weapon Training](../talents/weapon-training.md) (Las or Solid Projectile, Low-Tech).
 
-**Specialist Equipment:** Good Craftsmanship hot-shot lasgun, storm trooper carapace armour.
+**Specialist Equipment:** [Good Craftsmanship](../qualities/craftsmanship.md) hot-shot lasgun, storm trooper carapace armour.
 
 **Wounds:** 12+1d5
 

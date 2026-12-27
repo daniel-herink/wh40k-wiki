@@ -53,7 +53,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Pincer Claw | 1d10+5 R | 3 | Tearing |
+| Pincer Claw | 1d10+5 R | 3 | [Tearing](../qualities/tearing-quality.md) |
 
 #### Special rules
 
@@ -89,7 +89,7 @@ _Source: DH1 Core Rulebook, p. 352_
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Pincer Claw | 1d10+3 R | 3 | Tearing |
+| Pincer Claw | 1d10+3 R | 3 | [Tearing](../qualities/tearing-quality.md) |
 
 _The claws of a Daemonette double their Penetration if the Daemonette’s Weapon Skill Test scores two or more Degrees of Success._
 
@@ -129,7 +129,7 @@ _Source: RT Warpstorm 3: Fallen Suns, p. 67_
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Claws | 1d10+6 R | 6 | Razor Sharp |
+| Claws | 1d10+6 R | 6 | [Razor Sharp](../qualities/razor-sharp-quality.md) |
 
 #### Special rules
 
@@ -175,7 +175,7 @@ _Source: DW Mark of the Xenos, p. 111_
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Pincer Claw | 1d10+3 R | 3 | Razor Sharp, Tearing |
+| Pincer Claw | 1d10+3 R | 3 | [Razor Sharp](../qualities/razor-sharp-quality.md), [Tearing](../qualities/tearing-quality.md) |
 
 #### Special rules
 
@@ -222,7 +222,7 @@ _Source: BC Core Rulebook, p. 354–355_
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| Pincer Claws | Melee | 1d10+8 (R) | 3 | Razor Sharp, Tearing |
+| Pincer Claws | Melee | 1d10+8 (R) | 3 | [Razor Sharp](../qualities/razor-sharp-quality.md), [Tearing](../qualities/tearing-quality.md) |
 
 _Source: DH2 Enemies Beyond, p. 123_
 

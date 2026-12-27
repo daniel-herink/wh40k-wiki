@@ -3,7 +3,7 @@ title: "Void Shrikes Lieutenant"
 slug: void-shrikes-lieutenant
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [ow]
 tags: [creature, people-of-the-imperium, line-ow]
 sources:
@@ -32,7 +32,7 @@ sources:
 
 **Talents:** [Deadeye Shot](../talents/deadeye-shot.md), [Nerves of Steel](../talents/nerves-of-steel.md), [Rapid Reload](../talents/rapid-reload.md), [Sidearm](../talents/sidearm.md), [Takedown](../talents/takedown.md), [Two-Weapon Wielder](../talents/two-weapon-wielder.md) (Melee, Ranged)
 
-**Gear:** Vostroyan Firstborn officer’s uniform, rebreather, micro-bead, 4 bolt pistol clips, 1kg demolition charge, Good Craftsmanship void suit, drop harness, Imperial Infantryman’s Uplifting Primer
+**Gear:** Vostroyan Firstborn officer’s uniform, rebreather, micro-bead, 4 bolt pistol clips, 1kg demolition charge, [Good Craftsmanship](../qualities/craftsmanship.md) void suit, drop harness, Imperial Infantryman’s Uplifting Primer
 
 **Threat Rating:** Elite
 
@@ -40,11 +40,11 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Bolt pistol](../weapons/bolt-pistol.md) | Pistol | 30m | S/2/– | 1d10+5 X | 4 | 8 | Full | Tearing |
-| [chainsword](../weapons/chainsword.md) | Melee | — | — | 1d10+5 R | 2 | — | — | Balanced, Tearing |
+| [Bolt pistol](../weapons/bolt-pistol.md) | Pistol | 30m | S/2/– | 1d10+5 X | 4 | 8 | Full | [Tearing](../qualities/tearing-quality.md) |
+| [chainsword](../weapons/chainsword.md) | Melee | — | — | 1d10+5 R | 2 | — | — | [Balanced](../qualities/balanced-quality.md), [Tearing](../qualities/tearing-quality.md) |
 | [combat knife](../weapons/combat-knife.md) | Melee | — | — | 1d5+3 R | 0 | — | — | — |
-| photon flash grenades | — | 9m | S/–/– | — | — | — | — | Blast [10] |
-| smoke grenades | — | 9m | S/–/– | — | — | — | — | Smoke [6] |
+| photon flash grenades | — | 9m | S/–/– | — | — | — | — | [Blast](../qualities/blast-quality.md) [10] |
+| smoke grenades | — | 9m | S/–/– | — | — | — | — | [Smoke](../qualities/smoke-quality.md) [6] |
 
 ### Special rules
 

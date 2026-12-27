@@ -3,7 +3,7 @@ title: "Astartes Storm Bolter"
 slug: astartes-storm-bolter
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh1, dw, bc]
 tags: [weapon, line-dh1, line-dw, line-bc]
 sources:
@@ -20,9 +20,9 @@ class: ["Basic"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability | Req | Renown | Min. Rank |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 Daemon Hunter | 133 | official | Basic | 100m | S/2/4 | 1d10+9 X | 5 | 60 | 2 Full | Storm, Tearing | 26 kg | — | — | — | 1 |
-| DW Core Rulebook | 146 | official | Basic | 100m | S/2/4 | 2d10+5 X | 5 | 60 | 2 Full | Storm, Tearing | 26 kg | — | 20 | Respected | — |
-| BC Core Rulebook (as “Legion Combibolter”) | 155 | official | Basic | 80m | S/4/– | 1d10+9X | 4 | 32 | 2 Full | Tearing, Twin-Linked | 15 kg | Extremely Rare | — | — | — |
+| DH1 Daemon Hunter | 133 | official | Basic | 100m | S/2/4 | 1d10+9 X | 5 | 60 | 2 Full | [Storm](../qualities/storm-quality.md), [Tearing](../qualities/tearing-quality.md) | 26 kg | — | — | — | 1 |
+| DW Core Rulebook | 146 | official | Basic | 100m | S/2/4 | 2d10+5 X | 5 | 60 | 2 Full | [Storm](../qualities/storm-quality.md), [Tearing](../qualities/tearing-quality.md) | 26 kg | — | 20 | Respected | — |
+| BC Core Rulebook (as “Legion Combibolter”) | 155 | official | Basic | 80m | S/4/– | 1d10+9X | 4 | 32 | 2 Full | [Tearing](../qualities/tearing-quality.md), [Twin-Linked](../qualities/twin-linked-quality.md) | 15 kg | Extremely Rare | — | — | — |
 
 ## Description
 

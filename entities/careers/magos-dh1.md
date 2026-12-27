@@ -3,7 +3,7 @@ title: "Magos (DH1)"
 slug: magos-dh1
 type: career
 created: 2026-12-23
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dh1]
 tags: [career, ascended-career, line-dh1]
 sources:
@@ -31,7 +31,7 @@ _Source: DH1 Ascension, p. 75_
 
 **Talents:** Peer (Adeptus Mechanicus) (Influence Talent).
 
-**Gear:** Best-craftsmanship carapace armour or commoncraftsmanship power armour, power axe or power maul, bestcraftsmanship hellgun or common-craftsmanship bolter with red-dot laser sight, two Best-craftsmanship bionic implants or cybernetic limbs of choice, badge of office, auspex, combitool, vox-caster.
+**Gear:** [Best-craftsmanship](../qualities/craftsmanship.md) carapace armour or commoncraftsmanship power armour, power axe or power maul, bestcraftsmanship hellgun or common-craftsmanship bolter with red-dot laser sight, two Best-craftsmanship bionic implants or cybernetic limbs of choice, badge of office, auspex, combitool, vox-caster.
 
 _Source: DH1 Ascension, p. 76_
 

@@ -34,7 +34,7 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Bite | 1d10+2 R | 2 | Toxic |
+| Bite | 1d10+2 R | 2 | [Toxic](../qualities/toxic-quality.md) |
 | Claws | 1d10+2 R | 0 | — |
 
 _Includes Strength Bonus._

@@ -35,8 +35,8 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| Sawn-off scattergun | 10m | S/–/– | 1d10+5 I | 0 | 5 | 2Full | Scatter, Extra Grip |
-| [Great hammer](../weapons/great-hammer.md) | — | — | 2d10+7 I | 2 | — | — | Primitive, Unwieldy |
+| Sawn-off scattergun | 10m | S/–/– | 1d10+5 I | 0 | 5 | 2Full | [Scatter](../qualities/scatter-quality.md), Extra Grip |
+| [Great hammer](../weapons/great-hammer.md) | — | — | 2d10+7 I | 2 | — | — | [Primitive](../qualities/primitive-quality.md), [Unwieldy](../qualities/unwieldy-quality.md) |
 
 _Includes Strength Bonus._
 

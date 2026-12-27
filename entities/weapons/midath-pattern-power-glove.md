@@ -3,7 +3,7 @@ title: "Midath-Pattern Power Glove"
 slug: midath-pattern-power-glove
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -17,7 +17,7 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 The Lathe Worlds | 71 | official | Melee | — | — | 2d10 E | 7 | — | — | Special, Power Field | 3 kg |
+| DH1 The Lathe Worlds | 71 | official | Melee | — | — | 2d10 E | 7 | — | — | Special, [Power Field](../qualities/power-field-quality.md) | 3 kg |
 
 ## Description
 

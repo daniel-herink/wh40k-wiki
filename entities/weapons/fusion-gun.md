@@ -3,7 +3,7 @@ title: "Fusion Gun"
 slug: fusion-gun
 type: weapon
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -20,9 +20,9 @@ class: ["Basic"]
 
 | Source | Page | Authority | Mode | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT Hostile Acquisitions | 54 | official | — | Basic | 20m | S/–/– | 2d10+6 E | 13 | 10 | 2 Full | Reliable | 3 kg | Near Unique |
-| RT Eldar Character Guide (as “Eldar Fusion Gun”) | 54 | fan | — | Basic | 20m | S/–/– | 2d10+6 E | 13 | 10 | 2 Full | Reliable | 3 kg | Near Unique |
-| RT Fear and Loathing 1.5.2 | 86 | fan | – | Basic | 20m | S/-/- | 2d10+9E | 13 | 6 | Full | Reliable, Melta | — | Near Unique |
+| RT Hostile Acquisitions | 54 | official | — | Basic | 20m | S/–/– | 2d10+6 E | 13 | 10 | 2 Full | [Reliable](../qualities/reliable-quality.md) | 3 kg | Near Unique |
+| RT Eldar Character Guide (as “Eldar Fusion Gun”) | 54 | fan | — | Basic | 20m | S/–/– | 2d10+6 E | 13 | 10 | 2 Full | [Reliable](../qualities/reliable-quality.md) | 3 kg | Near Unique |
+| RT Fear and Loathing 1.5.2 | 86 | fan | – | Basic | 20m | S/-/- | 2d10+9E | 13 | 6 | Full | [Reliable](../qualities/reliable-quality.md), [Melta](../qualities/melta-quality.md) | — | Near Unique |
 
 ## Description
 

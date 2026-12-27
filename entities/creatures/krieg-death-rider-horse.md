@@ -3,7 +3,7 @@ title: "Krieg Death Rider Horse"
 slug: krieg-death-rider-horse
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [ow]
 tags: [creature, beasts-and-monsters, line-ow]
 sources:
@@ -40,7 +40,7 @@ sources:
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| Clawed hooves | Melee | 1d10+7 R | 2 | Primitive [7] |
+| Clawed hooves | Melee | 1d10+7 R | 2 | [Primitive](../qualities/primitive-quality.md) [7] |
 
 ### Special rules
 

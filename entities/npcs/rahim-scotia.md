@@ -42,7 +42,7 @@ sources:
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| Power Stiletto | Melee | 1d10+7 E | 6 | Balanced, Power Field |
+| Power Stiletto | Melee | 1d10+7 E | 6 | [Balanced](../qualities/balanced-quality.md), [Power Field](../qualities/power-field-quality.md) |
 | Throwing Knives and Stars | Melee | 1d5+5 R | — | — |
 
 _Source: BC Tome of Blood, p. 142_

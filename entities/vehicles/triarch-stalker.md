@@ -37,8 +37,8 @@ _Fan-made material._
 
 | Weapon | Mounting | Facing | Range | RoF | Damage | Pen | Special |
 |---|---|---|---|---|---|---|---|
-| Heat Ray (Focussed) † | Pilot-operated | Front | 60m | S/2/– | 2d10+16 R | 12 | Reliable, Melta |
-| Heat Ray (Dispersed) † | Pilot-operated | Front | 30m | S/–/– | 2d10+5 E | 6 | Reliable, Spray |
+| Heat Ray (Focussed) † | Pilot-operated | Front | 60m | S/2/– | 2d10+16 R | 12 | [Reliable](../qualities/reliable-quality.md), [Melta](../qualities/melta-quality.md) |
+| Heat Ray (Dispersed) † | Pilot-operated | Front | 30m | S/–/– | 2d10+5 E | 6 | [Reliable](../qualities/reliable-quality.md), [Spray](../qualities/spray-quality.md) |
 
 † One of the weapons joined by “or”.
 

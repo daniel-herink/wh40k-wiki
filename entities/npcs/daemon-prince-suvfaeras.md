@@ -42,7 +42,7 @@ sources:
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| Warp Talons | Melee | 1d10+10 (E) | 2 | Lance |
+| Warp Talons | Melee | 1d10+10 (E) | 2 | [Lance](../qualities/lance-quality.md) |
 
 ### Special rules
 

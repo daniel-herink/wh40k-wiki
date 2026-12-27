@@ -42,7 +42,7 @@ sources:
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
 | Nasharn Bow | Basic | 40m | S/–/– | 1d10+1 (R) | 1 | 1 | Half | — |
-| Nasharn Spear | Melee | — | — | 1d10+5 (R) | 0 | — | — | Primitive (8) |
+| Nasharn Spear | Melee | — | — | 1d10+5 (R) | 0 | — | — | [Primitive](../qualities/primitive-quality.md) (8) |
 
 _Source: DH2 Enemies Without, p. 90_
 

@@ -3,7 +3,7 @@ title: "Ghanathaar"
 slug: ghanathaar
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [npc, tau-empire, line-dw]
 sources:
@@ -38,7 +38,7 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Maw (only when unmasked) | 1d10+3 R | — | Toxic |
+| Maw (only when unmasked) | 1d10+3 R | — | [Toxic](../qualities/toxic-quality.md) |
 
 ### Special rules
 

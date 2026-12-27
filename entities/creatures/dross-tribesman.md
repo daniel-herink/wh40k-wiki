@@ -3,7 +3,7 @@ title: "Dross Tribesman"
 slug: dross-tribesman
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [rt]
 tags: [creature, people-of-the-imperium, line-rt]
 sources:
@@ -35,7 +35,7 @@ sources:
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
 | Scavenged hull-metal spear | 1d10+4 R | 2 | — |
-| Re-curve bow | 1d10+2 R | — | pen 0, clip 1, reload half, primitive, reliable |
+| Re-curve bow | 1d10+2 R | — | pen 0, clip 1, reload half, [primitive](../qualities/primitive-quality.md), [reliable](../qualities/reliable-quality.md) |
 
 _Source: RT Lure of the Expanse, p. 126_
 

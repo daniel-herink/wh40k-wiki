@@ -20,7 +20,7 @@ class: ["Hazard", "Heavy"]
 | Source | Page | Authority | Mode | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | RT Tau Character Guide (as “Fusion Cascade”) | 36 | official | — | Heavy | 16m | –/3/6 | 1d10+12 E | 12 | 16 | 2 Full | — | 20 kg | Near Unique |
-| RT Fear and Loathing 1.5.2 (as “Fusion Cascade”) | 81 | fan | – | Hazard | 20m | -/-/3 | 2d10+5E | 12 | — | — | Melta | — | Extremely Rare |
+| RT Fear and Loathing 1.5.2 (as “Fusion Cascade”) | 81 | fan | – | Hazard | 20m | -/-/3 | 2d10+5E | 12 | — | — | [Melta](../qualities/melta-quality.md) | — | Extremely Rare |
 
 ## Mounted on
 

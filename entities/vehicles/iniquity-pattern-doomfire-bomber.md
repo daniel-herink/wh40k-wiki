@@ -36,7 +36,7 @@ sources:
 
 | Weapon | Mounting | Facing | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Long-barrelled Lascannon | Co-pilot-operated | Front | Heavy | 900m (9 AUs) | S/–/– | 5d10+10 E | 10 | 200 | — | Accurate |
+| Long-barrelled Lascannon | Co-pilot-operated | Front | Heavy | 900m (9 AUs) | S/–/– | 5d10+10 E | 10 | 200 | — | [Accurate](../qualities/accurate-quality.md) |
 | Heavy Autocannon Turrets | Gun-slave-operated | Front/Left, Front/Right | Heavy | 450m (5 AUs) | S/2/5 | 4d10+11 I | 4 | 200 | 2 Full | or Rear |
 
 ### Special rules

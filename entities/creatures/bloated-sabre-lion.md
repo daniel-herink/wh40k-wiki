@@ -3,7 +3,7 @@ title: "Bloated Sabre Lion"
 slug: bloated-sabre-lion
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [creature, beasts-and-monsters, line-bc]
 sources:
@@ -39,8 +39,8 @@ sources:
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| Claws | Melee | 1d10+10 R | 4 | Razor Sharp |
-| jaws | Melee | 1d10+10 R | 6 | Razor Sharp, Toxic [4] |
+| Claws | Melee | 1d10+10 R | 4 | [Razor Sharp](../qualities/razor-sharp-quality.md) |
+| jaws | Melee | 1d10+10 R | 6 | [Razor Sharp](../qualities/razor-sharp-quality.md), [Toxic](../qualities/toxic-quality.md) [4] |
 
 _Source: BC Tome of Excess, p. 94_
 

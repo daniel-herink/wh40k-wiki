@@ -3,7 +3,7 @@ title: "Rocketfire Gun"
 slug: rocketfire-gun
 type: weapon
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -17,7 +17,7 @@ class: ["Basic"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT Into the Storm | 121 | official | Basic | 80m | S/–/– | 1d10+5 I | 4 | 6 | Full | Tearing | 4 kg | Very Rare |
+| RT Into the Storm | 121 | official | Basic | 80m | S/–/– | 1d10+5 I | 4 | 6 | Full | [Tearing](../qualities/tearing-quality.md) | 4 kg | Very Rare |
 
 ## Description
 

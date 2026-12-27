@@ -3,7 +3,7 @@ title: "Kustom Blasta"
 slug: kustom-blasta
 type: weapon
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -17,7 +17,7 @@ class: ["Basic"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT Hostile Acquisitions | 54 | official | Basic | 90m | S/–/– | 2d10+8 E | 8 | 7 | 4 Full | Inaccurate, Overheats, Unreliable, Unstable | 15 kg | Very Rare |
+| RT Hostile Acquisitions | 54 | official | Basic | 90m | S/–/– | 2d10+8 E | 8 | 7 | 4 Full | [Inaccurate](../qualities/inaccurate-quality.md), [Overheats](../qualities/overheats-quality.md), [Unreliable](../qualities/unreliable-quality.md), [Unstable](../qualities/unstable-quality.md) | 15 kg | Very Rare |
 
 ## Description
 

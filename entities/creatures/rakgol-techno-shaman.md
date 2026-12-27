@@ -40,7 +40,7 @@ sources:
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| Implanted Yu’Vath Crystalblades | Melee | 1d10+10 R | 4 | Force |
+| Implanted Yu’Vath Crystalblades | Melee | 1d10+10 R | 4 | [Force](../qualities/force-quality.md) |
 
 ### Special rules
 

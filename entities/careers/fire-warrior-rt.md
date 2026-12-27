@@ -3,7 +3,7 @@ title: "Fire Warrior (RT)"
 slug: fire-warrior-rt
 type: career
 created: 2026-12-23
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [rt]
 tags: [career, career-path, line-rt]
 sources:
@@ -45,7 +45,7 @@ _Source: RT Tau Character Guide, p. 12_
 
 **Starting Traits:** Classified Competence, For The Greater Good!, Non-Imperial, Speak Not Unto the Alien.
 
-**Starting Gear:** Good Craftsmanship pulse rifle or Good Craftsmanship pulse carbine, Best Craftsmanship pulse pistol, 3 Tau photon grenades, Tau combat armour with inbuilt micro-bead, translator unit, and blacksun filter.
+**Starting Gear:** [Good Craftsmanship](../qualities/craftsmanship.md) pulse rifle or Good Craftsmanship pulse carbine, Best Craftsmanship pulse pistol, 3 Tau photon grenades, Tau combat armour with inbuilt micro-bead, translator unit, and blacksun filter.
 
 _Source: RT Tau Character Guide, p. 12_
 

@@ -3,7 +3,7 @@ title: "Cleansing Flame"
 slug: cleansing-flame
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh1, dh2]
 tags: [psychic-power, grey-knight-powers, sanctic-daemonology, line-dh1, line-dh2]
 sources:
@@ -41,12 +41,12 @@ _Source: DH1 Daemon Hunter, p. 127_
 
 The psyker projects his purity in a great gout of holy flames. The azure fires burn hotter than any mundane flame, blazing with the righteousness of the Emperor. Heretics and Daemons cannot hope to stand against the purifying flame.
 
-When a character is set on fire by this power, the damage he suffers from the flames counts as having the Sanctified quality.
+When a character is set on fire by this power, the damage he suffers from the flames counts as having the [Sanctified](../qualities/sanctified-quality.md) quality.
 
 **Cleansing Flame**
 
 | Attack type | Range | Damage | Pen | Special |
 |---|---|---|---|---|
-| [Psychic Bolt](../psychic-rules/psychic-attacks.md#psychic-bolt-dh2) | 5m x PR | 1d10+PR+WPB (E) | 0 | Flame, Sanctified, Spray |
+| [Psychic Bolt](../psychic-rules/psychic-attacks.md#psychic-bolt-dh2) | 5m x PR | 1d10+PR+WPB (E) | 0 | [Flame](../qualities/flame-quality.md), [Sanctified](../qualities/sanctified-quality.md), [Spray](../qualities/spray-quality.md) |
 
 _Source: DH2 Enemies Beyond, p. 55_

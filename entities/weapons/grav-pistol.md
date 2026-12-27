@@ -3,7 +3,7 @@ title: "Grav Pistol"
 slug: grav-pistol
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh2]
 tags: [weapon, line-dh2, no-description]
 sources:
@@ -17,7 +17,7 @@ class: ["Pistol"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH2 Core Rulebook | 154 | official | Pistol | 15m | S/–/– | 1d10+3 I | 6 | 6 | Full | Concussive (1), Graviton | 3 kg | Near Unique |
+| DH2 Core Rulebook | 154 | official | Pistol | 15m | S/–/– | 1d10+3 I | 6 | 6 | Full | [Concussive](../qualities/concussive-quality.md) (1), [Graviton](../qualities/graviton-quality.md) | 3 kg | Near Unique |
 
 ## Description
 

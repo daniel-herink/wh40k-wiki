@@ -3,7 +3,7 @@ title: "Hellglaive"
 slug: hellglaive
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -17,7 +17,7 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|
-| RT The Soul Reaver | 113 | official | Melee | – | 1d10+5 R | 3 | Razor-Sharp | 4 kg | Scarce |
+| RT The Soul Reaver | 113 | official | Melee | – | 1d10+5 R | 3 | [Razor-Sharp](../qualities/razor-sharp-quality.md) | 4 kg | Scarce |
 
 ## Description
 

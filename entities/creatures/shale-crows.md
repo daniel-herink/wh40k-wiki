@@ -3,7 +3,7 @@ title: "Shale Crows"
 slug: shale-crows
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dh1]
 tags: [creature, daemons-unaligned, line-dh1]
 sources:
@@ -32,7 +32,7 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Shredding beaks | 1d5+3 R | — | Primitive, Tearing |
+| Shredding beaks | 1d5+3 R | — | [Primitive](../qualities/primitive-quality.md), [Tearing](../qualities/tearing-quality.md) |
 
 ### Special rules
 

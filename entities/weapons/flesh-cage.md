@@ -3,7 +3,7 @@ title: "Flesh Cage"
 slug: flesh-cage
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [bc]
 tags: [weapon, line-bc]
 sources:
@@ -17,7 +17,7 @@ class: ["Heavy"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Special |
 |---|---|---|---|---|---|---|---|---|
-| BC Tome of Decay | 56 | official | Heavy | 100m | S/–/– | 1d10+7 X | 2 | Blast (5), Inaccurate, Snare (4), Toxic (2) |
+| BC Tome of Decay | 56 | official | Heavy | 100m | S/–/– | 1d10+7 X | 2 | [Blast](../qualities/blast-quality.md) (5), [Inaccurate](../qualities/inaccurate-quality.md), [Snare](../qualities/snare-quality.md) (4), [Toxic](../qualities/toxic-quality.md) (2) |
 
 ## Description
 

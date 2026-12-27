@@ -3,7 +3,7 @@ title: "The Torch of the Vigil"
 slug: the-torch-of-the-vigil
 type: weapon
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dw]
 tags: [weapon, line-dw]
 sources:
@@ -17,7 +17,7 @@ class: ["Heavy"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DW Honour the Chapter | 133 | official | Heavy | 35m | S/–/– | 1d10+14 E | 6 | 10 | 2 Full | Flame, †† | 65 kg | 40 | Famed |
+| DW Honour the Chapter | 133 | official | Heavy | 35m | S/–/– | 1d10+14 E | 6 | 10 | 2 Full | [Flame](../qualities/flame-quality.md), †† | 65 kg | 40 | Famed |
 
 ## Description
 

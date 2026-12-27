@@ -53,10 +53,10 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| [Slugga](../weapons/slugga.md) | 20m | S/3/– | 1d10+4 I | 0 | 18 | Full | Inaccurate, Unreliable |
-| [Shoota](../weapons/shoota.md) | 60m | S/3/10 | 1d10+4 I | 0 | 30 | Full | Inaccurate, Unreliable |
-| Dok’s Tools | — | — | 1d10+8 I | 2 | — | — | Tearing |
-| Urty Syringe | — | — | 1d10+4 R | 3 | — | — | Tearing, Toxic |
+| [Slugga](../weapons/slugga.md) | 20m | S/3/– | 1d10+4 I | 0 | 18 | Full | [Inaccurate](../qualities/inaccurate-quality.md), [Unreliable](../qualities/unreliable-quality.md) |
+| [Shoota](../weapons/shoota.md) | 60m | S/3/10 | 1d10+4 I | 0 | 30 | Full | [Inaccurate](../qualities/inaccurate-quality.md), [Unreliable](../qualities/unreliable-quality.md) |
+| Dok’s Tools | — | — | 1d10+8 I | 2 | — | — | [Tearing](../qualities/tearing-quality.md) |
+| Urty Syringe | — | — | 1d10+4 R | 3 | — | — | [Tearing](../qualities/tearing-quality.md), [Toxic](../qualities/toxic-quality.md) |
 
 #### Mad Dok Enhancements (Table 3-3)
 
@@ -113,10 +113,10 @@ _Source: RT The Koronus Bestiary, p. 76_
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Slugga](../weapons/slugga.md) | Pistol | 20m | S/3/– | 1d10+4 I | 0 | 18 | Full | Inaccurate, Unreliable |
-| [shoota](../weapons/shoota.md) | Basic | 60m | S/3/10 | 1d10+4 I | 0 | 30 | Full | Inaccurate, Unreliable |
-| Dok’s tools | Melee | — | — | 1d10+11 I | 2 | — | — | Tearing |
-| ‘urty syringe | — | — | — | 1d10+4 R | 3 | — | — | Tearing, Toxic |
+| [Slugga](../weapons/slugga.md) | Pistol | 20m | S/3/– | 1d10+4 I | 0 | 18 | Full | [Inaccurate](../qualities/inaccurate-quality.md), [Unreliable](../qualities/unreliable-quality.md) |
+| [shoota](../weapons/shoota.md) | Basic | 60m | S/3/10 | 1d10+4 I | 0 | 30 | Full | [Inaccurate](../qualities/inaccurate-quality.md), [Unreliable](../qualities/unreliable-quality.md) |
+| Dok’s tools | Melee | — | — | 1d10+11 I | 2 | — | — | [Tearing](../qualities/tearing-quality.md) |
+| ‘urty syringe | — | — | — | 1d10+4 R | 3 | — | — | [Tearing](../qualities/tearing-quality.md), [Toxic](../qualities/toxic-quality.md) |
 
 #### Special rules
 

@@ -3,7 +3,7 @@ title: "Rogue Trader (RT)"
 slug: rogue-trader-rt
 type: career
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt]
 tags: [career, career-path, line-rt]
 sources:
@@ -32,7 +32,7 @@ _Source: RT Core Rulebook, p. 41_
 
 **Starting Talents:** Air of Authority, Pistol Weapon Training (Universal), Melee Weapon Training (Universal).
 
-**Starting Gear:** Best-Craftsmanship laspistol or good-Craftsmanship hand cannon or common-Craftsmanship plasma pistol. Best-Craftsmanship mono-sword or common-Craftsmanship power sword. Micro-bead, void suit, set of fine clothing, xeno-pelt cloak, best-Craftsmanship enforcer light carapace or storm trooper carapace.
+**Starting Gear:** [Best-Craftsmanship](../qualities/craftsmanship.md) laspistol or good-Craftsmanship hand cannon or common-Craftsmanship plasma pistol. Best-Craftsmanship mono-sword or common-Craftsmanship power sword. Micro-bead, void suit, set of fine clothing, xeno-pelt cloak, best-Craftsmanship enforcer light carapace or storm trooper carapace.
 
 _Source: RT Core Rulebook, p. 42_
 

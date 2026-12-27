@@ -3,7 +3,7 @@ title: "The Defaced"
 slug: the-defaced
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [creature, heretics-and-cultists, line-dw]
 sources:
@@ -40,9 +40,9 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| Samech Pattern Multi-melta | 60m | S/–/– | 4d10+5 E | 12 | 12 | 2 Full | Blast 1, Overheats |
+| Samech Pattern Multi-melta | 60m | S/–/– | 4d10+5 E | 12 | 12 | 2 Full | [Blast](../qualities/blast-quality.md) 1, [Overheats](../qualities/overheats-quality.md) |
 | Samech Pattern Lascannon | 250m | S/–/– | 4d10+10 E | 10 | 8 | 2 Full | — |
-| Stigmartus Scourge | 1m | — | 1d5+6 R | 0 | — | — | Tearing, Primitive |
+| Stigmartus Scourge | 1m | — | 1d5+6 R | 0 | — | — | [Tearing](../qualities/tearing-quality.md), [Primitive](../qualities/primitive-quality.md) |
 | serrated mono-sword | — | — | 1d10+3 R | 2 | — | — | — |
 
 ### Special rules

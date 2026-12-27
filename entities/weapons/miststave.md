@@ -3,7 +3,7 @@ title: "Miststave"
 slug: miststave
 type: weapon
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt]
 tags: [weapon, line-rt, fan-made]
 authority: fan
@@ -20,7 +20,7 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| RT The Fringe is Yours | 133 | fan | Melee | – | – | 1d10+8I | 6 | – | – | Concussive, Fleshbane | Extremely Rare |
+| RT The Fringe is Yours | 133 | fan | Melee | – | – | 1d10+8I | 6 | – | – | [Concussive](../qualities/concussive-quality.md), [Fleshbane](../qualities/fleshbane-quality.md) | Extremely Rare |
 
 ## Description
 

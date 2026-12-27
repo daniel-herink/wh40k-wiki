@@ -3,7 +3,7 @@ title: "Sniper Rifle"
 slug: sniper-rifle
 type: weapon
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [rt, ow, dh2]
 tags: [weapon, line-rt, line-ow, line-dh2]
 sources:
@@ -19,9 +19,9 @@ class: ["Basic"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT Into the Storm | 114 | official | Basic | 220m | S/–/– | 1d10+4 I | 0 | 6 | Full | Accurate | 4 kg | Rare |
-| OW Core Rulebook | 175 | official | Basic | 200m | S/–/– | 1d10+4 I | 3 | 20 | Full | Accurate, Reliable | 5 kg | Scarce |
-| DH2 Core Rulebook | 154 | official | Basic | 200m | S/–/– | 1d10+4 I | 3 | 20 | Full | Accurate, Reliable | 5 kg | Scarce |
+| RT Into the Storm | 114 | official | Basic | 220m | S/–/– | 1d10+4 I | 0 | 6 | Full | [Accurate](../qualities/accurate-quality.md) | 4 kg | Rare |
+| OW Core Rulebook | 175 | official | Basic | 200m | S/–/– | 1d10+4 I | 3 | 20 | Full | [Accurate](../qualities/accurate-quality.md), [Reliable](../qualities/reliable-quality.md) | 5 kg | Scarce |
+| DH2 Core Rulebook | 154 | official | Basic | 200m | S/–/– | 1d10+4 I | 3 | 20 | Full | [Accurate](../qualities/accurate-quality.md), [Reliable](../qualities/reliable-quality.md) | 5 kg | Scarce |
 
 ## Description
 

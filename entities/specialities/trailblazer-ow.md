@@ -3,7 +3,7 @@ title: "Trailblazer (OW)"
 slug: trailblazer-ow
 type: ow-speciality
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [ow]
 tags: [speciality, advanced, line-ow]
 sources:
@@ -25,7 +25,7 @@ Only War [advanced speciality](specialities.md).
 
 **New Talents:** Either [Catfall](../talents/catfall.md) and [Disarm](../talents/disarm.md) or [Surefoot Pathfinder](../talents/surefoot-wayfinder.md)
 
-**Specialist Equipment:** Good Craftsmanship long las or Good Craftsmanship sniper rifle with telescopic sight, Good Craftsmanship shotgun, mono knife
+**Specialist Equipment:** [Good Craftsmanship](../qualities/craftsmanship.md) long las or Good Craftsmanship sniper rifle with telescopic sight, Good Craftsmanship shotgun, mono knife
 
 ## Specialist advances
 

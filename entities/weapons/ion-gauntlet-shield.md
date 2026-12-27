@@ -3,7 +3,7 @@ title: "Ion Gauntlet Shield"
 slug: ion-gauntlet-shield
 type: weapon
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt]
 tags: [weapon, line-rt, fan-made]
 authority: fan
@@ -20,7 +20,7 @@ class: ["Knight"]
 
 | Source | Page | Authority | Mode | Class | Range | RoF | Dam | Pen | Special | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|
-| RT The Fringe is Yours | 95 | fan | – | Knight | Melee | – | 1d10I | 0 | Defensive, Power Field, Gauntlet Field | Extremely Rare |
+| RT The Fringe is Yours | 95 | fan | – | Knight | Melee | – | 1d10I | 0 | [Defensive](../qualities/defensive-quality.md), [Power Field](../qualities/power-field-quality.md), Gauntlet Field | Extremely Rare |
 
 ## Description
 

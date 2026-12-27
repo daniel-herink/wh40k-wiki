@@ -3,7 +3,7 @@ title: "Defiler"
 slug: defiler
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc, dw, ow]
 tags: [creature, daemons-of-khorne, line-bc, line-dw, line-ow]
 sources:
@@ -43,10 +43,10 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Battle cannon](../weapons/battle-cannon.md) | Heavy | 750m | S/–/– | 3d10+10 X | 8 | — | — | Front Arc, Blast [10], Concussive [3], Devastating [4] |
-| monstrous claws | Melee | — | — | 2d10+18 R | 8 | — | — | Tearing, Unwieldy |
-| [reaper autocannon](../weapons/reaper-autocannon.md) | Heavy | 300m | S/4/– | 3d10+8 I | 6 | — | — | Reliable, Twinlinked |
-| havoc missile launcher | Heavy | 100m | S/2/ | 2d10 X | 2 | — | — | Blast [4], Devastating [2] |
+| [Battle cannon](../weapons/battle-cannon.md) | Heavy | 750m | S/–/– | 3d10+10 X | 8 | — | — | Front Arc, [Blast](../qualities/blast-quality.md) [10], [Concussive](../qualities/concussive-quality.md) [3], [Devastating](../qualities/devastating-quality.md) [4] |
+| monstrous claws | Melee | — | — | 2d10+18 R | 8 | — | — | [Tearing](../qualities/tearing-quality.md), [Unwieldy](../qualities/unwieldy-quality.md) |
+| [reaper autocannon](../weapons/reaper-autocannon.md) | Heavy | 300m | S/4/– | 3d10+8 I | 6 | — | — | [Reliable](../qualities/reliable-quality.md), [Twinlinked](../qualities/twin-linked-quality.md) |
+| havoc missile launcher | Heavy | 100m | S/2/ | 2d10 X | 2 | — | — | [Blast](../qualities/blast-quality.md) [4], [Devastating](../qualities/devastating-quality.md) [2] |
 
 ### Special rules
 
@@ -90,10 +90,10 @@ The same engine or mount under the rules for vehicles.
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Special |
 |---|---|---|---|---|---|---|
-| Crushing Claws (2) | — | — | 2d10+20 R | 8 | — | Tearing, Unwieldy |
-| [Reaper Autocannon](../weapons/reaper-autocannon.md) | 300m | S/3/6 | 4d10+5 I | 4 | 500 | Twin-linked |
-| Havoc Launcher | 100m | S/2/– | 2d10 X | 2 | 8 | Blast (4), Devastating (2) |
-| Defiler Battle Cannon | 300m | 1/–/– | 3d10+5 X | 8 | 50 | Blast (8), Devastating (4) |
+| Crushing Claws (2) | — | — | 2d10+20 R | 8 | — | [Tearing](../qualities/tearing-quality.md), [Unwieldy](../qualities/unwieldy-quality.md) |
+| [Reaper Autocannon](../weapons/reaper-autocannon.md) | 300m | S/3/6 | 4d10+5 I | 4 | 500 | [Twin-linked](../qualities/twin-linked-quality.md) |
+| Havoc Launcher | 100m | S/2/– | 2d10 X | 2 | 8 | [Blast](../qualities/blast-quality.md) (4), [Devastating](../qualities/devastating-quality.md) (2) |
+| Defiler Battle Cannon | 300m | 1/–/– | 3d10+5 X | 8 | 50 | [Blast](../qualities/blast-quality.md) (8), [Devastating](../qualities/devastating-quality.md) (4) |
 
 ##### Special rules
 
@@ -133,10 +133,10 @@ _Source: DW Rising Tempest, p. 136_
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Special |
 |---|---|---|---|---|---|---|---|
-| Crushing Claws | Melee | — | — | 2d10+20 R | 8 | — | Tearing, Unwieldy |
-| [Reaper Autocannon](../weapons/reaper-autocannon.md) | Heavy | 300m | S/3/6 | 4d10+5 I | 4 | 500 | Twin-linked |
-| Havoc Launcher | Heavy | 100m | S/2/– | 2d10 X | 2 | 8 | Blast (4), Devastating (2) |
-| Defiler Battle Cannon | Heavy | 300m | S/–/– | 3d10+5 X | 8 | 50 | Blast (8), Devastating (4) |
+| Crushing Claws | Melee | — | — | 2d10+20 R | 8 | — | [Tearing](../qualities/tearing-quality.md), [Unwieldy](../qualities/unwieldy-quality.md) |
+| [Reaper Autocannon](../weapons/reaper-autocannon.md) | Heavy | 300m | S/3/6 | 4d10+5 I | 4 | 500 | [Twin-linked](../qualities/twin-linked-quality.md) |
+| Havoc Launcher | Heavy | 100m | S/2/– | 2d10 X | 2 | 8 | [Blast](../qualities/blast-quality.md) (4), [Devastating](../qualities/devastating-quality.md) (2) |
+| Defiler Battle Cannon | Heavy | 300m | S/–/– | 3d10+5 X | 8 | 50 | [Blast](../qualities/blast-quality.md) (8), [Devastating](../qualities/devastating-quality.md) (4) |
 
 ##### Special rules
 
@@ -178,10 +178,10 @@ _Source: DW Rites of Battle, p. 192–193_
 
 | Weapon | Facing | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|---|
-| Crushing claw | — | Melee | — | — | 2d10+10 R | 8 | — | — | Tearing, Unwieldy |
-| [Reaper autocannon](../weapons/reaper-autocannon.md) | Front | — | 300m | S/3/– | 3d10+8 I | 6 | — | — | Twin-linked |
-| Havoc launcher | Front | — | 100m | S/2/– | 2d10 X | 2 | 8 | — | Blast [4], Concussive [0] |
-| Defiler battle cannon | Front | — | 750m | S/–/– | 3d10+10 X | 8 | 40 | — | Blast [10], Concussive [3] |
+| Crushing claw | — | Melee | — | — | 2d10+10 R | 8 | — | — | [Tearing](../qualities/tearing-quality.md), [Unwieldy](../qualities/unwieldy-quality.md) |
+| [Reaper autocannon](../weapons/reaper-autocannon.md) | Front | — | 300m | S/3/– | 3d10+8 I | 6 | — | — | [Twin-linked](../qualities/twin-linked-quality.md) |
+| Havoc launcher | Front | — | 100m | S/2/– | 2d10 X | 2 | 8 | — | [Blast](../qualities/blast-quality.md) [4], [Concussive](../qualities/concussive-quality.md) [0] |
+| Defiler battle cannon | Front | — | 750m | S/–/– | 3d10+10 X | 8 | 40 | — | [Blast](../qualities/blast-quality.md) [10], [Concussive](../qualities/concussive-quality.md) [3] |
 
 ##### Special rules
 
@@ -217,10 +217,10 @@ _Source: OW Core Rulebook, p. 356_
 
 | Weapon | Facing | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| Crushing Claw | — | — | — | 2d10+10 R | 8 | — | — | Tearing, Unwieldy |
-| [Reaper autocannon](../weapons/reaper-autocannon.md) | Front | 300m | S/3/– | 3d10+8 I | 6 | — | — | Twin-linked |
-| Havoc launcher | Front | 100m | S/2/– | 2d10 X | 2 | 8 | — | Blast [4], Concussive [0] |
-| Defiler battle cannon | Front | 750m | S/–/– | 3d10+10 X | 8 | 40 | — | Blast [10], Concussive [3] |
+| Crushing Claw | — | — | — | 2d10+10 R | 8 | — | — | [Tearing](../qualities/tearing-quality.md), [Unwieldy](../qualities/unwieldy-quality.md) |
+| [Reaper autocannon](../weapons/reaper-autocannon.md) | Front | 300m | S/3/– | 3d10+8 I | 6 | — | — | [Twin-linked](../qualities/twin-linked-quality.md) |
+| Havoc launcher | Front | 100m | S/2/– | 2d10 X | 2 | 8 | — | [Blast](../qualities/blast-quality.md) [4], [Concussive](../qualities/concussive-quality.md) [0] |
+| Defiler battle cannon | Front | 750m | S/–/– | 3d10+10 X | 8 | 40 | — | [Blast](../qualities/blast-quality.md) [10], [Concussive](../qualities/concussive-quality.md) [3] |
 
 ##### Special rules
 
@@ -256,10 +256,10 @@ _Source: OW No Surrender, p. 142_
 
 | Weapon | Mounting | Facing | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Crushing claws | — | — | Melee | — | — | 2d10+12 R | 8 | — | — | Tearing, Unwieldy |
-| Power scourge | — | — | Melee | — | — | 1d10+12 E | 5 | — | — | Flexible, Power Field, Unbalanced |
-| Defiler autocannon † | Hull | Front | — | 200m | S/3/– | 3d10+8 I | 6 | — | — | Reliable |
-| [Heavy flamer](../weapons/heavy-flamer.md) † | — | Front | — | 30m | S/–/– | 1d10+5 E | 4 | — | — | Flame, Spray |
+| Crushing claws | — | — | Melee | — | — | 2d10+12 R | 8 | — | — | [Tearing](../qualities/tearing-quality.md), [Unwieldy](../qualities/unwieldy-quality.md) |
+| Power scourge | — | — | Melee | — | — | 1d10+12 E | 5 | — | — | [Flexible](../qualities/flexible-quality.md), [Power Field](../qualities/power-field-quality.md), [Unbalanced](../qualities/unbalanced-quality.md) |
+| Defiler autocannon † | Hull | Front | — | 200m | S/3/– | 3d10+8 I | 6 | — | — | [Reliable](../qualities/reliable-quality.md) |
+| [Heavy flamer](../weapons/heavy-flamer.md) † | — | Front | — | 30m | S/–/– | 1d10+5 E | 4 | — | — | [Flame](../qualities/flame-quality.md), [Spray](../qualities/spray-quality.md) |
 
 † One of the weapons joined by “or”.
 

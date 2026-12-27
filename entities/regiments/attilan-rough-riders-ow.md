@@ -3,7 +3,7 @@ title: "Attilan Rough Riders (OW)"
 slug: attilan-rough-riders-ow
 type: ow-regiment
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [ow]
 tags: [regiment, line-ow]
 sources:
@@ -30,7 +30,7 @@ Only War [regiment](regiments.md). The rules are those of the Attilan 264th “S
 
 **Wounds:** Characters from this regiment gain +1 additional starting Wound.
 
-**Standard Regimental Kit:** 1 Good Craftsmanship hunting lance (Main Weapon) per Player Character, 1 Good Craftsmanship laspistol and 4 charge packs per Player Character, two frag grenades per Player Character, 1 Mono knife per Player Character, two krak grenades per Player Character, two smoke grenades per Player Character, 1 flak jacket and flak helm per Player Character, 1 set of field gear (poor weather gear, rucksack, mess kit and water canteen, blanket and sleep bag, rechargeable lamp–pack, grooming kit, dog tags, Imperial Infantryman’s Uplifting Primer, 2 weeks’ rations) per Player Character, 1 gas mask per Player Character, 1 horse per Player Character (see page 139), 1 saddle per Player Character, two saddlebags per Player Character, 1 set of riding tack (reins, harness, etc) per Player Character.
+**Standard Regimental Kit:** 1 [Good Craftsmanship](../qualities/craftsmanship.md) hunting lance (Main Weapon) per Player Character, 1 Good Craftsmanship laspistol and 4 charge packs per Player Character, two frag grenades per Player Character, 1 Mono knife per Player Character, two krak grenades per Player Character, two smoke grenades per Player Character, 1 flak jacket and flak helm per Player Character, 1 set of field gear (poor weather gear, rucksack, mess kit and water canteen, blanket and sleep bag, rechargeable lamp–pack, grooming kit, dog tags, Imperial Infantryman’s Uplifting Primer, 2 weeks’ rations) per Player Character, 1 gas mask per Player Character, 1 horse per Player Character (see page 139), 1 saddle per Player Character, two saddlebags per Player Character, 1 set of riding tack (reins, harness, etc) per Player Character.
 
 **Favoured Weapons:** Hunting lance, bolt pistol.
 

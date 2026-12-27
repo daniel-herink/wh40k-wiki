@@ -37,8 +37,8 @@ sources:
 
 | Weapon | Mounting | Facing | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Focused Plasma Cannons | Pilot-operated | Front | Heavy | 500m (5 AUs) | S/2/– | 3d10+15 E | 15 | 50 | — | Unreliable |
-| [Hunter-Killer Missiles](../weapons/hunter-killer-missile.md) | Co-pilot-operated | Front | Heavy | 50km (50 AUs) | S/–/– | 4d10+10 X | 8 | 1 | — | Accurate |
+| Focused Plasma Cannons | Pilot-operated | Front | Heavy | 500m (5 AUs) | S/2/– | 3d10+15 E | 15 | 50 | — | [Unreliable](../qualities/unreliable-quality.md) |
+| [Hunter-Killer Missiles](../weapons/hunter-killer-missile.md) | Co-pilot-operated | Front | Heavy | 50km (50 AUs) | S/–/– | 4d10+10 X | 8 | 1 | — | [Accurate](../qualities/accurate-quality.md) |
 
 The co-pilot may fire two of these missiles per turn, at two separate targets.
 

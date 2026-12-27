@@ -45,8 +45,8 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Shuriken Pistol](../weapons/shuriken-pistol.md) | Pistol | 30m | S/3/– | 1d10+4 (R) | 3 | 60 | 1 Full | Razor Sharp, Reliable |
-| Witch Staff | Melee | — | — | 1d10+11 (R) | 8 | — | — | Balanced, Flame, Force, Two-Handed |
+| [Shuriken Pistol](../weapons/shuriken-pistol.md) | Pistol | 30m | S/3/– | 1d10+4 (R) | 3 | 60 | 1 Full | [Razor Sharp](../qualities/razor-sharp-quality.md), [Reliable](../qualities/reliable-quality.md) |
+| Witch Staff | Melee | — | — | 1d10+11 (R) | 8 | — | — | [Balanced](../qualities/balanced-quality.md), [Flame](../qualities/flame-quality.md), [Force](../qualities/force-quality.md), Two-Handed |
 
 ### Special rules
 

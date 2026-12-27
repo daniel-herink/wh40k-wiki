@@ -3,7 +3,7 @@ title: "Necron Overlord"
 slug: necron-overlord
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [creature, necrons, line-dw]
 sources:
@@ -41,13 +41,13 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Staff of Light](../weapons/staff-of-light.md) (Ranged) | Basic | 25m | S/4/– | 1d10+12 E | 7 | — | — | Volatile |
-| [Staff of Light](../weapons/staff-of-light.md) (Melee) | Melee | — | — | 1d10+15 I | 6 | — | — | Balanced, Power Field |
-| [Warscythe](../weapons/warscythe.md) | — | — | — | 2d10+20 E | 9 | — | — | Felling [2], Power Field, Unwieldy |
-| [Hyperphase Sword](../weapons/hyperphase-sword.md) | — | — | — | 1d10+20 E | 6 | — | — | Balanced, Power Field |
-| [Voidblade](../weapons/void-blade.md) | — | — | — | 1d10+14 R | 4 | — | — | Felling [1], Razor Sharp, Tearing, Unbalanced |
-| [Gauntlet of Fire](../weapons/gauntlet-of-fire.md) (Ranged) | Pistol | 15m | S/–/– | 1d10+9 E | 5 | — | — | Flame, Special |
-| [Gauntlet of Fire](../weapons/gauntlet-of-fire.md) (Melee) | Melee | — | — | 1d10+19 E | 5 | — | — | Tearing, Special |
+| [Staff of Light](../weapons/staff-of-light.md) (Ranged) | Basic | 25m | S/4/– | 1d10+12 E | 7 | — | — | [Volatile](../qualities/volatile-quality.md) |
+| [Staff of Light](../weapons/staff-of-light.md) (Melee) | Melee | — | — | 1d10+15 I | 6 | — | — | [Balanced](../qualities/balanced-quality.md), [Power Field](../qualities/power-field-quality.md) |
+| [Warscythe](../weapons/warscythe.md) | — | — | — | 2d10+20 E | 9 | — | — | [Felling](../qualities/felling-quality.md) [2], [Power Field](../qualities/power-field-quality.md), [Unwieldy](../qualities/unwieldy-quality.md) |
+| [Hyperphase Sword](../weapons/hyperphase-sword.md) | — | — | — | 1d10+20 E | 6 | — | — | [Balanced](../qualities/balanced-quality.md), [Power Field](../qualities/power-field-quality.md) |
+| [Voidblade](../weapons/void-blade.md) | — | — | — | 1d10+14 R | 4 | — | — | [Felling](../qualities/felling-quality.md) [1], [Razor Sharp](../qualities/razor-sharp-quality.md), [Tearing](../qualities/tearing-quality.md), [Unbalanced](../qualities/unbalanced-quality.md) |
+| [Gauntlet of Fire](../weapons/gauntlet-of-fire.md) (Ranged) | Pistol | 15m | S/–/– | 1d10+9 E | 5 | — | — | [Flame](../qualities/flame-quality.md), Special |
+| [Gauntlet of Fire](../weapons/gauntlet-of-fire.md) (Melee) | Melee | — | — | 1d10+19 E | 5 | — | — | [Tearing](../qualities/tearing-quality.md), Special |
 
 ### Special rules
 
@@ -55,7 +55,7 @@ sources:
 
 **Phylactery:** This small cylinder, worn by only the highest members of the Necron nobility, contains a swarm of sophisticated nanoscarabs. The bearer of a phylactery may use it with a Ready Action, releasing the nanoscarabs to swarm over its body, knitting tears in the living metal and bolstering the Necron’s own self-repair abilities. For 1d10+5 rounds, the Necron increases its Unnatural Toughness Trait by one step and automatically passes Toughness Tests for Regeneration.
 
-**Resurrection Orb:** This mysterious Necron artefact takes the form of a glowing, green sphere of unknown material. It focuses energy into the living metal bodies of nearby Necrons, enhancing their self-repair functions. All Necrons within 50m of a Resurrection Orb (including the bearer) reroll all failed Toughness Tests. Melee attacks made with a Gauntlet of Fire can set enemies on fire. Damage suffered in subsequent rounds for being on fire is treated as possessing the Felling (1) Quality. All WS tests made with a Gauntlet of Fire have their difficulty reduced one step.
+**Resurrection Orb:** This mysterious Necron artefact takes the form of a glowing, green sphere of unknown material. It focuses energy into the living metal bodies of nearby Necrons, enhancing their self-repair functions. All Necrons within 50m of a Resurrection Orb (including the bearer) reroll all failed Toughness Tests. Melee attacks made with a Gauntlet of Fire can set enemies on fire. Damage suffered in subsequent rounds for being on fire is treated as possessing the [Felling](../qualities/felling-quality.md) (1) Quality. All WS tests made with a Gauntlet of Fire have their difficulty reduced one step.
 
 _Source: DW The Outer Reach, p. 122_
 

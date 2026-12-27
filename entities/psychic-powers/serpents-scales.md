@@ -3,7 +3,7 @@ title: "Serpent's Scales"
 slug: serpents-scales
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [rt]
 tags: [psychic-power, psykana-malifica, line-rt]
 sources:
@@ -28,6 +28,6 @@ Discipline: [Psykana Malifica](../psychic-disciplines/psykana-malifica.md)
 
 ### Rogue Trader
 
-The psyker warps his flesh into something alien and utterly terrible. His skin hardens into rough scales, his arms ripple with cords of muscle, and his hands warp into sharp talons. The psyker increases his Strength (not Strength Bonus) by a value equal to twice his Psy Rating, and gains additional AP equal to his Psy Rating to all locations that stacks with any armour he may be wearing. He cannot use weapons, however both of his hands count as melee weapons that deal 1d10+SB Rending Damage with the Toxic Quality.
+The psyker warps his flesh into something alien and utterly terrible. His skin hardens into rough scales, his arms ripple with cords of muscle, and his hands warp into sharp talons. The psyker increases his Strength (not Strength Bonus) by a value equal to twice his Psy Rating, and gains additional AP equal to his Psy Rating to all locations that stacks with any armour he may be wearing. He cannot use weapons, however both of his hands count as melee weapons that deal 1d10+SB Rending Damage with the [Toxic](../qualities/toxic-quality.md) Quality.
 
 _Source: RT Edge of the Abyss, p. 84_

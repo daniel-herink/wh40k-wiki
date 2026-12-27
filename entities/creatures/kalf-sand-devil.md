@@ -36,7 +36,7 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Bite | 1d10+2 R | — | Primitive, plus Test Toughness or 1d10 Damage |
+| Bite | 1d10+2 R | — | [Primitive](../qualities/primitive-quality.md), plus Test Toughness or 1d10 Damage |
 
 _Source: DH1 Game Master's Kit, p. 30_
 

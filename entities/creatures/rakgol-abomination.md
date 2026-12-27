@@ -3,7 +3,7 @@ title: "Rak\u2019Gol Abomination"
 slug: rakgol-abomination
 type: creature
 created: 2026-12-24
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [rt]
 tags: [creature, rakgol, line-rt]
 sources:
@@ -34,15 +34,15 @@ sources:
 
 **Traits:** [Fear](../traits/fear.md) (3), Hunting Frenzy†, [Multiple Arms](../traits/multiple-arms.md), [Size](../traits/size.md) (Hulking), [Quadruped](../traits/quadruped.md), [Sturdy](../traits/sturdy.md), [Unnatural Strength](../traits/unnatural-characteristic.md) (x2), [Unnatural Toughness](../traits/unnatural-characteristic.md) (x2)
 
-**Gear:** [Bionic respiratory system](../gear/cybernetics.md#bionic-respiratory-system) (Good Craftsmanship), implanted vox, photovisor, suicide device (as bomb collar, self-detonated), bomb-collar remote detonation system (for underlings)
+**Gear:** [Bionic respiratory system](../gear/cybernetics.md#bionic-respiratory-system) ([Good Craftsmanship](../qualities/craftsmanship.md)), implanted vox, photovisor, suicide device (as bomb collar, self-detonated), bomb-collar remote detonation system (for underlings)
 
 **Weapons:** Rak’Gol Intimidator or Rak’Gol Rad Axe, Rak’Gol Howler Rifle or Rak’Gol Razor Gun, 3 frag grenades, 1 krak grenade
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| [Rak’Gol Intimidator](../weapons/rakgol-intimidator.md) | — | — | 1d10+14 E | 2 | — | — | Shocking |
-| [Rak’Gol Rad Axe](../weapons/rakgol-rad-axe.md) | — | — | 1d10+18 E | 7 | — | — | Power Field, Toxic, Unbalanced |
-| Rak’Gol [Howler Rifle](../weapons/howler-rifle.md) | 30m | –/–/12 | 1d10+3 I | 4 | 600 | 2 Full | Storm |
+| [Rak’Gol Intimidator](../weapons/rakgol-intimidator.md) | — | — | 1d10+14 E | 2 | — | — | [Shocking](../qualities/shocking-quality.md) |
+| [Rak’Gol Rad Axe](../weapons/rakgol-rad-axe.md) | — | — | 1d10+18 E | 7 | — | — | [Power Field](../qualities/power-field-quality.md), [Toxic](../qualities/toxic-quality.md), [Unbalanced](../qualities/unbalanced-quality.md) |
+| Rak’Gol [Howler Rifle](../weapons/howler-rifle.md) | 30m | –/–/12 | 1d10+3 I | 4 | 600 | 2 Full | [Storm](../qualities/storm-quality.md) |
 | [Rak’Gol Razor Gun](../weapons/rakgol-razor-gun.md) | 40m | S/–/– | 1d10+5 R | 0 | 10 | Full | — |
 | [frag grenades](../gear/grenades-and-missiles.md#frag-grenade) | — | — | — | — | — | — | — |
 | [krak grenade](../gear/grenades-and-missiles.md#krak-grenade) | — | — | — | — | — | — | — |

@@ -21,7 +21,7 @@ class: ["Crisis"]
 
 | Source | Page | Authority | Mode | Class | Range | RoF | Dam | Pen | Special | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|
-| RT Fear and Loathing 1.5.2 (as “Dark Lance”) | 81 | fan | – | Crisis | 120m | S/-/- | 2d10+16X | 16 | Felling 1, Proven 5 | Extremely Rare |
+| RT Fear and Loathing 1.5.2 (as “Dark Lance”) | 81 | fan | – | Crisis | 120m | S/-/- | 2d10+16X | 16 | [Felling](../qualities/felling-quality.md) 1, [Proven](../qualities/proven-quality.md) 5 | Extremely Rare |
 
 ## Mounted on
 

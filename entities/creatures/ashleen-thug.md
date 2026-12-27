@@ -3,7 +3,7 @@ title: "Ashleen Thug"
 slug: ashleen-thug
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dh1]
 tags: [creature, outlaws-and-renegades, line-dh1]
 sources:
@@ -32,8 +32,8 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| [Club](../weapons/club.md) | — | — | 1d10+3 I | — | — | — | Primitive |
-| [knife](../weapons/knife.md) | 1m | — | 1d5+3 R | — | — | — | Primitive |
-| [stub revolver](../weapons/stub-revolver.md) | 30m | S/3/– | 1d10+3 I | — | 6 | Full | Reliable |
+| [Club](../weapons/club.md) | — | — | 1d10+3 I | — | — | — | [Primitive](../qualities/primitive-quality.md) |
+| [knife](../weapons/knife.md) | 1m | — | 1d5+3 R | — | — | — | [Primitive](../qualities/primitive-quality.md) |
+| [stub revolver](../weapons/stub-revolver.md) | 30m | S/3/– | 1d10+3 I | — | 6 | Full | [Reliable](../qualities/reliable-quality.md) |
 
 _Source: DH1 Core Rulebook, p. 390_

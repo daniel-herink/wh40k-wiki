@@ -88,7 +88,7 @@ _Source: DH1 Core Rulebook, p. 348_
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| Crushing feet | Melee | 1d10+8 I | 0 | Primitive [7] |
+| Crushing feet | Melee | 1d10+8 I | 0 | [Primitive](../qualities/primitive-quality.md) [7] |
 
 #### Special rules
 
@@ -130,7 +130,7 @@ _Source: OW Hammer of the Emperor, p. 139–140_
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| Horns and Claws | Melee | 2d10+5 (I) | 0 | Tearing |
+| Horns and Claws | Melee | 2d10+5 (I) | 0 | [Tearing](../qualities/tearing-quality.md) |
 
 _Source: DH2 Core Rulebook, p. 402_
 

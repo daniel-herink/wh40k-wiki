@@ -34,7 +34,7 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Chitinous Claws | 1d10+10 R | 3 | Tearing |
+| Chitinous Claws | 1d10+10 R | 3 | [Tearing](../qualities/tearing-quality.md) |
 
 ### Special rules
 

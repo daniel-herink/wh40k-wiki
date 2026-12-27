@@ -34,12 +34,12 @@ sources:
 
 **Talents:** [Rapid Reload](../talents/rapid-reload.md), [Takedown](../talents/takedown.md)
 
-**Gear:** Flak armoured uniform, manacles, microbead, tome of obligation on a stout chain (can be used as an Improvised Weapon with the Flexible quality), 2 ammo clips
+**Gear:** Flak armoured uniform, manacles, microbead, tome of obligation on a stout chain (can be used as an Improvised Weapon with the [Flexible](../qualities/flexible-quality.md) quality), 2 ammo clips
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Shotgun](../weapons/shotgun.md) | Basic | 30m | S/–/– | 1d10+4 (I) | 0 | 8 | 2 Full | Scatter |
-| Shock Truncheon | Melee | — | — | 1d10+3 (I) | 0 | — | — | Shocking |
+| [Shotgun](../weapons/shotgun.md) | Basic | 30m | S/–/– | 1d10+4 (I) | 0 | 8 | 2 Full | [Scatter](../qualities/scatter-quality.md) |
+| Shock Truncheon | Melee | — | — | 1d10+3 (I) | 0 | — | — | [Shocking](../qualities/shocking-quality.md) |
 
 ### Special rules
 

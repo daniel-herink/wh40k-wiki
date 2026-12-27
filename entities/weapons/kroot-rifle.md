@@ -21,12 +21,12 @@ class: ["Basic", "Melee", "\u2014"]
 | Source | Page | Authority | Mode | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | RT Core Rulebook | 129 | official | — | Basic | 110m | S/2/– | 1d10+5 E | 1 | 6 | 2 Full | — | 6 kg | Extremely Rare |
-| RT Core Rulebook | 129 | official | Melee | Melee | — | — | 1d10 R | 0 | — | — | Balanced | — | — |
+| RT Core Rulebook | 129 | official | Melee | Melee | — | — | 1d10 R | 0 | — | — | [Balanced](../qualities/balanced-quality.md) | — | — |
 | DW Mark of the Xenos | 11 | official | — | Basic | 110m | S/2/– | 1d10+5 E | 1 | 6 | 2 Full | — | — | — |
-| DW Mark of the Xenos | 11 | official | Melee | Melee | — | — | 1d10 R | 0 | — | — | Balanced | — | — |
+| DW Mark of the Xenos | 11 | official | Melee | Melee | — | — | 1d10 R | 0 | — | — | [Balanced](../qualities/balanced-quality.md) | — | — |
 | DH2 Enemies Without | 51 | official | — | Basic | 110m | † | † | † | † | † | – | 6 kg | Very Rare |
 | DH2 Enemies Without | 51 | official | Pulse round | — | — | S/2/– | 1d10+5 E | 1 | 6 | 2 Full | – | – | — |
-| DH2 Enemies Without | 51 | official | Sniper round | — | — | S/–/– | 1d10+7 R | 5 | 1 | Half | Accurate | – | — |
+| DH2 Enemies Without | 51 | official | Sniper round | — | — | S/–/– | 1d10+7 R | 5 | 1 | Half | [Accurate](../qualities/accurate-quality.md) | – | — |
 
 ## Description
 

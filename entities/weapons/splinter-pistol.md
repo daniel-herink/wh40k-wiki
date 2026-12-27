@@ -3,7 +3,7 @@ title: "Splinter Pistol"
 slug: splinter-pistol
 type: weapon
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dh1, rt, dh2]
 tags: [weapon, line-dh1, line-rt, line-dh2]
 sources:
@@ -22,10 +22,10 @@ class: ["Exotic", "Pistol"]
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | DH1 Purge the Unclean | 90 | official | Exotic | 50m | S/3/6 | 1d10 R | 3 | 120 | 2 Full | Hail of Splinters | 1 kg | — |
-| RT Into the Storm | 121 | official | Pistol | 50m | S/3/– | 1d10+2 R | 3 | 120 | 2 Full | Toxic | 1 kg | Extremely Rare |
-| RT The Soul Reaver | 110 | official | Pistol | 50m | S/3/– | 1d10+2 R | 3 | 120 | 2 Full | Toxic | 1 kg | Common |
-| DH2 Enemies Without | 48 | official | Pistol | 30m | S/3/– | 1d10+2 R | 3 | 120 | 2 Full | Toxic (1) | 1.5 kg | Very Rare |
-| RT Eldar Character Guide | 54 | fan | Pistol | 50m | S/3/– | 1d10+2 R | 3 | 100 | 2 Full | Toxic | 1 kg | Extremely Rare |
+| RT Into the Storm | 121 | official | Pistol | 50m | S/3/– | 1d10+2 R | 3 | 120 | 2 Full | [Toxic](../qualities/toxic-quality.md) | 1 kg | Extremely Rare |
+| RT The Soul Reaver | 110 | official | Pistol | 50m | S/3/– | 1d10+2 R | 3 | 120 | 2 Full | [Toxic](../qualities/toxic-quality.md) | 1 kg | Common |
+| DH2 Enemies Without | 48 | official | Pistol | 30m | S/3/– | 1d10+2 R | 3 | 120 | 2 Full | [Toxic](../qualities/toxic-quality.md) (1) | 1.5 kg | Very Rare |
+| RT Eldar Character Guide | 54 | fan | Pistol | 50m | S/3/– | 1d10+2 R | 3 | 100 | 2 Full | [Toxic](../qualities/toxic-quality.md) | 1 kg | Extremely Rare |
 
 ## Description
 

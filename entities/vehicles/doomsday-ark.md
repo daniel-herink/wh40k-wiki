@@ -35,9 +35,9 @@ sources:
 
 | Weapon | Facing | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| Doomsday Cannon (Stationary)† | Front | 300m | S/–/– | 6d10+8 E | 12 | — | — | Blast [8], Concussive |
-| Doomsday Cannon (Moving)† | Front | 150m | S/–/– | 3d10+7 E | 5 | — | — | Blast [5] |
-| Gauss Flayer Arrays | Sides | 100m | S/4/8 | 1d10+8 E | 5 | — | — | Gauss, Storm |
+| Doomsday Cannon (Stationary)† | Front | 300m | S/–/– | 6d10+8 E | 12 | — | — | [Blast](../qualities/blast-quality.md) [8], [Concussive](../qualities/concussive-quality.md) |
+| Doomsday Cannon (Moving)† | Front | 150m | S/–/– | 3d10+7 E | 5 | — | — | [Blast](../qualities/blast-quality.md) [5] |
+| Gauss Flayer Arrays | Sides | 100m | S/4/8 | 1d10+8 E | 5 | — | — | [Gauss](../qualities/gauss-quality.md), [Storm](../qualities/storm-quality.md) |
 
 †A Doomsday Ark that is performing a Movement Action during the Turn it fires uses the Moving profile; otherwise it uses the Stationary profile.
 

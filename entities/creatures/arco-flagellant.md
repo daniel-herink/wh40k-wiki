@@ -78,9 +78,9 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Implanted chain axes | 1d10+12 R | 2 | Tearing |
-| implanted power blades | 1d10+11 E | 6 | Power Field |
-| implanted electro-flails | 1d10+10 I | 0 | Flexible, Shocking |
+| Implanted chain axes | 1d10+12 R | 2 | [Tearing](../qualities/tearing-quality.md) |
+| implanted power blades | 1d10+11 E | 6 | [Power Field](../qualities/power-field-quality.md) |
+| implanted electro-flails | 1d10+10 I | 0 | [Flexible](../qualities/flexible-quality.md), [Shocking](../qualities/shocking-quality.md) |
 
 _Includes Strength Bonus for active mode._
 
@@ -150,11 +150,11 @@ _Source: DH1 Disciples of the Dark Gods, p. 40_
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| [Chain Axes](../weapons/chain-axe.md) | 1d10+14 R | 2 | Tearing |
-| Cutting Claws | 1d10+10 R | 0 | Fast, Primitive |
-| [Electro-flails](../weapons/electro-flail.md) | 1d10+12 I | 0 | Flexible, Shocking |
-| Pneu-mattocks | 2d10+10 I | 3 | Primitive, Unbalanced, Unwieldy |
-| [Power Blades](../weapons/power-blade.md) | 1d10+13 E | 6 | Power Field |
+| [Chain Axes](../weapons/chain-axe.md) | 1d10+14 R | 2 | [Tearing](../qualities/tearing-quality.md) |
+| Cutting Claws | 1d10+10 R | 0 | [Fast](../qualities/fast-quality.md), [Primitive](../qualities/primitive-quality.md) |
+| [Electro-flails](../weapons/electro-flail.md) | 1d10+12 I | 0 | [Flexible](../qualities/flexible-quality.md), [Shocking](../qualities/shocking-quality.md) |
+| Pneu-mattocks | 2d10+10 I | 3 | [Primitive](../qualities/primitive-quality.md), [Unbalanced](../qualities/unbalanced-quality.md), [Unwieldy](../qualities/unwieldy-quality.md) |
+| [Power Blades](../weapons/power-blade.md) | 1d10+13 E | 6 | [Power Field](../qualities/power-field-quality.md) |
 
 #### Special rules
 
@@ -207,7 +207,7 @@ _Source: DH1 Blood of Martyrs, p. 123_
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| Implanted Chainaxes | Melee | 1d10+11 (R) | 2 | Tearing |
+| Implanted Chainaxes | Melee | 1d10+11 (R) | 2 | [Tearing](../qualities/tearing-quality.md) |
 | Implanted Electro-Flails | Melee | 1d10+9 (R) | 0 | — |
 
 #### Special rules

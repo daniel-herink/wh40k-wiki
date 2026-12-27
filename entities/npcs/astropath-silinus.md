@@ -36,7 +36,7 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| [Staff](../weapons/staff.md) | 1d10+2 I | — | Balanced, Primitive |
+| [Staff](../weapons/staff.md) | 1d10+2 I | — | [Balanced](../qualities/balanced-quality.md), [Primitive](../qualities/primitive-quality.md) |
 
 _Source: DH1 Haarlock's Legacy 3: Dead Stars, p. 62_
 

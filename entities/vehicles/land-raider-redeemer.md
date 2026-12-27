@@ -26,8 +26,8 @@ sources:
 
 | Weapon | Mounting | Facing | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|---|
-| [Twin-linked assault cannon](../weapons/assault-cannon.md) | Turret | Front/ Sides | 150m | –/–/10 | 3d10+6 I | 6 | 300 | 3 Full | Tearing, Twin-linked |
-| Flamestorm Cannons | Sponson | Front/Sides | 40m | S/–/– | 3d10+6 E | 9 | 200 | 3 Full | Flame |
+| [Twin-linked assault cannon](../weapons/assault-cannon.md) | Turret | Front/ Sides | 150m | –/–/10 | 3d10+6 I | 6 | 300 | 3 Full | [Tearing](../qualities/tearing-quality.md), [Twin-linked](../qualities/twin-linked-quality.md) |
+| Flamestorm Cannons | Sponson | Front/Sides | 40m | S/–/– | 3d10+6 E | 9 | 200 | 3 Full | [Flame](../qualities/flame-quality.md) |
 
 The Land Raider Redeemer replaces the twin-linked heavy bolter turret with one featuring twin-linked assault cannons:
 

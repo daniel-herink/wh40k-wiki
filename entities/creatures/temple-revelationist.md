@@ -41,11 +41,11 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Flamer](../weapons/flamer.md) | Basic | 20m | S/–/_ | 1d10+4 (E) | 2 | 6 | 2 Full | Flame, Spray |
+| [Flamer](../weapons/flamer.md) | Basic | 20m | S/–/_ | 1d10+4 (E) | 2 | 6 | 2 Full | [Flame](../qualities/flame-quality.md), [Spray](../qualities/spray-quality.md) |
 
 ### Special rules
 
-**Divine Protection:** When the Revelationist performs an attack with a weapon with the Spray quality, the attack only strikes foes inside the affected area. All of his allies are unaffected.
+**Divine Protection:** When the Revelationist performs an attack with a weapon with the [Spray](../qualities/spray-quality.md) quality, the attack only strikes foes inside the affected area. All of his allies are unaffected.
 
 _Source: DH2 Core Rulebook, p. 391_
 

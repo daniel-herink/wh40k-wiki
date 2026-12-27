@@ -36,7 +36,7 @@ sources:
 
 | Weapon | Mounting | Range | RoF | Damage | Pen | Clip | Special |
 |---|---|---|---|---|---|---|---|
-| [Demolisher Cannon](../weapons/demolisher-cannon.md) | Gunner-operated | 50m | S/–/– | 4d10+20 X | 10 | 200 | Blast [10] |
+| [Demolisher Cannon](../weapons/demolisher-cannon.md) | Gunner-operated | 50m | S/–/– | 4d10+20 X | 10 | 200 | [Blast](../qualities/blast-quality.md) [10] |
 
 ### Special rules
 

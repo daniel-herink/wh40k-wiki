@@ -3,7 +3,7 @@ title: "Talos Pain Engine"
 slug: talos-pain-engine
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [ow]
 tags: [creature, dark-eldar, line-ow]
 sources:
@@ -39,8 +39,8 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| Gruesome claws and chain flails | Melee | — | — | 1d10+11 R | 3 | — | — | Tearing |
-| stinger pod | Heavy | 40m | S/2/– | 1d10+4 | 2 | — | — | Blast [3] |
+| Gruesome claws and chain flails | Melee | — | — | 1d10+11 R | 3 | — | — | [Tearing](../qualities/tearing-quality.md) |
+| stinger pod | Heavy | 40m | S/2/– | 1d10+4 | 2 | — | — | [Blast](../qualities/blast-quality.md) [3] |
 
 ### Special rules
 

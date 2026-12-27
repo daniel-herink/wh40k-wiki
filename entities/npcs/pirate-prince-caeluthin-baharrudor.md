@@ -32,18 +32,18 @@ sources:
 
 **Traits:** [Unnatural Agility](../traits/unnatural-characteristic.md) (x2)
 
-**Armour:** Best Craftsmanship Eldar Mesh Void Armour (Body 6, Head 6, Arms 5, Legs 5), Eldar Forceshield
+**Armour:** [Best Craftsmanship](../qualities/craftsmanship.md) Eldar Mesh Void Armour (Body 6, Head 6, Arms 5, Legs 5), Eldar Forceshield
 
 **Gear:** Three clips of shuriken pistol ammunition, waystone gem, xenos-crafted medikit, xenos-crafted void-sealed armour (grants full life support, long-range encrypted vox, auspex and Dark Sight, and contains inbuilt void impellor units which grant Flyer 12 in null gravity), Webway Key, collection of runic talismans (charms), the Memory of Lament
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| [Shuriken Pistol](../weapons/shuriken-pistol.md) | 30m | S/3/5 | 1d10+2 R | 4 | 40 | 2 Full | Reliable |
-| [Eldar Power Sword](../weapons/eldar-power-sword.md) | — | — | 1d10+8 E | 6 | — | — | Power Field, Balanced |
+| [Shuriken Pistol](../weapons/shuriken-pistol.md) | 30m | S/3/5 | 1d10+2 R | 4 | 40 | 2 Full | [Reliable](../qualities/reliable-quality.md) |
+| [Eldar Power Sword](../weapons/eldar-power-sword.md) | — | — | 1d10+8 E | 6 | — | — | [Power Field](../qualities/power-field-quality.md), [Balanced](../qualities/balanced-quality.md) |
 
 ### Special rules
 
-**Eldar Forceshield:** Appearing as little more than a gemstudded fin protruding from Caeluthin’s left vambrace, this arcane device projects a powerful force field capable of turning aside even the deadliest attacks. A Forceshield has a Protection Rating of 50. When hit while the device is active, roll d100. If the roll is equal to or less than the Protection Rating, the hit’s effects are ignored—though the attack may still have an effect upon other creatures in the vicinity, such as weapons with the Blast quality (roll separately for multiple hits). If this roll is also a natural 1, then the field has overloaded, and will not function until repaired.
+**Eldar Forceshield:** Appearing as little more than a gemstudded fin protruding from Caeluthin’s left vambrace, this arcane device projects a powerful force field capable of turning aside even the deadliest attacks. A Forceshield has a Protection Rating of 50. When hit while the device is active, roll d100. If the roll is equal to or less than the Protection Rating, the hit’s effects are ignored—though the attack may still have an effect upon other creatures in the vicinity, such as weapons with the [Blast](../qualities/blast-quality.md) quality (roll separately for multiple hits). If this roll is also a natural 1, then the field has overloaded, and will not function until repaired.
 
 _Source: RT Edge of the Abyss, p. 62_
 

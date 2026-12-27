@@ -3,7 +3,7 @@ title: "Stern Hope Pilgrim"
 slug: stern-hope-pilgrim
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dh1]
 tags: [creature, people-of-the-imperium, line-dh1]
 sources:
@@ -35,8 +35,8 @@ sources:
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
 | Unarmed | — | — | 1d5 | — | — | — | Special |
-| [club](../weapons/club.md) | — | — | 1d10+3 I | — | — | — | Primitive |
-| [knife](../weapons/knife.md) | 1m | — | 1d5+3 R | — | — | — | Primitive |
+| [club](../weapons/club.md) | — | — | 1d10+3 I | — | — | — | [Primitive](../qualities/primitive-quality.md) |
+| [knife](../weapons/knife.md) | 1m | — | 1d5+3 R | — | — | — | [Primitive](../qualities/primitive-quality.md) |
 | rarely a rifle | 150m | S/–/– | 1d10+3 I | 0 | 5 | Full | — |
 
 _Source: DH1 Core Rulebook, p. 391_

@@ -36,7 +36,7 @@ sources:
 
 | Weapon | Mounting | Facing | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|---|
-| [Dark lance](../weapons/dark-lance.md) † | Sponson | Front /Left/Right | 200m | S/–/– | 4d10+7 E | 5 | — | — | Lance |
+| [Dark lance](../weapons/dark-lance.md) † | Sponson | Front /Left/Right | 200m | S/–/– | 4d10+7 E | 5 | — | — | [Lance](../qualities/lance-quality.md) |
 | Disintegrator † | Sponson | Front/Left/Right | 200m | –/–/10 | 2d10+6 E | 9 | — | — | — |
 
 † Three Sponson-mounted weapons (choose from the following).

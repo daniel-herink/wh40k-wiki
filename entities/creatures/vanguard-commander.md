@@ -3,7 +3,7 @@ title: "Vanguard Commander"
 slug: vanguard-commander
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [creature, tau-empire, line-dw]
 sources:
@@ -38,9 +38,9 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Special |
 |---|---|---|---|---|---|---|
-| Flame Projector | Basic | 30m | S/–/– | 1d10+11 E | 3 | Flame |
-| Experimental EMP Blaster | Heavy | 40m | S/–/– | 2d10+4 E | 8 | Blast [3], Haywire [3], Shocking, Unreliable |
-| Microburst Fragmentation Launcher | Heavy | 60m | –/3/– | 1d10+8 X | 3 | Blast [2], Concussive |
+| Flame Projector | Basic | 30m | S/–/– | 1d10+11 E | 3 | [Flame](../qualities/flame-quality.md) |
+| Experimental EMP Blaster | Heavy | 40m | S/–/– | 2d10+4 E | 8 | [Blast](../qualities/blast-quality.md) [3], [Haywire](../qualities/haywire-quality.md) [3], [Shocking](../qualities/shocking-quality.md), [Unreliable](../qualities/unreliable-quality.md) |
+| Microburst Fragmentation Launcher | Heavy | 60m | –/3/– | 1d10+8 X | 3 | [Blast](../qualities/blast-quality.md) [2], [Concussive](../qualities/concussive-quality.md) |
 
 ### Special rules
 

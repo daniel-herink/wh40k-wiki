@@ -21,11 +21,11 @@ class: ["Basic"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 Core Rulebook | 132 | official | Basic | 30m | S/–/– | 1d10 R | 0 | 1 | Half | Primitive, Reliable | 2 kg | 10 | Common |
-| RT Core Rulebook | 120 | official | Basic | 30m | S/–/– | 1d10 R | 0 | 1 | Half | Primitive, Reliable | 2 kg | — | Common |
-| BC Core Rulebook | 155 | official | Basic | 40m | S/–/– | 1d10 R | 0 | 1 | Half | Primitive (6), Reliable | 2 kg | — | Plentiful |
-| OW Core Rulebook | 176 | official | Basic | 30m | S/–/– | 1d10 R | 0 | 1 | Half | Primitive (6), Reliable | 2 kg | — | Common |
-| DH2 Core Rulebook | 153 | official | Basic | 30m | S/–/– | 1d10 R | 0 | 1 | Half | Primitive (6), Reliable | 2 kg | — | Common |
+| DH1 Core Rulebook | 132 | official | Basic | 30m | S/–/– | 1d10 R | 0 | 1 | Half | [Primitive](../qualities/primitive-quality.md), [Reliable](../qualities/reliable-quality.md) | 2 kg | 10 | Common |
+| RT Core Rulebook | 120 | official | Basic | 30m | S/–/– | 1d10 R | 0 | 1 | Half | [Primitive](../qualities/primitive-quality.md), [Reliable](../qualities/reliable-quality.md) | 2 kg | — | Common |
+| BC Core Rulebook | 155 | official | Basic | 40m | S/–/– | 1d10 R | 0 | 1 | Half | [Primitive](../qualities/primitive-quality.md) (6), [Reliable](../qualities/reliable-quality.md) | 2 kg | — | Plentiful |
+| OW Core Rulebook | 176 | official | Basic | 30m | S/–/– | 1d10 R | 0 | 1 | Half | [Primitive](../qualities/primitive-quality.md) (6), [Reliable](../qualities/reliable-quality.md) | 2 kg | — | Common |
+| DH2 Core Rulebook | 153 | official | Basic | 30m | S/–/– | 1d10 R | 0 | 1 | Half | [Primitive](../qualities/primitive-quality.md) (6), [Reliable](../qualities/reliable-quality.md) | 2 kg | — | Common |
 
 ## Description
 

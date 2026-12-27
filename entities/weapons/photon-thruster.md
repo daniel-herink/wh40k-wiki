@@ -3,7 +3,7 @@ title: "Photon Thruster"
 slug: photon-thruster
 type: weapon
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt]
 tags: [weapon, line-rt, fan-made]
 authority: fan
@@ -20,7 +20,7 @@ class: ["Basic"]
 
 | Source | Page | Authority | Mode | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT The Fringe is Yours | 129 | fan | – | Basic | 300m | S/2/- | 2d10+8E | 5 | – | – | Felling (1), Proven (3), Overheats, Lance, Integrated | Extremely Rare |
+| RT The Fringe is Yours | 129 | fan | – | Basic | 300m | S/2/- | 2d10+8E | 5 | – | – | [Felling](../qualities/felling-quality.md) (1), [Proven](../qualities/proven-quality.md) (3), [Overheats](../qualities/overheats-quality.md), [Lance](../qualities/lance-quality.md), Integrated | Extremely Rare |
 
 ## Description
 

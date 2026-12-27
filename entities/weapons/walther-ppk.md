@@ -3,7 +3,7 @@ title: "Wal'ther PPK"
 slug: walther-ppk
 type: weapon
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt]
 tags: [weapon, line-rt, fan-made]
 authority: fan
@@ -20,7 +20,7 @@ class: ["Pistol"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| RT Fear and Loathing 1.5.2 | 74 | fan | Pistol | 40m | S/2/- | 2d10+1E | 4 | 8 | Half | Compact, Gyro-stabilized | Very Rare |
+| RT Fear and Loathing 1.5.2 | 74 | fan | Pistol | 40m | S/2/- | 2d10+1E | 4 | 8 | Half | Compact, [Gyro-stabilized](../qualities/gyro-stabilised-quality.md) | Very Rare |
 
 ## Description
 

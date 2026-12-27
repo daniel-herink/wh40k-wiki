@@ -3,7 +3,7 @@ title: "Cybernetics"
 slug: gear/cybernetics
 type: gear-category
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [gear, cybernetics] 
 sources:
@@ -133,7 +133,7 @@ sources:
 
 ### Description
 
-Grafted to the spine and affixed by thick cables to heavy metal vambraces, these metre-long poles are designed to conduct psychic energy, allowing a psyker to channel more greedily and aggressively, bleeding away some of the excess power. Implants of this sort have been extensively tested by the Calixian Adeptus Astra Telepathica, but it has been found that the power and utility they provide is dangerously unstable, and they are now banned by the decree of none other than Lord Inquisitor Caiden. When a character with this implant Pushes a psychic power, he may add a +1 bonus to his total Psy Rating. Poor ætheric wave-spars also add a further +10 to all rolls on the Psychic Phenomena table. Good-craftsmanship ætheric wavespars instead reduce all rolls on the Psychic Phenomena table by –10, calculated after all other modifiers.
+Grafted to the spine and affixed by thick cables to heavy metal vambraces, these metre-long poles are designed to conduct psychic energy, allowing a psyker to channel more greedily and aggressively, bleeding away some of the excess power. Implants of this sort have been extensively tested by the Calixian Adeptus Astra Telepathica, but it has been found that the power and utility they provide is dangerously unstable, and they are now banned by the decree of none other than Lord Inquisitor Caiden. When a character with this implant Pushes a psychic power, he may add a +1 bonus to his total Psy Rating. Poor ætheric wave-spars also add a further +10 to all rolls on the Psychic Phenomena table. [Good-craftsmanship](../qualities/craftsmanship.md) ætheric wavespars instead reduce all rolls on the Psychic Phenomena table by –10, calculated after all other modifiers.
 
 _Source: RT Hostile Acquisitions, p. 69_
 
@@ -164,7 +164,7 @@ _Source: OW Shield of Humanity, p. 132_
 
 ### Description
 
-Techmarine servo-arms are powerful manipulators tipped with crushing pincers, useful for field repairs and punishing enemies. Ports for these detachable appendages are installed at the shoulder, and the Battle-Brother’s armour must also be upgraded with more powerful gyro-stabilisers to use one effectively. So supported, a servo-arm can lift one side of a Rhino APC to repair a broken tread link. A servo-arm can extend up to 1.5 metres. A Techmarine uses the arm’s Strength value of 75 with Unnatural Strength (X2) rather than his own (this value cannot be increased or decreased through devices or abilities that affect the Techmarine’s strength). The limb’s gripping mandibles allow the Techmarine to lift heavy objects or anchor himself to a suitable point as a Free Action. Astartes servo-arms are more than just repair tools, and make deadly weapons. The Techmarine may strike with the arm as his Reaction for the round, or as a Standard Attack during his turn (so long as the servo-arm only makes one attack per round). This attack uses the Techmarine’s Weapon Skill, and deals 2d10+14 Impact Damage with Pen 10. Exceptional craftsmanship servoarms increase their Strength value to 85 (increasing damage to 2d10+16) and add a +10 to Grapple Tests.
+Techmarine servo-arms are powerful manipulators tipped with crushing pincers, useful for field repairs and punishing enemies. Ports for these detachable appendages are installed at the shoulder, and the Battle-Brother’s armour must also be upgraded with more powerful gyro-stabilisers to use one effectively. So supported, a servo-arm can lift one side of a Rhino APC to repair a broken tread link. A servo-arm can extend up to 1.5 metres. A Techmarine uses the arm’s Strength value of 75 with Unnatural Strength (X2) rather than his own (this value cannot be increased or decreased through devices or abilities that affect the Techmarine’s strength). The limb’s gripping mandibles allow the Techmarine to lift heavy objects or anchor himself to a suitable point as a Free Action. Astartes servo-arms are more than just repair tools, and make deadly weapons. The Techmarine may strike with the arm as his Reaction for the round, or as a Standard Attack during his turn (so long as the servo-arm only makes one attack per round). This attack uses the Techmarine’s Weapon Skill, and deals 2d10+14 Impact Damage with Pen 10. [Exceptional craftsmanship](../qualities/craftsmanship.md) servoarms increase their Strength value to 85 (increasing damage to 2d10+16) and add a +10 to Grapple Tests.
 
 _Source: DW Core Rulebook, p. 178_
 
@@ -231,7 +231,7 @@ _Source: DH2 Core Rulebook, p. 182_
 
 ### Category notes
 
-**Attaching Bionics and Implants** (RT Core Rulebook, p. 153): Implants and bionics are only available if the character has access to both the resources and skilled labour to have them installed; commonly this is only available in substantial medicae facilities and worlds with a very high technological base. If a character can find a doctor willing to install a bionic or implant then the process takes no less than 2d10 days, minus one day for each point of his Toughness Bonus—to a minimum of one day. How difficult it is to attach a bionic or implant is up to the GM. He may decide that given enough time, and in an advanced enough facility, it is automatic, or he may call on the doctor to make a series of Medicae or even Tech-Use Tests that could lead to such things as permanent crippling or Blood Loss (see Chapter IX: Playing the Game, page 260). melee combat to distract and choke, imposing a –5 penalty to Weapon Skill Tests made by all living creatures within a two metre radius for one Round. This is a Half Action. Unless the censer is deactivated, all Perception Tests made to detect the Tech-Priest that rely on a sense of smell gain a +10 bonus. Finally, the mechadendrite contains a cutting blade. This counts as a knife with the Defensive quality and Mono upgrade. A character must have the appropriate Mechadendrite Use talent to operate this implant.
+**Attaching Bionics and Implants** (RT Core Rulebook, p. 153): Implants and bionics are only available if the character has access to both the resources and skilled labour to have them installed; commonly this is only available in substantial medicae facilities and worlds with a very high technological base. If a character can find a doctor willing to install a bionic or implant then the process takes no less than 2d10 days, minus one day for each point of his Toughness Bonus—to a minimum of one day. How difficult it is to attach a bionic or implant is up to the GM. He may decide that given enough time, and in an advanced enough facility, it is automatic, or he may call on the doctor to make a series of Medicae or even Tech-Use Tests that could lead to such things as permanent crippling or Blood Loss (see Chapter IX: Playing the Game, page 260). melee combat to distract and choke, imposing a –5 penalty to Weapon Skill Tests made by all living creatures within a two metre radius for one Round. This is a Half Action. Unless the censer is deactivated, all Perception Tests made to detect the Tech-Priest that rely on a sense of smell gain a +10 bonus. Finally, the mechadendrite contains a cutting blade. This counts as a knife with the [Defensive](../qualities/defensive-quality.md) quality and Mono upgrade. A character must have the appropriate Mechadendrite Use talent to operate this implant.
 
 ## Autosanguine
 
@@ -343,17 +343,17 @@ _Source: DW Core Rulebook, p. 178_
 
 #### Black Crusade
 
-One of the more common replacement limbs to be found, Common Craftsmanship versions ape a normal hand and arm exactly, retaining strength, dexterity and sense of touch. Poor Craftsmanship versions are more cumbersome and visibly artificial; halve the owner’s Agility score where matters of fine dexterity are involved. In addition, Weapon Skill and Ballistic Skill Tests made when using the limb take a –5 penalty. Good bionic arms improve on natural design and provide a +10 bonus on Agility Tests requiring delicate manipulation. Best Craftsmanship arms add a +10 bonus to Strength Tests using the arm and can be used to store small items such as pistol ammo clips inside concealed interior compartments.
+One of the more common replacement limbs to be found, [Common Craftsmanship](../qualities/craftsmanship.md) versions ape a normal hand and arm exactly, retaining strength, dexterity and sense of touch. Poor Craftsmanship versions are more cumbersome and visibly artificial; halve the owner’s Agility score where matters of fine dexterity are involved. In addition, Weapon Skill and Ballistic Skill Tests made when using the limb take a –5 penalty. Good bionic arms improve on natural design and provide a +10 bonus on Agility Tests requiring delicate manipulation. Best Craftsmanship arms add a +10 bonus to Strength Tests using the arm and can be used to store small items such as pistol ammo clips inside concealed interior compartments.
 
 _Source: BC Core Rulebook, p. 190_
 
 #### Only War
 
-One of the more common replacement limbs to be found, Common Craftsmanship versions ape a normal hand and arm exactly, retaining strength, dexterity and sense of touch.
+One of the more common replacement limbs to be found, [Common Craftsmanship](../qualities/craftsmanship.md) versions ape a normal hand and arm exactly, retaining strength, dexterity and sense of touch.
 
-- Poor Craftsmanship versions are more cumbersome and visibly artificial; halve the owner’s Agility score where matters of fine dexterity are involved. In addition, Weapon Skill and Ballistic Skill Tests made when using the limb take a –5 penalty.
-- Good Craftsmanship bionic arms improve on natural design and provide a +10 bonus on Agility Tests requiring delicate manipulation.
-- Best Craftsmanship arms add a +10 bonus to Strength Tests using the arm and can be used to store small items such as pistol ammo clips inside concealed interior compartments.
+- [Poor Craftsmanship](../qualities/craftsmanship.md) versions are more cumbersome and visibly artificial; halve the owner’s Agility score where matters of fine dexterity are involved. In addition, Weapon Skill and Ballistic Skill Tests made when using the limb take a –5 penalty.
+- [Good Craftsmanship](../qualities/craftsmanship.md) bionic arms improve on natural design and provide a +10 bonus on Agility Tests requiring delicate manipulation.
+- [Best Craftsmanship](../qualities/craftsmanship.md) arms add a +10 bonus to Strength Tests using the arm and can be used to store small items such as pistol ammo clips inside concealed interior compartments.
 
 _Source: OW Core Rulebook, p. 205_
 
@@ -361,9 +361,9 @@ _Source: OW Core Rulebook, p. 205_
 
 Bionic arms are a common replacement, and Common models can mimic normal hand and arm functions, including dexterity and even sense of touch.
 
-- Poor craftsmanship versions are more cumbersome and visibly artificial; halve the owner’s Agility characteristic (rounded up) where matters of fine dexterity are involved. In addition, Weapon Skill and Ballistic Skill tests made when using the limb suffer a –5 penalty.
-- Good craftsmanship bionic arms improve on natural design and provide a +10 bonus on Agility tests requiring delicate manipulation.
-- Best craftsmanship bionic arms provide a +10 bonus on Agility tests requiring delicate manipulation and add a +10 bonus to Strength tests using the arm. They can be also used to store small items (such as pistol ammo clips) inside concealed interior compartments within the arm.
+- [Poor craftsmanship](../qualities/craftsmanship.md) versions are more cumbersome and visibly artificial; halve the owner’s Agility characteristic (rounded up) where matters of fine dexterity are involved. In addition, Weapon Skill and Ballistic Skill tests made when using the limb suffer a –5 penalty.
+- [Good craftsmanship](../qualities/craftsmanship.md) bionic arms improve on natural design and provide a +10 bonus on Agility tests requiring delicate manipulation.
+- [Best craftsmanship](../qualities/craftsmanship.md) bionic arms provide a +10 bonus on Agility tests requiring delicate manipulation and add a +10 bonus to Strength tests using the arm. They can be also used to store small items (such as pistol ammo clips) inside concealed interior compartments within the arm.
 
 _Source: DH2 Core Rulebook, p. 181_
 
@@ -401,8 +401,8 @@ _Source: DW Core Rulebook, p. 178_
 
 In the basic Common version, locomotion bionics are fully integrated into the hip with a spinal link and allow a Guardsman to walk, run, and climb at normal human levels.
 
-- Poor Craftsmanship models, however, are lumbering affairs that reduce a character’s movement rate by one, and when running the user must succeed on an Ordinary (+10) Agility Test or fall at the end of his movement.
-- Good Craftsmanship level artificial legs grant the owner the Sprint Talent and add a +20 bonus to Athletics Tests made to jump or leap.
+- [Poor Craftsmanship](../qualities/craftsmanship.md) models, however, are lumbering affairs that reduce a character’s movement rate by one, and when running the user must succeed on an Ordinary (+10) Agility Test or fall at the end of his movement.
+- [Good Craftsmanship](../qualities/craftsmanship.md) level artificial legs grant the owner the Sprint Talent and add a +20 bonus to Athletics Tests made to jump or leap.
 
 _Source: OW Core Rulebook, p. 206_
 
@@ -410,8 +410,8 @@ _Source: OW Core Rulebook, p. 206_
 
 These bionics are fully integrated into the hip with a spinal link, and Common versions allow the user to walk, run, and climb at normal human levels.
 
-- Poor craftsmanship models are lumbering affairs that reduce a character’s Movement rate by 1, and when running, the user must succeed on an Ordinary (+10) Agility test or fall Prone at the end of his movement.
-- Good craftsmanship bionic legs grant the owner the Sprint talent, and add a +20 bonus to Agility tests that he makes when attempting to jump or leap.
+- [Poor craftsmanship](../qualities/craftsmanship.md) models are lumbering affairs that reduce a character’s Movement rate by 1, and when running, the user must succeed on an Ordinary (+10) Agility test or fall Prone at the end of his movement.
+- [Good craftsmanship](../qualities/craftsmanship.md) bionic legs grant the owner the Sprint talent, and add a +20 bonus to Agility tests that he makes when attempting to jump or leap.
 
 _Source: DH2 Core Rulebook, p. 182_
 
@@ -423,7 +423,7 @@ _Source: DH2 Core Rulebook, p. 182_
 
 ### Description
 
-In the basic common version, locomotion bionics are fully integrated into the hip with spinal link and allow a Heretic to walk, run, and climb at human norm levels. Poor Craftsmanship models, however, are lumbering affairs that reduce a Heretic’s movement rate by one (rounding up), and when running the user must succeed on an Agility Test or fall at the end of his movement. Good Craftsmanship level artificial legs grant the owner the Sprint Talent and add a +20 bonus to Athletics Tests made to jump or leap.
+In the basic common version, locomotion bionics are fully integrated into the hip with spinal link and allow a Heretic to walk, run, and climb at human norm levels. [Poor Craftsmanship](../qualities/craftsmanship.md) models, however, are lumbering affairs that reduce a Heretic’s movement rate by one (rounding up), and when running the user must succeed on an Agility Test or fall at the end of his movement. Good Craftsmanship level artificial legs grant the owner the Sprint Talent and add a +20 bonus to Athletics Tests made to jump or leap.
 
 _Source: BC Core Rulebook, p. 190 (described under “Bionic Legs”)_
 
@@ -493,7 +493,7 @@ _Source: DW Core Rulebook, p. 179_
 
 #### Black Crusade
 
-Bionic respiratory systems are often a must due to damage caused by the often exceedingly toxic atmospheres to be found in many settings. Common Craftsmanship bionic lungs and implanted respiratory systems allow the user to breathe as normal and gain a +20 bonus to Toughness Tests made to resist airborne toxins and gas weapons. Poor bionic lungs offer the same benefits as the Common system, but require louder mechanical filtration systems and users suffer a –20 penalty to all Silent Move checks. They are also overall less effective in blood oxygenatation and all tests involving strenuous physical activity are increased by one level of difficulty. Good bionic lungs count as a full life support system, so if for any reason the user’s own respiratory system fails, his bionic lungs will keep his blood oxygenated. These systems are generally unnoticeable when designed to be so.
+Bionic respiratory systems are often a must due to damage caused by the often exceedingly toxic atmospheres to be found in many settings. [Common Craftsmanship](../qualities/craftsmanship.md) bionic lungs and implanted respiratory systems allow the user to breathe as normal and gain a +20 bonus to Toughness Tests made to resist airborne toxins and gas weapons. Poor bionic lungs offer the same benefits as the Common system, but require louder mechanical filtration systems and users suffer a –20 penalty to all Silent Move checks. They are also overall less effective in blood oxygenatation and all tests involving strenuous physical activity are increased by one level of difficulty. Good bionic lungs count as a full life support system, so if for any reason the user’s own respiratory system fails, his bionic lungs will keep his blood oxygenated. These systems are generally unnoticeable when designed to be so.
 
 _Source: BC Core Rulebook, p. 190_
 
@@ -562,7 +562,7 @@ _Source: RT Into the Storm, p. 142_
 
 ### Description
 
-Long, thin blades sprout from one of the Heretic’s hands, razor sharp and useful as scalpels or cutting weapons. The hand must be completely rebuilt to accommodate this, and most versions feature long, spindly fingers that can extend past the blades to allow for dextrous tasks. The full appearance is decidedly unpleasant and even downright sinister. The blade-tines grant the Heretic +5 to Medicae Tests, +5 to Interrogation Tests, and can be used as a melee weapon in close combat, dealing 1d5+2 (plus Strength Bonus) Damage with a Penetration of 2. Good Craftsmanship versions can vibrate the blades at high frequencies, increasing the cutting power. The weapons gain the Tearing Trait. Best Craftsmanship versions also include drug producing bio-mechanical glands, with thin tubules to carry the venomous liquids to small openings underneath the blades. This grants the weapons the Toxic (0) Quality. Poor Craftsmanship versions only deal 1d5 plus Strength Bonus Damage without any Penetration.
+Long, thin blades sprout from one of the Heretic’s hands, razor sharp and useful as scalpels or cutting weapons. The hand must be completely rebuilt to accommodate this, and most versions feature long, spindly fingers that can extend past the blades to allow for dextrous tasks. The full appearance is decidedly unpleasant and even downright sinister. The blade-tines grant the Heretic +5 to Medicae Tests, +5 to Interrogation Tests, and can be used as a melee weapon in close combat, dealing 1d5+2 (plus Strength Bonus) Damage with a Penetration of 2. [Good Craftsmanship](../qualities/craftsmanship.md) versions can vibrate the blades at high frequencies, increasing the cutting power. The weapons gain the Tearing Trait. Best Craftsmanship versions also include drug producing bio-mechanical glands, with thin tubules to carry the venomous liquids to small openings underneath the blades. This grants the weapons the [Toxic](../qualities/toxic-quality.md) (0) Quality. Poor Craftsmanship versions only deal 1d5 plus Strength Bonus Damage without any Penetration.
 
 _Source: BC Core Rulebook, p. 191_
 
@@ -657,7 +657,7 @@ _Source: BC Core Rulebook, p. 191_
 
 ### Description
 
-Using a pre-existing bionic arm, a pistol or a short, singlehanded melee weapon can be modified and implanted as a concealed device. Weapons concealed in this fashion can be deployed and readied as a Half Action. Poor: The bionic weapon functions as normal, but gains the Unreliable Quality. In addition, the weapon cannot be removed with a Disarm, and locating the weapon requires a detailed inspection or a successful auspex scan. Common: As Poor, but the weapon loses the Unreliable Quality. Good: As Common, but the weapon functions as being best craftsmanship. Disadvantage: Any catastrophic Jam or Overheat automatically disables the limb in question as well as the weapon.
+Using a pre-existing bionic arm, a pistol or a short, singlehanded melee weapon can be modified and implanted as a concealed device. Weapons concealed in this fashion can be deployed and readied as a Half Action. Poor: The bionic weapon functions as normal, but gains the [Unreliable](../qualities/unreliable-quality.md) Quality. In addition, the weapon cannot be removed with a Disarm, and locating the weapon requires a detailed inspection or a successful auspex scan. Common: As Poor, but the weapon loses the [Unreliable](../qualities/unreliable-quality.md) Quality. Good: As Common, but the weapon functions as being best craftsmanship. Disadvantage: Any catastrophic Jam or Overheat automatically disables the limb in question as well as the weapon.
 
 _Source: DH1 The Inquisitor's Handbook, p. 139 (described under “Concealed Weapon Bionic”)_
 
@@ -669,7 +669,7 @@ _Source: DH1 The Inquisitor's Handbook, p. 139 (described under “Concealed Wea
 
 ### Description
 
-Using a pre-existing bionic arm, a pistol or a short, singlehanded melee weapon can be modified and implanted as a concealed device. Weapons concealed in this fashion can be deployed and readied as a Half Action. Poor: The bionic weapon functions as normal, but gains the Unreliable Quality. In addition, the weapon cannot be removed with a Disarm, and locating the weapon requires a detailed inspection or a successful auspex scan. Common: As Poor, but the weapon loses the Unreliable Quality. Good: As Common, but the weapon functions as being best craftsmanship. Disadvantage: Any catastrophic Jam or Overheat automatically disables the limb in question as well as the weapon.
+Using a pre-existing bionic arm, a pistol or a short, singlehanded melee weapon can be modified and implanted as a concealed device. Weapons concealed in this fashion can be deployed and readied as a Half Action. Poor: The bionic weapon functions as normal, but gains the [Unreliable](../qualities/unreliable-quality.md) Quality. In addition, the weapon cannot be removed with a Disarm, and locating the weapon requires a detailed inspection or a successful auspex scan. Common: As Poor, but the weapon loses the [Unreliable](../qualities/unreliable-quality.md) Quality. Good: As Common, but the weapon functions as being best craftsmanship. Disadvantage: Any catastrophic Jam or Overheat automatically disables the limb in question as well as the weapon.
 
 _Source: DH1 The Inquisitor's Handbook, p. 139 (described under “Concealed Weapon Bionic”)_
 
@@ -681,7 +681,7 @@ _Source: DH1 The Inquisitor's Handbook, p. 139 (described under “Concealed Wea
 
 ### Description
 
-Using a pre-existing bionic arm, a pistol or a short, singlehanded melee weapon can be modified and implanted as a concealed device. Weapons concealed in this fashion can be deployed and readied as a Half Action. Poor: The bionic weapon functions as normal, but gains the Unreliable Quality. In addition, the weapon cannot be removed with a Disarm, and locating the weapon requires a detailed inspection or a successful auspex scan. Common: As Poor, but the weapon loses the Unreliable Quality. Good: As Common, but the weapon functions as being best craftsmanship. Disadvantage: Any catastrophic Jam or Overheat automatically disables the limb in question as well as the weapon.
+Using a pre-existing bionic arm, a pistol or a short, singlehanded melee weapon can be modified and implanted as a concealed device. Weapons concealed in this fashion can be deployed and readied as a Half Action. Poor: The bionic weapon functions as normal, but gains the [Unreliable](../qualities/unreliable-quality.md) Quality. In addition, the weapon cannot be removed with a Disarm, and locating the weapon requires a detailed inspection or a successful auspex scan. Common: As Poor, but the weapon loses the [Unreliable](../qualities/unreliable-quality.md) Quality. Good: As Common, but the weapon functions as being best craftsmanship. Disadvantage: Any catastrophic Jam or Overheat automatically disables the limb in question as well as the weapon.
 
 _Source: DH1 The Inquisitor's Handbook, p. 139 (described under “Concealed Weapon Bionic”)_
 
@@ -712,7 +712,7 @@ Same text in: RT Core Rulebook p. 150.
 
 ### Description
 
-Inserted just beneath the skin, Cranial Armour adds an extra level of protection that could be the difference between life and death. Cranial Armour adds +1 to any armour on the head, stacking with other types of armour as well as Talents that provide Armour Points (such as The Flesh is Weak). Poor-Quality Cranial Armour is crude and obvious, permanently reducing the user’s Fellowship by 1d10. Good-Craftsmanship Cranial Armour adds an additional +1 (for a total of +2)Armour to the head.
+Inserted just beneath the skin, Cranial Armour adds an extra level of protection that could be the difference between life and death. Cranial Armour adds +1 to any armour on the head, stacking with other types of armour as well as Talents that provide Armour Points (such as The Flesh is Weak). Poor-Quality Cranial Armour is crude and obvious, permanently reducing the user’s Fellowship by 1d10. [Good-Craftsmanship](../qualities/craftsmanship.md) Cranial Armour adds an additional +1 (for a total of +2)Armour to the head.
 
 _Source: DH1 The Lost Dataslate (The Lathe Worlds Companion), p. 10_
 
@@ -724,7 +724,7 @@ _Source: RT Core Rulebook, p. 150_
 
 #### Black Crusade
 
-Microstrips of plasteel are bonded directly to the skull in subdermal layers, allowing for extra protection against head injury. Common Craftsmanship armour grants the user one extra Armour Point in the head location. Poor versions do the same, but permanently reduce the wearer’s Intelligence Characteristic by one due to the screws driven into the skull. Good Craftsmanship armour grants +1 AP and also subtract one from any Critical Effects to the head
+Microstrips of plasteel are bonded directly to the skull in subdermal layers, allowing for extra protection against head injury. [Common Craftsmanship](../qualities/craftsmanship.md) armour grants the user one extra Armour Point in the head location. Poor versions do the same, but permanently reduce the wearer’s Intelligence Characteristic by one due to the screws driven into the skull. Good Craftsmanship armour grants +1 AP and also subtract one from any Critical Effects to the head
 
 _Source: BC Core Rulebook, p. 191_
 
@@ -770,7 +770,7 @@ _Source: DW Core Rulebook, p. 179_
 
 #### Black Crusade
 
-Most human senses can be artificially duplicated, allowing radiation ruined eyes or eardrums ruptured by concussion blasts to be replaced. Some Heretics even attempt to improve on their natural abilities or create new ones via these artificial implants, to further delve into new realms of sensation. Common systems are usually obviously artificial and often oversized (especially optical implants) but duplicate the approximate human range of senses adequately with no further game effects. Poor cybernetic senses are inferior to base humanity’s level, often with static in the hearing, failures in colour vision, or taste buds that make everything taste like cloth. Users must take a –20 penalty to tests made involving the cybernetic sense. Good Craftsmanship implants grant the Heightened Senses Talent for that particular sense, and a +20 bonus to tests made to resist attacks on the sense itself (such as deafening noises or blinding flashes). Basic and advanced cyber-eyes may also incorporate telescopic sights (counting as a telescopic sight, see page 170 for more details), a full photo-visor, and/or a system allowing the Dark Sight trait (see page 140). Likewise basic or advanced cybernetic hearing may also include an internal micro-bead system. Each of these “extra” upgrades counts as a separate implant for the purposes of acquisition.
+Most human senses can be artificially duplicated, allowing radiation ruined eyes or eardrums ruptured by concussion blasts to be replaced. Some Heretics even attempt to improve on their natural abilities or create new ones via these artificial implants, to further delve into new realms of sensation. Common systems are usually obviously artificial and often oversized (especially optical implants) but duplicate the approximate human range of senses adequately with no further game effects. Poor cybernetic senses are inferior to base humanity’s level, often with static in the hearing, failures in colour vision, or taste buds that make everything taste like cloth. Users must take a –20 penalty to tests made involving the cybernetic sense. [Good Craftsmanship](../qualities/craftsmanship.md) implants grant the Heightened Senses Talent for that particular sense, and a +20 bonus to tests made to resist attacks on the sense itself (such as deafening noises or blinding flashes). Basic and advanced cyber-eyes may also incorporate telescopic sights (counting as a telescopic sight, see page 170 for more details), a full photo-visor, and/or a system allowing the Dark Sight trait (see page 140). Likewise basic or advanced cybernetic hearing may also include an internal micro-bead system. Each of these “extra” upgrades counts as a separate implant for the purposes of acquisition.
 
 _Source: BC Core Rulebook, p. 191_
 
@@ -830,14 +830,14 @@ _Source: BC Core Rulebook, p. 192_
 
 Designed as a more heavy-duty replacement for standard internal power units, the Enhanced Potentia Coil can be taxed at a far greater level in order to enhance the many abilities common to members of the Machine Cult. Installation of an Enhanced Potentia Coil involves difficult and invasive surgery, and thus the time taken to add the Enhanced Potentia Coil is 1d5+1 weeks. Poor-Quality Enhanced Potentia Coils leave the user with a noticeably hunched form, permanently reducing their Agility by 1d10. An Enhanced Potentia Coil can be used for all of the following benefits:
 
-- Luminen Blast/Luminen Flare: Gain +1d10 Damage, a Penetration value equal to the user’s Willpower Bonus, and the Shocking Quality.
-- Luminen Shock/Luminen Surge: Gain a Penetration value equal to the user’s Willpower Bonus as well as the Shocking and Tearing Qualities.
+- Luminen Blast/Luminen Flare: Gain +1d10 Damage, a Penetration value equal to the user’s Willpower Bonus, and the [Shocking](../qualities/shocking-quality.md) Quality.
+- Luminen Shock/Luminen Surge: Gain a Penetration value equal to the user’s Willpower Bonus as well as the [Shocking](../qualities/shocking-quality.md) and [Tearing](../qualities/tearing-quality.md) Qualities.
 - Luminen Shield/Luminen Barrier: Can be activated as a Reaction.
 - Luminen Charge: Tests are 2 steps easier (i.e. Hard (–20) Test becomes a Challenging (+0) Test).
 - Maglev Grace/Maglev Transcendence: Maintaining these abilities becomes a Free Action. Maglev Grace can be performed once every 6 hours. Maglev Transcendence can be performed twice every 6 hours.
 - Electrical Succour: Takes half a minute to conduct and becomes an Easy (+30) Toughness Test.
 - Ferric Lure/Ferric Summons: Become Free Actions.
-- Integrated Weapon: The weapon gains the Reliable Weapon Quality.
+- Integrated Weapon: The weapon gains the [Reliable](../qualities/reliable-quality.md) Weapon Quality.
 
 _Source: DH1 The Lathe Worlds, p. 67_
 
@@ -923,7 +923,7 @@ _Source: DH1 The Inquisitor's Handbook, p. 139 (described under “Hermetic Infu
 
 ### Description
 
-A character with a cybernetic limb such as a bionic arm that does not already have a weapon installed in it can have an inbuilt weapon installed in the limb. If the inbuilt power blade is of Best Craftsmanship, then it is concealed within the bionic limb when not active. Observers must pass a Hard (–20) Scrutiny Test to notice it when searching for concealed weapons. The inbuilt blade counts as a Low-Tech Weapon and has the following profile: Melee; 1d10 R; Balanced. The inbuilt blade is a part of the cybernetic limb, and does not count as a separate cybernetic system. If the cybernetic limb becomes unpowered for any reason, the mechanism controlling the blade also becomes unpowered.
+A character with a cybernetic limb such as a bionic arm that does not already have a weapon installed in it can have an inbuilt weapon installed in the limb. If the inbuilt power blade is of [Best Craftsmanship](../qualities/craftsmanship.md), then it is concealed within the bionic limb when not active. Observers must pass a Hard (–20) Scrutiny Test to notice it when searching for concealed weapons. The inbuilt blade counts as a Low-Tech Weapon and has the following profile: Melee; 1d10 R; Balanced. The inbuilt blade is a part of the cybernetic limb, and does not count as a separate cybernetic system. If the cybernetic limb becomes unpowered for any reason, the mechanism controlling the blade also becomes unpowered.
 
 _Source: OW Hammer of the Emperor, p. 127_
 
@@ -935,7 +935,7 @@ _Source: OW Hammer of the Emperor, p. 127_
 
 ### Description
 
-A character with a cybernetic limb such as a bionic arm that does not already have a weapon installed in it can have an inbuilt weapon installed in the limb. An inbuilt weapon can be any Pistolclass weapon with the Compact Upgrade. If the inbuilt pistol is of Best Craftsmanship, then it is concealed within the bionic limb when not active. Observers must pass a Hard (–20) Scrutiny Test to notice it when searching for concealed weapons. The inbuilt pistol is a part of the cybernetic limb, and does not count as a separate cybernetic system. If the cybernetic limb becomes unpowered for any reason, the mechanism controlling the pistol also becomes unpowered. An inbuilt pistol has the same profile as the weapon normally would, but its Clip Size is halved. An inbuilt pistol cannot fire if separated from the cybernetic appendage. The Availability of an inbuilt pistol is the same as that of the normal version of the weapon.
+A character with a cybernetic limb such as a bionic arm that does not already have a weapon installed in it can have an inbuilt weapon installed in the limb. An inbuilt weapon can be any Pistolclass weapon with the Compact Upgrade. If the inbuilt pistol is of [Best Craftsmanship](../qualities/craftsmanship.md), then it is concealed within the bionic limb when not active. Observers must pass a Hard (–20) Scrutiny Test to notice it when searching for concealed weapons. The inbuilt pistol is a part of the cybernetic limb, and does not count as a separate cybernetic system. If the cybernetic limb becomes unpowered for any reason, the mechanism controlling the pistol also becomes unpowered. An inbuilt pistol has the same profile as the weapon normally would, but its Clip Size is halved. An inbuilt pistol cannot fire if separated from the cybernetic appendage. The Availability of an inbuilt pistol is the same as that of the normal version of the weapon.
 
 _Source: OW Hammer of the Emperor, p. 127_
 
@@ -987,7 +987,7 @@ _Source: RT Hostile Acquisitions, p. 70_
 
 ### Description
 
-Mounted inside the forearm is a long blade, which can spring from a skin vent along the back of the hand to act as a shortsword or dagger, an ideal surprise for a foe who believes an individual unarmed. In some versions, the entire hand is augmetic, folding to form a hilt for the revealed blade. The internal blade has the same characteristics as a monoknife, and may gain any weapon upgrades appropriate for its type. Some rare internal blades are power weapons or possess internal reservoirs of poison with which to coat the blade. Good craftmanship Internal Blades possess the Toxic Quality, while Best craftmanship Internal Blades gain +2 damage, +2 Pen, and the Power Field Quality.
+Mounted inside the forearm is a long blade, which can spring from a skin vent along the back of the hand to act as a shortsword or dagger, an ideal surprise for a foe who believes an individual unarmed. In some versions, the entire hand is augmetic, folding to form a hilt for the revealed blade. The internal blade has the same characteristics as a monoknife, and may gain any weapon upgrades appropriate for its type. Some rare internal blades are power weapons or possess internal reservoirs of poison with which to coat the blade. Good craftmanship Internal Blades possess the [Toxic](../qualities/toxic-quality.md) Quality, while Best craftmanship Internal Blades gain +2 damage, +2 Pen, and the [Power Field](../qualities/power-field-quality.md) Quality.
 
 _Source: RT Into the Storm, p. 142_
 
@@ -1093,7 +1093,7 @@ The Guardsman’s internal energies, either through biological or artificial sou
 - Challenging (+0): Weapon Charge Pack, Data-Slate, Bridge Terminal
 - Difficult (–10): Shuttle electronics, Servo-Skull
 - Hard (–20): Lascannon Charge Pack, Servitor, Bridge Hololith
-- Very Hard (–30): Cogitator Core, Reactor Machine Spirit, Xenos Technology The device can also be used offensively, however it requires Talents to use properly (see page 136). Only a Player Character with Mechanicus Implants Trait (see page 156) may use this device. Poor Craftsmanship variants impose a –10 penalty to all Toughness Tests made to use them. Good Craftsmanship variants grant a +10 bonus to all Toughness Tests made to use them.
+- Very Hard (–30): Cogitator Core, Reactor Machine Spirit, Xenos Technology The device can also be used offensively, however it requires Talents to use properly (see page 136). Only a Player Character with Mechanicus Implants Trait (see page 156) may use this device. [Poor Craftsmanship](../qualities/craftsmanship.md) variants impose a –10 penalty to all Toughness Tests made to use them. Good Craftsmanship variants grant a +10 bonus to all Toughness Tests made to use them.
 
 _Source: OW Core Rulebook, p. 208_
 
@@ -1105,7 +1105,7 @@ This implanted energy source charges internal capacitors, allowing the character
 - Challenging (+0): Lasgun charge pack, dataslate
 - Difficult (–10): Shuttle launch systems, servo-skull
 - Hard (–20): Lascannon charge pack, servitor
-- Very Hard (–30): Cogitator core, xenos technology The device can also be used offensively, but requires talents to use properly as described in Chapter IV: Talents & Traits. Only an Acolyte with the Mechanicus Implants trait (see page 137) may use this device. Poor craftsmanship variants impose a –10 penalty to all Toughness tests made to use them. Good craftsmanship variants grant a +10 bonus to all Toughness tests made to use them.
+- Very Hard (–30): Cogitator core, xenos technology The device can also be used offensively, but requires talents to use properly as described in Chapter IV: Talents & Traits. Only an Acolyte with the Mechanicus Implants trait (see page 137) may use this device. [Poor craftsmanship](../qualities/craftsmanship.md) variants impose a –10 penalty to all Toughness tests made to use them. Good craftsmanship variants grant a +10 bonus to all Toughness tests made to use them.
 
 _Source: DH2 Core Rulebook, p. 184_
 
@@ -1190,7 +1190,7 @@ _Source: DH2 Core Rulebook, p. 184_
 
 ### Description
 
-This process is used either by the truly fanatical or the devastatingly injured, the user’s body is rebuilt with interlaced bionic replacements, augmenting and supporting the biological systems. Now almost as much metal as flesh, the Heretic gains the Machine Trait (see page 141) with Armour points equal to the number of times this replacement upgrade is acquired. When taken multiple times, note the number, as in “Mechanicus Assimilation 3” when taken three times. There are no Poor Craftsmanship versions of cybernetic, and Good and Best Craftsmanship versions simply make the upgrade less noticeable. Hereteks count this upgrade as Rare, as opposed to Extremely Rare.
+This process is used either by the truly fanatical or the devastatingly injured, the user’s body is rebuilt with interlaced bionic replacements, augmenting and supporting the biological systems. Now almost as much metal as flesh, the Heretic gains the Machine Trait (see page 141) with Armour points equal to the number of times this replacement upgrade is acquired. When taken multiple times, note the number, as in “Mechanicus Assimilation 3” when taken three times. There are no [Poor Craftsmanship](../qualities/craftsmanship.md) versions of cybernetic, and Good and Best Craftsmanship versions simply make the upgrade less noticeable. Hereteks count this upgrade as Rare, as opposed to Extremely Rare.
 
 _Source: BC Core Rulebook, p. 190_
 
@@ -1382,7 +1382,7 @@ _Source: BC Core Rulebook, p. 194_
 
 ### Description
 
-More specialised than regular cybernetic senses, an ocular sight typically replaces one eye with a system carefully calibrated for use with ballistic weapons. Cybernetic sights are particularly valuable for sharpshooters who are expected to operate multiple different weapons in the course of their duties rather than a single rifle or other firearm with which they intimately familiar. An ocular sight is an implant that grants the same benefits as a cybernetic eye (see cybernetic senses on page 206 of the Only War Core Rulebook). Until it is activated, this is the only mechanical benefit it provides. A character with an ocular sight can activate (or deactivate) its combat mode as a Half Action. When he does, he gains the Unnatural Ballistic Skill (1) Trait (or the Unnatural Ballistic Skill (2) Trait if the cybernetic sight is of Best Craftsmanship) but suffers a –20 penalty to Awareness Tests while it is active as his vision tunnels in to focus on his targets. Further, while it is active, he cannot benefit from any sight attached to his gun.
+More specialised than regular cybernetic senses, an ocular sight typically replaces one eye with a system carefully calibrated for use with ballistic weapons. Cybernetic sights are particularly valuable for sharpshooters who are expected to operate multiple different weapons in the course of their duties rather than a single rifle or other firearm with which they intimately familiar. An ocular sight is an implant that grants the same benefits as a cybernetic eye (see cybernetic senses on page 206 of the Only War Core Rulebook). Until it is activated, this is the only mechanical benefit it provides. A character with an ocular sight can activate (or deactivate) its combat mode as a Half Action. When he does, he gains the Unnatural Ballistic Skill (1) Trait (or the Unnatural Ballistic Skill (2) Trait if the cybernetic sight is of [Best Craftsmanship](../qualities/craftsmanship.md)) but suffers a –20 penalty to Awareness Tests while it is active as his vision tunnels in to focus on his targets. Further, while it is active, he cannot benefit from any sight attached to his gun.
 
 _Source: OW Hammer of the Emperor, p. 127_
 
@@ -1529,13 +1529,13 @@ _Source: DH2 Core Rulebook, p. 186_
 
 ### Description
 
-Utilised by the renegade Mechanicus Hereteks, these massive manipulators contain powerful crushing pincers designed for field repairs but also useful in combat as well. Each is integrated into the user’s armour to offset the heavy weight and power requirements. A Servo-Arm can extend up to 1.5m from its shoulder or back mounting and has a fixed Strength value of 75 with Unnatural Strength (+7) – the user always uses this, no matter his own Strength or any other factors. The powerful mandibles allow him to lift heavy objects or tether himself to a suitable anchor as a Free Action. Against Imperial foes, a servo-arm is as mighty in battle as it is useful in repairs. The Heretic may strike with it as his Reaction for the round or use it to make a Standard Attack (so long as it is only used once per round). It hits using his Weapon Skill, dealing 2d10+14 Impact Damage with Pen 10. Exceptional Craftsmanship from Heretek artisans (Best Craftsmanship versions) can improve the model, increasing the Strength to 85 (increasing Damage to 2d10+15) and granting +10 to any Grapple Tests. A Heretic must have the appropriate Mechadendrite Use Talent to operate this implant.
+Utilised by the renegade Mechanicus Hereteks, these massive manipulators contain powerful crushing pincers designed for field repairs but also useful in combat as well. Each is integrated into the user’s armour to offset the heavy weight and power requirements. A Servo-Arm can extend up to 1.5m from its shoulder or back mounting and has a fixed Strength value of 75 with Unnatural Strength (+7) – the user always uses this, no matter his own Strength or any other factors. The powerful mandibles allow him to lift heavy objects or tether himself to a suitable anchor as a Free Action. Against Imperial foes, a servo-arm is as mighty in battle as it is useful in repairs. The Heretic may strike with it as his Reaction for the round or use it to make a Standard Attack (so long as it is only used once per round). It hits using his Weapon Skill, dealing 2d10+14 Impact Damage with Pen 10. [Exceptional Craftsmanship](../qualities/craftsmanship.md) from Heretek artisans (Best Craftsmanship versions) can improve the model, increasing the Strength to 85 (increasing Damage to 2d10+15) and granting +10 to any Grapple Tests. A Heretic must have the appropriate Mechadendrite Use Talent to operate this implant.
 
 _Source: BC Core Rulebook, p. 194_
 
 #### Only War
 
-Enginseers must often operate under less-than-optimal conditions, in the thick of battle and far from a proper machine temple. While Enginseers are often assisted by servitors, many find it beneficial to be as prepared as possible for any eventuality. A servo-arm allows a lone Tech-Priest to fulfil the functions of an entire repair bay, allowing him to even lift a Chimera armoured transport on its side so as to repair a broken tread link. A properly constructed and implanted servo-arm has stabilization and support systems running throughout the Enginseer’s body, allowing him to achieve such feats without harming himself in the process. A servo-arm can extend up to 1.5 m from its shoulder or back mounting and has a fixed Strength value of 75 with the Unnatural Strength (7) Trait—the servo-arm always uses this value, regardless of the character’s Strength Characteristic or Talents. Though incapable of fine manipulation, the servoarm’s powerful claw can be used to lift heavy objects or tether the user to a suitable anchor as a Free Action. In combat, the character can use the servo-arm to make a Standard Attack Action or strike with it as his Reaction for the Round (so long as he only uses it once per Round). A servo-arm has the following profile: Melee; 2d10+14 I; Pen 10; Unwieldy. Best Craftsmanship servo-arms have a Strength of 85 with the Unnatural Strength (7) Trait (increasing Damage to 2d10+15). To use an installed servo-arm, a character must have the Mechadendrite Use (Utility) Talent. To use it as a weapon, a character must also have the Mechadendrite Use (Weapon) Talent.
+Enginseers must often operate under less-than-optimal conditions, in the thick of battle and far from a proper machine temple. While Enginseers are often assisted by servitors, many find it beneficial to be as prepared as possible for any eventuality. A servo-arm allows a lone Tech-Priest to fulfil the functions of an entire repair bay, allowing him to even lift a Chimera armoured transport on its side so as to repair a broken tread link. A properly constructed and implanted servo-arm has stabilization and support systems running throughout the Enginseer’s body, allowing him to achieve such feats without harming himself in the process. A servo-arm can extend up to 1.5 m from its shoulder or back mounting and has a fixed Strength value of 75 with the Unnatural Strength (7) Trait—the servo-arm always uses this value, regardless of the character’s Strength Characteristic or Talents. Though incapable of fine manipulation, the servoarm’s powerful claw can be used to lift heavy objects or tether the user to a suitable anchor as a Free Action. In combat, the character can use the servo-arm to make a Standard Attack Action or strike with it as his Reaction for the Round (so long as he only uses it once per Round). A servo-arm has the following profile: Melee; 2d10+14 I; Pen 10; Unwieldy. [Best Craftsmanship](../qualities/craftsmanship.md) servo-arms have a Strength of 85 with the Unnatural Strength (7) Trait (increasing Damage to 2d10+15). To use an installed servo-arm, a character must have the Mechadendrite Use (Utility) Talent. To use it as a weapon, a character must also have the Mechadendrite Use (Weapon) Talent.
 
 _Source: OW Hammer of the Emperor, p. 127_
 
@@ -1548,7 +1548,7 @@ _Source: OW Hammer of the Emperor, p. 127_
 
 ### Description
 
-A large number of Mechanicum technologies, such as Manipulator Mechadendrites and Servo-Arms, are designed for a specific practical purpose; whatever use they have as a weapon is often secondary and incidental. The Servo-Claw is the opposite, a form of Mechadendrite designed purely for its combat applications that can also be used as a makeshift tool. Consisting of tightly wound bundles of synthetic muscle fibres contained within a small metal framework, the Servo-Claw ends in a sharp, serrated claw that can cut through armour and snap bones with remarkable ease, leaving the user’s hands free for other matters. A Servo-Claw is usually mounted at waist height, as not to interfere with the movement of the arms or any other Mechadendrites. It can be used to make any normal Attack Action as if it were a regular Melee weapon, or can be used to make a Standard Attack as a Reaction (but never both in the same Round). This attack is made with the user’s Weapon Skill, and deals 1d10+10 Rending Damage with a Penetration of 4 and the Tearing Quality. The servo-claw never adds the Strength of the user to its Damage. It can be used to grip and lift objects using its Strength of 50 and Unnatural Strength (x2) Trait, and can be used as a makeshift Manipulator Mechadendrite, with a –10 penalty to all associated Tests. The Mechadendrite Use (Manipulator) Talent applies to this Mechadendrite.
+A large number of Mechanicum technologies, such as Manipulator Mechadendrites and Servo-Arms, are designed for a specific practical purpose; whatever use they have as a weapon is often secondary and incidental. The Servo-Claw is the opposite, a form of Mechadendrite designed purely for its combat applications that can also be used as a makeshift tool. Consisting of tightly wound bundles of synthetic muscle fibres contained within a small metal framework, the Servo-Claw ends in a sharp, serrated claw that can cut through armour and snap bones with remarkable ease, leaving the user’s hands free for other matters. A Servo-Claw is usually mounted at waist height, as not to interfere with the movement of the arms or any other Mechadendrites. It can be used to make any normal Attack Action as if it were a regular Melee weapon, or can be used to make a Standard Attack as a Reaction (but never both in the same Round). This attack is made with the user’s Weapon Skill, and deals 1d10+10 Rending Damage with a Penetration of 4 and the [Tearing](../qualities/tearing-quality.md) Quality. The servo-claw never adds the Strength of the user to its Damage. It can be used to grip and lift objects using its Strength of 50 and Unnatural Strength (x2) Trait, and can be used as a makeshift Manipulator Mechadendrite, with a –10 penalty to all associated Tests. The Mechadendrite Use (Manipulator) Talent applies to this Mechadendrite.
 
 _Source: DH1 The Lathe Worlds, p. 68_
 
@@ -1566,7 +1566,7 @@ _Source: OW Shield of Humanity, p. 132_
 
 ### Description
 
-Crude bionic limbs fitted with heavy industrial tools are common in the depths of hive cities, forced upon heavy bond-labourers and other unfortunates for whom normal tools are insufficient. These tools are often repurposed into crude weapons and used in brutal pit-fights. A servo-limb is a bionic arm with no hand, and consequently cannot be used for fine manipulation or any task that requires holding an object with that hand (or, for that matter, both hands). The heavy tool—most commonly a buzz-saw, pneumo-hammer, rock-drill, a set of monoshears, a chainsaw or other dangerous object—is in all cases a melee weapon dealing 1d10+4 damage (damage type is Rending or Impact, as appropriate for the tool, chosen at the time of implantation), with a Pen of 2 and the Tearing and Unbalanced Qualities.
+Crude bionic limbs fitted with heavy industrial tools are common in the depths of hive cities, forced upon heavy bond-labourers and other unfortunates for whom normal tools are insufficient. These tools are often repurposed into crude weapons and used in brutal pit-fights. A servo-limb is a bionic arm with no hand, and consequently cannot be used for fine manipulation or any task that requires holding an object with that hand (or, for that matter, both hands). The heavy tool—most commonly a buzz-saw, pneumo-hammer, rock-drill, a set of monoshears, a chainsaw or other dangerous object—is in all cases a melee weapon dealing 1d10+4 damage (damage type is Rending or Impact, as appropriate for the tool, chosen at the time of implantation), with a Pen of 2 and the [Tearing](../qualities/tearing-quality.md) and [Unbalanced](../qualities/unbalanced-quality.md) Qualities.
 
 _Source: RT Hostile Acquisitions, p. 69_
 
@@ -1612,7 +1612,7 @@ _Source: DH2 Core Rulebook, p. 186_
 
 ### Description
 
-Vat-grown muscle tissue, hyperdense and augmented with flakweave, is implanted into existing muscle groups to increased their strength. Users gain a +1 to their Strength Bonus for a normal implantation. Best-Craftsmanship grafts will grant the Unnatural Strength (x2) Trait but also impose a –10 penalty to any Agility Tests due to the misshapen nature of the body.
+Vat-grown muscle tissue, hyperdense and augmented with flakweave, is implanted into existing muscle groups to increased their strength. Users gain a +1 to their Strength Bonus for a normal implantation. [Best-Craftsmanship](../qualities/craftsmanship.md) grafts will grant the Unnatural Strength (x2) Trait but also impose a –10 penalty to any Agility Tests due to the misshapen nature of the body.
 
 _Source: RT Core Rulebook, p. 152_
 
@@ -1626,7 +1626,7 @@ _Source: RT Core Rulebook, p. 152_
 
 ### Description
 
-Ropey strands of vat-grown muscle tissue, thick with slurried nutrients and laced with flakweave, are woven into existing muscle groups granting increased strength of varying levels. Heretics gain Unnatural Strength 1; Best Craftsmanship grafts grant Unnatural Strength 4 but also impose a -10 to any Agility Tests due to the newly misshapen and unnatural body shape.
+Ropey strands of vat-grown muscle tissue, thick with slurried nutrients and laced with flakweave, are woven into existing muscle groups granting increased strength of varying levels. Heretics gain Unnatural Strength 1; [Best Craftsmanship](../qualities/craftsmanship.md) grafts grant Unnatural Strength 4 but also impose a -10 to any Agility Tests due to the newly misshapen and unnatural body shape.
 
 _Source: BC Core Rulebook, p. 194_
 
@@ -1634,7 +1634,7 @@ Same text in: OW Core Rulebook p. 210.
 
 #### Dark Heresy (2nd ed.)
 
-Ropey strands of vat-grown muscle tissue, thick with slurried nutrients and laced with flakweave, are woven into existing muscle groups, granting increased strength of varying levels. This implant grants the Unnatural Strength (1) trait; Best craftsmanship grafts instead grant the Unnatural Strength (4) trait but also impose a –10 penalty on Agility tests due to the newly misshapen and unnatural body form.
+Ropey strands of vat-grown muscle tissue, thick with slurried nutrients and laced with flakweave, are woven into existing muscle groups, granting increased strength of varying levels. This implant grants the Unnatural Strength (1) trait; [Best craftsmanship](../qualities/craftsmanship.md) grafts instead grant the Unnatural Strength (4) trait but also impose a –10 penalty on Agility tests due to the newly misshapen and unnatural body form.
 
 _Source: DH2 Core Rulebook, p. 186_
 
@@ -1646,7 +1646,7 @@ _Source: DH2 Core Rulebook, p. 186_
 
 ### Description
 
-This dense vat-grown muscle tissue is augmented with flakweave and once implanted into existing muscle tissue increases the user’s strength substantially. Users gain a +1 to their Strength Bonus for a normal implantation. Good-Craftsmanship grafts grant the Unnatural Strength (x2) Trait, but also impose a –10 penalty to any Agility Tests the user attempts to make due to the misshapen nature of his body.
+This dense vat-grown muscle tissue is augmented with flakweave and once implanted into existing muscle tissue increases the user’s strength substantially. Users gain a +1 to their Strength Bonus for a normal implantation. [Good-Craftsmanship](../qualities/craftsmanship.md) grafts grant the Unnatural Strength (x2) Trait, but also impose a –10 penalty to any Agility Tests the user attempts to make due to the misshapen nature of his body.
 
 _Source: DH1 The Lost Dataslate (The Lathe Worlds Companion), p. 11_
 
@@ -1692,7 +1692,7 @@ _No description in source._
 
 ### Description
 
-A complex network of micro-servos and subskin synth-flesh dispensers, twitch-masks allow the user to adjust his facial features at will, altering shape and texture in a matter of moments. Rare and difficult to implant, they are nonetheless favoured by confidence tricksters and any others for whom being recognised is a liability. A character with a twitch-mask gains a +10 bonus on all Disguise Tests. Poor craftsmanship versions are painful and slow to use, causing a level of fatigue every time the character changes his appearance. Good quality versions incorporate pigment glands and vox-manipulators, allowing for more thorough changes, instead granting a +20 bonus on all Disguise Tests.
+A complex network of micro-servos and subskin synth-flesh dispensers, twitch-masks allow the user to adjust his facial features at will, altering shape and texture in a matter of moments. Rare and difficult to implant, they are nonetheless favoured by confidence tricksters and any others for whom being recognised is a liability. A character with a twitch-mask gains a +10 bonus on all Disguise Tests. [Poor craftsmanship](../qualities/craftsmanship.md) versions are painful and slow to use, causing a level of fatigue every time the character changes his appearance. Good quality versions incorporate pigment glands and vox-manipulators, allowing for more thorough changes, instead granting a +20 bonus on all Disguise Tests.
 
 _Source: RT Hostile Acquisitions, p. 70_
 
@@ -1707,7 +1707,7 @@ _Source: RT Hostile Acquisitions, p. 70_
 
 ### Description
 
-This two-metre long limb houses a variety of tools and attachments designed to assist a Tech-Priest in the course of his holy duties. This mechadendrite counts as a combi-tool, granting a +10 bonus to all Tech-Use Tests. The limb also houses six injector pistons, each of which may be filled with one dose of sacred machine oil. These must be supplied and replaced separately. In addition to this, the limb contains an electrically powered censer, which can gust incense fumes over particularly troublesome faults. The censer generates one “blast” of smoke every fifteen minutes. This may be employed in melee combat to distract and choke, imposing a –5 penalty to Weapon Skill Tests made by all living creatures within a two metre radius for one Round. This is a Half Action. Unless the censer is deactivated, all Perception Tests made to detect the Tech-Priest that rely on a sense of smell gain a +10 bonus. Finally, the mechadendrite contains a cutting blade. This counts as a knife with the Defensive quality and mono upgrade. You must have the appropriate Mechadendrite Use talent to operate this implant.
+This two-metre long limb houses a variety of tools and attachments designed to assist a Tech-Priest in the course of his holy duties. This mechadendrite counts as a combi-tool, granting a +10 bonus to all Tech-Use Tests. The limb also houses six injector pistons, each of which may be filled with one dose of sacred machine oil. These must be supplied and replaced separately. In addition to this, the limb contains an electrically powered censer, which can gust incense fumes over particularly troublesome faults. The censer generates one “blast” of smoke every fifteen minutes. This may be employed in melee combat to distract and choke, imposing a –5 penalty to Weapon Skill Tests made by all living creatures within a two metre radius for one Round. This is a Half Action. Unless the censer is deactivated, all Perception Tests made to detect the Tech-Priest that rely on a sense of smell gain a +10 bonus. Finally, the mechadendrite contains a cutting blade. This counts as a knife with the [Defensive](../qualities/defensive-quality.md) quality and mono upgrade. You must have the appropriate Mechadendrite Use talent to operate this implant.
 
 _Source: DH1 Core Rulebook, p. 157_
 
@@ -1721,7 +1721,7 @@ _Source: RT Core Rulebook, p. 152_
 
 #### Black Crusade
 
-This 2m mechadendrite incorporates a selection of useful tools and attachments, counting as a combi-tool and granting a +10 bonus to all Tech-Use Tests. It also contains six injector pistons each filled with one dose of Ligature Oil; these must be supplied and replaced separately. The limb is fitted with a Censer (see page 169), allowing it to billow fumes every 15 minutes with effects depending on the acquired ingredients. This can alternatively belch smoke clouds that may be employed in melee combat to distract and choke, imposing a –5 penalty to Weapon Skill Tests made by all living creatures within a two-metre radius for one round. This is a Half Action. Unless the censer is deactivated, all Perception Tests relying on a sense of smell made to detect the Heretic gain a +10 bonus. Also useful in combat is the cutting blade found at the end of one tip, counting as a knife with the Defensive Quality and Mono upgrade. A Heretic must have the appropriate Mechadendrite Use Talent to operate this implant.
+This 2m mechadendrite incorporates a selection of useful tools and attachments, counting as a combi-tool and granting a +10 bonus to all Tech-Use Tests. It also contains six injector pistons each filled with one dose of Ligature Oil; these must be supplied and replaced separately. The limb is fitted with a Censer (see page 169), allowing it to billow fumes every 15 minutes with effects depending on the acquired ingredients. This can alternatively belch smoke clouds that may be employed in melee combat to distract and choke, imposing a –5 penalty to Weapon Skill Tests made by all living creatures within a two-metre radius for one round. This is a Half Action. Unless the censer is deactivated, all Perception Tests relying on a sense of smell made to detect the Heretic gain a +10 bonus. Also useful in combat is the cutting blade found at the end of one tip, counting as a knife with the [Defensive](../qualities/defensive-quality.md) Quality and Mono upgrade. A Heretic must have the appropriate Mechadendrite Use Talent to operate this implant.
 
 _Source: BC Core Rulebook, p. 194_
 
@@ -1749,7 +1749,7 @@ _Source: DH1 The Inquisitor's Handbook, p. 141 (described under “Vehicle Inter
 
 ### Description
 
-This is simply an emergency life support system built into the chest and wired into the spine, intended to sustain fragile flesh when it fails. It can oxygenate blood via electrolytic microfabric implanted in the lungs, keep blood circulating via backup pumps, and send necessary electrical stimulus to the rest of the body when it senses catastrophic injury. While it won’t last for longer than a few hours, the actions of the Vitae Supplacement are usually sufficient to prevent death until the medicae arrive. Vitae Supplacement grants the Autosanguine Talent and, at the GM’s discretion, may give a 50% chance of not dying due to blood loss or other normally fatal consequences of severe wounds. Common Craftsmanship versions can preserve someone for up to four hours, Good and Best versions double and triple this time, respectively.
+This is simply an emergency life support system built into the chest and wired into the spine, intended to sustain fragile flesh when it fails. It can oxygenate blood via electrolytic microfabric implanted in the lungs, keep blood circulating via backup pumps, and send necessary electrical stimulus to the rest of the body when it senses catastrophic injury. While it won’t last for longer than a few hours, the actions of the Vitae Supplacement are usually sufficient to prevent death until the medicae arrive. Vitae Supplacement grants the Autosanguine Talent and, at the GM’s discretion, may give a 50% chance of not dying due to blood loss or other normally fatal consequences of severe wounds. [Common Craftsmanship](../qualities/craftsmanship.md) versions can preserve someone for up to four hours, Good and Best versions double and triple this time, respectively.
 
 _Source: RT Into the Storm, p. 142 (described under “Vitae Supplacement”)_
 

@@ -3,7 +3,7 @@ title: "Osiskor the Cryptek"
 slug: osiskor-the-cryptek
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [npc, necrons, line-bc]
 sources:
@@ -40,7 +40,7 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Tremorstave | 2d10+8 E | 3 | Power Field, Special |
+| Tremorstave | 2d10+8 E | 3 | [Power Field](../qualities/power-field-quality.md), Special |
 
 ### Special rules
 

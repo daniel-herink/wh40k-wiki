@@ -3,7 +3,7 @@ title: "Lamdus Rize"
 slug: lamdus-rize
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [npc, outlaws-and-renegades, line-dw]
 sources:
@@ -36,10 +36,10 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| [Astartes Bolt Pistol](../weapons/astartes-bolt-pistol.md) | 30m | S/3/– | 2d10+5 X | 5 | 14 | Full | Tearing |
-| [Astartes Bolter](../weapons/astartes-bolter-godwyn.md) with Motion Predictor | 100m | S/2/4 | 2d10+5 X | 5 | 28 | Full | Tearing |
+| [Astartes Bolt Pistol](../weapons/astartes-bolt-pistol.md) | 30m | S/3/– | 2d10+5 X | 5 | 14 | Full | [Tearing](../qualities/tearing-quality.md) |
+| [Astartes Bolter](../weapons/astartes-bolter-godwyn.md) with Motion Predictor | 100m | S/2/4 | 2d10+5 X | 5 | 28 | Full | [Tearing](../qualities/tearing-quality.md) |
 | [Astartes Combat Knife](../weapons/astartes-combat-knife.md) | — | — | 1d10+15 R | 2 | — | — | — |
-| [Astartes Power Sword](../weapons/astartes-power-sword.md) | — | — | 1d10+18 E | 6 | — | — | Balanced, Power Field |
+| [Astartes Power Sword](../weapons/astartes-power-sword.md) | — | — | 1d10+18 E | 6 | — | — | [Balanced](../qualities/balanced-quality.md), [Power Field](../qualities/power-field-quality.md) |
 
 ### Special rules
 

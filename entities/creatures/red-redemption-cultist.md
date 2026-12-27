@@ -34,8 +34,8 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| [Flamer](../weapons/flamer.md) | 20m | S/–/– | 1d10+4 E | 3 | 3 | 2 Full | Flame |
-| [Knife](../weapons/knife.md) | — | — | 1d5 R | 0 | — | — | Primitive |
+| [Flamer](../weapons/flamer.md) | 20m | S/–/– | 1d10+4 E | 3 | 3 | 2 Full | [Flame](../qualities/flame-quality.md) |
+| [Knife](../weapons/knife.md) | — | — | 1d5 R | 0 | — | — | [Primitive](../qualities/primitive-quality.md) |
 
 _Source: DH1 Blood of Martyrs, p. 126_
 

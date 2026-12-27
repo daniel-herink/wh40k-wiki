@@ -3,7 +3,7 @@ title: "Vortex of Doom"
 slug: vortex-of-doom
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dw, ow, dh2]
 tags: [psychic-power, codex-powers, telekinesis, line-dw, line-ow, line-dh2]
 sources:
@@ -60,7 +60,7 @@ The psyker chooses a point in range and line of sight, and creates a vortex of e
 
 | Attack type | Range | Damage | Pen | Special |
 |---|---|---|---|---|
-| [Psychic Blast](../psychic-rules/psychic-attacks.md#psychic-blast-dh2) | 5m x PR | 2d10+2 x PR (X) | † | Blast (2), † Pen = current vortex radius |
+| [Psychic Blast](../psychic-rules/psychic-attacks.md#psychic-blast-dh2) | 5m x PR | 2d10+2 x PR (X) | † | [Blast](../qualities/blast-quality.md) (2), † Pen = current vortex radius |
 
 The psyker cannot voluntarily stop sustaining this power. Instead, at the beginning of each turn the psyker is sustaining the vortex, he must make a Challenging (+0) Willpower test with a –5 penalty for each metre in the vortex’s current radius. If he passes the test, he may perform one of the following actions:
 
@@ -74,6 +74,6 @@ If the psyker fails the Willpower test to sustain the vortex, or if he is unable
 
 | Attack type | Range | Damage | Pen | Special |
 |---|---|---|---|---|
-| [Psychic Blast](../psychic-rules/psychic-attacks.md#psychic-blast-dh2) | — | 2d10+4 x PR (X) | † | Blast (2 x PR), † Pen = current vortex radius |
+| [Psychic Blast](../psychic-rules/psychic-attacks.md#psychic-blast-dh2) | — | 2d10+4 x PR (X) | † | [Blast](../qualities/blast-quality.md) (2 x PR), † Pen = current vortex radius |
 
 _Source: DH2 Core Rulebook, p. 212_

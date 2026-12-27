@@ -3,7 +3,7 @@ title: "Agoniser"
 slug: agoniser
 type: weapon
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [rt, dh2]
 tags: [weapon, line-rt, line-dh2]
 sources:
@@ -20,9 +20,9 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT Into the Storm (as “Agonizer”) | 124 | official | Melee | — | — | 1d10+3 E | 6 | — | — | Tearing, Shocking | 8 kg | Very Rare |
-| DH2 Enemies Without | 48 | official | Melee | 3m | – | 1d10+3 E | 6 | – | – | Flexible, Power Field, Tearing, Shocking | 2 kg | Extremely Rare |
-| RT Eldar Character Guide (as “Agonizer”) | 54 | fan | Melee | — | — | 1d10+3 E | 6 | — | — | Tearing, Shocking | 8 kg | Very Rare |
+| RT Into the Storm (as “Agonizer”) | 124 | official | Melee | — | — | 1d10+3 E | 6 | — | — | [Tearing](../qualities/tearing-quality.md), [Shocking](../qualities/shocking-quality.md) | 8 kg | Very Rare |
+| DH2 Enemies Without | 48 | official | Melee | 3m | – | 1d10+3 E | 6 | – | – | [Flexible](../qualities/flexible-quality.md), [Power Field](../qualities/power-field-quality.md), [Tearing](../qualities/tearing-quality.md), [Shocking](../qualities/shocking-quality.md) | 2 kg | Extremely Rare |
+| RT Eldar Character Guide (as “Agonizer”) | 54 | fan | Melee | — | — | 1d10+3 E | 6 | — | — | [Tearing](../qualities/tearing-quality.md), [Shocking](../qualities/shocking-quality.md) | 8 kg | Very Rare |
 
 ## Description
 
@@ -34,7 +34,7 @@ Same text in: RT Eldar Character Guide p. 49 (fan).
 
 ### Dark Heresy (2nd ed.)
 
-A weapon capable of inflicting unrelenting torment, the agoniser usually takes the form of a barbed whip made from an unknown xenos material. Rare even in the hands of the most Radical Inquisitors or their most vicious of Acolytes, it overloads a target’s nervous systems with each cruel lash, inflicting gruesome neural damage regardless of the target’s size or protection. When a character suffers Critical damage from an attack with a Best craftsmanship agoniser, his Perception characteristic is also permanently reduced by 1d5.
+A weapon capable of inflicting unrelenting torment, the agoniser usually takes the form of a barbed whip made from an unknown xenos material. Rare even in the hands of the most Radical Inquisitors or their most vicious of Acolytes, it overloads a target’s nervous systems with each cruel lash, inflicting gruesome neural damage regardless of the target’s size or protection. When a character suffers Critical damage from an attack with a [Best craftsmanship](../qualities/craftsmanship.md) agoniser, his Perception characteristic is also permanently reduced by 1d5.
 
 _Source: DH2 Enemies Without, p. 47_
 

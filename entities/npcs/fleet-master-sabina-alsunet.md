@@ -3,7 +3,7 @@ title: "Fleet Master Sabina Alsunet"
 slug: fleet-master-sabina-alsunet
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [rt]
 tags: [npc, people-of-the-imperium, line-rt]
 sources:
@@ -35,12 +35,12 @@ sources:
 
 **Traits:** None
 
-**Gear:** 2 boltgun reloads, Imperial Navy uniform, flask of Best Craftsmanship Amasec
+**Gear:** 2 boltgun reloads, Imperial Navy uniform, flask of [Best Craftsmanship](../qualities/craftsmanship.md) Amasec
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Boltgun](../weapons/boltgun.md) | Basic | 90m | S/2/4 | 1d10+5 X | 4 | 24 | Full | Tearing |
-| Best Craftsmanship mono sword | Melee | — | — | 1d10+4 R | 2 | — | — | Balanced |
+| [Boltgun](../weapons/boltgun.md) | Basic | 90m | S/2/4 | 1d10+5 X | 4 | 24 | Full | [Tearing](../qualities/tearing-quality.md) |
+| Best Craftsmanship mono sword | Melee | — | — | 1d10+4 R | 2 | — | — | [Balanced](../qualities/balanced-quality.md) |
 
 _Source: RT Twilight Crusade, p. 98_
 

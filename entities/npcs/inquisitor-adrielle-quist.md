@@ -3,7 +3,7 @@ title: "Inquisitor Adrielle Quist"
 slug: inquisitor-adrielle-quist
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [npc, inquisition, line-dw]
 sources:
@@ -28,7 +28,7 @@ sources:
 
 **Talents:** [Air of Authority](../talents/air-of-authority.md), [Fearless](../talents/fearless.md), [Good Reputation](../talents/good-reputation.md) (Adeptus Mechanicus), [Master Orator](../talents/master-orator.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Universal), [Peer](../talents/peer.md) (Adeptus Mechanicus, Deathwatch, Inquisition), [Pistol Weapon Training](../talents/pistol-weapon-training.md) (Universal), [Psy Rating](../talents/psy-rating.md) (6), [Quick Draw](../talents/quick-draw.md), [Swift Attack](../talents/swift-attack.md), [Touched by the Fates](../talents/touched-by-the-fates.md) (3)
 
-**Armour:** Exceptional Craftsmanship Adamantite Armour (AP 6)
+**Armour:** [Exceptional Craftsmanship](../qualities/craftsmanship.md) Adamantite Armour (AP 6)
 
 **Psychic Powers:** Beastmaster, [Compel](../psychic-powers/compel.md), Long Range Telepathy, [Mind Scan](../psychic-powers/mind-scan.md), [Short Range Telepathy](../psychic-powers/short-range-telepathy.md).
 
@@ -37,8 +37,8 @@ sources:
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
 | Digi-las | 3m | S/–/– | 2d5+5 E | 5 | 1 | N/A | — |
-| Force Halberd | — | — | 1d10+9 R | 8 | — | — | Unbalanced |
-| Ceres-Pattern [Bolt Pistol](../weapons/bolt-pistol.md) | 30m | S/2/– | 1d10+5 X | 4 | 8 | Full | Tearing |
+| Force Halberd | — | — | 1d10+9 R | 8 | — | — | [Unbalanced](../qualities/unbalanced-quality.md) |
+| Ceres-Pattern [Bolt Pistol](../weapons/bolt-pistol.md) | 30m | S/2/– | 1d10+5 X | 4 | 8 | Full | [Tearing](../qualities/tearing-quality.md) |
 
 ### Special rules
 

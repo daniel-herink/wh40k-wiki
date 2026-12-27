@@ -36,7 +36,7 @@ sources:
 
 **Traits:** [Brutal Charge](../traits/brutal-charge.md), [Mob Rule](../traits/mob-rule.md), [Resistance](../talents/resistance.md) (Cold, Heat, Radiation, Psychic Techniques), [Size](../traits/size.md) (Hulking), [Sturdy](../traits/sturdy.md), [Unnatural Strength](../traits/unnatural-characteristic.md) (x2), [Unnatural Toughness](../traits/unnatural-characteristic.md) (x2)
 
-**Gear:** 3d10+5 Ork teeth (“Teef ”), two Best Craftsmanship Tusk-born wyrd squigs (see page 112), crude respirator, massive ritual pouch with odd bitz (dried bat-squig guano, a small trove of “shiny rokks from ‘dose fancy, weedy gits,” several strange and organic-looking crystal growths, a numerous badly abused maps of “Da Kosmos,” a small puzzle box well beyond Gur’Kall’s ability to open)
+**Gear:** 3d10+5 Ork teeth (“Teef ”), two [Best Craftsmanship](../qualities/craftsmanship.md) Tusk-born wyrd squigs (see page 112), crude respirator, massive ritual pouch with odd bitz (dried bat-squig guano, a small trove of “shiny rokks from ‘dose fancy, weedy gits,” several strange and organic-looking crystal growths, a numerous badly abused maps of “Da Kosmos,” a small puzzle box well beyond Gur’Kall’s ability to open)
 
 **Disciplines:** Waaagh!
 
@@ -44,8 +44,8 @@ sources:
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| Best Quality copper channelling rod | Melee | 1d10+17 | 0 | Primitive |
-| “stabby crystal” | Melee | 1d10+16 R | 4 | Force |
+| Best Quality copper channelling rod | Melee | 1d10+17 | 0 | [Primitive](../qualities/primitive-quality.md) |
+| “stabby crystal” | Melee | 1d10+16 R | 4 | [Force](../qualities/force-quality.md) |
 
 _Source: RT The Navis Primer, p. 133_
 

@@ -3,7 +3,7 @@ title: "Dahzak"
 slug: dahzak
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [npc, heretics-and-cultists, line-dw]
 sources:
@@ -38,12 +38,12 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| Astartes [Bolt Pistol](../weapons/bolt-pistol.md) w/ Inferno Bolts | 30m | S/3/– | 2d10+5 X | 10 | 14 | Full | Tearing, Volatile |
-| Astartes Force Staff | — | — | 1d10+23 I | 11 | — | — | Balanced, Special |
+| Astartes [Bolt Pistol](../weapons/bolt-pistol.md) w/ Inferno Bolts | 30m | S/3/– | 2d10+5 X | 10 | 14 | Full | [Tearing](../qualities/tearing-quality.md), [Volatile](../qualities/volatile-quality.md) |
+| Astartes Force Staff | — | — | 1d10+23 I | 11 | — | — | [Balanced](../qualities/balanced-quality.md), Special |
 
 ### Special rules
 
-**Inferno Bolts:** These ritually inscribed bolt rounds writhe with sorcerous energy. A bolt weapon using Inferno bolts has a Pen 10 and the Volatile quality.
+**Inferno Bolts:** These ritually inscribed bolt rounds writhe with sorcerous energy. A bolt weapon using Inferno bolts has a Pen 10 and the [Volatile](../qualities/volatile-quality.md) quality.
 
 _Source: DW The Emperor Protects, p. 141_
 

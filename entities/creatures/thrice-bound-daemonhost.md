@@ -42,7 +42,7 @@ sources:
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| Claws | Melee | 1d10+13 (R) | 4 | Razor Sharp, Tearing |
+| Claws | Melee | 1d10+13 (R) | 4 | [Razor Sharp](../qualities/razor-sharp-quality.md), [Tearing](../qualities/tearing-quality.md) |
 
 ### Special rules
 

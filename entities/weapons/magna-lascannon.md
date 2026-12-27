@@ -3,7 +3,7 @@ title: "Magna-Lascannon"
 slug: magna-lascannon
 type: weapon
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt]
 tags: [weapon, line-rt, fan-made]
 authority: fan
@@ -20,7 +20,7 @@ class: ["Knight"]
 
 | Source | Page | Authority | Mode | Class | Range | RoF | Dam | Pen | Special | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|
-| RT The Fringe is Yours | 95 | fan | – | Knight | 500m | S/2/- | 3d10+30E | 15 | Blast (10), Twin-Linked | Near Unique |
+| RT The Fringe is Yours | 95 | fan | – | Knight | 500m | S/2/- | 3d10+30E | 15 | [Blast](../qualities/blast-quality.md) (10), [Twin-Linked](../qualities/twin-linked-quality.md) | Near Unique |
 
 ## Description
 

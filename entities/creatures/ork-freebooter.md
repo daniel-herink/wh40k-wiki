@@ -3,7 +3,7 @@ title: "Ork Freebooter"
 slug: ork-freebooter
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [rt]
 tags: [creature, orks, line-rt]
 sources:
@@ -39,9 +39,9 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| [Chain axe](../weapons/chain-axe.md) | — | — | 1d10+9 R | 2 | — | — | Tearing |
+| [Chain axe](../weapons/chain-axe.md) | — | — | 1d10+9 R | 2 | — | — | [Tearing](../qualities/tearing-quality.md) |
 | [frag grenades](../gear/grenades-and-missiles.md#frag-grenade) | — | — | — | — | — | — | — |
-| [shoota](../weapons/shoota.md) | 60m | S/3/10 | 1d10+4 I | 0 | 30 | Full | Inaccurate, Unreliable |
+| [shoota](../weapons/shoota.md) | 60m | S/3/10 | 1d10+4 I | 0 | 30 | Full | [Inaccurate](../qualities/inaccurate-quality.md), [Unreliable](../qualities/unreliable-quality.md) |
 
 ### Special rules
 

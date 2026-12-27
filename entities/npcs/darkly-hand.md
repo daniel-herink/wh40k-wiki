@@ -38,8 +38,8 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| Power Swords | — | — | 1d10+8 E | 6 | — | — | Balanced, Power Field |
-| Custom Needle Pistol | 30m | S/–/– | 1d10 R | 4 | 7 | Full | Accurate, Toxic |
+| Power Swords | — | — | 1d10+8 E | 6 | — | — | [Balanced](../qualities/balanced-quality.md), [Power Field](../qualities/power-field-quality.md) |
+| Custom Needle Pistol | 30m | S/–/– | 1d10 R | 4 | 7 | Full | [Accurate](../qualities/accurate-quality.md), [Toxic](../qualities/toxic-quality.md) |
 
 _Source: DH1 Haarlock's Legacy 3: Dead Stars, p. 61_
 

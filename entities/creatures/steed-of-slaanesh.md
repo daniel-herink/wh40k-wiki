@@ -3,7 +3,7 @@ title: "Steed of Slaanesh"
 slug: steed-of-slaanesh
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [creature, daemons-of-slaanesh, line-bc]
 sources:
@@ -38,8 +38,8 @@ sources:
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| Claws | Melee | 1d10+3 | 2 | Razor Sharp |
-| Tongue | Melee | 1d5+3 I | 0 | Flexible Snare [3] |
+| Claws | Melee | 1d10+3 | 2 | [Razor Sharp](../qualities/razor-sharp-quality.md) |
+| Tongue | Melee | 1d5+3 I | 0 | [Flexible](../qualities/flexible-quality.md) [Snare](../qualities/snare-quality.md) [3] |
 
 ### Special rules
 

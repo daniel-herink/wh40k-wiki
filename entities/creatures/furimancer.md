@@ -45,7 +45,7 @@ sources:
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| Profaned Great Axe | Melee | 2d10+7 (R) | 5 | Force, Unbalanced |
+| Profaned Great Axe | Melee | 2d10+7 (R) | 5 | [Force](../qualities/force-quality.md), [Unbalanced](../qualities/unbalanced-quality.md) |
 
 ### Special rules
 

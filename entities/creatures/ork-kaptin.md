@@ -3,7 +3,7 @@ title: "Ork Kaptin"
 slug: ork-kaptin
 type: creature
 created: 2026-12-24
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [rt]
 tags: [creature, orks, line-rt]
 sources:
@@ -41,10 +41,10 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| [Shoota](../weapons/shoota.md) | 60m | S/3/10 | 1d10+4 I | 0 | 30 | Full | Inaccurate, Unreliable |
-| [Power Klaw](../weapons/power-klaw.md) | — | — | 2d10+12 E | 9 | — | — | Power Field, Unwieldy |
-| [Choppa](../weapons/choppa.md) | — | — | 1d10+15 R | 2 | — | — | Unbalanced |
-| [Big Choppa](../weapons/big-choppa.md) | — | — | 2d10+15 R | 2 | — | — | Tearing, Unbalanced |
+| [Shoota](../weapons/shoota.md) | 60m | S/3/10 | 1d10+4 I | 0 | 30 | Full | [Inaccurate](../qualities/inaccurate-quality.md), [Unreliable](../qualities/unreliable-quality.md) |
+| [Power Klaw](../weapons/power-klaw.md) | — | — | 2d10+12 E | 9 | — | — | [Power Field](../qualities/power-field-quality.md), [Unwieldy](../qualities/unwieldy-quality.md) |
+| [Choppa](../weapons/choppa.md) | — | — | 1d10+15 R | 2 | — | — | [Unbalanced](../qualities/unbalanced-quality.md) |
+| [Big Choppa](../weapons/big-choppa.md) | — | — | 2d10+15 R | 2 | — | — | [Tearing](../qualities/tearing-quality.md), [Unbalanced](../qualities/unbalanced-quality.md) |
 
 ### Special rules
 

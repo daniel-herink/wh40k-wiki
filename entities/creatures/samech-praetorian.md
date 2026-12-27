@@ -3,7 +3,7 @@ title: "Samech Praetorian"
 slug: samech-praetorian
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [creature, tech-heresy-and-constructs, line-dw]
 sources:
@@ -39,11 +39,11 @@ sources:
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
 | Servo-Fist | — | — | 1d10+10 I | 6 | — | — | — |
-| Industrial Chainblade | — | — | 1d10+14 R | 2 | — | — | Tearing |
-| [Heavy Bolter](../weapons/heavy-bolter.md) | 120m | –/–/10 | 2d10 X | 5 | 180 | X | Tearing |
+| Industrial Chainblade | — | — | 1d10+14 R | 2 | — | — | [Tearing](../qualities/tearing-quality.md) |
+| [Heavy Bolter](../weapons/heavy-bolter.md) | 120m | –/–/10 | 2d10 X | 5 | 180 | X | [Tearing](../qualities/tearing-quality.md) |
 | [Lascannon](../weapons/lascannon.md) | 300m | S/–/– | 5d10+10 E | 10 | 15 | X | — |
-| [Multi-Melta](../weapons/multi-melta.md) | 60m | S/–/– | 4d10+12 E | 12 | 30 | X | Blast (1) |
-| [Heavy Flamer](../weapons/heavy-flamer.md) | 30m | S/–/– | 2d10+4 E | 4 | 30 | X | Flame |
-| Decapitator Blades | — | — | 2d10+12 R | 3 | — | — | Razor Sharp, Tearing, Unwieldy |
+| [Multi-Melta](../weapons/multi-melta.md) | 60m | S/–/– | 4d10+12 E | 12 | 30 | X | [Blast](../qualities/blast-quality.md) (1) |
+| [Heavy Flamer](../weapons/heavy-flamer.md) | 30m | S/–/– | 2d10+4 E | 4 | 30 | X | [Flame](../qualities/flame-quality.md) |
+| Decapitator Blades | — | — | 2d10+12 R | 3 | — | — | [Razor Sharp](../qualities/razor-sharp-quality.md), [Tearing](../qualities/tearing-quality.md), [Unwieldy](../qualities/unwieldy-quality.md) |
 
 _Source: DW The Emperor Protects, p. 136_

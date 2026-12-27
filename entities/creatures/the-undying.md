@@ -3,7 +3,7 @@ title: "The Undying"
 slug: the-undying
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [creature, heretics-and-cultists, line-dw]
 sources:
@@ -39,7 +39,7 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| [Chain Axe](../weapons/chain-axe.md) | — | — | 1d10+7 R | — | — | — | Tearing, Unwieldy |
+| [Chain Axe](../weapons/chain-axe.md) | — | — | 1d10+7 R | — | — | — | [Tearing](../qualities/tearing-quality.md), [Unwieldy](../qualities/unwieldy-quality.md) |
 | Samechpattern Hellgun | 110m | S/3/– | 1d10+6 E | 7 | 40 | 3Full | — |
 
 _Source: DW The Achilus Assault, p. 74_

@@ -19,9 +19,9 @@ class: ["Basic"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 Core Rulebook | 132 | official | Basic | 30m | S/–/– | 1d10+2 I | 0 | 1 | 5 Full | Primitive, UnreliableInaccurate | 7 kg | 30 | Common |
-| RT Core Rulebook | 120 | official | Basic | 30m | S/–/– | 1d10+2 I | 0 | 1 | 5 Full | Primitive, Unreliable, Inaccurate | 7 kg | — | Common |
-| DH2 Enemies Within | 44 | official | Basic | 30m | S/–/– | 1d10+3 I | 0 | 1 | 2 Full | Inaccurate, Primitive (8), Unreliable | 7 kg | — | Common |
+| DH1 Core Rulebook | 132 | official | Basic | 30m | S/–/– | 1d10+2 I | 0 | 1 | 5 Full | [Primitive](../qualities/primitive-quality.md), UnreliableInaccurate | 7 kg | 30 | Common |
+| RT Core Rulebook | 120 | official | Basic | 30m | S/–/– | 1d10+2 I | 0 | 1 | 5 Full | [Primitive](../qualities/primitive-quality.md), [Unreliable](../qualities/unreliable-quality.md), [Inaccurate](../qualities/inaccurate-quality.md) | 7 kg | — | Common |
+| DH2 Enemies Within | 44 | official | Basic | 30m | S/–/– | 1d10+3 I | 0 | 1 | 2 Full | [Inaccurate](../qualities/inaccurate-quality.md), [Primitive](../qualities/primitive-quality.md) (8), [Unreliable](../qualities/unreliable-quality.md) | 7 kg | — | Common |
 
 ## Description
 

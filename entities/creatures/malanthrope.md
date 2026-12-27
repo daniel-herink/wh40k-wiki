@@ -3,7 +3,7 @@ title: "Malanthrope"
 slug: malanthrope
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [creature, tyranids, line-dw]
 sources:
@@ -39,7 +39,7 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Toxic Tendrils | 1d10+16 R | 3 | Toxic |
+| Toxic Tendrils | 1d10+16 R | 3 | [Toxic](../qualities/toxic-quality.md) |
 
 _Source: DW The Jericho Reach, p. 196_
 

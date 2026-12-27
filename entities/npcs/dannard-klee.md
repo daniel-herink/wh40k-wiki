@@ -3,7 +3,7 @@ title: "Dannard Klee"
 slug: dannard-klee
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [npc, outlaws-and-renegades, line-bc]
 sources:
@@ -41,11 +41,11 @@ sources:
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
 | [Hand Cannon](../weapons/hand-cannon.md) with Laser Sight | 35m | S/–/– | 1d10+4 I | 2 | 5 | 2 Full | — |
-| [Chainsword](../weapons/chainsword.md) | — | — | 1d10+5 R | 2 | — | — | Tearing, Balanced |
+| [Chainsword](../weapons/chainsword.md) | — | — | 1d10+5 R | 2 | — | — | [Tearing](../qualities/tearing-quality.md), [Balanced](../qualities/balanced-quality.md) |
 
 ### Special rules
 
-**Bionics:** Good Craftsmanship Mind Impulse Unit, Good Craftsmanship Bionic Respiratory System, Good Craftsmanship Embedded Auspex.
+**Bionics:** [Good Craftsmanship](../qualities/craftsmanship.md) Mind Impulse Unit, Good Craftsmanship Bionic Respiratory System, Good Craftsmanship Embedded Auspex.
 
 _Source: BC Hand of Corruption, p. 124_
 

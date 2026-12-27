@@ -42,7 +42,7 @@ sources:
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
 | [Autopistol](../weapons/autopistol.md) | Pistol | 30m | S/–/6 | 1d10+2 (I) | 3 | 18 | 1 Full | — |
-| [Power Blade](../weapons/power-blade.md) | Melee | — | — | 1d10+5 (R) | 4 | — | — | Power Field |
+| [Power Blade](../weapons/power-blade.md) | Melee | — | — | 1d10+5 (R) | 4 | — | — | [Power Field](../qualities/power-field-quality.md) |
 
 ### Special rules
 

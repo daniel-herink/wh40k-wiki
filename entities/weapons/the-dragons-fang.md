@@ -3,7 +3,7 @@ title: "The Dragon's Fang"
 slug: the-dragons-fang
 type: weapon
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dw]
 tags: [weapon, line-dw]
 sources:
@@ -17,7 +17,7 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Dam | Pen | Special | Wt | Req | Renown |
 |---|---|---|---|---|---|---|---|---|---|
-| DW The Achilus Assault | 60 | official | Melee | 2d10+8 E | 10 | Felling (2), Power Field | 18 kg | 45 | Hero |
+| DW The Achilus Assault | 60 | official | Melee | 2d10+8 E | 10 | [Felling](../qualities/felling-quality.md) (2), [Power Field](../qualities/power-field-quality.md) | 18 kg | 45 | Hero |
 
 ## Description
 

@@ -40,12 +40,12 @@ sources:
 
 | Weapon | Facing | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|---|
-| [Big shoota](../weapons/big-shoota.md) † | Front | — | 120m | –/–/10 | 2d10+5 I | 2 | 120 | Full | Inaccurate, Unreliable |
-| [Rokkit launcha](../weapons/rokkit-launcha.md) † | Front | — | 150m | S/–/– | 3d10+5 X | 9 | 1 | Half | Inaccurate, Unreliable |
-| Grotzooka † | Front | — | 50m | S/–/– | 2d10+5 I | 2 | 25 | 2 Full | Inaccurate, Scatter, Tearing, Unreliable |
-| Skorcha † | Front | — | 30m | S/–/– | 1d10+7 E | 3 | — | — | Flame, Spray, Unreliable |
-| Big shears † | — | Melee | — | — | 2d10+6 R | 6 | — | — | Razor Sharp, Unbalanced |
-| Buzz saw † | — | Melee | — | — | 2d10+8 R | 4 | — | — | Tearing, Unwieldy |
+| [Big shoota](../weapons/big-shoota.md) † | Front | — | 120m | –/–/10 | 2d10+5 I | 2 | 120 | Full | [Inaccurate](../qualities/inaccurate-quality.md), [Unreliable](../qualities/unreliable-quality.md) |
+| [Rokkit launcha](../weapons/rokkit-launcha.md) † | Front | — | 150m | S/–/– | 3d10+5 X | 9 | 1 | Half | [Inaccurate](../qualities/inaccurate-quality.md), [Unreliable](../qualities/unreliable-quality.md) |
+| Grotzooka † | Front | — | 50m | S/–/– | 2d10+5 I | 2 | 25 | 2 Full | [Inaccurate](../qualities/inaccurate-quality.md), [Scatter](../qualities/scatter-quality.md), [Tearing](../qualities/tearing-quality.md), [Unreliable](../qualities/unreliable-quality.md) |
+| Skorcha † | Front | — | 30m | S/–/– | 1d10+7 E | 3 | — | — | [Flame](../qualities/flame-quality.md), [Spray](../qualities/spray-quality.md), [Unreliable](../qualities/unreliable-quality.md) |
+| Big shears † | — | Melee | — | — | 2d10+6 R | 6 | — | — | [Razor Sharp](../qualities/razor-sharp-quality.md), [Unbalanced](../qualities/unbalanced-quality.md) |
+| Buzz saw † | — | Melee | — | — | 2d10+8 R | 4 | — | — | [Tearing](../qualities/tearing-quality.md), [Unwieldy](../qualities/unwieldy-quality.md) |
 
 † A Killa Kan is equipped with any two of the following weapons.
 

@@ -20,7 +20,7 @@ class: ["Basic", "Crisis, Riptide Secondary"]
 | Source | Page | Authority | Mode | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | RT Tau Character Guide (as “Fusion Blaster”) | 36 | official | — | Basic | 20m | S/–/– | 2d10+8 E | 12 | 8 | 2 Full | — | 7.5 kg | Very Rare |
-| RT Fear and Loathing 1.5.2 (as “Fusion Blaster”) | 81 | fan | – | Crisis, Riptide Secondary | 40m | S/-/- | 2d10+15E | 12 | — | — | Melta | — | Extremely Rare |
+| RT Fear and Loathing 1.5.2 (as “Fusion Blaster”) | 81 | fan | – | Crisis, Riptide Secondary | 40m | S/-/- | 2d10+15E | 12 | — | — | [Melta](../qualities/melta-quality.md) | — | Extremely Rare |
 
 ## Mounted on
 

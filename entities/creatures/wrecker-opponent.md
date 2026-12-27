@@ -36,9 +36,9 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| Blade | — | — | 1d5+3 | — | — | — | Primitive |
+| Blade | — | — | 1d5+3 | — | — | — | [Primitive](../qualities/primitive-quality.md) |
 | crude stub revolver | 20m | S/–/– | 1d10+3 | 0 | 6 | 2Full | — |
-| boarding axe | — | — | 1d10+4 R | — | — | — | Primitive, Unbalanced |
+| boarding axe | — | — | 1d10+4 R | — | — | — | [Primitive](../qualities/primitive-quality.md), [Unbalanced](../qualities/unbalanced-quality.md) |
 | [autogun](../weapons/autogun.md) | 90m | S/3/10 | 1d10+3 I | 0 | 30 | Full | — |
 
 _Includes Strength Bonus._

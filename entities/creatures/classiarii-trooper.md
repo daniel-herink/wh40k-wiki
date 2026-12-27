@@ -36,15 +36,15 @@ sources:
 
 **Gear:** Backpack Ammo Supply (for Shotcannon or Storm Bolter), Combi-tool, 2 meltabombs, [augur array](../gear/cybernetics.md#augur-array), goodcraftsmanship [bionic respiratory system](../gear/cybernetics.md#bionic-respiratory-system), [bionic heart](../gear/cybernetics.md#bionic-heart), [MIU weapon interface](../gear/cybernetics.md#miu-weapon-interface), [subskin armour](../gear/cybernetics.md#subskin-armour), [cranial armour](../gear/cybernetics.md#cranial-armour), [synthetic muscle grafts](../gear/cybernetics.md#synthetic-muscle-grafts), [voidskin](../gear/cybernetics.md#voidskin), [vox implant](../gear/cybernetics.md#vox-implant)
 
-**Weapons:** Best-Craftsmanship Shotcannon with Amputator shells or MIU-linked Mezoa-pattern Flamer or MIU-linked Mezoapattern Meltagun or MIU-linked Compact Storm Bolter, Chainsword
+**Weapons:** [Best-Craftsmanship](../qualities/craftsmanship.md) Shotcannon with Amputator shells or MIU-linked Mezoa-pattern Flamer or MIU-linked Mezoapattern Meltagun or MIU-linked Compact Storm Bolter, Chainsword
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| Best-Craftsmanship Shotcannon with Amputator shells | 40m | S/3/– | 2d10+6 I | — | 24 | 2 Full | Scatter |
-| MIU-linked Mezoa-pattern [Flamer](../weapons/flamer.md) | 20m | S/–/– | 1d10+4 E | 2 | 6 | 2 Full | Flame |
+| Best-Craftsmanship Shotcannon with Amputator shells | 40m | S/3/– | 2d10+6 I | — | 24 | 2 Full | [Scatter](../qualities/scatter-quality.md) |
+| MIU-linked Mezoa-pattern [Flamer](../weapons/flamer.md) | 20m | S/–/– | 1d10+4 E | 2 | 6 | 2 Full | [Flame](../qualities/flame-quality.md) |
 | MIU-linked Mezoapattern [Meltagun](../weapons/meltagun.md) | 20m | S/–/– | 2d10+8 E | 13 | 10 | 3 Full | — |
-| MIU-linked Compact Storm Bolter | 45m | S/2/4 | 1d10+4 X | 4 | 30 | Full | Storm, Tearing |
-| [Chainsword](../weapons/chainsword.md) | — | — | 1d10+8 R | 2 | — | — | Balanced, Tearing |
+| MIU-linked Compact Storm Bolter | 45m | S/2/4 | 1d10+4 X | 4 | 30 | Full | [Storm](../qualities/storm-quality.md), [Tearing](../qualities/tearing-quality.md) |
+| [Chainsword](../weapons/chainsword.md) | — | — | 1d10+8 R | 2 | — | — | [Balanced](../qualities/balanced-quality.md), [Tearing](../qualities/tearing-quality.md) |
 
 ### Special rules
 

@@ -32,7 +32,7 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| [Club](../weapons/club.md) | — | — | 1d10+3 I | 0 | — | — | Primitive |
+| [Club](../weapons/club.md) | — | — | 1d10+3 I | 0 | — | — | [Primitive](../qualities/primitive-quality.md) |
 | [Stub Automatic](../weapons/stub-automatic.md) | 30m | S/3/– | 1d10+3 I | 0 | 9 | Full | — |
 
 _Source: DH1 Apostasy Gambit 2: Church of the Damned, p. 48_

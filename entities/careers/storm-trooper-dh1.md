@@ -3,7 +3,7 @@ title: "Storm Trooper (DH1)"
 slug: storm-trooper-dh1
 type: career
 created: 2026-12-23
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dh1]
 tags: [career, ascended-career, line-dh1]
 sources:
@@ -31,7 +31,7 @@ _Source: DH1 Ascension, p. 87_
 
 ## Starting talents and gear
 
-**Gear:** Good-craftsmanship Storm Trooper carapace armour, good-craftsmanship hellgun, good-craftsmanship hellpistol, three frag grenades, 3 krak grenades, badge of office, The Imperial Infantryman’s Uplifting Primer (Calixis Edition).
+**Gear:** [Good-craftsmanship](../qualities/craftsmanship.md) Storm Trooper carapace armour, good-craftsmanship hellgun, good-craftsmanship hellpistol, three frag grenades, 3 krak grenades, badge of office, The Imperial Infantryman’s Uplifting Primer (Calixis Edition).
 
 _Source: DH1 Ascension, p. 87_
 
@@ -41,7 +41,7 @@ When you take up the path of the Storm Trooper you automatically gain the Specia
 
 ### [Special Operations Training](../traits/special-operations-training.md)
 
-Storm Troopers train to proficiency with almost every weapon and piece of military equipment used in the Imperium’s militant forces. However, they are especially proficient in their signature weapons and equipment; hellguns and carapace armour. When a Storm Trooper is firing a hellgun or hellpistol, these weapons gain the Tearing Quality as a result of constant practice with these guns. In addition, Storm Troopers wearing Imperial-issue carapace armour do not count that armour’s weight against their carry limits (see page 215 in the Dark Heresy Rulebook).
+Storm Troopers train to proficiency with almost every weapon and piece of military equipment used in the Imperium’s militant forces. However, they are especially proficient in their signature weapons and equipment; hellguns and carapace armour. When a Storm Trooper is firing a hellgun or hellpistol, these weapons gain the [Tearing](../qualities/tearing-quality.md) Quality as a result of constant practice with these guns. In addition, Storm Troopers wearing Imperial-issue carapace armour do not count that armour’s weight against their carry limits (see page 215 in the Dark Heresy Rulebook).
 
 Storm Troopers are skilled with wearing and maintaining their carapace armour—therefore, a Storm Trooper’s carapace armour always counts as one step higher in Craftsmanship. For example, a Storm Trooper that dons a set of commoncraftsmanship carapace armour gains the benefit of wearing good-craftsmanship carapace armour.
 

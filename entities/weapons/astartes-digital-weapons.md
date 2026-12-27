@@ -3,7 +3,7 @@ title: "Astartes Digital Weapons"
 slug: astartes-digital-weapons
 type: weapon
 created: 2026-12-22
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dw]
 tags: [weapon, line-dw, no-description]
 sources:
@@ -21,7 +21,7 @@ aliases: ["Astartes Digital Flamer", "Astartes Digital Laser", "Astartes Digital
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DW Core Rulebook | 154 | official | Pistol | 4m | S/–/– | 2d10+2 E | 3 | 1 | Special | Flame†† | 0.1 kg | 35 | Famed |
+| DW Core Rulebook | 154 | official | Pistol | 4m | S/–/– | 2d10+2 E | 3 | 1 | Special | [Flame](../qualities/flame-quality.md)†† | 0.1 kg | 35 | Famed |
 
 Equivalent weapon: [Astartes Flamer](astartes-flamer.md).
 
@@ -33,7 +33,7 @@ Equivalent weapon: [Astartes Flamer](astartes-flamer.md).
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DW Core Rulebook | 154 | official | Pistol | 4m | S/–/– | 1d10+4 E | 7 | 1 | Special | Reliable | 0.1 kg | 35 | Famed |
+| DW Core Rulebook | 154 | official | Pistol | 4m | S/–/– | 1d10+4 E | 7 | 1 | Special | [Reliable](../qualities/reliable-quality.md) | 0.1 kg | 35 | Famed |
 
 ## Astartes Digital Melta
 

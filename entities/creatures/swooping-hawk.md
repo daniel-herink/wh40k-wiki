@@ -3,7 +3,7 @@ title: "Swooping Hawk"
 slug: swooping-hawk
 type: creature
 created: 2026-12-24
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [rt]
 tags: [creature, eldar, line-rt]
 sources:
@@ -38,8 +38,8 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| [Lasblaster](../weapons/lasblaster.md) | 100m | S/2/4 | 1d10+3 E | 4 | 60 | Full | Reliable |
-| [Swooping Hawk Grenade Pack](../weapons/swooping-hawk-grenade-pack.md)† | special | S/–/– | 1d10+5 X | 4 | 10 | 2 Full | Blast (3), Reliable |
+| [Lasblaster](../weapons/lasblaster.md) | 100m | S/2/4 | 1d10+3 E | 4 | 60 | Full | [Reliable](../qualities/reliable-quality.md) |
+| [Swooping Hawk Grenade Pack](../weapons/swooping-hawk-grenade-pack.md)† | special | S/–/– | 1d10+5 X | 4 | 10 | 2 Full | [Blast](../qualities/blast-quality.md) (3), [Reliable](../qualities/reliable-quality.md) |
 | [Shuriken Pistol](../weapons/shuriken-pistol.md) | 30m | S/3/5 | 1d10+2 R | 4 | 40 | 2 Full | — |
 | xenos fighting knife | — | — | 1d5+4 R | 2 | — | — | — |
 

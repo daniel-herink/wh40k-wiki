@@ -3,7 +3,7 @@ title: "The Beast of Thule"
 slug: the-beast-of-thule
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [npc, beasts-and-monsters, line-dw]
 sources:
@@ -39,8 +39,8 @@ sources:
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| [Scything Talons](../weapons/scything-talons.md) | Melee | 1d10+16 R | 3 | Tearing |
-| [Rending Claws](../weapons/rending-claws.md) | Melee | 1d10+14 R | 5 | Razor Sharp, Tearing |
+| [Scything Talons](../weapons/scything-talons.md) | Melee | 1d10+16 R | 3 | [Tearing](../qualities/tearing-quality.md) |
+| [Rending Claws](../weapons/rending-claws.md) | Melee | 1d10+14 R | 5 | [Razor Sharp](../qualities/razor-sharp-quality.md), [Tearing](../qualities/tearing-quality.md) |
 
 ### Special rules
 
@@ -48,7 +48,7 @@ sources:
 
 **Flesh Hooks:** The Beast of Thule has dozens of tiny hooks which it can fire from its chest to snare its prey and draw them toward it. These allow it to initiate a Grapple (see page 246 of the DEATHWATCH Core Rulebook) with a target up to 10m away. With every successful Opposed Strength Test the Beast makes as part of the Grapple Action, the target is moved 1m closer to it, plus 1m for each Degree of Success.
 
-**Hardened Talons:** The Beast of Thule may Parry incoming attacks with its natural weapons. Weapons with the Power Field Quality do not destroy its natural weapons on a successful parry attempt.
+**Hardened Talons:** The Beast of Thule may Parry incoming attacks with its natural weapons. Weapons with the [Power Field](../qualities/power-field-quality.md) Quality do not destroy its natural weapons on a successful parry attempt.
 
 **Memory Devourer:** When the Beast of Thule devours the brain of its prey, it can learn some of its memories. Once the Beast has eaten a victim’s brain, it gains access to all of the victim’s recent most distinct memories (usually the location of friendly troops or defences). If the Beast of Thule wishes to learn something very specific from the victim, such as an old memory or one the victim does not remember well, it must make an Easy (+20) Intelligence Test.
 

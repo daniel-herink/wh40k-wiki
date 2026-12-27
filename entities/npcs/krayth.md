@@ -3,7 +3,7 @@ title: "Krayth"
 slug: krayth
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [npc, heretics-and-cultists, line-bc]
 sources:
@@ -46,9 +46,9 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| Legion Power Sword | Melee | — | — | 1d10+15 R | 6 | — | — | Balanced, Power Field |
-| Legion [Bolt Pistol](../weapons/bolt-pistol.md) | Pistol | 100m | S/2/– | 1d10+9 X | 4 | 8 | Full | Reliable, Tearing |
+| Legion Power Sword | Melee | — | — | 1d10+15 R | 6 | — | — | [Balanced](../qualities/balanced-quality.md), [Power Field](../qualities/power-field-quality.md) |
+| Legion [Bolt Pistol](../weapons/bolt-pistol.md) | Pistol | 100m | S/2/– | 1d10+9 X | 4 | 8 | Full | [Reliable](../qualities/reliable-quality.md), [Tearing](../qualities/tearing-quality.md) |
 | Legion Combat Knife | Melee | — | — | 1d10+9 | 0 | — | — | — |
-| Legion [Frag Grenades](../gear/grenades-and-missiles.md#frag-grenade) | Thrown | 27m | S/–/– | 2d10+2 X | 0 | — | — | Blast [4] |
+| Legion [Frag Grenades](../gear/grenades-and-missiles.md#frag-grenade) | Thrown | 27m | S/–/– | 2d10+2 X | 0 | — | — | [Blast](../qualities/blast-quality.md) [4] |
 
 _Source: BC Game Master's Kit, p. 25_

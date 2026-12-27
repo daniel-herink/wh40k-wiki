@@ -40,10 +40,10 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Pulse carbine](../weapons/pulse-carbine.md) | Basic | 60m | S/–/3 | 2d10+2 E | 4 | 24 | Full | Gyro-Stabilised |
+| [Pulse carbine](../weapons/pulse-carbine.md) | Basic | 60m | S/–/3 | 2d10+2 E | 4 | 24 | Full | [Gyro-Stabilised](../qualities/gyro-stabilised-quality.md) |
 | integral grenade launcher | Basic | 80m | S/–/– | — | 0 | 1 | Half | Special |
-| [eviscerator](../weapons/eviscerator.md) | Melee | — | — | 1d10+22 R | 5 | — | — | Tearing, Unwieldy |
-| beak | Melee | — | — | 1d5+8 R | — | — | — | Primitive |
+| [eviscerator](../weapons/eviscerator.md) | Melee | — | — | 1d10+22 R | 5 | — | — | [Tearing](../qualities/tearing-quality.md), [Unwieldy](../qualities/unwieldy-quality.md) |
+| beak | Melee | — | — | 1d5+8 R | — | — | — | [Primitive](../qualities/primitive-quality.md) |
 
 ### Special rules
 

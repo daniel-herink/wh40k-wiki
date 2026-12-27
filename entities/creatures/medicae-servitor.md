@@ -3,7 +3,7 @@ title: "Medicae Servitor"
 slug: medicae-servitor
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [creature, servitors-and-servo-skulls, line-bc]
 sources:
@@ -38,7 +38,7 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Razor-sharp and painful medicae implements | 1d10+5 R | 2 | Razor Sharp, Toxic |
+| Razor-sharp and painful medicae implements | 1d10+5 R | 2 | [Razor Sharp](../qualities/razor-sharp-quality.md), [Toxic](../qualities/toxic-quality.md) |
 
 _Source: BC Hand of Corruption, p. 132_
 

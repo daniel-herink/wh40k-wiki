@@ -3,7 +3,7 @@ title: "El\u2019Leth"
 slug: elleth
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [npc, dark-eldar, line-bc]
 sources:
@@ -42,8 +42,8 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Hedonist’s Blade | 1d10+8 R | 4 | Balanced, Razor Sharp |
-| Sybarite’s Lash | 1d10+10 R | 3 | Flexible, Razor Sharp, Tearing, Unwieldy |
+| Hedonist’s Blade | 1d10+8 R | 4 | [Balanced](../qualities/balanced-quality.md), [Razor Sharp](../qualities/razor-sharp-quality.md) |
+| Sybarite’s Lash | 1d10+10 R | 3 | [Flexible](../qualities/flexible-quality.md), [Razor Sharp](../qualities/razor-sharp-quality.md), [Tearing](../qualities/tearing-quality.md), [Unwieldy](../qualities/unwieldy-quality.md) |
 
 _Source: BC Hand of Corruption, p. 124_
 

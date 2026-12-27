@@ -41,8 +41,8 @@ sources:
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
 | Xenos autogun | Basic | 90m | S/3/10 | 1d10+3 I | 2 | 40 | Full | — |
-| xenos throwing axes | — | 8m | S/–/– | 1d10+9 R | 1 | — | — | Melee/ Thrown, Unbalanced |
-| [chainaxe](../weapons/chain-axe.md) | Melee | — | — | 1d10+11 R | 2 | — | — | Tearing |
+| xenos throwing axes | — | 8m | S/–/– | 1d10+9 R | 1 | — | — | Melee/ Thrown, [Unbalanced](../qualities/unbalanced-quality.md) |
+| [chainaxe](../weapons/chain-axe.md) | Melee | — | — | 1d10+11 R | 2 | — | — | [Tearing](../qualities/tearing-quality.md) |
 
 _Source: RT Stars of Inequity, p. 133_
 

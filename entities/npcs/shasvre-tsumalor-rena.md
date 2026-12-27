@@ -3,7 +3,7 @@ title: "Shas\u2019Vre Tsu\u2019Malor Ren\u2019A"
 slug: shasvre-tsumalor-rena
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [npc, tau-empire, line-dw]
 sources:
@@ -37,7 +37,7 @@ sources:
 | Weapon | Class | Range | RoF | Damage | Pen | Special |
 |---|---|---|---|---|---|---|
 | Twin-linked Railguns | Mounted | — | — | — | 10 | 500m S/–/– 4d10+10 I |
-| Twin Plasma Rifles | Mounted | 90m | S/2/– | 2d10+9 E | 8 | Tearing |
+| Twin Plasma Rifles | Mounted | 90m | S/2/– | 2d10+9 E | 8 | [Tearing](../qualities/tearing-quality.md) |
 
 ### Special rules
 

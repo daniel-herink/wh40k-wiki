@@ -3,7 +3,7 @@ title: "The Righteous Fist"
 slug: the-righteous-fist
 type: weapon
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dw]
 tags: [weapon, line-dw]
 sources:
@@ -17,7 +17,7 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Dam | Pen | Special | Wt | Req | Renown |
 |---|---|---|---|---|---|---|---|---|---|
-| DW First Founding | 100 | official | Melee | 2d10†E | 9 | Power Field, Unwieldy | 35 kg | 35 | Famed |
+| DW First Founding | 100 | official | Melee | 2d10†E | 9 | [Power Field](../qualities/power-field-quality.md), [Unwieldy](../qualities/unwieldy-quality.md) | 35 kg | 35 | Famed |
 
 ## Description
 

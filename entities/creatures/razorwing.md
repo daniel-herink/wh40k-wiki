@@ -3,7 +3,7 @@ title: "Razorwing"
 slug: razorwing
 type: creature
 created: 2026-12-24
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [rt]
 tags: [creature, beasts-and-monsters, line-rt]
 sources:
@@ -50,8 +50,8 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Beak & Claws | 1d10+3 R | 2 | Tearing |
-| Wings | 1d10+3 | 0 | Razor Sharp, Tearing |
+| Beak & Claws | 1d10+3 R | 2 | [Tearing](../qualities/tearing-quality.md) |
+| Wings | 1d10+3 | 0 | [Razor Sharp](../qualities/razor-sharp-quality.md), [Tearing](../qualities/tearing-quality.md) |
 
 _Source: RT The Koronus Bestiary, p. 22_
 
@@ -105,8 +105,8 @@ _Source: RT The Koronus Bestiary, p. 21–22_
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| Beak | Melee | 1d10+3 R | 1 | Tearing |
-| wings | Melee | 1d10+2 R | 3 | Razor Sharp |
+| Beak | Melee | 1d10+3 R | 1 | [Tearing](../qualities/tearing-quality.md) |
+| wings | Melee | 1d10+2 R | 3 | [Razor Sharp](../qualities/razor-sharp-quality.md) |
 
 _Source: RT The Soul Reaver, p. 135_
 

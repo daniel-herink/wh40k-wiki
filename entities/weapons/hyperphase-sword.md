@@ -3,7 +3,7 @@ title: "Hyperphase Sword"
 slug: hyperphase-sword
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt, bc]
 tags: [weapon, line-rt, line-bc]
 sources:
@@ -18,8 +18,8 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|
-| BC Tome of Fate | 122 | official | Melee | — | 1d10+17 E | 6 | Balanced, Power Field | 10 kg | Unique |
-| RT Fear and Loathing 1.5.2 | 93 | fan | Melee | — | 1d10+6E | 6 | Balanced, Power Field | — | Extremely Rare |
+| BC Tome of Fate | 122 | official | Melee | — | 1d10+17 E | 6 | [Balanced](../qualities/balanced-quality.md), [Power Field](../qualities/power-field-quality.md) | 10 kg | Unique |
+| RT Fear and Loathing 1.5.2 | 93 | fan | Melee | — | 1d10+6E | 6 | [Balanced](../qualities/balanced-quality.md), [Power Field](../qualities/power-field-quality.md) | — | Extremely Rare |
 
 ## Description
 

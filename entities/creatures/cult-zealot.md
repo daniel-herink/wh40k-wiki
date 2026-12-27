@@ -3,7 +3,7 @@ title: "Cult Zealot"
 slug: cult-zealot
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [creature, heretics-and-cultists, line-bc]
 sources:
@@ -38,7 +38,7 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| Makeshift Sword | — | — | — | 1d10+2 R | 0 | — | — | Unbalanced |
+| Makeshift Sword | — | — | — | 1d10+2 R | 0 | — | — | [Unbalanced](../qualities/unbalanced-quality.md) |
 | [Stub Automatic](../weapons/stub-automatic.md) | Pistol | 30m | S/3/– | 1d10+3 I | 0 | 9 | Full | — |
 
 _Source: BC Core Rulebook, p. 361_

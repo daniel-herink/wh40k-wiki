@@ -43,8 +43,8 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| Heirloom [Hand Cannon](../weapons/hand-cannon.md) | Pistol | 30m | S/2/– | 1d10+5 (R) | 3 | 6 | 1 Full | Tearing |
-| Power Sabre | Melee | — | — | 1d10+8 (E) | 5 | — | — | Balanced, Power Field |
+| Heirloom [Hand Cannon](../weapons/hand-cannon.md) | Pistol | 30m | S/2/– | 1d10+5 (R) | 3 | 6 | 1 Full | [Tearing](../qualities/tearing-quality.md) |
+| Power Sabre | Melee | — | — | 1d10+8 (E) | 5 | — | — | [Balanced](../qualities/balanced-quality.md), [Power Field](../qualities/power-field-quality.md) |
 
 ### Special rules
 

@@ -35,7 +35,7 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Fists | 1d10+8 I | — | Primitive |
+| Fists | 1d10+8 I | — | [Primitive](../qualities/primitive-quality.md) |
 
 _Source: DH1 Purge the Unclean, p. 131_
 

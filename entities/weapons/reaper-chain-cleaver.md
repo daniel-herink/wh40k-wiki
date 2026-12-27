@@ -3,7 +3,7 @@ title: "Reaper Chain-Cleaver"
 slug: reaper-chain-cleaver
 type: weapon
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt]
 tags: [weapon, line-rt, fan-made]
 authority: fan
@@ -20,7 +20,7 @@ class: ["Armiger"]
 
 | Source | Page | Authority | Mode | Class | Range | RoF | Dam | Pen | Special | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|
-| RT The Fringe is Yours | 96 | fan | – | Armiger | Melee | – | 4d10+10E | 12 | Tearing, Power Field | Extremely Rare |
+| RT The Fringe is Yours | 96 | fan | – | Armiger | Melee | – | 4d10+10E | 12 | [Tearing](../qualities/tearing-quality.md), [Power Field](../qualities/power-field-quality.md) | Extremely Rare |
 
 ## Description
 

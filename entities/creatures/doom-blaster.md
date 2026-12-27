@@ -3,7 +3,7 @@ title: "Doom Blaster"
 slug: doom-blaster
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [creature, daemons-of-khorne, line-bc]
 sources:
@@ -38,8 +38,8 @@ sources:
 
 | Weapon | Class | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| Doom blaster heavy mortar (x4) | Heavy | S/–/– | 3d10+6 X | 8 | — | — | Front Facing, 50-500m, Blast [10], Concussive [2], Devastating [5], Gyro-stabilized, Inaccurate |
-| prow brass-ram | Melee | — | 2d10+16 R | 6 | — | — | Razor Sharp, Tearing, Unwieldy |
+| Doom blaster heavy mortar (x4) | Heavy | S/–/– | 3d10+6 X | 8 | — | — | Front Facing, 50-500m, [Blast](../qualities/blast-quality.md) [10], [Concussive](../qualities/concussive-quality.md) [2], [Devastating](../qualities/devastating-quality.md) [5], [Gyro-stabilized](../qualities/gyro-stabilised-quality.md), [Inaccurate](../qualities/inaccurate-quality.md) |
+| prow brass-ram | Melee | — | 2d10+16 R | 6 | — | — | [Razor Sharp](../qualities/razor-sharp-quality.md), [Tearing](../qualities/tearing-quality.md), [Unwieldy](../qualities/unwieldy-quality.md) |
 
 ### Special rules
 

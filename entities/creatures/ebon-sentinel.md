@@ -40,8 +40,8 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Sentinel Plasma Rifle](../weapons/sentinel-plasma-rifle.md) | Basic | 120m | S/5/10 | 1d10+5 (E) | 3 | 40 | 1 Full | Reliable |
-| Power Hand Axe | Melee | 5m | — | 1d10+10 (E) | 4 | — | — | Power Field, Thrown |
+| [Sentinel Plasma Rifle](../weapons/sentinel-plasma-rifle.md) | Basic | 120m | S/5/10 | 1d10+5 (E) | 3 | 40 | 1 Full | [Reliable](../qualities/reliable-quality.md) |
+| Power Hand Axe | Melee | 5m | — | 1d10+10 (E) | 4 | — | — | [Power Field](../qualities/power-field-quality.md), Thrown |
 
 ### Special rules
 

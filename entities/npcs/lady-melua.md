@@ -35,8 +35,8 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| Digi-needler | 10m | S/–/– | 1d10 R | 0 | 3 | NA | Accurate, Toxic |
-| [Digi-laser](../weapons/digital-weapons.md) | 10m | S/–/– | 1d10+2 E | 0 | 7 | NA | Reliable |
+| Digi-needler | 10m | S/–/– | 1d10 R | 0 | 3 | NA | [Accurate](../qualities/accurate-quality.md), [Toxic](../qualities/toxic-quality.md) |
+| [Digi-laser](../weapons/digital-weapons.md) | 10m | S/–/– | 1d10+2 E | 0 | 7 | NA | [Reliable](../qualities/reliable-quality.md) |
 
 _Source: DH1 Haarlock's Legacy 1: Tattered Fates, p. 61_
 

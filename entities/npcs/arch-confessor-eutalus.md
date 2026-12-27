@@ -35,7 +35,7 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| Concealed compact [laspistol](../weapons/laspistol.md) | 15m | S/–/– | 1d10+1 E | 0 | 15 | Full | Reliable |
+| Concealed compact [laspistol](../weapons/laspistol.md) | 15m | S/–/– | 1d10+1 E | 0 | 15 | Full | [Reliable](../qualities/reliable-quality.md) |
 
 _Source: DH1 Ascension, p. 247_
 

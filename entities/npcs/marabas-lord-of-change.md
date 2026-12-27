@@ -40,8 +40,8 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Claws and beak | 1d10+12 R | — | Tearing |
-| Staff of the Fatewalker | 2d10+14 I | — | Tearing, Warp Weapon |
+| Claws and beak | 1d10+12 R | — | [Tearing](../qualities/tearing-quality.md) |
+| Staff of the Fatewalker | 2d10+14 I | — | [Tearing](../qualities/tearing-quality.md), [Warp Weapon](../qualities/warp-weapon-quality.md) |
 
 ### Special rules
 

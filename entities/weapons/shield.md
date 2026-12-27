@@ -22,11 +22,11 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|
-| DH1 Core Rulebook | 140 | official | Melee | — | 1d5 I | 0 | Defensive, Primitive | 3 kg | 25 | Average |
-| RT Core Rulebook | 132 | official | Melee | — | 1d5 I | 0 | Defensive, Primitive | 3 kg | — | Common |
-| BC Core Rulebook | 166 | official | Melee | — | 1d10 I | 0 | Primitive (6), Defensive | 3 kg | — | Common |
-| OW Core Rulebook (as “Shields”) | 186 | official | Melee | — | 1d5 I | 0 | Defensive, Primitive (6) | 3 kg | — | Common |
-| DH2 Core Rulebook | 160 | official | Melee | — | 1d5 I | 0 | Defensive | 3 kg | — | Common |
+| DH1 Core Rulebook | 140 | official | Melee | — | 1d5 I | 0 | [Defensive](../qualities/defensive-quality.md), [Primitive](../qualities/primitive-quality.md) | 3 kg | 25 | Average |
+| RT Core Rulebook | 132 | official | Melee | — | 1d5 I | 0 | [Defensive](../qualities/defensive-quality.md), [Primitive](../qualities/primitive-quality.md) | 3 kg | — | Common |
+| BC Core Rulebook | 166 | official | Melee | — | 1d10 I | 0 | [Primitive](../qualities/primitive-quality.md) (6), [Defensive](../qualities/defensive-quality.md) | 3 kg | — | Common |
+| OW Core Rulebook (as “Shields”) | 186 | official | Melee | — | 1d5 I | 0 | [Defensive](../qualities/defensive-quality.md), [Primitive](../qualities/primitive-quality.md) (6) | 3 kg | — | Common |
+| DH2 Core Rulebook | 160 | official | Melee | — | 1d5 I | 0 | [Defensive](../qualities/defensive-quality.md) | 3 kg | — | Common |
 
 ## Description
 
@@ -48,13 +48,13 @@ _Source: BC Core Rulebook, p. 169_
 
 ### Only War
 
-Shields are a useful protective device, either in conjunction with armour or on their own. Sizes range from light bucklers to huge full-body shields. Attacks made with shields suffer a –20 instead of the normal penalty from the Defensive Quality. This a one-handed melee weapon.
+Shields are a useful protective device, either in conjunction with armour or on their own. Sizes range from light bucklers to huge full-body shields. Attacks made with shields suffer a –20 instead of the normal penalty from the [Defensive](../qualities/defensive-quality.md) Quality. This a one-handed melee weapon.
 
 _Source: OW Core Rulebook, p. 188_
 
 ### Dark Heresy (2nd ed.)
 
-Shields are a useful protective device, either in conjunction with armour or on their own. Sizes range from light bucklers to huge full-body plates. As they are not designed for offense, attacks made with shields suffer a –20 penalty instead of the normal penalty from the Defensive quality.
+Shields are a useful protective device, either in conjunction with armour or on their own. Sizes range from light bucklers to huge full-body plates. As they are not designed for offense, attacks made with shields suffer a –20 penalty instead of the normal penalty from the [Defensive](../qualities/defensive-quality.md) quality.
 
 _Source: DH2 Core Rulebook, p. 161_
 

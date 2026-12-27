@@ -3,7 +3,7 @@ title: "Cryptek Rahkoz"
 slug: cryptek-rahkoz
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [npc, necrons, line-dw]
 sources:
@@ -39,7 +39,7 @@ sources:
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| [Aeonstave](../weapons/aeonstave.md) | Melee | 1d10+12 I | 0 | Balanced, Special |
+| [Aeonstave](../weapons/aeonstave.md) | Melee | 1d10+12 I | 0 | [Balanced](../qualities/balanced-quality.md), Special |
 
 _Source: DW The Outer Reach, p. 118_
 

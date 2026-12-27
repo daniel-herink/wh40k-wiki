@@ -3,7 +3,7 @@ title: "Governor Belkan Kapak"
 slug: governor-belkan-kapak
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [rt]
 tags: [npc, people-of-the-imperium, line-rt]
 sources:
@@ -34,7 +34,7 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| Modified Belasco Duelling Pistol | 45m | S/–/– | 1d10+5 E | 5 | 3 | Full | Accurate, Reliable |
+| Modified Belasco Duelling Pistol | 45m | S/–/– | 1d10+5 E | 5 | 3 | Full | [Accurate](../qualities/accurate-quality.md), [Reliable](../qualities/reliable-quality.md) |
 
 _Source: RT Warpstorm 1: The Frozen Reaches, p. 65_
 

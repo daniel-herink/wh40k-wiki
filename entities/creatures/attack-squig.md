@@ -3,7 +3,7 @@ title: "Attack Squig"
 slug: attack-squig
 type: creature
 created: 2026-12-24
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dh1, rt]
 tags: [creature, orks, line-dh1, line-rt]
 sources:
@@ -48,7 +48,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Bite | 1d10+6 R | — | Primitive, Tearing |
+| Bite | 1d10+6 R | — | [Primitive](../qualities/primitive-quality.md), [Tearing](../qualities/tearing-quality.md) |
 
 _Includes Strength Bonus._
 
@@ -88,7 +88,7 @@ _Source: DH1 Creatures Anathema, p. 102_
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Bite | 1d10+6 R | 0 | Tearing |
+| Bite | 1d10+6 R | 0 | [Tearing](../qualities/tearing-quality.md) |
 
 _Source: RT The Koronus Bestiary, p. 83_
 
@@ -122,7 +122,7 @@ _Source: RT The Koronus Bestiary, p. 83_
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Toothy jaws | 1d10+6 R | 0 | Tearing |
+| Toothy jaws | 1d10+6 R | 0 | [Tearing](../qualities/tearing-quality.md) |
 
 _Source: RT Warpstorm 1: The Frozen Reaches, p. 61_
 

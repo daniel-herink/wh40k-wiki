@@ -3,7 +3,7 @@ title: "Clothing and Personal Items"
 slug: gear/clothing-and-personal-items
 type: gear-category
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [gear, clothing-and-personal-items] 
 sources:
@@ -92,7 +92,7 @@ _Source: OW Hammer of the Emperor, p. 125_
 
 ### Description
 
-A heavy multi-purpose tool, common to hive smelteries, foundries and work crews. The axe-rake is taken almost universally to symbolise labour and the manual workforce of the hive in the Calixis Sector. The axe-rake is frequently rendered as an icon both in industrial architecture and guild livery on most hive worlds. The genuine article can also make for a handy weapon in skilled hands. The axe-rake grants a +10 bonus to Climb Tests, as well as on Tests made to force doors or locks open. It can also be used as a melee weapon, dealing 1d10+2 I or R Damage with the Primitive and Unbalanced qualities.
+A heavy multi-purpose tool, common to hive smelteries, foundries and work crews. The axe-rake is taken almost universally to symbolise labour and the manual workforce of the hive in the Calixis Sector. The axe-rake is frequently rendered as an icon both in industrial architecture and guild livery on most hive worlds. The genuine article can also make for a handy weapon in skilled hands. The axe-rake grants a +10 bonus to Climb Tests, as well as on Tests made to force doors or locks open. It can also be used as a melee weapon, dealing 1d10+2 I or R Damage with the [Primitive](../qualities/primitive-quality.md) and [Unbalanced](../qualities/unbalanced-quality.md) qualities.
 
 _Source: DH1 The Inquisitor's Handbook, p. 127_
 
@@ -115,7 +115,7 @@ Same text in: RT Core Rulebook p. 140.
 
 #### Black Crusade
 
-A regular carrying device worn with shoulder straps, these vary with style and form. Each can usually carry approximately 50 kilograms; Good and Best Craftsmanship versions can carry an additional 10 and 20 kg respectively.
+A regular carrying device worn with shoulder straps, these vary with style and form. Each can usually carry approximately 50 kilograms; Good and [Best Craftsmanship](../qualities/craftsmanship.md) versions can carry an additional 10 and 20 kg respectively.
 
 _Source: BC Core Rulebook, p. 180_
 
@@ -133,7 +133,7 @@ _Source: DH2 Core Rulebook, p. 171_
 
 ### Description
 
-Two common assassin’s tools, these allow for an unobtrusive kill that can escape the scrutiny of even the closest bodyguards. Barbed Rings are stylish but deadly and carry a concealed barb that can be activated by a special pressure point on the bottom. Venom nails are a false coverings affixed over (or replacing) the user’s actual fingernail. Sandwiched between the layers that make up the false nail is a layer of poison, released to the blade-like tip of the nail when it is compressed and readily applied to any target by scratching or cutting the flesh. Targets must pass a Very Hard (–30) Toughness Test or take 2d10 wounds ignoring Armour or Toughness Bonus. Good Craftsmanship models will delay the illness for 1 hour, while Poor models only cause 1d10 wounds. Best Craftsmanship models deal 1d10+10 wounds, as well as the bonus for Good Craftsmanship.
+Two common assassin’s tools, these allow for an unobtrusive kill that can escape the scrutiny of even the closest bodyguards. Barbed Rings are stylish but deadly and carry a concealed barb that can be activated by a special pressure point on the bottom. Venom nails are a false coverings affixed over (or replacing) the user’s actual fingernail. Sandwiched between the layers that make up the false nail is a layer of poison, released to the blade-like tip of the nail when it is compressed and readily applied to any target by scratching or cutting the flesh. Targets must pass a Very Hard (–30) Toughness Test or take 2d10 wounds ignoring Armour or Toughness Bonus. [Good Craftsmanship](../qualities/craftsmanship.md) models will delay the illness for 1 hour, while Poor models only cause 1d10 wounds. Best Craftsmanship models deal 1d10+10 wounds, as well as the bonus for Good Craftsmanship.
 
 _Source: BC Core Rulebook, p. 180_
 
@@ -297,7 +297,7 @@ _Source: DH2 Core Rulebook, p. 171_
 
 ### Description
 
-It is a fact that very little can move faster than a deal gone bad, so many traders incorporate hidden holsters with fast-action draws to aid in the expeditious and favourable settlement of such negotiations. Basic models attach simply to the small of the back, ankle, or under robes or coat. Fancier models include mechanical rapid-access devices to quickly slam a pistol into the hand from a forearm or bicep mounting, granting a lightning-quick response to the situation. Such holsters can only be used with compact pistol weapons. A Common or Good Craftsmanship concealed holster imposes a –20 to all tests (Awareness, Scrutiny, or Search) to discover the weapon on the person. A Best Craftsmanship version also allows the wielder to draw the weapon in the holster as a Free Action.
+It is a fact that very little can move faster than a deal gone bad, so many traders incorporate hidden holsters with fast-action draws to aid in the expeditious and favourable settlement of such negotiations. Basic models attach simply to the small of the back, ankle, or under robes or coat. Fancier models include mechanical rapid-access devices to quickly slam a pistol into the hand from a forearm or bicep mounting, granting a lightning-quick response to the situation. Such holsters can only be used with compact pistol weapons. A Common or [Good Craftsmanship](../qualities/craftsmanship.md) concealed holster imposes a –20 to all tests (Awareness, Scrutiny, or Search) to discover the weapon on the person. A Best Craftsmanship version also allows the wielder to draw the weapon in the holster as a Free Action.
 
 _Source: RT Into the Storm, p. 136_
 
@@ -405,19 +405,19 @@ Same text in: RT Core Rulebook p. 141.
 
 #### Black Crusade
 
-These simple plugs of porous fibres are worn in each nostril to screen out most pollutants and harmful gases. A character wearing filtration plugs gains a +20 bonus to any Toughness Test made to resist the effects of damaging gases. Good Craftsmanship models add another +10 bonus, while poor models must be replaced after five hours usage as the filter becomes clogged and unusable.
+These simple plugs of porous fibres are worn in each nostril to screen out most pollutants and harmful gases. A character wearing filtration plugs gains a +20 bonus to any Toughness Test made to resist the effects of damaging gases. [Good Craftsmanship](../qualities/craftsmanship.md) models add another +10 bonus, while poor models must be replaced after five hours usage as the filter becomes clogged and unusable.
 
 _Source: BC Core Rulebook, p. 181_
 
 #### Only War
 
-These simple plugs of porous fibres are worn in each nostril to screen out most pollutants and harmful gases. A character wearing filtration plugs gains a +20 bonus to any Toughness Test made to resist the effects of damaging gases. Good Craftsmanship models add another +10 bonus, while Poor models must be replaced after five hours usage as the filter becomes clogged and unusable.
+These simple plugs of porous fibres are worn in each nostril to screen out most pollutants and harmful gases. A character wearing filtration plugs gains a +20 bonus to any Toughness Test made to resist the effects of damaging gases. [Good Craftsmanship](../qualities/craftsmanship.md) models add another +10 bonus, while Poor models must be replaced after five hours usage as the filter becomes clogged and unusable.
 
 _Source: OW Core Rulebook, p. 198_
 
 #### Dark Heresy (2nd ed.)
 
-Worn in each nostril, filtration plugs screen out most pollutants and hazardous gases. A character wearing filtration plugs gains a +20 bonus to any Toughness test made to resist the effects of damaging gases. Good craftsmanship models add another +10 bonus, while Poor models must be replaced after five hours of usage as the filter becomes clogged and unusable.
+Worn in each nostril, filtration plugs screen out most pollutants and hazardous gases. A character wearing filtration plugs gains a +20 bonus to any Toughness test made to resist the effects of damaging gases. [Good craftsmanship](../qualities/craftsmanship.md) models add another +10 bonus, while Poor models must be replaced after five hours of usage as the filter becomes clogged and unusable.
 
 _Source: DH2 Core Rulebook, p. 172_
 
@@ -525,19 +525,19 @@ Same text in: RT Core Rulebook p. 141.
 
 #### Black Crusade
 
-These advanced lenses are designed to enhance low-level light so that even in the darkest nights users can see almost as well as in daylight. Characters wearing these gain the Dark Sight trait (see page 140). Good Craftsmanship visors also dampen the effects of Photon Flash Grenades, making the wearer immune to their effects.
+These advanced lenses are designed to enhance low-level light so that even in the darkest nights users can see almost as well as in daylight. Characters wearing these gain the Dark Sight trait (see page 140). [Good Craftsmanship](../qualities/craftsmanship.md) visors also dampen the effects of Photon Flash Grenades, making the wearer immune to their effects.
 
 _Source: BC Core Rulebook, p. 181_
 
 #### Only War
 
-These advanced lenses are designed to enhance low-level light so that even in the darkest nights users can see almost as well as in daylight. Characters wearing these gain the Dark-Sight Trait (see page 155). Good Craftsmanship visors also dampen the effects of photon flash grenades, making the wearer immune to their effects.
+These advanced lenses are designed to enhance low-level light so that even in the darkest nights users can see almost as well as in daylight. Characters wearing these gain the Dark-Sight Trait (see page 155). [Good Craftsmanship](../qualities/craftsmanship.md) visors also dampen the effects of photon flash grenades, making the wearer immune to their effects.
 
 _Source: OW Core Rulebook, p. 198_
 
 #### Dark Heresy (2nd ed.)
 
-These can be worn as corneal lenses or as outer eyewear, and amplify any low-level light to allow the wearer to see as if normal lighting was present. Characters wearing these gain the Dark-sight trait (see page 135). Good craftsmanship visors also dampen the effects of photon flash grenades, making the wearer immune to their effects.
+These can be worn as corneal lenses or as outer eyewear, and amplify any low-level light to allow the wearer to see as if normal lighting was present. Characters wearing these gain the Dark-sight trait (see page 135). [Good craftsmanship](../qualities/craftsmanship.md) visors also dampen the effects of photon flash grenades, making the wearer immune to their effects.
 
 _Source: DH2 Core Rulebook, p. 172_
 
@@ -558,19 +558,19 @@ _Source: RT Core Rulebook, p. 141_
 
 #### Black Crusade
 
-Preysense goggles allow the wearer to see thermal images in low lighting, revealing hidden bodies (and other heat sources) against the coolness surrounding them. Poor Craftsmanship models cannot belie their true nature and are bulky goggles with glowing lenses; Good and Best Craftsmanship models can be disguised to appear to be normal (if elaborate) eyeglasses. A character wearing these goggles suffers no penalties due to darkness and gains a +20 bonus to vision-based Perception Tests at night.
+Preysense goggles allow the wearer to see thermal images in low lighting, revealing hidden bodies (and other heat sources) against the coolness surrounding them. [Poor Craftsmanship](../qualities/craftsmanship.md) models cannot belie their true nature and are bulky goggles with glowing lenses; Good and Best Craftsmanship models can be disguised to appear to be normal (if elaborate) eyeglasses. A character wearing these goggles suffers no penalties due to darkness and gains a +20 bonus to vision-based Perception Tests at night.
 
 _Source: BC Core Rulebook, p. 181_
 
 #### Only War
 
-Preysense goggles allow the wearer to see thermal images in low lighting, revealing hidden bodies (and other heat sources) against the coolness surrounding them. Poor Craftsmanship models cannot belie their true nature and are bulky goggles with glowing lenses; Good and Best Craftsmanship models are disguised as normal (if elaborate) eyeglasses. A character wearing these goggles suffers no penalties due to darkness and gains a +20 bonus to vision-based Perception Tests at night.
+Preysense goggles allow the wearer to see thermal images in low lighting, revealing hidden bodies (and other heat sources) against the coolness surrounding them. [Poor Craftsmanship](../qualities/craftsmanship.md) models cannot belie their true nature and are bulky goggles with glowing lenses; Good and Best Craftsmanship models are disguised as normal (if elaborate) eyeglasses. A character wearing these goggles suffers no penalties due to darkness and gains a +20 bonus to vision-based Perception Tests at night.
 
 _Source: OW Core Rulebook, p. 198_
 
 #### Dark Heresy (2nd ed.)
 
-This eyewear device reveals thermal images so that the wearer can detect things that would be otherwise hidden in obscuring mists and shadow. Poor craftsmanship models cannot belie their true nature and are bulky goggles with glowing lenses; Good and Best craftsmanship models are disguised as normal (if elaborate) eyeglasses. A character wearing these goggles suffers no penalties due to darkness, and gains a +20 bonus to vision-based Perception tests at night.
+This eyewear device reveals thermal images so that the wearer can detect things that would be otherwise hidden in obscuring mists and shadow. [Poor craftsmanship](../qualities/craftsmanship.md) models cannot belie their true nature and are bulky goggles with glowing lenses; Good and Best craftsmanship models are disguised as normal (if elaborate) eyeglasses. A character wearing these goggles suffers no penalties due to darkness, and gains a +20 bonus to vision-based Perception tests at night.
 
 _Source: DH2 Core Rulebook, p. 172_
 
@@ -598,19 +598,19 @@ _Source: RT Core Rulebook, p. 141_
 
 #### Black Crusade
 
-Rebreathers are designed to keep the wearer alive in even the most toxic atmospheres. Consisting of a mask or helmet, each contains an air supply and a character wearing a rebreather is immune to the effects of gases and can even survive underwater at limited depths. The air canisters last only for about one hour and then must be replaced, which takes a full action. Good Craftsmanship models last two hours while poor ones take two full actions to replace the canister. Replacement canisters are Scarce.
+Rebreathers are designed to keep the wearer alive in even the most toxic atmospheres. Consisting of a mask or helmet, each contains an air supply and a character wearing a rebreather is immune to the effects of gases and can even survive underwater at limited depths. The air canisters last only for about one hour and then must be replaced, which takes a full action. [Good Craftsmanship](../qualities/craftsmanship.md) models last two hours while poor ones take two full actions to replace the canister. Replacement canisters are Scarce.
 
 _Source: BC Core Rulebook, p. 181_
 
 #### Only War
 
-Rebreathers are designed to keep the wearer alive in even the most toxic atmospheres. Consisting of a mask or helmet, each contains an air supply and a character wearing a rebreather is immune to the effects of gases and can even survive underwater at limited depths. The air canisters last only for about one hour and then must be replaced, which takes a full action. Good Craftsmanship models last two hours, while Poor ones take two Full Actions to replace the canister. Replacement canisters are Scarce.
+Rebreathers are designed to keep the wearer alive in even the most toxic atmospheres. Consisting of a mask or helmet, each contains an air supply and a character wearing a rebreather is immune to the effects of gases and can even survive underwater at limited depths. The air canisters last only for about one hour and then must be replaced, which takes a full action. [Good Craftsmanship](../qualities/craftsmanship.md) models last two hours, while Poor ones take two Full Actions to replace the canister. Replacement canisters are Scarce.
 
 _Source: OW Core Rulebook, p. 198_
 
 #### Dark Heresy (2nd ed.)
 
-These devices store and recycle breathable air via a mask and external supply tank, making the user to immune to toxic atmospheres, even allowing him to survive underwater. The air canister lasts only for about one hour and then must be replaced, which takes a Full Action. Good craftsmanship models last two hours, while Poor ones take two Full Actions to replace the canister. Replacement canisters are Scarce.
+These devices store and recycle breathable air via a mask and external supply tank, making the user to immune to toxic atmospheres, even allowing him to survive underwater. The air canister lasts only for about one hour and then must be replaced, which takes a Full Action. [Good craftsmanship](../qualities/craftsmanship.md) models last two hours, while Poor ones take two Full Actions to replace the canister. Replacement canisters are Scarce.
 
 _Source: DH2 Core Rulebook, p. 172_
 
@@ -634,7 +634,7 @@ Same text in: RT Core Rulebook p. 141.
 
 #### Black Crusade
 
-These specialised gauntlets use interlocking plates connected with memory wire so that when the user grips a weapon, it locks together into a rigid strut around the hand and wrist and prevents wrist or arm damage when the weapon discharges. A character using a recoil glove can fire a basic weapon with one hand without the normal –20 penalty and pistol weapons that require two hands can be used onehanded without penalty. Larger and higher-quality models (Best Craftsmanship versions) even allow a human to fit their hands around a Legion ranged weapon, reducing the recoil and size penalty for using one by –10 (so a –20 penalty would become a –10 penalty). Note that specialised weapon training will still be required to use the weapon properly, without which the untrained penalty of –20 would still apply.
+These specialised gauntlets use interlocking plates connected with memory wire so that when the user grips a weapon, it locks together into a rigid strut around the hand and wrist and prevents wrist or arm damage when the weapon discharges. A character using a recoil glove can fire a basic weapon with one hand without the normal –20 penalty and pistol weapons that require two hands can be used onehanded without penalty. Larger and higher-quality models ([Best Craftsmanship](../qualities/craftsmanship.md) versions) even allow a human to fit their hands around a Legion ranged weapon, reducing the recoil and size penalty for using one by –10 (so a –20 penalty would become a –10 penalty). Note that specialised weapon training will still be required to use the weapon properly, without which the untrained penalty of –20 would still apply.
 
 _Source: BC Core Rulebook, p. 181_
 
@@ -676,13 +676,13 @@ _Source: BC Core Rulebook, p. 181_
 
 #### Only War
 
-A simple breathing mask that covers the nose and mouth or entire face, these offer much better protection than filtration plugs. A character wearing a respirator gains a +30 bonus to Toughness Tests made to resist the effects of gas and may reroll failed results. Good Craftsmanship models add another +10 bonus, while poor models must be replaced after 10 hours usage as the filter becomes clogged and unusable.
+A simple breathing mask that covers the nose and mouth or entire face, these offer much better protection than filtration plugs. A character wearing a respirator gains a +30 bonus to Toughness Tests made to resist the effects of gas and may reroll failed results. [Good Craftsmanship](../qualities/craftsmanship.md) models add another +10 bonus, while poor models must be replaced after 10 hours usage as the filter becomes clogged and unusable.
 
 _Source: OW Core Rulebook, p. 199_
 
 #### Dark Heresy (2nd ed.)
 
-A simple breathing mask that covers the nose and mouth or entire face, these offer much better protection than filtration plugs. A character wearing a respirator gains a +30 bonus to a Toughness test made to resist the effects of gas and can re-roll the test if failed. Good craftsmanship models add another +10 bonus, while Poor models must be replaced after 10 hours of usage as the filter becomes clogged and unusable.
+A simple breathing mask that covers the nose and mouth or entire face, these offer much better protection than filtration plugs. A character wearing a respirator gains a +30 bonus to a Toughness test made to resist the effects of gas and can re-roll the test if failed. [Good craftsmanship](../qualities/craftsmanship.md) models add another +10 bonus, while Poor models must be replaced after 10 hours of usage as the filter becomes clogged and unusable.
 
 _Source: DH2 Core Rulebook, p. 172_
 
@@ -763,19 +763,19 @@ _Source: RT Core Rulebook, p. 142_
 
 #### Black Crusade
 
-When working in harsh and extreme conditions (especially when it is not known in advance what they will be), survival suits are a must. No matter if it is too hot or too cold, the suit can maintain proper body temperature and hydration via excellent insulation capabilities. Using the differential between body temp and outside temp to drive thermoelectric power cells, it also has reclamation systems for turning sweat into drinking water. Most suits come complete with a hood, as well as goggles to protect the head and face. While it will not protect forever, for medium duration emergencies it will help sustain life until a rescue. The suit grants a +20 bonus to any tests against the effects of extreme environments. Good and Best Craftsmanship suits grant a +25 and +30 bonus, respectively, while poor outfits will only last three days before their internal mechanisms falter and need removal from the extreme temperatures to recharge.
+When working in harsh and extreme conditions (especially when it is not known in advance what they will be), survival suits are a must. No matter if it is too hot or too cold, the suit can maintain proper body temperature and hydration via excellent insulation capabilities. Using the differential between body temp and outside temp to drive thermoelectric power cells, it also has reclamation systems for turning sweat into drinking water. Most suits come complete with a hood, as well as goggles to protect the head and face. While it will not protect forever, for medium duration emergencies it will help sustain life until a rescue. The suit grants a +20 bonus to any tests against the effects of extreme environments. Good and [Best Craftsmanship](../qualities/craftsmanship.md) suits grant a +25 and +30 bonus, respectively, while poor outfits will only last three days before their internal mechanisms falter and need removal from the extreme temperatures to recharge.
 
 _Source: BC Core Rulebook, p. 182_
 
 #### Only War
 
-When working in harsh and extreme conditions (especially when it is not known in advance what they will be), survival suits are a must. No matter if it is too hot or too cold, the suit can maintain proper body temperature and hydration via excellent insulation capabilities. Using the differential between body temperature and outside temperature to drive thermoelectric power cells, it also has reclamation systems for turning sweat into drinking water. Most suits come complete with a hood, as well as goggles to protect the head and face. While it does not protect forever, for medium duration emergencies it can help sustain life until a rescue. The suit grants a +20 bonus to any Tests against the effects of extreme environments. Good and Best Craftsmanship suits grant a +25 and +30 bonus, respectively, while Poor outfits only last three days before their internal mechanisms falter and need removal from the extreme temperatures to recharge.
+When working in harsh and extreme conditions (especially when it is not known in advance what they will be), survival suits are a must. No matter if it is too hot or too cold, the suit can maintain proper body temperature and hydration via excellent insulation capabilities. Using the differential between body temperature and outside temperature to drive thermoelectric power cells, it also has reclamation systems for turning sweat into drinking water. Most suits come complete with a hood, as well as goggles to protect the head and face. While it does not protect forever, for medium duration emergencies it can help sustain life until a rescue. The suit grants a +20 bonus to any Tests against the effects of extreme environments. Good and [Best Craftsmanship](../qualities/craftsmanship.md) suits grant a +25 and +30 bonus, respectively, while Poor outfits only last three days before their internal mechanisms falter and need removal from the extreme temperatures to recharge.
 
 _Source: OW Core Rulebook, p. 199_
 
 #### Dark Heresy (2nd ed.)
 
-When working in harsh and extreme conditions (especially when it is not known in advance what they will be), survival suits are a must. No matter if it is too hot or too cold, the suit can maintain proper body temperature and hydration via excellent insulation capabilities. Using the differential between body temperature and outside temperature to drive thermoelectric power cells, it also has reclamation systems for turning sweat into drinking water. Most suits come complete with a hood, as well as goggles to protect the head and face. While it does not protect forever, for mediumduration emergencies it can help sustain life until a rescue. The suit grants a +20 bonus to any tests to withstand the effects of extreme environments. Good and Best craftsmanship suits grant a +25 and +30 bonus, respectively, while Poor outfits only last three days before their internal mechanisms falter and need removal from the extreme temperatures to recharge.
+When working in harsh and extreme conditions (especially when it is not known in advance what they will be), survival suits are a must. No matter if it is too hot or too cold, the suit can maintain proper body temperature and hydration via excellent insulation capabilities. Using the differential between body temperature and outside temperature to drive thermoelectric power cells, it also has reclamation systems for turning sweat into drinking water. Most suits come complete with a hood, as well as goggles to protect the head and face. While it does not protect forever, for mediumduration emergencies it can help sustain life until a rescue. The suit grants a +20 bonus to any tests to withstand the effects of extreme environments. Good and [Best craftsmanship](../qualities/craftsmanship.md) suits grant a +25 and +30 bonus, respectively, while Poor outfits only last three days before their internal mechanisms falter and need removal from the extreme temperatures to recharge.
 
 _Source: DH2 Core Rulebook, p. 173_
 
@@ -851,7 +851,7 @@ _Source: BC Core Rulebook, p. 182_
 
 ### Description
 
-On rare occasions, some Imperial Guard squads are issued helmet- or shoulder-mounted vid-casters, allowing a dispersed squad to coordinate their activities much more accurately than verbal communication alone would allow. In many cases, however, the truth is that vid-casters allow a commanding officer to lead a dangerous mission, perhaps a suicide mission, from the safety of his command bunker. The other half of the vid-relay system consists of a receiver, which can take the form of a helmet-mounted visor or “flip-out” eyepiece. Common-Craftsmanship vid-relays have a maximum range of about 10 km, while Good-Craftsmanship units can often reach 50 km or more. Best-craftsmanship units can maintain a connection between a planetary surface and a ship in orbit, with only minor delay. The effective range of a vid-relay, and the quality of the signal, can be greatly impacted by dense, intervening material or environmental conditions (such as operating underground or in the midst of a gravitic storm.) Vid-relays are usually accompanied by a vox-system. If a Player Character and his Comrade are equipped with a vid-relay, the Player Character gains a +10 bonus to Awareness Tests. Additionally, the Player Character might be able to issue certain instructions or Orders to his Comrade while outside of Cohesion, at the GM’s discretion.
+On rare occasions, some Imperial Guard squads are issued helmet- or shoulder-mounted vid-casters, allowing a dispersed squad to coordinate their activities much more accurately than verbal communication alone would allow. In many cases, however, the truth is that vid-casters allow a commanding officer to lead a dangerous mission, perhaps a suicide mission, from the safety of his command bunker. The other half of the vid-relay system consists of a receiver, which can take the form of a helmet-mounted visor or “flip-out” eyepiece. [Common-Craftsmanship](../qualities/craftsmanship.md) vid-relays have a maximum range of about 10 km, while Good-Craftsmanship units can often reach 50 km or more. Best-craftsmanship units can maintain a connection between a planetary surface and a ship in orbit, with only minor delay. The effective range of a vid-relay, and the quality of the signal, can be greatly impacted by dense, intervening material or environmental conditions (such as operating underground or in the midst of a gravitic storm.) Vid-relays are usually accompanied by a vox-system. If a Player Character and his Comrade are equipped with a vid-relay, the Player Character gains a +10 bonus to Awareness Tests. Additionally, the Player Character might be able to issue certain instructions or Orders to his Comrade while outside of Cohesion, at the GM’s discretion.
 
 _Source: OW Hammer of the Emperor, p. 125_
 
@@ -879,19 +879,19 @@ _Source: RT Core Rulebook, p. 142_
 
 #### Black Crusade
 
-Void suits are clumsy affairs designed to protect a user against vacuum. A Common Craftsmanship void suit has 12 hours of air and imposes a –10 penalty to Agility Tests. Poor Craftsmanship versions have six hours of air, while Good and Best Craftsmanship versions eliminate the Agility penalty.
+Void suits are clumsy affairs designed to protect a user against vacuum. A [Common Craftsmanship](../qualities/craftsmanship.md) void suit has 12 hours of air and imposes a –10 penalty to Agility Tests. Poor Craftsmanship versions have six hours of air, while Good and Best Craftsmanship versions eliminate the Agility penalty.
 
 _Source: BC Core Rulebook, p. 182_
 
 #### Only War
 
-Void suits are clumsy affairs designed to protect a user against vacuum. A Common Craftsmanship void suit has 12 hours of air and imposes a –10 penalty to Agility Tests. Poor Craftsmanship versions have six hours of air, while Good and Best Craftsmanship versions eliminate the Agility penalty.
+Void suits are clumsy affairs designed to protect a user against vacuum. A [Common Craftsmanship](../qualities/craftsmanship.md) void suit has 12 hours of air and imposes a –10 penalty to Agility Tests. Poor Craftsmanship versions have six hours of air, while Good and Best Craftsmanship versions eliminate the Agility penalty.
 
 _Source: OW Core Rulebook, p. 199_
 
 #### Dark Heresy (2nd ed.)
 
-These fully-sealed suits are essential for operating in the vacuum of space, but can also be useful in toxic or hostile environments. A Common craftsmanship void suit has 12 hours of air and imposes a –10 penalty to Agility tests. Poor craftsmanship versions have six hours of air, while Good and Best craftsmanship versions eliminate the Agility penalty.
+These fully-sealed suits are essential for operating in the vacuum of space, but can also be useful in toxic or hostile environments. A [Common craftsmanship](../qualities/craftsmanship.md) void suit has 12 hours of air and imposes a –10 penalty to Agility tests. Poor craftsmanship versions have six hours of air, while Good and Best craftsmanship versions eliminate the Agility penalty.
 
 _Source: DH2 Core Rulebook, p. 173_
 

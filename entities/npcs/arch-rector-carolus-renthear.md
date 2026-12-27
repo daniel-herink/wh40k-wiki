@@ -46,7 +46,7 @@ sources:
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
 | [Autopistol](../weapons/autopistol.md) | Pistol | 30m | S/–/6 | 1d10+2 (I) | 3 | 18 | 1 Full | Man Stopper Bullets (included in profile) |
-| [Force Sword](../weapons/force-sword.md) | Melee | — | — | 1d10+9 (E) | 7 | — | — | Balanced, Force |
+| [Force Sword](../weapons/force-sword.md) | Melee | — | — | 1d10+9 (E) | 7 | — | — | [Balanced](../qualities/balanced-quality.md), [Force](../qualities/force-quality.md) |
 
 ### Special rules
 

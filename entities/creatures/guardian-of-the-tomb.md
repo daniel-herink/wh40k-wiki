@@ -3,7 +3,7 @@ title: "Guardian of the Tomb"
 slug: guardian-of-the-tomb
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [creature, tech-heresy-and-constructs, line-dw]
 sources:
@@ -37,7 +37,7 @@ sources:
 | Weapon | Range | RoF | Damage | Pen | Clip | Special |
 |---|---|---|---|---|---|---|
 | Bladed Claws | — | — | 2d10+15 R | 8 | — | — |
-| Particle Emitter | 45m | S/2/5 | 3d10+8 E | 12 | Unlimited | Recharge, Tearing |
+| Particle Emitter | 45m | S/2/5 | 3d10+8 E | 12 | Unlimited | [Recharge](../qualities/recharge-quality.md), [Tearing](../qualities/tearing-quality.md) |
 
 _Source: DW The Emperor Protects, p. 95_
 

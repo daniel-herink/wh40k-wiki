@@ -3,7 +3,7 @@ title: "Ork Meganob"
 slug: ork-meganob
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw, ow]
 tags: [creature, orks, line-dw, line-ow]
 sources:
@@ -52,8 +52,8 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 | Weapon | Range | RoF | Damage | Pen | Reload | Special |
 |---|---|---|---|---|---|---|
-| Twin-linked [Shoota](../weapons/shoota.md) | 60m | S/3/10 | 1d10+8 I | 2 | Full | Inaccurate, Twin-Linked, Unreliable |
-| [power claw](../weapons/power-klaw.md) | — | — | 1d10+20 R | 8 | — | Unbalanced |
+| Twin-linked [Shoota](../weapons/shoota.md) | 60m | S/3/10 | 1d10+8 I | 2 | Full | [Inaccurate](../qualities/inaccurate-quality.md), [Twin-Linked](../qualities/twin-linked-quality.md), [Unreliable](../qualities/unreliable-quality.md) |
+| [power claw](../weapons/power-klaw.md) | — | — | 1d10+20 R | 8 | — | [Unbalanced](../qualities/unbalanced-quality.md) |
 
 _Source: DW Mark of the Xenos, p. 63_
 
@@ -91,8 +91,8 @@ _Source: DW Mark of the Xenos, p. 63_
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Power klaw](../weapons/power-klaw.md) | Melee | — | — | 2d10+17 R | 7 | — | — | Power Field, Unwieldy |
-| twin-linked [shoota](../weapons/shoota.md) | Basic | 60m | S/3/– | 1d10+4 I | 0 | 60 | Full | Inaccurate, Twinlinked, Unreliable |
+| [Power klaw](../weapons/power-klaw.md) | Melee | — | — | 2d10+17 R | 7 | — | — | [Power Field](../qualities/power-field-quality.md), [Unwieldy](../qualities/unwieldy-quality.md) |
+| twin-linked [shoota](../weapons/shoota.md) | Basic | 60m | S/3/– | 1d10+4 I | 0 | 60 | Full | [Inaccurate](../qualities/inaccurate-quality.md), [Twinlinked](../qualities/twin-linked-quality.md), [Unreliable](../qualities/unreliable-quality.md) |
 
 _The Wounds total reflects the damage suffered by the Meganobz during the firing of the Ordinatus in Chapter III: The Horn of Mars. Under normal circumstances, Meganobz have 25 Wounds._
 
@@ -136,8 +136,8 @@ _Source: OW Final Testament, p. 142_
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Power klaw](../weapons/power-klaw.md) | Melee | — | — | 2d10+22 R | 7 | — | — | Power Field, Unwieldy |
-| twin-linked big [shoota](../weapons/shoota.md) | Heavy | 80m | S/3/10 | 1d10+6 I | 1 | 40 | 2 Full | Inaccurate, Twin-linked, Unreliable |
+| [Power klaw](../weapons/power-klaw.md) | Melee | — | — | 2d10+22 R | 7 | — | — | [Power Field](../qualities/power-field-quality.md), [Unwieldy](../qualities/unwieldy-quality.md) |
+| twin-linked big [shoota](../weapons/shoota.md) | Heavy | 80m | S/3/10 | 1d10+6 I | 1 | 40 | 2 Full | [Inaccurate](../qualities/inaccurate-quality.md), [Twin-linked](../qualities/twin-linked-quality.md), [Unreliable](../qualities/unreliable-quality.md) |
 
 _Source: OW Enemies of the Imperium, p. 54_
 

@@ -3,7 +3,7 @@ title: "Kantrael Amp7 Hellpistol"
 slug: kantrael-amp7-hellpistol
 type: weapon
 created: 2026-12-23
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dh1]
 tags: [weapon, line-dh1, fan-made]
 authority: fan
@@ -20,7 +20,7 @@ class: ["Pistol"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 Las Weapons | 10 | fan | Pistol | 35m | S/-/- | by magazine | by magazine | Heavy Pistol Sabot-rack | Full | Reliable, Hefty | 12.5kg (including sabot rack) | 345 | Scarce |
+| DH1 Las Weapons | 10 | fan | Pistol | 35m | S/-/- | by magazine | by magazine | Heavy Pistol Sabot-rack | Full | [Reliable](../qualities/reliable-quality.md), [Hefty](../qualities/hefty-quality.md) | 12.5kg (including sabot rack) | 345 | Scarce |
 
 ## Description
 

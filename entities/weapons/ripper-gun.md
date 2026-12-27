@@ -18,8 +18,8 @@ class: ["Exotic", "Heavy"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| OW Core Rulebook | 175 | official | Heavy | 30m | S/–/6 | 1d10+8 I | 0 | 48 | 2 Full | Ogryn-Proof, Scatter | 35 kg | — | Common |
-| DH1 Humanity's Shield (5-6-17) | 59 | fan | Exotic | 30m | S/-/6 | 1d10+8I | 0 | 48 | 2 Full | Scatter | 35 kg | 500 | Common |
+| OW Core Rulebook | 175 | official | Heavy | 30m | S/–/6 | 1d10+8 I | 0 | 48 | 2 Full | [Ogryn-Proof](../qualities/ogryn-proof-quality.md), [Scatter](../qualities/scatter-quality.md) | 35 kg | — | Common |
+| DH1 Humanity's Shield (5-6-17) | 59 | fan | Exotic | 30m | S/-/6 | 1d10+8I | 0 | 48 | 2 Full | [Scatter](../qualities/scatter-quality.md) | 35 kg | 500 | Common |
 
 ## Description
 

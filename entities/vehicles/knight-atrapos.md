@@ -37,7 +37,7 @@ _Fan-made material._
 
 **Catastrophic Destruction:** If the Knight is destroyed, it automatically suffers an Apocalyptic Explosion at the double the maximum range result. Damage is rolled as normal.
 
-**Macro-Extinction Protocols:** When making ranged attacks against Super-heavy vehicles and Creatures of size Immense (+40) or larger, the Knight Atrapos’s weapons gain the Twin-Linked Quality.
+**Macro-Extinction Protocols:** When making ranged attacks against Super-heavy vehicles and Creatures of size Immense (+40) or larger, the Knight Atrapos’s weapons gain the [Twin-Linked](../qualities/twin-linked-quality.md) Quality.
 
 ## Description
 

@@ -3,7 +3,7 @@ title: "Kinslayer"
 slug: kinslayer
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [creature, daemons-of-khorne, line-bc]
 sources:
@@ -39,7 +39,7 @@ sources:
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| [Hellblade](../weapons/hellblade.md) | Melee | 1d10+16 R | 10 | Balanced, Power Field, weapon deals +2 Damage for every foe it kills in that encounter |
+| [Hellblade](../weapons/hellblade.md) | Melee | 1d10+16 R | 10 | [Balanced](../qualities/balanced-quality.md), [Power Field](../qualities/power-field-quality.md), weapon deals +2 Damage for every foe it kills in that encounter |
 
 ### Special rules
 
@@ -47,7 +47,7 @@ sources:
 
 **Daemonic Presence:** All enemies within 10 metres of a Bloodletter suffer –10 penalty to Willpower Tests.
 
-**Daemon Slayer:** When Kinslayer attacks any character aligned with a deity other than Khorne, his Hellblade gains the Tearing Quality. Should this be a Daemon, his weapon also gains the Felling (3) Quality.
+**Daemon Slayer:** When Kinslayer attacks any character aligned with a deity other than Khorne, his Hellblade gains the [Tearing](../qualities/tearing-quality.md) Quality. Should this be a Daemon, his weapon also gains the [Felling](../qualities/felling-quality.md) (3) Quality.
 
 _Source: BC Tome of Blood, p. 88_
 

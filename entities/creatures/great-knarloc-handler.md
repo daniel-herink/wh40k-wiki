@@ -3,7 +3,7 @@ title: "Great Knarloc Handler"
 slug: great-knarloc-handler
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [creature, tau-empire, line-dw]
 sources:
@@ -38,7 +38,7 @@ sources:
 |---|---|---|---|---|---|---|---|
 | [Kroot Rifle](../weapons/kroot-rifle.md) | 110m | S/–/– | 1d10+5 E | 1 | 6 | 2 Full | in melee (1d10+6 R; Balanced) |
 | Kroot beak | — | — | 1d5+10 R | 0 | — | — | — |
-| [Kroot Bolt Thrower](../weapons/kroot-bolt-thrower.md) (one per beast) | 60m | S/–/– | 2d10 X | 0 | 20 | 5 Full | Blast (4) |
+| [Kroot Bolt Thrower](../weapons/kroot-bolt-thrower.md) (one per beast) | 60m | S/–/– | 2d10 X | 0 | 20 | 5 Full | [Blast](../qualities/blast-quality.md) (4) |
 
 ### Special rules
 

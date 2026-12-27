@@ -35,7 +35,7 @@ sources:
 | Weapon | Range | RoF | Damage | Pen | Reload | Special |
 |---|---|---|---|---|---|---|
 | Pump Shotgun | 30m | S/–/– | 1d10+4 | 0 | 2Full | 8 Clip |
-| [hammer](../weapons/hammer.md) | — | — | 1d10+2 | — | — | Primitive |
+| [hammer](../weapons/hammer.md) | — | — | 1d10+2 | — | — | [Primitive](../qualities/primitive-quality.md) |
 
 _Includes Strength Bonus._
 

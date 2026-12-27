@@ -37,19 +37,19 @@ sources:
 
 | Weapon | Mounting | Facing | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|---|
-| Baneblade Cannon | Turret | — | 750m | S/–/– | 3d10+15 X | 10 | 12 | 3 Full | Blast [12], Concussive [3], Reliable |
-| M34 Auto-cannon | Co-axial | — | 300m | S/3/– | 3d10+8 I | 6 | 20 | 2 Full | Ogryn-Proof, Reliable |
-| [Demolisher Cannon](../weapons/demolisher-cannon.md) | Hull | Front | 50m | S/–/– | 4d10+20 X | 10 | 2 | Full | Blast [10], Concussive [3] |
-| [Twin-linked Heavy Bolter](../weapons/heavy-bolter.md) | Turret | — | 150m | –/–/6 | 1d10+8 X | 5 | 60 | Full | Tearing, Twin-Linked |
-| [Twin-linked Heavy Bolters](../weapons/heavy-bolter.md) | Sponson | Left/Right | 150m | –/–/6 | 1d10+8 X | 5 | 60 | Full | Tearing, Twin-Linked |
-| [Lascannons](../weapons/lascannon.md) | Turret | — | 300m | S/–/– | 5d10+10 E | 10 | 30 | 2 Full | Proven [3] |
+| Baneblade Cannon | Turret | — | 750m | S/–/– | 3d10+15 X | 10 | 12 | 3 Full | [Blast](../qualities/blast-quality.md) [12], [Concussive](../qualities/concussive-quality.md) [3], [Reliable](../qualities/reliable-quality.md) |
+| M34 Auto-cannon | Co-axial | — | 300m | S/3/– | 3d10+8 I | 6 | 20 | 2 Full | [Ogryn-Proof](../qualities/ogryn-proof-quality.md), [Reliable](../qualities/reliable-quality.md) |
+| [Demolisher Cannon](../weapons/demolisher-cannon.md) | Hull | Front | 50m | S/–/– | 4d10+20 X | 10 | 2 | Full | [Blast](../qualities/blast-quality.md) [10], [Concussive](../qualities/concussive-quality.md) [3] |
+| [Twin-linked Heavy Bolter](../weapons/heavy-bolter.md) | Turret | — | 150m | –/–/6 | 1d10+8 X | 5 | 60 | Full | [Tearing](../qualities/tearing-quality.md), [Twin-Linked](../qualities/twin-linked-quality.md) |
+| [Twin-linked Heavy Bolters](../weapons/heavy-bolter.md) | Sponson | Left/Right | 150m | –/–/6 | 1d10+8 X | 5 | 60 | Full | [Tearing](../qualities/tearing-quality.md), [Twin-Linked](../qualities/twin-linked-quality.md) |
+| [Lascannons](../weapons/lascannon.md) | Turret | — | 300m | S/–/– | 5d10+10 E | 10 | 30 | 2 Full | [Proven](../qualities/proven-quality.md) [3] |
 
 ### Options
 
 | Weapon | Mounting | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
 | [Heavy Stubber](../weapons/heavy-stubber.md) † | Pintle | 100m | –/–/8 | 1d10+4 I | 3 | 80 | 2 Full | — |
-| [Storm Bolter](../weapons/storm-bolter.md) † | Pintle | 90m | S/2/4 | 1d10+5 X | 4 | 60 | Full | Storm, Tearing |
+| [Storm Bolter](../weapons/storm-bolter.md) † | Pintle | 90m | S/2/4 | 1d10+5 X | 4 | 60 | Full | [Storm](../qualities/storm-quality.md), [Tearing](../qualities/tearing-quality.md) |
 
 † The Baneblade may take one Pintlemounted weapon mounted atop the turret (choose one of the following).
 

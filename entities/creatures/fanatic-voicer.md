@@ -3,7 +3,7 @@ title: "Fanatic Voicer"
 slug: fanatic-voicer
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dh1]
 tags: [creature, heretics-and-cultists, line-dh1]
 sources:
@@ -34,10 +34,10 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| cleaver | — | — | 1d10+5 R | — | — | — | Primitive, Unbalanced |
-| [shotgun](../weapons/shotgun.md) | 30m | S/–/– | 1d10+4 I | 0 | 2 | 2 Full | Scatter, Reliable |
+| cleaver | — | — | 1d10+5 R | — | — | — | [Primitive](../qualities/primitive-quality.md), [Unbalanced](../qualities/unbalanced-quality.md) |
+| [shotgun](../weapons/shotgun.md) | 30m | S/–/– | 1d10+4 I | 0 | 2 | 2 Full | [Scatter](../qualities/scatter-quality.md), [Reliable](../qualities/reliable-quality.md) |
 | [autopistol](../weapons/autopistol.md) | 30m | –/–/– | 1d10+2 I | 0 | 18 | 18 | — |
-| [lasgun](../weapons/lasgun.md) | 100m | S/3/– | 1d10+3 E | 0 | 60 | Half | Reliable |
+| [lasgun](../weapons/lasgun.md) | 100m | S/3/– | 1d10+3 E | 0 | 60 | Half | [Reliable](../qualities/reliable-quality.md) |
 
 _Source: DH1 Core Rulebook, p. 392_
 

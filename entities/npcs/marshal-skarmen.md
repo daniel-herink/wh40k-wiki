@@ -34,8 +34,8 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| [Bolt pistol](../weapons/bolt-pistol.md) | 30m | S/2/– | 1d10+5 X | 4 | 8 | Full | Tearing |
-| [shock maul](../weapons/shock-maul.md) | — | — | 1d10+34 I | — | — | — | Shocking |
+| [Bolt pistol](../weapons/bolt-pistol.md) | 30m | S/2/– | 1d10+5 X | 4 | 8 | Full | [Tearing](../qualities/tearing-quality.md) |
+| [shock maul](../weapons/shock-maul.md) | — | — | 1d10+34 I | — | — | — | [Shocking](../qualities/shocking-quality.md) |
 
 ### Special rules
 

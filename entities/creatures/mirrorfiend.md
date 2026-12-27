@@ -3,7 +3,7 @@ title: "Mirrorfiend"
 slug: mirrorfiend
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [creature, beasts-and-monsters, line-bc]
 sources:
@@ -40,7 +40,7 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Head-mounted Daemon Pincers | 4d10+20 R | 2 | Warp Weapon |
+| Head-mounted Daemon Pincers | 4d10+20 R | 2 | [Warp Weapon](../qualities/warp-weapon-quality.md) |
 
 ### Special rules
 

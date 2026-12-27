@@ -3,7 +3,7 @@ title: "Solo Boltgun"
 slug: solo-boltgun
 type: weapon
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [rt]
 tags: [weapon, line-rt, no-description]
 sources:
@@ -17,7 +17,7 @@ class: ["Basic"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT Into the Storm | 114 | official | Basic | 100m | S/–/– | 1d10+5 X | 4 | 8 | Full | Accurate, Tearing, Reliable | 7 kg | Very Rare |
+| RT Into the Storm | 114 | official | Basic | 100m | S/–/– | 1d10+5 X | 4 | 8 | Full | [Accurate](../qualities/accurate-quality.md), [Tearing](../qualities/tearing-quality.md), [Reliable](../qualities/reliable-quality.md) | 7 kg | Very Rare |
 
 ## Description
 

@@ -17,7 +17,7 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|
-| RT The Koronus Bestiary | 71 | official | Melee | 1d5+3 I | 0 | Shocking | 2 kg | Rare |
+| RT The Koronus Bestiary | 71 | official | Melee | 1d5+3 I | 0 | [Shocking](../qualities/shocking-quality.md) | 2 kg | Rare |
 
 ## Description
 

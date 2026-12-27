@@ -17,7 +17,7 @@ class: ["Vehicle"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| OW Core Rulebook | 175 | official | Vehicle | 50m | S/–/– | 4d10+20 X | 10 | 2 | Full | Blast (10), Concussive (3) | 400 kg | Rare |
+| OW Core Rulebook | 175 | official | Vehicle | 50m | S/–/– | 4d10+20 X | 10 | 2 | Full | [Blast](../qualities/blast-quality.md) (10), [Concussive](../qualities/concussive-quality.md) (3) | 400 kg | Rare |
 
 ## Description
 

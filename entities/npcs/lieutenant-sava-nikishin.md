@@ -3,7 +3,7 @@ title: "Lieutenant Sava Nikishin"
 slug: lieutenant-sava-nikishin
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [ow]
 tags: [npc, people-of-the-imperium, line-ow]
 sources:
@@ -34,19 +34,19 @@ sources:
 
 **Traits:** [Touched by the Fates](../traits/touched-by-the-fates-trait.md) (2)
 
-**Gear:** Vostroyan Firstborn officer’s uniform, rebreather, micro-bead, 4 bolt pistol clips, 1kg demolition charge, Good Craftsmanship void suit, drop harness, Imperial Infantryman’s Uplifting Primer
+**Gear:** Vostroyan Firstborn officer’s uniform, rebreather, micro-bead, 4 bolt pistol clips, 1kg demolition charge, [Good Craftsmanship](../qualities/craftsmanship.md) void suit, drop harness, Imperial Infantryman’s Uplifting Primer
 
 **Threat Rating:** Elite
 
-**Weapons:** Plasma pistol, Good Craftsmanship chainsword, combat knife, 2 photon flash grenades, 2 smoke grenades
+**Weapons:** Plasma pistol, [Good Craftsmanship](../qualities/craftsmanship.md) chainsword, combat knife, 2 photon flash grenades, 2 smoke grenades
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Plasma pistol](../weapons/plasma-pistol.md) | Pistol | 30m | S/2/– | 1d10+6 E | 6 | 10 | 3 Full | Maximal, Overheat |
-| Good Craftsmanship [chainsword](../weapons/chainsword.md) | Melee | — | — | 1d10+5 R | 2 | — | — | Balanced, Tearing |
+| [Plasma pistol](../weapons/plasma-pistol.md) | Pistol | 30m | S/2/– | 1d10+6 E | 6 | 10 | 3 Full | [Maximal](../qualities/maximal-quality.md), [Overheat](../qualities/overheats-quality.md) |
+| Good Craftsmanship [chainsword](../weapons/chainsword.md) | Melee | — | — | 1d10+5 R | 2 | — | — | [Balanced](../qualities/balanced-quality.md), [Tearing](../qualities/tearing-quality.md) |
 | [combat knife](../weapons/combat-knife.md) | Melee | — | — | 1d5+3 R | 0 | — | — | — |
-| photon flash grenades | — | 9m | S/–/– | — | — | — | — | Blast [10] |
-| smoke grenades | — | 9m | S/–/– | — | — | — | — | Smoke [6] |
+| photon flash grenades | — | 9m | S/–/– | — | — | — | — | [Blast](../qualities/blast-quality.md) [10] |
+| smoke grenades | — | 9m | S/–/– | — | — | — | — | [Smoke](../qualities/smoke-quality.md) [6] |
 
 ### Special rules
 

@@ -34,7 +34,7 @@ sources:
 
 | Weapon | Facing | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| Radcannon | Front | 150m (2 AU) | S/–/– | 3d10+10 E | 10 | 100 | 2 Full | Unreliable |
+| Radcannon | Front | 150m (2 AU) | S/–/– | 3d10+10 E | 10 | 100 | 2 Full | [Unreliable](../qualities/unreliable-quality.md) |
 | Flechette Cannons | Front/Left/Rear or Front/Right/ Rear | 300m (3 AU) | S/4/– | 3d10+10 R | 3 | 500 | 2 Full | Gains +10 bonus to hit against vehicles and deals 3d10+20 damage at short range instead of 3d10+10 |
 
 ### Special rules

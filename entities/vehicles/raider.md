@@ -49,7 +49,7 @@ sources:
 
 | Weapon | Mounting | Facing | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|---|
-| [Dark lance](../weapons/dark-lance.md) † | Gunner-operated | Front | 160m | S/–/– | 3d10+10 X | 20 | 50 | 3 Full | Felling, Proven [4] |
+| [Dark lance](../weapons/dark-lance.md) † | Gunner-operated | Front | 160m | S/–/– | 3d10+10 X | 20 | 50 | 3 Full | [Felling](../qualities/felling-quality.md), [Proven](../qualities/proven-quality.md) [4] |
 | [Disintegrator cannon](../weapons/disintegrator-cannon.md) † | — | Front | 150m | –/–/5 | 1d10+12 E | 12 | 150 | 3 Full | — |
 
 † One of the weapons joined by “or”.
@@ -92,7 +92,7 @@ _Source: RT The Soul Reaver, p. 139–140_
 
 | Weapon | Mounting | Facing | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|---|
-| [Dark lance](../weapons/dark-lance.md) † | Sponson | Front | 200m | S/–/– | 4d10+7 E | 5 | — | — | Lance |
+| [Dark lance](../weapons/dark-lance.md) † | Sponson | Front | 200m | S/–/– | 4d10+7 E | 5 | — | — | [Lance](../qualities/lance-quality.md) |
 | Disintegrator † | Sponson | Front | 200m | –/–/10 | 2d10+6 E | 9 | — | — | — |
 
 † Sponson-mounted weapon (choose one of the following).
@@ -135,7 +135,7 @@ _Source: OW Core Rulebook, p. 363_
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Dark Lance](../weapons/dark-lance.md) † | Basic | 200m | S/–/– | 2d10+14 (E) | 5 | 100 | 3 Full | Lance |
+| [Dark Lance](../weapons/dark-lance.md) † | Basic | 200m | S/–/– | 2d10+14 (E) | 5 | 100 | 3 Full | [Lance](../qualities/lance-quality.md) |
 
 † One turret-mounted dark lance.
 

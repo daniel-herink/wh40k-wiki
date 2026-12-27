@@ -3,7 +3,7 @@ title: "Battle Sister of Our Martyred Lady"
 slug: battle-sister-of-our-martyred-lady
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [creature, people-of-the-imperium, line-dw]
 sources:
@@ -36,8 +36,8 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| Godwyn De’Az Pattern Bolter | 90m | S/2/– | 1d10+7 X | 4 | 30 | Full | Reliable, Tearing |
-| Sarissa | — | — | 1d10+6 R | 0 | — | — | Unbalanced |
+| Godwyn De’Az Pattern Bolter | 90m | S/2/– | 1d10+7 X | 4 | 30 | Full | [Reliable](../qualities/reliable-quality.md), [Tearing](../qualities/tearing-quality.md) |
+| Sarissa | — | — | 1d10+6 R | 0 | — | — | [Unbalanced](../qualities/unbalanced-quality.md) |
 
 ### Special rules
 

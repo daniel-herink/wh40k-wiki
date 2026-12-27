@@ -3,7 +3,7 @@ title: "Macro Hammer"
 slug: macro-hammer
 type: weapon
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -17,7 +17,7 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|
-| RT Into the Storm | 124 | official | Melee | — | 1d10+7 E | 10 | Power Field | 8 kg | Extremely Rare |
+| RT Into the Storm | 124 | official | Melee | — | 1d10+7 E | 10 | [Power Field](../qualities/power-field-quality.md) | 8 kg | Extremely Rare |
 
 ## Description
 

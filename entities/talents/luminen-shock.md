@@ -3,7 +3,7 @@ title: "Luminen Shock"
 slug: luminen-shock
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-26
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [talent, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -36,19 +36,19 @@ _Source: DH1 Core Rulebook, p. 119_
 
 ### Rogue Trader
 
-The power of the Explorer’s Potentia Coil flows through a network of inductors within his flesh, allowing him to channel this energy into his blows. In close combat, a successful Weapon Skill Test or Grapple delivers the shock. The Luminen Shock inflicts 1d10+3 points of Energy Damage with the Shocking Quality (see page 116). The Explorer must pass a Toughness Test when using this ability or gain a level of Fatigue. Talent Use: Half Action Attack
+The power of the Explorer’s Potentia Coil flows through a network of inductors within his flesh, allowing him to channel this energy into his blows. In close combat, a successful Weapon Skill Test or Grapple delivers the shock. The Luminen Shock inflicts 1d10+3 points of Energy Damage with the [Shocking](../qualities/shocking-quality.md) Quality (see page 116). The Explorer must pass a Toughness Test when using this ability or gain a level of Fatigue. Talent Use: Half Action Attack
 
 _Source: RT Core Rulebook, p. 102_
 
 ### Deathwatch
 
-The power of the character’s Potentia Coil flows through a network of inductors within his flesh. This allows the character to channel this energy into his blows. In close combat, a successful Weapon Skill Test or Grapple delivers the shock. The Luminen Shock inflicts 1d10+3 points of Energy Damage with the Shocking Quality. The character must pass a Toughness Test when he uses this ability or gain a level of Fatigue. Talent Use: Half Action Attack
+The power of the character’s Potentia Coil flows through a network of inductors within his flesh. This allows the character to channel this energy into his blows. In close combat, a successful Weapon Skill Test or Grapple delivers the shock. The Luminen Shock inflicts 1d10+3 points of Energy Damage with the [Shocking](../qualities/shocking-quality.md) Quality. The character must pass a Toughness Test when he uses this ability or gain a level of Fatigue. Talent Use: Half Action Attack
 
 _Source: DW Core Rulebook, p. 123_
 
 ### Black Crusade
 
-The energies charged in the Heretic’s Luminen Capacitors can be expelled as he grapples with an opponent. By making a successful melee attack (without penalties for being unarmed) or instead of doing Damage during a grapple, the Heretic may deal 1d10 plus his Willpower Bonus in Energy Damage with Pen 2 and the Shocking Quality.
+The energies charged in the Heretic’s Luminen Capacitors can be expelled as he grapples with an opponent. By making a successful melee attack (without penalties for being unarmed) or instead of doing Damage during a grapple, the Heretic may deal 1d10 plus his Willpower Bonus in Energy Damage with Pen 2 and the [Shocking](../qualities/shocking-quality.md) Quality.
 
 _Source: BC Core Rulebook, p. 128_
 
@@ -60,6 +60,6 @@ _Source: OW Core Rulebook, p. 148_
 
 ### Dark Heresy (2nd ed.)
 
-The energies charged in the Acolyte’s Luminen Capacitors can be expelled by touching a foe. The character always counts as being equipped with a melee weapon that inflicts 1d10 plus his WPB in Energy damage, with Pen 0 and the Shocking quality. He always counts as having Weapon Training for it and after making this attack, he must pass a Toughness test or suffer 1 level of Fatigue.
+The energies charged in the Acolyte’s Luminen Capacitors can be expelled by touching a foe. The character always counts as being equipped with a melee weapon that inflicts 1d10 plus his WPB in Energy damage, with Pen 0 and the [Shocking](../qualities/shocking-quality.md) quality. He always counts as having Weapon Training for it and after making this attack, he must pass a Toughness test or suffer 1 level of Fatigue.
 
 _Source: DH2 Core Rulebook, p. 130_

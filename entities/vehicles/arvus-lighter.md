@@ -120,7 +120,7 @@ _Source: RT Into the Storm, p. 181_
 
 **Cargo Hauler:** Designed primarily for carrying cargo to and from orbit, an Arvus Lighter can carry several tonnes of additional equipment, small gun emplacements, and even light vehicles. If not lifting cargo, it doubles its carrying capacity for cramped-butmanageable transportation.
 
-**Ceramite Hull:** Designed to leave and re-enter the atmosphere very quickly, the Arvus Lighter’s ceramite plating makes it more resistant to heat-based weaponry. Attacks made against it with weapons with the Melta quality do not benefit from that quality.
+**Ceramite Hull:** Designed to leave and re-enter the atmosphere very quickly, the Arvus Lighter’s ceramite plating makes it more resistant to heat-based weaponry. Attacks made against it with weapons with the [Melta](../qualities/melta-quality.md) quality do not benefit from that quality.
 
 ### Description
 

@@ -32,7 +32,7 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Shadow barbs | 1d10+3 R | 3 | Tearing |
+| Shadow barbs | 1d10+3 R | 3 | [Tearing](../qualities/tearing-quality.md) |
 
 ### Special rules
 

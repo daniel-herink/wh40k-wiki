@@ -3,7 +3,7 @@ title: "Commander Orran Reynolds"
 slug: commander-orran-reynolds
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [rt]
 tags: [npc, people-of-the-imperium, line-rt]
 sources:
@@ -35,7 +35,7 @@ sources:
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
 | [Shotgun](../weapons/shotgun.md) | 30m | S/–/– | 1d10+4 I | 0 | 8 | 2 Full Scatter | — |
-| Shock Truncheon | — | — | 1d10+4 I | 0 | — | — | Shocking |
+| Shock Truncheon | — | — | 1d10+4 I | 0 | — | — | [Shocking](../qualities/shocking-quality.md) |
 
 _Source: RT Warpstorm 1: The Frozen Reaches, p. 66_
 

@@ -35,7 +35,7 @@ sources:
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
 | Bite | 1d10+4 R | 3 | — |
-| Toxic Maw | 1d10+6 R | 4 | Toxic |
+| Toxic Maw | 1d10+6 R | 4 | [Toxic](../qualities/toxic-quality.md) |
 
 ### Special rules
 

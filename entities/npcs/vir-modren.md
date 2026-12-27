@@ -3,7 +3,7 @@ title: "Vir Modren"
 slug: vir-modren
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [rt]
 tags: [npc, tech-heresy-and-constructs, line-rt]
 sources:
@@ -37,9 +37,9 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| Best Craftsmanship officer’s cutlass | Melee | — | — | 1d10+4 R | 0 | — | — | Shocking |
-| Belasco duelling pistol | Pistol | 45m | S/–/– | 1d10+5 E | 4 | 1 | Full | Accurate |
-| [needle pistol](../weapons/needle-pistol.md) | Pistol | 30m | S/–/– | 1d10 R | 0 | 6 | Full | Accurate, Toxic |
+| Best Craftsmanship officer’s cutlass | Melee | — | — | 1d10+4 R | 0 | — | — | [Shocking](../qualities/shocking-quality.md) |
+| Belasco duelling pistol | Pistol | 45m | S/–/– | 1d10+5 E | 4 | 1 | Full | [Accurate](../qualities/accurate-quality.md) |
+| [needle pistol](../weapons/needle-pistol.md) | Pistol | 30m | S/–/– | 1d10 R | 0 | 6 | Full | [Accurate](../qualities/accurate-quality.md), [Toxic](../qualities/toxic-quality.md) |
 
 _Source: RT Twilight Crusade, p. 95_
 

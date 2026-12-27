@@ -41,7 +41,7 @@ sources:
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| [Flensing Blade](../weapons/flensing-blade.md) | Melee | 1d10+8 R | 3 | Balanced, Razor Sharp |
+| [Flensing Blade](../weapons/flensing-blade.md) | Melee | 1d10+8 R | 3 | [Balanced](../qualities/balanced-quality.md), [Razor Sharp](../qualities/razor-sharp-quality.md) |
 
 ### Special rules
 

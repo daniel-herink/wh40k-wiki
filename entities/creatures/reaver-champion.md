@@ -3,7 +3,7 @@ title: "Reaver Champion"
 slug: reaver-champion
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [creature, chaos-space-marines, line-dw]
 sources:
@@ -36,7 +36,7 @@ sources:
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| Accursed Eviscerator | Melee | 2d10+11 R | 3 | Felling [1], Razor-Sharp, Tearing, Unwieldy |
+| Accursed Eviscerator | Melee | 2d10+11 R | 3 | [Felling](../qualities/felling-quality.md) [1], [Razor-Sharp](../qualities/razor-sharp-quality.md), [Tearing](../qualities/tearing-quality.md), [Unwieldy](../qualities/unwieldy-quality.md) |
 
 ### Special rules
 

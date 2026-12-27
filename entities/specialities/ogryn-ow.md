@@ -3,7 +3,7 @@ title: "Ogryn (OW)"
 slug: ogryn-ow
 type: ow-speciality
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [ow]
 tags: [speciality, support-specialist, line-ow]
 sources:
@@ -27,7 +27,7 @@ Only War [Support Specialist speciality](specialities.md).
 
 **Starting Traits:** [Auto-Stabilised](../traits/auto-stabilised.md), But It Dark in Dere!, [Clumsy](../traits/clumsy.md), [Size](../traits/size.md) (Hulking), [Sturdy](../traits/sturdy.md), [Unnatural Strength](../traits/unnatural-characteristic.md) (+2), [Unnatural Toughness](../traits/unnatural-characteristic.md) (+2).
 
-**Specialist Equipment:** Common Craftsmanship ripper gun, 1d5 frag grenades.
+**Specialist Equipment:** [Common Craftsmanship](../qualities/craftsmanship.md) ripper gun, 1d5 frag grenades.
 
 **Wounds:** 25+1d5
 

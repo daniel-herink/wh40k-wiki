@@ -3,7 +3,7 @@ title: "Astartes Power Fist"
 slug: astartes-power-fist
 type: weapon
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dw, bc]
 tags: [weapon, line-dw, line-bc]
 sources:
@@ -20,9 +20,9 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability | Req | Renown |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DW Core Rulebook | 155 | official | Melee | — | — | 2d10† E | 9 | — | — | Power Field, Unwieldy | 25 kg | — | 30 | Distinguished |
-| DW Final Sanction (as “Powerfist”) | 20 | official | — | — | — | 2d10 | 9 | — | — | Power Field, Unwieldy | — | — | — | — |
-| BC Core Rulebook (as “Power Fist (Legion)”) | 165 | official | Melee | — | — | 2d10 E | 9 | — | — | Power Field, Unwieldy | 25 kg | Extremely Rare | — | — |
+| DW Core Rulebook | 155 | official | Melee | — | — | 2d10† E | 9 | — | — | [Power Field](../qualities/power-field-quality.md), [Unwieldy](../qualities/unwieldy-quality.md) | 25 kg | — | 30 | Distinguished |
+| DW Final Sanction (as “Powerfist”) | 20 | official | — | — | — | 2d10 | 9 | — | — | [Power Field](../qualities/power-field-quality.md), [Unwieldy](../qualities/unwieldy-quality.md) | — | — | — | — |
+| BC Core Rulebook (as “Power Fist (Legion)”) | 165 | official | Melee | — | — | 2d10 E | 9 | — | — | [Power Field](../qualities/power-field-quality.md), [Unwieldy](../qualities/unwieldy-quality.md) | 25 kg | Extremely Rare | — | — |
 
 ## Description
 

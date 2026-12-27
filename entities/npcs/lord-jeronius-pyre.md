@@ -43,8 +43,8 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| Archaeotech [Laspistol](../weapons/laspistol.md) | Pistol | 40m | S/3/– | 1d10+5 (E) | 3 | 30 | 1 Full | Reliable, Tearing |
-| Ceremonial Cane | Melee | — | — | 1d10+6 (E) | 3 | — | — | Balanced, Power Field |
+| Archaeotech [Laspistol](../weapons/laspistol.md) | Pistol | 40m | S/3/– | 1d10+5 (E) | 3 | 30 | 1 Full | [Reliable](../qualities/reliable-quality.md), [Tearing](../qualities/tearing-quality.md) |
+| Ceremonial Cane | Melee | — | — | 1d10+6 (E) | 3 | — | — | [Balanced](../qualities/balanced-quality.md), [Power Field](../qualities/power-field-quality.md) |
 
 ### Special rules
 

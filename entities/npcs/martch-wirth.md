@@ -3,7 +3,7 @@ title: "Martch Wirth"
 slug: martch-wirth
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [npc, outlaws-and-renegades, line-dw]
 sources:
@@ -34,7 +34,7 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| Weathered [Laspistol](../weapons/laspistol.md) | 30m | S/–/– | 1d10+3 E | 0 | 30 | Full | Reliable |
+| Weathered [Laspistol](../weapons/laspistol.md) | 30m | S/–/– | 1d10+3 E | 0 | 30 | Full | [Reliable](../qualities/reliable-quality.md) |
 | Cane | — | — | 1d10 I | 0 | — | — | — |
 
 ### Special rules

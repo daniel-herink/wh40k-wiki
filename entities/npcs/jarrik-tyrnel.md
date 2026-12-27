@@ -38,8 +38,8 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Bolt Pistol](../weapons/bolt-pistol.md) | Pistol | 30m | S/2/– | 1d10+6 (E) | 6 | 10 | 3 Full | Tearing |
-| Hallucinogen Grenade | Thrown | — | — | — | 0 | — | — | Blast (6), Hallucinogenic (2) |
+| [Bolt Pistol](../weapons/bolt-pistol.md) | Pistol | 30m | S/2/– | 1d10+6 (E) | 6 | 10 | 3 Full | [Tearing](../qualities/tearing-quality.md) |
+| Hallucinogen Grenade | Thrown | — | — | — | 0 | — | — | [Blast](../qualities/blast-quality.md) (6), [Hallucinogenic](../qualities/hallucinogenic-quality.md) (2) |
 
 ### Special rules
 

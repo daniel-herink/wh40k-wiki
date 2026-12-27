@@ -3,7 +3,7 @@ title: "Osedex"
 slug: osedex
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dh1]
 tags: [creature, beasts-and-monsters, line-dh1]
 sources:
@@ -40,7 +40,7 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Mandibles | 1d10+12 R | 10 | Tearing |
+| Mandibles | 1d10+12 R | 10 | [Tearing](../qualities/tearing-quality.md) |
 
 _Includes Strength Bonus._
 

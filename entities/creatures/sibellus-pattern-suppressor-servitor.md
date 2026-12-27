@@ -34,9 +34,9 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| Auto-Grenade Launcher with Choke Grenades | Basic | 60m | S/2/– | — | 0 | 40 | 4 Full | Blast [1d10+3], Special |
-| [Webber](../weapons/webber.md) | Basic | 50m | S/–/– | — | 0 | 40 | 4 Full | Blast [5], Snare |
-| Pneumatic Piston Launcher | Melee | — | — | 1d10+6 I | 2 | — | — | Dual Attack Mode, Unwieldy |
+| Auto-Grenade Launcher with Choke Grenades | Basic | 60m | S/2/– | — | 0 | 40 | 4 Full | [Blast](../qualities/blast-quality.md) [1d10+3], Special |
+| [Webber](../weapons/webber.md) | Basic | 50m | S/–/– | — | 0 | 40 | 4 Full | [Blast](../qualities/blast-quality.md) [5], [Snare](../qualities/snare-quality.md) |
+| Pneumatic Piston Launcher | Melee | — | — | 1d10+6 I | 2 | — | — | Dual Attack Mode, [Unwieldy](../qualities/unwieldy-quality.md) |
 
 ### Special rules
 

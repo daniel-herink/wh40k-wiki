@@ -3,7 +3,7 @@ title: "Lychguard"
 slug: lychguard
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw, bc]
 tags: [creature, necrons, line-dw, line-bc]
 sources:
@@ -52,9 +52,9 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| [Warscythe](../weapons/warscythe.md) | 2d10+20 E | 9 | Felling [1], Power Field, Unwieldy |
-| [Hyperphase Sword](../weapons/hyperphase-sword.md) | 1d10+20 E | 6 | Balanced, Power Field |
-| [Dispersion Shield](../weapons/dispersion-shield.md) | 1d10+14 I | 0 | Defensive, Special |
+| [Warscythe](../weapons/warscythe.md) | 2d10+20 E | 9 | [Felling](../qualities/felling-quality.md) [1], [Power Field](../qualities/power-field-quality.md), [Unwieldy](../qualities/unwieldy-quality.md) |
+| [Hyperphase Sword](../weapons/hyperphase-sword.md) | 1d10+20 E | 6 | [Balanced](../qualities/balanced-quality.md), [Power Field](../qualities/power-field-quality.md) |
+| [Dispersion Shield](../weapons/dispersion-shield.md) | 1d10+14 I | 0 | [Defensive](../qualities/defensive-quality.md), Special |
 
 #### Special rules
 
@@ -98,8 +98,8 @@ _Source: DW The Outer Reach, p. 132_
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| [Hyperphase Sword](../weapons/hyperphase-sword.md) | 1d10+14 R | 5 | Balanced, Power Field |
-| [Dispersion Shield](../weapons/dispersion-shield.md) | 1d5+9 I | 0 | Defensive, Dispersion Field |
+| [Hyperphase Sword](../weapons/hyperphase-sword.md) | 1d10+14 R | 5 | [Balanced](../qualities/balanced-quality.md), [Power Field](../qualities/power-field-quality.md) |
+| [Dispersion Shield](../weapons/dispersion-shield.md) | 1d5+9 I | 0 | [Defensive](../qualities/defensive-quality.md), Dispersion Field |
 
 #### Special rules
 
@@ -141,9 +141,9 @@ _Source: BC Hand of Corruption, p. 138_
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| [Warscythe](../weapons/warscythe.md) | 2d10+28 E | 9 | Felling (3), Power Field, Unbalanced |
-| [Hyperphase Sword](../weapons/hyperphase-sword.md) | 1d10+28 E | 6 | Balanced, Power Field |
-| [Dispersion Shield](../weapons/dispersion-shield.md) | 1d10+25 I | 0 | Defensive, Special |
+| [Warscythe](../weapons/warscythe.md) | 2d10+28 E | 9 | [Felling](../qualities/felling-quality.md) (3), [Power Field](../qualities/power-field-quality.md), [Unbalanced](../qualities/unbalanced-quality.md) |
+| [Hyperphase Sword](../weapons/hyperphase-sword.md) | 1d10+28 E | 6 | [Balanced](../qualities/balanced-quality.md), [Power Field](../qualities/power-field-quality.md) |
+| [Dispersion Shield](../weapons/dispersion-shield.md) | 1d10+25 I | 0 | [Defensive](../qualities/defensive-quality.md), Special |
 
 #### Special rules
 

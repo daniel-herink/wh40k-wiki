@@ -34,7 +34,7 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| Angelus bolt carbine fitted with a telescopic sight | 100m | S/–/– | 2d10 X | 5 | 3 | 3 Full | Accurate, Tearing |
+| Angelus bolt carbine fitted with a telescopic sight | 100m | S/–/– | 2d10 X | 5 | 3 | 3 Full | [Accurate](../qualities/accurate-quality.md), [Tearing](../qualities/tearing-quality.md) |
 | [hand cannon](../weapons/hand-cannon.md) | 35m | S/–/– | 1d10+4 I | 2 | 5 | 2 Full | — |
 
 _Source: DH1 Haarlock's Legacy 2: Damned Cities, p. 63_

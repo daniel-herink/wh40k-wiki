@@ -3,7 +3,7 @@ title: "Pirate Prince of the Ragged Helix (BC)"
 slug: pirate-prince-of-the-ragged-helix-bc
 type: bc-archetype
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [bc]
 tags: [archetype, line-bc]
 sources:
@@ -27,7 +27,7 @@ Black Crusade [archetype](archetypes.md).
 
 **Starting Talents:** [Air of Authority](../talents/air-of-authority.md) or [Sure Strike](../talents/sure-strike.md) or [Deadeye Shot](../talents/deadeye-shot.md), [Ambidextrous](../talents/ambidextrous.md) or [Hip Shooting](../talents/hip-shooting.md) or [Swift Attack](../talents/swift-attack.md), [Betrayer](../talents/betrayer.md), [Cold Hearted](../talents/cold-hearted.md), [Counter Attack](../talents/counter-attack.md) or [Hotshot Pilot](../talents/hotshot-pilot.md) or [Two-Weapon Wielder](../talents/two-weapon-wielder.md), [Double Team](../talents/double-team.md) or [Disarm](../talents/disarm.md), [Enemy](../talents/enemy.md) (Imperial Navy), [Excessive Wealth](../talents/excessive-wealth.md), [Jaded](../talents/jaded.md), [Lightning Reflexes](../talents/lightning-reflexes.md) or [Light Sleeper](../talents/light-sleeper.md), [Nerves of Steel](../talents/nerves-of-steel.md) or [Iron Discipline](../talents/iron-discipline.md), [Quick Draw](../talents/quick-draw.md) or [Rapid Reload](../talents/rapid-reload.md), [Paranoia](../talents/paranoia.md) or [Rapid Reaction](../talents/rapid-reaction.md), [Weapon Training](../talents/weapon-training.md) (Chain, Power, Las, Primary, SP), Weapon Training (Bolt) or (Shock)
 
-**Starting Gear:** Best Craftsmanship Bolt pistol or Good Craftsmanship plasma pistol, Best Craftsmanship power weapon or neural whip, Best Quality Light carapace or xenos hides, Good Quality alcohol, obscura, Good Craftsmanship cartograph
+**Starting Gear:** [Best Craftsmanship](../qualities/craftsmanship.md) Bolt pistol or Good Craftsmanship plasma pistol, Best Craftsmanship power weapon or neural whip, Best Quality Light carapace or xenos hides, Good Quality alcohol, obscura, Good Craftsmanship cartograph
 
 **Wounds:** 10+1d5
 
@@ -41,7 +41,7 @@ Pirate Princes are extremely proud and willing to sacrifice everything in their 
 
 ### Creatures of Comfort
 
-Pirate Princes thrive in lavish and opulent comfort, and few can endure being separated from this lifestyle for long. Pirate Princes gain one additional Degree of Success when attempting to acquire goods or services of Good Craftsmanship or better but suffer a –10 Penalty to any Tests made using Poor Craftsmanship goods or services. Also, a Pirate Prince may use his own Voidship instead of acquiring the services of a transport, and receives a +10 Bonus to all Operate (Voidship) Tests while on his ship’s bridge. The capabilities of this vessel are reserved for the GM’s discretion; however, GMs should always remember that the vessel is the property of a formidable raider. Pirate Princes of the Ragged Helix begin play aligned to Slaanesh.
+Pirate Princes thrive in lavish and opulent comfort, and few can endure being separated from this lifestyle for long. Pirate Princes gain one additional Degree of Success when attempting to acquire goods or services of [Good Craftsmanship](../qualities/craftsmanship.md) or better but suffer a –10 Penalty to any Tests made using Poor Craftsmanship goods or services. Also, a Pirate Prince may use his own Voidship instead of acquiring the services of a transport, and receives a +10 Bonus to all Operate (Voidship) Tests while on his ship’s bridge. The capabilities of this vessel are reserved for the GM’s discretion; however, GMs should always remember that the vessel is the property of a formidable raider. Pirate Princes of the Ragged Helix begin play aligned to Slaanesh.
 
 _Source: BC Tome of Excess, p. 33–34_
 

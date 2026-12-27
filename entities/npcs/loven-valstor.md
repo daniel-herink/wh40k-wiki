@@ -3,7 +3,7 @@ title: "Loven Valstor"
 slug: loven-valstor
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [npc, heretics-and-cultists, line-bc]
 sources:
@@ -48,8 +48,8 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Force Staff](../weapons/force-staff.md) | Melee | — | — | 1d10+7 I | 0 | — | — | Balanced, Force |
-| Legion Bolter | — | 100m | S/3/– | 1d10+9 X | 4 | 24 | Full | Reliable, Tearing |
+| [Force Staff](../weapons/force-staff.md) | Melee | — | — | 1d10+7 I | 0 | — | — | [Balanced](../qualities/balanced-quality.md), [Force](../qualities/force-quality.md) |
+| Legion Bolter | — | 100m | S/3/– | 1d10+9 X | 4 | 24 | Full | [Reliable](../qualities/reliable-quality.md), [Tearing](../qualities/tearing-quality.md) |
 
 _Source: BC Game Master's Kit, p. 25_
 

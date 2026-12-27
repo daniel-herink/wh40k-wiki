@@ -3,7 +3,7 @@ title: "Firestorm Multi-melta"
 slug: firestorm-multi-melta
 type: weapon
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dw]
 tags: [weapon, line-dw]
 sources:
@@ -17,7 +17,7 @@ class: ["Heavy"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DW Rites of Battle | 142 | official | Heavy | 100m | S/2/– | 5d10+5 E | 15 | 6 | 2 Full | Blast (2), Recharge, Volatile | 70 kg | 65 | Distinguished |
+| DW Rites of Battle | 142 | official | Heavy | 100m | S/2/– | 5d10+5 E | 15 | 6 | 2 Full | [Blast](../qualities/blast-quality.md) (2), [Recharge](../qualities/recharge-quality.md), [Volatile](../qualities/volatile-quality.md) | 70 kg | 65 | Distinguished |
 
 ## Description
 

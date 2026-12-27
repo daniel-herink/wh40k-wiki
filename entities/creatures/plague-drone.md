@@ -52,12 +52,12 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 | Weapon | Range | RoF | Damage | Pen | Special |
 |---|---|---|---|---|---|
-| [Plague Sword](../weapons/plague-sword.md) | — | — | 1d10+11 R | 4 | Balanced, Toxic [4] |
-| Pestilent Proboscis | 30m | S/–/– | 1d10+4 I | 2 | Ranged, Pestilent Slime, Toxic [4] |
+| [Plague Sword](../weapons/plague-sword.md) | — | — | 1d10+11 R | 4 | [Balanced](../qualities/balanced-quality.md), [Toxic](../qualities/toxic-quality.md) [4] |
+| Pestilent Proboscis | 30m | S/–/– | 1d10+4 I | 2 | Ranged, Pestilent Slime, [Toxic](../qualities/toxic-quality.md) [4] |
 
 #### Special rules
 
-**Infected Wounds:** Whenever a target fails the Toughness Test from the Toxic Quality of a Plague Drone’s attack, the target also suffers 1d5 Toughness Damage.
+**Infected Wounds:** Whenever a target fails the Toughness Test from the [Toxic](../qualities/toxic-quality.md) Quality of a Plague Drone’s attack, the target also suffers 1d5 Toughness Damage.
 
 **Pestilent Slime:** When the Plague Drone inflicts Damage (after reductions for armour and Toughness Bonus) with this weapon, the target also suffers 1d10 Toughness Damage.
 
@@ -102,7 +102,7 @@ _Source: BC Tome of Decay, p. 116_
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| [Plague Sword](../weapons/plague-sword.md) | Melee | 1d10+13 (R) | 0 | Toxic (2) |
+| [Plague Sword](../weapons/plague-sword.md) | Melee | 1d10+13 (R) | 0 | [Toxic](../qualities/toxic-quality.md) (2) |
 
 #### Special rules
 

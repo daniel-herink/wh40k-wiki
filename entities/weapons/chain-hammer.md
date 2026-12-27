@@ -3,7 +3,7 @@ title: "Chain Hammer"
 slug: chain-hammer
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [bc]
 tags: [weapon, line-bc]
 sources:
@@ -16,7 +16,7 @@ sources:
 
 | Source | Page | Authority | Range | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|
-| BC Tome of Blood | 39 | official | — | 2d10+6 R | 4 | Concussive (2), Tearing, Unweildy | 20 kg | Very Rare |
+| BC Tome of Blood | 39 | official | — | 2d10+6 R | 4 | [Concussive](../qualities/concussive-quality.md) (2), [Tearing](../qualities/tearing-quality.md), Unweildy | 20 kg | Very Rare |
 
 ## Description
 

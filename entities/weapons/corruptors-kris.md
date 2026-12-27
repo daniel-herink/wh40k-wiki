@@ -3,7 +3,7 @@ title: "Corruptors' Kris"
 slug: corruptors-kris
 type: weapon
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -17,7 +17,7 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|
-| RT Faith and Coin | 90 | official | Melee | — | 1d5+4 R | 2 | Tearing, Unbalanced | 2.5 kg | Very Rare |
+| RT Faith and Coin | 90 | official | Melee | — | 1d5+4 R | 2 | [Tearing](../qualities/tearing-quality.md), [Unbalanced](../qualities/unbalanced-quality.md) | 2.5 kg | Very Rare |
 
 ## Description
 

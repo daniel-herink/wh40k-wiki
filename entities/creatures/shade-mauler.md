@@ -3,7 +3,7 @@ title: "Shade Mauler"
 slug: shade-mauler
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [creature, beasts-and-monsters, line-bc]
 sources:
@@ -38,7 +38,7 @@ sources:
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| Teeth and claws | Melee | 1d10+6 R | 2 | Crippling, Rending |
+| Teeth and claws | Melee | 1d10+6 R | 2 | [Crippling](../qualities/crippling-quality.md), Rending |
 
 ### Special rules
 

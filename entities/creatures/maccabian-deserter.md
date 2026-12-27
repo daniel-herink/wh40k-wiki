@@ -3,7 +3,7 @@ title: "Maccabian Deserter"
 slug: maccabian-deserter
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [creature, outlaws-and-renegades, line-dw]
 sources:
@@ -38,7 +38,7 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Combat Knife](../weapons/combat-knife.md) | Melee | — | — | 1d5+6 R | 0 | — | — | Primitive |
+| [Combat Knife](../weapons/combat-knife.md) | Melee | — | — | 1d5+6 R | 0 | — | — | [Primitive](../qualities/primitive-quality.md) |
 | Battered [Lasgun](../weapons/lasgun.md) | Basic | 100m | S/3/– | 1d10+3 E | 0 | 60 | Full | — |
 
 _Source: DW The Emperor's Chosen, p. 139_

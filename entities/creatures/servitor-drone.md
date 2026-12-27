@@ -52,7 +52,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Fist | 1d10+5 I | — | Primitive |
+| Fist | 1d10+5 I | — | [Primitive](../qualities/primitive-quality.md) |
 
 _Source: DH1 Core Rulebook, p. 345_
 
@@ -86,7 +86,7 @@ _Source: DH1 Core Rulebook, p. 345_
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Fist | 1d10+5 I | — | Primitive |
+| Fist | 1d10+5 I | — | [Primitive](../qualities/primitive-quality.md) |
 
 _Source: RT Core Rulebook, p. 376_
 

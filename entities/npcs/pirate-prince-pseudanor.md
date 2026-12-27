@@ -41,7 +41,7 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| Power flensing blade | Melee | — | — | 1d10+11 R | 3 | — | — | Balanced, Power Field, Razor Sharp |
+| Power flensing blade | Melee | — | — | 1d10+11 R | 3 | — | — | [Balanced](../qualities/balanced-quality.md), [Power Field](../qualities/power-field-quality.md), [Razor Sharp](../qualities/razor-sharp-quality.md) |
 | custom [hand cannon](../weapons/hand-cannon.md) | Pistol | 35m | S/–/– | 1d10+5 I | 2 | 6 | 1 | — |
 
 ### Special rules

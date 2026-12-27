@@ -36,7 +36,7 @@ aliases: ["Heavy Stubber (Orthlack)", "Heavy Stubber (Ursid)"]
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | DH1 Core Rulebook | 131 | official | — | Heavy | 120m | –/–/10 | 1d10+4 I | 3 | 200 | 2 Full | — | 35 kg | 750 | Scarce |
 | BC Core Rulebook | 155 | official | — | Heavy | 100m | –/–/8 | 1d10+5 I | 3 | 75 | 2 Full | — | 30 kg | — | Rare |
-| OW Core Rulebook | 175 | official | — | Heavy | 100m | –/–/8 | 1d10+4 I | 3 | 75 | 2 Full | Ogryn-Proof | 30 kg | — | Rare |
+| OW Core Rulebook | 175 | official | — | Heavy | 100m | –/–/8 | 1d10+4 I | 3 | 75 | 2 Full | [Ogryn-Proof](../qualities/ogryn-proof-quality.md) | 30 kg | — | Rare |
 | DH2 Core Rulebook | 154 | official | — | Heavy | 100m | –/–/8 | 1d10+4 I | 3 | 80 | 2 Full | — | 30 kg | — | Rare |
 | RT The Fringe is Yours | 95 | fan | – | Heavy | 120m | -/-/10 | 1d10+5I | 3 | — | — | – | — | — | Average |
 

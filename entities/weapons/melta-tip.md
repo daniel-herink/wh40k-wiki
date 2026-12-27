@@ -3,7 +3,7 @@ title: "Melta Tip"
 slug: melta-tip
 type: weapon
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [ow]
 tags: [weapon, line-ow]
 sources:
@@ -17,7 +17,7 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|
-| OW Hammer of the Emperor | 121 | official | Melee | — | 2d10+10 E | 24 | Inaccurate, Unwieldy | 8 kg | Very Rare |
+| OW Hammer of the Emperor | 121 | official | Melee | — | 2d10+10 E | 24 | [Inaccurate](../qualities/inaccurate-quality.md), [Unwieldy](../qualities/unwieldy-quality.md) | 8 kg | Very Rare |
 
 ## Description
 

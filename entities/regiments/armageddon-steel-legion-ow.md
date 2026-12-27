@@ -3,7 +3,7 @@ title: "Armageddon Steel Legion (OW)"
 slug: armageddon-steel-legion-ow
 type: ow-regiment
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [ow]
 tags: [regiment, line-ow]
 sources:
@@ -114,7 +114,7 @@ The Armageddon Steel Legion uniform consists of a chemically-treated toxic-resis
 
 Each Guardsman of the Armageddon Steel Legions is equipped with a toxic-resistant trenchcoat, boots, and gloves. The specially-treated gear protects a Guardsmen from the most polluted or chemically toxic environments.
 
-A character protected by a toxic-resistant trenchcoat gains the Resistance (Poisons) Talent and reduces all Damage that he would suffer from the effects of the Toxic Quality by 2 (to a minimum of 1).
+A character protected by a toxic-resistant trenchcoat gains the Resistance (Poisons) Talent and reduces all Damage that he would suffer from the effects of the [Toxic](../qualities/toxic-quality.md) Quality by 2 (to a minimum of 1).
 
 ### Armageddon-pattern Rebreather
 

@@ -3,7 +3,7 @@ title: "Ratling"
 slug: ratling
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [ow]
 tags: [creature, people-of-the-imperium, line-ow]
 sources:
@@ -40,7 +40,7 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Long las](../weapons/long-las.md) | Basic | 150m | S/–/– | 1d10+5 E | 1 | 40 | Full | Accurate, Reliable, Felling [4] |
+| [Long las](../weapons/long-las.md) | Basic | 150m | S/–/– | 1d10+5 E | 1 | 40 | Full | [Accurate](../qualities/accurate-quality.md), [Reliable](../qualities/reliable-quality.md), [Felling](../qualities/felling-quality.md) [4] |
 | [knife](../weapons/knife.md) | Melee | — | — | 1d5+2 | 0 | — | — | — |
 
 _Source: OW Core Rulebook, p. 374_

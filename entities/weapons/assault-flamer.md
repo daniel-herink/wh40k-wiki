@@ -3,7 +3,7 @@ title: "Assault Flamer"
 slug: assault-flamer
 type: weapon
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [rt]
 tags: [weapon, line-rt, no-description]
 sources:
@@ -17,7 +17,7 @@ class: ["Basic"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT Into the Storm | 114 | official | Basic | 10m | S/–/– | 1d10+4 E | 1 | 12 | 3 Full | Flame | 6 kg | Scarce |
+| RT Into the Storm | 114 | official | Basic | 10m | S/–/– | 1d10+4 E | 1 | 12 | 3 Full | [Flame](../qualities/flame-quality.md) | 6 kg | Scarce |
 
 ## Description
 

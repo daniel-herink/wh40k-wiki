@@ -3,7 +3,7 @@ title: "Memor Nihilis"
 slug: memor-nihilis
 type: weapon
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dw]
 tags: [weapon, line-dw]
 sources:
@@ -17,7 +17,7 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DW Honour the Chapter | 135 | official | Melee | – | – | 2d10+5 R | 5 | – | – | Tearing, Unwieldy | 22 kg | 35 | Hero |
+| DW Honour the Chapter | 135 | official | Melee | – | – | 2d10+5 R | 5 | – | – | [Tearing](../qualities/tearing-quality.md), [Unwieldy](../qualities/unwieldy-quality.md) | 22 kg | 35 | Hero |
 
 ## Description
 

@@ -3,7 +3,7 @@ title: "Moirax Conversion Beam Cannon"
 slug: moirax-conversion-beam-cannon
 type: weapon
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt]
 tags: [weapon, line-rt, fan-made]
 authority: fan
@@ -20,9 +20,9 @@ class: ["Moirax"]
 
 | Source | Page | Authority | Mode | Class | Range | RoF | Dam | Pen | Special | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|
-| RT The Fringe is Yours | 96 | fan | – | Moirax | Target < 60m | S/-/- | 2d10+10E | 4 | Blast (5) | Near Unique |
-| RT The Fringe is Yours | 96 | fan | 60m < Target < 200m | Moirax | 60m < Target < 200m | S/-/- | 3d10+10E | 6 | Blast (8) | – |
-| RT The Fringe is Yours | 96 | fan | 200m < Target | Moirax | 200m < Target | S/-/- | 3d10+20E | 8 | Blast (10) | – |
+| RT The Fringe is Yours | 96 | fan | – | Moirax | Target < 60m | S/-/- | 2d10+10E | 4 | [Blast](../qualities/blast-quality.md) (5) | Near Unique |
+| RT The Fringe is Yours | 96 | fan | 60m < Target < 200m | Moirax | 60m < Target < 200m | S/-/- | 3d10+10E | 6 | [Blast](../qualities/blast-quality.md) (8) | – |
+| RT The Fringe is Yours | 96 | fan | 200m < Target | Moirax | 200m < Target | S/-/- | 3d10+20E | 8 | [Blast](../qualities/blast-quality.md) (10) | – |
 
 ## Description
 

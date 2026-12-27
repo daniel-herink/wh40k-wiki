@@ -37,8 +37,8 @@ sources:
 
 | Weapon | Mounting | Facing | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|---|
-| [Big shoota](../weapons/big-shoota.md) † | Pintle | Front | 120m | –/–/10 | 2d10+5 I | 2 | 120 | Full | Inaccurate, Unreliable |
-| [Rokkit launcha](../weapons/rokkit-launcha.md) † | Pintle | Front | 150m | S/–/– | 3d10+6 X | 9 | 1 | Half | Inaccurate, Unreliable |
+| [Big shoota](../weapons/big-shoota.md) † | Pintle | Front | 120m | –/–/10 | 2d10+5 I | 2 | 120 | Full | [Inaccurate](../qualities/inaccurate-quality.md), [Unreliable](../qualities/unreliable-quality.md) |
+| [Rokkit launcha](../weapons/rokkit-launcha.md) † | Pintle | Front | 150m | S/–/– | 3d10+6 X | 9 | 1 | Half | [Inaccurate](../qualities/inaccurate-quality.md), [Unreliable](../qualities/unreliable-quality.md) |
 
 † Pintle-mounted weapon (choose one of the following).
 

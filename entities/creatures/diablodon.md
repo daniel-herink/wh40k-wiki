@@ -3,7 +3,7 @@ title: "Diablodon"
 slug: diablodon
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [creature, beasts-and-monsters, line-dw]
 sources:
@@ -51,8 +51,8 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Bloodied Claws | 1d10+15 R | 3 | Toxic |
-| Massive Jaws | 1d10+15 R | 2 | Tearing |
+| Bloodied Claws | 1d10+15 R | 3 | [Toxic](../qualities/toxic-quality.md) |
+| Massive Jaws | 1d10+15 R | 2 | [Tearing](../qualities/tearing-quality.md) |
 
 _Source: DW Mark of the Xenos, p. 71_
 
@@ -100,10 +100,10 @@ _Source: DW Mark of the Xenos, p. 70–71_
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Bloodied Claws | 1d10+15 R | 3 | Toxic** |
-| Massive Jaws | 1d10+15 R | 2 | Tearing |
+| Bloodied Claws | 1d10+15 R | 3 | [Toxic](../qualities/toxic-quality.md)** |
+| Massive Jaws | 1d10+15 R | 2 | [Tearing](../qualities/tearing-quality.md) |
 
-_The fetid blood and remains coating the Diablodon’s claws give its attacks the Toxic quality._
+_The fetid blood and remains coating the Diablodon’s claws give its attacks the [Toxic](../qualities/toxic-quality.md) quality._
 
 #### Special rules
 

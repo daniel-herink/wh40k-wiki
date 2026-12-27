@@ -3,7 +3,7 @@ title: "Ravenous Maw"
 slug: ravenous-maw
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [creature, beasts-and-monsters, line-bc]
 sources:
@@ -38,7 +38,7 @@ sources:
 
 | Weapon | Class | Range | Damage | Pen | Special |
 |---|---|---|---|---|---|
-| Whipping tentacles | Melee | 10m | 1d10+4 R | 0 | Flexible, Shocking |
+| Whipping tentacles | Melee | 10m | 1d10+4 R | 0 | [Flexible](../qualities/flexible-quality.md), [Shocking](../qualities/shocking-quality.md) |
 
 _Source: BC Tome of Blood, p. 143_
 

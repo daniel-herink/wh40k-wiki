@@ -3,7 +3,7 @@ title: "Chaos Cultist"
 slug: chaos-cultist
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [ow]
 tags: [creature, heretics-and-cultists, line-ow]
 sources:
@@ -41,9 +41,9 @@ sources:
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
 | [Autogun](../weapons/autogun.md) | Basic | 100m | S/3/10 | 1d10+3 I | 0 | 30 | Full | — |
-| [shotgun](../weapons/shotgun.md) | Basic | 30m | S/–/– | 1d10+4 I | 0 | 8 | 2 Full | Scatter |
+| [shotgun](../weapons/shotgun.md) | Basic | 30m | S/–/– | 1d10+4 I | 0 | 8 | 2 Full | [Scatter](../qualities/scatter-quality.md) |
 | [autopistol](../weapons/autopistol.md) | Pistol | 30m | S/–/6 | 1d10+2 I | 0 | 18 | Full | — |
-| makeshift flail | Melee | — | — | 1d10+3 I | 0 | — | — | Flexible, Inaccurate, Unwieldy |
+| makeshift flail | Melee | — | — | 1d10+3 I | 0 | — | — | [Flexible](../qualities/flexible-quality.md), [Inaccurate](../qualities/inaccurate-quality.md), [Unwieldy](../qualities/unwieldy-quality.md) |
 | [knife](../weapons/knife.md) | Melee | — | — | 1d5+3 R | 0 | — | — | — |
 
 _Source: OW No Surrender, p. 138_

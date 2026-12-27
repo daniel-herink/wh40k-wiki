@@ -3,7 +3,7 @@ title: "Cryptek Ozkan"
 slug: cryptek-ozkan
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [npc, necrons, line-dw]
 sources:
@@ -42,7 +42,7 @@ sources:
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
 | Tremorstave (Ranged) | — | — | — | Special |
-| Tremorstave (Melee) | Melee | 1d10+9 I | 4 | Balanced, Power Field |
+| Tremorstave (Melee) | Melee | 1d10+9 I | 4 | [Balanced](../qualities/balanced-quality.md), [Power Field](../qualities/power-field-quality.md) |
 
 _Source: DW The Outer Reach, p. 117_
 

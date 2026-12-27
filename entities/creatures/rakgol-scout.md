@@ -34,12 +34,12 @@ sources:
 
 **Traits:** [Fear](../traits/fear.md) (1), Hunting Frenzy, [Multiple Arms](../traits/multiple-arms.md), [Size](../traits/size.md) (Hulking), [Quadruped](../traits/quadruped.md), [Sturdy](../traits/sturdy.md), [Unnatural Strength](../traits/unnatural-characteristic.md) (x2), [Unnatural Toughness](../traits/unnatural-characteristic.md) (x2)
 
-**Gear:** Good-Craftsmanship [bionic respiratory system](../gear/cybernetics.md#bionic-respiratory-system), long-range implanted vox, photo-visor, suicide device (automatically detonated to destroy the corpse upon death), 4 Rak’Gol Carver spare razorstorm launcher clips
+**Gear:** [Good-Craftsmanship](../qualities/craftsmanship.md) [bionic respiratory system](../gear/cybernetics.md#bionic-respiratory-system), long-range implanted vox, photo-visor, suicide device (automatically detonated to destroy the corpse upon death), 4 Rak’Gol Carver spare razorstorm launcher clips
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| Implanted chainblades | Melee | — | — | 1d10+12 R | 6 | — | — | Tearing |
-| razorstorm launcher | Pistol | 15m | S/3/– | 1d10+3 R | 0 | 10 | Full | Tearing |
+| Implanted chainblades | Melee | — | — | 1d10+12 R | 6 | — | — | [Tearing](../qualities/tearing-quality.md) |
+| razorstorm launcher | Pistol | 15m | S/3/– | 1d10+3 R | 0 | 10 | Full | [Tearing](../qualities/tearing-quality.md) |
 
 ### Special rules
 

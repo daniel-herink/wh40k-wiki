@@ -3,7 +3,7 @@ title: "Yuriy Malkovic"
 slug: yuriy-malkovic
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [npc, people-of-the-imperium, line-bc]
 sources:
@@ -39,12 +39,12 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| [Las Carbine](../weapons/las-carbine.md) | 75m | S/2/– | 1d10+3 E | 0 | 60 | Half | Reliable |
-| [Power Sword](../weapons/power-sword.md) | — | — | 1d10+9 E | 5 | — | — | Balanced, Power Field |
+| [Las Carbine](../weapons/las-carbine.md) | 75m | S/2/– | 1d10+3 E | 0 | 60 | Half | [Reliable](../qualities/reliable-quality.md) |
+| [Power Sword](../weapons/power-sword.md) | — | — | 1d10+9 E | 5 | — | — | [Balanced](../qualities/balanced-quality.md), [Power Field](../qualities/power-field-quality.md) |
 
 ### Special rules
 
-**Bionics:** Good Craftsmanship Cybernetic Eyes with Close-Up Sight and Preysense, Good Craftsmanship Cybernetic Ears, Good Craftsmanship Bionic Legs, Good Craftsmanship Mind Impulse Unit.
+**Bionics:** [Good Craftsmanship](../qualities/craftsmanship.md) Cybernetic Eyes with Close-Up Sight and Preysense, Good Craftsmanship Cybernetic Ears, Good Craftsmanship Bionic Legs, Good Craftsmanship Mind Impulse Unit.
 
 **Siege Auspex:** This scanner can see through walls, allowing the user to locate stress fractures, reinforcements, hidden compartments and passageways, power conduits, and other items of interest to someone laying siege to a structure. It has a range of 20 metres and adds +10 to any Demolitions or Tech-Use Tests when attempting to breach fortifications or sabotage a structure.
 

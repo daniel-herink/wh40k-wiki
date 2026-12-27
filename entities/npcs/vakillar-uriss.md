@@ -3,7 +3,7 @@ title: "Vakillar U\u2019riss"
 slug: vakillar-uriss
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [npc, dark-eldar, line-dw]
 sources:
@@ -37,7 +37,7 @@ sources:
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| Toxic limbs | Melee | 1d10+6 R | 6 | Felling, Razor-Sharp, Tearing, Toxic |
+| Toxic limbs | Melee | 1d10+6 R | 6 | [Felling](../qualities/felling-quality.md), [Razor-Sharp](../qualities/razor-sharp-quality.md), [Tearing](../qualities/tearing-quality.md), [Toxic](../qualities/toxic-quality.md) |
 
 ### Special rules
 

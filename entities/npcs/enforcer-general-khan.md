@@ -35,9 +35,9 @@ sources:
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
 | [Bolt pistol](../weapons/bolt-pistol.md) | 30m | S/2/– | 1d10+4 X | 4 | 12 | Full | — |
-| [chainsword](../weapons/chainsword.md) | — | — | 1d10+5 R | 2 | — | — | Balanced, Tearing |
+| [chainsword](../weapons/chainsword.md) | — | — | 1d10+5 R | 2 | — | — | [Balanced](../qualities/balanced-quality.md), [Tearing](../qualities/tearing-quality.md) |
 | [hand cannon](../weapons/hand-cannon.md) | 35m | S/–/– | 1d10+4 I | 2 | 5 | 2 Full | — |
-| [shock maul](../weapons/shock-maul.md) | — | — | 1d10+3 I | — | — | — | Shocking |
+| [shock maul](../weapons/shock-maul.md) | — | — | 1d10+3 I | — | — | — | [Shocking](../qualities/shocking-quality.md) |
 
 _Source: DH1 Haarlock's Legacy 2: Damned Cities, p. 60_
 

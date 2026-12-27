@@ -3,7 +3,7 @@ title: "Living Lightning"
 slug: living-lightning
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dw]
 tags: [psychic-power, space-wolves-powers, line-dw]
 sources:
@@ -28,6 +28,6 @@ Discipline: [Space Wolves Powers](../psychic-disciplines/space-wolves-powers.md)
 
 ### Deathwatch
 
-The Rune Priest cries out to the sky and calls forth a dancing bolt of sentient electricity arcing down from the heavens. While this power is in effect, the Rune Priest can direct the bolt of lightning against any target within range, changing targets between turns regardless of how far apart they are. Those struck by the lightning will suffer 1d10 x PR Energy damage with the Shocking quality. If the target passes a Challenging (+0) Agility Test, he reduces this damage by half (round up). This power can only be used outside under an open sky.
+The Rune Priest cries out to the sky and calls forth a dancing bolt of sentient electricity arcing down from the heavens. While this power is in effect, the Rune Priest can direct the bolt of lightning against any target within range, changing targets between turns regardless of how far apart they are. Those struck by the lightning will suffer 1d10 x PR Energy damage with the [Shocking](../qualities/shocking-quality.md) quality. If the target passes a Challenging (+0) Agility Test, he reduces this damage by half (round up). This power can only be used outside under an open sky.
 
 _Source: DW Core Rulebook, p. 199_

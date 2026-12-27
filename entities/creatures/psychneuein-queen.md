@@ -3,7 +3,7 @@ title: "Psychneuein Queen"
 slug: psychneuein-queen
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [creature, beasts-and-monsters, line-dw]
 sources:
@@ -38,7 +38,7 @@ sources:
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| Stinger | Melee | 1d10+12 R | 0 | Toxic, Warp Weapon |
+| Stinger | Melee | 1d10+12 R | 0 | [Toxic](../qualities/toxic-quality.md), [Warp Weapon](../qualities/warp-weapon-quality.md) |
 
 ### Special rules
 

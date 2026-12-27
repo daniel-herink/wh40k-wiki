@@ -3,7 +3,7 @@ title: "Mauler Bolt Cannon"
 slug: mauler-bolt-cannon
 type: weapon
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt]
 tags: [weapon, line-rt, fan-made]
 authority: fan
@@ -21,8 +21,8 @@ class: ["Heavy"]
 
 | Source | Page | Authority | Mode | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT The Fringe is Yours | 124 | fan | – | Heavy | 90m | -/-/6 | 2d10+8X | 8 | 60 | Full | Tearing | Extremely Rare |
-| RT The Fringe is Yours | 129 | fan | – | Heavy | 90m | -/-/6 | 2d10+8X | 8 | 60 | Full | Tearing | Extremely Rare |
+| RT The Fringe is Yours | 124 | fan | – | Heavy | 90m | -/-/6 | 2d10+8X | 8 | 60 | Full | [Tearing](../qualities/tearing-quality.md) | Extremely Rare |
+| RT The Fringe is Yours | 129 | fan | – | Heavy | 90m | -/-/6 | 2d10+8X | 8 | 60 | Full | [Tearing](../qualities/tearing-quality.md) | Extremely Rare |
 
 ## Description
 

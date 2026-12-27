@@ -3,7 +3,7 @@ title: "Unmaker's Touch"
 slug: unmakers-touch
 type: weapon
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dw]
 tags: [weapon, line-dw]
 sources:
@@ -17,7 +17,7 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DW Honour the Chapter | 135 | official | Melee | – | – | 2d10+2 R † | 10 | – | – | Power Field, Tearing, Unwieldy, †† | 48 kg | 80 | Famed |
+| DW Honour the Chapter | 135 | official | Melee | – | – | 2d10+2 R † | 10 | – | – | [Power Field](../qualities/power-field-quality.md), [Tearing](../qualities/tearing-quality.md), [Unwieldy](../qualities/unwieldy-quality.md), †† | 48 kg | 80 | Famed |
 
 ## Description
 

@@ -3,7 +3,7 @@ title: "Virbian Combat Biker"
 slug: virbian-combat-biker
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [ow]
 tags: [creature, people-of-the-imperium, line-ow]
 sources:
@@ -38,8 +38,8 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Lance | 1d10+3 R | 0 | Primitive [8] |
-| [Sword](../weapons/sword.md) | 1d10+3 R | 0 | Balanced |
+| Lance | 1d10+3 R | 0 | [Primitive](../qualities/primitive-quality.md) [8] |
+| [Sword](../weapons/sword.md) | 1d10+3 R | 0 | [Balanced](../qualities/balanced-quality.md) |
 
 _Source: OW Game Master's Kit, p. 23_
 

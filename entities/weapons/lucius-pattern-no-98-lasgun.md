@@ -3,7 +3,7 @@ title: "Lucius Pattern No.98 Lasgun"
 slug: lucius-pattern-no-98-lasgun
 type: weapon
 created: 2026-12-23
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dh1]
 tags: [weapon, line-dh1, fan-made]
 authority: fan
@@ -20,7 +20,7 @@ class: ["Basic"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 Las Weapons | 11 | fan | Basic | 60m | S/-/- | by magazine | by magazine | Heavy Laspack | Full | Reliable | 5 kg | 85 | Scarce |
+| DH1 Las Weapons | 11 | fan | Basic | 60m | S/-/- | by magazine | by magazine | Heavy Laspack | Full | [Reliable](../qualities/reliable-quality.md) | 5 kg | 85 | Scarce |
 
 ## Description
 

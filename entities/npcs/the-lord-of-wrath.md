@@ -44,7 +44,7 @@ sources:
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| Hellforged Blade | Melee | 1d10+19 (R) | 5 | Power Field |
+| Hellforged Blade | Melee | 1d10+19 (R) | 5 | [Power Field](../qualities/power-field-quality.md) |
 
 _Source: DH2 Enemies Beyond, p. 103_
 

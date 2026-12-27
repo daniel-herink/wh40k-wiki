@@ -3,7 +3,7 @@ title: "Stikkbomb"
 slug: stikkbomb
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh2]
 tags: [weapon, line-dh2]
 sources:
@@ -17,7 +17,7 @@ class: ["Thrown"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH2 Enemies Without | 49 | official | Thrown | SBx3 | S/–/– | 2d10+5 X | 2 | 1 | – | Blast (2), Unreliable† | 1 kg | Rare |
+| DH2 Enemies Without | 49 | official | Thrown | SBx3 | S/–/– | 2d10+5 X | 2 | 1 | – | [Blast](../qualities/blast-quality.md) (2), [Unreliable](../qualities/unreliable-quality.md)† | 1 kg | Rare |
 
 ## Description
 
@@ -27,4 +27,4 @@ _Source: DH2 Enemies Without, p. 50_
 
 ## Table notes
 
-- † When used by an Ork, this weapon loses the Unreliable special quality. (DH2 Enemies Without, p. 49)
+- † When used by an Ork, this weapon loses the [Unreliable](../qualities/unreliable-quality.md) special quality. (DH2 Enemies Without, p. 49)

@@ -44,7 +44,7 @@ sources:
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
 | Silenced [Hand Cannon](../weapons/hand-cannon.md) | Pistol | 35m | S/–/– | 1d10+4 (I) | 2 | 5 | 2 Full | Silencer |
-| Blind Grenade | Thrown | 9m | S/–/– | 2d10+2 (X) | 0 | 1 | — | Smoke (2) |
+| Blind Grenade | Thrown | 9m | S/–/– | 2d10+2 (X) | 0 | 1 | — | [Smoke](../qualities/smoke-quality.md) (2) |
 
 ### Special rules
 

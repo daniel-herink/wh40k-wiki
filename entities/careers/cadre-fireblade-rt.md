@@ -3,7 +3,7 @@ title: "Cadre Fireblade (RT)"
 slug: cadre-fireblade-rt
 type: career
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt]
 tags: [career, career-path, line-rt, fan-made]
 authority: fan
@@ -45,7 +45,7 @@ _Source: RT Fear and Loathing 1.5.2, p. 9_
 
 **Starting Talents:** Basic Weapon Training (Universal), Exotic Weapon Training (Pulse), Pistol Weapon Training (Universal), Thrown Weapon Training (Universal), Sound Constitution, Speak Not Unto the Alien
 
-**Starting Gear:** Common Quality Tau Combat Armor, Graviton Data Codec, Good Craftsmanship Wal’Ther PPK, Common Craftsmanship Pulse Rifle, Photon Grenade x3 Note: If a Fireblade takes a Certification talent, that gear immediately becomes part of his standard Gear. Note: A Fireblade may field a maximum of ONE Drone.
+**Starting Gear:** Common Quality Tau Combat Armor, Graviton Data Codec, [Good Craftsmanship](../qualities/craftsmanship.md) Wal’Ther PPK, Common Craftsmanship Pulse Rifle, Photon Grenade x3 Note: If a Fireblade takes a Certification talent, that gear immediately becomes part of his standard Gear. Note: A Fireblade may field a maximum of ONE Drone.
 
 _Source: RT Fear and Loathing 1.5.2, p. 9_
 

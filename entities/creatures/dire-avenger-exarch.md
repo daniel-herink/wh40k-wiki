@@ -41,9 +41,9 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| [Avenger Shuriken Catapult](../weapons/avenger-shuriken-catapult.md) | 80m | S/3/10 | 1d10+4 R | 4 | 30 | Full | Reliable, Tearing |
+| [Avenger Shuriken Catapult](../weapons/avenger-shuriken-catapult.md) | 80m | S/3/10 | 1d10+4 R | 4 | 30 | Full | [Reliable](../qualities/reliable-quality.md), [Tearing](../qualities/tearing-quality.md) |
 | Additional Avenger Shuriken Catapult | — | — | — | — | — | — | — |
-| [Powersword](../weapons/power-sword.md) | — | — | 1d10+8 E | 5 | — | — | Balanced, Powerfield |
+| [Powersword](../weapons/power-sword.md) | — | — | 1d10+8 E | 5 | — | — | [Balanced](../qualities/balanced-quality.md), [Powerfield](../qualities/power-field-quality.md) |
 | Shimmershield | — | — | — | — | — | — | See above and page 210 |
 | [Diresword](../weapons/diresword.md) | — | — | — | — | — | — | see above and page 210 |
 

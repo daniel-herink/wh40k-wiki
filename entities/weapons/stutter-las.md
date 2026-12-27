@@ -3,7 +3,7 @@ title: "Stutter-las"
 slug: stutter-las
 type: weapon
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -17,7 +17,7 @@ class: ["Pistol"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT Hostile Acquisitions | 50 | official | Pistol | 35m | S/–/5 | 1d10+2 E | 0 | 25 | Full | Inaccurate | 2 kg | Average |
+| RT Hostile Acquisitions | 50 | official | Pistol | 35m | S/–/5 | 1d10+2 E | 0 | 25 | Full | [Inaccurate](../qualities/inaccurate-quality.md) | 2 kg | Average |
 
 ## Description
 

@@ -3,7 +3,7 @@ title: "Explorator-Magos O\u2019nico Benezek"
 slug: explorator-magos-onico-benezek
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [npc, tech-heresy-and-constructs, line-dw]
 sources:
@@ -38,8 +38,8 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| Hydra’s Bite | — | — | 1d10+9 E | 10 | — | — | Felling [1], Flexible, Power Field, Tearing |
-| Benezek’s custom hellpistol | 70m | S/3/4 | 1d10+7 E | 7 | 20 | Full | Accurate, Reliable, Tearing |
+| Hydra’s Bite | — | — | 1d10+9 E | 10 | — | — | [Felling](../qualities/felling-quality.md) [1], [Flexible](../qualities/flexible-quality.md), [Power Field](../qualities/power-field-quality.md), [Tearing](../qualities/tearing-quality.md) |
+| Benezek’s custom hellpistol | 70m | S/3/4 | 1d10+7 E | 7 | 20 | Full | [Accurate](../qualities/accurate-quality.md), [Reliable](../qualities/reliable-quality.md), [Tearing](../qualities/tearing-quality.md) |
 
 _The Hydra’s Bite: This steel whip is Benezek’s trademark weapon. It has multiple lashes each ending with fractal barbs and sheathed in a power field strong enough to rip open power armour._
 

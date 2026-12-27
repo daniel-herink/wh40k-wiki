@@ -41,7 +41,7 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Arquebus](../weapons/arquebus.md) | Basic | 45m | S/–/– | 2d10 (I) | 2 | 1 | 2 Full | Concussive (1), Inaccurate, Unreliable |
+| [Arquebus](../weapons/arquebus.md) | Basic | 45m | S/–/– | 2d10 (I) | 2 | 1 | 2 Full | [Concussive](../qualities/concussive-quality.md) (1), [Inaccurate](../qualities/inaccurate-quality.md), [Unreliable](../qualities/unreliable-quality.md) |
 
 ### Special rules
 

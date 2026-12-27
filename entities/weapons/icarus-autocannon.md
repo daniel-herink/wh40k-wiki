@@ -3,7 +3,7 @@ title: "Icarus Autocannon"
 slug: icarus-autocannon
 type: weapon
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt]
 tags: [weapon, line-rt, fan-made]
 authority: fan
@@ -20,7 +20,7 @@ class: ["Knight"]
 
 | Source | Page | Authority | Mode | Class | Range | RoF | Dam | Pen | Special | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|
-| RT The Fringe is Yours | 96 | fan | – | Knight | 300m | S/3/- | 3d10+8I | 6 | Anti-Air (Advanced), Twin-Linked, Carapace | Extremely Rare |
+| RT The Fringe is Yours | 96 | fan | – | Knight | 300m | S/3/- | 3d10+8I | 6 | Anti-Air (Advanced), [Twin-Linked](../qualities/twin-linked-quality.md), Carapace | Extremely Rare |
 
 ## Description
 

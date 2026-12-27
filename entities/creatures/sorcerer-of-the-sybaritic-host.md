@@ -3,7 +3,7 @@ title: "Sorcerer of the Sybaritic Host"
 slug: sorcerer-of-the-sybaritic-host
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [creature, chaos-space-marines, line-bc]
 sources:
@@ -44,8 +44,8 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| Tainted Good Craftsmanship Ritual Knife | — | — | 1d5+10 R | 3 | — | — | Razor Sharp, Balanced, Tainted |
-| Scavenged Common Craftsmanship [Autopistol](../weapons/autopistol.md) | 30m | S/–/6 | 1d10+2 I | 0 | 18 | Full | Unreliable |
+| Tainted Good Craftsmanship Ritual Knife | — | — | 1d5+10 R | 3 | — | — | [Razor Sharp](../qualities/razor-sharp-quality.md), [Balanced](../qualities/balanced-quality.md), [Tainted](../qualities/tainted-quality.md) |
+| Scavenged Common Craftsmanship [Autopistol](../weapons/autopistol.md) | 30m | S/–/6 | 1d10+2 I | 0 | 18 | Full | [Unreliable](../qualities/unreliable-quality.md) |
 
 _Source: BC Hand of Corruption, p. 133_
 

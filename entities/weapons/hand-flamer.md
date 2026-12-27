@@ -36,10 +36,10 @@ aliases: ["Footfall Hand Flamer", "Hand Flamer (Mezoa)"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 Core Rulebook | 132 | official | Pistol | 10m | S/–/– | 1d10+4 E | 2 | 2 | 2 Full | Flame | 3.5 kg | 200 | Rare |
-| BC Core Rulebook | 156 | official | Pistol | 10m | S/–/– | 1d10+4E | 2 | 2 | Full | Flame, Spray | 3.5 kg | — | Scarce |
-| OW Core Rulebook | 176 | official | Pistol | 10m | S/–/– | 1d10+4 E | 2 | 2 | 2 Full | Flame, Spray | 3.5 kg | — | Rare |
-| DH2 Core Rulebook | 153 | official | Pistol | 10m | S/–/– | 1d10+4 E | 2 | 2 | 2 Full | Flame, Spray | 3.5 kg | — | Rare |
+| DH1 Core Rulebook | 132 | official | Pistol | 10m | S/–/– | 1d10+4 E | 2 | 2 | 2 Full | [Flame](../qualities/flame-quality.md) | 3.5 kg | 200 | Rare |
+| BC Core Rulebook | 156 | official | Pistol | 10m | S/–/– | 1d10+4E | 2 | 2 | Full | [Flame](../qualities/flame-quality.md), [Spray](../qualities/spray-quality.md) | 3.5 kg | — | Scarce |
+| OW Core Rulebook | 176 | official | Pistol | 10m | S/–/– | 1d10+4 E | 2 | 2 | 2 Full | [Flame](../qualities/flame-quality.md), [Spray](../qualities/spray-quality.md) | 3.5 kg | — | Rare |
+| DH2 Core Rulebook | 153 | official | Pistol | 10m | S/–/– | 1d10+4 E | 2 | 2 | 2 Full | [Flame](../qualities/flame-quality.md), [Spray](../qualities/spray-quality.md) | 3.5 kg | — | Rare |
 
 ### Description
 
@@ -69,7 +69,7 @@ _Source: DH2 Core Rulebook, p. 153_
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT Core Rulebook | 119 | official | Pistol | 10m | S/–/– | 1d10+4 E | 2 | 2 | 2 Full | Flame | 3.5 kg | Rare |
+| RT Core Rulebook | 119 | official | Pistol | 10m | S/–/– | 1d10+4 E | 2 | 2 | 2 Full | [Flame](../qualities/flame-quality.md) | 3.5 kg | Rare |
 
 ### Description
 
@@ -81,10 +81,10 @@ _Source: RT Core Rulebook, p. 125_
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT Faith and Coin | 84 | official | Pistol | 10m | S/–/– | 1d10+4 E | 2 | 2 | 2 Full | Flame, Toxic | 4 kg | Very Rare |
+| RT Faith and Coin | 84 | official | Pistol | 10m | S/–/– | 1d10+4 E | 2 | 2 | 2 Full | [Flame](../qualities/flame-quality.md), [Toxic](../qualities/toxic-quality.md) | 4 kg | Very Rare |
 
 ### Description
 
-Manufactured in Footfall by some of the unsavoury inhabitants of that unruly place these small flamers are weapons of terror, designed for definitively settling disputes and making an example of anyone who stands in the user’s way. Using a blend of refined promethium and toxic chemicals, this flamer not only burns its target but also fills the air with noxious fumes, leaving any survivors of the flames gasping for breath as the poison fills their lungs. Though he himself never wielded one, Jollus Marquette’s guards were known for carrying these vicious weapons to bring down the Emperor’s wrath upon their leader’s foes. Some members of organisations still devoted to Marquette, such as the Choir of the Betrayed on Humility, still maintain these weapons to this day. The versions that Marquette’s associates carried are identical to standard Good Craftsmanship Footfall “Repentance” Hand Flamers, but inflict 1d5 Willpower Damage to any target that suffers Damage (after reductions from Armour and Toughness Bonus) from their Flame Quality.
+Manufactured in Footfall by some of the unsavoury inhabitants of that unruly place these small flamers are weapons of terror, designed for definitively settling disputes and making an example of anyone who stands in the user’s way. Using a blend of refined promethium and toxic chemicals, this flamer not only burns its target but also fills the air with noxious fumes, leaving any survivors of the flames gasping for breath as the poison fills their lungs. Though he himself never wielded one, Jollus Marquette’s guards were known for carrying these vicious weapons to bring down the Emperor’s wrath upon their leader’s foes. Some members of organisations still devoted to Marquette, such as the Choir of the Betrayed on Humility, still maintain these weapons to this day. The versions that Marquette’s associates carried are identical to standard [Good Craftsmanship](../qualities/craftsmanship.md) Footfall “Repentance” Hand Flamers, but inflict 1d5 Willpower Damage to any target that suffers Damage (after reductions from Armour and Toughness Bonus) from their [Flame](../qualities/flame-quality.md) Quality.
 
 _Source: RT Faith and Coin, p. 85 (described under “Footfall “Repentance” Hand Flamer”)_

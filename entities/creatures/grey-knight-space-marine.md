@@ -40,8 +40,8 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Astartes Storm Bolter](../weapons/astartes-storm-bolter.md) | Basic | 100m | S/2/4 | 1d10+9 (X) | 4 | 60 | 2 Full | Forearm Mounting, Razor Sharp, Reliable |
-| [Nemesis Force Halberd](../weapons/nemesis-force-halberd.md) | Melee | — | — | 1d10+21 (E) | 4 | — | — | Force, Sanctified, Tearing (when used two-handed) |
+| [Astartes Storm Bolter](../weapons/astartes-storm-bolter.md) | Basic | 100m | S/2/4 | 1d10+9 (X) | 4 | 60 | 2 Full | Forearm Mounting, [Razor Sharp](../qualities/razor-sharp-quality.md), [Reliable](../qualities/reliable-quality.md) |
+| [Nemesis Force Halberd](../weapons/nemesis-force-halberd.md) | Melee | — | — | 1d10+21 (E) | 4 | — | — | [Force](../qualities/force-quality.md), [Sanctified](../qualities/sanctified-quality.md), [Tearing](../qualities/tearing-quality.md) (when used two-handed) |
 
 ### Special rules
 

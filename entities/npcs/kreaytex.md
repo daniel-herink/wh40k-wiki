@@ -38,8 +38,8 @@ sources:
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| Bone Spurs | Melee | 1d10+6 (I) | 2 | Tearing |
-| Barbed Tail | Melee | 1d10+8 (I) | 4 | Toxic (3) |
+| Bone Spurs | Melee | 1d10+6 (I) | 2 | [Tearing](../qualities/tearing-quality.md) |
+| Barbed Tail | Melee | 1d10+8 (I) | 4 | [Toxic](../qualities/toxic-quality.md) (3) |
 
 ### Special rules
 

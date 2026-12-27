@@ -3,7 +3,7 @@ title: "Weapon Specialist (OW)"
 slug: weapon-specialist-ow
 type: ow-speciality
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [ow]
 tags: [speciality, guardsman, line-ow]
 sources:
@@ -25,7 +25,7 @@ Only War [Guardsman speciality](specialities.md).
 
 **Starting Talents:** [Lasgun Barrage](../talents/lasgun-barrage.md) or [Rapid Reload](../talents/rapid-reload.md), [Weapon Training](../talents/weapon-training.md) (choose 3 excluding Heavy and Exotic).
 
-**Specialist Equipment:** 4 frag or krak grenades, Good Craftsmanship lasgun or Common Craftsmanship flamer or Common Craftsmanship shotgun or Common Craftsmanship Regimental Favoured Basic Weapon.
+**Specialist Equipment:** 4 frag or krak grenades, [Good Craftsmanship](../qualities/craftsmanship.md) lasgun or Common Craftsmanship flamer or Common Craftsmanship shotgun or Common Craftsmanship Regimental Favoured Basic Weapon.
 
 **Wounds:** 8+1d5
 

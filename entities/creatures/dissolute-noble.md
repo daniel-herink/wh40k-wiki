@@ -48,10 +48,10 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| [Knife](../weapons/knife.md) | 3m | — | 1d5+2 R | — | — | — | Primitive |
+| [Knife](../weapons/knife.md) | 3m | — | 1d5+2 R | — | — | — | [Primitive](../qualities/primitive-quality.md) |
 | compact stub automatic | 15m | S/3/– | 1d10+2 I | 0 | 4 | Full | — |
-| compact [laspistol](../weapons/laspistol.md) | 15m | S/–/– | 1d10+1 E | — | 15 | Full | Reliable |
-| [power sword](../weapons/power-sword.md) | — | — | 1d10+8 E | 6 | — | — | Balanced, Power Field |
+| compact [laspistol](../weapons/laspistol.md) | 15m | S/–/– | 1d10+1 E | — | 15 | Full | [Reliable](../qualities/reliable-quality.md) |
+| [power sword](../weapons/power-sword.md) | — | — | 1d10+8 E | 6 | — | — | [Balanced](../qualities/balanced-quality.md), [Power Field](../qualities/power-field-quality.md) |
 
 _Source: DH1 Core Rulebook, p. 340_
 
@@ -91,7 +91,7 @@ _Source: DH1 Core Rulebook, p. 340_
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
 | [Hand Cannon](../weapons/hand-cannon.md) | Pistol | 35m | S/–/– | 1d10+4 (I) | 2 | 5 | 2 Full | — |
-| [Sword](../weapons/sword.md) | Melee | — | — | 1d10+3 (R) | 0 | — | — | Balanced |
+| [Sword](../weapons/sword.md) | Melee | — | — | 1d10+3 (R) | 0 | — | — | [Balanced](../qualities/balanced-quality.md) |
 
 #### Special rules
 

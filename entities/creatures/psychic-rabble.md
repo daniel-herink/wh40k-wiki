@@ -3,7 +3,7 @@ title: "Psychic Rabble"
 slug: psychic-rabble
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [creature, heretics-and-cultists, line-dw]
 sources:
@@ -37,8 +37,8 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| Scavenged Samech-Pattern [Lasgun](../weapons/lasgun.md) | 100m | S/3/– | 1d10+3 E | 1 | 60 | Full | Reliable |
-| Tool | — | — | 1d10+1 I | — | — | — | Primitive, Unbalanced |
+| Scavenged Samech-Pattern [Lasgun](../weapons/lasgun.md) | 100m | S/3/– | 1d10+3 E | 1 | 60 | Full | [Reliable](../qualities/reliable-quality.md) |
+| Tool | — | — | 1d10+1 I | — | — | — | [Primitive](../qualities/primitive-quality.md), [Unbalanced](../qualities/unbalanced-quality.md) |
 
 _Source: DW The Emperor Protects, p. 134_
 

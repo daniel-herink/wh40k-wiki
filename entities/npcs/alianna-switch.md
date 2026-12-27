@@ -34,9 +34,9 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| Overcharged Long Las fitted with a Red-Dot Sight | 150m | S/–/– | 1d10+4 E | 1 | 20 | Full | Accurate, Reliable |
+| Overcharged Long Las fitted with a Red-Dot Sight | 150m | S/–/– | 1d10+4 E | 1 | 20 | Full | [Accurate](../qualities/accurate-quality.md), [Reliable](../qualities/reliable-quality.md) |
 | [Hand Cannon](../weapons/hand-cannon.md) | 35m | S/–/– | 1d10+4 I | 2 | 5 | 2 Full | — |
-| [Power Sword](../weapons/power-sword.md) | — | — | 1d10+8 E | 6 | — | — | Balanced, Power Field |
+| [Power Sword](../weapons/power-sword.md) | — | — | 1d10+8 E | 6 | — | — | [Balanced](../qualities/balanced-quality.md), [Power Field](../qualities/power-field-quality.md) |
 
 _Source: DH1 Haarlock's Legacy 3: Dead Stars, p. 60_
 

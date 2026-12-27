@@ -36,8 +36,8 @@ _Fan-made material._
 
 | Weapon | Mounting | Facing | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|---|
-| [Shuriken Cannon](../weapons/shuriken-cannon.md) | Hull, Pilot-operated | — | 110m | –/–/6 | 2d10+6 R | 6 | 200 | 3 Full | Reliable |
-| Star Bolas | Rider-operated | All Around | 30m | S/–/– | 1d10+12 E | 12 | 1 | Half | Blast (2), Snare |
+| [Shuriken Cannon](../weapons/shuriken-cannon.md) | Hull, Pilot-operated | — | 110m | –/–/6 | 2d10+6 R | 6 | 200 | 3 Full | [Reliable](../qualities/reliable-quality.md) |
+| Star Bolas | Rider-operated | All Around | 30m | S/–/– | 1d10+12 E | 12 | 1 | Half | [Blast](../qualities/blast-quality.md) (2), [Snare](../qualities/snare-quality.md) |
 
 ### Special rules
 

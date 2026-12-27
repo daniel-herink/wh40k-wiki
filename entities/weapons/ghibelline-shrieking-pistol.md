@@ -3,7 +3,7 @@ title: "Ghibelline Shrieking Pistol"
 slug: ghibelline-shrieking-pistol
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [bc]
 tags: [weapon, line-bc]
 sources:
@@ -17,7 +17,7 @@ class: ["Pistol"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| BC Tome of Excess | 38 | official | Pistol | 40m | S/–/– | 1d10+4E | 4 | 12 | Full | Concussive (0), Overcharge | 8 kg | Rare |
+| BC Tome of Excess | 38 | official | Pistol | 40m | S/–/– | 1d10+4E | 4 | 12 | Full | [Concussive](../qualities/concussive-quality.md) (0), [Overcharge](../qualities/overcharge-quality.md) | 8 kg | Rare |
 
 ## Description
 

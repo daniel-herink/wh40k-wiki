@@ -41,7 +41,7 @@ sources:
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| Heavy Khopesh Blade | Melee | 2d10+6 (R) | 2 | Unwieldy |
+| Heavy Khopesh Blade | Melee | 2d10+6 (R) | 2 | [Unwieldy](../qualities/unwieldy-quality.md) |
 
 ### Special rules
 

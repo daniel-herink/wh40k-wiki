@@ -3,7 +3,7 @@ title: "Dessicator Fusil"
 slug: dessicator-fusil
 type: weapon
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -17,7 +17,7 @@ class: ["Basic"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT Faith and Coin | 84 | official | Basic | 40m | S/–/– | 1d10+6 E | 2 | 8 | Full | Inaccurate | 6.5 kg | Extremely Rare |
+| RT Faith and Coin | 84 | official | Basic | 40m | S/–/– | 1d10+6 E | 2 | 8 | Full | [Inaccurate](../qualities/inaccurate-quality.md) | 6.5 kg | Extremely Rare |
 
 ## Description
 

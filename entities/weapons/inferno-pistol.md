@@ -34,9 +34,9 @@ aliases: ["Astartes Infernus Pistol", "Inferno Pistol (Mars)"]
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | DH1 Core Rulebook | 131 | official | Pistol | 10m | S/–/– | 2d10+4 E | 12 | 3 | Full | — | 2.5 kg | 7,500 | Very Rare | — | — |
 | DW Core Rulebook (as “Astartes Infernus Pistol”) | 146 | official | Pistol | 10m | S/–/– | 2d10+8 E | 13 | 4 | Full | – | 5 kg | — | — | 35 | Famed |
-| BC Core Rulebook | 155 | official | Pistol | 10m | S/–/– | 2d10+10E | 12 | 3 | Full | Melta | 3 kg | — | Extremely Rare | — | — |
-| OW Core Rulebook | 175 | official | Pistol | 10m | S/–/– | 2d10+10 E | 12 | 3 | Full | Melta | 3 kg | — | Near Unique | — | — |
-| DH2 Core Rulebook | 153 | official | Pistol | 10m | S/–/– | 2d10+10 E | 12 | 3 | Full | Melta | 3 kg | — | Near Unique | — | — |
+| BC Core Rulebook | 155 | official | Pistol | 10m | S/–/– | 2d10+10E | 12 | 3 | Full | [Melta](../qualities/melta-quality.md) | 3 kg | — | Extremely Rare | — | — |
+| OW Core Rulebook | 175 | official | Pistol | 10m | S/–/– | 2d10+10 E | 12 | 3 | Full | [Melta](../qualities/melta-quality.md) | 3 kg | — | Near Unique | — | — |
+| DH2 Core Rulebook | 153 | official | Pistol | 10m | S/–/– | 2d10+10 E | 12 | 3 | Full | [Melta](../qualities/melta-quality.md) | 3 kg | — | Near Unique | — | — |
 
 ### Description
 

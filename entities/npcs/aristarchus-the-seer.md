@@ -3,7 +3,7 @@ title: "Aristarchus the Seer"
 slug: aristarchus-the-seer
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dh1]
 tags: [npc, people-of-the-imperium, line-dh1]
 sources:
@@ -36,7 +36,7 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| Compact [laspistol](../weapons/laspistol.md) | 15m | S/–/– | 1d10+1 E | 0 | 15 | Full | Reliable |
-| [knife](../weapons/knife.md) | 3m | — | 1d5+2 R | 0 | — | — | Primitive |
+| Compact [laspistol](../weapons/laspistol.md) | 15m | S/–/– | 1d10+1 E | 0 | 15 | Full | [Reliable](../qualities/reliable-quality.md) |
+| [knife](../weapons/knife.md) | 3m | — | 1d5+2 R | 0 | — | — | [Primitive](../qualities/primitive-quality.md) |
 
 _Source: DH1 Core Rulebook, p. 390_

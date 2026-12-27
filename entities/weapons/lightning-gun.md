@@ -3,7 +3,7 @@ title: "Lightning Gun"
 slug: lightning-gun
 type: weapon
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt]
 tags: [weapon, line-rt, fan-made]
 authority: fan
@@ -21,8 +21,8 @@ class: ["Basic"]
 
 | Source | Page | Authority | Mode | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT The Fringe is Yours | 124 | fan | – | Basic | 50m | S/-/- | 3d10+8E | 4 | – | – | Integrated, Tearing, Razor Sharp | Extremely Rare |
-| RT The Fringe is Yours | 129 | fan | – | Basic | 50m | S/-/- | 3d10+8E | 4 | – | – | Integrated, Tearing, Razor Sharp | Extremely Rare |
+| RT The Fringe is Yours | 124 | fan | – | Basic | 50m | S/-/- | 3d10+8E | 4 | – | – | Integrated, [Tearing](../qualities/tearing-quality.md), [Razor Sharp](../qualities/razor-sharp-quality.md) | Extremely Rare |
+| RT The Fringe is Yours | 129 | fan | – | Basic | 50m | S/-/- | 3d10+8E | 4 | – | – | Integrated, [Tearing](../qualities/tearing-quality.md), [Razor Sharp](../qualities/razor-sharp-quality.md) | Extremely Rare |
 
 ## Description
 

@@ -38,12 +38,12 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Autopistol](../weapons/autopistol.md) | Pistol | 15m | S/–/6 | 1d10+1 (I) | 0 | 9 | 1 Full | Compact, Reliable, Silencer |
-| Excavation Charge | Thrown | 9m | — | 2d10+3 (X) | 0 | 1 | — | Blast (2), Concussive (0) |
+| [Autopistol](../weapons/autopistol.md) | Pistol | 15m | S/–/6 | 1d10+1 (I) | 0 | 9 | 1 Full | Compact, [Reliable](../qualities/reliable-quality.md), Silencer |
+| Excavation Charge | Thrown | 9m | — | 2d10+3 (X) | 0 | 1 | — | [Blast](../qualities/blast-quality.md) (2), [Concussive](../qualities/concussive-quality.md) (0) |
 
 ### Special rules
 
-**Shaped Charge:** A Hexacation Specialist adds his Intelligence bonus to the damage he inflicts with thrown weapons with the Blast quality, and adds his Intelligence bonus to the penetration of any explosives that he places instead of throws.
+**Shaped Charge:** A Hexacation Specialist adds his Intelligence bonus to the damage he inflicts with thrown weapons with the [Blast](../qualities/blast-quality.md) quality, and adds his Intelligence bonus to the penetration of any explosives that he places instead of throws.
 
 _Source: DH2 Enemies Within, p. 120_
 

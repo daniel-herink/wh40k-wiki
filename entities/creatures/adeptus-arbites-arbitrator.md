@@ -38,9 +38,9 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Shotgun](../weapons/shotgun.md) | Basic | 30m | S/–/– | 1d10+4 (I) | 0 | 8 | 2 Full | Scatter |
-| [Shock Maul](../weapons/shock-maul.md) | Melee | — | — | 1d10+6 (I) | 0 | — | — | Shocking |
-| [Stun Grenades](../gear/grenades-and-missiles.md#stun-grenade) | Thrown | — | — | — | 0 | — | — | Blast (3), Concussive (2) |
+| [Shotgun](../weapons/shotgun.md) | Basic | 30m | S/–/– | 1d10+4 (I) | 0 | 8 | 2 Full | [Scatter](../qualities/scatter-quality.md) |
+| [Shock Maul](../weapons/shock-maul.md) | Melee | — | — | 1d10+6 (I) | 0 | — | — | [Shocking](../qualities/shocking-quality.md) |
+| [Stun Grenades](../gear/grenades-and-missiles.md#stun-grenade) | Thrown | — | — | — | 0 | — | — | [Blast](../qualities/blast-quality.md) (3), [Concussive](../qualities/concussive-quality.md) (2) |
 
 ### Special rules
 

@@ -41,11 +41,11 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Blowgun](../weapons/blowgun.md) | Basic | 15m | S/–/– | 1d5 R | 0 | 1 | Full | Primitive, Toxic |
-| [bow](../weapons/bow.md) | Basic | 30m | S/–/– | 1d10 R | 0 | 1 | Half | Primitive, Reliable |
-| [sling](../weapons/sling.md) | Basic | 15m | S/–/– | — | 0 | 1 | Full | 1d10-2 I, Primitive |
-| Squig-skull shield | Melee | — | — | 1d5+1 I | 0 | — | — | Defensive, Primitive |
-| sneaky rock knife | Melee | — | — | 1d5+1 R | 0 | — | — | Primitive |
+| [Blowgun](../weapons/blowgun.md) | Basic | 15m | S/–/– | 1d5 R | 0 | 1 | Full | [Primitive](../qualities/primitive-quality.md), [Toxic](../qualities/toxic-quality.md) |
+| [bow](../weapons/bow.md) | Basic | 30m | S/–/– | 1d10 R | 0 | 1 | Half | [Primitive](../qualities/primitive-quality.md), [Reliable](../qualities/reliable-quality.md) |
+| [sling](../weapons/sling.md) | Basic | 15m | S/–/– | — | 0 | 1 | Full | 1d10-2 I, [Primitive](../qualities/primitive-quality.md) |
+| Squig-skull shield | Melee | — | — | 1d5+1 I | 0 | — | — | [Defensive](../qualities/defensive-quality.md), [Primitive](../qualities/primitive-quality.md) |
+| sneaky rock knife | Melee | — | — | 1d5+1 R | 0 | — | — | [Primitive](../qualities/primitive-quality.md) |
 | — | — | — | — | — | — | — | — | — |
 
 ### Special rules

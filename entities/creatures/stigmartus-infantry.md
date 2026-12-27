@@ -3,7 +3,7 @@ title: "Stigmartus Infantry"
 slug: stigmartus-infantry
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [creature, heretics-and-cultists, line-dw]
 sources:
@@ -40,8 +40,8 @@ sources:
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
 | Samech Pattern autogun | 100m | S/3/– | 1d10+3 I | 0 | 30 | Full | — |
-| Stigmartus Scourge | 1m | — | 1d5+6 R | 0 | — | — | Tearing, Primitive |
-| [Frag Grenades](../gear/grenades-and-missiles.md#frag-grenade) | — | S/–/– | 2d10 X | 0 | — | — | SBx3, Blast 4 |
+| Stigmartus Scourge | 1m | — | 1d5+6 R | 0 | — | — | [Tearing](../qualities/tearing-quality.md), [Primitive](../qualities/primitive-quality.md) |
+| [Frag Grenades](../gear/grenades-and-missiles.md#frag-grenade) | — | S/–/– | 2d10 X | 0 | — | — | SBx3, [Blast](../qualities/blast-quality.md) 4 |
 
 _Source: DW The Achilus Assault, p. 73_
 

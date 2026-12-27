@@ -3,7 +3,7 @@ title: "Tower Shield (metal)"
 slug: tower-shield-metal
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -17,7 +17,7 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|
-| DH1 The Inquisitor's Handbook | 100 | official | Melee | — | 1d5+2 I | 0 | Defensive, Primitive | 7 kg | 60 | Rare |
+| DH1 The Inquisitor's Handbook | 100 | official | Melee | — | 1d5+2 I | 0 | [Defensive](../qualities/defensive-quality.md), [Primitive](../qualities/primitive-quality.md) | 7 kg | 60 | Rare |
 
 ## Description
 

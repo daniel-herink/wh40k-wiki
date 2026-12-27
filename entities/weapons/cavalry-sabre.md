@@ -3,7 +3,7 @@ title: "Cavalry Sabre"
 slug: cavalry-sabre
 type: weapon
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [ow]
 tags: [weapon, line-ow]
 sources:
@@ -17,7 +17,7 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|
-| OW Hammer of the Emperor | 118 | official | Melee | — | 1d10+6 E | 4 | Power Field, Razor Sharp | 4 kg | Very Rare |
+| OW Hammer of the Emperor | 118 | official | Melee | — | 1d10+6 E | 4 | [Power Field](../qualities/power-field-quality.md), [Razor Sharp](../qualities/razor-sharp-quality.md) | 4 kg | Very Rare |
 
 ## Description
 

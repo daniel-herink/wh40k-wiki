@@ -3,7 +3,7 @@ title: "Lamprey-Rats Swarm"
 slug: lamprey-rats-swarm
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [creature, beasts-and-monsters, line-bc]
 sources:
@@ -36,7 +36,7 @@ sources:
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| Jaws | Melee | 1d10+1 R | 5 | Tearing, Toxic [2] |
+| Jaws | Melee | 1d10+1 R | 5 | [Tearing](../qualities/tearing-quality.md), [Toxic](../qualities/toxic-quality.md) [2] |
 
 _Source: BC Tome of Blood, p. 143_
 

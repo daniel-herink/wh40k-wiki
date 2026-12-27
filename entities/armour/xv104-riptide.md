@@ -3,7 +3,7 @@ title: "XV104 Riptide"
 slug: xv104-riptide
 type: armour
 created: 2026-12-23
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [rt]
 tags: [armour, battlesuit, tau, line-rt]
 sources:
@@ -40,8 +40,8 @@ Each XV104 Riptide contains a dangerous and experimental drive called a nova rea
 Once per Round, as a Half Action or Reaction, an Explorer piloting a Riptide may overload the nova reactor and make a Difficult (–10) Tech-Use Test. If he fails the Test, he suffers 1 Damage ignoring Armour and Toughness Bonus as the reactor violently overheats, plus 1 additional Damage per Degree of Failure he scored on the Test. If he succeeds, the Explorer applies one of the following benefits to the Riptide until the end of his next Turn:
 
 - The Riptide gains a Force Field with a Protection Rating of 10, plus 10 per Degree of Success the Explorer scored on the Test (to a maximum of 95). This Field does not Overload.
-- One of the Riptide’s weapons gains the Storm Quality.
-- One of the Riptide’s weapons gains the Overcharge (5) Quality or increases its Overcharge Quality’s value by 5.
+- One of the Riptide’s weapons gains the [Storm](../qualities/storm-quality.md) Quality.
+- One of the Riptide’s weapons gains the [Overcharge](../qualities/overcharge-quality.md) (5) Quality or increases its [Overcharge](../qualities/overcharge-quality.md) Quality’s value by 5.
 - The Riptide increases the value of its Flyer Trait by 1, plus 1 per Degree of Success the Explorer scored on the Test.
 
 ## Fan-made version (RT Fear and Loathing 1.5.2)

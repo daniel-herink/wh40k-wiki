@@ -3,7 +3,7 @@ title: "Psychic Scream"
 slug: psychic-scream
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [rt, dw, bc]
 tags: [psychic-power, telepathy, tyranid-powers, line-rt, line-dw, line-bc]
 sources:
@@ -38,13 +38,13 @@ Discipline: [Telepathy](../psychic-disciplines/telepathy.md), [Tyranid Powers](.
 
 ### Rogue Trader
 
-By focusing all of his will behind one massive psychic scream, the psyker can injure or stun an opponent out to a range of 5m x Psy Rating. The psyker must pass a Focus Power Test to hit his target, and deals 1d10 Impact Damage (with a bonus of +1 per Psy Rating) with the Shocking quality (see page 116). The target suffers a penalty to his Toughness Test to resist Stunning equal to –5 times the psyker’s Psy Rating. If the target fails the Toughness Test, he is stunned for a number of rounds equal to half of the psyker’s Psy Rating (rounding up).
+By focusing all of his will behind one massive psychic scream, the psyker can injure or stun an opponent out to a range of 5m x Psy Rating. The psyker must pass a Focus Power Test to hit his target, and deals 1d10 Impact Damage (with a bonus of +1 per Psy Rating) with the [Shocking](../qualities/shocking-quality.md) quality (see page 116). The target suffers a penalty to his Toughness Test to resist Stunning equal to –5 times the psyker’s Psy Rating. If the target fails the Toughness Test, he is stunned for a number of rounds equal to half of the psyker’s Psy Rating (rounding up).
 
 _Source: RT Core Rulebook, p. 165_
 
 ### Deathwatch: Core Rulebook
 
-As a Half Action, the Hive Tyrant may let forth a terrible silent scream that echoes in the mind as a crippling shriek. All those sentient, living creatures (not soulless machines or daemons) within 20 metres suffer a hit that deals 1d10+8 Impact Damage to their head with the Shocking quality (see page Weapon Special Qualities on page 142 in Chapter V: Armoury). The victims suffers a –30 penalty to his Toughness Test to resist Stunning. If the Toughness Test is failed, the victim is stunned for 1d5 rounds.
+As a Half Action, the Hive Tyrant may let forth a terrible silent scream that echoes in the mind as a crippling shriek. All those sentient, living creatures (not soulless machines or daemons) within 20 metres suffer a hit that deals 1d10+8 Impact Damage to their head with the [Shocking](../qualities/shocking-quality.md) quality (see page Weapon Special Qualities on page 142 in Chapter V: Armoury). The victims suffers a –30 penalty to his Toughness Test to resist Stunning. If the Toughness Test is failed, the victim is stunned for 1d5 rounds.
 
 _Source: DW Core Rulebook, p. 371_
 
@@ -56,7 +56,7 @@ _Source: DW Mark of the Xenos, p. 36_
 
 ### Black Crusade
 
-The psyker’s mind unleashes a wave of psychic force that resonates in the target’s mind, inflicting great pain that can injure or incapacitate an enemy. The Eldar tell of the wail of the banshee that calls souls from their body, a cry that is felt rather than heard, while many psykers both sanctioned and renegade know of telepathic attacks that can wrack a mind with agony and wound the soul. This power is a [Psychic Bolt](../psychic-rules/psychic-attacks.md#psychic-bolt-bc) which deals 1d10 Explosive Damage, +2 for every point of Psy Rating, with the Shocking and Warp Weapon Qualities. The target suffers a penalty to his Toughness Test to resist the effects of the Shocking quality equal to –5 x the psyker’s Psy Rating. Additionally, if successfully used, this power will always hit the target’s head—as the power affects the target’s mind directly—rather than a random location.
+The psyker’s mind unleashes a wave of psychic force that resonates in the target’s mind, inflicting great pain that can injure or incapacitate an enemy. The Eldar tell of the wail of the banshee that calls souls from their body, a cry that is felt rather than heard, while many psykers both sanctioned and renegade know of telepathic attacks that can wrack a mind with agony and wound the soul. This power is a [Psychic Bolt](../psychic-rules/psychic-attacks.md#psychic-bolt-bc) which deals 1d10 Explosive Damage, +2 for every point of Psy Rating, with the [Shocking](../qualities/shocking-quality.md) and [Warp Weapon](../qualities/warp-weapon-quality.md) Qualities. The target suffers a penalty to his Toughness Test to resist the effects of the [Shocking](../qualities/shocking-quality.md) quality equal to –5 x the psyker’s Psy Rating. Additionally, if successfully used, this power will always hit the target’s head—as the power affects the target’s mind directly—rather than a random location.
 
 Also known as: The Banshee’s Wail, Splinter of Agony, Soul-killer.
 

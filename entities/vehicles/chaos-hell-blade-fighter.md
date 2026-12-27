@@ -44,7 +44,7 @@ sources:
 
 | Weapon | Mounting | Class | Range | RoF | Damage | Pen | Clip | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Twin-linked Autocannons](../weapons/autocannon.md) | Pilot-operated | Heavy | 300m | S/2/5 | 4d10+5 I | 4 | 200 | Twin-linked |
+| [Twin-linked Autocannons](../weapons/autocannon.md) | Pilot-operated | Heavy | 300m | S/2/5 | 4d10+5 I | 4 | 200 | [Twin-linked](../qualities/twin-linked-quality.md) |
 
 #### Special rules
 
@@ -80,7 +80,7 @@ _Source: RT Warpstorm 2: Citadel of Skulls, p. 67_
 
 | Weapon | Mounting | Class | Range | RoF | Damage | Pen | Clip | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Twin-linked Autocannons](../weapons/autocannon.md) | Pilot-operated | Heavy | 300m | S/2/5 | 4d10+5 I | 4 | 200 | Twin-linked |
+| [Twin-linked Autocannons](../weapons/autocannon.md) | Pilot-operated | Heavy | 300m | S/2/5 | 4d10+5 I | 4 | 200 | [Twin-linked](../qualities/twin-linked-quality.md) |
 
 #### Special rules
 

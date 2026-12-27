@@ -38,10 +38,10 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Special |
 |---|---|---|---|---|---|---|
-| Integrated Lathe-Laspistol | — | 40m | S/2/– | 1d10+6 E | 2 | Integrated, Tearing |
-| Ceremonial Glaive Mechanicus | Melee | — | — | 1d10+14 E | 8 | Integrated, Power Field |
+| Integrated Lathe-Laspistol | — | 40m | S/2/– | 1d10+6 E | 2 | Integrated, [Tearing](../qualities/tearing-quality.md) |
+| Ceremonial Glaive Mechanicus | Melee | — | — | 1d10+14 E | 8 | Integrated, [Power Field](../qualities/power-field-quality.md) |
 | Servo-Fist | Melee | — | — | 1d10+6 | 0 | — |
-| Integrated Lathe-Lasrifle | — | 100m | S/2/– | 1d10+6 E | 2 | Integrated, Tearing |
+| Integrated Lathe-Lasrifle | — | 100m | S/2/– | 1d10+6 E | 2 | Integrated, [Tearing](../qualities/tearing-quality.md) |
 
 _Source: DH1 The Lathe Worlds, p. 84_
 

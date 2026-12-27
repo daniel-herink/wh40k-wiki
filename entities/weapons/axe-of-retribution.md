@@ -3,7 +3,7 @@ title: "Axe of Retribution"
 slug: axe-of-retribution
 type: weapon
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dh1, rt, dh2]
 tags: [weapon, line-dh1, line-rt, line-dh2]
 sources:
@@ -19,9 +19,9 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|
-| DH1 Heresy Begets Retribution (Ascension and Blood of Martyrs Companion) | 10 | official | Melee | — | 2d10 R | 8 | Sanctified | 8 kg | — | Near Unique†† |
-| RT Faith and Coin | 90 | official | Melee | — | 2d10 R | 6 | Shocking, Tearing, Unbalanced | 10 kg | — | Extremely Rare |
-| DH2 Enemies Within | 47 | official | Melee | – | 2d10 R | 6 | Felling (2), Sanctified | 8 kg | — | Near Unique |
+| DH1 Heresy Begets Retribution (Ascension and Blood of Martyrs Companion) | 10 | official | Melee | — | 2d10 R | 8 | [Sanctified](../qualities/sanctified-quality.md) | 8 kg | — | Near Unique†† |
+| RT Faith and Coin | 90 | official | Melee | — | 2d10 R | 6 | [Shocking](../qualities/shocking-quality.md), [Tearing](../qualities/tearing-quality.md), [Unbalanced](../qualities/unbalanced-quality.md) | 10 kg | — | Extremely Rare |
+| DH2 Enemies Within | 47 | official | Melee | – | 2d10 R | 6 | [Felling](../qualities/felling-quality.md) (2), [Sanctified](../qualities/sanctified-quality.md) | 8 kg | — | Near Unique |
 
 ## Description
 

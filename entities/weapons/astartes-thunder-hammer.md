@@ -3,7 +3,7 @@ title: "Astartes Thunder Hammer"
 slug: astartes-thunder-hammer
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dw, bc]
 tags: [weapon, line-dw, line-bc]
 sources:
@@ -19,8 +19,8 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability | Req | Renown |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| DW Core Rulebook | 155 | official | Melee | — | 2d10+5 E | 8 | Power Field, Concussive, Unwieldy | 18 kg | — | 30 | Distinguished |
-| BC Tome of Excess (as “Thunder Hammer (Legion)”) | 39 | official | Melee | – | 2d10+9 E | 9 | Concussive (3), Power Field, Unwieldy | 18 kg | Near Unique | — | — |
+| DW Core Rulebook | 155 | official | Melee | — | 2d10+5 E | 8 | [Power Field](../qualities/power-field-quality.md), [Concussive](../qualities/concussive-quality.md), [Unwieldy](../qualities/unwieldy-quality.md) | 18 kg | — | 30 | Distinguished |
+| BC Tome of Excess (as “Thunder Hammer (Legion)”) | 39 | official | Melee | – | 2d10+9 E | 9 | [Concussive](../qualities/concussive-quality.md) (3), [Power Field](../qualities/power-field-quality.md), [Unwieldy](../qualities/unwieldy-quality.md) | 18 kg | Near Unique | — | — |
 
 ## Description
 

@@ -3,7 +3,7 @@ title: "Tankhammer"
 slug: tankhammer
 type: weapon
 created: 2026-12-23
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -17,7 +17,7 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|
-| RT The Koronus Bestiary | 71 | official | Melee | 2d10+3 X | 7 | Unbalanced, Blast (1d5-3) | 10 kg | Rare |
+| RT The Koronus Bestiary | 71 | official | Melee | 2d10+3 X | 7 | [Unbalanced](../qualities/unbalanced-quality.md), [Blast](../qualities/blast-quality.md) (1d5-3) | 10 kg | Rare |
 
 ## Description
 

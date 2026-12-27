@@ -3,7 +3,7 @@ title: "Ogryn"
 slug: ogryn
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [ow]
 tags: [creature, people-of-the-imperium, line-ow]
 sources:
@@ -43,8 +43,8 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Ripper gun](../weapons/ripper-gun.md) | Basic | 30m | S/–/6 | 1d10+8 I | — | 48 | 2 Full | Ogryn-Proof, Scatter |
-| [ripper gun](../weapons/ripper-gun.md) (Melee) | Melee | — | — | 1d10+9 I | 1 | — | — | Ogryn-Proof, Primitive [8] |
+| [Ripper gun](../weapons/ripper-gun.md) | Basic | 30m | S/–/6 | 1d10+8 I | — | 48 | 2 Full | [Ogryn-Proof](../qualities/ogryn-proof-quality.md), [Scatter](../qualities/scatter-quality.md) |
+| [ripper gun](../weapons/ripper-gun.md) (Melee) | Melee | — | — | 1d10+9 I | 1 | — | — | [Ogryn-Proof](../qualities/ogryn-proof-quality.md), [Primitive](../qualities/primitive-quality.md) [8] |
 
 _Source: OW Core Rulebook, p. 374_
 

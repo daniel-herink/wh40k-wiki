@@ -3,7 +3,7 @@ title: "Swordstick Cane"
 slug: swordstick-cane
 type: weapon
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -17,7 +17,7 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|
-| RT Into the Storm | 124 | official | Melee | — | 1d10 R | 0 | Balanced, Primitive | 2 kg | Scarce |
+| RT Into the Storm | 124 | official | Melee | — | 1d10 R | 0 | [Balanced](../qualities/balanced-quality.md), [Primitive](../qualities/primitive-quality.md) | 2 kg | Scarce |
 
 ## Description
 

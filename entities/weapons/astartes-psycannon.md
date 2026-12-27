@@ -3,7 +3,7 @@ title: "Astartes Psycannon"
 slug: astartes-psycannon
 type: weapon
 created: 2026-12-22
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -17,7 +17,7 @@ class: ["Heavy"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Min. Rank |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 Daemon Hunter | 133 | official | Heavy | 120m | –/2/5 | 2d10+15 | 5 | 200 | 2 Full | Proven (4) | 50 kg | 5 |
+| DH1 Daemon Hunter | 133 | official | Heavy | 120m | –/2/5 | 2d10+15 | 5 | 200 | 2 Full | [Proven](../qualities/proven-quality.md) (4) | 50 kg | 5 |
 
 ## Description
 

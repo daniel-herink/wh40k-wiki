@@ -3,7 +3,7 @@ title: "Colonel Septimus Straine"
 slug: colonel-septimus-straine
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [npc, people-of-the-imperium, line-dw]
 sources:
@@ -34,8 +34,8 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| [Combat Knife](../weapons/combat-knife.md) | — | — | 1d5+6 R | — | — | — | Primitive |
-| [Laspistol](../weapons/laspistol.md) | 30m | S/–/– | 1d10+2 E | 0 | 30 | Full | Reliable |
+| [Combat Knife](../weapons/combat-knife.md) | — | — | 1d5+6 R | — | — | — | [Primitive](../qualities/primitive-quality.md) |
+| [Laspistol](../weapons/laspistol.md) | 30m | S/–/– | 1d10+2 E | 0 | 30 | Full | [Reliable](../qualities/reliable-quality.md) |
 
 _Source: DW Rising Tempest, p. 120_
 

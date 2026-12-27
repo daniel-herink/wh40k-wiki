@@ -36,9 +36,9 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| [Knife](../weapons/knife.md) | 3m | — | 1d5+2 R | — | — | — | Primitive |
-| Hatchet | — | — | 1d10+2 R | — | — | — | Primitive, Unbalanced |
-| [crossbow](../weapons/crossbow.md) | — | S/–/– | 1d10 R | 0 | 1 | 2 Full | Basic 30m, Primitive |
+| [Knife](../weapons/knife.md) | 3m | — | 1d5+2 R | — | — | — | [Primitive](../qualities/primitive-quality.md) |
+| Hatchet | — | — | 1d10+2 R | — | — | — | [Primitive](../qualities/primitive-quality.md), [Unbalanced](../qualities/unbalanced-quality.md) |
+| [crossbow](../weapons/crossbow.md) | — | S/–/– | 1d10 R | 0 | 1 | 2 Full | Basic 30m, [Primitive](../qualities/primitive-quality.md) |
 
 _Source: DH1 Haarlock's Legacy 3: Dead Stars, p. 68_
 

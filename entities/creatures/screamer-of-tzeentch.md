@@ -54,7 +54,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Warp Maw | 1d10+5 E | 4 | Tearing, Unstable |
+| Warp Maw | 1d10+5 E | 4 | [Tearing](../qualities/tearing-quality.md), [Unstable](../qualities/unstable-quality.md) |
 
 _Source: DH1 Daemon Hunter, p. 102_
 
@@ -132,7 +132,7 @@ _Source: DH1 Apostasy Gambit 3: The Chaos Commandment, p. 67_
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Warp Jaws | 1d10+4 R | 10 | Razor Sharp, Tearing |
+| Warp Jaws | 1d10+4 R | 10 | [Razor Sharp](../qualities/razor-sharp-quality.md), [Tearing](../qualities/tearing-quality.md) |
 
 #### Special rules
 
@@ -172,7 +172,7 @@ _Source: RT The Koronus Bestiary, p. 122_
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| Warp maw | Melee | 1d10+5 E | 12 | Felling [3], Razor Sharp, Tearing |
+| Warp maw | Melee | 1d10+5 E | 12 | [Felling](../qualities/felling-quality.md) [3], [Razor Sharp](../qualities/razor-sharp-quality.md), [Tearing](../qualities/tearing-quality.md) |
 
 #### Special rules
 
@@ -210,7 +210,7 @@ _Source: DW Ark of Lost Souls, p. 134_
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Warp Maw | 1d10+5 E | 12 | Felling [3], Razor Sharp, Tearing |
+| Warp Maw | 1d10+5 E | 12 | [Felling](../qualities/felling-quality.md) [3], [Razor Sharp](../qualities/razor-sharp-quality.md), [Tearing](../qualities/tearing-quality.md) |
 
 _Source: BC Core Rulebook, p. 357_
 
@@ -246,7 +246,7 @@ _Source: BC Core Rulebook, p. 357_
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| Warp Jaws | Melee | 1d10+10 (R) | 10 | Razor Sharp, Tearing |
+| Warp Jaws | Melee | 1d10+10 (R) | 10 | [Razor Sharp](../qualities/razor-sharp-quality.md), [Tearing](../qualities/tearing-quality.md) |
 
 #### Special rules
 

@@ -3,7 +3,7 @@ title: "Battle Automata Power Blade"
 slug: battle-automata-power-blade
 type: weapon
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt]
 tags: [weapon, line-rt, fan-made]
 authority: fan
@@ -20,7 +20,7 @@ class: ["Melee"]
 
 | Source | Page | Authority | Mode | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT The Fringe is Yours | 124 | fan | – | Melee | – | – | 1d10+3E | 12 | – | – | Power Field, Tearing | Very Rare |
+| RT The Fringe is Yours | 124 | fan | – | Melee | – | – | 1d10+3E | 12 | – | – | [Power Field](../qualities/power-field-quality.md), [Tearing](../qualities/tearing-quality.md) | Very Rare |
 
 ## Description
 

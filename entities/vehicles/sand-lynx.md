@@ -40,7 +40,7 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Boltgun](../weapons/boltgun.md) | Basic | 100m | S/3/– | 1d10+5 (X) | 4 | 24 | 1 Full | Tearing |
+| [Boltgun](../weapons/boltgun.md) | Basic | 100m | S/3/– | 1d10+5 (X) | 4 | 24 | 1 Full | [Tearing](../qualities/tearing-quality.md) |
 
 ### Special rules
 

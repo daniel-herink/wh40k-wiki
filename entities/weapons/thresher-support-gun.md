@@ -3,7 +3,7 @@ title: "Thresher Support Gun"
 slug: thresher-support-gun
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [bc]
 tags: [weapon, line-bc]
 sources:
@@ -17,7 +17,7 @@ class: ["Heavy"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| BC Tome of Blood | 38 | official | Heavy | 120m | –/–/6 | 1d10+5 R | 0 | 200 | 2 Full | Crippling (2), Primitive (8), Tearing | 23kg† | Scarce |
+| BC Tome of Blood | 38 | official | Heavy | 120m | –/–/6 | 1d10+5 R | 0 | 200 | 2 Full | [Crippling](../qualities/crippling-quality.md) (2), [Primitive](../qualities/primitive-quality.md) (8), [Tearing](../qualities/tearing-quality.md) | 23kg† | Scarce |
 
 ## Description
 

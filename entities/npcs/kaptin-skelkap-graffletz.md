@@ -36,9 +36,9 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Power klaw](../weapons/power-klaw.md) | Melee | — | — | 2d10+20 R | 9 | — | — | Power Field, Unwieldy |
-| [chainaxe](../weapons/chain-axe.md) | Melee | — | — | 1d10+16 R | 2 | — | — | Tearing |
-| kustom slugga | Pistol | 25m | S/3/– | 1d10+5 I | 0 | 24 | Full | Inaccurate, Tearing, Unreliable |
+| [Power klaw](../weapons/power-klaw.md) | Melee | — | — | 2d10+20 R | 9 | — | — | [Power Field](../qualities/power-field-quality.md), [Unwieldy](../qualities/unwieldy-quality.md) |
+| [chainaxe](../weapons/chain-axe.md) | Melee | — | — | 1d10+16 R | 2 | — | — | [Tearing](../qualities/tearing-quality.md) |
+| kustom slugga | Pistol | 25m | S/3/– | 1d10+5 I | 0 | 24 | Full | [Inaccurate](../qualities/inaccurate-quality.md), [Tearing](../qualities/tearing-quality.md), [Unreliable](../qualities/unreliable-quality.md) |
 
 ### Special rules
 

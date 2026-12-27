@@ -3,7 +3,7 @@ title: "Irad Engine"
 slug: irad-engine
 type: weapon
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt]
 tags: [weapon, line-rt, fan-made]
 authority: fan
@@ -20,7 +20,7 @@ class: ["Heavy"]
 
 | Source | Page | Authority | Mode | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT The Fringe is Yours | 129 | fan | – | Heavy | 50m | S/-/- | 1d10+12E | 8 | 30 | 4 Full | Spray, Fleshbane, Rad-Phage. Torrent | Extremely Rare |
+| RT The Fringe is Yours | 129 | fan | – | Heavy | 50m | S/-/- | 1d10+12E | 8 | 30 | 4 Full | [Spray](../qualities/spray-quality.md), [Fleshbane](../qualities/fleshbane-quality.md), [Rad-Phage](../qualities/rad-phage-quality.md). [Torrent](../qualities/torrent-quality.md) | Extremely Rare |
 
 ## Description
 

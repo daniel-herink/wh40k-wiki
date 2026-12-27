@@ -3,7 +3,7 @@ title: "Magos Vyakai"
 slug: magos-vyakai
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [npc, people-of-the-imperium, line-dw]
 sources:
@@ -40,7 +40,7 @@ sources:
 |---|---|---|---|---|---|---|---|
 | [Infernus Pistol](../weapons/inferno-pistol.md) | 10m | S/–/– | 2d10+4 E | 12 | 12 | Full | [belt flask] |
 | Las-Scalpel | — | — | 1d10 E | 5 | — | — | — |
-| Mechanised hands | — | — | 1d5+6 I | — | — | — | Primitive |
+| Mechanised hands | — | — | 1d5+6 I | — | — | — | [Primitive](../qualities/primitive-quality.md) |
 
 _Includes Strength and Augmetic Bonus._
 

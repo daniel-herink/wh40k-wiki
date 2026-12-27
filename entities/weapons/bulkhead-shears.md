@@ -3,7 +3,7 @@ title: "Bulkhead Shears"
 slug: bulkhead-shears
 type: weapon
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dw]
 tags: [weapon, line-dw]
 sources:
@@ -17,7 +17,7 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Dam | Pen | Special | Wt | Req | Renown |
 |---|---|---|---|---|---|---|---|---|---|
-| DW Rites of Battle | 148 | official | Melee | 4d10+5 R | 6 | Tearing, Unwieldy | 10 kg | 17 | – |
+| DW Rites of Battle | 148 | official | Melee | 4d10+5 R | 6 | [Tearing](../qualities/tearing-quality.md), [Unwieldy](../qualities/unwieldy-quality.md) | 10 kg | 17 | – |
 
 ## Description
 

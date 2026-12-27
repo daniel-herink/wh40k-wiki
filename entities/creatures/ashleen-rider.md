@@ -3,7 +3,7 @@ title: "Ashleen Rider"
 slug: ashleen-rider
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dh1]
 tags: [creature, outlaws-and-renegades, line-dh1]
 sources:
@@ -37,10 +37,10 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| [Sabre](../weapons/sabre.md) | — | — | 1d10+4 R | 0 | — | — | Balance, Primitive |
-| [stub revolver](../weapons/stub-revolver.md) | 30m | S/–/– | 1d10+3 I | 0 | 6 | 2 Full | Reliable |
+| [Sabre](../weapons/sabre.md) | — | — | 1d10+4 R | 0 | — | — | Balance, [Primitive](../qualities/primitive-quality.md) |
+| [stub revolver](../weapons/stub-revolver.md) | 30m | S/–/– | 1d10+3 I | 0 | 6 | 2 Full | [Reliable](../qualities/reliable-quality.md) |
 | [autopistol](../weapons/autopistol.md) | 30m | –/–/6 | 1d10+2 I | 0 | 18 | Full | — |
-| [spear](../weapons/spear.md) | 10m | — | 1d10+3 R | 0 | — | — | Primitive |
-| [shotgun](../weapons/shotgun.md) | 30m | S/–/– | 1d10+4 I | 0 | 2 | 2 Full | Scatter, Reliable |
+| [spear](../weapons/spear.md) | 10m | — | 1d10+3 R | 0 | — | — | [Primitive](../qualities/primitive-quality.md) |
+| [shotgun](../weapons/shotgun.md) | 30m | S/–/– | 1d10+4 I | 0 | 2 | 2 Full | [Scatter](../qualities/scatter-quality.md), [Reliable](../qualities/reliable-quality.md) |
 
 _Source: DH1 Core Rulebook, p. 391_

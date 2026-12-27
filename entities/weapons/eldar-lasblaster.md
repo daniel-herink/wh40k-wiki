@@ -3,7 +3,7 @@ title: "Eldar Lasblaster"
 slug: eldar-lasblaster
 type: weapon
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -18,8 +18,8 @@ class: ["Basic"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT Into the Storm | 121 | official | Basic | 120m | S/3/6 | 1d10+4 E | 4 | 90 | Full | Reliable | 3.5 kg | Near Unique |
-| RT Eldar Character Guide | 54 | fan | Basic | 120m | S/3/6 | 1d10+4 E | 4 | 90 | Full | Reliable | 3.5 kg | Near Unique |
+| RT Into the Storm | 121 | official | Basic | 120m | S/3/6 | 1d10+4 E | 4 | 90 | Full | [Reliable](../qualities/reliable-quality.md) | 3.5 kg | Near Unique |
+| RT Eldar Character Guide | 54 | fan | Basic | 120m | S/3/6 | 1d10+4 E | 4 | 90 | Full | [Reliable](../qualities/reliable-quality.md) | 3.5 kg | Near Unique |
 
 ## Description
 

@@ -3,7 +3,7 @@ title: "Vanaheim"
 slug: vanaheim
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -17,7 +17,7 @@ class: ["Basic"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 The Inquisitor's Handbook | 135 | official | Basic | 40m | S/3/6 | 1d10+4 I | 0 | 15 | Full | Scatter | 8 kg | 300 | Average |
+| DH1 The Inquisitor's Handbook | 135 | official | Basic | 40m | S/3/6 | 1d10+4 I | 0 | 15 | Full | [Scatter](../qualities/scatter-quality.md) | 8 kg | 300 | Average |
 
 ## Description
 

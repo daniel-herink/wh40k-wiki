@@ -3,7 +3,7 @@ title: "Sorcerous Pawn"
 slug: sorcerous-pawn
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [ow]
 tags: [creature, heretics-and-cultists, line-ow]
 sources:
@@ -39,7 +39,7 @@ sources:
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
 | [Autopistol](../weapons/autopistol.md) | Pistol | 30m | S/–/6 | 1d10+2 I | 0 | 18 | Full | — |
-| [truncheon](../weapons/truncheon.md) | Melee | — | — | 1d10+3 I | 0 | — | — | Primitive [7] |
+| [truncheon](../weapons/truncheon.md) | Melee | — | — | 1d10+3 I | 0 | — | — | [Primitive](../qualities/primitive-quality.md) [7] |
 
 _Source: OW Core Rulebook, p. 353_
 

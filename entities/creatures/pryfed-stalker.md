@@ -3,7 +3,7 @@ title: "Pryfed Stalker"
 slug: pryfed-stalker
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [creature, beasts-and-monsters, line-bc]
 sources:
@@ -38,8 +38,8 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| Barbed mandibles | Melee | — | — | 1d10+4 R | 0 | — | — | Crippling [2] |
-| acidic bile | Basic | 15m | S/–/– | 1d10+2 E | 8 | — | — | Toxic [4] |
+| Barbed mandibles | Melee | — | — | 1d10+4 R | 0 | — | — | [Crippling](../qualities/crippling-quality.md) [2] |
+| acidic bile | Basic | 15m | S/–/– | 1d10+2 E | 8 | — | — | [Toxic](../qualities/toxic-quality.md) [4] |
 
 _Source: BC Tome of Excess, p. 47_
 

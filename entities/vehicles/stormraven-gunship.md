@@ -37,8 +37,8 @@ sources:
 
 | Weapon | Mounting | Facing | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|---|---|
-| [Twin-linked assault cannon](../weapons/assault-cannon.md) | Front | Front | — | 150m | –/–/10 | 3d10+6 I | 6 | 300 | 3 Full | Tearing, Twin-linked |
-| [Twin-linked Heavy Bolters](../weapons/heavy-bolter.md) | — | — | Heavy | 150m | –/–/10 | 2d10+10 X | 6 | 400 | — | Tearing, Twin-linked |
+| [Twin-linked assault cannon](../weapons/assault-cannon.md) | Front | Front | — | 150m | –/–/10 | 3d10+6 I | 6 | 300 | 3 Full | [Tearing](../qualities/tearing-quality.md), [Twin-linked](../qualities/twin-linked-quality.md) |
+| [Twin-linked Heavy Bolters](../weapons/heavy-bolter.md) | — | — | Heavy | 150m | –/–/10 | 2d10+10 X | 6 | 400 | — | [Tearing](../qualities/tearing-quality.md), [Twin-linked](../qualities/twin-linked-quality.md) |
 | Bloodstrike missiles | — | Front | — | 750m | S/–/– | 4d10+6 X | 14 | — | — | each missile can only be fired once |
 
 ### Special rules

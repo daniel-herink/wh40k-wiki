@@ -3,7 +3,7 @@ title: "Spinneret Rifle"
 slug: spinneret-rifle
 type: weapon
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -19,8 +19,8 @@ class: ["Basic"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT Hostile Acquisitions | 54 | official | Basic | 60m | S/–/– | 1d10+1 R | 10 | 1 | Half | Accurate, Tearing | 4 kg | Unique |
-| RT Eldar Character Guide (as “Eldar Spinneret Rifle”) | 54 | fan | Basic | 60m | S/–/– | 1d10+1 R | 10 | 1 | Half | Accurate, Tearing | 4 kg | Unique |
+| RT Hostile Acquisitions | 54 | official | Basic | 60m | S/–/– | 1d10+1 R | 10 | 1 | Half | [Accurate](../qualities/accurate-quality.md), [Tearing](../qualities/tearing-quality.md) | 4 kg | Unique |
+| RT Eldar Character Guide (as “Eldar Spinneret Rifle”) | 54 | fan | Basic | 60m | S/–/– | 1d10+1 R | 10 | 1 | Half | [Accurate](../qualities/accurate-quality.md), [Tearing](../qualities/tearing-quality.md) | 4 kg | Unique |
 
 ## Description
 

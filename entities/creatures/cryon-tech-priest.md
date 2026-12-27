@@ -34,8 +34,8 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| Harpoon Needler | Pistol | 30m | S/2/– | 1d10+2 R | 3 | 6 | Full | Reliable, Toxic |
-| Skirian Ice-Axe | Melee | — | — | 2d5+8 E | 8 | — | — | Power Field, Unwieldy |
+| Harpoon Needler | Pistol | 30m | S/2/– | 1d10+2 R | 3 | 6 | Full | [Reliable](../qualities/reliable-quality.md), [Toxic](../qualities/toxic-quality.md) |
+| Skirian Ice-Axe | Melee | — | — | 2d5+8 E | 8 | — | — | [Power Field](../qualities/power-field-quality.md), [Unwieldy](../qualities/unwieldy-quality.md) |
 
 ### Special rules
 

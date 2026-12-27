@@ -50,8 +50,8 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 | Weapon | Range | RoF | Damage | Pen | Special |
 |---|---|---|---|---|---|
-| Best-craftsmanship [bolt pistol](../weapons/bolt-pistol.md) | 30m | S/2/– | 1d10+5 X | — | pen 4, clip 8, reload full, tearing |
-| mono sword | — | — | 1d10+3 R | — | pen 2, balanced |
+| Best-craftsmanship [bolt pistol](../weapons/bolt-pistol.md) | 30m | S/2/– | 1d10+5 X | — | pen 4, clip 8, reload full, [tearing](../qualities/tearing-quality.md) |
+| mono sword | — | — | 1d10+3 R | — | pen 2, [balanced](../qualities/balanced-quality.md) |
 | mono knife | — | — | 1d5+3 R | — | pen 2 |
 
 _Source: RT Lure of the Expanse, p. 125_
@@ -94,9 +94,9 @@ _Source: RT Lure of the Expanse, p. 125, 29_
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| Best Craftsmanship [Bolt Pistol](../weapons/bolt-pistol.md) | 30m | S/2/– | 1d10+5 X | 4 | 8 | Full | Tearing, Never Jams |
-| Best Craftsmanship Monosword | — | — | 1d10+4 R | 2 | — | — | Balanced, +10 WS to Attack |
-| Best Craftsmanship [Digi-laser](../weapons/digital-weapons.md) | 3m | S/–/– | 1d10+4 E | 7 | 1 | Full | Reliable, Never Jams |
+| Best Craftsmanship [Bolt Pistol](../weapons/bolt-pistol.md) | 30m | S/2/– | 1d10+5 X | 4 | 8 | Full | [Tearing](../qualities/tearing-quality.md), Never Jams |
+| Best Craftsmanship Monosword | — | — | 1d10+4 R | 2 | — | — | [Balanced](../qualities/balanced-quality.md), +10 WS to Attack |
+| Best Craftsmanship [Digi-laser](../weapons/digital-weapons.md) | 3m | S/–/– | 1d10+4 E | 7 | 1 | Full | [Reliable](../qualities/reliable-quality.md), Never Jams |
 
 _Source: RT Warpstorm 3: Fallen Suns, p. 60_
 

@@ -60,9 +60,9 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 | Weapon | Range | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|
-| Kroot Beak | — | 1d5+8 R | 0 | — | — | Primitive |
+| Kroot Beak | — | 1d5+8 R | 0 | — | — | [Primitive](../qualities/primitive-quality.md) |
 | [Tau Pulse Rifle](../weapons/pulse-rifle.md) | 150m | 1d10+12 E | 4 | 36 | Half | Gryo-Stabiised |
-| xenos-crafted hunting knife | — | 1d10+8 R | 2 | — | — | Balanced |
+| xenos-crafted hunting knife | — | 1d10+8 R | 2 | — | — | [Balanced](../qualities/balanced-quality.md) |
 
 _Source: DW Mark of the Xenos, p. 21_
 
@@ -170,9 +170,9 @@ _Source: DW Mark of the Xenos, p. 20–23_
 
 | Weapon | Range | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|
-| Kroot Beak | — | 1d5+8 R | 0 | — | — | Primitive |
+| Kroot Beak | — | 1d5+8 R | 0 | — | — | [Primitive](../qualities/primitive-quality.md) |
 | [Tau Pulse Rifle](../weapons/pulse-rifle.md) | 150m | 1d10+12 E | 4 | 36 | Half | Gryo-Stabiised |
-| xenos-crafted hunting knife | — | 1d10+8 R | 2 | — | — | Balanced |
+| xenos-crafted hunting knife | — | 1d10+8 R | 2 | — | — | [Balanced](../qualities/balanced-quality.md) |
 
 _Source: DW Rising Tempest, p. 131_
 
@@ -210,9 +210,9 @@ _Source: DW Rising Tempest, p. 131_
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Kroot flintlock](../weapons/kroot-flintlock.md) | Basic | 30m | S/–/– | 1d10+3 I | 0 | 1 | 2 Full | Inaccurate, Primitive [8], Unreliable |
-| [hook staff](../weapons/hook-staff.md) | Melee | — | — | 1d10+7 R | 0 | — | — | Primitive [8], Toxic [2] |
-| [claw net](../weapons/claw-net.md) | Thrown | 15m | S/–/– | 1d5 R | 0 | 1 | — | Snare [2], Toxic [2] |
+| [Kroot flintlock](../weapons/kroot-flintlock.md) | Basic | 30m | S/–/– | 1d10+3 I | 0 | 1 | 2 Full | [Inaccurate](../qualities/inaccurate-quality.md), [Primitive](../qualities/primitive-quality.md) [8], [Unreliable](../qualities/unreliable-quality.md) |
+| [hook staff](../weapons/hook-staff.md) | Melee | — | — | 1d10+7 R | 0 | — | — | [Primitive](../qualities/primitive-quality.md) [8], [Toxic](../qualities/toxic-quality.md) [2] |
+| [claw net](../weapons/claw-net.md) | Thrown | 15m | S/–/– | 1d5 R | 0 | 1 | — | [Snare](../qualities/snare-quality.md) [2], [Toxic](../qualities/toxic-quality.md) [2] |
 
 _Source: BC Tome of Blood, p. 79_
 
@@ -248,14 +248,14 @@ _Source: BC Tome of Blood, p. 79_
 
 **Threat Rating:** Elite
 
-**Weapons:** Good Craftsmanship Kroot rifle, beak, bolas
+**Weapons:** [Good Craftsmanship](../qualities/craftsmanship.md) Kroot rifle, beak, bolas
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
 | Good Craftsmanship Kroot rifle (Ranged) | Basic | 110m | S/–/– | 1d10+5 E | 1 | 6 | 2 Full | — |
-| Good Craftsmanship Kroot rifle (Melee) | Melee | — | — | 1d10+6 R | 2 | — | — | Balanced |
+| Good Craftsmanship Kroot rifle (Melee) | Melee | — | — | 1d10+6 R | 2 | — | — | [Balanced](../qualities/balanced-quality.md) |
 | beak | Melee | — | — | 1d5+6 R | 0 | — | — | — |
-| [bolas](../weapons/bolas.md) | Thrown | 10m | S/–/– | — | 0 | 1 | — | Dmg –, Primitive [1], Snare [1], Inaccurate |
+| [bolas](../weapons/bolas.md) | Thrown | 10m | S/–/– | — | 0 | 1 | — | Dmg –, [Primitive](../qualities/primitive-quality.md) [1], [Snare](../qualities/snare-quality.md) [1], [Inaccurate](../qualities/inaccurate-quality.md) |
 
 _Source: OW Enemies of the Imperium, p. 100_
 

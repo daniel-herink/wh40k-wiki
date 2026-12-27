@@ -3,7 +3,7 @@ title: "Uhlevorix"
 slug: uhlevorix
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [npc, daemons-of-tzeentch, line-dw]
 sources:
@@ -38,7 +38,7 @@ sources:
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| The Touch of Dread | Melee | 1d10+3 R | — | Felling [2], Warp Weapon |
+| The Touch of Dread | Melee | 1d10+3 R | — | [Felling](../qualities/felling-quality.md) [2], [Warp Weapon](../qualities/warp-weapon-quality.md) |
 
 ### Special rules
 

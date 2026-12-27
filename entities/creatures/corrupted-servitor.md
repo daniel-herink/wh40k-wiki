@@ -3,7 +3,7 @@ title: "Corrupted Servitor"
 slug: corrupted-servitor
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [creature, servitors-and-servo-skulls, line-dw]
 sources:
@@ -36,7 +36,7 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Razorhands | 1d10+14 R | 2 | Tearing |
+| Razorhands | 1d10+14 R | 2 | [Tearing](../qualities/tearing-quality.md) |
 
 _Source: DW The Emperor Protects, p. 49_
 

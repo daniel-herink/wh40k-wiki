@@ -3,7 +3,7 @@ title: "Synford-Pattern Lockshield"
 slug: synford-pattern-lockshield
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -17,7 +17,7 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Dam | Pen | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|
-| DH1 Book of Judgement | 67 | official | Melee | 1D10 I | 0 | Defensive | 4 kg | 90 | Rare |
+| DH1 Book of Judgement | 67 | official | Melee | 1D10 I | 0 | [Defensive](../qualities/defensive-quality.md) | 4 kg | 90 | Rare |
 
 ## Description
 

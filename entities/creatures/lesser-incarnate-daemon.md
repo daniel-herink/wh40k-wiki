@@ -36,7 +36,7 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Teeth or Claws | 1d10+3 R | — | Tearing |
+| Teeth or Claws | 1d10+3 R | — | [Tearing](../qualities/tearing-quality.md) |
 
 _Includes Strength Bonus._
 

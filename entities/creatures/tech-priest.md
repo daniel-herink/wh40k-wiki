@@ -46,8 +46,8 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| [Chain axe](../weapons/chain-axe.md) | — | — | 1d10+7 R | 2 | — | — | Tearing |
-| [Laspistol](../weapons/laspistol.md) | 30m | S/–/– | 1d10+2 E | 0 | 30 | Full | Reliable |
+| [Chain axe](../weapons/chain-axe.md) | — | — | 1d10+7 R | 2 | — | — | [Tearing](../qualities/tearing-quality.md) |
+| [Laspistol](../weapons/laspistol.md) | 30m | S/–/– | 1d10+2 E | 0 | 30 | Full | [Reliable](../qualities/reliable-quality.md) |
 
 _Source: DW The Jericho Reach, p. 237_
 
@@ -90,12 +90,12 @@ _Source: DW The Jericho Reach, p. 237_
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Inferno Pistol](../weapons/inferno-pistol.md) | Pistol | 10m | S/–/– | 2d10+10 (E) | 12 | 12 | 1 Full | Reliable |
-| [Omnissian Axe](../weapons/omnissian-axe.md) | Melee | — | — | 1d10+7 (E) | 2 | — | — | Power Field, Unbalanced |
+| [Inferno Pistol](../weapons/inferno-pistol.md) | Pistol | 10m | S/–/– | 2d10+10 (E) | 12 | 12 | 1 Full | [Reliable](../qualities/reliable-quality.md) |
+| [Omnissian Axe](../weapons/omnissian-axe.md) | Melee | — | — | 1d10+7 (E) | 2 | — | — | [Power Field](../qualities/power-field-quality.md), [Unbalanced](../qualities/unbalanced-quality.md) |
 
 #### Special rules
 
-**Binaric Screech:** The character releases a deafening screech in the mysterious language of the Mechanicum that causes technology to shut down or malfunction. The Tech-Priest chooses a point in line of sight within 30 metres, and as a Half Action makes an Ordinary (+10) Tech-Use test. If he succeeds on this test, a Haywire Field is created, centred at that point with a radius equal to the character’s Intelligence bonus in metres, as if the location had been struck by a weapon with the Haywire quality (see page 147).
+**Binaric Screech:** The character releases a deafening screech in the mysterious language of the Mechanicum that causes technology to shut down or malfunction. The Tech-Priest chooses a point in line of sight within 30 metres, and as a Half Action makes an Ordinary (+10) Tech-Use test. If he succeeds on this test, a Haywire Field is created, centred at that point with a radius equal to the character’s Intelligence bonus in metres, as if the location had been struck by a weapon with the [Haywire](../qualities/haywire-quality.md) quality (see page 147).
 
 _Source: DH2 Core Rulebook, p. 397_
 

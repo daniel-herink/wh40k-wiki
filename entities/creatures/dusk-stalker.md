@@ -3,7 +3,7 @@ title: "Dusk Stalker"
 slug: dusk-stalker
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dh1]
 tags: [creature, beasts-and-monsters, line-dh1]
 sources:
@@ -36,7 +36,7 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Bone spurs | 1d10+5 R | — | Primitive |
+| Bone spurs | 1d10+5 R | — | [Primitive](../qualities/primitive-quality.md) |
 
 _Source: DH1 Core Rulebook, p. 348_
 

@@ -3,7 +3,7 @@ title: "Void Blade"
 slug: void-blade
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt, bc]
 tags: [weapon, line-rt, line-bc]
 sources:
@@ -18,8 +18,8 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|
-| BC Tome of Fate | 122 | official | Melee | — | 1d10+11 R | 5 | Crippling (5), Felling (2) | 15 kg | Unique |
-| RT Fear and Loathing 1.5.2 | 93 | fan | Melee | — | 1d10R | 4 | Entropic Strike, Felling, Razor Sharp, Tearing, Unbalanced, | — | Extremely Rare |
+| BC Tome of Fate | 122 | official | Melee | — | 1d10+11 R | 5 | [Crippling](../qualities/crippling-quality.md) (5), [Felling](../qualities/felling-quality.md) (2) | 15 kg | Unique |
+| RT Fear and Loathing 1.5.2 | 93 | fan | Melee | — | 1d10R | 4 | Entropic Strike, [Felling](../qualities/felling-quality.md), [Razor Sharp](../qualities/razor-sharp-quality.md), [Tearing](../qualities/tearing-quality.md), [Unbalanced](../qualities/unbalanced-quality.md), | — | Extremely Rare |
 
 ## Description
 

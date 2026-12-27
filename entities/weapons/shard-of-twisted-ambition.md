@@ -3,7 +3,7 @@ title: "Shard of Twisted Ambition"
 slug: shard-of-twisted-ambition
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [bc]
 tags: [weapon, line-bc]
 sources:
@@ -17,7 +17,7 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| BC Binding Contacts | 16 | official | Melee | — | — | 1d5+1 | 6 | — | — | Crippling (6), Tainted | 3 kg | Unique |
+| BC Binding Contacts | 16 | official | Melee | — | — | 1d5+1 | 6 | — | — | [Crippling](../qualities/crippling-quality.md) (6), [Tainted](../qualities/tainted-quality.md) | 3 kg | Unique |
 
 ## Description
 

@@ -3,7 +3,7 @@ title: "Warp Spider Exarch"
 slug: warp-spider-exarch
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [creature, eldar, line-dw]
 sources:
@@ -53,9 +53,9 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| Exarch Death Spinners | Basic | 30m | S/2/4 | 1d10+17 R | 0 | 20 | Full | Blast [1], Devastating [1], Reliable, Storm, Tearing |
-| [Spinneret Rifle](../weapons/spinneret-rifle.md) | Basic | 60m | S/–/– | 1d10+5 R | 10 | 1 | Half | Accurate, Felling [2], Razor-Sharp, Tearing |
-| forearm-mounted Eldar Power Blades | Melee | — | — | 1d10+10 E | 8 | — | — | Balanced, Power Field |
+| Exarch Death Spinners | Basic | 30m | S/2/4 | 1d10+17 R | 0 | 20 | Full | [Blast](../qualities/blast-quality.md) [1], [Devastating](../qualities/devastating-quality.md) [1], [Reliable](../qualities/reliable-quality.md), [Storm](../qualities/storm-quality.md), [Tearing](../qualities/tearing-quality.md) |
+| [Spinneret Rifle](../weapons/spinneret-rifle.md) | Basic | 60m | S/–/– | 1d10+5 R | 10 | 1 | Half | [Accurate](../qualities/accurate-quality.md), [Felling](../qualities/felling-quality.md) [2], [Razor-Sharp](../qualities/razor-sharp-quality.md), [Tearing](../qualities/tearing-quality.md) |
+| forearm-mounted Eldar Power Blades | Melee | — | — | 1d10+10 E | 8 | — | — | [Balanced](../qualities/balanced-quality.md), [Power Field](../qualities/power-field-quality.md) |
 
 #### Special rules
 
@@ -105,8 +105,8 @@ _Source: DW Ark of Lost Souls, p. 128–129_
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| Exarch Death Spinners | Basic | 30m | S/2/4 | 1d10+17 R | 0 | 20 | Full | Blast [1], Devastating [1], Reliable, Storm, Tearing |
-| forearmmounted Eldar Power Blades | Melee | — | — | 1d10+10 E | 8 | — | — | Balanced, Power Field |
+| Exarch Death Spinners | Basic | 30m | S/2/4 | 1d10+17 R | 0 | 20 | Full | [Blast](../qualities/blast-quality.md) [1], [Devastating](../qualities/devastating-quality.md) [1], [Reliable](../qualities/reliable-quality.md), [Storm](../qualities/storm-quality.md), [Tearing](../qualities/tearing-quality.md) |
+| forearmmounted Eldar Power Blades | Melee | — | — | 1d10+10 E | 8 | — | — | [Balanced](../qualities/balanced-quality.md), [Power Field](../qualities/power-field-quality.md) |
 
 #### Special rules
 

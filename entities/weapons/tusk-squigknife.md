@@ -3,7 +3,7 @@ title: "Tusk Squigknife"
 slug: tusk-squigknife
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -17,7 +17,7 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|
-| RT The Navis Primer | 132 | official | Melee | – | 1d5+1 R | 2 | Primitive, Tearing | 2 kg | Rare |
+| RT The Navis Primer | 132 | official | Melee | – | 1d5+1 R | 2 | [Primitive](../qualities/primitive-quality.md), [Tearing](../qualities/tearing-quality.md) | 2 kg | Rare |
 
 ## Description
 

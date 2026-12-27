@@ -22,12 +22,12 @@ class: ["Basic"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 Core Rulebook | 131 | official | Basic | 150m | S/–/– | 1d10+3 E | 1 | 40 | Full | Accurate, Reliable | 4.5 kg | 100 | Scarce |
-| RT Core Rulebook | 119 | official | Basic | 150m | S/–/– | 1d10+3 E | 1 | 40 | Full | Accurate, Reliable | 4.5 kg | — | Scarce |
-| BC Core Rulebook | 155 | official | Basic | 150m | S/–/– | 1d10+3 E | 1 | 40 | Full | Accurate, Reliable, Felling (4) | 4.5 kg | — | Scarce |
-| OW Core Rulebook | 175 | official | Basic | 150m | S/–/– | 1d10+3 E | 1 | 40 | Full | Accurate, Reliable, Felling (4) | 4.5 kg | — | Scarce |
-| DH2 Core Rulebook | 153 | official | Basic | 150m | S/–/– | 1d10+3 E | 1 | 40 | Full | Accurate, Felling (4), Reliable | 4.5 kg | — | Scarce |
-| DH1 Las Weapons | 5 | fan | Basic | 150m | S/-/- | by magazine | by magazine | Heavy Laspack or Heavy Sabot-rack | Full | Accurate, Reliable; uses 2 charges per shot | 7 kg | 450 | Scarce |
+| DH1 Core Rulebook | 131 | official | Basic | 150m | S/–/– | 1d10+3 E | 1 | 40 | Full | [Accurate](../qualities/accurate-quality.md), [Reliable](../qualities/reliable-quality.md) | 4.5 kg | 100 | Scarce |
+| RT Core Rulebook | 119 | official | Basic | 150m | S/–/– | 1d10+3 E | 1 | 40 | Full | [Accurate](../qualities/accurate-quality.md), [Reliable](../qualities/reliable-quality.md) | 4.5 kg | — | Scarce |
+| BC Core Rulebook | 155 | official | Basic | 150m | S/–/– | 1d10+3 E | 1 | 40 | Full | [Accurate](../qualities/accurate-quality.md), [Reliable](../qualities/reliable-quality.md), [Felling](../qualities/felling-quality.md) (4) | 4.5 kg | — | Scarce |
+| OW Core Rulebook | 175 | official | Basic | 150m | S/–/– | 1d10+3 E | 1 | 40 | Full | [Accurate](../qualities/accurate-quality.md), [Reliable](../qualities/reliable-quality.md), [Felling](../qualities/felling-quality.md) (4) | 4.5 kg | — | Scarce |
+| DH2 Core Rulebook | 153 | official | Basic | 150m | S/–/– | 1d10+3 E | 1 | 40 | Full | [Accurate](../qualities/accurate-quality.md), [Felling](../qualities/felling-quality.md) (4), [Reliable](../qualities/reliable-quality.md) | 4.5 kg | — | Scarce |
+| DH1 Las Weapons | 5 | fan | Basic | 150m | S/-/- | by magazine | by magazine | Heavy Laspack or Heavy Sabot-rack | Full | [Accurate](../qualities/accurate-quality.md), [Reliable](../qualities/reliable-quality.md); uses 2 charges per shot | 7 kg | 450 | Scarce |
 
 ## Description
 

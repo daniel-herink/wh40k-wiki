@@ -56,9 +56,9 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Flesh gauntlet](../weapons/flesh-gauntlet.md) | Melee | — | — | 1d10+6 R | 0 | — | — | Toxic [2], Felling [4] |
-| scissorhand | Melee | — | — | 1d10+4 R | 2 | — | — | Razor Sharp, Tearing, Toxic [1] |
-| [stinger pistol](../weapons/stinger-pistol.md) | Pistol | 30m | S/–/– | 1d10+1 R | 3 | 4 | 2 Full | Felling [4], Razor-Sharp, Toxic [4] |
+| [Flesh gauntlet](../weapons/flesh-gauntlet.md) | Melee | — | — | 1d10+6 R | 0 | — | — | [Toxic](../qualities/toxic-quality.md) [2], [Felling](../qualities/felling-quality.md) [4] |
+| scissorhand | Melee | — | — | 1d10+4 R | 2 | — | — | [Razor Sharp](../qualities/razor-sharp-quality.md), [Tearing](../qualities/tearing-quality.md), [Toxic](../qualities/toxic-quality.md) [1] |
+| [stinger pistol](../weapons/stinger-pistol.md) | Pistol | 30m | S/–/– | 1d10+1 R | 3 | 4 | 2 Full | [Felling](../qualities/felling-quality.md) [4], [Razor-Sharp](../qualities/razor-sharp-quality.md), [Toxic](../qualities/toxic-quality.md) [4] |
 
 _Source: OW Enemies of the Imperium, p. 87_
 
@@ -147,8 +147,8 @@ _Source: OW Enemies of the Imperium, p. 87–88_
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Stinger Pistol](../weapons/stinger-pistol.md) | Pistol | 30m | S/–/– | 1d10+1 (R) | 3 | 4 | 2 Full | Felling (4), Razor Sharp, Toxic (4) |
-| [Flesh Gauntlet](../weapons/flesh-gauntlet.md) | Melee | — | — | 1d10+9 (R) | 0 | — | — | Felling (4), Toxic (2) |
+| [Stinger Pistol](../weapons/stinger-pistol.md) | Pistol | 30m | S/–/– | 1d10+1 (R) | 3 | 4 | 2 Full | [Felling](../qualities/felling-quality.md) (4), [Razor Sharp](../qualities/razor-sharp-quality.md), [Toxic](../qualities/toxic-quality.md) (4) |
+| [Flesh Gauntlet](../weapons/flesh-gauntlet.md) | Melee | — | — | 1d10+9 (R) | 0 | — | — | [Felling](../qualities/felling-quality.md) (4), [Toxic](../qualities/toxic-quality.md) (2) |
 
 #### Special rules
 

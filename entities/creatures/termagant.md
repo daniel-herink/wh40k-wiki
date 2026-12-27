@@ -3,7 +3,7 @@ title: "Termagant"
 slug: termagant
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw, bc, ow]
 tags: [creature, tyranids, line-dw, line-bc, line-ow]
 sources:
@@ -55,7 +55,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| [Fleshborer](../weapons/fleshborer.md) | 20m | S/–/– | 1d10+5 R | 3 | N/A | — | Living Ammunition, Tearing |
+| [Fleshborer](../weapons/fleshborer.md) | 20m | S/–/– | 1d10+5 R | 3 | N/A | — | [Living Ammunition](../qualities/living-ammunition-quality.md), [Tearing](../qualities/tearing-quality.md) |
 | Teeth and Claws | — | — | 1d10+3 R | 3 | — | — | — |
 
 #### Special rules
@@ -94,8 +94,8 @@ _Source: DW Core Rulebook, p. 372–373_
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| [Fleshborer](../weapons/fleshborer.md) | 20m | S/–/– | 1d10+5 R | 3 | na | na | Living Ammunition, Tearing |
-| teeth and claws | — | — | 1d10+3 R | 3 | — | — | Primitive |
+| [Fleshborer](../weapons/fleshborer.md) | 20m | S/–/– | 1d10+5 R | 3 | na | na | [Living Ammunition](../qualities/living-ammunition-quality.md), [Tearing](../qualities/tearing-quality.md) |
+| teeth and claws | — | — | 1d10+3 R | 3 | — | — | [Primitive](../qualities/primitive-quality.md) |
 
 #### Special rules
 
@@ -135,7 +135,7 @@ _Source: DW Oblivion's Edge, p. 7_
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Fleshborer](../weapons/fleshborer.md) | Basic | 20m | S/–/– | 1d10+5 R | 3 | — | — | Living Ammunition, Tearing |
+| [Fleshborer](../weapons/fleshborer.md) | Basic | 20m | S/–/– | 1d10+5 R | 3 | — | — | [Living Ammunition](../qualities/living-ammunition-quality.md), [Tearing](../qualities/tearing-quality.md) |
 | Teeth and Claws | Melee | — | — | 1d10+3 R | 3 | — | — | — |
 
 _Source: BC Binding Contacts, p. 17_
@@ -154,7 +154,7 @@ The Tyranid creature floods the Warp around it with the all-enveloping cloud of 
 
 A Tyranid creature with this Trait is a node from which the controlling and unifying presence of the Hive Mind guides the actions of other Tyranids. The presence of a Synapse Creature in an encounter grants the Fearless Talent to all other Tyranid creatures and also suppresses the effects of the Instinctive Behaviour Trait in those creatures that possess it. This effect extends 20 metres. Tyranid (New Trait)
 
-The creature is a species of Tyranid, the all-consuming alien race ruled by the will of the Hive Mind that links and controls all Tyranids. Tyranids are immune to all of the effects of the following: Pinning, mind-affecting Psychic Powers, Warp-based powers that affect the mind, cold, heat, diseases, and poisons, including the effects of weapons with the Toxic Quality. Living Ammunition (New Weapon Quality)
+The creature is a species of Tyranid, the all-consuming alien race ruled by the will of the Hive Mind that links and controls all Tyranids. Tyranids are immune to all of the effects of the following: Pinning, mind-affecting Psychic Powers, Warp-based powers that affect the mind, cold, heat, diseases, and poisons, including the effects of weapons with the [Toxic](../qualities/toxic-quality.md) Quality. Living Ammunition (New Weapon Quality)
 
 The ranged weapons of the Tyranids use ammunition that is grown, gestated, or excreted by the creature or weapon. As such, ranged Tyranid weapons do not have a Clip value (it is considered to be infinite) and do not need to be Reloaded. These weapons also never Jam.
 
@@ -184,7 +184,7 @@ _Source: BC Binding Contacts, p. 17_
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Fleshborer](../weapons/fleshborer.md) | Basic | 20m | S/–/– | 1d10+5 R | 3 | — | — | Living Ammunition, Tearing |
+| [Fleshborer](../weapons/fleshborer.md) | Basic | 20m | S/–/– | 1d10+5 R | 3 | — | — | [Living Ammunition](../qualities/living-ammunition-quality.md), [Tearing](../qualities/tearing-quality.md) |
 | teeth and claws | Melee | — | — | 1d10+3 R | 3 | — | — | — |
 
 _Source: OW Salvaging Solace, p. 16_
@@ -205,7 +205,7 @@ Synapse Creature (New Trait)
 
 A Tyranid creature with this Trait is a node from which the controlling and unifying presence of the Hive Mind guides the actions of other Tyranids. The presence of a synapse creature in an encounter grants the Fearless Talent to all other Tyranid creatures within 20 metres and allows them to ignore their Instinctive Behaviour Trait when in range. Tyranid (New Trait)
 
-The creature is a species of Tyranid; the all-consuming alien race ruled by the will of the Hive Mind that links and controls all Tyranids. Tyranids are immune to all of the effects of the following: Pinning, mind-affecting Psychic Powers, Warpbased powers that affect the mind, cold, heat, diseases, and poisons, including the effects of weapons with the Toxic Quality. Living Ammunition (New Weapon Quality)
+The creature is a species of Tyranid; the all-consuming alien race ruled by the will of the Hive Mind that links and controls all Tyranids. Tyranids are immune to all of the effects of the following: Pinning, mind-affecting Psychic Powers, Warpbased powers that affect the mind, cold, heat, diseases, and poisons, including the effects of weapons with the [Toxic](../qualities/toxic-quality.md) Quality. Living Ammunition (New Weapon Quality)
 
 The ranged weapons of the Tyranids use ammunition that is grown, gestated, or excreted by the creature or weapon. Weapons with this Quality have no Clip value (it is considered to be infinite), do not need to be Reloaded, and never Jam.
 

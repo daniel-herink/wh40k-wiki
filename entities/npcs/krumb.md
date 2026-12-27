@@ -45,7 +45,7 @@ sources:
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
 | Hot-shot [Laspistol](../weapons/laspistol.md) | Pistol | 10m | S/2/– | 1d10+4 (E) | 7 | 20 | 2 Full | Compact (built into weapon profile) |
-| Lug Nut Mace | Melee | — | — | 1d10+2 (I) | 0 | — | — | Primitive (7) |
+| Lug Nut Mace | Melee | — | — | 1d10+2 (I) | 0 | — | — | [Primitive](../qualities/primitive-quality.md) (7) |
 
 ### Special rules
 

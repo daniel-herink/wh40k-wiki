@@ -142,7 +142,7 @@ _Source: DH1 Daemon Hunter, p. 101_
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Horn and Hoof | 1d10+10 I | 2 | Concussive [2] |
+| Horn and Hoof | 1d10+10 I | 2 | [Concussive](../qualities/concussive-quality.md) [2] |
 
 #### Special rules
 
@@ -150,7 +150,7 @@ _Source: DH1 Daemon Hunter, p. 101_
 
 **Blood for the Blood God:** Creatures of Khorne suffer no penalties from gore and blood—all critical hit effects involving gore and blood (such as requiring an Agility Test not to fall over) do not apply to creatures of Khorne.
 
-**Furious Impact:** Instead of performing a normal charge, the Juggernaut may use Furious Impact. When using Furious Impact, the Juggernaut moves its normal charge distance in a straight line towards a single target. If the Juggernaut engages the target, that target and anyone, friend or foe, within one metre of the original target suffers 1d10+10 Impact Damage with the Concussive (2) Quality. The target and any other targets hit by this attack may make a Dodge Reaction as normal to avoid the damage. The Juggernaut does not need to roll to hit in order to use Furious Impact. Furious Impact may only be used once per combat.
+**Furious Impact:** Instead of performing a normal charge, the Juggernaut may use Furious Impact. When using Furious Impact, the Juggernaut moves its normal charge distance in a straight line towards a single target. If the Juggernaut engages the target, that target and anyone, friend or foe, within one metre of the original target suffers 1d10+10 Impact Damage with the [Concussive](../qualities/concussive-quality.md) (2) Quality. The target and any other targets hit by this attack may make a Dodge Reaction as normal to avoid the damage. The Juggernaut does not need to roll to hit in order to use Furious Impact. Furious Impact may only be used once per combat.
 
 _Source: BC Core Rulebook, p. 356_
 
@@ -188,7 +188,7 @@ _Source: BC Core Rulebook, p. 356_
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| Horns and Hooves | Melee | 1d10+10 (I) | 2 | Concussive (2), Felling (4) |
+| Horns and Hooves | Melee | 1d10+10 (I) | 2 | [Concussive](../qualities/concussive-quality.md) (2), [Felling](../qualities/felling-quality.md) (4) |
 
 #### Special rules
 

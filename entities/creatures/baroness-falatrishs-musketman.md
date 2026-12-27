@@ -32,7 +32,7 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| [Knife](../weapons/knife.md) | 3m | — | 1d5+3 R | — | — | — | Primitive |
+| [Knife](../weapons/knife.md) | 3m | — | 1d5+3 R | — | — | — | [Primitive](../qualities/primitive-quality.md) |
 | [musket](../weapons/musket.md) | 30m | S/–/– | 1d10+2 I | 0 | 1 | 5 Full | — |
 
 _Source: DH1 Game Master's Kit, p. 13_

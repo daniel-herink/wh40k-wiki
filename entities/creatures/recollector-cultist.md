@@ -38,7 +38,7 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| Compact [Laspistol](../weapons/laspistol.md) | Pistol | 20m | S/2/– | 1d10+1(E) | 0 | 20 | Half | Reliable |
+| Compact [Laspistol](../weapons/laspistol.md) | Pistol | 20m | S/2/– | 1d10+1(E) | 0 | 20 | Half | [Reliable](../qualities/reliable-quality.md) |
 
 ### Special rules
 

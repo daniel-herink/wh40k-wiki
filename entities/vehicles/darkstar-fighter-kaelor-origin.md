@@ -34,8 +34,8 @@ sources:
 
 | Weapon | Mounting | Facing | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|---|
-| Bright Lances | Pilot-operated | Front | 600m (6 AU) | S/–/– | 2d10+10 E | 30 | — | — | Accurate |
-| Star Cannons | Pilot-operated | Front | 400m (4 AU) | S/–/4 | 3d10+10 E | 10 | — | — | Accurate |
+| Bright Lances | Pilot-operated | Front | 600m (6 AU) | S/–/– | 2d10+10 E | 30 | — | — | [Accurate](../qualities/accurate-quality.md) |
+| Star Cannons | Pilot-operated | Front | 400m (4 AU) | S/–/4 | 3d10+10 E | 10 | — | — | [Accurate](../qualities/accurate-quality.md) |
 
 ### Special rules
 

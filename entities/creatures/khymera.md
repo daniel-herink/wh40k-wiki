@@ -3,7 +3,7 @@ title: "Khymera"
 slug: khymera
 type: creature
 created: 2026-12-24
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [rt, ow]
 tags: [creature, dark-eldar, line-rt, line-ow]
 sources:
@@ -51,7 +51,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Teeth and Claws | 1d10+4 R | 0 | Tearing |
+| Teeth and Claws | 1d10+4 R | 0 | [Tearing](../qualities/tearing-quality.md) |
 | Raptorial Arms | 1d10+4 I | 1 | Tearing or Flexible |
 
 #### Special rules
@@ -100,8 +100,8 @@ _Source: RT The Koronus Bestiary, p. 13–14_
 
 | Weapon | Class | Range | Damage | Pen | Special |
 |---|---|---|---|---|---|
-| Teeth and Claws | Melee | — | 1d10+4 R | 0 | Tearing |
-| Raptorial Arms | Melee | 2m | 1d10+4 I | 1 | Flexible |
+| Teeth and Claws | Melee | — | 1d10+4 R | 0 | [Tearing](../qualities/tearing-quality.md) |
+| Raptorial Arms | Melee | 2m | 1d10+4 I | 1 | [Flexible](../qualities/flexible-quality.md) |
 
 #### Special rules
 
@@ -143,8 +143,8 @@ _Source: RT The Soul Reaver, p. 135_
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| Teeth and claws | Melee | 1d10+4 R | 0 | Tearing |
-| raptorial arms | Melee | 1d10+4 I | 1 | Tearing |
+| Teeth and claws | Melee | 1d10+4 R | 0 | [Tearing](../qualities/tearing-quality.md) |
+| raptorial arms | Melee | 1d10+4 I | 1 | [Tearing](../qualities/tearing-quality.md) |
 
 #### Special rules
 

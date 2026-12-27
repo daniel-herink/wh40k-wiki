@@ -3,7 +3,7 @@ title: "Cyrion Taal"
 slug: cyrion-taal
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [npc, heretics-and-cultists, line-bc]
 sources:
@@ -49,8 +49,8 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| Revolver | Pistol | 30m | S/–/– | 1d10+3 I | 0 | 2 | 2 Full | Reliable |
-| Mono-edged razor-sword | Melee | — | — | 1d10+5 R | 2 | — | — | Balanced, Razor Sharp |
+| Revolver | Pistol | 30m | S/–/– | 1d10+3 I | 0 | 2 | 2 Full | [Reliable](../qualities/reliable-quality.md) |
+| Mono-edged razor-sword | Melee | — | — | 1d10+5 R | 2 | — | — | [Balanced](../qualities/balanced-quality.md), [Razor Sharp](../qualities/razor-sharp-quality.md) |
 
 _Source: BC Game Master's Kit, p. 24_
 

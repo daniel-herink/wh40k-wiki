@@ -21,11 +21,11 @@ class: ["Pistol"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 Core Rulebook | 131 | official | Pistol | 30m | S/–/– | 1d10+3 I | 0 | 6 | 2 Full | Reliable | 1 kg | 40 | Plentiful |
-| RT Core Rulebook | 119 | official | Pistol | 30m | S/–/– | 1d10+3 I | 0 | 6 | 2 Full | Reliable | 1 kg | — | Plentiful |
-| BC Core Rulebook | 155 | official | Pistol | 30m | S/–/– | 1d10+3 I | 0 | 6 | 2 Full | Reliable | 1.5 kg | — | Plentiful |
-| OW Core Rulebook | 175 | official | Pistol | 30m | S/–/– | 1d10+3 I | 0 | 6 | 2 Full | Reliable | 1.5 kg | — | Plentiful |
-| DH2 Core Rulebook | 154 | official | Pistol | 30m | S/–/– | 1d10+3 I | 0 | 6 | 2 Full | Reliable | 1.5 kg | — | Plentiful |
+| DH1 Core Rulebook | 131 | official | Pistol | 30m | S/–/– | 1d10+3 I | 0 | 6 | 2 Full | [Reliable](../qualities/reliable-quality.md) | 1 kg | 40 | Plentiful |
+| RT Core Rulebook | 119 | official | Pistol | 30m | S/–/– | 1d10+3 I | 0 | 6 | 2 Full | [Reliable](../qualities/reliable-quality.md) | 1 kg | — | Plentiful |
+| BC Core Rulebook | 155 | official | Pistol | 30m | S/–/– | 1d10+3 I | 0 | 6 | 2 Full | [Reliable](../qualities/reliable-quality.md) | 1.5 kg | — | Plentiful |
+| OW Core Rulebook | 175 | official | Pistol | 30m | S/–/– | 1d10+3 I | 0 | 6 | 2 Full | [Reliable](../qualities/reliable-quality.md) | 1.5 kg | — | Plentiful |
+| DH2 Core Rulebook | 154 | official | Pistol | 30m | S/–/– | 1d10+3 I | 0 | 6 | 2 Full | [Reliable](../qualities/reliable-quality.md) | 1.5 kg | — | Plentiful |
 
 ## Description
 

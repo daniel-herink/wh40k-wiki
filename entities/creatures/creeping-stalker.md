@@ -3,7 +3,7 @@ title: "Creeping Stalker"
 slug: creeping-stalker
 type: creature
 created: 2026-12-24
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [rt]
 tags: [creature, beasts-and-monsters, line-rt]
 sources:
@@ -37,8 +37,8 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Teeth | 1d10+3 R | 1 | Tearing, Toxic |
-| Whip Tentacles | 1d10+3 I | 0 | Flexible, Snare, Toxic |
+| Teeth | 1d10+3 R | 1 | [Tearing](../qualities/tearing-quality.md), [Toxic](../qualities/toxic-quality.md) |
+| Whip Tentacles | 1d10+3 I | 0 | [Flexible](../qualities/flexible-quality.md), [Snare](../qualities/snare-quality.md), [Toxic](../qualities/toxic-quality.md) |
 
 ### Special rules
 

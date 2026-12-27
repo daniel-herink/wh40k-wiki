@@ -3,7 +3,7 @@ title: "Tyrant Guard"
 slug: tyrant-guard
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [creature, tyranids, line-dw]
 sources:
@@ -42,8 +42,8 @@ sources:
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
 | [Scything Talons](../weapons/scything-talons.md) | 1d10+14 R | 3 | — |
-| [Rending Claws](../weapons/rending-claws.md) | 1d10+12 R | 5 | Razor Sharp |
-| [Lash Whip](../weapons/lash-whip.md) | 1d10+15 R | 3 | Flexible, Snare |
+| [Rending Claws](../weapons/rending-claws.md) | 1d10+12 R | 5 | [Razor Sharp](../qualities/razor-sharp-quality.md) |
+| [Lash Whip](../weapons/lash-whip.md) | 1d10+15 R | 3 | [Flexible](../qualities/flexible-quality.md), [Snare](../qualities/snare-quality.md) |
 | [Bonesword](../weapons/bonesword.md) | 1d10+12 | 6 | Drain Life |
 
 ### Special rules

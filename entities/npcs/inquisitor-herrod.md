@@ -39,9 +39,9 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| Integral Hand [Flamer](../weapons/flamer.md) built into left forearm | 10m | S/–/– | 1d10+4 E | 2 | 3 | na | Flame |
-| Lathe forged mono-sabres | — | — | 1d10+12 R | 5 | — | — | Balanced, +10 to WS Tests |
-| [Bolt Pistol](../weapons/bolt-pistol.md) | 30m | S/2/– | 1d10+5 X | 4 | 8 | Full | Tearing |
+| Integral Hand [Flamer](../weapons/flamer.md) built into left forearm | 10m | S/–/– | 1d10+4 E | 2 | 3 | na | [Flame](../qualities/flame-quality.md) |
+| Lathe forged mono-sabres | — | — | 1d10+12 R | 5 | — | — | [Balanced](../qualities/balanced-quality.md), +10 to WS Tests |
+| [Bolt Pistol](../weapons/bolt-pistol.md) | 30m | S/2/– | 1d10+5 X | 4 | 8 | Full | [Tearing](../qualities/tearing-quality.md) |
 
 ### Special rules
 

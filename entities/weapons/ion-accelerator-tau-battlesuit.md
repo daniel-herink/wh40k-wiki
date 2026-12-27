@@ -19,10 +19,10 @@ class: ["Heavy", "Riptide", "\u2013"]
 
 | Source | Page | Authority | Mode | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT Tau Character Guide (as “Ion Accelerator”) | 36 | official | — | Heavy | 200m | S/3/6 | 3d10+5 E | 10 | 90 | 2 Full | Overcharge (8) | 45 kg | Near Unique |
+| RT Tau Character Guide (as “Ion Accelerator”) | 36 | official | — | Heavy | 200m | S/3/6 | 3d10+5 E | 10 | 90 | 2 Full | [Overcharge](../qualities/overcharge-quality.md) (8) | 45 kg | Near Unique |
 | RT Fear and Loathing 1.5.2 (as “Ion Accelerator”) | 81 | fan | – | Riptide | 120m | S/3/- | 4d10+5E | 8 | — | — | – | — | Unique |
-| RT Fear and Loathing 1.5.2 (as “Ion Accelerator”) | 81 | fan | Overcharge | – | 120m | S/3/- | 5d10+7E | 8 | — | — | Overheats, Blast 5 | — | – |
-| RT Fear and Loathing 1.5.2 (as “Ion Accelerator”) | 81 | fan | Novacharge | – | 120m | S/3/- | 6d10+10E | 8 | — | — | Overheats, Blast 10 | — | – |
+| RT Fear and Loathing 1.5.2 (as “Ion Accelerator”) | 81 | fan | Overcharge | – | 120m | S/3/- | 5d10+7E | 8 | — | — | [Overheats](../qualities/overheats-quality.md), [Blast](../qualities/blast-quality.md) 5 | — | – |
+| RT Fear and Loathing 1.5.2 (as “Ion Accelerator”) | 81 | fan | Novacharge | – | 120m | S/3/- | 6d10+10E | 8 | — | — | [Overheats](../qualities/overheats-quality.md), [Blast](../qualities/blast-quality.md) 10 | — | – |
 
 ## Mounted on
 

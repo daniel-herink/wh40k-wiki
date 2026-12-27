@@ -3,7 +3,7 @@ title: "Chogoris Lightning Blade"
 slug: chogoris-lightning-blade
 type: weapon
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dw]
 tags: [weapon, line-dw]
 sources:
@@ -17,7 +17,7 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Dam | Pen | Special | Wt | Req | Renown |
 |---|---|---|---|---|---|---|---|---|---|
-| DW First Founding | 100 | official | Melee | 1d10+7 E | 10 | Balanced, Power Field | 3 kg | 20 | Famed |
+| DW First Founding | 100 | official | Melee | 1d10+7 E | 10 | [Balanced](../qualities/balanced-quality.md), [Power Field](../qualities/power-field-quality.md) | 3 kg | 20 | Famed |
 
 ## Description
 

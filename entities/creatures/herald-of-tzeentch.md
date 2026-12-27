@@ -42,7 +42,7 @@ sources:
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| Claws | Melee | 1d10+7 (R) | 3 | Razor Sharp |
+| Claws | Melee | 1d10+7 (R) | 3 | [Razor Sharp](../qualities/razor-sharp-quality.md) |
 
 ### Special rules
 

@@ -3,7 +3,7 @@ title: "Ironstorm Missiles"
 slug: ironstorm-missiles
 type: weapon
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt]
 tags: [weapon, line-rt, fan-made]
 authority: fan
@@ -20,7 +20,7 @@ class: ["Knight"]
 
 | Source | Page | Authority | Mode | Class | Range | RoF | Dam | Pen | Special | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|
-| RT The Fringe is Yours | 96 | fan | – | Knight | 300m | S/-/- | 2d10+3X | 6 | Blast 10, Indirect (3), Carapace | Extremely Rare |
+| RT The Fringe is Yours | 96 | fan | – | Knight | 300m | S/-/- | 2d10+3X | 6 | [Blast](../qualities/blast-quality.md) 10, [Indirect](../qualities/indirect-quality.md) (3), Carapace | Extremely Rare |
 
 ## Description
 

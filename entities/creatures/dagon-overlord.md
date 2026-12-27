@@ -3,7 +3,7 @@ title: "Dagon Overlord"
 slug: dagon-overlord
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [creature, tyranids, line-dw]
 sources:
@@ -44,7 +44,7 @@ sources:
 |---|---|---|---|---|---|---|---|
 | [Scything Talons](../weapons/scything-talons.md) | — | — | 1d10+22 R | 3 | — | — | — |
 | [Boneswords](../weapons/bonesword.md) | — | — | 1d10+20 R | 6 | — | — | Drain Life |
-| Twin-linked [Devourer](../weapons/devourer.md) | 30m | –/–/6 | 1d10+6 R | 0 | — | — | Living Ammunition, Storm, Tearing, Twin-linked |
+| Twin-linked [Devourer](../weapons/devourer.md) | 30m | –/–/6 | 1d10+6 R | 0 | — | — | [Living Ammunition](../qualities/living-ammunition-quality.md), [Storm](../qualities/storm-quality.md), [Tearing](../qualities/tearing-quality.md), [Twin-linked](../qualities/twin-linked-quality.md) |
 
 ### Special rules
 

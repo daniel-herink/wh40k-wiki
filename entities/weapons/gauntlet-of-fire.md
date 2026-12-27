@@ -3,7 +3,7 @@ title: "Gauntlet of Fire"
 slug: gauntlet-of-fire
 type: weapon
 created: 2026-12-22
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt, bc]
 tags: [weapon, line-rt, line-bc]
 sources:
@@ -19,10 +19,10 @@ class: ["Basic", "Melee", "Pistol", "\u2013"]
 
 | Source | Page | Authority | Mode | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| BC Tome of Fate | 122 | official | Ranged | Pistol | 15m | S/–/– | 1d10+9 E | 5 | — | — | Flame, Spray | 3 kg | Unique |
-| BC Tome of Fate | 122 | official | Melee | Melee | — | — | 1d10+6 E | 5 | — | — | Flame, Tearing | 3 kg | Unique |
-| RT Fear and Loathing 1.5.2 | 92 | fan | – | Basic | 15m | S/-/- | 1d10+9E | 5 | — | — | Flame | — | Very Rare |
-| RT Fear and Loathing 1.5.2 | 92 | fan | Melee | – | – | – | 1d10+5E | 5 | — | — | Tearing | — | – |
+| BC Tome of Fate | 122 | official | Ranged | Pistol | 15m | S/–/– | 1d10+9 E | 5 | — | — | [Flame](../qualities/flame-quality.md), [Spray](../qualities/spray-quality.md) | 3 kg | Unique |
+| BC Tome of Fate | 122 | official | Melee | Melee | — | — | 1d10+6 E | 5 | — | — | [Flame](../qualities/flame-quality.md), [Tearing](../qualities/tearing-quality.md) | 3 kg | Unique |
+| RT Fear and Loathing 1.5.2 | 92 | fan | – | Basic | 15m | S/-/- | 1d10+9E | 5 | — | — | [Flame](../qualities/flame-quality.md) | — | Very Rare |
+| RT Fear and Loathing 1.5.2 | 92 | fan | Melee | – | – | – | 1d10+5E | 5 | — | — | [Tearing](../qualities/tearing-quality.md) | — | – |
 
 ## Description
 

@@ -3,7 +3,7 @@ title: "Thermodrake"
 slug: thermodrake
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [rt]
 tags: [creature, beasts-and-monsters, line-rt]
 sources:
@@ -36,9 +36,9 @@ sources:
 
 | Weapon | Range | Damage | Pen | Special |
 |---|---|---|---|---|
-| Bite | — | 1d10+8 R | 1 | Toxic |
+| Bite | — | 1d10+8 R | 1 | [Toxic](../qualities/toxic-quality.md) |
 | Claws | — | 1d10+8 R | — | — |
-| Caustic Mucous | 10m | 1d10+2 E | — | Tearing |
+| Caustic Mucous | 10m | 1d10+2 E | — | [Tearing](../qualities/tearing-quality.md) |
 
 ### Special rules
 

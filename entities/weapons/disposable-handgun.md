@@ -3,7 +3,7 @@ title: "Disposable Handgun"
 slug: disposable-handgun
 type: weapon
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -17,7 +17,7 @@ class: ["Pistol"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT Into the Storm | 114 | official | Pistol | 30m | S/2/– | 1d10+2 I | 0 | 8 | 2 Full | Inaccurate, Unreliable | 2 kg | Ubiquitous |
+| RT Into the Storm | 114 | official | Pistol | 30m | S/2/– | 1d10+2 I | 0 | 8 | 2 Full | [Inaccurate](../qualities/inaccurate-quality.md), [Unreliable](../qualities/unreliable-quality.md) | 2 kg | Ubiquitous |
 
 ## Description
 

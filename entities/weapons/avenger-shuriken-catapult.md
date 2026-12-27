@@ -3,7 +3,7 @@ title: "Avenger Shuriken Catapult"
 slug: avenger-shuriken-catapult
 type: weapon
 created: 2026-12-22
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh1, rt]
 tags: [weapon, line-dh1, line-rt]
 sources:
@@ -18,8 +18,8 @@ class: ["Basic"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 Creatures Anathema | 86 | official | Basic | 80m | S/3/10 | 1d10+4 R | 6 | 100 | 2 Full | Reliable, Tearing | 2.5 kg | 9,500 | Very Rare |
-| RT Eldar Character Guide | 54 | fan | Basic | 80m | S/3/10 | 1d10+4 R | 4 | 30 | Full | Reliable, Tearing | 2.5 kg | — | Uncommon |
+| DH1 Creatures Anathema | 86 | official | Basic | 80m | S/3/10 | 1d10+4 R | 6 | 100 | 2 Full | [Reliable](../qualities/reliable-quality.md), [Tearing](../qualities/tearing-quality.md) | 2.5 kg | 9,500 | Very Rare |
+| RT Eldar Character Guide | 54 | fan | Basic | 80m | S/3/10 | 1d10+4 R | 4 | 30 | Full | [Reliable](../qualities/reliable-quality.md), [Tearing](../qualities/tearing-quality.md) | 2.5 kg | — | Uncommon |
 
 ## Description
 

@@ -41,8 +41,8 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Laspistol](../weapons/laspistol.md) | Pistol | 30m | S/2/– | 1d10+2 (E) | 0 | 30 | Half | Reliable |
-| [Chainsword](../weapons/chainsword.md) | Melee | — | — | 1d10+6 (R) | 2 | — | — | Balanced, Tearing |
+| [Laspistol](../weapons/laspistol.md) | Pistol | 30m | S/2/– | 1d10+2 (E) | 0 | 30 | Half | [Reliable](../qualities/reliable-quality.md) |
+| [Chainsword](../weapons/chainsword.md) | Melee | — | — | 1d10+6 (R) | 2 | — | — | [Balanced](../qualities/balanced-quality.md), [Tearing](../qualities/tearing-quality.md) |
 
 ### Special rules
 

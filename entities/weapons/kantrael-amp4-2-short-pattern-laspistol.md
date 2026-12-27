@@ -3,7 +3,7 @@ title: "Kantrael Amp4.2 Short Pattern Laspistol"
 slug: kantrael-amp4-2-short-pattern-laspistol
 type: weapon
 created: 2026-12-23
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dh1]
 tags: [weapon, line-dh1, fan-made]
 authority: fan
@@ -20,7 +20,7 @@ class: ["Pistol"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 Las Weapons | 10 | fan | Pistol | 25m | S/-/- | by magazine | by magazine | Pistol Laspack or Pistol Sabot-rack | Full | Accurate, Reliable, Setting selector | 1.5 kg | 75 | Common |
+| DH1 Las Weapons | 10 | fan | Pistol | 25m | S/-/- | by magazine | by magazine | Pistol Laspack or Pistol Sabot-rack | Full | [Accurate](../qualities/accurate-quality.md), [Reliable](../qualities/reliable-quality.md), [Setting selector](../qualities/setting-selector-quality.md) | 1.5 kg | 75 | Common |
 
 ## Description
 

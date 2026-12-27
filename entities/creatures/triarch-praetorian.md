@@ -3,7 +3,7 @@ title: "Triarch Praetorian"
 slug: triarch-praetorian
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [creature, necrons, line-bc]
 sources:
@@ -43,10 +43,10 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Rod of Covenant](../weapons/rod-of-covenant.md) (Ranged) | Basic | 15m | S/–/– | 1d10+12 E | 10 | — | — | Proven (5), Reliable |
-| [Rod of Covenant](../weapons/rod-of-covenant.md) (Melee) | Melee | — | — | 1d10+28 E | 8 | — | — | Concussive (1), Power Field |
-| [Void Blade](../weapons/void-blade.md) | — | — | — | 1d10+22 R | 5 | — | — | Crippling (5), Felling (2) |
-| [Particle Caster](../weapons/particle-caster.md) | Pistol | 30m | S/3/– | 2d10+5 X | 4 | — | — | Concussive (1), Reliable |
+| [Rod of Covenant](../weapons/rod-of-covenant.md) (Ranged) | Basic | 15m | S/–/– | 1d10+12 E | 10 | — | — | [Proven](../qualities/proven-quality.md) (5), [Reliable](../qualities/reliable-quality.md) |
+| [Rod of Covenant](../weapons/rod-of-covenant.md) (Melee) | Melee | — | — | 1d10+28 E | 8 | — | — | [Concussive](../qualities/concussive-quality.md) (1), [Power Field](../qualities/power-field-quality.md) |
+| [Void Blade](../weapons/void-blade.md) | — | — | — | 1d10+22 R | 5 | — | — | [Crippling](../qualities/crippling-quality.md) (5), [Felling](../qualities/felling-quality.md) (2) |
+| [Particle Caster](../weapons/particle-caster.md) | Pistol | 30m | S/3/– | 2d10+5 X | 4 | — | — | [Concussive](../qualities/concussive-quality.md) (1), [Reliable](../qualities/reliable-quality.md) |
 
 _Source: BC Tome of Fate, p. 118_
 

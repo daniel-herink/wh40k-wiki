@@ -27,8 +27,8 @@ sources:
 
 | Weapon | Mounting | Facing | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|---|
-| [Twin-linked assault cannon](../weapons/assault-cannon.md) | Turret | Front/ Sides | 150m | –/–/10 | 3d10+6 I | 6 | 300 | 3 Full | Tearing, Twin-linked |
-| Hurricane Bolters | Sponson | Front/Sides | 50m | –/6/12 | 2d10+5 X | 4 | 300 | 3 Full | Tearing, Twin-linked |
+| [Twin-linked assault cannon](../weapons/assault-cannon.md) | Turret | Front/ Sides | 150m | –/–/10 | 3d10+6 I | 6 | 300 | 3 Full | [Tearing](../qualities/tearing-quality.md), [Twin-linked](../qualities/twin-linked-quality.md) |
+| Hurricane Bolters | Sponson | Front/Sides | 50m | –/6/12 | 2d10+5 X | 4 | 300 | 3 Full | [Tearing](../qualities/tearing-quality.md), [Twin-linked](../qualities/twin-linked-quality.md) |
 | Frag Assault Launchers | — | Front | 50m | –/3/– | — | — | — | — | fires frag grenades found on page 150 of the DEATHWATCH Rulebook |
 
 The Land Raider Crusader replaces the twin-linked heavy bolter turret with one featuring twin-linked assault cannons:

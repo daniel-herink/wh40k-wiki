@@ -3,7 +3,7 @@ title: "Tanith First-and-Only (OW)"
 slug: tanith-first-and-only-ow
 type: ow-regiment
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [ow]
 tags: [regiment, line-ow]
 sources:
@@ -29,7 +29,7 @@ Only War [regiment](regiments.md). The rules are those of the Tanith 1st “Gaun
 
 **Wounds:** Characters from this regiment generate their starting Wounds normally.
 
-**Standard Regimental Kit:** 1 Good Craftsmanship las carbine with melee attachment and Home Materials upgrade and 4 charge packs, 1 silver warknife (Good Craftsmanship Mono knife), flak jacket and flak helmet, 1 tube charge, two smoke grenades, poor weather gear, rucksack, basic toolkit, mess kit and water canteen, blanket and sleep bag, 1 9-70 Entrenching Tool, dog tags, Imperial Infantryman’s Uplifting Primer, 2 weeks’ rations, cameleoline cloak, microbead, magnoculars, home world memento.
+**Standard Regimental Kit:** 1 [Good Craftsmanship](../qualities/craftsmanship.md) las carbine with melee attachment and Home Materials upgrade and 4 charge packs, 1 silver warknife (Good Craftsmanship Mono knife), flak jacket and flak helmet, 1 tube charge, two smoke grenades, poor weather gear, rucksack, basic toolkit, mess kit and water canteen, blanket and sleep bag, 1 9-70 Entrenching Tool, dog tags, Imperial Infantryman’s Uplifting Primer, 2 weeks’ rations, cameleoline cloak, microbead, magnoculars, home world memento.
 
 **Favoured Weapons:** Long-las, Achillan MkIII “Tread Fether” missile tube.
 

@@ -3,7 +3,7 @@ title: "Flayed One"
 slug: flayed-one
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw, bc]
 tags: [creature, necrons, line-dw, line-bc]
 sources:
@@ -49,7 +49,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Blades and Claws | 1d10+12 R | 2 | Razor sharp |
+| Blades and Claws | 1d10+12 R | 2 | [Razor sharp](../qualities/razor-sharp-quality.md) |
 
 #### Special rules
 
@@ -89,7 +89,7 @@ _Source: DW The Outer Reach, p. 137–138_
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Blades | 1d10+8 R | 4 | Razor Sharp |
+| Blades | 1d10+8 R | 4 | [Razor Sharp](../qualities/razor-sharp-quality.md) |
 
 _Source: BC Core Rulebook, p. 370_
 

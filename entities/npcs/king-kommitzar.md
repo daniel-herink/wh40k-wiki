@@ -3,7 +3,7 @@ title: "King Kommitzar"
 slug: king-kommitzar
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [rt]
 tags: [npc, orks, line-rt]
 sources:
@@ -34,8 +34,8 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| Old Chain Sword | — | — | — | 1d10+5 R | 2 | — | — | Balanced, Tearing |
-| [Pump Action Shotgun](../weapons/pump-action-shotgun.md) | Basic | 30m | S/–/– | 1d10+4 I | 0 | 8 | 2 Full | Scatter |
+| Old Chain Sword | — | — | — | 1d10+5 R | 2 | — | — | [Balanced](../qualities/balanced-quality.md), [Tearing](../qualities/tearing-quality.md) |
+| [Pump Action Shotgun](../weapons/pump-action-shotgun.md) | Basic | 30m | S/–/– | 1d10+4 I | 0 | 8 | 2 Full | [Scatter](../qualities/scatter-quality.md) |
 
 ### Special rules
 

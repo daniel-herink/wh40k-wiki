@@ -38,8 +38,8 @@ sources:
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| [Rending Claws](../weapons/rending-claws.md) | Melee | 1d10+18 (R) | 5 | Razor Sharp, Toxic (2) |
-| [Scything Talons](../weapons/scything-talons.md) | Melee | 1d10+14 (R) | 3 | Toxic (2) |
+| [Rending Claws](../weapons/rending-claws.md) | Melee | 1d10+18 (R) | 5 | [Razor Sharp](../qualities/razor-sharp-quality.md), [Toxic](../qualities/toxic-quality.md) (2) |
+| [Scything Talons](../weapons/scything-talons.md) | Melee | 1d10+14 (R) | 3 | [Toxic](../qualities/toxic-quality.md) (2) |
 
 ### Special rules
 

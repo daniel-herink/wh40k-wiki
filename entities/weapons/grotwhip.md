@@ -3,7 +3,7 @@ title: "Grotwhip"
 slug: grotwhip
 type: weapon
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -17,7 +17,7 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|
-| RT Into the Storm | 145 | official | Melee | 3m ※ | 1d10+3 R | 0 | Flexible, Tearing, Primitive | 5 kg | Rare/Average |
+| RT Into the Storm | 145 | official | Melee | 3m ※ | 1d10+3 R | 0 | [Flexible](../qualities/flexible-quality.md), [Tearing](../qualities/tearing-quality.md), [Primitive](../qualities/primitive-quality.md) | 5 kg | Rare/Average |
 
 _※ RT Into the Storm p. 145: Range printed as “3”, corrected to “3m” (printing error)._
 

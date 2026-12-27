@@ -3,7 +3,7 @@ title: "Slade Mortia"
 slug: slade-mortia
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [rt]
 tags: [npc, heretics-and-cultists, line-rt]
 sources:
@@ -30,15 +30,15 @@ sources:
 
 **Talents:** [Air of Authority](../talents/air-of-authority.md), [Basic Weapon Training](../talents/basic-weapon-training.md) (Universal), [Decadence](../talents/decadence.md), [Die Hard](../talents/die-hard.md), [Jaded](../talents/jaded.md), [Last Man Standing](../talents/last-man-standing.md), [Leap Up](../talents/leap-up.md), [Light Sleeper](../talents/light-sleeper.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Universal), [Paranoia](../talents/paranoia.md), [Peer](../talents/peer.md) (Chaos Reavers), [Pistol Weapon Training](../talents/pistol-weapon-training.md) (Universal), [Resistance](../talents/resistance.md) (Fear), [Swift Attack](../talents/swift-attack.md), [Touched by the Fates](../talents/touched-by-the-fates.md)
 
-**Armour:** Best Craftsmanship Light Power Armour (Arms 8; Body 8; Head 8; Legs 8)
+**Armour:** [Best Craftsmanship](../qualities/craftsmanship.md) Light Power Armour (Arms 8; Body 8; Head 8; Legs 8)
 
 **Gear:** Chaos charm, corrupted almanac astrae divinitus, dataslate, auto-quill, combi-tool, defaced lord-captain’s baton, micro-bead
 
 | Weapon | Range | RoF | Damage | Pen | Reload | Special |
 |---|---|---|---|---|---|---|
-| Best Craftsmanship [Plasma Pistol](../weapons/plasma-pistol.md) | 30m | S/2/– | 1d10+6 E | 6 | 3 Full | Clp 10, Overheat |
-| Good Craftsmanship Chain Sword | — | — | 1d10+6 R | 2 | — | Tearing, Balanced |
-| [Crux Beam Gun](../weapons/crux-beam-gun.md) | 80m | S/3/– | 2d10+5 E | 6 | 4 Full | Clp 25, Scatter |
+| Best Craftsmanship [Plasma Pistol](../weapons/plasma-pistol.md) | 30m | S/2/– | 1d10+6 E | 6 | 3 Full | Clp 10, [Overheat](../qualities/overheats-quality.md) |
+| Good Craftsmanship Chain Sword | — | — | 1d10+6 R | 2 | — | [Tearing](../qualities/tearing-quality.md), [Balanced](../qualities/balanced-quality.md) |
+| [Crux Beam Gun](../weapons/crux-beam-gun.md) | 80m | S/3/– | 2d10+5 E | 6 | 4 Full | Clp 25, [Scatter](../qualities/scatter-quality.md) |
 
 ### Special rules
 

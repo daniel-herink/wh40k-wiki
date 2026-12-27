@@ -3,7 +3,7 @@ title: "Enginseer Aesoph"
 slug: enginseer-aesoph
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [npc, people-of-the-imperium, line-dw]
 sources:
@@ -36,8 +36,8 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| [Plasma Pistol](../weapons/plasma-pistol.md) | 30m | S/2/– | 1d10+6 E | 6 | 10 | 3 Full | Overheats |
-| [Flamer](../weapons/flamer.md) | 20m | S/–/– | 1d10+4 E | 2 | 6 | 2 Full | Flame |
+| [Plasma Pistol](../weapons/plasma-pistol.md) | 30m | S/2/– | 1d10+6 E | 6 | 10 | 3 Full | [Overheats](../qualities/overheats-quality.md) |
+| [Flamer](../weapons/flamer.md) | 20m | S/–/– | 1d10+4 E | 2 | 6 | 2 Full | [Flame](../qualities/flame-quality.md) |
 
 ### Special rules
 

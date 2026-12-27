@@ -34,8 +34,8 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| Kronos Mk III [Plasma Pistol](../weapons/plasma-pistol.md) | 30m | S/–/– | 1d10+6 E | 6 | 10 | 4 Full | Overheats, Recharge |
-| [Vivisector](../weapons/vivisector.md) | — | — | 1d5+8 R | 0 | — | — | Tearing, Unwieldy, Toxic |
+| Kronos Mk III [Plasma Pistol](../weapons/plasma-pistol.md) | 30m | S/–/– | 1d10+6 E | 6 | 10 | 4 Full | [Overheats](../qualities/overheats-quality.md), [Recharge](../qualities/recharge-quality.md) |
+| [Vivisector](../weapons/vivisector.md) | — | — | 1d5+8 R | 0 | — | — | [Tearing](../qualities/tearing-quality.md), [Unwieldy](../qualities/unwieldy-quality.md), [Toxic](../qualities/toxic-quality.md) |
 
 _Includes Strength Bonus._
 

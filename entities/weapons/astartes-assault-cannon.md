@@ -3,7 +3,7 @@ title: "Astartes Assault Cannon"
 slug: astartes-assault-cannon
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dw]
 tags: [weapon, line-dw]
 sources:
@@ -17,7 +17,7 @@ class: ["Mounted"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DW Core Rulebook | 146 | official | Mounted | 150m | –/–/10 | 3d10+6 I | 6 | 200 | 3 Full | Tearing | 80 kg | 30 | Famed |
+| DW Core Rulebook | 146 | official | Mounted | 150m | –/–/10 | 3d10+6 I | 6 | 200 | 3 Full | [Tearing](../qualities/tearing-quality.md) | 80 kg | 30 | Famed |
 
 ## Description
 

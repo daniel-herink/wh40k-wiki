@@ -38,7 +38,7 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Special |
 |---|---|---|---|---|---|---|
-| Acid Spray | Pistol | 10m | S/–/– | 1d10+3 (E) | — | Spray, Toxic (2) |
+| Acid Spray | Pistol | 10m | S/–/– | 1d10+3 (E) | — | [Spray](../qualities/spray-quality.md), [Toxic](../qualities/toxic-quality.md) (2) |
 | Fangs | Melee | — | — | 1d5+4 (I) | 0 | — |
 
 ### Special rules

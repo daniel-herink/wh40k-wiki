@@ -43,7 +43,7 @@ sources:
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| Claws and Teeth | Melee | 1d5+5 (I) | 0 | Tearing, Toxic (2) |
+| Claws and Teeth | Melee | 1d5+5 (I) | 0 | [Tearing](../qualities/tearing-quality.md), [Toxic](../qualities/toxic-quality.md) (2) |
 
 ### Special rules
 

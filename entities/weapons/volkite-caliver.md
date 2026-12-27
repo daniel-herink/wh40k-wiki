@@ -3,7 +3,7 @@ title: "Volkite Caliver"
 slug: volkite-caliver
 type: weapon
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt]
 tags: [weapon, line-rt, fan-made]
 authority: fan
@@ -20,7 +20,7 @@ class: ["Heavy"]
 
 | Source | Page | Authority | Mode | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT The Fringe is Yours | 129 | fan | – | Heavy | 165m | S/2/3 | 2d10+6E | 4 | 30 | 4 Full | Deflagrate | Extremely Rare |
+| RT The Fringe is Yours | 129 | fan | – | Heavy | 165m | S/2/3 | 2d10+6E | 4 | 30 | 4 Full | [Deflagrate](../qualities/deflagrate-quality.md) | Extremely Rare |
 
 ## Description
 

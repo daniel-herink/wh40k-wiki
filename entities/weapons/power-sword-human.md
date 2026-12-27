@@ -3,7 +3,7 @@ title: "Power Sword (human)"
 slug: power-sword-human
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [bc]
 tags: [weapon, line-bc]
 sources:
@@ -17,7 +17,7 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|
-| BC Core Rulebook | 165 | official | Melee | — | 1d10+5 E | 5 | Power Field, Balanced | 3 kg | Very Rare |
+| BC Core Rulebook | 165 | official | Melee | — | 1d10+5 E | 5 | [Power Field](../qualities/power-field-quality.md), [Balanced](../qualities/balanced-quality.md) | 3 kg | Very Rare |
 
 ## Description
 

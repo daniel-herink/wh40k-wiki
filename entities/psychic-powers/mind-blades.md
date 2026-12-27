@@ -3,7 +3,7 @@ title: "Mind Blades"
 slug: mind-blades
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh1]
 tags: [psychic-power, grey-knight-powers, line-dh1]
 sources:
@@ -28,7 +28,7 @@ Discipline: [Grey Knight Powers](../psychic-disciplines/grey-knight-powers.md)
 
 ### Dark Heresy (1st ed.)
 
-The Grey Knight imbues the blades of his allies with unerring accuracy and the ability to seek out even the smallest of chinks in their foes’ armour, helping his friends land devastating blows to quickly dispatch their enemies. Those affected add the Grey Knight’s Psy Rating to the Penetration of all their melee attacks and any such attacks, whether unarmed or with weapons, do not count as having the Primitive Quality if they possess it. In addition, such attacks are harder to defend against, and Parry Tests versus attacks from those under the effects of the power suffer a –10 penalty. Both these effects last as long as the power is sustained.
+The Grey Knight imbues the blades of his allies with unerring accuracy and the ability to seek out even the smallest of chinks in their foes’ armour, helping his friends land devastating blows to quickly dispatch their enemies. Those affected add the Grey Knight’s Psy Rating to the Penetration of all their melee attacks and any such attacks, whether unarmed or with weapons, do not count as having the [Primitive](../qualities/primitive-quality.md) Quality if they possess it. In addition, such attacks are harder to defend against, and Parry Tests versus attacks from those under the effects of the power suffer a –10 penalty. Both these effects last as long as the power is sustained.
 
 Overbleed: For every 5 points by which the Grey Knight exceeds the Threshold, an additional Grey Knight may be affected by this power.
 

@@ -3,7 +3,7 @@ title: "Snare Gun"
 slug: snare-gun
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -17,7 +17,7 @@ class: ["Basic"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 The Radical's Handbook | 153 | official | Basic | 30m | S/–/– ※ | — | 0 | 1 | 1 Full | Snare | 3.5 kg | 100 | Scarce |
+| DH1 The Radical's Handbook | 153 | official | Basic | 30m | S/–/– ※ | — | 0 | 1 | 1 Full | [Snare](../qualities/snare-quality.md) | 3.5 kg | 100 | Scarce |
 
 _※ DH1 The Radical's Handbook p. 153: RoF printed as “1/–/–”, corrected to “S/–/–” (printing error)._
 

@@ -3,7 +3,7 @@ title: "Daemon Engine"
 slug: daemon-engine
 type: trait
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-26
 lines: [rt, bc]
 tags: [trait, daemon-engine-trait, line-rt, line-bc]
 sources:
@@ -42,7 +42,7 @@ Same text in: BC Tome of Excess, p. 87.
 
 The creature is a hybrid of Daemon and machine, fusing technology and sorcery in a way that is seamless and horrifying, providing incredible protection against virtually all weaponry.
 
-The Daemon Engine gains the From Beyond and The Stuff of Nightmares Traits and is therefore immune to Fear, Pinning, Stunning, Insanity, Poison, Disease, and Psychic Powers that affect the mind. In addition, a Daemon Engine increases its Toughness Bonus by an amount equal to the number in parentheses. Psychic Powers and weapons with the Blessed, Force, or Sanctified Quality ignore this additional Toughness Bonus.
+The Daemon Engine gains the From Beyond and The Stuff of Nightmares Traits and is therefore immune to Fear, Pinning, Stunning, Insanity, Poison, Disease, and Psychic Powers that affect the mind. In addition, a Daemon Engine increases its Toughness Bonus by an amount equal to the number in parentheses. Psychic Powers and weapons with the Blessed, [Force](../qualities/force-quality.md), or [Sanctified](../qualities/sanctified-quality.md) Quality ignore this additional Toughness Bonus.
 
 _Source: BC Tome of Decay, p. 52_
 

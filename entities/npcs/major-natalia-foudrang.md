@@ -3,7 +3,7 @@ title: "Major Natalia Foudrang"
 slug: major-natalia-foudrang
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [ow]
 tags: [npc, people-of-the-imperium, line-ow]
 sources:
@@ -38,15 +38,15 @@ sources:
 
 **Threat Rating:** Master
 
-**Weapons:** Plasma pistol, Best Craftsmanship sword, Knife, 2 frag grenades, 2 smoke grenades
+**Weapons:** Plasma pistol, [Best Craftsmanship](../qualities/craftsmanship.md) sword, Knife, 2 frag grenades, 2 smoke grenades
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Plasma pistol](../weapons/plasma-pistol.md) | Pistol | 30m | S/2/– | 1d10+6 E | 8 | 10 | 2 Full | Maximal, Overheats |
-| Best Craftsmanship sword | Melee | — | — | 1d10+7 R | 0 | — | — | Balanced |
+| [Plasma pistol](../weapons/plasma-pistol.md) | Pistol | 30m | S/2/– | 1d10+6 E | 8 | 10 | 2 Full | [Maximal](../qualities/maximal-quality.md), [Overheats](../qualities/overheats-quality.md) |
+| Best Craftsmanship sword | Melee | — | — | 1d10+7 R | 0 | — | — | [Balanced](../qualities/balanced-quality.md) |
 | [Knife](../weapons/knife.md) | Melee/Thrown | 5m | — | 1d5+3 R | 0 | — | — | — |
-| [frag grenades](../gear/grenades-and-missiles.md#frag-grenade) | Thrown | 9m | S/–/– | 2d10 X | 0 | 1 | — | Blast [3] |
-| smoke grenades | Thrown | 9m | S/–/– | — | 0 | 1 | — | No Damage, Smoke [6] |
+| [frag grenades](../gear/grenades-and-missiles.md#frag-grenade) | Thrown | 9m | S/–/– | 2d10 X | 0 | 1 | — | [Blast](../qualities/blast-quality.md) [3] |
+| smoke grenades | Thrown | 9m | S/–/– | — | 0 | 1 | — | No Damage, [Smoke](../qualities/smoke-quality.md) [6] |
 
 _Source: OW Final Testament, p. 136_
 

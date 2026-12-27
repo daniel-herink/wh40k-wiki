@@ -3,7 +3,7 @@ title: "Raffir ‘Pax Factorem' Rifle"
 slug: raffir-pax-factorem-rifle
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -17,7 +17,7 @@ class: ["Basic"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 Book of Judgement | 64 | official | Basic | 150m | S/2/- | 1d10+3 I | 2 | 5 | Full | Accurate | 6.5 kg | 750 | Rare |
+| DH1 Book of Judgement | 64 | official | Basic | 150m | S/2/- | 1d10+3 I | 2 | 5 | Full | [Accurate](../qualities/accurate-quality.md) | 6.5 kg | 750 | Rare |
 
 ## Description
 

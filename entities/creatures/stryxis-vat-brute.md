@@ -38,7 +38,7 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Special |
 |---|---|---|---|---|---|---|
-| Brute fist | — | — | 1d10+6 I | 0 | — | Unbalanced |
+| Brute fist | — | — | 1d10+6 I | 0 | — | [Unbalanced](../qualities/unbalanced-quality.md) |
 | [heavy stubber](../weapons/heavy-stubber.md) | 120m | –/–/10 | 1d10+5 I | 3 | 40 | Full |
 
 _Source: RT Edge of the Abyss, p. 79_

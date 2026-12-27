@@ -38,9 +38,9 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| Shockbow | Basic | 30m | S/–/– | 1d10+4 (E) | 1 | 10 | 1 Full | Concussive (2), Shocking |
-| [Shock Maul](../weapons/shock-maul.md) | Melee | — | — | 1d10+8 (I) | 0 | — | — | Balanced, Power Field |
-| [Frag Grenades](../gear/grenades-and-missiles.md#frag-grenade) | Thrown | — | — | 2d10 (X) | 0 | — | — | Blast (3) |
+| Shockbow | Basic | 30m | S/–/– | 1d10+4 (E) | 1 | 10 | 1 Full | [Concussive](../qualities/concussive-quality.md) (2), [Shocking](../qualities/shocking-quality.md) |
+| [Shock Maul](../weapons/shock-maul.md) | Melee | — | — | 1d10+8 (I) | 0 | — | — | [Balanced](../qualities/balanced-quality.md), [Power Field](../qualities/power-field-quality.md) |
+| [Frag Grenades](../gear/grenades-and-missiles.md#frag-grenade) | Thrown | — | — | 2d10 (X) | 0 | — | — | [Blast](../qualities/blast-quality.md) (3) |
 
 ### Special rules
 

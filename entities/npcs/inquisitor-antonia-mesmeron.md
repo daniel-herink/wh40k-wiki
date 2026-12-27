@@ -37,7 +37,7 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| Daemon sword | — | — | 1d10+6 E | — | — | — | WP 31, Aetheric Render, Balanced, Dark Fire, The Beast Within, Uncanny Resilience, Warp Touched |
+| Daemon sword | — | — | 1d10+6 E | — | — | — | WP 31, Aetheric Render, [Balanced](../qualities/balanced-quality.md), Dark Fire, The Beast Within, Uncanny Resilience, Warp Touched |
 | [Bolt pistol](../weapons/bolt-pistol.md) fitted with a red-dot laser sight loaded with inferno shells | 30m | S/2/– | 1d10+5 X | 4 | 8 | Full | — |
 | spare clip of inferno rounds | — | — | — | — | — | — | — |
 | Fra’al glass knife | — | — | 1d5+5 R | 4 | — | — | Toxic (1d10) see page 73 |

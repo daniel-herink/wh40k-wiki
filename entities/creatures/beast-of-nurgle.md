@@ -48,7 +48,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Teeth | 1d10+5 R | — | Toxic |
+| Teeth | 1d10+5 R | — | [Toxic](../qualities/toxic-quality.md) |
 
 #### Special rules
 
@@ -86,7 +86,7 @@ _Source: DH1 Daemon Hunter, p. 99_
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Claws, Teeth | 1d10+5 R | 0 | Toxic |
+| Claws, Teeth | 1d10+5 R | 0 | [Toxic](../qualities/toxic-quality.md) |
 
 #### Special rules
 
@@ -136,7 +136,7 @@ _Source: RT The Koronus Bestiary, p. 119_
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| Tentacles | Melee | 1d10+5 R | 0 | Toxic [2] |
+| Tentacles | Melee | 1d10+5 R | 0 | [Toxic](../qualities/toxic-quality.md) [2] |
 
 #### Special rules
 
@@ -144,7 +144,7 @@ _Source: RT The Koronus Bestiary, p. 119_
 
 **Spewing Tentacles:** Beasts of Nurgle bear a mass of tentacles on their backs. As a Full Action, a Beast of Nurgle can make a Ballistic Skill Test to unleash one of the following effects:
 
-- Clouds of Flies: The Beast of Nurgle unleashes a cloud of biting flies. This has the Smoke (7) Quality (see page 151 of the Black Crusade Core Rulebook), centred on the Beast.
+- Clouds of Flies: The Beast of Nurgle unleashes a cloud of biting flies. This has the [Smoke](../qualities/smoke-quality.md) (7) Quality (see page 151 of the Black Crusade Core Rulebook), centred on the Beast.
 - Foul Gases: Incredibly noxious fumes spew forth from the Beast of Nurgle. Each living creature within 10 metres of a Beast of Nurgle must make Difficult (–10) Toughness Test be Stunned for 1d5 Rounds.
 - Noxious Fluids: The Beast of Nurgle sprays a jet of fluid that eats through anything it strikes. One target within 10 metres must make a Difficult (–10) Toughness Test or suffer a single hit that inflicts 1d10 Impact Damage (ignoring armour).
 
@@ -185,13 +185,13 @@ _Source: BC Tome of Decay, p. 115_
 
 **Traits:** [Baneful Presence](../traits/baneful-presence.md) (10), [Crawler](../traits/crawler.md), [Daemonic](../traits/daemonic.md) (3), [Dark-sight](../traits/dark-sight.md), [Fear](../traits/fear.md) (2), [From Beyond](../traits/from-beyond.md), [Nauseating](../traits/nauseating.md), [Regeneration](../traits/regeneration.md) (2), [Size](../traits/size.md) (6), Spewing Tentacles, [Sturdy](../traits/sturdy.md), [Toxic](../traits/toxic.md) (2), Trail of Slime, [Unnatural Toughness](../traits/unnatural-characteristic.md) (3), [Unnatural Willpower](../traits/unnatural-characteristic.md) (2), Warp Instability †Spewing Tentacles: As a Full Action, a Beast of Nurgle can unleash one of the following effects from its tentacles:
 
-- **Clouds of Flies:** The Daemon unleashes a mass of flies, which create a cloud centred on its location with the Smoke (3) quality lasting 1d5 rounds.
+- **Clouds of Flies:** The Daemon unleashes a mass of flies, which create a cloud centred on its location with the [Smoke](../qualities/smoke-quality.md) (3) quality lasting 1d5 rounds.
 - **Foul Gases:** Noxious fumes spew forth from the Daemon; each character without the Daemonic or Machine trait who is within 10 metres of the Beast must make a Challenging (+0) Toughness test or be Stunned for 1d5 Rounds. ††Trail of Slime: Beasts of Nurgle leave a wake of disgusting slime wherever they crawl. Any character who walks through an area so defiled must make a Difficult (–10) Toughness test or suffer 1d10 Impact damage (ignoring armour and Toughness bonus) from the diseases in the rotting path.
 
 | Weapon | Class | Range | Damage | Pen | Special |
 |---|---|---|---|---|---|
-| Claws | Melee | — | 1d10+5 (R) | — | Toxic (3) |
-| Tentacles | Melee | 3m | 1d10+10 (I) | 0 | Corrosive, Flexible, Toxic (2) |
+| Claws | Melee | — | 1d10+5 (R) | — | [Toxic](../qualities/toxic-quality.md) (3) |
+| Tentacles | Melee | 3m | 1d10+10 (I) | 0 | [Corrosive](../qualities/corrosive-quality.md), [Flexible](../qualities/flexible-quality.md), [Toxic](../qualities/toxic-quality.md) (2) |
 
 _Source: DH2 Enemies Beyond, p. 119_
 

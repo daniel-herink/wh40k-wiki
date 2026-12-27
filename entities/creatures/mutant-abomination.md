@@ -53,8 +53,8 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| [Axe](../weapons/axe.md) | — | — | 1d10+5 R | — | — | — | Primitive, Unbalanced |
-| [stub revolver](../weapons/stub-revolver.md) | 30m | S/–/– | 1d10+3 I | 0 | 6 | 2 Full | AP 0, Reliable |
+| [Axe](../weapons/axe.md) | — | — | 1d10+5 R | — | — | — | [Primitive](../qualities/primitive-quality.md), [Unbalanced](../qualities/unbalanced-quality.md) |
+| [stub revolver](../weapons/stub-revolver.md) | 30m | S/–/– | 1d10+3 I | 0 | 6 | 2 Full | AP 0, [Reliable](../qualities/reliable-quality.md) |
 
 _Source: DH1 Core Rulebook, p. 343_
 
@@ -88,7 +88,7 @@ _Source: DH1 Core Rulebook, p. 343–344_
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Claws and Fangs | 1d10+4 | — | Primitive |
+| Claws and Fangs | 1d10+4 | — | [Primitive](../qualities/primitive-quality.md) |
 
 _Source: DH1 Shattered Hope, p. 25_
 

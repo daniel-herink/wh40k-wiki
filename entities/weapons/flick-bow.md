@@ -3,7 +3,7 @@ title: "Flick Bow"
 slug: flick-bow
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -17,7 +17,7 @@ class: ["Pistol"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 The Inquisitor's Handbook | 96 | official | Pistol | 15m | S/–/– | 1d10 R | 0 | 1 | Full | Primitive, Special | 1 kg | 30 | Scarce |
+| DH1 The Inquisitor's Handbook | 96 | official | Pistol | 15m | S/–/– | 1d10 R | 0 | 1 | Full | [Primitive](../qualities/primitive-quality.md), Special | 1 kg | 30 | Scarce |
 
 ## Description
 

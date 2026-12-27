@@ -3,7 +3,7 @@ title: "Chief Killick"
 slug: chief-killick
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [npc, people-of-the-imperium, line-dw]
 sources:
@@ -36,7 +36,7 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Special |
 |---|---|---|---|---|---|---|---|
-| Pair of Naval Pistols | Pistol | 20m | S/3/– | 1d10+4 I | 0 | 6 | Full, Tearing |
+| Pair of Naval Pistols | Pistol | 20m | S/3/– | 1d10+4 I | 0 | 6 | Full, [Tearing](../qualities/tearing-quality.md) |
 
 _Source: DW Ark of Lost Souls, p. 142_
 

@@ -42,7 +42,7 @@ sources:
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| Pincer Claw | Melee | 1d10+4 R | 3 | Tearing |
+| Pincer Claw | Melee | 1d10+4 R | 3 | [Tearing](../qualities/tearing-quality.md) |
 
 ### Special rules
 

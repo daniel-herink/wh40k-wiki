@@ -3,7 +3,7 @@ title: "Praesidium Protectiva"
 slug: praesidium-protectiva
 type: weapon
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [rt, dh2]
 tags: [weapon, line-rt, line-dh2]
 sources:
@@ -18,8 +18,8 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|
-| RT Faith and Coin | 90 | official | Melee | — | 1d10 E | 0 | Defensive, Power Field, Sanctified | 7 kg | Unique |
-| DH2 Enemies Within | 47 | official | Melee | – | 1d10 I | 0 | Defensive | 14 kg | Very Rare |
+| RT Faith and Coin | 90 | official | Melee | — | 1d10 E | 0 | [Defensive](../qualities/defensive-quality.md), [Power Field](../qualities/power-field-quality.md), [Sanctified](../qualities/sanctified-quality.md) | 7 kg | Unique |
+| DH2 Enemies Within | 47 | official | Melee | – | 1d10 I | 0 | [Defensive](../qualities/defensive-quality.md) | 14 kg | Very Rare |
 
 ## Description
 

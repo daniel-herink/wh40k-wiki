@@ -3,7 +3,7 @@ title: "Vycraft"
 slug: vycraft
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [npc, heretics-and-cultists, line-bc]
 sources:
@@ -47,6 +47,6 @@ sources:
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
 | [Plasma Pistol](../weapons/plasma-pistol.md) | Pistol | 40m | S/2/– | 1d10+7 E | 8 | 10 | 3 Full | — |
-| [Power Sword](../weapons/power-sword.md) | Melee | — | — | 1d10+9 E | 5 | — | — | Balanced, Power Field |
+| [Power Sword](../weapons/power-sword.md) | Melee | — | — | 1d10+9 E | 5 | — | — | [Balanced](../qualities/balanced-quality.md), [Power Field](../qualities/power-field-quality.md) |
 
 _Source: BC Game Master's Kit, p. 24_

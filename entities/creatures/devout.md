@@ -41,7 +41,7 @@ sources:
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| [Flail](../weapons/flail.md) | Melee | 1d10+5 (I) | 0 | Flexible, Primitive (8) |
+| [Flail](../weapons/flail.md) | Melee | 1d10+5 (I) | 0 | [Flexible](../qualities/flexible-quality.md), [Primitive](../qualities/primitive-quality.md) (8) |
 
 ### Special rules
 

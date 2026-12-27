@@ -3,7 +3,7 @@ title: "Fenksworld Pit Thing"
 slug: fenksworld-pit-thing
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dh1]
 tags: [creature, beasts-and-monsters, line-dh1]
 sources:
@@ -40,7 +40,7 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Bite or claws | 1d10+10 R | 3 | Primitive |
+| Bite or claws | 1d10+10 R | 3 | [Primitive](../qualities/primitive-quality.md) |
 
 _Includes Strength Bonus._
 

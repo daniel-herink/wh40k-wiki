@@ -36,8 +36,8 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Shock Pulse Claws | 1d10+1 E | 1 | Shocking |
-| [Rending Claws](../weapons/rending-claws.md) | 1d10+3 R | 3 | Tearing |
+| Shock Pulse Claws | 1d10+1 E | 1 | [Shocking](../qualities/shocking-quality.md) |
+| [Rending Claws](../weapons/rending-claws.md) | 1d10+3 R | 3 | [Tearing](../qualities/tearing-quality.md) |
 
 _Source: DH1 Book of Judgement, p. 74_
 

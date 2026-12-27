@@ -3,7 +3,7 @@ title: "Sanctus Hammer"
 slug: sanctus-hammer
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh2]
 tags: [weapon, line-dh2]
 sources:
@@ -17,7 +17,7 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|
-| DH2 Enemies Beyond | 43 | official | Melee | – | 2d10+6 E† | 4 | Balanced, Concussive (4), Daemonbane, Force, Power Field | 6 kg | Near Unique |
+| DH2 Enemies Beyond | 43 | official | Melee | – | 2d10+6 E† | 4 | [Balanced](../qualities/balanced-quality.md), [Concussive](../qualities/concussive-quality.md) (4), [Daemonbane](../qualities/daemonbane-quality.md), [Force](../qualities/force-quality.md), [Power Field](../qualities/power-field-quality.md) | 6 kg | Near Unique |
 
 ## Description
 

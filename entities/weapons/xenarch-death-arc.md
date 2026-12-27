@@ -3,7 +3,7 @@ title: "Xenarch Death-Arc"
 slug: xenarch-death-arc
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh1, dh2]
 tags: [weapon, line-dh1, line-dh2]
 sources:
@@ -18,8 +18,8 @@ class: ["Basic"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 The Radical's Handbook | 202 | official | Basic | 100m | S/3/6 | 1d10+3 E | 0 | 100 | Full | Inaccurate, Shocking | 10 kg | 2,750 | Very Rare |
-| DH2 Enemies Without | 53 | official | Basic | 100m | S/3/6 | 1d10+3 E | 0 | 90 | Full | Inaccurate, Shocking | 10 kg | — | Very Rare |
+| DH1 The Radical's Handbook | 202 | official | Basic | 100m | S/3/6 | 1d10+3 E | 0 | 100 | Full | [Inaccurate](../qualities/inaccurate-quality.md), [Shocking](../qualities/shocking-quality.md) | 10 kg | 2,750 | Very Rare |
+| DH2 Enemies Without | 53 | official | Basic | 100m | S/3/6 | 1d10+3 E | 0 | 90 | Full | [Inaccurate](../qualities/inaccurate-quality.md), [Shocking](../qualities/shocking-quality.md) | 10 kg | — | Very Rare |
 
 ## Description
 

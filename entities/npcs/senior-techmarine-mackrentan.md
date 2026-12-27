@@ -3,7 +3,7 @@ title: "Senior Techmarine MacKrentan"
 slug: senior-techmarine-mackrentan
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [npc, people-of-the-imperium, line-dw]
 sources:
@@ -39,8 +39,8 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Special |
 |---|---|---|---|---|---|---|
-| Master Crafted Barrage [Plasma Pistol](../weapons/plasma-pistol.md) | 40m | S/3/– | 1d10+7 E | 8 | 9 | Reliable, Volatile |
-| Astartes-Pattern Omnissian Axe | — | — | 2d10+18 E | 6 | — | Power Field, Unbalanced |
+| Master Crafted Barrage [Plasma Pistol](../weapons/plasma-pistol.md) | 40m | S/3/– | 1d10+7 E | 8 | 9 | [Reliable](../qualities/reliable-quality.md), [Volatile](../qualities/volatile-quality.md) |
+| Astartes-Pattern Omnissian Axe | — | — | 2d10+18 E | 6 | — | [Power Field](../qualities/power-field-quality.md), [Unbalanced](../qualities/unbalanced-quality.md) |
 | [Astartes Combat Knife](../weapons/astartes-combat-knife.md) | — | — | 1d10+14 R | 2 | — | — |
 
 _Source: DW Rising Tempest, p. 130_

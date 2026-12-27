@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 18
 
-**Armour:** Best Craftsmanship Dragon Scale Armour (All 9)
+**Armour:** [Best Craftsmanship](../qualities/craftsmanship.md) Dragon Scale Armour (All 9)
 
 **Total TB:** 5
 
@@ -38,10 +38,10 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| Ryza-pattern [Plasma Pistol](../weapons/plasma-pistol.md) | 30m | S/2/– | 1d10+6 E | 6 | 10 | 3 Full | Overheat |
-| Sollex-pattern Omnissian Axe | — | — | 2d10+10 E | 6 | — | — | Power Field, Unbalanced |
+| Ryza-pattern [Plasma Pistol](../weapons/plasma-pistol.md) | 30m | S/2/– | 1d10+6 E | 6 | 10 | 3 Full | [Overheat](../qualities/overheats-quality.md) |
+| Sollex-pattern Omnissian Axe | — | — | 2d10+10 E | 6 | — | — | [Power Field](../qualities/power-field-quality.md), [Unbalanced](../qualities/unbalanced-quality.md) |
 | mechadendrite-mounted Hellpistol | 35m | S/2/– | 1d10+4 E | 7 | 30 | 2 Full | — |
-| mechadendrite-mounted [chainsword](../weapons/chainsword.md) | — | — | 1d10+8 R | 2 | — | — | Balanced, Tearing |
+| mechadendrite-mounted [chainsword](../weapons/chainsword.md) | — | — | 1d10+8 R | 2 | — | — | [Balanced](../qualities/balanced-quality.md), [Tearing](../qualities/tearing-quality.md) |
 
 _Source: RT Hostile Acquisitions, p. 87_
 

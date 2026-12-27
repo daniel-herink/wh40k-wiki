@@ -56,8 +56,8 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Great axe | 2d10+5 R | 4 | Unwieldy |
-| Claws and teeth | 1d10+5 R | — | Primitive, Tearing, Warp |
+| Great axe | 2d10+5 R | 4 | [Unwieldy](../qualities/unwieldy-quality.md) |
+| Claws and teeth | 1d10+5 R | — | [Primitive](../qualities/primitive-quality.md), [Tearing](../qualities/tearing-quality.md), Warp |
 
 #### Special rules
 
@@ -93,7 +93,7 @@ _Source: DH1 Core Rulebook, p. 352_
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| [Hellblades](../weapons/hellblade.md) | 1d10+12 R | — | Balanced, Warp Weapon |
+| [Hellblades](../weapons/hellblade.md) | 1d10+12 R | — | [Balanced](../qualities/balanced-quality.md), [Warp Weapon](../qualities/warp-weapon-quality.md) |
 | Claws | 1d10+10 R | 2 | — |
 
 #### Special rules
@@ -144,7 +144,7 @@ _Source: DW Mark of the Xenos, p. 110_
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| [Hellblade](../weapons/hellblade.md) | 1d10+13 R | 10 | Balanced, Power Field, Special |
+| [Hellblade](../weapons/hellblade.md) | 1d10+13 R | 10 | [Balanced](../qualities/balanced-quality.md), [Power Field](../qualities/power-field-quality.md), Special |
 
 #### Special rules
 
@@ -186,7 +186,7 @@ _Source: BC Core Rulebook, p. 352–353_
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| [Hellblade](../weapons/hellblade.md) | Melee | 1d10+15 R | 10 | Balanced, Power Field, Special |
+| [Hellblade](../weapons/hellblade.md) | Melee | 1d10+15 R | 10 | [Balanced](../qualities/balanced-quality.md), [Power Field](../qualities/power-field-quality.md), Special |
 
 #### Special rules
 
@@ -233,7 +233,7 @@ _Source: OW Core Rulebook, p. 355_
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| [Hellblade](../weapons/hellblade.md) | Melee | 1d10+16 (R) | 10 | Balanced, Power Field |
+| [Hellblade](../weapons/hellblade.md) | Melee | 1d10+16 (R) | 10 | [Balanced](../qualities/balanced-quality.md), [Power Field](../qualities/power-field-quality.md) |
 
 #### Special rules
 

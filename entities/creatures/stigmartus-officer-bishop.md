@@ -3,7 +3,7 @@ title: "Stigmartus Officer-Bishop"
 slug: stigmartus-officer-bishop
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [creature, heretics-and-cultists, line-dw]
 sources:
@@ -36,9 +36,9 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| Samech Pattern [Chainsword](../weapons/chainsword.md) | — | — | 1d10+6 R | 4 | — | — | Razor Sharp, Tearing |
-| Compact [Laspistol](../weapons/laspistol.md) | 15 | S/–/– | 1d10+1 E | — | 15 | Full | Reliable |
-| Stigmartus Officer’s Lash | 3m | — | 1d5+6 R | 0 | — | — | Flexible, Tearing, Primitive |
+| Samech Pattern [Chainsword](../weapons/chainsword.md) | — | — | 1d10+6 R | 4 | — | — | [Razor Sharp](../qualities/razor-sharp-quality.md), [Tearing](../qualities/tearing-quality.md) |
+| Compact [Laspistol](../weapons/laspistol.md) | 15 | S/–/– | 1d10+1 E | — | 15 | Full | [Reliable](../qualities/reliable-quality.md) |
+| Stigmartus Officer’s Lash | 3m | — | 1d5+6 R | 0 | — | — | [Flexible](../qualities/flexible-quality.md), [Tearing](../qualities/tearing-quality.md), [Primitive](../qualities/primitive-quality.md) |
 
 ### Special rules
 

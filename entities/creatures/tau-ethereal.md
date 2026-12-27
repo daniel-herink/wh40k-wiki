@@ -3,7 +3,7 @@ title: "Tau Ethereal"
 slug: tau-ethereal
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [creature, tau-empire, line-dw]
 sources:
@@ -40,8 +40,8 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Staff of office | 1d10+3 I | — | Balanced, requires two hands |
-| Honour Blade | 1d10+3 R | 2 | Balanced, requires two hands |
+| Staff of office | 1d10+3 I | — | [Balanced](../qualities/balanced-quality.md), requires two hands |
+| Honour Blade | 1d10+3 R | 2 | [Balanced](../qualities/balanced-quality.md), requires two hands |
 
 ### Special rules
 

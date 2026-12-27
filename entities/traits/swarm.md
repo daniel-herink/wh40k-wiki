@@ -3,7 +3,7 @@ title: "Swarm"
 slug: swarm
 type: trait
 created: 2026-12-22
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [rt, bc]
 tags: [trait, creature-trait, line-rt, line-bc]
 sources:
@@ -27,7 +27,7 @@ sources:
 Some creatures move in ravenous, overwhelming swarms, washing over and devouring everything in their wake as an inexorable tide of countless tiny maws. A creature with the Swarm Trait is different from a normal creature in the following ways:
 
 - A mass of creatures with this Trait are treated as a single creature for all intents and purposes in combat.
-- A creature with the Swarm Trait reduces all Damage it would suffer from attacks without the Blast, Flame, or Scatter Quality by half.
+- A creature with the Swarm Trait reduces all Damage it would suffer from attacks without the [Blast](../qualities/blast-quality.md), [Flame](../qualities/flame-quality.md), or [Scatter](../qualities/scatter-quality.md) Quality by half.
 - A creature with the Swarm Trait cannot be Knocked Down, Grappled, or Pinned.
 - A creature with the Swarm Trait can “pour” through small openings its Size Trait would not normally allow at the Game Master’s discretion.
 - A creature with the Swarm Trait cannot Jump.
@@ -38,12 +38,12 @@ _Source: RT Faith and Coin, p. 143_
 
 ### Rogue Trader – Shedding Light
 
-While some creatures are too small to do much on their own, Swarms of them can overwhelm their opponents via sheer weight of numbers. A Swarm is often a mass of Miniscule or Puny creatures. Any attack from a weapon that does not have the Blast, Flame, Spray, or Scatter Quality only inflicts half Damage to a creature with this Trait, and these creatures cannot be Grappled, Knocked Down, or Pinned. A Swarm creature can pour through suitable small openings, such as ducts, vents, and the like, but cannot Jump. A Swarm creature is destroyed once all its Wounds are lost.
+While some creatures are too small to do much on their own, Swarms of them can overwhelm their opponents via sheer weight of numbers. A Swarm is often a mass of Miniscule or Puny creatures. Any attack from a weapon that does not have the [Blast](../qualities/blast-quality.md), [Flame](../qualities/flame-quality.md), [Spray](../qualities/spray-quality.md), or [Scatter](../qualities/scatter-quality.md) Quality only inflicts half Damage to a creature with this Trait, and these creatures cannot be Grappled, Knocked Down, or Pinned. A Swarm creature can pour through suitable small openings, such as ducts, vents, and the like, but cannot Jump. A Swarm creature is destroyed once all its Wounds are lost.
 
 _Source: RT Shedding Light, p. 20_
 
 ### Black Crusade
 
-Too small to do much on their own, swarms overwhelm their opponents via sheer weight of numbers. A swarm is often a mass of Miniscule or Puny creatures. Any attack from a weapon that does not either have the Blast, Flame, Spray, or Scatter Qualities only inflicts half Damage. In most circumstances, a swarm creature cannot be Grappled, Knocked Down, or Pinned, and the swarm may “pour” through suitable small openings such as ducts, vents, and the like, but they may not Jump. The swarm is counted as being destroyed once all its Wounds are lost. The swarm’s attacks have a variable Penetration value (roll each time an attack lands), representing its ability to engulf their victims and attack vulnerable areas.
+Too small to do much on their own, swarms overwhelm their opponents via sheer weight of numbers. A swarm is often a mass of Miniscule or Puny creatures. Any attack from a weapon that does not either have the [Blast](../qualities/blast-quality.md), [Flame](../qualities/flame-quality.md), [Spray](../qualities/spray-quality.md), or [Scatter](../qualities/scatter-quality.md) Qualities only inflicts half Damage. In most circumstances, a swarm creature cannot be Grappled, Knocked Down, or Pinned, and the swarm may “pour” through suitable small openings such as ducts, vents, and the like, but they may not Jump. The swarm is counted as being destroyed once all its Wounds are lost. The swarm’s attacks have a variable Penetration value (roll each time an attack lands), representing its ability to engulf their victims and attack vulnerable areas.
 
 _Source: BC Core Rulebook, p. 144_

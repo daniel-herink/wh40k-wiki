@@ -3,7 +3,7 @@ title: "Warpsmith Arkturian"
 slug: warpsmith-arkturian
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [ow]
 tags: [npc, chaos-space-marines, line-ow]
 sources:
@@ -40,11 +40,11 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| Legion power axe | Melee | — | — | 1d10+18 E | 7 | — | — | Power Field, Unbalanced |
-| Legion [bolt pistol](../weapons/bolt-pistol.md) | Pistol | 30m | S/2/– | 1d10+9 X | 4 | 8 | Full | Tearing |
-| mechatendril blades and claws | Melee | — | — | 1d10+8 R | 3 | — | — | Flexible, Tearing |
-| mechatendril [meltagun](../weapons/meltagun.md) | Basic | 20m | S/–/– | 2d10+13 E | 12 | — | — | Melta |
-| mechatendril [flamer](../weapons/flamer.md) | Basic | 20m | S/–/– | 1d10+9 E | 4 | — | — | Flame, Spray |
+| Legion power axe | Melee | — | — | 1d10+18 E | 7 | — | — | [Power Field](../qualities/power-field-quality.md), [Unbalanced](../qualities/unbalanced-quality.md) |
+| Legion [bolt pistol](../weapons/bolt-pistol.md) | Pistol | 30m | S/2/– | 1d10+9 X | 4 | 8 | Full | [Tearing](../qualities/tearing-quality.md) |
+| mechatendril blades and claws | Melee | — | — | 1d10+8 R | 3 | — | — | [Flexible](../qualities/flexible-quality.md), [Tearing](../qualities/tearing-quality.md) |
+| mechatendril [meltagun](../weapons/meltagun.md) | Basic | 20m | S/–/– | 2d10+13 E | 12 | — | — | [Melta](../qualities/melta-quality.md) |
+| mechatendril [flamer](../weapons/flamer.md) | Basic | 20m | S/–/– | 1d10+9 E | 4 | — | — | [Flame](../qualities/flame-quality.md), [Spray](../qualities/spray-quality.md) |
 
 ### Special rules
 

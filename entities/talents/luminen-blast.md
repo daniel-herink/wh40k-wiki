@@ -3,7 +3,7 @@ title: "Luminen Blast"
 slug: luminen-blast
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-26
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [talent, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -44,13 +44,13 @@ _Source: RT Core Rulebook, p. 102_
 
 ### Deathwatch
 
-The Omnissiah has blessed the character with augmetic conduits that parallel the bones of his arms. By reciting the proper litany, the character can channel the energy stored in his Potentia Coil down these channels and direct it at enemies. Success on a Ballistic Skill Test allows the character to direct this energy against a single target within 10 metres. The target takes 1d10 plus the character’s Willpower Bonus of Energy Damage with the Shocking Quality. The character must pass a Toughness Test when he uses this ability or gain a level of Fatigue. Talent Use: Half Action Attack
+The Omnissiah has blessed the character with augmetic conduits that parallel the bones of his arms. By reciting the proper litany, the character can channel the energy stored in his Potentia Coil down these channels and direct it at enemies. Success on a Ballistic Skill Test allows the character to direct this energy against a single target within 10 metres. The target takes 1d10 plus the character’s Willpower Bonus of Energy Damage with the [Shocking](../qualities/shocking-quality.md) Quality. The character must pass a Toughness Test when he uses this ability or gain a level of Fatigue. Talent Use: Half Action Attack
 
 _Source: DW Core Rulebook, p. 122_
 
 ### Black Crusade
 
-The energies charged in the Heretic’s Luminen Capacitors can be expelled in a ranged attack with a Ballistic Skill Test directing this energy against a single target within 10 metres inflicting 1d10 plus twice the character’s Willpower Bonus in Energy Damage with Pen 2 and the Shocking and Blast (X) Quality. X equals any value between 1 and the Heretic’s Intelligence Bonus, chosen by the Heretic at the time of firing. The attack uses a Half Action to accomplish (counting as a Single Attack Action) and the character must pass a Toughness Test when he uses this ability or gain a level of Fatigue.
+The energies charged in the Heretic’s Luminen Capacitors can be expelled in a ranged attack with a Ballistic Skill Test directing this energy against a single target within 10 metres inflicting 1d10 plus twice the character’s Willpower Bonus in Energy Damage with Pen 2 and the [Shocking](../qualities/shocking-quality.md) and [Blast](../qualities/blast-quality.md) (X) Quality. X equals any value between 1 and the Heretic’s Intelligence Bonus, chosen by the Heretic at the time of firing. The attack uses a Half Action to accomplish (counting as a Single Attack Action) and the character must pass a Toughness Test when he uses this ability or gain a level of Fatigue.
 
 _Source: BC Core Rulebook, p. 128_
 
@@ -62,6 +62,6 @@ _Source: OW Core Rulebook, p. 148_
 
 ### Dark Heresy (2nd ed.)
 
-The energies charged in the Acolyte’s Luminen Capacitors can be expelled in a ranged attack. The character always counts as being equipped with a Pistol weapon with a 10m range. This can only be used in single shot mode, and deals 1d10 plus twice his Willpower bonus in Energy damage, with Pen 0 and the Shocking quality. The character always counts as having Weapon Training for this weapon and after making an attack with it, he must pass a Toughness test or suffer 1 level of Fatigue.
+The energies charged in the Acolyte’s Luminen Capacitors can be expelled in a ranged attack. The character always counts as being equipped with a Pistol weapon with a 10m range. This can only be used in single shot mode, and deals 1d10 plus twice his Willpower bonus in Energy damage, with Pen 0 and the [Shocking](../qualities/shocking-quality.md) quality. The character always counts as having Weapon Training for this weapon and after making an attack with it, he must pass a Toughness test or suffer 1 level of Fatigue.
 
 _Source: DH2 Core Rulebook, p. 130_

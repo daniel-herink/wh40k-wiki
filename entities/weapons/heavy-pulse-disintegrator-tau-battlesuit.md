@@ -22,7 +22,7 @@ class: ["Riptide", "\u2013"]
 | Source | Page | Authority | Mode | Class | Range | RoF | Dam | Pen | Special | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|
 | RT Fear and Loathing 1.5.2 (as “Heavy Pulse Disintegrator”) | 81 | fan | – | Riptide | 80m | -/-/4 | 1d10+20 | 12 | – | Near Unique |
-| RT Fear and Loathing 1.5.2 (as “Heavy Pulse Disintegrator”) | 81 | fan | Novacharge | – | 80m | -/-/4 | 1d10+20 | 12 | Overheats, Storm, Tearing | – |
+| RT Fear and Loathing 1.5.2 (as “Heavy Pulse Disintegrator”) | 81 | fan | Novacharge | – | 80m | -/-/4 | 1d10+20 | 12 | [Overheats](../qualities/overheats-quality.md), [Storm](../qualities/storm-quality.md), [Tearing](../qualities/tearing-quality.md) | – |
 
 ## Mounted on
 

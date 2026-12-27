@@ -34,7 +34,7 @@ sources:
 |---|---|---|---|---|---|---|---|---|---|
 | Burst cannons | Driver-operated | Front | 60m | –/–/10 | 2d10+2 E | 4 | 500 | — | — |
 | Armour Piercing Round † | Turret | — | 500m | S/–/– | 3d10+30 | 15 | 30 | 5 Full | — |
-| Submunition Round † | Turret | — | 500m | S/–/– | 2d10+5 | 5 | 30 | 5 Full | Blast (6) |
+| Submunition Round † | Turret | — | 500m | S/–/– | 2d10+5 | 5 | 30 | 5 Full | [Blast](../qualities/blast-quality.md) (6) |
 
 † Turret-mounted Railgun (choose one of the following every round).
 

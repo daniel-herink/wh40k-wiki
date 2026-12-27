@@ -20,7 +20,7 @@ class: ["Basic", "Crisis", "Heavy"]
 
 | Source | Page | Authority | Mode | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT Tau Character Guide (as “Missile Pod”) | 36 | official | — | Heavy | 200m | S/–/3 | 2d10+4 X | 6 | 36 | 2 Full | Blast (2) | 25 kg | Extremely Rare |
+| RT Tau Character Guide (as “Missile Pod”) | 36 | official | — | Heavy | 200m | S/–/3 | 2d10+4 X | 6 | 36 | 2 Full | [Blast](../qualities/blast-quality.md) (2) | 25 kg | Extremely Rare |
 | DW Core Rulebook (as “Missile Pod”) | 367 | official | — | Basic | 90m | S/2/– | 2d10+6 X | 5 | — | — | Mounted | — | — |
 | RT Fear and Loathing 1.5.2 (as “Missile Pod”) | 81 | fan | – | Crisis | 90m | S/2/- | 3d10+8X | 6 | — | — | – | — | Extremely Rare |
 

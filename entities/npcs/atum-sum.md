@@ -3,7 +3,7 @@ title: "Atum Sum"
 slug: atum-sum
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [npc, chaos-space-marines, line-dw]
 sources:
@@ -40,7 +40,7 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| [Astartes Bolt Pistol](../weapons/astartes-bolt-pistol.md) | 30m | S/3/– | 2d10+5 X | 5 | 12 | Full | Tearing |
+| [Astartes Bolt Pistol](../weapons/astartes-bolt-pistol.md) | 30m | S/3/– | 2d10+5 X | 5 | 12 | Full | [Tearing](../qualities/tearing-quality.md) |
 | [Force Staff](../weapons/force-staff.md) | — | — | 1d10+10 R | 5 | — | — | Special |
 
 ### Special rules

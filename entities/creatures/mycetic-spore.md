@@ -3,7 +3,7 @@ title: "Mycetic Spore"
 slug: mycetic-spore
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [creature, tyranids, line-dw]
 sources:
@@ -38,7 +38,7 @@ sources:
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
 | [Lash whip](../weapons/lash-whip.md) | — | — | 1d10+15 R | 3 | — | — | — |
-| Ripper tentacles | 10m | –/–/10 | 1d10+6 R | 0 | N/A | — | Living Ammunition, Tearing |
+| Ripper tentacles | 10m | –/–/10 | 1d10+6 R | 0 | N/A | — | [Living Ammunition](../qualities/living-ammunition-quality.md), [Tearing](../qualities/tearing-quality.md) |
 
 ### Special rules
 

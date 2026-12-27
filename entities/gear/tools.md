@@ -460,19 +460,19 @@ _Source: RT Core Rulebook, p. 144_
 
 #### Black Crusade
 
-The standard Imperial detection device, these are used to detect energy emissions, motion, biological life-signs, and other information. A character using an auspex gains a +20 bonus to Awareness Tests and may make a Tech-Use test to use it to spot things not normally possible to human senses such as invisible gases, nearby signs of life, non-visible radiation, or other things as specified. The standard range for an Auspex is 50m, though walls more than 50cm thick and certain shielding materials can block the scanner. Good Craftsmanship models increase the bonus to +30, but Poor Craftsmanship models can only penetrate 20cm of material.
+The standard Imperial detection device, these are used to detect energy emissions, motion, biological life-signs, and other information. A character using an auspex gains a +20 bonus to Awareness Tests and may make a Tech-Use test to use it to spot things not normally possible to human senses such as invisible gases, nearby signs of life, non-visible radiation, or other things as specified. The standard range for an Auspex is 50m, though walls more than 50cm thick and certain shielding materials can block the scanner. [Good Craftsmanship](../qualities/craftsmanship.md) models increase the bonus to +30, but Poor Craftsmanship models can only penetrate 20cm of material.
 
 _Source: BC Core Rulebook, p. 185_
 
 #### Only War
 
-The standard Imperial detection device, these are used to detect energy emissions, motion, biological life-signs, and other information. A character using an auspex gains a +20 bonus to Awareness Tests and may make a Tech-Use Test to use it to spot things not normally possible with human senses, such as invisible gases, nearby signs of life, non-visible radiation, or other things as appropriate. The standard range for an auspex is 50m, though walls more than 50cm thick and certain shielding materials can block the scanner. Good Craftsmanship models increase the bonus to +30, but Poor Craftsmanship models can only penetrate 20cm of material.
+The standard Imperial detection device, these are used to detect energy emissions, motion, biological life-signs, and other information. A character using an auspex gains a +20 bonus to Awareness Tests and may make a Tech-Use Test to use it to spot things not normally possible with human senses, such as invisible gases, nearby signs of life, non-visible radiation, or other things as appropriate. The standard range for an auspex is 50m, though walls more than 50cm thick and certain shielding materials can block the scanner. [Good Craftsmanship](../qualities/craftsmanship.md) models increase the bonus to +30, but Poor Craftsmanship models can only penetrate 20cm of material.
 
 _Source: OW Core Rulebook, p. 201_
 
 #### Dark Heresy (2nd ed.)
 
-These standard Imperial detection devices are used to reveal energy emissions, motion, life-signs, and other information. A character using an auspex gains a +20 bonus to Awareness tests. Once per round, as a Free Action, a character with one may make a Tech-Use test to spot things not normally visible to human senses, such as invisible gases, nearby signs of life, non-visible radiation, or other things as appropriate. The standard range is 50m, though walls more than 50cm thick and certain shielding materials can block a scanner. Good craftsmanship models increase the bonus to +30, but Poor models an only penetrate 20cm of material.
+These standard Imperial detection devices are used to reveal energy emissions, motion, life-signs, and other information. A character using an auspex gains a +20 bonus to Awareness tests. Once per round, as a Free Action, a character with one may make a Tech-Use test to spot things not normally visible to human senses, such as invisible gases, nearby signs of life, non-visible radiation, or other things as appropriate. The standard range is 50m, though walls more than 50cm thick and certain shielding materials can block a scanner. [Good craftsmanship](../qualities/craftsmanship.md) models increase the bonus to +30, but Poor models an only penetrate 20cm of material.
 
 _Source: DH2 Core Rulebook, p. 176_
 
@@ -525,7 +525,7 @@ _Source: DW Rites of Battle, p. 145_
 
 ### Description
 
-An invaluable tool for anyone who seeks to capture the great beasts and xenos monstrosities that exist on worlds across the Imperium, the most common cages are simple constructions of sturdy metal bars. More advanced versions tend to be fitted with potent shock generators or be reinforced with adamantium plating. The finest examples lack bars altogether, instead using stasis fields to contain dangerous creatures. These cages come in a variety of sizes, sufficient to contain many different creatures. Poor Craftsmanship cages, while suffering no mechanical defects, may break open at inopportune times due to shoddy construction. Good Craftsmanship cages are fitted with shock generators and adamantium bars, while the Best Craftsmanship versions use stasis fields to contain the creatures, freezing them in time and making them invulnerable to harm until the field is deactivated.
+An invaluable tool for anyone who seeks to capture the great beasts and xenos monstrosities that exist on worlds across the Imperium, the most common cages are simple constructions of sturdy metal bars. More advanced versions tend to be fitted with potent shock generators or be reinforced with adamantium plating. The finest examples lack bars altogether, instead using stasis fields to contain dangerous creatures. These cages come in a variety of sizes, sufficient to contain many different creatures. [Poor Craftsmanship](../qualities/craftsmanship.md) cages, while suffering no mechanical defects, may break open at inopportune times due to shoddy construction. Good Craftsmanship cages are fitted with shock generators and adamantium bars, while the Best Craftsmanship versions use stasis fields to contain the creatures, freezing them in time and making them invulnerable to harm until the field is deactivated.
 
 _Source: RT Hostile Acquisitions, p. 66 (described under “Beast Cages”)_
 
@@ -537,7 +537,7 @@ _Source: RT Hostile Acquisitions, p. 66 (described under “Beast Cages”)_
 
 ### Description
 
-An invaluable tool for anyone who seeks to capture the great beasts and xenos monstrosities that exist on worlds across the Imperium, the most common cages are simple constructions of sturdy metal bars. More advanced versions tend to be fitted with potent shock generators or be reinforced with adamantium plating. The finest examples lack bars altogether, instead using stasis fields to contain dangerous creatures. These cages come in a variety of sizes, sufficient to contain many different creatures. Poor Craftsmanship cages, while suffering no mechanical defects, may break open at inopportune times due to shoddy construction. Good Craftsmanship cages are fitted with shock generators and adamantium bars, while the Best Craftsmanship versions use stasis fields to contain the creatures, freezing them in time and making them invulnerable to harm until the field is deactivated.
+An invaluable tool for anyone who seeks to capture the great beasts and xenos monstrosities that exist on worlds across the Imperium, the most common cages are simple constructions of sturdy metal bars. More advanced versions tend to be fitted with potent shock generators or be reinforced with adamantium plating. The finest examples lack bars altogether, instead using stasis fields to contain dangerous creatures. These cages come in a variety of sizes, sufficient to contain many different creatures. [Poor Craftsmanship](../qualities/craftsmanship.md) cages, while suffering no mechanical defects, may break open at inopportune times due to shoddy construction. Good Craftsmanship cages are fitted with shock generators and adamantium bars, while the Best Craftsmanship versions use stasis fields to contain the creatures, freezing them in time and making them invulnerable to harm until the field is deactivated.
 
 _Source: RT Hostile Acquisitions, p. 66 (described under “Beast Cages”)_
 
@@ -549,7 +549,7 @@ _Source: RT Hostile Acquisitions, p. 66 (described under “Beast Cages”)_
 
 ### Description
 
-An invaluable tool for anyone who seeks to capture the great beasts and xenos monstrosities that exist on worlds across the Imperium, the most common cages are simple constructions of sturdy metal bars. More advanced versions tend to be fitted with potent shock generators or be reinforced with adamantium plating. The finest examples lack bars altogether, instead using stasis fields to contain dangerous creatures. These cages come in a variety of sizes, sufficient to contain many different creatures. Poor Craftsmanship cages, while suffering no mechanical defects, may break open at inopportune times due to shoddy construction. Good Craftsmanship cages are fitted with shock generators and adamantium bars, while the Best Craftsmanship versions use stasis fields to contain the creatures, freezing them in time and making them invulnerable to harm until the field is deactivated.
+An invaluable tool for anyone who seeks to capture the great beasts and xenos monstrosities that exist on worlds across the Imperium, the most common cages are simple constructions of sturdy metal bars. More advanced versions tend to be fitted with potent shock generators or be reinforced with adamantium plating. The finest examples lack bars altogether, instead using stasis fields to contain dangerous creatures. These cages come in a variety of sizes, sufficient to contain many different creatures. [Poor Craftsmanship](../qualities/craftsmanship.md) cages, while suffering no mechanical defects, may break open at inopportune times due to shoddy construction. Good Craftsmanship cages are fitted with shock generators and adamantium bars, while the Best Craftsmanship versions use stasis fields to contain the creatures, freezing them in time and making them invulnerable to harm until the field is deactivated.
 
 _Source: RT Hostile Acquisitions, p. 66 (described under “Beast Cages”)_
 
@@ -561,7 +561,7 @@ _Source: RT Hostile Acquisitions, p. 66 (described under “Beast Cages”)_
 
 ### Description
 
-An invaluable tool for anyone who seeks to capture the great beasts and xenos monstrosities that exist on worlds across the Imperium, the most common cages are simple constructions of sturdy metal bars. More advanced versions tend to be fitted with potent shock generators or be reinforced with adamantium plating. The finest examples lack bars altogether, instead using stasis fields to contain dangerous creatures. These cages come in a variety of sizes, sufficient to contain many different creatures. Poor Craftsmanship cages, while suffering no mechanical defects, may break open at inopportune times due to shoddy construction. Good Craftsmanship cages are fitted with shock generators and adamantium bars, while the Best Craftsmanship versions use stasis fields to contain the creatures, freezing them in time and making them invulnerable to harm until the field is deactivated.
+An invaluable tool for anyone who seeks to capture the great beasts and xenos monstrosities that exist on worlds across the Imperium, the most common cages are simple constructions of sturdy metal bars. More advanced versions tend to be fitted with potent shock generators or be reinforced with adamantium plating. The finest examples lack bars altogether, instead using stasis fields to contain dangerous creatures. These cages come in a variety of sizes, sufficient to contain many different creatures. [Poor Craftsmanship](../qualities/craftsmanship.md) cages, while suffering no mechanical defects, may break open at inopportune times due to shoddy construction. Good Craftsmanship cages are fitted with shock generators and adamantium bars, while the Best Craftsmanship versions use stasis fields to contain the creatures, freezing them in time and making them invulnerable to harm until the field is deactivated.
 
 _Source: RT Hostile Acquisitions, p. 66 (described under “Beast Cages”)_
 
@@ -609,7 +609,7 @@ _Source: DH1 The Inquisitor's Handbook, p. 153 (described under “Beetle Tent�
 
 ### Description
 
-The hand is a frequent choice among Techmarines and other Adeptus Astartes who voluntarily give a part of themselves over to the Omnissiah. Common craftsmanship bionic hands function identically to the replaced appendage. Those of Exceptional craftsmanship provide the same +10 bonus to fine manipulation Tests as a bionic arm, but not the Strength bonus.
+The hand is a frequent choice among Techmarines and other Adeptus Astartes who voluntarily give a part of themselves over to the Omnissiah. [Common craftsmanship](../qualities/craftsmanship.md) bionic hands function identically to the replaced appendage. Those of Exceptional craftsmanship provide the same +10 bonus to fine manipulation Tests as a bionic arm, but not the Strength bonus.
 
 _Source: DW Rites of Battle, p. 147_
 
@@ -628,7 +628,7 @@ _Source: DH1 The Inquisitor's Handbook, p. 191 (described under “Blessed Ammun
 
 #### Rogue Trader
 
-The prayers and blessings of those with true faith in the Emperor of Mankind, coupled with the ancient lore of Ecclesiastic alchemistry, can turn mere mundane bullets into sacred rounds capable of harming the foul denizens of the Warp. Some rounds are forged from relics of ancient saints, tempered in the spilt blood of martyrs, or wrought with prayers to the Emperor to banish His foes. Effects: Blessed ammunition grants any weapon that fires it the Sanctified Quality. Used With: Any ranged weapon that has ammunition that can be consecrated.
+The prayers and blessings of those with true faith in the Emperor of Mankind, coupled with the ancient lore of Ecclesiastic alchemistry, can turn mere mundane bullets into sacred rounds capable of harming the foul denizens of the Warp. Some rounds are forged from relics of ancient saints, tempered in the spilt blood of martyrs, or wrought with prayers to the Emperor to banish His foes. Effects: Blessed ammunition grants any weapon that fires it the [Sanctified](../qualities/sanctified-quality.md) Quality. Used With: Any ranged weapon that has ammunition that can be consecrated.
 
 _Source: RT Faith and Coin, p. 93_
 
@@ -676,7 +676,7 @@ _Source: RT Core Rulebook, p. 145_
 
 ### Description
 
-While the construction of the Calixian Infantryman’s Portable Communications Transcription Device varies greatly from planet to planet, its function is vital. Every Guardsman tithed from a world within the Calixis Sector is expected to have a rudimentary understanding of its operating procedures so that he may communicate when Vox-operators are not available. Typically a gripped cylinder with a reservoir or staining liquid, the device has also been manufactured successfully on primitive worlds such as Iocanthos using soft breaking metal or fissionable residue encased in a strain resistant substance, usually milled on site. When a staining liquid is used, it can be manufactured from a variety of substances found throughout the Calixis Sector including, but not limited to, flora/fauna compression, animal excretion harvesting, or synthetic means. This source can often affect the hue of the staining liquid. The “por-com,” as many Scintillan regiments have come to call it, is typically issued with locally rendered Calixian Infantryman’s Portable Communications Notation Devices. These can be harvested from fauna rendering processes or created synthetically. A Poor Craftsmanship Calixian Infantryman’s Portable Communications Transcription Device is unreliable. Whenever a Guardsman wishes to make use of one, he must roll 1d10,; on a 1 or 2, the device fails to function. An Ordinary (+10) Tech-Use Test will allow the Guardsman to perform the Drusian Litany of Gesticulation, calling on the power Saint Drusus to restore the device to working order. A Best Craftsmanship Calixian Infantryman’s Portable Communications Transcription Device functions even in locations without gravity and has multiple reservoirs that hold different pigments of staining liquid.
+While the construction of the Calixian Infantryman’s Portable Communications Transcription Device varies greatly from planet to planet, its function is vital. Every Guardsman tithed from a world within the Calixis Sector is expected to have a rudimentary understanding of its operating procedures so that he may communicate when Vox-operators are not available. Typically a gripped cylinder with a reservoir or staining liquid, the device has also been manufactured successfully on primitive worlds such as Iocanthos using soft breaking metal or fissionable residue encased in a strain resistant substance, usually milled on site. When a staining liquid is used, it can be manufactured from a variety of substances found throughout the Calixis Sector including, but not limited to, flora/fauna compression, animal excretion harvesting, or synthetic means. This source can often affect the hue of the staining liquid. The “por-com,” as many Scintillan regiments have come to call it, is typically issued with locally rendered Calixian Infantryman’s Portable Communications Notation Devices. These can be harvested from fauna rendering processes or created synthetically. A [Poor Craftsmanship](../qualities/craftsmanship.md) Calixian Infantryman’s Portable Communications Transcription Device is unreliable. Whenever a Guardsman wishes to make use of one, he must roll 1d10,; on a 1 or 2, the device fails to function. An Ordinary (+10) Tech-Use Test will allow the Guardsman to perform the Drusian Litany of Gesticulation, calling on the power Saint Drusus to restore the device to working order. A Best Craftsmanship Calixian Infantryman’s Portable Communications Transcription Device functions even in locations without gravity and has multiple reservoirs that hold different pigments of staining liquid.
 
 _Source: OW Core Rulebook, p. 201 (described under “Calixian Infantryman’s Portable Communications Transcription Device”)_
 
@@ -731,7 +731,7 @@ _Source: DW Core Rulebook, p. 175_
 
 #### Black Crusade
 
-Heretics often operate far from their normal locals, and cartographs are essential in allowing them to know exactly where they are so that their operations can unfold smoothly. Poor Craftsmanship models are no more than maps loaded onto a graphical data-slate, while advanced models can store entire worlds in multi-level modes and even link with orbital satellites to provide exact current location and heading. A standard Cartograph grants +5 to Navigation (Surface) Tests, while Good Craftsmanship versions grant +10.
+Heretics often operate far from their normal locals, and cartographs are essential in allowing them to know exactly where they are so that their operations can unfold smoothly. [Poor Craftsmanship](../qualities/craftsmanship.md) models are no more than maps loaded onto a graphical data-slate, while advanced models can store entire worlds in multi-level modes and even link with orbital satellites to provide exact current location and heading. A standard Cartograph grants +5 to Navigation (Surface) Tests, while Good Craftsmanship versions grant +10.
 
 _Source: BC Core Rulebook, p. 185_
 
@@ -1018,7 +1018,7 @@ _Source: OW Core Rulebook, p. 202_
 
 ### Description
 
-These kits are filled with all manners of supplies and materials for crafting explosives, including timers such as detcord and det-tape along sensory systems to trigger the explosion. In the hands of an expert, there are few Imperial installations that can withstand what such a kit can produce. Each kit includes supplies for five demolition charges, five binary charges, 100 meters of det-cord that burns at a rate of one metre per 10 seconds, and five simple pressure-release detonators. Good Craftsmanship kits include variable burn det-cord and advanced detonators that can trigger from motion or thermal imaging.
+These kits are filled with all manners of supplies and materials for crafting explosives, including timers such as detcord and det-tape along sensory systems to trigger the explosion. In the hands of an expert, there are few Imperial installations that can withstand what such a kit can produce. Each kit includes supplies for five demolition charges, five binary charges, 100 meters of det-cord that burns at a rate of one metre per 10 seconds, and five simple pressure-release detonators. [Good Craftsmanship](../qualities/craftsmanship.md) kits include variable burn det-cord and advanced detonators that can trigger from motion or thermal imaging.
 
 _Source: BC Core Rulebook, p. 185 (described under “Demolition Kit”)_
 
@@ -1098,7 +1098,7 @@ _Source: DH1 Blood of Martyrs, p. 120_
 
 ### Description
 
-There are many times when an Explorer may wish to conceal his appearance or take on the guise of another. Several Rogue Traders have even established rumours of their own demise then surreptitiously returned from the Expanse, the better to smuggle highly illegal goods. Disguise kits range from basic makeup and prosthetic flesh appliances to elaborate skin dyes, vocal augmenters, and even false dermal layering to fool gene scanners. Disguise Kits grant a +20 bonus to use of the Disguise Skill, with Best Craftsmanship versions granting +30 instead.
+There are many times when an Explorer may wish to conceal his appearance or take on the guise of another. Several Rogue Traders have even established rumours of their own demise then surreptitiously returned from the Expanse, the better to smuggle highly illegal goods. Disguise kits range from basic makeup and prosthetic flesh appliances to elaborate skin dyes, vocal augmenters, and even false dermal layering to fool gene scanners. Disguise Kits grant a +20 bonus to use of the Disguise Skill, with [Best Craftsmanship](../qualities/craftsmanship.md) versions granting +30 instead.
 
 _Source: RT Into the Storm, p. 136_
 
@@ -1181,7 +1181,7 @@ Same text in: RT Eldar Character Guide p. 52 (fan).
 
 ### Description
 
-Proscribed in the Koronus Expanse due to ancient compacts and treaties with the first Rogue Traders to open the Maw, elseways charts are folios full of ancient maps and warp-lore that allow a Navigator to plot a course without the aid of the Astronomicon, moving along hidden routes unknown to most. These dark and concealed routes are regarded with dread and foreboding by those who have heard of them, but a few are willing to brave such perilous paths in order to elude the authorities or reach some great prize more swiftly. When navigating the warp, the Navigator may use a set of elseways charts. If he does this, he may skip the normal requirement to locate the Astronomicon, so long as he passes a Difficult (–10) Forbidden Lore (Warp) Test. Success on this test means that a hidden route has been successfully located, adding +15 to any Navigation (Warp) Tests for this voyage for every degree of success. Failure means that the Navigator must search for the Astronomicon as normal. However, if elseways charts are used, the dangers along the route are more difficult to perceive, making it riskier to travel along. Each of the rolls for warp encounters during the voyage suffers a –20 penalty. Poor craftsmanship elseways charts require a Hard (–20) Forbidden Lore (Warp) Test to use. For good craftsmanship charts, this test becomes Challenging (+0), while the test becomes Ordinary (+10) if the charts are best craftsmanship.
+Proscribed in the Koronus Expanse due to ancient compacts and treaties with the first Rogue Traders to open the Maw, elseways charts are folios full of ancient maps and warp-lore that allow a Navigator to plot a course without the aid of the Astronomicon, moving along hidden routes unknown to most. These dark and concealed routes are regarded with dread and foreboding by those who have heard of them, but a few are willing to brave such perilous paths in order to elude the authorities or reach some great prize more swiftly. When navigating the warp, the Navigator may use a set of elseways charts. If he does this, he may skip the normal requirement to locate the Astronomicon, so long as he passes a Difficult (–10) Forbidden Lore (Warp) Test. Success on this test means that a hidden route has been successfully located, adding +15 to any Navigation (Warp) Tests for this voyage for every degree of success. Failure means that the Navigator must search for the Astronomicon as normal. However, if elseways charts are used, the dangers along the route are more difficult to perceive, making it riskier to travel along. Each of the rolls for warp encounters during the voyage suffers a –20 penalty. [Poor craftsmanship](../qualities/craftsmanship.md) elseways charts require a Hard (–20) Forbidden Lore (Warp) Test to use. For good craftsmanship charts, this test becomes Challenging (+0), while the test becomes Ordinary (+10) if the charts are best craftsmanship.
 
 _Source: RT Hostile Acquisitions, p. 66_
 
@@ -1205,7 +1205,7 @@ _Source: DW Core Rulebook, p. 176_
 
 ### Description
 
-This heavy cloth can be formed into a very durable shelter with the simple addition of water, either from the user or from nature. When exposed to water (or most liquids) one side of the material stiffens into rockcrete, while a layer of silicasheet on the inside acts to keep the hab dry. Most kits come with simple support rods to provide shape to the cloth as it sets, allowing users to form a variety of hab shapes as desired, with room for up to three people. Needless to say, the cloth is stored in a very water-proof container (which can then double as a water bag). Good and Best Craftsmanship versions can contain four and six people, respectively.
+This heavy cloth can be formed into a very durable shelter with the simple addition of water, either from the user or from nature. When exposed to water (or most liquids) one side of the material stiffens into rockcrete, while a layer of silicasheet on the inside acts to keep the hab dry. Most kits come with simple support rods to provide shape to the cloth as it sets, allowing users to form a variety of hab shapes as desired, with room for up to three people. Needless to say, the cloth is stored in a very water-proof container (which can then double as a water bag). Good and [Best Craftsmanship](../qualities/craftsmanship.md) versions can contain four and six people, respectively.
 
 _Source: RT Into the Storm, p. 136_
 
@@ -1251,7 +1251,7 @@ Same text in: DH2 Core Rulebook p. 177.
 
 ### Description
 
-Found primarily in the gas giants in systems near the Cauldron, this oily blue-green liquid is rather unremarkable except that it spontaneously bursts into a dark blue flame when exposed to oxygen. Rebel and recidivist strike forces sometimes use it in booby traps, or simply throw glass bottles of the liquid at their enemy. Firewater explosions inflict 1d10 E Damage per kilogram used, and a blast radius of two meters per the weight in kilograms. Those caught in the blast area must make an Agility Test or catch on fire. There is no Good or Best Craftsmanship version of this item.
+Found primarily in the gas giants in systems near the Cauldron, this oily blue-green liquid is rather unremarkable except that it spontaneously bursts into a dark blue flame when exposed to oxygen. Rebel and recidivist strike forces sometimes use it in booby traps, or simply throw glass bottles of the liquid at their enemy. Firewater explosions inflict 1d10 E Damage per kilogram used, and a blast radius of two meters per the weight in kilograms. Those caught in the blast area must make an Agility Test or catch on fire. There is no Good or [Best Craftsmanship](../qualities/craftsmanship.md) version of this item.
 
 _Source: RT Into the Storm, p. 137_
 
@@ -1275,7 +1275,7 @@ _Source: RT Into the Storm, p. 136_
 
 ### Description
 
-This thin fabric turns utterly rigid when a small electrostatic charge is applied. It is part of many emergency shelter kits, as it is very light weight and needs no supports; users can simply unroll and activate to form a strong shelter against the elements. When the charge is deactivated, the fabric collapses and can be reused if needed, making it a popular item in long distance marches. Common Craftsmanship versions hold two people, Good and Best hold three and four people, respectively.
+This thin fabric turns utterly rigid when a small electrostatic charge is applied. It is part of many emergency shelter kits, as it is very light weight and needs no supports; users can simply unroll and activate to form a strong shelter against the elements. When the charge is deactivated, the fabric collapses and can be reused if needed, making it a popular item in long distance marches. [Common Craftsmanship](../qualities/craftsmanship.md) versions hold two people, Good and Best hold three and four people, respectively.
 
 _Source: RT Into the Storm, p. 137_
 
@@ -1288,7 +1288,7 @@ _Source: RT Into the Storm, p. 137_
 
 ### Description
 
-Anti-grav Flip-belts are used by the decadent Eldar of the socalled Harlequin cult, in a sheer affront to the laws of physics. They allow the user to partially negate the effects of gravity; the impossibly acrobatic movements allowed by the belt along with the wearer’s natural agility and skill make the taunting xenos extremely difficult targets to hit despite their outlandish costumes and coloration. A flip-belt grants the Hover trait (6) and +20 on all Agility-based Tests, and requires the Pilot (Personal) Skill to use. All Flip-belts are at least Good Craftsmanship.
+Anti-grav Flip-belts are used by the decadent Eldar of the socalled Harlequin cult, in a sheer affront to the laws of physics. They allow the user to partially negate the effects of gravity; the impossibly acrobatic movements allowed by the belt along with the wearer’s natural agility and skill make the taunting xenos extremely difficult targets to hit despite their outlandish costumes and coloration. A flip-belt grants the Hover trait (6) and +20 on all Agility-based Tests, and requires the Pilot (Personal) Skill to use. All Flip-belts are at least [Good Craftsmanship](../qualities/craftsmanship.md).
 
 _Source: RT Into the Storm, p. 137_
 
@@ -1331,7 +1331,7 @@ _No description in source._
 
 ### Description
 
-These large metallic folding wings are made of multiple flat plates resembling long feathers. Combined with suspensor fields, they allow the user to glide long distances and even fly for some time. When folded they are bulky and about half a metre thick on the user’s back; extended the wings are quite wide and very noticeable, especially when vain users adorn them with real feathers and colorful paint schemes. Glidewings grants the user the Flyer Trait (12), and require the Pilot (Personal) Skill to use. However the user must launch himself from an elevated position (at least 15 metres high) for them to be used. Best Craftsmanship Glidewings grant a +10 bonus to Skill Tests to use them.
+These large metallic folding wings are made of multiple flat plates resembling long feathers. Combined with suspensor fields, they allow the user to glide long distances and even fly for some time. When folded they are bulky and about half a metre thick on the user’s back; extended the wings are quite wide and very noticeable, especially when vain users adorn them with real feathers and colorful paint schemes. Glidewings grants the user the Flyer Trait (12), and require the Pilot (Personal) Skill to use. However the user must launch himself from an elevated position (at least 15 metres high) for them to be used. [Best Craftsmanship](../qualities/craftsmanship.md) Glidewings grant a +10 bonus to Skill Tests to use them.
 
 _Source: RT Into the Storm, p. 137_
 
@@ -1512,7 +1512,7 @@ _Source: DH1 The Inquisitor's Handbook, p. 145_
 
 ### Description
 
-Designed for speed of deployment and ease of assembly, these pre-fabricated units can be set into place by landing craft or even drop pods. Once in the desired location, rocket pinions anchor each unit into place, then each is connected into the larger overall base via enclosed corridors. Modular habs such as these (or the Phaeton pattern) can be used in a variety of environments including inhospitable or even toxic atmospheres. A Common Craftsmanship Modular Hab Base includes: one barracks for up to 40 people, commissary, medicae facility, command and communications hub (complete with vox and auspex arrays), two storage sheds, a small genatorium, and a prefab landing pad. Good Craftsmanship bases include a prefabricated bulwark, capable of surrounding the base, and two Sabre defence platforms armed with two twin-linked heavy stubbers. Best Craftsmanship versions also include a laboratory facility.
+Designed for speed of deployment and ease of assembly, these pre-fabricated units can be set into place by landing craft or even drop pods. Once in the desired location, rocket pinions anchor each unit into place, then each is connected into the larger overall base via enclosed corridors. Modular habs such as these (or the Phaeton pattern) can be used in a variety of environments including inhospitable or even toxic atmospheres. A [Common Craftsmanship](../qualities/craftsmanship.md) Modular Hab Base includes: one barracks for up to 40 people, commissary, medicae facility, command and communications hub (complete with vox and auspex arrays), two storage sheds, a small genatorium, and a prefab landing pad. Good Craftsmanship bases include a prefabricated bulwark, capable of surrounding the base, and two Sabre defence platforms armed with two twin-linked heavy stubbers. Best Craftsmanship versions also include a laboratory facility.
 
 _Source: RT Into the Storm, p. 137 (described under “Jovian-pattern Modular Hab Base”)_
 
@@ -1525,7 +1525,7 @@ _Source: RT Into the Storm, p. 137 (described under “Jovian-pattern Modular Ha
 
 ### Description
 
-A hand-held targeter is a small, hand-held device that is used by most forces of the Imperium. It is capable of detecting ranges to targets using optical sights for zooming, prediction systems for firing, and so on. It is commonly used by spotters assisting with artillery fire. A Guardsman with a hand-held targeter may spend a Half Action to grant another character +20 to his next Ballistic Skill Test when firing a weapon with the Indirect Quality.
+A hand-held targeter is a small, hand-held device that is used by most forces of the Imperium. It is capable of detecting ranges to targets using optical sights for zooming, prediction systems for firing, and so on. It is commonly used by spotters assisting with artillery fire. A Guardsman with a hand-held targeter may spend a Half Action to grant another character +20 to his next Ballistic Skill Test when firing a weapon with the [Indirect](../qualities/indirect-quality.md) Quality.
 
 _Source: OW Core Rulebook, p. 204_
 
@@ -1751,7 +1751,7 @@ _Source: RT Faith and Coin, p. 101_
 
 ### Description
 
-Useful to diplomats and explorers, a Lingua-Vox Servitor is a specially designed servo-skull equipped with an advanced linguistic cogitation engine. The Lingua-Vox hovers just over the shoulder of its master, aiding him in translating and understanding unfamiliar tongues. An Explorer with an active Lingui-Vox Servitor treats all Speak Language Skills as Basic Skills. Best Craftsmanship Linqua-Vox drones are capable of deciphering Secret Tongues.
+Useful to diplomats and explorers, a Lingua-Vox Servitor is a specially designed servo-skull equipped with an advanced linguistic cogitation engine. The Lingua-Vox hovers just over the shoulder of its master, aiding him in translating and understanding unfamiliar tongues. An Explorer with an active Lingui-Vox Servitor treats all Speak Language Skills as Basic Skills. [Best Craftsmanship](../qualities/craftsmanship.md) Linqua-Vox drones are capable of deciphering Secret Tongues.
 
 _Source: RT Into the Storm, p. 137_
 
@@ -1803,7 +1803,7 @@ _Source: DW Core Rulebook, p. 176_
 
 ### Description
 
-This is a larger and more powerful version of the hand-held auspex devices used by Imperial agents, usually mounted on a large, transportable chassis for added stability. Though bulky, it can scan huge areas of terrain as well as the sky above and the ground below to detect movement patterns, vox signals, seismic disturbances, and other programmed criteria. Its onboard cogitators analyse and display detected information. The Long-range Auspex counts as an Auspex in all respects, save its range is 5 kilometres and it can penetrate walls up to a metre thick. Good Craftsmanship versions increase the range to 10 kilometres, and Best versions grant a +30 to Awareness Tests made with the device, instead of a +20.
+This is a larger and more powerful version of the hand-held auspex devices used by Imperial agents, usually mounted on a large, transportable chassis for added stability. Though bulky, it can scan huge areas of terrain as well as the sky above and the ground below to detect movement patterns, vox signals, seismic disturbances, and other programmed criteria. Its onboard cogitators analyse and display detected information. The Long-range Auspex counts as an Auspex in all respects, save its range is 5 kilometres and it can penetrate walls up to a metre thick. [Good Craftsmanship](../qualities/craftsmanship.md) versions increase the range to 10 kilometres, and Best versions grant a +30 to Awareness Tests made with the device, instead of a +20.
 
 _Source: RT Into the Storm, p. 137 (described under “Locke-pattern Long-range Auspex”)_
 
@@ -2248,13 +2248,13 @@ _Source: DH1 The Inquisitor's Handbook, p. 191_
 
 ### Description
 
-Imperial psykers are perhaps the saddest examples of how the Imperium denigrates its slaves; beings who should be unfettered to best realise their powers are shackled and bound to become lapdogs for their lessers. Still, they represent a threat until they can be swayed to the true path, and a null rod allows those unblessed with psychic defences to keep their powers in check. Most often appearing as obsidian cylinders of roughly 30cm crawling with arcane energies, a null rod can negate the powers of any psykers within 2d10 meters, causing them to take all tests to use any psychic powers with a –30 Penalty. They also offer personal protection from psychic attacks by granting a +30 bonus to resist any psychic power that directly affects him. A null rod also has such furious energy that it acts as a power weapon when used as a club or truncheon (use the profile for a power sword without the Balanced Quality).
+Imperial psykers are perhaps the saddest examples of how the Imperium denigrates its slaves; beings who should be unfettered to best realise their powers are shackled and bound to become lapdogs for their lessers. Still, they represent a threat until they can be swayed to the true path, and a null rod allows those unblessed with psychic defences to keep their powers in check. Most often appearing as obsidian cylinders of roughly 30cm crawling with arcane energies, a null rod can negate the powers of any psykers within 2d10 meters, causing them to take all tests to use any psychic powers with a –30 Penalty. They also offer personal protection from psychic attacks by granting a +30 bonus to resist any psychic power that directly affects him. A null rod also has such furious energy that it acts as a power weapon when used as a club or truncheon (use the profile for a power sword without the [Balanced](../qualities/balanced-quality.md) Quality).
 
 _Source: BC Core Rulebook, p. 186_
 
 #### Dark Heresy (2nd ed.)
 
-Few things invoke terror as much as a psyker calling on the unholy powers of the Warp to twist reality and rend souls. While faith in the Emperor is always essential, a null rod can also be effective in negating such threats. Most null rods appear as short obsidian cylinders, often crawling with arcane icons and glyphs. Each can dampen the powers of any psykers within 2d10 metres, causing them to take all tests to use any of their psychic powers with a –30 penalty. They also offer an Acolyte personal protection from psychic attacks by granting a +30 bonus to resist any psychic power that directly affects him. A null rod acts as a truncheon with the Power Field quality when used in close combat.
+Few things invoke terror as much as a psyker calling on the unholy powers of the Warp to twist reality and rend souls. While faith in the Emperor is always essential, a null rod can also be effective in negating such threats. Most null rods appear as short obsidian cylinders, often crawling with arcane icons and glyphs. Each can dampen the powers of any psykers within 2d10 metres, causing them to take all tests to use any of their psychic powers with a –30 penalty. They also offer an Acolyte personal protection from psychic attacks by granting a +30 bonus to resist any psychic power that directly affects him. A null rod acts as a truncheon with the [Power Field](../qualities/power-field-quality.md) quality when used in close combat.
 
 _Source: DH2 Core Rulebook, p. 178_
 
@@ -2266,7 +2266,7 @@ _Source: DH2 Core Rulebook, p. 178_
 
 ### Description
 
-Used by certain Cold Traders to secretly transport small quantities of material, occlusive vaults are created from advanced and arcane technology and are extraordinarily rare. Normally taking the form of a large heavily-armoured chest, an occlusive vault conceals its true contents behind sophisticated holo-blinds and force barriers, projecting the appearance of false contents, controlled by a micro-cogitator. While not entirely flawless, the false imagery projected by an occlusive vault is good enough to deter most searches. Any character searching for items concealed within an occlusive vault suffers a –40 penalty on the Search Test. Best Craftsmanship versions impose a –50 penalty, while Poor Craftsmanship versions only impose a –30 penalty.
+Used by certain Cold Traders to secretly transport small quantities of material, occlusive vaults are created from advanced and arcane technology and are extraordinarily rare. Normally taking the form of a large heavily-armoured chest, an occlusive vault conceals its true contents behind sophisticated holo-blinds and force barriers, projecting the appearance of false contents, controlled by a micro-cogitator. While not entirely flawless, the false imagery projected by an occlusive vault is good enough to deter most searches. Any character searching for items concealed within an occlusive vault suffers a –40 penalty on the Search Test. [Best Craftsmanship](../qualities/craftsmanship.md) versions impose a –50 penalty, while Poor Craftsmanship versions only impose a –30 penalty.
 
 _Source: RT Hostile Acquisitions, p. 67_
 
@@ -2278,7 +2278,7 @@ _Source: RT Hostile Acquisitions, p. 67_
 
 ### Description
 
-A pulsa-mine is a large, bulky device that the Orks consider ‘kunning’, using it to disrupt enemy movements long enough for them to spring their ambush. The spherical device looks something like a primitive naval mine, complete with spiky protrusions. Rather than acting as triggers for the device, these protrusions are transmitter arrays for the powerful force field emitter of unfathomable design nestled within. When triggered, the field activates, sending pulses of force radiating erratically out from the mine, knocking down personnel and unsecured objects and overturning vehicles. When triggered, a pulsa-mine initially detonates much like a grenade, affecting anyone within the blast radius as its force bubble expands outwards. However, unlike a grenade the pulsa-mine does not stop there, continuing to pulse every d10 Rounds as though triggered afresh each time. The detonation of a Pulsa-Mine inflicts 1d10 Energy Damage with the Blast (10) and Unstable Qualities. Each time it pulses, roll d100—on a 91 or more, the pulsa-mine stops abruptly. Each time Damage is rolled, roll for the unstable property as normal—should a 1 be rolled, the Damage of the pulsa-mine is permanently reduced by half, as it gradually loses power. A second roll of a 1 indicates that the mine has lost power and ceases to function. Anybody caught within the blast radius must make an Agility Test or be knocked to the ground. Drivers or pilots of vehicles within the radius must make a Drive or Pilot Test or lose control of their vehicle.
+A pulsa-mine is a large, bulky device that the Orks consider ‘kunning’, using it to disrupt enemy movements long enough for them to spring their ambush. The spherical device looks something like a primitive naval mine, complete with spiky protrusions. Rather than acting as triggers for the device, these protrusions are transmitter arrays for the powerful force field emitter of unfathomable design nestled within. When triggered, the field activates, sending pulses of force radiating erratically out from the mine, knocking down personnel and unsecured objects and overturning vehicles. When triggered, a pulsa-mine initially detonates much like a grenade, affecting anyone within the blast radius as its force bubble expands outwards. However, unlike a grenade the pulsa-mine does not stop there, continuing to pulse every d10 Rounds as though triggered afresh each time. The detonation of a Pulsa-Mine inflicts 1d10 Energy Damage with the [Blast](../qualities/blast-quality.md) (10) and [Unstable](../qualities/unstable-quality.md) Qualities. Each time it pulses, roll d100—on a 91 or more, the pulsa-mine stops abruptly. Each time Damage is rolled, roll for the unstable property as normal—should a 1 be rolled, the Damage of the pulsa-mine is permanently reduced by half, as it gradually loses power. A second roll of a 1 indicates that the mine has lost power and ceases to function. Anybody caught within the blast radius must make an Agility Test or be knocked to the ground. Drivers or pilots of vehicles within the radius must make a Drive or Pilot Test or lose control of their vehicle.
 
 _Source: DH1 The Radical's Handbook, p. 203_
 
@@ -2290,7 +2290,7 @@ _Source: DH1 The Radical's Handbook, p. 203_
 
 ### Description
 
-Used frequently on many newly-colonised planets, these systems are formed from dozens of large pylons bristling with power relay nodes, all linked together in line to form an invisible protective barrier around important installations or structures. They draw a great deal of power and can easily keep most native animals or civilians at bay, but will normally falter against aggressive attacks from armed forces or monstrous creatures. The field causes 2d10+6 E Damage with the Shocking quality. Good and Best Craftsmanship versions do an additional 1d10 damage.
+Used frequently on many newly-colonised planets, these systems are formed from dozens of large pylons bristling with power relay nodes, all linked together in line to form an invisible protective barrier around important installations or structures. They draw a great deal of power and can easily keep most native animals or civilians at bay, but will normally falter against aggressive attacks from armed forces or monstrous creatures. The field causes 2d10+6 E Damage with the [Shocking](../qualities/shocking-quality.md) quality. Good and [Best Craftsmanship](../qualities/craftsmanship.md) versions do an additional 1d10 damage.
 
 _Source: RT Into the Storm, p. 138 (described under “Perimeter Defence System”)_
 
@@ -2302,7 +2302,7 @@ _Source: RT Into the Storm, p. 138 (described under “Perimeter Defence System�
 
 ### Description
 
-Though indeed primitive, in skilled hands it can operate as effectively as any advanced medikit. Filled with basics such as needles, scalpels, bandages, antiseptics, gauze, pain-killers, synthetic flesh spray, wound glue, and more, it is ideal for most minor wounds suffered in combat. A Physik Kit grants +10 when using the Medicae skill for first-aid treatment. Best Craftsmanship versions grant +20 instead.
+Though indeed primitive, in skilled hands it can operate as effectively as any advanced medikit. Filled with basics such as needles, scalpels, bandages, antiseptics, gauze, pain-killers, synthetic flesh spray, wound glue, and more, it is ideal for most minor wounds suffered in combat. A Physik Kit grants +10 when using the Medicae skill for first-aid treatment. [Best Craftsmanship](../qualities/craftsmanship.md) versions grant +20 instead.
 
 _Source: RT Into the Storm, p. 138_
 
@@ -2373,7 +2373,7 @@ _Source: DH1 Blood of Martyrs, p. 121_
 
 ### Description
 
-This deadly poison is extracted from the neurotoxic sap of the widespread Calixian plaguewort plant’s crushed leaves. Skin contact causes numbing, and if introduced into the bloodstream (for example by coating a bladed weapon or spear with the sweet smelling liquid) it can lead to paralysis and death. Any weapon coated with this venom gains the Toxic quality for 1d5 Rounds of combat. In addition to the Toxic damage, if the target fails its Toughness Test, it suffers 1d10 Agility damage. There is no Good or Best Craftsmanship version of this item.
+This deadly poison is extracted from the neurotoxic sap of the widespread Calixian plaguewort plant’s crushed leaves. Skin contact causes numbing, and if introduced into the bloodstream (for example by coating a bladed weapon or spear with the sweet smelling liquid) it can lead to paralysis and death. Any weapon coated with this venom gains the [Toxic](../qualities/toxic-quality.md) quality for 1d5 Rounds of combat. In addition to the Toxic damage, if the target fails its Toughness Test, it suffers 1d10 Agility damage. There is no Good or [Best Craftsmanship](../qualities/craftsmanship.md) version of this item.
 
 _Source: RT Into the Storm, p. 138_
 
@@ -2441,7 +2441,7 @@ _Source: DH1 The Inquisitor's Handbook, p. 179_
 
 #### Rogue Trader
 
-The common Imperial petrochemical-based liquid fuel, most often used to refer to the jelly-like chemical used to power most Imperial Flamer weapons. It can also be used to create anti-personnel explosives and bombs as it is often readily available in most war zones. Most voidships carry huge reserves as well, both to power many systems as well as for trading with local systems. Refined Promethium is valued across the stars, and is the basis for many bartering cultures. Promethium explosives inflict 1d10 Energy Damage per kilogram used, and a blast radius of four meters per their weight in kilograms. Those caught in the blast area must make an Agility Test or catch on fire. There is no Good or Best Craftsmanship version of this item.
+The common Imperial petrochemical-based liquid fuel, most often used to refer to the jelly-like chemical used to power most Imperial Flamer weapons. It can also be used to create anti-personnel explosives and bombs as it is often readily available in most war zones. Most voidships carry huge reserves as well, both to power many systems as well as for trading with local systems. Refined Promethium is valued across the stars, and is the basis for many bartering cultures. Promethium explosives inflict 1d10 Energy Damage per kilogram used, and a blast radius of four meters per their weight in kilograms. Those caught in the blast area must make an Agility Test or catch on fire. There is no Good or [Best Craftsmanship](../qualities/craftsmanship.md) version of this item.
 
 _Source: RT Into the Storm, p. 138_
 
@@ -2554,7 +2554,7 @@ _Source: DH1 The Inquisitor's Handbook, p. 192_
 
 ### Description
 
-These small, rare quartz-like crystals emit a soft purple glow when psychic energy is being used nearby, with the intensity varying depending on the degree of power released. They are found mostly on barren worlds devoid of life, an unquietly common phenomenon in the Expanse. Psycrystals perform best when used by non-psykers, paradoxically enough, giving off false indications or even causing mental distress when held by those who can channel the warp. Each crystal glows if psychic powers are being used by an individual within a short distance, usually five metres, or are targeting an individual within the same radius. There is no Good or Best Craftsmanship version of this item.
+These small, rare quartz-like crystals emit a soft purple glow when psychic energy is being used nearby, with the intensity varying depending on the degree of power released. They are found mostly on barren worlds devoid of life, an unquietly common phenomenon in the Expanse. Psycrystals perform best when used by non-psykers, paradoxically enough, giving off false indications or even causing mental distress when held by those who can channel the warp. Each crystal glows if psychic powers are being used by an individual within a short distance, usually five metres, or are targeting an individual within the same radius. There is no Good or [Best Craftsmanship](../qualities/craftsmanship.md) version of this item.
 
 _Source: RT Into the Storm, p. 138_
 
@@ -2683,7 +2683,7 @@ _Source: DH1 Blood of Martyrs, p. 121_
 
 ### Description
 
-The human body contains a great many fluids and organic compounds that are valuable components for arcane rituals or other ceremonies. Most cultists who engage in such practices will construct or acquire a rendering apothecarium whereby a fallen comrade—or better still, the remains of a hated Imperial servant—can be broken apart into more useful substances such as tallow fat, sanctification oils, bonemeal, marrowjuice, and many more delights. One corpse can be rendered into materials that will grant a +20 to Focus Power Tests requiring sacrifice or profane symbols. Most are very large, but Best Craftsmanship constructions are no larger than a small footlocker.
+The human body contains a great many fluids and organic compounds that are valuable components for arcane rituals or other ceremonies. Most cultists who engage in such practices will construct or acquire a rendering apothecarium whereby a fallen comrade—or better still, the remains of a hated Imperial servant—can be broken apart into more useful substances such as tallow fat, sanctification oils, bonemeal, marrowjuice, and many more delights. One corpse can be rendered into materials that will grant a +20 to Focus Power Tests requiring sacrifice or profane symbols. Most are very large, but [Best Craftsmanship](../qualities/craftsmanship.md) constructions are no larger than a small footlocker.
 
 _Source: BC Core Rulebook, p. 187_
 
@@ -2835,13 +2835,13 @@ _Source: BC Core Rulebook, p. 187_
 
 #### Only War
 
-These proximity alarms alert their users to incoming dangers by setting off a horrendous noise. To activate, the player must succeed on a Challenging (+0) Tech-Use Test, but the GM rolls this Test in secret; players will not know how well the device is working until later on. Once set, a screamer has a Perception of 75 for the purposes of detecting sounds or motions. If it detects an intruder, it sounds its alarm, which can be heard anywhere out to one kilometre. Doors, walls, and other barriers may reduce the alarm’s range. Simple models (Poor Craftsmanship) only detect loud noises or fast movements nearby while more advanced models (Good Craftsmanship) can detect specific sound, movement, or even odour ranges and can also have more subtle warning methods (such as screaming only into vox channels).
+These proximity alarms alert their users to incoming dangers by setting off a horrendous noise. To activate, the player must succeed on a Challenging (+0) Tech-Use Test, but the GM rolls this Test in secret; players will not know how well the device is working until later on. Once set, a screamer has a Perception of 75 for the purposes of detecting sounds or motions. If it detects an intruder, it sounds its alarm, which can be heard anywhere out to one kilometre. Doors, walls, and other barriers may reduce the alarm’s range. Simple models ([Poor Craftsmanship](../qualities/craftsmanship.md)) only detect loud noises or fast movements nearby while more advanced models (Good Craftsmanship) can detect specific sound, movement, or even odour ranges and can also have more subtle warning methods (such as screaming only into vox channels).
 
 _Source: OW Core Rulebook, p. 204_
 
 #### Dark Heresy (2nd ed.)
 
-These proximity alarms set off a piercing wail when they detect intruders. Screamers can detect sound, movement, and even odours. To activate, the player must succeed on a Challenging (+0) Tech-Use test, but the GM rolls this test in secret; players will not know how well the device is working until later on. Once set, a screamer has a Perception of 75 for the purposes of detecting sounds or motions. If it detects an intruder, it sounds its alarm, which can be heard anywhere out to one kilometre. Doors, walls, and other barriers reduce the alarm’s range. Poor craftsmanship models only detect loud noises or fast movements nearby. Good versions can detect specific sounds, movement, or even odour ranges, and can also have more subtle warning methods (such as screaming only into vox channels).
+These proximity alarms set off a piercing wail when they detect intruders. Screamers can detect sound, movement, and even odours. To activate, the player must succeed on a Challenging (+0) Tech-Use test, but the GM rolls this test in secret; players will not know how well the device is working until later on. Once set, a screamer has a Perception of 75 for the purposes of detecting sounds or motions. If it detects an intruder, it sounds its alarm, which can be heard anywhere out to one kilometre. Doors, walls, and other barriers reduce the alarm’s range. [Poor craftsmanship](../qualities/craftsmanship.md) models only detect loud noises or fast movements nearby. Good versions can detect specific sounds, movement, or even odour ranges, and can also have more subtle warning methods (such as screaming only into vox channels).
 
 _Source: DH2 Core Rulebook, p. 178_
 
@@ -2853,7 +2853,7 @@ _Source: DH2 Core Rulebook, p. 178_
 
 ### Description
 
-This advanced item is a staple in many medikits. It uses sonic waves that penetrate deep into the flesh to staunch bleeding. Wrapped around a limb, it closes off arteries and can be tuned to stop bleeding without interfering with regular blood flow, thus preventing anoxia and possible loss of the limb. When used to stop blood loss, this device grants a +10 bonus to any Medicae Test. Good and Best Craftsmanship versions grant a +20 instead.
+This advanced item is a staple in many medikits. It uses sonic waves that penetrate deep into the flesh to staunch bleeding. Wrapped around a limb, it closes off arteries and can be tuned to stop bleeding without interfering with regular blood flow, thus preventing anoxia and possible loss of the limb. When used to stop blood loss, this device grants a +10 bonus to any Medicae Test. Good and [Best Craftsmanship](../qualities/craftsmanship.md) versions grant a +20 instead.
 
 _Source: RT Into the Storm, p. 139_
 
@@ -2987,7 +2987,7 @@ _Source: DH1 Blood of Martyrs, p. 122_
 
 ### Description
 
-Skinplants are a more sophisticated version of the electoo— entire devices can be built just under the skin using crystal technology provided by the Machine Cult. Users can replicate electronic ID systems, lamplights, chronos, and a host of other non-mechanical items. Highly fashionable, they adorn the arms and hands of many of the sector’s wealthiest and most stylish individuals. Good and Best Craftsmanship versions are usually more detailed designs or more complex devices (at the GM’s discretion).
+Skinplants are a more sophisticated version of the electoo— entire devices can be built just under the skin using crystal technology provided by the Machine Cult. Users can replicate electronic ID systems, lamplights, chronos, and a host of other non-mechanical items. Highly fashionable, they adorn the arms and hands of many of the sector’s wealthiest and most stylish individuals. Good and [Best Craftsmanship](../qualities/craftsmanship.md) versions are usually more detailed designs or more complex devices (at the GM’s discretion).
 
 _Source: RT Into the Storm, p. 139_
 
@@ -3172,7 +3172,7 @@ _Source: DH1 The Radical's Handbook, p. 204_
 
 ### Description
 
-A staple for many air and ground transports, the Ryboth kit is relatively lightweight and transportable (as many crashed pilots will need to quickly remove themselves from their wreckage to safety before enemy troops arrive). Typical kits contain basics such as fishing gear and animal snares, firestarter tabs, flares, compass and signal mirror, water purification tabs, antibiotic and detox pills, insect repellent, sunscreen gel, flextent shelter, limited med kit, exposure cloth depending on the projected travel locations, multitool, disposable handgun, a booklet on survival tips, prayer scrolls, vox hailer, combat blade, and more. Rations included are basic in the extreme but will keep body and soul in the Emperor’s Embrace until rescue can arrive. Ryboth kits grant a +10 bonus to Survival Tests, providing the tools (but not the knowledge) to aid the user in staying alive longer than he would otherwise. Good and Best Craftsmanship versions grant a +20 instead.
+A staple for many air and ground transports, the Ryboth kit is relatively lightweight and transportable (as many crashed pilots will need to quickly remove themselves from their wreckage to safety before enemy troops arrive). Typical kits contain basics such as fishing gear and animal snares, firestarter tabs, flares, compass and signal mirror, water purification tabs, antibiotic and detox pills, insect repellent, sunscreen gel, flextent shelter, limited med kit, exposure cloth depending on the projected travel locations, multitool, disposable handgun, a booklet on survival tips, prayer scrolls, vox hailer, combat blade, and more. Rations included are basic in the extreme but will keep body and soul in the Emperor’s Embrace until rescue can arrive. Ryboth kits grant a +10 bonus to Survival Tests, providing the tools (but not the knowledge) to aid the user in staying alive longer than he would otherwise. Good and [Best Craftsmanship](../qualities/craftsmanship.md) versions grant a +20 instead.
 
 _Source: RT Into the Storm, p. 139 (described under “Ryboth Travel Survival Kit”)_
 
@@ -3270,7 +3270,7 @@ _Source: RT Core Rulebook, p. 148_
 
 ### Description
 
-Primarily a tool used by Deathwatch Techmarines and Apothecaries, especially those affiliated with the Magos Biologis, this wicked looking device is used mainly to maintain the ranks of Deathwatch servitors. Common in the forges and laboratories of the Techmarines in Watch Fortress Erioch, the vivisection gage is an elbow-length gauntlet composed of tightly interlocking plates of adamantine and ceramite. The hand itself contains augmentation similar to that of a cybernetic hand, and the fingers contain a number of laser cutters, bio-solvents, autoinjectors, shears and flensing instruments. While designed as a medical or scientific device, the vivisection gage can also be used as an extremely efficient interrogation device as well. When used by a Techmarine or Apothecary for the purposes of research or maintaining servitors, the vivsection gage grants the user a +10 bonus to all Medicae Tests. When pressed into service as an interrogation device, it grants the wearer +10 to Interrogation and Intimidation Tests, deals 1d5+5 R damage, and possesses the Tearing and Toxic Qualities.
+Primarily a tool used by Deathwatch Techmarines and Apothecaries, especially those affiliated with the Magos Biologis, this wicked looking device is used mainly to maintain the ranks of Deathwatch servitors. Common in the forges and laboratories of the Techmarines in Watch Fortress Erioch, the vivisection gage is an elbow-length gauntlet composed of tightly interlocking plates of adamantine and ceramite. The hand itself contains augmentation similar to that of a cybernetic hand, and the fingers contain a number of laser cutters, bio-solvents, autoinjectors, shears and flensing instruments. While designed as a medical or scientific device, the vivisection gage can also be used as an extremely efficient interrogation device as well. When used by a Techmarine or Apothecary for the purposes of research or maintaining servitors, the vivsection gage grants the user a +10 bonus to all Medicae Tests. When pressed into service as an interrogation device, it grants the wearer +10 to Interrogation and Intimidation Tests, deals 1d5+5 R damage, and possesses the [Tearing](../qualities/tearing-quality.md) and [Toxic](../qualities/toxic-quality.md) Qualities.
 
 _Source: DW Rites of Battle, p. 147_
 
@@ -3286,7 +3286,7 @@ _Source: DW Rites of Battle, p. 147_
 
 ### Description
 
-A common tactic of pirates is the use of a lure to entrap prey, conveying the false appearance of something desirable or of interest to the prey. Voidbait is a collective term for these lures, a range of devices that project false signals discernible by unsuspecting vessels. Fraudulent distress hymns, augur readings and even astropathic messages—though the latter requires particularly exotic and blasphemous technology—are all common tricks, easily replicated using the right systems and a suitably cunning heretek. A voidbait device can be set given an hour of work and a Hard (–20) Tech-Use Test, to send out a false signal of the Explorer’s choosing. This can be detected by starship augur systems up to 5 VUs away. It takes a Scrutiny Test, with a –10 penalty for every degree of success on the Tech-Use Test, to determine that the signal is false. More advanced versions (Good and Best Craftsmanship), crafted using blasphemous technology and scraps of the brains and blood of psykers, can send weak psychic signals, discernible by astropaths and Navigators from nearby star systems. The Tech-Use Test to craft the signal with these devices is Arduous (–40), and takes 1d5+1 hours, and it can be detected using a Psyniscience Test up to ten light years away. The test to determine whether or not the signal is a fake remains the same.
+A common tactic of pirates is the use of a lure to entrap prey, conveying the false appearance of something desirable or of interest to the prey. Voidbait is a collective term for these lures, a range of devices that project false signals discernible by unsuspecting vessels. Fraudulent distress hymns, augur readings and even astropathic messages—though the latter requires particularly exotic and blasphemous technology—are all common tricks, easily replicated using the right systems and a suitably cunning heretek. A voidbait device can be set given an hour of work and a Hard (–20) Tech-Use Test, to send out a false signal of the Explorer’s choosing. This can be detected by starship augur systems up to 5 VUs away. It takes a Scrutiny Test, with a –10 penalty for every degree of success on the Tech-Use Test, to determine that the signal is false. More advanced versions (Good and [Best Craftsmanship](../qualities/craftsmanship.md)), crafted using blasphemous technology and scraps of the brains and blood of psykers, can send weak psychic signals, discernible by astropaths and Navigators from nearby star systems. The Tech-Use Test to craft the signal with these devices is Arduous (–40), and takes 1d5+1 hours, and it can be detected using a Psyniscience Test up to ten light years away. The test to determine whether or not the signal is a fake remains the same.
 
 _Source: RT Hostile Acquisitions, p. 67 (described under “Voidbait”)_
 
@@ -3298,7 +3298,7 @@ _Source: RT Hostile Acquisitions, p. 67 (described under “Voidbait”)_
 
 ### Description
 
-A common tactic of pirates is the use of a lure to entrap prey, conveying the false appearance of something desirable or of interest to the prey. Voidbait is a collective term for these lures, a range of devices that project false signals discernible by unsuspecting vessels. Fraudulent distress hymns, augur readings and even astropathic messages—though the latter requires particularly exotic and blasphemous technology—are all common tricks, easily replicated using the right systems and a suitably cunning heretek. A voidbait device can be set given an hour of work and a Hard (–20) Tech-Use Test, to send out a false signal of the Explorer’s choosing. This can be detected by starship augur systems up to 5 VUs away. It takes a Scrutiny Test, with a –10 penalty for every degree of success on the Tech-Use Test, to determine that the signal is false. More advanced versions (Good and Best Craftsmanship), crafted using blasphemous technology and scraps of the brains and blood of psykers, can send weak psychic signals, discernible by astropaths and Navigators from nearby star systems. The Tech-Use Test to craft the signal with these devices is Arduous (–40), and takes 1d5+1 hours, and it can be detected using a Psyniscience Test up to ten light years away. The test to determine whether or not the signal is a fake remains the same.
+A common tactic of pirates is the use of a lure to entrap prey, conveying the false appearance of something desirable or of interest to the prey. Voidbait is a collective term for these lures, a range of devices that project false signals discernible by unsuspecting vessels. Fraudulent distress hymns, augur readings and even astropathic messages—though the latter requires particularly exotic and blasphemous technology—are all common tricks, easily replicated using the right systems and a suitably cunning heretek. A voidbait device can be set given an hour of work and a Hard (–20) Tech-Use Test, to send out a false signal of the Explorer’s choosing. This can be detected by starship augur systems up to 5 VUs away. It takes a Scrutiny Test, with a –10 penalty for every degree of success on the Tech-Use Test, to determine that the signal is false. More advanced versions (Good and [Best Craftsmanship](../qualities/craftsmanship.md)), crafted using blasphemous technology and scraps of the brains and blood of psykers, can send weak psychic signals, discernible by astropaths and Navigators from nearby star systems. The Tech-Use Test to craft the signal with these devices is Arduous (–40), and takes 1d5+1 hours, and it can be detected using a Psyniscience Test up to ten light years away. The test to determine whether or not the signal is a fake remains the same.
 
 _Source: RT Hostile Acquisitions, p. 67 (described under “Voidbait”)_
 

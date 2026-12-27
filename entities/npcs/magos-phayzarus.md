@@ -3,7 +3,7 @@ title: "Magos Phayzarus"
 slug: magos-phayzarus
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [npc, tech-heresy-and-constructs, line-dw]
 sources:
@@ -41,7 +41,7 @@ sources:
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
 | [Conversion Beamer](../weapons/astartes-conversion-beamer.md) with Suspensor | 100m | S/–/– | — | — | 4 | 2Full | Special |
-| Energised Talons | — | — | 2d10+15 E | X | — | — | Power Field, Unwieldy |
+| Energised Talons | — | — | 2d10+15 E | X | — | — | [Power Field](../qualities/power-field-quality.md), [Unwieldy](../qualities/unwieldy-quality.md) |
 | Improvised Reductor | — | — | 1d10+12 R | 10 | — | — | — |
 
 _See page 153 in the Deathwatch Rulebook for Conversion Beamer’s Damage and Penetration._

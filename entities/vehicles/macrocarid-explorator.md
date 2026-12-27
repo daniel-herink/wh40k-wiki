@@ -38,19 +38,19 @@ _Fan-made material._
 
 | Weapon | Mounting | Range | RoF | Damage | Pen | Special |
 |---|---|---|---|---|---|---|
-| [Mauler Bolt Cannon](../weapons/mauler-bolt-cannon.md) † | Hull | 90m | –/–/6 | 2d10+8 X | 8 | Tearing |
-| [Volkite Culverin](../weapons/volkite-culverin.md) † | Hull | 280m | S/2/4 | 2d10+9 E | 4 | Deflagrate |
-| [Multi-Melta](../weapons/multi-melta.md) † | Hull | 60m | S/–/– | 2d10+16 E | 12 | Melta, Blast (1) |
-| Twin-Linked Plasma Fusil † | Hull | 100m | S/2/4 | 2d10 E | 6 | Twin-Linked |
-| Macrocarid Rad Cleanser † | Hull | 30m | S/–/– | 1d10+3 E | 4 | Spray, Fleshbane, Radphage, Tearing |
-| [Lascannon](../weapons/lascannon.md) † | Hull | 300m | S/–/– | 5d10+10 E | 10 | Proven(3) |
-| [Conversion Beamer (Short Range)](../weapons/conversion-beamer.md) † | Hull | 150m | S/–/– | 1d10+6 E | 4 | Blast 1, target nearer than 75m |
-| [Conversion Beamer (Medium Range)](../weapons/conversion-beamer.md) † | Hull | 150m | S/–/– | 2d10+8 E | 8 | Blast 2, target at 75m to 150m |
-| [Conversion Beamer (Long Range)](../weapons/conversion-beamer.md) † | Hull | 150m | S/–/– | 3d10+10 E | 12 | Blast 3, target beyond 150m |
-| [Graviton Imploder](../weapons/graviton-imploder.md) † | Hull | 90m | S/3/5 | 2d10 I | 10 | Concussive (2), Graviton |
-| [Twin-Linked Mauler Bolt Cannon](../weapons/mauler-bolt-cannon.md) †† | — | 90m | –/–/6 | 2d10+8 X | 8 | Tearing, Twin-Linked |
-| [Twin-Linked Lascannon](../weapons/lascannon.md) †† | — | 300m | S/–/– | 5d10+10 E | 10 | Proven (3), Twin-Linked |
-| [Irad Engines](../weapons/irad-engine.md) †† | — | 50m | S/–/– | 1d10+12 E | 8 | Spray, Fleshbane, Radphage, Torrent |
+| [Mauler Bolt Cannon](../weapons/mauler-bolt-cannon.md) † | Hull | 90m | –/–/6 | 2d10+8 X | 8 | [Tearing](../qualities/tearing-quality.md) |
+| [Volkite Culverin](../weapons/volkite-culverin.md) † | Hull | 280m | S/2/4 | 2d10+9 E | 4 | [Deflagrate](../qualities/deflagrate-quality.md) |
+| [Multi-Melta](../weapons/multi-melta.md) † | Hull | 60m | S/–/– | 2d10+16 E | 12 | [Melta](../qualities/melta-quality.md), [Blast](../qualities/blast-quality.md) (1) |
+| Twin-Linked Plasma Fusil † | Hull | 100m | S/2/4 | 2d10 E | 6 | [Twin-Linked](../qualities/twin-linked-quality.md) |
+| Macrocarid Rad Cleanser † | Hull | 30m | S/–/– | 1d10+3 E | 4 | [Spray](../qualities/spray-quality.md), [Fleshbane](../qualities/fleshbane-quality.md), [Radphage](../qualities/rad-phage-quality.md), [Tearing](../qualities/tearing-quality.md) |
+| [Lascannon](../weapons/lascannon.md) † | Hull | 300m | S/–/– | 5d10+10 E | 10 | [Proven](../qualities/proven-quality.md)(3) |
+| [Conversion Beamer (Short Range)](../weapons/conversion-beamer.md) † | Hull | 150m | S/–/– | 1d10+6 E | 4 | [Blast](../qualities/blast-quality.md) 1, target nearer than 75m |
+| [Conversion Beamer (Medium Range)](../weapons/conversion-beamer.md) † | Hull | 150m | S/–/– | 2d10+8 E | 8 | [Blast](../qualities/blast-quality.md) 2, target at 75m to 150m |
+| [Conversion Beamer (Long Range)](../weapons/conversion-beamer.md) † | Hull | 150m | S/–/– | 3d10+10 E | 12 | [Blast](../qualities/blast-quality.md) 3, target beyond 150m |
+| [Graviton Imploder](../weapons/graviton-imploder.md) † | Hull | 90m | S/3/5 | 2d10 I | 10 | [Concussive](../qualities/concussive-quality.md) (2), [Graviton](../qualities/graviton-quality.md) |
+| [Twin-Linked Mauler Bolt Cannon](../weapons/mauler-bolt-cannon.md) †† | — | 90m | –/–/6 | 2d10+8 X | 8 | [Tearing](../qualities/tearing-quality.md), [Twin-Linked](../qualities/twin-linked-quality.md) |
+| [Twin-Linked Lascannon](../weapons/lascannon.md) †† | — | 300m | S/–/– | 5d10+10 E | 10 | [Proven](../qualities/proven-quality.md) (3), [Twin-Linked](../qualities/twin-linked-quality.md) |
+| [Irad Engines](../weapons/irad-engine.md) †† | — | 50m | S/–/– | 1d10+12 E | 8 | [Spray](../qualities/spray-quality.md), [Fleshbane](../qualities/fleshbane-quality.md), [Radphage](../qualities/rad-phage-quality.md), [Torrent](../qualities/torrent-quality.md) |
 
 † One Hull Mounted Weapon (Selected at purchase).
 

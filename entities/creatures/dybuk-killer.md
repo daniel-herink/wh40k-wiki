@@ -38,7 +38,7 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Gore-stained axe | 1d10+5 R | — | Unbalanced |
+| Gore-stained axe | 1d10+5 R | — | [Unbalanced](../qualities/unbalanced-quality.md) |
 | teeth and fists | 1d5+4 I | — | — |
 
 _Includes Strength Bonus._

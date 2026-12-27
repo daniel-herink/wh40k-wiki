@@ -45,7 +45,7 @@ sources:
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| Inheritor Force Staff | Melee | 1d10+7 (E) | 6 | Balanced, Force |
+| Inheritor Force Staff | Melee | 1d10+7 (E) | 6 | [Balanced](../qualities/balanced-quality.md), [Force](../qualities/force-quality.md) |
 
 ### Special rules
 

@@ -3,7 +3,7 @@ title: "Cruciform of the Crusade"
 slug: cruciform-of-the-crusade
 type: weapon
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dw]
 tags: [weapon, line-dw]
 sources:
@@ -17,7 +17,7 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Dam | Pen | Special | Wt | Req | Renown |
 |---|---|---|---|---|---|---|---|---|---|
-| DW First Founding | 100 | official | Melee | 2d10+5 I | 0 | Concussive, Unwieldy | 30 kg | 30 | Respected |
+| DW First Founding | 100 | official | Melee | 2d10+5 I | 0 | [Concussive](../qualities/concussive-quality.md), [Unwieldy](../qualities/unwieldy-quality.md) | 30 kg | 30 | Respected |
 
 ## Description
 

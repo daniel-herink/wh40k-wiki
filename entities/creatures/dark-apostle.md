@@ -3,7 +3,7 @@ title: "Dark Apostle"
 slug: dark-apostle
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw, ow]
 tags: [creature, chaos-space-marines, line-dw, line-ow]
 sources:
@@ -49,8 +49,8 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| [Astartes Bolt Pistol](../weapons/astartes-bolt-pistol.md) | 30m | S/3/– | 2d10+5 X | 5 | 12 | Full | Tearing |
-| [Accursed Crozius](../weapons/accursed-crozius.md) | — | — | 1d10+16 E | 7 | — | — | Balanced, Power Field |
+| [Astartes Bolt Pistol](../weapons/astartes-bolt-pistol.md) | 30m | S/3/– | 2d10+5 X | 5 | 12 | Full | [Tearing](../qualities/tearing-quality.md) |
+| [Accursed Crozius](../weapons/accursed-crozius.md) | — | — | 1d10+16 E | 7 | — | — | [Balanced](../qualities/balanced-quality.md), [Power Field](../qualities/power-field-quality.md) |
 
 _The Dark Apostle gains the Hatred Talent against any foe he is engaged with in Melee when wielding an Accursed Crozius. Any opponents the wielder is engaged with in melee may not take the Defensive Stance action against him. Gear: 2 bolt pistol reloads, unholy charms._
 
@@ -98,9 +98,9 @@ _Source: DW The Achilus Assault, p. 80_
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| Legion [bolt pistol](../weapons/bolt-pistol.md) | Pistol | 30m | S/2/– | 1d10+9 X | 4 | 24 | Full | Tearing |
-| defiled Crozius | Melee | — | — | 1d10+16 E | 7 | — | — | Balanced, Power Field |
-| [frag grenades](../gear/grenades-and-missiles.md#frag-grenade) | Thrown | 36m | S/–/– | 2d10 X | 0 | 1 | — | Blast [3] |
+| Legion [bolt pistol](../weapons/bolt-pistol.md) | Pistol | 30m | S/2/– | 1d10+9 X | 4 | 24 | Full | [Tearing](../qualities/tearing-quality.md) |
+| defiled Crozius | Melee | — | — | 1d10+16 E | 7 | — | — | [Balanced](../qualities/balanced-quality.md), [Power Field](../qualities/power-field-quality.md) |
+| [frag grenades](../gear/grenades-and-missiles.md#frag-grenade) | Thrown | 36m | S/–/– | 2d10 X | 0 | 1 | — | [Blast](../qualities/blast-quality.md) [3] |
 | [krak grenades](../gear/grenades-and-missiles.md#krak-grenade) | Thrown | 36m | S/–/– | 2d10+8 X | 6 | 1 | — | — |
 
 #### Special rules

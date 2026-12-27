@@ -3,7 +3,7 @@ title: "Assault Stubber"
 slug: assault-stubber
 type: weapon
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -17,7 +17,7 @@ class: ["Basic"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT Into the Storm | 114 | official | Basic | 100m | –/–/6 | 1d10+4 I | 3 | 200 | 2 Full | Storm | 21 kg | Average |
+| RT Into the Storm | 114 | official | Basic | 100m | –/–/6 | 1d10+4 I | 3 | 200 | 2 Full | [Storm](../qualities/storm-quality.md) | 21 kg | Average |
 
 ## Description
 

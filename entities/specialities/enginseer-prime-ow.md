@@ -3,7 +3,7 @@ title: "Enginseer Prime (OW)"
 slug: enginseer-prime-ow
 type: ow-speciality
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [ow]
 tags: [speciality, advanced, line-ow]
 sources:
@@ -88,7 +88,7 @@ When the enemy draws near and every able body musters for combat, the Enginseer 
 
 A Player Character who has multiple Comrades may issue Orders to each one, but may only give the Ranged Volley Order and Close Quarters Order (see page 270-271 of the Only War Core Rulebook) to one Comrade each turn. Further, a Specialist may only issue each Order relating to one of his Specialities or Advanced Specialities (past or present) to one Comrade each Turn. If a Player Character has been temporarily assigned a Comrade for any reason, then he may only issue Generic Orders to that Comrade (see page 270-271 of the Only War Core Rulebook).
 
-Attacks with the Spray and Blast Qualities affect groups of Comrades normally—all Comrades within the area of effect are hit, and those outside are not (see Comrades Being Attacked on page 271 of the Only War Core Rulebook). If an attack is assigned to the Comrades of a Player Character with more than one Comrade because of a roll of doubles (11, 22, 33, etc.), randomly determine which Comrade suffers the hit. As usual, the attack should only be assigned to Comrades who could logically be targeted by it (see page 271 of the Only War Core Rulebook).
+Attacks with the [Spray](../qualities/spray-quality.md) and [Blast](../qualities/blast-quality.md) Qualities affect groups of Comrades normally—all Comrades within the area of effect are hit, and those outside are not (see Comrades Being Attacked on page 271 of the Only War Core Rulebook). If an attack is assigned to the Comrades of a Player Character with more than one Comrade because of a roll of doubles (11, 22, 33, etc.), randomly determine which Comrade suffers the hit. As usual, the attack should only be assigned to Comrades who could logically be targeted by it (see page 271 of the Only War Core Rulebook).
 
 ### Regimental Variations
 

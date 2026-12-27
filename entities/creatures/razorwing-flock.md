@@ -3,7 +3,7 @@ title: "Razorwing Flock"
 slug: razorwing-flock
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [ow]
 tags: [creature, dark-eldar, line-ow]
 sources:
@@ -38,8 +38,8 @@ sources:
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| Beak | Melee | 1d10+3 R | 2 | Tearing |
-| wings | Melee | 1d10+2 R | 0 | Razor Sharp, Tearing |
+| Beak | Melee | 1d10+3 R | 2 | [Tearing](../qualities/tearing-quality.md) |
+| wings | Melee | 1d10+2 R | 0 | [Razor Sharp](../qualities/razor-sharp-quality.md), [Tearing](../qualities/tearing-quality.md) |
 
 _Source: OW Core Rulebook, p. 359_
 

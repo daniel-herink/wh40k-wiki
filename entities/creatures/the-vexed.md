@@ -3,7 +3,7 @@ title: "The Vexed"
 slug: the-vexed
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [creature, mutants, line-bc]
 sources:
@@ -40,8 +40,8 @@ sources:
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| Bone-blades | Melee | 1d10+6 R | 2 | Felling [1], Tearing |
-| vicious bite | Melee | 1d10+6 R | 0 | Primitive [6], Toxic [1] |
+| Bone-blades | Melee | 1d10+6 R | 2 | [Felling](../qualities/felling-quality.md) [1], [Tearing](../qualities/tearing-quality.md) |
+| vicious bite | Melee | 1d10+6 R | 0 | [Primitive](../qualities/primitive-quality.md) [6], [Toxic](../qualities/toxic-quality.md) [1] |
 
 ### Special rules
 

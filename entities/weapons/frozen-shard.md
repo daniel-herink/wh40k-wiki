@@ -3,7 +3,7 @@ title: "Frozen Shard"
 slug: frozen-shard
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [bc]
 tags: [weapon, line-bc]
 sources:
@@ -17,7 +17,7 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|
-| BC Core Rulebook | 165 | official | Melee | — | 1d10+6 R | 8 | Balanced, Felling (3) | 2 kg | Extremely Rare |
+| BC Core Rulebook | 165 | official | Melee | — | 1d10+6 R | 8 | [Balanced](../qualities/balanced-quality.md), [Felling](../qualities/felling-quality.md) (3) | 2 kg | Extremely Rare |
 
 ## Description
 

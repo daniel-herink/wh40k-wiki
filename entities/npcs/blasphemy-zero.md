@@ -34,7 +34,7 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Corpse-Tentacles | 1d10+3 I | 0 | Toxic |
+| Corpse-Tentacles | 1d10+3 I | 0 | [Toxic](../qualities/toxic-quality.md) |
 
 _Source: DH1 Apostasy Gambit 2: Church of the Damned, p. 46_
 

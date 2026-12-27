@@ -3,7 +3,7 @@ title: "Warpsmith (BC)"
 slug: warpsmith-bc
 type: bc-archetype
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [bc]
 tags: [archetype, line-bc]
 sources:
@@ -29,7 +29,7 @@ Black Crusade [archetype](archetypes.md).
 
 **Starting Traits:** [Mechanicus Implants](../traits/mechanicus-implants.md)
 
-**Starting Gear:** 1 Mechadendrite or Dendrite Blade, 1 Mechatendril, 2 Good Craftsmanship Cybernetics, Fallen Magos Power Axe, Luminen Capacitors or Ferric Lure Implants, Dataslate
+**Starting Gear:** 1 Mechadendrite or Dendrite Blade, 1 Mechatendril, 2 [Good Craftsmanship](../qualities/craftsmanship.md) Cybernetics, Fallen Magos Power Axe, Luminen Capacitors or Ferric Lure Implants, Dataslate
 
 **Wounds:** 15+1d5
 
@@ -39,7 +39,7 @@ Black Crusade [archetype](archetypes.md).
 
 ### Binaric Curse
 
-With a few muttered words of technoarcane power, a Warpsmith can place a malediction upon a weapon, making it recoil against its wielder. As a Half Action, a Warpsmith may spend an Infamy Point to curse one weapon or other contraption of roughly equal complexity within 10 metres. If it is a weapon, it gains the Overheats or Unbalanced Weapon Quality until the end of the encounter. If it is another piece of technology, it falters or fails in some way (as determined by the GM).
+With a few muttered words of technoarcane power, a Warpsmith can place a malediction upon a weapon, making it recoil against its wielder. As a Half Action, a Warpsmith may spend an Infamy Point to curse one weapon or other contraption of roughly equal complexity within 10 metres. If it is a weapon, it gains the [Overheats](../qualities/overheats-quality.md) or [Unbalanced](../qualities/unbalanced-quality.md) Weapon Quality until the end of the encounter. If it is another piece of technology, it falters or fails in some way (as determined by the GM).
 
 ### Cybernetic Dominion
 

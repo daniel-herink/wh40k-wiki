@@ -3,7 +3,7 @@ title: "Stomp"
 slug: stomp
 type: weapon
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt]
 tags: [weapon, line-rt, fan-made]
 authority: fan
@@ -20,7 +20,7 @@ class: ["Knight"]
 
 | Source | Page | Authority | Mode | Class | Range | RoF | Dam | Pen | Special | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|
-| RT The Fringe is Yours | 96 | fan | – | Knight | Melee | – | 2d10+10I | 6 | Power Field, Blast (5), Unstable | – |
+| RT The Fringe is Yours | 96 | fan | – | Knight | Melee | – | 2d10+10I | 6 | [Power Field](../qualities/power-field-quality.md), [Blast](../qualities/blast-quality.md) (5), [Unstable](../qualities/unstable-quality.md) | – |
 
 ## Description
 

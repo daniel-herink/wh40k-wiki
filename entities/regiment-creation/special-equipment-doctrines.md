@@ -3,7 +3,7 @@ title: "Special Equipment Doctrines (OW)"
 slug: special-equipment-doctrines
 type: ow-regiment-creation
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [ow]
 tags: [regiment-creation, line-ow]
 sources:
@@ -173,7 +173,7 @@ _Source: OW Hammer of the Emperor, p. 44_
 
 **Standard Kit:** 1 lascarbine (Main Weapon) with four charge packs or 1 combat shotgun (Main Weapon) with four clips per Player Character, 1 combi-tool per Player Character, 1 data-slate per Player Character, 1 9-70 entrenching tool per Player Character, 1 anointed toolkit per Player Character, 1 lascutter per Squad, 6 demolitions charges per Squad, 1 siege auspex per Squad, and a single Chimera armoured transport per Squad armed with a turretmounted autocannon, a hull-mounted heavy flamer, and a pintle-mounted heavy stubber, as well as a dozer blade and camouflage netting.
 
-**Errata:** Standard Regimental Kit (Vanguard Doctrine) (page 43): The Standard Regimental Kit for this Doctrine lists the “1 siege auspex per Squad.” This particular entry on the list should instead read “1 siege auspex (a Best Craftsmanship auspex with a range of 100m that can penetrate walls up to 100cm thick with its scans) per Squad.”
+**Errata:** Standard Regimental Kit (Vanguard Doctrine) (page 43): The Standard Regimental Kit for this Doctrine lists the “1 siege auspex per Squad.” This particular entry on the list should instead read “1 siege auspex (a [Best Craftsmanship](../qualities/craftsmanship.md) auspex with a range of 100m that can penetrate walls up to 100cm thick with its scans) per Squad.”
 
 _Source: OW Living Errata v1.0 (errata), p. 4_
 
@@ -209,7 +209,7 @@ _Source: OW Shield of Humanity, p. 36_
 
 **Cost:** 3
 
-**Standard Kit:** All characters in this regiment begin with two Common-Craftsmanship cybernetics or one Good-Craftsmanship cybernetic (the specific cybernetics are subject to the GM’s approval).
+**Standard Kit:** All characters in this regiment begin with two [Common-Craftsmanship](../qualities/craftsmanship.md) cybernetics or one Good-Craftsmanship cybernetic (the specific cybernetics are subject to the GM’s approval).
 
 This regiment has very close ties with the Adeptus Mechanicus, or perhaps is even of the Lathe Worlds. In either case, the regiment believes in the superiority of the machine over flesh, and its members gladly accept the blessings of the Omnissiah to replace their biological parts. From bionic limbs to enhanced senses, these cybernetic enhancements serve to increase the regiment’s abilities in battle.
 
@@ -229,7 +229,7 @@ _Source: OW Shield of Humanity, p. 36_
 
 **Cost:** 1
 
-**Standard Kit:** The regiment gains an additional +10 on all Logistics Tests to obtain items with the Ogryn-Proof Weapon Quality. In addition, Ogryn characters in the regiment may add a Common Craftsmanship ripper gun and two clips (Main Weapon) to their kit, if it does not already include one.
+**Standard Kit:** The regiment gains an additional +10 on all Logistics Tests to obtain items with the [Ogryn-Proof](../qualities/ogryn-proof-quality.md) Weapon Quality. In addition, Ogryn characters in the regiment may add a [Common Craftsmanship](../qualities/craftsmanship.md) ripper gun and two clips (Main Weapon) to their kit, if it does not already include one.
 
 For regiments raised from Ogryn home worlds, or regiments that include a sizeable contingent of Ogryn auxilia amongst their number, it is vital that these hulking abhumans have access to appropriate weapons. Such regiments often attempt to reach a special understanding with the Departmento Munitorum so as to assure the availability of weapons suitable for use by Ogryns.
 

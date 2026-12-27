@@ -3,7 +3,7 @@ title: "Castir Greataxe"
 slug: castir-greataxe
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [bc]
 tags: [weapon, line-bc]
 sources:
@@ -16,7 +16,7 @@ sources:
 
 | Source | Page | Authority | Range | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|
-| BC Tome of Blood | 39 | official | — | 2d10+5 R | 3 | Felling (2), Tearing, Unwieldy | 18 kg | Very Rare |
+| BC Tome of Blood | 39 | official | — | 2d10+5 R | 3 | [Felling](../qualities/felling-quality.md) (2), [Tearing](../qualities/tearing-quality.md), [Unwieldy](../qualities/unwieldy-quality.md) | 18 kg | Very Rare |
 
 ## Description
 

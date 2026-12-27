@@ -3,7 +3,7 @@ title: "Hell Rifle"
 slug: hell-rifle
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh1, dh2]
 tags: [weapon, line-dh1, line-dh2]
 sources:
@@ -19,8 +19,8 @@ class: ["Basic"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 Daemon Hunter | 68 | official | Basic | 300m | S/–/– | 2d10+4 R | 7 | — | — | Felling (2) | 10 kg | — | Unique |
-| DH2 Enemies Beyond (as “Hellrifle”) | 42 | official | Basic | 300m | S/–/– | 1d10+4 R | 4 | – | – | Felling (2) | 10 kg | — | Very Rare |
+| DH1 Daemon Hunter | 68 | official | Basic | 300m | S/–/– | 2d10+4 R | 7 | — | — | [Felling](../qualities/felling-quality.md) (2) | 10 kg | — | Unique |
+| DH2 Enemies Beyond (as “Hellrifle”) | 42 | official | Basic | 300m | S/–/– | 1d10+4 R | 4 | – | – | [Felling](../qualities/felling-quality.md) (2) | 10 kg | — | Very Rare |
 
 ## Description
 

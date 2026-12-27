@@ -50,7 +50,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| [Staff](../weapons/staff.md) | 1d10+2 I | — | Balanced, Primitive |
+| [Staff](../weapons/staff.md) | 1d10+2 I | — | [Balanced](../qualities/balanced-quality.md), [Primitive](../qualities/primitive-quality.md) |
 
 _Source: DH1 Core Rulebook, p. 337_
 
@@ -93,7 +93,7 @@ _Source: DH1 Core Rulebook, p. 337_
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| [Staff](../weapons/staff.md) | Melee | 1d10+2 (I) | 0 | Balanced, Primitive (7) |
+| [Staff](../weapons/staff.md) | Melee | 1d10+2 (I) | 0 | [Balanced](../qualities/balanced-quality.md), [Primitive](../qualities/primitive-quality.md) (7) |
 
 _Source: DH2 Core Rulebook, p. 392_
 

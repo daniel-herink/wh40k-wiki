@@ -3,7 +3,7 @@ title: "Purestrain Genestealer"
 slug: purestrain-genestealer
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [creature, tyranids, line-dw]
 sources:
@@ -37,7 +37,7 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| [Rending Claws](../weapons/rending-claws.md) | 1d10+12 R | 5 | Razor Sharp |
+| [Rending Claws](../weapons/rending-claws.md) | 1d10+12 R | 5 | [Razor Sharp](../qualities/razor-sharp-quality.md) |
 
 ### Special rules
 

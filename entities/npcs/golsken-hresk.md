@@ -43,8 +43,8 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Plasma Pistol](../weapons/plasma-pistol.md) | Pistol | 30m | S/2/– | 1d10+6 (E) | 6 | 10 | 3 Full | Maximal, Overheat |
-| [Chainsword](../weapons/chainsword.md) | Melee | — | — | 1d10+5 (R) | 1 | — | — | Balanced, Tearing |
+| [Plasma Pistol](../weapons/plasma-pistol.md) | Pistol | 30m | S/2/– | 1d10+6 (E) | 6 | 10 | 3 Full | [Maximal](../qualities/maximal-quality.md), [Overheat](../qualities/overheats-quality.md) |
+| [Chainsword](../weapons/chainsword.md) | Melee | — | — | 1d10+5 (R) | 1 | — | — | [Balanced](../qualities/balanced-quality.md), [Tearing](../qualities/tearing-quality.md) |
 
 ### Special rules
 

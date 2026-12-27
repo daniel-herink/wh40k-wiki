@@ -3,7 +3,7 @@ title: "Energy Prod"
 slug: energy-prod
 type: weapon
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dw]
 tags: [weapon, line-dw, no-description]
 sources:
@@ -17,7 +17,7 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Dam | Pen | Special | Wt |
 |---|---|---|---|---|---|---|---|
-| DW The Emperor Protects | 115 | official | Melee | 1d10+1 E | 12 | Shocking, Special† | 4 kg |
+| DW The Emperor Protects | 115 | official | Melee | 1d10+1 E | 12 | [Shocking](../qualities/shocking-quality.md), Special† | 4 kg |
 
 ## Description
 

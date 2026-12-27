@@ -41,8 +41,8 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Webber](../weapons/webber.md) | Basic | 50m | S/–/– | — | 0 | 1 | 1 Full | Blast (5), Snare (1) |
-| Shock Truncheon | Melee | — | — | 1d10+4 (I) | 0 | — | — | Shocking |
+| [Webber](../weapons/webber.md) | Basic | 50m | S/–/– | — | 0 | 1 | 1 Full | [Blast](../qualities/blast-quality.md) (5), [Snare](../qualities/snare-quality.md) (1) |
+| Shock Truncheon | Melee | — | — | 1d10+4 (I) | 0 | — | — | [Shocking](../qualities/shocking-quality.md) |
 
 ### Special rules
 

@@ -3,7 +3,7 @@ title: "Mitralock"
 slug: mitralock
 type: weapon
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt]
 tags: [weapon, line-rt, fan-made]
 authority: fan
@@ -20,7 +20,7 @@ class: ["Basic"]
 
 | Source | Page | Authority | Mode | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT The Fringe is Yours | 129 | fan | – | Basic | 20m | S/-/- | 1d10+7E | 2 | – | – | Tearing, Integrated | Rare |
+| RT The Fringe is Yours | 129 | fan | – | Basic | 20m | S/-/- | 1d10+7E | 2 | – | – | [Tearing](../qualities/tearing-quality.md), Integrated | Rare |
 
 ## Description
 

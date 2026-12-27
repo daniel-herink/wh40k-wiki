@@ -3,7 +3,7 @@ title: "Knarloc"
 slug: knarloc
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw, ow]
 tags: [creature, tau-empire, line-dw, line-ow]
 sources:
@@ -89,7 +89,7 @@ _Source: DW Mark of the Xenos, p. 26_
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| Vicious beak | Melee | 1d10+10 R | 4 | Tearing |
+| Vicious beak | Melee | 1d10+10 R | 4 | [Tearing](../qualities/tearing-quality.md) |
 
 #### Special rules
 

@@ -3,7 +3,7 @@ title: "Chaos Reaver Captain"
 slug: chaos-reaver-captain
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [rt]
 tags: [creature, heretics-and-cultists, line-rt]
 sources:
@@ -34,8 +34,8 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Reload | Special |
 |---|---|---|---|---|---|---|
-| Good Craftsmanship [Bolt Pistol](../weapons/bolt-pistol.md) | 30m | S/2/– | 1d10+5 X | 4 | Full | Clp 8, Tearing |
-| Good Craftsmanship Chain Sword | — | — | 1d10+6 R | 2 | — | Tearing, Balanced |
+| Good Craftsmanship [Bolt Pistol](../weapons/bolt-pistol.md) | 30m | S/2/– | 1d10+5 X | 4 | Full | Clp 8, [Tearing](../qualities/tearing-quality.md) |
+| Good Craftsmanship Chain Sword | — | — | 1d10+6 R | 2 | — | [Tearing](../qualities/tearing-quality.md), [Balanced](../qualities/balanced-quality.md) |
 
 _Source: RT Warpstorm 2: Citadel of Skulls, p. 60_
 

@@ -3,7 +3,7 @@ title: "Plague Marine"
 slug: plague-marine
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [creature, chaos-space-marines, line-dw]
 sources:
@@ -39,10 +39,10 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| [Astartes Chainsword](../weapons/astartes-chainsword.md) | — | — | 1d10+14 R | 4 | — | — | Balanced, Tearing |
-| [Astartes Bolt Pistol](../weapons/astartes-bolt-pistol.md) | 30m | S/3/– | 2d10+5 X | 5 | — | Full | Clip12, Tearing |
-| [Astartes Bolter](../weapons/astartes-bolter-godwyn.md) | 100m | S/3/– | 2d10+5 X | 5 | 28 | Full | Tearing |
-| [Plague Knife](../weapons/plague-knife.md) | — | — | 1d10+10 R | 2 | — | — | Toxic |
+| [Astartes Chainsword](../weapons/astartes-chainsword.md) | — | — | 1d10+14 R | 4 | — | — | [Balanced](../qualities/balanced-quality.md), [Tearing](../qualities/tearing-quality.md) |
+| [Astartes Bolt Pistol](../weapons/astartes-bolt-pistol.md) | 30m | S/3/– | 2d10+5 X | 5 | — | Full | Clip12, [Tearing](../qualities/tearing-quality.md) |
+| [Astartes Bolter](../weapons/astartes-bolter-godwyn.md) | 100m | S/3/– | 2d10+5 X | 5 | 28 | Full | [Tearing](../qualities/tearing-quality.md) |
+| [Plague Knife](../weapons/plague-knife.md) | — | — | 1d10+10 R | 2 | — | — | [Toxic](../qualities/toxic-quality.md) |
 
 ### Special rules
 

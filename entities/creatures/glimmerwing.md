@@ -3,7 +3,7 @@ title: "Glimmerwing"
 slug: glimmerwing
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [creature, beasts-and-monsters, line-bc]
 sources:
@@ -36,7 +36,7 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Beak | 1d10+3 R | 0 | Primitive (7) |
+| Beak | 1d10+3 R | 0 | [Primitive](../qualities/primitive-quality.md) (7) |
 
 ### Special rules
 

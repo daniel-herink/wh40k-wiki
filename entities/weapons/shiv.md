@@ -3,7 +3,7 @@ title: "Shiv"
 slug: shiv
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -17,7 +17,7 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Dam | Pen | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|
-| DH1 Book of Judgement | 63 | official | Melee | 1d5-1 R | 0 | Primitive, Unbalanced | .5 kg | - | Plentiful |
+| DH1 Book of Judgement | 63 | official | Melee | 1d5-1 R | 0 | [Primitive](../qualities/primitive-quality.md), [Unbalanced](../qualities/unbalanced-quality.md) | .5 kg | - | Plentiful |
 
 ## Description
 

@@ -3,7 +3,7 @@ title: "Volonx Thunderclap"
 slug: volonx-thunderclap
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -17,7 +17,7 @@ class: ["Exotic"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 The Inquisitor's Handbook | 96 | official | Exotic | 9m | S/–/– | 1d5+3 X | 0 | 1 | — | Blast (2), Inaccurate, Primitive, Unstable | 1 kg | 45 | Very Rare |
+| DH1 The Inquisitor's Handbook | 96 | official | Exotic | 9m | S/–/– | 1d5+3 X | 0 | 1 | — | [Blast](../qualities/blast-quality.md) (2), [Inaccurate](../qualities/inaccurate-quality.md), [Primitive](../qualities/primitive-quality.md), [Unstable](../qualities/unstable-quality.md) | 1 kg | 45 | Very Rare |
 
 ## Description
 

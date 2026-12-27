@@ -38,7 +38,7 @@ sources:
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| Cruel talons, barbed tail, or vicious beak | Melee | 1d10+4 | 0 | Primitive |
+| Cruel talons, barbed tail, or vicious beak | Melee | 1d10+4 | 0 | [Primitive](../qualities/primitive-quality.md) |
 
 _Source: RT Stars of Inequity, p. 37_
 

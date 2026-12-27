@@ -3,7 +3,7 @@ title: "Bulwark (OW)"
 slug: bulwark-ow
 type: ow-speciality
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [ow]
 tags: [speciality, advanced, line-ow]
 sources:
@@ -25,7 +25,7 @@ Only War [advanced speciality](specialities.md).
 
 **New Talents:** Either [Frenzy](../talents/frenzy.md) and [Sound Constitution](../talents/sound-constitution.md) or [Vengeful Protector](../talents/vengeful-protector.md)
 
-**Specialist Equipment:** Good Craftsmanship macefist or Good Craftsmanship great weapon or Best Craftsmanship warhammer, 2 frag grenades
+**Specialist Equipment:** [Good Craftsmanship](../qualities/craftsmanship.md) macefist or Good Craftsmanship great weapon or Best Craftsmanship warhammer, 2 frag grenades
 
 ## Specialist advances
 

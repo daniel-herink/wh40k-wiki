@@ -3,7 +3,7 @@ title: "Static Repeater"
 slug: static-repeater
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [bc]
 tags: [weapon, line-bc]
 sources:
@@ -17,7 +17,7 @@ class: ["Basic"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| BC Core Rulebook | 162 | official | Basic | 80m | S/4/– | 1d10+1 E | 0 | 4 | Full | Haywire (1), Storm | 3 kg | Near Unique |
+| BC Core Rulebook | 162 | official | Basic | 80m | S/4/– | 1d10+1 E | 0 | 4 | Full | [Haywire](../qualities/haywire-quality.md) (1), [Storm](../qualities/storm-quality.md) | 3 kg | Near Unique |
 
 ## Description
 

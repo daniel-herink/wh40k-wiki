@@ -3,7 +3,7 @@ title: "Astartes Sniper Rifle"
 slug: astartes-sniper-rifle
 type: weapon
 created: 2026-12-21
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dw]
 tags: [weapon, line-dw]
 sources:
@@ -17,7 +17,7 @@ class: ["Basic"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DW Core Rulebook | 154 | official | Basic | 200m | S/–/– | 1d10 R | 0 | 6 | 2 Full | Accurate, Felling (1), Toxic | 4 kg | 20 | – |
+| DW Core Rulebook | 154 | official | Basic | 200m | S/–/– | 1d10 R | 0 | 6 | 2 Full | [Accurate](../qualities/accurate-quality.md), [Felling](../qualities/felling-quality.md) (1), [Toxic](../qualities/toxic-quality.md) | 4 kg | 20 | – |
 
 ## Description
 

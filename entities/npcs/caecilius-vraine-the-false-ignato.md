@@ -36,6 +36,6 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Best Craftsmanship Staff | 1d10+3 I | — | Balanced |
+| Best Craftsmanship Staff | 1d10+3 I | — | [Balanced](../qualities/balanced-quality.md) |
 
 _Source: DH1 Apostasy Gambit 2: Church of the Damned, p. 55_

@@ -3,7 +3,7 @@ title: "Goreclaw the Render"
 slug: goreclaw-the-render
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [npc, daemons-of-khorne, line-bc]
 sources:
@@ -40,8 +40,8 @@ sources:
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| Claws | Melee | 1d10+13 R | 0 | Tearing |
-| Axe of Khorne | Melee | 3d10+13 R | 10 | Balanced, Felling [2], Devastating [3], Razor Sharp |
+| Claws | Melee | 1d10+13 R | 0 | [Tearing](../qualities/tearing-quality.md) |
+| Axe of Khorne | Melee | 3d10+13 R | 10 | [Balanced](../qualities/balanced-quality.md), [Felling](../qualities/felling-quality.md) [2], [Devastating](../qualities/devastating-quality.md) [3], [Razor Sharp](../qualities/razor-sharp-quality.md) |
 
 ### Special rules
 

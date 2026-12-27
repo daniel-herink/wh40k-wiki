@@ -3,7 +3,7 @@ title: "Succubus Anyalra"
 slug: succubus-anyalra
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [rt]
 tags: [npc, dark-eldar, line-rt]
 sources:
@@ -38,17 +38,17 @@ sources:
 
 **Gear:** 3 doses of Accelerai
 
-**Weapons:** Two Best Craftsmanship wych knives, one Best Craftsmanship razorflail, unarmed attacks
+**Weapons:** Two [Best Craftsmanship](../qualities/craftsmanship.md) wych knives, one Best Craftsmanship razorflail, unarmed attacks
 
 | Weapon | Class | Range | Damage | Pen | Special |
 |---|---|---|---|---|---|
-| Best Craftsmanship wych knives | Melee | — | 1d10+7 R | 3 | Razor-Sharp, Crippling [5] |
-| Best Craftsmanship razorflail | Melee | 3m | 1d10+6 R | — | Flexible, Razor-Sharp, Crippling [5] |
-| unarmed attacks | Melee | — | 1d10+6 R | 0 | Crippling [5] |
+| Best Craftsmanship wych knives | Melee | — | 1d10+7 R | 3 | [Razor-Sharp](../qualities/razor-sharp-quality.md), [Crippling](../qualities/crippling-quality.md) [5] |
+| Best Craftsmanship razorflail | Melee | 3m | 1d10+6 R | — | [Flexible](../qualities/flexible-quality.md), [Razor-Sharp](../qualities/razor-sharp-quality.md), [Crippling](../qualities/crippling-quality.md) [5] |
+| unarmed attacks | Melee | — | 1d10+6 R | 0 | [Crippling](../qualities/crippling-quality.md) [5] |
 
 ### Special rules
 
-**Razor Perfection:** Anyalra is the foremost practitioner of the arts of the Withered Blade, and none can match her grace, speed, and precision, which leaves countless foes sprawled upon the ground in her wake, bleeding from the tiniest possible mortal wounds. When Anyalra makes a Called Shot attack with a melee weapon or unarmed attack, her weapon counts as having the Crippling (5) Quality. In addition, her unarmed attacks deal Rending Damage instead of Impact Damage.
+**Razor Perfection:** Anyalra is the foremost practitioner of the arts of the Withered Blade, and none can match her grace, speed, and precision, which leaves countless foes sprawled upon the ground in her wake, bleeding from the tiniest possible mortal wounds. When Anyalra makes a Called Shot attack with a melee weapon or unarmed attack, her weapon counts as having the [Crippling](../qualities/crippling-quality.md) (5) Quality. In addition, her unarmed attacks deal Rending Damage instead of Impact Damage.
 
 _Source: RT The Soul Reaver, p. 122_
 

@@ -3,7 +3,7 @@ title: "Frenzied Mob"
 slug: frenzied-mob
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [creature, heretics-and-cultists, line-bc]
 sources:
@@ -36,7 +36,7 @@ sources:
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| Improved Weapons | Melee | 1d10 I | 0 | Primitive (7), Unbalanced |
+| Improved Weapons | Melee | 1d10 I | 0 | [Primitive](../qualities/primitive-quality.md) (7), [Unbalanced](../qualities/unbalanced-quality.md) |
 
 _Source: BC Tome of Fate, p. 144_
 

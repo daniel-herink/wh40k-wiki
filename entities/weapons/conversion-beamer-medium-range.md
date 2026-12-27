@@ -3,7 +3,7 @@ title: "Conversion Beamer (Medium Range)"
 slug: conversion-beamer-medium-range
 type: weapon
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -17,7 +17,7 @@ class: ["Heavy"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT Faith and Coin | 84 | official | Heavy | 150m | S/–/– | 2d10+8 E | 8 | 6 | 2 Full | Blast (2), Recharge | 55 kg | Near Unique |
+| RT Faith and Coin | 84 | official | Heavy | 150m | S/–/– | 2d10+8 E | 8 | 6 | 2 Full | [Blast](../qualities/blast-quality.md) (2), [Recharge](../qualities/recharge-quality.md) | 55 kg | Near Unique |
 
 ## Description
 

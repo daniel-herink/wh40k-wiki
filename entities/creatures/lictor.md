@@ -3,7 +3,7 @@ title: "Lictor"
 slug: lictor
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dh1, dw]
 tags: [creature, tyranids, line-dh1, line-dw]
 sources:
@@ -53,7 +53,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Ripping claws | 1d10+14 R | — | Tearing |
+| Ripping claws | 1d10+14 R | — | [Tearing](../qualities/tearing-quality.md) |
 
 _Includes Strength Bonus._
 
@@ -113,8 +113,8 @@ _Source: DH1 Creatures Anathema, p. 94–96_
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| [Scything Talons](../weapons/scything-talons.md) | 1d10+14 R | 3 | Toxic |
-| [Rending Claws](../weapons/rending-claws.md) | 1d10+12 R | 5 | Razor Sharp, Toxic |
+| [Scything Talons](../weapons/scything-talons.md) | 1d10+14 R | 3 | [Toxic](../qualities/toxic-quality.md) |
+| [Rending Claws](../weapons/rending-claws.md) | 1d10+12 R | 5 | [Razor Sharp](../qualities/razor-sharp-quality.md), [Toxic](../qualities/toxic-quality.md) |
 
 #### Special rules
 
@@ -177,7 +177,7 @@ _Source: DW Mark of the Xenos, p. 43–44_
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
 | [Scything Talons](../weapons/scything-talons.md) | 1d10+14 R | 3 | — |
-| [Rending Claws](../weapons/rending-claws.md) | 1d10+12 | 5 | Razor Sharp |
+| [Rending Claws](../weapons/rending-claws.md) | 1d10+12 | 5 | [Razor Sharp](../qualities/razor-sharp-quality.md) |
 | Flesh Hooks | — | — | — |
 
 #### Special rules

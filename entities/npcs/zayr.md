@@ -42,7 +42,7 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| [Auran Gyrblades](../weapons/auran-gyrblade.md) | 1d10+7 R | 0 | Primitive, Special |
+| [Auran Gyrblades](../weapons/auran-gyrblade.md) | 1d10+7 R | 0 | [Primitive](../qualities/primitive-quality.md), Special |
 
 _Source: DW The Emperor Protects, p. 51_
 

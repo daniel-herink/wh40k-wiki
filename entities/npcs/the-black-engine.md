@@ -3,7 +3,7 @@ title: "The Black Engine"
 slug: the-black-engine
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [npc, tech-heresy-and-constructs, line-dw]
 sources:
@@ -36,8 +36,8 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Ramming Blades & Spikes | 1d10+18 R | 5 | Concussive, Tearing |
-| Crush | 4d10+18 I | 10 | Concussive, Devastating |
+| Ramming Blades & Spikes | 1d10+18 R | 5 | [Concussive](../qualities/concussive-quality.md), [Tearing](../qualities/tearing-quality.md) |
+| Crush | 4d10+18 I | 10 | [Concussive](../qualities/concussive-quality.md), [Devastating](../qualities/devastating-quality.md) |
 
 ### Special rules
 

@@ -36,9 +36,9 @@ sources:
 
 | Weapon | Facing | Class | Range | RoF | Damage | Pen | Special |
 |---|---|---|---|---|---|---|---|
-| Heavy Mining Drill | Front | Melee | — | — | 5d10 R | 15 | Tearing, Unwieldy |
-| Mining Laser | Front | Heavy | 100m | S/–/– | 4d10+5 E | 10 | Fading, Inaccurate, Overheats, Recharge |
-| Digging Arms | Front | Melee | — | — | 2d10+10 | 4 | Unwieldy |
+| Heavy Mining Drill | Front | Melee | — | — | 5d10 R | 15 | [Tearing](../qualities/tearing-quality.md), [Unwieldy](../qualities/unwieldy-quality.md) |
+| Mining Laser | Front | Heavy | 100m | S/–/– | 4d10+5 E | 10 | Fading, [Inaccurate](../qualities/inaccurate-quality.md), [Overheats](../qualities/overheats-quality.md), [Recharge](../qualities/recharge-quality.md) |
+| Digging Arms | Front | Melee | — | — | 2d10+10 | 4 | [Unwieldy](../qualities/unwieldy-quality.md) |
 
 ### Special rules
 

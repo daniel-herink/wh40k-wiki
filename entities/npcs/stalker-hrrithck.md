@@ -42,10 +42,10 @@ sources:
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
 | Kroot pistol | Pistol | 30m | S/–/– | 1d10+5 E | 1 | 3 | 2 Full | — |
-| [pulse rifle](../weapons/pulse-rifle.md) | Basic | 150m | S/2/4 | 2d10+3 E | 4 | 36 | Half | Gyro-Stabilised |
+| [pulse rifle](../weapons/pulse-rifle.md) | Basic | 150m | S/2/4 | 2d10+3 E | 4 | 36 | Half | [Gyro-Stabilised](../qualities/gyro-stabilised-quality.md) |
 | mono-knife | Melee | — | — | 1d5+4 R | 2 | — | — | — |
-| beak | Melee | — | — | 1d5+4 R | — | — | — | Primitive |
-| [bolas](../weapons/bolas.md) | Thrown | 10m | S/–/– | — | 0 | 1 | — | Damage —, Inaccurate, Primitive, Snare |
+| beak | Melee | — | — | 1d5+4 R | — | — | — | [Primitive](../qualities/primitive-quality.md) |
+| [bolas](../weapons/bolas.md) | Thrown | 10m | S/–/– | — | 0 | 1 | — | Damage —, [Inaccurate](../qualities/inaccurate-quality.md), [Primitive](../qualities/primitive-quality.md), [Snare](../qualities/snare-quality.md) |
 
 ### Special rules
 

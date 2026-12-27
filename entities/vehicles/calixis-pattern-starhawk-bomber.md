@@ -37,9 +37,9 @@ sources:
 
 | Weapon | Mounting | Facing | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|---|
-| [Twin-linked Lascannon](../weapons/lascannon.md) | Gunner-operated | Front | 600m (6 AUs) | S/–/– | 5d10+10 E | 10 | 200 | — | Twin-linked |
-| Twin-linked Long-barrelled Multi-laser Turrets | Gunner-operated | All | 500m (5 AUs) | –/–/10 | 3d10+3 E | 4 | Unlimited [powered from onboard reactor] | 2 Full | Twin-linked |
-| Twin-linked Heavy Bolter Turrets | Wing, Remote gunner-operated | Front/Left/Rear or Front/ Right/Rear | 120 m (2 AU) | –/–/10 | 2d10+2 X | 5 | 1000 | — | Tearing, Twin-linked |
+| [Twin-linked Lascannon](../weapons/lascannon.md) | Gunner-operated | Front | 600m (6 AUs) | S/–/– | 5d10+10 E | 10 | 200 | — | [Twin-linked](../qualities/twin-linked-quality.md) |
+| Twin-linked Long-barrelled Multi-laser Turrets | Gunner-operated | All | 500m (5 AUs) | –/–/10 | 3d10+3 E | 4 | Unlimited [powered from onboard reactor] | 2 Full | [Twin-linked](../qualities/twin-linked-quality.md) |
+| Twin-linked Heavy Bolter Turrets | Wing, Remote gunner-operated | Front/Left/Rear or Front/ Right/Rear | 120 m (2 AU) | –/–/10 | 2d10+2 X | 5 | 1000 | — | [Tearing](../qualities/tearing-quality.md), [Twin-linked](../qualities/twin-linked-quality.md) |
 
 ### Special rules
 

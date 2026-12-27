@@ -3,7 +3,7 @@ title: "Shock Stars"
 slug: shock-stars
 type: weapon
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -17,7 +17,7 @@ class: ["Thrown"]
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|
-| RT Into the Storm | 124 | official | Thrown | SBx3 | 1d10 I | 0 | Shocking | .2 kg | Rare |
+| RT Into the Storm | 124 | official | Thrown | SBx3 | 1d10 I | 0 | [Shocking](../qualities/shocking-quality.md) | .2 kg | Rare |
 
 ## Description
 

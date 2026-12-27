@@ -131,10 +131,10 @@ _Printed as Table 4–7._
 
 While a Familiar may be most useful because of its psychic traits and most visually distinct because of its physical characteristics, it is undoubtably most memorable because of its temperament. Temperament covers a Familiar’s personality, quirks, and general nature and, for better or for worse, defines its relationship with its master. The Craftsmanship level of a Familiar plays a part in determining its temperament; this reflects the quality of its training or construction (or both) and the skill with which it has been shaped into a companion.
 
-- **Poor Craftsmanship:** Roll three times and apply two results of the GM’s choice.
-- **Common Craftsmanship:** Roll twice and apply both results.
-- **Good Craftsmanship:** Roll twice and apply both results.
-- **Best Craftsmanship:** Roll once and choose once, applying both results.
+- **[Poor Craftsmanship](../qualities/craftsmanship.md):** Roll three times and apply two results of the GM’s choice.
+- **[Common Craftsmanship](../qualities/craftsmanship.md):** Roll twice and apply both results.
+- **[Good Craftsmanship](../qualities/craftsmanship.md):** Roll twice and apply both results.
+- **[Best Craftsmanship](../qualities/craftsmanship.md):** Roll once and choose once, applying both results.
 
 _Printed as Table 4–8._
 
@@ -155,10 +155,10 @@ _Printed as Table 4–8._
 
 A Familiar’s distinctive features represent its noteworthy physical characteristics, whether these mark it as one of its own kind or cause it to stand out from others of its species. Craftsmanship quality represents the quality of breeding or construction of the Familiar.
 
-- **Poor Craftsmanship:** Roll twice and apply one result of the GM’s choice.
-- **Common Craftsmanship:** Roll once and apply the result.
-- **Good Craftsmanship:** Roll twice and apply both results.
-- **Best Craftsmanship:** Roll once and then choose once, applying both results.
+- **[Poor Craftsmanship](../qualities/craftsmanship.md):** Roll twice and apply one result of the GM’s choice.
+- **[Common Craftsmanship](../qualities/craftsmanship.md):** Roll once and apply the result.
+- **[Good Craftsmanship](../qualities/craftsmanship.md):** Roll twice and apply both results.
+- **[Best Craftsmanship](../qualities/craftsmanship.md):** Roll once and then choose once, applying both results.
 
 _Printed as Table 4–9._
 
@@ -189,10 +189,10 @@ _Printed as Table 4–9._
 
 Psychic features are an important part of a Familiar, and are what ultimately distinguish it from the plethora of miscellaneous fauna across the Koronus Expanse. Craftsmanship levels reflect the creature’s natural predisposition towards psychic abilities in some cases and its modifications to these ends in others.
 
-- **Poor Craftsmanship:** Roll twice and apply one result of the GM’s choice.
-- **Common Craftsmanship:** Roll once and apply the result.
-- **Good Craftsmanship:** Roll twice and apply both results.
-- **Best Craftsmanship:** Roll once and then choose once, applying both results.
+- **[Poor Craftsmanship](../qualities/craftsmanship.md):** Roll twice and apply one result of the GM’s choice.
+- **[Common Craftsmanship](../qualities/craftsmanship.md):** Roll once and apply the result.
+- **[Good Craftsmanship](../qualities/craftsmanship.md):** Roll twice and apply both results.
+- **[Best Craftsmanship](../qualities/craftsmanship.md):** Roll once and then choose once, applying both results.
 
 _Printed as Table 4–10._
 

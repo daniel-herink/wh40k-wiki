@@ -3,7 +3,7 @@ title: "Neural Shredder"
 slug: neural-shredder
 type: weapon
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -17,7 +17,7 @@ class: ["Basic"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT Faith and Coin | 84 | official | Basic | 30m | S/–/– | — | — | — | 2 Full | Scatter | 4 kg | Extremely Rare |
+| RT Faith and Coin | 84 | official | Basic | 30m | S/–/– | — | — | — | 2 Full | [Scatter](../qualities/scatter-quality.md) | 4 kg | Extremely Rare |
 
 ## Description
 

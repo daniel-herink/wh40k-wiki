@@ -3,7 +3,7 @@ title: "Neuro Disruptor"
 slug: neuro-disruptor
 type: weapon
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt]
 tags: [weapon, line-rt, fan-made]
 authority: fan
@@ -20,7 +20,7 @@ class: ["Pistol"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| RT The Fringe is Yours | 133 | fan | Pistol | 30m | S/-/- | 2d10+9E | 8 | 10 | Full | Fleshbane | Extremely Rare |
+| RT The Fringe is Yours | 133 | fan | Pistol | 30m | S/-/- | 2d10+9E | 8 | 10 | Full | [Fleshbane](../qualities/fleshbane-quality.md) | Extremely Rare |
 
 ## Description
 

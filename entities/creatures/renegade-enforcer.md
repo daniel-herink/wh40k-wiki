@@ -37,7 +37,7 @@ sources:
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
 | [Inferno pistol](../weapons/inferno-pistol.md) | 10m | S/–/– | 2d10+8 E | 13 | 3 | Full | — |
-| [Boltgun](../weapons/boltgun.md) | 90m | S/2/4 | 1d10+5 X | 4 | 24 | Full | Tearing |
+| [Boltgun](../weapons/boltgun.md) | 90m | S/2/4 | 1d10+5 X | 4 | 24 | Full | [Tearing](../qualities/tearing-quality.md) |
 
 _Source: RT Hostile Acquisitions, p. 129_
 

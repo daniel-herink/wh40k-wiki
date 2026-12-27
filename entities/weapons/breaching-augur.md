@@ -3,7 +3,7 @@ title: "Breaching Augur"
 slug: breaching-augur
 type: weapon
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dw]
 tags: [weapon, line-dw]
 sources:
@@ -17,7 +17,7 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Dam | Pen | Special | Wt | Req | Renown |
 |---|---|---|---|---|---|---|---|---|---|
-| DW Rites of Battle | 148 | official | Melee | 4d10+3 R | 7 | Tearing, Unwieldy, Power Field | 28 kg | 18 | – |
+| DW Rites of Battle | 148 | official | Melee | 4d10+3 R | 7 | [Tearing](../qualities/tearing-quality.md), [Unwieldy](../qualities/unwieldy-quality.md), [Power Field](../qualities/power-field-quality.md) | 28 kg | 18 | – |
 
 ## Description
 

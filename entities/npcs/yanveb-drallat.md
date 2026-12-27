@@ -40,10 +40,10 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Shuriken catapult](../weapons/shuriken-catapult.md) | Basic | 60m | S/3/10 | 1d10+6 R | 6 | 100 | 2 Full | Reliable |
-| [heavy bolter](../weapons/heavy-bolter.md) | Heavy | 120m | –/–/10 | 2d10+4 X | 5 | 60 | Full | Tearing |
-| [naval pistol](../weapons/naval-pistol.md) | Pistol | 20m | S/3/– | 1d10+6 I | 0 | 6 | Full | Tearing |
-| [chainsword](../weapons/chainsword.md) | Melee | — | — | 1d10+7 R | 2 | — | — | Tearing, Balanced |
+| [Shuriken catapult](../weapons/shuriken-catapult.md) | Basic | 60m | S/3/10 | 1d10+6 R | 6 | 100 | 2 Full | [Reliable](../qualities/reliable-quality.md) |
+| [heavy bolter](../weapons/heavy-bolter.md) | Heavy | 120m | –/–/10 | 2d10+4 X | 5 | 60 | Full | [Tearing](../qualities/tearing-quality.md) |
+| [naval pistol](../weapons/naval-pistol.md) | Pistol | 20m | S/3/– | 1d10+6 I | 0 | 6 | Full | [Tearing](../qualities/tearing-quality.md) |
+| [chainsword](../weapons/chainsword.md) | Melee | — | — | 1d10+7 R | 2 | — | — | [Tearing](../qualities/tearing-quality.md), [Balanced](../qualities/balanced-quality.md) |
 
 _Source: RT Stars of Inequity, p. 133_
 

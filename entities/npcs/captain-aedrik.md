@@ -34,9 +34,9 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| [Bolt pistol](../weapons/bolt-pistol.md) | 30m | S/2/– | 1d10+5 X | 4 | 12 | Full | Tearing |
-| compact [laspistol](../weapons/laspistol.md) | 15 | S/–/– | 1d10+1 E | — | 15 | Full | Reliable |
-| [Power Fist](../weapons/power-fist.md) | — | — | — | — | — | — | 2d10+7 Power Field, Unwieldy |
+| [Bolt pistol](../weapons/bolt-pistol.md) | 30m | S/2/– | 1d10+5 X | 4 | 12 | Full | [Tearing](../qualities/tearing-quality.md) |
+| compact [laspistol](../weapons/laspistol.md) | 15 | S/–/– | 1d10+1 E | — | 15 | Full | [Reliable](../qualities/reliable-quality.md) |
+| [Power Fist](../weapons/power-fist.md) | — | — | — | — | — | — | 2d10+7 Power Field, [Unwieldy](../qualities/unwieldy-quality.md) |
 
 _Source: DH1 Haarlock's Legacy 3: Dead Stars, p. 64_
 

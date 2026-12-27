@@ -38,8 +38,8 @@ sources:
 
 | Weapon | Mounting | Facing | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|---|---|
-| [Assault cannon](../weapons/assault-cannon.md) | Driver-operated | Front | — | 150m | –/–/10 | 3d10+6 I | 6 | 300 | 3 Full | Tearing |
-| [Missile Launcher](../weapons/missile-launcher.md) | Driver-operated | — | Heavy | 250m | S/–/– | — | — | — | — | Twin-Linked, may fire any missiles found on page 150 of the DEATHWATCH Rulebook |
+| [Assault cannon](../weapons/assault-cannon.md) | Driver-operated | Front | — | 150m | –/–/10 | 3d10+6 I | 6 | 300 | 3 Full | [Tearing](../qualities/tearing-quality.md) |
+| [Missile Launcher](../weapons/missile-launcher.md) | Driver-operated | — | Heavy | 250m | S/–/– | — | — | — | — | [Twin-Linked](../qualities/twin-linked-quality.md), may fire any missiles found on page 150 of the DEATHWATCH Rulebook |
 
 ### Special rules
 

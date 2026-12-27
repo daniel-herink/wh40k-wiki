@@ -34,6 +34,6 @@ sources:
 
 | Weapon | Range | Damage | Pen | Special |
 |---|---|---|---|---|
-| [Spear](../weapons/spear.md) | 10m | 1d10 R | 0 | Primitive |
+| [Spear](../weapons/spear.md) | 10m | 1d10 R | 0 | [Primitive](../qualities/primitive-quality.md) |
 
 _Source: DH1 Book of Judgement, p. 139_

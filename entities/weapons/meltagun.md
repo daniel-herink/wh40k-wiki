@@ -35,11 +35,11 @@ aliases: ["Meltagun (Mars)", "Meltagun (Mezoa)", "Ultimo", "Voss-pattern Mark II
 | Source | Page | Authority | Mode | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | DH1 Core Rulebook | 131 | official | — | Basic | 20m | S/–/– | 2d10+4 E | 12 | 5 | 2 Full | — | 8 kg | 4,000 | Rare |
-| BC Core Rulebook | 155 | official | — | Basic | 20m | S/–/– | 2d10+10E | 12 | 5 | 2 Full | Melta | 15 kg | — | Very Rare |
-| OW Core Rulebook | 175 | official | — | Basic | 20m | S/–/– | 2d10+10 E | 12 | 5 | Full | Melta | 15 kg | — | Very Rare |
-| DH2 Core Rulebook | 153 | official | — | Basic | 20m | S/–/– | 2d10+10 E | 12 | 5 | Full | Melta | 15 kg | — | Very Rare |
-| RT The Fringe is Yours | 95 | fan | – | Basic | 20m | S/-/- | 2d10+10E | 12 | — | — | Melta | — | — | Very Rare |
-| RT The Fringe is Yours | 124 | fan | – | Basic | 20m | S/-/- | 2d10+10E | 12 | 5 | Full | Melta | — | — | Very Rare |
+| BC Core Rulebook | 155 | official | — | Basic | 20m | S/–/– | 2d10+10E | 12 | 5 | 2 Full | [Melta](../qualities/melta-quality.md) | 15 kg | — | Very Rare |
+| OW Core Rulebook | 175 | official | — | Basic | 20m | S/–/– | 2d10+10 E | 12 | 5 | Full | [Melta](../qualities/melta-quality.md) | 15 kg | — | Very Rare |
+| DH2 Core Rulebook | 153 | official | — | Basic | 20m | S/–/– | 2d10+10 E | 12 | 5 | Full | [Melta](../qualities/melta-quality.md) | 15 kg | — | Very Rare |
+| RT The Fringe is Yours | 95 | fan | – | Basic | 20m | S/-/- | 2d10+10E | 12 | — | — | [Melta](../qualities/melta-quality.md) | — | — | Very Rare |
+| RT The Fringe is Yours | 124 | fan | – | Basic | 20m | S/-/- | 2d10+10E | 12 | 5 | Full | [Melta](../qualities/melta-quality.md) | — | — | Very Rare |
 
 ### Description
 

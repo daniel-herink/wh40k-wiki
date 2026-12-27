@@ -3,7 +3,7 @@ title: "Belasco Dueling Pistol"
 slug: belasco-dueling-pistol
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -17,7 +17,7 @@ class: ["Pistol"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT Core Rulebook | 119 | official | Pistol | 45m | S/–/– | 1d10+5 E | 4 | 1 | Full | Accurate | 1.5 kg | Very Rare |
+| RT Core Rulebook | 119 | official | Pistol | 45m | S/–/– | 1d10+5 E | 4 | 1 | Full | [Accurate](../qualities/accurate-quality.md) | 1.5 kg | Very Rare |
 
 ## Description
 

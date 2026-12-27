@@ -42,7 +42,7 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| Sacrificial blade | — | — | 1d5+4 R | — | — | — | Primitive |
+| Sacrificial blade | — | — | 1d5+4 R | — | — | — | [Primitive](../qualities/primitive-quality.md) |
 | [stub automatic](../weapons/stub-automatic.md) | 30m | S/3/– | 1d10+3 I | 0 | 9 | Full | — |
 
 _Source: RT Hostile Acquisitions, p. 126_

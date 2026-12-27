@@ -3,7 +3,7 @@ title: "Crotalid"
 slug: crotalid
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [creature, beasts-and-monsters, line-dw]
 sources:
@@ -37,8 +37,8 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Jaws | 1d10+7 R | 3 | Tearing, Primitive |
-| Claws | 1d5+7 I | 2 | Tearing, Primitive |
+| Jaws | 1d10+7 R | 3 | [Tearing](../qualities/tearing-quality.md), [Primitive](../qualities/primitive-quality.md) |
+| Claws | 1d5+7 I | 2 | [Tearing](../qualities/tearing-quality.md), [Primitive](../qualities/primitive-quality.md) |
 
 ### Special rules
 

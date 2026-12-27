@@ -3,7 +3,7 @@ title: "Nob Guzzmasha"
 slug: nob-guzzmasha
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [ow]
 tags: [npc, orks, line-ow]
 sources:
@@ -40,8 +40,8 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Power klaw](../weapons/power-klaw.md) | Melee | — | — | 2d10+17 R | 7 | — | — | Power Field, Unwieldy |
-| twin-linked [shoota](../weapons/shoota.md) | Basic | 60m | S/3/– | 1d10+4 I | 0 | 60 | Full | Inaccurate, Twinlinked, Unreliable |
+| [Power klaw](../weapons/power-klaw.md) | Melee | — | — | 2d10+17 R | 7 | — | — | [Power Field](../qualities/power-field-quality.md), [Unwieldy](../qualities/unwieldy-quality.md) |
+| twin-linked [shoota](../weapons/shoota.md) | Basic | 60m | S/3/– | 1d10+4 I | 0 | 60 | Full | [Inaccurate](../qualities/inaccurate-quality.md), [Twinlinked](../qualities/twin-linked-quality.md), [Unreliable](../qualities/unreliable-quality.md) |
 
 ### Special rules
 

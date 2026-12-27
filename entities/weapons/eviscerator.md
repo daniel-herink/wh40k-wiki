@@ -21,11 +21,11 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|
-| DH1 Blood of Martyrs | 117 | official | Melee | — | 1d10+10 R | 5 | Tearing, Special, Unwieldy | 12 kg | 750 | Scarce |
-| DH1 The Inquisitor's Handbook | 189 | official | Melee | — | 1d10+10 R | 5 | Tearing, Special, Unwieldy | 12 kg | 750 | Scarce |
-| RT Faith and Coin | 90 | official | Melee | — | 2d10+3 R | 5 | Tearing, Unwieldy | 12 kg | — | Very Rare |
-| OW Core Rulebook | 186 | official | Melee | — | 2d10 R | 9 | Razor Sharp, Tearing, Unwieldy | 15 kg | — | Very Rare |
-| DH2 Core Rulebook | 160 | official | Melee | — | 2d10 R | 9 | Razor Sharp, Tearing, Unwieldy | 15 kg | — | Very Rare |
+| DH1 Blood of Martyrs | 117 | official | Melee | — | 1d10+10 R | 5 | [Tearing](../qualities/tearing-quality.md), Special, [Unwieldy](../qualities/unwieldy-quality.md) | 12 kg | 750 | Scarce |
+| DH1 The Inquisitor's Handbook | 189 | official | Melee | — | 1d10+10 R | 5 | [Tearing](../qualities/tearing-quality.md), Special, [Unwieldy](../qualities/unwieldy-quality.md) | 12 kg | 750 | Scarce |
+| RT Faith and Coin | 90 | official | Melee | — | 2d10+3 R | 5 | [Tearing](../qualities/tearing-quality.md), [Unwieldy](../qualities/unwieldy-quality.md) | 12 kg | — | Very Rare |
+| OW Core Rulebook | 186 | official | Melee | — | 2d10 R | 9 | [Razor Sharp](../qualities/razor-sharp-quality.md), [Tearing](../qualities/tearing-quality.md), [Unwieldy](../qualities/unwieldy-quality.md) | 15 kg | — | Very Rare |
+| DH2 Core Rulebook | 160 | official | Melee | — | 2d10 R | 9 | [Razor Sharp](../qualities/razor-sharp-quality.md), [Tearing](../qualities/tearing-quality.md), [Unwieldy](../qualities/unwieldy-quality.md) | 15 kg | — | Very Rare |
 
 ## Description
 

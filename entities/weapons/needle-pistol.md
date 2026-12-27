@@ -20,10 +20,10 @@ class: ["Pistol"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 Core Rulebook | 132 | official | Pistol | 30m | S/–/– | 1d10 R | 0 | 6 | Full | Accurate, Toxic | 1.5 kg | 1,250 | Very Rare |
-| RT Core Rulebook | 129 | official | Pistol | 30m | S/–/– | 1d10 R | 0 | 6 | Full | Accurate, Toxic | 1.5 kg | — | Very Rare |
-| OW Core Rulebook | 185 | official | Pistol | 30m | S/–/– | 1d10 R | 0 | 6 | Full | Accurate, Toxic (5), Felling (1) | 1.5 kg | — | Very Rare |
-| DH2 Core Rulebook | 154 | official | Pistol | 30m | S/–/– | 1d10 R | 0 | 6 | Full | Accurate, Felling (1), Toxic (5) | 1.5 kg | — | Very Rare |
+| DH1 Core Rulebook | 132 | official | Pistol | 30m | S/–/– | 1d10 R | 0 | 6 | Full | [Accurate](../qualities/accurate-quality.md), [Toxic](../qualities/toxic-quality.md) | 1.5 kg | 1,250 | Very Rare |
+| RT Core Rulebook | 129 | official | Pistol | 30m | S/–/– | 1d10 R | 0 | 6 | Full | [Accurate](../qualities/accurate-quality.md), [Toxic](../qualities/toxic-quality.md) | 1.5 kg | — | Very Rare |
+| OW Core Rulebook | 185 | official | Pistol | 30m | S/–/– | 1d10 R | 0 | 6 | Full | [Accurate](../qualities/accurate-quality.md), [Toxic](../qualities/toxic-quality.md) (5), [Felling](../qualities/felling-quality.md) (1) | 1.5 kg | — | Very Rare |
+| DH2 Core Rulebook | 154 | official | Pistol | 30m | S/–/– | 1d10 R | 0 | 6 | Full | [Accurate](../qualities/accurate-quality.md), [Felling](../qualities/felling-quality.md) (1), [Toxic](../qualities/toxic-quality.md) (5) | 1.5 kg | — | Very Rare |
 
 ## Description
 

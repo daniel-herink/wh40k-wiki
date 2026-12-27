@@ -3,7 +3,7 @@ title: "Model 41873 Rifle"
 slug: model-41873-rifle
 type: weapon
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt]
 tags: [weapon, line-rt, fan-made]
 authority: fan
@@ -20,7 +20,7 @@ class: ["Basic"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| RT Fear and Loathing 1.5.2 | 74 | fan | Basic | 150m | S/2/- | 2d10+5E | 6 | 15 | 2Full | Accurate, Gyro-stabilized | Extremely Rare |
+| RT Fear and Loathing 1.5.2 | 74 | fan | Basic | 150m | S/2/- | 2d10+5E | 6 | 15 | 2Full | [Accurate](../qualities/accurate-quality.md), [Gyro-stabilized](../qualities/gyro-stabilised-quality.md) | Extremely Rare |
 
 ## Description
 

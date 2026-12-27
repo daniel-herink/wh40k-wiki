@@ -3,7 +3,7 @@ title: "Chain Spear"
 slug: chain-spear
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [bc]
 tags: [weapon, line-bc]
 sources:
@@ -16,7 +16,7 @@ sources:
 
 | Source | Page | Authority | Range | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|
-| BC Tome of Blood | 39 | official | — | 1d10+3 R | 3 | Tearing | 7 kg | Scarce |
+| BC Tome of Blood | 39 | official | — | 1d10+3 R | 3 | [Tearing](../qualities/tearing-quality.md) | 7 kg | Scarce |
 
 ## Description
 

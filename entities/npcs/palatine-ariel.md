@@ -3,7 +3,7 @@ title: "Palatine Ariel"
 slug: palatine-ariel
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [npc, people-of-the-imperium, line-dw]
 sources:
@@ -36,8 +36,8 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| Master-Crafted Godwyn De’Az Pattern Bolter | 90m | S/2/– | 1d10+9 X | 4 | 30 | Full | Reliable, Tearing |
-| The Blade of Condemnation | — | — | 1d10+13 R | 7 | — | — | Balanced, Power Field, Sanctified |
+| Master-Crafted Godwyn De’Az Pattern Bolter | 90m | S/2/– | 1d10+9 X | 4 | 30 | Full | [Reliable](../qualities/reliable-quality.md), [Tearing](../qualities/tearing-quality.md) |
+| The Blade of Condemnation | — | — | 1d10+13 R | 7 | — | — | [Balanced](../qualities/balanced-quality.md), [Power Field](../qualities/power-field-quality.md), [Sanctified](../qualities/sanctified-quality.md) |
 
 _The Blade of Condemnation: The Blade of Condemnation is Master-crafted, and thus adds +10 to WS Tests._
 

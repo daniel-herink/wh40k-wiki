@@ -3,7 +3,7 @@ title: "Erioch-Pattern Fire Wasp"
 slug: erioch-pattern-fire-wasp
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [creature, servitors-and-servo-skulls, line-dw]
 sources:
@@ -38,8 +38,8 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| [Astartes Flamer](../weapons/astartes-flamer.md) | 20m | S/–/– | 2d10+2 E | 3 | 6 | 2Full | Flame |
-| Micro-Breaching Augur | — | — | 2d10+6 R | 4 | — | — | Tearing, Unwieldy |
+| [Astartes Flamer](../weapons/astartes-flamer.md) | 20m | S/–/– | 2d10+2 E | 3 | 6 | 2Full | [Flame](../qualities/flame-quality.md) |
+| Micro-Breaching Augur | — | — | 2d10+6 R | 4 | — | — | [Tearing](../qualities/tearing-quality.md), [Unwieldy](../qualities/unwieldy-quality.md) |
 
 ### Special rules
 

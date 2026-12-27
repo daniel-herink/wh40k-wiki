@@ -3,7 +3,7 @@ title: "Sollex Electo-pult"
 slug: sollex-electo-pult
 type: weapon
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [rt]
 tags: [weapon, line-rt, no-description]
 sources:
@@ -17,7 +17,7 @@ class: ["Heavy"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT Faith and Coin | 84 | official | Heavy | 500m | S/–/– | 3d10+10 X | 10 | 1 | 3 Full | Accurate, Blast (1), Overheats | 38 kg | Extremely Rare |
+| RT Faith and Coin | 84 | official | Heavy | 500m | S/–/– | 3d10+10 X | 10 | 1 | 3 Full | [Accurate](../qualities/accurate-quality.md), [Blast](../qualities/blast-quality.md) (1), [Overheats](../qualities/overheats-quality.md) | 38 kg | Extremely Rare |
 
 ## Description
 

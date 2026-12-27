@@ -45,8 +45,8 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Stub Revolver](../weapons/stub-revolver.md) | Pistol | 30m | S/–/– | 1d10+3 (I) | 0 | 6 | 2 Full | Reliable |
-| [Force Staff](../weapons/force-staff.md) | Melee | — | — | 1d10+7 (E) | 6 | — | — | Force |
+| [Stub Revolver](../weapons/stub-revolver.md) | Pistol | 30m | S/–/– | 1d10+3 (I) | 0 | 6 | 2 Full | [Reliable](../qualities/reliable-quality.md) |
+| [Force Staff](../weapons/force-staff.md) | Melee | — | — | 1d10+7 (E) | 6 | — | — | [Force](../qualities/force-quality.md) |
 
 _Source: DH2 Gamemaster's Kit, p. 23_
 

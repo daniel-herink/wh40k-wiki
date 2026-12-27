@@ -3,7 +3,7 @@ title: "Bullpup Lasgun"
 slug: bullpup-lasgun
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [ow]
 tags: [weapon, line-ow, no-description]
 sources:
@@ -17,7 +17,7 @@ class: ["Basic"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| OW Core Rulebook | 175 | official | Basic | 90m | S/2/– | 1d10+3 E | 0 | 60 | Full | Reliable | 3.5 kg | Average |
+| OW Core Rulebook | 175 | official | Basic | 90m | S/2/– | 1d10+3 E | 0 | 60 | Full | [Reliable](../qualities/reliable-quality.md) | 3.5 kg | Average |
 
 ## Description
 

@@ -43,8 +43,8 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| Ryza-pattern [plasma pistol](../weapons/plasma-pistol.md) | Pistol | 30m | S/2/– | 1d10+6 E | 6 | 10 | 3 Full | Overheat |
-| [Power Sword](../weapons/power-sword.md) | Melee | — | — | 1d10+8 E | 6 | — | — | Balanced, Power Field |
+| Ryza-pattern [plasma pistol](../weapons/plasma-pistol.md) | Pistol | 30m | S/2/– | 1d10+6 E | 6 | 10 | 3 Full | [Overheat](../qualities/overheats-quality.md) |
+| [Power Sword](../weapons/power-sword.md) | Melee | — | — | 1d10+8 E | 6 | — | — | [Balanced](../qualities/balanced-quality.md), [Power Field](../qualities/power-field-quality.md) |
 
 ### Special rules
 

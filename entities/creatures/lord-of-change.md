@@ -50,8 +50,8 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Claws and Beak | 1d10+12 R | — | Natural Weapons, Tearing |
-| Staff of Tzeentch | 2d10+14 I | — | Tearing, Warp Weapon |
+| Claws and Beak | 1d10+12 R | — | Natural Weapons, [Tearing](../qualities/tearing-quality.md) |
+| Staff of Tzeentch | 2d10+14 I | — | [Tearing](../qualities/tearing-quality.md), [Warp Weapon](../qualities/warp-weapon-quality.md) |
 
 #### Special rules
 
@@ -168,7 +168,7 @@ _Source: BC Core Rulebook, p. 358–359_
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| [Staff of Change](../weapons/staff-of-change.md) | Melee | 2d10+12 (E) | — | Felling (4), Power Field, Warp Weapon |
+| [Staff of Change](../weapons/staff-of-change.md) | Melee | 2d10+12 (E) | — | [Felling](../qualities/felling-quality.md) (4), [Power Field](../qualities/power-field-quality.md), [Warp Weapon](../qualities/warp-weapon-quality.md) |
 
 #### Special rules
 

@@ -3,7 +3,7 @@ title: "Squiggoth"
 slug: squiggoth
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [ow]
 tags: [creature, orks, line-ow]
 sources:
@@ -41,8 +41,8 @@ sources:
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| Big fangs | Melee | 2d10+22 R | 10 | Tearing |
-| stompy feet | Melee | 2d10+22 I | 8 | Concussive [5] |
+| Big fangs | Melee | 2d10+22 R | 10 | [Tearing](../qualities/tearing-quality.md) |
+| stompy feet | Melee | 2d10+22 I | 8 | [Concussive](../qualities/concussive-quality.md) [5] |
 
 _Source: OW Enemies of the Imperium, p. 60_
 

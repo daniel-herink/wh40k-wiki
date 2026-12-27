@@ -3,7 +3,7 @@ title: "Brutalised Tau Fire Warrior"
 slug: brutalised-tau-fire-warrior
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [rt]
 tags: [creature, tau-empire, line-rt]
 sources:
@@ -36,8 +36,8 @@ sources:
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| Mono-sword | Melee | 1d10+3 R | 2 | Balanced |
-| bonding knife | Melee | 1d5+3 | — | Primitive |
+| Mono-sword | Melee | 1d10+3 R | 2 | [Balanced](../qualities/balanced-quality.md) |
+| bonding knife | Melee | 1d5+3 | — | [Primitive](../qualities/primitive-quality.md) |
 
 _Source: RT The Soul Reaver, p. 129_
 

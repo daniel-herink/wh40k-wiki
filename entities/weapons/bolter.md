@@ -3,7 +3,7 @@ title: "Bolter"
 slug: bolter
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [bc]
 tags: [weapon, line-bc, no-description]
 sources:
@@ -17,7 +17,7 @@ class: ["Basic"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| BC Core Rulebook | 155 | official | Basic | 100m | S/3/– | 1d10+5X | 4 | 24 | Full | Tearing | 7 kg | Very Rare |
+| BC Core Rulebook | 155 | official | Basic | 100m | S/3/– | 1d10+5X | 4 | 24 | Full | [Tearing](../qualities/tearing-quality.md) | 7 kg | Very Rare |
 
 ## Description
 

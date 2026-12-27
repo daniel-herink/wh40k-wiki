@@ -37,6 +37,6 @@ sources:
 | Weapon | Range | RoF | Damage | Pen | Reload | Special |
 |---|---|---|---|---|---|---|
 | [Heavy Stubber](../weapons/heavy-stubber.md) | 120m | –/–/10 | 1d10+4 I | 3 | 2 Full | — |
-| Outsized Fist | — | — | 2d5 I | — | — | Primitive |
+| Outsized Fist | — | — | 2d5 I | — | — | [Primitive](../qualities/primitive-quality.md) |
 
 _Source: DH1 Book of Judgement, p. 140_

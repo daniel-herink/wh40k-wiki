@@ -52,9 +52,9 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| Best Quality Shuriken Catapult | 60m | S/3/10 | 1d10+4 R | 6 | 100 | 2 Full | Reliable |
-| Eldar [Laspistol](../weapons/laspistol.md) | 30m | S/–/– | 1d10+2 E | 0 | 30 | Full | Reliable |
-| xeno-crafted mono-sword | — | — | 1d10+3 R | 2 | — | — | Balanced |
+| Best Quality Shuriken Catapult | 60m | S/3/10 | 1d10+4 R | 6 | 100 | 2 Full | [Reliable](../qualities/reliable-quality.md) |
+| Eldar [Laspistol](../weapons/laspistol.md) | 30m | S/–/– | 1d10+2 E | 0 | 30 | Full | [Reliable](../qualities/reliable-quality.md) |
+| xeno-crafted mono-sword | — | — | 1d10+3 R | 2 | — | — | [Balanced](../qualities/balanced-quality.md) |
 | plasma grenade | — | — | — | — | — | — | — |
 | blind grenade | — | — | — | — | — | — | — |
 
@@ -96,9 +96,9 @@ _Source: RT Warpstorm 3: Fallen Suns, p. 63, 21_
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| Best Quality Shuriken catapult | 60m | S/3/10 | 1d10+4 R | 6 | 100 | 2 Full | Reliable |
-| xenocrafted [laspistol](../weapons/laspistol.md) | 30m | S/–/– | 1d10+2 E | 0 | 30 | Full | Reliable |
-| xeno-crafted mono-sword | — | — | 1d10+3 R | 2 | — | — | Balanced |
+| Best Quality Shuriken catapult | 60m | S/3/10 | 1d10+4 R | 6 | 100 | 2 Full | [Reliable](../qualities/reliable-quality.md) |
+| xenocrafted [laspistol](../weapons/laspistol.md) | 30m | S/–/– | 1d10+2 E | 0 | 30 | Full | [Reliable](../qualities/reliable-quality.md) |
+| xeno-crafted mono-sword | — | — | 1d10+3 R | 2 | — | — | [Balanced](../qualities/balanced-quality.md) |
 | plasma grenade | — | — | — | — | — | — | — |
 | blind grenade | — | — | — | — | — | — | — |
 

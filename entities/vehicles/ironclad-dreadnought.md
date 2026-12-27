@@ -46,10 +46,10 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Special |
 |---|---|---|---|---|---|---|
-| Seismic Hammer (Left Arm) | — | — | 2d10+25 I | 5 | — | Unwieldy, deals an additional 2d10 damage to structures |
+| Seismic Hammer (Left Arm) | — | — | 2d10+25 I | 5 | — | [Unwieldy](../qualities/unwieldy-quality.md), deals an additional 2d10 damage to structures |
 | Auxiliary Astartes Meltagun (Left Arm) | 20m | S/–/– | 2d10+10 E | 13 | 5 | — |
-| Dreadnought Close Combat Weapon (Right Arm) | — | — | 2d10+24 E | 6 | — | Power Field |
-| Auxiliary Astartes Heavy Flamer (Right Arm) | 30m | S/–/– | 2d10+8 E | 6 | 20 | Flame |
+| Dreadnought Close Combat Weapon (Right Arm) | — | — | 2d10+24 E | 6 | — | [Power Field](../qualities/power-field-quality.md) |
+| Auxiliary Astartes Heavy Flamer (Right Arm) | 30m | S/–/– | 2d10+8 E | 6 | 20 | [Flame](../qualities/flame-quality.md) |
 
 #### Special rules
 
@@ -91,14 +91,14 @@ _Source: DW Rising Tempest, p. 133_
 
 | Weapon | Facing | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|---|
-| Seismic Hammer (Left Arm) | — | Melee | — | — | 2d10+25 I | 5 | — | — | Unwieldy, deals an additional 2d10 damage to structures |
-| [Astartes Heavy Flamer](../weapons/astartes-heavy-flamer.md) † | — | Heavy | 30m | S/–/– | 2d10+6 E | 6 | 20 | — | Flame |
+| Seismic Hammer (Left Arm) | — | Melee | — | — | 2d10+25 I | 5 | — | — | [Unwieldy](../qualities/unwieldy-quality.md), deals an additional 2d10 damage to structures |
+| [Astartes Heavy Flamer](../weapons/astartes-heavy-flamer.md) † | — | Heavy | 30m | S/–/– | 2d10+6 E | 6 | 20 | — | [Flame](../qualities/flame-quality.md) |
 | Astartes Meltagun † | — | Basic | 20m | S/–/– | 2d10+8 E | 13 | 5 | — | — |
-| Dreadnought Close Combat Weapon †† | — | Melee | — | — | 2d10+24 E | 6 | — | — | Power Field |
-| Dreadnought Chainfist †† | — | Melee | — | — | 2d10+22 R | 8 | — | — | Tearing |
+| Dreadnought Close Combat Weapon †† | — | Melee | — | — | 2d10+24 E | 6 | — | — | [Power Field](../qualities/power-field-quality.md) |
+| Dreadnought Chainfist †† | — | Melee | — | — | 2d10+22 R | 8 | — | — | [Tearing](../qualities/tearing-quality.md) |
 | [Astartes Storm Bolter](../weapons/astartes-storm-bolter.md) ††† | — | Basic | 100m | S/2/4 | 2d10+5 X | 5 | 200 | — | — |
-| [Astartes Heavy Flamer](../weapons/astartes-heavy-flamer.md) ††† | — | Heavy | 30m | S/–/– | 2d10+6 E | 6 | 20 | — | Flame |
-| Hurricane Bolters †† | Front | — | 50m | –/6/12 | 2d10+5 X | 4 | 300 | 3 Full | Tearing, Twin-linked |
+| [Astartes Heavy Flamer](../weapons/astartes-heavy-flamer.md) ††† | — | Heavy | 30m | S/–/– | 2d10+6 E | 6 | 20 | — | [Flame](../qualities/flame-quality.md) |
+| Hurricane Bolters †† | Front | — | 50m | –/6/12 | 2d10+5 X | 4 | 300 | 3 Full | [Tearing](../qualities/tearing-quality.md), [Twin-linked](../qualities/twin-linked-quality.md) |
 
 † This may be equipped with one of two auxiliary weapon systems.
 

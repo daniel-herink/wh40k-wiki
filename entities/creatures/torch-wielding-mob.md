@@ -36,8 +36,8 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Pump-Action Shotgun](../weapons/pump-action-shotgun.md) | Basic | 30m | S/–/– | 1d10+4 I | 0 | 8 | 2 Full | Scatter |
-| Farm Implement | Melee | — | — | 1d10+2 I | 0 | — | — | Primitive, Unbalanced |
+| [Pump-Action Shotgun](../weapons/pump-action-shotgun.md) | Basic | 30m | S/–/– | 1d10+4 I | 0 | 8 | 2 Full | [Scatter](../qualities/scatter-quality.md) |
+| Farm Implement | Melee | — | — | 1d10+2 I | 0 | — | — | [Primitive](../qualities/primitive-quality.md), [Unbalanced](../qualities/unbalanced-quality.md) |
 
 ### Special rules
 
@@ -45,7 +45,7 @@ sources:
 
 **Vast and Overwhelming:** A mob is composed of dozens or even hundreds of individuals and is capable of attacking many Explorers at once. It can make additional attacks as part of a Standard Attack Action, dividing its attacks as evenly as possible between all enemies it is currently engaging (see Table 5–1: Mob Strength for details). Characters surrounded by a mob suffer a –30 penalty to Tests to Dodge and Parry.
 
-**Wall of Bodies:** Attacks made with melee or ranged weapons against a mob deal half their listed Damage. Weapons with the Blast, Flame, or Scatter Quality, or that otherwise cover an area, deal full Damage to a mob. Mobs cannot be Knocked Down, Grappled, or Pinned. Mobs cannot Dodge, Parry, or benefit from cover. Mobs do not gain Fatigue, but instead suffer one Wound (ignoring Armour and Toughness Bonus) for each point of Fatigue that they would gain.
+**Wall of Bodies:** Attacks made with melee or ranged weapons against a mob deal half their listed Damage. Weapons with the [Blast](../qualities/blast-quality.md), [Flame](../qualities/flame-quality.md), or [Scatter](../qualities/scatter-quality.md) Quality, or that otherwise cover an area, deal full Damage to a mob. Mobs cannot be Knocked Down, Grappled, or Pinned. Mobs cannot Dodge, Parry, or benefit from cover. Mobs do not gain Fatigue, but instead suffer one Wound (ignoring Armour and Toughness Bonus) for each point of Fatigue that they would gain.
 
 _Source: RT The Navis Primer, p. 116_
 

@@ -38,9 +38,9 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| Shockbow | Basic | 30m | S/–/– | 1d10+4 (E) | 1 | 10 | 1 Full | Concussive (2), Shocking |
+| Shockbow | Basic | 30m | S/–/– | 1d10+4 (E) | 1 | 10 | 1 Full | [Concussive](../qualities/concussive-quality.md) (2), [Shocking](../qualities/shocking-quality.md) |
 | Combat Truncheon | Melee | — | — | 1d10+3 (I) | 0 | — | — | — |
-| [Stun Grenades](../gear/grenades-and-missiles.md#stun-grenade) | Thrown | — | — | — | 0 | — | — | Blast (3), Concussive (2) |
+| [Stun Grenades](../gear/grenades-and-missiles.md#stun-grenade) | Thrown | — | — | — | 0 | — | — | [Blast](../qualities/blast-quality.md) (3), [Concussive](../qualities/concussive-quality.md) (2) |
 
 ### Special rules
 

@@ -41,7 +41,7 @@ sources:
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| [Chainsword](../weapons/chainsword.md) | Melee | 1d10+4 (R) | 2 | Balanced, Tearing |
+| [Chainsword](../weapons/chainsword.md) | Melee | 1d10+4 (R) | 2 | [Balanced](../qualities/balanced-quality.md), [Tearing](../qualities/tearing-quality.md) |
 
 ### Special rules
 

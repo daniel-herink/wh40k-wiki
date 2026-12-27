@@ -3,7 +3,7 @@ title: "Ministorum Priest (OW)"
 slug: ministorum-priest-ow
 type: ow-speciality
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [ow]
 tags: [speciality, support-specialist, line-ow]
 sources:
@@ -25,7 +25,7 @@ Only War [Support Specialist speciality](specialities.md).
 
 **Starting Talents:** [Hatred](../talents/hatred.md) (Any), [Unshakeable Faith](../talents/unshakeable-faith.md), [Weapon Training](../talents/weapon-training.md) (Chain, Las or Solid Projectile, Flame, Low-Tech).
 
-**Specialist Equipment:** Ecclesiarchy robes, Common Craftsmanship flamer, Common Craftsmanship chainsword, book of scripture.
+**Specialist Equipment:** Ecclesiarchy robes, [Common Craftsmanship](../qualities/craftsmanship.md) flamer, Common Craftsmanship chainsword, book of scripture.
 
 **Wounds:** 9+1d5
 

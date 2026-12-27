@@ -33,14 +33,14 @@ sources:
 
 **Talents:** [Air of Authority](../talents/air-of-authority.md), [Decadence](../talents/decadence.md), [Disturbing Voice](../talents/disturbing-voice.md), [Exotic Weapon Training](../talents/exotic-weapon-training.md) (Digital Weapons), [Iron Discipline](../talents/iron-discipline.md), [Leap Up](../talents/leap-up.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Universal), [Peer](../talents/peer.md) (Nobility, Underworld), [Pistol Weapon Training](../talents/pistol-weapon-training.md) (Universal), [Resistance](../talents/resistance.md) (Fear), [Talented](../talents/talented.md) (Command), [Touched by the Fates](../talents/touched-by-the-fates.md)
 
-**Armour:** Best Craftsmanship Integral Mesh-weave (Body 5, Arms 5, Legs, 5)
+**Armour:** [Best Craftsmanship](../qualities/craftsmanship.md) Integral Mesh-weave (Body 5, Arms 5, Legs, 5)
 
 **Gear:** Micro-bead, voidsuit, wardrobe of fine clothing, dress uniform, working uniform, charm, filtration plugs, auto quill, data-slate, multicompass
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
 | Digi-melta | 3m | S/–/– | 2d10+4 E | 12 | 1 | Full | — |
-| Discipline—Best Craftsmanship Power Sword | — | — | 1d10+9 E | 6 | — | — | Balanced, Power Field, +5 to Parry |
+| Discipline—Best Craftsmanship Power Sword | — | — | 1d10+9 E | 6 | — | — | [Balanced](../qualities/balanced-quality.md), [Power Field](../qualities/power-field-quality.md), +5 to Parry |
 
 ### Special rules
 

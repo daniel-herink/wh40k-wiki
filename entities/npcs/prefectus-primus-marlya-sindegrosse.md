@@ -36,7 +36,7 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| Good quality compact stub automatic | Pistol | 15m | S/3/– | 1d10+2 I | 0 | 5 | 2 Full | Reliable |
+| Good quality compact stub automatic | Pistol | 15m | S/3/– | 1d10+2 I | 0 | 5 | 2 Full | [Reliable](../qualities/reliable-quality.md) |
 
 ### Special rules
 

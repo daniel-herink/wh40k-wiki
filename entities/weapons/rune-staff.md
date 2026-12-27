@@ -3,7 +3,7 @@ title: "Rune Staff"
 slug: rune-staff
 type: weapon
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dw]
 tags: [weapon, line-dw]
 sources:
@@ -17,7 +17,7 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Dam | Pen | Special | Wt | Req | Renown |
 |---|---|---|---|---|---|---|---|---|---|
-| DW First Founding | 100 | official | Melee | 1d10+1 I | 0 | Balanced | 5 kg | 25 | Respected |
+| DW First Founding | 100 | official | Melee | 1d10+1 I | 0 | [Balanced](../qualities/balanced-quality.md) | 5 kg | 25 | Respected |
 
 ## Description
 

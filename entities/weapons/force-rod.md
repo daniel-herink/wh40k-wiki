@@ -3,7 +3,7 @@ title: "Force Rod"
 slug: force-rod
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [bc]
 tags: [weapon, line-bc, no-description]
 sources:
@@ -17,7 +17,7 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|
-| BC Core Rulebook | 165 | official | Melee | — | 1d5 I | 0 | Force | 1 kg | Near Unique |
+| BC Core Rulebook | 165 | official | Melee | — | 1d5 I | 0 | [Force](../qualities/force-quality.md) | 1 kg | Near Unique |
 
 ## Description
 

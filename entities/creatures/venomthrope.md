@@ -3,7 +3,7 @@ title: "Venomthrope"
 slug: venomthrope
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [creature, tyranids, line-dw]
 sources:
@@ -37,7 +37,7 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| [Lash Whips](../weapons/lash-whip.md) | 1d10+13 R | 3 | Flexible, Snare |
+| [Lash Whips](../weapons/lash-whip.md) | 1d10+13 R | 3 | [Flexible](../qualities/flexible-quality.md), [Snare](../qualities/snare-quality.md) |
 
 ### Special rules
 

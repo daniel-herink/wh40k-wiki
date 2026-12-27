@@ -3,7 +3,7 @@ title: "Tainted Servitor"
 slug: tainted-servitor
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [creature, servitors-and-servo-skulls, line-bc]
 sources:
@@ -38,7 +38,7 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Paired Chainswords | 1d10+8 | 2 | Balanced, Tearing |
+| Paired Chainswords | 1d10+8 | 2 | [Balanced](../qualities/balanced-quality.md), [Tearing](../qualities/tearing-quality.md) |
 
 _Source: BC Core Rulebook, p. 139_
 

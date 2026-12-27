@@ -3,7 +3,7 @@ title: "Dire Avenger Aspect Shell"
 slug: dire-avenger-aspect-shell
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [rt]
 tags: [creature, eldar, line-rt]
 sources:
@@ -34,7 +34,7 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| [Avenger Shuriken Catapult](../weapons/avenger-shuriken-catapult.md) | 80m | S/3/10 | 1d10+6 R | 6 | 100 | 2 Full | Reliable, Tearing |
+| [Avenger Shuriken Catapult](../weapons/avenger-shuriken-catapult.md) | 80m | S/3/10 | 1d10+6 R | 6 | 100 | 2 Full | [Reliable](../qualities/reliable-quality.md), [Tearing](../qualities/tearing-quality.md) |
 
 _Source: RT Warpstorm 3: Fallen Suns, p. 66_
 

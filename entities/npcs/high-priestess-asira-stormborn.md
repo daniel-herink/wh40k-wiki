@@ -3,7 +3,7 @@ title: "High Priestess Asira Stormborn"
 slug: high-priestess-asira-stormborn
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [rt]
 tags: [npc, people-of-the-imperium, line-rt]
 sources:
@@ -38,7 +38,7 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Sky-Father Staff | 1d10+4 I | — | pen 0, balanced |
+| Sky-Father Staff | 1d10+4 I | — | pen 0, [balanced](../qualities/balanced-quality.md) |
 
 ### Special rules
 

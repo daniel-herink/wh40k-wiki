@@ -36,7 +36,7 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| [Chain Sword](../weapons/chainsword.md) | 1d10+2 R | 2 | Balanced, Tearing |
+| [Chain Sword](../weapons/chainsword.md) | 1d10+2 R | 2 | [Balanced](../qualities/balanced-quality.md), [Tearing](../qualities/tearing-quality.md) |
 
 ### Special rules
 

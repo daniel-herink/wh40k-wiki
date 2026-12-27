@@ -39,7 +39,7 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Necrotic grasp | 1d10+9 R | — | Tearing, Toxic |
+| Necrotic grasp | 1d10+9 R | — | [Tearing](../qualities/tearing-quality.md), [Toxic](../qualities/toxic-quality.md) |
 | [necrotic sceptre](../weapons/necrotic-sceptre.md) | — | — | see sidebar |
 
 _Includes Strength Bonus._

@@ -3,7 +3,7 @@ title: "Sage (DH1)"
 slug: sage-dh1
 type: career
 created: 2026-12-23
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dh1]
 tags: [career, ascended-career, line-dh1]
 sources:
@@ -31,7 +31,7 @@ _Source: DH1 Ascension, p. 83, 84_
 
 **Talents:** Peer (Academics) (Influence Talent).
 
-**Gear:** Best-craftsmanship hellpistol or solid projectile pistol of choice, best-craftsmanship flak armour, one bestcraftsmanship cybernetic implant of choice, cerebral plug, auto-quill, badge of office, data-slate, micro-bead.
+**Gear:** [Best-craftsmanship](../qualities/craftsmanship.md) hellpistol or solid projectile pistol of choice, best-craftsmanship flak armour, one bestcraftsmanship cybernetic implant of choice, cerebral plug, auto-quill, badge of office, data-slate, micro-bead.
 
 _Source: DH1 Ascension, p. 84_
 

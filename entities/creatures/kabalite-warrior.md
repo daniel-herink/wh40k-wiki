@@ -56,7 +56,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Splinter rifle](../weapons/splinter-rifle.md) | Basic | 80m | S/3/5 | 1d10+2 R | 3 | 200 | 2 Full | Toxic |
+| [Splinter rifle](../weapons/splinter-rifle.md) | Basic | 80m | S/3/5 | 1d10+2 R | 3 | 200 | 2 Full | [Toxic](../qualities/toxic-quality.md) |
 | or | Melee | — | — | 1d10+3 R | 2 | — | — | — |
 | mono-blade | Melee | — | — | 1d5+3 R | 2 | — | — | — |
 
@@ -98,8 +98,8 @@ _Source: RT The Soul Reaver, p. 123_
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Splinter Rifle](../weapons/splinter-rifle.md) | Basic | 100m | S/3/5 | 1d10+2 R | 3 | 200 | 2 Full | Toxic [4] |
-| Poisoned Blade | — | — | — | 1d5+3 R | 2 | — | — | Toxic [0] |
+| [Splinter Rifle](../weapons/splinter-rifle.md) | Basic | 100m | S/3/5 | 1d10+2 R | 3 | 200 | 2 Full | [Toxic](../qualities/toxic-quality.md) [4] |
+| Poisoned Blade | — | — | — | 1d5+3 R | 2 | — | — | [Toxic](../qualities/toxic-quality.md) [0] |
 
 _Source: BC Core Rulebook, p. 374_
 
@@ -139,10 +139,10 @@ _Source: BC Core Rulebook, p. 374_
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Splinter rifle](../weapons/splinter-rifle.md) | Basic | 100m | S/3/5 | 1d10+2 R | 3 | 200 | 2 Full | Toxic [2] |
-| poisoned blade | Melee | — | — | 1d5+3 R | 2 | — | — | Toxic [2] |
-| [splinter cannon](../weapons/splinter-cannon.md) | Heavy | 150m | –/5/10 | 2d10+2 R | 4 | 300 | 2 Full | Toxic [4] |
-| [dark lance](../weapons/dark-lance.md) | Heavy | 200m | S/–/– | 4d10+7 E | 5 | 9 | 2 Full | Lance |
+| [Splinter rifle](../weapons/splinter-rifle.md) | Basic | 100m | S/3/5 | 1d10+2 R | 3 | 200 | 2 Full | [Toxic](../qualities/toxic-quality.md) [2] |
+| poisoned blade | Melee | — | — | 1d5+3 R | 2 | — | — | [Toxic](../qualities/toxic-quality.md) [2] |
+| [splinter cannon](../weapons/splinter-cannon.md) | Heavy | 150m | –/5/10 | 2d10+2 R | 4 | 300 | 2 Full | [Toxic](../qualities/toxic-quality.md) [4] |
+| [dark lance](../weapons/dark-lance.md) | Heavy | 200m | S/–/– | 4d10+7 E | 5 | 9 | 2 Full | [Lance](../qualities/lance-quality.md) |
 
 _Source: OW Core Rulebook, p. 358_
 
@@ -180,7 +180,7 @@ _Source: OW Core Rulebook, p. 358_
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Splinter Rifle](../weapons/splinter-rifle.md) | Basic | 80m | S/3/5 | 1d10+2 (R) | 3 | 180 | 2 Full | Toxic (2) |
+| [Splinter Rifle](../weapons/splinter-rifle.md) | Basic | 80m | S/3/5 | 1d10+2 (R) | 3 | 180 | 2 Full | [Toxic](../qualities/toxic-quality.md) (2) |
 
 #### Special rules
 

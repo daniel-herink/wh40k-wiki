@@ -3,7 +3,7 @@ title: "Incinerant Priest (OW)"
 slug: incinerant-priest-ow
 type: ow-speciality
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [ow]
 tags: [speciality, advanced, line-ow]
 sources:
@@ -25,7 +25,7 @@ Only War [advanced speciality](specialities.md).
 
 **New Talents:** Either [Radiant Presence](../talents/radiant-presence.md) and [Sure Strike](../talents/sure-strike.md) or [Litany of Condemnation](../talents/litany-of-condemnation.md)
 
-**Specialist Equipment:** Ecclesiarchy robes, Good Craftsmanship eviscerator with exterminator pack or Good Craftsmanship chainsword and Good Craftsmanship hand flamer or Pyrophoric vambrace, book of scripture
+**Specialist Equipment:** Ecclesiarchy robes, [Good Craftsmanship](../qualities/craftsmanship.md) eviscerator with exterminator pack or Good Craftsmanship chainsword and Good Craftsmanship hand flamer or Pyrophoric vambrace, book of scripture
 
 ## Specialist advances
 

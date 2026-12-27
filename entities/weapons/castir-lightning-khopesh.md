@@ -3,7 +3,7 @@ title: "Castir Lightning Khopesh"
 slug: castir-lightning-khopesh
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [bc]
 tags: [weapon, line-bc]
 sources:
@@ -17,11 +17,11 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|
-| BC Tome of Fate | 40 | official | Melee | — | 1d10+4 E | 4 | Balanced, Flexible, Power Field | 2 kg | Very Rare |
+| BC Tome of Fate | 40 | official | Melee | — | 1d10+4 E | 4 | [Balanced](../qualities/balanced-quality.md), [Flexible](../qualities/flexible-quality.md), [Power Field](../qualities/power-field-quality.md) | 2 kg | Very Rare |
 
 ## Description
 
-Almost the complete opposite of their heavier counterparts, the Hollow Blades of Forge Castir are designed as fast and agile duelling weapons. Often used in pairs, these elegant blades feature bowed handles that allow them to be spun and turned in the hand with very little effort. The thinness of the blades also makes them difficult to defend against, and their only true match in combat are the Polix blades. A Castir Lightning Khopesh has the Flexible Quality, although it may still be used to Parry as normal.
+Almost the complete opposite of their heavier counterparts, the Hollow Blades of Forge Castir are designed as fast and agile duelling weapons. Often used in pairs, these elegant blades feature bowed handles that allow them to be spun and turned in the hand with very little effort. The thinness of the blades also makes them difficult to defend against, and their only true match in combat are the Polix blades. A Castir Lightning Khopesh has the [Flexible](../qualities/flexible-quality.md) Quality, although it may still be used to Parry as normal.
 
 _Source: BC Tome of Fate, p. 40_
 

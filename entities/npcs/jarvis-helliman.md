@@ -3,7 +3,7 @@ title: "Jarvis Helliman"
 slug: jarvis-helliman
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [npc, people-of-the-imperium, line-bc]
 sources:
@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 11
 
-**Armour:** Poor Craftsmanship Mismatched Leathers (Arms 1, Body 1, Legs 1)
+**Armour:** [Poor Craftsmanship](../qualities/craftsmanship.md) Mismatched Leathers (Arms 1, Body 1, Legs 1)
 
 **Total TB:** 5
 
@@ -40,8 +40,8 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| [Combat Knife](../weapons/combat-knife.md) | — | — | 1d10+4 R | 2 | — | — | Balanced, Mono |
-| Poor Craftsmanship Scavenged Compact Stub Revolver | 20m | S/–/– | 1d10+3 I | 0 | 5 | 2 Full | Unreliable |
+| [Combat Knife](../weapons/combat-knife.md) | — | — | 1d10+4 R | 2 | — | — | [Balanced](../qualities/balanced-quality.md), Mono |
+| Poor Craftsmanship Scavenged Compact Stub Revolver | 20m | S/–/– | 1d10+3 I | 0 | 5 | 2 Full | [Unreliable](../qualities/unreliable-quality.md) |
 
 ### Special rules
 

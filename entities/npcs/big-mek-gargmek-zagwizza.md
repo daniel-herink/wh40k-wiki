@@ -3,7 +3,7 @@ title: "Big Mek Gargmek Zagwizza"
 slug: big-mek-gargmek-zagwizza
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [ow]
 tags: [npc, orks, line-ow]
 sources:
@@ -40,8 +40,8 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| Shokk Choppa | — | — | — | 1d10+8 R | 2 | — | — | Shocking, Tearing |
-| [Kustom Blasta](../weapons/kustom-blasta.md) | Basic | 100m | S/2/– | 2d10+5 E | 6 | 10 | 1 Full | Inaccurate, Scatter, Tearing |
+| Shokk Choppa | — | — | — | 1d10+8 R | 2 | — | — | [Shocking](../qualities/shocking-quality.md), [Tearing](../qualities/tearing-quality.md) |
+| [Kustom Blasta](../weapons/kustom-blasta.md) | Basic | 100m | S/2/– | 2d10+5 E | 6 | 10 | 1 Full | [Inaccurate](../qualities/inaccurate-quality.md), [Scatter](../qualities/scatter-quality.md), [Tearing](../qualities/tearing-quality.md) |
 
 _Source: OW Core Rulebook, p. 394_
 

@@ -38,7 +38,7 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Sledgehammer fists | 1d10+8 R or I | — | Primitive |
+| Sledgehammer fists | 1d10+8 R or I | — | [Primitive](../qualities/primitive-quality.md) |
 
 _Includes Strength Bonus._
 

@@ -3,7 +3,7 @@ title: "Warhammer"
 slug: warhammer
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt, ow, dh2]
 tags: [weapon, line-rt, line-ow, line-dh2]
 sources:
@@ -19,9 +19,9 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|
-| RT Core Rulebook | 132 | official | Melee | — | 1d10+2 I | 1 | Primitive | 4.5 kg | Scarce |
-| OW Core Rulebook | 186 | official | Melee | — | 1d10+2 I | 1 | Ogryn-Proof, Primitive (8) | 4.5 kg | Scarce |
-| DH2 Core Rulebook | 160 | official | Melee | — | 1d10+3 I | 1 | Concussive (1), Primitive (8) | 4.5 kg | Scarce |
+| RT Core Rulebook | 132 | official | Melee | — | 1d10+2 I | 1 | [Primitive](../qualities/primitive-quality.md) | 4.5 kg | Scarce |
+| OW Core Rulebook | 186 | official | Melee | — | 1d10+2 I | 1 | [Ogryn-Proof](../qualities/ogryn-proof-quality.md), [Primitive](../qualities/primitive-quality.md) (8) | 4.5 kg | Scarce |
+| DH2 Core Rulebook | 160 | official | Melee | — | 1d10+3 I | 1 | [Concussive](../qualities/concussive-quality.md) (1), [Primitive](../qualities/primitive-quality.md) (8) | 4.5 kg | Scarce |
 
 ## Description
 

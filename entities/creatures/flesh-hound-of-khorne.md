@@ -59,7 +59,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Teeth and claws | 1d10+10 R | — | Tearing |
+| Teeth and claws | 1d10+10 R | — | [Tearing](../qualities/tearing-quality.md) |
 
 _Includes Strength Bonus._
 
@@ -105,7 +105,7 @@ _Source: DH1 Creatures Anathema, p. 120_
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Teeth and Claws | 1d10+8 R | — | Tearing |
+| Teeth and Claws | 1d10+8 R | — | [Tearing](../qualities/tearing-quality.md) |
 
 #### Special rules
 
@@ -145,7 +145,7 @@ _Source: DH1 Daemon Hunter, p. 101_
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Teeth and claws | 1d10+10 R | 2 | Razor Sharp, Tearing |
+| Teeth and claws | 1d10+10 R | 2 | [Razor Sharp](../qualities/razor-sharp-quality.md), [Tearing](../qualities/tearing-quality.md) |
 
 #### Special rules
 
@@ -185,7 +185,7 @@ _Source: RT The Koronus Bestiary, p. 120_
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Teeth and Claws | 1d10+10 R | — | Tearing |
+| Teeth and Claws | 1d10+10 R | — | [Tearing](../qualities/tearing-quality.md) |
 
 _Source: RT Warpstorm 2: Citadel of Skulls, p. 63_
 
@@ -273,7 +273,7 @@ _Source: DW Rising Tempest, p. 137_
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| Teeth and claws | Melee | 1d10+12 R | 2 | Razor Sharp, Tearing |
+| Teeth and claws | Melee | 1d10+12 R | 2 | [Razor Sharp](../qualities/razor-sharp-quality.md), [Tearing](../qualities/tearing-quality.md) |
 
 #### Special rules
 
@@ -317,7 +317,7 @@ _Source: BC Tome of Blood, p. 90_
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| Teeth and Claws | Melee | 1d10+10 (R) | 2 | Razor Sharp, Tearing |
+| Teeth and Claws | Melee | 1d10+10 (R) | 2 | [Razor Sharp](../qualities/razor-sharp-quality.md), [Tearing](../qualities/tearing-quality.md) |
 
 #### Special rules
 

@@ -3,7 +3,7 @@ title: "Lhamaean"
 slug: lhamaean
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [ow]
 tags: [creature, dark-eldar, line-ow]
 sources:
@@ -40,12 +40,12 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| Blade of the Sisterhood | Melee | — | — | 1d10+3 R | 2 | — | — | Balanced, Crippling [4], Felling [4], Toxic [4] |
-| enhanced splinter pistol | Pistol | 30m | S/3/5 | 1d10+2 R | 3 | 50 | 2 Full | Crippling [4], Felling [4], Toxic [5] |
+| Blade of the Sisterhood | Melee | — | — | 1d10+3 R | 2 | — | — | [Balanced](../qualities/balanced-quality.md), [Crippling](../qualities/crippling-quality.md) [4], [Felling](../qualities/felling-quality.md) [4], [Toxic](../qualities/toxic-quality.md) [4] |
+| enhanced splinter pistol | Pistol | 30m | S/3/5 | 1d10+2 R | 3 | 50 | 2 Full | [Crippling](../qualities/crippling-quality.md) [4], [Felling](../qualities/felling-quality.md) [4], [Toxic](../qualities/toxic-quality.md) [5] |
 
 ### Special rules
 
-**Blessings of Shaimesh:** A Lhamaean can enhance the weapons of the Archon and his retinue before battle. A Lhamaean always treats her own weapons this way (already included in her profile, above), and can also enhance an additional number of weapons equal to her Intelligence Bonus (5). All weapons chosen for her attentions must possess the Toxic Quality. Each weapon blessed this way increases the value of its Toxic Quality by 2, gains the Felling (4) Quality (or increases the value of its Felling Quality by 2), and gains the Crippling (4) Quality (or increases the value of its Crippling Quality by 2). A given weapon can only be enhanced this way once, even if there are multiple Lhamaeans present.
+**Blessings of Shaimesh:** A Lhamaean can enhance the weapons of the Archon and his retinue before battle. A Lhamaean always treats her own weapons this way (already included in her profile, above), and can also enhance an additional number of weapons equal to her Intelligence Bonus (5). All weapons chosen for her attentions must possess the [Toxic](../qualities/toxic-quality.md) Quality. Each weapon blessed this way increases the value of its [Toxic](../qualities/toxic-quality.md) Quality by 2, gains the [Felling](../qualities/felling-quality.md) (4) Quality (or increases the value of its [Felling](../qualities/felling-quality.md) Quality by 2), and gains the [Crippling](../qualities/crippling-quality.md) (4) Quality (or increases the value of its [Crippling](../qualities/crippling-quality.md) Quality by 2). A given weapon can only be enhanced this way once, even if there are multiple Lhamaeans present.
 
 _Source: OW Enemies of the Imperium, p. 83_
 

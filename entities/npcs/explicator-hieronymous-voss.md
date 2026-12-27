@@ -36,9 +36,9 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| Cinder Crag Forge “Mauler” [Bolt Pistol](../weapons/bolt-pistol.md) | 30m | S/3/– | 1d10+5 X | 4 | 6 | Full | Reliable, Tearing |
-| Best Craftsmanship Eviscerator [Chainsword](../weapons/chainsword.md) | — | — | 2d10+8 R | 5 | — | — | Tearing, Unwieldy |
-| [Vivisector](../weapons/vivisector.md) | — | — | 1d5+5 R | 0 | — | — | Tearing, Unwieldy, Toxic |
+| Cinder Crag Forge “Mauler” [Bolt Pistol](../weapons/bolt-pistol.md) | 30m | S/3/– | 1d10+5 X | 4 | 6 | Full | [Reliable](../qualities/reliable-quality.md), [Tearing](../qualities/tearing-quality.md) |
+| Best Craftsmanship Eviscerator [Chainsword](../weapons/chainsword.md) | — | — | 2d10+8 R | 5 | — | — | [Tearing](../qualities/tearing-quality.md), [Unwieldy](../qualities/unwieldy-quality.md) |
+| [Vivisector](../weapons/vivisector.md) | — | — | 1d5+5 R | 0 | — | — | [Tearing](../qualities/tearing-quality.md), [Unwieldy](../qualities/unwieldy-quality.md), [Toxic](../qualities/toxic-quality.md) |
 
 _Includes Strength Bonus._
 

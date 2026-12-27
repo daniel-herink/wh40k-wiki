@@ -3,7 +3,7 @@ title: "Tech-Priest Enginseer (OW)"
 slug: tech-priest-enginseer-ow
 type: ow-speciality
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [ow]
 tags: [speciality, support-specialist, line-ow]
 sources:
@@ -35,7 +35,7 @@ Only War [Support Specialist speciality](specialities.md).
 
 ### Mechanicus
 
-Tech-Priest Enginseers gain the Mechanicus Implants Trait, which can be found on page 156. Additionally, a Tech-Priest Enginseer character begins play with a Good Craftsmanship mind impulse unit and two additional Good Craftsmanship cybernetics of his choice.
+Tech-Priest Enginseers gain the Mechanicus Implants Trait, which can be found on page 156. Additionally, a Tech-Priest Enginseer character begins play with a [Good Craftsmanship](../qualities/craftsmanship.md) mind impulse unit and two additional Good Craftsmanship cybernetics of his choice.
 
 ## Comrade advances
 

@@ -3,7 +3,7 @@ title: "Astartes Bolter (Godwyn)"
 slug: astartes-bolter-godwyn
 type: weapon
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dw, bc]
 tags: [weapon, line-dw, line-bc]
 sources:
@@ -20,9 +20,9 @@ class: ["Basic"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability | Req | Renown |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DW Core Rulebook | 146 | official | Basic | 100m | S/2/4 | 2d10+5 X | 5 | 28 | Full | Tearing | 18 kg | — | 5 | – |
-| DW Final Sanction (as “Bolter”) | 20 | official | — | 100m | S/2/4 | 2d10+5 | 5 | 28 | Full | Tearing | — | — | — | — |
-| BC Core Rulebook (as “Legion Bolter”) | 155 | official | Basic | 100m | S/3/– | 1d10+9X | 4 | 24 | Full | Tearing | 10 kg | Extremely Rare | — | — |
+| DW Core Rulebook | 146 | official | Basic | 100m | S/2/4 | 2d10+5 X | 5 | 28 | Full | [Tearing](../qualities/tearing-quality.md) | 18 kg | — | 5 | – |
+| DW Final Sanction (as “Bolter”) | 20 | official | — | 100m | S/2/4 | 2d10+5 | 5 | 28 | Full | [Tearing](../qualities/tearing-quality.md) | — | — | — | — |
+| BC Core Rulebook (as “Legion Bolter”) | 155 | official | Basic | 100m | S/3/– | 1d10+9X | 4 | 24 | Full | [Tearing](../qualities/tearing-quality.md) | 10 kg | Extremely Rare | — | — |
 
 ## Description
 

@@ -41,8 +41,8 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Autocannon](../weapons/autocannon.md) † | Heavy | 300m | S/3/– | 3d10+8 (I) | 6 | 40 | 2 Full | Reliable, Twin Linked |
-| [Storm Bolter](../weapons/storm-bolter.md) †† | Basic | 90m | S/2/4 | 1d10+5 (X) | 4 | 60 | Full | Storm, Tearing |
+| [Autocannon](../weapons/autocannon.md) † | Heavy | 300m | S/3/– | 3d10+8 (I) | 6 | 40 | 2 Full | [Reliable](../qualities/reliable-quality.md), [Twin Linked](../qualities/twin-linked-quality.md) |
+| [Storm Bolter](../weapons/storm-bolter.md) †† | Basic | 90m | S/2/4 | 1d10+5 (X) | 4 | 60 | Full | [Storm](../qualities/storm-quality.md), [Tearing](../qualities/tearing-quality.md) |
 | [Heavy Stubber](../weapons/heavy-stubber.md) †† | Heavy | 100m | –/–/8 | 1d10+4 (I) | 3 | 80 | 2 Full | — |
 
 † The Taurox can carry a twin-linked autocannon, either fixed to the hull or mounted on the turret.

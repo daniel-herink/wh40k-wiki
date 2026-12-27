@@ -34,6 +34,6 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| Godwyn-De’az Pattern Bolter | 90m | S/2/– | 1d10+5 X | 4 | 30 | Full | Tearing, Reliable |
+| Godwyn-De’az Pattern Bolter | 90m | S/2/– | 1d10+5 X | 4 | 30 | Full | [Tearing](../qualities/tearing-quality.md), [Reliable](../qualities/reliable-quality.md) |
 
 _Source: DH1 Apostasy Gambit 3: The Chaos Commandment, p. 55_

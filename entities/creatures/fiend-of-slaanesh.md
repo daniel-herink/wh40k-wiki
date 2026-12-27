@@ -46,7 +46,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Tongue | 1d10+5 R | — | Excruciating |
+| Tongue | 1d10+5 R | — | [Excruciating](../qualities/excruciating-quality.md) |
 
 _Source: DH1 Daemon Hunter, p. 99_
 
@@ -82,9 +82,9 @@ _Source: DH1 Daemon Hunter, p. 99_
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| Pincer claw | Melee | 1d10+5 R | 3 | Razor Sharp |
-| tail stinger | Melee | 1d10+5 R | 0 | Toxic [4] |
-| tongue lash | Melee | 1d5+5 I | 0 | Flexible, Snare [3], Toxic [2] |
+| Pincer claw | Melee | 1d10+5 R | 3 | [Razor Sharp](../qualities/razor-sharp-quality.md) |
+| tail stinger | Melee | 1d10+5 R | 0 | [Toxic](../qualities/toxic-quality.md) [4] |
+| tongue lash | Melee | 1d5+5 I | 0 | [Flexible](../qualities/flexible-quality.md), [Snare](../qualities/snare-quality.md) [3], [Toxic](../qualities/toxic-quality.md) [2] |
 
 #### Special rules
 
@@ -134,9 +134,9 @@ _Source: BC Tome of Excess, p. 81_
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| Pincer Claws | Melee | 1d10+5 (R) | 3 | Razor Sharp |
-| Tail Stinger | Melee | 1d10+5 (R) | 1 | Toxic (4) |
-| Tongue Lash | Melee | 1d10+5 (I) | 0 | Flexible, Hallucinogenic (3), Toxic (2) |
+| Pincer Claws | Melee | 1d10+5 (R) | 3 | [Razor Sharp](../qualities/razor-sharp-quality.md) |
+| Tail Stinger | Melee | 1d10+5 (R) | 1 | [Toxic](../qualities/toxic-quality.md) (4) |
+| Tongue Lash | Melee | 1d10+5 (I) | 0 | [Flexible](../qualities/flexible-quality.md), [Hallucinogenic](../qualities/hallucinogenic-quality.md) (3), [Toxic](../qualities/toxic-quality.md) (2) |
 
 #### Special rules
 

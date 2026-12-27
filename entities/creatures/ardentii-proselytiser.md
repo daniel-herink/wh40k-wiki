@@ -41,7 +41,7 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Plasma Gun](../weapons/plasma-gun.md) | Basic | 90m | S/2/– | 1d10+7 (E) | 6 | 40 | 5 Full | Maximal, Overheats |
+| [Plasma Gun](../weapons/plasma-gun.md) | Basic | 90m | S/2/– | 1d10+7 (E) | 6 | 40 | 5 Full | [Maximal](../qualities/maximal-quality.md), [Overheats](../qualities/overheats-quality.md) |
 | Heavy Iron-bound Tomes | Melee | — | — | 1d10+3 (I) | 0 | — | — | — |
 
 ### Special rules

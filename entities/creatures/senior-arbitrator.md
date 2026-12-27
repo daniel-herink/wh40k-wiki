@@ -3,7 +3,7 @@ title: "Senior Arbitrator"
 slug: senior-arbitrator
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [creature, people-of-the-imperium, line-bc]
 sources:
@@ -42,12 +42,12 @@ sources:
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
 | [Hand Cannon](../weapons/hand-cannon.md) | 35m | S/–/– | 1d10+4 I | 2 | 5 | 2 Full | — |
-| [Power Maul](../weapons/power-maul.md) | — | — | 1d10+9 E | 4 | — | — | Power Field, Shocking |
-| Power Maul on Low Setting | — | — | 1d10+5 E | 2 | — | — | Shocking |
+| [Power Maul](../weapons/power-maul.md) | — | — | 1d10+9 E | 4 | — | — | [Power Field](../qualities/power-field-quality.md), [Shocking](../qualities/shocking-quality.md) |
+| Power Maul on Low Setting | — | — | 1d10+5 E | 2 | — | — | [Shocking](../qualities/shocking-quality.md) |
 
 ### Special rules
 
-**Suppression Shield:** Common equipment for the Adeptus Arbites, Suppression shields are massive ceramite slabs used both for defence and for striking. They count as one handed melee weapons with the following profile—including the Arbitrator’s Strength bonus (1d10+3 E; Pen 0; Defensive, Recharge, Shocking). The shield has the Recharge Quality, since the shock-plate built into the centre takes a while to recharge. On rounds during which the shield is recharging, it loses the Shocking Quality and gains the Primitive Quality. A suppression shield requires one hand to use, and provides +4 APs to that arm and the torso of the wielder. It also includes a light source and a weapon lock clip, allowing the user to fire a shotgun one-handed without penalty.
+**Suppression Shield:** Common equipment for the Adeptus Arbites, Suppression shields are massive ceramite slabs used both for defence and for striking. They count as one handed melee weapons with the following profile—including the Arbitrator’s Strength bonus (1d10+3 E; Pen 0; Defensive, Recharge, Shocking). The shield has the [Recharge](../qualities/recharge-quality.md) Quality, since the shock-plate built into the centre takes a while to recharge. On rounds during which the shield is recharging, it loses the [Shocking](../qualities/shocking-quality.md) Quality and gains the [Primitive](../qualities/primitive-quality.md) Quality. A suppression shield requires one hand to use, and provides +4 APs to that arm and the torso of the wielder. It also includes a light source and a weapon lock clip, allowing the user to fire a shotgun one-handed without penalty.
 
 _Source: BC Hand of Corruption, p. 129_
 

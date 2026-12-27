@@ -36,7 +36,7 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Fist | 1d5 I | — | Primitive |
+| Fist | 1d5 I | — | [Primitive](../qualities/primitive-quality.md) |
 
 ### Special rules
 

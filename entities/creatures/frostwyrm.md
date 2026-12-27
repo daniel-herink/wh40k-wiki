@@ -3,7 +3,7 @@ title: "Frostwyrm"
 slug: frostwyrm
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [creature, beasts-and-monsters, line-bc]
 sources:
@@ -39,8 +39,8 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| Claws | Melee | — | — | 1d10+6 R | 6 | — | — | Razor Sharp, Tearing |
-| frozen breath | Basic | 15m | S/–/– | 2d10 E | 4 | — | — | Crippling [4], Spray |
+| Claws | Melee | — | — | 1d10+6 R | 6 | — | — | [Razor Sharp](../qualities/razor-sharp-quality.md), [Tearing](../qualities/tearing-quality.md) |
+| frozen breath | Basic | 15m | S/–/– | 2d10 E | 4 | — | — | [Crippling](../qualities/crippling-quality.md) [4], [Spray](../qualities/spray-quality.md) |
 
 ### Special rules
 

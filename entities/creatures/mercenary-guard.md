@@ -38,7 +38,7 @@ sources:
 |---|---|---|---|---|---|---|---|
 | [Hellgun](../weapons/hellgun.md) | 110m | S/3/– | 1d10+4 E | 7 | 30 | 2 Full | — |
 | [Heavy Stubber](../weapons/heavy-stubber.md) | 120m | –/–/10 | 1d10+5 I | 3 | 40 | Full | — |
-| [Frag Grenades](../gear/grenades-and-missiles.md#frag-grenade) | 9m | S/–/– | 2d10 X | 0 | — | — | Blast (4) |
+| [Frag Grenades](../gear/grenades-and-missiles.md#frag-grenade) | 9m | S/–/– | 2d10 X | 0 | — | — | [Blast](../qualities/blast-quality.md) (4) |
 
 _Source: RT Edge of the Abyss, p. 144_
 

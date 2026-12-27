@@ -40,9 +40,9 @@ sources:
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
 | Hellguns | 110m | S/3/– | 1d10+4 E | 3 | 40 | 3 Full | Targeter |
-| [Auxiliary Grenade Launcher](../weapons/auxiliary-grenade-launcher.md) | 45m | S/–/– | 2d10 X | 0 | 1 | Full | Blast (4) |
-| Fury Assault Las Pistol | 20m | S/2/5 | 1d10+2 E | 0 | 30 | Full | Reliable |
-| Best Quality [Chainsword](../weapons/chainsword.md) | — | — | 1d10+8 R | 2 | — | — | Balanced, Tearing |
+| [Auxiliary Grenade Launcher](../weapons/auxiliary-grenade-launcher.md) | 45m | S/–/– | 2d10 X | 0 | 1 | Full | [Blast](../qualities/blast-quality.md) (4) |
+| Fury Assault Las Pistol | 20m | S/2/5 | 1d10+2 E | 0 | 30 | Full | [Reliable](../qualities/reliable-quality.md) |
+| Best Quality [Chainsword](../weapons/chainsword.md) | — | — | 1d10+8 R | 2 | — | — | [Balanced](../qualities/balanced-quality.md), [Tearing](../qualities/tearing-quality.md) |
 
 _Includes Strength Bonus._
 

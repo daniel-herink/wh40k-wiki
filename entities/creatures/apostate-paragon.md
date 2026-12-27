@@ -3,7 +3,7 @@ title: "Apostate Paragon"
 slug: apostate-paragon
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [creature, chaos-space-marines, line-bc]
 sources:
@@ -43,8 +43,8 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Chainglaive](../weapons/chain-glaive.md) | — | — | — | 1d10+12 R | 5 | — | — | Tearing |
-| [Bolter](../weapons/bolter.md) | Basic | 100m | S/3/– | 1d10+5 X | 4 | 24 | Full | Tearing |
+| [Chainglaive](../weapons/chain-glaive.md) | — | — | — | 1d10+12 R | 5 | — | — | [Tearing](../qualities/tearing-quality.md) |
+| [Bolter](../weapons/bolter.md) | Basic | 100m | S/3/– | 1d10+5 X | 4 | 24 | Full | [Tearing](../qualities/tearing-quality.md) |
 
 _Source: BC Core Rulebook, p. 362_
 

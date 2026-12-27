@@ -35,8 +35,8 @@ sources:
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
 | [Inferno Pistol](../weapons/inferno-pistol.md) | 10m | S/–/– | 2d10+8 E | 13 | 3 | Full | — |
-| Ceres-Pattern [Bolt Pistol](../weapons/bolt-pistol.md) | 30m | S/2/– | 1d10+5 X | 4 | 8 | Full | Tearing |
-| Master-Crafted Power Sword | — | — | 1d10+10 E | 5 | — | — | Balanced, Power Field |
+| Ceres-Pattern [Bolt Pistol](../weapons/bolt-pistol.md) | 30m | S/2/– | 1d10+5 X | 4 | 8 | Full | [Tearing](../qualities/tearing-quality.md) |
+| Master-Crafted Power Sword | — | — | 1d10+10 E | 5 | — | — | [Balanced](../qualities/balanced-quality.md), [Power Field](../qualities/power-field-quality.md) |
 
 ### Special rules
 

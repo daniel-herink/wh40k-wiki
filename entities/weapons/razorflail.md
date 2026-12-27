@@ -3,7 +3,7 @@ title: "Razorflail"
 slug: razorflail
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -17,7 +17,7 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|
-| RT The Soul Reaver | 113 | official | Melee | 3m | 1d10+2 R | 3 | Flexible, Razor-Sharp | 3 kg | Rare |
+| RT The Soul Reaver | 113 | official | Melee | 3m | 1d10+2 R | 3 | [Flexible](../qualities/flexible-quality.md), [Razor-Sharp](../qualities/razor-sharp-quality.md) | 3 kg | Rare |
 
 ## Description
 

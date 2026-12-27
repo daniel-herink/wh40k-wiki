@@ -3,7 +3,7 @@ title: "Bomb Squig"
 slug: bomb-squig
 type: creature
 created: 2026-12-24
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [rt]
 tags: [creature, orks, line-rt]
 sources:
@@ -36,8 +36,8 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Bite | 1d10+6 R | 0 | Tearing |
-| Bomb Harness† | 2d10+4 X | 1 | Blast |
+| Bite | 1d10+6 R | 0 | [Tearing](../qualities/tearing-quality.md) |
+| Bomb Harness† | 2d10+4 X | 1 | [Blast](../qualities/blast-quality.md) |
 
 ### Special rules
 

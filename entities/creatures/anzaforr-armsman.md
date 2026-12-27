@@ -41,8 +41,8 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Combat Shotgun](../weapons/combat-shotgun.md) | Basic | 30m | S/3/– | 1d10+4 (I) | 0 | 18 | 1 Full | Scatter |
-| Stun Grenade | Thrown | — | — | — | 0 | — | — | Blast (3), Concussive (2) |
+| [Combat Shotgun](../weapons/combat-shotgun.md) | Basic | 30m | S/3/– | 1d10+4 (I) | 0 | 18 | 1 Full | [Scatter](../qualities/scatter-quality.md) |
+| Stun Grenade | Thrown | — | — | — | 0 | — | — | [Blast](../qualities/blast-quality.md) (3), [Concussive](../qualities/concussive-quality.md) (2) |
 
 _Source: DH2 Forgotten Gods, p. 105_
 

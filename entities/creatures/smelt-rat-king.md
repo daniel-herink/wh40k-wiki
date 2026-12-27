@@ -41,7 +41,7 @@ sources:
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| Amalgam Weapons | Melee | 2d10+5 (I) | 0 | Concussive (0) |
+| Amalgam Weapons | Melee | 2d10+5 (I) | 0 | [Concussive](../qualities/concussive-quality.md) (0) |
 
 ### Special rules
 

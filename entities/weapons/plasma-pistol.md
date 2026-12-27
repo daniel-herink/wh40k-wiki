@@ -35,7 +35,7 @@ aliases: ["Plasma Pistol (Ryza)", "Ryza-pattern Plasma Pistol", "Wrath Plasma Pi
 
 Applies to: Ryza-pattern plasma weapons.
 
-Military plasma weapons can be fired on two modes, normal or maximal fire. The second fires a highertemperature burst of plasma over a greater distance, effectively doing far more damage at longer ranges. The drawback, however, is that firing a plasma weapon on maximal setting temporarily depletes the plasma reserves, necessitating a short recharge time to return the reserves to firing levels. A military plasma weapon’s firing settings may be switched between Normal and Maximal Mode once per turn as a free action. On Normal, the weapon operates per its given profile. On Maximal, the weapon gains +10 metres to range, +1d10 to Damage, and +2 to Penetration. If the weapon has the Blast Quality, it also gains +2 to the Blast. However, each Maximal shot takes 3 rounds of ammunition, and the weapon gains the Recharge Quality whenever fired on Maximal. (Note: once the weapon has been fired on Maximal, it must spend the next turn recharging, even if reset to Normal).
+Military plasma weapons can be fired on two modes, normal or maximal fire. The second fires a highertemperature burst of plasma over a greater distance, effectively doing far more damage at longer ranges. The drawback, however, is that firing a plasma weapon on maximal setting temporarily depletes the plasma reserves, necessitating a short recharge time to return the reserves to firing levels. A military plasma weapon’s firing settings may be switched between Normal and Maximal Mode once per turn as a free action. On Normal, the weapon operates per its given profile. On Maximal, the weapon gains +10 metres to range, +1d10 to Damage, and +2 to Penetration. If the weapon has the [Blast](../qualities/blast-quality.md) Quality, it also gains +2 to the Blast. However, each Maximal shot takes 3 rounds of ammunition, and the weapon gains the [Recharge](../qualities/recharge-quality.md) Quality whenever fired on Maximal. (Note: once the weapon has been fired on Maximal, it must spend the next turn recharging, even if reset to Normal).
 
 _Source: DH1 Ascension, p. 141_
 
@@ -43,10 +43,10 @@ _Source: DH1 Ascension, p. 141_
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 Core Rulebook | 131 | official | Pistol | 30m | S/–/– | 1d10+6 E | 6 | 10 | 4 Full | Recharge, Overheats | 4 kg | 4,000 | Very Rare |
-| BC Core Rulebook | 156 | official | Pistol | 40m | S/2/– | 1d10+7E | 8 | 10 | 3 Full | Maximal, Overheats | 4 kg | — | Very Rare |
-| OW Core Rulebook | 175 | official | Pistol | 30m | S/2/– | 1d10+6 E | 6 | 10 | 3 Full | Maximal, Overheat | 4 kg | — | Very Rare |
-| DH2 Core Rulebook | 154 | official | Pistol | 30m | S/2/– | 1d10+6 E | 6 | 10 | 3 Full | Maximal, Overheats | 4 kg | — | Very Rare |
+| DH1 Core Rulebook | 131 | official | Pistol | 30m | S/–/– | 1d10+6 E | 6 | 10 | 4 Full | [Recharge](../qualities/recharge-quality.md), [Overheats](../qualities/overheats-quality.md) | 4 kg | 4,000 | Very Rare |
+| BC Core Rulebook | 156 | official | Pistol | 40m | S/2/– | 1d10+7E | 8 | 10 | 3 Full | [Maximal](../qualities/maximal-quality.md), [Overheats](../qualities/overheats-quality.md) | 4 kg | — | Very Rare |
+| OW Core Rulebook | 175 | official | Pistol | 30m | S/2/– | 1d10+6 E | 6 | 10 | 3 Full | [Maximal](../qualities/maximal-quality.md), [Overheat](../qualities/overheats-quality.md) | 4 kg | — | Very Rare |
+| DH2 Core Rulebook | 154 | official | Pistol | 30m | S/2/– | 1d10+6 E | 6 | 10 | 3 Full | [Maximal](../qualities/maximal-quality.md), [Overheats](../qualities/overheats-quality.md) | 4 kg | — | Very Rare |
 
 ### Description
 
@@ -76,8 +76,8 @@ _Source: DH2 Core Rulebook, p. 156_
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 Ascension | 138 | official | Pistol | 30m | S/2/– | 1d10+6 E | 6 | 10 | 3 Full | Overheats | 4 kg | Very Rare |
-| RT Core Rulebook (as “Plasma Pistol (Ryza)”) | 119 | official | Pistol | 30m | S/2/– | 1d10+6 E | 6 | 10 | 3 Full | Overheat | 4 kg | Very Rare |
+| DH1 Ascension | 138 | official | Pistol | 30m | S/2/– | 1d10+6 E | 6 | 10 | 3 Full | [Overheats](../qualities/overheats-quality.md) | 4 kg | Very Rare |
+| RT Core Rulebook (as “Plasma Pistol (Ryza)”) | 119 | official | Pistol | 30m | S/2/– | 1d10+6 E | 6 | 10 | 3 Full | [Overheat](../qualities/overheats-quality.md) | 4 kg | Very Rare |
 
 ### Description
 
@@ -95,7 +95,7 @@ _Source: RT Core Rulebook, p. 124_
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT Into the Storm | 114 | official | Pistol | 40m | S/–/– ※ | 1d10+8 E | 6 | 8 | 3 Full | Overheat, Accurate | 5 kg | Extremely Rare |
+| RT Into the Storm | 114 | official | Pistol | 40m | S/–/– ※ | 1d10+8 E | 6 | 8 | 3 Full | [Overheat](../qualities/overheats-quality.md), [Accurate](../qualities/accurate-quality.md) | 5 kg | Extremely Rare |
 
 _※ RT Into the Storm p. 114: RoF printed as “1/–/–”, corrected to “S/–/–” (printing error)._
 

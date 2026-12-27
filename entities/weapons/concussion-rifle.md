@@ -3,7 +3,7 @@ title: "Concussion Rifle"
 slug: concussion-rifle
 type: weapon
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt]
 tags: [weapon, line-rt, fan-made]
 authority: fan
@@ -20,7 +20,7 @@ class: ["Basic"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| RT Fear and Loathing 1.5.2 | 74 | fan | Basic | 80m | S/2/- | 2d10+12X | 8 | 6 | Full | Concussive (1), Blast (3), Arc Shot, Crowd Control | Extremely Rare |
+| RT Fear and Loathing 1.5.2 | 74 | fan | Basic | 80m | S/2/- | 2d10+12X | 8 | 6 | Full | [Concussive](../qualities/concussive-quality.md) (1), [Blast](../qualities/blast-quality.md) (3), Arc Shot, Crowd Control | Extremely Rare |
 
 ## Description
 

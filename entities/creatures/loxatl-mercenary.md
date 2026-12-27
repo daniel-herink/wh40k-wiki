@@ -3,7 +3,7 @@ title: "Loxatl Mercenary"
 slug: loxatl-mercenary
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [creature, other-xenos, line-dw]
 sources:
@@ -39,9 +39,9 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| Jaws | — | — | 1d10+3 R | 1 | — | — | Primitive |
-| Claws | — | — | 1d5+3 R | 2 | — | — | Primitive |
-| Flechette blaster | 40m | S/3/– | 1d10+6 R | 3 | 30 | 2 Full | Scatter, Tearing |
+| Jaws | — | — | 1d10+3 R | 1 | — | — | [Primitive](../qualities/primitive-quality.md) |
+| Claws | — | — | 1d5+3 R | 2 | — | — | [Primitive](../qualities/primitive-quality.md) |
+| Flechette blaster | 40m | S/3/– | 1d10+6 R | 3 | 30 | 2 Full | [Scatter](../qualities/scatter-quality.md), [Tearing](../qualities/tearing-quality.md) |
 
 ### Special rules
 

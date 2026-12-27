@@ -3,7 +3,7 @@ title: "Scoriada"
 slug: scoriada
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -17,7 +17,7 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|
-| DH1 Blood of Martyrs | 117 | official | Melee | — | 0 I | 0 | Primitive, Flexible | 1 kg | 5 | Scarce |
+| DH1 Blood of Martyrs | 117 | official | Melee | — | 0 I | 0 | [Primitive](../qualities/primitive-quality.md), [Flexible](../qualities/flexible-quality.md) | 1 kg | 5 | Scarce |
 
 ## Description
 

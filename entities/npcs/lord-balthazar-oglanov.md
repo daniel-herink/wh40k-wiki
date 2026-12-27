@@ -27,7 +27,7 @@ sources:
 
 **Wounds:** 30
 
-**Armour:** Best Craftsmanship [Mesh Vest](../armour/mesh-vest.md) (5 Body)
+**Armour:** [Best Craftsmanship](../qualities/craftsmanship.md) [Mesh Vest](../armour/mesh-vest.md) (5 Body)
 
 **Total TB:** 3
 
@@ -37,7 +37,7 @@ sources:
 
 **Traits:** [Dark-sight](../traits/dark-sight.md), [Fear](../traits/fear.md) (2)
 
-**Gear:** Sigil of Slaanesh, three doses of Rose, data-slate, Good Craftsmanship Displacer Field (PR 55)
+**Gear:** Sigil of Slaanesh, three doses of Rose, data-slate, [Good Craftsmanship](../qualities/craftsmanship.md) Displacer Field (PR 55)
 
 **Gifts of the Gods:** Face of Slaanesh, Hermaphrodite, Illusion of Normality, Blessing of the Lord of Lies. Balthazar Oglanov has Slaanesh’s blessing and, like an overindulgent parent with a spoilt child, the Dark Prince does not let his favoured son come to harm. Oglanov constantly benefits from having a Force Field with a Protection Rating of 65 that cannot overload.
 
@@ -45,9 +45,9 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| Rapier of the Sybaritic Host | — | — | 1d10+11 E | 7 | — | — | Balanced, Flexible, Razor Sharp |
-| [Q’Sal Glass Dagger](../weapons/qsal-glass-dagger.md) | — | — | 1d10+6 R | 6 | — | — | Toxic (1) |
-| House Oglanov [Bolt Pistol](../weapons/bolt-pistol.md) | 30m | S/2/– | 1d10+5 X | 4 | 8 | Full | Tearing, Tainted |
+| Rapier of the Sybaritic Host | — | — | 1d10+11 E | 7 | — | — | [Balanced](../qualities/balanced-quality.md), [Flexible](../qualities/flexible-quality.md), [Razor Sharp](../qualities/razor-sharp-quality.md) |
+| [Q’Sal Glass Dagger](../weapons/qsal-glass-dagger.md) | — | — | 1d10+6 R | 6 | — | — | [Toxic](../qualities/toxic-quality.md) (1) |
+| House Oglanov [Bolt Pistol](../weapons/bolt-pistol.md) | 30m | S/2/– | 1d10+5 X | 4 | 8 | Full | [Tearing](../qualities/tearing-quality.md), [Tainted](../qualities/tainted-quality.md) |
 
 _Source: BC Hand of Corruption, p. 122_
 

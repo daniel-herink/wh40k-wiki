@@ -38,7 +38,7 @@ Traits and increases its size to Enormous, giving it space to carry cargo, two p
 
 | Weapon | Mounting | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|---|
-| Harpoon launcher | Pintle | Basic | 40m | S/–/– | 2d10 I | 2 | 1 | 2 Full | Concussive [1], Primitive [8] |
+| Harpoon launcher | Pintle | Basic | 40m | S/–/– | 2d10 I | 2 | 1 | 2 Full | [Concussive](../qualities/concussive-quality.md) [1], [Primitive](../qualities/primitive-quality.md) [8] |
 
 ## Description
 

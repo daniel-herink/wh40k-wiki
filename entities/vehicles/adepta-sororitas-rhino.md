@@ -42,7 +42,7 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Storm Bolter](../weapons/storm-bolter.md) † | Basic | 90M | S/2/4 | 1d10+5 (X) | 4 | 60 | Full | Storm, Tearing |
+| [Storm Bolter](../weapons/storm-bolter.md) † | Basic | 90M | S/2/4 | 1d10+5 (X) | 4 | 60 | Full | [Storm](../qualities/storm-quality.md), [Tearing](../qualities/tearing-quality.md) |
 
 † One pintle-mounted storm bolter.
 
@@ -50,7 +50,7 @@ sources:
 
 **Holy Upgrades:** If the GM permits (and if the vehicle belongs to the Sisters of Battle), the Rhino may have the Blessed Hull and/or Laud Hailer upgrades. Each has an Availability of Rare.
 
-**Blessed Hull:** Washed with consecrated oils and illed with sacred incense during construction, the vehicle’s hull stands as a bulwark against the powers of the Warp. The vehicle counts its armour as 5 Armour points greater against hits inlicted by psychic attacks. Attacks with the Warp Weapon quality only ignore half of its Armour points (instead of all of them as normal).
+**Blessed Hull:** Washed with consecrated oils and illed with sacred incense during construction, the vehicle’s hull stands as a bulwark against the powers of the Warp. The vehicle counts its armour as 5 Armour points greater against hits inlicted by psychic attacks. Attacks with the [Warp Weapon](../qualities/warp-weapon-quality.md) quality only ignore half of its Armour points (instead of all of them as normal).
 
 **Laud Hailer:** Emitting a stream of devotional payers sung in powerful tones, the vehicle bolsters the spirits of the faithful. Each friendly character within 30 metres of the vehicle can re-roll failed Willpower-based tests.
 

@@ -3,7 +3,7 @@ title: "Seneschal (RT)"
 slug: seneschal-rt
 type: career
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt]
 tags: [career, career-path, line-rt]
 sources:
@@ -32,7 +32,7 @@ _Source: RT Core Rulebook, p. 65_
 
 **Starting Talents:** Basic Weapon Training (Universal), Pistol Weapon Training (Universal).
 
-**Starting Gear:** Best-Craftsmanship hellpistol or common-Craftsmanship inferno pistol. Best-Craftsmanship hellgun or common-Craftsmanship boltgun. Xeno-mesh armour. Autoquill, dataslate, micro-bead, multikey, two sets of robes, synskin, chrono, cameleoline cloak.
+**Starting Gear:** [Best-Craftsmanship](../qualities/craftsmanship.md) hellpistol or common-Craftsmanship inferno pistol. Best-Craftsmanship hellgun or common-Craftsmanship boltgun. Xeno-mesh armour. Autoquill, dataslate, micro-bead, multikey, two sets of robes, synskin, chrono, cameleoline cloak.
 
 _Source: RT Core Rulebook, p. 66_
 

@@ -3,7 +3,7 @@ title: "Destroyer (Necron)"
 slug: destroyer-necron
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw, bc]
 tags: [creature, necrons, line-dw, line-bc]
 sources:
@@ -51,8 +51,8 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Gauss Cannon](../weapons/gauss-cannon.md) | Heavy | 100m | S/4/6 | 1d10+12 E | 5 | — | — | Gauss |
-| [Heavy Gauss Cannon](../weapons/heavy-gauss-cannon.md) | Heavy | 200m | S/2/– | 4d10+10 E | 10 | — | — | Gauss, Proven [4] |
+| [Gauss Cannon](../weapons/gauss-cannon.md) | Heavy | 100m | S/4/6 | 1d10+12 E | 5 | — | — | [Gauss](../qualities/gauss-quality.md) |
+| [Heavy Gauss Cannon](../weapons/heavy-gauss-cannon.md) | Heavy | 200m | S/2/– | 4d10+10 E | 10 | — | — | [Gauss](../qualities/gauss-quality.md), [Proven](../qualities/proven-quality.md) [4] |
 
 _Source: DW The Outer Reach, p. 136_
 
@@ -92,10 +92,10 @@ _Source: DW The Outer Reach, p. 136_
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Gauss Cannon](../weapons/gauss-cannon.md) | Heavy | 100m | S/4/6 | 1d10+12 E | 5 | — | — | Gauss |
-| [Heavy Gauss Cannon](../weapons/heavy-gauss-cannon.md) | Heavy | 200m | S/–/– | 4d10+10 E | 10 | — | — | Gauss, Proven (4) |
+| [Gauss Cannon](../weapons/gauss-cannon.md) | Heavy | 100m | S/4/6 | 1d10+12 E | 5 | — | — | [Gauss](../qualities/gauss-quality.md) |
+| [Heavy Gauss Cannon](../weapons/heavy-gauss-cannon.md) | Heavy | 200m | S/–/– | 4d10+10 E | 10 | — | — | [Gauss](../qualities/gauss-quality.md), [Proven](../qualities/proven-quality.md) (4) |
 
-_See page 369 of the Black Crusade Core Rulebook for the Gauss Weapon Quality._
+_See page 369 of the Black Crusade Core Rulebook for the [Gauss](../qualities/gauss-quality.md) Weapon Quality._
 
 _Source: BC Tome of Fate, p. 115_
 

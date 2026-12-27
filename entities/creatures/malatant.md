@@ -43,7 +43,7 @@ sources:
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| [Great Weapon](../weapons/great-weapon.md) | Melee | 2d10+5 (R) | 0 | Unbalanced |
+| [Great Weapon](../weapons/great-weapon.md) | Melee | 2d10+5 (R) | 0 | [Unbalanced](../qualities/unbalanced-quality.md) |
 
 ### Special rules
 

@@ -35,7 +35,7 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Improvised clubs, axes, pipe shivs and rusted blades | 1d10 | — | Primitive |
+| Improvised clubs, axes, pipe shivs and rusted blades | 1d10 | — | [Primitive](../qualities/primitive-quality.md) |
 
 _Includes Strength Bonus._
 

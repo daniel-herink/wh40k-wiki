@@ -3,7 +3,7 @@ title: "Nashrik Hakh"
 slug: nashrik-hakh
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [rt]
 tags: [npc, tau-empire, line-rt]
 sources:
@@ -38,8 +38,8 @@ sources:
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| Mono-sword | Melee | 1d10+10 R | 2 | Balanced |
-| beak | Melee | 1d5+10 R | — | Primitive |
+| Mono-sword | Melee | 1d10+10 R | 2 | [Balanced](../qualities/balanced-quality.md) |
+| beak | Melee | 1d5+10 R | — | [Primitive](../qualities/primitive-quality.md) |
 
 _Source: RT The Soul Reaver, p. 132_
 

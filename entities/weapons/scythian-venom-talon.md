@@ -3,7 +3,7 @@ title: "Scythian Venom Talon"
 slug: scythian-venom-talon
 type: weapon
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -17,7 +17,7 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|
-| RT Faith and Coin | 90 | official | Melee | — | 1d5+5 R | 3 | Toxic | 1 kg | Extremely Rare |
+| RT Faith and Coin | 90 | official | Melee | — | 1d5+5 R | 3 | [Toxic](../qualities/toxic-quality.md) | 1 kg | Extremely Rare |
 
 ## Description
 

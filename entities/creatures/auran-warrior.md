@@ -3,7 +3,7 @@ title: "Auran Warrior"
 slug: auran-warrior
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [creature, people-of-the-imperium, line-dw]
 sources:
@@ -38,9 +38,9 @@ sources:
 |---|---|---|---|
 | [Fang-Tipped Spear](../weapons/fang-tipped-spear.md) | 1d10+5 R | 2 | — |
 | [Talon Blade](../weapons/talonblade.md) | 1d10+4 R | 0 | — |
-| [Bone Sword](../weapons/bonesword.md) | 1d10+5 R | 0 | Primitive |
-| [Auran Gyrblade](../weapons/auran-gyrblade.md) | 1d10+4 R | 0 | Primitive, Special |
-| [Bow](../weapons/bow.md) | 1d10+2 R | 1 | Primitive |
+| [Bone Sword](../weapons/bonesword.md) | 1d10+5 R | 0 | [Primitive](../qualities/primitive-quality.md) |
+| [Auran Gyrblade](../weapons/auran-gyrblade.md) | 1d10+4 R | 0 | [Primitive](../qualities/primitive-quality.md), Special |
+| [Bow](../weapons/bow.md) | 1d10+2 R | 1 | [Primitive](../qualities/primitive-quality.md) |
 
 _Source: DW The Emperor Protects, p. 48_
 

@@ -3,7 +3,7 @@ title: "Warlock (RT)"
 slug: warlock-rt
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt]
 tags: [alternate-rank, line-rt, fan-made]
 authority: fan
@@ -21,7 +21,7 @@ Unlike their calmer cousins, the Farseers, Spiritseers, and Void Dreamers, Warlo
 
 SECRETS OF THE SEERS (TRAIT)
 
-Prerequisite: Void Dreamer or Warlock Alternate Career Allows access to Witch Edge Quality of weapons
+Prerequisite: Void Dreamer or Warlock Alternate Career Allows access to [Witch Edge](../qualities/witch-edge-quality.md) Quality of weapons
 
 ## Requirements
 

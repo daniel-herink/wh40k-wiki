@@ -43,16 +43,16 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Special |
 |---|---|---|---|---|---|---|---|
-| Dreadnought Close Combat Weapon † | Melee | — | — | 2d10+24 E | 6 | — | Power Field |
+| Dreadnought Close Combat Weapon † | Melee | — | — | 2d10+24 E | 6 | — | [Power Field](../qualities/power-field-quality.md) |
 | [Astartes Storm Bolter](../weapons/astartes-storm-bolter.md) †† | Basic | 100m | S/2/4 | 2d10+5 X | 5 | 200 | — |
-| [Astartes Heavy Flamer](../weapons/astartes-heavy-flamer.md) †† | Heavy | 30m | S/–/– | 2d10+6 E | 6 | 20 | Flame |
-| [Twin-linked Heavy Bolters](../weapons/heavy-bolter.md) † | Heavy | 150m | –/–/10 | 2d10+10 X | 6 | 400 | Tearing, Twin-linked |
-| [Twin-linked Autocannons](../weapons/autocannon.md) † | Heavy | 300m | S/2/5 | 4d10+5 I | 4 | 200 | Twin-linked |
-| [Twin-linked Lascannons](../weapons/lascannon.md) † | Heavy | 300m | S/–/– | 6d10+10 E | 10 | 30 | Twin-linked |
-| [Plasma Cannon](../weapons/plasma-cannon.md) † | Heavy | 150m | S/–/– | 2d10+11 E | 10 | 30 | Blast (1), May be fired on Maximal Setting |
-| [Assault Cannon](../weapons/assault-cannon.md) † | Heavy | 150m | –/–/10 | 3d10+6 I | 6 | 400 | Tearing |
+| [Astartes Heavy Flamer](../weapons/astartes-heavy-flamer.md) †† | Heavy | 30m | S/–/– | 2d10+6 E | 6 | 20 | [Flame](../qualities/flame-quality.md) |
+| [Twin-linked Heavy Bolters](../weapons/heavy-bolter.md) † | Heavy | 150m | –/–/10 | 2d10+10 X | 6 | 400 | [Tearing](../qualities/tearing-quality.md), [Twin-linked](../qualities/twin-linked-quality.md) |
+| [Twin-linked Autocannons](../weapons/autocannon.md) † | Heavy | 300m | S/2/5 | 4d10+5 I | 4 | 200 | [Twin-linked](../qualities/twin-linked-quality.md) |
+| [Twin-linked Lascannons](../weapons/lascannon.md) † | Heavy | 300m | S/–/– | 6d10+10 E | 10 | 30 | [Twin-linked](../qualities/twin-linked-quality.md) |
+| [Plasma Cannon](../weapons/plasma-cannon.md) † | Heavy | 150m | S/–/– | 2d10+11 E | 10 | 30 | [Blast](../qualities/blast-quality.md) (1), May be fired on Maximal Setting |
+| [Assault Cannon](../weapons/assault-cannon.md) † | Heavy | 150m | –/–/10 | 3d10+6 I | 6 | 400 | [Tearing](../qualities/tearing-quality.md) |
 | [Missile Launcher](../weapons/missile-launcher.md) † | Heavy | 250m | S/–/– | — | — | — | may fire any missiles found on page 150 of the DEATHWATCH Rulebook |
-| [Multi-melta](../weapons/multi-melta.md) † | Heavy | 60m | S/–/– | 4d10+6 E | 13 | 30 | Blast (1) |
+| [Multi-melta](../weapons/multi-melta.md) † | Heavy | 60m | S/–/– | 4d10+6 E | 13 | 30 | [Blast](../qualities/blast-quality.md) (1) |
 
 † A Dreadnought may equip its left and right arms with any of the following options.
 

@@ -3,7 +3,7 @@ title: "Warscythe"
 slug: warscythe
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt, bc]
 tags: [weapon, line-rt, line-bc]
 sources:
@@ -18,8 +18,8 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|
-| BC Tome of Fate | 122 | official | Melee | — | 2d10+17 E | 9 | Felling (3), Power Field, Unbalanced | 12 kg | Unique |
-| RT Fear and Loathing 1.5.2 | 93 | fan | Melee | — | 2d10+6E | 9 | Felling (2), Power Field, Tearing, Unwieldy | — | Near Unique |
+| BC Tome of Fate | 122 | official | Melee | — | 2d10+17 E | 9 | [Felling](../qualities/felling-quality.md) (3), [Power Field](../qualities/power-field-quality.md), [Unbalanced](../qualities/unbalanced-quality.md) | 12 kg | Unique |
+| RT Fear and Loathing 1.5.2 | 93 | fan | Melee | — | 2d10+6E | 9 | [Felling](../qualities/felling-quality.md) (2), [Power Field](../qualities/power-field-quality.md), [Tearing](../qualities/tearing-quality.md), [Unwieldy](../qualities/unwieldy-quality.md) | — | Near Unique |
 
 ## Description
 

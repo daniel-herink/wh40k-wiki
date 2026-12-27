@@ -3,7 +3,7 @@ title: "Sand Tiger"
 slug: sand-tiger
 type: creature
 created: 2026-12-24
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [rt]
 tags: [creature, beasts-and-monsters, line-rt]
 sources:
@@ -40,7 +40,7 @@ sources:
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
 | Burrowing Claws | 1d10+5 I | 0 | — |
-| Toothfilled maw | 2d5+5 R | 3 | Tearing |
+| Toothfilled maw | 2d5+5 R | 3 | [Tearing](../qualities/tearing-quality.md) |
 
 ### Special rules
 

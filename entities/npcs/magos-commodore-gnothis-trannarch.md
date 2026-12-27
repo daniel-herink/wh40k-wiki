@@ -34,14 +34,14 @@ sources:
 
 **Traits:** [Machine](../traits/machine.md) (4), [Mechanicus Implants](../traits/mechanicus-implants.md)
 
-**Cybernetics:** [Calculus Logi Upgrade](../gear/cybernetics.md#calculus-logi-upgrade); Good Craftsmanship Bionic Left and Right Arms, Legs, Respiratory System, and Eyes; [Vox Implant](../gear/cybernetics.md#vox-implant); [Manipulator Mechadendrite](../gear/cybernetics.md#manipulator-mechadendrite); [Utility Mechadendrite](../gear/cybernetics.md#utility-mechadendrite).
+**Cybernetics:** [Calculus Logi Upgrade](../gear/cybernetics.md#calculus-logi-upgrade); [Good Craftsmanship](../qualities/craftsmanship.md) Bionic Left and Right Arms, Legs, Respiratory System, and Eyes; [Vox Implant](../gear/cybernetics.md#vox-implant); [Manipulator Mechadendrite](../gear/cybernetics.md#manipulator-mechadendrite); [Utility Mechadendrite](../gear/cybernetics.md#utility-mechadendrite).
 
 **Gear:** Adeptus Mechanicus robes, sacred unguents, dataslate, combi-tool
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
 | [Hellpistol](../weapons/hellpistol.md) | Pistol | 35m | S/2/– | 1d10+4 E | 7 | 40 | 2 Full | — |
-| [Omnissian axe](../weapons/omnissian-axe.md) | Melee | — | — | 2d10+8 E | 6 | — | — | Power Field, Unbalanced |
+| [Omnissian axe](../weapons/omnissian-axe.md) | Melee | — | — | 2d10+8 E | 6 | — | — | [Power Field](../qualities/power-field-quality.md), [Unbalanced](../qualities/unbalanced-quality.md) |
 
 _Source: RT Stars of Inequity, p. 128_
 

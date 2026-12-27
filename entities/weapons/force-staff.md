@@ -3,7 +3,7 @@ title: "Force Staff"
 slug: force-staff
 type: weapon
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [weapon, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -23,12 +23,12 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Cost | Availability | Req | Renown |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 The Inquisitor's Handbook | 189 | official | Melee | — | 1d10 I | 0 | Balanced, Special | 3 kg | 3,500 | Very Rare | — | — |
-| RT Into the Storm | 127 | official | Melee | — | 1d10 I | 2 | Force | 2 kg | — | Near Unique | — | — |
-| DW Core Rulebook (as “Astartes Force Staff”) | 155 | official | Melee | — | 1d10+1 I | 0 | Balanced, Special | 5 kg | — | — | 25 | Respected |
-| BC Core Rulebook | 165 | official | Melee | — | 1d10 I | 0 | Balanced, Force | 4 kg | — | Near Unique | — | — |
-| OW Core Rulebook | 186 | official | Melee | — | 1d10 I | 2 | Force | 2 kg | — | Extremely Rare | — | — |
-| DH2 Core Rulebook | 160 | official | Melee | — | 1d10 I | 2 | Force | 2 kg | — | Extremely Rare | — | — |
+| DH1 The Inquisitor's Handbook | 189 | official | Melee | — | 1d10 I | 0 | [Balanced](../qualities/balanced-quality.md), Special | 3 kg | 3,500 | Very Rare | — | — |
+| RT Into the Storm | 127 | official | Melee | — | 1d10 I | 2 | [Force](../qualities/force-quality.md) | 2 kg | — | Near Unique | — | — |
+| DW Core Rulebook (as “Astartes Force Staff”) | 155 | official | Melee | — | 1d10+1 I | 0 | [Balanced](../qualities/balanced-quality.md), Special | 5 kg | — | — | 25 | Respected |
+| BC Core Rulebook | 165 | official | Melee | — | 1d10 I | 0 | [Balanced](../qualities/balanced-quality.md), [Force](../qualities/force-quality.md) | 4 kg | — | Near Unique | — | — |
+| OW Core Rulebook | 186 | official | Melee | — | 1d10 I | 2 | [Force](../qualities/force-quality.md) | 2 kg | — | Extremely Rare | — | — |
+| DH2 Core Rulebook | 160 | official | Melee | — | 1d10 I | 2 | [Force](../qualities/force-quality.md) | 2 kg | — | Extremely Rare | — | — |
 
 ## Description
 
@@ -56,7 +56,7 @@ _Source: DH2 Core Rulebook, p. 161_
 
 ## Category notes
 
-**Force Weapons** (DH1 The Inquisitor's Handbook, p. 188): **Class:** Melee (Primitive). Made from the rarest materials and interlaced with psychic reactive and channelling circuitry of a design said to have originated with the Emperor himself when he walked among mortal men, force weapons are capable of channelling the mental power and aggression of a psyker into deadly, realityrending force. It is theoretically possible to create force weapons in almost any form, and several unique and potent variants, such as the Nemesis weapons of the Grey Knights and the legendarily destructive Daemonhammers, exist. The three commonest types of force weapons are given here, the force sword, force axe and force staff. Unless wielded by a psyker, force weapons simply count as a Good Craftsmanship Mono variant of their standard Primitive weapon type (see pages 128 and 142 of Dark Heresy). However, in the hands of a wielder with a Psy Rating, they are much more. For every point of Psy Rating the wielder has, the weapon’s Damage and Penetration increases by +1. For example, a force sword wielded by a character with Psy Rating 3 would inflict 1d10+3 R (plus SB) and have a Penetration of 5.
+**Force Weapons** (DH1 The Inquisitor's Handbook, p. 188): **Class:** Melee (Primitive). Made from the rarest materials and interlaced with psychic reactive and channelling circuitry of a design said to have originated with the Emperor himself when he walked among mortal men, force weapons are capable of channelling the mental power and aggression of a psyker into deadly, realityrending force. It is theoretically possible to create force weapons in almost any form, and several unique and potent variants, such as the Nemesis weapons of the Grey Knights and the legendarily destructive Daemonhammers, exist. The three commonest types of force weapons are given here, the force sword, force axe and force staff. Unless wielded by a psyker, force weapons simply count as a [Good Craftsmanship](../qualities/craftsmanship.md) Mono variant of their standard Primitive weapon type (see pages 128 and 142 of Dark Heresy). However, in the hands of a wielder with a Psy Rating, they are much more. For every point of Psy Rating the wielder has, the weapon’s Damage and Penetration increases by +1. For example, a force sword wielded by a character with Psy Rating 3 would inflict 1d10+3 R (plus SB) and have a Penetration of 5.
 
 **Force Weapons** (DW Core Rulebook, p. 156): The psi-lattice circuitry in force weapons is said to originate with the Emperor himself when he walked among mortal men. These weapons combine this archeotech circuitry pattern with the same rare, psycho-reactive crystal used in psychic hoods to channel the mental power of a psyker into deadly, reality-rending force. Force weapons can take many forms, and comprise several specialised variants; the most well known within the Adeptus Astartes are the Nemesis weapons of the Grey Knights. Force swords are the easiest of such weapons for a Librarian to obtain, followed by force staffs. Unless wielded by a psyker, force weapons simply count as a Common Astartes-sized weapon of the appropriate type with the Damage listed in the weapon’s profile. However, in the hands of a wielder with a Psy Rating, they are much more potent. For every point of Psy Rating the wielder has, the weapon’s Damage and Penetration increase by +1. For example, an Astartes force sword wielded by a character with Psy Rating 3 would inflict 1d10+5 (plus SB) and have a Penetration of 5. In addition to normal Damage, whenever a psyker damages an opponent, he may, as a Free Action, channel psychic force and killing will into the blade. This requires a Focus Power Test using Opposed Willpower. For every degree of success, the force weapon’s wielder deals an additional 1d10 Damage, ignoring the victim’s Armour and Toughness Bonus. Force weapons cannot be destroyed by a power weapon’s field.
 

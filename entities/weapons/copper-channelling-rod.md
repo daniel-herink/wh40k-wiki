@@ -3,7 +3,7 @@ title: "Copper Channelling Rod"
 slug: copper-channelling-rod
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -17,7 +17,7 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|
-| RT The Navis Primer | 132 | official | Melee | – | 1d10+2 I | 0 | Primitive | 5 kg | Scarce |
+| RT The Navis Primer | 132 | official | Melee | – | 1d10+2 I | 0 | [Primitive](../qualities/primitive-quality.md) | 5 kg | Scarce |
 
 ## Description
 

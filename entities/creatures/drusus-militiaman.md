@@ -32,11 +32,11 @@ sources:
 
 **Gear:** Prayer book (likely forged), symbol of St. Drusus, rations, backpack, gear harness
 
-**Weapons:** Common Craftsmanship Lasgun, Common Craftsmanship Knife or Common Craftsmanship Club
+**Weapons:** [Common Craftsmanship](../qualities/craftsmanship.md) Lasgun, Common Craftsmanship Knife or Common Craftsmanship Club
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| Common Craftsmanship [Lasgun](../weapons/lasgun.md) | 100m | S/3/– | 1d10+3 E | 0 | 60 | Full | Reliable |
+| Common Craftsmanship [Lasgun](../weapons/lasgun.md) | 100m | S/3/– | 1d10+3 E | 0 | 60 | Full | [Reliable](../qualities/reliable-quality.md) |
 | Common Craftsmanship Knife | 3m | — | 1d5+3 R | 0 | — | — | — |
 | Common Craftsmanship Club | — | — | 1d10+3 I | 0 | — | — | — |
 

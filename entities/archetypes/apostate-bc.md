@@ -3,7 +3,7 @@ title: "Apostate (BC)"
 slug: apostate-bc
 type: bc-archetype
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [bc]
 tags: [archetype, line-bc]
 sources:
@@ -26,7 +26,7 @@ Black Crusade [archetype](archetypes.md).
 
 **Starting Talents:** [Air of Authority](../talents/air-of-authority.md), [Hatred](../talents/hatred.md) (any one), [Peer](../talents/peer.md) (any one), [Total Recall](../talents/total-recall.md), [Unshakeable Will](../talents/unshakeable-will.md), [Weapon Training](../talents/weapon-training.md) (Las, Primary), [Disturbing Voice](../talents/disturbing-voice.md) or [Radiant Presence](../talents/radiant-presence.md), [Polyglot](../talents/polyglot.md) or [Mimic](../talents/mimic.md), [Inspire Wrath](../talents/inspire-wrath.md) or [Iron Discipline](../talents/iron-discipline.md) or [Lesser Minion of Chaos](../talents/lesser-minion-of-chaos.md)
 
-**Starting Gear:** Good-Craftsmanship Laspistol, Best-Craftsmanship Sword or Common Craftsmanship Power Blade, Flak Armour or Mesh Armour, Chaos symbol pendant, unholy tomes, 2 laspistol clips _(changed by the errata, see below)_
+**Starting Gear:** [Good-Craftsmanship](../qualities/craftsmanship.md) Laspistol, Best-Craftsmanship Sword or Common Craftsmanship Power Blade, Flak Armour or Mesh Armour, Chaos symbol pendant, unholy tomes, 2 laspistol clips _(changed by the errata, see below)_
 
 **Wounds:** 9+1d5
 
@@ -40,7 +40,7 @@ _Source: BC Core Rulebook, p. 63–64_
 
 ## Errata and FAQ
 
-Apostate: Starting Skills, Talents, and Gear (page 62): The Starting Gear subsection should be replaced with “Good-Craftsmanship Laspistol, Best-Craftsmanship Sword or Common Craftsmanship Power Blade, Guard Flak Armour or Mesh Combat Cloak, Chaos symbol pendant, unholy tomes, two laspistol clips.”
+Apostate: Starting Skills, Talents, and Gear (page 62): The Starting Gear subsection should be replaced with “[Good-Craftsmanship](../qualities/craftsmanship.md) Laspistol, Best-Craftsmanship Sword or Common Craftsmanship Power Blade, Guard Flak Armour or Mesh Combat Cloak, Chaos symbol pendant, unholy tomes, two laspistol clips.”
 
 **Question:** Does a successful use of the “Serpent’s Tongue” Apostate special ability stack with existing levels of the Peer Talent? For example, if the player has Peer (Heretics) can he use Serpent’s Tongue to increase it to Peer 2 (or Peer 3 with 55 Fellowship)?
 

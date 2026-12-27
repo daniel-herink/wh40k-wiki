@@ -3,7 +3,7 @@ title: "Death's Messenger"
 slug: deaths-messenger
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dh1]
 tags: [psychic-power, minor-arcana, line-dh1]
 sources:
@@ -28,7 +28,7 @@ Discipline: [Minor Arcana](../psychic-disciplines/minor-arcana-discipline.md)
 
 ### Dark Heresy (1st ed.)
 
-You tangle the skeins of destiny to deadly effect, causing others to fall before your assaults as if their deaths were preordained. The next attack by the sorcerer that successfully strikes counts as having the Tearing Quality. If it already has this Quality (owing to the weapon used), then a third dice is rolled and the highest of all three is chosen. If 10 Rounds elapse without a blow being struck, this power dissipates.
+You tangle the skeins of destiny to deadly effect, causing others to fall before your assaults as if their deaths were preordained. The next attack by the sorcerer that successfully strikes counts as having the [Tearing](../qualities/tearing-quality.md) Quality. If it already has this Quality (owing to the weapon used), then a third dice is rolled and the highest of all three is chosen. If 10 Rounds elapse without a blow being struck, this power dissipates.
 
 Overbleed: For every 10 points by which you beat the Threshold, an additional subsequent successful strike is affected by the power.
 

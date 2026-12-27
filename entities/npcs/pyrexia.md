@@ -3,7 +3,7 @@ title: "Pyrexia"
 slug: pyrexia
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [rt]
 tags: [npc, outlaws-and-renegades, line-rt]
 sources:
@@ -36,6 +36,6 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Razor claws | 1d10+1 R | 2 | Tearing |
+| Razor claws | 1d10+1 R | 2 | [Tearing](../qualities/tearing-quality.md) |
 
 _Source: RT Core Rulebook, p. 393_

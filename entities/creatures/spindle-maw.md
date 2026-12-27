@@ -35,7 +35,7 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Bite | 1d10+3 R | — | Primitive |
+| Bite | 1d10+3 R | — | [Primitive](../qualities/primitive-quality.md) |
 
 _Includes Strength Bonus._
 

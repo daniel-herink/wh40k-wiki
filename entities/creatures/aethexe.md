@@ -3,7 +3,7 @@ title: "Aethexe"
 slug: aethexe
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [ow]
 tags: [creature, beasts-and-monsters, line-ow]
 sources:
@@ -40,7 +40,7 @@ sources:
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| Shredding claws and teeth | Melee | 1d10+7 R | — | Tearing |
+| Shredding claws and teeth | Melee | 1d10+7 R | — | [Tearing](../qualities/tearing-quality.md) |
 
 _Source: OW Hammer of the Emperor, p. 139_
 

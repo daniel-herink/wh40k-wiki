@@ -51,7 +51,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| [Ranger long rifle](../weapons/ranger-long-rifle.md) | 200m | S/–/– | 1d10+3 E | 2 | 40 | Full | Accurate, Reliable |
+| [Ranger long rifle](../weapons/ranger-long-rifle.md) | 200m | S/–/– | 1d10+3 E | 2 | 40 | Full | [Accurate](../qualities/accurate-quality.md), [Reliable](../qualities/reliable-quality.md) |
 | [Shuriken pistol](../weapons/shuriken-pistol.md) | 20m | S/3/5 | 1d10+2 | 4 | 40 | 2Full | — |
 | best quality mono–knife | — | — | 1d5+4 R | 2 | — | — | — |
 
@@ -105,7 +105,7 @@ _Source: DH1 Creatures Anathema, p. 81–82_
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| Eldar Long Rifle | Basic | 250m | S/–/– | 1d10+12 (E) | 2 | 18 | 1 Full | Accurate, Felling (2), Reliable |
+| Eldar Long Rifle | Basic | 250m | S/–/– | 1d10+12 (E) | 2 | 18 | 1 Full | [Accurate](../qualities/accurate-quality.md), [Felling](../qualities/felling-quality.md) (2), [Reliable](../qualities/reliable-quality.md) |
 
 #### Special rules
 

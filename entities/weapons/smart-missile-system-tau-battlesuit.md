@@ -22,7 +22,7 @@ class: ["Heavy", "Riptide Secondary"]
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | RT Tau Character Guide (as “Smart Missile System”) | 36 | official | — | Heavy | 150m | S/–/6 | 2d10+4 X | 4 | 48 | 2 Full | — | 30 kg | Very Rare |
 | DW Mark of the Xenos (as “Smart Missile System”) | 11 | official | — | Heavy | 90m | –/–/4 | 1d10+12 X | 4 | — | — | Arm Weapon Mounting | — | — |
-| RT Fear and Loathing 1.5.2 (as “Smart Missile System”) | 81 | fan | – | Riptide Secondary | 90m | -/-/4 | 1d10+12X | 4 | — | — | Homing | — | Extremely Rare |
+| RT Fear and Loathing 1.5.2 (as “Smart Missile System”) | 81 | fan | – | Riptide Secondary | 90m | -/-/4 | 1d10+12X | 4 | — | — | [Homing](../qualities/homing-quality.md) | — | Extremely Rare |
 
 ## Mounted on
 

@@ -32,12 +32,12 @@ sources:
 
 **Armour:** [Flak cloak](../armour/flak-armour.md#flak-cloak) (Head 3, Arms 3, Body 3, Legs 3)
 
-**Gear:** MIU, Optical Mechadentrite, [Utility Mechadendrite](../gear/cybernetics.md#utility-mechadendrite), [Cranial Armour](../gear/cybernetics.md#cranial-armour) (all Good Craftsmanship), 2 plasma flasks, data-slate, respirator, personal cogitator, tools. Boran’s cranial implants are one chip short of a set, causing him to flip from cold and logical to irrational and angry in the blink of an eye. Boran starts out with the Rite of Pure Thought applying, but should he ever fail any Willpower based Test, Frenzy applies instead. Further failed tests cause him to revert to the opposite rule and so on
+**Gear:** MIU, Optical Mechadentrite, [Utility Mechadendrite](../gear/cybernetics.md#utility-mechadendrite), [Cranial Armour](../gear/cybernetics.md#cranial-armour) (all [Good Craftsmanship](../qualities/craftsmanship.md)), 2 plasma flasks, data-slate, respirator, personal cogitator, tools. Boran’s cranial implants are one chip short of a set, causing him to flip from cold and logical to irrational and angry in the blink of an eye. Boran starts out with the Rite of Pure Thought applying, but should he ever fail any Willpower based Test, Frenzy applies instead. Further failed tests cause him to revert to the opposite rule and so on
 
 | Weapon | Range | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|
-| [Plasma pistol](../weapons/plasma-pistol.md) | 10m | — | 6 | 10 | Half | S/2/- E, Overheat |
-| [Shock Staff](../weapons/shock-staff.md) | — | 1d5+6 I | 0 | — | — | Shocking |
+| [Plasma pistol](../weapons/plasma-pistol.md) | 10m | — | 6 | 10 | Half | S/2/- E, [Overheat](../qualities/overheats-quality.md) |
+| [Shock Staff](../weapons/shock-staff.md) | — | 1d5+6 I | 0 | — | — | [Shocking](../qualities/shocking-quality.md) |
 
 _Source: RT Edge of the Abyss, p. 143_
 

@@ -37,8 +37,8 @@ sources:
 | Weapon | Mounting | Class | Range | RoF | Damage | Pen | Clip | Special |
 |---|---|---|---|---|---|---|---|---|
 | [Autocannon (Predator Destructor)](../weapons/autocannon.md) | Turret | Heavy | 300m | S/2/5 | 4d10+5 I | 4 | 200 | — |
-| [Twin-linked Lascannons (Predator Annihilator)](../weapons/lascannon.md) | Turret | Heavy | 300m | S/–/– | 6d10+10 E | 10 | 30 | Twin-linked |
-| [Heavy Bolters](../weapons/heavy-bolter.md) † | — | Heavy | 150m | –/–/10 | 2d10+10 X | 6 | 400 | Tearing |
+| [Twin-linked Lascannons (Predator Annihilator)](../weapons/lascannon.md) | Turret | Heavy | 300m | S/–/– | 6d10+10 E | 10 | 30 | [Twin-linked](../qualities/twin-linked-quality.md) |
+| [Heavy Bolters](../weapons/heavy-bolter.md) † | — | Heavy | 150m | –/–/10 | 2d10+10 X | 6 | 400 | [Tearing](../qualities/tearing-quality.md) |
 | [Lascannons](../weapons/lascannon.md) † | — | Heavy | 300m | S/–/– | 6d10+10 E | 10 | 30 | — |
 
 † Sponson weapons (choose one of the following two options).

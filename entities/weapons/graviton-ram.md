@@ -3,7 +3,7 @@ title: "Graviton Ram"
 slug: graviton-ram
 type: weapon
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt]
 tags: [weapon, line-rt, fan-made]
 authority: fan
@@ -20,8 +20,8 @@ class: ["Heavy", "Melee"]
 
 | Source | Page | Authority | Mode | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT The Fringe is Yours | 124 | fan | Melee | Melee | – | – | 3d10I | 15 | – | – | Concussive, Unwieldy, Graviton Wall, Structural Collapse | Near Unique |
-| RT The Fringe is Yours | 124 | fan | Ranged | Heavy | 30m | S/-/- | – | 6 | 10 | 2 Full | Concussive, Graviton Wave, Spray, Haywire | – |
+| RT The Fringe is Yours | 124 | fan | Melee | Melee | – | – | 3d10I | 15 | – | – | [Concussive](../qualities/concussive-quality.md), [Unwieldy](../qualities/unwieldy-quality.md), Graviton Wall, Structural Collapse | Near Unique |
+| RT The Fringe is Yours | 124 | fan | Ranged | Heavy | 30m | S/-/- | – | 6 | 10 | 2 Full | [Concussive](../qualities/concussive-quality.md), [Graviton Wave](../qualities/graviton-wave-quality.md), [Spray](../qualities/spray-quality.md), [Haywire](../qualities/haywire-quality.md) | – |
 
 ## Description
 

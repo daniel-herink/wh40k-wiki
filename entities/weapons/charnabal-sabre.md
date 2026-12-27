@@ -3,7 +3,7 @@ title: "Charnabal Sabre"
 slug: charnabal-sabre
 type: weapon
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt]
 tags: [weapon, line-rt, fan-made]
 authority: fan
@@ -20,7 +20,7 @@ class: ["Melee"]
 
 | Source | Page | Authority | Mode | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT The Fringe is Yours | 129 | fan | – | Melee | – | – | 1d10+5R | 0 | – | – | Tearing, Duelist’s Edge, Flawless Cut | Near Unique |
+| RT The Fringe is Yours | 129 | fan | – | Melee | – | – | 1d10+5R | 0 | – | – | [Tearing](../qualities/tearing-quality.md), Duelist’s Edge, Flawless Cut | Near Unique |
 
 ## Description
 

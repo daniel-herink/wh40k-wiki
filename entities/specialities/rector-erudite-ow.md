@@ -3,7 +3,7 @@ title: "Rector Erudite (OW)"
 slug: rector-erudite-ow
 type: ow-speciality
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [ow]
 tags: [speciality, advanced, line-ow]
 sources:
@@ -26,7 +26,7 @@ Only War [advanced speciality](specialities.md).
 
 **New Talents:** Either [Polyglot](../talents/polyglot.md) and [Total Recall](../talents/total-recall.md) or [Confessor](../talents/confessor.md)
 
-**Specialist Equipment:** Ecclesiarchy robes, Good Craftsmanship bolter or Good Craftsmanship flamer, rosarius, book of scripture, book of lore
+**Specialist Equipment:** Ecclesiarchy robes, [Good Craftsmanship](../qualities/craftsmanship.md) bolter or Good Craftsmanship flamer, rosarius, book of scripture, book of lore
 
 ## Specialist advances
 

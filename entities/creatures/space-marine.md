@@ -3,7 +3,7 @@ title: "Space Marine"
 slug: space-marine
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [creature, people-of-the-imperium, line-bc]
 sources:
@@ -41,8 +41,8 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| [Astartes Bolter](../weapons/astartes-bolter-godwyn.md) | 100m | S/3/– | 1d10+9 X | 4 | 24 | Full | Reliable, Tearing |
-| [Astartes Bolt Pistol](../weapons/astartes-bolt-pistol.md) | 100m | S/2/– | 1d10+9 X | 4 | 8 | Full | Reliable, Tearing |
+| [Astartes Bolter](../weapons/astartes-bolter-godwyn.md) | 100m | S/3/– | 1d10+9 X | 4 | 24 | Full | [Reliable](../qualities/reliable-quality.md), [Tearing](../qualities/tearing-quality.md) |
+| [Astartes Bolt Pistol](../weapons/astartes-bolt-pistol.md) | 100m | S/2/– | 1d10+9 X | 4 | 8 | Full | [Reliable](../qualities/reliable-quality.md), [Tearing](../qualities/tearing-quality.md) |
 | [Astartes Combat Knife](../weapons/astartes-combat-knife.md) | — | — | 1d10+8 R | 0 | — | — | — |
 
 _Strength includes the bonus from the Space Marine’s Power Armour._

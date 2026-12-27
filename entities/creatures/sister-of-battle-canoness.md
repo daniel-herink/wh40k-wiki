@@ -40,9 +40,9 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Boltgun](../weapons/boltgun.md) | Basic | 100m | S/3/– | 1d10+5 (X) | 4 | 24 | 1 Full | Tearing |
-| [Power Sword](../weapons/power-sword.md) | Melee | — | — | 1d10+9 (E) | 5 | — | — | Balanced, Power Field |
-| [Frag Grenades](../gear/grenades-and-missiles.md#frag-grenade) | Thrown | — | — | 2d10 (X) | 0 | — | — | Blast (3) |
+| [Boltgun](../weapons/boltgun.md) | Basic | 100m | S/3/– | 1d10+5 (X) | 4 | 24 | 1 Full | [Tearing](../qualities/tearing-quality.md) |
+| [Power Sword](../weapons/power-sword.md) | Melee | — | — | 1d10+9 (E) | 5 | — | — | [Balanced](../qualities/balanced-quality.md), [Power Field](../qualities/power-field-quality.md) |
+| [Frag Grenades](../gear/grenades-and-missiles.md#frag-grenade) | Thrown | — | — | 2d10 (X) | 0 | — | — | [Blast](../qualities/blast-quality.md) (3) |
 
 ### Special rules
 

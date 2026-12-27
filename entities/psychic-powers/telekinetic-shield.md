@@ -3,7 +3,7 @@ title: "Telekinetic Shield"
 slug: telekinetic-shield
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh1, rt, bc]
 tags: [psychic-power, telekinesis, line-dh1, line-rt, line-bc]
 sources:
@@ -46,7 +46,7 @@ _Source: DH1 Core Rulebook, p. 178_
 
 ### Rogue Trader: Core Rulebook
 
-The psyker can create a field of telekinetic energy for selfdefence. The form-fitting shield grants the psyker 1 point of AP per Psy Rating—this technique lasts for one round unless the psyker chooses to sustain it. This protection counts as armour on every location that stacks with any other armour the psyker may be wearing. The shield is not opaque and does not block line of sight. The defence provided by this power will also work against attacks with the Warp Weapon quality.
+The psyker can create a field of telekinetic energy for selfdefence. The form-fitting shield grants the psyker 1 point of AP per Psy Rating—this technique lasts for one round unless the psyker chooses to sustain it. This protection counts as armour on every location that stacks with any other armour the psyker may be wearing. The shield is not opaque and does not block line of sight. The defence provided by this power will also work against attacks with the [Warp Weapon](../qualities/warp-weapon-quality.md) quality.
 
 _Source: RT Core Rulebook, p. 173_
 
@@ -58,7 +58,7 @@ _Source: RT Converted Dark Heresy Psychic Powers (fan), p. 6_
 
 ### Black Crusade
 
-The psyker constructs a barrier of denial and defiance that deflects the attacks of his enemies as if it were a solid object. Ancient, long-buried lore from the time of the Heresy calls these manifestations Kineshields, and explains that great psykers of the past could once protect squads, or even armies, of warriors beneath great and impervious barriers of this sort. While this power remains in effect, the psyker is considered to have all locations protected by cover with an AP value equal to his PR. This cover is not ignored by weapons with the Warp Weapon Quality.
+The psyker constructs a barrier of denial and defiance that deflects the attacks of his enemies as if it were a solid object. Ancient, long-buried lore from the time of the Heresy calls these manifestations Kineshields, and explains that great psykers of the past could once protect squads, or even armies, of warriors beneath great and impervious barriers of this sort. While this power remains in effect, the psyker is considered to have all locations protected by cover with an AP value equal to his PR. This cover is not ignored by weapons with the [Warp Weapon](../qualities/warp-weapon-quality.md) Quality.
 
 Also known as: Bulwark, Kineshield, Bunker of Will.
 

@@ -43,8 +43,8 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Slugga](../weapons/slugga.md) | Pistol | 30m | S/3/– | 1d10+4 (I) | 0 | 18 | 1 Full | Inaccurate, Unreliable |
-| [Choppa](../weapons/choppa.md) | Melee | — | — | 1d10+8 (R) | 2 | — | — | Unbalanced |
+| [Slugga](../weapons/slugga.md) | Pistol | 30m | S/3/– | 1d10+4 (I) | 0 | 18 | 1 Full | [Inaccurate](../qualities/inaccurate-quality.md), [Unreliable](../qualities/unreliable-quality.md) |
+| [Choppa](../weapons/choppa.md) | Melee | — | — | 1d10+8 (R) | 2 | — | — | [Unbalanced](../qualities/unbalanced-quality.md) |
 
 _Source: DH2 Enemies Without, p. 97_
 

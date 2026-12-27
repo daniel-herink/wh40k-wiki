@@ -3,7 +3,7 @@ title: "Rubric Marine"
 slug: rubric-marine
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [creature, chaos-space-marines, line-bc]
 sources:
@@ -40,7 +40,7 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| Legion Bolter | Basic | 100m | S/3/– | — | 4 | 24 | Full | 1 D10+9 X, Reliable, Warp Weapon, Blast (2). |
+| Legion Bolter | Basic | 100m | S/3/– | — | 4 | 24 | Full | 1 D10+9 X, [Reliable](../qualities/reliable-quality.md), [Warp Weapon](../qualities/warp-weapon-quality.md), [Blast](../qualities/blast-quality.md) (2). |
 
 ### Special rules
 

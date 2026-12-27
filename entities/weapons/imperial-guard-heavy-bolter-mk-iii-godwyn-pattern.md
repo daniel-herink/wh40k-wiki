@@ -3,7 +3,7 @@ title: "Imperial Guard Heavy Bolter Mk.III Godwyn Pattern"
 slug: imperial-guard-heavy-bolter-mk-iii-godwyn-pattern
 type: weapon
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh1]
 tags: [weapon, line-dh1, no-description, fan-made]
 authority: fan
@@ -20,7 +20,7 @@ class: ["Heavy"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 Bolters v2.2 | 16 | fan | Heavy | 120m | -/-/10 | by bolt | by bolt | – | 4Full | Tripod, Flak plate, belt ammunition only (becomes Unreliable if fired without the aid of a gunner to ensure the belt feeds properly). Calibre 1.00 | 50 kg | 1800 | Very Rare |
+| DH1 Bolters v2.2 | 16 | fan | Heavy | 120m | -/-/10 | by bolt | by bolt | – | 4Full | [Tripod](../qualities/tripod-quality.md), [Flak plate](../qualities/flak-plate-quality.md), belt ammunition only (becomes Unreliable if fired without the aid of a gunner to ensure the belt feeds properly). Calibre 1.00 | 50 kg | 1800 | Very Rare |
 
 ## Description
 

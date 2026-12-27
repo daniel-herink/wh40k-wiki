@@ -3,7 +3,7 @@ title: "Ratling (OW)"
 slug: ratling-ow
 type: ow-speciality
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [ow]
 tags: [speciality, support-specialist, line-ow]
 sources:
@@ -28,7 +28,7 @@ Only War [Support Specialist speciality](specialities.md).
 
 **Starting Traits:** [Size](../traits/size.md) (Weedy).
 
-**Specialist Equipment:** Good Craftsmanship longlas or Good Craftsmanship sniper rifle with telescopic sight, chameleoline cloak.
+**Specialist Equipment:** [Good Craftsmanship](../qualities/craftsmanship.md) longlas or Good Craftsmanship sniper rifle with telescopic sight, chameleoline cloak.
 
 **Wounds:** 5+1d5
 

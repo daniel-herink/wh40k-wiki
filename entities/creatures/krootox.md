@@ -3,7 +3,7 @@ title: "Krootox"
 slug: krootox
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw, bc, ow]
 tags: [creature, tau-empire, line-dw, line-bc, line-ow]
 sources:
@@ -52,7 +52,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
 | Beak | — | — | 1d10+18 R | 0 | — | — | — |
-| fists | — | — | 2d10+18 I | 2 | — | — | Concussive |
+| fists | — | — | 2d10+18 I | 2 | — | — | [Concussive](../qualities/concussive-quality.md) |
 | [kroot gun](../weapons/kroot-gun.md) | 150m | S/2/– | 3d10+8 I | 6 | 10 | Full | — |
 
 #### Special rules
@@ -115,7 +115,7 @@ _Source: DW Mark of the Xenos, p. 24–26_
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| Clawed fists | Melee | 2d10+18 I | 2 | Concussive [1] |
+| Clawed fists | Melee | 2d10+18 I | 2 | [Concussive](../qualities/concussive-quality.md) [1] |
 | beak | — | 1d10+18 R | 2 | — |
 
 _Source: BC Tome of Blood, p. 80_
@@ -153,7 +153,7 @@ _Source: BC Tome of Blood, p. 80_
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
 | Beak | Melee | 1d10+18 R | 2 | — |
-| fists | Melee | 2d10+18 I | 0 | Unwieldy |
+| fists | Melee | 2d10+18 I | 0 | [Unwieldy](../qualities/unwieldy-quality.md) |
 
 #### Special rules
 

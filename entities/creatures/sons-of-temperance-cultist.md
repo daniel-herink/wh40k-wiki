@@ -39,7 +39,7 @@ sources:
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
 | Heavy Stub Revolver | Pistol | 30m | S/–/– | 1d10+4 (I) | 0 | 4 | 2 Full | — |
-| Spore Bomb | Thrown | 12m | 1 | — | 0 | 1 | — | Blast (5) |
+| Spore Bomb | Thrown | 12m | 1 | — | 0 | 1 | — | [Blast](../qualities/blast-quality.md) (5) |
 
 ### Special rules
 

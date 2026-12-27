@@ -3,7 +3,7 @@ title: "Crimson Guard (OW)"
 slug: crimson-guard-ow
 type: ow-regiment
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [ow]
 tags: [regiment, line-ow]
 sources:
@@ -29,7 +29,7 @@ Only War [regiment](regiments.md). The rules are those of the Lathe-Hadd 10th Ve
 
 **Wounds:** Crimson Guard characters generate their Starting Wounds normally.
 
-**Standard Regimental Kit:** Integrated Lathe-lasrifle, venator blade, Crimson Armour, two Common Craftsmanship cybernetics or one Good Craftsmanship cybernetic, red Mechanicus robes (uniform), poor weather gear, rucksack, anointed toolkit, mess kit and water canteen, blanket and sleep bag, rechargeable lamp pack, cognomen, and 2 weeks’ rations per Player Character, and one Bane Wolf per Squad
+**Standard Regimental Kit:** Integrated Lathe-lasrifle, venator blade, Crimson Armour, two [Common Craftsmanship](../qualities/craftsmanship.md) cybernetics or one Good Craftsmanship cybernetic, red Mechanicus robes (uniform), poor weather gear, rucksack, anointed toolkit, mess kit and water canteen, blanket and sleep bag, rechargeable lamp pack, cognomen, and 2 weeks’ rations per Player Character, and one Bane Wolf per Squad
 
 **Favoured Weapons:** Integrated weapons
 

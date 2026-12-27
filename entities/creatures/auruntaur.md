@@ -3,7 +3,7 @@ title: "Auruntaur"
 slug: auruntaur
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [creature, daemons-unaligned, line-bc]
 sources:
@@ -42,9 +42,9 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Special |
 |---|---|---|---|---|---|---|
-| Daemonblade | — | — | — | 5d10+19 E | 12 | Warp Weapon |
+| Daemonblade | — | — | — | 5d10+19 E | 12 | [Warp Weapon](../qualities/warp-weapon-quality.md) |
 | Arm Spines | — | — | — | 2d10+12 R | 5 | Rending |
-| a gigantic [Flamer](../weapons/flamer.md) arm | Heavy | 200m | S/–/– | 4d10+9 E | 6 | Firestorm of Change, Flame, Recharge, Spray |
+| a gigantic [Flamer](../weapons/flamer.md) arm | Heavy | 200m | S/–/– | 4d10+9 E | 6 | Firestorm of Change, [Flame](../qualities/flame-quality.md), [Recharge](../qualities/recharge-quality.md), [Spray](../qualities/spray-quality.md) |
 
 ### Special rules
 

@@ -3,7 +3,7 @@ title: "Accursed Crozius"
 slug: accursed-crozius
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [bc]
 tags: [weapon, line-bc]
 sources:
@@ -17,7 +17,7 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|
-| BC Tome of Excess | 39 | official | Melee | – | 2d10+6 E | 7 | Balanced, Concussive (0)†, Felling (4), Power Field | 16 kg | Near Unique |
+| BC Tome of Excess | 39 | official | Melee | – | 2d10+6 E | 7 | [Balanced](../qualities/balanced-quality.md), [Concussive](../qualities/concussive-quality.md) (0)†, [Felling](../qualities/felling-quality.md) (4), [Power Field](../qualities/power-field-quality.md) | 16 kg | Near Unique |
 
 ## Description
 

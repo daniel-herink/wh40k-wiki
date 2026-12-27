@@ -37,7 +37,7 @@ sources:
 
 | Weapon | Mounting | Facing | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|---|
-| Pulse-disintegrators | Fixed | Front | 200m | –/–/10 | 2d10+6 E | 9 | — | — | Storm |
+| Pulse-disintegrators | Fixed | Front | 200m | –/–/10 | 2d10+6 E | 9 | — | — | [Storm](../qualities/storm-quality.md) |
 
 ### Special rules
 

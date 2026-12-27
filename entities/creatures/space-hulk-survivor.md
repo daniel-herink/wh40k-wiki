@@ -3,7 +3,7 @@ title: "Space Hulk Survivor"
 slug: space-hulk-survivor
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [creature, people-of-the-imperium, line-dw]
 sources:
@@ -38,8 +38,8 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| Improvised weaponry | Melee | — | — | 1d10+4 I | 0 | — | — | Primitive, Unbalanced |
-| [Naval Pistol](../weapons/naval-pistol.md) | Pistol | 20m | S/3/– | 1d10+4 I | 0 | 6 | Full | Tearing |
+| Improvised weaponry | Melee | — | — | 1d10+4 I | 0 | — | — | [Primitive](../qualities/primitive-quality.md), [Unbalanced](../qualities/unbalanced-quality.md) |
+| [Naval Pistol](../weapons/naval-pistol.md) | Pistol | 20m | S/3/– | 1d10+4 I | 0 | 6 | Full | [Tearing](../qualities/tearing-quality.md) |
 
 ### Special rules
 

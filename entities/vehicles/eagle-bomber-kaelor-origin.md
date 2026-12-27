@@ -34,7 +34,7 @@ sources:
 
 | Weapon | Mounting | Facing | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|---|
-| Star Cannon Clusters | Co-pilot-operated | Front/Left | 400m (4 AU) | S/–/6 | 3d10+10 E | 10 | Unlimited | — | Front/Right or Rear, Accurate, Twin-Linked |
+| Star Cannon Clusters | Co-pilot-operated | Front/Left | 400m (4 AU) | S/–/6 | 3d10+10 E | 10 | Unlimited | — | Front/Right or Rear, [Accurate](../qualities/accurate-quality.md), [Twin-Linked](../qualities/twin-linked-quality.md) |
 
 ### Special rules
 

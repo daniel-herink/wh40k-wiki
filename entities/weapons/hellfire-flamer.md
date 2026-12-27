@@ -3,7 +3,7 @@ title: "Hellfire Flamer"
 slug: hellfire-flamer
 type: weapon
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dw]
 tags: [weapon, line-dw]
 sources:
@@ -17,7 +17,7 @@ class: ["Basic"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DW First Founding | 98 | official | Basic | 20m | S/–/– | 1d10+9 E | 5 | 6 | 2 Full | Flame, Tearing | 15 kg | 25 | — |
+| DW First Founding | 98 | official | Basic | 20m | S/–/– | 1d10+9 E | 5 | 6 | 2 Full | [Flame](../qualities/flame-quality.md), [Tearing](../qualities/tearing-quality.md) | 15 kg | 25 | — |
 
 ## Description
 

@@ -3,7 +3,7 @@ title: "Clawed Fiend"
 slug: clawed-fiend
 type: creature
 created: 2026-12-24
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [rt, ow]
 tags: [creature, dark-eldar, line-rt, line-ow]
 sources:
@@ -51,8 +51,8 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Claws | 1d10+10 R | 1 | Razor Sharp, Tearing |
-| Tail Spike | 1d10+2 R | 0 | Tearing |
+| Claws | 1d10+10 R | 1 | [Razor Sharp](../qualities/razor-sharp-quality.md), [Tearing](../qualities/tearing-quality.md) |
+| Tail Spike | 1d10+2 R | 0 | [Tearing](../qualities/tearing-quality.md) |
 
 #### Special rules
 
@@ -102,8 +102,8 @@ _Source: RT The Koronus Bestiary, p. 9–10_
 
 | Weapon | Class | Range | Damage | Pen | Special |
 |---|---|---|---|---|---|
-| Claws | Melee | — | 1d10+6 R | 1 | Tearing |
-| tail claw | Melee | 3m | 1d10 R | — | Tearing, Flexible |
+| Claws | Melee | — | 1d10+6 R | 1 | [Tearing](../qualities/tearing-quality.md) |
+| tail claw | Melee | 3m | 1d10 R | — | [Tearing](../qualities/tearing-quality.md), [Flexible](../qualities/flexible-quality.md) |
 
 #### Special rules
 
@@ -143,8 +143,8 @@ _Source: RT The Soul Reaver, p. 135_
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| Claws | Melee | 1d10+7 R | 1 | Tearing |
-| tail claw | Melee | 1d10+6 R | — | Tearing |
+| Claws | Melee | 1d10+7 R | 1 | [Tearing](../qualities/tearing-quality.md) |
+| tail claw | Melee | 1d10+6 R | — | [Tearing](../qualities/tearing-quality.md) |
 
 #### Special rules
 

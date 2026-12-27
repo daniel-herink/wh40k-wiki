@@ -3,7 +3,7 @@ title: "Astartes Power Sword"
 slug: astartes-power-sword
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dw, bc]
 tags: [weapon, line-dw, line-bc]
 sources:
@@ -19,8 +19,8 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability | Req | Renown |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| DW Core Rulebook | 155 | official | Melee | — | 1d10+6 E | 6 | Balanced, Power Field | 5 kg | — | 20 | Respected |
-| BC Core Rulebook (as “Power Sword (Legion)”) | 165 | official | Melee | — | 1d10+6 E | 6 | Power Field, Balanced | 5 kg | Extremely Rare | — | — |
+| DW Core Rulebook | 155 | official | Melee | — | 1d10+6 E | 6 | [Balanced](../qualities/balanced-quality.md), [Power Field](../qualities/power-field-quality.md) | 5 kg | — | 20 | Respected |
+| BC Core Rulebook (as “Power Sword (Legion)”) | 165 | official | Melee | — | 1d10+6 E | 6 | [Power Field](../qualities/power-field-quality.md), [Balanced](../qualities/balanced-quality.md) | 5 kg | Extremely Rare | — | — |
 
 ## Description
 

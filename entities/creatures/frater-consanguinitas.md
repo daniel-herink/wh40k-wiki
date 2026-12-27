@@ -41,8 +41,8 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| Battered Stub Revolver | Pistol | 25m | S/–/– | 1d10+3 (I) | 0 | 6 | 2 Full | Unreliable |
-| Improvised Satchel Bomb | Thrown | 9m | S/–/– | 2d10+2 (X) | 0 | 1 | — | Blast (4) |
+| Battered Stub Revolver | Pistol | 25m | S/–/– | 1d10+3 (I) | 0 | 6 | 2 Full | [Unreliable](../qualities/unreliable-quality.md) |
+| Improvised Satchel Bomb | Thrown | 9m | S/–/– | 2d10+2 (X) | 0 | 1 | — | [Blast](../qualities/blast-quality.md) (4) |
 
 ### Special rules
 

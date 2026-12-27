@@ -3,7 +3,7 @@ title: "Salamanders Solo and Squad Mode Abilities (DW)"
 slug: salamanders-solo-and-squad-mode-abilities-dw
 type: mode-abilities
 created: 2026-12-23
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dw]
 tags: [solo-mode, squad-mode, chapter, line-dw]
 sources:
@@ -25,7 +25,7 @@ See also: [Salamanders Chapter Advances](../alternate-ranks/salamanders-chapter-
 
 ### Fire-Born
 
-The Salamanders speak of themselves as Fire-Born, referring not only to their volcanic home world but also to their skill with the crafts of forge and furnace. The Salamanders hold that all battle is a test of their skill, determination, and endurance: a crucible within which the strong are forged and the weak are annihilated. The Battle-Brother may either add the Proven (2) Quality (see page 96) to, or remove one of the Unreliable, Unbalanced, or Unwieldy qualities from any one weapon he possesses either as Standard Issue or as an item of Signature Wargear, due to his skill at creating and maintaining his wargear.
+The Salamanders speak of themselves as Fire-Born, referring not only to their volcanic home world but also to their skill with the crafts of forge and furnace. The Salamanders hold that all battle is a test of their skill, determination, and endurance: a crucible within which the strong are forged and the weak are annihilated. The Battle-Brother may either add the [Proven](../qualities/proven-quality.md) (2) Quality (see page 96) to, or remove one of the [Unreliable](../qualities/unreliable-quality.md), [Unbalanced](../qualities/unbalanced-quality.md), or [Unwieldy](../qualities/unwieldy-quality.md) qualities from any one weapon he possesses either as Standard Issue or as an item of Signature Wargear, due to his skill at creating and maintaining his wargear.
 
 **Improvement:** At Rank 3 and above, the Battle-Brother’s stoicism grants him an increased resistance to fire, he no longer suffers the effects of being lit on fire. At Rank 5 and above, the Battle-Brother becomes so self-reliant that his Kill-Team does not suffer any loss of Cohesion from any attack, effect, or event that affects him. At Rank 7 and above, all enemies successfully set on fire by an attack by the Battle-Brother take 2d10 Damage (with no reduction from armour) per round instead of the normal amount for being set on fire.
 

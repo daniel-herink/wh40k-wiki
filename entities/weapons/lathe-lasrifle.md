@@ -3,7 +3,7 @@ title: "Lathe-Lasrifle"
 slug: lathe-lasrifle
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh1, ow]
 tags: [weapon, line-dh1, line-ow]
 sources:
@@ -18,8 +18,8 @@ class: ["Basic"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 The Lathe Worlds | 61 | official | Basic | 100m | S/2/– | 1d10+5 E | 2 | N/A | N/A | Tearing | 4.5 kg | 200 | Very Rare |
-| OW Shield of Humanity | 127 | official | Basic | 100m | S/2/– | 1d10+6 E | 2 | N/A | N/A | Tearing | 4.5 kg | — | Very Rare |
+| DH1 The Lathe Worlds | 61 | official | Basic | 100m | S/2/– | 1d10+5 E | 2 | N/A | N/A | [Tearing](../qualities/tearing-quality.md) | 4.5 kg | 200 | Very Rare |
+| OW Shield of Humanity | 127 | official | Basic | 100m | S/2/– | 1d10+6 E | 2 | N/A | N/A | [Tearing](../qualities/tearing-quality.md) | 4.5 kg | — | Very Rare |
 
 ## Description
 

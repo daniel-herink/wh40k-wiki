@@ -38,7 +38,7 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| [Omnissian Axe](../weapons/omnissian-axe.md) | — | — | 2d10+7 E | 6 | — | — | Powerfield, Unbalanced |
+| [Omnissian Axe](../weapons/omnissian-axe.md) | — | — | 2d10+7 E | 6 | — | — | [Powerfield](../qualities/power-field-quality.md), [Unbalanced](../qualities/unbalanced-quality.md) |
 | [Hellpistol](../weapons/hellpistol.md) | 35m | S/2/– | 1d10+4 E | 7 | 40 | 2 Full | — |
 
 _Source: RT Hostile Acquisitions, p. 127_

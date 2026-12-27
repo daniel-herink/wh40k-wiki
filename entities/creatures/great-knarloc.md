@@ -3,7 +3,7 @@ title: "Great Knarloc"
 slug: great-knarloc
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw, ow]
 tags: [creature, tau-empire, line-dw, line-ow]
 sources:
@@ -51,8 +51,8 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
 | Beak | — | — | — | 1d10+18 R | 2 | — | — | — |
-| [Kroot Bolt Thrower](../weapons/kroot-bolt-thrower.md) | Mounted | 60m | S/–/– | 2d10+10 X | 2 | 20 | Full | Blast [3] |
-| twin-linked [Kroot Gun](../weapons/kroot-gun.md) | — | 150m | S/2/– | 3d10+8 I | 6 | 10 | Full | Twin-linked |
+| [Kroot Bolt Thrower](../weapons/kroot-bolt-thrower.md) | Mounted | 60m | S/–/– | 2d10+10 X | 2 | 20 | Full | [Blast](../qualities/blast-quality.md) [3] |
+| twin-linked [Kroot Gun](../weapons/kroot-gun.md) | — | 150m | S/2/– | 3d10+8 I | 6 | 10 | Full | [Twin-linked](../qualities/twin-linked-quality.md) |
 
 #### Special rules
 
@@ -138,7 +138,7 @@ _Source: DW Rising Tempest, p. 124_
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| Massive beak | Melee | 2d10+18 R | 10 | Razor Sharp, Tearing |
+| Massive beak | Melee | 2d10+18 R | 10 | [Razor Sharp](../qualities/razor-sharp-quality.md), [Tearing](../qualities/tearing-quality.md) |
 
 #### Special rules
 

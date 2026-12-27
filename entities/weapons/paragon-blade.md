@@ -3,7 +3,7 @@ title: "Paragon Blade"
 slug: paragon-blade
 type: weapon
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt]
 tags: [weapon, line-rt, fan-made]
 authority: fan
@@ -20,7 +20,7 @@ class: ["Melee"]
 
 | Source | Page | Authority | Mode | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT The Fringe is Yours | 129 | fan | – | Melee | – | – | 2d10+8E | 10 | – | – | Power Field, Murderous Strike | Unique |
+| RT The Fringe is Yours | 129 | fan | – | Melee | – | – | 2d10+8E | 10 | – | – | [Power Field](../qualities/power-field-quality.md), [Murderous Strike](../qualities/murderous-strike-quality.md) | Unique |
 
 ## Description
 

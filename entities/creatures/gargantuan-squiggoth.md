@@ -3,7 +3,7 @@ title: "Gargantuan Squiggoth"
 slug: gargantuan-squiggoth
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [ow]
 tags: [creature, orks, line-ow]
 sources:
@@ -40,8 +40,8 @@ sources:
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| Enormous fangs | Melee | 1d10+30 R | 10 | Tearing |
-| stompy feet | Melee | 1d10+30 I | 8 | Concussive [8] |
+| Enormous fangs | Melee | 1d10+30 R | 10 | [Tearing](../qualities/tearing-quality.md) |
+| stompy feet | Melee | 1d10+30 I | 8 | [Concussive](../qualities/concussive-quality.md) [8] |
 
 _Source: OW Enemies of the Imperium, p. 60_
 

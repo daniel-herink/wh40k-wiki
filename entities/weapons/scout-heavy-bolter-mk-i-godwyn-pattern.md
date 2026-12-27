@@ -3,7 +3,7 @@ title: "Scout Heavy Bolter Mk.I Godwyn Pattern"
 slug: scout-heavy-bolter-mk-i-godwyn-pattern
 type: weapon
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh1]
 tags: [weapon, line-dh1, no-description, fan-made]
 authority: fan
@@ -20,7 +20,7 @@ class: ["Heavy"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 Bolters v2.2 | 16 | fan | Heavy | 100m | -/3/8 | by bolt | by bolt | – | 4Full | Inaccurate, Extra Hefty, belt ammunition only. This is a “scout“ heavy bolter. It is used mainly in light infantry units, mostly Space Marine Scouts. Calibre 1.00 | 25 kg | 1500 | Very Rare |
+| DH1 Bolters v2.2 | 16 | fan | Heavy | 100m | -/3/8 | by bolt | by bolt | – | 4Full | [Inaccurate](../qualities/inaccurate-quality.md), [Extra Hefty](../qualities/extra-hefty-quality.md), belt ammunition only. This is a “scout“ heavy bolter. It is used mainly in light infantry units, mostly Space Marine Scouts. Calibre 1.00 | 25 kg | 1500 | Very Rare |
 
 ## Description
 

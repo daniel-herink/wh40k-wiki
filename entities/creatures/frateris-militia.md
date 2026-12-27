@@ -35,6 +35,6 @@ sources:
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
 | Auotgun | 90m | S/3/10 | 1d10+3 I | 0 | 30 | Full | — |
-| [Knife](../weapons/knife.md) | 3m | — | 1d5 R | 0 | — | — | Primitive |
+| [Knife](../weapons/knife.md) | 3m | — | 1d5 R | 0 | — | — | [Primitive](../qualities/primitive-quality.md) |
 
 _Source: DH1 Book of Judgement, p. 137_

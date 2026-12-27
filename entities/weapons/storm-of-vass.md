@@ -3,7 +3,7 @@ title: "Storm of Vass"
 slug: storm-of-vass
 type: weapon
 created: 2026-12-22
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dw]
 tags: [weapon, line-dw]
 sources:
@@ -17,7 +17,7 @@ class: ["Basic [Plasma]"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DW The Emperor's Chosen | 65 | official | Basic [Plasma] | 20m | S/–/– | 1d10+10 E | 6 | 6 | 2 Full | Flame, Special | 22 kg | 70 | Hero |
+| DW The Emperor's Chosen | 65 | official | Basic [Plasma] | 20m | S/–/– | 1d10+10 E | 6 | 6 | 2 Full | [Flame](../qualities/flame-quality.md), Special | 22 kg | 70 | Hero |
 
 ## Description
 

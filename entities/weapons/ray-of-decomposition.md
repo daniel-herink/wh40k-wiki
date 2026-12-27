@@ -3,7 +3,7 @@ title: "Ray of Decomposition"
 slug: ray-of-decomposition
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [bc]
 tags: [weapon, line-bc]
 sources:
@@ -17,7 +17,7 @@ class: ["Heavy"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Special |
 |---|---|---|---|---|---|---|---|---|
-| BC Tome of Decay | 56 | official | Heavy | 80m | S/–/– | 2d10+8 E | 8 | Decay (7), Recharge |
+| BC Tome of Decay | 56 | official | Heavy | 80m | S/–/– | 2d10+8 E | 8 | [Decay](../qualities/decay-quality.md) (7), [Recharge](../qualities/recharge-quality.md) |
 
 ## Description
 

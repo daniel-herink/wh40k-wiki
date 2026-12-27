@@ -3,7 +3,7 @@ title: "Slinnar War Machine"
 slug: slinnar-war-machine
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [creature, tech-heresy-and-constructs, line-dw]
 sources:
@@ -39,8 +39,8 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| Integrated [Plasma Cannon](../weapons/plasma-cannon.md) | 80m | S/–/– | 3d10+5 E | 12 | — | — | Devastating(5), Reactive |
-| Plasma Scythe | — | — | 1d10+15 E | 7 | — | — | Defensive, Felling, Power Field |
+| Integrated [Plasma Cannon](../weapons/plasma-cannon.md) | 80m | S/–/– | 3d10+5 E | 12 | — | — | [Devastating](../qualities/devastating-quality.md)(5), [Reactive](../qualities/reactive-quality.md) |
+| Plasma Scythe | — | — | 1d10+15 E | 7 | — | — | [Defensive](../qualities/defensive-quality.md), [Felling](../qualities/felling-quality.md), [Power Field](../qualities/power-field-quality.md) |
 
 ### Special rules
 

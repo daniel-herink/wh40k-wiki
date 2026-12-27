@@ -3,7 +3,7 @@ title: "Lieutenant Avery Fitzsimmons"
 slug: lieutenant-avery-fitzsimmons
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [ow]
 tags: [npc, people-of-the-imperium, line-ow]
 sources:
@@ -42,10 +42,10 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [stub revolvers](../weapons/stub-revolver.md) | Pistol | 30m | S/–/– | 1d10+5 I | 0 | 6 | 2 Full | Reliable |
+| [stub revolvers](../weapons/stub-revolver.md) | Pistol | 30m | S/–/– | 1d10+5 I | 0 | 6 | 2 Full | [Reliable](../qualities/reliable-quality.md) |
 | mono-knife | Melee | — | — | — | 2 | — | — | / Thrown 1d5+3 R |
-| [blind grenades](../gear/grenades-and-missiles.md#blind-grenade) | Thrown | 9m | S/–/– | 2d10 E | 0 | 1 | — | Smoke |
-| smoke grenades | Thrown | 9m | S/–/– | — | 0 | 1 | — | No Damage, Smoke [3] |
+| [blind grenades](../gear/grenades-and-missiles.md#blind-grenade) | Thrown | 9m | S/–/– | 2d10 E | 0 | 1 | — | [Smoke](../qualities/smoke-quality.md) |
+| smoke grenades | Thrown | 9m | S/–/– | — | 0 | 1 | — | No Damage, [Smoke](../qualities/smoke-quality.md) [3] |
 
 _Source: OW Final Testament, p. 136_
 

@@ -17,7 +17,7 @@ class: ["Basic"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| OW Core Rulebook | 175 | official | Basic | 30m | S/–/– | 1d10+3 I | 0 | 12 | 2 Full | Scatter | 5 kg | Average |
+| OW Core Rulebook | 175 | official | Basic | 30m | S/–/– | 1d10+3 I | 0 | 12 | 2 Full | [Scatter](../qualities/scatter-quality.md) | 5 kg | Average |
 
 ## Description
 

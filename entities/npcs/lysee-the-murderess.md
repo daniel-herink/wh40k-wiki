@@ -3,7 +3,7 @@ title: "Lysee the Murderess"
 slug: lysee-the-murderess
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dh1]
 tags: [npc, tech-heresy-and-constructs, line-dh1]
 sources:
@@ -38,8 +38,8 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| Unarmed | — | — | 1d5+1 | — | — | — | Primitive |
-| [hand flamer](../weapons/hand-flamer.md) | 10m | S/–/– | 1d10+4 E | 2 | 2 | Full | Flame |
+| Unarmed | — | — | 1d5+1 | — | — | — | [Primitive](../qualities/primitive-quality.md) |
+| [hand flamer](../weapons/hand-flamer.md) | 10m | S/–/– | 1d10+4 E | 2 | 2 | Full | [Flame](../qualities/flame-quality.md) |
 
 _Includes Strength Bonus._
 

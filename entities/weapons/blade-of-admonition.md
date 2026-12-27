@@ -3,7 +3,7 @@ title: "Blade of Admonition"
 slug: blade-of-admonition
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -17,7 +17,7 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|
-| DH1 Heresy Begets Retribution (Ascension and Blood of Martyrs Companion) | 10 | official | Melee | — | 2d10 R | 4 | Balanced, Sanctified | 6 kg | — | Near Unique†† |
+| DH1 Heresy Begets Retribution (Ascension and Blood of Martyrs Companion) | 10 | official | Melee | — | 2d10 R | 4 | [Balanced](../qualities/balanced-quality.md), [Sanctified](../qualities/sanctified-quality.md) | 6 kg | — | Near Unique†† |
 
 ## Description
 

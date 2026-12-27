@@ -3,7 +3,7 @@ title: "Destroyer"
 slug: destroyer
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -17,7 +17,7 @@ class: ["Pistol"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 The Inquisitor's Handbook | 121 | official | Pistol | 15m | S/–/– | 1d10+5 E | 2 | 5 | 2 Full | Flame | 2.1 kg | 750 | Very Rare |
+| DH1 The Inquisitor's Handbook | 121 | official | Pistol | 15m | S/–/– | 1d10+5 E | 2 | 5 | 2 Full | [Flame](../qualities/flame-quality.md) | 2.1 kg | 750 | Very Rare |
 
 ## Description
 

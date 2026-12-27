@@ -40,9 +40,9 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Special |
 |---|---|---|---|---|---|
-| Filthy surgical blade | 3m | — | 1d5+3 R | 3 | Toxic |
-| bone severer | — | — | 1d10+4 R | 2 | Toxic, Unwieldy, Tearing |
-| contaminated corrosive spray from its suit | 10m | S/–/– | 1d10+2 E | 6 | Toxic, Infectious, Flame |
+| Filthy surgical blade | 3m | — | 1d5+3 R | 3 | [Toxic](../qualities/toxic-quality.md) |
+| bone severer | — | — | 1d10+4 R | 2 | [Toxic](../qualities/toxic-quality.md), [Unwieldy](../qualities/unwieldy-quality.md), [Tearing](../qualities/tearing-quality.md) |
+| contaminated corrosive spray from its suit | 10m | S/–/– | 1d10+2 E | 6 | [Toxic](../qualities/toxic-quality.md), Infectious, [Flame](../qualities/flame-quality.md) |
 
 _Includes Strength Bonus._
 
@@ -52,7 +52,7 @@ _Includes Strength Bonus._
 
 **The Horror Within:** A Vile Savant may peel away its containment suit to release the daemonic essence within. This takes a Full Action, and once complete, the Vile Savant is replaced by a [Plague Swarm](../creatures/plague-swarm.md). If the Vile Savant is destroyed by mundane weaponry, this also has a 50% of occurring, rather than the daemon being slain outright.
 
-**Diseased:** Vile Savants carry the Fydae Strain and are infectious at will (as per a Plague Zombie), additionally all their attacks carry the Toxic quality, as Wounds caused by them instantly become infected and rot.
+**Diseased:** Vile Savants carry the Fydae Strain and are infectious at will (as per a Plague Zombie), additionally all their attacks carry the [Toxic](../qualities/toxic-quality.md) quality, as Wounds caused by them instantly become infected and rot.
 
 **Telepathy:** The Vile Savants have no mouths to speak but can use the Telepathy Psychic Power automatically and with no possibility of Psychic Phenomena or Perils of the Warp. When heard inside a person’s head, a Vile Savant’s voice sounds like a buzzing swarm of insects crawling in one’s mind. Hearing this voice automatically inflicts 1d5 Insanity Points unless a Challenging (+0) Willpower Test can be made to resist the horror. This power is treated as a Psychic Power in all other respects.
 

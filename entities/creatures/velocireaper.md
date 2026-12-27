@@ -3,7 +3,7 @@ title: "Velocireaper"
 slug: velocireaper
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [creature, tech-heresy-and-constructs, line-bc]
 sources:
@@ -39,7 +39,7 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Fangs and claws | 1d10+5 R | 4 | Razor Sharp |
+| Fangs and claws | 1d10+5 R | 4 | [Razor Sharp](../qualities/razor-sharp-quality.md) |
 
 ### Special rules
 

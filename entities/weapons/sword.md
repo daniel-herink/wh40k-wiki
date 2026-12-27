@@ -21,11 +21,11 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|
-| DH1 Core Rulebook | 140 | official | Melee | — | 1d10 R | 0 | Balanced, Primitive | 3 kg | 15 | Common |
-| RT Core Rulebook | 132 | official | Melee | — | 1d10 R | 0 | Balanced, Primitive | 3 kg | — | Common |
-| BC Core Rulebook | 166 | official | Melee | — | 1d10 R | 0 | Balanced | 3 kg | — | Common |
-| OW Core Rulebook | 186 | official | Melee | — | 1d10 R | 0 | Balanced | 3 kg | — | Common |
-| DH2 Core Rulebook | 160 | official | Melee | — | 1d10 R | 0 | Balanced | 3 kg | — | Common |
+| DH1 Core Rulebook | 140 | official | Melee | — | 1d10 R | 0 | [Balanced](../qualities/balanced-quality.md), [Primitive](../qualities/primitive-quality.md) | 3 kg | 15 | Common |
+| RT Core Rulebook | 132 | official | Melee | — | 1d10 R | 0 | [Balanced](../qualities/balanced-quality.md), [Primitive](../qualities/primitive-quality.md) | 3 kg | — | Common |
+| BC Core Rulebook | 166 | official | Melee | — | 1d10 R | 0 | [Balanced](../qualities/balanced-quality.md) | 3 kg | — | Common |
+| OW Core Rulebook | 186 | official | Melee | — | 1d10 R | 0 | [Balanced](../qualities/balanced-quality.md) | 3 kg | — | Common |
+| DH2 Core Rulebook | 160 | official | Melee | — | 1d10 R | 0 | [Balanced](../qualities/balanced-quality.md) | 3 kg | — | Common |
 
 ## Description
 

@@ -3,7 +3,7 @@ title: "Esha Raine"
 slug: esha-raine
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dh1]
 tags: [npc, people-of-the-imperium, line-dh1]
 sources:
@@ -32,6 +32,6 @@ sources:
 
 | Weapon | Range | Damage | Pen | Special |
 |---|---|---|---|---|
-| [Knife](../weapons/knife.md) | 3m | 1d5+3 R | — | Primitive |
+| [Knife](../weapons/knife.md) | 3m | 1d5+3 R | — | [Primitive](../qualities/primitive-quality.md) |
 
 _Source: DH1 Core Rulebook, p. 392_

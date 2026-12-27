@@ -36,7 +36,7 @@ sources:
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| Bite | Melee | 1d10+6 R | — | Tearing |
+| Bite | Melee | 1d10+6 R | — | [Tearing](../qualities/tearing-quality.md) |
 
 ### Special rules
 

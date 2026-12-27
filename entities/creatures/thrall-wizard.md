@@ -3,7 +3,7 @@ title: "Thrall Wizard"
 slug: thrall-wizard
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [creature, heretics-and-cultists, line-bc]
 sources:
@@ -36,7 +36,7 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Binding Rod | 1d5+2 I | 0 | Primitive (6) |
+| Binding Rod | 1d5+2 I | 0 | [Primitive](../qualities/primitive-quality.md) (6) |
 
 ### Special rules
 

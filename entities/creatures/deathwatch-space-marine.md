@@ -40,14 +40,14 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Astartes Bolt Pistol](../weapons/astartes-bolt-pistol.md) | Pistol | 30m | S/2/– | 1d10+9 (X) | 4 | 8 | 1 Full | Reliable |
-| [Astartes Chainsword](../weapons/astartes-chainsword.md) | Melee | — | — | 1d10+13 (R) | 3 | — | — | Balanced, Tearing |
-| [Frag Grenades](../gear/grenades-and-missiles.md#frag-grenade) | Thrown | — | — | 2d10 (X) | 0 | — | — | Blast (3) |
-| [Krak Grenades](../gear/grenades-and-missiles.md#krak-grenade) | Thrown | — | — | 2d10+4 (X) | 6 | — | — | Concussive (0) |
+| [Astartes Bolt Pistol](../weapons/astartes-bolt-pistol.md) | Pistol | 30m | S/2/– | 1d10+9 (X) | 4 | 8 | 1 Full | [Reliable](../qualities/reliable-quality.md) |
+| [Astartes Chainsword](../weapons/astartes-chainsword.md) | Melee | — | — | 1d10+13 (R) | 3 | — | — | [Balanced](../qualities/balanced-quality.md), [Tearing](../qualities/tearing-quality.md) |
+| [Frag Grenades](../gear/grenades-and-missiles.md#frag-grenade) | Thrown | — | — | 2d10 (X) | 0 | — | — | [Blast](../qualities/blast-quality.md) (3) |
+| [Krak Grenades](../gear/grenades-and-missiles.md#krak-grenade) | Thrown | — | — | 2d10+4 (X) | 6 | — | — | [Concussive](../qualities/concussive-quality.md) (0) |
 
 ### Special rules
 
-**Deathwatch Training:** All members of the Deathwatch receive special training against the many xenos threats facing Mankind. Their weapons gain the Vengeful (9) quality when used against such alien enemies.
+**Deathwatch Training:** All members of the Deathwatch receive special training against the many xenos threats facing Mankind. Their weapons gain the [Vengeful](../qualities/vengeful-quality.md) (9) quality when used against such alien enemies.
 
 **Note:** Due to the Black Carapace linked to his armour, enemies do not gain any bonus to hit due to his Size trait.
 

@@ -20,10 +20,10 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|
-| DH1 Core Rulebook | 140 | official | Melee | — | 1d10+2 I | 0 | Flexible, Shocking | 4.5 kg | 375 | Rare |
-| RT Faith and Coin | 90 | official | Melee | 4m | 1d10+3 I | 1 | Flexible, Shocking | 6 kg | — | Rare |
-| BC Core Rulebook | 165 | official | Melee | — | 1d10+2 I | 0 | Flexible Shocking | 5 kg | — | Rare |
-| DH2 Enemies Within | 47 | official | Melee | — | 1d10+2 R | 0 | Flexible, Shocking | 4.5 kg | — | Rare |
+| DH1 Core Rulebook | 140 | official | Melee | — | 1d10+2 I | 0 | [Flexible](../qualities/flexible-quality.md), [Shocking](../qualities/shocking-quality.md) | 4.5 kg | 375 | Rare |
+| RT Faith and Coin | 90 | official | Melee | 4m | 1d10+3 I | 1 | [Flexible](../qualities/flexible-quality.md), [Shocking](../qualities/shocking-quality.md) | 6 kg | — | Rare |
+| BC Core Rulebook | 165 | official | Melee | — | 1d10+2 I | 0 | [Flexible](../qualities/flexible-quality.md) [Shocking](../qualities/shocking-quality.md) | 5 kg | — | Rare |
+| DH2 Enemies Within | 47 | official | Melee | — | 1d10+2 R | 0 | [Flexible](../qualities/flexible-quality.md), [Shocking](../qualities/shocking-quality.md) | 4.5 kg | — | Rare |
 
 ## Description
 

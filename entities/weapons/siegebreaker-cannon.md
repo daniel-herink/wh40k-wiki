@@ -3,7 +3,7 @@ title: "Siegebreaker Cannon"
 slug: siegebreaker-cannon
 type: weapon
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt]
 tags: [weapon, line-rt, fan-made]
 authority: fan
@@ -20,7 +20,7 @@ class: ["Knight"]
 
 | Source | Page | Authority | Mode | Class | Range | RoF | Dam | Pen | Special | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|
-| RT The Fringe is Yours | 96 | fan | – | Knight | 300m | S/2/4 | 3d10+8I | 6 | Reliable, Blast (3) | Extremely Rare |
+| RT The Fringe is Yours | 96 | fan | – | Knight | 300m | S/2/4 | 3d10+8I | 6 | [Reliable](../qualities/reliable-quality.md), [Blast](../qualities/blast-quality.md) (3) | Extremely Rare |
 
 ## Description
 

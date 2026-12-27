@@ -3,7 +3,7 @@ title: "The Scyphus Vitae"
 slug: the-scyphus-vitae
 type: weapon
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dw]
 tags: [weapon, line-dw]
 sources:
@@ -17,7 +17,7 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DW Honour the Chapter | 135 | official | Melee | – | – | 1d10+13 E | 8 | – | – | Devastating (1), Power Field, Unwieldy, †† | 18 kg | 50 | Famed |
+| DW Honour the Chapter | 135 | official | Melee | – | – | 1d10+13 E | 8 | – | – | [Devastating](../qualities/devastating-quality.md) (1), [Power Field](../qualities/power-field-quality.md), [Unwieldy](../qualities/unwieldy-quality.md), †† | 18 kg | 50 | Famed |
 
 ## Description
 

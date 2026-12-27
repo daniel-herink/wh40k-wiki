@@ -3,7 +3,7 @@ title: "Lucifex"
 slug: lucifex
 type: weapon
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt]
 tags: [weapon, line-rt, fan-made]
 authority: fan
@@ -20,7 +20,7 @@ class: ["Pistol"]
 
 | Source | Page | Authority | Mode | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT The Fringe is Yours | 129 | fan | – | Pistol | 15m | S/-/- | 1d10+1E | 4 | 5 | 4 Full | Fleshbane, Rad-Phage | Very Rare |
+| RT The Fringe is Yours | 129 | fan | – | Pistol | 15m | S/-/- | 1d10+1E | 4 | 5 | 4 Full | [Fleshbane](../qualities/fleshbane-quality.md), [Rad-Phage](../qualities/rad-phage-quality.md) | Very Rare |
 
 ## Description
 

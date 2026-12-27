@@ -3,7 +3,7 @@ title: "Eldar Sunrifle"
 slug: eldar-sunrifle
 type: weapon
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -20,9 +20,9 @@ class: ["Basic"]
 
 | Source | Page | Authority | Mode | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT Into the Storm | 121 | official | — | Basic | 90m | S/4/8 | 1d10+6 E | 4 | 60 | Full | Reliable, Storm | 4 kg | Unique |
-| RT Eldar Character Guide | 54 | fan | — | Basic | 90m | S/4/8 | 1d10+6 E | 4 | 60 | Full | Reliable, Storm | 4 kg | Unique |
-| RT Fear and Loathing 1.5.2 (as “Sunrifle”) | 86 | fan | – | Basic | 90m | S/4/8 | 1d10+6E | 7 | 60 | Full | Reliable, Storm | — | Unique |
+| RT Into the Storm | 121 | official | — | Basic | 90m | S/4/8 | 1d10+6 E | 4 | 60 | Full | [Reliable](../qualities/reliable-quality.md), [Storm](../qualities/storm-quality.md) | 4 kg | Unique |
+| RT Eldar Character Guide | 54 | fan | — | Basic | 90m | S/4/8 | 1d10+6 E | 4 | 60 | Full | [Reliable](../qualities/reliable-quality.md), [Storm](../qualities/storm-quality.md) | 4 kg | Unique |
+| RT Fear and Loathing 1.5.2 (as “Sunrifle”) | 86 | fan | – | Basic | 90m | S/4/8 | 1d10+6E | 7 | 60 | Full | [Reliable](../qualities/reliable-quality.md), [Storm](../qualities/storm-quality.md) | — | Unique |
 
 ## Description
 

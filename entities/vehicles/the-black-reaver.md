@@ -40,7 +40,7 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| Shard Cannon | Heavy | 200m | S/–/– | 1d10+10 (R) | 3 | 1 | 1 Full | Innacurate, Recharge, Tearing, Unreliable |
+| Shard Cannon | Heavy | 200m | S/–/– | 1d10+10 (R) | 3 | 1 | 1 Full | [Innacurate](../qualities/inaccurate-quality.md), [Recharge](../qualities/recharge-quality.md), [Tearing](../qualities/tearing-quality.md), [Unreliable](../qualities/unreliable-quality.md) |
 | [Heavy Stubber](../weapons/heavy-stubber.md) † | Heavy | 200m | –/–/8 | 1d10+4 (I) | 3 | 80 | 2 Full | — |
 
 † Two hull-mounted heavy stubbers fired from the command deck.

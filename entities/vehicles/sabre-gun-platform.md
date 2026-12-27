@@ -36,10 +36,10 @@ sources:
 
 | Weapon | Mounting | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Twin-linked heavy bolter](../weapons/heavy-bolter.md) † | Turret | 150m | –/–/6 | 1d10+8 X | 5 | 240 | Full | Tearing, Twin-Linked |
-| [Twin-linked heavy stubbers†](../weapons/heavy-stubber.md) † | Turret | 100m | –/–/8 | 1d10+4 I | 3 | 300 | 2 Full | Twin-Linked |
-| [Twin-linked lascannon](../weapons/lascannon.md) † | Turret | 300m | S/–/– | 5d10+10 E | 10 | 80 | 2 Full | Proven [3], Twin-Linked |
-| [Twin-linked autocannon](../weapons/autocannon.md) † | Turret | 300m | S/3/– | 3d10+8 I | 6 | 120 | 2 Full | Ogryn-Proof, Reliable, Twin-Linked |
+| [Twin-linked heavy bolter](../weapons/heavy-bolter.md) † | Turret | 150m | –/–/6 | 1d10+8 X | 5 | 240 | Full | [Tearing](../qualities/tearing-quality.md), [Twin-Linked](../qualities/twin-linked-quality.md) |
+| [Twin-linked heavy stubbers†](../weapons/heavy-stubber.md) † | Turret | 100m | –/–/8 | 1d10+4 I | 3 | 300 | 2 Full | [Twin-Linked](../qualities/twin-linked-quality.md) |
+| [Twin-linked lascannon](../weapons/lascannon.md) † | Turret | 300m | S/–/– | 5d10+10 E | 10 | 80 | 2 Full | [Proven](../qualities/proven-quality.md) [3], [Twin-Linked](../qualities/twin-linked-quality.md) |
+| [Twin-linked autocannon](../weapons/autocannon.md) † | Turret | 300m | S/3/– | 3d10+8 I | 6 | 120 | 2 Full | [Ogryn-Proof](../qualities/ogryn-proof-quality.md), [Reliable](../qualities/reliable-quality.md), [Twin-Linked](../qualities/twin-linked-quality.md) |
 
 † Turret mounted weapon (choose one of the following).
 

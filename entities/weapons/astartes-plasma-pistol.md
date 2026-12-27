@@ -3,7 +3,7 @@ title: "Astartes Plasma Pistol"
 slug: astartes-plasma-pistol
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dw, bc]
 tags: [weapon, line-dw, line-bc]
 sources:
@@ -19,8 +19,8 @@ class: ["Pistol"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability | Req | Renown |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DW Core Rulebook | 146 | official | Pistol | 30m | S/2/– | 1d10+8 E | 8 | 12 | 3 Full | Volatile | 6 kg | — | 25 | Respected |
-| BC Core Rulebook (as “Legion Plasma Pistol”) | 156 | official | Pistol | 30m | S/2/– | 1d10+10E | 8 | 12 | 3 Full | Maximal, Overheats | 4 kg | Very Rare | — | — |
+| DW Core Rulebook | 146 | official | Pistol | 30m | S/2/– | 1d10+8 E | 8 | 12 | 3 Full | [Volatile](../qualities/volatile-quality.md) | 6 kg | — | 25 | Respected |
+| BC Core Rulebook (as “Legion Plasma Pistol”) | 156 | official | Pistol | 30m | S/2/– | 1d10+10E | 8 | 12 | 3 Full | [Maximal](../qualities/maximal-quality.md), [Overheats](../qualities/overheats-quality.md) | 4 kg | Very Rare | — | — |
 
 ## Description
 
@@ -62,6 +62,6 @@ _Source: BC Core Rulebook, p. 167_
 
 Applies to: Astartes plasma weapons (Deathwatch).
 
-Plasma weapons can be used in two firing modes: standard mode (the normal and safest method), or a higher-powered blast with a longer range and higher temperature. The latter requires a short time to replenish the plasma back to firing levels. When an Astartes plasma weapon fires in Maximal mode, it gains an extra 10 metres to range, 1d10 to Damage, and +2 Pen, but uses 3 rounds of ammunition. The Maximal setting also adds the Recharge and Overheats Qualities to the weapon, but increases any Blast Quality by +2 (so an Astartes Plasma Cannon would fire a Blast (3) on Maximal).
+Plasma weapons can be used in two firing modes: standard mode (the normal and safest method), or a higher-powered blast with a longer range and higher temperature. The latter requires a short time to replenish the plasma back to firing levels. When an Astartes plasma weapon fires in Maximal mode, it gains an extra 10 metres to range, 1d10 to Damage, and +2 Pen, but uses 3 rounds of ammunition. The Maximal setting also adds the [Recharge](../qualities/recharge-quality.md) and [Overheats](../qualities/overheats-quality.md) Qualities to the weapon, but increases any [Blast](../qualities/blast-quality.md) Quality by +2 (so an Astartes Plasma Cannon would fire a Blast (3) on Maximal).
 
 _Source: DW Core Rulebook, p. 148_

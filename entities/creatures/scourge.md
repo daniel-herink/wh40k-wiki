@@ -55,9 +55,9 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Shardcarbine](../weapons/shardcarbine.md) | Basic | 60m | S/3/5 | 1d10+4 R | 3 | 200 | 2 Full | Storm, Toxic |
+| [Shardcarbine](../weapons/shardcarbine.md) | Basic | 60m | S/3/5 | 1d10+4 R | 3 | 200 | 2 Full | [Storm](../qualities/storm-quality.md), [Toxic](../qualities/toxic-quality.md) |
 | mono-blade | Melee | — | — | 1d5+4 R | 2 | — | — | — |
-| Eldar [plasma grenades](../gear/grenades-and-missiles.md#eldar-plasma-grenade) | Thrown | 12m | — | 1d10+8 E | 4 | — | — | Blast [3], Shocking |
+| Eldar [plasma grenades](../gear/grenades-and-missiles.md#eldar-plasma-grenade) | Thrown | 12m | — | 1d10+8 E | 4 | — | — | [Blast](../qualities/blast-quality.md) [3], [Shocking](../qualities/shocking-quality.md) |
 
 _Source: RT The Soul Reaver, p. 127_
 
@@ -97,15 +97,15 @@ _Source: RT The Soul Reaver, p. 127_
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| Poisoned blade | Melee | — | — | 1d5+3 R | 2 | — | — | Toxic [2] |
-| Eldar [plasma grenades](../gear/grenades-and-missiles.md#eldar-plasma-grenade) | Thrown | 12m | S/–/– | 1d10+6 E | 4 | 1 | — | Blast [4], Shocking |
-| [shardcarbine](../weapons/shardcarbine.md) | Basic | 60m | S/3/5 | 1d10+2 R | — | 50 | 2 Full | Storm, Toxic [1] |
-| [Shredder](../weapons/shredder.md) | Basic | 40m | S/–/– | 2d10+5 R | 2 | 12 | 2 Full | Blast [3], Reliable, Tearing |
-| [Blaster](../weapons/blaster.md) | Basic | 75m | S/–/– | 3d10+7 E | 4 | 12 | 2 Full | Lance |
-| [Splinter Cannon](../weapons/splinter-cannon.md) | Heavy | 150m | –/5/10 | 2d10+2 R | 4 | 300 | 2 Full | Toxic [4] |
-| [Dark Lance](../weapons/dark-lance.md) | Heavy | 200m | S/–/– | 3d10+7 E | 4 | 9 | 2 Full | Lance |
-| Haywire Blaster | Basic | 100m | S/–/– | 1d10+5 E | 5 | 8 | 2 Full | Haywire [1] |
-| [Heat Lance](../weapons/heat-lance.md) | Basic | 75m | S/–/– | 2d10+2 E | 4 | — | — | Lance, Melta |
+| Poisoned blade | Melee | — | — | 1d5+3 R | 2 | — | — | [Toxic](../qualities/toxic-quality.md) [2] |
+| Eldar [plasma grenades](../gear/grenades-and-missiles.md#eldar-plasma-grenade) | Thrown | 12m | S/–/– | 1d10+6 E | 4 | 1 | — | [Blast](../qualities/blast-quality.md) [4], [Shocking](../qualities/shocking-quality.md) |
+| [shardcarbine](../weapons/shardcarbine.md) | Basic | 60m | S/3/5 | 1d10+2 R | — | 50 | 2 Full | [Storm](../qualities/storm-quality.md), [Toxic](../qualities/toxic-quality.md) [1] |
+| [Shredder](../weapons/shredder.md) | Basic | 40m | S/–/– | 2d10+5 R | 2 | 12 | 2 Full | [Blast](../qualities/blast-quality.md) [3], [Reliable](../qualities/reliable-quality.md), [Tearing](../qualities/tearing-quality.md) |
+| [Blaster](../weapons/blaster.md) | Basic | 75m | S/–/– | 3d10+7 E | 4 | 12 | 2 Full | [Lance](../qualities/lance-quality.md) |
+| [Splinter Cannon](../weapons/splinter-cannon.md) | Heavy | 150m | –/5/10 | 2d10+2 R | 4 | 300 | 2 Full | [Toxic](../qualities/toxic-quality.md) [4] |
+| [Dark Lance](../weapons/dark-lance.md) | Heavy | 200m | S/–/– | 3d10+7 E | 4 | 9 | 2 Full | [Lance](../qualities/lance-quality.md) |
+| Haywire Blaster | Basic | 100m | S/–/– | 1d10+5 E | 5 | 8 | 2 Full | [Haywire](../qualities/haywire-quality.md) [1] |
+| [Heat Lance](../weapons/heat-lance.md) | Basic | 75m | S/–/– | 2d10+2 E | 4 | — | — | [Lance](../qualities/lance-quality.md), [Melta](../qualities/melta-quality.md) |
 
 #### Special rules
 
@@ -167,8 +167,8 @@ _Source: OW Enemies of the Imperium, p. 89–90_
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Shardcarbine](../weapons/shardcarbine.md) | Basic | 60m | S/3/5 | 1d10+2 (R) | 3 | 150 | 2 Full | Storm, Toxic (1) |
-| Poisoned Blade | Melee | — | — | 1d5+8 (R) | 2 | — | — | Toxic (2) |
+| [Shardcarbine](../weapons/shardcarbine.md) | Basic | 60m | S/3/5 | 1d10+2 (R) | 3 | 150 | 2 Full | [Storm](../qualities/storm-quality.md), [Toxic](../qualities/toxic-quality.md) (1) |
+| Poisoned Blade | Melee | — | — | 1d5+8 (R) | 2 | — | — | [Toxic](../qualities/toxic-quality.md) (2) |
 
 #### Special rules
 

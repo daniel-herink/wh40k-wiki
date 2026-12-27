@@ -36,8 +36,8 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Omnissian Axe](../weapons/omnissian-axe.md) | Melee | — | — | 2d10+9 E | 6 | — | — | Power Field, Unwieldy |
-| Archeotech [Plasma Pistol](../weapons/plasma-pistol.md) | Pistol | 50m | S/3/– | 1d10+8 E | 8 | 12 | 1 Full | Maximal |
+| [Omnissian Axe](../weapons/omnissian-axe.md) | Melee | — | — | 2d10+9 E | 6 | — | — | [Power Field](../qualities/power-field-quality.md), [Unwieldy](../qualities/unwieldy-quality.md) |
+| Archeotech [Plasma Pistol](../weapons/plasma-pistol.md) | Pistol | 50m | S/3/– | 1d10+8 E | 8 | 12 | 1 Full | [Maximal](../qualities/maximal-quality.md) |
 
 _Source: DH1 The Lathe Worlds, p. 142_
 

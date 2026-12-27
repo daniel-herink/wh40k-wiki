@@ -3,7 +3,7 @@ title: "Nemesis Force Halberd"
 slug: nemesis-force-halberd
 type: weapon
 created: 2026-12-22
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -17,11 +17,11 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Dam | Pen | Special | Wt | Min. Rank |
 |---|---|---|---|---|---|---|---|---|
-| DH1 Daemon Hunter | 132 | official | Melee | 1d10+3 E | 2 | Power Field, Sanctified, Tearing | 9 kg | 3 |
+| DH1 Daemon Hunter | 132 | official | Melee | 1d10+3 E | 2 | [Power Field](../qualities/power-field-quality.md), [Sanctified](../qualities/sanctified-quality.md), [Tearing](../qualities/tearing-quality.md) | 9 kg | 3 |
 
 ## Description
 
-As ancient in design and purpose as the Grey Knights themselves, Nemesis Force Halberds are finely crafted polearms with long, curved blades and sturdy hafts. A Grey Knight can easily use such a weapon onehanded in short deadly chops. However the weapon becomes even more dangerous should he wield it two-handed. As a Free Action a Grey Knight may change his grip on a Force Halberd to two-handed (provided his other hand is free). When wielded twohanded, a Force Halberd gains the Tearing Quality.
+As ancient in design and purpose as the Grey Knights themselves, Nemesis Force Halberds are finely crafted polearms with long, curved blades and sturdy hafts. A Grey Knight can easily use such a weapon onehanded in short deadly chops. However the weapon becomes even more dangerous should he wield it two-handed. As a Free Action a Grey Knight may change his grip on a Force Halberd to two-handed (provided his other hand is free). When wielded twohanded, a Force Halberd gains the [Tearing](../qualities/tearing-quality.md) Quality.
 
 _Source: DH1 Daemon Hunter, p. 132_
 

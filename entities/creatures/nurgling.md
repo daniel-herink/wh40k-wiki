@@ -59,7 +59,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Teeth | 1d10+1 R | — | Toxic |
+| Teeth | 1d10+1 R | — | [Toxic](../qualities/toxic-quality.md) |
 
 _Includes Strength Bonus._
 
@@ -109,7 +109,7 @@ _Source: DH1 Creatures Anathema, p. 125–126_
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Teeth | 1d10+1 R | — | Toxic |
+| Teeth | 1d10+1 R | — | [Toxic](../qualities/toxic-quality.md) |
 
 _Source: DH1 Daemon Hunter, p. 99_
 
@@ -145,7 +145,7 @@ _Source: DH1 Daemon Hunter, p. 99_
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Teeth | 1d10+1 R | — | Toxic |
+| Teeth | 1d10+1 R | — | [Toxic](../qualities/toxic-quality.md) |
 
 _Source: RT Warpstorm 2: Citadel of Skulls, p. 64_
 
@@ -177,7 +177,7 @@ _Source: RT Warpstorm 2: Citadel of Skulls, p. 64_
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Teeth | 1d10+2 R | — | Infected Wounds, Toxic |
+| Teeth | 1d10+2 R | — | Infected Wounds, [Toxic](../qualities/toxic-quality.md) |
 
 #### Special rules
 
@@ -219,11 +219,11 @@ _Source: DW Rising Tempest, p. 135_
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Teeth and Claws | 1d10+1 R | 4 | Toxic [3] |
+| Teeth and Claws | 1d10+1 R | 4 | [Toxic](../qualities/toxic-quality.md) [3] |
 
 #### Special rules
 
-**Infected Wounds:** Whenever a target fails the Toughness Test from the Toxic Quality of a Nurgling’s attack, the target also suffers 1d5 Toughness Damage.
+**Infected Wounds:** Whenever a target fails the Toughness Test from the [Toxic](../qualities/toxic-quality.md) Quality of a Nurgling’s attack, the target also suffers 1d5 Toughness Damage.
 
 _Source: BC Tome of Decay, p. 116_
 
@@ -255,7 +255,7 @@ _Source: BC Tome of Decay, p. 116_
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| Claws and Teeth | Melee | 1d10+6 (I) | 0 | Toxic (1) |
+| Claws and Teeth | Melee | 1d10+6 (I) | 0 | [Toxic](../qualities/toxic-quality.md) (1) |
 
 #### Special rules
 

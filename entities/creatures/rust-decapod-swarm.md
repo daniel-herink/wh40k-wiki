@@ -3,7 +3,7 @@ title: "Rust Decapod Swarm"
 slug: rust-decapod-swarm
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [creature, beasts-and-monsters, line-dw]
 sources:
@@ -42,7 +42,7 @@ sources:
 
 **Highly Acidic:** Rust Decapods secrete an incredibly potent organic acid that dissolves metal very quickly. Any wounding melee attack by a Decapod swarm against an armoured opponent has a 50% chance of dissolving part of the armour. This reduces the Armour value by 1. Subsequent attacks are cumulative. Battle-Brothers can counter the effect with an application of repair cement, removing 1 AP of damage per application. Excessive damage (3 or more untreated lost points) may require the assistance of a Techmarine to repair at the GM’s discretion.
 
-**Swarm Creature:** Any attack from a weapon that does not have the Blast, Flame, or Scatter qualities can only inflict ½ rolled damage. A swarm creature cannot be grappled, knocked down, or pinned in most circumstances.
+**Swarm Creature:** Any attack from a weapon that does not have the [Blast](../qualities/blast-quality.md), [Flame](../qualities/flame-quality.md), or [Scatter](../qualities/scatter-quality.md) qualities can only inflict ½ rolled damage. A swarm creature cannot be grappled, knocked down, or pinned in most circumstances.
 
 _Source: DW The Emperor Protects, p. 138_
 

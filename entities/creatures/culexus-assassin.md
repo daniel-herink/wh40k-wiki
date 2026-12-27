@@ -100,7 +100,7 @@ _Source: RT The Navis Primer, p. 117_
 |---|---|---|---|---|---|---|---|
 | Fists | Melee | — | — | 1d10+6 (I) | 0 | — | Life Drain |
 | Psyk-Out Grenade | Thrown | 18m | S/–/– | 1d10 (X) | 0 | 1 | — |
-| Arcane Eye | Pistol | 50m | S/–/† | 1d10+6 (E) | 0 | — | Accurate, Warp Weapon |
+| Arcane Eye | Pistol | 50m | S/–/† | 1d10+6 (E) | 0 | — | [Accurate](../qualities/accurate-quality.md), [Warp Weapon](../qualities/warp-weapon-quality.md) |
 
 #### Special rules
 

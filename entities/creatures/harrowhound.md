@@ -3,7 +3,7 @@ title: "Harrowhound"
 slug: harrowhound
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [creature, beasts-and-monsters, line-bc]
 sources:
@@ -38,7 +38,7 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Piston-driven Jaws | 1d10+10 R | 4 | Razor Sharp |
+| Piston-driven Jaws | 1d10+10 R | 4 | [Razor Sharp](../qualities/razor-sharp-quality.md) |
 
 ### Special rules
 

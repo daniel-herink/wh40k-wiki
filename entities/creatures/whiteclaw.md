@@ -34,7 +34,7 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Void-kraken ivory fangs | 2d5+7 R | 3 | Tearing |
+| Void-kraken ivory fangs | 2d5+7 R | 3 | [Tearing](../qualities/tearing-quality.md) |
 
 _Source: DH1 Ascension, p. 250_
 

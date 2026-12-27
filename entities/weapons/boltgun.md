@@ -44,8 +44,8 @@ aliases: ["Boltgun (Archeotech)", "Boltgun (Footfall)", "Boltgun (Locke)", "Godw
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | DH1 Core Rulebook | 131 | official | Basic | 90m | S/2/– | 1d10+5 X | 4 | 24 | Full | — | 7 kg | 500 | Very Rare |
-| OW Core Rulebook | 175 | official | Basic | 100m | S/3/– | 1d10+5 X | 4 | 24 | Full | Tearing | 7 kg | — | Very Rare |
-| DH2 Core Rulebook | 153 | official | Basic | 100m | S/3/– | 1d10+5 X | 4 | 24 | Full | Tearing | 7 kg | — | Very Rare |
+| OW Core Rulebook | 175 | official | Basic | 100m | S/3/– | 1d10+5 X | 4 | 24 | Full | [Tearing](../qualities/tearing-quality.md) | 7 kg | — | Very Rare |
+| DH2 Core Rulebook | 153 | official | Basic | 100m | S/3/– | 1d10+5 X | 4 | 24 | Full | [Tearing](../qualities/tearing-quality.md) | 7 kg | — | Very Rare |
 
 ### Description
 
@@ -65,7 +65,7 @@ _Source: DH2 Core Rulebook, p. 152_
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT Hostile Acquisitions | 50 | official | Basic | 120m | S/3/– | 1d10+9 X | 4 | 30 | Full | Reliable, Tearing | 10 kg | Near Unique |
+| RT Hostile Acquisitions | 50 | official | Basic | 120m | S/3/– | 1d10+9 X | 4 | 30 | Full | [Reliable](../qualities/reliable-quality.md), [Tearing](../qualities/tearing-quality.md) | 10 kg | Near Unique |
 
 ### Description
 
@@ -77,7 +77,7 @@ _Source: RT Hostile Acquisitions, p. 51 (described under “Relic-Boltgun”)_
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT Hostile Acquisitions | 50 | official | Basic | 80m | S/3/– | 1d10+4 X | 2 | 18 | Full | Tearing, Unreliable | 8 kg | Rare |
+| RT Hostile Acquisitions | 50 | official | Basic | 80m | S/3/– | 1d10+4 X | 2 | 18 | Full | [Tearing](../qualities/tearing-quality.md), [Unreliable](../qualities/unreliable-quality.md) | 8 kg | Rare |
 
 ### Description
 
@@ -89,7 +89,7 @@ _Source: RT Hostile Acquisitions, p. 51 (described under “Bolt Weapons (Footfa
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT Core Rulebook | 119 | official | Basic | 90m | S/2/4 | 1d10+5 X | 4 | 24 | Full | Tearing | 7 kg | Very Rare |
+| RT Core Rulebook | 119 | official | Basic | 90m | S/2/4 | 1d10+5 X | 4 | 24 | Full | [Tearing](../qualities/tearing-quality.md) | 7 kg | Very Rare |
 
 ### Description
 
@@ -101,8 +101,8 @@ _Source: RT Core Rulebook, p. 123_
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 Blood of Martyrs | 115 | official | Basic | 90m | S/2/— | 1d10+5 X | 4 | 30 | Full | Reliable, Tearing | 6 kg | 1,000 | Very Rare |
-| DH2 Enemies Within | 44 | official | Basic | 90m | S/2/– | 1d10+5 X | 4 | 30 | Full | Reliable, Tearing | 6 kg | — | Very Rare |
+| DH1 Blood of Martyrs | 115 | official | Basic | 90m | S/2/— | 1d10+5 X | 4 | 30 | Full | [Reliable](../qualities/reliable-quality.md), [Tearing](../qualities/tearing-quality.md) | 6 kg | 1,000 | Very Rare |
+| DH2 Enemies Within | 44 | official | Basic | 90m | S/2/– | 1d10+5 X | 4 | 30 | Full | [Reliable](../qualities/reliable-quality.md), [Tearing](../qualities/tearing-quality.md) | 6 kg | — | Very Rare |
 
 ### Description
 
@@ -114,8 +114,8 @@ _Source: DH1 Blood of Martyrs, p. 115_
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 The Inquisitor's Handbook | 178 | official | Basic | 90m | S/2/– | 1d10+5 X | 4 | 24 | Full | Reliable | 10 kg | 650 | Very Rare |
-| RT Faith and Coin | 82 | official | Basic | 90m | S/2/4 | 1d10+5 X | 4 | 24 | Full | Tearing, Reliable | 9 kg | — | Scarce |
+| DH1 The Inquisitor's Handbook | 178 | official | Basic | 90m | S/2/– | 1d10+5 X | 4 | 24 | Full | [Reliable](../qualities/reliable-quality.md) | 10 kg | 650 | Very Rare |
+| RT Faith and Coin | 82 | official | Basic | 90m | S/2/4 | 1d10+5 X | 4 | 24 | Full | [Tearing](../qualities/tearing-quality.md), [Reliable](../qualities/reliable-quality.md) | 9 kg | — | Scarce |
 
 ### Description
 

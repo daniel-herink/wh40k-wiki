@@ -43,7 +43,7 @@ sources:
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| Pair of custom power hand axes | Melee | 1d10+14 E | 5 | Balanced, Power Field |
+| Pair of custom power hand axes | Melee | 1d10+14 E | 5 | [Balanced](../qualities/balanced-quality.md), [Power Field](../qualities/power-field-quality.md) |
 
 _Source: BC Tome of Blood, p. 142_
 

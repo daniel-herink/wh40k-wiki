@@ -51,7 +51,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Club or sharpened bone | 1d5+3 R | — | Primitive |
+| Club or sharpened bone | 1d5+3 R | — | [Primitive](../qualities/primitive-quality.md) |
 | bite and claws | 1d10+4 R | — | — |
 
 _Includes Strength Bonus._
@@ -111,7 +111,7 @@ _Source: DH1 Creatures Anathema, p. 10–11_
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
 | Club or sharpened bone | Melee | — | 0 | 1d10+3 [R] |
-| bite and claws | Melee | — | 3 | 1d10+4 [R], Tearing |
+| bite and claws | Melee | — | 3 | 1d10+4 [R], [Tearing](../qualities/tearing-quality.md) |
 
 #### Special rules
 

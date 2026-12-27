@@ -3,7 +3,7 @@ title: "Hellaxe"
 slug: hellaxe
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -17,7 +17,7 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Dam | Pen | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|
-| DH1 Daemon Hunter | 103 | official | Melee | 2d10+4 R | 0 | Unwieldly | 9 kg | — | Very Rare |
+| DH1 Daemon Hunter | 103 | official | Melee | 2d10+4 R | 0 | [Unwieldly](../qualities/unwieldy-quality.md) | 9 kg | — | Very Rare |
 
 ## Description
 

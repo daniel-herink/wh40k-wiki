@@ -3,7 +3,7 @@ title: "Sky Reaver"
 slug: sky-reaver
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [creature, beasts-and-monsters, line-dw]
 sources:
@@ -40,7 +40,7 @@ sources:
 
 ### Special rules
 
-**Cloud of Talons:** A single Sky Reaver is not a great threat, particularly to an Adeptus Astartes. However, in large numbers they descend from the sky like a bladed storm. When Sky Reavers form a Horde of Magnitude 15 they gain the following advantages: Attacks on the Horde are at –10 as their malleable cloud easily disperses and reforms around incoming blows. Their Attacks gain the Tearing Quality, and they gain the Swift Attack Talent. They lose these bonuses once the Horde breaks or drops below the required Magnitude.
+**Cloud of Talons:** A single Sky Reaver is not a great threat, particularly to an Adeptus Astartes. However, in large numbers they descend from the sky like a bladed storm. When Sky Reavers form a Horde of Magnitude 15 they gain the following advantages: Attacks on the Horde are at –10 as their malleable cloud easily disperses and reforms around incoming blows. Their Attacks gain the [Tearing](../qualities/tearing-quality.md) Quality, and they gain the Swift Attack Talent. They lose these bonuses once the Horde breaks or drops below the required Magnitude.
 
 _Source: DW The Emperor Protects, p. 51_
 

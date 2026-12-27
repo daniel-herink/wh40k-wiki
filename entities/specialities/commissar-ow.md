@@ -3,7 +3,7 @@ title: "Commissar (OW)"
 slug: commissar-ow
 type: ow-speciality
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [ow]
 tags: [speciality, support-specialist, line-ow]
 sources:
@@ -25,7 +25,7 @@ Only War [Support Specialist speciality](specialities.md).
 
 **Starting Talents:** [Air of Authority](../talents/air-of-authority.md), [Cold Hearted](../talents/cold-hearted.md) or [Unshakeable Faith](../talents/unshakeable-faith.md), [Weapon Training](../talents/weapon-training.md) (Bolt, Chain, Las or Solid Projectile).
 
-**Specialist Equipment:** Good Craftsmanship chainsword, Good Craftsmanship bolt pistol, Commissar’s uniform.
+**Specialist Equipment:** [Good Craftsmanship](../qualities/craftsmanship.md) chainsword, Good Craftsmanship bolt pistol, Commissar’s uniform.
 
 **Wounds:** 10+1d5
 

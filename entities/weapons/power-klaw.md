@@ -18,8 +18,8 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|
-| RT The Koronus Bestiary | 71 | official | Melee | — | 2d10††† E | 10 | Power Field, Tearing, Unwieldy | 17 kg | Near Unique |
-| RT Into the Storm | 145 | official | Melee | - | 2d10 E | 10 | Power Field, Tearing, Unwieldy | 17 kg | Near Unique/Very Rare |
+| RT The Koronus Bestiary | 71 | official | Melee | — | 2d10††† E | 10 | [Power Field](../qualities/power-field-quality.md), [Tearing](../qualities/tearing-quality.md), [Unwieldy](../qualities/unwieldy-quality.md) | 17 kg | Near Unique |
+| RT Into the Storm | 145 | official | Melee | - | 2d10 E | 10 | [Power Field](../qualities/power-field-quality.md), [Tearing](../qualities/tearing-quality.md), [Unwieldy](../qualities/unwieldy-quality.md) | 17 kg | Near Unique/Very Rare |
 
 ## Description
 

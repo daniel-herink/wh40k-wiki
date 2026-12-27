@@ -3,7 +3,7 @@ title: "Alchimera"
 slug: alchimera
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [creature, beasts-and-monsters, line-bc]
 sources:
@@ -40,7 +40,7 @@ sources:
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| Metal claws and teeth | Melee | 1d10+7 | 3 | Balanced, Razor Sharp, counts as two weapons |
+| Metal claws and teeth | Melee | 1d10+7 | 3 | [Balanced](../qualities/balanced-quality.md), [Razor Sharp](../qualities/razor-sharp-quality.md), counts as two weapons |
 
 _Source: BC Game Master's Kit, p. 26_
 

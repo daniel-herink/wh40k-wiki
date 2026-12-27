@@ -3,7 +3,7 @@ title: "Versatile Shooter"
 slug: versatile-shooter
 type: talent
 created: 2026-12-22
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [rt, ow]
 tags: [talent, line-rt, line-ow]
 sources:
@@ -24,12 +24,12 @@ sources:
 
 This character has honed his ability with single-shot weapons to the point that he can fire almost any precision weapon nearly as accurately as a rifle.
 
-When firing a single shot from a single Pistol, Heavy, or Vehicle weapon with the Accurate Quality and while benefitting from an Aim Action, this character treats that weapon as if it was a Basic weapon for the purposes inflicting additional Damage for additional Degrees of Success on his Ballistic Skill Test (see the Accurate Quality on page 169 of the Only War Core Rulebook).
+When firing a single shot from a single Pistol, Heavy, or Vehicle weapon with the [Accurate](../qualities/accurate-quality.md) Quality and while benefitting from an Aim Action, this character treats that weapon as if it was a Basic weapon for the purposes inflicting additional Damage for additional Degrees of Success on his Ballistic Skill Test (see the [Accurate](../qualities/accurate-quality.md) Quality on page 169 of the Only War Core Rulebook).
 
 _Source: OW Hammer of the Emperor, p. 106_
 
 ### Rogue Trader (fan)
 
-When firing a single shot from a single Pistol, Heavy, or Vehicle weapon with the Accurate Quality and while benefitting from an Aim Action, this character treats that weapon as if it was a Basic weapon for the purposes inflicting additional Damage for additional Degrees of Success on his Ballistic Skill Test.
+When firing a single shot from a single Pistol, Heavy, or Vehicle weapon with the [Accurate](../qualities/accurate-quality.md) Quality and while benefitting from an Aim Action, this character treats that weapon as if it was a Basic weapon for the purposes inflicting additional Damage for additional Degrees of Success on his Ballistic Skill Test.
 
 _Source: RT Fear and Loathing 1.5.2, p. 8 (fan)_

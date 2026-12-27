@@ -3,7 +3,7 @@ title: "Caele Rylus Darkscourge"
 slug: caele-rylus-darkscourge
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [npc, people-of-the-imperium, line-dw]
 sources:
@@ -37,8 +37,8 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Ancient Serrated Talon Blade | 1d10+10 R | 4 | Balanced, Tearing |
-| Bone Dagger | 1d10+8 R | 0 | Primitive |
+| Ancient Serrated Talon Blade | 1d10+10 R | 4 | [Balanced](../qualities/balanced-quality.md), [Tearing](../qualities/tearing-quality.md) |
+| Bone Dagger | 1d10+8 R | 0 | [Primitive](../qualities/primitive-quality.md) |
 
 _Source: DW The Emperor Protects, p. 49_
 

@@ -21,11 +21,11 @@ class: ["Pistol"]
 
 | Source | Page | Authority | Mode | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 Creatures Anathema | 86 | official | — | Pistol | 20m | S/3/5 | 1d10+2 R | 4 | 40 | 2 Full | Reliable | 1.2 kg | 5,000 | Very Rare |
-| RT Core Rulebook | 129 | official | — | Pistol | 30m | S/3/5 | 1d10+2 R | 4 | 40 | 2 Full | Reliable | 1.2 kg | — | Very Rare |
-| DH2 Enemies Without | 48 | official | — | Pistol | 30m | S/3/– | 1d10+4 R | 3 | 60 | Full | Razor Sharp, Reliable | 1.2 kg | — | Very Rare |
-| RT Eldar Character Guide | 54 | fan | — | Pistol | 30m | S/3/5 | 1d10+2 R | 4 | 40 | 2 Full | Reliable | 1.2 kg | — | Common |
-| RT Fear and Loathing 1.5.2 | 86 | fan | – | Pistol | 30m | S/3/5 | 1d10+2R | 4 | 40 | 2 Full | Reliable | — | — | Very Rare |
+| DH1 Creatures Anathema | 86 | official | — | Pistol | 20m | S/3/5 | 1d10+2 R | 4 | 40 | 2 Full | [Reliable](../qualities/reliable-quality.md) | 1.2 kg | 5,000 | Very Rare |
+| RT Core Rulebook | 129 | official | — | Pistol | 30m | S/3/5 | 1d10+2 R | 4 | 40 | 2 Full | [Reliable](../qualities/reliable-quality.md) | 1.2 kg | — | Very Rare |
+| DH2 Enemies Without | 48 | official | — | Pistol | 30m | S/3/– | 1d10+4 R | 3 | 60 | Full | [Razor Sharp](../qualities/razor-sharp-quality.md), [Reliable](../qualities/reliable-quality.md) | 1.2 kg | — | Very Rare |
+| RT Eldar Character Guide | 54 | fan | — | Pistol | 30m | S/3/5 | 1d10+2 R | 4 | 40 | 2 Full | [Reliable](../qualities/reliable-quality.md) | 1.2 kg | — | Common |
+| RT Fear and Loathing 1.5.2 | 86 | fan | – | Pistol | 30m | S/3/5 | 1d10+2R | 4 | 40 | 2 Full | [Reliable](../qualities/reliable-quality.md) | — | — | Very Rare |
 
 ## Description
 

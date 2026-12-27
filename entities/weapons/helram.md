@@ -3,7 +3,7 @@ title: "Helram"
 slug: helram
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [bc]
 tags: [weapon, line-bc]
 sources:
@@ -17,7 +17,7 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Special |
 |---|---|---|---|---|---|---|---|---|
-| BC Tome of Decay | 56 | official | Melee | – | – | 3d10+10 I | 4 | Concussive (4), Devastating (2), Unwieldy |
+| BC Tome of Decay | 56 | official | Melee | – | – | 3d10+10 I | 4 | [Concussive](../qualities/concussive-quality.md) (4), [Devastating](../qualities/devastating-quality.md) (2), [Unwieldy](../qualities/unwieldy-quality.md) |
 
 ## Description
 

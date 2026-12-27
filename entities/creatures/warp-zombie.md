@@ -38,7 +38,7 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Hand and teeth | 1d10+4 I | — | Primitive |
+| Hand and teeth | 1d10+4 I | — | [Primitive](../qualities/primitive-quality.md) |
 
 ### Special rules
 

@@ -3,7 +3,7 @@ title: "Stryxis Rag-Trader"
 slug: stryxis-rag-trader
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [rt]
 tags: [creature, stryxis, line-rt]
 sources:
@@ -37,7 +37,7 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Special |
 |---|---|---|---|---|---|
-| Xenos light pistol | 30m | S/–/– | 1d10+5 E | — | pen 0, clip 30, reload full, reliable, accurate |
+| Xenos light pistol | 30m | S/–/– | 1d10+5 E | — | pen 0, clip 30, reload full, [reliable](../qualities/reliable-quality.md), [accurate](../qualities/accurate-quality.md) |
 
 _Source: RT Lure of the Expanse, p. 130_
 

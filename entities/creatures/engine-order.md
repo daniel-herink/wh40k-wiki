@@ -3,7 +3,7 @@ title: "Engine-Order"
 slug: engine-order
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [rt]
 tags: [creature, people-of-the-imperium, line-rt]
 sources:
@@ -38,8 +38,8 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Special |
 |---|---|---|---|---|---|
-| [Bolt pistol](../weapons/bolt-pistol.md) | 30m | S/2/– | 1d10+5 I | — | pen 4, clip 8, reload full, Tearing |
-| two-handed chain axe | — | — | 2d10+7 R | — | pen 2, Tearing, unbalanced |
+| [Bolt pistol](../weapons/bolt-pistol.md) | 30m | S/2/– | 1d10+5 I | — | pen 4, clip 8, reload full, [Tearing](../qualities/tearing-quality.md) |
+| two-handed chain axe | — | — | 2d10+7 R | — | pen 2, [Tearing](../qualities/tearing-quality.md), [unbalanced](../qualities/unbalanced-quality.md) |
 
 _Source: RT Lure of the Expanse, p. 127_
 

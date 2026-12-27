@@ -32,6 +32,6 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| [Staff](../weapons/staff.md) | 1d10+4 | 0 | Balanced |
+| [Staff](../weapons/staff.md) | 1d10+4 | 0 | [Balanced](../qualities/balanced-quality.md) |
 
 _Source: DH1 Apostasy Gambit 2: Church of the Damned, p. 24_

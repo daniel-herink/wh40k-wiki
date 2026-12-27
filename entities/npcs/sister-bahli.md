@@ -3,7 +3,7 @@ title: "Sister Bahli"
 slug: sister-bahli
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [npc, people-of-the-imperium, line-bc]
 sources:
@@ -38,7 +38,7 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Blessed [Chainsword](../weapons/chainsword.md) | 1d10+5 R | 2 | Tearing, Balanced, Sanctified, Grants +5 to WS Tests |
+| Blessed [Chainsword](../weapons/chainsword.md) | 1d10+5 R | 2 | [Tearing](../qualities/tearing-quality.md), [Balanced](../qualities/balanced-quality.md), [Sanctified](../qualities/sanctified-quality.md), Grants +5 to WS Tests |
 
 ### Special rules
 

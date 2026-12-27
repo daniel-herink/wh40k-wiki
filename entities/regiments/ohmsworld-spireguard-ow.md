@@ -3,7 +3,7 @@ title: "Ohmsworld Spireguard (OW)"
 slug: ohmsworld-spireguard-ow
 type: ow-regiment
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [ow]
 tags: [regiment, line-ow]
 sources:
@@ -27,7 +27,7 @@ Only War [regiment](regiments.md). The rules are those of the Ohmsworld Spiregua
 
 **Wounds:** Characters from this regiment reduce their starting Wounds by 1.
 
-**Standard Regimental Kit:** 1 M36 lasgun and four charge packs, 1 suit of Imperial Guard flak armour, 2 frag grenades, 2 krak grenades, 1 Good Craftsmanship sword, respirator, photo-visor, micro-bead, uniform, poor weather gear, rucksack, basic toolkit, mess kit and water canteen, blanket and sleep bag, rechargeable lamp-pack, Severan Soldier’s Guide to Battle, 2 weeks’ rations.
+**Standard Regimental Kit:** 1 M36 lasgun and four charge packs, 1 suit of Imperial Guard flak armour, 2 frag grenades, 2 krak grenades, 1 [Good Craftsmanship](../qualities/craftsmanship.md) sword, respirator, photo-visor, micro-bead, uniform, poor weather gear, rucksack, basic toolkit, mess kit and water canteen, blanket and sleep bag, rechargeable lamp-pack, Severan Soldier’s Guide to Battle, 2 weeks’ rations.
 
 **Favoured Weapons:** Meltagun, heavy flamer.
 

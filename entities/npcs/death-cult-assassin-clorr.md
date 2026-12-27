@@ -3,7 +3,7 @@ title: "Death Cult Assassin Clorr"
 slug: death-cult-assassin-clorr
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [npc, people-of-the-imperium, line-dw]
 sources:
@@ -34,7 +34,7 @@ sources:
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| Pair of power stilettos | Melee | 2d10+5 E | 6 | Balanced, Power Field |
+| Pair of power stilettos | Melee | 2d10+5 E | 6 | [Balanced](../qualities/balanced-quality.md), [Power Field](../qualities/power-field-quality.md) |
 
 _Source: DW Ark of Lost Souls, p. 144_
 

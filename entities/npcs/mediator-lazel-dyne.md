@@ -3,7 +3,7 @@ title: "Mediator Lazel Dyne"
 slug: mediator-lazel-dyne
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [npc, people-of-the-imperium, line-dw]
 sources:
@@ -37,8 +37,8 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| Customised Hellpistol | 35m | S/2/– | 1d10+4 E | 7 | 40 | 2 Full | Tearing |
-| Mordian-Pattern Power Sword | — | — | 1d10+9 E | 5 | — | — | Balanced, Power Field |
+| Customised Hellpistol | 35m | S/2/– | 1d10+4 E | 7 | 40 | 2 Full | [Tearing](../qualities/tearing-quality.md) |
+| Mordian-Pattern Power Sword | — | — | 1d10+9 E | 5 | — | — | [Balanced](../qualities/balanced-quality.md), [Power Field](../qualities/power-field-quality.md) |
 
 ### Special rules
 

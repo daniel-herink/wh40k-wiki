@@ -3,7 +3,7 @@ title: "Damaris Levy Trooper"
 slug: damaris-levy-trooper
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [rt]
 tags: [creature, people-of-the-imperium, line-rt]
 sources:
@@ -36,15 +36,15 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| [Lasgun](../weapons/lasgun.md) | 100m | S/3/– | 1d10+3 E | 0 | 60 | Full | Reliable |
-| [Frag Grenades](../gear/grenades-and-missiles.md#frag-grenade) | 9m | S/–/– | 2d10 X | 0 | — | — | Blast [4] |
+| [Lasgun](../weapons/lasgun.md) | 100m | S/3/– | 1d10+3 E | 0 | 60 | Full | [Reliable](../qualities/reliable-quality.md) |
+| [Frag Grenades](../gear/grenades-and-missiles.md#frag-grenade) | 9m | S/–/– | 2d10 X | 0 | — | — | [Blast](../qualities/blast-quality.md) [4] |
 | mono knife | — | — | 1d5+3 R | 2 | — | — | — |
-| [Flamer](../weapons/flamer.md) | 20m | S/–/– | 1d10+4 E | 2 | 6 | 2 Full | Flame |
-| Grenade Launcher with [Frag Grenades](../gear/grenades-and-missiles.md#frag-grenade) | 60m | S/–/– | 2d10 X | 0 | 20 | Full | Blast (4), Inaccurate |
-| Grenade Launcher with [Krak Grenades](../gear/grenades-and-missiles.md#krak-grenade) | 60m | S/–/– | 2d10+4 X | 6 | 20 | Full | Inaccurate |
+| [Flamer](../weapons/flamer.md) | 20m | S/–/– | 1d10+4 E | 2 | 6 | 2 Full | [Flame](../qualities/flame-quality.md) |
+| Grenade Launcher with [Frag Grenades](../gear/grenades-and-missiles.md#frag-grenade) | 60m | S/–/– | 2d10 X | 0 | 20 | Full | [Blast](../qualities/blast-quality.md) (4), [Inaccurate](../qualities/inaccurate-quality.md) |
+| Grenade Launcher with [Krak Grenades](../gear/grenades-and-missiles.md#krak-grenade) | 60m | S/–/– | 2d10+4 X | 6 | 20 | Full | [Inaccurate](../qualities/inaccurate-quality.md) |
 | [Man Portable Lascannon](../weapons/man-portable-lascannon.md) | 300m | S/–/– | 5d10+10 E | 10 | 5 | 2 Full | — |
 | [Heavy Stubber](../weapons/heavy-stubber.md) | 120m | –/–/10 | 1d10+5 I | 3 | 200 | Full | — |
-| Missile Launcher with Frag Missiles | 250m | S/–/– | 2d10 X | 4 | 1 | Full | Blast (6) |
+| Missile Launcher with Frag Missiles | 250m | S/–/– | 2d10 X | 4 | 1 | Full | [Blast](../qualities/blast-quality.md) (6) |
 | Missile Launcher with Krak Missiles | 250m | S/–/– | 3d10+10 X | 10 | 1 | Full | — |
 
 ### Special rules

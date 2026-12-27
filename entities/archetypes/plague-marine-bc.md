@@ -3,7 +3,7 @@ title: "Plague Marine (BC)"
 slug: plague-marine-bc
 type: bc-archetype
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [bc]
 tags: [archetype, line-bc]
 sources:
@@ -37,7 +37,7 @@ Black Crusade [archetype](archetypes.md).
 
 ### Abominable Physiology
 
-The numerous parasites and virulent diseases that eat away at a Plague Marine’s armour and liquefy his diseased flesh also make him unnaturally resistant to harm. A Plague Marine never suffers Damage or other negative effects from Diseases, poisons, or the Toxic Quality unless he chooses to suffer these effects (although he can still be infected by Diseases as normal, and can spread them to others).
+The numerous parasites and virulent diseases that eat away at a Plague Marine’s armour and liquefy his diseased flesh also make him unnaturally resistant to harm. A Plague Marine never suffers Damage or other negative effects from Diseases, poisons, or the [Toxic](../qualities/toxic-quality.md) Quality unless he chooses to suffer these effects (although he can still be infected by Diseases as normal, and can spread them to others).
 
 ### Hideous Resilience
 
@@ -45,7 +45,7 @@ Plague Marines have been known to walk unflinching through terrible fire and shr
 
 ### Infectious Miasma
 
-Plague Marines are revolting testaments to the horrific bounties that await those who embrace the Lord of Decay, their bodies dripping with foul pestilences and contagions that hinder their opponents in combat. A Plague Marine may spend an Infamy point to release the swarms of bloat-flies, corpse-gases, and other vile contagions housed within his bloated frame. For the next 1d5+1 Rounds, at the start of the Plague Marine’s Turn, each other character within 10 metres of the Plague Marine suffers a single hit for 1d10 Energy Damage with the Toxic Quality, ignoring armour that is not environmentally sealed. Plague Marines begin play Aligned to Nurgle.
+Plague Marines are revolting testaments to the horrific bounties that await those who embrace the Lord of Decay, their bodies dripping with foul pestilences and contagions that hinder their opponents in combat. A Plague Marine may spend an Infamy point to release the swarms of bloat-flies, corpse-gases, and other vile contagions housed within his bloated frame. For the next 1d5+1 Rounds, at the start of the Plague Marine’s Turn, each other character within 10 metres of the Plague Marine suffers a single hit for 1d10 Energy Damage with the [Toxic](../qualities/toxic-quality.md) Quality, ignoring armour that is not environmentally sealed. Plague Marines begin play Aligned to Nurgle.
 
 _Source: BC Tome of Decay, p. 31–32_
 

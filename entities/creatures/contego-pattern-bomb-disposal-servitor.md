@@ -36,7 +36,7 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| Fist | — | — | 1d10+5 I | — | — | — | Primitive |
+| Fist | — | — | 1d10+5 I | — | — | — | [Primitive](../qualities/primitive-quality.md) |
 | [Shotgun Pistol](../weapons/shotgun-pistol.md) | 10m | S/–/– | 1d10+4 I | 0 | 3 | 2 Full | — |
 
 ### Special rules

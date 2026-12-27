@@ -3,7 +3,7 @@ title: "Orphaned Blade"
 slug: orphaned-blade
 type: weapon
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dw]
 tags: [weapon, line-dw]
 sources:
@@ -17,7 +17,7 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DW The Emperor's Chosen | 49 | official | Melee | – | – | 1d10+7 E | 7 | – | – | Balanced, Power Field, Special | 4 kg | 65 | Hero |
+| DW The Emperor's Chosen | 49 | official | Melee | – | – | 1d10+7 E | 7 | – | – | [Balanced](../qualities/balanced-quality.md), [Power Field](../qualities/power-field-quality.md), Special | 4 kg | 65 | Hero |
 
 ## Description
 

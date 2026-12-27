@@ -3,7 +3,7 @@ title: "Scarab"
 slug: scarab
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [rt, dw, bc]
 tags: [creature, necrons, line-rt, line-dw, line-bc]
 sources:
@@ -53,7 +53,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| Disruptor Field | Melee | 2d10+1 R | 3 | Gauss |
+| Disruptor Field | Melee | 2d10+1 R | 3 | [Gauss](../qualities/gauss-quality.md) |
 
 #### Special rules
 
@@ -91,13 +91,13 @@ _Source: RT Shedding Light, p. 19_
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| Claws and Particle Slicers | Melee | 1d10+2 R | 2 | Razor Sharp, Tearing |
+| Claws and Particle Slicers | Melee | 1d10+2 R | 2 | [Razor Sharp](../qualities/razor-sharp-quality.md), [Tearing](../qualities/tearing-quality.md) |
 
 #### Special rules
 
 **Horde:** Canoptek Scarabs can (and usually should) be used as a Horde (see page 359 of the DEATHWATCH Core Rulebook).
 
-**Ravenous:** Whenever a melee weapon that does not have the Power Field Quality hits a Horde of Canoptek Scarabs, there is a 25% chance the weapon is destroyed.
+**Ravenous:** Whenever a melee weapon that does not have the [Power Field](../qualities/power-field-quality.md) Quality hits a Horde of Canoptek Scarabs, there is a 25% chance the weapon is destroyed.
 
 _Source: DW The Outer Reach, p. 135_
 
@@ -133,7 +133,7 @@ _Source: DW The Outer Reach, p. 135_
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Disruptor Field | 2d10+1 R | 1d5 | Gauss |
+| Disruptor Field | 2d10+1 R | 1d5 | [Gauss](../qualities/gauss-quality.md) |
 
 #### Special rules
 
@@ -173,7 +173,7 @@ _Source: BC Core Rulebook, p. 369_
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Disruptor Field | 2d10+1 R | 1d5 | Gauss |
+| Disruptor Field | 2d10+1 R | 1d5 | [Gauss](../qualities/gauss-quality.md) |
 
 #### Special rules
 

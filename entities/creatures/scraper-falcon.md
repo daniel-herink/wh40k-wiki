@@ -34,7 +34,7 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| Minerva-Aegis Lascarbine | 60m | S/4/8 | 1d10+2 E | 0 | 40 | Full | Reliable |
+| Minerva-Aegis Lascarbine | 60m | S/4/8 | 1d10+2 E | 0 | 40 | Full | [Reliable](../qualities/reliable-quality.md) |
 
 _Source: DH1 Apostasy Gambit 3: The Chaos Commandment, p. 60_
 

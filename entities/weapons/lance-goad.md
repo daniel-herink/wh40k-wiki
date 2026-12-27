@@ -3,7 +3,7 @@ title: "Lance Goad"
 slug: lance-goad
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [bc]
 tags: [weapon, line-bc]
 sources:
@@ -16,7 +16,7 @@ sources:
 
 | Source | Page | Authority | Range | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|
-| BC Tome of Blood | 39 | official | 3m | 1d10+2 R | 1 | Primitive (7), Shocking, Unbalanced | 4 kg | Common |
+| BC Tome of Blood | 39 | official | 3m | 1d10+2 R | 1 | [Primitive](../qualities/primitive-quality.md) (7), [Shocking](../qualities/shocking-quality.md), [Unbalanced](../qualities/unbalanced-quality.md) | 4 kg | Common |
 
 ## Description
 

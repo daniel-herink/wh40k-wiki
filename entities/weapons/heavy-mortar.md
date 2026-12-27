@@ -3,7 +3,7 @@ title: "Heavy Mortar"
 slug: heavy-mortar
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [ow]
 tags: [weapon, line-ow]
 sources:
@@ -17,7 +17,7 @@ class: ["Vehicle"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| OW Shield of Humanity | 127 | official | Vehicle | 300m | S/–/– | †† | †† | 1 | Half | Indirect (3), Reliable, †† | 400 kg | Rare |
+| OW Shield of Humanity | 127 | official | Vehicle | 300m | S/–/– | †† | †† | 1 | Half | [Indirect](../qualities/indirect-quality.md) (3), [Reliable](../qualities/reliable-quality.md), †† | 400 kg | Rare |
 
 ## Description
 

@@ -3,7 +3,7 @@ title: "Brazier of Holy Fire"
 slug: brazier-of-holy-fire
 type: weapon
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [rt, dh2]
 tags: [weapon, line-rt, line-dh2]
 sources:
@@ -18,8 +18,8 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|
-| RT Faith and Coin | 90 | official | Melee | — | 1d10+5 I | 0 | Cleansing Fire, Sanctified, Unbalanced | 6 kg | Very Rare |
-| DH2 Enemies Within | 47 | official | Melee | – | 1d10+5 E | 3 | Flame, Unbalanced | 6 kg | Very Rare |
+| RT Faith and Coin | 90 | official | Melee | — | 1d10+5 I | 0 | [Cleansing Fire](../qualities/cleansing-fire-quality.md), [Sanctified](../qualities/sanctified-quality.md), [Unbalanced](../qualities/unbalanced-quality.md) | 6 kg | Very Rare |
+| DH2 Enemies Within | 47 | official | Melee | – | 1d10+5 E | 3 | [Flame](../qualities/flame-quality.md), [Unbalanced](../qualities/unbalanced-quality.md) | 6 kg | Very Rare |
 
 ## Description
 
@@ -29,7 +29,7 @@ _Source: RT Faith and Coin, p. 91_
 
 ### Dark Heresy (2nd ed.)
 
-A versatile weapon in the hands of a skilled user, the Brazier of Holy Fire works as a devastating melee weapon, an inspirational icon, and, in times of need, a deadly flamethrower to incinerate heretics and witches. Any character who can draw line of sight to an ally wielding an active Brazier of Holy Fire gains a +10 bonus to his Willpower tests. Additionally, it can be used as a heavy flamer with a clip size of 1. Once fired, it loses the Flame quality in melee until it is reloaded, a process that takes roughly 20 minutes and involves several special hymns.
+A versatile weapon in the hands of a skilled user, the Brazier of Holy Fire works as a devastating melee weapon, an inspirational icon, and, in times of need, a deadly flamethrower to incinerate heretics and witches. Any character who can draw line of sight to an ally wielding an active Brazier of Holy Fire gains a +10 bonus to his Willpower tests. Additionally, it can be used as a heavy flamer with a clip size of 1. Once fired, it loses the [Flame](../qualities/flame-quality.md) quality in melee until it is reloaded, a process that takes roughly 20 minutes and involves several special hymns.
 
 _Source: DH2 Enemies Within, p. 46_
 

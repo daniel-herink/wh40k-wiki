@@ -3,7 +3,7 @@ title: "Tread Fether"
 slug: tread-fether
 type: weapon
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [ow]
 tags: [weapon, line-ow]
 sources:
@@ -17,7 +17,7 @@ class: ["Heavy"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| OW Hammer of the Emperor | 115 | official | Heavy | 250m | S/–/– | † | † | 1 | Full | Inaccurate† | 20 kg | Scarce |
+| OW Hammer of the Emperor | 115 | official | Heavy | 250m | S/–/– | † | † | 1 | Full | [Inaccurate](../qualities/inaccurate-quality.md)† | 20 kg | Scarce |
 
 ## Description
 

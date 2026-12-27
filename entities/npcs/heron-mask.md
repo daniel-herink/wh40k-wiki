@@ -37,8 +37,8 @@ sources:
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
 | [Autopistol](../weapons/autopistol.md) | 30m | S/–/6 | 1d10+2 I | 0 | 18 | Full | — |
-| [needle pistol](../weapons/needle-pistol.md) | 30m | S/–/– | 1d10 R | 0 | 6 | Full | Accurate, Toxic |
-| [power blade](../weapons/power-blade.md) | — | — | 1d0+6 E | 6 | — | — | Power Field |
+| [needle pistol](../weapons/needle-pistol.md) | 30m | S/–/– | 1d10 R | 0 | 6 | Full | [Accurate](../qualities/accurate-quality.md), [Toxic](../qualities/toxic-quality.md) |
+| [power blade](../weapons/power-blade.md) | — | — | 1d0+6 E | 6 | — | — | [Power Field](../qualities/power-field-quality.md) |
 
 _Includes Strength Bonus._
 

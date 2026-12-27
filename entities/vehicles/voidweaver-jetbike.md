@@ -36,11 +36,11 @@ _Fan-made material._
 
 | Weapon | Mounting | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Shuriken Cannon](../weapons/shuriken-cannon.md) | Hull, Pilot-operated | 110m | –/–/6 | 2d10+6 R | 6 | 200 | 3 Full | Reliable |
-| Automated Rear-Facing Shuriken Cannon | — | 110m | –/–/6 | 2d10+6 R | 3 | 200 | 3 Full | Reliable, fires at BS40 unless manned |
-| Prismatic Cannon (Dispersed) † | Turret, Gunner-operated | 250m | S/2/3 | 2d10+3 E | 10 | — | — | Blast (4) |
-| Prismatic Cannon (Lance) † | Turret, Gunner-operated | 250m | S/2/– | 3d10+8 E | 5 | — | — | Lance |
-| Voidweaver Haywire Cannon † | Turret, Gunner-operated | 100m | S/2/– | 1d10+10 E | 10 | — | — | Blast (3), Haywire (3), Armorbane |
+| [Shuriken Cannon](../weapons/shuriken-cannon.md) | Hull, Pilot-operated | 110m | –/–/6 | 2d10+6 R | 6 | 200 | 3 Full | [Reliable](../qualities/reliable-quality.md) |
+| Automated Rear-Facing Shuriken Cannon | — | 110m | –/–/6 | 2d10+6 R | 3 | 200 | 3 Full | [Reliable](../qualities/reliable-quality.md), fires at BS40 unless manned |
+| Prismatic Cannon (Dispersed) † | Turret, Gunner-operated | 250m | S/2/3 | 2d10+3 E | 10 | — | — | [Blast](../qualities/blast-quality.md) (4) |
+| Prismatic Cannon (Lance) † | Turret, Gunner-operated | 250m | S/2/– | 3d10+8 E | 5 | — | — | [Lance](../qualities/lance-quality.md) |
+| Voidweaver Haywire Cannon † | Turret, Gunner-operated | 100m | S/2/– | 1d10+10 E | 10 | — | — | [Blast](../qualities/blast-quality.md) (3), [Haywire](../qualities/haywire-quality.md) (3), [Armorbane](../qualities/armorbane-quality.md) |
 
 † One Gunner-Operated Turret-mounted weapon from the following list.
 

@@ -3,7 +3,7 @@ title: "Techxorcism Rifle"
 slug: techxorcism-rifle
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh1]
 tags: [weapon, line-dh1, no-description]
 sources:
@@ -17,7 +17,7 @@ class: ["Basic"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 The Lost Dataslate (The Lathe Worlds Companion) | 8 | official | Basic | 80m | S/–/4 | 1d10+4 E | 4 | 40 | Full | Haywire (1), Shocking | 15 kg | 3500 | Very Rare |
+| DH1 The Lost Dataslate (The Lathe Worlds Companion) | 8 | official | Basic | 80m | S/–/4 | 1d10+4 E | 4 | 40 | Full | [Haywire](../qualities/haywire-quality.md) (1), [Shocking](../qualities/shocking-quality.md) | 15 kg | 3500 | Very Rare |
 
 ## Description
 

@@ -3,7 +3,7 @@ title: "Harlequin's Kiss"
 slug: harlequins-kiss
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt, dh2]
 tags: [weapon, line-rt, line-dh2]
 sources:
@@ -20,10 +20,10 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT Core Rulebook | 132 | official | Melee | — | — | 1d10+8R†† | 10 | — | — | Tearing | 1 kg | Extremely Rare |
-| DH2 Enemies Without | 48 | official | Melee | – | – | 1d10+8 R† | 10 | – | – | Felling (4), Tearing | 1 kg | Extremely Rare |
-| RT Eldar Character Guide | 54 | fan | Melee | — | — | 1d10+8 R | 10 | — | — | Tearing, Special | 1 kg | Extremely Rare |
-| RT The Fringe is Yours | 133 | fan | Melee | – | – | 1d10+8R | 10 | – | – | Tearing, Murderous Strike | — | Extremely Rare |
+| RT Core Rulebook | 132 | official | Melee | — | — | 1d10+8R†† | 10 | — | — | [Tearing](../qualities/tearing-quality.md) | 1 kg | Extremely Rare |
+| DH2 Enemies Without | 48 | official | Melee | – | – | 1d10+8 R† | 10 | – | – | [Felling](../qualities/felling-quality.md) (4), [Tearing](../qualities/tearing-quality.md) | 1 kg | Extremely Rare |
+| RT Eldar Character Guide | 54 | fan | Melee | — | — | 1d10+8 R | 10 | — | — | [Tearing](../qualities/tearing-quality.md), Special | 1 kg | Extremely Rare |
+| RT The Fringe is Yours | 133 | fan | Melee | – | – | 1d10+8R | 10 | – | – | [Tearing](../qualities/tearing-quality.md), [Murderous Strike](../qualities/murderous-strike-quality.md) | — | Extremely Rare |
 
 ## Description
 

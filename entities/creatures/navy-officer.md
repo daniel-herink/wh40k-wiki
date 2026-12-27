@@ -3,7 +3,7 @@ title: "Navy Officer"
 slug: navy-officer
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [rt]
 tags: [creature, people-of-the-imperium, line-rt]
 sources:
@@ -36,9 +36,9 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| [Naval pistol](../weapons/naval-pistol.md) | 20m | S/3/– | 1d10+4 I | 0 | 6 | Full | Tearing |
+| [Naval pistol](../weapons/naval-pistol.md) | 20m | S/3/– | 1d10+4 I | 0 | 6 | Full | [Tearing](../qualities/tearing-quality.md) |
 | mono-sword | — | — | 1d10+3 R | 2 | — | — | — |
-| [officer’s cutlass](../weapons/officers-cutlass.md) | — | — | 1d10+3 R | — | — | — | Shocking |
+| [officer’s cutlass](../weapons/officers-cutlass.md) | — | — | 1d10+3 R | — | — | — | [Shocking](../qualities/shocking-quality.md) |
 
 _Source: RT Core Rulebook, p. 373_
 

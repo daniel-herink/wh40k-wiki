@@ -55,10 +55,10 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Slugga](../weapons/slugga.md) | — | 20m | S/3/– | 1d10+4 I | 0 | 18 | Full | Inaccurate, Unreliable |
-| [Shoota](../weapons/shoota.md) | — | 60m | S/3/10 | 1d10+4 I | 0 | 30 | Full | Inaccurate, Unreliable |
-| [Kustom Blasta](../weapons/kustom-blasta.md) | Basic | 100m | S/2/– | 2d10+5 E | 6 | 10 | 1 Full | Inaccurate, Scatter, Tearing |
-| Power Hamma | — | — | — | 1d10+10 I | 6 | — | — | Power Field, Unwieldy |
+| [Slugga](../weapons/slugga.md) | — | 20m | S/3/– | 1d10+4 I | 0 | 18 | Full | [Inaccurate](../qualities/inaccurate-quality.md), [Unreliable](../qualities/unreliable-quality.md) |
+| [Shoota](../weapons/shoota.md) | — | 60m | S/3/10 | 1d10+4 I | 0 | 30 | Full | [Inaccurate](../qualities/inaccurate-quality.md), [Unreliable](../qualities/unreliable-quality.md) |
+| [Kustom Blasta](../weapons/kustom-blasta.md) | Basic | 100m | S/2/– | 2d10+5 E | 6 | 10 | 1 Full | [Inaccurate](../qualities/inaccurate-quality.md), [Scatter](../qualities/scatter-quality.md), [Tearing](../qualities/tearing-quality.md) |
+| Power Hamma | — | — | — | 1d10+10 I | 6 | — | — | [Power Field](../qualities/power-field-quality.md), [Unwieldy](../qualities/unwieldy-quality.md) |
 
 #### Special rules
 
@@ -121,9 +121,9 @@ _Source: RT The Koronus Bestiary, p. 77_
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Berin choppa](../weapons/berin-choppa.md) | Melee | — | — | 1d10+8 R | 2 | — | — | Tearing, Unbalanced |
-| [rokkit launcha](../weapons/rokkit-launcha.md) | Heavy | 100m | S/–/– | 3d10+3 X | 6 | 2 | 2 Full | Blast [2], Concussive [2], Overheats |
-| [buggy busta](../weapons/buggy-busta.md) | Thrown | 21m | S/–/– | 2d10+2 X | 8 | 1 | — | Blast [1], Concussive [3], Devastating [1] |
+| [Berin choppa](../weapons/berin-choppa.md) | Melee | — | — | 1d10+8 R | 2 | — | — | [Tearing](../qualities/tearing-quality.md), [Unbalanced](../qualities/unbalanced-quality.md) |
+| [rokkit launcha](../weapons/rokkit-launcha.md) | Heavy | 100m | S/–/– | 3d10+3 X | 6 | 2 | 2 Full | [Blast](../qualities/blast-quality.md) [2], [Concussive](../qualities/concussive-quality.md) [2], [Overheats](../qualities/overheats-quality.md) |
+| [buggy busta](../weapons/buggy-busta.md) | Thrown | 21m | S/–/– | 2d10+2 X | 8 | 1 | — | [Blast](../qualities/blast-quality.md) [1], [Concussive](../qualities/concussive-quality.md) [3], [Devastating](../qualities/devastating-quality.md) [1] |
 
 #### Special rules
 
@@ -169,16 +169,16 @@ _Source: BC Tome of Blood, p. 83_
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Slugga](../weapons/slugga.md) | Pistol | 20m | S/3/– | 1d10+4 I | 0 | 18 | Full | Inaccurate, Unreliable |
-| [shoota](../weapons/shoota.md) | Basic | 60m | S/3/10 | 1d10+4 I | 0 | 30 | Full | Inaccurate, Unreliable |
-| [shokk attack gun](../weapons/shokk-attack-gun.md) | Heavy | 200m | S/–/– | 3d10 X | — | — | — | Blast [3], Inaccurate, Overheats |
-| big wrench | — | — | — | 1d10+10 I | 0 | — | — | Primitive [7], Unwieldy |
+| [Slugga](../weapons/slugga.md) | Pistol | 20m | S/3/– | 1d10+4 I | 0 | 18 | Full | [Inaccurate](../qualities/inaccurate-quality.md), [Unreliable](../qualities/unreliable-quality.md) |
+| [shoota](../weapons/shoota.md) | Basic | 60m | S/3/10 | 1d10+4 I | 0 | 30 | Full | [Inaccurate](../qualities/inaccurate-quality.md), [Unreliable](../qualities/unreliable-quality.md) |
+| [shokk attack gun](../weapons/shokk-attack-gun.md) | Heavy | 200m | S/–/– | 3d10 X | — | — | — | [Blast](../qualities/blast-quality.md) [3], [Inaccurate](../qualities/inaccurate-quality.md), [Overheats](../qualities/overheats-quality.md) |
+| big wrench | — | — | — | 1d10+10 I | 0 | — | — | [Primitive](../qualities/primitive-quality.md) [7], [Unwieldy](../qualities/unwieldy-quality.md) |
 
 #### Special rules
 
-**Bodgin’:** Before battle, a Mekboy can modify a number of Ork weapons up to his Intelligence Bonus (3). These weapons gain the Shocking Quality and increase their Damage by +1d5 until the end of the combat encounter.
+**Bodgin’:** Before battle, a Mekboy can modify a number of Ork weapons up to his Intelligence Bonus (3). These weapons gain the [Shocking](../qualities/shocking-quality.md) Quality and increase their Damage by +1d5 until the end of the combat encounter.
 
-**Kustom Force Field:** A kustom force field is a Force Field (see page 196 of the Only War Core Rulebook) with a Protection Rating of 50 that Overloads on a roll of 15 or lower. Instead of the usual effects, when this Force Field Overloads, it ceases to function for 1d5 Rounds and immediately inflicts 1d10+5 Energy Damage with a Penetration of 0 and the Shocking Quality upon everything within 2d10 metres of the Mekboy (including the Mekboy himself, naturally).
+**Kustom Force Field:** A kustom force field is a Force Field (see page 196 of the Only War Core Rulebook) with a Protection Rating of 50 that Overloads on a roll of 15 or lower. Instead of the usual effects, when this Force Field Overloads, it ceases to function for 1d5 Rounds and immediately inflicts 1d10+5 Energy Damage with a Penetration of 0 and the [Shocking](../qualities/shocking-quality.md) Quality upon everything within 2d10 metres of the Mekboy (including the Mekboy himself, naturally).
 
 _Source: OW Enemies of the Imperium, p. 52_
 

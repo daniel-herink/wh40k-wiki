@@ -3,7 +3,7 @@ title: "Eldar Corsair"
 slug: eldar-corsair
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [rt, dw]
 tags: [creature, eldar, line-rt, line-dw]
 sources:
@@ -50,9 +50,9 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| [Shuriken catapult](../weapons/shuriken-catapult.md) | 60m | S/3/10 | 1d10+4 R | 6 | 100 | 2Full | Reliable |
-| xeno-crafted [laspistol](../weapons/laspistol.md) | 30m | S/–/– | 1d10+2 E | 0 | 30 | Full | Reliable |
-| xeno–crafted mono-sword | — | — | 1d10+3 R | 2 | — | — | Balanced |
+| [Shuriken catapult](../weapons/shuriken-catapult.md) | 60m | S/3/10 | 1d10+4 R | 6 | 100 | 2Full | [Reliable](../qualities/reliable-quality.md) |
+| xeno-crafted [laspistol](../weapons/laspistol.md) | 30m | S/–/– | 1d10+2 E | 0 | 30 | Full | [Reliable](../qualities/reliable-quality.md) |
+| xeno–crafted mono-sword | — | — | 1d10+3 R | 2 | — | — | [Balanced](../qualities/balanced-quality.md) |
 | [plasma grenades](../gear/grenades-and-missiles.md#eldar-plasma-grenade) | — | — | — | — | — | — | — |
 | [blind grenades](../gear/grenades-and-missiles.md#blind-grenade) | — | — | — | — | — | — | — |
 
@@ -92,11 +92,11 @@ _Source: RT Core Rulebook, p. 377_
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Lasblaster](../weapons/lasblaster.md) | Basic | 120m | S/3/6 | 1d10+4 E | 4 | 90 | Full | Reliable |
-| [Shuriken Catapult](../weapons/shuriken-catapult.md) | Basic | 60m | S/3/10 | 1d10+4 E | 4 | 80 | 2 Full | Razor-Sharp, Reliable |
-| [Fusion Pistol](../weapons/fusion-pistol.md) | Pistol | 20m | S/–/– | 2d10+6 E | 13 | 10 | 2 Full | Reliable, Volatile, Special |
-| [Eldar Power Sword](../weapons/eldar-power-sword.md) | — | — | — | 1d10+7 E | 8 | — | — | Balanced |
-| Eldar [Plasma Grenades](../gear/grenades-and-missiles.md#eldar-plasma-grenade) | — | 9m | — | 1d10+6 E | 5 | — | — | Grenade, Blast [3], Concussive, Volatile |
+| [Lasblaster](../weapons/lasblaster.md) | Basic | 120m | S/3/6 | 1d10+4 E | 4 | 90 | Full | [Reliable](../qualities/reliable-quality.md) |
+| [Shuriken Catapult](../weapons/shuriken-catapult.md) | Basic | 60m | S/3/10 | 1d10+4 E | 4 | 80 | 2 Full | [Razor-Sharp](../qualities/razor-sharp-quality.md), [Reliable](../qualities/reliable-quality.md) |
+| [Fusion Pistol](../weapons/fusion-pistol.md) | Pistol | 20m | S/–/– | 2d10+6 E | 13 | 10 | 2 Full | [Reliable](../qualities/reliable-quality.md), [Volatile](../qualities/volatile-quality.md), Special |
+| [Eldar Power Sword](../weapons/eldar-power-sword.md) | — | — | — | 1d10+7 E | 8 | — | — | [Balanced](../qualities/balanced-quality.md) |
+| Eldar [Plasma Grenades](../gear/grenades-and-missiles.md#eldar-plasma-grenade) | — | 9m | — | 1d10+6 E | 5 | — | — | Grenade, [Blast](../qualities/blast-quality.md) [3], [Concussive](../qualities/concussive-quality.md), [Volatile](../qualities/volatile-quality.md) |
 
 #### Special rules
 

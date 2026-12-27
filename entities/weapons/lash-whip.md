@@ -3,7 +3,7 @@ title: "Lash Whip"
 slug: lash-whip
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dw]
 tags: [weapon, line-dw]
 sources:
@@ -17,7 +17,7 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Dam | Pen | Special |
 |---|---|---|---|---|---|---|
-| DW Core Rulebook | 374 | official | Melee | 1d10+3 R | 3 | Flexible, Snare |
+| DW Core Rulebook | 374 | official | Melee | 1d10+3 R | 3 | [Flexible](../qualities/flexible-quality.md), [Snare](../qualities/snare-quality.md) |
 
 ## Description
 

@@ -41,8 +41,8 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Stub Revolver](../weapons/stub-revolver.md) | Pistol | 20m | S/–/– | 1d10+4 (I) | 1 | 6 | 2 Full | Reliable, Expander Rounds (built into profile) |
-| [Chainsword](../weapons/chainsword.md) | Melee | — | — | 1d10+5 (R) | 2 | — | — | Balanced, Tearing |
+| [Stub Revolver](../weapons/stub-revolver.md) | Pistol | 20m | S/–/– | 1d10+4 (I) | 1 | 6 | 2 Full | [Reliable](../qualities/reliable-quality.md), Expander Rounds (built into profile) |
+| [Chainsword](../weapons/chainsword.md) | Melee | — | — | 1d10+5 (R) | 2 | — | — | [Balanced](../qualities/balanced-quality.md), [Tearing](../qualities/tearing-quality.md) |
 
 ### Special rules
 

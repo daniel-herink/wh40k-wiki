@@ -3,7 +3,7 @@ title: "Power Scythe"
 slug: power-scythe
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [bc]
 tags: [weapon, line-bc]
 sources:
@@ -17,7 +17,7 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|
-| BC Core Rulebook | 165 | official | Melee | — | 1d10+7 E | 7 | Power Field, Unbalanced | 9 kg | Very Rare |
+| BC Core Rulebook | 165 | official | Melee | — | 1d10+7 E | 7 | [Power Field](../qualities/power-field-quality.md), [Unbalanced](../qualities/unbalanced-quality.md) | 9 kg | Very Rare |
 
 ## Description
 

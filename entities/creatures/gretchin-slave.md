@@ -3,7 +3,7 @@ title: "Gretchin Slave"
 slug: gretchin-slave
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [creature, orks, line-dw]
 sources:
@@ -38,7 +38,7 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| Tiny, crude blunderbuss | Basic | 30m | S/–/– | 1d10+2 I | 0 | 1 | Full | Primitive, Scatter |
+| Tiny, crude blunderbuss | Basic | 30m | S/–/– | 1d10+2 I | 0 | 1 | Full | [Primitive](../qualities/primitive-quality.md), [Scatter](../qualities/scatter-quality.md) |
 | sneaky boot knife | Melee | — | — | 1d5+1 R | 0 | — | — | — |
 
 ### Special rules

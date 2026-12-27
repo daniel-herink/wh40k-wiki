@@ -3,7 +3,7 @@ title: "Mechadendrite Combat Array"
 slug: mechadendrite-combat-array
 type: weapon
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt]
 tags: [weapon, line-rt, fan-made]
 authority: fan
@@ -20,8 +20,8 @@ class: ["Melee", "\u2013"]
 
 | Source | Page | Authority | Mode | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT The Fringe is Yours | 124 | fan | – | Melee | – | – | 1d10+5R | 4 | – | – | Tearing, Maelstrom | Very Rare |
-| RT The Fringe is Yours | 124 | fan | Dismemberment | – | – | – | 1d10+10R | 12 | – | – | Tearing, Unwieldy | – |
+| RT The Fringe is Yours | 124 | fan | – | Melee | – | – | 1d10+5R | 4 | – | – | [Tearing](../qualities/tearing-quality.md), Maelstrom | Very Rare |
+| RT The Fringe is Yours | 124 | fan | Dismemberment | – | – | – | 1d10+10R | 12 | – | – | [Tearing](../qualities/tearing-quality.md), [Unwieldy](../qualities/unwieldy-quality.md) | – |
 
 ## Description
 

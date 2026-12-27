@@ -32,11 +32,11 @@ aliases: ["Astartes Plasma Cannon", "M31 Plasma Cannon", "Plasma Cannon (Ryza)"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability | Req | Renown |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 The Inquisitor's Handbook | 178 | official | Heavy | 120m | S/–/– | 2d10+10 E | 8 | 16 | 5 Full | Overheats, Recharge, Unreliable | 38 kg | 8,500 | Very Rare | — | — |
-| RT Faith and Coin (as “M31 Plasma Cannon”) | 84 | official | Heavy | 150m | S/–/– | 2d10+10 E | 8 | 20 | 5 Full | Blast (1), Overheat | 45 kg | — | Near Unique | — | — |
-| DW Core Rulebook (as “Astartes Plasma Cannon”) | 146 | official | Heavy | 150m | S/–/– | 2d10+11 E | 10 | 16 | 5 Full | Blast (1), Volatile | 70 kg | — | — | 30 | Distinguished |
-| BC Core Rulebook | 156 | official | Heavy | 150m | S/–/– | 2d10+12E | 10 | 16 | 5 Full | Blast (3), Maximal, Overheats | 40 kg | — | Very Rare | — | — |
-| OW Core Rulebook | 175 | official | Heavy | 120m | S/–/– | 2d10+10 E | 8 | 16 | 5 Full | Blast (1), Maximal, Overheat | 40 kg | — | Extremely Rare | — | — |
+| DH1 The Inquisitor's Handbook | 178 | official | Heavy | 120m | S/–/– | 2d10+10 E | 8 | 16 | 5 Full | [Overheats](../qualities/overheats-quality.md), [Recharge](../qualities/recharge-quality.md), [Unreliable](../qualities/unreliable-quality.md) | 38 kg | 8,500 | Very Rare | — | — |
+| RT Faith and Coin (as “M31 Plasma Cannon”) | 84 | official | Heavy | 150m | S/–/– | 2d10+10 E | 8 | 20 | 5 Full | [Blast](../qualities/blast-quality.md) (1), [Overheat](../qualities/overheats-quality.md) | 45 kg | — | Near Unique | — | — |
+| DW Core Rulebook (as “Astartes Plasma Cannon”) | 146 | official | Heavy | 150m | S/–/– | 2d10+11 E | 10 | 16 | 5 Full | [Blast](../qualities/blast-quality.md) (1), [Volatile](../qualities/volatile-quality.md) | 70 kg | — | — | 30 | Distinguished |
+| BC Core Rulebook | 156 | official | Heavy | 150m | S/–/– | 2d10+12E | 10 | 16 | 5 Full | [Blast](../qualities/blast-quality.md) (3), [Maximal](../qualities/maximal-quality.md), [Overheats](../qualities/overheats-quality.md) | 40 kg | — | Very Rare | — | — |
+| OW Core Rulebook | 175 | official | Heavy | 120m | S/–/– | 2d10+10 E | 8 | 16 | 5 Full | [Blast](../qualities/blast-quality.md) (1), [Maximal](../qualities/maximal-quality.md), [Overheat](../qualities/overheats-quality.md) | 40 kg | — | Extremely Rare | — | — |
 
 ### Description
 
@@ -74,7 +74,7 @@ _Source: OW Core Rulebook, p. 181_
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT Core Rulebook | 119 | official | Heavy | 120m | S/–/– | 2d10+10 E | 8 | 16 | 5 Full | Blast (1), Overheat, Unreliable | 40 kg | Very Rare |
+| RT Core Rulebook | 119 | official | Heavy | 120m | S/–/– | 2d10+10 E | 8 | 16 | 5 Full | [Blast](../qualities/blast-quality.md) (1), [Overheat](../qualities/overheats-quality.md), [Unreliable](../qualities/unreliable-quality.md) | 40 kg | Very Rare |
 
 ### Description
 
@@ -94,6 +94,6 @@ _Source: DW Core Rulebook, p. 147; same text in DH1 Daemon Hunter, p. 131_
 
 Applies to: Astartes plasma weapons (Deathwatch).
 
-Plasma weapons can be used in two firing modes: standard mode (the normal and safest method), or a higher-powered blast with a longer range and higher temperature. The latter requires a short time to replenish the plasma back to firing levels. When an Astartes plasma weapon fires in Maximal mode, it gains an extra 10 metres to range, 1d10 to Damage, and +2 Pen, but uses 3 rounds of ammunition. The Maximal setting also adds the Recharge and Overheats Qualities to the weapon, but increases any Blast Quality by +2 (so an Astartes Plasma Cannon would fire a Blast (3) on Maximal).
+Plasma weapons can be used in two firing modes: standard mode (the normal and safest method), or a higher-powered blast with a longer range and higher temperature. The latter requires a short time to replenish the plasma back to firing levels. When an Astartes plasma weapon fires in Maximal mode, it gains an extra 10 metres to range, 1d10 to Damage, and +2 Pen, but uses 3 rounds of ammunition. The Maximal setting also adds the [Recharge](../qualities/recharge-quality.md) and [Overheats](../qualities/overheats-quality.md) Qualities to the weapon, but increases any [Blast](../qualities/blast-quality.md) Quality by +2 (so an Astartes Plasma Cannon would fire a Blast (3) on Maximal).
 
 _Source: DW Core Rulebook, p. 148_

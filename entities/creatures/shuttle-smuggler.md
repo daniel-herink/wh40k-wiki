@@ -41,8 +41,8 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Combat Shotgun](../weapons/combat-shotgun.md) | Basic | 30m | S/3/– | 1d10+4 (I) | 0 | 18 | 1 Full | Scatter |
-| [Chainblade](../weapons/chainblade.md) | Melee | — | — | 1d10+4 (I) | 1 | — | — | Tearing |
+| [Combat Shotgun](../weapons/combat-shotgun.md) | Basic | 30m | S/3/– | 1d10+4 (I) | 0 | 18 | 1 Full | [Scatter](../qualities/scatter-quality.md) |
+| [Chainblade](../weapons/chainblade.md) | Melee | — | — | 1d10+4 (I) | 1 | — | — | [Tearing](../qualities/tearing-quality.md) |
 
 ### Special rules
 

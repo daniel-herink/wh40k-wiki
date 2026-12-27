@@ -3,7 +3,7 @@ title: "Heavy Venom Cannon"
 slug: heavy-venom-cannon
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dw]
 tags: [weapon, line-dw]
 sources:
@@ -17,7 +17,7 @@ class: ["Heavy"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special |
 |---|---|---|---|---|---|---|---|---|---|---|
-| DW Core Rulebook | 374 | official | Heavy | 100m | S/–/– | 4d10+10 I | 6 | — | — | Blast (6), Living Ammunition, Toxic (1d10) |
+| DW Core Rulebook | 374 | official | Heavy | 100m | S/–/– | 4d10+10 I | 6 | — | — | [Blast](../qualities/blast-quality.md) (6), [Living Ammunition](../qualities/living-ammunition-quality.md), [Toxic](../qualities/toxic-quality.md) (1d10) |
 
 ## Description
 

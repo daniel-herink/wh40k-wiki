@@ -32,8 +32,8 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| Godwyn-De’az Pattern Bolter | 90m | S/2/– | 1d10+5 X | 4 | 30 | Full | Tearing, Reliable |
-| [Chainsword](../weapons/chainsword.md) | — | — | 1d10+7 R | 2 | — | — | Balanced, Tearing |
+| Godwyn-De’az Pattern Bolter | 90m | S/2/– | 1d10+5 X | 4 | 30 | Full | [Tearing](../qualities/tearing-quality.md), [Reliable](../qualities/reliable-quality.md) |
+| [Chainsword](../weapons/chainsword.md) | — | — | 1d10+7 R | 2 | — | — | [Balanced](../qualities/balanced-quality.md), [Tearing](../qualities/tearing-quality.md) |
 
 _Source: DH1 Apostasy Gambit 2: Church of the Damned, p. 19_
 

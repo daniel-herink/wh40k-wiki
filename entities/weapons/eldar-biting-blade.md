@@ -3,7 +3,7 @@ title: "Eldar Biting Blade"
 slug: eldar-biting-blade
 type: weapon
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -20,9 +20,9 @@ class: ["Melee"]
 
 | Source | Page | Authority | Mode | Class | Range | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|
-| RT Hostile Acquisitions | 56 | official | — | Melee | – | 1d10+6 R | 2 | Tearing, Unbalanced | 7 kg | Unique |
-| RT Eldar Character Guide | 54 | fan | — | Melee | — | 1d10+6 R | 2 | Tearing, Unbalanced, Special | 7 kg | Unique |
-| RT Fear and Loathing 1.5.2 (as “Biting Blade”) | 87 | fan | – | Melee | — | 1d10+6R | 2 | Tearing, Unbalanced | — | Unique |
+| RT Hostile Acquisitions | 56 | official | — | Melee | – | 1d10+6 R | 2 | [Tearing](../qualities/tearing-quality.md), [Unbalanced](../qualities/unbalanced-quality.md) | 7 kg | Unique |
+| RT Eldar Character Guide | 54 | fan | — | Melee | — | 1d10+6 R | 2 | [Tearing](../qualities/tearing-quality.md), [Unbalanced](../qualities/unbalanced-quality.md), Special | 7 kg | Unique |
+| RT Fear and Loathing 1.5.2 (as “Biting Blade”) | 87 | fan | – | Melee | — | 1d10+6R | 2 | [Tearing](../qualities/tearing-quality.md), [Unbalanced](../qualities/unbalanced-quality.md) | — | Unique |
 
 ## Description
 

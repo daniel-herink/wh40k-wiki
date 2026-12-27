@@ -39,9 +39,9 @@ sources:
 
 | Weapon | Mounting | Facing | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|---|
-| [Chem cannon](../weapons/chem-cannon.md) | Turret | — | 40m | S/–/– | 2d10+5 E | 9 | 100 | Full | Crippling [2], Felling [2], Spray, Toxic [4] |
-| [Heavy bolter](../weapons/heavy-bolter.md) † | Hull | Front | 150m | –/–/6 | 1d10+8 X | 5 | 60 | Full | Tearing |
-| [Heavy flamer](../weapons/heavy-flamer.md) † | Hull | Front | 30m | S/–/– | 1d10+5 E | 4 | 20 | 2 Full | Flame, Spray |
+| [Chem cannon](../weapons/chem-cannon.md) | Turret | — | 40m | S/–/– | 2d10+5 E | 9 | 100 | Full | [Crippling](../qualities/crippling-quality.md) [2], [Felling](../qualities/felling-quality.md) [2], [Spray](../qualities/spray-quality.md), [Toxic](../qualities/toxic-quality.md) [4] |
+| [Heavy bolter](../weapons/heavy-bolter.md) † | Hull | Front | 150m | –/–/6 | 1d10+8 X | 5 | 60 | Full | [Tearing](../qualities/tearing-quality.md) |
+| [Heavy flamer](../weapons/heavy-flamer.md) † | Hull | Front | 30m | S/–/– | 1d10+5 E | 4 | 20 | 2 Full | [Flame](../qualities/flame-quality.md), [Spray](../qualities/spray-quality.md) |
 
 † Hull mounted weapon (choose one of the following).
 
@@ -50,13 +50,13 @@ sources:
 | Weapon | Mounting | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
 | [Heavy stubber](../weapons/heavy-stubber.md) † | Pintle | 100m | –/–/8 | 1d10+4 I | 3 | 75 | 2 Full | — |
-| [Storm bolter](../weapons/storm-bolter.md) † | Pintle | 90m | S/2/4 | 1d10+5 X | 4 | 60 | Full | Storm, Tearing |
+| [Storm bolter](../weapons/storm-bolter.md) † | Pintle | 90m | S/2/4 | 1d10+5 X | 4 | 60 | Full | [Storm](../qualities/storm-quality.md), [Tearing](../qualities/tearing-quality.md) |
 
 † The Bane Wolf may take one pintle-mounted weapon mounted atop the turret (choose one of the following).
 
 ### Special rules
 
-Bane Wolves that rupture in combat do more than simply explode, leaving a billowing cloud of toxic gas that lingers for some time. The Bane Wolf has the Extremely Volatile Vehicle Trait as listed above. However if the Bane Wolf explodes replace the Test to catch fire with a single hit that has the Toxic (3) Special Quality. The gas cloud lingers for 1d5 rounds, and anyone who stays within the cloud suffers another hit each Round and gains the Suffocation Special Damage Condition (see page 267 of the Only War Core Rulebook) until they leave the cloud or the cloud dissipates.
+Bane Wolves that rupture in combat do more than simply explode, leaving a billowing cloud of toxic gas that lingers for some time. The Bane Wolf has the Extremely Volatile Vehicle Trait as listed above. However if the Bane Wolf explodes replace the Test to catch fire with a single hit that has the [Toxic](../qualities/toxic-quality.md) (3) Special Quality. The gas cloud lingers for 1d5 rounds, and anyone who stays within the cloud suffers another hit each Round and gains the Suffocation Special Damage Condition (see page 267 of the Only War Core Rulebook) until they leave the cloud or the cloud dissipates.
 
 ## Description
 

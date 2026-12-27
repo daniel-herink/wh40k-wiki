@@ -58,9 +58,9 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Shuriken pistol](../weapons/shuriken-pistol.md) | Pistol | 30m | S/3/5 | 1d10+2 R | 4 | 40 | 2 Full | Reliable |
-| [witchblade](../weapons/witchblade.md) | Melee | — | — | 1d10+14 | 6 | — | — | Balanced, Power Field, Witch-Edge |
-| [singing spear](../weapons/singing-spear.md) | Melee | — | — | 1d10+14 | 11 | — | — | Power Field, Witch-Edge |
+| [Shuriken pistol](../weapons/shuriken-pistol.md) | Pistol | 30m | S/3/5 | 1d10+2 R | 4 | 40 | 2 Full | [Reliable](../qualities/reliable-quality.md) |
+| [witchblade](../weapons/witchblade.md) | Melee | — | — | 1d10+14 | 6 | — | — | [Balanced](../qualities/balanced-quality.md), [Power Field](../qualities/power-field-quality.md), [Witch-Edge](../qualities/witch-edge-quality.md) |
+| [singing spear](../weapons/singing-spear.md) | Melee | — | — | 1d10+14 | 11 | — | — | [Power Field](../qualities/power-field-quality.md), [Witch-Edge](../qualities/witch-edge-quality.md) |
 
 _Source: RT The Navis Primer, p. 126_
 
@@ -104,8 +104,8 @@ _Source: RT The Navis Primer, p. 126_
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| [Shuriken Pistol](../weapons/shuriken-pistol.md) | 30m | S/3/5 | 1d10+2 R | 4 | 40 | 2 Full | Reliable |
-| [Witchblade](../weapons/witchblade.md) | — | — | 1d10+14 | 6 | — | — | Power Field, Balanced |
+| [Shuriken Pistol](../weapons/shuriken-pistol.md) | 30m | S/3/5 | 1d10+2 R | 4 | 40 | 2 Full | [Reliable](../qualities/reliable-quality.md) |
+| [Witchblade](../weapons/witchblade.md) | — | — | 1d10+14 | 6 | — | — | [Power Field](../qualities/power-field-quality.md), [Balanced](../qualities/balanced-quality.md) |
 
 #### Special rules
 

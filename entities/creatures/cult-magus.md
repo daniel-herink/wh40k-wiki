@@ -3,7 +3,7 @@ title: "Cult Magus"
 slug: cult-magus
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dh1]
 tags: [creature, heretics-and-cultists, line-dh1]
 sources:
@@ -38,7 +38,7 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| Sacrificial blade | 3m | — | 1d5+3 R | — | — | — | Primitive |
+| Sacrificial blade | 3m | — | 1d5+3 R | — | — | — | [Primitive](../qualities/primitive-quality.md) |
 | [stub automatic](../weapons/stub-automatic.md) | 30m | S/3/– | 1d10+3 I | 0 | 9 | Full | — |
 
 _Source: DH1 Core Rulebook, p. 338_

@@ -3,7 +3,7 @@ title: "Whispering Blade"
 slug: whispering-blade
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [bc]
 tags: [weapon, line-bc]
 sources:
@@ -17,7 +17,7 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|
-| BC Tome of Excess | 39 | official | Melee | – | 1d10+9 E | 5 | Balanced, Razor Sharp, Tearing | 8 kg | Unique |
+| BC Tome of Excess | 39 | official | Melee | – | 1d10+9 E | 5 | [Balanced](../qualities/balanced-quality.md), [Razor Sharp](../qualities/razor-sharp-quality.md), [Tearing](../qualities/tearing-quality.md) | 8 kg | Unique |
 
 ## Description
 

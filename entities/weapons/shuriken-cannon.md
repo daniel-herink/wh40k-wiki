@@ -3,7 +3,7 @@ title: "Shuriken Cannon"
 slug: shuriken-cannon
 type: weapon
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [rt, dh2]
 tags: [weapon, line-rt, line-dh2]
 sources:
@@ -19,9 +19,9 @@ class: ["Heavy"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT Hostile Acquisitions | 54 | official | Heavy | 110m | –/–/6 | 2d10+6 R | 3 | 200 | 3 Full | Reliable | 25 kg | Extremely Rare |
-| DH2 Enemies Without | 48 | official | Heavy | 60m | –/–/10 | 1d10+6 R | 4 | 200 | 2 Full | Razor Sharp, Reliable | 18 kg | Extremely Rare |
-| RT Eldar Character Guide | 54 | fan | Heavy | 110m | –/–/6 | 2d10+6 R | 3 | 200 | 3 Full | Reliable, Auto-Stabilised | 25 kg | Extremely Rare |
+| RT Hostile Acquisitions | 54 | official | Heavy | 110m | –/–/6 | 2d10+6 R | 3 | 200 | 3 Full | [Reliable](../qualities/reliable-quality.md) | 25 kg | Extremely Rare |
+| DH2 Enemies Without | 48 | official | Heavy | 60m | –/–/10 | 1d10+6 R | 4 | 200 | 2 Full | [Razor Sharp](../qualities/razor-sharp-quality.md), [Reliable](../qualities/reliable-quality.md) | 18 kg | Extremely Rare |
+| RT Eldar Character Guide | 54 | fan | Heavy | 110m | –/–/6 | 2d10+6 R | 3 | 200 | 3 Full | [Reliable](../qualities/reliable-quality.md), Auto-Stabilised | 25 kg | Extremely Rare |
 
 ## Description
 

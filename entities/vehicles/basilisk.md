@@ -36,9 +36,9 @@ sources:
 
 | Weapon | Mounting | Facing | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|---|
-| [Earthshaker Cannon](../weapons/earthshaker-cannon.md) | Fixed | — | 500m | S/–/– | 4d10+10 X | 8 | 1 | Full | 3, Blast [20], Concussive [3], Indirect [5] |
-| [Heavy Bolter](../weapons/heavy-bolter.md) † | Hull | Front | 150m | –/–/6 | 1d10+8 X | 5 | 60 | Full | Tearing |
-| [Heavy Flamer](../weapons/heavy-flamer.md) † | Hull | Front | 30m | S/–/– | 1d10+5 E | 4 | 20 | 2 Full | Flame, Spray |
+| [Earthshaker Cannon](../weapons/earthshaker-cannon.md) | Fixed | — | 500m | S/–/– | 4d10+10 X | 8 | 1 | Full | 3, [Blast](../qualities/blast-quality.md) [20], [Concussive](../qualities/concussive-quality.md) [3], [Indirect](../qualities/indirect-quality.md) [5] |
+| [Heavy Bolter](../weapons/heavy-bolter.md) † | Hull | Front | 150m | –/–/6 | 1d10+8 X | 5 | 60 | Full | [Tearing](../qualities/tearing-quality.md) |
+| [Heavy Flamer](../weapons/heavy-flamer.md) † | Hull | Front | 30m | S/–/– | 1d10+5 E | 4 | 20 | 2 Full | [Flame](../qualities/flame-quality.md), [Spray](../qualities/spray-quality.md) |
 
 † Hull-mounted weapon (choose one of the following).
 
@@ -47,13 +47,13 @@ sources:
 | Weapon | Mounting | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
 | [Heavy Stubber](../weapons/heavy-stubber.md) † | Pintle | 100m | –/–/8 | 1d10+4 I | 3 | 80 | 2 Full | — |
-| [Storm Bolter](../weapons/storm-bolter.md) † | Pintle | 90m | S/2/4 | 1d10+5 X | 4 | 60 | Full | Storm, Tearing |
+| [Storm Bolter](../weapons/storm-bolter.md) † | Pintle | 90m | S/2/4 | 1d10+5 X | 4 | 60 | Full | [Storm](../qualities/storm-quality.md), [Tearing](../qualities/tearing-quality.md) |
 
 † The Basilisk may take one Pintle-mounted weapon, mounted at the front of the vehicle (choose one of the following).
 
 ### Special rules
 
-A number of variants of the Basilisk exist, including several that fully enclose the main gun and the gun’s operators. At the GM’s discretion, a Basilisk may be given the Enclosed Vehicle Trait, losing the Open-Topped Vehicle Trait. Additionally, unlike a many artillery platforms, the Basilisk is capable of being used as a direct fire siege gun. By spending a Full Action, the crew of Basilisk can remove (or add) the Indirect Quality to the Earthshaker Cannon mounted on their vehicle. All the usual requirements for Standard Attack Actions apply, such as Line of Sight, when firing the earthshaker cannon without this Quality.
+A number of variants of the Basilisk exist, including several that fully enclose the main gun and the gun’s operators. At the GM’s discretion, a Basilisk may be given the Enclosed Vehicle Trait, losing the Open-Topped Vehicle Trait. Additionally, unlike a many artillery platforms, the Basilisk is capable of being used as a direct fire siege gun. By spending a Full Action, the crew of Basilisk can remove (or add) the [Indirect](../qualities/indirect-quality.md) Quality to the Earthshaker Cannon mounted on their vehicle. All the usual requirements for Standard Attack Actions apply, such as Line of Sight, when firing the earthshaker cannon without this Quality.
 
 ## Description
 

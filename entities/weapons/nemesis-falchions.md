@@ -3,7 +3,7 @@ title: "Nemesis Falchions"
 slug: nemesis-falchions
 type: weapon
 created: 2026-12-22
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -17,7 +17,7 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Dam | Pen | Special | Wt | Min. Rank |
 |---|---|---|---|---|---|---|---|---|
-| DH1 Daemon Hunter | 132 | official | Melee | 1d10+1 E | 2 | Power Field, Sanctified | 5 kg (each) | 6 |
+| DH1 Daemon Hunter | 132 | official | Melee | 1d10+1 E | 2 | [Power Field](../qualities/power-field-quality.md), [Sanctified](../qualities/sanctified-quality.md) | 5 kg (each) | 6 |
 
 ## Description
 

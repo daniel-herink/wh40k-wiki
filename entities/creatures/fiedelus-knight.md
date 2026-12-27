@@ -39,11 +39,11 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Inertial Hammer](../weapons/inertial-hammer.md) | Melee | — | — | 1d10+8 I | 2 | — | — | Proven, Unbalanced |
-| Inertial Lance | Melee | — | — | 1d10+8 I | 4 | — | — | Proven, Unwieldy |
-| Impact Shield | Melee | — | — | 1d5+3 I | 0 | — | — | Defensive, Power Field |
-| [Shortsword](../weapons/short-sword.md) | Melee | — | — | 1d5+5 R | 1 | — | — | Balanced |
-| [Laspistol](../weapons/laspistol.md) | — | 30m | S/–/– | 1d10+2 E | 0 | 30 | Full | Ranged, Reliable |
+| [Inertial Hammer](../weapons/inertial-hammer.md) | Melee | — | — | 1d10+8 I | 2 | — | — | [Proven](../qualities/proven-quality.md), [Unbalanced](../qualities/unbalanced-quality.md) |
+| Inertial Lance | Melee | — | — | 1d10+8 I | 4 | — | — | [Proven](../qualities/proven-quality.md), [Unwieldy](../qualities/unwieldy-quality.md) |
+| Impact Shield | Melee | — | — | 1d5+3 I | 0 | — | — | [Defensive](../qualities/defensive-quality.md), [Power Field](../qualities/power-field-quality.md) |
+| [Shortsword](../weapons/short-sword.md) | Melee | — | — | 1d5+5 R | 1 | — | — | [Balanced](../qualities/balanced-quality.md) |
+| [Laspistol](../weapons/laspistol.md) | — | 30m | S/–/– | 1d10+2 E | 0 | 30 | Full | Ranged, [Reliable](../qualities/reliable-quality.md) |
 
 _Source: DH1 The Lathe Worlds, p. 104_
 

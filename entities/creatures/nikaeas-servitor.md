@@ -32,7 +32,7 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Hands | 1d5+2 I | — | Primitive |
+| Hands | 1d5+2 I | — | [Primitive](../qualities/primitive-quality.md) |
 
 ### Special rules
 

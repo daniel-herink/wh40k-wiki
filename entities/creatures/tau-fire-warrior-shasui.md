@@ -3,7 +3,7 @@ title: "Tau Fire Warrior Shas\u2019ui"
 slug: tau-fire-warrior-shasui
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [rt]
 tags: [creature, tau-empire, line-rt]
 sources:
@@ -40,8 +40,8 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Pulse rifle](../weapons/pulse-rifle.md) | Basic | 150m | S/2/4 | 2d10+3 E | 4 | 36 | Half | Gyro-Stabilised |
-| [Pulse Carbine](../weapons/pulse-carbine.md) | Basic | 60m | S/–/3 | 2d10+2 E | 4 | 24 | Half | Gyro-stabilised |
-| [Rail Rifle](../weapons/rail-rifle.md) | Basic | 150m | S/–/– | 2d10+3 I | 4 | 12 | Full | Felling, Proven [3] |
+| [Pulse rifle](../weapons/pulse-rifle.md) | Basic | 150m | S/2/4 | 2d10+3 E | 4 | 36 | Half | [Gyro-Stabilised](../qualities/gyro-stabilised-quality.md) |
+| [Pulse Carbine](../weapons/pulse-carbine.md) | Basic | 60m | S/–/3 | 2d10+2 E | 4 | 24 | Half | [Gyro-stabilised](../qualities/gyro-stabilised-quality.md) |
+| [Rail Rifle](../weapons/rail-rifle.md) | Basic | 150m | S/–/– | 2d10+3 I | 4 | 12 | Full | [Felling](../qualities/felling-quality.md), [Proven](../qualities/proven-quality.md) [3] |
 
 _Source: RT Twilight Crusade, p. 115_

@@ -35,9 +35,9 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| Godwyn-De’az bolter | 90m | S/2/– | 1d10+5 X | 4 | 20 | Full | Tearing |
+| Godwyn-De’az bolter | 90m | S/2/– | 1d10+5 X | 4 | 20 | Full | [Tearing](../qualities/tearing-quality.md) |
 | mono-blade | — | — | 1d5+5 R | 2 | — | — | — |
-| [power sword](../weapons/power-sword.md) | — | — | 1d10+8 E | 6 | — | — | Balanced, Power Field |
+| [power sword](../weapons/power-sword.md) | — | — | 1d10+8 E | 6 | — | — | [Balanced](../qualities/balanced-quality.md), [Power Field](../qualities/power-field-quality.md) |
 
 _Source: DH1 Ascension, p. 248_
 

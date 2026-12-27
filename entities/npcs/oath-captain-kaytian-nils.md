@@ -52,7 +52,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
 | [Hand Cannon](../weapons/hand-cannon.md) | Pistol | 35m | S/–/– | 1d10+4 (I) | 2 | 5 | 2 Full | — |
-| [Shock Maul](../weapons/shock-maul.md) | Melee | — | — | 1d10+6 (I) | 0 | — | — | Shocking |
+| [Shock Maul](../weapons/shock-maul.md) | Melee | — | — | 1d10+6 (I) | 0 | — | — | [Shocking](../qualities/shocking-quality.md) |
 
 #### Special rules
 
@@ -94,8 +94,8 @@ _Source: DH2 Forgotten Gods, p. 43–44_
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Shotgun](../weapons/shotgun.md) | Basic | 30m | S/–/– | 1d10+4 (I) | 0 | 8 | 2 Full | Scatter |
-| [Shock Maul](../weapons/shock-maul.md) | Melee | — | — | 1d10+6 (I) | 0 | — | — | Shocking |
+| [Shotgun](../weapons/shotgun.md) | Basic | 30m | S/–/– | 1d10+4 (I) | 0 | 8 | 2 Full | [Scatter](../qualities/scatter-quality.md) |
+| [Shock Maul](../weapons/shock-maul.md) | Melee | — | — | 1d10+6 (I) | 0 | — | — | [Shocking](../qualities/shocking-quality.md) |
 
 #### Special rules
 

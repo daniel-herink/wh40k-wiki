@@ -3,7 +3,7 @@ title: "The Axe-Bearer"
 slug: the-axe-bearer
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [npc, heretics-and-cultists, line-bc]
 sources:
@@ -41,7 +41,7 @@ sources:
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
 | The Axe of Kha-Aksha | Melee | 2d10+19 R | 7 | Accursed, Bloodlust, Fuelled by Slaughter, see page 137 for additional details |
-| bone-spike claws | Melee | 1d10+10 R | 2 | Tearing |
+| bone-spike claws | Melee | 1d10+10 R | 2 | [Tearing](../qualities/tearing-quality.md) |
 
 ### Special rules
 

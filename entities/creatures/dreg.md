@@ -48,7 +48,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| [Improvised](../weapons/improvised.md) | 1d10 I | — | Primitive, Unbalanced |
+| [Improvised](../weapons/improvised.md) | 1d10 I | — | [Primitive](../qualities/primitive-quality.md), [Unbalanced](../qualities/unbalanced-quality.md) |
 
 _Source: DH1 Core Rulebook, p. 339_
 

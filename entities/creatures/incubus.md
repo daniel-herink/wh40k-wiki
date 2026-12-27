@@ -53,7 +53,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| [Klaive](../weapons/klaive.md) | 1d10+12 E | 8 | Power Field |
+| [Klaive](../weapons/klaive.md) | 1d10+12 E | 8 | [Power Field](../qualities/power-field-quality.md) |
 
 #### Special rules
 
@@ -95,11 +95,11 @@ _Source: BC Core Rulebook, p. 375_
 
 | Weapon | Class | Range | Damage | Pen | Special |
 |---|---|---|---|---|---|
-| [Klaive](../weapons/klaive.md) | Melee | — | 1d10+12 E | 8 | Power Field |
+| [Klaive](../weapons/klaive.md) | Melee | — | 1d10+12 E | 8 | [Power Field](../qualities/power-field-quality.md) |
 | If one of the Incubi is the Klaivex | — | — | — | — | a squad leader |
-| he is armed with two demi-klaives | Melee | — | 1d10+8 E | 6 | Power Field |
-| demi-klaives joined together | Melee | — | 1d10+16 E | 8 | Power Field, Unwieldy |
-| [bloodstone](../weapons/bloodstone.md) | Basic | 10m | 1d10+3 E | 7 | Spray |
+| he is armed with two demi-klaives | Melee | — | 1d10+8 E | 6 | [Power Field](../qualities/power-field-quality.md) |
+| demi-klaives joined together | Melee | — | 1d10+16 E | 8 | [Power Field](../qualities/power-field-quality.md), [Unwieldy](../qualities/unwieldy-quality.md) |
+| [bloodstone](../weapons/bloodstone.md) | Basic | 10m | 1d10+3 E | 7 | [Spray](../qualities/spray-quality.md) |
 
 _Source: OW Enemies of the Imperium, p. 92_
 
@@ -159,7 +159,7 @@ _Source: OW Enemies of the Imperium, p. 91–92_
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| [Klaive](../weapons/klaive.md) | Melee | 1d10+16 (E) | 8 | Power Field |
+| [Klaive](../weapons/klaive.md) | Melee | 1d10+16 (E) | 8 | [Power Field](../qualities/power-field-quality.md) |
 
 #### Special rules
 

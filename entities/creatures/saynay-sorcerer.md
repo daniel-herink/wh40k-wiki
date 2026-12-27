@@ -34,7 +34,7 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Obsidian long-knife | 1d5+5 R | 4 | Balanced, Tearing |
+| Obsidian long-knife | 1d5+5 R | 4 | [Balanced](../qualities/balanced-quality.md), [Tearing](../qualities/tearing-quality.md) |
 
 ### Special rules
 

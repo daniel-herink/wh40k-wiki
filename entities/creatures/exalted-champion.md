@@ -3,7 +3,7 @@ title: "Exalted Champion"
 slug: exalted-champion
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [creature, chaos-space-marines, line-dw]
 sources:
@@ -38,8 +38,8 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Plasma Pistol](../weapons/plasma-pistol.md) | Pistol | 30m | S/2/– | 1d10+8 E | 8 | 14 | 3 Full | Volatile |
-| Daemonic Blade | Melee | — | — | 1d10+18 R | 6 | — | — | Balanced, Tearing, Warp Weapon |
+| [Plasma Pistol](../weapons/plasma-pistol.md) | Pistol | 30m | S/2/– | 1d10+8 E | 8 | 14 | 3 Full | [Volatile](../qualities/volatile-quality.md) |
+| Daemonic Blade | Melee | — | — | 1d10+18 R | 6 | — | — | [Balanced](../qualities/balanced-quality.md), [Tearing](../qualities/tearing-quality.md), [Warp Weapon](../qualities/warp-weapon-quality.md) |
 
 ### Special rules
 

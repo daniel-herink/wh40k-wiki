@@ -35,8 +35,8 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| [Chain axe](../weapons/chain-axe.md) | — | — | 1d10+7 R | 2 | — | — | Tearing |
-| [laspistol](../weapons/laspistol.md) | 30m | S/–/– | 1d10+2 E | 0 | 30 | Full | Reliable |
+| [Chain axe](../weapons/chain-axe.md) | — | — | 1d10+7 R | 2 | — | — | [Tearing](../qualities/tearing-quality.md) |
+| [laspistol](../weapons/laspistol.md) | 30m | S/–/– | 1d10+2 E | 0 | 30 | Full | [Reliable](../qualities/reliable-quality.md) |
 
 _Source: DH1 Purge the Unclean, p. 88_
 

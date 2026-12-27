@@ -3,7 +3,7 @@ title: "Council Agent"
 slug: council-agent
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [creature, heretics-and-cultists, line-bc]
 sources:
@@ -42,7 +42,7 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| Power knife | Melee | — | — | 1d10+6 E | 5 | — | — | Power Field |
+| Power knife | Melee | — | — | 1d10+6 E | 5 | — | — | [Power Field](../qualities/power-field-quality.md) |
 | [hand cannon](../weapons/hand-cannon.md) | Pistol | 35m | S/–/– | 1d10+4 I | 2 | 5 | 2 Full | — |
 
 _Source: BC Tome of Excess, p. 85_

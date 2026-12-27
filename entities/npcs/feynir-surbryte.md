@@ -3,7 +3,7 @@ title: "Feynir Surbryte"
 slug: feynir-surbryte
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [npc, heretics-and-cultists, line-dw]
 sources:
@@ -37,8 +37,8 @@ sources:
 | Weapon | Range | RoF | Damage | Pen | Clip | Special |
 |---|---|---|---|---|---|---|
 | Mono-edged Ritual Knife | — | — | 1d5+3 R | 2 | — | — |
-| Flayer Rifle | 200m | S/2/– | 2d10+5 E | 8 | Unlimited | Recharge, Volatile, Special |
-| Wraithblade | — | — | 1d10+8 R | Special | — | Tearing |
+| Flayer Rifle | 200m | S/2/– | 2d10+5 E | 8 | Unlimited | [Recharge](../qualities/recharge-quality.md), [Volatile](../qualities/volatile-quality.md), Special |
+| Wraithblade | — | — | 1d10+8 R | Special | — | [Tearing](../qualities/tearing-quality.md) |
 
 ### Special rules
 

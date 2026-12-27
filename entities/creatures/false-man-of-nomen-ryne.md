@@ -3,7 +3,7 @@ title: "False-Man of Nomen Ryne"
 slug: false-man-of-nomen-ryne
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dh1]
 tags: [creature, tech-heresy-and-constructs, line-dh1]
 sources:
@@ -39,8 +39,8 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| Unarmed | — | — | 1d5+1 I | — | — | — | Primitive |
-| [laspistol](../weapons/laspistol.md) | 30m | S/–/– | 1d10+2 E | 0 | 30 | Full | Reliable |
+| Unarmed | — | — | 1d5+1 I | — | — | — | [Primitive](../qualities/primitive-quality.md) |
+| [laspistol](../weapons/laspistol.md) | 30m | S/–/– | 1d10+2 E | 0 | 30 | Full | [Reliable](../qualities/reliable-quality.md) |
 | luminen shock | — | — | 1d10+3 E | — | — | — | — |
 
 _Includes Strength Bonus._

@@ -3,7 +3,7 @@ title: "Mech-Deacon Epsil Klax"
 slug: mech-deacon-epsil-klax
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [ow]
 tags: [npc, people-of-the-imperium, line-ow]
 sources:
@@ -34,7 +34,7 @@ sources:
 
 **Traits:** [Machine](../traits/machine.md) (2), [Mechanicus Implants](../traits/mechanicus-implants.md), [Touched by the Fates](../traits/touched-by-the-fates-trait.md) (2)
 
-**Cybernetics:** Good Craftsmanship bionic left arm, [ballistic mechadendrite](../gear/cybernetics.md#ballistic-mechadendrite) (Compact plasma pistol), Good Craftsmanship bionic eyes incorporating preysense goggles, [ferric lure implants](../gear/cybernetics.md#ferric-lure-implants), Good Craftsmanship [bionic legs](../gear/cybernetics.md#bionic-legs), [luminen capacitors](../gear/cybernetics.md#luminen-capacitor), two [manipulator mechadendrites](../gear/cybernetics.md#manipulator-mechadendrite), [optical mechadendrite](../gear/cybernetics.md#optical-mechadendrite).
+**Cybernetics:** [Good Craftsmanship](../qualities/craftsmanship.md) bionic left arm, [ballistic mechadendrite](../gear/cybernetics.md#ballistic-mechadendrite) (Compact plasma pistol), Good Craftsmanship bionic eyes incorporating preysense goggles, [ferric lure implants](../gear/cybernetics.md#ferric-lure-implants), Good Craftsmanship [bionic legs](../gear/cybernetics.md#bionic-legs), [luminen capacitors](../gear/cybernetics.md#luminen-capacitor), two [manipulator mechadendrites](../gear/cybernetics.md#manipulator-mechadendrite), [optical mechadendrite](../gear/cybernetics.md#optical-mechadendrite).
 
 **Gear:** Robes of station, sacred unguents, dataslate, combi-tool, research materials on the Ordinatus, modified servitors
 
@@ -42,7 +42,7 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| Custom power axe | Melee | — | — | 1d10+11 E | 7 | — | — | Power Field, Unbalanced |
+| Custom power axe | Melee | — | — | 1d10+11 E | 7 | — | — | [Power Field](../qualities/power-field-quality.md), [Unbalanced](../qualities/unbalanced-quality.md) |
 | drum-fed [bolt pistol](../weapons/bolt-pistol.md) | Pistol | 30m | S/3/– | 1d10+5 X | 4 | 16 | 2 Full | — |
 
 ### Special rules

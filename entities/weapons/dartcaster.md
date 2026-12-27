@@ -3,7 +3,7 @@ title: "Dartcaster"
 slug: dartcaster
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -17,7 +17,7 @@ class: ["Pistol"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT Core Rulebook | 129 | official | Pistol | 30m | S/–/– | 1d10 R | 0 | 1 | Full | Toxic | 2.5 kg | Rare |
+| RT Core Rulebook | 129 | official | Pistol | 30m | S/–/– | 1d10 R | 0 | 1 | Full | [Toxic](../qualities/toxic-quality.md) | 2.5 kg | Rare |
 
 ## Description
 

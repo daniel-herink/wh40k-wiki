@@ -3,7 +3,7 @@ title: "Knight-Warden Alric"
 slug: knight-warden-alric
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [npc, people-of-the-imperium, line-dw]
 sources:
@@ -37,7 +37,7 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| [Power Flail](../weapons/power-flail.md) | 2d10+18 E | 5 | melee, Concussive, Power Field, Unbalanced |
+| [Power Flail](../weapons/power-flail.md) | 2d10+18 E | 5 | melee, [Concussive](../qualities/concussive-quality.md), [Power Field](../qualities/power-field-quality.md), [Unbalanced](../qualities/unbalanced-quality.md) |
 | Astartes Storm Shield | — | — | — |
 
 _Source: DW The Outer Reach, p. 25_

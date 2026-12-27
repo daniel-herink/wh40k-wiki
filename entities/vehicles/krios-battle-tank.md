@@ -39,9 +39,9 @@ _Fan-made material._
 
 | Weapon | Mounting | Range | RoF | Damage | Pen | Special |
 |---|---|---|---|---|---|---|
-| [Lightning Cannon](../weapons/lightning-cannon.md) † | Hull | 300m | S/–/– | 3d10+8 E | 8 | Tearing, Razor Sharp, Blast (10), Devastating (5) |
-| Pulsar Fusil † | Hull | 100m | S/4/– | 5d10+10 E | 10 | Proven (3) |
-| Volkite Sentinels † | Sponson | 55m | S/2/– | 2d10+3 E | 4 | Deflagrate, Sentinel Protocols |
+| [Lightning Cannon](../weapons/lightning-cannon.md) † | Hull | 300m | S/–/– | 3d10+8 E | 8 | [Tearing](../qualities/tearing-quality.md), [Razor Sharp](../qualities/razor-sharp-quality.md), [Blast](../qualities/blast-quality.md) (10), [Devastating](../qualities/devastating-quality.md) (5) |
+| Pulsar Fusil † | Hull | 100m | S/4/– | 5d10+10 E | 10 | [Proven](../qualities/proven-quality.md) (3) |
+| Volkite Sentinels † | Sponson | 55m | S/2/– | 2d10+3 E | 4 | [Deflagrate](../qualities/deflagrate-quality.md), Sentinel Protocols |
 
 † One Hull Mounted Weapon (Selected at purchase).
 

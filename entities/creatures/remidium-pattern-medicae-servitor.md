@@ -37,7 +37,7 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Medicae Tools | 1d10+4 R | 2 | Toxic |
+| Medicae Tools | 1d10+4 R | 2 | [Toxic](../qualities/toxic-quality.md) |
 
 _Source: DH1 The Lathe Worlds, p. 68_
 

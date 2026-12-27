@@ -3,7 +3,7 @@ title: "Scale-Drake"
 slug: scale-drake
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [creature, beasts-and-monsters, line-bc]
 sources:
@@ -38,8 +38,8 @@ sources:
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| Jagged jaws | Melee | 1d5+10 R | 6 | Tearing |
-| massive claws | Melee | 1d10+10 R | 4 | Concussive [1] |
+| Jagged jaws | Melee | 1d5+10 R | 6 | [Tearing](../qualities/tearing-quality.md) |
+| massive claws | Melee | 1d10+10 R | 4 | [Concussive](../qualities/concussive-quality.md) [1] |
 
 _Source: BC Tome of Excess, p. 47_
 

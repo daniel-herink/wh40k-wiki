@@ -3,7 +3,7 @@ title: "Bolter (Hesh)"
 slug: bolter-hesh
 type: weapon
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dw]
 tags: [weapon, line-dw]
 sources:
@@ -17,7 +17,7 @@ class: ["Basic"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DW Rites of Battle | 142 | official | Basic | 50m | S/2/4 | 2d10+5 X | 5 | 28 | Full | Tearing, Accurate, Reliable | 15 kg | Special** | Special** |
+| DW Rites of Battle | 142 | official | Basic | 50m | S/2/4 | 2d10+5 X | 5 | 28 | Full | [Tearing](../qualities/tearing-quality.md), [Accurate](../qualities/accurate-quality.md), [Reliable](../qualities/reliable-quality.md) | 15 kg | Special** | Special** |
 
 ## Description
 

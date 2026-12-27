@@ -3,7 +3,7 @@ title: "Astartes Assault Shotgun"
 slug: astartes-assault-shotgun
 type: weapon
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dw]
 tags: [weapon, line-dw]
 sources:
@@ -17,7 +17,7 @@ class: ["Basic"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DW Rites of Battle | 142 | official | Basic | 30m | S/3/5 | 2d10+4 I | 0 | 20 | Full | Reliable, Scatter | 10 kg | 7 | — |
+| DW Rites of Battle | 142 | official | Basic | 30m | S/3/5 | 2d10+4 I | 0 | 20 | Full | [Reliable](../qualities/reliable-quality.md), [Scatter](../qualities/scatter-quality.md) | 10 kg | 7 | — |
 
 ## Description
 

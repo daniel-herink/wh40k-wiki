@@ -3,7 +3,7 @@ title: "Lay-Technician Ridu Kam"
 slug: lay-technician-ridu-kam
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [npc, people-of-the-imperium, line-dw]
 sources:
@@ -36,7 +36,7 @@ sources:
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| Power wrench | Melee | 1d10+1 E | — | Power Field, Unbalanced |
+| Power wrench | Melee | 1d10+1 E | — | [Power Field](../qualities/power-field-quality.md), [Unbalanced](../qualities/unbalanced-quality.md) |
 
 _Source: DW Ark of Lost Souls, p. 143_
 

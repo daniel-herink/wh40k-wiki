@@ -3,7 +3,7 @@ title: "Blastmaster (Hail of Noise)"
 slug: blastmaster-hail-of-noise
 type: weapon
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dw, bc]
 tags: [weapon, line-dw, line-bc]
 sources:
@@ -19,8 +19,8 @@ class: ["Basic"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DW Mark of the Xenos | 127 | official | Basic | 150m | S/2/– | 1d10+12 E | 6 | — | — | Devastating (1), Storm | — | — |
-| BC Core Rulebook (as “Noise Marine Blastmaster (Hail of Noise)”) | 162 | official | Basic | 150m | S/2/– | 1d10+12E | 6 | — | — | Devastating (1), Storm | 41 kg | Near Unique |
+| DW Mark of the Xenos | 127 | official | Basic | 150m | S/2/– | 1d10+12 E | 6 | — | — | [Devastating](../qualities/devastating-quality.md) (1), [Storm](../qualities/storm-quality.md) | — | — |
+| BC Core Rulebook (as “Noise Marine Blastmaster (Hail of Noise)”) | 162 | official | Basic | 150m | S/2/– | 1d10+12E | 6 | — | — | [Devastating](../qualities/devastating-quality.md) (1), [Storm](../qualities/storm-quality.md) | 41 kg | Near Unique |
 
 ## Description
 

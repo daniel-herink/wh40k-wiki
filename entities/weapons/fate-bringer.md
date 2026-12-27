@@ -3,7 +3,7 @@ title: "Fate Bringer"
 slug: fate-bringer
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -17,7 +17,7 @@ class: ["Pistol"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 The Inquisitor's Handbook | 122 | official | Pistol | 40m | S/–/– | 1d10+3 I | 2 | 5 | 2 Full | Accurate, Reliable | 1.6 kg | 200 | Rare |
+| DH1 The Inquisitor's Handbook | 122 | official | Pistol | 40m | S/–/– | 1d10+3 I | 2 | 5 | 2 Full | [Accurate](../qualities/accurate-quality.md), [Reliable](../qualities/reliable-quality.md) | 1.6 kg | 200 | Rare |
 
 ## Description
 

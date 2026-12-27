@@ -3,7 +3,7 @@ title: "Volcano Cannon"
 slug: volcano-cannon
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [ow]
 tags: [weapon, line-ow]
 sources:
@@ -17,7 +17,7 @@ class: ["Vehicle"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| OW Shield of Humanity | 127 | official | Vehicle | 3000m | S/–/– | 10d10+20 E | 20 | N/A | N/A | Blast (8), Felling (6), Overheats, Recharge | 8000 kg | Extremely Rare |
+| OW Shield of Humanity | 127 | official | Vehicle | 3000m | S/–/– | 10d10+20 E | 20 | N/A | N/A | [Blast](../qualities/blast-quality.md) (8), [Felling](../qualities/felling-quality.md) (6), [Overheats](../qualities/overheats-quality.md), [Recharge](../qualities/recharge-quality.md) | 8000 kg | Extremely Rare |
 
 ## Description
 

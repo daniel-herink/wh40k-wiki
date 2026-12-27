@@ -3,7 +3,7 @@ title: "Inquisitor Vils Andarion"
 slug: inquisitor-vils-andarion
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [npc, inquisition, line-dw]
 sources:
@@ -30,14 +30,14 @@ sources:
 
 **Talents:** [Foresight](../talents/foresight.md), [Jaded](../talents/jaded.md), [Master Orator](../talents/master-orator.md), [Peer](../talents/peer.md) (Inquisition, Deathwatch), [Resistance](../talents/resistance.md) (Psychic Powers), [Strong Minded](../talents/strong-minded.md), [Total Recall](../talents/total-recall.md)
 
-**Cybernetics:** Exceptional Craftsmanship [Bionic Arm](../gear/cybernetics.md#bionic-arm) (Left), Mind Impulse Unit.
+**Cybernetics:** [Exceptional Craftsmanship](../qualities/craftsmanship.md) [Bionic Arm](../gear/cybernetics.md#bionic-arm) (Left), Mind Impulse Unit.
 
 **Gear:** Data-slate, Inquisitorial tools
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| Master Crafted [Plasma Pistol](../weapons/plasma-pistol.md) | 30m | S/2/ | 1d10+7 E | 6 | 10 | 3 Full | Reliable |
-| Master Crafted Power Sword | — | — | 1d10+10 E | 5 | — | — | Balanced, Power Field |
+| Master Crafted [Plasma Pistol](../weapons/plasma-pistol.md) | 30m | S/2/ | 1d10+7 E | 6 | 10 | 3 Full | [Reliable](../qualities/reliable-quality.md) |
+| Master Crafted Power Sword | — | — | 1d10+10 E | 5 | — | — | [Balanced](../qualities/balanced-quality.md), [Power Field](../qualities/power-field-quality.md) |
 
 _Source: DW Rising Tempest, p. 130_
 

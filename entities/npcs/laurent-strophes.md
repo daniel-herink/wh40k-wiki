@@ -35,8 +35,8 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| [Plasma pistol](../weapons/plasma-pistol.md) | 30m | S/–/– | 1d10+6 E | 6 | 10 | 4Full | Recharge, Overheats |
-| [power blade](../weapons/power-blade.md) | — | — | 1d10+6 E | 6 | — | — | Balanced, Power Field |
+| [Plasma pistol](../weapons/plasma-pistol.md) | 30m | S/–/– | 1d10+6 E | 6 | 10 | 4Full | [Recharge](../qualities/recharge-quality.md), [Overheats](../qualities/overheats-quality.md) |
+| [power blade](../weapons/power-blade.md) | — | — | 1d10+6 E | 6 | — | — | [Balanced](../qualities/balanced-quality.md), [Power Field](../qualities/power-field-quality.md) |
 
 ### Special rules
 

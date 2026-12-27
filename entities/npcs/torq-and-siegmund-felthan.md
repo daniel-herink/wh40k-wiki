@@ -3,7 +3,7 @@ title: "Torq and Siegmund Felthan"
 slug: torq-and-siegmund-felthan
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [rt]
 tags: [npc, heretics-and-cultists, line-rt]
 sources:
@@ -35,9 +35,9 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| Best Craftsmanship Boltgun with Preysense Sight | 90m | S/2/4 | 1d10+7 X | 4 | 24 | Full | Tearing, Reliable |
+| Best Craftsmanship Boltgun with Preysense Sight | 90m | S/2/4 | 1d10+7 X | 4 | 24 | Full | [Tearing](../qualities/tearing-quality.md), [Reliable](../qualities/reliable-quality.md) |
 | Good Craftsmanship [Hand Cannon](../weapons/hand-cannon.md) | 35m | S/–/– | 1d10+6 I | 2 | 5 | 2 Full | — |
-| Good Craftsmanship Chain Sword | — | — | 1d10+6 R | 2 | — | — | Tearing, Balanced |
+| Good Craftsmanship Chain Sword | — | — | 1d10+6 R | 2 | — | — | [Tearing](../qualities/tearing-quality.md), [Balanced](../qualities/balanced-quality.md) |
 
 _Source: RT Warpstorm 2: Citadel of Skulls, p. 57_
 

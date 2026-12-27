@@ -42,7 +42,7 @@ sources:
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| Claws | Melee | 1d10+10 (I) | 2 | Crippling (3) |
+| Claws | Melee | 1d10+10 (I) | 2 | [Crippling](../qualities/crippling-quality.md) (3) |
 
 ### Special rules
 

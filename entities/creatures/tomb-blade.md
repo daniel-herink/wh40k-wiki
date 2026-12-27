@@ -3,7 +3,7 @@ title: "Tomb Blade"
 slug: tomb-blade
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [creature, necrons, line-bc]
 sources:
@@ -42,9 +42,9 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| Twin-linked Tesla Carbine | Basic | 75m | S/–/– | 2d10+3 E | 3 | — | — | Shocking, Special, Twin-linked |
-| Twin-Linked Gauss Blaster | Basic | 100m | S/4/– | 2d10 E | 5 | — | — | Gauss, Twinlinked |
-| [Particle Beamer](../weapons/particle-beamer.md) | Heavy | 70m | S/–/– | 3d10+8 X | 5 | — | — | Blast (4), Concussive (3), Reliable |
+| Twin-linked Tesla Carbine | Basic | 75m | S/–/– | 2d10+3 E | 3 | — | — | [Shocking](../qualities/shocking-quality.md), Special, [Twin-linked](../qualities/twin-linked-quality.md) |
+| Twin-Linked Gauss Blaster | Basic | 100m | S/4/– | 2d10 E | 5 | — | — | [Gauss](../qualities/gauss-quality.md), [Twinlinked](../qualities/twin-linked-quality.md) |
+| [Particle Beamer](../weapons/particle-beamer.md) | Heavy | 70m | S/–/– | 3d10+8 X | 5 | — | — | [Blast](../qualities/blast-quality.md) (4), [Concussive](../qualities/concussive-quality.md) (3), [Reliable](../qualities/reliable-quality.md) |
 
 ### Special rules
 

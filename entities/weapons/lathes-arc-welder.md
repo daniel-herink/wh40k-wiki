@@ -3,7 +3,7 @@ title: "Lathes Arc-Welder"
 slug: lathes-arc-welder
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -17,7 +17,7 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|
-| DH1 The Lathe Worlds | 63 | official | Melee | — | 1d10+5†E | 10 | Unwieldy | 2 kg | 1,700 | Very Rare |
+| DH1 The Lathe Worlds | 63 | official | Melee | — | 1d10+5†E | 10 | [Unwieldy](../qualities/unwieldy-quality.md) | 2 kg | 1,700 | Very Rare |
 
 ## Description
 

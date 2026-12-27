@@ -37,8 +37,8 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| Warp-Infused Panoptic Automata Pistol | — | 35m | S/2/– | 1d10+3 I | — | — | — | Reliable, Warp Weapon |
-| Tainted Omnissian Axe | Melee | — | — | 2d10+9 E | — | — | — | Power Field, Unwieldy, Warp Weapon |
+| Warp-Infused Panoptic Automata Pistol | — | 35m | S/2/– | 1d10+3 I | — | — | — | [Reliable](../qualities/reliable-quality.md), [Warp Weapon](../qualities/warp-weapon-quality.md) |
+| Tainted Omnissian Axe | Melee | — | — | 2d10+9 E | — | — | — | [Power Field](../qualities/power-field-quality.md), [Unwieldy](../qualities/unwieldy-quality.md), [Warp Weapon](../qualities/warp-weapon-quality.md) |
 
 _Source: DH1 The Lathe Worlds, p. 101_
 

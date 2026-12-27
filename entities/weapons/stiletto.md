@@ -3,7 +3,7 @@ title: "Stiletto"
 slug: stiletto
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -17,7 +17,7 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|
-| DH1 The Inquisitor's Handbook | 100 | official | Melee | — | 1d5–1 R | 2 | Fast, Primitive | 0.2 kg | 25 | Uncommon |
+| DH1 The Inquisitor's Handbook | 100 | official | Melee | — | 1d5–1 R | 2 | [Fast](../qualities/fast-quality.md), [Primitive](../qualities/primitive-quality.md) | 0.2 kg | 25 | Uncommon |
 
 ## Description
 

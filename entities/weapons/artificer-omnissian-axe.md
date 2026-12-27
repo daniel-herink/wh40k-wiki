@@ -3,7 +3,7 @@ title: "Artificer Omnissian Axe"
 slug: artificer-omnissian-axe
 type: weapon
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dw]
 tags: [weapon, line-dw]
 sources:
@@ -17,7 +17,7 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Dam | Pen | Special | Wt | Req | Renown |
 |---|---|---|---|---|---|---|---|---|---|
-| DW First Founding | 100 | official | Melee | 1d10+9 E | 7 | Power Field, Unbalanced | 10 kg | 25 | Distinguished |
+| DW First Founding | 100 | official | Melee | 1d10+9 E | 7 | [Power Field](../qualities/power-field-quality.md), [Unbalanced](../qualities/unbalanced-quality.md) | 10 kg | 25 | Distinguished |
 
 ## Description
 

@@ -47,10 +47,10 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Special |
 |---|---|---|---|---|---|---|
-| Legion Dreadnought Close Combat Weapon | — | — | 2d10+24 E | 6 | — | Power Field |
-| Auxiliary Chainfist | — | — | 2d10+28 E | 10 | — | Power Field, Tearing |
-| Legion Storm Bolter | 100m | S/2/4 | 2d10+5 X | 5 | 200 | Storm |
-| Legion Dreadnought Plasma Cannon | 150m | S/–/– | 2d10+11 E | 10 | 30 | Maximal |
+| Legion Dreadnought Close Combat Weapon | — | — | 2d10+24 E | 6 | — | [Power Field](../qualities/power-field-quality.md) |
+| Auxiliary Chainfist | — | — | 2d10+28 E | 10 | — | [Power Field](../qualities/power-field-quality.md), [Tearing](../qualities/tearing-quality.md) |
+| Legion Storm Bolter | 100m | S/2/4 | 2d10+5 X | 5 | 200 | [Storm](../qualities/storm-quality.md) |
+| Legion Dreadnought Plasma Cannon | 150m | S/–/– | 2d10+11 E | 10 | 30 | [Maximal](../qualities/maximal-quality.md) |
 
 #### Special rules
 
@@ -84,17 +84,17 @@ _Source: DW Rising Tempest, p. 136_
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Special |
 |---|---|---|---|---|---|---|---|
-| Basic Melee Attack | Melee | — | — | 1d10+14 I | 0 | — | Unwieldy |
-| Dreadnought Close Combat Weapon † | Melee | — | — | 2d10+24 E | 6 | — | Power Field |
-| Dreadnought Chainfist † | Melee | — | — | 2d10+22 R | 8 | — | Tearing |
+| Basic Melee Attack | Melee | — | — | 1d10+14 I | 0 | — | [Unwieldy](../qualities/unwieldy-quality.md) |
+| Dreadnought Close Combat Weapon † | Melee | — | — | 2d10+24 E | 6 | — | [Power Field](../qualities/power-field-quality.md) |
+| Dreadnought Chainfist † | Melee | — | — | 2d10+22 R | 8 | — | [Tearing](../qualities/tearing-quality.md) |
 | [Astartes Storm Bolter](../weapons/astartes-storm-bolter.md) †† | Basic | 100m | S/2/4 | 2d10+5 X | 5 | 200 | — |
-| [Astartes Heavy Flamer](../weapons/astartes-heavy-flamer.md) †† | Heavy | 30m | S/–/– | 2d10+6 E | 6 | 20 | Flame |
-| [Twin-linked Heavy Bolters](../weapons/heavy-bolter.md) †† | Heavy | 150m | –/–/10 | 2d10+10 X | 6 | 400 | Tearing, Twin-linked |
-| [Twin-linked Autocannons](../weapons/autocannon.md) †† | Heavy | 300m | S/2/5 | 4d10+5 I | 4 | 200 | Twin-linked |
-| [Twin-linked Lascannons](../weapons/lascannon.md) †† | Heavy | 300m | S/–/– | 6d10+10 E | 10 | 30 | Twin-linked |
-| [Plasma Cannon](../weapons/plasma-cannon.md) †† | Heavy | 150m | S/–/– | 2d10+11 E | 10 | 30 | Blast (1), May be fired on Maximal Setting |
+| [Astartes Heavy Flamer](../weapons/astartes-heavy-flamer.md) †† | Heavy | 30m | S/–/– | 2d10+6 E | 6 | 20 | [Flame](../qualities/flame-quality.md) |
+| [Twin-linked Heavy Bolters](../weapons/heavy-bolter.md) †† | Heavy | 150m | –/–/10 | 2d10+10 X | 6 | 400 | [Tearing](../qualities/tearing-quality.md), [Twin-linked](../qualities/twin-linked-quality.md) |
+| [Twin-linked Autocannons](../weapons/autocannon.md) †† | Heavy | 300m | S/2/5 | 4d10+5 I | 4 | 200 | [Twin-linked](../qualities/twin-linked-quality.md) |
+| [Twin-linked Lascannons](../weapons/lascannon.md) †† | Heavy | 300m | S/–/– | 6d10+10 E | 10 | 30 | [Twin-linked](../qualities/twin-linked-quality.md) |
+| [Plasma Cannon](../weapons/plasma-cannon.md) †† | Heavy | 150m | S/–/– | 2d10+11 E | 10 | 30 | [Blast](../qualities/blast-quality.md) (1), May be fired on Maximal Setting |
 | [Missile Launcher](../weapons/missile-launcher.md) †† | Heavy | 250m | S/–/– | — | — | — | may fire any missiles found on DEATHWATCH page 150 |
-| [Multi-melta](../weapons/multi-melta.md) †† | Heavy | 60m | S/–/– | 4d10+6 E | 13 | 30 | Blast (1) |
+| [Multi-melta](../weapons/multi-melta.md) †† | Heavy | 60m | S/–/– | 4d10+6 E | 13 | 30 | [Blast](../qualities/blast-quality.md) (1) |
 
 † A Dreadnought may equip its left and right arms with any of the following options.
 

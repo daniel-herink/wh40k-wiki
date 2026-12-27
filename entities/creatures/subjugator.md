@@ -3,7 +3,7 @@ title: "Subjugator"
 slug: subjugator
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [creature, daemons-of-slaanesh, line-bc]
 sources:
@@ -38,8 +38,8 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Special |
 |---|---|---|---|---|---|---|---|
-| Hellslicer claws | Melee | — | — | 3d10+11 R | 4 | — | Razor Sharp, Tearing |
-| tormentor cannon | Heavy | 180m | S/5/10 | 2d10+6 E | 2 | — | Proven [3], Recharge, Reliable, Throes of Anguish |
+| Hellslicer claws | Melee | — | — | 3d10+11 R | 4 | — | [Razor Sharp](../qualities/razor-sharp-quality.md), [Tearing](../qualities/tearing-quality.md) |
+| tormentor cannon | Heavy | 180m | S/5/10 | 2d10+6 E | 2 | — | [Proven](../qualities/proven-quality.md) [3], [Recharge](../qualities/recharge-quality.md), [Reliable](../qualities/reliable-quality.md), Throes of Anguish |
 
 ### Special rules
 

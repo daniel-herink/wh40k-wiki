@@ -3,7 +3,7 @@ title: "Forgefiend"
 slug: forgefiend
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [rt, ow]
 tags: [creature, daemons-unaligned, line-rt, line-ow]
 sources:
@@ -40,10 +40,10 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| reaper autocannons | Heavy | 300m | S/4/– | 3d10+8 I | 6 | — | — | Reliable, Twin-Linked |
-| [assault cannons](../weapons/assault-cannon.md) | Heavy | 150m | –/–/10 | 2d10+10 I | 6 | — | — | Tearing |
-| ectoplasma cannons | Heavy | — | S/3/– | 1d10+9 E | 6 | — | — | Maximal, Overheat, Warp Weapon |
-| claws and fangs | Melee | — | — | 1d10+12 R | 3 | — | — | Tearing |
+| reaper autocannons | Heavy | 300m | S/4/– | 3d10+8 I | 6 | — | — | [Reliable](../qualities/reliable-quality.md), [Twin-Linked](../qualities/twin-linked-quality.md) |
+| [assault cannons](../weapons/assault-cannon.md) | Heavy | 150m | –/–/10 | 2d10+10 I | 6 | — | — | [Tearing](../qualities/tearing-quality.md) |
+| ectoplasma cannons | Heavy | — | S/3/– | 1d10+9 E | 6 | — | — | [Maximal](../qualities/maximal-quality.md), [Overheat](../qualities/overheats-quality.md), [Warp Weapon](../qualities/warp-weapon-quality.md) |
+| claws and fangs | Melee | — | — | 1d10+12 R | 3 | — | — | [Tearing](../qualities/tearing-quality.md) |
 
 _Source: RT Twilight Crusade, p. 111_
 
@@ -85,9 +85,9 @@ The same engine or mount under the rules for vehicles.
 
 | Weapon | Facing | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|---|
-| Hades autocannons † | Front/Side | — | 200m | –/–/10 | 3d8+10 I | 6 | — | — | Proven [2] |
-| Ectoplasma cannons † | Front/Side | — | 80m | S/–/– | 3d10+8 E | 8 | — | — | Blast [4]. Maximal, Overheat, Warp Weapon |
-| Claws and fangs | — | Melee | — | — | 1d10+12 R | 3 | — | — | Tearing, Natural Weapons |
+| Hades autocannons † | Front/Side | — | 200m | –/–/10 | 3d8+10 I | 6 | — | — | [Proven](../qualities/proven-quality.md) [2] |
+| Ectoplasma cannons † | Front/Side | — | 80m | S/–/– | 3d10+8 E | 8 | — | — | [Blast](../qualities/blast-quality.md) [4]. [Maximal](../qualities/maximal-quality.md), [Overheat](../qualities/overheats-quality.md), [Warp Weapon](../qualities/warp-weapon-quality.md) |
+| Claws and fangs | — | Melee | — | — | 1d10+12 R | 3 | — | — | [Tearing](../qualities/tearing-quality.md), Natural Weapons |
 
 † One of the weapons joined by “or”.
 
@@ -129,10 +129,10 @@ _Source: OW No Surrender, p. 143–144_
 
 | Weapon | Facing | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|---|
-| [Reaper autocannons](../weapons/reaper-autocannon.md) † | Front/Side | — | 300m | S/4/– | 3d10+8 I | 6 | — | — | Reliable, Twin-Linked |
-| [Assault cannons](../weapons/assault-cannon.md) † | Front/Side | — | 150m | –/–/10 | 2d10+10 I | 6 | — | — | Tearing |
-| Ectoplasma guns † | Front/Side | — | 35m | S/3/– | 1d10+9 E | 6 | — | — | Maximal, Overheat, Warp Weapon |
-| Claws and fangs | — | Melee | — | — | 1d10+12 R | 3 | — | — | Tearing, Natural Weapons |
+| [Reaper autocannons](../weapons/reaper-autocannon.md) † | Front/Side | — | 300m | S/4/– | 3d10+8 I | 6 | — | — | [Reliable](../qualities/reliable-quality.md), [Twin-Linked](../qualities/twin-linked-quality.md) |
+| [Assault cannons](../weapons/assault-cannon.md) † | Front/Side | — | 150m | –/–/10 | 2d10+10 I | 6 | — | — | [Tearing](../qualities/tearing-quality.md) |
+| Ectoplasma guns † | Front/Side | — | 35m | S/3/– | 1d10+9 E | 6 | — | — | [Maximal](../qualities/maximal-quality.md), [Overheat](../qualities/overheats-quality.md), [Warp Weapon](../qualities/warp-weapon-quality.md) |
+| Claws and fangs | — | Melee | — | — | 1d10+12 R | 3 | — | — | [Tearing](../qualities/tearing-quality.md), Natural Weapons |
 
 † One of the weapons joined by “or”.
 

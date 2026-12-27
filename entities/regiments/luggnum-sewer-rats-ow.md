@@ -3,7 +3,7 @@ title: "Luggnum Sewer Rats (OW)"
 slug: luggnum-sewer-rats-ow
 type: ow-regiment
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [ow]
 tags: [regiment, line-ow]
 sources:
@@ -25,7 +25,7 @@ Only War [regiment](regiments.md). The rules are those of the Luggnum 3rd Light 
 
 **Wounds:** –1
 
-**Standard Regimental Kit:** One lascarbine and four charge packs, one Good Craftsmanship sword, one knife, preysense goggles, one flak coat and flak kilt, two frag grenades, two smoke grenades, uniform consisting of a bloused shirt and sturdy breeches, poor weather gear, bandolier, rucksack, one set of basic tools, one mess kit and water canteen, one blanket and sleep bag, one rechargeable lamp pack, one grooming kit, one set of ident coins, copy of the Imperial Infantryman’s Uplifting Primer, two weeks’ supply of combat sustenance rations.
+**Standard Regimental Kit:** One lascarbine and four charge packs, one [Good Craftsmanship](../qualities/craftsmanship.md) sword, one knife, preysense goggles, one flak coat and flak kilt, two frag grenades, two smoke grenades, uniform consisting of a bloused shirt and sturdy breeches, poor weather gear, bandolier, rucksack, one set of basic tools, one mess kit and water canteen, one blanket and sleep bag, one rechargeable lamp pack, one grooming kit, one set of ident coins, copy of the Imperial Infantryman’s Uplifting Primer, two weeks’ supply of combat sustenance rations.
 
 **Favoured Weapons:** Heavy bolter, meltagun
 
@@ -59,7 +59,7 @@ Each Guardsman raised from Luggnum is equipped with a flak kilt. This uncommon a
 
 ### Clan Sword
 
-Every true Luggnum family, no matter how high or how lowly, possesses a clan sword that is passed down through the generations. No true son or daughter of Luggnum would part with this clan sword; given the choice between selling this hereditary blade or starving to death, any would gladly starve. Most of these swords are centuries, if not millennia old, and crafted according to the highest standards. Clan swords are usually Good Craftsmanship swords, and are often engraved with a family crest or motto. Traditionally, the sword is bestowed on the eldest son or daughter of a family. Should the sword’s bearer fall on the field of battle, it is the responsibility of his squad mates to retrieve the blade and return it to his family.
+Every true Luggnum family, no matter how high or how lowly, possesses a clan sword that is passed down through the generations. No true son or daughter of Luggnum would part with this clan sword; given the choice between selling this hereditary blade or starving to death, any would gladly starve. Most of these swords are centuries, if not millennia old, and crafted according to the highest standards. Clan swords are usually [Good Craftsmanship](../qualities/craftsmanship.md) swords, and are often engraved with a family crest or motto. Traditionally, the sword is bestowed on the eldest son or daughter of a family. Should the sword’s bearer fall on the field of battle, it is the responsibility of his squad mates to retrieve the blade and return it to his family.
 
 ### Luggnum Sewer Rats in the Spinward Front
 

@@ -3,7 +3,7 @@ title: "Prisoner"
 slug: prisoner
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [creature, outlaws-and-renegades, line-bc]
 sources:
@@ -43,7 +43,7 @@ sources:
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
 | Unarmed | 1d5 I | 0 | counts as unarmed |
-| sharpened entrenching tool | 1d10+3 | 0 | Primitive [8] |
+| sharpened entrenching tool | 1d10+3 | 0 | [Primitive](../qualities/primitive-quality.md) [8] |
 
 _Source: BC Hand of Corruption, p. 132_
 

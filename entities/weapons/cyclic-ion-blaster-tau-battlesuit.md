@@ -19,8 +19,8 @@ class: ["Crisis", "Heavy"]
 
 | Source | Page | Authority | Mode | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT Tau Character Guide (as “Cyclic Ion Blaster”) | 36 | official | — | Heavy | 50m | S/3/6 | 2d10+5 E | 6 | 100 | 2 Full | Overcharge (4) | 25 kg | Near Unique |
-| RT Fear and Loathing 1.5.2 (as “Cyclic Ion Blaster”) | 81 | fan | – | Crisis | 90m | S/3/- | 3d10+8X | 6 | — | — | Overcharge | — | Near Unique |
+| RT Tau Character Guide (as “Cyclic Ion Blaster”) | 36 | official | — | Heavy | 50m | S/3/6 | 2d10+5 E | 6 | 100 | 2 Full | [Overcharge](../qualities/overcharge-quality.md) (4) | 25 kg | Near Unique |
+| RT Fear and Loathing 1.5.2 (as “Cyclic Ion Blaster”) | 81 | fan | – | Crisis | 90m | S/3/- | 3d10+8X | 6 | — | — | [Overcharge](../qualities/overcharge-quality.md) | — | Near Unique |
 
 ## Mounted on
 

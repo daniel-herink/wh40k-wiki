@@ -3,7 +3,7 @@ title: "Silver Shield"
 slug: silver-shield
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh2]
 tags: [weapon, line-dh2]
 sources:
@@ -17,7 +17,7 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH2 Enemies Without | 46 | official | Melee | – | – | 1d5+1 I | 1 | – | – | Defensive | 5 kg | Extremely Rare |
+| DH2 Enemies Without | 46 | official | Melee | – | – | 1d5+1 I | 1 | – | – | [Defensive](../qualities/defensive-quality.md) | 5 kg | Extremely Rare |
 
 ## Description
 

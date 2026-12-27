@@ -3,7 +3,7 @@ title: "Khoren\u2019shai"
 slug: khorenshai
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [npc, dark-eldar, line-dw]
 sources:
@@ -37,7 +37,7 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Jaws | 1d10+8 R | 5 | Razor Sharp, Tearing |
+| Jaws | 1d10+8 R | 5 | [Razor Sharp](../qualities/razor-sharp-quality.md), [Tearing](../qualities/tearing-quality.md) |
 
 _Source: DW The Outer Reach, p. 65_
 

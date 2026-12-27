@@ -3,7 +3,7 @@ title: "Doom Siren"
 slug: doom-siren
 type: weapon
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dw, bc]
 tags: [weapon, line-dw, line-bc]
 sources:
@@ -19,8 +19,8 @@ class: ["Basic"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DW Mark of the Xenos | 127 | official | Basic | 30m | S/–/– | 1d10+12 E | 9 | — | — | Flame†† | — | — |
-| BC Core Rulebook (as “Noise Marine Doom Siren”) | 162 | official | Basic | 30m | S/–/– | 1d10+12 E | 9 | — | — | Spray | 18 kg | Extremely Rare |
+| DW Mark of the Xenos | 127 | official | Basic | 30m | S/–/– | 1d10+12 E | 9 | — | — | [Flame](../qualities/flame-quality.md)†† | — | — |
+| BC Core Rulebook (as “Noise Marine Doom Siren”) | 162 | official | Basic | 30m | S/–/– | 1d10+12 E | 9 | — | — | [Spray](../qualities/spray-quality.md) | 18 kg | Extremely Rare |
 
 ## Description
 
@@ -40,4 +40,4 @@ _Source: BC Core Rulebook, p. 161_
 
 ## Table notes
 
-- †† This weapon follows the rules for the Flame special quality except that it does not set targets on fire. (DW Mark of the Xenos, p. 127)
+- †† This weapon follows the rules for the [Flame](../qualities/flame-quality.md) special quality except that it does not set targets on fire. (DW Mark of the Xenos, p. 127)

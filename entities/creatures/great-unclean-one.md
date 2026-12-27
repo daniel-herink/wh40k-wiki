@@ -49,8 +49,8 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Tooth and Nail | 1d10+21 R | 2 | Felling (2), Toxic |
-| Plague Blade | 2d10+21 R | 6 | Felling (2), Toxic |
+| Tooth and Nail | 1d10+21 R | 2 | [Felling](../qualities/felling-quality.md) (2), [Toxic](../qualities/toxic-quality.md) |
+| Plague Blade | 2d10+21 R | 6 | [Felling](../qualities/felling-quality.md) (2), [Toxic](../qualities/toxic-quality.md) |
 
 #### Special rules
 
@@ -110,7 +110,7 @@ _Source: DW Mark of the Xenos, p. 103–104_
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Giant Plaguesword | 2d10+12 E | 4 | Balanced, Toxic [4] |
+| Giant Plaguesword | 2d10+12 E | 4 | [Balanced](../qualities/balanced-quality.md), [Toxic](../qualities/toxic-quality.md) [4] |
 
 #### Special rules
 
@@ -159,13 +159,13 @@ _Source: BC Core Rulebook, p. 358_
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| Great Plague Sword | Melee | 2d10+17 (R) | 6 | Corrosive, Power Field, Toxic (4) |
+| Great Plague Sword | Melee | 2d10+17 (R) | 6 | [Corrosive](../qualities/corrosive-quality.md), [Power Field](../qualities/power-field-quality.md), [Toxic](../qualities/toxic-quality.md) (4) |
 
 #### Special rules
 
 **Nurglings!:** A Great Unclean One is always covered with Nurglings, who grow and caper amidst the folds of rotting flesh that cover its body. Once per encounter, as a Full Action a Great Unclean One can release 1d5 Nurglings (see page 416 of the Dark Heresy Core Rulebook) to further spread the Grandfather’s blessings. These lesser Daemons fight together as a group starting in the following round.
 
-**Embodiment of Decay:** Proximity to a Great Unclean One’s unnatural corpulence can rust and degrade even the strongest materials. While within 20 metres of this Greater Daemon, all equipment, weaponry, and armour functions as though it were of Poor craftsmanship, regardless of its actual craftsmanship or even if it has the Sanctified quality.
+**Embodiment of Decay:** Proximity to a Great Unclean One’s unnatural corpulence can rust and degrade even the strongest materials. While within 20 metres of this Greater Daemon, all equipment, weaponry, and armour functions as though it were of [Poor craftsmanship](../qualities/craftsmanship.md), regardless of its actual craftsmanship or even if it has the [Sanctified](../qualities/sanctified-quality.md) quality.
 
 _Source: DH2 Enemies Beyond, p. 120_
 

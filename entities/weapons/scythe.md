@@ -3,7 +3,7 @@ title: "Scythe"
 slug: scythe
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh1, bc]
 tags: [weapon, line-dh1, line-bc]
 sources:
@@ -18,8 +18,8 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|
-| DH1 The Inquisitor's Handbook | 100 | official | Melee | — | 1d10+2 R | 0 | Primitive, Unwieldy | 5 kg | 12 | Uncommon |
-| BC Core Rulebook | 166 | official | Melee | — | 1d10+4 R | 3 | Unbalanced, Felling (1) | 6 kg | — | Common |
+| DH1 The Inquisitor's Handbook | 100 | official | Melee | — | 1d10+2 R | 0 | [Primitive](../qualities/primitive-quality.md), [Unwieldy](../qualities/unwieldy-quality.md) | 5 kg | 12 | Uncommon |
+| BC Core Rulebook | 166 | official | Melee | — | 1d10+4 R | 3 | [Unbalanced](../qualities/unbalanced-quality.md), [Felling](../qualities/felling-quality.md) (1) | 6 kg | — | Common |
 
 ## Description
 

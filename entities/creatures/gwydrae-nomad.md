@@ -39,7 +39,7 @@ sources:
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
 | [Autogun](../weapons/autogun.md) | Basic | 100m | S/3/10 | 1d10+3 (I) | 0 | 30 | 1 Full | — |
-| Xenos Knife | Melee | — | — | 1d10+3 (R) | 0 | — | — | Felling (1) |
+| Xenos Knife | Melee | — | — | 1d10+3 (R) | 0 | — | — | [Felling](../qualities/felling-quality.md) (1) |
 
 ### Special rules
 

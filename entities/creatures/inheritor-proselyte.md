@@ -42,7 +42,7 @@ sources:
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
 | [Autopistol](../weapons/autopistol.md) | Pistol | 30m | S/–/6 | 1d10+2 (I) | 0 | 18 | 1 Full | — |
-| Ritual Knife | Melee | — | — | 1d10+4 (I) | 0 | 30 | 1 ful | Toxic (0) |
+| Ritual Knife | Melee | — | — | 1d10+4 (I) | 0 | 30 | 1 ful | [Toxic](../qualities/toxic-quality.md) (0) |
 
 ### Special rules
 

@@ -3,7 +3,7 @@ title: "Devourer Lash"
 slug: devourer-lash
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [bc]
 tags: [weapon, line-bc]
 sources:
@@ -17,7 +17,7 @@ class: ["Heavy"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Special |
 |---|---|---|---|---|---|---|---|---|
-| BC Tome of Decay | 56 | official | Heavy | 35m | S/–/– | 1d10 I | 0 | Accurate, Blast (3), Corrosive, Hallucinogenic (3), Haywire (3), Tearing |
+| BC Tome of Decay | 56 | official | Heavy | 35m | S/–/– | 1d10 I | 0 | [Accurate](../qualities/accurate-quality.md), [Blast](../qualities/blast-quality.md) (3), [Corrosive](../qualities/corrosive-quality.md), [Hallucinogenic](../qualities/hallucinogenic-quality.md) (3), [Haywire](../qualities/haywire-quality.md) (3), [Tearing](../qualities/tearing-quality.md) |
 
 ## Description
 

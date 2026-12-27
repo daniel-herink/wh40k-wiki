@@ -35,12 +35,12 @@ aliases: ["Heavy Flamer (Locke)"]
 
 | Source | Page | Authority | Mode | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 Blood of Martyrs | 115 | official | — | Heavy | 30m | S/—/— | 2d10+4 E | 4 | 10 | 2 Full | Flame | 45 kg | 1,000 | Rare |
-| DH1 The Inquisitor's Handbook | 178 | official | — | Heavy | 30m | S/–/– | 2d10+4 E | 4 | 10 | 2 Full | Flame | 45 kg | 1,000 | Rare |
-| BC Core Rulebook | 156 | official | — | Heavy | 30m | S/–/– | 1d10+8E | 5 | 10 | 2 Full | Flame, Spray | 20 kg | — | Rare |
-| OW Core Rulebook | 176 | official | — | Heavy | 30m | S/–/– | 1d10+5 E | 4 | 10 | 2 Full | Flame, Spray | 45 kg | — | Rare |
-| DH2 Core Rulebook | 153 | official | — | Heavy | 30m | S/–/– | 1d10+5 E | 4 | 10 | 2 Full | Flame, Spray | 45 kg | — | Rare |
-| RT The Fringe is Yours | 95 | fan | – | Heavy | 30m | S/-/- | 1d10+8E | 5 | — | — | Flame, Spray | — | — | Rare |
+| DH1 Blood of Martyrs | 115 | official | — | Heavy | 30m | S/—/— | 2d10+4 E | 4 | 10 | 2 Full | [Flame](../qualities/flame-quality.md) | 45 kg | 1,000 | Rare |
+| DH1 The Inquisitor's Handbook | 178 | official | — | Heavy | 30m | S/–/– | 2d10+4 E | 4 | 10 | 2 Full | [Flame](../qualities/flame-quality.md) | 45 kg | 1,000 | Rare |
+| BC Core Rulebook | 156 | official | — | Heavy | 30m | S/–/– | 1d10+8E | 5 | 10 | 2 Full | [Flame](../qualities/flame-quality.md), [Spray](../qualities/spray-quality.md) | 20 kg | — | Rare |
+| OW Core Rulebook | 176 | official | — | Heavy | 30m | S/–/– | 1d10+5 E | 4 | 10 | 2 Full | [Flame](../qualities/flame-quality.md), [Spray](../qualities/spray-quality.md) | 45 kg | — | Rare |
+| DH2 Core Rulebook | 153 | official | — | Heavy | 30m | S/–/– | 1d10+5 E | 4 | 10 | 2 Full | [Flame](../qualities/flame-quality.md), [Spray](../qualities/spray-quality.md) | 45 kg | — | Rare |
+| RT The Fringe is Yours | 95 | fan | – | Heavy | 30m | S/-/- | 1d10+8E | 5 | — | — | [Flame](../qualities/flame-quality.md), [Spray](../qualities/spray-quality.md) | — | — | Rare |
 
 ### Description
 
@@ -76,4 +76,4 @@ _Source: RT The Fringe is Yours, p. 97 (fan)_
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT Core Rulebook | 119 | official | Heavy | 30m | S/–/– | 2d10+4 E | 4 | 10 | 2 Full | Flame | 20 kg | Rare |
+| RT Core Rulebook | 119 | official | Heavy | 30m | S/–/– | 2d10+4 E | 4 | 10 | 2 Full | [Flame](../qualities/flame-quality.md) | 20 kg | Rare |

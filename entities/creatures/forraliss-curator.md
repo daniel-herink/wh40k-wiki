@@ -41,7 +41,7 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| Concealed [Laspistol](../weapons/laspistol.md) | Pistol | 30m | S/2/– | 1d10+2 (E) | 0 | 30 | Half | Concealed, Reliable |
+| Concealed [Laspistol](../weapons/laspistol.md) | Pistol | 30m | S/2/– | 1d10+2 (E) | 0 | 30 | Half | Concealed, [Reliable](../qualities/reliable-quality.md) |
 
 ### Special rules
 

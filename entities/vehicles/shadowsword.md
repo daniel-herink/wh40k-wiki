@@ -36,17 +36,17 @@ sources:
 
 | Weapon | Mounting | Facing | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|---|
-| [Volcano cannon](../weapons/volcano-cannon.md) | Fixed | Front | 3000m | S/6/– | 3d10+8 I | 6 | 120 | 2 Full | Reliable, Twin-Linked |
-| [Twin-linked heavy bolter](../weapons/heavy-bolter.md) | Fixed | Front | 150m | –/–/6 | 1d10+8 X | 5 | 60 | Full | Tearing, Twin-Linked |
-| [Twin-linked heavy bolters](../weapons/heavy-bolter.md) | Sponson | Left/ Right | 150m | –/–/6 | 1d10+8 X | 5 | 60 | Full | Tearing, Twin-Linked |
-| [Lascannons](../weapons/lascannon.md) | Turret | — | 300m | S/–/– | 5d10+10 E | 10 | 30 | 2 Full | Proven [3] |
+| [Volcano cannon](../weapons/volcano-cannon.md) | Fixed | Front | 3000m | S/6/– | 3d10+8 I | 6 | 120 | 2 Full | [Reliable](../qualities/reliable-quality.md), [Twin-Linked](../qualities/twin-linked-quality.md) |
+| [Twin-linked heavy bolter](../weapons/heavy-bolter.md) | Fixed | Front | 150m | –/–/6 | 1d10+8 X | 5 | 60 | Full | [Tearing](../qualities/tearing-quality.md), [Twin-Linked](../qualities/twin-linked-quality.md) |
+| [Twin-linked heavy bolters](../weapons/heavy-bolter.md) | Sponson | Left/ Right | 150m | –/–/6 | 1d10+8 X | 5 | 60 | Full | [Tearing](../qualities/tearing-quality.md), [Twin-Linked](../qualities/twin-linked-quality.md) |
+| [Lascannons](../weapons/lascannon.md) | Turret | — | 300m | S/–/– | 5d10+10 E | 10 | 30 | 2 Full | [Proven](../qualities/proven-quality.md) [3] |
 
 ### Options
 
 | Weapon | Mounting | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
 | [Heavy stubber](../weapons/heavy-stubber.md) † | Pintle | 100m | –/–/8 | 1d10+4 I | 3 | 75 | 2 Full | — |
-| [Storm bolter](../weapons/storm-bolter.md) † | Pintle | 90m | S/2/4 | 1d10+5 X | 4 | 60 | Full | Storm, Tearing |
+| [Storm bolter](../weapons/storm-bolter.md) † | Pintle | 90m | S/2/4 | 1d10+5 X | 4 | 60 | Full | [Storm](../qualities/storm-quality.md), [Tearing](../qualities/tearing-quality.md) |
 
 † The Shadowsword may take one pintle-mounted weapon mounted atop the vehicle (choose one of the following).
 

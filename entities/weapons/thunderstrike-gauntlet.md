@@ -3,7 +3,7 @@ title: "Thunderstrike Gauntlet"
 slug: thunderstrike-gauntlet
 type: weapon
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt]
 tags: [weapon, line-rt, fan-made]
 authority: fan
@@ -20,7 +20,7 @@ class: ["Knight"]
 
 | Source | Page | Authority | Mode | Class | Range | RoF | Dam | Pen | Special | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|
-| RT The Fringe is Yours | 95 | fan | – | Knight | Melee | – | 7d10E | 20 | Unwieldy, Power Field, Hurl | Near Unique |
+| RT The Fringe is Yours | 95 | fan | – | Knight | Melee | – | 7d10E | 20 | [Unwieldy](../qualities/unwieldy-quality.md), [Power Field](../qualities/power-field-quality.md), Hurl | Near Unique |
 
 ## Description
 

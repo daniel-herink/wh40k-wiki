@@ -3,7 +3,7 @@ title: "Native Warrior"
 slug: native-warrior
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [creature, people-of-the-imperium, line-dw]
 sources:
@@ -36,8 +36,8 @@ sources:
 
 | Weapon | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|
-| [Primitive weapons](../weapons/primitive-weapons.md) | 1d10+3 R | 0 | — | — | Primitive |
-| [bow](../weapons/bow.md) | 1d10+2 R | 0 | 1 | half | Primitive, Reliable |
+| [Primitive weapons](../weapons/primitive-weapons.md) | 1d10+3 R | 0 | — | — | [Primitive](../qualities/primitive-quality.md) |
+| [bow](../weapons/bow.md) | 1d10+2 R | 0 | 1 | half | [Primitive](../qualities/primitive-quality.md), [Reliable](../qualities/reliable-quality.md) |
 
 _Source: DW The Jericho Reach, p. 237_
 

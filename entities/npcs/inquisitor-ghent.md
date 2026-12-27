@@ -39,9 +39,9 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Bolt Pistol](../weapons/bolt-pistol.md) | Pistol | 30m | S/2/– | 1d10+5 X | 4 | 8 | Full | Tearing |
+| [Bolt Pistol](../weapons/bolt-pistol.md) | Pistol | 30m | S/2/– | 1d10+5 X | 4 | 8 | Full | [Tearing](../qualities/tearing-quality.md) |
 | [Inferno Pistol](../weapons/inferno-pistol.md) | — | 10m | S/–/– | 2d10+8 E | 13 | 3 | Full | Pistol [Melta] |
-| [Power Sword](../weapons/power-sword.md) | Melee | — | — | 1d10+5 E | 5 | — | — | Balanced, Powerfield |
+| [Power Sword](../weapons/power-sword.md) | Melee | — | — | 1d10+5 E | 5 | — | — | [Balanced](../qualities/balanced-quality.md), [Powerfield](../qualities/power-field-quality.md) |
 
 _Source: DW The Emperor's Chosen, p. 139_
 

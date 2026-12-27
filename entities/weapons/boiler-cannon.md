@@ -3,7 +3,7 @@ title: "Boiler Cannon"
 slug: boiler-cannon
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [bc]
 tags: [weapon, line-bc]
 sources:
@@ -17,7 +17,7 @@ class: ["Heavy"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| BC Tome of Blood | 38 | official | Heavy | 20m | S/–/– | 3d10 E | 0 | 10 | 3 Full | Primitive (7), Overheats, Spray, Toxic (3) | 30kg† | Common |
+| BC Tome of Blood | 38 | official | Heavy | 20m | S/–/– | 3d10 E | 0 | 10 | 3 Full | [Primitive](../qualities/primitive-quality.md) (7), [Overheats](../qualities/overheats-quality.md), [Spray](../qualities/spray-quality.md), [Toxic](../qualities/toxic-quality.md) (3) | 30kg† | Common |
 
 ## Description
 

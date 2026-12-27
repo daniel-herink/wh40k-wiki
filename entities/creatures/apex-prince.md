@@ -41,8 +41,8 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Plasma Pistol](../weapons/plasma-pistol.md) | Pistol | 30m | S/2/– | 1d10+8 (E) | 6 | 10 | 3 Full | Maximal, Overheats |
-| [Power Sword](../weapons/power-sword.md) | Melee | — | — | 1d10+8 (E) | 5 | — | — | Balanced, Power Field |
+| [Plasma Pistol](../weapons/plasma-pistol.md) | Pistol | 30m | S/2/– | 1d10+8 (E) | 6 | 10 | 3 Full | [Maximal](../qualities/maximal-quality.md), [Overheats](../qualities/overheats-quality.md) |
+| [Power Sword](../weapons/power-sword.md) | Melee | — | — | 1d10+8 (E) | 5 | — | — | [Balanced](../qualities/balanced-quality.md), [Power Field](../qualities/power-field-quality.md) |
 
 _Source: DH2 Core Rulebook, p. 399_
 

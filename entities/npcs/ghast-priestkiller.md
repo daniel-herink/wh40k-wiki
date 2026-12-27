@@ -38,7 +38,7 @@ sources:
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
 | [Autopistol](../weapons/autopistol.md) | 30m | S/–/6 | 1d10+2 I | 0 | 18 | Full | — |
-| [Chain Axe](../weapons/chain-axe.md) | — | — | 1d0+10 R | 2 | — | — | Tearing |
+| [Chain Axe](../weapons/chain-axe.md) | — | — | 1d0+10 R | 2 | — | — | [Tearing](../qualities/tearing-quality.md) |
 
 _Source: DH1 Haarlock's Legacy 3: Dead Stars, p. 64_
 

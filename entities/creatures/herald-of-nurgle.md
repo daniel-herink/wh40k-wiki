@@ -45,12 +45,12 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Special |
 |---|---|---|---|---|---|---|
-| Vomit Attack | Pistol | 5m | S/–/– | 1d10+2 (E) | 4 | Corrosive, Spray, Toxic (3) |
-| Virulent Plague Sword | Melee | — | — | 1d10+15 (R) | 0 | Corrosive, Toxic (2) |
+| Vomit Attack | Pistol | 5m | S/–/– | 1d10+2 (E) | 4 | [Corrosive](../qualities/corrosive-quality.md), [Spray](../qualities/spray-quality.md), [Toxic](../qualities/toxic-quality.md) (3) |
+| Virulent Plague Sword | Melee | — | — | 1d10+15 (R) | 0 | [Corrosive](../qualities/corrosive-quality.md), [Toxic](../qualities/toxic-quality.md) (2) |
 
 ### Special rules
 
-**Essence of Decay:** Mere exposure to a Herald of Nurgle’s foul presence can rust and degrade even the strongest materials. While within 20 metres of this Daemon, all equipment, weaponry, and armour functions as though it were of Poor craftsmanship, regardless of its actual craftsmanship, unless it possesses the Sanctified weapon quality. At the GM’s discretion, other items may also be immune to this rule.
+**Essence of Decay:** Mere exposure to a Herald of Nurgle’s foul presence can rust and degrade even the strongest materials. While within 20 metres of this Daemon, all equipment, weaponry, and armour functions as though it were of [Poor craftsmanship](../qualities/craftsmanship.md), regardless of its actual craftsmanship, unless it possesses the [Sanctified](../qualities/sanctified-quality.md) weapon quality. At the GM’s discretion, other items may also be immune to this rule.
 
 _Source: DH2 Enemies Beyond, p. 120_
 

@@ -3,7 +3,7 @@ title: "Anguish"
 slug: anguish
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -17,7 +17,7 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt |
 |---|---|---|---|---|---|---|---|---|
-| DH1 The Radical's Handbook | 183 | official | Melee | — | 1d10+7 R | 7 | Balanced, Sharp As Sin, Void Chill, Rend Reality† | 1.1 kg |
+| DH1 The Radical's Handbook | 183 | official | Melee | — | 1d10+7 R | 7 | [Balanced](../qualities/balanced-quality.md), Sharp As Sin, Void Chill, Rend Reality† | 1.1 kg |
 
 ## Description
 

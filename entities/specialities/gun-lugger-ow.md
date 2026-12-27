@@ -3,7 +3,7 @@ title: "Gun Lugger (OW)"
 slug: gun-lugger-ow
 type: ow-speciality
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [ow]
 tags: [speciality, advanced, line-ow]
 sources:
@@ -25,7 +25,7 @@ Only War [advanced speciality](specialities.md).
 
 **New Talents:** Either [Weapon Training](../talents/weapon-training.md) (Bolt) and Weapon Training (Las) or [Ripper Charge](../talents/ripper-charge.md)
 
-**Specialist Equipment:** Good Craftsmanship heavy bolter or Good Craftsmanship M41 multi-laser or Best Craftsmanship ripper gun, 5 frag grenades
+**Specialist Equipment:** [Good Craftsmanship](../qualities/craftsmanship.md) heavy bolter or Good Craftsmanship M41 multi-laser or Best Craftsmanship ripper gun, 5 frag grenades
 
 ## Specialist advances
 
@@ -37,7 +37,7 @@ The Gun Lugger may purchase the following Advances to enhance his own abilities 
 
 **Cost:** 300 xp
 
-The Gun Lugger can wield Heavy ranged weapons that do not have the Ogryn-Proof Quality as though he did not have the Clumsy Trait. However, whenever a ranged weapon without the Ogryn-Proof Quality the Gun Lugger is wielding Jams, the Gun Lugger breaks the weapon in his exuberance unless his Comrade is within Cohesion to calm him. A broken weapon must be repaired with a Hard (–20) Tech-Use Test that requires at least several minutes before it can be fired again.
+The Gun Lugger can wield Heavy ranged weapons that do not have the [Ogryn-Proof](../qualities/ogryn-proof-quality.md) Quality as though he did not have the Clumsy Trait. However, whenever a ranged weapon without the [Ogryn-Proof](../qualities/ogryn-proof-quality.md) Quality the Gun Lugger is wielding Jams, the Gun Lugger breaks the weapon in his exuberance unless his Comrade is within Cohesion to calm him. A broken weapon must be repaired with a Hard (–20) Tech-Use Test that requires at least several minutes before it can be fired again.
 
 ### Guiding Fire
 

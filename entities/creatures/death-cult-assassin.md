@@ -37,9 +37,9 @@ sources:
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| [Power sword](../weapons/power-sword.md) | Melee | 1d10+8 E | 5 | Balanced, Power Field |
-| blood blade | Melee | 1d10+7 R | 2 | Balanced, Tearing |
-| mono stiletto | Melee | 1d5+3 R | 2 | Balanced |
+| [Power sword](../weapons/power-sword.md) | Melee | 1d10+8 E | 5 | [Balanced](../qualities/balanced-quality.md), [Power Field](../qualities/power-field-quality.md) |
+| blood blade | Melee | 1d10+7 R | 2 | [Balanced](../qualities/balanced-quality.md), [Tearing](../qualities/tearing-quality.md) |
+| mono stiletto | Melee | 1d5+3 R | 2 | [Balanced](../qualities/balanced-quality.md) |
 
 ### Special rules
 

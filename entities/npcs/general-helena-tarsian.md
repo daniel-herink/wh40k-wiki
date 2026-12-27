@@ -3,7 +3,7 @@ title: "General Helena Tarsian"
 slug: general-helena-tarsian
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [npc, people-of-the-imperium, line-bc]
 sources:
@@ -25,7 +25,7 @@ sources:
 
 **Wounds:** 24
 
-**Armour:** Best Craftsmanship Light Carapace (All 6)
+**Armour:** [Best Craftsmanship](../qualities/craftsmanship.md) Light Carapace (All 6)
 
 **Total TB:** 3
 
@@ -41,12 +41,12 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| Best Craftsmanship [Plasma Pistol](../weapons/plasma-pistol.md) with Photosight | 40m | S/2/– | 1d10+7 E | 8 | 10 | 3 Full | Maximal, Reliable |
-| [Power Sword](../weapons/power-sword.md) | — | — | 1d10+8 E | 5 | — | — | Power Field, Balanced |
+| Best Craftsmanship [Plasma Pistol](../weapons/plasma-pistol.md) with Photosight | 40m | S/2/– | 1d10+7 E | 8 | 10 | 3 Full | [Maximal](../qualities/maximal-quality.md), [Reliable](../qualities/reliable-quality.md) |
+| [Power Sword](../weapons/power-sword.md) | — | — | 1d10+8 E | 5 | — | — | [Power Field](../qualities/power-field-quality.md), [Balanced](../qualities/balanced-quality.md) |
 
 ### Special rules
 
-**Bionics:** Good Craftsmanship Bionic Respiratory System, Good Craftsmanship Mind Impulse Unit.
+**Bionics:** [Good Craftsmanship](../qualities/craftsmanship.md) Bionic Respiratory System, Good Craftsmanship Mind Impulse Unit.
 
 **Take it Down!:** Tarsian is a Guard commander as well as bureaucrat, and can direct her soldiers’ fire to great effect. As a Half Action, Tarsain can make a Challenging (+0) Command Test to designate one target she can see to all [Imperial Guardsmen](../creatures/imperial-guardsman.md) allies in earshot. These allies gain +20 to their next Ballistic Skill Test against that target.
 

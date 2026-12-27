@@ -21,10 +21,10 @@ class: ["Basic"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT Tau Character Guide | 29 | official | Basic | 60m | S/–/3 | 2d10+2 E | 4 | 24 | Full | Gyro-Stabilised | 6 kg | Very Rare |
-| RT Into the Storm | 121 | official | Basic | 60m | S/–/3 | 2d10+2 E | 4 | 24 | Full | Gyro-Stabilised | 6 kg | Very Rare |
-| RT Twilight Crusade | 114 | official | Basic | 60m | S/–/3 | 2d10+2 E | 4 | 24 | Full | Gyro-Stabilised | 6 kg | Very Rare |
-| DW Core Rulebook | 367 | official | Basic | 60m | S/–/3 | 2d10+2 E | 4 | 24 | Full | Gyro-stabilised | — | — |
+| RT Tau Character Guide | 29 | official | Basic | 60m | S/–/3 | 2d10+2 E | 4 | 24 | Full | [Gyro-Stabilised](../qualities/gyro-stabilised-quality.md) | 6 kg | Very Rare |
+| RT Into the Storm | 121 | official | Basic | 60m | S/–/3 | 2d10+2 E | 4 | 24 | Full | [Gyro-Stabilised](../qualities/gyro-stabilised-quality.md) | 6 kg | Very Rare |
+| RT Twilight Crusade | 114 | official | Basic | 60m | S/–/3 | 2d10+2 E | 4 | 24 | Full | [Gyro-Stabilised](../qualities/gyro-stabilised-quality.md) | 6 kg | Very Rare |
+| DW Core Rulebook | 367 | official | Basic | 60m | S/–/3 | 2d10+2 E | 4 | 24 | Full | [Gyro-stabilised](../qualities/gyro-stabilised-quality.md) | — | — |
 | DH2 Enemies Without | 51 | official | Basic | 60m | S/–/3 | 2d10+2 E | 4 | 24 | Full | — | 6 kg | Extremely Rare |
 
 ## Description

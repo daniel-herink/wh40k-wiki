@@ -3,7 +3,7 @@ title: "Medusae"
 slug: medusae
 type: creature
 created: 2026-12-24
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [rt, ow]
 tags: [creature, dark-eldar, line-rt, line-ow]
 sources:
@@ -50,7 +50,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Tendrils | 1d10+2 R | 2 R | Tearing |
+| Tendrils | 1d10+2 R | 2 R | [Tearing](../qualities/tearing-quality.md) |
 | Medusae Eyeburst† | — | — | — |
 
 #### Special rules
@@ -109,7 +109,7 @@ _Source: RT The Koronus Bestiary, p. 17–18_
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| Medusae visor | Pistol | 20m | S/–/– | 2d10 E | 2 | — | — | Eyeburst, Recharge |
+| Medusae visor | Pistol | 20m | S/–/– | 2d10 E | 2 | — | — | Eyeburst, [Recharge](../qualities/recharge-quality.md) |
 
 #### Special rules
 

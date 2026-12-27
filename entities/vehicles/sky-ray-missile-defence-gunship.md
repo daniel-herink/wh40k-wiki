@@ -34,7 +34,7 @@ sources:
 |---|---|---|---|---|---|---|---|---|
 | Burst cannons | Driver-operated | Front | 60m | –/–/10 | 2d10+2 E | 4 | 500 | — |
 | Networked markerlight | Gunner-operated | Front | 200m | S/–/– | — | — | — | — |
-| [Seeker missiles](../weapons/seeker-missile.md) | Turret | All | 25km | S/–/– | 4d10+6 X | 8 | 1 | Blast [1] |
+| [Seeker missiles](../weapons/seeker-missile.md) | Turret | All | 25km | S/–/– | 4d10+6 X | 8 | 1 | [Blast](../qualities/blast-quality.md) [1] |
 
 ### Special rules
 

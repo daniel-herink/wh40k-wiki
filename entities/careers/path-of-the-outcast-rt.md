@@ -3,7 +3,7 @@ title: "Path of the Outcast (RT)"
 slug: path-of-the-outcast-rt
 type: career
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt]
 tags: [career, career-path, line-rt, fan-made]
 authority: fan
@@ -40,7 +40,7 @@ _Source: RT Eldar Character Guide, p. 28_
 
 **Starting Traits:** Non Imperial, Speak Not Unto the Alien, Unnatural Agility (x2)
 
-**Starting Gear:** Shuriken Pistol, Shuriken Catapult or Ranger Long Rifle, Best Craftsmanship Mono-Sword or Common Craftsmanship Eldar Chainsword, Eldar Void Armor, Spirit Stone
+**Starting Gear:** Shuriken Pistol, Shuriken Catapult or Ranger Long Rifle, [Best Craftsmanship](../qualities/craftsmanship.md) Mono-Sword or Common Craftsmanship Eldar Chainsword, Eldar Void Armor, Spirit Stone
 
 _Source: RT Eldar Character Guide, p. 29_
 

@@ -33,7 +33,7 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| [Power scythe](../weapons/power-scythe.md) | 2d10+9 E | 6 | Power Field, Unwieldy |
+| [Power scythe](../weapons/power-scythe.md) | 2d10+9 E | 6 | [Power Field](../qualities/power-field-quality.md), [Unwieldy](../qualities/unwieldy-quality.md) |
 
 _Includes Strength Bonus._
 

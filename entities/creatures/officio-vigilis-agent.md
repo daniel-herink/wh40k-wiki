@@ -37,8 +37,8 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Special |
 |---|---|---|---|---|---|---|
-| Integrated Lathe-Laspistol x2 | — | 40m | S/2/– | 1d10+6 E | 2 | Integrated, Tearing |
-| [Venator Blade](../weapons/venator-blade.md) | Melee | — | — | 1d5+8 R | 2 | Razor Sharp |
+| Integrated Lathe-Laspistol x2 | — | 40m | S/2/– | 1d10+6 E | 2 | Integrated, [Tearing](../qualities/tearing-quality.md) |
+| [Venator Blade](../weapons/venator-blade.md) | Melee | — | — | 1d5+8 R | 2 | [Razor Sharp](../qualities/razor-sharp-quality.md) |
 | Servo-Fist | Melee | — | — | 1d10+6 | 0 | — |
 
 _Source: DH1 The Lathe Worlds, p. 86_

@@ -3,7 +3,7 @@ title: "Signalling Device"
 slug: signalling-device
 type: weapon
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [ow]
 tags: [weapon, line-ow]
 sources:
@@ -17,7 +17,7 @@ class: ["Pistol"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| OW Hammer of the Emperor | 114 | official | Pistol | 15m | S/–/– | 1d10+1 E | 0 | 1 | Full | Flame, Inaccurate, Reliable | 2 kg | Common |
+| OW Hammer of the Emperor | 114 | official | Pistol | 15m | S/–/– | 1d10+1 E | 0 | 1 | Full | [Flame](../qualities/flame-quality.md), [Inaccurate](../qualities/inaccurate-quality.md), [Reliable](../qualities/reliable-quality.md) | 2 kg | Common |
 
 ## Description
 

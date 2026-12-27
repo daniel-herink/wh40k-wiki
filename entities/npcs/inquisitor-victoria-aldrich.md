@@ -3,7 +3,7 @@ title: "Inquisitor Victoria Aldrich"
 slug: inquisitor-victoria-aldrich
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [npc, inquisition, line-bc]
 sources:
@@ -43,8 +43,8 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| Anointed [Plasma Pistol](../weapons/plasma-pistol.md) | Pistol | 40m | S/2/– | 1d10+8 | 8 | 20 | 4 Full | Proven 4, Maximal, Sanctified, Never Overheats |
-| The Twice-Blessed Spear | — | — | — | 1d10+10 R | 12 | — | — | Balanced, Force, Sanctified |
+| Anointed [Plasma Pistol](../weapons/plasma-pistol.md) | Pistol | 40m | S/2/– | 1d10+8 | 8 | 20 | 4 Full | [Proven](../qualities/proven-quality.md) 4, [Maximal](../qualities/maximal-quality.md), [Sanctified](../qualities/sanctified-quality.md), Never Overheats |
+| The Twice-Blessed Spear | — | — | — | 1d10+10 R | 12 | — | — | [Balanced](../qualities/balanced-quality.md), [Force](../qualities/force-quality.md), [Sanctified](../qualities/sanctified-quality.md) |
 
 ### Special rules
 

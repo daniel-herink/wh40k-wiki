@@ -3,7 +3,7 @@ title: "Toxic Dweller"
 slug: toxic-dweller
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [creature, beasts-and-monsters, line-dw]
 sources:
@@ -36,7 +36,7 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Grasping Tentacles | 1d10+1 I | 0 | Flexible |
+| Grasping Tentacles | 1d10+1 I | 0 | [Flexible](../qualities/flexible-quality.md) |
 | Toothy Maw | 1d10+10 R | 2 | — |
 
 ### Special rules

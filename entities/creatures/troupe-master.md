@@ -54,10 +54,10 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Fusion pistol](../weapons/fusion-pistol.md) | Pistol | 10m | S/–/– | 2d10+10 E | 12 | 3 | 1 Full | Melta, Reliable |
-| [shuriken pistol](../weapons/shuriken-pistol.md) | Pistol | 30m | S/3/5 | 1d10+2 R | 4 | 40 | 2 Full | Razor Sharp, Reliable |
-| harlequin power sword | Melee | — | — | 1d10+10 E | 6 | — | — | Balanced, Power Field |
-| [Harlequin’s Kiss](../weapons/harlequins-kiss.md) | Melee | — | — | 1d10+8 R | 10 | — | — | Tearing |
+| [Fusion pistol](../weapons/fusion-pistol.md) | Pistol | 10m | S/–/– | 2d10+10 E | 12 | 3 | 1 Full | [Melta](../qualities/melta-quality.md), [Reliable](../qualities/reliable-quality.md) |
+| [shuriken pistol](../weapons/shuriken-pistol.md) | Pistol | 30m | S/3/5 | 1d10+2 R | 4 | 40 | 2 Full | [Razor Sharp](../qualities/razor-sharp-quality.md), [Reliable](../qualities/reliable-quality.md) |
+| harlequin power sword | Melee | — | — | 1d10+10 E | 6 | — | — | [Balanced](../qualities/balanced-quality.md), [Power Field](../qualities/power-field-quality.md) |
+| [Harlequin’s Kiss](../weapons/harlequins-kiss.md) | Melee | — | — | 1d10+8 R | 10 | — | — | [Tearing](../qualities/tearing-quality.md) |
 
 #### Special rules
 
@@ -99,8 +99,8 @@ _Source: BC Tome of Excess, p. 114_
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Shuriken Pistol](../weapons/shuriken-pistol.md) | Pistol | 30m | S/3/– | 1d10+4 (R) | 3 | 60 | 1 Full | Razor Sharp, Reliable |
-| [Eldar Power Sword](../weapons/eldar-power-sword.md) | Melee | — | — | 1d10+8 (E) | 5 | — | — | Balanced, Power Field |
+| [Shuriken Pistol](../weapons/shuriken-pistol.md) | Pistol | 30m | S/3/– | 1d10+4 (R) | 3 | 60 | 1 Full | [Razor Sharp](../qualities/razor-sharp-quality.md), [Reliable](../qualities/reliable-quality.md) |
+| [Eldar Power Sword](../weapons/eldar-power-sword.md) | Melee | — | — | 1d10+8 (E) | 5 | — | — | [Balanced](../qualities/balanced-quality.md), [Power Field](../qualities/power-field-quality.md) |
 
 _Source: DH2 Enemies Without, p. 125_
 

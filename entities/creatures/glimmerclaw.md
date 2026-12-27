@@ -3,7 +3,7 @@ title: "Glimmerclaw"
 slug: glimmerclaw
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [creature, beasts-and-monsters, line-bc]
 sources:
@@ -38,7 +38,7 @@ sources:
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| Serrated beak | Melee | 1d10+5 R | 4 | Tearing |
+| Serrated beak | Melee | 1d10+5 R | 4 | [Tearing](../qualities/tearing-quality.md) |
 
 ### Special rules
 

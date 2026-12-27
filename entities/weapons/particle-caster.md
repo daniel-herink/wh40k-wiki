@@ -3,7 +3,7 @@ title: "Particle Caster"
 slug: particle-caster
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt, bc]
 tags: [weapon, line-rt, line-bc]
 sources:
@@ -18,8 +18,8 @@ class: ["Pistol"]
 
 | Source | Page | Authority | Mode | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| BC Tome of Fate | 122 | official | — | Pistol | 30m | S/3/– | 2d10+5 X | 4 | — | — | Concussive (1), Reliable | 4 kg | Unique |
-| RT Fear and Loathing 1.5.2 | 92 | fan | – | Pistol | 30m | S/3/- | 2d10+5X | 5 | — | — | Concussive, Reliable | — | Extremely Rare |
+| BC Tome of Fate | 122 | official | — | Pistol | 30m | S/3/– | 2d10+5 X | 4 | — | — | [Concussive](../qualities/concussive-quality.md) (1), [Reliable](../qualities/reliable-quality.md) | 4 kg | Unique |
+| RT Fear and Loathing 1.5.2 | 92 | fan | – | Pistol | 30m | S/3/- | 2d10+5X | 5 | — | — | [Concussive](../qualities/concussive-quality.md), [Reliable](../qualities/reliable-quality.md) | — | Extremely Rare |
 
 ## Description
 

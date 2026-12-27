@@ -34,14 +34,14 @@ sources:
 
 **Gear:** 2 blind grenades, 2 spare power packs, 12 spare expander rounds, photo-visor, filtration plugs, charm (such as a holed coin or expended slug), data-slate with encrypted picts and information on intended target
 
-**Weapons:** Lucius-pattern hellpistol with red-dot laser sight, Good Craftsmanship “Scalptaker” stub revolver with Expander Rounds, long-las or pump-action shotgun
+**Weapons:** Lucius-pattern hellpistol with red-dot laser sight, [Good Craftsmanship](../qualities/craftsmanship.md) “Scalptaker” stub revolver with Expander Rounds, long-las or pump-action shotgun
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
 | Lucius-pattern hellpistol with red-dot laser sight | — | 35m | S/2/– | 1d10+4 E | 7 | 40 | 2 Full | — |
-| Good Craftsmanship “Scalptaker” stub revolver with Expander Rounds | Pistol | 30m | S/–/– | 1d10+5 I | 1 | 6 | 2 Full | Reliable, Customised |
-| [long-las](../weapons/long-las.md) | Basic | 150m | S/–/– | 1d10+3 E | 1 | 40 | Full | Accurate, Reliable |
-| [pump-action shotgun](../weapons/pump-action-shotgun.md) | Basic | 30m | S/–/– | 1d10+4 I | 0 | 8 | 2 Full | Scatter |
+| Good Craftsmanship “Scalptaker” stub revolver with Expander Rounds | Pistol | 30m | S/–/– | 1d10+5 I | 1 | 6 | 2 Full | [Reliable](../qualities/reliable-quality.md), [Customised](../qualities/customised-quality.md) |
+| [long-las](../weapons/long-las.md) | Basic | 150m | S/–/– | 1d10+3 E | 1 | 40 | Full | [Accurate](../qualities/accurate-quality.md), [Reliable](../qualities/reliable-quality.md) |
+| [pump-action shotgun](../weapons/pump-action-shotgun.md) | Basic | 30m | S/–/– | 1d10+4 I | 0 | 8 | 2 Full | [Scatter](../qualities/scatter-quality.md) |
 
 _Source: RT Stars of Inequity, p. 79_
 

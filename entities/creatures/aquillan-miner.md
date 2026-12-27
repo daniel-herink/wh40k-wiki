@@ -42,7 +42,7 @@ sources:
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
 | Hot-shot [Laspistol](../weapons/laspistol.md) | Pistol | 20m | S/2/– | 1d10+4 (E) | 7 | 40 | 2 Full | — |
-| Mono Sabre | Melee | — | — | 1d10+4 (R) | 2 | — | — | Balanced |
+| Mono Sabre | Melee | — | — | 1d10+4 (R) | 2 | — | — | [Balanced](../qualities/balanced-quality.md) |
 
 ### Special rules
 

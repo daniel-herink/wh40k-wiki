@@ -46,7 +46,7 @@ sources:
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
 | [Stub Automatic](../weapons/stub-automatic.md) | Pistol | 30m | S/3/– | 1d10+3 (I) | 0 | 9 | 1 Full | — |
-| [Force Dagger](../weapons/force-dagger.md) | Melee | — | — | 1d5+6 (R) | 5 | — | — | Force |
+| [Force Dagger](../weapons/force-dagger.md) | Melee | — | — | 1d5+6 (R) | 5 | — | — | [Force](../qualities/force-quality.md) |
 
 ### Special rules
 

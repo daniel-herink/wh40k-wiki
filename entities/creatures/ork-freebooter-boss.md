@@ -39,9 +39,9 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| [Slugga](../weapons/slugga.md) | 20m | S/3/– | 1d10+4 I | 0 | 18 | Full | Inaccurate, Unreliable |
-| [Choppa](../weapons/choppa.md) | — | — | 1d10+8 R | 2 | — | — | Tearing, Unbalanced |
-| [Snazzguns](../weapons/snazzgun.md) | 100m | S/2/– | 2d10 I or E | 1d10 | 20 | 2 Full | Inaccurate, Overheats, Unreliable |
+| [Slugga](../weapons/slugga.md) | 20m | S/3/– | 1d10+4 I | 0 | 18 | Full | [Inaccurate](../qualities/inaccurate-quality.md), [Unreliable](../qualities/unreliable-quality.md) |
+| [Choppa](../weapons/choppa.md) | — | — | 1d10+8 R | 2 | — | — | [Tearing](../qualities/tearing-quality.md), [Unbalanced](../qualities/unbalanced-quality.md) |
+| [Snazzguns](../weapons/snazzgun.md) | 100m | S/2/– | 2d10 I or E | 1d10 | 20 | 2 Full | [Inaccurate](../qualities/inaccurate-quality.md), [Overheats](../qualities/overheats-quality.md), [Unreliable](../qualities/unreliable-quality.md) |
 
 _Source: RT Warpstorm 1: The Frozen Reaches, p. 61_
 

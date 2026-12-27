@@ -34,7 +34,7 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| [Lasgun](../weapons/lasgun.md) with silencer | 100m | S/3/– | 1d10+3 E | 0 | 60 | Full | Reliable |
+| [Lasgun](../weapons/lasgun.md) with silencer | 100m | S/3/– | 1d10+3 E | 0 | 60 | Full | [Reliable](../qualities/reliable-quality.md) |
 | [knife](../weapons/knife.md) | 3m | — | 1d5+3 R | 0 | — | — | — |
 
 _Source: DH1 Purge the Unclean, p. 50_

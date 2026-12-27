@@ -40,7 +40,7 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| [Power blade](../weapons/power-blade.md) | 1d10+9 E | 6 | Powerfield |
+| [Power blade](../weapons/power-blade.md) | 1d10+9 E | 6 | [Powerfield](../qualities/power-field-quality.md) |
 | miniaturised [Blind Grenades](../gear/grenades-and-missiles.md#blind-grenade) | — | — | — |
 
 _Includes Strength Bonus._

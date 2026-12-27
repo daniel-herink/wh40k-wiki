@@ -3,7 +3,7 @@ title: "Tyranicus Heavy Webber"
 slug: tyranicus-heavy-webber
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -17,7 +17,7 @@ class: ["Heavy"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 Daemon Hunter | 68 | official | Heavy | 75m | S/–/– | † | 0 | 1 | 2 Full | Blast (4) Snare | 12 kg | 2500 | Rare |
+| DH1 Daemon Hunter | 68 | official | Heavy | 75m | S/–/– | † | 0 | 1 | 2 Full | [Blast](../qualities/blast-quality.md) (4) [Snare](../qualities/snare-quality.md) | 12 kg | 2500 | Rare |
 
 ## Description
 

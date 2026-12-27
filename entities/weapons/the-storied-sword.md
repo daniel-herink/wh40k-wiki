@@ -3,7 +3,7 @@ title: "The Storied Sword"
 slug: the-storied-sword
 type: weapon
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt]
 tags: [weapon, line-rt, fan-made]
 authority: fan
@@ -20,7 +20,7 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special |
 |---|---|---|---|---|---|---|---|---|---|---|
-| RT The Fringe is Yours | 135 | fan | Melee | – | – | 1d10+5E | 10 | – | – | Power Field, Balanced, Storied Fall |
+| RT The Fringe is Yours | 135 | fan | Melee | – | – | 1d10+5E | 10 | – | – | [Power Field](../qualities/power-field-quality.md), [Balanced](../qualities/balanced-quality.md), Storied Fall |
 
 ## Description
 

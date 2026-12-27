@@ -34,7 +34,7 @@ sources:
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| Teeth and claws | Melee | 1d10+3 | 0 | Tearing |
+| Teeth and claws | Melee | 1d10+3 | 0 | [Tearing](../qualities/tearing-quality.md) |
 
 _Source: RT Faith and Coin, p. 142_
 

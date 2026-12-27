@@ -35,8 +35,8 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| [Power Sword](../weapons/power-sword.md) | — | — | 1d10+5 E | 6 | — | — | Balanced, Power Field |
-| [Needle Pistol](../weapons/needle-pistol.md) | 30m | S/–/– | 1d10 R | 0 | 6 | Full | Accurate, Toxic |
+| [Power Sword](../weapons/power-sword.md) | — | — | 1d10+5 E | 6 | — | — | [Balanced](../qualities/balanced-quality.md), [Power Field](../qualities/power-field-quality.md) |
+| [Needle Pistol](../weapons/needle-pistol.md) | 30m | S/–/– | 1d10 R | 0 | 6 | Full | [Accurate](../qualities/accurate-quality.md), [Toxic](../qualities/toxic-quality.md) |
 
 _Source: DH1 Book of Judgement, p. 110_
 

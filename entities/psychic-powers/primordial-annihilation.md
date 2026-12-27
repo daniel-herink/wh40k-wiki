@@ -3,7 +3,7 @@ title: "Primordial Annihilation"
 slug: primordial-annihilation
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [bc]
 tags: [psychic-power, exalted-powers, line-bc]
 sources:
@@ -29,7 +29,7 @@ Discipline: [Exalted Powers](../psychic-disciplines/exalted-powers.md)
 
 ### Black Crusade
 
-The Sorcerer unleashes the raw power of the warp into reality, burning away the sham of the material universe. Few things can stand before the relentless tide of the Immaterium, and fewer emerge unscathed. Many sorcerers think of this power as being a reflection of the true nature of the Chaos Gods, the purest manifestation of their desires. Primordial Annihilation must be used at the Push power level. This power is a [Psychic Blast](../psychic-rules/psychic-attacks.md#psychic-blast-bc), centred on the Sorcerer himself, with a radius equal to the range of the power. All creatures within the radius, except for the Sorcerer himself, take a single hit dealing 1d10 Energy Damage times the Sorcerer’s Psy Rating, with the Flame and Warp Weapon qualities. Psychic Phenomena: The warp boils forth in an unstoppable tide, doing far more than simply burn away everything in its path. Roll twice on Table 6–3: Perils of the Warp and apply both effects immediately, instead of any normal Psychic Phenomena.
+The Sorcerer unleashes the raw power of the warp into reality, burning away the sham of the material universe. Few things can stand before the relentless tide of the Immaterium, and fewer emerge unscathed. Many sorcerers think of this power as being a reflection of the true nature of the Chaos Gods, the purest manifestation of their desires. Primordial Annihilation must be used at the Push power level. This power is a [Psychic Blast](../psychic-rules/psychic-attacks.md#psychic-blast-bc), centred on the Sorcerer himself, with a radius equal to the range of the power. All creatures within the radius, except for the Sorcerer himself, take a single hit dealing 1d10 Energy Damage times the Sorcerer’s Psy Rating, with the [Flame](../qualities/flame-quality.md) and [Warp Weapon](../qualities/warp-weapon-quality.md) qualities. Psychic Phenomena: The warp boils forth in an unstoppable tide, doing far more than simply burn away everything in its path. Roll twice on Table 6–3: Perils of the Warp and apply both effects immediately, instead of any normal Psychic Phenomena.
 
 The book marks this power [Corruption].
 

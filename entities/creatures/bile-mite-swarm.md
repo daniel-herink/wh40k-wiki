@@ -3,7 +3,7 @@ title: "Bile-Mite Swarm"
 slug: bile-mite-swarm
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [creature, beasts-and-monsters, line-bc]
 sources:
@@ -36,7 +36,7 @@ sources:
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| Mandibles | Melee | 1d5 R | 0 | Toxic [3] |
+| Mandibles | Melee | 1d5 R | 0 | [Toxic](../qualities/toxic-quality.md) [3] |
 
 _Source: BC Tome of Blood, p. 143_
 

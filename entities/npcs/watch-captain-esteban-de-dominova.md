@@ -3,7 +3,7 @@ title: "Watch Captain Esteban de Dominova"
 slug: watch-captain-esteban-de-dominova
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [npc, people-of-the-imperium, line-dw]
 sources:
@@ -50,8 +50,8 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| Astartes Guardian [Bolt Pistol](../weapons/bolt-pistol.md) | Pistol | 30m | S/3/– | 2d10+5 X | 5 | 14 | Full | Tearing, Accurate, Reliable |
-| The Maul of the Gatekeeper | Melee | — | — | 2d10+19 E | 8 | — | — | Concussive, Master-Crafted, Power Field, Unwieldy, Special |
+| Astartes Guardian [Bolt Pistol](../weapons/bolt-pistol.md) | Pistol | 30m | S/3/– | 2d10+5 X | 5 | 14 | Full | [Tearing](../qualities/tearing-quality.md), [Accurate](../qualities/accurate-quality.md), [Reliable](../qualities/reliable-quality.md) |
+| The Maul of the Gatekeeper | Melee | — | — | 2d10+19 E | 8 | — | — | [Concussive](../qualities/concussive-quality.md), Master-Crafted, [Power Field](../qualities/power-field-quality.md), [Unwieldy](../qualities/unwieldy-quality.md), Special |
 | [Astartes Combat Knife](../weapons/astartes-combat-knife.md) | Melee | — | — | 1d10+2 R | 2 | — | — | — |
 
 #### Special rules
@@ -92,7 +92,7 @@ _Source: DW Ark of Lost Souls, p. 140_
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| Astartes Guardian [Bolt Pistol](../weapons/bolt-pistol.md) | 30m | S/3/– | 2d10+5 X | 5 | 14 | Full | Tearing, Accurate, Reliable |
+| Astartes Guardian [Bolt Pistol](../weapons/bolt-pistol.md) | 30m | S/3/– | 2d10+5 X | 5 | 14 | Full | [Tearing](../qualities/tearing-quality.md), [Accurate](../qualities/accurate-quality.md), [Reliable](../qualities/reliable-quality.md) |
 | [Astartes Combat Knife](../weapons/astartes-combat-knife.md) | — | — | 1d10+2 R | 2 | — | — | — |
 
 _Source: DW Rising Tempest, p. 130_

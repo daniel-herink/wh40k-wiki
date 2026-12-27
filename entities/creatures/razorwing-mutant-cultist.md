@@ -34,7 +34,7 @@ sources:
 
 | Weapon | Range | Damage | Pen | Special |
 |---|---|---|---|---|
-| [Flail](../weapons/flail.md) | 1m | 1d10+5 I | — | Flexible, Primitive |
+| [Flail](../weapons/flail.md) | 1m | 1d10+5 I | — | [Flexible](../qualities/flexible-quality.md), [Primitive](../qualities/primitive-quality.md) |
 
 _Source: DH1 Apostasy Gambit 1: The Black Sepulchre, p. 26_
 

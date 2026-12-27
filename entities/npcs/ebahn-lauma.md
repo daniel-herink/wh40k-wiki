@@ -3,7 +3,7 @@ title: "Ebahn Lauma"
 slug: ebahn-lauma
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [npc, dark-eldar, line-dw]
 sources:
@@ -36,8 +36,8 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| Pair of custom shuriken pistols | Pistol | 30m | S/3/5 | 1d10+5 R | 6 | 30 | 2 Full | Razor-Sharp, Storm |
-| Fragarach, the Storm’s Vengeance | Melee | — | — | 1d10+8 R | 4 | — | — | Razor-Sharp, Retaliator, Tearing |
+| Pair of custom shuriken pistols | Pistol | 30m | S/3/5 | 1d10+5 R | 6 | 30 | 2 Full | [Razor-Sharp](../qualities/razor-sharp-quality.md), [Storm](../qualities/storm-quality.md) |
+| Fragarach, the Storm’s Vengeance | Melee | — | — | 1d10+8 R | 4 | — | — | [Razor-Sharp](../qualities/razor-sharp-quality.md), Retaliator, [Tearing](../qualities/tearing-quality.md) |
 
 ### Special rules
 

@@ -3,7 +3,7 @@ title: "Mendacious Oracle Renkard Copax"
 slug: mendacious-oracle-renkard-copax
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [npc, heretics-and-cultists, line-bc]
 sources:
@@ -45,7 +45,7 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Staff of Office | 1d10+2 E | 0 | Balanced, Primitive (7) |
+| Staff of Office | 1d10+2 E | 0 | [Balanced](../qualities/balanced-quality.md), [Primitive](../qualities/primitive-quality.md) (7) |
 
 ### Special rules
 

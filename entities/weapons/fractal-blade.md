@@ -3,7 +3,7 @@ title: "Fractal Blade"
 slug: fractal-blade
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -17,7 +17,7 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|
-| RT Core Rulebook | 132 | official | Melee | — | 1d10+1 R | 7 | Power Field, Balanced | 1 kg | Extremely Rare |
+| RT Core Rulebook | 132 | official | Melee | — | 1d10+1 R | 7 | [Power Field](../qualities/power-field-quality.md), [Balanced](../qualities/balanced-quality.md) | 1 kg | Extremely Rare |
 
 ## Description
 

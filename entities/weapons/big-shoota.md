@@ -19,9 +19,9 @@ class: ["Basic"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT The Koronus Bestiary | 71 | official | Basic | 80m | S/3/10 | 1d10+6 I | 1 | 40 | 1 Full | Inaccurate, Unreliable | 6 kg | Rare |
-| RT Into the Storm | 144 | official | Basic | 80m | S/3/10 | 1d10+6 I | 1 | 40 | 1 Full | Inaccurate, Unreliable | 6 kg | Rare/Average |
-| DH2 Enemies Without | 49 | official | Basic | 120m | –/–/10 | 1d10+6 I | 2 | 60 | 2 Full | Inaccurate, Unreliable† | 6 kg | Very Rare |
+| RT The Koronus Bestiary | 71 | official | Basic | 80m | S/3/10 | 1d10+6 I | 1 | 40 | 1 Full | [Inaccurate](../qualities/inaccurate-quality.md), [Unreliable](../qualities/unreliable-quality.md) | 6 kg | Rare |
+| RT Into the Storm | 144 | official | Basic | 80m | S/3/10 | 1d10+6 I | 1 | 40 | 1 Full | [Inaccurate](../qualities/inaccurate-quality.md), [Unreliable](../qualities/unreliable-quality.md) | 6 kg | Rare/Average |
+| DH2 Enemies Without | 49 | official | Basic | 120m | –/–/10 | 1d10+6 I | 2 | 60 | 2 Full | [Inaccurate](../qualities/inaccurate-quality.md), [Unreliable](../qualities/unreliable-quality.md)† | 6 kg | Very Rare |
 
 ## Description
 
@@ -43,4 +43,4 @@ _Source: DH2 Enemies Without, p. 49_
 
 ## Table notes
 
-- † When used by an Ork, this weapon loses the Unreliable special quality. (DH2 Enemies Without, p. 49)
+- † When used by an Ork, this weapon loses the [Unreliable](../qualities/unreliable-quality.md) special quality. (DH2 Enemies Without, p. 49)

@@ -19,8 +19,8 @@ class: ["Basic", "Crisis"]
 
 | Source | Page | Authority | Mode | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT Twilight Crusade (as “Flamer”) | 77 | official | — | Basic | 20m | S/–/– | 1d10+4 E | 2 | 6 | 2 Full | Flame | — |
-| RT Fear and Loathing 1.5.2 (as “Flamer”) | 81 | fan | – | Crisis | 30m | S/-/- | 1d10+5E | 3 | — | — | Flame | Very Rare |
+| RT Twilight Crusade (as “Flamer”) | 77 | official | — | Basic | 20m | S/–/– | 1d10+4 E | 2 | 6 | 2 Full | [Flame](../qualities/flame-quality.md) | — |
+| RT Fear and Loathing 1.5.2 (as “Flamer”) | 81 | fan | – | Crisis | 30m | S/-/- | 1d10+5E | 3 | — | — | [Flame](../qualities/flame-quality.md) | Very Rare |
 
 ## Mounted on
 

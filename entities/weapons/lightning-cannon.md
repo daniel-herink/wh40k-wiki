@@ -3,7 +3,7 @@ title: "Lightning Cannon"
 slug: lightning-cannon
 type: weapon
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -18,8 +18,8 @@ class: ["Basic", "Knight"]
 
 | Source | Page | Authority | Mode | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT Into the Storm | 121 | official | — | Basic | 60m | S/–/– | 2d5+4 E | 4 | 2 | Full | Overheats, Shocking | 0.5 kg | Near Unique |
-| RT The Fringe is Yours | 95 | fan | – | Knight | 300m | S/-/- | 3d10+8E | 8 | — | — | Tearing, Razor Sharp, Blast (10), Devastating (5), Tesla | — | Near Unique |
+| RT Into the Storm | 121 | official | — | Basic | 60m | S/–/– | 2d5+4 E | 4 | 2 | Full | [Overheats](../qualities/overheats-quality.md), [Shocking](../qualities/shocking-quality.md) | 0.5 kg | Near Unique |
+| RT The Fringe is Yours | 95 | fan | – | Knight | 300m | S/-/- | 3d10+8E | 8 | — | — | [Tearing](../qualities/tearing-quality.md), [Razor Sharp](../qualities/razor-sharp-quality.md), [Blast](../qualities/blast-quality.md) (10), [Devastating](../qualities/devastating-quality.md) (5), [Tesla](../qualities/tesla-quality.md) | — | Near Unique |
 
 ## Description
 

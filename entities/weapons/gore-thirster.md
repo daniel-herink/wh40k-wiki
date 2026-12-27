@@ -3,7 +3,7 @@ title: "Gore Thirster"
 slug: gore-thirster
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -17,7 +17,7 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt |
 |---|---|---|---|---|---|---|---|---|
-| DH1 The Radical's Handbook | 183 | official | Melee | — | 1d10+5 R | 5 | Hell Spite, Life Bane, Demand for Blood, Unbalanced† | 5 kg |
+| DH1 The Radical's Handbook | 183 | official | Melee | — | 1d10+5 R | 5 | Hell Spite, Life Bane, Demand for Blood, [Unbalanced](../qualities/unbalanced-quality.md)† | 5 kg |
 
 ## Description
 

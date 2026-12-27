@@ -37,7 +37,7 @@ sources:
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
 | [Hellpistol](../weapons/hellpistol.md) | Pistol | 30m | S/2/– | 1d10+4 E | 7 | 20 | 2 Full | — |
-| [chainsword](../weapons/chainsword.md) | Melee | — | — | 1d10+5 | 2 | — | — | Tearing, Balanced |
+| [chainsword](../weapons/chainsword.md) | Melee | — | — | 1d10+5 | 2 | — | — | [Tearing](../qualities/tearing-quality.md), [Balanced](../qualities/balanced-quality.md) |
 
 ### Special rules
 

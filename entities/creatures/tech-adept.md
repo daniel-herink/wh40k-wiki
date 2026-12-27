@@ -3,7 +3,7 @@ title: "Tech Adept"
 slug: tech-adept
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dh1]
 tags: [creature, people-of-the-imperium, line-dh1]
 sources:
@@ -36,8 +36,8 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| [Chain axe](../weapons/chain-axe.md) | — | — | 1d10+7 R | 2 | — | — | Tearing |
-| [laspistol](../weapons/laspistol.md) | 30m | S/–/– | 1d10+2 E | 0 | 30 | Full | Reliable |
+| [Chain axe](../weapons/chain-axe.md) | — | — | 1d10+7 R | 2 | — | — | [Tearing](../qualities/tearing-quality.md) |
+| [laspistol](../weapons/laspistol.md) | 30m | S/–/– | 1d10+2 E | 0 | 30 | Full | [Reliable](../qualities/reliable-quality.md) |
 
 _Source: DH1 Core Rulebook, p. 346_
 

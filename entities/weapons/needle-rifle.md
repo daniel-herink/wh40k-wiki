@@ -20,10 +20,10 @@ class: ["Basic"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 Core Rulebook | 132 | official | Basic | 180m | S/–/– | 1d10 R | 0 | 6 | 2 Full | Accurate, Toxic | 2 kg | 1,000 | Very Rare |
-| RT Core Rulebook | 129 | official | Basic | 180m | S/–/– | 1d10 R | 0 | 6 | 2 Full | Accurate, Toxic | 2 kg | — | Very Rare |
-| OW Core Rulebook | 185 | official | Basic | 180m | S/–/– | 1d10 R | 0 | 6 | 2 Full | Accurate, Toxic (5), Felling (1) | 2 kg | — | Very Rare |
-| DH2 Core Rulebook | 154 | official | Basic | 180m | S/–/– | 1d10 R | 0 | 6 | 2 Full | Accurate, Felling (1), Toxic (5) | 2 kg | — | Very Rare |
+| DH1 Core Rulebook | 132 | official | Basic | 180m | S/–/– | 1d10 R | 0 | 6 | 2 Full | [Accurate](../qualities/accurate-quality.md), [Toxic](../qualities/toxic-quality.md) | 2 kg | 1,000 | Very Rare |
+| RT Core Rulebook | 129 | official | Basic | 180m | S/–/– | 1d10 R | 0 | 6 | 2 Full | [Accurate](../qualities/accurate-quality.md), [Toxic](../qualities/toxic-quality.md) | 2 kg | — | Very Rare |
+| OW Core Rulebook | 185 | official | Basic | 180m | S/–/– | 1d10 R | 0 | 6 | 2 Full | [Accurate](../qualities/accurate-quality.md), [Toxic](../qualities/toxic-quality.md) (5), [Felling](../qualities/felling-quality.md) (1) | 2 kg | — | Very Rare |
+| DH2 Core Rulebook | 154 | official | Basic | 180m | S/–/– | 1d10 R | 0 | 6 | 2 Full | [Accurate](../qualities/accurate-quality.md), [Felling](../qualities/felling-quality.md) (1), [Toxic](../qualities/toxic-quality.md) (5) | 2 kg | — | Very Rare |
 
 ## Description
 

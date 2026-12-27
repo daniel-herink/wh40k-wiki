@@ -259,7 +259,7 @@ Each Daemon Prince is elevated by the intervention of the Chaos God that it orig
 
 Those Daemon Princes elevated by Khorne are warriors beyond compare, but they revel in the immediate butchery of melee combat over more distant death and scorn the coward’s path of sorcery above all else. These Daemon Princes gain +15 Weapon Skill, +10 Strength, the [Frenzy](../talents/frenzy.md) and [Deny the Witch](../talents/deny-the-witch.md) talents, and the [Brutal Charge](../traits/brutal-charge.md) (5) trait. They also gain the new traits Berserk Charge and Blood for the Blood God (see page 105).
 
-In addition, when Daemon Princes of Khorne wield a Hellforged Blade, the weapon gains the Felling (4) and Razor-Sharp qualities, and any Critical damage it causes is increased by +3. However, Daemon Princes of Khorne lose the Hurled Warpfire attack on the basic Daemon Prince profile.
+In addition, when Daemon Princes of Khorne wield a Hellforged Blade, the weapon gains the [Felling](../qualities/felling-quality.md) (4) and [Razor-Sharp](../qualities/razor-sharp-quality.md) qualities, and any Critical damage it causes is increased by +3. However, Daemon Princes of Khorne lose the Hurled Warpfire attack on the basic Daemon Prince profile.
 
 #### Tzeentch (DH2)
 
@@ -271,13 +271,13 @@ In addition, Daemon Princes of Tzeentch are powerful sorcerers. These Daemon Pri
 
 Father Nurgle’s loving touch grants his favoured children unnatural vitality and resistance to damage, but weighs them down with corpulence and rot. His Daemon Princes gain +15 Toughness; +15 Wounds; and the [Nauseating](../traits/nauseating.md) trait (see page 117).
 
-In addition, Daemon Princes of Nurgle may either add the Toxic (4) and Corrosive qualities to their attacks with all weapons. Alternatively, these Daemon Princes may instead gain the [Psyker](../traits/psyker.md) trait, a psy rating of 6, up to five psychic powers selected from the Biomancy and Malefic disciplines, and the Nurgle’s Rot psychic power described on page 406 of the Dark Heresy Core Rulebook.
+In addition, Daemon Princes of Nurgle may either add the [Toxic](../qualities/toxic-quality.md) (4) and [Corrosive](../qualities/corrosive-quality.md) qualities to their attacks with all weapons. Alternatively, these Daemon Princes may instead gain the [Psyker](../traits/psyker.md) trait, a psy rating of 6, up to five psychic powers selected from the Biomancy and Malefic disciplines, and the Nurgle’s Rot psychic power described on page 406 of the Dark Heresy Core Rulebook.
 
 #### Slaanesh (DH2)
 
 Daemon Princes of Slaanesh gain a sinuous grace and compelling presence that make them difficult to pin down or oppose. The Daemon Princes serving the Dark Prince gain +20 Agility, +10 Fellowship, and the [Unnatural Agility](../traits/unnatural-characteristic.md) (2) trait, as well gaining the Charm and Deceive Skills at Rank 3 (Experienced). They also gain the new trait Soporific Musk (see page 121).
 
-In addition, Daemon Princes of Slaanesh may gain the [Unnatural Weapon Skill](../traits/unnatural-characteristic.md) (2) Trait and add the Shocking and Flexible qualities to their melee attacks. Alternatively, these Daemon Princes may instead gain the [Psyker](../traits/psyker.md) trait with a psy rating of 6 and up to six psychic powers from the Malefic and Telepathy disciplines.
+In addition, Daemon Princes of Slaanesh may gain the [Unnatural Weapon Skill](../traits/unnatural-characteristic.md) (2) Trait and add the [Shocking](../qualities/shocking-quality.md) and [Flexible](../qualities/flexible-quality.md) qualities to their melee attacks. Alternatively, these Daemon Princes may instead gain the [Psyker](../traits/psyker.md) trait with a psy rating of 6 and up to six psychic powers from the Malefic and Telepathy disciplines.
 
 ### Archetypes of Power
 

@@ -3,7 +3,7 @@ title: "Primaris Psyker (DH1)"
 slug: primaris-psyker-dh1
 type: career
 created: 2026-12-23
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dh1]
 tags: [career, ascended-career, line-dh1]
 sources:
@@ -29,7 +29,7 @@ _Source: DH1 Ascension, p. 79_
 
 ## Starting talents and gear
 
-**Gear:** Common-craftsmanship force weapon or bestcraftsmanship power weapon, common-craftsmanship bolt pistol or hellpistol, best-craftsmanship flak armour, psy-focus, badge of office, micro-bead.
+**Gear:** [Common-craftsmanship](../qualities/craftsmanship.md) force weapon or bestcraftsmanship power weapon, common-craftsmanship bolt pistol or hellpistol, best-craftsmanship flak armour, psy-focus, badge of office, micro-bead.
 
 _Source: DH1 Ascension, p. 79_
 

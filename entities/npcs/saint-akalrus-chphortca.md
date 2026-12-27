@@ -45,7 +45,7 @@ sources:
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| Clawed Fists | Melee | 1d10+8 (R) | 1 | Vengeful (8) |
+| Clawed Fists | Melee | 1d10+8 (R) | 1 | [Vengeful](../qualities/vengeful-quality.md) (8) |
 
 ### Special rules
 

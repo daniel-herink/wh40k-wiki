@@ -42,7 +42,7 @@ sources:
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
 | Naval [Hand Cannon](../weapons/hand-cannon.md) | Pistol | 20m | S/–/– | 1d10+5 (I) | 2 | 6 | 2 Full | — |
-| Power Sabre | Melee | — | — | 1d10+9 (E) | 5 | — | — | Balanced, Power Field |
+| Power Sabre | Melee | — | — | 1d10+9 (E) | 5 | — | — | [Balanced](../qualities/balanced-quality.md), [Power Field](../qualities/power-field-quality.md) |
 
 ### Special rules
 

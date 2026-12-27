@@ -36,11 +36,11 @@ sources:
 
 | Weapon | Facing | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|---|
-| Regular | Front/Left/Right | Heavy | 600m | S/2/– | 2d10+20 E | 8 | — | — | Blast [12], Volatile |
-| Maximal | Front/Left/Right | Heavy | 800m | S/–/– | 3d10+26 E | 10 | — | — | Blast [16] Volatile |
-| Vulcan mega-bolter | Front/Left/Right | Heavy | 400m | –/–/15 | 2d10+13 X | 7 | 14000 | — | Inaccurate, Storm, Tearing |
-| Double-barrelled Turbo-laser Destructor | Front/ Left/Right | Heavy | 1000m | S/–/– | 4d10+30 E | 20 | — | — | Blast [8], Felling [2], Twin-linked |
-| Inferno Gun | Front/Left/Right | — | 50m | S/–/– | 2d10+15 E | 8 | 200 | — | Flame, Reliable |
+| Regular | Front/Left/Right | Heavy | 600m | S/2/– | 2d10+20 E | 8 | — | — | [Blast](../qualities/blast-quality.md) [12], [Volatile](../qualities/volatile-quality.md) |
+| Maximal | Front/Left/Right | Heavy | 800m | S/–/– | 3d10+26 E | 10 | — | — | [Blast](../qualities/blast-quality.md) [16] [Volatile](../qualities/volatile-quality.md) |
+| Vulcan mega-bolter | Front/Left/Right | Heavy | 400m | –/–/15 | 2d10+13 X | 7 | 14000 | — | [Inaccurate](../qualities/inaccurate-quality.md), [Storm](../qualities/storm-quality.md), [Tearing](../qualities/tearing-quality.md) |
+| Double-barrelled Turbo-laser Destructor | Front/ Left/Right | Heavy | 1000m | S/–/– | 4d10+30 E | 20 | — | — | [Blast](../qualities/blast-quality.md) [8], [Felling](../qualities/felling-quality.md) [2], [Twin-linked](../qualities/twin-linked-quality.md) |
+| Inferno Gun | Front/Left/Right | — | 50m | S/–/– | 2d10+15 E | 8 | 200 | — | [Flame](../qualities/flame-quality.md), [Reliable](../qualities/reliable-quality.md) |
 
 The Lupus Tempestus is equipped with two arm-mounted weapons, a Plasma Blastgun and a Vulcan Mega-bolter.
 

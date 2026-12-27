@@ -38,6 +38,6 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| x Hulking [Chainsword](../weapons/chainsword.md) | 2d5+4 R | 3 | Tearing |
+| x Hulking [Chainsword](../weapons/chainsword.md) | 2d5+4 R | 3 | [Tearing](../qualities/tearing-quality.md) |
 
 _Source: DH1 Book of Judgement, p. 140_

@@ -3,7 +3,7 @@ title: "Palatine (DH1)"
 slug: palatine-dh1
 type: career
 created: 2026-12-23
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dh1]
 tags: [career, ascended-career, line-dh1]
 sources:
@@ -45,7 +45,7 @@ _Source: DH1 Heresy Begets Retribution (Ascension and Blood of Martyrs Companion
 
 ## Starting talents and gear
 
-**Gear:** Best Craftsmanship Godwyn-De’Az Pattern Bolter, Best Craftsmanship Bolt Pistol, Best Craftsmanship Chain Sword, Best Craftsmanship Sororitas Power Armour, Ring of Suffrage, copy of Rule of the Sororitas, Writing Kit, Best Craftsmanship Shield Robes. A Palatine may freely requisition any appropriate gear from her order (see page 80 in Blood of Martyrs), and she is not limited to those selections; she may use Influence as normal to make acquisitions (see page 15 in Ascension).
+**Gear:** [Best Craftsmanship](../qualities/craftsmanship.md) Godwyn-De’Az Pattern Bolter, Best Craftsmanship Bolt Pistol, Best Craftsmanship Chain Sword, Best Craftsmanship Sororitas Power Armour, Ring of Suffrage, copy of Rule of the Sororitas, Writing Kit, Best Craftsmanship Shield Robes. A Palatine may freely requisition any appropriate gear from her order (see page 80 in Blood of Martyrs), and she is not limited to those selections; she may use Influence as normal to make acquisitions (see page 15 in Ascension).
 
 _Source: DH1 Heresy Begets Retribution (Ascension and Blood of Martyrs Companion), p. 7_
 

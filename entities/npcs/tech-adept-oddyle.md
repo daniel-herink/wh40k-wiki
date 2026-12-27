@@ -32,12 +32,12 @@ sources:
 
 **Armour:** [Flak cloak](../armour/flak-armour.md#flak-cloak) (Head 3, Arms 3, Body 3, Legs 3)
 
-**Gear:** MIU, [Cybernetic Senses](../gear/cybernetics.md#cybernetic-senses), [Memorance Implant](../gear/cybernetics.md#memorance-implant), [Locator Matrix](../gear/cybernetics.md#locator-matrix), [Augur Arrays](../gear/cybernetics.md#augur-array) (all Good Craftsmanship), Odic Accumulator (counts as a Best Craftsmanship Graviton Gun)
+**Gear:** MIU, [Cybernetic Senses](../gear/cybernetics.md#cybernetic-senses), [Memorance Implant](../gear/cybernetics.md#memorance-implant), [Locator Matrix](../gear/cybernetics.md#locator-matrix), [Augur Arrays](../gear/cybernetics.md#augur-array) (all [Good Craftsmanship](../qualities/craftsmanship.md)), Odic Accumulator (counts as a Best Craftsmanship Graviton Gun)
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| [Chain axe](../weapons/chain-axe.md) | — | — | 1d10+7 R | 2 | — | — | Tearing |
-| [laspistol](../weapons/laspistol.md) | 30m | S/–/– | 1d10+2 E | 0 | 30 | Full | Reliable |
+| [Chain axe](../weapons/chain-axe.md) | — | — | 1d10+7 R | 2 | — | — | [Tearing](../qualities/tearing-quality.md) |
+| [laspistol](../weapons/laspistol.md) | 30m | S/–/– | 1d10+2 E | 0 | 30 | Full | [Reliable](../qualities/reliable-quality.md) |
 
 _Source: RT Edge of the Abyss, p. 143_
 

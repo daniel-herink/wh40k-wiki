@@ -36,11 +36,11 @@ sources:
 
 **Armour:** Corrupted Armoured Voidsuit (Body 3, Head 3, Arms 3, Legs 3)
 
-**Gear:** Obsidian sphere, Lord-Captain’s Baton, Stolen and annotated Best-Craftsmanship Navis Prima, The Promise of Sedition
+**Gear:** Obsidian sphere, Lord-Captain’s Baton, Stolen and annotated [Best-Craftsmanship](../qualities/craftsmanship.md) Navis Prima, The Promise of Sedition
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Dual gore-caked Chainswords | 1d10+7 R | 2 | Tearing, Balanced |
+| Dual gore-caked Chainswords | 1d10+7 R | 2 | [Tearing](../qualities/tearing-quality.md), [Balanced](../qualities/balanced-quality.md) |
 
 ### Special rules
 

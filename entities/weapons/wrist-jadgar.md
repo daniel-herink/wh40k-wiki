@@ -3,7 +3,7 @@ title: "Wrist Jadgar"
 slug: wrist-jadgar
 type: weapon
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt]
 tags: [weapon, line-rt, fan-made]
 authority: fan
@@ -20,7 +20,7 @@ class: ["Pistol"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| RT Fear and Loathing 1.5.2 | 100 | fan | Pistol | 30m | S/2/- | 1d10+6E | 6 | 18 | Full | Deharmonization | Near Unique |
+| RT Fear and Loathing 1.5.2 | 100 | fan | Pistol | 30m | S/2/- | 1d10+6E | 6 | 18 | Full | [Deharmonization](../qualities/deharmonization-quality.md) | Near Unique |
 
 ## Description
 

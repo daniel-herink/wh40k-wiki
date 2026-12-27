@@ -45,7 +45,7 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| Staff of Change, Ballistic Mechadendrite with [plasma pistol](../weapons/plasma-pistol.md) | Pistol | 40m | S/2/– | 1d10+7 E | 8 | 10 | 3 Full | Maximal, Overheats |
+| Staff of Change, Ballistic Mechadendrite with [plasma pistol](../weapons/plasma-pistol.md) | Pistol | 40m | S/2/– | 1d10+7 E | 8 | 10 | 3 Full | [Maximal](../qualities/maximal-quality.md), [Overheats](../qualities/overheats-quality.md) |
 | Best Quality Servo Arm | — | — | — | — | — | — | — | — |
 
 _Source: BC Tome of Fate, p. 143_

@@ -38,13 +38,13 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| Da Rippa | — | — | — | 2d10+20 R | 5 | — | — | Tearing, Unbalanced |
-| Morgaash’s Kustom Blasta | Basic | 100m | S/2/– | 2d10+7 E | 8 | 13 | 3 Full | Blast (2) Inaccurate, Overheat, Recharge, Unstable |
-| Skatta Kannon | Pistol | 30m | S/–/– | 1d10+6 I | 0 | 6 | 2 Full | Inaccurate, Scatter, Tearing |
+| Da Rippa | — | — | — | 2d10+20 R | 5 | — | — | [Tearing](../qualities/tearing-quality.md), [Unbalanced](../qualities/unbalanced-quality.md) |
+| Morgaash’s Kustom Blasta | Basic | 100m | S/2/– | 2d10+7 E | 8 | 13 | 3 Full | [Blast](../qualities/blast-quality.md) (2) [Inaccurate](../qualities/inaccurate-quality.md), [Overheat](../qualities/overheats-quality.md), [Recharge](../qualities/recharge-quality.md), [Unstable](../qualities/unstable-quality.md) |
+| Skatta Kannon | Pistol | 30m | S/–/– | 1d10+6 I | 0 | 6 | 2 Full | [Inaccurate](../qualities/inaccurate-quality.md), [Scatter](../qualities/scatter-quality.md), [Tearing](../qualities/tearing-quality.md) |
 
 ### Special rules
 
-**‘Ardest:** Morgash quite simply one of the toughest Orks in the Expanse. He ignores the effects of Blood Loss, the Toxic Quality, or any adverse environmental conditions not powerful enough to kill him outright, such as poison, disease, extreme temperatures, or even suffocation. Any environmental condition he cannot ignore, such as drowning and vacuum, he gains a +30 bonus to any Toughness Tests to resist, instead.
+**‘Ardest:** Morgash quite simply one of the toughest Orks in the Expanse. He ignores the effects of Blood Loss, the [Toxic](../qualities/toxic-quality.md) Quality, or any adverse environmental conditions not powerful enough to kill him outright, such as poison, disease, extreme temperatures, or even suffocation. Any environmental condition he cannot ignore, such as drowning and vacuum, he gains a +30 bonus to any Toughness Tests to resist, instead.
 
 **Make It Work:** Unreliable Ork weapons are not Unreliable in an Ork’s hands.
 

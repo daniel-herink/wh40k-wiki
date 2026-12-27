@@ -3,7 +3,7 @@ title: "Thermal Lance"
 slug: thermal-lance
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh1, rt]
 tags: [weapon, line-dh1, line-rt]
 sources:
@@ -36,7 +36,7 @@ _Source: DH1 The Inquisitor's Handbook, p. 175_
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT Core Rulebook | 119 | official | Heavy | 10m | S/–/– | 2d10+10 E | 12 | 2 | 2 Full | Accurate | 40 kg | Rare |
+| RT Core Rulebook | 119 | official | Heavy | 10m | S/–/– | 2d10+10 E | 12 | 2 | 2 Full | [Accurate](../qualities/accurate-quality.md) | 40 kg | Rare |
 
 ### Description
 

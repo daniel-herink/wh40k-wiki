@@ -46,7 +46,7 @@ sources:
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
 | [Inferno Pistol](../weapons/inferno-pistol.md) | Pistol | 10m | S/–/– | 2d10+10 (E) | 12 | 3 | 1 Full | — |
-| Shock Stave | Melee | — | — | 1d10+7 (I) | 0 | — | — | Concussive (2) |
+| Shock Stave | Melee | — | — | 1d10+7 (I) | 0 | — | — | [Concussive](../qualities/concussive-quality.md) (2) |
 
 ### Special rules
 

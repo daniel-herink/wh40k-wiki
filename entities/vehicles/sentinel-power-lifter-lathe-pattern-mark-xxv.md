@@ -36,7 +36,7 @@ sources:
 
 | Weapon | Facing | Class | Damage | Pen | Special |
 |---|---|---|---|---|---|
-| Powerlifter | Front | Melee | 2d10+10 | 2 | Unwieldly |
+| Powerlifter | Front | Melee | 2d10+10 | 2 | [Unwieldly](../qualities/unwieldy-quality.md) |
 
 ### Special rules
 

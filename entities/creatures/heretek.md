@@ -3,7 +3,7 @@ title: "Heretek"
 slug: heretek
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dh1, dw]
 tags: [creature, heretics-and-cultists, line-dh1, line-dw]
 sources:
@@ -46,7 +46,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| Compact [laspistol](../weapons/laspistol.md) | 15m | S/–/– | 1d10+1 E | — | 15 | Full | Reliable |
+| Compact [laspistol](../weapons/laspistol.md) | 15m | S/–/– | 1d10+1 E | — | 15 | Full | [Reliable](../qualities/reliable-quality.md) |
 | mono-knife | 3m | — | 1d5+3 R | 2 | — | — | — |
 
 _Source: DH1 Core Rulebook, p. 341_
@@ -81,8 +81,8 @@ _Source: DH1 Core Rulebook, p. 341_
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| Corrupt [Plasma Pistol](../weapons/plasma-pistol.md) | 30m | S/2/– | 1d10+8 E | 8 | 12 | 3 Full | Volatile |
-| Defaced Omnissian Axe | — | — | 2d10+4 E | 6 | — | — | Power Field, Unbalanced |
+| Corrupt [Plasma Pistol](../weapons/plasma-pistol.md) | 30m | S/2/– | 1d10+8 E | 8 | 12 | 3 Full | [Volatile](../qualities/volatile-quality.md) |
+| Defaced Omnissian Axe | — | — | 2d10+4 E | 6 | — | — | [Power Field](../qualities/power-field-quality.md), [Unbalanced](../qualities/unbalanced-quality.md) |
 
 #### Special rules
 

@@ -36,8 +36,8 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Special |
 |---|---|---|---|---|---|---|
-| [Power blade](../weapons/power-blade.md) | — | — | 1d10+8 R | 6 | — | Power field |
-| Monoblade thrower | 30m | S/–/– | 1d10+3 R | 3 | 10 | No reload, Reliable |
+| [Power blade](../weapons/power-blade.md) | — | — | 1d10+8 R | 6 | — | [Power field](../qualities/power-field-quality.md) |
+| Monoblade thrower | 30m | S/–/– | 1d10+3 R | 3 | 10 | No reload, [Reliable](../qualities/reliable-quality.md) |
 
 ### Special rules
 

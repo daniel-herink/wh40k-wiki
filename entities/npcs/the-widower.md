@@ -35,7 +35,7 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Various claws, pincers, beaks, gaping maws, etc. | 1d10+14 R | — | Tearing |
+| Various claws, pincers, beaks, gaping maws, etc. | 1d10+14 R | — | [Tearing](../qualities/tearing-quality.md) |
 
 _Includes Strength Bonus._
 

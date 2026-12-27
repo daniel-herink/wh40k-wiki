@@ -40,9 +40,9 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Shuriken Pistol](../weapons/shuriken-pistol.md) | Pistol | 30m | S/3/– | 1d10+4 (R) | 3 | 60 | 1 Full | Razor Sharp, Reliable |
-| [Power Sword](../weapons/power-sword.md) | Melee | — | — | 1d10+8 (E) | 5 | — | — | Balanced, Power Field |
-| [Harlequin’s Kiss](../weapons/harlequins-kiss.md) | Melee | — | — | 1d10+8 (R) | 10 | — | — | Felling (4), Tearing |
+| [Shuriken Pistol](../weapons/shuriken-pistol.md) | Pistol | 30m | S/3/– | 1d10+4 (R) | 3 | 60 | 1 Full | [Razor Sharp](../qualities/razor-sharp-quality.md), [Reliable](../qualities/reliable-quality.md) |
+| [Power Sword](../weapons/power-sword.md) | Melee | — | — | 1d10+8 (E) | 5 | — | — | [Balanced](../qualities/balanced-quality.md), [Power Field](../qualities/power-field-quality.md) |
+| [Harlequin’s Kiss](../weapons/harlequins-kiss.md) | Melee | — | — | 1d10+8 (R) | 10 | — | — | [Felling](../qualities/felling-quality.md) (4), [Tearing](../qualities/tearing-quality.md) |
 
 ### Special rules
 

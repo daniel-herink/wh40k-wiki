@@ -3,7 +3,7 @@ title: "Particle Beamer"
 slug: particle-beamer
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [bc]
 tags: [weapon, line-bc, no-description]
 sources:
@@ -17,7 +17,7 @@ class: ["Heavy"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| BC Tome of Fate | 122 | official | Heavy | 70m | S/–/– | 3d10+8 X | 5 | — | — | Blast (4), Concussive (3), Reliable | 25 kg | Unique |
+| BC Tome of Fate | 122 | official | Heavy | 70m | S/–/– | 3d10+8 X | 5 | — | — | [Blast](../qualities/blast-quality.md) (4), [Concussive](../qualities/concussive-quality.md) (3), [Reliable](../qualities/reliable-quality.md) | 25 kg | Unique |
 
 ## Description
 

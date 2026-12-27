@@ -3,7 +3,7 @@ title: "Darkfire Cannon"
 slug: darkfire-cannon
 type: weapon
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt]
 tags: [weapon, line-rt, fan-made]
 authority: fan
@@ -21,8 +21,8 @@ class: ["Heavy"]
 
 | Source | Page | Authority | Mode | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT The Fringe is Yours | 124 | fan | – | Heavy | 375m | S/2/- | 2d10+14E | 5 | – | – | Felling (1), Proven (4), Overheats, Lance, Integrated | Near Unique |
-| RT The Fringe is Yours | 129 | fan | – | Heavy | 375m | S/2/- | 2d10+14E | 5 | – | – | Felling (1), Proven (4), Overheats, Lance, Integrated | Near Unique |
+| RT The Fringe is Yours | 124 | fan | – | Heavy | 375m | S/2/- | 2d10+14E | 5 | – | – | [Felling](../qualities/felling-quality.md) (1), [Proven](../qualities/proven-quality.md) (4), [Overheats](../qualities/overheats-quality.md), [Lance](../qualities/lance-quality.md), Integrated | Near Unique |
+| RT The Fringe is Yours | 129 | fan | – | Heavy | 375m | S/2/- | 2d10+14E | 5 | – | – | [Felling](../qualities/felling-quality.md) (1), [Proven](../qualities/proven-quality.md) (4), [Overheats](../qualities/overheats-quality.md), [Lance](../qualities/lance-quality.md), Integrated | Near Unique |
 
 ## Description
 

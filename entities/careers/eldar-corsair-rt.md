@@ -3,7 +3,7 @@ title: "Eldar Corsair (RT)"
 slug: eldar-corsair-rt
 type: career
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt]
 tags: [career, career-path, line-rt, fan-made]
 authority: fan
@@ -43,7 +43,7 @@ _Source: RT Fear and Loathing 1.5.2, p. 28_
 
 **Starting Traits:** Ancient Doom, Keen Senses, Matchless Grace, Non-Imperial, Speak Not Unto The Alien
 
-**Starting Gear:** Corsair Jetpack, Corsair Armour, Good Craftsmanship Shuriken Pistol, Best Craftsmanship Eldar Chainsword or Common Quality Void Sabre, Good Craftsmanship Lasblaster or Common Craftsmanship Shuriken Catapult, 3 Eldar Plasma Grenades, Spirit Stone
+**Starting Gear:** Corsair Jetpack, Corsair Armour, [Good Craftsmanship](../qualities/craftsmanship.md) Shuriken Pistol, Best Craftsmanship Eldar Chainsword or Common Quality Void Sabre, Good Craftsmanship Lasblaster or Common Craftsmanship Shuriken Catapult, 3 Eldar Plasma Grenades, Spirit Stone
 
 _Source: RT Fear and Loathing 1.5.2, p. 28_
 

@@ -3,7 +3,7 @@ title: "Velklir Rapier"
 slug: velklir-rapier
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [bc]
 tags: [weapon, line-bc]
 sources:
@@ -17,7 +17,7 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|
-| BC Core Rulebook | 165 | official | Melee | — | 1d10+7 E | 7 | Balanced, Flexible, Razor Sharp, Special | 1 kg | Unique |
+| BC Core Rulebook | 165 | official | Melee | — | 1d10+7 E | 7 | [Balanced](../qualities/balanced-quality.md), [Flexible](../qualities/flexible-quality.md), [Razor Sharp](../qualities/razor-sharp-quality.md), Special | 1 kg | Unique |
 
 ## Description
 

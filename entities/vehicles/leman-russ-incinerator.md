@@ -41,13 +41,13 @@ _Fan-made material._
 
 | Weapon | Mounting | Facing | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|---|
-| Volkite Demi-Culverin | Turret | — | 280m | –/–/5 | 3d10+8 E | 4 | — | — | Deflagrate, Twin-Linked |
-| [Heavy Bolter](../weapons/heavy-bolter.md) † | Hull | — | 150m | –/–/6 | 1d10+8 X | 5 | 120 | Full | Tearing |
-| [Multi-Laser](../weapons/multi-laser.md) † | Hull | — | 150m | –/–/5 | 2d10+10 E | 2 | 60 | Full | Reliable |
-| [Lascannon](../weapons/lascannon.md) † | Hull | — | 300m | S/–/– | 5d10+10 E | 10 | 30 | 2 Full | Proven (3) |
-| [Heavy Flamer](../weapons/heavy-flamer.md) † | Hull | — | 30m | S/–/– | 2d10+4 E | 4 | 20 | 2 Full | Flame, Spray |
-| [Multi-Laser](../weapons/multi-laser.md) †† | Pintle | — | 150m | –/–/5 | 2d10+10 E | 2 | 60 | Full | Reliable |
-| [Heavy Flamer](../weapons/heavy-flamer.md) †† | Pintle | Front | 30m | S/–/– | 2d10+4 E | 4 | 20 | 2 Full | Flame, Spray |
+| Volkite Demi-Culverin | Turret | — | 280m | –/–/5 | 3d10+8 E | 4 | — | — | [Deflagrate](../qualities/deflagrate-quality.md), [Twin-Linked](../qualities/twin-linked-quality.md) |
+| [Heavy Bolter](../weapons/heavy-bolter.md) † | Hull | — | 150m | –/–/6 | 1d10+8 X | 5 | 120 | Full | [Tearing](../qualities/tearing-quality.md) |
+| [Multi-Laser](../weapons/multi-laser.md) † | Hull | — | 150m | –/–/5 | 2d10+10 E | 2 | 60 | Full | [Reliable](../qualities/reliable-quality.md) |
+| [Lascannon](../weapons/lascannon.md) † | Hull | — | 300m | S/–/– | 5d10+10 E | 10 | 30 | 2 Full | [Proven](../qualities/proven-quality.md) (3) |
+| [Heavy Flamer](../weapons/heavy-flamer.md) † | Hull | — | 30m | S/–/– | 2d10+4 E | 4 | 20 | 2 Full | [Flame](../qualities/flame-quality.md), [Spray](../qualities/spray-quality.md) |
+| [Multi-Laser](../weapons/multi-laser.md) †† | Pintle | — | 150m | –/–/5 | 2d10+10 E | 2 | 60 | Full | [Reliable](../qualities/reliable-quality.md) |
+| [Heavy Flamer](../weapons/heavy-flamer.md) †† | Pintle | Front | 30m | S/–/– | 2d10+4 E | 4 | 20 | 2 Full | [Flame](../qualities/flame-quality.md), [Spray](../qualities/spray-quality.md) |
 
 † One Hull Mounted Weapon (Selected at purchase).
 
@@ -55,7 +55,7 @@ _Fan-made material._
 
 ### Special rules
 
-**Explorator Adaptions:** The vehicle has a PR20 defensive “field” against weapons with the Blast, Spray, or Flame Quality. This field, being a representation of sealed spaces, does not overload. The vehicle is capable of operating in the void or lack of atmosphere, containing 6 hours of air. The crew and passengers are protected from toxic gas or other environmental effects. The vehicle treats all terrain as open terrain. However, the vehicle is incapable of mounting sponsons.
+**Explorator Adaptions:** The vehicle has a PR20 defensive “field” against weapons with the [Blast](../qualities/blast-quality.md), [Spray](../qualities/spray-quality.md), or [Flame](../qualities/flame-quality.md) Quality. This field, being a representation of sealed spaces, does not overload. The vehicle is capable of operating in the void or lack of atmosphere, containing 6 hours of air. The crew and passengers are protected from toxic gas or other environmental effects. The vehicle treats all terrain as open terrain. However, the vehicle is incapable of mounting sponsons.
 
 **Auxiliary Drive:** Tech Use tests to repair this vehicle gain a +20 bonus. When attempting to specifically restore a Drive Damaged result, the Tech Use test is considered two steps easier in addition.
 

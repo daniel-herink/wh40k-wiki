@@ -3,7 +3,7 @@ title: "Path of the Seer (RT)"
 slug: path-of-the-seer-rt
 type: career
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt]
 tags: [career, career-path, line-rt, fan-made]
 authority: fan
@@ -48,7 +48,7 @@ _Source: RT Eldar Character Guide, p. 35_
 
 **Starting Traits:** Eldritch Mastery, Non Imperial, Speak Not Unto the Alien, Unnatural Agility (x2)
 
-**Starting Gear:** Shuriken Pistol, Shuriken Catapult, Best Craftsmanship Mono-Sword or Common Craftsmanship Eldar Chainsword, Eldar Void Armor, Spirit Stone
+**Starting Gear:** Shuriken Pistol, Shuriken Catapult, [Best Craftsmanship](../qualities/craftsmanship.md) Mono-Sword or Common Craftsmanship Eldar Chainsword, Eldar Void Armor, Spirit Stone
 
 _Source: RT Eldar Character Guide, p. 36_
 

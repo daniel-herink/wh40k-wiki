@@ -3,7 +3,7 @@ title: "Pounder Beast"
 slug: pounder-beast
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [creature, beasts-and-monsters, line-bc]
 sources:
@@ -40,7 +40,7 @@ sources:
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| Stomping Limbs | Melee | 2d10+5 I | 0 | Concussive [1], Primitive [6] |
+| Stomping Limbs | Melee | 2d10+5 I | 0 | [Concussive](../qualities/concussive-quality.md) [1], [Primitive](../qualities/primitive-quality.md) [6] |
 
 ### Special rules
 

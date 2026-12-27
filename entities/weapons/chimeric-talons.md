@@ -3,7 +3,7 @@ title: "Chimeric Talons"
 slug: chimeric-talons
 type: weapon
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dw]
 tags: [weapon, line-dw]
 sources:
@@ -17,7 +17,7 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DW Honour the Chapter | 135 | official | Melee | – | – | 1d10+8 E | 9 | – | – | Power Field, Proven (4), †† | 60 kg | 80 | Hero |
+| DW Honour the Chapter | 135 | official | Melee | – | – | 1d10+8 E | 9 | – | – | [Power Field](../qualities/power-field-quality.md), [Proven](../qualities/proven-quality.md) (4), †† | 60 kg | 80 | Hero |
 
 ## Description
 

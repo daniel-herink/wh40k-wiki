@@ -38,12 +38,12 @@ sources:
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| Teeth and claws | Melee | 1d10+10 R | 2 | Tearing |
+| Teeth and claws | Melee | 1d10+10 R | 2 | [Tearing](../qualities/tearing-quality.md) |
 
 ### Special rules
 
 **Daemonic Presence:** All foes within 20 metres of the [Flesh Hound](../creatures/flesh-hound-of-khorne.md) suffer a –10 penalty to Willpower Tests.
 
-**Collar Of Khorne:** Whenever a psyker makes a Focus Power Test to affect a creature equipped with a Collar of Khorne, he halves his Psy Rating (rounding up) for the Focus Power Test. Additionally, Damage to the wearer caused by psychic powers and weapons with the Force Quality does not ignore the additional Toughness Bonus granted by the Daemonic Trait.
+**Collar Of Khorne:** Whenever a psyker makes a Focus Power Test to affect a creature equipped with a Collar of Khorne, he halves his Psy Rating (rounding up) for the Focus Power Test. Additionally, Damage to the wearer caused by psychic powers and weapons with the [Force](../qualities/force-quality.md) Quality does not ignore the additional Toughness Bonus granted by the Daemonic Trait.
 
 _Source: RT The Navis Primer, p. 140_

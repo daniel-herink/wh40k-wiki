@@ -3,7 +3,7 @@ title: "Liberated Pirate Scum"
 slug: liberated-pirate-scum
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [creature, outlaws-and-renegades, line-bc]
 sources:
@@ -41,8 +41,8 @@ sources:
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
 | [Stub automatic](../weapons/stub-automatic.md) | Pistol | 30m | S/3/– | 1d10+3 I | 0 | 9 | Full | — |
-| cutoff shotgun | Basic | 20m | S/–/– | 1d10+4 I | 0 | 6 | Full | Scatter, Unreliable |
-| [chainsword](../weapons/chainsword.md) | Melee | — | — | 1d10+4 R | 2 | — | — | Balanced, Tearing |
+| cutoff shotgun | Basic | 20m | S/–/– | 1d10+4 I | 0 | 6 | Full | [Scatter](../qualities/scatter-quality.md), [Unreliable](../qualities/unreliable-quality.md) |
+| [chainsword](../weapons/chainsword.md) | Melee | — | — | 1d10+4 R | 2 | — | — | [Balanced](../qualities/balanced-quality.md), [Tearing](../qualities/tearing-quality.md) |
 
 _Source: BC Tome of Excess, p. 143_
 

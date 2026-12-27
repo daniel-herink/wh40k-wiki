@@ -3,7 +3,7 @@ title: "Burning Blade"
 slug: burning-blade
 type: weapon
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -17,7 +17,7 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|
-| RT Into the Storm | 124 | official | Melee | — | 1d10+5 E | 4 | Power Field, Balanced | 3 kg | Extremely Rare |
+| RT Into the Storm | 124 | official | Melee | — | 1d10+5 E | 4 | [Power Field](../qualities/power-field-quality.md), [Balanced](../qualities/balanced-quality.md) | 3 kg | Extremely Rare |
 
 ## Description
 

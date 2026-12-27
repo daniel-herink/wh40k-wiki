@@ -41,8 +41,8 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Hand Flamer](../weapons/hand-flamer.md) | Pistol | 10m | S/–/– | 1d10+4 (E) | 2 | 2 | 2 Full | Flame, Spray |
-| [Electro-Flail](../weapons/electro-flail.md) | Melee | — | — | 1d10+5 (I) | 0 | — | — | Flexible, Shocking |
+| [Hand Flamer](../weapons/hand-flamer.md) | Pistol | 10m | S/–/– | 1d10+4 (E) | 2 | 2 | 2 Full | [Flame](../qualities/flame-quality.md), [Spray](../qualities/spray-quality.md) |
+| [Electro-Flail](../weapons/electro-flail.md) | Melee | — | — | 1d10+5 (I) | 0 | — | — | [Flexible](../qualities/flexible-quality.md), [Shocking](../qualities/shocking-quality.md) |
 
 ### Special rules
 

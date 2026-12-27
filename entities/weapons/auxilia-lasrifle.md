@@ -3,7 +3,7 @@ title: "Auxilia Lasrifle"
 slug: auxilia-lasrifle
 type: weapon
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt]
 tags: [weapon, line-rt, fan-made]
 authority: fan
@@ -20,9 +20,9 @@ class: ["Basic", "Heavy"]
 
 | Source | Page | Authority | Mode | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT The Fringe is Yours | 129 | fan | – | Basic | 150m | S/3/- | 1d10+3E | 0 | 60 | Full | LVS, Reliable | Scarce |
+| RT The Fringe is Yours | 129 | fan | – | Basic | 150m | S/3/- | 1d10+3E | 0 | 60 | Full | LVS, [Reliable](../qualities/reliable-quality.md) | Scarce |
 | RT The Fringe is Yours | 129 | fan | Collimator | Heavy | 250m | S/3/- | 1d10+3E | 0 | – | Full | LVS | Rare |
-| RT The Fringe is Yours | 129 | fan | Blast Charger | Heavy | 120m | S/-/- | 3d10+3E | 2 | – | 2 Full | Charger Burnout, Recharge | Very Rare |
+| RT The Fringe is Yours | 129 | fan | Blast Charger | Heavy | 120m | S/-/- | 3d10+3E | 2 | – | 2 Full | Charger Burnout, [Recharge](../qualities/recharge-quality.md) | Very Rare |
 
 ## Description
 

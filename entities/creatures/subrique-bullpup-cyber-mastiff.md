@@ -37,8 +37,8 @@ sources:
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
 | Bite | 1d10+5 R | — | — |
-| Shockbite | 1d10 I | 0 | Shocking |
-| Chainbite | 1d10+2 R | 2 | Tearing |
+| Shockbite | 1d10 I | 0 | [Shocking](../qualities/shocking-quality.md) |
+| Chainbite | 1d10+2 R | 2 | [Tearing](../qualities/tearing-quality.md) |
 
 ### Special rules
 

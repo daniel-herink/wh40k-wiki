@@ -3,7 +3,7 @@ title: "Sorcerer Kole Soulfire"
 slug: sorcerer-kole-soulfire
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [npc, chaos-space-marines, line-dw]
 sources:
@@ -41,7 +41,7 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Legion Force Staff | 1d10+16 I | 0 | Balanced, Special |
+| Legion Force Staff | 1d10+16 I | 0 | [Balanced](../qualities/balanced-quality.md), Special |
 
 ### Special rules
 

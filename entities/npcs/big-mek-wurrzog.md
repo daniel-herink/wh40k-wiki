@@ -3,7 +3,7 @@ title: "Big Mek Wurrzog"
 slug: big-mek-wurrzog
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [npc, orks, line-dw]
 sources:
@@ -38,9 +38,9 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| Kustom mega-blasta | 40m | S/–/– | 1d10+18 E | 9 | — | Full | Overheat, Inaccurate, Recharge, Unreliable |
-| [Slugga](../weapons/slugga.md) | 20m | S/3/– | 1d10+9 I | 2 | 18 | Full | Inaccurate, Unreliable |
-| ‘uge orky wrench | — | — | 1d10+15 R | 2 | — | — | Concussive, Unbalanced |
+| Kustom mega-blasta | 40m | S/–/– | 1d10+18 E | 9 | — | Full | [Overheat](../qualities/overheats-quality.md), [Inaccurate](../qualities/inaccurate-quality.md), [Recharge](../qualities/recharge-quality.md), [Unreliable](../qualities/unreliable-quality.md) |
+| [Slugga](../weapons/slugga.md) | 20m | S/3/– | 1d10+9 I | 2 | 18 | Full | [Inaccurate](../qualities/inaccurate-quality.md), [Unreliable](../qualities/unreliable-quality.md) |
+| ‘uge orky wrench | — | — | 1d10+15 R | 2 | — | — | [Concussive](../qualities/concussive-quality.md), [Unbalanced](../qualities/unbalanced-quality.md) |
 
 _Source: DW Mark of the Xenos, p. 65_
 

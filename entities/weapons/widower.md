@@ -3,7 +3,7 @@ title: "Widower"
 slug: widower
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -17,7 +17,7 @@ class: ["Pistol"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 The Inquisitor's Handbook | 121 | official | Pistol | 35m | S/–/– | 1d10+3 R | 4 | 1 | Full | Accurate | 2 kg | 1,000 | Rare |
+| DH1 The Inquisitor's Handbook | 121 | official | Pistol | 35m | S/–/– | 1d10+3 R | 4 | 1 | Full | [Accurate](../qualities/accurate-quality.md) | 2 kg | 1,000 | Rare |
 
 ## Description
 

@@ -3,7 +3,7 @@ title: "Obliviate"
 slug: obliviate
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dh1]
 tags: [creature, tech-heresy-and-constructs, line-dh1]
 sources:
@@ -38,8 +38,8 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Implanted metal teeth | 1d10+3 R | — | Primitive |
-| implanted blades | 1d10+5 R | — | Primitive |
+| Implanted metal teeth | 1d10+3 R | — | [Primitive](../qualities/primitive-quality.md) |
+| implanted blades | 1d10+5 R | — | [Primitive](../qualities/primitive-quality.md) |
 
 _Includes Strength Bonus._
 

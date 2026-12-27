@@ -3,7 +3,7 @@ title: "Q\u2019Sal Magister Immaterial (BC)"
 slug: qsal-magister-immaterial-bc
 type: bc-archetype
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [bc]
 tags: [archetype, line-bc]
 sources:
@@ -29,7 +29,7 @@ Black Crusade [archetype](archetypes.md).
 
 **Starting Traits:** Chaos [Psyker](../traits/psyker.md), Magus Supremus
 
-**Starting Gear:** Good Craftsmanship Laspistol or Autopistol or Common Quality Q’Sal Crystal Caster, Good Craftsmanship Q’Sal Glass Dagger or a Common Craftsmanship Force Staff, Grimoire containing acquired lore, Mesh Combat Cloak
+**Starting Gear:** [Good Craftsmanship](../qualities/craftsmanship.md) Laspistol or Autopistol or Common Quality Q’Sal Crystal Caster, Good Craftsmanship Q’Sal Glass Dagger or a Common Craftsmanship Force Staff, Grimoire containing acquired lore, Mesh Combat Cloak
 
 **Wounds:** 8+1d5
 

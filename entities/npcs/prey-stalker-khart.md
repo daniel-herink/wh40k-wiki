@@ -3,7 +3,7 @@ title: "Prey Stalker Khart"
 slug: prey-stalker-khart
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [npc, tau-empire, line-dw]
 sources:
@@ -34,7 +34,7 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Master-Crafted Syal hunting monoblades | 1d10+20 R | 3 | Balanced |
+| Master-Crafted Syal hunting monoblades | 1d10+20 R | 3 | [Balanced](../qualities/balanced-quality.md) |
 | Kroot beak | 1d5+12 R | — | Pen5 |
 
 _Source: DW Rising Tempest, p. 120_

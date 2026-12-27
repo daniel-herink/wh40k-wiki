@@ -3,7 +3,7 @@ title: "Grey Knight Power Armour"
 slug: grey-knight-power-armour
 type: armour
 created: 2026-12-22
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh1]
 tags: [armour, line-dh1]
 sources:
@@ -25,7 +25,7 @@ The iconic symbol of the Space Marine, power armour is among the finest protecti
 - **Enhanced Strength:** Increase his Strength by +20. The effect on SB is calculated after the Unnatural Strength multiplier.
 - **Auto-senses:** The Space Marine gains the Dark Sight Trait, and Heightened Senses (+10 to relevant Tests) for Sight and Sound. Input filtering provides immunity to photon, flash, and stun grenades. Note that these benefits only apply whilst the Space Marine is wearing his helmet, and the benefits from the Auto-senses stack with the benefits of the Space Marine’s Lyman’s Ear and Occulobe implants (meaning that Space Marines have a +20 to Sight- and Sound-based Awareness Tests). Additionally, the Auto-Senses make the Called Shot Action (see Dark Heresy page 198) into a Half Action.
 - **Osmotic Gill Life Sustainer:** With the helmet on, the armour is environmentally sealed and can maintain an adequate oxygen supply as long as the unit is powered. Bio-monitor and Injectors: If the internal cogitator detects a problem with the wearer’s bio-signs, it can administer pain suppressors, combat stimms, and anti-toxins. This provides the following benefits:
-  - +10 to Tests resisting the Toxic Quality and similar poison effects.
+  - +10 to Tests resisting the [Toxic](../qualities/toxic-quality.md) Quality and similar poison effects.
   - The pain suppressor reservoir has a total of 6 doses, each of which can be used to ignore Critical Effects for 1d10 rounds. The doses may be used in succession or staggered.
   - If the wearer is Stunned, the effect lasts a maximum of one Round before the bio-monitor detects and negates it.
 - **Vox Link:** Serves as a standard vox and a channel for any more sophisticated data transmissions the suit or its wearer can access. The bio-monitor feed also transmits through this link, allowing properly equipped allies to view each others’ vitals.

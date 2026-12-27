@@ -31,10 +31,10 @@ aliases: ["Lascarbine", "Lascarbine (Locke)"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 Core Rulebook | 131 | official | Basic | 60m | S/2/– | 1d10+2 E | 0 | 40 | Full | Reliable | 3 kg | 75 | Common |
-| BC Core Rulebook | 155 | official | Basic | 75m | S/2/– | 1d10+3 E | 0 | 60 | Half | Reliable | 2.5 kg | — | Common |
-| OW Core Rulebook | 175 | official | Basic | 75m | S/2/– | 1d10+3 E | 0 | 60 | Half | Reliable | 2.5 kg | — | Common |
-| DH1 Las Weapons (as “Lascarbine”) | 4 | fan | Basic | 60m | S/2/- | by magazine | by magazine | Laspack or Sabot-rack | Full | Reliable, Setting selector | 3 kg | 75 | Common |
+| DH1 Core Rulebook | 131 | official | Basic | 60m | S/2/– | 1d10+2 E | 0 | 40 | Full | [Reliable](../qualities/reliable-quality.md) | 3 kg | 75 | Common |
+| BC Core Rulebook | 155 | official | Basic | 75m | S/2/– | 1d10+3 E | 0 | 60 | Half | [Reliable](../qualities/reliable-quality.md) | 2.5 kg | — | Common |
+| OW Core Rulebook | 175 | official | Basic | 75m | S/2/– | 1d10+3 E | 0 | 60 | Half | [Reliable](../qualities/reliable-quality.md) | 2.5 kg | — | Common |
+| DH1 Las Weapons (as “Lascarbine”) | 4 | fan | Basic | 60m | S/2/- | by magazine | by magazine | Laspack or Sabot-rack | Full | [Reliable](../qualities/reliable-quality.md), [Setting selector](../qualities/setting-selector-quality.md) | 3 kg | 75 | Common |
 
 ### Description
 
@@ -58,7 +58,7 @@ _Source: OW Core Rulebook, p. 176_
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT Core Rulebook | 119 | official | Basic | 60m | S/2/– | 1d10+3 E | 0 | 40 | 2 Full | Reliable | 2.5 kg | Scarce |
+| RT Core Rulebook | 119 | official | Basic | 60m | S/2/– | 1d10+3 E | 0 | 40 | 2 Full | [Reliable](../qualities/reliable-quality.md) | 2.5 kg | Scarce |
 
 ### Description
 

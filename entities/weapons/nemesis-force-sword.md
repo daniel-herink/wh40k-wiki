@@ -3,7 +3,7 @@ title: "Nemesis Force Sword"
 slug: nemesis-force-sword
 type: weapon
 created: 2026-12-22
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -17,7 +17,7 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Dam | Pen | Special | Wt | Min. Rank |
 |---|---|---|---|---|---|---|---|---|
-| DH1 Daemon Hunter | 132 | official | Melee | 1d10+2 E | 2 | Power Field, Sanctified, Balanced | 6 kg | 1 |
+| DH1 Daemon Hunter | 132 | official | Melee | 1d10+2 E | 2 | [Power Field](../qualities/power-field-quality.md), [Sanctified](../qualities/sanctified-quality.md), [Balanced](../qualities/balanced-quality.md) | 6 kg | 1 |
 
 ## Description
 

@@ -3,7 +3,7 @@ title: "Man-Catcher"
 slug: man-catcher
 type: weapon
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dh1, dh2]
 tags: [weapon, line-dh1, line-dh2]
 sources:
@@ -20,9 +20,9 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|
-| DH1 Blood of Martyrs (as “Mancatcher”) | 117 | official | Melee | — | 1d10 | 0 | Unwieldy, Special | 4 kg | 200 | Rare |
-| DH1 The Inquisitor's Handbook | 164 | official | Melee | — | 1d10 I | 0 | Primitive, Snare, Unwieldy | 8 kg | 60 | Scarce |
-| DH2 Enemies Within | 47 | official | Melee | 2m | 1d10 I | 0 | Snare (4), Unwieldy | 8 kg | — | Scarce |
+| DH1 Blood of Martyrs (as “Mancatcher”) | 117 | official | Melee | — | 1d10 | 0 | [Unwieldy](../qualities/unwieldy-quality.md), Special | 4 kg | 200 | Rare |
+| DH1 The Inquisitor's Handbook | 164 | official | Melee | — | 1d10 I | 0 | [Primitive](../qualities/primitive-quality.md), [Snare](../qualities/snare-quality.md), [Unwieldy](../qualities/unwieldy-quality.md) | 8 kg | 60 | Scarce |
+| DH2 Enemies Within | 47 | official | Melee | 2m | 1d10 I | 0 | [Snare](../qualities/snare-quality.md) (4), [Unwieldy](../qualities/unwieldy-quality.md) | 8 kg | — | Scarce |
 
 ## Description
 
@@ -40,7 +40,7 @@ _Source: DH1 The Inquisitor's Handbook, p. 163_
 
 ### Dark Heresy (2nd ed.)
 
-The man-catcher features a spring-loaded claw atop a long pole that snaps shut on the user’s activation. Rarely used to kill, its purpose is to restrain and immobilise rioters and other heretics. This is a two-handed weapon, and the user must spend a Half Action each round in order to maintain a hold of his victim. The Best craftsmanship version is fitted with electrical wiring and gains the Shocking quality.
+The man-catcher features a spring-loaded claw atop a long pole that snaps shut on the user’s activation. Rarely used to kill, its purpose is to restrain and immobilise rioters and other heretics. This is a two-handed weapon, and the user must spend a Half Action each round in order to maintain a hold of his victim. The [Best craftsmanship](../qualities/craftsmanship.md) version is fitted with electrical wiring and gains the [Shocking](../qualities/shocking-quality.md) quality.
 
 _Source: DH2 Enemies Within, p. 47_
 

@@ -31,9 +31,9 @@ aliases: ["Chain Sword", "Chainsword (Hecate)", "Chainsword (Hydraphur)"]
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|
-| DH1 Core Rulebook | 140 | official | Melee | — | 1d10+2 R | 2 | Balanced, Tearing | 6 kg | 275 | Rare |
-| OW Core Rulebook | 186 | official | Melee | — | 1d10+2 R | 2 | Tearing, Balanced | 6 kg | — | Average |
-| DH2 Core Rulebook | 160 | official | Melee | — | 1d10+2 R | 2 | Balanced, Tearing | 6 kg | — | Average |
+| DH1 Core Rulebook | 140 | official | Melee | — | 1d10+2 R | 2 | [Balanced](../qualities/balanced-quality.md), [Tearing](../qualities/tearing-quality.md) | 6 kg | 275 | Rare |
+| OW Core Rulebook | 186 | official | Melee | — | 1d10+2 R | 2 | [Tearing](../qualities/tearing-quality.md), [Balanced](../qualities/balanced-quality.md) | 6 kg | — | Average |
+| DH2 Core Rulebook | 160 | official | Melee | — | 1d10+2 R | 2 | [Balanced](../qualities/balanced-quality.md), [Tearing](../qualities/tearing-quality.md) | 6 kg | — | Average |
 
 ### Description
 
@@ -57,7 +57,7 @@ _Source: DH2 Core Rulebook, p. 159_
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|
-| RT Core Rulebook | 132 | official | Melee | — | 1d10+2 R | 2 | Tearing, Balanced | 6 kg | Average |
+| RT Core Rulebook | 132 | official | Melee | — | 1d10+2 R | 2 | [Tearing](../qualities/tearing-quality.md), [Balanced](../qualities/balanced-quality.md) | 6 kg | Average |
 
 ### Description
 
@@ -69,7 +69,7 @@ _Source: RT Core Rulebook, p. 130 (described under “Chainsword”)_
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|
-| RT Hostile Acquisitions | 56 | official | Melee | – | 1d10+3 R | 2 | Tearing | 9 kg | Scarce |
+| RT Hostile Acquisitions | 56 | official | Melee | – | 1d10+3 R | 2 | [Tearing](../qualities/tearing-quality.md) | 9 kg | Scarce |
 
 ### Description
 

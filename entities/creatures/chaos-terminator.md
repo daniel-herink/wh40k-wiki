@@ -3,7 +3,7 @@ title: "Chaos Terminator"
 slug: chaos-terminator
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [creature, chaos-space-marines, line-dw]
 sources:
@@ -38,8 +38,8 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Combi-Bolter](../weapons/combi-bolter.md) | Basic | 100m | S/4/– | 1d10+9 X | 4 | 56 | 2 Full | Tearing, Twin-Linked |
-| [Astartes Power Axe](../weapons/astartes-power-axe.md) | Melee | — | — | 1d10+21 E | 6 | — | — | Power Field, Unbalanced |
+| [Combi-Bolter](../weapons/combi-bolter.md) | Basic | 100m | S/4/– | 1d10+9 X | 4 | 56 | 2 Full | [Tearing](../qualities/tearing-quality.md), [Twin-Linked](../qualities/twin-linked-quality.md) |
+| [Astartes Power Axe](../weapons/astartes-power-axe.md) | Melee | — | — | 1d10+21 E | 6 | — | — | [Power Field](../qualities/power-field-quality.md), [Unbalanced](../qualities/unbalanced-quality.md) |
 
 _Source: DW Ark of Lost Souls, p. 130_
 

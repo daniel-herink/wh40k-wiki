@@ -3,7 +3,7 @@ title: "Warp Witch"
 slug: warp-witch
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [rt]
 tags: [creature, heretics-and-cultists, line-rt]
 sources:
@@ -40,7 +40,7 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| Sacrificial blade | — | — | 1d5+4 R | — | — | — | Primitive |
+| Sacrificial blade | — | — | 1d5+4 R | — | — | — | [Primitive](../qualities/primitive-quality.md) |
 | [stub automatic](../weapons/stub-automatic.md) | 30m | S/3/– | 1d10+3 I | 0 | 9 | Full | — |
 
 ### Special rules

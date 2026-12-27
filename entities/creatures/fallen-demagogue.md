@@ -3,7 +3,7 @@ title: "Fallen Demagogue"
 slug: fallen-demagogue
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [creature, heretics-and-cultists, line-bc]
 sources:
@@ -43,7 +43,7 @@ sources:
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
 | Xenos Altered Pistol | Pistol | 30m | S/3/– | 1d10+5 E | 4 | 20 | 2Full | — |
-| Barbed Neural Whip | — | — | — | 1d10+5 | 4 | — | — | Flexible, Shocking, Tearing |
+| Barbed Neural Whip | — | — | — | 1d10+5 | 4 | — | — | [Flexible](../qualities/flexible-quality.md), [Shocking](../qualities/shocking-quality.md), [Tearing](../qualities/tearing-quality.md) |
 
 ### Special rules
 

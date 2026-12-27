@@ -3,7 +3,7 @@ title: "Solid Projectile Weapon Mastery"
 slug: solid-projectile-weapon-mastery
 type: talent
 created: 2026-12-22
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [ow]
 tags: [talent, line-ow]
 sources:
@@ -22,6 +22,6 @@ sources:
 
 Some troopers hone their skills with solid projectile weapons despite their apparently primitive construction, becoming as well-versed in their use as their most adept lasgun-wielding counterparts are with their own firearms.
 
-When this character fires a Solid Projectile weapon (such as an autopistol, a shotgun, an autogun, or a vanquisher battle cannon), it gains the Proven (X) Quality, where X is equal to half of his Ballistic Skill Bonus (rounded up).
+When this character fires a Solid Projectile weapon (such as an autopistol, a shotgun, an autogun, or a vanquisher battle cannon), it gains the [Proven](../qualities/proven-quality.md) (X) Quality, where X is equal to half of his Ballistic Skill Bonus (rounded up).
 
 _Source: OW Hammer of the Emperor, p. 104_

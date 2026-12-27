@@ -34,7 +34,7 @@ sources:
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| Razor-filled maws | Melee | 1d10+5 | 2 | Tearing |
+| Razor-filled maws | Melee | 1d10+5 | 2 | [Tearing](../qualities/tearing-quality.md) |
 
 _Source: RT Faith and Coin, p. 143_
 
@@ -47,7 +47,7 @@ Those life forms that are native to Ksi Ascendant display a wide variety of size
 Some creatures move in ravenous, overwhelming swarms, washing over and devouring everything in their wake as an inexorable tide of countless tiny maws. A creature with the Swarm Trait is different from a normal creature in the following ways:
 
 - A mass of creatures with this Trait are treated as a single creature for all intents and purposes in combat.
-- A creature with the Swarm Trait reduces all Damage it would suffer from attacks without the Blast, Flame, or Scatter Quality by half.
+- A creature with the Swarm Trait reduces all Damage it would suffer from attacks without the [Blast](../qualities/blast-quality.md), [Flame](../qualities/flame-quality.md), or [Scatter](../qualities/scatter-quality.md) Quality by half.
 - A creature with the Swarm Trait cannot be Knocked Down, Grappled, or Pinned.
 - A creature with the Swarm Trait can “pour” through small openings its Size Trait would not normally allow at the Game Master’s discretion.
 - A creature with the Swarm Trait cannot Jump.

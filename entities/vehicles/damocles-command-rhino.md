@@ -39,7 +39,7 @@ sources:
 
 | Weapon | Mounting | Facing | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|---|
-| [Storm bolter](../weapons/storm-bolter.md) | Pintle | All | 100m | S/2/4 | 2d10+5 X | 5 | 100 | 2 Full | Storm Tearing |
+| [Storm bolter](../weapons/storm-bolter.md) | Pintle | All | 100m | S/2/4 | 2d10+5 X | 5 | 100 | 2 Full | [Storm](../qualities/storm-quality.md) [Tearing](../qualities/tearing-quality.md) |
 
 ### Special rules
 

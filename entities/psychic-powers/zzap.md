@@ -3,7 +3,7 @@ title: "Zzap"
 slug: zzap
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt, ow]
 tags: [psychic-power, weirdboy-waaagh, line-rt, line-ow]
 sources:
@@ -37,6 +37,6 @@ _Source: RT The Navis Primer, p. 107_
 
 ### Only War
 
-A beam of incandescent green Waaagh! energy erupts from the eyes of the Weirdboy, reducing those in its wake to a smouldering heap and liquefying even the hardest armour. Treat this power as a [Psychic Bolt](../psychic-rules/psychic-attacks.md#psychic-bolt-ow). An enemy struck by this attack takes 1d10 Energy Damage +3 per point of Psy Rating with a Penetration of 3 per Psy Rating. This attack has the Melta Quality.
+A beam of incandescent green Waaagh! energy erupts from the eyes of the Weirdboy, reducing those in its wake to a smouldering heap and liquefying even the hardest armour. Treat this power as a [Psychic Bolt](../psychic-rules/psychic-attacks.md#psychic-bolt-ow). An enemy struck by this attack takes 1d10 Energy Damage +3 per point of Psy Rating with a Penetration of 3 per Psy Rating. This attack has the [Melta](../qualities/melta-quality.md) Quality.
 
 _Source: OW Core Rulebook, p. 370_

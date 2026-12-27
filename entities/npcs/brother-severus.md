@@ -3,7 +3,7 @@ title: "Brother Severus"
 slug: brother-severus
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dh1]
 tags: [npc, people-of-the-imperium, line-dh1]
 sources:
@@ -34,8 +34,8 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| Mono axe | — | — | 1d10+5 R | 2 | — | — | Unbalanced |
-| [laspistol](../weapons/laspistol.md) | 30m | S/–/– | 1d10+2 E | 0 | 30 | Half | Reliable |
-| [knife](../weapons/knife.md) | 3m | — | 1d5+3 R | 0 | — | — | Primitive |
+| Mono axe | — | — | 1d10+5 R | 2 | — | — | [Unbalanced](../qualities/unbalanced-quality.md) |
+| [laspistol](../weapons/laspistol.md) | 30m | S/–/– | 1d10+2 E | 0 | 30 | Half | [Reliable](../qualities/reliable-quality.md) |
+| [knife](../weapons/knife.md) | 3m | — | 1d5+3 R | 0 | — | — | [Primitive](../qualities/primitive-quality.md) |
 
 _Source: DH1 Core Rulebook, p. 391_

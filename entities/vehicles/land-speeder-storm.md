@@ -39,7 +39,7 @@ sources:
 
 | Weapon | Mounting | Facing | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|---|
-| [Heavy bolter](../weapons/heavy-bolter.md) | Gunner-operated | Front/Right | 150m | –/–/10 | 3d10+1 X | 6 | 100 | 2 Full | Tearing |
+| [Heavy bolter](../weapons/heavy-bolter.md) | Gunner-operated | Front/Right | 150m | –/–/10 | 3d10+1 X | 6 | 100 | 2 Full | [Tearing](../qualities/tearing-quality.md) |
 | Cerberus Launcher | Driver-operated | Front | 30m | –/3/– | — | — | — | — | may fire Frag, Blind, or Stun grenades found on pages 150–151 of the DEATHWATCH Rulebook |
 
 ### Special rules

@@ -3,7 +3,7 @@ title: "Nemesis Greatsword"
 slug: nemesis-greatsword
 type: weapon
 created: 2026-12-22
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -17,7 +17,7 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Dam | Pen | Special | Wt | Min. Rank |
 |---|---|---|---|---|---|---|---|---|
-| DH1 Daemon Hunter | 132 | official | Melee | 2d10+5 E | 6 | Power Field, Sanctified, Balanced | 1500 kg | 8 |
+| DH1 Daemon Hunter | 132 | official | Melee | 2d10+5 E | 6 | [Power Field](../qualities/power-field-quality.md), [Sanctified](../qualities/sanctified-quality.md), [Balanced](../qualities/balanced-quality.md) | 1500 kg | 8 |
 
 ## Description
 

@@ -3,7 +3,7 @@ title: "Tunnel Horror"
 slug: tunnel-horror
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [rt]
 tags: [creature, beasts-and-monsters, line-rt]
 sources:
@@ -37,8 +37,8 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Mandibles | 1d10+4 | — | Tearing, Toxic |
-| Talons | 1d10+4 | — | Tearing |
+| Mandibles | 1d10+4 | — | [Tearing](../qualities/tearing-quality.md), [Toxic](../qualities/toxic-quality.md) |
+| Talons | 1d10+4 | — | [Tearing](../qualities/tearing-quality.md) |
 
 _Source: RT Warpstorm 2: Citadel of Skulls, p. 66_
 

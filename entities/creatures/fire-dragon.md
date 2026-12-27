@@ -3,7 +3,7 @@ title: "Fire Dragon"
 slug: fire-dragon
 type: creature
 created: 2026-12-24
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [rt]
 tags: [creature, eldar, line-rt]
 sources:
@@ -38,7 +38,7 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| [Fusion Gun](../weapons/fusion-gun.md) | 20m | S/–/– | 2d10+9 E | 13 | 6 | Full | Reliable |
+| [Fusion Gun](../weapons/fusion-gun.md) | 20m | S/–/– | 2d10+9 E | 13 | 6 | Full | [Reliable](../qualities/reliable-quality.md) |
 | [Shuriken Pistol](../weapons/shuriken-pistol.md) | 30m | S/3/5 | 1d10+2 R | 4 | 40 | 2 Full | — |
 | xenos fighting knife | — | — | 1d5+4 R | 2 | — | — | — |
 

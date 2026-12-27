@@ -3,7 +3,7 @@ title: "Huskman Champion"
 slug: huskman-champion
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [creature, heretics-and-cultists, line-bc]
 sources:
@@ -40,6 +40,6 @@ sources:
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| Ancestral chitinous weaponry | Melee | 2d10+3 | 2 | Crippling (2) |
+| Ancestral chitinous weaponry | Melee | 2d10+3 | 2 | [Crippling](../qualities/crippling-quality.md) (2) |
 
 _Source: BC Tome of Decay, p. 104_

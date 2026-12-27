@@ -3,7 +3,7 @@ title: "Logos Daemonis"
 slug: logos-daemonis
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dh1]
 tags: [creature, tech-heresy-and-constructs, line-dh1]
 sources:
@@ -38,8 +38,8 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Piercing, crushing ribbons | 1d10+10 I or R | — | Primitive, Warp Weapon |
-| limb-body | 1d10+10 I | — | Primitive, Unwieldy |
+| Piercing, crushing ribbons | 1d10+10 I or R | — | [Primitive](../qualities/primitive-quality.md), [Warp Weapon](../qualities/warp-weapon-quality.md) |
+| limb-body | 1d10+10 I | — | [Primitive](../qualities/primitive-quality.md), [Unwieldy](../qualities/unwieldy-quality.md) |
 
 The creature may attack targets up to 10m away with its ribbons.
 

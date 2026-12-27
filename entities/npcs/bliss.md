@@ -36,7 +36,7 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| [Knife](../weapons/knife.md) | 3m | — | 1d5+2 R | — | — | — | Primitive |
+| [Knife](../weapons/knife.md) | 3m | — | 1d5+2 R | — | — | — | [Primitive](../qualities/primitive-quality.md) |
 | [stub automatic](../weapons/stub-automatic.md) | 30m | S/3/– | 1d10+3 I | 0 | 9 | Full | — |
 
 _Includes Strength Bonus._

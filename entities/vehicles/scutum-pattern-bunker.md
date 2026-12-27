@@ -37,8 +37,8 @@ sources:
 
 | Weapon | Mounting | Facing | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|---|
-| [Autocannon](../weapons/autocannon.md) | Pintle | Front/Right/ Left | 300m | S/3/– | 3d10+8 I | 6 | 20 | 2 Full | Ogryn-Proof, Reliable |
-| [Heavy Bolter](../weapons/heavy-bolter.md) | Pintle | Front/Right/ Left | 150m | –/–/6 | 1d10+8 X | 5 | 60 | Full | Tearing |
+| [Autocannon](../weapons/autocannon.md) | Pintle | Front/Right/ Left | 300m | S/3/– | 3d10+8 I | 6 | 20 | 2 Full | [Ogryn-Proof](../qualities/ogryn-proof-quality.md), [Reliable](../qualities/reliable-quality.md) |
+| [Heavy Bolter](../weapons/heavy-bolter.md) | Pintle | Front/Right/ Left | 150m | –/–/6 | 1d10+8 X | 5 | 60 | Full | [Tearing](../qualities/tearing-quality.md) |
 
 ## Description
 

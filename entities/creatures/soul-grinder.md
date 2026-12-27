@@ -3,7 +3,7 @@ title: "Soul Grinder"
 slug: soul-grinder
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc, ow]
 tags: [creature, daemons-unaligned, line-bc, line-ow]
 sources:
@@ -40,11 +40,11 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Special |
 |---|---|---|---|---|---|---|
-| Daemon claw/blade | Melee | — | — | 2d10+10 R | 4 | Razor Sharp |
-| mechanical claw | Melee | — | — | 2d10+12 R | 6 | Tearing, Unwieldy |
-| harvester cannon | Heavy | 180m | 3/6/12 | 1d10+6 I | 2 | Devastating [3] |
-| mawcannon gout fire | Heavy | 45m | S/–/– | 2d10 I | 3 | Devastating [3], Spray, Toxic |
-| mawcannon spittle fire | Heavy | 210m | S/–/– | 2d10+5 X | 5 | Blast [4], Devastating [4], Recharge, Toxic |
+| Daemon claw/blade | Melee | — | — | 2d10+10 R | 4 | [Razor Sharp](../qualities/razor-sharp-quality.md) |
+| mechanical claw | Melee | — | — | 2d10+12 R | 6 | [Tearing](../qualities/tearing-quality.md), [Unwieldy](../qualities/unwieldy-quality.md) |
+| harvester cannon | Heavy | 180m | 3/6/12 | 1d10+6 I | 2 | [Devastating](../qualities/devastating-quality.md) [3] |
+| mawcannon gout fire | Heavy | 45m | S/–/– | 2d10 I | 3 | [Devastating](../qualities/devastating-quality.md) [3], [Spray](../qualities/spray-quality.md), [Toxic](../qualities/toxic-quality.md) |
+| mawcannon spittle fire | Heavy | 210m | S/–/– | 2d10+5 X | 5 | [Blast](../qualities/blast-quality.md) [4], [Devastating](../qualities/devastating-quality.md) [4], [Recharge](../qualities/recharge-quality.md), [Toxic](../qualities/toxic-quality.md) |
 
 _Source: BC Tome of Excess, p. 89_
 
@@ -86,9 +86,9 @@ The same engine or mount under the rules for vehicles.
 
 | Weapon | Facing | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|---|
-| Crushing claws (2) | — | Melee | — | — | 2d10+10 R | 8 | — | — | Tearing, Unwieldy |
-| [Harvester](../weapons/harvester.md) | Front | — | 75m | –/–/15 | 1d10+6 I | 4 | — | — | Storm |
-| Mawcannon | Front | — | 20m | S/–/– | 2d10+10 E | 6 | — | — | Corrosive, Spray |
+| Crushing claws (2) | — | Melee | — | — | 2d10+10 R | 8 | — | — | [Tearing](../qualities/tearing-quality.md), [Unwieldy](../qualities/unwieldy-quality.md) |
+| [Harvester](../weapons/harvester.md) | Front | — | 75m | –/–/15 | 1d10+6 I | 4 | — | — | [Storm](../qualities/storm-quality.md) |
+| Mawcannon | Front | — | 20m | S/–/– | 2d10+10 E | 6 | — | — | [Corrosive](../qualities/corrosive-quality.md), [Spray](../qualities/spray-quality.md) |
 
 ##### Special rules
 
@@ -124,9 +124,9 @@ _Source: OW Core Rulebook, p. 356_
 
 | Weapon | Facing | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|---|
-| Crushing Claws (2) | — | Melee | — | — | 2d10+10 R | 8 | — | — | Tearing, Unwieldy |
-| [Harvester](../weapons/harvester.md) | Front | — | 75m | –/–/15 | 1d10+6 I | 4 | — | — | Storm |
-| Mawcannon | Front | — | 20m | S/–/– | 2d10+10 E | 6 | — | — | Corrosive, Spray |
+| Crushing Claws (2) | — | Melee | — | — | 2d10+10 R | 8 | — | — | [Tearing](../qualities/tearing-quality.md), [Unwieldy](../qualities/unwieldy-quality.md) |
+| [Harvester](../weapons/harvester.md) | Front | — | 75m | –/–/15 | 1d10+6 I | 4 | — | — | [Storm](../qualities/storm-quality.md) |
+| Mawcannon | Front | — | 20m | S/–/– | 2d10+10 E | 6 | — | — | [Corrosive](../qualities/corrosive-quality.md), [Spray](../qualities/spray-quality.md) |
 
 ##### Special rules
 

@@ -3,7 +3,7 @@ title: "Haemodryad"
 slug: haemodryad
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [creature, beasts-and-monsters, line-bc]
 sources:
@@ -38,7 +38,7 @@ sources:
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| Poisoned Barbs | Melee | 1d10+3 I | 2 | Toxic [4], Tearing |
+| Poisoned Barbs | Melee | 1d10+3 I | 2 | [Toxic](../qualities/toxic-quality.md) [4], [Tearing](../qualities/tearing-quality.md) |
 
 ### Special rules
 

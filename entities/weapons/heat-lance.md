@@ -3,7 +3,7 @@ title: "Heat Lance"
 slug: heat-lance
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -17,7 +17,7 @@ class: ["Basic"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT The Soul Reaver | 111 | official | Basic | 50m | S/–/– | 1d10+15 E | 15 | 10 | 2 Full | Accurate | 6 kg | Very Rare |
+| RT The Soul Reaver | 111 | official | Basic | 50m | S/–/– | 1d10+15 E | 15 | 10 | 2 Full | [Accurate](../qualities/accurate-quality.md) | 6 kg | Very Rare |
 
 ## Description
 

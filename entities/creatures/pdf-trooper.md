@@ -34,8 +34,8 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| [Lasgun](../weapons/lasgun.md) | 100m | S/3/– | 1d10+3 E | 0 | 60 | Full | Reliable |
-| [knife](../weapons/knife.md) | 1m | — | 1d5+3 R | — | — | — | Primitive |
+| [Lasgun](../weapons/lasgun.md) | 100m | S/3/– | 1d10+3 E | 0 | 60 | Full | [Reliable](../qualities/reliable-quality.md) |
+| [knife](../weapons/knife.md) | 1m | — | 1d5+3 R | — | — | — | [Primitive](../qualities/primitive-quality.md) |
 
 _Includes Strength Bonus._
 

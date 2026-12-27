@@ -21,11 +21,11 @@ class: ["Pistol"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 Core Rulebook | 132 | official | Pistol | 15m | S/–/– | 1d10+2 I | 0 | 1 | 3 Full | Primitive, UnreliableInaccurate | 4 kg | 10 | Common |
-| RT Core Rulebook | 120 | official | Pistol | 15m | S/–/– | 1d10+2 I | 0 | 1 | 3 Full | Primitive, Unreliable, Inaccurate | 4 kg | — | Common |
-| BC Core Rulebook | 155 | official | Pistol | 15m | S/–/– | 1d10+2 I | 0 | 1 | 3 Full | Primitive (8), Innacurate, Unreliable | 3 kg | — | Common |
-| OW Core Rulebook | 176 | official | Pistol | 15m | S/–/– | 1d10+2 I | 0 | 1 | 3 Full | Primitive (8), Inaccurate, Unreliable | 3 kg | — | Common |
-| DH2 Enemies Within | 44 | official | Pistol | 15m | S/–/– | 1d10+2 I | 0 | 1 | 2 Full | Inaccurate, Primitive (8), Unreliable | 3 kg | — | Common |
+| DH1 Core Rulebook | 132 | official | Pistol | 15m | S/–/– | 1d10+2 I | 0 | 1 | 3 Full | [Primitive](../qualities/primitive-quality.md), UnreliableInaccurate | 4 kg | 10 | Common |
+| RT Core Rulebook | 120 | official | Pistol | 15m | S/–/– | 1d10+2 I | 0 | 1 | 3 Full | [Primitive](../qualities/primitive-quality.md), [Unreliable](../qualities/unreliable-quality.md), [Inaccurate](../qualities/inaccurate-quality.md) | 4 kg | — | Common |
+| BC Core Rulebook | 155 | official | Pistol | 15m | S/–/– | 1d10+2 I | 0 | 1 | 3 Full | [Primitive](../qualities/primitive-quality.md) (8), [Innacurate](../qualities/inaccurate-quality.md), [Unreliable](../qualities/unreliable-quality.md) | 3 kg | — | Common |
+| OW Core Rulebook | 176 | official | Pistol | 15m | S/–/– | 1d10+2 I | 0 | 1 | 3 Full | [Primitive](../qualities/primitive-quality.md) (8), [Inaccurate](../qualities/inaccurate-quality.md), [Unreliable](../qualities/unreliable-quality.md) | 3 kg | — | Common |
+| DH2 Enemies Within | 44 | official | Pistol | 15m | S/–/– | 1d10+2 I | 0 | 1 | 2 Full | [Inaccurate](../qualities/inaccurate-quality.md), [Primitive](../qualities/primitive-quality.md) (8), [Unreliable](../qualities/unreliable-quality.md) | 3 kg | — | Common |
 
 ## Description
 

@@ -3,7 +3,7 @@ title: "Tech-Priest Hadron Shard"
 slug: tech-priest-hadron-shard
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [rt]
 tags: [npc, people-of-the-imperium, line-rt]
 sources:
@@ -36,7 +36,7 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| [Omnissian Axe](../weapons/omnissian-axe.md) | 2d10+8 E | 6 | Power Field, Unbalanced |
+| [Omnissian Axe](../weapons/omnissian-axe.md) | 2d10+8 E | 6 | [Power Field](../qualities/power-field-quality.md), [Unbalanced](../qualities/unbalanced-quality.md) |
 
 ### Special rules
 

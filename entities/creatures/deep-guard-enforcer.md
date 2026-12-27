@@ -41,8 +41,8 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Las Carbine](../weapons/las-carbine.md) | Basic | 75m | S/2/– | 1d10+3 (E) | 0 | 60 | Half | Reliable |
-| Studded Iron Club | Melee | — | — | 1d10+4 (I) | 0 | — | — | Primitive (7) |
+| [Las Carbine](../weapons/las-carbine.md) | Basic | 75m | S/2/– | 1d10+3 (E) | 0 | 60 | Half | [Reliable](../qualities/reliable-quality.md) |
+| Studded Iron Club | Melee | — | — | 1d10+4 (I) | 0 | — | — | [Primitive](../qualities/primitive-quality.md) (7) |
 
 ### Special rules
 

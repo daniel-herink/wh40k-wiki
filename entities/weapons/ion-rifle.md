@@ -3,7 +3,7 @@ title: "Ion Rifle"
 slug: ion-rifle
 type: weapon
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -19,9 +19,9 @@ class: ["Basic", "Heavy"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT Tau Character Guide | 29 | official | Basic | 110m | S/2/4 | 2d10+5 E | 5 | 24 | Full | Overcharge (6) | 12 kg | Near Unique |
-| RT Twilight Crusade | 114 | official | Basic | 110m | S/2/4 | 2d10+5 E | 5 | 24 | Full | Overcharge (6) | 12 kg | Near Unique |
-| RT Fear and Loathing 1.5.2 | 74 | fan | Heavy | 110m | S/2/- | 2d10+10E | 6 | 12 | Full | Overcharge | — | Near Unique |
+| RT Tau Character Guide | 29 | official | Basic | 110m | S/2/4 | 2d10+5 E | 5 | 24 | Full | [Overcharge](../qualities/overcharge-quality.md) (6) | 12 kg | Near Unique |
+| RT Twilight Crusade | 114 | official | Basic | 110m | S/2/4 | 2d10+5 E | 5 | 24 | Full | [Overcharge](../qualities/overcharge-quality.md) (6) | 12 kg | Near Unique |
+| RT Fear and Loathing 1.5.2 | 74 | fan | Heavy | 110m | S/2/- | 2d10+10E | 6 | 12 | Full | [Overcharge](../qualities/overcharge-quality.md) | — | Near Unique |
 
 ## Description
 

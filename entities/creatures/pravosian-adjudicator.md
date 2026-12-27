@@ -41,8 +41,8 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| Silenced [Laspistol](../weapons/laspistol.md) | Pistol | 15m | S/2/– | 1d10+1 (E) | 0 | 15 | Half | Compact, Reliable, Silencer |
-| Poisoned Mono-Stiletto | Melee | 5m | — | 1d5+4 (R) | 0 | — | — | Toxic (3), Thrown |
+| Silenced [Laspistol](../weapons/laspistol.md) | Pistol | 15m | S/2/– | 1d10+1 (E) | 0 | 15 | Half | Compact, [Reliable](../qualities/reliable-quality.md), Silencer |
+| Poisoned Mono-Stiletto | Melee | 5m | — | 1d5+4 (R) | 0 | — | — | [Toxic](../qualities/toxic-quality.md) (3), Thrown |
 
 ### Special rules
 

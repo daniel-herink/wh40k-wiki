@@ -3,7 +3,7 @@ title: "Rak'Gol Intimidator"
 slug: rakgol-intimidator
 type: weapon
 created: 2026-12-23
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -17,7 +17,7 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|
-| RT The Koronus Bestiary | 88 | official | Melee | 1d10+4 E | 2 | Shocking | 5 kg | Extremely Rare |
+| RT The Koronus Bestiary | 88 | official | Melee | 1d10+4 E | 2 | [Shocking](../qualities/shocking-quality.md) | 5 kg | Extremely Rare |
 
 ## Description
 

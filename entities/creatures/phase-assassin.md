@@ -3,7 +3,7 @@ title: "Phase-Assassin"
 slug: phase-assassin
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [creature, heretics-and-cultists, line-bc]
 sources:
@@ -38,8 +38,8 @@ sources:
 
 | Weapon | Class | Range | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| Phase-assassin Daemon-blade | — | — | 1d10+4 R | 3 | — | — | Crippling (3), Tearing, Razor Sharp |
-| [Bolt Pistol](../weapons/bolt-pistol.md) | Pistol | 30m | 1d10+5 X | 4 | 8 | Half | Tearing |
+| Phase-assassin Daemon-blade | — | — | 1d10+4 R | 3 | — | — | [Crippling](../qualities/crippling-quality.md) (3), [Tearing](../qualities/tearing-quality.md), [Razor Sharp](../qualities/razor-sharp-quality.md) |
+| [Bolt Pistol](../weapons/bolt-pistol.md) | Pistol | 30m | 1d10+5 X | 4 | 8 | Half | [Tearing](../qualities/tearing-quality.md) |
 
 _Source: BC Core Rulebook, p. 393_
 

@@ -39,13 +39,13 @@ sources:
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| Mechanised Claws | Melee | 1d10+2 (I) | 0 | Tearing |
+| Mechanised Claws | Melee | 1d10+2 (I) | 0 | [Tearing](../qualities/tearing-quality.md) |
 
 ### Special rules
 
 **Merge:** If the smelt-rat swarm is in contact with two other smelt-rat swarms, it can, as a Full Action, merge with them to form a single smelt-rat king. All three swarms are destroyed, and in their place, the king operates on this swarm’s Initiative.
 
-**Swarm:** The smelt-rat swarm reduces damage taken from weapons without either the Blast or Spray qualities by 2.
+**Swarm:** The smelt-rat swarm reduces damage taken from weapons without either the [Blast](../qualities/blast-quality.md) or [Spray](../qualities/spray-quality.md) qualities by 2.
 
 _Source: DH2 Core Rulebook, p. 403_
 

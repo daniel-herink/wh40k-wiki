@@ -3,7 +3,7 @@ title: "Archon Zaergarn Kul"
 slug: archon-zaergarn-kul
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [rt]
 tags: [npc, dark-eldar, line-rt]
 sources:
@@ -36,8 +36,8 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Blast pistol](../weapons/blast-pistol.md) | Pistol | 20m | S/–/– | 2d10+7 X | 20 | 8 | 2 Full | Felling [1], Proven [2] |
-| Best Craftsmanship agoniser talon | Melee | — | — | 1d10+9 R | 7 | — | — | Shocking, Tearing |
+| [Blast pistol](../weapons/blast-pistol.md) | Pistol | 20m | S/–/– | 2d10+7 X | 20 | 8 | 2 Full | [Felling](../qualities/felling-quality.md) [1], [Proven](../qualities/proven-quality.md) [2] |
+| Best Craftsmanship agoniser talon | Melee | — | — | 1d10+9 R | 7 | — | — | [Shocking](../qualities/shocking-quality.md), [Tearing](../qualities/tearing-quality.md) |
 
 _Source: RT The Soul Reaver, p. 123_
 

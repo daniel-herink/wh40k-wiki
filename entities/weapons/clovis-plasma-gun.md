@@ -3,7 +3,7 @@ title: "Clovis Plasma Gun"
 slug: clovis-plasma-gun
 type: weapon
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -17,7 +17,7 @@ class: ["Basic"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT Into the Storm | 114 | official | Basic | 60m | S/3/5 ※ | 1d10+5 E | 6 | 40 | 5 Full | Overheat | 20 kg | Extremely Rare |
+| RT Into the Storm | 114 | official | Basic | 60m | S/3/5 ※ | 1d10+5 E | 6 | 40 | 5 Full | [Overheat](../qualities/overheats-quality.md) | 20 kg | Extremely Rare |
 
 _※ RT Into the Storm p. 114: RoF printed as “1/3/5”, corrected to “S/3/5” (printing error)._
 

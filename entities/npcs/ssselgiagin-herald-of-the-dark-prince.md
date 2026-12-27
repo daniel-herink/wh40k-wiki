@@ -45,7 +45,7 @@ sources:
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| Quiverblade | Melee | 1d10+14 (R) | 2 | Shocking, Hallucinogenic (2) |
+| Quiverblade | Melee | 1d10+14 (R) | 2 | [Shocking](../qualities/shocking-quality.md), [Hallucinogenic](../qualities/hallucinogenic-quality.md) (2) |
 
 ### Special rules
 

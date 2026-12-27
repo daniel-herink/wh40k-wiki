@@ -3,7 +3,7 @@ title: "Volkite Charger"
 slug: volkite-charger
 type: weapon
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt]
 tags: [weapon, line-rt, fan-made]
 authority: fan
@@ -21,8 +21,8 @@ class: ["Basic"]
 
 | Source | Page | Authority | Mode | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT The Fringe is Yours | 124 | fan | – | Basic | 55m | S/2/- | 2d10+3E | 4 | 20 | 3 Full | Deflagrate | Very Rare |
-| RT The Fringe is Yours | 129 | fan | – | Basic | 55m | S/2/- | 2d10+3E | 4 | 20 | 3 Full | Deflagrate | Very Rare |
+| RT The Fringe is Yours | 124 | fan | – | Basic | 55m | S/2/- | 2d10+3E | 4 | 20 | 3 Full | [Deflagrate](../qualities/deflagrate-quality.md) | Very Rare |
+| RT The Fringe is Yours | 129 | fan | – | Basic | 55m | S/2/- | 2d10+3E | 4 | 20 | 3 Full | [Deflagrate](../qualities/deflagrate-quality.md) | Very Rare |
 
 ## Description
 

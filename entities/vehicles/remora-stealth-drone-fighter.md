@@ -36,7 +36,7 @@ sources:
 | Weapon | Mounting | Facing | Range | RoF | Damage | Pen | Clip | Special |
 |---|---|---|---|---|---|---|---|---|
 | Twin-linked long-barrelled burst cannons | Drone-operated | Front | 120m | –/–/10 | 2d10+2 E | 4 | 500 | — |
-| [Seeker missiles](../weapons/seeker-missile.md) | — | Front | 25km | S/–/– | 4d10+6 X | 8 | 1 | Blast [1] |
+| [Seeker missiles](../weapons/seeker-missile.md) | — | Front | 25km | S/–/– | 4d10+6 X | 8 | 1 | [Blast](../qualities/blast-quality.md) [1] |
 | Networked markerlight | Drone-operated | Front | 200m | S/–/– | — | — | — | — |
 
 ### Special rules

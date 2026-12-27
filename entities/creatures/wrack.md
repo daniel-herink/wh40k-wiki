@@ -52,7 +52,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| Envenomed blades, talons and injector-claws | Melee | 1d10+6 R | 2 | Tearing, Toxic |
+| Envenomed blades, talons and injector-claws | Melee | 1d10+6 R | 2 | [Tearing](../qualities/tearing-quality.md), [Toxic](../qualities/toxic-quality.md) |
 
 _Source: RT The Soul Reaver, p. 127_
 
@@ -96,10 +96,10 @@ _Source: RT The Soul Reaver, p. 127_
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| poisoned blades | Melee | — | — | 1d5+3 R | 2 | — | — | Toxic [2] |
-| [agoniser](../weapons/agoniser.md) | Melee | — | — | 1d10+3 E | 6 | — | — | Toxic [3] |
-| [mindphase gauntlet](../weapons/mindphase-gauntlet.md) | Melee | — | — | 1d10+3 E | 3 | — | — | Shocking |
-| liquefier gun | Basic | 20m | S/–/– | 1d10+2 E | 2d5 | 6 | 2 Full | Spray, Corrosive |
+| poisoned blades | Melee | — | — | 1d5+3 R | 2 | — | — | [Toxic](../qualities/toxic-quality.md) [2] |
+| [agoniser](../weapons/agoniser.md) | Melee | — | — | 1d10+3 E | 6 | — | — | [Toxic](../qualities/toxic-quality.md) [3] |
+| [mindphase gauntlet](../weapons/mindphase-gauntlet.md) | Melee | — | — | 1d10+3 E | 3 | — | — | [Shocking](../qualities/shocking-quality.md) |
+| liquefier gun | Basic | 20m | S/–/– | 1d10+2 E | 2d5 | 6 | 2 Full | [Spray](../qualities/spray-quality.md), [Corrosive](../qualities/corrosive-quality.md) |
 
 #### Special rules
 
@@ -141,8 +141,8 @@ _Source: OW Core Rulebook, p. 360_
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Liquifier Gun](../weapons/liquifier-gun.md) | Basic | 20m | S/–/– | 1d10+2 (E) | 2d5 | 6 | 2 Full | Spray, Corrosive |
-| Poisoned Blade | Melee | — | — | 1d10+6 (R) | 2 | — | — | Toxic (2) |
+| [Liquifier Gun](../weapons/liquifier-gun.md) | Basic | 20m | S/–/– | 1d10+2 (E) | 2d5 | 6 | 2 Full | [Spray](../qualities/spray-quality.md), [Corrosive](../qualities/corrosive-quality.md) |
+| Poisoned Blade | Melee | — | — | 1d10+6 (R) | 2 | — | — | [Toxic](../qualities/toxic-quality.md) (2) |
 
 #### Special rules
 

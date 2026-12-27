@@ -35,7 +35,7 @@ sources:
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
 | [Bolt pistol](../weapons/bolt-pistol.md) | 30m | S/2/– | 1d10+5 X | 4 | 12 | Full | — |
-| [chainsword](../weapons/chainsword.md) | — | — | 1d10+6 R | 2 | — | — | Tearing |
+| [chainsword](../weapons/chainsword.md) | — | — | 1d10+6 R | 2 | — | — | [Tearing](../qualities/tearing-quality.md) |
 
 _Includes Strength Bonus._
 

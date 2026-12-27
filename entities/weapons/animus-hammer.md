@@ -3,7 +3,7 @@ title: "Animus Hammer"
 slug: animus-hammer
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh2]
 tags: [weapon, line-dh2]
 sources:
@@ -17,7 +17,7 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|
-| DH2 Enemies Beyond | 43 | official | Melee | – | 2d10+10 E† | 4 | Daemonbane, Force, Power Field, Unwieldy | 8 kg | Near Unique |
+| DH2 Enemies Beyond | 43 | official | Melee | – | 2d10+10 E† | 4 | [Daemonbane](../qualities/daemonbane-quality.md), [Force](../qualities/force-quality.md), [Power Field](../qualities/power-field-quality.md), [Unwieldy](../qualities/unwieldy-quality.md) | 8 kg | Near Unique |
 
 ## Description
 

@@ -21,11 +21,11 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|
-| DH1 Core Rulebook | 140 | official | Melee | — | 1d10 I | 0 | Balanced, Primitive | 3 kg | 10 | Plentiful |
-| RT Core Rulebook | 132 | official | Melee | — | 1d10 I | 0 | Balanced, Primitive | 3 kg | — | Plentiful |
-| BC Core Rulebook | 166 | official | Melee | — | 1d10 I | 0 | Primitive (7), Balanced | 3 kg | — | Plentiful |
-| OW Core Rulebook | 186 | official | Melee | — | 1d10 I | 0 | Balanced, Primitive (7) | 3 kg | — | Plentiful |
-| DH2 Core Rulebook | 160 | official | Melee | — | 1d10 I | 0 | Balanced, Primitive (7) | 3 kg | — | Plentiful |
+| DH1 Core Rulebook | 140 | official | Melee | — | 1d10 I | 0 | [Balanced](../qualities/balanced-quality.md), [Primitive](../qualities/primitive-quality.md) | 3 kg | 10 | Plentiful |
+| RT Core Rulebook | 132 | official | Melee | — | 1d10 I | 0 | [Balanced](../qualities/balanced-quality.md), [Primitive](../qualities/primitive-quality.md) | 3 kg | — | Plentiful |
+| BC Core Rulebook | 166 | official | Melee | — | 1d10 I | 0 | [Primitive](../qualities/primitive-quality.md) (7), [Balanced](../qualities/balanced-quality.md) | 3 kg | — | Plentiful |
+| OW Core Rulebook | 186 | official | Melee | — | 1d10 I | 0 | [Balanced](../qualities/balanced-quality.md), [Primitive](../qualities/primitive-quality.md) (7) | 3 kg | — | Plentiful |
+| DH2 Core Rulebook | 160 | official | Melee | — | 1d10 I | 0 | [Balanced](../qualities/balanced-quality.md), [Primitive](../qualities/primitive-quality.md) (7) | 3 kg | — | Plentiful |
 
 ## Description
 

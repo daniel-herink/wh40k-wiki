@@ -3,7 +3,7 @@ title: "Astartes Power Claymore"
 slug: astartes-power-claymore
 type: weapon
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dw]
 tags: [weapon, line-dw]
 sources:
@@ -17,7 +17,7 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Dam | Pen | Special | Wt | Req | Renown |
 |---|---|---|---|---|---|---|---|---|---|
-| DW Rites of Battle | 148 | official | Melee | 2d10+6 E | 6 | Power Field, Unwieldy, Devastating (1) | 18 kg | 15 | Distinguished |
+| DW Rites of Battle | 148 | official | Melee | 2d10+6 E | 6 | [Power Field](../qualities/power-field-quality.md), [Unwieldy](../qualities/unwieldy-quality.md), [Devastating](../qualities/devastating-quality.md) (1) | 18 kg | 15 | Distinguished |
 
 ## Description
 

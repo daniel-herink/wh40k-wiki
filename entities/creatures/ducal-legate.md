@@ -3,7 +3,7 @@ title: "Ducal Legate"
 slug: ducal-legate
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [ow]
 tags: [creature, outlaws-and-renegades, line-ow]
 sources:
@@ -53,8 +53,8 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 | Weapon | Class | Range | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| [Bolt pistol](../weapons/bolt-pistol.md) | — | 30m | 1d10+5 X | 4 | 8 | Full | Ranged, Tearing |
-| [power sword](../weapons/power-sword.md) | Melee | — | 1d10+8 E | 5 | — | — | Balanced, Power Field |
+| [Bolt pistol](../weapons/bolt-pistol.md) | — | 30m | 1d10+5 X | 4 | 8 | Full | Ranged, [Tearing](../qualities/tearing-quality.md) |
+| [power sword](../weapons/power-sword.md) | Melee | — | 1d10+8 E | 5 | — | — | [Balanced](../qualities/balanced-quality.md), [Power Field](../qualities/power-field-quality.md) |
 
 #### Special rules
 
@@ -96,8 +96,8 @@ _Source: OW Final Testament, p. 127_
 
 | Weapon | Class | Range | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| [Bolt pistol](../weapons/bolt-pistol.md) | — | 30m | 1d10+5 X | 4 | 8 | Full | Ranged, Tearing |
-| [power sword](../weapons/power-sword.md) | Melee | — | 1d10+8 E | 5 | — | — | Balanced, Power Field |
+| [Bolt pistol](../weapons/bolt-pistol.md) | — | 30m | 1d10+5 X | 4 | 8 | Full | Ranged, [Tearing](../qualities/tearing-quality.md) |
+| [power sword](../weapons/power-sword.md) | Melee | — | 1d10+8 E | 5 | — | — | [Balanced](../qualities/balanced-quality.md), [Power Field](../qualities/power-field-quality.md) |
 
 #### Special rules
 

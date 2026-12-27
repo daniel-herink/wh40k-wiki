@@ -3,7 +3,7 @@ title: "Hulking Chaos Mutant"
 slug: hulking-chaos-mutant
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [ow]
 tags: [creature, mutants, line-ow]
 sources:
@@ -41,7 +41,7 @@ sources:
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
 | Huge fist | Melee | — | — | 1d10+7 I | 0 | — | — | — |
-| [heavy stubber](../weapons/heavy-stubber.md) | Heavy | 100m | –/–/8 | 1d10+4 I | 3 | 80 | 2 Full | Ogryn-Proof |
+| [heavy stubber](../weapons/heavy-stubber.md) | Heavy | 100m | –/–/8 | 1d10+4 I | 3 | 80 | 2 Full | [Ogryn-Proof](../qualities/ogryn-proof-quality.md) |
 
 _Source: OW Core Rulebook, p. 354_
 

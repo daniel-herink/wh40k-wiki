@@ -28,8 +28,8 @@ aliases: ["M41 Multi-laser", "M41 Multilaser"]
 | Source | Page | Authority | Mode | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | DH1 The Inquisitor's Handbook | 178 | official | — | Heavy | 250m | –/–/10 | 3d10+3 E | 4 | 60 | 3 Full | — | 50kg† | 2,000 | Scarce |
-| DH1 Las Weapons | 6 | fan | — | Heavy | 400m | -/4/10 | by magazine | by magazine | Multi-Lasgenerator | 8 Full | Reliable, Inaccurate, Tripod, Flak plate | 65 kg | 6000 | Very Rare |
-| RT The Fringe is Yours | 95 | fan | – | Heavy | 150m | -/-/5 | 2d10+10E | 2 | — | — | Reliable | — | — | Very Rare |
+| DH1 Las Weapons | 6 | fan | — | Heavy | 400m | -/4/10 | by magazine | by magazine | Multi-Lasgenerator | 8 Full | [Reliable](../qualities/reliable-quality.md), [Inaccurate](../qualities/inaccurate-quality.md), [Tripod](../qualities/tripod-quality.md), [Flak plate](../qualities/flak-plate-quality.md) | 65 kg | 6000 | Very Rare |
+| RT The Fringe is Yours | 95 | fan | – | Heavy | 150m | -/-/5 | 2d10+10E | 2 | — | — | [Reliable](../qualities/reliable-quality.md) | — | — | Very Rare |
 
 ### Description
 
@@ -53,8 +53,8 @@ _Source: RT The Fringe is Yours, p. 97 (fan)_
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| BC Core Rulebook (as “M41 Multilaser”) | 155 | official | Heavy | 150m | –/–/5 | 2d10+10 E | 2 | 100 | 2 Full | Reliable | 35 kg | Very Rare |
-| OW Core Rulebook | 175 | official | Heavy | 150m | –/–/5 | 2d10+10 E | 2 | 100 | 2 Full | Reliable | 35 kg | Very Rare |
+| BC Core Rulebook (as “M41 Multilaser”) | 155 | official | Heavy | 150m | –/–/5 | 2d10+10 E | 2 | 100 | 2 Full | [Reliable](../qualities/reliable-quality.md) | 35 kg | Very Rare |
+| OW Core Rulebook | 175 | official | Heavy | 150m | –/–/5 | 2d10+10 E | 2 | 100 | 2 Full | [Reliable](../qualities/reliable-quality.md) | 35 kg | Very Rare |
 
 ### Description
 

@@ -3,7 +3,7 @@ title: "Reaper Launcher"
 slug: reaper-launcher
 type: weapon
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt]
 tags: [weapon, line-rt, fan-made]
 authority: fan
@@ -21,8 +21,8 @@ class: ["Heavy"]
 
 | Source | Page | Authority | Mode | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT Eldar Character Guide | 54 | fan | — | Heavy | 275m | –/–/6 | 2d10+2 X | 7 | 60 | 2 Full | Accurate, Reliable, Auto-Stabilised | 20 kg | Unique |
-| RT Fear and Loathing 1.5.2 | 86 | fan | – | Heavy | 275m | -/-/6 | 2d10+2X | 7 | 60 | 2 Full | Accurate, Reliable | — | Near Unique |
+| RT Eldar Character Guide | 54 | fan | — | Heavy | 275m | –/–/6 | 2d10+2 X | 7 | 60 | 2 Full | [Accurate](../qualities/accurate-quality.md), [Reliable](../qualities/reliable-quality.md), Auto-Stabilised | 20 kg | Unique |
+| RT Fear and Loathing 1.5.2 | 86 | fan | – | Heavy | 275m | -/-/6 | 2d10+2X | 7 | 60 | 2 Full | [Accurate](../qualities/accurate-quality.md), [Reliable](../qualities/reliable-quality.md) | — | Near Unique |
 
 ## Description
 

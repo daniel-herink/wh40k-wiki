@@ -3,7 +3,7 @@ title: "Buckler"
 slug: buckler
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -17,7 +17,7 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|
-| DH1 The Inquisitor's Handbook | 100 | official | Melee | — | 1d5–2 I | 0 | Balanced, Primitive | 1 kg | 30 | Common |
+| DH1 The Inquisitor's Handbook | 100 | official | Melee | — | 1d5–2 I | 0 | [Balanced](../qualities/balanced-quality.md), [Primitive](../qualities/primitive-quality.md) | 1 kg | 30 | Common |
 
 ## Description
 

@@ -3,7 +3,7 @@ title: "Double Flail"
 slug: double-flail
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -17,7 +17,7 @@ class: ["Exotic"]
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|
-| DH1 The Inquisitor's Handbook | 100 | official | Exotic | — | 1d10 I | 0 | Flexible, Primitive | 4 kg | 28 | Scarce |
+| DH1 The Inquisitor's Handbook | 100 | official | Exotic | — | 1d10 I | 0 | [Flexible](../qualities/flexible-quality.md), [Primitive](../qualities/primitive-quality.md) | 4 kg | 28 | Scarce |
 
 ## Description
 

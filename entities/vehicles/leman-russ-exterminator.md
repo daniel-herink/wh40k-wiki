@@ -38,10 +38,10 @@ sources:
 
 | Weapon | Mounting | Facing | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|---|
-| Exterminator cannon | Turret | — | 500m | S/6/– | 3d10+8 I | 6 | 120 | 2 Full | Reliable, Twin-Linked |
-| [Heavy bolter](../weapons/heavy-bolter.md) † | Hull | Front | 150m | –/–/6 | 1d10+8 X | 5 | 60 | Full | Tearing |
-| [Lascannon](../weapons/lascannon.md) † | Hull | Front | — | S/–/– | 5d10+10 E | 10 | 30 | 2 Full | Proven [3] |
-| [Heavy flamer](../weapons/heavy-flamer.md) † | Hull | Front | 30m | S/–/– | 1d10+5 E | 4 | 20 | 2 Full | Flame, Spray |
+| Exterminator cannon | Turret | — | 500m | S/6/– | 3d10+8 I | 6 | 120 | 2 Full | [Reliable](../qualities/reliable-quality.md), [Twin-Linked](../qualities/twin-linked-quality.md) |
+| [Heavy bolter](../weapons/heavy-bolter.md) † | Hull | Front | 150m | –/–/6 | 1d10+8 X | 5 | 60 | Full | [Tearing](../qualities/tearing-quality.md) |
+| [Lascannon](../weapons/lascannon.md) † | Hull | Front | — | S/–/– | 5d10+10 E | 10 | 30 | 2 Full | [Proven](../qualities/proven-quality.md) [3] |
+| [Heavy flamer](../weapons/heavy-flamer.md) † | Hull | Front | 30m | S/–/– | 1d10+5 E | 4 | 20 | 2 Full | [Flame](../qualities/flame-quality.md), [Spray](../qualities/spray-quality.md) |
 
 † Hull mounted weapon (choose one of the following).
 
@@ -49,11 +49,11 @@ sources:
 
 | Weapon | Mounting | Facing | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|---|
-| [Heavy bolters](../weapons/heavy-bolter.md) † | Sponson | Left/Right | 150m | –/–/6 | 1d10+8 X | 5 | 60 | Full | Tearing |
-| [Heavy flamers](../weapons/heavy-flamer.md) † | Sponson | Left/Right | 30m | S/–/– | 1d10+5 E | 4 | 20 | 2 Full | Flame, Spray |
-| [Plasma cannons](../weapons/plasma-cannon.md) † | Sponson | Left/Right | 120m | S/–/– | 2d10+10 E | 8 | 32 | 5 Full | Blast [1], Maximal, Overheat |
+| [Heavy bolters](../weapons/heavy-bolter.md) † | Sponson | Left/Right | 150m | –/–/6 | 1d10+8 X | 5 | 60 | Full | [Tearing](../qualities/tearing-quality.md) |
+| [Heavy flamers](../weapons/heavy-flamer.md) † | Sponson | Left/Right | 30m | S/–/– | 1d10+5 E | 4 | 20 | 2 Full | [Flame](../qualities/flame-quality.md), [Spray](../qualities/spray-quality.md) |
+| [Plasma cannons](../weapons/plasma-cannon.md) † | Sponson | Left/Right | 120m | S/–/– | 2d10+10 E | 8 | 32 | 5 Full | [Blast](../qualities/blast-quality.md) [1], [Maximal](../qualities/maximal-quality.md), [Overheat](../qualities/overheats-quality.md) |
 | [Heavy stubber](../weapons/heavy-stubber.md) †† | Pintle | — | 100m | –/–/8 | 1d10+4 I | 3 | 75 | 2 Full | — |
-| [Storm bolter](../weapons/storm-bolter.md) †† | Pintle | — | 90m | S/2/4 | 1d10+5 X | 4 | 60 | Full | Storm, Tearing |
+| [Storm bolter](../weapons/storm-bolter.md) †† | Pintle | — | 90m | S/2/4 | 1d10+5 X | 4 | 60 | Full | [Storm](../qualities/storm-quality.md), [Tearing](../qualities/tearing-quality.md) |
 
 † The Exterminator may take two sponson-mounted weapons (choose one of the following).
 

@@ -3,7 +3,7 @@ title: "Praedatoris of the Starry Order"
 slug: praedatoris-of-the-starry-order
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dh1]
 tags: [creature, daemons-unaligned, line-dh1]
 sources:
@@ -35,7 +35,7 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Fangs | 1d10+4 R | — | Primitive, Warp Weapon |
+| Fangs | 1d10+4 R | — | [Primitive](../qualities/primitive-quality.md), [Warp Weapon](../qualities/warp-weapon-quality.md) |
 
 _Includes Strength Bonus._
 

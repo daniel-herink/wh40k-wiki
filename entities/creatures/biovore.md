@@ -3,7 +3,7 @@ title: "Biovore"
 slug: biovore
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [creature, tyranids, line-dw]
 sources:
@@ -36,7 +36,7 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| Spore Mine Launcher | Heavy | 300m | S/–/– | 2d10+6 X | 8 | — | — | Blast (8/Special), Devastating (2), Tearing |
+| Spore Mine Launcher | Heavy | 300m | S/–/– | 2d10+6 X | 8 | — | — | [Blast](../qualities/blast-quality.md) (8/Special), [Devastating](../qualities/devastating-quality.md) (2), [Tearing](../qualities/tearing-quality.md) |
 | Teeth and Claws | — | — | — | 1d10+8 R | 3 | — | — | — |
 
 ### Special rules

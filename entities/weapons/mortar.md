@@ -3,7 +3,7 @@ title: "Mortar"
 slug: mortar
 type: weapon
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [rt, ow]
 tags: [weapon, line-rt, line-ow]
 sources:
@@ -27,7 +27,7 @@ aliases: ["Accatran Automatic Mortar", "Mortar (Locke)", "Mortar (Voss)"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| OW Core Rulebook | 176 | official | Heavy | 50– 300m | S/–/– | † | † | 1 | Full | Inaccurate, Indirect (2)† | 41 kg | Rare |
+| OW Core Rulebook | 176 | official | Heavy | 50– 300m | S/–/– | † | † | 1 | Full | [Inaccurate](../qualities/inaccurate-quality.md), [Indirect](../qualities/indirect-quality.md) (2)† | 41 kg | Rare |
 
 ### Description
 
@@ -39,7 +39,7 @@ _Source: OW Core Rulebook, p. 183_
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT Into the Storm | 114 | official | Heavy | 50- 300m | S/-/- | 2d10 X | 3 | 6 | 2 Full | Inaccurate, Blast (5) | 48 kg | Rare |
+| RT Into the Storm | 114 | official | Heavy | 50- 300m | S/-/- | 2d10 X | 3 | 6 | 2 Full | [Inaccurate](../qualities/inaccurate-quality.md), [Blast](../qualities/blast-quality.md) (5) | 48 kg | Rare |
 
 ### Description
 
@@ -51,7 +51,7 @@ _Source: RT Into the Storm, p. 116 (described under “Mortar”)_
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT Into the Storm | 114 | official | Heavy | 50- 300m | S/-/- | 2d10 X | 3 | 1 | Full | Inaccurate, Blast (5) | 41 kg | Rare |
+| RT Into the Storm | 114 | official | Heavy | 50- 300m | S/-/- | 2d10 X | 3 | 1 | Full | [Inaccurate](../qualities/inaccurate-quality.md), [Blast](../qualities/blast-quality.md) (5) | 41 kg | Rare |
 
 ### Description
 
@@ -61,7 +61,7 @@ Same text as [Mortar (Locke)](#mortar-locke).
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| OW Hammer of the Emperor | 115 | official | Heavy | 25– 200m | S/–/ | 5† | † | 5 | 4 Full | Inaccurate, Indirect† | 50 kg | Very Rare |
+| OW Hammer of the Emperor | 115 | official | Heavy | 25– 200m | S/–/ | 5† | † | 5 | 4 Full | [Inaccurate](../qualities/inaccurate-quality.md), [Indirect](../qualities/indirect-quality.md)† | 50 kg | Very Rare |
 
 ### Description
 
