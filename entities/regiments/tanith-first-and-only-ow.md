@@ -3,7 +3,7 @@ title: "Tanith First-and-Only (OW)"
 slug: tanith-first-and-only-ow
 type: ow-regiment
 created: 2026-12-24
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [ow]
 tags: [regiment, line-ow]
 sources:
@@ -37,7 +37,7 @@ Only War [regiment](regiments.md). The rules are those of the Tanith 1st “Gaun
 
 ### Ghosts in Name and Action
 
-The Tanith First-and-Only do not bear the name “Gaunt’s Ghosts” without reasons, one of which is their legendary and lethal stealth on the battlefield. As undisputed masters of stealth and special operations, they often settle encounters with the enemy before their hapless foes are even aware of their presence. Once per game session, after successfully hitting Unaware or Surprised target with an attack (and before rolling for Damage), a member of this regiment may spend a Fate Point to inflict Righteous Fury on any Damage die result of 8, 9, or 10 for that attack.
+The Tanith First-and-Only do not bear the name “Gaunt’s Ghosts” without reasons, one of which is their legendary and lethal stealth on the battlefield. As undisputed masters of stealth and special operations, they often settle encounters with the enemy before their hapless foes are even aware of their presence. Once per game session, after successfully hitting Unaware or Surprised target with an attack (and before rolling for Damage), a member of this regiment may spend a [Fate Point](../rules/fate-points.md#using-fate-points-ow) to inflict [Righteous Fury](../rules/attacks.md#righteous-fury-ow) on any Damage die result of 8, 9, or 10 for that attack.
 
 ### Distrustful of Authority
 
@@ -49,7 +49,7 @@ The loss of Tanith has left an indelible mark on the only regiment to come from 
 
 ### Diverse Recruits
 
-Over the years, the Tanith First-and-Only have lost many members of the original regiment on scattered battlefields, and there are no new recruits from their home world to succeed the fallen. Instead, the Tanith has received reinforcements from other worlds and regiments, creating a community of soldiers with drastically different places of origin. Each time a Squad from this regiment requests replacement members (to replace lost Comrades), the Game Master may choose to roll 1d10 instead of having the recruits come from the original core of the regiment. On a result of 3–4, the recruits come from the original survivors of Tanith. On a result of 5–7, they come from the Verhastites, and on a result of 7–10, the replacements come from the former Belladon 81st Recon. On a result of 1–2, however, the Squad receives no reinforcements at all, and must soldier on until its members can put in another request for troop support. Depending on how many members of the original regiment remain, the Game Master can decide whether or not replacement Player Characters should be members of the original Tanith or generate their characters from the other recruits (see Mixed Regiments on page 48).
+Over the years, the Tanith First-and-Only have lost many members of the original regiment on scattered battlefields, and there are no new recruits from their home world to succeed the fallen. Instead, the Tanith has received reinforcements from other worlds and regiments, creating a community of soldiers with drastically different places of origin. Each time a Squad from this regiment requests replacement members (to replace lost [Comrades](../rules/comrades.md#comrades-in-combat-ow)), the Game Master may choose to roll 1d10 instead of having the recruits come from the original core of the regiment. On a result of 3–4, the recruits come from the original survivors of Tanith. On a result of 5–7, they come from the Verhastites, and on a result of 7–10, the replacements come from the former Belladon 81st Recon. On a result of 1–2, however, the Squad receives no reinforcements at all, and must soldier on until its members can put in another request for troop support. Depending on how many members of the original regiment remain, the Game Master can decide whether or not replacement Player Characters should be members of the original Tanith or generate their characters from the other recruits (see Mixed Regiments on page 48).
 
 ## How it was created
 

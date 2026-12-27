@@ -3,7 +3,7 @@ title: "Scout Bike"
 slug: scout-bike
 type: vehicle
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [rt]
 tags: [vehicle, space-marines, line-rt]
 sources:
@@ -49,7 +49,7 @@ sources:
 
 **Targeter Array:** The driver of this vehicle gains the Auto-stabilized Trait for firing this vehicle’s weapons.
 
-**Open-topped:** Enemies may target the crew and passengers of the vehicle by using a Called Shot Attack Action.
+**Open-topped:** Enemies may target the crew and passengers of the vehicle by using a [Called Shot](../rules/combat-actions.md#combat-actions-table-rt) Attack Action.
 
 ## Description
 

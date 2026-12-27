@@ -36,7 +36,7 @@ sources:
 
 **Carrying Capacity:** These have an extended rear chassis and have a carrying capacity of five Space Marines in Scout Armour, or four Space Marines in power armour)
 
-**Renown:** Initiate
+**[Renown](../rules/missions.md#renown-dw):** Initiate
 
 ### Weapons
 

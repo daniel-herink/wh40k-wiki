@@ -3,7 +3,7 @@ title: "Inspire"
 slug: inspire
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-27
 lines: [dh1, rt, dw, bc]
 tags: [psychic-power, telepathy, line-dh1, line-rt, line-dw, line-bc]
 sources:
@@ -38,7 +38,7 @@ Discipline: [Telepathy](../psychic-disciplines/telepathy.md)
 
 ### Dark Heresy (1st ed.)
 
-You bolster your comrades by subtly implanting images of great courage, and masking various negative emotional stimuli, allowing them to swiftly shake off fears and doubts. A number of targets equal to your Willpower Bonus immediately overcome the effects of Pinning and Fear, and remain impervious to these effects for as long as they stay within Range and for as long as you sustain the power. Such psychic propaganda is frequently used amongst the Imperial Guard.
+You bolster your comrades by subtly implanting images of great courage, and masking various negative emotional stimuli, allowing them to swiftly shake off fears and doubts. A number of targets equal to your Willpower Bonus immediately overcome the effects of [Pinning](../rules/combat-circumstances.md) and Fear, and remain impervious to these effects for as long as they stay within Range and for as long as you sustain the power. Such psychic propaganda is frequently used amongst the Imperial Guard.
 
 _Source: DH1 Core Rulebook, p. 180_
 

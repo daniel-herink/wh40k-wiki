@@ -3,7 +3,7 @@ title: "Beast of Nurgle"
 slug: beast-of-nurgle
 type: creature
 created: 2026-12-24
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dh1, rt, bc, dh2]
 tags: [creature, daemons-of-nurgle, line-dh1, line-rt, line-bc, line-dh2]
 sources:
@@ -95,7 +95,7 @@ _Source: DH1 Daemon Hunter, p. 99_
 **††Spewing Tentacles:** The mass of tentacles and tubes on a Beast’s back can emit different substances each Round. The substances have a range of 10 metres and the Beast must succeed on a Ballistic Skill Test to hit its target. The options are:
 
 - Clouds Of Flies: Effects equal to a smoke grenade for 1d5 Rounds.
-- Foul Gases: All targets within 10 metres of the Beast must make a Difficult (–10) Toughness Test or become Stunned for 1d5 Rounds.
+- Foul Gases: All targets within 10 metres of the Beast must make a Difficult (–10) Toughness Test or become [Stunned](../rules/injury-and-healing.md) for 1d5 Rounds.
 - Noxious Fluids: The target may Dodge the jet of fluid, but cannot Parry it. Targets struck must make a Difficult (–10) Toughness Test or take 1d10 I points of Damage, ignoring Armour Points.
 
 **†††Trail of Slime:** Creatures who come in contact with the Beast’s slimy trail must make a Difficult (–10) Toughness Test or any current wounds become infected as they had been caused by a Toxic weapon.

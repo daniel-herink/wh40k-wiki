@@ -3,7 +3,7 @@ title: "Sister Piety, Ward Sentinel"
 slug: sister-piety-ward-sentinel
 type: npc
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dw]
 tags: [npc, people-of-the-imperium, line-dw]
 sources:
@@ -52,6 +52,6 @@ _Source: DW Rising Tempest, p. 125_
 
 Born on of Jove’s Descent, this stalwart woman now serves as the Ward Sentinel of Mount Sifr, safeguarding the populace of Eleusis from the horrors lurking within the Forbidden Minaret.
 
-BATTLE SISTER OF THE ORDER OF OUR MARTYRED LADY The Adepta Sororitas’ faith burns like fire. When used as a Horde, assume the entire Horde benefits from Wrath of the Righteous.
+BATTLE SISTER OF THE ORDER OF OUR MARTYRED LADY The Adepta Sororitas’ faith burns like fire. When used as a [Horde](../rules/hordes.md#hordes-dw), assume the entire Horde benefits from Wrath of the Righteous.
 
 _Source: DW Rising Tempest, p. 125–126_

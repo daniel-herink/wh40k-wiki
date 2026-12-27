@@ -3,7 +3,7 @@ title: "Scarlet Creeper"
 slug: scarlet-creeper
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [bc]
 tags: [creature, beasts-and-monsters, line-bc]
 sources:
@@ -48,6 +48,6 @@ _Source: BC Hand of Corruption, p. 134_
 
 ## Description
 
-Scarlet creepers are unpleasant insects that sometimes swarm through the mines eating everything in their path. These creatures are not intended to be used in a Horde, as they are already a Swarm. These creatures may be encountered as the Heretics make their way through the prison mines in Chapter II and possibly Chapter III.
+Scarlet creepers are unpleasant insects that sometimes swarm through the mines eating everything in their path. These creatures are not intended to be used in a [Horde](../rules/hordes.md#hordes-bc), as they are already a Swarm. These creatures may be encountered as the Heretics make their way through the prison mines in Chapter II and possibly Chapter III.
 
 _Source: BC Hand of Corruption, p. 134_

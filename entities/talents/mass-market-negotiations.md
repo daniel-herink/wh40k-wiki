@@ -3,7 +3,7 @@ title: "Mass Market Negotiations"
 slug: mass-market-negotiations
 type: talent
 created: 2026-12-22
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [rt]
 tags: [talent, line-rt, fan-made]
 authority: fan
@@ -23,7 +23,7 @@ sources:
 
 ## Rules text
 
-Once per mission, before making an Acquisition Test of scale (Significant) or harder, the character can make a Hard (–20) [Charm](../skills/charm-skill.md) Test in an attempt to convince the business partner to assist the Explorers.
+Once per mission, before making an [Acquisition Test](../rules/profit-factor-and-acquisition.md#acquisition-tests-rt) of scale (Significant) or harder, the character can make a Hard (–20) [Charm](../skills/charm-skill.md) Test in an attempt to convince the business partner to assist the Explorers.
 
 If he succeeds, the Explorer gains a +10 bonus on the Acquisition Test for every Degree of Success this character scores on the [Charm](../skills/charm-skill.md) Test, to a maximum of +30.
 

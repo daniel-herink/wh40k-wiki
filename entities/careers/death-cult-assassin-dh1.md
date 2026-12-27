@@ -3,7 +3,7 @@ title: "Death Cult Assassin (DH1)"
 slug: death-cult-assassin-dh1
 type: career
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dh1]
 tags: [career, ascended-career, line-dh1]
 sources:
@@ -47,7 +47,7 @@ The life of a Death Cult Assassin is one of constant training and sacrifice. Onl
 
 ### [Cult of Blood](../traits/cult-of-blood.md)
 
-There are countless death cults within the Imperium, all of which prescribe to a slightly different aspect of worship of the Emperor. Most train long and hard in the arts of murder and are supremely skilled in dealing out damage, pain, and death. The Death Cult Assassin automatically confirms all Righteous Fury rolls when inflicting damage with a melee weapon. In addition, the Penetration of all melee weapons the Assassin is using in combat are increased by 1.
+There are countless death cults within the Imperium, all of which prescribe to a slightly different aspect of worship of the Emperor. Most train long and hard in the arts of murder and are supremely skilled in dealing out damage, pain, and death. The Death Cult Assassin automatically confirms all [Righteous Fury](../rules/attacks.md#righteous-fury-dh1) rolls when inflicting damage with a melee weapon. In addition, the Penetration of all melee weapons the Assassin is using in combat are increased by 1.
 
 ### [Cult of Death](../traits/cult-of-death.md)
 

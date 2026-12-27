@@ -3,7 +3,7 @@ title: "Warrior (DH2)"
 slug: warrior-dh2
 type: dh2-role
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-27
 lines: [dh2]
 tags: [role, line-dh2]
 sources:
@@ -23,7 +23,7 @@ Hardened fighters and veterans skilled in all forms of combat; they are adept at
 
 **Role Talent:** [Iron Jaw](../talents/iron-jaw.md) or [Rapid Reload](../talents/rapid-reload.md)
 
-**Role Bonus:** _Expert at Violence:_ In addition to the normal uses of Fate points (see page 293), after making a successful attack test, but before determining hits, a Warrior character may spend a Fate point to substitute his Weapon Skill (for melee) or Ballistic Skill (for ranged) bonus for the degrees of success scored on the attack test.
+**Role Bonus:** _Expert at Violence:_ In addition to the normal uses of [Fate points](../rules/fate-points.md#using-fate-points-dh2) (see page 293), after making a successful attack test, but before determining hits, a Warrior character may spend a Fate point to substitute his Weapon Skill (for melee) or Ballistic Skill (for ranged) bonus for the degrees of success scored on the attack test.
 
 **Recommended for these backgrounds:** [Adepta Sororitas](../backgrounds/adepta-sororitas-dh2.md), [Adeptus Arbites](../backgrounds/adeptus-arbites-dh2.md), [Adeptus Ministorum](../backgrounds/adeptus-ministorum-dh2.md), [Imperial Guard](../backgrounds/imperial-guard-dh2.md), [Imperial Navy](../backgrounds/imperial-navy-dh2.md), [Mutant](../backgrounds/mutant-dh2.md)
 

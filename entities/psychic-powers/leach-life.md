@@ -3,7 +3,7 @@ title: "Leach Life"
 slug: leach-life
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-27
 lines: [dh1]
 tags: [psychic-power, major-arcana, line-dh1]
 sources:
@@ -28,6 +28,6 @@ Discipline: [Major Arcana](../psychic-disciplines/major-arcana-discipline.md)
 
 ### Dark Heresy (1st ed.)
 
-Sinking his fingers into the flesh of a target, the sorcerer absorbs the target’s very life force until nothing remains but a dessicated husk. This power can only be used on a Stunned or otherwise incapacitated target. For every 5 points by which the sorcerer exceeds the power’s Threshold, the sorcerer regains 1 lost Wound and the target’s Wounds are reduced by 1. The sorcerer may not gain any additional Wounds over his beginning amount. If the target is reduced to 0 Wounds, he dies.
+Sinking his fingers into the flesh of a target, the sorcerer absorbs the target’s very life force until nothing remains but a dessicated husk. This power can only be used on a [Stunned](../rules/injury-and-healing.md#becoming-stunned-dh1) or otherwise incapacitated target. For every 5 points by which the sorcerer exceeds the power’s Threshold, the sorcerer regains 1 lost Wound and the target’s Wounds are reduced by 1. The sorcerer may not gain any additional Wounds over his beginning amount. If the target is reduced to 0 Wounds, he dies.
 
 _Source: DH1 The Radical's Handbook, p. 172_

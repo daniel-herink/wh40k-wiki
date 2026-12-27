@@ -3,7 +3,7 @@ title: "Shadowsword"
 slug: shadowsword
 type: vehicle
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [ow]
 tags: [vehicle, imperial-guard, line-ow]
 sources:
@@ -52,7 +52,7 @@ sources:
 
 ### Special rules
 
-Shadowswords have weapon mountings across their entire hull. To further clarify the weapons listed above, each of the turret mounted lascannons are located on top of the sponson mounted twin-linked heavy bolters, and the fixed twin-linked heavy bolter is mounted far forward on the Shadowsword’s hull. Remember that whilst turrets have a 360-degree Fire Arc, the vehicle itself can block this Arc, and this can limit the smaller turrets’ Fire Arcs. Additionally the sophisticated machine spirits slaved to the Shadowsword’s Lascannons mean they can be fired at the same time and at different targets as the vehicle’s sponson-mounted twin-linked heavy bolters by the same gunner as a Full Action. At the GM’s discretion a Shadowsword may be given the Environmentally Sealed Vehicle Trait and, to represent the older and more sophisticated sponsons, each turret-mounted Lascannons may be replaced with an advanced Logis Engine (Ballistic Skill 35, Agility 40, Perception 35, with Awareness (Per) +10, a Preysense Sight and a Targeter) that gives the Shadowsword the Sentry Vehicle Trait (but only for the sponsons). If an Enginseer is part of a Shadowsword’s crew its own Damage Control systems are enhanced. In these instances the vehicle’s Reinforced Armour Vehicle Trait counts against Righteous Fury rolls and all Tests to put out fires gain a +20 bonus.
+Shadowswords have weapon mountings across their entire hull. To further clarify the weapons listed above, each of the turret mounted lascannons are located on top of the sponson mounted twin-linked heavy bolters, and the fixed twin-linked heavy bolter is mounted far forward on the Shadowsword’s hull. Remember that whilst turrets have a 360-degree Fire Arc, the vehicle itself can block this Arc, and this can limit the smaller turrets’ Fire Arcs. Additionally the sophisticated machine spirits slaved to the Shadowsword’s Lascannons mean they can be fired at the same time and at different targets as the vehicle’s sponson-mounted twin-linked heavy bolters by the same gunner as a Full Action. At the GM’s discretion a Shadowsword may be given the Environmentally Sealed Vehicle Trait and, to represent the older and more sophisticated sponsons, each turret-mounted Lascannons may be replaced with an advanced Logis Engine (Ballistic Skill 35, Agility 40, Perception 35, with Awareness (Per) +10, a Preysense Sight and a Targeter) that gives the Shadowsword the Sentry Vehicle Trait (but only for the sponsons). If an Enginseer is part of a Shadowsword’s crew its own Damage Control systems are enhanced. In these instances the vehicle’s Reinforced Armour Vehicle Trait counts against [Righteous Fury](../rules/attacks.md#righteous-fury-ow) rolls and all Tests to put out fires gain a +20 bonus.
 
 ## Description
 

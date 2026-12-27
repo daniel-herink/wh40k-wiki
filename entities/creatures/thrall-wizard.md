@@ -3,7 +3,7 @@ title: "Thrall Wizard"
 slug: thrall-wizard
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [bc]
 tags: [creature, heretics-and-cultists, line-bc]
 sources:
@@ -40,7 +40,7 @@ sources:
 
 ### Special rules
 
-**Soul Tap:** As a Free Action before making a [Focus Power Test](../psychic-rules/using-psychic-powers.md), the Heretic that commands the Thrall Wizard may choose to leech power from his hapless minion by making a Challenging (+0) Willpower Test. If the Test is failed, the Heretic gains no benefits; if successful, the Heretic drains the Thrall Wizard’s psychic essence completely and may Push his next Psychic Power without suffering the normal effects of Pushing such as possible Fatigue or [Psychic Phenomena](../psychic-rules/psychic-phenomena.md#psychic-phenomena-table-bc). Regardless of the outcome of the Test, the Thrall Wizard must pass a Challenging (+0) Toughness Test or be utterly slain; treat him as a minion that has been killed.
+**Soul Tap:** As a Free Action before making a [Focus Power Test](../psychic-rules/using-psychic-powers.md), the Heretic that commands the Thrall Wizard may choose to leech power from his hapless minion by making a Challenging (+0) Willpower Test. If the Test is failed, the Heretic gains no benefits; if successful, the Heretic drains the Thrall Wizard’s psychic essence completely and may Push his next Psychic Power without suffering the normal effects of Pushing such as possible [Fatigue](../rules/injury-and-healing.md#fatigue-bc) or [Psychic Phenomena](../psychic-rules/psychic-phenomena.md#psychic-phenomena-table-bc). Regardless of the outcome of the Test, the Thrall Wizard must pass a Challenging (+0) Toughness Test or be utterly slain; treat him as a minion that has been killed.
 
 **Binding Rod:** Whenever the Heretic that commands the Thrall Wizard suffers from a result on either the Warp Phenomena or [Perils of the Warp](../psychic-rules/psychic-phenomena.md#perils-of-the-warp-table-bc) Table, he may choose to have the result affect the Thrall Wizard instead. The Thrall Wizard suffers the rolled result, and then dies horribly. Treat the Thrall Wizard as a minion that has been killed.
 

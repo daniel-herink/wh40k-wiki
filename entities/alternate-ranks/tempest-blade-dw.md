@@ -3,7 +3,7 @@ title: "Tempest Blade (DW)"
 slug: tempest-blade-dw
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dw]
 tags: [advanced-speciality, line-dw]
 sources:
@@ -21,7 +21,7 @@ But Tempest Blades are far more than veteran squads, for they embody much of the
 
 ## Requirements
 
-**Requirements:** Storm Wardens only, Rank 5 or more, Renown 40+, WS 50+, must be nominated to succeed a previous Tempest Blade, cannot be an Apothecary, Devastator, or Techmarine
+**Requirements:** Storm Wardens only, Rank 5 or more, [Renown](../rules/missions.md#renown-dw) 40+, WS 50+, must be nominated to succeed a previous Tempest Blade, cannot be an Apothecary, Devastator, or Techmarine
 
 **Cost:** 2,000xp
 
@@ -29,11 +29,11 @@ Talents and traits introduced here: [Two-Handed Weapon Expertise](../talents/two
 
 ## Tempest blade wargear
 
-Tempest Blades gain a Master-Crafted two-handed melee weapon worth no more than 50 Requisition as standard issue wargear (see page 28 of the DEATHWATCH Core Rulebook). If the character obtains a more powerful two-handed melee weapon (such as a relic, using the Signature Wargear (Hero) Talent), that weapon replaces the one gained by entering this Advanced Speciality.
+Tempest Blades gain a Master-Crafted two-handed melee weapon worth no more than 50 [Requisition](../rules/missions.md#setting-requisition-dw) as standard issue wargear (see page 28 of the DEATHWATCH Core Rulebook). If the character obtains a more powerful two-handed melee weapon (such as a relic, using the Signature Wargear (Hero) Talent), that weapon replaces the one gained by entering this Advanced Speciality.
 
 ## Tempest blade special ability: by their deaths are they known
 
-Tempest Blades believe that the truest expression of a warrior’s existence is the manner of his death, gaining for a brief moment the clearest insight into their lives and the limits of their prowess. Though some may consider this a morbid outlook and the behaviour it encourages foolhardy, Tempest Blades use the promise of this revelatory fate to drive their quest for martial perfection, and their efforts grow ever-greater as the spectre of death draws near. When Heavily Damaged or Critically Damaged (see page 262 of the DEATHWATCH Core Rulebook), the Tempest Blade ignores the effects of Fatigue, gains a +10 bonus to all Weapon Skill Tests and a +2 bonus to all melee Damage rolls, and any Heroic Sacrifice he declares lasts for a number of Rounds equal to his Toughness Bonus +2. Additionally, a Tempest Blade may always choose to take the Deathwatch Dreadnought Advanced Speciality (see RITES OF BATTLE, page 110), even though characters are not normally allowed to take two Advanced Specialities—to a Tempest Blade, internment within a Dreadnought is the greatest expression of their beliefs.
+Tempest Blades believe that the truest expression of a warrior’s existence is the manner of his death, gaining for a brief moment the clearest insight into their lives and the limits of their prowess. Though some may consider this a morbid outlook and the behaviour it encourages foolhardy, Tempest Blades use the promise of this revelatory fate to drive their quest for martial perfection, and their efforts grow ever-greater as the spectre of death draws near. When Heavily Damaged or Critically Damaged (see page 262 of the DEATHWATCH Core Rulebook), the Tempest Blade ignores the effects of [Fatigue](../rules/injury-and-healing.md#fatigue-dw), gains a +10 bonus to all Weapon Skill Tests and a +2 bonus to all melee Damage rolls, and any Heroic Sacrifice he declares lasts for a number of Rounds equal to his Toughness Bonus +2. Additionally, a Tempest Blade may always choose to take the Deathwatch Dreadnought Advanced Speciality (see RITES OF BATTLE, page 110), even though characters are not normally allowed to take two Advanced Specialities—to a Tempest Blade, internment within a Dreadnought is the greatest expression of their beliefs.
 
 ## Advances
 

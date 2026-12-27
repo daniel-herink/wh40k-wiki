@@ -3,7 +3,7 @@ title: "Customised Tauros Assault Vehicle"
 slug: customised-tauros-assault-vehicle
 type: vehicle
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [ow]
 tags: [vehicle, imperial-guard, line-ow]
 sources:
@@ -42,7 +42,7 @@ sources:
 
 ### Special rules
 
-**Galvanic Motor:** The Tauros’ wheels are each powered individually, allowing it to keep plowing forward to the bitter end. It ignores Critical Effects that would apply to its Motive Systems until it accumulates 6 or more points of Critical Damage.
+**Galvanic Motor:** The Tauros’ wheels are each powered individually, allowing it to keep plowing forward to the bitter end. It ignores Critical Effects that would apply to its Motive Systems until it accumulates 6 or more points of [Critical Damage](../rules/critical-damage.md).
 
 ## Description
 

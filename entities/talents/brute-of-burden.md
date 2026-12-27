@@ -3,7 +3,7 @@ title: "Brute of Burden"
 slug: brute-of-burden
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-27
 lines: [ow]
 tags: [talent, line-ow]
 sources:
@@ -24,6 +24,6 @@ Moving equipment is one of a soldier’s most important jobs on the battlefield,
 
 Draw on external power Toughness Tech sources to heal injuries.
 
-This character adds an amount equal to the value of his Size Trait to the total of his Strength Bonus and Toughness Bonus for the purposes of lifting, carrying, or pushing heavy loads. In addition, he gains a +20 bonus on Toughness Tests to avoid gaining Fatigue from a forced march.
+This character adds an amount equal to the value of his Size Trait to the total of his Strength Bonus and Toughness Bonus for the purposes of lifting, carrying, or pushing heavy loads. In addition, he gains a +20 bonus on Toughness Tests to avoid gaining [Fatigue](../rules/injury-and-healing.md#fatigue-ow) from a forced march.
 
 _Source: OW Shield of Humanity, p. 104_

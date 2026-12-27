@@ -3,7 +3,7 @@ title: "Sanctioned Xenos (RT)"
 slug: sanctioned-xenos-rt
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-24
+updated: 2026-12-27
 lines: [rt]
 tags: [elite-advance, line-rt]
 sources:
@@ -29,7 +29,7 @@ Rogue Traders, and a few other individuals, have the power to do more, and do so
 
 ## Requirements
 
-**Restrictions:** Only xenos characters require Sanctioning in this manner. To be Sanctioned, the character must locate an individual willing and able to provide the service, and have a human patron present, who will be subjected to a thorough interview and purity testing and must succeed at an Acquisition Test for a Very Rare service—scale and quality do not apply to this test—in order to obtain the correct documentation for the Sanctioning to go ahead. The character must also be willing to be permanently and obviously marked to show his service to the Imperium.
+**Restrictions:** Only xenos characters require Sanctioning in this manner. To be Sanctioned, the character must locate an individual willing and able to provide the service, and have a human patron present, who will be subjected to a thorough interview and purity testing and must succeed at an [Acquisition Test](../rules/profit-factor-and-acquisition.md#acquisition-tests-rt) for a Very Rare service—scale and quality do not apply to this test—in order to obtain the correct documentation for the Sanctioning to go ahead. The character must also be willing to be permanently and obviously marked to show his service to the Imperium.
 
 **Advance Cost:** 800xp
 

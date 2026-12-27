@@ -3,7 +3,7 @@ title: "Ork Flash Git"
 slug: ork-flash-git
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dw]
 tags: [creature, orks, line-dw]
 sources:
@@ -49,7 +49,7 @@ sources:
 - Shootier: Increase damage to 1d10+12 I.
 - Blasta: Increase Pen to 1d10, change damage type to Energy and add the [Overheats](../qualities/overheats-quality.md) quality.
 
-**Lissen Ta Me Coz I’z Da Biggest!:** Ork Flash Gitz may use the [Intimidate](../skills/intimidate-skill.md) Skill in place of the [Command](../skills/command-skill.md) Skill when interacting with other greenskins. In addition, as a Full Action, a Flash Git may bellow commands and threaten extreme violence to a single greenskin Horde within 10m, requiring a Challenging (+0) Intimidate Test. If successful, that Horde immediately recovers 1d5 Magnitude, +1 for every Degree of Success.
+**Lissen Ta Me Coz I’z Da Biggest!:** Ork Flash Gitz may use the [Intimidate](../skills/intimidate-skill.md) Skill in place of the [Command](../skills/command-skill.md) Skill when interacting with other greenskins. In addition, as a Full Action, a Flash Git may bellow commands and threaten extreme violence to a single greenskin [Horde](../rules/hordes.md#hordes-dw) within 10m, requiring a Challenging (+0) Intimidate Test. If successful, that Horde immediately recovers 1d5 Magnitude, +1 for every Degree of Success.
 
 _Source: DW Ark of Lost Souls, p. 122_
 

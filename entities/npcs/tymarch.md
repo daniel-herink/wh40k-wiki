@@ -3,7 +3,7 @@ title: "Tymarch"
 slug: tymarch
 type: npc
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [bc]
 tags: [npc, heretics-and-cultists, line-bc]
 sources:
@@ -21,7 +21,7 @@ sources:
 |---|---|---|---|---|---|---|---|---|
 | 28 | 31 | 23 | 36 | 28 | 34 | 29 | 60 | 29 |
 
-**Infamy:** 27
+**[Infamy](../rules/infamy.md#infamy-bc):** 27
 
 **Movement:** 2/4/6/12
 

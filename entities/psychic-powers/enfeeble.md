@@ -3,7 +3,7 @@ title: "Enfeeble"
 slug: enfeeble
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-27
 lines: [ow, dh2]
 tags: [psychic-power, biomancy, line-ow, line-dh2]
 sources:
@@ -31,7 +31,7 @@ Discipline: [Biomancy](../psychic-disciplines/biomancy.md)
 
 ### Only War
 
-The psyker lashes at his target with tendrils of Warp energy. The vile power quickly strips the victim of vitality, draining its spirit with every caress. The psyker nominates a single target in range and line of sight who opposes this power with a Toughness Test. If the target fails to resist the power, it is Stunned for one Round. In addition, as long as this power remains in effect, if the target rolls doubles on any Test it makes, it gains a number of levels of Fatigue equal to half the psyker’s Psy Rating rounded down. A single target can only be affected by one instance of the Enfeeble power at a time.
+The psyker lashes at his target with tendrils of Warp energy. The vile power quickly strips the victim of vitality, draining its spirit with every caress. The psyker nominates a single target in range and line of sight who opposes this power with a Toughness Test. If the target fails to resist the power, it is [Stunned](../rules/injury-and-healing.md) for one Round. In addition, as long as this power remains in effect, if the target rolls doubles on any Test it makes, it gains a number of levels of [Fatigue](../rules/injury-and-healing.md) equal to half the psyker’s Psy Rating rounded down. A single target can only be affected by one instance of the Enfeeble power at a time.
 
 _Source: OW Core Rulebook, p. 231_
 

@@ -3,7 +3,7 @@ title: "Death Serves the Righteous"
 slug: death-serves-the-righteous
 type: talent
 created: 2026-12-22
-updated: 2026-12-24
+updated: 2026-12-27
 lines: [ow]
 tags: [talent, line-ow]
 sources:
@@ -22,6 +22,6 @@ sources:
 
 The character is a consummate killer, with focus such that time seems to slow down when he holds a target in his sights and the battlefield fades away except for his target. With a pull of the trigger, he delivers the Emperor’s redemption, devastating his foe with a precision attack.
 
-Once per Combat Encounter, this character may spend a Fate Point in order to change a result of 1 on a single Damage die from a ranged attack to a result of 10. This can inflict Righteous Fury as normal.
+Once per Combat Encounter, this character may spend a [Fate Point](../rules/fate-points.md#using-fate-points-ow) in order to change a result of 1 on a single Damage die from a ranged attack to a result of 10. This can inflict [Righteous Fury](../rules/attacks.md#righteous-fury-ow) as normal.
 
 _Source: OW Hammer of the Emperor, p. 99_

@@ -3,7 +3,7 @@ title: "Vouxian Shade"
 slug: vouxian-shade
 type: creature
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dh2]
 tags: [creature, tyranids, line-dh2]
 sources:
@@ -45,7 +45,7 @@ sources:
 
 **Chameleonic Scales:** Able to completely vanish, even when in the open, Shades can make [Stealth](../skills/stealth-skill.md) tests even when in the open and when being observed. They also ignore the Size penalties to Stealth tests, and tests to detect them suffer a –30 penalty.
 
-**Flesh Hooks:** A Shade often launches hooked tendrils to grab at its prey from afar. As a Half Action, a Shade may make an Ordinary (+0) Weapon Skill test against a target within 10 metres. If the creature succeeds, it initiates and gains control of a grapple against the target (see page 221 of the Dark Heresy Core Rulebook). Whenever the Shade uses the Grapple action and wins the Opposed Strength test, it pulls the target 1 metre closer to itself per degree of success it scored on the test in addition to any other effects of the Grapple action.
+**Flesh Hooks:** A Shade often launches hooked tendrils to grab at its prey from afar. As a Half Action, a Shade may make an Ordinary (+0) Weapon Skill test against a target within 10 metres. If the creature succeeds, it initiates and gains control of a grapple against the target (see page 221 of the Dark Heresy Core Rulebook). Whenever the Shade uses the [Grapple](../rules/combat-actions.md#combat-actions-table-dh2) action and wins the Opposed Strength test, it pulls the target 1 metre closer to itself per degree of success it scored on the test in addition to any other effects of the Grapple action.
 
 **Memory Devourer:** Many speak of the Shade’s ability to use its maw of wriggling tentacles to devour a person’s brain, thereby learning all his secrets. When a Shade devours the brain of an enemy, it gains access to all of the victim’s recent memories.
 

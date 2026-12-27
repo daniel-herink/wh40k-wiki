@@ -3,7 +3,7 @@ title: "Octavia Nile"
 slug: octavia-nile
 type: npc
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dh1]
 tags: [npc, people-of-the-imperium, line-dh1]
 sources:
@@ -27,7 +27,7 @@ sources:
 
 **Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Barter](../skills/barter-skill.md) (Fel) +10, [Charm](../skills/charm-skill.md) (Fel) +10, [Chem-Use](../skills/chem-use-skill.md) (Int), [Ciphers](../skills/ciphers-skill.md) (Logician) (Int) +10, [Command](../skills/command-skill.md) (Fel), [Common Lore](../skills/common-lore-skill.md) (Imperium, Tech) (Int), [Deceive](../skills/deceive-skill.md) (Fel) +10, [Evaluate](../skills/evaluate-skill.md) (Int) +10, [Forbidden Lore](../skills/forbidden-lore-skill.md) (Archeaotech, Heresy, Xenos) (Int) +10, [Literacy](../skills/literacy-skill.md) (Int), [Logic](../skills/logic-skill.md) (Int) +10, [Scrutiny](../skills/scrutiny-skill.md) (Per) +10, [Speak Language](../skills/speak-language-skill.md) (High Gothic, Low Gothic) (Int), [Tech-Use](../skills/tech-use-skill.md) (Int), [Trade](../skills/trade-skill.md) (Merchant) (Int) +10
 
-**Talents:** [Jaded](../talents/jaded.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Primitive), [Pistol Training](../talents/pistol-training.md) (Las, SP), [Touched by the Fates](../talents/touched-by-the-fates.md) (2 Fate Points)
+**Talents:** [Jaded](../talents/jaded.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Primitive), [Pistol Training](../talents/pistol-training.md) (Las, SP), [Touched by the Fates](../talents/touched-by-the-fates.md) (2 [Fate Points](../rules/fate-points.md#using-fate-points-dh1))
 
 **Armour:** Concealed mesh (Body 3, Arms 2, Legs 2)
 

@@ -3,7 +3,7 @@ title: "Raunek Ka, The Holder of Keys"
 slug: raunek-ka-the-holder-of-keys
 type: npc
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [bc]
 tags: [npc, necrons, line-bc]
 sources:
@@ -20,7 +20,7 @@ sources:
 |---|---|---|---|---|---|---|---|---|
 | 45 | 45 | 45 (8) | 55 (10) | 30 | 65 | 45 | 55 | 25 |
 
-**Infamy:** 27
+**[Infamy](../rules/infamy.md#infamy-bc):** 27
 
 **Movement:** 4/8/12/24
 

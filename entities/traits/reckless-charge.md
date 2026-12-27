@@ -3,7 +3,7 @@ title: "Reckless Charge"
 slug: reckless-charge
 type: trait
 created: 2026-12-22
-updated: 2026-12-24
+updated: 2026-12-27
 lines: [dw]
 tags: [trait, horde-trait, line-dw]
 sources:
@@ -12,7 +12,7 @@ sources:
 
 # Reckless Charge
 
-Applies to: Hordes.
+Applies to: [Hordes](../rules/hordes.md#hordes-dw).
 
 ## Sources
 

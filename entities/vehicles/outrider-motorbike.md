@@ -3,7 +3,7 @@ title: "Outrider Motorbike"
 slug: outrider-motorbike
 type: vehicle
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [rt]
 tags: [vehicle, civilian-and-utility-vehicles, fan-made, line-rt]
 sources:
@@ -47,7 +47,7 @@ _Fan-made material._
 
 ### Special rules
 
-**Exposed:** Enemies may target the pilot of an Outrider Motorbike with a Called Shot Attack Action. In addition, when an enemy makes a Full Auto Attack Action against the Outrider Motorbike, every third hit strikes the pilot instead of the vehicle itself.
+**Exposed:** Enemies may target the pilot of an Outrider Motorbike with a [Called Shot](../rules/combat-actions.md#combat-actions-table-rt) Attack Action. In addition, when an enemy makes a Full Auto Attack Action against the Outrider Motorbike, every third hit strikes the pilot instead of the vehicle itself.
 
 **Targeting Array:** The driver of the vehicle gains the Auto-Stabilized trait for firing this vehicle’s weapons.
 

@@ -3,7 +3,7 @@ title: "Preacher Nessiah Lazarun"
 slug: preacher-nessiah-lazarun
 type: npc
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dh2]
 tags: [npc, people-of-the-imperium, line-dh2]
 sources:
@@ -45,7 +45,7 @@ sources:
 
 ### Special rules
 
-**Life’s Twilight:** Lazarun is ancient, and lacks the endurance of younger warriors. Whenever he would suffer one or more levels of Fatigue, he suffers double that number of levels of Fatigue instead.
+**Life’s Twilight:** Lazarun is ancient, and lacks the endurance of younger warriors. Whenever he would suffer one or more levels of [Fatigue](../rules/injury-and-healing.md#fatigue-dh2), he suffers double that number of levels of Fatigue instead.
 
 _Source: DH2 Forgotten Gods, p. 107_
 

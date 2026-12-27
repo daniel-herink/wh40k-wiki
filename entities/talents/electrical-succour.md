@@ -3,7 +3,7 @@ title: "Electrical Succour"
 slug: electrical-succour
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-27
 lines: [dh1, rt, dw]
 tags: [talent, line-dh1, line-rt, line-dw]
 sources:
@@ -24,7 +24,7 @@ sources:
 
 ## Rules text
 
-You call upon the sacred flow of energy to replenish your weak flesh. Whilst in contact with a functioning, powered machine, or fully charged battery, you may make an Ordinary (+10) Toughness Test. If you succeed, remove one level of Fatigue plus one additional level of Fatigue for each degree of success. This takes one minute of meditation and ritual incantation to activate.
+You call upon the sacred flow of energy to replenish your weak flesh. Whilst in contact with a functioning, powered machine, or fully charged battery, you may make an Ordinary (+10) Toughness Test. If you succeed, remove one level of [Fatigue](../rules/injury-and-healing.md) plus one additional level of Fatigue for each degree of success. This takes one minute of meditation and ritual incantation to activate.
 
 _Source: DH1 Core Rulebook, p. 116_
 

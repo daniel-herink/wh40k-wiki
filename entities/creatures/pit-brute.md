@@ -3,7 +3,7 @@ title: "Pit Brute"
 slug: pit-brute
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [bc]
 tags: [creature, mutants, line-bc]
 sources:
@@ -51,7 +51,7 @@ sources:
 
 ### Special rules
 
-**Blood for the Crowds:** If the Pit Brute makes a Called Shot and hits, if his next action is also a Called Shot then it is at +10. If the second Called Shot hits he may make a third consecutive Called Shot at +20, causing double Damage.
+**Blood for the Crowds:** If the Pit Brute makes a [Called Shot](../rules/combat-actions.md#combat-actions-table-bc) and hits, if his next action is also a Called Shot then it is at +10. If the second Called Shot hits he may make a third consecutive Called Shot at +20, causing double Damage.
 
 _Source: BC Tome of Blood, p. 100_
 

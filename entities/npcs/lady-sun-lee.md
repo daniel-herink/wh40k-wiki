@@ -3,7 +3,7 @@ title: "Lady Sun Lee"
 slug: lady-sun-lee
 type: npc
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [rt]
 tags: [npc, people-of-the-imperium, line-rt]
 sources:
@@ -25,7 +25,7 @@ sources:
 
 **Wounds:** 20
 
-**Profit Factor:** 55
+**[Profit Factor](../rules/profit-factor-and-acquisition.md#profit-factor-rt):** 55
 
 **Skills:** [Acrobatics](../skills/acrobatics-skill.md) (Ag) +10, [Awareness](../skills/awareness-skill.md) (Per), [Charm](../skills/charm-skill.md) (Fel), [Concealment](../skills/concealment-skill.md) (Ag) +10, [Command](../skills/command-skill.md) (Fel) +10, [Commerce](../skills/commerce-skill.md) (Fel), [Common Lore](../skills/common-lore-skill.md) (Ecclesiarchy, Imperial Creed, Imperium, Underworld, Koronus Expanse) (Int), [Deceive](../skills/deceive-skill.md) (Fel)+20, [Dodge](../skills/dodge-skill.md) (Ag) +20, [Interrogation](../skills/interrogation-skill.md) (Fel) +10, [Inquiry](../skills/inquiry-skill.md) (Fel), [Logic](../skills/logic-skill.md) (Int) +10, [Navigation](../skills/navigation-skill.md) (Stellar) (Int) +10, [Pilot](../skills/pilot-skill.md) (Star Craft), [Tech-Use](../skills/tech-use-skill.md) (Int), [Trade](../skills/trade-skill.md) (Trader), [Scholastic Lore](../skills/scholastic-lore-skill.md) (Archaic, Imperial Creed, Legend), [Speak Language](../skills/speak-language-skill.md) (Low Gothic, High Gothic, Trader Cant) (Int)
 

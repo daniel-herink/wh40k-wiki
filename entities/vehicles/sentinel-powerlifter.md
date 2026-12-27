@@ -3,7 +3,7 @@ title: "Sentinel Powerlifter"
 slug: sentinel-powerlifter
 type: vehicle
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [ow]
 tags: [vehicle, imperial-guard, line-ow]
 sources:
@@ -42,7 +42,7 @@ sources:
 
 ### Special rules
 
-The servo-lifter arm is not intended as a weapon, and all attacks made with it suffer a –10 penalty. The driver of a Sentinel Powerlifter may attempt to Grapple an opponent using the servo-lifter arm. If he succeeds, the target does not immediately suffer any Damage. However, if he does not escape before the Sentinel Powerlifter’s next turn, he counts as a Helpless Target and is automatically hit by the servo-lifter arm for double Damage. For purposes of Opposed Tests for Grappling, treat the Sentinel Powerlifter as having a Strength of 70 and the Unnatural Strength (4) Trait.
+The servo-lifter arm is not intended as a weapon, and all attacks made with it suffer a –10 penalty. The driver of a Sentinel Powerlifter may attempt to [Grapple](../rules/combat-actions.md#combat-actions-table-ow) an opponent using the servo-lifter arm. If he succeeds, the target does not immediately suffer any Damage. However, if he does not escape before the Sentinel Powerlifter’s next turn, he counts as a Helpless Target and is automatically hit by the servo-lifter arm for double Damage. For purposes of Opposed Tests for Grappling, treat the Sentinel Powerlifter as having a Strength of 70 and the Unnatural Strength (4) Trait.
 
 ## Description
 

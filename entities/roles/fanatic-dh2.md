@@ -3,7 +3,7 @@ title: "Fanatic (DH2)"
 slug: fanatic-dh2
 type: dh2-role
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-27
 lines: [dh2]
 tags: [role, line-dh2]
 sources:
@@ -23,7 +23,7 @@ Single-minded in the pursuit of their vital goals or the destruction of their ha
 
 **Role Talent:** [Deny the Witch](../talents/deny-the-witch.md) or [Jaded](../talents/jaded.md)
 
-**Role Bonus:** _Death to All Who Oppose Me!:_ In addition to the normal uses of Fate points (see page 293 of the DARK HERESY Core Rulebook), a Fanatic character may spend a Fate point to count as having the [Hatred](../talents/hatred.md) talent against his current foe for the duration of the encounter. Should he choose to leave combat against a Hated foe in that encounter, however, he gains 1 Insanity point.
+**Role Bonus:** _Death to All Who Oppose Me!:_ In addition to the normal uses of [Fate points](../rules/fate-points.md#using-fate-points-dh2) (see page 293 of the DARK HERESY Core Rulebook), a Fanatic character may spend a Fate point to count as having the [Hatred](../talents/hatred.md) talent against his current foe for the duration of the encounter. Should he choose to leave combat against a Hated foe in that encounter, however, he gains 1 Insanity point.
 
 **Recommended for these backgrounds:** [Adepta Sororitas](../backgrounds/adepta-sororitas-dh2.md)
 

@@ -48,7 +48,7 @@ sources:
 
 The Medicae skill is used to treat and repair injuries by closing wounds and restoring the balance of the body’s humors. There are two general methods for using Medicae: First Aid and Extended Care. You can use the former to attend fallen or injured comrades, while the latter serves to hasten the removal of damage.
 
-First Aid Using the Medicae skill to perform First Aid offers a quick fix for injured or dying characters. A successful Medicae Test removes Damage equal to your Intelligence Bonus to Lightly Wounded characters, 1 Damage from Heavily Wounded characters and 1 point of Critical Damage from Critically Wounded characters. On a failure, the patient is not adversely affected and simply removes Damage at the natural healing rate. However, a failure by three or more degrees indicates that Lightly or Heavily Wounded take a point of Damage, whilst a character on 0 Wounds must make a Toughness Test or die.
+First Aid Using the Medicae skill to perform First Aid offers a quick fix for injured or dying characters. A successful Medicae Test removes Damage equal to your Intelligence Bonus to Lightly Wounded characters, 1 Damage from Heavily Wounded characters and 1 point of [Critical Damage](../rules/critical-damage.md) from Critically Wounded characters. On a failure, the patient is not adversely affected and simply removes Damage at the natural healing rate. However, a failure by three or more degrees indicates that Lightly or Heavily Wounded take a point of Damage, whilst a character on 0 Wounds must make a Toughness Test or die.
 
 First Aid may only be applied to each Wound once and is a Full Action by you and your patient.
 
@@ -98,7 +98,7 @@ Limits on First Aid: If you’re not using the optional rules described here, a 
 
 #### Other Uses
 
-A person trained in Medicae can also attend to other injuries beyond Damage. Blood Loss: A Difficult (–10) Medicae Test halts Blood Loss. If the subject is still fighting or has moved while suffering from Blood Loss, the Test is Very Hard (–30) instead. Broken Limbs: A Difficult (–10) Medicae Test is required to safely remove a necrotised limb (which results from a failed Toughness Test made to resist limb loss from a broken limb). A failed Test deals 1d10 points of Damage to the limb location, ignoring Armour. Note that a failed Test also results in Blood Loss.
+A person trained in Medicae can also attend to other injuries beyond Damage. [Blood Loss](../rules/injury-and-healing.md): A Difficult (–10) Medicae Test halts Blood Loss. If the subject is still fighting or has moved while suffering from Blood Loss, the Test is Very Hard (–30) instead. Broken Limbs: A Difficult (–10) Medicae Test is required to safely remove a necrotised limb (which results from a failed Toughness Test made to resist limb loss from a broken limb). A failed Test deals 1d10 points of Damage to the limb location, ignoring Armour. Note that a failed Test also results in Blood Loss.
 
 #### Install Implants and Bionic Components
 
@@ -174,7 +174,7 @@ _Source: DH1 The Radical's Handbook, p. 145_
 
 ### Torment (DH1)
 
-Medicae also have advanced knowledge of pressure points, nerve clusters, and other techniques that can greatly aid in interrogations. These techniques need not involve pain or harm to the victim; waking to find yourself completely paralyzed or unable to feel any sensation can be infinitely more disturbing than more “traditional” methods, and skilled physicians can induce these states and much more. Of course, using their skills in such a manner violates the oaths of the Officio Medicae and potentially their conscience. As with Prosthetic Deception, advanced knowledge may be required for particularly strange or alien specimens, but success in a Medicae roll will grant a +10 bonus to an [Interrogation](../skills/interrogation-skill.md) Test. This task requires 1d5 hours, causes a level of Fatigue in the target, and carries the same consequences of failure as interrogation in terms of damage and WP test bonuses against future attempts.
+Medicae also have advanced knowledge of pressure points, nerve clusters, and other techniques that can greatly aid in interrogations. These techniques need not involve pain or harm to the victim; waking to find yourself completely paralyzed or unable to feel any sensation can be infinitely more disturbing than more “traditional” methods, and skilled physicians can induce these states and much more. Of course, using their skills in such a manner violates the oaths of the Officio Medicae and potentially their conscience. As with Prosthetic Deception, advanced knowledge may be required for particularly strange or alien specimens, but success in a Medicae roll will grant a +10 bonus to an [Interrogation](../skills/interrogation-skill.md) Test. This task requires 1d5 hours, causes a level of [Fatigue](../rules/injury-and-healing.md) in the target, and carries the same consequences of failure as interrogation in terms of damage and WP test bonuses against future attempts.
 
 _Source: DH1 The Radical's Handbook, p. 145–146_
 

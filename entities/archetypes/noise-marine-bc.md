@@ -3,7 +3,7 @@ title: "Noise Marine (BC)"
 slug: noise-marine-bc
 type: bc-archetype
 created: 2026-12-24
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [bc]
 tags: [archetype, line-bc]
 sources:
@@ -21,7 +21,7 @@ Black Crusade [archetype](archetypes.md).
 
 **Advanced archetype:** a character made with this archetype is roughly equivalent to a newly created Chaos Space Marine character who has received an additional 3,600 experience points. The GM is advised to grant no additional starting experience.
 
-**Characteristic Bonus:** A Noise Marine gains +5 Perception, +5 Ballistic Skill, 15 Corruption Points, and +9 Infamy
+**Characteristic Bonus:** A Noise Marine gains +5 Perception, +5 Ballistic Skill, 15 Corruption Points, and +9 [Infamy](../rules/infamy.md#infamy-bc)
 
 **Starting Skills:** [Awareness](../skills/awareness-skill.md) +10, [Common Lore](../skills/common-lore-skill.md) (any one), [Dodge](../skills/dodge-skill.md) +10, [Deceive](../skills/deceive-skill.md), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Daemonology) or (Heresy), [Intimidate](../skills/intimidate-skill.md), [Interrogation](../skills/interrogation-skill.md) or [Intimidate](../skills/intimidate-skill.md) +10
 
@@ -37,11 +37,11 @@ Black Crusade [archetype](archetypes.md).
 
 ### Intoxicating Uproar
 
-Noise Marines are renowned for their extraordinarily acute hearing and the complete abandonment with which they surrender themselves to the unique ecstasies of their perverse gift. Noise Marines gain a +20 bonus to any Test involving Hearing. In combat, a Noise Marine gains a +2 bonus to Toughness, Fear, and Pinning Tests for every other active participant or point of Horde Magnitude (up to a maximum of 12). However, in order to disengage from combat, a Noise Marine must make a Challenging (+0) Willpower Test.
+Noise Marines are renowned for their extraordinarily acute hearing and the complete abandonment with which they surrender themselves to the unique ecstasies of their perverse gift. Noise Marines gain a +20 bonus to any Test involving Hearing. In combat, a Noise Marine gains a +2 bonus to Toughness, Fear, and [Pinning](../rules/combat-circumstances.md#pinning-bc) Tests for every other active participant or point of [Horde](../rules/hordes.md#hordes-bc) Magnitude (up to a maximum of 12). However, in order to disengage from combat, a Noise Marine must make a Challenging (+0) Willpower Test.
 
 ### Dread Wail
 
-Noise Marines are capable of manipulating the many amplifiers and sonic weapons incorporated into their armour to truly devastating effect thanks to their intimate knowledge of battlefield acoustics. Once per combat encounter, a Noise Marine may spend an Infamy Point to either increase the Damage and Penetration of a sonic weapon he is wielding by an amount equal to his Perception bonus or to force everyone within 50m to make a Hard (– 20) Willpower Test to resist the effects of the Noise Marine’s choice of either Fear (2), 1d5 levels of Fatigue, or becoming Sunned for 2 rounds. Noise Marines begin play aligned to Slaanesh.
+Noise Marines are capable of manipulating the many amplifiers and sonic weapons incorporated into their armour to truly devastating effect thanks to their intimate knowledge of battlefield acoustics. Once per combat encounter, a Noise Marine may spend an Infamy Point to either increase the Damage and Penetration of a sonic weapon he is wielding by an amount equal to his Perception bonus or to force everyone within 50m to make a Hard (– 20) Willpower Test to resist the effects of the Noise Marine’s choice of either Fear (2), 1d5 levels of [Fatigue](../rules/injury-and-healing.md#fatigue-bc), or becoming Sunned for 2 rounds. Noise Marines begin play aligned to Slaanesh.
 
 _Source: BC Tome of Excess, p. 29–30_
 

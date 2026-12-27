@@ -3,7 +3,7 @@ title: "Pirates"
 slug: pirates
 type: ship-path
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-27
 lines: [rt]
 tags: [ship-and-warrant-path, contacts, line-rt]
 sources:
@@ -19,7 +19,7 @@ sources:
 ## Effect
 
 - **Ship Points:** 4
-- **Profit Factor:** 10
+- **[Profit Factor](../rules/profit-factor-and-acquisition.md#profit-factor-rt):** 10
 
 ## Background
 

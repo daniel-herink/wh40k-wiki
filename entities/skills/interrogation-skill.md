@@ -3,7 +3,7 @@ title: "Interrogation"
 slug: interrogation-skill
 type: skill
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [skill, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -36,7 +36,7 @@ The key tool in an Inquisitor’s arsenal is interrogation—the ability to extr
 
 Gear, environmental conditions and circumstances can all apply additional modifiers at the GM’s discretion. Make an Opposed Test, pitting your Interrogation skill against your opponent’s Willpower. If you beat your opponent, you get one answer plus one other answer for each degree of success. If your opponent wins the Opposed Test, you get nothing of worth. On a serious failure, you botch the procedure and inflict 1d10 plus your Willpower Bonus in Damage. If you fail by five or more degrees, you deal Damage as before but your subject gains a +30 bonus to Willpower Tests made to resist Interrogation.
 
-Each Interrogation Test inflicts one level of Fatigue on the target. An Interrogation Test consumes 1d5 hours of time.
+Each Interrogation Test inflicts one level of [Fatigue](../rules/injury-and-healing.md) on the target. An Interrogation Test consumes 1d5 hours of time.
 
 _Source: DH1 Core Rulebook, p. 104_
 

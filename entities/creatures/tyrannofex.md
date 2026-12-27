@@ -3,7 +3,7 @@ title: "Tyrannofex"
 slug: tyrannofex
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dw]
 tags: [creature, tyranids, line-dw]
 sources:
@@ -45,7 +45,7 @@ sources:
 
 ### Special rules
 
-**Pheromonal Distress Signal:** Once per encounter, a Tyrannofex that is engaged in melee combat and that has been reduced to half its starting number of Wounds or less may, in lieu of making melee attacks, emit a Pheromonal Distress Signal to summon a Horde of Termagant or Hormagaunts with a Magnitude of 2d10+20. In the next combat turn, the Horde will charge any enemies engaged with the Tyrannofex, enabling the larger creature to Disengage from combat and still shoot.
+**Pheromonal Distress Signal:** Once per encounter, a Tyrannofex that is engaged in melee combat and that has been reduced to half its starting number of Wounds or less may, in lieu of making melee attacks, emit a Pheromonal Distress Signal to summon a [Horde](../rules/hordes.md#hordes-dw) of Termagant or Hormagaunts with a Magnitude of 2d10+20. In the next combat turn, the Horde will charge any enemies engaged with the Tyrannofex, enabling the larger creature to Disengage from combat and still shoot.
 
 **Biomorphs:** At the GM’s discretion, a Tyrannofex may have Adrenal Glands (gaining the Furious Assault Talent), Toxin Sacs (gaining the Toxic (1d10) Trait on all melee attacks), and/or Regeneration (5) (gaining the Regeneration Trait); may replace its Acid Spray with a Fleshborer Hive or a Rupture Cannon; may replace its Stinger Salvo with Cluster Spines.
 

@@ -3,7 +3,7 @@ title: "Alpha Legion Chaos Space Marine (BC)"
 slug: alpha-legion-chaos-space-marine-bc
 type: bc-archetype
 created: 2026-12-24
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [bc]
 tags: [archetype, line-bc]
 sources:
@@ -21,7 +21,7 @@ Black Crusade [archetype](archetypes.md).
 
 **Advanced archetype:** a character made with this archetype is roughly equivalent to a newly created Chaos Space Marine character who has received an additional 3,600 experience points. The GM is advised to grant no additional starting experience.
 
-**Characteristic Bonus:** +5 Int and +5 Per, +15 Corruption, +9 Infamy
+**Characteristic Bonus:** +5 Int and +5 Per, +15 Corruption, +9 [Infamy](../rules/infamy.md#infamy-bc)
 
 **Starting Skills:** [Awareness](../skills/awareness-skill.md) (+10) or [Charm](../skills/charm-skill.md), [Common Lore](../skills/common-lore-skill.md) (Imperium) or [Survival](../skills/survival-skill.md), [Deceive](../skills/deceive-skill.md) (+30), [Dodge](../skills/dodge-skill.md) (+10), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Psykers) or (Pirates) or (Xenos), [Scholastic Lore](../skills/scholastic-lore-skill.md) (Tactica Imperialis), [Scrutiny](../skills/scrutiny-skill.md), [Stealth](../skills/stealth-skill.md), [Stealth](../skills/stealth-skill.md) (+10) or [Survival](../skills/survival-skill.md)
 

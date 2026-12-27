@@ -32,7 +32,7 @@ Only War [Support Specialist speciality](specialities.md).
 
 ## Comrade advances
 
-Like the Commissar, the Storm Trooper’s Schola Progenium training makes him somewhat of a loner while operating in a Squad of normal Guardsmen. Because of this, the Storm Trooper does not get a Comrade, but instead may gain these Advances to allow him to assist the rest of the Squad with his elite training.
+Like the Commissar, the Storm Trooper’s Schola Progenium training makes him somewhat of a loner while operating in a Squad of normal Guardsmen. Because of this, the Storm Trooper does not get a [Comrade](../rules/comrades.md#comrades-in-combat-ow), but instead may gain these Advances to allow him to assist the rest of the Squad with his elite training.
 
 ### Mentor
 

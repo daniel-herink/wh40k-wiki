@@ -3,7 +3,7 @@ title: "Crippling Strike"
 slug: crippling-strike
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-27
 lines: [dh1, rt, dw, bc, ow]
 tags: [talent, line-dh1, line-rt, line-dw, line-bc, line-ow]
 sources:
@@ -30,7 +30,7 @@ sources:
 
 You are able to land your blows in the spot where they will inflict the most harm.
 
-Whenever you deal Critical Damage to an opponent using a melee weapon, you may deal an additional 1d5–1 points.
+Whenever you deal [Critical Damage](../rules/critical-damage.md) to an opponent using a melee weapon, you may deal an additional 1d5–1 points.
 
 _Source: DH1 Core Rulebook, p. 115_
 

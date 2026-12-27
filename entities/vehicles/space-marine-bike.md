@@ -3,7 +3,7 @@ title: "Space Marine Bike"
 slug: space-marine-bike
 type: vehicle
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dw]
 tags: [vehicle, space-marines, line-dw]
 sources:
@@ -30,7 +30,7 @@ sources:
 
 **Carrying Capacity:** Personal gear only
 
-**Renown:** Initiate
+**[Renown](../rules/missions.md#renown-dw):** Initiate
 
 ### Weapons
 
@@ -40,7 +40,7 @@ sources:
 
 ### Special rules
 
-**Exposed:** Enemies may target the crew and passengers of the vehicle by using a Called Shot Attack Action. If someone makes a Full Automatic Attack Action against the bike, every third hit is resolved against the rider (or passengers, if any) instead of the bike.
+**Exposed:** Enemies may target the crew and passengers of the vehicle by using a [Called Shot](../rules/combat-actions.md#combat-actions-table-dw) Attack Action. If someone makes a Full Automatic Attack Action against the bike, every third hit is resolved against the rider (or passengers, if any) instead of the bike.
 
 **Attack Bike:** The Space Marine Bike can be upgraded to an Attack Bike. This allows the bike to carry one passenger, and gives the bike a passenger-operated Astartes Heavy Bolter or Astartes Multi-melta with a facing to the front and right. The bike’s size increases one step, its Manoeuvrability decreases to +12, and it requires Respected Renown instead.
 

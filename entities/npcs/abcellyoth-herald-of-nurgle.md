@@ -3,7 +3,7 @@ title: "Abcellyoth, Herald of Nurgle"
 slug: abcellyoth-herald-of-nurgle
 type: npc
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [bc]
 tags: [npc, daemons-of-nurgle, line-bc]
 sources:
@@ -20,7 +20,7 @@ sources:
 |---|---|---|---|---|---|---|---|---|
 | 62 | 34 | 54 (7) | 61 (14) | 52 | 34 | 43 | 52 | 34 |
 
-**Infamy:** 52
+**[Infamy](../rules/infamy.md#infamy-bc):** 52
 
 **Movement:** 5/10/15/30
 

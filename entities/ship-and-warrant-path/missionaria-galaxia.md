@@ -3,7 +3,7 @@ title: "Missionaria Galaxia"
 slug: missionaria-galaxia
 type: ship-path
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-27
 lines: [rt]
 tags: [ship-and-warrant-path, contacts, line-rt]
 sources:
@@ -18,7 +18,7 @@ sources:
 ## Effect
 
 - **Ship Points:** 8
-- **Profit Factor:** 6
+- **[Profit Factor](../rules/profit-factor-and-acquisition.md#profit-factor-rt):** 6
 
 ## Background
 

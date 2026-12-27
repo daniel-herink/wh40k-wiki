@@ -3,7 +3,7 @@ title: "Quarantine World"
 slug: quarantine-world
 type: home-world
 created: 2026-12-24
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dh2]
 tags: [home-world, line-dh2]
 sources:
@@ -40,7 +40,7 @@ Named worlds that change these rules: [Kul](#kul-dh2).
 
 #### Secretive by Nature
 
-Those who manage to leave a quarantine world learn how to keep secrets. Whenever the warband’s Subtlety would decrease, it decreases by 2 less (to a minimum reduction of 1).
+Those who manage to leave a quarantine world learn how to keep secrets. Whenever the warband’s [Subtlety](../rules/influence-and-subtlety.md#subtlety-dh2) would decrease, it decreases by 2 less (to a minimum reduction of 1).
 
 ### Life and background
 

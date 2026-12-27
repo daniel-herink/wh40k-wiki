@@ -3,7 +3,7 @@ title: "Crusader (DH2)"
 slug: crusader-dh2
 type: dh2-role
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-27
 lines: [dh2]
 tags: [role, line-dh2]
 sources:
@@ -23,7 +23,7 @@ Righteous warriors who battle the Daemon and heretic in single combat with bless
 
 **Role Talent:** [Bodyguard](../talents/bodyguard.md) or [Deny the Witch](../talents/deny-the-witch.md)
 
-**Role Bonus:** _Smite the Unholy:_ In addition to the normal uses of Fate points (see page 293 of the Dark Heresy Core Rulebook), a Crusader character can also spend a Fate Point to automatically pass a Fear test with a number of degrees of success equal to his Willpower bonus. In addition, whenever he inflicts a hit with a melee attack against a target with the [Fear](../traits/fear.md) (X) trait, he inflicts X additional damage and counts his weapon’s penetration as being X higher.
+**Role Bonus:** _Smite the Unholy:_ In addition to the normal uses of [Fate points](../rules/fate-points.md#using-fate-points-dh2) (see page 293 of the Dark Heresy Core Rulebook), a Crusader character can also spend a Fate Point to automatically pass a Fear test with a number of degrees of success equal to his Willpower bonus. In addition, whenever he inflicts a hit with a melee attack against a target with the [Fear](../traits/fear.md) (X) trait, he inflicts X additional damage and counts his weapon’s penetration as being X higher.
 
 **Recommended for these backgrounds:** —
 

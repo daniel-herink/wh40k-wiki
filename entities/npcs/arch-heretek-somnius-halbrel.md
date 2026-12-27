@@ -3,7 +3,7 @@ title: "Arch-Heretek Somnius Halbrel"
 slug: arch-heretek-somnius-halbrel
 type: npc
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dh2]
 tags: [npc, tech-heresy-and-constructs, line-dh2]
 sources:
@@ -50,7 +50,7 @@ sources:
 
 ### Special rules
 
-**Heretek Extremis:** When attacking a character with extensive cybernetic parts (such as a servitor or Tech-Priest) or making a Called Shot to a bionic limb, Somnius Halbrel makes a [Tech-Use](../skills/tech-use-skill.md) (WS or BS) test in place of the standard Weapon Skill or Ballistic Skill test.
+**Heretek Extremis:** When attacking a character with extensive cybernetic parts (such as a servitor or Tech-Priest) or making a [Called Shot](../rules/combat-actions.md#combat-actions-table-dh2) to a bionic limb, Somnius Halbrel makes a [Tech-Use](../skills/tech-use-skill.md) (WS or BS) test in place of the standard Weapon Skill or Ballistic Skill test.
 
 _Source: DH2 Core Rulebook, p. 438_
 

@@ -3,7 +3,7 @@ title: "Interrogator Crane"
 slug: interrogator-crane
 type: npc
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [bc]
 tags: [npc, inquisition, line-bc]
 sources:
@@ -21,7 +21,7 @@ sources:
 |---|---|---|---|---|---|---|---|---|
 | 50 | 50 | 45 | 45 | 40 | 40 | 40 | 50 | 40 |
 
-**Infamy:** 10
+**[Infamy](../rules/infamy.md#infamy-bc):** 10
 
 **Movement:** 4/8/12/24
 

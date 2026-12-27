@@ -3,7 +3,7 @@ title: "Death Priest of Mire (BC)"
 slug: death-priest-of-mire-bc
 type: bc-archetype
 created: 2026-12-24
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [bc]
 tags: [archetype, line-bc]
 sources:
@@ -21,7 +21,7 @@ Black Crusade [archetype](archetypes.md).
 
 **Advanced archetype:** a character made with this archetype is roughly equivalent to a newly created Human character who has received an additional 4,600 experience points. The GM is advised to grant no additional starting experience.
 
-**Characteristic Bonus:** +5 Strength, +5 Weapon Skill or Perception, +5 Toughness, +15 Corruption Points, and +7 Infamy
+**Characteristic Bonus:** +5 Strength, +5 Weapon Skill or Perception, +5 Toughness, +15 Corruption Points, and +7 [Infamy](../rules/infamy.md#infamy-bc)
 
 **Starting Skills:** [Athletics](../skills/athletics-skill.md) +10, [Awareness](../skills/awareness-skill.md) +10, [Common Lore](../skills/common-lore-skill.md) (Mire), [Dodge](../skills/dodge-skill.md), [Parry](../skills/parry-skill.md), [Dodge](../skills/dodge-skill.md) +10 or [Parry](../skills/parry-skill.md) +10, [Forbidden Lore](../skills/forbidden-lore-skill.md) (Psykers) or (Daemonology), [Interrogation](../skills/interrogation-skill.md) or [Command](../skills/command-skill.md) or [Intimidate](../skills/intimidate-skill.md) +10, [Intimidate](../skills/intimidate-skill.md), [Linguistics](../skills/linguistics-skill.md) (Miren), [Navigate](../skills/navigate-skill.md) (Surface), [Navigate](../skills/navigate-skill.md) Surface +10 or [Scholastic Lore](../skills/scholastic-lore-skill.md) (Occult), [Survival](../skills/survival-skill.md), [Stealth](../skills/stealth-skill.md) or [Survival](../skills/survival-skill.md) +10
 

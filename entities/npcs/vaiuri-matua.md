@@ -3,7 +3,7 @@ title: "Vaiuri M\u2019atua"
 slug: vaiuri-matua
 type: npc
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [bc]
 tags: [npc, heretics-and-cultists, line-bc]
 sources:
@@ -21,7 +21,7 @@ sources:
 |---|---|---|---|---|---|---|---|---|
 | 66 | 51 | 45 | 42 | 60 (10) | 58 | 63 | 69 | 65 |
 
-**Infamy:** 47
+**[Infamy](../rules/infamy.md#infamy-bc):** 47
 
 **Movement:** 10/20/30/60
 
@@ -55,7 +55,7 @@ sources:
 
 **Flip Belt:** The flip belt allows the user to manipulate gravity, moving with astounding grace. The user ignores penalties for Difficult Terrain and can re-roll failed [Dodge](../skills/dodge-skill.md) Tests.
 
-**Herald of the Laughing God:** Vaiuri has successfully found several pieces of the ill-fated Craftworld lost within the Screaming Vortex and rescued the souls trapped within. These souls are now bound to the Laughing God and Vaiuri, providing her a potent psychic weapon. Once per encounter, as a Full Action, Vaiuri can unleash the souls bound to her, causing them to strike out at her enemies. When she does this, all enemies within 30 meters must pass a Very Hard (–30) Willpower test or suffer 2d10+2 energy damage ignoring Armour and Toughness Bonus. Any character who suffers one or more Wounds from this effect is Stunned for 1 Round and suffers a –10 penalty to Weapon Skill, Ballistic Skill, and Agility for the remainder of the combat encounter.
+**Herald of the Laughing God:** Vaiuri has successfully found several pieces of the ill-fated Craftworld lost within the Screaming Vortex and rescued the souls trapped within. These souls are now bound to the Laughing God and Vaiuri, providing her a potent psychic weapon. Once per encounter, as a Full Action, Vaiuri can unleash the souls bound to her, causing them to strike out at her enemies. When she does this, all enemies within 30 meters must pass a Very Hard (–30) Willpower test or suffer 2d10+2 energy damage ignoring Armour and Toughness Bonus. Any character who suffers one or more Wounds from this effect is [Stunned](../rules/injury-and-healing.md#stunned-bc) for 1 Round and suffers a –10 penalty to Weapon Skill, Ballistic Skill, and Agility for the remainder of the combat encounter.
 
 **Holo-suit:** The holo-suit generates multiple images of the user. This is treated as a Force Field with a Protective Rating of 35 that never Overloads. Vaiuri’s Fear Trait only affects those enemies in melee with Vaiuri and does not affect them if for some reason they cannot see her (blinded, smoke grenades, etc.).
 

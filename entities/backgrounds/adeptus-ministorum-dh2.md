@@ -3,7 +3,7 @@ title: "Adeptus Ministorum (DH2)"
 slug: adeptus-ministorum-dh2
 type: dh2-background
 created: 2026-12-24
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dh2]
 tags: [background, line-dh2]
 sources:
@@ -25,7 +25,7 @@ The great religious agency of the Emperor of Mankind; with shrines and cathedral
 
 **Starting Equipment:** Hand flamer (or warhammer and stub revolver), Imperial robes or flak vest, backpack, glow-globe, monotask servo-skull (laud hailer)
 
-**Background Bonus:** _Faith is All:_ When spending a Fate point to gain a +10 bonus to any one test, an Adeptus Ministorum character gains a +20 bonus instead.
+**Background Bonus:** _Faith is All:_ When spending a [Fate point](../rules/fate-points.md#using-fate-points-dh2) to gain a +10 bonus to any one test, an Adeptus Ministorum character gains a +20 bonus instead.
 
 **Background Aptitude:** Leadership or Social
 

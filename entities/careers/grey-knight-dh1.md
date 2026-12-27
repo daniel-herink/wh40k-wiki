@@ -3,7 +3,7 @@ title: "Grey Knight (DH1)"
 slug: grey-knight-dh1
 type: career
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dh1]
 tags: [career, career-path, line-dh1]
 sources:
@@ -49,7 +49,7 @@ _Source: DH1 Daemon Hunter, p. 113_
 
 **Starting Traits:** Unnatural Strength (x2), Unnatural Toughness (x2).
 
-Grey Knights then determine their additional characteristics in much the same way as Acolytes, though their superior natures mean that they will have considerably more Fate Points and Wounds than an ordinary human. Grey Knights are blessed by the Emperor and so begin play with 1d5+2 Fate Points with a maximum of 5 Fate Points. Grey Knights are also extraordinary robust and hard to kill and so start with 1d5+19 Wounds. Grey Knight movement is calculated as normal. A Grey Knight in Power or Terminator Armour is considered Hulking, which grants a +1 bonus to Agility Bonus for the purpose of determining the character's movement rate (see page 133 for more information on Grey Knight Armour).
+Grey Knights then determine their additional characteristics in much the same way as Acolytes, though their superior natures mean that they will have considerably more [Fate Points](../rules/fate-points.md#using-fate-points-dh1) and Wounds than an ordinary human. Grey Knights are blessed by the Emperor and so begin play with 1d5+2 Fate Points with a maximum of 5 Fate Points. Grey Knights are also extraordinary robust and hard to kill and so start with 1d5+19 Wounds. Grey Knight movement is calculated as normal. A Grey Knight in Power or Terminator Armour is considered Hulking, which grants a +1 bonus to Agility Bonus for the purpose of determining the character's movement rate (see page 133 for more information on Grey Knight Armour).
 
 Grey Knights begin play with a total of 12,000 xp already spent on their character which represents their advanced level of power; the Skills, Talents, and Traits gained as part of their Grey Knight Training, as well as their higher starting Characteristics. In addition to this foundation, Grey Knights receive an additional 1000 xp at Rank 1 which they may spend freely on Rank 1 Advances from General Grey Knight Career Advances, their Specialisation, Grey Knight Psychic Training, and Characteristic advances.
 
@@ -387,7 +387,7 @@ The Grey Knight gains the Swift Attack Talent and is trained in the [Command](..
 
 ### First to fight
 
-Grey Knights are often the first to enter the battle, and so they train to enter the fray with guns blazing. The Grey Knight rolls 2d10 and adds his Agility Bonus to determine Initiative. If he attacks a target that has not yet taken an action during the combat, the Grey Knight causes Righteous Fury on any damage roll of a 9 or 10 (not just 10). This additional dice only triggers further additional damage die on a roll of 10.
+Grey Knights are often the first to enter the battle, and so they train to enter the fray with guns blazing. The Grey Knight rolls 2d10 and adds his Agility Bonus to determine Initiative. If he attacks a target that has not yet taken an action during the combat, the Grey Knight causes [Righteous Fury](../rules/attacks.md#righteous-fury-dh1) on any damage roll of a 9 or 10 (not just 10). This additional dice only triggers further additional damage die on a roll of 10.
 
 ### Rapid assault
 

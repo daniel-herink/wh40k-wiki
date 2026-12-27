@@ -3,7 +3,7 @@ title: "Red Scorpions Solo and Squad Mode Abilities (DW)"
 slug: red-scorpions-solo-and-squad-mode-abilities-dw
 type: mode-abilities
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dw]
 tags: [solo-mode, squad-mode, chapter, line-dw]
 sources:
@@ -42,7 +42,7 @@ _Source: DW Honour the Chapter, p. 40_
 
 The Red Scorpions revere the Codex Astartes as a religious text, sacred orders laid down by true servants of the God-Emperor and integral to the strength and effectiveness of the Chapter. In battle they can use the Codex to execute flawless attacks and provide an answering tactic to anything the enemy throws at them. The Battle-Brother’s Kill-team gains a number of re-rolls equal to the number of its members each turn (measured from the start of the squad leader’s turn to the start of his following turn) reflecting the greater efficiency which the squad works together while adhering to the Codex. These re-rolls form a pool which can be used by any Battle-Brother in support range of the squad leader and are replenished at the start of the next turn. Remember though that a dice roll can only ever be re-rolled once and the player must abide by the re-rolled result. This pool can be used to re-roll Weapon Skill, Ballistic Skill, [Dodge](../skills/dodge-skill.md), and [Parry](../skills/parry-skill.md) Tests.
 
-**Improvement:** At Rank 4 activating this ability becomes a Half Action. At Rank 6 this ability costs 1 less point of Cohesion to activate.
+**Improvement:** At Rank 4 activating this ability becomes a Half Action. At Rank 6 this ability costs 1 less point of [Cohesion](../rules/cohesion-and-modes.md#cohesion-dw) to activate.
 
 _Source: DW Honour the Chapter, p. 41_
 

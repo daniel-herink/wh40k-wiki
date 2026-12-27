@@ -3,7 +3,7 @@ title: "Culexus Assassin"
 slug: culexus-assassin
 type: creature
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [rt, dh2]
 tags: [creature, people-of-the-imperium, line-rt, line-dh2]
 sources:
@@ -94,7 +94,7 @@ _Source: RT The Navis Primer, p. 117_
 
 **Gear:** Animus Speculum, Etherium, personal medi-kit, pictrecorder, synskin bodyglove, vox-caster
 
-**Fate Points:** 2
+**[Fate Points](../rules/fate-points.md):** 2
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Special |
 |---|---|---|---|---|---|---|---|
@@ -104,7 +104,7 @@ _Source: RT The Navis Primer, p. 117_
 
 #### Special rules
 
-**Life Drain:** Damage from a Culexus Assassin’s unarmed melee attack is not reduced by armour; and any successful hit automatically triggers Righteous Fury. If the target has the Psyker or Daemonic trait, this damage is also not reduced by its Toughness bonus.
+**Life Drain:** Damage from a Culexus Assassin’s unarmed melee attack is not reduced by armour; and any successful hit automatically triggers [Righteous Fury](../rules/attacks.md). If the target has the Psyker or Daemonic trait, this damage is also not reduced by its Toughness bonus.
 
 **Temple Assassin:** A Culexus Assassin has supreme physical and martial training, allowing him to re-roll any [Acrobatics](../skills/acrobatics-skill.md) or [Athletics](../skills/athletics-skill.md) tests. Additionally, he has a number of additional Reactions each round equal to his Agility bonus (5) that can only be used to make Evasion tests. He can still only attempt to Evade a given attack once. At the GM’s discretion, this talent also allows him to attempt Evasion tests when they might not otherwise be possible and letting him Dodge massive explosions, a descending Warlord Titan’s foot, or an invisible psychic attack.
 

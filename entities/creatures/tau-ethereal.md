@@ -3,7 +3,7 @@ title: "Tau Ethereal"
 slug: tau-ethereal
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dw]
 tags: [creature, tau-empire, line-dw]
 sources:
@@ -47,7 +47,7 @@ sources:
 
 **Inspiring Presence:** Members of the Ethereal Caste exert a mysterious but palpable control over other Tau, an effect that has yet to be explained by the Imperium’s biologis-savants. The Ethereal may make a Challenging (+0) Fellowship Test as a Free Action. If the test is passed, all of his Talents that effect his Tau Minions (not including Kroot or Vespid or other such allies) operate at an unlimited range.
 
-**The Price of Failure:** The Tau revere their Ethereal leaders over all others, and the one thing that can reduce a disciplined Fire Warrior to unreasoning barbarity is the thought of one falling to their enemies. If an Ethereal is killed, every other Tau character and Horde (not Kroot, Vespid, and so forth) must take an immediate Terrifying (–30) Fear Test. If the test is passed, the character or Horde immediately gains the Frenzy Talent (without having to spend a Round fuelling the anger). If the Test is failed, the character or Horde roll on the Shock Table (see page 277 in the Deathwatch Rulebook) as normal.
+**The Price of Failure:** The Tau revere their Ethereal leaders over all others, and the one thing that can reduce a disciplined Fire Warrior to unreasoning barbarity is the thought of one falling to their enemies. If an Ethereal is killed, every other Tau character and [Horde](../rules/hordes.md#hordes-dw) (not Kroot, Vespid, and so forth) must take an immediate Terrifying (–30) Fear Test. If the test is passed, the character or Horde immediately gains the Frenzy Talent (without having to spend a Round fuelling the anger). If the Test is failed, the character or Horde roll on the Shock Table (see page 277 in the Deathwatch Rulebook) as normal.
 
 _Source: DW Mark of the Xenos, p. 18_
 

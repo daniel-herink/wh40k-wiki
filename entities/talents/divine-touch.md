@@ -3,7 +3,7 @@ title: "Divine Touch"
 slug: divine-touch
 type: talent
 created: 2026-12-22
-updated: 2026-12-23
+updated: 2026-12-27
 lines: [dh1]
 tags: [talent, faith-talent, line-dh1]
 sources:
@@ -24,6 +24,6 @@ Even the lightest of touches by those blessed by the divine God-Emperor are as a
 
 Effect: With this ability the faithful lays hands upon the corrupt and warp tainted causing them excruciating pain.
 
-This requires the faithful to touch the target (standard melee attack) on exposed skin (this may be a Called Shot –20 at the GM’s discretion). If the target is a psyker or has 20 or more corruption points they must make a Challenging (+0) Willpower Test. If they fail then the faithful rolls 1d5+2 and applies the effects of an Energy Critical to the location touch. Note however that no actual wounds are inflicted but Stunning and levels of Fatigue are applied. The ability can also be used on daemons forcing them to make an Instability Test (see Dark Heresy page 333) with a –30 penalty. Burn: The faithful may make Divine Touch attacks until the end of the encounter. In addition the faithful rolls 1d10+2 to determine the effects of the critical. If used on a daemon they suffer a -60 to their Instability Test rather than a –30.
+This requires the faithful to touch the target (standard melee attack) on exposed skin (this may be a [Called Shot](../rules/combat-actions.md#combat-actions-table-dh1) –20 at the GM’s discretion). If the target is a psyker or has 20 or more corruption points they must make a Challenging (+0) Willpower Test. If they fail then the faithful rolls 1d5+2 and applies the effects of an Energy Critical to the location touch. Note however that no actual wounds are inflicted but Stunning and levels of [Fatigue](../rules/injury-and-healing.md#fatigue-dh1) are applied. The ability can also be used on daemons forcing them to make an Instability Test (see Dark Heresy page 333) with a –30 penalty. Burn: The faithful may make Divine Touch attacks until the end of the encounter. In addition the faithful rolls 1d10+2 to determine the effects of the critical. If used on a daemon they suffer a -60 to their Instability Test rather than a –30.
 
 _Source: DH1 Blood of Martyrs, p. 112_

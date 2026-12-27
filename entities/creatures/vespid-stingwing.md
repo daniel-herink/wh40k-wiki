@@ -3,7 +3,7 @@ title: "Vespid Stingwing"
 slug: vespid-stingwing
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dw]
 tags: [creature, tau-empire, line-dw]
 sources:
@@ -44,7 +44,7 @@ sources:
 
 ### Special rules
 
-**Horde:** Vespid Stingwings can be used as a Horde (see Hordes on page 359 of the Deathwatch Rulebook).
+**[Horde](../rules/hordes.md#hordes-dw):** Vespid Stingwings can be used as a Horde (see Hordes on page 359 of the Deathwatch Rulebook).
 
 **Strain Leader:** One member of the Horde must be designated a Strain Leader. This individual has the same profile as the rest of the Stingwings, but wears the Communion Helm.
 

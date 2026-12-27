@@ -3,7 +3,7 @@ title: "Risen Dead"
 slug: risen-dead
 type: creature
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dh1]
 tags: [creature, risen-dead, line-dh1]
 sources:
@@ -49,7 +49,7 @@ _Includes Strength Bonus._
 
 ### Special rules
 
-**Walking Dead:** These creatures do not tire, do not need to breathe, and are immune to poisons, diseases, and many environmental hazards. They do not suffer the effects of being Stunned nor the penalties for being injured. Only Critical Wounds suffered to the Head or Body can destroy them—any suffered to an Arm or Leg simply renders that limb useless. The Sarcosan Wave (Creation Option 1): Risen created with a Sarcosan implant gain the Regeneration trait when they are within the effect radius of an Anima Chorus. The effect radius of an Anima Chorus ranges from a hundred metres (for a portable unit) to several kilometres (for a large reactor-powered installation). Such Risen also possess a receptor implant—a large spider-like device clamped to their backs or chests. Destroying or ripping out this device with a Called Shot immediately destroys the Risen creature. The implant has a defensive value of 5 Armour Points and can sustain 2 points of Damage before failing. Unhallowed (Creation Option 2): The Risen created by warp-sorcery are vulnerable to Blessed and Holy weapons, which inflict double Damage. Such Risen must be controlled by their creator in the manner of a daemon (see Chapter IV: Malleus for details) and often possess an unquenchable hunger for murder.
+**Walking Dead:** These creatures do not tire, do not need to breathe, and are immune to poisons, diseases, and many environmental hazards. They do not suffer the effects of being [Stunned](../rules/injury-and-healing.md#becoming-stunned-dh1) nor the penalties for being injured. Only Critical Wounds suffered to the Head or Body can destroy them—any suffered to an Arm or Leg simply renders that limb useless. The Sarcosan Wave (Creation Option 1): Risen created with a Sarcosan implant gain the Regeneration trait when they are within the effect radius of an Anima Chorus. The effect radius of an Anima Chorus ranges from a hundred metres (for a portable unit) to several kilometres (for a large reactor-powered installation). Such Risen also possess a receptor implant—a large spider-like device clamped to their backs or chests. Destroying or ripping out this device with a [Called Shot](../rules/combat-actions.md#combat-actions-table-dh1) immediately destroys the Risen creature. The implant has a defensive value of 5 Armour Points and can sustain 2 points of Damage before failing. Unhallowed (Creation Option 2): The Risen created by warp-sorcery are vulnerable to Blessed and Holy weapons, which inflict double Damage. Such Risen must be controlled by their creator in the manner of a daemon (see Chapter IV: Malleus for details) and often possess an unquenchable hunger for murder.
 
 _Source: DH1 Disciples of the Dark Gods, p. 66_
 

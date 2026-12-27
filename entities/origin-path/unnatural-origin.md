@@ -3,7 +3,7 @@ title: "Unnatural Origin"
 slug: unnatural-origin
 type: origin-path
 created: 2026-12-24
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [rt]
 tags: [origin-path, birthright, line-rt]
 sources:
@@ -35,7 +35,7 @@ The industry of man leaves entire worlds choking on acrid fumes and drowning in 
 
 **Cost:** 300 xp
 
-**Effect:** Gain the [Ambidextrous](../talents/ambidextrous.md), [Autosanguine](../talents/autosanguine.md) and Chem-Geld Talents. Additionally, select two characteristics: They are both increased by +3. However, select one characteristic and reduce it by –3, and either gain 2d10 Insanity Points or lose one Fate Point permanently.
+**Effect:** Gain the [Ambidextrous](../talents/ambidextrous.md), [Autosanguine](../talents/autosanguine.md) and Chem-Geld Talents. Additionally, select two characteristics: They are both increased by +3. However, select one characteristic and reduce it by –3, and either gain 2d10 Insanity Points or lose one [Fate Point](../rules/fate-points.md#using-fate-points-rt) permanently.
 
 Your life is not your own. It is the product of an arcane science only barely understood by those that wield it, who seek to emulate the Emperor’s mastery of genetics. Your form and your nature are manufactured, the result of tampering by those who seek to make men more able to perform certain tasks. You are a rarity in the Imperium and beyond it, a human being wrought by artificial means, and whether you embrace the purpose of your creation or deny it, the fact that you may not be entirely human is still weighs heavily upon you. One thing you do know is that you are still human in part—their science cannot create new life, it can only change that which already exists. However small a comfort that may be, even if it provides only solace through hatred, it is something.
 

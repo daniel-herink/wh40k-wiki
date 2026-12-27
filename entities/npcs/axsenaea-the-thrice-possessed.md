@@ -3,7 +3,7 @@ title: "Ax\u2019senaea the Thrice-Possessed"
 slug: axsenaea-the-thrice-possessed
 type: npc
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [bc]
 tags: [npc, daemons-of-slaanesh, line-bc]
 sources:
@@ -20,7 +20,7 @@ sources:
 |---|---|---|---|---|---|---|---|---|
 | 74 | 67 | 59 (11) | 62 (14) | 81 (12) | 57 | 64 | 69 | 76 |
 
-**Infamy:** 95
+**[Infamy](../rules/infamy.md#infamy-bc):** 95
 
 **Movement:** 14/28/56/112
 

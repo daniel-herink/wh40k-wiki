@@ -3,7 +3,7 @@ title: "Loxatl Mercenary"
 slug: loxatl-mercenary
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dw]
 tags: [creature, other-xenos, line-dw]
 sources:
@@ -31,7 +31,7 @@ sources:
 
 **Traits:** [Crawler](../traits/crawler.md), [Dark Sight](../traits/dark-sight.md), [Natural Weapons.](../traits/natural-weapons.md) (jaws, claws), [Quadruped](../traits/quadruped.md), [Natural Armour](../traits/natural-armour.md) (Slimy Hide), [Unnatural Agility](../traits/unnatural-characteristic.md) (x2), [Unnatural Speed](../traits/unnatural-speed.md), [Unnatural Senses](../traits/unnatural-senses.md) (Taste/Vibration 75 metres)
 
-**Armour:** Slimy Hide (All 2, Horde 2)
+**Armour:** Slimy Hide (All 2, [Horde](../rules/hordes.md#hordes-dw) 2)
 
 **Gear:** 3 flechette blaster reloads
 

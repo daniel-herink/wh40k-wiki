@@ -3,7 +3,7 @@ title: "Cryptek"
 slug: cryptek
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [rt, dw]
 tags: [creature, necrons, line-rt, line-dw]
 sources:
@@ -144,7 +144,7 @@ Some Plasmancers choose to implant hidden weaponry within their own bodies. Many
 
 ###### Solar Pulse
 
-Often incorporated into an Eldritch Lance, the Solar Pulse unleashes a sizeable portion of the Lance’s energy, not as a coherent beam, but as a flash of light bright as a solar flare. As a Half Action, the Cryptek can ignite the Solar Pulse, forcing all non-Necron characters within 1km to pass a Very Hard (–30) Toughness Test or be Blinded for 1d10+5 Rounds and Stunned for 1d5 Rounds. This flash is bright enough to overload even Astartes power armour Auto-senses, though they do grant a +20 bonus to the Test to resist. Typically, a Solar Pulse is only used once per combat, for fear of draining the Eldritch Lance completely and leaving the Cryptek weaponless.
+Often incorporated into an Eldritch Lance, the Solar Pulse unleashes a sizeable portion of the Lance’s energy, not as a coherent beam, but as a flash of light bright as a solar flare. As a Half Action, the Cryptek can ignite the Solar Pulse, forcing all non-Necron characters within 1km to pass a Very Hard (–30) Toughness Test or be Blinded for 1d10+5 Rounds and [Stunned](../rules/injury-and-healing.md) for 1d5 Rounds. This flash is bright enough to overload even Astartes power armour Auto-senses, though they do grant a +20 bonus to the Test to resist. Typically, a Solar Pulse is only used once per combat, for fear of draining the Eldritch Lance completely and leaving the Cryptek weaponless.
 
 ##### Harbinger of Eternity
 

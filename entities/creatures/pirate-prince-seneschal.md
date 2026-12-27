@@ -3,7 +3,7 @@ title: "Pirate Prince Seneschal"
 slug: pirate-prince-seneschal
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [bc]
 tags: [creature, outlaws-and-renegades, line-bc]
 sources:
@@ -20,7 +20,7 @@ sources:
 |---|---|---|---|---|---|---|---|---|
 | 41 | 38 | 41 | 41 | 40 | 35 | 30 | 38 | 40 |
 
-**Infamy:** 12
+**[Infamy](../rules/infamy.md#infamy-bc):** 12
 
 **Movement:** 4/8/12/24
 

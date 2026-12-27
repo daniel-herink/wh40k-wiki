@@ -3,7 +3,7 @@ title: "Dannard Klee"
 slug: dannard-klee
 type: npc
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [bc]
 tags: [npc, outlaws-and-renegades, line-bc]
 sources:
@@ -20,7 +20,7 @@ sources:
 |---|---|---|---|---|---|---|---|---|
 | 40 | 40 | 38 | 45 | 40 | 48 | 50 | 38 | 45 |
 
-**Infamy:** 10
+**[Infamy](../rules/infamy.md#infamy-bc):** 10
 
 **Movement:** 4/8/12/24
 

@@ -3,7 +3,7 @@ title: "Gun Crazy Show-Off"
 slug: gun-crazy-show-off
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-27
 lines: [rt]
 tags: [talent, line-rt, fan-made]
 authority: fan
@@ -23,6 +23,6 @@ sources:
 
 ## Rules text
 
-The Flash Git may spend a Fate Point after performing a ranged attack action of any kind. If he does so, he may immediately perform another ranged attack action of any kind as a Free Action. This additional ranged attack must target the closest enemy unit the Flash Git is able to harm with his weapons.
+The Flash Git may spend a [Fate Point](../rules/fate-points.md#using-fate-points-rt) after performing a ranged attack action of any kind. If he does so, he may immediately perform another ranged attack action of any kind as a Free Action. This additional ranged attack must target the closest enemy unit the Flash Git is able to harm with his weapons.
 
 _Source: RT The Fringe is Yours, p. 71 (fan)_

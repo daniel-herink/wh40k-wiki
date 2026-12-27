@@ -3,7 +3,7 @@ title: "Prelate-at-Arms (OW)"
 slug: prelate-at-arms-ow
 type: ow-speciality
 created: 2026-12-24
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [ow]
 tags: [speciality, advanced, line-ow]
 sources:
@@ -29,7 +29,7 @@ Only War [advanced speciality](specialities.md).
 
 ## Specialist advances
 
-The Prelate-at-Arms may purchase the following Advances to enhance the abilities of his Comrade.
+The Prelate-at-Arms may purchase the following Advances to enhance the abilities of his [Comrade](../rules/comrades.md#comrades-in-combat-ow).
 
 ### Do Not Falter!
 
@@ -37,7 +37,7 @@ The Prelate-at-Arms may purchase the following Advances to enhance the abilities
 
 **Cost:** 300 xp
 
-The Prelate-at-Arms’ Comrade calls for his allies to ignore the odds and fight on in the Emperor’s name! Until the end of the Turn, whenever the Prelate-at-Arms uses the Inspire Special Use of the [Command](../skills/command-skill.md) Skill, each ally affected by this ability gains an additional +20 bonus to Tests to resist the effects of Fear, Pinning, and mind-altering Psychic Powers until the end of his next Turn. The Prelate-at-Arms’ Comrade must be within communication range for him to issue this Order.
+The Prelate-at-Arms’ Comrade calls for his allies to ignore the odds and fight on in the Emperor’s name! Until the end of the Turn, whenever the Prelate-at-Arms uses the Inspire Special Use of the [Command](../skills/command-skill.md) Skill, each ally affected by this ability gains an additional +20 bonus to Tests to resist the effects of Fear, [Pinning](../rules/combat-circumstances.md#pinning-ow), and mind-altering Psychic Powers until the end of his next Turn. The Prelate-at-Arms’ Comrade must be within communication range for him to issue this Order.
 
 ### Piety’s Reward
 
@@ -45,7 +45,7 @@ The Prelate-at-Arms’ Comrade calls for his allies to ignore the odds and fight
 
 **Cost:** 300 xp
 
-Whenever an ally within communication range of the Prelate-at-Arms’ Comrade spends a Fate Point, he becomes invigorated by the act of pious labour. The Prelate-at-Arms may make a Hard (–20) [Command](../skills/command-skill.md) Test as a Free Action; if he succeeds, he may issue the Righteous Oration Order until the end of his next Turn even if his Comrade has already used it once this Encounter.
+Whenever an ally within communication range of the Prelate-at-Arms’ Comrade spends a [Fate Point](../rules/fate-points.md#using-fate-points-ow), he becomes invigorated by the act of pious labour. The Prelate-at-Arms may make a Hard (–20) [Command](../skills/command-skill.md) Test as a Free Action; if he succeeds, he may issue the Righteous Oration Order until the end of his next Turn even if his Comrade has already used it once this Encounter.
 
 _Source: OW Shield of Humanity, p. 91–94_
 

@@ -3,7 +3,7 @@ title: "Last Chancers (OW)"
 slug: last-chancers-ow
 type: ow-regiment
 created: 2026-12-24
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [ow]
 tags: [regiment, line-ow]
 sources:
@@ -33,7 +33,7 @@ Only War [regiment](regiments.md). The rules are those of the 13th Penal Legion.
 
 ### The Emperor’s Scum
 
-Though they are often not liked or even respected by other regiments, these desperate fighters are known for their ability to get the job done—and this includes “acquiring” the equipment they need. Once per game session, a single member of a Squad from this regiment may spend a Fate Point and make a Logistics Test with a +20 bonus to acquire an item. If he fails, authorities catch wind, and the Squad cannot make Logistics Tests for the rest of the game session.
+Though they are often not liked or even respected by other regiments, these desperate fighters are known for their ability to get the job done—and this includes “acquiring” the equipment they need. Once per game session, a single member of a Squad from this regiment may spend a [Fate Point](../rules/fate-points.md#using-fate-points-ow) and make a [Logistics Test](../rules/logistics.md#the-logistics-test-ow) with a +20 bonus to acquire an item. If he fails, authorities catch wind, and the Squad cannot make Logistics Tests for the rest of the game session.
 
 ### Close-Quarters Battle
 

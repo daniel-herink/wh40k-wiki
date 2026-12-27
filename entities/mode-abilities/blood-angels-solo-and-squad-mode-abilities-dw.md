@@ -32,7 +32,7 @@ See also: [Blood Angels Chapter Advances](../alternate-ranks/blood-angels-chapte
 
 ### Blood Frenzy
 
-Blood Angels possess a savagery in combat that has its roots deep in the history of their Chapter. It is, however, a trait that can serve them well in close quarters combat where strength and speed are vital. Once per combat, a Battle-Brother of the Blood Angels Chapter may summon up a Blood Frenzy. While under the effects of this ability, the Battle-Brother may re-roll Damage dice with melee weapons. In the case of melee weapons that inflict multiple dice of Damage, all dice or none must be re-rolled. In addition, such is the brutality of his attacks that he scores Righteous Fury (see page 245) on a dice result of 9 or 10 rather than just 10. This ability lasts a number of rounds equal to the Battle-Brother’s Rank, divided by 2 (rounding up).
+Blood Angels possess a savagery in combat that has its roots deep in the history of their Chapter. It is, however, a trait that can serve them well in close quarters combat where strength and speed are vital. Once per combat, a Battle-Brother of the Blood Angels Chapter may summon up a Blood Frenzy. While under the effects of this ability, the Battle-Brother may re-roll Damage dice with melee weapons. In the case of melee weapons that inflict multiple dice of Damage, all dice or none must be re-rolled. In addition, such is the brutality of his attacks that he scores [Righteous Fury](../rules/attacks.md#righteous-fury-dw) (see page 245) on a dice result of 9 or 10 rather than just 10. This ability lasts a number of rounds equal to the Battle-Brother’s Rank, divided by 2 (rounding up).
 
 **Improvement:** At Rank 3 and above the Penetration of any melee weapon attacks by the Battle-Brother are increased by +2. At Rank 5 and above this additional melee weapon Penetration rises to +4. At Rank 7 and above the chance of scoring Righteous Fury increases to a dice result of 8, 9, or 10.
 
@@ -42,7 +42,7 @@ _Source: DW Core Rulebook, p. 218_
 
 Since their founding, the Blood Angels have employed attack craft like the Thunderhawk and Stormraven, and equipment like Jump Packs, to strike their foes from above. In emulation of their winged Primarch, they excel at airborne assaults, striving to perfect this form of warfare. Once per game session, a Blood Angel with a Jump Pack may declare that he is performing a Descent of Angels at the start of a combat. For a number of rounds equal to the Battle-Brother’s Rank, he gains the Flyer (18) Trait, and counts as having rolled a 10 for his Initiative roll for the duration of the combat.
 
-**Improvements:** At Rank 5 and above, the Battle-Brother’s first attack during the combat causes the target to be Stunned for 1 Round if the attack roll passes by 2 or more Degrees. At Rank 7 and above, on any round in which the Blood Angel has moved using his Jump Pack, enemies suffer a –20 penalty on all Attack Rolls against him.
+**Improvements:** At Rank 5 and above, the Battle-Brother’s first attack during the combat causes the target to be [Stunned](../rules/injury-and-healing.md#stunned-dw) for 1 Round if the attack roll passes by 2 or more Degrees. At Rank 7 and above, on any round in which the Blood Angel has moved using his Jump Pack, enemies suffer a –20 penalty on all Attack Rolls against him.
 
 _Source: DW First Founding, p. 45_
 

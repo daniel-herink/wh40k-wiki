@@ -3,7 +3,7 @@ title: "Tireless"
 slug: tireless
 type: talent
 created: 2026-12-22
-updated: 2026-12-24
+updated: 2026-12-27
 lines: [ow]
 tags: [talent, line-ow]
 sources:
@@ -22,6 +22,6 @@ sources:
 
 Through brute force of will or extreme physical resilience, this character is capable of carrying on through extreme adversity and exhaustion without losing significant efficiency.
 
-This character ignores the –10 penalty to all Tests from Fatigue. He still suffers any other effects of Fatigue as normal.
+This character ignores the –10 penalty to all Tests from [Fatigue](../rules/injury-and-healing.md#fatigue-ow). He still suffers any other effects of Fatigue as normal.
 
 _Source: OW Hammer of the Emperor, p. 105_

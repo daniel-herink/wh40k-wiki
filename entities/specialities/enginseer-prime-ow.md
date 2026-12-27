@@ -3,7 +3,7 @@ title: "Enginseer Prime (OW)"
 slug: enginseer-prime-ow
 type: ow-speciality
 created: 2026-12-24
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [ow]
 tags: [speciality, advanced, line-ow]
 sources:
@@ -38,7 +38,7 @@ The Enginseer Prime may purchase the following Advances to enhance the abilities
 
 **Cost:** 300 xp
 
-The Enginseer Prime gains an extra Servitor. He can select this Advance up to a number of times equal to his Intelligence Bonus. See the Multiple Comrades Sidebar on page 55.
+The Enginseer Prime gains an extra Servitor. He can select this Advance up to a number of times equal to his Intelligence Bonus. See the Multiple [Comrades](../rules/comrades.md#comrades-in-combat-ow) Sidebar on page 55.
 
 ### Coordination Algorithms
 

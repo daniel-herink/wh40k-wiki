@@ -3,7 +3,7 @@ title: "Plaguemeister (BC)"
 slug: plaguemeister-bc
 type: bc-archetype
 created: 2026-12-24
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [bc]
 tags: [archetype, line-bc]
 sources:
@@ -21,7 +21,7 @@ Black Crusade [archetype](archetypes.md).
 
 **Advanced archetype:** a character made with this archetype is roughly equivalent to a newly created Human character who has received an additional 4,600 experience points. The GM is advised to grant no additional starting experience.
 
-**Characteristic Bonus:** Plaguemeisters gain +10 Intelligence, +5 Toughness, +15 Corruption Points, and +9 Infamy
+**Characteristic Bonus:** Plaguemeisters gain +10 Intelligence, +5 Toughness, +15 Corruption Points, and +9 [Infamy](../rules/infamy.md#infamy-bc)
 
 **Starting Skills:** [Awareness](../skills/awareness-skill.md), [Charm](../skills/charm-skill.md), [Deceive](../skills/deceive-skill.md), [Charm](../skills/charm-skill.md) +10 or [Deceive](../skills/deceive-skill.md) +10, [Common Lore](../skills/common-lore-skill.md) (Any Two), [Commerce](../skills/commerce-skill.md), [Dodge](../skills/dodge-skill.md) or [Parry](../skills/parry-skill.md), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Heresy), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Psykers) or (The Warp), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Any One), [Inquiry](../skills/inquiry-skill.md) +10, [Interrogation](../skills/interrogation-skill.md) +10, [Intimidate](../skills/intimidate-skill.md) +10, [Medicae](../skills/medicae-skill.md) +10, [Scholastic Lore](../skills/scholastic-lore-skill.md) (Chymistry) +10, [Scholastic Lore](../skills/scholastic-lore-skill.md) (Any One) +10, [Security](../skills/security-skill.md) or [Tech-Use](../skills/tech-use-skill.md), [Stealth](../skills/stealth-skill.md)
 

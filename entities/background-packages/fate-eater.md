@@ -3,7 +3,7 @@ title: "Fate-Eater"
 slug: fate-eater
 type: background-package
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-27
 lines: [dh1]
 tags: [background-package, line-dh1]
 sources:
@@ -25,7 +25,7 @@ Dark Heresy [background package](background-packages.md), chosen at character cr
 
 **Divination:** The character begins play with no Divination.
 
-**Fate:** The character begins with 1 less Fate Point than normal (to a minimum of 1).
+**Fate:** The character begins with 1 less [Fate Point](../rules/fate-points.md#using-fate-points-dh1) than normal (to a minimum of 1).
 
 **Consume Fate:** Every time the character is involved in the killing of any character with Fate Points, the [Touched by the Fates](../traits/touched-by-the-fates-trait.md) Trait, or who the GM feels is significantly important, the character rolls once on the Divination chart and gains that Divination. Keep track of what Divinations have been applied, as no Fate-Eater can have the same Divination more than once.
 

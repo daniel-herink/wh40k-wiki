@@ -47,7 +47,7 @@ _Source: DW Core Rulebook, p. 217_
 
 ### Emperor's Grace
 
-A Battle-Brother is touched by the divine will of the Emperor, a piece of the Master of Mankind passed down to him through his Primarch and the teachings of his Chapter. Once per game session, a Battle-Brother can call on the Emperor’s Grace to recover spent Fate Points. For a number of Rounds equal to his Rank, whenever the Battle-Brother spends a Fate Point, he should roll 1d10. If he scores equal or less than his Rank, the Fate Point is immediately recovered. This ability cannot restore Fate Points that have been burnt (see page 205).
+A Battle-Brother is touched by the divine will of the Emperor, a piece of the Master of Mankind passed down to him through his Primarch and the teachings of his Chapter. Once per game session, a Battle-Brother can call on the Emperor’s Grace to recover spent [Fate Points](../rules/fate-points.md#using-fate-points-dw). For a number of Rounds equal to his Rank, whenever the Battle-Brother spends a Fate Point, he should roll 1d10. If he scores equal or less than his Rank, the Fate Point is immediately recovered. This ability cannot restore Fate Points that have been burnt (see page 205).
 
 **Improvement:** This ability does not improve with Rank.
 
@@ -79,7 +79,7 @@ _Source: DW Core Rulebook, p. 217_
 
 ### Renewed Vigour
 
-A Space Marine’s physiology and his training give him an incredible tolerance to pain, injury, and wounds. Once per game session, a Battle-Brother may call upon his Renewed Vigour. This is a Free Action that can be done at the start of any of his Turns. For a number of Rounds equal to his Rank, he can ignore the effects of a single critical hit, such as Stunning, levels of Fatigue, or unconsciousness. Note, however, this does not allow the use of limbs that have been completely blown off or critical hits that result in death. Also, any new critical hit effects suffered during the Renewed Vigour affect the Battle-Brother as normal.
+A Space Marine’s physiology and his training give him an incredible tolerance to pain, injury, and wounds. Once per game session, a Battle-Brother may call upon his Renewed Vigour. This is a Free Action that can be done at the start of any of his Turns. For a number of Rounds equal to his Rank, he can ignore the effects of a single critical hit, such as Stunning, levels of [Fatigue](../rules/injury-and-healing.md#fatigue-dw), or unconsciousness. Note, however, this does not allow the use of limbs that have been completely blown off or critical hits that result in death. Also, any new critical hit effects suffered during the Renewed Vigour affect the Battle-Brother as normal.
 
 **Improvement:** At Rank 5 the Renewed Vigour also restores a number of Wounds to the Battle-Brother equal to his Rank. At Rank 7 the Battle-Brother can ignore all of the critical hit effects he is currently suffering from for the duration of the ability.
 
@@ -128,7 +128,7 @@ _Source: DW Core Rulebook, p. 222_
 
 ### Fire Support
 
-All combat squads train in concentrating their fire and working as a team to achieve fire superiority over their foes. While this ability is in effect, the Kill-team does not suffer the normal –20 to hit when using the Suppressing Fire and Overwatch actions (see page 241).
+All combat squads train in concentrating their fire and working as a team to achieve fire superiority over their foes. While this ability is in effect, the Kill-team does not suffer the normal –20 to hit when using the [Suppressing Fire](../rules/combat-actions.md#combat-actions-table-dw) and Overwatch actions (see page 241).
 
 **Improvement:** If the Battle-Brother is Rank 3 or more, calling for Fire Support becomes a Free Action.
 
@@ -210,7 +210,7 @@ _Source: DW Core Rulebook, p. 225_
 
 ## Errata and FAQ
 
-Changing Modes (page 214): Add the following sentence at the end of this section: “Entering Squad Mode is an action that effects the group, not just an individual. If a Battle-Brother successfully enters Squad Mode all other Kill-team members within Support Range may (if they choose) immediately enter Squad Mode without using Full Action or passing a Cohesion Challenge.” Add the following sentence to the end of the description: “If the Kill-team becomes separated during the Mission its members may form multiple Squads for the purpose of Squad Mode abilities so long as all the requirements of entering Squad Mode are met and the Support Ranges of the multiple squads do not overlap.”
+Changing Modes (page 214): Add the following sentence at the end of this section: “Entering Squad Mode is an action that effects the group, not just an individual. If a Battle-Brother successfully enters Squad Mode all other Kill-team members within Support Range may (if they choose) immediately enter Squad Mode without using Full Action or passing a [Cohesion](../rules/cohesion-and-modes.md#cohesion-dw) Challenge.” Add the following sentence to the end of the description: “If the Kill-team becomes separated during the Mission its members may form multiple Squads for the purpose of Squad Mode abilities so long as all the requirements of entering Squad Mode are met and the Support Ranges of the multiple squads do not overlap.”
 
 Maintaining Squad Mode (page 214): Add the following sentence after “Squad Mode can be maintained as long as the Battle-Brother’s Kill-team has at least 1 point of Cohesion”: “A squad may continue to be in Squad Mode and sustain abilities between combat encounters as long as its members remain in Support Range and the Kill-team has at least 1 point of Cohesion.”
 

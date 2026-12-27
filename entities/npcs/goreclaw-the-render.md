@@ -3,7 +3,7 @@ title: "Goreclaw the Render"
 slug: goreclaw-the-render
 type: npc
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [bc]
 tags: [npc, daemons-of-khorne, line-bc]
 sources:
@@ -20,7 +20,7 @@ sources:
 |---|---|---|---|---|---|---|---|---|
 | 78 | 59 | 54 (10) | 61 (14) | 65 | 49 | 82 | 60 | 41 |
 
-**Infamy:** 83
+**[Infamy](../rules/infamy.md#infamy-bc):** 83
 
 **Movement:** 8/16/24/48
 

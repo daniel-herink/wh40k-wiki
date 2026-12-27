@@ -3,7 +3,7 @@ title: "Auruntaur"
 slug: auruntaur
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [bc]
 tags: [creature, daemons-unaligned, line-bc]
 sources:
@@ -48,7 +48,7 @@ sources:
 
 ### Special rules
 
-**Firestorm of Change:** If the Flamer weapon arm wounds a living creature and does not kill it outright, the target must pass a Difficult (–10) Willpower Test or gain 1d10 Corruption Points. If it causes Critical Damage to non-living targets, add 1d5 to the Critical Damage done. These points count as a Failing and thus any penalties for Failure should apply.
+**Firestorm of Change:** If the Flamer weapon arm wounds a living creature and does not kill it outright, the target must pass a Difficult (–10) Willpower Test or gain 1d10 Corruption Points. If it causes [Critical Damage](../rules/critical-damage.md) to non-living targets, add 1d5 to the Critical Damage done. These points count as a Failing and thus any penalties for Failure should apply.
 
 _Source: BC Tome of Fate, p. 84_
 

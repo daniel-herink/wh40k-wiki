@@ -3,7 +3,7 @@ title: "Kabalite Trueborn"
 slug: kabalite-trueborn
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [rt, ow]
 tags: [creature, dark-eldar, line-rt, line-ow]
 sources:
@@ -148,6 +148,6 @@ A Dark Eldar who imbibes this drug gains the Regeneration (4) and Undying Traits
 
 #### Slaughterer’s Contempt
 
-A Dark Eldar who imbibes this drug gains the Unnatural Weapon Skill (2) Trait. Whenever this character inflicts Critical Damage, increase the value of that Trait by 1 (to a maximum of 10). These effects last until the end of the encounter.
+A Dark Eldar who imbibes this drug gains the Unnatural Weapon Skill (2) Trait. Whenever this character inflicts [Critical Damage](../rules/critical-damage.md), increase the value of that Trait by 1 (to a maximum of 10). These effects last until the end of the encounter.
 
 _Source: OW Enemies of the Imperium, p. 79–81_

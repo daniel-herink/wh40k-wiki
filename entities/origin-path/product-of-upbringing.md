@@ -3,7 +3,7 @@ title: "Product of Upbringing"
 slug: product-of-upbringing
 type: origin-path
 created: 2026-12-24
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [rt]
 tags: [origin-path, trials-and-travails, line-rt]
 sources:
@@ -26,7 +26,7 @@ Pick one of these options and pay its cost from your starting experience.
 
 **Cost:** 200 xp
 
-**Effect:** The character is considered part of an upstart family and as such you gain the [Rival](../talents/rival.md) (Nobility) Talent. However, his wealth adds +1 Profit Factor to the group’s starting Profit Factor.
+**Effect:** The character is considered part of an upstart family and as such you gain the [Rival](../talents/rival.md) (Nobility) Talent. However, his wealth adds +1 [Profit Factor](../rules/profit-factor-and-acquisition.md#profit-factor-rt) to the group’s starting Profit Factor.
 
 You or a member of your family were recently rewarded for something done in service to the Emperor or a lesser noble. Whatever it was, you now find yourself thrust into the ranks of Imperial nobility—but it’s not the life of easy luxury and power you envisioned. The more established members of the aristocracy scorn and look down upon you. Many dynasties see you as an upstart family—a rival at best and an enemy at worst. Given time, you know that your family will prove themselves worthy of the honour they have been given.
 

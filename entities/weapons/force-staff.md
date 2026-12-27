@@ -87,7 +87,7 @@ _Source: DW Core Rulebook, p. 147; same text in DH1 Daemon Hunter, p. 131_
 
 ## Errata and FAQ
 
-Force Weapons (page 155): The following sentence should be added to the description of Force Weapons section: “The Focus Power Test to channel psychic force through a Force Weapon can be made at any of the three psychic powers’ power levels (see page 185), and has the same chance to generate [Psychic Phenomena](../psychic-rules/psychic-phenomena.md)/[Perils of the Warp](../psychic-rules/psychic-phenomena.md) (see page 186-188). The additional damage dealt by channelling psychic force through a Force Weapon is Energy for the purposes of determining Critical Damage.”
+Force Weapons (page 155): The following sentence should be added to the description of Force Weapons section: “The Focus Power Test to channel psychic force through a Force Weapon can be made at any of the three psychic powers’ power levels (see page 185), and has the same chance to generate [Psychic Phenomena](../psychic-rules/psychic-phenomena.md)/[Perils of the Warp](../psychic-rules/psychic-phenomena.md) (see page 186-188). The additional damage dealt by channelling psychic force through a Force Weapon is Energy for the purposes of determining [Critical Damage](../rules/critical-damage.md).”
 
 _Source: DW Living Errata v1.1, p. 3_
 

@@ -3,7 +3,7 @@ title: "Ork Wrekka"
 slug: ork-wrekka
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dw]
 tags: [creature, orks, line-dw]
 sources:
@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 15
 
-**Armour:** Crude Voidsuit (All 3, Horde 3)
+**Armour:** Crude Voidsuit (All 3, [Horde](../rules/hordes.md#hordes-dw) 3)
 
 **Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Demolitions](../skills/demolition-skill.md) (Int), [Dodge](../skills/dodge-skill.md) (Ag), [Intimidate](../skills/intimidate-skill.md) (S), [Lore: Common](../skills/common-lore-skill.md) (Ork) (Int), [Speak Language](../skills/speak-language-skill.md) (Ork) (Int), [Tech-Use](../skills/tech-use-skill.md) (Int)
 

@@ -34,7 +34,7 @@ Only War [Support Specialist speciality](specialities.md).
 
 ## Comrade advances
 
-These are Advances that may be purchased by the Ratling to enhance the abilities of his Comrade.
+These are Advances that may be purchased by the Ratling to enhance the abilities of his [Comrade](../rules/comrades.md#comrades-in-combat-ow).
 
 ### Spotter
 

@@ -3,7 +3,7 @@ title: "Frenzied Mob"
 slug: frenzied-mob
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [bc]
 tags: [creature, heretics-and-cultists, line-bc]
 sources:
@@ -42,6 +42,6 @@ _Source: BC Tome of Fate, p. 144_
 
 ## Description
 
-The following Horde profile can be used if and when the Heretics find themselves confronted with the massed subjects of the Fourteen Factors, through which they must fight to escape the anarchy that descends upon Surgub at the climax of Toppled Spires.
+The following [Horde](../rules/hordes.md#hordes-bc) profile can be used if and when the Heretics find themselves confronted with the massed subjects of the Fourteen Factors, through which they must fight to escape the anarchy that descends upon Surgub at the climax of Toppled Spires.
 
 _Source: BC Tome of Fate, p. 144_

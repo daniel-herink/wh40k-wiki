@@ -3,7 +3,7 @@ title: "T\u2019zar the Broker"
 slug: tzar-the-broker
 type: npc
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [rt]
 tags: [npc, daemons-of-tzeentch, line-rt]
 sources:
@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 8
 
-**Fate Points:** 3
+**[Fate Points](../rules/fate-points.md#using-fate-points-rt):** 3
 
 **Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Charm](../skills/charm-skill.md) (Fel) +10, [Common Lore](../skills/common-lore-skill.md) (Imperium, Koronus Expanse, Rogue Traders) (Int), [Deceive](../skills/deceive-skill.md) (Fel) +20, [Disguise](../skills/disguise-skill.md) (Fel) +20, [Forbidden Lore](../skills/forbidden-lore-skill.md) (Chaos, Daemonology, Heresy, Psykers, The Warp) (Int), [Literacy](../skills/literacy-skill.md) (Int), [Scholastic Lore](../skills/scholastic-lore-skill.md) (Legend, Numerology, Occult, Philosophy) (Int), [Speak Language](../skills/speak-language-skill.md) (Daemonic Tongues, Eldar, High Gothic, Low Gothic, Ork)
 

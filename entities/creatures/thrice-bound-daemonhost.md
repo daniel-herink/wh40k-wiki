@@ -3,7 +3,7 @@ title: "Thrice-Bound Daemonhost"
 slug: thrice-bound-daemonhost
 type: creature
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dh2]
 tags: [creature, daemons-unaligned, line-dh2]
 sources:
@@ -38,7 +38,7 @@ sources:
 
 **Psychic Powers:** [Assail](../psychic-powers/assail.md), [Cursed Earth](../psychic-powers/cursed-earth.md), [Flame Breath](../psychic-powers/flame-breath.md), [Psychic Shriek](../psychic-powers/psychic-shriek.md), [Warp Perception](../psychic-powers/warp-perception.md)
 
-**Fate Points:** 2
+**[Fate Points](../rules/fate-points.md#using-fate-points-dh2):** 2
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
@@ -54,7 +54,7 @@ _Source: DH2 Enemies Beyond, p. 40_
 
 ## Description
 
-**Influence Minimum:** 50
+**[Influence](../rules/influence-and-subtlety.md#influence-dh2) Minimum:** 50
 
 **Influence Cost:** 5
 

@@ -36,7 +36,7 @@ sources:
 
 With the proper prayer and projection of will, you are able to strike at the enemies of the Omnissiah. Using your electoo inductors, you may create a crackling ball of bio-electrical energy that you may fling at your foes. On a successful Ballistic Skill Test, you may direct this energy against a single target within 10 metres. The target takes Energy Damage equal to 1d10 plus your Willpower Bonus.
 
-Each time you use this Talent, you gain a level of Fatigue.
+Each time you use this Talent, you gain a level of [Fatigue](../rules/injury-and-healing.md).
 
 _Source: DH1 Core Rulebook, p. 118_
 

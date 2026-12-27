@@ -3,7 +3,7 @@ title: "Orpheus Salient Solo and Squad Mode Abilities (DW)"
 slug: orpheus-salient-solo-and-squad-mode-abilities-dw
 type: mode-abilities
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dw]
 tags: [solo-mode, squad-mode, salient, line-dw]
 sources:
@@ -30,7 +30,7 @@ Bought with xp by Battle-Brothers who serve in this salient of the Jericho Reach
 
 ### Crucial Target
 
-Tyranid forces are extremely dependent upon their link to the Hive Mind for coordination. Without its influence, many of the Tyranid life forms lose the ability to effectively contribute to an engagement. While others may remain effective combatants, they may still lose the ability to carry out plans in concert with forces located far from visual or auditory range. These situations are clearly favourable for the Imperium, as the odds often tilt sharply against the xenos. This limitation has been well documented by the Inquisition as have the organisms most commonly associated with transmitting the will of the Hive Mind to the lesser organisms. Some Space Marines have begun to selectively identify these targets, so that they can be swiftly eliminated in combat. The most daring of these Battle-Brothers go so far as to selectively bypass lesser entities so that they can attack these greater manifestations of the Tyranid psyche directly in melee combat. Space Marines who learn this technique gain the ability to safely manoeuvre up to their charge distance directly through hordes of lesser Tyranids to engage Elite or Master Rank Tyranid creatures. This movement may only be taken if they complete their movement adjacent to an appropriate foe and complete a Charge action. However, due to the sheer audacity of their action, these characters may not be attacked by any Tyranid Hordes until their action in the next combat round.
+Tyranid forces are extremely dependent upon their link to the Hive Mind for coordination. Without its influence, many of the Tyranid life forms lose the ability to effectively contribute to an engagement. While others may remain effective combatants, they may still lose the ability to carry out plans in concert with forces located far from visual or auditory range. These situations are clearly favourable for the Imperium, as the odds often tilt sharply against the xenos. This limitation has been well documented by the Inquisition as have the organisms most commonly associated with transmitting the will of the Hive Mind to the lesser organisms. Some Space Marines have begun to selectively identify these targets, so that they can be swiftly eliminated in combat. The most daring of these Battle-Brothers go so far as to selectively bypass lesser entities so that they can attack these greater manifestations of the Tyranid psyche directly in melee combat. Space Marines who learn this technique gain the ability to safely manoeuvre up to their charge distance directly through hordes of lesser Tyranids to engage Elite or Master Rank Tyranid creatures. This movement may only be taken if they complete their movement adjacent to an appropriate foe and complete a Charge action. However, due to the sheer audacity of their action, these characters may not be attacked by any Tyranid [Hordes](../rules/hordes.md#hordes-dw) until their action in the next combat round.
 
 **Improvement:** At Rank 6, the Battle-Brother increases his charge bonus on a Crucial Target attack to +30. At Rank 8, he gains an additional Reaction for use during the same turn that he made the initial charge.
 
@@ -64,7 +64,7 @@ _Source: DW The Jericho Reach, p. 146_
 
 Hive Fleet Dagon employs a seemingly endless variety of different Tyranid strains as part of its effort to devour the Orpheus Salient. Identifying these different variations is further complicated by the fact that, in many instances, a significant change in appearance may not be representative of a significant change in physiology or function. As a consequence, identifying a target so that its weak points may be easily identified is a challenging task that may require substantial battlefield experience to fully master. Some Space-Marines have studied the records of Hive Fleet Behemoth and correlated those data with the additional information available to the officers of the Orpheus Salient. Through careful study and analysis of both Hive Fleets, they have been able to identify common organisms based upon function and extrapolate physiological weak points that are associated with these different strains. This research grants them a near intuitive grasp of Tyranid physiology and vulnerabilities. Through this study, these Battle-Brothers earned a +20 bonus on any called shots taken against Tyranid creatures.
 
-**Improvement:** At Rank 6, this technique becomes increasingly precise. At that rank or higher, any time the Battle-Brother successfully takes a Called Shot action against a Tyranid creature, the target’s armour for the region hit is halved (rounding up).
+**Improvement:** At Rank 6, this technique becomes increasingly precise. At that rank or higher, any time the Battle-Brother successfully takes a [Called Shot](../rules/combat-actions.md#combat-actions-table-dw) action against a Tyranid creature, the target’s armour for the region hit is halved (rounding up).
 
 _Source: DW The Jericho Reach, p. 147_
 
@@ -117,7 +117,7 @@ _Source: DW The Jericho Reach, p. 148_
 
 In order to maintain a constant and high rate of fire against the incoming swarm, Imperial units in the Orpheus Salient often rank their forces so that a second line of attackers may fire as the first line reloads. This can create a devastating firestorm that is more focussed upon directing the Tyranid advance away from a location than it is upon actually killing any members of the xenos. While Space Marine weaponry is far more capable than those used by most Crusade forces, Space Marines found that the core tactic is sound. As a consequence, they often mimic this strategy by pacing their bolter fire so that a fellow squad member’s volley is timed to hit the latter ranks in a charge, effectively devastating a unit as it charges forward. When a Battle-Brother activates this ability, he and any squad members within Support Range may immediately execute a Full Auto Burst action. When determining the number of hits in the burst, calculate two hits per Degree of Success instead of one, limited by the weapons Rate of Fire.
 
-**Improvement:** If the Battle-Brother is Rank 4 or higher, all characters receive an additional +10 bonus to the Ballistic Skill Test on the Full Auto Burst action. If the Battle-Brother is Rank 6 or higher, characters attacked must resist Pinning.
+**Improvement:** If the Battle-Brother is Rank 4 or higher, all characters receive an additional +10 bonus to the Ballistic Skill Test on the Full Auto Burst action. If the Battle-Brother is Rank 6 or higher, characters attacked must resist [Pinning](../rules/combat-circumstances.md#pinning-dw).
 
 _Source: DW The Jericho Reach, p. 149_
 

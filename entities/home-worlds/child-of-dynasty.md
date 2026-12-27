@@ -3,7 +3,7 @@ title: "Child of Dynasty"
 slug: child-of-dynasty
 type: home-world
 created: 2026-12-24
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [rt]
 tags: [home-world, line-rt]
 sources:
@@ -31,11 +31,11 @@ See also: [Noble Born](noble-born.md).
 
 **Starting Wounds:** The Child of Dynasty doubles his starting Toughness Bonus and adds 1d5 to the result to determine their starting number of Wounds.
 
-**Starting Fate Points:** Roll 1d10 to determine this character’s starting Fate Points. On a 1–3, begins with 2 Fate Points; on a 4–7, he begins with 3 Fate Points; on an 8 – 10, he begins with 4 Fate Points.
+**Starting [Fate Points](../rules/fate-points.md#using-fate-points-rt):** Roll 1d10 to determine this character’s starting Fate Points. On a 1–3, begins with 2 Fate Points; on a 4–7, he begins with 3 Fate Points; on an 8 – 10, he begins with 4 Fate Points.
 
 #### Dynastic Warrant
 
-Due to the prestigious heritage of a Child of Dynasty, they can bring considerable resources to bear when outfitting a starship. All Child of Dynasty characters add an extra +3 Ship Points to those already generated when building the group’s ship. However, a group with a Child of Dynasty Character may not exchange their Ship Points for Profit Factor—any unspent Ship Points at the end of creating their starship are lost.
+Due to the prestigious heritage of a Child of Dynasty, they can bring considerable resources to bear when outfitting a starship. All Child of Dynasty characters add an extra +3 Ship Points to those already generated when building the group’s ship. However, a group with a Child of Dynasty Character may not exchange their Ship Points for [Profit Factor](../rules/profit-factor-and-acquisition.md#profit-factor-rt)—any unspent Ship Points at the end of creating their starship are lost.
 
 #### Honour Amongst One’s Peers
 

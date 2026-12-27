@@ -3,7 +3,7 @@ title: "Armed Chapter Serf"
 slug: armed-chapter-serf
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dw]
 tags: [creature, people-of-the-imperium, line-dw]
 sources:
@@ -30,7 +30,7 @@ sources:
 
 **Talents:** [Combat Master](../talents/combat-master.md), [Double Team](../talents/double-team.md), [Nerves of Steel](../talents/nerves-of-steel.md), [Street Fighting](../talents/street-fighting.md), [Unarmed Warrior](../talents/unarmed-warrior.md), [Unarmed Master](../talents/unarmed-master.md)
 
-**Traits:** [Disciplined](../traits/disciplined.md) (Horde), [Fighting Withdrawal](../traits/fighting-withdrawal.md) (Horde)
+**Traits:** [Disciplined](../traits/disciplined.md) ([Horde](../rules/hordes.md#hordes-dw)), [Fighting Withdrawal](../traits/fighting-withdrawal.md) (Horde)
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|

@@ -64,7 +64,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Supreme Sorcerer:** Lords of Change know all Psychic Powers from the Deathwatch Rulebook (and may know more; if you have access to [Rogue Trader](../creatures/rogue-trader.md) or Dark Heresy, the Lord of Change knows all Lesser, Greater, and Ascended Psychic Powers as well, plus the Lesser and Greater Arcana of Sorcery), and may use them as if it had a Psy Rating of 9. A Lord of Change does not trigger any psychic phenomena. In addition to these powers, Lords of Change may also use the Psychic Power Bolt of Change (see page 127) and any other psychic powers from page 127 that the GM deems appropriate.
 
-**Spawn of Fate:** Lords of Change are the architects of destiny itself, capable of weaving together or severing the very strands of fate. Though a Lord of Change does not have access to Fate Points, whenever anyone in combat with one spends a Fate Point, the Lord of Change regains 1d10 lost Wounds. However, when an individual is forced to permanently burn a Fate Point in the presence of a Lord of Change, the Greater Daemon immediately suffers 2d10 wounds ignoring Toughness.
+**Spawn of Fate:** Lords of Change are the architects of destiny itself, capable of weaving together or severing the very strands of fate. Though a Lord of Change does not have access to [Fate Points](../rules/fate-points.md), whenever anyone in combat with one spends a Fate Point, the Lord of Change regains 1d10 lost Wounds. However, when an individual is forced to permanently burn a Fate Point in the presence of a Lord of Change, the Greater Daemon immediately suffers 2d10 wounds ignoring Toughness.
 
 _Source: DW Mark of the Xenos, p. 108_
 

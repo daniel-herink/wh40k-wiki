@@ -3,7 +3,7 @@ title: "Paragon Blade"
 slug: paragon-blade
 type: weapon
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [rt]
 tags: [weapon, line-rt, fan-made]
 authority: fan
@@ -24,6 +24,6 @@ class: ["Melee"]
 
 ## Description
 
-Two-handed weapons of perfectly aligned balance and durability, the offensive potential of a Paragon Blade is unmatched. Paragon Blades have diverse origins – some are ancient relics of the Dark Age of technology, others are Xenos prizes from beyond the Halo Stars. All are sought after by warriors supreme. Paragon Blades ALWAYS require two hands to use. Murderous Strike: When triggering Righteous Fury, the enemy must make a Challenging (+0) Toughness test or die like a bitch, unless they are immune to instant death in some way (Touched by the Fates, some sort of Eternal Warrior, etc).
+Two-handed weapons of perfectly aligned balance and durability, the offensive potential of a Paragon Blade is unmatched. Paragon Blades have diverse origins – some are ancient relics of the Dark Age of technology, others are Xenos prizes from beyond the Halo Stars. All are sought after by warriors supreme. Paragon Blades ALWAYS require two hands to use. Murderous Strike: When triggering [Righteous Fury](../rules/attacks.md#righteous-fury-rt), the enemy must make a Challenging (+0) Toughness test or die like a bitch, unless they are immune to instant death in some way (Touched by the Fates, some sort of Eternal Warrior, etc).
 
 _Source: RT The Fringe is Yours, p. 128 (fan)_

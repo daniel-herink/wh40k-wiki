@@ -3,7 +3,7 @@ title: "Chem-Hunter of Messia (BC)"
 slug: chem-hunter-of-messia-bc
 type: bc-archetype
 created: 2026-12-24
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [bc]
 tags: [archetype, line-bc]
 sources:
@@ -21,7 +21,7 @@ Black Crusade [archetype](archetypes.md).
 
 **Advanced archetype:** a character made with this archetype is roughly equivalent to a newly created Human character who has received an additional 4,600 experience points. The GM is advised to grant no additional starting experience.
 
-**Characteristic Bonus:** The Chem-Hunters gains +5 Ballistic Skill or +5 Weapon Skill, +5 Strength or Toughness, and +5 Perception, 15 Corruption Points, and +9 Infamy
+**Characteristic Bonus:** The Chem-Hunters gains +5 Ballistic Skill or +5 Weapon Skill, +5 Strength or Toughness, and +5 Perception, 15 Corruption Points, and +9 [Infamy](../rules/infamy.md#infamy-bc)
 
 **Starting Skills:** [Acrobatics](../skills/acrobatics-skill.md) or [Athletics](../skills/athletics-skill.md) +10, [Athletics](../skills/athletics-skill.md), [Awareness](../skills/awareness-skill.md), [Awareness](../skills/awareness-skill.md) +10, [Commerce](../skills/commerce-skill.md) or [Scrutiny](../skills/scrutiny-skill.md), [Common Lore](../skills/common-lore-skill.md) (Messia, Tech), [Dodge](../skills/dodge-skill.md), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Mutants, Archeotech) or (Pirates), [Linguistics](../skills/linguistics-skill.md) (Messian), [Navigation](../skills/navigation-skill.md) (Surface), [Operate](../skills/operate-skill.md) (Surface), [Operate](../skills/operate-skill.md) (Surface) +10, [Parry](../skills/parry-skill.md), [Intimidate](../skills/intimidate-skill.md), [Dodge](../skills/dodge-skill.md) +10 or [Parry](../skills/parry-skill.md) +10, [Security](../skills/security-skill.md) or [Stealth](../skills/stealth-skill.md), [Survival](../skills/survival-skill.md), [Survival](../skills/survival-skill.md) +10 or [Tech-Use](../skills/tech-use-skill.md) +10, [Tech Use](../skills/tech-use-skill.md)
 

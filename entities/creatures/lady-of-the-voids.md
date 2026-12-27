@@ -3,7 +3,7 @@ title: "Lady of the Voids"
 slug: lady-of-the-voids
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dh1]
 tags: [creature, daemons-unaligned, line-dh1]
 sources:
@@ -45,7 +45,7 @@ _Includes Strength Bonus._
 
 **Daemonic Presence:** All creatures within 20 metres suffer a –10 penalty to Willpower Tests.
 
-**Enrapturing Warp–song:** The Lady moans constantly, enrapturing all. All who hear her warp–song directly must succeed in an Opposed Willpower Test or become Stunned for one Round. In each Round spent Stunned whilst hearing the warp–song, a further Opposed Willpower Test must be made: failure leads to rapture and the gain of 1d5 Insanity Points. Anyone who takes appropriate precautions (such as stuffing wax in one’s ears) gains a +10 bonus to both Willpower Tests. Once a victim has been Stunned for three consecutive Rounds, he falls under the Lady of the Void’s control and is now enslaved to her will until pulled from the brink or the Lady is destroyed (see the Warp-Enraptured Sidebar, above).
+**Enrapturing Warp–song:** The Lady moans constantly, enrapturing all. All who hear her warp–song directly must succeed in an Opposed Willpower Test or become [Stunned](../rules/injury-and-healing.md#becoming-stunned-dh1) for one Round. In each Round spent Stunned whilst hearing the warp–song, a further Opposed Willpower Test must be made: failure leads to rapture and the gain of 1d5 Insanity Points. Anyone who takes appropriate precautions (such as stuffing wax in one’s ears) gains a +10 bonus to both Willpower Tests. Once a victim has been Stunned for three consecutive Rounds, he falls under the Lady of the Void’s control and is now enslaved to her will until pulled from the brink or the Lady is destroyed (see the Warp-Enraptured Sidebar, above).
 
 _Source: DH1 Creatures Anathema, p. 124_
 

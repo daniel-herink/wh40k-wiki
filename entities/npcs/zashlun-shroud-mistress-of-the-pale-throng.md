@@ -3,7 +3,7 @@ title: "Zashlun, Shroud Mistress of the Pale Throng"
 slug: zashlun-shroud-mistress-of-the-pale-throng
 type: npc
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dh1]
 tags: [npc, heretics-and-cultists, line-dh1]
 sources:
@@ -52,9 +52,9 @@ sources:
 
 - **Tentacled Horror:** Zashlun’s left arm is a mass of writhing, tentacles covered in barbed, venomous suckers. Zashlun gains the Improved Natural Weapons Trait, and when she uses a Full Attack Action to make two attacks with her natural weapons (as per the Swift Attack Talent), she doubles that to make four attacks instead. (If she uses Swift Attack with any other weapons, she makes two attacks as normal.) Zashlun may give any of her natural weapon attacks the [Toxic](../qualities/toxic-quality.md) quality at will.
 
-**Sickeningly Agile:** Zashlun’s body (particularly her left arm) is sickeningly malleable, and her reactions are far faster than any normal person. Zashlun gains Unnatural Agility (x2), and has a +20 bonus to Climb, Grapple, and [Swim](../skills/swim-skill.md) Tests.
+**Sickeningly Agile:** Zashlun’s body (particularly her left arm) is sickeningly malleable, and her reactions are far faster than any normal person. Zashlun gains Unnatural Agility (x2), and has a +20 bonus to Climb, [Grapple](../rules/combat-actions.md#combat-actions-table-dh1), and [Swim](../skills/swim-skill.md) Tests.
 
-**Mistress of the Pale Throng:** Zashlun’s role as a Shroud Mistress grants her power and authority in the mutant underworld, to the point where her very word is law. Her inspiring rhetoric can whip her followers into a horrifying frenzy, to the point where nothing can stand against them. When Zashlun uses her Transcendent Hate Paragon Talent to grant her Hatred to her followers, she may also spend one Fate Point. If she does so, until the end of her following turn, all those benefiting from her Hatred (including Zashlun herself) add +2 to melee damage rolls and ignore any negative penalties to their characteristics (such as penalties from fatigue or critical damage).
+**Mistress of the Pale Throng:** Zashlun’s role as a Shroud Mistress grants her power and authority in the mutant underworld, to the point where her very word is law. Her inspiring rhetoric can whip her followers into a horrifying frenzy, to the point where nothing can stand against them. When Zashlun uses her Transcendent Hate Paragon Talent to grant her Hatred to her followers, she may also spend one [Fate Point](../rules/fate-points.md#using-fate-points-dh1). If she does so, until the end of her following turn, all those benefiting from her Hatred (including Zashlun herself) add +2 to melee damage rolls and ignore any negative penalties to their characteristics (such as penalties from fatigue or critical damage).
 
 _Source: DH1 Ascension, p. 204_
 

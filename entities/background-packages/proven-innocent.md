@@ -3,7 +3,7 @@ title: "Proven Innocent"
 slug: proven-innocent
 type: background-package
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-27
 lines: [dh1]
 tags: [background-package, line-dh1]
 sources:
@@ -21,7 +21,7 @@ Dark Heresy [background package](background-packages.md), chosen at character cr
 
 ## Effects
 
-**Against the Odds:** The character loses one Fate Point.
+**Against the Odds:** The character loses one [Fate Point](../rules/fate-points.md#using-fate-points-dh1).
 
 **Special Circumstances:** The Acolyte gains +3 to every Characteristic and +1 Wound.
 

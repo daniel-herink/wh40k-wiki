@@ -3,7 +3,7 @@ title: "Superior Supply Chain"
 slug: superior-supply-chain
 type: talent
 created: 2026-12-22
-updated: 2026-12-24
+updated: 2026-12-27
 lines: [rt]
 tags: [talent, line-rt]
 sources:
@@ -20,6 +20,6 @@ sources:
 
 ## Rules text
 
-The Explorer gains a +20 bonus to Acquisition Tests to acquire Tau weapons, wargear, and other equipment.
+The Explorer gains a +20 bonus to [Acquisition Tests](../rules/profit-factor-and-acquisition.md#acquisition-tests-rt) to acquire Tau weapons, wargear, and other equipment.
 
 _Source: RT Tau Character Guide, p. 10_

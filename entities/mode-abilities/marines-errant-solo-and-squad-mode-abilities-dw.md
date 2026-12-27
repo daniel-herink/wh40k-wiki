@@ -3,7 +3,7 @@ title: "Marines Errant Solo and Squad Mode Abilities (DW)"
 slug: marines-errant-solo-and-squad-mode-abilities-dw
 type: mode-abilities
 created: 2026-12-23
-updated: 2026-12-24
+updated: 2026-12-27
 lines: [dw]
 tags: [solo-mode, squad-mode, chapter, line-dw]
 sources:
@@ -48,7 +48,7 @@ _Source: DW Honour the Chapter, p. 49_
 
 ### Protect the Fallen
 
-The preservation of their Chapter’s gene-seed means that Marines Errant must be mindful of every brother that falls in battle, protecting his body whether he yet clings to life or not. A dedicated Kill-team can uses this training to shield their fallen from harm, or reduce the terrible effects of wounds on those which have already suffered Damage. The Battle-Brother and any members of his Kill-team within Support Range may protect their brothers from grievous injury by interposing themselves between a fallen brother and harm. While this ability is active, a Battle-Brother may use his Reaction to move up to twice his Agility Bonus to protect another member of his squad from an attack, if that member has either been knocked prone and/or has suffered Critical Damage. If the Battle-Brother’s movement would be sufficient to reach the squad member the Battle-Brother is struck by the attack instead, with all the normal consequences. Battle-Brothers defending their brothers in this way may not Dodge the attack but may Parry it as part of their Reaction. If the attack has an area of effect which would affect both the Battle-Brother and the squad member he is trying to protect, then the squad member gains cover against the attack with Armour Points equal to the Battle-Brothers Armour Points on his torso location.
+The preservation of their Chapter’s gene-seed means that Marines Errant must be mindful of every brother that falls in battle, protecting his body whether he yet clings to life or not. A dedicated Kill-team can uses this training to shield their fallen from harm, or reduce the terrible effects of wounds on those which have already suffered Damage. The Battle-Brother and any members of his Kill-team within Support Range may protect their brothers from grievous injury by interposing themselves between a fallen brother and harm. While this ability is active, a Battle-Brother may use his Reaction to move up to twice his Agility Bonus to protect another member of his squad from an attack, if that member has either been knocked prone and/or has suffered [Critical Damage](../rules/critical-damage.md). If the Battle-Brother’s movement would be sufficient to reach the squad member the Battle-Brother is struck by the attack instead, with all the normal consequences. Battle-Brothers defending their brothers in this way may not Dodge the attack but may Parry it as part of their Reaction. If the attack has an area of effect which would affect both the Battle-Brother and the squad member he is trying to protect, then the squad member gains cover against the attack with Armour Points equal to the Battle-Brothers Armour Points on his torso location.
 
 **Improvement:** A Rank 5 Battle-Brothers using this ability may move up to four times their Agility Bonus to reach a fallen or critically wounded squad member.
 

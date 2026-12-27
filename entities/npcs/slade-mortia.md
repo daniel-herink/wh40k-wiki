@@ -3,7 +3,7 @@ title: "Slade Mortia"
 slug: slade-mortia
 type: npc
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [rt]
 tags: [npc, heretics-and-cultists, line-rt]
 sources:
@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 18
 
-**Fate Points:** 3
+**[Fate Points](../rules/fate-points.md#using-fate-points-rt):** 3
 
 **Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Barter](../skills/barter-skill.md) (Fel), [Carouse](../skills/carouse-skill.md) (T) +10, [Ciphers](../skills/ciphers-skill.md) (Underworld, Chaos Reaver) (Int), [Command](../skills/command-skill.md) (Fel) +10, [Common Lore](../skills/common-lore-skill.md) (Imperium, Koronus Expanse, Merchant Underworld) (Int), [Deceive](../skills/deceive-skill.md) (Fel) +10, [Dodge](../skills/dodge-skill.md) (Ag), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Chaos, Heresy, Pirates), [Intimidate](../skills/intimidate-skill.md) (S) +20, [Interrogation](../skills/interrogation-skill.md) (Fel) +10, [Inquiry](../skills/inquiry-skill.md) (Fel), [Navigation](../skills/navigation-skill.md) (Stellar) (Int) +20, [Pilot](../skills/pilot-skill.md) (Space Craft) (Ag) +20, [Tech-Use](../skills/tech-use-skill.md) (Int), [Speak Language](../skills/speak-language-skill.md) (Low Gothic, Void Cant)
 

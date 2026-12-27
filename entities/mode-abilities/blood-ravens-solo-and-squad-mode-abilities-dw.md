@@ -3,7 +3,7 @@ title: "Blood Ravens Solo and Squad Mode Abilities (DW)"
 slug: blood-ravens-solo-and-squad-mode-abilities-dw
 type: mode-abilities
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dw]
 tags: [solo-mode, squad-mode, chapter, line-dw]
 sources:
@@ -25,7 +25,7 @@ See also: [Blood Ravens Chapter Advances](../alternate-ranks/blood-ravens-chapte
 
 ### Foreknowledge
 
-Blood Ravens covet knowledge and use it as a weapon in battle to predict and counter the actions of their foes. Although only Blood Ravens Librarians possess the true psychic talent to see into the future, every member of the Chapter benefits from the forbidden lore and secrets with which they have been gifted with. Once per combat, the Battle-Brother may expend a Half Action to negate a single foe’s Reaction for that Round. Alternatively, as a Free Action, the Battle-Brother may make a Challenging (+0) Opposed Intelligence Test against a single foe (or a Horde) to determine its next action before he acts himself. If successful, the Battle-Brother may choose to either gain +10 to all Tests made against the foe this Turn or gain +10 to any [Dodge](../skills/dodge-skill.md) or [Parry](../skills/parry-skill.md) Tests made against attacks from the foe until the start of his next Turn.
+Blood Ravens covet knowledge and use it as a weapon in battle to predict and counter the actions of their foes. Although only Blood Ravens Librarians possess the true psychic talent to see into the future, every member of the Chapter benefits from the forbidden lore and secrets with which they have been gifted with. Once per combat, the Battle-Brother may expend a Half Action to negate a single foe’s Reaction for that Round. Alternatively, as a Free Action, the Battle-Brother may make a Challenging (+0) Opposed Intelligence Test against a single foe (or a [Horde](../rules/hordes.md#hordes-dw)) to determine its next action before he acts himself. If successful, the Battle-Brother may choose to either gain +10 to all Tests made against the foe this Turn or gain +10 to any [Dodge](../skills/dodge-skill.md) or [Parry](../skills/parry-skill.md) Tests made against attacks from the foe until the start of his next Turn.
 
 **Improvement:** At Rank 3, the Battle-Brother increases the bonuses made on Tests against a target of Foreknowledge to +20 on all Tests for that Turn or +20 on any [Dodge](../skills/dodge-skill.md) and [Parry](../skills/parry-skill.md) Tests made against attacks from the foe until the start of his next Turn. At Rank 7 the Battle-Brother can negate the Reaction of a single foe as a Free Action rather than a Half Action.
 

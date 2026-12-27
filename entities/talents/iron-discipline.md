@@ -31,7 +31,7 @@ sources:
 
 ## Rules text
 
-Not through mercy and kindness but through a stern demeanour and a sense of justice do you inspire loyalty in your followers. So long as you are visible to them, your minions may reroll failed Willpower Tests made to resist Fear and Pinning.
+Not through mercy and kindness but through a stern demeanour and a sense of justice do you inspire loyalty in your followers. So long as you are visible to them, your minions may reroll failed Willpower Tests made to resist Fear and [Pinning](../rules/combat-circumstances.md).
 
 _Source: DH1 Core Rulebook, p. 118_
 

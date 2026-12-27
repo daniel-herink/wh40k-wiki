@@ -3,7 +3,7 @@ title: "Aspyce Chorda"
 slug: aspyce-chorda
 type: npc
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [rt]
 tags: [npc, people-of-the-imperium, line-rt]
 sources:
@@ -25,9 +25,9 @@ sources:
 
 **Wounds:** 20
 
-**Fate Points:** 3
+**[Fate Points](../rules/fate-points.md#using-fate-points-rt):** 3
 
-**Profit Factor:** 81
+**[Profit Factor](../rules/profit-factor-and-acquisition.md#profit-factor-rt):** 81
 
 **Skills:** [Command](../skills/command-skill.md) +20, [Commerce](../skills/commerce-skill.md), [Charm](../skills/charm-skill.md), [Common Lore](../skills/common-lore-skill.md) (Imperium, Koronus Expanse), [Deceive](../skills/deceive-skill.md) +10, [Dodge](../skills/dodge-skill.md) +10, [Evaluate](../skills/evaluate-skill.md), [Interrogation](../skills/interrogation-skill.md) +10, [Intimidate](../skills/intimidate-skill.md) +20, [Literacy](../skills/literacy-skill.md), [Pilot](../skills/pilot-skill.md) (Space Craft), [Scholastic Lore](../skills/scholastic-lore-skill.md) (Astromancy, Legend, Imperial Warrants), [Search](../skills/search-skill.md), [Scrutiny](../skills/scrutiny-skill.md), [Secret Tongue](../skills/secret-tongue-skill.md) (Rogue Trader, Underdeck), [Speak Language](../skills/speak-language-skill.md) (High Gothic, Low Gothic, Trader’s Cant)
 

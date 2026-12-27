@@ -33,7 +33,7 @@ sources:
 
 ## Rules text
 
-The mind of a creature with this Trait is beyond the petty frailties and precarious sanity of a mortal mind. It is immune to Fear, Pinning, Insanity Points and Psychic Powers used to cloud, control or delude its mind.
+The mind of a creature with this Trait is beyond the petty frailties and precarious sanity of a mortal mind. It is immune to Fear, [Pinning](../rules/combat-circumstances.md), Insanity Points and Psychic Powers used to cloud, control or delude its mind.
 
 _Source: DH1 Core Rulebook, p. 331_
 

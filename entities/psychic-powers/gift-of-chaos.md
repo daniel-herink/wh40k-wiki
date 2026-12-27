@@ -42,7 +42,7 @@ _Source: BC Core Rulebook, p. 215_
 
 ## Errata and FAQ
 
-**Question:** If the psychic power Gift of Chaos (which can make a target gain a Gift of the Gods mutation) or some other Psychic Power or effect is used on a fellow Heretic, can the Heretic then use Infamy to adjust the roll for his new Gift should he gain one?
+**Question:** If the psychic power Gift of Chaos (which can make a target gain a Gift of the Gods mutation) or some other Psychic Power or effect is used on a fellow Heretic, can the Heretic then use [Infamy](../rules/infamy.md#infamy-bc) to adjust the roll for his new Gift should he gain one?
 
 **Answer:** Yes, he can (should he survive the original casting!).
 

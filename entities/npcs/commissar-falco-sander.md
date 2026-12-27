@@ -59,7 +59,7 @@ _Source: DW Core Rulebook, p. 393_
 
 ## Errata and FAQ
 
-Sander’s Imperial Guardsmen (page 392): Change the first sentence to read “See page 376 for the game statistics for Imperial Guardsmen and their officers. The Guardsmen should comprise a Horde of a Magnitude determined by the GM, but no less than 15.”
+Sander’s Imperial Guardsmen (page 392): Change the first sentence to read “See page 376 for the game statistics for Imperial Guardsmen and their officers. The Guardsmen should comprise a [Horde](../rules/hordes.md#hordes-dw) of a Magnitude determined by the GM, but no less than 15.”
 
 _Source: DW Living Errata v1.1, p. 7_
 

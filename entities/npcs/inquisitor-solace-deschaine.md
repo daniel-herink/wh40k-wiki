@@ -3,7 +3,7 @@ title: "Inquisitor Solace Deschaine"
 slug: inquisitor-solace-deschaine
 type: npc
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dw]
 tags: [npc, inquisition, line-dw]
 sources:
@@ -43,7 +43,7 @@ sources:
 
 **[Master Craftsmanship](../qualities/craftsmanship.md) Power Armour:** Adds +10 to Strength, +5 to BS. Does not increase Size. Heavy Weapons count as Braced.
 
-**Thy Name I Keep:** Inquisitor Deschaine is cursed to know a portion of a daemon’s name. While this introduces several risks, it also affords a perverse protection. The daemon is determined to have all of her soul—a thing it cannot do if she dies before she succumbs to darkness. The Inquisitor spends two Fate Points to avoid death instead of burning one.
+**Thy Name I Keep:** Inquisitor Deschaine is cursed to know a portion of a daemon’s name. While this introduces several risks, it also affords a perverse protection. The daemon is determined to have all of her soul—a thing it cannot do if she dies before she succumbs to darkness. The Inquisitor spends two [Fate Points](../rules/fate-points.md#using-fate-points-dw) to avoid death instead of burning one.
 
 _Source: DW Rising Tempest, p. 127_
 

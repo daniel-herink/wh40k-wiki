@@ -3,7 +3,7 @@ title: "Champion of the Gwydrae"
 slug: champion-of-the-gwydrae
 type: creature
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dh2]
 tags: [creature, outlaws-and-renegades, line-dh2]
 sources:
@@ -43,7 +43,7 @@ sources:
 
 ### Special rules
 
-**Failure is Death:** Once per turn when fighting within sight of his chieftain, a Champion of the Gwydrae may suffer 1 level of Fatigue to re-roll a failed Weapon Skill test.
+**Failure is Death:** Once per turn when fighting within sight of his chieftain, a Champion of the Gwydrae may suffer 1 level of [Fatigue](../rules/injury-and-healing.md#fatigue-dh2) to re-roll a failed Weapon Skill test.
 
 _Source: DH2 Forgotten Gods, p. 50_
 

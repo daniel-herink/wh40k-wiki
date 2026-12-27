@@ -3,7 +3,7 @@ title: "Murderous Onslaught"
 slug: murderous-onslaught
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-27
 lines: [rt]
 tags: [talent, line-rt]
 sources:
@@ -22,6 +22,6 @@ sources:
 
 This Explorer descends into a cold fury in battle, his mind finding a state of dissonant clarity and savage precision in the storm of bloodshed that swells around him.
 
-The Explorer may enter a Frenzy as a Free Action when making a Charge Action. Whenever the Explorer hits with a Melee Attack while Frenzied, he may spend a Pain Token. If he does, he may use any of the following Actions while Frenzied until the end of his next Turn (instead of being limited to only All-Out Attack and advancing towards the nearest foe): Aim, Called Shot, Charge, Dual Strike, Feint, Manoeuvre, Stun, and Swift Attack.
+The Explorer may enter a Frenzy as a Free Action when making a Charge Action. Whenever the Explorer hits with a Melee Attack while Frenzied, he may spend a Pain Token. If he does, he may use any of the following Actions while Frenzied until the end of his next Turn (instead of being limited to only All-Out Attack and advancing towards the nearest foe): Aim, [Called Shot](../rules/combat-actions.md#combat-actions-table-rt), Charge, Dual Strike, Feint, Manoeuvre, Stun, and Swift Attack.
 
 _Source: RT The Dark Kin (Soul Reaver Companion), p. 13_

@@ -3,7 +3,7 @@ title: "Cruelty"
 slug: cruelty
 type: talent
 created: 2026-12-22
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [rt]
 tags: [talent, line-rt]
 sources:
@@ -20,6 +20,6 @@ sources:
 
 ## Rules text
 
-The Dark Eldar is vicious in battle and relishes the savage thrill of violence, as well as the sense of power derived from butchering those weaker than himself. When making a Melee Attack or a Ranged Attack at point blank range against an enemy that is Stunned or prone, the attack gains the [Proven](../qualities/proven-quality.md) (4) Quality.
+The Dark Eldar is vicious in battle and relishes the savage thrill of violence, as well as the sense of power derived from butchering those weaker than himself. When making a Melee Attack or a Ranged Attack at point blank range against an enemy that is [Stunned](../rules/injury-and-healing.md#stunned-rt) or prone, the attack gains the [Proven](../qualities/proven-quality.md) (4) Quality.
 
 _Source: RT The Soul Reaver, p. 101_

@@ -22,6 +22,8 @@ Every entry of the BC Errata. **On:** names the pages of the wiki that quote it;
 
 Game Dice (page 34): Add the following sentence at the end of the “Game Dice” section: “Whenever fractions are generated, such as when dividing a result in half on a roll, the results should be rounded up.”
 
+**On:** [The Core Mechanic (BC)](../rules/tests.md)
+
 Stage 5: Spend Experience Points (page 47): Replace the first sentence in this section with “Each Character in Black Crusade begins play with 500–1000 Experience Points (xp) (depending on if they are Disciples of Chaos or Chaos Space Marines) to spend during creation.”
 
 Chaos Space Marine Starting Abilities (page 48): The Starting Equipment paragraph should be replaced with “Legion Power Armour, Legion Bolter or Legion Bolt Pistol, Legion Combat Knife, four magazines for starting weapons.”
@@ -128,13 +130,23 @@ Sacrifice (page 208): Replace the following sentence “A psyker with the Ritual
 
 Charge (page 235): Replace the action’s description with: “The character rushes at his target and delivers a single melee attack. The target must be at least four metres away, but still within the attacker’s Charge Move (see Table 9-31: Structured Time Movement). The last four metres of the Charge must be in a straight line so the attacker can build speed and line up with his target. Once the attacker reaches his target, he may make a single Standard Attack at a +20 bonus (the +10 for Standard Attack is included). If the Charging character is unarmed, he can attempt to Grapple his opponent instead of inflicting Damage. See Grappling, page 237.”
 
+**On:** [Charge (BC)](../rules/combat-actions.md)
+
 Table 7–1: Combat Actions (page 236): The Action “Guarded Attack” should read “Guarded Action” and be a Half Action, not a Full Action. Its subtypes should read: “Concentration, Melee, Ranged.” The Action “Aim” should have “...or target a specific body location” removed from its the description.
+
+**On:** [Aim (BC)](../rules/combat-actions.md), [Guarded Action (BC)](../rules/combat-actions.md)
 
 Zealous Hatred (page 242): In the Example under Zealous Hatred for Heretics and NPCs, the laspistol should do 1d10+2 points of Damage, not 2d10+2. The sentence “Helgath rolls 1d10 and gets...” should read “Azar rolls 1d10 and gets...”
 
+**On:** [Zealous Hatred for Heretics and NPCs (BC)](../rules/attacks.md)
+
 Table 7–16: Impact Critical Effects – Body (page 252): After “make an Ordinary (+10) Toughness Test” add “or suffer 1d5 levels of Fatigue.”
 
+**On:** [Impact Critical Effects – Body (BC)](../rules/critical-damage.md)
+
 Full Auto Burst (page 236): This Combat Action should include the following sentence at the end of the description: “A dice result of 94-00 indicates the weapon has Jammed (see Weapon Jams, page 246).”
+
+**On:** [Full Auto Burst (BC)](../rules/combat-actions.md)
 
 Chaos Organ (page 293): The Daemonette Claw that Slaanesh characters can gain has Pen 2.
 
@@ -156,7 +168,11 @@ If the character dies, he is immediately replaced by two Pink Horrors (see page 
 
 Acquisition Test (page 306): Replace the first sentence with “To obtain an item or service, the Heretic makes an Infamy Test. The difficulty of the Test is modified by three factors, and all modifiers (positive and negative) should be included before the Test is made. The three factors are as follows:” Remove the sentence “The rarity modifiers are based on the current location.”
 
+**On:** [Acquisition Test (BC)](../rules/infamy.md)
+
 Melee (page 349): Under the Melee section of Using a Horde, replace the first sentence with “When fighting against a Horde, a Heretic inflicts one hit for every two Degrees of Success on his Weapon Skill Test.”
+
+**On:** [Melee (BC)](../rules/hordes.md)
 
 Bloodletter (page 352): Replace the Hellblade profile with “(1d10+15 R; Pen 10; Balanced, Power Field, weapon deals +2 Damage for each foe it kills).”
 
@@ -256,9 +272,13 @@ _Source: BC Errata, p. 4–4_
 
 **Answer:** There is no actual penalty except for loss of access to the item the player desired, and the time it takes to change his circumstances to try it again (such as improving his Infamy, or traveling to a new world).
 
+**On:** [Acquisition Test (BC)](../rules/infamy.md)
+
 **Question:** If a player has a modifier to a Base Characteristic, does he include that modifier to all Tests using that Characteristic?
 
 **Answer:** Yes. A modifier to Intelligence, for example, would aid when making a [Security](../skills/security-skill.md) Test (which is Intelligence based).
+
+**On:** [Characteristic Tests (BC)](../rules/tests.md)
 
 **Question:** If a Heretic gains a Talent from a cybernetic does that talent count as an advance for the purpose of checking alignment? For example, if a Heretic has five Slaanesh advances but obtains Skeletal Petrification, will the newly acquired Iron Jaw and Bulging Biceps talents count against aligning with Slaanesh?
 
@@ -310,9 +330,13 @@ _Source: BC Errata, p. 4–4_
 
 **Answer:** No. Delay takes a Half Action and only allows a delayed Half Action later before his next Turn, so if the player made an Attack (for a Half Action), then made a Delay Action (taking another Half Action), he would be unable to make another Attack until his next Turn unless he could make it as a Free Action. And yes, the target can Dodge and Parry as normal.
 
+**On:** [Delay (BC)](../rules/combat-actions.md)
+
 **Question:** Does Infamy growth require fame? For example, a Tzeentch Heretic who works to undermine an Imperial world would not be well known, but his deeds nonetheless might be mighty. Can he still gain in Infamy?
 
 **Answer:** Yes indeed! Those who should know of such things would know of his exploits, and surely the Ruinous Powers are watching him carefully. Infamy is much more than just how well the Imperium knows of its foes.
+
+**On:** [Gaining Infamy (BC)](../rules/infamy.md)
 
 **Question:** Does Climbing a simple slope require an [Athletics](../skills/athletics-skill.md) Test?
 

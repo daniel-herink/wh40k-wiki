@@ -3,7 +3,7 @@ title: "Noise Marine"
 slug: noise-marine
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dw]
 tags: [creature, chaos-space-marines, line-dw]
 sources:
@@ -50,7 +50,7 @@ sources:
 
 ### Special rules
 
-**Psychic Cacophony:** The mind-numbing psychic assault created Noise Marines affects enemies within 75 metres (the GM may increase of decrease this range to account for special circumstances). All opponents of the Chaos God Slaanesh within range automatically suffer a –10 penalty to their Willpower and must take a Willpower Test at the beginning of each of their turns. If the test is passed no further effects occur that turn. If the test is failed, the individual suffers a –10 penalty to all other tests made that turn due to distraction, bleeding ears and the like. If the test is failed by two degrees or more, the victim also suffers one level of Fatigue. Individuals with a Psy Rating that fail their Willpower Test that may not manifest their powers in the same turn. Psychic Cacophony is a mind-affecting psychic-based effect, so any Talents, Traits, Equipment or other rules which offer resistance to warpbased attacks or psychic powers will apply.
+**Psychic Cacophony:** The mind-numbing psychic assault created Noise Marines affects enemies within 75 metres (the GM may increase of decrease this range to account for special circumstances). All opponents of the Chaos God Slaanesh within range automatically suffer a –10 penalty to their Willpower and must take a Willpower Test at the beginning of each of their turns. If the test is passed no further effects occur that turn. If the test is failed, the individual suffers a –10 penalty to all other tests made that turn due to distraction, bleeding ears and the like. If the test is failed by two degrees or more, the victim also suffers one level of [Fatigue](../rules/injury-and-healing.md#fatigue-dw). Individuals with a Psy Rating that fail their Willpower Test that may not manifest their powers in the same turn. Psychic Cacophony is a mind-affecting psychic-based effect, so any Talents, Traits, Equipment or other rules which offer resistance to warpbased attacks or psychic powers will apply.
 
 _Source: DW Mark of the Xenos, p. 119_
 

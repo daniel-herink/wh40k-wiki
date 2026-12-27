@@ -3,7 +3,7 @@ title: "Mob Rule"
 slug: mob-rule
 type: trait
 created: 2026-12-22
-updated: 2026-12-24
+updated: 2026-12-27
 lines: [rt, dw, ow]
 tags: [trait, creature-trait, line-rt, line-dw, line-ow]
 sources:
@@ -30,7 +30,7 @@ sources:
 
 ## Rules text
 
-Orks grow in confidence and brutality in the presence of their own kind, their enthusiasm for violence heightened by every other Ork nearby. For each friendly Ork within 10m, the Ork receives a +10 bonus to Tests to resist the effects of Fear and Pinning.
+Orks grow in confidence and brutality in the presence of their own kind, their enthusiasm for violence heightened by every other Ork nearby. For each friendly Ork within 10m, the Ork receives a +10 bonus to Tests to resist the effects of Fear and [Pinning](../rules/combat-circumstances.md).
 
 _Source: RT The Navis Primer, p. 54_
 

@@ -35,7 +35,7 @@ In Black Crusade a character who passes a point on the Corruption Track rolls fo
 
 ## BC
 
-Eventually, a character will reach a point along the Corruption Track at which he becomes entitled and required to generate a Gift of the Gods. This should be done between adventures, during the ‘down time’ in which processes like advancement are dealt with. Chaos is anything but predictable, and so Gifts of the Gods can take any number of forms. Some are changes to a character’s appearance that clearly mark him out as devoted to the Ruinous Powers. Others cause shocking changes in the character’s body or even to his mind. Despite the unpredictable nature of Chaos, the strongest of its servants are sometimes able to impose their will on the shifting tides of the warp. To represent this, a character may modify the result of his roll for a Gift Chaos by a number up to his Infamy bonus (the first digit of his Infamy score). Thus, a character with a high Infamy score will be able to tailor his mutations to some extent, while those newly setting out on the Path to Glory must accept the blessings of the Ruinous Powers regardless of the forms they take. Many Gifts of the Gods has two effects. The first describes those that apply to every character who receives the Gift, whether or not they are aligned to a specific Chaos God. The second effect is applied to those who have embraced a specific Dark God—these characters benefit from both effects. Characters that are Unaligned may roll twice and choose the result they prefer, after which they may modify the result by their Infamy bonus.
+Eventually, a character will reach a point along the Corruption Track at which he becomes entitled and required to generate a Gift of the Gods. This should be done between adventures, during the ‘down time’ in which processes like advancement are dealt with. Chaos is anything but predictable, and so Gifts of the Gods can take any number of forms. Some are changes to a character’s appearance that clearly mark him out as devoted to the Ruinous Powers. Others cause shocking changes in the character’s body or even to his mind. Despite the unpredictable nature of Chaos, the strongest of its servants are sometimes able to impose their will on the shifting tides of the warp. To represent this, a character may modify the result of his roll for a Gift Chaos by a number up to his [Infamy](../rules/infamy.md#infamy-bc) bonus (the first digit of his Infamy score). Thus, a character with a high Infamy score will be able to tailor his mutations to some extent, while those newly setting out on the Path to Glory must accept the blessings of the Ruinous Powers regardless of the forms they take. Many Gifts of the Gods has two effects. The first describes those that apply to every character who receives the Gift, whether or not they are aligned to a specific Chaos God. The second effect is applied to those who have embraced a specific Dark God—these characters benefit from both effects. Characters that are Unaligned may roll twice and choose the result they prefer, after which they may modify the result by their Infamy bonus.
 
 ### The Corruption Track
 
@@ -128,11 +128,11 @@ The raw power of Chaos blasts the character’s senses— burning out nerve endi
 
 #### Blessed Fits
 
-The character is prone to bouts of severe seizures—shaking uncontrollably, frothing at the mouth, and thrashing about wildly. Many consider these fits to be special gifts from the gods, during which the afflicted is experiencing intimate communion with the Ruinous Powers. Should the character ever declare that he is using an Infamy Point to reroll a failed Test and then fail on the reroll, he is struck by a seizure and Stunned for 1d10 Rounds. When he awakens, however, he does not count as having used the Infamy Point.
+The character is prone to bouts of severe seizures—shaking uncontrollably, frothing at the mouth, and thrashing about wildly. Many consider these fits to be special gifts from the gods, during which the afflicted is experiencing intimate communion with the Ruinous Powers. Should the character ever declare that he is using an Infamy Point to reroll a failed Test and then fail on the reroll, he is struck by a seizure and [Stunned](../rules/injury-and-healing.md#stunned-bc) for 1d10 Rounds. When he awakens, however, he does not count as having used the Infamy Point.
 
 #### Blood Substitution
 
-Something other than blood pumps through the character’s veins, though the exact substance is dependent upon his own character or that of his patron. Ordinarily, the exact nature of the blood substitution has little relevance and may even be unknown to the character until he is wounded. When that happens, the warptinged fluid spews forth, forming a weapon in its own right. Should the character ever be wounded and suffer Damage that leads to Blood Loss (see page 257), one randomly determined character within 1 metre immediately takes 1d10 Impact Damage unless he can pass a Difficult (–10) Agility Test.
+Something other than blood pumps through the character’s veins, though the exact substance is dependent upon his own character or that of his patron. Ordinarily, the exact nature of the blood substitution has little relevance and may even be unknown to the character until he is wounded. When that happens, the warptinged fluid spews forth, forming a weapon in its own right. Should the character ever be wounded and suffer Damage that leads to [Blood Loss](../rules/injury-and-healing.md#blood-loss-bc) (see page 257), one randomly determined character within 1 metre immediately takes 1d10 Impact Damage unless he can pass a Difficult (–10) Agility Test.
 
 - **Khorne:** Lava courses through the character’s veins. The Damage described above has the [Flame](../qualities/flame-quality.md) Quality.
 - **Slaanesh:** The substance in the character’s veins is highly corrosive. The Damage described above has the [Tearing](../qualities/tearing-quality.md) Quality.
@@ -194,7 +194,7 @@ The character’s connection to the physical realm begins to slip, his conscious
 
 #### Emaciated
 
-The character’s frame withers until he is all but skeletal and he becomes weak and frail. He is afflicted by an eternal hunger that can never be satiated as all but the merest fraction of the food he imbibes is claimed by the warp, never to strengthen his body. The character suffers a –20 penalty from Fatigue, rather than a –10.
+The character’s frame withers until he is all but skeletal and he becomes weak and frail. He is afflicted by an eternal hunger that can never be satiated as all but the merest fraction of the food he imbibes is claimed by the warp, never to strengthen his body. The character suffers a –20 penalty from [Fatigue](../rules/injury-and-healing.md#fatigue-bc), rather than a –10.
 
 #### Eye of Chaos
 
@@ -207,7 +207,7 @@ If the eyes are the window to the soul, then what gazes out from behind the char
 
 #### Eye-Stalks
 
-The fickle nature of Chaos imprints itself upon the character, extending his eyes out of their sockets and causing them to wave above his head on elongated stalks. Though better able to see his surroundings, the danger to his exposed eyeballs should not be understated. The character permanently gains 1d5 Perception, but whenever he suffers Critical Damage to the head (for any reason) he adds +1 to the result. Additionally, he may not be able to wear certain helmets, though the eye-stalks can coil up.
+The fickle nature of Chaos imprints itself upon the character, extending his eyes out of their sockets and causing them to wave above his head on elongated stalks. Though better able to see his surroundings, the danger to his exposed eyeballs should not be understated. The character permanently gains 1d5 Perception, but whenever he suffers [Critical Damage](../rules/critical-damage.md) to the head (for any reason) he adds +1 to the result. Additionally, he may not be able to wear certain helmets, though the eye-stalks can coil up.
 
 #### Featureless Face
 
@@ -350,7 +350,7 @@ The powers of the warp have granted the character the gift of an impressive tail
 
 #### Tentacle
 
-One of the character’s limbs shrivels and warps into a boneless tentacle or, in some cases, a writhing mass of them extending from where the limb once was. Randomly determine which limb is affected. If it is an arm then the character may not bear any weapons with that limb (in effect, he can only wield one-handed weapons). If it is a leg then his movement rate is reduced by 1. However, having a tentacle does give him a +10 bonus to Grapple Tests and, may allow him to reach into tight spaces such as ventilation ducts.
+One of the character’s limbs shrivels and warps into a boneless tentacle or, in some cases, a writhing mass of them extending from where the limb once was. Randomly determine which limb is affected. If it is an arm then the character may not bear any weapons with that limb (in effect, he can only wield one-handed weapons). If it is a leg then his movement rate is reduced by 1. However, having a tentacle does give him a +10 bonus to [Grapple](../rules/combat-actions.md#combat-actions-table-bc) Tests and, may allow him to reach into tight spaces such as ventilation ducts.
 
 #### Vampiric Addiction
 

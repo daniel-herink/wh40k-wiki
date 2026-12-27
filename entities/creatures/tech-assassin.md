@@ -3,7 +3,7 @@ title: "Tech-Assassin"
 slug: tech-assassin
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [bc]
 tags: [creature, tech-heresy-and-constructs, line-bc]
 sources:
@@ -21,7 +21,7 @@ sources:
 |---|---|---|---|---|---|---|---|---|
 | 50 | 50 | 42 (8) | 42 (8) | 41 | 35 | 43 | 36 | 10 |
 
-**Infamy:** 10
+**[Infamy](../rules/infamy.md#infamy-bc):** 10
 
 **Movement:** 6/12/18/36
 

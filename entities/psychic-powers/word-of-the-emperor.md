@@ -3,7 +3,7 @@ title: "Word of the Emperor"
 slug: word-of-the-emperor
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-27
 lines: [dh1, dw, dh2]
 tags: [psychic-power, ascended-powers, ultramarines-powers, sanctic-daemonology, line-dh1, line-dw, line-dh2]
 sources:
@@ -42,7 +42,7 @@ _Source: DH1 Ascension, p. 133_
 
 ### Deathwatch
 
-The Librarian recites a sanctified prayer to the Emperor, speaking holy words that burn the minds of the unfaithful and cast out the spirits of the Warp. This power can affect a number of targets equal to the Librarian’s PR. Those affected will become Stunned (see page 261) for one Round. Targets with the Daemonic Trait are affected much more seriously by this power and will suffer 1d10 Explosive damage x PR and must make a Warp Instability Test. Finally, creatures targeted by this power suffering from Possession (see page 134) may immediately make a Challenging (+0) Willpower Test to break free.
+The Librarian recites a sanctified prayer to the Emperor, speaking holy words that burn the minds of the unfaithful and cast out the spirits of the Warp. This power can affect a number of targets equal to the Librarian’s PR. Those affected will become [Stunned](../rules/injury-and-healing.md) (see page 261) for one Round. Targets with the Daemonic Trait are affected much more seriously by this power and will suffer 1d10 Explosive damage x PR and must make a Warp Instability Test. Finally, creatures targeted by this power suffering from Possession (see page 134) may immediately make a Challenging (+0) Willpower Test to break free.
 
 _Source: DW Core Rulebook, p. 201_
 

@@ -3,7 +3,7 @@ title: "Mandrake"
 slug: mandrake
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [bc, ow, dh2]
 tags: [creature, dark-eldar, line-bc, line-ow, line-dh2]
 sources:
@@ -57,7 +57,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 #### Special rules
 
-**Balefire:** Mandrakes have the power to syphon their enemy’s life force to empower their own fell arcane prowesses. If a Mandrake has killed a sentient creature within the past 24 hours, they may use their Balefire attack. Balefire is a ranged weapon with the following profile (Basic; 50m; S/3/—; 1d10+6 E; Pen 4; Clip —; Reload —; Flaming). In addition, the pseudo-living flames of the balefire force any target struck by it to make a Pinning Test. If they would already be forced to make a Pinning Test, the difficulty increases by 10.
+**Balefire:** Mandrakes have the power to syphon their enemy’s life force to empower their own fell arcane prowesses. If a Mandrake has killed a sentient creature within the past 24 hours, they may use their Balefire attack. Balefire is a ranged weapon with the following profile (Basic; 50m; S/3/—; 1d10+6 E; Pen 4; Clip —; Reload —; Flaming). In addition, the pseudo-living flames of the balefire force any target struck by it to make a [Pinning](../rules/combat-circumstances.md) Test. If they would already be forced to make a Pinning Test, the difficulty increases by 10.
 
 _Source: BC Core Rulebook, p. 375_
 

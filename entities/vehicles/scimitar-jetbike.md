@@ -3,7 +3,7 @@ title: "Scimitar Jetbike"
 slug: scimitar-jetbike
 type: vehicle
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [rt]
 tags: [vehicle, civilian-and-utility-vehicles, fan-made, line-rt]
 sources:
@@ -52,7 +52,7 @@ _Fan-made material._
 
 **Armored Carriage:** The pilot of a Scimitar Jetbike increases their effective Toughness Bonus by 2 for the purpose of damage soak.
 
-**Exposed:** Enemies may target the pilot of a Scimitar Jetbike with a Called Shot Attack Action. In addition, when an enemy makes a Full Auto Attack Action against a Scimitar Jetbike, every third hit strikes the pilot instead of the vehicle itself. If buying from a Squat Hold, the availability becomes Extremely Rare.
+**Exposed:** Enemies may target the pilot of a Scimitar Jetbike with a [Called Shot](../rules/combat-actions.md#combat-actions-table-rt) Attack Action. In addition, when an enemy makes a Full Auto Attack Action against a Scimitar Jetbike, every third hit strikes the pilot instead of the vehicle itself. If buying from a Squat Hold, the availability becomes Extremely Rare.
 
 ## Description
 

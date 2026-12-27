@@ -3,7 +3,7 @@ title: "Beylix Ireshor"
 slug: beylix-ireshor
 type: npc
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [bc]
 tags: [npc, dark-eldar, line-bc]
 sources:
@@ -20,7 +20,7 @@ sources:
 |---|---|---|---|---|---|---|---|---|
 | 50 | 45 | 40 | 40 | 60 (9) | 40 | 40 | 50 | 33 |
 
-**Infamy:** 20
+**[Infamy](../rules/infamy.md#infamy-bc):** 20
 
 **Movement:** 9/18/27/56
 

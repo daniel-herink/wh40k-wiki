@@ -3,7 +3,7 @@ title: "Messian Outrider"
 slug: messian-outrider
 type: vehicle
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [bc]
 tags: [vehicle, chaos, line-bc]
 sources:
@@ -37,7 +37,7 @@ sources:
 
 ### Special rules
 
-**Scratchbuilt:** Outriders are built in a haphazard manner, and are both easier to destroy yet quicker to repair. When rolling Zealous Hatred against an Outrider roll 1d10 rather than 1d5, but Tests to repair an Outrider always gain +20.
+**Scratchbuilt:** Outriders are built in a haphazard manner, and are both easier to destroy yet quicker to repair. When rolling [Zealous Hatred](../rules/attacks.md#zealous-hatred-bc) against an Outrider roll 1d10 rather than 1d5, but Tests to repair an Outrider always gain +20.
 
 ## Description
 

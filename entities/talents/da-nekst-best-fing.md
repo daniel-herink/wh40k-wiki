@@ -3,7 +3,7 @@ title: "Da Nekst Best Fing"
 slug: da-nekst-best-fing
 type: talent
 created: 2026-12-22
-updated: 2026-12-24
+updated: 2026-12-27
 lines: [rt]
 tags: [talent, line-rt]
 sources:
@@ -32,6 +32,6 @@ The Ork has become sufficiently familiar with and comfortable around non-Orks th
 
 **Example:**
 
-Grakzog, an Ork Freebooter working for humans, is preparing to lead a boarding action onto an enemy vessel. There are no Orks around, but there are 4 humans within 10m of him. Because he has Da Nekst Best Fing, he gains a +20 bonus to his Willpower against Pinning and Fear, because each human counts as half an Ork for the purposes of Mob Rule. The Gretchin cowering behind his legs doesn’t count at all, with or without the talent.
+Grakzog, an Ork Freebooter working for humans, is preparing to lead a boarding action onto an enemy vessel. There are no Orks around, but there are 4 humans within 10m of him. Because he has Da Nekst Best Fing, he gains a +20 bonus to his Willpower against [Pinning](../rules/combat-circumstances.md#pinning-rt) and Fear, because each human counts as half an Ork for the purposes of Mob Rule. The Gretchin cowering behind his legs doesn’t count at all, with or without the talent.
 
 _Source: RT Into the Storm, p. 64_

@@ -3,7 +3,7 @@ title: "Ministorum Priest (OW)"
 slug: ministorum-priest-ow
 type: ow-speciality
 created: 2026-12-24
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [ow]
 tags: [speciality, support-specialist, line-ow]
 sources:
@@ -31,7 +31,7 @@ Only War [Support Specialist speciality](specialities.md).
 
 ## Comrade advances
 
-These are Advances that may be purchased by the Ministorum Priest to enhance the abilities of his Comrade.
+These are Advances that may be purchased by the Ministorum Priest to enhance the abilities of his [Comrade](../rules/comrades.md#comrades-in-combat-ow).
 
 ### Curate
 
@@ -39,7 +39,7 @@ These are Advances that may be purchased by the Ministorum Priest to enhance the
 
 **Cost:** 250 xp
 
-Whenever the Ministorum Priest triggers Righteous Fury on a Melee Attack, and his Comrade is in Cohesion, his Comrade may grant a temporary Fate Point to any Player Character within communications range. This temporary Fate Point may be spent as normal (see page 33), but may not be burnt. If the temporary Fate Point has not been spent by the end of the encounter, it is lost.
+Whenever the Ministorum Priest triggers [Righteous Fury](../rules/attacks.md#righteous-fury-ow) on a Melee Attack, and his Comrade is in Cohesion, his Comrade may grant a temporary [Fate Point](../rules/fate-points.md#using-fate-points-ow) to any Player Character within communications range. This temporary Fate Point may be spent as normal (see page 33), but may not be burnt. If the temporary Fate Point has not been spent by the end of the encounter, it is lost.
 
 ### Righteous Oration
 

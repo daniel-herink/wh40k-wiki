@@ -3,7 +3,7 @@ title: "Synford-Pattern “Firebomb” Promethium Transport"
 slug: synford-pattern-firebomb-promethium-transport
 type: vehicle
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [ow]
 tags: [vehicle, imperial-guard, line-ow]
 sources:
@@ -34,7 +34,7 @@ sources:
 
 ### Special rules
 
-**Dangerously Flammable:** Hits against the Turret Location from the vehicle’s Side or Rear facings actually strike the large fuel tank that extends for most of its length. The fuel tank has the same Armour as the Front Facing (25). If an attack penetrates the armour, there is a chance the tank could explode. The attack must do Energy or Explosive Damage. If the attack is of the correct type and inflicts 12 or more points of Damage after penetrating armour, then the volatile fuel does explode. An exploding fuel tank deals 6d10 Damage with the [Blast](../qualities/blast-quality.md) (5), [Concussive](../qualities/concussive-quality.md) (3), and [Flame](../qualities/flame-quality.md) Qualities. Additionally, Critical Damage to the Turret Location from any source that results in fire or an explosion causes the tank to detonate. Note that an exploding fuel tank deals Damage to the vehicle’s Hull Location.
+**Dangerously Flammable:** Hits against the Turret Location from the vehicle’s Side or Rear facings actually strike the large fuel tank that extends for most of its length. The fuel tank has the same Armour as the Front Facing (25). If an attack penetrates the armour, there is a chance the tank could explode. The attack must do Energy or Explosive Damage. If the attack is of the correct type and inflicts 12 or more points of Damage after penetrating armour, then the volatile fuel does explode. An exploding fuel tank deals 6d10 Damage with the [Blast](../qualities/blast-quality.md) (5), [Concussive](../qualities/concussive-quality.md) (3), and [Flame](../qualities/flame-quality.md) Qualities. Additionally, [Critical Damage](../rules/critical-damage.md) to the Turret Location from any source that results in fire or an explosion causes the tank to detonate. Note that an exploding fuel tank deals Damage to the vehicle’s Hull Location.
 
 ## Description
 

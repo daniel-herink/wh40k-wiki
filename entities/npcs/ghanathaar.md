@@ -3,7 +3,7 @@ title: "Ghanathaar"
 slug: ghanathaar
 type: npc
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dw]
 tags: [npc, tau-empire, line-dw]
 sources:
@@ -42,7 +42,7 @@ sources:
 
 ### Special rules
 
-**Incite Madness:** The Ghanathaar’s presence inherently erodes the sanity of most creatures around them. While this is typically a gradual effect, the Ghanathaar may focus this corrupting energy at an individual as a Half Action. This forces an Opposed Challenging (+0) Willpower Test. If the victim fails, they are engulfed in delirium and count as Stunned. This effect lasts until they can pass a Challenging (+0) Willpower Test at the beginning of their Turn.
+**Incite Madness:** The Ghanathaar’s presence inherently erodes the sanity of most creatures around them. While this is typically a gradual effect, the Ghanathaar may focus this corrupting energy at an individual as a Half Action. This forces an Opposed Challenging (+0) Willpower Test. If the victim fails, they are engulfed in delirium and count as [Stunned](../rules/injury-and-healing.md#stunned-dw). This effect lasts until they can pass a Challenging (+0) Willpower Test at the beginning of their Turn.
 
 **Warp Kin:** The Ghanathaar have spent so long in the Warp that they are attuned to its malevolent energies. Ghanathaar add +10 to [Perils of the Warp](../psychic-rules/psychic-phenomena.md#perils-of-the-warp-table-dw) results, and only suffer half Damage from any such result that causes Damage. If a Ghanathaar rolls the “Something is Coming” result, the daemon that appears attacks targets at random (rather than focusing on the summoner). Treat any Ghanathaar “Lost to the Warp” result as “Something is Coming.” A Perils of the Warp roll of 100+ result in the appearance of a warp rift. This effect is identical to the Vortex of Doom Psychic Power, with the Vortex appearing 1d100 metres away from the Ghanathaar in a random direction.
 

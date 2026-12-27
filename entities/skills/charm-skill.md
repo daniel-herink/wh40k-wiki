@@ -3,7 +3,7 @@ title: "Charm"
 slug: charm-skill
 type: skill
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [skill, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -77,7 +77,7 @@ The character can use Charm Skill to improve the disposition of others towards h
 
 ### Inspire (DW)
 
-Those in a position of authority can use the Charm Skill to inspire a group-related test, either with positive or negative reinforcement. Success provides a +10 bonus to the next Characteristic Test of the motivated group, such as passing a Willpower Test to resist Fear or recover from Pinning. Thus, a Battle-Brother might inspire lesser Imperial troopers to fight harder, or the Kill-team’s Brother-Chaplain might rouse his brothers with an impassioned prayer to the Emperor.
+Those in a position of authority can use the Charm Skill to inspire a group-related test, either with positive or negative reinforcement. Success provides a +10 bonus to the next Characteristic Test of the motivated group, such as passing a Willpower Test to resist Fear or recover from [Pinning](../rules/combat-circumstances.md). Thus, a Battle-Brother might inspire lesser Imperial troopers to fight harder, or the Kill-team’s Brother-Chaplain might rouse his brothers with an impassioned prayer to the Emperor.
 
 _Source: DW Core Rulebook, p. 96_
 

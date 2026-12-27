@@ -3,7 +3,7 @@ title: "Veteran of the Long War (BC)"
 slug: veteran-of-the-long-war-bc
 type: bc-archetype
 created: 2026-12-24
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [bc]
 tags: [archetype, line-bc]
 sources:
@@ -21,7 +21,7 @@ Black Crusade [archetype](archetypes.md).
 
 **Advanced archetype:** a character made with this archetype is roughly equivalent to a newly created Chaos Space Marine character who has received an additional 3,600 experience points. The GM is advised to grant no additional starting experience.
 
-**Characteristic Bonus:** +5 Willpower, +5 Weapon Skill or Ballistic Skill, +15 Corruption Points, and +10 Infamy
+**Characteristic Bonus:** +5 Willpower, +5 Weapon Skill or Ballistic Skill, +15 Corruption Points, and +10 [Infamy](../rules/infamy.md#infamy-bc)
 
 **Starting Skills:** [Awareness](../skills/awareness-skill.md) +10, [Charm](../skills/charm-skill.md) or [Deceive](../skills/deceive-skill.md) or [Intimidation](../skills/intimidate-skill.md) +10, [Common Lore](../skills/common-lore-skill.md) (Any One), [Dodge](../skills/dodge-skill.md) +10 or [Parry](../skills/parry-skill.md) +10, [Forbidden Lore](../skills/forbidden-lore-skill.md) (The Inquisition) or (Codex Astartes) or (Mutants) or (Heresy), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Warp) or (Psykers) or (Daemonology) or (Pirates), [Intimidation](../skills/intimidate-skill.md), [Scholastic Lore](../skills/scholastic-lore-skill.md) (Tactica Imperialis), [Survival](../skills/survival-skill.md) or [Command](../skills/command-skill.md)
 

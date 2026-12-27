@@ -3,7 +3,7 @@ title: "A Long and Glorious History"
 slug: a-long-and-glorious-history
 type: origin-path
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-27
 lines: [rt]
 tags: [origin-path, lineage, line-rt]
 sources:
@@ -26,7 +26,7 @@ Pick one of these options and pay its cost from your starting experience.
 
 **Cost:** 100 xp
 
-**Effect:** Gain Deceive and Scrutiny as trained Skills, owing to the character’s constantly guarded nature. However, the strain of long years of concealing the secret has hindered prosperity, so reduce starting Profit Factor by 1.
+**Effect:** Gain Deceive and Scrutiny as trained Skills, owing to the character’s constantly guarded nature. However, the strain of long years of concealing the secret has hindered prosperity, so reduce starting [Profit Factor](../rules/profit-factor-and-acquisition.md#profit-factor-rt) by 1.
 
 Something foul lurks within your ancestry, something that would bring ruin upon your family were it ever to become known to outsiders. You guard that secret with your life, for the disgrace of it would bring you and all your family low. Your power now makes that all the harder, for your enemies are many and they eagerly seek the means to overcome you. Were they to learn of your secret familial disgrace, little would be able to stop them extorting or blackmailing you for all you possess, or even simply revealing it out of spite and malice.
 

@@ -64,7 +64,11 @@ The threshold for the Telekinetic Shield described on page 177 should be 17.
 
 Full Auto Burst, described on page 190, should grant an extra hit for every degree of success instead of every two degrees of success. The maximum situational modifiers in combat should be +60/–60, instead of +30/–30 as described in the Combining Difficulties sidebar on page 197.
 
+**On:** [Full Auto Burst (Full Action) (DH1)](../rules/combat-actions.md), [Combining Difficulties (DH1)](../rules/attacks.md)
+
 The example on page 201 omits an important detail. In that example, the character Mordechai suffers critical damage that includes him being Stunned. Then, Mordechai makes an attack next round, which violates the definition of being Stunned. The example should have included a line about Mordechai spending a Fate Point to remove the stun effect.
+
+**On:** [Critical Damage (DH1)](../rules/injury-and-healing.md)
 
 The Unnatural Characteristic trait described on page 333 should specify that when applied to Agility, it does not increase the creature’s movement. The creature’s movement is based on its unmodified Agility bonus.
 
@@ -554,7 +558,11 @@ Swift Attack on page 122 should include the addition “If you have the Two-Weap
 
 The entry for Class on page 127 should include an addition under the Pistols section: “Pistols with the [Scatter](../qualities/scatter-quality.md) quality fired in melee are considered to be firing at Point-Blank range. However, they do not gain the +30 BS bonus for being at Point-Blank range.”
 
+**On:** [Point Blank (DH1)](../rules/combat-circumstances.md)
+
 The entry for Range on page 127 should read “All weapons are given an effective range on the weapons tables. Short range is below half of this number, long range is above double, extreme range is above three times and maximum is above four times. Below 3 metres is point blank range. The lasgun for example, has a given range of 100. Short range is 3-50 (from point blank to half the given range), medium is 50-200 (from short to double the given range), long is 200-300 (from two to three times the given range) and extreme is 300-400 (from three to four times the given range).” Appendix II includes a table that summarises weapon range brackets.
+
+**On:** [Extreme Range (DH1)](../rules/combat-circumstances.md)
 
 The entry for Good in the Weapon Craftmanship box on page 128 should include the addition “If a weapon normally has the [Unreliable](../qualities/unreliable-quality.md) quality, a good craftsmanship version of that weapon does not become Reliable; the two qualities cancel each other out and the weapon ends up having neither.”
 
@@ -718,29 +726,55 @@ The Projection power on page 180 should include the addition: “A Projected Psy
 
 The Degrees of Success and Failure section on page 184 should have the second paragraph changed to: “Measuring degrees of success and failure is straightforward. Compare the result of your test with your score. A result equal to or up to 9 lower than the score is a basic success. A result of 10 lower than the score gives one extra degree of success, and every further full 10 below the score is an another degree of success (20 below is two degrees of success, 30 below is three degrees etc…). Conversely, for each full 10 points by which you fail, you gain one degree of failure. Your GM will let you know if degrees of success or failure are important for a particular test.”
 
+**On:** [Degrees of Success and Failure (DH1)](../rules/tests.md)
+
 In the Using Fate Points section on page 185, the first listed use of Fate Points, “Re-roll any one failed Test,” should be changed to: “Re-roll any one Test.”
+
+**On:** [Using Fate Points (DH1)](../rules/fate-points.md)
 
 In the Using Fate Points section on page 185, the fourth use of Fate Points is: “Instantly recover 1d5 wounds.” This should include the addition: “Note: this only heals Wounds, not Critical Damage.”
 
+**On:** [Using Fate Points (DH1)](../rules/fate-points.md)
+
 The Using Fate Points section on page 185 should include the addition: “A fate point can be used at any time; either on the character’s own turn or in reaction to the action of another character, and doing so is a Free Action.”
+
+**On:** [Using Fate Points (DH1)](../rules/fate-points.md)
 
 The Actions section starting on page 190 should include a special note concerning combining semi-auto and full-auto fire with the [Scatter](../qualities/scatter-quality.md) quality, which reads “When firing a semi- or fullauto burst at point blank range with a weapon that has the [Scatter](../qualities/scatter-quality.md) quality, the extra hits for rate of fire and scatter are worked out separately and both applied. For example, Horatius Kane fires his combat shotgun at Heretic X. Kane is at point-blank range and fires a semi-automatic burst. Kane rolls 01 with his modified Ballistic Skill of 70 (30 BS, +30 for point-blank range, +10 for firing semi-auto) and hits by an amazing six degrees of success. He gets one hit at 70, one hit for semi-automatic at 50, and a third hit for semi-auto at 30 (he does not get a fourth hit at 10, because the combat shotgun’s rate of fire is 3). He would get additional hits for scatter at 50, 30 and 10, for a total of 6 hits on Heretic X, most likely shredding the cultist to bits in the Emperor’s name.”
 
+**On:** [Full Auto Burst (Full Action) (DH1)](../rules/combat-actions.md), [Semi-Auto Burst (Full Action) (DH1)](../rules/combat-actions.md)
+
 Suppressing Fire on page 191 should include the addition: “Note that Suppressing Fire is a separate Full Action from Full Auto Burst, and does not benefit from the normal +20 modifier for Full Auto.”
+
+**On:** [Suppressing Fire (Full Action) (DH1)](../rules/combat-actions.md)
 
 The Fleeing box on page 192 should have the line “…each opponent gets a free attack action against you…” changed to: “…each opponent gets a free Half Action melee attack against you…”
 
+**On:** [Fleeing (DH1)](../rules/combat-actions.md)
+
 The Reload action on page 193 should include the extension: “For weapons that have a reload time of Full or longer, the reload action can be spread over two or more rounds. For example, if Garvel starts his turn by firing the last shot from his Laspistol, using a Half Action, he can use his second Half Action of the round to start reloading his Laspistol. As the Laspistol has a reload time of Full, his first Half Action of the next round is used to complete the Reload Action, and he can then fire a shot from his pistol as his second Half Action that round.”
+
+**On:** [Reload (Varies) (DH1)](../rules/combat-actions.md)
 
 The Unarmed Combat section on page 197 should have the line “In addition, a successful hit also causes one level of Fatigue” changed to: “In addition, a successful hit that causes damage equal to or greater than the target’s Toughness Bonus also causes one level of Fatigue.”
 
+**On:** [Unarmed Combat (DH1)](../rules/attacks.md)
+
 Extreme Range on page 198 should have “…at a distance of three times the range of a character’s weapon…” changed to: “… at a distance of more than three times the range of a character’s weapon…”
+
+**On:** [Extreme Range (DH1)](../rules/combat-circumstances.md)
 
 Point Blank on page 199 should include the addition: “For weapons with a short range of less than 3 metres, point blank range is 1 metre less than the weapon’s short range.”
 
+**On:** [Point Blank (DH1)](../rules/combat-circumstances.md)
+
 The Becoming Stunned section on page 200 should include the addition: “Anyone who was in melee combat with the stunned character is no longer considered to be engaged in melee combat with the stunned character. While the stunned character can make no actions, he is not considered to be helpless or unaware.”
 
+**On:** [Becoming Stunned (DH1)](../rules/injury-and-healing.md)
+
 The Throwing rules on page 215 should include the addition: “These rules do not apply to aerodynamic throwing weapons and grenades. Such weapons have a range given on the weapons tables and have range brackets like other weapons.”
+
+**On:** [Throwing (DH1)](../rules/movement.md)
 
 The Gaining Mental Disorders section on page 234 states that “A new disorder…is automatically gained each time the character has enough Insanity Points to increase his degree of madness by one stage…” It should say instead: “A new disorder… is automatically gained when the character reaches the Disturbed degree of madness, and each time the character has enough Insanity Points to increase his degree of madness by one more stage…”
 
@@ -797,6 +831,8 @@ You cannot move and attack at the same time. You may make a Half Move and a sing
 If you have the Hip Shooting talent you can make a single attack with a pistol while also making a Full Move action.
 
 If you have the Hip Shooting and Two Weapon Wielder talents and are armed with two pistols, you may make single attacks with each weapon while also making a Full Move action.
+
+**On:** [Two-Weapon Fighting (DH1)](../rules/attacks.md)
 
 _Source: DH1 Errata v3.0, p. 2–12_
 

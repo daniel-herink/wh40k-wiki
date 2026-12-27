@@ -3,7 +3,7 @@ title: "Oh Zog!"
 slug: oh-zog
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-27
 lines: [rt]
 tags: [talent, line-rt]
 sources:
@@ -20,6 +20,6 @@ sources:
 
 ## Rules text
 
-The Weirdboy has mustered sufficient control over his powers to divert dangerous surges and backlash into other, weaker Greenskins nearby. After making a roll on Table 3–3: ‘Eadbang (see page 59), the Weirdboy may spend a Fate Point to immediately kill a single Gretchin, Squig, or Snotling that he has gained through the Runtz Talent. The creature shrieks and then explodes in a shower of green sparks and a small cloud of acrid smoke, and the Weirdboy suffers none of the effects from the result of that roll on Table 3–3: ‘Eadbang.
+The Weirdboy has mustered sufficient control over his powers to divert dangerous surges and backlash into other, weaker Greenskins nearby. After making a roll on Table 3–3: ‘Eadbang (see page 59), the Weirdboy may spend a [Fate Point](../rules/fate-points.md#using-fate-points-rt) to immediately kill a single Gretchin, Squig, or Snotling that he has gained through the Runtz Talent. The creature shrieks and then explodes in a shower of green sparks and a small cloud of acrid smoke, and the Weirdboy suffers none of the effects from the result of that roll on Table 3–3: ‘Eadbang.
 
 _Source: RT The Navis Primer, p. 56_

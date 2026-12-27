@@ -3,7 +3,7 @@ title: "Pestilentant"
 slug: pestilentant
 type: creature
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dh2]
 tags: [creature, heretics-and-cultists, line-dh2]
 sources:
@@ -47,7 +47,7 @@ sources:
 
 ### Special rules
 
-**Exploit Weakness:** When making a melee attack a target with at least 1 level of Fatigue, the pestilentant gains a +10 bonus to the Weapon Skill test for each level of Fatigue the target has.
+**Exploit Weakness:** When making a melee attack a target with at least 1 level of [Fatigue](../rules/injury-and-healing.md#fatigue-dh2), the pestilentant gains a +10 bonus to the Weapon Skill test for each level of Fatigue the target has.
 
 _Source: DH2 Core Rulebook, p. 408_
 

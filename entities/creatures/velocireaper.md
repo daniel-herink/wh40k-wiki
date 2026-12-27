@@ -3,7 +3,7 @@ title: "Velocireaper"
 slug: velocireaper
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [bc]
 tags: [creature, tech-heresy-and-constructs, line-bc]
 sources:
@@ -43,7 +43,7 @@ sources:
 
 ### Special rules
 
-**Hollows Pattern Sentinel Array:** This device allows the user to “see” in all directions, and may detect targets through walls, undergrowth, trees, or other obstructions, or in darkness or other conditions when normal sight would be obscured. Solid walls at least one metre thick (and without openings) block the Array. This counteracts the Blind Trait, but the Array may be targeted with a Called Shot Action. If the Called Shot hits and deals damage, the Velocireaper reverts to being blind. The user may also use the array to “lock on” to a specific target as a Half Action (or he may load a specific bio-metric readout into the Array beforehand, in which case the Array locks on automatically). The Array may track that target up to 100 metres away and always distinguishes between it and other targets.
+**Hollows Pattern Sentinel Array:** This device allows the user to “see” in all directions, and may detect targets through walls, undergrowth, trees, or other obstructions, or in darkness or other conditions when normal sight would be obscured. Solid walls at least one metre thick (and without openings) block the Array. This counteracts the Blind Trait, but the Array may be targeted with a [Called Shot](../rules/combat-actions.md#combat-actions-table-bc) Action. If the Called Shot hits and deals damage, the Velocireaper reverts to being blind. The user may also use the array to “lock on” to a specific target as a Half Action (or he may load a specific bio-metric readout into the Array beforehand, in which case the Array locks on automatically). The Array may track that target up to 100 metres away and always distinguishes between it and other targets.
 
 _Source: BC Core Rulebook, p. 364_
 
@@ -53,6 +53,6 @@ The tools of war crafted by the Adeptus Mechanicus vary wildly, including such e
 
 ### Infamy for Npcs
 
-Certain powerful NPCs possess Infamy, representing their particularly potent abilities and dread reputations. An NPC with Infamy has Infamy Points equal to his Infamy Bonus, and may be used as if they were Infamy Points at Level 2.
+Certain powerful NPCs possess [Infamy](../rules/infamy.md#infamy-bc), representing their particularly potent abilities and dread reputations. An NPC with Infamy has Infamy Points equal to his Infamy Bonus, and may be used as if they were Infamy Points at Level 2.
 
 _Source: BC Core Rulebook, p. 363–364_

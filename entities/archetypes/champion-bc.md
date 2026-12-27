@@ -3,7 +3,7 @@ title: "Champion (BC)"
 slug: champion-bc
 type: bc-archetype
 created: 2026-12-24
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [bc]
 tags: [archetype, line-bc]
 sources:
@@ -31,7 +31,7 @@ Black Crusade [archetype](archetypes.md).
 
 ### Inspiring Presence
 
-The Aspiring Champions are natural leaders, and often shape warbands in their own image whether deliberately or not. When an ally within sight of the Aspiring Champion uses an Infamy Point, as a Free Action the Aspiring Champion may choose to allow the ally to use his Infamy Point as if he possessed the Aspiring Champion’s Corruption Point level and Alignment.
+The Aspiring Champions are natural leaders, and often shape warbands in their own image whether deliberately or not. When an ally within sight of the Aspiring Champion uses an [Infamy](../rules/infamy.md#infamy-bc) Point, as a Free Action the Aspiring Champion may choose to allow the ally to use his Infamy Point as if he possessed the Aspiring Champion’s Corruption Point level and Alignment.
 
 _Source: BC Core Rulebook, p. 55–56_
 

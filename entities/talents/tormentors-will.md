@@ -3,7 +3,7 @@ title: "Tormentor's Will"
 slug: tormentors-will
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-27
 lines: [rt]
 tags: [talent, line-rt]
 sources:
@@ -20,6 +20,6 @@ sources:
 
 ## Rules text
 
-The Dark Eldar, when fuelled by pain, finds his thoughts unclouded by the petty frailties and fears of mortal existence. After gaining at least two Pain Tokens in an encounter, the character may spend a Fate Point to gain the From Beyond Trait for the remainder of the encounter.
+The Dark Eldar, when fuelled by pain, finds his thoughts unclouded by the petty frailties and fears of mortal existence. After gaining at least two Pain Tokens in an encounter, the character may spend a [Fate Point](../rules/fate-points.md#using-fate-points-rt) to gain the From Beyond Trait for the remainder of the encounter.
 
 _Source: RT The Soul Reaver, p. 102_

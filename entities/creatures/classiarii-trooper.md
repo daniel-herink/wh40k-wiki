@@ -3,7 +3,7 @@ title: "Classiarii Trooper"
 slug: classiarii-trooper
 type: creature
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [rt]
 tags: [creature, people-of-the-imperium, line-rt]
 sources:
@@ -51,7 +51,7 @@ sources:
 **Chem-Injectors:** As a Free Action once per Combat, each Classiarii may activate its integral constant-drip cheminjectors and benefit from one of the two following drugs:
 
 - Frenzon: The Classiarii gains the Fearless and Frenzy Talents for the remainder of the Combat.
-- Hyper-Stimm: The Classiarii ignores Fatigue, cannot be Stunned, and ignores negative affects to Characteristics from Damage and Critical Damage.
+- Hyper-Stimm: The Classiarii ignores [Fatigue](../rules/injury-and-healing.md#fatigue-rt), cannot be [Stunned](../rules/injury-and-healing.md#stunned-rt), and ignores negative affects to Characteristics from Damage and [Critical Damage](../rules/critical-damage.md).
 
 _Source: RT Hostile Acquisitions, p. 88_
 

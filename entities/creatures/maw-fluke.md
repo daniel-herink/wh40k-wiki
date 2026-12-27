@@ -3,7 +3,7 @@ title: "Maw-fluke"
 slug: maw-fluke
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dh1]
 tags: [creature, beasts-and-monsters, line-dh1]
 sources:
@@ -45,7 +45,7 @@ _The Maw–fluke obviously doesn’t have “arms” or “legs” in the tradit
 
 ### Special rules
 
-**Paralyzing Bite:** The Maw–fluke’s bite is able to paralyse its victims. Targets damaged by the Maw–fluke’s bite must make a Challenging (+0) Toughness Test or be Stunned for one round plus a number of rounds equal to the degrees of failure.
+**Paralyzing Bite:** The Maw–fluke’s bite is able to paralyse its victims. Targets damaged by the Maw–fluke’s bite must make a Challenging (+0) Toughness Test or be [Stunned](../rules/injury-and-healing.md#becoming-stunned-dh1) for one round plus a number of rounds equal to the degrees of failure.
 
 _Source: DH1 Creatures Anathema, p. 61_
 

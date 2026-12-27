@@ -3,7 +3,7 @@ title: "Inquisitor (DH2)"
 slug: inquisitor-dh2
 type: dh2-elite-advance
 created: 2026-12-24
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dh2]
 tags: [elite-advance, line-dh2]
 sources:
@@ -22,7 +22,7 @@ Dark Heresy 2nd edition [elite advance](elite-advances.md).
 
 **Prerequisites:**
 
-- **Influence:** 75
+- **[Influence](../rules/influence-and-subtlety.md#influence-dh2):** 75
 - **Emperor’s Blessing:** A character elevates to this rank through the decree of an existing Inquisitor or some other suitably momentous occasion. Only an exceptional individual, who has performed mighty deeds and displayed sufficient courage, might be gifted such power and authority; it is not something that is offered lightly. See Becoming an Inquisitor on this page for more information on this unique event.
 - **GM Guidance:** This advance should only be considered for a character not only of high Influence but who has also displayed through his actions that he is ready for the office. It not only changes the character, but also the group dynamic and the roleplaying experience as well. One or more characters playing an Inquisitor can have a range of effects on any campaign narrative, and the GM should carefully consider whether having an Inquisitor PC fits with the campaign he wants to run. Complete guidance on including an Inquisitor in a campaign can be found in Chapter XI: The Game Master.
 

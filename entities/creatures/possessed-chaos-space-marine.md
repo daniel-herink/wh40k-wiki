@@ -3,7 +3,7 @@ title: "Possessed Chaos Space Marine"
 slug: possessed-chaos-space-marine
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dw]
 tags: [creature, chaos-space-marines, line-dw]
 sources:
@@ -69,7 +69,7 @@ Sprouting fangs, horns, spines, or spikes, the Possessed is able to use these ho
 
 ### Feel No Pain
 
-Due to the essence contained within the body of the Possessed, he is inured to pain and physical discomfort. The Possessed ignores all levels of Fatigue and ignores any Critical Effects that relate to pain (GM’s option), but not to limb loss or other damage types. The Possessed Marine gains 10 Bonus Wounds.
+Due to the essence contained within the body of the Possessed, he is inured to pain and physical discomfort. The Possessed ignores all levels of [Fatigue](../rules/injury-and-healing.md#fatigue-dw) and ignores any Critical Effects that relate to pain (GM’s option), but not to limb loss or other damage types. The Possessed Marine gains 10 Bonus Wounds.
 
 ### An Elite Adversary
 

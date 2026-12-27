@@ -3,7 +3,7 @@ title: "Into the Jaws of Hell"
 slug: into-the-jaws-of-hell
 type: talent
 created: 2026-12-22
-updated: 2026-12-24
+updated: 2026-12-27
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [talent, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -30,7 +30,7 @@ sources:
 
 ## Rules text
 
-Such is the fervour and loyalty you inspire in your followers that they would follow you wherever you lead, even in search of the dread Tyrant Star. Whilst you are visible to them, your minions are immune to Fear and Pinning.
+Such is the fervour and loyalty you inspire in your followers that they would follow you wherever you lead, even in search of the dread Tyrant Star. Whilst you are visible to them, your minions are immune to Fear and [Pinning](../rules/combat-circumstances.md).
 
 _Source: DH1 Core Rulebook, p. 118_
 

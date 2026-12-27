@@ -3,7 +3,7 @@ title: "Baron Djanko Scourge"
 slug: baron-djanko-scourge
 type: npc
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [rt]
 tags: [npc, people-of-the-imperium, line-rt]
 sources:
@@ -25,7 +25,7 @@ sources:
 
 **Wounds:** 30
 
-**Profit Factor:** 42
+**[Profit Factor](../rules/profit-factor-and-acquisition.md#profit-factor-rt):** 42
 
 **Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Barter](../skills/barter-skill.md) (Fel) +10, [Carouse](../skills/carouse-skill.md) (T) +10, [Command](../skills/command-skill.md) (Fel) +20, [Common Lore](../skills/common-lore-skill.md) (Imperium, Imperial Guard, War) (Int), [Dodge](../skills/dodge-skill.md) (Ag), [Intimidation](../skills/intimidate-skill.md) (S) +20, [Interrogation](../skills/interrogation-skill.md) (Fel) +10, [Navigation](../skills/navigation-skill.md) (Stellar) (Int), [Speak Language](../skills/speak-language-skill.md) (Low Gothic, Trader’s Cant) (Int), [Trade](../skills/trade-skill.md) (Trader) (Int) +10
 

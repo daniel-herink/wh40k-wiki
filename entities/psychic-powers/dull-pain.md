@@ -3,7 +3,7 @@ title: "Dull Pain"
 slug: dull-pain
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-27
 lines: [dh1, rt]
 tags: [psychic-power, minor-psychic-powers, biomancy, line-dh1, line-rt]
 sources:
@@ -31,7 +31,7 @@ Discipline: [Minor Psychic Powers](../psychic-disciplines/minor-psychic-powers.m
 
 ### Dark Heresy (1st ed.)
 
-You can nullify the pain of any creature, including yourself, within Range. The target of this power reduces their levels of Fatigue by one step.
+You can nullify the pain of any creature, including yourself, within Range. The target of this power reduces their levels of [Fatigue](../rules/injury-and-healing.md) by one step.
 
 **Overbleed:** For every 5 points by which you exceed the Threshold, you remove an additional level of Fatigue.
 

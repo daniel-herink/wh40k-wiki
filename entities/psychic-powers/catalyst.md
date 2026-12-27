@@ -3,7 +3,7 @@ title: "Catalyst"
 slug: catalyst
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-24
+updated: 2026-12-27
 lines: [dw]
 tags: [psychic-power, tyranid-powers, line-dw]
 sources:
@@ -36,7 +36,7 @@ Discipline: [Tyranid Powers](../psychic-disciplines/tyranid-powers.md)
 
 ### Deathwatch: Core Rulebook
 
-As a Half Action, the Hive Tyrant may send out a signal from the Hive Mind that infuses lesser Tyranid creatures with an unnatural vitality. This power may be used on a single Tyranid Horde within 75 metres: until the beginning of the Hive Tyrant’s next turn, the Horde gains 10+1d10 Magnitude.
+As a Half Action, the Hive Tyrant may send out a signal from the Hive Mind that infuses lesser Tyranid creatures with an unnatural vitality. This power may be used on a single Tyranid [Horde](../rules/hordes.md#hordes-dw) within 75 metres: until the beginning of the Hive Tyrant’s next turn, the Horde gains 10+1d10 Magnitude.
 
 _Source: DW Core Rulebook, p. 371_
 

@@ -3,7 +3,7 @@ title: "Furious Assault"
 slug: furious-assault
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-27
 lines: [dh1, rt, dw, bc, ow]
 tags: [talent, line-dh1, line-rt, line-dw, line-bc, line-ow]
 sources:
@@ -34,7 +34,7 @@ _Source: DH1 Core Rulebook, p. 117_
 
 ### Rogue Trader
 
-The Explorer’s speed and martial prowess allow him to land several blows where lesser combatants land one. If he successfully hits his target using the All Out Attack Action, he may spend his Reaction to make an additional attack using the same bonuses or penalties as the original attack.
+The Explorer’s speed and martial prowess allow him to land several blows where lesser combatants land one. If he successfully hits his target using the [All Out Attack](../rules/combat-actions.md) Action, he may spend his Reaction to make an additional attack using the same bonuses or penalties as the original attack.
 
 _Source: RT Core Rulebook, p. 100_
 

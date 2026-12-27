@@ -3,7 +3,7 @@ title: "Spirit Shield"
 slug: spirit-shield
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-27
 lines: [rt]
 tags: [psychic-power, eldar-void-dreamer, line-rt]
 sources:
@@ -33,7 +33,7 @@ Discipline: [Eldar Void Dreamer](../psychic-disciplines/eldar-void-dreamer.md)
 
 The Spirit Shield technique allows the Void Dreamer to use his unique powers to protect himself and his allies against the depredations of enemy psykers and Daemons.
 
-Upon activation, the power creates a powerful disruptive aura centred on the psyker. As long as the psyker sustains this power, each ally within range may use the Void Dreamer’s Willpower Characteristic instead of his own for Opposed Willpower Tests and Tests to resist Fear and Pinning.
+Upon activation, the power creates a powerful disruptive aura centred on the psyker. As long as the psyker sustains this power, each ally within range may use the Void Dreamer’s Willpower Characteristic instead of his own for Opposed Willpower Tests and Tests to resist Fear and [Pinning](../rules/combat-circumstances.md#pinning-rt).
 
 _Source: RT The Navis Primer, p. 130_
 

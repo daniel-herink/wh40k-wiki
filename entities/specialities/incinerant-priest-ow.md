@@ -3,7 +3,7 @@ title: "Incinerant Priest (OW)"
 slug: incinerant-priest-ow
 type: ow-speciality
 created: 2026-12-24
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [ow]
 tags: [speciality, advanced, line-ow]
 sources:
@@ -29,7 +29,7 @@ Only War [advanced speciality](specialities.md).
 
 ## Specialist advances
 
-The Incinerant Priest may purchase the following Advances to enhance his abilities and those of his Comrade.
+The Incinerant Priest may purchase the following Advances to enhance his abilities and those of his [Comrade](../rules/comrades.md#comrades-in-combat-ow).
 
 ### Brimstone Rhetoric
 
@@ -37,7 +37,7 @@ The Incinerant Priest may purchase the following Advances to enhance his abiliti
 
 **Cost:** 400 xp
 
-The Incinerant Priest’s Comrade stokes the fires of hatred in the hearts of his allies, driving them on to incinerate the heretic, the xenos, and the witch. Whenever an ally (including the Incinerant Priest) within Cohesion range of the Incinerant Priest’s Comrade inflicts Righteous Fury on an enemy with an attack that causes Damage, he rolls 1d5 twice on the appropriate Critical Hit Table and discards the lower result.
+The Incinerant Priest’s Comrade stokes the fires of hatred in the hearts of his allies, driving them on to incinerate the heretic, the xenos, and the witch. Whenever an ally (including the Incinerant Priest) within Cohesion range of the Incinerant Priest’s Comrade inflicts [Righteous Fury](../rules/attacks.md#righteous-fury-ow) on an enemy with an attack that causes Damage, he rolls 1d5 twice on the appropriate Critical Hit Table and discards the lower result.
 
 ### Blazing Exemplar
 

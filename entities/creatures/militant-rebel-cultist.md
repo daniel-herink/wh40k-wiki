@@ -3,7 +3,7 @@ title: "Militant Rebel Cultist"
 slug: militant-rebel-cultist
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dw]
 tags: [creature, heretics-and-cultists, line-dw]
 sources:
@@ -55,6 +55,6 @@ _Source: DW The Emperor Protects, p. 91_
 
 ## Description
 
-Unlike their city counterparts, these cultists have been trained for rebel military operations in the southern islands. Only the xeno-cult’s highest-ranking members are worthy to hold the amazing weapons of the Reborn. Those not so fortunate are more appropriate to use with the Horde rules, as an individual does not pose much threat to a Battle-Brother.
+Unlike their city counterparts, these cultists have been trained for rebel military operations in the southern islands. Only the xeno-cult’s highest-ranking members are worthy to hold the amazing weapons of the Reborn. Those not so fortunate are more appropriate to use with the [Horde](../rules/hordes.md#hordes-dw) rules, as an individual does not pose much threat to a Battle-Brother.
 
 _Source: DW The Emperor Protects, p. 91_

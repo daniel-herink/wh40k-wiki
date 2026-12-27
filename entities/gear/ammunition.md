@@ -306,7 +306,7 @@ _Source: OW Core Rulebook, p. 194_
 
 #### Dark Heresy (2nd ed.)
 
-Each of these rounds bursts on penetration, spreading chemicals that prevent coagulation and keep wounds bleeding freely. Effect: If a target takes damage from bleeder rounds, he begins to gush blood and suffers from the Blood Loss condition for 1d5 rounds or until it is successfully treated. Bleeder rounds do not affect targets with the Daemonic or Machine traits. Used With: Stub revolvers, stub automatics, hand cannons, autopistols, and autoguns.
+Each of these rounds bursts on penetration, spreading chemicals that prevent coagulation and keep wounds bleeding freely. Effect: If a target takes damage from bleeder rounds, he begins to gush blood and suffers from the [Blood Loss](../rules/injury-and-healing.md) condition for 1d5 rounds or until it is successfully treated. Bleeder rounds do not affect targets with the Daemonic or Machine traits. Used With: Stub revolvers, stub automatics, hand cannons, autopistols, and autoguns.
 
 _Source: DH2 Core Rulebook, p. 166_
 
@@ -1047,7 +1047,7 @@ _No description in source._
 
 ### Description
 
-Originally designed to combat the Tyranid threat, hellfire rounds have a devastating effect on organic matter. Their cores are replaced with vials of mutagenic acid that eats through any living material with horrific speed. Effects: The weapon ignores Natural Armour and may inflict Righteous Fury on any damage die results of a 9 or 10. In addition, the weapon gains the [Tearing](../qualities/tearing-quality.md) Quality (if it did not already possess it). When used in a Heavy Bolter, it changes the weapon’s ROF to S/–/– and adds the [Blast](../qualities/blast-quality.md) (3) Quality. When used against a Horde, Hellfire Rounds add one additional point of damage to the Horde’s Magnitude per hit. Used With: All bolt weapons.
+Originally designed to combat the Tyranid threat, hellfire rounds have a devastating effect on organic matter. Their cores are replaced with vials of mutagenic acid that eats through any living material with horrific speed. Effects: The weapon ignores Natural Armour and may inflict [Righteous Fury](../rules/attacks.md) on any damage die results of a 9 or 10. In addition, the weapon gains the [Tearing](../qualities/tearing-quality.md) Quality (if it did not already possess it). When used in a Heavy Bolter, it changes the weapon’s ROF to S/–/– and adds the [Blast](../qualities/blast-quality.md) (3) Quality. When used against a Horde, Hellfire Rounds add one additional point of damage to the Horde’s Magnitude per hit. Used With: All bolt weapons.
 
 _Source: DW Core Rulebook, p. 160_
 
@@ -1450,7 +1450,7 @@ _Source: RT Into the Storm, p. 129_
 
 ### Description
 
-Made in secret by a number of Askellian Tech-Priests with hidden ties to the Ordo Malleus, these shotgun shells contain small, Warp-attuned crystals that burst into a bright sphere of light on impact, creating a psychic vacuum that is anathema to psykers and Daemons alike. Effect: When a psyker suffers damage from this weapon, he must make a Difficult (–10) Willpower test or be Stunned for a number of rounds equal to his degrees of failure. When a target with the Warp Instability trait suffers damage from this weapon, it must immediately test for Instability with a –10 penalty. Used With: Combat shotguns, shotguns.
+Made in secret by a number of Askellian Tech-Priests with hidden ties to the Ordo Malleus, these shotgun shells contain small, Warp-attuned crystals that burst into a bright sphere of light on impact, creating a psychic vacuum that is anathema to psykers and Daemons alike. Effect: When a psyker suffers damage from this weapon, he must make a Difficult (–10) Willpower test or be [Stunned](../rules/injury-and-healing.md) for a number of rounds equal to his degrees of failure. When a target with the Warp Instability trait suffers damage from this weapon, it must immediately test for Instability with a –10 penalty. Used With: Combat shotguns, shotguns.
 
 _Source: DH2 Enemies Beyond, p. 45_
 

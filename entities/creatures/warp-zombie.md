@@ -3,7 +3,7 @@ title: "Warp Zombie"
 slug: warp-zombie
 type: creature
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dh1]
 tags: [creature, risen-dead, line-dh1]
 sources:
@@ -42,7 +42,7 @@ sources:
 
 ### Special rules
 
-**Special Rule:** Walking Dead An animated corpse, propelled into life by dark forces is, as might be imagined, quite difficult to “kill”. These creatures do not need to breathe; they do not tire and are immune to poisons and diseases, as well as, many environmental hazards. They do not suffer the effects of being Stunned or penalties for being injured. In addition, only Critical Wounds suffered to the Head or Body can destroy them— any Damage suffered to an Arm or Leg simply renders that limb useless.
+**Special Rule:** Walking Dead An animated corpse, propelled into life by dark forces is, as might be imagined, quite difficult to “kill”. These creatures do not need to breathe; they do not tire and are immune to poisons and diseases, as well as, many environmental hazards. They do not suffer the effects of being [Stunned](../rules/injury-and-healing.md#becoming-stunned-dh1) or penalties for being injured. In addition, only Critical Wounds suffered to the Head or Body can destroy them— any Damage suffered to an Arm or Leg simply renders that limb useless.
 
 _Source: DH1 Purge the Unclean, p. 132_
 

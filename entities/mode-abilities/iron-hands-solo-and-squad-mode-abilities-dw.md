@@ -3,7 +3,7 @@ title: "Iron Hands Solo and Squad Mode Abilities (DW)"
 slug: iron-hands-solo-and-squad-mode-abilities-dw
 type: mode-abilities
 created: 2026-12-23
-updated: 2026-12-24
+updated: 2026-12-27
 lines: [dw]
 tags: [solo-mode, squad-mode, chapter, line-dw]
 sources:
@@ -47,7 +47,7 @@ _Source: DW First Founding, p. 13_
 
 ### Strength of Iron
 
-The cold fury of the Iron Hands Space Marine Chapter makes them exceptionally good at holding ground, particularly in the face of enemy fire. The Battle-Brother and those in Support Range of him gain a +10 bonus to resist Fear and Cohesion Damage and add +2 to their Toughness Bonus when reducing Damage from ranged attacks.
+The cold fury of the Iron Hands Space Marine Chapter makes them exceptionally good at holding ground, particularly in the face of enemy fire. The Battle-Brother and those in Support Range of him gain a +10 bonus to resist Fear and [Cohesion](../rules/cohesion-and-modes.md#cohesion-dw) Damage and add +2 to their Toughness Bonus when reducing Damage from ranged attacks.
 
 **Improvement:** If the Battle-Brother is rank 4 or more, the bonus to resist Fear and Cohesion Damage increases to +20, and the additional Toughness Bonus increases to +4.
 

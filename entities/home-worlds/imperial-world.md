@@ -41,7 +41,7 @@ Dark Heresy background packages that require this home world: [Kasballica “Nob
 
 **Starting wounds:** 1d5+8 (p. 29).
 
-**Fate points:** roll 1d10: 1–8 gives 2, 9–10 gives 3 (p. 29).
+**[Fate points](../rules/fate-points.md):** roll 1d10: 1–8 gives 2, 9–10 gives 3 (p. 29).
 
 **Random home world:** 46–90 on d100 (p. 14).
 

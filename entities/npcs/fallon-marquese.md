@@ -3,7 +3,7 @@ title: "Fallon Marquese"
 slug: fallon-marquese
 type: npc
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [rt]
 tags: [npc, heretics-and-cultists, line-rt]
 sources:
@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 12
 
-**Fate Points:** 2
+**[Fate Points](../rules/fate-points.md#using-fate-points-rt):** 2
 
 **Skills:** [Awareness](../skills/awareness-skill.md) (Per) +10, [Barter](../skills/barter-skill.md) (Fel), [Blather](../skills/blather-skill.md) (Fel), [Carouse](../skills/carouse-skill.md) (T), [Climb](../skills/climb-skill.md) (S), [Common Lore](../skills/common-lore-skill.md) (Imperium, Koronus Expanse) (Int), [Concealment](../skills/concealment-skill.md) (Ag), [Deceive](../skills/deceive-skill.md) (Fel) +20, [Dodge](../skills/dodge-skill.md) (Ag), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Heresy, Mutants, Chaos Reavers) (Int), [Inquiry](../skills/inquiry-skill.md) (Fel) +10, [Scrutiny](../skills/scrutiny-skill.md) (Per) +10, [Search](../skills/search-skill.md) (Per) +20, [Security](../skills/security-skill.md) (Ag), [Shadowing](../skills/shadowing-skill.md) (Ag), [Silent Move](../skills/silent-move-skill.md) (Ag) +20, [Survival](../skills/survival-skill.md) (Int), [Tech-use](../skills/tech-use-skill.md) (Int), [Tracking](../skills/tracking-skill.md) (Int) +10
 

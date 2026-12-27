@@ -3,7 +3,7 @@ title: "Euryale Ceto"
 slug: euryale-ceto
 type: npc
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [rt]
 tags: [npc, heretics-and-cultists, line-rt]
 sources:
@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 26
 
-**Fate Points:** 3
+**[Fate Points](../rules/fate-points.md#using-fate-points-rt):** 3
 
 **Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Ciphers](../skills/ciphers-skill.md) (Occult) (Int), [Common Lore](../skills/common-lore-skill.md) (Imperium, Koronus Expanse) (Int), [Command](../skills/command-skill.md) (Fel), [Contortionist](../skills/contortionist-skill.md) (Ag) +20, [Deceive](../skills/deceive-skill.md) (Fel), [Dodge](../skills/dodge-skill.md) (Ag) +20, [Forbidden Lore](../skills/forbidden-lore-skill.md) (Cults, Daemonology, Heresy, Psykers, The Warp, Chaos) (Int), [Intimidate](../skills/intimidate-skill.md) (S) +20, [Invocation](../skills/invocation-skill.md) (WP) +20, [Psyniscience](../skills/psyniscience-skill.md) (Per), [Scholastic Lore](../skills/scholastic-lore-skill.md) (Occult) (Int), [Secret Tongue](../skills/secret-tongue-skill.md) (Chaos Reavers) (Int), [Speak Language](../skills/speak-language-skill.md) (Low Gothic, High Gothic) (Int)
 

@@ -3,7 +3,7 @@ title: "The Stuff of Nightmares"
 slug: the-stuff-of-nightmares
 type: trait
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-27
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [trait, creature-trait, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -31,7 +31,7 @@ aliases: ["Stuff of Nightmares"]
 
 ## Rules text
 
-Some warp entities are so terribly powerful that their will perpetuating their bodies in our reality is almost impossible to break or disrupt. Such entities are completely immune to the effects of poisons, diseases, the need to breathe, most environmental hazards, Blood Loss, Stunning and any Critical result other than one that would destroy them outright, unless caused by a Psychic Power, force weapon or holy attack.
+Some warp entities are so terribly powerful that their will perpetuating their bodies in our reality is almost impossible to break or disrupt. Such entities are completely immune to the effects of poisons, diseases, the need to breathe, most environmental hazards, [Blood Loss](../rules/injury-and-healing.md), Stunning and any Critical result other than one that would destroy them outright, unless caused by a Psychic Power, force weapon or holy attack.
 
 _Source: DH1 Core Rulebook, p. 333_
 

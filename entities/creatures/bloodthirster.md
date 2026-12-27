@@ -3,7 +3,7 @@ title: "Bloodthirster"
 slug: bloodthirster
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dw, bc, dh2]
 tags: [creature, daemons-of-khorne, line-dw, line-bc, line-dh2]
 sources:
@@ -83,7 +83,7 @@ To date, no solid, verifiable accounts have been found that confirm the manifest
 
 Bloodthirsters are such horrific adversaries that they should only be used against a Kill-team truly ready to face one. This is not simply a matter of the power level of the Battle-Brothers, but of relative rarity. A Bloodthirster should only be encountered at the climax of a campaign, and only after the Battle-Brothers and faced and overcome every other servant of the Blood God. To make things even more dramatic, the Greater Daemon could be fielded as part of a huge, climactic battle and its minions given the Fanatical Devotion or Spawn Horde Trait (see page 136). While entire regiments of Imperial troops might be taking part in this grand battle, ultimate victory or defeat should rest with the Kill-team, and the fate of worlds should be held in their hands. If they defeat the Bloodthirster, its legions will be banished and the world saved. If they do not, they may never live to see the planet transformed into a Daemon World of Chaos.
 
-All Khornate daemons who can see the Bloodthirster gain the Blademaster Talent and Brutal Charge Trait, if they do not already have them. Servant of Slaughter: All Critical Effects involving gore or blood (such as requiring an Agility Test not to fall over) do not apply to creatures of Khorne. Supreme Warrior: When using the All Out Attack Action, Bloodthirsters may make a single melee attack that may not be dodged or parried. A Bloodthirster may perform this attack a number of times per combat equal to his Intelligence Bonus (normally 4).
+All Khornate daemons who can see the Bloodthirster gain the Blademaster Talent and Brutal Charge Trait, if they do not already have them. Servant of Slaughter: All Critical Effects involving gore or blood (such as requiring an Agility Test not to fall over) do not apply to creatures of Khorne. Supreme Warrior: When using the [All Out Attack](../rules/combat-actions.md) Action, Bloodthirsters may make a single melee attack that may not be dodged or parried. A Bloodthirster may perform this attack a number of times per combat equal to his Intelligence Bonus (normally 4).
 
 I have witnessed the aftermath of a battle in which a Bloodthirster was said to have taken part, long before my service in the Deathwatch. While serving with the Death Spectres on the lost world of New Muin, my company received pleas for aid from the local defence forces and made haste to intervene. We were too late, for upon making planetfall we found only a plain of blood-soaked bones so vast it stretched from horizon to horizon. Not a single living soul walked the surface, every one having been offered up to the Blood God. Being gifted of the psyker’s art, I could hear their screams upon the ether, countless millions calling out for deliverance that would never come. In truth, I know that a single company could not have altered the fate of New Muin and an attempt to have done so would have been a grave waste. Yet, those screams still come to me, upon the field of battle when the stink of blood is in the air and cries of rage come unbidden to men’s lips…
 

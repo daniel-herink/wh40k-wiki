@@ -51,7 +51,7 @@ Every Regiment Type Doctrine, and several other Doctrines, provides additional e
 
 ## Favoured Weapons
 
-Each regiment has weapons that its members prefer to wield, or have a natural aptitude for. Each regiment may choose one Basic Weapon and one Heavy Weapon to be their Favoured Weapons, these weapons must be Very Rare or more available. Members of this Regiment gain a +10 bonus on all Logistics Tests to obtain those weapons and ammunition for them.
+Each regiment has weapons that its members prefer to wield, or have a natural aptitude for. Each regiment may choose one Basic Weapon and one Heavy Weapon to be their Favoured Weapons, these weapons must be Very Rare or more available. Members of this Regiment gain a +10 bonus on all [Logistics Tests](../rules/logistics.md#the-logistics-test-ow) to obtain those weapons and ammunition for them.
 
 ## Additional Equipment
 

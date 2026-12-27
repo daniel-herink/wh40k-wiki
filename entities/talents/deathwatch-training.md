@@ -3,7 +3,7 @@ title: "Deathwatch Training"
 slug: deathwatch-training
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-27
 lines: [dw]
 tags: [talent, line-dw]
 sources:
@@ -20,6 +20,6 @@ sources:
 
 ## Rules text
 
-All Deathwatch Space Marines automatically confirm any Righteous Fury results (see page 245) against alien enemies without needing to re-roll the Ballistic Skill Test or Weapon Skill Test.
+All Deathwatch Space Marines automatically confirm any [Righteous Fury](../rules/attacks.md#righteous-fury-dw) results (see page 245) against alien enemies without needing to re-roll the Ballistic Skill Test or Weapon Skill Test.
 
 _Source: DW Core Rulebook, p. 116_

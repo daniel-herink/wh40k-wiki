@@ -21,9 +21,9 @@ The printed rules of the wiki stay as they are; the corrections stand on the pag
 
 | Game line | Document | Entries | Quoted on other pages |
 |---|---|---|---|
-| [Dark Heresy (1st ed.)](errata-dh1.md) | DH1 Errata v3.0 | 256 | 222 |
-| [Rogue Trader](errata-rt.md) | RT Living Errata v1.4 | 169 | 101 |
-| [Deathwatch](errata-dw.md) | DW Living Errata v1.1 | 133 | 93 |
-| [Black Crusade](errata-bc.md) | BC Errata | 74 | 48 |
-| [Only War](errata-ow.md) | OW Living Errata v1.0 | 41 | 35 |
-| [Dark Heresy (2nd ed.)](errata-dh2.md) | DH2 Errata and FAQ v1.2 | 148 | 125 |
+| [Dark Heresy (1st ed.)](errata-dh1.md) | DH1 Errata v3.0 | 256 | 240 |
+| [Rogue Trader](errata-rt.md) | RT Living Errata v1.4 | 169 | 116 |
+| [Deathwatch](errata-dw.md) | DW Living Errata v1.1 | 133 | 112 |
+| [Black Crusade](errata-bc.md) | BC Errata | 74 | 60 |
+| [Only War](errata-ow.md) | OW Living Errata v1.0 | 41 | 40 |
+| [Dark Heresy (2nd ed.)](errata-dh2.md) | DH2 Errata and FAQ v1.2 | 148 | 143 |

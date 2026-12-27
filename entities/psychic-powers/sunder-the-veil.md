@@ -3,7 +3,7 @@ title: "Sunder the Veil"
 slug: sunder-the-veil
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [bc]
 tags: [psychic-power, exalted-powers, line-bc]
 sources:
@@ -31,6 +31,6 @@ Discipline: [Exalted Powers](../psychic-disciplines/exalted-powers.md)
 
 The veil between reality and the warp is breached, allowing daemons to pour through and wreak havoc upon the material universe for a brief time. To be able to tear open the veil with a thought is considered by many sorcerers to be the pinnacle of arcane might. The Sorcerer creates an area of the listed radius, within which the barrier between warpspace and reality is broken. Within this area, all psychic powers must be used at the Push power level, and +20 is added to all rolls on the [Psychic Phenomena](../psychic-rules/psychic-phenomena.md#psychic-phenomena-table-bc) table. Further, for every Degree of Success on the [Focus Power Test](../psychic-rules/using-psychic-powers.md), a single lesser daemon of the Sorcerer’s choice will manifest within the area, each remaining for a number of rounds equal to the Sorcerer’s Psy Rating before it vanishes back into the warp. This power may not be re-used until its effects have ended.
 
-Also known as: The Calling, Summoning the Horde.
+Also known as: The Calling, Summoning the [Horde](../rules/hordes.md#hordes-bc).
 
 _Source: BC Core Rulebook, p. 222_

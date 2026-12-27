@@ -49,7 +49,7 @@ The Assault Marine may add 20 metres the movement rate of his Jump Pack with a s
 
 #### Wrathful Descent
 
-When making a Charge against a Horde, the Assault Marine may inflict an additional 1d10 damage to the Horde’s Magnitude after a successful melee attack. This ability only functions when in Squad Mode.
+When making a Charge against a [Horde](../rules/hordes.md#hordes-dw), the Assault Marine may inflict an additional 1d10 damage to the Horde’s Magnitude after a successful melee attack. This ability only functions when in Squad Mode.
 
 _Source: DW Core Rulebook, p. 74_
 

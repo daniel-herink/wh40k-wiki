@@ -3,7 +3,7 @@ title: "Sentry (OW)"
 slug: sentry-ow
 type: ow-speciality
 created: 2026-12-24
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [ow]
 tags: [speciality, advanced, line-ow]
 sources:
@@ -29,7 +29,7 @@ Only War [advanced speciality](specialities.md).
 
 ## Comrade advances
 
-These are the Advances that the Sentry can purchase to enhance the abilities of his Comrade.
+These are the Advances that the Sentry can purchase to enhance the abilities of his [Comrade](../rules/comrades.md#comrades-in-combat-ow).
 
 ### Unblinking Watcher
 
@@ -37,7 +37,7 @@ These are the Advances that the Sentry can purchase to enhance the abilities of 
 
 **Cost:** 400 xp
 
-As long as the Sentry’s Comrade is within Cohesion, the Sentry’s Overwatch and Suppressing Fire Actions cover a 90-degree arc to front of the him, instead of the usual 45-degree arc (see Overwatch on page 247 and Suppressing Fire on page 248 of the Only War Core Rulebook).
+As long as the Sentry’s Comrade is within Cohesion, the Sentry’s [Overwatch](../rules/combat-actions.md#combat-actions-table-ow) and Suppressing Fire Actions cover a 90-degree arc to front of the him, instead of the usual 45-degree arc (see Overwatch on page 247 and Suppressing Fire on page 248 of the Only War Core Rulebook).
 
 ### Hammering Storm
 

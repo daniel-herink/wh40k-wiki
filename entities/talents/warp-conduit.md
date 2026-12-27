@@ -3,7 +3,7 @@ title: "Warp Conduit"
 slug: warp-conduit
 type: talent
 created: 2026-12-22
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [rt, dw, bc, ow, dh2]
 tags: [talent, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -46,7 +46,7 @@ _Source: BC Core Rulebook, p. 134_
 
 ### Only War
 
-The sheer power of the character’s mind allows the character to channel vast amounts of Warp Energy when he chooses. When Pushing (see page 223), the character may spend one Fate Point to add 1d5 to his Psy Rating when determining the final effects of the psychic power he is manifesting. Channelling such vast amounts of power, however, is dangerous and he must add +30 to any resultant [Psychic Phenomenon](../psychic-rules/psychic-phenomena.md) rolls.
+The sheer power of the character’s mind allows the character to channel vast amounts of Warp Energy when he chooses. When Pushing (see page 223), the character may spend one [Fate Point](../rules/fate-points.md) to add 1d5 to his Psy Rating when determining the final effects of the psychic power he is manifesting. Channelling such vast amounts of power, however, is dangerous and he must add +30 to any resultant [Psychic Phenomenon](../psychic-rules/psychic-phenomena.md) rolls.
 
 _Source: OW Core Rulebook, p. 154_
 

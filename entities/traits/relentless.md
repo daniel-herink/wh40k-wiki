@@ -3,7 +3,7 @@ title: "Relentless"
 slug: relentless
 type: trait
 created: 2026-12-22
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dw]
 tags: [trait, horde-trait, line-dw]
 sources:
@@ -13,7 +13,7 @@ sources:
 
 # Relentless
 
-Applies to: Hordes.
+Applies to: [Hordes](../rules/hordes.md#hordes-dw).
 
 ## Sources
 

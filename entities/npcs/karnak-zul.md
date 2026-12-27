@@ -3,7 +3,7 @@ title: "Karnak Zul"
 slug: karnak-zul
 type: npc
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [bc]
 tags: [npc, chaos-space-marines, line-bc]
 sources:
@@ -20,7 +20,7 @@ sources:
 |---|---|---|---|---|---|---|---|---|
 | 25 | 25 | 20 | 20 | 30 | 40 | 40 | 50 | 45 |
 
-**Infamy:** 25
+**[Infamy](../rules/infamy.md#infamy-bc):** 25
 
 **Movement:** 3/6/9/18
 

@@ -41,7 +41,7 @@ sources:
 
 **Gear:** 2 Bolt pistol clips, 2 clips Tempest bolt shells, 2 clips Amputator shells, red-dot laser sight and fire selector on bolt pistol (weight included with pistol), Astartes power armour
 
-**Fate Points:** 3
+**[Fate Points](../rules/fate-points.md#using-fate-points-dh2):** 3
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
@@ -62,7 +62,7 @@ _Source: DH2 Core Rulebook, p. 298_
 
 ## Description
 
-**Influence Minimum:** 55
+**[Influence](../rules/influence-and-subtlety.md#influence-dh2) Minimum:** 55
 
 **Influence Cost:** 7
 

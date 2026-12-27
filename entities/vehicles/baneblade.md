@@ -3,7 +3,7 @@ title: "Baneblade"
 slug: baneblade
 type: vehicle
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [ow]
 tags: [vehicle, imperial-guard, line-ow]
 sources:
@@ -55,7 +55,7 @@ sources:
 
 ### Special rules
 
-Baneblades have weapon mountings across their entire hull. To further clarify the weapons listed above, each of the Turret-mounted lascannons are located on top of the Sponson-mounted twin-linked heavy bolters, and the Turretmounted twin-linked heavy bolter is mounted far forward on the Baneblade’s hull, to the right of the demolisher cannon. Remember that whilst turrets have a 360-degree Fire Arc, the vehicle itself blocks this and limits the smaller turrets’ Fire Arcs (especially the twin-linked heavy bolter turret). Additionally, the sophisticated machine spirits slaved to the Baneblade’s lascannons mean they can be fired at the same time and at different targets, as the vehicle’s sponsonmounted twin-linked heavy bolters by the same gunner as a Full Action. Baneblades are often used as more than just command tanks, but command and control fortresses that can coordinate the attacks of multiple vehicle squadrons at once. At the GM’s discretion, a Baneblade may be given the Improved Command and Control Vehicle Trait in place of its standard Command and Control Vehicle Trait. Additionally, the Baneblade may be given the Environmentally Sealed Vehicle Trait. If an Enginseer is part of a Baneblade’s crew, its own Damage Control systems are enhanced. In these instances, the vehicle’s Reinforced Armour Vehicle Trait counts against Righteous Fury rolls and all Tests to put out fires gain a +20 bonus.
+Baneblades have weapon mountings across their entire hull. To further clarify the weapons listed above, each of the Turret-mounted lascannons are located on top of the Sponson-mounted twin-linked heavy bolters, and the Turretmounted twin-linked heavy bolter is mounted far forward on the Baneblade’s hull, to the right of the demolisher cannon. Remember that whilst turrets have a 360-degree Fire Arc, the vehicle itself blocks this and limits the smaller turrets’ Fire Arcs (especially the twin-linked heavy bolter turret). Additionally, the sophisticated machine spirits slaved to the Baneblade’s lascannons mean they can be fired at the same time and at different targets, as the vehicle’s sponsonmounted twin-linked heavy bolters by the same gunner as a Full Action. Baneblades are often used as more than just command tanks, but command and control fortresses that can coordinate the attacks of multiple vehicle squadrons at once. At the GM’s discretion, a Baneblade may be given the Improved Command and Control Vehicle Trait in place of its standard Command and Control Vehicle Trait. Additionally, the Baneblade may be given the Environmentally Sealed Vehicle Trait. If an Enginseer is part of a Baneblade’s crew, its own Damage Control systems are enhanced. In these instances, the vehicle’s Reinforced Armour Vehicle Trait counts against [Righteous Fury](../rules/attacks.md#righteous-fury-ow) rolls and all Tests to put out fires gain a +20 bonus.
 
 ## Description
 

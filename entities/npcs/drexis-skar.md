@@ -3,7 +3,7 @@ title: "Drexis Skar"
 slug: drexis-skar
 type: npc
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [rt]
 tags: [npc, heretics-and-cultists, line-rt]
 sources:
@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 18
 
-**Fate Points:** 3
+**[Fate Points](../rules/fate-points.md#using-fate-points-rt):** 3
 
 **Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Charm](../skills/charm-skill.md) (Fel), [Barter](../skills/barter-skill.md) (Fel), [Blather](../skills/blather-skill.md) (Fel) +20, [Carouse](../skills/carouse-skill.md) (T) +10, [Command](../skills/command-skill.md) (Fel), [Common Lore](../skills/common-lore-skill.md) (Imperium, Imperial Navy, Merchant, Underworld) (Int), [Concealment](../skills/concealment-skill.md) (Ag), [Deceive](../skills/deceive-skill.md) (Fel) +20, [Dodge](../skills/dodge-skill.md) (Ag), [Intimidate](../skills/intimidate-skill.md) (S) +10, [Forbidden Lore](../skills/forbidden-lore-skill.md) (Chaos, Daemonology, Heresy, Pirates) (Int), Imterrogation (Fel), [Inquiry](../skills/inquiry-skill.md) (Fel) +10, [Navigation](../skills/navigation-skill.md) (Stellar) (Int) +10, [Pilot](../skills/pilot-skill.md) (Spacecraft) (Ag) +20, [Tech-Use](../skills/tech-use-skill.md) (Int), [Speak Language](../skills/speak-language-skill.md) (Low Gothic, Void Cant) (Int)
 

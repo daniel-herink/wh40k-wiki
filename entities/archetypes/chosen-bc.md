@@ -32,7 +32,7 @@ Black Crusade [archetype](archetypes.md).
 
 ### Cold Killer
 
-Chosen are masters of conflict and combat, and few are better at crippling or killing their opponent. When a Chosen inflicts Zealous Hatred on a target, he may choose to reroll the Crit Result. The second result stands.
+Chosen are masters of conflict and combat, and few are better at crippling or killing their opponent. When a Chosen inflicts [Zealous Hatred](../rules/attacks.md#zealous-hatred-bc) on a target, he may choose to reroll the Crit Result. The second result stands.
 
 _Source: BC Core Rulebook, p. 57–58_
 

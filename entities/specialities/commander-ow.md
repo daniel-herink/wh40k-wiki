@@ -30,7 +30,7 @@ Only War [advanced speciality](specialities.md).
 
 ## Comrade advances
 
-These are the Advances that the Commander can purchase to enhance the abilities of his Comrade.
+These are the Advances that the Commander can purchase to enhance the abilities of his [Comrade](../rules/comrades.md#comrades-in-combat-ow).
 
 ### Born Leader
 
@@ -54,7 +54,7 @@ The Commander assigns any number of his Comrades to assist any number of Player 
 
 **Cost:** 500 xp
 
-As part of this order, the Commander must make a Challenging (+0) [Command](../skills/command-skill.md) Test. If he succeeds, Comrades scurry to pull makeshift fortifications into place by moving kit packs, sandbags, ration crates, or any other available resources. Until they leave the fortified position, each Player Character gains 2 additional APs of cover and a +10 bonus to Tests to resist the effects of Pinning for each Comrade he has in Cohesion and his Comrades count as benefitting from the Take Cover! Order (see page 271 of the Only War Core Rulebook).
+As part of this order, the Commander must make a Challenging (+0) [Command](../skills/command-skill.md) Test. If he succeeds, Comrades scurry to pull makeshift fortifications into place by moving kit packs, sandbags, ration crates, or any other available resources. Until they leave the fortified position, each Player Character gains 2 additional APs of cover and a +10 bonus to Tests to resist the effects of [Pinning](../rules/combat-circumstances.md#pinning-ow) for each Comrade he has in Cohesion and his Comrades count as benefitting from the Take Cover! Order (see page 271 of the Only War Core Rulebook).
 
 ### Flank Them!
 

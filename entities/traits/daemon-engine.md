@@ -3,7 +3,7 @@ title: "Daemon Engine"
 slug: daemon-engine
 type: trait
 created: 2026-12-22
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [rt, bc]
 tags: [trait, daemon-engine-trait, line-rt, line-bc]
 sources:
@@ -42,13 +42,13 @@ Same text in: BC Tome of Excess, p. 87.
 
 The creature is a hybrid of Daemon and machine, fusing technology and sorcery in a way that is seamless and horrifying, providing incredible protection against virtually all weaponry.
 
-The Daemon Engine gains the From Beyond and The Stuff of Nightmares Traits and is therefore immune to Fear, Pinning, Stunning, Insanity, Poison, Disease, and Psychic Powers that affect the mind. In addition, a Daemon Engine increases its Toughness Bonus by an amount equal to the number in parentheses. Psychic Powers and weapons with the Blessed, [Force](../qualities/force-quality.md), or [Sanctified](../qualities/sanctified-quality.md) Quality ignore this additional Toughness Bonus.
+The Daemon Engine gains the From Beyond and The Stuff of Nightmares Traits and is therefore immune to Fear, [Pinning](../rules/combat-circumstances.md), Stunning, Insanity, Poison, Disease, and Psychic Powers that affect the mind. In addition, a Daemon Engine increases its Toughness Bonus by an amount equal to the number in parentheses. Psychic Powers and weapons with the Blessed, [Force](../qualities/force-quality.md), or [Sanctified](../qualities/sanctified-quality.md) Quality ignore this additional Toughness Bonus.
 
 _Source: BC Tome of Decay, p. 52_
 
 ### Black Crusade – Tome of Fate
 
-The creature is a hybrid of daemon and machine, fusing technology and sorcery in a way that is both seamless and horrifying. The visual impact of these entities strikes fear into friend and foe alike and provides it additional protection against standard armaments. The daemon engine has the combined effects of From Beyond and The Stuff of Nightmares and is therefore immune to Fear, Pinning, Stunning, Insanity, Poison, and Disease. It cannot be controlled by Psychic Powers that affect the mind, as it is bound to the sorcerous runes holding the construct together. In addition, daemon engines gain a Toughness bonus equal to the number in parentheses, which like that for the Daemonic trait, can be negated by force weapons, holy/ sanctified weapons, or direct damage psychic powers. Warp Shroud: Much like the Void Shields of the Imperium, the Sorcerers of Q’Sal have found ways to protect their larger creations from damage. The Shroud manifests as a thin nimbus of flame around the construct and protects it from all harm save that from Blessed, Sanctified, or Force weaponry or Psychic Powers. It acts as an additional 2d10 points of armour, but can be possibly brought down when the daemon engine takes Critical Damage.
+The creature is a hybrid of daemon and machine, fusing technology and sorcery in a way that is both seamless and horrifying. The visual impact of these entities strikes fear into friend and foe alike and provides it additional protection against standard armaments. The daemon engine has the combined effects of From Beyond and The Stuff of Nightmares and is therefore immune to Fear, Pinning, Stunning, Insanity, Poison, and Disease. It cannot be controlled by Psychic Powers that affect the mind, as it is bound to the sorcerous runes holding the construct together. In addition, daemon engines gain a Toughness bonus equal to the number in parentheses, which like that for the Daemonic trait, can be negated by force weapons, holy/ sanctified weapons, or direct damage psychic powers. Warp Shroud: Much like the Void Shields of the Imperium, the Sorcerers of Q’Sal have found ways to protect their larger creations from damage. The Shroud manifests as a thin nimbus of flame around the construct and protects it from all harm save that from Blessed, Sanctified, or Force weaponry or Psychic Powers. It acts as an additional 2d10 points of armour, but can be possibly brought down when the daemon engine takes [Critical Damage](../rules/critical-damage.md).
 
 _Source: BC Tome of Fate, p. 82_
 

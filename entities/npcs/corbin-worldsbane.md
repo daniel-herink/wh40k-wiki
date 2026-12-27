@@ -3,7 +3,7 @@ title: "Corbin Worldsbane"
 slug: corbin-worldsbane
 type: npc
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [bc]
 tags: [npc, chaos-space-marines, line-bc]
 sources:
@@ -21,7 +21,7 @@ sources:
 |---|---|---|---|---|---|---|---|---|
 | 42 | 48 | 40 | 45 | 33 | 41 | 45 | 40 | 47 |
 
-**Infamy:** 15
+**[Infamy](../rules/infamy.md#infamy-bc):** 15
 
 **Movement:** 3/6/9/12
 

@@ -3,7 +3,7 @@ title: "Blood Wraith"
 slug: blood-wraith
 type: creature
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dh1]
 tags: [creature, daemons-unaligned, line-dh1]
 sources:
@@ -68,7 +68,7 @@ _Includes Strength Bonus._
 
 **Mask of Lies:** The Blood Wraith may sustain a humanseeming form, suppressing its Daemonic Presence and Fear Rating. However, when it attacks its eyes become swollen, bloody orbs and its flesh pales as the horror of what lurks within its skin radiates forth.
 
-**Murderous:** All Critical Wounds inflicted by a Blood Wraith in combat are increased by +3, and its attacks may inflict Righteous Fury.
+**Murderous:** All Critical Wounds inflicted by a Blood Wraith in combat are increased by +3, and its attacks may inflict [Righteous Fury](../rules/attacks.md#righteous-fury-dh1).
 
 **Unhallowed:** The Blood Wraith suffers double Damage from Holy and Blessed weapons and effects.
 

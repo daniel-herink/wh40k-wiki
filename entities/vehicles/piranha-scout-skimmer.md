@@ -3,7 +3,7 @@ title: "Piranha Scout Skimmer"
 slug: piranha-scout-skimmer
 type: vehicle
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dw]
 tags: [vehicle, tau-empire, line-dw]
 sources:
@@ -43,7 +43,7 @@ sources:
 
 **Skimmer:** This vehicle hovers over the battlefield, allowing it to ignore terrain that might otherwise hamper movement. If it ever becomes completely immobilised due to damage, count the vehicle as destroyed instead as it crashes into the ground.
 
-**Open-topped:** Enemies may target the crew and passengers of the vehicle by using a Called Shot Attack Action.
+**Open-topped:** Enemies may target the crew and passengers of the vehicle by using a [Called Shot](../rules/combat-actions.md#combat-actions-table-dw) Attack Action.
 
 ## Description
 

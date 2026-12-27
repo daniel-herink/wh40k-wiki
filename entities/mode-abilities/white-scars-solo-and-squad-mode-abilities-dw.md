@@ -3,7 +3,7 @@ title: "White Scars Solo and Squad Mode Abilities (DW)"
 slug: white-scars-solo-and-squad-mode-abilities-dw
 type: mode-abilities
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dw]
 tags: [solo-mode, squad-mode, chapter, line-dw]
 sources:
@@ -48,7 +48,7 @@ _Source: DW First Founding, p. 33_
 
 ### Sudden Withdrawal
 
-The White Scars are quick to withdraw their forces, their sudden attacks typically followed by an equally sudden disappearance as the Battle-Brothers retreat to prepare for another attack elsewhere. The Battle-Brother may call for a Sudden Withdrawal, nominating either himself or another member of the Kill-Team within Support Range to perform a Suppressing Fire Action. Once this action is complete, all remaining members of the Kill-Team within Support Range may immediately move up to twice their Agility Bonus away from the enemy, just as if they had made a Full Move Action.
+The White Scars are quick to withdraw their forces, their sudden attacks typically followed by an equally sudden disappearance as the Battle-Brothers retreat to prepare for another attack elsewhere. The Battle-Brother may call for a Sudden Withdrawal, nominating either himself or another member of the Kill-Team within Support Range to perform a [Suppressing Fire](../rules/combat-actions.md#combat-actions-table-dw) Action. Once this action is complete, all remaining members of the Kill-Team within Support Range may immediately move up to twice their Agility Bonus away from the enemy, just as if they had made a Full Move Action.
 
 **Improvements:** If the Battle-Brother is Rank 5 or more, he may call for a Sudden Withdrawal as a Half Action instead of a Full Action.
 

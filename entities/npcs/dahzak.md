@@ -3,7 +3,7 @@ title: "Dahzak"
 slug: dahzak
 type: npc
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dw]
 tags: [npc, heretics-and-cultists, line-dw]
 sources:
@@ -57,7 +57,7 @@ Dahzak’s psychic powers are tainted sorcery with similar effects to the Librar
 |---|---|---|
 | Half Action | 50m x PR | No |
 
-The Sorcerer hurls a roiling ball of coruscating energy at the target. This blast is formed of the raw magic of primal Chaos, and its touch brings rapid mutation and death. Victims of the Bolt of Change are torn apart as their bodies rebel against the blasphemous energies that warp them. The bolt does 1d10 x Psy Rating E damage. Additionally, a victim of the Bolt of Change must pass a Challenging (+0) Willpower Test. Failure by 5 degrees or more indicates that the victim is either violently torn apart by the uncontrolled power or mutated into a mewling spawn of Chaos that rapidly expires. (In either case, the victim instantly dies unless he burns a Fate Point, which also prevents mutation in the case of a Battle-Brother.) If the victim passes the Test, or fails by less than 5 degrees, there is no additional effect.
+The Sorcerer hurls a roiling ball of coruscating energy at the target. This blast is formed of the raw magic of primal Chaos, and its touch brings rapid mutation and death. Victims of the Bolt of Change are torn apart as their bodies rebel against the blasphemous energies that warp them. The bolt does 1d10 x Psy Rating E damage. Additionally, a victim of the Bolt of Change must pass a Challenging (+0) Willpower Test. Failure by 5 degrees or more indicates that the victim is either violently torn apart by the uncontrolled power or mutated into a mewling spawn of Chaos that rapidly expires. (In either case, the victim instantly dies unless he burns a [Fate Point](../rules/fate-points.md#using-fate-points-dw), which also prevents mutation in the case of a Battle-Brother.) If the victim passes the Test, or fails by less than 5 degrees, there is no additional effect.
 
 Power page: [Bolt of change](../psychic-powers/bolt-of-change.md)
 

@@ -3,7 +3,7 @@ title: "Reinforced Armour"
 slug: reinforced-armour
 type: trait
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-27
 lines: [ow, dh2]
 tags: [trait, vehicle-trait, line-ow, line-dh2]
 sources:
@@ -24,7 +24,7 @@ Applies to: vehicles.
 
 ## Rules text
 
-The vehicle’s armour and vital locations have been internally reinforced with additional layers or ceramite and adamantine. Vehicles with the Reinforced Armour Vehicle Trait that receive Critical Damage halve the total (rounding up) and then apply the result. This ability does not affect rolls on the Vehicle Critical Hit Charts caused by Righteous Fury.
+The vehicle’s armour and vital locations have been internally reinforced with additional layers or ceramite and adamantine. Vehicles with the Reinforced Armour Vehicle Trait that receive [Critical Damage](../rules/critical-damage.md) halve the total (rounding up) and then apply the result. This ability does not affect rolls on the Vehicle Critical Hit Charts caused by [Righteous Fury](../rules/attacks.md).
 
 _Source: OW Core Rulebook, p. 215_
 

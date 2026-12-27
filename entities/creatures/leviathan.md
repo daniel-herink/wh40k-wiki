@@ -3,7 +3,7 @@ title: "Leviathan"
 slug: leviathan
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [bc]
 tags: [creature, beasts-and-monsters, line-bc]
 sources:
@@ -21,7 +21,7 @@ sources:
 |---|---|---|---|---|---|---|---|---|
 | 40 | — | 64 (12) | 72 (13) | 52 | 51 | 56 | 38 | — |
 
-**Infamy:** 45
+**[Infamy](../rules/infamy.md#infamy-bc):** 45
 
 **Movement:** 11/22/33/66
 

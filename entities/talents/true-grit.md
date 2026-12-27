@@ -33,7 +33,7 @@ sources:
 
 ## Rules text
 
-You are able to shrug off wounds that would fell lesser men. Whenever you suffer Critical Damage, halve the result (rounding up).
+You are able to shrug off wounds that would fell lesser men. Whenever you suffer [Critical Damage](../rules/critical-damage.md), halve the result (rounding up).
 
 **Example:**
 

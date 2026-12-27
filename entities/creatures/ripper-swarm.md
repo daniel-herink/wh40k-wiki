@@ -3,7 +3,7 @@ title: "Ripper Swarm"
 slug: ripper-swarm
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dw]
 tags: [creature, tyranids, line-dw]
 sources:
@@ -46,7 +46,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Traits:** [Burrower](../traits/burrower.md) (1), [Crawler](../traits/crawler.md), [Dark Sight](../traits/dark-sight.md), [Improved Natural Weapons](../traits/improved-natural-weapons.md) (Mandibles), [Instinctive Behaviour](../traits/instinctive-behaviour.md) (Feed), [Natural Armour](../traits/natural-armour.md) (Exoskeleton), [Size](../traits/size.md) (Puny), [Tyranid](../traits/tyranid.md)
 
-**Armour:** Exoskeleton (All 2, Horde 2)
+**Armour:** Exoskeleton (All 2, [Horde](../rules/hordes.md#hordes-dw) 2)
 
 **Threat Rating:** Troop
 

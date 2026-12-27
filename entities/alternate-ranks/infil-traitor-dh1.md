@@ -3,7 +3,7 @@ title: "Infil-traitor (DH1)"
 slug: infil-traitor-dh1
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dh1]
 tags: [alternate-rank, line-dh1]
 sources:
@@ -31,7 +31,7 @@ The first criteria for a character to become an Infil-traitor is to run afoul, i
 
 ## Flawed conditioning
 
-The mental conditioning and mimetic programming that makes an Infil-traitor is far from perfect, and if he is subjected to sufficiently powerful trauma, his mind can shatter or regress and the conditioning unravel. If an Infil-traitor fails a Fear Test by more than three degrees, suffers mental trauma, suffers Critical Damage, a psychic attack on his mind, or is called on to perform a self-destructive act by his programming, this conditioning may break down. If any of these factors occur, the Infil-traitor may try and pass a Hard (–20) Willpower Test to break free of the conditioning. If successful, the Infil-Traitor falls catatonic for 1d5 hours (or until roused by medical attention), after which time he is free of the conditioning and this Trait. If he fails, the conditioning holds and he suffers 1d5 Insanity Points. Alternatively, the character may spend 200 xp to automatically pass the Willpower Test.
+The mental conditioning and mimetic programming that makes an Infil-traitor is far from perfect, and if he is subjected to sufficiently powerful trauma, his mind can shatter or regress and the conditioning unravel. If an Infil-traitor fails a Fear Test by more than three degrees, suffers mental trauma, suffers [Critical Damage](../rules/critical-damage.md), a psychic attack on his mind, or is called on to perform a self-destructive act by his programming, this conditioning may break down. If any of these factors occur, the Infil-traitor may try and pass a Hard (–20) Willpower Test to break free of the conditioning. If successful, the Infil-Traitor falls catatonic for 1d5 hours (or until roused by medical attention), after which time he is free of the conditioning and this Trait. If he fails, the conditioning holds and he suffers 1d5 Insanity Points. Alternatively, the character may spend 200 xp to automatically pass the Willpower Test.
 
 ## Warning
 

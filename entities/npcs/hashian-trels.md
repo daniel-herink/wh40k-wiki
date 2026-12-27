@@ -3,7 +3,7 @@ title: "Hashian Trels"
 slug: hashian-trels
 type: npc
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dh2]
 tags: [npc, outlaws-and-renegades, line-dh2]
 sources:
@@ -46,7 +46,7 @@ sources:
 
 ### Special rules
 
-**Everything for Everyone:** Should an Acolyte succeed in a [Commerce](../skills/commerce-skill.md) test with Trels in order to obtain an item (see “The Emperor Provides” on page 143 of the Dark Heresy Core Rulebook), he gains a +20 bonus on his Requisition test rather than the standard +10 bonus. The GM should make the final determination as to what items Trels has on hand, however, and their Availability.
+**Everything for Everyone:** Should an Acolyte succeed in a [Commerce](../skills/commerce-skill.md) test with Trels in order to obtain an item (see “The Emperor Provides” on page 143 of the Dark Heresy Core Rulebook), he gains a +20 bonus on his [Requisition test](../rules/requisition.md#the-requisition-test-dh2) rather than the standard +10 bonus. The GM should make the final determination as to what items Trels has on hand, however, and their Availability.
 
 _Source: DH2 Forgotten Gods, p. 48_
 

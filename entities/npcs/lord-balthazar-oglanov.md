@@ -3,7 +3,7 @@ title: "Lord Balthazar Oglanov"
 slug: lord-balthazar-oglanov
 type: npc
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [bc]
 tags: [npc, outlaws-and-renegades, line-bc]
 sources:
@@ -21,7 +21,7 @@ sources:
 |---|---|---|---|---|---|---|---|---|
 | 48 | 44 | 40 | 35 | 50 | 30 | 36 | 30 | 60 |
 
-**Infamy:** 31
+**[Infamy](../rules/infamy.md#infamy-bc):** 31
 
 **Movement:** 5/10/15/30
 

@@ -3,7 +3,7 @@ title: "Famulous Prot\u00e9g\u00e9"
 slug: famulous-protege
 type: home-world
 created: 2026-12-24
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dh1]
 tags: [home-world, line-dh1]
 sources:
@@ -29,7 +29,7 @@ sources:
 
 **Starting wounds:** You begin play with d5+8 Wounds.
 
-**Fate points:** Roll 1d10 to determine your starting Fate Points. On a 1-3, you begin with 1 Fate Point; on a 4-9, you begin with 2 Fate Points; on a 10 you begin with 3 Fate Points.
+**[Fate points](../rules/fate-points.md#using-fate-points-dh1):** Roll 1d10 to determine your starting Fate Points. On a 1-3, you begin with 1 Fate Point; on a 4-9, you begin with 2 Fate Points; on a 10 you begin with 3 Fate Points.
 
 **Random home world:** 95–97 on d100 (p. 49).
 

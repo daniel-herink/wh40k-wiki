@@ -3,7 +3,7 @@ title: "Erandel Voidsinger"
 slug: erandel-voidsinger
 type: npc
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dw]
 tags: [npc, eldar, line-dw]
 sources:
@@ -67,7 +67,7 @@ Erandel Voidsinger has access to the following unique psychic powers.
 |---|---|---|---|
 | Full | No | Self | No |
 
-Voidsinger calls upon her vast experience and the spirits of her ancient predecessors who reside within her spirit stones, allowing her to surpass the inconvenience known as linear time and use multiple potent psychic powers in the same moment. The Voidsinger makes a Focus Power Test; if she succeeds, she may immediately make two Focus Power Tests to activate any Psychic Powers other than Crystal Seer as Free Actions. For every two Degrees of Success she scored on the initial Focus Power Test, she may make one additional Focus Power Test to activate another Psychic Power. These additional Powers cannot be used at a PR higher than the one used for Crystal Seer. The Voidsinger gains one level of Fatigue each time she uses this power.
+Voidsinger calls upon her vast experience and the spirits of her ancient predecessors who reside within her spirit stones, allowing her to surpass the inconvenience known as linear time and use multiple potent psychic powers in the same moment. The Voidsinger makes a Focus Power Test; if she succeeds, she may immediately make two Focus Power Tests to activate any Psychic Powers other than Crystal Seer as Free Actions. For every two Degrees of Success she scored on the initial Focus Power Test, she may make one additional Focus Power Test to activate another Psychic Power. These additional Powers cannot be used at a PR higher than the one used for Crystal Seer. The Voidsinger gains one level of [Fatigue](../rules/injury-and-healing.md#fatigue-dw) each time she uses this power.
 
 Power page: [Crystal Prophet](../psychic-powers/crystal-prophet.md)
 
@@ -77,7 +77,7 @@ Power page: [Crystal Prophet](../psychic-powers/crystal-prophet.md)
 |---|---|---|---|
 | Half | Yes | 20 metres x PR | Yes |
 
-Channeling her ability to peer through the skeins of destiny and find the strings that serve her purpose, the Voidsinger changes the nature of causality itself, causing blows to find their targets and defences to fail. The Voidsinger selects a number of targets up to her PR within range and makes a Focus Power Test. As long as she sustains the Power, all attacks made against each affected target automatically hit, regardless of the results of Weapon Skill and Ballistic Skill Tests, and the target suffers a –5 penalty to Dodge and Parry, with an additional –5 penalty for each Degree of Success the Voidsinger achieved on the Focus Power Test. Any affected character may spend a Fate Point to end this effect; if he does so, he becomes immune to this Power for the remainder of the encounter.
+Channeling her ability to peer through the skeins of destiny and find the strings that serve her purpose, the Voidsinger changes the nature of causality itself, causing blows to find their targets and defences to fail. The Voidsinger selects a number of targets up to her PR within range and makes a Focus Power Test. As long as she sustains the Power, all attacks made against each affected target automatically hit, regardless of the results of Weapon Skill and Ballistic Skill Tests, and the target suffers a –5 penalty to Dodge and Parry, with an additional –5 penalty for each Degree of Success the Voidsinger achieved on the Focus Power Test. Any affected character may spend a [Fate Point](../rules/fate-points.md#using-fate-points-dw) to end this effect; if he does so, he becomes immune to this Power for the remainder of the encounter.
 
 Power page: [Decree of Doom](../psychic-powers/decree-of-doom.md)
 

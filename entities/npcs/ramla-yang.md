@@ -3,7 +3,7 @@ title: "Ramla Yang"
 slug: ramla-yang
 type: npc
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [bc]
 tags: [npc, outlaws-and-renegades, line-bc]
 sources:
@@ -20,7 +20,7 @@ sources:
 |---|---|---|---|---|---|---|---|---|
 | 50 | 38 | 50 | 50 | 40 | 35 | 45 | 50 | 30 |
 
-**Infamy:** 14
+**[Infamy](../rules/infamy.md#infamy-bc):** 14
 
 **Movement:** 4/8/12/24
 

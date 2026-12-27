@@ -3,7 +3,7 @@ title: "Phokulozortis"
 slug: phokulozortis
 type: npc
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [bc]
 tags: [npc, daemons-of-tzeentch, line-bc]
 sources:
@@ -20,7 +20,7 @@ sources:
 |---|---|---|---|---|---|---|---|---|
 | 45 | 52 | 48 | 39 (11) | 44 | 58 | 48 | 56 | 50 |
 
-**Infamy:** 23
+**[Infamy](../rules/infamy.md#infamy-bc):** 23
 
 **Movement:** 4/8/12/24
 

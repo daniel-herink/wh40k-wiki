@@ -3,7 +3,7 @@ title: "Sarvus Trask"
 slug: sarvus-trask
 type: npc
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [rt]
 tags: [npc, people-of-the-imperium, line-rt]
 sources:
@@ -25,9 +25,9 @@ sources:
 
 **Wounds:** 20
 
-**Fate Points:** 5
+**[Fate Points](../rules/fate-points.md#using-fate-points-rt):** 5
 
-**Profit Factor:** 52
+**[Profit Factor](../rules/profit-factor-and-acquisition.md#profit-factor-rt):** 52
 
 **Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Carouse](../skills/carouse-skill.md) (T) +10, [Charm](../skills/charm-skill.md) (Fel) +10, [Command](../skills/command-skill.md) (Fel) +10, [Common Lore](../skills/common-lore-skill.md) (Imperium, Koronus Expanse, Rogue Traders) (Int), [Deceive](../skills/deceive-skill.md) (Fel), [Dodge](../skills/dodge-skill.md) (Ag), [Evaluate](../skills/evaluate-skill.md) (Int), [Gamble](../skills/gamble-skill.md) (Int), [Literacy](../skills/literacy-skill.md) (Int), [Pilot](../skills/pilot-skill.md) (Spacecraft) (Ag) +10, [Scholastic Lore](../skills/scholastic-lore-skill.md) (Astromancy, Legend) (Int), [Scrutiny](../skills/scrutiny-skill.md) (Per), [Speak Language](../skills/speak-language-skill.md) (High Gothic, Low Gothic) (Int)
 

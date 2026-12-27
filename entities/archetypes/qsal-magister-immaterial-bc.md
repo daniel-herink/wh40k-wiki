@@ -3,7 +3,7 @@ title: "Q\u2019Sal Magister Immaterial (BC)"
 slug: qsal-magister-immaterial-bc
 type: bc-archetype
 created: 2026-12-24
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [bc]
 tags: [archetype, line-bc]
 sources:
@@ -21,7 +21,7 @@ Black Crusade [archetype](archetypes.md).
 
 **Advanced archetype:** a character made with this archetype is roughly equivalent to a newly created Human character who has received an additional 4,600 experience points. The GM is advised to grant no additional starting experience.
 
-**Characteristic Bonus:** +5 Intelligence, +5 Willpower, and +5 Fellowship, +15 Corruption, +9 Infamy
+**Characteristic Bonus:** +5 Intelligence, +5 Willpower, and +5 Fellowship, +15 Corruption, +9 [Infamy](../rules/infamy.md#infamy-bc)
 
 **Starting Skills:** [Awareness](../skills/awareness-skill.md), [Charm](../skills/charm-skill.md) (+10) or [Charm](../skills/charm-skill.md) and [Deceive](../skills/deceive-skill.md) or [Deceive](../skills/deceive-skill.md) (+10), [Common Lore](../skills/common-lore-skill.md) (Q’Sal), [Dodge](../skills/dodge-skill.md), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Psykers), [Inquiry](../skills/inquiry-skill.md), [Logic](../skills/logic-skill.md), [Psyniscience](../skills/psyniscience-skill.md), [Scholastic Lore](../skills/scholastic-lore-skill.md) (Occult) or (Legend), [Scrutiny](../skills/scrutiny-skill.md), [Awareness](../skills/awareness-skill.md) (+10) or [Psyniscience](../skills/psyniscience-skill.md) (+10) or [Logic](../skills/logic-skill.md) (+10). Pick One City of Q’Sal for the homeland’s Skills: Surgub: Linguistics (Chaos Marks), [Scholastic Lore](../skills/scholastic-lore-skill.md) (Cryptology) or (Occult) or (Heresy), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Daemonology), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Warp) or (Daemonology) (+10) or (Psykers) (+10). Velklir: [Scholastic Lore](../skills/scholastic-lore-skill.md) (Numerology) or (Astromancy), [Navigate](../skills/navigate-skill.md) (Stellar) or (Warp), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Warp), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Pirates) or (Warp) (+10) or (Psykers) (+10). Tarnor: [Linguistics](../skills/linguistics-skill.md) (Tarnorian Sign Language), [Scholastic Lore](../skills/scholastic-lore-skill.md) (Cryptology) or (Chemistry) or [Tech-Use](../skills/tech-use-skill.md), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Archeotech), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Xenos) or (Archeotech) (+10) or (Psykers) (+10)
 

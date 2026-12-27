@@ -3,7 +3,7 @@ title: "Great Unclean One"
 slug: great-unclean-one
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dw, bc, dh2]
 tags: [creature, daemons-of-nurgle, line-dw, line-bc, line-dh2]
 sources:
@@ -76,7 +76,7 @@ Great Unclean Ones are the harbingers of Nurgle, god of rot and ruin—his great
 
 **Prophecy:** Deep within the vaults of Watch Fortress Erioch, the Kill-team discovers an ancient and longforgotten prophecy warning of a Great Plague, destined to sweep through the Jericho Reach, reducing world after world to festering charnel houses of disease and decay. The prophecy seems to point to a great architect behind this plague, a creature that—if left unchecked—will soon put its dire plan into motion…
 
-**Lord of Corruption:** A Great Unclean One may inflict Righteous Fury. However, instead of rolling an additional 1d10 Damage, the victim instead suffers 1d10 permanent Toughness Damage.
+**Lord of Corruption:** A Great Unclean One may inflict [Righteous Fury](../rules/attacks.md). However, instead of rolling an additional 1d10 Damage, the victim instead suffers 1d10 permanent Toughness Damage.
 
 The stench. It is seared into my memory, above everything else. Dispatched to investigate the disappearance of another Kill-team near a small mining colony, we arrived on-world on a hot summer’s day, and the smell nearly made me collapse. The entire colony had succumbed to some sort of great contagion; the white walls of their hab-units were slicked with blood and slime, and the bodies of the dead and dying were everywhere. My fears were confirmed when I encountered a group of survivors near the entrance to the mineshaft: they had given themselves over completely to the dark gods, chanting psalms and hymns to the leader, a figure they called “The Rotting King”. Bolters took care of these plague-maddened miners, but deep within the bowels of that foetid mine we gave battle to their ruler—a hideous greater daemon of Nurgle. Despite the support of a Dreadnought and a double-strength Kill-team, I survived the battle with barely half of my Battle-Brothers intact… and many of those who lived would never be the same. I was lucky; my enviro-sealed armour kept the worst of the contagion at bay, and my body was strong enough to endure the rest. Even so, I was quarantined in Watch Fortress Erioch for a month before I was declared free of taint.
 

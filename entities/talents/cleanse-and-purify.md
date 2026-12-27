@@ -3,7 +3,7 @@ title: "Cleanse and Purify"
 slug: cleanse-and-purify
 type: talent
 created: 2026-12-22
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dh1, rt, dw, ow]
 tags: [talent, line-dh1, line-rt, line-dw, line-ow]
 sources:
@@ -46,6 +46,6 @@ _Source: DW Core Rulebook, p. 116_
 
 The character is a firm believer in the purifying power of fire—that the heretic, xenos, and witch must be incinerated lest their corruption spread.
 
-When this character hits an enemy with an attack from a weapon with the [Flame](../qualities/flame-quality.md) Quality, that enemy suffers a –20 penalty on his Agility Test to avoid catching fire. Additionally, when this character inflicts Righteous Fury on an attack with a weapon with the [Flame](../qualities/flame-quality.md) Quality, the target is automatically set on fire.
+When this character hits an enemy with an attack from a weapon with the [Flame](../qualities/flame-quality.md) Quality, that enemy suffers a –20 penalty on his Agility Test to avoid catching fire. Additionally, when this character inflicts [Righteous Fury](../rules/attacks.md) on an attack with a weapon with the [Flame](../qualities/flame-quality.md) Quality, the target is automatically set on fire.
 
 _Source: OW Hammer of the Emperor, p. 98_

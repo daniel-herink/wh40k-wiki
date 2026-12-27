@@ -3,7 +3,7 @@ title: "Skull Reaper"
 slug: skull-reaper
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [bc]
 tags: [creature, daemons-of-khorne, line-bc]
 sources:
@@ -21,7 +21,7 @@ sources:
 |---|---|---|---|---|---|---|---|---|
 | 52 | 38 | 94 (18) | 97 (18) | 52 | 47 | 38 | 53 | — |
 
-**Infamy:** 43
+**[Infamy](../rules/infamy.md#infamy-bc):** 43
 
 **Movement:** 10/20/30/60
 

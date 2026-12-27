@@ -3,7 +3,7 @@ title: "Last Man Standing"
 slug: last-man-standing
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-27
 lines: [rt, dw]
 tags: [talent, line-rt, line-dw]
 sources:
@@ -22,7 +22,7 @@ sources:
 
 ## Rules text
 
-The Explorer has developed a sixth sense about hails of gunfire, allowing him to sense gaps and pauses in the lethal rain. He is immune to Pinning by Pistols and Basic Weapons, and adds +1 AP to the value of any cover protecting him from ranged attacks.
+The Explorer has developed a sixth sense about hails of gunfire, allowing him to sense gaps and pauses in the lethal rain. He is immune to [Pinning](../rules/combat-circumstances.md) by Pistols and Basic Weapons, and adds +1 AP to the value of any cover protecting him from ranged attacks.
 
 _Source: RT Core Rulebook, p. 102_
 

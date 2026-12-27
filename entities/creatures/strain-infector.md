@@ -3,7 +3,7 @@ title: "Strain Infector"
 slug: strain-infector
 type: creature
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dh2]
 tags: [creature, heretics-and-cultists, line-dh2]
 sources:
@@ -45,7 +45,7 @@ sources:
 
 ### Special rules
 
-**Unholy Resilience:** Attacks targeting the infector’s insensitive form cannot trigger Righteous Fury.
+**Unholy Resilience:** Attacks targeting the infector’s insensitive form cannot trigger [Righteous Fury](../rules/attacks.md#righteous-fury-dh2).
 
 _Source: DH2 Core Rulebook, p. 408_
 

@@ -3,7 +3,7 @@ title: "Vehicle Upgrades"
 slug: gear/vehicle-upgrades
 type: gear-category
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [rt, ow]
 tags: [gear, vehicle-upgrades] 
 sources:
@@ -45,7 +45,7 @@ sources:
 
 ### Description
 
-A crude and somewhat rudimentary method of enhancing a vehicle’s armoured protection, ablative armour often takes the forms of large sections of plasteel welded or in some cases hooked onto exposed areas of a vehicle’s sides. These types of modifications add to a vehicle’s staying power, but often slow it down due to the excess weight. Ablative armour adds +4 Armour to each of the vehicle’s Facings, but reduces the vehicle’s Tactical and Cruising Speed by 5 metres and reduce its Manoeuvrability by –10. Any Critical Damage (including Critical Damage caused by Righteous Fury) to a location that has ablative armour destroys the ablative armour but does not cause any other Critical Effects. Ablative armour cannot be repaired and must be replaced.
+A crude and somewhat rudimentary method of enhancing a vehicle’s armoured protection, ablative armour often takes the forms of large sections of plasteel welded or in some cases hooked onto exposed areas of a vehicle’s sides. These types of modifications add to a vehicle’s staying power, but often slow it down due to the excess weight. Ablative armour adds +4 Armour to each of the vehicle’s Facings, but reduces the vehicle’s Tactical and Cruising Speed by 5 metres and reduce its Manoeuvrability by –10. Any [Critical Damage](../rules/critical-damage.md) (including Critical Damage caused by [Righteous Fury](../rules/attacks.md)) to a location that has ablative armour destroys the ablative armour but does not cause any other Critical Effects. Ablative armour cannot be repaired and must be replaced.
 
 _Source: OW Shield of Humanity, p. 133_
 

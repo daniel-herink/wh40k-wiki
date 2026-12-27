@@ -3,7 +3,7 @@ title: "The Mist Reaper"
 slug: the-mist-reaper
 type: npc
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dw]
 tags: [npc, tyranids, line-dw]
 sources:
@@ -43,7 +43,7 @@ sources:
 
 **Chameleonic Scales:** The Mist Reaper is covered in chameleonic scales, which shimmer and shift to match its surroundings and can make it practically invisible to the naked eye, including most other methods of visual detections such as infrared and ultraviolet scopes. Whenever the Mist Reaper uses its [Concealment](../skills/concealment-skill.md) skill to hide all tests to detect it visually suffers a -30 penalty. In addition, the scales allow the Mist Reaper to make Concealment tests as a half action rather than a full action and can even do so when being observed or when there is no nearby cover. The Mist Reaper does not suffer any penalties to Concealment and Silent Move due to his Size Trait.
 
-**Flesh Hooks:** The Mist Reaper is armed with a unique set of flesh hooks; barbed lengths of gristled flesh that are expelled by a powerful muscle spasm. The Flesh Hooks have the following profile: (10m; S/–/–; 1d10+12 R; Pen 6; Clip —; Rld —; Razor Sharp, Tearing). Any target that is hit by the Flesh Hook’s attack is immediately the subject of a Grapple (see page 240 in the DEATHWATCH Rulebook) as a Free Action. The Mist Reaper may continue to fight normally whilst grappling with an opponent via its flesh hooks. While the Mist Reaper is grappling with an opponent in this way, it may not fire the Flesh Hooks again until the Grapple ends. The Mist Reaper may engage a target in melee as normal whilst grappling using his flesh hooks.
+**Flesh Hooks:** The Mist Reaper is armed with a unique set of flesh hooks; barbed lengths of gristled flesh that are expelled by a powerful muscle spasm. The Flesh Hooks have the following profile: (10m; S/–/–; 1d10+12 R; Pen 6; Clip —; Rld —; Razor Sharp, Tearing). Any target that is hit by the Flesh Hook’s attack is immediately the subject of a [Grapple](../rules/combat-actions.md#combat-actions-table-dw) (see page 240 in the DEATHWATCH Rulebook) as a Free Action. The Mist Reaper may continue to fight normally whilst grappling with an opponent via its flesh hooks. While the Mist Reaper is grappling with an opponent in this way, it may not fire the Flesh Hooks again until the Grapple ends. The Mist Reaper may engage a target in melee as normal whilst grappling using his flesh hooks.
 
 **Supreme Warrior:** When using the All Out Attack Action, the Mist Reaper may make a single melee attack that may not be dodged or parried. The Mist Reaper may perform this attack a number of times per combat equal to its Intelligence Bonus (normally 2).
 

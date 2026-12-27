@@ -3,7 +3,7 @@ title: "Exsanguine"
 slug: exsanguine
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-27
 lines: [dh1]
 tags: [psychic-power, major-arcana, line-dh1]
 sources:
@@ -28,6 +28,6 @@ Discipline: [Major Arcana](../psychic-disciplines/major-arcana-discipline.md)
 
 ### Dark Heresy (1st ed.)
 
-By snapping his fingers and bellowing an incantation at his target, the sorcerer causes the target’s blood to bubble and rush from his body. Make an Opposed Willpower Test against the Target’s Toughness. If successful, the target suffers Damage equal to double the sorcerer’s Willpower Bonus (Toughness Bonus and Armour will not reduce this Damage) and will suffer from Blood Loss (see page 211 in the Dark Heresy rulebook).
+By snapping his fingers and bellowing an incantation at his target, the sorcerer causes the target’s blood to bubble and rush from his body. Make an Opposed Willpower Test against the Target’s Toughness. If successful, the target suffers Damage equal to double the sorcerer’s Willpower Bonus (Toughness Bonus and Armour will not reduce this Damage) and will suffer from [Blood Loss](../rules/injury-and-healing.md#blood-loss-dh1) (see page 211 in the Dark Heresy rulebook).
 
 _Source: DH1 The Radical's Handbook, p. 172_

@@ -3,7 +3,7 @@ title: "Cryon Tech-Priest"
 slug: cryon-tech-priest
 type: creature
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dh1]
 tags: [creature, people-of-the-imperium, line-dh1]
 sources:
@@ -39,7 +39,7 @@ sources:
 
 ### Special rules
 
-**At One with the Ice:** Cryons are immune to any degree of cold, and benefit from the Resistance (Cold) Talent no matter the temperature. If in a warmer environment (such that an unprotected human would be comfortable), they must pass a Difficult (−10) Toughness Test every other Round or gains one level of Fatigue.
+**At One with the Ice:** Cryons are immune to any degree of cold, and benefit from the Resistance (Cold) Talent no matter the temperature. If in a warmer environment (such that an unprotected human would be comfortable), they must pass a Difficult (−10) Toughness Test every other Round or gains one level of [Fatigue](../rules/injury-and-healing.md#fatigue-dh1).
 
 _Source: DH1 The Lost Dataslate (The Lathe Worlds Companion), p. 13_
 

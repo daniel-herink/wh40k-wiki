@@ -44,7 +44,7 @@ Dark Heresy background packages that require this home world: [Convert](../backg
 
 **Starting wounds:** 1d5+9 (p. 29).
 
-**Fate points:** roll 1d10: 1–4 gives 1, 5–10 gives 2 (p. 29).
+**[Fate points](../rules/fate-points.md):** roll 1d10: 1–4 gives 1, 5–10 gives 2 (p. 29).
 
 **Random home world:** 01–20 on d100 (p. 14).
 
@@ -70,7 +70,7 @@ Feral worlders have no time for the mysteries of technology or the rubbishy cons
 
 Life is harsh for a feral worlder, and blood spills all too frequently. Whether through surviving a brutal initiation ritual or through tribal teachings, feral worlders are adept at tending bleeding wounds.
 
-**Benefit:** You may spend a Full Action to make an Intelligence Test to staunch Blood Loss (see Chapter VII: Playing the Game on page 211). This is a Full Action. On a success, you manage to stop the bleeding.
+**Benefit:** You may spend a Full Action to make an Intelligence Test to staunch [Blood Loss](../rules/injury-and-healing.md) (see Chapter VII: Playing the Game on page 211). This is a Full Action. On a success, you manage to stop the bleeding.
 
 #### Wilderness Savvy
 

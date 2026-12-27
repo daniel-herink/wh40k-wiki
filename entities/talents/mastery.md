@@ -3,7 +3,7 @@ title: "Mastery"
 slug: mastery
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-27
 lines: [bc, ow, dh2]
 tags: [talent, talent-group, line-bc, line-ow, line-dh2]
 sources:
@@ -38,6 +38,6 @@ Same text in: OW Core Rulebook, p. 149.
 
 ### Dark Heresy (2nd ed.)
 
-The Acolyte has mastered a single skill. He can spend a Fate point to automatically pass a skill test with his chosen skill, provided the final modifier to his skill test is Challenging (+0) or better. He scores a number of degrees of success equal to the characteristic bonus of the skill’s associated characteristic. This talent may be taken more than once, each time for a different skill.
+The Acolyte has mastered a single skill. He can spend a [Fate point](../rules/fate-points.md) to automatically pass a skill test with his chosen skill, provided the final modifier to his skill test is Challenging (+0) or better. He scores a number of degrees of success equal to the characteristic bonus of the skill’s associated characteristic. This talent may be taken more than once, each time for a different skill.
 
 _Source: DH2 Core Rulebook, p. 131_

@@ -3,7 +3,7 @@ title: "Vanguard Commander"
 slug: vanguard-commander
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dw]
 tags: [creature, tau-empire, line-dw]
 sources:
@@ -46,7 +46,7 @@ sources:
 
 **Command Uplink:** The commander has access to a persistent stream of tactical and strategic information, allowing him a clear view of the theatre of battle. Using that information, the commander can assist his subordinates with precisely timed instructions. As a Full Action, the commander may nominate a single ally he is in communications range with. That ally receives an additional Full Action and an additional Reaction before the start of the commander’s next turn.
 
-**Defensive Systems:** An array of shock dischargers, photon charge launchers, and wide-burst gravity pulse generators are mounted across the surface of the battlesuit, operating on subconscious mind-impulse triggers to ensure the fastest response to enemy attack. As a Reaction, when an enemy closes to within 2m, the pilot may trigger these defensive systems, making an Ordinary (+10) Ballistic Skill Test. If this is successful, then the enemy is shunted 1d5m away and must pass a Challenging (+0) Toughness Test or be Stunned for 1 round.
+**Defensive Systems:** An array of shock dischargers, photon charge launchers, and wide-burst gravity pulse generators are mounted across the surface of the battlesuit, operating on subconscious mind-impulse triggers to ensure the fastest response to enemy attack. As a Reaction, when an enemy closes to within 2m, the pilot may trigger these defensive systems, making an Ordinary (+10) Ballistic Skill Test. If this is successful, then the enemy is shunted 1d5m away and must pass a Challenging (+0) Toughness Test or be [Stunned](../rules/injury-and-healing.md#stunned-dw) for 1 round.
 
 _Source: DW Ark of Lost Souls, p. 125_
 

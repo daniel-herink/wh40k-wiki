@@ -3,7 +3,7 @@ title: "Greed is Good"
 slug: greed-is-good
 type: talent
 created: 2026-12-22
-updated: 2026-12-24
+updated: 2026-12-27
 lines: [rt]
 tags: [talent, line-rt]
 sources:
@@ -20,6 +20,6 @@ sources:
 
 ## Rules text
 
-The mercenary fights all the harder to gain his reward, and lets nothing stand in his way. The character may re-roll any failed Willpower Test to avoid Fear and Pinning.
+The mercenary fights all the harder to gain his reward, and lets nothing stand in his way. The character may re-roll any failed Willpower Test to avoid Fear and [Pinning](../rules/combat-circumstances.md#pinning-rt).
 
 _Source: RT Into the Storm, p. 52_

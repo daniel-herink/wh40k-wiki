@@ -3,7 +3,7 @@ title: "Calamity"
 slug: calamity
 type: origin-path
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-27
 lines: [rt]
 tags: [origin-path, trials-and-travails, line-rt]
 sources:
@@ -18,7 +18,7 @@ Origin Path stage: [Trials and Travails](trials-and-travails.md)
 
 **Inured to Adversity:** You gain the [Light Sleeper](../talents/light-sleeper.md) Talent and your choice of the [Hardy](../talents/hardy.md) Talent or [Nerves of Steel](../talents/nerves-of-steel.md) Talent.
 
-**Echo of Hard Times:** Thanks to the adversities of the past and a sense of priority that promotes caution and the needs of the present over acquisition and risk, you reduce your group’s starting Profit Factor by –1.
+**Echo of Hard Times:** Thanks to the adversities of the past and a sense of priority that promotes caution and the needs of the present over acquisition and risk, you reduce your group’s starting [Profit Factor](../rules/profit-factor-and-acquisition.md#profit-factor-rt) by –1.
 
 ## Background
 

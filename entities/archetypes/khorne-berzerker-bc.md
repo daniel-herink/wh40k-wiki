@@ -3,7 +3,7 @@ title: "Khorne Berzerker (BC)"
 slug: khorne-berzerker-bc
 type: bc-archetype
 created: 2026-12-24
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [bc]
 tags: [archetype, line-bc]
 sources:
@@ -21,7 +21,7 @@ Black Crusade [archetype](archetypes.md).
 
 **Advanced archetype:** a character made with this archetype is roughly equivalent to a newly created Chaos Space Marine character who has received an additional 3,600 experience points. The GM is advised to grant no additional starting experience.
 
-**Characteristic Bonus:** The Berzerker gains +5 Weapon Skill and Strength, 15 Corruption Points, and +9 Infamy
+**Characteristic Bonus:** The Berzerker gains +5 Weapon Skill and Strength, 15 Corruption Points, and +9 [Infamy](../rules/infamy.md#infamy-bc)
 
 **Starting Skills:** [Athletics](../skills/athletics-skill.md) +10, [Common Lore](../skills/common-lore-skill.md) (War), [Common Lore](../skills/common-lore-skill.md) (Choose One) or [Survival](../skills/survival-skill.md), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Pirates) or (Daemonology), [Intimidate](../skills/intimidate-skill.md), [Intimidate](../skills/intimidate-skill.md) +10 or [Command](../skills/command-skill.md), [Parry](../skills/parry-skill.md) +10
 
@@ -41,7 +41,7 @@ Such is a Khorne Berzerker’s legendary ferocity that the mere sight of one of 
 
 ### Unstoppable Wrath
 
-The depth of rage of these warriors is terrible to behold, even before the psychosurgeries that many gain, and often leads them to feats rarely equalled in battle. During combat, a Berzerker may spend an Infamy Point to either make an Opposed Strength Test to ignore a successful Parry made against one of his attacks or make a single Challenging (+0) Toughness Test to ignore the effects of Injury, Stunning, Fatigue, or even Death for a single Round. This Trait may only be used to ignore a Critical Result of Death once per combat encounter. Khorne Berzerkers begin play allied to Khorne and permanently lose the above special abilities along with 8 points from each Characteristic if they change that alignment
+The depth of rage of these warriors is terrible to behold, even before the psychosurgeries that many gain, and often leads them to feats rarely equalled in battle. During combat, a Berzerker may spend an Infamy Point to either make an Opposed Strength Test to ignore a successful Parry made against one of his attacks or make a single Challenging (+0) Toughness Test to ignore the effects of Injury, Stunning, [Fatigue](../rules/injury-and-healing.md#fatigue-bc), or even Death for a single Round. This Trait may only be used to ignore a Critical Result of Death once per combat encounter. Khorne Berzerkers begin play allied to Khorne and permanently lose the above special abilities along with 8 points from each Characteristic if they change that alignment
 
 _Source: BC Tome of Blood, p. 29–30_
 
@@ -67,7 +67,7 @@ The countless warbands and raiders within the Screaming Vortex offer abundant op
 
 **Brass Gladiator:** Many forms of gladiatorial combat exist within the realm of the Screaming Vortex, and the Berzerker is well-suited for such crimson endeavours in the pits of Kurse and similar arenas on other worlds. This warrior finds meaning and purpose in fighting pits and arenas, his life a perpetual cycle of bloodshed worthy of a true warrior. However, like the Primarch that created the original Berzerkers, eventually they may chafe beneath servitude and become unsatisfied with lulls in fighting. Such warriors require only the promise of greater conflict to entice them to exact their opponent’s fate on their holders before moving on to greater things.
 
-**Herald of the Gore-Soaked Horde:** All Berzerkers worship Khorne through killing, but some are able to also serve an even greater purpose. In offering souls to the Blood God, they hope to summon his daemonic minions into this realm and lead them to battle. The potential rewards for such conflicts are great, and these individuals constantly seek grander and more terrible ways to offer up victims as sacrifices to their cause.
+**Herald of the Gore-Soaked [Horde](../rules/hordes.md#hordes-bc):** All Berzerkers worship Khorne through killing, but some are able to also serve an even greater purpose. In offering souls to the Blood God, they hope to summon his daemonic minions into this realm and lead them to battle. The potential rewards for such conflicts are great, and these individuals constantly seek grander and more terrible ways to offer up victims as sacrifices to their cause.
 
 **Red Fury:** Every Berzerker is always eager to rend and murder to gain Khorne’s favour. However, there are some who lost the capacity for such justification long ago, and who now kill, not for their god or to assuage their anger, but merely because they can. Allies and enemies alike are all potential victims to this depraved individual and he will stop at nothing to slay anyone in his sight. The more fearless warlords often find use for these warriors, not so much as followers to be commanded, but as weapons to be aimed and unleashed.
 

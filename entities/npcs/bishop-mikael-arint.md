@@ -3,7 +3,7 @@ title: "Bishop Mikael Arint"
 slug: bishop-mikael-arint
 type: npc
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [rt]
 tags: [npc, people-of-the-imperium, line-rt]
 sources:
@@ -30,7 +30,7 @@ sources:
 
 **Armour:** None
 
-**Gear:** Ecclesiarchy robes, aquila pendant, sepulchre, charm, cane, chrono, Mefonte’s Orthodoxy. Although Bishop Arint does not have Fate Points, his faith is so strong he always counts as having an unspent Faith Point that he can spend to activate his Pure Faith Talent
+**Gear:** Ecclesiarchy robes, aquila pendant, sepulchre, charm, cane, chrono, Mefonte’s Orthodoxy. Although Bishop Arint does not have [Fate Points](../rules/fate-points.md#using-fate-points-rt), his faith is so strong he always counts as having an unspent Faith Point that he can spend to activate his Pure Faith Talent
 
 **Weapons:** None
 

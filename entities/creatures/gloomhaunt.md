@@ -3,7 +3,7 @@ title: "Gloomhaunt"
 slug: gloomhaunt
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dh1]
 tags: [creature, beasts-and-monsters, line-dh1]
 sources:
@@ -40,7 +40,7 @@ _Includes Strength Bonus._
 
 ### Special rules
 
-**Death from Above:** Lurking in the shadows above its prey, the Gloomhaunt glides down and latches onto its target’s head before the unfortunate knows he’s under attack. If the target is unaware of the Gloomhaunt’s presence, the Gloomhaunt may use Death from Above as part of a Charge Attack. To do so, the Gloomhaunt must make an opposed [Silent Move](../skills/silent-move-skill.md) Test against the target’s Awareness. If the Gloomhaunt fails, it may attempt to Grapple as normal. If it succeeds, the Gloomhaunt need only hit the target with a Weapon Skill Test (receiving +10 for the Charge Attack) to initiate a Grapple. The target may not avoid it.
+**Death from Above:** Lurking in the shadows above its prey, the Gloomhaunt glides down and latches onto its target’s head before the unfortunate knows he’s under attack. If the target is unaware of the Gloomhaunt’s presence, the Gloomhaunt may use Death from Above as part of a Charge Attack. To do so, the Gloomhaunt must make an opposed [Silent Move](../skills/silent-move-skill.md) Test against the target’s Awareness. If the Gloomhaunt fails, it may attempt to [Grapple](../rules/combat-actions.md#combat-actions-table-dh1) as normal. If it succeeds, the Gloomhaunt need only hit the target with a Weapon Skill Test (receiving +10 for the Charge Attack) to initiate a Grapple. The target may not avoid it.
 
 **Cranial Clasp:** The Gloomhaunt kills its opponents by attacking their heads and latching on. It will always attempt to Grapple its opponent if possible, and will always make a Called Shot against the target’s Head location. The Gloomhaunt counts as having a Strength Bonus of 6 when making Opposed Strength Tests during a Grapple. The Gloomhaunt deals 1d10+2 R; Pen 2 damage during a grapple. The target also counts as suffocating. Someone not involved in the Grapple may attempt to attack the Gloomhaunt. This attack is made against the target the Gloomhaunt is Grappling, and must hit the Head location to succeed in hitting the Gloomhaunt. Any damage dealt is divided equally between the Gloomhaunt and the Gloomhaunt’s target. Others may join the Grapple in an attempt to pry the creature free following the rules on page 197 in Dark Heresy.
 

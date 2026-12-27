@@ -3,7 +3,7 @@ title: "Deathmark"
 slug: deathmark
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dw, bc]
 tags: [creature, necrons, line-dw, line-bc]
 sources:
@@ -53,7 +53,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 _New Trait, see sidebar on page 119._
 
-_Psykers who take damage from a Synaptic Disintegrator suffer a –30 to all [Focus Power Tests](../psychic-rules/using-psychic-powers.md) for one round. Any target that takes Damage to the Head location from a Synaptic Disintegrator must pass a Hard (–20) Toughness Test or suffer 1d10 Intelligence Damage and be Stunned for one Round._
+_Psykers who take damage from a Synaptic Disintegrator suffer a –30 to all [Focus Power Tests](../psychic-rules/using-psychic-powers.md) for one round. Any target that takes Damage to the Head location from a Synaptic Disintegrator must pass a Hard (–20) Toughness Test or suffer 1d10 Intelligence Damage and be [Stunned](../rules/injury-and-healing.md) for one Round._
 
 #### Special rules
 

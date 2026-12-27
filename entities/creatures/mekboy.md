@@ -3,7 +3,7 @@ title: "Mekboy"
 slug: mekboy
 type: creature
 created: 2026-12-24
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [rt, bc, ow]
 tags: [creature, orks, line-rt, line-bc, line-ow]
 sources:
@@ -127,7 +127,7 @@ _Source: RT The Koronus Bestiary, p. 77_
 
 #### Special rules
 
-**Mob Rule:** All Orks produce latent psychic energy that makes them feel more confident and aggressive when they gather in large numbers. For every additional Ork within 10m, the Ork receives a bonus of +10 to resist the effects of Fear and Pinning.
+**Mob Rule:** All Orks produce latent psychic energy that makes them feel more confident and aggressive when they gather in large numbers. For every additional Ork within 10m, the Ork receives a bonus of +10 to resist the effects of Fear and [Pinning](../rules/combat-circumstances.md).
 
 **Into the Air!:** Some Mekboyz grow so fond of rokkits that they wear them into battle and become Flyboyz. Their Rokkit Packs allow them to triple their Base Movement but are one use only, and they must make a Difficult (–10) Agility Test or suffer 1d10+5 I Damage when landing.
 

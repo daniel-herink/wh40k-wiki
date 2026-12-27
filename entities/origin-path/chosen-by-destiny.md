@@ -3,7 +3,7 @@ title: "Chosen by Destiny"
 slug: chosen-by-destiny
 type: origin-path
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-27
 lines: [rt]
 tags: [origin-path, lure-of-the-void, line-rt]
 sources:
@@ -20,7 +20,7 @@ Choose one of the following results and apply it to your character.
 
 - **Seeker of Truth:** You gain the [Foresight](../talents/foresight.md) Talent and the [Enemy](../talents/enemy.md) (Academics or Ecclesiarchy) Talent. You suffer –3 Willpower.
 - **Xenophile:** You gain a bonus of +10 to Fellowship Tests when dealing with alien races or cultures. You suffer a –5 penalty to Willpower Tests involving alien artefacts and alien psychic powers.
-- **Fated for Greatness:** You gain +1 Fate Point, but you also suffer 1d10+1 Insanity Points.
+- **Fated for Greatness:** You gain +1 [Fate Point](../rules/fate-points.md#using-fate-points-rt), but you also suffer 1d10+1 Insanity Points.
 
 ## Background
 

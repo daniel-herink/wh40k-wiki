@@ -67,7 +67,7 @@ _Source: DW Core Rulebook, p. 223_
 
 The Black Templars regard themselves as judge and executioner for all those who have betrayed the Emperor and mankind, and all those who would stand opposed to the rule of the Imperium, enacting the ultimate judgement with every foe slain and every battle won. A Battle-Brother may invoke the Judgement of Sigismund upon a single enemy he can see, granting all others within Support Range a bonus to Damage rolls against that enemy equal to the Battle-Brother’s Willpower Bonus until that enemy is dead. Once the judged enemy is slain, this ability ends.
 
-**Improvements:** If the Battle-Brother is Rank 3 or above, he may invoke the Judgement of Sigismund again upon a different enemy as a Free Action and with no Cohesion cost as soon as the previous enemy is slain.
+**Improvements:** If the Battle-Brother is Rank 3 or above, he may invoke the Judgement of Sigismund again upon a different enemy as a Free Action and with no [Cohesion](../rules/cohesion-and-modes.md#cohesion-dw) cost as soon as the previous enemy is slain.
 
 _Source: DW Honour the Chapter, p. 17_
 

@@ -3,7 +3,7 @@ title: "Inquiry"
 slug: inquiry-skill
 type: skill
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [skill, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -55,7 +55,7 @@ Just as you rely on rumours to find answers, so to can you plant false rumours t
 
 #### Lines of Inquiry
 
-You can use Inquiry as a very light form of interrogation, attempting to find information by asking seemingly innocent questions of the subject. In place of an [Interrogation](../skills/interrogation-skill.md) Test, you may instead make a Hard (–20) Inquiry Test. You are never at risk of inflicting Fatigue or Damage with this Test.
+You can use Inquiry as a very light form of interrogation, attempting to find information by asking seemingly innocent questions of the subject. In place of an [Interrogation](../skills/interrogation-skill.md) Test, you may instead make a Hard (–20) Inquiry Test. You are never at risk of inflicting [Fatigue](../rules/injury-and-healing.md) or Damage with this Test.
 
 _Source: DH1 The Inquisitor's Handbook, p. 232–233_
 

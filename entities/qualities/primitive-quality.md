@@ -59,7 +59,7 @@ _Source: BC Core Rulebook, p. 151_
 
 ### Only War
 
-Crude and basic in design, these kinds of weapons, while still deadly, are less effective against modern armour. When rolling for Damage with these weapons, any dice roll greater than the number in parentheses (X) counts as that number. For example, a weapon with Primitive (7) would count all Damage rolls of 8, 9 or 0 as 7. These weapons can still generate Righteous Fury as normal, on a Damage roll of 0.
+Crude and basic in design, these kinds of weapons, while still deadly, are less effective against modern armour. When rolling for Damage with these weapons, any dice roll greater than the number in parentheses (X) counts as that number. For example, a weapon with Primitive (7) would count all Damage rolls of 8, 9 or 0 as 7. These weapons can still generate [Righteous Fury](../rules/attacks.md) as normal, on a Damage roll of 0.
 
 _Source: OW Core Rulebook, p. 173_
 

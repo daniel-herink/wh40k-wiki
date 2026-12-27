@@ -3,7 +3,7 @@ title: "Gretchin"
 slug: gretchin
 type: creature
 created: 2026-12-24
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dh1, rt, ow]
 tags: [creature, orks, line-dh1, line-rt, line-ow]
 sources:
@@ -63,7 +63,7 @@ _Includes Strength Bonus._
 
 #### Special rules
 
-**Mob Rule:** All Gretchin are latently psychic, an ability that increases in strength the more of them there are in one place, bolstering their confidence and courage to near fearless levels when they gather en masse and are supported by their larger cousins. For every Ork within 10m, the Gretchin’s Willpower is increased by +10 to resist the effects of Fear and Pinning.
+**Mob Rule:** All Gretchin are latently psychic, an ability that increases in strength the more of them there are in one place, bolstering their confidence and courage to near fearless levels when they gather en masse and are supported by their larger cousins. For every Ork within 10m, the Gretchin’s Willpower is increased by +10 to resist the effects of Fear and [Pinning](../rules/combat-circumstances.md).
 
 _Source: DH1 Creatures Anathema, p. 101_
 

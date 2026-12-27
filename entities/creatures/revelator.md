@@ -3,7 +3,7 @@ title: "Revelator"
 slug: revelator
 type: creature
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dh1]
 tags: [creature, heretics-and-cultists, line-dh1]
 sources:
@@ -26,7 +26,7 @@ sources:
 
 **Skills:** [Acrobatics](../skills/acrobatics-skill.md) (Ag), [Awareness](../skills/awareness-skill.md) (Per) +10, [Blather](../skills/blather-skill.md) (Fel) +10, [Carouse](../skills/carouse-skill.md) (T), [Charm](../skills/charm-skill.md) (Fel) +10, [Ciphers](../skills/ciphers-skill.md) (Astromantic, Menagerie, Occult) (Int) +10, [Command](../skills/command-skill.md) (Fel), [Common Lore](../skills/common-lore-skill.md) (Imperium, Underworld) (Int), [Dodge](../skills/dodge-skill.md) (Ag) +20, [Disguise](../skills/disguise-skill.md) (Fel) +10, [Forbidden Lore](../skills/forbidden-lore-skill.md) (Daemonology, Mutants, Psykers, and Warp) (Int) +20, [Gamble](../skills/gamble-skill.md) (Per) +10, [Invocation](../skills/invocation-skill.md) (WP) +20, [Literacy](../skills/literacy-skill.md) (Int), [Performer](../skills/performer-skill.md) (Fel) +10, [Psyniscience](../skills/psyniscience-skill.md) (Per) +10, [Scholastic Lore](../skills/scholastic-lore-skill.md) (Art, Astromancy, Occult) (Int) +10, [Sleight of Hand](../skills/sleight-of-hand-skill.md) (Ag), [Speak Language](../skills/speak-language-skill.md) (Circus Cant, High Gothic, Low Gothic) (Int), [Trade](../skills/trade-skill.md) (Impresario or other) (Int) +10
 
-**Talents:** Favoured of the Warp, [Foresight](../talents/foresight.md), [Lightning Reflexes](../talents/lightning-reflexes.md), [Major Arcana](../talents/major-arcana.md), [Master Sorcerer](../talents/master-sorcerer.md) (Psy 4), [Minor Arcana](../talents/minor-arcana.md) (×3), [Sorcerer](../talents/sorcerer.md), [Sublime Arts](../talents/sublime-arts.md), [Touched By the Fates](../talents/touched-by-the-fates.md) (2 Fate Points)
+**Talents:** Favoured of the Warp, [Foresight](../talents/foresight.md), [Lightning Reflexes](../talents/lightning-reflexes.md), [Major Arcana](../talents/major-arcana.md), [Master Sorcerer](../talents/master-sorcerer.md) (Psy 4), [Minor Arcana](../talents/minor-arcana.md) (×3), [Sorcerer](../talents/sorcerer.md), [Sublime Arts](../talents/sublime-arts.md), [Touched By the Fates](../talents/touched-by-the-fates.md) (2 [Fate Points](../rules/fate-points.md#using-fate-points-dh1))
 
 **Traits:** [From Beyond](../traits/from-beyond.md)
 

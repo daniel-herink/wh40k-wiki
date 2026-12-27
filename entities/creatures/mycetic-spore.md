@@ -3,7 +3,7 @@ title: "Mycetic Spore"
 slug: mycetic-spore
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dw]
 tags: [creature, tyranids, line-dw]
 sources:
@@ -48,7 +48,7 @@ sources:
 
 **Limited Sentience:** Mycetic Spores have extremely primitive minds, even by Tyranid standards. Further, they are immobile once they make impact. On the ground, these creatures are insufficiently advanced to possess an instinctive behaviour. Rather, they simply attack any non-Tyranid creature that comes within range of their weapons.
 
-**Transport Spore:** Mycetic spores are capable of transporting other Tyranid creatures from the Hive Ships to the planet’s surface. Each spore’s cargo may include a single Master, up to five Elites, or a Horde of up to 20 Troops. As long as the Mycetic Spore is not slain prior to landing, the transported creatures arrive unharmed and capable of disembarking for immediate combat.
+**Transport Spore:** Mycetic spores are capable of transporting other Tyranid creatures from the Hive Ships to the planet’s surface. Each spore’s cargo may include a single Master, up to five Elites, or a [Horde](../rules/hordes.md#hordes-dw) of up to 20 Troops. As long as the Mycetic Spore is not slain prior to landing, the transported creatures arrive unharmed and capable of disembarking for immediate combat.
 
 **Ripper Tentacles:** Under its ablative chitinous shell, Mycetic Spores typically trail bundles of thickly corded tendon and muscle. These are used to guide its descent prior to its surface impact. Once upon the surface, these lengthy tentacles sway wildly towards any non-Tyranid life forms that they can detect. The Mycetic Spore uses these swathes of muscular tentacles to mercilessly bludgeon any prey it can identify. Because they are heavy enough to aid in landing, they are not prehensile enough to be used as a melee or grappling weapon.
 

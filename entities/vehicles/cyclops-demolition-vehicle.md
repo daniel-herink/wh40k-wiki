@@ -3,7 +3,7 @@ title: "Cyclops Demolition Vehicle"
 slug: cyclops-demolition-vehicle
 type: vehicle
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [ow]
 tags: [vehicle, imperial-guard, line-ow]
 sources:
@@ -41,7 +41,7 @@ sources:
 
 ### Special rules
 
-The Cyclops is too small to be driven or ridden. Instead, each Guardsman controller is assigned a special remote control device. The Guardsman must be trained in Tech-Use to use the remote control device, and the device itself weighs 1kg and requires both hands to operate. The remote control has an effective range of 200 metres, although walls above 1m thick and inclement weather can reduce this range. The Cyclops cannot move without input from the controlling Guardsman, and the Guardsman must split his Actions between himself and the Cyclops. Detonating the Cyclops’ demolition charge is a Half Action with the Attack and Concentration subtypes. Once detonated the Cyclops is automatically destroyed and cannot be repaired or salvaged. Cyclops Demolition Vehicles automatically detonate if they suffer Righteous Fury. If a Cyclops ever explodes due to accumulated Critical Damage use the Damage profile for the demolition charge rather than the standard Damage for exploding vehicles. A Cyclops Demolition Vehicle takes up the equivalent space of 5 Guardsmen (so a Chimera could carry two Cyclops Demolition Vehicles and the two Guardsmen that control them) although due to their weight a Valkyrie can only ever carry a single Cyclops.
+The Cyclops is too small to be driven or ridden. Instead, each Guardsman controller is assigned a special remote control device. The Guardsman must be trained in Tech-Use to use the remote control device, and the device itself weighs 1kg and requires both hands to operate. The remote control has an effective range of 200 metres, although walls above 1m thick and inclement weather can reduce this range. The Cyclops cannot move without input from the controlling Guardsman, and the Guardsman must split his Actions between himself and the Cyclops. Detonating the Cyclops’ demolition charge is a Half Action with the Attack and Concentration subtypes. Once detonated the Cyclops is automatically destroyed and cannot be repaired or salvaged. Cyclops Demolition Vehicles automatically detonate if they suffer [Righteous Fury](../rules/attacks.md#righteous-fury-ow). If a Cyclops ever explodes due to accumulated [Critical Damage](../rules/critical-damage.md) use the Damage profile for the demolition charge rather than the standard Damage for exploding vehicles. A Cyclops Demolition Vehicle takes up the equivalent space of 5 Guardsmen (so a Chimera could carry two Cyclops Demolition Vehicles and the two Guardsmen that control them) although due to their weight a Valkyrie can only ever carry a single Cyclops.
 
 ## Description
 

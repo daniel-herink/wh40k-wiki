@@ -3,7 +3,7 @@ title: "Deathwatch Dreadnought (DW)"
 slug: deathwatch-dreadnought-dw
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dw]
 tags: [advanced-speciality, line-dw]
 sources:
@@ -30,7 +30,7 @@ When a Battle-Brother is entombed in a dreadnought’s sarcophagus, he permanent
 
 ## Requirements
 
-**Requirements:** 0 Fate Points, Renown 60+, Must have performed a great deed, may not be a Librarian
+**Requirements:** 0 [Fate Points](../rules/fate-points.md#using-fate-points-dw), [Renown](../rules/missions.md#renown-dw) 60+, Must have performed a great deed, may not be a Librarian
 
 **Cost:** 5000 xp
 

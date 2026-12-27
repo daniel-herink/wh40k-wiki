@@ -3,7 +3,7 @@ title: "Subjugator"
 slug: subjugator
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [bc]
 tags: [creature, daemons-of-slaanesh, line-bc]
 sources:
@@ -43,7 +43,7 @@ sources:
 
 ### Special rules
 
-**Throes of Anguish:** Anyone taking Damage must make a Difficult (–10) Willpower Test or submit willingly to the painful caress of the Dark Prince. Those who fail the Test suffer 1d5 levels of Fatigue and 1d5+2 Corruption points as the combination of ecstasy and shame assail the psyche. w
+**Throes of Anguish:** Anyone taking Damage must make a Difficult (–10) Willpower Test or submit willingly to the painful caress of the Dark Prince. Those who fail the Test suffer 1d5 levels of [Fatigue](../rules/injury-and-healing.md#fatigue-bc) and 1d5+2 Corruption points as the combination of ecstasy and shame assail the psyche. w
 
 _Source: BC Tome of Excess, p. 90_
 

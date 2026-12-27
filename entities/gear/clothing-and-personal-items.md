@@ -82,7 +82,7 @@ sources:
 
 ### Description
 
-The near-mythical warriors of the Adeptus Astartes are the Emperor’s Angels of Death, the ultimate champions of humanity and the greatest fear of the enemies of Mankind. Most Imperial Guardsmen go their entire lives without ever witnessing a Space Marine in action, but those who do are likely to be deeply moved by the experience. In the wake of an assault by these legendary figures, Guardsmen sometimes collect the bolt casings left behind as sacred relics that mark the passing of the Emperor’s chosen warriors. Though most meaningful to those Guardsmen who witnessed the event, even a second-hand bolt casing left by the warriors of the Adeptus Astartes is a powerful reminder of the might of the Imperium, and all that the Emperor has done for Mankind. A character carrying one or more Adeptus Astartes bolt casings gains a +5 bonus to Willpower Tests to resist Fear and Pinning.
+The near-mythical warriors of the Adeptus Astartes are the Emperor’s Angels of Death, the ultimate champions of humanity and the greatest fear of the enemies of Mankind. Most Imperial Guardsmen go their entire lives without ever witnessing a Space Marine in action, but those who do are likely to be deeply moved by the experience. In the wake of an assault by these legendary figures, Guardsmen sometimes collect the bolt casings left behind as sacred relics that mark the passing of the Emperor’s chosen warriors. Though most meaningful to those Guardsmen who witnessed the event, even a second-hand bolt casing left by the warriors of the Adeptus Astartes is a powerful reminder of the might of the Imperium, and all that the Emperor has done for Mankind. A character carrying one or more Adeptus Astartes bolt casings gains a +5 bonus to Willpower Tests to resist Fear and [Pinning](../rules/combat-circumstances.md).
 
 _Source: OW Hammer of the Emperor, p. 125_
 
@@ -771,7 +771,7 @@ _Source: DH1 The Inquisitor's Handbook, p. 128 (described under “Salvation Aug
 
 ### Description
 
-Worn by the self-titled Adherents of Aleynikov, these symbolic aprons, which hang front and back from the shoulders, outwardly represent the wearer’s commitment to that missionary’s cause. They were adopted by the Adherents of Aleynikov within a century after her untimely demise. Embroidered with sacred symbols of the Imperial Cult and a badge that represents Aleynikov—a burning reed—the Scapular Incorruptus is believed to provide potent proof against disease. Whether this is actually the case or whether faith alone sustains Aleynikov’s followers, her disciples do seem to have an unnatural resistance to the illnesses that plague the rest of humanity. Any Explorer with the Pure Faith Talent who wears a Scapular Incorruptus may spend a Fate Point to automatically pass any single Test to resist the effects of a poison, disease, or radiation with 1d5 Degrees of Success.
+Worn by the self-titled Adherents of Aleynikov, these symbolic aprons, which hang front and back from the shoulders, outwardly represent the wearer’s commitment to that missionary’s cause. They were adopted by the Adherents of Aleynikov within a century after her untimely demise. Embroidered with sacred symbols of the Imperial Cult and a badge that represents Aleynikov—a burning reed—the Scapular Incorruptus is believed to provide potent proof against disease. Whether this is actually the case or whether faith alone sustains Aleynikov’s followers, her disciples do seem to have an unnatural resistance to the illnesses that plague the rest of humanity. Any Explorer with the Pure Faith Talent who wears a Scapular Incorruptus may spend a [Fate Point](../rules/fate-points.md) to automatically pass any single Test to resist the effects of a poison, disease, or radiation with 1d5 Degrees of Success.
 
 _Source: RT Faith and Coin, p. 96_
 
@@ -783,7 +783,7 @@ _Source: RT Faith and Coin, p. 96_
 
 ### Description
 
-Made of a leathery, faded yellow material of unknown origin, and sometimes found for trade on Footfall, slip suits have a greasy texture and are nearly frictionless to the touch. They are rare but sought after by many thieves and some bloodsport pit fighters for the benefits they provide in melee combats. The tough fabric is most often stitched into capes or vests. This item gives a +10 bonus to any attempts to break free from a Grapple action, and opponents Grappling the wearer suffer a –10 penalty.
+Made of a leathery, faded yellow material of unknown origin, and sometimes found for trade on Footfall, slip suits have a greasy texture and are nearly frictionless to the touch. They are rare but sought after by many thieves and some bloodsport pit fighters for the benefits they provide in melee combats. The tough fabric is most often stitched into capes or vests. This item gives a +10 bonus to any attempts to break free from a [Grapple](../rules/combat-actions.md) action, and opponents Grappling the wearer suffer a –10 penalty.
 
 _Source: RT Into the Storm, p. 134_
 

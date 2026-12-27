@@ -3,7 +3,7 @@ title: "Atlas Recovery Vehicle"
 slug: atlas-recovery-vehicle
 type: vehicle
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [ow]
 tags: [vehicle, imperial-guard, line-ow]
 sources:
@@ -53,7 +53,7 @@ sources:
 
 ### Special rules
 
-Atlas Recovery Vehicles may tow a single vehicle up to Massive in size. It requires two Atlas Recovery Vehicles to two a vehicle of size Immense, and four to tow Monumental or larger vehicles. In all instances towing another vehicle halves the Atlas’ Tactical and Cruising Speed and reduces its Manoeuvrability to –20. Winching a vehicle into position takes 2 minute (24 Full Actions) and the Atlas must remain stationary whilst this process is completed. If used for field repairs, the presence of an Atlas lifting a vehicle into a better position for repairs decreases the difficulty of the Repair Test by +10 (eg. a Hard (–20) Repair Test becomes a Difficult (–10) Repair Test). Hits to the vehicle’s rear that also strike the Weapon Location hit the heavy-duty winch (count ammunition explosions as the winch’s power source exploding). The heavy-duty winch is treated like any other weapon for the purposes of Critical Damage, repairing and replacement, so a Weapon Disabled Damage Condition means the winch cannot be used until repaired or replaced.
+Atlas Recovery Vehicles may tow a single vehicle up to Massive in size. It requires two Atlas Recovery Vehicles to two a vehicle of size Immense, and four to tow Monumental or larger vehicles. In all instances towing another vehicle halves the Atlas’ Tactical and Cruising Speed and reduces its Manoeuvrability to –20. Winching a vehicle into position takes 2 minute (24 Full Actions) and the Atlas must remain stationary whilst this process is completed. If used for field repairs, the presence of an Atlas lifting a vehicle into a better position for repairs decreases the difficulty of the Repair Test by +10 (eg. a Hard (–20) Repair Test becomes a Difficult (–10) Repair Test). Hits to the vehicle’s rear that also strike the Weapon Location hit the heavy-duty winch (count ammunition explosions as the winch’s power source exploding). The heavy-duty winch is treated like any other weapon for the purposes of [Critical Damage](../rules/critical-damage.md), repairing and replacement, so a Weapon Disabled Damage Condition means the winch cannot be used until repaired or replaced.
 
 ## Description
 

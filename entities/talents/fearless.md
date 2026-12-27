@@ -3,7 +3,7 @@ title: "Fearless"
 slug: fearless
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-27
 lines: [dh1, rt, dw, bc, ow]
 tags: [talent, line-dh1, line-rt, line-dw, line-bc, line-ow]
 sources:
@@ -30,7 +30,7 @@ sources:
 
 ## Rules text
 
-Whether through fervent loyalty or a derangement of the mind, you are impossible to frighten or unnerve. You are immune to the effects of Fear and Pinning, but to disengage from combat or back down from a fight you must first succeed on a Willpower Test.
+Whether through fervent loyalty or a derangement of the mind, you are impossible to frighten or unnerve. You are immune to the effects of Fear and [Pinning](../rules/combat-circumstances.md), but to disengage from combat or back down from a fight you must first succeed on a Willpower Test.
 
 _Source: DH1 Core Rulebook, p. 116_
 

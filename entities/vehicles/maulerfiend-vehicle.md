@@ -3,7 +3,7 @@ title: "Maulerfiend"
 slug: maulerfiend-vehicle
 type: vehicle
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [ow]
 tags: [vehicle, chaos, line-ow]
 sources:
@@ -64,7 +64,7 @@ Maulerfiends possess the Ambidextrous, Frenzy, Hatred (All), Swift Attack, and T
 
 **Overwhelming:** A Maulerfiend may attack a Grappled opponent with its magma cutters as a Reaction.
 
-**Daemonforge:** Once per Round, as a Free Action, a Maulerfiend may unleash the full fury of the Warp- powered engine at its heart. Until the beginning of its next Turn, the Maulerfiend doubles the value of its Unnatural Strength Trait and causes Righteous Fury whenever any Damage die results in a natural 9 or 10.. Each time the Maulerfiend uses this ability, it suffers 1d5–1 Damage, not reduced by Armour. Finally, the Maulerfiend gains the Extremely Volatile Vehicle Trait until the beginning of its next Turn.
+**Daemonforge:** Once per Round, as a Free Action, a Maulerfiend may unleash the full fury of the Warp- powered engine at its heart. Until the beginning of its next Turn, the Maulerfiend doubles the value of its Unnatural Strength Trait and causes [Righteous Fury](../rules/attacks.md#righteous-fury-ow) whenever any Damage die results in a natural 9 or 10.. Each time the Maulerfiend uses this ability, it suffers 1d5–1 Damage, not reduced by Armour. Finally, the Maulerfiend gains the Extremely Volatile Vehicle Trait until the beginning of its next Turn.
 
 _Source: OW No Surrender, p. 144–145_
 

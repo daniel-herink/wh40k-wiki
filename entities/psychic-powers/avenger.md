@@ -39,7 +39,7 @@ _Source: DW Core Rulebook, p. 195_
 
 ## Errata and FAQ
 
-Avenger (page 194): The sentence “The Avenger power works exactly like a shot from an Adeptus Astartes heavy flamer (see page 145), with all the usual chances to hit and set targets on fire.” should read “The Avenger power works exactly like a shot from an Adeptus Astartes heavy flamer (see page 145), with all the usual chances to hit and set targets on fire, and affecting Hordes as an Adeptus Astartes heavy flamer rather than as a psychic power normally would (see page 360).”
+Avenger (page 194): The sentence “The Avenger power works exactly like a shot from an Adeptus Astartes heavy flamer (see page 145), with all the usual chances to hit and set targets on fire.” should read “The Avenger power works exactly like a shot from an Adeptus Astartes heavy flamer (see page 145), with all the usual chances to hit and set targets on fire, and affecting [Hordes](../rules/hordes.md#hordes-dw) as an Adeptus Astartes heavy flamer rather than as a psychic power normally would (see page 360).”
 
 _Source: DW Living Errata v1.1, p. 4_
 

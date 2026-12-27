@@ -3,7 +3,7 @@ title: "Honour Guard (DW)"
 slug: honour-guard-dw
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dw]
 tags: [advanced-speciality, line-dw]
 sources:
@@ -19,7 +19,7 @@ Many Chapters maintain a core of the most celebrated and experienced warriors, a
 
 ## Requirements
 
-**Requirements:** Ultramarines only, Rank 6+, Renown 80+, WS 50+, must have the Duty Unto Death and Exemplar of Honour Talents, may not be a Librarian, Apothecary or Techmarine.
+**Requirements:** Ultramarines only, Rank 6+, [Renown](../rules/missions.md#renown-dw) 80+, WS 50+, must have the Duty Unto Death and Exemplar of Honour Talents, may not be a Librarian, Apothecary or Techmarine.
 
 **Cost:** 5,000xp
 
@@ -35,7 +35,7 @@ The Ultramarines are not the only Chapter to possess an Honour Guard—indeed, t
 
 ## Honour guard special ability: astartes paragon
 
-The Honour Guard represent the best and brightest of the Chapter, warriors who are amongst the most skilled and experienced of any Ultramarine alive, and who exemplify the virtues espoused by Roboute Guilliman within the Codex Astartes. Few would doubt that they should be counted alongside the Chapter’s greatest heroes. Even for Adeptus Astartes of other Chapters, the presence of such paragons of the Adeptus Astartes ideal is inspiring, and their skill and experience makes them a valuable member of any Kill-Team. An Honour Guard’s long service and considerable experience is an asset to any team leader, and means that he is more than capable of leading in his own right. A Kill-Team containing an Honour Guard adds +2 to its Cohesion.
+The Honour Guard represent the best and brightest of the Chapter, warriors who are amongst the most skilled and experienced of any Ultramarine alive, and who exemplify the virtues espoused by Roboute Guilliman within the Codex Astartes. Few would doubt that they should be counted alongside the Chapter’s greatest heroes. Even for Adeptus Astartes of other Chapters, the presence of such paragons of the Adeptus Astartes ideal is inspiring, and their skill and experience makes them a valuable member of any Kill-Team. An Honour Guard’s long service and considerable experience is an asset to any team leader, and means that he is more than capable of leading in his own right. A Kill-Team containing an Honour Guard adds +2 to its [Cohesion](../rules/cohesion-and-modes.md#cohesion-dw).
 
 ## Advances
 

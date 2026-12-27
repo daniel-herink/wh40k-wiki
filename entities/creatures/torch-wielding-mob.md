@@ -3,7 +3,7 @@ title: "Torch-Wielding Mob"
 slug: torch-wielding-mob
 type: creature
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [rt]
 tags: [creature, people-of-the-imperium, line-rt]
 sources:
@@ -45,7 +45,7 @@ sources:
 
 **Vast and Overwhelming:** A mob is composed of dozens or even hundreds of individuals and is capable of attacking many Explorers at once. It can make additional attacks as part of a Standard Attack Action, dividing its attacks as evenly as possible between all enemies it is currently engaging (see Table 5–1: Mob Strength for details). Characters surrounded by a mob suffer a –30 penalty to Tests to Dodge and Parry.
 
-**Wall of Bodies:** Attacks made with melee or ranged weapons against a mob deal half their listed Damage. Weapons with the [Blast](../qualities/blast-quality.md), [Flame](../qualities/flame-quality.md), or [Scatter](../qualities/scatter-quality.md) Quality, or that otherwise cover an area, deal full Damage to a mob. Mobs cannot be Knocked Down, Grappled, or Pinned. Mobs cannot Dodge, Parry, or benefit from cover. Mobs do not gain Fatigue, but instead suffer one Wound (ignoring Armour and Toughness Bonus) for each point of Fatigue that they would gain.
+**Wall of Bodies:** Attacks made with melee or ranged weapons against a mob deal half their listed Damage. Weapons with the [Blast](../qualities/blast-quality.md), [Flame](../qualities/flame-quality.md), or [Scatter](../qualities/scatter-quality.md) Quality, or that otherwise cover an area, deal full Damage to a mob. Mobs cannot be Knocked Down, Grappled, or [Pinned](../rules/combat-circumstances.md#pinning-rt). Mobs cannot Dodge, Parry, or benefit from cover. Mobs do not gain [Fatigue](../rules/injury-and-healing.md#fatigue-rt), but instead suffer one Wound (ignoring Armour and Toughness Bonus) for each point of Fatigue that they would gain.
 
 _Source: RT The Navis Primer, p. 116_
 

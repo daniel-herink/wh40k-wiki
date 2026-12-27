@@ -3,7 +3,7 @@ title: "Slaugth Infiltrator"
 slug: slaugth-infiltrator
 type: creature
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dh1]
 tags: [creature, slaugth, line-dh1]
 sources:
@@ -41,13 +41,13 @@ sources:
 
 ### Special rules
 
-**Elasticity:** The Slaugth can flatten their bodies down or stretch them out to over three times their normal length, increasing their reach and providing a +20 bonus on Grapple and [Climb](../skills/climb-skill.md) tests).
+**Elasticity:** The Slaugth can flatten their bodies down or stretch them out to over three times their normal length, increasing their reach and providing a +20 bonus on [Grapple](../rules/combat-actions.md#combat-actions-table-dh1) and [Climb](../skills/climb-skill.md) tests).
 
-**Undying:** Slaugth cannot be Stunned and ignore penalties for being injured—they are only stopped by Critical effects that inflict “killing” results. They are immune to toxins and diseases.
+**Undying:** Slaugth cannot be [Stunned](../rules/injury-and-healing.md#becoming-stunned-dh1) and ignore penalties for being injured—they are only stopped by Critical effects that inflict “killing” results. They are immune to toxins and diseases.
 
 **Psychic Null:** They cannot be contacted, perceived, influenced or controlled telepathically, and all Psychic Powers and warp abilities targeted directly at them have their Psychic Threshold increased by 10.
 
-**Necrotic:** At will, Slaugth are able to exude a necrotic fluid from their body tissues. This bile is filled with flesheating bacteria and molecular acids that liquefy flesh and even burn through metal. As a result their natural close combat attacks inflict damage classed as both Tearing and Toxic. Wounds so inflicted automatically become infected should the victim survive. Additionally, anyone inflicting Critical Damage on a Slaugth in close combat has a 25% chance of being splashed with the creature’s necrotic fluids, inflicting 1d10 R Toxic Damage. This splash may be Dodged but not Parried.
+**Necrotic:** At will, Slaugth are able to exude a necrotic fluid from their body tissues. This bile is filled with flesheating bacteria and molecular acids that liquefy flesh and even burn through metal. As a result their natural close combat attacks inflict damage classed as both Tearing and Toxic. Wounds so inflicted automatically become infected should the victim survive. Additionally, anyone inflicting [Critical Damage](../rules/critical-damage.md) on a Slaugth in close combat has a 25% chance of being splashed with the creature’s necrotic fluids, inflicting 1d10 R Toxic Damage. This splash may be Dodged but not Parried.
 
 **Shroud Cloak:** In order to pass unseen and conceal their horrific nature, these multi-layered robes and mantles absorb light and seem to move and twitch of their own accord. They provide 3 Armour Points on all locations, and increase the Difficulty of detecting the wearer on scanners by –30, and grants them a +10 bonus on [Concealment](../skills/concealment-skill.md) Tests. By constraining their bodies and commanding the shrouds to conceal them, the Slaugth can pass for misshapen humans.
 

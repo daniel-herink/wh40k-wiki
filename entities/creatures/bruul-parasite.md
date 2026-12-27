@@ -3,7 +3,7 @@ title: "Bruul Parasite"
 slug: bruul-parasite
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dw]
 tags: [creature, other-xenos, line-dw]
 sources:
@@ -50,6 +50,6 @@ Bruul Parasites do not have their own profiles, instead taking on the profile of
 
 **Space Hulk:** Brother Tablin Kyn was a veteran member of the Deathwatch hailing from the Ultramarines Chapter. A champion of many battles, he was lost along with his Kill-team almost ten years ago while purging the space hulk Ghosts of Jericho. His body was never recovered and the Space Hulk was ultimately destroyed by vessels of the Imperial Navy, leaving little doubt in the minds of the Deathwatch that he had been killed. Now, years later, a Battle-Brother wearing Tablin’s armour has been sighted during a pirate attack off the Shoals of Midnight, near the edge of the Iron Collar. Under interrogation, survivors have confirmed that the dead Space Marine, or something much like him was involved. This has led to much debate among the Ordo and the Chapter, and the launch of an investigation into the strange sighting. If it is indeed the lost Battle-Brother, then he must be found and captured, as he is either a traitor, the subject of foul sorcery or vile xenos control, and the truth must be uncovered.
 
-**Hordes:** Bruul Parasites can inhabit a wide range of foes of all sizes and strengths, though usually they choose weaker social creatures as they are easier to control and feed off. If using creatures from the Troops category as hosts, then they will usually be encountered in Hordes and can use the Horde rules (see page 359 in the Deathwatch Rulebook).
+**[Hordes](../rules/hordes.md#hordes-dw):** Bruul Parasites can inhabit a wide range of foes of all sizes and strengths, though usually they choose weaker social creatures as they are easier to control and feed off. If using creatures from the Troops category as hosts, then they will usually be encountered in Hordes and can use the Horde rules (see page 359 in the Deathwatch Rulebook).
 
 _Source: DW Mark of the Xenos, p. 66–67_

@@ -3,7 +3,7 @@ title: "Karrad Vall"
 slug: karrad-vall
 type: npc
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [rt]
 tags: [npc, heretics-and-cultists, line-rt]
 sources:
@@ -109,7 +109,7 @@ More information on Karrad Vall can be found on page 356 of the ROGUE TRADER Rul
 Karrad Vall’s Reaver aspect carries a deadly and beautiful Daemon Weapon known as Bane. Little is known about this weapon other than its name and appearance. At first glance it appears as a relatively normal, if not ornate, cavalry sabre with a silver hilt inlaid with garnet and onyx. Once drawn, however, its heavy, rune-etched, singleedged blade bursts into blue-black flames that crackle and keen in an extremely disconcerting way. This weapon is extremely dangerous, and is inhabited by a particularly canny and bloody-minded daemon who dearly loves the taste of man-flesh. Bane has the following special abilities:
 
 - Sharp as Sin: Grants the weapon the [Tearing](../qualities/tearing-quality.md) Quality.
-- Hungering: When Bane deals Critical Damage, it deals 5 additional points of Damage.
+- Hungering: When Bane deals [Critical Damage](../rules/critical-damage.md), it deals 5 additional points of Damage.
 - Dark Fire: On a successful attack, the victim must make an Challenging (+0) Agility Test or be set on fire. See Page 260 of ROGUE TRADER for more information on fire damage.
 - Aetheric Render: Bane’s lust for the flesh of mankind cannot be stopped by mundane technology or weak mortal psychic powers. Attacks from this weapon bypass all armour, psychic defences, and forcefields, and all living creatures struck must pass a Challenging (+0) Toughness Test or be immediately killed.
 - Uncanny Resilience: Bane is not destroyed by a power field.

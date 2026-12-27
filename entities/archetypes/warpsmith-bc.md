@@ -3,7 +3,7 @@ title: "Warpsmith (BC)"
 slug: warpsmith-bc
 type: bc-archetype
 created: 2026-12-24
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [bc]
 tags: [archetype, line-bc]
 sources:
@@ -21,7 +21,7 @@ Black Crusade [archetype](archetypes.md).
 
 **Advanced archetype:** a character made with this archetype is roughly equivalent to a newly created Chaos Space Marine character who has received an additional 3,600 experience points. The GM is advised to grant no additional starting experience.
 
-**Characteristic Bonus:** Warpsmiths gain +5 Intelligence, +5 Toughness, +15 Corruption Points, and +9 Infamy
+**Characteristic Bonus:** Warpsmiths gain +5 Intelligence, +5 Toughness, +15 Corruption Points, and +9 [Infamy](../rules/infamy.md#infamy-bc)
 
 **Starting Skills:** [Command](../skills/command-skill.md) or [Trade](../skills/trade-skill.md) (Armourer), [Common Lore](../skills/common-lore-skill.md) (Adeptus Mechanicus, Tech), Deception or [Scrutiny](../skills/scrutiny-skill.md), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Adeptus Mechanicus), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Daemonology) or (The Warp), [Linguistics](../skills/linguistics-skill.md) (Techna-Lingua), [Medicae](../skills/medicae-skill.md), [Scholastic Lore](../skills/scholastic-lore-skill.md) (Occult), [Tech-Use](../skills/tech-use-skill.md), [Security](../skills/security-skill.md) or [Tech-Use](../skills/tech-use-skill.md) +10
 

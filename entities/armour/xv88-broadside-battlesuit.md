@@ -2,8 +2,8 @@
 title: "XV88 Broadside Battlesuit"
 slug: xv88-broadside-battlesuit
 type: armour
-created: 2026-12-24
-updated: 2026-12-26
+created: 2026-12-27
+updated: 2026-12-27
 lines: [rt]
 tags: [armour, battlesuit, tau, line-rt]
 sources:
@@ -54,5 +54,5 @@ While piloting a XV88 Broadside Battlesuit an Explorer gains the following benef
 - **Blacksun Filtration Systems:** This system gives the Explorer the benefits of a blacksun filter (see page 112).
 - **Enhanced Motive Systems:** While piloting the battlesuit, an Explorer’s Strength Characteristic counts as 65 and he gains the Size (Enormous) Trait and the Auto-Stabilised Trait. If for any reason this Primary System becomes disabled, the battlesuit cannot move until it is repaired.
 - **Environmental Seal:** So long as the suit’s power source is viable and the seal remains intact, the XV88 Broadside Battlesuit provides the Explorer piloting it with breathable air and full protection from the elements.
-- **Early Warning Override:** Once per Encounter, the Explorer may make an Overwatch Action as a Reaction.
+- **Early Warning Override:** Once per Encounter, the Explorer may make an [Overwatch](../rules/combat-actions.md#combat-actions-table-rt) Action as a Reaction.
 - **Multi-tracker:** The Explorer may fire a weapon with each hand as if he had the Two-Weapon Wielder Talent. If he possesses this Talent already, he gains an additional +10 bonus when making an attack with a weapon in each hand.

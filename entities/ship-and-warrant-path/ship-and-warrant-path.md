@@ -18,7 +18,7 @@ sources:
 
 **Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
-How a Rogue Trader group sets its starting Ship Points and Profit Factor. Make one choice in each stage, from top to bottom.
+How a Rogue Trader group sets its starting Ship Points and [Profit Factor](../rules/profit-factor-and-acquisition.md#profit-factor-rt). Make one choice in each stage, from top to bottom.
 
 ## Chart
 

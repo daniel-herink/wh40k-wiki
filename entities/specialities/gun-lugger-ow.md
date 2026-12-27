@@ -3,7 +3,7 @@ title: "Gun Lugger (OW)"
 slug: gun-lugger-ow
 type: ow-speciality
 created: 2026-12-24
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [ow]
 tags: [speciality, advanced, line-ow]
 sources:
@@ -29,7 +29,7 @@ Only War [advanced speciality](specialities.md).
 
 ## Specialist advances
 
-The Gun Lugger may purchase the following Advances to enhance his own abilities and the abilities of his Comrade.
+The Gun Lugger may purchase the following Advances to enhance his own abilities and the abilities of his [Comrade](../rules/comrades.md#comrades-in-combat-ow).
 
 ### Ballistic Fury
 

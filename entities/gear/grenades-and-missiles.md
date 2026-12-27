@@ -658,7 +658,7 @@ _Source: DW Living Errata v1.1, p. 12_
 
 ### Description
 
-Stun grenades use a combination of a loud explosive and a flash of light to momentarily incapacitate targets without causing lasting injury before an assault is launched, making them an excellent opener in non-lethal engagements. Anyone caught in a stun grenade’s blast must pass a Challenging (+0) Toughness Test or become Stunned for 1d10 rounds. Photo-visors and sealed armour provide a +20 bonus to this Test, while input filtering renders one completely immune.
+Stun grenades use a combination of a loud explosive and a flash of light to momentarily incapacitate targets without causing lasting injury before an assault is launched, making them an excellent opener in non-lethal engagements. Anyone caught in a stun grenade’s blast must pass a Challenging (+0) Toughness Test or become [Stunned](../rules/injury-and-healing.md) for 1d10 rounds. Photo-visors and sealed armour provide a +20 bonus to this Test, while input filtering renders one completely immune.
 
 _Source: DW Core Rulebook, p. 152_
 
@@ -813,7 +813,7 @@ _Source: DH1 The Lost Dataslate (The Lathe Worlds Companion), p. 10_
 
 ### Description
 
-Choke gas is commonly used by enforcement agents in the Calixis Sector and the Expanse for riot and crowd control. The reagents released in the gas cloud cause effects ranging from burning eyes and incapacited breathing to acute respiratory failure in the weak and elderly. Anyone within 10 metres of a detonating Choke grenade must pass a Challenging (+0) Toughness Test or suffer one level of Fatigue for each degree of failure. If they fail the test by more than five degrees they begin to Suffocate (see ROGUE TRADER, page 261). This grenade may be thrown, or fired from a grenade launcher.
+Choke gas is commonly used by enforcement agents in the Calixis Sector and the Expanse for riot and crowd control. The reagents released in the gas cloud cause effects ranging from burning eyes and incapacited breathing to acute respiratory failure in the weak and elderly. Anyone within 10 metres of a detonating Choke grenade must pass a Challenging (+0) Toughness Test or suffer one level of [Fatigue](../rules/injury-and-healing.md) for each degree of failure. If they fail the test by more than five degrees they begin to Suffocate (see ROGUE TRADER, page 261). This grenade may be thrown, or fired from a grenade launcher.
 
 _Source: RT Into the Storm, p. 117_
 
@@ -1314,7 +1314,7 @@ _Source: OW Living Errata v1.0, p. 2_
 
 ### Description
 
-Grenades use a violent EMP pulse to disrupt all electrically based devices nearby, including energy weapons, powered armour, force fields, bionics, and most vehicles. All electrical devices—including energy weapons, bionic systems, and vehicles—in the blast radius cease to operate for 1d5 rounds, as if their power had run out. If a Haywire Grenade explodes directly on a vehicle, the vehicle immediately suffers a critical hit as if the user had scored Righteous Fury (see page 177), adding 1 to the critical hit result. These fearsome weapons are extremely difficult to come by—some say they are the weapons of the mysterious Eldar. This grenade may only be thrown.
+Grenades use a violent EMP pulse to disrupt all electrically based devices nearby, including energy weapons, powered armour, force fields, bionics, and most vehicles. All electrical devices—including energy weapons, bionic systems, and vehicles—in the blast radius cease to operate for 1d5 rounds, as if their power had run out. If a Haywire Grenade explodes directly on a vehicle, the vehicle immediately suffers a critical hit as if the user had scored [Righteous Fury](../rules/attacks.md) (see page 177), adding 1 to the critical hit result. These fearsome weapons are extremely difficult to come by—some say they are the weapons of the mysterious Eldar. This grenade may only be thrown.
 
 _Source: RT Into the Storm, p. 117_
 
@@ -1644,7 +1644,7 @@ _Source: DH1 The Inquisitor's Handbook, p. 179 (described under “Cressin Patte
 
 ### Description
 
-With blessed soil from the Shrine World of Maccabeus Quintus mixed into its payload, these frag grenades are considered holy, and highly sought after by devout Imperial Guardsmen. Unavailable through normal Departmento Munitorum channels, it is usually left to Priests of the Adeptus Ministorum to provide these weapons. While Maccabian frag grenades are most representative of the type, many Guardsmen take soil or fragments of rock and masonry from any shrine world that they defend, that it might be incorporated into their armaments. As such, distribution of these weapons often has a positive effect has on the morale of troops, since they carry with them a part of a sacred place. So that wielder has time to whisper a prayer honouring the Emperor, Maccabeus Quintus, and the Emperor once again, Maccabian frag grenades are traditionally constructed with a three-second fuse. The presence of one or more sacred Maccabian frag grenades in a Squad grants all Squad members a +5 bonus to Willpower Tests to resist the effects of Fear and Pinning. Once the last of these sanctified frag grenades has been used, this bonus is lost. However, if the last grenade is used as part of an attack kills or inflicts Critical Damage upon at least one enemy, the bonus persists until the end of the game session even if all of the grenades have been expended. Maccabian frag grenades are always of Good or [Best Craftsmanship](../qualities/craftsmanship.md).
+With blessed soil from the Shrine World of Maccabeus Quintus mixed into its payload, these frag grenades are considered holy, and highly sought after by devout Imperial Guardsmen. Unavailable through normal Departmento Munitorum channels, it is usually left to Priests of the Adeptus Ministorum to provide these weapons. While Maccabian frag grenades are most representative of the type, many Guardsmen take soil or fragments of rock and masonry from any shrine world that they defend, that it might be incorporated into their armaments. As such, distribution of these weapons often has a positive effect has on the morale of troops, since they carry with them a part of a sacred place. So that wielder has time to whisper a prayer honouring the Emperor, Maccabeus Quintus, and the Emperor once again, Maccabian frag grenades are traditionally constructed with a three-second fuse. The presence of one or more sacred Maccabian frag grenades in a Squad grants all Squad members a +5 bonus to Willpower Tests to resist the effects of Fear and [Pinning](../rules/combat-circumstances.md). Once the last of these sanctified frag grenades has been used, this bonus is lost. However, if the last grenade is used as part of an attack kills or inflicts [Critical Damage](../rules/critical-damage.md) upon at least one enemy, the bonus persists until the end of the game session even if all of the grenades have been expended. Maccabian frag grenades are always of Good or [Best Craftsmanship](../qualities/craftsmanship.md).
 
 _Source: OW Hammer of the Emperor, p. 116_
 

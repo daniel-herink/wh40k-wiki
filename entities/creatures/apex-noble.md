@@ -3,7 +3,7 @@ title: "Apex Noble"
 slug: apex-noble
 type: creature
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dh2]
 tags: [creature, people-of-the-imperium, line-dh2]
 sources:
@@ -45,7 +45,7 @@ sources:
 
 ### Special rules
 
-**Do You Know Who I Am?:** The Apex noble can, as a Full Action, make an Ordinary (+10) [Charm](../skills/charm-skill.md) test. If he succeeds on the test, a number of characters in line of sight and earshot (up to the noble’s Fellowship bonus in metres) suffer one level of temporary Fatigue from his overpowering presence. This lasts for a number of rounds equal to the noble’s Fellowship bonus and does not stack with multiple uses. When used in narrative time, this action can be taken as part of conversation.
+**Do You Know Who I Am?:** The Apex noble can, as a Full Action, make an Ordinary (+10) [Charm](../skills/charm-skill.md) test. If he succeeds on the test, a number of characters in line of sight and earshot (up to the noble’s Fellowship bonus in metres) suffer one level of temporary [Fatigue](../rules/injury-and-healing.md#fatigue-dh2) from his overpowering presence. This lasts for a number of rounds equal to the noble’s Fellowship bonus and does not stack with multiple uses. When used in narrative time, this action can be taken as part of conversation.
 
 _Source: DH2 Core Rulebook, p. 398_
 

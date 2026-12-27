@@ -3,7 +3,7 @@ title: "Morgaash Kulgraz"
 slug: morgaash-kulgraz
 type: npc
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [rt]
 tags: [npc, orks, line-rt]
 sources:
@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 56
 
-**Fate Points:** 2
+**[Fate Points](../rules/fate-points.md#using-fate-points-rt):** 2
 
 **Skills:** [Awareness](../skills/awareness-skill.md) +10 (Per), [Barter](../skills/barter-skill.md) (Fel), [Carouse](../skills/carouse-skill.md) (T) +10, [Climb](../skills/climb-skill.md) (S), [Command](../skills/command-skill.md) +20 (Fel), [Common Lore](../skills/common-lore-skill.md) (Ork) (Int) +20, [Common Lore](../skills/common-lore-skill.md) (War) (Int) +20, [Common Lore](../skills/common-lore-skill.md) (Koronus Expanse) (Int), [Dodge](../skills/dodge-skill.md) (Ag), [Intimidate](../skills/intimidate-skill.md) +20 (Str), [Navigation](../skills/navigation-skill.md) (Stellar) (Int), [Pilot](../skills/pilot-skill.md) (Flyers, Space Craft), [Speak Language](../skills/speak-language-skill.md) (Low Gothic, Ork) (Int)
 
@@ -44,7 +44,7 @@ sources:
 
 ### Special rules
 
-**‘Ardest:** Morgash quite simply one of the toughest Orks in the Expanse. He ignores the effects of Blood Loss, the [Toxic](../qualities/toxic-quality.md) Quality, or any adverse environmental conditions not powerful enough to kill him outright, such as poison, disease, extreme temperatures, or even suffocation. Any environmental condition he cannot ignore, such as drowning and vacuum, he gains a +30 bonus to any Toughness Tests to resist, instead.
+**‘Ardest:** Morgash quite simply one of the toughest Orks in the Expanse. He ignores the effects of [Blood Loss](../rules/injury-and-healing.md#blood-loss-rt), the [Toxic](../qualities/toxic-quality.md) Quality, or any adverse environmental conditions not powerful enough to kill him outright, such as poison, disease, extreme temperatures, or even suffocation. Any environmental condition he cannot ignore, such as drowning and vacuum, he gains a +30 bonus to any Toughness Tests to resist, instead.
 
 **Make It Work:** Unreliable Ork weapons are not Unreliable in an Ork’s hands.
 

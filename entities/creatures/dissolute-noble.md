@@ -3,7 +3,7 @@ title: "Dissolute Noble"
 slug: dissolute-noble
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dh1, dh2]
 tags: [creature, people-of-the-imperium, line-dh1, line-dh2]
 sources:
@@ -95,7 +95,7 @@ _Source: DH1 Core Rulebook, p. 340_
 
 #### Special rules
 
-**Do You Know Who I Was?:** The dissolute noble can, as a Full Action, make an Ordinary (+10) [Deceive](../skills/deceive-skill.md) test. If he succeeds on the test, a number of characters in line of sight and earshot (up to his Fellowship bonus in metres) suffers one level of temporary Fatigue from his sordid presence. This effect lasts for a number of rounds equal to his Fellowship bonus and does not stack with multiple uses. When used in narrative time, this action can be taken as part of conversation.
+**Do You Know Who I Was?:** The dissolute noble can, as a Full Action, make an Ordinary (+10) [Deceive](../skills/deceive-skill.md) test. If he succeeds on the test, a number of characters in line of sight and earshot (up to his Fellowship bonus in metres) suffers one level of temporary [Fatigue](../rules/injury-and-healing.md) from his sordid presence. This effect lasts for a number of rounds equal to his Fellowship bonus and does not stack with multiple uses. When used in narrative time, this action can be taken as part of conversation.
 
 _Source: DH2 Core Rulebook, p. 399_
 

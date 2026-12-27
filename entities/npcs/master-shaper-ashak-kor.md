@@ -3,7 +3,7 @@ title: "Master Shaper Ashak Kor"
 slug: master-shaper-ashak-kor
 type: npc
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [rt]
 tags: [npc, tau-empire, line-rt]
 sources:
@@ -25,7 +25,7 @@ sources:
 
 **Wounds:** 15
 
-**Fate Points:** 2
+**[Fate Points](../rules/fate-points.md#using-fate-points-rt):** 2
 
 **Skills:** [Acrobatics](../skills/acrobatics-skill.md) (Ag) +10, [Awareness](../skills/awareness-skill.md) (Per) +10, [Barter](../skills/barter-skill.md) (Fel), [Climb](../skills/climb-skill.md) (S) +10, [Command](../skills/command-skill.md) (Fel) +20, [Concealment](../skills/concealment-skill.md) (Ag) +20, [Dodge](../skills/dodge-skill.md) (Ag) +10, [Intimidate](../skills/intimidate-skill.md) (S), [Silent Move](../skills/silent-move-skill.md) (Ag) +20, [Scrutiny](../skills/scrutiny-skill.md) (Per) +10, [Speak Language](../skills/speak-language-skill.md) (Low Gothic, Kroot, Tau), [Tracking](../skills/tracking-skill.md) (Int) +10, [Survival](../skills/survival-skill.md) (Int) +20, [Swim](../skills/swim-skill.md) (S) +10
 

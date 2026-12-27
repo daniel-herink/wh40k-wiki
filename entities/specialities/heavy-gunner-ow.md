@@ -3,7 +3,7 @@ title: "Heavy Gunner (OW)"
 slug: heavy-gunner-ow
 type: ow-speciality
 created: 2026-12-24
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [ow]
 tags: [speciality, guardsman, line-ow]
 sources:
@@ -31,7 +31,7 @@ Only War [Guardsman speciality](specialities.md).
 
 ## Comrade advances
 
-These are Advances that may be purchased by the Heavy Gunner to enhance the abilities of his Comrade.
+These are Advances that may be purchased by the Heavy Gunner to enhance the abilities of his [Comrade](../rules/comrades.md#comrades-in-combat-ow).
 
 ### Loader
 
@@ -47,7 +47,7 @@ As long as his Comrade is in Cohesion, the Heavy Gunner may use his Comrade’s 
 
 **Cost:** 300 xp
 
-The Heavy Gunner’s Comrade helps brace the weapon for firing, keeping the recoil from throwing off the Heavy Gunner’s aim. Any Semi-Auto Burst or Full-Auto Burst Actions used by the Heavy Gunner this Turn are made with a +10 modifier to the Ballistic Skill Test instead of the modifier normally bestowed by the Action. This Order can only be issued to the Comrade if he is in Cohesion with the Player Character.
+The Heavy Gunner’s Comrade helps brace the weapon for firing, keeping the recoil from throwing off the Heavy Gunner’s aim. Any [Semi-Auto Burst](../rules/combat-actions.md#combat-actions-table-ow) or Full-Auto Burst Actions used by the Heavy Gunner this Turn are made with a +10 modifier to the Ballistic Skill Test instead of the modifier normally bestowed by the Action. This Order can only be issued to the Comrade if he is in Cohesion with the Player Character.
 
 ## Recommended advances
 

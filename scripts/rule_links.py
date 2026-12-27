@@ -125,8 +125,55 @@ def psychic(text, folder):
     return head + "\n".join(out)
 
 
+RULES = "../rules/"
+# term, page, {game line: heading on the page}; a page of several game lines links to the top of the rules page
+GENERAL = [
+    (r"Righteous Fury", "attacks.md", {"dh1": "righteous-fury-dh1", "rt": "righteous-fury-rt", "dw": "righteous-fury-dw", "ow": "righteous-fury-ow", "dh2": "righteous-fury-dh2"}),
+    (r"Zealous Hatred", "attacks.md", {"bc": "zealous-hatred-bc"}),
+    (r"Fate [Pp]oints?", "fate-points.md", {x: f"using-fate-points-{x}" for x in ("dh1", "rt", "dw", "ow", "dh2")}),
+    (r"Stunned", "injury-and-healing.md", {"dh1": "becoming-stunned-dh1", **{x: f"stunned-{x}" for x in ("rt", "dw", "bc", "ow", "dh2")}}),
+    (r"Fatigue", "injury-and-healing.md", {x: f"fatigue-{x}" for x in ("dh1", "rt", "dw", "bc", "ow", "dh2")}),
+    (r"Blood Loss", "injury-and-healing.md", {x: f"blood-loss-{x}" for x in ("dh1", "rt", "dw", "bc", "ow", "dh2")}),
+    (r"Critical Damage", "critical-damage.md", {x: "" for x in ("dh1", "rt", "dw", "bc", "ow", "dh2")}),
+    (r"(?:Pinning|Pinned)", "combat-circumstances.md", {"dh1": "@attacks.md#pinning-dh1", **{x: f"pinning-{x}" for x in ("rt", "dw", "bc", "ow", "dh2")}}),
+    (r"Hordes?", "hordes.md", {"dw": "hordes-dw", "bc": "hordes-bc"}),
+    (r"(?:Full Auto Burst|Semi-Auto Burst|Suppressing Fire|Overwatch|All Out Attack|Called Shot|Grapple)", "combat-actions.md", {x: f"combat-actions-table-{x}" for x in ("dh1", "rt", "dw", "bc", "ow", "dh2")}),
+    (r"Cohesion", "cohesion-and-modes.md", {"dw": "cohesion-dw"}), (r"Requisition", "missions.md", {"dw": "setting-requisition-dw"}), (r"Renown", "missions.md", {"dw": "renown-dw"}),
+    (r"Profit Factor", "profit-factor-and-acquisition.md", {"rt": "profit-factor-rt"}), (r"Acquisition Tests?", "profit-factor-and-acquisition.md", {"rt": "acquisition-tests-rt"}), (r"Achievement Points?", "endeavours.md", {"rt": "achievement-points-rt"}),
+    (r"Infamy", "infamy.md", {"bc": "infamy-bc"}), (r"Logistics Tests?", "logistics.md", {"ow": "the-logistics-test-ow"}), (r"Comrades?", "comrades.md", {"ow": "comrades-in-combat-ow"}),
+    (r"Requisition [Tt]ests?", "requisition.md", {"dh2": "the-requisition-test-dh2"}), (r"Influence", "influence-and-subtlety.md", {"dh2": "influence-dh2"}), (r"Subtlety", "influence-and-subtlety.md", {"dh2": "subtlety-dh2"}),
+]
+
+
+def general(text, folder):
+    """Links to the general rules: the first mention of each term on a page, in running text."""
+    if folder in ("rules", "errata") or not any(re.search(g[0], text) for g in GENERAL):
+        return text
+    front = re.match(r"---\n.*?\n---\n", text, re.S)
+    head, body = (front[0], text[front.end():]) if front else ("", text)
+    m = re.search(r"(?m)^lines: \[([^\]]*)\]", head)
+    lines = [x.strip() for x in m[1].split(",")] if m else []
+    ls = body.split("\n")
+    for rx, page, at in GENERAL:
+        mine = [x for x in lines if x in at]
+        if not mine or len(at) < 5 and len(lines) > 1 or RULES + page in body and len(at) < 5:      # a word of one game line is only sure on a page of that line
+            continue
+        to = at[mine[0]] if len(lines) == 1 else ""
+        to = RULES + (to[1:] if to.startswith("@") else page + (f"#{to}" if to else ""))
+        if any(f"]({to})" in x and re.search(rf"\[{rx}\]\({re.escape(to)}\)", x) for x in ls):
+            continue
+        for n, line in enumerate(ls):
+            if line.startswith(("#", "_Source", "|", "<!--")) or not re.search(rx, line):
+                continue
+            new = once(line, rx, to)
+            if new != line:
+                ls[n] = new
+                break
+    return head + "\n".join(ls)
+
+
 def add(text, folder):
-    text = psychic(text, folder)
+    text = general(psychic(text, folder), folder)
     if folder == FOLDER:
         return text
     if not re.search(r"(?i)mutation|malignanc|lists in Dark Heresy|Gifts of the Gods|Daemonic Gifts|Archetype of Power|Shock|Mental Trauma", text):

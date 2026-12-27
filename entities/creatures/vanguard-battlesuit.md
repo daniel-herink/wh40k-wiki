@@ -3,7 +3,7 @@ title: "Vanguard Battlesuit"
 slug: vanguard-battlesuit
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dw]
 tags: [creature, tau-empire, line-dw]
 sources:
@@ -44,7 +44,7 @@ sources:
 
 ### Special rules
 
-**Defensive Systems:** An array of shock dischargers, photon charge launchers, and wide-burst gravity pulse generators are mounted across the surface of the battlesuit, operating on subconscious mind-impulse triggers to ensure the fastest response to an enemy attack. As a Reaction, when an enemy closes to within 2m, the pilot may trigger these defensive systems, making an Ordinary (+10) Ballistic Skill Test. If this is successful, then the enemy is shunted 1d5m away and must pass a Challenging (+0) Toughness Test or be Stunned for 1 round.
+**Defensive Systems:** An array of shock dischargers, photon charge launchers, and wide-burst gravity pulse generators are mounted across the surface of the battlesuit, operating on subconscious mind-impulse triggers to ensure the fastest response to an enemy attack. As a Reaction, when an enemy closes to within 2m, the pilot may trigger these defensive systems, making an Ordinary (+10) Ballistic Skill Test. If this is successful, then the enemy is shunted 1d5m away and must pass a Challenging (+0) Toughness Test or be [Stunned](../rules/injury-and-healing.md#stunned-dw) for 1 round.
 
 _Source: DW Ark of Lost Souls, p. 124_
 

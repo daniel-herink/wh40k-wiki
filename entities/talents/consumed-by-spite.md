@@ -3,7 +3,7 @@ title: "Consumed by Spite"
 slug: consumed-by-spite
 type: talent
 created: 2026-12-22
-updated: 2026-12-24
+updated: 2026-12-27
 lines: [dh1]
 tags: [talent, line-dh1]
 sources:
@@ -24,7 +24,7 @@ sources:
 
 ## Rules text
 
-The soul and mind of a Pilgrim of Hayte has been so damaged and consumed by bitterness and malice that there is room for little else. Physical suffering has little meaning to one, other than the pleasure of inflicting it on others. Those with the Talent receive a +10 bonus to resist Fear and any attempt to directly control or influence their minds. In addition, they receive a +30 bonus to resist the effects of Intimidation and Interrogation. They may also ignore the effects of being Stunned with a successful Difficult (–10) Willpower Test.
+The soul and mind of a Pilgrim of Hayte has been so damaged and consumed by bitterness and malice that there is room for little else. Physical suffering has little meaning to one, other than the pleasure of inflicting it on others. Those with the Talent receive a +10 bonus to resist Fear and any attempt to directly control or influence their minds. In addition, they receive a +30 bonus to resist the effects of Intimidation and Interrogation. They may also ignore the effects of being [Stunned](../rules/injury-and-healing.md#becoming-stunned-dh1) with a successful Difficult (–10) Willpower Test.
 
 _Source: DH1 Disciples of the Dark Gods, p. 127_
 

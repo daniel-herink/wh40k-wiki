@@ -3,7 +3,7 @@ title: "Plukus"
 slug: plukus
 type: npc
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [bc]
 tags: [npc, heretics-and-cultists, line-bc]
 sources:
@@ -21,7 +21,7 @@ sources:
 |---|---|---|---|---|---|---|---|---|
 | 25 | 25 | 25 | 37 | 26 | 42 | 26 | 20 | 18 |
 
-**Infamy:** 30
+**[Infamy](../rules/infamy.md#infamy-bc):** 30
 
 **Movement:** 2/4/6/12
 

@@ -3,7 +3,7 @@ title: "Plasma Blaster"
 slug: plasma-blaster
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dh1, rt]
 tags: [weapon, line-dh1, line-rt]
 sources:
@@ -31,6 +31,6 @@ _Source: DH1 The Inquisitor's Handbook, p. 175_
 
 ### Rogue Trader – The Fringe is Yours (fan)
 
-Better understood during ages gone by, the Plasma Blaster is a design that dates to the Great Crusade, able to saturate an unfortunate target in superheated plasma at almost no risk to the operator. Volatile: The weapon automatically confirms Righteous Fury on a roll of 10 for damage.
+Better understood during ages gone by, the Plasma Blaster is a design that dates to the Great Crusade, able to saturate an unfortunate target in superheated plasma at almost no risk to the operator. Volatile: The weapon automatically confirms [Righteous Fury](../rules/attacks.md) on a roll of 10 for damage.
 
 _Source: RT The Fringe is Yours, p. 121 (fan)_

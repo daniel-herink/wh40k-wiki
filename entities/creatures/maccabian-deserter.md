@@ -3,7 +3,7 @@ title: "Maccabian Deserter"
 slug: maccabian-deserter
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dw]
 tags: [creature, outlaws-and-renegades, line-dw]
 sources:
@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 10
 
-**Armour:** [Flak Armour](../armour/flak-armour.md) (All 4, Horde 4)
+**Armour:** [Flak Armour](../armour/flak-armour.md) (All 4, [Horde](../rules/hordes.md#hordes-dw) 4)
 
 **Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Climb](../skills/climb-skill.md) (S), [Lore: Common](../skills/common-lore-skill.md) (War) (Int), [Speak Language](../skills/speak-language-skill.md) (Low Gothic) (Int), [Survival](../skills/survival-skill.md) (Int) +10
 

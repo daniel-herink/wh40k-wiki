@@ -3,7 +3,7 @@ title: "Prefectus Primus Marlya Sindegrosse"
 slug: prefectus-primus-marlya-sindegrosse
 type: npc
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [rt]
 tags: [npc, people-of-the-imperium, line-rt]
 sources:
@@ -42,7 +42,7 @@ sources:
 
 **Representative Abilities:** Satrap, Administrative Expert.
 
-**Satrap:** A Satrap Representative provides a additional +5 bonus to Profit Factor to the Explorers for the purposes of purchasing goods on their own particular Colony.
+**Satrap:** A Satrap Representative provides a additional +5 bonus to [Profit Factor](../rules/profit-factor-and-acquisition.md#profit-factor-rt) to the Explorers for the purposes of purchasing goods on their own particular Colony.
 
 **Administrative Expert:** Any Colony overseen by this Representative increases its Productivity by +2 so long as its Order is greater than its Size.
 

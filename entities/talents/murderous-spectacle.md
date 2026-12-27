@@ -3,7 +3,7 @@ title: "Murderous Spectacle"
 slug: murderous-spectacle
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-27
 lines: [rt]
 tags: [talent, line-rt, fan-made]
 authority: fan
@@ -23,6 +23,6 @@ sources:
 
 ## Rules text
 
-When the Harlequin performs a Charge action, he may spend a Fate Point. If he does so, his melee weapon improves its damage characteristic by 1d10. This cannot bring a melee weapon to perform more than three damage die.
+When the Harlequin performs a Charge action, he may spend a [Fate Point](../rules/fate-points.md#using-fate-points-rt). If he does so, his melee weapon improves its damage characteristic by 1d10. This cannot bring a melee weapon to perform more than three damage die.
 
 _Source: RT The Fringe is Yours, p. 9 (fan)_

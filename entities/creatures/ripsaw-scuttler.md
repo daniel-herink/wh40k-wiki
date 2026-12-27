@@ -3,7 +3,7 @@ title: "Ripsaw Scuttler"
 slug: ripsaw-scuttler
 type: creature
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dh1]
 tags: [creature, beasts-and-monsters, line-dh1]
 sources:
@@ -45,7 +45,7 @@ _Includes Strength Bonus._
 
 **Quills:** Any creature in close combat with the Ripsaw that strikes it “bare handed” or with a small weapon such as a knife must pass a Challenging (+0) Agility Test each time he successfully hits the creature or suffer 1d5+1 R (Primitive) Damage to that hand or arm location.
 
-**Chem-Rig:** The Ripsaw has a (remotely triggered) injector rig surgically bonded to it that, when activated, bombards the creature with a cocktail of combat drugs, increasing its strength by +10 and enabling it to ignore Stunning and any negative effects to its Characteristics from Damage or Critical Damage. It will also seek to attack any creature it can lay its bladed limbs on and, unless otherwise controlled or distracted (by being attacked, etc.), continues to savagely rend the carcass of its victim long after it is dead. The rig also contains a massive narcotic dose designed to “stop” the creature—the Ripsaw must pass a Hard (–20) Toughness Test or collapse into twitching unconsciousness for 1d10 hours.
+**Chem-Rig:** The Ripsaw has a (remotely triggered) injector rig surgically bonded to it that, when activated, bombards the creature with a cocktail of combat drugs, increasing its strength by +10 and enabling it to ignore Stunning and any negative effects to its Characteristics from Damage or [Critical Damage](../rules/critical-damage.md). It will also seek to attack any creature it can lay its bladed limbs on and, unless otherwise controlled or distracted (by being attacked, etc.), continues to savagely rend the carcass of its victim long after it is dead. The rig also contains a massive narcotic dose designed to “stop” the creature—the Ripsaw must pass a Hard (–20) Toughness Test or collapse into twitching unconsciousness for 1d10 hours.
 
 _Source: DH1 Disciples of the Dark Gods, p. 91_
 

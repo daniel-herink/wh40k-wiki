@@ -3,7 +3,7 @@ title: "Shocking"
 slug: shocking-quality
 type: quality
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [quality, weapon-quality, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -32,7 +32,7 @@ Quality of: weapons.
 
 ## Rules text
 
-Shocking weapons can Stun their opponents with a powerful surge of energy. A target that takes at least 1 point of Damage from a Shocking weapon, after Armour and Toughness Bonus, must make a Toughness Test, though they receive a +10 bonus for every Armour point they have on the location hit. If they fail, they are Stunned for a number of Rounds equal to half the Damage they suffered.
+Shocking weapons can Stun their opponents with a powerful surge of energy. A target that takes at least 1 point of Damage from a Shocking weapon, after Armour and Toughness Bonus, must make a Toughness Test, though they receive a +10 bonus for every Armour point they have on the location hit. If they fail, they are [Stunned](../rules/injury-and-healing.md) for a number of Rounds equal to half the Damage they suffered.
 
 _Source: DH1 Core Rulebook, p. 130_
 
@@ -52,6 +52,6 @@ _Source: OW Core Rulebook, p. 174_
 
 ### Dark Heresy (2nd ed.)
 
-Shocking weapons can incapacitate their opponents with a powerful surge of energy or other non-lethal means. A target that takes at least 1 point of damage from a Shocking weapon (after Armour and Toughness bonus) must make a Challenging (+0) Toughness test. If he fails, he suffers 1 level of Fatigue and is Stunned for a number of rounds equal to half of his degrees of failure (rounding up).
+Shocking weapons can incapacitate their opponents with a powerful surge of energy or other non-lethal means. A target that takes at least 1 point of damage from a Shocking weapon (after Armour and Toughness bonus) must make a Challenging (+0) Toughness test. If he fails, he suffers 1 level of [Fatigue](../rules/injury-and-healing.md) and is Stunned for a number of rounds equal to half of his degrees of failure (rounding up).
 
 _Source: DH2 Core Rulebook, p. 150_

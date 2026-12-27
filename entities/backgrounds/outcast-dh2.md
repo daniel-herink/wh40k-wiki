@@ -3,7 +3,7 @@ title: "Outcast (DH2)"
 slug: outcast-dh2
 type: dh2-background
 created: 2026-12-24
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dh2]
 tags: [background, line-dh2]
 sources:
@@ -25,7 +25,7 @@ Living in the shadow of the might of the Imperium, gangers, criminals, and dregs
 
 **Starting Equipment:** Autopistol or laspistol, chainsword, armoured bodyglove or flak vest, injector, 2 doses of obscura or slaught
 
-**Background Bonus:** _Never Quit:_ An Outcast character counts his Toughness bonus as two higher for purposes of determining Fatigue.
+**Background Bonus:** _Never Quit:_ An Outcast character counts his Toughness bonus as two higher for purposes of determining [Fatigue](../rules/injury-and-healing.md#fatigue-dh2).
 
 **Background Aptitude:** Fieldcraft or Social
 

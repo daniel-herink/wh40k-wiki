@@ -32,7 +32,7 @@ sources:
 
 **Starting wounds:** Cleansed characters start the game with d5+8 Wounds.
 
-**Fate points:** Roll 1d10 to determine your starting Fate Points. On a 1–3, you begin with 2 Fate Points; on a 4–9, you begin with 3 Fate Points; on a 10 you begin with 4 Fate Points.
+**[Fate points](../rules/fate-points.md#using-fate-points-dh1):** Roll 1d10 to determine your starting Fate Points. On a 1–3, you begin with 2 Fate Points; on a 4–9, you begin with 3 Fate Points; on a 10 you begin with 4 Fate Points.
 
 **Random home world:** 96–00 on d100 (p. 9).
 

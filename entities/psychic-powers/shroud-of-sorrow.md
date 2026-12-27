@@ -3,7 +3,7 @@ title: "Shroud of Sorrow"
 slug: shroud-of-sorrow
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dw]
 tags: [psychic-power, eldar-harlequin, line-dw]
 sources:
@@ -28,7 +28,7 @@ Discipline: [Eldar Harlequin](../psychic-disciplines/eldar-harlequin.md)
 
 ### Deathwatch
 
-Ailill Nuada is capable of creating a psychic field that is part performance and part hallucination, surrounding herself and her allies in this protective veil and confounding her foes. As long as she sustains the power, enemies attempting to use ranged attacks or ranged psychic powers against Ailill Nuada or an ally within range of her must pass a Very Hard (–30) [Awareness](../skills/awareness-skill.md) Test before attacking. If they fail, their attacks fall short or miss entirely, regardless of their rolls. If an enemy fails by three or more Degrees of Failure, he falls into a stupor and is Stunned until the end of his next Turn.
+Ailill Nuada is capable of creating a psychic field that is part performance and part hallucination, surrounding herself and her allies in this protective veil and confounding her foes. As long as she sustains the power, enemies attempting to use ranged attacks or ranged psychic powers against Ailill Nuada or an ally within range of her must pass a Very Hard (–30) [Awareness](../skills/awareness-skill.md) Test before attacking. If they fail, their attacks fall short or miss entirely, regardless of their rolls. If an enemy fails by three or more Degrees of Failure, he falls into a stupor and is [Stunned](../rules/injury-and-healing.md#stunned-dw) until the end of his next Turn.
 
 _Source: DW The Outer Reach, p. 64_
 

@@ -3,7 +3,7 @@ title: "Cauterise"
 slug: cauterise
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-27
 lines: [dh2]
 tags: [psychic-power, pyromancy, line-dh2]
 sources:
@@ -30,6 +30,6 @@ Discipline: [Pyromancy](../psychic-disciplines/pyromancy.md)
 
 With careful application of his powers, the psyker applies intense heat to a wound on his own flesh or to the flesh of an ally, quenching the flow of blood. The effect is quite painful, but certainly preferable to bleeding to death. The use of this power generates a focused and intense heat that rivals advanced medicae equipment, and certainly far exceeds the effects of ordinary battlefield cauterisations.
 
-The psyker chooses himself or another character he can physically touch. If the target is suffering from Blood Loss, successfully using the power removes that condition.
+The psyker chooses himself or another character he can physically touch. If the target is suffering from [Blood Loss](../rules/injury-and-healing.md#blood-loss-dh2), successfully using the power removes that condition.
 
 _Source: DH2 Core Rulebook, p. 207_

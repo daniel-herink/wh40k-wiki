@@ -3,7 +3,7 @@ title: "Hadarak Fel"
 slug: hadarak-fel
 type: npc
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [rt]
 tags: [npc, outlaws-and-renegades, line-rt]
 sources:
@@ -64,7 +64,7 @@ _Source: RT Core Rulebook, p. 393_
 
 **Wounds:** 22
 
-**Profit Factor:** 45
+**[Profit Factor](../rules/profit-factor-and-acquisition.md#profit-factor-rt):** 45
 
 **Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Barter](../skills/barter-skill.md) (Fel), [Charm](../skills/charm-skill.md) (Fel) +20, [Commerce](../skills/commerce-skill.md) (Fel) +10, [Command](../skills/command-skill.md) (Fel) +20, [Common Lore](../skills/common-lore-skill.md) (Imperium, Void, Imperial Navy, War) (Int), [Deceive](../skills/deceive-skill.md) (Fel) +20, [Dodge](../skills/dodge-skill.md) (Ag) +10, [Intimidate](../skills/intimidate-skill.md) (S), [Interrogation](../skills/interrogation-skill.md) (Fel) +10, [Inquiry](../skills/inquiry-skill.md) (Fel), [Navigation](../skills/navigation-skill.md) (Stellar) (Int) +10, [Speak Language](../skills/speak-language-skill.md) (High Gothic, Low Gothic) +10
 

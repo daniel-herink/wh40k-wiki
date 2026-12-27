@@ -3,7 +3,7 @@ title: "Archon Salaine Morn"
 slug: archon-salaine-morn
 type: npc
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [rt]
 tags: [npc, dark-eldar, line-rt]
 sources:
@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 3
 
-**Fate Points:** 3
+**[Fate Points](../rules/fate-points.md#using-fate-points-rt):** 3
 
 **Skills:** [Acrobatics](../skills/acrobatics-skill.md) (Ag) +10, [Awareness](../skills/awareness-skill.md) (Per) +20, [Chem-Use](../skills/chem-use-skill.md) (Int) +10, [Command](../skills/command-skill.md) (Fel) +20, [Common Lore](../skills/common-lore-skill.md) (Dark Eldar) (Int) +20, [Dodge](../skills/dodge-skill.md) (Ag) +10, [Intimidate](../skills/intimidate-skill.md) (S) +20, [Silent Move](../skills/silent-move-skill.md) (Ag), [Sleight of Hand](../skills/sleight-of-hand-skill.md) (Ag)
 

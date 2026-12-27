@@ -3,7 +3,7 @@ title: "Rubric Marine"
 slug: rubric-marine
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [bc]
 tags: [creature, chaos-space-marines, line-bc]
 sources:
@@ -44,9 +44,9 @@ sources:
 
 ### Special rules
 
-**All is Dust…:** Rubric Marines are little more than walking suits of armour, their bodies and minds reduced to dust by Ahriman’s spell. A Rubric Marine gains immunity from Fatigue, Fear, Pinning, Poisons, Diseases, Suffocation, most environmental hazards, Stunning, and any mind-influencing psychic effects. However, death results when Damage exceeds the Rubric Marine’s wounds. For Loyalty Tests, Rubric Marines use a value of 40.
+**All is Dust…:** Rubric Marines are little more than walking suits of armour, their bodies and minds reduced to dust by Ahriman’s spell. A Rubric Marine gains immunity from [Fatigue](../rules/injury-and-healing.md#fatigue-bc), Fear, [Pinning](../rules/combat-circumstances.md#pinning-bc), Poisons, Diseases, Suffocation, most environmental hazards, Stunning, and any mind-influencing psychic effects. However, death results when Damage exceeds the Rubric Marine’s wounds. For Loyalty Tests, Rubric Marines use a value of 40.
 
-**Slow and Purposeful:** Rubric Marines are utterly relentless, calmly striding into the thick of battle with bolters blazing. Rubric Marines may declare Suppressing Fire as a Half Action, however, they are unable to declare a Run Action (included above.) Legion Bolter includes the effects of the Tzeentchian Inferno Bolts GM Note: Rubric Marines also make for excellent NPCs and Adversaries, and can be added to many adventures in which the Heretics are questing for or transporting mysterious tomes, arcane devices, or other items that the Thousand Sons would eagerly seek to acquire.
+**Slow and Purposeful:** Rubric Marines are utterly relentless, calmly striding into the thick of battle with bolters blazing. Rubric Marines may declare [Suppressing Fire](../rules/combat-actions.md#combat-actions-table-bc) as a Half Action, however, they are unable to declare a Run Action (included above.) Legion Bolter includes the effects of the Tzeentchian Inferno Bolts GM Note: Rubric Marines also make for excellent NPCs and Adversaries, and can be added to many adventures in which the Heretics are questing for or transporting mysterious tomes, arcane devices, or other items that the Thousand Sons would eagerly seek to acquire.
 
 _Source: BC Tome of Fate, p. 44_
 

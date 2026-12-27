@@ -3,7 +3,7 @@ title: "Broken Chains Mutant Thug"
 slug: broken-chains-mutant-thug
 type: creature
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dh1]
 tags: [creature, mutants, line-dh1]
 sources:
@@ -41,7 +41,7 @@ sources:
 
 **Clawed/Fanged:** The mutant gains razor claws, a fanged maw, barbed flesh or some other form of natural weapon. It gains the Natural Weapon trait (either I or R Damage).
 
-**Multiple Appendages:** The mutant has sprouted additional functioning limbs in the shape of arms, tentacles or a prehensile tail (or tails). It gains the Ambidextrous and Two-Weapon Wielder talents, and a +10 bonus on [Climb](../skills/climb-skill.md) Tests and Grapple attacks.
+**Multiple Appendages:** The mutant has sprouted additional functioning limbs in the shape of arms, tentacles or a prehensile tail (or tails). It gains the Ambidextrous and Two-Weapon Wielder talents, and a +10 bonus on [Climb](../skills/climb-skill.md) Tests and [Grapple](../rules/combat-actions.md#combat-actions-table-dh1) attacks.
 
 _Source: DH1 Purge the Unclean, p. 131_
 

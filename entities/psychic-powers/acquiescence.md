@@ -3,7 +3,7 @@ title: "Acquiescence"
 slug: acquiescence
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [bc]
 tags: [psychic-power, slaanesh-powers, line-bc]
 sources:
@@ -29,7 +29,7 @@ Discipline: [Slaanesh Powers](../psychic-disciplines/slaanesh-powers.md)
 
 ### Black Crusade
 
-The Sorcerer conjures a spark of delusion, overwhelming the target’s mind with contradictory thoughts and feelings that drive him to distraction, incapable of performing any action amidst the psychic fog. Slaanesh sorcerers sometimes describe the power as a silvery fog that overwhelms all sensation, conjured with entrancing words whispered under the breath. The Sorcerer nominates a single enemy within range, who resists the power with a Willpower Test. Every Degree of Success on the Sorcerer’s [Focus Power Test](../psychic-rules/using-psychic-powers.md) causes the victim to be Stunned for 1 turn. Losing the Test by five or more Degrees causes the victim to be rendered unconscious instead.
+The Sorcerer conjures a spark of delusion, overwhelming the target’s mind with contradictory thoughts and feelings that drive him to distraction, incapable of performing any action amidst the psychic fog. Slaanesh sorcerers sometimes describe the power as a silvery fog that overwhelms all sensation, conjured with entrancing words whispered under the breath. The Sorcerer nominates a single enemy within range, who resists the power with a Willpower Test. Every Degree of Success on the Sorcerer’s [Focus Power Test](../psychic-rules/using-psychic-powers.md) causes the victim to be [Stunned](../rules/injury-and-healing.md#stunned-bc) for 1 turn. Losing the Test by five or more Degrees causes the victim to be rendered unconscious instead.
 
 Also known as: Moment of Submission, Silver Haze.
 

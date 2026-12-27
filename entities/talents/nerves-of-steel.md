@@ -3,7 +3,7 @@ title: "Nerves of Steel"
 slug: nerves-of-steel
 type: talent
 created: 2026-12-22
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dh1, rt, dw, bc, ow]
 tags: [talent, line-dh1, line-rt, line-dw, line-bc, line-ow]
 sources:
@@ -30,7 +30,7 @@ sources:
 
 ## Rules text
 
-You are able to remain calm, even when bullets fly past and bombs fall around you. You may re-roll a failed Willpower Test to avoid or recover from Pinning.
+You are able to remain calm, even when bullets fly past and bombs fall around you. You may re-roll a failed Willpower Test to avoid or recover from [Pinning](../rules/combat-circumstances.md).
 
 _Source: DH1 Core Rulebook, p. 120_
 

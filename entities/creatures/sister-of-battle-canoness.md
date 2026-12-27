@@ -3,7 +3,7 @@ title: "Sister of Battle Canoness"
 slug: sister-of-battle-canoness
 type: creature
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dh2]
 tags: [creature, people-of-the-imperium, line-dh2]
 sources:
@@ -36,7 +36,7 @@ sources:
 
 **Gear:** 2 Boltgun clips, several books and scrolls of the Imperial Creed, microbead, rebreather, recoil glove, Sororitas power armour
 
-**Fate Points:** 4
+**[Fate Points](../rules/fate-points.md#using-fate-points-dh2):** 4
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
@@ -52,7 +52,7 @@ _Source: DH2 Core Rulebook, p. 297_
 
 ## Description
 
-**Influence Minimum:** 50
+**[Influence](../rules/influence-and-subtlety.md#influence-dh2) Minimum:** 50
 
 **Influence Cost:** 5
 

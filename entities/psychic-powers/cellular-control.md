@@ -3,7 +3,7 @@ title: "Cellular Control"
 slug: cellular-control
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dh1, bc]
 tags: [psychic-power, biomancy, line-dh1, line-bc]
 sources:
@@ -36,7 +36,7 @@ You learn various ways of transcending your body’s natural limitations by bala
 - Gain immunity to all poisons.
 - Ignore the effects of extremes of temperature.
 - Increase any Characteristic— except Weapon Skill and Ballistic Skill—by +10.
-- Gain immunity to Fatigue.
+- Gain immunity to [Fatigue](../rules/injury-and-healing.md).
 - Count as though wearing a void suit in a vacuum (though you still need to breathe).
 
 Each Round you sustain this power, you must succeed on a Toughness Test. On a failed Test, you take 1d5 points of Damage, ignoring your Toughness Bonus and Armour as your body begins to break from the strain.

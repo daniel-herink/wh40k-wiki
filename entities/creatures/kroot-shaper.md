@@ -3,7 +3,7 @@ title: "Kroot Shaper"
 slug: kroot-shaper
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dw, bc, ow, dh2]
 tags: [creature, tau-empire, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -48,7 +48,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Skills:** [Acrobatics](../skills/acrobatics-skill.md) (Ag) +10, [Awareness](../skills/awareness-skill.md) (Per) +10, [Barter](../skills/barter-skill.md) (Fel), [Climb](../skills/climb-skill.md) (S) +10, [Command](../skills/command-skill.md) (Fel) +10, [Concealment](../skills/concealment-skill.md) (Ag) +20, [Dodge](../skills/dodge-skill.md) (Ag) +10, [Silent Move](../skills/silent-move-skill.md) (Ag) +20, [Scrutiny](../skills/scrutiny-skill.md) (Per), [Speak Language](../skills/speak-language-skill.md) (Low Gothic, Kroot, Tau) (Int), [Tracking](../skills/tracking-skill.md) (Int) +10, [Survival](../skills/survival-skill.md) (Int) +20
 
-**Talents:** [Basic Weapon Training](../talents/basic-weapon-training.md) (SP, Primitive), [Combat Sense](../talents/combat-sense.md), [Exotic Weapon Training](../talents/exotic-weapon-training.md) (Kroot Rifle, Tau Pulse Weapons), [Furious Assault](../talents/furious-assault.md), [Hyperactive Nymune Organ](../talents/hyperactive-nymune-organ.md), [Kroot Leap](../talents/kroot-leap.md), [Leap Up](../talents/leap-up.md), [Lightning Attack](../talents/lightning-attack.md), [Lightning Reflexes](../talents/lightning-reflexes.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Universal), [Resistance](../talents/resistance.md) (Fear), [Swift Attack](../talents/swift-attack.md), [Touched by the Fates](../talents/touched-by-the-fates.md) (2 Fate Points)
+**Talents:** [Basic Weapon Training](../talents/basic-weapon-training.md) (SP, Primitive), [Combat Sense](../talents/combat-sense.md), [Exotic Weapon Training](../talents/exotic-weapon-training.md) (Kroot Rifle, Tau Pulse Weapons), [Furious Assault](../talents/furious-assault.md), [Hyperactive Nymune Organ](../talents/hyperactive-nymune-organ.md), [Kroot Leap](../talents/kroot-leap.md), [Leap Up](../talents/leap-up.md), [Lightning Attack](../talents/lightning-attack.md), [Lightning Reflexes](../talents/lightning-reflexes.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Universal), [Resistance](../talents/resistance.md) (Fear), [Swift Attack](../talents/swift-attack.md), [Touched by the Fates](../talents/touched-by-the-fates.md) (2 [Fate Points](../rules/fate-points.md))
 
 **Traits:** [Eater of the Dead](../traits/eaters-of-the-dead.md), [Fieldcraft](../traits/fieldcraft-trait.md), [Kroot Physiology](../traits/kroot-physiology.md), [Natural Weapon](../traits/natural-weapons.md) (Beak), Shamanic Power (choose one), [Unnatural Perception](../traits/unnatural-characteristic.md) (x2), [Unnatural Strength](../traits/unnatural-characteristic.md) (x2)
 
@@ -92,7 +92,7 @@ Kroot are most comfortable wearing light armour or piecemeal protection scavenge
 
 #### Hyperactive Nymune Organ
 
-The Kroot’s nymune organs are hyperactive, storing great amounts of energy. The Kroot’s metabolism is sped up, improving his raw muscle speed, reflexes, and reaction time. The Kroot gains one additional Reaction per round. When taking the Full Move Action, the Kroot may move an extra number of metres equal to his unmodified Agility Bonus. When taking the Run Action, he may double his movement for one Round. He gains one level of Fatigue if he uses this Talent in two consecutive Turns unless he passes a Challenging (+0) Toughness Test.
+The Kroot’s nymune organs are hyperactive, storing great amounts of energy. The Kroot’s metabolism is sped up, improving his raw muscle speed, reflexes, and reaction time. The Kroot gains one additional Reaction per round. When taking the Full Move Action, the Kroot may move an extra number of metres equal to his unmodified Agility Bonus. When taking the Run Action, he may double his movement for one Round. He gains one level of [Fatigue](../rules/injury-and-healing.md) if he uses this Talent in two consecutive Turns unless he passes a Challenging (+0) Toughness Test.
 
 #### Kroot Traits and Talents, Continued
 

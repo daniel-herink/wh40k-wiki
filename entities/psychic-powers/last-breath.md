@@ -3,7 +3,7 @@ title: "Last Breath"
 slug: last-breath
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [bc]
 tags: [psychic-power, biomancy, line-bc]
 sources:
@@ -29,7 +29,7 @@ Discipline: [Biomancy](../psychic-disciplines/biomancy.md)
 
 ### Black Crusade
 
-Suffocation invokes a degree of terror above and beyond many of the other violations one can commit against the body of another. A psyker with this curse may take control of the humours of the target’s body, causing its lungs to secrete a thick, milky liquid. The suffocating foe must best the will of the psyker to expel the fluid and live. On a successful [Focus Power Test](../psychic-rules/using-psychic-powers.md), the psyker gains command of the appropriate humours to secrete this vile liquid in the target’s lungs. The target begins to suffer the effects of Suffocation (see page 257, Black Crusade Core Rulebook) and is considered to be under strenuous activity. If any of the required Toughness Tests succeeds, the target clears his throat and lungs and he is no longer suffocating (although any levels of Fatigue suffered remain).
+Suffocation invokes a degree of terror above and beyond many of the other violations one can commit against the body of another. A psyker with this curse may take control of the humours of the target’s body, causing its lungs to secrete a thick, milky liquid. The suffocating foe must best the will of the psyker to expel the fluid and live. On a successful [Focus Power Test](../psychic-rules/using-psychic-powers.md), the psyker gains command of the appropriate humours to secrete this vile liquid in the target’s lungs. The target begins to suffer the effects of Suffocation (see page 257, Black Crusade Core Rulebook) and is considered to be under strenuous activity. If any of the required Toughness Tests succeeds, the target clears his throat and lungs and he is no longer suffocating (although any levels of [Fatigue](../rules/injury-and-healing.md#fatigue-bc) suffered remain).
 
 Also known as: Drowning Gasps.
 

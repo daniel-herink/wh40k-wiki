@@ -3,7 +3,7 @@ title: "Blessed Birth"
 slug: blessed-birth
 type: background-package
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-27
 lines: [dh1]
 tags: [background-package, line-dh1]
 sources:
@@ -21,7 +21,7 @@ Dark Heresy [background package](background-packages.md), chosen at character cr
 
 ## Effects
 
-**Fate Point:** You are destined for greatness, having been born on a great holy day. The Emperor Himself surely watches over you. You begin play with one additional fate point to a maximum of 3.
+**[Fate Point](../rules/fate-points.md#using-fate-points-dh1):** You are destined for greatness, having been born on a great holy day. The Emperor Himself surely watches over you. You begin play with one additional fate point to a maximum of 3.
 
 ## Background
 

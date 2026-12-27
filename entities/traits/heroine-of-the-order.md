@@ -3,7 +3,7 @@ title: "Heroine of the Order"
 slug: heroine-of-the-order
 type: trait
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-27
 lines: [dh1]
 tags: [trait, ascended-trait, line-dh1]
 sources:
@@ -22,6 +22,6 @@ Ascended Trait of: [Palatine](../careers/palatine-dh1.md) (one of a choice).
 
 ## Rules text
 
-Battles on countless worlds have honed the Palatine’s skill at arms. Against foes for which she has the appropriate Hatred Talent the Palatine treats her weapon as Sanctified and Proven (3). In addition, she will always confirm Righteous Fury against such targets.
+Battles on countless worlds have honed the Palatine’s skill at arms. Against foes for which she has the appropriate Hatred Talent the Palatine treats her weapon as Sanctified and Proven (3). In addition, she will always confirm [Righteous Fury](../rules/attacks.md#righteous-fury-dh1) against such targets.
 
 _Source: DH1 Heresy Begets Retribution (Ascension and Blood of Martyrs Companion), p. 7_

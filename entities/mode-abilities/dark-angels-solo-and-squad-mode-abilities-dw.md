@@ -41,7 +41,7 @@ _Source: DW Core Rulebook, p. 218_
 
 ### Storm of Vengeance
 
-While the Dark Angels adhere to the tenets of the Codex Astartes (for the most part) and are capable of utilising a wide range of tactics, a withering hail of bolter fire is a time-honoured tradition and one frequently used by the Dark Angels. Once per combat, the Battle-Brother may unleash a Storm of Vengeance when making a Semi-auto Burst, Full-Auto Burst, Overwatch or Suppressing Fire action. If the attack hits, the Battle-Brother gains two bonus Degrees of Success on the attack roll.
+While the Dark Angels adhere to the tenets of the Codex Astartes (for the most part) and are capable of utilising a wide range of tactics, a withering hail of bolter fire is a time-honoured tradition and one frequently used by the Dark Angels. Once per combat, the Battle-Brother may unleash a Storm of Vengeance when making a Semi-auto Burst, Full-Auto Burst, [Overwatch](../rules/combat-actions.md#combat-actions-table-dw) or Suppressing Fire action. If the attack hits, the Battle-Brother gains two bonus Degrees of Success on the attack roll.
 
 **Improvements:** At Rank 5 and above, all attempts to Dodge a Storm of Vengeance attack suffer a –20 penalty. At Rank 7 and above, the number of bonus Degrees of Success increases to three.
 
@@ -70,7 +70,7 @@ _Source: DW First Founding, p. 53_
 
 Dark Angels are masters of holding their ground and have a keen understanding of the tactics of overlapping fields of fire and kill zones. While this ability is in effect, the Battle-Brother and those in Support Range of him may take actions normally while maintaining Overwatch (see page 241), such as moving and making attacks.
 
-**Improvement:** If the Battle-Brother is Rank 4 or more, the test to avoid Pinning when caught in a kill zone created by him or those supporting him increases from Hard (–20) to Very Hard (–30).
+**Improvement:** If the Battle-Brother is Rank 4 or more, the test to avoid [Pinning](../rules/combat-circumstances.md#pinning-dw) when caught in a kill zone created by him or those supporting him increases from Hard (–20) to Very Hard (–30).
 
 _Source: DW Core Rulebook, p. 223_
 
@@ -92,7 +92,7 @@ _Source: DW Core Rulebook, p. 226_
 
 ### With Every Last Breath
 
-While even a single Dark Angel still stands in defence of the Imperium, no enemy of Man shall be suffered to live. So resolute are they that even the most grievous of injuries will not cause them to falter. While this ability remains in effect, the Battle-Brother and those in Support Range may ignore the effects of Fatigue and cannot be Stunned.
+While even a single Dark Angel still stands in defence of the Imperium, no enemy of Man shall be suffered to live. So resolute are they that even the most grievous of injuries will not cause them to falter. While this ability remains in effect, the Battle-Brother and those in Support Range may ignore the effects of [Fatigue](../rules/injury-and-healing.md#fatigue-dw) and cannot be [Stunned](../rules/injury-and-healing.md#stunned-dw).
 
 **Improvements:** If the Battle-Brother is Rank 5 or above, he and those in Support Range may also ignore the effects of any Critical Hit which does not cause gross physical trauma (loss of an eye or limb) or death.
 

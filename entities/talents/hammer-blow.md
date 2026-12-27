@@ -29,7 +29,7 @@ sources:
 
 ## Rules text
 
-The Battle-Brother strikes a single blow with such focus and force that it breaks armour and pulps flesh as it strikes. When the Battle-Brother makes an All Out Attack manoeuvre to make a single melee attack, he may add half his Strength Bonus to the weapon’s Armour Penetration. The attack also counts as having the [Shocking](../qualities/shocking-quality.md) quality to represent the concussive force of the blow’s impact.
+The Battle-Brother strikes a single blow with such focus and force that it breaks armour and pulps flesh as it strikes. When the Battle-Brother makes an [All Out Attack](../rules/combat-actions.md) manoeuvre to make a single melee attack, he may add half his Strength Bonus to the weapon’s Armour Penetration. The attack also counts as having the [Shocking](../qualities/shocking-quality.md) quality to represent the concussive force of the blow’s impact.
 
 _Source: DW Core Rulebook, p. 120_
 

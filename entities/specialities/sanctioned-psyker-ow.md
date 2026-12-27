@@ -40,7 +40,7 @@ The character has undergone the Rite of Sanctioning, and wields the powers of th
 
 ## Comrade advances
 
-These are Advances that may be purchased by the Sanctioned Psyker to enhance the abilities of his Comrade.
+These are Advances that may be purchased by the Sanctioned Psyker to enhance the abilities of his [Comrade](../rules/comrades.md#comrades-in-combat-ow).
 
 ### Psy Rating
 
@@ -93,7 +93,7 @@ _Source: OW Core Rulebook, p. 95–96_
 
 **Question:** Can a Sanctioned Psyker use both Favoured of the Warp and Ultimate Sanction when he rolls on Table 7–2: [Psychic Phenomena](../psychic-rules/psychic-phenomena.md#psychic-phenomena-table-ow)? In what order do these abilities resolve?
 
-**Answer:** Yes, a psyker can use both of these abilities to reroll a result on Table 7–2: [Psychic Phenomena](../psychic-rules/psychic-phenomena.md#psychic-phenomena-table-ow), and they resolve in the order that he chooses to activate them. Note that he can even spend a Fate Point to re-roll a result after using both of these abilities (although to re-roll the maximum number of times, he would have to use the Fate Point last, as the result of a re-roll from a Fate Point is always final).
+**Answer:** Yes, a psyker can use both of these abilities to reroll a result on Table 7–2: [Psychic Phenomena](../psychic-rules/psychic-phenomena.md#psychic-phenomena-table-ow), and they resolve in the order that he chooses to activate them. Note that he can even spend a [Fate Point](../rules/fate-points.md#using-fate-points-ow) to re-roll a result after using both of these abilities (although to re-roll the maximum number of times, he would have to use the Fate Point last, as the result of a re-roll from a Fate Point is always final).
 
 _Source: OW Living Errata v1.0 (errata), p. 5_
 

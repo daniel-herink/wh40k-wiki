@@ -111,7 +111,7 @@ At certain milestones in their eternal struggle to survive and (presumably) lear
 
 #### Switch to an Advanced Speciality
 
-At each of these Experience Point milestones, a Player Character can select an Advanced Speciality for which he is eligible (which, for Guardsman Player Characters, includes all of the ones in this volume). If he does so, the Advanced Speciality replaces all of his previous Speciality’s Aptitudes and Specialist Equipment. He retains any Advances that he received for entering his old Speciality and any that he purchased while in that Speciality (including Comrade Advances, which he can still use in his new Advanced Speciality). He retains the Characteristic Bonuses that his original Speciality granted him.
+At each of these Experience Point milestones, a Player Character can select an Advanced Speciality for which he is eligible (which, for Guardsman Player Characters, includes all of the ones in this volume). If he does so, the Advanced Speciality replaces all of his previous Speciality’s Aptitudes and Specialist Equipment. He retains any Advances that he received for entering his old Speciality and any that he purchased while in that Speciality (including [Comrade](../rules/comrades.md#comrades-in-combat-ow) Advances, which he can still use in his new Advanced Speciality). He retains the Characteristic Bonuses that his original Speciality granted him.
 
 #### Switch to Another Eligible Speciality
 

@@ -3,7 +3,7 @@ title: "Chaos Spawn"
 slug: chaos-spawn
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [bc, ow]
 tags: [creature, mutants, line-bc, line-ow]
 sources:
@@ -85,7 +85,7 @@ Followers of Nurgle reduced to Spawndom seem to survive far longer than other Sp
 
 **Traits:** [Crawler](../traits/crawler.md), [Regeneration](../traits/regeneration.md) (2d5), [Toxic](../traits/toxic.md) (3), [Unnatural Toughness](../traits/unnatural-characteristic.md) (8).
 
-**Enveloping Abominations:** Most Foulspawn attempt to envelop those around them, drawing unfortunate victims into their sticky disease-ridden mass. Foulspawn gain a +30 bonus to Tests to Grapple enemies and inflict an additional 2d5 Damage when using the Damage Opponent option of the Grapple Action. A Foulspawn that kills an adversary while Grappling it increases its Regeneration Trait to Regeneration (2d10) and removes all levels of Fatigue it is currently suffering.
+**Enveloping Abominations:** Most Foulspawn attempt to envelop those around them, drawing unfortunate victims into their sticky disease-ridden mass. Foulspawn gain a +30 bonus to Tests to [Grapple](../rules/combat-actions.md) enemies and inflict an additional 2d5 Damage when using the Damage Opponent option of the Grapple Action. A Foulspawn that kills an adversary while Grappling it increases its Regeneration Trait to Regeneration (2d10) and removes all levels of [Fatigue](../rules/injury-and-healing.md) it is currently suffering.
 
 #### Firewyrm (Tzeentch)
 

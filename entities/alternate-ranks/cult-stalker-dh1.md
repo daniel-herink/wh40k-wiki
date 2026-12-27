@@ -3,7 +3,7 @@ title: "Cult-Stalker (DH1)"
 slug: cult-stalker-dh1
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dh1]
 tags: [alternate-rank, line-dh1]
 sources:
@@ -25,7 +25,7 @@ Nearly a decade later, Inquisitor Medina uncovered the blood cult in her investi
 
 Cult-Stalkers need to have a keen eye for detail and strong, inquisitive minds. Those that come from the Scum career are more often than not con-men who use their silver tongues to gain access to a cult and infiltrate its ranks. They pass any information they gain on to their Arbites contacts, who can then swiftly and mercilessly destroy the cult.
 
-1–3 Scrounge 10+1d10 4–5 Confidence 20+FB d10 6–7 Exort 25+SB d10 8–9 Embezzle 35+IB d10 10 Luck 50+FP d10 FB=Fellowship Bonus AB=Agility Bonus IB=Intelligence Bonus FP=Fate Points SB = Strength Bonus
+1–3 Scrounge 10+1d10 4–5 Confidence 20+FB d10 6–7 Exort 25+SB d10 8–9 Embezzle 35+IB d10 10 Luck 50+FP d10 FB=Fellowship Bonus AB=Agility Bonus IB=Intelligence Bonus FP=[Fate Points](../rules/fate-points.md#using-fate-points-dh1) SB = Strength Bonus
 
 ## Requirements
 

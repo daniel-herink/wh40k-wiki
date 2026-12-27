@@ -3,7 +3,7 @@ title: "Disgraced"
 slug: disgraced
 type: origin-path
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-27
 lines: [rt]
 tags: [origin-path, lineage, line-rt]
 sources:
@@ -26,7 +26,7 @@ Pick one of these options and pay its cost from your starting experience.
 
 **Cost:** 100 xp
 
-**Effect:** Gain Carouse as a Trained Skill, and the [Peer](../talents/peer.md) (Underworld) Talent. However, reduce starting Profit Factor by 1.
+**Effect:** Gain Carouse as a Trained Skill, and the [Peer](../talents/peer.md) (Underworld) Talent. However, reduce starting [Profit Factor](../rules/profit-factor-and-acquisition.md#profit-factor-rt) by 1.
 
 Your life has been ill-favoured. With nothing to look up to, no prestige to bear the burden of, your life lacked aspiration, and you have spent years whittling away what little wealth remains, allowing the family reputation to sink even lower as the glorious past grows ever more distant. Even now, you do little but bring it further shame and disrepute.
 
@@ -42,7 +42,7 @@ Your family is not merely disgraced, it is dead. You alone are the sole survivor
 
 **Cost:** 300 xp
 
-**Effect:** Gain Commerce as a trained Skill, and gain a bonus +50 Achievement Points when completing any objective for an Endeavour. However, in spite of the character’s efforts, his family’s resources are still not what they once were; reduce starting Profit Factor by 1.
+**Effect:** Gain Commerce as a trained Skill, and gain a bonus +50 [Achievement Points](../rules/endeavours.md#achievement-points-rt) when completing any objective for an Endeavour. However, in spite of the character’s efforts, his family’s resources are still not what they once were; reduce starting Profit Factor by 1.
 
 Your family’s shame is an outrage you have struggled beneath your whole life. Perhaps inspired by noble ancestors predating the fall from grace, or simply infuriated by the state of the family reputation and resources, you set forth to bring your inheritance back from the brink and return your clan to the glory it knew long ago. With no others to challenge your claim, you have taken control and pushed onwards to achieve something worthy of your ancestors, stopping at nothing to regain their wealth and redeem their honour.
 

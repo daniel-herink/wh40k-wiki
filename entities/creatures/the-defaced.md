@@ -3,7 +3,7 @@ title: "The Defaced"
 slug: the-defaced
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dw]
 tags: [creature, heretics-and-cultists, line-dw]
 sources:
@@ -47,7 +47,7 @@ sources:
 
 ### Special rules
 
-**Scar-warriors:** The Defaced are often surgically altered into killing machines by the Stigmartus. To represent this, the GM should select one Trait from the following list to apply to any group of Defaced (this can be to an individual or to a Horde if the GM wishes).
+**Scar-warriors:** The Defaced are often surgically altered into killing machines by the Stigmartus. To represent this, the GM should select one Trait from the following list to apply to any group of Defaced (this can be to an individual or to a [Horde](../rules/hordes.md#hordes-dw) if the GM wishes).
 
 - Fear 2 (Frightening)
 - Unnatural Strength (x2)

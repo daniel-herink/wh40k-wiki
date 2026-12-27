@@ -3,7 +3,7 @@ title: "The Beast of Thule"
 slug: the-beast-of-thule
 type: npc
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dw]
 tags: [npc, beasts-and-monsters, line-dw]
 sources:
@@ -46,7 +46,7 @@ sources:
 
 **Chameleonic Scales:** The Beast of Thule is covered in chameleonic scales which shimmer and shift to match its surroundings and can make it practically invisible to the naked eye, including most other methods of visual detections such as infrared and ultraviolet scopes. Whenever it uses its [Concealment](../skills/concealment-skill.md) Skill to hide, all Tests to detect it visually suffer a –30 penalty. In addition, the scales allow the Beast to make Concealment Tests as a half action rather than a full action and can even do so when being observed or when their is no nearby cover.
 
-**Flesh Hooks:** The Beast of Thule has dozens of tiny hooks which it can fire from its chest to snare its prey and draw them toward it. These allow it to initiate a Grapple (see page 246 of the DEATHWATCH Core Rulebook) with a target up to 10m away. With every successful Opposed Strength Test the Beast makes as part of the Grapple Action, the target is moved 1m closer to it, plus 1m for each Degree of Success.
+**Flesh Hooks:** The Beast of Thule has dozens of tiny hooks which it can fire from its chest to snare its prey and draw them toward it. These allow it to initiate a [Grapple](../rules/combat-actions.md#combat-actions-table-dw) (see page 246 of the DEATHWATCH Core Rulebook) with a target up to 10m away. With every successful Opposed Strength Test the Beast makes as part of the Grapple Action, the target is moved 1m closer to it, plus 1m for each Degree of Success.
 
 **Hardened Talons:** The Beast of Thule may Parry incoming attacks with its natural weapons. Weapons with the [Power Field](../qualities/power-field-quality.md) Quality do not destroy its natural weapons on a successful parry attempt.
 

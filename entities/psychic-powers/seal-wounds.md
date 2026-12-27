@@ -34,7 +34,7 @@ Discipline: [Biomancy](../psychic-disciplines/biomancy.md)
 
 ### Dark Heresy (1st ed.)
 
-You focus your power to repair your damaged flesh or that of any character within Range. Ragged wounds fuse and cuts vanish. Broken bone knits together, and burnt skin sloughs away as fresh tissue grows beneath. The target of this power removes 1d10 points of Damage plus an amount of Damage equal to your Willpower Bonus. This power can remove Critical Damage as well as normal Damage.
+You focus your power to repair your damaged flesh or that of any character within Range. Ragged wounds fuse and cuts vanish. Broken bone knits together, and burnt skin sloughs away as fresh tissue grows beneath. The target of this power removes 1d10 points of Damage plus an amount of Damage equal to your Willpower Bonus. This power can remove [Critical Damage](../rules/critical-damage.md) as well as normal Damage.
 
 **Overbleed:** For every 5 points by which you exceed the Threshold, you may achieve any of the following: extend the Range by 10 metres, target an additional character within Range, or remove an additional 1d10+WB Damage from the target.
 
@@ -42,7 +42,7 @@ _Source: DH1 Core Rulebook, p. 171_
 
 ### Rogue Trader
 
-Restores 1d10 Wounds plus the user’s Psy Rating to a living target within Range (Critical Damage is removed first). The target also removes the Blood Loss condition if this Technique restores him to Lightly Wounded status or better. Overbleed 5: Increase the Range of this Technique by 10m, OR, remove an additional 1d10 + user’s Psy Rating Wounds, OR affect another legal target within Range.
+Restores 1d10 Wounds plus the user’s Psy Rating to a living target within Range (Critical Damage is removed first). The target also removes the [Blood Loss](../rules/injury-and-healing.md) condition if this Technique restores him to Lightly Wounded status or better. Overbleed 5: Increase the Range of this Technique by 10m, OR, remove an additional 1d10 + user’s Psy Rating Wounds, OR affect another legal target within Range.
 
 _Source: RT Converted Dark Heresy Psychic Powers (fan), p. 11_
 

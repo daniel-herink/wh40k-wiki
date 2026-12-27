@@ -3,7 +3,7 @@ title: "Creos"
 slug: creos
 type: npc
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [bc]
 tags: [npc, heretics-and-cultists, line-bc]
 sources:
@@ -21,7 +21,7 @@ sources:
 |---|---|---|---|---|---|---|---|---|
 | 12 | 14 | 22 | 52 (10) | 09 | 32 | 30 | 20 | 18 |
 
-**Infamy:** 32
+**[Infamy](../rules/infamy.md#infamy-bc):** 32
 
 **Movement:** 1/2/3/4
 

@@ -3,7 +3,7 @@ title: "Commander Flamewing"
 slug: commander-flamewing
 type: npc
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dw]
 tags: [npc, tau-empire, line-dw]
 sources:
@@ -66,7 +66,7 @@ Realising his Hunter Cadre’s position was all but lost and its fate too terrib
 
 ### Ritual of the Ta'lissera
 
-The Ta’lissera is a sacred undertaking made by the members of a single team. The ritual bonds the members together in a microcosm of the Greater Good wherein each individual sheds his individual identity in favour of his role in the group. Those who undertake the Ta’lissera are said to be “bonded,” and the ritual is a solemn one indeed in which each Tau spills a portion of his own blood as a sign of his devotion to the whole. Those who are not bonded view those who are with awe, seeing them as the ultimate adherents of the Greater Good. The Ritual of the Ta’lissera is carried out in many areas of Tau society, but is most frequently undertaken amongst Fire Warrior teams, who enter the crucible of war together and often stand or fall by one another’s deeds. The members of a bonded team will go to any length to aid one another, sacrificing their very lives if needed that the team might succeed in its mission. Members of a bonded team often carry ceremonial knifes, while those piloting battlesuits paint a stylised knife device on their armour. Any Tau (not Kroot, Vespid, or other allied race) Horde or permanent grouping of Elites may be Bonded. This grants the Horde or group the Duty Unto Death Talent so long as the majority of the team members are still alive.
+The Ta’lissera is a sacred undertaking made by the members of a single team. The ritual bonds the members together in a microcosm of the Greater Good wherein each individual sheds his individual identity in favour of his role in the group. Those who undertake the Ta’lissera are said to be “bonded,” and the ritual is a solemn one indeed in which each Tau spills a portion of his own blood as a sign of his devotion to the whole. Those who are not bonded view those who are with awe, seeing them as the ultimate adherents of the Greater Good. The Ritual of the Ta’lissera is carried out in many areas of Tau society, but is most frequently undertaken amongst Fire Warrior teams, who enter the crucible of war together and often stand or fall by one another’s deeds. The members of a bonded team will go to any length to aid one another, sacrificing their very lives if needed that the team might succeed in its mission. Members of a bonded team often carry ceremonial knifes, while those piloting battlesuits paint a stylised knife device on their armour. Any Tau (not Kroot, Vespid, or other allied race) [Horde](../rules/hordes.md#hordes-dw) or permanent grouping of Elites may be Bonded. This grants the Horde or group the Duty Unto Death Talent so long as the majority of the team members are still alive.
 
 ### Airbursting Fragmentation Launcher
 

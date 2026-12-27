@@ -3,7 +3,7 @@ title: "Fydae Strain Plague Zombie"
 slug: fydae-strain-plague-zombie
 type: creature
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dh1]
 tags: [creature, risen-dead, line-dh1]
 sources:
@@ -43,7 +43,7 @@ _Includes Strength Bonus._
 
 ### Special rules
 
-**Walking Dead:** An animate corpse propelled into life by dark forces is, as might be imagined, quite difficult to “kill.” These creatures do not need to breathe, they do not tire, and they are immune to poisons and diseases, as well as many environmental hazards. They do not suffer the effects of being Stunned or the penalties for being injured. In addition, only Critical Wounds suffered to the head or body can destroy them, any suffered to an arm or leg simply renders that limb useless.
+**Walking Dead:** An animate corpse propelled into life by dark forces is, as might be imagined, quite difficult to “kill.” These creatures do not need to breathe, they do not tire, and they are immune to poisons and diseases, as well as many environmental hazards. They do not suffer the effects of being [Stunned](../rules/injury-and-healing.md#becoming-stunned-dh1) or the penalties for being injured. In addition, only Critical Wounds suffered to the head or body can destroy them, any suffered to an arm or leg simply renders that limb useless.
 
 **Unhallowed:** Blessed and Holy weapons inflict double Damage to Plague Zombies.
 

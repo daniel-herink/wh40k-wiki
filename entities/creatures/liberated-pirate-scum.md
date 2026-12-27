@@ -3,7 +3,7 @@ title: "Liberated Pirate Scum"
 slug: liberated-pirate-scum
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [bc]
 tags: [creature, outlaws-and-renegades, line-bc]
 sources:
@@ -30,7 +30,7 @@ sources:
 
 **Skills:** None
 
-**Talents:** Horde (depending on circumstances)
+**Talents:** [Horde](../rules/hordes.md#hordes-bc) (depending on circumstances)
 
 **Gear:** 2 spare clips, low grade pressure suit, various tools
 

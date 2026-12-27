@@ -3,7 +3,7 @@ title: "Weapon Specialist (OW)"
 slug: weapon-specialist-ow
 type: ow-speciality
 created: 2026-12-24
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [ow]
 tags: [speciality, guardsman, line-ow]
 sources:
@@ -31,7 +31,7 @@ Only War [Guardsman speciality](specialities.md).
 
 ## Comrade advances
 
-These are Advances that may be purchased by the Weapon Specialist to enhance the abilities of his Comrade.
+These are Advances that may be purchased by the Weapon Specialist to enhance the abilities of his [Comrade](../rules/comrades.md#comrades-in-combat-ow).
 
 ### Armsman
 
@@ -47,7 +47,7 @@ The Weapons Specialist is a master in the use of many weapons, and often needs d
 
 **Cost:** 300 xp
 
-With just a look, the Weapon Specialist signals his Comrade to lay down a coordinated hail of fire. If the Weapon Specialist’s Comrade is in Cohesion, all of the targets of the Weapon Specialist’s attacks this Turn must take a Challenging (+0) Pinning Test or become Pinned (see Pinning on page 254).
+With just a look, the Weapon Specialist signals his Comrade to lay down a coordinated hail of fire. If the Weapon Specialist’s Comrade is in Cohesion, all of the targets of the Weapon Specialist’s attacks this Turn must take a Challenging (+0) [Pinning](../rules/combat-circumstances.md#pinning-ow) Test or become Pinned (see Pinning on page 254).
 
 ## Recommended advances
 

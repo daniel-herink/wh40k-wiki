@@ -3,7 +3,7 @@ title: "Stranded Ork"
 slug: stranded-ork
 type: creature
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [rt]
 tags: [creature, orks, line-rt]
 sources:
@@ -46,7 +46,7 @@ sources:
 
 ### Special rules
 
-**Mob Rule:** Orks grow in confidence and brutality in the company of their own kind. For every additional Ork within 10 metres, the Ork’s Willpower is increased by +10 to resist the effects of Fear and Pinning.
+**Mob Rule:** Orks grow in confidence and brutality in the company of their own kind. For every additional Ork within 10 metres, the Ork’s Willpower is increased by +10 to resist the effects of Fear and [Pinning](../rules/combat-circumstances.md#pinning-rt).
 
 **Feral Ork Nob:** Like other Orks, Feral Orks grow larger and stronger with age and combat. For every ten Orks, there is one Nob. Increase all of their Characteristics (except Agility) by 5 and he gains the Hulking Trait, and 10 additional Wounds.
 

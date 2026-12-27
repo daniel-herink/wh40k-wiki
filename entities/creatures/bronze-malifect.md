@@ -3,7 +3,7 @@ title: "Bronze Malifect"
 slug: bronze-malifect
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dh1]
 tags: [creature, tech-heresy-and-constructs, line-dh1]
 sources:
@@ -59,7 +59,7 @@ _Includes Strength Bonus._
 
 **Two Hands for Each Throat:** With its many Multiple Arms, the Malifect may make two attacks against every target within reach of its arms each Round.
 
-**Two More to Hold Them Down:** A Malifect typically attempts to Grapple all of the opponents it is attacking. It may continue to make one attack each Round against a successfully Grappled opponent, gaining the normal bonuses and benefits from attacking a Grappled opponent.
+**Two More to Hold Them Down:** A Malifect typically attempts to [Grapple](../rules/combat-actions.md#combat-actions-table-dh1) all of the opponents it is attacking. It may continue to make one attack each Round against a successfully Grappled opponent, gaining the normal bonuses and benefits from attacking a Grappled opponent.
 
 _Source: DH1 Creatures Anathema, p. 17_
 

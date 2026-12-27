@@ -3,7 +3,7 @@ title: "Cyrion Taal"
 slug: cyrion-taal
 type: npc
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [bc]
 tags: [npc, heretics-and-cultists, line-bc]
 sources:
@@ -21,7 +21,7 @@ sources:
 |---|---|---|---|---|---|---|---|---|
 | 42 | 35 | 35 | 32 | 36 | 34 | 35 | 50 | 36 |
 
-**Infamy:** 21
+**[Infamy](../rules/infamy.md#infamy-bc):** 21
 
 **Movement:** 3/6/9/18
 

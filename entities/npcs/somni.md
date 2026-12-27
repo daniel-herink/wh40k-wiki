@@ -3,7 +3,7 @@ title: "Somni"
 slug: somni
 type: npc
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [bc]
 tags: [npc, heretics-and-cultists, line-bc]
 sources:
@@ -21,7 +21,7 @@ sources:
 |---|---|---|---|---|---|---|---|---|
 | 10 | 10 | 12 | 13 | 20 | 38 | 17 | 51 | 49 |
 
-**Infamy:** 28
+**[Infamy](../rules/infamy.md#infamy-bc):** 28
 
 **Movement:** 2/4/6/12
 

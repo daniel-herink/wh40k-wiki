@@ -3,7 +3,7 @@ title: "Exemplary Execution"
 slug: exemplary-execution
 type: trait
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-27
 lines: [bc]
 tags: [trait, horde-trait, line-bc]
 sources:
@@ -12,7 +12,7 @@ sources:
 
 # Exemplary Execution
 
-Applies to: Hordes.
+Applies to: [Hordes](../rules/hordes.md#hordes-bc).
 
 ## Sources
 

@@ -3,7 +3,7 @@ title: "Street Fighting"
 slug: street-fighting
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-27
 lines: [dh1, dw, bc, ow]
 tags: [talent, line-dh1, line-dw, line-bc, line-ow]
 sources:
@@ -26,7 +26,7 @@ sources:
 
 ## Rules text
 
-You are a master of dirty tricks such as the low punch and the knife in the gut. When dealing Critical Damage with an unarmed attack or knife, you deal +2 points of Damage.
+You are a master of dirty tricks such as the low punch and the knife in the gut. When dealing [Critical Damage](../rules/critical-damage.md) with an unarmed attack or knife, you deal +2 points of Damage.
 
 _Source: DH1 Core Rulebook, p. 123_
 

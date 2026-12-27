@@ -23,8 +23,13 @@
 "dh1 p2 The threshold for the Telekinetic Shield described on page 177 should ": [
 "psychic-powers/telekinetic-shield"
 ],
-"dh1 p2 Full Auto Burst, described on page 190, should grant an extra hit for ": [],
-"dh1 p2 The example on page 201 omits an important detail. In that example, th": [],
+"dh1 p2 Full Auto Burst, described on page 190, should grant an extra hit for ": [
+"rules/combat-actions#Full Auto Burst (Full Action) (DH1)",
+"rules/attacks#Combining Difficulties (DH1)"
+],
+"dh1 p2 The example on page 201 omits an important detail. In that example, th": [
+"rules/injury-and-healing#Critical Damage (DH1)"
+],
 "dh1 p2 The Unnatural Characteristic trait described on page 333 should specif": [
 "traits/unnatural-characteristic"
 ],
@@ -390,8 +395,12 @@
 "dh1 p8 Swift Attack on page 122 should include the addition “If you have the ": [
 "talents/swift-attack"
 ],
-"dh1 p8 The entry for Class on page 127 should include an addition under the P": [],
-"dh1 p8 The entry for Range on page 127 should read “All weapons are given an ": [],
+"dh1 p8 The entry for Class on page 127 should include an addition under the P": [
+"rules/combat-circumstances#Point Blank (DH1)"
+],
+"dh1 p8 The entry for Range on page 127 should read “All weapons are given an ": [
+"rules/combat-circumstances#Extreme Range (DH1)"
+],
 "dh1 p8 The entry for Good in the Weapon Craftmanship box on page 128 should i": [
 "qualities/craftsmanship"
 ],
@@ -513,23 +522,52 @@
 "dh1 p10 The Projection power on page 180 should include the addition: “A Proje": [
 "psychic-powers/projection"
 ],
-"dh1 p10 The Degrees of Success and Failure section on page 184 should have the": [],
-"dh1 p10 In the Using Fate Points section on page 185, the first listed use of ": [],
-"dh1 p10 In the Using Fate Points section on page 185, the fourth use of Fate P": [],
-"dh1 p10 The Using Fate Points section on page 185 should include the addition:": [],
-"dh1 p10 The Actions section starting on page 190 should include a special note": [],
-"dh1 p10 Suppressing Fire on page 191 should include the addition: “Note that S": [],
-"dh1 p11 The Fleeing box on page 192 should have the line “…each opponent gets ": [],
-"dh1 p11 The Reload action on page 193 should include the extension: “For weapo": [],
-"dh1 p11 The Unarmed Combat section on page 197 should have the line “In additi": [],
-"dh1 p11 Extreme Range on page 198 should have “…at a distance of three times t": [],
-"dh1 p11 Point Blank on page 199 should include the addition: “For weapons with": [],
-"dh1 p11 The Becoming Stunned section on page 200 should include the addition: ": [],
-"dh1 p11 The Throwing rules on page 215 should include the addition: “These rul": [],
+"dh1 p10 The Degrees of Success and Failure section on page 184 should have the": [
+"rules/tests#Degrees of Success and Failure (DH1)"
+],
+"dh1 p10 In the Using Fate Points section on page 185, the first listed use of ": [
+"rules/fate-points#Using Fate Points (DH1)"
+],
+"dh1 p10 In the Using Fate Points section on page 185, the fourth use of Fate P": [
+"rules/fate-points#Using Fate Points (DH1)"
+],
+"dh1 p10 The Using Fate Points section on page 185 should include the addition:": [
+"rules/fate-points#Using Fate Points (DH1)"
+],
+"dh1 p10 The Actions section starting on page 190 should include a special note": [
+"rules/combat-actions#Full Auto Burst (Full Action) (DH1)",
+"rules/combat-actions#Semi-Auto Burst (Full Action) (DH1)"
+],
+"dh1 p10 Suppressing Fire on page 191 should include the addition: “Note that S": [
+"rules/combat-actions#Suppressing Fire (Full Action) (DH1)"
+],
+"dh1 p11 The Fleeing box on page 192 should have the line “…each opponent gets ": [
+"rules/combat-actions#Fleeing (DH1)"
+],
+"dh1 p11 The Reload action on page 193 should include the extension: “For weapo": [
+"rules/combat-actions#Reload (Varies) (DH1)"
+],
+"dh1 p11 The Unarmed Combat section on page 197 should have the line “In additi": [
+"rules/attacks#Unarmed Combat (DH1)"
+],
+"dh1 p11 Extreme Range on page 198 should have “…at a distance of three times t": [
+"rules/combat-circumstances#Extreme Range (DH1)"
+],
+"dh1 p11 Point Blank on page 199 should include the addition: “For weapons with": [
+"rules/combat-circumstances#Point Blank (DH1)"
+],
+"dh1 p11 The Becoming Stunned section on page 200 should include the addition: ": [
+"rules/injury-and-healing#Becoming Stunned (DH1)"
+],
+"dh1 p11 The Throwing rules on page 215 should include the addition: “These rul": [
+"rules/movement#Throwing (DH1)"
+],
 "dh1 p11 The Gaining Mental Disorders section on page 234 states that “A new di": [
 "corruption-and-mutation/insanity"
 ],
-"dh1 p11 Appendix I: Combat Talents": [],
+"dh1 p11 Appendix I: Combat Talents": [
+"rules/attacks#Two-Weapon Fighting (DH1)"
+],
 "dh1 p13 In Table 1-3: Shards of Memory on page 14, “The Throne of Blood” shoul": [
 "home-worlds/mind-cleansed"
 ],
@@ -918,19 +956,45 @@
 "rt p7 Jam Communications (page 218): The entry should be changed to “The Cha": [],
 "rt p7 Focused Augury (page 217): The range on this ability is listed as “ext": [],
 "rt p7 Strength (page 219): The first bullet point under Strength reads: “Thi": [],
-"rt p7 Using Actions (page 237): Under the heading “Using Actions” add the se": [],
-"rt p7 Feint (page 237 and 239): In Table 9-4: Combat Actions and in its entr": [],
-"rt p7 Manoeuvre (page 237 and 241): In Table 9-4: Combat Actions and in its ": [],
-"rt p7 Charge (page 238): The attacker’s Charge Move should refer to Table 9-": [],
-"rt p7 Full Auto Burst (page 239): The total number of hits scored by a weapo": [],
-"rt p7 Run (page 242): The character’s Run Movement should refer to Table 9-3": [],
-"rt p7 Semi-Auto Burst (page 242): The total number of hits scored by a weapo": [],
-"rt p7 Righteous Fury (page 245): The final sentence of this paragraph reads ": [],
-"rt p7 Example (page 245): The final three sentences of the following Example": [],
-"rt p7 Critical Damage Example (page 251): The tables referenced in the examp": [],
-"rt p7 Falling (page 261): The table referenced should be Table 9-6: Hit Loca": [],
-"rt p7 Movement and Environment (page 265): The Movement rates for Characters": [],
-"rt p7 Acquisition and retainers (page 274): Rules on the acquisition of reta": [],
+"rt p7 Using Actions (page 237): Under the heading “Using Actions” add the se": [
+"rules/combat#Using Actions (RT)"
+],
+"rt p7 Feint (page 237 and 239): In Table 9-4: Combat Actions and in its entr": [
+"rules/combat-actions#Feint (RT)"
+],
+"rt p7 Manoeuvre (page 237 and 241): In Table 9-4: Combat Actions and in its ": [
+"rules/combat-actions#Manoeuvre (RT)"
+],
+"rt p7 Charge (page 238): The attacker’s Charge Move should refer to Table 9-": [
+"rules/combat-actions#Charge (RT)"
+],
+"rt p7 Full Auto Burst (page 239): The total number of hits scored by a weapo": [
+"rules/combat-actions#Full Auto Burst (RT)"
+],
+"rt p7 Run (page 242): The character’s Run Movement should refer to Table 9-3": [
+"rules/combat-actions#Run (RT)"
+],
+"rt p7 Semi-Auto Burst (page 242): The total number of hits scored by a weapo": [
+"rules/combat-actions#Semi-Auto Burst (RT)"
+],
+"rt p7 Righteous Fury (page 245): The final sentence of this paragraph reads ": [
+"rules/attacks#Righteous Fury (RT)"
+],
+"rt p7 Example (page 245): The final three sentences of the following Example": [
+"rules/attacks#Righteous Fury (RT)"
+],
+"rt p7 Critical Damage Example (page 251): The tables referenced in the examp": [
+"rules/injury-and-healing#Critical Damage (RT)"
+],
+"rt p7 Falling (page 261): The table referenced should be Table 9-6: Hit Loca": [
+"rules/injury-and-healing#Falling (RT)"
+],
+"rt p7 Movement and Environment (page 265): The Movement rates for Characters": [
+"rules/movement#Movement and Environment (RT)"
+],
+"rt p7 Acquisition and retainers (page 274): Rules on the acquisition of reta": [
+"rules/profit-factor-and-acquisition#Acquisition of Starship Components (RT)"
+],
 "rt p8 Gaining Mental Disorders (page 296): In the Example, Rylar Mane actual": [
 "corruption-and-mutation/insanity"
 ],
@@ -1060,7 +1124,9 @@
 "rt p12 Question: When can an Explorer fire a weapon he has connected to himse": [
 "gear/cybernetics#Mind Impulse Unit"
 ],
-"rt p12 Question: As addressed on page 7 of the Rogue Trader Living Errata, an": [],
+"rt p12 Question: As addressed on page 7 of the Rogue Trader Living Errata, an": [
+"rules/combat#Using Actions (RT)"
+],
 "rt p12 Question: Can the Arch-militant choose “ship weapons” as the Class of ": [
 "careers/arch-militant-rt"
 ],
@@ -1082,7 +1148,9 @@
 "rt p13 Question: When the “Unwilling Accomplice” ability of a Press-Ganged ch": [
 "origin-path/press-ganged"
 ],
-"rt p13 Question: Does the Scale Modifier affect the purchasing of Ship Compon": [],
+"rt p13 Question: Does the Scale Modifier affect the purchasing of Ship Compon": [
+"rules/profit-factor-and-acquisition#Acquisition of Starship Components (RT)"
+],
 "rt p13 Question: How much can a single Barracks Component hold in terms of St": [],
 "rt p13 Question: How does the Psy Rating boost based on nearby Orks from an O": [
 "talents/da-power-of-waaagh"
@@ -1200,8 +1268,12 @@
 "dw p4 Hammer of the Emperor (page 199): The sentence “The Librarian chooses ": [
 "psychic-powers/hammer-of-the-emperor"
 ],
-"dw p4 Opposed Tests (page 203): The sentence “If both participants succeed, ": [],
-"dw p4 Recovering Lost Cohesion (page 212): Add the following sentence to the": [],
+"dw p4 Opposed Tests (page 203): The sentence “If both participants succeed, ": [
+"rules/tests#Opposed Tests (DW)"
+],
+"dw p4 Recovering Lost Cohesion (page 212): Add the following sentence to the": [
+"rules/cohesion-and-modes#Recovering Lost Cohesion (DW)"
+],
 "dw p4 Changing Modes (page 214): Add the following sentence at the end of th": [
 "mode-abilities/codex-solo-and-squad-mode-abilities-dw"
 ],
@@ -1262,23 +1334,51 @@
 "dw p5 Feel No Pain (page 224): This ability only lasts for the duration of t": [
 "mode-abilities/codex-solo-and-squad-mode-abilities-dw"
 ],
-"dw p5 Table 7-16: Oaths (page 229): The Tactical Advance Squad Mode Ability ": [],
-"dw p5 Oath of Knowledge (page 229): Prerequisite section should include Tech": [],
-"dw p5 Feint (page 237 and 239): In Table 8-1: Combat Actions and in its entr": [],
-"dw p5 Dodge (page 237): In Table 8-1: Combat Actions, Dodge should have Move": [],
-"dw p5 Manoeuvre (page 237): In Table 8-1: Combat Actions and in its entry on": [],
-"dw p5 Righteous Fury (page 245): The sentence “If that second attack hits, t": [],
-"dw p5 Damage (page 250): The sentence “He is also wearing Adeptus Astartes p": [],
-"dw p5 Falling (page 261): The sentence “To work out Damage from falling, sim": [],
-"dw p6 Setting Requisition (page 273): The sentence “Table 9-4: Setting Requi": [],
+"dw p5 Table 7-16: Oaths (page 229): The Tactical Advance Squad Mode Ability ": [
+"rules/missions#Oath-Taking (DW)"
+],
+"dw p5 Oath of Knowledge (page 229): Prerequisite section should include Tech": [
+"rules/missions#Oath of Knowledge (DW)"
+],
+"dw p5 Feint (page 237 and 239): In Table 8-1: Combat Actions and in its entr": [
+"rules/combat-actions#Feint (DW)"
+],
+"dw p5 Dodge (page 237): In Table 8-1: Combat Actions, Dodge should have Move": [
+"rules/combat-actions#Dodge (DW)"
+],
+"dw p5 Manoeuvre (page 237): In Table 8-1: Combat Actions and in its entry on": [
+"rules/combat-actions#Manoeuvre (DW)"
+],
+"dw p5 Righteous Fury (page 245): The sentence “If that second attack hits, t": [
+"rules/attacks#Righteous Fury (DW)"
+],
+"dw p5 Damage (page 250): The sentence “He is also wearing Adeptus Astartes p": [
+"rules/injury-and-healing#Damage (DW)"
+],
+"dw p5 Falling (page 261): The sentence “To work out Damage from falling, sim": [
+"rules/injury-and-healing#Falling (DW)"
+],
+"dw p6 Setting Requisition (page 273): The sentence “Table 9-4: Setting Requi": [
+"rules/missions#Setting Requisition (DW)"
+],
 "dw p6 And They Shall Know No Fear (page 277): Add the following to the first": [
 "talents/and-they-shall-know-no-fear"
 ],
-"dw p6 Attacking A Horde (page 359): Add the following to the description of ": [],
-"dw p6 Damaging a Horde (page 359): The sentence “Weapons that inflict Explos": [],
-"dw p6 Damaging a Horde (page 359): Add the following subsection at the end o": [],
-"dw p6 Flame Weapons (page 360): Add the following sentence at the end of the": [],
-"dw p6 Hordes Attacking, Ranged (page 360): Add the following sentence at the": [],
+"dw p6 Attacking A Horde (page 359): Add the following to the description of ": [
+"rules/hordes#Attacking a Horde (DW)"
+],
+"dw p6 Damaging a Horde (page 359): The sentence “Weapons that inflict Explos": [
+"rules/hordes#Damaging a Horde (DW)"
+],
+"dw p6 Damaging a Horde (page 359): Add the following subsection at the end o": [
+"rules/hordes#Damaging a Horde (DW)"
+],
+"dw p6 Flame Weapons (page 360): Add the following sentence at the end of the": [
+"rules/hordes#Flame Weapons (DW)"
+],
+"dw p6 Hordes Attacking, Ranged (page 360): Add the following sentence at the": [
+"rules/hordes#Hordes Attacking (DW)"
+],
 "dw p6 Daemon Prince (page 362): Change the Trait Daemonic to Daemonic (TB 8)": [
 "creatures/daemon-prince"
 ],
@@ -1404,14 +1504,22 @@
 "dw p9 Question: How does Medicae skill’s First Aid option work when multiple": [
 "skills/medicae-skill"
 ],
-"dw p9 Question: Do Fate Points remove Damage treated by Medicae or only Dama": [],
+"dw p9 Question: Do Fate Points remove Damage treated by Medicae or only Dama": [
+"rules/fate-points#Using Fate Points (DW)"
+],
 "dw p9 Question: Can a Battle-Brother bear more than one Chapter Trapping? An": [],
-"dw p9 Question: How much ammunition does each Space Marine receive for each ": [],
+"dw p9 Question: How much ammunition does each Space Marine receive for each ": [
+"rules/missions#Arming (DW)"
+],
 "dw p9 Question: Can a Battle-Brother take Terminator Armour with Signature W": [
 "armour/astartes-terminator-armour"
 ],
-"dw p9 Question: Does the Kill-team recover one cohesion any time a member sp": [],
-"bc p2 Game Dice (page 34): Add the following sentence at the end of the “Gam": [],
+"dw p9 Question: Does the Kill-team recover one cohesion any time a member sp": [
+"rules/cohesion-and-modes#Recovering Lost Cohesion (DW)"
+],
+"bc p2 Game Dice (page 34): Add the following sentence at the end of the “Gam": [
+"rules/tests#The Core Mechanic (BC)"
+],
 "bc p2 Stage 5: Spend Experience Points (page 47): Replace the first sentence": [],
 "bc p2 Chaos Space Marine Starting Abilities (page 48): The Starting Equipmen": [
 "archetypes/archetypes"
@@ -1492,11 +1600,22 @@
 "psychic-rules/using-psychic-powers",
 "talents/sacrifice"
 ],
-"bc p3 Charge (page 235): Replace the action’s description with: “The charact": [],
-"bc p3 Table 7–1: Combat Actions (page 236): The Action “Guarded Attack” shou": [],
-"bc p3 Zealous Hatred (page 242): In the Example under Zealous Hatred for Her": [],
-"bc p3 Table 7–16: Impact Critical Effects – Body (page 252): After “make an ": [],
-"bc p4 Full Auto Burst (page 236): This Combat Action should include the foll": [],
+"bc p3 Charge (page 235): Replace the action’s description with: “The charact": [
+"rules/combat-actions#Charge (BC)"
+],
+"bc p3 Table 7–1: Combat Actions (page 236): The Action “Guarded Attack” shou": [
+"rules/combat-actions#Aim (BC)",
+"rules/combat-actions#Guarded Action (BC)"
+],
+"bc p3 Zealous Hatred (page 242): In the Example under Zealous Hatred for Her": [
+"rules/attacks#Zealous Hatred for Heretics and NPCs (BC)"
+],
+"bc p3 Table 7–16: Impact Critical Effects – Body (page 252): After “make an ": [
+"rules/critical-damage#Impact Critical Effects – Body (BC)"
+],
+"bc p4 Full Auto Burst (page 236): This Combat Action should include the foll": [
+"rules/combat-actions#Full Auto Burst (BC)"
+],
 "bc p4 Chaos Organ (page 293): The Daemonette Claw that Slaanesh characters c": [
 "corruption-and-mutation/gifts-of-the-gods"
 ],
@@ -1509,8 +1628,12 @@
 "bc p4 Ecstatic Duplication (page 303): Replace the Reward’s full description": [
 "corruption-and-mutation/gifts-of-the-gods"
 ],
-"bc p4 Acquisition Test (page 306): Replace the first sentence with “To obtai": [],
-"bc p4 Melee (page 349): Under the Melee section of Using a Horde, replace th": [],
+"bc p4 Acquisition Test (page 306): Replace the first sentence with “To obtai": [
+"rules/infamy#Acquisition Test (BC)"
+],
+"bc p4 Melee (page 349): Under the Melee section of Using a Horde, replace th": [
+"rules/hordes#Melee (BC)"
+],
 "bc p4 Bloodletter (page 352): Replace the Hellblade profile with “(1d10+15 R": [
 "creatures/bloodletter"
 ],
@@ -1552,8 +1675,12 @@
 "bc p5 Question: Does the Toxic Trait (page 143) also apply if the creature i": [
 "traits/toxic"
 ],
-"bc p5 Question: What is the penalty for failing the modified Infamy Test to ": [],
-"bc p5 Question: If a player has a modifier to a Base Characteristic, does he": [],
+"bc p5 Question: What is the penalty for failing the modified Infamy Test to ": [
+"rules/infamy#Acquisition Test (BC)"
+],
+"bc p5 Question: If a player has a modifier to a Base Characteristic, does he": [
+"rules/tests#Characteristic Tests (BC)"
+],
 "bc p5 Question: If a Heretic gains a Talent from a cybernetic does that tale": [],
 "bc p5 Question: There is an Example right after the Push entry on page 207 t": [
 "psychic-rules/using-psychic-powers"
@@ -1576,8 +1703,12 @@
 "bc p6 Question: If the psychic power Gift of Chaos (which can make a target ": [
 "psychic-powers/gift-of-chaos"
 ],
-"bc p6 Question: Does the Delay Action allow a character to use a second Atta": [],
-"bc p6 Question: Does Infamy growth require fame? For example, a Tzeentch Her": [],
+"bc p6 Question: Does the Delay Action allow a character to use a second Atta": [
+"rules/combat-actions#Delay (BC)"
+],
+"bc p6 Question: Does Infamy growth require fame? For example, a Tzeentch Her": [
+"rules/infamy#Gaining Infamy (BC)"
+],
 "bc p6 Question: Does Climbing a simple slope require an Athletics Test? Answ": [
 "skills/athletics-skill"
 ],
@@ -1597,7 +1728,9 @@
 "ow p2 Ammunition and Specialist Equipment (page 33): Under Choose Speciality": [
 "specialities/specialities"
 ],
-"ow p2 The Logistics Test (page 162): The following sentence should be added ": [],
+"ow p2 The Logistics Test (page 162): The following sentence should be added ": [
+"rules/logistics#The Logistics Test (OW)"
+],
 "ow p2 Scatter Quality (page 173): Instead of the current entry for this weap": [
 "qualities/scatter-quality"
 ],
@@ -1622,8 +1755,12 @@
 "ow p3 Utility Mechadendrite (page 209): The eighth and ninth sentences of th": [
 "gear/cybernetics#Utility Mechadendrite"
 ],
-"ow p3 Helpless Targets (page 253): The first sentence reads: “Weapon Skill t": [],
-"ow p3 Stun (page 248): The fifth sentence of this Action’s description begin": [],
+"ow p3 Helpless Targets (page 253): The first sentence reads: “Weapon Skill t": [
+"rules/combat-circumstances#Helpless Targets (OW)"
+],
+"ow p3 Stun (page 248): The fifth sentence of this Action’s description begin": [
+"rules/combat-actions#Stun (OW)"
+],
 "ow p3 Multiple Hits against Vehicles (page 276): This page should contain th": [
 "vehicle-rules/driving-and-vehicle-combat"
 ],
@@ -1654,8 +1791,12 @@
 "ow p4 Table 3–3: New Tier 3 Talents (page 95): The Benefit entry for the Ran": [
 "talents/ranged-weapon-expert"
 ],
-"ow p5 Question: How does a character calculate his final Degrees of Success ": [],
-"ow p5 Question: How frequently can a character repeat a Logistics Test to ac": [],
+"ow p5 Question: How does a character calculate his final Degrees of Success ": [
+"rules/tests#Opposed Tests (OW)"
+],
+"ow p5 Question: How frequently can a character repeat a Logistics Test to ac": [
+"rules/logistics#The Logistics Test (OW)"
+],
 "ow p5 Question: How does a character determine all of the items contained in": [
 "regiment-creation/standard-kit"
 ],
@@ -1778,16 +1919,24 @@
 "dh2 p4 Chimera tank (page 191): The heavy flamer weapon profiles should be re": [
 "vehicles/chimera"
 ],
-"dh2 p4 Surprise (page 217): Replace the second bullet point with the followin": [],
-"dh2 p4 Fatigue Threshold (page 233): Replace this paragraph with the followin": [],
-"dh2 p4 Sheer Surfaces (page 246): Replace the second sentence with the follow": [],
+"dh2 p4 Surprise (page 217): Replace the second bullet point with the followin": [
+"rules/combat#Surprise (DH2)"
+],
+"dh2 p4 Fatigue Threshold (page 233): Replace this paragraph with the followin": [
+"rules/injury-and-healing#Fatigue Threshold (DH2)"
+],
+"dh2 p4 Sheer Surfaces (page 246): Replace the second sentence with the follow": [
+"rules/movement#Sheer Surfaces (DH2)"
+],
 "dh2 p4 Table 7–28: Vehicle Combat Actions (page 252): Replace the Description": [
 "vehicle-rules/driving-and-vehicle-combat"
 ],
 "dh2 p4 Tactical Manoeuvring (page 253): Replace the last sentence with “The o": [
 "vehicle-rules/driving-and-vehicle-combat"
 ],
-"dh2 p4 Interactions and Groups Sidebar (page 280): Replace the last paragraph": [],
+"dh2 p4 Interactions and Groups Sidebar (page 280): Replace the last paragraph": [
+"rules/interaction#Interactions and Groups (DH2)"
+],
 "dh2 p4 Deathwatch Space Marine Reinforcement Character (page 297): Remove “He": [
 "creatures/deathwatch-space-marine"
 ],
@@ -1823,11 +1972,15 @@
 "dh2 p5 NPC Zax Holthane (page 438): Replace the weapon profiles with the foll": [
 "npcs/zax-holthane"
 ],
-"dh2 p5 Using Inquisitorial Powers Sidebar (page 5): Replace the first sentenc": [],
+"dh2 p5 Using Inquisitorial Powers Sidebar (page 5): Replace the first sentenc": [
+"rules/influence-and-subtlety#Gaining Subtlety (DH2)"
+],
 "dh2 p5 NPC Ferrue Fayne (page 23): Replace the Talents entry with “Bastion of": [
 "npcs/ferrue-fayne-the-pestifex"
 ],
-"dh2 p5 Fatigue (GM Screen): Replace this entry with the following “While a Ch": [],
+"dh2 p5 Fatigue (GM Screen): Replace this entry with the following “While a Ch": [
+"rules/injury-and-healing#Fatigue (DH2)"
+],
 "dh2 p5 Casualties of the Shadow War sidebar (page 18): Replace the last sente": [],
 "dh2 p5 NPC Frohrn the Slayer (page 48): Replace the Shard Hand Cannon profile": [
 "npcs/frohrn-the-slayer"
@@ -1892,9 +2045,15 @@
 "dh2 p7 Nexene Turnkey (page 87): Replace the Hand Cannon Revolver profile wit": [
 "creatures/nexene-turnkey"
 ],
-"dh2 p7 Question: Can an ability that allows a result to be re-rolled ever be ": [],
-"dh2 p7 Question: How are degrees of success calculated in an Opposed test (pa": [],
-"dh2 p7 Question: What is and is not included in the definition of modifiers, ": [],
+"dh2 p7 Question: Can an ability that allows a result to be re-rolled ever be ": [
+"rules/fate-points#Using Fate Points (DH2)"
+],
+"dh2 p7 Question: How are degrees of success calculated in an Opposed test (pa": [
+"rules/tests#Opposed Tests (DH2)"
+],
+"dh2 p7 Question: What is and is not included in the definition of modifiers, ": [
+"rules/tests#Test Difficulty (DH2)"
+],
 "dh2 p7 Question: Would unarmed attacks, natural weapons that could result fro": [
 "home-worlds/feral-world"
 ],
@@ -2007,7 +2166,9 @@
 "dh2 p11 Concerning the Whirlwind of Death talent (page 133): Question: Does us": [
 "talents/whirlwind-of-death"
 ],
-"dh2 p11 Question: Are there any restrictions in the combat actions possible wh": [],
+"dh2 p11 Question: Are there any restrictions in the combat actions possible wh": [
+"rules/combat-circumstances#Engaged in Melee (DH2)"
+],
 "dh2 p11 Question: If a weapon has the Concussive quality (page 145) and the us": [
 "qualities/concussive-quality"
 ],
@@ -2023,7 +2184,9 @@
 "dh2 p11 Question: Is the additional damage from a weapon with the Toxic weapon": [
 "qualities/toxic-quality"
 ],
-"dh2 p11 Question: Can a user fire both weapons of a combi-weapon (page 151) at": [],
+"dh2 p11 Question: Can a user fire both weapons of a combi-weapon (page 151) at": [
+"rules/combat#Using Actions (DH2)"
+],
 "dh2 p11 Question: If a character acquires a weapon with modifications already ": [
 "gear/weapon-upgrades"
 ],
@@ -2084,16 +2247,31 @@
 "dh2 p12 Question: If a character is under outside control via the Dominate pow": [
 "psychic-powers/dominate"
 ],
-"dh2 p13 Question: If a character makes two Aim Half Actions (page 218) in a ro": [],
+"dh2 p13 Question: If a character makes two Aim Half Actions (page 218) in a ro": [
+"rules/combat-actions#Aim (DH2)"
+],
 "dh2 p13 Question: If a character makes an Aim action and then uses the Two-Wea": [
 "talents/two-weapon-wielder"
 ],
-"dh2 p13 Question: If a pistol weapon is used in melee combat, can the defender": [],
-"dh2 p13 Question: Does the condition set for the Overwatch action (page 223) h": [],
-"dh2 p13 Question: What happens to any ammo in the current clip when a weapon i": [],
-"dh2 p13 Question: When a characteristic is fatigued (page 233), does this also": [],
-"dh2 p13 Question: What kind of movement (page 245) penalties or benefits shoul": [],
-"dh2 p13 Question: Can the damage roll as a result of Fire (page 243) result in": [],
+"dh2 p13 Question: If a pistol weapon is used in melee combat, can the defender": [
+"rules/combat-actions#Evasion (DH2)"
+],
+"dh2 p13 Question: Does the condition set for the Overwatch action (page 223) h": [
+"rules/combat-actions#Overwatch (DH2)"
+],
+"dh2 p13 Question: What happens to any ammo in the current clip when a weapon i": [
+"rules/combat-actions#Reload (DH2)"
+],
+"dh2 p13 Question: When a characteristic is fatigued (page 233), does this also": [
+"rules/injury-and-healing#Fatigue (DH2)"
+],
+"dh2 p13 Question: What kind of movement (page 245) penalties or benefits shoul": [
+"rules/combat-circumstances#Prone (DH2)"
+],
+"dh2 p13 Question: Can the damage roll as a result of Fire (page 243) result in": [
+"rules/injury-and-healing#Fire (DH2)",
+"rules/attacks#Righteous Fury (DH2)"
+],
 "dh2 p13 Question: If a character with the Witch Finder talent (page 58) purcha": [
 "talents/witch-finder"
 ],

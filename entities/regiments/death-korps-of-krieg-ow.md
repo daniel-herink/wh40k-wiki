@@ -3,7 +3,7 @@ title: "Death Korps of Krieg (OW)"
 slug: death-korps-of-krieg-ow
 type: ow-regiment
 created: 2026-12-24
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [ow]
 tags: [regiment, line-ow]
 sources:
@@ -39,7 +39,7 @@ So driven to martyrdom are the Krieg, that it can cause them to take unnecessary
 
 ### Faceless, Nameless, and Selfless
 
-Krieg Korpsmen are taught to regard themselves without identity, hidden behind gas masks and stripped of even their names. This lack of self helps them fight on against impossible odds, and neither fear nor doubt will hinder them. When required to make a Fear or Pinning Test, ignore all penalties applied to the Test, and simply treat it as a Challenging (+0) Willpower Test.
+Krieg Korpsmen are taught to regard themselves without identity, hidden behind gas masks and stripped of even their names. This lack of self helps them fight on against impossible odds, and neither fear nor doubt will hinder them. When required to make a Fear or [Pinning](../rules/combat-circumstances.md#pinning-ow) Test, ignore all penalties applied to the Test, and simply treat it as a Challenging (+0) Willpower Test.
 
 ## How it was created
 

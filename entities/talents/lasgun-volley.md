@@ -3,7 +3,7 @@ title: "Lasgun Volley"
 slug: lasgun-volley
 type: talent
 created: 2026-12-22
-updated: 2026-12-24
+updated: 2026-12-27
 lines: [ow]
 tags: [talent, line-ow]
 sources:
@@ -22,6 +22,6 @@ sources:
 
 The character has trained extensively with his trusty lasgun, including endless drills with his fellow soldiers, ensuring that their shots are perfectly timed to inflict maximum damage upon the enemy.
 
-For each Comrade who is part of any Ranged Volley Order this character issues, this character deals +1 additional Damage (to a maximum of +3 Damage) with any attack he makes with a las weapon (such as a lasgun, lascarbine, laspistol, or lascannon) for that Round in addition to the normal benefit.
+For each [Comrade](../rules/comrades.md#comrades-in-combat-ow) who is part of any Ranged Volley Order this character issues, this character deals +1 additional Damage (to a maximum of +3 Damage) with any attack he makes with a las weapon (such as a lasgun, lascarbine, laspistol, or lascannon) for that Round in addition to the normal benefit.
 
 _Source: OW Hammer of the Emperor, p. 101_

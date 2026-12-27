@@ -3,7 +3,7 @@ title: "Blaise Drajkon, the Oracle"
 slug: blaise-drajkon-the-oracle
 type: npc
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dh1]
 tags: [npc, heretics-and-cultists, line-dh1]
 sources:
@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 20
 
-**Fate Points:** 3
+**[Fate Points](../rules/fate-points.md#using-fate-points-dh1):** 3
 
 **Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Ciphers](../skills/ciphers-skill.md) (Occult), [Common Lore](../skills/common-lore-skill.md) (Imperial Creed, Imperium) (Int), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Cults, Daemonology, Mutants, Psykers, The Warp) (Int), [Invocation](../skills/invocation-skill.md) (WP), [Literacy](../skills/literacy-skill.md) (Int), [Psyniscience](../skills/psyniscience-skill.md) (Per), [Scholastic Lore](../skills/scholastic-lore-skill.md) (Legend, Numerology, Occult) (Int), [Secret Tongue](../skills/secret-tongue-skill.md) (Cult) (Int), [Speak Language](../skills/speak-language-skill.md) (High Gothic, Hive Tertiam Dialect)
 

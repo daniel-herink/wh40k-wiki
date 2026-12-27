@@ -3,7 +3,7 @@ title: "Enoulian Warrior"
 slug: enoulian-warrior
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dh1]
 tags: [creature, other-xenos, line-dh1]
 sources:
@@ -48,7 +48,7 @@ _Includes Strength Bonus._
 
 ### Special rules
 
-**Oily Skin:** Aside from the palms of their hands and the soles of their feet, Enoulians skin is almost totally frictionless. Any attempts they make to break free from a Grapple action gain a +20 bonus, and opponents Grappling them test to see if they cause injury at a –20 penalty.
+**Oily Skin:** Aside from the palms of their hands and the soles of their feet, Enoulians skin is almost totally frictionless. Any attempts they make to break free from a [Grapple](../rules/combat-actions.md#combat-actions-table-dh1) action gain a +20 bonus, and opponents Grappling them test to see if they cause injury at a –20 penalty.
 
 _Source: DH1 Creatures Anathema, p. 87_
 

@@ -3,7 +3,7 @@ title: "Drecarus"
 slug: drecarus
 type: npc
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [rt]
 tags: [npc, dark-eldar, line-rt]
 sources:
@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 8
 
-**Fate Points:** 2
+**[Fate Points](../rules/fate-points.md#using-fate-points-rt):** 2
 
 **Skills:** [Awareness](../skills/awareness-skill.md) (Per) +20, [Chem-Use](../skills/chem-use-skill.md) (Int) +20, [Command](../skills/command-skill.md) (Fel) +20, [Common Lore](../skills/common-lore-skill.md) (Dark Eldar) (Int) +20, [Dodge](../skills/dodge-skill.md) (Ag), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Mutants) (Int) +10, [Forbidden Lore](../skills/forbidden-lore-skill.md) (Xenos) (Int) +10, [Interrogation](../skills/interrogation-skill.md) (WP) +20, [Intimidate](../skills/intimidate-skill.md) (S) +20, [Literacy](../skills/literacy-skill.md) (Int) +10, [Medicae](../skills/medicae-skill.md) (Int) +20, [Scholastic Lore](../skills/scholastic-lore-skill.md) (Beasts) (Int) +10, [Silent Move](../skills/silent-move-skill.md) (Ag), [Sleight of Hand](../skills/sleight-of-hand-skill.md) (Ag), [Tech-Use](../skills/tech-use-skill.md) (Int) +20, [Trade](../skills/trade-skill.md) (Chymist) (Int) +20
 

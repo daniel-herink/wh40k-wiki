@@ -3,7 +3,7 @@ title: "Legend of the Expanse (RT)"
 slug: legend-of-the-expanse-rt
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [rt]
 tags: [alternate-rank, line-rt]
 sources:
@@ -39,7 +39,7 @@ Aspiring to be legendary is one thing; succeeding is another entirely. To attemp
 
 **Alternate Rank:** Rank 6 or Higher (21,000 xp)
 
-**Other Requirements:** The Explorer must have at least two Characteristics with scores of 50 or higher, at least two Skills with a +20 bonus, and three or more Skills with a +10 bonus. Further, the Explorer’s party must have a total Profit Factor of 70 or higher at the time he enters this Advanced Career.
+**Other Requirements:** The Explorer must have at least two Characteristics with scores of 50 or higher, at least two Skills with a +20 bonus, and three or more Skills with a +10 bonus. Further, the Explorer’s party must have a total [Profit Factor](../rules/profit-factor-and-acquisition.md#profit-factor-rt) of 70 or higher at the time he enters this Advanced Career.
 
 Talents and traits introduced here: [Legendary](../talents/legendary.md), [Watchful for Betrayal](../talents/watchful-for-betrayal.md).
 

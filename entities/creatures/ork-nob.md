@@ -3,7 +3,7 @@ title: "Ork Nob"
 slug: ork-nob
 type: creature
 created: 2026-12-24
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dh1, rt, ow, dh2]
 tags: [creature, orks, line-dh1, line-rt, line-ow, line-dh2]
 sources:
@@ -68,7 +68,7 @@ _Includes Strength Bonus._
 
 #### Special rules
 
-**Mob Rule:** All Orks are latently psychic, an ability that increases in strength the more of them there are in one place, bolstering their confidence and courage to near fearless levels when they gather en masse. For every additional Ork within 10m, the Ork’s Willpower is increased by +10 to resist the effects of Fear and Pinning.
+**Mob Rule:** All Orks are latently psychic, an ability that increases in strength the more of them there are in one place, bolstering their confidence and courage to near fearless levels when they gather en masse. For every additional Ork within 10m, the Ork’s Willpower is increased by +10 to resist the effects of Fear and [Pinning](../rules/combat-circumstances.md).
 
 _Source: DH1 Creatures Anathema, p. 100_
 

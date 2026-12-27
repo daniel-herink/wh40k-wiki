@@ -122,5 +122,17 @@
 {"page": "talents/electro-graft-use", "item": "", "line": "rt", "find": "^\\| RT Core", "set": {"Prerequisites": "Mechanicus Implants"}, "same": true},
 {"page": "vehicles/adepta-sororitas-rhino", "item": "", "line": "dh2", "find": "^\\| 1[25] m", "set": {"Tactical Speed": "15 m", "Structural Integrity": "30"}, "same": true, "scope": "line"},
 {"page": "vehicles/immolator", "item": "", "line": "dh2", "find": "^\\| 1[25] m", "set": {"Tactical Speed": "15 m", "Structural Integrity": "30"}, "same": true, "scope": "line"},
-{"page": "vehicles/repressor", "item": "", "line": "dh2", "find": "^\\| 1[25] m", "set": {"Tactical Speed": "12 m", "Structural Integrity": "32"}, "same": true, "scope": "line"}
+{"page": "vehicles/repressor", "item": "", "line": "dh2", "find": "^\\| 1[25] m", "set": {"Tactical Speed": "12 m", "Structural Integrity": "32"}, "same": true, "scope": "line"},
+{"page": "rules/combat-actions", "item": "Feint (RT)", "line": "rt", "find": "^\\| Feint \\|", "in": "Combat Actions Table (RT)", "set": {"Subtype(s)": "Melee"}},
+{"page": "rules/combat-actions", "item": "Feint (RT)", "line": "rt", "find": "^\\*\\*Type:", "value": "@Attack, Melee>Melee", "note": "Subtype of the action: Attack, Melee → Melee"},
+{"page": "rules/combat-actions", "item": "Manoeuvre (RT)", "line": "rt", "find": "^\\| Manoeuvre \\|", "in": "Combat Actions Table (RT)", "set": {"Subtype(s)": "Melee, Movement"}},
+{"page": "rules/combat-actions", "item": "Manoeuvre (RT)", "line": "rt", "find": "^\\*\\*Type:", "value": "@Attack, Melee>Melee", "note": "Subtype of the action: Attack, Melee, Movement → Melee, Movement"},
+{"page": "rules/combat-actions", "item": "Feint (DW)", "line": "dw", "find": "^\\| Feint \\|", "in": "Combat Actions Table (DW)", "set": {"Subtype(s)": "Melee"}},
+{"page": "rules/combat-actions", "item": "Feint (DW)", "line": "dw", "find": "^\\*\\*Type:", "value": "@Attack, Melee>Melee", "note": "Subtype of the action: Attack, Melee → Melee"},
+{"page": "rules/combat-actions", "item": "Manoeuvre (DW)", "line": "dw", "find": "^\\| Manoeuvre \\|", "in": "Combat Actions Table (DW)", "set": {"Subtype(s)": "Melee, Movement"}},
+{"page": "rules/combat-actions", "item": "Manoeuvre (DW)", "line": "dw", "find": "^\\*\\*Type:", "value": "@Attack, Melee>Melee", "note": "Subtype of the action: Attack, Melee, Movement → Melee, Movement"},
+{"page": "rules/combat-actions", "item": "Dodge (DW)", "line": "dw", "find": "^\\| Dodge \\|", "in": "Combat Actions Table (DW)", "set": {"Subtype(s)": "Movement"}},
+{"page": "rules/combat-actions", "item": "Guarded Action (BC)", "line": "bc", "find": "^\\| Guarded Attack \\|", "in": "Combat Actions Table (BC)", "set": {"Action": "Guarded Action", "Type": "Half", "Subtype(s)": "Concentration, Melee, Ranged"}},
+{"page": "rules/combat-actions", "item": "Aim (BC)", "line": "bc", "find": "^\\| Aim \\|", "in": "Combat Actions Table (BC)", "set": {"Description": "+10 bonus to hit as a Half Action or +20 to hit as a Full Action on the character’s next attack."}},
+{"page": "rules/critical-damage", "item": "Impact Critical Effects – Body (BC)", "line": "bc", "find": "^\\| 5 \\|", "set": {"Critical Effect": "A solid blow to the chest pulverises the target’s innards, and he momentary doubles over in pain, clutching himself and crying in agony. The target is Stunned for 2 Rounds and must make an Ordinary (+10) Toughness Test or suffer 1d5 levels of Fatigue."}, "note": "Row 5: “or suffer 1d5 levels of Fatigue” added"}
 ]

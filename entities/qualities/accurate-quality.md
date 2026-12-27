@@ -59,7 +59,7 @@ _Source: BC Core Rulebook, p. 149_
 
 ### Only War
 
-These weapons are designed with precision in mind and respond superbly in skilled hands. They grant an additional bonus of +10 to the firer’s Ballistic Skill when used with an Aim Action, in addition to the normal bonus granted from Aiming. When firing a single shot from a single Basic weapon with the Accurate Quality and benefiting from the Aim Action, the attack inflicts an extra 1d10 of Damage for every two Degrees of Success, to a maximum of an extra 2d10. These extra d10s cannot generate Righteous Fury.
+These weapons are designed with precision in mind and respond superbly in skilled hands. They grant an additional bonus of +10 to the firer’s Ballistic Skill when used with an Aim Action, in addition to the normal bonus granted from Aiming. When firing a single shot from a single Basic weapon with the Accurate Quality and benefiting from the Aim Action, the attack inflicts an extra 1d10 of Damage for every two Degrees of Success, to a maximum of an extra 2d10. These extra d10s cannot generate [Righteous Fury](../rules/attacks.md).
 
 _Source: OW Core Rulebook, p. 170_
 

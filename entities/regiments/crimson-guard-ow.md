@@ -3,7 +3,7 @@ title: "Crimson Guard (OW)"
 slug: crimson-guard-ow
 type: ow-regiment
 created: 2026-12-24
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [ow]
 tags: [regiment, line-ow]
 sources:
@@ -49,7 +49,7 @@ The Lathe Worlds Home World represents a uniquely specific origin for a regiment
 
 ### Disciples of the Machine God
 
-Though both serve the Imperium, and the Adeptus Mechanicus are commonly believed to worship the Emperor in his aspect of the Omnissiah, the religious beliefs of the Tech-Priesthood and Ecclesiarchy are fundamentally incompatible on closer inspection. Consequently, the Ecclesiarchy views the Crimson Guard with suspicion, seeing their worship of the Machine God as dangerously iconoclastic. Characters from this regiment suffer a –10 penalty to all Interaction Tests with the representatives of the Ecclesiarchy (this is cumulative with the interaction penalty for the Isolated by Machines rule, above). Should the masters of the Crimson Guard see fit to station them alongside Imperial Guard forces that include Adeptus Ministorum Priests, those auxiliaries are sure to experience problems dealing with the regiment. Player Characters with the Ministorum Priest Speciality suffer a –10 penalty when interacting with NPC members of this regiment, including Comrades, but excluding the Ministorum Priest’s own Comrade (it is assumed that his Comrade is also not a member of the Crimson Guard). At his discretion, the GM might additionally apply this penalty to other PCs with ties to the Ecclesiarchy.
+Though both serve the Imperium, and the Adeptus Mechanicus are commonly believed to worship the Emperor in his aspect of the Omnissiah, the religious beliefs of the Tech-Priesthood and Ecclesiarchy are fundamentally incompatible on closer inspection. Consequently, the Ecclesiarchy views the Crimson Guard with suspicion, seeing their worship of the Machine God as dangerously iconoclastic. Characters from this regiment suffer a –10 penalty to all Interaction Tests with the representatives of the Ecclesiarchy (this is cumulative with the interaction penalty for the Isolated by Machines rule, above). Should the masters of the Crimson Guard see fit to station them alongside Imperial Guard forces that include Adeptus Ministorum Priests, those auxiliaries are sure to experience problems dealing with the regiment. Player Characters with the Ministorum Priest Speciality suffer a –10 penalty when interacting with NPC members of this regiment, including [Comrades](../rules/comrades.md#comrades-in-combat-ow), but excluding the Ministorum Priest’s own Comrade (it is assumed that his Comrade is also not a member of the Crimson Guard). At his discretion, the GM might additionally apply this penalty to other PCs with ties to the Ecclesiarchy.
 
 ## How it was created
 

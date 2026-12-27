@@ -3,7 +3,7 @@ title: "Ariadne Helspider"
 slug: ariadne-helspider
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [rt]
 tags: [creature, beasts-and-monsters, line-rt]
 sources:
@@ -45,7 +45,7 @@ sources:
 
 **Time-Rending Mandibles:** Thanks to the anachronistic quirks of its physiology, the Ariadne Helspider’s grasp sometimes exceeds its reach. It can make melee attacks against foes up to 10 metres away as if it was adjacent to them. Due to the paradoxical nature of these strikes, attempts to Dodge or Parry them suffer a –10 penalty.
 
-**Stasis Venom:** This potent and unusual venom works by holding a victim within a singular moment of existence until their metabolism overcomes it. The Haemonculi of the Sutured Helix prize the creature’s venom, as it preserves its victims perfectly. A creature wounded by an Ariadne Helspider’s mandibles must pass a Toughness Test with a –5 penalty for each wound inflicted by the attack. Failure causes the creature to be Stunned for a number of Rounds equal to 1d5+2 minus the victim’s Toughness Bonus, to a minimum of 1. While Stunned by stasis venom, a creature cannot be harmed in any way by any source—the creature is frozen in time.
+**Stasis Venom:** This potent and unusual venom works by holding a victim within a singular moment of existence until their metabolism overcomes it. The Haemonculi of the Sutured Helix prize the creature’s venom, as it preserves its victims perfectly. A creature wounded by an Ariadne Helspider’s mandibles must pass a Toughness Test with a –5 penalty for each wound inflicted by the attack. Failure causes the creature to be [Stunned](../rules/injury-and-healing.md#stunned-rt) for a number of Rounds equal to 1d5+2 minus the victim’s Toughness Bonus, to a minimum of 1. While Stunned by stasis venom, a creature cannot be harmed in any way by any source—the creature is frozen in time.
 
 _Source: RT The Soul Reaver, p. 134_
 

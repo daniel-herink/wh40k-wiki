@@ -3,7 +3,7 @@ title: "Theodosia"
 slug: theodosia
 type: npc
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dh1]
 tags: [npc, outlaws-and-renegades, line-dh1]
 sources:
@@ -34,7 +34,7 @@ sources:
 
 **Talents:** [Basic Weapon Training](../talents/basic-weapon-training.md) (Las, SP), [Disarm](../talents/disarm.md), [Hip Shooting](../talents/hip-shooting.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Chain, Primitive, Power), [Pistol Training](../talents/pistol-training.md) (Las, SP), [Rapid Reaction](../talents/rapid-reaction.md), [Two-Weapon Wielder](../talents/two-weapon-wielder.md) (Melee), [Combat Master](../talents/combat-master.md), [Chem Geld](../talents/chem-geld.md), [Leap Up](../talents/leap-up.md), [Ambidextrous](../talents/ambidextrous.md)
 
-**Traits:** Cybernetic Body (adds 5 AP to all locations except Head, immune to Blood Loss), Double-jointed limbs (these twisted mechanical limbs allow him to use all his arms as legs and his legs as arms if need be. This adds +20 to all [Climb](../skills/climb-skill.md) Tests and allows him to traverse vertical surfaces as though he is moving on the ground. In addition, he may rotate his body independently of his head and legs, allowing him a 360-degree arc of fire)
+**Traits:** Cybernetic Body (adds 5 AP to all locations except Head, immune to [Blood Loss](../rules/injury-and-healing.md#blood-loss-dh1)), Double-jointed limbs (these twisted mechanical limbs allow him to use all his arms as legs and his legs as arms if need be. This adds +20 to all [Climb](../skills/climb-skill.md) Tests and allows him to traverse vertical surfaces as though he is moving on the ground. In addition, he may rotate his body independently of his head and legs, allowing him a 360-degree arc of fire)
 
 **Armour:** Cybernetic body (Arms 5, Body 5, Legs 5)
 

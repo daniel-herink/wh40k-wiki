@@ -3,7 +3,7 @@ title: "Stealth Claw"
 slug: stealth-claw
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dh2]
 tags: [weapon, line-dh2]
 sources:
@@ -21,6 +21,6 @@ class: ["Melee"]
 
 ## Description
 
-Whilst many Ordo Malleus Inquisitors stride into battle wielding potent symbols of destruction, there are times where the paths of subterfuge and stealth yield greater results. The stealth claw, a weapon easily hidden inside robes or heavy sleeves, allows Acolytes to stay well armed without alerting cultists and other enemies to their presence. A stealth claw has the Compact modification (see page 162 of the Dark Heresy Core Rulebook). When a character successfully inflicts a hit as part of an All Out Attack action using a stealth claw, he inflicts additional damage equal to his psy rating.
+Whilst many Ordo Malleus Inquisitors stride into battle wielding potent symbols of destruction, there are times where the paths of subterfuge and stealth yield greater results. The stealth claw, a weapon easily hidden inside robes or heavy sleeves, allows Acolytes to stay well armed without alerting cultists and other enemies to their presence. A stealth claw has the Compact modification (see page 162 of the Dark Heresy Core Rulebook). When a character successfully inflicts a hit as part of an [All Out Attack](../rules/combat-actions.md#combat-actions-table-dh2) action using a stealth claw, he inflicts additional damage equal to his psy rating.
 
 _Source: DH2 Enemies Beyond, p. 44_

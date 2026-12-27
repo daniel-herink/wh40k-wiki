@@ -3,7 +3,7 @@ title: "Palatine (DH1)"
 slug: palatine-dh1
 type: career
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dh1]
 tags: [career, ascended-career, line-dh1]
 sources:
@@ -65,11 +65,11 @@ Weapons with a Proven rating treat any damage die roll lower than the Proven rat
 
 ### [Miracle Worker](../traits/miracle-worker.md)
 
-The Palatine is one of a rare handful able to work great miracles in the Emperor’s name, and is known in many circles as unquestioning proof of the God-Emperor’s divine power. Once per game session the Palatine may spend a Fate Point to activate a Faith Power as if she had burned a Fate Point. The effects of this power last for only a single scene if they would normally last longer.
+The Palatine is one of a rare handful able to work great miracles in the Emperor’s name, and is known in many circles as unquestioning proof of the God-Emperor’s divine power. Once per game session the Palatine may spend a [Fate Point](../rules/fate-points.md#using-fate-points-dh1) to activate a Faith Power as if she had burned a Fate Point. The effects of this power last for only a single scene if they would normally last longer.
 
 ### [Heroine of the Order](../traits/heroine-of-the-order.md)
 
-Battles on countless worlds have honed the Palatine’s skill at arms. Against foes for which she has the appropriate Hatred Talent the Palatine treats her weapon as Sanctified and Proven (3). In addition, she will always confirm Righteous Fury against such targets.
+Battles on countless worlds have honed the Palatine’s skill at arms. Against foes for which she has the appropriate Hatred Talent the Palatine treats her weapon as Sanctified and Proven (3). In addition, she will always confirm [Righteous Fury](../rules/attacks.md#righteous-fury-dh1) against such targets.
 
 _Source: DH1 Heresy Begets Retribution (Ascension and Blood of Martyrs Companion), p. 7_
 

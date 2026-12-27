@@ -3,7 +3,7 @@ title: "Slaugth Overseer"
 slug: slaugth-overseer
 type: creature
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dh1]
 tags: [creature, slaugth, line-dh1]
 sources:
@@ -46,7 +46,7 @@ _Includes Strength Bonus._
 
 ### Special rules
 
-**Elasticity:** The Slaugth can flatten their bodies down or stretch them out to over three times their normal length, increasing their reach and providing a +20 bonus on Grapple and [Climb](../skills/climb-skill.md) Tests).
+**Elasticity:** The Slaugth can flatten their bodies down or stretch them out to over three times their normal length, increasing their reach and providing a +20 bonus on [Grapple](../rules/combat-actions.md#combat-actions-table-dh1) and [Climb](../skills/climb-skill.md) Tests).
 
 **Undying:** Slaugth cannot be harmed by diseases, poisons, or toxic effects. They have no need to breathe and may survive unaided in vacuum.
 

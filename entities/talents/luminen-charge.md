@@ -37,7 +37,7 @@ You have learnt how to lend your life force to technology. On a successful Tough
 | Hard (–20) | Land speeder engine, lascannon charge pack, servitor. |
 | Very Hard (–30) | Industrial press, cogitator engine, xenos tech. |
 
-Note that at the GM’s discretion, some technology is simply too arcane, broken or power-hungry for you to be able to activate. Each time you use this Talent, you gain a level of Fatigue.
+Note that at the GM’s discretion, some technology is simply too arcane, broken or power-hungry for you to be able to activate. Each time you use this Talent, you gain a level of [Fatigue](../rules/injury-and-healing.md).
 
 _Source: DH1 Core Rulebook, p. 119_
 

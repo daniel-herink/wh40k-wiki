@@ -3,7 +3,7 @@ title: "Arco-flagellant"
 slug: arco-flagellant
 type: creature
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dh1, dh2]
 tags: [creature, servitors-and-servo-skulls, line-dh1, line-dh2]
 sources:
@@ -92,7 +92,7 @@ _Includes Strength Bonus for active mode._
 
 **Physical Overload:** Every combat Round, after the arcoflagellant has acted, a 1d10 should be rolled, and on a roll of “9” the arco-flagellant suffers 2d10 Damage (ignoring armour and Toughness Bonus).
 
-**Unstoppable:** An active arco-flagellant is immune to the effects of Critical Hits (except those resulting in the destruction of limbs or death), Fatigue, or Stunning and must be reduced to –10 Wounds or be completely dismembered in order to be destroyed.
+**Unstoppable:** An active arco-flagellant is immune to the effects of Critical Hits (except those resulting in the destruction of limbs or death), [Fatigue](../rules/injury-and-healing.md), or Stunning and must be reduced to –10 Wounds or be completely dismembered in order to be destroyed.
 
 _Source: DH1 Disciples of the Dark Gods, p. 40_
 
@@ -216,7 +216,7 @@ _Source: DH1 Blood of Martyrs, p. 123_
 
 **Programmed to Kill:** While in his active state, an arco-lagellant must always attack the nearest enemy in melee combat if possible. If he is not engaged with the nearest enemy, he must move towards that enemy and engage it if possible.
 
-**Cannot be Stopped:** While active, an arco-lagellant is immune to Fear, Pinning, Stunning, the effects of Fatigue, and the effects of Critical damage (except those that result in the destruction of limbs or death). When an arco-lagellant returns to passive mode, if he is suffering any Critical damage, he suffers 1d10 additional Energy damage (ignoring Armour and Toughness bonus) as his chemravaged form reacts to his accumulated wounds.
+**Cannot be Stopped:** While active, an arco-lagellant is immune to Fear, [Pinning](../rules/combat-circumstances.md), Stunning, the effects of Fatigue, and the effects of Critical damage (except those that result in the destruction of limbs or death). When an arco-lagellant returns to passive mode, if he is suffering any Critical damage, he suffers 1d10 additional Energy damage (ignoring Armour and Toughness bonus) as his chemravaged form reacts to his accumulated wounds.
 
 **Chem Overload:** At the end of every round of combat in which the arco-lagellant was in his active state, he must roll 1d10. On a roll of 9, he suffers 2d10 Energy damage (ignoring Armour and Toughness bonus).
 

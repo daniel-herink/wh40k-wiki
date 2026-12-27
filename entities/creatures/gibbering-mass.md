@@ -3,7 +3,7 @@ title: "Gibbering Mass"
 slug: gibbering-mass
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [bc]
 tags: [creature, daemons-unaligned, line-bc]
 sources:
@@ -32,7 +32,7 @@ sources:
 
 **Talents:** [Fearless](../talents/fearless.md), [Takedown](../talents/takedown.md)
 
-**Traits:** [Burrower](../traits/burrower.md) (4), Critical Mass (Horde Only), [Daemonic](../traits/daemonic.md) (3), [Deadly Natural Weapons](../traits/deadly-natural-weapons.md), [Fear](../traits/fear.md) (2), [From Beyond](../traits/from-beyond.md), [Size](../traits/size.md) (2), [The Stuff of Nightmares](../traits/the-stuff-of-nightmares.md), [Warp Instability](../traits/warp-instability.md)
+**Traits:** [Burrower](../traits/burrower.md) (4), Critical Mass ([Horde](../rules/hordes.md#hordes-bc) Only), [Daemonic](../traits/daemonic.md) (3), [Deadly Natural Weapons](../traits/deadly-natural-weapons.md), [Fear](../traits/fear.md) (2), [From Beyond](../traits/from-beyond.md), [Size](../traits/size.md) (2), [The Stuff of Nightmares](../traits/the-stuff-of-nightmares.md), [Warp Instability](../traits/warp-instability.md)
 
 **Threat Rating:** Troop
 

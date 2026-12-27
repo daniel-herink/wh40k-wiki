@@ -3,7 +3,7 @@ title: "Arcus Dyre"
 slug: arcus-dyre
 type: npc
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dw]
 tags: [npc, heretics-and-cultists, line-dw]
 sources:
@@ -56,7 +56,7 @@ On Imperially-held planets Dyre’s prodigious power might have been put to use 
 |---|---|---|
 | Full Action | Psyker | Yes |
 
-This power allows the Psyker to knit his flesh back together at a phenomenal rate, even eventually regrowing lost limbs and organs. Each Round this power is active, the user removes 1d5 points of Damage (removing Critical Damage first) and removing all levels of Fatigue. Once all damage is removed, the Psyker begins to regrow lost organs, limbs and so on.
+This power allows the Psyker to knit his flesh back together at a phenomenal rate, even eventually regrowing lost limbs and organs. Each Round this power is active, the user removes 1d5 points of Damage (removing [Critical Damage](../rules/critical-damage.md) first) and removing all levels of [Fatigue](../rules/injury-and-healing.md#fatigue-dw). Once all damage is removed, the Psyker begins to regrow lost organs, limbs and so on.
 
 ### Arcus Dyre
 

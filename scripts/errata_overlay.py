@@ -60,8 +60,10 @@ def correct(text, c, cite):
     """One change -> (text with the corrected row or line, [(what, old, new)])"""
     where = f"errata: {c['page']}, {c['find']}"
     a, z = 0, len(text)
-    head = c["item"] or c.get("sec") or LINES[c["line"]]
+    head = c.get("in") or c["item"] or c.get("sec") or LINES[c["line"]]
     m = re.search(rf"(?ms)^## {re.escape(head)}{'' if c['item'] or c.get('sec') else '[^\n]*'}$.*?(?=^## |\Z)", text)
+    if not m and (c.get("in") or c["item"]):                 # a rule on a page of general rules
+        m = re.search(rf"(?ms)^#{{3,5}} {re.escape(head)}$.*?(?=^#+ |^_Source: |\Z)", text)
     if m:
         a, z = m.span()
     elif c["item"] or c.get("sec"):
@@ -95,8 +97,8 @@ def correct(text, c, cite):
         if cols[0] == "Source":
             book, page = re.match(r"_Source: (.*), p\. (.*)_$", cite).groups()
             shown[:3] = [f"{old[0]}, corrected by {book}", page, "errata"]
-        elif cols[0] in ("Weapon", "Game line", "Hit location"):
-            shown[0] = f"{raw[0]} (errata)"
+        elif cols[0] in ("Weapon", "Game line", "Hit location", "Action", "Critical Damage"):
+            shown[0] = f"{raw[0] if old[0] == new[0] else new[0]} (errata)"
         else:                                                # characteristics, vehicle speeds: no column for a name
             end = n
             while end + 1 < len(ls) and ls[end + 1].startswith("|"):
@@ -106,7 +108,7 @@ def correct(text, c, cite):
         if shown:
             shown[0] += MARK
             ls.insert(n + 1, "| " + " | ".join(shown) + " |")
-        if cols[0] == "Weapon":
+        if cols[0] in ("Weapon", "Action"):
             diff = [(f"{old[0].rstrip(' †')}, {k}", x, y) for k, x, y in diff]
         elif m and c.get("sec") and cols[0] == "Source":
             diff = [(f"{head}, {k}", x, y) for k, x, y in diff]
@@ -164,9 +166,11 @@ def add(text, path):
         return text
     for item in dict.fromkeys(e["item"] for e in es if e["item"]):
         m = re.search(rf"(?ms)^## {re.escape(item)}\s*$.*?(?=^## |\Z)", text)
+        rule = None if m else re.search(rf"(?ms)^(###+) {re.escape(item)}\s*$.*?(?=^#+ |^_Source: |\Z)", text)      # a rule on a page of general rules
+        m = m or rule
         if not m:
             raise SystemExit(f"errata: no heading {item!r} on {path}")
-        text = text[:m.end()].rstrip() + "\n\n" + block([e for e in es if e["item"] == item], 3, summary(done.get(item, []))) + "\n\n" + text[m.end():]
+        text = text[:m.end()].rstrip() + "\n\n" + block([e for e in es if e["item"] == item], len(rule[1]) + 1 if rule else 3, summary(done.get(item, []))) + "\n\n" + text[m.end():]
     whole = [e for e in es if not e["item"]]
     if whole:
         text = text.rstrip() + "\n\n" + block(whole, 2, summary(done.get("", []))) + "\n"

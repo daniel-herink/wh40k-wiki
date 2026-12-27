@@ -3,7 +3,7 @@ title: "Gretchin Headhunter"
 slug: gretchin-headhunter
 type: creature
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [rt]
 tags: [creature, orks, line-rt]
 sources:
@@ -50,7 +50,7 @@ sources:
 
 ### Special rules
 
-**Mob Rule:** Like Orks, Gretchin grow in confidence and brutality in the company of their own kind. For every additional Gretchin within 10 metres, the Grot’s Willpower is increased by +10 to resist the effects of Fear and Pinning.
+**Mob Rule:** Like Orks, Gretchin grow in confidence and brutality in the company of their own kind. For every additional Gretchin within 10 metres, the Grot’s Willpower is increased by +10 to resist the effects of Fear and [Pinning](../rules/combat-circumstances.md#pinning-rt).
 
 _Source: RT Stars of Inequity, p. 78_
 

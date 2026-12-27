@@ -87,7 +87,7 @@ The victim can be any creature with a Psy Rating of 1 or more. Apply all of the 
 - Increase Psy Rating by 1.
 - Gain Corpus Conversion, Die Hard, Fearless talents.
 - Gain immunity to Stun.
-- Creatures that attempt to establish any form of telepathic contact with the infected creature suffer a psychic backlash and takes a level of Fatigue.
+- Creatures that attempt to establish any form of telepathic contact with the infected creature suffer a psychic backlash and takes a level of [Fatigue](../rules/injury-and-healing.md#fatigue-dh1).
 - If the infected creature attempts a Psychic Power that results in [Perils of the Warp](../psychic-rules/psychic-phenomena.md#perils-of-the-warp-table-dh1), instead of rolling to see what happens, 1d10 adult psychneuein are born, killing the host in the process.
 - If the psyker is slain, there is a 25% chance of 1d10 adult Psychneuein appearing. Otherwise, 1d10 larvae erupt instead.
 

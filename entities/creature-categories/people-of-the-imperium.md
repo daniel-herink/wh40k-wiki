@@ -3,7 +3,7 @@ title: "People of the Imperium"
 slug: people-of-the-imperium
 type: creature-category
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [creature-category, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -476,7 +476,7 @@ _Source: BC Core Rulebook, p. 364_
 
 ### Infamy, Fate Points, and Non-Heretics
 
-In previous Warhammer 40,000 Roleplay games, the role of Infamy Points was taken by a similar mechanic called Fate Points. In BLACK CRUSADE, certain Imperial Characters do possess Infamy Characteristics (they are infamous to the Heretics, if nothing else!). However, instead of Infamy Points, they have Fate Points, signs of the God-Emperor’s blessing. These work mechanically the same as Infamy Points, and may be used as if they were Infamy Points at level 2 (providing the +1 Degree of Success, 1d5+1 wounds, or re-roll failed Tests). In addition, NPCs with Fate Points may permanently lose one Fate Point (rather than burn Infamy) to survive otherwise deadly situations—although GMs should be wary of using this if it doesn’t fit the plot!
+In previous Warhammer 40,000 Roleplay games, the role of Infamy Points was taken by a similar mechanic called [Fate Points](../rules/fate-points.md). In BLACK CRUSADE, certain Imperial Characters do possess Infamy Characteristics (they are infamous to the Heretics, if nothing else!). However, instead of Infamy Points, they have Fate Points, signs of the God-Emperor’s blessing. These work mechanically the same as Infamy Points, and may be used as if they were Infamy Points at level 2 (providing the +1 Degree of Success, 1d5+1 wounds, or re-roll failed Tests). In addition, NPCs with Fate Points may permanently lose one Fate Point (rather than burn Infamy) to survive otherwise deadly situations—although GMs should be wary of using this if it doesn’t fit the plot!
 
 #### Infamy for NPCs
 

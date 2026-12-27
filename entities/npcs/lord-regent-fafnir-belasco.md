@@ -3,7 +3,7 @@ title: "Lord-Regent Fafnir Belasco"
 slug: lord-regent-fafnir-belasco
 type: npc
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dh1]
 tags: [npc, people-of-the-imperium, line-dh1]
 sources:
@@ -29,7 +29,7 @@ sources:
 
 **Skills:** [Awareness](../skills/awareness-skill.md) (Per) +10, [Blather](../skills/blather-skill.md) (Fel), [Carouse](../skills/carouse-skill.md) (T), [Charm](../skills/charm-skill.md) (Fel), [Command](../skills/command-skill.md) (Fel) +10, [Deceive](../skills/deceive-skill.md) (Fel) +20, [Dodge](../skills/dodge-skill.md) (Ag), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Heresy, Cults, Xenos) (Int), [Gamble](../skills/gamble-skill.md) (Int) +10, [Literacy](../skills/literacy-skill.md) (Int) +10, [Scrutiny](../skills/scrutiny-skill.md) (Per) +10, [Speak Language](../skills/speak-language-skill.md) (High Gothic, Low Gothic, Archaic Malfian, Void cant) (Int) +10
 
-**Traits:** [Unnatural Willpower](../traits/unnatural-characteristic.md) (x2), [Touched by the Fates](../traits/touched-by-the-fates-trait.md) (3 Fate Points)
+**Traits:** [Unnatural Willpower](../traits/unnatural-characteristic.md) (x2), [Touched by the Fates](../traits/touched-by-the-fates-trait.md) (3 [Fate Points](../rules/fate-points.md#using-fate-points-dh1))
 
 **Talents:** [Autosanguine](../talents/autosanguine.md), [Exotic Weapon Training](../talents/exotic-weapon-training.md) (Needle Pistol), [Fearless](../talents/fearless.md), [Jaded](../talents/jaded.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Power, Primitive), [Pistol Training](../talents/pistol-training.md) (Las, SP, Bolt)
 

@@ -3,7 +3,7 @@ title: "Beast of Solomon"
 slug: beast-of-solomon
 type: npc
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dh1]
 tags: [npc, beasts-and-monsters, line-dh1]
 sources:
@@ -44,7 +44,7 @@ _Includes Strength Bonus._
 
 ### Special rules
 
-**Vulnerable Spot:** The beast is vulnerable to hits to its un- armoured “soft underbelly” between its carapace plates that is only exposed when it rears up. This area can only be noticed with a successful Difficult (–10) [Awareness](../skills/awareness-skill.md) Skill Test and can only be hit by a Called Shot (–20). If the hit is successful, the Damage is applied to the body and is not reduced by the Beast’s armour or Toughness Bonus.
+**Vulnerable Spot:** The beast is vulnerable to hits to its un- armoured “soft underbelly” between its carapace plates that is only exposed when it rears up. This area can only be noticed with a successful Difficult (–10) [Awareness](../skills/awareness-skill.md) Skill Test and can only be hit by a [Called Shot](../rules/combat-actions.md#combat-actions-table-dh1) (–20). If the hit is successful, the Damage is applied to the body and is not reduced by the Beast’s armour or Toughness Bonus.
 
 **Bodily Elasticity:** Despite its great size, the Beast can force itself bonelessly through far smaller spaces than might be imagined, seeming to ooze and writhe through shattered piping, elevator shafts, and ducting at will. It may pass through apertures as if human sized, it suffers no impediment for rough terrain, and it may climb vertically and cling to any surface it can find purchase on.
 

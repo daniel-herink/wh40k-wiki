@@ -3,7 +3,7 @@ title: "Pyrovore"
 slug: pyrovore
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dw]
 tags: [creature, tyranids, line-dw]
 sources:
@@ -42,7 +42,7 @@ sources:
 
 **Acid Blood:** The blood of a Pyrovore is a vile, caustic fluid nearly as deadly as its digestive juices. Any attacker inflicting Wounds on a Pyrovore with a melee weapon must make a Challenging (+0) [Dodge](../skills/dodge-skill.md) Test to avoid being caught in the spray. Note that using Dodge in this manner does not require use of a Reaction. Failure inflicts 2d10 Energy damage on the attacker, ignoring Armour.
 
-**Flamespurt Weapon-Symbiote:** The Pyrovore’s Flamespurt weapon is, as with many Tyranid armaments, a separate creature bonded to its wielder. However, in the case of the Pyrovore, the weapon retains a greater independence and cunning than its carrier. The Flamespurt has occasionally been known to attack foes without its host so much as noticing their presence. As such, the Flamespurt may fire when the Pyrovore is Stunned or Grappled.
+**Flamespurt Weapon-Symbiote:** The Pyrovore’s Flamespurt weapon is, as with many Tyranid armaments, a separate creature bonded to its wielder. However, in the case of the Pyrovore, the weapon retains a greater independence and cunning than its carrier. The Flamespurt has occasionally been known to attack foes without its host so much as noticing their presence. As such, the Flamespurt may fire when the Pyrovore is [Stunned](../rules/injury-and-healing.md#stunned-dw) or Grappled.
 
 **Volatile Death:** When a Pyrovore reaches zero Wounds, there is a chance the precarious balance of chemicals inside it will react violently. As it dies, roll 1d10. On a result of 8 or higher, the Pyrovore explodes in a foul plume of corrosive acids, dealing damage to targets with five meters as if they were struck by the Pyrovore’s Acid Blood.
 

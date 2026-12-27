@@ -3,7 +3,7 @@ title: "Phaetoni"
 slug: phaetoni
 type: npc
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [bc]
 tags: [npc, heretics-and-cultists, line-bc]
 sources:
@@ -21,7 +21,7 @@ sources:
 |---|---|---|---|---|---|---|---|---|
 | 42 | 38 | 30 | 28 | 28 | 31 | 28 | 26 | 19 |
 
-**Infamy:** 26
+**[Infamy](../rules/infamy.md#infamy-bc):** 26
 
 **Movement:** 2/4/6/12
 

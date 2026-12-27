@@ -3,7 +3,7 @@ title: "Leman Russ Incinerator"
 slug: leman-russ-incinerator
 type: vehicle
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [rt]
 tags: [vehicle, imperial-guard, fan-made, line-rt]
 sources:
@@ -59,7 +59,7 @@ _Fan-made material._
 
 **Auxiliary Drive:** [Tech Use](../skills/tech-use-skill.md) tests to repair this vehicle gain a +20 bonus. When attempting to specifically restore a Drive Damaged result, the Tech Use test is considered two steps easier in addition.
 
-**Reinforced Hull:** When the vehicle receives Critical Damage, halve the total (rounding up) and then apply the result. This ability does not affect rolls on the Vehicle Critical Hit Charts caused by Righteous Fury.
+**Reinforced Hull:** When the vehicle receives [Critical Damage](../rules/critical-damage.md), halve the total (rounding up) and then apply the result. This ability does not affect rolls on the Vehicle Critical Hit Charts caused by [Righteous Fury](../rules/attacks.md#righteous-fury-rt).
 
 ## Description
 

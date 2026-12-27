@@ -123,7 +123,7 @@ _Source: BC Core Rulebook, p. 54_
 
 **Answer:** Yes, as some weapons are potent enough that starting with them requires a character to expend additional resources. All Heretics do start with enough starting Experience to purchase the appropriate Weapon Training Talent.
 
-**Question:** Can a player’s starting Infamy be modified though the “Perfection” Motivation?
+**Question:** Can a player’s starting [Infamy](../rules/infamy.md#infamy-bc) be modified though the “Perfection” Motivation?
 
 **Answer:** No.
 

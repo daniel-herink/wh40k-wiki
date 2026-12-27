@@ -46,7 +46,7 @@ _Source: DH1 The Inquisitor's Handbook, p. 188_
 
 ### Rogue Trader
 
-Favoured by Ecclesiarchy zealots and witch-hunters, the eviscerator is a grotesquely large double-handed chainsword. Although unwieldy and difficult to use, the eviscerator is capable of cutting an armoured man in half or ripping through the hide of the most hideously corrupted mutant with a single bloody stroke. A fair number of eviscerators can be found in the lawless frontier of the Expanse, brought through the Maw by missionaries and fanatics whose zeal exceeded their martial skill. An eviscerator is a two-handed weapon. When an attack with an eviscerator inflicts Righteous Fury, it inflicts an additional +3 Damage.
+Favoured by Ecclesiarchy zealots and witch-hunters, the eviscerator is a grotesquely large double-handed chainsword. Although unwieldy and difficult to use, the eviscerator is capable of cutting an armoured man in half or ripping through the hide of the most hideously corrupted mutant with a single bloody stroke. A fair number of eviscerators can be found in the lawless frontier of the Expanse, brought through the Maw by missionaries and fanatics whose zeal exceeded their martial skill. An eviscerator is a two-handed weapon. When an attack with an eviscerator inflicts [Righteous Fury](../rules/attacks.md), it inflicts an additional +3 Damage.
 
 _Source: RT Faith and Coin, p. 89_
 

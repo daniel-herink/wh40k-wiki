@@ -3,7 +3,7 @@ title: "Explicator Hieronymous Voss"
 slug: explicator-hieronymous-voss
 type: npc
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dh1]
 tags: [npc, people-of-the-imperium, line-dh1]
 sources:
@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 16
 
-**Fate Points:** 2
+**[Fate Points](../rules/fate-points.md#using-fate-points-dh1):** 2
 
 **Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Charm](../skills/charm-skill.md) (Fel), [Chem-Use](../skills/chem-use-skill.md) (Int) +20, [Command](../skills/command-skill.md) (Fel), [Common Lore](../skills/common-lore-skill.md) (Adeptus Arbites, Ecclesiarchy, Imperial Creed, Imperium) (Int), [Deceive](../skills/deceive-skill.md) (Fel) +20, [Evaluate](../skills/evaluate-skill.md) (Int), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Heresy, Inquisition, Ordos Malleus, Psykers) (Int), [Inquiry](../skills/inquiry-skill.md) (Fel), [Interrogation](../skills/interrogation-skill.md) (WP) +20, [Intimidate](../skills/intimidate-skill.md) (S) +10, [Literacy](../skills/literacy-skill.md), [Scholastic Lore](../skills/scholastic-lore-skill.md) (Bureaucracy, Chymistry, Imperial Creed, Judgement, Occult) (Int), [Scrutiny](../skills/scrutiny-skill.md) (Per), [Secret Tongue](../skills/secret-tongue-skill.md) (Ecclesiarchy) (Int), [Speak Language](../skills/speak-language-skill.md) (High Gothic, Low Gothic,) (Int), [Tech-Use](../skills/tech-use-skill.md) (Int)
 

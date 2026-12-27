@@ -1939,12 +1939,12 @@ OCR of tables drawn as images in the PDF (scripts/ocr_image_pages.py, scripts/oc
 
 ## p240 | Table 8–2: Multiple Hits
 
-| First Hit | Second Hit | Third Hit | Fourth Hit |
-|---|---|---|---|
-| Head | Head | Arm | Body |
-| Arm | Arm | Body | Head |
-| Body | Body | Arm | Head |
-| Leg | Leg | Body | Arm |
+| First Hit | Second Hit | Third Hit | Fourth Hit | Fifth Hit | Each Additional Hit |
+|---|---|---|---|---|---|
+| Head | Head | Arm | Body | Arm | Body |
+| Arm | Arm | Body | Head | Body | Arm |
+| Body | Body | Arm | Head | Arm | Body |
+| Leg | Leg | Body | Arm | Head | Body |
 
 ## p245 | Table 8–3: Hit Locations
 
@@ -2351,7 +2351,7 @@ Roll a d100 and add +10 for every Degree of Failure.
 
 ## p360 | Table 13–1: Example Horde Magnitudes
 
-| Magnitude | Descriptive Size and Equivalent | To Hit Modifier |
+| Magnitude | Descriptive Equivalent | Size and To Hit Modifier |
 |---|---|---|
 | 30 | A mob | Massive (+30) |
 | 60 | A thronged phalanx | Immense (+40) |

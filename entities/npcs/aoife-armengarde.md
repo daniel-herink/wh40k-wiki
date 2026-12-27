@@ -3,7 +3,7 @@ title: "Aoife Armengarde"
 slug: aoife-armengarde
 type: npc
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [rt]
 tags: [npc, people-of-the-imperium, line-rt]
 sources:
@@ -25,9 +25,9 @@ sources:
 
 **Wounds:** 22
 
-**Fate Points:** 3
+**[Fate Points](../rules/fate-points.md#using-fate-points-rt):** 3
 
-**Profit Factor:** 50
+**[Profit Factor](../rules/profit-factor-and-acquisition.md#profit-factor-rt):** 50
 
 **Skills:** [Awareness](../skills/awareness-skill.md)+10, [Barter](../skills/barter-skill.md) +10, [Blather](../skills/blather-skill.md)+10, [Carouse](../skills/carouse-skill.md)+20, [Charm](../skills/charm-skill.md) +20, [Ciphers](../skills/ciphers-skill.md) (Rogue Trader, Nobilite Encoding), [Command](../skills/command-skill.md) +20, [Commerce](../skills/commerce-skill.md), [Common Lore](../skills/common-lore-skill.md) (Adeptus Astra Telepathica, Adeptus Mechanicus, Imperium, Imperial Navy, Koronus Expanse, Rogue Traders), [Deceive](../skills/deceive-skill.md) +10, [Dodge](../skills/dodge-skill.md), [Drive](../skills/drive-skill.md) (Ground, Skimmer), [Evaluate](../skills/evaluate-skill.md), [Forbidden Lore](../skills/forbidden-lore-skill.md) (The Inquisition, Psykers, Xenos), [Gamble](../skills/gamble-skill.md) +20, [Inquiry](../skills/inquiry-skill.md) +10, [Literacy](../skills/literacy-skill.md), [Pilot](../skills/pilot-skill.md) (Flyers, Space Craft)+10, [Scholastic Lore](../skills/scholastic-lore-skill.md) (Cryptology, Legend,), [Scrutiny](../skills/scrutiny-skill.md), [Search](../skills/search-skill.md), [Secret Tongue](../skills/secret-tongue-skill.md) (Rogue Trader, Underdeck), [Speak Language](../skills/speak-language-skill.md) (High Gothic, Low Gothic, Trader’s Cant), [Tech Use](../skills/tech-use-skill.md)
 

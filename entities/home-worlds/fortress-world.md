@@ -3,7 +3,7 @@ title: "Fortress World"
 slug: fortress-world
 type: home-world
 created: 2026-12-24
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [rt, ow]
 tags: [home-world, line-rt, line-ow]
 sources:
@@ -31,7 +31,7 @@ sources:
 
 **Starting Wounds:** Fortress world characters double their starting Toughness Bonus and add 1d5+1 to the result to determine their starting wounds.
 
-**Starting Fate Points:** Roll 1d10 to determine a fortress world character’s starting Fate Points. On a roll of 1 –9, he begins with 3 Fate Points; on a roll of 10, he begins with 4 Fate Points.
+**Starting [Fate Points](../rules/fate-points.md):** Roll 1d10 to determine a fortress world character’s starting Fate Points. On a roll of 1 –9, he begins with 3 Fate Points; on a roll of 10, he begins with 4 Fate Points.
 
 #### Hated Enemy
 

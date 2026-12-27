@@ -3,7 +3,7 @@ title: "Disciple of Crox"
 slug: disciple-of-crox
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [bc]
 tags: [creature, heretics-and-cultists, line-bc]
 sources:
@@ -21,7 +21,7 @@ sources:
 |---|---|---|---|---|---|---|---|---|
 | 50 | 03 | 56 | 53 (8) | 38 | 17 | 46 | 60 | 08 |
 
-**Infamy:** 05
+**[Infamy](../rules/infamy.md#infamy-bc):** 05
 
 **Movement:** 3/6/9/18
 

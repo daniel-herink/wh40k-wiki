@@ -3,7 +3,7 @@ title: "Cold Dead"
 slug: cold-dead
 type: creature
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dh1]
 tags: [creature, risen-dead, line-dh1]
 sources:
@@ -44,7 +44,7 @@ sources:
 
 **Unhallowed:** Blessed and Holy weapons inflict double damage after the effects of armour are taken into account.
 
-**Walking Dead:** These creatures do not need to breathe; they do not tire and are immune to poisons and diseases, as well as many environmental hazards. They do not suffer the effects of being Stunned or the penalties for being injured. In addition, only Damage suffered to the Head or Body is counted; any suffered to an Arm or Leg is simply disregarded other than a critical which just renders the limb useless.
+**Walking Dead:** These creatures do not need to breathe; they do not tire and are immune to poisons and diseases, as well as many environmental hazards. They do not suffer the effects of being [Stunned](../rules/injury-and-healing.md#becoming-stunned-dh1) or the penalties for being injured. In addition, only Damage suffered to the Head or Body is counted; any suffered to an Arm or Leg is simply disregarded other than a critical which just renders the limb useless.
 
 _Source: DH1 Haarlock's Legacy 3: Dead Stars, p. 67_
 

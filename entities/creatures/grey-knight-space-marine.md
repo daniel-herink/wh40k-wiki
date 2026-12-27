@@ -67,7 +67,7 @@ _Source: DH2 Core Rulebook, p. 300_
 
 ## Description
 
-**Influence Minimum:** 65
+**[Influence](../rules/influence-and-subtlety.md#influence-dh2) Minimum:** 65
 
 **Influence Cost:** 16
 

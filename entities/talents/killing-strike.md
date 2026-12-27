@@ -3,7 +3,7 @@ title: "Killing Strike"
 slug: killing-strike
 type: talent
 created: 2026-12-22
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dw, bc, ow, dh2]
 tags: [talent, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -26,13 +26,13 @@ sources:
 
 ## Rules text
 
-Space Marines are amongst the deadliest warriors in the galaxy, and they have learned how best to place their blows for maximum effect. When taking the All-Out Attack action, a Space Marine may spend a Fate Point (before rolling the dice) to make his melee attacks for that round impossible to parry or dodge.
+Space Marines are amongst the deadliest warriors in the galaxy, and they have learned how best to place their blows for maximum effect. When taking the All-Out Attack action, a Space Marine may spend a [Fate Point](../rules/fate-points.md) (before rolling the dice) to make his melee attacks for that round impossible to parry or dodge.
 
 _Source: DW Core Rulebook, p. 122_
 
 ### Black Crusade
 
-With expert precision the character can land blows which defy his opponent’s ability to counter, sliced through his defences as surely as a powerblade cuts flesh. When making an All Out Attack, the character may spend one Infamy Point to choose to make that melee attack unavoidable with the [Parry](../skills/parry-skill.md) or [Dodge](../skills/dodge-skill.md) Skills. Other means of stopping attacks (such as Shadow Fields or Displacement Fields) are unaffected.
+With expert precision the character can land blows which defy his opponent’s ability to counter, sliced through his defences as surely as a powerblade cuts flesh. When making an [All Out Attack](../rules/combat-actions.md), the character may spend one Infamy Point to choose to make that melee attack unavoidable with the [Parry](../skills/parry-skill.md) or [Dodge](../skills/dodge-skill.md) Skills. Other means of stopping attacks (such as Shadow Fields or Displacement Fields) are unaffected.
 
 _Source: BC Core Rulebook, p. 127_
 

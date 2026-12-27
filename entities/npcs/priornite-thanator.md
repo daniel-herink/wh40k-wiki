@@ -3,7 +3,7 @@ title: "Priornite Thanator"
 slug: priornite-thanator
 type: npc
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [bc]
 tags: [npc, daemons-of-nurgle, line-bc]
 sources:
@@ -20,7 +20,7 @@ sources:
 |---|---|---|---|---|---|---|---|---|
 | 32 | 19 | 23 | 43 (7) | 16 | 55 | 22 | 77 | 65 |
 
-**Infamy:** 34
+**[Infamy](../rules/infamy.md#infamy-bc):** 34
 
 **Movement:** 1/2/3/6
 

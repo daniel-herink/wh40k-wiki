@@ -3,7 +3,7 @@ title: "Molten Man"
 slug: molten-man
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dh1, rt, bc]
 tags: [psychic-power, pyromancy, line-dh1, line-rt, line-bc]
 sources:
@@ -41,7 +41,7 @@ You become a thing of pure heat and flame, a raging inferno with a humanoid form
 - You are completely immune to all hits from fire and Flame weapons, and suffer only half Damage (before reduction for armour and Toughness Bonus) from Plasma, Las, and Melta weapons.
 - Gain The Stuff of Nightmares trait and add +3 Toughness Bonus while this power lasts.
 - Anything within 5 metres of you suffers 1d5 E Damage each Round, and any flammable objects within this radius will quickly ignite.
-- Your unarmed attacks inflict 1d10+SB E Damage with a Pen of 5 and count as having the [Power Field](../qualities/power-field-quality.md) quality. Any weapon that strikes you has a 75% chance of being destroyed, as by a weapon with the [Power Field](../qualities/power-field-quality.md) Quality. Special: After this power lapses, the psyker suffers 1d5 levels of Fatigue.
+- Your unarmed attacks inflict 1d10+SB E Damage with a Pen of 5 and count as having the [Power Field](../qualities/power-field-quality.md) quality. Any weapon that strikes you has a 75% chance of being destroyed, as by a weapon with the [Power Field](../qualities/power-field-quality.md) Quality. Special: After this power lapses, the psyker suffers 1d5 levels of [Fatigue](../rules/injury-and-healing.md).
 
 _Source: DH1 Disciples of the Dark Gods, p. 30_
 

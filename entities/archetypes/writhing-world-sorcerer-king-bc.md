@@ -3,7 +3,7 @@ title: "Writhing World Sorcerer-King (BC)"
 slug: writhing-world-sorcerer-king-bc
 type: bc-archetype
 created: 2026-12-24
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [bc]
 tags: [archetype, line-bc]
 sources:
@@ -21,7 +21,7 @@ Black Crusade [archetype](archetypes.md).
 
 **Advanced archetype:** a character made with this archetype is roughly equivalent to a newly created Human character who has received an additional 4,600 experience points. The GM is advised to grant no additional starting experience.
 
-**Characteristic Bonus:** +5 Toughness, +5 Intelligence, +5 Willpower, +1d10+15 Corruption Points, and +9 Infamy
+**Characteristic Bonus:** +5 Toughness, +5 Intelligence, +5 Willpower, +1d10+15 Corruption Points, and +9 [Infamy](../rules/infamy.md#infamy-bc)
 
 **Starting Skills:** [Awareness](../skills/awareness-skill.md), [Charm](../skills/charm-skill.md) or [Deceive](../skills/deceive-skill.md) or [Commerce](../skills/commerce-skill.md), [Common Lore](../skills/common-lore-skill.md) (Writhing World), [Dodge](../skills/dodge-skill.md) or [Parry](../skills/parry-skill.md), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Psykers), [Forbidden Lore](../skills/forbidden-lore-skill.md) (The Warp) or (Psykers) +10, [Intimidate](../skills/intimidate-skill.md), [Inquiry](../skills/inquiry-skill.md) or [Interrogation](../skills/interrogation-skill.md), [Linguistics](../skills/linguistics-skill.md) (Chaos Marks) or [Logic](../skills/logic-skill.md) or [Scholastic Lore](../skills/scholastic-lore-skill.md) (Cryptology), [Scholastic Lore](../skills/scholastic-lore-skill.md) (Occult) or (Astromancy) or (Legend), [Psyniscience](../skills/psyniscience-skill.md)
 

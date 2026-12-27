@@ -3,7 +3,7 @@ title: "The Luminary"
 slug: the-luminary
 type: npc
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [rt]
 tags: [npc, daemons-of-slaanesh, line-rt]
 sources:
@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 6
 
-**Fate Points:** 3
+**[Fate Points](../rules/fate-points.md#using-fate-points-rt):** 3
 
 **Skills:** [Acrobatics](../skills/acrobatics-skill.md) (Ag), [Awareness](../skills/awareness-skill.md) (Per), [Blather](../skills/blather-skill.md) (Fel) +10, [Charm](../skills/charm-skill.md) (Fel) +10, [Common Lore](../skills/common-lore-skill.md) (Imperium, Koronus Expanse) (Int), [Contortionist](../skills/contortionist-skill.md) (Ag) +10, [Deceive](../skills/deceive-skill.md) (Fel) +20, [Disguise](../skills/disguise-skill.md) (Fel) +20, [Dodge](../skills/dodge-skill.md) (Ag), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Chaos, Daemonology, Psykers, The Warp) (Int), [Inquiry](../skills/inquiry-skill.md) (Fel) +10, [Psyniscience](../skills/psyniscience-skill.md) (WP), [Scholastic Lore](../skills/scholastic-lore-skill.md) () (Int), [Scrutiny](../skills/scrutiny-skill.md) (Per), [Shadowing](../skills/shadowing-skill.md) (Ag) +10, [Silent Move](../skills/silent-move-skill.md) (Ag) +20, [Speak Language](../skills/speak-language-skill.md) (Daemonic Tongue, Low Gothic, High Gothic)
 

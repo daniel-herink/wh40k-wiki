@@ -3,7 +3,7 @@ title: "Fallen Demagogue"
 slug: fallen-demagogue
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [bc]
 tags: [creature, heretics-and-cultists, line-bc]
 sources:
@@ -20,7 +20,7 @@ sources:
 |---|---|---|---|---|---|---|---|---|
 | 32 | 41 | 40 | 40 | 36 | 45 | 33 | 47 | 58 (8) |
 
-**Infamy:** 23
+**[Infamy](../rules/infamy.md#infamy-bc):** 23
 
 **Movement:** 3/6/9/18
 
@@ -47,7 +47,7 @@ sources:
 
 ### Special rules
 
-**My Dear Child:** The Fallen Demagogue commands followers with unswerving loyalty, their obedience assured unto death. The Fallen Demagogue may gently rebuke those under his command with but a word, causing 1 Wound to each (roll once for all those affected, Hordes suffer 1d5 Magnitude damage instead). Those so rebuked are immune to Fear (3) and lower, and Pinning.
+**My Dear Child:** The Fallen Demagogue commands followers with unswerving loyalty, their obedience assured unto death. The Fallen Demagogue may gently rebuke those under his command with but a word, causing 1 Wound to each (roll once for all those affected, [Hordes](../rules/hordes.md#hordes-bc) suffer 1d5 Magnitude damage instead). Those so rebuked are immune to Fear (3) and lower, and [Pinning](../rules/combat-circumstances.md#pinning-bc).
 
 **Defend Me!:** Whenever the Fallen Demagogue is targeted by a ranged attack, he may make a Challenging (+0) Fellowship Test. On a success, one ally within 3 metres moves up to 3 metres to intercept the attack and becomes the target instead.
 

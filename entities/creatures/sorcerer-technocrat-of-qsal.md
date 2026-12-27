@@ -3,7 +3,7 @@ title: "Sorcerer-Technocrat of Q\u2019Sal"
 slug: sorcerer-technocrat-of-qsal
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [bc]
 tags: [creature, heretics-and-cultists, line-bc]
 sources:
@@ -20,7 +20,7 @@ sources:
 |---|---|---|---|---|---|---|---|---|
 | 26 | 26 | 31 | 35 | 31 | 45 | 36 | 51 | 34 |
 
-**Infamy:** 19
+**[Infamy](../rules/infamy.md#infamy-bc):** 19
 
 **Movement:** 3/6/9/18
 

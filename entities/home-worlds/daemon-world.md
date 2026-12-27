@@ -3,7 +3,7 @@ title: "Daemon World"
 slug: daemon-world
 type: home-world
 created: 2026-12-24
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dh2]
 tags: [home-world, line-dh2]
 sources:
@@ -82,6 +82,6 @@ Each uses the rules above for its game line, with the changes given here.
 
 #### Inured to the Horrors
 
-A character from Tuchulcha beings with 3d5 Corruption points. In addition to the normal uses of Fate points (see page 293 of the Dark Heresy Core Rulebook), once per encounter he may spend a Fate point to count as having the [Adamantium Faith](../talents/adamantium-faith.md) talent until the beginning of his next turn.
+A character from Tuchulcha beings with 3d5 Corruption points. In addition to the normal uses of [Fate points](../rules/fate-points.md#using-fate-points-dh2) (see page 293 of the Dark Heresy Core Rulebook), once per encounter he may spend a Fate point to count as having the [Adamantium Faith](../talents/adamantium-faith.md) talent until the beginning of his next turn.
 
 _Source: DH2 Enemies Beyond, p. 100_

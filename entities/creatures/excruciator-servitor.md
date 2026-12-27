@@ -3,7 +3,7 @@ title: "Excruciator Servitor"
 slug: excruciator-servitor
 type: creature
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dh1]
 tags: [creature, servitors-and-servo-skulls, line-dh1]
 sources:
@@ -40,7 +40,7 @@ sources:
 
 ### Special rules
 
-**Excruciatus Array:** This specialised implant includes a host of horrific interrogation tools, all grafted directly onto the servitor’s arms. Normally applied with surgical precision to a victim’s unwilling flesh, these tools can also be used as debilitating weapons should the need arise. When using an Excruciatus Array in combat, any Wound that deals at least one point of Damage, after taking into account Armour and Toughness Bonuses, causes the target to suffer Blood Loss.
+**Excruciatus Array:** This specialised implant includes a host of horrific interrogation tools, all grafted directly onto the servitor’s arms. Normally applied with surgical precision to a victim’s unwilling flesh, these tools can also be used as debilitating weapons should the need arise. When using an Excruciatus Array in combat, any Wound that deals at least one point of Damage, after taking into account Armour and Toughness Bonuses, causes the target to suffer [Blood Loss](../rules/injury-and-healing.md#blood-loss-dh1).
 
 _Source: DH1 The Lathe Worlds, p. 121_
 

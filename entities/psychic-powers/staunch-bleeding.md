@@ -3,7 +3,7 @@ title: "Staunch Bleeding"
 slug: staunch-bleeding
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-27
 lines: [dh1, rt]
 tags: [psychic-power, minor-psychic-powers, biomancy, line-dh1, line-rt]
 sources:
@@ -31,7 +31,7 @@ Discipline: [Minor Psychic Powers](../psychic-disciplines/minor-psychic-powers.m
 
 ### Dark Heresy (1st ed.)
 
-You cause yourself or another creature within Range to halt Blood Loss. See Chapter VII: Playing the Game, page 211 for details on Blood Loss.
+You cause yourself or another creature within Range to halt [Blood Loss](../rules/injury-and-healing.md). See Chapter VII: Playing the Game, page 211 for details on Blood Loss.
 
 **Overbleed:** For every 5 points by which you exceed the Threshold, you may affect another target.
 

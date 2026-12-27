@@ -3,7 +3,7 @@ title: "Snotling Mob"
 slug: snotling-mob
 type: creature
 created: 2026-12-24
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [rt]
 tags: [creature, orks, line-rt]
 sources:
@@ -40,7 +40,7 @@ sources:
 
 ### Special rules
 
-**†Snots Mob:** Snotlings are rarely alone and are normally found in uncontrollable mobs often or more at a time forming a tightly massed swarm. The Mob makes a single attack against every Explorer it is engaged with each round, until falling to 5 wounds, at which time it reverts to Size (Puny), loses the Fearless Talent, and immediately runs away. The Mob is immune to being Grappled, Knocked Down, or Pinned.
+**†Snots Mob:** Snotlings are rarely alone and are normally found in uncontrollable mobs often or more at a time forming a tightly massed swarm. The Mob makes a single attack against every Explorer it is engaged with each round, until falling to 5 wounds, at which time it reverts to Size (Puny), loses the Fearless Talent, and immediately runs away. The Mob is immune to being Grappled, Knocked Down, or [Pinned](../rules/combat-circumstances.md#pinning-rt).
 
 _Source: RT The Koronus Bestiary, p. 84_
 

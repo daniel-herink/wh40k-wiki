@@ -3,7 +3,7 @@ title: "Subdual Servitor"
 slug: subdual-servitor
 type: creature
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dh2]
 tags: [creature, servitors-and-servo-skulls, line-dh2]
 sources:
@@ -43,7 +43,7 @@ sources:
 
 ### Special rules
 
-**Non-lethal Force:** Whenever a target would suffer Critical damage from a Subdual Servitor, the target instead gains that many levels of Fatigue.
+**Non-lethal Force:** Whenever a target would suffer Critical damage from a Subdual Servitor, the target instead gains that many levels of [Fatigue](../rules/injury-and-healing.md#fatigue-dh2).
 
 _Source: DH2 Enemies Within, p. 113_
 

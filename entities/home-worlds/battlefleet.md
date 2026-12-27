@@ -3,7 +3,7 @@ title: "Battlefleet"
 slug: battlefleet
 type: home-world
 created: 2026-12-24
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [rt]
 tags: [home-world, line-rt]
 sources:
@@ -30,7 +30,7 @@ See also: [Void Born](void-born.md).
 
 **Starting Wounds:** Battlefleet characters double their starting Toughness Bonus and add 1d5 to the result to determine their starting number of Wounds.
 
-**Starting Fate Points:** Roll 1d10 to determine a battlefleet character’s starting Fate Points. On a 1–6, he begins with 3 Fate Points; on a 7–10, he begins with 4 Fate Points.
+**Starting [Fate Points](../rules/fate-points.md#using-fate-points-rt):** Roll 1d10 to determine a battlefleet character’s starting Fate Points. On a 1–6, he begins with 3 Fate Points; on a 7–10, he begins with 4 Fate Points.
 
 #### Officer on Deck
 

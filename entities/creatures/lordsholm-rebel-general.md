@@ -3,7 +3,7 @@ title: "Lordsholm Rebel General"
 slug: lordsholm-rebel-general
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-27
 lines: [dw]
 tags: [creature, heretics-and-cultists, line-dw]
 sources:
@@ -33,6 +33,6 @@ sources:
 
 ### Special rules
 
-**Note:** Every time the players face the rebels, they slowly become more and more organised. Unless the Kill-team takes great lengths to remain stealthy, the GM should increase the Magnitude of the rebel Hordes they encounter by 5 each time. He can also add rebel leaders or generals, rebel heavy weapon teams or have the rebels set up ambushes (erecting barricades, taking up positions in buildings and even hiding Genestealers in their ranks).
+**Note:** Every time the players face the rebels, they slowly become more and more organised. Unless the Kill-team takes great lengths to remain stealthy, the GM should increase the Magnitude of the rebel [Hordes](../rules/hordes.md#hordes-dw) they encounter by 5 each time. He can also add rebel leaders or generals, rebel heavy weapon teams or have the rebels set up ambushes (erecting barricades, taking up positions in buildings and even hiding Genestealers in their ranks).
 
 _Source: DW Final Sanction, p. 29_

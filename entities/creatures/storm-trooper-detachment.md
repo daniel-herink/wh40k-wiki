@@ -3,7 +3,7 @@ title: "Storm Trooper Detachment"
 slug: storm-trooper-detachment
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dw]
 tags: [creature, people-of-the-imperium, line-dw]
 sources:
@@ -26,7 +26,7 @@ sources:
 
 **Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Dodge](../skills/dodge-skill.md) (Ag)
 
-**Traits:** [Disciplined](../traits/disciplined.md) (Horde)
+**Traits:** [Disciplined](../traits/disciplined.md) ([Horde](../rules/hordes.md#hordes-dw))
 
 **Armour:** Storm Trooper carapace (All 6)
 

@@ -67,7 +67,7 @@ Concerning the Whirlwind of Death talent (page 133):
 
 **Question:** Can this talent be combined with Devastating Assault talent (page 125)?
 
-**Answer:** No. The latter is done in conjunction with the All Out Attack action.
+**Answer:** No. The latter is done in conjunction with the [All Out Attack](../rules/combat-actions.md) action.
 
 **Question:** Can this talent be combined with the Two-Weapon Wielder talent (page 132)?
 

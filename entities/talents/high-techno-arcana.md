@@ -3,7 +3,7 @@ title: "High Techno-Arcana"
 slug: high-techno-arcana
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-27
 lines: [rt]
 tags: [talent, line-rt, fan-made]
 authority: fan
@@ -29,7 +29,7 @@ ARCHIMANDRITE Having reached the highest ranks of the Mechanicum, the Archimandr
 
 MALAGRA The Archmagos is a Warlord among Warlords, and has learned the most efficient ways to destroy organic enemies. The Malagra gains the Monster Hunter talent, and gains a +10 to all Weapon Skill tests.
 
-MYRMIDAX A Lord of the Myrmidon Sub-Cult, the Myrmidax has perfected the art of ranged killing. The Myrmidax gains a +10 to all Ballistic Skill tests, and gains the Auto-stabilized traits. He may apply the effects of Two-Weapon Fighting to basic weapons, and may perform the Called Shot action with a +10 bonus. However, he may no longer execute the Run action.
+MYRMIDAX A Lord of the Myrmidon Sub-Cult, the Myrmidax has perfected the art of ranged killing. The Myrmidax gains a +10 to all Ballistic Skill tests, and gains the Auto-stabilized traits. He may apply the effects of Two-Weapon Fighting to basic weapons, and may perform the [Called Shot](../rules/combat-actions.md#combat-actions-table-rt) action with a +10 bonus. However, he may no longer execute the Run action.
 
 ORDINATOR Those who are called upon to break fortifications and fortresses, the Ordinators take perverse joy in their jobs. The Ordinator gains the Tank Hunter and Wrecker talents, and Orbital Bombardments called by an Ordinator do not scatter.
 

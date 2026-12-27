@@ -3,7 +3,7 @@ title: "Fihad Constantine"
 slug: fihad-constantine
 type: npc
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dh1]
 tags: [npc, people-of-the-imperium, line-dh1]
 sources:
@@ -74,7 +74,7 @@ _Source: DH1 Haarlock's Legacy 2: Damned Cities, p. 60_
 
 **Traits:** [Shadow Shrouded](../traits/shadow-shrouded.md)
 
-**Talents:** [Basic Weapon Training](../talents/basic-weapon-training.md) (Bolt, SP), [Disarm](../talents/disarm.md), [Fearless](../talents/fearless.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Shock), [Pistol Training](../talents/pistol-training.md) (Bolt, SP), [Takedown](../talents/takedown.md), [Touched by The Fates](../talents/touched-by-the-fates.md) (2 Fate Points)
+**Talents:** [Basic Weapon Training](../talents/basic-weapon-training.md) (Bolt, SP), [Disarm](../talents/disarm.md), [Fearless](../talents/fearless.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Shock), [Pistol Training](../talents/pistol-training.md) (Bolt, SP), [Takedown](../talents/takedown.md), [Touched by The Fates](../talents/touched-by-the-fates.md) (2 [Fate Points](../rules/fate-points.md#using-fate-points-dh1))
 
 **Armour:** Carapace (Arms 6, Body 6, Legs 6)
 

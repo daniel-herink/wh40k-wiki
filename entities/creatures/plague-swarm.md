@@ -3,7 +3,7 @@ title: "Plague Swarm"
 slug: plague-swarm
 type: creature
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dh1]
 tags: [creature, daemons-unaligned, line-dh1]
 sources:
@@ -43,7 +43,7 @@ _Includes Strength Bonus._
 
 **Daemonic Presence:** All creatures within 20 metres feel the scuttling of numberless things under their skin and hear a sound like the buzzing of flies from all around. All creatures within this area take a –10 penalty to Willpower Tests.
 
-**Swarm Creature:** Any attack from a weapon that does not either have the Blast, Flame, Scatter, or Holy qualities only inflicts half Damage. In most circumstances, a swarm creature cannot be Grappled, Knocked Down, or Pinned, and the swarm may “pour” through suitable small openings such as ducts, vents, and the like, but they may not Jump. The swarm is counted as being destroyed once all its Wounds are lost. The swarm’s attacks have a variable Penetration value (roll each time an attack lands), representing its ability to engulf their victims and attack vulnerable areas. Because of its diffuse nature, plague swarms suffer double Damage from Blessed attacks and the effects of warp instability.
+**Swarm Creature:** Any attack from a weapon that does not either have the Blast, Flame, Scatter, or Holy qualities only inflicts half Damage. In most circumstances, a swarm creature cannot be Grappled, Knocked Down, or [Pinned](../rules/attacks.md#pinning-dh1), and the swarm may “pour” through suitable small openings such as ducts, vents, and the like, but they may not Jump. The swarm is counted as being destroyed once all its Wounds are lost. The swarm’s attacks have a variable Penetration value (roll each time an attack lands), representing its ability to engulf their victims and attack vulnerable areas. Because of its diffuse nature, plague swarms suffer double Damage from Blessed attacks and the effects of warp instability.
 
 _Source: DH1 Disciples of the Dark Gods, p. 152_
 

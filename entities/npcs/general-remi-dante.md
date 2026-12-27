@@ -3,7 +3,7 @@ title: "General Remi Dante"
 slug: general-remi-dante
 type: npc
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [rt]
 tags: [npc, people-of-the-imperium, line-rt]
 sources:
@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 30
 
-**Fate Points:** 2
+**[Fate Points](../rules/fate-points.md#using-fate-points-rt):** 2
 
 **Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Charm](../skills/charm-skill.md) (Fel), [Command](../skills/command-skill.md) (Fel) +20, [Common Lore](../skills/common-lore-skill.md) (Imperial Guard, Imperial Navy, Tech, War) (Int) +10, [Demolition](../skills/demolition-skill.md) (Int), [Dodge](../skills/dodge-skill.md) (Ag), [Drive](../skills/drive-skill.md) (Ground Vehicle, Skimmer/Hover) (Ag), [Intimidate](../skills/intimidate-skill.md) (S) +10, [Literacy](../skills/literacy-skill.md) (Int), [Navigation](../skills/navigation-skill.md) (Surface) (Int) +10, [Scrutiny](../skills/scrutiny-skill.md) (Per) +10, [Scholastic Lore](../skills/scholastic-lore-skill.md) (Tactica Imperialis) (Int), [Speak Language](../skills/speak-language-skill.md) (Low Gothic) (Int), [Tech-Use](../skills/tech-use-skill.md) (Int)
 

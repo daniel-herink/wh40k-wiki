@@ -85,7 +85,7 @@ _Source: DH2 Core Rulebook, p. 199_
 
 ## Errata and FAQ
 
-**Question:** Can a psychic bolt (page 198) be done using the Called Shot or Aim actions?
+**Question:** Can a psychic bolt (page 198) be done using the [Called Shot](../rules/combat-actions.md) or Aim actions?
 
 **Answer:** No.
 

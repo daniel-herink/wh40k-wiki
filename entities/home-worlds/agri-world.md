@@ -3,7 +3,7 @@ title: "Agri-World"
 slug: agri-world
 type: home-world
 created: 2026-12-24
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [ow, dh2]
 tags: [home-world, line-ow, line-dh2]
 sources:
@@ -108,6 +108,6 @@ Each uses the rules above for its game line, with the changes given here.
 
 #### Deny Thyself
 
-A character from Kalto ignores any effects from his first level of Fatigue, and counts his Toughness bonus as two higher for the purposes of determining starvation (see page 267 of the DARK HERESY Core Rulebook).
+A character from Kalto ignores any effects from his first level of [Fatigue](../rules/injury-and-healing.md), and counts his Toughness bonus as two higher for the purposes of determining starvation (see page 267 of the DARK HERESY Core Rulebook).
 
 _Source: DH2 Enemies Within, p. 86_

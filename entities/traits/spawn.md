@@ -3,7 +3,7 @@ title: "Spawn"
 slug: spawn
 type: trait
 created: 2026-12-22
-updated: 2026-12-24
+updated: 2026-12-27
 lines: [dw]
 tags: [trait, horde-trait, line-dw]
 sources:
@@ -12,7 +12,7 @@ sources:
 
 # Spawn
 
-Applies to: Hordes.
+Applies to: [Hordes](../rules/hordes.md#hordes-dw).
 
 ## Sources
 

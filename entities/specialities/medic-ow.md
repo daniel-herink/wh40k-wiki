@@ -3,7 +3,7 @@ title: "Medic (OW)"
 slug: medic-ow
 type: ow-speciality
 created: 2026-12-24
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [ow]
 tags: [speciality, guardsman, line-ow]
 sources:
@@ -31,7 +31,7 @@ Only War [Guardsman speciality](specialities.md).
 
 ## Comrade advances
 
-These are Advances that may be purchased by the Medic to enhance the abilities of his Comrade.
+These are Advances that may be purchased by the Medic to enhance the abilities of his [Comrade](../rules/comrades.md#comrades-in-combat-ow).
 
 ### Medicae Auxilia
 

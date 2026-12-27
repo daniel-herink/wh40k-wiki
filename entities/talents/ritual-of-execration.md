@@ -3,7 +3,7 @@ title: "Ritual of Execration"
 slug: ritual-of-execration
 type: talent
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-27
 lines: [rt]
 tags: [talent, line-rt, fan-made]
 authority: fan
@@ -23,6 +23,6 @@ sources:
 
 ## Rules text
 
-For the target of a Vargard’s wrath, there is no escape but death. Once per session, the Vargard may perform a single special attack as a Full Action. This attack benefits from modifiers to attacks (such as Phase Blade). Damage caused by this attack ignores Toughness. If the target is suffering from Blood Loss, the attack may not be dodged, and deals an additional 1d10 damage.
+For the target of a Vargard’s wrath, there is no escape but death. Once per session, the Vargard may perform a single special attack as a Full Action. This attack benefits from modifiers to attacks (such as Phase Blade). Damage caused by this attack ignores Toughness. If the target is suffering from [Blood Loss](../rules/injury-and-healing.md#blood-loss-rt), the attack may not be dodged, and deals an additional 1d10 damage.
 
 _Source: RT Fear and Loathing 1.5.2, p. 37 (fan)_

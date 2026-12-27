@@ -3,7 +3,7 @@ title: "Gargoyle"
 slug: gargoyle
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dw]
 tags: [creature, tyranids, line-dw]
 sources:
@@ -63,7 +63,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Enclosed Spaces:** Gargoyles are feral creatures and sometime become trapped in places where they cannot fly, and go crazy in an effort to escape. A Gargoyle which becomes trapped in an enclosed space (i.e., where it cannot spread its wings or use its Flyer movement) gains the Frenzy and Furious Assault Talents until it escapes or dies.
 
-**Gargoyle Hordes:** Gargoyles make ideal horde creatures and can use the Horde rules (see Deathwatch page 359).
+**Gargoyle [Hordes](../rules/hordes.md#hordes-dw):** Gargoyles make ideal horde creatures and can use the Horde rules (see Deathwatch page 359).
 
 _Source: DW Mark of the Xenos, p. 42_
 

@@ -3,7 +3,7 @@ title: "Proteyan Strain Mutant"
 slug: proteyan-strain-mutant
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [bc]
 tags: [creature, mutants, line-bc]
 sources:
@@ -46,7 +46,7 @@ sources:
 
 ### Special rules
 
-**Shapeshifter:** The creature is able to change its form into an exact replica of another humanoid roughly the same size. In order to complete this act, the Proteyan must consume the victim, a process which is more like absorption of the body mass rather than actual eating, and takes only a minute or two to complete. Once done, the body of the creature transforms almost unbidden into the form of its most recent victim, retaining some bits of memory and all the physical capabilities of that being. It can maintain this indefinitely unless brought under duress (loss of more than half of its wounds or being knocked out due to Fatigue). If that happens, the creature must make a Very Hard (–30) Willpower Test to maintain its stolen form, otherwise it drops back to its natural form. If the creature is subjected to a Null Field or any other antipsychic source, it will automatically shift back and take 1d10 Damage from being forced back into its natural state.
+**Shapeshifter:** The creature is able to change its form into an exact replica of another humanoid roughly the same size. In order to complete this act, the Proteyan must consume the victim, a process which is more like absorption of the body mass rather than actual eating, and takes only a minute or two to complete. Once done, the body of the creature transforms almost unbidden into the form of its most recent victim, retaining some bits of memory and all the physical capabilities of that being. It can maintain this indefinitely unless brought under duress (loss of more than half of its wounds or being knocked out due to [Fatigue](../rules/injury-and-healing.md#fatigue-bc)). If that happens, the creature must make a Very Hard (–30) Willpower Test to maintain its stolen form, otherwise it drops back to its natural form. If the creature is subjected to a Null Field or any other antipsychic source, it will automatically shift back and take 1d10 Damage from being forced back into its natural state.
 
 _Source: BC Tome of Fate, p. 100_
 

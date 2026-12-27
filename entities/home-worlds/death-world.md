@@ -3,7 +3,7 @@ title: "Death World"
 slug: death-world
 type: home-world
 created: 2026-12-24
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [rt, ow, dh2]
 tags: [home-world, line-rt, line-ow, line-dh2]
 sources:
@@ -36,7 +36,7 @@ Named worlds that change these rules: [Yanth](#yanth-dh2).
 
 **Starting Wounds:** Death world characters double their starting Toughness Bonus and add 1d5+2 to the result to determine their starting number of Wounds.
 
-**Starting Fate Points:** Roll 1d10 to determine a death world character’s starting Fate Points. On a 1–5, he begins with 2 Fate Points; on a 6–10, he begins with 3 Fate Points.
+**Starting [Fate Points](../rules/fate-points.md):** Roll 1d10 to determine a death world character’s starting Fate Points. On a 1–5, he begins with 2 Fate Points; on a 6–10, he begins with 3 Fate Points.
 
 #### Hardened
 
@@ -52,7 +52,7 @@ The inherently dangerous conditions of a death world encourage distrust and doub
 
 #### Survivor
 
-Simply reaching adulthood is an achievement for death worlders. Having overcome myriad dangers to achieve this goal means that a hardened death worlder is less likely to succumb in the face of new threats. Death worlders gain a +10 bonus to any test to resist Pinning and Shock.
+Simply reaching adulthood is an achievement for death worlders. Having overcome myriad dangers to achieve this goal means that a hardened death worlder is less likely to succumb in the face of new threats. Death worlders gain a +10 bonus to any test to resist [Pinning](../rules/combat-circumstances.md) and Shock.
 
 ### Life and background
 

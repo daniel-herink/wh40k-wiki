@@ -3,7 +3,7 @@ title: "Dagon Overlord"
 slug: dagon-overlord
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dw]
 tags: [creature, tyranids, line-dw]
 sources:
@@ -56,7 +56,7 @@ sources:
 
 **Old Adversary:** The Overlord is an ancient [Hive Tyrant](../creatures/hive-tyrant.md) and a veteran of countless battles within the Jericho Reach. Even when it is slain, the Hive Mind resurrects it anew with memories of its past deeds and a hatred for its foes. The Dagon Overlord gains the Hatred (Deathwatch) Talent when facing members of the Deathwatch.
 
-**Blood of Dagon:** When the Overlord leads a swarm of Tyranid creatures it can spur them on to greater acts of fury and force them to fight on even when grievously wounded. Any Horde of Tyranid creatures which fights alongside the Dagon Overlord benefits from its presence and regenerates 1d5 points of Magnitude at the start of each of its turns.
+**Blood of Dagon:** When the Overlord leads a swarm of Tyranid creatures it can spur them on to greater acts of fury and force them to fight on even when grievously wounded. Any [Horde](../rules/hordes.md#hordes-dw) of Tyranid creatures which fights alongside the Dagon Overlord benefits from its presence and regenerates 1d5 points of Magnitude at the start of each of its turns.
 
 **Miasma of the Depths:** The Dagon Overlord has a cloud of toxins constantly oozing from its joints and creates a virulent haze of haemotoxins, neurotoxins, and deadly phage organisms all around it much in the same way as a Venomthrope. It counts as having the Toxic Trait, but the damage is 2d10, ignoring Toughness and Armour. The Toughness Test to resist the poison is Very Hard (–30).
 

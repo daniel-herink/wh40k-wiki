@@ -3,7 +3,7 @@ title: "Harridan"
 slug: harridan
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dw]
 tags: [creature, tyranids, line-dw]
 sources:
@@ -44,7 +44,7 @@ sources:
 
 **Biomorphs:** At the GM’s discretion, a Harridan may have Acid Blood (when wounded in melee combat, all non-Tyranid creatures in melee with the Harridan must make a Challenging (+0) Agility Test or suffer 2d10 Damage with a Pen of 5), Toxin Sacs (gaining the Toxic (1d10) Trait on all melee attacks), and/or Regeneration (5) (gaining the Regeneration Trait).
 
-**Brood of Gargoyles:** At the GM’s discretion, a Harridan may be accompanied by a brood of up to 20 Gargoyles (see MARk of The Xenos, page 41). Treat the Gargoyle brood as a Horde with a Magnitude of 40 (see DeAThwATch, pages 359-360). If the Harridan is carrying the Gargoyle brood at the beginning of the first Round of combat, make separate Initiative rolls for Harridan and Gargoyle Horde. The Gargoyle Horde may detach from the Harridan brood mother in its normal Initiative Order and act normally and independently thereafter. Should the Harridan be struck with a blast weapon while carrying Gargoyles, then the Gargoyle Horde will be hit as well.
+**Brood of Gargoyles:** At the GM’s discretion, a Harridan may be accompanied by a brood of up to 20 Gargoyles (see MARk of The Xenos, page 41). Treat the Gargoyle brood as a [Horde](../rules/hordes.md#hordes-dw) with a Magnitude of 40 (see DeAThwATch, pages 359-360). If the Harridan is carrying the Gargoyle brood at the beginning of the first Round of combat, make separate Initiative rolls for Harridan and Gargoyle Horde. The Gargoyle Horde may detach from the Harridan brood mother in its normal Initiative Order and act normally and independently thereafter. Should the Harridan be struck with a blast weapon while carrying Gargoyles, then the Gargoyle Horde will be hit as well.
 
 _Source: DW The Jericho Reach, p. 178_
 

@@ -3,7 +3,7 @@ title: "Inquisitor Havelock Blackheel"
 slug: inquisitor-havelock-blackheel
 type: npc
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [rt]
 tags: [npc, inquisition, line-rt]
 sources:
@@ -29,7 +29,7 @@ sources:
 
 **Total TB:** 5
 
-**Fate Points:** 3
+**[Fate Points](../rules/fate-points.md#using-fate-points-rt):** 3
 
 **Skills:** [Awareness](../skills/awareness-skill.md) (Per) +10, [Chem-Use](../skills/chem-use-skill.md) (Int), [Command](../skills/command-skill.md) (Fel) +20, [Common Lore](../skills/common-lore-skill.md) (Adeptus Astra Telepathica, Ecclesiarchy, Imperial Creed, Imperium, Koronus Expanse, Rogue Traders, War) (Int), [Deceive](../skills/deceive-skill.md) (Fel) +20, [Dodge](../skills/dodge-skill.md) (Ag), [Drive](../skills/drive-skill.md) (Ground Vehicles) (Ag), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Heresy, The Inquisition, Psykers) (Int), [Inquiry](../skills/inquiry-skill.md) (Fel) +20, [Interrogation](../skills/interrogation-skill.md) (WP) +20, [Intimidate](../skills/intimidate-skill.md) (S) +10, [Literacy](../skills/literacy-skill.md) (Int), [Logic](../skills/logic-skill.md) (Int), [Navigation](../skills/navigation-skill.md) (Surface) (Int), [Performer](../skills/performer-skill.md) (Storyteller) (Fel) +20, [Scrutiny](../skills/scrutiny-skill.md) (Per)
 

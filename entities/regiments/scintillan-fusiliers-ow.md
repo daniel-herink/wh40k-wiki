@@ -3,7 +3,7 @@ title: "Scintillan Fusiliers (OW)"
 slug: scintillan-fusiliers-ow
 type: ow-regiment
 created: 2026-12-24
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [ow]
 tags: [regiment, line-ow]
 sources:
@@ -43,7 +43,7 @@ The rank and file of the Scintillan 17th are drawn from the scions of the great 
 
 ### Extremely Abundant Resources
 
-While most Imperial Guard regiments must make do with what the Departmento Munitorum sees fit to provide, the men and women of the Scintillan 17th are not so beholden to far off bureaucrats. Thanks both to their connections and the attention and favour lavished upon them by their commanding officer, Commander-General Pailus, the 17th is incredibly well found in weapons, ammunition, and other materiel and their quartermasters have a much easier time requisitioning equipment. Guardsmen of the Scintillan 17th start with 15 extra Logistics Rating, extra equipment (included in their Standard Regimental Kit), and gain a +10 bonus to Logistics Tests to acquire fuel and parts for repairing and maintaining their vehicles.
+While most Imperial Guard regiments must make do with what the Departmento Munitorum sees fit to provide, the men and women of the Scintillan 17th are not so beholden to far off bureaucrats. Thanks both to their connections and the attention and favour lavished upon them by their commanding officer, Commander-General Pailus, the 17th is incredibly well found in weapons, ammunition, and other materiel and their quartermasters have a much easier time requisitioning equipment. Guardsmen of the Scintillan 17th start with 15 extra Logistics Rating, extra equipment (included in their Standard Regimental Kit), and gain a +10 bonus to [Logistics Tests](../rules/logistics.md#the-logistics-test-ow) to acquire fuel and parts for repairing and maintaining their vehicles.
 
 ## How it was created
 

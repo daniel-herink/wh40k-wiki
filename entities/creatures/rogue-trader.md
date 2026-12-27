@@ -3,7 +3,7 @@ title: "Rogue Trader"
 slug: rogue-trader
 type: creature
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dh2]
 tags: [creature, people-of-the-imperium, line-dh2]
 sources:
@@ -48,7 +48,7 @@ sources:
 
 ### Special rules
 
-**Leverage:** Once per round, the Rogue Trader may use his Influence in place of another characteristic for a single test. If used in narrative time, the effects of this last for one hour.
+**Leverage:** Once per round, the Rogue Trader may use his [Influence](../rules/influence-and-subtlety.md#influence-dh2) in place of another characteristic for a single test. If used in narrative time, the effects of this last for one hour.
 
 _Source: DH2 Core Rulebook, p. 400_
 

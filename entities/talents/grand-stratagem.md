@@ -3,7 +3,7 @@ title: "Grand Stratagem"
 slug: grand-stratagem
 type: talent
 created: 2026-12-22
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [rt]
 tags: [talent, line-rt, fan-made]
 authority: fan
@@ -31,7 +31,7 @@ Kau’yon – The Patient Hunter The polar opposite of Mont’ka, Kau’yon is t
 
 Che’lel’va – The Lightning Drive The Lightning Drive is a favorite of House Detachments, the application of the raiding tactics of their allies to open warfare leading to a completely new style of warfare. All allied units may execute a free Advance order in addition to their normal order for the turn.
 
-Dao’he – The Power of Money The well-paid soldier is an effective soldier. Until the start of the next round, all allied units may use the group’s Profit Factor instead of their Characteristic Score for tests they are required to make, and automatically pass any Morale tests they are required to make. However, the final Profit Factor reward at the end of the endeavor is reduced by 1 for every time this Stratagem is used.
+Dao’he – The Power of Money The well-paid soldier is an effective soldier. Until the start of the next round, all allied units may use the group’s [Profit Factor](../rules/profit-factor-and-acquisition.md#profit-factor-rt) instead of their Characteristic Score for tests they are required to make, and automatically pass any Morale tests they are required to make. However, the final Profit Factor reward at the end of the endeavor is reduced by 1 for every time this Stratagem is used.
 
 Rinyon – The Encirclement A surrounded enemy has nowhere to run, nowhere to retreat to, and only a single place to die. Attacks made by allied units deal half of their damage as additional Morale damage. If the unit has performed the Flanking Maneuver order, then the Morale damage is equal to the full damage inflicted instead of half.
 

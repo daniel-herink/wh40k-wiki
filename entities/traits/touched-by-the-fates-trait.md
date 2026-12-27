@@ -31,7 +31,7 @@ Some books print this as a talent: [Touched by the Fates](../talents/touched-by-
 
 ## Rules text
 
-The NPC has a number of Fate Points shown in parentheses after the trait. He may use these Fate Points in exactly the same way as Player Characters and may even ‘burn’ a Fate Point to survive death and destruction at the GM’s discretion. The rules for Righteous Fury also apply to this NPC.
+The NPC has a number of [Fate Points](../rules/fate-points.md) shown in parentheses after the trait. He may use these Fate Points in exactly the same way as Player Characters and may even ‘burn’ a Fate Point to survive death and destruction at the GM’s discretion. The rules for [Righteous Fury](../rules/attacks.md) also apply to this NPC.
 
 _Source: DW Core Rulebook, p. 136_
 

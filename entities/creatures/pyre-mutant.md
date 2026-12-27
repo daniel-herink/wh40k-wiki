@@ -3,7 +3,7 @@ title: "Pyre Mutant"
 slug: pyre-mutant
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dw]
 tags: [creature, mutants, line-dw]
 sources:
@@ -30,7 +30,7 @@ sources:
 
 **Talents:** [Hatred](../talents/hatred.md) (Space Marines)
 
-**Traits:** [Blood Soaked Tide](../traits/blood-soaked-tide.md) (Horde)
+**Traits:** [Blood Soaked Tide](../traits/blood-soaked-tide.md) ([Horde](../rules/hordes.md#hordes-dw))
 
 **Gear:** 3 autogun reloads, icons of the Ruinous Powers, jewellery made of bones and sinews
 

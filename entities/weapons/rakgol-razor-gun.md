@@ -3,7 +3,7 @@ title: "Rak'Gol Razor Gun"
 slug: rakgol-razor-gun
 type: weapon
 created: 2026-12-23
-updated: 2026-12-24
+updated: 2026-12-27
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -27,4 +27,4 @@ _Source: RT The Koronus Bestiary, p. 89_
 
 ## Table notes
 
-- † Razor guns fire barbed slugs that augur their way through flesh and other soft tissue, leaving horrid wounds. Those taking five or more Damage from this weapon after Armour and Toughness suffer the Blood Loss Critical effect. (RT The Koronus Bestiary, p. 88)
+- † Razor guns fire barbed slugs that augur their way through flesh and other soft tissue, leaving horrid wounds. Those taking five or more Damage from this weapon after Armour and Toughness suffer the [Blood Loss](../rules/injury-and-healing.md#blood-loss-rt) Critical effect. (RT The Koronus Bestiary, p. 88)

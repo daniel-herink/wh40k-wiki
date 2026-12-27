@@ -3,7 +3,7 @@ title: "Xothic Blood Locust Swarm"
 slug: xothic-blood-locust-swarm
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dh1]
 tags: [creature, beasts-and-monsters, line-dh1]
 sources:
@@ -49,7 +49,7 @@ _Includes Strength Bonus._
 
 **Size:** The swarm grows or shrinks depending on how many Blood Locusts are still alive. 1–20 Wound swarms are Average, 20–40 Wound swarms are Hulking, 40–60 Wound swarms are Enormous, and swarms with more than 60 Wounds are Massive. In addition, swarms may fill rooms, cover fields, and generally take up large amounts of space at the GM’s discretion.
 
-**Swarm Creature:** Any attack that does not have the [Blast](../qualities/blast-quality.md), [Flame](../qualities/flame-quality.md), or [Scatter](../qualities/scatter-quality.md) quality only inflicts half Damage on the creature. In most circumstances, a swarm creature cannot be Grappled, Knocked Down, or Pinned, and the swarm may “pour” through suitable small openings such as ducts, vents, and the like, but it may not Jump. The swarm is counted as being destroyed once all its Wounds are lost. The swarm’s attacks have a variable Penetration value (roll each time an attack lands), representing its ability to engulf its victims and attack vulnerable areas.
+**Swarm Creature:** Any attack that does not have the [Blast](../qualities/blast-quality.md), [Flame](../qualities/flame-quality.md), or [Scatter](../qualities/scatter-quality.md) quality only inflicts half Damage on the creature. In most circumstances, a swarm creature cannot be Grappled, Knocked Down, or [Pinned](../rules/attacks.md#pinning-dh1), and the swarm may “pour” through suitable small openings such as ducts, vents, and the like, but it may not Jump. The swarm is counted as being destroyed once all its Wounds are lost. The swarm’s attacks have a variable Penetration value (roll each time an attack lands), representing its ability to engulf its victims and attack vulnerable areas.
 
 _Source: DH1 Creatures Anathema, p. 73_
 

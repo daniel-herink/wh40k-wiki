@@ -3,7 +3,7 @@ title: "Mask of Shadows"
 slug: mask-of-shadows
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-27
 lines: [dw]
 tags: [psychic-power, dark-angels-powers, line-dw]
 sources:
@@ -28,6 +28,6 @@ Discipline: [Dark Angels Powers](../psychic-disciplines/dark-angels-powers.md)
 
 ### Deathwatch
 
-Covering his thoughts in darkness, the Librarian hides his mind from sight, confounding the efforts of enemy psykers or fearsome foes to psychically engage him. While this power is in effect, the Librarian is immune to the effects of all Telepathy powers unless created by a psyker with a Willpower greater than his own. In addition, the psyker suffers no ill effects to Cohesion or Willpower as a result of Fear.
+Covering his thoughts in darkness, the Librarian hides his mind from sight, confounding the efforts of enemy psykers or fearsome foes to psychically engage him. While this power is in effect, the Librarian is immune to the effects of all Telepathy powers unless created by a psyker with a Willpower greater than his own. In addition, the psyker suffers no ill effects to [Cohesion](../rules/cohesion-and-modes.md#cohesion-dw) or Willpower as a result of Fear.
 
 _Source: DW Core Rulebook, p. 198_

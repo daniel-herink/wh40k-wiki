@@ -3,7 +3,7 @@ title: "Harrier-Skull"
 slug: harrier-skull
 type: creature
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dh1]
 tags: [creature, servitors-and-servo-skulls, line-dh1]
 sources:
@@ -36,7 +36,7 @@ sources:
 
 ### Special rules
 
-**Prey for the Hunters:** If the Harrier-Skull moves at least 10 metres in a Round, any Grapple-Hawks (or similar servitors) within 100 metres and line of sight must pass a Difficult (–10) Willpower Test at the beginning of their next Turn. If they pass they may act normally. If they fail, however, they must immediately move directly towards the Harrier-Skull and attempt to grapple it. A Grapple-Hawk that passes its Willpower Test may ignore this Harrier-Skull in subsequent Rounds (though it may be affected by others). A Grapple-Hawk pursuing a Harrier-Skull ignores other Harrier-Skulls until it has caught its first target. If the Grapple-Hawk has a controller, the controller may attempt to override the Grapple-Hawk with a Difficult (–10) [Tech-Use](../skills/tech-use-skill.md) Test during his turn. If he succeeds, the Grapple-Hawk counts as passing the original Willpower Test.
+**Prey for the Hunters:** If the Harrier-Skull moves at least 10 metres in a Round, any [Grapple](../rules/combat-actions.md#combat-actions-table-dh1)-Hawks (or similar servitors) within 100 metres and line of sight must pass a Difficult (–10) Willpower Test at the beginning of their next Turn. If they pass they may act normally. If they fail, however, they must immediately move directly towards the Harrier-Skull and attempt to grapple it. A Grapple-Hawk that passes its Willpower Test may ignore this Harrier-Skull in subsequent Rounds (though it may be affected by others). A Grapple-Hawk pursuing a Harrier-Skull ignores other Harrier-Skulls until it has caught its first target. If the Grapple-Hawk has a controller, the controller may attempt to override the Grapple-Hawk with a Difficult (–10) [Tech-Use](../skills/tech-use-skill.md) Test during his turn. If he succeeds, the Grapple-Hawk counts as passing the original Willpower Test.
 
 _Source: DH1 Book of Judgement, p. 77_
 

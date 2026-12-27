@@ -3,7 +3,7 @@ title: "Stigmartus Officer-Bishop"
 slug: stigmartus-officer-bishop
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dw]
 tags: [creature, heretics-and-cultists, line-dw]
 sources:
@@ -42,7 +42,7 @@ sources:
 
 ### Special rules
 
-**Commander:** The Stigmartus Officer-Bishop can give take personal command of a Horde. If he does so, the Officer-Bishop may grant the Horde either the Fire Drill or Overwhelming Trait; this requires the Officer-Bishop to succeed at a Challenging (+0) [Command](../skills/command-skill.md) Test. These Traits may change from round to round, based on the Officer-Bishop’s needs. At the GM’s discretion, the Officer-Bishop may also select from the following Horde Traits from MARK
+**Commander:** The Stigmartus Officer-Bishop can give take personal command of a [Horde](../rules/hordes.md#hordes-dw). If he does so, the Officer-Bishop may grant the Horde either the Fire Drill or Overwhelming Trait; this requires the Officer-Bishop to succeed at a Challenging (+0) [Command](../skills/command-skill.md) Test. These Traits may change from round to round, based on the Officer-Bishop’s needs. At the GM’s discretion, the Officer-Bishop may also select from the following Horde Traits from MARK
 
 **OF THE XENOS:** Focused Fire, Rally, and Volley Fire.
 

@@ -3,7 +3,7 @@ title: "Takedown"
 slug: takedown
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-27
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [talent, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -30,7 +30,7 @@ sources:
 
 ## Rules text
 
-You are skilled at taking an opponent alive. As a Half Action you may declare that you are attempting to Takedown an opponent before Testing Weapon Skill. If you hit and do at least 1 point of Damage, this damage is ignored and your opponent must make a Toughness Test or be Stunned for one Round.
+You are skilled at taking an opponent alive. As a Half Action you may declare that you are attempting to Takedown an opponent before Testing Weapon Skill. If you hit and do at least 1 point of Damage, this damage is ignored and your opponent must make a Toughness Test or be [Stunned](../rules/injury-and-healing.md) for one Round.
 
 _Source: DH1 Core Rulebook, p. 123_
 

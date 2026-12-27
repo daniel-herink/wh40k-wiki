@@ -3,7 +3,7 @@ title: "\u00c6ther Ray"
 slug: aether-ray
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [bc]
 tags: [creature, beasts-and-monsters, line-bc]
 sources:
@@ -50,9 +50,9 @@ The Æther Ray is a relatively new construct, designed after the Pact of R’Sul
 
 ### New Traits
 
-**Daemon Engine (X):** The creature is a hybrid of daemon and machine, fusing technology and sorcery in a way that is both seamless and horrifying. The visual impact of these entities strikes fear into friend and foe alike and provides it additional protection against standard armaments. The daemon engine has the combined effects of From Beyond and The Stuff of Nightmares and is therefore immune to Fear, Pinning, Stunning, Insanity, Poison, and Disease. It cannot be controlled by Psychic Powers that affect the mind, as it is bound to the sorcerous runes holding the construct together. In addition, daemon engines gain a Toughness bonus equal to the number in parentheses, which like that for the Daemonic trait, can be negated by force weapons, holy/ sanctified weapons, or direct damage psychic powers.
+**Daemon Engine (X):** The creature is a hybrid of daemon and machine, fusing technology and sorcery in a way that is both seamless and horrifying. The visual impact of these entities strikes fear into friend and foe alike and provides it additional protection against standard armaments. The daemon engine has the combined effects of From Beyond and The Stuff of Nightmares and is therefore immune to Fear, [Pinning](../rules/combat-circumstances.md#pinning-bc), Stunning, Insanity, Poison, and Disease. It cannot be controlled by Psychic Powers that affect the mind, as it is bound to the sorcerous runes holding the construct together. In addition, daemon engines gain a Toughness bonus equal to the number in parentheses, which like that for the Daemonic trait, can be negated by force weapons, holy/ sanctified weapons, or direct damage psychic powers.
 
-**Warp Shroud:** Much like the Void Shields of the Imperium, the Sorcerers of Q’Sal have found ways to protect their larger creations from damage. The Shroud manifests as a thin nimbus of flame around the construct and protects it from all harm save that from Blessed, Sanctified, or Force weaponry or Psychic Powers. It acts as an additional 2d10 points of armour, but can be possibly brought down when the daemon engine takes Critical Damage.
+**Warp Shroud:** Much like the Void Shields of the Imperium, the Sorcerers of Q’Sal have found ways to protect their larger creations from damage. The Shroud manifests as a thin nimbus of flame around the construct and protects it from all harm save that from Blessed, Sanctified, or Force weaponry or Psychic Powers. It acts as an additional 2d10 points of armour, but can be possibly brought down when the daemon engine takes [Critical Damage](../rules/critical-damage.md).
 
 Creating Æther Rays of Larger Sizes To create Æther Rays for the larger Group and Team sizes, apply the following modifiers and rules: Group: +5 to Weapon Skill, Strength, and Toughness, –2 to Agility, +1 to Flyer and Size. Passenger Capacity grows to 9.
 

@@ -3,7 +3,7 @@ title: "Zenobia Pike"
 slug: zenobia-pike
 type: npc
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [bc]
 tags: [npc, people-of-the-imperium, line-bc]
 sources:
@@ -45,7 +45,7 @@ sources:
 
 ### Special rules
 
-**We Are The Law:** The senior Arbitrators of Saint Annard’s Penance can exhort their fellow Arbitrators to impressive feats. Once per combat, all Arbitrators within earshot of this character generate Zealous Hatred on a 8-10 until the end of this character’s next Round. This is a Free Action.
+**We Are The Law:** The senior Arbitrators of Saint Annard’s Penance can exhort their fellow Arbitrators to impressive feats. Once per combat, all Arbitrators within earshot of this character generate [Zealous Hatred](../rules/attacks.md#zealous-hatred-bc) on a 8-10 until the end of this character’s next Round. This is a Free Action.
 
 **Guilty Conscience:** Zenobia Pike is plagued by a guilty conscience due to the influence Olganov holds over her. If her secret has been discovered, Pike may snap. During combat, at the beginning of each Round, Pike should make a Routine (+20) Willpower Test. If she passes, she acts as normal. If she fails, she loses a Half Action during her Turn. If she fails by 3 Degrees or more, she goes into a suicidal frenzy instead, gaining the Frenzy Talent and does not make any more Tests for the combat.
 

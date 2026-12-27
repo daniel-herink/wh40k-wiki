@@ -3,7 +3,7 @@ title: "Idolitrex Magos of Forge Polix (BC)"
 slug: idolitrex-magos-of-forge-polix-bc
 type: bc-archetype
 created: 2026-12-24
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [bc]
 tags: [archetype, line-bc]
 sources:
@@ -21,7 +21,7 @@ Black Crusade [archetype](archetypes.md).
 
 **Advanced archetype:** a character made with this archetype is roughly equivalent to a newly created Human character who has received an additional 4,600 experience points. The GM is advised to grant no additional starting experience.
 
-**Characteristic Bonus:** +10 Intelligence, +5 Willpower, +15 Corruption, +9 Infamy
+**Characteristic Bonus:** +10 Intelligence, +5 Willpower, +15 Corruption, +9 [Infamy](../rules/infamy.md#infamy-bc)
 
 **Starting Skills:** [Common Lore](../skills/common-lore-skill.md) (The Hollows), [Common Lore](../skills/common-lore-skill.md) (Tech) (+10), [Dodge](../skills/dodge-skill.md) or [Parry](../skills/parry-skill.md), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Warp), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Any), [Interrogation](../skills/interrogation-skill.md) or [Scrutiny](../skills/scrutiny-skill.md) or [Medicae](../skills/medicae-skill.md), [Linguistics](../skills/linguistics-skill.md) (Chaos Marks) or (Techna-Lingua), [Logic](../skills/logic-skill.md), [Scholastic Lore](../skills/scholastic-lore-skill.md) (Occult), [Scholastic Lore](../skills/scholastic-lore-skill.md) (Chemistry) or (Numerology), [Tech Use](../skills/tech-use-skill.md) (+10), [Trade](../skills/trade-skill.md) (+10)
 

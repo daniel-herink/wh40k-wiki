@@ -3,7 +3,7 @@ title: "Daemonic Possession"
 slug: daemonic-possession
 type: trait
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-27
 lines: [ow, dh2]
 tags: [trait, vehicle-trait, line-ow, line-dh2]
 sources:
@@ -24,7 +24,7 @@ Applies to: vehicles.
 
 ## Rules text
 
-Thanks to the bound Daemonic essence that drives it, a vehicle with the Daemonic Possession Trait does not require a pilot or gunners to function. Instead, the vehicle uses its own Characteristics profile on all necessary tests. Essentially, a vehicle with this Trait is its own pilot and gunner. This Trait allows a vehicle to fire all of its weapons as a part of a single Attack Action as though each weapon had its own gunner. A vehicle with this Trait may make melee attacks if it is armed with a melee weapon and adjacent to a viable target. In addition, a Possessed vehicle that suffers any Critical Damage that results in Damage to the crew will ignore these effects. The vehicle itself can still suffer critical effects from these results, but any Damage that would be inflicted upon the crew is ignored.
+Thanks to the bound Daemonic essence that drives it, a vehicle with the Daemonic Possession Trait does not require a pilot or gunners to function. Instead, the vehicle uses its own Characteristics profile on all necessary tests. Essentially, a vehicle with this Trait is its own pilot and gunner. This Trait allows a vehicle to fire all of its weapons as a part of a single Attack Action as though each weapon had its own gunner. A vehicle with this Trait may make melee attacks if it is armed with a melee weapon and adjacent to a viable target. In addition, a Possessed vehicle that suffers any [Critical Damage](../rules/critical-damage.md) that results in Damage to the crew will ignore these effects. The vehicle itself can still suffer critical effects from these results, but any Damage that would be inflicted upon the crew is ignored.
 
 _Source: OW Core Rulebook, p. 213_
 

@@ -3,7 +3,7 @@ title: "Caleb Jorgstern"
 slug: caleb-jorgstern
 type: npc
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [bc]
 tags: [npc, heretics-and-cultists, line-bc]
 sources:
@@ -22,7 +22,7 @@ sources:
 |---|---|---|---|---|---|---|---|---|
 | 55 | 45 | 55 | 45 | 48 | 43 | 42 | 56 | 40 |
 
-**Infamy:** 40
+**[Infamy](../rules/infamy.md#infamy-bc):** 40
 
 **Movement:** 5/10/20/30
 

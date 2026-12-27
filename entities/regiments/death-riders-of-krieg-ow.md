@@ -3,7 +3,7 @@ title: "Death Riders of Krieg (OW)"
 slug: death-riders-of-krieg-ow
 type: ow-regiment
 created: 2026-12-24
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [ow]
 tags: [regiment, line-ow]
 sources:
@@ -39,7 +39,7 @@ So intent on martyrdom are the Krieg that it can drive them to take unnecessary 
 
 ### Faceless, Nameless, and Selfless
 
-As is the case of their brethren from the Korps, members of the Death Riders are taught to regard themselves without identity, hidden behind gas masks and stripped of every identifying mark, including their names. This extends even to their mounts, massive, savage, horse-like creatures draped in armour. The lack of self helps the Krieg fight on against impossible odds, and neither fear nor doubt can hinder them. When required to make a Fear or Pinning Test, the character ignores all penalties applied to the Test and simply treats it as a Challenging (+0) Willpower Test.
+As is the case of their brethren from the Korps, members of the Death Riders are taught to regard themselves without identity, hidden behind gas masks and stripped of every identifying mark, including their names. This extends even to their mounts, massive, savage, horse-like creatures draped in armour. The lack of self helps the Krieg fight on against impossible odds, and neither fear nor doubt can hinder them. When required to make a Fear or [Pinning](../rules/combat-circumstances.md#pinning-ow) Test, the character ignores all penalties applied to the Test and simply treats it as a Challenging (+0) Willpower Test.
 
 ### Heavy Lancers
 
@@ -47,7 +47,7 @@ Members of this regiment increase the distance their Mounts can move as part of 
 
 ### Limited Numbers
 
-When a Squad from this regiment requests reinforcements (to replace fallen Comrades), it must make a Hard (–20) Logistics Test if most of the regiment is actively deployed or an Ordinary (+10) Logistics Test if a significant portion of the regiment is not currently in the field (these Tests already include situational modifiers except those added at the GM’s discretion). If it fails, the regiment simply has no reinforcements it can spare for the Squad at the time.
+When a Squad from this regiment requests reinforcements (to replace fallen [Comrades](../rules/comrades.md#comrades-in-combat-ow)), it must make a Hard (–20) [Logistics Test](../rules/logistics.md#the-logistics-test-ow) if most of the regiment is actively deployed or an Ordinary (+10) Logistics Test if a significant portion of the regiment is not currently in the field (these Tests already include situational modifiers except those added at the GM’s discretion). If it fails, the regiment simply has no reinforcements it can spare for the Squad at the time.
 
 ## How it was created
 

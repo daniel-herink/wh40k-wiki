@@ -3,7 +3,7 @@ title: "Feral Mutated Cherub"
 slug: feral-mutated-cherub
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [bc]
 tags: [creature, mutants, line-bc]
 sources:
@@ -42,7 +42,7 @@ sources:
 
 ### Special rules
 
-**Swarm Attack:** Feral Cherubs attack from all directions, swarming their opponents. When in a Horde, the Horde gains a +5 bonus to hit for every point of the Horde’s Magnitude bonus.
+**Swarm Attack:** Feral Cherubs attack from all directions, swarming their opponents. When in a [Horde](../rules/hordes.md#hordes-bc), the Horde gains a +5 bonus to hit for every point of the Horde’s Magnitude bonus.
 
 _Source: BC Core Rulebook, p. 392_
 

@@ -3,7 +3,7 @@ title: "Chaos Heretic"
 slug: chaos-heretic
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dw]
 tags: [creature, heretics-and-cultists, line-dw]
 sources:
@@ -28,7 +28,7 @@ sources:
 
 **Talents:** [Berserk Charge](../talents/berserk-charge.md), [Furious Assault](../talents/furious-assault.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Primitive), [Pistol Training](../talents/pistol-training.md) (SP)
 
-**Traits:** [Blood Soaked Tide](../traits/blood-soaked-tide.md) (Horde), Horde, [Resistance](../talents/resistance.md) (Fear)
+**Traits:** [Blood Soaked Tide](../traits/blood-soaked-tide.md) ([Horde](../rules/hordes.md#hordes-dw)), Horde, [Resistance](../talents/resistance.md) (Fear)
 
 **Armour:** Flak Robes and Brazen Carapace Armour (Arms 5, Body 6, Legs 4, Horde 5)
 

@@ -23,7 +23,7 @@ sources:
 
 ## Rules text
 
-The Acolyte launches a furious attack on his foe, the rage of the Emperor powering his assault. Once per turn, after resolving an All Out Attack action that successfully hits, the character may make a second All Out Attack action against the same target as a Free Action, with the same bonuses and penalties as the first.
+The Acolyte launches a furious attack on his foe, the rage of the Emperor powering his assault. Once per turn, after resolving an [All Out Attack](../rules/combat-actions.md#combat-actions-table-dh2) action that successfully hits, the character may make a second All Out Attack action against the same target as a Free Action, with the same bonuses and penalties as the first.
 
 _Source: DH2 Core Rulebook, p. 126_
 

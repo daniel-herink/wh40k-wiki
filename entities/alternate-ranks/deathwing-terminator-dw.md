@@ -3,7 +3,7 @@ title: "Deathwing Terminator (DW)"
 slug: deathwing-terminator-dw
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dw]
 tags: [advanced-speciality, line-dw]
 sources:
@@ -33,7 +33,7 @@ Deathwing Terminators gain a suit of Astartes Terminator Armour (see page 28 of 
 
 The Dark Angels are known for their stoic and intractable manner, unflinching against even the mightiest of foes. The Deathwing are paragons of stoicism, unwilling to take even a single step away from the enemy when battle is joined, their prowess honed across countless battlefields that they can weather any attack. The Battle-Brother gains the Fearless Talent, and counts his rank as 1 higher for the purposes of Dark Angels Solo and Squad Mode abilities. In addition, the Battle-Brother’s long years of experience allow him to select one of the following special abilities during the Preparation stage of each mission, gaining that ability’s benefits for the duration of that mission. However, the Battle-Brother must be wearing Terminator Armour to benefit from these abilities.
 
-- No Mercy: The Terminator gives no quarter, slaying all who stand against him without hesitation. The Battle-Brother adds +2 to his damage whenever he deals Critical Damage to an enemy, or deals an additional +1d5 Magnitude damage when attacking a Horde. However, his killing instinct cannot easily be restrained once unleashed—the Battle-Brother must pass a Challenging (+0) Willpower Test in order to leave an enemy alive.
+- No Mercy: The Terminator gives no quarter, slaying all who stand against him without hesitation. The Battle-Brother adds +2 to his damage whenever he deals [Critical Damage](../rules/critical-damage.md) to an enemy, or deals an additional +1d5 Magnitude damage when attacking a [Horde](../rules/hordes.md#hordes-dw). However, his killing instinct cannot easily be restrained once unleashed—the Battle-Brother must pass a Challenging (+0) Willpower Test in order to leave an enemy alive.
 - Unending Advance: The Terminator’s advance is unceasing and unstoppable, giving the enemy no opportunity to flee. The Battle-Brother may move-andfire with Heavy and Mounted weapons on Semi- and Fully-Automatic, in the same way as with Pistol and Basic weapons. In addition, moving-and-firing in this manner imposes no penalties upon the attack roll.
 - Shield of the Righteous: The Terminator’s armoured bulk is a bulwark against the enemies of man, his resilient form enduring the worst of his foes’ attacks so that his comrades do not have to. So long as the Battle-Brother is visible to an enemy, enemies must attack the Battle-Brother unless they can pass a Challenging (+0) Willpower Test. Hordes that fail the Willpower Test must allocate at least one attack to the Battle-Brother if possible.
 - Wrath of the Unforgiven: The Terminator strikes with the fury of one betrayed, leaving no foe alive within his reach. The Battle-Brother’s melee attacks gain the [Felling](../qualities/felling-quality.md) (1) and [Devastating](../qualities/devastating-quality.md) (1) qualities.

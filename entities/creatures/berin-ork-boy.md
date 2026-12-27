@@ -3,7 +3,7 @@ title: "Berin Ork Boy"
 slug: berin-ork-boy
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [bc]
 tags: [creature, orks, line-bc]
 sources:
@@ -49,7 +49,7 @@ sources:
 
 **Living Weapon:** Living Weapons inflict one additional hit for each Degree of Success on the attack roll.
 
-**Mob Rule:** All Orks produce latent psychic energy that makes them feel more confident and aggressive when they gather in large numbers. For every additional Ork within 10m, the Ork receives a bonus of +10 to resist the effects of Fear and Pinning.
+**Mob Rule:** All Orks produce latent psychic energy that makes them feel more confident and aggressive when they gather in large numbers. For every additional Ork within 10m, the Ork receives a bonus of +10 to resist the effects of Fear and [Pinning](../rules/combat-circumstances.md#pinning-bc).
 
 **Waaagh! on Wheels:** Any Ork (including Mekboyz and Weirdboyz) can be upgraded to a Bikerboy, gaining the [Operate](../skills/operate-skill.md) (Surface Craft) (Ag) +10 Skill and an Ork Bike (counts as a Messian Outrider but with twin-linked Dakkaguns (Heavy; 75m; –/–/7; 1d10+6 I; Pen 2; Clip 100; Rld 3 Full) and no Sidecar option; see page 49 for rules).
 

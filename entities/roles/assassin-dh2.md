@@ -3,7 +3,7 @@ title: "Assassin (DH2)"
 slug: assassin-dh2
 type: dh2-role
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-27
 lines: [dh2]
 tags: [role, line-dh2]
 sources:
@@ -23,7 +23,7 @@ Talented murderers dedicated to the art of taking life; death merchants of the h
 
 **Role Talent:** [Jaded](../talents/jaded.md) or [Leap Up](../talents/leap-up.md)
 
-**Role Bonus:** _Sure Kill:_ In addition to the normal uses of Fate points (see page 293), when an Assassin successfully hits with an attack, he may spend a Fate point to inflict additional damage equal to his degrees of success on the attack roll on the first hit the attack inflicts.
+**Role Bonus:** _Sure Kill:_ In addition to the normal uses of [Fate points](../rules/fate-points.md#using-fate-points-dh2) (see page 293), when an Assassin successfully hits with an attack, he may spend a Fate point to inflict additional damage equal to his degrees of success on the attack roll on the first hit the attack inflicts.
 
 **Recommended for these backgrounds:** [Adeptus Arbites](../backgrounds/adeptus-arbites-dh2.md), [Exorcised](../backgrounds/exorcised-dh2.md), [Imperial Guard](../backgrounds/imperial-guard-dh2.md), [Mutant](../backgrounds/mutant-dh2.md), [Outcast](../backgrounds/outcast-dh2.md)
 

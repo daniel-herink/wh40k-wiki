@@ -3,7 +3,7 @@ title: "Madam Charlabelle Armelan"
 slug: madam-charlabelle-armelan
 type: npc
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [rt]
 tags: [npc, people-of-the-imperium, line-rt]
 sources:
@@ -25,7 +25,7 @@ sources:
 
 **Wounds:** 23
 
-**Profit Factor:** 28
+**[Profit Factor](../rules/profit-factor-and-acquisition.md#profit-factor-rt):** 28
 
 **Skills:** [Awareness](../skills/awareness-skill.md) (Per)+10, [Barter](../skills/barter-skill.md) (Fel) +10, [Charm](../skills/charm-skill.md) (Fel), [Commerce](../skills/commerce-skill.md) (Fel) +20, [Concealment](../skills/concealment-skill.md) (Ag) +10, [Common Lore](../skills/common-lore-skill.md) (Imperium, Underworld, Merchant) (Int), [Deceive](../skills/deceive-skill.md) (Fel), [Dodge](../skills/dodge-skill.md) (Ag) +10, [Forbidden Lore](../skills/forbidden-lore-skill.md) (Xenos) +10, [Inquiry](../skills/inquiry-skill.md) (Fel), [Navigation](../skills/navigation-skill.md) (Stellar) (Int) +10, [Pilot](../skills/pilot-skill.md) (Void), [Tech-Use](../skills/tech-use-skill.md) (Int), [Trade](../skills/trade-skill.md) (Trader), [Speak Language](../skills/speak-language-skill.md) (High Gothic, Low Gothic, Trader’s Cant, Kroot) (Int), [Scrutiny](../skills/scrutiny-skill.md) (Per) +10, [Search](../skills/search-skill.md) (Per)
 

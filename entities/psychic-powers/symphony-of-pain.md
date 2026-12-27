@@ -3,7 +3,7 @@ title: "Symphony of Pain"
 slug: symphony-of-pain
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-27
 lines: [bc]
 tags: [psychic-power, slaanesh-powers, line-bc]
 sources:
@@ -29,7 +29,7 @@ Discipline: [Slaanesh Powers](../psychic-disciplines/slaanesh-powers.md)
 
 ### Black Crusade
 
-The Sorcerer casts his arms wide, as if conducting a great orchestra of cavorting daemons that howl and dance around his echo within the Immaterium. Their siren call warps the minds of those nearby, causing blinding sheets of pain. This power emanates from the Sorcerer in all directions, out to the listed radius. All creatures within that range—excepting those Devoted to Slaanesh—while the power remains in effect, are stunned for one turn and gain a number of levels of Fatigue equal to the Sorcerer’s Psy Rating if they roll a double on any Test they make for any Action they attempt.
+The Sorcerer casts his arms wide, as if conducting a great orchestra of cavorting daemons that howl and dance around his echo within the Immaterium. Their siren call warps the minds of those nearby, causing blinding sheets of pain. This power emanates from the Sorcerer in all directions, out to the listed radius. All creatures within that range—excepting those Devoted to Slaanesh—while the power remains in effect, are stunned for one turn and gain a number of levels of [Fatigue](../rules/injury-and-healing.md#fatigue-bc) equal to the Sorcerer’s Psy Rating if they roll a double on any Test they make for any Action they attempt.
 
 Also known as: N’Kari’s Concerto, Malignant Song.
 

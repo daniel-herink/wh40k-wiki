@@ -3,7 +3,7 @@ title: "Concubine-Witch"
 slug: concubine-witch
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [bc]
 tags: [creature, heretics-and-cultists, line-bc]
 sources:
@@ -21,7 +21,7 @@ sources:
 |---|---|---|---|---|---|---|---|---|
 | 32 | 40 | 37 | 36 | 33 | 40 | 37 | 45 | 20 |
 
-**Infamy:** 08
+**[Infamy](../rules/infamy.md#infamy-bc):** 08
 
 **Movement:** 3/6/9/18
 

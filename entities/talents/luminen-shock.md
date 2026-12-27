@@ -34,13 +34,13 @@ sources:
 
 ## Rules text
 
-By focusing your bio-electrical energy through electoo inductors, you are able to damage your opponents. You must touch your enemy for this ability to work. In combat, you must either make a successful Weapon Skill Test or be Grappling to deliver the blast. Each Luminen Shock deals 1d10+3 points of Energy Damage. Each time you use this Talent, you gain a level of Fatigue.
+By focusing your bio-electrical energy through electoo inductors, you are able to damage your opponents. You must touch your enemy for this ability to work. In combat, you must either make a successful Weapon Skill Test or be Grappling to deliver the blast. Each Luminen Shock deals 1d10+3 points of Energy Damage. Each time you use this Talent, you gain a level of [Fatigue](../rules/injury-and-healing.md).
 
 _Source: DH1 Core Rulebook, p. 119_
 
 ### Rogue Trader
 
-The power of the Explorer’s Potentia Coil flows through a network of inductors within his flesh, allowing him to channel this energy into his blows. In close combat, a successful Weapon Skill Test or Grapple delivers the shock. The Luminen Shock inflicts 1d10+3 points of Energy Damage with the [Shocking](../qualities/shocking-quality.md) Quality (see page 116). The Explorer must pass a Toughness Test when using this ability or gain a level of Fatigue. Talent Use: Half Action Attack
+The power of the Explorer’s Potentia Coil flows through a network of inductors within his flesh, allowing him to channel this energy into his blows. In close combat, a successful Weapon Skill Test or [Grapple](../rules/combat-actions.md) delivers the shock. The Luminen Shock inflicts 1d10+3 points of Energy Damage with the [Shocking](../qualities/shocking-quality.md) Quality (see page 116). The Explorer must pass a Toughness Test when using this ability or gain a level of Fatigue. Talent Use: Half Action Attack
 
 _Source: RT Core Rulebook, p. 102_
 

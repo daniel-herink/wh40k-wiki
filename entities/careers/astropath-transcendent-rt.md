@@ -299,7 +299,7 @@ Astropath Transcendent Advances (page 49-51): The Psychic Technique Talent (x2) 
 
 _Source: RT Living Errata v1.4, p. 2_
 
-Unique Fate Point Bonus (page 159): The following box should be added to page 159:
+Unique [Fate Point](../rules/fate-points.md#using-fate-points-rt) Bonus (page 159): The following box should be added to page 159:
 
 **The Power of Fate** Astropath Trancendents are blessed by being soul-bound to the God-Emperor of Mankind. Among other benefits, this allows them to spend Fate Points in a manner unique to their class. When making a [Focus Power Test](../psychic-rules/using-psychic-powers.md), an Astropath may spend one Fate Point to add +1 to his effective Psy Rating for that Test. An Astropath may only spend 1 Fate Point in this manner per Focus Power Test.
 

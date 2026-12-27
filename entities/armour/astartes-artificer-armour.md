@@ -3,7 +3,7 @@ title: "Astartes Artificer Armour"
 slug: astartes-artificer-armour
 type: armour
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-27
 lines: [dw]
 tags: [armour, line-dw]
 sources:
@@ -27,4 +27,4 @@ _Source: DW Core Rulebook, p. 164_
 ## Table notes
 
 - † Artificer armour is not available on a per-mission basis; it must be obtained as Signature Gear. (DW Core Rulebook, p. 166)
-- †† For Techmarines, the artificer armour Renown requirement is only Distinguished. (DW Core Rulebook, p. 166)
+- †† For Techmarines, the artificer armour [Renown](../rules/missions.md#renown-dw) requirement is only Distinguished. (DW Core Rulebook, p. 166)

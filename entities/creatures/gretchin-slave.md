@@ -3,7 +3,7 @@ title: "Gretchin Slave"
 slug: gretchin-slave
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dw]
 tags: [creature, orks, line-dw]
 sources:
@@ -43,7 +43,7 @@ sources:
 
 ### Special rules
 
-**Horde:** Gretchin Slaves can be used as a Horde (see the Horde rules on page 359 of the DEATHWATCH Core Rulebook). Alter the Size Trait as appropriate for Horde magnitude.
+**[Horde](../rules/hordes.md#hordes-dw):** Gretchin Slaves can be used as a Horde (see the Horde rules on page 359 of the DEATHWATCH Core Rulebook). Alter the Size Trait as appropriate for Horde magnitude.
 
 **Run Fer It!:** Gretchin are cowardly, sneaky creatures who will recoil from violence if at all possible, unless they think they’re going to win. The presence of their Ork masters prevents them fleeing at the first sign of danger, but if Gretchin (individually or as a Horde) find themselves in combat without an Ork within line of sight, they will scatter down any convenient hole or into any suitably dark corner and hide until it’s safe to come out. Treat this as an immediate Ordinary (+20) [Concealment](../skills/concealment-skill.md) Test for the entire group, with success meaning that the gretchin vanish immediately, while failure means that half of the gretchin (rounding down) don’t hide in time and must try again next turn. If the gretchin outnumber their visible enemies by 10 to 1 (count every point of magnitude as a single gretchin for this purpose), then they will not flee immediately—their overwhelming numbers give them some measure of confidence.
 

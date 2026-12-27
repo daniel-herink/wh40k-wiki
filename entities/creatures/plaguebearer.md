@@ -71,7 +71,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Infected Wounds:** Any injuries inflicted by a Plaguebearer automatically become infected.
 
-**Vomit:** As a Half Action, a Plaguebearer can vomit on any adjacent victim. It must succeed on a Ballistic Skill Test to hit its foe. The target may Dodge the spew but may not Parry it. On a successful hit, the vomit deals 1d10+5 Damage. In lieu of Critical Damage, the vomit deals 3d10 points of Toughness Damage to the victim’s Toughness Characteristic.
+**Vomit:** As a Half Action, a Plaguebearer can vomit on any adjacent victim. It must succeed on a Ballistic Skill Test to hit its foe. The target may Dodge the spew but may not Parry it. On a successful hit, the vomit deals 1d10+5 Damage. In lieu of [Critical Damage](../rules/critical-damage.md), the vomit deals 3d10 points of Toughness Damage to the victim’s Toughness Characteristic.
 
 _Source: DH1 Core Rulebook, p. 355_
 

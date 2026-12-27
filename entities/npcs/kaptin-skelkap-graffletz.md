@@ -3,7 +3,7 @@ title: "Kaptin Skelkap Graffletz"
 slug: kaptin-skelkap-graffletz
 type: npc
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [rt]
 tags: [npc, orks, line-rt]
 sources:
@@ -46,7 +46,7 @@ sources:
 
 **Might Makes Right:** When dealing with other greenskins, an Ork may substitute the [Intimidate](../skills/intimidate-skill.md) Skill for the [Command](../skills/command-skill.md) Skill.
 
-**Mob Rule:** Orks receive a +10 to resist Fear and Pinning for each additional Ork within 10m.
+**Mob Rule:** Orks receive a +10 to resist Fear and [Pinning](../rules/combat-circumstances.md#pinning-rt) for each additional Ork within 10m.
 
 _Source: RT Stars of Inequity, p. 136_
 

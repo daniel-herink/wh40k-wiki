@@ -3,7 +3,7 @@ title: "Chronos Parasite Engine"
 slug: chronos-parasite-engine
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [rt, ow]
 tags: [creature, dark-eldar, line-rt, line-ow]
 sources:
@@ -99,7 +99,7 @@ _Source: RT The Soul Reaver, p. 128_
 
 #### Special rules
 
-**Soul Syphon:** Whenever a Chronos Parasite Engine kills a target with an attack with either its Spirit Probe, Spirit Syphon, or Spirit Vortex, all Dark Eldar—including the Parasite Engine itself—within 20 metres of the attacker immediately regain 1d5 lost Wounds and receive a +10 bonus to Willpower Tests to overcome Fear or Pinning for the remainder of the combat. A single Dark Eldar may only gain the bonus to Willpower Tests once, but can regain lost Wounds as a result of this ability multiple times.
+**Soul Syphon:** Whenever a Chronos Parasite Engine kills a target with an attack with either its Spirit Probe, Spirit Syphon, or Spirit Vortex, all Dark Eldar—including the Parasite Engine itself—within 20 metres of the attacker immediately regain 1d5 lost Wounds and receive a +10 bonus to Willpower Tests to overcome Fear or [Pinning](../rules/combat-circumstances.md) for the remainder of the combat. A single Dark Eldar may only gain the bonus to Willpower Tests once, but can regain lost Wounds as a result of this ability multiple times.
 
 _Source: OW Core Rulebook, p. 362_
 

@@ -3,7 +3,7 @@ title: "Flesh Hound of Khorne"
 slug: flesh-hound-of-khorne
 type: creature
 created: 2026-12-24
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dh1, rt, dw, bc, dh2]
 tags: [creature, daemons-of-khorne, line-dh1, line-rt, line-dw, line-bc, line-dh2]
 sources:
@@ -149,7 +149,7 @@ _Source: DH1 Daemon Hunter, p. 101_
 
 #### Special rules
 
-**†Blood for the Blood God:** Creatures of Khorne suffer no penalties from physical damage. Combat effects such as Blood Loss, falling down due to damage, or penalties to Weapon Skill Tests do not apply to creatures of Khorne.
+**†Blood for the Blood God:** Creatures of Khorne suffer no penalties from physical damage. Combat effects such as [Blood Loss](../rules/injury-and-healing.md), falling down due to damage, or penalties to Weapon Skill Tests do not apply to creatures of Khorne.
 
 **††Collar Of Khorne:** The Flesh Hound does not suffer extra damage from the Psy Rating of a wielder of a force weapon. In addition, any Psychic Powers used against the Flesh Hound have their Psy Rating reduced by 3. The Flesh Hound’s Daemonic Trait is not ignored by Force Weapons unless the welder succeeds at a Difficult (–10) Willpower Test.
 

@@ -3,7 +3,7 @@ title: "Psychneuein Grub"
 slug: psychneuein-grub
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dw]
 tags: [creature, beasts-and-monsters, line-dw]
 sources:
@@ -40,7 +40,7 @@ sources:
 
 ### Special rules
 
-**Horde:** Psychneuein grubs can be used as a Horde (see the Horde rules on page 359 of the DEATHWATCH Core Rulebook). Alter the Size Trait as appropriate for Horde magnitude.
+**[Horde](../rules/hordes.md#hordes-dw):** Psychneuein grubs can be used as a Horde (see the Horde rules on page 359 of the DEATHWATCH Core Rulebook). Alter the Size Trait as appropriate for Horde magnitude.
 
 **Spontaneous Maturation:** Whenever a Psychneuein grub takes damage but is not killed, it has a 25% chance of transforming instantly into a mature Psychneuein drone. Should a Horde of Psychneuein grubs suffer damage, there is a 50% chance that a single mature Psychneuein drone appears, having matured out of one of the injured larvae.
 
@@ -56,12 +56,12 @@ Those unfortunate enough to be host to a clutch of Psychneuein eggs have an extr
 
 ### The Agony of Birth
 
-The final stages last only a few hours, but the victim’s condition changes rapidly during this time. There are two final stages, each lasting a number of minutes equal to the character’s Toughness characteristic. The first of these stages is indicated only by a persistent headache, imposing a level of Fatigue that cannot be removed. The second stage sees that dull pain turn into searing agony, and the character is changed in the following ways:
+The final stages last only a few hours, but the victim’s condition changes rapidly during this time. There are two final stages, each lasting a number of minutes equal to the character’s Toughness characteristic. The first of these stages is indicated only by a persistent headache, imposing a level of [Fatigue](../rules/injury-and-healing.md#fatigue-dw) that cannot be removed. The second stage sees that dull pain turn into searing agony, and the character is changed in the following ways:
 
 - Half Intelligence and Fellowship Characteristics
 - Increase Psy Rating by 1
 - Gain the Die Hard and Fearless Talents
-- The character can no longer be Stunned
+- The character can no longer be [Stunned](../rules/injury-and-healing.md#stunned-dw)
 - Any attempts to enter, influence or view the character’s mind telepathically causes psychic feedback inflicting a level of Fatigue on the prying psyker
 - If the infested character attempts a psychic power and suffers from [Perils of the Warp](../psychic-rules/psychic-phenomena.md#perils-of-the-warp-table-dw), ignore the usual effects. Instead, the character dies immediately, and 1d10 Mature Psychneuein drones claw their way impossibly from his skull.
 - If the character is slain, there is a 25% chance that 1d10 Mature Psychneuein drones emerge. Otherwise, 1d10 Psychneuein grubs (or a Horde of twice that Magnitude) emerges instead.

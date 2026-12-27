@@ -3,7 +3,7 @@ title: "Sergeant (OW)"
 slug: sergeant-ow
 type: ow-speciality
 created: 2026-12-24
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [ow]
 tags: [speciality, guardsman, line-ow]
 sources:
@@ -31,7 +31,7 @@ Only War [Guardsman speciality](specialities.md).
 
 ## Comrade advances
 
-Although he is still paired with a Comrade like the other members of his squad, the Sergeant’s time is dedicated to directing all of the men under his command. The Sergeant may purchase Sweeping Orders, which affect all Comrades in communication range of the Sergeant. However, the Sergeant can only issue a single Sweeping Order per Turn.
+Although he is still paired with a [Comrade](../rules/comrades.md#comrades-in-combat-ow) like the other members of his squad, the Sergeant’s time is dedicated to directing all of the men under his command. The Sergeant may purchase Sweeping Orders, which affect all Comrades in communication range of the Sergeant. However, the Sergeant can only issue a single Sweeping Order per Turn.
 
 ### Vox-Tech
 
@@ -63,7 +63,7 @@ As part of this order, the Sergeant must make a Challenging (+0) [Command](../sk
 
 **Cost:** 200 xp
 
-As part of this order, the Sergeant must make a Challenging (+0) [Intimidate](../skills/intimidate-skill.md) or [Command](../skills/command-skill.md) Test. If he succeeds, all Comrades in communication range end any ongoing Fear or Pinning effects. They may act normally in subsequent Turns.
+As part of this order, the Sergeant must make a Challenging (+0) [Intimidate](../skills/intimidate-skill.md) or [Command](../skills/command-skill.md) Test. If he succeeds, all Comrades in communication range end any ongoing Fear or [Pinning](../rules/combat-circumstances.md#pinning-ow) effects. They may act normally in subsequent Turns.
 
 ## Recommended advances
 

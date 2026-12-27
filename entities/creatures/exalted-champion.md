@@ -3,7 +3,7 @@ title: "Exalted Champion"
 slug: exalted-champion
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dw]
 tags: [creature, chaos-space-marines, line-dw]
 sources:
@@ -45,7 +45,7 @@ sources:
 
 **Dark Blessings:** The Exalted Champion is barely mortal any more, and has accumulated many dark and potent gifts throughout their millennia of existence. The Exalted Champion may use the Codex Solo Abilities listed on page 216 of the DEATHWATCH Core Rulebook.
 
-**Rule Through Dread:** The Exalted Champion is terror made flesh, and his followers dread him more than they fear the enemy. Whenever an ally must attempt a Fear or Pinning Test, or a Test to resist breaking and fleeing, he may use the Exalted Champion’s Willpower instead. Further, he may attempt an Ordinary (+20) Willpower Test as a Half Action to restore 1d10 Magnitude to a single Horde within 20m, as the fear of his wrath renews their resolve.
+**Rule Through Dread:** The Exalted Champion is terror made flesh, and his followers dread him more than they fear the enemy. Whenever an ally must attempt a Fear or [Pinning](../rules/combat-circumstances.md#pinning-dw) Test, or a Test to resist breaking and fleeing, he may use the Exalted Champion’s Willpower instead. Further, he may attempt an Ordinary (+20) Willpower Test as a Half Action to restore 1d10 Magnitude to a single [Horde](../rules/hordes.md#hordes-dw) within 20m, as the fear of his wrath renews their resolve.
 
 _Source: DW Ark of Lost Souls, p. 131_
 

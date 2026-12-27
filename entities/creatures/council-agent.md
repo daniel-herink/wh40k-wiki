@@ -3,7 +3,7 @@ title: "Council Agent"
 slug: council-agent
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [bc]
 tags: [creature, heretics-and-cultists, line-bc]
 sources:
@@ -20,7 +20,7 @@ sources:
 |---|---|---|---|---|---|---|---|---|
 | 34 | 38 | 34 | 34 | 42 | 36 | 42 | 31 | 41 |
 
-**Infamy:** 10
+**[Infamy](../rules/infamy.md#infamy-bc):** 10
 
 **Movement:** 4/8/12/24
 

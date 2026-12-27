@@ -3,7 +3,7 @@ title: "Death Cult Assassin"
 slug: death-cult-assassin
 type: creature
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [rt]
 tags: [creature, outlaws-and-renegades, line-rt]
 sources:
@@ -43,7 +43,7 @@ sources:
 
 ### Special rules
 
-**Blood Blade:** Blood blades are single-edged mono-swords with micro-serrated edges, favoured by the assassins of several sanguinary death cults for their ability to be drawn at lightning speed and tear ragged gashes with a single swipe. Whenever the wielder of a blood blade scores three or more Degrees of Success on a successful attack roll, he automatically inflicts the Blood Loss effect upon his target (see page 260 of the ROGUE TRADER Core Rulebook for Blood Loss).
+**Blood Blade:** Blood blades are single-edged mono-swords with micro-serrated edges, favoured by the assassins of several sanguinary death cults for their ability to be drawn at lightning speed and tear ragged gashes with a single swipe. Whenever the wielder of a blood blade scores three or more Degrees of Success on a successful attack roll, he automatically inflicts the [Blood Loss](../rules/injury-and-healing.md#blood-loss-rt) effect upon his target (see page 260 of the ROGUE TRADER Core Rulebook for Blood Loss).
 
 _Source: RT Stars of Inequity, p. 78_
 

@@ -3,7 +3,7 @@ title: "Deathwatch Keeper (DW)"
 slug: deathwatch-keeper-dw
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dw]
 tags: [advanced-speciality, line-dw]
 sources:
@@ -32,7 +32,7 @@ In some regions, Watch Stations must be permanently manned due to the dire natur
 
 ## Requirements
 
-**Requirements:** Rank 5 or more, Fellowship 40+, Renown 50+
+**Requirements:** Rank 5 or more, Fellowship 40+, [Renown](../rules/missions.md#renown-dw) 50+
 
 **Cost:** 3000 xp
 
@@ -46,7 +46,7 @@ Deathwatch Keepers gain a clavis (see page 145) and a power weapon of choice (po
 
 A Keeper holds a special place within the ranks of the Deathwatch and has direct control over some of its most valuable assets as well as access to some of its most sensitive secrets. Before he is even considered for such a role a Battle-Brother must have made a great name for himself and proven his unflagging loyalty to the Chapter. He must also have undergone an extensive process of oaths and trials so that he might never betray the secrets of the Deathwatch even unwillingly. This binding process has the following effects on all who hold the title of Keeper:
 
-- A Closed Book—the Keeper gains a +30 to resist all attempts to control his mind, such as from Telepathy powers. In addition if the Keeper would not normally be allowed a chance to resist a mind controlling effect he may spend a Fate point to be allowed a Challenging (+0) Willpower Test to ignore its effects.
+- A Closed Book—the Keeper gains a +30 to resist all attempts to control his mind, such as from Telepathy powers. In addition if the Keeper would not normally be allowed a chance to resist a mind controlling effect he may spend a [Fate point](../rules/fate-points.md#using-fate-points-dw) to be allowed a Challenging (+0) Willpower Test to ignore its effects.
 - Alien Witchcraft—a Keeper is often required to deal with dangerous and subversive xenos and has had his mind hardened against their trickery. Whenever an alien foe uses a skill or ability which forces the Keeper to make an Opposed Willpower or Fellowship Test (excluding those from psychic powers) the Keeper automatically wins with one degree of success.
 - Beyond Reproach—those that recognise a Keeper will respect his position and favour him with their trust. When dealing with NPCs, the Keeper improves their Disposition (see page 276 in the DEATHWATCH Rulebook) by two degrees. This automatically applies when dealing with members of the Deathwatch and may apply to other organisations at the GM’s discretion.
 

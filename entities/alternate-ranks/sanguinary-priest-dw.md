@@ -3,7 +3,7 @@ title: "Sanguinary Priest (DW)"
 slug: sanguinary-priest-dw
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dw]
 tags: [advanced-speciality, line-dw]
 sources:
@@ -29,7 +29,7 @@ Sanguinary Priests have an Astartes Chainsword, an Exsanguinator (see page 102) 
 
 ## Sanguinary priest special ability: scion of sanguinius
 
-Within the veins of every Sanguinary Priest runs the blood of Sanguinius, so that they might continue to Insanguinate the Chapter’s Aspirants—the process by which the geneseed is activated—in the absence of their Primarch. As befits so potent and blessed a legacy, there are few Sanguinary Priests who do not in some way share the tiniest fraction of their Primarch’s legendary grace. The presence of a Sanguinary Priest is heartening for all those who descend from blessed Sanguinius, and few Astartes can deny the presence of a Primarch’s blood. The Apothecary increases his Fellowship by +5, and may enter a Frenzied state (if he has the Frenzy Talent) as a Free Action. In addition, any Blood Angel (or Successor) within Support Range of the Sanguinary Priest may also enter a Frenzied state as a Free Action. A Sanguinary Priest possesses this ability in addition to the three Apothecary Special Abilities listed on page 69 of the Deathwatch rulebook. However, so vital to the Blood Angels are the Sanguinary Priests that it does not bode well if one is permitted to fall in battle and be abandoned. If a Sanguinary Priest is slain, and his body and wargear not recovered, the dishonour of such an act reduces the Renown of every surviving member of the Kill-Team that are Blood Angels (or Successors) by 1d5.
+Within the veins of every Sanguinary Priest runs the blood of Sanguinius, so that they might continue to Insanguinate the Chapter’s Aspirants—the process by which the geneseed is activated—in the absence of their Primarch. As befits so potent and blessed a legacy, there are few Sanguinary Priests who do not in some way share the tiniest fraction of their Primarch’s legendary grace. The presence of a Sanguinary Priest is heartening for all those who descend from blessed Sanguinius, and few Astartes can deny the presence of a Primarch’s blood. The Apothecary increases his Fellowship by +5, and may enter a Frenzied state (if he has the Frenzy Talent) as a Free Action. In addition, any Blood Angel (or Successor) within Support Range of the Sanguinary Priest may also enter a Frenzied state as a Free Action. A Sanguinary Priest possesses this ability in addition to the three Apothecary Special Abilities listed on page 69 of the Deathwatch rulebook. However, so vital to the Blood Angels are the Sanguinary Priests that it does not bode well if one is permitted to fall in battle and be abandoned. If a Sanguinary Priest is slain, and his body and wargear not recovered, the dishonour of such an act reduces the [Renown](../rules/missions.md#renown-dw) of every surviving member of the Kill-Team that are Blood Angels (or Successors) by 1d5.
 
 ## Advances
 

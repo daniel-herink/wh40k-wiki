@@ -3,7 +3,7 @@ title: "Fallen From Grace"
 slug: fallen-from-grace
 type: ship-path
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-27
 lines: [rt]
 tags: [ship-and-warrant-path, fortune-fate, line-rt]
 sources:
@@ -18,7 +18,7 @@ sources:
 ## Effect
 
 - **Ship Points:** 4
-- **Profit Factor:** 2
+- **[Profit Factor](../rules/profit-factor-and-acquisition.md#profit-factor-rt):** 2
 
 ## Background
 

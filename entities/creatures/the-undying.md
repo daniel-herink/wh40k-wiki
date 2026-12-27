@@ -3,7 +3,7 @@ title: "The Undying"
 slug: the-undying
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dw]
 tags: [creature, heretics-and-cultists, line-dw]
 sources:
@@ -29,7 +29,7 @@ sources:
 
 **Talents:** [Basic Weapon Training](../talents/basic-weapon-training.md) (Las, SP), [Melee Weapon Training](../talents/melee-weapon-training.md) (Chain), [Marksman](../talents/marksman.md), [Mighty Shot](../talents/mighty-shot.md)
 
-**Traits:** [Disciplined](../traits/disciplined.md) (Horde), [Fire Drill](../traits/fire-drill.md) (Horde)
+**Traits:** [Disciplined](../traits/disciplined.md) ([Horde](../rules/hordes.md#hordes-dw)), [Fire Drill](../traits/fire-drill.md) (Horde)
 
 **Armour:** Carapace Chestplate and Helm (Body 6, Head 4)
 

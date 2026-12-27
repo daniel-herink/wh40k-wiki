@@ -3,7 +3,7 @@ title: "Kharulan the Artifex"
 slug: kharulan-the-artifex
 type: npc
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [bc]
 tags: [npc, heretics-and-cultists, line-bc]
 sources:
@@ -21,7 +21,7 @@ sources:
 |---|---|---|---|---|---|---|---|---|
 | 45 | 40 | 45 | 40 | 38 | 55 | 36 | 64 | 39 |
 
-**Infamy:** 76
+**[Infamy](../rules/infamy.md#infamy-bc):** 76
 
 **Movement:** 4/8/12/24
 

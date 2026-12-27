@@ -3,7 +3,7 @@ title: "Tesla"
 slug: tesla-quality
 type: quality
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [rt, dw]
 tags: [quality, weapon-quality, line-rt, line-dw]
 sources:
@@ -38,6 +38,6 @@ _Source: RT Fear and Loathing 1.5.2, p. 91 (fan)_
 
 ### Rogue Trader – The Fringe is Yours (fan)
 
-If this weapon scores Righteous Fury, or kills or otherwise incapacitates a target, lightning arcs to an additional, randomly determined target within 5m of the first, scoring an additional hit against that target. This extra hit has the potential to score further “extra” hits in the same manner. No attack roll is needed for these additional hits, which are applied to the target’s Body location.
+If this weapon scores [Righteous Fury](../rules/attacks.md), or kills or otherwise incapacitates a target, lightning arcs to an additional, randomly determined target within 5m of the first, scoring an additional hit against that target. This extra hit has the potential to score further “extra” hits in the same manner. No attack roll is needed for these additional hits, which are applied to the target’s Body location.
 
 _Source: RT The Fringe is Yours, p. 99 (fan)_

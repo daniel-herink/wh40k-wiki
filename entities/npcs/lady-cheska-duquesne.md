@@ -3,7 +3,7 @@ title: "Lady Cheska Duquesne"
 slug: lady-cheska-duquesne
 type: npc
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dh1]
 tags: [npc, people-of-the-imperium, line-dh1]
 sources:
@@ -33,7 +33,7 @@ sources:
 
 **Traits:** [Conviction is Strength](../traits/conviction-is-strength.md), The Indomitable Will of the Inquisition
 
-**Talents:** [Armour of Contempt](../talents/armour-of-contempt.md), [Basic Weapon Training](../talents/basic-weapon-training.md) (Bolt, Las, SP), [Conditioned Intellect](../talents/conditioned-intellect.md), [Dark Soul](../talents/dark-soul.md), [Fearless](../talents/fearless.md), [Hatred](../talents/hatred.md) (Daemons, Psykers), [Revolutionary](../talents/revolutionary.md), [Touched by the Fates](../talents/touched-by-the-fates.md) (2 Fate Points)
+**Talents:** [Armour of Contempt](../talents/armour-of-contempt.md), [Basic Weapon Training](../talents/basic-weapon-training.md) (Bolt, Las, SP), [Conditioned Intellect](../talents/conditioned-intellect.md), [Dark Soul](../talents/dark-soul.md), [Fearless](../talents/fearless.md), [Hatred](../talents/hatred.md) (Daemons, Psykers), [Revolutionary](../talents/revolutionary.md), [Touched by the Fates](../talents/touched-by-the-fates.md) (2 [Fate Points](../rules/fate-points.md#using-fate-points-dh1))
 
 **Armour:** Concealed bodyglove with Hexagramtic wards (Body 3, Arms 1, Legs 1), Refractor Field generator concealed in neckpiece (usually deactivated until needed)
 

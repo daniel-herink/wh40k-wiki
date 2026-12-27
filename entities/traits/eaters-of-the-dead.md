@@ -3,7 +3,7 @@ title: "Eaters of the Dead"
 slug: eaters-of-the-dead
 type: trait
 created: 2026-12-22
-updated: 2026-12-24
+updated: 2026-12-27
 lines: [rt, dw, bc, ow, dh2]
 tags: [trait, creature-trait, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -53,7 +53,7 @@ _Source: BC Tome of Blood, p. 79_
 
 Kroot have an astounding metabolism, and can quickly recover from even grievous injuries—provided that they can find sufficient meat to sate their voracious appetites.
 
-Once per encounter, as a Full Action, this creature may devour a large quantity of raw flesh (such as that from a corpse) to remove 1d10 Damage (removing Critical Damage first).
+Once per encounter, as a Full Action, this creature may devour a large quantity of raw flesh (such as that from a corpse) to remove 1d10 Damage (removing [Critical Damage](../rules/critical-damage.md) first).
 
 _Source: OW Enemies of the Imperium, p. 99_
 

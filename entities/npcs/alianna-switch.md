@@ -3,7 +3,7 @@ title: "Alianna Switch"
 slug: alianna-switch
 type: npc
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dh1]
 tags: [npc, inquisition, line-dh1]
 sources:
@@ -48,7 +48,7 @@ Alianna Switch is a hardened killer who learned her skills in the furnace pits o
 
 Prerequisites: Non Player Characters only; they must have free will. This talent may not be applied to Daemons and other non-living creatures.
 
-The NPC has a number of Fate Points equal to half their Willpower Bonus (rounding up). They may use these Fate Points in exactly the same way as Player Characters and may even “burn” a Fate Point to survive death and destruction (if possible), although this should always happen “off camera.” In any situation where they would be defeated and the scenario resolved in the Acolytes favour, they simply return another day (probably for revenge!) In addition, the rules for Righteous Fury also apply to this NPC.
+The NPC has a number of [Fate Points](../rules/fate-points.md#using-fate-points-dh1) equal to half their Willpower Bonus (rounding up). They may use these Fate Points in exactly the same way as Player Characters and may even “burn” a Fate Point to survive death and destruction (if possible), although this should always happen “off camera.” In any situation where they would be defeated and the scenario resolved in the Acolytes favour, they simply return another day (probably for revenge!) In addition, the rules for [Righteous Fury](../rules/attacks.md#righteous-fury-dh1) also apply to this NPC.
 
 ### Improved Natural Weapons (Trait)
 

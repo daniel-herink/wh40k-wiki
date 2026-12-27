@@ -3,7 +3,7 @@ title: "Contagion Demagogue"
 slug: contagion-demagogue
 type: creature
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dh2]
 tags: [creature, heretics-and-cultists, line-dh2]
 sources:
@@ -48,7 +48,7 @@ sources:
 
 ### Special rules
 
-**Unholy Oration:** As a Half Action, the demagogue may make an Ordinary (+10) [Command](../skills/command-skill.md) test to sap the will of those who oppose him. If he succeeds at this test, a number of targets (up to his Fellowship bonus) that are in line of sight and earshot suffer 1 level of Fatigue. Note that a character can only be affected by this action once during an encounter; multiple uses do not stack on the same target.
+**Unholy Oration:** As a Half Action, the demagogue may make an Ordinary (+10) [Command](../skills/command-skill.md) test to sap the will of those who oppose him. If he succeeds at this test, a number of targets (up to his Fellowship bonus) that are in line of sight and earshot suffer 1 level of [Fatigue](../rules/injury-and-healing.md#fatigue-dh2). Note that a character can only be affected by this action once during an encounter; multiple uses do not stack on the same target.
 
 _Source: DH2 Core Rulebook, p. 407_
 

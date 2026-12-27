@@ -3,7 +3,7 @@ title: "Kroot Carnivore"
 slug: kroot-carnivore
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dw]
 tags: [creature, tau-empire, line-dw]
 sources:
@@ -43,7 +43,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Talents:** [Basic Weapon Training](../talents/basic-weapon-training.md) (SP, Primitive), [Exotic Weapon Training](../talents/exotic-weapon-training.md) (Kroot Bolt Launcher, Kroot Bow, Kroot Gun, Kroot Hunting Rifle, Kroot Rifle), [Furious Assault](../talents/furious-assault.md), [Hyperactive Nymune Organ](../talents/hyperactive-nymune-organ.md), [Kroot Leap](../talents/kroot-leap.md), [Leap Up](../talents/leap-up.md), [Lightning Reflexes](../talents/lightning-reflexes.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Universal), [Resistance](../talents/resistance.md) (Fear), [Swift Attack](../talents/swift-attack.md)
 
-**Traits:** [Eater of the Dead](../traits/eaters-of-the-dead.md), [Fieldcraft](../traits/fieldcraft-trait.md), [Kroot Physiology](../traits/kroot-physiology.md), [Natural Weapon](../traits/natural-weapons.md) (Beak), [Overwhelming](../traits/overwhelming.md) (Horde), [Unnatural Perception](../traits/unnatural-characteristic.md) (x2), [Unnatural Strength](../traits/unnatural-characteristic.md) (x2)
+**Traits:** [Eater of the Dead](../traits/eaters-of-the-dead.md), [Fieldcraft](../traits/fieldcraft-trait.md), [Kroot Physiology](../traits/kroot-physiology.md), [Natural Weapon](../traits/natural-weapons.md) (Beak), [Overwhelming](../traits/overwhelming.md) ([Horde](../rules/hordes.md#hordes-dw)), [Unnatural Perception](../traits/unnatural-characteristic.md) (x2), [Unnatural Strength](../traits/unnatural-characteristic.md) (x2)
 
 **Armour:** Hide Armour (Body 2; Primitive)
 
@@ -87,7 +87,7 @@ Kroot are most comfortable wearing light armour or piecemeal protection scavenge
 
 #### Hyperactive Nymune Organ
 
-The Kroot’s nymune organs are hyperactive, storing great amounts of energy. The Kroot’s metabolism is sped up, improving his raw muscle speed, reflexes, and reaction time. The Kroot gains one additional Reaction per round. When taking the Full Move Action, the Kroot may move an extra number of metres equal to his unmodified Agility Bonus. When taking the Run Action, he may double his movement for one Round. He gains one level of Fatigue if he uses this Talent in two consecutive Turns unless he passes a Challenging (+0) Toughness Test.
+The Kroot’s nymune organs are hyperactive, storing great amounts of energy. The Kroot’s metabolism is sped up, improving his raw muscle speed, reflexes, and reaction time. The Kroot gains one additional Reaction per round. When taking the Full Move Action, the Kroot may move an extra number of metres equal to his unmodified Agility Bonus. When taking the Run Action, he may double his movement for one Round. He gains one level of [Fatigue](../rules/injury-and-healing.md#fatigue-dw) if he uses this Talent in two consecutive Turns unless he passes a Challenging (+0) Toughness Test.
 
 #### Kroot Traits and Talents, Continued
 

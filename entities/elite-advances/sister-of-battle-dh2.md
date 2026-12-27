@@ -3,7 +3,7 @@ title: "Sister of Battle (DH2)"
 slug: sister-of-battle-dh2
 type: dh2-elite-advance
 created: 2026-12-24
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dh2]
 tags: [elite-advance, line-dh2]
 sources:
@@ -21,7 +21,7 @@ Dark Heresy 2nd edition [elite advance](elite-advances.md).
 
 **Prerequisites:**
 
-- **Influence:** 50
+- **[Influence](../rules/influence-and-subtlety.md#influence-dh2):** 50
 - **Willpower:** 40
 - **[Adepta Sororitas](../backgrounds/adepta-sororitas-dh2.md) Background:** Only members of the Adepta Sororitas can undertake the harsh training to become Sisters of Battle.
 

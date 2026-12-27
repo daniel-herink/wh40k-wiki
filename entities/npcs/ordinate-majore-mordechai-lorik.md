@@ -3,7 +3,7 @@ title: "Ordinate-Majore Mordechai Lorik"
 slug: ordinate-majore-mordechai-lorik
 type: npc
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [rt]
 tags: [npc, people-of-the-imperium, line-rt]
 sources:
@@ -41,7 +41,7 @@ sources:
 
 ### Special rules
 
-**Frozen Assets:** Lorik has the ability to freeze assets and limit a target’s purchasing power. Once per week, Lorik may make a Challenging (+0) Opposed [Scholastic Lore](../skills/scholastic-lore-skill.md) (Bureaucracy) Test versus a target’s Profit Factor. If he succeeds, he temporarily reduces the target’s Profit Factor by 1 per Degree of Success. These assets are not lost, and the target may recover Profit Factor if Lorik (or another Quaestor) gives the order to lift the freeze. Otherwise, the target recovers Profit Factor lost this way automatically, at a rate of 1 per month (as he slowly regains access to his assets).
+**Frozen Assets:** Lorik has the ability to freeze assets and limit a target’s purchasing power. Once per week, Lorik may make a Challenging (+0) Opposed [Scholastic Lore](../skills/scholastic-lore-skill.md) (Bureaucracy) Test versus a target’s [Profit Factor](../rules/profit-factor-and-acquisition.md#profit-factor-rt). If he succeeds, he temporarily reduces the target’s Profit Factor by 1 per Degree of Success. These assets are not lost, and the target may recover Profit Factor if Lorik (or another Quaestor) gives the order to lift the freeze. Otherwise, the target recovers Profit Factor lost this way automatically, at a rate of 1 per month (as he slowly regains access to his assets).
 
 _Source: RT Hostile Acquisitions, p. 91_
 

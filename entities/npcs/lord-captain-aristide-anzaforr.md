@@ -3,7 +3,7 @@ title: "Lord-Captain Aristide Anzaforr"
 slug: lord-captain-aristide-anzaforr
 type: npc
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dh2]
 tags: [npc, people-of-the-imperium, line-dh2]
 sources:
@@ -48,7 +48,7 @@ sources:
 
 ### Special rules
 
-**Web of Favours and Oaths:** Aristide Anzaforr has travelled constantly across the Askellon Sector for many decades, and has worked hard to establish an incredible web of contacts in that time. While aboard his vessel and in his good graces, an Acolyte may use Aristide Anzaforr’s Influence characteristic for any Influence test he would make. If an Acolyte fails one of these tests, however, the Lord-Captain asks some favour of the Acolyte (be this information, the name of a contact, or perhaps something more dangerous) before he allows the Acolyte to use the name of the Anzaforr Dynasty again.
+**Web of Favours and Oaths:** Aristide Anzaforr has travelled constantly across the Askellon Sector for many decades, and has worked hard to establish an incredible web of contacts in that time. While aboard his vessel and in his good graces, an Acolyte may use Aristide Anzaforr’s [Influence](../rules/influence-and-subtlety.md#influence-dh2) characteristic for any Influence test he would make. If an Acolyte fails one of these tests, however, the Lord-Captain asks some favour of the Acolyte (be this information, the name of a contact, or perhaps something more dangerous) before he allows the Acolyte to use the name of the Anzaforr Dynasty again.
 
 _Source: DH2 Forgotten Gods, p. 104_
 

@@ -3,7 +3,7 @@ title: "Sure Strike"
 slug: sure-strike
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-27
 lines: [dh1, rt, dw, bc, ow]
 tags: [talent, talent-group, line-dh1, line-rt, line-dw, line-bc, line-ow]
 sources:
@@ -28,7 +28,7 @@ sources:
 
 ## Specialisations
 
-- **BC Core Rulebook:** Weapon Skill 30 The character’s eye, hand and weapon act seamlessly together, placing the characters blows where he intends. When making a Called Shot (see page 234) melee attack, the character reduces the penalty by 10 (so a – 20 becomes a –10 instead)
+- **BC Core Rulebook:** Weapon Skill 30 The character’s eye, hand and weapon act seamlessly together, placing the characters blows where he intends. When making a [Called Shot](../rules/combat-actions.md) (see page 234) melee attack, the character reduces the penalty by 10 (so a – 20 becomes a –10 instead)
 
 ## Rules text
 

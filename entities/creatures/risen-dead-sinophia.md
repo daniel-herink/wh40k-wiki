@@ -3,7 +3,7 @@ title: "Risen Dead (Sinophia)"
 slug: risen-dead-sinophia
 type: creature
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dh1]
 tags: [creature, risen-dead, line-dh1]
 sources:
@@ -43,7 +43,7 @@ sources:
 
 ### Special rules
 
-**Walking Dead:** These creatures do not need to breathe. They do not tire and are immune to poisons and diseases, as well as many environmental hazards. They do not suffer the effects of being Stunned nor the penalties for being injured. In addition, only Damage suffered to the Head or Body is counted—any suffered to an Arm or Leg is simply disregarded, other than Critical Damage, which will just render the limb useless.
+**Walking Dead:** These creatures do not need to breathe. They do not tire and are immune to poisons and diseases, as well as many environmental hazards. They do not suffer the effects of being [Stunned](../rules/injury-and-healing.md#becoming-stunned-dh1) nor the penalties for being injured. In addition, only Damage suffered to the Head or Body is counted—any suffered to an Arm or Leg is simply disregarded, other than [Critical Damage](../rules/critical-damage.md), which will just render the limb useless.
 
 **Unhallowed:** Blessed and Holy weapons inflict double Damage after the effects of armour are taken into account.
 

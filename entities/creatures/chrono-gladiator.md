@@ -3,7 +3,7 @@ title: "Chrono-gladiator"
 slug: chrono-gladiator
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [rt]
 tags: [creature, tech-heresy-and-constructs, line-rt]
 sources:
@@ -34,7 +34,7 @@ sources:
 
 **Traits:** [Unnatural Speed](../traits/unnatural-speed.md), [Unnatural Strength](../traits/unnatural-characteristic.md) (x2), [Unnatural Toughness](../traits/unnatural-characteristic.md) (x2), The Ticking Clock
 
-_The Ticking Clock: Chrono-gladiators deployed by the Cult of the Withered Blade are driven by a physiological need for particular drugs secreted by their augmented bodies that are only released when they kill. Upon killing a creature, the chrono-gladiator gains an additional level of Unnatural Strength and becomes immune to Fatigue and all Critical Effects that do not cause death or the loss of body parts for 1d5 Rounds. Any further kills made within this time add 1d5 Rounds to the end of the current duration. Should a chrono-gladiator not gain a dose of the drugs within 5 Rounds of the benefits ceasing— either through inability to kill, or through a lack of drugs remaining—it immediately suffers a level of Fatigue and 1d5 Explosive Damage to the Body, ignoring Armour and Toughness Bonus. This Damage and Fatigue repeats every 5 Rounds until the chronogladiator receives another dose of the drugs. Weapons: Multiple sets of implanted talons (Melee; 1d10+8 R; Pen 3; Razor-Sharp, Toxic). Gear: Implanted stimm-inductor with 2d10 doses remaining._
+_The Ticking Clock: Chrono-gladiators deployed by the Cult of the Withered Blade are driven by a physiological need for particular drugs secreted by their augmented bodies that are only released when they kill. Upon killing a creature, the chrono-gladiator gains an additional level of Unnatural Strength and becomes immune to [Fatigue](../rules/injury-and-healing.md#fatigue-rt) and all Critical Effects that do not cause death or the loss of body parts for 1d5 Rounds. Any further kills made within this time add 1d5 Rounds to the end of the current duration. Should a chrono-gladiator not gain a dose of the drugs within 5 Rounds of the benefits ceasing— either through inability to kill, or through a lack of drugs remaining—it immediately suffers a level of Fatigue and 1d5 Explosive Damage to the Body, ignoring Armour and Toughness Bonus. This Damage and Fatigue repeats every 5 Rounds until the chronogladiator receives another dose of the drugs. Weapons: Multiple sets of implanted talons (Melee; 1d10+8 R; Pen 3; Razor-Sharp, Toxic). Gear: Implanted stimm-inductor with 2d10 doses remaining._
 
 _Source: RT The Soul Reaver, p. 133_
 

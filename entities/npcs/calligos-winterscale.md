@@ -3,7 +3,7 @@ title: "Calligos Winterscale"
 slug: calligos-winterscale
 type: npc
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [rt]
 tags: [npc, people-of-the-imperium, line-rt]
 sources:
@@ -26,9 +26,9 @@ sources:
 
 **Wounds:** 30
 
-**Fate Points:** 3
+**[Fate Points](../rules/fate-points.md#using-fate-points-rt):** 3
 
-**Profit Factor:** 101
+**[Profit Factor](../rules/profit-factor-and-acquisition.md#profit-factor-rt):** 101
 
 **Skills:** [Awareness](../skills/awareness-skill.md) +10, [Barter](../skills/barter-skill.md) +10, [Blather](../skills/blather-skill.md) +20, [Carouse](../skills/carouse-skill.md) +20, [Charm](../skills/charm-skill.md) +20, [Climb](../skills/climb-skill.md), [Commerce](../skills/commerce-skill.md), [Command](../skills/command-skill.md) +20, [Common Lore](../skills/common-lore-skill.md) (Imperial Guard, Imperial Navy, Imperium, Koronus Expanse, Rogue Traders, War)+10, [Demolition](../skills/demolition-skill.md), [Dodge](../skills/dodge-skill.md), [Drive](../skills/drive-skill.md) (Ground Vehicle, Skimmer/Hover) +10, [Evaluate](../skills/evaluate-skill.md), [Gamble](../skills/gamble-skill.md) +10, [Interrogation](../skills/interrogation-skill.md), [Intimidate](../skills/intimidate-skill.md) +20, [Literacy](../skills/literacy-skill.md), [Navigation](../skills/navigation-skill.md) (Stellar), [Pilot](../skills/pilot-skill.md) (Flyers, Space Craft) +10, [Scrutiny](../skills/scrutiny-skill.md) +10, [Speak Language](../skills/speak-language-skill.md) (High Gothic, Low Gothic, Trader’s Cant), [Survival](../skills/survival-skill.md), [Swim](../skills/swim-skill.md)
 

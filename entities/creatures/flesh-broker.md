@@ -3,7 +3,7 @@ title: "Flesh Broker"
 slug: flesh-broker
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [bc]
 tags: [creature, outlaws-and-renegades, line-bc]
 sources:
@@ -20,7 +20,7 @@ sources:
 |---|---|---|---|---|---|---|---|---|
 | 35 | 26 | 40 | 33 (3) | 42 | 48 | 32 | 38 | 56 |
 
-**Infamy:** 25
+**[Infamy](../rules/infamy.md#infamy-bc):** 25
 
 **Movement:** 4/8/12/24
 

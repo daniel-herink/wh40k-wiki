@@ -3,7 +3,7 @@ title: "Lightning Cannon"
 slug: lightning-cannon
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -29,6 +29,6 @@ _Source: RT Into the Storm, p. 120_
 
 ### Rogue Trader – The Fringe is Yours (fan)
 
-This baroque and ancient cannon fires an ionized lasbeam, reminiscent of lightning bolts, that carries a phased discharge of electromagnetic force that rips apart armor and flesh. Tesla: If this weapon scores Righteous Fury, or kills or otherwise incapacitates a target, lightning arcs to an additional, randomly determined target within 5m of the first, scoring an additional hit against that target. This extra hit has the potential to score further “extra” hits in the same manner. No attack roll is needed for these additional hits, which are applied to the target’s Body location.
+This baroque and ancient cannon fires an ionized lasbeam, reminiscent of lightning bolts, that carries a phased discharge of electromagnetic force that rips apart armor and flesh. Tesla: If this weapon scores [Righteous Fury](../rules/attacks.md#righteous-fury-rt), or kills or otherwise incapacitates a target, lightning arcs to an additional, randomly determined target within 5m of the first, scoring an additional hit against that target. This extra hit has the potential to score further “extra” hits in the same manner. No attack roll is needed for these additional hits, which are applied to the target’s Body location.
 
 _Source: RT The Fringe is Yours, p. 98 (fan)_

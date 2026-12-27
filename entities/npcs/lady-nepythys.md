@@ -3,7 +3,7 @@ title: "Lady Nepythys"
 slug: lady-nepythys
 type: npc
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [bc]
 tags: [npc, heretics-and-cultists, line-bc]
 sources:
@@ -21,7 +21,7 @@ sources:
 |---|---|---|---|---|---|---|---|---|
 | 42 | 52 | 40 | 30 | 55 | 57 | 64 | 70 | 81 |
 
-**Infamy:** 80
+**[Infamy](../rules/infamy.md#infamy-bc):** 80
 
 **Movement:** 5/10/15/30
 

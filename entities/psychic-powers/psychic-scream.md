@@ -74,7 +74,7 @@ _Source: BC Core Rulebook, p. 225_
 
 ## Errata and FAQ
 
-Psychic Scream (page 164): Change the description of this power to the following: “By focusing all of his will behind one massive psychic scream, the psyker can injure or stun an opponent out to a range of 5m x Psy Rating. If the psyker succeeds on his Focus Power Test, he deals 1d10 Impact Damage +1 additional Damage per point of effective Psy Rating. This attack ignores Armour. The target must pass a Toughness Test with a penalty equal to 5 x the psyker’s effective Psy Rating, or be Stunned for one Round, plus a number of additional Rounds equal to his Degrees of Failure.”
+Psychic Scream (page 164): Change the description of this power to the following: “By focusing all of his will behind one massive psychic scream, the psyker can injure or stun an opponent out to a range of 5m x Psy Rating. If the psyker succeeds on his Focus Power Test, he deals 1d10 Impact Damage +1 additional Damage per point of effective Psy Rating. This attack ignores Armour. The target must pass a Toughness Test with a penalty equal to 5 x the psyker’s effective Psy Rating, or be [Stunned](../rules/injury-and-healing.md) for one Round, plus a number of additional Rounds equal to his Degrees of Failure.”
 
 _Source: RT Living Errata v1.4, p. 5_
 

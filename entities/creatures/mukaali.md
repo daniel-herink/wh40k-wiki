@@ -3,7 +3,7 @@ title: "Mukaali"
 slug: mukaali
 type: creature
 created: 2026-12-24
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [rt, ow]
 tags: [creature, beasts-and-monsters, line-rt, line-ow]
 sources:
@@ -55,7 +55,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 #### Special rules
 
-**†Desert Dweller:** Mukaali are supremely adapted to desert conditions, and can last for great periods without water or food. The beast only takes one level of Fatigue for every five levels accumulated due to dehydration or starvation, but take twice as many against the effects of extreme cold.
+**†Desert Dweller:** Mukaali are supremely adapted to desert conditions, and can last for great periods without water or food. The beast only takes one level of [Fatigue](../rules/injury-and-healing.md) for every five levels accumulated due to dehydration or starvation, but take twice as many against the effects of extreme cold.
 
 **††Pacifist:** The creature has no temperament for attack, and only defends itself in combat. When not under a rider’s control, it always attempts to flee an area where fighting is underway or there are clear dangers.
 
@@ -127,7 +127,7 @@ Mukaali are hardy desert animals, native to the world of Goru-Prime. These anima
 
 #### Mounted
 
-The Rough Riders of the Tallarn 35th are mounted on Mukaali, beasts that are well-adapted to Hervara’s inhospitable environment. Tallarn Rough Riders are accomplished riders, and have worked with the same Mukaali for years (a necessity, due to the difficulties of resupplying), beast and rider becoming well attuned to one another. As such, controlling their mounts requires no special Skill Tests or Actions, and the Mukaali’s Bestial Trait is ignored if it has a rider. In effect, this means that mounted Rough Riders use the Movement rate of their mount when taking Movement Actions. Because Mukaali are such enormous riding beasts, Ranged attacks against a mounted Rough Rider gain a +20 due to the Mukaali’s Size, but strike the Mukaali unless the attacker makes the Called Shot Action. In melee combat, an opponent can choose to attack either the Rough Rider or his Mukaali without penalty. A mounted Rough Rider gains a +10 to Weapon Skill Tests when attacking unmounted foes.
+The Rough Riders of the Tallarn 35th are mounted on Mukaali, beasts that are well-adapted to Hervara’s inhospitable environment. Tallarn Rough Riders are accomplished riders, and have worked with the same Mukaali for years (a necessity, due to the difficulties of resupplying), beast and rider becoming well attuned to one another. As such, controlling their mounts requires no special Skill Tests or Actions, and the Mukaali’s Bestial Trait is ignored if it has a rider. In effect, this means that mounted Rough Riders use the Movement rate of their mount when taking Movement Actions. Because Mukaali are such enormous riding beasts, Ranged attacks against a mounted Rough Rider gain a +20 due to the Mukaali’s Size, but strike the Mukaali unless the attacker makes the [Called Shot](../rules/combat-actions.md) Action. In melee combat, an opponent can choose to attack either the Rough Rider or his Mukaali without penalty. A mounted Rough Rider gains a +10 to Weapon Skill Tests when attacking unmounted foes.
 
 _Source: OW Final Testament, p. 133_
 

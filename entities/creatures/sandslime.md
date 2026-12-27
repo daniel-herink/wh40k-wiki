@@ -3,7 +3,7 @@ title: "Sandslime"
 slug: sandslime
 type: creature
 created: 2026-12-24
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [rt]
 tags: [creature, yuvath, line-rt]
 sources:
@@ -45,7 +45,7 @@ sources:
 
 **†Amorphous:** The creature exists as a foul, ooze-like mass. It can alter its Size one step in either direction as a Free Action, although it cannot change more than one step from the base, and doing so does not change its Movement.
 
-**††Sandslime Toxins:** Any individual struck by the Sandslime must make an immediate Difficult (–10) Toughness Test. Those who fail suffer an immediate 1d10 Wounds, ignoring Armour and Toughness Bonus. Characters who suffer wounds from the toxin must then pass a Challenging (+0) Willpower Test. Characters who fail this Test begin to transform into a Sandslime over the course of the next forty-eight hours. This can be averted with a dose of De-Tox or similar medical attention, but for every nine hours that passes before it is administered, the character loses a limb as it transforms into a Sandslime. If the character suffers more than four Degrees of Failure on the Willpower Test, the transformation is immediate; there is no opportunity for treatment. The character may burn a Fate Point to avoid this “death” in the usual manner.
+**††Sandslime Toxins:** Any individual struck by the Sandslime must make an immediate Difficult (–10) Toughness Test. Those who fail suffer an immediate 1d10 Wounds, ignoring Armour and Toughness Bonus. Characters who suffer wounds from the toxin must then pass a Challenging (+0) Willpower Test. Characters who fail this Test begin to transform into a Sandslime over the course of the next forty-eight hours. This can be averted with a dose of De-Tox or similar medical attention, but for every nine hours that passes before it is administered, the character loses a limb as it transforms into a Sandslime. If the character suffers more than four Degrees of Failure on the Willpower Test, the transformation is immediate; there is no opportunity for treatment. The character may burn a [Fate Point](../rules/fate-points.md#using-fate-points-rt) to avoid this “death” in the usual manner.
 
 _Source: RT The Koronus Bestiary, p. 114_
 

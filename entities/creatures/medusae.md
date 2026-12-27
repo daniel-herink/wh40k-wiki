@@ -3,7 +3,7 @@ title: "Medusae"
 slug: medusae
 type: creature
 created: 2026-12-24
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [rt, ow]
 tags: [creature, dark-eldar, line-rt, line-ow]
 sources:
@@ -55,7 +55,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 #### Special rules
 
-**†Medusae Eyeburst:** When hosted, a Medusae can make a ranged attack by staring into the eyes of an opponent. The Medusae and the target make an Opposed Willpower Test; if the target wins, then nothing happens, but if the Medusae wins, then the target is Stunned for each Degree of Success (to a minimum of one) as they emotionally vomit forth overwhelming agony and grief.
+**†Medusae Eyeburst:** When hosted, a Medusae can make a ranged attack by staring into the eyes of an opponent. The Medusae and the target make an Opposed Willpower Test; if the target wins, then nothing happens, but if the Medusae wins, then the target is [Stunned](../rules/injury-and-healing.md) for each Degree of Success (to a minimum of one) as they emotionally vomit forth overwhelming agony and grief.
 
 **Parasitic Attachment:** If the Medusae is able to make an undefended attack on a target due to Surprise or for other reasons, then the Medusae may instead attach itself to the target. The intended host must make a Difficult (–10) Toughness Test. If he succeeds the Medusae was not able to attach to the target; if he fails then the Medusae has attached itself and now the target is under its control.
 

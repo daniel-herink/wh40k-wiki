@@ -3,7 +3,7 @@ title: "Hormagaunt"
 slug: hormagaunt
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dw]
 tags: [creature, tyranids, line-dw]
 sources:
@@ -40,7 +40,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Talents:** [Leap Up](../talents/leap-up.md), [Swift Attack](../talents/swift-attack.md)
 
-**Traits:** [Dark Sight](../traits/dark-sight.md), [Natural Armour](../traits/natural-armour.md) (Chitinous Carapace), [Improved Natural Weapons](../traits/improved-natural-weapons.md) (Scything Talons), [Instinctive Behaviour](../traits/instinctive-behaviour.md) (Feed), [Tyranid](../traits/tyranid.md), [Overwhelming](../traits/overwhelming.md) (Horde), [Unnatural Speed](../traits/unnatural-speed.md)
+**Traits:** [Dark Sight](../traits/dark-sight.md), [Natural Armour](../traits/natural-armour.md) (Chitinous Carapace), [Improved Natural Weapons](../traits/improved-natural-weapons.md) (Scything Talons), [Instinctive Behaviour](../traits/instinctive-behaviour.md) (Feed), [Tyranid](../traits/tyranid.md), [Overwhelming](../traits/overwhelming.md) ([Horde](../rules/hordes.md#hordes-dw)), [Unnatural Speed](../traits/unnatural-speed.md)
 
 **Armour:** Chitinous Carapace (Arms 3, Head 3, Body 3, Legs 3, Horde 3)
 

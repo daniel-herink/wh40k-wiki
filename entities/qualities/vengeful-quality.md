@@ -3,7 +3,7 @@ title: "Vengeful"
 slug: vengeful-quality
 type: quality
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dh2]
 tags: [quality, weapon-quality, line-dh2]
 sources:
@@ -22,6 +22,6 @@ Quality of: weapons.
 
 ## Rules text
 
-These weapons seemingly embody the Emperor’s wrath, and eagerly strike down any who would stand against His servants. When attacking with this weapon, the attacker triggers Righteous Fury (see page 227) on any damage die result with a value of X or higher (before any modifiers are applied).
+These weapons seemingly embody the Emperor’s wrath, and eagerly strike down any who would stand against His servants. When attacking with this weapon, the attacker triggers [Righteous Fury](../rules/attacks.md#righteous-fury-dh2) (see page 227) on any damage die result with a value of X or higher (before any modifiers are applied).
 
 _Source: DH2 Core Rulebook, p. 151_

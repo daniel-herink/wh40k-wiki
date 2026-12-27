@@ -3,7 +3,7 @@ title: "Fringe Survivor"
 slug: fringe-survivor
 type: origin-path
 created: 2026-12-24
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [rt]
 tags: [origin-path, birthright, line-rt]
 sources:
@@ -27,7 +27,7 @@ Pick one of these options and pay its cost from your starting experience.
 
 **Cost:** 300 xp
 
-**Effect:** Gain +3 Toughness or +3 Perception. Additionally, gain the [Survival](../skills/survival-skill.md) (Int) Skill as a Trained Skill. Also, gain 1 additional Fate Point and 1d5+1 Insanity points.
+**Effect:** Gain +3 Toughness or +3 Perception. Additionally, gain the [Survival](../skills/survival-skill.md) (Int) Skill as a Trained Skill. Also, gain 1 additional [Fate Point](../rules/fate-points.md#using-fate-points-rt) and 1d5+1 Insanity points.
 
 There are those who, for whatever reason, move about from place to place, never staying in one spot for very long. Some are nomadic families and tribes who move about their world’s continents following herds or other resources. Some are miners or merchants who go about plying their trade or wares. There are others who not only move about across the land, but also go from system to system—and beyond! Whatever background your family has, this is the life you were born into. Your life is that of a nomadic wanderer, with little permanence. But you do have skills and honed instincts that keep you alive in the most hostile of climates. You are alert for danger and know how to survive in the galaxy’s myriad wildernesses. However, you have also witnessed many horrors of this galaxy through you travels as there are places in this universe that man was not meant to go. The nightmares still haunt you to this day.
 

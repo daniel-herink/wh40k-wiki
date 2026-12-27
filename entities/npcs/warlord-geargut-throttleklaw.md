@@ -3,7 +3,7 @@ title: "Warlord Geargut ThrottleKlaw"
 slug: warlord-geargut-throttleklaw
 type: npc
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dw]
 tags: [npc, orks, line-dw]
 sources:
@@ -48,7 +48,7 @@ sources:
 
 **Mega Armour:** Mega Armour provides the wearer with the Auto-Stabilised Trait.
 
-**I’z Da Greenest!:** ThrottleKlaw may use the [Intimidate](../skills/intimidate-skill.md) Skill in place of the [Command](../skills/command-skill.md) Skill when interacting with other greenskins. In addition, as a Standard Action, ThrottleKlaw may bellow commands and threaten extreme violence to a single greenskin Horde within 10m, requiring a Challenging (+0) Intimidate Test. If successful, that Horde immediately recovers 1d10 Magnitude, +2 for every Degree of Success.
+**I’z Da Greenest!:** ThrottleKlaw may use the [Intimidate](../skills/intimidate-skill.md) Skill in place of the [Command](../skills/command-skill.md) Skill when interacting with other greenskins. In addition, as a Standard Action, ThrottleKlaw may bellow commands and threaten extreme violence to a single greenskin [Horde](../rules/hordes.md#hordes-dw) within 10m, requiring a Challenging (+0) Intimidate Test. If successful, that Horde immediately recovers 1d10 Magnitude, +2 for every Degree of Success.
 
 _Source: DW Ark of Lost Souls, p. 144_
 

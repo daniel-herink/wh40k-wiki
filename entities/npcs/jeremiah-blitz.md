@@ -3,7 +3,7 @@ title: "Jeremiah Blitz"
 slug: jeremiah-blitz
 type: npc
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [rt]
 tags: [npc, people-of-the-imperium, line-rt]
 sources:
@@ -38,7 +38,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Wounds:** 25
 
-**Profit Factor:** 38
+**[Profit Factor](../rules/profit-factor-and-acquisition.md#profit-factor-rt):** 38
 
 **Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Charm](../skills/charm-skill.md) (Fel) +20, [Barter](../skills/barter-skill.md) (Fel) +10, [Command](../skills/command-skill.md) (Fel) +10, [Commerce](../skills/commerce-skill.md) (Fel), [Common Lore](../skills/common-lore-skill.md) (Imperium, Underworld, Merchant) (Int), [Deceive](../skills/deceive-skill.md) (Fel), [Dodge](../skills/dodge-skill.md) (Ag) +20, [Evaluate](../skills/evaluate-skill.md) (Int) +10, [Inquiry](../skills/inquiry-skill.md) (Fel), [Intimidate](../skills/intimidate-skill.md) (Fel), [Navigation](../skills/navigation-skill.md) (Stellar, Surface) (Int) +10, [Pilot](../skills/pilot-skill.md) (Flyers, Space Craft) (Ag) +20, [Tech-Use](../skills/tech-use-skill.md) (Int), [Speak Language](../skills/speak-language-skill.md) (Low Gothic) (Int)
 
@@ -84,7 +84,7 @@ _Source: RT Lure of the Expanse, p. 125, 27_
 
 **Wounds:** 26
 
-**Fate Points:** 2
+**[Fate Points](../rules/fate-points.md#using-fate-points-rt):** 2
 
 **Profit Factor:** 32
 

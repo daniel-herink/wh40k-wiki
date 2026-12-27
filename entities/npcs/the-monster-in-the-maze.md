@@ -3,7 +3,7 @@ title: "The Monster in the Maze"
 slug: the-monster-in-the-maze
 type: npc
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [rt]
 tags: [npc, beasts-and-monsters, line-rt]
 sources:
@@ -38,7 +38,7 @@ sources:
 
 ### Special rules
 
-**Shardheart:** Protruding from the centre of the Monster’s chest is the darkly pulsating halo artefact that [Overseer Leerus](../npcs/overseer-leerus.md) plunged into Stahk’s heart, thus creating the beast that is the Monster in the Maze. Any attack that causes Critical Damage to the Monster’s Body has a 20% chance of hitting and instantly destroying the shard (in addition to any other Critical Effect rolled). Alternatively, an Explorer can target the shard with a called shot. Should this happen, the Halo Artefact is instantly destroyed, and the Monster loses the Regeneration, From Beyond and Warp Weapon Traits. In order to notice the shard in the heat of combat an Explorer must pass an Very Hard (-30) [Awareness](../skills/awareness-skill.md) Test. Having passed this, a successful Challenging (+0) [Logic](../skills/logic-skill.md) Test will reveal that destroying the shard would be a good idea.
+**Shardheart:** Protruding from the centre of the Monster’s chest is the darkly pulsating halo artefact that [Overseer Leerus](../npcs/overseer-leerus.md) plunged into Stahk’s heart, thus creating the beast that is the Monster in the Maze. Any attack that causes [Critical Damage](../rules/critical-damage.md) to the Monster’s Body has a 20% chance of hitting and instantly destroying the shard (in addition to any other Critical Effect rolled). Alternatively, an Explorer can target the shard with a called shot. Should this happen, the Halo Artefact is instantly destroyed, and the Monster loses the Regeneration, From Beyond and Warp Weapon Traits. In order to notice the shard in the heat of combat an Explorer must pass an Very Hard (-30) [Awareness](../skills/awareness-skill.md) Test. Having passed this, a successful Challenging (+0) [Logic](../skills/logic-skill.md) Test will reveal that destroying the shard would be a good idea.
 
 _Source: RT Edge of the Abyss, p. 144_
 

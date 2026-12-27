@@ -3,7 +3,7 @@ title: "Archimedes Noxt"
 slug: archimedes-noxt
 type: npc
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dh1]
 tags: [npc, mutants, line-dh1]
 sources:
@@ -60,7 +60,7 @@ _Includes Strength Bonus._
 
 **Patchwork Flesh:** Depending on the suitability and appearance of the body parts he has recently absorbed, Noxt may cause Fear 1 ( Disturbing) at the GM’s discretion. Note this should only be where his appearance is beyond grotesque, or when large portions of flesh are dying off in chunks.
 
-**New Flesh for Old:** Noxt’s special mutation grants him the Regeneration trait. Also, should he suffer Critical Damage that effectively removes or ruins a body part, he can replace the damaged/missing part with a new one should he be able to secure it (i.e., rip it away from another living being). It takes 1d5 rounds for the new flesh to meld with his body.
+**New Flesh for Old:** Noxt’s special mutation grants him the Regeneration trait. Also, should he suffer [Critical Damage](../rules/critical-damage.md) that effectively removes or ruins a body part, he can replace the damaged/missing part with a new one should he be able to secure it (i.e., rip it away from another living being). It takes 1d5 rounds for the new flesh to meld with his body.
 
 _Source: DH1 Creatures Anathema, p. 9_
 

@@ -3,7 +3,7 @@ title: "Crimson Exemplar (OW)"
 slug: crimson-exemplar-ow
 type: ow-speciality
 created: 2026-12-24
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [ow]
 tags: [speciality, advanced, line-ow]
 sources:
@@ -37,7 +37,7 @@ The Crimson Exemplar may purchase the following Advances to enhance his own abil
 
 **Cost:** 300 xp
 
-The Crimson Guard are known for their extensive augmentations and the powerful integrated weapons that draw energy from their bodies. When a Crimson Exemplar buys this Advance, he chooses one of his Basic or Melee weapons to become an integrated weapon. That weapon is now built into his body (grafted to one of his limbs, mounted on a mechanical appendage, or otherwise attached), and can only be removed with a Hard (–20) [Tech-Use](../skills/tech-use-skill.md) Test. If the weapon required ammunition, it draws its power from the Crimson Exemplar’s potentia coil and no longer requires fresh ammunition when reloaded, but the Crimson Exemplar gains 1 level of Fatigue every time he reloads it. The Crimson Exemplar may select this Advance a number of times equal to his Toughness Bonus.
+The Crimson Guard are known for their extensive augmentations and the powerful integrated weapons that draw energy from their bodies. When a Crimson Exemplar buys this Advance, he chooses one of his Basic or Melee weapons to become an integrated weapon. That weapon is now built into his body (grafted to one of his limbs, mounted on a mechanical appendage, or otherwise attached), and can only be removed with a Hard (–20) [Tech-Use](../skills/tech-use-skill.md) Test. If the weapon required ammunition, it draws its power from the Crimson Exemplar’s potentia coil and no longer requires fresh ammunition when reloaded, but the Crimson Exemplar gains 1 level of [Fatigue](../rules/injury-and-healing.md#fatigue-ow) every time he reloads it. The Crimson Exemplar may select this Advance a number of times equal to his Toughness Bonus.
 
 ### Target Lock
 

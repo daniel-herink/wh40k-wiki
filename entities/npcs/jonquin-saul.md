@@ -3,7 +3,7 @@ title: "Jonquin Saul"
 slug: jonquin-saul
 type: npc
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [rt]
 tags: [npc, people-of-the-imperium, line-rt]
 sources:
@@ -25,9 +25,9 @@ sources:
 
 **Wounds:** 20
 
-**Fate Points:** 2
+**[Fate Points](../rules/fate-points.md#using-fate-points-rt):** 2
 
-**Profit Factor:** 93
+**[Profit Factor](../rules/profit-factor-and-acquisition.md#profit-factor-rt):** 93
 
 **Skills:** [Awareness](../skills/awareness-skill.md), [Barter](../skills/barter-skill.md) +20, [Blather](../skills/blather-skill.md) +10, [Carouse](../skills/carouse-skill.md), [Charm](../skills/charm-skill.md) +20, [Ciphers](../skills/ciphers-skill.md) (Rogue Trader), [Command](../skills/command-skill.md) +10, [Commerce](../skills/commerce-skill.md) +20, [Common Lore](../skills/common-lore-skill.md) (Adeptus Astra Telepathica, Adeptus Mechanicus, Imperium, Imperial Navy, Koronus Expanse, Rogue Traders) +20, [Concealment](../skills/concealment-skill.md), [Deceive](../skills/deceive-skill.md) +10, [Dodge](../skills/dodge-skill.md), [Evaluate](../skills/evaluate-skill.md) +20, [Forbidden Lore](../skills/forbidden-lore-skill.md) (Archaeotech, Pirates, The Warp), [Inquiry](../skills/inquiry-skill.md) +10, [Literacy](../skills/literacy-skill.md), [Pilot](../skills/pilot-skill.md) (Space Craft), [Scholastic Lore](../skills/scholastic-lore-skill.md) (Astromancy, Bureaucracy, Heraldry, Imperial Warrants, Imperial Creed, Legend, Philosophy) +20, [Scrutiny](../skills/scrutiny-skill.md) +20, [Secret Tongue](../skills/secret-tongue-skill.md) (Rogue Trader, Underdeck), [Speak Language](../skills/speak-language-skill.md) (High Gothic, Low Gothic, Trader’s Cant), [Tech Use](../skills/tech-use-skill.md), [Trade](../skills/trade-skill.md) (Voidfarer)
 
@@ -44,7 +44,7 @@ sources:
 
 ### Special rules
 
-**Mercantile Genius:** Saul is a master of trade and commerce, and few are his equal. Wherever he is, he negotiates the best possible deals for his dynasty, effectively commanding a location’s resources. If Saul is in a star system, all [Rogue Traders](../creatures/rogue-trader.md) in that system (including the Explorers) count their Profit Factor as halved for the purposes of making Acquisition Tests or Influence Tests. (This does not actually halve their Profit Factor). If they choose to deal directly with Saul, their Profit Factor suffers a –10 penalty, instead of being halved.
+**Mercantile Genius:** Saul is a master of trade and commerce, and few are his equal. Wherever he is, he negotiates the best possible deals for his dynasty, effectively commanding a location’s resources. If Saul is in a star system, all [Rogue Traders](../creatures/rogue-trader.md) in that system (including the Explorers) count their Profit Factor as halved for the purposes of making [Acquisition Tests](../rules/profit-factor-and-acquisition.md#acquisition-tests-rt) or Influence Tests. (This does not actually halve their Profit Factor). If they choose to deal directly with Saul, their Profit Factor suffers a –10 penalty, instead of being halved.
 
 _Source: RT Edge of the Abyss, p. 109_
 

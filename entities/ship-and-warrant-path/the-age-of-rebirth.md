@@ -3,7 +3,7 @@ title: "The Age of Rebirth"
 slug: the-age-of-rebirth
 type: ship-path
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-27
 lines: [rt]
 tags: [ship-and-warrant-path, warrant-age, line-rt]
 sources:
@@ -18,7 +18,7 @@ sources:
 ## Effect
 
 - **Ship Points:** 12
-- **Profit Factor:** 10
+- **[Profit Factor](../rules/profit-factor-and-acquisition.md#profit-factor-rt):** 10
 - **Special:** One Archeotech component may be purchased.
 
 ## Background

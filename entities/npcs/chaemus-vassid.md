@@ -3,7 +3,7 @@ title: "Ch\u00e6mus Vassid"
 slug: chaemus-vassid
 type: npc
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [bc]
 tags: [npc, heretics-and-cultists, line-bc]
 sources:
@@ -21,7 +21,7 @@ sources:
 |---|---|---|---|---|---|---|---|---|
 | 50 | 50 | 42 (8) | 42 (8) | 30 | 35 | 43 | 36 | 35 |
 
-**Infamy:** 38
+**[Infamy](../rules/infamy.md#infamy-bc):** 38
 
 **Movement:** 3/6/9/18
 

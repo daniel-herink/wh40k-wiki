@@ -3,7 +3,7 @@ title: "The Meritech Wars"
 slug: the-meritech-wars
 type: ship-path
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-27
 lines: [rt]
 tags: [ship-and-warrant-path, sanction, line-rt]
 sources:
@@ -19,7 +19,7 @@ sources:
 ## Effect
 
 - **Ship Points:** 8
-- **Profit Factor:** 6
+- **[Profit Factor](../rules/profit-factor-and-acquisition.md#profit-factor-rt):** 6
 
 ## Background
 

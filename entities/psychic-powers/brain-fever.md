@@ -3,7 +3,7 @@ title: "Brain Fever"
 slug: brain-fever
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-27
 lines: [bc]
 tags: [psychic-power, nurgle-powers, line-bc]
 sources:
@@ -31,7 +31,7 @@ Discipline: [Nurgle Powers](../psychic-disciplines/nurgle-powers.md)
 
 A rapidly progressing fever takes the target of this power, rendering him unable to think and slow to respond. Affected warriors find it difficult to stand defiant in the face of battle and struggle to take in war’s chaotic events. Psykers suffering the Brain Fever battle to draw on even the most basic unholy powers of the Dark Gods. This tool indirectly but sufficiently turns the tide of battle when cunningly applied to strategic targets.
 
-The target of this power suffers a level of Fatigue and must make a Challenging (+0) Willpower Test as a Free Action whenever attempting to perform a Reaction or an Action with the Concentration Subtype. If the target succeeds on this Test, he may perform the Action normally. If he fails, he loses the Action entirely. However, he may spend any other Actions he chooses as long as he has any left to spend for that round. Additionally, whenever the target fails a Willpower Test, he suffers a level of Fatigue. Brain Fever lasts for a number of rounds equal to the Heretic’s Psy Rating.
+The target of this power suffers a level of [Fatigue](../rules/injury-and-healing.md#fatigue-bc) and must make a Challenging (+0) Willpower Test as a Free Action whenever attempting to perform a Reaction or an Action with the Concentration Subtype. If the target succeeds on this Test, he may perform the Action normally. If he fails, he loses the Action entirely. However, he may spend any other Actions he chooses as long as he has any left to spend for that round. Additionally, whenever the target fails a Willpower Test, he suffers a level of Fatigue. Brain Fever lasts for a number of rounds equal to the Heretic’s Psy Rating.
 
 Also known as: Thought Burden.
 

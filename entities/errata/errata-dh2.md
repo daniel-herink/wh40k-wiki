@@ -141,9 +141,15 @@ Chimera tank (page 191): The heavy flamer weapon profiles should be replaced wit
 
 Surprise (page 217): Replace the second bullet point with the following: “Carefully constructed ambushes (gained from successful [Stealth](../skills/stealth-skill.md) tests to sneak up on the Acolytes, or other skills that were used to hide attackers from easy view).”
 
+**On:** [Surprise (DH2)](../rules/combat.md)
+
 Fatigue Threshold (page 233): Replace this paragraph with the following “A character’s Fatigue threshold is equal to his Toughness bonus and Willpower bonus added together. If a character’s levels of Fatigue ever exceeds this threshold, the character passes out and is Unconscious for 10–TB minutes. At the end of that time, he awakens with his levels of Fatigue lowered by a number equal to his Toughness bonus. If this result would still exceed his Fatigue Threshold, he awakens instead with his levels of Fatigue equal to a value one less than his Fatigue Threshold. If a character’s Fatigue ever exceeds double the amount of his Fatigue threshold, the character dies.”
 
+**On:** [Fatigue Threshold (DH2)](../rules/injury-and-healing.md)
+
 Sheer Surfaces (page 246): Replace the second sentence with the following “A sheer cliff with overhands and no handholds, an icy crevasse, the walls of buildings, or the massive flying buttresses of a hive city of such technical climbs, and attempting a climb like this requires a Hard (–20) [Athletics](../skills/athletics-skill.md) test.”
+
+**On:** [Sheer Surfaces (DH2)](../rules/movement.md)
 
 Table 7–28: Vehicle Combat Actions (page 252): Replace the Description for the Tactical Manoeuvring entry with “Move Tactical Speed (Half Action) or twice (Full Action).”
 
@@ -154,6 +160,8 @@ Tactical Manoeuvring (page 253): Replace the last sentence with “The operator 
 **On:** [Driving and vehicle combat](../vehicle-rules/driving-and-vehicle-combat.md)
 
 Interactions and Groups Sidebar (page 280): Replace the last paragraph with the following: “The test affects a number of NPCs equal to ten times the Acolyte’s Fellowship bonus. Regardless of which Personality was used to modify the test difficulty, each NPC reacts according to his individual Personality.”
+
+**On:** [Interactions and Groups (DH2)](../rules/interaction.md)
 
 Deathwatch Space Marine Reinforcement Character (page 297): Remove “Heightened Senses” from the talents list.
 
@@ -245,11 +253,15 @@ _Source: DH2 Errata and FAQ v1.2, p. 2–5_
 
 Using Inquisitorial Powers Sidebar (page 5): Replace the first sentence with the following: “The Acolytes might desire to take on covers to help raise their Subtlety.”
 
+**On:** [Gaining Subtlety (DH2)](../rules/influence-and-subtlety.md)
+
 NPC Ferrue Fayne (page 23): Replace the Talents entry with “Bastion of Iron Will, Deceptive, Resistance (Disease, Psychic Powers), Strong Minded”
 
 **On:** [Ferrue Fayne, the Pestifex](../npcs/ferrue-fayne-the-pestifex.md)
 
 Fatigue (GM Screen): Replace this entry with the following “While a Characteristic bonus is less than Fatigue level, it counts as half value and tasks using it take twice as long. When his Fatigue level is higher than TB+WPB, he falls unconscious for 10–TB minutes and revives with Fatigue lessened by his TB. He dies if Fatigue reaches twice his TB+WPB. Each hour of complete rest removes 1 level of Fatigue; after 6 hours all Fatigue is removed.”
+
+**On:** [Fatigue (DH2)](../rules/injury-and-healing.md)
 
 _Source: DH2 Errata and FAQ v1.2, p. 5–5_
 
@@ -459,13 +471,19 @@ _Source: DH2 Errata and FAQ v1.2, p. 7–7_
 
 **Answer:** No. A re-roll cannot be re-rolled, and the second result must always be accepted. Note that a player cannot spend multiple Fate points to re-roll the same test multiple times. He can though can spend a Fate point before rolling to gain a bonus on a test, and if needed spend another to re-roll that test (and even spend a third to gain an extra degree of success on that test, if desired).
 
+**On:** [Using Fate Points (DH2)](../rules/fate-points.md)
+
 **Question:** How are degrees of success calculated in an Opposed test (page 24) when both sides succeed on their test?
 
 **Answer:** The winner of the test uses the degrees of success from his test result as the DoS for the test. However, in special situations as determined by the GM, the DoS could instead be the difference between the two succeeding tests. For example, if one character had 3 DoS and the other 5, then the latter would win the test with 2 DoS.
 
+**On:** [Opposed Tests (DH2)](../rules/tests.md)
+
 **Question:** What is and is not included in the definition of modifiers, which are limited to +/– 60 for any given test?
 
 **Answer:** Modifiers (those bonuses/penalties that are limited to +/– 60 on a given test) are limited, and include everything (including skill training) beyond a character’s base characteristic value. Remember, though, to sum all bonuses and penalties first, and then determine if the final modifier is higher than +60 or lower than –60. So a bonus of +70 can still be useful, if there is penalty of –60 (as you end up with a final modifier of +10).
+
+**On:** [Test Difficulty (DH2)](../rules/tests.md)
 
 **Question:** Would unarmed attacks, natural weapons that could result from mutations, or unpowered high-tech weapons (like a switched off chainsword) benefit from the Feral World The Old Ways bonus (page 32)? What about ranged weapons?
 
@@ -717,6 +735,8 @@ Concerning the Whirlwind of Death talent (page 133):
 
 **Answer:** No. The user can fire in any mode (single shot, semiauto, or full auto burst), and even fire at other targets outside of his own combat.
 
+**On:** [Engaged in Melee (DH2)](../rules/combat-circumstances.md)
+
 **Question:** If a weapon has the [Concussive](../qualities/concussive-quality.md) quality (page 145) and the user’s attack gains the [Concussive](../qualities/concussive-quality.md) quality, do the values from the quality add together?
 
 **Answer:** Yes. For example, if a character had the Hammer Blow talent (giving his attacks the [Concussive](../qualities/concussive-quality.md) [2] quality, and he uses this with a Warhammer (which has the [Concussive](../qualities/concussive-quality.md) [1] quality), then his attack would resolve with the [Concussive](../qualities/concussive-quality.md) (3) quality. Unless stated otherwise, this carries over to other stacking weapon qualities as well.
@@ -750,6 +770,8 @@ Concerning the Whirlwind of Death talent (page 133):
 **Question:** Can a user fire both weapons of a combi-weapon (page 151) at the same time using a single attack action?
 
 **Answer:** No, only one of the weapons in the device can be used per attack action.
+
+**On:** [Using Actions (DH2)](../rules/combat.md)
 
 **Question:** If a character acquires a weapon with modifications already installed (page 162), how is the Availability for the combined item determined?
 
@@ -879,6 +901,8 @@ Concerning the psychic power Scrier’s Gaze (page 204):
 
 **Answer:** No, as the second Aim action negates the effects of the first (the Aim bonus only applies if the next action is an attack). So two Aim Half Actions only results in a +10 bonus. In the same manner, two back to back Aim Full Actions would only result in a +20 bonus on the following attack.
 
+**On:** [Aim (DH2)](../rules/combat-actions.md)
+
 **Question:** If a character makes an Aim action and then uses the Two-Weapon Wielder talent to fire twice, would both hits gain the benefit of the Aim action?
 
 **Answer:** No, only the first test would gain the +10 bonus. Only an attack immediately preceded by the Aim action can ever gain the benefit of the Aim action.
@@ -889,25 +913,37 @@ Concerning the psychic power Scrier’s Gaze (page 204):
 
 **Answer:** Yes, a pistol can be Parried in melee combat. It’s not the defender deflecting the shot so much as he is knocking the weapon away so the shot misses him, though. As an additional note concerning Parrying attacks, any melee weapon can be used with the [Parry](../skills/parry-skill.md) skill, not just swords. As a weapon with the [Balanced](../qualities/balanced-quality.md) quality, swords gain a bonus to making a Parry skill test, but you could try to Parry with an axe, a staff, or even the butt of an autogun for example.
 
+**On:** [Evasion (DH2)](../rules/combat-actions.md)
+
 **Question:** Does the condition set for the Overwatch action (page 223) have to be a movement?
 
 **Answer:** It does not need to be a movement and can indeed be things such as an enemy firing. Note that it is triggered each time the condition is met, so if the condition is an enemy moving into the kill zone, the character will perform his set Overwatch response each time an enemy enters the zone. Depending on the condition, the GM might call for the Overwatching character to succeed on an [Awareness](../skills/awareness-skill.md) test to detect this, such as when an enemy carefully sneaking across the kill zone in heavy fog or darkness.
+
+**On:** [Overwatch (DH2)](../rules/combat-actions.md)
 
 **Question:** What happens to any ammo in the current clip when a weapon is reloaded (page 223)?
 
 **Answer:** Unless the character properly stows away the bullets, old clip, or fuel tank, that ammo is lost along with the stray bullets or discarded clip/tank.
 
+**On:** [Reload (DH2)](../rules/combat-actions.md)
+
 **Question:** When a characteristic is fatigued (page 233), does this also halve the associated characteristic bonus?
 
 **Answer:** Yes, the bonus is also reduced for any purpose it is used. This means fatigued Agility reduces Movement rates, fatigued Strength reduces inflicted damage from most melee weapons, fatigued Toughness reduced damage mitigation, and so on.
+
+**On:** [Fatigue (DH2)](../rules/injury-and-healing.md)
 
 **Question:** What kind of movement (page 245) penalties or benefits should be applied to a character who wishes to stay on the ground but also carefully move forward, such as when advancing slowly under heavy fire?
 
 **Answer:** Apply the Crawler trait and Prone condition to the character while he is moving in this manner.
 
+**On:** [Prone (DH2)](../rules/combat-circumstances.md)
+
 **Question:** Can the damage roll as a result of Fire (page 243) result in Righteous Fury?
 
 **Answer:** Yes. This also applies to Toxic, Force, and other damage unless stated otherwise.
+
+**On:** [Fire (DH2)](../rules/injury-and-healing.md), [Righteous Fury (DH2)](../rules/attacks.md)
 
 _Source: DH2 Errata and FAQ v1.2, p. 7–13_
 

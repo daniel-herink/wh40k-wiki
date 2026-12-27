@@ -3,7 +3,7 @@ title: "Integrated Weapon Expertise"
 slug: integrated-weapon-expertise
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-27
 lines: [ow]
 tags: [talent, line-ow]
 sources:
@@ -22,6 +22,6 @@ sources:
 
 The character has learned to correct for the failings of his mortal flesh through his bond to the unflinching steel and circuitry of his weapons, pushing these systems beyond human limits to make his shots strike home.
 
-Whenever this character succeeds on a Ballistic Skill Test with an Integrated Weapon he may choose to gain 1 Level of Fatigue. If he does so, he scores an additional two Degrees of Success on that Test.
+Whenever this character succeeds on a Ballistic Skill Test with an Integrated Weapon he may choose to gain 1 Level of [Fatigue](../rules/injury-and-healing.md#fatigue-ow). If he does so, he scores an additional two Degrees of Success on that Test.
 
 _Source: OW Shield of Humanity, p. 106_

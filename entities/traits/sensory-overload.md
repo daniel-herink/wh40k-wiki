@@ -3,7 +3,7 @@ title: "Sensory Overload"
 slug: sensory-overload
 type: trait
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-27
 lines: [bc]
 tags: [trait, daemon-engine-trait, line-bc]
 sources:
@@ -26,7 +26,7 @@ Applies to: Daemon Engines.
 
 Foul devices designed to overwhelm the senses of all nearby cover the Daemon Engine’s shell. Strobe lights, dirge casters, and pheromone spouts all act to confound enemy combatants.
 
-The first time during an encounter that a living being moves within 3 metres of the Daemon Engine, it must make a Hard (–20) Perception Test or be Stunned for one Round. This applies to each creature that enters this proximity, but can only trigger once per encounter per target. This is a Daemonic Shield.
+The first time during an encounter that a living being moves within 3 metres of the Daemon Engine, it must make a Hard (–20) Perception Test or be [Stunned](../rules/injury-and-healing.md#stunned-bc) for one Round. This applies to each creature that enters this proximity, but can only trigger once per encounter per target. This is a Daemonic Shield.
 
 _Source: BC Tome of Decay, p. 55_
 

@@ -3,7 +3,7 @@ title: "Blood Boil"
 slug: blood-boil
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dh1, rt, dw, bc]
 tags: [psychic-power, biomancy, ascended-powers, blood-angels-powers, line-dh1, line-rt, line-dw, line-bc]
 sources:
@@ -40,7 +40,7 @@ Discipline: [Biomancy](../psychic-disciplines/biomancy.md), [Ascended Powers](..
 
 ### Dark Heresy (1st ed.): Core Rulebook
 
-With a rhythmic crushing gesture, you tune into an enemy’s body, flexing their heart muscles to accelerate their pulse. This continues until their blood pressure reaches lethal levels. As you continue to exert your will, blood vessels begin to rupture, causing haemorrhaging across the target’s body. Each Round (including the Round in which the power manifests), you may spend a Half Action to make an Opposed Test, pitting your Willpower against your target’s Toughness. If you win the Test, your opponent takes one level of Fatigue plus one level of Fatigue per degree of success, until he collapses unconscious. Each level of Fatigue beyond those that the target can take deals 5 Damage instead. Should Damage equal the target’s Wounds, their heart and brain explodes, showering gore around.
+With a rhythmic crushing gesture, you tune into an enemy’s body, flexing their heart muscles to accelerate their pulse. This continues until their blood pressure reaches lethal levels. As you continue to exert your will, blood vessels begin to rupture, causing haemorrhaging across the target’s body. Each Round (including the Round in which the power manifests), you may spend a Half Action to make an Opposed Test, pitting your Willpower against your target’s Toughness. If you win the Test, your opponent takes one level of [Fatigue](../rules/injury-and-healing.md) plus one level of Fatigue per degree of success, until he collapses unconscious. Each level of Fatigue beyond those that the target can take deals 5 Damage instead. Should Damage equal the target’s Wounds, their heart and brain explodes, showering gore around.
 
 **Overbleed:** For every 5 points by which you exceed the Threshold, you gain a +10 bonus on your Opposed Willpower Tests.
 

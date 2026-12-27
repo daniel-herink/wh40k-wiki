@@ -3,7 +3,7 @@ title: "Termagant"
 slug: termagant
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dw, bc, ow]
 tags: [creature, tyranids, line-dw, line-bc, line-ow]
 sources:
@@ -154,7 +154,7 @@ The Tyranid creature floods the Warp around it with the all-enveloping cloud of 
 
 A Tyranid creature with this Trait is a node from which the controlling and unifying presence of the Hive Mind guides the actions of other Tyranids. The presence of a Synapse Creature in an encounter grants the Fearless Talent to all other Tyranid creatures and also suppresses the effects of the Instinctive Behaviour Trait in those creatures that possess it. This effect extends 20 metres. Tyranid (New Trait)
 
-The creature is a species of Tyranid, the all-consuming alien race ruled by the will of the Hive Mind that links and controls all Tyranids. Tyranids are immune to all of the effects of the following: Pinning, mind-affecting Psychic Powers, Warp-based powers that affect the mind, cold, heat, diseases, and poisons, including the effects of weapons with the [Toxic](../qualities/toxic-quality.md) Quality. Living Ammunition (New Weapon Quality)
+The creature is a species of Tyranid, the all-consuming alien race ruled by the will of the Hive Mind that links and controls all Tyranids. Tyranids are immune to all of the effects of the following: [Pinning](../rules/combat-circumstances.md), mind-affecting Psychic Powers, Warp-based powers that affect the mind, cold, heat, diseases, and poisons, including the effects of weapons with the [Toxic](../qualities/toxic-quality.md) Quality. Living Ammunition (New Weapon Quality)
 
 The ranged weapons of the Tyranids use ammunition that is grown, gestated, or excreted by the creature or weapon. As such, ranged Tyranid weapons do not have a Clip value (it is considered to be infinite) and do not need to be Reloaded. These weapons also never Jam.
 

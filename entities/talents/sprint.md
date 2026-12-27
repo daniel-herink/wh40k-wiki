@@ -33,7 +33,7 @@ sources:
 
 ## Rules text
 
-You are able to put on a burst of speed to get out of—or into—trouble fast. When taking the Full Move action, you may move an extra number of metres equal to your Agility Bonus. When taking the Run action, you may double your Movement for one Round. If you use this Talent two turns in a row, you gain one level of Fatigue.
+You are able to put on a burst of speed to get out of—or into—trouble fast. When taking the Full Move action, you may move an extra number of metres equal to your Agility Bonus. When taking the Run action, you may double your Movement for one Round. If you use this Talent two turns in a row, you gain one level of [Fatigue](../rules/injury-and-healing.md).
 
 _Source: DH1 Core Rulebook, p. 122_
 

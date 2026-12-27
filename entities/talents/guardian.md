@@ -3,7 +3,7 @@ title: "Guardian"
 slug: guardian
 type: talent
 created: 2026-12-22
-updated: 2026-12-24
+updated: 2026-12-27
 lines: [dh1, rt, ow]
 tags: [talent, line-dh1, line-rt, line-ow]
 sources:
@@ -34,6 +34,6 @@ Same text in: RT Core Rulebook, p. 100.
 
 Some guardsmen develop an almost fanatical sense of loyalty to their officers or squad mates, and are even willing to trade their own lives to protect others.
 
-As a Reaction, this character may spend a Fate Point and expend all of his Actions for the next Round to switch places with an ally within 2 metres, so long as there is no physical obstruction to prevent it. The character becomes the target of any attacks previously targeting the ally.
+As a Reaction, this character may spend a [Fate Point](../rules/fate-points.md) and expend all of his Actions for the next Round to switch places with an ally within 2 metres, so long as there is no physical obstruction to prevent it. The character becomes the target of any attacks previously targeting the ally.
 
 _Source: OW Hammer of the Emperor, p. 100_

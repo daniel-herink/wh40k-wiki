@@ -3,7 +3,7 @@ title: "Novamarines Solo and Squad Mode Abilities (DW)"
 slug: novamarines-solo-and-squad-mode-abilities-dw
 type: mode-abilities
 created: 2026-12-23
-updated: 2026-12-24
+updated: 2026-12-27
 lines: [dw]
 tags: [solo-mode, squad-mode, chapter, line-dw]
 sources:
@@ -39,7 +39,7 @@ _Source: DW Honour the Chapter, p. 81_
 
 ### Weak Spot
 
-Novamarines can use their extensive knowledge of foes to predict weak spots in their armour or venerable places on their hides. This information comes in handy when facing foes for the first time with little or no actual experience in combat against them and only instinct and training to guide the way. The Battle-Brother and members of his squad within Support Range of him increase the bonus for Ganging Up by +10 and decrease the penalty for Called Shots by –10. In addition, Critical Damage inflicted by the Battle-Brother when making a Called Shot is increased by +2 after all other factors. If the Battle-Brother makes a Called Shot while Ganging Up on a foe he will receive both the bonus to his Weapon Skill and a reduction in the Called Shot penalty.
+Novamarines can use their extensive knowledge of foes to predict weak spots in their armour or venerable places on their hides. This information comes in handy when facing foes for the first time with little or no actual experience in combat against them and only instinct and training to guide the way. The Battle-Brother and members of his squad within Support Range of him increase the bonus for Ganging Up by +10 and decrease the penalty for Called Shots by –10. In addition, [Critical Damage](../rules/critical-damage.md) inflicted by the Battle-Brother when making a [Called Shot](../rules/combat-actions.md#combat-actions-table-dw) is increased by +2 after all other factors. If the Battle-Brother makes a Called Shot while Ganging Up on a foe he will receive both the bonus to his Weapon Skill and a reduction in the Called Shot penalty.
 
 **Improvement:** At Rank 4 the Battle-Brother suffers no penalty when making Called Shots. At Rank 7 the Battle-Brother increases the bonus Critical Damage from a called shot to +3.
 

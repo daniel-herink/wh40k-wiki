@@ -3,7 +3,7 @@ title: "Of Extensive Means"
 slug: of-extensive-means
 type: origin-path
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-27
 lines: [rt]
 tags: [origin-path, lineage, line-rt]
 sources:
@@ -35,7 +35,7 @@ A place in the politics of entire sectors of Imperial Space is the legacy you ha
 
 **Cost:** 300 xp
 
-**Effect:** Increase starting Profit Factor by 2.
+**Effect:** Increase starting [Profit Factor](../rules/profit-factor-and-acquisition.md#profit-factor-rt) by 2.
 
 Your inheritance was huge. The wealth afforded to the lesser scions of your family was still more than sufficient to eclipse the entire estates of many lesser families. As the one who claimed the ultimate prize, your wealth is greater still, bringing with it the means to do a great many things that those of less grand circumstances might never dream of. Any desire you have now is within your grasp, for there are few doors that sufficient money cannot open eventually.
 

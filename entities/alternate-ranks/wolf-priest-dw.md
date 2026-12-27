@@ -3,7 +3,7 @@ title: "Wolf Priest (DW)"
 slug: wolf-priest-dw
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dw]
 tags: [advanced-speciality, line-dw]
 sources:
@@ -31,7 +31,7 @@ Wolf Priests gain a Crozius Arcanum, a Wolf Skull Helm, a Wolf Amulet and a Fang
 
 ## Wolf priest special ability: morkai’s chosen
 
-Wolf Priests are a fearsome sight on the battlefield, clad in black and bone and the fur of beasts and leading his brethren from the front, his grim example spurring other Space Wolves to action. However, their duty is not merely to lead with snarled oaths and ferocious charges; their role is a solemn one as well, for it is their task to gather the gene-seed of the fallen and administer the final rites upon the dying. A Wolf Priest sees all facets of a Space Wolf ’s life, from their earliest days as young aspirants, to their violent lives within the Chapter, to their final breath and the legacy they leave behind. A Wolf Priest is trained in the [Medicae](../skills/medicae-skill.md) Skill, and gains the Fearless, Hatred (choose one) and Litany of Hate Talents. In addition, his presence grants a bonus point of Cohesion to the Kill-Team. Finally, if the Wolf Priest is chosen as Squad Leader, he may perform a special Oath, the Oath of War.
+Wolf Priests are a fearsome sight on the battlefield, clad in black and bone and the fur of beasts and leading his brethren from the front, his grim example spurring other Space Wolves to action. However, their duty is not merely to lead with snarled oaths and ferocious charges; their role is a solemn one as well, for it is their task to gather the gene-seed of the fallen and administer the final rites upon the dying. A Wolf Priest sees all facets of a Space Wolf ’s life, from their earliest days as young aspirants, to their violent lives within the Chapter, to their final breath and the legacy they leave behind. A Wolf Priest is trained in the [Medicae](../skills/medicae-skill.md) Skill, and gains the Fearless, Hatred (choose one) and Litany of Hate Talents. In addition, his presence grants a bonus point of [Cohesion](../rules/cohesion-and-modes.md#cohesion-dw) to the Kill-Team. Finally, if the Wolf Priest is chosen as Squad Leader, he may perform a special Oath, the Oath of War.
 
 ## Oath of war
 

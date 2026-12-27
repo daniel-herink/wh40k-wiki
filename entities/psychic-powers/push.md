@@ -3,7 +3,7 @@ title: "Push"
 slug: push
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-27
 lines: [dh1]
 tags: [psychic-power, telekinesis, line-dh1]
 sources:
@@ -28,7 +28,7 @@ Discipline: [Telekinesis](../psychic-disciplines/telekinesis.md)
 
 ### Dark Heresy (1st ed.)
 
-You gather a ball of telekinetic energy and direct it against any single target within range. Make an Opposed Test, pitting your Willpower against your target’s Strength. If you beat your opponent, you knock them to the ground. For each degree of success, you also deal one level of Fatigue.
+You gather a ball of telekinetic energy and direct it against any single target within range. Make an Opposed Test, pitting your Willpower against your target’s Strength. If you beat your opponent, you knock them to the ground. For each degree of success, you also deal one level of [Fatigue](../rules/injury-and-healing.md#fatigue-dh1).
 
 **Overbleed:** For every 5 points by which you exceed the power’s Threshold, you may extend the Range by 10 metres or gain a +10 bonus to your Willpower Test.
 

@@ -3,7 +3,7 @@ title: "Vakillar U\u2019riss"
 slug: vakillar-uriss
 type: npc
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dw]
 tags: [npc, dark-eldar, line-dw]
 sources:
@@ -41,9 +41,9 @@ sources:
 
 ### Special rules
 
-**Living Nightmare:** U’riss has twisted her body into a horror of the utmost artistry, each wicked curve or venomous barb optimised for both bloody efficiency and elegant terror. Worse still, her body is her living canvas, dynamic and ever-shifting as she changes and enhances herself to suit her present needs. U’riss may spend a Fate Point to gain the Unnatural Strength (x2), Unnatural Toughness (x2), Unnatural Intelligence (x2), or Unnatural Willpower (x2) Trait, or to increase the level of an existing Unnatural Characteristic Trait from (x2) to (x3). These effects last until the end of the encounter.
+**Living Nightmare:** U’riss has twisted her body into a horror of the utmost artistry, each wicked curve or venomous barb optimised for both bloody efficiency and elegant terror. Worse still, her body is her living canvas, dynamic and ever-shifting as she changes and enhances herself to suit her present needs. U’riss may spend a [Fate Point](../rules/fate-points.md#using-fate-points-dw) to gain the Unnatural Strength (x2), Unnatural Toughness (x2), Unnatural Intelligence (x2), or Unnatural Willpower (x2) Trait, or to increase the level of an existing Unnatural Characteristic Trait from (x2) to (x3). These effects last until the end of the encounter.
 
-**Power of Torment:** The Excrutiatress is not merely a mistress of slaughter and desecration, but an artist; her atrocities are pinnacles of twisted achievement and each one drives her on to greater heights. U’riss gains a temporary Fate Point, which may be spent but not “burnt,” each time she inflicts Critical Damage upon or slays a living foe.
+**Power of Torment:** The Excrutiatress is not merely a mistress of slaughter and desecration, but an artist; her atrocities are pinnacles of twisted achievement and each one drives her on to greater heights. U’riss gains a temporary Fate Point, which may be spent but not “burnt,” each time she inflicts [Critical Damage](../rules/critical-damage.md) upon or slays a living foe.
 
 _Source: DW The Outer Reach, p. 62_
 

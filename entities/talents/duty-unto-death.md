@@ -27,7 +27,7 @@ sources:
 
 ## Rules text
 
-Such is the power of your faith that it can sustain you where mere flesh would fail. You may spend a Fate Point to ignore the effects of injury (including critical hits that do not kill outright), Fatigue and Stunning during an encounter. This Talent does not stop you being injured, and you may still be killed normally. It just allows you to temporarily ignore the effects of your injuries while a particular combat lasts.
+Such is the power of your faith that it can sustain you where mere flesh would fail. You may spend a [Fate Point](../rules/fate-points.md) to ignore the effects of injury (including critical hits that do not kill outright), [Fatigue](../rules/injury-and-healing.md) and Stunning during an encounter. This Talent does not stop you being injured, and you may still be killed normally. It just allows you to temporarily ignore the effects of your injuries while a particular combat lasts.
 
 _Source: DH1 The Inquisitor's Handbook, p. 80_
 

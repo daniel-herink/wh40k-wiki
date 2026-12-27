@@ -3,7 +3,7 @@ title: "Novator Benhamin Nostromo"
 slug: novator-benhamin-nostromo
 type: npc
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dh1]
 tags: [npc, people-of-the-imperium, line-dh1]
 sources:
@@ -53,6 +53,6 @@ Benhamnin Nostromo is an old man. Painfully thin and hunched by his years, his s
 
 It is Nostromo’s curse that he has become bound, body and soul, to the Blind Tesseract and cannot escape its shadow, alive or dead. If he physically leaves the confines of the ice station he slowly fades from existence in a matter of hours and returns there. Likewise, should he die, his body fades and after enduring a few hours of agonizing oblivion, Mara’s dark shadows spit him out whole again.
 
-Warp Eye: All true Navigators posses the warp eye, which manifests most often as a third physical eye (although in some cases trepanation and a shutter implant is needed). The eye is the focus of the Navigator’s gift and psychic potential. The warp eye acts as a Psy-Focus (see page 151 of the DARK HERESY Rulebook). Staring into this eye unveiled is to stare unprotected into the reflected light of the warp. Such a gaze has dire consequences to the sanity of the onlooker and may even prove fatal. Those that look directly into a Navigator’s warp eye may suffer its effects. This only occurs within point blank range (three metres or less) and a victim who is aware of the danger can make an Opposed Agility Test to avoid this (or may opt effectively to Fight Blind beforehand). The victim must enter into an opposed Willpower contest with the Navigator. If the victim loses, he suffers 2d10+5 points of Energy damage. This damage is not reduced by armour or Toughness. Anyone taking damage from this power is also Stunned for 1d5 rounds and gains 1d5 Insanity Points. Any sentient creature suffering damage from looking into the Warp Eye must make an immediate Difficult (–10) Toughness Test or be slain. If he passes, he suffers 1d10 Insanity points.
+Warp Eye: All true Navigators posses the warp eye, which manifests most often as a third physical eye (although in some cases trepanation and a shutter implant is needed). The eye is the focus of the Navigator’s gift and psychic potential. The warp eye acts as a Psy-Focus (see page 151 of the DARK HERESY Rulebook). Staring into this eye unveiled is to stare unprotected into the reflected light of the warp. Such a gaze has dire consequences to the sanity of the onlooker and may even prove fatal. Those that look directly into a Navigator’s warp eye may suffer its effects. This only occurs within point blank range (three metres or less) and a victim who is aware of the danger can make an Opposed Agility Test to avoid this (or may opt effectively to Fight Blind beforehand). The victim must enter into an opposed Willpower contest with the Navigator. If the victim loses, he suffers 2d10+5 points of Energy damage. This damage is not reduced by armour or Toughness. Anyone taking damage from this power is also [Stunned](../rules/injury-and-healing.md#becoming-stunned-dh1) for 1d5 rounds and gains 1d5 Insanity Points. Any sentient creature suffering damage from looking into the Warp Eye must make an immediate Difficult (–10) Toughness Test or be slain. If he passes, he suffers 1d10 Insanity points.
 
 _Source: DH1 Haarlock's Legacy 3: Dead Stars, p. 62–63_

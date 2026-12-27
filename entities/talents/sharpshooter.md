@@ -3,7 +3,7 @@ title: "Sharpshooter"
 slug: sharpshooter
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-27
 lines: [dh1, rt, dw, bc, ow]
 tags: [talent, line-dh1, line-rt, line-dw, line-bc, line-ow]
 sources:
@@ -28,7 +28,7 @@ sources:
 
 ## Rules text
 
-You are skilled at making difficult shots. When making a Called Shot you do not incur the normal –20 penalty. This Talent replaces Deadeye Shot.
+You are skilled at making difficult shots. When making a [Called Shot](../rules/combat-actions.md) you do not incur the normal –20 penalty. This Talent replaces Deadeye Shot.
 
 _Source: DH1 Core Rulebook, p. 122_
 

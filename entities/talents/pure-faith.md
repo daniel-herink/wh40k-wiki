@@ -3,7 +3,7 @@ title: "Pure Faith"
 slug: pure-faith
 type: talent
 created: 2026-12-22
-updated: 2026-12-23
+updated: 2026-12-27
 lines: [dh1, rt]
 tags: [talent, faith-talent, line-dh1, line-rt]
 sources:
@@ -27,7 +27,7 @@ sources:
 Your faith in the God-Emperor of Mankind, His divine power and grace, is total and complete. This faith wraps around you and suffuses your soul, armouring you so the foul influences and weapons of the heretic cannot bear to touch you. Pure Faith provides all of the following benefits:
 
 - You are always immune to the effects of Daemonic Presence (including the negative modifiers to your Willpower).
-- You may avoid taking a Fear Test, avoid acquiring Insanity Points and avoid gaining Corruption Points by spending a Fate Point. These safeguards remain in place for the duration of the encounter only.
+- You may avoid taking a Fear Test, avoid acquiring Insanity Points and avoid gaining Corruption Points by spending a [Fate Point](../rules/fate-points.md). These safeguards remain in place for the duration of the encounter only.
 - You may burn a Fate Point to resist the effects of any single Daemonic or psychic attack, effectively allowing you to emerge unscathed as if by a miracle.
 
 _Source: DH1 The Inquisitor's Handbook, p. 51_

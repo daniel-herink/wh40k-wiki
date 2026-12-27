@@ -3,7 +3,7 @@ title: "Daemon Princes"
 slug: daemon-princes
 type: rules
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [bc, dh2]
 tags: [rules, corruption, line-bc, line-dh2]
 sources:
@@ -233,7 +233,7 @@ Daemon Princes must constantly be aware of their status in the eyes of their pat
 
 As beings of the Warp, Daemon Princes cannot be truly killed like flesh-and-blood mortals. However, like any Daemon, a Daemon Prince can be banished, cast back into the depths of the Warp until such time as it gathers enough power to again manifest in the material universe.
 
-When a Daemon Prince suffers Critical Damage resulting in death, suffers Damage in excess of his Wounds as a result of Warp Instability, or is otherwise “killed,” he does not die but is banished back to the Warp. A Daemon Prince can sacrifice Infamy to avoid this fate, in much the same way as other Heretics can to avoid death.
+When a Daemon Prince suffers [Critical Damage](../rules/critical-damage.md) resulting in death, suffers Damage in excess of his Wounds as a result of Warp Instability, or is otherwise “killed,” he does not die but is banished back to the Warp. A Daemon Prince can sacrifice Infamy to avoid this fate, in much the same way as other Heretics can to avoid death.
 
 When a Daemon Prince is “killed,” the player can choose to permanently decrease his Infamy by 10+2d10. If he does so, the Daemon Prince is banished, but only for a short time. The Daemon Prince is effectively powerless for the remainder of the session, while it gathers its strength, and can take no further part in combat encounters or similar scenes. At the GM’s discretion, the Daemon Prince might be able to communicate with the other Heretics and with NPCs, appearing to them in dreams or visions, speaking through a medium or Daemonic emissary, or through other, even more esoteric, means. The Daemon Prince cannot be banished again or otherwise harmed for the remainder of the session. After the session (or at the beginning of the next session, depending on the needs of the campaign), the Daemon Prince claws its way back into reality. It is up to the players and GM to determine how this comes about, but it should be a suitably remarkable event—possessing a rogue psyker, having its servants or allies orchestrate a great ritual to summon it, or some other appropriate event.
 
@@ -295,7 +295,7 @@ Daemon Princes with the Corruptor Archetype are patient and enduring, gaining +1
 
 A Daemon Prince of Tzeentch is the most common to become a Master of Prophecy, but this Archetype has more to do with the ephemeral intersections of the Warp with so-called reality than it does any mastery of sorcery or the ability to craft complex webs of deceit. A Master of Prophecy is the will of his patron made manifest, bringing the malice of the Warp to bear directly upon the material universe. Any Daemon Prince whose mortal life was spent studying or harnessing the tides of the Warp could be a Master of Prophecy.
 
-Such a malefic creature is adept at twisting the barriers between realspace and the Warp, allowing the Daemon Prince to mould the surrounding world to suit its whims. A Master of Prophecy can mutate another character's use of Fate points by performing an Opposed Difficult (–10) Willpower test against the user. If the Daemon Prince is successful, the Fate point must instead be used in another of the valid uses for Fate points (such as those listed on page 293 of the Dark Heresy Core Rulebook). If the Daemon Prince also scores a number of degrees of success greater than its opponent’s Willpower bonus, the Fate point is simply negated and has no effect.
+Such a malefic creature is adept at twisting the barriers between realspace and the Warp, allowing the Daemon Prince to mould the surrounding world to suit its whims. A Master of Prophecy can mutate another character's use of [Fate points](../rules/fate-points.md) by performing an Opposed Difficult (–10) Willpower test against the user. If the Daemon Prince is successful, the Fate point must instead be used in another of the valid uses for Fate points (such as those listed on page 293 of the Dark Heresy Core Rulebook). If the Daemon Prince also scores a number of degrees of success greater than its opponent’s Willpower bonus, the Fate point is simply negated and has no effect.
 
 #### Warbringer
 

@@ -3,7 +3,7 @@ title: "Callidus Assassin"
 slug: callidus-assassin
 type: creature
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dh2]
 tags: [creature, people-of-the-imperium, line-dh2]
 sources:
@@ -36,7 +36,7 @@ sources:
 
 **Gear:** Callidus helmet (includes preysense goggles, micro-bead, rebreather, and respirator), 4 doses of polymorphine, 4 reloads for neural shredder, magnoculars, personal medi-kit, pict-recorder, synskin bodyglove, vox-caster
 
-**Fate Points:** 2
+**[Fate Points](../rules/fate-points.md#using-fate-points-dh2):** 2
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
@@ -50,7 +50,7 @@ sources:
 
 **Polymorphine:** This exotic drug, when combined with the extensive Callidus training, allows the assassin to change her flesh to adopt the appearance of almost any human or even a humanoid alien. It can be used to adopt a specific appearance so long as the user has seen and studied the target, or that of a more general disguise when detailed change is not necessary.
 
-The drug requires 2 Full Actions (or 5 minutes in narrative time) to activate and for the transformation to complete. While a polymorphine transformation is underway, the user gains the Fear (1) trait. The drug’s effects lasts for 2 hours, but the user can return to her natural form before then through a Challenging (+0) Willpower test. Using the drug again within 2 hours of the last application inflicts 1 Fatigue.
+The drug requires 2 Full Actions (or 5 minutes in narrative time) to activate and for the transformation to complete. While a polymorphine transformation is underway, the user gains the Fear (1) trait. The drug’s effects lasts for 2 hours, but the user can return to her natural form before then through a Challenging (+0) Willpower test. Using the drug again within 2 hours of the last application inflicts 1 [Fatigue](../rules/injury-and-healing.md#fatigue-dh2).
 
 A non-Callidus temple character can only assume shapes that approximate his own, as he lacks the surgical implants necessary for radical transformations. He must make a Very Hard (–30) Willpower test to control the drug’s effects. Failure means the transformation is botched; the user suffers 1 Fatigue for each degree of failure and becomes an abhorrent amalgam of his current and desired form for the next 30 minutes.
 
@@ -64,7 +64,7 @@ _Source: DH2 Enemies Without, p. 42_
 
 ## Description
 
-**Influence Minimum:** 60
+**[Influence](../rules/influence-and-subtlety.md#influence-dh2) Minimum:** 60
 
 **Influence Cost:** 11
 

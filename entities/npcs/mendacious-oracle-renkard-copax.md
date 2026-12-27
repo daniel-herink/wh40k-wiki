@@ -3,7 +3,7 @@ title: "Mendacious Oracle Renkard Copax"
 slug: mendacious-oracle-renkard-copax
 type: npc
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [bc]
 tags: [npc, heretics-and-cultists, line-bc]
 sources:
@@ -21,7 +21,7 @@ sources:
 |---|---|---|---|---|---|---|---|---|
 | 22 | 29 | 21 | 34 | 23 | 54 | 45 | 56 | 37 |
 
-**Infamy:** 35
+**[Infamy](../rules/infamy.md#infamy-bc):** 35
 
 **Movement:** 3/6/9/18
 

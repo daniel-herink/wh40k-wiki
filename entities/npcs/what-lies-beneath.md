@@ -3,7 +3,7 @@ title: "What Lies Beneath"
 slug: what-lies-beneath
 type: npc
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dw]
 tags: [npc, tyranids, line-dw]
 sources:
@@ -43,7 +43,7 @@ sources:
 
 ### Special rules
 
-**Ground Sense:** “What Lies Beneath” can detect enemies while burrowed, through the vibrations they make. It can easily detect anything in contact with the ground within 15 metres and receives a +10 bonus to tracking prey in constant motion. Large vehicles and similar give greater bonuses. Catalyst (Psychic Power): As a Half Action, “What Lies Beneath” may send out a signal from the Hive Mind that infuses lesser Tyranid creatures with an unnatural vitality. This power may be used on a single Tyranid Horde within 75 metres: until the beginning of the “What Lies Beneath”’s next turn, the Horde gains 10+1d10 Magnitude. The Horror (Psychic Power): As a Half Action, “What Lies Beneath” may unleash a wave of horror that gnaws at the resolve of its enemies. This power may be used to target a Kill-team within 75 metres. Each member of the Killteam within the range of this power must take a Willpower test with a –30 modifier. The Kill-team takes one point of cohesion damage per member that fails this test. All other non-Tyranid (and non-Space Marine) NPCs within range of “What Lies Beneath” must pass a fear-based Willpower Test with a –30 modifier or flee in panic.
+**Ground Sense:** “What Lies Beneath” can detect enemies while burrowed, through the vibrations they make. It can easily detect anything in contact with the ground within 15 metres and receives a +10 bonus to tracking prey in constant motion. Large vehicles and similar give greater bonuses. Catalyst (Psychic Power): As a Half Action, “What Lies Beneath” may send out a signal from the Hive Mind that infuses lesser Tyranid creatures with an unnatural vitality. This power may be used on a single Tyranid [Horde](../rules/hordes.md#hordes-dw) within 75 metres: until the beginning of the “What Lies Beneath”’s next turn, the Horde gains 10+1d10 Magnitude. The Horror (Psychic Power): As a Half Action, “What Lies Beneath” may unleash a wave of horror that gnaws at the resolve of its enemies. This power may be used to target a Kill-team within 75 metres. Each member of the Killteam within the range of this power must take a Willpower test with a –30 modifier. The Kill-team takes one point of cohesion damage per member that fails this test. All other non-Tyranid (and non-Space Marine) NPCs within range of “What Lies Beneath” must pass a fear-based Willpower Test with a –30 modifier or flee in panic.
 
 _Source: DW The Jericho Reach, p. 207_
 

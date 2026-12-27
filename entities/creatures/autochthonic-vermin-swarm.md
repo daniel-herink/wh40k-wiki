@@ -3,7 +3,7 @@ title: "Autochthonic Vermin Swarm"
 slug: autochthonic-vermin-swarm
 type: creature
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [rt]
 tags: [creature, beasts-and-monsters, line-rt]
 sources:
@@ -48,7 +48,7 @@ Some creatures move in ravenous, overwhelming swarms, washing over and devouring
 
 - A mass of creatures with this Trait are treated as a single creature for all intents and purposes in combat.
 - A creature with the Swarm Trait reduces all Damage it would suffer from attacks without the [Blast](../qualities/blast-quality.md), [Flame](../qualities/flame-quality.md), or [Scatter](../qualities/scatter-quality.md) Quality by half.
-- A creature with the Swarm Trait cannot be Knocked Down, Grappled, or Pinned.
+- A creature with the Swarm Trait cannot be Knocked Down, Grappled, or [Pinned](../rules/combat-circumstances.md#pinning-rt).
 - A creature with the Swarm Trait can “pour” through small openings its Size Trait would not normally allow at the Game Master’s discretion.
 - A creature with the Swarm Trait cannot Jump.
 - A creature with the Swarm Trait’s Size Trait varies based on its remaining Wounds as follows: an Average Size Swarm has 10 Wounds, and for every 20 full additional Wounds the Swarm creature has, its Size increases to the next category.

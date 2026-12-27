@@ -3,7 +3,7 @@ title: "Volley Fire"
 slug: volley-fire
 type: trait
 created: 2026-12-22
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dw]
 tags: [trait, horde-trait, line-dw]
 sources:
@@ -12,7 +12,7 @@ sources:
 
 # Volley Fire
 
-Applies to: Hordes.
+Applies to: [Hordes](../rules/hordes.md#hordes-dw).
 
 ## Sources
 

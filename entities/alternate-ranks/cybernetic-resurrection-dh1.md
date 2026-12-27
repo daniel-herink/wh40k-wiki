@@ -3,7 +3,7 @@ title: "Cybernetic Resurrection (DH1)"
 slug: cybernetic-resurrection-dh1
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dh1]
 tags: [elite-advance, line-dh1]
 sources:
@@ -22,7 +22,7 @@ The Magos of the Adeptus Mechanicus harbour a great many secrets and ancient and
 
 **Restrictions:** None.
 
-**Advance Cost:** 200 or 500 xp. You must first have suffered Critical Wounds sufficient to incapacitate you permanently or have death averted through burning Fate Points. The Cult Mechanicus may also charge a price of their own, which is likely to be very high.
+**Advance Cost:** 200 or 500 xp. You must first have suffered Critical Wounds sufficient to incapacitate you permanently or have death averted through burning [Fate Points](../rules/fate-points.md#using-fate-points-dh1). The Cult Mechanicus may also charge a price of their own, which is likely to be very high.
 
 ## Effects
 

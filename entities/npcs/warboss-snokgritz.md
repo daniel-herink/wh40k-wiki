@@ -3,7 +3,7 @@ title: "Warboss Snokgritz"
 slug: warboss-snokgritz
 type: npc
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [rt]
 tags: [npc, orks, line-rt]
 sources:
@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 35
 
-**Fate Points:** 2
+**[Fate Points](../rules/fate-points.md#using-fate-points-rt):** 2
 
 **Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Barter](../skills/barter-skill.md) (Fel) +10, [Carouse](../skills/carouse-skill.md) (T) +20, [Climb](../skills/climb-skill.md) (S), [Common Lore](../skills/common-lore-skill.md) (Koronus Expanse, Ork, Rogue Traders, War) (Int) +10, [Deceive](../skills/deceive-skill.md) (Fel), [Dodge](../skills/dodge-skill.md) (Ag), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Pirates) (Int), [Intimidate](../skills/intimidate-skill.md) (S) +20
 

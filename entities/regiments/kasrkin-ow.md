@@ -3,7 +3,7 @@ title: "Kasrkin (OW)"
 slug: kasrkin-ow
 type: ow-regiment
 created: 2026-12-24
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [ow]
 tags: [regiment, line-ow]
 sources:
@@ -43,7 +43,7 @@ As the elite defenders of Cadia, the Kasrkin are amongst those charged with hold
 
 ### The Few
 
-When a Squad from this regiment requests reinforcements (to replace fallen Comrades), it must make a Hard (–20) Logistics Test if most of the regiment is actively deployed or an Ordinary (+10) Logistics Test if a significant portion of the regiment is not currently in the field (these Tests already include situational modifiers except those added at the GM’s discretion). If it fails, the regiment simply has no reinforcements it can spare for the Squad.
+When a Squad from this regiment requests reinforcements (to replace fallen [Comrades](../rules/comrades.md#comrades-in-combat-ow)), it must make a Hard (–20) [Logistics Test](../rules/logistics.md#the-logistics-test-ow) if most of the regiment is actively deployed or an Ordinary (+10) Logistics Test if a significant portion of the regiment is not currently in the field (these Tests already include situational modifiers except those added at the GM’s discretion). If it fails, the regiment simply has no reinforcements it can spare for the Squad.
 
 ## How it was created
 

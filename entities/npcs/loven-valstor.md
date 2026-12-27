@@ -3,7 +3,7 @@ title: "Loven Valstor"
 slug: loven-valstor
 type: npc
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [bc]
 tags: [npc, heretics-and-cultists, line-bc]
 sources:
@@ -20,7 +20,7 @@ sources:
 |---|---|---|---|---|---|---|---|---|
 | 41 | 42 | 37 (7) | 41 (8) | 38 | 40 | 43 | 45 | 20 |
 
-**Infamy:** 24
+**[Infamy](../rules/infamy.md#infamy-bc):** 24
 
 **Movement:** 3/6/9/18
 

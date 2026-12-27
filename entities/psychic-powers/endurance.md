@@ -34,7 +34,7 @@ Discipline: [Biomancy](../psychic-disciplines/biomancy.md)
 
 ### Only War
 
-Extending his will over his allies, the psyker reaches into their bodies to mend their flesh and reinvigorate their will to fight by ridding their bodies of fatigue. Psykers trained in this power have been known to turn the tides of entire battles. A number of allies in range equal to the psyker’s Psy Rating, plus the psyker himself, recover Wounds equal to half the psyker’s Psy Rating, rounded up. They also may immediately overcome the effects of Pinning. This power is incredibly taxing and requires at least 12 hours of recovery before it may be used again.
+Extending his will over his allies, the psyker reaches into their bodies to mend their flesh and reinvigorate their will to fight by ridding their bodies of fatigue. Psykers trained in this power have been known to turn the tides of entire battles. A number of allies in range equal to the psyker’s Psy Rating, plus the psyker himself, recover Wounds equal to half the psyker’s Psy Rating, rounded up. They also may immediately overcome the effects of [Pinning](../rules/combat-circumstances.md). This power is incredibly taxing and requires at least 12 hours of recovery before it may be used again.
 
 _Source: OW Core Rulebook, p. 231_
 

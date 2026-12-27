@@ -3,7 +3,7 @@ title: "Seeker (DH2)"
 slug: seeker-dh2
 type: dh2-role
 created: 2026-12-24
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dh2]
 tags: [role, line-dh2]
 sources:
@@ -23,7 +23,7 @@ Skilled hunters and investigators obsessed with the pursuit of their prey; they 
 
 **Role Talent:** [Keen Intuition](../talents/keen-intuition.md) or [Disarm](../talents/disarm.md)
 
-**Role Bonus:** _Nothing Escapes My Sight:_ In addition to the normal uses of Fate points (see page 293), a Seeker character may spend a Fate point to automatically succeed at an [Awareness](../skills/awareness-skill.md) or [Inquiry](../skills/inquiry-skill.md) skill test with a number of degrees of success equal to his Perception bonus.
+**Role Bonus:** _Nothing Escapes My Sight:_ In addition to the normal uses of [Fate points](../rules/fate-points.md#using-fate-points-dh2) (see page 293), a Seeker character may spend a Fate point to automatically succeed at an [Awareness](../skills/awareness-skill.md) or [Inquiry](../skills/inquiry-skill.md) skill test with a number of degrees of success equal to his Perception bonus.
 
 **Recommended for these backgrounds:** [Adeptus Administratum](../backgrounds/adeptus-administratum-dh2.md), [Adeptus Arbites](../backgrounds/adeptus-arbites-dh2.md), [Adeptus Astra Telepathica](../backgrounds/adeptus-astra-telepathica-dh2.md), [Adeptus Mechanicus](../backgrounds/adeptus-mechanicus-dh2.md), [Adeptus Ministorum](../backgrounds/adeptus-ministorum-dh2.md), [Exorcised](../backgrounds/exorcised-dh2.md), [Heretek](../backgrounds/heretek-dh2.md), [Outcast](../backgrounds/outcast-dh2.md), [Rogue Trader Fleet](../backgrounds/rogue-trader-fleet-dh2.md)
 

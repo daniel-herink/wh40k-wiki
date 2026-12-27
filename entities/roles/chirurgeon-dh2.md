@@ -3,7 +3,7 @@ title: "Chirurgeon (DH2)"
 slug: chirurgeon-dh2
 type: dh2-role
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-27
 lines: [dh2]
 tags: [role, line-dh2]
 sources:
@@ -23,7 +23,7 @@ Masters of the flesh, with a knowledge of sacred anatomy that lends itself to bo
 
 **Role Talent:** [Resistance](../talents/resistance.md) (Pick One) or [Takedown](../talents/takedown.md)
 
-**Role Bonus:** _Dedicated Healer:_ In addition to the normal uses of Fate points (see page 293), when a Chirurgeon character fails a test to provide First Aid, he can spend a Fate point to automatically succeed instead with the degrees of success equal to his Intelligence bonus.
+**Role Bonus:** _Dedicated Healer:_ In addition to the normal uses of [Fate points](../rules/fate-points.md#using-fate-points-dh2) (see page 293), when a Chirurgeon character fails a test to provide First Aid, he can spend a Fate point to automatically succeed instead with the degrees of success equal to his Intelligence bonus.
 
 **Recommended for these backgrounds:** [Adepta Sororitas](../backgrounds/adepta-sororitas-dh2.md), [Adeptus Administratum](../backgrounds/adeptus-administratum-dh2.md), [Adeptus Astra Telepathica](../backgrounds/adeptus-astra-telepathica-dh2.md), [Adeptus Mechanicus](../backgrounds/adeptus-mechanicus-dh2.md), [Adeptus Ministorum](../backgrounds/adeptus-ministorum-dh2.md), [Heretek](../backgrounds/heretek-dh2.md), [Imperial Navy](../backgrounds/imperial-navy-dh2.md)
 

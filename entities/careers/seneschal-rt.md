@@ -41,7 +41,7 @@ _Source: RT Core Rulebook, p. 66_
 
 ## Special abilities
 
-Seeker of Lore: The Seneschal may spend a Fate Point to automatically succeed at any Ciphers, Lore, or [Logic](../skills/logic-skill.md) Test. Doing so means that the Test is resolved in the minimum time required. In addition, the Seneschal adds one bonus Degree of Success to any successful [Commerce](../skills/commerce-skill.md), [Inquiry](../skills/inquiry-skill.md), or [Evaluate](../skills/evaluate-skill.md) Test.
+Seeker of Lore: The Seneschal may spend a [Fate Point](../rules/fate-points.md#using-fate-points-rt) to automatically succeed at any Ciphers, Lore, or [Logic](../skills/logic-skill.md) Test. Doing so means that the Test is resolved in the minimum time required. In addition, the Seneschal adds one bonus Degree of Success to any successful [Commerce](../skills/commerce-skill.md), [Inquiry](../skills/inquiry-skill.md), or [Evaluate](../skills/evaluate-skill.md) Test.
 
 _Source: RT Core Rulebook, p. 73_
 

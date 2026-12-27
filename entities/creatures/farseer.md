@@ -3,7 +3,7 @@ title: "Farseer"
 slug: farseer
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [rt, dw]
 tags: [creature, eldar, line-rt, line-dw]
 sources:
@@ -40,7 +40,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Total TB:** 3
 
-**Fate Points:** 5
+**[Fate Points](../rules/fate-points.md):** 5
 
 **Skills:** [Acrobatics](../skills/acrobatics-skill.md) (Ag), [Awareness](../skills/awareness-skill.md) (Per) +20, [Climb](../skills/climb-skill.md) (S), [Concealment](../skills/concealment-skill.md) (Ag) +10, [Common Lore](../skills/common-lore-skill.md) (Koronus Expanse) (Int), [Deceive](../skills/deceive-skill.md) (Fel), [Dodge](../skills/dodge-skill.md) (Ag) +10, [Forbidden Lore](../skills/forbidden-lore-skill.md) (The Black Library, Xenos, The Warp, The Webway, Psykers) (Int) +20, [Inquiry](../skills/inquiry-skill.md) (Fel) +10, [Invocation](../skills/invocation-skill.md) (WP), [Psyniscience](../skills/psyniscience-skill.md) (Per) +20, [Scrutiny](../skills/scrutiny-skill.md) (Per), [Search](../skills/search-skill.md) (Per), [Silent Move](../skills/silent-move-skill.md) (Ag), [Speak Language](../skills/speak-language-skill.md) (Eldar, Low Gothic)
 

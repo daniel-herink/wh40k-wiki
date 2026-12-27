@@ -3,7 +3,7 @@ title: "Rosarius"
 slug: rosarius
 type: armour
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-27
 lines: [dh1, ow]
 tags: [armour, line-dh1, line-ow]
 sources:
@@ -28,7 +28,7 @@ _Source: DH1 The Inquisitor's Handbook, p. 190_
 
 ### Only War
 
-A Rosarius is a badge of faith incorporating a powerful conversion field generator. Gifted to respected priests of the Ecclesiarchy, they are as much a sign of purity and the Emperor’s favour as they are a defensive item. This clear sign of the God-Emperor’s blessing serves to hearten the warriors of the Imperial Guard. A rosarius contains a Force Field with a Protection Rating of 50. Allies within 10 metres of a Ministorum Priest with a rosarius gain a +10 bonus to Fear and Pinning Tests.
+A Rosarius is a badge of faith incorporating a powerful conversion field generator. Gifted to respected priests of the Ecclesiarchy, they are as much a sign of purity and the Emperor’s favour as they are a defensive item. This clear sign of the God-Emperor’s blessing serves to hearten the warriors of the Imperial Guard. A rosarius contains a Force Field with a Protection Rating of 50. Allies within 10 metres of a Ministorum Priest with a rosarius gain a +10 bonus to Fear and [Pinning](../rules/combat-circumstances.md) Tests.
 
 _Source: OW Shield of Humanity, p. 131_
 

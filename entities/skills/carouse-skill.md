@@ -3,7 +3,7 @@ title: "Carouse"
 slug: carouse-skill
 type: skill
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dh1, rt, dw]
 tags: [skill, line-dh1, line-rt, line-dw]
 sources:
@@ -28,7 +28,7 @@ sources:
 
 Whether consuming the finest amasec brandy or the cheapest stomach-stripping hive juices, you use the Carouse skill to resist the effects of alcohol and narcotics. Experienced carousers can build up quite a tolerance and remain clear-headed and lucid while those around them succumb to the effects of their amusements. Use this Skill whenever you must resist the effects of alcohol or similar intoxicants.
 
-Each time you take a drink or some other form of intoxicant, make a Carouse Test. Failure indicates you have gained a level of Fatigue. Should you pass out as a result, you become unconscious for a number of hours equal to 1d10 minus your Toughness Bonus (minimum one hour). Your GM may incur further Test penalties as a result of intoxicant use as they see fit.
+Each time you take a drink or some other form of intoxicant, make a Carouse Test. Failure indicates you have gained a level of [Fatigue](../rules/injury-and-healing.md). Should you pass out as a result, you become unconscious for a number of hours equal to 1d10 minus your Toughness Bonus (minimum one hour). Your GM may incur further Test penalties as a result of intoxicant use as they see fit.
 
 A Carouse Test is a Free Action. You use this Skill whenever you imbibe.
 

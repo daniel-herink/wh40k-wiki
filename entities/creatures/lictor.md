@@ -3,7 +3,7 @@ title: "Lictor"
 slug: lictor
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dh1, dw]
 tags: [creature, tyranids, line-dh1, line-dw]
 sources:
@@ -63,7 +63,7 @@ _Includes Strength Bonus._
 
 **Feeder Tendrils:** This creature gains the Crippling Strike and Sure Strike Talents against enemies belonging to a species that it has previously slain, and confers these Talents to other Tyranids within 10m of it against those same enemies, even if the other Tyranids do not possess the prerequisites for those Talents. It is at the GM’s discretion as to what species the Lictor has previously encountered and slain for the purposes oft his ability.
 
-**Flesh Hooks:** The creature may initiate a grapple with an enemy up to 10m away. With every successful opposed Stength test as part of a Grapple action, the victim is moved 1m plus 1m for each Degree of Success closer to the creature. In addition, the creature gains the [Climb](../skills/climb-skill.md) Skill (if it did not already have it) and gains a +20 bonus on all Climb Tests.
+**Flesh Hooks:** The creature may initiate a grapple with an enemy up to 10m away. With every successful opposed Stength test as part of a [Grapple](../rules/combat-actions.md) action, the victim is moved 1m plus 1m for each Degree of Success closer to the creature. In addition, the creature gains the [Climb](../skills/climb-skill.md) Skill (if it did not already have it) and gains a +20 bonus on all Climb Tests.
 
 _Source: DH1 Creatures Anathema, p. 95_
 

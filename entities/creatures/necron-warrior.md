@@ -3,7 +3,7 @@ title: "Necron Warrior"
 slug: necron-warrior
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [rt, dw, bc]
 tags: [creature, necrons, line-rt, line-dw, line-bc]
 sources:
@@ -68,9 +68,9 @@ Necron Warriors are implacable and utterly deadly. They march forward toward the
 
 The following Traits and Weapon Qualities are used in the NPC and weapon profiles in this adventure. Swarm (New Trait)
 
-While some creatures are too small to do much on their own, Swarms of them can overwhelm their opponents via sheer weight of numbers. A Swarm is often a mass of Miniscule or Puny creatures. Any attack from a weapon that does not have the [Blast](../qualities/blast-quality.md), [Flame](../qualities/flame-quality.md), [Spray](../qualities/spray-quality.md), or [Scatter](../qualities/scatter-quality.md) Quality only inflicts half Damage to a creature with this Trait, and these creatures cannot be Grappled, Knocked Down, or Pinned. A Swarm creature can pour through suitable small openings, such as ducts, vents, and the like, but cannot Jump. A Swarm creature is destroyed once all its Wounds are lost. Gauss (New Weapon Quality)
+While some creatures are too small to do much on their own, Swarms of them can overwhelm their opponents via sheer weight of numbers. A Swarm is often a mass of Miniscule or Puny creatures. Any attack from a weapon that does not have the [Blast](../qualities/blast-quality.md), [Flame](../qualities/flame-quality.md), [Spray](../qualities/spray-quality.md), or [Scatter](../qualities/scatter-quality.md) Quality only inflicts half Damage to a creature with this Trait, and these creatures cannot be Grappled, Knocked Down, or [Pinned](../rules/combat-circumstances.md). A Swarm creature can pour through suitable small openings, such as ducts, vents, and the like, but cannot Jump. A Swarm creature is destroyed once all its Wounds are lost. Gauss (New Weapon Quality)
 
-Gauss weapons are terrifying examples of advanced technology. When character attacking with a Gauss weapon scores a 10 on a Damage die, he automatically inflicts Righteous Fury (without making a second attack roll as normal).
+Gauss weapons are terrifying examples of advanced technology. When character attacking with a Gauss weapon scores a 10 on a Damage die, he automatically inflicts [Righteous Fury](../rules/attacks.md) (without making a second attack roll as normal).
 
 _Source: RT Shedding Light, p. 19–20_
 

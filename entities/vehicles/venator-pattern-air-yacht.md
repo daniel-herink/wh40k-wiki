@@ -3,7 +3,7 @@ title: "Venator-Pattern Air Yacht"
 slug: venator-pattern-air-yacht
 type: vehicle
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [rt]
 tags: [vehicle, civilian-and-utility-vehicles, line-rt]
 sources:
@@ -44,7 +44,7 @@ sources:
 
 **Skimmer:** This vehicle hovers over the battlefield, allowing it to ignore terrain that might otherwise hamper movement. If it ever becomes completely immobilised due to damage, count the vehicle as destroyed instead as it crashes to the ground.
 
-**Open-topped:** Enemies may target the crew and passengers of the vehicle by using a Called Shot Attack Action.
+**Open-topped:** Enemies may target the crew and passengers of the vehicle by using a [Called Shot](../rules/combat-actions.md#combat-actions-table-rt) Attack Action.
 
 **Predator Auspex:** Sophisticated onboard radar, sonar, and thermal auger arrays, combined with sensitive chem-sniffers, allow a Venator’s crew to track prey with unerring accuracy over vast distances. The Predator Auspex counts as an Auspex with a range of 500 metres that also grants a +20 to [Tracking](../skills/tracking-skill.md) Tests made to search for, track, and identify prey.
 

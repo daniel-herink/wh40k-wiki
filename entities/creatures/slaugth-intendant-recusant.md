@@ -3,7 +3,7 @@ title: "Slaugth Intendant Recusant"
 slug: slaugth-intendant-recusant
 type: creature
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dh1]
 tags: [creature, slaugth, line-dh1]
 sources:
@@ -40,7 +40,7 @@ sources:
 
 ### Special rules
 
-**Elasticity:** The Slaugth can flatten their bodies down or stretch them out to over three times their normal length, increasing their reach and providing a +20 bonus on Grapple and [Climb](../skills/climb-skill.md) Tests).
+**Elasticity:** The Slaugth can flatten their bodies down or stretch them out to over three times their normal length, increasing their reach and providing a +20 bonus on [Grapple](../rules/combat-actions.md#combat-actions-table-dh1) and [Climb](../skills/climb-skill.md) Tests).
 
 **Necrotic:** Anyone inflicting a Critical Hit on a Slaugth in close combat has a 25% chance of being splashed with the creature’s necrotic fluids, inflicting 1d10 R Toxic Damage. This can be Dodged, but not Parried.
 

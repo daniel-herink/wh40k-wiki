@@ -3,7 +3,7 @@ title: "Magos Vathek"
 slug: magos-vathek
 type: npc
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dh1]
 tags: [npc, people-of-the-imperium, line-dh1]
 sources:
@@ -54,7 +54,7 @@ sources:
 
 **Spider Limbed:** Each Round, Vathek may spend his Reaction to make one attack with each of his mechadendrites. When he does this, any mechadendrite with a shooting attack may fire out of any combat Vathek is involved in at no penalty.
 
-**Sarcosan Wave Generator:** Vathek has installed this strange and blasphemous techno-arcana directly into his torso. It emits a strange aura (and generates a strange and unnerving moaning sound) that keeps his necrotic tissue in some ghastly parody of unlife. The Sarcosan Wave Generator grants Vathek the From Beyond, Fear 2, Regeneration 4, and Unnatural Toughness (x2) Traits (all included in his profile). In addition, once per Round, Vathek may spend one Fate point to reanimate a number of destroyed servitors or other corpses equal to his Willpower bonus within 20 metres of him. Those unlucky enough to be reanimated by his necrotic power return to life as shambling, twisted parodies of their former selves. Anyone reanimated by Vathek comes (or remains) under his complete control, regains all lost Wounds, and retains any weapons or equipment he had when he died. These remain reanimated for the duration of the combat. Any single individual may only be reanimated in this way once.
+**Sarcosan Wave Generator:** Vathek has installed this strange and blasphemous techno-arcana directly into his torso. It emits a strange aura (and generates a strange and unnerving moaning sound) that keeps his necrotic tissue in some ghastly parody of unlife. The Sarcosan Wave Generator grants Vathek the From Beyond, Fear 2, Regeneration 4, and Unnatural Toughness (x2) Traits (all included in his profile). In addition, once per Round, Vathek may spend one [Fate point](../rules/fate-points.md#using-fate-points-dh1) to reanimate a number of destroyed servitors or other corpses equal to his Willpower bonus within 20 metres of him. Those unlucky enough to be reanimated by his necrotic power return to life as shambling, twisted parodies of their former selves. Anyone reanimated by Vathek comes (or remains) under his complete control, regains all lost Wounds, and retains any weapons or equipment he had when he died. These remain reanimated for the duration of the combat. Any single individual may only be reanimated in this way once.
 
 _Source: DH1 Ascension, p. 202_
 

@@ -3,7 +3,7 @@ title: "Mind Slave"
 slug: mind-slave
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dw]
 tags: [creature, heretics-and-cultists, line-dw]
 sources:
@@ -30,7 +30,7 @@ sources:
 
 **Talents:** [Chem Geld](../talents/chem-geld.md), [Fearless](../talents/fearless.md), [Orthoproxy](../talents/orthoproxy.md)
 
-**Traits:** [Disciplined](../traits/disciplined.md) (Horde), Enslaved, [Overwhelming](../traits/overwhelming.md) (Horde), [Undying](../traits/undying.md)
+**Traits:** [Disciplined](../traits/disciplined.md) ([Horde](../rules/hordes.md#hordes-dw)), Enslaved, [Overwhelming](../traits/overwhelming.md) (Horde), [Undying](../traits/undying.md)
 
 **Threat Rating:** Troop
 
@@ -43,7 +43,7 @@ sources:
 
 **Horde:** Mind Slaves can be used as a Horde (see the Horde rules on page 359 of the DEATHWATCH Core Rulebook). When acting as a Horde, Mind Slaves gain the Blood Soaked Tide Trait.
 
-**Enslaved:** Mind Slaves are driven far beyond what a human body should be able to endure, and yet remain utterly bound to the wills of their Enslaver masters. Their Intelligence, Perception, Willpower and Fellowship characteristics, as well as their Skills, are those of the Enslaver controlling them. Should the controlling Enslaver be slain, all Mind Slaves dominated by it are Stunned for 1 round as they recover their wits, and gain 1d10 Insanity Points from the experience. Anything a Mind Slave perceives is immediately perceived by the controlling Enslaver as well.
+**Enslaved:** Mind Slaves are driven far beyond what a human body should be able to endure, and yet remain utterly bound to the wills of their Enslaver masters. Their Intelligence, Perception, Willpower and Fellowship characteristics, as well as their Skills, are those of the Enslaver controlling them. Should the controlling Enslaver be slain, all Mind Slaves dominated by it are [Stunned](../rules/injury-and-healing.md#stunned-dw) for 1 round as they recover their wits, and gain 1d10 Insanity Points from the experience. Anything a Mind Slave perceives is immediately perceived by the controlling Enslaver as well.
 
 _Source: DW Ark of Lost Souls, p. 138_
 

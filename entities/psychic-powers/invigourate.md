@@ -3,7 +3,7 @@ title: "Invigourate"
 slug: invigourate
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-27
 lines: [dh2]
 tags: [psychic-power, biomancy, line-dh2]
 sources:
@@ -30,6 +30,6 @@ Discipline: [Biomancy](../psychic-disciplines/biomancy.md)
 
 The psyker draws upon the energies of the Warp to galvanise the flesh, a possibly hazardous endeavour but one that can be essential to continue the warband’s efforts. Newly empowered, the Acolytes can continue afresh.
 
-The psyker can remove a number of levels of Fatigue from himself and allies within range. He can chose how many levels to reduce per character, but the sum of all levels removed from all characters cannot exceed his psy rating. This power is very taxing and requires at least 12 hours of recovery before it can be used again.
+The psyker can remove a number of levels of [Fatigue](../rules/injury-and-healing.md#fatigue-dh2) from himself and allies within range. He can chose how many levels to reduce per character, but the sum of all levels removed from all characters cannot exceed his psy rating. This power is very taxing and requires at least 12 hours of recovery before it can be used again.
 
 _Source: DH2 Core Rulebook, p. 201_

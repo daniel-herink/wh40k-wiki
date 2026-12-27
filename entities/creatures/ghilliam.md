@@ -3,7 +3,7 @@ title: "Ghilliam"
 slug: ghilliam
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dw]
 tags: [creature, beasts-and-monsters, line-dw]
 sources:
@@ -30,7 +30,7 @@ sources:
 
 **Talents:** [Blind-Fighting](../talents/blind-fighting.md), [Hatred](../talents/hatred.md) (Humans), [Resistance](../talents/resistance.md) (Cold, Toxins)
 
-**Traits:** [Overwhelming](../traits/overwhelming.md) (Horde)
+**Traits:** [Overwhelming](../traits/overwhelming.md) ([Horde](../rules/hordes.md#hordes-dw))
 
 **Gear:** Lumenmould lantern, half-eaten haunch of flesh, soiled trinket or memento (home world keepsake, family pict locket, etc.)
 

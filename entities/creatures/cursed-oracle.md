@@ -3,7 +3,7 @@ title: "Cursed Oracle"
 slug: cursed-oracle
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [bc]
 tags: [creature, heretics-and-cultists, line-bc]
 sources:
@@ -21,7 +21,7 @@ sources:
 |---|---|---|---|---|---|---|---|---|
 | 28 | 34 | 38 | 36 | 35 | 45 | 38 | 49 | 33 |
 
-**Infamy:** 07
+**[Infamy](../rules/infamy.md#infamy-bc):** 07
 
 **Movement:** 2/4/6/12
 

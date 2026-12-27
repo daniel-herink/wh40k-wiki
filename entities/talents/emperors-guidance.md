@@ -3,7 +3,7 @@ title: "Emperor's Guidance"
 slug: emperors-guidance
 type: talent
 created: 2026-12-22
-updated: 2026-12-24
+updated: 2026-12-27
 lines: [dh2]
 tags: [talent, line-dh2]
 sources:
@@ -22,6 +22,6 @@ sources:
 
 The Battle Sister beseeches the Emperor to guide her strikes, finding the gap in even the strongest of armour. With a mighty blow, she lashes out to smite her enemy.
 
-Effect: As a Free Action, this character may spend a Fate point to increase the penetration of her weapon by her Insanity bonus until the end of her next turn.
+Effect: As a Free Action, this character may spend a [Fate point](../rules/fate-points.md#using-fate-points-dh2) to increase the penetration of her weapon by her Insanity bonus until the end of her next turn.
 
 _Source: DH2 Enemies Within, p. 40_

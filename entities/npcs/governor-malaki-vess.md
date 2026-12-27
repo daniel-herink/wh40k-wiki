@@ -3,7 +3,7 @@ title: "Governor Malaki Vess"
 slug: governor-malaki-vess
 type: npc
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dh1]
 tags: [npc, people-of-the-imperium, line-dh1]
 sources:
@@ -33,7 +33,7 @@ sources:
 
 **Paragon Talents:** Conditioned Intellect, Heroic Leadership, Melee Weapon Expertise, Storm of Blows.
 
-**Talents:** [Decadence](../talents/decadence.md), [Good Reputation](../talents/good-reputation.md) (Enforcers, Hivers, Middle Class, PDF, Planet (Zweihan’s World),Workers) Nerves of Steel, [Two Weapon Wielder](../talents/two-weapon-wielder.md) (Ballistic), [Peer](../talents/peer.md) (Adeptus Arbites, Administratum, Enforcers, Government, Hivers, Middle Class, Nobility, PDF, Planet (Zweihan’s World), Workers) Pistol Training (Bolt, Las, Plasma, SP), [Shadowlord](../talents/shadow-lord.md), [Touched By the Fates](../talents/touched-by-the-fates.md) (3 Fate Points), [Voice of the Masses](../talents/voice-of-the-masses.md), [Worthy of the Calixian Elite](../talents/worthy-of-the-calixian-elite.md)
+**Talents:** [Decadence](../talents/decadence.md), [Good Reputation](../talents/good-reputation.md) (Enforcers, Hivers, Middle Class, PDF, Planet (Zweihan’s World),Workers) Nerves of Steel, [Two Weapon Wielder](../talents/two-weapon-wielder.md) (Ballistic), [Peer](../talents/peer.md) (Adeptus Arbites, Administratum, Enforcers, Government, Hivers, Middle Class, Nobility, PDF, Planet (Zweihan’s World), Workers) Pistol Training (Bolt, Las, Plasma, SP), [Shadowlord](../talents/shadow-lord.md), [Touched By the Fates](../talents/touched-by-the-fates.md) (3 [Fate Points](../rules/fate-points.md#using-fate-points-dh1)), [Voice of the Masses](../talents/voice-of-the-masses.md), [Worthy of the Calixian Elite](../talents/worthy-of-the-calixian-elite.md)
 
 **Traits:** For Glory and the Governor!, Tactical Mind
 
@@ -48,7 +48,7 @@ sources:
 
 ### Special rules
 
-**For Glory and the Governor!:** Governor Vess is beloved by his soldiers, who gladly follow him into any situation, and give their lives to protect him. At the beginning of his turn, Vess may spend a Fate Point to grant all of his allies participating in the Combat the ability to inflict Righteous Fury until the end of his next turn.
+**For Glory and the Governor!:** Governor Vess is beloved by his soldiers, who gladly follow him into any situation, and give their lives to protect him. At the beginning of his turn, Vess may spend a Fate Point to grant all of his allies participating in the Combat the ability to inflict [Righteous Fury](../rules/attacks.md#righteous-fury-dh1) until the end of his next turn.
 
 **Tactical Mind:** Vess has a sound grasp of unit tactics. As a half action, he may make a Challenging (+0) [Command](../skills/command-skill.md) Test. For every degree of success, one of his allies may immediately make a Move Half Action. They still take a full action on their next turn.
 

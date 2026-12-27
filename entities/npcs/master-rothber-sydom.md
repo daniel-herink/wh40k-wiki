@@ -3,7 +3,7 @@ title: "Master Rothber Sydom"
 slug: master-rothber-sydom
 type: npc
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dh1]
 tags: [npc, heretics-and-cultists, line-dh1]
 sources:
@@ -29,7 +29,7 @@ sources:
 
 **Skills:** [Blather](../skills/blather-skill.md) (Fel), [Carouse](../skills/carouse-skill.md) (T), [Ciphers](../skills/ciphers-skill.md) (Occult, Commercia) (Int), [Common Lore](../skills/common-lore-skill.md) (Imperium, Imperial Creed, Commercia) (Int), [Command](../skills/command-skill.md) (fell) +10, [Deceive](../skills/deceive-skill.md) (Fel) +20, [Intimidate](../skills/intimidate-skill.md) (S) +10, [Invocation](../skills/invocation-skill.md) (WP) +10, [Performer](../skills/performer-skill.md) (Fel) +10, [Psyniscience](../skills/psyniscience-skill.md) (Per) +20, [Secret Tongue](../skills/secret-tongue-skill.md) (Menagerie) (Int) +10, [Speak Language](../skills/speak-language-skill.md) (Low Gothic, High Gothic, Void Cant) (Int), [Trade](../skills/trade-skill.md) (Merchant, Slaver, Seer) (Int)
 
-**Talents:** Favored of the Warp, [Foresight](../talents/foresight.md), [Lightning Reflexes](../talents/lightning-reflexes.md), [Sorcerer](../talents/sorcerer.md), [Master Sorcerer](../talents/master-sorcerer.md) (Psy 4), [Sublime Arts](../talents/sublime-arts.md), [Touched By the Fates](../talents/touched-by-the-fates.md) (3 Fate Points), [Melee Weapon Training](../talents/melee-weapon-training.md) (Primitive), [Pistol Training](../talents/pistol-training.md) (SP), [Resistance](../talents/resistance.md) (Psychic, Poisons, Disease)
+**Talents:** Favored of the Warp, [Foresight](../talents/foresight.md), [Lightning Reflexes](../talents/lightning-reflexes.md), [Sorcerer](../talents/sorcerer.md), [Master Sorcerer](../talents/master-sorcerer.md) (Psy 4), [Sublime Arts](../talents/sublime-arts.md), [Touched By the Fates](../talents/touched-by-the-fates.md) (3 [Fate Points](../rules/fate-points.md#using-fate-points-dh1)), [Melee Weapon Training](../talents/melee-weapon-training.md) (Primitive), [Pistol Training](../talents/pistol-training.md) (SP), [Resistance](../talents/resistance.md) (Psychic, Poisons, Disease)
 
 **Traits:** Dark Pact, [From Beyond](../traits/from-beyond.md), [Unnatural Toughness](../traits/unnatural-characteristic.md) (x3), [Unnatural Willpower](../traits/unnatural-characteristic.md) (x3)
 

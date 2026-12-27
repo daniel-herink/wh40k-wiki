@@ -3,7 +3,7 @@ title: "Ilistaneth Anturien"
 slug: ilistaneth-anturien
 type: npc
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [rt]
 tags: [npc, eldar, line-rt]
 sources:
@@ -25,7 +25,7 @@ sources:
 
 **Wounds:** 17
 
-**Fate Points:** 3
+**[Fate Points](../rules/fate-points.md#using-fate-points-rt):** 3
 
 **Skills:** [Acrobatics](../skills/acrobatics-skill.md) (Ag) +20, [Awareness](../skills/awareness-skill.md) (Per) +10, [Chem-Use](../skills/chem-use-skill.md) (Int) +20, [Common Lore](../skills/common-lore-skill.md) (War) (Int) +20, [Concealment](../skills/concealment-skill.md) (Ag) +10, [Demolitions](../skills/demolition-skill.md) (Int) +20, [Dodge](../skills/dodge-skill.md) (Ag) +20, [Forbidden Lore](../skills/forbidden-lore-skill.md) (The Black Library) (Int), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Xenos) (Int) +10, [Intimidate](../skills/intimidate-skill.md) (S) +20, [Literacy](../skills/literacy-skill.md) (Int), [Medicae](../skills/medicae-skill.md) (Int) +10, [Navigation](../skills/navigation-skill.md) (Surface) (Int), [Security](../skills/security-skill.md) (Ag), [Shadowing](../skills/shadowing-skill.md) (Ag) +10, [Silent Move](../skills/silent-move-skill.md) (Ag) +20, [Speak Language](../skills/speak-language-skill.md) (Eldar) (Int) +10, [Tracking](../skills/tracking-skill.md) (Int) +20
 

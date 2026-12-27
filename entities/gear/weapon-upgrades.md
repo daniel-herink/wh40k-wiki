@@ -682,7 +682,7 @@ _Source: DW Living Errata v1.1, p. 9_
 
 ### Description
 
-The weapon’s internal mechanisms have been thoroughly lubricated and carefully maintained down to the finest detail. When the character uses the weapon as part of a successful Semi-Auto Burst action, he counts as scoring one additional degree of success for purposes of determining the number of rounds that hit the target. Weapons with this customisation are trickier to load, as the ammunition feed must be more carefully engaged, and so reload time is increased by an additional Half Action. Upgrades: Any ranged weapon capable of Semi-Automatic fire.
+The weapon’s internal mechanisms have been thoroughly lubricated and carefully maintained down to the finest detail. When the character uses the weapon as part of a successful [Semi-Auto Burst](../rules/combat-actions.md) action, he counts as scoring one additional degree of success for purposes of determining the number of rounds that hit the target. Weapons with this customisation are trickier to load, as the ammunition feed must be more carefully engaged, and so reload time is increased by an additional Half Action. Upgrades: Any ranged weapon capable of Semi-Automatic fire.
 
 _Source: DH2 Core Rulebook, p. 164_
 
@@ -1138,7 +1138,7 @@ _Source: BC Core Rulebook, p. 172_
 
 ### Description
 
-Only the most skilled Warp Smiths know the secrets of Pain Vent construction. They superficially appear as nothing more than endless metallic tubes entwined throughout a weapon like mad serpents. When the weapon fires, the vents wail and scream, their otherworldly sound rippling across the air in a crescendo of agony. When used, until the start of his next turn the Heretic gains the Fear (1) Trait, Fear (2) if firing Semi-Auto, or Fear (3) if using Full-Auto. If the weapon ever Jams, the Heretic must pass a Difficult (–10) Perception Test or become Stunned for 1d5 Rounds.
+Only the most skilled Warp Smiths know the secrets of Pain Vent construction. They superficially appear as nothing more than endless metallic tubes entwined throughout a weapon like mad serpents. When the weapon fires, the vents wail and scream, their otherworldly sound rippling across the air in a crescendo of agony. When used, until the start of his next turn the Heretic gains the Fear (1) Trait, Fear (2) if firing Semi-Auto, or Fear (3) if using Full-Auto. If the weapon ever Jams, the Heretic must pass a Difficult (–10) Perception Test or become [Stunned](../rules/injury-and-healing.md) for 1d5 Rounds.
 
 _Source: BC Tome of Excess, p. 40_
 
@@ -1395,7 +1395,7 @@ _Source: DH1 Humanity's Shield (5-6-17), p. 62 (fan)_
 
 ### Description
 
-The character inscribes a sacred script from the Imperial Creed upon the weapon. These inscriptions are generally etched into the weapon’s surface and might be lavishly illuminated with valuable metals, jewels, and embedded relics, medals, or talismans from members of the Ecclesiarchy. The constant reminder of his faith serves to instil additional courage in the weapon’s wielder when his courage is tested. A character who possesses one or more weapons with this modification gains a +10 bonus to Pinning tests. Upgrades: Any weapon.
+The character inscribes a sacred script from the Imperial Creed upon the weapon. These inscriptions are generally etched into the weapon’s surface and might be lavishly illuminated with valuable metals, jewels, and embedded relics, medals, or talismans from members of the Ecclesiarchy. The constant reminder of his faith serves to instil additional courage in the weapon’s wielder when his courage is tested. A character who possesses one or more weapons with this modification gains a +10 bonus to [Pinning](../rules/combat-circumstances.md) tests. Upgrades: Any weapon.
 
 _Source: DH2 Core Rulebook, p. 165_
 

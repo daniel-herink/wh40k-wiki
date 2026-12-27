@@ -3,7 +3,7 @@ title: "Deathwatch Chaplain (DW)"
 slug: deathwatch-chaplain-dw
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dw]
 tags: [advanced-speciality, line-dw]
 sources:
@@ -48,7 +48,7 @@ Erioch’s Reclusiam houses its most sacred relics in a depository known as the 
 
 ## Chaplain special ability: fearsome presence
 
-Space Marine Chaplains are a fearsome sight on the battlefield, their skull faced helmets proclaiming their rank and instilling fear in their foes. In many ways a Chaplain represents the heart and soul of a Space Marine Chapter and carries the indomitable will of the Adeptus Astartes with him so that he might strengthen the resolve of his Battle-Brothers while breaking the spirit of his enemies. The Chaplain adds a bonus point to the Kill-team’s Cohesion, and the Chaplain may perform a special Oath if he is the Kill-team’s leader. The Chaplain gains the following Talents: Fearless, Hatred (Choose one), and Litany of Hate.
+Space Marine Chaplains are a fearsome sight on the battlefield, their skull faced helmets proclaiming their rank and instilling fear in their foes. In many ways a Chaplain represents the heart and soul of a Space Marine Chapter and carries the indomitable will of the Adeptus Astartes with him so that he might strengthen the resolve of his Battle-Brothers while breaking the spirit of his enemies. The Chaplain adds a bonus point to the Kill-team’s [Cohesion](../rules/cohesion-and-modes.md#cohesion-dw), and the Chaplain may perform a special Oath if he is the Kill-team’s leader. The Chaplain gains the following Talents: Fearless, Hatred (Choose one), and Litany of Hate.
 
 ## New oath: liturgies of battle
 

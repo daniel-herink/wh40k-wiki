@@ -2,7 +2,7 @@
 title: "Tau Battlesuit Systems"
 slug: tau-battlesuit-systems
 type: rules
-created: 2026-12-24
+created: 2026-12-27
 updated: 2026-12-27
 lines: [rt]
 tags: [rules, battlesuit, tau, line-rt]
@@ -43,7 +43,7 @@ Battlesuits are, above all, a very advanced form of armour. A battlesuit behaves
 
 ### Battlesuit Critical Effects
 
-The first time an Explorer wearing a battlesuit would suffer Critical Damage each Turn, roll 1d10; on a result of 9 or higher, he suffers Critical Damage as normal. Otherwise, he does not suffer that Critical Damage; instead, roll on Table 1–5: Battlesuit Critical Effects and apply the result.
+The first time an Explorer wearing a battlesuit would suffer [Critical Damage](../rules/critical-damage.md) each Turn, roll 1d10; on a result of 9 or higher, he suffers Critical Damage as normal. Otherwise, he does not suffer that Critical Damage; instead, roll on Table 1–5: Battlesuit Critical Effects and apply the result.
 
 Removing a Battlesuit Critical Effect requires a Hard (–20) [Tech-Use](../skills/tech-use-skill.md) or [Trade](../skills/trade-skill.md) (Armourer) Test that takes at least an hour. If the mechanic succeeds on the test, he removes one Battlesuit Critical Effect of his choice, plus one additional Battlesuit Critical Effect per Degree of Success he scored on the Test.
 
@@ -105,7 +105,7 @@ Some battlesuits incorporate Support Systems that are also wargear available to 
 
 These highly calibrated sensor systems allow the user to accurately judge the placement of shots at long distances, granting a significant boost in accuracy during sustained fire fights.
 
-An Explorer piloting a battlesuit with this Support System may make a Called Shot Action as a Half Action.
+An Explorer piloting a battlesuit with this Support System may make a [Called Shot](../rules/combat-actions.md#combat-actions-table-rt) Action as a Half Action.
 
 ### Counterfire Defence System
 

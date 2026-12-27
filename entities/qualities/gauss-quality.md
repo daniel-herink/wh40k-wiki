@@ -3,7 +3,7 @@ title: "Gauss"
 slug: gauss-quality
 type: quality
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [rt, dw, bc]
 tags: [quality, weapon-quality, line-rt, line-dw, line-bc]
 sources:
@@ -30,7 +30,7 @@ Quality of: weapons.
 
 ## Rules text
 
-Gauss weapons are terrifying examples of advanced technology. When character attacking with a Gauss weapon scores a 10 on a Damage die, he automatically inflicts Righteous Fury (without making a second attack roll as normal).
+Gauss weapons are terrifying examples of advanced technology. When character attacking with a Gauss weapon scores a 10 on a Damage die, he automatically inflicts [Righteous Fury](../rules/attacks.md) (without making a second attack roll as normal).
 
 _Source: RT Shedding Light, p. 20_
 

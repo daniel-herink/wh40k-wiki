@@ -40,7 +40,7 @@ Athletics is the ability to run long distances, climb sheer surfaces ,and swim s
 
 ### Endurance (BC)
 
-Trained athletes are extremely fit and can push themselves far beyond the ability of normal people. As a Free Action, a character with the Athletics Skill may make an Athletics Skill Test at –10 whenever they suffer a level of Fatigue (see page 256) as a result of running, swimming, or climbing to ignore its effects. The character may continue to take tests and ignore Fatigue gained in this way indefinitely; however as soon as he fails a test he must rest for at least 4 hours and cannot use his Athletics Skill again during that time.
+Trained athletes are extremely fit and can push themselves far beyond the ability of normal people. As a Free Action, a character with the Athletics Skill may make an Athletics Skill Test at –10 whenever they suffer a level of [Fatigue](../rules/injury-and-healing.md) (see page 256) as a result of running, swimming, or climbing to ignore its effects. The character may continue to take tests and ignore Fatigue gained in this way indefinitely; however as soon as he fails a test he must rest for at least 4 hours and cannot use his Athletics Skill again during that time.
 
 ### Heft (BC)
 

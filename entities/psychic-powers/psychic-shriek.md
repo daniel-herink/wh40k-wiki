@@ -3,7 +3,7 @@ title: "Psychic Shriek"
 slug: psychic-shriek
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dh1, ow, dh2]
 tags: [psychic-power, telepathy, line-dh1, line-ow, line-dh2]
 sources:
@@ -34,7 +34,7 @@ Discipline: [Telepathy](../psychic-disciplines/telepathy.md)
 
 ### Dark Heresy (1st ed.)
 
-A voice’s volume is limited to the realities of vocal capacity and a listener’s ability to hear. Minds have no such limitations. With this power, you gather your will and launch it as a blast of screaming mental energy designed to overload nervous systems and knock one or more targets unconscious. All creatures within Range that you specify must succeed on a Willpower Test or suffer a number of levels of Fatigue equal to your Willpower Bonus.
+A voice’s volume is limited to the realities of vocal capacity and a listener’s ability to hear. Minds have no such limitations. With this power, you gather your will and launch it as a blast of screaming mental energy designed to overload nervous systems and knock one or more targets unconscious. All creatures within Range that you specify must succeed on a Willpower Test or suffer a number of levels of [Fatigue](../rules/injury-and-healing.md) equal to your Willpower Bonus.
 
 **Overbleed:** For every 10 points by which you exceed the power’s Threshold, you may extend the Range by 10 metres.
 

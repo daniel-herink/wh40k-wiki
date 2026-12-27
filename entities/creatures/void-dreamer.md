@@ -3,7 +3,7 @@ title: "Void Dreamer"
 slug: void-dreamer
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [rt, dw]
 tags: [creature, eldar, line-rt, line-dw]
 sources:
@@ -101,7 +101,7 @@ _Source: RT The Navis Primer, p. 129_
 
 #### Special rules
 
-**Spiritshield:** Among the duties of Void Dreamers is to protect their shipmates from the hazards of the Warp. This psychic power takes a Free Action to use and a Free Action to sustain, and is always used Fettered. While in effect, the Void Dreamer and all allied Eldar within 30m may resist any dangerous Warp-based or psychic attacks or effects they are subject to by making a Test using the Void Dreamer’s Willpower Characteristic. If this Test is successful, the Warp-based effect (etc.) is ignored, though it may still affect others who are not protected. In addition, while this power is in effect, any Daemon or psyker attempting to charge an Eldar protected by this power must pass a Difficult (–10) Willpower Test or be Stunned for 1 round.
+**Spiritshield:** Among the duties of Void Dreamers is to protect their shipmates from the hazards of the Warp. This psychic power takes a Free Action to use and a Free Action to sustain, and is always used Fettered. While in effect, the Void Dreamer and all allied Eldar within 30m may resist any dangerous Warp-based or psychic attacks or effects they are subject to by making a Test using the Void Dreamer’s Willpower Characteristic. If this Test is successful, the Warp-based effect (etc.) is ignored, though it may still affect others who are not protected. In addition, while this power is in effect, any Daemon or psyker attempting to charge an Eldar protected by this power must pass a Difficult (–10) Willpower Test or be [Stunned](../rules/injury-and-healing.md) for 1 round.
 
 **Withering Radiance:** The Void Dreamer unleashes a spear of brilliant energy, a glimpse at the depths of the Warp that leaves ancient and withered corpses where vital and puissant warriors once stood. This psychic power takes a Half Action to use, and may be targeted at any enemy within 10x Psy Rating metres. If the [Focus Power Test](../psychic-rules/using-psychic-powers.md) is successful, the target, and one additional enemy within range per Degree of Success, immediately suffers 2d10 Energy Damage, +1 per Psy Rating, with a Pen of 10.
 

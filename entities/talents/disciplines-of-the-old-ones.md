@@ -3,7 +3,7 @@ title: "Disciplines of the Old Ones"
 slug: disciplines-of-the-old-ones
 type: talent
 created: 2026-12-22
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [rt]
 tags: [talent, line-rt, fan-made]
 authority: fan
@@ -31,7 +31,7 @@ Soul of Stone: If the character generates [Psychic Phenomena](../psychic-rules/p
 
 Harmonic Convergence: The character may add 1 to his Psy rating when using a Psychic Power at the Fettered or Unfettered level.
 
-Transcendent Healing: The character may spend a Fate Point to gain the Regeneration (Psy Rating) trait for a number of rounds equal to his Psy Rating.
+Transcendent Healing: The character may spend a [Fate Point](../rules/fate-points.md#using-fate-points-rt) to gain the Regeneration (Psy Rating) trait for a number of rounds equal to his Psy Rating.
 
 Unfathomable Presence: The character gains a bonus of 5x Psy Rating to Willpower tests resisting enemy Psychic Powers that target or affect him.
 

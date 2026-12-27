@@ -3,7 +3,7 @@ title: "Master of Technology"
 slug: master-of-technology
 type: talent
 created: 2026-12-22
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [rt]
 tags: [talent, line-rt]
 sources:
@@ -22,6 +22,6 @@ sources:
 
 The Tau Explorer has intricate knowledge of the machinery and equipment his culture produces.
 
-The Explorer may spend a Fate Point to automatically succeed on any [Tech-Use](../skills/tech-use-skill.md) Test with a number of Degrees of Success equal to his Intelligence Bonus.
+The Explorer may spend a [Fate Point](../rules/fate-points.md#using-fate-points-rt) to automatically succeed on any [Tech-Use](../skills/tech-use-skill.md) Test with a number of Degrees of Success equal to his Intelligence Bonus.
 
 _Source: RT Tau Character Guide, p. 10_

@@ -3,7 +3,7 @@ title: "Pirate Prince of the Ragged Helix (BC)"
 slug: pirate-prince-of-the-ragged-helix-bc
 type: bc-archetype
 created: 2026-12-24
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [bc]
 tags: [archetype, line-bc]
 sources:
@@ -21,7 +21,7 @@ Black Crusade [archetype](archetypes.md).
 
 **Advanced archetype:** a character made with this archetype is roughly equivalent to a newly created Human character who has received an additional 4,600 experience points. The GM is advised to grant no additional starting experience.
 
-**Characteristic Bonus:** A Pirate Prince of the Ragged Helix gains +5 Agility, +5 Intelligence, +5 Fellowship, 15 Corruption Points, and +9 Infamy
+**Characteristic Bonus:** A Pirate Prince of the Ragged Helix gains +5 Agility, +5 Intelligence, +5 Fellowship, 15 Corruption Points, and +9 [Infamy](../rules/infamy.md#infamy-bc)
 
 **Starting Skills:** [Acrobatics](../skills/acrobatics-skill.md), [Awareness](../skills/awareness-skill.md), [Awareness](../skills/awareness-skill.md) +10, [Charm](../skills/charm-skill.md) or [Intimidate](../skills/intimidate-skill.md), [Command](../skills/command-skill.md), [Command](../skills/command-skill.md) +10, [Commerce](../skills/commerce-skill.md), [Common Lore](../skills/common-lore-skill.md) (The Ragged Helix), [Deceive](../skills/deceive-skill.md), [Dodge](../skills/dodge-skill.md), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Pirates) or (The Warp), [Logic](../skills/logic-skill.md) or [Scrutiny](../skills/scrutiny-skill.md) or [Sleight of Hand](../skills/sleight-of-hand-skill.md), [Navigate](../skills/navigate-skill.md) (Stellar), [Operate](../skills/operate-skill.md) (Voidship), [Parry](../skills/parry-skill.md), [Security](../skills/security-skill.md) or [Tech Use](../skills/tech-use-skill.md), [Dodge](../skills/dodge-skill.md) +10 or [Parry](../skills/parry-skill.md) +10 or [Operate](../skills/operate-skill.md) (Voidship) +10
 

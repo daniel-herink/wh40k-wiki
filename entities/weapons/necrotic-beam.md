@@ -3,7 +3,7 @@ title: "Necrotic Beam"
 slug: necrotic-beam
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-27
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -20,6 +20,6 @@ sources:
 
 ## Description
 
-Little is known about this brutal weapon carried by Slaugth shock-constructs, except they project raking beams of energy capable of turning their victims to clouds of drifting dust. Disintegrate: Any victim suffering Critical Damage from this weapon is blasted into a cloud of dust and vapour and completely destroyed. Diffuse Fire: When fired on Full Auto, the weapon does 1d10+5 damage.
+Little is known about this brutal weapon carried by Slaugth shock-constructs, except they project raking beams of energy capable of turning their victims to clouds of drifting dust. Disintegrate: Any victim suffering [Critical Damage](../rules/critical-damage.md) from this weapon is blasted into a cloud of dust and vapour and completely destroyed. Diffuse Fire: When fired on Full Auto, the weapon does 1d10+5 damage.
 
 _Source: DH1 Ascension, p. 210_

@@ -3,7 +3,7 @@ title: "Veil of Sorrow"
 slug: veil-of-sorrow
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [rt]
 tags: [psychic-power, phantasmancy, line-rt, fan-made]
 sources:
@@ -30,7 +30,7 @@ Discipline: [Phantasmancy](../psychic-disciplines/phantasmancy.md)
 
 ### Rogue Trader
 
-The Shadowseer is capable of creating a psychic field that is part performance and part hallucination, surrounding herself and her allies in this protective veil and confounding her foes. As long as she sustains the power, enemies attempting to use ranged attacks or ranged psychic powers against the Shadowseer or an ally within range of her must pass a Very Hard (–30) [Awareness](../skills/awareness-skill.md) Test before attacking. If they fail, their attacks fall short or miss entirely, regardless of their rolls. If an enemy fails by three or more Degrees of Failure, he falls into a stupor and is Stunned until the end of his next Turn.
+The Shadowseer is capable of creating a psychic field that is part performance and part hallucination, surrounding herself and her allies in this protective veil and confounding her foes. As long as she sustains the power, enemies attempting to use ranged attacks or ranged psychic powers against the Shadowseer or an ally within range of her must pass a Very Hard (–30) [Awareness](../skills/awareness-skill.md) Test before attacking. If they fail, their attacks fall short or miss entirely, regardless of their rolls. If an enemy fails by three or more Degrees of Failure, he falls into a stupor and is [Stunned](../rules/injury-and-healing.md#stunned-rt) until the end of his next Turn.
 
 _Source: RT The Fringe is Yours (fan), p. 63_
 

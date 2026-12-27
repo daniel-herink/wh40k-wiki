@@ -3,7 +3,7 @@ title: "Commissar (OW)"
 slug: commissar-ow
 type: ow-speciality
 created: 2026-12-24
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [ow]
 tags: [speciality, support-specialist, line-ow]
 sources:
@@ -31,7 +31,7 @@ Only War [Support Specialist speciality](specialities.md).
 
 ## Comrade advances
 
-The Commissar does not work alongside a Comrade like the other Player Characters in the squad. To instil the proper amount of fear and motivation into his men, he must act alone, in accordance with his Schola Progenium training. These Advances are gained by the Commissar and improve his ability to lead his men, properly motivating them to bring the Emperor’s will to the stars.
+The Commissar does not work alongside a [Comrade](../rules/comrades.md#comrades-in-combat-ow) like the other Player Characters in the squad. To instil the proper amount of fear and motivation into his men, he must act alone, in accordance with his Schola Progenium training. These Advances are gained by the Commissar and improve his ability to lead his men, properly motivating them to bring the Emperor’s will to the stars.
 
 ### Galvanising Presence
 

@@ -3,7 +3,7 @@ title: "Husk Blade"
 slug: husk-blade
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -21,7 +21,7 @@ class: ["Melee"]
 
 ## Description
 
-Appearing as if made of cracked and pitted bone, a husk blade leaves faint smoke trails as it passes through the air, and instantly evaporates any moisture that comes into contact with its blade. Victims slashed or stabbed by such a blade are reduced to shrivelled corpses that turn to dust in moments, and even those lucky enough to only suffer a glancing hit find much of their vitality dragged away by these deadly weapons. Any living creature that suffers one or more Wounds from a Husk Blade, after reductions from any Armour and Toughness Bonus, also suffers 2d10+5 Toughness Damage. Any living creature that suffers Critical Damage from a husk blade is immediately slain, turning to dust almost instantly, its flesh outlived by the echoes of its dying scream.
+Appearing as if made of cracked and pitted bone, a husk blade leaves faint smoke trails as it passes through the air, and instantly evaporates any moisture that comes into contact with its blade. Victims slashed or stabbed by such a blade are reduced to shrivelled corpses that turn to dust in moments, and even those lucky enough to only suffer a glancing hit find much of their vitality dragged away by these deadly weapons. Any living creature that suffers one or more Wounds from a Husk Blade, after reductions from any Armour and Toughness Bonus, also suffers 2d10+5 Toughness Damage. Any living creature that suffers [Critical Damage](../rules/critical-damage.md) from a husk blade is immediately slain, turning to dust almost instantly, its flesh outlived by the echoes of its dying scream.
 
 _Source: RT The Soul Reaver, p. 114_
 

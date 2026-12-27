@@ -3,7 +3,7 @@ title: "Tau Heavy Gun Drone"
 slug: tau-heavy-gun-drone
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dw]
 tags: [creature, tau-empire, line-dw]
 sources:
@@ -40,7 +40,7 @@ sources:
 
 ### Special rules
 
-**Networked Machine Intelligence:** For every Heavy Gun Drone in the networked team, the BS, Int and Per characteristics are increased by +2. This is recalculated immediately should any be destroyed. When in a Horde, these bonuses are equal to the Horde’s magnitude (to a maximum of +30).
+**Networked Machine Intelligence:** For every Heavy Gun Drone in the networked team, the BS, Int and Per characteristics are increased by +2. This is recalculated immediately should any be destroyed. When in a [Horde](../rules/hordes.md#hordes-dw), these bonuses are equal to the Horde’s magnitude (to a maximum of +30).
 
 _Source: DW The Achilus Assault, p. 112_
 

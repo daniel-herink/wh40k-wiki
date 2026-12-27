@@ -3,7 +3,7 @@ title: "Sentinel Power Lifter (Lathe Pattern, Mark XXV)"
 slug: sentinel-power-lifter-lathe-pattern-mark-xxv
 type: vehicle
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [rt]
 tags: [vehicle, imperial-guard, line-rt]
 sources:
@@ -42,7 +42,7 @@ sources:
 
 **Grab and Smash:** The Omega Dig site is strewn with heavy objects such as crates and barrels that an Explorer piloting the power lifter could use as weapons, picking them up and smashing them down on the larger Rak’Gol beasts. As a Full Action, the lifter may grab such an item and lift it in its powerlifter. Its next attack inflicts an additional d10 Damage, and the object is smashed apart and another must be found. If the hit misses or is parried by the opponent, there is a 50% chance that it will be smashed, but otherwise the pilot may continue to use it. While laden, the walker’s Manoeuvrability becomes –10.
 
-**Open-topped:** Enemies may target the pilot using a Called Shot Attack Option.
+**Open-topped:** Enemies may target the pilot using a [Called Shot](../rules/combat-actions.md#combat-actions-table-rt) Attack Option.
 
 **Walker:** The Sentinel Powerlifter ignores penalties for moving through difficult terrain, and negotiates obstacles such as rock slides and shattered dig machinery without penalty.
 

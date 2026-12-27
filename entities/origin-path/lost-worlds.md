@@ -3,7 +3,7 @@ title: "Lost Worlds"
 slug: lost-worlds
 type: origin-path
 created: 2026-12-24
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [rt]
 tags: [origin-path, trials-and-travails, line-rt]
 sources:
@@ -26,7 +26,7 @@ Pick one of these options and pay its cost from your starting experience.
 
 **Cost:** 400 xp
 
-**Effect:** Add +1 Profit to the group’s total Profit Factor, and gain +1 Fate Point. The player and the GM should work out the details of this lost resource so it can be worked into the campaign story, as needed.
+**Effect:** Add +1 Profit to the group’s total [Profit Factor](../rules/profit-factor-and-acquisition.md#profit-factor-rt), and gain +1 [Fate Point](../rules/fate-points.md#using-fate-points-rt). The player and the GM should work out the details of this lost resource so it can be worked into the campaign story, as needed.
 
 Many worlds are claimed in the name of Rogue Traders, and thus the Imperium. Sometimes, however, these worlds go uncatalogued. Perhaps the Rogue Trader was lost before he or she could record the discovery, or maybe something happened within the family that prevented them from returning. Whatever the case may be, you have come across one of these “lost dynasties” and seized it in the name of your family, or re-discovered a lost ancestral claim.
 

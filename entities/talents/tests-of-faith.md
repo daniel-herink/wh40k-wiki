@@ -3,7 +3,7 @@ title: "Tests of Faith"
 slug: tests-of-faith
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-27
 lines: [dh1]
 tags: [talent, line-dh1]
 sources:
@@ -20,6 +20,6 @@ sources:
 
 ## Rules text
 
-The Battle Sister’s faith has been tested in the fires of combat and she has emerged with her faith tempered and sharpened. Once per game session the Battle Sister may activate an Emperor’s Wrath Faith talent without spending a Fate Point. The effect activates as normal as if the character had spent a Fate Point but not as if she burned a Fate Point.
+The Battle Sister’s faith has been tested in the fires of combat and she has emerged with her faith tempered and sharpened. Once per game session the Battle Sister may activate an Emperor’s Wrath Faith talent without spending a [Fate Point](../rules/fate-points.md#using-fate-points-dh1). The effect activates as normal as if the character had spent a Fate Point but not as if she burned a Fate Point.
 
 _Source: DH1 Blood of Martyrs, p. 84_

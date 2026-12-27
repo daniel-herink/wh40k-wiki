@@ -157,7 +157,7 @@ sources:
 
 ### Description
 
-This stimulant alters the warrior’s adrenal glands, producing a substance that is far more potent. Harvested from the brain of a small, multi-legged, and extremely aggressive predator found on the ruined shell of the Light of Terra and certain space hulks that drift through the Koronus Expanse, Accelerai accelerates the user’s attacks to a blistering tempo. For the drug’s duration, the character may make an extra attack when performing the Multiple Attacks Action. After the effect ends, the character gains a level of Fatigue and must make a Challenging (+0) Toughness Test or suffer a –5 penalty to his Initiative for 1d5 days as the stimulant’s harmful byproducts flush out of his system.
+This stimulant alters the warrior’s adrenal glands, producing a substance that is far more potent. Harvested from the brain of a small, multi-legged, and extremely aggressive predator found on the ruined shell of the Light of Terra and certain space hulks that drift through the Koronus Expanse, Accelerai accelerates the user’s attacks to a blistering tempo. For the drug’s duration, the character may make an extra attack when performing the Multiple Attacks Action. After the effect ends, the character gains a level of [Fatigue](../rules/injury-and-healing.md) and must make a Challenging (+0) Toughness Test or suffer a –5 penalty to his Initiative for 1d5 days as the stimulant’s harmful byproducts flush out of his system.
 
 _Source: RT The Soul Reaver, p. 117_
 
@@ -269,7 +269,7 @@ _Source: RT Hostile Acquisitions, p. 67_
 
 #### Black Crusade
 
-Barrage enhances the users physical abilities to super-human levels for a short period of time but rapidly causes damage to the strained flesh. Effects: The Heretic gains Unnatural Strength (5) and Unnatural Toughness (5) for a number of rounds equal to his base Toughness Bonus. Side Effects: Once the effect has worn, off the Heretic suffers 1d5 temproary Strength and Toughness Damage and becomes Stunned for 1d5 rounds.
+Barrage enhances the users physical abilities to super-human levels for a short period of time but rapidly causes damage to the strained flesh. Effects: The Heretic gains Unnatural Strength (5) and Unnatural Toughness (5) for a number of rounds equal to his base Toughness Bonus. Side Effects: Once the effect has worn, off the Heretic suffers 1d5 temproary Strength and Toughness Damage and becomes [Stunned](../rules/injury-and-healing.md) for 1d5 rounds.
 
 _Source: BC Tome of Excess, p. 42_
 
@@ -345,7 +345,7 @@ _Source: RT Hostile Acquisitions, p. 67 (described under “Burnscour Rain (Pois
 
 ### Description
 
-A variation of synth-skin, cast spray forms a tough rigid coating over broken limbs so the trooper can be more easily transported. The temporary cast has coagulants and counterseptic drugs laced into the material to help fight Blood Loss and infection (reduces Difficulty of [Medicae](../skills/medicae-skill.md) Test to stop Blood Loss by one-step).
+A variation of synth-skin, cast spray forms a tough rigid coating over broken limbs so the trooper can be more easily transported. The temporary cast has coagulants and counterseptic drugs laced into the material to help fight [Blood Loss](../rules/injury-and-healing.md) and infection (reduces Difficulty of [Medicae](../skills/medicae-skill.md) Test to stop Blood Loss by one-step).
 
 _Source: DH1 The Inquisitor's Handbook, p. 185_
 
@@ -749,7 +749,7 @@ _Source: DH1 The Inquisitor's Handbook, p. 130 (described under “Gorsk White G
 
 ### Description
 
-Commonly given to Penal Legionnaries, Halo creates a compliant state suitable for combat prisoner indoctrination. Users can be better readied and even made enthusiastic to meet their coming fate on the battlefield. Other heavily stressed troopers use it to forcibly induce a calmer frame of mind. A dose of Halo adds +10 on all tests to resist Fear and Pinning, but reduces Perception by -10, effects lasts for 1d10 hours.
+Commonly given to Penal Legionnaries, Halo creates a compliant state suitable for combat prisoner indoctrination. Users can be better readied and even made enthusiastic to meet their coming fate on the battlefield. Other heavily stressed troopers use it to forcibly induce a calmer frame of mind. A dose of Halo adds +10 on all tests to resist Fear and [Pinning](../rules/combat-circumstances.md), but reduces Perception by -10, effects lasts for 1d10 hours.
 
 _Source: DH1 The Inquisitor's Handbook, p. 185_
 
@@ -1729,7 +1729,7 @@ _Source: BC Core Rulebook, p. 184_
 
 ### Description
 
-Stimm is a powerful drug that works to mask pain and drive fighters on when their bodies would otherwise give up. A dose of stimm lasts 3d10 Rounds. During this time a character ignores any negative effects to their Characteristics from Damage or Critical Damage and cannot be Stunned. When the stimm wears off, the character takes a –20 penalty to Strength, Toughness and Agility Tests for one hour.
+Stimm is a powerful drug that works to mask pain and drive fighters on when their bodies would otherwise give up. A dose of stimm lasts 3d10 Rounds. During this time a character ignores any negative effects to their Characteristics from Damage or [Critical Damage](../rules/critical-damage.md) and cannot be Stunned. When the stimm wears off, the character takes a –20 penalty to Strength, Toughness and Agility Tests for one hour.
 
 _Source: DH1 Core Rulebook, p. 150_
 

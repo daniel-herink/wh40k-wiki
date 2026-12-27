@@ -3,7 +3,7 @@ title: "Crotalid"
 slug: crotalid
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dw]
 tags: [creature, beasts-and-monsters, line-dw]
 sources:
@@ -31,7 +31,7 @@ sources:
 
 **Traits:** [Crawler](../traits/crawler.md), [Dark Sight](../traits/dark-sight.md), [Natural Weapons.](../traits/natural-weapons.md) (jaws, claws), [Quadruped](../traits/quadruped.md), [Natural Armour](../traits/natural-armour.md) (Scaly hide), [Size](../traits/size.md) (hulking)
 
-**Armour:** Scaly hide (All 3, Horde 3)
+**Armour:** Scaly hide (All 3, [Horde](../rules/hordes.md#hordes-dw) 3)
 
 **Threat Rating:** Troop
 

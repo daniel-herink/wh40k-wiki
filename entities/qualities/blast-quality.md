@@ -3,7 +3,7 @@ title: "Blast"
 slug: blast-quality
 type: quality
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [quality, weapon-quality, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -42,7 +42,7 @@ Same text in: RT Core Rulebook, p. 116; DW Core Rulebook, p. 143; BC Core Rulebo
 
 ### Only War
 
-Blast Weapons: If a weapon with the Blast Quality inflicts Damage upon a Formation (after the reductions for Armour and Toughness Bonus) and would kill 1 Underling, it kills 2 additional Underlings. If the attack inflicts Righteous Fury, it kills an additional number of Underlings equal to the value of its Blast Quality instead.
+Blast Weapons: If a weapon with the Blast Quality inflicts Damage upon a Formation (after the reductions for Armour and Toughness Bonus) and would kill 1 Underling, it kills 2 additional Underlings. If the attack inflicts [Righteous Fury](../rules/attacks.md), it kills an additional number of Underlings equal to the value of its Blast Quality instead.
 
 _Source: OW Enemies of the Imperium, p. 128_
 

@@ -3,7 +3,7 @@ title: "Hekatrix Bloodbride"
 slug: hekatrix-bloodbride
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [rt, ow]
 tags: [creature, dark-eldar, line-rt, line-ow]
 sources:
@@ -65,7 +65,7 @@ Anyalra’s favoured handmaidens, the Bloodbrides are gladiators at the height o
 
 #### Delicate Lethality (Talent)
 
-The warriors of the Withered Blade are well-versed in the art of slaying with the tiniest wounds, leaving their prey bleeding and crippled upon the ground with only the smallest and most precise cuts. When a character with this Talent makes a Called Shot attack with a melee weapon or unarmed attack, the weapon counts as having the [Crippling](../qualities/crippling-quality.md) (5) Quality. In addition, this character’s unarmed attacks deal Rending Damage instead of Impact Damage.
+The warriors of the Withered Blade are well-versed in the art of slaying with the tiniest wounds, leaving their prey bleeding and crippled upon the ground with only the smallest and most precise cuts. When a character with this Talent makes a [Called Shot](../rules/combat-actions.md) attack with a melee weapon or unarmed attack, the weapon counts as having the [Crippling](../qualities/crippling-quality.md) (5) Quality. In addition, this character’s unarmed attacks deal Rending Damage instead of Impact Damage.
 
 _Source: RT The Soul Reaver, p. 125_
 

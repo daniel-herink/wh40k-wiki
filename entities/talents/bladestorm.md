@@ -3,7 +3,7 @@ title: "Bladestorm"
 slug: bladestorm
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-27
 lines: [rt]
 tags: [talent, line-rt, fan-made]
 authority: fan
@@ -25,7 +25,7 @@ sources:
 
 ## Rules text
 
-When the Harlequin scores Righteous Fury while wielding a Shuriken weapon of any kind, damage rolls are resolved at Pen 12 instead of the weapon’s normal Penetration value for that hit.
+When the Harlequin scores [Righteous Fury](../rules/attacks.md#righteous-fury-rt) while wielding a Shuriken weapon of any kind, damage rolls are resolved at Pen 12 instead of the weapon’s normal Penetration value for that hit.
 
 _Source: RT The Fringe is Yours, p. 8 (fan)_
 

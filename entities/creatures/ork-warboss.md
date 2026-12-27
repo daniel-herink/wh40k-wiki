@@ -3,7 +3,7 @@ title: "Ork Warboss"
 slug: ork-warboss
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [rt, dw, ow]
 tags: [creature, orks, line-rt, line-dw, line-ow]
 sources:
@@ -148,7 +148,7 @@ _Source: DW Mark of the Xenos, p. 64_
 
 #### Special rules
 
-**Boss Pole:** All allied Orks within sight of a Warboss wearing a boss pole gain a +10 bonus to Fear and Pinning Tests. Additionally, if a boss pole is adorned with trophies taken from the greatest champions of a foe (the helmets of [Space Marines](../creatures/space-marine.md), the weaponry of an Incubus, etc.), increase the value of the Warboss’ Fear Trait against that foe by 1.
+**Boss Pole:** All allied Orks within sight of a Warboss wearing a boss pole gain a +10 bonus to Fear and [Pinning](../rules/combat-circumstances.md) Tests. Additionally, if a boss pole is adorned with trophies taken from the greatest champions of a foe (the helmets of [Space Marines](../creatures/space-marine.md), the weaponry of an Incubus, etc.), increase the value of the Warboss’ Fear Trait against that foe by 1.
 
 _Source: OW Enemies of the Imperium, p. 50_
 

@@ -3,7 +3,7 @@ title: "Vigilance Servitor"
 slug: vigilance-servitor
 type: creature
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dh2]
 tags: [creature, servitors-and-servo-skulls, line-dh2]
 sources:
@@ -46,7 +46,7 @@ sources:
 
 ### Special rules
 
-**Laxity Begets Heresy:** A Vigilance Servitor ignores all effects of Fatigue except for death.
+**Laxity Begets Heresy:** A Vigilance Servitor ignores all effects of [Fatigue](../rules/injury-and-healing.md#fatigue-dh2) except for death.
 
 _Source: DH2 Enemies Within, p. 88_
 

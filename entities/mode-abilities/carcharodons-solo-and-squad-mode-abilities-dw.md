@@ -3,7 +3,7 @@ title: "Carcharodons Solo and Squad Mode Abilities (DW)"
 slug: carcharodons-solo-and-squad-mode-abilities-dw
 type: mode-abilities
 created: 2026-12-23
-updated: 2026-12-24
+updated: 2026-12-27
 lines: [dw]
 tags: [solo-mode, squad-mode, chapter, line-dw]
 sources:
@@ -26,7 +26,7 @@ See also: [Carcharodons Chapter Advances](../alternate-ranks/carcharodons-chapte
 
 The Carcharodons excel in brutal close combat and value the ability to do as much Damage as possible in a brief amount of time. Once per combat, the Battle-Brother may activate this Solo Mode Ability. Until the end of his next Turn, all of the Battle-Brother’s attacks made in melee and at Point Blank Range deal additional Damage equal to half of his unmodified Willpower Bonus, rounding up.
 
-**Improvements:** At Rank 3, the Battle-Brother’s additional Damage becomes equal to his full unmodified Willpower Bonus. At Rank 5, he gains the choice; instead of the usual bonus for Carnage, he may choose to have one hit (not attack) in melee or Point Blank Range deal additional magnitude Damage to a Horde equal to his unmodified Willpower Bonus. At Rank 7, when the Battle-Brother is benefiting from Carnage, he may take the Multiple Attacks Action to make two melee attacks against every opponent in melee range with him. These attacks benefit from the Carnage Damage bonus.
+**Improvements:** At Rank 3, the Battle-Brother’s additional Damage becomes equal to his full unmodified Willpower Bonus. At Rank 5, he gains the choice; instead of the usual bonus for Carnage, he may choose to have one hit (not attack) in melee or Point Blank Range deal additional magnitude Damage to a [Horde](../rules/hordes.md#hordes-dw) equal to his unmodified Willpower Bonus. At Rank 7, when the Battle-Brother is benefiting from Carnage, he may take the Multiple Attacks Action to make two melee attacks against every opponent in melee range with him. These attacks benefit from the Carnage Damage bonus.
 
 _Source: DW Honour the Chapter, p. 96_
 

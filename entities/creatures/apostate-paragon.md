@@ -3,7 +3,7 @@ title: "Apostate Paragon"
 slug: apostate-paragon
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [bc]
 tags: [creature, chaos-space-marines, line-bc]
 sources:
@@ -21,7 +21,7 @@ sources:
 |---|---|---|---|---|---|---|---|---|
 | 48 (2) | 48 | 53 (7) | 42 (5) | 40 | 34 | 38 | 50 | 40 |
 
-**Infamy:** 40
+**[Infamy](../rules/infamy.md#infamy-bc):** 40
 
 **Movement:** 4/8/12/24
 

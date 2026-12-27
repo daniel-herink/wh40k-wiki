@@ -3,7 +3,7 @@ title: "Squat"
 slug: squat
 type: home-world
 created: 2026-12-24
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dh1]
 tags: [home-world, fan-made, line-dh1]
 sources:
@@ -35,7 +35,7 @@ sources:
 
 **Starting wounds:** 1d5+8
 
-**Fate points:** roll 1d10: 1–4 gives 1, 5–10 gives 2
+**[Fate points](../rules/fate-points.md#using-fate-points-dh1):** roll 1d10: 1–4 gives 1, 5–10 gives 2
 
 | Weapon Skill | Ballistic Skill | Strength | Toughness | Agility | Intelligence | Perception | Willpower | Fellowship |
 |---|---|---|---|---|---|---|---|---|

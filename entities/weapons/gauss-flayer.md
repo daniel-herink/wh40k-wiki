@@ -3,7 +3,7 @@ title: "Gauss Flayer"
 slug: gauss-flayer
 type: weapon
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [rt]
 tags: [weapon, line-rt, fan-made]
 authority: fan
@@ -25,6 +25,6 @@ class: ["Basic", "\u2013"]
 
 ## Description
 
-The basic weapon of the Necron legions, the Gauss Flayer emits a molecular disassembler beam that can reduce a target to its constituent atoms. The weapon contains an axe-like bayonet for emergencies. Gauss: The weapon scores Righteous Fury on a roll of a 9 or 10. In the hands of an NPC, this simply grants the ability to score Fury. In the hands of one who can naturally score Fury, the roll is automatically confirmed.
+The basic weapon of the Necron legions, the Gauss Flayer emits a molecular disassembler beam that can reduce a target to its constituent atoms. The weapon contains an axe-like bayonet for emergencies. Gauss: The weapon scores [Righteous Fury](../rules/attacks.md#righteous-fury-rt) on a roll of a 9 or 10. In the hands of an NPC, this simply grants the ability to score Fury. In the hands of one who can naturally score Fury, the roll is automatically confirmed.
 
 _Source: RT Fear and Loathing 1.5.2, p. 91 (fan)_

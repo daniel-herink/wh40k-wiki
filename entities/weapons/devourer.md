@@ -24,7 +24,7 @@ class: ["Basic"]
 
 ## Description
 
-A Devourer is a conical lump of flesh that showers its target with a mass of worm-like parasites that burrow through flesh and armour, thus eating the target alive. Brain Leech Worms: A Devourer may be host to these more voracious and deadly variety of creatures. A Devourer with Brain Leech Worms does 2d10+6 R damage, and if it inflicts any damage on a squad of Battle-Brothers, the squad suffers one additional point of Cohesion damage.
+A Devourer is a conical lump of flesh that showers its target with a mass of worm-like parasites that burrow through flesh and armour, thus eating the target alive. Brain Leech Worms: A Devourer may be host to these more voracious and deadly variety of creatures. A Devourer with Brain Leech Worms does 2d10+6 R damage, and if it inflicts any damage on a squad of Battle-Brothers, the squad suffers one additional point of [Cohesion](../rules/cohesion-and-modes.md#cohesion-dw) damage.
 
 _Source: DW Core Rulebook, p. 373_
 

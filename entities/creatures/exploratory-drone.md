@@ -3,7 +3,7 @@ title: "Exploratory Drone"
 slug: exploratory-drone
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dw]
 tags: [creature, tau-empire, line-dw]
 sources:
@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 15
 
-**Armour:** Machine Chassis (All 5, Horde 5)
+**Armour:** Machine Chassis (All 5, [Horde](../rules/hordes.md#hordes-dw) 5)
 
 **Skills:** [Acrobatics](../skills/acrobatics-skill.md) (Ag), [Concealment](../skills/concealment-skill.md) (Ag) +20, [Awareness](../skills/awareness-skill.md) (Per) +10, [Dodge](../skills/dodge-skill.md) (Ag), [Search](../skills/search-skill.md) (Per), [Tech-Use](../skills/tech-use-skill.md) (Int) +20
 

@@ -3,7 +3,7 @@ title: "Succubus"
 slug: succubus
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [ow, dh2]
 tags: [creature, dark-eldar, line-ow, line-dh2]
 sources:
@@ -142,7 +142,7 @@ _Source: OW Enemies of the Imperium, p. 85_
 
 #### Special rules
 
-**Mistress of Death:** Whenever a Succubus kills a Master level NPC or a Player Character, she regains one Fate point spent earlier in that combat encounter.
+**Mistress of Death:** Whenever a Succubus kills a Master level NPC or a Player Character, she regains one [Fate point](../rules/fate-points.md) spent earlier in that combat encounter.
 
 _Source: DH2 Enemies Without, p. 116_
 

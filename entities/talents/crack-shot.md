@@ -3,7 +3,7 @@ title: "Crack Shot"
 slug: crack-shot
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-27
 lines: [dh1, rt, dw, bc, ow]
 tags: [talent, line-dh1, line-rt, line-dw, line-bc, line-ow]
 sources:
@@ -28,7 +28,7 @@ sources:
 
 ## Rules text
 
-You are able to target your shots at the places where they will inflict more harm. When your ranged attack deals Critical Damage, you deal an extra 2 points.
+You are able to target your shots at the places where they will inflict more harm. When your ranged attack deals [Critical Damage](../rules/critical-damage.md), you deal an extra 2 points.
 
 _Source: DH1 Core Rulebook, p. 115_
 

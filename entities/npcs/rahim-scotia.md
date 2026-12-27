@@ -3,7 +3,7 @@ title: "Rahim Scotia"
 slug: rahim-scotia
 type: npc
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [bc]
 tags: [npc, heretics-and-cultists, line-bc]
 sources:
@@ -22,7 +22,7 @@ sources:
 |---|---|---|---|---|---|---|---|---|
 | 55 | 55 | 55 | 41 | 50 (8) | 40 | 40 | 52 | 45 |
 
-**Infamy:** 40
+**[Infamy](../rules/infamy.md#infamy-bc):** 40
 
 **Movement:** 8/16/24/48
 

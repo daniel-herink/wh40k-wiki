@@ -3,7 +3,7 @@ title: "Forsaken (BC)"
 slug: forsaken-bc
 type: bc-archetype
 created: 2026-12-24
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [bc]
 tags: [archetype, line-bc]
 sources:
@@ -31,7 +31,7 @@ Black Crusade [archetype](archetypes.md).
 
 ### Resourceful
 
-Forsaken are well acquainted with the challenges of operating alone, chief among them the need for supplies. The Forsaken gains a +10 to his Infamy Test when obtaining an item or items with an Availability of Rare or lower.
+Forsaken are well acquainted with the challenges of operating alone, chief among them the need for supplies. The Forsaken gains a +10 to his [Infamy](../rules/infamy.md#infamy-bc) Test when obtaining an item or items with an Availability of Rare or lower.
 
 _Source: BC Core Rulebook, p. 59–60_
 

@@ -3,7 +3,7 @@ title: "Hemsk Av\u2019Lyd"
 slug: hemsk-avlyd
 type: npc
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [bc]
 tags: [npc, heretics-and-cultists, line-bc]
 sources:
@@ -20,7 +20,7 @@ sources:
 |---|---|---|---|---|---|---|---|---|
 | 54 | 36 | 52 (9) | 48 (16) | 68 (10) | 49 | 53 | 68 | 42 |
 
-**Infamy:** 39
+**[Infamy](../rules/infamy.md#infamy-bc):** 39
 
 **Movement:** 10/20/30/60
 

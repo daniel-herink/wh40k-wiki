@@ -3,7 +3,7 @@ title: "Fortune"
 slug: fortune-motivation
 type: origin-path
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-27
 lines: [rt]
 tags: [origin-path, motivation, line-rt]
 sources:
@@ -16,7 +16,7 @@ Origin Path stage: [Motivation](motivation.md)
 
 ## Effect
 
-+1 Fate Point.
++1 [Fate Point](../rules/fate-points.md#using-fate-points-rt).
 
 ## Background
 

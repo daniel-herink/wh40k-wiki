@@ -3,7 +3,7 @@ title: "Hotshot Pilot"
 slug: hotshot-pilot
 type: talent
 created: 2026-12-22
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [rt, bc, ow, dh2]
 tags: [talent, line-rt, line-bc, line-ow, line-dh2]
 sources:
@@ -46,6 +46,6 @@ _Source: OW Core Rulebook, p. 147_
 
 When the situation calls for it, the opeator stretches the bounds of his abilities, displaying impressive feats of manoeuvring. This experience has also taught the Acolyte how to recover from what might become fatal mishaps for a less skilled operator attempting such manoeuvres.
 
-When the Acolyte succeeds on an [Operate](../skills/operate-skill.md) test (or [Survival](../skills/survival-skill.md) test in the case of a living steed), he may voluntarily suffer 1 level of Fatigue to add a number of degrees of success equal to half of his Agility bonus. When the Acolyte fails an Operate test (or Survival test in the case of a living steed), he may voluntarily suffer 1 level of Fatigue in order to reduce the degrees of failure by an amount equal to his Agility bonus, to a minimum of 1.
+When the Acolyte succeeds on an [Operate](../skills/operate-skill.md) test (or [Survival](../skills/survival-skill.md) test in the case of a living steed), he may voluntarily suffer 1 level of [Fatigue](../rules/injury-and-healing.md) to add a number of degrees of success equal to half of his Agility bonus. When the Acolyte fails an Operate test (or Survival test in the case of a living steed), he may voluntarily suffer 1 level of Fatigue in order to reduce the degrees of failure by an amount equal to his Agility bonus, to a minimum of 1.
 
 _Source: DH2 Enemies Without, p. 64_

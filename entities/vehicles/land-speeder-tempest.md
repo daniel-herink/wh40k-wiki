@@ -3,7 +3,7 @@ title: "Land Speeder Tempest"
 slug: land-speeder-tempest
 type: vehicle
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dw]
 tags: [vehicle, space-marines, line-dw]
 sources:
@@ -32,7 +32,7 @@ sources:
 
 **Carrying Capacity:** None
 
-**Renown:** Respected
+**[Renown](../rules/missions.md#renown-dw):** Respected
 
 ### Weapons
 

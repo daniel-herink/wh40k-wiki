@@ -3,7 +3,7 @@ title: "Sage (DH2)"
 slug: sage-dh2
 type: dh2-role
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-27
 lines: [dh2]
 tags: [role, line-dh2]
 sources:
@@ -23,7 +23,7 @@ Brilliant minds with a talent for numbers, logic, and cyphers; dedicated scholar
 
 **Role Talent:** [Ambidextrous](../talents/ambidextrous.md) or [Clues from the Crowds](../talents/clues-from-the-crowds.md)
 
-**Role Bonus:** _Quest for Knowledge:_ In addition to the normal uses of Fate points (see page 293), a Sage character may spend a Fate point to automatically succeed at a Logic or any Lore skill test with a number of degrees of success equal to his Intelligence bonus.
+**Role Bonus:** _Quest for Knowledge:_ In addition to the normal uses of [Fate points](../rules/fate-points.md#using-fate-points-dh2) (see page 293), a Sage character may spend a Fate point to automatically succeed at a Logic or any Lore skill test with a number of degrees of success equal to his Intelligence bonus.
 
 **Recommended for these backgrounds:** [Adepta Sororitas](../backgrounds/adepta-sororitas-dh2.md), [Adeptus Administratum](../backgrounds/adeptus-administratum-dh2.md), [Adeptus Astra Telepathica](../backgrounds/adeptus-astra-telepathica-dh2.md), [Adeptus Mechanicus](../backgrounds/adeptus-mechanicus-dh2.md), [Exorcised](../backgrounds/exorcised-dh2.md), [Heretek](../backgrounds/heretek-dh2.md)
 

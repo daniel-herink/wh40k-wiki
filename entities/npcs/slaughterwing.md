@@ -3,7 +3,7 @@ title: "Slaughterwing"
 slug: slaughterwing
 type: npc
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [bc]
 tags: [npc, daemons-of-khorne, line-bc]
 sources:
@@ -20,7 +20,7 @@ sources:
 |---|---|---|---|---|---|---|---|---|
 | 79 | 55 | 62 (12) | 60 (11) | 88 (12) | 54 | 58 | 60 | 47 |
 
-**Infamy:** 93
+**[Infamy](../rules/infamy.md#infamy-bc):** 93
 
 **Movement:** 14/28/42/84
 

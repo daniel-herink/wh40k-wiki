@@ -3,7 +3,7 @@ title: "Bike"
 slug: bike
 type: trait
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-27
 lines: [ow, dh2]
 tags: [trait, vehicle-trait, line-ow, line-dh2]
 sources:
@@ -24,7 +24,7 @@ Applies to: vehicles.
 
 ## Rules text
 
-The smallest sub-type of vehicles, bikes take many different forms from the iron steeds ridden by the Adeptus Astartes, to the nimble darts of the Eldar, right through to the smokebelching contraptions favoured by the Orks. Bikes follow all the standard rules for vehicles and are treated as having the Open-Topped Vehicle Trait. However, due to their size and lower profiles, in Melee those attacking a vehicle with the Bike Vehicle Trait can choose between the rider and the vehicle without needing to make a Called Shot. Additionally, Bikes may make the specialist Hit & Run Action, as described on page 273, but may never make Ram! Actions. Bikes are usually Wheeled Vehicles, but can be Skimmers and, in some rare circumstances, Tracked Vehicles.
+The smallest sub-type of vehicles, bikes take many different forms from the iron steeds ridden by the Adeptus Astartes, to the nimble darts of the Eldar, right through to the smokebelching contraptions favoured by the Orks. Bikes follow all the standard rules for vehicles and are treated as having the Open-Topped Vehicle Trait. However, due to their size and lower profiles, in Melee those attacking a vehicle with the Bike Vehicle Trait can choose between the rider and the vehicle without needing to make a [Called Shot](../rules/combat-actions.md). Additionally, Bikes may make the specialist Hit & Run Action, as described on page 273, but may never make Ram! Actions. Bikes are usually Wheeled Vehicles, but can be Skimmers and, in some rare circumstances, Tracked Vehicles.
 
 _Source: OW Core Rulebook, p. 213_
 

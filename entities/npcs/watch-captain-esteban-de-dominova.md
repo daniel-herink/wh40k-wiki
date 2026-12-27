@@ -3,7 +3,7 @@ title: "Watch Captain Esteban de Dominova"
 slug: watch-captain-esteban-de-dominova
 type: npc
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dw]
 tags: [npc, people-of-the-imperium, line-dw]
 sources:
@@ -56,7 +56,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 #### Special rules
 
-**Special:** The wielder may spend Fate Points to augment the damage it inflicts when fighting aliens of any type. This augmentation is declared before damage is rolled, and each Fate Point spent adds an additional d10 to the weapon’s damage for that attack only. When fighting Enslavers, the result of the extra d10 is doubled, and any Enslaver [Mind Slave](../creatures/mind-slave.md) struck by the weapon (even if no Fate Points are spent) is immediately slain as its link to its xenos puppet-master is severed. See The Maul of the Gatekeeper sidebar on page 20 for more information about The Maul of the Gatekeeper.
+**Special:** The wielder may spend [Fate Points](../rules/fate-points.md#using-fate-points-dw) to augment the damage it inflicts when fighting aliens of any type. This augmentation is declared before damage is rolled, and each Fate Point spent adds an additional d10 to the weapon’s damage for that attack only. When fighting Enslavers, the result of the extra d10 is doubled, and any Enslaver [Mind Slave](../creatures/mind-slave.md) struck by the weapon (even if no Fate Points are spent) is immediately slain as its link to its xenos puppet-master is severed. See The Maul of the Gatekeeper sidebar on page 20 for more information about The Maul of the Gatekeeper.
 
 _Source: DW Ark of Lost Souls, p. 140_
 

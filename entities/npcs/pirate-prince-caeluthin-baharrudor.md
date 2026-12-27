@@ -3,7 +3,7 @@ title: "Pirate Prince Caeluthin Baharrudor"
 slug: pirate-prince-caeluthin-baharrudor
 type: npc
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [rt]
 tags: [npc, eldar, line-rt]
 sources:
@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 20
 
-**Fate Points:** 3
+**[Fate Points](../rules/fate-points.md#using-fate-points-rt):** 3
 
 **Skills:** [Acrobatics](../skills/acrobatics-skill.md) (Ag), [Awareness](../skills/awareness-skill.md) (Per) +10, [Barter](../skills/barter-skill.md) (Fel) +10, [Charm](../skills/charm-skill.md) (Fel) +10, [Command](../skills/command-skill.md) (Fel) +20, [Common Lore](../skills/common-lore-skill.md) (Koronus Expanse) (Int) +20, [Deceive](../skills/deceive-skill.md) (Fel) +20, [Dodge](../skills/dodge-skill.md) (Ag) +10, [Evaluate](../skills/evaluate-skill.md) (Int) +10, [Forbidden Lore](../skills/forbidden-lore-skill.md) (Pirates) (Int), [Forbidden Lore](../skills/forbidden-lore-skill.md) (The Black Library) (Int), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Xenos) (Int) +20, [Forbidden Lore](../skills/forbidden-lore-skill.md) (The Warp) +10, [Gamble](../skills/gamble-skill.md) (Int) +10, [Intimidate](../skills/intimidate-skill.md) (S), [Literacy](../skills/literacy-skill.md) (Int), [Medicae](../skills/medicae-skill.md) (Int), [Navigation](../skills/navigation-skill.md) (Stellar) (Int) +20, [Navigation](../skills/navigation-skill.md) (Webway) (Int) +10, [Pilot](../skills/pilot-skill.md) (Flyers) (Ag) +10, [Pilot](../skills/pilot-skill.md) (Personal) (Ag), [Pilot](../skills/pilot-skill.md) (Space Craft) (Ag) +20, [Silent Move](../skills/silent-move-skill.md) (Ag) +10, [Scrutiny](../skills/scrutiny-skill.md) (Per) +10, [Speak Language](../skills/speak-language-skill.md) (Eldar) (Int) +10, [Speak Language](../skills/speak-language-skill.md) (Low Gothic) (Int) +10, [Speak Language](../skills/speak-language-skill.md) (Trader’s Cant) (Int), [Trade](../skills/trade-skill.md) (Voidfarer) (Ag) +20
 

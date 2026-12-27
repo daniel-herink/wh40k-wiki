@@ -3,7 +3,7 @@ title: "Tervigon"
 slug: tervigon
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dw]
 tags: [creature, tyranids, line-dw]
 sources:
@@ -72,7 +72,7 @@ Mostly Dead is Insufficient: Reports have reached Erioch of a heavily wounded Hi
 
 **Stinger Salvo:** Embedded in the Tervigon’s carapace are rows of metre-long, poisoned spines that the creature can fire by means of incredibly strong muscle contractions to rain a shower of deadly missiles into the ranks of the foe. Typical targets are enemy infantry. Basic: 50m; –/–/12; 2d10+3 R; Pen 6; Clip –; Rld –; Razor Sharp, Tearing, Toxic.
 
-**Spawn Termagants:** A Tervigon may spawn Termagants as a Free Action each turn, creating a Horde of Magnitude equal to a 2d10 roll. If it spawns Termagants in the presence of an existing Horde, instead increase that Horde’s Magnitude by 2d10. If any double is rolled when spawning Termagants, the Tervigon’s incubation chamber has been emptied, and it will be unable to spawn more until it has had a chance to consume and digest fresh bio-mass.
+**Spawn Termagants:** A Tervigon may spawn Termagants as a Free Action each turn, creating a [Horde](../rules/hordes.md#hordes-dw) of Magnitude equal to a 2d10 roll. If it spawns Termagants in the presence of an existing Horde, instead increase that Horde’s Magnitude by 2d10. If any double is rolled when spawning Termagants, the Tervigon’s incubation chamber has been emptied, and it will be unable to spawn more until it has had a chance to consume and digest fresh bio-mass.
 
 **Brood Progenitor:** A Termagant Horde with any members within 15 meters of a Tervigon may use its Willpower characteristic in place of their own. They also gain the benefits of the Adrenal Gland and Toxin Sac biomorphs if the Tervigon possesses them. However, should a Tervigon be slain, all Termagant Hordes with any members within 15 meters immediately suffer 2d10 Magnitude damage from psychic backlash.
 

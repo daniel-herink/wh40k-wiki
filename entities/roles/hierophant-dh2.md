@@ -3,7 +3,7 @@ title: "Hierophant (DH2)"
 slug: hierophant-dh2
 type: dh2-role
 created: 2026-12-24
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dh2]
 tags: [role, line-dh2]
 sources:
@@ -23,7 +23,7 @@ Zealous followers of the Emperor with an unwavering devotion to the faith; they 
 
 **Role Talent:** [Double Team](../talents/double-team.md) or [Hatred](../talents/hatred.md) (Pick One)
 
-**Role Bonus:** _Sway the Masses:_ In addition to the normal uses of Fate points (see page 293), a Hierophant character may spend a Fate point to automatically succeed at a [Charm](../skills/charm-skill.md), [Command](../skills/command-skill.md), or [Intimidate](../skills/intimidate-skill.md) skill test with a number of degrees of success equal to his Willpower bonus.
+**Role Bonus:** _Sway the Masses:_ In addition to the normal uses of [Fate points](../rules/fate-points.md#using-fate-points-dh2) (see page 293), a Hierophant character may spend a Fate point to automatically succeed at a [Charm](../skills/charm-skill.md), [Command](../skills/command-skill.md), or [Intimidate](../skills/intimidate-skill.md) skill test with a number of degrees of success equal to his Willpower bonus.
 
 **Recommended for these backgrounds:** [Adeptus Administratum](../backgrounds/adeptus-administratum-dh2.md), [Adeptus Mechanicus](../backgrounds/adeptus-mechanicus-dh2.md), [Adeptus Ministorum](../backgrounds/adeptus-ministorum-dh2.md), [Exorcised](../backgrounds/exorcised-dh2.md), [Imperial Guard](../backgrounds/imperial-guard-dh2.md), [Imperial Navy](../backgrounds/imperial-navy-dh2.md), [Rogue Trader Fleet](../backgrounds/rogue-trader-fleet-dh2.md)
 

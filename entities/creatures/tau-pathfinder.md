@@ -3,7 +3,7 @@ title: "Tau Pathfinder"
 slug: tau-pathfinder
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dw]
 tags: [creature, tau-empire, line-dw]
 sources:
@@ -64,7 +64,7 @@ The Deathwatch considers Pathfinder teams high priority targets. When encountere
 
 ### Pathfinders and Hordes
 
-Pathfinders usually operate in smaller squads and will only very rarely be encountered as a Horde. When they form a Horde, Pathfinders gain the Fighting Withdrawal and Fire Drill Traits.
+Pathfinders usually operate in smaller squads and will only very rarely be encountered as a [Horde](../rules/hordes.md#hordes-dw). When they form a Horde, Pathfinders gain the Fighting Withdrawal and Fire Drill Traits.
 
 ### Addendum by Codicier Taelon
 

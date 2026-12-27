@@ -3,7 +3,7 @@ title: "DeKaul"
 slug: dekaul
 type: npc
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [bc]
 tags: [npc, heretics-and-cultists, line-bc]
 sources:
@@ -21,7 +21,7 @@ sources:
 |---|---|---|---|---|---|---|---|---|
 | 46 | 42 | 47 | 38 | 52 | 53 | 51 | 45 | 62 |
 
-**Infamy:** 48
+**[Infamy](../rules/infamy.md#infamy-bc):** 48
 
 **Movement:** 5/10/15/30
 

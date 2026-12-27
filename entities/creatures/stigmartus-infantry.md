@@ -3,7 +3,7 @@ title: "Stigmartus Infantry"
 slug: stigmartus-infantry
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dw]
 tags: [creature, heretics-and-cultists, line-dw]
 sources:
@@ -29,7 +29,7 @@ sources:
 
 **Talents:** [Basic Weapon Training](../talents/basic-weapon-training.md) (Las, SP), [Melee Weapon Training](../talents/melee-weapon-training.md) (Primitive), [Pistol Training](../talents/pistol-training.md) (Las, SP), [Hatred](../talents/hatred.md) (any one; Ecclesiarchy, Imperial Guard, Space Marines), [Thrown Weapon Training](../talents/thrown-weapon-training.md) (Universal)
 
-**Traits:** [Blood Soaked Tide](../traits/blood-soaked-tide.md) (Horde), [Disciplined](../traits/disciplined.md) (Horde), [Fighting Withdrawal](../traits/fighting-withdrawal.md) (Horde)
+**Traits:** [Blood Soaked Tide](../traits/blood-soaked-tide.md) ([Horde](../rules/hordes.md#hordes-dw)), [Disciplined](../traits/disciplined.md) (Horde), [Fighting Withdrawal](../traits/fighting-withdrawal.md) (Horde)
 
 **Armour:** [Flak Armour](../armour/flak-armour.md) (All 4)
 

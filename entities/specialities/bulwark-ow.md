@@ -3,7 +3,7 @@ title: "Bulwark (OW)"
 slug: bulwark-ow
 type: ow-speciality
 created: 2026-12-24
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [ow]
 tags: [speciality, advanced, line-ow]
 sources:
@@ -29,7 +29,7 @@ Only War [advanced speciality](specialities.md).
 
 ## Specialist advances
 
-The Bulwark may purchase the following Advances to enhance his own abilities or the abilities of his Comrade.
+The Bulwark may purchase the following Advances to enhance his own abilities or the abilities of his [Comrade](../rules/comrades.md#comrades-in-combat-ow).
 
 ### Escalating Rage
 
@@ -37,7 +37,7 @@ The Bulwark may purchase the following Advances to enhance his own abilities or 
 
 **Cost:** 400 xp
 
-While the Bulwark is in a Frenzy, whenever an enemy inflicts Critical Damage upon an ally within 10 metres or hits a Comrade within 10 metres, the Bulwark increases the value of his Unnatural Strength and Unnatural Toughness Traits by +1 until the end of the encounter. These Traits cannot exceed Unnatural Strength (8) and Unnatural Toughness (8) this way.
+While the Bulwark is in a Frenzy, whenever an enemy inflicts [Critical Damage](../rules/critical-damage.md) upon an ally within 10 metres or hits a Comrade within 10 metres, the Bulwark increases the value of his Unnatural Strength and Unnatural Toughness Traits by +1 until the end of the encounter. These Traits cannot exceed Unnatural Strength (8) and Unnatural Toughness (8) this way.
 
 ### Shattering Blow
 
@@ -45,7 +45,7 @@ While the Bulwark is in a Frenzy, whenever an enemy inflicts Critical Damage upo
 
 **Cost:** 600 xp
 
-While the Bulwark is in a Frenzy, whenever he inflicts Righteous Fury with a Melee Attack, he also inflicts a hit on each other target within a number of metres equal to his Strength Bonus (other than himself) with the following profile: 1d10+SB I; Pen 0; Concussive.
+While the Bulwark is in a Frenzy, whenever he inflicts [Righteous Fury](../rules/attacks.md#righteous-fury-ow) with a Melee Attack, he also inflicts a hit on each other target within a number of metres equal to his Strength Bonus (other than himself) with the following profile: 1d10+SB I; Pen 0; Concussive.
 
 _Source: OW Shield of Humanity, p. 63–66_
 

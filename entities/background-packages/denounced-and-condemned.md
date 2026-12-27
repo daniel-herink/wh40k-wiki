@@ -3,7 +3,7 @@ title: "Denounced and Condemned"
 slug: denounced-and-condemned
 type: background-package
 created: 2026-12-24
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dh1]
 tags: [background-package, line-dh1]
 sources:
@@ -21,7 +21,7 @@ Dark Heresy [background package](background-packages.md), chosen at character cr
 
 ## Effects
 
-**Fate Point:** You are fated to greater ends than you dream and so begin play with one additional Fate Point.
+**[Fate Point](../rules/fate-points.md#using-fate-points-dh1):** You are fated to greater ends than you dream and so begin play with one additional Fate Point.
 
 **Insanity Points:** The methods of question and confinement you endured have scarred your mind. You start the game with 2d10 Insanity Points.
 

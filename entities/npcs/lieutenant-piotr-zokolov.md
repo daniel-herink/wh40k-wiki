@@ -3,7 +3,7 @@ title: "Lieutenant Piotr Zokolov"
 slug: lieutenant-piotr-zokolov
 type: npc
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dh1]
 tags: [npc, people-of-the-imperium, line-dh1]
 sources:
@@ -25,7 +25,7 @@ sources:
 
 **Wounds:** 16
 
-**Fate Points:** 2
+**[Fate Points](../rules/fate-points.md#using-fate-points-dh1):** 2
 
 **Skills:** [Carouse](../skills/carouse-skill.md) (T), [Climb](../skills/climb-skill.md) (S), [Common Lore](../skills/common-lore-skill.md) (Imperial Creed, Imperial Guard, Imperium, War) (Int), [Command](../skills/command-skill.md) (Fel) +20, [Demolition](../skills/demolition-skill.md) (Int), [Dodge](../skills/dodge-skill.md) (Ag), [Drive](../skills/drive-skill.md) (Ground Vehicle) (Ag), [Intimidate](../skills/intimidate-skill.md) (S) +10, [Medicae](../skills/medicae-skill.md) (Int), [Scholastic Lore](../skills/scholastic-lore-skill.md) (Tactica Imperialis) (Int) +10, [Secret Tongue](../skills/secret-tongue-skill.md) (Military), [Speak Language](../skills/speak-language-skill.md) (Hive Dialect (Canopus), Low Gothic) (Int), [Survival](../skills/survival-skill.md) (Int)
 

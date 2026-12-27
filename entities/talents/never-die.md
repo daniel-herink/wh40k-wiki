@@ -3,7 +3,7 @@ title: "Never Die"
 slug: never-die
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-27
 lines: [bc, ow, dh2]
 tags: [talent, line-bc, line-ow, line-dh2]
 sources:
@@ -24,7 +24,7 @@ sources:
 
 ## Rules text
 
-The character’s will or devotion to the gods can sustain him when his flesh fails him. The character can spend one Infamy Point to ignore the effects of injury, Fatigue, and Stunning for a single combat. This talent does not prevent the Damage, but allows the character to temporarily ignore its effects for the duration of the combat. Death still affects him normally.
+The character’s will or devotion to the gods can sustain him when his flesh fails him. The character can spend one Infamy Point to ignore the effects of injury, [Fatigue](../rules/injury-and-healing.md), and Stunning for a single combat. This talent does not prevent the Damage, but allows the character to temporarily ignore its effects for the duration of the combat. Death still affects him normally.
 
 _Source: BC Core Rulebook, p. 129_
 
@@ -32,6 +32,6 @@ Same text in: OW Core Rulebook, p. 150.
 
 ### Dark Heresy (2nd ed.)
 
-The Acolyte’s will or devotion to the Emperor can sustain him when his mortal body fails. He may spend one Fate point to ignore the effects of injury (such as those from Critical damage), Fatigue, and Stunning for a single combat, so long as they would not kill him immediately. This talent does not prevent the damage, but allows him to temporarily ignore its effects for the duration of the combat. Once the encounter ends, the effects trigger as normal.
+The Acolyte’s will or devotion to the Emperor can sustain him when his mortal body fails. He may spend one [Fate point](../rules/fate-points.md) to ignore the effects of injury (such as those from Critical damage), Fatigue, and Stunning for a single combat, so long as they would not kill him immediately. This talent does not prevent the damage, but allows him to temporarily ignore its effects for the duration of the combat. Once the encounter ends, the effects trigger as normal.
 
 _Source: DH2 Core Rulebook, p. 131_

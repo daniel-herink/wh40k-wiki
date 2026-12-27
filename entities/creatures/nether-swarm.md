@@ -3,7 +3,7 @@ title: "Nether Swarm"
 slug: nether-swarm
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [bc]
 tags: [creature, daemons-unaligned, line-bc]
 sources:
@@ -40,7 +40,7 @@ sources:
 |---|---|---|---|
 | Claws and Bites | 2d10 R | 1d5 | [Tearing](../qualities/tearing-quality.md) |
 
-_The Nether Swarm is intended to be used as a Horde, as one withered Fury is hardly a threat. If the GM needs to use an individual, each creature has 2 Wounds._
+_The Nether Swarm is intended to be used as a [Horde](../rules/hordes.md#hordes-bc), as one withered Fury is hardly a threat. If the GM needs to use an individual, each creature has 2 Wounds._
 
 ### Special rules
 

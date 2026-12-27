@@ -53,7 +53,7 @@ Part of [regiment creation](regiment-creation.md). Optional. No more than three 
 
 **Cost:** 2
 
-**Standard Kit:** The regiment gains an additional +10 on all Logistics Tests made to obtain bionic replacements and implants.
+**Standard Kit:** The regiment gains an additional +10 on all [Logistics Tests](../rules/logistics.md#the-logistics-test-ow) made to obtain bionic replacements and implants.
 
 The regiment has had long ties with the Adeptus Mechanicus, and though not privy to the many secrets of that organisation, they willingly accept the wisdom of the Priests of Mars. As a testament to this unity, the regiment’s warriors sport many more bionics and augmetics than is typically the case, with veterans often sporting bionics to replace organs and limbs lost to the horrors of war.
 
@@ -239,7 +239,7 @@ _Source: OW Shield of Humanity, p. 36_
 
 **Cost:** 1
 
-**Standard Kit:** One reliquary per squad. The reliquary might take any number of forms, from a simple wooden box to an elaborate triptych or golden sarcophagus. What is important however, is the reliquary’s contents—either some portion of the bodily remains of a saint or another object of great religious significance for the worshipers of the Emperor. Depending on the reliquary’s size, it might take only a single person to carry, or five or more, but typically two characters (including Comrades) must carry it. As long as the reliquary remains in the Squad’s possession, all Squad Members gain a +10 bonus to Willpower Tests and count as possessing the Unshakeable Faith Talent. In addition, the Player Characters reduce all Corruption Points gained by 1 to a minimum of 1.
+**Standard Kit:** One reliquary per squad. The reliquary might take any number of forms, from a simple wooden box to an elaborate triptych or golden sarcophagus. What is important however, is the reliquary’s contents—either some portion of the bodily remains of a saint or another object of great religious significance for the worshipers of the Emperor. Depending on the reliquary’s size, it might take only a single person to carry, or five or more, but typically two characters (including [Comrades](../rules/comrades.md#comrades-in-combat-ow)) must carry it. As long as the reliquary remains in the Squad’s possession, all Squad Members gain a +10 bonus to Willpower Tests and count as possessing the Unshakeable Faith Talent. In addition, the Player Characters reduce all Corruption Points gained by 1 to a minimum of 1.
 
 For truly pious regiments, there is no greater honour than to carry a holy reliquary into battle. While most often seen amongst shrine world regiments, Ecclesiarchy support elements attached to other regiments might sometimes arrange for the presence of a reliquary to inspire the troops or in recognition of their righteousness on the battlefield.
 

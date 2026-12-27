@@ -3,7 +3,7 @@ title: "Priornite"
 slug: priornite
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [bc]
 tags: [creature, daemons-of-nurgle, line-bc]
 sources:
@@ -20,7 +20,7 @@ sources:
 |---|---|---|---|---|---|---|---|---|
 | 37 | 29 | 31 | 41 (6) | 22 | 29 | 22 | 47 | 45 |
 
-**Infamy:** 16
+**[Infamy](../rules/infamy.md#infamy-bc):** 16
 
 **Movement:** 2/4/6/12
 

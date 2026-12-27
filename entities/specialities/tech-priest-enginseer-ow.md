@@ -42,7 +42,7 @@ Tech-Priest Enginseers gain the Mechanicus Implants Trait, which can be found on
 
 ## Comrade advances
 
-After years of training with the Adeptus Mechanicus, and countless bionic surgeries and replacements, the Tech-Priest Enginseer no longer fits in with the rest of humanity. Instead of being paired with a Comrade, the Enginseer is accompanied by a Servitor that works with him on the battlefield. If anything ever happens to the Servitor that requires information from a profile, refer to the Servitor profile on page 372 of Chapter XI: NPCs & Adversaries.
+After years of training with the Adeptus Mechanicus, and countless bionic surgeries and replacements, the Tech-Priest Enginseer no longer fits in with the rest of humanity. Instead of being paired with a [Comrade](../rules/comrades.md#comrades-in-combat-ow), the Enginseer is accompanied by a Servitor that works with him on the battlefield. If anything ever happens to the Servitor that requires information from a profile, refer to the Servitor profile on page 372 of Chapter XI: NPCs & Adversaries.
 
 ### Servo-Arm
 

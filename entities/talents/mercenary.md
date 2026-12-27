@@ -3,7 +3,7 @@ title: "Mercenary"
 slug: mercenary
 type: talent
 created: 2026-12-22
-updated: 2026-12-24
+updated: 2026-12-27
 lines: [rt]
 tags: [talent, line-rt]
 sources:
@@ -20,6 +20,6 @@ sources:
 
 ## Rules text
 
-Kroot mercenaries may make a roll against the group’s Profit Factor instead of his Willpower when attempting to resist Fear and Pinning. All Kroot start with this Talent.
+Kroot mercenaries may make a roll against the group’s [Profit Factor](../rules/profit-factor-and-acquisition.md#profit-factor-rt) instead of his Willpower when attempting to resist Fear and [Pinning](../rules/combat-circumstances.md#pinning-rt). All Kroot start with this Talent.
 
 _Source: RT Into the Storm, p. 52_

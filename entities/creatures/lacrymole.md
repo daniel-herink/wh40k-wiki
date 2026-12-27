@@ -3,7 +3,7 @@ title: "Lacrymole"
 slug: lacrymole
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dw]
 tags: [creature, other-xenos, line-dw]
 sources:
@@ -43,7 +43,7 @@ sources:
 
 ### Special rules
 
-**Xenomorph:** Lacrymole are natural shapeshifters and can take on the shape and appearance of almost anything of roughly equal size to themselves. Shifting takes the Lacrymole a Full Action and may not use its Reaction until the start of its next turn. If the Lacrymole wishes to shift into a very specific shape (such as imitating a specific person), then it will take it at least an hour and even then it must make a successful Very Hard (–30) Intelligence Test or minor imperfections will give the shape away to those familiar with the original. In an emergency, a Lacrymole can shift faster and may shift as a Reaction, but only if it passes a Challenging (+0) Toughness Test. Failure indicates it shifts on its next turn just as if it was using a Full Action. Finally, the Lacrymole’s shape-shifting ability means that it can quickly re-grow things like eyes (or create new ones) and repair damage to limbs or even replace them. As a result Lacrymoles do not suffer limb or eye loss as the result of a critical effect, though they do suffer Critical Damage as normal, and can still be slain by critical results which would result in death.
+**Xenomorph:** Lacrymole are natural shapeshifters and can take on the shape and appearance of almost anything of roughly equal size to themselves. Shifting takes the Lacrymole a Full Action and may not use its Reaction until the start of its next turn. If the Lacrymole wishes to shift into a very specific shape (such as imitating a specific person), then it will take it at least an hour and even then it must make a successful Very Hard (–30) Intelligence Test or minor imperfections will give the shape away to those familiar with the original. In an emergency, a Lacrymole can shift faster and may shift as a Reaction, but only if it passes a Challenging (+0) Toughness Test. Failure indicates it shifts on its next turn just as if it was using a Full Action. Finally, the Lacrymole’s shape-shifting ability means that it can quickly re-grow things like eyes (or create new ones) and repair damage to limbs or even replace them. As a result Lacrymoles do not suffer limb or eye loss as the result of a critical effect, though they do suffer [Critical Damage](../rules/critical-damage.md) as normal, and can still be slain by critical results which would result in death.
 
 **Perfect Imitation:** Lacrymole are excellent mimics and can use their Mimic Talent to replicate any sound or noise that they hear. Detecting their mimicry is extremely hard and those trying to do so suffer a –30 penalty to any appropriate Tests.
 

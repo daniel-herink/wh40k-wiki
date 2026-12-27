@@ -29,7 +29,7 @@ sources:
 
 ## Rules text
 
-The Explorer’s knowledge of starships and their machine spirits surpasses all his planet-bound brethren. The character can almost feel the plasma pulsing through the ship’s conduits as if it were his own veins. He may spend a Fate Point for automatic success on a [Tech-Use](../skills/tech-use-skill.md) Test for enhancement, repair, or upgrade of starship systems, taking the minimum amount of time possible on the task.
+The Explorer’s knowledge of starships and their machine spirits surpasses all his planet-bound brethren. The character can almost feel the plasma pulsing through the ship’s conduits as if it were his own veins. He may spend a [Fate Point](../rules/fate-points.md) for automatic success on a [Tech-Use](../skills/tech-use-skill.md) Test for enhancement, repair, or upgrade of starship systems, taking the minimum amount of time possible on the task.
 
 _Source: RT Core Rulebook, p. 103_
 

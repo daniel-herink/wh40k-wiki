@@ -46,10 +46,10 @@ Mack is creating Brother Edosian, a Black Shield Space Marine. Mack chooses the 
 
 ## Black shield special ability: price of redemption
 
-A Black Shield has chosen to join the Deathwatch to redeem himself some past dishonour, a memory which burns in his every waking thought and drives him on to great feats of courage. This recklessness can make other Battle-Brothers wary of a Black Shield as they are likely to act unpredictably in battle, though none would question their valour. In addition to the normal ways in which a Battle-Brother may use Fate Points (see page 204 in the DEATHWATCH Rulebook), a Black Shield may choose to expend a Fate Point for the following effects as part of his redemption.
+A Black Shield has chosen to join the Deathwatch to redeem himself some past dishonour, a memory which burns in his every waking thought and drives him on to great feats of courage. This recklessness can make other Battle-Brothers wary of a Black Shield as they are likely to act unpredictably in battle, though none would question their valour. In addition to the normal ways in which a Battle-Brother may use [Fate Points](../rules/fate-points.md#using-fate-points-dw) (see page 204 in the DEATHWATCH Rulebook), a Black Shield may choose to expend a Fate Point for the following effects as part of his redemption.
 
 - Reckless Assault: The Black Shield doubles his movement and gains a +10 to all Weapon Skill and Ballistic Skill Tests until the start of his next Turn.
-- Only in Death Does Duty End: The Black Shield can ignore the effects of a single Critical Damage effect (not including death or the loss of a limb or eye) for the remainder of the encounter.
+- Only in Death Does Duty End: The Black Shield can ignore the effects of a single [Critical Damage](../rules/critical-damage.md) effect (not including death or the loss of a limb or eye) for the remainder of the encounter.
 - Strength in Ignorance: The Black Shield may automatically succeed at a Willpower Test to resist a psychic power or other such ability that affects his mind (counting as if he had achieved a number of degrees of success equal to his Willpower Bonus).
 
 ## Warrior of an unknown chapter

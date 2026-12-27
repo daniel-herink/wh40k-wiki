@@ -3,7 +3,7 @@ title: "Vycraft"
 slug: vycraft
 type: npc
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [bc]
 tags: [npc, heretics-and-cultists, line-bc]
 sources:
@@ -20,7 +20,7 @@ sources:
 |---|---|---|---|---|---|---|---|---|
 | 45 | 40 | 35 | 40 (5) | 38 | 45 | 48 | 43 | 47 |
 
-**Infamy:** 30
+**[Infamy](../rules/infamy.md#infamy-bc):** 30
 
 **Movement:** 3/6/9/18
 

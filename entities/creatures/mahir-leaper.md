@@ -3,7 +3,7 @@ title: "Mahir Leaper"
 slug: mahir-leaper
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dw]
 tags: [creature, beasts-and-monsters, line-dw]
 sources:
@@ -30,7 +30,7 @@ sources:
 
 **Talents:** [Leap Up](../talents/leap-up.md), [Swift Attack](../talents/swift-attack.md), [Talented](../talents/talented.md) (Acrobatics)
 
-**Traits:** [Dark Sight](../traits/dark-sight.md), [Natural Armour](../traits/natural-armour.md) (Reinforced Carapace), [Improved Natural Weapons](../traits/improved-natural-weapons.md) (Scything Talons), [Instinctive Behaviour](../traits/instinctive-behaviour.md) (Feed), [Overwhelming](../traits/overwhelming.md) (Horde), [Tyranid](../traits/tyranid.md), [Unnatural Speed](../traits/unnatural-speed.md) (x2)
+**Traits:** [Dark Sight](../traits/dark-sight.md), [Natural Armour](../traits/natural-armour.md) (Reinforced Carapace), [Improved Natural Weapons](../traits/improved-natural-weapons.md) (Scything Talons), [Instinctive Behaviour](../traits/instinctive-behaviour.md) (Feed), [Overwhelming](../traits/overwhelming.md) ([Horde](../rules/hordes.md#hordes-dw)), [Tyranid](../traits/tyranid.md), [Unnatural Speed](../traits/unnatural-speed.md) (x2)
 
 **Gear:** None
 

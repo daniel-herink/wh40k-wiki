@@ -3,7 +3,7 @@ title: "Staff of Change"
 slug: staff-of-change
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [bc]
 tags: [weapon, line-bc]
 sources:
@@ -21,7 +21,7 @@ class: ["Melee"]
 
 ## Description
 
-Filled with rainbows of arcane energies that seem eager to leave their glassy prison, these crystalline staffs appear too fragile to be used as a weapon. It strikes with an impact that seems many times its weight however, as if drawing force from outside itself and its user. This weapon inflicts 1 random mutation on the target if the attack generates Zealous Hatred (if this would kill the target, he is reduced to a gibbering, harmless, and disgusting spawn), but if the psyker fails the [Focus Power test](../psychic-rules/using-psychic-powers.md), then the wielder gains 1 Corruption Point instead. This weapon requires two hands to use.
+Filled with rainbows of arcane energies that seem eager to leave their glassy prison, these crystalline staffs appear too fragile to be used as a weapon. It strikes with an impact that seems many times its weight however, as if drawing force from outside itself and its user. This weapon inflicts 1 random mutation on the target if the attack generates [Zealous Hatred](../rules/attacks.md#zealous-hatred-bc) (if this would kill the target, he is reduced to a gibbering, harmless, and disgusting spawn), but if the psyker fails the [Focus Power test](../psychic-rules/using-psychic-powers.md), then the wielder gains 1 Corruption Point instead. This weapon requires two hands to use.
 
 _Source: BC Core Rulebook, p. 168_
 

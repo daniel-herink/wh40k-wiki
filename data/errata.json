@@ -339,6 +339,356 @@
    "source": "dh1/dh1-darkheresy-errata-v3-0 p2"
   }
  ],
+ "rules/combat-actions": [
+  {
+   "item": "Full Auto Burst (Full Action) (DH1)",
+   "line": "dh1",
+   "key": "Full Auto Burst, described on page 190, should grant an extra hit for every degree of success instead of every",
+   "text": "Full Auto Burst, described on page 190, should grant an extra hit for every degree of success instead of every two degrees of success. The maximum situational modifiers in combat should be +60/–60, instead of +30/–30 as described in the Combining Difficulties sidebar on page 197.",
+   "cite": "_Source: DH1 Errata v3.0, p. 2_",
+   "source": "dh1/dh1-darkheresy-errata-v3-0 p2"
+  },
+  {
+   "item": "Full Auto Burst (Full Action) (DH1)",
+   "line": "dh1",
+   "key": "The Actions section starting on page 190 should include a special note concerning combining semi-auto and full",
+   "text": "The Actions section starting on page 190 should include a special note concerning combining semi-auto and full-auto fire with the Scatter quality, which reads “When firing a semi- or fullauto burst at point blank range with a weapon that has the Scatter quality, the extra hits for rate of fire and scatter are worked out separately and both applied. For example, Horatius Kane fires his combat shotgun at Heretic X. Kane is at point-blank range and fires a semi-automatic burst. Kane rolls 01 with his modified Ballistic Skill of 70 (30 BS, +30 for point-blank range, +10 for firing semi-auto) and hits by an amazing six degrees of success. He gets one hit at 70, one hit for semi-automatic at 50, and a third hit for semi-auto at 30 (he does not get a fourth hit at 10, because the combat shotgun’s rate of fire is 3). He would get additional hits for scatter at 50, 30 and 10, for a total of 6 hits on Heretic X, most likely shredding the cultist to bits in the Emperor’s name.”",
+   "cite": "_Source: DH1 Errata v3.0, p. 10_",
+   "source": "dh1/dh1-darkheresy-errata-v3-0 p10"
+  },
+  {
+   "item": "Semi-Auto Burst (Full Action) (DH1)",
+   "line": "dh1",
+   "key": "The Actions section starting on page 190 should include a special note concerning combining semi-auto and full",
+   "text": "The Actions section starting on page 190 should include a special note concerning combining semi-auto and full-auto fire with the Scatter quality, which reads “When firing a semi- or fullauto burst at point blank range with a weapon that has the Scatter quality, the extra hits for rate of fire and scatter are worked out separately and both applied. For example, Horatius Kane fires his combat shotgun at Heretic X. Kane is at point-blank range and fires a semi-automatic burst. Kane rolls 01 with his modified Ballistic Skill of 70 (30 BS, +30 for point-blank range, +10 for firing semi-auto) and hits by an amazing six degrees of success. He gets one hit at 70, one hit for semi-automatic at 50, and a third hit for semi-auto at 30 (he does not get a fourth hit at 10, because the combat shotgun’s rate of fire is 3). He would get additional hits for scatter at 50, 30 and 10, for a total of 6 hits on Heretic X, most likely shredding the cultist to bits in the Emperor’s name.”",
+   "cite": "_Source: DH1 Errata v3.0, p. 10_",
+   "source": "dh1/dh1-darkheresy-errata-v3-0 p10"
+  },
+  {
+   "item": "Suppressing Fire (Full Action) (DH1)",
+   "line": "dh1",
+   "key": "Suppressing Fire on page 191 should include the addition: “Note that Suppressing Fire is a separate Full Actio",
+   "text": "Suppressing Fire on page 191 should include the addition: “Note that Suppressing Fire is a separate Full Action from Full Auto Burst, and does not benefit from the normal +20 modifier for Full Auto.”",
+   "cite": "_Source: DH1 Errata v3.0, p. 10_",
+   "source": "dh1/dh1-darkheresy-errata-v3-0 p10"
+  },
+  {
+   "item": "Fleeing (DH1)",
+   "line": "dh1",
+   "key": "The Fleeing box on page 192 should have the line “…each opponent gets a free attack action against you…” chang",
+   "text": "The Fleeing box on page 192 should have the line “…each opponent gets a free attack action against you…” changed to: “…each opponent gets a free Half Action melee attack against you…”",
+   "cite": "_Source: DH1 Errata v3.0, p. 11_",
+   "source": "dh1/dh1-darkheresy-errata-v3-0 p11"
+  },
+  {
+   "item": "Reload (Varies) (DH1)",
+   "line": "dh1",
+   "key": "The Reload action on page 193 should include the extension: “For weapons that have a reload time of Full or lo",
+   "text": "The Reload action on page 193 should include the extension: “For weapons that have a reload time of Full or longer, the reload action can be spread over two or more rounds. For example, if Garvel starts his turn by firing the last shot from his Laspistol, using a Half Action, he can use his second Half Action of the round to start reloading his Laspistol. As the Laspistol has a reload time of Full, his first Half Action of the next round is used to complete the Reload Action, and he can then fire a shot from his pistol as his second Half Action that round.”",
+   "cite": "_Source: DH1 Errata v3.0, p. 11_",
+   "source": "dh1/dh1-darkheresy-errata-v3-0 p11"
+  },
+  {
+   "item": "Feint (RT)",
+   "line": "rt",
+   "key": "Feint (page 237 and 239): In Table 9-4: Combat Actions and in its entry, Feint should not have the “Attack” su",
+   "text": "Feint (page 237 and 239): In Table 9-4: Combat Actions and in its entry, Feint should not have the “Attack” subtype.",
+   "cite": "_Source: RT Living Errata v1.4, p. 7_",
+   "source": "rt/rt-errata-v-1-4-hq p7"
+  },
+  {
+   "item": "Manoeuvre (RT)",
+   "line": "rt",
+   "key": "Manoeuvre (page 237 and 241): In Table 9-4: Combat Actions and in its entry, Manoeuvre should not have the “At",
+   "text": "Manoeuvre (page 237 and 241): In Table 9-4: Combat Actions and in its entry, Manoeuvre should not have the “Attack” subtype.",
+   "cite": "_Source: RT Living Errata v1.4, p. 7_",
+   "source": "rt/rt-errata-v-1-4-hq p7"
+  },
+  {
+   "item": "Charge (RT)",
+   "line": "rt",
+   "key": "Charge (page 238): The attacker’s Charge Move should refer to Table 9-30: Structured Time Movement (Metres/ Ro",
+   "text": "Charge (page 238): The attacker’s Charge Move should refer to Table 9-30: Structured Time Movement (Metres/ Round), not Table 9-31.",
+   "cite": "_Source: RT Living Errata v1.4, p. 7_",
+   "source": "rt/rt-errata-v-1-4-hq p7"
+  },
+  {
+   "item": "Full Auto Burst (RT)",
+   "line": "rt",
+   "key": "Full Auto Burst (page 239): The total number of hits scored by a weapon cannot exceed the weapon’s Fully Autom",
+   "text": "Full Auto Burst (page 239): The total number of hits scored by a weapon cannot exceed the weapon’s Fully Automatic Rate of Fire.",
+   "cite": "_Source: RT Living Errata v1.4, p. 7_",
+   "source": "rt/rt-errata-v-1-4-hq p7"
+  },
+  {
+   "item": "Run (RT)",
+   "line": "rt",
+   "key": "Run (page 242): The character’s Run Movement should refer to Table 9-30: Structured Time Movement, not Table 9",
+   "text": "Run (page 242): The character’s Run Movement should refer to Table 9-30: Structured Time Movement, not Table 9-31.",
+   "cite": "_Source: RT Living Errata v1.4, p. 7_",
+   "source": "rt/rt-errata-v-1-4-hq p7"
+  },
+  {
+   "item": "Semi-Auto Burst (RT)",
+   "line": "rt",
+   "key": "Semi-Auto Burst (page 242): The total number of hits scored by a weapon cannot exceed the weapon’s semiautomat",
+   "text": "Semi-Auto Burst (page 242): The total number of hits scored by a weapon cannot exceed the weapon’s semiautomatic Rate of Fire.",
+   "cite": "_Source: RT Living Errata v1.4, p. 7_",
+   "source": "rt/rt-errata-v-1-4-hq p7"
+  },
+  {
+   "item": "Feint (DW)",
+   "line": "dw",
+   "key": "Feint (page 237 and 239): In Table 8-1: Combat Actions and in its entry, Feint should not have the “Attack” su",
+   "text": "Feint (page 237 and 239): In Table 8-1: Combat Actions and in its entry, Feint should not have the “Attack” subtype.",
+   "cite": "_Source: DW Living Errata v1.1, p. 5_",
+   "source": "dw/dw-living-errata-v1-1 p5"
+  },
+  {
+   "item": "Dodge (DW)",
+   "line": "dw",
+   "key": "Dodge (page 237): In Table 8-1: Combat Actions, Dodge should have Movement subtype.",
+   "text": "Dodge (page 237): In Table 8-1: Combat Actions, Dodge should have Movement subtype.",
+   "cite": "_Source: DW Living Errata v1.1, p. 5_",
+   "source": "dw/dw-living-errata-v1-1 p5"
+  },
+  {
+   "item": "Manoeuvre (DW)",
+   "line": "dw",
+   "key": "Manoeuvre (page 237): In Table 8-1: Combat Actions and in its entry on page 241, Manoeuvre should not have the",
+   "text": "Manoeuvre (page 237): In Table 8-1: Combat Actions and in its entry on page 241, Manoeuvre should not have the Attack subtype.",
+   "cite": "_Source: DW Living Errata v1.1, p. 5_",
+   "source": "dw/dw-living-errata-v1-1 p5"
+  },
+  {
+   "item": "Charge (BC)",
+   "line": "bc",
+   "key": "Charge (page 235): Replace the action’s description with: “The character rushes at his target and delivers a s",
+   "text": "Charge (page 235): Replace the action’s description with: “The character rushes at his target and delivers a single melee attack. The target must be at least four metres away, but still within the attacker’s Charge Move (see Table 9-31: Structured Time Movement). The last four metres of the Charge must be in a straight line so the attacker can build speed and line up with his target. Once the attacker reaches his target, he may make a single Standard Attack at a +20 bonus (the +10 for Standard Attack is included). If the Charging character is unarmed, he can attempt to Grapple his opponent instead of inflicting Damage. See Grappling, page 237.”",
+   "cite": "_Source: BC Errata, p. 3_",
+   "source": "bc/bc-errata-english-cs3-hq p3"
+  },
+  {
+   "item": "Aim (BC)",
+   "line": "bc",
+   "key": "Table 7–1: Combat Actions (page 236): The Action “Guarded Attack” should read “Guarded Action” and be a Half A",
+   "text": "Table 7–1: Combat Actions (page 236): The Action “Guarded Attack” should read “Guarded Action” and be a Half Action, not a Full Action. Its subtypes should read: “Concentration, Melee, Ranged.” The Action “Aim” should have “...or target a specific body location” removed from its the description.",
+   "cite": "_Source: BC Errata, p. 3_",
+   "source": "bc/bc-errata-english-cs3-hq p3"
+  },
+  {
+   "item": "Guarded Action (BC)",
+   "line": "bc",
+   "key": "Table 7–1: Combat Actions (page 236): The Action “Guarded Attack” should read “Guarded Action” and be a Half A",
+   "text": "Table 7–1: Combat Actions (page 236): The Action “Guarded Attack” should read “Guarded Action” and be a Half Action, not a Full Action. Its subtypes should read: “Concentration, Melee, Ranged.” The Action “Aim” should have “...or target a specific body location” removed from its the description.",
+   "cite": "_Source: BC Errata, p. 3_",
+   "source": "bc/bc-errata-english-cs3-hq p3"
+  },
+  {
+   "item": "Full Auto Burst (BC)",
+   "line": "bc",
+   "key": "Full Auto Burst (page 236): This Combat Action should include the following sentence at the end of the descrip",
+   "text": "Full Auto Burst (page 236): This Combat Action should include the following sentence at the end of the description: “A dice result of 94-00 indicates the weapon has Jammed (see Weapon Jams, page 246).”",
+   "cite": "_Source: BC Errata, p. 4_",
+   "source": "bc/bc-errata-english-cs3-hq p4"
+  },
+  {
+   "item": "Delay (BC)",
+   "line": "bc",
+   "key": "Question: Does the Delay Action allow a character to use a second Attack Action if they have already attacked ",
+   "text": "**Question:** Does the Delay Action allow a character to use a second Attack Action if they have already attacked in that turn? And when an Attack is made as a delayed Action, does this allow the targeted character make a Dodge or Parry roll?\n\n**Answer:** No. Delay takes a Half Action and only allows a delayed Half Action later before his next Turn, so if the player made an Attack (for a Half Action), then made a Delay Action (taking another Half Action), he would be unable to make another Attack until his next Turn unless he could make it as a Free Action. And yes, the target can Dodge and Parry as normal.",
+   "cite": "_Source: BC Errata, p. 6_",
+   "source": "bc/bc-errata-english-cs3-hq p6"
+  },
+  {
+   "item": "Stun (OW)",
+   "line": "ow",
+   "key": "Stun (page 248): The fifth sentence of this Action’s description begins: “If the attacker’s roll is equal or h",
+   "text": "Stun (page 248): The fifth sentence of this Action’s description begins: “If the attacker’s roll is equal or higher...” This should instead read “If the attacker’s roll is equal to or higher than this value...”",
+   "cite": "_Source: OW Living Errata v1.0, p. 3_",
+   "source": "ow/ow-only-war-living-errata-v1-0-hqfin p3"
+  },
+  {
+   "item": "Aim (DH2)",
+   "line": "dh2",
+   "key": "Question: If a character makes two Aim Half Actions (page 218) in a row, would his next attack gain a +20 bonu",
+   "text": "**Question:** If a character makes two Aim Half Actions (page 218) in a row, would his next attack gain a +20 bonus?\n\n**Answer:** No, as the second Aim action negates the effects of the first (the Aim bonus only applies if the next action is an attack). So two Aim Half Actions only results in a +10 bonus. In the same manner, two back to back Aim Full Actions would only result in a +20 bonus on the following attack.",
+   "cite": "_Source: DH2 Errata and FAQ v1.2, p. 13_",
+   "source": "dh2/dh2-dark-heresy-2nd-ed-faq-v12 p13"
+  },
+  {
+   "item": "Evasion (DH2)",
+   "line": "dh2",
+   "key": "Question: If a pistol weapon is used in melee combat, can the defender make an Evasion reaction using Parry (p",
+   "text": "**Question:** If a pistol weapon is used in melee combat, can the defender make an Evasion reaction using Parry (page 220)?\n\n**Answer:** Yes, a pistol can be Parried in melee combat. It’s not the defender deflecting the shot so much as he is knocking the weapon away so the shot misses him, though. As an additional note concerning Parrying attacks, any melee weapon can be used with the Parry skill, not just swords. As a weapon with the Balanced quality, swords gain a bonus to making a Parry skill test, but you could try to Parry with an axe, a staff, or even the butt of an autogun for example.",
+   "cite": "_Source: DH2 Errata and FAQ v1.2, p. 13_",
+   "source": "dh2/dh2-dark-heresy-2nd-ed-faq-v12 p13"
+  },
+  {
+   "item": "Overwatch (DH2)",
+   "line": "dh2",
+   "key": "Question: Does the condition set for the Overwatch action (page 223) have to be a movement? Answer: It does no",
+   "text": "**Question:** Does the condition set for the Overwatch action (page 223) have to be a movement?\n\n**Answer:** It does not need to be a movement and can indeed be things such as an enemy firing. Note that it is triggered each time the condition is met, so if the condition is an enemy moving into the kill zone, the character will perform his set Overwatch response each time an enemy enters the zone. Depending on the condition, the GM might call for the Overwatching character to succeed on an Awareness test to detect this, such as when an enemy carefully sneaking across the kill zone in heavy fog or darkness.",
+   "cite": "_Source: DH2 Errata and FAQ v1.2, p. 13_",
+   "source": "dh2/dh2-dark-heresy-2nd-ed-faq-v12 p13"
+  },
+  {
+   "item": "Reload (DH2)",
+   "line": "dh2",
+   "key": "Question: What happens to any ammo in the current clip when a weapon is reloaded (page 223)? Answer: Unless th",
+   "text": "**Question:** What happens to any ammo in the current clip when a weapon is reloaded (page 223)?\n\n**Answer:** Unless the character properly stows away the bullets, old clip, or fuel tank, that ammo is lost along with the stray bullets or discarded clip/tank.",
+   "cite": "_Source: DH2 Errata and FAQ v1.2, p. 13_",
+   "source": "dh2/dh2-dark-heresy-2nd-ed-faq-v12 p13"
+  }
+ ],
+ "rules/attacks": [
+  {
+   "item": "Combining Difficulties (DH1)",
+   "line": "dh1",
+   "key": "Full Auto Burst, described on page 190, should grant an extra hit for every degree of success instead of every",
+   "text": "Full Auto Burst, described on page 190, should grant an extra hit for every degree of success instead of every two degrees of success. The maximum situational modifiers in combat should be +60/–60, instead of +30/–30 as described in the Combining Difficulties sidebar on page 197.",
+   "cite": "_Source: DH1 Errata v3.0, p. 2_",
+   "source": "dh1/dh1-darkheresy-errata-v3-0 p2"
+  },
+  {
+   "item": "Unarmed Combat (DH1)",
+   "line": "dh1",
+   "key": "The Unarmed Combat section on page 197 should have the line “In addition, a successful hit also causes one lev",
+   "text": "The Unarmed Combat section on page 197 should have the line “In addition, a successful hit also causes one level of Fatigue” changed to: “In addition, a successful hit that causes damage equal to or greater than the target’s Toughness Bonus also causes one level of Fatigue.”",
+   "cite": "_Source: DH1 Errata v3.0, p. 11_",
+   "source": "dh1/dh1-darkheresy-errata-v3-0 p11"
+  },
+  {
+   "item": "Two-Weapon Fighting (DH1)",
+   "line": "dh1",
+   "key": "Appendix I: Combat Talents",
+   "text": "**Appendix I: Combat Talents**\n\nIn order to effectively wield a weapon you must have the relevant Weapon Training talent. If you do not have the relevant talent, you suffer a –20 penalty to the attack roll.\n\nIf wielding a weapon in your off hand, you suffer a –20 penalty to the attack roll.\n\nAn attack with a melee weapon is a Half Action. An attack with a ranged weapon is a Half Action for a single shot, and a Full Action for a semi-auto or full-auto burst.\n\nIn melee combat, the only ranged weapons you can use are pistols. Pistols used in melee still use Ballistic Skill, still count as ranged weapons, and cannot benefit from any talents that are specifically associated with melee weapons or melee attacks.\n\nA pistol wielded in melee does not get the +30 bonus for pointblank range. Point-blank, while stated as closer than 3 metres, does not apply to enemies with whom you are engaged in melee. Pistols with the Scatter quality fired in melee count as being at Pointblank range, but do not recieve the +30 bonus to BS.\n\nIf you have the Two Weapon Wielder talent you can hold two weapons, one in each hand, and can make a single attack with each. This is a Full Action, and both attack rolls suffer a –20 penalty (your off-hand weapon does not suffer the normal –20 off-hand penalty on top of this).\n\nIf you do not have the Two Weapon Wielder talent and you wield two weapons at the same time, you can use a Full Action to make a single attack with each weapon. However, you suffer a –20 to the attack roll with the weapon in your dominant hand and –40 with the weapon in your off hand.\n\nIf you have the Ambidextrous talent and Two Weapon Wielder, the penalty for each attack is only –10.\n\nIf you have the Ambidextrous talent but not Two Weapon Wielder, you suffer –10 to the attack roll with your dominant hand and –30 with your off hand.\n\nTwo Weapon Wielder can be taken either as a Melee or Ballistic talent. You must have both talents if you wish to wield a melee weapon in one hand and a ranged weapon in the other. If you attempt to wield a melee and ranged weapon but do not have both talents, you count as not having the Two Weapon Wielder talent at all.\n\nIf wielding two ranged weapons, they can be fired at different targets, but the targets must be within 10 metres of each other.\n\nThe Independent Targeting talent allows two ranged weapons to be wielded and aimed at targets farther apart than 10 metres.\n\nThe Swift Attack talent allows you to make two melee attacks with the same weapon as a Full Action.\n\nIf you have Swift Attack and Two Weapon Wielder (Melee), you get the second attack with only one of your melee weapons, so you will get two attacks with one weapon and a single attack with the other. This is a Full Action.\n\nIf you have Swift Attack and Two Weapon Wielder (Ballistic and Melee), and are armed with a pistol and a melee weapon, you can, as a Full Action, make a single attack with the pistol and two attacks with the melee weapon.\n\nThe Lightning Attack talent allows you to make three melee attacks with the same weapon as a Full Action.\n\nIf you have Lightning Attack and Two Weapon Wielder (Melee), you get the second and third attacks only with one melee weapon, so you will get three attacks with one weapon and a single attack with the other.\n\nIf you have Lightning Attack and Two Weapon Wielder (Ballistic and Melee), and are armed with a pistol and a melee weapon, you can, as a Full Action, make a single attack with the pistol and three attacks with the melee weapon.\n\nWhen using the Dual Shot talent, you can wield two pistols and fire them both at the same time at the same target. You make a single attack roll, and if it is successful you hit with both shots. The target’s armour will subtract damage from both shots individually. However, after the effect of armour has been calculated, the target will only subtract his toughness bonus once from the combined damage of both shots. Doing this is a Full Action.\n\nWhen using the Dual Strike talent, you can wield two melee weapons and attack the same target with both at the same. You make a single attack roll, and if it is successful you hit with both attacks. The target’s armour will subtract damage from both strikes individually. However, after the effect of armour has been calculated, the target will only subtract his toughness bonus once from the combined damage of both strikes. Doing this is a full action.\n\nIf you have the Gunslinger and Two Weapon Wielder (Ballistic) talents, the penalty for wielding two pistols is only –10 to your attack rolls, instead of –20.\n\nIf you have the Gunslinger, Ambidextrous and Two Weapon Wielder (Ballistic) talents, you do not suffer any penalties when wielding two pistols.\n\nYou cannot move and attack at the same time. You may make a Half Move and a single Half Action attack on your turn, but you can either attack then move or move then attack. If you make a Full Move, you cannot make any attack actions.\n\nIf you have the Hip Shooting talent you can make a single attack with a pistol while also making a Full Move action.\n\nIf you have the Hip Shooting and Two Weapon Wielder talents and are armed with two pistols, you may make single attacks with each weapon while also making a Full Move action.",
+   "cite": "_Source: DH1 Errata v3.0, p. 11–12_",
+   "source": "dh1/dh1-darkheresy-errata-v3-0 p11"
+  },
+  {
+   "item": "Righteous Fury (RT)",
+   "line": "rt",
+   "key": "Righteous Fury (page 245): The final sentence of this paragraph reads “If that second attack hits, the attacke",
+   "text": "Righteous Fury (page 245): The final sentence of this paragraph reads “If that second attack hits, the attacker may make an additional damage roll and add it to the damage total.” It should read “If that second attack hits, the attacker may roll one additional Damage die (1d10) and adds the result to the Damage total.” Further, add the following sentence at the end of this paragraph: “If the original attack did not have an associated attack roll, the attacker is considered to automatically succeed at the second roll to add the additional Damage for Righteous Fury.”",
+   "cite": "_Source: RT Living Errata v1.4, p. 7_",
+   "source": "rt/rt-errata-v-1-4-hq p7"
+  },
+  {
+   "item": "Righteous Fury (RT)",
+   "line": "rt",
+   "key": "Example (page 245): The final three sentences of the following Example should read “Grak now makes a second Da",
+   "text": "Example (page 245): The final three sentences of the following Example should read “Grak now makes a second Damage roll of 1d10 and gets 4. Grak’s Damage total for the attack is 16 (10 + 2 + 4 = 16). The Emperor has truly smiled upon Grak this day.”",
+   "cite": "_Source: RT Living Errata v1.4, p. 7_",
+   "source": "rt/rt-errata-v-1-4-hq p7"
+  },
+  {
+   "item": "Righteous Fury (DW)",
+   "line": "dw",
+   "key": "Righteous Fury (page 245): The sentence “If that second attack hits, the attacker may make an additional Damag",
+   "text": "Righteous Fury (page 245): The sentence “If that second attack hits, the attacker may make an additional Damage roll and add it to the Damage total” should change to “If that second attack hits, the attacker may roll one additional Damage dice (1d10) and add it to the Damage total.” The Example should read: “Helgath has hit a heretic with his combat knife and proceeds to make his Damage roll. A combat knife deals 1d10+2 points of Damage, plus 10 for Helgath’s Strength Bonus (modified by his power armour) of 10. Helgath rolls 1d10 and gets a 10 and then adds 12 for a total of 22. In addition, as his dice result was a 10, his attack is also a possible Righteous Fury! Helgath then makes a second attack roll identical to his first, which is a Weapon Skill Test using his Weapon Skill of 45. Helgath rolls a 22, which is a hit! He now rolls one additional Damage dice and gets a 5. Helgath’s Damage total for this attack is 27 (22+5). The Emperor has truly smiled upon Helgath this day.”",
+   "cite": "_Source: DW Living Errata v1.1, p. 5_",
+   "source": "dw/dw-living-errata-v1-1 p5"
+  },
+  {
+   "item": "Zealous Hatred for Heretics and NPCs (BC)",
+   "line": "bc",
+   "key": "Zealous Hatred (page 242): In the Example under Zealous Hatred for Heretics and NPCs, the laspistol should do ",
+   "text": "Zealous Hatred (page 242): In the Example under Zealous Hatred for Heretics and NPCs, the laspistol should do 1d10+2 points of Damage, not 2d10+2. The sentence “Helgath rolls 1d10 and gets...” should read “Azar rolls 1d10 and gets...”",
+   "cite": "_Source: BC Errata, p. 3_",
+   "source": "bc/bc-errata-english-cs3-hq p3"
+  },
+  {
+   "item": "Righteous Fury (DH2)",
+   "line": "dh2",
+   "key": "Question: Can the damage roll as a result of Fire (page 243) result in Righteous Fury? Answer: Yes. This also ",
+   "text": "**Question:** Can the damage roll as a result of Fire (page 243) result in Righteous Fury?\n\n**Answer:** Yes. This also applies to Toxic, Force, and other damage unless stated otherwise.",
+   "cite": "_Source: DH2 Errata and FAQ v1.2, p. 13_",
+   "source": "dh2/dh2-dark-heresy-2nd-ed-faq-v12 p13"
+  }
+ ],
+ "rules/injury-and-healing": [
+  {
+   "item": "Critical Damage (DH1)",
+   "line": "dh1",
+   "key": "The example on page 201 omits an important detail. In that example, the character Mordechai suffers critical d",
+   "text": "The example on page 201 omits an important detail. In that example, the character Mordechai suffers critical damage that includes him being Stunned. Then, Mordechai makes an attack next round, which violates the definition of being Stunned. The example should have included a line about Mordechai spending a Fate Point to remove the stun effect.",
+   "cite": "_Source: DH1 Errata v3.0, p. 2_",
+   "source": "dh1/dh1-darkheresy-errata-v3-0 p2"
+  },
+  {
+   "item": "Becoming Stunned (DH1)",
+   "line": "dh1",
+   "key": "The Becoming Stunned section on page 200 should include the addition: “Anyone who was in melee combat with the",
+   "text": "The Becoming Stunned section on page 200 should include the addition: “Anyone who was in melee combat with the stunned character is no longer considered to be engaged in melee combat with the stunned character. While the stunned character can make no actions, he is not considered to be helpless or unaware.”",
+   "cite": "_Source: DH1 Errata v3.0, p. 11_",
+   "source": "dh1/dh1-darkheresy-errata-v3-0 p11"
+  },
+  {
+   "item": "Critical Damage (RT)",
+   "line": "rt",
+   "key": "Critical Damage Example (page 251): The tables referenced in the example should be changed to Table 9-15: Expl",
+   "text": "Critical Damage Example (page 251): The tables referenced in the example should be changed to Table 9-15: Explosive Critical Effects – Arm and Table 9-14: Energy Critical Effects – Leg respectively.",
+   "cite": "_Source: RT Living Errata v1.4, p. 7_",
+   "source": "rt/rt-errata-v-1-4-hq p7"
+  },
+  {
+   "item": "Falling (RT)",
+   "line": "rt",
+   "key": "Falling (page 261): The table referenced should be Table 9-6: Hit Locations, not Table 9-8.",
+   "text": "Falling (page 261): The table referenced should be Table 9-6: Hit Locations, not Table 9-8.",
+   "cite": "_Source: RT Living Errata v1.4, p. 7_",
+   "source": "rt/rt-errata-v-1-4-hq p7"
+  },
+  {
+   "item": "Damage (DW)",
+   "line": "dw",
+   "key": "Damage (page 250): The sentence “He is also wearing Adeptus Astartes power armour that provides 10 Armour Poin",
+   "text": "Damage (page 250): The sentence “He is also wearing Adeptus Astartes power armour that provides 10 Armour Points of protection to his arms, body, and legs” should change to “He is also wearing Adeptus Astartes power armour that provides 10 Armour Points of protection to his body and 8 Armour Points of protection to his arms and legs.”",
+   "cite": "_Source: DW Living Errata v1.1, p. 5_",
+   "source": "dw/dw-living-errata-v1-1 p5"
+  },
+  {
+   "item": "Falling (DW)",
+   "line": "dw",
+   "key": "Falling (page 261): The sentence “To work out Damage from falling, simply roll 1d10+1 for every meter the char",
+   "text": "Falling (page 261): The sentence “To work out Damage from falling, simply roll 1d10+1 for every meter the character fell.” should be changed to “To work out Damage from falling, simply roll 1d10 and add +1 for every meter the character fell.” Add the following sentence at the end of the section: “The character ends prone at the end of falling, but can roll Challenging (+0) Agility Test to avoid landing prone.”",
+   "cite": "_Source: DW Living Errata v1.1, p. 5_",
+   "source": "dw/dw-living-errata-v1-1 p5"
+  },
+  {
+   "item": "Fatigue Threshold (DH2)",
+   "line": "dh2",
+   "key": "Fatigue Threshold (page 233): Replace this paragraph with the following “A character’s Fatigue threshold is eq",
+   "text": "Fatigue Threshold (page 233): Replace this paragraph with the following “A character’s Fatigue threshold is equal to his Toughness bonus and Willpower bonus added together. If a character’s levels of Fatigue ever exceeds this threshold, the character passes out and is Unconscious for 10–TB minutes. At the end of that time, he awakens with his levels of Fatigue lowered by a number equal to his Toughness bonus. If this result would still exceed his Fatigue Threshold, he awakens instead with his levels of Fatigue equal to a value one less than his Fatigue Threshold. If a character’s Fatigue ever exceeds double the amount of his Fatigue threshold, the character dies.”",
+   "cite": "_Source: DH2 Errata and FAQ v1.2, p. 4_",
+   "source": "dh2/dh2-dark-heresy-2nd-ed-faq-v12 p4"
+  },
+  {
+   "item": "Fatigue (DH2)",
+   "line": "dh2",
+   "key": "Fatigue (GM Screen): Replace this entry with the following “While a Characteristic bonus is less than Fatigue ",
+   "text": "Fatigue (GM Screen): Replace this entry with the following “While a Characteristic bonus is less than Fatigue level, it counts as half value and tasks using it take twice as long. When his Fatigue level is higher than TB+WPB, he falls unconscious for 10–TB minutes and revives with Fatigue lessened by his TB. He dies if Fatigue reaches twice his TB+WPB. Each hour of complete rest removes 1 level of Fatigue; after 6 hours all Fatigue is removed.”",
+   "cite": "_Source: DH2 Errata and FAQ v1.2, p. 5_",
+   "source": "dh2/dh2-dark-heresy-2nd-ed-faq-v12 p5"
+  },
+  {
+   "item": "Fatigue (DH2)",
+   "line": "dh2",
+   "key": "Question: When a characteristic is fatigued (page 233), does this also halve the associated characteristic bon",
+   "text": "**Question:** When a characteristic is fatigued (page 233), does this also halve the associated characteristic bonus?\n\n**Answer:** Yes, the bonus is also reduced for any purpose it is used. This means fatigued Agility reduces Movement rates, fatigued Strength reduces inflicted damage from most melee weapons, fatigued Toughness reduced damage mitigation, and so on.",
+   "cite": "_Source: DH2 Errata and FAQ v1.2, p. 13_",
+   "source": "dh2/dh2-dark-heresy-2nd-ed-faq-v12 p13"
+  },
+  {
+   "item": "Fire (DH2)",
+   "line": "dh2",
+   "key": "Question: Can the damage roll as a result of Fire (page 243) result in Righteous Fury? Answer: Yes. This also ",
+   "text": "**Question:** Can the damage roll as a result of Fire (page 243) result in Righteous Fury?\n\n**Answer:** Yes. This also applies to Toxic, Force, and other damage unless stated otherwise.",
+   "cite": "_Source: DH2 Errata and FAQ v1.2, p. 13_",
+   "source": "dh2/dh2-dark-heresy-2nd-ed-faq-v12 p13"
+  }
+ ],
  "traits/unnatural-characteristic": [
   {
    "item": "",
@@ -1233,6 +1583,64 @@
    "text": "**Question:** How does Swift Attack work with Lightning Claws? If Swift Attack gives another Attack from scoring an additional two Degrees of Success, does the Damage from Lightning Claws increase as well?\n\n**Answer:** Yes. For example, using Swift Attack with a single Lightning Claw and rolling 4 Degrees of Success would mean 3 Attacks altogether with each one dealing 1d10+10 +SB E Damage.",
    "cite": "_Source: BC Errata, p. 6_",
    "source": "bc/bc-errata-english-cs3-hq p6"
+  }
+ ],
+ "rules/combat-circumstances": [
+  {
+   "item": "Point Blank (DH1)",
+   "line": "dh1",
+   "key": "The entry for Class on page 127 should include an addition under the Pistols section: “Pistols with the Scatte",
+   "text": "The entry for Class on page 127 should include an addition under the Pistols section: “Pistols with the Scatter quality fired in melee are considered to be firing at Point-Blank range. However, they do not gain the +30 BS bonus for being at Point-Blank range.”",
+   "cite": "_Source: DH1 Errata v3.0, p. 8_",
+   "source": "dh1/dh1-darkheresy-errata-v3-0 p8"
+  },
+  {
+   "item": "Extreme Range (DH1)",
+   "line": "dh1",
+   "key": "The entry for Range on page 127 should read “All weapons are given an effective range on the weapons tables. S",
+   "text": "The entry for Range on page 127 should read “All weapons are given an effective range on the weapons tables. Short range is below half of this number, long range is above double, extreme range is above three times and maximum is above four times. Below 3 metres is point blank range. The lasgun for example, has a given range of 100. Short range is 3-50 (from point blank to half the given range), medium is 50-200 (from short to double the given range), long is 200-300 (from two to three times the given range) and extreme is 300-400 (from three to four times the given range).” Appendix II includes a table that summarises weapon range brackets.",
+   "cite": "_Source: DH1 Errata v3.0, p. 8_",
+   "source": "dh1/dh1-darkheresy-errata-v3-0 p8"
+  },
+  {
+   "item": "Extreme Range (DH1)",
+   "line": "dh1",
+   "key": "Extreme Range on page 198 should have “…at a distance of three times the range of a character’s weapon…” chang",
+   "text": "Extreme Range on page 198 should have “…at a distance of three times the range of a character’s weapon…” changed to: “… at a distance of more than three times the range of a character’s weapon…”",
+   "cite": "_Source: DH1 Errata v3.0, p. 11_",
+   "source": "dh1/dh1-darkheresy-errata-v3-0 p11"
+  },
+  {
+   "item": "Point Blank (DH1)",
+   "line": "dh1",
+   "key": "Point Blank on page 199 should include the addition: “For weapons with a short range of less than 3 metres, po",
+   "text": "Point Blank on page 199 should include the addition: “For weapons with a short range of less than 3 metres, point blank range is 1 metre less than the weapon’s short range.”",
+   "cite": "_Source: DH1 Errata v3.0, p. 11_",
+   "source": "dh1/dh1-darkheresy-errata-v3-0 p11"
+  },
+  {
+   "item": "Helpless Targets (OW)",
+   "line": "ow",
+   "key": "Helpless Targets (page 253): The first sentence reads: “Weapon Skill tests made to hit a sleeping, unconscious",
+   "text": "Helpless Targets (page 253): The first sentence reads: “Weapon Skill tests made to hit a sleeping, unconscious, or otherwise helpless target automatically succeed.” It should read: “Weapon Skill tests made to hit a sleeping, unconscious, or otherwise helpless target automatically succeed with a number of Degrees of Success equal to the attacker’s Weapon Skill Bonus.”",
+   "cite": "_Source: OW Living Errata v1.0, p. 3_",
+   "source": "ow/ow-only-war-living-errata-v1-0-hqfin p3"
+  },
+  {
+   "item": "Engaged in Melee (DH2)",
+   "line": "dh2",
+   "key": "Question: Are there any restrictions in the combat actions possible when using a pistol weapon to attack in me",
+   "text": "**Question:** Are there any restrictions in the combat actions possible when using a pistol weapon to attack in melee combat (page 144)?\n\n**Answer:** No. The user can fire in any mode (single shot, semiauto, or full auto burst), and even fire at other targets outside of his own combat.",
+   "cite": "_Source: DH2 Errata and FAQ v1.2, p. 11_",
+   "source": "dh2/dh2-dark-heresy-2nd-ed-faq-v12 p11"
+  },
+  {
+   "item": "Prone (DH2)",
+   "line": "dh2",
+   "key": "Question: What kind of movement (page 245) penalties or benefits should be applied to a character who wishes t",
+   "text": "**Question:** What kind of movement (page 245) penalties or benefits should be applied to a character who wishes to stay on the ground but also carefully move forward, such as when advancing slowly under heavy fire?\n\n**Answer:** Apply the Crawler trait and Prone condition to the character while he is moving in this manner.",
+   "cite": "_Source: DH2 Errata and FAQ v1.2, p. 13_",
+   "source": "dh2/dh2-dark-heresy-2nd-ed-faq-v12 p13"
   }
  ],
  "qualities/craftsmanship": [
@@ -2191,6 +2599,132 @@
    "text": "The Projection power on page 180 should include the addition: “A Projected Psyker may use any other Telepathy Discipline powers he possesses.”",
    "cite": "_Source: DH1 Errata v3.0, p. 10_",
    "source": "dh1/dh1-darkheresy-errata-v3-0 p10"
+  }
+ ],
+ "rules/tests": [
+  {
+   "item": "Degrees of Success and Failure (DH1)",
+   "line": "dh1",
+   "key": "The Degrees of Success and Failure section on page 184 should have the second paragraph changed to: “Measuring",
+   "text": "The Degrees of Success and Failure section on page 184 should have the second paragraph changed to: “Measuring degrees of success and failure is straightforward. Compare the result of your test with your score. A result equal to or up to 9 lower than the score is a basic success. A result of 10 lower than the score gives one extra degree of success, and every further full 10 below the score is an another degree of success (20 below is two degrees of success, 30 below is three degrees etc…). Conversely, for each full 10 points by which you fail, you gain one degree of failure. Your GM will let you know if degrees of success or failure are important for a particular test.”",
+   "cite": "_Source: DH1 Errata v3.0, p. 10_",
+   "source": "dh1/dh1-darkheresy-errata-v3-0 p10"
+  },
+  {
+   "item": "Opposed Tests (DW)",
+   "line": "dw",
+   "key": "Opposed Tests (page 203): The sentence “If both participants succeed, the one with the most Degrees of Success",
+   "text": "Opposed Tests (page 203): The sentence “If both participants succeed, the one with the most Degrees of Success wins.” should read “If both participants succeed, the one with the most Degrees of Success wins; the degrees of success from the defender cancel out the same number of degrees of success from the attacker.”",
+   "cite": "_Source: DW Living Errata v1.1, p. 4_",
+   "source": "dw/dw-living-errata-v1-1 p4"
+  },
+  {
+   "item": "The Core Mechanic (BC)",
+   "line": "bc",
+   "key": "Game Dice (page 34): Add the following sentence at the end of the “Game Dice” section: “Whenever fractions are",
+   "text": "Game Dice (page 34): Add the following sentence at the end of the “Game Dice” section: “Whenever fractions are generated, such as when dividing a result in half on a roll, the results should be rounded up.”",
+   "cite": "_Source: BC Errata, p. 2_",
+   "source": "bc/bc-errata-english-cs3-hq p2"
+  },
+  {
+   "item": "Characteristic Tests (BC)",
+   "line": "bc",
+   "key": "Question: If a player has a modifier to a Base Characteristic, does he include that modifier to all Tests usin",
+   "text": "**Question:** If a player has a modifier to a Base Characteristic, does he include that modifier to all Tests using that Characteristic?\n\n**Answer:** Yes. A modifier to Intelligence, for example, would aid when making a Security Test (which is Intelligence based).",
+   "cite": "_Source: BC Errata, p. 5_",
+   "source": "bc/bc-errata-english-cs3-hq p5"
+  },
+  {
+   "item": "Opposed Tests (OW)",
+   "line": "ow",
+   "key": "Question: How does a character calculate his final Degrees of Success on an Opposed Test? Answer: A character’",
+   "text": "**Question:** How does a character calculate his final Degrees of Success on an Opposed Test?\n\n**Answer:** A character’s final Degrees of Success are equal to the Degrees of Success he scored on the Test he made, regardless of how many Degrees of Success his opponent scored.",
+   "cite": "_Source: OW Living Errata v1.0, p. 5_",
+   "source": "ow/ow-only-war-living-errata-v1-0-hqfin p5"
+  },
+  {
+   "item": "Opposed Tests (DH2)",
+   "line": "dh2",
+   "key": "Question: How are degrees of success calculated in an Opposed test (page 24) when both sides succeed on their ",
+   "text": "**Question:** How are degrees of success calculated in an Opposed test (page 24) when both sides succeed on their test?\n\n**Answer:** The winner of the test uses the degrees of success from his test result as the DoS for the test. However, in special situations as determined by the GM, the DoS could instead be the difference between the two succeeding tests. For example, if one character had 3 DoS and the other 5, then the latter would win the test with 2 DoS.",
+   "cite": "_Source: DH2 Errata and FAQ v1.2, p. 7_",
+   "source": "dh2/dh2-dark-heresy-2nd-ed-faq-v12 p7"
+  },
+  {
+   "item": "Test Difficulty (DH2)",
+   "line": "dh2",
+   "key": "Question: What is and is not included in the definition of modifiers, which are limited to +/– 60 for any give",
+   "text": "**Question:** What is and is not included in the definition of modifiers, which are limited to +/– 60 for any given test?\n\n**Answer:** Modifiers (those bonuses/penalties that are limited to +/– 60 on a given test) are limited, and include everything (including skill training) beyond a character’s base characteristic value. Remember, though, to sum all bonuses and penalties first, and then determine if the final modifier is higher than +60 or lower than –60. So a bonus of +70 can still be useful, if there is penalty of –60 (as you end up with a final modifier of +10).",
+   "cite": "_Source: DH2 Errata and FAQ v1.2, p. 7_",
+   "source": "dh2/dh2-dark-heresy-2nd-ed-faq-v12 p7"
+  }
+ ],
+ "rules/fate-points": [
+  {
+   "item": "Using Fate Points (DH1)",
+   "line": "dh1",
+   "key": "In the Using Fate Points section on page 185, the first listed use of Fate Points, “Re-roll any one failed Tes",
+   "text": "In the Using Fate Points section on page 185, the first listed use of Fate Points, “Re-roll any one failed Test,” should be changed to: “Re-roll any one Test.”",
+   "cite": "_Source: DH1 Errata v3.0, p. 10_",
+   "source": "dh1/dh1-darkheresy-errata-v3-0 p10"
+  },
+  {
+   "item": "Using Fate Points (DH1)",
+   "line": "dh1",
+   "key": "In the Using Fate Points section on page 185, the fourth use of Fate Points is: “Instantly recover 1d5 wounds.",
+   "text": "In the Using Fate Points section on page 185, the fourth use of Fate Points is: “Instantly recover 1d5 wounds.” This should include the addition: “Note: this only heals Wounds, not Critical Damage.”",
+   "cite": "_Source: DH1 Errata v3.0, p. 10_",
+   "source": "dh1/dh1-darkheresy-errata-v3-0 p10"
+  },
+  {
+   "item": "Using Fate Points (DH1)",
+   "line": "dh1",
+   "key": "The Using Fate Points section on page 185 should include the addition: “A fate point can be used at any time; ",
+   "text": "The Using Fate Points section on page 185 should include the addition: “A fate point can be used at any time; either on the character’s own turn or in reaction to the action of another character, and doing so is a Free Action.”",
+   "cite": "_Source: DH1 Errata v3.0, p. 10_",
+   "source": "dh1/dh1-darkheresy-errata-v3-0 p10"
+  },
+  {
+   "item": "Using Fate Points (DW)",
+   "line": "dw",
+   "key": "Question: Do Fate Points remove Damage treated by Medicae or only Damage untreated by Medicae? Answer: Fate Po",
+   "text": "**Question:** Do Fate Points remove Damage treated by Medicae or only Damage untreated by Medicae?\n\n**Answer:** Fate Points remove any type of Damage (other than Critical Damage), regardless of whether or not the Damage has been treated by Medicae or not.",
+   "cite": "_Source: DW Living Errata v1.1, p. 9_",
+   "source": "dw/dw-living-errata-v1-1 p9"
+  },
+  {
+   "item": "Using Fate Points (DH2)",
+   "line": "dh2",
+   "key": "Question: Can an ability that allows a result to be re-rolled ever be itself re-rolled (page 22)? What if this",
+   "text": "**Question:** Can an ability that allows a result to be re-rolled ever be itself re-rolled (page 22)? What if this is the result of using two different abilities, such as a background special rule and a Fate point (page 293)?\n\n**Answer:** No. A re-roll cannot be re-rolled, and the second result must always be accepted. Note that a player cannot spend multiple Fate points to re-roll the same test multiple times. He can though can spend a Fate point before rolling to gain a bonus on a test, and if needed spend another to re-roll that test (and even spend a third to gain an extra degree of success on that test, if desired).",
+   "cite": "_Source: DH2 Errata and FAQ v1.2, p. 7_",
+   "source": "dh2/dh2-dark-heresy-2nd-ed-faq-v12 p7"
+  }
+ ],
+ "rules/movement": [
+  {
+   "item": "Throwing (DH1)",
+   "line": "dh1",
+   "key": "The Throwing rules on page 215 should include the addition: “These rules do not apply to aerodynamic throwing ",
+   "text": "The Throwing rules on page 215 should include the addition: “These rules do not apply to aerodynamic throwing weapons and grenades. Such weapons have a range given on the weapons tables and have range brackets like other weapons.”",
+   "cite": "_Source: DH1 Errata v3.0, p. 11_",
+   "source": "dh1/dh1-darkheresy-errata-v3-0 p11"
+  },
+  {
+   "item": "Movement and Environment (RT)",
+   "line": "rt",
+   "key": "Movement and Environment (page 265): The Movement rates for Characters described on Table 9-36: Structured Tim",
+   "text": "Movement and Environment (page 265): The Movement rates for Characters described on Table 9-36: Structured Time Movement (Metres/Round) should instead refer to Table 9-30.",
+   "cite": "_Source: RT Living Errata v1.4, p. 7_",
+   "source": "rt/rt-errata-v-1-4-hq p7"
+  },
+  {
+   "item": "Sheer Surfaces (DH2)",
+   "line": "dh2",
+   "key": "Sheer Surfaces (page 246): Replace the second sentence with the following “A sheer cliff with overhands and no",
+   "text": "Sheer Surfaces (page 246): Replace the second sentence with the following “A sheer cliff with overhands and no handholds, an icy crevasse, the walls of buildings, or the massive flying buttresses of a hive city of such technical climbs, and attempting a climb like this requires a Hard (–20) Athletics test.”",
+   "cite": "_Source: DH2 Errata and FAQ v1.2, p. 4_",
+   "source": "dh2/dh2-dark-heresy-2nd-ed-faq-v12 p4"
   }
  ],
  "corruption-and-mutation/insanity": [
@@ -3603,6 +4137,58 @@
    "source": "rt/rt-errata-v-1-4-hq p6"
   }
  ],
+ "rules/combat": [
+  {
+   "item": "Using Actions (RT)",
+   "line": "rt",
+   "key": "Using Actions (page 237): Under the heading “Using Actions” add the sentence “An Explorer cannot perform more ",
+   "text": "Using Actions (page 237): Under the heading “Using Actions” add the sentence “An Explorer cannot perform more than one of the following during his Turn: an Action with the “Attack” subtype, using (not sustaining) a Psychic Technique, or using a Navigator Power. “The only exception to this is that a character may use a Psychic Technique or Navigator Power that only requires a Free Action during his turn and still perform an action with the “Attack” subtype on the same Turn. They may not use an additional Psychic Technique or Navigator Power during that Turn.”",
+   "cite": "_Source: RT Living Errata v1.4, p. 7_",
+   "source": "rt/rt-errata-v-1-4-hq p7"
+  },
+  {
+   "item": "Using Actions (RT)",
+   "line": "rt",
+   "key": "Question: As addressed on page 7 of the Rogue Trader Living Errata, an Explorer can only attack once during hi",
+   "text": "**Question:** As addressed on page 7 of the Rogue Trader Living Errata, an Explorer can only attack once during his Turn. But how many times can an Explorer attack during another character’s Turn?\n\n**Answer:** Technically, there is no limit to the number of times an Explorer can attack during any Turn other than his own. Of course, there are only a few ways to attack during other characters’ Turns—but if an Explorer makes a melee attack against an enemy as that foe moves away from him, he can still use the Counter-Attack Talent to make an attack after a successful Parry (and even use the Counter-Attack Talent after Parrying a second attack that Turn, provided that he can make multiple Parry Reactions, such as with the Wall of Steel Talent).",
+   "cite": "_Source: RT Living Errata v1.4, p. 12_",
+   "source": "rt/rt-errata-v-1-4-hq p12"
+  },
+  {
+   "item": "Surprise (DH2)",
+   "line": "dh2",
+   "key": "Surprise (page 217): Replace the second bullet point with the following: “Carefully constructed ambushes (gain",
+   "text": "Surprise (page 217): Replace the second bullet point with the following: “Carefully constructed ambushes (gained from successful Stealth tests to sneak up on the Acolytes, or other skills that were used to hide attackers from easy view).”",
+   "cite": "_Source: DH2 Errata and FAQ v1.2, p. 4_",
+   "source": "dh2/dh2-dark-heresy-2nd-ed-faq-v12 p4"
+  },
+  {
+   "item": "Using Actions (DH2)",
+   "line": "dh2",
+   "key": "Question: Can a user fire both weapons of a combi-weapon (page 151) at the same time using a single attack act",
+   "text": "**Question:** Can a user fire both weapons of a combi-weapon (page 151) at the same time using a single attack action?\n\n**Answer:** No, only one of the weapons in the device can be used per attack action.",
+   "cite": "_Source: DH2 Errata and FAQ v1.2, p. 11_",
+   "source": "dh2/dh2-dark-heresy-2nd-ed-faq-v12 p11"
+  }
+ ],
+ "rules/profit-factor-and-acquisition": [
+  {
+   "item": "Acquisition of Starship Components (RT)",
+   "line": "rt",
+   "key": "Acquisition and retainers (page 274): Rules on the acquisition of retainers and component quality for starship",
+   "text": "Acquisition and retainers (page 274): Rules on the acquisition of retainers and component quality for starships will be available in forthcoming supplements.",
+   "cite": "_Source: RT Living Errata v1.4, p. 7_",
+   "source": "rt/rt-errata-v-1-4-hq p7"
+  },
+  {
+   "item": "Acquisition of Starship Components (RT)",
+   "line": "rt",
+   "key": "Question: Does the Scale Modifier affect the purchasing of Ship Components? Answer: No. As discussed on page 2",
+   "text": "**Question:** Does the Scale Modifier affect the purchasing of Ship Components?\n\n**Answer:** No. As discussed on page 274 of the Rogue Trader Core Rulebook, Starship Components receive an equivalent modifier from Table 9–36: Starship Component Acquisitions. The Example text on page 274 is misleading— the macrocannons “Primus” and “Secundus” are part of a single Macrobattery Component that Lord-captain Brevarn wishes to upgrade. Acquiring multiple Starship Component requires multiple Acquisition Tests.",
+   "cite": "_Source: RT Living Errata v1.4, p. 13_",
+   "source": "rt/rt-errata-v-1-4-hq p13"
+  }
+ ],
  "traits/from-beyond": [
   {
    "item": "",
@@ -4185,6 +4771,24 @@
    "source": "dw/dw-living-errata-v1-1 p4"
   }
  ],
+ "rules/cohesion-and-modes": [
+  {
+   "item": "Recovering Lost Cohesion (DW)",
+   "line": "dw",
+   "key": "Recovering Lost Cohesion (page 212): Add the following sentence to the description of this section: “Points of",
+   "text": "Recovering Lost Cohesion (page 212): Add the following sentence to the description of this section: “Points of Cohesion recovered by the Kill-Team during a Mission can exceed the number of Cohesion Points generated at the start of the Mission (this may represent the Kill-team learning to work together to accomplish goals).”",
+   "cite": "_Source: DW Living Errata v1.1, p. 4_",
+   "source": "dw/dw-living-errata-v1-1 p4"
+  },
+  {
+   "item": "Recovering Lost Cohesion (DW)",
+   "line": "dw",
+   "key": "Question: Does the Kill-team recover one cohesion any time a member spends a Fate Point for any reason? Answer",
+   "text": "**Question:** Does the Kill-team recover one cohesion any time a member spends a Fate Point for any reason?\n\n**Answer:** No. The Battle Brother must spend the Fate Point exculsively towards regaining the point of cohesion.",
+   "cite": "_Source: DW Living Errata v1.1, p. 9_",
+   "source": "dw/dw-living-errata-v1-1 p9"
+  }
+ ],
  "mode-abilities/codex-solo-and-squad-mode-abilities-dw": [
   {
    "item": "",
@@ -4371,6 +4975,40 @@
    "source": "dw/dw-living-errata-v1-1 p5"
   }
  ],
+ "rules/missions": [
+  {
+   "item": "Oath-Taking (DW)",
+   "line": "dw",
+   "key": "Table 7-16: Oaths (page 229): The Tactical Advance Squad Mode Ability listed under Oath of the Astartes and Oa",
+   "text": "Table 7-16: Oaths (page 229): The Tactical Advance Squad Mode Ability listed under Oath of the Astartes and Oath of Glory should be replaced with Squad Advance Squad Mode Ability instead. Oath of Knowledge should include Techmarine in the Prerequisite column.",
+   "cite": "_Source: DW Living Errata v1.1, p. 5_",
+   "source": "dw/dw-living-errata-v1-1 p5"
+  },
+  {
+   "item": "Oath of Knowledge (DW)",
+   "line": "dw",
+   "key": "Oath of Knowledge (page 229): Prerequisite section should include Techmarine as one of the Prerequisite Specia",
+   "text": "Oath of Knowledge (page 229): Prerequisite section should include Techmarine as one of the Prerequisite Specialities.",
+   "cite": "_Source: DW Living Errata v1.1, p. 5_",
+   "source": "dw/dw-living-errata-v1-1 p5"
+  },
+  {
+   "item": "Setting Requisition (DW)",
+   "line": "dw",
+   "key": "Setting Requisition (page 273): The sentence “Table 9-4: Setting Requisition details the amount of Requisition",
+   "text": "Setting Requisition (page 273): The sentence “Table 9-4: Setting Requisition details the amount of Requisition a Mission should have based on its Objectives and their difficulties” should change to “Table 9-4: Setting Requisition details the amount of Requisition each Battle-Brother should have for the Mission based on its Objectives and their difficulties.”\n\nTable 9-4 should be replaced with the following:\n\n| Objective/Difficulty | Requisition |\n|---|---|\n| Each Primary Objective | +15 |\n| Each Secondary Objective | +10 |\n| Each Tertiary Objective | +5 |\n| Each Veteran Objective | +3 |\n| Each Skilled Objective | +2 |\n| Each Novice Objective | +1 |",
+   "cite": "_Source: DW Living Errata v1.1, p. 6_",
+   "source": "dw/dw-living-errata-v1-1 p6"
+  },
+  {
+   "item": "Arming (DW)",
+   "line": "dw",
+   "key": "Question: How much ammunition does each Space Marine receive for each mission? Answer: Special Issue Ammunitio",
+   "text": "**Question:** How much ammunition does each Space Marine receive for each mission?\n\n**Answer:** Special Issue Ammunition must be purchased separately and the Requisition cost in Table 5-11: Special Issue Ammunition is for each individual clip. Character receive unlimited amount of standard ammunition for their standard issue weapons and their Signature Wargear weapons per Mission, and do not need to keep track of the remaining standard ammunition or its weight. At the GM’s discretion, the characters may run out of standard ammunition in situations where resupply is not available. As a general rule, the GM may opt to use the “rule of three,” meaning that each Space Marine has three reloads for each ranged weapon unless otherwise noted.",
+   "cite": "_Source: DW Living Errata v1.1, p. 9_",
+   "source": "dw/dw-living-errata-v1-1 p9"
+  }
+ ],
  "talents/and-they-shall-know-no-fear": [
   {
    "item": "",
@@ -4379,6 +5017,56 @@
    "text": "And They Shall Know No Fear (page 277): Add the following to the first bullet point: “The penalty to Willpower Tests does not affect Focus Power Tests.” The sentence “If the battle-Brother is in Squad Mode, the Kill-team suffers a point of Cohesion Damage for every Degree of Fear the creature possesses unless the Kill-team Leader passes a Willpower Test (with the appropriate modifiers, see below)” should change to “If the battle-Brother is in Squad Mode, the Killteam suffers a point of Cohesion Damage for every Degree of Fear the creature possesses unless the Kill-team Leader passes a Willpower Test (with the modifiers listed in Table 9-6: Fear Test Difficulties).”",
    "cite": "_Source: DW Living Errata v1.1, p. 6_",
    "source": "dw/dw-living-errata-v1-1 p6"
+  }
+ ],
+ "rules/hordes": [
+  {
+   "item": "Attacking a Horde (DW)",
+   "line": "dw",
+   "key": "Attacking A Horde (page 359): Add the following to the description of the section: “Hordes do not normally Dod",
+   "text": "Attacking A Horde (page 359): Add the following to the description of the section: “Hordes do not normally Dodge or Parry Attacks. At the GM’s discretion, a Horde can Dodge or Parry attacks just as a single creature does, representing the attacker still killing or wounding individual members of the Horde but not enough to affect overall Magnitude. A Horde’s melee weapons are immune to being shattered by a weapon with Power Field quality (see page 143) when Parried (this is an abstraction—in fact, the Horde’s weapons are being destroyed, but there are plenty more where those came from). Multiple enemies attacking the same Horde do not gain the benefits of Ganging Up (see page 248).”",
+   "cite": "_Source: DW Living Errata v1.1, p. 6_",
+   "source": "dw/dw-living-errata-v1-1 p6"
+  },
+  {
+   "item": "Damaging a Horde (DW)",
+   "line": "dw",
+   "key": "Damaging a Horde (page 359): The sentence “Weapons that inflict Explosive Damage (X) gain a bonus against Hord",
+   "text": "Damaging a Horde (page 359): The sentence “Weapons that inflict Explosive Damage (X) gain a bonus against Hordes, and count as having inflicted one additional Hit” should be changed to “Weapons that inflict Explosive Damage (X) gain a bonus against Hordes, and count as having inflicted one additional Hit per Attack after all other Hits have been applied.”",
+   "cite": "_Source: DW Living Errata v1.1, p. 6_",
+   "source": "dw/dw-living-errata-v1-1 p6"
+  },
+  {
+   "item": "Damaging a Horde (DW)",
+   "line": "dw",
+   "key": "Damaging a Horde (page 359): Add the following subsection at the end of the description: “Hordes do not suffer",
+   "text": "Damaging a Horde (page 359): Add the following subsection at the end of the description: “Hordes do not suffer from Fear in the same way a single person would. Instead a Horde gains a bonus to its Willpower Tests to resist effects of Fear equal to its current Magnitude, and suffers appropriate penalties listed in Table 9-6: Fear Test Difficulties (see page 277). If the Horde fails its Willpower Test to resist effects of Fear it breaks and flees at its highest move value. Hordes composed of enemies with the Fearless Talent, Blood Soaked Tide Trait, Fear Trait, or Tyranid Trait are immune to Fear.”",
+   "cite": "_Source: DW Living Errata v1.1, p. 6_",
+   "source": "dw/dw-living-errata-v1-1 p6"
+  },
+  {
+   "item": "Flame Weapons (DW)",
+   "line": "dw",
+   "key": "Flame Weapons (page 360): Add the following sentence at the end of the description: “A Horde cannot be set on ",
+   "text": "Flame Weapons (page 360): Add the following sentence at the end of the description: “A Horde cannot be set on fire and does not suffer the lingering effects of fire (see page 260); instead any damage and effects of fire are assumed to be included in the Magnitude damage.”",
+   "cite": "_Source: DW Living Errata v1.1, p. 6_",
+   "source": "dw/dw-living-errata-v1-1 p6"
+  },
+  {
+   "item": "Hordes Attacking (DW)",
+   "line": "dw",
+   "key": "Hordes Attacking, Ranged (page 360): Add the following sentence at the end of the description: “Generally, the",
+   "text": "Hordes Attacking, Ranged (page 360): Add the following sentence at the end of the description: “Generally, the ranged attacks of a Horde may not be Dodged—this represents the Horde’s sheer volume of firepower. At the GM’s discretion, he may choose to allow certain ranged attacks from a Horde to be Dodged as normal. For example, a Horde of Chaos Heretics may possess a single missile launcher amongst their number. Since the entire horde is not firing missiles (they are instead firing autopistols), the missile launcher does not benefit from the Horde’s abilities regarding ranged attacks, and therefore receives no bonus damage and may be Dodged normally.”",
+   "cite": "_Source: DW Living Errata v1.1, p. 6_",
+   "source": "dw/dw-living-errata-v1-1 p6"
+  },
+  {
+   "item": "Melee (BC)",
+   "line": "bc",
+   "key": "Melee (page 349): Under the Melee section of Using a Horde, replace the first sentence with “When fighting aga",
+   "text": "Melee (page 349): Under the Melee section of Using a Horde, replace the first sentence with “When fighting against a Horde, a Heretic inflicts one hit for every two Degrees of Success on his Weapon Skill Test.”",
+   "cite": "_Source: BC Errata, p. 4_",
+   "source": "bc/bc-errata-english-cs3-hq p4"
   }
  ],
  "creatures/daemon-prince": [
@@ -4981,6 +5669,42 @@
    "source": "bc/bc-errata-english-cs3-hq p3"
   }
  ],
+ "rules/critical-damage": [
+  {
+   "item": "Impact Critical Effects – Body (BC)",
+   "line": "bc",
+   "key": "Table 7–16: Impact Critical Effects – Body (page 252): After “make an Ordinary (+10) Toughness Test” add “or s",
+   "text": "Table 7–16: Impact Critical Effects – Body (page 252): After “make an Ordinary (+10) Toughness Test” add “or suffer 1d5 levels of Fatigue.”",
+   "cite": "_Source: BC Errata, p. 3_",
+   "source": "bc/bc-errata-english-cs3-hq p3"
+  }
+ ],
+ "rules/infamy": [
+  {
+   "item": "Acquisition Test (BC)",
+   "line": "bc",
+   "key": "Acquisition Test (page 306): Replace the first sentence with “To obtain an item or service, the Heretic makes ",
+   "text": "Acquisition Test (page 306): Replace the first sentence with “To obtain an item or service, the Heretic makes an Infamy Test. The difficulty of the Test is modified by three factors, and all modifiers (positive and negative) should be included before the Test is made. The three factors are as follows:” Remove the sentence “The rarity modifiers are based on the current location.”",
+   "cite": "_Source: BC Errata, p. 4_",
+   "source": "bc/bc-errata-english-cs3-hq p4"
+  },
+  {
+   "item": "Acquisition Test (BC)",
+   "line": "bc",
+   "key": "Question: What is the penalty for failing the modified Infamy Test to make an Acquisition Test? Answer: There ",
+   "text": "**Question:** What is the penalty for failing the modified Infamy Test to make an Acquisition Test?\n\n**Answer:** There is no actual penalty except for loss of access to the item the player desired, and the time it takes to change his circumstances to try it again (such as improving his Infamy, or traveling to a new world).",
+   "cite": "_Source: BC Errata, p. 5_",
+   "source": "bc/bc-errata-english-cs3-hq p5"
+  },
+  {
+   "item": "Gaining Infamy (BC)",
+   "line": "bc",
+   "key": "Question: Does Infamy growth require fame? For example, a Tzeentch Heretic who works to undermine an Imperial ",
+   "text": "**Question:** Does Infamy growth require fame? For example, a Tzeentch Heretic who works to undermine an Imperial world would not be well known, but his deeds nonetheless might be mighty. Can he still gain in Infamy?\n\n**Answer:** Yes indeed! Those who should know of such things would know of his exploits, and surely the Ruinous Powers are watching him carefully. Infamy is much more than just how well the Imperium knows of its foes.",
+   "cite": "_Source: BC Errata, p. 6_",
+   "source": "bc/bc-errata-english-cs3-hq p6"
+  }
+ ],
  "creatures/brazen-myrmidon": [
   {
    "item": "",
@@ -5145,6 +5869,24 @@
    "text": "**Question:** If a character switches to a different Speciality (rather than to an Advanced Speciality), does he gain the Starting Skills and Starting Talents associated with that Speciality when he doe so?\n\n**Answer:** No. As discussed in Gaining Advanced Specialities (see page 52 of Hammer of the Emperor), a character switching to another Speciality for which he is eligible “replaces all of his previous Speciality’s Aptitudes and Specialist Equipment” and “retains any Advances that he received for entering his old Speciality” (which includes those Talents, Traits, and other Advances he received from entering any past Advanced Specialities), but does not gain the Starting Skills or Starting Talents of his new Speciality.",
    "cite": "_Source: OW Living Errata v1.0, p. 6_",
    "source": "ow/ow-only-war-living-errata-v1-0-hqfin p6"
+  }
+ ],
+ "rules/logistics": [
+  {
+   "item": "The Logistics Test (OW)",
+   "line": "ow",
+   "key": "The Logistics Test (page 162): The following sentence should be added at the end of this paragraph: “When a ch",
+   "text": "The Logistics Test (page 162): The following sentence should be added at the end of this paragraph: “When a character acquires a weapon that uses ammunition via a successful Logistics Test, he receives one clip of ammunition for that weapon, plus one additional clip of ammunition per Degree of Success he scored on the Test beyond the first. When a character acquires ammunition via a successful Logistics Test, he acquires 2 clips of ammunition for that weapon, plus one additional clip of ammunition per Degree of Success he scored on the Test beyond the first.”",
+   "cite": "_Source: OW Living Errata v1.0, p. 2_",
+   "source": "ow/ow-only-war-living-errata-v1-0-hqfin p2"
+  },
+  {
+   "item": "The Logistics Test (OW)",
+   "line": "ow",
+   "key": "Question: How frequently can a character repeat a Logistics Test to acquire items? Answer: Ultimately, this fa",
+   "text": "**Question:** How frequently can a character repeat a Logistics Test to acquire items?\n\n**Answer:** Ultimately, this falls to the Game Master’s discretion, based on the particulars of the warfront (and the patience of any quartermasters or members of the Departmento Munitorum with whom the character would have to interact). Typically, if a character fails the Logistics Test to acquire an item, it indicates that until the conditions change significantly, this item is unavailable via legitimate channels.",
+   "cite": "_Source: OW Living Errata v1.0, p. 5_",
+   "source": "ow/ow-only-war-living-errata-v1-0-hqfin p5"
   }
  ],
  "qualities/scatter-quality": [
@@ -5569,6 +6311,16 @@
    "source": "dh2/dh2-dark-heresy-2nd-ed-faq-v12 p4"
   }
  ],
+ "rules/interaction": [
+  {
+   "item": "Interactions and Groups (DH2)",
+   "line": "dh2",
+   "key": "Interactions and Groups Sidebar (page 280): Replace the last paragraph with the following: “The test affects a",
+   "text": "Interactions and Groups Sidebar (page 280): Replace the last paragraph with the following: “The test affects a number of NPCs equal to ten times the Acolyte’s Fellowship bonus. Regardless of which Personality was used to modify the test difficulty, each NPC reacts according to his individual Personality.”",
+   "cite": "_Source: DH2 Errata and FAQ v1.2, p. 4_",
+   "source": "dh2/dh2-dark-heresy-2nd-ed-faq-v12 p4"
+  }
+ ],
  "creatures/deathwatch-space-marine": [
   {
    "item": "",
@@ -5695,6 +6447,16 @@
    "line": "dh2",
    "key": "NPC Zax Holthane (page 438): Replace the weapon profiles with the following:",
    "text": "NPC Zax Holthane (page 438): Replace the weapon profiles with the following:\n\n| Weapon | Class | Rng | RoF | Dmg | Pen | Clip | Rld | Wt | Avl | Special |\n|---|---|---|---|---|---|---|---|---|---|---|\n| Bolt Pistol | Pistol | 30m | S/2/– | 1d10+5 (X) | 4 | 8 | 1 Full | 3.5 Kg | VR | Tearing |\n\n| Weapon | Class | Rng | RoF | Dmg | Pen | Clip | Rld | Wt | Avl | Special |\n|---|---|---|---|---|---|---|---|---|---|---|\n| Autopistol | Pistol | 30m | S/–/6 | 1d10+3 (I) | 1 | 18 | 1 Full | 1.5 Kg | AV | — |",
+   "cite": "_Source: DH2 Errata and FAQ v1.2, p. 5_",
+   "source": "dh2/dh2-dark-heresy-2nd-ed-faq-v12 p5"
+  }
+ ],
+ "rules/influence-and-subtlety": [
+  {
+   "item": "Gaining Subtlety (DH2)",
+   "line": "dh2",
+   "key": "Using Inquisitorial Powers Sidebar (page 5): Replace the first sentence with the following: “The Acolytes migh",
+   "text": "Using Inquisitorial Powers Sidebar (page 5): Replace the first sentence with the following: “The Acolytes might desire to take on covers to help raise their Subtlety.”",
    "cite": "_Source: DH2 Errata and FAQ v1.2, p. 5_",
    "source": "dh2/dh2-dark-heresy-2nd-ed-faq-v12 p5"
   }

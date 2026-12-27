@@ -3,7 +3,7 @@ title: "Zealot's Passion"
 slug: zealots-passion
 type: talent
 created: 2026-12-22
-updated: 2026-12-24
+updated: 2026-12-27
 lines: [dh2]
 tags: [talent, line-dh2]
 sources:
@@ -22,6 +22,6 @@ sources:
 
 As they are filled with mercy for the Emperor’s chosen, the Sisters of Battle hold in equal measure hatred for His foes. The wrathful oratory of a member of the Adepta Sororitas is something to behold, and few can stand before her fury.
 
-Effect: As a Free Action, this character may spend a Fate point and choose a foe. Until the end of the encounter, she and each of her allies within ten times her Willpower bonus in metres count as possessing the Hatred talent against that kind of enemy.
+Effect: As a Free Action, this character may spend a [Fate point](../rules/fate-points.md#using-fate-points-dh2) and choose a foe. Until the end of the encounter, she and each of her allies within ten times her Willpower bonus in metres count as possessing the Hatred talent against that kind of enemy.
 
 _Source: DH2 Enemies Within, p. 40_

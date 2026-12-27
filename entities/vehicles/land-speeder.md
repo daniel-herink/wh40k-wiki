@@ -56,7 +56,7 @@ None (may be modified to carry one heavy weapon such as a heavy stubber or heavy
 
 **Skimmer:** This vehicle hovers over the battlefield, allowing it to ignore terrain that might otherwise hamper movement. If it ever becomes completely immobilised due to damage, count the vehicle as destroyed instead as it crashes into the ground.
 
-**Open-topped:** Enemies may target the crew and passengers of the vehicle by using a Called Shot Attack Action.
+**Open-topped:** Enemies may target the crew and passengers of the vehicle by using a [Called Shot](../rules/combat-actions.md) Attack Action.
 
 ### Description
 

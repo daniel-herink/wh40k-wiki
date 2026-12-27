@@ -3,7 +3,7 @@ title: "Cold Blooded"
 slug: cold-blooded
 type: trait
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-27
 lines: [rt]
 tags: [trait, creature-trait, line-rt, fan-made]
 authority: fan
@@ -23,6 +23,6 @@ sources:
 
 ## Rules text
 
-All Old Slann characters ignore Penalties to Fear and Pinning tests, always testing on base Willpower.
+All Old Slann characters ignore Penalties to Fear and [Pinning](../rules/combat-circumstances.md#pinning-rt) tests, always testing on base Willpower.
 
 _Source: RT The Fringe is Yours, p. 18 (fan)_

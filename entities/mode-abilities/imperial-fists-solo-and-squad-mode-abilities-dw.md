@@ -65,7 +65,7 @@ _Source: DW Rites of Battle, p. 50_
 
 For the Imperial Fists, a siege is not simply a military operation. It is the supreme test of courage, skill and resolve, the ultimate crucible of war. The veteran of a siege has tested himself in the fires of war and emerged an exemplar, a leader whose brethren will follow him into the most desperate of assaults, certain that by heeding his example they will emerge victorious. Unto the Breach may be used when the Kill-team is assaulting a fortified position held by an enemy, and may be activated as the Battle-Brothers close on the enemy position. With this ability in effect, the Battle-Brother and those in Support Range are entirely immune to the effects of Fear, and reduce the effects of any negative movement modifiers incurred during their charge by one level.
 
-**Improvements:** If the Battle-Brother is Rank 5 or more, he and all members of the Kill-team within Support Range also gain one “free” Fate Point for the duration of their assault on the enemy position (as determined by the GM).
+**Improvements:** If the Battle-Brother is Rank 5 or more, he and all members of the Kill-team within Support Range also gain one “free” [Fate Point](../rules/fate-points.md#using-fate-points-dw) for the duration of their assault on the enemy position (as determined by the GM).
 
 _Source: DW First Founding, p. 57_
 
@@ -79,7 +79,7 @@ _Source: DW Rites of Battle, p. 50_
 
 ### Exemplar of Stoicism
 
-In holding the line against seemingly impossible odds, the character assumes the mantle of an exemplar of duty, stoicism and sacrifice. In shrugging off wounds that would cripple even a mighty Space Marine, he inspires others to do the same. This Defensive Stance may be used by an Imperial Fists character that has sustained Critical Damage and kept on fighting. With this ability in effect, the Battle- Brother and those in Support Range may reduce the effects of any roll on any Critical Effects table by the Rank of the Imperial Fists character, to a minimum of 1. For example, if a Battle-Brother suffers result of 9 on Table 8-9: Energy Critical Effects – Body, a result which would kill him quite spectacularly, and the Imperial Fists character has a Rank of 3, his injury would be reduced to a result of 6, a serious, but survivable effect.
+In holding the line against seemingly impossible odds, the character assumes the mantle of an exemplar of duty, stoicism and sacrifice. In shrugging off wounds that would cripple even a mighty Space Marine, he inspires others to do the same. This Defensive Stance may be used by an Imperial Fists character that has sustained [Critical Damage](../rules/critical-damage.md) and kept on fighting. With this ability in effect, the Battle- Brother and those in Support Range may reduce the effects of any roll on any Critical Effects table by the Rank of the Imperial Fists character, to a minimum of 1. For example, if a Battle-Brother suffers result of 9 on Table 8-9: Energy Critical Effects – Body, a result which would kill him quite spectacularly, and the Imperial Fists character has a Rank of 3, his injury would be reduced to a result of 6, a serious, but survivable effect.
 
 **Improvements:** This ability cannot be improved.
 

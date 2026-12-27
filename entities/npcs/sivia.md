@@ -3,7 +3,7 @@ title: "Sivia"
 slug: sivia
 type: npc
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [bc]
 tags: [npc, heretics-and-cultists, line-bc]
 sources:
@@ -22,7 +22,7 @@ sources:
 |---|---|---|---|---|---|---|---|---|
 | 18 | 22 | 30 (9) | 30 (6) | 33 (9) | 32 | 34 | 38 | 71 |
 
-**Infamy:** 35
+**[Infamy](../rules/infamy.md#infamy-bc):** 35
 
 **Movement:** 9/18/27/54
 

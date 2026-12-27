@@ -3,7 +3,7 @@ title: "Selukus the Stylite"
 slug: selukus-the-stylite
 type: npc
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [bc]
 tags: [npc, heretics-and-cultists, line-bc]
 sources:
@@ -21,7 +21,7 @@ sources:
 |---|---|---|---|---|---|---|---|---|
 | 51 | 40 | 35 | 40 | 40 | 55 | 55 | 65 | 45 |
 
-**Infamy:** 71
+**[Infamy](../rules/infamy.md#infamy-bc):** 71
 
 **Movement:** 4/8/12/24
 

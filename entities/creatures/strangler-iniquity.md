@@ -3,7 +3,7 @@ title: "Strangler (Iniquity)"
 slug: strangler-iniquity
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [rt]
 tags: [creature, beasts-and-monsters, line-rt]
 sources:
@@ -36,7 +36,7 @@ sources:
 
 ### Special rules
 
-**Constriction:** On a successful Grapple Test, the Strangler coils its body around its victim, immobilising and then crushing them to death. This deals 1d10+10 points of Impact damage per round which ignores armour. A victim can attempt to break free with a successful Difficult (–20) Strength Test.
+**Constriction:** On a successful [Grapple](../rules/combat-actions.md#combat-actions-table-rt) Test, the Strangler coils its body around its victim, immobilising and then crushing them to death. This deals 1d10+10 points of Impact damage per round which ignores armour. A victim can attempt to break free with a successful Difficult (–20) Strength Test.
 
 _Source: RT Warpstorm 2: Citadel of Skulls, p. 66_
 

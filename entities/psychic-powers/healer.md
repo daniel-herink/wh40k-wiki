@@ -3,7 +3,7 @@ title: "Healer"
 slug: healer
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-27
 lines: [dh1, rt]
 tags: [psychic-power, minor-psychic-powers, biomancy, line-dh1, line-rt]
 sources:
@@ -31,7 +31,7 @@ Discipline: [Minor Psychic Powers](../psychic-disciplines/minor-psychic-powers.m
 
 ### Dark Heresy (1st ed.)
 
-You channel your power into a single target to knit flesh and mend bones. You may only use this power on a willing target, including yourself. The target of this power removes 1d5 points of Damage (removing Critical Damage first).
+You channel your power into a single target to knit flesh and mend bones. You may only use this power on a willing target, including yourself. The target of this power removes 1d5 points of Damage (removing [Critical Damage](../rules/critical-damage.md) first).
 
 Repeated uses of this power can be dangerous, however, not to mention painful, and the person’s flesh rebels against the intrusion of warp energy. If a person (including the Psyker) is the subject of this power more than once in a 6 hour period, they must Test Toughness or take 1d5 points of Damage (with no reduction for Toughness Bonus or Armour), rather than being healed.
 

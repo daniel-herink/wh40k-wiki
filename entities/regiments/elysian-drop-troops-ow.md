@@ -3,7 +3,7 @@ title: "Elysian Drop Troops (OW)"
 slug: elysian-drop-troops-ow
 type: ow-regiment
 created: 2026-12-24
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [ow]
 tags: [regiment, line-ow]
 sources:
@@ -39,7 +39,7 @@ Elysians know that the proper ways of living are those tried and tested by the g
 
 ### Demolitions Doctrine
 
-Elysians gain a +10 bonus on all Logistics Tests made to obtain grenades, missiles, explosives and special tank ammunition.
+Elysians gain a +10 bonus on all [Logistics Tests](../rules/logistics.md#the-logistics-test-ow) made to obtain grenades, missiles, explosives and special tank ammunition.
 
 ## How it was created
 

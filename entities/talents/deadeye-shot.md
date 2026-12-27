@@ -3,7 +3,7 @@ title: "Deadeye Shot"
 slug: deadeye-shot
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-27
 lines: [dh1, rt, dw, bc, ow]
 tags: [talent, line-dh1, line-rt, line-dw, line-bc, line-ow]
 sources:
@@ -28,7 +28,7 @@ sources:
 
 ## Rules text
 
-You always hit an opponent right between the eyes… or wherever else you intended to hit him. When making a Called Shot, you take only a –10 penalty instead of the normal –20.
+You always hit an opponent right between the eyes… or wherever else you intended to hit him. When making a [Called Shot](../rules/combat-actions.md), you take only a –10 penalty instead of the normal –20.
 
 _Source: DH1 Core Rulebook, p. 115_
 

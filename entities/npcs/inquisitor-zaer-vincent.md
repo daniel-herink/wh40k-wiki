@@ -3,7 +3,7 @@ title: "Inquisitor Zaer Vincent"
 slug: inquisitor-zaer-vincent
 type: npc
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dw]
 tags: [npc, inquisition, line-dw]
 sources:
@@ -33,7 +33,7 @@ sources:
 
 **Armour:** Carapace Armour (AP 6)
 
-**Gear:** Data-slate, Inquisitorial Rosette, Micro-bead vox Vincent has spent his last Fate Point. He still retains the ability to trigger Righteous Fury
+**Gear:** Data-slate, Inquisitorial Rosette, Micro-bead vox Vincent has spent his last [Fate Point](../rules/fate-points.md#using-fate-points-dw). He still retains the ability to trigger [Righteous Fury](../rules/attacks.md#righteous-fury-dw)
 
 **Weapons:** None
 

@@ -3,7 +3,7 @@ title: "Penal World"
 slug: penal-world
 type: home-world
 created: 2026-12-24
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [rt]
 tags: [home-world, line-rt]
 sources:
@@ -30,7 +30,7 @@ See also: [Penal Colony](penal-colony.md).
 
 **Starting Wounds:** Penal world characters double their starting Toughness Bonus and add 1d5+1 to the result to determine their starting number of Wounds.
 
-**Starting Fate Points:** Roll 1d10 to determine penal world character’s starting Fate Points. On a 1–4, he begins with 2 Fate Points; on a 5–9 he begins with 3 Fate Points; on a 10, he begins with 4 Fate Points.
+**Starting [Fate Points](../rules/fate-points.md#using-fate-points-rt):** Roll 1d10 to determine penal world character’s starting Fate Points. On a 1–4, he begins with 2 Fate Points; on a 5–9 he begins with 3 Fate Points; on a 10, he begins with 4 Fate Points.
 
 #### Syndicate
 
@@ -46,7 +46,7 @@ Being brutalised by the prison world enforcers leaves its mark on the psyche of 
 
 #### Underground Resources
 
-Characters from penal worlds know many people of ill repute. As such, they can often acquire items much more readily than those working through legitimate channels. When making Acquisition Tests on a world with a criminal underworld, the penal world character can opt to make use of these resources (providing the GM rules they are available) to make the item’s Availability one “level” more common (to a minimum of Abundant). This ability can only be used once every other game session (at the GM’s discretion), and players should remember that the items this character procures are more than likely stolen—they should be prepared in case the authorities come knocking.
+Characters from penal worlds know many people of ill repute. As such, they can often acquire items much more readily than those working through legitimate channels. When making [Acquisition Tests](../rules/profit-factor-and-acquisition.md#acquisition-tests-rt) on a world with a criminal underworld, the penal world character can opt to make use of these resources (providing the GM rules they are available) to make the item’s Availability one “level” more common (to a minimum of Abundant). This ability can only be used once every other game session (at the GM’s discretion), and players should remember that the items this character procures are more than likely stolen—they should be prepared in case the authorities come knocking.
 
 ### Life and background
 

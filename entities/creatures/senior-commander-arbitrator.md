@@ -3,7 +3,7 @@ title: "Senior Commander Arbitrator"
 slug: senior-commander-arbitrator
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [bc]
 tags: [creature, people-of-the-imperium, line-bc]
 sources:
@@ -45,7 +45,7 @@ sources:
 
 ### Special rules
 
-**We Are The Law:** The senior Arbitrators of Saint Annard’s Penance can exhort their fellow Arbitrators to impressive feats. Once per combat, all Arbitrators within earshot of this character generate Zealous Hatred on a 8-10 until the end of this character’s next Round. This is a Free Action.
+**We Are The Law:** The senior Arbitrators of Saint Annard’s Penance can exhort their fellow Arbitrators to impressive feats. Once per combat, all Arbitrators within earshot of this character generate [Zealous Hatred](../rules/attacks.md#zealous-hatred-bc) on a 8-10 until the end of this character’s next Round. This is a Free Action.
 
 _Source: BC Hand of Corruption, p. 130_
 

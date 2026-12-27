@@ -3,7 +3,7 @@ title: "Soul Sight"
 slug: soul-sight
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dh1, rt]
 tags: [psychic-power, divination, line-dh1, line-rt]
 sources:
@@ -52,7 +52,7 @@ As a Full Action, you may Test Psyniscience to read the aura of an individual wi
 
 Basic Success, Hue: Detect the three strongest emotions the target is currently experiencing, race, and if they have any Psychic Discipline Powers. You also gain a general impression of the target’s mental and physical health (though not a precisely quantified value). You may also tell whether the target is an Untouchable or Null.
 
-1 Degree, Flow: Gain the insights of Hue, knowledge of the target’s nature and habitual sentiments (whether they are misanthropic, optimistic, etc...), a +10 bonus to all Fellowship Tests versus the target, emotion caused by biological feedback such as hunger, desire, fatigue, intoxication, the target’s exact Wound and Fatigue levels, and if the target has any Psychic Disciple Powers, and the disciplines of those powers.
+1 Degree, Flow: Gain the insights of Hue, knowledge of the target’s nature and habitual sentiments (whether they are misanthropic, optimistic, etc...), a +10 bonus to all Fellowship Tests versus the target, emotion caused by biological feedback such as hunger, desire, fatigue, intoxication, the target’s exact Wound and [Fatigue](../rules/injury-and-healing.md) levels, and if the target has any Psychic Disciple Powers, and the disciplines of those powers.
 
 2 Degrees, Shape: Gain all insights of Flow, whether or not the target has any Corruption Points (not how many), the three major emotions they have experienced in the past twelve hours, the target’s exact Insanity Point total, addictions, and disorders. If the target has any Psychic Disciplines, you infer their exact Psy Rating.
 

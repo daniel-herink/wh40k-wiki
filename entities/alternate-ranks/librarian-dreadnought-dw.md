@@ -3,7 +3,7 @@ title: "Librarian Dreadnought (DW)"
 slug: librarian-dreadnought-dw
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dw]
 tags: [advanced-speciality, line-dw]
 sources:
@@ -18,7 +18,7 @@ A tiny number of Furioso Dreadnoughts house crippled Librarians, creating someth
 
 ## Requirements
 
-**Requirements:** 0 Fate Points, WS 60+, Renown 80+, must have performed a great deed, must be a Blood Angel, Psy Rating 6, WP 60+
+**Requirements:** 0 [Fate Points](../rules/fate-points.md#using-fate-points-dw), WS 60+, [Renown](../rules/missions.md#renown-dw) 80+, must have performed a great deed, must be a Blood Angel, Psy Rating 6, WP 60+
 
 **Cost:** 8000xp
 

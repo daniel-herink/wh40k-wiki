@@ -328,29 +328,55 @@ Strength (page 219): The first bullet point under Strength reads: “This is the
 
 Using Actions (page 237): Under the heading “Using Actions” add the sentence “An Explorer cannot perform more than one of the following during his Turn: an Action with the “Attack” subtype, using (not sustaining) a Psychic Technique, or using a Navigator Power. “The only exception to this is that a character may use a Psychic Technique or Navigator Power that only requires a Free Action during his turn and still perform an action with the “Attack” subtype on the same Turn. They may not use an additional Psychic Technique or Navigator Power during that Turn.”
 
+**On:** [Using Actions (RT)](../rules/combat.md)
+
 Feint (page 237 and 239): In Table 9-4: Combat Actions and in its entry, Feint should not have the “Attack” subtype.
+
+**On:** [Feint (RT)](../rules/combat-actions.md)
 
 Manoeuvre (page 237 and 241): In Table 9-4: Combat Actions and in its entry, Manoeuvre should not have the “Attack” subtype.
 
+**On:** [Manoeuvre (RT)](../rules/combat-actions.md)
+
 Charge (page 238): The attacker’s Charge Move should refer to Table 9-30: Structured Time Movement (Metres/ Round), not Table 9-31.
+
+**On:** [Charge (RT)](../rules/combat-actions.md)
 
 Full Auto Burst (page 239): The total number of hits scored by a weapon cannot exceed the weapon’s Fully Automatic Rate of Fire.
 
+**On:** [Full Auto Burst (RT)](../rules/combat-actions.md)
+
 Run (page 242): The character’s Run Movement should refer to Table 9-30: Structured Time Movement, not Table 9-31.
+
+**On:** [Run (RT)](../rules/combat-actions.md)
 
 Semi-Auto Burst (page 242): The total number of hits scored by a weapon cannot exceed the weapon’s semiautomatic Rate of Fire.
 
+**On:** [Semi-Auto Burst (RT)](../rules/combat-actions.md)
+
 Righteous Fury (page 245): The final sentence of this paragraph reads “If that second attack hits, the attacker may make an additional damage roll and add it to the damage total.” It should read “If that second attack hits, the attacker may roll one additional Damage die (1d10) and adds the result to the Damage total.” Further, add the following sentence at the end of this paragraph: “If the original attack did not have an associated attack roll, the attacker is considered to automatically succeed at the second roll to add the additional Damage for Righteous Fury.”
+
+**On:** [Righteous Fury (RT)](../rules/attacks.md)
 
 Example (page 245): The final three sentences of the following Example should read “Grak now makes a second Damage roll of 1d10 and gets 4. Grak’s Damage total for the attack is 16 (10 + 2 + 4 = 16). The Emperor has truly smiled upon Grak this day.”
 
+**On:** [Righteous Fury (RT)](../rules/attacks.md)
+
 Critical Damage Example (page 251): The tables referenced in the example should be changed to Table 9-15: Explosive Critical Effects – Arm and Table 9-14: Energy Critical Effects – Leg respectively.
+
+**On:** [Critical Damage (RT)](../rules/injury-and-healing.md)
 
 Falling (page 261): The table referenced should be Table 9-6: Hit Locations, not Table 9-8.
 
+**On:** [Falling (RT)](../rules/injury-and-healing.md)
+
 Movement and Environment (page 265): The Movement rates for Characters described on Table 9-36: Structured Time Movement (Metres/Round) should instead refer to Table 9-30.
 
+**On:** [Movement and Environment (RT)](../rules/movement.md)
+
 Acquisition and retainers (page 274): Rules on the acquisition of retainers and component quality for starships will be available in forthcoming supplements.
+
+**On:** [Acquisition of Starship Components (RT)](../rules/profit-factor-and-acquisition.md)
 
 Gaining Mental Disorders (page 296): In the Example, Rylar Mane actually has a bonus of +10 to his Trauma Test, not a penalty.
 
@@ -590,6 +616,8 @@ Question: When can an Explorer fire a weapon he has connected to himself with an
 
 **Answer:** Technically, there is no limit to the number of times an Explorer can attack during any Turn other than his own. Of course, there are only a few ways to attack during other characters’ Turns—but if an Explorer makes a melee attack against an enemy as that foe moves away from him, he can still use the Counter-Attack Talent to make an attack after a successful Parry (and even use the Counter-Attack Talent after Parrying a second attack that Turn, provided that he can make multiple Parry Reactions, such as with the Wall of Steel Talent).
 
+**On:** [Using Actions (RT)](../rules/combat.md)
+
 **Question:** Can the Arch-militant choose “ship weapons” as the Class of weapons he specialises in?
 
 **Answer:** No. See the following question for a full list of weapon Classes he can select.
@@ -635,6 +663,8 @@ Question: When can an Explorer fire a weapon he has connected to himself with an
 **Question:** Does the Scale Modifier affect the purchasing of Ship Components?
 
 **Answer:** No. As discussed on page 274 of the Rogue Trader Core Rulebook, Starship Components receive an equivalent modifier from Table 9–36: Starship Component Acquisitions. The Example text on page 274 is misleading— the macrocannons “Primus” and “Secundus” are part of a single Macrobattery Component that Lord-captain Brevarn wishes to upgrade. Acquiring multiple Starship Component requires multiple Acquisition Tests.
+
+**On:** [Acquisition of Starship Components (RT)](../rules/profit-factor-and-acquisition.md)
 
 **Question:** How much can a single Barracks Component hold in terms of Strength and Power as set forth in Battlefleet Koronus?
 

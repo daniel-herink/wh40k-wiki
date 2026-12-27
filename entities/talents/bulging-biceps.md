@@ -3,7 +3,7 @@ title: "Bulging Biceps"
 slug: bulging-biceps
 type: talent
 created: 2026-12-22
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [talent, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -36,7 +36,7 @@ _Source: DH1 Core Rulebook, p. 114_
 
 ### Rogue Trader
 
-Whereas a weaker man would be sent flying when using powerful weapons, the Explorer’s strong physique allows him to remain standing. He can fire heavy weapons using Semi-Auto Burst or Full Auto Burst without bracing, and he does not suffer the -30 penalty for failing to brace.
+Whereas a weaker man would be sent flying when using powerful weapons, the Explorer’s strong physique allows him to remain standing. He can fire heavy weapons using [Semi-Auto Burst](../rules/combat-actions.md) or Full Auto Burst without bracing, and he does not suffer the -30 penalty for failing to brace.
 
 _Source: RT Core Rulebook, p. 96_
 

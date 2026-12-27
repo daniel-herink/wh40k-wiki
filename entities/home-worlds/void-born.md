@@ -3,7 +3,7 @@ title: "Void Born"
 slug: void-born
 type: home-world
 created: 2026-12-24
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dh1, rt, ow, dh2]
 tags: [home-world, line-dh1, line-rt, line-ow, line-dh2]
 sources:
@@ -50,7 +50,7 @@ Dark Heresy background packages that require this home world: [Cold Guild Courie
 
 **Starting wounds:** 1d5+6 (p. 29).
 
-**Fate points:** roll 1d10: 1–4 gives 2, 5–10 gives 3 (p. 29).
+**[Fate points](../rules/fate-points.md):** roll 1d10: 1–4 gives 2, 5–10 gives 3 (p. 29).
 
 **Random home world:** 91–00 on d100 (p. 14).
 

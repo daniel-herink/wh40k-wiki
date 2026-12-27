@@ -3,7 +3,7 @@ title: "Captain Fidelicus Scipio"
 slug: captain-fidelicus-scipio
 type: npc
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dh1]
 tags: [npc, people-of-the-imperium, line-dh1]
 sources:
@@ -25,7 +25,7 @@ sources:
 
 **Wounds:** 17
 
-**Fate Points:** 2
+**[Fate Points](../rules/fate-points.md#using-fate-points-dh1):** 2
 
 **Skills:** [Awareness](../skills/awareness-skill.md) (Per) +10, [Carouse](../skills/carouse-skill.md) (T), [Ciphers](../skills/ciphers-skill.md) (War Cant) (Int), [Climb](../skills/climb-skill.md) (S), [Command](../skills/command-skill.md) (Fel) +20, [Common Lore](../skills/common-lore-skill.md) (Adeptus Arbites, Administratum, Imperial Creed, Imperial Guard, Imperium, War) (Int), [Concealment](../skills/concealment-skill.md) (Ag), [Demolition](../skills/demolition-skill.md) (Int), [Dodge](../skills/dodge-skill.md) (Ag), [Drive](../skills/drive-skill.md) (Ground Vehicle) (Ag), [Intimidate](../skills/intimidate-skill.md) (S), [Medicae](../skills/medicae-skill.md) (Int), [Navigation](../skills/navigation-skill.md) (Surface) (Int) Pilot (Civilian Craft, Military Craft) (Ag), [Scholastic Lore](../skills/scholastic-lore-skill.md) (Bureaucracy, Imperial Creed, Judgement, Tactica Imperialis) (Int), [Search](../skills/search-skill.md) (Per), [Secret Tongue](../skills/secret-tongue-skill.md) (Military) (Int), [Speak Language](../skills/speak-language-skill.md) (Low Gothic, Hive Sibellus Dialect) (Int), [Survival](../skills/survival-skill.md) (Int), [Tech-Use](../skills/tech-use-skill.md) (Int)
 

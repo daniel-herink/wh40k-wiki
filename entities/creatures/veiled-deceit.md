@@ -3,7 +3,7 @@ title: "Veiled Deceit"
 slug: veiled-deceit
 type: creature
 created: 2026-12-24
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [rt]
 tags: [creature, daemons-unaligned, line-rt]
 sources:
@@ -45,7 +45,7 @@ sources:
 
 **†Creature of the Warp:** Veiled Deceits never invoke [Psychic Phenomena](../psychic-rules/psychic-phenomena.md#psychic-phenomena-table-rt).
 
-**††Daemonic Presence:** When a Veiled Deceit manifests, the local temperature drops to near freezing as frigid winds blow into the rift formed by the Veiled Deceit’s presence. All creatures within 20 metres take a –10 penalty to Willpower Tests and those without appropriate thermal protection within 10 metres must take a Difficult (–10) Toughness Test or suffer one point of Fatigue.
+**††Daemonic Presence:** When a Veiled Deceit manifests, the local temperature drops to near freezing as frigid winds blow into the rift formed by the Veiled Deceit’s presence. All creatures within 20 metres take a –10 penalty to Willpower Tests and those without appropriate thermal protection within 10 metres must take a Difficult (–10) Toughness Test or suffer one point of [Fatigue](../rules/injury-and-healing.md#fatigue-rt).
 
 **†††Glossolalia:** When a Veiled Deceit speaks, each individual listener hears it talking in their native tongue.
 

@@ -3,7 +3,7 @@ title: "Marabas, Lord of Change"
 slug: marabas-lord-of-change
 type: npc
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dh1]
 tags: [npc, daemons-of-tzeentch, line-dh1]
 sources:
@@ -51,7 +51,7 @@ sources:
 
 **Supreme Sorcerer:** Marabas knows all Lesser, Greater, and Ascended Psychic Powers (with the exception of the Witchesbane and Daemonsbane powers) and all Lesser or Greater Arcana of Sorcery, and may use them as if it had a Psy Rating of 9. If it rolls any results of 9, instead of rolling on the [Psychic Phenomena](../psychic-rules/psychic-phenomena.md#psychic-phenomena-table-dh1) table, it immediately gains one additional level of overbleed if applicable (only one additional level, no matter how many 9s it rolls). In addition to these Powers, Marabas also may use the Psychic Power Bolt of Change (see sidebar).
 
-**Spawn of Fate:** Tzeentch is known as the Architect of Fate, and is said to see the future doom of all things. Marabas does not have access to Fate Points. However, whenever anyone in Combat with it spends a Fate Point, during Marabas’s next Turn, it may gain the same benefit as that individual. (For example, if an individual spent a Fate Point to regain 1d10 wounds, Marabas may do the same during its next Turn.) Marabas must do this during its next Turn or not at all. If multiple individuals spend Fate Points during a single Round, Marabas must select one benefit to duplicate. Marabas may not duplicate the benefits from acts of Pure Faith or similar abilities. However, when an individual is forced to permanently burn a Fate Point in Marabas’s presence, Marabas immediately suffers 2d10 wounds ignoring Toughness.
+**Spawn of Fate:** Tzeentch is known as the Architect of Fate, and is said to see the future doom of all things. Marabas does not have access to [Fate Points](../rules/fate-points.md#using-fate-points-dh1). However, whenever anyone in Combat with it spends a Fate Point, during Marabas’s next Turn, it may gain the same benefit as that individual. (For example, if an individual spent a Fate Point to regain 1d10 wounds, Marabas may do the same during its next Turn.) Marabas must do this during its next Turn or not at all. If multiple individuals spend Fate Points during a single Round, Marabas must select one benefit to duplicate. Marabas may not duplicate the benefits from acts of Pure Faith or similar abilities. However, when an individual is forced to permanently burn a Fate Point in Marabas’s presence, Marabas immediately suffers 2d10 wounds ignoring Toughness.
 
 _Source: DH1 Ascension, p. 205_
 

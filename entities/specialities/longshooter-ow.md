@@ -3,7 +3,7 @@ title: "Longshooter (OW)"
 slug: longshooter-ow
 type: ow-speciality
 created: 2026-12-24
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [ow]
 tags: [speciality, advanced, line-ow]
 sources:
@@ -29,7 +29,7 @@ Only War [advanced speciality](specialities.md).
 
 ## Specialist advances
 
-The Longshooter may purchase the following Advances to enhance the abilities of his Comrade.
+The Longshooter may purchase the following Advances to enhance the abilities of his [Comrade](../rules/comrades.md#comrades-in-combat-ow).
 
 ### Countersnipe
 
@@ -45,7 +45,7 @@ The Longshooter’s Comrade keeps careful watch over the field, subtly alerting 
 
 **Cost:** 400 xp
 
-The Longshooter’s Comrade fires a shot to weaken the target’s armour so that he can pierce it with a second round placed on exactly the same location. The next time the Longshooter makes a Called Shot Action this Turn, he increases the Penetration of his weapon by X, where X is equal to the number of Degrees of Success he scores on the Ballistic Skill Test for the attack. His Comrade must be within communication range for him to issue this Order.
+The Longshooter’s Comrade fires a shot to weaken the target’s armour so that he can pierce it with a second round placed on exactly the same location. The next time the Longshooter makes a [Called Shot](../rules/combat-actions.md#combat-actions-table-ow) Action this Turn, he increases the Penetration of his weapon by X, where X is equal to the number of Degrees of Success he scores on the Ballistic Skill Test for the attack. His Comrade must be within communication range for him to issue this Order.
 
 _Source: OW Shield of Humanity, p. 75–78_
 

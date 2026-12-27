@@ -40,6 +40,8 @@ Ammunition and Specialist Equipment (page 33): Under Choose Speciality on page 7
 
 The Logistics Test (page 162): The following sentence should be added at the end of this paragraph: “When a character acquires a weapon that uses ammunition via a successful Logistics Test, he receives one clip of ammunition for that weapon, plus one additional clip of ammunition per Degree of Success he scored on the Test beyond the first. When a character acquires ammunition via a successful Logistics Test, he acquires 2 clips of ammunition for that weapon, plus one additional clip of ammunition per Degree of Success he scored on the Test beyond the first.”
 
+**On:** [The Logistics Test (OW)](../rules/logistics.md)
+
 [Scatter](../qualities/scatter-quality.md) Quality (page 173): Instead of the current entry for this weapon Quality, text for the [Scatter](../qualities/scatter-quality.md) Quality should read as follows: “At Point Blank Range, this weapon gains +10 to hit and deals +3 Damage. At Short Range, this weapon gains +10 to hit. At any longer ranges, this weapon suffers –3 Damage.”
 
 **On:** [Scatter](../qualities/scatter-quality.md)
@@ -74,7 +76,11 @@ Utility Mechadendrite (page 209): The eighth and ninth sentences of the first pa
 
 Helpless Targets (page 253): The first sentence reads: “Weapon Skill tests made to hit a sleeping, unconscious, or otherwise helpless target automatically succeed.” It should read: “Weapon Skill tests made to hit a sleeping, unconscious, or otherwise helpless target automatically succeed with a number of Degrees of Success equal to the attacker’s Weapon Skill Bonus.”
 
+**On:** [Helpless Targets (OW)](../rules/combat-circumstances.md)
+
 Stun (page 248): The fifth sentence of this Action’s description begins: “If the attacker’s roll is equal or higher...” This should instead read “If the attacker’s roll is equal to or higher than this value...”
+
+**On:** [Stun (OW)](../rules/combat-actions.md)
 
 Multiple Hits against Vehicles (page 276): This page should contain the following sidebar:
 
@@ -132,9 +138,13 @@ _Source: OW Living Errata v1.0, p. 4–4_
 
 **Answer:** A character’s final Degrees of Success are equal to the Degrees of Success he scored on the Test he made, regardless of how many Degrees of Success his opponent scored.
 
+**On:** [Opposed Tests (OW)](../rules/tests.md)
+
 **Question:** How frequently can a character repeat a Logistics Test to acquire items?
 
 **Answer:** Ultimately, this falls to the Game Master’s discretion, based on the particulars of the warfront (and the patience of any quartermasters or members of the Departmento Munitorum with whom the character would have to interact). Typically, if a character fails the Logistics Test to acquire an item, it indicates that until the conditions change significantly, this item is unavailable via legitimate channels.
+
+**On:** [The Logistics Test (OW)](../rules/logistics.md)
 
 **Question:** How does a character determine all of the items contained in his Standard Kit?
 

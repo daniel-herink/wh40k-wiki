@@ -3,7 +3,7 @@ title: "Hive Guard"
 slug: hive-guard
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dw]
 tags: [creature, tyranids, line-dw]
 sources:
@@ -40,7 +40,7 @@ sources:
 
 ### Special rules
 
-**Stalwart Defence:** Hive guard count as having two Fate Points for the purposes of activating Stalwart Defence. These Fare Points may not be used for any other purpose.
+**Stalwart Defence:** Hive guard count as having two [Fate Points](../rules/fate-points.md#using-fate-points-dw) for the purposes of activating Stalwart Defence. These Fare Points may not be used for any other purpose.
 
 **Limited Synapse Creature:** The Hive Guard’s limited psychic abilities enable it to telepathically “see” through the eyes of nearby Tyranid creatures, including the Living Ammunition fired by the Hive Guard’s Impaler Cannon. As a result of this singular ability, Hive Guard may shoot at any target within weapon range, even if they cannot see it directly. Further, when shooting, Hive Guard may ignore Difficulty Skill Modifiers for shooting at a target at long or extreme range; at a prone target; at targets in melee combat; and/or at a target in fog, mist, shadow, or darkness.
 

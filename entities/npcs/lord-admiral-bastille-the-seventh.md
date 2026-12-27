@@ -3,7 +3,7 @@ title: "Lord-Admiral Bastille the Seventh"
 slug: lord-admiral-bastille-the-seventh
 type: npc
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [rt]
 tags: [npc, people-of-the-imperium, line-rt]
 sources:
@@ -25,7 +25,7 @@ sources:
 
 **Wounds:** 22
 
-**Profit Factor:** 50
+**[Profit Factor](../rules/profit-factor-and-acquisition.md#profit-factor-rt):** 50
 
 **Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Climb](../skills/climb-skill.md) (S), [Command](../skills/command-skill.md) (Fel) +20, [Common Lore](../skills/common-lore-skill.md) (Imperium, Void, Imperial Navy, War) (Int) +20, [Drive](../skills/drive-skill.md) (Ground, Skimmer), [Intimidate](../skills/intimidate-skill.md) (S), [Navigation](../skills/navigation-skill.md) (Stellar) (Int) +20, [Pilot](../skills/pilot-skill.md) (Flyers, Star Craft) +20, [Speak Language](../skills/speak-language-skill.md) (High Gothic, Low Gothic) (Int) +10, [Speak Language](../skills/speak-language-skill.md) (High Gothic, Trader’s Cant) (Int), [Tech-Use](../skills/tech-use-skill.md)
 

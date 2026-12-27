@@ -3,7 +3,7 @@ title: "Severed from the Fates"
 slug: severed-from-the-fates
 type: trait
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-27
 lines: [rt]
 tags: [trait, creature-trait, line-rt, fan-made]
 authority: fan
@@ -23,6 +23,6 @@ sources:
 
 ## Rules text
 
-Necrons do not possess Fate Points, since they are severed from the strands of fate at Biotransference. However, they may still inflict Righteous Fury as normal.
+Necrons do not possess [Fate Points](../rules/fate-points.md#using-fate-points-rt), since they are severed from the strands of fate at Biotransference. However, they may still inflict [Righteous Fury](../rules/attacks.md#righteous-fury-rt) as normal.
 
 _Source: RT Fear and Loathing 1.5.2, p. 35 (fan)_

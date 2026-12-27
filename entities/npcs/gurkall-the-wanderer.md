@@ -3,7 +3,7 @@ title: "Gur\u2019Kall the Wanderer"
 slug: gurkall-the-wanderer
 type: npc
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [rt]
 tags: [npc, orks, line-rt]
 sources:
@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 10
 
-**Fate Points:** 3
+**[Fate Points](../rules/fate-points.md#using-fate-points-rt):** 3
 
 **Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Intimidate](../skills/intimidate-skill.md) (S), [Survival](../skills/survival-skill.md) (Int), [Psyniscience](../skills/psyniscience-skill.md) (Per)
 

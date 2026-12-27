@@ -3,7 +3,7 @@ title: "Bounty Hunter"
 slug: bounty-hunter
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dh1, bc]
 tags: [creature, people-of-the-imperium, line-dh1, line-bc]
 sources:
@@ -97,7 +97,7 @@ _Source: DH1 Core Rulebook, p. 337–338_
 
 #### Special rules
 
-**Low Blow:** Bounty Hunters are practiced in hitting their opponents in their vitals. Whenever they make a Called Shot Attack, their attack gains the [Razor Sharp](../qualities/razor-sharp-quality.md) and [Tearing](../qualities/tearing-quality.md) Qualities (if it didn’t have them already).
+**Low Blow:** Bounty Hunters are practiced in hitting their opponents in their vitals. Whenever they make a [Called Shot](../rules/combat-actions.md) Attack, their attack gains the [Razor Sharp](../qualities/razor-sharp-quality.md) and [Tearing](../qualities/tearing-quality.md) Qualities (if it didn’t have them already).
 
 _Source: BC Core Rulebook, p. 365_
 

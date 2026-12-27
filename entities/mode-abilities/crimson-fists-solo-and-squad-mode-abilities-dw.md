@@ -3,7 +3,7 @@ title: "Crimson Fists Solo and Squad Mode Abilities (DW)"
 slug: crimson-fists-solo-and-squad-mode-abilities-dw
 type: mode-abilities
 created: 2026-12-23
-updated: 2026-12-24
+updated: 2026-12-27
 lines: [dw]
 tags: [solo-mode, squad-mode, chapter, line-dw]
 sources:
@@ -50,7 +50,7 @@ _Source: DW Honour the Chapter, p. 65_
 
 ### Last Stand
 
-Every Battle-Brother that falls to the foe is a great tragedy and a blow to the morale of any Chapter. Space Marines learn to use this anger and indignation to bolster their attacks against the enemy, fighting on harder for every one of their number they lose. The Crimson Fists embrace this mentality and even as an enemy might be drawing nearer to victory against them, those that remain will fight on harder still with the last Battle-Brother hacking and blasting at those that remain with an inhuman strength to fight to his last breath and last drop of blood. While this ability is active, any Battle-Brother that falls in combat (either incapacitated or killed) will strengthen the group and provides those that remain with 3 Fate Points to share. These Fate Points cannot be burnt but can be spent to gain bonuses in all the normal ways (see page 204 of the DEATHWATCH Core Rulebook). Any Battle-Brother may use these Fate Points instead of his own while he remains within Support Range of the fallen brother.
+Every Battle-Brother that falls to the foe is a great tragedy and a blow to the morale of any Chapter. Space Marines learn to use this anger and indignation to bolster their attacks against the enemy, fighting on harder for every one of their number they lose. The Crimson Fists embrace this mentality and even as an enemy might be drawing nearer to victory against them, those that remain will fight on harder still with the last Battle-Brother hacking and blasting at those that remain with an inhuman strength to fight to his last breath and last drop of blood. While this ability is active, any Battle-Brother that falls in combat (either incapacitated or killed) will strengthen the group and provides those that remain with 3 [Fate Points](../rules/fate-points.md#using-fate-points-dw) to share. These Fate Points cannot be burnt but can be spent to gain bonuses in all the normal ways (see page 204 of the DEATHWATCH Core Rulebook). Any Battle-Brother may use these Fate Points instead of his own while he remains within Support Range of the fallen brother.
 
 **Improvement:** At Rank 4 a fallen Battle-Brother provides the group with 4 additional Fate Points. At Rank 7 a Fallen Battle-Brother provides his Kill-team with 5 additional Fate Points.
 

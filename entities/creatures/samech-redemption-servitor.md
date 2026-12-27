@@ -3,7 +3,7 @@ title: "Samech Redemption Servitor"
 slug: samech-redemption-servitor
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dw]
 tags: [creature, tech-heresy-and-constructs, line-dw]
 sources:
@@ -49,7 +49,7 @@ _The Techxorcism Cannon ignores all armour. If a target hit by this weapon has a
 
 ### Special rules
 
-**Reconstruction Protocol:** Although they cannot reproduce, Redemption Servitors are incredibly resilient, possessing distributed redundant logic processors and backup cells. The servitor is destroyed the first time it takes Critical Damage. However, if the human brain and two or more of the spindle limbs remain intact, it can attempt to reconstruct itself using nearby scrap and power sources.
+**Reconstruction Protocol:** Although they cannot reproduce, Redemption Servitors are incredibly resilient, possessing distributed redundant logic processors and backup cells. The servitor is destroyed the first time it takes [Critical Damage](../rules/critical-damage.md). However, if the human brain and two or more of the spindle limbs remain intact, it can attempt to reconstruct itself using nearby scrap and power sources.
 
 _Source: DW Mark of the Xenos, p. 92_
 

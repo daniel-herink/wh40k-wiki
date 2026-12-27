@@ -3,7 +3,7 @@ title: "Necrotic Sceptre"
 slug: necrotic-sceptre
 type: weapon
 created: 2026-12-22
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -29,4 +29,4 @@ _Source: DH1 Disciples of the Dark Gods, p. 79 (described under “Necrotic Scep
 
 ## Table notes
 
-- † Disintegrate (New Special Quality): Any victim suffering Critical Damage from this weapon is blasted into a cloud of ash and vapour and is completely destroyed. (DH1 Disciples of the Dark Gods, p. 79)
+- † Disintegrate (New Special Quality): Any victim suffering [Critical Damage](../rules/critical-damage.md) from this weapon is blasted into a cloud of ash and vapour and is completely destroyed. (DH1 Disciples of the Dark Gods, p. 79)

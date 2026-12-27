@@ -3,7 +3,7 @@ title: "Erioch-Pattern Fire Wasp"
 slug: erioch-pattern-fire-wasp
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dw]
 tags: [creature, servitors-and-servo-skulls, line-dw]
 sources:
@@ -43,7 +43,7 @@ sources:
 
 ### Special rules
 
-**Requisition:** A Deathwatch Kill-team may requisition a Fire Wasp for 30 Requisition Points, with a Renown level of Distinguished.
+**[Requisition](../rules/missions.md#setting-requisition-dw):** A Deathwatch Kill-team may requisition a Fire Wasp for 30 Requisition Points, with a [Renown](../rules/missions.md#renown-dw) level of Distinguished.
 
 _Source: DW The Achilus Assault, p. 67_
 

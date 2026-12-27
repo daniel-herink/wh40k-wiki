@@ -3,7 +3,7 @@ title: "Desoleum Bondless Dealer"
 slug: desoleum-bondless-dealer
 type: creature
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dh2]
 tags: [creature, outlaws-and-renegades, line-dh2]
 sources:
@@ -45,7 +45,7 @@ sources:
 
 ### Special rules
 
-**Shady Deals:** A dealer can use his illicit connections to acquire hard-to-find items for PCs. If a PC uses this, he gains a +10 bonus to his next Requisition test. If the test fails, however, the warband’s Subtlety value decreases by 2d10.
+**Shady Deals:** A dealer can use his illicit connections to acquire hard-to-find items for PCs. If a PC uses this, he gains a +10 bonus to his next [Requisition test](../rules/requisition.md#the-requisition-test-dh2). If the test fails, however, the warband’s [Subtlety](../rules/influence-and-subtlety.md#subtlety-dh2) value decreases by 2d10.
 
 _Source: DH2 Core Rulebook, p. 387_
 

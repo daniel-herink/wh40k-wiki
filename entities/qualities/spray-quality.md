@@ -37,13 +37,13 @@ _Source: BC Core Rulebook, p. 152_
 
 ### Only War – Core Rulebook
 
-Spray weapons project a cone of missiles, liquid, or fire out to the range of the weapon. Unlike other weapons, Spray weapons have just one range and, when fired, hit all those in their area of effect. The wielder does not need to Test Ballistic Skill; he simply fires the weapon. All creatures in the weapon’s path, a cone-shaped area extending in a 30-degree arc from the firer out to the weapon’s range, must make a Challenging (+0) Agility Test or be struck by the attack and take Damage normally. Cover does not protect characters from attacks made by Spray weapons unless it completely conceals them. Because Spray weapons make no roll to hit, they are always considered to hit targets in the body, and jam if the firer rolls a 9 on any of his Damage dice (before adding any bonuses). Due to their inaccurate nature, Spray Weapons cannot be used to make Called Shot Actions.
+Spray weapons project a cone of missiles, liquid, or fire out to the range of the weapon. Unlike other weapons, Spray weapons have just one range and, when fired, hit all those in their area of effect. The wielder does not need to Test Ballistic Skill; he simply fires the weapon. All creatures in the weapon’s path, a cone-shaped area extending in a 30-degree arc from the firer out to the weapon’s range, must make a Challenging (+0) Agility Test or be struck by the attack and take Damage normally. Cover does not protect characters from attacks made by Spray weapons unless it completely conceals them. Because Spray weapons make no roll to hit, they are always considered to hit targets in the body, and jam if the firer rolls a 9 on any of his Damage dice (before adding any bonuses). Due to their inaccurate nature, Spray Weapons cannot be used to make [Called Shot](../rules/combat-actions.md) Actions.
 
 _Source: OW Core Rulebook, p. 174_
 
 ### Only War – Enemies of the Imperium
 
-Spray Weapons: If a weapon with the Spray Quality inflicts Damage upon a Formation (after the reductions for Armour and Toughness Bonus) and would kill 1 Underling, it kills 1 additional Underling. If the attack inflicts Righteous Fury, it kills 2 additional Underlings instead.
+Spray Weapons: If a weapon with the Spray Quality inflicts Damage upon a Formation (after the reductions for Armour and Toughness Bonus) and would kill 1 Underling, it kills 1 additional Underling. If the attack inflicts [Righteous Fury](../rules/attacks.md), it kills 2 additional Underlings instead.
 
 _Source: OW Enemies of the Imperium, p. 128_
 

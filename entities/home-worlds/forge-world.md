@@ -3,7 +3,7 @@ title: "Forge World"
 slug: forge-world
 type: home-world
 created: 2026-12-24
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dh1, rt, ow, dh2]
 tags: [home-world, line-dh1, line-rt, line-ow, line-dh2]
 sources:
@@ -50,7 +50,7 @@ Dark Heresy background packages that require this home world: [Malygrisian Tech 
 
 **Starting wounds:** Forge world characters start with d5+7 Wounds.
 
-**Fate points:** Roll 1d10 to determine your starting Fate Points. On a 1–5, you begin with 1 Fate Point; on a 6–9, you begin with 2 Fate Points; on a 10, you begin with 3 Fate Points.
+**[Fate points](../rules/fate-points.md):** Roll 1d10 to determine your starting Fate Points. On a 1–5, you begin with 1 Fate Point; on a 6–9, you begin with 2 Fate Points; on a 10, you begin with 3 Fate Points.
 
 **Random home world:** 66–75 on d100 (p. 9).
 

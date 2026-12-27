@@ -3,7 +3,7 @@ title: "Halo Artefacts"
 slug: halo-artefacts
 type: ship-path
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-27
 lines: [rt]
 tags: [ship-and-warrant-path, sanction, line-rt]
 sources:
@@ -18,7 +18,7 @@ sources:
 ## Effect
 
 - **Ship Points:** 4
-- **Profit Factor:** 10
+- **[Profit Factor](../rules/profit-factor-and-acquisition.md#profit-factor-rt):** 10
 - **Special:** One Xenostech Component may be purchased.
 
 ## Background

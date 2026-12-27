@@ -3,7 +3,7 @@ title: "Striking Scorpion"
 slug: striking-scorpion
 type: creature
 created: 2026-12-24
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [rt, dh2]
 tags: [creature, eldar, line-rt, line-dh2]
 sources:
@@ -108,7 +108,7 @@ _Source: RT The Koronus Bestiary, p. 54_
 
 #### Special rules
 
-**Scorpion Sting:** As part of a Charge action, a Striking Scorpion may make an additional Standard Attack or Semi-Auto Burst action with his mandiblasters as a Free Action. This occurs once he reaches the target, but before he makes his melee attack. He suffers a –10 penalty on his Ballistic Skill test but also benefits from relevant modifiers for range as normal.
+**Scorpion Sting:** As part of a Charge action, a Striking Scorpion may make an additional Standard Attack or [Semi-Auto Burst](../rules/combat-actions.md) action with his mandiblasters as a Free Action. This occurs once he reaches the target, but before he makes his melee attack. He suffers a –10 penalty on his Ballistic Skill test but also benefits from relevant modifiers for range as normal.
 
 **Scorpion Stealth:** Due to his elite training, a Striking Scorpion does not suffer penalties to his Stealth checks from his heavy Aspect armour.
 

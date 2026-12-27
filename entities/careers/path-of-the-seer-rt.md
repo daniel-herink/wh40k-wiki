@@ -3,7 +3,7 @@ title: "Path of the Seer (RT)"
 slug: path-of-the-seer-rt
 type: career
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [rt]
 tags: [career, career-path, line-rt, fan-made]
 authority: fan
@@ -40,7 +40,7 @@ _Source: RT Eldar Character Guide, p. 35_
 
 **Starting Wounds:** Eldar Seer Characters roll 1d5+1 and add twice their starting toughness bonus to determine their starting number of wounds.
 
-**Starting Fate Points:** Eldar Seer characters begin play with 2 Fate Points
+**Starting [Fate Points](../rules/fate-points.md#using-fate-points-rt):** Eldar Seer characters begin play with 2 Fate Points
 
 **Starting Skills:** [Awareness](../skills/awareness-skill.md), [Dodge](../skills/dodge-skill.md), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Psykers), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Warp), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Webway), [Psyniscience](../skills/psyniscience-skill.md), [Speak Language](../skills/speak-language-skill.md) (Eldar), [Speak Language](../skills/speak-language-skill.md) (Low Gothic)
 

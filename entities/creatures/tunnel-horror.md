@@ -3,7 +3,7 @@ title: "Tunnel Horror"
 slug: tunnel-horror
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [rt]
 tags: [creature, beasts-and-monsters, line-rt]
 sources:
@@ -33,7 +33,7 @@ sources:
 
 **Armour:** Chitinous Exoskeleton (All 4)
 
-**Weapons:** Mandibles, Talons. A victim who takes damage from a Tunnel Horror’s bite must make a successful Very Hard (–30) Toughness Test or be Stunned for 1d5 rounds. This replaces the normal effects of Toxic
+**Weapons:** Mandibles, Talons. A victim who takes damage from a Tunnel Horror’s bite must make a successful Very Hard (–30) Toughness Test or be [Stunned](../rules/injury-and-healing.md#stunned-rt) for 1d5 rounds. This replaces the normal effects of Toxic
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|

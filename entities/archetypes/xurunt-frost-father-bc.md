@@ -3,7 +3,7 @@ title: "Xurunt Frost Father (BC)"
 slug: xurunt-frost-father-bc
 type: bc-archetype
 created: 2026-12-24
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [bc]
 tags: [archetype, line-bc]
 sources:
@@ -21,7 +21,7 @@ Black Crusade [archetype](archetypes.md).
 
 **Advanced archetype:** a character made with this archetype is roughly equivalent to a newly created Human character who has received an additional 4,600 experience points. The GM is advised to grant no additional starting experience.
 
-**Characteristic Bonus:** The Xurunt Frost Father gains +5 Strength, +5 Weapon Skill, +3 Willpower, +3 Fellowship, 15 Corruption Points, and +9 Infamy
+**Characteristic Bonus:** The Xurunt Frost Father gains +5 Strength, +5 Weapon Skill, +3 Willpower, +3 Fellowship, 15 Corruption Points, and +9 [Infamy](../rules/infamy.md#infamy-bc)
 
 **Starting Skills:** [Athletics](../skills/athletics-skill.md), [Athletics](../skills/athletics-skill.md) +10 or [Acrobatics](../skills/acrobatics-skill.md), [Awareness](../skills/awareness-skill.md), [Awareness](../skills/awareness-skill.md) +10 or [Intimidate](../skills/intimidate-skill.md) +10, [Command](../skills/command-skill.md), [Command](../skills/command-skill.md) +10, [Common Lore](../skills/common-lore-skill.md) (Xurunt), [Dodge](../skills/dodge-skill.md), [Dodge](../skills/dodge-skill.md) +10 or [Parry](../skills/parry-skill.md) +10, [Intimidate](../skills/intimidate-skill.md), [Linguistics](../skills/linguistics-skill.md) (Xurish), [Navigate](../skills/navigate-skill.md) (Surface), [Parry](../skills/parry-skill.md), [Scholastic Lore](../skills/scholastic-lore-skill.md) (Occult), [Stealth](../skills/stealth-skill.md), [Survival](../skills/survival-skill.md), [Survival](../skills/survival-skill.md) +10
 

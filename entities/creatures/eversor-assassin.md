@@ -75,7 +75,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 - Hyper-metobolics: The Eversor may perform two full Actions during his turn. Only one of these may be a Combat Action.
 - Berserker-Slaught: The Eversor must perform the Charge Action. When he does this he gains 1d5 additional attacks during the turn he charges. All attacks benefit from the Charge bonus. In addition, he gains the Brutal Charge Trait, granting all attacks made during that round +3 damage.
 - Auto-coagulants: The Eversor gains Regeneration 4 during this turn.
-- Shock-stims: The Eversor ignores all penalties from Fatigue, Critical effects, or being heavily wounded during this turn. In addition, if the Eversor is ever killed, his body explodes. Treat this as a weapon dealing 2d10+5 E damage, with Blast (5) and the [Toxic](../qualities/toxic-quality.md) quality. The Blast is centered on the Eversor’s last position before he died.
+- Shock-stims: The Eversor ignores all penalties from [Fatigue](../rules/injury-and-healing.md), Critical effects, or being heavily wounded during this turn. In addition, if the Eversor is ever killed, his body explodes. Treat this as a weapon dealing 2d10+5 E damage, with Blast (5) and the [Toxic](../qualities/toxic-quality.md) quality. The Blast is centered on the Eversor’s last position before he died.
 
 _Source: DH1 Ascension, p. 199_
 
@@ -111,7 +111,7 @@ _Source: DH1 Ascension, p. 199–200_
 
 **Gear:** Eversor helmet (preysense goggles, micro-bead, rebreather, and respirator), 4 reloads for Executor Pistol (two of each ammo type), Eversor combat drugs, sentinel array, magnoculars, personal medi-kit, pict-recorder, vox-caster, synskin bodyglove
 
-**Fate Points:** 2
+**[Fate Points](../rules/fate-points.md):** 2
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|

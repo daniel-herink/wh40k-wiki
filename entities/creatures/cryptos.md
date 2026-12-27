@@ -3,7 +3,7 @@ title: "Cryptos"
 slug: cryptos
 type: creature
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dh1]
 tags: [creature, beasts-and-monsters, line-dh1]
 sources:
@@ -59,7 +59,7 @@ The Cryptos have the ability to possess physical bodies. While this is very simi
 
 ### The Possession Attack
 
-The Cryptos must be in contact with its intended victim and use a Full Action. The creature and target make Opposed Willpower Tests each Round until either the entity or the victim achieves a total of five degrees of success over the other—this is cumulative over several Rounds. If the Cryptos wins, it successfully possesses its victim. If the victim wins, he has repelled the Cryptos, who may not attempt to possess him again for 24 hours. The repelled Cryptos is also Stunned for 1d10 Rounds.
+The Cryptos must be in contact with its intended victim and use a Full Action. The creature and target make Opposed Willpower Tests each Round until either the entity or the victim achieves a total of five degrees of success over the other—this is cumulative over several Rounds. If the Cryptos wins, it successfully possesses its victim. If the victim wins, he has repelled the Cryptos, who may not attempt to possess him again for 24 hours. The repelled Cryptos is also [Stunned](../rules/injury-and-healing.md#becoming-stunned-dh1) for 1d10 Rounds.
 
 ### The Effects of Possession
 
@@ -73,7 +73,7 @@ The Cryptos takes complete control, binding itself to its victim’s mind and ne
 
 ### Casting Off a Body
 
-The Cryptos is cast out of a victim as soon as it suffers Critical Damage or if the victim is subject to a powerful electrical shock. A Cryptos cast out in this manner is left with only 1 Wound remaining. The Cryptos can also leave its victim at any time and return to its incorporeal state, although leaving a body inflicts 1d5 Wounds on the Cryptos. A Cryptos cannot be driven out using methods that specifically effect daemons and other unclean spirits, as they are not warp entities.
+The Cryptos is cast out of a victim as soon as it suffers [Critical Damage](../rules/critical-damage.md) or if the victim is subject to a powerful electrical shock. A Cryptos cast out in this manner is left with only 1 Wound remaining. The Cryptos can also leave its victim at any time and return to its incorporeal state, although leaving a body inflicts 1d5 Wounds on the Cryptos. A Cryptos cannot be driven out using methods that specifically effect daemons and other unclean spirits, as they are not warp entities.
 
 ### Surviving Cryptos Possession
 

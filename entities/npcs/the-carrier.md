@@ -3,7 +3,7 @@ title: "The Carrier"
 slug: the-carrier
 type: npc
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [rt]
 tags: [npc, daemons-of-nurgle, line-rt]
 sources:
@@ -28,7 +28,7 @@ sources:
 
 **Total TB:** 12
 
-**Fate Points:** 3
+**[Fate Points](../rules/fate-points.md#using-fate-points-rt):** 3
 
 **Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Barter](../skills/barter-skill.md) (Fel), [Carouse](../skills/carouse-skill.md) (T), [Charm](../skills/charm-skill.md) (Fel), [Common Lore](../skills/common-lore-skill.md) (Imperium, Imperial Navy, Koronus Expanse) (Int), [Concealment](../skills/concealment-skill.md) (Ag), [Deceive](../skills/deceive-skill.md) (Fel) +20, [Disguise](../skills/disguise-skill.md) (Fel) +20, [Forbidden Lore](../skills/forbidden-lore-skill.md) (Daemonology,, The Warp) (Int), [Gamble](../skills/gamble-skill.md) (Int), [Medicae](../skills/medicae-skill.md) (Int), [Navigation](../skills/navigation-skill.md) (Stellar, Warp) (Int), [Pilot](../skills/pilot-skill.md) (Spacecraft) (Ag), [Psyniscience](../skills/psyniscience-skill.md) (Per) +20, [Scholastic Lore](../skills/scholastic-lore-skill.md) (Astromancy, Legend) (Int), [Secret Tongue](../skills/secret-tongue-skill.md) (Underdeck) (Int), [Speak Language](../skills/speak-language-skill.md) (Daemonic, Low Gothic) (Int), [Survival](../skills/survival-skill.md) (Int), [Trade](../skills/trade-skill.md) (Voidfarer)
 

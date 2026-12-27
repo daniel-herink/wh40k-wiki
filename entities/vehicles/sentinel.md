@@ -3,7 +3,7 @@ title: "Sentinel"
 slug: sentinel
 type: vehicle
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [rt, ow, dh2]
 tags: [vehicle, imperial-guard, line-rt, line-ow, line-dh2]
 sources:
@@ -59,7 +59,7 @@ sources:
 
 #### Special rules
 
-**Open-topped:** Enemies may target the crew and passengers of the vehicle by using a Called Shot Attack Action.
+**Open-topped:** Enemies may target the crew and passengers of the vehicle by using a [Called Shot](../rules/combat-actions.md) Attack Action.
 
 **Walker:** Walkers are able to ignore penalties for moving through difficult terrain, and negotiate obstacles such as rock slides, tank traps, fallen trees, and shattered buildings without penalty.
 

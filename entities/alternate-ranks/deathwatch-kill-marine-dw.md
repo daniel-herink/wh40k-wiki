@@ -3,7 +3,7 @@ title: "Deathwatch Kill-Marine (DW)"
 slug: deathwatch-kill-marine-dw
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dw]
 tags: [advanced-speciality, line-dw]
 sources:
@@ -38,7 +38,7 @@ Talents and traits introduced here: [Web of Peers](../talents/web-of-peers.md).
 
 ## Kill-marine special ability: one man kill-team
 
-It is the life of the Kill-marine to seldom work alongside his own Battle-Brothers. Usually he works alone or in the company of powerful members of the Imperium such as Inquisitors, Rogue Traders or Tech Magos. As a result of their time away from the support of their Battle-Brothers, a Kill-marine learns to be more resourceful, develop his own combat techniques and fight as a one man Kill-team. This unique ability allows the Killmarine to enter Squad Mode (see page 219 in the DEATHWATCH Rulebook) without the support of another Battle-Brother. The Battle-Brother generates and uses his Cohesion as normal, though he receives no bonus Cohesion points for having the [Command](../skills/command-skill.md) Skill—he simply need not be in support range of another Battle-Brother to enter or maintain Squad Mode. When in Squad Mode the Kill-marine can use the following (and only the following) Squad Mode Abilities: Bolter Assault, Dig in, Fire for Effect, Furious Charge and Regroup.
+It is the life of the Kill-marine to seldom work alongside his own Battle-Brothers. Usually he works alone or in the company of powerful members of the Imperium such as Inquisitors, Rogue Traders or Tech Magos. As a result of their time away from the support of their Battle-Brothers, a Kill-marine learns to be more resourceful, develop his own combat techniques and fight as a one man Kill-team. This unique ability allows the Killmarine to enter Squad Mode (see page 219 in the DEATHWATCH Rulebook) without the support of another Battle-Brother. The Battle-Brother generates and uses his [Cohesion](../rules/cohesion-and-modes.md#cohesion-dw) as normal, though he receives no bonus Cohesion points for having the [Command](../skills/command-skill.md) Skill—he simply need not be in support range of another Battle-Brother to enter or maintain Squad Mode. When in Squad Mode the Kill-marine can use the following (and only the following) Squad Mode Abilities: Bolter Assault, Dig in, Fire for Effect, Furious Charge and Regroup.
 
 ## Kill-marines in dark heresy and rogue trader
 

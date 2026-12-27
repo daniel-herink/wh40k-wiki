@@ -3,7 +3,7 @@ title: "Agony"
 slug: agony
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dh1, rt]
 tags: [psychic-power, biomancy, line-dh1, line-rt]
 sources:
@@ -31,7 +31,7 @@ Discipline: [Biomancy](../psychic-disciplines/biomancy.md)
 
 ### Dark Heresy (1st ed.)
 
-Reaching out with your power, you lash out at your enemies with acute and all-consuming pain. The target must make a Challenging (+0) Toughness Test at the beginning of each of its rounds. If it fails the check, it may only take a Half Action that Round. If the target fails by more than three degrees, the target may take no Actions that Round and suffers a level of Fatigue. In addition, if used as part of an interrogation, this power grants a +10 bonus to the psyker’s [Interrogation](../skills/interrogation-skill.md) Test. This power has no effect on unliving matter or targets incapable of feeling pain.
+Reaching out with your power, you lash out at your enemies with acute and all-consuming pain. The target must make a Challenging (+0) Toughness Test at the beginning of each of its rounds. If it fails the check, it may only take a Half Action that Round. If the target fails by more than three degrees, the target may take no Actions that Round and suffers a level of [Fatigue](../rules/injury-and-healing.md). In addition, if used as part of an interrogation, this power grants a +10 bonus to the psyker’s [Interrogation](../skills/interrogation-skill.md) Test. This power has no effect on unliving matter or targets incapable of feeling pain.
 
 Overbleed: For every 5 points by which the Threshold is exceeded, a second target within range and line of sight may be affected.
 

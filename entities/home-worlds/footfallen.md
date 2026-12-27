@@ -3,7 +3,7 @@ title: "Footfallen"
 slug: footfallen
 type: home-world
 created: 2026-12-24
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [rt]
 tags: [home-world, line-rt]
 sources:
@@ -28,7 +28,7 @@ sources:
 
 **Starting Wounds:** Footfallen characters double their starting Toughness Bonus and add 1d5 to the result to determine their starting Wounds.
 
-**Starting Fate Points:** Roll 1d10 to determine a Footfallen character’s starting Fate Points. On a roll of 1–4, he begins with 2 Fate Points; on a roll of 5–7, he begins with 3 Fate Points; on a roll of 8–10, he begins with 4 Fate Points.
+**Starting [Fate Points](../rules/fate-points.md#using-fate-points-rt):** Roll 1d10 to determine a Footfallen character’s starting Fate Points. On a roll of 1–4, he begins with 2 Fate Points; on a roll of 5–7, he begins with 3 Fate Points; on a roll of 8–10, he begins with 4 Fate Points.
 
 #### Street Knowledge
 

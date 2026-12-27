@@ -3,7 +3,7 @@ title: "The Mara Landing Massacre"
 slug: the-mara-landing-massacre
 type: background-package
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-27
 lines: [dh1]
 tags: [background-package, line-dh1]
 sources:
@@ -27,7 +27,7 @@ Dark Heresy [background package](background-packages.md), chosen at character cr
 
 **Corruption:** Your experiences at the massacre means that you begin the game with 1d5 Corruption Points.
 
-**Fate Points:** You gain one additional Fate Point.
+**[Fate Points](../rules/fate-points.md#using-fate-points-dh1):** You gain one additional Fate Point.
 
 **Insanity Points:** Unhinged, you start the game with 1d10 Insanity Points.
 

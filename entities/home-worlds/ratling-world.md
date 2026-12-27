@@ -3,7 +3,7 @@ title: "Ratling World"
 slug: ratling-world
 type: home-world
 created: 2026-12-24
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dh1, ow]
 tags: [home-world, line-dh1, line-ow]
 sources:
@@ -38,7 +38,7 @@ sources:
 
 **Starting wounds:** 1d5+6
 
-**Fate points:** roll 1d10: 1–4 gives 1, 5–8 gives 2 (the book gives nothing for 9–10)
+**[Fate points](../rules/fate-points.md):** roll 1d10: 1–4 gives 1, 5–8 gives 2 (the book gives nothing for 9–10)
 
 | Weapon Skill | Ballistic Skill | Strength | Toughness | Agility | Intelligence | Perception | Willpower | Fellowship |
 |---|---|---|---|---|---|---|---|---|

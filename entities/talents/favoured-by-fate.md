@@ -3,7 +3,7 @@ title: "Favoured by Fate"
 slug: favoured-by-fate
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-27
 lines: [dh1]
 tags: [talent, line-dh1]
 sources:
@@ -20,6 +20,6 @@ sources:
 
 ## Rules text
 
-The Throne Agent is particularly blessed by the Emperor’s Grace, or perhaps simply destined for greatness. The Throne Agent gains 1 permanent Fate Point.
+The Throne Agent is particularly blessed by the Emperor’s Grace, or perhaps simply destined for greatness. The Throne Agent gains 1 permanent [Fate Point](../rules/fate-points.md#using-fate-points-dh1).
 
 _Source: DH1 Ascension, p. 122_

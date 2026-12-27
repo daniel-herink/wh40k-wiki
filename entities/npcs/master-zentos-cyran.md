@@ -3,7 +3,7 @@ title: "Master Zentos Cyran"
 slug: master-zentos-cyran
 type: npc
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dh1]
 tags: [npc, heretics-and-cultists, line-dh1]
 sources:
@@ -26,7 +26,7 @@ sources:
 
 **Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Barter](../skills/barter-skill.md) (Fel) +10, [Charm](../skills/charm-skill.md) (Fel) +10, [Ciphers](../skills/ciphers-skill.md) (Occult) (Int), [Ciphers](../skills/ciphers-skill.md) (Horned Darkness) (Int) +10, [Command](../skills/command-skill.md) (Fel) +10, [Common Lore](../skills/common-lore-skill.md) (Administratum, Imperium, Local—Ambulon, Scintilla, and Markyan Marches, Mercantile) (Int) +10, [Deceive](../skills/deceive-skill.md) (Fel) +10, [Evaluate](../skills/evaluate-skill.md) (Int), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Cults, Daemonology) (Int) +10, [Inquiry](../skills/inquiry-skill.md) (Fel) +20, [Scholastic Lore](../skills/scholastic-lore-skill.md) (Bureaucracy, Imperial Law, Occult, Philosophy) (Int), [Scrutiny](../skills/scrutiny-skill.md) (Per) +10, [Secret Tongue](../skills/secret-tongue-skill.md) (Horned Darkness) (Int) +10, [Speak Language](../skills/speak-language-skill.md) (Low Gothic, High Gothic) (Int) +10, [Trade](../skills/trade-skill.md) (Commercia, Gelt-Broker, Scribe) (Int) +10
 
-**Talents:** [Foresight](../talents/foresight.md), [Jaded](../talents/jaded.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Primitive), [Peer](../talents/peer.md) (Academic, Administratum, Commercia, Government, Noble, Underworld), [Pistol Training](../talents/pistol-training.md) (Las, SP), [Resistance](../talents/resistance.md) (Psychic), [Strong Minded](../talents/strong-minded.md), [Total Recall](../talents/total-recall.md), [Touched by the Fates](../talents/touched-by-the-fates.md) (2 Fate points)
+**Talents:** [Foresight](../talents/foresight.md), [Jaded](../talents/jaded.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Primitive), [Peer](../talents/peer.md) (Academic, Administratum, Commercia, Government, Noble, Underworld), [Pistol Training](../talents/pistol-training.md) (Las, SP), [Resistance](../talents/resistance.md) (Psychic), [Strong Minded](../talents/strong-minded.md), [Total Recall](../talents/total-recall.md), [Touched by the Fates](../talents/touched-by-the-fates.md) (2 [Fate points](../rules/fate-points.md#using-fate-points-dh1))
 
 **Armour:** None
 

@@ -3,7 +3,7 @@ title: "Environmentally Sealed"
 slug: environmentally-sealed
 type: trait
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-27
 lines: [ow, dh2]
 tags: [trait, vehicle-trait, line-ow, line-dh2]
 sources:
@@ -24,7 +24,7 @@ Applies to: vehicles.
 
 ## Rules text
 
-The vehicle is sealed off from the outside world completely, allowing it to function in almost any environment. It will also have its own life support system. Vehicles that become exposed due to Critical Damage results lose this ability until their armour is repaired. Passengers and crew cannot fire their own personal weaponry from a vehicle with the Environmentally Sealed Vehicle Trait without first breaching those seals.
+The vehicle is sealed off from the outside world completely, allowing it to function in almost any environment. It will also have its own life support system. Vehicles that become exposed due to [Critical Damage](../rules/critical-damage.md) results lose this ability until their armour is repaired. Passengers and crew cannot fire their own personal weaponry from a vehicle with the Environmentally Sealed Vehicle Trait without first breaching those seals.
 
 _Source: OW Core Rulebook, p. 214_
 

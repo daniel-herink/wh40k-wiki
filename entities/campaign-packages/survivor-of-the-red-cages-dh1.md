@@ -3,7 +3,7 @@ title: "Survivor of the Red Cages (DH1)"
 slug: survivor-of-the-red-cages-dh1
 type: campaign-package
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dh1]
 tags: [campaign-package, line-dh1]
 sources:
@@ -27,7 +27,7 @@ Apply the listed effects if you are using the Survivor of the Red Cages Elite Ca
 - **Talents:** You gain the Die Hard, Hardy, Hatred (The Beast House), and the Light Sleeper Talents.
 - **Insanity Points:** You start the game with 2d10 Insanity Points.
 - **Corruption:** Your experiences in the cages have left you with 1d5 Corruption Points.
-- **Fate Points:** You gain one additional Fate Point.
+- **[Fate Points](../rules/fate-points.md#using-fate-points-dh1):** You gain one additional Fate Point.
 
 ## How the package is used
 

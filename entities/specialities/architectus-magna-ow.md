@@ -3,7 +3,7 @@ title: "Architectus Magna (OW)"
 slug: architectus-magna-ow
 type: ow-speciality
 created: 2026-12-24
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [ow]
 tags: [speciality, advanced, line-ow]
 sources:
@@ -37,7 +37,7 @@ The Architectus Magna may purchase the following Advances to enhance his own abi
 
 **Cost:** 300 xp
 
-While the Architectus Magna is linked with a vehicle via his mind impulse unit, he may use his Intelligence Characteristic in place of his Agility Characteristic for [Operate](../skills/operate-skill.md) (Surface), Operate (Aeronautica), and Operate (Voidship) Tests. Whenever the vehicle suffers Critical Damage while the Architectus Magna is linked this way, he gains 1 level of Fatigue from the associated mental strain.
+While the Architectus Magna is linked with a vehicle via his mind impulse unit, he may use his Intelligence Characteristic in place of his Agility Characteristic for [Operate](../skills/operate-skill.md) (Surface), Operate (Aeronautica), and Operate (Voidship) Tests. Whenever the vehicle suffers [Critical Damage](../rules/critical-damage.md) while the Architectus Magna is linked this way, he gains 1 level of [Fatigue](../rules/injury-and-healing.md#fatigue-ow) from the associated mental strain.
 
 ### Stir, Spirits of Iron!
 

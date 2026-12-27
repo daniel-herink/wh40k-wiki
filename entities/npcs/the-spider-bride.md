@@ -3,7 +3,7 @@ title: "The Spider Bride"
 slug: the-spider-bride
 type: npc
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dh1]
 tags: [npc, people-of-the-imperium, line-dh1]
 sources:
@@ -47,7 +47,7 @@ _Includes Strength Bonus._
 
 ### Special rules
 
-**Halo Device Effects:** The Spider Bride does not suffer from Fatigue and may resurrect several days after death if the corpse is not destroyed (see the Halo Device section in Chapter III: Xenos in Disciples of the Dark Gods, page 97, for more details if needed).
+**Halo Device Effects:** The Spider Bride does not suffer from [Fatigue](../rules/injury-and-healing.md#fatigue-dh1) and may resurrect several days after death if the corpse is not destroyed (see the Halo Device section in Chapter III: Xenos in Disciples of the Dark Gods, page 97, for more details if needed).
 
 _Source: DH1 Haarlock's Legacy 1: Tattered Fates, p. 60_
 

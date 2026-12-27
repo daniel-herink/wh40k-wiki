@@ -3,7 +3,7 @@ title: "Urvogel"
 slug: urvogel
 type: creature
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dh1]
 tags: [creature, beasts-and-monsters, line-dh1]
 sources:
@@ -41,7 +41,7 @@ _Includes Strength Bonus._
 
 ### Special rules
 
-**Urvogel Venom:** An Urvogel’s saliva contains a powerful blood-borne neurotoxin that quickly paralyses its victims, allowing the creature to feed at its leisure. If an Urvogel makes a successful attack on an Acolyte, that Acolyte must make a Challenging (+0) Toughness Test. Those who succeed take 1d5 points of temporary Agility Damage and gain a level of Fatigue. Those who fail are wracked with pain and suffer 1d10 Agility Damage per round. If an Acolyte isn’t treated quickly with an anti-venom and a Difficult (–10) [Medicae](../skills/medicae-skill.md) Test he will lose all of his Agility Points and become paralysed. Once all of the victim’s Agility points are gone, he takes 1d10 Toughness Damage per round as his organs fail. Once all Toughness points are gone, the Acolyte dies.
+**Urvogel Venom:** An Urvogel’s saliva contains a powerful blood-borne neurotoxin that quickly paralyses its victims, allowing the creature to feed at its leisure. If an Urvogel makes a successful attack on an Acolyte, that Acolyte must make a Challenging (+0) Toughness Test. Those who succeed take 1d5 points of temporary Agility Damage and gain a level of [Fatigue](../rules/injury-and-healing.md#fatigue-dh1). Those who fail are wracked with pain and suffer 1d10 Agility Damage per round. If an Acolyte isn’t treated quickly with an anti-venom and a Difficult (–10) [Medicae](../skills/medicae-skill.md) Test he will lose all of his Agility Points and become paralysed. Once all of the victim’s Agility points are gone, he takes 1d10 Toughness Damage per round as his organs fail. Once all Toughness points are gone, the Acolyte dies.
 
 _Source: DH1 Apostasy Gambit 3: The Chaos Commandment, p. 19_
 

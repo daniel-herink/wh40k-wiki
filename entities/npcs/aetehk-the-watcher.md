@@ -3,7 +3,7 @@ title: "Aetehk the Watcher"
 slug: aetehk-the-watcher
 type: npc
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [bc]
 tags: [npc, necrons, line-bc]
 sources:
@@ -20,7 +20,7 @@ sources:
 |---|---|---|---|---|---|---|---|---|
 | 55 | 55 | 55 (11) | 55 (11) | 40 | 55 | 45 | 65 | 35 |
 
-**Infamy:** 57
+**[Infamy](../rules/infamy.md#infamy-bc):** 57
 
 **Movement:** 5/10/15/30
 

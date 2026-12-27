@@ -3,7 +3,7 @@ title: "Desoleum Bounty Hunter"
 slug: desoleum-bounty-hunter
 type: creature
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dh2]
 tags: [creature, people-of-the-imperium, line-dh2]
 sources:
@@ -47,7 +47,7 @@ sources:
 
 ### Special rules
 
-**Ruthless:** The bounty hunter inflicts an additional 2 damage on successful attacks made against characters with the Prone or Stunned conditions
+**Ruthless:** The bounty hunter inflicts an additional 2 damage on successful attacks made against characters with the Prone or [Stunned](../rules/injury-and-healing.md#stunned-dh2) conditions
 
 _Source: DH2 Core Rulebook, p. 386_
 

@@ -3,7 +3,7 @@ title: "Dark Apostle (BC)"
 slug: dark-apostle-bc
 type: bc-archetype
 created: 2026-12-24
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [bc]
 tags: [archetype, line-bc]
 sources:
@@ -21,7 +21,7 @@ Black Crusade [archetype](archetypes.md).
 
 **Advanced archetype:** a character made with this archetype is roughly equivalent to a newly created Chaos Space Marine character who has received an additional 3,600 experience points. The GM is advised to grant no additional starting experience.
 
-**Characteristic Bonus:** A Dark Apostle gains +5 Fellowship, +5 Willpower, 15 Corruption Points, and +9 Infamy
+**Characteristic Bonus:** A Dark Apostle gains +5 Fellowship, +5 Willpower, 15 Corruption Points, and +9 [Infamy](../rules/infamy.md#infamy-bc)
 
 **Starting Skills:** [Charm](../skills/charm-skill.md), [Charm](../skills/charm-skill.md) +10 or [Deceive](../skills/deceive-skill.md), [Command](../skills/command-skill.md), [Command](../skills/command-skill.md) +10, [Common Lore](../skills/common-lore-skill.md) (any one), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Daemonology, The Book of Lorgar), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Heresy) or (The Warp), [Intimidate](../skills/intimidate-skill.md) or [Scrutiny](../skills/scrutiny-skill.md), [Scholastic Lore](../skills/scholastic-lore-skill.md) (Occult) or (Legend)
 

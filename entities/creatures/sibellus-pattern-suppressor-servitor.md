@@ -3,7 +3,7 @@ title: "Sibellus-Pattern Suppressor Servitor"
 slug: sibellus-pattern-suppressor-servitor
 type: creature
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dh1]
 tags: [creature, servitors-and-servo-skulls, line-dh1]
 sources:
@@ -40,7 +40,7 @@ sources:
 
 ### Special rules
 
-**Choke Grenades:** Targets in blast area must make Challenging (+0) Toughness Test each turn or suffer 1 level of Fatigue.
+**Choke Grenades:** Targets in blast area must make Challenging (+0) Toughness Test each turn or suffer 1 level of [Fatigue](../rules/injury-and-healing.md#fatigue-dh1).
 
 **Dual Attack Mode:** Instead of attacking normally with its Pneumatic Piston Launcher, the Suppression Servitor may make choose to make one of the following attacks.
 

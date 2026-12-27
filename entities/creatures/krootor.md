@@ -3,7 +3,7 @@ title: "Krootor"
 slug: krootor
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [bc]
 tags: [creature, tau-empire, line-bc]
 sources:
@@ -44,7 +44,7 @@ sources:
 
 ### Special rules
 
-**Lock Jaw:** If a Krootor successfully hits with its bite it will lock its jaw shut, automatically Grappling its opponent (see Black Crusade Core Rulebook, page 243). Any Damage inflicted by the Krootor during the Grapple will be bite damage instead of unarmed. Once the Krootor has successfully inflicted Damage, it has torn a chunk off its victim and ends the Grapple at the end of the turn.
+**Lock Jaw:** If a Krootor successfully hits with its bite it will lock its jaw shut, automatically Grappling its opponent (see Black Crusade Core Rulebook, page 243). Any Damage inflicted by the Krootor during the [Grapple](../rules/combat-actions.md#combat-actions-table-bc) will be bite damage instead of unarmed. Once the Krootor has successfully inflicted Damage, it has torn a chunk off its victim and ends the Grapple at the end of the turn.
 
 **Strong Swimmer:** When swimming, a Krootor doubles its Movement values.
 

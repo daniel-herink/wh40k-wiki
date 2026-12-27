@@ -3,7 +3,7 @@ title: "Space Wolves Solo and Squad Mode Abilities (DW)"
 slug: space-wolves-solo-and-squad-mode-abilities-dw
 type: mode-abilities
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dw]
 tags: [solo-mode, squad-mode, chapter, line-dw]
 sources:
@@ -37,7 +37,7 @@ _Source: DW Core Rulebook, p. 218_
 
 ### Hero's Saga
 
-The people of Fenris have a long and proud tradition of storytelling, recounting their history in the tales of their heroes, and the Space Wolves are no different, with every Battle-Brother seeking to forge a great saga of triumph, honour, and heroism over the course of their long lives. When taking an Oath with his Kill-Team, the Battle-Brother may swear his own oath, a promise of his future accomplishments and the saga that comes from them. While under this oath, the Battle-Brother will strive all the harder to achieve his personal goal. The sagas that the Battle-Brother could aspire towards are listed below—one, and only one, should be chosen before each mission. Each oath grants a benefit, but also comes with a requirement, and if this is not fulfilled, the Battle-Brother’s honour and skill will be in question, tarring his reputation and reducing his Renown by 1d5 at the end of the mission.
+The people of Fenris have a long and proud tradition of storytelling, recounting their history in the tales of their heroes, and the Space Wolves are no different, with every Battle-Brother seeking to forge a great saga of triumph, honour, and heroism over the course of their long lives. When taking an Oath with his Kill-Team, the Battle-Brother may swear his own oath, a promise of his future accomplishments and the saga that comes from them. While under this oath, the Battle-Brother will strive all the harder to achieve his personal goal. The sagas that the Battle-Brother could aspire towards are listed below—one, and only one, should be chosen before each mission. Each oath grants a benefit, but also comes with a requirement, and if this is not fulfilled, the Battle-Brother’s honour and skill will be in question, tarring his reputation and reducing his [Renown](../rules/missions.md#renown-dw) by 1d5 at the end of the mission.
 
 **Improvements:** This ability does not improve with rank.
 
@@ -47,7 +47,7 @@ The Battle-Brother has the determination and endurance of the great Ice Bears of
 
 **Saga of the Warrior Born**
 
-The Battle-Brother slays with unrelenting fury, the blood coating his blade only inspiring greater ferocity. A number of times equal to the Battle-Brother’s rank, he may gain a +10 bonus to hit in Melee for every enemy he slew in the previous turn, and/or a +1 bonus to hit for every point of Magnitude he removed from an enemy Horde. Reap a Great Tally: Many foes must fall to the Battle-Brother’s blade. The Battle-Brother must slay at least 10 individual enemies, or inflict at least 30 points of Magnitude damage (or some combination of the two: 3 magnitude is, in this case, counted as equal to a single enemy slain), and these kills must occur in melee.
+The Battle-Brother slays with unrelenting fury, the blood coating his blade only inspiring greater ferocity. A number of times equal to the Battle-Brother’s rank, he may gain a +10 bonus to hit in Melee for every enemy he slew in the previous turn, and/or a +1 bonus to hit for every point of Magnitude he removed from an enemy [Horde](../rules/hordes.md#hordes-dw). Reap a Great Tally: Many foes must fall to the Battle-Brother’s blade. The Battle-Brother must slay at least 10 individual enemies, or inflict at least 30 points of Magnitude damage (or some combination of the two: 3 magnitude is, in this case, counted as equal to a single enemy slain), and these kills must occur in melee.
 
 **Saga of the Beastslayer**
 
@@ -92,6 +92,6 @@ _Source: DW Core Rulebook, p. 226_
 
 The Space Wolves are not ones to eschew the frenzy of melee, and will often meet an enemy assault with a charge of their own. When an enemy charges a member of the Kill-Team, the Battle-Brother or any of those in Support Range may immediately make a Charge Move and Standard Attack against the charging enemy. The Counter-Charge is resolved before the charging enemy completes their attack.
 
-**Improvements:** If the Battle-Brother is Rank 5 or above, the charging enemy (if it survives) must pass a Challenging (+0) Toughness Test or be Stunned, losing their attack.
+**Improvements:** If the Battle-Brother is Rank 5 or above, the charging enemy (if it survives) must pass a Challenging (+0) Toughness Test or be [Stunned](../rules/injury-and-healing.md#stunned-dw), losing their attack.
 
 _Source: DW First Founding, p. 67_

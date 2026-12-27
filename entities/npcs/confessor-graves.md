@@ -50,7 +50,7 @@ sources:
 
 ### Special rules
 
-**The Fires of Faith:** Whenever Graves attempts to sway groups into religious fervour, the GM should make a Subtlety test to see if the Acolyte’s true nature has been compromised. If this is failed, Graves gains a bonus equal to ten times the degrees of failure (if the warband is operating openly, this counts as a +40 bonus). If any heretical cults have been revealed, he instead gains the Halo of Command talent and a +20 bonus to any Social skill tests.
+**The Fires of Faith:** Whenever Graves attempts to sway groups into religious fervour, the GM should make a [Subtlety](../rules/influence-and-subtlety.md#subtlety-dh2) test to see if the Acolyte’s true nature has been compromised. If this is failed, Graves gains a bonus equal to ten times the degrees of failure (if the warband is operating openly, this counts as a +40 bonus). If any heretical cults have been revealed, he instead gains the Halo of Command talent and a +20 bonus to any Social skill tests.
 
 _Source: DH2 Forgotten Gods, p. 108_
 

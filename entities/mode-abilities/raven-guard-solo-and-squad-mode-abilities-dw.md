@@ -3,7 +3,7 @@ title: "Raven Guard Solo and Squad Mode Abilities (DW)"
 slug: raven-guard-solo-and-squad-mode-abilities-dw
 type: mode-abilities
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dw]
 tags: [solo-mode, squad-mode, chapter, line-dw]
 sources:
@@ -58,7 +58,7 @@ _Source: DW First Founding, p. 19_
 
 ### Evasive Manoeuvres
 
-Battle-Brothers of the Raven Guard favour agilely avoiding their opponent’s main attack over a stalwart defence. All Battle-Brothers in Support Range no longer trigger the effects of Overwatch from an enemy. In addition, Battle-Brothers in Support Range gain a +20 bonus to all tests to avoid Pinning.
+Battle-Brothers of the Raven Guard favour agilely avoiding their opponent’s main attack over a stalwart defence. All Battle-Brothers in Support Range no longer trigger the effects of [Overwatch](../rules/combat-actions.md#combat-actions-table-dw) from an enemy. In addition, Battle-Brothers in Support Range gain a +20 bonus to all tests to avoid [Pinning](../rules/combat-circumstances.md#pinning-dw).
 
 **Improvement:** At Rank 3, all Battle-Brothers in Support Range are immune to the effects of Pinning.
 

@@ -178,7 +178,11 @@ Hammer of the Emperor (page 199): The sentence “The Librarian chooses a point 
 
 Opposed Tests (page 203): The sentence “If both participants succeed, the one with the most Degrees of Success wins.” should read “If both participants succeed, the one with the most Degrees of Success wins; the degrees of success from the defender cancel out the same number of degrees of success from the attacker.”
 
+**On:** [Opposed Tests (DW)](../rules/tests.md)
+
 Recovering Lost Cohesion (page 212): Add the following sentence to the description of this section: “Points of Cohesion recovered by the Kill-Team during a Mission can exceed the number of Cohesion Points generated at the start of the Mission (this may represent the Kill-team learning to work together to accomplish goals).”
+
+**On:** [Recovering Lost Cohesion (DW)](../rules/cohesion-and-modes.md)
 
 Changing Modes (page 214): Add the following sentence at the end of this section: “Entering Squad Mode is an action that effects the group, not just an individual. If a Battle-Brother successfully enters Squad Mode all other Kill-team members within Support Range may (if they choose) immediately enter Squad Mode without using Full Action or passing a Cohesion Challenge.” Add the following sentence to the end of the description: “If the Kill-team becomes separated during the Mission its members may form multiple Squads for the purpose of Squad Mode abilities so long as all the requirements of entering Squad Mode are met and the Support Ranges of the multiple squads do not overlap.”
 
@@ -262,19 +266,35 @@ Feel No Pain (page 224): This ability only lasts for the duration of the Battle-
 
 Table 7-16: Oaths (page 229): The Tactical Advance Squad Mode Ability listed under Oath of the Astartes and Oath of Glory should be replaced with Squad Advance Squad Mode Ability instead. Oath of Knowledge should include Techmarine in the Prerequisite column.
 
+**On:** [Oath-Taking (DW)](../rules/missions.md)
+
 Oath of Knowledge (page 229): Prerequisite section should include Techmarine as one of the Prerequisite Specialities.
+
+**On:** [Oath of Knowledge (DW)](../rules/missions.md)
 
 Feint (page 237 and 239): In Table 8-1: Combat Actions and in its entry, Feint should not have the “Attack” subtype.
 
+**On:** [Feint (DW)](../rules/combat-actions.md)
+
 Dodge (page 237): In Table 8-1: Combat Actions, Dodge should have Movement subtype.
+
+**On:** [Dodge (DW)](../rules/combat-actions.md)
 
 Manoeuvre (page 237): In Table 8-1: Combat Actions and in its entry on page 241, Manoeuvre should not have the Attack subtype.
 
+**On:** [Manoeuvre (DW)](../rules/combat-actions.md)
+
 Righteous Fury (page 245): The sentence “If that second attack hits, the attacker may make an additional Damage roll and add it to the Damage total” should change to “If that second attack hits, the attacker may roll one additional Damage dice (1d10) and add it to the Damage total.” The Example should read: “Helgath has hit a heretic with his combat knife and proceeds to make his Damage roll. A combat knife deals 1d10+2 points of Damage, plus 10 for Helgath’s Strength Bonus (modified by his power armour) of 10. Helgath rolls 1d10 and gets a 10 and then adds 12 for a total of 22. In addition, as his dice result was a 10, his attack is also a possible Righteous Fury! Helgath then makes a second attack roll identical to his first, which is a Weapon Skill Test using his Weapon Skill of 45. Helgath rolls a 22, which is a hit! He now rolls one additional Damage dice and gets a 5. Helgath’s Damage total for this attack is 27 (22+5). The Emperor has truly smiled upon Helgath this day.”
+
+**On:** [Righteous Fury (DW)](../rules/attacks.md)
 
 Damage (page 250): The sentence “He is also wearing Adeptus Astartes power armour that provides 10 Armour Points of protection to his arms, body, and legs” should change to “He is also wearing Adeptus Astartes power armour that provides 10 Armour Points of protection to his body and 8 Armour Points of protection to his arms and legs.”
 
+**On:** [Damage (DW)](../rules/injury-and-healing.md)
+
 Falling (page 261): The sentence “To work out Damage from falling, simply roll 1d10+1 for every meter the character fell.” should be changed to “To work out Damage from falling, simply roll 1d10 and add +1 for every meter the character fell.” Add the following sentence at the end of the section: “The character ends prone at the end of falling, but can roll Challenging (+0) Agility Test to avoid landing prone.”
+
+**On:** [Falling (DW)](../rules/injury-and-healing.md)
 
 Setting Requisition (page 273): The sentence “Table 9-4: Setting Requisition details the amount of Requisition a Mission should have based on its Objectives and their difficulties” should change to “Table 9-4: Setting Requisition details the amount of Requisition each Battle-Brother should have for the Mission based on its Objectives and their difficulties.”
 
@@ -289,19 +309,31 @@ Table 9-4 should be replaced with the following:
 | Each Skilled Objective | +2 |
 | Each Novice Objective | +1 |
 
+**On:** [Setting Requisition (DW)](../rules/missions.md)
+
 And They Shall Know No Fear (page 277): Add the following to the first bullet point: “The penalty to Willpower Tests does not affect Focus Power Tests.” The sentence “If the battle-Brother is in Squad Mode, the Kill-team suffers a point of Cohesion Damage for every Degree of Fear the creature possesses unless the Kill-team Leader passes a Willpower Test (with the appropriate modifiers, see below)” should change to “If the battle-Brother is in Squad Mode, the Killteam suffers a point of Cohesion Damage for every Degree of Fear the creature possesses unless the Kill-team Leader passes a Willpower Test (with the modifiers listed in Table 9-6: Fear Test Difficulties).”
 
 **On:** [And They Shall Know No Fear...](../talents/and-they-shall-know-no-fear.md)
 
 Attacking A Horde (page 359): Add the following to the description of the section: “Hordes do not normally Dodge or Parry Attacks. At the GM’s discretion, a Horde can Dodge or Parry attacks just as a single creature does, representing the attacker still killing or wounding individual members of the Horde but not enough to affect overall Magnitude. A Horde’s melee weapons are immune to being shattered by a weapon with [Power Field](../qualities/power-field-quality.md) quality (see page 143) when Parried (this is an abstraction—in fact, the Horde’s weapons are being destroyed, but there are plenty more where those came from). Multiple enemies attacking the same Horde do not gain the benefits of Ganging Up (see page 248).”
 
+**On:** [Attacking a Horde (DW)](../rules/hordes.md)
+
 Damaging a Horde (page 359): The sentence “Weapons that inflict Explosive Damage (X) gain a bonus against Hordes, and count as having inflicted one additional Hit” should be changed to “Weapons that inflict Explosive Damage (X) gain a bonus against Hordes, and count as having inflicted one additional Hit per Attack after all other Hits have been applied.”
+
+**On:** [Damaging a Horde (DW)](../rules/hordes.md)
 
 Damaging a Horde (page 359): Add the following subsection at the end of the description: “Hordes do not suffer from Fear in the same way a single person would. Instead a Horde gains a bonus to its Willpower Tests to resist effects of Fear equal to its current Magnitude, and suffers appropriate penalties listed in Table 9-6: Fear Test Difficulties (see page 277). If the Horde fails its Willpower Test to resist effects of Fear it breaks and flees at its highest move value. Hordes composed of enemies with the Fearless Talent, Blood Soaked Tide Trait, Fear Trait, or Tyranid Trait are immune to Fear.”
 
+**On:** [Damaging a Horde (DW)](../rules/hordes.md)
+
 Flame Weapons (page 360): Add the following sentence at the end of the description: “A Horde cannot be set on fire and does not suffer the lingering effects of fire (see page 260); instead any damage and effects of fire are assumed to be included in the Magnitude damage.”
 
+**On:** [Flame Weapons (DW)](../rules/hordes.md)
+
 Hordes Attacking, Ranged (page 360): Add the following sentence at the end of the description: “Generally, the ranged attacks of a Horde may not be Dodged—this represents the Horde’s sheer volume of firepower. At the GM’s discretion, he may choose to allow certain ranged attacks from a Horde to be Dodged as normal. For example, a Horde of Chaos Heretics may possess a single missile launcher amongst their number. Since the entire horde is not firing missiles (they are instead firing autopistols), the missile launcher does not benefit from the Horde’s abilities regarding ranged attacks, and therefore receives no bonus damage and may be Dodged normally.”
+
+**On:** [Hordes Attacking (DW)](../rules/hordes.md)
 
 Daemon Prince (page 362): Change the Trait Daemonic to Daemonic (TB 8) as per Trait description (see page 130). Add the following sentence at the end of Aura of Despair and Death section: “Cohesion Damage caused by Aura of Despair and Death does not replace the Willpower Test caused by the Daemon Prince’s Fear rating, but is in addition to it.”
 
@@ -511,6 +543,8 @@ Answer: The Fire Selector holds 3 standard size clips for the weapon it is used 
 
 **Answer:** Fate Points remove any type of Damage (other than Critical Damage), regardless of whether or not the Damage has been treated by Medicae or not.
 
+**On:** [Using Fate Points (DW)](../rules/fate-points.md)
+
 **Question:** Can a Battle-Brother bear more than one Chapter Trapping?
 
 **Answer:** No. While the GM may allow the player to swap Chapter Trappings between Missions, the character is limited to one Chapter Trapping at any given time due to the restrictions placed on the Battle-Brothers by the Deathwatch.
@@ -518,6 +552,8 @@ Answer: The Fire Selector holds 3 standard size clips for the weapon it is used 
 **Question:** How much ammunition does each Space Marine receive for each mission?
 
 **Answer:** Special Issue Ammunition must be purchased separately and the Requisition cost in Table 5-11: Special Issue Ammunition is for each individual clip. Character receive unlimited amount of standard ammunition for their standard issue weapons and their Signature Wargear weapons per Mission, and do not need to keep track of the remaining standard ammunition or its weight. At the GM’s discretion, the characters may run out of standard ammunition in situations where resupply is not available. As a general rule, the GM may opt to use the “rule of three,” meaning that each Space Marine has three reloads for each ranged weapon unless otherwise noted.
+
+**On:** [Arming (DW)](../rules/missions.md)
 
 **Question:** Can a Battle-Brother take Terminator Armour with Signature Wargear (Hero)?
 
@@ -528,6 +564,8 @@ Answer: The Fire Selector holds 3 standard size clips for the weapon it is used 
 **Question:** Does the Kill-team recover one cohesion any time a member spends a Fate Point for any reason?
 
 **Answer:** No. The Battle Brother must spend the Fate Point exculsively towards regaining the point of cohesion.
+
+**On:** [Recovering Lost Cohesion (DW)](../rules/cohesion-and-modes.md)
 
 _Source: DW Living Errata v1.1, p. 8–9_
 

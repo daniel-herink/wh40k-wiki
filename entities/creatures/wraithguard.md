@@ -3,7 +3,7 @@ title: "Wraithguard"
 slug: wraithguard
 type: creature
 created: 2026-12-24
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [rt]
 tags: [creature, eldar, line-rt]
 sources:
@@ -53,7 +53,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 #### Special rules
 
-**†Wraithcannon:** When a target is hit by a Wraithcannon, roll 2d10. This is the amount of Damage the Wraithcannon inflicts, ignoring Armour and Toughness. In addition, if the Damage result is 19-20, the target is destroyed outright, regardless of the number of wounds it possesses (Fate Points may be burned as normal). If the Damage result is 2-10, the target takes Damage and is teleported a number of metres equal to the result in a random direction (see page 248 of the ROGUE TRADER Core Rulebook). If the target is teleported into the same space as another object, move the target into the closest available space; the target then takes 1d5 additional Damage, ignoring Armour or Toughness. As long as the Wraithguard is active, the weapon never runs out of power. If removed from the user, it falls silent forever.
+**†Wraithcannon:** When a target is hit by a Wraithcannon, roll 2d10. This is the amount of Damage the Wraithcannon inflicts, ignoring Armour and Toughness. In addition, if the Damage result is 19-20, the target is destroyed outright, regardless of the number of wounds it possesses ([Fate Points](../rules/fate-points.md#using-fate-points-rt) may be burned as normal). If the Damage result is 2-10, the target takes Damage and is teleported a number of metres equal to the result in a random direction (see page 248 of the ROGUE TRADER Core Rulebook). If the target is teleported into the same space as another object, move the target into the closest available space; the target then takes 1d5 additional Damage, ignoring Armour or Toughness. As long as the Wraithguard is active, the weapon never runs out of power. If removed from the user, it falls silent forever.
 
 _Source: RT The Koronus Bestiary, p. 57_
 

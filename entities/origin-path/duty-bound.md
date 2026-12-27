@@ -3,7 +3,7 @@ title: "Duty Bound"
 slug: duty-bound
 type: origin-path
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-27
 lines: [rt]
 tags: [origin-path, lure-of-the-void, line-rt]
 sources:
@@ -19,7 +19,7 @@ Origin Path stage: [Lure of the Void](lure-of-the-void.md)
 Choose one of the following results and apply it to your character.
 
 - **Duty to the Throne:** You gain +3 Willpower and (if you meet the WP 40 prerequisite) the [Armour of Contempt](../talents/armour-of-contempt.md) Talent. You suffer a –10 penalty to Interaction Skill Tests when dealing with any source outside of the Imperium (e.g., aliens and traitors).
-- **Duty to Humanity:** You gain your choice of +3 Perception or +3 Intelligence. You suffer a –1 to your group’s beginning Profit Factor.
+- **Duty to Humanity:** You gain your choice of +3 Perception or +3 Intelligence. You suffer a –1 to your group’s beginning [Profit Factor](../rules/profit-factor-and-acquisition.md#profit-factor-rt).
 - **Duty to Your Dynasty:** You gain the [Rival](../talents/rival.md) (Rogue Trader family) Talent and suffer –3 Toughness. You gain a bonus of +1 to your group’s beginning Profit Factor.
 
 ## Background

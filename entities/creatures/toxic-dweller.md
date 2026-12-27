@@ -3,7 +3,7 @@ title: "Toxic Dweller"
 slug: toxic-dweller
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dw]
 tags: [creature, beasts-and-monsters, line-dw]
 sources:
@@ -41,7 +41,7 @@ sources:
 
 ### Special rules
 
-**Grasping Tentacles:** This creature’s suckered tentacles are designed to entrap its prey and drag them to the beast’s maw. The toxic dweller may Grapple 1d5 opponents each Round, and may do so from up to 6 metres away. It gains +10 to Grapple Tests, which is cumulative with the effects of Snare.
+**Grasping Tentacles:** This creature’s suckered tentacles are designed to entrap its prey and drag them to the beast’s maw. The toxic dweller may [Grapple](../rules/combat-actions.md#combat-actions-table-dw) 1d5 opponents each Round, and may do so from up to 6 metres away. It gains +10 to Grapple Tests, which is cumulative with the effects of Snare.
 
 _Source: DW The Emperor Protects, p. 138_
 

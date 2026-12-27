@@ -3,7 +3,7 @@ title: "Renegade Reaver"
 slug: renegade-reaver
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dw]
 tags: [creature, chaos-space-marines, line-dw]
 sources:
@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 10
 
-**Armour:** Armoured Voidsuit (All 5, Horde 5)
+**Armour:** Armoured Voidsuit (All 5, [Horde](../rules/hordes.md#hordes-dw) 5)
 
 **Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Intimidate](../skills/intimidate-skill.md) (S), [Lore: Forbidden](../skills/forbidden-lore-skill.md) (Heresy) (Int), [Speak Language](../skills/speak-language-skill.md) (Low Gothic) (Int), [Tech-Use](../skills/tech-use-skill.md) (Int)
 

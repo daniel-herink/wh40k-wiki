@@ -3,7 +3,7 @@ title: "Lady Solace"
 slug: lady-solace
 type: npc
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dh1]
 tags: [npc, heretics-and-cultists, line-dh1]
 sources:
@@ -27,7 +27,7 @@ sources:
 
 **Skills:** [Awareness](../skills/awareness-skill.md) (Per), [Charm](../skills/charm-skill.md) (Fel) +10, [Command](../skills/command-skill.md) (Fel) +10, [Common Lore](../skills/common-lore-skill.md) (Ecclesiarchy, Imperial Creed, Imperium, Underworld) (Int) +10, [Deceive](../skills/deceive-skill.md) (Fel) +20, [Disguise](../skills/disguise-skill.md) (Fel) +20, [Dodge](../skills/dodge-skill.md) (Ag), [Forbidden Lore](../skills/forbidden-lore-skill.md) (Cults, Daemonology, Heresy) (Int) +20, [Forbidden Lore](../skills/forbidden-lore-skill.md) (Inquisition, Mutants, Warp) (Int) +10, [Invocation](../skills/invocation-skill.md) (WP) +20, [Medicae](../skills/medicae-skill.md) (Int), [Psyniscience](../skills/psyniscience-skill.md) (Per) +10, [Scrutiny](../skills/scrutiny-skill.md) (Per), Secret Signs (Occult) (Int) +10, [Secret Tongue](../skills/secret-tongue-skill.md) (Malfian Dark Tongue, Pilgrims of Hayte) +20, [Speak Language](../skills/speak-language-skill.md) (High Gothic, Low Gothic) (Int) +10, [Trade](../skills/trade-skill.md) (Merchant) (Int)
 
-**Talents:** [Air of Authority](../talents/air-of-authority.md), [Corpus Conversion](../talents/corpus-conversion.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Primitive), [Pistol Training](../talents/pistol-training.md) (Las, SP), [Fearless](../talents/fearless.md), Favoured of the Warp, [Decadence](../talents/decadence.md), [Hatred](../talents/hatred.md) (Inquisition, Ecclesiarchy), [Touched by the Fates](../talents/touched-by-the-fates.md) (6 Fate Points), [Resistance](../talents/resistance.md) (Psychic), [Strong-minded](../talents/strong-minded.md), [Consumed by Spite](../talents/consumed-by-spite.md), [Sublime Arts](../talents/sublime-arts.md), [Master Sorcerer](../talents/master-sorcerer.md) (effective Psy Rating 4), [Minor Arcana](../talents/minor-arcana.md) (×3), [Major Arcana](../talents/major-arcana.md) (×5)
+**Talents:** [Air of Authority](../talents/air-of-authority.md), [Corpus Conversion](../talents/corpus-conversion.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Primitive), [Pistol Training](../talents/pistol-training.md) (Las, SP), [Fearless](../talents/fearless.md), Favoured of the Warp, [Decadence](../talents/decadence.md), [Hatred](../talents/hatred.md) (Inquisition, Ecclesiarchy), [Touched by the Fates](../talents/touched-by-the-fates.md) (6 [Fate Points](../rules/fate-points.md#using-fate-points-dh1)), [Resistance](../talents/resistance.md) (Psychic), [Strong-minded](../talents/strong-minded.md), [Consumed by Spite](../talents/consumed-by-spite.md), [Sublime Arts](../talents/sublime-arts.md), [Master Sorcerer](../talents/master-sorcerer.md) (effective Psy Rating 4), [Minor Arcana](../talents/minor-arcana.md) (×3), [Major Arcana](../talents/major-arcana.md) (×5)
 
 **Traits:** Immunity (Aging, Poisons, Disease), [Regeneration](../traits/regeneration.md), [Unnatural Willpower](../traits/unnatural-characteristic.md) (×2)
 

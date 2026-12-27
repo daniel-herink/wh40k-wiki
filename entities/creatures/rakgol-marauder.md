@@ -3,7 +3,7 @@ title: "Rak\u2019Gol Marauder"
 slug: rakgol-marauder
 type: creature
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [rt]
 tags: [creature, rakgol, line-rt]
 sources:
@@ -50,7 +50,7 @@ sources:
 
 **Hunting Frenzy:** Rak’Gol tend to go into a frenzied berserker rage once combat begins. Treat this as the Frenzy Talent, except that the Rak’Gol may enter it immediately, as a Free Action.
 
-**Rak’Gol Razor Gun:** Razor guns fire barbed slugs that augur their way through flesh and other soft tissue. Roughly 1 in 3 Marauders are typically equipped with them, although some are equipped with a Rak’Gol equivalent of a heavy stubber. Anyone who takes five or more damage from this weapon after Armour and Toughness suffers the Blood Loss Critical effect.
+**Rak’Gol Razor Gun:** Razor guns fire barbed slugs that augur their way through flesh and other soft tissue. Roughly 1 in 3 Marauders are typically equipped with them, although some are equipped with a Rak’Gol equivalent of a heavy stubber. Anyone who takes five or more damage from this weapon after Armour and Toughness suffers the [Blood Loss](../rules/injury-and-healing.md#blood-loss-rt) Critical effect.
 
 _Source: RT Edge of the Abyss, p. 74_
 
