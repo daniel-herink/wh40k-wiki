@@ -37,8 +37,8 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| [Hand cannon](../weapons/hand-cannon.md) | 35m | S/–/– | 1d10+4 I | 2 | 5 | 2Full | — |
-| [combat shotgun](../weapons/combat-shotgun.md) | 30m | S/3/– | 1d10+4 I | 0 | 18 | 2Full | — |
+| [Hand cannon](../weapons/hand-cannon.md) | 35m | S/–/– | 1d10+4 I | 2 | 5 | 2 Full | — |
+| [combat shotgun](../weapons/combat-shotgun.md) | 30m | S/3/– | 1d10+4 I | 0 | 18 | 2 Full | — |
 | [shock maul](../weapons/shock-maul.md) | — | — | 1d10+3 I | — | — | — | [Shocking](../qualities/shocking-quality.md) |
 | frag grenade | — | — | — | — | — | — | — |
 | blind grenade | — | — | — | — | — | — | — |

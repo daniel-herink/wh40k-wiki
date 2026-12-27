@@ -32,10 +32,10 @@ sources:
 
 **Gear:** Elder-Tactician uniform, bolt pistol clip
 
-| Weapon | Range | RoF | Damage | Pen | Special |
-|---|---|---|---|---|---|
-| [Bolt pistol](../weapons/bolt-pistol.md) | 30m | S/2/– | 1d10+5 I | — | pen 4, clip 8, reload full, [Tearing](../qualities/tearing-quality.md) |
-| [Chainsword](../weapons/chainsword.md) | — | — | 1d10+4 R | — | pen 2, [Tearing](../qualities/tearing-quality.md), [Balanced](../qualities/balanced-quality.md) |
+| Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
+|---|---|---|---|---|---|---|---|
+| [Bolt pistol](../weapons/bolt-pistol.md) | 30m | S/2/– | 1d10+5 I | 4 | 8 | Full | [Tearing](../qualities/tearing-quality.md) |
+| [Chainsword](../weapons/chainsword.md) | — | — | 1d10+4 R | 2 | — | — | [Tearing](../qualities/tearing-quality.md), [Balanced](../qualities/balanced-quality.md) |
 
 _Source: RT Lure of the Expanse, p. 127_
 

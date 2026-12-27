@@ -52,9 +52,9 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Weapons:** 2 best-craftsmanship hellpistols
 
-| Weapon | Range | RoF | Damage | Pen | Special |
-|---|---|---|---|---|---|
-| best-craftsmanship hellpistols | 35m | S/2/– | — | — | 1d10+6* E, pen 7, clip 40, reload 2 full |
+| Weapon | Range | RoF | Damage | Pen | Clip | Reload |
+|---|---|---|---|---|---|---|
+| best-craftsmanship hellpistols | 35m | S/2/– | 1d10+6* E | 7 | 40 | 2 Full |
 
 _Source: RT Lure of the Expanse, p. 125_
 

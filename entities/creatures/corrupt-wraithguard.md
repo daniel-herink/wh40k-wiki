@@ -3,7 +3,7 @@ title: "Corrupt Wraithguard"
 slug: corrupt-wraithguard
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [rt]
 tags: [creature, eldar, line-rt]
 sources:
@@ -30,10 +30,10 @@ sources:
 
 **Armour:** Wraithbone Plating (All 5, total 10 with Machine Trait)
 
-| Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
-|---|---|---|---|---|---|---|---|
-| [Wraithcannon](../weapons/wraithcannon.md) | 50m | S/–/– | — | Special | Special | Special | Dam Special |
-| Fist | — | — | 1d10+10 I | — | — | — | — |
+| Weapon | Range | RoF | Damage | Pen | Clip | Reload |
+|---|---|---|---|---|---|---|
+| [Wraithcannon](../weapons/wraithcannon.md) | 50m | S/–/– | Special | Special | Special | Special |
+| Fist | — | — | 1d10+10 I | — | — | — |
 
 _Source: RT Warpstorm 3: Fallen Suns, p. 66_
 

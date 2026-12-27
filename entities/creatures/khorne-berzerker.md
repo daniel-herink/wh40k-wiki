@@ -39,12 +39,12 @@ sources:
 
 **Weapons:** Astartes Chainsword or Berzerker Axe, Astartes Bolt Pistol or Astartes Plasma Pistol
 
-| Weapon | Range | RoF | Damage | Pen | Reload | Special |
-|---|---|---|---|---|---|---|
-| [Astartes Chainsword](../weapons/astartes-chainsword.md) | — | — | 1d10+14 R | 4 | — | [Balanced](../qualities/balanced-quality.md), [Tearing](../qualities/tearing-quality.md) |
-| Berzerker Axe | — | — | 1d10+18 R | 4 | — | [Tearing](../qualities/tearing-quality.md) |
-| [Astartes Bolt Pistol](../weapons/astartes-bolt-pistol.md) | 30m | S/3/– | 2d10+5 X | 5 | Full | Clip12, [Tearing](../qualities/tearing-quality.md) |
-| [Astartes Plasma Pistol](../weapons/astartes-plasma-pistol.md) | 30m | S/2/– | 2d10+6 E | 6 | 3Full | Clip10, [Overheat](../qualities/overheats-quality.md) |
+| Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
+|---|---|---|---|---|---|---|---|
+| [Astartes Chainsword](../weapons/astartes-chainsword.md) | — | — | 1d10+14 R | 4 | — | — | [Balanced](../qualities/balanced-quality.md), [Tearing](../qualities/tearing-quality.md) |
+| Berzerker Axe | — | — | 1d10+18 R | 4 | — | — | [Tearing](../qualities/tearing-quality.md) |
+| [Astartes Bolt Pistol](../weapons/astartes-bolt-pistol.md) | 30m | S/3/– | 2d10+5 X | 5 | 12 | Full | [Tearing](../qualities/tearing-quality.md) |
+| [Astartes Plasma Pistol](../weapons/astartes-plasma-pistol.md) | 30m | S/2/– | 2d10+6 E | 6 | 10 | 3 Full | [Overheat](../qualities/overheats-quality.md) |
 
 _Source: DW Mark of the Xenos, p. 116_
 

@@ -3,7 +3,7 @@ title: "Free Trader Captain"
 slug: free-trader-captain
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [rt]
 tags: [creature, people-of-the-imperium, line-rt]
 sources:
@@ -34,7 +34,7 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload |
 |---|---|---|---|---|---|---|---|
-| [Hellpistol](../weapons/hellpistol.md) | Pistol | 30m | S/2/– | 1d10+4 E | 7 | 20 | 2Full |
+| [Hellpistol](../weapons/hellpistol.md) | Pistol | 30m | S/2/– | 1d10+4 E | 7 | 20 | 2 Full |
 
 _Source: RT Core Rulebook, p. 372_
 

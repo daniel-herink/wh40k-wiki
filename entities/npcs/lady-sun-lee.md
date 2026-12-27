@@ -39,10 +39,10 @@ sources:
 
 **Weapons:** 1 concealed las gauntlet built into the power armour, best-craftsmanship archeotech power sword
 
-| Weapon | Range | RoF | Damage | Pen | Special |
-|---|---|---|---|---|---|
-| concealed las gauntlet built into the power armour | 50m | S/4/– | 1d10+4 E | — | pen 1, clip 20, reload full, [reliable](../qualities/reliable-quality.md) |
-| best-craftsmanship archeotech power sword | — | — | — | — | 1d10+9* E, pen 10, [power field](../qualities/power-field-quality.md), [balanced](../qualities/balanced-quality.md) |
+| Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
+|---|---|---|---|---|---|---|---|
+| concealed las gauntlet built into the power armour | 50m | S/4/– | 1d10+4 E | 1 | 20 | Full | [reliable](../qualities/reliable-quality.md) |
+| best-craftsmanship archeotech power sword | — | — | 1d10+9* E | 10 | — | — | [power field](../qualities/power-field-quality.md), [balanced](../qualities/balanced-quality.md) |
 
 _Source: RT Lure of the Expanse, p. 125_
 

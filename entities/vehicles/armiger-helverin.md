@@ -33,7 +33,7 @@ _Fan-made material._
 
 The rules of every Knight stand under [General rules](knight-frame-patterns.md#general-rules).
 
-**Rules of the Armiger Knight Frame:** Walker, [Enhanced Auspex Arrays](knight-frame-patterns.md#enhanced-auspex-arrays), [Reinforced Hull](knight-frame-patterns.md#reinforced-hull)
+**Rules of the Armiger Knight Frame:** Walker, [Enhanced Auspex Arrays](knight-frame-patterns.md#enhanced-auspex-arrays), [Reinforced Hull](knight-frame-patterns.md#reinforced-hull), [Ion Buckler](armiger-knight-frame.md#special-rules), [Longstride](armiger-knight-frame.md#special-rules)
 
 ## Description
 

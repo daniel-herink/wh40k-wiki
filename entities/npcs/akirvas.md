@@ -36,7 +36,7 @@ sources:
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
 | Mono blade | — | — | 1d10+3 R | 2 | — | — | [Balanced](../qualities/balanced-quality.md) |
-| [destructor](../weapons/destructor.md) | 10m | S/–/– | 1d10+4 E | 1d10 | 1 | 3Full | [Flame](../qualities/flame-quality.md), Toxic (see Corsair Weapons on page 89 |
+| [destructor](../weapons/destructor.md) | 10m | S/–/– | 1d10+4 E | 1d10 | 1 | 3 Full | [Flame](../qualities/flame-quality.md), Toxic (see Corsair Weapons on page 89 |
 
 _Source: DH1 Purge the Unclean, p. 88_
 

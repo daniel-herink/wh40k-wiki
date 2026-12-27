@@ -36,12 +36,12 @@ sources:
 
 **Threat Rating:** Master
 
-| Weapon | RoF | Damage | Pen | Clip | Reload | Special |
-|---|---|---|---|---|---|---|
-| [Scything Talons](../weapons/scything-talons.md) | — | 1d10+20 R | 3 | — | — | — |
-| Twin-Linked Stranglethorn Cannons | S/–/– | 2d10+10 I | 3 | — | — | Heavy: 80m, [Blast](../qualities/blast-quality.md) (10), Deadly Snare, [Devastating](../qualities/devastating-quality.md) (2), [Living Ammunition](../qualities/living-ammunition-quality.md), [Tearing](../qualities/tearing-quality.md) |
-| Stinger Salvo | — | — | — | — | — | — |
-| Spore Mine Cysts | — | — | — | — | — | — |
+| Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
+|---|---|---|---|---|---|---|---|---|
+| [Scything Talons](../weapons/scything-talons.md) | — | — | — | 1d10+20 R | 3 | — | — | — |
+| Twin-Linked Stranglethorn Cannons | Heavy | 80m | S/–/– | 2d10+10 I | 3 | — | — | [Blast](../qualities/blast-quality.md) (10), Deadly Snare, [Devastating](../qualities/devastating-quality.md) (2), [Living Ammunition](../qualities/living-ammunition-quality.md), [Tearing](../qualities/tearing-quality.md) |
+| Stinger Salvo | — | — | — | — | — | — | — | — |
+| Spore Mine Cysts | — | — | — | — | — | — | — | — |
 
 ### Special rules
 

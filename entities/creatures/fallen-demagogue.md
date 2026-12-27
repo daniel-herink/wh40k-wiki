@@ -42,7 +42,7 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| Xenos Altered Pistol | Pistol | 30m | S/3/– | 1d10+5 E | 4 | 20 | 2Full | — |
+| Xenos Altered Pistol | Pistol | 30m | S/3/– | 1d10+5 E | 4 | 20 | 2 Full | — |
 | Barbed Neural Whip | — | — | — | 1d10+5 | 4 | — | — | [Flexible](../qualities/flexible-quality.md), [Shocking](../qualities/shocking-quality.md), [Tearing](../qualities/tearing-quality.md) |
 
 ### Special rules

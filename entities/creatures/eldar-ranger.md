@@ -52,7 +52,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
 | [Ranger long rifle](../weapons/ranger-long-rifle.md) | 200m | S/–/– | 1d10+3 E | 2 | 40 | Full | [Accurate](../qualities/accurate-quality.md), [Reliable](../qualities/reliable-quality.md) |
-| [Shuriken pistol](../weapons/shuriken-pistol.md) | 20m | S/3/5 | 1d10+2 | 4 | 40 | 2Full | — |
+| [Shuriken pistol](../weapons/shuriken-pistol.md) | 20m | S/3/5 | 1d10+2 | 4 | 40 | 2 Full | — |
 | best quality mono–knife | — | — | 1d5+4 R | 2 | — | — | — |
 
 _Includes Strength Bonus._

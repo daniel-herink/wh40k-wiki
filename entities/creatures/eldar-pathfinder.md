@@ -46,11 +46,11 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Gear:** Cameleoline cloak, 2 clips long rifle ammunition, 2 clips shuriken ammunition, xenos–craft magnoculars, waystone gem
 
-| Weapon | Range | RoF | Damage | Pen | Special |
-|---|---|---|---|---|---|
-| [Ranger long rifle](../weapons/ranger-long-rifle.md) | 200m | S/–/– | 1d10+3 E | — | pen 2, clip 40, reload full, [accurate](../qualities/accurate-quality.md), [reliable](../qualities/reliable-quality.md) |
-| [Shuriken pistol](../weapons/shuriken-pistol.md) | 20m | S/3/5 | 1d10+2 | — | pen 4, clip 40, reload 2 full |
-| best craftsmanship mono–knife | — | — | 1d5+4 R | — | pen 2 |
+| Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
+|---|---|---|---|---|---|---|---|
+| [Ranger long rifle](../weapons/ranger-long-rifle.md) | 200m | S/–/– | 1d10+3 E | 2 | 40 | Full | [accurate](../qualities/accurate-quality.md), [reliable](../qualities/reliable-quality.md) |
+| [Shuriken pistol](../weapons/shuriken-pistol.md) | 20m | S/3/5 | 1d10+2 | 4 | 40 | 2 Full | — |
+| best craftsmanship mono–knife | — | — | 1d5+4 R | 2 | — | — | — |
 
 #### Special rules
 

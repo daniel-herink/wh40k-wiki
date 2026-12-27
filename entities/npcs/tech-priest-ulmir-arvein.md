@@ -38,10 +38,10 @@ sources:
 
 **Gear:** Adeptus Mechanicus robes, combi-tool, dataslate, sacred unguents
 
-| Weapon | Class | Range | RoF | Damage | Pen | Clip | Special |
-|---|---|---|---|---|---|---|---|
-| [Inferno pistol](../weapons/inferno-pistol.md) | Pistol | 10m | S/–/– | 2d10+8 E | 13 | 3 | Full |
-| [power axe](../weapons/power-axe.md) | Melee | — | — | 1d10+10 E | 7 | — | [Power Field](../qualities/power-field-quality.md), [Unbalanced](../qualities/unbalanced-quality.md) |
+| Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
+|---|---|---|---|---|---|---|---|---|
+| [Inferno pistol](../weapons/inferno-pistol.md) | Pistol | 10m | S/–/– | 2d10+8 E | 13 | 3 | Full | — |
+| [power axe](../weapons/power-axe.md) | Melee | — | — | 1d10+10 E | 7 | — | — | [Power Field](../qualities/power-field-quality.md), [Unbalanced](../qualities/unbalanced-quality.md) |
 
 _Source: RT Stars of Inequity, p. 129_
 

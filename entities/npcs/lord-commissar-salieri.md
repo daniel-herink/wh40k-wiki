@@ -40,7 +40,7 @@ sources:
 
 | Weapon | Class | Range | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| Good Craftsmanship [bolt pistol](../weapons/bolt-pistol.md) | — | 30m | 1d10+5 X | 4 | 8 | Full | Ranged, [Reliable](../qualities/reliable-quality.md), [Tearing](../qualities/tearing-quality.md) |
+| Good Craftsmanship [bolt pistol](../weapons/bolt-pistol.md) | Ranged | 30m | 1d10+5 X | 4 | 8 | Full | [Reliable](../qualities/reliable-quality.md), [Tearing](../qualities/tearing-quality.md) |
 | Good Craftsmanship power sword | Melee | — | 1d10+8 E | 5 | — | — | [Balanced](../qualities/balanced-quality.md), [Power Field](../qualities/power-field-quality.md) |
 
 _Source: OW Final Testament, p. 137_

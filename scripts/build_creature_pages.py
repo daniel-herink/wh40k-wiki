@@ -676,6 +676,30 @@ def split_top(text, seps=","):
     return [x.strip() for x in out + [cur] if x.strip()]
 
 
+DICE = r"\d*d\d+(?: ?[+–-] ?\d+)?\*?"
+LOOSE = [("pen", r"pen(?:etration)?[: ]*(\d+|special|[–—-])"), ("clip", r"(?:clip|shots)[: ]*(\d+|special|unlimited|[–—-])"), ("rld", r"(?:reload|rld)[: -]*((?:\d+ ?)?(?:full|half)|special|[–—-])|((?:\d+ ?)?(?:full|half))"),
+         ("class", r"(ranged|melee|basic|pistol|heavy|thrown)"), ("range", r"(\d+ ?m)"), ("dam", rf"(?:(?:dam(?:age)?|dmg|damgae)[: ]*)?({DICE}(?: ?\[?[RIEX]\]?)?)|({DICE} [RIEX] ?\+ ?\d+)|(?:dam(?:age)?|dmg) (special|[–—-])")]
+
+
+def loose_cells(x, c):
+    """Numbers in a less usual form ("clip 8", "Clip12", "25 m", "Full", "1d10+4: Pen 0") go into the cells that are still free -> what is left for Special."""
+    if m := re.fullmatch(rf"(?i)((?:damgae: )?{DICE}(?: [RIEX])?|heavy|basic): (pen \d+|\d+m|primitive)", x) or re.fullmatch(rf"({DICE}) (Primitive|Power Field)", x):
+        return loose_cells(m[1], c) + loose_cells(m[2], c)
+    for k, rx in LOOSE:
+        if (m := re.fullmatch(rf"(?i){rx}", x)) and not c[k]:
+            v = next(y for y in m.groups() if y)
+            if k in ("rld", "class") or v.lower() in ("special", "unlimited"):
+                v = re.sub(r"(?<=\d)(?=[FH])", " ", re.sub(r"[a-z]+", lambda w: w[0].capitalize(), v.lower()))
+            elif k == "range":
+                v = v.replace(" ", "").lower()
+            elif k == "dam":
+                v = re.sub(r"^(\S+) ([RIEX]) ?\+ ?(\d+)$", r"\1+\3 \2", v)
+                v = re.sub(r" ?([+–-]) ?(?=\d)", lambda s: s[1].replace("-", "–"), re.sub(r"[\[\]]", "", v))
+            c[k] = "—" if v in ("–", "-") else v
+            return []
+    return [x]
+
+
 def weapon_cells(name, inside):
     """"Slugga", "20m; S/3/-; 1d10+4 I; Pen 0; ..." -> cells of the table."""
     c = dict.fromkeys(("class", "range", "rof", "dam", "pen", "clip", "rld"), "")
@@ -704,11 +728,12 @@ def weapon_cells(name, inside):
         elif re.fullmatch(r"Basic|Pistol|Heavy|Melee|Thrown|Exotic Melee|Melee/Thrown|Melee or Thrown|Mounted|Vehicle", x):
             k, v = "class", x
         else:
-            special.append(x)
+            special += loose_cells(x, c)
             continue
         if c[k]:
             raise SystemExit(f"weapon {name}: {k} twice in {inside!r}")
         c[k] = "—" if v == "–" else v
+    c["rld"] = re.sub(r"(?<=\d)(?=[FH](?:ull|alf)$)", " ", c["rld"])
     return [name.rstrip(":"), *c.values(), ", ".join(special)]
 
 
@@ -962,7 +987,7 @@ def main() -> int:
             f["Weapons"] = ""
         w = weapon_choice(f["Weapons"], weapon_link) if f.get("Weapons") else []
         have = re.sub(r"[^a-z0-9]", "", re.sub(r"\]\([^)]*\)", "]", " ".join(w)).lower())
-        for t in re.findall(r"[A-Za-z0-9]+", f.get("Weapons", "")):
+        for t in re.findall(r"[A-Za-z0-9]+", re.sub(r"(?i)\b(?:pen|clip|reload|rld|damgae|dmg)(?=[\d:\W])[: -]*|(?<=\d) (?=m\b)", " ", re.sub(r"(?i)\b(pen|clip|reload|rld)(?=\d)|(?<=\d) (?=m\b)", lambda m: m[0] + " " if m[0].strip() else "", f.get("Weapons", "")))):
             if t.lower() not in have and t not in ("Reload", "Rld", "Clip", "Shots", "Damage", "Range") and not (t in ("Ranged", "Melee", "and", "or", "High", "Low", "Setting") and modes(f["Weapons"]) != f["Weapons"]) and not (t == "or" and re.search(r"d\d[^()]* or \d+m; ", f["Weapons"])):
                 raise SystemExit(f"{where}: lost from the weapons: {t!r}")
         out += w

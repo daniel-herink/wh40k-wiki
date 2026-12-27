@@ -34,7 +34,7 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| [Splinter rifle](../weapons/splinter-rifle.md) | 80m | S/3/10 | 1d10+1 R | 3 | 200 | 2Full | Hail of Splinters |
+| [Splinter rifle](../weapons/splinter-rifle.md) | 80m | S/3/10 | 1d10+1 R | 3 | 200 | 2 Full | Hail of Splinters |
 | mono blade | — | — | 1d10+3 R | 2 | — | — | [Balanced](../qualities/balanced-quality.md) |
 
 _Source: DH1 Purge the Unclean, p. 89_

@@ -3,7 +3,7 @@ title: "Ulthyr Ellarion"
 slug: ulthyr-ellarion
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dh1]
 tags: [npc, eldar, line-dh1]
 sources:
@@ -40,7 +40,7 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload |
 |---|---|---|---|---|---|---|
-| Ornate best-quality [shuriken pistol](../weapons/shuriken-pistol.md) | 20m | S/3/5 | 1d10+2 | 4 | 40 | 2Full |
+| Ornate best-quality [shuriken pistol](../weapons/shuriken-pistol.md) | 20m | S/3/5 | 1d10+2 | 4 | 40 | 2 Full |
 | xeno–craft best quality [powersword](../weapons/eldar-power-sword.md) | — | — | 1d10+9 R | 6 | — | — |
 
 _Includes Strength Bonus._

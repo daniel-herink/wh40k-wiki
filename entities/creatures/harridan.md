@@ -35,10 +35,10 @@ sources:
 
 **Threat Rating:** Master
 
-| Weapon | RoF | Damage | Pen | Clip | Reload | Special |
-|---|---|---|---|---|---|---|
-| [Scything Talons](../weapons/scything-talons.md) | — | 1d10+20 R | 3 | — | — | — |
-| Twin-Linked Biocannons | S/–/– | 4d10+6 X | 6 | — | — | Heavy: 200m, [Blast](../qualities/blast-quality.md) (4), [Devastating](../qualities/devastating-quality.md) (3), [Felling](../qualities/felling-quality.md) (2), [Toxic](../qualities/toxic-quality.md) |
+| Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
+|---|---|---|---|---|---|---|---|---|
+| [Scything Talons](../weapons/scything-talons.md) | — | — | — | 1d10+20 R | 3 | — | — | — |
+| Twin-Linked Biocannons | Heavy | 200m | S/–/– | 4d10+6 X | 6 | — | — | [Blast](../qualities/blast-quality.md) (4), [Devastating](../qualities/devastating-quality.md) (3), [Felling](../qualities/felling-quality.md) (2), [Toxic](../qualities/toxic-quality.md) |
 
 ### Special rules
 

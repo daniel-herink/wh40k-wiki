@@ -34,9 +34,9 @@ sources:
 
 **Gear:** Bandolier holding four reloads for Naval Pistol, utility grade cybernetics
 
-| Weapon | Class | Range | RoF | Damage | Pen | Clip | Special |
-|---|---|---|---|---|---|---|---|
-| Pair of Naval Pistols | Pistol | 20m | S/3/– | 1d10+4 I | 0 | 6 | Full, [Tearing](../qualities/tearing-quality.md) |
+| Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
+|---|---|---|---|---|---|---|---|---|
+| Pair of Naval Pistols | Pistol | 20m | S/3/– | 1d10+4 I | 0 | 6 | Full | [Tearing](../qualities/tearing-quality.md) |
 
 _Source: DW Ark of Lost Souls, p. 142_
 

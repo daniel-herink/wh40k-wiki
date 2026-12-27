@@ -33,7 +33,7 @@ _Fan-made material._
 
 The rules of every Knight stand under [General rules](knight-frame-patterns.md#general-rules).
 
-**Rules of the Moirax Knight Frame:** Walker, [Enhanced Auspex Arrays](knight-frame-patterns.md#enhanced-auspex-arrays), [Reinforced Hull](knight-frame-patterns.md#reinforced-hull)
+**Rules of the Moirax Knight Frame:** Walker, [Enhanced Auspex Arrays](knight-frame-patterns.md#enhanced-auspex-arrays), [Reinforced Hull](knight-frame-patterns.md#reinforced-hull), [Ionic Flare Buckler](moirax-knight-frame.md#special-rules), [Moirax Rad-Furnace](moirax-knight-frame.md#special-rules), [Occular Augmentics](moirax-knight-frame.md#special-rules), [Greuso Protocol](moirax-knight-frame.md#special-rules), [Construct Shield](moirax-knight-frame.md#special-rules)
 
 ## Description
 

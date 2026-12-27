@@ -37,10 +37,10 @@ sources:
 
 **Gear:** 1 spare hydrogen flask
 
-| Weapon | Range | RoF | Damage | Pen | Special |
-|---|---|---|---|---|---|
-| Gold-plated best-craftsmanship [plasma pistol](../weapons/plasma-pistol.md) | 30m | S/2/– | 1d10+6 E | — | pen 6, clip 10, reload 3 full |
-| [chainsword](../weapons/chainsword.md) | — | — | — | — | 1d10+9* R, pen 2, [balanced](../qualities/balanced-quality.md), [tearing](../qualities/tearing-quality.md) |
+| Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
+|---|---|---|---|---|---|---|---|
+| Gold-plated best-craftsmanship [plasma pistol](../weapons/plasma-pistol.md) | 30m | S/2/– | 1d10+6 E | 6 | 10 | 3 Full | — |
+| [chainsword](../weapons/chainsword.md) | — | — | 1d10+9* R | 2 | — | — | [balanced](../qualities/balanced-quality.md), [tearing](../qualities/tearing-quality.md) |
 
 _Source: RT Lure of the Expanse, p. 124_
 

@@ -103,3 +103,6 @@ Goal: extract everything usable: weapons and armour (priority 1), then talents/t
 - Vehicle upgrades (user, 2026-12-26): one list page, entities/gear/vehicle-upgrades.md, 13 from Shield of Humanity and 8 fan-made from The Fringe is Yours. Upgrades that share a name with another item carry "(Vehicle)".
 - Creatures that also have a vehicle profile (user, 2026-12-26): creature numbers stay in entities/creatures/, vehicle numbers get a page in entities/vehicles/, each with a "See also" link to the other. Named and newly-created versions are sections of the vehicle page.
 - Knight pages (user, 2026-12-26): every frame and pattern links to the general rules on knight-frame-patterns.md, and to each rule its frame has.
+- Shared Knight rules (user, 2026-12-26): a rule printed with one pattern and only named by others (Ionic Flare Shield, Blessed Autosimulacra, Overtaxed Reactor, all from the Knight Magaera) stands under "Shared rules" on knight-frame-patterns.md with the patterns that use it; the patterns link there. Found by shared_rules() in build_vehicle_pages.py. The Knight Lancer leaves out the Ion Shield, as its text says.
+- Weapon numbers in unusual forms ("clip 8", "Clip12", "25 m", "1d10+4: Pen 0") are read by loose_cells() in build_creature_pages.py.
+- build_creature_pages.py alone takes about 5 minutes: run it from the terminal.

@@ -39,7 +39,7 @@ sources:
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
 | Æther blade | — | — | 1d5+2 E | 0 | — | — | Special |
-| xenos Light-pistol | 30m | S/–/– | 1d10+5 E | 0 | 30 | — | Full, [Reliable](../qualities/reliable-quality.md), [Accurate](../qualities/accurate-quality.md) |
+| xenos Light-pistol | 30m | S/–/– | 1d10+5 E | 0 | 30 | Full | [Reliable](../qualities/reliable-quality.md), [Accurate](../qualities/accurate-quality.md) |
 | xenos Light-rifle | 60m | S/–/– | 1d10+6 E | 3 | 15 | Full | [Reliable](../qualities/reliable-quality.md), [Accurate](../qualities/accurate-quality.md) |
 | concealed mono-blade | — | — | 1d5+4 R | 2 | — | — | — |
 

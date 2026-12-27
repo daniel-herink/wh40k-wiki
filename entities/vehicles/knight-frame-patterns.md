@@ -85,3 +85,31 @@ The Knight is so heavily armored, with plenty of redundant systems, that convent
 A protective force shield that can provide excellent protection to a Knight, the Ion Shield can be redirected with a simple thought. The Ion Shield provides a PR 50 Defensive Field that does not overload in normal conditions. As a Reaction, the pilot may declare he is moving his shield to protect a specific facing - front, left, right, or rear. The Ion Shield’s PR only affects that facing, and remains on that facing until redirected otherwise. Note that before entering battle, a pilot may freely declare his shield’s facing – he does not need to keep it off until danger is apparent.
 
 _Source: RT The Fringe is Yours, p. 86–87_
+
+## Shared rules
+
+Printed with one pattern and named by others.
+
+### Ionic Flare Shield
+
+The Ionic Flare shield acts as a normal Ion Shield. However, enemy ranged attacks against the shield’s aligned facing roll one less damage die for damage. Enemy ranged attacks with the [Blast](../qualities/blast-quality.md) or [Spray](../qualities/spray-quality.md) quality are reduced by a further damage die. For example, a Lascannon shot against an Ionic Flare Shield would be reduced from 5d10+10 Pen 10 to 4d10+10 Pen 10. This has no effect on attacks made in melee, point blank explosives such as melta bombs, Haywire attacks, or extremely powerful destroyer weapons such as the Volcano Cannon.
+
+**Used by:** [Knight Magaera](knight-magaera.md), [Knight Styrix](knight-styrix.md), [Knight Atrapos](knight-atrapos.md)
+
+_Source: RT The Fringe is Yours, p. 91, under Knight Magaera_
+
+### Blessed Autosimulacra
+
+At the end of the character’s turn, roll a 1d10. On a 9+, the character’s Knight recovers a number of lost structural integrity equal to the character’s unmodified Intelligence bonus.
+
+**Used by:** [Knight Magaera](knight-magaera.md), [Knight Styrix](knight-styrix.md), [Knight Atrapos](knight-atrapos.md)
+
+_Source: RT The Fringe is Yours, p. 91, under Knight Magaera_
+
+### Overtaxed Reactor
+
+If the Knight is destroyed, it automatically suffers an Apocalyptic Explosion at the maximum range result. Damage is rolled as normal.
+
+**Used by:** [Knight Magaera](knight-magaera.md), [Knight Styrix](knight-styrix.md)
+
+_Source: RT The Fringe is Yours, p. 91, under Knight Magaera_

@@ -34,7 +34,7 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Bloodstained Fists | — | — | 1d10 +3 I: Primitive |
+| Bloodstained Fists | 1d10+3 I | — | [Primitive](../qualities/primitive-quality.md) |
 
 ### Special rules
 

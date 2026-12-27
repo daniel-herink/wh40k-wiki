@@ -3,7 +3,7 @@ title: "Maw-fluke"
 slug: maw-fluke
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dh1]
 tags: [creature, beasts-and-monsters, line-dh1]
 sources:
@@ -35,9 +35,9 @@ sources:
 
 **Threat Rating:** Xenos Minoris
 
-| Weapon | Damage | Pen | Special |
-|---|---|---|---|
-| Toothy maw and mandibles | — | — | 1d10+2 R: Pen 4 |
+| Weapon | Damage | Pen |
+|---|---|---|
+| Toothy maw and mandibles | 1d10+2 R | 4 |
 
 _Includes Strength Bonus._
 

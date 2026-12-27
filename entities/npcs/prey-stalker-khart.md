@@ -35,7 +35,7 @@ sources:
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
 | Master-Crafted Syal hunting monoblades | 1d10+20 R | 3 | [Balanced](../qualities/balanced-quality.md) |
-| Kroot beak | 1d5+12 R | — | Pen5 |
+| Kroot beak | 1d5+12 R | 5 | — |
 
 _Source: DW Rising Tempest, p. 120_
 

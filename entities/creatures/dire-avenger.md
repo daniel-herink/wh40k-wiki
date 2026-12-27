@@ -52,7 +52,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
 | [Avenger Shuriken Catapult](../weapons/avenger-shuriken-catapult.md) | 80m | S/3/10 | 1d10+4 R | 4 | 30 | Full | [Reliable](../qualities/reliable-quality.md), [Tearing](../qualities/tearing-quality.md) |
-| [Shuriken Pistol](../weapons/shuriken-pistol.md) | 20m | S/3/5 | 1d10+2 | 4 | 40 | 2Full | — |
+| [Shuriken Pistol](../weapons/shuriken-pistol.md) | 20m | S/3/5 | 1d10+2 | 4 | 40 | 2 Full | — |
 | best quality mono–knife | — | — | 1d5+4 R | 2 | — | — | — |
 
 _Includes Strength Bonus._

@@ -36,11 +36,7 @@ The rules of every Knight stand under [General rules](knight-frame-patterns.md#g
 
 **Rules of the Questoris Knight Frame:** [Super-heavy Walker](knight-frame-patterns.md#super-heavy-walker), [Enhanced Auspex Arrays](knight-frame-patterns.md#enhanced-auspex-arrays), [Reinforced Hull](knight-frame-patterns.md#reinforced-hull), [Fear](knight-frame-patterns.md#fear), [Strikedown](knight-frame-patterns.md#strikedown), [Invincible Behemoth](knight-frame-patterns.md#invincible-behemoth), [Ion Shield](knight-frame-patterns.md#ion-shield)
 
-**Ionic Flare Shield:** The Ionic Flare shield acts as a normal Ion Shield. However, enemy ranged attacks against the shield’s aligned facing roll one less damage die for damage. Enemy ranged attacks with the [Blast](../qualities/blast-quality.md) or [Spray](../qualities/spray-quality.md) quality are reduced by a further damage die. For example, a Lascannon shot against an Ionic Flare Shield would be reduced from 5d10+10 Pen 10 to 4d10+10 Pen 10. This has no effect on attacks made in melee, point blank explosives such as melta bombs, Haywire attacks, or extremely powerful destroyer weapons such as the Volcano Cannon.
-
-**Blessed Autosimulacra:** At the end of the character’s turn, roll a 1d10. On a 9+, the character’s Knight recovers a number of lost structural integrity equal to the character’s unmodified Intelligence bonus.
-
-**Overtaxed Reactor:** If the Knight is destroyed, it automatically suffers an Apocalyptic Explosion at the maximum range result. Damage is rolled as normal.
+**Shared rules:** [Ionic Flare Shield](knight-frame-patterns.md#ionic-flare-shield), [Blessed Autosimulacra](knight-frame-patterns.md#blessed-autosimulacra), [Overtaxed Reactor](knight-frame-patterns.md#overtaxed-reactor)
 
 ## Description
 

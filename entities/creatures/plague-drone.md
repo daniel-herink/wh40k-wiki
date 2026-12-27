@@ -50,10 +50,10 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Threat Rating:** Elite
 
-| Weapon | Range | RoF | Damage | Pen | Special |
-|---|---|---|---|---|---|
-| [Plague Sword](../weapons/plague-sword.md) | — | — | 1d10+11 R | 4 | [Balanced](../qualities/balanced-quality.md), [Toxic](../qualities/toxic-quality.md) [4] |
-| Pestilent Proboscis | 30m | S/–/– | 1d10+4 I | 2 | Ranged, Pestilent Slime, [Toxic](../qualities/toxic-quality.md) [4] |
+| Weapon | Class | Range | RoF | Damage | Pen | Special |
+|---|---|---|---|---|---|---|
+| [Plague Sword](../weapons/plague-sword.md) | — | — | — | 1d10+11 R | 4 | [Balanced](../qualities/balanced-quality.md), [Toxic](../qualities/toxic-quality.md) [4] |
+| Pestilent Proboscis | Ranged | 30m | S/–/– | 1d10+4 I | 2 | Pestilent Slime, [Toxic](../qualities/toxic-quality.md) [4] |
 
 #### Special rules
 

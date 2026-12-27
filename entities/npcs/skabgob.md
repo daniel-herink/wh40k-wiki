@@ -39,7 +39,7 @@ sources:
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
 | “Da Nek Cutta” | Melee | — | — | 1d10+14 R | 3 | — | — | — |
-| [shoota](../weapons/shoota.md) | — | 60m | S/3/10 | 1d10+4 I | 0 | 30 | Full | Ranged, [Inaccurate](../qualities/inaccurate-quality.md), [Unreliable](../qualities/unreliable-quality.md) |
+| [shoota](../weapons/shoota.md) | Ranged | 60m | S/3/10 | 1d10+4 I | 0 | 30 | Full | [Inaccurate](../qualities/inaccurate-quality.md), [Unreliable](../qualities/unreliable-quality.md) |
 
 _Source: RT Stars of Inequity, p. 137_
 

@@ -46,11 +46,11 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Weapons:** Lasgun, 3 frag grenades, mono knife
 
-| Weapon | RoF | Damage | Pen | Clip | Reload | Special |
-|---|---|---|---|---|---|---|
-| [Lasgun](../weapons/lasgun.md) | S/3/– | 1d10+3 E | 0 | 60 | full | [Reliable](../qualities/reliable-quality.md) |
-| [frag grenades](../gear/grenades-and-missiles.md#frag-grenade) | S/–/– | 2d10 X | 0 | — | — | 9 m, [Blast](../qualities/blast-quality.md) [4] |
-| mono knife | — | 1d5+3 R | 2 | — | — | — |
+| Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
+|---|---|---|---|---|---|---|---|
+| [Lasgun](../weapons/lasgun.md) | — | S/3/– | 1d10+3 E | 0 | 60 | full | [Reliable](../qualities/reliable-quality.md) |
+| [frag grenades](../gear/grenades-and-missiles.md#frag-grenade) | 9m | S/–/– | 2d10 X | 0 | — | — | [Blast](../qualities/blast-quality.md) [4] |
+| mono knife | — | — | 1d5+3 R | 2 | — | — | — |
 
 _Source: RT Lure of the Expanse, p. 130_
 

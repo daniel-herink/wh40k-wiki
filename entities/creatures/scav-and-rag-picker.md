@@ -37,7 +37,7 @@ sources:
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
 | Bludgeon or staff | — | — | 1d10+3 | — | — | — | [Primitive](../qualities/primitive-quality.md) |
-| black powder pistol | 15m | S/–/– | 1d10+2 | 0 | 1 | 3Full | [Primitive](../qualities/primitive-quality.md) |
+| black powder pistol | 15m | S/–/– | 1d10+2 | 0 | 1 | 3 Full | [Primitive](../qualities/primitive-quality.md) |
 
 _Includes Strength Bonus._
 

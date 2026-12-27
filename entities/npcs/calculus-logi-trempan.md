@@ -35,7 +35,7 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload |
 |---|---|---|---|---|---|---|
-| [Hand cannon](../weapons/hand-cannon.md) | 35m | S/–/– | 1d10+4 I | 2 | 5 | 2Full |
+| [Hand cannon](../weapons/hand-cannon.md) | 35m | S/–/– | 1d10+4 I | 2 | 5 | 2 Full |
 
 _Source: DH1 Purge the Unclean, p. 88_
 

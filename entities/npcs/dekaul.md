@@ -3,7 +3,7 @@ title: "DeKaul"
 slug: dekaul
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [npc, heretics-and-cultists, line-bc]
 sources:
@@ -43,7 +43,7 @@ sources:
 
 **Threat Rating:** Master
 
-| Weapon | Class | Range | RoF | Damage | Pen | Clip | Special |
+| Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload |
 |---|---|---|---|---|---|---|---|
 | [Hand cannon](../weapons/hand-cannon.md) | Pistol | 35m | S/–/– | 1d10+4 I | 2 | 5 | 2 Full |
 

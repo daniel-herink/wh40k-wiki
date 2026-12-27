@@ -40,9 +40,9 @@ sources:
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| Stone club | Melee | — | 0 | 2d10 I + 4, [Primitive](../qualities/primitive-quality.md), [Unbalanced](../qualities/unbalanced-quality.md) |
+| Stone club | Melee | 2d10+4 I | 0 | [Primitive](../qualities/primitive-quality.md), [Unbalanced](../qualities/unbalanced-quality.md) |
 | [spear](../weapons/spear.md) | Melee | 1d10+4 R | 0 | [Primitive](../qualities/primitive-quality.md) |
-| flint knife | Melee | — | 0 | 1d5 R+ 4, [Primitive](../qualities/primitive-quality.md) |
+| flint knife | Melee | 1d5+4 R | 0 | [Primitive](../qualities/primitive-quality.md) |
 
 ### Special rules
 

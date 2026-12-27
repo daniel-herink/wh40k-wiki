@@ -54,12 +54,12 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 | Servo-fist | — | — | 1d5+8 | — | — | — | [Primitive](../qualities/primitive-quality.md) |
 | [chain axe](../weapons/chain-axe.md) | — | — | 1d10+12 R | — | — | — | [Tearing](../qualities/tearing-quality.md) |
 | [shock glove](../weapons/shock-glove.md) | — | — | 1d10+8 I | — | — | — | [Shocking](../qualities/shocking-quality.md) |
-| [flamer](../weapons/flamer.md) | 20m | S/–/– | 1d10+4 E | 2 | 12 | 3Full | [Flame](../qualities/flame-quality.md) |
-| [autogun](../weapons/autogun.md) | 90m | S/3/10 | 1d10+3 I | 0 | 30 | 2Full | — |
-| [hellgun](../weapons/hellgun.md) | 110m | S/3/– | 1d10+4 E | 7 | 40 | 2Full | — |
+| [flamer](../weapons/flamer.md) | 20m | S/–/– | 1d10+4 E | 2 | 12 | 3 Full | [Flame](../qualities/flame-quality.md) |
+| [autogun](../weapons/autogun.md) | 90m | S/3/10 | 1d10+3 I | 0 | 30 | 2 Full | — |
+| [hellgun](../weapons/hellgun.md) | 110m | S/3/– | 1d10+4 E | 7 | 40 | 2 Full | — |
 | [heavy bolter](../weapons/heavy-bolter.md) | 120m | –/–/10 | 2d10+2 X | 5 | 60 | Full | [Tearing](../qualities/tearing-quality.md) |
-| [plasma cannon](../weapons/plasma-cannon.md) | 120m | S/–/– | 2d10+10 E | 8 | 16 | 5Full | [Blast](../qualities/blast-quality.md) (1), [Overheat](../qualities/overheats-quality.md), [Unreliable](../qualities/unreliable-quality.md) |
-| [multi-melta](../weapons/multi-melta.md) | 90m | S/–/– | 4d10+5 E | 13 | 10 | 2Full | [Blast](../qualities/blast-quality.md) (1) |
+| [plasma cannon](../weapons/plasma-cannon.md) | 120m | S/–/– | 2d10+10 E | 8 | 16 | 5 Full | [Blast](../qualities/blast-quality.md) (1), [Overheat](../qualities/overheats-quality.md), [Unreliable](../qualities/unreliable-quality.md) |
+| [multi-melta](../weapons/multi-melta.md) | 90m | S/–/– | 4d10+5 E | 13 | 10 | 2 Full | [Blast](../qualities/blast-quality.md) (1) |
 
 _Source: RT Core Rulebook, p. 376_
 

@@ -38,7 +38,7 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Sky-Father Staff | 1d10+4 I | — | pen 0, [balanced](../qualities/balanced-quality.md) |
+| Sky-Father Staff | 1d10+4 I | 0 | [balanced](../qualities/balanced-quality.md) |
 
 ### Special rules
 

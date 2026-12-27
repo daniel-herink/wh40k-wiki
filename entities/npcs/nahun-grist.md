@@ -36,8 +36,8 @@ sources:
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
 | Mono knife | 3m | — | 1d5+3 R | 2 | — | — | — |
-| [hand cannon](../weapons/hand-cannon.md) | 35m | S/–/– | 1d10+4 I | 2 | 5 | 2Full | — |
-| pump shotgun | 30m | S/–/– | 1d10+4 I | 0 | 8 | 2Full | [Scatter](../qualities/scatter-quality.md) |
+| [hand cannon](../weapons/hand-cannon.md) | 35m | S/–/– | 1d10+4 I | 2 | 5 | 2 Full | — |
+| pump shotgun | 30m | S/–/– | 1d10+4 I | 0 | 8 | 2 Full | [Scatter](../qualities/scatter-quality.md) |
 
 _Includes Strength Bonus._
 

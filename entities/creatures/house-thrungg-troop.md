@@ -34,7 +34,7 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| [Shotgun](../weapons/shotgun.md) | 30m | S/–/– | 1d10+4 I | 0 | 2 | 2Full | Scatter & Reliable |
+| [Shotgun](../weapons/shotgun.md) | 30m | S/–/– | 1d10+4 I | 0 | 2 | 2 Full | Scatter & Reliable |
 
 _Source: DH1 Apostasy Gambit 1: The Black Sepulchre, p. 12_
 

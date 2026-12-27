@@ -28,9 +28,9 @@ sources:
 
 **Armour:** 4 (All)
 
-| Weapon | Damage | Pen | Special |
-|---|---|---|---|
-| Fists and Stone Blades | — | — | Damgae: 1d10+8 |
+| Weapon | Damage | Pen |
+|---|---|---|
+| Fists and Stone Blades | 1d10+8 | — |
 
 _Source: RT Game Master's Kit, p. 18_
 

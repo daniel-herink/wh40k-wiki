@@ -37,8 +37,8 @@ sources:
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
 | Locke-Pattern Bolt Gun | 90m | S/2/4 | 1d10+5 X | 4 | 24 | Full | [Tearing](../qualities/tearing-quality.md) |
-| [Chain Axe](../weapons/chain-axe.md) | — | — | 1d10+14 R | — | — | — | pen 2, [Tearing](../qualities/tearing-quality.md) |
-| [Hellpistol](../weapons/hellpistol.md) | 35m | S/–/– | 1d10+4 E | 7 | 40 | 2Full | — |
+| [Chain Axe](../weapons/chain-axe.md) | — | — | 1d10+14 R | 2 | — | — | [Tearing](../qualities/tearing-quality.md) |
+| [Hellpistol](../weapons/hellpistol.md) | 35m | S/–/– | 1d10+4 E | 7 | 40 | 2 Full | — |
 | Wickedly Clawed Servo-arm | — | — | 2d10+16 | 10 | — | — | +10 to Grapple Tests |
 
 _Source: DW The Emperor Protects, p. 92_

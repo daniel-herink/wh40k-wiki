@@ -35,10 +35,10 @@ sources:
 
 **Armour:** Astartes Terminator Armour (14 body, right arm, legs, head; 18 left arm)
 
-| Weapon | Damage | Pen | Special |
-|---|---|---|---|
-| [Power Flail](../weapons/power-flail.md) | 2d10+18 E | 5 | melee, [Concussive](../qualities/concussive-quality.md), [Power Field](../qualities/power-field-quality.md), [Unbalanced](../qualities/unbalanced-quality.md) |
-| Astartes Storm Shield | — | — | — |
+| Weapon | Class | Damage | Pen | Special |
+|---|---|---|---|---|
+| [Power Flail](../weapons/power-flail.md) | Melee | 2d10+18 E | 5 | [Concussive](../qualities/concussive-quality.md), [Power Field](../qualities/power-field-quality.md), [Unbalanced](../qualities/unbalanced-quality.md) |
+| Astartes Storm Shield | — | — | — | — |
 
 _Source: DW The Outer Reach, p. 25_
 

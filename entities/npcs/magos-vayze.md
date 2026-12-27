@@ -38,7 +38,7 @@ sources:
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
 | Archeotech Rad-Cleanser | 30m | S/–/– | 3d10+2 E | 7 | 20 | -- | [Blast](../qualities/blast-quality.md) (2) [Recharge](../qualities/recharge-quality.md), [Toxic](../qualities/toxic-quality.md) |
-| [Omnissian Axe](../weapons/omnissian-axe.md) | — | — | 2d10+16 R | — | — | — | pen 6, [Power Field](../qualities/power-field-quality.md), [Unbalanced](../qualities/unbalanced-quality.md) |
+| [Omnissian Axe](../weapons/omnissian-axe.md) | — | — | 2d10+16 R | 6 | — | — | [Power Field](../qualities/power-field-quality.md), [Unbalanced](../qualities/unbalanced-quality.md) |
 | Chainblade Mechadendrites | — | — | 1d10+4 R | 2 | — | — | [Tearing](../qualities/tearing-quality.md) |
 
 ### Special rules

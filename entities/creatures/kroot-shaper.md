@@ -255,7 +255,7 @@ _Source: BC Tome of Blood, p. 79_
 | Good Craftsmanship Kroot rifle (Ranged) | Basic | 110m | S/–/– | 1d10+5 E | 1 | 6 | 2 Full | — |
 | Good Craftsmanship Kroot rifle (Melee) | Melee | — | — | 1d10+6 R | 2 | — | — | [Balanced](../qualities/balanced-quality.md) |
 | beak | Melee | — | — | 1d5+6 R | 0 | — | — | — |
-| [bolas](../weapons/bolas.md) | Thrown | 10m | S/–/– | — | 0 | 1 | — | Dmg –, [Primitive](../qualities/primitive-quality.md) [1], [Snare](../qualities/snare-quality.md) [1], [Inaccurate](../qualities/inaccurate-quality.md) |
+| [bolas](../weapons/bolas.md) | Thrown | 10m | S/–/– | — | 0 | 1 | — | [Primitive](../qualities/primitive-quality.md) [1], [Snare](../qualities/snare-quality.md) [1], [Inaccurate](../qualities/inaccurate-quality.md) |
 
 _Source: OW Enemies of the Imperium, p. 100_
 

@@ -251,21 +251,28 @@ def main() -> int:
     fan = lambda b: meta[b]["authority"] not in ("official", "errata")                                         # noqa: E731
     general = {h: general_rules(args, meta, x) for h, x in data["hull_text"].items()}
     upgrades = upgrade_links(args.out / "gear/vehicle-upgrades.md")
+    shared = shared_rules(done, general)
     named = {}                                               # rules a profile names without their text, as links where the text is known
     for e in done:
         for k, (a, x) in enumerate(e["rules"]):
             if a == "Named without text":
                 known = {r: f"{hull_slug[e['hull']]}.md#{anchor(r)}" for r, _ in general[e["hull"]][0] if r} if e.get("hull") in general else {}
                 known |= {u: to for (line, u), to in upgrades.items() if line == SHORT[e["line"]]}
-                if e.get("hull") == "Knight Frame":          # the Knights have a version of their own (The Fringe is Yours p. 103)
-                    known["Blessed Autosimulacra"] = "../gear/other-gear.md#blessed-autosimulacra"
                 named[e["title"]] = ", ".join(f"[{r}]({known[r]})" if r in known else r for r in x.split(", "))
                 e["rules"][k] = ("General rules" if e.get("hull") in general and not e.get("base") else "Named without text", named[e["title"]])
     for e in done:
         if e.get("hull") in general:
+            if e.get("shares"):
+                e["rules"].insert(0, ("Shared rules", ", ".join(f"[{r}]({hull_slug[e['hull']]}.md#{anchor(r)})" for r in e["shares"])))
             if e.get("base"):
-                e["rules"].insert(0, (f"Rules of the {e['base']}", named[e["base"]]))
+                own = [a for b in done if b["title"] == e["base"] for a, _ in b["rules"] if a and a != "General rules"]
+                items = named[e["base"]].split(", ") + [f"[{a}]({slug[e['base']]}.md#special-rules)" for a in own]
+                lacks = re.findall(r"does NOT possess the ([\w ]+?) Special Rule", " ".join(e["notes"]))
+                e["rules"].insert(0, (f"Rules of the {e['base']}", ", ".join(x for x in items if not any(x.startswith(f"[{y}]") for y in lacks))))
             e["rules"].insert(0, ("", f"The rules of every {e['hull'].removesuffix(' Frame')} stand under [General rules]({hull_slug[e['hull']]}.md#general-rules)."))
+    for e in done:                                           # a rule that mentions a shared rule links to it
+        for r in shared.get(e.get("hull"), {}):
+            e["rules"] = [(k, x if f"[{r}]" in x else x.replace(r, f"[{r}]({hull_slug[e['hull']]}.md#{anchor(r)})", 1)) for k, x in e["rules"]]
     for n, es in by.items():
         es.sort(key=lambda e: (order.index(e["line"]), "core" not in e["book"], bool(e.get("variant"))))
         ls = [e["line"] for e in es]
@@ -300,6 +307,11 @@ def main() -> int:
             rules, cite, b = general[h]
             out += ["", "## General rules", ""] + (["_Fan-made material._", ""] if fan(b) else [])
             out += [y for k, v in rules for y in ([f"### {k}", ""] if k else []) + [v, ""]] + [cite]
+            if shared.get(h):
+                out += ["", "## Shared rules", "", "Printed with one pattern and named by others.", ""]
+            for r, (text, owner) in shared.get(h, {}).items():
+                users = ", ".join(f"[{e['title']}]({slug[e['title']]}.md)" for e in done if e.get("hull") == h and r in e.get("shares", []))
+                out += [f"### {r}", "", text, "", f"**Used by:** {users}", "", f"_Source: {source_label({'slug': owner['book'], 'line': owner['line']})}, p. {owner['page']}, under {owner['title']}_", ""]
         pages[args.out / FOLDER / f"{hull_slug[h]}.md"] = out + [""]
     out = front("Vehicles", FOLDER, "index", ["vehicle", "index"], [x for x in order if any(e["line"] == x for e in done)], sorted({f"{e['line']}/{e['book']}" for e in done}), today)
     out += ["# Vehicles", "", "Vehicles by group. Rules: [Vehicle traits](../vehicle-rules/vehicle-traits.md), [Driving and vehicle combat](../vehicle-rules/driving-and-vehicle-combat.md).", "", "**Hulls with several patterns:** " + ", ".join(f"[{h}]({hull_slug[h]}.md)" for h in sorted(hulls)), ""]
@@ -402,6 +414,23 @@ def general_rules(args, meta, spec):
     return [y for x in xs for y in (split_rules(x) if RULE.match(x) else [("", x)])], f"_Source: {source_label({'slug': b, 'line': meta[b]['line']})}, p. {rows[a][0]}–{rows[z][0]}_", b
 
 
+def shared_rules(done, general):
+    """Rules one pattern prints in full and others only name -> {hull: {name: (text, entry that prints it)}}.
+    They are taken out of the entries; "shares" of an entry lists those it has."""
+    out = {}
+    for h in general:
+        mine = [e for e in done if e.get("hull") == h]
+        texts = {a: (x, e) for e in reversed(mine) for a, x in e["rules"] if a and a != "Named without text"}
+        bare = lambda e: [r for a, x in e["rules"] if a == "Named without text" for r in x.split(", ")]           # noqa: E731
+        known = {r for r, _ in general[h][0]}
+        out[h] = {r: texts[r] for r in dict.fromkeys(r for e in mine for r in bare(e)) if r in texts and r not in known}
+        for e in mine:
+            e["shares"] = [r for r in out[h] if r in bare(e) or any(a == r for a, _ in e["rules"])]
+            left = ", ".join(r for r in bare(e) if r not in out[h])
+            e["rules"] = [(a, left if a == "Named without text" else x) for a, x in e["rules"] if a not in out[h] and (a != "Named without text" or left)]
+    return out
+
+
 def upgrade_links(path):
     """{(game line, name): link} from the page of vehicle upgrades (build_item_pages.py)."""
     return {(m[2], m[1].removesuffix(" (Vehicle)")): f"../gear/{path.name}#{slugify(m[1])}" for x in re.split(r"(?m)^(?=## )", path.read_text())[1:] if (m := re.match(r"## (.+)\n[\s\S]*?\n\|---.*\n\| (\w+) ", x))}
@@ -479,7 +508,7 @@ def variants(args, meta, data, link):
     out = []
     for e in data["variants"]:
         rows = paragraphs(args.raw_dir, meta[e["book"]])
-        if e["heading"] == "KNIGHT MAGAERA":
+        if e["book"] == "rt-the-fringe-is-yours":            # this heading stands inside a paragraph; it also ends the Preceptor in front of it
             rows = [(p, y) for p, x in rows for y in (["#### KNIGHT MAGAERA", x.removeprefix("KNIGHT MAGAERA ")] if x.startswith("KNIGHT MAGAERA ") else [x])]
         n = next(i for i, (p, x) in enumerate(rows) if p == e["page"] and x.startswith("#") and x.lstrip("# ") == e["heading"])
         z = next(i for i in range(n + 1, len(rows)) if rows[i][1].startswith("#") and not SUB.match(rows[i][1]) and rows[i][1].lstrip("# ") != "Frame Type" or rows[i][1].startswith("Name Class"))

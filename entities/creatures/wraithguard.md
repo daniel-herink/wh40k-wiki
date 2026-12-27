@@ -87,10 +87,10 @@ _Source: RT The Koronus Bestiary, p. 57_
 
 **Armour:** None (all 5)
 
-| Weapon | Range | RoF | Damage | Pen | Special |
-|---|---|---|---|---|---|
-| [Wraithcannon](../weapons/wraithcannon.md) | 50m | S/–/– | — | — | dam special, pen special, clip special, reload special |
-| fist | — | — | 1d10+10 I | — | — |
+| Weapon | Range | RoF | Damage | Pen | Clip | Reload |
+|---|---|---|---|---|---|---|
+| [Wraithcannon](../weapons/wraithcannon.md) | 50m | S/–/– | Special | Special | Special | Special |
+| fist | — | — | 1d10+10 I | — | — | — |
 
 #### Special rules
 

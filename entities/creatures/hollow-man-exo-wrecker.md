@@ -34,10 +34,10 @@ sources:
 
 **Gear:** Ancient scrap and salvage long desiccated by the void
 
-| Weapon | Range | RoF | Damage | Pen | Special |
-|---|---|---|---|---|---|
-| Thermic cutting torch | 10m | S/–/– | 2d10+10 E | — | pen 12, clip unlimited, reload – |
-| power cutter | — | — | 1d10+11 E | — | pen 5, [power field](../qualities/power-field-quality.md), [unwieldy](../qualities/unwieldy-quality.md) |
+| Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
+|---|---|---|---|---|---|---|---|
+| Thermic cutting torch | 10m | S/–/– | 2d10+10 E | 12 | Unlimited | — | — |
+| power cutter | — | — | 1d10+11 E | 5 | — | — | [power field](../qualities/power-field-quality.md), [unwieldy](../qualities/unwieldy-quality.md) |
 
 ### Special rules
 

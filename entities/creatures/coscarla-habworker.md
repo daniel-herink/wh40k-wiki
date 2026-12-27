@@ -37,7 +37,7 @@ sources:
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
 | Unarmed | 1d5+1 | — | [Primitive](../qualities/primitive-quality.md) |
-| bludgeon | — | — | 1d10+3 Primitive |
+| bludgeon | 1d10+3 | — | [Primitive](../qualities/primitive-quality.md) |
 
 _Includes Strength Bonus._
 

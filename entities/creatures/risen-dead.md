@@ -43,7 +43,7 @@ sources:
 |---|---|---|---|---|---|---|---|
 | Dead hands | — | — | 1d10+5 I | — | — | — | [Primitive](../qualities/primitive-quality.md) |
 | [great weapon](../weapons/great-weapon.md) | — | — | 2d10+5 R | 2 | — | — | [Primitive](../qualities/primitive-quality.md), [Unwieldy](../qualities/unwieldy-quality.md) |
-| pump shotgun | 30m | S/–/– | 1d10+4 I | 0 | 8 | 2Full | [Scatter](../qualities/scatter-quality.md) |
+| pump shotgun | 30m | S/–/– | 1d10+4 I | 0 | 8 | 2 Full | [Scatter](../qualities/scatter-quality.md) |
 
 _Includes Strength Bonus._
 

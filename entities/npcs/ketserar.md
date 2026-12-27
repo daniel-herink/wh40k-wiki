@@ -35,7 +35,7 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| [Splinter pistol](../weapons/splinter-pistol.md) | 50m | S/3/6 | 1d10 R | 3 | 120 | 2Full | Hail of Splinters |
+| [Splinter pistol](../weapons/splinter-pistol.md) | 50m | S/3/6 | 1d10 R | 3 | 120 | 2 Full | Hail of Splinters |
 | mono blade | — | — | 1d10+3 R | 2 | — | — | [Balanced](../qualities/balanced-quality.md) |
 | [terrorfex](../weapons/terrorfex.md) | — | — | — | — | — | — | see sidebar |
 

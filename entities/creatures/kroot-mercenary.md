@@ -54,7 +54,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Kroot rifle](../weapons/kroot-rifle.md) (Ranged) | — | 110m | S/–/– | 1d10+5 E | 1 | 6 | 2Full | — |
+| [Kroot rifle](../weapons/kroot-rifle.md) (Ranged) | — | 110m | S/–/– | 1d10+5 E | 1 | 6 | 2 Full | — |
 | [Kroot rifle](../weapons/kroot-rifle.md) (Melee) | Melee | — | — | 1d10+6 R | — | — | — | [Balanced](../qualities/balanced-quality.md) |
 | beak | — | — | — | 1d5+6 R | — | — | — | [Primitive](../qualities/primitive-quality.md) |
 | [bolas](../weapons/bolas.md) | — | — | — | — | — | — | — | — |
@@ -104,7 +104,7 @@ _Source: RT Core Rulebook, p. 378–379_
 | [Kroot rifle](../weapons/kroot-rifle.md) (Ranged) | Basic | 110m | S/–/– | 1d10+5 E | 1 | 6 | 2 Full | — |
 | [Kroot rifle](../weapons/kroot-rifle.md) (Melee) | Melee | — | — | 1d10+6 R | 2 | — | — | [Balanced](../qualities/balanced-quality.md) |
 | beak | Melee | — | — | 1d5+6 R | 0 | — | — | — |
-| [bolas](../weapons/bolas.md) | Thrown | 10m | S/–/– | — | 0 | 1 | — | Dmg –, [Primitive](../qualities/primitive-quality.md) [4], [Snare](../qualities/snare-quality.md) [1], [Inaccurate](../qualities/inaccurate-quality.md) |
+| [bolas](../weapons/bolas.md) | Thrown | 10m | S/–/– | — | 0 | 1 | — | [Primitive](../qualities/primitive-quality.md) [4], [Snare](../qualities/snare-quality.md) [1], [Inaccurate](../qualities/inaccurate-quality.md) |
 
 _Source: OW Enemies of the Imperium, p. 101_
 

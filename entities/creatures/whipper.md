@@ -3,7 +3,7 @@ title: "Whipper"
 slug: whipper
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [rt]
 tags: [creature, beasts-and-monsters, line-rt]
 sources:
@@ -34,9 +34,9 @@ sources:
 
 **Weapons:** Bite or scratch
 
-| Weapon | Damage | Pen | Special |
-|---|---|---|---|
-| Bite or scratch | 1d10+3 | — | pen 4 |
+| Weapon | Damage | Pen |
+|---|---|---|
+| Bite or scratch | 1d10+3 | 4 |
 
 ### Special rules
 

@@ -41,7 +41,7 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| Digital Needler | 10m | S/–/– | 1d10 R | 2 | 3 | — | Reload-special, [Accurate](../qualities/accurate-quality.md), [Toxic](../qualities/toxic-quality.md) |
+| Digital Needler | 10m | S/–/– | 1d10 R | 2 | 3 | Special | [Accurate](../qualities/accurate-quality.md), [Toxic](../qualities/toxic-quality.md) |
 | Digital [Flamer](../weapons/flamer.md) | 5m | S/–/– | 1d10+4 E | 3 | 1 | special | [Flame](../qualities/flame-quality.md) |
 | Lathe-forged stiletto | — | — | 1d5+4 R | 4 | — | — | [Balanced](../qualities/balanced-quality.md), +10 to WS Tests |
 

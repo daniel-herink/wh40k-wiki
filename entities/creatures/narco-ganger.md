@@ -35,7 +35,7 @@ sources:
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
 | Blade | — | — | 1d5+3 | — | — | — | [Primitive](../qualities/primitive-quality.md) |
-| [Stub Revolver](../weapons/stub-revolver.md) | 20m | S/–/– | 1d10+3 | 0 | 6 | 2Full | — |
+| [Stub Revolver](../weapons/stub-revolver.md) | 20m | S/–/– | 1d10+3 | 0 | 6 | 2 Full | — |
 
 _Includes Strength Bonus._
 

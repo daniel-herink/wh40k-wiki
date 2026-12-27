@@ -36,7 +36,7 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Small Manipulator Claw | — | 0 | 1d5-2 I, [Primitive](../qualities/primitive-quality.md) |
+| Small Manipulator Claw | 1d5–2 I | 0 | [Primitive](../qualities/primitive-quality.md) |
 
 ### Special rules
 

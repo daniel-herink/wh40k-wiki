@@ -56,7 +56,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
 | Kroot Beak | — | — | — | 1d5+8 R | 0 | — | — | [Primitive](../qualities/primitive-quality.md) |
-| [Kroot Rifle](../weapons/kroot-rifle.md) (Ranged) | — | 110m | S/2/– | 1d10+5 E | 1 | 6 | 2Full | — |
+| [Kroot Rifle](../weapons/kroot-rifle.md) (Ranged) | — | 110m | S/2/– | 1d10+5 E | 1 | 6 | 2 Full | — |
 | [Kroot Rifle](../weapons/kroot-rifle.md) (Melee) | Melee | — | — | 1d10+8 R | 2 | — | — | [Balanced](../qualities/balanced-quality.md) |
 
 _Source: DW Mark of the Xenos, p. 21_

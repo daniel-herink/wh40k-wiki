@@ -37,7 +37,7 @@ sources:
 |---|---|---|---|---|---|---|---|
 | [Las pistol](../weapons/laspistol.md) | 30m | S/–/– | 1d10+2 E | 0 | 30 | Full | [Reliable](../qualities/reliable-quality.md) |
 | [knife](../weapons/knife.md) | — | — | 1d5+3 R | — | — | — | [Primitive](../qualities/primitive-quality.md) |
-| [pump-action shotgun](../weapons/pump-action-shotgun.md) | 30m | S/–/– | 1d10+4 I | 0 | 8 | 2Full | [Scatter](../qualities/scatter-quality.md) |
+| [pump-action shotgun](../weapons/pump-action-shotgun.md) | 30m | S/–/– | 1d10+4 I | 0 | 8 | 2 Full | [Scatter](../qualities/scatter-quality.md) |
 
 _Source: DH1 Purge the Unclean, p. 88_
 

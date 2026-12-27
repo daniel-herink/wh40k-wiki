@@ -37,12 +37,12 @@ sources:
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
 | [Knife](../weapons/knife.md) | — | — | 1d5+3 R | — | — | — | [Primitive](../qualities/primitive-quality.md) |
-| [hand cannon](../weapons/hand-cannon.md) | 30m | S/–/– | 1d10+4 | 2 | 5 | 2Full | — |
+| [hand cannon](../weapons/hand-cannon.md) | 30m | S/–/– | 1d10+4 | 2 | 5 | 2 Full | — |
 | [sword](../weapons/sword.md) | — | — | 1d10+3 R | — | — | — | [Balanced](../qualities/balanced-quality.md), [Primitive](../qualities/primitive-quality.md) |
 | [chainsword](../weapons/chainsword.md) | — | — | 1d10+5 R | — | — | — | [Balanced](../qualities/balanced-quality.md), [Tearing](../qualities/tearing-quality.md) |
 | [autopistol](../weapons/autopistol.md) | 30m | S/–/6 | 1d10+2 I | 0 | 18 | Full | — |
-| [autogun](../weapons/autogun.md) | 90m | S/3/10 | 1d10+4 I | 0 | 30 | 2Full | — |
-| [pumpaction shotgun](../weapons/pump-action-shotgun.md) | 30m | S/–/– | 1d10+4 | 0 | 8 | 2Full | [Scatter](../qualities/scatter-quality.md) |
+| [autogun](../weapons/autogun.md) | 90m | S/3/10 | 1d10+4 I | 0 | 30 | 2 Full | — |
+| [pumpaction shotgun](../weapons/pump-action-shotgun.md) | 30m | S/–/– | 1d10+4 | 0 | 8 | 2 Full | [Scatter](../qualities/scatter-quality.md) |
 
 _Source: RT Core Rulebook, p. 374_
 

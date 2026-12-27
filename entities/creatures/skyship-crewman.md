@@ -38,7 +38,7 @@ sources:
 |---|---|---|---|---|---|---|---|
 | [Club](../weapons/club.md) | — | — | 1d10+3 I | — | — | — | [Primitive](../qualities/primitive-quality.md) |
 | [knife](../weapons/knife.md) | 3m | — | 1d5+3 R | — | — | — | [Primitive](../qualities/primitive-quality.md) |
-| [stub revolver](../weapons/stub-revolver.md) | 30m | S/–/– | 1d10+3 I | — | 6 | 2Full | [Reliable](../qualities/reliable-quality.md) |
+| [stub revolver](../weapons/stub-revolver.md) | 30m | S/–/– | 1d10+3 I | — | 6 | 2 Full | [Reliable](../qualities/reliable-quality.md) |
 | [lasgun](../weapons/lasgun.md) | 100m | S/3/– | 1d10+3 E | 0 | 60 | Full | [Reliable](../qualities/reliable-quality.md) |
 
 _Includes Strength Bonus._

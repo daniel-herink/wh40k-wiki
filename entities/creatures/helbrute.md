@@ -58,7 +58,9 @@ sources:
 
 **Crazed:** Completely unstable, Helbrutes respond to threats with ever-increasing levels of violence. When a Helbrute suffers Damage, it must take a Challenging (+0) Willpower Test as a Free Action at the start of its next Turn, modified by –10 for every 5 full points of Damage it received since its last Round. If successful, it may act normally during its next Turn. If the Test is failed and there are enemies within the Helbrute’s Charge Move distance it automatically enters a Frenzied state and must declare a Charge Action against the nearest adversary. If no foes are within the Helbrute’s Charge range, it stays stationary and as a Full Action fires all its ranged weapons twice at the closest target, friend or foe.
 
-**Ammunition Shortage:** Helbrutes trapped on the Gates usually are low on ammunition, having consumed their reserves long ago. When encountered here, they have a maximum of 1d5+1 shots remaining for any weapons with a Rate of Fire of 1. For weapons with higher Rates of Fire, use the maximum Rate of Fire and double the number. Grants the Lightning Attack Talent, but only when using this weapon.
+**Ammunition Shortage:** Helbrutes trapped on the Gates usually are low on ammunition, having consumed their reserves long ago. When encountered here, they have a maximum of 1d5+1 shots remaining for any weapons with a Rate of Fire of 1. For weapons with higher Rates of Fire, use the maximum Rate of Fire and double the number.
+
+**Power Scourge:** Grants the Lightning Attack Talent, but only when using this weapon.
 
 _Source: BC Tome of Excess, p. 109_
 

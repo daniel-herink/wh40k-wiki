@@ -32,10 +32,10 @@ sources:
 
 **Gear:** Micro-bead, 2 ammo clips
 
-| Weapon | Range | RoF | Damage | Pen | Reload | Special |
-|---|---|---|---|---|---|---|
-| Naval Sidearm | 20m | S/2/5 | 1d10+2 I | 0 | Full | Clip15, [Reliable](../qualities/reliable-quality.md), [Tearing](../qualities/tearing-quality.md) |
-| [Officer’s Cutlass](../weapons/officers-cutlass.md) | — | — | 1d10+3 R | 0 | — | [Shocking](../qualities/shocking-quality.md) |
+| Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
+|---|---|---|---|---|---|---|---|
+| Naval Sidearm | 20m | S/2/5 | 1d10+2 I | 0 | 15 | Full | [Reliable](../qualities/reliable-quality.md), [Tearing](../qualities/tearing-quality.md) |
+| [Officer’s Cutlass](../weapons/officers-cutlass.md) | — | — | 1d10+3 R | 0 | — | — | [Shocking](../qualities/shocking-quality.md) |
 
 _Includes Strength Bonus._
 

@@ -39,7 +39,7 @@ sources:
 |---|---|---|---|---|---|---|---|
 | Skinning blade | — | — | 1d5+6 R | 2 | — | — | [Balanced](../qualities/balanced-quality.md) |
 | shock charged manipulator tendrils | — | — | 1d10+6 I | — | — | — | [Flexible](../qualities/flexible-quality.md), [Shocking](../qualities/shocking-quality.md) |
-| [hand cannon](../weapons/hand-cannon.md) w/man-stopper rounds | 35m | S/–/– | 1d10+4 I | 3 | 5 | 2Full | — |
+| [hand cannon](../weapons/hand-cannon.md) w/man-stopper rounds | 35m | S/–/– | 1d10+4 I | 3 | 5 | 2 Full | — |
 | mono-knife | 3m | — | 1d5+4 R | 2 | — | — | — |
 
 _Includes Strength Bonus._

@@ -38,7 +38,7 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| [Astartes Flamer](../weapons/astartes-flamer.md) | 20m | S/–/– | 2d10+2 E | 3 | 6 | 2Full | [Flame](../qualities/flame-quality.md) |
+| [Astartes Flamer](../weapons/astartes-flamer.md) | 20m | S/–/– | 2d10+2 E | 3 | 6 | 2 Full | [Flame](../qualities/flame-quality.md) |
 | Micro-Breaching Augur | — | — | 2d10+6 R | 4 | — | — | [Tearing](../qualities/tearing-quality.md), [Unwieldy](../qualities/unwieldy-quality.md) |
 
 ### Special rules

@@ -43,7 +43,7 @@ sources:
 | Inertial Lance | Melee | — | — | 1d10+8 I | 4 | — | — | [Proven](../qualities/proven-quality.md), [Unwieldy](../qualities/unwieldy-quality.md) |
 | Impact Shield | Melee | — | — | 1d5+3 I | 0 | — | — | [Defensive](../qualities/defensive-quality.md), [Power Field](../qualities/power-field-quality.md) |
 | [Shortsword](../weapons/short-sword.md) | Melee | — | — | 1d5+5 R | 1 | — | — | [Balanced](../qualities/balanced-quality.md) |
-| [Laspistol](../weapons/laspistol.md) | — | 30m | S/–/– | 1d10+2 E | 0 | 30 | Full | Ranged, [Reliable](../qualities/reliable-quality.md) |
+| [Laspistol](../weapons/laspistol.md) | Ranged | 30m | S/–/– | 1d10+2 E | 0 | 30 | Full | [Reliable](../qualities/reliable-quality.md) |
 
 _Source: DH1 The Lathe Worlds, p. 104_
 

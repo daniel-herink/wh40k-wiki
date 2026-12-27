@@ -40,7 +40,7 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| [Plasma Pistol](../weapons/plasma-pistol.md) with Red-Dot Laser Sight | 30m | S/2/– | 1d10+9 E | 6 | 10 | 4Full | [Overheats](../qualities/overheats-quality.md) |
+| [Plasma Pistol](../weapons/plasma-pistol.md) with Red-Dot Laser Sight | 30m | S/2/– | 1d10+9 E | 6 | 10 | 4 Full | [Overheats](../qualities/overheats-quality.md) |
 | [Chainsword](../weapons/chainsword.md) | — | — | 1d10+5 R | — | — | — | [Balanced](../qualities/balanced-quality.md), [Tearing](../qualities/tearing-quality.md) |
 
 _Source: DW Mark of the Xenos, p. 79_

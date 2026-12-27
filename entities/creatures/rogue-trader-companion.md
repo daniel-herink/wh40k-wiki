@@ -33,11 +33,11 @@ sources:
 
 **Gear:** Fine dynasty uniform or personal dress of their master, micro-bead, 2 bolt pistol clips, 1 krak grenade, filtration plugs, photo-contacts
 
-| Weapon | Range | RoF | Damage | Pen | Special |
-|---|---|---|---|---|---|
-| [Bolt pistol](../weapons/bolt-pistol.md) | 30m | S/2/– | 1d10+5 X | — | pen 4, clip 8, reload full, [tearing](../qualities/tearing-quality.md) |
-| compact [laspistol](../weapons/laspistol.md) | — | S/2/– | 1d10+2 I | — | 25 m, pen 0, clip 25, reload full |
-| [shock maul](../weapons/shock-maul.md) | — | — | 1d10+6 I | — | [shocking](../qualities/shocking-quality.md) |
+| Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
+|---|---|---|---|---|---|---|---|
+| [Bolt pistol](../weapons/bolt-pistol.md) | 30m | S/2/– | 1d10+5 X | 4 | 8 | Full | [tearing](../qualities/tearing-quality.md) |
+| compact [laspistol](../weapons/laspistol.md) | 25m | S/2/– | 1d10+2 I | 0 | 25 | Full | — |
+| [shock maul](../weapons/shock-maul.md) | — | — | 1d10+6 I | — | — | — | [shocking](../qualities/shocking-quality.md) |
 
 ### Special rules
 

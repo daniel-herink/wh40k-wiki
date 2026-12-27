@@ -40,7 +40,7 @@ sources:
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
 | [Chain Axe](../weapons/chain-axe.md) | — | — | 1d10+7 R | — | — | — | [Tearing](../qualities/tearing-quality.md), [Unwieldy](../qualities/unwieldy-quality.md) |
-| Samechpattern Hellgun | 110m | S/3/– | 1d10+6 E | 7 | 40 | 3Full | — |
+| Samechpattern Hellgun | 110m | S/3/– | 1d10+6 E | 7 | 40 | 3 Full | — |
 
 _Source: DW The Achilus Assault, p. 74_
 

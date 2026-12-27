@@ -40,7 +40,7 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| [Conversion Beamer](../weapons/astartes-conversion-beamer.md) with Suspensor | 100m | S/–/– | — | — | 4 | 2Full | Special |
+| [Conversion Beamer](../weapons/astartes-conversion-beamer.md) with Suspensor | 100m | S/–/– | — | — | 4 | 2 Full | Special |
 | Energised Talons | — | — | 2d10+15 E | X | — | — | [Power Field](../qualities/power-field-quality.md), [Unwieldy](../qualities/unwieldy-quality.md) |
 | Improvised Reductor | — | — | 1d10+12 R | 10 | — | — | — |
 

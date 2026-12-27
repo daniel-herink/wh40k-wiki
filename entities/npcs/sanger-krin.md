@@ -39,7 +39,7 @@ sources:
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
 | Best-Craftsmanship “Nomad” long-las with omniscope | Basic | 150m | S/–/– | 1d10+4 E | 1 | 40 | 1 Full | [Accurate](../qualities/accurate-quality.md) |
-| Belasco duelling pistols | Pistol | 45m | S/–/– | 1d10+5 E | 4 | — | — | 1 Full, [Accurate](../qualities/accurate-quality.md) |
+| Belasco duelling pistols | Pistol | 45m | S/–/– | 1d10+5 E | 4 | — | 1 Full | [Accurate](../qualities/accurate-quality.md) |
 | mono knife | Melee | — | — | 1d5+3 R | 2 | — | — | [Balanced](../qualities/balanced-quality.md) |
 
 _Source: RT Stars of Inequity, p. 81_

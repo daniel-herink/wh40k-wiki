@@ -3,7 +3,7 @@ title: "Mortal Subject of Surgub"
 slug: mortal-subject-of-surgub
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [creature, heretics-and-cultists, line-bc]
 sources:
@@ -36,9 +36,9 @@ sources:
 
 **Threat Rating:** Troop
 
-| Weapon | Damage | Pen | Special |
-|---|---|---|---|
-| Unarmed | — | 0 | 1d5-1 I |
+| Weapon | Damage | Pen |
+|---|---|---|
+| Unarmed | 1d5–1 I | 0 |
 
 _Source: BC Tome of Fate, p. 144_
 

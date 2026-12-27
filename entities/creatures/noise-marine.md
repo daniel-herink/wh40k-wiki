@@ -43,7 +43,7 @@ sources:
 |---|---|---|---|---|---|---|---|
 | [Astartes Chainsword](../weapons/astartes-chainsword.md) | — | — | 1d10+14 R | 4 | — | — | [Balanced](../qualities/balanced-quality.md), [Tearing](../qualities/tearing-quality.md) |
 | [Astartes Chain Axe](../weapons/chain-axe.md) | — | — | 1d10+18 R | 4 | — | — | — |
-| [Astartes Bolt Pistol](../weapons/astartes-bolt-pistol.md) | 30m | S/3/– | 2d10+5 X | 5 | — | Full | Clip12, [Tearing](../qualities/tearing-quality.md) |
+| [Astartes Bolt Pistol](../weapons/astartes-bolt-pistol.md) | 30m | S/3/– | 2d10+5 X | 5 | 12 | Full | [Tearing](../qualities/tearing-quality.md) |
 | [Noise Marine Blastmaster](../weapons/blastmaster-hail-of-noise.md) | 150m | S/2/– | 1d10+12 E | 6 | — | — | [Devastating](../qualities/devastating-quality.md) [1], [Storm](../qualities/storm-quality.md) |
 | [Noise Marine Doom Siren](../weapons/doom-siren.md) | 30m | S/–/– | 1d10+12 E | 9 | — | — | [Flame](../qualities/flame-quality.md) |
 | [Noise Marine Sonic Blaster](../weapons/sonic-blaster.md) | 100m | S/2/4 | 1d10+9 E | 4 | — | — | [Storm](../qualities/storm-quality.md), [Tearing](../qualities/tearing-quality.md) |

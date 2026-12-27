@@ -39,8 +39,8 @@ sources:
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
 | Integrated Archeotech Lasblaster | Basic | 80m | S/–/4 | 1d10+6 E | 8 | — | — | [Tearing](../qualities/tearing-quality.md) |
-| Micro-Flamer | Pistol | 10m | S/–/– | 1d10+4 E | 2 | 8 | 2Full | [Flame](../qualities/flame-quality.md), [Reliable](../qualities/reliable-quality.md) |
-| Micro-Plasma | Pistol | 30m | S/2/– | 1d10+6 E | 6 | 12 | 3Full | [Maximal](../qualities/maximal-quality.md), [Overheats](../qualities/overheats-quality.md), [Reliable](../qualities/reliable-quality.md) |
+| Micro-Flamer | Pistol | 10m | S/–/– | 1d10+4 E | 2 | 8 | 2 Full | [Flame](../qualities/flame-quality.md), [Reliable](../qualities/reliable-quality.md) |
+| Micro-Plasma | Pistol | 30m | S/2/– | 1d10+6 E | 6 | 12 | 3 Full | [Maximal](../qualities/maximal-quality.md), [Overheats](../qualities/overheats-quality.md), [Reliable](../qualities/reliable-quality.md) |
 | Powered Gauntlet | — | — | — | 1d10+12 E | 6 | — | — | [Power Field](../qualities/power-field-quality.md), [Unwieldy](../qualities/unwieldy-quality.md) |
 | Electro-Claw | — | — | — | 2d10+5 E | 2 | — | — | [Shocking](../qualities/shocking-quality.md) |
 

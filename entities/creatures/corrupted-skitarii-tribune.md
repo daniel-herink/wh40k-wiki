@@ -36,7 +36,7 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Hellpistol](../weapons/hellpistol.md) | Pistol | 35m | S/2/– | 1d10+4 E | 7 | 40 | 2Full | — |
+| [Hellpistol](../weapons/hellpistol.md) | Pistol | 35m | S/2/– | 1d10+4 E | 7 | 40 | 2 Full | — |
 | Power Glaive | — | — | — | 1d10+13 E | 7 | — | — | [Power Field](../qualities/power-field-quality.md) |
 
 ### Special rules

@@ -3,7 +3,7 @@ title: "Dweller in the Heights"
 slug: dweller-in-the-heights
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [rt]
 tags: [creature, people-of-the-imperium, line-rt]
 sources:
@@ -32,9 +32,9 @@ sources:
 
 **Armour:** Rocky carapace (all 4)
 
-| Weapon | Damage | Pen | Special |
-|---|---|---|---|
-| Rocky protrusions | 1d10+8 I | — | pen 0 |
+| Weapon | Damage | Pen |
+|---|---|---|
+| Rocky protrusions | 1d10+8 I | 0 |
 
 ### Special rules
 

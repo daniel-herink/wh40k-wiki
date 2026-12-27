@@ -35,9 +35,9 @@ sources:
 
 **Gear:** Rags, trinkets and dubious intentions
 
-| Weapon | Range | RoF | Damage | Pen | Special |
-|---|---|---|---|---|---|
-| Xenos light pistol | 30m | S/–/– | 1d10+5 E | — | pen 0, clip 30, reload full, [reliable](../qualities/reliable-quality.md), [accurate](../qualities/accurate-quality.md) |
+| Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
+|---|---|---|---|---|---|---|---|
+| Xenos light pistol | 30m | S/–/– | 1d10+5 E | 0 | 30 | Full | [reliable](../qualities/reliable-quality.md), [accurate](../qualities/accurate-quality.md) |
 
 _Source: RT Lure of the Expanse, p. 130_
 

@@ -34,7 +34,7 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload |
 |---|---|---|---|---|---|---|
-| [Hand Cannon](../weapons/hand-cannon.md) with Dumdum bullets | 35m | S/–/– | 1d10+6 I | 3 | 5 | 2Full |
+| [Hand Cannon](../weapons/hand-cannon.md) with Dumdum bullets | 35m | S/–/– | 1d10+6 I | 3 | 5 | 2 Full |
 | Mono-Knife | 3m | — | 1d5+3 R | 2 | — | — |
 
 _Source: DH1 Haarlock's Legacy 3: Dead Stars, p. 64_

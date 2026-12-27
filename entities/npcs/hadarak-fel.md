@@ -76,10 +76,10 @@ _Source: RT Core Rulebook, p. 393_
 
 **Gear:** Captain’s finery, 4 bolt-pistol clips, personal vox, signet ring, respirator
 
-| Weapon | Range | RoF | Damage | Pen | Special |
-|---|---|---|---|---|---|
-| [Bolt pistol](../weapons/bolt-pistol.md) with red-dot laser sight | 30m | S/2/– | 1d10+5 X | — | pen 4, clip 8, reload full, [tearing](../qualities/tearing-quality.md) |
-| bestcraftsmanship mono-sword | — | — | 1d10+4 R | — | pen 2, [balanced](../qualities/balanced-quality.md) |
+| Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
+|---|---|---|---|---|---|---|---|
+| [Bolt pistol](../weapons/bolt-pistol.md) with red-dot laser sight | 30m | S/2/– | 1d10+5 X | 4 | 8 | Full | [tearing](../qualities/tearing-quality.md) |
+| bestcraftsmanship mono-sword | — | — | 1d10+4 R | 2 | — | — | [balanced](../qualities/balanced-quality.md) |
 
 _Source: RT Lure of the Expanse, p. 124_
 

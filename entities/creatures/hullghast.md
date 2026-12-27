@@ -110,8 +110,8 @@ _Source: DH1 Creatures Anathema, p. 10–11_
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| Club or sharpened bone | Melee | — | 0 | 1d10+3 [R] |
-| bite and claws | Melee | — | 3 | 1d10+4 [R], [Tearing](../qualities/tearing-quality.md) |
+| Club or sharpened bone | Melee | 1d10+3 R | 0 | — |
+| bite and claws | Melee | 1d10+4 R | 3 | [Tearing](../qualities/tearing-quality.md) |
 
 #### Special rules
 

@@ -42,12 +42,12 @@ sources:
 
 **Weapons:** Power Blade or Warp Staff, Laspistol or Hand Cannon
 
-| Weapon | Class | Range | Damage | Pen | Clip | Special |
-|---|---|---|---|---|---|---|
-| [Power Blade](../weapons/power-blade.md) | — | — | 1d10+8 E | 5 | — | [Power Field](../qualities/power-field-quality.md), [Balanced](../qualities/balanced-quality.md) |
-| [Warp Staff](../weapons/warp-staff.md) | — | — | 1d10 I | 0 | — | — |
-| [Laspistol](../weapons/laspistol.md) | Pistol | 30m | 1d10+2 E | 0 | 30 | Half, [Reliable](../qualities/reliable-quality.md) |
-| [Hand Cannon](../weapons/hand-cannon.md) | Pistol | 35m | 1d10+4 I | 2 | 5 | 2 Full |
+| Weapon | Class | Range | Damage | Pen | Clip | Reload | Special |
+|---|---|---|---|---|---|---|---|
+| [Power Blade](../weapons/power-blade.md) | — | — | 1d10+8 E | 5 | — | — | [Power Field](../qualities/power-field-quality.md), [Balanced](../qualities/balanced-quality.md) |
+| [Warp Staff](../weapons/warp-staff.md) | — | — | 1d10 I | 0 | — | — | — |
+| [Laspistol](../weapons/laspistol.md) | Pistol | 30m | 1d10+2 E | 0 | 30 | Half | [Reliable](../qualities/reliable-quality.md) |
+| [Hand Cannon](../weapons/hand-cannon.md) | Pistol | 35m | 1d10+4 I | 2 | 5 | 2 Full | — |
 
 _Source: BC Tome of Fate, p. 81_
 

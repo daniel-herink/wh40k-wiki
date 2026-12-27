@@ -53,10 +53,10 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Gear:** Rune-encrusted armour and flowing robes
 
-| Weapon | Range | RoF | Damage | Pen | Special |
-|---|---|---|---|---|---|
-| [Shuriken pistol](../weapons/shuriken-pistol.md) | 20m | S/3/5 | 1d10+2 | — | pen 4, clip 40, reload 2 full |
-| [Witchblade](../weapons/witchblade.md) | special | — | 1d10+14 | — | pen 5, [power field](../qualities/power-field-quality.md), [balanced](../qualities/balanced-quality.md) |
+| Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
+|---|---|---|---|---|---|---|---|
+| [Shuriken pistol](../weapons/shuriken-pistol.md) | 20m | S/3/5 | 1d10+2 | 4 | 40 | 2 Full | — |
+| [Witchblade](../weapons/witchblade.md) | special | — | 1d10+14 | 5 | — | — | [power field](../qualities/power-field-quality.md), [balanced](../qualities/balanced-quality.md) |
 
 #### Special rules
 

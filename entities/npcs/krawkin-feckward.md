@@ -48,11 +48,11 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Gear:** 4 bolt-pistol clips of Inferno shells
 
-| Weapon | Range | RoF | Damage | Pen | Special |
-|---|---|---|---|---|---|
-| Best-craftsmanship [bolt pistol](../weapons/bolt-pistol.md) | 30m | S/2/– | 1d10+5 X | — | pen 4, clip 8, reload full, [tearing](../qualities/tearing-quality.md) |
-| mono sword | — | — | 1d10+3 R | — | pen 2, [balanced](../qualities/balanced-quality.md) |
-| mono knife | — | — | 1d5+3 R | — | pen 2 |
+| Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
+|---|---|---|---|---|---|---|---|
+| Best-craftsmanship [bolt pistol](../weapons/bolt-pistol.md) | 30m | S/2/– | 1d10+5 X | 4 | 8 | Full | [tearing](../qualities/tearing-quality.md) |
+| mono sword | — | — | 1d10+3 R | 2 | — | — | [balanced](../qualities/balanced-quality.md) |
+| mono knife | — | — | 1d5+3 R | 2 | — | — | — |
 
 _Source: RT Lure of the Expanse, p. 125_
 

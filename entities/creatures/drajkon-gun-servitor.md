@@ -38,7 +38,7 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| [Shotcannon](../weapons/shotcannon.md) | 40m | S/3/– | 2d10 I | 0 | 24 | — | 2 Full, [Scatter](../qualities/scatter-quality.md), [Unreliable](../qualities/unreliable-quality.md) |
+| [Shotcannon](../weapons/shotcannon.md) | 40m | S/3/– | 2d10 I | 0 | 24 | 2 Full | [Scatter](../qualities/scatter-quality.md), [Unreliable](../qualities/unreliable-quality.md) |
 | [Heavy Flamer](../weapons/heavy-flamer.md) | 30m | S/–/– | 2d10+4 E | 4 | 10 | 2 Full | [Flame](../qualities/flame-quality.md) |
 
 _Source: DH1 Apostasy Gambit 3: The Chaos Commandment, p. 39_

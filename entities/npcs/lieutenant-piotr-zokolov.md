@@ -39,7 +39,7 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| Common Craftsmanship [Bolt Pistol](../weapons/bolt-pistol.md) | 30m | S/2/– | 1d10+5 X | 4 | 8 | — | 4 Full, [Tearing](../qualities/tearing-quality.md) |
+| Common Craftsmanship [Bolt Pistol](../weapons/bolt-pistol.md) | 30m | S/2/– | 1d10+5 X | 4 | 8 | 4 Full | [Tearing](../qualities/tearing-quality.md) |
 | Common Craftsmanship Hellgun w/Melee Attachment | 110m | S/3/– | 1d10+4 E | 3 | 40 | 3 Full | — |
 | Best Craftsmanship [Chainsword](../weapons/chainsword.md) | — | — | 1d10+7 R | 2 | — | — | [Balanced](../qualities/balanced-quality.md), [Tearing](../qualities/tearing-quality.md), +10 to Parry |
 | Common Craftsmanship Combat Knife/ Bayonet | 3m | — | 1d5+4 R | 2 | — | — | [Balanced](../qualities/balanced-quality.md), Mono |
