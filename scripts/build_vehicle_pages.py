@@ -17,6 +17,7 @@ from build_corruption_pages import paragraphs  # noqa: E402
 from build_item_pages import slugify  # noqa: E402
 from build_item_pages import source_label as book_label  # noqa: E402
 from page_io import snapshot, write_page  # noqa: E402
+import vehicle_rules  # noqa: E402
 from vehicle_profile import missing, parse, weapons  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -227,6 +228,8 @@ def main() -> int:
     done += variants(args, meta, data, link)
     engines, done = [e for e in done if e.get("creature")], [e for e in done if not e.get("creature")]
     pages = trait_page(args, meta, today)
+    body, src = vehicle_rules.rules_page(lambda b: paragraphs(args.raw_dir, meta[b]), LINES, SHORT, lambda b, line, p: f"_Source: {source_label({'slug': b, 'line': line})}, p. {p}_")
+    pages[args.out / RULES / "driving-and-vehicle-combat.md"] = front("Driving and vehicle combat", "driving-and-vehicle-combat", "vehicle-rules", ["vehicle-rules"], ["rt", "dw", "bc", "ow", "dh2"], src, today) + ["# Driving and vehicle combat", ""] + body
     traits = {re.sub(r"[^a-z0-9]", "", h.lower()): f"../vehicle-rules/vehicle-traits.md#{anchor(h)}" for h in re.findall(r"(?m)^### (.+)$", "\n".join(pages[args.out / RULES / "vehicle-traits.md"]))}
     by = {}
     for e in done:
@@ -279,7 +282,7 @@ def main() -> int:
             out += [f"_Source: {source_label({'slug': intro['book'], 'line': meta[intro['book']]['line']})}, p. {rows[a][0]}–{rows[z][0]}_"]
         pages[args.out / FOLDER / f"{hull_slug[h]}.md"] = out + [""]
     out = front("Vehicles", FOLDER, "index", ["vehicle", "index"], [x for x in order if any(e["line"] == x for e in done)], sorted({f"{e['line']}/{e['book']}" for e in done}), today)
-    out += ["# Vehicles", "", "Vehicles by group. Rules: [Vehicle traits](../vehicle-rules/vehicle-traits.md).", "", "**Hulls with several patterns:** " + ", ".join(f"[{h}]({hull_slug[h]}.md)" for h in sorted(hulls)), ""]
+    out += ["# Vehicles", "", "Vehicles by group. Rules: [Vehicle traits](../vehicle-rules/vehicle-traits.md), [Driving and vehicle combat](../vehicle-rules/driving-and-vehicle-combat.md).", "", "**Hulls with several patterns:** " + ", ".join(f"[{h}]({hull_slug[h]}.md)" for h in sorted(hulls)), ""]
     for g in sorted({es[0]["group"] for es in by.values()}):
         out += [f"## {g}", "", "| Vehicle | Game line | Type | Structural integrity | Source |", "|---|---|---|---|---|"]
         out += [f"| [{n}]({slug[n]}.md) | {SHORT[e['line']]} | {e['f'].get('Type') or (f'variant of {e['base']}' if e.get('base') else '—')} | {e['f'].get('Structural Integrity') or '—'} | {source_label({'slug': e['book'], 'line': e['line']})}, p. {e['page']} |" for n, es in sorted(by.items()) if es[0]["group"] == g for e in es] + [""]

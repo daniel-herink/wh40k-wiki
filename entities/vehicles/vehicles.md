@@ -35,7 +35,7 @@ sources:
 
 # Vehicles
 
-Vehicles by group. Rules: [Vehicle traits](../vehicle-rules/vehicle-traits.md).
+Vehicles by group. Rules: [Vehicle traits](../vehicle-rules/vehicle-traits.md), [Driving and vehicle combat](../vehicle-rules/driving-and-vehicle-combat.md).
 
 **Hulls with several patterns:** [Dreadnought](dreadnought-patterns.md), [Hellhound](hellhound-patterns.md), [Knight Frame](knight-frame-patterns.md), [Land Raider](land-raider-patterns.md), [Land Speeder](land-speeder-patterns.md), [Leman Russ](leman-russ-patterns.md), [Rhino](rhino-patterns.md), [Salamander](salamander-patterns.md), [Sentinel](sentinel-patterns.md), [Tauros](tauros-patterns.md)
 
