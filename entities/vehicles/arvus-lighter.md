@@ -3,7 +3,7 @@ title: "Arvus Lighter"
 slug: arvus-lighter
 type: vehicle
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-28
 lines: [rt, dh2]
 tags: [vehicle, aircraft-and-attack-craft, line-rt, line-dh2]
 sources:
@@ -110,7 +110,7 @@ _Source: RT Into the Storm, p. 181_
 |---|---|---|---|
 | Armour | 22 | 20 | 20 |
 
-**Vehicle traits:** [Enclosed](../vehicle-rules/vehicle-traits.md#enclosed-dh2), [Environmentally Sealed](../vehicle-rules/vehicle-traits.md#environmentally-sealed-dh2), Flyer, [Rugged](../vehicle-rules/vehicle-traits.md#rugged-dh2)
+**Vehicle traits:** [Enclosed](../vehicle-rules/vehicle-traits.md#enclosed-dh2), [Environmentally Sealed](../vehicle-rules/vehicle-traits.md#environmentally-sealed-dh2), [Flyer](../vehicle-rules/vehicle-traits.md#flyer-dh2), [Rugged](../vehicle-rules/vehicle-traits.md#rugged-dh2)
 
 **Crew:** Pilot
 

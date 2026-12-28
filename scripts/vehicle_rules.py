@@ -118,9 +118,10 @@ BOOKS = [
     ("dh2-core-rulebook", [(186, 188), (251, 264)], [(252, "MODIFIER TYPES"), (252, "+0 Clear"), (252, "–5 Rough"), (252, "Deep mud"), (252, "Flowing water"), (253, "ACTION TYPE"), (253, "Move Tactical Speed, enem"), (253, "Move double"), (253, "Move Tactical Speed and"),
       (253, "Jink Reaction"), (253, "Ram! Full"), (253, "Attack, Concentration, Rider"), (253, "Tactical Manoeuvring Varies"), (255, "D100 ROLL"), (255, "Motive 01"), (255, "61–80"), (255, "81–100"), (256, "D10 ROLL"), (256, "1–4 45"), (256, "5–6 Str"), (256, "7–10 45"),
       (261, "REPAIR TEST MODIFIER"), (261, "Revered and"), (261, "Field base with"), (261, "Area free"), (261, "Required tools"), (261, "Rudimentary or"), (261, "Ruined forge"), (261, "A blistering"), (262, "DEGREES OF SUCCESS"), (264, "D10 ROLL"), (264, "1-9 Roll"), (264, "10 Something")], []),
+    ("dh2-enemies-without", [(55, 55)], [], []),
 ]
 START = {("ow-core-rulebook", 213): "VEHICLE TRAITS", ("dh2-core-rulebook", 188): "vehicle traits"}      # the first block of pages ends here: the traits have a page of their own
-BEGIN = {"dh2-core-rulebook": [(186, "vehicles and mounts"), (251, "vehicle combat")]}
+BEGIN = {"dh2-core-rulebook": [(186, "vehicles and mounts"), (251, "vehicle combat")], "dh2-enemies-without": [(55, "aircraft in dark heresy")]}
 INLINE = ["REPAIRING VEHICLES", "WEAPONS, WEAPON MOUNTING, AND FIRING ARCS", "OUT OF CONTROL (WHEELED & TRACKED VEHICLES)", "CRASHING (SKIMMERS)", "FALLING OVER (WALKERS)", "VEHICLES ON FIRE", "CREW INSIDE A FLAMING VEHICLE", "FLAMING CREW INSIDE VEHICLE",
           "WeaPons, WeaPon mounting, and firing arCs", "out of Control, Crashing, and falling over"]
 DIAGRAM = re.compile(r"(?i)^#* ?(?:diagram \d.*|(?:front|left|right|rear)(?: (?:front|left|right|rear))*|\+?[–-]?\d+[+]?|\d+ ?[–-] ?\d+|•.* • .* •)$")
@@ -131,7 +132,7 @@ def heading(x):
     x = x.lstrip("# ").strip().rstrip(":").lower().title().replace("’S", "’s").replace("'S", "'s")
     x = re.sub(r"(?<!^)\b(And|Of|Or|In|A|The|To|By|His|On|Vs)\b", lambda m: m[0].lower(), x)
     x = re.sub(r"^Chapter \w+: ", "", x)
-    return {"Vehicles on Fire": "Vehicles on Fire", "Tacticaland Cruising Speed": "Tactical and Cruising Speed", "Attacking Inaerial Combat": "Attacking in Aerial Combat", "Vehicleacquisition": "Vehicle Acquisition"}.get(x, x).replace("&", "and")
+    return {"Flying An Aircraft": "Flying an Aircraft", "Aerial Manoeuvre: Lock on": "Aerial Manoeuvre: Lock On", "Vehicles on Fire": "Vehicles on Fire", "Tacticaland Cruising Speed": "Tactical and Cruising Speed", "Attacking Inaerial Combat": "Attacking in Aerial Combat", "Vehicleacquisition": "Vehicle Acquisition"}.get(x, x).replace("&", "and")
 
 
 def rules_page(load, lines, short, cite):
@@ -199,7 +200,8 @@ def rules_page(load, lines, short, cite):
             one = rest.pop(i)
             j = next(n for n, (r, x) in enumerate(rest) if r == q and x.lstrip("# ").startswith(b))
             rest.insert(j + 1, one)
-        out += [f"## {lines[line]}", ""]
+        if f"## {lines[line]}" not in out:
+            out += [f"## {lines[line]}", ""]
         text = []
         for p, x in rest + [(0, "#### end")]:
             if x.startswith("#"):
@@ -222,13 +224,19 @@ def rules_page(load, lines, short, cite):
             out += [f"### Tables ({short[line]})", ""]
         for n, title, t in charts:
             out += [f"#### {title} (Table {n.replace('–', '-')})", "", *t, ""]
-        out += [cite(book, line, ", ".join(f"{a}–{z}" for a, z in spans)), ""]
+        out += [cite(book, line, ", ".join(f"{a}–{z}" if z > a else str(a) for a, z in spans)), ""]
         sources += [f"{line}/{book} p{p}" for a, z in spans for p in range(a, z + 1)]
     return out, sources
 
 
 def mend(book, rows):
     """RT Into the Storm p. 171: words of two paragraphs stand apart from them, and the kinds of vehicles come before their heading."""
+    if book == "dh2-enemies-without":                        # a section of its own; the trait has its text on the page of the traits
+        flyer = [i for i, (p, x) in enumerate(rows) if p == 55 and x.startswith(("New Vehicle Trait: Flyer", "• Flyers must move"))]
+        if len(flyer) != 2:
+            raise SystemExit(f"{book} p. 55: the Flyer trait has {len(flyer)} paragraphs")
+        rows = [(p, "The new vehicle trait for aircraft: [Flyer](vehicle-traits.md#flyer-dh2)." if i == flyer[0] else x) for i, (p, x) in enumerate(rows) if i != flyer[1]]
+        return [(p, x.replace("#### Aircraft in", "## Aircraft in")) for p, x in rows]
     if book != "rt-intothestorm":
         return rows
     page = [x for p, x in rows if p == 171]

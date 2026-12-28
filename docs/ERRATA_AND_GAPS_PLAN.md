@@ -29,12 +29,9 @@ Decided: these stay on the errata pages only.
 
 DW: Tyranid Encounters table and Overturned Land Hauler (Extraction, Core Rulebook). BC: Commodity Stalls (Game Master's Kit). Decided: they stay on the errata pages only, as the wiki has no adventure pages.
 
-## 4. Waiting for rules that are missing (2)
+## 4. Waiting for rules that are missing (0)
 
-| Missing section | Source | Entries waiting |
-|---|---|---|
-| DH2 Profane Objects (Foundation Stone of House Dane) | Enemies Within p. 53-57 | 1 |
-| DH2 cults and their clues | Enemies Within p. 126-142 | 1 |
+None. The 16 entries without a place stay on the errata pages only, as decided.
 
 ## 5. Other missing rules found on the way
 
@@ -47,7 +44,7 @@ No errata wait for these.
 | DW | support assets (Rites of Battle p. 210-228); Heroic Legacies (The Emperor's Chosen p. 78-97); space hulk generator (Ark of Lost Souls p. 92-118); followers (First Founding p. 106-112); Massed Battles, further Horde rules (Mark of the Xenos p. 131-143) |
 | BC | Creating Minions (Core p. 136-140); conversion between game lines (p. 281-287); Legacy Weapons, formations (Tome of Blood p. 51-74, without the rituals); daemon engines and conquest (Tome of Decay p. 49-88); superior Minions, social conflict (Tome of Excess p. 44-77); investigations (Tome of Fate p. 60-76, without the rituals) |
 | OW | Mounts, new Orders (Hammer of the Emperor p. 106-112, 131-144; Shield of Humanity p. 101-123); formations (Enemies of the Imperium p. 126-137); vehicle squadrons (Core p. 381-384) |
-| DH2 | Inquests, radical tools (Enemies Within p. 63-78); xenos relics, Explications, radical tools (Enemies Without p. 60-75); xenos remnants generator (p. 130-143); encounter and XP rules (Core p. 372-384) |
+| DH2 | GM tools for step 8: sub-plots, Hereticus mysteries, themes and Subtlety (Enemies Within p. 134-138, 142-145); space travel, xenos remnants generator, Xenos adventures (Enemies Without p. 134-144); daemonic names, Warp Phenomena, Malleus adventures (Enemies Beyond p. 135-143); Nemeses (Game Master's Kit p. 26-32); encounters, managing investigations (Core p. 368-371); encounter and XP rules (Core p. 372-384) |
 
 Some of these sections are partly covered already, for example talents, powers and items that have their own pages.
 
@@ -58,7 +55,7 @@ Some of these sections are partly covered already, for example talents, powers a
 3. Done (entities/rules/availability.md, requisition.md, weapon-profiles.md): availability, craftsmanship, money and Requisition (DH1, RT, DW), and the weapon classes and profiles of all six lines. Cleared 4 entries.
 4. Done (entities/character-creation/chapter-creation-dw.md, trials-of-the-aspirant-dw.md, demeanours-dw.md): Deathwatch Chapter creation, Trials of the Aspirant and the Codex Demeanours (Rites of Battle p. 9-44). Cleared 4 entries.
 5. Done (entities/dark-arts/, rules/infamy.md): daemon weapons, sorcery and rituals, daemonhosts, possession, True Names, Dark Pacts, relics and wards across DH1, BC and DH2, with sacrificing Infamy. Cleared 1 entry.
-6. DH2 Inquests, cults, relics and Explications. Clears 2.
+6. Done (entities/inquisition/): DH2 Inquests, Explications, radical services, Profane Objects, Xenos Relics, creating cults, clues by Ordo; also Reinforcement Characters in play, aircraft and the Jokaero weaponsmith on existing pages. Cleared 2 entries.
 7. The rest of the player-facing rules in section 5, by line.
 8. GM generators and campaign tools (xenos, daemon and space hulk generators, Nemesis Path, conquest): decided, after all the others.
 

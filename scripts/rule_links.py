@@ -146,6 +146,7 @@ GENERAL = [
     (r"Planetary Bombardments?", "=../ground-wars/large-scale-warfare.md#planetary-bombardment", {"rt": ""}),
     (r"Navigator Powers?", "=../navigators/navigator-powers.md", {"rt": ""}), (r"Lidless Stare", "=../navigators/navigator-powers.md#the-lidless-stare", {"rt": ""}),
     (r"Demeanours?", "=../character-creation/demeanours-dw.md", {"dw": ""}),
+    (r"Inquests?", "=../inquisition/inquests.md", {"dh2": ""}), (r"Explications?", "=../inquisition/explications.md", {"dh2": ""}),
     (r"Contempt of the Warp", "=../dark-arts/chaos-rituals.md", {"dh1": "", "bc": ""}), (r"Daemonic Mastery(?: [Tt]ests?)?", "=../dark-arts/chaos-rituals.md", {"dh1": "", "bc": "", "dh2": ""}),
     (r"[Dd]aemon [Ww]eapons?", "=../dark-arts/daemon-weapons.md", {"dh1": "", "bc": "", "dh2": ""}), (r"Dark Pacts?", "=../dark-arts/dark-pacts.md", {"dh1": "", "dh2": ""}),
     (r"True Names?", "=../dark-arts/true-names-and-sacred-numbers.md", {"bc": "", "dh2": ""}), (r"[Dd]aemonhosts?", "=../dark-arts/daemonhosts.md", {"dh1": "", "dh2": ""}),

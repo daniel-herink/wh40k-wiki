@@ -3,7 +3,7 @@ title: "Vehicle traits"
 slug: vehicle-traits
 type: vehicle-rules
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-28
 lines: [bc, ow, dh2]
 tags: [vehicle-rules, line-bc, line-ow, line-dh2]
 sources:
@@ -16,6 +16,7 @@ sources:
   - "dh2/dh2-core-rulebook p188"
   - "dh2/dh2-core-rulebook p189"
   - "dh2/dh2-core-rulebook p190"
+  - "dh2/dh2-enemies-without p55"
   - "dh2/dh2-dark-heresy-2nd-ed-faq-v12 p12"
 ---
 
@@ -313,6 +314,21 @@ The following rules apply to a Wheeled vehicle:
 - Wheeled mechanisms are generally far less complex than those belonging to tracked vehicles. Repairing Critical damage to the vehicle’s Motive Systems, as well as any lasting Motive System damage (such as Motive Systems Damaged, Motive Systems Crippled, etc.) takes half as long as normal (see page 259).
 
 _Source: DH2 Core Rulebook, p. 188–191_
+
+### Flyer (DH2)
+
+The following rules apply to a vehicle with the Flyer vehicle trait:
+
+- Flyers must move at least their Tactical Speed every turn; a flyer moving less than this descends by one level of Altitude at the start of the pilot’s turn.
+- As a general rule, a flyer can only turn 45° (instead of 90°) each time it moves its own length in distance. It can turn more than once during a given Movement action, provided it moves a sufficient distance each time.
+- Flyers can have their Altitude changed via the Tactical Manoeuvring action, altering their Altitude by one level higher or lower. Altitudes can be increased only when using a Full Action in this way.
+- Flyers ignore ground terrain while airborne (except in the case of mountains, hive cities, or other exceedingly tall features).
+- Flyers that go Out of Control while airborne immediately descend by one Altitude level and turn in a three-dimensional random direction using the Scatter Diagram on page 230 of the Dark Heresy Core Rulebook. This can result in a ground crash (see below).
+- Unless it is already at ground level, a flyer that is destroyed automatically crashes (see below).
+- Firing on an airborne flyer incurs a –20 penalty to Ballistic Skill tests on top of any other penalties. Flyers at High or Orbital Altitudes cannot be targeted by ground forces unless a weapon or user has a special ability allowing for this.
+- A flyer that crashes for any reason is treated as a skimmer crashing from a height of 10 metres or higher, as described on page 256 of the Dark Heresy Core Rulebook.
+
+_Source: DH2 Enemies Without, p. 55_
 
 <!-- errata -->
 

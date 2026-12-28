@@ -65,7 +65,7 @@ SPEC = {
         DH1: [(187, "Investigation", 187, "Combat")], RT: [(264, "Exploration", 265, "Movement")], DH2: [(281, "Investigation", 286, "Fear, Madness, and Damnation")]}),
     "interaction": ("Interaction", "Interaction Skills, disposition, personalities", {DW: [(276, "Interaction", 277, "Fear and Damnation")], BC: [(277, "Interaction", 278, "Terror and Madness")], DH2: [(278, "Social Interaction", 281, "Investigation")]}),
     "narrative-time": ("Narrative Time and Encounters", "encounters, travel, downtime, starvation", {DH2: [(265, "Narrative Time", 269, "Influence and Subtlety")]}),
-    "reinforcement-characters": ("Reinforcement Characters", "calling in powerful allies", {DH2: [(295, "Reinforcement Characters", 296, None)]}),
+    "reinforcement-characters": ("Reinforcement Characters", "calling in powerful allies", {DH2: [(295, "Reinforcement Characters", 297, None)]}),
 }
 GARBLED = {"ONEY M": "Money", "VAILABILITY A": "Availability", "RAFTSMANSHIP C": "Craftsmanship", "EAPONS W": "Weapons", "estS T": "Tests", "OF ATE F": "The Role of Fate", "OVEMENT M": "Movement", "IFTING L": "Moving and Lifting", "IGHTING L": "Lighting", "LYING F": "Flying", "OMBAT C": "Combat", "InINitITiIaAtTIiVvEe Actions": "Initiative",
            "NJURY I": "Injury", "NVESTIGATION I": "Investigation", "Injury A": "Injury", "Critical Damage CRITICAL DAMAGE": "Critical Damage", "Special Image SPECIAL DAMAGE": "Special Damage", "Other Actions The Attack": "Other Actions", "CONDITIONS AND SPECIAL": "Conditions and Special Damage", "FOR OTHERS": "Obtaining Items and Services for Others", "Low": "Low Altitude", "High": "High Altitude", "Hovering": "Hovering Altitude"}

@@ -26,4 +26,4 @@ The printed rules of the wiki stay as they are; the corrections stand on the pag
 | [Deathwatch](errata-dw.md) | DW Living Errata v1.1 | 133 | 130 |
 | [Black Crusade](errata-bc.md) | BC Errata | 74 | 71 |
 | [Only War](errata-ow.md) | OW Living Errata v1.0 | 41 | 41 |
-| [Dark Heresy (2nd ed.)](errata-dh2.md) | DH2 Errata and FAQ v1.2 | 148 | 144 |
+| [Dark Heresy (2nd ed.)](errata-dh2.md) | DH2 Errata and FAQ v1.2 | 148 | 146 |

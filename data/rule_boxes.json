@@ -58,5 +58,21 @@
     ],
     "category": "vehicle-upgrades",
     "applies_to": "the vehicle upgrades of Only War"
+  },
+  {
+    "slug": "dh2-enemies-without",
+    "line": "dh2",
+    "page": 54,
+    "title": "Jokaero Weapon Modifications",
+    "intro": "Baffling creatures, the Jokaero",
+    "starts_with": "A Jokaero is a Service",
+    "name": "",
+    "kinds": [
+      "gear"
+    ],
+    "category": "weapon-upgrades",
+    "table": "2-7",
+    "table_file": "inquisition_tables.json",
+    "applies_to": "weapons given to a Jokaero Weaponsmith in Dark Heresy (2nd ed.)"
   }
 ]

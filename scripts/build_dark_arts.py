@@ -76,7 +76,7 @@ SEE = {
     "daemonhosts": "[Chaos Rituals](chaos-rituals.md), [Possession and Exorcism](possession-and-exorcism.md)",
     "possession-and-exorcism": "[Daemonhosts](daemonhosts.md), [Ritual List](ritual-list.md), [Corruption Points](../corruption-and-mutation/corruption-points.md)",
     "true-names-and-sacred-numbers": "[Chaos Rituals](chaos-rituals.md)", "dark-pacts": "[Chaos Rituals](chaos-rituals.md), [Sorcery](sorcery.md)",
-    "unholy-relics-and-wards": "[Daemon Weapons](daemon-weapons.md), [Chaos Rituals](chaos-rituals.md)",
+    "unholy-relics-and-wards": "[Daemon Weapons](daemon-weapons.md), [Chaos Rituals](chaos-rituals.md), [Profane Objects](../inquisition/profane-objects.md)",
 }
 # headings that are the first row of a table, or a second copy
 FALSE = re.compile(r"(?i)roll d100 effect|† ?modifier condition|roll class of entity.*|roll attribute effect|ritual circumstance modifier|test result|characteristic|unleash|resist|the daemon")

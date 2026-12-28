@@ -3,7 +3,7 @@ title: "Aquila Lander"
 slug: aquila-lander
 type: vehicle
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-28
 lines: [rt, dh2]
 tags: [vehicle, aircraft-and-attack-craft, line-rt, line-dh2]
 sources:
@@ -73,7 +73,7 @@ _Source: RT Into the Storm, p. 181_
 |---|---|---|---|
 | Armour | 24 | 24 | 20 |
 
-**Vehicle traits:** [Enclosed](../vehicle-rules/vehicle-traits.md#enclosed-dh2), [Environmentally Sealed](../vehicle-rules/vehicle-traits.md#environmentally-sealed-dh2), Flyer, [Skimmer](../vehicle-rules/vehicle-traits.md#skimmer-dh2)
+**Vehicle traits:** [Enclosed](../vehicle-rules/vehicle-traits.md#enclosed-dh2), [Environmentally Sealed](../vehicle-rules/vehicle-traits.md#environmentally-sealed-dh2), [Flyer](../vehicle-rules/vehicle-traits.md#flyer-dh2), [Skimmer](../vehicle-rules/vehicle-traits.md#skimmer-dh2)
 
 **Crew:** Pilot
 

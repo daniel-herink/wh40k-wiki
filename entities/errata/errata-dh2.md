@@ -3,7 +3,7 @@ title: "Errata and FAQ: Dark Heresy (2nd ed.)"
 slug: errata-dh2
 type: errata
 created: 2026-12-27
-updated: 2026-12-27
+updated: 2026-12-28
 lines: [dh2]
 tags: [errata, line-dh2]
 sources:
@@ -405,6 +405,8 @@ Repressor Armoured Transport (page 51): Replace the vehicle’s characteristics 
 
 Foundation Stone of House Dane (page 54): Under “Using the Object,” replace the third sentence with the following: “By the same token, cultists that believe they are either fighting for, or in defence of, the stone gain the Adamantium Faith talent and the Hatred talent for anyone—including rival cultists—attempting to take the stone (or what they think is the stone) away from them.”
 
+**On:** [Foundation Stone of House Dane (DH2)](../inquisition/profane-objects.md)
+
 Tooth Taker (page 83): Replace the Heavy Hunting Dagger profile with the following:
 
 | Weapon | Class | Rng | RoF | Dmg | Pen | Clip | Rld | Wt | Avl | Special |
@@ -438,6 +440,8 @@ Provosian Adjucator (page 117): Replace the Poisoned Mono-Stilleto profile with 
 **On:** [Pravosian Adjudicator](../creatures/pravosian-adjudicator.md)
 
 Supernatural Clues (Page 140): Replace the term “Supernatural Clues” with “Unnatural Clues” in the title and other instances on the page.
+
+**On:** [Unnatural Clues (DH2, Enemies Within)](../inquisition/clues-by-ordo.md)
 
 _Source: DH2 Errata and FAQ v1.2, p. 6–7_
 

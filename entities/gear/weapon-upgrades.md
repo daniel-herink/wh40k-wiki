@@ -3,7 +3,7 @@ title: "Weapon Upgrades"
 slug: gear/weapon-upgrades
 type: gear-category
 created: 2026-12-18
-updated: 2026-12-27
+updated: 2026-12-28
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [gear, weapon-upgrades] 
 sources:
@@ -1853,6 +1853,50 @@ _Source: DH2 Enemies Beyond, p. 46_
 As many Imperial Guardsmen are quick to attest, one of the greatest difficulties of using las-weapons is their visibility. Where projectile weapons can have their report dampened with relative ease, the distinctive luminescence and familiar crack of a lasgun are not so easily concealed. The mercenary Whisper-bolt weapons require a replacement for the emitters in the barrel, discharging las-blasts that are all but invisible and which create a far less noticeable sound. Perception-based Tests to notice shots made from a las weapon with this upgrade suffer an additional –20 penalty, and can only be attempted at half the normal distance. However, the necessary changes mean that the discharges are less intense and less deadly, reducing the weapon’s damage by 1. Upgrades: Any Pistol- or Basic-class Las weapon.
 
 _Source: RT Hostile Acquisitions, p. 61_
+
+## Jokaero Weapon Modifications
+
+Applies to: weapons given to a Jokaero Weaponsmith in Dark Heresy (2nd ed.).
+
+Baffling creatures, the Jokaero often appear as docile apes but are actually intuitive masters of technology. While meaningful communication with them is nearly impossible, they can take a pile of scrap and turn it into a dangerous weapon, a suit of power armour, or starship components—all with seemingly no effort. How or why they do this remains a mystery, but anyone lucky enough to hold the service of a Jokaero Weaponsmith has a doorway to many powerful, if random, devices.
+
+A Jokaero is a Service as per page 178 of the Dark Heresy Core Rulebook, with an Availability of Extremely Rare and requiring an Influence of 50 or higher. An Acolyte can give a weapon to a Jokaero for modification, rolling up to four times on Table 2–7: Jokaero Modifications and applying all the results. The weapon’s owner can ignore or re-roll results inapplicable to that weapon (such as Fluid Action on a melee weapon). If one or more results come up as Aesthetic Alteration, however, discard the other results and reduce the warband’s Subtlety by 1d5 to represent the unearthly new appearance. Each weapon takes twenty-four hours to modify and the results are permanent (even if they are of no use). The Jokaero, for unknown reasons, refuse to modify the same weapon twice.
+
+**Table 2–7: Jokaero Modifications**
+
+| d100 Roll | Minor Power |
+| --- | --- |
+| 01–17 | Aesthetic Alteration |
+| 18–20 | Accurate |
+| 20–22 | Balanced |
+| 23–25 | Compact |
+| 26–28 | Custom Grip |
+| 29–31 | Deactivated Safety Features |
+| 32–34 | Fire Selector |
+| 35–37 | Fluid Action |
+| 38–40 | Forearm Weapon Mount |
+| 41–43 | Silencer |
+| 44–46 | Melee Attachment |
+| 47–49 | Modified Stock |
+| 50–52 | Mono |
+| 53–55 | Motion Predictor |
+| 56–58 | Pistol Grip |
+| 59–61 | Proven (3) |
+| 62–64 | Quick Release |
+| 65–67 | Razor Sharp |
+| 68–70 | Reinforced |
+| 71–73 | Reliable |
+| 74–76 | Good Craftsmanship |
+| 77–79 | Storm |
+| 80–82 | Suspensors |
+| 83–85 | Targeter |
+| 86–88 | Tox Dispenser |
+| 89–91 | Twin-Linked |
+| 92–94 | Vengeful (9) |
+| 95–97 | Vox-Operated |
+| 98–100 | Best Craftsmanship |
+
+_Source: DH2 Enemies Without, p. 54_
 
 <!-- errata -->
 

@@ -3,7 +3,7 @@ title: "Driving and vehicle combat"
 slug: driving-and-vehicle-combat
 type: vehicle-rules
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-28
 lines: [rt, dw, bc, ow, dh2]
 tags: [vehicle-rules, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -62,6 +62,7 @@ sources:
   - "dh2/dh2-core-rulebook p262"
   - "dh2/dh2-core-rulebook p263"
   - "dh2/dh2-core-rulebook p264"
+  - "dh2/dh2-enemies-without p55"
   - "rt/rt-errata-v-1-4-hq p9"
   - "ow/ow-only-war-living-errata-v1-0-hqfin p3"
   - "dh2/dh2-dark-heresy-2nd-ed-faq-v12 p4"
@@ -1600,6 +1601,36 @@ As noted in a number of results on the Vehicle Critical Effect tables, it is pos
 | 10 | Something explosive ignites, and the vehicle suffers 8 Critical damage to the Hull (ignoring Armour). |
 
 _Source: DH2 Core Rulebook, p. 186–188, 251–264_
+
+### Aircraft in Dark Heresy (DH2)
+
+Piloting an aircraft is significantly more complex than driving a ground vehicle. Many pilots can spend years in perfecting the art of aerial manoeuvres and learning how to push their machines to the limits. The following rules provide the means for using aircraft in Dark Heresy.
+
+Flying uses the same rules for driving ground vehicles (see page 250 of the Dark Heresy Core Rulebook). Flying vehicles use Altitudes as described on page 249 of the Dark Heresy Core Rulebook (Low, High), with an Altitude of Ground below that of Low for takeoff and landing. If a flyer also has the Skimmer vehicle trait, then it can also fly at the Hovering Altitude. If noted in its rules, a flyer can also venture above High Altitude into the new Altitude of Orbital and enter the airless space surrounding a planetary body.
+
+The new vehicle trait for aircraft: [Flyer](vehicle-traits.md#flyer-dh2).
+
+#### Flying an Aircraft (DH2)
+
+A pilot must have [Operate](../skills/operate-skill.md) (Aeronautica) skill before using an aircraft, but standard flying does not require any Operate tests once airborne (in the same manner as driving a ground vehicle in normal operation). A pilot can use applicable vehicle combat actions as listed on page 251 of the Dark Heresy Core Rulebook, along with the two new aerial manoeuvres below:
+
+#### Aerial Manoeuvre: Lock On (DH2)
+
+**Type:** Half Action
+
+**Subtype:** Movement
+
+The pilot attempts to get behind his adversary As part of this action, the pilot makes an Opposed Challenging (+0) [Operate](../skills/operate-skill.md) test against a single enemy craft. If he succeeds, and is able to end his movement so that his craft is able to target that craft, then he and each other character aboard his craft gains a +20 bonus to Ballistic Skill tests against that opponent. If he scores 3 or more degrees of success higher than the opponent, he can also immediately fire any pilot-controlled weapons at that enemy as a Free Action. Other enemies, however, gain a +10 bonus to Ballistic Skill tests against the pilot’s craft until the start of the pilot’s next turn.
+
+#### Aerial Manoeuvre: Tight Turn (DH2)
+
+**Type:** Full Action
+
+**Subtype:** Concentration, Movement
+
+As part of this action, the pilot makes a Challenging (+0) [Operate](../skills/operate-skill.md) test. The vehicle moves its Tactical Speed, following the standard combat movement restrictions. If he succeeds on the test, he may turn the vehicle make a 90° each time it moves its own length in distance (instead of only 45°) and may increase or decrease the flyer’s Altitude by one level.
+
+_Source: DH2 Enemies Without, p. 55_
 
 <!-- errata -->
 

@@ -575,6 +575,10 @@ def trait_page(args, meta, today):
             else:
                 out += [x, ""]
         out += [f"_Source: {source_label({'slug': b, 'line': line})}, p. {a}–{z}_".replace(f"{a}–{a}_", f"{a}_"), ""]
+    b = "dh2-enemies-without"
+    first, items = [next(x for p, x in paragraphs(args.raw_dir, meta[b]) if p == 55 and x.startswith(s)) for s in ("New Vehicle Trait: Flyer ", "• Flyers must move")]
+    out += ["### Flyer (DH2)", "", first.replace("New Vehicle Trait: Flyer ", ""), "", *("- " + y.strip() for y in items.split("•") if y.strip()), "", f"_Source: {source_label({'slug': b, 'line': 'dh2'})}, p. 55_", ""]
+    src.append(f"dh2/{b} p55")
     return {args.out / RULES / "vehicle-traits.md": front("Vehicle traits", "vehicle-traits", "vehicle-rules", ["vehicle-rules"], ["bc", "ow", "dh2"], src, today) + out}
 
 

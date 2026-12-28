@@ -20,7 +20,7 @@ sources:
 
 # Unholy Relics and Wards
 
-**See also:** [Daemon Weapons](daemon-weapons.md), [Chaos Rituals](chaos-rituals.md)
+**See also:** [Daemon Weapons](daemon-weapons.md), [Chaos Rituals](chaos-rituals.md), [Profane Objects](../inquisition/profane-objects.md)
 
 ## Dark Heresy (1st ed.)
 

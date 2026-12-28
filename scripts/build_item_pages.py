@@ -727,6 +727,13 @@ def main() -> int:
         text = block_starting(args.raw_dir / b["line"] / b["slug"] / f"{b['slug']}-full.md", b["page"], b["starts_with"])
         if not text:
             sys.exit(f"rule_boxes.json: text not found: {b['title']}")
+        if b.get("intro"):
+            intro = block_starting(args.raw_dir / b["line"] / b["slug"] / f"{b['slug']}-full.md", b["page"], b["intro"])
+            text = f"{intro or sys.exit('rule_boxes.json: introduction not found: ' + b['title'])}\n\n{text}"
+        if b.get("table"):
+            t = json.loads((rb.parent / b["table_file"]).read_text())[f"{b['slug']} {b['table']}"]
+            head, rows = t["parts"][0][1:]
+            text += "\n\n" + "\n".join([f"**Table {b['table'].replace('-', '–')}: {t['title']}**", "", *("| " + " | ".join(r) + " |" for r in [head, ["---"] * len(head), *rows])])
         RULE_BOXES.append({**b, "text": text})
     home = {norm_key(n): g["title"] for g in pg if g["group"] == "weapon" for n in g["members"]}
     eq = args.aliases.parent / "equivalents.json"

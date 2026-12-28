@@ -2217,7 +2217,9 @@
 "dh2 p6 Repressor Armoured Transport (page 51): Replace the vehicle’s characte": [
 "vehicles/repressor"
 ],
-"dh2 p6 Foundation Stone of House Dane (page 54): Under “Using the Object,” re": [],
+"dh2 p6 Foundation Stone of House Dane (page 54): Under “Using the Object,” re": [
+  "inquisition/profane-objects#Foundation Stone of House Dane (DH2)"
+ ],
 "dh2 p6 Tooth Taker (page 83): Replace the Heavy Hunting Dagger profile with t": [
 "creatures/tooth-taker"
 ],
@@ -2230,7 +2232,9 @@
 "dh2 p7 Provosian Adjucator (page 117): Replace the Poisoned Mono-Stilleto pro": [
 "creatures/pravosian-adjudicator"
 ],
-"dh2 p7 Supernatural Clues (Page 140): Replace the term “Supernatural Clues” w": [],
+"dh2 p7 Supernatural Clues (Page 140): Replace the term “Supernatural Clues” w": [
+  "inquisition/clues-by-ordo#Unnatural Clues (DH2, Enemies Within)"
+ ],
 "dh2 p7 One on One (page 61): Replace the last paragraph with the following: “": [
 "talents/one-on-one"
 ],

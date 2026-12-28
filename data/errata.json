@@ -7563,6 +7563,16 @@
    "source": "dh2/dh2-dark-heresy-2nd-ed-faq-v12 p6"
   }
  ],
+ "inquisition/profane-objects": [
+  {
+   "item": "Foundation Stone of House Dane (DH2)",
+   "line": "dh2",
+   "key": "Foundation Stone of House Dane (page 54): Under “Using the Object,” replace the third sentence with the follow",
+   "text": "Foundation Stone of House Dane (page 54): Under “Using the Object,” replace the third sentence with the following: “By the same token, cultists that believe they are either fighting for, or in defence of, the stone gain the Adamantium Faith talent and the Hatred talent for anyone—including rival cultists—attempting to take the stone (or what they think is the stone) away from them.”",
+   "cite": "_Source: DH2 Errata and FAQ v1.2, p. 6_",
+   "source": "dh2/dh2-dark-heresy-2nd-ed-faq-v12 p6"
+  }
+ ],
  "creatures/tooth-taker": [
   {
    "item": "",
@@ -7599,6 +7609,16 @@
    "line": "dh2",
    "key": "Provosian Adjucator (page 117): Replace the Poisoned Mono-Stilleto profile with the following:",
    "text": "Provosian Adjucator (page 117): Replace the Poisoned Mono-Stilleto profile with the following:\n\n| Weapon | Class | Rng | RoF | Dmg | Pen | Clip | Rld | Wt | Avl | Special |\n|---|---|---|---|---|---|---|---|---|---|---|\n| Poisoned Mono-Stiletto | Melee | 5m | — | 1d5+4 (R); 4 is 1+SB | 2 | — | — | 1 Kg | RA | Toxic (2), Thrown |",
+   "cite": "_Source: DH2 Errata and FAQ v1.2, p. 7_",
+   "source": "dh2/dh2-dark-heresy-2nd-ed-faq-v12 p7"
+  }
+ ],
+ "inquisition/clues-by-ordo": [
+  {
+   "item": "Unnatural Clues (DH2, Enemies Within)",
+   "line": "dh2",
+   "key": "Supernatural Clues (Page 140): Replace the term “Supernatural Clues” with “Unnatural Clues” in the title and o",
+   "text": "Supernatural Clues (Page 140): Replace the term “Supernatural Clues” with “Unnatural Clues” in the title and other instances on the page.",
    "cite": "_Source: DH2 Errata and FAQ v1.2, p. 7_",
    "source": "dh2/dh2-dark-heresy-2nd-ed-faq-v12 p7"
   }

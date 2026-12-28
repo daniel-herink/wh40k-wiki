@@ -1,0 +1,943 @@
+{
+ "dh2-enemies-within 2-7": {
+  "page": 66,
+  "title": "Clue Values",
+  "printed_head": [
+   "CLUE SIGNIFICANCE",
+   "INVESTIGATION POINTS",
+   "EXAMPLES"
+  ],
+  "parts": [
+   [
+    "",
+    [
+     "Clue Significance",
+     "Investigation Points",
+     "Examples"
+    ],
+    [
+     [
+      "Minor",
+      "50",
+      "An eyewitness description of the heretic, a spent bolt casing, an ornate sacrificial dagger"
+     ],
+     [
+      "Major",
+      "100",
+      "A discrepancy between a chartist vessel’s manifest and its actual cargo, psychic hoarfrost on a hab wall, a tunic stained with fresh alien ichor"
+     ],
+     [
+      "Vital",
+      "200",
+      "A tome of malefic rituals with a specific page torn out, the excruciated testimony of one of the heretic’s high-ranking lieutenants, a journal logging Faceless Trade dealings"
+     ]
+    ]
+   ]
+  ],
+  "notes": []
+ },
+ "dh2-enemies-within 2-8": {
+  "page": 69,
+  "title": "Complications",
+  "printed_head": [
+   "D10 roll",
+   "ComPliCaTion"
+  ],
+  "parts": [
+   [
+    "",
+    [
+     "d10 Roll",
+     "Complication"
+    ],
+    [
+     [
+      "1",
+      "Jurisdictional Dispute: The Acolytes’ actions interfere with another group’s ongoing investigation, or vice versa. This could be the local Enforcers, the Adeptus Arbites, or even another Inquisitor or his Acolytes. Even if the Acolytes do not invoke their authority to resolve the issue, the other party’s investigation risks revealing their identities. The players nominate one Acolyte to make an Influence test. Each degree of success on the test reduces the warband’s Subtlety by 1, while each degree of failure reduces their current Investigation point total by 10."
+     ],
+     [
+      "2",
+      "Civil Unrest: A hab riot, attack by a rival tribe, Enforcer crackdown, witch burning, or other sudden event flares up, throwing the community into disarray. Witnesses and others are unable or unwilling to talk about anything else, while the chaos threatens to destroy important clues. The warband loses 1d10 x 10 Investigation points."
+     ],
+     [
+      "3",
+      "Bad Intel: Some key piece of information on which the Acolytes based the Inquest is actually false. Perhaps the target is not actually responsible for the heresy that prompted the Inquest, has been dead for years, or possesses vast resources of which the Acolytes were unaware. The GM chooses or randomly determines one clue already found by the Acolytes, and reduces their current Investigation point total by its value plus 1d10."
+     ],
+     [
+      "4",
+      "Unexpected Enemies: Unanticipated enemies attack the Acolytes. These might be previously unknown allies of the targeted heretics, old foes reappearing at an inopportune time, or unaffiliated enemies who perceive the Acolytes as a threat. The GM may use a Subtlety test to determine whether the attackers know the Acolytes’ identities or it is an attack of opportunity. The warband loses 1d10 Subtlety."
+     ],
+     [
+      "5",
+      "Betrayal: An ally or associate assisting the Acolytes in the investigation betrays them, possibly by leading them directly into a trap set by the target of the Inquest. It might be that the traitor was truly an enemy all along, was lured to the heretic’s cause through promises or coercion, or seeks vengeance on the Acolytes for an unrelated reason. The Acolytes lose 50 Investigation points and reduce their Fatigue thresholds by 1 during the next two encounters."
+     ],
+     [
+      "6",
+      "Undercover Operatives: The targets of the Inquest, or individuals serving the target, are actually undercover agents serving the Adeptus Arbites, Enforcers, Ecclesiarchy, or even another Inquisitor. If the Acolytes obtain 100 more Investigation points than needed prior to the relevant Confrontation, they learn of this fact in time. If not, each Acolyte reduces his Influence award for successful completion of the Inquest by 1."
+     ],
+     [
+      "7",
+      "Mistaken Identities: Perhaps due to their assumed identities or disguises, or perhaps out of simple ignorance, a group mistakes the Acolytes for someone else, leading to severe problems and even violence. Possibilities include Enforcers, Adeptus Arbites, a bounty hunter mistaking the Acolytes for wanted criminals, or an unrelated heretical group mistaking the Acolytes for members of the organisation they are currently investigating. When he reveals this complication, the GM makes a Subtlety test for the warband. The Acolytes lose 10 Investigation points for every degree of success on this test, or suffer a penalty to all Influence tests for the remainder of the Inquest equal to –5 per degree of failure."
+     ],
+     [
+      "8",
+      "Local Colour: The Acolytes run afoul of some unusual custom, belief system, or group unique to their current locale, whether that be a single village, a deck of a voidship, or an entire planet. The Acolytes might find themselves facing criminal charges, shunned by the community, or even pursued by an angry mob. The warband loses 1d5 Subtlety and 1d5x10 Investigation points."
+     ],
+     [
+      "9",
+      "Catspaws: The Inquest’s target is, in fact, only a pawn of the true heretic. This hidden power behind the heresy might be another known arch-heretic, a cult or group, a Nemesis of the Acolytes, or even a Radical Inquisitor. The Investigation points required to complete the Inquest increases by 200, and the Acolytes must face one additional Confrontation."
+     ],
+     [
+      "10",
+      "Calamity: Roll twice on this table and use both results."
+     ]
+    ]
+   ]
+  ],
+  "notes": []
+ },
+ "dh2-enemies-within 2-9": {
+  "page": 70,
+  "title": "Inquest Rewards",
+  "printed_head": [
+   "SCOPE",
+   "INFLUENCE"
+  ],
+  "parts": [
+   [
+    "",
+    [
+     "Scope",
+     "Influence"
+    ],
+    [
+     [
+      "Minoris",
+      "3"
+     ],
+     [
+      "Majoris",
+      "5"
+     ],
+     [
+      "Extremis",
+      "7"
+     ]
+    ]
+   ]
+  ],
+  "notes": []
+ },
+ "dh2-enemies-within 2-10": {
+  "page": 73,
+  "title": "Radical Tools",
+  "printed_head": [
+   "TYPE",
+   "AVAILABILITY"
+  ],
+  "parts": [
+   [
+    "",
+    [
+     "Type",
+     "Availability"
+    ],
+    [
+     [
+      "Bounty Hunter",
+      "Average"
+     ],
+     [
+      "Dark Oracle",
+      "Very Rare"
+     ],
+     [
+      "Death Cult",
+      "Rare"
+     ],
+     [
+      "Heretek",
+      "Rare"
+     ],
+     [
+      "Hive Gang",
+      "Scarce (hive worlds only)"
+     ],
+     [
+      "Malefic Scholar",
+      "Rare"
+     ],
+     [
+      "Mutant Mercenary",
+      "Average"
+     ],
+     [
+      "Recidivist",
+      "Common"
+     ],
+     [
+      "Rogue Psyker",
+      "Very Rare"
+     ]
+    ]
+   ]
+  ],
+  "notes": []
+ },
+ "dh2-enemies-within 2-11": {
+  "page": 75,
+  "title": "Rogue Psyker Abilities",
+  "printed_head": [
+   "REQUISITION TEST DOS",
+   "ABILITIES"
+  ],
+  "parts": [
+   [
+    "",
+    [
+     "Requisition Test DoS",
+     "Abilities"
+    ],
+    [
+     [
+      "1–2",
+      "Psy Rating 2, WP 35, Per 35, Psyniscience Rank 1 (Known)"
+     ],
+     [
+      "3–4",
+      "Psy Rating 3, WP 45, Per 45, Psyniscience Rank 2 (Trained)"
+     ],
+     [
+      "5+",
+      "Psy Rating 4, WP 55, Per 55, Psyniscience Rank 3 (Experienced)"
+     ]
+    ]
+   ]
+  ],
+  "notes": []
+ },
+ "dh2-enemies-within 3-1": {
+  "page": 128,
+  "title": "Cults of Society",
+  "printed_head": [
+   "1D10 ROLL",
+   "CULT BACKGROUND"
+  ],
+  "parts": [
+   [
+    "",
+    [
+     "1d10 Roll",
+     "Cult Background"
+    ],
+    [
+     [
+      "1–2",
+      "Desperate Underclass: Although the Imperium’s ponderous bureaucracy is the only institution vast and powerful enough to keep humanity alive in these dark times, it does so at a terrible cost. Innumerable cults have risen from those ground between the gears of empire, seeking only to better their own admittedly miserable lot. While pitiable, their actions invariably threaten the lives of many millions more."
+     ],
+     [
+      "3–4",
+      "Decadent Nobles: The elite of the Imperium are required to earn their position through meritorious service and self-sacrifice, rather than simply bask in the luxuries accumulated through an inherited position. In actuality, though, many Imperial holdings are plagued with idle nobility with few occupations other than amusing themselves. From this wellspring of casual indolence, heresy almost inevitably follows."
+     ],
+     [
+      "5–6",
+      "Warrior Brotherhood: Military strength is prized by the Imperium like few other virtues. It is this strength, and the will to wield it, that is valued above almost all else in protecting the holdings of Mankind. Those entrusted with this task sometimes let their heady burden take control of them, and devote their lives to war as a craft, hobby, or even religion, rather than a duty. Such cults can arise within militant forces such as the Adeptus Arbites or planetary Enforces as easily as the Imperial Guard or Navy."
+     ],
+     [
+      "7",
+      "Worker’s Collective: Open organisations of labourers rarely survive for long in the Imperium, as the Adeptus Administratum does not tolerate any potential threat to production for its tithes. As such, fledgling labour groups are forced to rely on more secretive methods to survive. As they scheme and manoeuvre for their cause in the shadows where they dwell, they become as much a threat to the structures of the Imperium as any malefic coven."
+     ],
+     [
+      "8",
+      "Primal Devotees: These cults form around an aspect of their surroundings or environment. This might be such elemental aspects as the burning flame, life-sustaining water, an essential native vegetation, the primordial darkness, or even the unending depths of space."
+     ],
+     [
+      "9",
+      "Trade Compact: Commerce in the Imperium is heavily regulated, ensuring it works to the benefit of the Adeptus Administratum’s tithes and quotas, rather than in competition with them. From underhive market stalls to the immense starships of Chartist Captains, the traffic of goods is carefully monitored. Some merchants chafe at these restrictions, and conspire with their fellows to orchestrate greater profits at the expense of others."
+     ],
+     [
+      "10",
+      "Errant Adeptus: The Imperial Adeptus are as vast and labyrinthine a collection of organisations as it is possible to be. Disagreements and quarrels between the different branches are regular occurrences, and considered part of the intrinsic grinding of the Imperium’s colossal gears. In such an environment, illicit elements occasionally arise from one faction or another. Nevertheless, a rogue group within the Adeptus is one of the gravest threats Acolytes might face, as the Adeptus are the only group capable of mobilising a response to a perceived threat on the same scale as an Inquisitor."
+     ]
+    ]
+   ]
+  ],
+  "notes": []
+ },
+ "dh2-enemies-within 3-2": {
+  "page": 129,
+  "title": "Cults of Idea",
+  "printed_head": [
+   "1D10 ROLL",
+   "CULT BACKGROUND"
+  ],
+  "parts": [
+   [
+    "",
+    [
+     "1d10 Roll",
+     "Cult Background"
+    ],
+    [
+     [
+      "1",
+      "Freethinkers’ Enclave: The Imperium is too vast and ponderous to truly possess a unified culture, but local planets usually have their own traditions and rigid thought. Where groups grow dissatisfied with their hidebound way of life, a cult devoted to questioning and seeking truth can arise. It is neither seemly nor safe for the common citizens of the Imperium to be concerned with such matters, and these freethinkers can cause mass panics by pulling down the comforting veil of ignorance that protects their fellows."
+     ],
+     [
+      "2–3",
+      "Pleasure Cult: The pursuit of pleasure, whether through partaking of exotic stimulants, the mingling of flesh, or gorging on epicurean delicacies, is a common focus for many cults. Although simple hedonism may seem to be a minor threat at first glance, those willing to place personal indulgence above the Imperium can be surprisingly dangerous if they see their delights threatened."
+     ],
+     [
+      "4–5",
+      "Secessionist Conspiracy: The Imperium provides protection in exchange massive for tithes and harsh laws. Occasionally, some grow weary of this bargain, deciding that they would be better off beyond Imperial rule. Whether they seek to openly throw off the yoke of the Emperor or to withhold resources for their own use, they endanger not only the lives of those who depend upon them, but their own worlds should they succeed in pulling free of the Imperial aegis."
+     ],
+     [
+      "6",
+      "Progressivist Plot: The golden age of Mankind has come and gone. The wisdom of the past can be found with care and caution, but some are reckless enough to believe in seeking new answers instead. Cults of progress may lack reverence for old knowledge, or they may believe themselves up to the task of recreating it from first principles. In their pursuit of new and arcane secrets, they echo the hubris of the Dark Age of Technology, and may bring down ruin to match."
+     ],
+     [
+      "7",
+      "Inhuman Ideals: It is acknowledged by the Ecclesiarchy and the Priests of Mars alike that humans are the pinnacle of life in the galaxy. In form, mind, and spirit, they are beyond the deviant xenos and twisted mutant. However, there are those who reject this truth, pursuing some perceived alternative to the natural perfection of humanity. There exist cults revering mutation, unhallowed cyber-augmentation, or even xenos assimilation as a form of apotheosis."
+     ],
+     [
+      "8–9",
+      "Forbidden Worship: The Emperor of Mankind is the only god acknowledged in the Imperial Creed. All others are seen as primitive deviancy at best, and Daemons or echoes of the Warp at worst. On some planets, proscribed rites still thrive, and ancient powers or xenos races are worshipped in the Emperor’s place."
+     ],
+     [
+      "10",
+      "Sorcerous Cabal: The most immutable law of the Imperium states that all psykers must submit to the Adeptus Astra Telepathica and the Black Ships, to be judged and used for the benefit of Mankind. Those who flout the ban, whether natural wyrds or sorcerers dabbling in forbidden lore, are among the greatest threats a world can harbour. When they gather in numbers, for mutual protection or to seek power, they are truly a menace to be feared."
+     ]
+    ]
+   ]
+  ],
+  "notes": []
+ },
+ "dh2-enemies-within 3-3": {
+  "page": 130,
+  "title": "The Cult Leader",
+  "printed_head": [
+   "1D10 ROLL",
+   "CULT LEADER’S NATURE"
+  ],
+  "parts": [
+   [
+    "",
+    [
+     "1d10 Roll",
+     "Cult Leader’s Nature"
+    ],
+    [
+     [
+      "1–2",
+      "Demagogue: The cult is held together by the personal magnetism of a central figure. He may be a particularly driven madman or a charming orator, but in either case, it is his words that hold his power."
+     ],
+     [
+      "3",
+      "Thug: The cult’s leader is a simple, brutish figure whose tactics are often simple but effective. Such cults rarely last long or grow to great size, but each can be a dangerous threat nevertheless."
+     ],
+     [
+      "4",
+      "Military Figure: Some figure with experience in one of the Imperium’s military organisations, from a local warlord to an officer of the Adeptus Arbites or Imperial Guard, heads the cult. A leader of this sort is most common among cults with ties to war or violence, but his force of personality and unflappable nerve made him capable of commanding anywhere."
+     ],
+     [
+      "5",
+      "Noble: A scion of one of the Imperium’s noble bloodlines has taken charge of the cult. Raised from birth to accept leadership, an Imperial noble often has a commanding air that serves him well in such a role."
+     ],
+     [
+      "6",
+      "Religious Authority: The direst sort of heresy follows the cult’s leader, who is initiated in the mysteries of one of the central religious groups of the Imperium. Whether his knowledge of spiritual matters originated from the Ecclesiarchy or the Red Priesthood of Mars, he now perverts his gifts to twist the minds of his followers with deviant philosophies."
+     ],
+     [
+      "7",
+      "Imperial Official: The cult’s influence is extended greatly by their leader, who holds a position within the Imperial Adeptus. He may be a powerful and influential Adept, or a minor functionary with great ambition, but his place at the heart of power makes him dangerous in either case."
+     ],
+     [
+      "8",
+      "Mutant: A monstrous taint marks the leader of the cult, twisting his flesh into something inhuman. He may conceal his deformity or use it as a sign of his supposed greatness, but his position outside the human race shapes his perspective more than anything else."
+     ],
+     [
+      "9",
+      "Psyker: Whether an unnaturally-born wyrd or a scholar in the profane arts of sorcery, the cult’s leader is able to maintain his position through his psychic prowess. Operating without the safeguards offered to sanctioned psykers, he is a terrible threat to all around him even when he does not use his power."
+     ],
+     [
+      "10",
+      "Multifaceted Leader: Roll again twice, combining elements of both results."
+     ]
+    ]
+   ]
+  ],
+  "notes": []
+ },
+ "dh2-enemies-within 3-4": {
+  "page": 130,
+  "title": "Leadership Style",
+  "printed_head": [
+   "1D10 ROLL",
+   "STYLE OF LEADERSHIP"
+  ],
+  "parts": [
+   [
+    "",
+    [
+     "1d10 Roll",
+     "Style of Leadership"
+    ],
+    [
+     [
+      "1",
+      "Figurehead: The cult’s apparent leader is actually a stand-in for another, hidden figure operating behind the scenes. Generate this secret mastermind separately."
+     ],
+     [
+      "2–3",
+      "Hands-on: Even the lowliest dregs of the cult are familiar with their leader, who personally involves himself in every aspect of its operation."
+     ],
+     [
+      "4",
+      "Charismatic: Through force of personality or sheer charm, the cult leader is universally revered by his followers. His influence is felt even when he is physically absent."
+     ],
+     [
+      "5",
+      "Force of Arms: Using his own personal strength or even psychic powers, the leader rules all around him with displays of brute force and physical intimidation."
+     ],
+     [
+      "6",
+      "Dread Aura: The cult leader uses terror to control his minions, all of whom fear his wrath above any other threat."
+     ],
+     [
+      "7–8",
+      "Shadowy: Little is known of the cult’s leader, who surrounds himself in a shroud of mystique. He avoids appearing in person whenever possible, and hides what he can about his nature even from his lieutenants."
+     ],
+     [
+      "9–10",
+      "Puppet-master: The cult leader favours elaborate schemes of manipulation, sending chosen pawns to act in his name for inscrutable ends. Some are elevated to the upper ranks of the cult, while others are reviled for failure, but the true meaning of his actions is always reserved to the leader alone."
+     ]
+    ]
+   ]
+  ],
+  "notes": []
+ },
+ "dh2-enemies-within 3-5": {
+  "page": 131,
+  "title": "Armaments and Defences",
+  "printed_head": [
+   "1D10 ROLL",
+   "NOTABLE EQUIPMENT"
+  ],
+  "parts": [
+   [
+    "",
+    [
+     "1d10 Roll",
+     "Notable Equipment"
+    ],
+    [
+     [
+      "1–2",
+      "Plentiful Ammo: The cult favours solid projectile weapons, grenades, and other armaments that rely upon easy access to large stores of ammunition."
+     ],
+     [
+      "3",
+      "Intricate Craftsmanship: Items possessed by cultists, whether utilitarian gear, deadly weapons, or ritual implements, tend to be finely made and ornate."
+     ],
+     [
+      "4–5",
+      "Brutal Weaponry: When forced to action, the cult uses simple, direct weaponry. Heavy axes, huge mauls, and similar weapons are common. More advanced armaments follow similar trends, with chainswords, autoguns, and bolt weapons being preferred when accessible."
+     ],
+     [
+      "6–7",
+      "Fortified Protection: It is particularly hard to put down these cultist forces, thanks to their tendency towards extensive protections. Military-grade flak armour, or sometimes even carapace plating, is not uncommon among their ranks. The elite may even possess force fields or psychic defences."
+     ],
+     [
+      "8",
+      "Heavy Firepower: For a shadowy cabal or coven, the cultists have far bigger guns than might be expected. They make frequent use of powerful weapons in their battles, such as heavy stubbers, grenade launchers, or more devastating devices."
+     ],
+     [
+      "9",
+      "Advanced Technology: The cultists are unusually familiar with unusual devices, as evidenced by their use of encrypted vox channels, multi-spectral scanners, or even xenos weaponry."
+     ],
+     [
+      "10",
+      "Wyrdcraft: The elite of the cult bear amulets imbued with witch-inscribed charms, or wield blades inscribed with runes of hellish power. Their unnatural armaments are nearly as deadly to the wielder as to his foes, but they remain a threat that should not be underestimated."
+     ]
+    ]
+   ]
+  ],
+  "notes": []
+ },
+ "dh2-enemies-within 3-6": {
+  "page": 132,
+  "title": "Tokens of Allegiance",
+  "printed_head": [
+   "1D10 ROLL",
+   "SIGNS OF CULT AFFILIATION"
+  ],
+  "parts": [
+   [
+    "",
+    [
+     "1d10 Roll",
+     "Signs of Cult Affiliation"
+    ],
+    [
+     [
+      "1",
+      "Symbolic Colour: The cultists show their affiliation through outfits that incorporate a specific colour to reflect their beliefs. It may be a shade uncommon among the local populace, or always worn on a particular garment."
+     ],
+     [
+      "2",
+      "Special Material: Some of the garb or gear used by the cult incorporates materials rarely used by those outside the cult. Offworld fabrics, the bones of rare beasts, or even xenos trinkets could all be possible signs of cultist ties."
+     ],
+     [
+      "3",
+      "Favoured Craftsmanship: The maker’s mark or factory stamp of a particular craftsman or facility can be found on a great deal of cultist equipment."
+     ],
+     [
+      "4–5",
+      "Hidden Sign: A rune or other visual motif identifies the cultists. They might wear the sign on hidden pendants, hide it amidst other signs at businesses they control, or otherwise display it to those who know where to look."
+     ],
+     [
+      "6–7",
+      "Secret Cant: Code phrases and passwords are used by the cultists to confirm their allegiance. In extreme cases, they may have even developed an entire language of false meanings, allowing them to secretly converse wherever they please."
+     ],
+     [
+      "8",
+      "Marked Flesh: The perfidy of the cultists is worn on their very flesh. They may bear a hidden brand or tattoo declaring their membership, or a worse deformity might mark them as among the ranks of an inhuman throng."
+     ],
+     [
+      "9–10",
+      "Complex Signs: Roll again twice, combining elements of both results."
+     ]
+    ]
+   ]
+  ],
+  "notes": []
+ },
+ "dh2-enemies-within 3-7": {
+  "page": 132,
+  "title": "Cult Allure",
+  "printed_head": [
+   "1D10 ROLL",
+   "ALLURE TO ADHERENTS"
+  ],
+  "parts": [
+   [
+    "",
+    [
+     "1d10 Roll",
+     "Allure to Adherents"
+    ],
+    [
+     [
+      "1–2",
+      "Refuge: Cult members are drawn into the organisation by the promise of shelter from other threats. This could be an offer of protection from a specific threat, such as the grasp of the Black Ships, or a general mentality that the cult looks after its own."
+     ],
+     [
+      "3–4",
+      "Purpose: Some citizens of the Imperium find themselves yearning for something more fulfilling than endless labour to support a war machine they never see. These empty souls often turn to cults that claim to provide meaning or purpose to an otherwise pointless existence."
+     ],
+     [
+      "5–6",
+      "Indulgence: By existing outside the sanctioned Imperial structure, cultists are often able to avoid restrictions on behaviour that might be imposed by law or propriety elsewhere. Even outside a true pleasure cult, there are groups who appeal through a sense of luxury or freedom not to be found elsewhere."
+     ],
+     [
+      "7–8",
+      "Power: While true power within a cult almost invariably resides within its upper echelons, if not within a single leader, some are able to maintain the illusion that their members can gain power by joining. This may even be true to an extent, if advancing the position of an individual advances the cult’s goals or reputation in turn."
+     ],
+     [
+      "9",
+      "Entrapment: Many cults are not what they initially appear. They may have a public, or at least less secret, face that seems entirely wholesome and safe, with a secretive inner circle that uses this false cover for dark purposes. Once lured into these cults, blackmail and manipulation can draw the hapless dupes further into their schemes and deeper into heresy."
+     ],
+     [
+      "10",
+      "Mystery: A skilful cult leader can draw in followers with promises and allusions to a greater purpose or meaning that is never truly revealed. Elaborate structures of hierarchy and ritual are created to mask the cult’s true nature, and ascending towards the supposed truth becomes a coveted prize. The most devoted seekers end up being led in circles and convinced that still more valuable truth awaits, if they serve but a little longer."
+     ]
+    ]
+   ]
+  ],
+  "notes": []
+ },
+ "dh2-enemies-within 3-8": {
+  "page": 133,
+  "title": "Rites and Observances",
+  "printed_head": [
+   "1D10 ROLL",
+   "SAMPLE CULT RITUALS"
+  ],
+  "parts": [
+   [
+    "",
+    [
+     "1d10 Roll",
+     "Sample Cult Rituals"
+    ],
+    [
+     [
+      "1–3",
+      "Mass Devotions: The most common form of cult ritual is a gathering of the cultists for a shared devotion. For some, this may be more akin to a business meeting than a religious ritual, as the defining element of mass devotions is a gathering focused on the cultists’ shared purpose. Such gatherings may have the cultists or their leaders remain masked and hidden from each other, or they may reveal their affiliation brazenly."
+     ],
+     [
+      "4–5",
+      "Foul Communion: Simply being in the same place is not enough for some cults, who seek to become still closer to each other than mere proximity. This communion may take the form of debauched rites, shared hallucinations, or invasive psychic melding, depending on the cult’s focus."
+     ],
+     [
+      "6–7",
+      "Blood Sacrifice: The sacrifice of living beings, from livestock to captured enemies, is a common way for cults to express their power. The ritual is usually symbolic, although some cults have found ways to harness the spilled life for power."
+     ],
+     [
+      "8",
+      "Flesh Twisting: Most common as a ritual of initiation or advancement, the deliberate mutilation or mutation of a cultist’s flesh is often seen as a show of dedication."
+     ],
+     [
+      "9",
+      "Sorcerous Arts: Most cultist rituals are primarily symbolic. At most, they usually make use of weapons or technology available to their members to make a dramatic point. But in rare cases, the ritual itself is a means to otherworldly power, by drawing on the Warp or the Daemons within."
+     ],
+     [
+      "10",
+      "Elaborate Rites: Roll again twice, combining elements of both results."
+     ]
+    ]
+   ]
+  ],
+  "notes": []
+ },
+ "dh2-enemies-within 3-9": {
+  "page": 133,
+  "title": "The Ruinous Powers",
+  "printed_head": [
+   "1D10 ROLL",
+   "CULT DEITY"
+  ],
+  "parts": [
+   [
+    "",
+    [
+     "1d10 Roll",
+     "Cult Deity"
+    ],
+    [
+     [
+      "1–2",
+      "Khorne: The cult thirsts for conflicts in all forms, from unleashing voracious scrapcode datavores to launching savage planetary uprisings. It always seeks out violence and bloodshed, the better to show its frenzied devotion."
+     ],
+     [
+      "3–4",
+      "Nurgle: Morbid enthusiasms about death, but also rebirth, anchor the cult’s beliefs. Its members thrive on disease and decay, their appalling forms energetically eager to share their blessings with everyone around them."
+     ],
+     [
+      "5–6",
+      "Slaanesh: The cult is enthralled with excesses in all forms, and might pursue sensory experiences beyond imagining or seek out perfection in the blade. There are no limits to its desires and no sating the appetites of its followers."
+     ],
+     [
+      "7–8",
+      "Tzeentch: Hidden secrets, forbidden lore, and intricate schemes dominate this cult’s goals of change and transformation. Psykers can form a large part of its membership, the better to divine the infinite whirls of fate within the Warp."
+     ],
+     [
+      "9–10",
+      "The Hidden Mark of Chaos: The cult is unaware that the subject of its devotion is a Ruinous Power, perhaps instead believing it worships an aspect of the Emperor it has made its own. The GM can either select one of the above powers directly, or keep any hint of the cult’s true god a careful secret until a time of momentous revelation."
+     ]
+    ]
+   ]
+  ],
+  "notes": []
+ },
+ "dh2-enemies-without 2-7": {
+  "page": 54,
+  "title": "Jokaero Modifications",
+  "printed_head": [
+   "100 R d oll",
+   "M P inor ower"
+  ],
+  "parts": [
+   [
+    "",
+    [
+     "d100 Roll",
+     "Minor Power"
+    ],
+    [
+     [
+      "01–17",
+      "Aesthetic Alteration"
+     ],
+     [
+      "18–20",
+      "Accurate"
+     ],
+     [
+      "20–22",
+      "Balanced"
+     ],
+     [
+      "23–25",
+      "Compact"
+     ],
+     [
+      "26–28",
+      "Custom Grip"
+     ],
+     [
+      "29–31",
+      "Deactivated Safety Features"
+     ],
+     [
+      "32–34",
+      "Fire Selector"
+     ],
+     [
+      "35–37",
+      "Fluid Action"
+     ],
+     [
+      "38–40",
+      "Forearm Weapon Mount"
+     ],
+     [
+      "41–43",
+      "Silencer"
+     ],
+     [
+      "44–46",
+      "Melee Attachment"
+     ],
+     [
+      "47–49",
+      "Modified Stock"
+     ],
+     [
+      "50–52",
+      "Mono"
+     ],
+     [
+      "53–55",
+      "Motion Predictor"
+     ],
+     [
+      "56–58",
+      "Pistol Grip"
+     ],
+     [
+      "59–61",
+      "Proven (3)"
+     ],
+     [
+      "62–64",
+      "Quick Release"
+     ],
+     [
+      "65–67",
+      "Razor Sharp"
+     ],
+     [
+      "68–70",
+      "Reinforced"
+     ],
+     [
+      "71–73",
+      "Reliable"
+     ],
+     [
+      "74–76",
+      "Good Craftsmanship"
+     ],
+     [
+      "77–79",
+      "Storm"
+     ],
+     [
+      "80–82",
+      "Suspensors"
+     ],
+     [
+      "83–85",
+      "Targeter"
+     ],
+     [
+      "86–88",
+      "Tox Dispenser"
+     ],
+     [
+      "89–91",
+      "Twin-Linked"
+     ],
+     [
+      "92–94",
+      "Vengeful (9)"
+     ],
+     [
+      "95–97",
+      "Vox-Operated"
+     ],
+     [
+      "98–100",
+      "Best Craftsmanship"
+     ]
+    ]
+   ]
+  ],
+  "notes": []
+ },
+ "dh2-enemies-without 2-8": {
+  "page": 67,
+  "title": "Explication Complexity",
+  "printed_head": [
+   "Complexity",
+   "Time Increment",
+   "Base Difficulty",
+   "Total DoS",
+   "Example"
+  ],
+  "parts": [
+   [
+    "",
+    [
+     "Complexity",
+     "Time Increment",
+     "Base Difficulty",
+     "Total DoS",
+     "Example"
+    ],
+    [
+     [
+      "Drudging",
+      "One day",
+      "Challenging (+0)",
+      "14",
+      "Perform a thorough necropsy on an unknown but somewhat familiar alien organism."
+     ],
+     [
+      "Taxing",
+      "One week",
+      "Difficult (–10)",
+      "12",
+      "Develop a toxin (or antidote) for use against a particular alien species."
+     ],
+     [
+      "Convoluted",
+      "One month",
+      "Hard (–20)",
+      "10",
+      "Trace the origin of a particular machine spirit."
+     ],
+     [
+      "Involved",
+      "Four months",
+      "Very Hard (–30)",
+      "8",
+      "Determine the function of a mysterious weapon."
+     ],
+     [
+      "Formidable",
+      "Eight months",
+      "Arduous (–40)",
+      "7",
+      "Analyse the purpose of a damaged alien device."
+     ],
+     [
+      "Labyrinthine",
+      "One year",
+      "Punishing (–50)",
+      "6",
+      "Translate the runic language of a dead species."
+     ]
+    ]
+   ]
+  ],
+  "notes": []
+ },
+ "dh2-enemies-without 2-9": {
+  "page": 70,
+  "title": "Explication Benefits",
+  "printed_head": [
+   "Objective",
+   "Example Benefits"
+  ],
+  "parts": [
+   [
+    "",
+    [
+     "Objective",
+     "Example Benefits"
+    ],
+    [
+     [
+      "Eradication",
+      "Called Shots against the subject gain Vengeful (9) or Felling (2), weapons with the Toxic (X) quality improve that value by 2 against the subject"
+     ],
+     [
+      "Aegis",
+      "Acolytes treat their Armour points on all locations as 1 higher against attacks from the subject, Acolytes gain a +5 bonus to Evasion tests against the subject’s attacks"
+     ],
+     [
+      "Detection",
+      "Awareness tests and Tech-Use tests to detect the subject’s presence gain a +20 bonus, Acolytes add +1 to Initiative in combat against the subject"
+     ],
+     [
+      "Communication",
+      "NPCs of the subject species or type increase their starting Disposition by +10, Interaction skill tests targeting the subject gain a +10 bonus, the cost of the relevant Peer talent is reduced by 100xp (to a minimum of 100xp)"
+     ],
+     [
+      "Comprehension",
+      "Relevant Lore tests gain a +5 bonus, the cost of relevant Lore skill is reduced by 100xp (to a minimum of 100xp), the Acolytes gain 1 to 4 Influence points depending on complexity of Explication"
+     ]
+    ]
+   ]
+  ],
+  "notes": []
+ },
+ "dh2-enemies-without 2-10": {
+  "page": 71,
+  "title": "Radical Tools",
+  "printed_head": [
+   "Type",
+   "Availability"
+  ],
+  "parts": [
+   [
+    "",
+    [
+     "Type",
+     "Availability"
+    ],
+    [
+     [
+      "Dark Eldar Raiders",
+      "Near Unique"
+     ],
+     [
+      "Eldar Corsairs",
+      "Extremely Rare"
+     ],
+     [
+      "Exotek",
+      "Very Rare"
+     ],
+     [
+      "Pirate Band",
+      "Scarce"
+     ],
+     [
+      "Xenator",
+      "Rare"
+     ],
+     [
+      "Xenoarcanist",
+      "Very Rare"
+     ],
+     [
+      "Xenologist",
+      "Very Rare"
+     ],
+     [
+      "Xenos Bounty Hunter",
+      "Extremely Rare"
+     ],
+     [
+      "Xenos Mercenary",
+      "Extremely Rare"
+     ]
+    ]
+   ]
+  ],
+  "notes": []
+ }
+}
