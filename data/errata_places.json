@@ -1453,7 +1453,9 @@
 "dw p8 Omnissiah’s Calling (page 85): Change the Effects of the Deed to: “Eff": [
 "deeds/omnissiahs-calling-deed"
 ],
-"dw p8 Deathwing (page 97): Forbidden Lore (Dark Angels) should be changed to": [],
+"dw p8 Deathwing (page 97): Forbidden Lore (Dark Angels) should be changed to": [
+"distinctions/distinctions#Deathwing"
+],
 "dw p8 Table 2-2: Black Shield Advanced (page 101): The cost of Awareness sho": [
 "alternate-ranks/black-shield-dw"
 ],

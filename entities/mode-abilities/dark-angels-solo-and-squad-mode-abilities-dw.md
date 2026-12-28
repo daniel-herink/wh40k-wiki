@@ -20,7 +20,7 @@ sources:
 
 **Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
-**Deeds:** [Initiate of Secrets](../deeds/initiate-of-secrets-deed.md), [Ritual Duel Fighter](../deeds/ritual-duel-fighter-deed.md)<br>**Trappings:** [Dark Angels](../chapter-trappings/chapter-trappings.md#dark-angels)<!--deeds-->
+**Deeds:** [Initiate of Secrets](../deeds/initiate-of-secrets-deed.md), [Ritual Duel Fighter](../deeds/ritual-duel-fighter-deed.md)<br>**Distinction:** [Deathwing](../distinctions/distinctions.md#deathwing)<br>**Trappings:** [Dark Angels](../chapter-trappings/chapter-trappings.md#dark-angels)<!--deeds-->
 
 Special to Battle-Brothers of the Dark Angels. The abilities open to every Chapter are on [Codex](codex-solo-and-squad-mode-abilities-dw.md).
 

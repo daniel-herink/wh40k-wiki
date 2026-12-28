@@ -1,5 +1,6 @@
 """build_deed_pages.py -- Deathwatch Deeds (entities/deeds/, one page each and an index) and Chapter Trappings (entities/chapter-trappings/, one page).
 
+Distinctions (entities/distinctions/, one page): Rites of Battle p. 90-98.
 Deeds: Rites of Battle p. 75-89, and three "new deeds" in other books. Trappings: SECTIONS. A heading, cost or effect that is not found stops the build.
 """
 import argparse
@@ -39,8 +40,8 @@ def joined(xs):
     """Join what a column or page break cut in two."""
     out = []
     for x in xs:
-        if out and not re.search(r"[.!?:”)]$", out[-1]):
-            out[-1] += " " + x
+        if out and not re.search(r"[.!?:”)]$", out[-1]) and not re.match(r"[–—] ?[A-Z]", out[-1]):      # who said the quote: a paragraph of its own
+            out[-1] += ("" if out[-1].endswith("Battle-") else " ") + x
         else:
             out.append(x)
     return out
@@ -214,12 +215,65 @@ def main() -> int:
     trap = args.out / "chapter-trappings"
     pages[trap / "chapter-trappings.md"] = out
 
+    # Distinctions
+    secs = []
+    for p, x in text[RITES]:
+        if 90 <= p <= 98:
+            if x.startswith("#"):
+                secs.append((x.lstrip("# ").strip(), x.startswith("## "), [], []))
+            else:
+                secs[-1][2].append(x)
+                secs[-1][3].append(p)
+    marks, known, where, rules = [], [], None, []
+    for h, top, xs, ps in secs:
+        n = name_of(h)
+        if top:
+            where = n
+        if top or where not in ("Command Marks", "Combat Marks", "Determination Marks", "Example Distinctions"):
+            rules.append((n, top, joined(xs)))
+            continue
+        t = " ".join(joined(xs))
+        if where == "Example Distinctions":
+            m = re.match(r"(.+) (To earn this Distinction .+?) Cost: (\d+) xp Marks of Distinction: (.+)$", t)
+            known.append((n, *m.groups()))
+        else:
+            m = re.match(r"Cost: (\d+) xp (.+)$", t)
+            marks.append((n, where, int(m[1]), m[2]))
+    if (len(marks), len(known)) != (27, 5):                  # nine Marks in each of three groups
+        raise SystemExit(f"Distinctions: {len(marks)} marks, {len(known)} examples; expected 27 and 5")
+    para = lambda xs: [y for x in xs for y in (x, "")]                                   # noqa: E731
+    out = front("Distinctions and Marks of Distinction", "distinctions", "rules", [(RITES, p) for p in range(90, 99)], "distinction")
+    for n, top, xs in rules:
+        if n in ("Command Marks", "Combat Marks", "Determination Marks", "Example Distinctions", "Creating New Marks of Distinction"):
+            continue
+        out += [f"{'##' if top else '###'} {n}", ""] if n not in ("Distinctions", "Example") else []
+        out += ["**Example:** " + xs[0], "", *para(xs[1:])] if n == "Example" else para(xs)
+    out += ["| Mark | Group | Cost |", "|---|---|---|", *(f"| [{n}](#{slugify(n)}) | {g} | {c} xp |" for n, g, c, _ in marks), ""]
+    lead = {n: xs for n, _, xs in rules}
+    for g in ("Command Marks", "Combat Marks", "Determination Marks"):
+        out += [f"## {g}", "", *para(lead[g])]
+        for n, w, c, t in marks:
+            out += [f"### {n}", "", f"**Cost:** {c} xp", "", t, ""] if w == g else []
+    out += ["## Creating New Marks of Distinction", "", *para(lead["Creating New Marks of Distinction"]), "## Example Distinctions", "", *para(lead["Example Distinctions"])]
+    link = lambda v: re.sub("|".join(sorted((re.escape(m[0]) for m in marks), key=len, reverse=True)), lambda m: f"[{m[0]}](#{slugify(m[0])})", v)      # noqa: E731
+    for n, t, need, c, ms in known:
+        total = sum(m[2] for m in marks if re.search(re.escape(m[0]), ms))
+        if total != int(c):
+            print(f"note: {n} costs {c} xp as printed, its Marks add up to {total}")
+        out += [f"### {n}", "", f"**Cost:** {c} xp", "", f"**Marks of Distinction:** {link(ms)}", "", need, "", t, ""]
+    dist = args.out / "distinctions"
+    pages[dist / "distinctions.md"] = out + [cite(RITES, [90, 98])]
+
     back = {}                                                # page -> its Deeds and Trappings; page_io.py adds them
     for d in deeds:
         for k, v in d["need"]:
             for f in re.findall(r"\(\.\./([^)]+)\.md\)", v) if k in ("Chapter", "Speciality") else []:
                 back.setdefault(f, []).append(f"[{d['name']}](../deeds/{d['slug']}.md)")
     back = {f: "**Deeds:** " + ", ".join(x) for f, x in back.items()}
+    for n, _, need, _, _ in known:
+        c = re.search(r"member of the (.+?) Chapter", need)[1]
+        f = f"mode-abilities/{slugify(c)}-solo-and-squad-mode-abilities-dw"
+        back[f] = "<br>".join(x for x in (back.get(f), f"**Distinction:** [{n}](../distinctions/distinctions.md#{slugify(n)})") if x)
     for c in by:
         f = f"mode-abilities/{slugify(c)}-solo-and-squad-mode-abilities-dw"
         if not (args.out / f"{f}.md").exists():
@@ -227,8 +281,8 @@ def main() -> int:
         back[f] = "<br>".join(x for x in (back.get(f), f"**Trappings:** [{c}](../chapter-trappings/chapter-trappings.md#{slugify(c)})") if x)
     (args.manifest.parent / "deed_links.json").write_text(json.dumps(back, ensure_ascii=False, indent=1, sort_keys=True) + "\n")
 
-    previous = snapshot([folder, trap])
-    for f in (folder, trap):
+    previous = snapshot([folder, trap, dist])
+    for f in (folder, trap, dist):
         shutil.rmtree(f, ignore_errors=True)
     for f, x in pages.items():
         write_page(f, re.sub(r"\n{3,}", "\n\n", "\n".join(x)).rstrip() + "\n", previous.get(f))

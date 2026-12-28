@@ -19,7 +19,7 @@ sources:
 
 **Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
-**Deeds:** [Feast of Blades Participant](../deeds/feast-of-blades-participant-deed.md)<br>**Trappings:** [Black Templars](../chapter-trappings/chapter-trappings.md#black-templars)<!--deeds-->
+**Deeds:** [Feast of Blades Participant](../deeds/feast-of-blades-participant-deed.md)<br>**Distinction:** [Emperor’s Champion](../distinctions/distinctions.md#emperors-champion)<br>**Trappings:** [Black Templars](../chapter-trappings/chapter-trappings.md#black-templars)<!--deeds-->
 
 Special to Battle-Brothers of the Black Templars. The abilities open to every Chapter are on [Codex](codex-solo-and-squad-mode-abilities-dw.md).
 

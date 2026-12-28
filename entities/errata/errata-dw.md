@@ -441,6 +441,8 @@ Omnissiah’s Calling (page 85): Change the Effects of the Deed to: “Effects: 
 
 Deathwing (page 97): Forbidden Lore (Dark Angels) should be changed to Forbidden Lore (Traitor Legions).
 
+**On:** [Deathwing](../distinctions/distinctions.md)
+
 Table 2-2: Black Shield Advanced (page 101): The cost of Awareness should be 200xp.
 
 **On:** [Black Shield (DW)](../alternate-ranks/black-shield-dw.md)
