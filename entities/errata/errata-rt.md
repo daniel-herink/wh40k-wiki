@@ -600,9 +600,13 @@ Crew Population and Morale (page 115): The first sentence of the third paragraph
 
 Example (page 124): The Example on this page contains the sentence: “Power: 7 (Infantry Power 4: Heavy Modifier +2: Tech Level Modifier +1) Attack 4d10+6, Armour: 12 (Power level x2).” It should instead read: “Power: 7 (Infantry Power 4: Heavy Modifier +2: Tech Level Modifier +1) Attack 4d10+6, Armour: 8 (Base Power x2).”
 
+**On:** [Unit Characteristics](../ground-wars/raising-an-army.md)
+
 Small Units and Attack Dice (page 125): This page should contain the following sidebar:
 
 **Small Units and Attack Dice** While smaller units can carry out more precise tasks than larger units, they lack the brute force of massed groups of soldiers. Battalions (Squadrons) and larger units roll the full 4d10 when attacking. Companies (Flights) typically roll 3d10 when attacking, and groups of soldiers smaller than a Company roll 2d10 or even 1d10 when attacking, at the GM’s discretion. Additionally, when the GM sees fit, larger units may roll additional dice when fighting against smaller units, although the GM should keep in mind that larger forces typically cannot bring their full force to bear at once upon smaller ones when awarding these bonuses or penalties. The GM should waive or modify these penalties as necessary to reflect typical combat formations for extremely elite fighting forces, such as Space Marines and Titans.
+
+**On:** [Attacking Units](../ground-wars/large-scale-warfare.md)
 
 _Source: RT Living Errata v1.4, p. 10–11_
 
@@ -638,21 +642,39 @@ _Source: RT Living Errata v1.4, p. 11–11_
 
 Size (page 103): The second paragraph makes reference to “Hard Infrastructure.” These references should read “Infrastructure Upgrades.”
 
+**On:** [Size](../colonies/colony-characteristics-and-types.md)
+
 Complacency (page 103): The final sentence of the first paragraph makes reference to “Hard Infrastructure Upgrades.” This should read “Infrastructure Upgrades.”
+
+**On:** [Complacency](../colonies/colony-characteristics-and-types.md)
 
 Piety (page 104): The final sentence of the first paragraph makes reference to “Hard Infrastructure Upgrades.” This should read “Infrastructure Upgrades.” It also mentions “Cultural Districts.” This should read “Cultural Improvements.”
 
+**On:** [Piety](../colonies/colony-characteristics-and-types.md)
+
 Productivity (page 104): The final sentence of the first paragraph should read “Productivity can be improved by the addition of certain Infrastructure Upgrades and Support Upgrades (see page 112).”
+
+**On:** [Productivity](../colonies/colony-characteristics-and-types.md)
 
 Research Mission (page 104): The starting Complacency value of this Colony should be 3 instead of 2.
 
+**On:** [Research Mission](../colonies/colony-characteristics-and-types.md)
+
 Mining and Industry (page 105): The final sentence of the first paragraph of this section states that “Newly Founded Mining and Industry Colonies begin with either a Mine or Manufactorum Upgrade.” This text should instead read “Newly founded Mining and Industry Colonies begin with an Industrial Facility Support Upgrade.” Further, The starting Complacency value of this Colony should be 2 instead of 1.
+
+**On:** [Mining and Industry](../colonies/colony-characteristics-and-types.md)
 
 Ecclesiastical (page 105): The final sentence of the first paragraph of this section states that “Newly Founded Ecclesiastical Colonies begin with a Cultural District Upgrade.” This text should instead read “Newly founded Mining and Industry Colonies begin with an Cultural Improvement Support Upgrade.” Further, The starting Complacency value of this Colony should be 2 instead of 1.
 
+**On:** [Ecclesiastical](../colonies/colony-characteristics-and-types.md)
+
 Agricultural (page 104): The starting Complacency value of this Colony should be 2 instead of 1.
 
+**On:** [Agricultural](../colonies/colony-characteristics-and-types.md)
+
 Infrastructure Upgrades (page 113): This section makes reference to “Hard Infrastructure” and “Hard Infrastructure Improvements.” These references should read “Infrastructure Upgrades” instead.
+
+**On:** [Infrastructure Upgrades](../colonies/colony-upgrades.md)
 
 _Source: RT Living Errata v1.4, p. 11–12_
 

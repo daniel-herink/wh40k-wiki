@@ -187,7 +187,7 @@ _Source: DW First Founding, p. 105_
 
 ## Iron Hands
 
-Iron Hands do not normally begin the game with a [Chapter Trapping](../chapter-trappings/chapter-trappings.md). Instead, Iron Hands Space Marines replace their left hand with an [Exceptional craftsmanship](../qualities/craftsmanship.md) bionic hand. Iron Hands Space Marines count as possessing Mechanicus Implants for the purposes of satisfying the prerequisites of a Talent (but not for wargear or any other purpose).
+Iron Hands do not normally begin the game with a Chapter Trapping. Instead, Iron Hands Space Marines replace their left hand with an [Exceptional craftsmanship](../qualities/craftsmanship.md) bionic hand. Iron Hands Space Marines count as possessing Mechanicus Implants for the purposes of satisfying the prerequisites of a Talent (but not for wargear or any other purpose).
 
 _Source: DW First Founding, p. 14_
 

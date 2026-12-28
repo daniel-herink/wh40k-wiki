@@ -173,5 +173,9 @@
 {"page": "starship-components/plasma-drives", "item": "Mezoa-pattern Theta-7 Drive", "line": "rt", "find": "^\\| Mezoa-pattern Theta-7 Drive \\|", "set": {"Hull types": "Transport", "Power": "44", "Space": "18", "SP": "+1"}, "in": "Comparison"},
 {"page": "starship-components/archeotech-components", "item": "Null Bay", "line": "rt", "find": "^\\| Null Bay \\|", "set": {"Hull types": "All Ships", "Power": "1", "Space": "2", "SP": "1"}, "in": "Comparison"},
 {"page": "starships/sovereign-venture", "item": "", "line": "rt", "find": "^\\| RT Into the Storm", "set": {"Weapon Capacity": "Prow 1, Port 2, Starboard 2"}},
-{"page": "starships/sovereign-venture", "item": "", "line": "rt", "find": "^- \\*\\*Total cost:", "value": "70"}
+{"page": "starships/sovereign-venture", "item": "", "line": "rt", "find": "^- \\*\\*Total cost:", "value": "70"},
+{"page": "colonies/colony-characteristics-and-types", "item": "Research Mission", "line": "rt", "find": "^\\| Research Mission \\|", "in": "Colony Types", "set": {"Complacency": "3"}},
+{"page": "colonies/colony-characteristics-and-types", "item": "Mining and Industry", "line": "rt", "find": "^\\| Mining and Industry \\|", "in": "Colony Types", "set": {"Complacency": "2"}},
+{"page": "colonies/colony-characteristics-and-types", "item": "Ecclesiastical", "line": "rt", "find": "^\\| Ecclesiastical \\|", "in": "Colony Types", "set": {"Complacency": "2"}},
+{"page": "colonies/colony-characteristics-and-types", "item": "Agricultural", "line": "rt", "find": "^\\| Agricultural \\|", "in": "Colony Types", "set": {"Complacency": "2"}}
 ]

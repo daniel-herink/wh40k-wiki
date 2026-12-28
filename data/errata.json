@@ -4691,6 +4691,26 @@
    "source": "rt/rt-errata-v-1-4-hq p10"
   }
  ],
+ "ground-wars/raising-an-army": [
+  {
+   "item": "Unit Characteristics",
+   "line": "rt",
+   "key": "Example (page 124): The Example on this page contains the sentence: “Power: 7 (Infantry Power 4: Heavy Modifie",
+   "text": "Example (page 124): The Example on this page contains the sentence: “Power: 7 (Infantry Power 4: Heavy Modifier +2: Tech Level Modifier +1) Attack 4d10+6, Armour: 12 (Power level x2).” It should instead read: “Power: 7 (Infantry Power 4: Heavy Modifier +2: Tech Level Modifier +1) Attack 4d10+6, Armour: 8 (Base Power x2).”",
+   "cite": "_Source: RT Living Errata v1.4, p. 10_",
+   "source": "rt/rt-errata-v-1-4-hq p10"
+  }
+ ],
+ "ground-wars/large-scale-warfare": [
+  {
+   "item": "Attacking Units",
+   "line": "rt",
+   "key": "Small Units and Attack Dice (page 125): This page should contain the following sidebar:",
+   "text": "Small Units and Attack Dice (page 125): This page should contain the following sidebar:\n\n**Small Units and Attack Dice** While smaller units can carry out more precise tasks than larger units, they lack the brute force of massed groups of soldiers. Battalions (Squadrons) and larger units roll the full 4d10 when attacking. Companies (Flights) typically roll 3d10 when attacking, and groups of soldiers smaller than a Company roll 2d10 or even 1d10 when attacking, at the GM’s discretion. Additionally, when the GM sees fit, larger units may roll additional dice when fighting against smaller units, although the GM should keep in mind that larger forces typically cannot bring their full force to bear at once upon smaller ones when awarding these bonuses or penalties. The GM should waive or modify these penalties as necessary to reflect typical combat formations for extremely elite fighting forces, such as Space Marines and Titans.",
+   "cite": "_Source: RT Living Errata v1.4, p. 11_",
+   "source": "rt/rt-errata-v-1-4-hq p11"
+  }
+ ],
  "creatures/razorwing": [
   {
    "item": "",
@@ -4719,6 +4739,82 @@
    "text": "Wraithlord (page 57): The Wraithlord should possess the Unnatural Toughness (x2) Trait instead of the listed Unnatural Toughness (x3) Trait, and the Toughness Bonus listed with its Characteristics should be (16).",
    "cite": "_Source: RT Living Errata v1.4, p. 11_",
    "source": "rt/rt-errata-v-1-4-hq p11"
+  }
+ ],
+ "colonies/colony-characteristics-and-types": [
+  {
+   "item": "Size",
+   "line": "rt",
+   "key": "Size (page 103): The second paragraph makes reference to “Hard Infrastructure.” These references should read “",
+   "text": "Size (page 103): The second paragraph makes reference to “Hard Infrastructure.” These references should read “Infrastructure Upgrades.”",
+   "cite": "_Source: RT Living Errata v1.4, p. 11_",
+   "source": "rt/rt-errata-v-1-4-hq p11"
+  },
+  {
+   "item": "Complacency",
+   "line": "rt",
+   "key": "Complacency (page 103): The final sentence of the first paragraph makes reference to “Hard Infrastructure Upgr",
+   "text": "Complacency (page 103): The final sentence of the first paragraph makes reference to “Hard Infrastructure Upgrades.” This should read “Infrastructure Upgrades.”",
+   "cite": "_Source: RT Living Errata v1.4, p. 11_",
+   "source": "rt/rt-errata-v-1-4-hq p11"
+  },
+  {
+   "item": "Piety",
+   "line": "rt",
+   "key": "Piety (page 104): The final sentence of the first paragraph makes reference to “Hard Infrastructure Upgrades.”",
+   "text": "Piety (page 104): The final sentence of the first paragraph makes reference to “Hard Infrastructure Upgrades.” This should read “Infrastructure Upgrades.” It also mentions “Cultural Districts.” This should read “Cultural Improvements.”",
+   "cite": "_Source: RT Living Errata v1.4, p. 11_",
+   "source": "rt/rt-errata-v-1-4-hq p11"
+  },
+  {
+   "item": "Productivity",
+   "line": "rt",
+   "key": "Productivity (page 104): The final sentence of the first paragraph should read “Productivity can be improved b",
+   "text": "Productivity (page 104): The final sentence of the first paragraph should read “Productivity can be improved by the addition of certain Infrastructure Upgrades and Support Upgrades (see page 112).”",
+   "cite": "_Source: RT Living Errata v1.4, p. 11_",
+   "source": "rt/rt-errata-v-1-4-hq p11"
+  },
+  {
+   "item": "Research Mission",
+   "line": "rt",
+   "key": "Research Mission (page 104): The starting Complacency value of this Colony should be 3 instead of 2.",
+   "text": "Research Mission (page 104): The starting Complacency value of this Colony should be 3 instead of 2.",
+   "cite": "_Source: RT Living Errata v1.4, p. 11_",
+   "source": "rt/rt-errata-v-1-4-hq p11"
+  },
+  {
+   "item": "Mining and Industry",
+   "line": "rt",
+   "key": "Mining and Industry (page 105): The final sentence of the first paragraph of this section states that “Newly F",
+   "text": "Mining and Industry (page 105): The final sentence of the first paragraph of this section states that “Newly Founded Mining and Industry Colonies begin with either a Mine or Manufactorum Upgrade.” This text should instead read “Newly founded Mining and Industry Colonies begin with an Industrial Facility Support Upgrade.” Further, The starting Complacency value of this Colony should be 2 instead of 1.",
+   "cite": "_Source: RT Living Errata v1.4, p. 11–12_",
+   "source": "rt/rt-errata-v-1-4-hq p11"
+  },
+  {
+   "item": "Ecclesiastical",
+   "line": "rt",
+   "key": "Ecclesiastical (page 105): The final sentence of the first paragraph of this section states that “Newly Founde",
+   "text": "Ecclesiastical (page 105): The final sentence of the first paragraph of this section states that “Newly Founded Ecclesiastical Colonies begin with a Cultural District Upgrade.” This text should instead read “Newly founded Mining and Industry Colonies begin with an Cultural Improvement Support Upgrade.” Further, The starting Complacency value of this Colony should be 2 instead of 1.",
+   "cite": "_Source: RT Living Errata v1.4, p. 12_",
+   "source": "rt/rt-errata-v-1-4-hq p12"
+  },
+  {
+   "item": "Agricultural",
+   "line": "rt",
+   "key": "Agricultural (page 104): The starting Complacency value of this Colony should be 2 instead of 1.",
+   "text": "Agricultural (page 104): The starting Complacency value of this Colony should be 2 instead of 1.",
+   "cite": "_Source: RT Living Errata v1.4, p. 12_",
+   "source": "rt/rt-errata-v-1-4-hq p12"
+  }
+ ],
+ "colonies/colony-upgrades": [
+  {
+   "item": "Infrastructure Upgrades",
+   "line": "rt",
+   "key": "Infrastructure Upgrades (page 113): This section makes reference to “Hard Infrastructure” and “Hard Infrastruc",
+   "text": "Infrastructure Upgrades (page 113): This section makes reference to “Hard Infrastructure” and “Hard Infrastructure Improvements.” These references should read “Infrastructure Upgrades” instead.",
+   "cite": "_Source: RT Living Errata v1.4, p. 12_",
+   "source": "rt/rt-errata-v-1-4-hq p12"
   }
  ],
  "talents/hatred": [

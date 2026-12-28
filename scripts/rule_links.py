@@ -143,6 +143,7 @@ GENERAL = [
     (r"Profit Factor", "profit-factor-and-acquisition.md", {"rt": "profit-factor-rt"}), (r"Acquisition Tests?", "profit-factor-and-acquisition.md", {"rt": "acquisition-tests-rt"}), (r"Achievement Points?", "endeavours.md", {"rt": "achievement-points-rt"}),
     (r"Hit and Run(?: [Aa]ctions?| [Aa]ttacks?)?", "=../starship-rules/starship-combat.md#hit-and-run", {"rt": ""}), (r"[Bb]oarding [Aa]ctions?", "=../starship-rules/starship-combat.md#ramming-and-boarding-actions", {"rt": ""}),
     (r"Silent Running", "=../starship-rules/starship-combat.md#silent-running", {"rt": ""}), (r"Emergency Repairs?", "=../starship-rules/starship-combat.md#emergency-repairs", {"rt": ""}),
+    (r"Planetary Bombardments?", "=../ground-wars/large-scale-warfare.md#planetary-bombardment", {"rt": ""}),
     (r"Crew Population", "=../starship-rules/crew-population-and-morale.md", {"rt": ""}), (r"Nova Cannons?", "=../starship-rules/torpedoes-attack-craft-and-nova-cannons.md#nova-cannons", {"rt": ""}),
     (r"Infamy", "infamy.md", {"bc": "infamy-bc"}), (r"Logistics Tests?", "logistics.md", {"ow": "the-logistics-test-ow"}), (r"Comrades?", "comrades.md", {"ow": "comrades-in-combat-ow"}),
     (r"Requisition [Tt]ests?", "requisition.md", {"dh2": "the-requisition-test-dh2"}), (r"Influence", "influence-and-subtlety.md", {"dh2": "influence-dh2"}), (r"Subtlety", "influence-and-subtlety.md", {"dh2": "subtlety-dh2"}),
@@ -160,7 +161,7 @@ def general(text, folder):
     ls = body.split("\n")
     for rx, page, at in GENERAL:
         mine = [x for x in lines if x in at]
-        if folder == "starship-rules" and page.startswith("=../starship-rules/"):
+        if page.startswith(f"=../{folder}/"):
             continue
         if not mine or len(at) < 5 and len(lines) > 1 or RULES + page in body and len(at) < 5:      # a word of one game line is only sure on a page of that line
             continue

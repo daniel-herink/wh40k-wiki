@@ -1156,8 +1156,12 @@
 "rt p10 Crew Population and Morale (page 115): The first sentence of the third": [
 "starship-rules/squadrons-and-npc-starships#Crew Population and Morale"
 ],
-"rt p10 Example (page 124): The Example on this page contains the sentence: “P": [],
-"rt p11 Small Units and Attack Dice (page 125): This page should contain the f": [],
+"rt p10 Example (page 124): The Example on this page contains the sentence: “P": [
+"ground-wars/raising-an-army#Unit Characteristics"
+],
+"rt p11 Small Units and Attack Dice (page 125): This page should contain the f": [
+"ground-wars/large-scale-warfare#Attacking Units"
+],
 "rt p11 Null Bay (page 73): This Component should have the following profile i": [
 "starship-components/archeotech-components#Null Bay"
 ],
@@ -1173,15 +1177,33 @@
 "rt p11 Wraithlord (page 57): The Wraithlord should possess the Unnatural Toug": [
 "creatures/wraithlord"
 ],
-"rt p11 Size (page 103): The second paragraph makes reference to “Hard Infrast": [],
-"rt p11 Complacency (page 103): The final sentence of the first paragraph make": [],
-"rt p11 Piety (page 104): The final sentence of the first paragraph makes refe": [],
-"rt p11 Productivity (page 104): The final sentence of the first paragraph sho": [],
-"rt p11 Research Mission (page 104): The starting Complacency value of this Co": [],
-"rt p11 Mining and Industry (page 105): The final sentence of the first paragr": [],
-"rt p12 Ecclesiastical (page 105): The final sentence of the first paragraph o": [],
-"rt p12 Agricultural (page 104): The starting Complacency value of this Colony": [],
-"rt p12 Infrastructure Upgrades (page 113): This section makes reference to “H": [],
+"rt p11 Size (page 103): The second paragraph makes reference to “Hard Infrast": [
+"colonies/colony-characteristics-and-types#Size"
+],
+"rt p11 Complacency (page 103): The final sentence of the first paragraph make": [
+"colonies/colony-characteristics-and-types#Complacency"
+],
+"rt p11 Piety (page 104): The final sentence of the first paragraph makes refe": [
+"colonies/colony-characteristics-and-types#Piety"
+],
+"rt p11 Productivity (page 104): The final sentence of the first paragraph sho": [
+"colonies/colony-characteristics-and-types#Productivity"
+],
+"rt p11 Research Mission (page 104): The starting Complacency value of this Co": [
+"colonies/colony-characteristics-and-types#Research Mission"
+],
+"rt p11 Mining and Industry (page 105): The final sentence of the first paragr": [
+"colonies/colony-characteristics-and-types#Mining and Industry"
+],
+"rt p12 Ecclesiastical (page 105): The final sentence of the first paragraph o": [
+"colonies/colony-characteristics-and-types#Ecclesiastical"
+],
+"rt p12 Agricultural (page 104): The starting Complacency value of this Colony": [
+"colonies/colony-characteristics-and-types#Agricultural"
+],
+"rt p12 Infrastructure Upgrades (page 113): This section makes reference to “H": [
+"colonies/colony-upgrades#Infrastructure Upgrades"
+],
 "rt p12 Question: Does a weapon with Storm generate a maximum number of hits e": [
 "qualities/storm-quality"
 ],

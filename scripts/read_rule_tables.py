@@ -334,14 +334,15 @@ def grid(segs, nhead, cols, anchor=0):
     return [clean(h) for h in head], best[1], round(best[0] / len(anchors), 1)
 
 
-PAGES = {"dh1-core-rulebook": [(29, 29), (126, 126), (183, 217)], "rt-corerulebook": [(112, 114), (198, 199), (215, 225), (231, 285)], "rt-battlefleetkoronus": [(9, 20), (78, 79), (116, 116)], "bc-core-rulebook": [(36, 45), (234, 259), (276, 278), (305, 310), (349, 351)],
+PAGES = {"dh1-core-rulebook": [(29, 29), (126, 126), (183, 217)], "rt-corerulebook": [(112, 114), (198, 199), (215, 225), (231, 285)], "rt-battlefleetkoronus": [(9, 20), (78, 79), (116, 116), (126, 126), (140, 140)], "rt-stars-of-inequity": [(101, 118), (121, 123)], "bc-core-rulebook": [(36, 45), (234, 259), (276, 278), (305, 310), (349, 351)],
          "ow-core-rulebook": [(30, 40), (162, 164), (241, 272)], "dh2-core-rulebook": [(21, 27), (141, 143), (216, 250), (265, 295)]}
 
 
 HEADS = {
     "dh1-core-rulebook 1-6": ["Home World", "Wounds"], "dh1-core-rulebook 7-1": ["Characteristic", "Example Tests"], "dh1-core-rulebook 7-3": ["Difficulty", "Test Modifier"],
     "dh1-core-rulebook 7-8": ["Difficulty", "Skill Modifier", "Example"], "dh1-core-rulebook 7-9": ["Size", "Modifier"], "dh1-core-rulebook 7-28": ["AB", "Half Move", "Full Move", "Charge", "Run"],
-    "rt-corerulebook 9-10": ["Characteristic", "Effect"], "bc-core-rulebook 9-12": ["Infamy Score", "Example"], "dh2-core-rulebook 7-25": ["Condition", "Modifier"],
+    "rt-stars-of-inequity 3-5": ["1d100 Roll", "Result"], "rt-stars-of-inequity 3-6": ["1d100 Roll", "Result"], "rt-stars-of-inequity 3-7": ["1d5 Roll", "Infrastructure"], "rt-stars-of-inequity 3-11": ["1d100 Roll", "Mishap", "Achievement Points Lost"],
+    "rt-stars-of-inequity 3-4": ["Highest of Leader’s Int, Per, or Fel Bonus", "Colony Profit Factor Value Modifier"], "rt-corerulebook 9-10": ["Characteristic", "Effect"], "bc-core-rulebook 9-12": ["Infamy Score", "Example"], "dh2-core-rulebook 7-25": ["Condition", "Modifier"],
     "dh2-core-rulebook 8-12": ["ISP Total", "Degree of Madness", "Trauma Modifier", "Disorder"], "dh2-core-rulebook 8-13": ["Roll", "Result"],
     "ow-core-rulebook 1-7": ["Sum of SB and TB", "Max Carrying Weight", "Max Lifting Weight", "Max Pushing Weight"], "ow-core-rulebook 6-2": ["Availability", "Company or Less", "Single Regiment", "Multiple Regiments"],
 }
@@ -357,6 +358,10 @@ def finish(key, v):
         v["title"] = next((re.sub(r"[-–] .*", "– " + w, v["title"]) for w in ("Arm", "Body", "Head", "Leg") if re.search(rf"[-–] {w[:3]}", v["title"])), v["title"])
     if not any(head):
         head, rows = rows[0], rows[1:]
+    if key == "rt-stars-of-inequity 3-4":                    # header on two lines
+        rows = rows[1:]
+    if key == "rt-stars-of-inequity 3-7":
+        v["title"] = "Infrastructure Requirement"
     head = HEADS.get(key, head)
     if head[0].endswith((" AB", " AGB")):
         head = [head[0].split()[-1], *head[1:]]

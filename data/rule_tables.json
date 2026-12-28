@@ -10996,6 +10996,1132 @@
    ]
   ]
  },
+ "rt-battlefleetkoronus 4-2": {
+  "page": 126,
+  "title": "Unit Power Modifiers",
+  "head": [
+   "Unit Designation",
+   "Power Modifier",
+   "Acquisition Modifier"
+  ],
+  "rows": [
+   [
+    "Light",
+    "-2",
+    "0"
+   ],
+   [
+    "Medium",
+    "0",
+    "-10"
+   ],
+   [
+    "Heavy",
+    "+2",
+    "-20"
+   ],
+   [
+    "Tech Level",
+    "",
+    ""
+   ],
+   [
+    "Feral",
+    "–1",
+    "+30"
+   ],
+   [
+    "Feudal",
+    "0",
+    "+20"
+   ],
+   [
+    "Industrial",
+    "+1",
+    "+10"
+   ],
+   [
+    "Technological",
+    "+2",
+    "+0"
+   ],
+   [
+    "Modern",
+    "+3",
+    "–10"
+   ]
+  ],
+  "cost": 0.7,
+  "notes": [],
+  "parts": [
+   [
+    "",
+    [
+     "Unit Designation",
+     "Power Modifier",
+     "Acquisition Modifier"
+    ],
+    [
+     [
+      "Light",
+      "-2",
+      "0"
+     ],
+     [
+      "Medium",
+      "0",
+      "-10"
+     ],
+     [
+      "Heavy",
+      "+2",
+      "-20"
+     ],
+     [
+      "Tech Level",
+      "",
+      ""
+     ],
+     [
+      "Feral",
+      "–1",
+      "+30"
+     ],
+     [
+      "Feudal",
+      "0",
+      "+20"
+     ],
+     [
+      "Industrial",
+      "+1",
+      "+10"
+     ],
+     [
+      "Technological",
+      "+2",
+      "+0"
+     ],
+     [
+      "Modern",
+      "+3",
+      "–10"
+     ]
+    ]
+   ]
+  ]
+ },
+ "rt-battlefleetkoronus 4-4": {
+  "page": 126,
+  "title": "Unit Availability by Type",
+  "head": [
+   "Unit Type",
+   "Availability",
+   "Modifier"
+  ],
+  "rows": [
+   [
+    "Infantry",
+    "Scarce",
+    "0"
+   ],
+   [
+    "Cavalry",
+    "Very Rare",
+    "–20"
+   ],
+   [
+    "Mechanised Infantry",
+    "Rare",
+    "–10"
+   ],
+   [
+    "Armour",
+    "Rare",
+    "–10"
+   ],
+   [
+    "Artillery",
+    "Rare",
+    "–10"
+   ],
+   [
+    "Air Units",
+    "Extremely Rare",
+    "–30"
+   ]
+  ],
+  "cost": 0.0,
+  "notes": [],
+  "parts": [
+   [
+    "",
+    [
+     "Unit Type",
+     "Availability",
+     "Modifier"
+    ],
+    [
+     [
+      "Infantry",
+      "Scarce",
+      "0"
+     ],
+     [
+      "Cavalry",
+      "Very Rare",
+      "–20"
+     ],
+     [
+      "Mechanised Infantry",
+      "Rare",
+      "–10"
+     ],
+     [
+      "Armour",
+      "Rare",
+      "–10"
+     ],
+     [
+      "Artillery",
+      "Rare",
+      "–10"
+     ],
+     [
+      "Air Units",
+      "Extremely Rare",
+      "–30"
+     ]
+    ]
+   ]
+  ]
+ },
+ "rt-battlefleetkoronus 4-3": {
+  "page": 126,
+  "title": "Unit Movement",
+  "head": [
+   "Unit Type",
+   "Movement in Kilometres"
+  ],
+  "rows": [
+   [
+    "Infantry",
+    "20"
+   ],
+   [
+    "Cavalry",
+    "60"
+   ],
+   [
+    "Mechanised Infantry",
+    "280"
+   ],
+   [
+    "Armour",
+    "140"
+   ],
+   [
+    "Artillery",
+    "100"
+   ],
+   [
+    "Air Units",
+    "2400"
+   ]
+  ],
+  "cost": 0.0,
+  "notes": [],
+  "parts": [
+   [
+    "",
+    [
+     "Unit Type",
+     "Movement in Kilometres"
+    ],
+    [
+     [
+      "Infantry",
+      "20"
+     ],
+     [
+      "Cavalry",
+      "60"
+     ],
+     [
+      "Mechanised Infantry",
+      "280"
+     ],
+     [
+      "Armour",
+      "140"
+     ],
+     [
+      "Artillery",
+      "100"
+     ],
+     [
+      "Air Units",
+      "2400"
+     ]
+    ]
+   ]
+  ]
+ },
+ "rt-battlefleetkoronus 4-7": {
+  "page": 140,
+  "title": "War Endeavour Scale",
+  "head": [
+   "Endeavour Size",
+   "Victory Points Required"
+  ],
+  "rows": [
+   [
+    "Brushfire",
+    "2000"
+   ],
+   [
+    "Campaign",
+    "3000"
+   ],
+   [
+    "Theatre",
+    "4500"
+   ]
+  ],
+  "cost": 0.0,
+  "notes": [],
+  "parts": [
+   [
+    "",
+    [
+     "Endeavour Size",
+     "Victory Points Required"
+    ],
+    [
+     [
+      "Brushfire",
+      "2000"
+     ],
+     [
+      "Campaign",
+      "3000"
+     ],
+     [
+      "Theatre",
+      "4500"
+     ]
+    ]
+   ]
+  ]
+ },
+ "rt-stars-of-inequity 3-1": {
+  "page": 101,
+  "title": "Colony Creation Costs",
+  "head": [
+   "Colony Type",
+   "Creation Cost"
+  ],
+  "rows": [
+   [
+    "Research Mission",
+    "1d5+2 Profit Factor"
+   ],
+   [
+    "Mining and Industry",
+    "1d5+5 Profit Factor"
+   ],
+   [
+    "Ecclesiastical",
+    "1d5+3 Profit Factor"
+   ],
+   [
+    "Agricultural",
+    "1d5+4 Profit Factor"
+   ]
+  ],
+  "cost": 0.0,
+  "notes": [],
+  "parts": [
+   [
+    "",
+    [
+     "Colony Type",
+     "Creation Cost"
+    ],
+    [
+     [
+      "Research Mission",
+      "1d5+2 Profit Factor"
+     ],
+     [
+      "Mining and Industry",
+      "1d5+5 Profit Factor"
+     ],
+     [
+      "Ecclesiastical",
+      "1d5+3 Profit Factor"
+     ],
+     [
+      "Agricultural",
+      "1d5+4 Profit Factor"
+     ]
+    ]
+   ]
+  ]
+ },
+ "rt-stars-of-inequity 3-2": {
+  "page": 103,
+  "title": "Colony Size",
+  "head": [
+   "Size",
+   "Profit Factor Value",
+   "Description"
+  ],
+  "rows": [
+   [
+    "0",
+    "0",
+    "Ghost Town"
+   ],
+   [
+    "1",
+    "1",
+    "Settlement"
+   ],
+   [
+    "2",
+    "2",
+    "Outpost"
+   ],
+   [
+    "3",
+    "3",
+    "Freehold"
+   ],
+   [
+    "4",
+    "4",
+    "Demesne"
+   ],
+   [
+    "5",
+    "6",
+    "Holding"
+   ],
+   [
+    "6",
+    "8",
+    "Dominion"
+   ],
+   [
+    "7",
+    "10",
+    "Territory"
+   ],
+   [
+    "8",
+    "12",
+    "City"
+   ],
+   [
+    "9",
+    "14",
+    "Metropolis"
+   ],
+   [
+    "10",
+    "18",
+    "Hive"
+   ]
+  ],
+  "cost": 0.0,
+  "notes": [],
+  "parts": [
+   [
+    "",
+    [
+     "Size",
+     "Profit Factor Value",
+     "Description"
+    ],
+    [
+     [
+      "0",
+      "0",
+      "Ghost Town"
+     ],
+     [
+      "1",
+      "1",
+      "Settlement"
+     ],
+     [
+      "2",
+      "2",
+      "Outpost"
+     ],
+     [
+      "3",
+      "3",
+      "Freehold"
+     ],
+     [
+      "4",
+      "4",
+      "Demesne"
+     ],
+     [
+      "5",
+      "6",
+      "Holding"
+     ],
+     [
+      "6",
+      "8",
+      "Dominion"
+     ],
+     [
+      "7",
+      "10",
+      "Territory"
+     ],
+     [
+      "8",
+      "12",
+      "City"
+     ],
+     [
+      "9",
+      "14",
+      "Metropolis"
+     ],
+     [
+      "10",
+      "18",
+      "Hive"
+     ]
+    ]
+   ]
+  ]
+ },
+ "rt-stars-of-inequity 3-3": {
+  "page": 104,
+  "title": "Colony Growth",
+  "head": [
+   "1d10 Roll",
+   "Growth"
+  ],
+  "rows": [
+   [
+    "1–2",
+    "Colony Size decreases by one."
+   ],
+   [
+    "3–7",
+    "No Change"
+   ],
+   [
+    "8 or higher",
+    "Colony Size increases by one."
+   ]
+  ],
+  "cost": 0.0,
+  "notes": [],
+  "parts": [
+   [
+    "",
+    [
+     "1d10 Roll",
+     "Growth"
+    ],
+    [
+     [
+      "1–2",
+      "Colony Size decreases by one."
+     ],
+     [
+      "3–7",
+      "No Change"
+     ],
+     [
+      "8 or higher",
+      "Colony Size increases by one."
+     ]
+    ]
+   ]
+  ]
+ },
+ "rt-stars-of-inequity 3-4": {
+  "page": 107,
+  "title": "Colonial Leadership",
+  "head": [
+   "Highest of Leader’s Int, Per, or Fel Bonus",
+   "Colony Profit Factor Value Modifier"
+  ],
+  "rows": [
+   [
+    "2",
+    "–2"
+   ],
+   [
+    "3",
+    "–1"
+   ],
+   [
+    "4",
+    "0"
+   ],
+   [
+    "5",
+    "+1"
+   ],
+   [
+    "6",
+    "+2"
+   ]
+  ],
+  "cost": 0.0,
+  "notes": [],
+  "parts": [
+   [
+    "",
+    [
+     "Highest of Leader’s Int, Per, or Fel Bonus",
+     "Colony Profit Factor Value Modifier"
+    ],
+    [
+     [
+      "2",
+      "–2"
+     ],
+     [
+      "3",
+      "–1"
+     ],
+     [
+      "4",
+      "0"
+     ],
+     [
+      "5",
+      "+1"
+     ],
+     [
+      "6",
+      "+2"
+     ]
+    ]
+   ]
+  ]
+ },
+ "rt-stars-of-inequity 3-5": {
+  "page": 109,
+  "title": "Consequences of Nepotism",
+  "head": [
+   "1d100 Roll",
+   "Result"
+  ],
+  "rows": [
+   [
+    "01–20",
+    "That One Has Potential!: The relative is very competent at his job. The Colony prospers, and the dynasty member will gain valuable insight into leadership and management of resources. The Colony gains +1 Complacency, Prosperity, Order, or Piety (chosen upon appointment) while administrated by this individual."
+   ],
+   [
+    "21–40",
+    "One To Keep an Eye On: The relative seems to be rather good at cunning games of deception to achieve his ambitious aims. This is probably a good thing, as long as his ambition does not include one’s own Warrant of Trade. The Colony gains +1 Productivity while administrated by this individual. However, so long as this individual is in charge, the GM adds +2 to the result of any roll on Table 3–9: Calamitous Events (see page 119)."
+   ],
+   [
+    "41–60",
+    "Thrilling Heroics: After performing an act of unbridled heroism in the God-Emperor’s name, the dynasty member has shown that he has something of a crusader’s spirit. He might not always think before he acts, but more often than not, he has fought against the odds, and won—his is already building quite a reputation for himself. The Colony gains +1 Piety while administrated by this individual. However, so long as this individual is in charge, the GM adds +3 to the result of any roll on Table 3–9: Calamitous Events (see page 119)."
+   ],
+   [
+    "61–80",
+    "Come On, It’s Just a Grox!: This dynasty member is frightened by the sneezes of his own servants. Whilst cowardice means that he puts a premium on security, it is still embarrassing to have such a pathetic creature associated with oneself. The Colony gains +1 Order while administrated by this individual. However, so long as this individual is in charge, the GM adds +4 to the result of any roll on Table 3–9: Calamitous Events (see page 119)."
+   ],
+   [
+    "81–100",
+    "You Built the Palace on a Volcano?!: Unfortunately, this relative is something of an incompetent—left unchecked, he could bankrupt the Colony or pick a fight with an enemy whose resources surpass that of the dynasty, to say nothing of a single Colony. Under no circumstances should he ever be allowed near a diplomatic envoy, unless one wants to start a war. The Colony gains +1 Complacency while administrated by this individual. However, so long as this person is in charge, the GM adds +5 to the result of any roll on Table 3–9: Calamitous Events (see page 119)."
+   ]
+  ],
+  "cost": 0.0,
+  "notes": [],
+  "parts": [
+   [
+    "",
+    [
+     "1d100 Roll",
+     "Result"
+    ],
+    [
+     [
+      "01–20",
+      "That One Has Potential!: The relative is very competent at his job. The Colony prospers, and the dynasty member will gain valuable insight into leadership and management of resources. The Colony gains +1 Complacency, Prosperity, Order, or Piety (chosen upon appointment) while administrated by this individual."
+     ],
+     [
+      "21–40",
+      "One To Keep an Eye On: The relative seems to be rather good at cunning games of deception to achieve his ambitious aims. This is probably a good thing, as long as his ambition does not include one’s own Warrant of Trade. The Colony gains +1 Productivity while administrated by this individual. However, so long as this individual is in charge, the GM adds +2 to the result of any roll on Table 3–9: Calamitous Events (see page 119)."
+     ],
+     [
+      "41–60",
+      "Thrilling Heroics: After performing an act of unbridled heroism in the God-Emperor’s name, the dynasty member has shown that he has something of a crusader’s spirit. He might not always think before he acts, but more often than not, he has fought against the odds, and won—his is already building quite a reputation for himself. The Colony gains +1 Piety while administrated by this individual. However, so long as this individual is in charge, the GM adds +3 to the result of any roll on Table 3–9: Calamitous Events (see page 119)."
+     ],
+     [
+      "61–80",
+      "Come On, It’s Just a Grox!: This dynasty member is frightened by the sneezes of his own servants. Whilst cowardice means that he puts a premium on security, it is still embarrassing to have such a pathetic creature associated with oneself. The Colony gains +1 Order while administrated by this individual. However, so long as this individual is in charge, the GM adds +4 to the result of any roll on Table 3–9: Calamitous Events (see page 119)."
+     ],
+     [
+      "81–100",
+      "You Built the Palace on a Volcano?!: Unfortunately, this relative is something of an incompetent—left unchecked, he could bankrupt the Colony or pick a fight with an enemy whose resources surpass that of the dynasty, to say nothing of a single Colony. Under no circumstances should he ever be allowed near a diplomatic envoy, unless one wants to start a war. The Colony gains +1 Complacency while administrated by this individual. However, so long as this person is in charge, the GM adds +5 to the result of any roll on Table 3–9: Calamitous Events (see page 119)."
+     ]
+    ]
+   ]
+  ]
+ },
+ "rt-stars-of-inequity 3-6": {
+  "page": 110,
+  "title": "Representative Personalities",
+  "head": [
+   "1d100 Roll",
+   "Result"
+  ],
+  "rows": [
+   [
+    "01–05",
+    "Beloved: The Representative is a well-liked figure, and the colonists are less likely to rebel against a leader they like so much. The Colony gains +1 Complacency while administrated by this individual."
+   ],
+   [
+    "06–10",
+    "Military-Minded: The Representative is focused on martial matters, and has organised defence plans and militia rotations accordingly, with an emphasis on precision and logistics. The Colony gains +1 Order while administrated by this individual."
+   ],
+   [
+    "11–15",
+    "Corrupt: The Colony seems to be profitable, but some of it what it makes ‘mysteriously’ keeps going missing. The Representative has reassuringly launched a thorough investigation—or so he says. The Colony gains +2 Productivity but suffers –1 Order while administrated by this individual."
+   ],
+   [
+    "16–20",
+    "Idle: The Representative takes a longer time to perform tasks, because of his slothful ways. The Colony gains +2 Complacency but suffers –1 Productivity while administrated by this individual."
+   ],
+   [
+    "21–25",
+    "Ambitious: The Representative has hopes and dreams of his own, and he means to achieve them. This makes him very motivated, but not necessarily popular, as he pursues nearly any means to accomplish his goals. The Colony gains +2 Productivity but suffers –1 Complacency while administrated by this individual."
+   ],
+   [
+    "26–30",
+    "Zealous: Fanatical faith burns strongly within the Representative, and he means to prove to everyone just how devoted he is, with shrines, pilgrimages, and even small crusades. The Ministorum greatly approves. The Colony gains +1 Piety while administrated by this individual."
+   ],
+   [
+    "31–35",
+    "Patron of the Arts: Being a cultured individual, the Representative provides some of his personal income to artists of all kinds, so that they may pursue perfection within their chosen fields. This has earned the Representative a reputation as a very cultured individual, which reflects well on his Rogue Trader. This Colony gains +2 Complacency but suffers –1 Piety while administrated by this individual."
+   ],
+   [
+    "36–40",
+    "Unlucky: Unfortunately, some people are prone to bad luck. Others are prone to luck that can only be called “miserable.” Misfortune haunts them at every step, which can be catastrophic for those around them. This does, however, drive more of the Colony’s inhabitants to visit the its temple-shrines and holy sites more often than technically required. The Colony gains +2 Piety while administrated by this individual. However, while this person is in charge, the GM adds +4 to the result of any roll on Table 3–9: Calamitous Events (see page 119)."
+   ],
+   [
+    "41–45",
+    "Ties With…: The Representative has some friendly links with a particular group—for example, a local religious sect, the Adeptus Arbites, or maybe just a band of mercenaries. The Colony gains +1 Complacency, Order, Productivity, or Piety based on the nature of the organisation while administrated by this individual."
+   ],
+   [
+    "46–50",
+    "Administrative Expert: The Representative is skilled at administration, and this makes for a much easier time running the Colony. The Colony gains +2 Productivity as long as its Order is greater than its Size."
+   ],
+   [
+    "51–55",
+    "Cruel: Whether cruel out of some unwholesome desire, or simply as an efficiency-improving policy, the Representative runs things in a particularly harsh manner. The Colony gains +2 Productivity but suffers –1 Complacency while administrated by this individual."
+   ],
+   [
+    "56–60",
+    "Spymaster: Knowledge is power, and power is something that this Representative wishes to retain a tight control over. He maintains informants and spies, so that he can know everything that occurs in his Colony. The Colony gains +2 Order but suffers –1 Complacency while administrated by this individual."
+   ],
+   [
+    "61–65",
+    "Generalissimo: The Representative conducts himself as though he is of high military rank, and most likely will have amassed a large standing army to better enforce his personal will rather than that of the God-Emperor. The Colony gains +2 Order but suffers –1 Piety while administrated by this individual."
+   ],
+   [
+    "66–70",
+    "Paranoid: The level of paranoia experienced by the Representative means that he is unlikely to be toppled by his own people, but the amount of time and effort he puts into being suspicious of everyone means that other areas of governance suffer. The Colony gains +2 Order but suffers –1 Productivity while administrated by this individual."
+   ],
+   [
+    "71–75",
+    "Mad: Holding lengthy conversations with servo-skulls, wandering about in robes entirely unsuited to his station, or nominating his pet grox to his war-council, the Representative doesn’t always seem to be entirely right in the head. The Colony gains +1 Complacency, Piety, and Productivity and suffers –1d5 Order."
+   ],
+   [
+    "76–80",
+    "Charitable: Either due to a kind heart, or an interest in a particular cause, the Representative can be somewhat giving and generous. The Colony gains +1 Complacency and +1 Piety but –1 Productivity while administrated by this individual."
+   ],
+   [
+    "81–85",
+    "Vainglorious: Personal accomplishment and appearance are matters of great pride to the Representative, and he loathes it when others outdo him in any regard. The Colony gains +2 Productivity but suffers –1 Piety while administrated by this individual."
+   ],
+   [
+    "86–90",
+    "Scholarly: The Representative considers himself something of an academic, and is learned in one or more fields of research, including both the administration of Colonies and the historical precedents for which their leaders where overthrown and burned in ignoble fashion. As such, he focuses his efforts on not meeting this fate, attempting to keep the Colony stable above all. The Colony gains +1 Complacency, Productivity, Order, or Piety (depending on which is lowest at the time he is installed) while administrated by this individual."
+   ],
+   [
+    "91–95",
+    "Avaricious: Wealth brings pleasure to most rulers, but this Representative enjoys it with a fervour that impresses most Rogue Traders, obsessively chasing wealth for its own sake. The Colony gains +1 Productivity while administrated by this individual."
+   ],
+   [
+    "96–100",
+    "Quite a character: Roll on this table two more times and apply both results."
+   ]
+  ],
+  "cost": 0.0,
+  "notes": [],
+  "parts": [
+   [
+    "",
+    [
+     "1d100 Roll",
+     "Result"
+    ],
+    [
+     [
+      "01–05",
+      "Beloved: The Representative is a well-liked figure, and the colonists are less likely to rebel against a leader they like so much. The Colony gains +1 Complacency while administrated by this individual."
+     ],
+     [
+      "06–10",
+      "Military-Minded: The Representative is focused on martial matters, and has organised defence plans and militia rotations accordingly, with an emphasis on precision and logistics. The Colony gains +1 Order while administrated by this individual."
+     ],
+     [
+      "11–15",
+      "Corrupt: The Colony seems to be profitable, but some of it what it makes ‘mysteriously’ keeps going missing. The Representative has reassuringly launched a thorough investigation—or so he says. The Colony gains +2 Productivity but suffers –1 Order while administrated by this individual."
+     ],
+     [
+      "16–20",
+      "Idle: The Representative takes a longer time to perform tasks, because of his slothful ways. The Colony gains +2 Complacency but suffers –1 Productivity while administrated by this individual."
+     ],
+     [
+      "21–25",
+      "Ambitious: The Representative has hopes and dreams of his own, and he means to achieve them. This makes him very motivated, but not necessarily popular, as he pursues nearly any means to accomplish his goals. The Colony gains +2 Productivity but suffers –1 Complacency while administrated by this individual."
+     ],
+     [
+      "26–30",
+      "Zealous: Fanatical faith burns strongly within the Representative, and he means to prove to everyone just how devoted he is, with shrines, pilgrimages, and even small crusades. The Ministorum greatly approves. The Colony gains +1 Piety while administrated by this individual."
+     ],
+     [
+      "31–35",
+      "Patron of the Arts: Being a cultured individual, the Representative provides some of his personal income to artists of all kinds, so that they may pursue perfection within their chosen fields. This has earned the Representative a reputation as a very cultured individual, which reflects well on his Rogue Trader. This Colony gains +2 Complacency but suffers –1 Piety while administrated by this individual."
+     ],
+     [
+      "36–40",
+      "Unlucky: Unfortunately, some people are prone to bad luck. Others are prone to luck that can only be called “miserable.” Misfortune haunts them at every step, which can be catastrophic for those around them. This does, however, drive more of the Colony’s inhabitants to visit the its temple-shrines and holy sites more often than technically required. The Colony gains +2 Piety while administrated by this individual. However, while this person is in charge, the GM adds +4 to the result of any roll on Table 3–9: Calamitous Events (see page 119)."
+     ],
+     [
+      "41–45",
+      "Ties With…: The Representative has some friendly links with a particular group—for example, a local religious sect, the Adeptus Arbites, or maybe just a band of mercenaries. The Colony gains +1 Complacency, Order, Productivity, or Piety based on the nature of the organisation while administrated by this individual."
+     ],
+     [
+      "46–50",
+      "Administrative Expert: The Representative is skilled at administration, and this makes for a much easier time running the Colony. The Colony gains +2 Productivity as long as its Order is greater than its Size."
+     ],
+     [
+      "51–55",
+      "Cruel: Whether cruel out of some unwholesome desire, or simply as an efficiency-improving policy, the Representative runs things in a particularly harsh manner. The Colony gains +2 Productivity but suffers –1 Complacency while administrated by this individual."
+     ],
+     [
+      "56–60",
+      "Spymaster: Knowledge is power, and power is something that this Representative wishes to retain a tight control over. He maintains informants and spies, so that he can know everything that occurs in his Colony. The Colony gains +2 Order but suffers –1 Complacency while administrated by this individual."
+     ],
+     [
+      "61–65",
+      "Generalissimo: The Representative conducts himself as though he is of high military rank, and most likely will have amassed a large standing army to better enforce his personal will rather than that of the God-Emperor. The Colony gains +2 Order but suffers –1 Piety while administrated by this individual."
+     ],
+     [
+      "66–70",
+      "Paranoid: The level of paranoia experienced by the Representative means that he is unlikely to be toppled by his own people, but the amount of time and effort he puts into being suspicious of everyone means that other areas of governance suffer. The Colony gains +2 Order but suffers –1 Productivity while administrated by this individual."
+     ],
+     [
+      "71–75",
+      "Mad: Holding lengthy conversations with servo-skulls, wandering about in robes entirely unsuited to his station, or nominating his pet grox to his war-council, the Representative doesn’t always seem to be entirely right in the head. The Colony gains +1 Complacency, Piety, and Productivity and suffers –1d5 Order."
+     ],
+     [
+      "76–80",
+      "Charitable: Either due to a kind heart, or an interest in a particular cause, the Representative can be somewhat giving and generous. The Colony gains +1 Complacency and +1 Piety but –1 Productivity while administrated by this individual."
+     ],
+     [
+      "81–85",
+      "Vainglorious: Personal accomplishment and appearance are matters of great pride to the Representative, and he loathes it when others outdo him in any regard. The Colony gains +2 Productivity but suffers –1 Piety while administrated by this individual."
+     ],
+     [
+      "86–90",
+      "Scholarly: The Representative considers himself something of an academic, and is learned in one or more fields of research, including both the administration of Colonies and the historical precedents for which their leaders where overthrown and burned in ignoble fashion. As such, he focuses his efforts on not meeting this fate, attempting to keep the Colony stable above all. The Colony gains +1 Complacency, Productivity, Order, or Piety (depending on which is lowest at the time he is installed) while administrated by this individual."
+     ],
+     [
+      "91–95",
+      "Avaricious: Wealth brings pleasure to most rulers, but this Representative enjoys it with a fervour that impresses most Rogue Traders, obsessively chasing wealth for its own sake. The Colony gains +1 Productivity while administrated by this individual."
+     ],
+     [
+      "96–100",
+      "Quite a character: Roll on this table two more times and apply both results."
+     ]
+    ]
+   ]
+  ]
+ },
+ "rt-stars-of-inequity 3-7": {
+  "page": 114,
+  "title": "Infrastructure Requirement",
+  "head": [
+   "1d5 Roll",
+   "Infrastructure"
+  ],
+  "rows": [
+   [
+    "1",
+    "Transport Infrastructure"
+   ],
+   [
+    "2",
+    "Power Infrastructure"
+   ],
+   [
+    "3",
+    "Water Infrastructure"
+   ],
+   [
+    "4",
+    "Food Production and Distribution Infrastructure"
+   ],
+   [
+    "5",
+    "Communications Infrastructure"
+   ]
+  ],
+  "cost": 0.0,
+  "notes": [],
+  "parts": [
+   [
+    "",
+    [
+     "1d5 Roll",
+     "Infrastructure"
+    ],
+    [
+     [
+      "1",
+      "Transport Infrastructure"
+     ],
+     [
+      "2",
+      "Power Infrastructure"
+     ],
+     [
+      "3",
+      "Water Infrastructure"
+     ],
+     [
+      "4",
+      "Food Production and Distribution Infrastructure"
+     ],
+     [
+      "5",
+      "Communications Infrastructure"
+     ]
+    ]
+   ]
+  ]
+ },
+ "rt-stars-of-inequity 3-10": {
+  "page": 122,
+  "title": "Hireling Quality Modifiers",
+  "head": [
+   "Quality of Hireling",
+   "Command Test Modifier"
+  ],
+  "rows": [
+   [
+    "Poor",
+    "–20"
+   ],
+   [
+    "Common",
+    "+0"
+   ],
+   [
+    "Good",
+    "+10"
+   ],
+   [
+    "Best",
+    "+20"
+   ]
+  ],
+  "cost": 0.0,
+  "notes": [],
+  "parts": [
+   [
+    "",
+    [
+     "Quality of Hireling",
+     "Command Test Modifier"
+    ],
+    [
+     [
+      "Poor",
+      "–20"
+     ],
+     [
+      "Common",
+      "+0"
+     ],
+     [
+      "Good",
+      "+10"
+     ],
+     [
+      "Best",
+      "+20"
+     ]
+    ]
+   ]
+  ]
+ },
+ "rt-stars-of-inequity 3-11": {
+  "page": 122,
+  "title": "Severity of Failure",
+  "head": [
+   "1d100 Roll",
+   "Mishap",
+   "Achievement Points Lost"
+  ],
+  "rows": [
+   [
+    "01–49",
+    "Minor",
+    "Half of the Achievement Points required for the Objective."
+   ],
+   [
+    "50–65",
+    "Nuisance",
+    "All of the Achievement Points required for the Objective."
+   ],
+   [
+    "66–90",
+    "Grim",
+    "One and a half times the number of Achievement Points required for the Objective."
+   ],
+   [
+    "91–100",
+    "Catastrophe",
+    "Two times the number of Achievement Points required for the Objective."
+   ]
+  ],
+  "cost": 0.0,
+  "notes": [],
+  "parts": [
+   [
+    "",
+    [
+     "1d100 Roll",
+     "Mishap",
+     "Achievement Points Lost"
+    ],
+    [
+     [
+      "01–49",
+      "Minor",
+      "Half of the Achievement Points required for the Objective."
+     ],
+     [
+      "50–65",
+      "Nuisance",
+      "All of the Achievement Points required for the Objective."
+     ],
+     [
+      "66–90",
+      "Grim",
+      "One and a half times the number of Achievement Points required for the Objective."
+     ],
+     [
+      "91–100",
+      "Catastrophe",
+      "Two times the number of Achievement Points required for the Objective."
+     ]
+    ]
+   ]
+  ]
+ },
+ "rt-stars-of-inequity 3-12": {
+  "page": 123,
+  "title": "Outsourcing Completion Time",
+  "head": [
+   "1d100 Roll",
+   "The Endeavour takes"
+  ],
+  "rows": [
+   [
+    "01–10",
+    "One quarter of the stated time"
+   ],
+   [
+    "11–25",
+    "One half of the stated time"
+   ],
+   [
+    "26–50",
+    "Three quarters of the stated time"
+   ],
+   [
+    "51–70",
+    "The stated time"
+   ],
+   [
+    "71–80",
+    "One and a half times the stated time"
+   ],
+   [
+    "81–90",
+    "Double"
+   ],
+   [
+    "91–100",
+    "Triple the stated time"
+   ]
+  ],
+  "cost": 0.0,
+  "notes": [],
+  "parts": [
+   [
+    "",
+    [
+     "1d100 Roll",
+     "The Endeavour takes"
+    ],
+    [
+     [
+      "01–10",
+      "One quarter of the stated time"
+     ],
+     [
+      "11–25",
+      "One half of the stated time"
+     ],
+     [
+      "26–50",
+      "Three quarters of the stated time"
+     ],
+     [
+      "51–70",
+      "The stated time"
+     ],
+     [
+      "71–80",
+      "One and a half times the stated time"
+     ],
+     [
+      "81–90",
+      "Double"
+     ],
+     [
+      "91–100",
+      "Triple the stated time"
+     ]
+    ]
+   ]
+  ]
+ },
  "bc-core-rulebook 1-2": {
   "page": 37,
   "title": "Characteristic Tests",

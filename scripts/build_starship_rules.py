@@ -111,7 +111,7 @@ def listed(x):
     return ([a] if a else []) + (["\n".join("- " + y for y in bs)] if bs else [])
 
 
-def gathered(parts, book, done):
+def gathered(parts, book, done, moves=MOVE):
     """[(page, level, heading, paragraphs)] of one stretch, moved text and tables in their places"""
     by, res = {}, []
     for p, level, h, xs in parts:
@@ -120,7 +120,7 @@ def gathered(parts, book, done):
             continue
         res.append((p, level, h, xs))
         by.setdefault(sq(h), res[-1])
-    for b, q, start, to in MOVE:
+    for b, q, start, to in moves:
         if b == book and sq(to) in by:
             for part in res:
                 for item in [i for i in part[3] if i[0] == q and i[1].startswith(start)]:
