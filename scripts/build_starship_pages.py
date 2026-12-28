@@ -1,5 +1,6 @@
 """build_starship_pages.py -- Rogue Trader starships. Layout approved by the user 2026-12-27, see docs/STARSHIPS_LAYOUT.md.
 
+entities/starship-components/: one page per type of Component and an index; read by starship_components.py.
 entities/starship-hulls/: one page per hull and an index; read by starship_hulls.py. Fan-made hulls are marked and never share a table with official numbers.
 """
 import argparse
@@ -11,6 +12,7 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import starship_components as parts  # noqa: E402
 import starship_hulls as hulls  # noqa: E402
 from build_corruption_pages import paragraphs  # noqa: E402
 from build_deed_pages import joined  # noqa: E402
@@ -40,7 +42,7 @@ def main() -> int:
     ap.add_argument("--out", type=Path, required=True)
     args = ap.parse_args()
     meta = {r["slug"]: r for r in json.loads(args.manifest.read_text())}
-    today, text = datetime.date.today().isoformat(), {b: paragraphs(args.raw_dir, meta[b]) for b in (*hulls.BOOKS, *hulls.FAN)}
+    today, text = datetime.date.today().isoformat(), {b: paragraphs(args.raw_dir, meta[b]) for b in {*hulls.BOOKS, *hulls.FAN, *(t[0] for t in parts.TABLES)}}
     label = lambda b: source_label({"slug": b, "line": "rt"}, meta)                      # noqa: E731
     cite = lambda b, ps: f"_Source: {label(b)}, p. {pages_of(ps)}_"                       # noqa: E731
 
@@ -110,12 +112,66 @@ def main() -> int:
         out += [f"#### {r}", "", m[0][1], "", cite(hulls.LOATHING, [p]), ""]
     pages[folder / "starship-hulls.md"] = out
 
-    previous = snapshot([folder])
-    shutil.rmtree(folder, ignore_errors=True)
+    # Components
+    intros, comps = parts.components(text)
+    cfolder, listed = args.out / "starship-components", []
+    order = ["Plasma Drives", "Warp Engines", "Gellar Fields", "Void Shields", "Ship’s Bridge", "Life Sustainers", "Crew Quarters", "Auger Arrays", "Macrobatteries", "Lances", "Nova Cannons", "Torpedo Tubes", "Landing Bays",
+             "Cargo and Passenger Compartments", "Augments and Enhancements", "Additional Facilities", "Archeotech", "Xenos-tech", "Upgrades"]
+    names = {"Archeotech": "Archeotech Components", "Xenos-tech": "Xenos-tech Components", "Upgrades": "Starship Upgrades", "Ship’s Bridge": "Ship’s Bridges"}
+    if set(order) != {c["group"] for c in comps}:
+        raise SystemExit(f"groups of Components: {set(order) ^ {c['group'] for c in comps}}")
+    value = lambda v: {"-": "–", "—": "–"}.get(v, v.replace("Generated", "generated"))                                   # noqa: E731
+    guns = ["Strength", "Damage", "Crit Rating", "Range"]
+    for g in order:
+        mine, title = [c for c in comps if c["group"] == g], names.get(g, g)
+        slug, armed = slugify(title), any("stats" in r for c in mine for r in c["rows"])
+        out = front(title, slug, "starship-components", [(c["book"], p) for c in mine for p in c["pages"]], ["starship-component", *(["archeotech"] if g == "Archeotech" else ["xenos-tech"] if g == "Xenos-tech" else [])])
+        for b, ps, xs in intros.get(g, []):
+            out += [*(y for x in xs for y in (x, "")), cite(b, ps), ""]
+        out += ["## Comparison", ""]
+        if g == "Upgrades":
+            out += [row(["Component", "Rarity", "Source"]), "|---|---|---|", *(row([f"[{c['name']}](#{slugify(c['name'])})", c["rarity"], label(c["book"])]) for c in mine), ""]
+        else:
+            cols = ["Component", "Hull types", "Power", "Space", "SP", *(guns if armed else []), "Source"]
+            out += [row(cols), "|" + "---|" * len(cols)]
+            for c in mine:
+                for r in c["rows"] or [dict(hulls="–", power="–", space="–", sp="–", page=c["pages"][0])]:
+                    out.append(row([f"[{c['name']}](#{slugify(c['name'])})", r["hulls"], *(value(r[k]) for k in ("power", "space", "sp")), *(r.get("stats", ["–"] * 4) if armed else []), f"{label(c['book'])}, p. {r['page']}"]))
+            out.append("")
+        for c in mine:
+            out += [f"## {c['name']}", ""]
+            if c["rarity"]:
+                out += [f"**Rarity:** {c['rarity']}", ""]
+            elif c["rows"]:
+                gun = any("stats" in r for r in c["rows"])
+                cols = ["Source", "Page", "Hull types", "Power", "Space", "SP", *(guns if gun else [])]
+                many = len({parts.key(r["name"]) for r in c["rows"]}) > 1 and g not in ("Macrobatteries",)
+                cols = cols[:2] + ["Version"] * many + cols[2:]
+                out += [row(cols), "|" + "---|" * len(cols)]
+                out += [row([label(c["book"]), str(r["page"]), *([r["name"]] if many else []), r["hulls"], *(value(r[k]) for k in ("power", "space", "sp")), *(r.get("stats", []) if gun else [])]) for r in c["rows"]] + [""]
+                if len(c["rows"]) > 1 and any(r.get("stats") == ["–"] * 4 for r in c["rows"]):
+                    out += ["The two tables of the book do not agree; both are given as printed.", ""]
+            else:
+                out += ["The book has no table line for this Component.", ""]
+            out += ["This Component may not be selected more than once per vessel.", ""] if c["once"] else []
+            out += [*(y for x in c["text"] for y in (x, "")), cite(c["book"], c["pages"]), ""]
+        pages[cfolder / f"{slug}.md"] = out
+        listed.append((g, title, slug, mine))
+    out = front("Starship Components", "starship-components", "index", [(c["book"], p) for c in comps for p in c["pages"]], ["starship-component", "index"])
+    for head, gs in (("Essential Components", order[:8]), ("Supplemental Components", order[8:16]), ("Archeotech, xenos-tech and upgrades", order[16:])):
+        out += [f"## {head}", ""]
+        for b, ps, xs in intros.get(head, []):
+            out += [*(y for x in xs for y in (x, "")), cite(b, ps), ""]
+        out += [row(["Type", "Components"]), "|---|---|", *(row([f"[{t}]({s}.md)", ", ".join(f"[{c['name']}]({s}.md#{slugify(c['name'])})" for c in mine)]) for g, t, s, mine in listed if g in gs), ""]
+    pages[cfolder / "starship-components.md"] = out
+
+    previous = snapshot([folder, cfolder])
+    for f in (folder, cfolder):
+        shutil.rmtree(f, ignore_errors=True)
     for f, x in pages.items():
         write_page(f, re.sub(r"\n{3,}", "\n\n", "\n".join(x)).rstrip() + "\n", previous.get(f))
     fan = sum(hs[0]["fan"] for hs in found.values())
-    print(f"{len(found) - fan} official and {fan} fan-made starship hulls, and an index")
+    print(f"{len(found) - fan} official and {fan} fan-made starship hulls, and an index; {len(comps)} official Components on {len(order)} pages, and an index")
     return 0
 
 

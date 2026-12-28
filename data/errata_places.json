@@ -949,9 +949,15 @@
 ],
 "rt p6 Warp Navigation (page 184): On page 184, “Stage Three: Charting the Co": [],
 "rt p6 Warp Navigation (page 186): On page 186, “Stage Five: Leaving the Warp": [],
-"rt p6 Ryza Pattern Plasma Battery (page 202): In the table 8-4: Lances and M": [],
-"rt p7 Table 8-5: Supplemental Components (page 204): The Titanforge Lance Ba": [],
-"rt p7 Additional Facilities (page 204): All additional facilities should be ": [],
+"rt p6 Ryza Pattern Plasma Battery (page 202): In the table 8-4: Lances and M": [
+"starship-components/macrobatteries#Ryza Pattern Plasma Battery"
+],
+"rt p7 Table 8-5: Supplemental Components (page 204): The Titanforge Lance Ba": [
+"starship-components/lances#Titanforge Lance Battery"
+],
+"rt p7 Additional Facilities (page 204): All additional facilities should be ": [
+"starship-components/additional-facilities"
+],
 "rt p7 Actions (page 212): This section contains the sentence: “Players may p": [],
 "rt p7 Jam Communications (page 218): The entry should be changed to “The Cha": [],
 "rt p7 Focused Augury (page 217): The range on this ability is listed as “ext": [],
@@ -1010,7 +1016,9 @@
 "rt p8 Witchblade (page 132): On page 132, the sidebar subsection Witchblades": [
 "weapons/witchblade"
 ],
-"rt p8 Excess Void Armour (page 139): Excess Void": [],
+"rt p8 Excess Void Armour (page 139): Excess Void": [
+"starship-components/augments-and-enhancements#Excess Void Armour"
+],
 "rt p8 The Warrant and Ship Origin Path (page 34): On the chart, “Ecclesiarch": [
 "ship-and-warrant-path/ship-and-warrant-path"
 ],
@@ -1062,13 +1070,28 @@
 "rt p9 Lathe-class Monitor Cruiser (page 153): The Latheclass Monitor Cruiser": [
 "starship-hulls/lathe-class-monitor-cruiser"
 ],
-"rt p9 Markov 1 Warp Engine (page 156): The Overcharged ability should read a": [],
-"rt p9 Markov 2 Warp Engine (p. 156): The Overcharged ability should read as ": [],
-"rt p9 Table 4–1: Essential Components (page 157): The entry right below the ": [],
-"rt p9 Table 4–2: Lances and Macrobatteries (page 159): The entry Sunhammer L": [],
-"rt p9 Table 4–3: Supplemental Components (page 160): The entry Sunhammer Lan": [],
-"rt p9 Table 4–3: Supplemental Components (page 160): The Space listed for th": [],
-"rt p9 Table 3–6: Upgrades (page 164): The “Staravar Laser Macrobattery” entr": [],
+"rt p9 Markov 1 Warp Engine (page 156): The Overcharged ability should read a": [
+"starship-components/warp-engines#Markov 1 Warp Engine"
+],
+"rt p9 Markov 2 Warp Engine (p. 156): The Overcharged ability should read as ": [
+"starship-components/warp-engines#Markov 2 Warp Engine"
+],
+"rt p9 Table 4–1: Essential Components (page 157): The entry right below the ": [
+"starship-components/plasma-drives#Lathe-pattern Class 2b “Escort” Drive",
+"starship-components/void-shields#Repulsor Shield Array"
+],
+"rt p9 Table 4–2: Lances and Macrobatteries (page 159): The entry Sunhammer L": [
+"starship-components/lances#Sunhammer Lance Battery"
+],
+"rt p9 Table 4–3: Supplemental Components (page 160): The entry Sunhammer Lan": [
+"starship-components/lances#Sunhammer Lance Battery"
+],
+"rt p9 Table 4–3: Supplemental Components (page 160): The Space listed for th": [
+"starship-components/lances#Sunhammer Lance Battery"
+],
+"rt p9 Table 3–6: Upgrades (page 164): The “Staravar Laser Macrobattery” entr": [
+"starship-components/starship-upgrades#Storm Trooper Detachment"
+],
 "rt p9 Sovereign Venture (page 168): The Weapon Capacity Slots for the Sovere": [],
 "rt p9 Damaging Vehicles (page 177): The rules for Righteous Fury against veh": [
 "vehicle-rules/driving-and-vehicle-combat"
@@ -1089,19 +1112,40 @@
 "rt p10 Defiant-class Light Cruiser (page 26): The Carrier ability should spec": [
 "starship-hulls/defiant-class-light-cruiser"
 ],
-"rt p10 Table 1-8: Essential Components (Page 33): This should include the fol": [],
-"rt p10 Mezoa Gellar Void Integrant (page 33): The second sentence of the Poor": [],
-"rt p10 Table 1-9: Starship Weapons (page 35): The Voidsunder Lance Battery sh": [],
-"rt p10 Manufactorum (page 39): Under the Manufacturing and Additional Templat": [],
-"rt p10 Plasma Scoop (pages 39–40): The bonus to Achievement Points on Endeavo": [],
-"rt p10 Table 1–10 (page 41): The Bombardment Cannons entry on this table shou": [],
-"rt p10 Table 1–11: Archeotech Components (page 42): The Warp Antenna entry on": [],
-"rt p10 Table 1–12: Archeotech Weapons (page 42): The Jovianpattern Nova Canno": [],
+"rt p10 Table 1-8: Essential Components (Page 33): This should include the fol": [
+"starship-components/plasma-drives#Mezoa-pattern Theta-7 Drive"
+],
+"rt p10 Mezoa Gellar Void Integrant (page 33): The second sentence of the Poor": [
+"starship-components/gellar-fields#Mezoa Geller Void Integrant"
+],
+"rt p10 Table 1-9: Starship Weapons (page 35): The Voidsunder Lance Battery sh": [
+"starship-components/lances#Voidsunder Lance Battery"
+],
+"rt p10 Manufactorum (page 39): Under the Manufacturing and Additional Templat": [
+"starship-components/additional-facilities#Manufactorum"
+],
+"rt p10 Plasma Scoop (pages 39–40): The bonus to Achievement Points on Endeavo": [
+"starship-components/additional-facilities#Plasma Scoop"
+],
+"rt p10 Table 1–10 (page 41): The Bombardment Cannons entry on this table shou": [
+"starship-components/macrobatteries#Stygies-pattern Bombardment Cannons"
+],
+"rt p10 Table 1–11: Archeotech Components (page 42): The Warp Antenna entry on": [
+"starship-components/archeotech-components#Warp Antenna"
+],
+"rt p10 Table 1–12: Archeotech Weapons (page 42): The Jovianpattern Nova Canno": [
+"starship-components/archeotech-components#Jovian-pattern Nova Cannon",
+"starship-components/archeotech-components#Plasma Accelerated Torpedo Tubes"
+],
 "rt p10 Crew Population and Morale (page 115): The first sentence of the third": [],
 "rt p10 Example (page 124): The Example on this page contains the sentence: “P": [],
 "rt p11 Small Units and Attack Dice (page 125): This page should contain the f": [],
-"rt p11 Null Bay (page 73): This Component should have the following profile i": [],
-"rt p11 Overload Shield Generators (page 77): The third paragraph in this item": [],
+"rt p11 Null Bay (page 73): This Component should have the following profile i": [
+"starship-components/archeotech-components#Null Bay"
+],
+"rt p11 Overload Shield Generators (page 77): The third paragraph in this item": [
+"starship-components/starship-upgrades#Overload Shield Capacitors"
+],
 "rt p11 Razorwing (page 21): The Razorwing’s melee attack for its Wings should": [
 "creatures/razorwing"
 ],
@@ -1159,7 +1203,9 @@
 "rt p13 Question: Does the Scale Modifier affect the purchasing of Ship Compon": [
 "rules/profit-factor-and-acquisition#Acquisition of Starship Components (RT)"
 ],
-"rt p13 Question: How much can a single Barracks Component hold in terms of St": [],
+"rt p13 Question: How much can a single Barracks Component hold in terms of St": [
+"starship-components/cargo-and-passenger-compartments#Barracks"
+],
 "rt p13 Question: How does the Psy Rating boost based on nearby Orks from an O": [
 "talents/da-power-of-waaagh"
 ],

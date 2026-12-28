@@ -314,9 +314,15 @@ Warp Navigation (page 186): On page 186, “Stage Five: Leaving the Warp” the 
 
 Ryza Pattern Plasma Battery (page 202): In the table 8-4: Lances and Macrobatteries the Ryza Pattern Plasma Battery should have its Power changed to 8.
 
+**On:** [Ryza Pattern Plasma Battery](../starship-components/macrobatteries.md)
+
 Table 8-5: Supplemental Components (page 204): The Titanforge Lance Battery has an Appropriate Hull Types of “All ships.” This should be “Light Cruisers, Cruisers.”
 
+**On:** [Titanforge Lance Battery](../starship-components/lances.md)
+
 Additional Facilities (page 204): All additional facilities should be marked with †, as these Components may not be selected more than once per vessel.
+
+**On:** [Additional Facilities](../starship-components/additional-facilities.md)
 
 Actions (page 212): This section contains the sentence: “Players may perform actions in any order they choose, so an Extended Action may be performed before a Shooting or Manoeuvre Action in order to provide it with a bonus, or a ship may move before or after shooting.” This should instead read: “Under normal circumstances, players must perform the ship’s Manoeuvre Action before its Shooting Action, and may perform Extended Actions anywhere in this order that they wish (before a Manoeuvre or Shooting Action to grant it a bonus, for instance, or afterward to compensate for its consequences).”
 
@@ -404,6 +410,8 @@ Witchblade (page 132): On page 132, the sidebar subsection Witchblades contains 
 
 Excess Void Armour (page 139): Excess Void Armour increases a ship’s Armour by +3, and is cumulative with the Armour Plating component.
 
+**On:** [Excess Void Armour](../starship-components/augments-and-enhancements.md)
+
 _Source: RT Living Errata v1.4, p. 8–8_
 
 ## Errata: RT Into the Storm
@@ -478,17 +486,31 @@ Lathe-class Monitor Cruiser (page 153): The Latheclass Monitor Cruiser is listed
 
 Markov 1 Warp Engine (page 156): The Overcharged ability should read as follows: “Reduce the base travel time for a journey through the Immaterium by 1d10 days per full week of travel. If the voyage is shorter than 1 week before this reduction, it has no tangible effect. It may be further modified by the results of the [Navigation](../skills/navigation-skill.md) (Warp) Test.”
 
+**On:** [Markov 1 Warp Engine](../starship-components/warp-engines.md)
+
 Markov 2 Warp Engine (p. 156): The Overcharged ability should read as follows: “Reduce the base travel time for a journey through the Immaterium by 1d5 days per full week of travel. If the voyage is shorter than 1 week before this reduction, it has no tangible effect. It may be further modified by the results of the [Navigation](../skills/navigation-skill.md) (Warp) Test.”
+
+**On:** [Markov 2 Warp Engine](../starship-components/warp-engines.md)
 
 Table 4–1: Essential Components (page 157): The entry right below the “Lathe-pattern 2a Drive” is not named. It should be named “Lathe-pattern Class 2b “Escort” Drive.” The Repulsor Shield Array takes up 2 Space, not 1.
 
+**On:** [Lathe-pattern Class 2b “Escort” Drive](../starship-components/plasma-drives.md), [Repulsor Shield Array](../starship-components/void-shields.md)
+
 Table 4–2: Lances and Macrobatteries (page 159): The entry Sunhammer Lance Battery should have an Appropriate Hull Type Entry of “Light Cruiser, Cruiser” instead of “All Ships.”
+
+**On:** [Sunhammer Lance Battery](../starship-components/lances.md)
 
 Table 4–3: Supplemental Components (page 160): The entry Sunhammer Lance Battery should have an Appropriate Hull Type Entry of “Light Cruiser, Cruiser” instead of “All Ships.”
 
+**On:** [Sunhammer Lance Battery](../starship-components/lances.md)
+
 Table 4–3: Supplemental Components (page 160): The Space listed for the Sunhammer Lance Battery is 4; it should be 6 instead.
 
+**On:** [Sunhammer Lance Battery](../starship-components/lances.md)
+
 Table 3–6: Upgrades (page 164): The “Staravar Laser Macrobattery” entry should instead be the “Storm Trooper Detachment” entry. The Rarity remains unchanged.
+
+**On:** [Storm Trooper Detachment](../starship-components/starship-upgrades.md)
 
 Sovereign Venture (page 168): The Weapon Capacity Slots for the Sovereign Venture should be “Prow 1, Port 2, Starboard 2,” and the SP Total Cost should be “70.”
 
@@ -526,19 +548,35 @@ Defiant-class Light Cruiser (page 26): The Carrier ability should specify that t
 
 Table 1-8: Essential Components (Page 33): This should include the following profile for the Mezoa-pattern Theta-7 Drive: Hull Type: Transport, Power: 44 Generated, Space: 18, SP +1
 
+**On:** [Mezoa-pattern Theta-7 Drive](../starship-components/plasma-drives.md)
+
 Mezoa Gellar Void Integrant (page 33): The second sentence of the Poorly Tuned ability states that “The vessel suffers a +5 penalty to all rolls on the Warp Travel Encounters Table.” It should read as follows: “This vessel suffers a –5 penalty to all rolls on Table 7–4: Warp Travel Encounters (see page 186 of the Rogue Trader Core Rulebook).”
+
+**On:** [Mezoa Geller Void Integrant](../starship-components/gellar-fields.md)
 
 Table 1-9: Starship Weapons (page 35): The Voidsunder Lance Battery should have a listed Strength of 3, not 1.
 
+**On:** [Voidsunder Lance Battery](../starship-components/lances.md)
+
 Manufactorum (page 39): Under the Manufacturing and Additional Templates abilities, the text references “each Manufactorum.” These references should instead say “a Manufactorum,” as a vessel can normally only have a single Manufactorum Component.
+
+**On:** [Manufactorum](../starship-components/additional-facilities.md)
 
 Plasma Scoop (pages 39–40): The bonus to Achievement Points on Endeavour Objectives under the Fuel Gathering ability should be +25 instead of +5.
 
+**On:** [Plasma Scoop](../starship-components/additional-facilities.md)
+
 Table 1–10 (page 41): The Bombardment Cannons entry on this table should require a Space of 3 instead of 2.
+
+**On:** [Stygies-pattern Bombardment Cannons](../starship-components/macrobatteries.md)
 
 Table 1–11: Archeotech Components (page 42): The Warp Antenna entry on this table should require a Space of 0 instead of 1.
 
+**On:** [Warp Antenna](../starship-components/archeotech-components.md)
+
 Table 1–12: Archeotech Weapons (page 42): The Jovianpattern Nova Cannon should require a Power of 6 instead of 5. The Plasma Accelerated Torpedo Tubes should require a Power of 2 instead of 1, a Space of 4 instead of 6, and a Ship Points of 2 instead of 4.
+
+**On:** [Jovian-pattern Nova Cannon](../starship-components/archeotech-components.md), [Plasma Accelerated Torpedo Tubes](../starship-components/archeotech-components.md)
 
 Crew Population and Morale (page 115): The first sentence of the third paragraph of this section reads: “NPC starships are able to sustain an amount of Crew Population or Morale Damage equal to their ship’s Hull Integrity plus Crew Rating.” It should instead read: “NPC starships are able to sustain an amount of Crew Population or Morale Damage equal to their ship’s Hull Integrity plus Crew Rating Bonus (the tens digit of their Crew Rating).”
 
@@ -554,7 +592,11 @@ _Source: RT Living Errata v1.4, p. 10–11_
 
 Null Bay (page 73): This Component should have the following profile in Table 2–23: Archeotech Components: Appropriate Hull Types: All Ships, Power: 1, Space: 2, SP: 1.
 
+**On:** [Null Bay](../starship-components/archeotech-components.md)
+
 Overload Shield Generators (page 77): The third paragraph in this item’s entry contains the sentence “[Best Craftsmanship](../qualities/craftsmanship.md) overload shield capacitors may only be reactivated once daily, but also increase the vessel’s void shield Strength by 1.” It should instead read: “Best Craftsmanship overload shield capacitors may only be reactivated once daily, but also increase the vessel’s void shield Strength by 1 at all times.”
+
+**On:** [Overload Shield Capacitors](../starship-components/starship-upgrades.md)
 
 _Source: RT Living Errata v1.4, p. 11–11_
 
@@ -677,6 +719,8 @@ Question: When can an Explorer fire a weapon he has connected to himself with an
 **Question:** How much can a single Barracks Component hold in terms of Strength and Power as set forth in Battlefleet Koronus?
 
 **Answer:** Though the specific number of troops that can fit in a Barracks is intentionally left abstract to account for the diversity of ships and components across the Koronus Expanse, a single Barracks Component can usually only accommodate a single Regiment of Infantry.
+
+**On:** [Barracks](../starship-components/cargo-and-passenger-compartments.md)
 
 **Question:** How does the Psy Rating boost based on nearby Orks from an Ork Weirdboy’s Da Powa of Waaagh! Talent in The Navis Primer interact effects that reduce his Psy Rating?
 

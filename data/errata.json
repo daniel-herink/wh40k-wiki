@@ -4137,6 +4137,92 @@
    "source": "rt/rt-errata-v-1-4-hq p6"
   }
  ],
+ "starship-components/macrobatteries": [
+  {
+   "item": "Ryza Pattern Plasma Battery",
+   "line": "rt",
+   "key": "Ryza Pattern Plasma Battery (page 202): In the table 8-4: Lances and Macrobatteries the Ryza Pattern Plasma Ba",
+   "text": "Ryza Pattern Plasma Battery (page 202): In the table 8-4: Lances and Macrobatteries the Ryza Pattern Plasma Battery should have its Power changed to 8.",
+   "cite": "_Source: RT Living Errata v1.4, p. 6_",
+   "source": "rt/rt-errata-v-1-4-hq p6"
+  },
+  {
+   "item": "Stygies-pattern Bombardment Cannons",
+   "line": "rt",
+   "key": "Table 1–10 (page 41): The Bombardment Cannons entry on this table should require a Space of 3 instead of 2.",
+   "text": "Table 1–10 (page 41): The Bombardment Cannons entry on this table should require a Space of 3 instead of 2.",
+   "cite": "_Source: RT Living Errata v1.4, p. 10_",
+   "source": "rt/rt-errata-v-1-4-hq p10"
+  }
+ ],
+ "starship-components/lances": [
+  {
+   "item": "Titanforge Lance Battery",
+   "line": "rt",
+   "key": "Table 8-5: Supplemental Components (page 204): The Titanforge Lance Battery has an Appropriate Hull Types of “",
+   "text": "Table 8-5: Supplemental Components (page 204): The Titanforge Lance Battery has an Appropriate Hull Types of “All ships.” This should be “Light Cruisers, Cruisers.”",
+   "cite": "_Source: RT Living Errata v1.4, p. 7_",
+   "source": "rt/rt-errata-v-1-4-hq p7"
+  },
+  {
+   "item": "Sunhammer Lance Battery",
+   "line": "rt",
+   "key": "Table 4–2: Lances and Macrobatteries (page 159): The entry Sunhammer Lance Battery should have an Appropriate ",
+   "text": "Table 4–2: Lances and Macrobatteries (page 159): The entry Sunhammer Lance Battery should have an Appropriate Hull Type Entry of “Light Cruiser, Cruiser” instead of “All Ships.”",
+   "cite": "_Source: RT Living Errata v1.4, p. 9_",
+   "source": "rt/rt-errata-v-1-4-hq p9"
+  },
+  {
+   "item": "Sunhammer Lance Battery",
+   "line": "rt",
+   "key": "Table 4–3: Supplemental Components (page 160): The entry Sunhammer Lance Battery should have an Appropriate Hu",
+   "text": "Table 4–3: Supplemental Components (page 160): The entry Sunhammer Lance Battery should have an Appropriate Hull Type Entry of “Light Cruiser, Cruiser” instead of “All Ships.”",
+   "cite": "_Source: RT Living Errata v1.4, p. 9_",
+   "source": "rt/rt-errata-v-1-4-hq p9"
+  },
+  {
+   "item": "Sunhammer Lance Battery",
+   "line": "rt",
+   "key": "Table 4–3: Supplemental Components (page 160): The Space listed for the Sunhammer Lance Battery is 4; it shoul",
+   "text": "Table 4–3: Supplemental Components (page 160): The Space listed for the Sunhammer Lance Battery is 4; it should be 6 instead.",
+   "cite": "_Source: RT Living Errata v1.4, p. 9_",
+   "source": "rt/rt-errata-v-1-4-hq p9"
+  },
+  {
+   "item": "Voidsunder Lance Battery",
+   "line": "rt",
+   "key": "Table 1-9: Starship Weapons (page 35): The Voidsunder Lance Battery should have a listed Strength of 3, not 1.",
+   "text": "Table 1-9: Starship Weapons (page 35): The Voidsunder Lance Battery should have a listed Strength of 3, not 1.",
+   "cite": "_Source: RT Living Errata v1.4, p. 10_",
+   "source": "rt/rt-errata-v-1-4-hq p10"
+  }
+ ],
+ "starship-components/additional-facilities": [
+  {
+   "item": "",
+   "line": "rt",
+   "key": "Additional Facilities (page 204): All additional facilities should be marked with †, as these Components may n",
+   "text": "Additional Facilities (page 204): All additional facilities should be marked with †, as these Components may not be selected more than once per vessel.",
+   "cite": "_Source: RT Living Errata v1.4, p. 7_",
+   "source": "rt/rt-errata-v-1-4-hq p7"
+  },
+  {
+   "item": "Manufactorum",
+   "line": "rt",
+   "key": "Manufactorum (page 39): Under the Manufacturing and Additional Templates abilities, the text references “each ",
+   "text": "Manufactorum (page 39): Under the Manufacturing and Additional Templates abilities, the text references “each Manufactorum.” These references should instead say “a Manufactorum,” as a vessel can normally only have a single Manufactorum Component.",
+   "cite": "_Source: RT Living Errata v1.4, p. 10_",
+   "source": "rt/rt-errata-v-1-4-hq p10"
+  },
+  {
+   "item": "Plasma Scoop",
+   "line": "rt",
+   "key": "Plasma Scoop (pages 39–40): The bonus to Achievement Points on Endeavour Objectives under the Fuel Gathering a",
+   "text": "Plasma Scoop (pages 39–40): The bonus to Achievement Points on Endeavour Objectives under the Fuel Gathering ability should be +25 instead of +5.",
+   "cite": "_Source: RT Living Errata v1.4, p. 10_",
+   "source": "rt/rt-errata-v-1-4-hq p10"
+  }
+ ],
  "rules/combat": [
   {
    "item": "Using Actions (RT)",
@@ -4215,6 +4301,16 @@
    "line": "rt",
    "key": "Witchblade (page 132): On page 132, the sidebar subsection Witchblades contains a sentence that reads: “Using ",
    "text": "Witchblade (page 132): On page 132, the sidebar subsection Witchblades contains a sentence that reads: “Using a Witchblade requires an Exotic Weapon Training talent, and in the hands of a non-Eldar it is simply an unusual power weapon.” Remove this sentence, and replace it with the following: “Using a Witchblade requires an Exotic Weapon Training Talent, and in the hands of anyone other than an Eldar psyker it is simply an unusual power weapon.”",
+   "cite": "_Source: RT Living Errata v1.4, p. 8_",
+   "source": "rt/rt-errata-v-1-4-hq p8"
+  }
+ ],
+ "starship-components/augments-and-enhancements": [
+  {
+   "item": "Excess Void Armour",
+   "line": "rt",
+   "key": "Excess Void Armour (page 139): Excess Void",
+   "text": "Excess Void Armour (page 139): Excess Void Armour increases a ship’s Armour by +3, and is cumulative with the Armour Plating component.",
    "cite": "_Source: RT Living Errata v1.4, p. 8_",
    "source": "rt/rt-errata-v-1-4-hq p8"
   }
@@ -4331,6 +4427,70 @@
    "source": "rt/rt-errata-v-1-4-hq p9"
   }
  ],
+ "starship-components/warp-engines": [
+  {
+   "item": "Markov 1 Warp Engine",
+   "line": "rt",
+   "key": "Markov 1 Warp Engine (page 156): The Overcharged ability should read as follows: “Reduce the base travel time ",
+   "text": "Markov 1 Warp Engine (page 156): The Overcharged ability should read as follows: “Reduce the base travel time for a journey through the Immaterium by 1d10 days per full week of travel. If the voyage is shorter than 1 week before this reduction, it has no tangible effect. It may be further modified by the results of the Navigation (Warp) Test.”",
+   "cite": "_Source: RT Living Errata v1.4, p. 9_",
+   "source": "rt/rt-errata-v-1-4-hq p9"
+  },
+  {
+   "item": "Markov 2 Warp Engine",
+   "line": "rt",
+   "key": "Markov 2 Warp Engine (p. 156): The Overcharged ability should read as follows: “Reduce the base travel time fo",
+   "text": "Markov 2 Warp Engine (p. 156): The Overcharged ability should read as follows: “Reduce the base travel time for a journey through the Immaterium by 1d5 days per full week of travel. If the voyage is shorter than 1 week before this reduction, it has no tangible effect. It may be further modified by the results of the Navigation (Warp) Test.”",
+   "cite": "_Source: RT Living Errata v1.4, p. 9_",
+   "source": "rt/rt-errata-v-1-4-hq p9"
+  }
+ ],
+ "starship-components/plasma-drives": [
+  {
+   "item": "Lathe-pattern Class 2b “Escort” Drive",
+   "line": "rt",
+   "key": "Table 4–1: Essential Components (page 157): The entry right below the “Lathe-pattern 2a Drive” is not named. I",
+   "text": "Table 4–1: Essential Components (page 157): The entry right below the “Lathe-pattern 2a Drive” is not named. It should be named “Lathe-pattern Class 2b “Escort” Drive.” The Repulsor Shield Array takes up 2 Space, not 1.",
+   "cite": "_Source: RT Living Errata v1.4, p. 9_",
+   "source": "rt/rt-errata-v-1-4-hq p9"
+  },
+  {
+   "item": "Mezoa-pattern Theta-7 Drive",
+   "line": "rt",
+   "key": "Table 1-8: Essential Components (Page 33): This should include the following profile for the Mezoa-pattern The",
+   "text": "Table 1-8: Essential Components (Page 33): This should include the following profile for the Mezoa-pattern Theta-7 Drive: Hull Type: Transport, Power: 44 Generated, Space: 18, SP +1",
+   "cite": "_Source: RT Living Errata v1.4, p. 10_",
+   "source": "rt/rt-errata-v-1-4-hq p10"
+  }
+ ],
+ "starship-components/void-shields": [
+  {
+   "item": "Repulsor Shield Array",
+   "line": "rt",
+   "key": "Table 4–1: Essential Components (page 157): The entry right below the “Lathe-pattern 2a Drive” is not named. I",
+   "text": "Table 4–1: Essential Components (page 157): The entry right below the “Lathe-pattern 2a Drive” is not named. It should be named “Lathe-pattern Class 2b “Escort” Drive.” The Repulsor Shield Array takes up 2 Space, not 1.",
+   "cite": "_Source: RT Living Errata v1.4, p. 9_",
+   "source": "rt/rt-errata-v-1-4-hq p9"
+  }
+ ],
+ "starship-components/starship-upgrades": [
+  {
+   "item": "Storm Trooper Detachment",
+   "line": "rt",
+   "key": "Table 3–6: Upgrades (page 164): The “Staravar Laser Macrobattery” entry should instead be the “Storm Trooper D",
+   "text": "Table 3–6: Upgrades (page 164): The “Staravar Laser Macrobattery” entry should instead be the “Storm Trooper Detachment” entry. The Rarity remains unchanged.",
+   "cite": "_Source: RT Living Errata v1.4, p. 9_",
+   "source": "rt/rt-errata-v-1-4-hq p9"
+  },
+  {
+   "item": "Overload Shield Capacitors",
+   "line": "rt",
+   "key": "Overload Shield Generators (page 77): The third paragraph in this item’s entry contains the sentence “Best Cra",
+   "text": "Overload Shield Generators (page 77): The third paragraph in this item’s entry contains the sentence “Best Craftsmanship overload shield capacitors may only be reactivated once daily, but also increase the vessel’s void shield Strength by 1.” It should instead read: “Best Craftsmanship overload shield capacitors may only be reactivated once daily, but also increase the vessel’s void shield Strength by 1 at all times.”",
+   "cite": "_Source: RT Living Errata v1.4, p. 11_",
+   "source": "rt/rt-errata-v-1-4-hq p11"
+  }
+ ],
  "vehicle-rules/driving-and-vehicle-combat": [
   {
    "item": "",
@@ -4405,6 +4565,50 @@
    "source": "rt/rt-errata-v-1-4-hq p10"
   }
  ],
+ "starship-components/gellar-fields": [
+  {
+   "item": "Mezoa Geller Void Integrant",
+   "line": "rt",
+   "key": "Mezoa Gellar Void Integrant (page 33): The second sentence of the Poorly Tuned ability states that “The vessel",
+   "text": "Mezoa Gellar Void Integrant (page 33): The second sentence of the Poorly Tuned ability states that “The vessel suffers a +5 penalty to all rolls on the Warp Travel Encounters Table.” It should read as follows: “This vessel suffers a –5 penalty to all rolls on Table 7–4: Warp Travel Encounters (see page 186 of the Rogue Trader Core Rulebook).”",
+   "cite": "_Source: RT Living Errata v1.4, p. 10_",
+   "source": "rt/rt-errata-v-1-4-hq p10"
+  }
+ ],
+ "starship-components/archeotech-components": [
+  {
+   "item": "Warp Antenna",
+   "line": "rt",
+   "key": "Table 1–11: Archeotech Components (page 42): The Warp Antenna entry on this table should require a Space of 0 ",
+   "text": "Table 1–11: Archeotech Components (page 42): The Warp Antenna entry on this table should require a Space of 0 instead of 1.",
+   "cite": "_Source: RT Living Errata v1.4, p. 10_",
+   "source": "rt/rt-errata-v-1-4-hq p10"
+  },
+  {
+   "item": "Jovian-pattern Nova Cannon",
+   "line": "rt",
+   "key": "Table 1–12: Archeotech Weapons (page 42): The Jovianpattern Nova Cannon should require a Power of 6 instead of",
+   "text": "Table 1–12: Archeotech Weapons (page 42): The Jovianpattern Nova Cannon should require a Power of 6 instead of 5. The Plasma Accelerated Torpedo Tubes should require a Power of 2 instead of 1, a Space of 4 instead of 6, and a Ship Points of 2 instead of 4.",
+   "cite": "_Source: RT Living Errata v1.4, p. 10_",
+   "source": "rt/rt-errata-v-1-4-hq p10"
+  },
+  {
+   "item": "Plasma Accelerated Torpedo Tubes",
+   "line": "rt",
+   "key": "Table 1–12: Archeotech Weapons (page 42): The Jovianpattern Nova Cannon should require a Power of 6 instead of",
+   "text": "Table 1–12: Archeotech Weapons (page 42): The Jovianpattern Nova Cannon should require a Power of 6 instead of 5. The Plasma Accelerated Torpedo Tubes should require a Power of 2 instead of 1, a Space of 4 instead of 6, and a Ship Points of 2 instead of 4.",
+   "cite": "_Source: RT Living Errata v1.4, p. 10_",
+   "source": "rt/rt-errata-v-1-4-hq p10"
+  },
+  {
+   "item": "Null Bay",
+   "line": "rt",
+   "key": "Null Bay (page 73): This Component should have the following profile in Table 2–23: Archeotech Components: App",
+   "text": "Null Bay (page 73): This Component should have the following profile in Table 2–23: Archeotech Components: Appropriate Hull Types: All Ships, Power: 1, Space: 2, SP: 1.",
+   "cite": "_Source: RT Living Errata v1.4, p. 11_",
+   "source": "rt/rt-errata-v-1-4-hq p11"
+  }
+ ],
  "creatures/razorwing": [
   {
    "item": "",
@@ -4459,6 +4663,16 @@
    "line": "rt",
    "key": "Question: When the “Unwilling Accomplice” ability of a Press-Ganged character (from page 28 of the Origin Path",
    "text": "**Question:** When the “Unwilling Accomplice” ability of a Press-Ganged character (from page 28 of the Origin Path in the Rogue Trader Core Rulebook) says “You gain a single Skill (as long as it has no prerequisites),” does it mean “Talent” instead of “Skill?”\n\n**Answer:** No, this ability is correct as written. Certain Skills, such as Psyniscience, have special requirements, and it reinforces the fact that the character cannot choose an improved level of a Skill (Medicae +10, for instance) with this ability.",
+   "cite": "_Source: RT Living Errata v1.4, p. 13_",
+   "source": "rt/rt-errata-v-1-4-hq p13"
+  }
+ ],
+ "starship-components/cargo-and-passenger-compartments": [
+  {
+   "item": "Barracks",
+   "line": "rt",
+   "key": "Question: How much can a single Barracks Component hold in terms of Strength and Power as set forth in Battlef",
+   "text": "**Question:** How much can a single Barracks Component hold in terms of Strength and Power as set forth in Battlefleet Koronus?\n\n**Answer:** Though the specific number of troops that can fit in a Barracks is intentionally left abstract to account for the diversity of ships and components across the Koronus Expanse, a single Barracks Component can usually only accommodate a single Regiment of Infantry.",
    "cite": "_Source: RT Living Errata v1.4, p. 13_",
    "source": "rt/rt-errata-v-1-4-hq p13"
   }
