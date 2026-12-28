@@ -14,6 +14,8 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import starship_components as parts  # noqa: E402
 import starship_hulls as hulls  # noqa: E402
+import starship_vessel_pages as vp  # noqa: E402
+import starship_vessels as ships  # noqa: E402
 from build_corruption_pages import paragraphs  # noqa: E402
 from build_deed_pages import joined  # noqa: E402
 from build_item_pages import slugify, source_label  # noqa: E402
@@ -42,7 +44,7 @@ def main() -> int:
     ap.add_argument("--out", type=Path, required=True)
     args = ap.parse_args()
     meta = {r["slug"]: r for r in json.loads(args.manifest.read_text())}
-    today, text = datetime.date.today().isoformat(), {b: paragraphs(args.raw_dir, meta[b]) for b in {*hulls.BOOKS, *hulls.FAN, *(t[0] for t in parts.TABLES)}}
+    today, text = datetime.date.today().isoformat(), {b: paragraphs(args.raw_dir, meta[b]) for b in {*hulls.BOOKS, *hulls.FAN, *(t[0] for t in parts.TABLES), *ships.SHIPS}}
     label = lambda b: source_label({"slug": b, "line": "rt"}, meta)                      # noqa: E731
     cite = lambda b, ps: f"_Source: {label(b)}, p. {pages_of(ps)}_"                       # noqa: E731
 
@@ -165,13 +167,51 @@ def main() -> int:
         out += [row(["Type", "Components"]), "|---|---|", *(row([f"[{t}]({s}.md)", ", ".join(f"[{c['name']}]({s}.md#{slugify(c['name'])})" for c in mine)]) for g, t, s, mine in listed if g in gs), ""]
     pages[cfolder / "starship-components.md"] = out
 
-    previous = snapshot([folder, cfolder])
-    for f in (folder, cfolder):
+    # Ready-made ships
+    sfolder, fleet = args.out / "starships", {}
+    index = [(c["name"], f"../starship-components/{s}.md#{slugify(c['name'])}") for _, _, s, mine in listed for c in mine if c["group"] != "Upgrades"]
+    index += [(n, to) for (_, to), c in zip(list(index), [c for _, _, _, mine in listed for c in mine if c["group"] != "Upgrades"]) for n in {r["name"] for r in c["rows"]} - {c["name"]}]      # as the tables call them
+    link, official = vp.linker(index), {s: hs[0]["name"] for s, hs in found.items() if not hs[0]["fan"]}
+    for v in ships.vessels(text)[0]:
+        fleet.setdefault(vp.short(v["name"]), []).append(v)
+    of_class = {}
+    for name, vs in fleet.items():
+        slug, r = vp.slug_of(name), vp.race(vs[0])
+        out = front(name, slug, "starship", [(v["book"], p) for v in vs for p in v["pages"]], ["starship", *([slugify(r)] if r != "Imperial" else [])])
+        hull = next((h for v in vs if (h := vp.hull_of(v, official))), None)
+        if hull:
+            of_class.setdefault(hull, []).append((name, slug))
+        out += [f"**Origin:** {r}" + (f"<br>**Hull page:** [{official[hull]}](../starship-hulls/{hull}.md)" if hull else ""), ""]
+        for v in vs:
+            d, st = "#" if len(vs) > 1 else "", v["stats"]
+            out += [f"## {label(v['book'])}", ""] if d else []
+            if st:
+                cols = [c for c in ships.COLUMNS if c in st]
+                out += [f"##{d} Profile", "", *(f"- **{k}:** {st[f]}" for k, f in (("Hull", "Hull"), ("Class", "Class"), ("Dimensions", "Dimensions"), ("Mass", "Mass"), ("Crew", "Crew"), ("Acceleration", "Accel"), ("Total cost", "SP Total Cost")) if f in st), ""]
+                out += [row(["Source", "Page", *cols]), "|" + "---|" * (len(cols) + 2), row([label(v["book"]), pages_of(v["pages"]), *(st[c] for c in cols)]), ""]
+            out += [f"##{d} Description", "", *(y for x in v["text"] for y in (x, ""))] if v["text"] else []
+            for h, xs in sorted(v["secs"], key=lambda q: bool(re.match(r"(?i)using |choosing ", q[0]))):      # the advice last, wherever the layout has it
+                h, body = vp.heading(h), vp.shaped(vp.relined(xs, v["book"]) if "omponents" in h.lower() else xs)
+                out += [f"##{d} {h}", "", *([link(x) for x in body] if re.search("Components|Armament", h) and r in ("Imperial", "Chaos") else body), ""]
+            out += [cite(v["book"], v["pages"]), ""]
+        pages[sfolder / f"{slug}.md"] = out
+    for hull, xs in of_class.items():
+        pages[folder / f"{hull}.md"] += ["**Ready-made ships of this class:** " + ", ".join(f"[{n}](../starships/{s}.md)" for n, s in xs), ""]
+    out = front("Starships", "starships", "index", [(v["book"], p) for vs in fleet.values() for v in vs for p in v["pages"]], ["starship", "index"])
+    out += ["Ready-made ships and stations.", ""]
+    cols = ["Ship", "Class", *ships.COLUMNS[:6], "Turret Rating", "Weapon Capacity", "Source"]
+    for r in ["Imperial", *(x for x, _ in vp.RACES)]:
+        out += [f"## {r}", "", row(cols), "|" + "---|" * len(cols)]
+        out += [row([f"[{n}]({vp.slug_of(n)}.md)", *(v["stats"].get(c, "–") for c in cols[1:-1]), f"{label(v['book'])}, p. {pages_of(v['pages'])}"]) for n, vs in fleet.items() if vp.race(vs[0]) == r for v in vs] + [""]
+    pages[sfolder / "starships.md"] = out
+
+    previous = snapshot([folder, cfolder, sfolder])
+    for f in (folder, cfolder, sfolder):
         shutil.rmtree(f, ignore_errors=True)
     for f, x in pages.items():
         write_page(f, re.sub(r"\n{3,}", "\n\n", "\n".join(x)).rstrip() + "\n", previous.get(f))
     fan = sum(hs[0]["fan"] for hs in found.values())
-    print(f"{len(found) - fan} official and {fan} fan-made starship hulls, and an index; {len(comps)} official Components on {len(order)} pages, and an index")
+    print(f"{len(found) - fan} official and {fan} fan-made starship hulls, and an index; {len(comps)} official Components on {len(order)} pages, and an index; {len(fleet)} ready-made ships and an index")
     return 0
 
 

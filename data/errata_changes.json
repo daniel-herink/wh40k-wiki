@@ -171,5 +171,7 @@
 {"page": "starship-components/archeotech-components", "item": "Plasma Accelerated Torpedo Tubes", "line": "rt", "find": "^\\| RT Battlefleet Koronus \\| 43 \\| All Ships \\| 2 ", "set": {"Space": "4"}},
 {"page": "starship-components/archeotech-components", "item": "Plasma Accelerated Torpedo Tubes", "line": "rt", "find": "^\\| Plasma\\ Accelerated\\ Torpedo\\ Tubes \\| All Ships \\| 2 .*p\\. 43 \\|$", "set": {"Space": "4"}, "in": "Comparison", "quiet": true},
 {"page": "starship-components/plasma-drives", "item": "Mezoa-pattern Theta-7 Drive", "line": "rt", "find": "^\\| Mezoa-pattern Theta-7 Drive \\|", "set": {"Hull types": "Transport", "Power": "44", "Space": "18", "SP": "+1"}, "in": "Comparison"},
-{"page": "starship-components/archeotech-components", "item": "Null Bay", "line": "rt", "find": "^\\| Null Bay \\|", "set": {"Hull types": "All Ships", "Power": "1", "Space": "2", "SP": "1"}, "in": "Comparison"}
+{"page": "starship-components/archeotech-components", "item": "Null Bay", "line": "rt", "find": "^\\| Null Bay \\|", "set": {"Hull types": "All Ships", "Power": "1", "Space": "2", "SP": "1"}, "in": "Comparison"},
+{"page": "starships/sovereign-venture", "item": "", "line": "rt", "find": "^\\| RT Into the Storm", "set": {"Weapon Capacity": "Prow 1, Port 2, Starboard 2"}},
+{"page": "starships/sovereign-venture", "item": "", "line": "rt", "find": "^- \\*\\*Total cost:", "value": "70"}
 ]

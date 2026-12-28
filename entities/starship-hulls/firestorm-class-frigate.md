@@ -30,3 +30,5 @@ sources:
 The Firestorm is a relatively recent innovation in Battlefleet Obscuras, an attempt to merge the manoeuvrability of escort class ships with the ship-killing power of a lance weapon. The Firestorm is essentially a redesigned Sword, with many of the weapon batteries removed to make space for a prowmounted lance that runs most of the length of the ship. In fleet engagements, Firestorms often hunt other escorts, their lances letting them out-range and outgun most frigates and raiders. Firestorms are not commonly used by Rogue Traders, as the lance takes up room that could be used for cargo or supplies. However, more militant individuals have been known to utilise them, as lance-armed frigates are relatively uncommon.
 
 _Source: RT Into the Storm, p. 153_
+
+**Ready-made ships of this class:** [Sabre](../starships/sabre-starship.md), [Fel Hand](../starships/fel-hand.md), [Nameless Saint](../starships/nameless-saint.md)

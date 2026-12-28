@@ -1092,7 +1092,9 @@
 "rt p9 Table 3–6: Upgrades (page 164): The “Staravar Laser Macrobattery” entr": [
 "starship-components/starship-upgrades#Storm Trooper Detachment"
 ],
-"rt p9 Sovereign Venture (page 168): The Weapon Capacity Slots for the Sovere": [],
+"rt p9 Sovereign Venture (page 168): The Weapon Capacity Slots for the Sovere": [
+"starships/sovereign-venture"
+],
 "rt p9 Damaging Vehicles (page 177): The rules for Righteous Fury against veh": [
 "vehicle-rules/driving-and-vehicle-combat"
 ],

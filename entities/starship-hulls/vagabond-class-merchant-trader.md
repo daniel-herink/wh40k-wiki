@@ -34,3 +34,5 @@ sources:
 A common sight throughout the Calixis Sector, Vagabonds are small, multi-purpose merchant vessels able to transport a wide variety of cargos and even passengers. Popular amongst poorer Chartist captains, these ships are unassuming but reliable, and have even been known to mount small broadsides for defence.
 
 _Source: RT Core Rulebook, p. 195_
+
+**Ready-made ships of this class:** [Grace of Sopha](../starships/grace-of-sopha.md)

@@ -514,6 +514,8 @@ Table 3–6: Upgrades (page 164): The “Staravar Laser Macrobattery” entry sh
 
 Sovereign Venture (page 168): The Weapon Capacity Slots for the Sovereign Venture should be “Prow 1, Port 2, Starboard 2,” and the SP Total Cost should be “70.”
 
+**On:** [Sovereign Venture](../starships/sovereign-venture.md)
+
 Damaging Vehicles (page 177): The rules for Righteous Fury against vehicles should include the sentence: “An attack may only generate Righteous Fury against vehicles if the attack damages the vehicle.”
 
 **On:** [Driving and vehicle combat](../vehicle-rules/driving-and-vehicle-combat.md)

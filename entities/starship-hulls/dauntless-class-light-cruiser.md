@@ -30,3 +30,5 @@ sources:
 Light, scouting cruisers are the eyes and ears of Imperial fleets. They carry enough fuel and supplies for patrols that last months or even years, and enough firepower to dispatch any smaller vessels foolish enough to close with them. The Dauntless is popular because it combines the manoeuvrability of a frigate with a daunting forward lance armament.
 
 _Source: RT Core Rulebook, p. 197_
+
+**Ready-made ships of this class:** [Hammer of Truth](../starships/hammer-of-truth.md), [Nihontu](../starships/nihontu.md), [Aegis](../starships/aegis.md), [Freedom’s Price](../starships/freedoms-price.md), [Vengeful Martyr](../starships/vengeful-martyr.md)

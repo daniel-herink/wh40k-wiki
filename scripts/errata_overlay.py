@@ -74,7 +74,7 @@ def correct(text, c, cite):
         raise SystemExit(f"{where}: {len(at)} lines found")
     n = at[0]
     if "value" in c:
-        name, old = re.match(r"\*\*(.+?):\*\* (.*)", unlinked(ls[n])).groups()
+        name, old = re.match(r"(?:- )?\*\*(.+?):\*\* (.*)", unlinked(ls[n])).groups()
         new = c["value"]
         if new.startswith("@"):
             x, y = new[1:].split(">")

@@ -36,6 +36,8 @@ The Adeptus Mechanicus, being an entity that exists more alongside than as a par
 
 _Source: RT Into the Storm, p. 153–154_
 
+**Ready-made ships of this class:** [Eternal Praetorian](../starships/eternal-praetorian.md)
+
 <!-- errata -->
 
 ## Errata and FAQ

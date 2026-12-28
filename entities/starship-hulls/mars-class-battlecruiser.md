@@ -42,6 +42,8 @@ The Mars class was originally envisioned as an “all rounder” battlecruiser, 
 
 _Source: RT Battlefleet Koronus, p. 23_
 
+**Ready-made ships of this class:** [The Gryphon](../starships/the-gryphon.md)
+
 <!-- errata -->
 
 ## Errata and FAQ

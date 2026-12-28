@@ -31,3 +31,5 @@ sources:
 The Hazeroth class comprises a variety of raider vessels of similar size and firepower. Many have been known to operate from the infamous Hazeroth Abyss (hence the name), and are popular with privateers. Most sacrifice cargo space and armour for improved engines and reinforced interior bulkheads, allowing them to flee anything they cannot fight.
 
 _Source: RT Core Rulebook, p. 195–196_
+
+**Ready-made ships of this class:** [Chains of Dusk](../starships/chains-of-dusk.md), [Gift of Despair](../starships/gift-of-despair.md)

@@ -4491,6 +4491,16 @@
    "source": "rt/rt-errata-v-1-4-hq p11"
   }
  ],
+ "starships/sovereign-venture": [
+  {
+   "item": "",
+   "line": "rt",
+   "key": "Sovereign Venture (page 168): The Weapon Capacity Slots for the Sovereign Venture should be “Prow 1, Port 2, S",
+   "text": "Sovereign Venture (page 168): The Weapon Capacity Slots for the Sovereign Venture should be “Prow 1, Port 2, Starboard 2,” and the SP Total Cost should be “70.”",
+   "cite": "_Source: RT Living Errata v1.4, p. 9_",
+   "source": "rt/rt-errata-v-1-4-hq p9"
+  }
+ ],
  "vehicle-rules/driving-and-vehicle-combat": [
   {
    "item": "",

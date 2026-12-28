@@ -30,3 +30,5 @@ sources:
 The Havoc class is a heavy raider whose origins date back to before the reconquest of the Calixis Sector. A typical Havoc has fast engines, sizeable cargo space, and a battery strength to rival many frigates. However, their armour is relatively weak, meaning that these ‘glass cannons’ have a hard time going toe-to-toe with a comparable naval vessel.
 
 _Source: RT Core Rulebook, p. 196_
+
+**Ready-made ships of this class:** [Maxim’s Gambit](../starships/maxims-gambit.md), [The Cerberus](../starships/the-cerberus.md)
