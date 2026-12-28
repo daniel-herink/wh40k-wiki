@@ -234,15 +234,12 @@
    "kind": "gear",
    "table_page": 74,
    "section": "Nightweave Silk",
-   "match": "exact",
+   "match": "linked",
    "chapter": 3,
-   "page": 74,
+   "page": 75,
    "heading": "Fra’al Glass Knife",
-   "text": "Rare 450",
-   "chars": 8,
-   "issues": [
-    "very short description"
-   ],
+   "text": "The glass knife is a vicious hand weapon of xenos origin that has long been a staple of black market trade on the Halo Stars frontier. Glass knifes are jagged, dagger-like blades, seemingly crafted from a single piece of smoky crystal. Renowned for their strength, they are sharp enough to split ceremite. Glass knives maintain their sharpness by continually fracturing tiny shards from their cutting edges, and these splinters are infamous for working their way into wounds, causing agonising injuries. Smugglers’ lore among those that operate on the border of the Halo Stars attribute the blades to the legendary Fra’al, although many insist this is merely speculation. Accurate knowledge of the nomadic Fra’al is strictly prohibited by the Ordo Xenos, and aside from a few scattered stories, mankind remains blissfully ignorant of this merciless, highly psychic race.",
+   "chars": 870,
    "categories": []
   },
   {

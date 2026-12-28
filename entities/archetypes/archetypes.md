@@ -11,6 +11,7 @@ sources:
   - "bc/bc-core-rulebook p50"
   - "bc/bc-core-rulebook p51"
   - "bc/bc-core-rulebook p54"
+  - "bc/bc-errata-english-cs3-hq p4"
 ---
 
 # Archetypes (BC)
@@ -98,6 +99,16 @@ _Source: BC Errata (errata), p. 2_
 | Betcher’s Gland | The Chaos Space Marine may spit acid at his foes. This acts as a ranged weapon with the following profile: (Range: 3m; Damage: 1d5; Pen: 4; Toxic). If the character rolls three or more Degrees of Success on his Ballistic Skill Test, he may also blind the opponent for 1d5 Rounds. |
 | Progenoids | Implanted in a regular human, these glands may change his body into that of a Space Marine, or they may overwhelm his physique and destroy him. The loyalist Adeptus Astartes place great stock in recovering the Progenoid glands from their fallen brethren to create new Space Marines. However, many Chaos Space Marines are less concerned with this. This gland has no in-game effect, though certain individuals may be interested in obtaining them for nefarious purposes (such as creating more Space Marines!). |
 | Black Carapace | This implant gives the Chaos Space Marine exceptional control over his power armour. Although a Space Marine in power armour has the Size (Hulking) Trait, his enemies gain no bonus to hit him thanks to the Black Carapace. |
+
+<!-- errata -->
+
+#### Errata and FAQ
+
+The Skills Interrogation and Survival should be added to the Skill list on the first page. The “Rank” entry at the top of the page should read “Tier” instead. The Chaos Space Marine Organs should instead read the following: Preomnor should read “You gain +10 to Toughness Tests against the effects of Poison.” Multi-lung should read “You gain the Amphibious Trait.” Oolitic Kidney and Neuroglottis should read “This implant contributes to the Resistance (Poison) Trait.” Mucranoid should read “This implant contributes to the Resistance (Heat, Cold) Trait.”
+
+_Source: BC Errata, p. 4_
+
+<!-- /errata -->
 
 _Source: BC Core Rulebook, p. 50_
 

@@ -519,12 +519,32 @@ def trim_trailer(text: str) -> str:
     # "...gangs and criminals. Table 5–7: Ranged Weapons (cont)" / "...Chapter V: armoury"
     # A caption can land mid-sentence ("the name given Table 5-8: Melee Weapons"), so it is cut wherever it appears,
     # except a cross-reference: "roll on Table 5–3: Hallucinogen Effects from page 146" / "(see Table 6-2: ...)"
-    # (DH2 Enemies Within p45 Psychotroke Grenade was truncated at "roll on").
-    text = re.sub(r"(?<!\bon)(?<!\bsee)(?<!\bin)(?<!\bfrom)(?<!\(see)(?<!\bboth)(?<!\beither)\s+\bTable \d+\s*[–—-]\s*\d+\s*:.*$", "",
+    # (DH2 Enemies Within p45 Psychotroke Grenade was truncated at "roll on"), or a title with a page behind it:
+    # "using Table 7-2: Multiple Hits (see page 240), each location is struck twice".
+    text = re.sub(r"(?<!\bon)(?<!\bsee)(?<!\bin)(?<!\bfrom)(?<!\(see)(?<!\bboth)(?<!\beither)\s+\bTable \d+\s*[–—-]\s*\d+\s*:"
+                  r"(?![^.|]{3,110}?(?:\(see |,? (?:on )?page \d)).*$", "",
                   " " + text).strip()
     text = re.sub(r"\s*\b\d{0,3}\s*Chapter [IVXL]+\s*:\s*\w+\s*\d{0,3}\s*$", "", text)
     text = re.sub(r"(?<=[.!?”])\s+\d{2,3}$", "", text.strip())   # the page number printed below the column
     return text.strip()
+
+
+def mend_end(text: str, md: Path, ends: list[dict]) -> str:
+    """The end of a description that breaks off or runs on (data/description_ends.json, checked by hand): `end` is how the
+    linked text ends, `cut` a caption behind it, `add` [page, opening words] of the paragraphs that finish it, `text`
+    words missing from the extracted text."""
+    for e in ends:
+        if not text.endswith(e["end"]):
+            continue
+        e["used"] = True
+        text = text.removesuffix(e.get("cut", "")).rstrip()
+        for page, start in e.get("add", []):
+            part = next((b for b in (" ".join(x.split()) for x in re.split(r"\n\s*\n", page_text(md, page))) if b.startswith(start)), "")
+            if not part:
+                print(f"  WARNING description end not found: {e['slug']} {e['name']!r} p{page} {start!r}", file=sys.stderr)
+            text += " " + part
+        return trim_trailer(f"{text} {e.get('text', '')}")
+    return text
 
 
 def page_text(md: Path, page: int) -> str:
@@ -583,7 +603,7 @@ def chapter_range(chapters, page, window) -> tuple[int, int, int]:
     return c["chapter"], c["start"], c["end"]
 
 
-def link_book(rec, raw_dir: Path, window: int, manual_links: dict | None = None, chapters: list | None = None):
+def link_book(rec, raw_dir: Path, window: int, manual_links: dict | None = None, chapters: list | None = None, ends: list | None = None):
     manual_links = manual_links or {}
     d = raw_dir / rec["line"] / rec["slug"]
     tj, md = d / "tables" / f"{rec['slug']}-tables.json", d / f"{rec['slug']}-full.md"
@@ -702,6 +722,14 @@ def link_book(rec, raw_dir: Path, window: int, manual_links: dict | None = None,
                 c = e["categories"][0]
                 e.update(category_heading=c["heading"], category_page=c["page"], category_text=c["text"])
             out.append(e)
+    for e in out if ends else []:
+        for part in [e] + e["categories"]:
+            for k in ("text", "category_text"):
+                if part.get(k):
+                    part[k] = mend_end(part[k], md, ends)
+    for x in ends or []:
+        if not x.get("used"):
+            print(f"  WARNING description end not used: {x['slug']} {x['name']!r}", file=sys.stderr)
     # words broken over a paragraph or page break ("razor-" / "sharp") meet only here
     vocab = repair_spaces.cached_vocabulary(d.parent.parent)
     for e in out:
@@ -760,6 +788,8 @@ def main() -> int:
     if mp.exists():
         for m in json.loads(mp.read_text()):
             manual_links[(m["slug"], compact(m["name"]))] = m
+    ep = args.manifest.parent / "description_ends.json"
+    ends = json.loads(ep.read_text()) if ep.exists() else []
     lines, tot, tot_hit, tot_cov = [], 0, 0, 0
     cp = args.manifest.parent / "chapters.json"
     chapters = json.loads(cp.read_text()) if cp.exists() else {}
@@ -770,7 +800,8 @@ def main() -> int:
     from concurrent.futures import ProcessPoolExecutor
     with ProcessPoolExecutor(max_workers=args.workers) as ex:
         results = list(ex.map(link_book, recs, [args.raw_dir] * len(recs), [args.window] * len(recs),
-                              [manual_links] * len(recs), [chapters.get(r["slug"]) for r in recs]))
+                              [manual_links] * len(recs), [chapters.get(r["slug"]) for r in recs],
+                              [[e for e in ends if e["slug"] == r["slug"]] for r in recs]))
     for rec, res in zip(recs, results):
         if res is None:
             continue

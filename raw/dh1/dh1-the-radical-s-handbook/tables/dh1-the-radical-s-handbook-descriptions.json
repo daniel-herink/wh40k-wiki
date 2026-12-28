@@ -149,8 +149,8 @@
    "categories": [],
    "page": 155,
    "heading": "Blur Suit",
-   "text": "Some Xenologists call the Blur field “a poor imitation of an Eldar holofield”—usually moments before their apprehension by an Ordo hit squad. In truth, in an effort to mimic other technologies the Mechanicus created a unique effect. The effect does not hide so much as distort the user’s outline, rendering it difficult to focus upon or identify. The field has the added bonus that it causes a similar effect against electronic systems, foiling those that rely upon pattern recognition. The field generators require a standard power cell to",
-   "chars": 540
+   "text": "Some Xenologists call the Blur field “a poor imitation of an Eldar holofield”—usually moments before their apprehension by an Ordo hit squad. In truth, in an effort to mimic other technologies the Mechanicus created a unique effect. The effect does not hide so much as distort the user’s outline, rendering it difficult to focus upon or identify. The field has the added bonus that it causes a similar effect against electronic systems, foiling those that rely upon pattern recognition. The field generators require a standard power cell to operate, and employ a complex network of wiring that can cause damage to the user when torn or punctured. This suit imposes a –10 penalty against all sight-based tests against the user when activated, including both ranged and close combat attacks. However, should the wearer take any damage that penetrates the suit, add two to the damage of the attack. Activating or deactivating the field requires a Half Action, and the power cell will last two minutes (24 Rounds).",
+   "chars": 1010
   },
   {
    "table": 3,
@@ -298,8 +298,8 @@
    "chapter": 4,
    "page": 159,
    "heading": "Vox-bug",
-   "text": "Looking much like its moniker, Vox Bugs are self-motive devices, the size of a thumb, able to scuttle to their target and hide themselves amongst their clothing or possessions. The cortical material from the ubiquitous roach forms the basis for its rather limited awareness, allowing them to take one simple sentence of instruction, such as “hide in the gear of the man across the table” or “climb onto the corner of the next room.” They can also be placed in “inert mode,” where their tiny claws will simply affix themselves to an item or object. They will faithfully transmit sounds from their location to any vox-caster or micro-bead tuned to the appropriate frequency. Their range, however, is poor, only able to broadcast",
-   "chars": 726,
+   "text": "Looking much like its moniker, Vox Bugs are self-motive devices, the size of a thumb, able to scuttle to their target and hide themselves amongst their clothing or possessions. The cortical material from the ubiquitous roach forms the basis for its rather limited awareness, allowing them to take one simple sentence of instruction, such as “hide in the gear of the man across the table” or “climb onto the corner of the next room.” They can also be placed in “inert mode,” where their tiny claws will simply affix themselves to an item or object. They will faithfully transmit sounds from their location to any vox-caster or micro-bead tuned to the appropriate frequency. Their range, however, is poor, only able to broadcast out to 1 kilometre. For any situation requiring it, consider it to have an Agility of 40 and the Concealment skill.",
+   "chars": 842,
    "categories": []
   },
   {
@@ -568,8 +568,8 @@
    "chapter": 5,
    "page": 192,
    "heading": "Empyric Conduit-Blade",
-   "text": "The heretek Mechanicus faction known as the Empyric Engineers employs numerous device-patterns to turn the warp upon itself and annihilate daemons that transgress upon their labours. The oldest and most revered is the Empyric conduitblade, a sacred standard for these Machine Cult hereteks. An adamantine mono-edged conduit-blade is a centerpiece in every Engineer shrine: inset field-guides of gold run the length of the blade, the hilt is a warp-mechanism, and at the base of the blade is a socket for a small null-field generator. Vast warp-machines stand within hidden strongholds of the Engineers, used to draw forth the essence of the empyrean and imprison it within null-field containments for study. Much smaller null-field generators are constructed for attachment to a conduit-blade; they look like glittering gems laced with circuitry, belying the danger of their contents. Inside, raging",
-   "chars": 899,
+   "text": "The heretek Mechanicus faction known as the Empyric Engineers employs numerous device-patterns to turn the warp upon itself and annihilate daemons that transgress upon their labours. The oldest and most revered is the Empyric conduitblade, a sacred standard for these Machine Cult hereteks. An adamantine mono-edged conduit-blade is a centerpiece in every Engineer shrine: inset field-guides of gold run the length of the blade, the hilt is a warp-mechanism, and at the base of the blade is a socket for a small null-field generator. Vast warp-machines stand within hidden strongholds of the Engineers, used to draw forth the essence of the empyrean and imprison it within null-field containments for study. Much smaller null-field generators are constructed for attachment to a conduit-blade; they look like glittering gems laced with circuitry, belying the danger of their contents. Inside, raging and incoherent, is raw warp-matter—without this imprisoned Empryic energy, a conduit-blade is no more than a symbol. Special: Empyric Discharge: the wielder can choose to discharge the null-field generator on a successful strike, allowing warp-stuff to foam out through the conduit-blade and into the target. This causes an additional 1d10 Energy Damage, or 2d10+5 Energy Damage to targets with the Daemonic Trait. Neither physical armour nor Daemonic toughness protects against this Damage. A non-Daemonic target gains 2d10 Corruption Points and 2d10 Insanity Points and will immediately mutate: roll once on the Major Mutations table and once on the Minor Mutations table. The conduit-blade’s wielder gains 1d5 Corruption Points, and everyone within 25m must make a Fear (2) Test as screaming visions of the warp briefly radiate from the blade and its victim. A small null-field generator contains sufficient warp-matter for 1d10 Empyric Discharges. The generator is Very Rare, costs 17,000 Thrones, and weighs 1 kg.",
+   "chars": 1918,
    "categories": []
   },
   {

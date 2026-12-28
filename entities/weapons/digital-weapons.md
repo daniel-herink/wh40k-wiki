@@ -3,7 +3,7 @@ title: "Digital Weapons"
 slug: digital-weapons
 type: weapon
 created: 2026-12-22
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dh1, rt, dh2]
 tags: [weapon, line-dh1, line-rt, line-dh2]
 sources:
@@ -78,7 +78,7 @@ Equivalent weapon: [Needle Pistol](needle-pistol.md).
 
 ### Description
 
-Impossibly advanced, the digi-weapons of the enigmatic Jokaero slip easily onto a user’s fingers like rings and fire either with a simple press of a button or by squeezing the band. The weapons themselves vary immensely and never seem to completely run out of ammunition, a facet of their design that remains a mystery to the Adeptus Mechanicus.
+Impossibly advanced, the digi-weapons of the enigmatic Jokaero slip easily onto a user’s fingers like rings and fire either with a simple press of a button or by squeezing the band. The weapons themselves vary immensely and never seem to completely run out of ammunition, a facet of their design that remains a mystery to the Adeptus Mechanicus. Table 2–1: Armoury Imperialis on page 44 lists the most common digi-weapon, which incorporates the profile of a laspistol. Other digi-weapon types can include ones incorporating the profile of a flamer, grav pistol, inferno pistol, needle pistol, plasma pistol, or others at the GM’s discretion, by using that weapon’s damage, penetration, and weapon qualities. The rate of fire, range, and clip size are always set to the values listed in Table 2–1: Armoury Imperialis (see page 44), no matter the weapon’s normal values. Digi-weapons are worn as rings and do not prevent the hand from performing other tasks. They take one hour to recharge between shots, cannot be modified, and always have an Availability of Near Unique.
 
 _Source: DH2 Enemies Without, p. 44_
 

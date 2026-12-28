@@ -418,8 +418,8 @@
    "chapter": 2,
    "page": 77,
    "heading": "XV-22-05 COMMANDER ARMOR",
-   "text": "Entrusted only to the most competent of",
-   "chars": 39,
+   "text": "Entrusted only to the most competent of commanders, XV-22 armor is loaded with experimental wargear. It contains a microbead, Multi-Tracker, and Blacksun Filter (see above). It grants the Auto-Stabilized and Flier 12 traits. It contains a small shield generator granting a PR35 shield (Overload 1-5), and an Advanced Targeting System. It is armed with a Cyclic Ion Blaster and an Airbursting Fragmentation Projector. Advanced Targeting System: Grants the Independent Targeting and Target Selection talents. Essentially, the bearer may split his fire between foes further than 10m apart, and suffers no penalty when firing into melee. Multi-Tracker: Allows the bearer to fire two weapons as part of a single attack.",
+   "chars": 714,
    "issues": [
     "very short description"
    ],
@@ -522,15 +522,12 @@
    "kind": "weapon-ranged",
    "table_page": 81,
    "section": null,
-   "match": "exact",
+   "match": "linked",
    "chapter": 2,
-   "page": 81,
-   "heading": "Plasma Rifle",
-   "text": "Crisis, Riptide Secondary",
-   "chars": 25,
-   "issues": [
-    "very short description"
-   ],
+   "page": 80,
+   "heading": "PLASMA RIFLE",
+   "text": "The Plasma gun is far larger than the Imperium’s variants, and not as powerful. However, it benefits from increased safety protocols that prevent overheating when fired in sustained bursts.",
+   "chars": 189,
    "categories": []
   },
   {
@@ -540,12 +537,12 @@
    "kind": "weapon-ranged",
    "table_page": 81,
    "section": null,
-   "match": "exact",
+   "match": "linked",
    "chapter": 2,
-   "page": 81,
-   "heading": "Fusion Blaster",
-   "text": "Crisis, Riptide Secondary 90m -/-/4 1d10+12X 4 Homing Extremely Rare",
-   "chars": 68,
+   "page": 80,
+   "heading": "FUSION BLASTER",
+   "text": "Similar to the Imperium’s meltaguns, but larger and with a superior range, the Fusion Blaster is used to crack open vehicles and fortifications alike. The Fusion Blaster can also be overloaded to produce the Fusion Blade, a devastating if unstable surge of sword-like energy. Melta: Double penetration in Short Range or closer Power Outage: Weapon deactivates if dubs rolled to hit in melee mode only",
+   "chars": 400,
    "categories": []
   },
   {
@@ -840,12 +837,12 @@
    "kind": "gear",
    "table_page": 83,
    "section": null,
-   "match": "exact",
+   "match": "linked",
    "chapter": 2,
-   "page": 83,
-   "heading": "C/C Node and MSSS",
-   "text": "Near Unique Counterfire Defense Very Rare System Very Rare Early Warning Override",
-   "chars": 81,
+   "page": 82,
+   "heading": "COMMAND / CONTROL NODE AND MULTI-SPECTRUM SENSOR SUITE",
+   "text": "These two systems work to grant the bearer unprecedented tactical awareness on battlefield situations. The bearer may spend a Full Action to grant an Ally an additional Full Action and Reaction, which must be used before the bearer's next turn. This takes TWO slots.",
+   "chars": 266,
    "categories": []
   },
   {
@@ -885,12 +882,12 @@
    "kind": "gear",
    "table_page": 83,
    "section": null,
-   "match": "exact",
+   "match": "linked",
    "chapter": 2,
-   "page": 83,
-   "heading": "Iridium Armor",
-   "text": "Extremely Rare Logarithmic Horizon Unique Database Near Unique Neuroweb System Jammer",
-   "chars": 85,
+   "page": 82,
+   "heading": "IRIDIUM ARMOR",
+   "text": "Heavier iridium alloys increase the battlesuit’s survivability. Increase Battlesuit Toughness to 70, Armor to 12. This can only be taken for the Crisis Suit.",
+   "chars": 157,
    "categories": []
   },
   {
@@ -930,12 +927,12 @@
    "kind": "gear",
    "table_page": 83,
    "section": null,
-   "match": "exact",
+   "match": "linked",
    "chapter": 2,
-   "page": 83,
-   "heading": "Shielded Missile Drone",
-   "text": "Extremely Rare Shield Generator Extremely Rare Skyriver Interface Unit Near Unique Spectre Data Jammer Near Unique Stimulant Injector Extremely Rare Vectorer Retrothrusters Very Rare",
-   "chars": 182,
+   "page": 82,
+   "heading": "SHIELDED MISSILE DRONE",
+   "text": "Gain a Shielded Missile Drone. This uses a normal Missile Drone profile, except its TB is 20, and it gains a PR50 shield generator (Overload 1-5) that protects itself and its suit. Its BS does NOT benefit from Drone Controller. This can only be taken for the Riptide. The drone cannot be used outside the Riptide.",
+   "chars": 313,
    "categories": []
   },
   {
@@ -1804,8 +1801,8 @@
    "chapter": 2,
    "page": 92,
    "heading": "TACHYON ARROW",
-   "text": "This one shot weapon is wrist-mounted to the wielder, and transmutes a sliver of silver into an energetic bolt that can pierce all armor with near unlimited range. Extremely Rare",
-   "chars": 178,
+   "text": "This one shot weapon is wrist-mounted to the wielder, and transmutes a sliver of silver into an energetic bolt that can pierce all armor with near unlimited range.",
+   "chars": 163,
    "categories": []
   },
   {
@@ -1980,12 +1977,12 @@
    "kind": "gear",
    "table_page": 96,
    "section": null,
-   "match": "exact",
+   "match": "linked",
    "chapter": 2,
-   "page": 96,
-   "heading": "Phylactery",
-   "text": "Very Rare Resurrection Orb Extremely Rare Phase Shifter Extremely Rare Sempiternal Weave Very Rare Aetheroscope Rare Null Field Generator Extremely Rare Mindshackle Scarabs Near Unique Flensing Scarabs Near Unique Catacomb Command Unique Barge",
-   "chars": 243,
+   "page": 94,
+   "heading": "PHYLACTERY",
+   "text": "The Phylactery is a small tube, containing the most powerful repair nanoscarabs available. The bearer of a phylactery may use it with a Ready Action, releasing the nanoscarabs to swarm over his body, knitting tears in the living metal and bolstering the Necron’s own self-repair abilities. For 1d10+5 rounds, the Necron increases its Unnatural Toughness Trait by one step and automatically passes Toughness Tests for Regeneration.",
+   "chars": 430,
    "categories": []
   },
   {
@@ -2375,8 +2372,8 @@
    "categories": [],
    "page": 98,
    "heading": null,
-   "text": "When a Cryptek drives the tip of his Tremorstave into the ground, a wave of energy is released, travelling in a straight line directly towards his intended target, splitting the very ground open and sending shards of stone and sprays of dirt blasting out",
-   "chars": 254
+   "text": "When a Cryptek drives the tip of his Tremorstave into the ground, a wave of energy is released, travelling in a straight line directly towards his intended target, splitting the very ground open and sending shards of stone and sprays of dirt blasting out with deadly velocity. The fissure created by the Tremorstave is approximately one metre wide; all characters standing within two metres of the fissure who fail to Dodge are hit by the invisible energy wave for 2d10 Impact Damage with the Concussive Quality, ignoring Armour. When the wave reaches its target point within 50 metres of the Cryptek, it explodes with fantastic force, inflicting 4d10 Impact Damage with the Concussive Quality to all characters with 5 metres and leaving an impressive crater. The effects of a Tremorstave may vary based on the terrain, at the GM’s discretion.",
+   "chars": 843
   },
   {
    "table": 20,

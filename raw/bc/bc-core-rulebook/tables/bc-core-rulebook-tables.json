@@ -4546,6 +4546,28 @@
    }
   },
   {
+   "page": 187,
+   "kind": "gear",
+   "title": "Table 5—16: Tools",
+   "transcribed": true,
+   "header": [
+    "Name",
+    "Wt",
+    "Availability"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Eclipse Pulsator",
+      "Wt": "3 kg",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": []
+  },
+  {
    "page": 189,
    "header": [
     "Name",

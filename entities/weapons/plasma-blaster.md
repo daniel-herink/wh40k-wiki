@@ -25,7 +25,7 @@ class: ["Basic"]
 
 **Class:** Basic (Plasma)
 
-A unique variant crafted as a combi-weapon, it incorporates two plasma guns which, when fired together, give twice the effective damage, but also at a higher risk to the user. The guns share the same fuel canisters, lowering the weight of the weapon but keeping the number of shots it can fire to roughly the same as a regular plasma gun. Plasma Blaster
+A unique variant crafted as a combi-weapon, it incorporates two plasma guns which, when fired together, give twice the effective damage, but also at a higher risk to the user. The guns share the same fuel canisters, lowering the weight of the weapon but keeping the number of shots it can fire to roughly the same as a regular plasma gun.
 
 _Source: DH1 The Inquisitor's Handbook, p. 175_
 

@@ -871,7 +871,7 @@ _Source: DH1 The Inquisitor's Handbook, p. 183_
 
 ### Description
 
-The backpack ammo/power pack is designed to supply the user with additional ammunition for his personal weapon when on extended missions (or in situations when he doesn’t want to spend time reloading). The backpack power pack
+The backpack ammo/power pack is designed to supply the user with additional ammunition for his personal weapon when on extended missions (or in situations when he doesn’t want to spend time reloading). The backpack power pack is worn like a normal backpack, but has half the standard carrying capacity. The other half is taken up by ammunition storage. For energy weapons, this is an additional source of power, flame weapons have large promethium tanks, while projectile weapons simply have stacks of bolter or stubber ammo. In all cases, feeder lines or power cables connect the ammunition storage to the bearer’s weapon. A backpack ammo/power pack replaces a ranged weapon’s standard ammo capacity. Most pistols, basic weapons, and man-portable heavy weapons can use backpack ammo/power packs, however there are some exceptions. For example, the ammo for most Launcher weapons is too large and unwieldy to be supplied through feeder lines, and extremely powerful heavy weapons such as man-portable lascannons would drain all but the largest or most advanced backpack power pack in a single shot. The ammo capacity depends on the ammunition used. A backpack power pack can supply 300 shots for Las weapons (except the high-powered hellguns and hellpistols, which drain two charges for every shot), 80 shots for Plasma and Melta weapons, 200 rounds of ammunition for Bolt and SP weapons, or 60 shots for Flame weapons.
 
 _Source: DH1 Ascension, p. 146_
 
@@ -1087,7 +1087,7 @@ _Source: RT Tau Character Guide, p. 27_
 
 ### Description
 
-The Necrons have technology exceeding the understanding of man, devices and weapons terrifying and disturbing to behold. Some of them seem to mimic Imperial technology, power blades which cut through plasteel as easily as flesh or suspensor fields to keep their alien craft aloft, while others are completely alien, like their gauss flayer weapons, which can strip flesh and bone from a man in an arc of energy. One such artefact is a weapon known as the Bladed Skull, recovered from deep within the Slinnar Drift on an unrecorded world. The Bladed Skull is a scythe-like weapon about seven feet in length from the base of its haft to the point where its long blade issues forth, carved from metal in the shape of a screaming skull. Despite its size and unwieldy appearance, the weapon is surprisingly easy to wield and can even be effectively used one-handed by a
+The Necrons have technology exceeding the understanding of man, devices and weapons terrifying and disturbing to behold. Some of them seem to mimic Imperial technology, power blades which cut through plasteel as easily as flesh or suspensor fields to keep their alien craft aloft, while others are completely alien, like their gauss flayer weapons, which can strip flesh and bone from a man in an arc of energy. One such artefact is a weapon known as the Bladed Skull, recovered from deep within the Slinnar Drift on an unrecorded world. The Bladed Skull is a scythe-like weapon about seven feet in length from the base of its haft to the point where its long blade issues forth, carved from metal in the shape of a screaming skull. Despite its size and unwieldy appearance, the weapon is surprisingly easy to wield and can even be effectively used one-handed by a Space Marine. The weapon is shrouded in an apparent power field, seeming on first glance to be not dissimilar to a power axe or glaive. This is misleading, as the Dead Cabal has discovered, and the field surrounding the Bladed Skull is actually more akin to a stasis field than that used by power weapons. Unlike an Imperial stasis field, though, it has a reversed effect on objects it envelopes, accelerating entropy and leading to extreme decay. As a xenos weapon, use of the Bladed Skull is highly restricted, and only a handful of Inquisitors have even dared employ it in battle. A Battle-Brother can requisition the Bladed Skull only if accompanied by an Inquisitor willing to use such xenos artefacts, and therefore willing to convince the Dead Cabal of its worth to complete his mission. Too large for a normal human to effectively use, the Bladed Skull will then be entrusted to a member of the Kill-team. The Bladed Skull counts as a Power Axe (see page 154 of the DEATHWATCH Core Rulebook), though it does not suffer from the [Unbalanced](../qualities/unbalanced-quality.md) Special Quality. In addition, the entropic effect of the weapon’s power field also means that anytime a target is hit, whether the blow penetrates its armour or not, the target loses 1 AP from the location struck (until its armour can be repaired or its hide heals). Enemies with the Machine or Necron Trait are especially affected by the weapon as its field ruins their internal workings, inflicting an additional 1d10 Damage for any hit that penetrates their Armour.
 
 _Source: DW The Outer Reach, p. 36 (described under “the Bladed Skull”)_
 
@@ -1165,7 +1165,7 @@ _Source: DH1 Blood of Martyrs, p. 127_
 
 ### Description
 
-A much briefer form of baptism, an individual blessing involves spending a period of time in prayer followed by a simple anointing ritual. Characters so blessed have a purer sense of self and purpose and may add +10 to their next Fear Test. Table 5-7 Ecclesiarchal Services
+A much briefer form of baptism, an individual blessing involves spending a period of time in prayer followed by a simple anointing ritual. Characters so blessed have a purer sense of self and purpose and may add +10 to their next Fear Test.
 
 _Source: DH1 Blood of Martyrs, p. 127_
 
@@ -1189,7 +1189,7 @@ _Source: DH1 Blood of Martyrs, p. 127_
 
 ### Description
 
-Presented to the Chapter long ago by its Primarch, the first Blood Chalices were said to have contained the very essence of Sanguinius himself. Lost through war and catastrophe over the centuries, only a handful of Blood Chalices now remain; they are only entrusted to the most faithful and deserving members of the Chapter. A Battle-Brother may drink from
+Presented to the Chapter long ago by its Primarch, the first Blood Chalices were said to have contained the very essence of Sanguinius himself. Lost through war and catastrophe over the centuries, only a handful of Blood Chalices now remain; they are only entrusted to the most faithful and deserving members of the Chapter. A Battle-Brother may drink from the Blood Chalice (as a Full Action) and restore himself to his full complement of wounds, removing any Fatigue, Damage, or [Critical Damage](../rules/critical-damage.md) he has taken (though not restoring lost limbs or other permanent injuries). Drinking of the Chalice is not without its cost, however, and every time a Battle-Brother does so he must spend a Fate Point. Only Sanguinary Priests are ever entrusted with a Blood Chalice.
 
 _Source: DW First Founding, p. 102 (described under “Blood Chalice (Blood Angels)”)_
 
@@ -1345,9 +1345,9 @@ _Source: DH1 The Lathe Worlds, p. 69 (described under “C.A.T. (Cyber Altered T
 
 ### Description
 
-Near Unique Counterfire Defense Very Rare System Very Rare Early Warning Override
+These two systems work to grant the bearer unprecedented tactical awareness on battlefield situations. The bearer may spend a Full Action to grant an Ally an additional Full Action and Reaction, which must be used before the bearer's next turn. This takes TWO slots.
 
-_Source: RT Fear and Loathing 1.5.2, p. 83 (fan)_
+_Source: RT Fear and Loathing 1.5.2, p. 82 (fan) (described under “Command / Control Node and Multi-spectrum Sensor Suite”)_
 
 ## Caged Songbird
 
@@ -1760,9 +1760,9 @@ _Source: DH1 Book of Judgement, p. 76_
 
 ### Description
 
-Special
+Seemingly an old and battered mining tool from the dark times of the Seeding, the Core Drill functions as a normal Knight-sized drill of its type – when mounted on a Knight, it allows for cutting up to a 3m diameter hole through any material at a rate of 3m/s. What makes it unique, however, is no Questoris Familia can claim to own it – it always seems to appear at in a House’s armories in their most dire moment, and when brought into battle shines with its wielder’s chivalrous spirit. When used as a melee weapon, the Core Drill inflicts Xd10+X with a Pen of 5*X with the [Power Field](../qualities/power-field-quality.md) and [Tearing](../qualities/tearing-quality.md) quality, where X is the Willpower Bonus of the Noble. For example, a Noble with WP bonus of 5 will inflict 5d10+5 Pen 25, Power Field, Tearing.
 
-_Source: RT The Fringe is Yours, p. 103 (fan)_
+_Source: RT The Fringe is Yours, p. 103 (fan) (described under “Core Drill (Relic)”)_
 
 ## Core-Gel
 
@@ -1995,7 +1995,7 @@ _Source: DW First Founding, p. 102 (described under “death Mask (blood angels)
 
 ### Description
 
-When Brother Cuiris made the vow that made him the Keeper of Watch Station Midael, he and his Battle-Brothers joined in taking a binding Death Oath. The Keeper’s burden would be shared by all, so they swore, up to, including, and if necessary beyond death. Far from being an improvised promise made in adversity, the Death Oath was recorded in the typically formal manner in which the vow of any Deathwatch Keeper is made. During an all too brief respite in the Chaos Space Marines’ assault, the Fifteen gathered, and under Brother Cuiris’s supervision recorded their collective Death Oath on a scroll, which was secreted in the Watch Station’s arsenal. The Death Oath has since become a relic of fearsome potency. Sealed within a marble scroll container, the parchment is protected from the travails of battle by any blessed with the honour of bearing it. The Death Oath is only rarely allowed out of its reliquary within Watch Station Midael, however, and when it is, it is invariably carried by one recently ascended to the rank of Keeper. It is said that the scroll tempers the soul of those alongside he who carries it, ensuring they lives up to the memory of the Fifteen of Midael. This relic can only be Requisitioned by Deathwatch Keeper (see page 120 of the DEATHWATCH Supplement, RITES
+When Brother Cuiris made the vow that made him the Keeper of Watch Station Midael, he and his Battle-Brothers joined in taking a binding Death Oath. The Keeper’s burden would be shared by all, so they swore, up to, including, and if necessary beyond death. Far from being an improvised promise made in adversity, the Death Oath was recorded in the typically formal manner in which the vow of any Deathwatch Keeper is made. During an all too brief respite in the Chaos Space Marines’ assault, the Fifteen gathered, and under Brother Cuiris’s supervision recorded their collective Death Oath on a scroll, which was secreted in the Watch Station’s arsenal. The Death Oath has since become a relic of fearsome potency. Sealed within a marble scroll container, the parchment is protected from the travails of battle by any blessed with the honour of bearing it. The Death Oath is only rarely allowed out of its reliquary within Watch Station Midael, however, and when it is, it is invariably carried by one recently ascended to the rank of Keeper. It is said that the scroll tempers the soul of those alongside he who carries it, ensuring they lives up to the memory of the Fifteen of Midael. This relic can only be Requisitioned by Deathwatch Keeper (see page 120 of the DEATHWATCH Supplement, RITES OF BATTLE). While a Battle-Brother is in possession of the Death Oath of the Fifteen, his squad does not suffer the loss of Cohesion caused by a Battle-Brother voluntarily leaving the Heroic Legacy. Similarly, the Squad does not recover Cohesion when a Battle-Brother who voluntarily left the Heroic Legacy returns to fill a role. In addition, so long as the Squad Leader bears the Death Oath of the Fifteen, Manoeuvres he executes may apply to members of the squad who are not filling Heroic Roles at the time they are executed. The Battle-Brothers must still be participating in the Manoeuvre and must be within Support Range of the Squad Leader to benefit from the Manoeuvre. This allows Battle-Brothers to benefit from Manoeuvres, even if they have left the Heroic Legacy, voluntarily or involuntarily.
 
 _Source: DW The Emperor's Chosen, p. 56 (described under “the Death Oath of the Fifteen”)_
 
@@ -2577,7 +2577,7 @@ _Source: DH1 The Inquisitor's Handbook, p. 104_
 
 ### Description
 
-When the Ultramarines lost their First Company during the defence of Macragge against Hive Fleet Behemoth, it was a terrible blow to the Chapter and it took them many years to fully recover. Watch Captain Prascus of the Jericho Reach is known for carrying around a small, rent piece of armour from their last stand. He claims that the memory of his Battle-Brothers’ sacrifice emboldens him in combat. Inspired by Prascus’ devotion, many Ultramarines serving in the Jericho Reach have begun carrying such tokens. A Battle-Brother bearing a First Company Relic gains the Fearless Talent. Such relics
+When the Ultramarines lost their First Company during the defence of Macragge against Hive Fleet Behemoth, it was a terrible blow to the Chapter and it took them many years to fully recover. Watch Captain Prascus of the Jericho Reach is known for carrying around a small, rent piece of armour from their last stand. He claims that the memory of his Battle-Brothers’ sacrifice emboldens him in combat. Inspired by Prascus’ devotion, many Ultramarines serving in the Jericho Reach have begun carrying such tokens. A Battle-Brother bearing a First Company Relic gains the Fearless Talent. Such relics also steel the Battle-Brother’s will against the influence of Tyranids, as they remember the price paid by their brothers and struggle harder to resist. The Battle-Brother gains a +20 bonus on any Opposed Tests made against Tyranids. If the Battle-Brother is Squad Leader, then all the benefits of the relic are also passed on to any Ultramarines in his squad.
 
 _Source: DW First Founding, p. 103 (described under “First Company Relic (Ultramarines)”)_
 
@@ -2615,9 +2615,9 @@ _Source: RT Fear and Loathing 1.5.2, p. 95 (fan)_
 
 ### Description
 
-Rare 450
+The glass knife is a vicious hand weapon of xenos origin that has long been a staple of black market trade on the Halo Stars frontier. Glass knifes are jagged, dagger-like blades, seemingly crafted from a single piece of smoky crystal. Renowned for their strength, they are sharp enough to split ceremite. Glass knives maintain their sharpness by continually fracturing tiny shards from their cutting edges, and these splinters are infamous for working their way into wounds, causing agonising injuries. Smugglers’ lore among those that operate on the border of the Halo Stars attribute the blades to the legendary Fra’al, although many insist this is merely speculation. Accurate knowledge of the nomadic Fra’al is strictly prohibited by the Ordo Xenos, and aside from a few scattered stories, mankind remains blissfully ignorant of this merciless, highly psychic race.
 
-_Source: DH1 Disciples of the Dark Gods, p. 74_
+_Source: DH1 Disciples of the Dark Gods, p. 75 (described under “Fra’al Glass Knife”)_
 
 ## Frostheart's Brass Tears
 
@@ -2930,7 +2930,7 @@ _Source: RT Fear and Loathing 1.5.2, p. 74 (fan)_
 
 ### Description
 
-Mockingly known as “grapple-mice” by the underhive gangers of Scintilla, Landunder, and several other Calixian Hives, Harrier-Skulls are slowly spreading across the Calixis Sector. The modified servo-skulls actually have nothing to do with mice, but earned the nickname because of their unique purpose—serving as Grapple-hawk decoys. Certain reclaimators can spend a great deal of Thrones to learn how to re-program a salvaged servo-skull’s primitive cogitatorengine with a very specific series of evasion patterns. Something about the evasion patterns triggers a Grapplehawk’s threat/targeting routines, sending the servitors diving after the nimble Harrier-Skulls instead of their actual targets. As their popularity increases, increasingly frustrated Arbitrators make a point of targeting any Harrier-Skulls first in a suppression raid. i
+Mockingly known as “grapple-mice” by the underhive gangers of Scintilla, Landunder, and several other Calixian Hives, Harrier-Skulls are slowly spreading across the Calixis Sector. The modified servo-skulls actually have nothing to do with mice, but earned the nickname because of their unique purpose—serving as Grapple-hawk decoys. Certain reclaimators can spend a great deal of Thrones to learn how to re-program a salvaged servo-skull’s primitive cogitatorengine with a very specific series of evasion patterns. Something about the evasion patterns triggers a Grapplehawk’s threat/targeting routines, sending the servitors diving after the nimble Harrier-Skulls instead of their actual targets. As their popularity increases, increasingly frustrated Arbitrators make a point of targeting any Harrier-Skulls first in a suppression raid.
 
 _Source: DH1 Book of Judgement, p. 77_
 
@@ -3094,7 +3094,7 @@ _Source: RT Into the Storm, p. 141 (described under “Holo-suit”)_
 
 ### Description
 
-Ætheric devices of unknown provenance, Horns of Chaos are usually only seen in the hands of the daemonic legions. How such arcane devices came into the hands of mortals absent their infernal masters is a mystery to most, but each horn remains a potent artefact. A Heretic can use a Horn of Chaos to control Daemons, granting him +20 to any [Command](../skills/command-skill.md) Test used to directly control the denizens of the Warp. The Horn can be used during combat as a Full Action where it will force those sanctified against Chaos (such as Ecclesiarchy Priests, Grey
+Ætheric devices of unknown provenance, Horns of Chaos are usually only seen in the hands of the daemonic legions. How such arcane devices came into the hands of mortals absent their infernal masters is a mystery to most, but each horn remains a potent artefact. A Heretic can use a Horn of Chaos to control Daemons, granting him +20 to any [Command](../skills/command-skill.md) Test used to directly control the denizens of the Warp. The Horn can be used during combat as a Full Action where it will force those sanctified against Chaos (such as Ecclesiarchy Priests, Grey Knights, Sisters of Battle, etc.) to take an Opposed Difficult (–10) Willpower Test or suffer a Level of Fatigue. Horns of Chaos need not be actual horns, and can come in various forms, such as decaying bells for the servants of Nurgle, or great war drums for those that fight for Khorne.
 
 _Source: BC Tome of Blood, p. 45 (described under “Horn of Chaos”)_
 
@@ -3348,9 +3348,9 @@ _Source: DH1 The Radical's Handbook, p. 158_
 
 ### Description
 
-Extremely Rare Logarithmic Horizon Unique Database Near Unique Neuroweb System Jammer
+Heavier iridium alloys increase the battlesuit’s survivability. Increase Battlesuit Toughness to 70, Armor to 12. This can only be taken for the Crisis Suit.
 
-_Source: RT Fear and Loathing 1.5.2, p. 83 (fan)_
+_Source: RT Fear and Loathing 1.5.2, p. 82 (fan) (described under “Iridium Armor”)_
 
 ## Iron Halo
 
@@ -3949,7 +3949,7 @@ _Source: DH1 The Inquisitor's Handbook, p. 107 (described under “Medicae (Feud
 
 ### Description
 
-This term covers a wide variety of extruded gelatine similar to dental paste, usually bright red or some other strong colour and sticky enough to adhere to most surfaces. Once applied and activated by an electric spark, it rapidly burns through bulkhead plating without the need for oxygen. Ideal for opening up a spacecraft from the outside or working in areas where air has escaped, most repair crews carry several tubes in their kits. A tube of melta gel can cover five metres in a thin line, or a surface area of one metre square. Along this line or area it deals Damage as a melta bomb over the course of about a minute as it burns through whatever it is applied to before becoming inert. 1kg
+This term covers a wide variety of extruded gelatine similar to dental paste, usually bright red or some other strong colour and sticky enough to adhere to most surfaces. Once applied and activated by an electric spark, it rapidly burns through bulkhead plating without the need for oxygen. Ideal for opening up a spacecraft from the outside or working in areas where air has escaped, most repair crews carry several tubes in their kits. A tube of melta gel can cover five metres in a thin line, or a surface area of one metre square. Along this line or area it deals Damage as a melta bomb over the course of about a minute as it burns through whatever it is applied to before becoming inert.
 
 _Source: DH1 The Inquisitor's Handbook, p. 166_
 
@@ -3995,7 +3995,7 @@ _Source: DW Rites of Battle, p. 138_
 
 #### Black Crusade
 
-Perhaps the most powerful portable explosive in existence, melta-bombs use mango-adhesives to adhere to metallic surfaces where they detonate with a lethal shaped charge of intense heat, similar in effect to a melta weapon. They are ideal for destroying bulkheads, vehicle hulls, and other heavily armoured targets. The common Imperial variety is roughly domed in shape but heavy and unwieldy. Handles on the casing instead allow the user to heft the bomb and slap it into place against the target surface but are impractical to throw (especially should the explosive side be facing the
+Perhaps the most powerful portable explosive in existence, melta-bombs use mango-adhesives to adhere to metallic surfaces where they detonate with a lethal shaped charge of intense heat, similar in effect to a melta weapon. They are ideal for destroying bulkheads, vehicle hulls, and other heavily armoured targets. The common Imperial variety is roughly domed in shape but heavy and unwieldy. Handles on the casing instead allow the user to heft the bomb and slap it into place against the target surface but are impractical to throw (especially should the explosive side be facing the user when it detonates). A melta-bomb explodes with 6d10 E Damage, Penetration 12 with a range of two meters. Any survivors must take an Agility Test or catch on fire.
 
 _Source: BC Core Rulebook, p. 188_
 
@@ -4427,9 +4427,9 @@ _Source: RT Fear and Loathing 1.5.2, p. 94 (fan)_
 
 ### Description
 
-Very Rare Resurrection Orb Extremely Rare Phase Shifter Extremely Rare Sempiternal Weave Very Rare Aetheroscope Rare Null Field Generator Extremely Rare Mindshackle Scarabs Near Unique Flensing Scarabs Near Unique Catacomb Command Unique Barge
+The Phylactery is a small tube, containing the most powerful repair nanoscarabs available. The bearer of a phylactery may use it with a Ready Action, releasing the nanoscarabs to swarm over his body, knitting tears in the living metal and bolstering the Necron’s own self-repair abilities. For 1d10+5 rounds, the Necron increases its Unnatural Toughness Trait by one step and automatically passes Toughness Tests for Regeneration.
 
-_Source: RT Fear and Loathing 1.5.2, p. 96 (fan)_
+_Source: RT Fear and Loathing 1.5.2, p. 94 (fan) (described under “Phylactery”)_
 
 ## Pict Fly
 
@@ -4927,15 +4927,11 @@ _Source: BC Tome of Excess, p. 41_
 
 ### Description
 
-Farseers often embellish their equipment with defensive runes that interfere with the psychic powers of their foes, and thus protect the Farseer from harm. On the field of battle, these baleful runes cast their gaze upon the Farseer’s foes, cursing these adversaries with ill fortune. Enemy psykers within the psyker’s Perception Characteristic in metres add +10 to all rolls they make on both Table 6–3: [Psychic Phenomena](../psychic-rules/psychic-phenomena.md) and
+Farseers often embellish their equipment with defensive runes that interfere with the psychic powers of their foes, and thus protect the Farseer from harm. On the field of battle, these baleful runes cast their gaze upon the Farseer’s foes, cursing these adversaries with ill fortune. Enemy psykers within the psyker’s Perception Characteristic in metres add +10 to all rolls they make on both Table 6–3: [Psychic Phenomena](../psychic-rules/psychic-phenomena.md) and Table 6–4: [Perils of the Warp](../psychic-rules/psychic-phenomena.md) (see pages 160-161 of the ROGUE TRADER Core Rulebook).
 
 _Source: RT The Navis Primer, p. 125_
 
-#### Rogue Trader – Eldar Character Guide (fan)
-
-Farseers often embellish their equipment with defensive runes that interfere with the psychic powers of their foes, and thus protect the Farseer from harm. On the field of battle, these baleful runes cast their gaze upon the Farseer’s foes, cursing these adversaries with ill fortune. Enemy psykers within the psyker’s Perception Characteristic in metres add +10 to all rolls they make on both Table 6–3: [Psychic Phenomena](../psychic-rules/psychic-phenomena.md) and Table 6–4: [Perils of the Warp](../psychic-rules/psychic-phenomena.md) (see pages 160-161 of the Rogue Trader Core Rulebook).
-
-_Source: RT Eldar Character Guide, p. 52 (fan)_
+Same text in: RT Eldar Character Guide p. 52 (fan).
 
 #### Rogue Trader – Fear and Loathing 1.5.2 (fan)
 
@@ -4953,15 +4949,11 @@ _Source: RT Fear and Loathing 1.5.2, p. 90 (fan)_
 
 ### Description
 
-Farseers carry countless trinkets, esoteric devices, and runes to assist in their divinations and panoply of other rituals and powers. Runes of witnessing are designed to help lead the Farseer to the destinies he chooses, without becoming lost in the ineffable web of fate. Once per Round, a character with Runes of Witnessing may choose to reduce—or increase—the result of a roll that he has made on either Table 6–3: [Psychic Phenomena](../psychic-rules/psychic-phenomena.md) and
+Farseers carry countless trinkets, esoteric devices, and runes to assist in their divinations and panoply of other rituals and powers. Runes of witnessing are designed to help lead the Farseer to the destinies he chooses, without becoming lost in the ineffable web of fate. Once per Round, a character with Runes of Witnessing may choose to reduce—or increase—the result of a roll that he has made on either Table 6–3: [Psychic Phenomena](../psychic-rules/psychic-phenomena.md) and Table 6–4: [Perils of the Warp](../psychic-rules/psychic-phenomena.md) (see pages 160-161 of the ROGUE TRADER Core Rulebook) by a number equal to his Perception Bonus.
 
 _Source: RT The Navis Primer, p. 125_
 
-#### Rogue Trader – Eldar Character Guide (fan)
-
-Farseers carry countless trinkets, esoteric devices, and runes to assist in their divinations and panoply of other rituals and powers. Runes of witnessing are designed to help lead the Farseer to the destinies he chooses, without becoming lost in the ineffable web of fate. Once per Round, a character with Runes of Witnessing may choose to reduce—or increase—the result of a roll that he has made on either Table 6–3: [Psychic Phenomena](../psychic-rules/psychic-phenomena.md) and Table 6–4: [Perils of the Warp](../psychic-rules/psychic-phenomena.md) (see pages 160-161 of the Rogue Trader Core Rulebook) by a number equal to his Perception Bonus.
-
-_Source: RT Eldar Character Guide, p. 53 (fan)_
+Same text in: RT Eldar Character Guide p. 53 (fan).
 
 #### Rogue Trader – Fear and Loathing 1.5.2 (fan)
 
@@ -4989,7 +4981,7 @@ _Source: RT Faith and Coin, p. 101_
 
 ### Description
 
-This ritual combines the baptism and blessing of a melee weapon of Good or better quality craftsmanship with an extended series of prayers and similar rites. The result is a weapon or ammunition capable of harming daemons and denizens of the warp. Thus, the damage caused by these weapons is considered “Holy”, and has certain effects on some Daemonic and warp entities (as will be noted in their description). With ranged weapons, one doesn’t sanctify the weapon itself, but the ammunition it uses. This can be done for Bolt Weapons, Flamers, and Solid Projectile Weapons. The result is the same as for a Sanctified Melee Weapon. Each performance of this service sanctifies a single reload worth of ammunition. This process can only be accomplished by high-ranking members of the Ecclesiarchy (a Rank 6 or higher Cleric). Material Cost Availability Difficulty
+This ritual combines the baptism and blessing of a melee weapon of Good or better quality craftsmanship with an extended series of prayers and similar rites. The result is a weapon or ammunition capable of harming daemons and denizens of the warp. Thus, the damage caused by these weapons is considered “Holy”, and has certain effects on some Daemonic and warp entities (as will be noted in their description). With ranged weapons, one doesn’t sanctify the weapon itself, but the ammunition it uses. This can be done for Bolt Weapons, Flamers, and Solid Projectile Weapons. The result is the same as for a Sanctified Melee Weapon. Each performance of this service sanctifies a single reload worth of ammunition. This process can only be accomplished by high-ranking members of the Ecclesiarchy (a Rank 6 or higher Cleric).
 
 _Source: DH1 Blood of Martyrs, p. 127_
 
@@ -5003,9 +4995,9 @@ _Source: DH1 Blood of Martyrs, p. 127_
 
 ### Description
 
-Special Helm of the Nameless Special Warrior Mark of the Special Omnissiah
+An ion shield repaired an improved by a Jokaero Weaponsmith, the Sanctuary Ion Augment provides a PR20 field, which does not overload under normal conditions, to any side of the knight NOT covered by the Knight’s normal Ion Field. This field cannot be used against attacks in melee, and cannot be equipped to a Knight Lancer.
 
-_Source: RT The Fringe is Yours, p. 103 (fan)_
+_Source: RT The Fringe is Yours, p. 103 (fan) (described under “Sanctuary (Relic)”)_
 
 ## Sandbags
 
@@ -5216,9 +5208,9 @@ _Source: RT The Soul Reaver, p. 116_
 
 ### Description
 
-Wargear - - - - - - -
+An opalescent gem that shifts endlessly between dawn and dusk, a Shadowseer may focus upon it to gaze upon the innermost secrets of all close by. The bearer adds twice their Psy Rating to the range of Psychic Powers they may cast. This relic may only be selected by a Shadowseer of the Light Saedath.
 
-_Source: RT The Fringe is Yours, p. 135 (fan)_
+_Source: RT The Fringe is Yours, p. 136 (fan) (described under “Shadow Stone”)_
 
 ## Shield Generator
 
@@ -5244,9 +5236,9 @@ _Source: RT Fear and Loathing 1.5.2, p. 82 (fan)_
 
 ### Description
 
-Extremely Rare Shield Generator Extremely Rare Skyriver Interface Unit Near Unique Spectre Data Jammer Near Unique Stimulant Injector Extremely Rare Vectorer Retrothrusters Very Rare
+Gain a Shielded Missile Drone. This uses a normal Missile Drone profile, except its TB is 20, and it gains a PR50 shield generator (Overload 1-5) that protects itself and its suit. Its BS does NOT benefit from Drone Controller. This can only be taken for the Riptide. The drone cannot be used outside the Riptide.
 
-_Source: RT Fear and Loathing 1.5.2, p. 83 (fan)_
+_Source: RT Fear and Loathing 1.5.2, p. 82 (fan) (described under “Shielded Missile Drone”)_
 
 ## Shifting Fabric
 
@@ -5293,7 +5285,7 @@ _Source: RT Faith and Coin, p. 101_
 
 ### Description
 
-This rare and special trinket emits the piecing wails of its entrapped souls, such that the wearer is completely absorbed with the emotional waves crashing upon his psyche and ignores even his own injuries. As the Heretic slays new victims, it builds to a cacophonic crescendo that he can unleash as a devastating psychosonic blast. A Heretic with a Shrieking Soul ignores the effects of Fatigue, Stunning, and all [Critical Damage](../rules/critical-damage.md) except for those that cause death, limb loss, or blindness. Though he still takes Damage from being on Fire, he can ignore all other penalties it would impose. Each time the Heretic kills an opponent, the gem consumes the victim’s soul (should he have one) to a maximum containment of six. The consumed soul-energy can be released once per session in a Full Action, creating a psychic attack with a radius equal to 1d10 metres for each soul. All those not dedicated to Slaanesh within the shockwave must pass a Hard (–20) Willpower Test or become Stunned for 1d5 Rounds and suffer 1d10 permanent Willpower Damage. Only a Heretic with the Mark of Slaanesh can use a Shrieking Soul.
+This rare and special trinket emits the piecing wails of its entrapped souls, such that the wearer is completely absorbed with the emotional waves crashing upon his psyche and ignores even his own injuries. As the Heretic slays new victims, it builds to a cacophonic crescendo that he can unleash as a devastating psychosonic blast. A Heretic with a Shrieking Soul ignores the effects of Fatigue, Stunning, and all Critical Damage except for those that cause death, limb loss, or blindness. Though he still takes Damage from being on Fire, he can ignore all other penalties it would impose. Each time the Heretic kills an opponent, the gem consumes the victim’s soul (should he have one) to a maximum containment of six. The consumed soul-energy can be released once per session in a Full Action, creating a psychic attack with a radius equal to 1d10 metres for each soul. All those not dedicated to Slaanesh within the shockwave must pass a Hard (–20) Willpower Test or become Stunned for 1d5 Rounds and suffer 1d10 permanent Willpower Damage. Only a Heretic with the Mark of Slaanesh can use a Shrieking Soul.
 
 _Source: BC Tome of Excess, p. 41_
 
@@ -5714,9 +5706,9 @@ _Source: DW First Founding, p. 104 (described under “Standard of Fortitude (Da
 
 ### Description
 
-Armor - - - - - - - The Laughing God’s Eye Wargear - - - - - - -
+Woven with strands of liquid silver, this holo-suit engulfs the user in a cloud of refracted starlight, magnifying as the bearer moves, to become a blazing corona. This mimics the heavenly star chucked by Cegorach that smote a treacherous assistant of the forge god Vaul. Enemies targeting the bearer with attacks cannot reroll failed Weapon Skill tests, failed Ballistic Skill tests, or Damage rolls. Once per encounter, as a Free Action, the bearer can enact the Flight of Aelos, granting themselves a PR60 Defensive Field, which does not overload under normal conditions, until the start of the bearer’s next round.
 
-_Source: RT The Fringe is Yours, p. 135 (fan)_
+_Source: RT The Fringe is Yours, p. 135 (fan) (described under “Starmist Raiment”)_
 
 ## Stasis Cage
 
@@ -5726,7 +5718,7 @@ _Source: RT The Fringe is Yours, p. 135 (fan)_
 
 ### Description
 
-The Stasis Cage is a fast and portable method of holding xenos creatures for further study. Consecrated for use during one of the many Askellian Purgation Wars against a now-forgotten alien race, many still exist for use by Inquisitors of the Ordo Xenos, elite bounty hunters, and Faceless Trade hunters. A Stasis Cage generates a field large enough to hold anything with a Size trait of 7 or lower that does not possess the Incorporeal trait for five hours (if using the battery pack), or indefinitely if
+The Stasis Cage is a fast and portable method of holding xenos creatures for further study. Consecrated for use during one of the many Askellian Purgation Wars against a now-forgotten alien race, many still exist for use by Inquisitors of the Ordo Xenos, elite bounty hunters, and Faceless Trade hunters. A Stasis Cage generates a field large enough to hold anything with a Size trait of 7 or lower that does not possess the Incorporeal trait for five hours (if using the battery pack), or indefinitely if connected to a power source. A creature inside cannot take any actions, and characters outside cannot attack or interact with anything inside. The cage itself is compact and unfurls into a flat circular plate three metres across. It activates via a small remote mechanism; once active, it can hover with its captive two metres above ground and can be pushed or towed as desired.
 
 _Source: DH2 Enemies Without, p. 46_
 
@@ -5867,7 +5859,7 @@ _Source: DW Honour the Chapter, p. 134 (described under “Sulla’s Unkindness 
 
 ### Description
 
-Developed by Forge Master Greyweaver and used by the Deathwatch in the Jericho Reach, the Suppression Stabiliser is used on rapid fire bolt weapons to reduce muzzle climb and make tighter shot groupings. A Suppression Stabiliser is a weapon upgrade that can be used with Boltguns and Heavy Bolters. When determining hit locations for semi and full auto bursts using
+Developed by Forge Master Greyweaver and used by the Deathwatch in the Jericho Reach, the Suppression Stabiliser is used on rapid fire bolt weapons to reduce muzzle climb and make tighter shot groupings. A Suppression Stabiliser is a weapon upgrade that can be used with Boltguns and Heavy Bolters. When determining hit locations for semi and full auto bursts using Table 8-2: Multiple Hits (see Deathwatch page 239) the Battle-Brother may choose to have a location struck twice before moving on to the next location.
 
 _Source: DW First Founding, p. 104 (described under “Suppression Stabiliser (Deathwatch)”)_
 
@@ -5926,13 +5918,7 @@ _Source: DH1 The Inquisitor's Handbook, p. 105 (described under “Syckle Oil, T
 
 ### Description
 
-Though there are countless variants on the concept of the portable structure scattered across the yawning width of the Koronus Expanse, the Synford-pattern Rapid Deployment Shelter is particularly renowned for its rugged durability. These devices of rockrete and plasteel, which range in size from a metre across to much larger constructions, allow unaugmented humans to survive some of the worst weather, rad-storms, and even small-scale bombardments that the Koronus Expanse can throw at them. They are popular amongst Rogue Traders as both short-term bases of operations in hostile environments and as cramped housing for colonists on planets with regular rad-storms or other predictable hazards. The Synford-pattern Rapid Deployment Shelter, in its compact form, appears to be a plank roughly a metre thick and several metres long and wide. Once activated, however, it begins to unfold, internal servo-motors cranking it into a rough shape, usually rectangular. While the solid rockrete slabs provide a good deal of the protection this device offers, it also features a number of other, more potent defences. Thrice-blessed rad-scrubbers built into the walls hiss and whir in the secret cant of the Omnissiah, granting his august protection from the most ravaging effects of wide-spread regional radiation and cleansing this taint from those inside the shelter. The slabs of rockrete are also veined by sacred technology that allows the shelter to generate its own defensively charged zone for a few brief moments at a time in response to the rage of storms or artillery. Of course, the machine spirits that govern this protection are often fickle, and respond best to the Priests of Mars themselves. A Synford-pattern Rapid Deployment Shelter can go from flattened to assembled in the span of a half-hour, if activated and left to its own devices. Alternately, an Explorer can make a Challenging (+0) [Tech-Use](../skills/tech-use-skill.md) Test to guide it through this process, in which case the assembly time is reduced by five minutes, plus five minutes per Degree of Success on the Test. Once activated and assembled, the shelter provides a haven against extremes of atmosphere, temperature, and radiation and grants 15 APs of Cover against attacks made from outside to anyone within its shielding walls. Once per encounter, an Explorer inside can make a Challenging (+0) Tech-Use Test to increase these APs of cover to 30 for 1d5 Rounds. It can operate for 1d10 months without power replenishment. THE COLONIAL ENDEAVOUR
-
-- COLONIAL STRUCTURE
-- REPRESENTATIVES
-- COLONY UPGRADES
-- CALAMITY AND FORTUNE
-- OUTSOURCING OBJECTIVES
+Though there are countless variants on the concept of the portable structure scattered across the yawning width of the Koronus Expanse, the Synford-pattern Rapid Deployment Shelter is particularly renowned for its rugged durability. These devices of rockrete and plasteel, which range in size from a metre across to much larger constructions, allow unaugmented humans to survive some of the worst weather, rad-storms, and even small-scale bombardments that the Koronus Expanse can throw at them. They are popular amongst Rogue Traders as both short-term bases of operations in hostile environments and as cramped housing for colonists on planets with regular rad-storms or other predictable hazards. The Synford-pattern Rapid Deployment Shelter, in its compact form, appears to be a plank roughly a metre thick and several metres long and wide. Once activated, however, it begins to unfold, internal servo-motors cranking it into a rough shape, usually rectangular. While the solid rockrete slabs provide a good deal of the protection this device offers, it also features a number of other, more potent defences. Thrice-blessed rad-scrubbers built into the walls hiss and whir in the secret cant of the Omnissiah, granting his august protection from the most ravaging effects of wide-spread regional radiation and cleansing this taint from those inside the shelter. The slabs of rockrete are also veined by sacred technology that allows the shelter to generate its own defensively charged zone for a few brief moments at a time in response to the rage of storms or artillery. Of course, the machine spirits that govern this protection are often fickle, and respond best to the Priests of Mars themselves. A Synford-pattern Rapid Deployment Shelter can go from flattened to assembled in the span of a half-hour, if activated and left to its own devices. Alternately, an Explorer can make a Challenging (+0) [Tech-Use](../skills/tech-use-skill.md) Test to guide it through this process, in which case the assembly time is reduced by five minutes, plus five minutes per Degree of Success on the Test. Once activated and assembled, the shelter provides a haven against extremes of atmosphere, temperature, and radiation and grants 15 APs of Cover against attacks made from outside to anyone within its shielding walls. Once per encounter, an Explorer inside can make a Challenging (+0) Tech-Use Test to increase these APs of cover to 30 for 1d5 Rounds. It can operate for 1d10 months without power replenishment.
 
 _Source: RT Stars of Inequity, p. 97_
 
@@ -6090,9 +6076,9 @@ _Source: RT Faith and Coin, p. 107_
 
 ### Description
 
-Wargear - - - - - - -
+The Tale of the Six Spirits describes how Cegorach drove away the malign ghosts of the warp, by twisting his features into that which each feared most. This Ghoulmask mirrors that, its psychocircuitry assessing the empyric composition of hostile psychic manifestations and banishing them. The Ghoulmask grants the bearer the Fear (4) trait, which may only be resisted by those with the From Beyond trait. When the bearer is the target of, or subject to, the effects of a psychic power, daemonic power, or other warp-based power, he may make a Challenging (+10) Willpower test. If this test is successful, the bearer is unaffected by the power. The effects of this talent also apply to powers that cause damage indirectly, such as psychic blasts, but not if the power causes a mundane effect, such as telekinesis launching a rock (sorry, Jeff, it’s still cool though), or others will be affected as part of the attack. This relic may only be selected by a Harlequin of the Dark Saedath.
 
-_Source: RT The Fringe is Yours, p. 135 (fan)_
+_Source: RT The Fringe is Yours, p. 136 (fan) (described under “the Ghoulmask”)_
 
 ## The Glorious Standard
 
@@ -6361,7 +6347,7 @@ _Source: DH1 The Radical's Handbook, p. 159_
 
 ### Description
 
-When a Cryptek drives the tip of his Tremorstave into the ground, a wave of energy is released, travelling in a straight line directly towards his intended target, splitting the very ground open and sending shards of stone and sprays of dirt blasting out
+When a Cryptek drives the tip of his Tremorstave into the ground, a wave of energy is released, travelling in a straight line directly towards his intended target, splitting the very ground open and sending shards of stone and sprays of dirt blasting out with deadly velocity. The fissure created by the Tremorstave is approximately one metre wide; all characters standing within two metres of the fissure who fail to Dodge are hit by the invisible energy wave for 2d10 Impact Damage with the [Concussive](../qualities/concussive-quality.md) Quality, ignoring Armour. When the wave reaches its target point within 50 metres of the Cryptek, it explodes with fantastic force, inflicting 4d10 Impact Damage with the [Concussive](../qualities/concussive-quality.md) Quality to all characters with 5 metres and leaving an impressive crater. The effects of a Tremorstave may vary based on the terrain, at the GM’s discretion.
 
 _Source: RT Fear and Loathing 1.5.2, p. 98 (fan)_
 
@@ -6700,7 +6686,7 @@ _Source: BC Tome of Fate, p. 43_
 
 ### Description
 
-Looking much like its moniker, Vox Bugs are self-motive devices, the size of a thumb, able to scuttle to their target and hide themselves amongst their clothing or possessions. The cortical material from the ubiquitous roach forms the basis for its rather limited awareness, allowing them to take one simple sentence of instruction, such as “hide in the gear of the man across the table” or “climb onto the corner of the next room.” They can also be placed in “inert mode,” where their tiny claws will simply affix themselves to an item or object. They will faithfully transmit sounds from their location to any vox-caster or micro-bead tuned to the appropriate frequency. Their range, however, is poor, only able to broadcast
+Looking much like its moniker, Vox Bugs are self-motive devices, the size of a thumb, able to scuttle to their target and hide themselves amongst their clothing or possessions. The cortical material from the ubiquitous roach forms the basis for its rather limited awareness, allowing them to take one simple sentence of instruction, such as “hide in the gear of the man across the table” or “climb onto the corner of the next room.” They can also be placed in “inert mode,” where their tiny claws will simply affix themselves to an item or object. They will faithfully transmit sounds from their location to any vox-caster or micro-bead tuned to the appropriate frequency. Their range, however, is poor, only able to broadcast out to 1 kilometre. For any situation requiring it, consider it to have an Agility of 40 and the [Concealment](../skills/concealment-skill.md) skill.
 
 _Source: DH1 The Radical's Handbook, p. 159_
 
@@ -6786,7 +6772,7 @@ _Source: RT Eldar Character Guide, p. 53 (fan)_
 
 ### Description
 
-Rogue Traders are known for the extreme nature of their lives, from risky smuggling runs to facing down alien warfleets to closed-room deals for the fate of entire star systems, but even they would cringe from using these archeotech mechanisms. Warp Jump Packs come under a variety of names and in a multitude of shapes, but are usually worn as a backpack under heavy clothing or a cloak. No sane person would deliberately use one unless it was an emergency of the direst sort, for these packs allow the user to make short teleports (usually no more than several hundred meters) through the Warp, unprotected
+Rogue Traders are known for the extreme nature of their lives, from risky smuggling runs to facing down alien warfleets to closed-room deals for the fate of entire star systems, but even they would cringe from using these archeotech mechanisms. Warp Jump Packs come under a variety of names and in a multitude of shapes, but are usually worn as a backpack under heavy clothing or a cloak. No sane person would deliberately use one unless it was an emergency of the direst sort, for these packs allow the user to make short teleports (usually no more than several hundred meters) through the Warp, unprotected by a Gellar Field or other warding device. Even these short-range jumps though the warp are incredibly risky, and often those teleported are never heard from again, or appear far away from their target spot. Far worse fates await those who are attacked by the unholy creatures that reside in that unreal dimension. Despite these perils they are highly soughtafter, and there are always those with more thrones than sense ready to buy one. Teleportation Packs allow the user to make a Movement of up to 4d10 meters—the wearer will always emerge on solid footing and in a suitable empty space. If three of the four dice come up with the same number (e.g. three threes), then the user does not re-emerge for 1d5 Rounds and gains 1 Corruption point from exposure to strange energies. If all four dice come up as the same number, then the user suffers 1d5 Insanity Points as well.
 
 _Source: RT Into the Storm, p. 141 (described under “Teleportation Pack”)_
 

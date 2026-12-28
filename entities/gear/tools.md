@@ -3,7 +3,7 @@ title: "Tools"
 slug: gear/tools
 type: gear-category
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [gear, tools] 
 sources:
@@ -29,6 +29,7 @@ sources:
   - "rt/rt-errata-v-1-4-hq p4"
   - "dh2/dh2-dark-heresy-2nd-ed-faq-v12 p3"
   - "dh2/dh2-dark-heresy-2nd-ed-faq-v12 p12"
+  - "bc/bc-errata-english-cs3-hq p3"
 ---
 
 # Tools
@@ -91,6 +92,7 @@ sources:
 | [Disguise Kit](#disguise-kit) | DH2, RT, BC |
 | [Dreamjuice](#dreamjuice) | DH1 |
 | [Drop Canister](#drop-canister) | OW |
+| [Eclipse Pulsator](#eclipse-pulsator) | BC |
 | [Eikon](#eikon) | DH1 |
 | [Eldar Grav-platform](#eldar-grav-platform) | RT |
 | [Elseways Charts](#elseways-charts) | RT |
@@ -278,7 +280,7 @@ _Source: DH1 The Inquisitor's Handbook, p. 153 (described under “Aerial Pinion
 
 ### Description
 
-Using the forbidden artifice of Stryxis-tech adapted for human use, the lenses of aetherscrye goggles do not show the light of reality, but rather the hellish illumination of the warp, filtered by arcane devices within the housing of the lens so that this light does little harm to those who look upon it. Aetherscrye goggles can be used to look upon the warp and see the souls within the observer’s vicinity, allowing them to be targeted even when conventional means of location might otherwise fail. A character using aetherscrye goggles suffers no penalties for darkness, smoke or other mundane obstructions, and can perceive living creatures and warp entities through solid objects. In addition, a character can attempt [Psyniscience](../skills/psyniscience-skill.md) Tests as if it was an untrained basic skill, or gains a +10 bonus to any Psyniscience Tests if they are trained in the skill. However, any character who rolls a double (33, 44, 55, etc) on any test made to spot someone through the lens gains an Insanity Point from the foul radiance of the Immaterium. If the wearer views a creature with the
+Using the forbidden artifice of Stryxis-tech adapted for human use, the lenses of aetherscrye goggles do not show the light of reality, but rather the hellish illumination of the warp, filtered by arcane devices within the housing of the lens so that this light does little harm to those who look upon it. Aetherscrye goggles can be used to look upon the warp and see the souls within the observer’s vicinity, allowing them to be targeted even when conventional means of location might otherwise fail. A character using aetherscrye goggles suffers no penalties for darkness, smoke or other mundane obstructions, and can perceive living creatures and warp entities through solid objects. In addition, a character can attempt [Psyniscience](../skills/psyniscience-skill.md) Tests as if it was an untrained basic skill, or gains a +10 bonus to any Psyniscience Tests if they are trained in the skill. However, any character who rolls a double (33, 44, 55, etc) on any test made to spot someone through the lens gains an Insanity Point from the foul radiance of the Immaterium. If the wearer views a creature with the Daemonic Trait, however, he sees some measure of their true, terrifying form, and automatically gains 1d10 Insanity and 1d5 Corruption Points (this penalty only applies the first time he sees a particular creature). This item can only be obtained at [Good Craftsmanship](../qualities/craftsmanship.md), as each must be hand-built and is a work of art.
 
 _Source: RT Hostile Acquisitions, p. 65_
 
@@ -467,11 +469,7 @@ These devices are used to detect energy emissions, motion and biological life si
 
 _Source: DH1 Core Rulebook, p. 151_
 
-#### Rogue Trader
-
-These devices are used to detect energy emissions, motion, and biological life signs. A character using an auspex gains
-
-_Source: RT Core Rulebook, p. 144_
+Same text in: RT Core Rulebook p. 144.
 
 #### Black Crusade
 
@@ -651,7 +649,7 @@ _Source: DW Rites of Battle, p. 147_
 
 ### Description
 
-The prayers and blessing of those of true faith in the God-Emperor of Mankind, coupled with the ancient lore of Ecclesiastical alchemistry, is able to turn mere mundane bullets and blades into weapons that are capable of harming the foul denizens of the warp and other such unnatural horrors. The sole effect of these upgrades is to make the Damage caused by the weapon in question counted as “Holy”, which has certain effects on some Daemonic and warp creatures (as will be noted in their description). Obtaining such items is only possible through the Holy Ordos or high-ranking members of the Ecclesiarchy, and the cost and rarity shown reflects this. Blessed Ammunition is used with: Bolt Weapons, Flamers, and Solid Projectile Weapons. Sanctified Weapon
+The prayers and blessing of those of true faith in the God-Emperor of Mankind, coupled with the ancient lore of Ecclesiastical alchemistry, is able to turn mere mundane bullets and blades into weapons that are capable of harming the foul denizens of the warp and other such unnatural horrors. The sole effect of these upgrades is to make the Damage caused by the weapon in question counted as “Holy”, which has certain effects on some Daemonic and warp creatures (as will be noted in their description). Obtaining such items is only possible through the Holy Ordos or high-ranking members of the Ecclesiarchy, and the cost and rarity shown reflects this. Blessed Ammunition is used with: Bolt Weapons, Flamers, and Solid Projectile Weapons.
 
 _Source: DH1 The Inquisitor's Handbook, p. 191 (described under “Blessed Ammunition and Sanctified Weapons”)_
 
@@ -1190,6 +1188,28 @@ A drop canister is a device that can hold a single heavy weapon, along with bipo
 
 _Source: OW Hammer of the Emperor, p. 126_
 
+## Eclipse Pulsator
+
+| Source | Page | Authority | Wt | Availability |
+|---|---|---|---|---|
+| BC Core Rulebook | 187 | official | 3 kg | Very Rare |
+
+### Description
+
+These archeotech devices are a common find for scavengers picking through the ancient ruins on Kurse. Members of the Dark Mechanicus have spent decades puzzling over these relics and have yet to unlock their secrets. The smooth metal device slowly builds up a charge until it can be felt vibrating and humming with energy. When triggered, the device emanates a pulse of energy that negates any force fields, psychic protections, or other unnatural defences within 10 metres of the device for 1d5 rounds. Once used, the device requires a day to recharge before it can be used again.
+
+_Source: BC Core Rulebook, p. 186_
+
+<!-- errata -->
+
+### Errata and FAQ
+
+Table 5–16: Tools (page 186): The Table should include the entry “Eclipse Pulsator” with Weight of 3 kg and Availability of Very Rare.
+
+_Source: BC Errata, p. 3_
+
+<!-- /errata -->
+
 ## Eikon
 
 | Source | Page | Authority | Wt | Cost | Availability |
@@ -1617,7 +1637,7 @@ _Source: DH1 The Radical's Handbook, p. 193_
 
 ### Description
 
-Commonly given to Brontian Longknives inducted into the service of the Scholariate at Arms, this drug is a long-term mind-altering substance which inures soldiers to some of the horrors they might encounter while acting for the Holy Ordos. Typically given as an injection, it is also available in tablets although taking the drug orally reduces its duration by half. Users of Imperium’s Fervour gain a measure of resistance to Fear and Insanity at the cost of their memories. While under its effects all Fear Tests are reduced by one degree of severity. Insanity points gained under the influence of the drug are reduced by 2 (to a minimum of 1). Perception Tests while using the drug have a –10 penalty, and users are prone to acts
+Commonly given to Brontian Longknives inducted into the service of the Scholariate at Arms, this drug is a long-term mind-altering substance which inures soldiers to some of the horrors they might encounter while acting for the Holy Ordos. Typically given as an injection, it is also available in tablets although taking the drug orally reduces its duration by half. Users of Imperium’s Fervour gain a measure of resistance to Fear and Insanity at the cost of their memories. While under its effects all Fear Tests are reduced by one degree of severity. Insanity points gained under the influence of the drug are reduced by 2 (to a minimum of 1). Perception Tests while using the drug have a –10 penalty, and users are prone to acts of insane courage and have little instinct for self-preservation. After the effects wear off, memories of any events that took place while drugged become hazy. It requires a Hard (–20) Intelligence Test to recall anything that took place while under the effects of the drug, increasing to Very Hard after a month. Each dose of the drug lasts for 24 hours and troopers seconded to the Inquisition’s service are typically drugged with Imperium’s Fervour before any missions.
 
 _Source: DH1 Daemon Hunter, p. 75_
 
@@ -2849,7 +2869,7 @@ _Source: DH2 Enemies Beyond, p. 45_
 
 ### Description
 
-The prayers and blessing of those of true faith in the God-Emperor of Mankind, coupled with the ancient lore of Ecclesiastical alchemistry, is able to turn mere mundane bullets and blades into weapons that are capable of harming the foul denizens of the warp and other such unnatural horrors. The sole effect of these upgrades is to make the Damage caused by the weapon in question counted as “Holy”, which has certain effects on some Daemonic and warp creatures (as will be noted in their description). Obtaining such items is only possible through the Holy Ordos or high-ranking members of the Ecclesiarchy, and the cost and rarity shown reflects this. Blessed Ammunition is used with: Bolt Weapons, Flamers, and Solid Projectile Weapons. Sanctified Weapon
+The prayers and blessing of those of true faith in the God-Emperor of Mankind, coupled with the ancient lore of Ecclesiastical alchemistry, is able to turn mere mundane bullets and blades into weapons that are capable of harming the foul denizens of the warp and other such unnatural horrors. The sole effect of these upgrades is to make the Damage caused by the weapon in question counted as “Holy”, which has certain effects on some Daemonic and warp creatures (as will be noted in their description). Obtaining such items is only possible through the Holy Ordos or high-ranking members of the Ecclesiarchy, and the cost and rarity shown reflects this. Blessed Ammunition is used with: Bolt Weapons, Flamers, and Solid Projectile Weapons.
 
 _Source: DH1 The Inquisitor's Handbook, p. 191 (described under “Blessed Ammunition and Sanctified Weapons”)_
 
@@ -3298,7 +3318,7 @@ _Source: DH1 Daemon Hunter, p. 77_
 
 #### Dark Heresy (2nd ed.)
 
-Unguents of Warding grant the bearer robust protection against Warp entities and psychic attacks, but take considerable time and skill to apply. Effect: Working the unguents onto armour takes roughly one hour, and empties one container for each hit location treated. As part of the process, careful rituals must also be performed to inscribe runes and litanies into the armour. This
+Unguents of Warding grant the bearer robust protection against Warp entities and psychic attacks, but take considerable time and skill to apply. Effect: Working the unguents onto armour takes roughly one hour, and empties one container for each hit location treated. As part of the process, careful rituals must also be performed to inscribe runes and litanies into the armour. This requires a Hard (–20) [Scholastic Lore](../skills/scholastic-lore-skill.md) (Occult) or [Forbidden Lore](../skills/forbidden-lore-skill.md) (Imperial Creed) test for each location; failure means the unguents must be cleaned off that location and the ritual started again. For each hit location treated with Unguents of Warding, the armour grants its wearer a +5 bonus to tests to resist Fear caused by characters with the Daemonic trait and to resist psychic powers. The effects of the unguents last for one month (or less due to wear and tear or contamination, at the GM’s discretion). Used With: Any armour.
 
 _Source: DH2 Enemies Beyond, p. 46_
 

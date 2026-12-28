@@ -989,7 +989,7 @@ _Source: OW Hammer of the Emperor, p. 127_
 
 ### Description
 
-These relatively crude cybernetic systems are obviously artificial and might include arrays of intramuscular hypodermics or flesh-wielded drug tubes linked to bulky chem-canisters sutured to the user’s back. These rigs may contain ten doses of up to four separate substances at once (most commonly Frenzon, Slaught, Stimm and De-Tox).,Injecting one of these is a Half Action and the effects are instant. Depending on the nature of the rig, it may be triggered either by manual control or by remote control by some other individual (particularly if the user is a slave fighter). As well as the normal dangers of excessive drug use and the drugs themselves, if the user suffers a Critical Hit, there is a chance that the injector malfunctions and poisons him. The character must succeed on a Toughness Test or the injector deals 2d10 points of Damage, ignoring Armour Points. Injector Rig
+These relatively crude cybernetic systems are obviously artificial and might include arrays of intramuscular hypodermics or flesh-wielded drug tubes linked to bulky chem-canisters sutured to the user’s back. These rigs may contain ten doses of up to four separate substances at once (most commonly Frenzon, Slaught, Stimm and De-Tox).,Injecting one of these is a Half Action and the effects are instant. Depending on the nature of the rig, it may be triggered either by manual control or by remote control by some other individual (particularly if the user is a slave fighter). As well as the normal dangers of excessive drug use and the drugs themselves, if the user suffers a Critical Hit, there is a chance that the injector malfunctions and poisons him. The character must succeed on a Toughness Test or the injector deals 2d10 points of Damage, ignoring Armour Points.
 
 _Source: DH1 The Inquisitor's Handbook, p. 139_
 
@@ -1138,21 +1138,17 @@ _Source: DH1 The Lost Dataslate (The Lathe Worlds Companion), p. 11_
 
 ### Description
 
-The Heretic’s internal energies, either through biological or artificial sources, are channelled into capacitors buried into the flesh where they can be tapped to recharge items or even released in devastating attacks. With a successful Toughness Test, the character may recharge or power machinery. This requires one minute of mental focus and meditation. The difficulty of the Toughness
-
-_Source: BC Core Rulebook, p. 192_
-
-#### Only War
-
-The Guardsman’s internal energies, either through biological or artificial sources, are channeled into capacitors buried in the flesh, where they can be tapped to recharge items or even released in devastating attacks. With a successful Toughness Test, the character may recharge or power machinery. This requires one minute of mental focus and meditation. The difficulty of the Toughness Test varies depending on the nature of the powered system.
+The Heretic’s internal energies, either through biological or artificial sources, are channelled into capacitors buried into the flesh where they can be tapped to recharge items or even released in devastating attacks. With a successful Toughness Test, the character may recharge or power machinery. This requires one minute of mental focus and meditation. The difficulty of the Toughness Test varies depending on the nature of the powered system.
 
 - Ordinary (+10): Simple Power Cell, Illuminator
 - Challenging (+0): Weapon Charge Pack, Data-Slate, Bridge Terminal
 - Difficult (–10): Shuttle electronics, Servo-Skull
 - Hard (–20): Lascannon Charge Pack, Servitor, Bridge Hololith
-- Very Hard (–30): Cogitator Core, Reactor Machine Spirit, Xenos Technology The device can also be used offensively, however it requires Talents to use properly (see page 136). Only a Player Character with Mechanicus Implants Trait (see page 156) may use this device. [Poor Craftsmanship](../qualities/craftsmanship.md) variants impose a –10 penalty to all Toughness Tests made to use them. Good Craftsmanship variants grant a +10 bonus to all Toughness Tests made to use them.
+- Very Hard (–30): Cogitator Core, Reactor Machine Spirit, Xenos Technology The device call also be used offensively, however it requires Talents to use properly (see page 127). Only a Heretic with Mechanicus Implants may use this device. [Poor Craftsmanship](../qualities/craftsmanship.md) variants impose a –10 penalty to all Toughness Tests made to use them (in effect, the Toughness Tests become one Degree more difficult). Good Craftsmanship variants grant a +10 bonus to all Toughness Tests made to use them (in effect, making the Tests one Degree easier).
 
-_Source: OW Core Rulebook, p. 208_
+_Source: BC Core Rulebook, p. 192_
+
+Same text in: OW Core Rulebook p. 208.
 
 #### Dark Heresy (2nd ed.)
 
@@ -1841,7 +1837,7 @@ _Source: DH1 The Inquisitor's Handbook, p. 141_
 
 ### Description
 
-A simple skinplant, a thief ’s light is a simple luminescent panel housed in the palm of the hand, almost invisible until activated. When switched on, usually through squeezing the hand shut for a few moments, the panel glows with a soft light, enough to illuminate objects within a few centimetres clearly enough to perform intricate tasks without producing
+A simple skinplant, a thief ’s light is a simple luminescent panel housed in the palm of the hand, almost invisible until activated. When switched on, usually through squeezing the hand shut for a few moments, the panel glows with a soft light, enough to illuminate objects within a few centimetres clearly enough to perform intricate tasks without producing large amounts of light which would give the user’s presence away. The light is powered by the user’s own body heat, and the design is extremely simple and reliable.
 
 _Source: RT Hostile Acquisitions, p. 69_
 
@@ -1882,13 +1878,7 @@ This two-metre long limb houses a variety of tools and attachments designed to a
 
 _Source: DH1 Core Rulebook, p. 157_
 
-Same text in: OW Core Rulebook p. 210.
-
-#### Rogue Trader
-
-This two-meter long limb houses a variety of tools and attachments designed to assist a tech-priest in the course of his holy duties. The mechadendrite counts as a combitool, granting a +10 bonus to all [Tech-Use](../skills/tech-use-skill.md) Tests. The limb also houses six injector pistons, each of which may be filled with one dose of sacred unguent. These must be supplied separately. In addition to this, the limb contains an electrically powered censer, which can gust incense fumes over particularly troublesome faults. The censer generates one “blast” of smoke every fifteen minutes. This may be employed in
-
-_Source: RT Core Rulebook, p. 152_
+Same text in: RT Core Rulebook p. 152; OW Core Rulebook p. 210.
 
 #### Black Crusade
 
@@ -1975,7 +1965,7 @@ _Source: RT Core Rulebook, p. 153_
 
 ### Description
 
-The subject has cranial surgery to work in neural receptors and artificial nerve routing, and can be compelled not to reveal a certain item of information, remain within a set area, or perform a specific task. If the subject attempts—or is forced—to counter this compulsion, his brain shuts down
+The subject has cranial surgery to work in neural receptors and artificial nerve routing, and can be compelled not to reveal a certain item of information, remain within a set area, or perform a specific task. If the subject attempts—or is forced—to counter this compulsion, his brain shuts down into unconsciousness—or even death for some severe volitor patterns. Many bodyguards receive this implantation in the course of their employment.
 
 _Source: RT Core Rulebook, p. 153_
 

@@ -327,8 +327,8 @@
    "chapter": 4,
    "page": 49,
    "heading": "Swooping Hawk Grenade Pack",
-   "text": "A pack utilized by the Swooping Hawk aspect warriors that can hold a wide variety of Grenades which can be dropped on on foes from on high. Special: This small pack can be used to make one free attack per turn on any target flown over as part of the user’s regular move, counting as being at Long Range. Exotic Melee Weapons",
-   "chars": 324,
+   "text": "A pack utilized by the Swooping Hawk aspect warriors that can hold a wide variety of Grenades which can be dropped on on foes from on high. Special: This small pack can be used to make one free attack per turn on any target flown over as part of the user’s regular move, counting as being at Long Range.",
+   "chars": 303,
    "categories": []
   },
   {
@@ -585,8 +585,8 @@
    "chapter": 4,
    "page": 51,
    "heading": "Ghosthelm",
-   "text": "Covered in spidery, arcane runes, a ghosthelm is a potent and ancient device worn by Farseers to protect them from the dangers of the Warp. The wearer of a ghosthelm may make a Very Hard (–30) Willpower Test to remain unaffected by the results of any roll on Table 6–3: Psychic Phenomena or",
-   "chars": 290,
+   "text": "Covered in spidery, arcane runes, a ghosthelm is a potent and ancient device worn by Farseers to protect them from the dangers of the Warp. The wearer of a ghosthelm may make a Very Hard (–30) Willpower Test to remain unaffected by the results of any roll on Table 6–3: Psychic Phenomena or Table 6–4: Perils of the Warp (see pages 160–161 of the Rogue Trader Core Rulebook. The effects of the result rolled on the table still occur, and may affect others or the environment.",
+   "chars": 475,
    "categories": []
   },
   {
@@ -690,8 +690,8 @@
    "chapter": 4,
    "page": 52,
    "heading": "Grav Platform",
-   "text": "Commonly used by the Guardian forces of the mysterious Craftworld Eldar to carry heavy weaponry, grav-platforms seem to require no obvious power source in order to maintain their perpetual lift, and are quite capable of supporting considerable weights without suffering any particular detriment. While most commonly fitted with Eldar heavy weapons, a few Rogue Traders have made a point of retrofitting these devices to mount obviously human weaponry. In any case, a heavy weapon mounted on a grav-platform always counts as braced, even if the platform moves. Eldar grav-platforms are directed from a simple and intuitive control box, allowing them to be moved around fairly swiftly - a grav-platform can move 6m as a single half action, taking no effort on the part of the operator. If an Eldar heavy weapon is mounted on the platform, it can also be operated from the control box, but the necessary customisation to allow non-Eldar devices to work on the platform prevents this function in any other situation. Eldar grav-platforms are average-sized targets with 15 AP. Any damage suffered by the gravplatform disables it, rendering it immobile. There are no mechanical benefits for different Craftsmanship levels in regard to this item. However, the better the Craftsmanship, the less it has been used and worn in the time it was last activated. Runes of Warding Farseers often embellish their equipment with defensive runes that interfere with the psychic powers of their foes, and thus protect the Farseer from harm. On the field of battle, these baleful runes cast their gaze upon the Farseer’s foes, cursing these adversaries with ill fortune. Enemy psykers within the psyker’s Perception Characteristic in metres add +10 to all rolls they make on both Table 6–3: Psychic Phenomena and",
-   "chars": 1792,
+   "text": "Commonly used by the Guardian forces of the mysterious Craftworld Eldar to carry heavy weaponry, grav-platforms seem to require no obvious power source in order to maintain their perpetual lift, and are quite capable of supporting considerable weights without suffering any particular detriment. While most commonly fitted with Eldar heavy weapons, a few Rogue Traders have made a point of retrofitting these devices to mount obviously human weaponry. In any case, a heavy weapon mounted on a grav-platform always counts as braced, even if the platform moves. Eldar grav-platforms are directed from a simple and intuitive control box, allowing them to be moved around fairly swiftly - a grav-platform can move 6m as a single half action, taking no effort on the part of the operator. If an Eldar heavy weapon is mounted on the platform, it can also be operated from the control box, but the necessary customisation to allow non-Eldar devices to work on the platform prevents this function in any other situation. Eldar grav-platforms are average-sized targets with 15 AP. Any damage suffered by the gravplatform disables it, rendering it immobile. There are no mechanical benefits for different Craftsmanship levels in regard to this item. However, the better the Craftsmanship, the less it has been used and worn in the time it was last activated. Runes of Warding Farseers often embellish their equipment with defensive runes that interfere with the psychic powers of their foes, and thus protect the Farseer from harm. On the field of battle, these baleful runes cast their gaze upon the Farseer’s foes, cursing these adversaries with ill fortune. Enemy psykers within the psyker’s Perception Characteristic in metres add +10 to all rolls they make on both Table 6–3: Psychic Phenomena and Table 6–4: Perils of the Warp (see pages 160-161 of the Rogue Trader Core Rulebook).",
+   "chars": 1877,
    "categories": []
   },
   {
@@ -783,8 +783,8 @@
    "chapter": 4,
    "page": 53,
    "heading": "Warp Jump Generator",
-   "text": "This wargear allows the Warp Spider to make small, controlled jumps through the warp, disappearing with a soft clap and reappearing many metres away with a rush of displaced air. The Warp Spider may double its Base Movement and ignore intervening obstacles. In addition, he may choose to push the mechanisms of the generator to move a further 2d10 metres with no penalty, but should the Warp Spider roll double ones, he must pass a Hard (–20) Willpower Test or disappear forever, claimed by the warp. Should he pass the Test, he may only take a Half Action next turn as he staggers back into the material universe. Warp Jump Generators require the Pilot (Personal) Skill to use. Gear Rarity, Weight, and Availability All these relevant statistics can be found on page 54. Eldar Armory Statistics",
-   "chars": 795,
+   "text": "This wargear allows the Warp Spider to make small, controlled jumps through the warp, disappearing with a soft clap and reappearing many metres away with a rush of displaced air. The Warp Spider may double its Base Movement and ignore intervening obstacles. In addition, he may choose to push the mechanisms of the generator to move a further 2d10 metres with no penalty, but should the Warp Spider roll double ones, he must pass a Hard (–20) Willpower Test or disappear forever, claimed by the warp. Should he pass the Test, he may only take a Half Action next turn as he staggers back into the material universe. Warp Jump Generators require the Pilot (Personal) Skill to use. Gear Rarity, Weight, and Availability All these relevant statistics can be found on page 54.",
+   "chars": 771,
    "categories": []
   }
  ]

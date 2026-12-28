@@ -11,6 +11,7 @@ sources:
   - "rt/rt-corerulebook p88"
   - "dw/dw-corerulebook p105"
   - "dh1/dh1-the-inquisitor-s-handbook p238"
+  - "dh1/dh1-darkheresy-errata-v3-0 p9"
 ---
 
 # Silent Move
@@ -42,6 +43,16 @@ The Inquisition carries out much of its work in the shadows, going about its inv
 You can attempt to sneak up on your opponent and ambush him. So long as you are not in combat and have not yet been noticed, you may make a Silent Move Test Opposed by your opponent’s [Awareness](../skills/awareness-skill.md) Test. If you are successful, you sneak up on your opponent as though you had successfully Feinted in combat, and so long as your next Action is a Standard Attack, it cannot be Dodged or Parried. If your next Action is anything other than a Standard Attack then this advantage is lost.
 
 _Source: DH1 The Inquisitor's Handbook, p. 238_
+
+<!-- errata -->
+
+### Errata and FAQ
+
+The AP (Armour Points) section at the top of page 144 should include the addition: “Any armour that offers 7 or more APs inflicts a –30 penalty on the wearer’s [Concealment](../skills/concealment-skill.md) and Silent Move tests.”
+
+_Source: DH1 Errata v3.0, p. 9_
+
+<!-- /errata -->
 
 ## Rogue Trader
 

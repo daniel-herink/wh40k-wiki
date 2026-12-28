@@ -984,12 +984,12 @@
    "kind": "gear",
    "table_page": 103,
    "section": null,
-   "match": "exact",
+   "match": "linked",
    "chapter": 3,
    "page": 103,
-   "heading": "Sanctuary",
-   "text": "Special Helm of the Nameless Special Warrior Mark of the Special Omnissiah",
-   "chars": 74,
+   "heading": "SANCTUARY (RELIC)",
+   "text": "An ion shield repaired an improved by a Jokaero Weaponsmith, the Sanctuary Ion Augment provides a PR20 field, which does not overload under normal conditions, to any side of the knight NOT covered by the Knight’s normal Ion Field. This field cannot be used against attacks in melee, and cannot be equipped to a Knight Lancer.",
+   "chars": 325,
    "categories": []
   },
   {
@@ -1029,15 +1029,12 @@
    "kind": "gear",
    "table_page": 103,
    "section": null,
-   "match": "exact",
+   "match": "linked",
    "chapter": 3,
    "page": 103,
-   "heading": "Core Drill",
-   "text": "Special",
-   "chars": 7,
-   "issues": [
-    "very short description"
-   ],
+   "heading": "CORE DRILL (RELIC)",
+   "text": "Seemingly an old and battered mining tool from the dark times of the Seeding, the Core Drill functions as a normal Knight-sized drill of its type – when mounted on a Knight, it allows for cutting up to a 3m diameter hole through any material at a rate of 3m/s. What makes it unique, however, is no Questoris Familia can claim to own it – it always seems to appear at in a House’s armories in their most dire moment, and when brought into battle shines with its wielder’s chivalrous spirit. When used as a melee weapon, the Core Drill inflicts Xd10+X with a Pen of 5*X with the Power Field and Tearing quality, where X is the Willpower Bonus of the Noble. For example, a Noble with WP bonus of 5 will inflict 5d10+5 Pen 25, Power Field, Tearing.",
+   "chars": 744,
    "categories": []
   },
   {
@@ -2314,8 +2311,8 @@
    "chapter": 4,
    "page": 135,
    "heading": "CRESCENDO",
-   "text": "Bestowed to a Troupe Master of the Veiled Path by a masked stranger that troupe insists is the Laughing God, this masterwork shuriken pistol is a beautifully crafted weapon, which uses micro-distortion engines to rlease an impossible volley at an enemy. Serpent’s Gift",
-   "chars": 268,
+   "text": "Bestowed to a Troupe Master of the Veiled Path by a masked stranger that troupe insists is the Laughing God, this masterwork shuriken pistol is a beautifully crafted weapon, which uses micro-distortion engines to rlease an impossible volley at an enemy.",
+   "chars": 253,
    "categories": []
   },
   {
@@ -2370,12 +2367,12 @@
    "kind": "gear",
    "table_page": 135,
    "section": null,
-   "match": "exact",
+   "match": "linked",
    "chapter": 4,
    "page": 135,
-   "heading": "Starmist Raiment",
-   "text": "Armor - - - - - - - The Laughing God’s Eye Wargear - - - - - - -",
-   "chars": 64,
+   "heading": "STARMIST RAIMENT",
+   "text": "Woven with strands of liquid silver, this holo-suit engulfs the user in a cloud of refracted starlight, magnifying as the bearer moves, to become a blazing corona. This mimics the heavenly star chucked by Cegorach that smote a treacherous assistant of the forge god Vaul. Enemies targeting the bearer with attacks cannot reroll failed Weapon Skill tests, failed Ballistic Skill tests, or Damage rolls. Once per encounter, as a Free Action, the bearer can enact the Flight of Aelos, granting themselves a PR60 Defensive Field, which does not overload under normal conditions, until the start of the bearer’s next round.",
+   "chars": 618,
    "categories": []
   },
   {
@@ -2400,15 +2397,12 @@
    "kind": "gear",
    "table_page": 135,
    "section": null,
-   "match": "exact",
+   "match": "linked",
    "chapter": 4,
-   "page": 135,
-   "heading": "Shadow Stone",
-   "text": "Wargear - - - - - - -",
-   "chars": 21,
-   "issues": [
-    "very short description"
-   ],
+   "page": 136,
+   "heading": "SHADOW STONE",
+   "text": "An opalescent gem that shifts endlessly between dawn and dusk, a Shadowseer may focus upon it to gaze upon the innermost secrets of all close by. The bearer adds twice their Psy Rating to the range of Psychic Powers they may cast. This relic may only be selected by a Shadowseer of the Light Saedath.",
+   "chars": 300,
    "categories": []
   },
   {
@@ -2418,15 +2412,12 @@
    "kind": "gear",
    "table_page": 135,
    "section": null,
-   "match": "exact",
+   "match": "linked",
    "chapter": 4,
-   "page": 135,
-   "heading": "The Ghoulmask",
-   "text": "Wargear - - - - - - -",
-   "chars": 21,
-   "issues": [
-    "very short description"
-   ],
+   "page": 136,
+   "heading": "THE GHOULMASK",
+   "text": "The Tale of the Six Spirits describes how Cegorach drove away the malign ghosts of the warp, by twisting his features into that which each feared most. This Ghoulmask mirrors that, its psychocircuitry assessing the empyric composition of hostile psychic manifestations and banishing them. The Ghoulmask grants the bearer the Fear (4) trait, which may only be resisted by those with the From Beyond trait. When the bearer is the target of, or subject to, the effects of a psychic power, daemonic power, or other warp-based power, he may make a Challenging (+10) Willpower test. If this test is successful, the bearer is unaffected by the power. The effects of this talent also apply to powers that cause damage indirectly, such as psychic blasts, but not if the power causes a mundane effect, such as telekinesis launching a rock (sorry, Jeff, it’s still cool though), or others will be affected as part of the attack. This relic may only be selected by a Harlequin of the Dark Saedath.",
+   "chars": 985,
    "categories": []
   },
   {

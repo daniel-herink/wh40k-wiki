@@ -30,5 +30,4 @@ Battlesuit weapon. Rules for mounting and Hard Points: [Tau Battlesuit Systems](
 
 An experimental technology created by the Earth caste in a moment of great need, the onager gauntlet is a melee weapon—one of only a few ever designed for use with a Crisis Suit. These devices were few in number to begin with, and almost all were lost on the battlefield in the wake of their use. An onager gauntlet cannot be used for a Swift Attack or Lightning Attack Action.
 
-
 _Source: RT Tau Character Guide, p. 38_

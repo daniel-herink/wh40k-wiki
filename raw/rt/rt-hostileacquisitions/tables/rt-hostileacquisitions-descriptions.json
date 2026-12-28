@@ -85,8 +85,8 @@
    "chapter": 2,
    "page": 49,
    "heading": "Auto-CArbIne (ZAyth)",
-   "text": "Auto-carbines are a fairly common version of solid projectile weapons, utilised by those who prefer a more easily concealable weapon than the bulky autoguns. Shorter barrels, removed stocks, and pistol grips make these weapons concealable",
-   "chars": 238,
+   "text": "Auto-carbines are a fairly common version of solid projectile weapons, utilised by those who prefer a more easily concealable weapon than the bulky autoguns. Shorter barrels, removed stocks, and pistol grips make these weapons concealable under storm coats or flak cloaks, and easily used in confined spaces. However, most auto-carbines are less accurate and shorter ranged than their larger cousins. In the Expanse, a surprisingly large number of auto-carbines are produced on Zayth, where projectile weaponry is one of the only remaining industries. Zayth-pattern auto-carbines are given to landship inhabitants for boarding defence. The Zayth-pattern auto-carbine has an integrated pistol grip, allowing it to be fired one-handed without penalty (range modifiers are already included in the weapon). In addition, when concealed under bulky clothing or cloaks, the compact size imposes a –10 penalty on any Perception-based tests to notice it.",
+   "chars": 945,
    "categories": [
     {
      "heading": "solid ProjeCtile WeAPons",
@@ -418,8 +418,8 @@
    "chapter": 2,
    "page": 52,
    "heading": "rAd",
-   "text": "Wrought by ancient and arcane technologies, rad grenades produce intense pulses of lingering, deadly radiation. While somewhat erratic, few things can protect fully against these grenades’ emissions, making them a powerful weapon against any foe. The effects of a rad grenade are invisible and insidious, and cannot be detected without an auspex or similar equipment. The tiny radioactive particles housed within this grenade create a cloud of dense radiation with such a miniscule duration that only",
-   "chars": 500,
+   "text": "Wrought by ancient and arcane technologies, rad grenades produce intense pulses of lingering, deadly radiation. While somewhat erratic, few things can protect fully against these grenades’ emissions, making them a powerful weapon against any foe. The effects of a rad grenade are invisible and insidious, and cannot be detected without an auspex or similar equipment. The tiny radioactive particles housed within this grenade create a cloud of dense radiation with such a miniscule duration that only those in the initial blast radius are affected. It is powerful enough, however, to leave those affected severely weakened and vomiting blood for hours. In addition to the damage dealt by the blast of radiation, a victim hit by it must pass a Hard (–20) Toughness Test or suffer 2d10 Toughness damage.",
+   "chars": 801,
    "categories": []
   },
   {
@@ -889,8 +889,8 @@
    "chapter": 2,
    "page": 58,
    "heading": "CounterfeIt xenos weApon",
-   "text": "The work of aliens is looked upon by some with envy, rather than the scorn the Imperium would prefer. Because of the scarcity of alien weapons, those who regard them with greed must often satisfy themselves with copies of human manufacture, inferior to the exotic and blasphemous technologies that make the originals so deadly. The more scarce and sophisticated a weapon, the more lacking the counterfeit version will be. All counterfeit xenos weapons have one or more of the penalties listed below, dependent on their normal availability rating. Very Rare weapons suffer one penalty, Extremely Rare weapons suffer two penalties, Near Unique weapons suffer three penalties,",
-   "chars": 673,
+   "text": "The work of aliens is looked upon by some with envy, rather than the scorn the Imperium would prefer. Because of the scarcity of alien weapons, those who regard them with greed must often satisfy themselves with copies of human manufacture, inferior to the exotic and blasphemous technologies that make the originals so deadly. The more scarce and sophisticated a weapon, the more lacking the counterfeit version will be. All counterfeit xenos weapons have one or more of the penalties listed below, dependent on their normal availability rating. Very Rare weapons suffer one penalty, Extremely Rare weapons suffer two penalties, Near Unique weapons suffer three penalties, and Unique weapons suffer four penalties. The penalties may be chosen from the following list. No penalty may be taken if it would impose no actual drawback, subject to GM’s discretion, or if it confers a quality the weapon already possesses: Half the weapon’s Semi-auto or Full-auto rating, –2 damage, –4 Penetration, –50% range, the Unreliable quality, the Unstable quality (if the weapon deals Explosive or Energy damage), the Recharge quality (if the weapon deals Energy damage), the Overheats quality (if the weapon deals Energy damage), or lose a single beneficial quality the weapon possesses. The Availability of the resultant counterfeit weapon is onestep easier than the weapon’s normal Availability—so a Very Rare weapon would become Rare with this modification. Counterfeit Xenos Weapons require the same Exotic Weapon Training as the original weapon. Upgrades: Any Xenos weapon of Very Rare, Extremely Rare, Near Unique or Unique availability.",
+   "chars": 1630,
    "categories": []
   },
   {
@@ -1069,8 +1069,8 @@
    "chapter": 2,
    "page": 59,
    "heading": "stArflAre Vents",
-   "text": "These dangerous modifications alter the muzzles of plasma weapons, lessening the magnetic containment that allows coherent bolts of plasma to form. Instead, these weapons project short, intense jets of superheated, ionised gas, operating in a",
-   "chars": 242,
+   "text": "These dangerous modifications alter the muzzles of plasma weapons, lessening the magnetic containment that allows coherent bolts of plasma to form. Instead, these weapons project short, intense jets of superheated, ionised gas, operating in a manner more akin to a flamer, albeit one capable of melting through most armour. Many Tech-Priests would refuse to even consider making such modifications to such hallowed weaponry, but a cadre of reclaimators and minor hereteks operating among ships plying the Cold Trade from the Egarian Dominion are more willing. They have even sold the schematics to other techwights willing to work on the far side of the law. The weapon’s range is reduced to one quarter of its normal value, and its Rate of Fire is changed to S/–/– if it wasn’t already. Its weapon clip is also halved, as the new modifications burn through ammunition at a much greater rate. However, the weapon gains the Flame quality. This upgrade is a permanent, and illegal, modification—the weapon cannot later be changed back to fire normally, and its use may attract unwelcome attention. Upgrades: Any Plasma weapon.",
+   "chars": 1124,
    "categories": []
   },
   {
@@ -1114,8 +1114,8 @@
    "chapter": 2,
    "page": 61,
    "heading": "fleChette shells",
-   "text": "Rather than the conventional payload of dense metal shot, these shotgun shells instead contain bundles of fin-stabilised",
-   "chars": 120,
+   "text": "Rather than the conventional payload of dense metal shot, these shotgun shells instead contain bundles of fin-stabilised mono-edged darts. Far more aerodynamic than normal shot, these darts are more effective at longer ranges, and more capable of piercing light armour than conventional shotgun shells. Some examples of these shells contain toxinimpregnated darts, for additional lethality. Effect: A shotgun loaded with flechette shells increases its range by 10%, and gains a Penetration of 2. Toxic flechette shells also gain the Toxic quality. Used With: Shotguns (all types).",
+   "chars": 580,
    "categories": []
   },
   {
@@ -1129,8 +1129,8 @@
    "chapter": 2,
    "page": 61,
    "heading": "fleChette shells",
-   "text": "Rather than the conventional payload of dense metal shot, these shotgun shells instead contain bundles of fin-stabilised",
-   "chars": 120,
+   "text": "Rather than the conventional payload of dense metal shot, these shotgun shells instead contain bundles of fin-stabilised mono-edged darts. Far more aerodynamic than normal shot, these darts are more effective at longer ranges, and more capable of piercing light armour than conventional shotgun shells. Some examples of these shells contain toxinimpregnated darts, for additional lethality. Effect: A shotgun loaded with flechette shells increases its range by 10%, and gains a Penetration of 2. Toxic flechette shells also gain the Toxic quality. Used With: Shotguns (all types).",
+   "chars": 580,
    "categories": []
   },
   {
@@ -1309,8 +1309,8 @@
    "chapter": 2,
    "page": 62,
    "heading": "footfAll-pAttern VoIdsuIt",
-   "text": "As with many other items dubbed ‘Footfall-pattern’, these voidsuits are not truly a singular design, but rather are each unique items created to broadly similar specifications, the product of various unsanctioned artificers and heretic manufactories on worlds, stations and vessels within the Koronus Expanse. Unlike many such illicit creations, Footfall-pattern voidsuits are of remarkably high quality, the explorers and colonists of the Expanse being extremely familiar with the dangers of the void, and thus less-than-willing to risk themselves with creations of uncertain protective value. Less cumbersome than the widely-used Selenite-pattern, it provides somewhat less protection from hazards, but is more comfortable to wear for long periods of time, such that many voidmen wear the main body of the suit as",
-   "chars": 815,
+   "text": "As with many other items dubbed ‘Footfall-pattern’, these voidsuits are not truly a singular design, but rather are each unique items created to broadly similar specifications, the product of various unsanctioned artificers and heretic manufactories on worlds, stations and vessels within the Koronus Expanse. Unlike many such illicit creations, Footfall-pattern voidsuits are of remarkably high quality, the explorers and colonists of the Expanse being extremely familiar with the dangers of the void, and thus less-than-willing to risk themselves with creations of uncertain protective value. Less cumbersome than the widely-used Selenite-pattern, it provides somewhat less protection from hazards, but is more comfortable to wear for long periods of time, such that many voidmen wear the main body of the suit as normal work overalls, adding the helm, gauntlets and boots only when they need to work in vacuum. When fully sealed, the suit’s rebreather tanks provide enough air for four hours, after which time they must be replaced, which can be done as a Full Action without compromising the suit’s seals and without removing the suit. An integral micro-bead vox, mag-boots, lamp pack, and clip harness are also included in most common versions.",
+   "chars": 1249,
    "categories": []
   },
   {
@@ -1429,8 +1429,8 @@
    "chapter": 2,
    "page": 64,
    "heading": "nIghtshroud lAyer",
-   "text": "Crafted in a similar way to Night Cloaks (see page 140 in the Rogue TRadeR rulebook), this armour’s surface absorbs almost all ambient light, while the undersuit contains almost all the wearer’s body heat. When the armour is completely sealed, the user can disappear into the dark, hidden even from",
-   "chars": 298,
+   "text": "Crafted in a similar way to Night Cloaks (see page 140 in the Rogue TRadeR rulebook), this armour’s surface absorbs almost all ambient light, while the undersuit contains almost all the wearer’s body heat. When the armour is completely sealed, the user can disappear into the dark, hidden even from thermal imaging. Attempts have been made to combine this technology with power armour, but the immense amounts of heat the armour generates swiftly renders the suit impossible to wear if it cannot be released. Effect: Armour with this upgrade grants the user a +30 bonus to Concealment Tests when in the dark, even when there is no applicable terrain. The heat contained within the armour means that it swiftly becomes unbearable to wear, forcing the wearer to pass a Challenging (+0) Toughness Test or suffer a level of fatigue for every hour of heavy exertion. Upgrades: Any suit of armour that covers all locations, with the exception of Power Armour.",
+   "chars": 953,
    "categories": []
   },
   {
@@ -1504,8 +1504,8 @@
    "chapter": 2,
    "page": 65,
    "heading": "AethersCrye goggles",
-   "text": "Using the forbidden artifice of Stryxis-tech adapted for human use, the lenses of aetherscrye goggles do not show the light of reality, but rather the hellish illumination of the warp, filtered by arcane devices within the housing of the lens so that this light does little harm to those who look upon it. Aetherscrye goggles can be used to look upon the warp and see the souls within the observer’s vicinity, allowing them to be targeted even when conventional means of location might otherwise fail. A character using aetherscrye goggles suffers no penalties for darkness, smoke or other mundane obstructions, and can perceive living creatures and warp entities through solid objects. In addition, a character can attempt Psyniscience Tests as if it was an untrained basic skill, or gains a +10 bonus to any Psyniscience Tests if they are trained in the skill. However, any character who rolls a double (33, 44, 55, etc) on any test made to spot someone through the lens gains an Insanity Point from the foul radiance of the Immaterium. If the wearer views a creature with the",
-   "chars": 1078,
+   "text": "Using the forbidden artifice of Stryxis-tech adapted for human use, the lenses of aetherscrye goggles do not show the light of reality, but rather the hellish illumination of the warp, filtered by arcane devices within the housing of the lens so that this light does little harm to those who look upon it. Aetherscrye goggles can be used to look upon the warp and see the souls within the observer’s vicinity, allowing them to be targeted even when conventional means of location might otherwise fail. A character using aetherscrye goggles suffers no penalties for darkness, smoke or other mundane obstructions, and can perceive living creatures and warp entities through solid objects. In addition, a character can attempt Psyniscience Tests as if it was an untrained basic skill, or gains a +10 bonus to any Psyniscience Tests if they are trained in the skill. However, any character who rolls a double (33, 44, 55, etc) on any test made to spot someone through the lens gains an Insanity Point from the foul radiance of the Immaterium. If the wearer views a creature with the Daemonic Trait, however, he sees some measure of their true, terrifying form, and automatically gains 1d10 Insanity and 1d5 Corruption Points (this penalty only applies the first time he sees a particular creature). This item can only be obtained at Good Craftsmanship, as each must be hand-built and is a work of art.",
+   "chars": 1397,
    "categories": []
   },
   {
@@ -1699,8 +1699,8 @@
    "chapter": 2,
    "page": 67,
    "heading": "geIst (drug)",
-   "text": "A psycho-reactive compound derived from ghostfire pollen harvested on Iocanthos and combined with a pre-existing psycho-active drug known as Spook, Geist is known for its ability to boost the powers of psykers. Geist is extraordinarily dangerous when used on non-psykers, who lack the necessary",
-   "chars": 294,
+   "text": "A psycho-reactive compound derived from ghostfire pollen harvested on Iocanthos and combined with a pre-existing psycho-active drug known as Spook, Geist is known for its ability to boost the powers of psykers. Geist is extraordinarily dangerous when used on non-psykers, who lack the necessary mental discipline to control the sudden surge in power. In psykers, the increase in power the drug induces can be unpredictable, but valuable. Such stimulants, often blended with tiny amounts of slaught, and human blood, have been used by notorious witches and sorcerers in the Koronus Expanse, making the Calixian Ordos ever more eager to outlaw them. In any character without a Psy Rating, use of Geist causes an immediate Psychic Phenomena result. In characters with a Psy Rating, a dose of Geist grants the character two additional points of Psy Rating for 1d5+1 minutes. However, the character may not use powers Fettered while under the influence of the drug, and adds +10 to all rolls on the Psychic Phenomena table, in addition to any other modifiers.",
+   "chars": 1054,
    "categories": []
   },
   {
@@ -1804,8 +1804,8 @@
    "chapter": 2,
    "page": 69,
    "heading": "thIef’s lIght",
-   "text": "A simple skinplant, a thief ’s light is a simple luminescent panel housed in the palm of the hand, almost invisible until activated. When switched on, usually through squeezing the hand shut for a few moments, the panel glows with a soft light, enough to illuminate objects within a few centimetres clearly enough to perform intricate tasks without producing",
-   "chars": 358,
+   "text": "A simple skinplant, a thief ’s light is a simple luminescent panel housed in the palm of the hand, almost invisible until activated. When switched on, usually through squeezing the hand shut for a few moments, the panel glows with a soft light, enough to illuminate objects within a few centimetres clearly enough to perform intricate tasks without producing large amounts of light which would give the user’s presence away. The light is powered by the user’s own body heat, and the design is extremely simple and reliable.",
+   "chars": 523,
    "categories": []
   },
   {

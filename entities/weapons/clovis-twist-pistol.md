@@ -3,7 +3,7 @@ title: "Clovis Twist Pistol"
 slug: clovis-twist-pistol
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -21,7 +21,7 @@ class: ["Pistol"]
 
 ## Description
 
-Poorly manufactured and notoriously unreliable, Clovis Munitorium’s FP-14 “Twist” Pistol has nevertheless found a market among Rogue Traders, mercenaries, and criminals for one simple reason: it is very small and easily concealed. Fitting neatly into the palm of the hand, the Twist Pistol is often derided as a toy, but savvy operators in the Expanse find it useful as a hold-out weapon of last resort, insurance against situations that go horribly wrong. The tiny power pack in the weapon is only sufficient for a single lethal blast, but that one shot can sometimes be the difference between life and death. Usually kept in a quick-draw holster strapped to the wrist, the innocuous pistol can be drawn with a simple flick or
+Poorly manufactured and notoriously unreliable, Clovis Munitorium’s FP-14 “Twist” Pistol has nevertheless found a market among Rogue Traders, mercenaries, and criminals for one simple reason: it is very small and easily concealed. Fitting neatly into the palm of the hand, the Twist Pistol is often derided as a toy, but savvy operators in the Expanse find it useful as a hold-out weapon of last resort, insurance against situations that go horribly wrong. The tiny power pack in the weapon is only sufficient for a single lethal blast, but that one shot can sometimes be the difference between life and death. Usually kept in a quick-draw holster strapped to the wrist, the innocuous pistol can be drawn with a simple flick or twist of the wrist, allowing the user to quickly get the drop on any would-be assailants. These weapons can be found at ports of ill repute across the Koronus Expanse. An Explorer can Ready this weapon as a Free Action, even if he does not have the Quick Draw Talent. Tests (Awareness, Scrutiny, or Search) made to discover this weapon on the person of anyone carrying it suffer a –20 penalty.
 
 _Source: RT Faith and Coin, p. 81 (described under “Clovis FP-14 “Twist” Pistol”)_
 

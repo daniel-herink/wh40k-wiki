@@ -3,7 +3,7 @@ title: "Drugs and Consumables"
 slug: gear/drugs-and-consumables
 type: gear-category
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [gear, drugs-and-consumables] 
 sources:
@@ -673,7 +673,7 @@ _Source: DH2 Core Rulebook, p. 174_
 
 ### Description
 
-A psycho-reactive compound derived from ghostfire pollen harvested on Iocanthos and combined with a pre-existing psycho-active drug known as Spook, Geist is known for its ability to boost the powers of psykers. Geist is extraordinarily dangerous when used on non-psykers, who lack the necessary
+A psycho-reactive compound derived from ghostfire pollen harvested on Iocanthos and combined with a pre-existing psycho-active drug known as Spook, Geist is known for its ability to boost the powers of psykers. Geist is extraordinarily dangerous when used on non-psykers, who lack the necessary mental discipline to control the sudden surge in power. In psykers, the increase in power the drug induces can be unpredictable, but valuable. Such stimulants, often blended with tiny amounts of slaught, and human blood, have been used by notorious witches and sorcerers in the Koronus Expanse, making the Calixian Ordos ever more eager to outlaw them. In any character without a Psy Rating, use of Geist causes an immediate [Psychic Phenomena](../psychic-rules/psychic-phenomena.md) result. In characters with a Psy Rating, a dose of Geist grants the character two additional points of Psy Rating for 1d5+1 minutes. However, the character may not use powers Fettered while under the influence of the drug, and adds +10 to all rolls on the Psychic Phenomena table, in addition to any other modifiers.
 
 _Source: RT Hostile Acquisitions, p. 67_
 
@@ -911,7 +911,7 @@ Same text in: RT Core Rulebook p. 143; OW Core Rulebook p. 200.
 
 #### Black Crusade
 
-A commonly-used mild narcotic, lho is made from dried plant leaves, which when set alight produce a smoke that carries the addictive drug into the lungs. The leaves are wrapped with special papers or whole leaves to create a stick, easy to carry and easy to use. Some users make their own (perhaps not trusting others in this matter) while most use the massproduced sticks. Higher-end versions may be made from
+A commonly-used mild narcotic, lho is made from dried plant leaves, which when set alight produce a smoke that carries the addictive drug into the lungs. The leaves are wrapped with special papers or whole leaves to create a stick, easy to carry and easy to use. Some users make their own (perhaps not trusting others in this matter) while most use the massproduced sticks. Higher-end versions may be made from compressed whole leaves wrapped together into a thicker stick, or instead use special pipes to hold the burning leaves. Inhaling lho puts the user in a mildly relaxed state for 1d5 hours but otherwise has no in-game effects.
 
 _Source: BC Core Rulebook, p. 183_
 
@@ -1671,7 +1671,7 @@ _Source: BC Tome of Excess, p. 43_
 
 #### Only War
 
-This drug can augment and even produce short-term psychic abilities in the user. If a character without any Psy Rating takes a dose of spook, he must successfully make a Challenging (+0) Willpower Test or gain 1d5 Insanity Points due to his mind being filled with terrifying visions of the Warp. If he succeeds, the user gains a Psychic Power from Table 6–22: Spook Effects (see descriptions in the chapter on Psychic Powers). The power lasts for 1d5 hours and the user makes all Focus Power Tests as if he has a Psy Rating of 1. If a character with a Psy Rating of 1 or more uses spook, he must make a Challenging (+0) Willpower Test. If he fails, he gain 1 Insanity Point and the drug has no further effects. If he passes, he adds 1 to his Psy Rating for the next hour. However, add +25 to any rolls made on Table 7–2: [Psychic Phenomena](../psychic-rules/psychic-phenomena.md). Saying that foreign drugs such as spook are frowned upon is a grave understatement. Anyone caught with this drug
+This drug can augment and even produce short-term psychic abilities in the user. If a character without any Psy Rating takes a dose of spook, he must successfully make a Challenging (+0) Willpower Test or gain 1d5 Insanity Points due to his mind being filled with terrifying visions of the Warp. If he succeeds, the user gains a Psychic Power from Table 6–22: Spook Effects (see descriptions in the chapter on Psychic Powers). The power lasts for 1d5 hours and the user makes all Focus Power Tests as if he has a Psy Rating of 1. If a character with a Psy Rating of 1 or more uses spook, he must make a Challenging (+0) Willpower Test. If he fails, he gain 1 Insanity Point and the drug has no further effects. If he passes, he adds 1 to his Psy Rating for the next hour. However, add +25 to any rolls made on Table 7–2: [Psychic Phenomena](../psychic-rules/psychic-phenomena.md). Saying that foreign drugs such as spook are frowned upon is a grave understatement. Anyone caught with this drug would find themselves on the wrong end of a Commissar’s bolt pistol, but addicts will be addicts and it is not uncommon to hear tales of a Guardsman fighting under the influence of spook. The only question he has to ask himself is if the risk of being caught is worth the benefits?
 
 _Source: OW Core Rulebook, p. 200_
 
@@ -1707,7 +1707,7 @@ _Source: DH2 Errata and FAQ v1.2, p. 11_
 
 ### Description
 
-A common drug for those who live by the sword, spur infuses the user with boundless energy until he feels ready to tackle any situation. The powerful stimulant increases reaction times
+A common drug for those who live by the sword, spur infuses the user with boundless energy until he feels ready to tackle any situation. The powerful stimulant increases reaction times and overall stamina for a short period, with the inevitable crash of depression and weariness following soon after. Each dose lasts 2d10 minutes, during which the user cannot be Stunned and takes no Fatigue. Afterwards, however, the character takes a -20 Penalty for Toughness and Agility Tests for one hour, as well as one Fatigue level for every two they would have received while the drug was active. If used more than five times in a week long period, the user must make a Hard (–20) Willpower Test, or ingest the drug daily as he becomes addicted.
 
 _Source: RT Into the Storm, p. 135_
 

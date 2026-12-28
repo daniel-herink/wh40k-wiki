@@ -15,6 +15,7 @@ sources:
   - "bc/bc-errata-english-cs3-hq p4"
   - "bc/bc-errata-english-cs3-hq p5"
   - "bc/bc-errata-english-cs3-hq p6"
+  - "bc/bc-errata-english-cs3-hq p2"
 ---
 
 # Infamy
@@ -32,6 +33,10 @@ Infamy can be gained in several ways, and gaining Infamy is one of the principle
 <!-- errata -->
 
 #### Errata and FAQ
+
+Generating Characteristics (page 52): The last paragraph of this section should be replaced with “The only exception to this is Infamy. Instead of rolling 2d10 and adding 25 (for Humans) or 30 (for Chaos Space Marines), all characters generate Infamy by rolling 1d5 and adding 19. This can be the Characteristic players choose to re-roll. This is covered in more detail on page 304.”
+
+_Source: BC Errata, p. 2_
 
 **Question:** Does Infamy growth require fame? For example, a Tzeentch Heretic who works to undermine an Imperial world would not be well known, but his deeds nonetheless might be mighty. Can he still gain in Infamy?
 

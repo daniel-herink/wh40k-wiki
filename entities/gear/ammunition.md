@@ -3,7 +3,7 @@ title: "Ammunition"
 slug: gear/ammunition
 type: gear-category
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [gear, ammunition] 
 sources:
@@ -784,7 +784,7 @@ _Source: OW Shield of Humanity, p. 129_
 
 ### Description
 
-Rather than the conventional payload of dense metal shot, these shotgun shells instead contain bundles of fin-stabilised
+Rather than the conventional payload of dense metal shot, these shotgun shells instead contain bundles of fin-stabilised mono-edged darts. Far more aerodynamic than normal shot, these darts are more effective at longer ranges, and more capable of piercing light armour than conventional shotgun shells. Some examples of these shells contain toxinimpregnated darts, for additional lethality. Effect: A shotgun loaded with flechette shells increases its range by 10%, and gains a Penetration of 2. Toxic flechette shells also gain the [Toxic](../qualities/toxic-quality.md) quality. Used With: Shotguns (all types).
 
 _Source: RT Hostile Acquisitions, p. 61_
 
@@ -796,7 +796,7 @@ _Source: RT Hostile Acquisitions, p. 61_
 
 ### Description
 
-Rather than the conventional payload of dense metal shot, these shotgun shells instead contain bundles of fin-stabilised
+Rather than the conventional payload of dense metal shot, these shotgun shells instead contain bundles of fin-stabilised mono-edged darts. Far more aerodynamic than normal shot, these darts are more effective at longer ranges, and more capable of piercing light armour than conventional shotgun shells. Some examples of these shells contain toxinimpregnated darts, for additional lethality. Effect: A shotgun loaded with flechette shells increases its range by 10%, and gains a Penetration of 2. Toxic flechette shells also gain the [Toxic](../qualities/toxic-quality.md) quality. Used With: Shotguns (all types).
 
 _Source: RT Hostile Acquisitions, p. 61 (described under “Flechette Shells”)_
 
@@ -1438,7 +1438,7 @@ _Source: DW Core Rulebook, p. 159_
 
 ### Description
 
-Flame weapons use liquid fuel, commonly promethium. When promethium is laced with encapsulated nephium motes, a potent secondary ignition takes place a few seconds after the promethium is lit. Few groups make use of this knowledge,
+Flame weapons use liquid fuel, commonly promethium. When promethium is laced with encapsulated nephium motes, a potent secondary ignition takes place a few seconds after the promethium is lit. Few groups make use of this knowledge, for it greatly increases the chance of accidental ignition of flamer fuel stores, requiring expensive safeguards. Effect: Agility Tests made by targets to avoid Damage suffer a –10 penalty and the weapon’s base damage is increased by 2. Used With: Any Flame weapons.
 
 _Source: RT Into the Storm, p. 129_
 

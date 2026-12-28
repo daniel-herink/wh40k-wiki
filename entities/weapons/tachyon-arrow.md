@@ -3,7 +3,7 @@ title: "Tachyon Arrow"
 slug: tachyon-arrow
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [rt, bc]
 tags: [weapon, line-rt, line-bc]
 sources:
@@ -29,6 +29,6 @@ _Source: BC Tome of Fate, p. 123_
 
 ### Rogue Trader – Fear and Loathing 1.5.2 (fan)
 
-This one shot weapon is wrist-mounted to the wielder, and transmutes a sliver of silver into an energetic bolt that can pierce all armor with near unlimited range. Extremely Rare
+This one shot weapon is wrist-mounted to the wielder, and transmutes a sliver of silver into an energetic bolt that can pierce all armor with near unlimited range.
 
 _Source: RT Fear and Loathing 1.5.2, p. 92 (fan)_

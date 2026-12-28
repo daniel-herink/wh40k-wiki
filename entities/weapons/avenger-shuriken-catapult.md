@@ -3,7 +3,7 @@ title: "Avenger Shuriken Catapult"
 slug: avenger-shuriken-catapult
 type: weapon
 created: 2026-12-22
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dh1, rt]
 tags: [weapon, line-dh1, line-rt]
 sources:
@@ -23,7 +23,7 @@ class: ["Basic"]
 
 ## Description
 
-Synonymous with the Eldar race is the shuriken catapult, as any Guardsman who has faced the xenos and lived can confirm. As is much of their technology, the shuriken catapult is not made so much as grown, from a light substance called wraithbone. When fired, a shuriken catapult unleashes a
+Synonymous with the Eldar race is the shuriken catapult, as any Guardsman who has faced the xenos and lived can confirm. As is much of their technology, the shuriken catapult is not made so much as grown, from a light substance called wraithbone. When fired, a shuriken catapult unleashes a hail of razor–sharp monomolecular discs—the eponymous shuriken. Whilst lacking the penetrating power of larger weapons, the sheer volume of firepower a shuriken catapult can unleash—not to mention the devastating effects such a hail can have on a lightly armoured target—more than makes up for it. Dire Avengers carry a modified variant of the shuriken catapult known as the Avenger, which features a longer barrel and inbuilt range–finders, making it dangerous even at extended ranges.
 
 _Source: DH1 Creatures Anathema, p. 86_
 

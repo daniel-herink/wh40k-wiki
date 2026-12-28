@@ -3,7 +3,7 @@ title: "Conversion Field"
 slug: conversion-field
 type: force-field
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-27
 lines: [rt, bc, ow, dh2]
 tags: [force-field, line-rt, line-bc, line-ow, line-dh2]
 sources:
@@ -26,7 +26,7 @@ sources:
 
 ## Description
 
-Conversion fields steal the force of an attack, rendering it less harmful, and then release that force in a blinding flash of light that can stun or disorientate nearby foes. Conversion fields
+Conversion fields steal the force of an attack, rendering it less harmful, and then release that force in a blinding flash of light that can stun or disorientate nearby foes. Conversion fields are contained in the iconic Rosarius devices worn by Space Marine Chaplains and agents of the Ecclesiarchy, but are also mounted in more esoteric settings. If the field blocks more than 12 points of Damage from a single attack, the release of light is strong enough to act as a photon flash grenade burst centred on the wearer (ROGUE TRADER, page 126). The character wearing the conversion field is unaffected by this burst of light. Protection Rating: 50
 
 _Source: RT Into the Storm, p. 132 (described under “Conversion Field (Locke-pattern)”)_
 

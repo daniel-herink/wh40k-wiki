@@ -40,6 +40,6 @@ _Source: RT Tau Character Guide, p. 38_
 
 ### Rogue Trader – Fear and Loathing 1.5.2 (fan)
 
-Crisis, Riptide Secondary 90m -/-/4 1d10+12X 4 Homing Extremely Rare
+Similar to the Imperium’s meltaguns, but larger and with a superior range, the Fusion Blaster is used to crack open vehicles and fortifications alike. The Fusion Blaster can also be overloaded to produce the Fusion Blade, a devastating if unstable surge of sword-like energy. Melta: Double penetration in Short Range or closer Power Outage: Weapon deactivates if dubs rolled to hit in melee mode only
 
-_Source: RT Fear and Loathing 1.5.2, p. 81 (fan)_
+_Source: RT Fear and Loathing 1.5.2, p. 80 (fan)_

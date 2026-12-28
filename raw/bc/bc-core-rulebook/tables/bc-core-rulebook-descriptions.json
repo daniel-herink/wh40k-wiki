@@ -1395,8 +1395,8 @@
    "chapter": 5,
    "page": 161,
    "heading": "NOISE MARINE BLASTMASTER",
-   "text": "The Noise Marines of Slaanesh are warriors whose senses are jaded and dulled by centuries of excess. Only the most extreme sensations stir them, hence their use of sonic weaponry. The louder and more discordant the noise, the more extreme the emotional reaction provoked, and sonic weapons use sonic waves to produce deafeningly loud, psycho-sonically and pyrotechnically explosive results. The Blastmaster is a heavy weapon that focuses a throbbing bass note into an explosive crescendo that can burst eyeballs and rupture",
-   "chars": 523,
+   "text": "The Noise Marines of Slaanesh are warriors whose senses are jaded and dulled by centuries of excess. Only the most extreme sensations stir them, hence their use of sonic weaponry. The louder and more discordant the noise, the more extreme the emotional reaction provoked, and sonic weapons use sonic waves to produce deafeningly loud, psycho-sonically and pyrotechnically explosive results. The Blastmaster is a heavy weapon that focuses a throbbing bass note into an explosive crescendo that can burst eyeballs and rupture organs. The punishing sonic waves can even rupture and shatter armour, making the Blastmaster an effective anti-tank weapon. A Blastmaster can be fired on two settings. If on the “Explosive Crescendo” setting, it counts as a Heavy Weapon in all respects. If on the “Hail of Noise” setting, it fires off short, discordant riffs instead of a single pulse, allowing it to be fired on the move. Then it counts as a Basic Weapon in all respects.",
+   "chars": 964,
    "categories": [
     {
      "heading": "Using Sonic Weaponry",
@@ -1419,8 +1419,8 @@
    "chapter": 5,
    "page": 161,
    "heading": "NOISE MARINE BLASTMASTER",
-   "text": "The Noise Marines of Slaanesh are warriors whose senses are jaded and dulled by centuries of excess. Only the most extreme sensations stir them, hence their use of sonic weaponry. The louder and more discordant the noise, the more extreme the emotional reaction provoked, and sonic weapons use sonic waves to produce deafeningly loud, psycho-sonically and pyrotechnically explosive results. The Blastmaster is a heavy weapon that focuses a throbbing bass note into an explosive crescendo that can burst eyeballs and rupture",
-   "chars": 523,
+   "text": "The Noise Marines of Slaanesh are warriors whose senses are jaded and dulled by centuries of excess. Only the most extreme sensations stir them, hence their use of sonic weaponry. The louder and more discordant the noise, the more extreme the emotional reaction provoked, and sonic weapons use sonic waves to produce deafeningly loud, psycho-sonically and pyrotechnically explosive results. The Blastmaster is a heavy weapon that focuses a throbbing bass note into an explosive crescendo that can burst eyeballs and rupture organs. The punishing sonic waves can even rupture and shatter armour, making the Blastmaster an effective anti-tank weapon. A Blastmaster can be fired on two settings. If on the “Explosive Crescendo” setting, it counts as a Heavy Weapon in all respects. If on the “Hail of Noise” setting, it fires off short, discordant riffs instead of a single pulse, allowing it to be fired on the move. Then it counts as a Basic Weapon in all respects.",
+   "chars": 964,
    "categories": [
     {
      "heading": "Using Sonic Weaponry",
@@ -2974,8 +2974,8 @@
    "chapter": 5,
    "page": 171,
    "heading": "SPREAD LIMITER",
-   "text": "An extended barrel and chamber compressors mean that each round in a burst or shatter shot retains a closer grouping. When determining hit locations for Semi and Full Auto bursts using",
-   "chars": 184,
+   "text": "An extended barrel and chamber compressors mean that each round in a burst or shatter shot retains a closer grouping. When determining hit locations for Semi and Full Auto bursts using Table 7-2: Multiple Hits (see page 240), each location is struck twice before moving on to the next location indicated. Weapons with the Scatter Special Quality with this upgrade suffer no reduction to their Damage for firing at Long range, but gain no bonus to hit at any range.",
+   "chars": 464,
    "categories": []
   },
   {
@@ -4185,8 +4185,8 @@
    "chapter": 5,
    "page": 180,
    "heading": "CLIP/DROP HARNESS",
-   "text": "These are useful when operating on rooftops or rappelling down buildings and consist of a coiled safety line with a",
-   "chars": 115,
+   "text": "These are useful when operating on rooftops or rappelling down buildings and consist of a coiled safety line with a stout magnetic or hook fixture, all attached to a belt or torso harness. A character using a clip harness to descend a vertical surface gains a +30 bonus to Climb Tests and cannot fall if they fail. Common harnesses can hold 150kg, while Good can support 200 kg.",
+   "chars": 378,
    "categories": []
   },
   {
@@ -4305,8 +4305,8 @@
    "chapter": 5,
    "page": 181,
    "heading": "RESPIRATOR/GAS MASK",
-   "text": "A simple breathing mask that covers the nose and mouth or entire face, these offer much better protection than filtration",
-   "chars": 121,
+   "text": "A simple breathing mask that covers the nose and mouth or entire face, these offer much better protection than filtration plugs. A character wearing a respirator gains a +30 bonus to Toughness Tests made to resist the effects of gas and may reroll failed results. Good Craftsmanship models add another +10 bonus, while poor models must be replaced after 10 hours usage as the filter becomes clogged and unusable.",
+   "chars": 412,
    "categories": []
   },
   {
@@ -4455,8 +4455,8 @@
    "chapter": 5,
    "page": 183,
    "heading": "LHO STICKS",
-   "text": "A commonly-used mild narcotic, lho is made from dried plant leaves, which when set alight produce a smoke that carries the addictive drug into the lungs. The leaves are wrapped with special papers or whole leaves to create a stick, easy to carry and easy to use. Some users make their own (perhaps not trusting others in this matter) while most use the massproduced sticks. Higher-end versions may be made from",
-   "chars": 410,
+   "text": "A commonly-used mild narcotic, lho is made from dried plant leaves, which when set alight produce a smoke that carries the addictive drug into the lungs. The leaves are wrapped with special papers or whole leaves to create a stick, easy to carry and easy to use. Some users make their own (perhaps not trusting others in this matter) while most use the massproduced sticks. Higher-end versions may be made from compressed whole leaves wrapped together into a thicker stick, or instead use special pipes to hold the burning leaves. Inhaling lho puts the user in a mildly relaxed state for 1d5 hours but otherwise has no in-game effects.",
+   "chars": 635,
    "categories": []
   },
   {
@@ -5118,6 +5118,21 @@
   {
    "table": 29,
    "row": 0,
+   "name": "Eclipse Pulsator",
+   "kind": "gear",
+   "table_page": 187,
+   "section": null,
+   "match": "exact",
+   "chapter": 5,
+   "page": 186,
+   "heading": "ECLIPSE PULSATOR",
+   "text": "These archeotech devices are a common find for scavengers picking through the ancient ruins on Kurse. Members of the Dark Mechanicus have spent decades puzzling over these relics and have yet to unlock their secrets. The smooth metal device slowly builds up a charge until it can be felt vibrating and humming with energy. When triggered, the device emanates a pulse of energy that negates any force fields, psychic protections, or other unnatural defences within 10 metres of the device for 1d5 rounds. Once used, the device requires a day to recharge before it can be used again.",
+   "chars": 581,
+   "categories": []
+  },
+  {
+   "table": 30,
+   "row": 0,
    "name": "Combat Webbing Harness",
    "kind": "gear",
    "table_page": 189,
@@ -5131,7 +5146,7 @@
    "categories": []
   },
   {
-   "table": 29,
+   "table": 30,
    "row": 1,
    "name": "Grav Chute",
    "kind": "gear",
@@ -5146,7 +5161,7 @@
    "categories": []
   },
   {
-   "table": 29,
+   "table": 30,
    "row": 2,
    "name": "Helmet Augmentations",
    "kind": "gear",
@@ -5161,7 +5176,7 @@
    "categories": []
   },
   {
-   "table": 29,
+   "table": 30,
    "row": 3,
    "name": "Jump Pack",
    "kind": "gear",
@@ -5176,7 +5191,7 @@
    "categories": []
   },
   {
-   "table": 29,
+   "table": 30,
    "row": 4,
    "name": "Melta-bomb",
    "kind": "gear",
@@ -5186,12 +5201,12 @@
    "chapter": 5,
    "page": 188,
    "heading": "MELTA-BOMB",
-   "text": "Perhaps the most powerful portable explosive in existence, melta-bombs use mango-adhesives to adhere to metallic surfaces where they detonate with a lethal shaped charge of intense heat, similar in effect to a melta weapon. They are ideal for destroying bulkheads, vehicle hulls, and other heavily armoured targets. The common Imperial variety is roughly domed in shape but heavy and unwieldy. Handles on the casing instead allow the user to heft the bomb and slap it into place against the target surface but are impractical to throw (especially should the explosive side be facing the",
-   "chars": 586,
+   "text": "Perhaps the most powerful portable explosive in existence, melta-bombs use mango-adhesives to adhere to metallic surfaces where they detonate with a lethal shaped charge of intense heat, similar in effect to a melta weapon. They are ideal for destroying bulkheads, vehicle hulls, and other heavily armoured targets. The common Imperial variety is roughly domed in shape but heavy and unwieldy. Handles on the casing instead allow the user to heft the bomb and slap it into place against the target surface but are impractical to throw (especially should the explosive side be facing the user when it detonates). A melta-bomb explodes with 6d10 E Damage, Penetration 12 with a range of two meters. Any survivors must take an Agility Test or catch on fire.",
+   "chars": 754,
    "categories": []
   },
   {
-   "table": 29,
+   "table": 30,
    "row": 5,
    "name": "Psychic Hood",
    "kind": "gear",
@@ -5206,7 +5221,7 @@
    "categories": []
   },
   {
-   "table": 30,
+   "table": 31,
    "row": 0,
    "name": "Ballistic Mechadendrite",
    "kind": "gear",
@@ -5221,7 +5236,7 @@
    "categories": []
   },
   {
-   "table": 30,
+   "table": 31,
    "row": 1,
    "name": "Bionic Arm",
    "kind": "gear",
@@ -5236,7 +5251,7 @@
    "categories": []
   },
   {
-   "table": 30,
+   "table": 31,
    "row": 2,
    "name": "Bionic Legs/Locomotion",
    "kind": "gear",
@@ -5251,7 +5266,7 @@
    "chars": 512
   },
   {
-   "table": 30,
+   "table": 31,
    "row": 3,
    "name": "Bionic Respiratory System",
    "kind": "gear",
@@ -5266,7 +5281,7 @@
    "categories": []
   },
   {
-   "table": 30,
+   "table": 31,
    "row": 4,
    "name": "Black Blood",
    "kind": "gear",
@@ -5281,7 +5296,7 @@
    "categories": []
   },
   {
-   "table": 30,
+   "table": 31,
    "row": 5,
    "name": "Blade-tines",
    "kind": "gear",
@@ -5296,7 +5311,7 @@
    "categories": []
   },
   {
-   "table": 30,
+   "table": 31,
    "row": 6,
    "name": "Cerebral Implants",
    "kind": "gear",
@@ -5311,7 +5326,7 @@
    "categories": []
   },
   {
-   "table": 30,
+   "table": 31,
    "row": 7,
    "name": "Chem Injector",
    "kind": "gear",
@@ -5326,7 +5341,7 @@
    "categories": []
   },
   {
-   "table": 30,
+   "table": 31,
    "row": 8,
    "name": "Cranial Armour",
    "kind": "gear",
@@ -5341,7 +5356,7 @@
    "categories": []
   },
   {
-   "table": 30,
+   "table": 31,
    "row": 9,
    "name": "Cybernetic Senses",
    "kind": "gear",
@@ -5356,7 +5371,7 @@
    "categories": []
   },
   {
-   "table": 30,
+   "table": 31,
    "row": 10,
    "name": "Embedded Auspex",
    "kind": "gear",
@@ -5371,7 +5386,7 @@
    "categories": []
   },
   {
-   "table": 30,
+   "table": 31,
    "row": 11,
    "name": "Flesh Replenishment",
    "kind": "gear",
@@ -5386,7 +5401,7 @@
    "categories": []
   },
   {
-   "table": 30,
+   "table": 31,
    "row": 12,
    "name": "Ferric Lure Implants",
    "kind": "gear",
@@ -5401,7 +5416,7 @@
    "categories": []
   },
   {
-   "table": 30,
+   "table": 31,
    "row": 13,
    "name": "Luminen Capacitor",
    "kind": "gear",
@@ -5411,12 +5426,12 @@
    "chapter": 5,
    "page": 192,
    "heading": "LUMINEN CAPACITORS",
-   "text": "The Heretic’s internal energies, either through biological or artificial sources, are channelled into capacitors buried into the flesh where they can be tapped to recharge items or even released in devastating attacks. With a successful Toughness Test, the character may recharge or power machinery. This requires one minute of mental focus and meditation. The difficulty of the Toughness",
-   "chars": 388,
+   "text": "The Heretic’s internal energies, either through biological or artificial sources, are channelled into capacitors buried into the flesh where they can be tapped to recharge items or even released in devastating attacks. With a successful Toughness Test, the character may recharge or power machinery. This requires one minute of mental focus and meditation. The difficulty of the Toughness Test varies depending on the nature of the powered system. • Ordinary (+10): Simple Power Cell, Illuminator • Challenging (+0): Weapon Charge Pack, Data-Slate, Bridge Terminal • Difficult (–10): Shuttle electronics, Servo-Skull • Hard (–20): Lascannon Charge Pack, Servitor, Bridge Hololith • Very Hard (–30): Cogitator Core, Reactor Machine Spirit, Xenos Technology The device call also be used offensively, however it requires Talents to use properly (see page 127). Only a Heretic with Mechanicus Implants may use this device. Poor Craftsmanship variants impose a –10 penalty to all Toughness Tests made to use them (in effect, the Toughness Tests become one Degree more difficult). Good Craftsmanship variants grant a +10 bonus to all Toughness Tests made to use them (in effect, making the Tests one Degree easier).",
+   "chars": 1209,
    "categories": []
   },
   {
-   "table": 30,
+   "table": 31,
    "row": 14,
    "name": "Interface Port",
    "kind": "gear",
@@ -5431,7 +5446,7 @@
    "categories": []
   },
   {
-   "table": 30,
+   "table": 31,
    "row": 15,
    "name": "Internal Reservoir",
    "kind": "gear",
@@ -5446,7 +5461,7 @@
    "categories": []
   },
   {
-   "table": 30,
+   "table": 31,
    "row": 16,
    "name": "Servo-Arm",
    "kind": "gear",
@@ -5461,7 +5476,7 @@
    "categories": []
   },
   {
-   "table": 30,
+   "table": 31,
    "row": 17,
    "name": "Maglev Coils",
    "kind": "gear",
@@ -5476,7 +5491,7 @@
    "categories": []
   },
   {
-   "table": 30,
+   "table": 31,
    "row": 18,
    "name": "Manipulator Mechadendrite",
    "kind": "gear",
@@ -5491,7 +5506,7 @@
    "categories": []
   },
   {
-   "table": 30,
+   "table": 31,
    "row": 19,
    "name": "Mechanicus Assimilation",
    "kind": "gear",
@@ -5506,7 +5521,7 @@
    "categories": []
   },
   {
-   "table": 30,
+   "table": 31,
    "row": 20,
    "name": "Medicae/Torture Mechadendrite",
    "kind": "gear",
@@ -5521,7 +5536,7 @@
    "categories": []
   },
   {
-   "table": 30,
+   "table": 31,
    "row": 21,
    "name": "Mind Impulse Unit (MIU)",
    "kind": "gear",
@@ -5536,7 +5551,7 @@
    "categories": []
   },
   {
-   "table": 30,
+   "table": 31,
    "row": 22,
    "name": "Nerve Induction Tines",
    "kind": "gear",
@@ -5551,7 +5566,7 @@
    "categories": []
   },
   {
-   "table": 30,
+   "table": 31,
    "row": 23,
    "name": "Optical Mechadendrite",
    "kind": "gear",
@@ -5566,7 +5581,7 @@
    "categories": []
   },
   {
-   "table": 30,
+   "table": 31,
    "row": 24,
    "name": "Pheromone Generator",
    "kind": "gear",
@@ -5581,7 +5596,7 @@
    "categories": []
   },
   {
-   "table": 30,
+   "table": 31,
    "row": 25,
    "name": "Respiratory Implant",
    "kind": "gear",
@@ -5596,7 +5611,7 @@
    "categories": []
   },
   {
-   "table": 30,
+   "table": 31,
    "row": 26,
    "name": "Skeletal Petrifaction",
    "kind": "gear",
@@ -5611,7 +5626,7 @@
    "categories": []
   },
   {
-   "table": 30,
+   "table": 31,
    "row": 27,
    "name": "Synthmuscle",
    "kind": "gear",
@@ -5626,7 +5641,7 @@
    "categories": []
   },
   {
-   "table": 30,
+   "table": 31,
    "row": 28,
    "name": "Tox Nails",
    "kind": "gear",
@@ -5637,7 +5652,7 @@
    "categories": []
   },
   {
-   "table": 30,
+   "table": 31,
    "row": 29,
    "name": "Utility Mechadendrite",
    "kind": "gear",
@@ -5652,7 +5667,7 @@
    "categories": []
   },
   {
-   "table": 31,
+   "table": 32,
    "row": 0,
    "name": "Goreseeker",
    "kind": "weapon-ranged",
@@ -5667,7 +5682,7 @@
    "categories": []
   },
   {
-   "table": 31,
+   "table": 32,
    "row": 1,
    "name": "Vilemaw",
    "kind": "weapon-ranged",
@@ -5682,7 +5697,7 @@
    "categories": []
   },
   {
-   "table": 31,
+   "table": 32,
    "row": 2,
    "name": "An’garrach",
    "kind": "weapon-ranged",
@@ -5692,12 +5707,12 @@
    "chapter": 5,
    "page": 203,
    "heading": "AN’GARRACH",
-   "text": "A weapon perhaps more infested than possessed, An’garrach has a long history and has changed hands more times than anyone cares to recollect. A Legion chainsword containing the bound essence of one or more Nurglings, An’garrach exists to spread illness, and",
-   "chars": 257,
+   "text": "A weapon perhaps more infested than possessed, An’garrach has a long history and has changed hands more times than anyone cares to recollect. A Legion chainsword containing the bound essence of one or more Nurglings, An’garrach exists to spread illness, and is too stupid a creature to realise the indignity of its situation. More enthusiastic than most daemon weapons, it revs its motor and drools pus-filled oil with annoying regularity, perhaps explaining its frequent change of ownership. An’garrach is a Legion Chainsword with a Willpower of 28, a Binding Strength of 3, and the Degeneration attribute, inflicting 1d10 Agility Damage with every wounding hit.",
+   "chars": 663,
    "categories": []
   },
   {
-   "table": 31,
+   "table": 32,
    "row": 3,
    "name": "Krz’at’tchal the Soulburner",
    "kind": "weapon-ranged",
@@ -5712,7 +5727,7 @@
    "chars": 655
   },
   {
-   "table": 31,
+   "table": 32,
    "row": 4,
    "name": "Nach’ra’ael the Hungering",
    "kind": "weapon-ranged",

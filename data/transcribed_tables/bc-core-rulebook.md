@@ -53,3 +53,11 @@ Tables whose layout the extractor misreads (centred or wrapped cells, sub-rows n
 | Vac-Sealed | +2 kg | Mesh, Carapace, or Power Armour that covers all locations |
 
 † Weight is per location.
+
+## p187 gear | Table 5—16: Tools
+
+The row the printed table leaves out; weight and availability from the Black Crusade errata, p. 3.
+
+| Name | Wt | Availability |
+|---|---|---|
+| Eclipse Pulsator | 3 kg | Very Rare |

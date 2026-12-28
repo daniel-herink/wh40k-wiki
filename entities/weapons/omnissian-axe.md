@@ -3,7 +3,7 @@ title: "Omnissian Axe"
 slug: omnissian-axe
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dh1, rt, dw, ow, dh2]
 tags: [weapon, line-dh1, line-rt, line-dw, line-ow, line-dh2]
 sources:
@@ -42,7 +42,7 @@ aliases: ["Omnisian Axe", "Omnissian Axe (Astartes-Pattern)", "Omnissian Axe (So
 
 **Class:** Melee (Power)
 
-A holy icon of the Cult Mechanicus, the Omnisian axe or glaive is granted to adepts who have shown their faith to the Machine God in battle. No common weapon, it is forged with the finest materials and using secrets of tempering and field generation. These fearsome weapons have no equal amongst power weapons. Saw-toothed and marked with sacred equations, to the followers of the Machine God, the bearer of an Omnisian glaive is a most blessed figure, a furious incarnation of the Machine God’s power in war. Omnisian Axe
+A holy icon of the Cult Mechanicus, the Omnisian axe or glaive is granted to adepts who have shown their faith to the Machine God in battle. No common weapon, it is forged with the finest materials and using secrets of tempering and field generation. These fearsome weapons have no equal amongst power weapons. Saw-toothed and marked with sacred equations, to the followers of the Machine God, the bearer of an Omnisian glaive is a most blessed figure, a furious incarnation of the Machine God’s power in war.
 
 _Source: DH1 The Inquisitor's Handbook, p. 137_
 

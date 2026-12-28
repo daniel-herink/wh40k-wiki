@@ -3,7 +3,7 @@ title: "Eviscerator"
 slug: eviscerator
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dh1, rt, ow, dh2]
 tags: [weapon, line-dh1, line-rt, line-ow, line-dh2]
 sources:
@@ -32,7 +32,7 @@ class: ["Melee"]
 
 ## Description
 
-Favoured by Ecclesiarchy zealots and witch-hunters, the eviscerator is an obscenely large double-handed chain weapon fitted with a crude version of the disruption field generator more commonly found on power-blades. Although very unwieldy and tiring to use, the eviscerator is fully capable of ripping an armoured man in half or tearing open the most blasphemously corrupted mutant in a single stroke. Any character that rolls 96–00 on their attack roll while wielding an eviscerator risks losing control of the roaring chain blade and must succeed on an Agility Test or take Damage as if struck by the weapon (including the wielder’s SB). Table 5-2 Melee Weapons
+Favoured by Ecclesiarchy zealots and witch-hunters, the eviscerator is an obscenely large double-handed chain weapon fitted with a crude version of the disruption field generator more commonly found on power-blades. Although very unwieldy and tiring to use, the eviscerator is fully capable of ripping an armoured man in half or tearing open the most blasphemously corrupted mutant in a single stroke. Any character that rolls 96–00 on their attack roll while wielding an eviscerator risks losing control of the roaring chain blade and must succeed on an Agility Test or take Damage as if struck by the weapon (including the wielder’s SB).
 
 _Source: DH1 Blood of Martyrs, p. 117_
 

@@ -43,8 +43,8 @@
    "chapter": 2,
    "page": 44,
    "heading": "Digi-Weapon",
-   "text": "Impossibly advanced, the digi-weapons of the enigmatic Jokaero slip easily onto a user’s fingers like rings and fire either with a simple press of a button or by squeezing the band. The weapons themselves vary immensely and never seem to completely run out of ammunition, a facet of their design that remains a mystery to the Adeptus Mechanicus.",
-   "chars": 345,
+   "text": "Impossibly advanced, the digi-weapons of the enigmatic Jokaero slip easily onto a user’s fingers like rings and fire either with a simple press of a button or by squeezing the band. The weapons themselves vary immensely and never seem to completely run out of ammunition, a facet of their design that remains a mystery to the Adeptus Mechanicus. Table 2–1: Armoury Imperialis on page 44 lists the most common digi-weapon, which incorporates the profile of a laspistol. Other digi-weapon types can include ones incorporating the profile of a flamer, grav pistol, inferno pistol, needle pistol, plasma pistol, or others at the GM’s discretion, by using that weapon’s damage, penetration, and weapon qualities. The rate of fire, range, and clip size are always set to the values listed in Table 2–1: Armoury Imperialis (see page 44), no matter the weapon’s normal values. Digi-weapons are worn as rings and do not prevent the hand from performing other tasks. They take one hour to recharge between shots, cannot be modified, and always have an Availability of Near Unique.",
+   "chars": 1070,
    "categories": []
   },
   {
@@ -223,8 +223,8 @@
    "chapter": 2,
    "page": 46,
    "heading": "Stasis Cage",
-   "text": "The Stasis Cage is a fast and portable method of holding xenos creatures for further study. Consecrated for use during one of the many Askellian Purgation Wars against a now-forgotten alien race, many still exist for use by Inquisitors of the Ordo Xenos, elite bounty hunters, and Faceless Trade hunters. A Stasis Cage generates a field large enough to hold anything with a Size trait of 7 or lower that does not possess the Incorporeal trait for five hours (if using the battery pack), or indefinitely if",
-   "chars": 505,
+   "text": "The Stasis Cage is a fast and portable method of holding xenos creatures for further study. Consecrated for use during one of the many Askellian Purgation Wars against a now-forgotten alien race, many still exist for use by Inquisitors of the Ordo Xenos, elite bounty hunters, and Faceless Trade hunters. A Stasis Cage generates a field large enough to hold anything with a Size trait of 7 or lower that does not possess the Incorporeal trait for five hours (if using the battery pack), or indefinitely if connected to a power source. A creature inside cannot take any actions, and characters outside cannot attack or interact with anything inside. The cage itself is compact and unfurls into a flat circular plate three metres across. It activates via a small remote mechanism; once active, it can hover with its captive two metres above ground and can be pushed or towed as desired.",
+   "chars": 884,
    "categories": []
   },
   {
@@ -283,8 +283,8 @@
    "chapter": 2,
    "page": 47,
    "heading": "Eldar Power Sword",
-   "text": "A sleek, elegant weapon that puts the designs",
-   "chars": 45,
+   "text": "A sleek, elegant weapon that puts the designs of any Askellian forge world to shame, an Eldar power sword’s keen balance and lightweight grip makes it an excellent duelling blade. It is often seen as a sign of status amongst Rogue Traders as well as Ordo Xenos Inquisitors in the sector to possess one, either as a gift from alien partners or as spoils from battle.",
+   "chars": 365,
    "categories": []
   },
   {
@@ -313,8 +313,8 @@
    "chapter": 2,
    "page": 47,
    "heading": "Shardcarbine",
-   "text": "A more compact version of the basic splinter rifle, this weapon is often used in boarding actions to capture fresh slaves, and also features prominently in some of the xenos mercenary bands",
-   "chars": 189,
+   "text": "A more compact version of the basic splinter rifle, this weapon is often used in boarding actions to capture fresh slaves, and also features prominently in some of the xenos mercenary bands that operate in Askellian space. Though it has a shorter range, the shard carbine makes up for this with greater firepower.",
+   "chars": 313,
    "categories": []
   },
   {
@@ -624,8 +624,8 @@
    "chapter": 2,
    "page": 51,
    "heading": "Pulse Carbine",
-   "text": "Few examples of a pulse weapon exists outside of Kroot hands in Askellian space, making the weapon’s details yet another aspect",
-   "chars": 127,
+   "text": "Few examples of a pulse weapon exists outside of Kroot hands in Askellian space, making the weapon’s details yet another aspect of their enigma. Each pulse carbine contains an integrated grenade launcher, making it capable of firing photon grenades as well as the standard plasma pulse rounds.",
+   "chars": 293,
    "categories": []
   },
   {
@@ -639,8 +639,8 @@
    "chapter": 2,
    "page": 51,
    "heading": "Pulse Carbine",
-   "text": "Few examples of a pulse weapon exists outside of Kroot hands in Askellian space, making the weapon’s details yet another aspect",
-   "chars": 127,
+   "text": "Few examples of a pulse weapon exists outside of Kroot hands in Askellian space, making the weapon’s details yet another aspect of their enigma. Each pulse carbine contains an integrated grenade launcher, making it capable of firing photon grenades as well as the standard plasma pulse rounds.",
+   "chars": 293,
    "categories": [
     {
      "heading": "Photon Grenades",
@@ -768,8 +768,8 @@
    "chapter": 2,
    "page": 52,
    "heading": "Resonance Arc",
-   "text": "Instead of an expected exotic particle beam, when the adepts of Core Theta first managed to activate this device, it instead emitted a single arc of lightning that danced",
-   "chars": 170,
+   "text": "Instead of an expected exotic particle beam, when the adepts of Core Theta first managed to activate this device, it instead emitted a single arc of lightning that danced across the laboratory. Tech-Priests and servitors alike were killed before the arc dissipated, leaving behind shattered bionics and scorched skeletons. When a character using a resonance arc rolls a 9 or 10 for damage, or kills a target, a bolt of electricity arcs from the original target to a randomly selected target within 5 metres, inflicting an additional automatic hit with the weapon’s profile on the new target’s Body location. This extra hit can result in further additional hits as the arc leaps from target to target.",
+   "chars": 700,
    "categories": []
   },
   {

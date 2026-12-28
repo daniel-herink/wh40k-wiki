@@ -3,7 +3,7 @@ title: "Armour Upgrades"
 slug: gear/armour-upgrades
 type: gear-category
 created: 2026-12-22
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dh1, rt, bc, dh2]
 tags: [gear, armour-upgrades] 
 sources:
@@ -311,7 +311,7 @@ _Source: DH1 Power Armour, p. 7 (fan)_
 
 ### Description
 
-Crafted in a similar way to Night Cloaks (see page 140 in the Rogue TRadeR rulebook), this armour’s surface absorbs almost all ambient light, while the undersuit contains almost all the wearer’s body heat. When the armour is completely sealed, the user can disappear into the dark, hidden even from
+Crafted in a similar way to Night Cloaks (see page 140 in the Rogue TRadeR rulebook), this armour’s surface absorbs almost all ambient light, while the undersuit contains almost all the wearer’s body heat. When the armour is completely sealed, the user can disappear into the dark, hidden even from thermal imaging. Attempts have been made to combine this technology with power armour, but the immense amounts of heat the armour generates swiftly renders the suit impossible to wear if it cannot be released. Effect: Armour with this upgrade grants the user a +30 bonus to [Concealment](../skills/concealment-skill.md) Tests when in the dark, even when there is no applicable terrain. The heat contained within the armour means that it swiftly becomes unbearable to wear, forcing the wearer to pass a Challenging (+0) Toughness Test or suffer a level of fatigue for every hour of heavy exertion. Upgrades: Any suit of armour that covers all locations, with the exception of Power Armour.
 
 _Source: RT Hostile Acquisitions, p. 64_
 

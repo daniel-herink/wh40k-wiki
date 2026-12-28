@@ -208,8 +208,8 @@
    "chapter": 2,
    "page": 44,
    "heading": "Rune Weapon",
-   "text": "A theory based on conjecture and the tales of madmen, many believe that these are Daemon weapons freed of their unholy inhabitants. Blackened and scarred, these weapons seem to function normally, yet each still keeps a little of the daemonic essence that once filled it with terrible power. A rune weapon can take the form of any Low-Tech melee weapon; it uses the profile for that weapon, with",
-   "chars": 394,
+   "text": "A theory based on conjecture and the tales of madmen, many believe that these are Daemon weapons freed of their unholy inhabitants. Blackened and scarred, these weapons seem to function normally, yet each still keeps a little of the daemonic essence that once filled it with terrible power. A rune weapon can take the form of any Low-Tech melee weapon; it uses the profile for that weapon, with the Primitive quality removed if it was present. It gains the Tainted, Tearing, and Vengeful (8) qualities and cannot be destroyed by a weapon with the Power Field quality. Whenever a character wielding a rune weapon triggers Righteous Fury, he gains 1d5 Corruption points.",
+   "chars": 668,
    "categories": []
   },
   {
@@ -283,8 +283,8 @@
    "chapter": 2,
    "page": 44,
    "heading": "Power Shield",
-   "text": "When encased in a power field, these large shields offer excellent protection against attacks that would rip apart",
-   "chars": 114,
+   "text": "When encased in a power field, these large shields offer excellent protection against attacks that would rip apart mundane armours. Ordo Malleus Inquisitors and their Acolytes often adorn their power shields with heraldry showing the foes banished back to the Warp and other previous victories. A power shield adds 4 Armour points to the wearer’s Body and the Arm holding the shield.",
+   "chars": 383,
    "categories": []
   },
   {
@@ -448,8 +448,8 @@
    "chapter": 2,
    "page": 46,
    "heading": "Unguents of Warding",
-   "text": "Unguents of Warding grant the bearer robust protection against Warp entities and psychic attacks, but take considerable time and skill to apply. Effect: Working the unguents onto armour takes roughly one hour, and empties one container for each hit location treated. As part of the process, careful rituals must also be performed to inscribe runes and litanies into the armour. This",
-   "chars": 382,
+   "text": "Unguents of Warding grant the bearer robust protection against Warp entities and psychic attacks, but take considerable time and skill to apply. Effect: Working the unguents onto armour takes roughly one hour, and empties one container for each hit location treated. As part of the process, careful rituals must also be performed to inscribe runes and litanies into the armour. This requires a Hard (–20) Scholastic Lore (Occult) or Forbidden Lore (Imperial Creed) test for each location; failure means the unguents must be cleaned off that location and the ritual started again. For each hit location treated with Unguents of Warding, the armour grants its wearer a +5 bonus to tests to resist Fear caused by characters with the Daemonic trait and to resist psychic powers. The effects of the unguents last for one month (or less due to wear and tear or contamination, at the GM’s discretion). Used With: Any armour.",
+   "chars": 917,
    "categories": []
   },
   {
@@ -478,8 +478,8 @@
    "chapter": 2,
    "page": 47,
    "heading": "Heavy Power Armour",
-   "text": "Granted to but a few outside of the elite Adeptus Astartes and the Adepta Sororitas, power armour has been a part of the Imperium since the Emperor’s conquest of Terra. Inquisitors, and sometimes their most honoured of Acolytes, are on occasion granted these ancient protective suits when facing the most powerful of foes. Heavy power armour grants the wearer the Auto-Stabilised and Unnatural Strength (1) trait, and increases the value of his Size (X) trait by 1. When used with the detachable helmet, it is environmentally sealed with its own oxygen supply and vox-",
-   "chars": 568,
+   "text": "Granted to but a few outside of the elite Adeptus Astartes and the Adepta Sororitas, power armour has been a part of the Imperium since the Emperor’s conquest of Terra. Inquisitors, and sometimes their most honoured of Acolytes, are on occasion granted these ancient protective suits when facing the most powerful of foes. Heavy power armour grants the wearer the Auto-Stabilised and Unnatural Strength (1) trait, and increases the value of his Size (X) trait by 1. When used with the detachable helmet, it is environmentally sealed with its own oxygen supply and vox-caster systems. Its power supply can operate for 2d5 hours before recharging or refueling is needed, and while powered the suit’s weight does not count towards the user’s carry limit (see page 248 of the Dark Heresy Core Rulebook).",
+   "chars": 799,
    "categories": []
   },
   {
@@ -493,8 +493,8 @@
    "chapter": 2,
    "page": 47,
    "heading": "Icon of the Just",
-   "text": "A proud, glowing symbol of Inquisitorial",
-   "chars": 40,
+   "text": "A proud, glowing symbol of Inquisitorial might, each Icon of the Just projects a personal force field strong enough to block both mortal weaponry and the devastating attacks of daemonic entities. Often stylised as small hammers or symbols of the Inquisition, few except the Ordo Malleus’ most trusted and devoted Daemonhunters receive these blessed devices. Each Icon of the Just also contains holy wards that repel Warpspawn. Opponents with the Daemonic trait suffer a –10 penalty to attack tests and Focus Power tests against the wearer.",
+   "chars": 539,
    "categories": []
   },
   {

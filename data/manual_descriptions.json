@@ -2337,5 +2337,93 @@
     "30cm long metal rod"
    ]
   ]
+ },
+ {
+  "slug": "rt-fear-and-loathing-1-5-2",
+  "name": "Fusion Blaster",
+  "page": 80,
+  "heading": "FUSION BLASTER",
+  "also": [
+   [
+    80,
+    "Melta: Double penetration"
+   ],
+   [
+    80,
+    "Power Outage: Weapon"
+   ]
+  ]
+ },
+ {
+  "slug": "rt-fear-and-loathing-1-5-2",
+  "name": "Plasma Rifle",
+  "page": 80,
+  "heading": "PLASMA RIFLE"
+ },
+ {
+  "slug": "rt-fear-and-loathing-1-5-2",
+  "name": "C/C Node and MSSS",
+  "page": 82,
+  "heading": "COMMAND / CONTROL NODE AND MULTI-SPECTRUM SENSOR SUITE"
+ },
+ {
+  "slug": "rt-fear-and-loathing-1-5-2",
+  "name": "Iridium Armor",
+  "page": 82,
+  "heading": "IRIDIUM ARMOR"
+ },
+ {
+  "slug": "rt-fear-and-loathing-1-5-2",
+  "name": "Shielded Missile Drone",
+  "page": 82,
+  "heading": "SHIELDED MISSILE DRONE"
+ },
+ {
+  "slug": "rt-the-fringe-is-yours",
+  "name": "Sanctuary",
+  "page": 103,
+  "heading": "SANCTUARY (RELIC)"
+ },
+ {
+  "slug": "rt-the-fringe-is-yours",
+  "name": "Core Drill",
+  "page": 103,
+  "heading": "CORE DRILL (RELIC)"
+ },
+ {
+  "slug": "rt-the-fringe-is-yours",
+  "name": "Starmist Raiment",
+  "page": 135,
+  "heading": "STARMIST RAIMENT"
+ },
+ {
+  "slug": "dh1-the-inquisitor-s-handbook",
+  "name": "Double Flail",
+  "page": 97,
+  "heading": "Double Flail, Penolpass"
+ },
+ {
+  "slug": "dh1-disciples-of-the-dark-gods",
+  "name": "Fra’al Glass Knife",
+  "page": 75,
+  "heading": "Fra’al Glass Knife"
+ },
+ {
+  "slug": "rt-fear-and-loathing-1-5-2",
+  "name": "Phylactery",
+  "page": 94,
+  "heading": "PHYLACTERY"
+ },
+ {
+  "slug": "rt-the-fringe-is-yours",
+  "name": "Shadow Stone",
+  "page": 136,
+  "heading": "SHADOW STONE"
+ },
+ {
+  "slug": "rt-the-fringe-is-yours",
+  "name": "The Ghoulmask",
+  "page": 136,
+  "heading": "THE GHOULMASK"
  }
 ]

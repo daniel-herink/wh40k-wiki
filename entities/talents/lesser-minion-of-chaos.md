@@ -9,6 +9,7 @@ tags: [talent, line-bc]
 sources:
   - "bc/bc-core-rulebook p128"
   - "bc/bc-errata-english-cs3-hq p3"
+  - "bc/bc-errata-english-cs3-hq p6"
 ---
 
 # Lesser Minion of Chaos
@@ -36,5 +37,11 @@ Skills (page 136): In the Lesser subsection, replace the sentence: “Lesser: Th
 Traits: Lesser (page 137): Under Lesser Minion Traits, the Unnatural Senses Trait should read “Unnatural Senses (1-3).” Under Normal Minions, this should read “Unnatural Senses (1-5)” and on Greater Minions “Unnatural Senses (1-10).” Under Greater Minion Traits, the Demonic Trait should read “Demonic (1-4).” Under Lesser Minion Traits, the Brutal Charge Trait should read “Brutal Charge (1-2).” Under Normal Minions, this should read “Brutal Charge (1-4).” Under Greater Minions, this should read “Brutal Charge (1-6).”
 
 _Source: BC Errata, p. 3_
+
+**Question:** What is the Corruption and [Infamy](../rules/infamy.md#infamy-bc) for a new Minion?
+
+**Answer:** Minions, as they are mere followers, have zero Infamy and Corruption.
+
+_Source: BC Errata, p. 6_
 
 <!-- /errata -->

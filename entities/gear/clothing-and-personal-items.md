@@ -3,7 +3,7 @@ title: "Clothing and Personal Items"
 slug: gear/clothing-and-personal-items
 type: gear-category
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [gear, clothing-and-personal-items] 
 sources:
@@ -245,7 +245,7 @@ _Source: DH1 Core Rulebook, p. 148 (described under “Clip Harness/Drop Harness
 
 #### Black Crusade
 
-These are useful when operating on rooftops or rappelling down buildings and consist of a coiled safety line with a
+These are useful when operating on rooftops or rappelling down buildings and consist of a coiled safety line with a stout magnetic or hook fixture, all attached to a belt or torso harness. A character using a clip harness to descend a vertical surface gains a +30 bonus to [Climb](../skills/climb-skill.md) Tests and cannot fall if they fail. Common harnesses can hold 150kg, while Good can support 200 kg.
 
 _Source: BC Core Rulebook, p. 180_
 
@@ -711,7 +711,7 @@ Same text in: RT Core Rulebook p. 141.
 
 #### Black Crusade
 
-A simple breathing mask that covers the nose and mouth or entire face, these offer much better protection than filtration
+A simple breathing mask that covers the nose and mouth or entire face, these offer much better protection than filtration plugs. A character wearing a respirator gains a +30 bonus to Toughness Tests made to resist the effects of gas and may reroll failed results. [Good Craftsmanship](../qualities/craftsmanship.md) models add another +10 bonus, while poor models must be replaced after 10 hours usage as the filter becomes clogged and unusable.
 
 _Source: BC Core Rulebook, p. 181_
 
@@ -735,7 +735,7 @@ _Source: DH2 Core Rulebook, p. 172_
 
 ### Description
 
-Void suits are protective suits worn by the workers who make their livelihoods mining asteroids, carving comets for ice, cold ship repair work, or any of the other dangerous but lucrative professions to be found in the void. Unlike most heavy void suits, the “Rockhound” is lighter and allows more user dexterity, an essential trait given the nature of their work. The models feature a solid torso carapace over layers of thin but tough voidproof fabrics with extra padding on the knees and elbows. The helmet is large, and completely clear. It sports a backpack to provide a re-breather and power supply. The main feature of the suit is the cold-gas micro-jets which surround the torso carapace, to be used for locomotion in limited or absent gravity. Each suit also has a variety of storage pouches, attachment points, and belts for carrying any and all of the tools and supplies a void worker might need. Most users customise their suits in a variety of eye-catching
+Void suits are protective suits worn by the workers who make their livelihoods mining asteroids, carving comets for ice, cold ship repair work, or any of the other dangerous but lucrative professions to be found in the void. Unlike most heavy void suits, the “Rockhound” is lighter and allows more user dexterity, an essential trait given the nature of their work. The models feature a solid torso carapace over layers of thin but tough voidproof fabrics with extra padding on the knees and elbows. The helmet is large, and completely clear. It sports a backpack to provide a re-breather and power supply. The main feature of the suit is the cold-gas micro-jets which surround the torso carapace, to be used for locomotion in limited or absent gravity. Each suit also has a variety of storage pouches, attachment points, and belts for carrying any and all of the tools and supplies a void worker might need. Most users customise their suits in a variety of eye-catching ways, the better to identify each other at a distance. Many miners, for example, will decorate their suit with symbols indicating rich strikes, or banner poles showing their home vessel. Each suit can sustain the user in the void for 15 hours of operations, and includes a vox-link, suit-patch kit, helmet, protective eyewear including a photo-visor, and a clip harness with ten metres of line. The suit also applies a -5 penalty to the user’s Agility Characteristic while wearing the suit. The micro-jets grant the user the Fly (3) Trait in low or zero gravity situations.
 
 _Source: RT Into the Storm, p. 134 (described under “Lathe-pattern “Rockhound” Voidsuit”)_
 
@@ -954,7 +954,7 @@ _Source: DH2 Core Rulebook, p. 173_
 
 ### Description
 
-A domestic toy of the wealthy, phonographs are bulky table-piece devices of clockwork-cogs, switches, vox-grills, sounding horns and lens-projectors, built to play music or provide flickering holo-lantern shows. The usual fare for a vox-phonograph is orchestral symphonies, inspirational Ecclesiarchy sermons, issued guild reports and pict-slides,
+A domestic toy of the wealthy, phonographs are bulky table-piece devices of clockwork-cogs, switches, vox-grills, sounding horns and lens-projectors, built to play music or provide flickering holo-lantern shows. The usual fare for a vox-phonograph is orchestral symphonies, inspirational Ecclesiarchy sermons, issued guild reports and pict-slides, each recorded on a micro-etched metal cylinder which plugs into the machine’s loom to be played. Better models (twice the listed price) may record cylinders of their own and play media from other sources such as data-slates. Sadly such entertainment is well beyond the price of the masses in most hives.
 
 _Source: DH1 The Inquisitor's Handbook, p. 129_
 
@@ -966,7 +966,7 @@ _Source: DH1 The Inquisitor's Handbook, p. 129_
 
 ### Description
 
-A domestic toy of the wealthy, phonographs are bulky table-piece devices of clockwork-cogs, switches, vox-grills, sounding horns and lens-projectors, built to play music or provide flickering holo-lantern shows. The usual fare for a vox-phonograph is orchestral symphonies, inspirational Ecclesiarchy sermons, issued guild reports and pict-slides,
+A domestic toy of the wealthy, phonographs are bulky table-piece devices of clockwork-cogs, switches, vox-grills, sounding horns and lens-projectors, built to play music or provide flickering holo-lantern shows. The usual fare for a vox-phonograph is orchestral symphonies, inspirational Ecclesiarchy sermons, issued guild reports and pict-slides, each recorded on a micro-etched metal cylinder which plugs into the machine’s loom to be played. Better models (twice the listed price) may record cylinders of their own and play media from other sources such as data-slates. Sadly such entertainment is well beyond the price of the masses in most hives.
 
 _Source: DH1 The Inquisitor's Handbook, p. 129 (described under “Vox-Phonograph”)_
 

@@ -3,7 +3,7 @@ title: "Galvian Needler"
 slug: galvian-needler
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -23,6 +23,6 @@ class: ["Pistol"]
 
 **Class:** Exotic (Galvian)
 
-Another Belasco Deathworks weapon of dubious provenance, this advanced and elegant needle pistol is designed for close-range work. The pistol also has the dubious distinction of being the weapon used for the infamous murder of Cardinal Tyndale and a dozen other deacons and priests at the famed “sorrowful matins” massacre on Gallowglass, the deliberate infection of the lauded High Lady Alatia of House Krin with Mori immedicabalis, and numerous other high profile killings over the years. This has lead to the House of Belasco being denounced from the cathedral pulpit as “sinful deathmongers” on several occasions, a claim the Belasco family have not deigned to refute. For an additional 300 Thrones, a modified Galvian can be bought fitted on a special hidden rig that is worn on the user’s forearm, fired by means of a special palm trigger. This version has the Concealable attribute. Belasco Galvian Needler
+Another Belasco Deathworks weapon of dubious provenance, this advanced and elegant needle pistol is designed for close-range work. The pistol also has the dubious distinction of being the weapon used for the infamous murder of Cardinal Tyndale and a dozen other deacons and priests at the famed “sorrowful matins” massacre on Gallowglass, the deliberate infection of the lauded High Lady Alatia of House Krin with Mori immedicabalis, and numerous other high profile killings over the years. This has lead to the House of Belasco being denounced from the cathedral pulpit as “sinful deathmongers” on several occasions, a claim the Belasco family have not deigned to refute. For an additional 300 Thrones, a modified Galvian can be bought fitted on a special hidden rig that is worn on the user’s forearm, fired by means of a special palm trigger. This version has the Concealable attribute.
 
 _Source: DH1 The Inquisitor's Handbook, p. 111 (described under “Belasco Galvian Needler”)_

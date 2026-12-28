@@ -93,8 +93,8 @@
    "chapter": 4,
    "page": 98,
    "heading": "gilded boltgun (ultRaMaRines)",
-   "text": "Among the oldest and most stable of all the Chapters, the vaults of the Ultramarines are well stocked with some of the finest examples of Imperial weaponry known to exist. One example is the Gilded Boltgun, a master-crafted artificer weapon of unsurpassed beauty and artistry; a weapon fit for a Sector Lord, or a Space Marine Captain. No record remains of how this weapon made its way to the Jericho Reach, but it has been used by some of the most heralded Ultramarines to serve in the Reach. The Gilded Boltgun is a master craftsmanship weapon (see Deathwatch page 140). It is also an impressive status symbol, its dazzling radiance plain for all to see, and adds +10 to all Fellowship Tests and Skills Tests based on Fellowship when carried. Ultramarines especially respect a",
-   "chars": 778,
+   "text": "Among the oldest and most stable of all the Chapters, the vaults of the Ultramarines are well stocked with some of the finest examples of Imperial weaponry known to exist. One example is the Gilded Boltgun, a master-crafted artificer weapon of unsurpassed beauty and artistry; a weapon fit for a Sector Lord, or a Space Marine Captain. No record remains of how this weapon made its way to the Jericho Reach, but it has been used by some of the most heralded Ultramarines to serve in the Reach. The Gilded Boltgun is a master craftsmanship weapon (see Deathwatch page 140). It is also an impressive status symbol, its dazzling radiance plain for all to see, and adds +10 to all Fellowship Tests and Skills Tests based on Fellowship when carried. Ultramarines especially respect a Battle-Brother honoured to carry such a weapon and, while the Battle-Brother wielding the Gilded Boltgun is Squad Leader, all Ultramarine Squad Mode abilities reduce their cohesion cost by 1 (to a minimum of 1).",
+   "chars": 990,
    "categories": []
   },
   {
@@ -348,8 +348,8 @@
    "chapter": 4,
    "page": 101,
    "heading": "salaMandeRs’ Mantle (salaMandeRs)",
-   "text": "Crafted from the skins of the lava salamanders native to Nocturne, the Salamanders’ Mantle is a scaled cloak worn by heroes of the Chapter. As well as the status symbol of wearing such a mantle, the scales of the Nocturne salamanders also provide unrivalled protection against fire. The Salamanders’ Mantle counts as an Adamantine Mantle (see Deathwatch page 168), and while a Battle-Brother is wearing it he cannot be set on fire and need never take an Agility Test to see if he is set on fire when hit by weapons with the Flame Special Quality. i",
-   "chars": 548,
+   "text": "Crafted from the skins of the lava salamanders native to Nocturne, the Salamanders’ Mantle is a scaled cloak worn by heroes of the Chapter. As well as the status symbol of wearing such a mantle, the scales of the Nocturne salamanders also provide unrivalled protection against fire. The Salamanders’ Mantle counts as an Adamantine Mantle (see Deathwatch page 168), and while a Battle-Brother is wearing it he cannot be set on fire and need never take an Agility Test to see if he is set on fire when hit by weapons with the Flame Special Quality.",
+   "chars": 546,
    "categories": []
   },
   {
@@ -408,8 +408,8 @@
    "chapter": 4,
    "page": 102,
    "heading": "blood ChaliCe (blood angels)",
-   "text": "Presented to the Chapter long ago by its Primarch, the first Blood Chalices were said to have contained the very essence of Sanguinius himself. Lost through war and catastrophe over the centuries, only a handful of Blood Chalices now remain; they are only entrusted to the most faithful and deserving members of the Chapter. A Battle-Brother may drink from",
-   "chars": 356,
+   "text": "Presented to the Chapter long ago by its Primarch, the first Blood Chalices were said to have contained the very essence of Sanguinius himself. Lost through war and catastrophe over the centuries, only a handful of Blood Chalices now remain; they are only entrusted to the most faithful and deserving members of the Chapter. A Battle-Brother may drink from the Blood Chalice (as a Full Action) and restore himself to his full complement of wounds, removing any Fatigue, Damage, or Critical Damage he has taken (though not restoring lost limbs or other permanent injuries). Drinking of the Chalice is not without its cost, however, and every time a Battle-Brother does so he must spend a Fate Point. Only Sanguinary Priests are ever entrusted with a Blood Chalice.",
+   "chars": 763,
    "categories": []
   },
   {
@@ -483,8 +483,8 @@
    "chapter": 4,
    "page": 103,
    "heading": "FiRst CoMpany ReliC (ultRaMaRines)",
-   "text": "When the Ultramarines lost their First Company during the defence of Macragge against Hive Fleet Behemoth, it was a terrible blow to the Chapter and it took them many years to fully recover. Watch Captain Prascus of the Jericho Reach is known for carrying around a small, rent piece of armour from their last stand. He claims that the memory of his Battle-Brothers’ sacrifice emboldens him in combat. Inspired by Prascus’ devotion, many Ultramarines serving in the Jericho Reach have begun carrying such tokens. A Battle-Brother bearing a First Company Relic gains the Fearless Talent. Such relics",
-   "chars": 597,
+   "text": "When the Ultramarines lost their First Company during the defence of Macragge against Hive Fleet Behemoth, it was a terrible blow to the Chapter and it took them many years to fully recover. Watch Captain Prascus of the Jericho Reach is known for carrying around a small, rent piece of armour from their last stand. He claims that the memory of his Battle-Brothers’ sacrifice emboldens him in combat. Inspired by Prascus’ devotion, many Ultramarines serving in the Jericho Reach have begun carrying such tokens. A Battle-Brother bearing a First Company Relic gains the Fearless Talent. Such relics also steel the Battle-Brother’s will against the influence of Tyranids, as they remember the price paid by their brothers and struggle harder to resist. The Battle-Brother gains a +20 bonus on any Opposed Tests made against Tyranids. If the Battle-Brother is Squad Leader, then all the benefits of the relic are also passed on to any Ultramarines in his squad.",
+   "chars": 958,
    "categories": []
   },
   {
@@ -603,8 +603,8 @@
    "chapter": 4,
    "page": 104,
    "heading": "suppRession stabiliseR (deathWatCh)",
-   "text": "Developed by Forge Master Greyweaver and used by the Deathwatch in the Jericho Reach, the Suppression Stabiliser is used on rapid fire bolt weapons to reduce muzzle climb and make tighter shot groupings. A Suppression Stabiliser is a weapon upgrade that can be used with Boltguns and Heavy Bolters. When determining hit locations for semi and full auto bursts using",
-   "chars": 365,
+   "text": "Developed by Forge Master Greyweaver and used by the Deathwatch in the Jericho Reach, the Suppression Stabiliser is used on rapid fire bolt weapons to reduce muzzle climb and make tighter shot groupings. A Suppression Stabiliser is a weapon upgrade that can be used with Boltguns and Heavy Bolters. When determining hit locations for semi and full auto bursts using Table 8-2: Multiple Hits (see Deathwatch page 239) the Battle-Brother may choose to have a location struck twice before moving on to the next location.",
+   "chars": 517,
    "categories": []
   },
   {

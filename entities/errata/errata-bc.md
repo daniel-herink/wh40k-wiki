@@ -32,6 +32,8 @@ Chaos Space Marine Starting Abilities (page 48): The Starting Equipment paragrap
 
 Generating Characteristics (page 52): The last paragraph of this section should be replaced with “The only exception to this is Infamy. Instead of rolling 2d10 and adding 25 (for Humans) or 30 (for Chaos Space Marines), all characters generate Infamy by rolling 1d5 and adding 19. This can be the Characteristic players choose to re-roll. This is covered in more detail on page 304.”
 
+**On:** [Gaining Infamy (BC)](../rules/infamy.md)
+
 Chosen: Starting Skills, Talents, and Gear (page 56): The Starting Talents subsection should be replaced with “Lightning Reflexes, Rapid Reload, Disarm or Double Team, Sure Strike or Deadeye Shot.”
 
 **On:** [Chosen (BC)](../archetypes/chosen-bc.md)
@@ -120,6 +122,8 @@ Cameleoline Cloak (page 179): Replace the sentence “+20 bonus to [Concealment]
 
 Table 5–16: Tools (page 186): The Table should include the entry “Eclipse Pulsator” with Weight of 3 kg and Availability of Very Rare.
 
+**On:** [Eclipse Pulsator](../gear/tools.md)
+
 Psychic Strength (page 207): In the Push subsection, replace the sentence beginning with “However, regardless of the test’s result” and ending with “as described on Table 6–1: Psychic Strength.” with “However, regardless of the test’s result, the psyker will automatically generate a significant disturbance in the Warp and must roll on Table 6–2: [Psychic Phenomena](../psychic-rules/psychic-phenomena.md#psychic-phenomena-table-bc) and modify the result depending on the psyker’s nature as described in Table 6–1: Psychic Strength.”
 
 **On:** [Using Psychic Powers](../psychic-rules/using-psychic-powers.md)
@@ -192,6 +196,8 @@ Lord of Change (page 358): The NPC characteristics block title should instead re
 
 The Skills Interrogation and Survival should be added to the Skill list on the first page. The “Rank” entry at the top of the page should read “Tier” instead. The Chaos Space Marine Organs should instead read the following: Preomnor should read “You gain +10 to Toughness Tests against the effects of Poison.” Multi-lung should read “You gain the Amphibious Trait.” Oolitic Kidney and Neuroglottis should read “This implant contributes to the Resistance (Poison) Trait.” Mucranoid should read “This implant contributes to the Resistance (Heat, Cold) Trait.”
 
+**On:** [Chaos Space Marine implants](../archetypes/archetypes.md)
+
 _Source: BC Errata, p. 2–4_
 
 ## Errata: BC Game Master's Kit
@@ -261,6 +267,8 @@ _Source: BC Errata, p. 4–4_
 **Question:** Can both Chaos Space Marine and Human Heretics use all Force Weapons? There do not seem to be any ones specifically designed for use with Legion power armour.
 
 **Answer:** They can both use all of them.
+
+**On:** [Black Crusade](../qualities/force-quality.md)
 
 **Question:** Does the Toxic Trait (page 143) also apply if the creature is is dealt Damage from a Ranged Attack?
 
@@ -347,6 +355,8 @@ _Source: BC Errata, p. 4–4_
 **Question:** What is the Corruption and Infamy for a new Minion?
 
 **Answer:** Minions, as they are mere followers, have zero Infamy and Corruption.
+
+**On:** [Minion of Chaos](../talents/minion-of-chaos.md), [Lesser Minion of Chaos](../talents/lesser-minion-of-chaos.md), [Greater Minion of Chaos](../talents/greater-minion-of-chaos.md)
 
 **Question:** When creating a Heretek, can the player select the Armour Monger Talent even though he cannot start with Trade (Armourer), or the Weapon-Tech Talent even though he cannot start with Tech Use +10?
 

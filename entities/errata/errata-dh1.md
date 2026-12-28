@@ -620,6 +620,8 @@ Man-Stopper Bullets on page 143 should read: “ A weapon using man-stopper roun
 
 The AP (Armour Points) section at the top of page 144 should include the addition: “Any armour that offers 7 or more APs inflicts a –30 penalty on the wearer’s [Concealment](../skills/concealment-skill.md) and [Silent Move](../skills/silent-move-skill.md) tests.”
 
+**On:** [Dark Heresy (1st ed.)](../skills/concealment-skill.md), [Dark Heresy (1st ed.)](../skills/silent-move-skill.md)
+
 Primitive Armour on page 144 should include the addition: “Primitive Armour’s APs are halved before being reduced for the weapon’s Penetration. For example, a suit of Feudal Plate (Primitive, AP 5) hit with a Chainsword (Pen 2) would provide 1 point of armour: (5/2 [rounded up] ) –2.
 
 **On:** [Primitive (Armour)](../qualities/primitive-armour-quality.md)

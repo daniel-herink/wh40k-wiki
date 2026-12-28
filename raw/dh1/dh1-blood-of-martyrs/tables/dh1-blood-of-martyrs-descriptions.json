@@ -151,8 +151,8 @@
    "chapter": 5,
    "page": 117,
    "heading": "eVIScerAtor",
-   "text": "Favoured by Ecclesiarchy zealots and witch-hunters, the eviscerator is an obscenely large double-handed chain weapon fitted with a crude version of the disruption field generator more commonly found on power-blades. Although very unwieldy and tiring to use, the eviscerator is fully capable of ripping an armoured man in half or tearing open the most blasphemously corrupted mutant in a single stroke. Any character that rolls 96–00 on their attack roll while wielding an eviscerator risks losing control of the roaring chain blade and must succeed on an Agility Test or take Damage as if struck by the weapon (including the wielder’s SB). Table 5-2 Melee Weapons",
-   "chars": 663,
+   "text": "Favoured by Ecclesiarchy zealots and witch-hunters, the eviscerator is an obscenely large double-handed chain weapon fitted with a crude version of the disruption field generator more commonly found on power-blades. Although very unwieldy and tiring to use, the eviscerator is fully capable of ripping an armoured man in half or tearing open the most blasphemously corrupted mutant in a single stroke. Any character that rolls 96–00 on their attack roll while wielding an eviscerator risks losing control of the roaring chain blade and must succeed on an Agility Test or take Damage as if struck by the weapon (including the wielder’s SB).",
+   "chars": 639,
    "categories": []
   },
   {
@@ -714,8 +714,8 @@
    "chapter": 5,
    "page": 127,
    "heading": "BleSSInG An IndIVIduAl",
-   "text": "A much briefer form of baptism, an individual blessing involves spending a period of time in prayer followed by a simple anointing ritual. Characters so blessed have a purer sense of self and purpose and may add +10 to their next Fear Test. Table 5-7 Ecclesiarchal Services",
-   "chars": 273,
+   "text": "A much briefer form of baptism, an individual blessing involves spending a period of time in prayer followed by a simple anointing ritual. Characters so blessed have a purer sense of self and purpose and may add +10 to their next Fear Test.",
+   "chars": 240,
    "categories": []
   },
   {
@@ -759,8 +759,8 @@
    "chapter": 5,
    "page": 127,
    "heading": "SAnctIfyInG A WeAPon",
-   "text": "This ritual combines the baptism and blessing of a melee weapon of Good or better quality craftsmanship with an extended series of prayers and similar rites. The result is a weapon or ammunition capable of harming daemons and denizens of the warp. Thus, the damage caused by these weapons is considered “Holy”, and has certain effects on some Daemonic and warp entities (as will be noted in their description). With ranged weapons, one doesn’t sanctify the weapon itself, but the ammunition it uses. This can be done for Bolt Weapons, Flamers, and Solid Projectile Weapons. The result is the same as for a Sanctified Melee Weapon. Each performance of this service sanctifies a single reload worth of ammunition. This process can only be accomplished by high-ranking members of the Ecclesiarchy (a Rank 6 or higher Cleric). Material Cost Availability Difficulty",
-   "chars": 860,
+   "text": "This ritual combines the baptism and blessing of a melee weapon of Good or better quality craftsmanship with an extended series of prayers and similar rites. The result is a weapon or ammunition capable of harming daemons and denizens of the warp. Thus, the damage caused by these weapons is considered “Holy”, and has certain effects on some Daemonic and warp entities (as will be noted in their description). With ranged weapons, one doesn’t sanctify the weapon itself, but the ammunition it uses. This can be done for Bolt Weapons, Flamers, and Solid Projectile Weapons. The result is the same as for a Sanctified Melee Weapon. Each performance of this service sanctifies a single reload worth of ammunition. This process can only be accomplished by high-ranking members of the Ecclesiarchy (a Rank 6 or higher Cleric).",
+   "chars": 822,
    "categories": []
   }
  ]

@@ -332,7 +332,7 @@ _Source: DH1 Core Rulebook, p. 142_
 
 #### Rogue Trader
 
-Compact weapons are smaller versions of pistol and basic weapons favoured by those who prefer concealment over stopping power. This upgrade halves the weight of the weapon but also halves its clip size and range as well as reducing its
+Compact weapons are smaller versions of pistol and basic weapons favoured by those who prefer concealment over stopping power. This upgrade halves the weight of the weapon but also halves its clip size and range as well as reducing its Damage by 1. Anyone attempting to find a concealed weapon with the Compact upgrade suffers a –20 penalty to any related Skill Test (e.g., Awareness, Search). Upgrades: Any Pistol or Basic Las, Solid Projectile, Flame, Bolt or Plasma weapon.
 
 _Source: RT Core Rulebook, p. 134_
 
@@ -378,7 +378,7 @@ _Source: RT Faith and Coin, p. 92_
 
 ### Description
 
-The work of aliens is looked upon by some with envy, rather than the scorn the Imperium would prefer. Because of the scarcity of alien weapons, those who regard them with greed must often satisfy themselves with copies of human manufacture, inferior to the exotic and blasphemous technologies that make the originals so deadly. The more scarce and sophisticated a weapon, the more lacking the counterfeit version will be. All counterfeit xenos weapons have one or more of the penalties listed below, dependent on their normal availability rating. Very Rare weapons suffer one penalty, Extremely Rare weapons suffer two penalties, Near Unique weapons suffer three penalties,
+The work of aliens is looked upon by some with envy, rather than the scorn the Imperium would prefer. Because of the scarcity of alien weapons, those who regard them with greed must often satisfy themselves with copies of human manufacture, inferior to the exotic and blasphemous technologies that make the originals so deadly. The more scarce and sophisticated a weapon, the more lacking the counterfeit version will be. All counterfeit xenos weapons have one or more of the penalties listed below, dependent on their normal availability rating. Very Rare weapons suffer one penalty, Extremely Rare weapons suffer two penalties, Near Unique weapons suffer three penalties, and Unique weapons suffer four penalties. The penalties may be chosen from the following list. No penalty may be taken if it would impose no actual drawback, subject to GM’s discretion, or if it confers a quality the weapon already possesses: Half the weapon’s Semi-auto or Full-auto rating, –2 damage, –4 Penetration, –50% range, the [Unreliable](../qualities/unreliable-quality.md) quality, the [Unstable](../qualities/unstable-quality.md) quality (if the weapon deals Explosive or Energy damage), the [Recharge](../qualities/recharge-quality.md) quality (if the weapon deals Energy damage), the [Overheats](../qualities/overheats-quality.md) quality (if the weapon deals Energy damage), or lose a single beneficial quality the weapon possesses. The Availability of the resultant counterfeit weapon is onestep easier than the weapon’s normal Availability—so a Very Rare weapon would become Rare with this modification. Counterfeit Xenos Weapons require the same Exotic Weapon Training as the original weapon. Upgrades: Any Xenos weapon of Very Rare, Extremely Rare, Near Unique or Unique availability.
 
 _Source: RT Hostile Acquisitions, p. 58_
 
@@ -572,7 +572,7 @@ _Source: DH2 Errata and FAQ v1.2, p. 3_
 
 ### Description
 
-Many of the more zealous religious warriors of the Imperium use an Exterminator Cartridge affixed to their regular weapons. This small device contains a small one-shot flamer weapon. It functions in much the same manner as a Combi-Weapon,
+Many of the more zealous religious warriors of the Imperium use an Exterminator Cartridge affixed to their regular weapons. This small device contains a small one-shot flamer weapon. It functions in much the same manner as a Combi-Weapon, allowing the user to fire either the added weapon (once) or the weapon it is mounted to. Cheap and easy to manufacture, they are a common sight on almost every weapon used by Imperial cults like the Order of the Red Redemption or the Emperor’s Purifying Light—often the last sight a heretic or apostate sees before his death. Exterminator Cartridges cannot be reloaded and must be replaced. A single Exterminator Cartridge may be equipped to any basic or pistol weapon. It may be fired as a half action, and counts as a Hand Flamer. The Exterminator Cartridge may not be fired in the same Round as the weapon it is attached to.
 
 _Source: RT Into the Storm, p. 128_
 
@@ -1528,7 +1528,7 @@ _Source: BC Tome of Excess, p. 40_
 
 ### Description
 
-An extended barrel and chamber compressors mean that each round in a burst or shatter shot retains a closer grouping. When determining hit locations for Semi and Full Auto bursts using
+An extended barrel and chamber compressors mean that each round in a burst or shatter shot retains a closer grouping. When determining hit locations for Semi and Full Auto bursts using Table 7-2: Multiple Hits (see page 240), each location is struck twice before moving on to the next location indicated. Weapons with the [Scatter](../qualities/scatter-quality.md) Special Quality with this upgrade suffer no reduction to their Damage for firing at Long range, but gain no bonus to hit at any range.
 
 _Source: BC Core Rulebook, p. 171_
 
@@ -1552,7 +1552,7 @@ _Source: RT Hostile Acquisitions, p. 59_
 
 ### Description
 
-These dangerous modifications alter the muzzles of plasma weapons, lessening the magnetic containment that allows coherent bolts of plasma to form. Instead, these weapons project short, intense jets of superheated, ionised gas, operating in a
+These dangerous modifications alter the muzzles of plasma weapons, lessening the magnetic containment that allows coherent bolts of plasma to form. Instead, these weapons project short, intense jets of superheated, ionised gas, operating in a manner more akin to a flamer, albeit one capable of melting through most armour. Many Tech-Priests would refuse to even consider making such modifications to such hallowed weaponry, but a cadre of reclaimators and minor hereteks operating among ships plying the Cold Trade from the Egarian Dominion are more willing. They have even sold the schematics to other techwights willing to work on the far side of the law. The weapon’s range is reduced to one quarter of its normal value, and its Rate of Fire is changed to S/–/– if it wasn’t already. Its weapon clip is also halved, as the new modifications burn through ammunition at a much greater rate. However, the weapon gains the [Flame](../qualities/flame-quality.md) quality. This upgrade is a permanent, and illegal, modification—the weapon cannot later be changed back to fire normally, and its use may attract unwelcome attention. Upgrades: Any Plasma weapon.
 
 _Source: RT Hostile Acquisitions, p. 59_
 

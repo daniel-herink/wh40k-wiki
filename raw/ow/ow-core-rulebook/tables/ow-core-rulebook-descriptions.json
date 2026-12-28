@@ -1341,8 +1341,8 @@
    "chapter": 6,
    "page": 183,
    "heading": "HALLUCINOGEN",
-   "text": "These kinds of explosives induce a variety of short-lived psychological states and delusions. Anyone within 10 metres of a detonating hallucinogen explosive must succeed on a Difficult (–10) Toughness Test or be overcome with delusions and hallucinations for 1d10 Rounds. When the character is first affected",
-   "chars": 308,
+   "text": "These kinds of explosives induce a variety of short-lived psychological states and delusions. Anyone within 10 metres of a detonating hallucinogen explosive must succeed on a Difficult (–10) Toughness Test or be overcome with delusions and hallucinations for 1d10 Rounds. When the character is first affected by a hallucination, roll on Table 6–7: Hallucinogen Effects, page 170 to see how the character behaves for the next 1d10 Rounds.",
+   "chars": 437,
    "categories": []
   },
   {
@@ -3757,8 +3757,8 @@
    "chapter": 6,
    "page": 200,
    "heading": "SPOOK",
-   "text": "This drug can augment and even produce short-term psychic abilities in the user. If a character without any Psy Rating takes a dose of spook, he must successfully make a Challenging (+0) Willpower Test or gain 1d5 Insanity Points due to his mind being filled with terrifying visions of the Warp. If he succeeds, the user gains a Psychic Power from Table 6–22: Spook Effects (see descriptions in the chapter on Psychic Powers). The power lasts for 1d5 hours and the user makes all Focus Power Tests as if he has a Psy Rating of 1. If a character with a Psy Rating of 1 or more uses spook, he must make a Challenging (+0) Willpower Test. If he fails, he gain 1 Insanity Point and the drug has no further effects. If he passes, he adds 1 to his Psy Rating for the next hour. However, add +25 to any rolls made on Table 7–2: Psychic Phenomena. Saying that foreign drugs such as spook are frowned upon is a grave understatement. Anyone caught with this drug",
-   "chars": 952,
+   "text": "This drug can augment and even produce short-term psychic abilities in the user. If a character without any Psy Rating takes a dose of spook, he must successfully make a Challenging (+0) Willpower Test or gain 1d5 Insanity Points due to his mind being filled with terrifying visions of the Warp. If he succeeds, the user gains a Psychic Power from Table 6–22: Spook Effects (see descriptions in the chapter on Psychic Powers). The power lasts for 1d5 hours and the user makes all Focus Power Tests as if he has a Psy Rating of 1. If a character with a Psy Rating of 1 or more uses spook, he must make a Challenging (+0) Willpower Test. If he fails, he gain 1 Insanity Point and the drug has no further effects. If he passes, he adds 1 to his Psy Rating for the next hour. However, add +25 to any rolls made on Table 7–2: Psychic Phenomena. Saying that foreign drugs such as spook are frowned upon is a grave understatement. Anyone caught with this drug would find themselves on the wrong end of a Commissar’s bolt pistol, but addicts will be addicts and it is not uncommon to hear tales of a Guardsman fighting under the influence of spook. The only question he has to ask himself is if the risk of being caught is worth the benefits?",
+   "chars": 1234,
    "categories": []
   },
   {

@@ -12,6 +12,7 @@ sources:
   - "dw/dw-corerulebook p98"
   - "dh1/dh1-the-inquisitor-s-handbook p229"
   - "dh1/dh1-the-radical-s-handbook p144"
+  - "dh1/dh1-darkheresy-errata-v3-0 p9"
 ---
 
 # Concealment
@@ -59,6 +60,16 @@ _Source: DH1 The Inquisitor's Handbook, p. 229_
 In addition to concealing others, as outlined on page 228 of The Inquisitor’s Handbook, you can also use Concealment to hide objects, such as caches, dead drops or secret messages. You can also use it in conjunction with Booby-Traps (see page 229 in The Inquisitor’s Handbook) to enhance their camouflage. When hiding objects, signs, and messages in association with the [Ciphers](../skills/ciphers-skill.md) and [Secret Tongue](../skills/secret-tongue-skill.md) skills, you use the results of the Concealment Test to oppose any [Awareness](../skills/awareness-skill.md) or [Scrutiny](../skills/scrutiny-skill.md) tests made to see or find the material. The truly paranoid often leave a series of hidden, ciphered directions that eventually lead to a dead drop. If used to hide booby-traps or other snares, use the Concealment Test in place of the [Demolitions](../skills/demolition-skill.md) Test results. Note that if the result is worse, it still replaces the previous roll!
 
 _Source: DH1 The Radical's Handbook, p. 144_
+
+<!-- errata -->
+
+### Errata and FAQ
+
+The AP (Armour Points) section at the top of page 144 should include the addition: “Any armour that offers 7 or more APs inflicts a –30 penalty on the wearer’s Concealment and [Silent Move](../skills/silent-move-skill.md) tests.”
+
+_Source: DH1 Errata v3.0, p. 9_
+
+<!-- /errata -->
 
 ## Rogue Trader
 

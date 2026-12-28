@@ -493,8 +493,8 @@
    "chapter": 3,
    "page": 75,
    "heading": "iMpeRiuM’s FeRVouR",
-   "text": "Commonly given to Brontian Longknives inducted into the service of the Scholariate at Arms, this drug is a long-term mind-altering substance which inures soldiers to some of the horrors they might encounter while acting for the Holy Ordos. Typically given as an injection, it is also available in tablets although taking the drug orally reduces its duration by half. Users of Imperium’s Fervour gain a measure of resistance to Fear and Insanity at the cost of their memories. While under its effects all Fear Tests are reduced by one degree of severity. Insanity points gained under the influence of the drug are reduced by 2 (to a minimum of 1). Perception Tests while using the drug have a –10 penalty, and users are prone to acts",
-   "chars": 732,
+   "text": "Commonly given to Brontian Longknives inducted into the service of the Scholariate at Arms, this drug is a long-term mind-altering substance which inures soldiers to some of the horrors they might encounter while acting for the Holy Ordos. Typically given as an injection, it is also available in tablets although taking the drug orally reduces its duration by half. Users of Imperium’s Fervour gain a measure of resistance to Fear and Insanity at the cost of their memories. While under its effects all Fear Tests are reduced by one degree of severity. Insanity points gained under the influence of the drug are reduced by 2 (to a minimum of 1). Perception Tests while using the drug have a –10 penalty, and users are prone to acts of insane courage and have little instinct for self-preservation. After the effects wear off, memories of any events that took place while drugged become hazy. It requires a Hard (–20) Intelligence Test to recall anything that took place while under the effects of the drug, increasing to Very Hard after a month. Each dose of the drug lasts for 24 hours and troopers seconded to the Inquisition’s service are typically drugged with Imperium’s Fervour before any missions.",
+   "chars": 1205,
    "categories": []
   },
   {
@@ -788,8 +788,8 @@
    "chapter": 5,
    "page": 132,
    "heading": "nemesis warDing staVe",
-   "text": "Designed as a defensive tool, the Nemesis Warding Stave can be used in melee combat to protect a bearer from attacks that would breach even the armour of a Terminator. When making",
-   "chars": 179,
+   "text": "Designed as a defensive tool, the Nemesis Warding Stave can be used in melee combat to protect a bearer from attacks that would breach even the armour of a Terminator. When making a guarded attack with the stave, the character gains a +20 to Dodge and Parry Tests. In addition, the weapon includes psychically activated refractor fields that add the users Psy Rating to his armour value against melee strikes and removes the Warp Weapon Quality from any melee weapon striking the user.",
+   "chars": 485,
    "categories": []
   },
   {

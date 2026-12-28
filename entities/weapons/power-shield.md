@@ -3,7 +3,7 @@ title: "Power Shield"
 slug: power-shield
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dh2]
 tags: [weapon, line-dh2]
 sources:
@@ -21,6 +21,6 @@ class: ["Melee"]
 
 ## Description
 
-When encased in a power field, these large shields offer excellent protection against attacks that would rip apart
+When encased in a power field, these large shields offer excellent protection against attacks that would rip apart mundane armours. Ordo Malleus Inquisitors and their Acolytes often adorn their power shields with heraldry showing the foes banished back to the Warp and other previous victories. A power shield adds 4 Armour points to the wearer’s Body and the Arm holding the shield.
 
 _Source: DH2 Enemies Beyond, p. 44_

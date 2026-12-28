@@ -443,7 +443,10 @@
 "dh1 p9 Man-Stopper Bullets on page 143 should read: “ A weapon using man-stop": [
 "gear/other-gear#Man-Stopper Bullets"
 ],
-"dh1 p9 The AP (Armour Points) section at the top of page 144 should include t": [],
+"dh1 p9 The AP (Armour Points) section at the top of page 144 should include t": [
+"skills/concealment-skill#Dark Heresy (1st ed.)",
+"skills/silent-move-skill#Dark Heresy (1st ed.)"
+],
 "dh1 p9 Primitive Armour on page 144 should include the addition: “Primitive A": [
 "qualities/primitive-armour-quality"
 ],
@@ -1646,7 +1649,9 @@
 "bc p2 Chaos Space Marine Starting Abilities (page 48): The Starting Equipmen": [
 "archetypes/archetypes"
 ],
-"bc p2 Generating Characteristics (page 52): The last paragraph of this secti": [],
+"bc p2 Generating Characteristics (page 52): The last paragraph of this secti": [
+"rules/infamy#Gaining Infamy (BC)"
+],
 "bc p2 Chosen: Starting Skills, Talents, and Gear (page 56): The Starting Tal": [
 "archetypes/chosen-bc"
 ],
@@ -1714,7 +1719,9 @@
 "bc p3 Cameleoline Cloak (page 179): Replace the sentence “+20 bonus to Conce": [
 "gear/clothing-and-personal-items#Cameleoline Cloak"
 ],
-"bc p3 Table 5–16: Tools (page 186): The Table should include the entry “Ecli": [],
+"bc p3 Table 5–16: Tools (page 186): The Table should include the entry “Ecli": [
+"gear/tools#Eclipse Pulsator"
+],
 "bc p3 Psychic Strength (page 207): In the Push subsection, replace the sente": [
 "psychic-rules/using-psychic-powers"
 ],
@@ -1768,7 +1775,9 @@
 "bc p4 Lord of Change (page 358): The NPC characteristics block title should ": [
 "creatures/lord-of-change"
 ],
-"bc p4 The Skills Interrogation and Survival should be added to the Skill lis": [],
+"bc p4 The Skills Interrogation and Survival should be added to the Skill lis": [
+"archetypes/archetypes#Chaos Space Marine implants"
+],
 "bc p4 Commodity Stalls (page 11): The sentence “Each Heretic can make an Inf": [],
 "bc p4 Sacrificing Infamy (page 29): The last sentence “Infamy Sacrifices are": [],
 "bc p4 Rewards (page 44): This paragraph “Characters who successfully complet": [],
@@ -1793,7 +1802,9 @@
 "bc p5 Question: Terminator Armour gives the wearer a –20 to Agility when wor": [
 "armour/astartes-terminator-armour"
 ],
-"bc p5 Question: Can both Chaos Space Marine and Human Heretics use all Force": [],
+"bc p5 Question: Can both Chaos Space Marine and Human Heretics use all Force": [
+"qualities/force-quality#Black Crusade"
+],
 "bc p5 Question: Does the Toxic Trait (page 143) also apply if the creature i": [
 "traits/toxic"
 ],
@@ -1834,7 +1845,11 @@
 "bc p6 Question: Does Climbing a simple slope require an Athletics Test? Answ": [
 "skills/athletics-skill"
 ],
-"bc p6 Question: What is the Corruption and Infamy for a new Minion? Answer: ": [],
+"bc p6 Question: What is the Corruption and Infamy for a new Minion? Answer: ": [
+"talents/minion-of-chaos",
+"talents/lesser-minion-of-chaos",
+"talents/greater-minion-of-chaos"
+],
 "bc p6 Question: When creating a Heretek, can the player select the Armour Mo": [
 "archetypes/heretek-bc"
 ],
@@ -1949,7 +1964,9 @@
 "ow p6 Question: Can the Tech-Priest Enginseer’s Servitor Comrade participate": [
 "specialities/tech-priest-enginseer-ow"
 ],
-"ow p6 Question: If a regiment is created with two or more options that repla": [],
+"ow p6 Question: If a regiment is created with two or more options that repla": [
+"regiment-creation/standard-kit"
+],
 "ow p6 Question: If a character takes an Advanced Speciality (or switches to ": [
 "specialities/specialities"
 ],

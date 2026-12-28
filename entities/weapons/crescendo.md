@@ -3,7 +3,7 @@ title: "Crescendo"
 slug: crescendo
 type: weapon
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [rt]
 tags: [weapon, line-rt, fan-made]
 authority: fan
@@ -24,6 +24,6 @@ class: ["Pistol"]
 
 ## Description
 
-Bestowed to a Troupe Master of the Veiled Path by a masked stranger that troupe insists is the Laughing God, this masterwork shuriken pistol is a beautifully crafted weapon, which uses micro-distortion engines to rlease an impossible volley at an enemy. Serpent’s Gift
+Bestowed to a Troupe Master of the Veiled Path by a masked stranger that troupe insists is the Laughing God, this masterwork shuriken pistol is a beautifully crafted weapon, which uses micro-distortion engines to rlease an impossible volley at an enemy.
 
 _Source: RT The Fringe is Yours, p. 135 (fan)_

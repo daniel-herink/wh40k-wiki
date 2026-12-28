@@ -3,7 +3,7 @@ title: "Blastmaster (Explosive Crescendo)"
 slug: blastmaster-explosive-crescendo
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dw, bc]
 tags: [weapon, line-dw, line-bc]
 sources:
@@ -30,7 +30,7 @@ _Source: DW Mark of the Xenos, p. 126 (described under “Blastmaster”)_
 
 ### Black Crusade
 
-The Noise Marines of Slaanesh are warriors whose senses are jaded and dulled by centuries of excess. Only the most extreme sensations stir them, hence their use of sonic weaponry. The louder and more discordant the noise, the more extreme the emotional reaction provoked, and sonic weapons use sonic waves to produce deafeningly loud, psycho-sonically and pyrotechnically explosive results. The Blastmaster is a heavy weapon that focuses a throbbing bass note into an explosive crescendo that can burst eyeballs and rupture
+The Noise Marines of Slaanesh are warriors whose senses are jaded and dulled by centuries of excess. Only the most extreme sensations stir them, hence their use of sonic weaponry. The louder and more discordant the noise, the more extreme the emotional reaction provoked, and sonic weapons use sonic waves to produce deafeningly loud, psycho-sonically and pyrotechnically explosive results. The Blastmaster is a heavy weapon that focuses a throbbing bass note into an explosive crescendo that can burst eyeballs and rupture organs. The punishing sonic waves can even rupture and shatter armour, making the Blastmaster an effective anti-tank weapon. A Blastmaster can be fired on two settings. If on the “Explosive Crescendo” setting, it counts as a Heavy Weapon in all respects. If on the “Hail of Noise” setting, it fires off short, discordant riffs instead of a single pulse, allowing it to be fired on the move. Then it counts as a Basic Weapon in all respects.
 
 _Source: BC Core Rulebook, p. 161_
 

@@ -52,9 +52,9 @@ Same text in: RT Twilight Crusade p. 77.
 
 ### Rogue Trader – Fear and Loathing 1.5.2 (fan)
 
-Crisis, Riptide Secondary
+The Plasma gun is far larger than the Imperium’s variants, and not as powerful. However, it benefits from increased safety protocols that prevent overheating when fired in sustained bursts.
 
-_Source: RT Fear and Loathing 1.5.2, p. 81 (fan)_
+_Source: RT Fear and Loathing 1.5.2, p. 80 (fan)_
 
 ## Category notes
 

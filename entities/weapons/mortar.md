@@ -3,7 +3,7 @@ title: "Mortar"
 slug: mortar
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [rt, ow]
 tags: [weapon, line-rt, line-ow]
 sources:
@@ -43,7 +43,7 @@ _Source: OW Core Rulebook, p. 183_
 
 ### Description
 
-While relatively simple in construction, this weapon provides a medium-range attack capability, particularly against targets behind cover or out of sight, as it fires its explosive rounds in a high, indirect arc. Unlike basic versions such as the Voss pattern, the Locke model incorporates a drum magazine of 6 rounds and can be fired via remote control. Mortar shells
+While relatively simple in construction, this weapon provides a medium-range attack capability, particularly against targets behind cover or out of sight, as it fires its explosive rounds in a high, indirect arc. Unlike basic versions such as the Voss pattern, the Locke model incorporates a drum magazine of 6 rounds and can be fired via remote control. Mortar shells explode with a strong blast effect and also suppress enemy fire as the targets are forced to dive for protective cover. Many are operated in teams, with one manning the weapon whilst the other acts as a spotter to provide targeting information and often communicating the data in via voxlink. The profile for both Mortars lists the damage and blast radius for frag rounds. Mortars can fire other types of rounds, however. These include Minefield Rounds, Scatter Rounds, Starflare Rounds, Blind Rounds, Smoke Rounds, and Anti-Plant Rounds (the last three are found in the ROGUE TRADER Core Rulebook). The range for these rounds is the same as for the frag rounds. Mortars may fire any other unusual ammo designed to be used with mortars.
 
 _Source: RT Into the Storm, p. 116 (described under “Mortar”)_
 

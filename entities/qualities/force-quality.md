@@ -12,6 +12,7 @@ sources:
   - "bc/bc-core-rulebook p150"
   - "ow/ow-core-rulebook p171"
   - "dh2/dh2-core-rulebook p146"
+  - "bc/bc-errata-english-cs3-hq p5"
 ---
 
 # Force
@@ -43,6 +44,18 @@ _Source: RT Into the Storm, p. 128_
 ### Black Crusade
 
 Used exclusively by psykers, these weapons combine archeotech circuitry pattern with rare psycho-reactive crystals to channel their mental power into deadly, realityrending force. Force weapons can take many forms, and comprise several specialised variants, but are largely restricted to swords, staves, and axes. Any melee weapon with the [Primitive](../qualities/primitive-quality.md) Quality can be a Force weapon, and increases its Availability to Extremely Rare. Unless wielded by a psyker, Force weapons simply count as normal weapons of their type and are not considered to have the Force Quality. In the hands of a wielder with a Psy Rating, their true power is revealed. For every point of Psy Rating the wielder has, the weapon’s Damage and Penetration increase by +1. If the weapon possesses the [Primitive](../qualities/primitive-quality.md) Quality, it loses this Quality. For example, a Force sword wielded by a character with Psy Rating 3 would inflict 1d10+3 (plus SB) and have a Penetration of 3. In addition to normal Damage, whenever a psyker Damages an opponent, he may, as a Free Action, channel psychic force and killing will into the blade. This requires a Focus Power Test using Opposed Willpower. For every Degree of Success, the Force weapon’s wielder deals an additional 1d10 E Damage, ignoring the victim’s Armour and Toughness Bonus. Force weapons cannot be destroyed by a power weapon’s field.
+
+<!-- errata -->
+
+#### Errata and FAQ
+
+**Question:** Can both Chaos Space Marine and Human Heretics use all Force Weapons? There do not seem to be any ones specifically designed for use with Legion power armour.
+
+**Answer:** They can both use all of them.
+
+_Source: BC Errata, p. 5_
+
+<!-- /errata -->
 
 _Source: BC Core Rulebook, p. 150_
 

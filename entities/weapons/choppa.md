@@ -3,7 +3,7 @@ title: "Choppa"
 slug: choppa
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dh1, dh2]
 tags: [weapon, line-dh1, line-dh2]
 sources:
@@ -23,7 +23,7 @@ class: ["Melee"]
 
 ## Description
 
-An unarmed Ork is still a dangerous foe, but it is a rare occasion that an Ork finds himself unarmed. Orks carry a variety of crude weaponry about with them, all referred to as choppas, regardless of whether they actually chop or whether they whir, whiz, crack, slice, smash or crump. Choppas include Exotic
+An unarmed Ork is still a dangerous foe, but it is a rare occasion that an Ork finds himself unarmed. Orks carry a variety of crude weaponry about with them, all referred to as choppas, regardless of whether they actually chop or whether they whir, whiz, crack, slice, smash or crump. Choppas include short, wicked meat cleavers, large machete–like swords, whirring chainblades that belch great clouds of smoke, and rudimentary power weapons comprising little more than short metal blades wired to battery packs.
 
 _Source: DH1 Creatures Anathema, p. 103_
 

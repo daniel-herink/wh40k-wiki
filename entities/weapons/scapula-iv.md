@@ -3,7 +3,7 @@ title: "Scapula IV"
 slug: scapula-iv
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -21,6 +21,6 @@ class: ["Basic"]
 
 ## Description
 
-The Scapula IV Highlander Penetrator Excel is a vintage weapon that can command a very high price in the hands of collectors, who value it both for its outstanding penetration of big game animals' hides, and the status such a fine and rare weapon brings in such circles. An example coming up for sale provokes an auction among the Calixis Sector's gun fanciers. The Scapula IV can bring a +10% bonus to Fellowship Tests when dealing with collectors. The rarity and value are purposefully left out, as this is up to the GM to determine how he wishes to handle a possible sale of the weapon. It is possible that any attempt to do so would bring the attention of the cell's Inquisitor. The Scapula IV is considered a "Best Quality" weapon, however it does not function as such until the Acolytes have had several days to properly clean
+The Scapula IV Highlander Penetrator Excel is a vintage weapon that can command a very high price in the hands of collectors, who value it both for its outstanding penetration of big game animals' hides, and the status such a fine and rare weapon brings in such circles. An example coming up for sale provokes an auction among the Calixis Sector's gun fanciers. The Scapula IV can bring a +10% bonus to Fellowship Tests when dealing with collectors. The rarity and value are purposefully left out, as this is up to the GM to determine how he wishes to handle a possible sale of the weapon. It is possible that any attempt to do so would bring the attention of the cell's Inquisitor. The Scapula IV is considered a "Best Quality" weapon, however it does not function as such until the Acolytes have had several days to properly clean and care for the firearm.
 
 _Source: DH1 Apostasy Gambit 1: The Black Sepulchre, p. 33 (from the surrounding text; the book gives this item no description of its own)_

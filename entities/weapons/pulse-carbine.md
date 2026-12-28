@@ -3,7 +3,7 @@ title: "Pulse Carbine"
 slug: pulse-carbine
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [rt, dw, dh2]
 tags: [weapon, line-rt, line-dw, line-dh2]
 sources:
@@ -32,7 +32,7 @@ class: ["Basic"]
 
 ## Description
 
-Few examples of a pulse weapon exists outside of Kroot hands in Askellian space, making the weapon’s details yet another aspect
+Few examples of a pulse weapon exists outside of Kroot hands in Askellian space, making the weapon’s details yet another aspect of their enigma. Each pulse carbine contains an integrated grenade launcher, making it capable of firing photon grenades as well as the standard plasma pulse rounds.
 
 _Source: DH2 Enemies Without, p. 51_
 

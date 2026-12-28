@@ -3,7 +3,7 @@ title: "Shardcarbine"
 slug: shardcarbine
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [rt, dh2]
 tags: [weapon, line-rt, line-dh2]
 sources:
@@ -23,7 +23,7 @@ class: ["Basic"]
 
 ## Description
 
-A more compact version of the basic splinter rifle, this weapon is often used in boarding actions to capture fresh slaves, and also features prominently in some of the xenos mercenary bands
+A more compact version of the basic splinter rifle, this weapon is often used in boarding actions to capture fresh slaves, and also features prominently in some of the xenos mercenary bands that operate in Askellian space. Though it has a shorter range, the shard carbine makes up for this with greater firepower.
 
 _Source: DH2 Enemies Without, p. 47_
 

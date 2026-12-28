@@ -133,8 +133,8 @@
    "chapter": 3,
    "page": 95,
    "heading": "Siskan “Father Shot” Musket",
-   "text": "Class: Basic (Primitive) Fanatical theologians dominate the feudal world of Sisk and recorded in the records of their colonial founding is the admonishment that Siskan defence is “built upon the bones of our forefathers”. No weapon better lives up to the character of this world than does the gruesome, yet undeniably beautiful, Siskan musket. Formed in the main from a human thighbone, traditionally from one of the wielder’s ancestors, this exquisite firearm is a highly desirable object in many noble circles. Utilising an iron-capped tooth as its striking mechanism, the “Father Shot” is considered to be a reliable weapon with a reputation for lucky hits. In certain seedy areas of Sisk, down on their luck artificers are willing to create trophy muskets from bones brought to them by well-paying worlders. They seldom ask where the materials come from, as their patrons all too often have the steely glint of revenge in their eyes. Siskan “Father Shot” Musket",
-   "chars": 965,
+   "text": "Class: Basic (Primitive) Fanatical theologians dominate the feudal world of Sisk and recorded in the records of their colonial founding is the admonishment that Siskan defence is “built upon the bones of our forefathers”. No weapon better lives up to the character of this world than does the gruesome, yet undeniably beautiful, Siskan musket. Formed in the main from a human thighbone, traditionally from one of the wielder’s ancestors, this exquisite firearm is a highly desirable object in many noble circles. Utilising an iron-capped tooth as its striking mechanism, the “Father Shot” is considered to be a reliable weapon with a reputation for lucky hits. In certain seedy areas of Sisk, down on their luck artificers are willing to create trophy muskets from bones brought to them by well-paying worlders. They seldom ask where the materials come from, as their patrons all too often have the steely glint of revenge in their eyes.",
+   "chars": 937,
    "categories": []
   },
   {
@@ -178,8 +178,8 @@
    "chapter": 3,
    "page": 95,
    "heading": "Volonx Bone Bolas",
-   "text": "Class: Thrown (Primitive) A bolas consists of two or three stone or metal weights joined",
-   "chars": 88,
+   "text": "Class: Thrown (Primitive) A bolas consists of two or three stone or metal weights joined together by cords. When a thrown bolas strikes a target, the weights wind around the target’s extremities, tangling them up and preventing the target from escaping or getting any closer! Bolas can be found on many feral worlds in the Imperium. The Volonx version of this weapon works on a similar principal; the weights are made from bone and are embedded with Sand Shark teeth to make them deadlier than a traditional bolas. Some nomad tribes have also been known to coat the cords in a poison made from virulent skem plant stem. When it contacts the skin, it sends the unfortunate target into anaphylactic shock.",
+   "chars": 703,
    "categories": []
   },
   {
@@ -249,15 +249,12 @@
    "kind": "weapon-thrown-or-grenade",
    "table_page": 100,
    "section": null,
-   "match": "exact",
+   "match": "linked",
    "chapter": 3,
    "page": 97,
-   "heading": "Double Flail,",
-   "text": "Penolpass",
-   "chars": 9,
-   "issues": [
-    "very short description"
-   ],
+   "heading": "Double Flail, Penolpass",
+   "text": "Class: Exotic (Double Flail) The lithe, dancing warriors of Penolpass use a weapon known as a double flail as their primary weapon. The weapon has an unusual structure, consisting of two spiked heads attached to chains affixed on either end of a stout wooden shaft. Given the complexity of this weapon, using it effectively requires a great deal of skill. The true masters of the weapon— those of the Penolpassian Blood Order—can make its use a deadly, though beautiful, dance. In rare cases, the weapon’s shaft can split to produce two smaller flails.",
+   "chars": 552,
    "categories": []
   },
   {
@@ -286,8 +283,8 @@
    "chapter": 3,
    "page": 98,
    "heading": "Lightning Chain, Acreage",
-   "text": "Class: Exotic (Lightning Chain) Acreage is the birthplace of the lightning chain, though this strange weapon has now spread to other worlds. At a glance, it appears to be a length of spiked chain measuring about one to one and a half metres. Closer inspection reveals that the chain is fashioned from a unique alloy found only on Acreage. It somehow “stores” kinetic energy, which is released in the form of bluecoloured energy sparks when the chain moves with any kind of sharp, excessive force. When properly used in combat, victims of a lightning chain attack not only receive dreadful lacerations and broken bones, but also suffer burns from the writhing energy fields that “spark” when the chain is in motion. So dangerous are these weapons that not even the wielders are safe from the arcing energy. To avoid burns on the hands, lightning chain users wear thick gloves made from the tough hides of grox-like animals found on Acreage. The durable leather provides some insulation from the energy generated by the chain’s movements. Lightning Gauntlet",
-   "chars": 1055,
+   "text": "Class: Exotic (Lightning Chain) Acreage is the birthplace of the lightning chain, though this strange weapon has now spread to other worlds. At a glance, it appears to be a length of spiked chain measuring about one to one and a half metres. Closer inspection reveals that the chain is fashioned from a unique alloy found only on Acreage. It somehow “stores” kinetic energy, which is released in the form of bluecoloured energy sparks when the chain moves with any kind of sharp, excessive force. When properly used in combat, victims of a lightning chain attack not only receive dreadful lacerations and broken bones, but also suffer burns from the writhing energy fields that “spark” when the chain is in motion. So dangerous are these weapons that not even the wielders are safe from the arcing energy. To avoid burns on the hands, lightning chain users wear thick gloves made from the tough hides of grox-like animals found on Acreage. The durable leather provides some insulation from the energy generated by the chain’s movements.",
+   "chars": 1036,
    "categories": []
   },
   {
@@ -331,8 +328,8 @@
    "chapter": 3,
    "page": 98,
    "heading": "Moon Blades, Balecarne",
-   "text": "Class: Melee (Primitive) Moon blades are primarily used by the elite Crescent Brotherhood of the Balecarne tribe, who originate from the feral world of Munsk, located in the Josian Reach. Over time, the tribe has spawned sister-tribes on the neighbouring worlds in the system. Moon blades are two crescent-shaped blades, each about 30 centimetres in length. The wielder holds a blade in each hand, gripping it in the centre—usually a piece of leather is wrapped around the middle of the blade to protect the wielder’s hands. The points of the crescent point outwards, away from the wielder’s body. Moon Blades are difficult to use, taking many years to fully master. Experts, especially members of the Crescent Brotherhood, can wield the blades with deadly force and may also use them as short-range throwing weapons. Moon Blades, Balecarne",
-   "chars": 840,
+   "text": "Class: Melee (Primitive) Moon blades are primarily used by the elite Crescent Brotherhood of the Balecarne tribe, who originate from the feral world of Munsk, located in the Josian Reach. Over time, the tribe has spawned sister-tribes on the neighbouring worlds in the system. Moon blades are two crescent-shaped blades, each about 30 centimetres in length. The wielder holds a blade in each hand, gripping it in the centre—usually a piece of leather is wrapped around the middle of the blade to protect the wielder’s hands. The points of the crescent point outwards, away from the wielder’s body. Moon Blades are difficult to use, taking many years to fully master. Experts, especially members of the Crescent Brotherhood, can wield the blades with deadly force and may also use them as short-range throwing weapons.",
+   "chars": 817,
    "categories": []
   },
   {
@@ -1024,8 +1021,8 @@
    "chapter": 4,
    "page": 110,
    "heading": "Cinder Crag Forge “Mauler” Bolt Pistol",
-   "text": "Class: Pistol (Bolt) A singular weapon to say the least, the Mauler is a finely made bolt pistol designed for normal human hands (unlike the far larger, heavier calibre models intended for use by the legendary Space Marines). Extremely sophisticated in design and made by necessity from the finest alloys and components, each Mauler is handmade and forged by the servitor-savants of the Cinder Crag. Each weapon is uniquely tailored to the commissioner’s exact biometric data. The result is a weapon as implacably lethal as it is as perfect an artefact. Mauler pistols made by commission cost twice the listed price and count as Best quality weapons when used by the hand they were crafted for (see Chapter V: Armoury of Dark Heresy). Cinder Crag Forge “Mauler” Bolt Pistol",
-   "chars": 773,
+   "text": "Class: Pistol (Bolt) A singular weapon to say the least, the Mauler is a finely made bolt pistol designed for normal human hands (unlike the far larger, heavier calibre models intended for use by the legendary Space Marines). Extremely sophisticated in design and made by necessity from the finest alloys and components, each Mauler is handmade and forged by the servitor-savants of the Cinder Crag. Each weapon is uniquely tailored to the commissioner’s exact biometric data. The result is a weapon as implacably lethal as it is as perfect an artefact. Mauler pistols made by commission cost twice the listed price and count as Best quality weapons when used by the hand they were crafted for (see Chapter V: Armoury of Dark Heresy).",
+   "chars": 734,
    "categories": []
   },
   {
@@ -1069,8 +1066,8 @@
    "chapter": 4,
    "page": 111,
    "heading": "Belasco Galvian Needler",
-   "text": "Class: Exotic (Galvian) Another Belasco Deathworks weapon of dubious provenance, this advanced and elegant needle pistol is designed for close-range work. The pistol also has the dubious distinction of being the weapon used for the infamous murder of Cardinal Tyndale and a dozen other deacons and priests at the famed “sorrowful matins” massacre on Gallowglass, the deliberate infection of the lauded High Lady Alatia of House Krin with Mori immedicabalis, and numerous other high profile killings over the years. This has lead to the House of Belasco being denounced from the cathedral pulpit as “sinful deathmongers” on several occasions, a claim the Belasco family have not deigned to refute. For an additional 300 Thrones, a modified Galvian can be bought fitted on a special hidden rig that is worn on the user’s forearm, fired by means of a special palm trigger. This version has the Concealable attribute. Belasco Galvian Needler",
-   "chars": 937,
+   "text": "Class: Exotic (Galvian) Another Belasco Deathworks weapon of dubious provenance, this advanced and elegant needle pistol is designed for close-range work. The pistol also has the dubious distinction of being the weapon used for the infamous murder of Cardinal Tyndale and a dozen other deacons and priests at the famed “sorrowful matins” massacre on Gallowglass, the deliberate infection of the lauded High Lady Alatia of House Krin with Mori immedicabalis, and numerous other high profile killings over the years. This has lead to the House of Belasco being denounced from the cathedral pulpit as “sinful deathmongers” on several occasions, a claim the Belasco family have not deigned to refute. For an additional 300 Thrones, a modified Galvian can be bought fitted on a special hidden rig that is worn on the user’s forearm, fired by means of a special palm trigger. This version has the Concealable attribute.",
+   "chars": 913,
    "categories": []
   },
   {
@@ -1424,8 +1421,8 @@
    "chapter": 4,
    "page": 122,
    "heading": "Volg VI “Crank Cannon” Heavy Stubber",
-   "text": "Class: Heavy (SP) The Volg VI has one simple virtue—its ease of manufacture. The “Crank Cannon” uses cheaply prefabricated parts and standard heavy stubber ammo. Its firing mechanism is purely hand-powered, the firer literally cranking the firing handle to grind the ammo belts through the breach and rotate the weapon’s quad barrels. Originally produced as an inexpensive and",
-   "chars": 376,
+   "text": "Class: Heavy (SP) The Volg VI has one simple virtue—its ease of manufacture. The “Crank Cannon” uses cheaply prefabricated parts and standard heavy stubber ammo. Its firing mechanism is purely hand-powered, the firer literally cranking the firing handle to grind the ammo belts through the breach and rotate the weapon’s quad barrels. Originally produced as an inexpensive and mechanically simple weapon to defend against Hive Volg’s many treacherous forms of wildlife, the “Big-Six”, as it is also known, has proved to be a great success despite its drawbacks. The weapon is produced in huge numbers on Fenksworld and exported to cheaply supply low-grade PDF forces and the private arms market across the sector. A real brute to use, especially for long periods, it’s unsurprising that “Crank” gunners are often marked by massively overdeveloped right arms.",
+   "chars": 858,
    "categories": []
   },
   {
@@ -1514,8 +1511,8 @@
    "chapter": 4,
    "page": 116,
    "heading": "Hecuter 9/5 Heavy Combat Autopistol",
-   "text": "Class: Pistol (SP) Often regarded with some justification as a “prince among pistols”, the Hecuter manufactured by the Orthlack of Gunmetal is actually a copy of a famed out-sector design, whose pattern was awarded as part of some long-forgotten trade war. A firm favourite among Metallican gunslingers and Malfian bloodsworn, the weapon is tooled and balanced to exact tolerances, making it quite controllable despite its large calibre for an autopistol. The Hecuter’s clip projects somewhat from the angled grip, giving the weapon a distinctive profile, while despite its size, its excellent design makes it an “easy carry” from shoulder rigs and quick-draw holsters. Hecutor 9/5 Heavy Combat Autopistol",
-   "chars": 705,
+   "text": "Class: Pistol (SP) Often regarded with some justification as a “prince among pistols”, the Hecuter manufactured by the Orthlack of Gunmetal is actually a copy of a famed out-sector design, whose pattern was awarded as part of some long-forgotten trade war. A firm favourite among Metallican gunslingers and Malfian bloodsworn, the weapon is tooled and balanced to exact tolerances, making it quite controllable despite its large calibre for an autopistol. The Hecuter’s clip projects somewhat from the angled grip, giving the weapon a distinctive profile, while despite its size, its excellent design makes it an “easy carry” from shoulder rigs and quick-draw holsters.",
+   "chars": 669,
    "categories": []
   },
   {
@@ -1799,8 +1796,8 @@
    "chapter": 4,
    "page": 123,
    "heading": "Nail Bomb",
-   "text": "The confines and dense crowds of a hive make weapons such as frag grenades perfectly suited to sowing terror and destruction there. For this reason anti-personnel devices are usually heavily proscribed, but that doesn’t stop the more inventive criminal scum from fashioning their own. The nail bomb presented here is an explosive charge packed around with rusted nails, metal spoil, crushed glass and other assorted nastiness, all packed into a convenient length of pipe or an old food canister and fitted with a home-made fuse that hopefully is reliable enough not to kill the user. That any civilisation is “three missed meals away from anarchy” is an adage that has held true since long before the Imperium and applies doubly in the case of a hive world. In any given hive, millions must live together in jostling proximity, utterly dependant on a complex and gargantuan infrastructure for the mere basics of daily life such as food, power, light and even clean air. If widespread rioting, unrest or serious disorder is allowed to ferment it is possible that the threads binding the hive together may be broken—and millions may suffer as a result. It is said by some that this is one reason why the phenomena of the “underhive” is allowed to exist in some form or another on most hive worlds, as",
-   "chars": 1298,
+   "text": "The confines and dense crowds of a hive make weapons such as frag grenades perfectly suited to sowing terror and destruction there. For this reason anti-personnel devices are usually heavily proscribed, but that doesn’t stop the more inventive criminal scum from fashioning their own. The nail bomb presented here is an explosive charge packed around with rusted nails, metal spoil, crushed glass and other assorted nastiness, all packed into a convenient length of pipe or an old food canister and fitted with a home-made fuse that hopefully is reliable enough not to kill the user. That any civilisation is “three missed meals away from anarchy” is an adage that has held true since long before the Imperium and applies doubly in the case of a hive world. In any given hive, millions must live together in jostling proximity, utterly dependant on a complex and gargantuan infrastructure for the mere basics of daily life such as food, power, light and even clean air. If widespread rioting, unrest or serious disorder is allowed to ferment it is possible that the threads binding the hive together may be broken—and millions may suffer as a result. It is said by some that this is one reason why the phenomena of the “underhive” is allowed to exist in some form or another on most hive worlds, as a vital sinkhole for the city’s malice, sin and discord.",
+   "chars": 1355,
    "categories": []
   },
   {
@@ -2159,8 +2156,8 @@
    "chapter": 4,
    "page": 129,
    "heading": "Vox-Phonograph",
-   "text": "A domestic toy of the wealthy, phonographs are bulky table-piece devices of clockwork-cogs, switches, vox-grills, sounding horns and lens-projectors, built to play music or provide flickering holo-lantern shows. The usual fare for a vox-phonograph is orchestral symphonies, inspirational Ecclesiarchy sermons, issued guild reports and pict-slides,",
-   "chars": 347,
+   "text": "A domestic toy of the wealthy, phonographs are bulky table-piece devices of clockwork-cogs, switches, vox-grills, sounding horns and lens-projectors, built to play music or provide flickering holo-lantern shows. The usual fare for a vox-phonograph is orchestral symphonies, inspirational Ecclesiarchy sermons, issued guild reports and pict-slides, each recorded on a micro-etched metal cylinder which plugs into the machine’s loom to be played. Better models (twice the listed price) may record cylinders of their own and play media from other sources such as data-slates. Sadly such entertainment is well beyond the price of the masses in most hives.",
+   "chars": 651,
    "categories": []
   },
   {
@@ -2174,8 +2171,8 @@
    "chapter": 4,
    "page": 129,
    "heading": "Vox-Phonograph",
-   "text": "A domestic toy of the wealthy, phonographs are bulky table-piece devices of clockwork-cogs, switches, vox-grills, sounding horns and lens-projectors, built to play music or provide flickering holo-lantern shows. The usual fare for a vox-phonograph is orchestral symphonies, inspirational Ecclesiarchy sermons, issued guild reports and pict-slides,",
-   "chars": 347,
+   "text": "A domestic toy of the wealthy, phonographs are bulky table-piece devices of clockwork-cogs, switches, vox-grills, sounding horns and lens-projectors, built to play music or provide flickering holo-lantern shows. The usual fare for a vox-phonograph is orchestral symphonies, inspirational Ecclesiarchy sermons, issued guild reports and pict-slides, each recorded on a micro-etched metal cylinder which plugs into the machine’s loom to be played. Better models (twice the listed price) may record cylinders of their own and play media from other sources such as data-slates. Sadly such entertainment is well beyond the price of the masses in most hives.",
+   "chars": 651,
    "categories": []
   },
   {
@@ -2529,8 +2526,8 @@
    "chapter": 5,
    "page": 136,
    "heading": "Breacher",
-   "text": "Class: Exotic (Breacher) A breacher is a high-power drilling device made from hyper-dense adamantine alloys and fitted with a matter-wave generator, designed to drill through the toughest materials and ore deposits, break up blocks, and puncture bulkheads. Sometimes carried as a heavy slung rig, but more commonly implanted into the flesh of a servitor or bonded labourer, the breacher can also be used as a devastatingly potent weapon, cable of ripping through armour and flesh like paper. Because of its bulk and vibration when activated, unless mounted as a purpose-built implant, a Strength Bonus of at least 5 is required to wield a breacher as a combat weapon. Weaker characters suffer a –10 WS penalty for each point of Strength Bonus below 5. If a breacher successfully causes Righteous Fury (see Dark Heresy page 195) the additional Damage caused is 2d10 rather than 1d10. Breacher",
-   "chars": 891,
+   "text": "Class: Exotic (Breacher) A breacher is a high-power drilling device made from hyper-dense adamantine alloys and fitted with a matter-wave generator, designed to drill through the toughest materials and ore deposits, break up blocks, and puncture bulkheads. Sometimes carried as a heavy slung rig, but more commonly implanted into the flesh of a servitor or bonded labourer, the breacher can also be used as a devastatingly potent weapon, cable of ripping through armour and flesh like paper. Because of its bulk and vibration when activated, unless mounted as a purpose-built implant, a Strength Bonus of at least 5 is required to wield a breacher as a combat weapon. Weaker characters suffer a –10 WS penalty for each point of Strength Bonus below 5. If a breacher successfully causes Righteous Fury (see Dark Heresy page 195) the additional Damage caused is 2d10 rather than 1d10.",
+   "chars": 882,
    "categories": []
   },
   {
@@ -2574,8 +2571,8 @@
    "chapter": 5,
    "page": 137,
    "heading": "Omnisian Axe",
-   "text": "Class: Melee (Power) A holy icon of the Cult Mechanicus, the Omnisian axe or glaive is granted to adepts who have shown their faith to the Machine God in battle. No common weapon, it is forged with the finest materials and using secrets of tempering and field generation. These fearsome weapons have no equal amongst power weapons. Saw-toothed and marked with sacred equations, to the followers of the Machine God, the bearer of an Omnisian glaive is a most blessed figure, a furious incarnation of the Machine God’s power in war. Omnisian Axe",
-   "chars": 543,
+   "text": "Class: Melee (Power) A holy icon of the Cult Mechanicus, the Omnisian axe or glaive is granted to adepts who have shown their faith to the Machine God in battle. No common weapon, it is forged with the finest materials and using secrets of tempering and field generation. These fearsome weapons have no equal amongst power weapons. Saw-toothed and marked with sacred equations, to the followers of the Machine God, the bearer of an Omnisian glaive is a most blessed figure, a furious incarnation of the Machine God’s power in war.",
+   "chars": 530,
    "categories": []
   },
   {
@@ -2634,8 +2631,8 @@
    "chapter": 5,
    "page": 139,
    "heading": "Injector Rig",
-   "text": "These relatively crude cybernetic systems are obviously artificial and might include arrays of intramuscular hypodermics or flesh-wielded drug tubes linked to bulky chem-canisters sutured to the user’s back. These rigs may contain ten doses of up to four separate substances at once (most commonly Frenzon, Slaught, Stimm and De-Tox).,Injecting one of these is a Half Action and the effects are instant. Depending on the nature of the rig, it may be triggered either by manual control or by remote control by some other individual (particularly if the user is a slave fighter). As well as the normal dangers of excessive drug use and the drugs themselves, if the user suffers a Critical Hit, there is a chance that the injector malfunctions and poisons him. The character must succeed on a Toughness Test or the injector deals 2d10 points of Damage, ignoring Armour Points. Injector Rig",
-   "chars": 886,
+   "text": "These relatively crude cybernetic systems are obviously artificial and might include arrays of intramuscular hypodermics or flesh-wielded drug tubes linked to bulky chem-canisters sutured to the user’s back. These rigs may contain ten doses of up to four separate substances at once (most commonly Frenzon, Slaught, Stimm and De-Tox).,Injecting one of these is a Half Action and the effects are instant. Depending on the nature of the rig, it may be triggered either by manual control or by remote control by some other individual (particularly if the user is a slave fighter). As well as the normal dangers of excessive drug use and the drugs themselves, if the user suffers a Critical Hit, there is a chance that the injector malfunctions and poisons him. The character must succeed on a Toughness Test or the injector deals 2d10 points of Damage, ignoring Armour Points.",
+   "chars": 873,
    "categories": []
   },
   {
@@ -3142,8 +3139,8 @@
    "chapter": 5,
    "page": 152,
    "heading": "Wind Armour",
-   "text": "A seemingly fanciful name for a suit of protective gear that deals with a very real problem, wind armour is produced by the Fane of Doru on Scintilla for the many worlds of the Calixis Sector that boast powerful storms. The infamous Splinter Winds of Barsapine travel at over 700 kilometres an hour and are more than capable of stripping a lightly armoured person to bone in less than 30 seconds. Against such force, even void shields are hard pressed to cope. Realizing that standing against the wind was ultimately foolhardy, the designers came up with a clever idea of creating a series of auto-reactive ceramsteel plates that would redirect wind force, allowing an individual to advance in lighter dust storms and, at the least, survive in the heavier ones. Wind armour is formed from fully enclosed suits of medium articulated carapace. They incorporate a series of heavy air filters with a re-breather connected to an extra tank, allowing a wearer to breathe normally in all but the heaviest storms, with three full hours of breath should they be completely buried in dust. Each suit also has an inbuilt vox-system along with a photo-visor. Wind armour was primarily designed to defend its wearer from harsh environmental conditions, not opponents. While it is popular with explorers, it isn’t nearly as useful in a fight as many other armours of similar class. The wearer is immune to environmental effects of strong wind and dire storms. Wind Armour",
-   "chars": 1457,
+   "text": "A seemingly fanciful name for a suit of protective gear that deals with a very real problem, wind armour is produced by the Fane of Doru on Scintilla for the many worlds of the Calixis Sector that boast powerful storms. The infamous Splinter Winds of Barsapine travel at over 700 kilometres an hour and are more than capable of stripping a lightly armoured person to bone in less than 30 seconds. Against such force, even void shields are hard pressed to cope. Realizing that standing against the wind was ultimately foolhardy, the designers came up with a clever idea of creating a series of auto-reactive ceramsteel plates that would redirect wind force, allowing an individual to advance in lighter dust storms and, at the least, survive in the heavier ones. Wind armour is formed from fully enclosed suits of medium articulated carapace. They incorporate a series of heavy air filters with a re-breather connected to an extra tank, allowing a wearer to breathe normally in all but the heaviest storms, with three full hours of breath should they be completely buried in dust. Each suit also has an inbuilt vox-system along with a photo-visor. Wind armour was primarily designed to defend its wearer from harsh environmental conditions, not opponents. While it is popular with explorers, it isn’t nearly as useful in a fight as many other armours of similar class. The wearer is immune to environmental effects of strong wind and dire storms.",
+   "chars": 1445,
    "categories": []
   },
   {
@@ -3562,8 +3559,8 @@
    "chapter": 5,
    "page": 163,
    "heading": "Chimera Pistol Sword",
-   "text": "Class: Melee (Primitive) and Pistol (SP) As many shipboard combats move from shooting to personal combat very quickly, it is common for many ranged weapons to also serve in close combat. Others take this approach in the opposite direction, and add a single-shot firearm to their sword. While the firearm can vary from person to person, most have the same range and effect as a standard Irontalon. This augmentation is often disguised as an ornate part of the sword or axe hilt, allowing the user to catch the enemy by surprise. Chimera Pistol Sword",
-   "chars": 548,
+   "text": "Class: Melee (Primitive) and Pistol (SP) As many shipboard combats move from shooting to personal combat very quickly, it is common for many ranged weapons to also serve in close combat. Others take this approach in the opposite direction, and add a single-shot firearm to their sword. While the firearm can vary from person to person, most have the same range and effect as a standard Irontalon. This augmentation is often disguised as an ornate part of the sword or axe hilt, allowing the user to catch the enemy by surprise.",
+   "chars": 527,
    "categories": []
   },
   {
@@ -3577,8 +3574,8 @@
    "chapter": 5,
    "page": 163,
    "heading": "Kraken Tooth Dagger",
-   "text": "Class: Melee (Primitive) Legends abound of gargantuan creatures hiding on the edges of system space, ready to attack vessels just as they emerge from the warp. Whilst no concrete evidence exists, huge pearlescent teeth have been fashioned into gleaming knives by many void born, who will only say that they were recovered from debris found in the void. Some are decorated with intricate scrimshaw carvings depicting horrendous beasts tearing apart ships, oddly enough making such daggers good luck charms. Kraken Tooth Dagger",
-   "chars": 525,
+   "text": "Class: Melee (Primitive) Legends abound of gargantuan creatures hiding on the edges of system space, ready to attack vessels just as they emerge from the warp. Whilst no concrete evidence exists, huge pearlescent teeth have been fashioned into gleaming knives by many void born, who will only say that they were recovered from debris found in the void. Some are decorated with intricate scrimshaw carvings depicting horrendous beasts tearing apart ships, oddly enough making such daggers good luck charms.",
+   "chars": 505,
    "categories": []
   },
   {
@@ -3757,8 +3754,8 @@
    "chapter": 5,
    "page": 166,
    "heading": "Melta Gel",
-   "text": "This term covers a wide variety of extruded gelatine similar to dental paste, usually bright red or some other strong colour and sticky enough to adhere to most surfaces. Once applied and activated by an electric spark, it rapidly burns through bulkhead plating without the need for oxygen. Ideal for opening up a spacecraft from the outside or working in areas where air has escaped, most repair crews carry several tubes in their kits. A tube of melta gel can cover five metres in a thin line, or a surface area of one metre square. Along this line or area it deals Damage as a melta bomb over the course of about a minute as it burns through whatever it is applied to before becoming inert. 1kg",
-   "chars": 697,
+   "text": "This term covers a wide variety of extruded gelatine similar to dental paste, usually bright red or some other strong colour and sticky enough to adhere to most surfaces. Once applied and activated by an electric spark, it rapidly burns through bulkhead plating without the need for oxygen. Ideal for opening up a spacecraft from the outside or working in areas where air has escaped, most repair crews carry several tubes in their kits. A tube of melta gel can cover five metres in a thin line, or a surface area of one metre square. Along this line or area it deals Damage as a melta bomb over the course of about a minute as it burns through whatever it is applied to before becoming inert.",
+   "chars": 693,
    "categories": []
   },
   {
@@ -4148,8 +4145,8 @@
    "chapter": 6,
    "page": 175,
    "heading": "Plasma Blaster",
-   "text": "Class: Basic (Plasma) A unique variant crafted as a combi-weapon, it incorporates two plasma guns which, when fired together, give twice the effective damage, but also at a higher risk to the user. The guns share the same fuel canisters, lowering the weight of the weapon but keeping the number of shots it can fire to roughly the same as a regular plasma gun. Plasma Blaster",
-   "chars": 375,
+   "text": "Class: Basic (Plasma) A unique variant crafted as a combi-weapon, it incorporates two plasma guns which, when fired together, give twice the effective damage, but also at a higher risk to the user. The guns share the same fuel canisters, lowering the weight of the weapon but keeping the number of shots it can fire to roughly the same as a regular plasma gun.",
+   "chars": 360,
    "categories": []
   },
   {
@@ -4283,8 +4280,8 @@
    "chapter": 6,
    "page": 177,
    "heading": "Inferno Thermal Grenade",
-   "text": "These devices explode with a shower of molten metal as their incendiary fuel ignites. They are not as powerful as a melta-bomb and thus cannot burn though most armour, but are useful for melting down simple barricades and doors or for starting fires. These grenades can be purchased to be used either by hand (thrown) or in grenade or RPG launchers. They can also be found in missile form. w",
-   "chars": 391,
+   "text": "These devices explode with a shower of molten metal as their incendiary fuel ignites. They are not as powerful as a melta-bomb and thus cannot burn though most armour, but are useful for melting down simple barricades and doors or for starting fires. These grenades can be purchased to be used either by hand (thrown) or in grenade or RPG launchers. They can also be found in missile form.",
+   "chars": 389,
    "categories": []
   },
   {
@@ -4549,8 +4546,8 @@
    "chapter": 6,
    "page": 181,
    "heading": "Trophy Knife",
-   "text": "Class: Melee (Primitive) Many fighters use the remains of their kill to fashion a memento of the action, and xenos fighters are no exception. A thriving secondary business goes on in many regiments where claws and teeth from alien creatures are removed and honed into valuable weapons. Each is a unique creation representing some of the monstrous races",
-   "chars": 352,
+   "text": "Class: Melee (Primitive) Many fighters use the remains of their kill to fashion a memento of the action, and xenos fighters are no exception. A thriving secondary business goes on in many regiments where claws and teeth from alien creatures are removed and honed into valuable weapons. Each is a unique creation representing some of the monstrous races that have threatened the sector, some even unknown by scholars. They serve to show off the battlefield prowess of a warrior to their fellow troopers.",
+   "chars": 502,
    "categories": []
   },
   {
@@ -5209,8 +5206,8 @@
    "chapter": 7,
    "page": 190,
    "heading": "Rosarius",
-   "text": "A protective device granted to senior members of the Ecclesiarchy’s chamber militant and most zealous battlefield preachers, this traditional badge of faith also incorporates a powerful conversion field generator to shield its wearer from harm. Because of their close ecumenical ties to the priesthood, Inquisitors and agents of the Ordo Hereticus are often found in possession of Rosarius and depend on their almost miraculous powers to fend off harm. The Rosarius’ conversion field is generated some distance away from the wearer and so has no effect against blows struck in close combat. Roll 2d10 and",
-   "chars": 604,
+   "text": "A protective device granted to senior members of the Ecclesiarchy’s chamber militant and most zealous battlefield preachers, this traditional badge of faith also incorporates a powerful conversion field generator to shield its wearer from harm. Because of their close ecumenical ties to the priesthood, Inquisitors and agents of the Ordo Hereticus are often found in possession of Rosarius and depend on their almost miraculous powers to fend off harm. The Rosarius’ conversion field is generated some distance away from the wearer and so has no effect against blows struck in close combat. Roll 2d10 and reduce the Damage caused from ranged attacks by this amount. If “11” is rolled, the attack has slipped through the field completely and the Damage is not reduced at all. If “00” is rolled, the Damage is reduced by 20 but the Rosarius has been temporarily overloaded and may not be used for another 1d10 Rounds. If the Rosarius overloads, roll an additional 1d10. If this rolls a “9” the generator has failed and it may not be used again until repaired. Additionally, as this is a conversion field system and works in part by transforming incoming energy into radiant light, if the field blocks more than 12 points of Damage from any single attack, the blast of light released is the equivalent to the effects of a photon flash grenade centred on the wearer (see page 137 of Dark Heresy).",
+   "chars": 1392,
    "categories": []
   },
   {
@@ -5224,8 +5221,8 @@
    "chapter": 7,
    "page": 191,
    "heading": "Blessed Ammunition and Sanctified Weapons",
-   "text": "The prayers and blessing of those of true faith in the God-Emperor of Mankind, coupled with the ancient lore of Ecclesiastical alchemistry, is able to turn mere mundane bullets and blades into weapons that are capable of harming the foul denizens of the warp and other such unnatural horrors. The sole effect of these upgrades is to make the Damage caused by the weapon in question counted as “Holy”, which has certain effects on some Daemonic and warp creatures (as will be noted in their description). Obtaining such items is only possible through the Holy Ordos or high-ranking members of the Ecclesiarchy, and the cost and rarity shown reflects this. Blessed Ammunition is used with: Bolt Weapons, Flamers, and Solid Projectile Weapons. Sanctified Weapon",
-   "chars": 758,
+   "text": "The prayers and blessing of those of true faith in the God-Emperor of Mankind, coupled with the ancient lore of Ecclesiastical alchemistry, is able to turn mere mundane bullets and blades into weapons that are capable of harming the foul denizens of the warp and other such unnatural horrors. The sole effect of these upgrades is to make the Damage caused by the weapon in question counted as “Holy”, which has certain effects on some Daemonic and warp creatures (as will be noted in their description). Obtaining such items is only possible through the Holy Ordos or high-ranking members of the Ecclesiarchy, and the cost and rarity shown reflects this. Blessed Ammunition is used with: Bolt Weapons, Flamers, and Solid Projectile Weapons.",
+   "chars": 740,
    "categories": []
   },
   {
@@ -5324,8 +5321,8 @@
    "chapter": 7,
    "page": 191,
    "heading": "Blessed Ammunition and Sanctified Weapons",
-   "text": "The prayers and blessing of those of true faith in the God-Emperor of Mankind, coupled with the ancient lore of Ecclesiastical alchemistry, is able to turn mere mundane bullets and blades into weapons that are capable of harming the foul denizens of the warp and other such unnatural horrors. The sole effect of these upgrades is to make the Damage caused by the weapon in question counted as “Holy”, which has certain effects on some Daemonic and warp creatures (as will be noted in their description). Obtaining such items is only possible through the Holy Ordos or high-ranking members of the Ecclesiarchy, and the cost and rarity shown reflects this. Blessed Ammunition is used with: Bolt Weapons, Flamers, and Solid Projectile Weapons. Sanctified Weapon",
-   "chars": 758,
+   "text": "The prayers and blessing of those of true faith in the God-Emperor of Mankind, coupled with the ancient lore of Ecclesiastical alchemistry, is able to turn mere mundane bullets and blades into weapons that are capable of harming the foul denizens of the warp and other such unnatural horrors. The sole effect of these upgrades is to make the Damage caused by the weapon in question counted as “Holy”, which has certain effects on some Daemonic and warp creatures (as will be noted in their description). Obtaining such items is only possible through the Holy Ordos or high-ranking members of the Ecclesiarchy, and the cost and rarity shown reflects this. Blessed Ammunition is used with: Bolt Weapons, Flamers, and Solid Projectile Weapons.",
+   "chars": 740,
    "categories": []
   },
   {
@@ -7192,8 +7189,8 @@
    "categories": [],
    "page": 123,
    "heading": "Nail Bomb",
-   "text": "The confines and dense crowds of a hive make weapons such as frag grenades perfectly suited to sowing terror and destruction there. For this reason anti-personnel devices are usually heavily proscribed, but that doesn’t stop the more inventive criminal scum from fashioning their own. The nail bomb presented here is an explosive charge packed around with rusted nails, metal spoil, crushed glass and other assorted nastiness, all packed into a convenient length of pipe or an old food canister and fitted with a home-made fuse that hopefully is reliable enough not to kill the user. That any civilisation is “three missed meals away from anarchy” is an adage that has held true since long before the Imperium and applies doubly in the case of a hive world. In any given hive, millions must live together in jostling proximity, utterly dependant on a complex and gargantuan infrastructure for the mere basics of daily life such as food, power, light and even clean air. If widespread rioting, unrest or serious disorder is allowed to ferment it is possible that the threads binding the hive together may be broken—and millions may suffer as a result. It is said by some that this is one reason why the phenomena of the “underhive” is allowed to exist in some form or another on most hive worlds, as",
-   "chars": 1298
+   "text": "The confines and dense crowds of a hive make weapons such as frag grenades perfectly suited to sowing terror and destruction there. For this reason anti-personnel devices are usually heavily proscribed, but that doesn’t stop the more inventive criminal scum from fashioning their own. The nail bomb presented here is an explosive charge packed around with rusted nails, metal spoil, crushed glass and other assorted nastiness, all packed into a convenient length of pipe or an old food canister and fitted with a home-made fuse that hopefully is reliable enough not to kill the user. That any civilisation is “three missed meals away from anarchy” is an adage that has held true since long before the Imperium and applies doubly in the case of a hive world. In any given hive, millions must live together in jostling proximity, utterly dependant on a complex and gargantuan infrastructure for the mere basics of daily life such as food, power, light and even clean air. If widespread rioting, unrest or serious disorder is allowed to ferment it is possible that the threads binding the hive together may be broken—and millions may suffer as a result. It is said by some that this is one reason why the phenomena of the “underhive” is allowed to exist in some form or another on most hive worlds, as a vital sinkhole for the city’s malice, sin and discord.",
+   "chars": 1355
   },
   {
    "table": 72,
@@ -7301,9 +7298,13 @@
    "kind": "weapon-thrown-or-grenade",
    "table_page": 255,
    "section": "Exotic Weapons",
-   "match": null,
+   "match": "linked",
    "chapter": 9,
-   "categories": []
+   "categories": [],
+   "page": 97,
+   "heading": "Double Flail, Penolpass",
+   "text": "Class: Exotic (Double Flail) The lithe, dancing warriors of Penolpass use a weapon known as a double flail as their primary weapon. The weapon has an unusual structure, consisting of two spiked heads attached to chains affixed on either end of a stout wooden shaft. Given the complexity of this weapon, using it effectively requires a great deal of skill. The true masters of the weapon— those of the Penolpassian Blood Order—can make its use a deadly, though beautiful, dance. In rare cases, the weapon’s shaft can split to produce two smaller flails.",
+   "chars": 552
   },
   {
    "table": 74,

@@ -210,6 +210,8 @@ _Source: OW Living Errata v1.0, p. 4–4_
 
 **Answer:** Those involved in creating the regiment (presumably, the players and the Game Master) choose which one becomes the regiment’s Main Weapon.
 
+**On:** [Standard Regimental Kit (OW)](../regiment-creation/standard-kit.md)
+
 **Question:** If a character takes an Advanced Speciality (or switches to another Speciality) (see page 52 of Hammer of the Emperor), does he have to return any Cybernetics that were part of his previous set of Specialist Equipment?
 
 **Answer:** Although the character’s Specialist Equipment changes when he takes an Advanced Speciality (or switches to another Speciality), typically, he would not be required to return any Cybernetic Replacements or Implant Systems he received from his previous Speciality or Advanced Speciality’s Specialist Equipment due to issues of logistical impracticality. However, if his cybernetics become damaged or are destroyed, he might find it more difficult to replace them, as they are no longer part of his Specialist Equipment.

@@ -1983,6 +1983,26 @@
    "source": "dw/dw-living-errata-v1-1 p14"
   }
  ],
+ "skills/concealment-skill": [
+  {
+   "item": "Dark Heresy (1st ed.)",
+   "line": "dh1",
+   "key": "The AP (Armour Points) section at the top of page 144 should include the addition: “Any armour that offers 7 o",
+   "text": "The AP (Armour Points) section at the top of page 144 should include the addition: “Any armour that offers 7 or more APs inflicts a –30 penalty on the wearer’s Concealment and Silent Move tests.”",
+   "cite": "_Source: DH1 Errata v3.0, p. 9_",
+   "source": "dh1/dh1-darkheresy-errata-v3-0 p9"
+  }
+ ],
+ "skills/silent-move-skill": [
+  {
+   "item": "Dark Heresy (1st ed.)",
+   "line": "dh1",
+   "key": "The AP (Armour Points) section at the top of page 144 should include the addition: “Any armour that offers 7 o",
+   "text": "The AP (Armour Points) section at the top of page 144 should include the addition: “Any armour that offers 7 or more APs inflicts a –30 penalty on the wearer’s Concealment and Silent Move tests.”",
+   "cite": "_Source: DH1 Errata v3.0, p. 9_",
+   "source": "dh1/dh1-darkheresy-errata-v3-0 p9"
+  }
+ ],
  "qualities/primitive-armour-quality": [
   {
    "item": "",
@@ -3001,6 +3021,14 @@
    "text": "Arms Coffer (page 143): The Arms Coffer has enough room for two Basic weapons or four Pistol weapons (or one Basic weapon and up to two Pistol weapons). In addition, there is enough room for up to four clips of Basic weapon ammunition, or eight clips of Pistol weapon ammunition (or any combination thereof, where one clip of Basic weapon ammunition takes up the space of two clips of Pistol weapon ammunition).",
    "cite": "_Source: RT Living Errata v1.4, p. 4_",
    "source": "rt/rt-errata-v-1-4-hq p4"
+  },
+  {
+   "item": "Eclipse Pulsator",
+   "line": "bc",
+   "key": "Table 5–16: Tools (page 186): The Table should include the entry “Eclipse Pulsator” with Weight of 3 kg and Av",
+   "text": "Table 5–16: Tools (page 186): The Table should include the entry “Eclipse Pulsator” with Weight of 3 kg and Availability of Very Rare.",
+   "cite": "_Source: BC Errata, p. 3_",
+   "source": "bc/bc-errata-english-cs3-hq p3"
   },
   {
    "item": "Chrono",
@@ -5981,12 +6009,54 @@
    "source": "bc/bc-errata-english-cs3-hq p2"
   },
   {
+   "item": "Chaos Space Marine implants",
+   "line": "bc",
+   "key": "The Skills Interrogation and Survival should be added to the Skill list on the first page. The “Rank” entry at",
+   "text": "The Skills Interrogation and Survival should be added to the Skill list on the first page. The “Rank” entry at the top of the page should read “Tier” instead. The Chaos Space Marine Organs should instead read the following: Preomnor should read “You gain +10 to Toughness Tests against the effects of Poison.” Multi-lung should read “You gain the Amphibious Trait.” Oolitic Kidney and Neuroglottis should read “This implant contributes to the Resistance (Poison) Trait.” Mucranoid should read “This implant contributes to the Resistance (Heat, Cold) Trait.”",
+   "cite": "_Source: BC Errata, p. 4_",
+   "source": "bc/bc-errata-english-cs3-hq p4"
+  },
+  {
    "item": "",
    "line": "bc",
    "key": "Question: Some Archetypes allow characters to chose weapons that do not match their starting Weapon Training T",
    "text": "**Question:** Some Archetypes allow characters to chose weapons that do not match their starting Weapon Training Talents, or vice versa. Is this correct?\n\n**Answer:** Yes, as some weapons are potent enough that starting with them requires a character to expend additional resources. All Heretics do start with enough starting Experience to purchase the appropriate Weapon Training Talent.",
    "cite": "_Source: BC Errata, p. 5_",
    "source": "bc/bc-errata-english-cs3-hq p5"
+  }
+ ],
+ "rules/infamy": [
+  {
+   "item": "Gaining Infamy (BC)",
+   "line": "bc",
+   "key": "Generating Characteristics (page 52): The last paragraph of this section should be replaced with “The only exc",
+   "text": "Generating Characteristics (page 52): The last paragraph of this section should be replaced with “The only exception to this is Infamy. Instead of rolling 2d10 and adding 25 (for Humans) or 30 (for Chaos Space Marines), all characters generate Infamy by rolling 1d5 and adding 19. This can be the Characteristic players choose to re-roll. This is covered in more detail on page 304.”",
+   "cite": "_Source: BC Errata, p. 2_",
+   "source": "bc/bc-errata-english-cs3-hq p2"
+  },
+  {
+   "item": "Acquisition Test (BC)",
+   "line": "bc",
+   "key": "Acquisition Test (page 306): Replace the first sentence with “To obtain an item or service, the Heretic makes ",
+   "text": "Acquisition Test (page 306): Replace the first sentence with “To obtain an item or service, the Heretic makes an Infamy Test. The difficulty of the Test is modified by three factors, and all modifiers (positive and negative) should be included before the Test is made. The three factors are as follows:” Remove the sentence “The rarity modifiers are based on the current location.”",
+   "cite": "_Source: BC Errata, p. 4_",
+   "source": "bc/bc-errata-english-cs3-hq p4"
+  },
+  {
+   "item": "Acquisition Test (BC)",
+   "line": "bc",
+   "key": "Question: What is the penalty for failing the modified Infamy Test to make an Acquisition Test? Answer: There ",
+   "text": "**Question:** What is the penalty for failing the modified Infamy Test to make an Acquisition Test?\n\n**Answer:** There is no actual penalty except for loss of access to the item the player desired, and the time it takes to change his circumstances to try it again (such as improving his Infamy, or traveling to a new world).",
+   "cite": "_Source: BC Errata, p. 5_",
+   "source": "bc/bc-errata-english-cs3-hq p5"
+  },
+  {
+   "item": "Gaining Infamy (BC)",
+   "line": "bc",
+   "key": "Question: Does Infamy growth require fame? For example, a Tzeentch Heretic who works to undermine an Imperial ",
+   "text": "**Question:** Does Infamy growth require fame? For example, a Tzeentch Heretic who works to undermine an Imperial world would not be well known, but his deeds nonetheless might be mighty. Can he still gain in Infamy?\n\n**Answer:** Yes indeed! Those who should know of such things would know of his exploits, and surely the Ruinous Powers are watching him carefully. Infamy is much more than just how well the Imperium knows of its foes.",
+   "cite": "_Source: BC Errata, p. 6_",
+   "source": "bc/bc-errata-english-cs3-hq p6"
   }
  ],
  "archetypes/chosen-bc": [
@@ -6187,6 +6257,14 @@
    "text": "Traits: Lesser (page 137): Under Lesser Minion Traits, the Unnatural Senses Trait should read “Unnatural Senses (1-3).” Under Normal Minions, this should read “Unnatural Senses (1-5)” and on Greater Minions “Unnatural Senses (1-10).” Under Greater Minion Traits, the Demonic Trait should read “Demonic (1-4).” Under Lesser Minion Traits, the Brutal Charge Trait should read “Brutal Charge (1-2).” Under Normal Minions, this should read “Brutal Charge (1-4).” Under Greater Minions, this should read “Brutal Charge (1-6).”",
    "cite": "_Source: BC Errata, p. 3_",
    "source": "bc/bc-errata-english-cs3-hq p3"
+  },
+  {
+   "item": "",
+   "line": "bc",
+   "key": "Question: What is the Corruption and Infamy for a new Minion? Answer: Minions, as they are mere followers, hav",
+   "text": "**Question:** What is the Corruption and Infamy for a new Minion?\n\n**Answer:** Minions, as they are mere followers, have zero Infamy and Corruption.",
+   "cite": "_Source: BC Errata, p. 6_",
+   "source": "bc/bc-errata-english-cs3-hq p6"
   }
  ],
  "talents/lesser-minion-of-chaos": [
@@ -6205,6 +6283,14 @@
    "text": "Traits: Lesser (page 137): Under Lesser Minion Traits, the Unnatural Senses Trait should read “Unnatural Senses (1-3).” Under Normal Minions, this should read “Unnatural Senses (1-5)” and on Greater Minions “Unnatural Senses (1-10).” Under Greater Minion Traits, the Demonic Trait should read “Demonic (1-4).” Under Lesser Minion Traits, the Brutal Charge Trait should read “Brutal Charge (1-2).” Under Normal Minions, this should read “Brutal Charge (1-4).” Under Greater Minions, this should read “Brutal Charge (1-6).”",
    "cite": "_Source: BC Errata, p. 3_",
    "source": "bc/bc-errata-english-cs3-hq p3"
+  },
+  {
+   "item": "",
+   "line": "bc",
+   "key": "Question: What is the Corruption and Infamy for a new Minion? Answer: Minions, as they are mere followers, hav",
+   "text": "**Question:** What is the Corruption and Infamy for a new Minion?\n\n**Answer:** Minions, as they are mere followers, have zero Infamy and Corruption.",
+   "cite": "_Source: BC Errata, p. 6_",
+   "source": "bc/bc-errata-english-cs3-hq p6"
   }
  ],
  "talents/greater-minion-of-chaos": [
@@ -6215,6 +6301,14 @@
    "text": "Traits: Lesser (page 137): Under Lesser Minion Traits, the Unnatural Senses Trait should read “Unnatural Senses (1-3).” Under Normal Minions, this should read “Unnatural Senses (1-5)” and on Greater Minions “Unnatural Senses (1-10).” Under Greater Minion Traits, the Demonic Trait should read “Demonic (1-4).” Under Lesser Minion Traits, the Brutal Charge Trait should read “Brutal Charge (1-2).” Under Normal Minions, this should read “Brutal Charge (1-4).” Under Greater Minions, this should read “Brutal Charge (1-6).”",
    "cite": "_Source: BC Errata, p. 3_",
    "source": "bc/bc-errata-english-cs3-hq p3"
+  },
+  {
+   "item": "",
+   "line": "bc",
+   "key": "Question: What is the Corruption and Infamy for a new Minion? Answer: Minions, as they are mere followers, hav",
+   "text": "**Question:** What is the Corruption and Infamy for a new Minion?\n\n**Answer:** Minions, as they are mere followers, have zero Infamy and Corruption.",
+   "cite": "_Source: BC Errata, p. 6_",
+   "source": "bc/bc-errata-english-cs3-hq p6"
   }
  ],
  "traits/natural-armour": [
@@ -6257,32 +6351,6 @@
    "source": "bc/bc-errata-english-cs3-hq p3"
   }
  ],
- "rules/infamy": [
-  {
-   "item": "Acquisition Test (BC)",
-   "line": "bc",
-   "key": "Acquisition Test (page 306): Replace the first sentence with “To obtain an item or service, the Heretic makes ",
-   "text": "Acquisition Test (page 306): Replace the first sentence with “To obtain an item or service, the Heretic makes an Infamy Test. The difficulty of the Test is modified by three factors, and all modifiers (positive and negative) should be included before the Test is made. The three factors are as follows:” Remove the sentence “The rarity modifiers are based on the current location.”",
-   "cite": "_Source: BC Errata, p. 4_",
-   "source": "bc/bc-errata-english-cs3-hq p4"
-  },
-  {
-   "item": "Acquisition Test (BC)",
-   "line": "bc",
-   "key": "Question: What is the penalty for failing the modified Infamy Test to make an Acquisition Test? Answer: There ",
-   "text": "**Question:** What is the penalty for failing the modified Infamy Test to make an Acquisition Test?\n\n**Answer:** There is no actual penalty except for loss of access to the item the player desired, and the time it takes to change his circumstances to try it again (such as improving his Infamy, or traveling to a new world).",
-   "cite": "_Source: BC Errata, p. 5_",
-   "source": "bc/bc-errata-english-cs3-hq p5"
-  },
-  {
-   "item": "Gaining Infamy (BC)",
-   "line": "bc",
-   "key": "Question: Does Infamy growth require fame? For example, a Tzeentch Heretic who works to undermine an Imperial ",
-   "text": "**Question:** Does Infamy growth require fame? For example, a Tzeentch Heretic who works to undermine an Imperial world would not be well known, but his deeds nonetheless might be mighty. Can he still gain in Infamy?\n\n**Answer:** Yes indeed! Those who should know of such things would know of his exploits, and surely the Ruinous Powers are watching him carefully. Infamy is much more than just how well the Imperium knows of its foes.",
-   "cite": "_Source: BC Errata, p. 6_",
-   "source": "bc/bc-errata-english-cs3-hq p6"
-  }
- ],
  "creatures/brazen-myrmidon": [
   {
    "item": "",
@@ -6319,6 +6387,16 @@
    "line": "bc",
    "key": "Question: Is the rarity reduction on the Talent “Ancient Warrior” for “Legion” items intended to apply to Legi",
    "text": "**Question:** Is the rarity reduction on the Talent “Ancient Warrior” for “Legion” items intended to apply to Legion armour as well?\n\n**Answer:** Yes it does apply.",
+   "cite": "_Source: BC Errata, p. 5_",
+   "source": "bc/bc-errata-english-cs3-hq p5"
+  }
+ ],
+ "qualities/force-quality": [
+  {
+   "item": "Black Crusade",
+   "line": "bc",
+   "key": "Question: Can both Chaos Space Marine and Human Heretics use all Force Weapons? There do not seem to be any on",
+   "text": "**Question:** Can both Chaos Space Marine and Human Heretics use all Force Weapons? There do not seem to be any ones specifically designed for use with Legion power armour.\n\n**Answer:** They can both use all of them.",
    "cite": "_Source: BC Errata, p. 5_",
    "source": "bc/bc-errata-english-cs3-hq p5"
   }
@@ -6413,6 +6491,14 @@
    "text": "**Question:** How does a character determine all of the items contained in his Standard Kit?\n\n**Answer:** A Player Character’s Standard Kit is his Universal Standard Kit, Equipment from Doctrines, and any Additional Equipment his Regiment has added (as defined on page 68), plus the Specialist Equipment that his Speciality provides.",
    "cite": "_Source: OW Living Errata v1.0, p. 5_",
    "source": "ow/ow-only-war-living-errata-v1-0-hqfin p5"
+  },
+  {
+   "item": "",
+   "line": "ow",
+   "key": "Question: If a regiment is created with two or more options that replace its Main Weapon, which one applies as",
+   "text": "**Question:** If a regiment is created with two or more options that replace its Main Weapon, which one applies as its Main Weapon?\n\n**Answer:** Those involved in creating the regiment (presumably, the players and the Game Master) choose which one becomes the regiment’s Main Weapon.",
+   "cite": "_Source: OW Living Errata v1.0, p. 6_",
+   "source": "ow/ow-only-war-living-errata-v1-0-hqfin p6"
   },
   {
    "item": "",

@@ -553,8 +553,8 @@
    "chapter": 3,
    "page": 116,
    "heading": "MORTAR",
-   "text": "While relatively simple in construction, this weapon provides a medium-range attack capability, particularly against targets behind cover or out of sight, as it fires its explosive rounds in a high, indirect arc. Unlike basic versions such as the Voss pattern, the Locke model incorporates a drum magazine of 6 rounds and can be fired via remote control. Mortar shells",
-   "chars": 368,
+   "text": "While relatively simple in construction, this weapon provides a medium-range attack capability, particularly against targets behind cover or out of sight, as it fires its explosive rounds in a high, indirect arc. Unlike basic versions such as the Voss pattern, the Locke model incorporates a drum magazine of 6 rounds and can be fired via remote control. Mortar shells explode with a strong blast effect and also suppress enemy fire as the targets are forced to dive for protective cover. Many are operated in teams, with one manning the weapon whilst the other acts as a spotter to provide targeting information and often communicating the data in via voxlink. The profile for both Mortars lists the damage and blast radius for frag rounds. Mortars can fire other types of rounds, however. These include Minefield Rounds, Scatter Rounds, Starflare Rounds, Blind Rounds, Smoke Rounds, and Anti-Plant Rounds (the last three are found in the ROGUE TRADER Core Rulebook). The range for these rounds is the same as for the frag rounds. Mortars may fire any other unusual ammo designed to be used with mortars.",
+   "chars": 1105,
    "categories": [
     {
      "heading": "LAUNCHERS",
@@ -577,8 +577,8 @@
    "chapter": 3,
    "page": 116,
    "heading": "MORTAR",
-   "text": "While relatively simple in construction, this weapon provides a medium-range attack capability, particularly against targets behind cover or out of sight, as it fires its explosive rounds in a high, indirect arc. Unlike basic versions such as the Voss pattern, the Locke model incorporates a drum magazine of 6 rounds and can be fired via remote control. Mortar shells",
-   "chars": 368,
+   "text": "While relatively simple in construction, this weapon provides a medium-range attack capability, particularly against targets behind cover or out of sight, as it fires its explosive rounds in a high, indirect arc. Unlike basic versions such as the Voss pattern, the Locke model incorporates a drum magazine of 6 rounds and can be fired via remote control. Mortar shells explode with a strong blast effect and also suppress enemy fire as the targets are forced to dive for protective cover. Many are operated in teams, with one manning the weapon whilst the other acts as a spotter to provide targeting information and often communicating the data in via voxlink. The profile for both Mortars lists the damage and blast radius for frag rounds. Mortars can fire other types of rounds, however. These include Minefield Rounds, Scatter Rounds, Starflare Rounds, Blind Rounds, Smoke Rounds, and Anti-Plant Rounds (the last three are found in the ROGUE TRADER Core Rulebook). The range for these rounds is the same as for the frag rounds. Mortars may fire any other unusual ammo designed to be used with mortars.",
+   "chars": 1105,
    "categories": [
     {
      "heading": "LAUNCHERS",
@@ -1692,8 +1692,8 @@
    "chapter": 3,
    "page": 126,
    "heading": "INERTIAL HAMMER",
-   "text": "Found mostly in the ruins of several ancient dead worlds surrounding the Cauldron, the so-called Inertial Hammers have very long haft, nearly shoulder high (leaving some to believe the xenos race that created them were taller than normal humans). The head is a dead black colour, flaring into a huge flat striking surface at one end. The other end is surrounded by what are thought to be power cables and the esoteric engines that drive the device. When swung, the head seems to gather inertial energy exponentially, so the weapon seems lighter and swings more easily the further it moves. On impact the inertia is transformed into kinetic energy, allowing it to strike in a single arc with enough concussive force to rupture a tank hull. If the user performs an Action with this weapon, the weapon deals an additional 1d10+3 I damage (for 2d10+10 total). This weapon requires two hands to use. All Out Attack",
-   "chars": 909,
+   "text": "Found mostly in the ruins of several ancient dead worlds surrounding the Cauldron, the so-called Inertial Hammers have very long haft, nearly shoulder high (leaving some to believe the xenos race that created them were taller than normal humans). The head is a dead black colour, flaring into a huge flat striking surface at one end. The other end is surrounded by what are thought to be power cables and the esoteric engines that drive the device. When swung, the head seems to gather inertial energy exponentially, so the weapon seems lighter and swings more easily the further it moves. On impact the inertia is transformed into kinetic energy, allowing it to strike in a single arc with enough concussive force to rupture a tank hull. If the user performs an Action with this weapon, the weapon deals an additional 1d10+3 I damage (for 2d10+10 total). This weapon requires two hands to use.",
+   "chars": 894,
    "categories": [
     {
      "heading": "EXOTIC MELEE WEAPONS",
@@ -1836,8 +1836,8 @@
    "chapter": 3,
    "page": 128,
    "heading": "EXTERMINATOR CARTRIDGE",
-   "text": "Many of the more zealous religious warriors of the Imperium use an Exterminator Cartridge affixed to their regular weapons. This small device contains a small one-shot flamer weapon. It functions in much the same manner as a Combi-Weapon,",
-   "chars": 238,
+   "text": "Many of the more zealous religious warriors of the Imperium use an Exterminator Cartridge affixed to their regular weapons. This small device contains a small one-shot flamer weapon. It functions in much the same manner as a Combi-Weapon, allowing the user to fire either the added weapon (once) or the weapon it is mounted to. Cheap and easy to manufacture, they are a common sight on almost every weapon used by Imperial cults like the Order of the Red Redemption or the Emperor’s Purifying Light—often the last sight a heretic or apostate sees before his death. Exterminator Cartridges cannot be reloaded and must be replaced. A single Exterminator Cartridge may be equipped to any basic or pistol weapon. It may be fired as a half action, and counts as a Hand Flamer. The Exterminator Cartridge may not be fired in the same Round as the weapon it is attached to.",
+   "chars": 866,
    "categories": []
   },
   {
@@ -1911,8 +1911,8 @@
    "chapter": 3,
    "page": 129,
    "heading": "NEPHIUM FUEL TANK",
-   "text": "Flame weapons use liquid fuel, commonly promethium. When promethium is laced with encapsulated nephium motes, a potent secondary ignition takes place a few seconds after the promethium is lit. Few groups make use of this knowledge,",
-   "chars": 231,
+   "text": "Flame weapons use liquid fuel, commonly promethium. When promethium is laced with encapsulated nephium motes, a potent secondary ignition takes place a few seconds after the promethium is lit. Few groups make use of this knowledge, for it greatly increases the chance of accidental ignition of flamer fuel stores, requiring expensive safeguards. Effect: Agility Tests made by targets to avoid Damage suffer a –10 penalty and the weapon’s base damage is increased by 2. Used With: Any Flame weapons.",
+   "chars": 498,
    "categories": []
   },
   {
@@ -2073,8 +2073,8 @@
    "categories": [],
    "page": 132,
    "heading": "Conversion Field (Locke-pattern)",
-   "text": "Conversion fields steal the force of an attack, rendering it less harmful, and then release that force in a blinding flash of light that can stun or disorientate nearby foes. Conversion fields",
-   "chars": 192
+   "text": "Conversion fields steal the force of an attack, rendering it less harmful, and then release that force in a blinding flash of light that can stun or disorientate nearby foes. Conversion fields are contained in the iconic Rosarius devices worn by Space Marine Chaplains and agents of the Ecclesiarchy, but are also mounted in more esoteric settings. If the field blocks more than 12 points of Damage from a single attack, the release of light is strong enough to act as a photon flash grenade burst centred on the wearer (ROGUE TRADER, page 126). The character wearing the conversion field is unaffected by this burst of light. Protection Rating: 50",
+   "chars": 648
   },
   {
    "table": 21,
@@ -2193,8 +2193,8 @@
    "categories": [],
    "page": 134,
    "heading": "Lathe-pattern “Rockhound” Voidsuit",
-   "text": "Void suits are protective suits worn by the workers who make their livelihoods mining asteroids, carving comets for ice, cold ship repair work, or any of the other dangerous but lucrative professions to be found in the void. Unlike most heavy void suits, the “Rockhound” is lighter and allows more user dexterity, an essential trait given the nature of their work. The models feature a solid torso carapace over layers of thin but tough voidproof fabrics with extra padding on the knees and elbows. The helmet is large, and completely clear. It sports a backpack to provide a re-breather and power supply. The main feature of the suit is the cold-gas micro-jets which surround the torso carapace, to be used for locomotion in limited or absent gravity. Each suit also has a variety of storage pouches, attachment points, and belts for carrying any and all of the tools and supplies a void worker might need. Most users customise their suits in a variety of eye-catching",
-   "chars": 969
+   "text": "Void suits are protective suits worn by the workers who make their livelihoods mining asteroids, carving comets for ice, cold ship repair work, or any of the other dangerous but lucrative professions to be found in the void. Unlike most heavy void suits, the “Rockhound” is lighter and allows more user dexterity, an essential trait given the nature of their work. The models feature a solid torso carapace over layers of thin but tough voidproof fabrics with extra padding on the knees and elbows. The helmet is large, and completely clear. It sports a backpack to provide a re-breather and power supply. The main feature of the suit is the cold-gas micro-jets which surround the torso carapace, to be used for locomotion in limited or absent gravity. Each suit also has a variety of storage pouches, attachment points, and belts for carrying any and all of the tools and supplies a void worker might need. Most users customise their suits in a variety of eye-catching ways, the better to identify each other at a distance. Many miners, for example, will decorate their suit with symbols indicating rich strikes, or banner poles showing their home vessel. Each suit can sustain the user in the void for 15 hours of operations, and includes a vox-link, suit-patch kit, helmet, protective eyewear including a photo-visor, and a clip harness with ten metres of line. The suit also applies a -5 penalty to the user’s Agility Characteristic while wearing the suit. The micro-jets grant the user the Fly (3) Trait in low or zero gravity situations.",
+   "chars": 1543
   },
   {
    "table": 22,
@@ -2312,8 +2312,8 @@
    "chapter": 3,
    "page": 135,
    "heading": "SPUR (DRUG)",
-   "text": "A common drug for those who live by the sword, spur infuses the user with boundless energy until he feels ready to tackle any situation. The powerful stimulant increases reaction times",
-   "chars": 184,
+   "text": "A common drug for those who live by the sword, spur infuses the user with boundless energy until he feels ready to tackle any situation. The powerful stimulant increases reaction times and overall stamina for a short period, with the inevitable crash of depression and weariness following soon after. Each dose lasts 2d10 minutes, during which the user cannot be Stunned and takes no Fatigue. Afterwards, however, the character takes a -20 Penalty for Toughness and Agility Tests for one hour, as well as one Fatigue level for every two they would have received while the drug was active. If used more than five times in a week long period, the user must make a Hard (–20) Willpower Test, or ingest the drug daily as he becomes addicted.",
+   "chars": 737,
    "categories": []
   },
   {
@@ -2860,8 +2860,8 @@
    "categories": [],
    "page": 141,
    "heading": "Teleportation Pack",
-   "text": "Rogue Traders are known for the extreme nature of their lives, from risky smuggling runs to facing down alien warfleets to closed-room deals for the fate of entire star systems, but even they would cringe from using these archeotech mechanisms. Warp Jump Packs come under a variety of names and in a multitude of shapes, but are usually worn as a backpack under heavy clothing or a cloak. No sane person would deliberately use one unless it was an emergency of the direst sort, for these packs allow the user to make short teleports (usually no more than several hundred meters) through the Warp, unprotected",
-   "chars": 608
+   "text": "Rogue Traders are known for the extreme nature of their lives, from risky smuggling runs to facing down alien warfleets to closed-room deals for the fate of entire star systems, but even they would cringe from using these archeotech mechanisms. Warp Jump Packs come under a variety of names and in a multitude of shapes, but are usually worn as a backpack under heavy clothing or a cloak. No sane person would deliberately use one unless it was an emergency of the direst sort, for these packs allow the user to make short teleports (usually no more than several hundred meters) through the Warp, unprotected by a Gellar Field or other warding device. Even these short-range jumps though the warp are incredibly risky, and often those teleported are never heard from again, or appear far away from their target spot. Far worse fates await those who are attacked by the unholy creatures that reside in that unreal dimension. Despite these perils they are highly soughtafter, and there are always those with more thrones than sense ready to buy one. Teleportation Packs allow the user to make a Movement of up to 4d10 meters—the wearer will always emerge on solid footing and in a suitable empty space. If three of the four dice come up with the same number (e.g. three threes), then the user does not re-emerge for 1d5 Rounds and gains 1 Corruption point from exposure to strange energies. If all four dice come up as the same number, then the user suffers 1d5 Insanity Points as well.",
+   "chars": 1484
   },
   {
    "table": 26,
@@ -3024,8 +3024,8 @@
    "chapter": 3,
    "page": 144,
    "heading": "BOMB SQUIG",
-   "text": "Bomb squigs are little more than common squigs with explosives strapped to their sides or gripped firmly in their teeth. When properly goaded, they run headlong at their master’s desired target, detonating their explosive payload when in close proximity. Bomb squigs can be fitted with any explosive (see ROGUE TRADER,",
-   "chars": 318,
+   "text": "Bomb squigs are little more than common squigs with explosives strapped to their sides or gripped firmly in their teeth. When properly goaded, they run headlong at their master’s desired target, detonating their explosive payload when in close proximity. Bomb squigs can be fitted with any explosive (see ROGUE TRADER, Table 5-6: Grenades and Missiles, page 127), but are mostly likely to be equipped with as many stikkbombz as can be crammed on their back—which is what is represented in the weapon’s profile. (If different grenades are used, simply replace damage and special effects with those of the grenade used.) An Ork may use the Wrangling Skill in place of Thrown Weapons Training when attacking with a bomb squig. When attacking with the Squig, the Ork rolls to see how far the Squig travels before exploding. If the distance is further than the target, the Squig explodes upon reaching the target. If shorter, the Squig travels the distance rolled, then explodes.",
+   "chars": 974,
    "categories": []
   },
   {
@@ -3054,8 +3054,8 @@
    "chapter": 3,
    "page": 144,
    "heading": "STIKKBOMBZ",
-   "text": "The two words that best describe these brutal grenades of Ork manufacture are big and loud. Consisting of an explosive canister on the end of a long handle sized for an Ork’s meaty throwing hand, stikkbombz take full advantage of raw Ork strength when thrown. In the heat of battle, Orks have been known to use stikkbombz as improvised clubs. When used in such a suicidal manner, stikkbombz are considered truncheons (see the ROGUE TRADER Core Rulebook,",
-   "chars": 453,
+   "text": "The two words that best describe these brutal grenades of Ork manufacture are big and loud. Consisting of an explosive canister on the end of a long handle sized for an Ork’s meaty throwing hand, stikkbombz take full advantage of raw Ork strength when thrown. In the heat of battle, Orks have been known to use stikkbombz as improvised clubs. When used in such a suicidal manner, stikkbombz are considered truncheons (see the ROGUE TRADER Core Rulebook, Table 1-8: Melee Weapons, page 131), exploding on a Weapon Skill Test result of 91 or higher.",
+   "chars": 547,
    "categories": []
   },
   {

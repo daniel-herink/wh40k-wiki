@@ -3,7 +3,7 @@ title: "Eldar Power Sword"
 slug: eldar-power-sword
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [rt, dh2]
 tags: [weapon, line-rt, line-dh2]
 sources:
@@ -34,7 +34,7 @@ Same text in: RT Eldar Character Guide p. 49 (fan).
 
 ### Dark Heresy (2nd ed.)
 
-A sleek, elegant weapon that puts the designs
+A sleek, elegant weapon that puts the designs of any Askellian forge world to shame, an Eldar power sword’s keen balance and lightweight grip makes it an excellent duelling blade. It is often seen as a sign of status amongst Rogue Traders as well as Ordo Xenos Inquisitors in the sector to possess one, either as a gift from alien partners or as spoils from battle.
 
 _Source: DH2 Enemies Without, p. 47_
 

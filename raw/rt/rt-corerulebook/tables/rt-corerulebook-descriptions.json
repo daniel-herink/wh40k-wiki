@@ -1846,8 +1846,8 @@
    "chapter": 5,
    "page": 131,
    "heading": "ghost sWoRd",
-   "text": "Most races have some sort of long bladed item in their armoury and many Explorers make good use of those they find that take their fancy, either as trophies or for more practical reasons. Many have been linked to known alien cultures, but some resist clear identification. “Ghost Sword” is the name given",
-   "chars": 304,
+   "text": "Most races have some sort of long bladed item in their armoury and many Explorers make good use of those they find that take their fancy, either as trophies or for more practical reasons. Many have been linked to known alien cultures, but some resist clear identification. “Ghost Sword” is the name given to a common style found on many newly explored worlds in the Calixis Sector and beyond, often amongst the remains of ancient battles. This deadly sword is clearly of fine but alien craftsmanship, lightweight but stronger than any Imperial steel. Despite warnings from the Adeptus Mechanicus and Inquisition, some bold Rogue Traders wear these weapons in open scabbards to show off their independence and prowess as explorers. The ghost Sword adds an additional +5 bonus to parry for a total of +15.",
+   "chars": 803,
    "categories": [
     {
      "heading": "ExOTIC MELEE WEAPONS",
@@ -2254,8 +2254,8 @@
    "chapter": 5,
    "page": 134,
    "heading": "comPact",
-   "text": "Compact weapons are smaller versions of pistol and basic weapons favoured by those who prefer concealment over stopping power. This upgrade halves the weight of the weapon but also halves its clip size and range as well as reducing its",
-   "chars": 235,
+   "text": "Compact weapons are smaller versions of pistol and basic weapons favoured by those who prefer concealment over stopping power. This upgrade halves the weight of the weapon but also halves its clip size and range as well as reducing its Damage by 1. Anyone attempting to find a concealed weapon with the Compact upgrade suffers a –20 penalty to any related Skill Test (e.g., Awareness, Search). Upgrades: Any Pistol or Basic Las, Solid Projectile, Flame, Bolt or Plasma weapon.",
+   "chars": 476,
    "categories": []
   },
   {
@@ -3849,8 +3849,8 @@
    "chapter": 5,
    "page": 144,
    "heading": "ausPeX/scaNNeR",
-   "text": "These devices are used to detect energy emissions, motion, and biological life signs. A character using an auspex gains",
-   "chars": 119,
+   "text": "These devices are used to detect energy emissions, motion, and biological life signs. A character using an auspex gains a +20 bonus to Awareness Tests and may make a Tech-Use Test to spot things not normally detectable to human senses alone, such as invisible gases, nearby bio-signs, or ambient radiation. The standard range for an auspex is 50m, though walls more than 50cm thick and certain shielding materials can block the scanner.",
+   "chars": 436,
    "categories": []
   },
   {
@@ -4720,8 +4720,8 @@
    "chapter": 5,
    "page": 152,
    "heading": "utIlItY mechadeNdRIte",
-   "text": "This two-meter long limb houses a variety of tools and attachments designed to assist a tech-priest in the course of his holy duties. The mechadendrite counts as a combitool, granting a +10 bonus to all Tech-Use Tests. The limb also houses six injector pistons, each of which may be filled with one dose of sacred unguent. These must be supplied separately. In addition to this, the limb contains an electrically powered censer, which can gust incense fumes over particularly troublesome faults. The censer generates one “blast” of smoke every fifteen minutes. This may be employed in",
-   "chars": 584,
+   "text": "This two-meter long limb houses a variety of tools and attachments designed to assist a tech-priest in the course of his holy duties. The mechadendrite counts as a combitool, granting a +10 bonus to all Tech-Use Tests. The limb also houses six injector pistons, each of which may be filled with one dose of sacred unguent. These must be supplied separately. In addition to this, the limb contains an electrically powered censer, which can gust incense fumes over particularly troublesome faults. The censer generates one “blast” of smoke every fifteen minutes. This may be employed in melee combat to distract and choke, imposing a –5 penalty to Weapon Skill Tests made by all living creatures within a two metre radius for one Round. This is a Half Action. Unless the censer is deactivated, all Perception Tests made to detect the Tech-Priest that rely on a sense of smell gain a +10 bonus. Finally, the mechadendrite contains a cutting blade. This counts as a knife with the Defensive quality and Mono upgrade. A character must have the appropriate Mechadendrite Use talent to operate this implant.",
+   "chars": 1100,
    "categories": []
   },
   {
@@ -4750,8 +4750,8 @@
    "chapter": 5,
    "page": 153,
    "heading": "VolItoR ImPlaNt",
-   "text": "The subject has cranial surgery to work in neural receptors and artificial nerve routing, and can be compelled not to reveal a certain item of information, remain within a set area, or perform a specific task. If the subject attempts—or is forced—to counter this compulsion, his brain shuts down",
-   "chars": 295,
+   "text": "The subject has cranial surgery to work in neural receptors and artificial nerve routing, and can be compelled not to reveal a certain item of information, remain within a set area, or perform a specific task. If the subject attempts—or is forced—to counter this compulsion, his brain shuts down into unconsciousness—or even death for some severe volitor patterns. Many bodyguards receive this implantation in the course of their employment.",
+   "chars": 441,
    "categories": []
   },
   {

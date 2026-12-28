@@ -3,7 +3,7 @@ title: "Grenades, Missiles and Explosives"
 slug: gear/grenades-and-missiles
 type: gear-category
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [gear, grenades-and-missiles] 
 sources:
@@ -768,7 +768,7 @@ _Source: RT Into the Storm, p. 117_
 
 ### Description
 
-Bomb squigs are little more than common squigs with explosives strapped to their sides or gripped firmly in their teeth. When properly goaded, they run headlong at their master’s desired target, detonating their explosive payload when in close proximity. Bomb squigs can be fitted with any explosive (see ROGUE TRADER,
+Bomb squigs are little more than common squigs with explosives strapped to their sides or gripped firmly in their teeth. When properly goaded, they run headlong at their master’s desired target, detonating their explosive payload when in close proximity. Bomb squigs can be fitted with any explosive (see ROGUE TRADER, Table 5-6: Grenades and Missiles, page 127), but are mostly likely to be equipped with as many stikkbombz as can be crammed on their back—which is what is represented in the weapon’s profile. (If different grenades are used, simply replace damage and special effects with those of the grenade used.) An Ork may use the [Wrangling](../skills/wrangling-skill.md) Skill in place of Thrown Weapons Training when attacking with a bomb squig. When attacking with the Squig, the Ork rolls to see how far the Squig travels before exploding. If the distance is further than the target, the Squig explodes upon reaching the target. If shorter, the Squig travels the distance rolled, then explodes.
 
 _Source: RT Into the Storm, p. 144_
 
@@ -1282,7 +1282,7 @@ _Source: BC Core Rulebook, p. 161_
 
 #### Only War
 
-These kinds of explosives induce a variety of short-lived psychological states and delusions. Anyone within 10 metres of a detonating hallucinogen explosive must succeed on a Difficult (–10) Toughness Test or be overcome with delusions and hallucinations for 1d10 Rounds. When the character is first affected
+These kinds of explosives induce a variety of short-lived psychological states and delusions. Anyone within 10 metres of a detonating hallucinogen explosive must succeed on a Difficult (–10) Toughness Test or be overcome with delusions and hallucinations for 1d10 Rounds. When the character is first affected by a hallucination, roll on Table 6–7: Hallucinogen Effects, page 170 to see how the character behaves for the next 1d10 Rounds.
 
 _Source: OW Core Rulebook, p. 183_
 
@@ -1741,7 +1741,7 @@ _Source: DW Living Errata v1.1, p. 14_
 
 ### Description
 
-The confines and dense crowds of a hive make weapons such as frag grenades perfectly suited to sowing terror and destruction there. For this reason anti-personnel devices are usually heavily proscribed, but that doesn’t stop the more inventive criminal scum from fashioning their own. The nail bomb presented here is an explosive charge packed around with rusted nails, metal spoil, crushed glass and other assorted nastiness, all packed into a convenient length of pipe or an old food canister and fitted with a home-made fuse that hopefully is reliable enough not to kill the user. That any civilisation is “three missed meals away from anarchy” is an adage that has held true since long before the Imperium and applies doubly in the case of a hive world. In any given hive, millions must live together in jostling proximity, utterly dependant on a complex and gargantuan infrastructure for the mere basics of daily life such as food, power, light and even clean air. If widespread rioting, unrest or serious disorder is allowed to ferment it is possible that the threads binding the hive together may be broken—and millions may suffer as a result. It is said by some that this is one reason why the phenomena of the “underhive” is allowed to exist in some form or another on most hive worlds, as
+The confines and dense crowds of a hive make weapons such as frag grenades perfectly suited to sowing terror and destruction there. For this reason anti-personnel devices are usually heavily proscribed, but that doesn’t stop the more inventive criminal scum from fashioning their own. The nail bomb presented here is an explosive charge packed around with rusted nails, metal spoil, crushed glass and other assorted nastiness, all packed into a convenient length of pipe or an old food canister and fitted with a home-made fuse that hopefully is reliable enough not to kill the user. That any civilisation is “three missed meals away from anarchy” is an adage that has held true since long before the Imperium and applies doubly in the case of a hive world. In any given hive, millions must live together in jostling proximity, utterly dependant on a complex and gargantuan infrastructure for the mere basics of daily life such as food, power, light and even clean air. If widespread rioting, unrest or serious disorder is allowed to ferment it is possible that the threads binding the hive together may be broken—and millions may suffer as a result. It is said by some that this is one reason why the phenomena of the “underhive” is allowed to exist in some form or another on most hive worlds, as a vital sinkhole for the city’s malice, sin and discord.
 
 _Source: DH1 The Inquisitor's Handbook, p. 123 (described under “Nail Bomb”)_
 
@@ -1987,7 +1987,7 @@ _Source: DH1 The Lathe Worlds, p. 65_
 
 ### Description
 
-Wrought by ancient and arcane technologies, rad grenades produce intense pulses of lingering, deadly radiation. While somewhat erratic, few things can protect fully against these grenades’ emissions, making them a powerful weapon against any foe. The effects of a rad grenade are invisible and insidious, and cannot be detected without an auspex or similar equipment. The tiny radioactive particles housed within this grenade create a cloud of dense radiation with such a miniscule duration that only
+Wrought by ancient and arcane technologies, rad grenades produce intense pulses of lingering, deadly radiation. While somewhat erratic, few things can protect fully against these grenades’ emissions, making them a powerful weapon against any foe. The effects of a rad grenade are invisible and insidious, and cannot be detected without an auspex or similar equipment. The tiny radioactive particles housed within this grenade create a cloud of dense radiation with such a miniscule duration that only those in the initial blast radius are affected. It is powerful enough, however, to leave those affected severely weakened and vomiting blood for hours. In addition to the damage dealt by the blast of radiation, a victim hit by it must pass a Hard (–20) Toughness Test or suffer 2d10 Toughness damage.
 
 _Source: RT Hostile Acquisitions, p. 52_
 
@@ -2266,7 +2266,7 @@ _Source: DH1 The Lost Dataslate (The Lathe Worlds Companion), p. 9 (described un
 
 ### Description
 
-The two words that best describe these brutal grenades of Ork manufacture are big and loud. Consisting of an explosive canister on the end of a long handle sized for an Ork’s meaty throwing hand, stikkbombz take full advantage of raw Ork strength when thrown. In the heat of battle, Orks have been known to use stikkbombz as improvised clubs. When used in such a suicidal manner, stikkbombz are considered truncheons (see the ROGUE TRADER Core Rulebook,
+The two words that best describe these brutal grenades of Ork manufacture are big and loud. Consisting of an explosive canister on the end of a long handle sized for an Ork’s meaty throwing hand, stikkbombz take full advantage of raw Ork strength when thrown. In the heat of battle, Orks have been known to use stikkbombz as improvised clubs. When used in such a suicidal manner, stikkbombz are considered truncheons (see the ROGUE TRADER Core Rulebook, Table 1-8: Melee Weapons, page 131), exploding on a Weapon Skill Test result of 91 or higher.
 
 _Source: RT Into the Storm, p. 144 (described under “Stikkbombz”)_
 
