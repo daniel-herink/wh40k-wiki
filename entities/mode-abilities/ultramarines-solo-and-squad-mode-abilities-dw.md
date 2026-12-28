@@ -15,7 +15,7 @@ sources:
 
 # Ultramarines Solo and Squad Mode Abilities (DW)
 
-**Deeds:** [Keeper of Ways](../deeds/keeper-of-ways-deed.md)<br>**[Chapter Trappings](../chapter-trappings/chapter-trappings.md):** [Ultramarines](../chapter-trappings/chapter-trappings.md#ultramarines)
+**Deeds:** [Keeper of Ways](../deeds/keeper-of-ways-deed.md)<br>**Trappings:** [Ultramarines](../chapter-trappings/chapter-trappings.md#ultramarines)<!--deeds-->
 
 Special to Battle-Brothers of the Ultramarines. The abilities open to every Chapter are on [Codex](codex-solo-and-squad-mode-abilities-dw.md).
 

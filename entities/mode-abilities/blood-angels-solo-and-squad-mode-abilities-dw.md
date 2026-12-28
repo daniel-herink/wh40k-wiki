@@ -19,9 +19,7 @@ sources:
 
 **Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
-**Deeds:** [Assault on Baal Veteran](../deeds/assault-on-baal-veteran-deed.md)<br>**Chapter Trappings:** [Blood Angels](../chapter-trappings/chapter-trappings.md#blood-angels)
-
-**Deeds:** [Assault on Baal Veteran](../deeds/assault-on-baal-veteran-deed.md)<br>**[Chapter Trappings](../chapter-trappings/chapter-trappings.md):** [Blood Angels](../chapter-trappings/chapter-trappings.md#blood-angels)
+**Deeds:** [Assault on Baal Veteran](../deeds/assault-on-baal-veteran-deed.md)<br>**Trappings:** [Blood Angels](../chapter-trappings/chapter-trappings.md#blood-angels)<!--deeds-->
 
 Special to Battle-Brothers of the Blood Angels. The abilities open to every Chapter are on [Codex](codex-solo-and-squad-mode-abilities-dw.md).
 

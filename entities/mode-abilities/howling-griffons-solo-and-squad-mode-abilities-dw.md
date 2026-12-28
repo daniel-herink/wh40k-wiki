@@ -13,7 +13,7 @@ sources:
 
 # Howling Griffons Solo and Squad Mode Abilities (DW)
 
-**[Chapter Trappings](../chapter-trappings/chapter-trappings.md):** [Howling Griffons](../chapter-trappings/chapter-trappings.md#howling-griffons)
+**Trappings:** [Howling Griffons](../chapter-trappings/chapter-trappings.md#howling-griffons)<!--deeds-->
 
 Special to Battle-Brothers of the Howling Griffons. The abilities open to every Chapter are on [Codex](codex-solo-and-squad-mode-abilities-dw.md).
 

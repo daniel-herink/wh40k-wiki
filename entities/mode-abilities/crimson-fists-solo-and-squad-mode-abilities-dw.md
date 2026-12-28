@@ -13,7 +13,7 @@ sources:
 
 # Crimson Fists Solo and Squad Mode Abilities (DW)
 
-**[Chapter Trappings](../chapter-trappings/chapter-trappings.md):** [Crimson Fists](../chapter-trappings/chapter-trappings.md#crimson-fists)
+**Trappings:** [Crimson Fists](../chapter-trappings/chapter-trappings.md#crimson-fists)<!--deeds-->
 
 Special to Battle-Brothers of the Crimson Fists. The abilities open to every Chapter are on [Codex](codex-solo-and-squad-mode-abilities-dw.md).
 

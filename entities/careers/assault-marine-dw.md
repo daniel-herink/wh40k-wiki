@@ -17,7 +17,7 @@ sources:
 
 **Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
-**Deeds:** [Right Place, Right Time](../deeds/right-place-right-time-deed.md)
+**Deeds:** [Right Place, Right Time](../deeds/right-place-right-time-deed.md)<!--deeds-->
 
 ## Description
 

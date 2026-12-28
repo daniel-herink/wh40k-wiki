@@ -18,9 +18,7 @@ sources:
 
 **Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
-**Deeds:** [Purger of Vigil](../deeds/purger-of-vigil-deed.md)<br>**Chapter Trappings:** [Storm Wardens](../chapter-trappings/chapter-trappings.md#storm-wardens)
-
-**Deeds:** [Purger of Vigil](../deeds/purger-of-vigil-deed.md)<br>**[Chapter Trappings](../chapter-trappings/chapter-trappings.md):** [Storm Wardens](../chapter-trappings/chapter-trappings.md#storm-wardens)
+**Deeds:** [Purger of Vigil](../deeds/purger-of-vigil-deed.md)<br>**Trappings:** [Storm Wardens](../chapter-trappings/chapter-trappings.md#storm-wardens)<!--deeds-->
 
 Special to Battle-Brothers of the Storm Wardens. The abilities open to every Chapter are on [Codex](codex-solo-and-squad-mode-abilities-dw.md).
 

@@ -12,7 +12,7 @@ sources:
 
 # Carcharodons Solo and Squad Mode Abilities (DW)
 
-**[Chapter Trappings](../chapter-trappings/chapter-trappings.md):** [Carcharodons](../chapter-trappings/chapter-trappings.md#carcharodons)
+**Trappings:** [Carcharodons](../chapter-trappings/chapter-trappings.md#carcharodons)<!--deeds-->
 
 Special to Battle-Brothers of the Carcharodons. The abilities open to every Chapter are on [Codex](codex-solo-and-squad-mode-abilities-dw.md).
 

@@ -12,7 +12,7 @@ sources:
 
 # Raptors Solo and Squad Mode Abilities (DW)
 
-**[Chapter Trappings](../chapter-trappings/chapter-trappings.md):** [Raptors](../chapter-trappings/chapter-trappings.md#raptors)
+**Trappings:** [Raptors](../chapter-trappings/chapter-trappings.md#raptors)<!--deeds-->
 
 Special to Battle-Brothers of the Raptors. The abilities open to every Chapter are on [Codex](codex-solo-and-squad-mode-abilities-dw.md).
 

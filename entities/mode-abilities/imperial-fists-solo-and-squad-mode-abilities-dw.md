@@ -17,9 +17,7 @@ sources:
 
 **Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
-**Deeds:** [Feast of Blades Participant](../deeds/feast-of-blades-participant-deed.md), [Pain Glove Mastery](../deeds/pain-glove-mastery-deed.md)<br>**Chapter Trappings:** [Imperial Fists](../chapter-trappings/chapter-trappings.md#imperial-fists)
-
-**Deeds:** [Feast of Blades Participant](../deeds/feast-of-blades-participant-deed.md), [Pain Glove Mastery](../deeds/pain-glove-mastery-deed.md)<br>**[Chapter Trappings](../chapter-trappings/chapter-trappings.md):** [Imperial Fists](../chapter-trappings/chapter-trappings.md#imperial-fists)
+**Deeds:** [Feast of Blades Participant](../deeds/feast-of-blades-participant-deed.md), [Pain Glove Mastery](../deeds/pain-glove-mastery-deed.md)<br>**Trappings:** [Imperial Fists](../chapter-trappings/chapter-trappings.md#imperial-fists)<!--deeds-->
 
 Special to Battle-Brothers of the Imperial Fists. The abilities open to every Chapter are on [Codex](codex-solo-and-squad-mode-abilities-dw.md).
 

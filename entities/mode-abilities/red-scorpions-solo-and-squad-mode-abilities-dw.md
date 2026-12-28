@@ -13,7 +13,7 @@ sources:
 
 # Red Scorpions Solo and Squad Mode Abilities (DW)
 
-**[Chapter Trappings](../chapter-trappings/chapter-trappings.md):** [Red Scorpions](../chapter-trappings/chapter-trappings.md#red-scorpions)
+**Trappings:** [Red Scorpions](../chapter-trappings/chapter-trappings.md#red-scorpions)<!--deeds-->
 
 Special to Battle-Brothers of the Red Scorpions. The abilities open to every Chapter are on [Codex](codex-solo-and-squad-mode-abilities-dw.md).
 

@@ -14,7 +14,7 @@ sources:
 
 # Techmarine (DW)
 
-**Deeds:** [Omnissiah’s Calling](../deeds/omnissiahs-calling-deed.md)
+**Deeds:** [Omnissiah’s Calling](../deeds/omnissiahs-calling-deed.md)<!--deeds-->
 
 ## Description
 

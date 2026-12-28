@@ -17,7 +17,7 @@ sources:
 
 **Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
-**Deeds:** [Protector of the Chapter](../deeds/protector-of-the-chapter-deed.md)
+**Deeds:** [Protector of the Chapter](../deeds/protector-of-the-chapter-deed.md)<!--deeds-->
 
 ## Description
 

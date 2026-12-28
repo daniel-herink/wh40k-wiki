@@ -13,7 +13,7 @@ sources:
 
 # Marines Errant Solo and Squad Mode Abilities (DW)
 
-**[Chapter Trappings](../chapter-trappings/chapter-trappings.md):** [Marines Errant](../chapter-trappings/chapter-trappings.md#marines-errant)
+**Trappings:** [Marines Errant](../chapter-trappings/chapter-trappings.md#marines-errant)<!--deeds-->
 
 Special to Battle-Brothers of the Marines Errant. The abilities open to every Chapter are on [Codex](codex-solo-and-squad-mode-abilities-dw.md).
 

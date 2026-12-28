@@ -12,7 +12,7 @@ sources:
 
 # Iron Hands Solo and Squad Mode Abilities (DW)
 
-**[Chapter Trappings](../chapter-trappings/chapter-trappings.md):** [Iron Hands](../chapter-trappings/chapter-trappings.md#iron-hands)
+**Trappings:** [Iron Hands](../chapter-trappings/chapter-trappings.md#iron-hands)<!--deeds-->
 
 Special to Battle-Brothers of the Iron Hands. The abilities open to every Chapter are on [Codex](codex-solo-and-squad-mode-abilities-dw.md).
 

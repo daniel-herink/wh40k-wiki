@@ -17,7 +17,7 @@ sources:
 
 **Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
-**Deeds:** [Precision Targeting](../deeds/precision-targeting-deed.md)
+**Deeds:** [Precision Targeting](../deeds/precision-targeting-deed.md)<!--deeds-->
 
 ## Description
 

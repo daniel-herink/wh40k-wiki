@@ -18,7 +18,7 @@ sources:
 
 **Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
-**Deeds:** [Right Gear for the Job](../deeds/right-gear-for-the-job-deed.md)
+**Deeds:** [Right Gear for the Job](../deeds/right-gear-for-the-job-deed.md)<!--deeds-->
 
 ## Description
 

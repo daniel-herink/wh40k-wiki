@@ -224,7 +224,7 @@ def main() -> int:
         f = f"mode-abilities/{slugify(c)}-solo-and-squad-mode-abilities-dw"
         if not (args.out / f"{f}.md").exists():
             raise SystemExit(f"no page for {c}")
-        back[f] = "<br>".join(x for x in (back.get(f), f"**Chapter Trappings:** [{c}](../chapter-trappings/chapter-trappings.md#{slugify(c)})") if x)
+        back[f] = "<br>".join(x for x in (back.get(f), f"**Trappings:** [{c}](../chapter-trappings/chapter-trappings.md#{slugify(c)})") if x)
     (args.manifest.parent / "deed_links.json").write_text(json.dumps(back, ensure_ascii=False, indent=1, sort_keys=True) + "\n")
 
     previous = snapshot([folder, trap])

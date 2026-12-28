@@ -17,7 +17,7 @@ sources:
 
 **Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
-**Deeds:** [We Are All One](../deeds/we-are-all-one-deed.md)
+**Deeds:** [We Are All One](../deeds/we-are-all-one-deed.md)<!--deeds-->
 
 ## Description
 

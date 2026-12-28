@@ -66,7 +66,8 @@ DEEDS = Path(__file__).resolve().parent.parent / "data/deed_links.json"         
 def add_deeds(text: str, path: Path) -> str:
     """Deathwatch Specialities and Chapters: a line under the title with their Deeds and Chapter Trappings."""
     line = json.loads(DEEDS.read_text()).get(f"{path.parent.name}/{path.stem}") if DEEDS.exists() else None
-    return re.sub(r"(?m)^(# .+)$", lambda m: f"{m[1]}\n\n{line}", text, count=1) if line and line not in text else text
+    text = re.sub(r"\n\n[^\n]*<!--deeds-->", "", text)                                          # the line of an earlier run; links may have changed it
+    return re.sub(r"(?m)^(# .+)$", lambda m: f"{m[1]}\n\n{line}<!--deeds-->", text, count=1) if line else text
 
 
 def write_page(path: Path, text: str, old: str | None = None) -> bool:
