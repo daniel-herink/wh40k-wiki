@@ -942,16 +942,23 @@
 "psychic-powers/storm-of-force"
 ],
 "rt p6 Navigator Powers (page 179): On page 179, column 1, the sentence readi": [
-"talents/navigator-power"
+"talents/navigator-power",
+"navigators/navigator-overview#Using Navigator Powers"
 ],
 "rt p6 Navigator Powers (page 180): On page 180, the power The Lidless Stare ": [
-"talents/navigator-power"
+"talents/navigator-power",
+"navigators/navigator-powers#The Lidless Stare"
 ],
 "rt p6 Navigator Powers (page 180): On page 180, the power Tides of Time and ": [
-"talents/navigator-power"
+"talents/navigator-power",
+"navigators/navigator-powers#Tides of Time and Space"
 ],
-"rt p6 Warp Navigation (page 184): On page 184, “Stage Three: Charting the Co": [],
-"rt p6 Warp Navigation (page 186): On page 186, “Stage Five: Leaving the Warp": [],
+"rt p6 Warp Navigation (page 184): On page 184, “Stage Three: Charting the Co": [
+"navigators/warp-navigation#Stage Three: Charting the Course"
+],
+"rt p6 Warp Navigation (page 186): On page 186, “Stage Five: Leaving the Warp": [
+"navigators/warp-navigation#Stage Five: Leaving the Warp"
+],
 "rt p6 Ryza Pattern Plasma Battery (page 202): In the table 8-4: Lances and M": [
 "starship-components/macrobatteries#Ryza Pattern Plasma Battery"
 ],
@@ -1112,7 +1119,9 @@
 "rt p9 Arvus Lighter (page 180): The Arvus Lighter has a listed speed of 22 A": [
 "vehicles/arvus-lighter"
 ],
-"rt p9 Stripping the Husk (p. 191): The first sentence of the Novice level of": [],
+"rt p9 Stripping the Husk (p. 191): The first sentence of the Novice level of": [
+"navigators/navigator-powers#Stripping the Husk"
+],
 "rt p10 Assault Boat Operations (page 14): The first sentence of the third par": [
 "starship-rules/torpedoes-attack-craft-and-nova-cannons#Assault Boat Operations"
 ],

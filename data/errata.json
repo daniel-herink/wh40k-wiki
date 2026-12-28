@@ -4165,6 +4165,60 @@
    "source": "rt/rt-errata-v-1-4-hq p6"
   }
  ],
+ "navigators/navigator-overview": [
+  {
+   "item": "Using Navigator Powers",
+   "line": "rt",
+   "key": "Navigator Powers (page 179): On page 179, column 1, the sentence reading “unless otherwise noted, using a Navi",
+   "text": "Navigator Powers (page 179): On page 179, column 1, the sentence reading “unless otherwise noted, using a Navigator Power is a Standard Action” should be changed to “unless otherwise noted, using a Navigator Power is a Half Action. In starship combat, unless otherwise noted, a Navigator may use one Navigator Power per Strategic Turn (at the GM’s discretion, the Navigator may use more than one power if the powers do not effect the starship combat).”",
+   "cite": "_Source: RT Living Errata v1.4, p. 6_",
+   "source": "rt/rt-errata-v-1-4-hq p6"
+  }
+ ],
+ "navigators/navigator-powers": [
+  {
+   "item": "The Lidless Stare",
+   "line": "rt",
+   "key": "Navigator Powers (page 180): On page 180, the power The Lidless Stare should be changed to note that the power",
+   "text": "Navigator Powers (page 180): On page 180, the power The Lidless Stare should be changed to note that the power takes a Full Action.",
+   "cite": "_Source: RT Living Errata v1.4, p. 6_",
+   "source": "rt/rt-errata-v-1-4-hq p6"
+  },
+  {
+   "item": "Tides of Time and Space",
+   "line": "rt",
+   "key": "Navigator Powers (page 180): On page 180, the power Tides of Time and Space should be changed to note that the",
+   "text": "Navigator Powers (page 180): On page 180, the power Tides of Time and Space should be changed to note that the power takes a Free Action.",
+   "cite": "_Source: RT Living Errata v1.4, p. 6_",
+   "source": "rt/rt-errata-v-1-4-hq p6"
+  },
+  {
+   "item": "Stripping the Husk",
+   "line": "rt",
+   "key": "Stripping the Husk (p. 191): The first sentence of the Novice level of this power reads “To use this power the",
+   "text": "Stripping the Husk (p. 191): The first sentence of the Novice level of this power reads “To use this power the Navigator makes an Opposed Willpower Test against the Target.” It should read “To use this power, the Navigator makes an Opposed Willpower Test against a Target in his direct line of sight within 100 metres.”",
+   "cite": "_Source: RT Living Errata v1.4, p. 9_",
+   "source": "rt/rt-errata-v-1-4-hq p9"
+  }
+ ],
+ "navigators/warp-navigation": [
+  {
+   "item": "Stage Three: Charting the Course",
+   "line": "rt",
+   "key": "Warp Navigation (page 184): On page 184, “Stage Three: Charting the Course” the first paragraph contains a sen",
+   "text": "Warp Navigation (page 184): On page 184, “Stage Three: Charting the Course” the first paragraph contains a sentence that reads: “This is another Ordinary (+10) Perception Test, whose results are kept secret by the GM.” This sentence should read: “This is accomplished by a Ordinary (+10) Navigation (Warp) Test, whose results are kept secret by the GM.”",
+   "cite": "_Source: RT Living Errata v1.4, p. 6_",
+   "source": "rt/rt-errata-v-1-4-hq p6"
+  },
+  {
+   "item": "Stage Five: Leaving the Warp",
+   "line": "rt",
+   "key": "Warp Navigation (page 186): On page 186, “Stage Five: Leaving the Warp” the first paragraph contains a sentenc",
+   "text": "Warp Navigation (page 186): On page 186, “Stage Five: Leaving the Warp” the first paragraph contains a sentence that reads: “Once the Navigator’s destination has been reached, he must make a Hard (–20) Perception Test to determine the accuracy of his entrance point in real space...” This sentence should read “Once the Navigator’s destination has been reached, he must make a Hard (–20) Navigation (Warp) Test to determine the accuracy of his entrance point in real space...”",
+   "cite": "_Source: RT Living Errata v1.4, p. 6_",
+   "source": "rt/rt-errata-v-1-4-hq p6"
+  }
+ ],
  "starship-components/macrobatteries": [
   {
    "item": "Ryza Pattern Plasma Battery",

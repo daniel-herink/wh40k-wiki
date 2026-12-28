@@ -3,7 +3,7 @@ title: "Navigator (RT)"
 slug: navigator-rt
 type: career
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [rt]
 tags: [career, career-path, line-rt]
 sources:
@@ -42,7 +42,7 @@ _Source: RT Core Rulebook, p. 62_
 
 ## Special abilities
 
-Warp Eye: All Navigators begin with the Lidless Stare Navigator power as detailed in Chapter VII: Navigator Powers and may either select one additional power or improve an existing power. As the Navigator develops, he may select more powers or improve existing powers by selecting the Navigator Power Advance. The Boons of Lineage: A Navigator hails from a lineage of a particular type that grants him a number of advantages and quirks. The Lineages which a Navigator may hail from are Nomadic Houses, Magisterial Houses, Shrouded Houses, or Renegade Houses. The details and effects of each of these lineages may be found on pages 176 to 178 in Chapter VII: Navigator Powers. Navigator Mutations: The Navigator begins play with a number of Navigator Mutations determined by the nature of his Lineage.
+Warp Eye: All Navigators begin with the [Lidless Stare](../navigators/navigator-powers.md#the-lidless-stare) Navigator power as detailed in Chapter VII: [Navigator Powers](../navigators/navigator-powers.md) and may either select one additional power or improve an existing power. As the Navigator develops, he may select more powers or improve existing powers by selecting the Navigator Power Advance. The [Boons of Lineage](../navigators/navigator-houses.md): A Navigator hails from a lineage of a particular type that grants him a number of advantages and quirks. The Lineages which a Navigator may hail from are Nomadic Houses, Magisterial Houses, Shrouded Houses, or Renegade Houses. The details and effects of each of these lineages may be found on pages 176 to 178 in Chapter VII: Navigator Powers. [Navigator Mutations](../navigators/navigator-mutations.md): The Navigator begins play with a number of Navigator Mutations determined by the nature of his Lineage.
 
 _Source: RT Core Rulebook, p. 73_
 

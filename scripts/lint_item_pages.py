@@ -73,7 +73,7 @@ def main() -> int:
         body = t[m.end():]
         quoted = "" if rel.parts[0] == "errata" else re.sub(r"<!-- errata -->.*?<!-- /errata -->", "", body, flags=re.S)      # errata name the tables they correct
         for rx, what in JUNK:
-            for hit in () if rel.parts[0] in ("rules", "starship-rules", "ground-wars", "colonies", "world-generator", "planetside-adventures") and what in ("table caption", "chapter footer") else rx.finditer(quoted if what == "table caption" else body):      # the rules refer to tables and chapters in running text
+            for hit in () if rel.parts[0] in ("rules", "starship-rules", "ground-wars", "colonies", "world-generator", "planetside-adventures", "navigators") and what in ("table caption", "chapter footer") else rx.finditer(quoted if what == "table caption" else body):      # the rules refer to tables and chapters in running text
                 problems.append(f"{rel}: {what}: …{hit.string[max(0, hit.start() - 30):hit.end() + 10]!r}")
     for s, c in slugs.items():
         if c > 1:

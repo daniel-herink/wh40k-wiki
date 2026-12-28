@@ -149,7 +149,7 @@ It is a very lucky ship’s captain that has access to a collection of starchart
 
 A starchart collection allows a ship’s Navigator to reduce warp travel times by 1d5 days, to a minimum of one. In addition, when working towards an Exploration Objective, the players receive an additional 25 Achievement Points.
 
-A [Poor Craftsmanship](../qualities/craftsmanship.md) Starchart Collection imposes a –10 penalty when rolling on the Warp Travel Encounters Table. Good charts reduce travel times by 1d5+5 days (to a minimum of one), while Best charts also grant a 50 Achievement Point Bonus, instead of 25.
+A [Poor Craftsmanship](../qualities/craftsmanship.md) Starchart Collection imposes a –10 penalty when rolling on the [Warp Travel Encounters](../navigators/warp-navigation.md#encounters-in-the-warp) Table. Good charts reduce travel times by 1d5+5 days (to a minimum of one), while Best charts also grant a 50 Achievement Point Bonus, instead of 25.
 
 _Source: RT Into the Storm, p. 165_
 

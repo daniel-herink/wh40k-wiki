@@ -1,6 +1,6 @@
 # Errata without a page, and the rules they point to
 
-Approved by the user on 2026-12-27; work list until the sections are built. 821 errata and FAQ entries: 778 stand on the page they concern, 43 do not. All 821 can be read in full under `entities/errata/`. Page numbers for the books below are PDF pages; the errata name the printed page.
+Approved by the user on 2026-12-27; work list until the sections are built. 821 errata and FAQ entries: 781 stand on the page they concern, 40 do not. All 821 can be read in full under `entities/errata/`. Page numbers for the books below are PDF pages; the errata name the printed page.
 
 The search compared the text of the official books with the wiki pages. It shows that the errata were a symptom: several whole rule sections were never added. Coverage figures are approximate (exact text matching).
 
@@ -29,13 +29,12 @@ Decided: these stay on the errata pages only.
 
 DW: Tyranid Encounters table and Overturned Land Hauler (Extraction, Core Rulebook). BC: Commodity Stalls (Game Master's Kit). Decided: they stay on the errata pages only, as the wiki has no adventure pages.
 
-## 4. Waiting for rules that are missing (27)
+## 4. Waiting for rules that are missing (24)
 
 | Missing section | Source | Entries waiting |
 |---|---|---|
 | Character creation and advancement, all six lines: generating Characteristics, Wounds, Fate Points, starting XP, Aptitudes, buying advances, BC alignment and Motivations, names | the character creation chapters of the core rulebooks | 12 |
 | DH1 money, availability and craftsmanship | DH1 Core p. 125-128 | 3 |
-| RT Navigators: powers, mutations, houses, warp travel | RT Core p. 175-188, Into the Storm p. 190-193, Navis Primer p. 14-42 and 89-92 | 3 |
 | RT availability, craftsmanship, weapon classes | RT Core p. 111-117 | 1 |
 | DW Demeanours | DW Core p. 33-34, Rites of Battle p. 19-20 | 1 |
 | DW Chapter creation | Rites of Battle p. 14-44 | 4 |
@@ -60,7 +59,7 @@ Some of these sections are partly covered already, for example talents, powers a
 
 ## 6. Order (approved)
 
-1. Navigators and warp travel (RT). Self-contained, and a playable career depends on it.
+1. Done (entities/navigators/): Navigators and warp travel (RT). Self-contained, and a playable career depends on it.
 2. Character creation and advancement, one page per game line. Clears 12 entries.
 3. Availability, craftsmanship and Requisition (DH1, RT, DW). Clears 4.
 4. Deathwatch Chapter creation and Demeanours. Clears 5.

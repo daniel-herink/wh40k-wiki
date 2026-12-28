@@ -298,19 +298,23 @@ Storm of Force (page 172): The sentence saying “The psyker must make a Ballist
 
 Navigator Powers (page 179): On page 179, column 1, the sentence reading “unless otherwise noted, using a Navigator Power is a Standard Action” should be changed to “unless otherwise noted, using a Navigator Power is a Half Action. In starship combat, unless otherwise noted, a Navigator may use one Navigator Power per Strategic Turn (at the GM’s discretion, the Navigator may use more than one power if the powers do not effect the starship combat).”
 
-**On:** [Navigator Power](../talents/navigator-power.md)
+**On:** [Navigator Power](../talents/navigator-power.md), [Using Navigator Powers](../navigators/navigator-overview.md)
 
 Navigator Powers (page 180): On page 180, the power The Lidless Stare should be changed to note that the power takes a Full Action.
 
-**On:** [Navigator Power](../talents/navigator-power.md)
+**On:** [Navigator Power](../talents/navigator-power.md), [The Lidless Stare](../navigators/navigator-powers.md)
 
 Navigator Powers (page 180): On page 180, the power Tides of Time and Space should be changed to note that the power takes a Free Action.
 
-**On:** [Navigator Power](../talents/navigator-power.md)
+**On:** [Navigator Power](../talents/navigator-power.md), [Tides of Time and Space](../navigators/navigator-powers.md)
 
 Warp Navigation (page 184): On page 184, “Stage Three: Charting the Course” the first paragraph contains a sentence that reads: “This is another Ordinary (+10) Perception Test, whose results are kept secret by the GM.” This sentence should read: “This is accomplished by a Ordinary (+10) [Navigation](../skills/navigation-skill.md) (Warp) Test, whose results are kept secret by the GM.”
 
+**On:** [Stage Three: Charting the Course](../navigators/warp-navigation.md)
+
 Warp Navigation (page 186): On page 186, “Stage Five: Leaving the Warp” the first paragraph contains a sentence that reads: “Once the Navigator’s destination has been reached, he must make a Hard (–20) Perception Test to determine the accuracy of his entrance point in real space...” This sentence should read “Once the Navigator’s destination has been reached, he must make a Hard (–20) [Navigation](../skills/navigation-skill.md) (Warp) Test to determine the accuracy of his entrance point in real space...”
+
+**On:** [Stage Five: Leaving the Warp](../navigators/warp-navigation.md)
 
 Ryza Pattern Plasma Battery (page 202): In the table 8-4: Lances and Macrobatteries the Ryza Pattern Plasma Battery should have its Power changed to 8.
 
@@ -533,6 +537,8 @@ Arvus Lighter (page 180): The Arvus Lighter has a listed speed of 22 AUs. It sho
 **On:** [Arvus Lighter](../vehicles/arvus-lighter.md)
 
 Stripping the Husk (p. 191): The first sentence of the Novice level of this power reads “To use this power the Navigator makes an Opposed Willpower Test against the Target.” It should read “To use this power, the Navigator makes an Opposed Willpower Test against a Target in his direct line of sight within 100 metres.”
+
+**On:** [Stripping the Husk](../navigators/navigator-powers.md)
 
 _Source: RT Living Errata v1.4, p. 8–9_
 

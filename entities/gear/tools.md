@@ -27,9 +27,9 @@ sources:
   - "dh1/dh1-darkheresy-errata-v3-0 p14"
   - "dh1/dh1-darkheresy-errata-v3-0 p15"
   - "rt/rt-errata-v-1-4-hq p4"
+  - "bc/bc-errata-english-cs3-hq p3"
   - "dh2/dh2-dark-heresy-2nd-ed-faq-v12 p3"
   - "dh2/dh2-dark-heresy-2nd-ed-faq-v12 p12"
-  - "bc/bc-errata-english-cs3-hq p3"
 ---
 
 # Tools

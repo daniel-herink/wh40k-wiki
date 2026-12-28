@@ -58,7 +58,7 @@ _Source: RT Core Rulebook, p. 200_
 |---|---|---|---|---|---|
 | RT Core Rulebook | 202 | All Ships | 1 | 0 | +2 |
 
-The entire hull of the vessel is covered with silver, handinscribed hexagramic wards. These reinforce a Geller Field projected from a 50 metre statue of an Imperial Saint, located just fore of the bridge. Shield of Faith: Any [Navigation](../skills/navigation-skill.md) Tests to pilot the ship through the warp gain a +10 bonus. When rolling on Table 7-4: Warp Travel Encounters (see page 186), the GM rolls twice and allows the Navigator to chose which result is applied.
+The entire hull of the vessel is covered with silver, handinscribed hexagramic wards. These reinforce a Geller Field projected from a 50 metre statue of an Imperial Saint, located just fore of the bridge. Shield of Faith: Any [Navigation](../skills/navigation-skill.md) Tests to pilot the ship through the warp gain a +10 bonus. When rolling on Table 7-4: [Warp Travel Encounters](../navigators/warp-navigation.md#encounters-in-the-warp) (see page 186), the GM rolls twice and allows the Navigator to chose which result is applied.
 
 _Source: RT Core Rulebook, p. 200_
 

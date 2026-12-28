@@ -12,10 +12,10 @@ sources:
   - "bc/bc-core-rulebook p307"
   - "bc/bc-core-rulebook p308"
   - "bc/bc-core-rulebook p309"
+  - "bc/bc-errata-english-cs3-hq p2"
   - "bc/bc-errata-english-cs3-hq p4"
   - "bc/bc-errata-english-cs3-hq p5"
   - "bc/bc-errata-english-cs3-hq p6"
-  - "bc/bc-errata-english-cs3-hq p2"
 ---
 
 # Infamy

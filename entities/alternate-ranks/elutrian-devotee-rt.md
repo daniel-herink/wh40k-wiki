@@ -3,7 +3,7 @@ title: "Elutrian Devotee (RT)"
 slug: elutrian-devotee-rt
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [rt]
 tags: [alternate-rank, line-rt]
 sources:
@@ -33,7 +33,7 @@ The only requirement to join the Elutrian Confederacy is the Navigator gene, but
 
 **Other Requirements:** The Explorer must have had contact with a member of the Elutrian Confederacy and been initiated into the teachings of the order before taking this Alternate Career Rank.
 
-**Benefits:** The Explorer gains The Warp Unbound as a new Navigator power (which he may improve in the same manner as any other Navigator Power).
+**Benefits:** The Explorer gains The Warp Unbound as a new Navigator power (which he may improve in the same manner as any other [Navigator Power](../navigators/navigator-powers.md)).
 
 **Special:** The Explorer gains the Rival (Astropaths) and Enemy (Inquisition) Talents.
 

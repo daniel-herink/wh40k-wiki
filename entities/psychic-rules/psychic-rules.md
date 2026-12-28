@@ -24,4 +24,5 @@ sources:
 | [Psychic Attacks](psychic-attacks.md) | BC, OW, DH2 | Bolt, Barrage, Storm and Blast |
 | [Psychic Familiars](psychic-familiars.md) | RT | familiars from The Navis Primer |
 | [Astropathic Messages](astropathic-messages.md) | RT | sending, intercepting and deciphering messages, from The Navis Primer |
+| [Astropathic Dedications](astropathic-dedications.md) | RT | choirs an Astropath has served in, options at character creation, from The Navis Primer |
 | [Psykers](psykers.md) | DH1, RT, DW, BC, OW, DH2 | kinds of psyker |
