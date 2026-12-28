@@ -63,8 +63,11 @@ Ships of this class: Sword Frigates of Triumph Squadron
 ## Questions
 
 1. **Components: one page per type, or one page each?** I recommend one per type. Most entries are one to three sentences, and players compare them side by side when they build a ship.
+Me: yes, one per type is acceptable
 2. **Fan material: include it?** I recommend yes, marked as fan-made, as on the vehicle pages. The fan versions of Hemlock and the other Eldar ships would be separate, marked sections and never mixed with the official numbers.
+Me: Yes
 3. **Ground wars (Battlefleet Koronus p. 119-140) and colonies (Stars of Inequity): with starships or later?** I recommend later, each as its own small step. About 9 errata entries wait for the colonies.
+Me: Yes, those can come next
 
 ## Risks
 
