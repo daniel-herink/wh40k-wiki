@@ -1,4 +1,5 @@
-"""build_campaign_rules.py -- ground wars (Battlefleet Koronus) and colonies (Stars of Inequity): entities/ground-wars/ and entities/colonies/, each with an index.
+"""build_campaign_rules.py -- ground wars (Battlefleet Koronus), and the World Generator, planetside adventures and colonies of Stars of Inequity:
+entities/ground-wars/, world-generator/, planetside-adventures/ and colonies/, each with an index.
 
 SPEC, MOVE and TABLE_AT work as in build_starship_rules.py, whose helpers it uses. Tables come from data/rule_tables.json; four that its reader cannot take
 are read from the text here. --check writes nothing and prints the outline, what is left out, and paragraphs that look cut.
@@ -13,7 +14,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from build_corruption_pages import paragraphs  # noqa: E402
-from build_item_pages import source_label  # noqa: E402
+from build_item_pages import slugify, source_label  # noqa: E402
 from build_rules_pages import CAP, QUOTE, md, name_of, sq, stretch, table_md  # noqa: E402
 from build_skill_pages import mended  # noqa: E402
 from build_starship_rules import gathered, listed  # noqa: E402
@@ -29,6 +30,24 @@ SPEC = {
         "large-scale-warfare": ("Large-Scale Warfare", "Strategic Rounds, orders, terrain, attacks, losses, planetary bombardment, Flash-points", [(BK, 130, "Large-Scale Warfare", 138, "Warfare Endeavours")]),
         "warfare-endeavours": ("Warfare Endeavours", "goals, objectives, sizes of war, war targets, victory", [(BK, 138, "Warfare Endeavours", 141, None)]),
     }),
+    "world-generator": ("World Generator", {
+        "world-generator-overview": ("World Generator: Overview", "what it is for, the steps in short", [(SI, 7, "Chapter I: World Generator", 9, "System Creation")]),
+        "system-creation": ("System Creation", "System Features, stars and Solar Zones, System Elements, travel within a System", [(SI, 9, "System Creation", 20, "Planet Creation")]),
+        "planet-creation": ("Planet Creation", "Body, Gravity, Orbital Features, Atmosphere, Climate, Habitability, Landmasses, extreme temperatures", [(SI, 20, "Planet Creation", 25, "Environments")]),
+        "territories-and-landmarks": ("Territories and Landmarks", "Base Terrain, Territory Traits, Landmarks", [(SI, 25, "Environments", 28, "RESOURCES"), (SI, 33, "LANDMARKS", 35, "NATIVE SPECIES")]),
+        "resources": ("Planetary Resources", "Abundance and depletion, archeotech caches, minerals, organic compounds, xenos ruins", [(SI, 28, "RESOURCES", 33, "LANDMARKS")]),
+        "native-species": ("Native Species", "Bestial Archetypes and Natures, adaptations, regional variants", [(SI, 35, "NATIVE SPECIES", 36, "Apex Predator"), (SI, 39, "ENVIRONMENTAL ADAPTATIONS", 40, "INHABITANTS")]),
+        "inhabitants": ("Inhabitants", "Development; Eldar, humans, Kroot, Orks, Rak’Gol and other xenos", [(SI, 40, "INHABITANTS", 52, None)]),
+    }),
+    "planetside-adventures": ("Planetside Adventures", {
+        "planetary-encounters": ("Planetary Encounters and Profit Motives", "planning an adventure, six tables of adventure seeds", [(SI, 53, "Chapter II: Planetside Adventures", 59, "Encounter Sites")]),
+        "encounter-sites": ("Encounter Sites", "derelict vessels, death zones, lost cities, warrens, xenoform biomes, oases, caverns, jungles, Chaos-scarred regions, warzones: dangers and rewards", [(SI, 59, "Encounter Sites", 73, "Local Phenomena")]),
+        "local-phenomena": ("Local Phenomena", "weather, cursed earth, gravity and celestial phenomena", [(SI, 73, "Local Phenomena", 75, "Planetside Complications")]),
+        "planetside-complications": ("Planetside Complications", "ten complications, tomb traps, links to the enemies", [
+            (SI, 75, "Planetside Complications", 77, "STRANDED ORK"), (SI, 78, "MARKED FOR DEATH", 78, "DEATH CULT ASSASSIN"), (SI, 79, "SCOUNDRELS!", 79, "GENESTEALER"), (SI, 81, "HUNTER AND PREY", 81, "SANGER KRIN"),
+            (SI, 81, "TOMB OF THE ANCIENTS", 83, "WS BS S T Ag Int Per WP Fel")]),
+        "treasure-generator": ("Treasure Generator", "type and origin of a treasure, archeotech, xenos and cursed items, craftsmanship, quirks", [(SI, 84, "Treasure Generator", 94, "Explorer’s Equipment")]),
+    }),
     "colonies": ("Colonies", {
         "colonies-overview": ("Colonies: Overview", "what a colony costs and brings, the steps in short", [(SI, 99, "Chapter III: Populating the Expanse", 101, None)]),
         "founding-a-colony": ("Founding a Colony", "investment, contracts, charter, supplies, foundation", [(SI, 101, "The Colonial Endeavour", 104, None)]),
@@ -43,9 +62,36 @@ MOVE = [(BK, 120, "Due to the nature of the Imperial Creed", "War of Faith"), (B
         (BK, 126, "formation sizes in the Calixis", "Units and Formations"), (BK, 126, "Battalion (Squadron)", "Units and Formations"), (BK, 127, "of their elements are combat", "Units and Formations"),
         (BK, 128, "he pays for and runs", "Sacrificing Quality for Cost"), (BK, 130, "sometimes violent, personalities", "the Mercenary Contract"), (BK, 133, "unit is treated as Surprised", "Feint"),
         (BK, 133, "When units move through", "Terrain and Cover"), (BK, 134, "themselves and their machines", "Forced March"), (BK, 136, "Social Challenge. A Medium", "Flash-points"), (BK, 138, "mess, they can pass", "Mopping Up"),
-        (SI, 103, "of Profit Factor, to reflect", "Drafting the Charter"), (SI, 106, "Additionally, Research Mission", "Research Mission")]
+        (SI, 103, "of Profit Factor, to reflect", "Drafting the Charter"), (SI, 106, "Additionally, Research Mission", "Research Mission"),
+        (SI, 12, "sentient xenos. During", "STARFARERS"), (SI, 24, "At the GM’s discretion, a Planet that", "HABITABILITY")]
 TABLE_AT = {f"{BK} 4-2": ("raising-an-army", "Unit Characteristics"), f"{BK} 4-3": ("raising-an-army", "Unit Characteristics"), f"{BK} 4-4": ("raising-an-army", "Unit Types"), f"{BK} 4-7": ("warfare-endeavours", "War Endeavour Sizes"),
-            f"{SI} 3-1": ("founding-a-colony", "The Initial Investment"), f"{SI} 3-7": ("colony-upgrades", "Infrastructure Upgrades")}
+            f"{SI} 3-1": ("founding-a-colony", "The Initial Investment"), f"{SI} 3-7": ("colony-upgrades", "Infrastructure Upgrades"),
+            **{f"{SI} {n}": (page, to) for page, at in {
+                "system-creation": {"1-1": "System Features", "1-2": "Star Creation", "1-3": "System Elements", "1-4": "Derelict Station", "1-5": "Starship Graveyard"},
+                "planet-creation": {"1-6": "Body", "1-7": "Gravity", "1-8": "Orbital Features", "1-9": "Atmosphere", "1-10": "Atmosphere", "1-11": "Climate", "1-12": "Habitability"},
+                "territories-and-landmarks": {"1-13": "Territories", "1-14": "Base Terrain", "1-15": "Territory Traits", "1-23": "Landmarks"},
+                "resources": {"1-16": "Resources", "1-17": "Resources", "1-18": "Resources", "1-19": "Resources", "1-20": "Minerals", "1-21": "Organic Compounds", "1-22": "Xenos Ruins"},
+                "native-species": {"1-24": "Bestial Archetypes", "1-25": "Bestial Archetypes"}, "inhabitants": {"1-26": "Inhabitants", "1-27": "Development"},
+                "planetary-encounters": {"2-1": "Selecting a Profit Motive", "2-2": "Lost Treasures", "2-3": "Undiscovered Worlds", "2-4": "Imperial Interests", "2-5": "Mapping the Void", "2-6": "Holy Pilgrimage", "2-7": "Ancient Glories"},
+                "encounter-sites": {"2-8": "Encounter Sites", "2-9": "Derelict Vessels", "2-10": "Death Zones", "2-11": "Lost Cities", "2-12": "Warrens and Hollows", "2-13": "Xenoform Biome", "2-14": "Hidden Oases", "2-15": "Caverns", "2-16": "Jungles",
+                                    "2-17": "Chaos-Scarred Regions", "2-18": "Ancient Warzone Regions"},
+                "local-phenomena": {f"2-{n}": "Local Phenomena" for n in (19, 20, 21, 22)}, "planetside-complications": {"2-23": "Planetside Complications"},
+                "treasure-generator": {"2-24": "Treasure Type", "2-25": "Melee Weapons", "2-26": "Ranged Weapons", "2-27": "Armour", "2-28": "Gear and Tools", "2-29": "Ship Components", "2-30": "Origins", "2-31": "Archeotech", "2-32": "From Alien Hands",
+                                       "2-33": "Twisted Omens", "2-34": "Origins", "2-35": "Origins"}}.items() for n, to in at.items()}}
+# headings of Stars of Inequity that belong to a table: (page, heading)
+FRAGMENT = {(15, "Inner Cauldron"), (16, "1d00 Roll Station Type"), (20, "Rocky Planets 1d10 Roll Body"), (21, "Gas Giants"), (35, "Apex Predators")}
+RUN_ON = re.compile(r" (ASSESSING AND SURVEYING|IN-SYSTEM TRAVEL|NIGHTMARE GLOBE|TEMPORAL SINK|LIGHTNING SPIRE|STASIS TRAP)$")       # a heading at the end of the paragraph before
+# page -> headings that have the ones after them below them
+PARENTS = {"inhabitants": ["Development", "Species", "Eldar", "Humans", "Kroot", "Orks", "Rak’Gol", "Xenos (Other)"], "resources": ["Archeotech Cache", "Minerals", "Organic Compounds", "Xenos Ruins"],
+           "territories-and-landmarks": ["Territories", "Base Terrain", "Territory Traits", "Landmarks"], "planetside-complications": ["Perils and Pitfalls"]}
+RUN_IN = {"encounter-sites", "treasure-generator"}           # pages with labels in the running text
+WORD = r"[A-Z][\w’'-]*"
+RUN_LABEL = re.compile(rf"(?:^|(?<=[.!?”):]) )(?=(?!While ){WORD}(?: (?:of|the|and|in|or|to|from|for|a|on|with|{WORD})){{0,5}}: ?[A-Z])")
+SEE = {("native-species", "Bestial Archetypes"): ("Profiles and Bestial Natures", ["creatures/apex-predator", "creatures/behemoth", "creatures/ptera-beast", "creatures/shadowed-stalker", "creatures/venomous-terror"]),
+       ("planetside-complications", "The Green Menace"): ("Profiles", ["creatures/stranded-ork", "creatures/gretchin-headhunter", "creatures/huntin-squig"]),
+       ("planetside-complications", "Marked for Death"): ("Profiles", ["creatures/death-cult-assassin", "creatures/hired-gunslinger"]), ("planetside-complications", "Devouring Infection"): ("Profiles", ["creatures/genestealer", "creatures/broodlord"]),
+       ("planetside-complications", "Hunter and Prey"): ("Profile", ["npcs/sanger-krin"]), ("planetside-complications", "Rak’Gol Scouts"): ("Profile", ["creatures/rakgol-scout"])}
+ABUNDANCE = "The book sometimes calls Table 1–18 “Table 1–19: Resource Abundance” or “Mineral Abundance”; its Table 1–19 is Resource Depletion."
 HANDWRITTEN = "ations t Regul"                               # an equipment list in handwriting, letters out of order in the text layer
 REGULATIONS = [("", ["Let it be known that an Imperial infantryman must carry all of these items on his person at all times. Although they are in his possession, they remain the property of the most holy God-Emperor. The soldier must protect his kit with his life. "
                      "Damage to or loss of any items, especially His Radiance's holy weapons and armour, will result in strict disciplinary actions up to and including execution.", "Departmento Munitorium Memorandum VMMMDCCCLXXXVIII"]),
@@ -148,6 +194,13 @@ def main() -> int:
                 skip = False
             if skip or b == SI and p in EVENTS or b == BK and x.startswith(("Quality Morale Modifier Poor", "Troop Quality Acquisition Modifier")):
                 continue
+            if b == SI and (p, x.lstrip("# ")) in FRAGMENT or b == SI and p == 41 and x == "#### Eldar" or b == SI and p == 83 and x.startswith("Movement: "):
+                continue
+            if b == SI and p == 15 and x.startswith("1d100 Roll System Element"):
+                continue
+            if b == SI and (m := RUN_ON.search(x)):
+                text[b] += [(p, clean(x[:m.start()])), (p, f"#### {m[1]}")]
+                continue
             tail = b == BK and x.endswith(SIMPLE)
             text[b] += [(p, clean(x[:-len(SIMPLE)] if tail else x))] + ([(p, "#### Large-Scale Combat Simplified")] if tail else [])
     today, pages, used, left, odd = datetime.date.today().isoformat(), {}, set(), [], []
@@ -155,6 +208,10 @@ def main() -> int:
     extra = quality(raw[BK])
     extra["raising-an-army", "Standard Issue Gear"] = (129, regulations(raw[BK]))
     extra["warfare-endeavours", "War Endeavour Sizes"] = (140, [SIZES, ""])
+    extra["resources", "Resources"] = (28, [ABUNDANCE, ""])
+    name = lambda s: re.search(r"(?m)^# (.+)$", (args.out / f"{s}.md").read_text())[1]     # noqa: E731
+    for at, (word, to) in SEE.items():
+        extra[at] = (None, [f"**{word}:** " + ", ".join(f"[{name(s)}](../{s}.md)" for s in to), ""])
     extra["colony-characteristics-and-types", "Colony Types"] = (105, starting(raw[SI]))
     words = {}
     for k, t in tables.items():
@@ -165,7 +222,7 @@ def main() -> int:
 
     for folder, (_, spec) in SPEC.items():
         for slug, (title, _, stretches) in spec.items():
-            body, seen, book = [], set(), stretches[0][0]
+            body, seen, book, under = [], set(), stretches[0][0], False
             for b, a, first, z, stop in stretches:
                 for p, level, h, xs in gathered(stretch(text[b], b, a, first, z, stop), b, done, MOVE):
                     keep, tabs = [], [f"{b} {m[1]}-{m[2]}"] if (m := CAP.match(h)) else []
@@ -180,9 +237,13 @@ def main() -> int:
                         keep.append(x)
                         seen.add(q)
                     keep = [y for x in mended(keep) for s in LABEL.split(x) if s for t in AFTER.split(s) for y in listed(re.sub(rf"^({ALT}):(?= [A-Z])", r"**\1:**", t))]
+                    if slug in RUN_IN:
+                        keep = [re.sub(r"^([^:]{3,60}): ?", r"**\1:** ", y) if RUN_LABEL.match(y) else y for x in keep for y in RUN_LABEL.split(x) if y]
                     odd += [(slug, p, h, x) for x in keep if x[0].islower() or not re.search(r"[.!?:”)]$", x)]
                     tabs = [k for k in tabs if k in tables and k not in used and k not in TABLE_AT] + [k for k, (s, to) in TABLE_AT.items() if s == slug and sq(to) == sq(h) and k not in used]
-                    body += [f"{'##' if level < 4 else '###'} {name_of(h).replace("Dig in", "Dig In")}", "", *(y for x in keep for y in (x, ""))] if keep or tabs or level < 4 else []
+                    hs = [sq(x) for x in PARENTS.get(slug, [])]
+                    under = level >= 4 and (under or sq(h) in hs)
+                    body += [f"{'##' if level < 4 else '####' if under and sq(h) not in hs else '###'} {name_of(h).replace('Dig in', 'Dig In').replace('Rak’gol', 'Rak’Gol').replace('Step Iii', 'Step III').replace('Step Ii', 'Step II').rstrip(':')}", "", *(y for x in keep for y in (x, ""))] if keep or tabs or level < 4 else []
                     for k in tabs:
                         used.add(k)
                         seen.add(tables[k]["page"])
@@ -190,7 +251,7 @@ def main() -> int:
                     for (s, to), (q, lines) in list(extra.items()):
                         if s == slug and sq(to) == sq(h):
                             body += lines + [""]
-                            seen.add(q)
+                            seen |= {q} if q else set()
                             del extra[s, to]
             if slug == "colony-events":
                 body += ["## Events", "", *events(raw[SI], 119), "", *events(raw[SI], 120), ""]
@@ -203,6 +264,27 @@ def main() -> int:
     for folder, (title, spec) in SPEC.items():
         book = next(iter(spec.values()))[2][0][0]
         pages[folder, folder] = "\n".join([*front(title, folder, "index", [f'  - "rt/{book}"'], f"rules, {folder}, index"), *md(["Page", "Contents"], [[f"[{t}]({s}.md)", c] for s, (t, c, _) in spec.items()])])
+    # mentions of a table of Stars of Inequity link to the section it stands in; the title decides, since the book gets some numbers wrong
+    where, titles = {}, {}
+    for (f, s), t in pages.items():
+        head = ""
+        for line in t.split("\n"):
+            if m := re.match(r"#+ (.+)", line):
+                head = m[1]
+            elif f != "ground-wars" and (m := re.match(r"\*\*Table (\d–\d+): (.+)\*\*$", line)):
+                where[m[1]] = titles[sq(m[2])] = (f, s, slugify(head))
+    for f, s in [k for k in pages if k[0] != "ground-wars"]:
+        def link(m):
+            to = next((titles[k] for k in (sq(m[2] or "")[:n] for n in range(len(sq(m[2] or "")), 3, -1)) if k in titles), None) or where.get(m[1])
+            if not to:
+                return m[0]
+            path = "" if to[:2] == (f, s) else f"{to[1]}.md" if to[0] == f else f"../{to[0]}/{to[1]}.md"
+            return f"[Table {m[1]}]({path}#{to[2]})" + (m[0][len(f"Table {m[1]}"):])
+        pages[f, s] = "\n".join(x if x.startswith(("#", "**Table", "The book sometimes")) else re.sub(r"\bTable ([123]–\d+)(: [A-Z](?:(?!Table )[\w’ -])*)?", link, x) for x in pages[f, s].split("\n"))
+        for phrase, to in (("Resources on page 27", "world-generator/resources"), ("Native Species on page 34", "world-generator/native-species"), ("Treasure Generator", "planetside-adventures/treasure-generator"), ("World Generator", "world-generator/world-generator")):
+            if to != f"{f}/{s}" and not (to.endswith("world-generator") and f == "world-generator"):
+                path = f"{to.split('/')[1]}.md" if to.startswith(f + "/") else f"../{to}.md"
+                pages[f, s] = re.sub(rf"(?m)^(?![#|]|title)(.*?)(?<![\[\w]){phrase}", lambda m: f"{m[1]}[{phrase}]({path})", pages[f, s], count=1)
     lost, mine = {s for _, _, s, _ in MOVE} - done, {k for k in tables if k.startswith(SI) or re.match(rf"{BK} 4-[2-7]$", k)}
     if lost or extra or mine - used:
         raise SystemExit(f"not placed: {lost} {list(extra)} {mine - used}")
@@ -214,7 +296,7 @@ def main() -> int:
     else:
         for (f, s), t in pages.items():
             write_page(args.out / f / f"{s}.md", re.sub(r"\n{3,}", "\n\n", t).rstrip() + "\n")
-    print(f"{len(pages) - 2} pages on ground wars and colonies, and 2 indexes")
+    print(f"{len(pages) - len(SPEC)} pages on ground wars, worlds, planetside adventures and colonies, and {len(SPEC)} indexes")
     return 0
 
 

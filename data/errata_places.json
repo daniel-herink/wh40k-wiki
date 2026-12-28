@@ -1249,7 +1249,9 @@
 "rt p13 Question: How does the Psy Rating boost based on nearby Orks from an O": [
 "talents/da-power-of-waaagh"
 ],
-"rt p13 Question: When creating a Ship Component with the Treasure Generator i": [],
+"rt p13 Question: When creating a Ship Component with the Treasure Generator i": [
+"planetside-adventures/treasure-generator#Ship Components"
+],
 "dw p2 Starting Talents (page 36): Add the Unarmed Warrior Talent to the list": [
 "careers/space-marine-advances-dw"
 ],

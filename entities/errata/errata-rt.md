@@ -772,4 +772,6 @@ Question: When can an Explorer fire a weapon he has connected to himself with an
 
 **Answer:** This was intentionally left vague, so that the Game Master can choose the example of the Ship Component type from the table that is most relevant and appropriate to the situation at hand. Game Masters can find examples of these types of Components in volumes such as the Rogue Trader Core Rulebook, Into the Storm, and Battlefleet Koronus.
 
+**On:** [Ship Components](../planetside-adventures/treasure-generator.md)
+
 _Source: RT Living Errata v1.4, p. 12–13_

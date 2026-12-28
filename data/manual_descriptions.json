@@ -2313,5 +2313,29 @@
    "The weapon must be deployed on a tripod",
    " Wt: 24kg Cost: 185 Availabili"
   ]
+ },
+ {
+  "slug": "rt-stars-of-inequity",
+  "name": "Delphis Mark II “Prensio” Lifter Armour",
+  "page": 94,
+  "heading": "DELPHIS MARK II “PRENSIO” LIFTER ARMOUR",
+  "also": [
+   [
+    94,
+    "among the more exploration-minded"
+   ]
+  ]
+ },
+ {
+  "slug": "rt-stars-of-inequity",
+  "name": "Mezoa-pattern Long-Distance Extendable Retraction Rod",
+  "page": 95,
+  "heading": "MEZOA-PATTERN LONG-DISTANCE EXTENDABLE RETRACTION ROD",
+  "also": [
+   [
+    96,
+    "30cm long metal rod"
+   ]
+  ]
  }
 ]

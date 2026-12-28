@@ -80,9 +80,9 @@ def frames(pg):
     return [r["rect"] for r in pg.get_drawings() if r["rect"].width > 120 and 40 < r["rect"].height < 740 and r["rect"].width < 540]
 
 
-def captions(pg):
-    """[(number, title, x, y)]"""
-    out = []
+def captions(pg, font=None):
+    """[(number, title, x, y)]; font: the font of the captions, where references to tables would be taken for captions"""
+    out, at = [], [(s["bbox"][0], (s["bbox"][1] + s["bbox"][3]) / 2) for b in pg.get_text("dict")["blocks"] for l in b.get("lines", []) for s in l["spans"] if font and font in s["font"]]
     for y, ws in page_lines(pg):
         for i, w in enumerate(ws):
             if re.fullmatch(r"(?i)table", w[4]) and (i == 0 or w[0] - ws[i - 1][2] > 12):
@@ -92,7 +92,7 @@ def captions(pg):
                         break
                     run.append(v)
                 m = CAPTION.match(clean(" ".join(v[4] for v in run)))
-                if m:
+                if m and (not font or any(abs(x - w[0]) < 6 and abs(v - y) < 6 for x, v in at)):
                     out.append((f"{m[1]}-{m[2]}", m[3], w[0], y))
     return out
 
@@ -194,6 +194,10 @@ BY_HAND = {
     "dh1-core-rulebook 7-30": {"cols": [55, 170], "nhead": 1},
     "dh1-core-rulebook 7-31": {"cols": [55, 98, 160, 225], "head": ["Total", "Carry†", "Lift‡", "Push¥"], "nhead": 1, "stop": "†"},
     "rt-corerulebook 9-7": {"cols": [343, 535], "nhead": 1, "anchor": 1},
+    "rt-stars-of-inequity 1-2": {"cols": [57, 106], "head": ["1d10 Roll", "Star Type"], "nhead": 1},
+    "rt-stars-of-inequity 1-4": {"cols": [57, 106], "head": ["1d100 Roll", "Station Type"], "nhead": 1},
+    "rt-stars-of-inequity 2-1": {"cols": [339, 385], "head": ["1d10 Roll", "Encounter"], "nhead": 1},
+    "rt-stars-of-inequity 2-19": {"cols": [342, 396], "head": ["1d10 Roll", "Hazard"], "nhead": 1},
     "rt-corerulebook 9-34": {"cols": [95, 135], "head": ["Profit Factor", "Examples"], "nhead": 2},
     "rt-corerulebook 9-36": {"cols": [343, 503], "head": ["Component", "Modifier"], "nhead": 2, "anchor": 1},
     "bc-core-rulebook 7-1": {"cols": [99, 178, 222, 317], "nhead": 1},
@@ -334,8 +338,12 @@ def grid(segs, nhead, cols, anchor=0):
     return [clean(h) for h in head], best[1], round(best[0] / len(anchors), 1)
 
 
-PAGES = {"dh1-core-rulebook": [(29, 29), (126, 126), (183, 217)], "rt-corerulebook": [(112, 114), (198, 199), (215, 225), (231, 285)], "rt-battlefleetkoronus": [(9, 20), (78, 79), (116, 116), (126, 126), (140, 140)], "rt-stars-of-inequity": [(101, 118), (121, 123)], "bc-core-rulebook": [(36, 45), (234, 259), (276, 278), (305, 310), (349, 351)],
+PAGES = {"dh1-core-rulebook": [(29, 29), (126, 126), (183, 217)], "rt-corerulebook": [(112, 114), (198, 199), (215, 225), (231, 285)], "rt-battlefleetkoronus": [(9, 20), (78, 79), (116, 116), (126, 126), (140, 140)], "rt-stars-of-inequity": [(9, 93), (101, 118), (121, 123)], "bc-core-rulebook": [(36, 45), (234, 259), (276, 278), (305, 310), (349, 351)],
          "ow-core-rulebook": [(30, 40), (162, 164), (241, 272)], "dh2-core-rulebook": [(21, 27), (141, 143), (216, 250), (265, 295)]}
+
+STARTS = {"rt-stars-of-inequity 1-8": [["No Features", "Large Asteroid", "Lesser Moon", "Moon"], ["No Features", "Planetary Rings (Debris)", "Planetary Rings (Dust)", "Lesser Moon", "Moon"]],
+          "rt-stars-of-inequity 1-12": [["Inhospitable", "Trapped Water", "Liquid Water", "Limited Ecosystem", "Verdant"]]}
+CAPTION_FONT = {"rt-stars-of-inequity": "REQUIEM"}
 
 
 HEADS = {
@@ -362,6 +370,11 @@ def finish(key, v):
         rows = rows[1:]
     if key == "rt-stars-of-inequity 3-7":
         v["title"] = "Infrastructure Requirement"
+    first = ""
+    if key.startswith("rt-stars-of-inequity") and (m := re.match(r"(.+) (1d100? Roll)$", head[0])):      # the name of the first part above the header
+        first, head = m[1], [m[2], *head[1:]]
+    if key == "rt-stars-of-inequity 1-19":                   # long names that run into the second column
+        rows = [[*r[0].rsplit(" ", 1)] if not r[1] else r for r in rows]
     head = HEADS.get(key, head)
     if head[0].endswith((" AB", " AGB")):
         head = [head[0].split()[-1], *head[1:]]
@@ -383,14 +396,35 @@ def finish(key, v):
         rows[i - 1:i + 2] = [[rows[i][0], " ".join(r[1] for r in rows[i - 1:i + 2])]]
     while rows and (rows[-1][0].startswith(("†", "FP=", "FB=")) or key == "dh1-core-rulebook 5-2" and not rows[-1][1]):
         notes.insert(0, " ".join(c for c in rows.pop() if c))
-    parts, sub = [["", head, []]], ""
-    for r in rows:
-        if not any(r[1:]) and key == "dh1-core-rulebook 7-5":
+    if key == "rt-stars-of-inequity 1-27":                   # footnotes on four lines
+        i = next(i for i, r in enumerate(rows) if r[0].startswith("†These"))
+        notes = re.split(r" (?=††)", " ".join(r[0] for r in rows[i:]))
+        rows = rows[:i]
+    if key == "rt-stars-of-inequity 1-7":
+        i = next(i for i, r in enumerate(rows) if r[1].startswith("High Gravity"))
+        if rows[i][2]:
+            raise SystemExit(f"{key}: the empty cell is filled now: {rows[i]}")
+        rows[i][1] = rows[i][1].replace(" 1d5–1 (Minimum 1) ", " ")
+        rows[i][2] = "1d5–1 (Minimum 1)"                     # stands a line too high for its row; read from the page image
+    parts, sub = [[first, head, []]], ""
+    for n, r in enumerate(rows):
+        if first and n + 1 < len(rows) and re.fullmatch(r"1d100? Roll", rows[n + 1][0]):
+            sub = r[0]
+        elif first and re.fullmatch(r"1d100? Roll", r[0]):
+            parts.append([sub, r if all(r) else [a or b for a, b in zip(r, head)], []])
+        elif not any(r[1:]) and key == "dh1-core-rulebook 7-5":
             sub = r[0]
         elif r[0] in PARTS and r[1] in ("Type", "Modifier"):
             parts.append([sub, r[:PARTS[r[0]]], []])
         else:
             parts[-1][2].append(r[:len(parts[-1][1])])
+    if key in STARTS:                                        # rows of unequal height: cut where the results begin
+        for p, starts in zip(parts, STARTS[key]):
+            t = " ".join(r[1] for r in p[2])
+            at = [m.start() for s in starts if (m := re.search(rf"(?:^|(?<=\. )){re.escape(s)}:", t))] + [len(t)]
+            if len(starts) != len(p[2]) or len(at) != len(starts) + 1 or at != sorted(at) or at[0]:
+                raise SystemExit(f"{key}: results not found: {at}")
+            p[2][:] = [[r[0], t[a:z].strip()] for r, a, z in zip(p[2], at, at[1:])]
     v.update(head=head, rows=rows, notes=notes, parts=parts)
     v["rows"] = [r for p in parts for r in p[2]]
     if any(len(r) != len(p[1]) for p in parts for r in p[2]) or any("" in p[1] for p in parts):
@@ -403,14 +437,17 @@ def main():
     ap.add_argument("--manifest", type=Path, required=True)
     ap.add_argument("--pdf-root", type=Path, required=True)
     ap.add_argument("--out", type=Path, required=True)
+    ap.add_argument("--book", help="read only this book again and keep the other tables of --out")
     args = ap.parse_args()
     man = {r["slug"]: r for r in json.loads(args.manifest.read_text())}
-    out = {}
+    out = {k: v for k, v in json.loads(args.out.read_text()).items() if k.split()[0] != args.book} if args.book else {}
     for b, rs in PAGES.items():
+        if args.book and b != args.book:
+            continue
         d = fitz.open(args.pdf_root / man[b]["path"])
         for p in (p for a, z in rs for p in range(a, z + 1)):
             pg = d[p - 1]
-            caps, lines, spans = captions(pg), page_lines(pg), fonts(pg)
+            caps, lines, spans = captions(pg, CAPTION_FONT.get(b)), page_lines(pg), fonts(pg)
             for num, title, x, y in caps:
                 x0, x1, y1, framed = region(pg, x, y, caps)
                 segs = segments(lines, x0, x1, y + 5, y1, 7)

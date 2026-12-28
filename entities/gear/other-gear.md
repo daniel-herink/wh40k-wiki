@@ -3,7 +3,7 @@ title: "Other Gear"
 slug: gear/other-gear
 type: gear-category
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [gear, other-gear] 
 sources:
@@ -4098,9 +4098,9 @@ _Source: BC Core Rulebook, p. 174_
 
 ### Description
 
-Amongst those who regularly wander into ancient ruins, time-lost cities, and other barrows of terror, the commonly held belief is that an Explorer would be hard pressed to find a single piece of equipment more useful than the long distance extendable retraction rod. An otherwise nondescript, hard,
+Amongst those who regularly wander into ancient ruins, time-lost cities, and other barrows of terror, the commonly held belief is that an Explorer would be hard pressed to find a single piece of equipment more useful than the long distance extendable retraction rod. An otherwise nondescript, hard, 30cm long metal rod with a handle, the extendable retraction rod is capable of telescopically extending outwards up to a total length of 4 metres at the press of an activation rune. Given reliable anchor points, it has a maximum load capacity of 150kg that it can bear without bending or other signs of stress. To the clever Explorer, its uses are truly infinite. Good and [Best Craftsmanship](../qualities/craftsmanship.md) versions increase the range by 1 meter each, and increase the load limit to 175 and 200kg respectively. In its retracted, 30cm form, it can be used as a hefty club with the following profile: (Melee; 1d10 I; Pen 0).
 
-_Source: RT Stars of Inequity, p. 95_
+_Source: RT Stars of Inequity, p. 95 (described under “Mezoa-pattern Long-distance Extendable Retraction Rod”)_
 
 ## Mindshackle Scarabs
 

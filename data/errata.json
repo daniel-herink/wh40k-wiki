@@ -4865,6 +4865,16 @@
    "source": "rt/rt-errata-v-1-4-hq p13"
   }
  ],
+ "planetside-adventures/treasure-generator": [
+  {
+   "item": "Ship Components",
+   "line": "rt",
+   "key": "Question: When creating a Ship Component with the Treasure Generator in Stars of Inequity (see pages 83– 92), ",
+   "text": "**Question:** When creating a Ship Component with the Treasure Generator in Stars of Inequity (see pages 83– 92), what are the base profile for the Components on Table 2–29: Ship Components (see page 85)?\n\n**Answer:** This was intentionally left vague, so that the Game Master can choose the example of the Ship Component type from the table that is most relevant and appropriate to the situation at hand. Game Masters can find examples of these types of Components in volumes such as the Rogue Trader Core Rulebook, Into the Storm, and Battlefleet Koronus.",
+   "cite": "_Source: RT Living Errata v1.4, p. 13_",
+   "source": "rt/rt-errata-v-1-4-hq p13"
+  }
+ ],
  "careers/space-marine-advances-dw": [
   {
    "item": "",
