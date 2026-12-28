@@ -26,6 +26,7 @@ for s in battlesuit talent trait quality skill career rank mode rank power psych
   step build_${s}_pages.py $IN --out entities
 done
 step build_deed_pages.py $IN --out entities
+step build_starship_pages.py $IN --out entities
 step build_rules_pages.py $IN --out entities
 step build_errata.py $IN --out entities
 step lint_item_pages.py --entities entities --bleed-report logs/description_bleed_review.txt

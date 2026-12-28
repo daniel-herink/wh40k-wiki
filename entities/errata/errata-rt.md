@@ -474,6 +474,8 @@ Void Abacus (page 138–139): The Test to use this item should be an Ordinary (+
 
 Lathe-class Monitor Cruiser (page 153): The Latheclass Monitor Cruiser is listed as having one Dorsal Weapon Capacity Slot. This is incorrect. The correct listing is “Prow 1, Port 1, Starboard 1.”
 
+**On:** [Lathe-class Monitor-Cruiser](../starship-hulls/lathe-class-monitor-cruiser.md)
+
 Markov 1 Warp Engine (page 156): The Overcharged ability should read as follows: “Reduce the base travel time for a journey through the Immaterium by 1d10 days per full week of travel. If the voyage is shorter than 1 week before this reduction, it has no tangible effect. It may be further modified by the results of the [Navigation](../skills/navigation-skill.md) (Warp) Test.”
 
 Markov 2 Warp Engine (p. 156): The Overcharged ability should read as follows: “Reduce the base travel time for a journey through the Immaterium by 1d5 days per full week of travel. If the voyage is shorter than 1 week before this reduction, it has no tangible effect. It may be further modified by the results of the [Navigation](../skills/navigation-skill.md) (Warp) Test.”
@@ -512,9 +514,15 @@ Table 1–5: Lance and Macrobattery Craftsmanship Modifiers (page 18): This tabl
 
 Exorcist-class Grand Cruiser (page 21): The Carrier ability should specify that the Jovian-class Launch Bay Components are Landing Bays.
 
+**On:** [Exorcist-class Grand Cruiser](../starship-hulls/exorcist-class-grand-cruiser.md)
+
 Mars-class Battlecruiser (page 22): The Carrier ability should specify that the Jovian-class Launch Bay Components are Landing Bays.
 
+**On:** [Mars-class Battlecruiser](../starship-hulls/mars-class-battlecruiser.md)
+
 Defiant-class Light Cruiser (page 26): The Carrier ability should specify that the Jovian-class Launch Bay Components are Escort Bays.
+
+**On:** [Defiant-class Light Cruiser](../starship-hulls/defiant-class-light-cruiser.md)
 
 Table 1-8: Essential Components (Page 33): This should include the following profile for the Mezoa-pattern Theta-7 Drive: Hull Type: Transport, Power: 44 Generated, Space: 18, SP +1
 

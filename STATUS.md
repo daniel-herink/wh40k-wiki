@@ -7,7 +7,7 @@ What is built, what is open and what comes next. Decisions and page layouts are 
 ## At a glance
 
 - 302 files in the collection, 122 included (104 official, 6 errata, 12 fan).
-- 5679 pages in entities/. Lint: 5679 pages checked, 0 problems.
+- 5739 pages in entities/. Lint: 5739 pages checked, 0 problems.
 - Nothing is waiting for the user's review. Vehicles: done (pages, hull pages, rules).
 
 ## Pages
@@ -39,10 +39,11 @@ What is built, what is open and what comes next. Decisions and page layouts are 
 | Creature categories | 27: one per group, plus Xenos and Chaos (entities/creature-categories/) | creature_categories.py, run by build_creature_pages.py | text from the core rulebooks and bestiaries; the Only War supplements are included, the introductions in the Black Crusade supplements are still to be added; add each new book's introductions to data/creature_categories.json |
 | Vehicles | 175, plus 10 hull pages and an index | build_vehicle_pages.py | six game lines, official and fan books; 8 daemon engines and mounts have a creature page too, linked both ways (run after build_creature_pages.py) |
 | Weapon and armour qualities | 80, plus craftsmanship and an index | build_quality_pages.py, quality_links.py | six game lines, official and fan books; linked from Special columns and from text |
-| Errata and FAQ | 6, plus an index (entities/errata/) | build_errata.py, errata_reader.py, errata_overlay.py | all 821 entries of the six official documents; 724 also stand on the pages they concern, 97 concern things without a page (mostly starships and colonies, also misprints in examples and table names); 105 optional DW weapon profiles on the weapons' pages |
+| Errata and FAQ | 6, plus an index (entities/errata/) | build_errata.py, errata_reader.py, errata_overlay.py | all 821 entries of the six official documents; 728 also stand on the pages they concern, 93 concern things without a page (mostly starships and colonies, also misprints in examples and table names); 105 optional DW weapon profiles on the weapons' pages |
 | Deeds (DW) | 31, plus an index (entities/deeds/) | build_deed_pages.py | Rites of Battle, two from The Achilus Assault, one from The Jericho Reach; with errata |
 | Chapter Trappings (DW) | 1 page, 33 trappings of 20 Chapters (entities/chapter-trappings/) | build_deed_pages.py | Core Rulebook, Rites of Battle, First Founding, Honour the Chapter; with errata |
 | Distinctions (DW) | 1 page, 27 Marks and 5 example Distinctions (entities/distinctions/) | build_deed_pages.py | Rites of Battle p. 90-98; with errata |
+| Starship hulls (RT) | 59, plus an index (entities/starship-hulls/) | build_starship_pages.py, starship_hulls.py | 36 official (Core Rulebook, Into the Storm, Battlefleet Koronus), 23 fan-made; with errata. Components, ready-made ships and rules to follow |
 | General rules | 23, plus an index (entities/rules/) | build_rules_pages.py, read_rule_tables.py | the six core rulebooks: tests, Fate Points, movement, combat, injury, critical damage, Hordes, Comrades, Cohesion, missions, Profit Factor, Endeavours, Infamy, logistics, requisition, Influence and Subtlety, investigation, interaction and others; with errata; linked from running text |
 | Skills | 58, plus Mastered Skills, Crafting, Pursuits and an index | build_skill_pages.py, skill_links.py | six game lines, with the uses and skill groups of 13 other books and the errata; linked from skill lists, advance tables and text |
 | Vehicle rules | 2 | build_vehicle_pages.py, vehicle_rules.py | vehicle traits (BC, OW, DH2); driving, vehicle combat, critical damage and repair (RT, DW, BC, OW, DH2) |

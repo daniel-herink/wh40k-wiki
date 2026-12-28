@@ -4321,6 +4321,16 @@
    "source": "rt/rt-errata-v-1-4-hq p9"
   }
  ],
+ "starship-hulls/lathe-class-monitor-cruiser": [
+  {
+   "item": "",
+   "line": "rt",
+   "key": "Lathe-class Monitor Cruiser (page 153): The Latheclass Monitor Cruiser is listed as having one Dorsal Weapon C",
+   "text": "Lathe-class Monitor Cruiser (page 153): The Latheclass Monitor Cruiser is listed as having one Dorsal Weapon Capacity Slot. This is incorrect. The correct listing is “Prow 1, Port 1, Starboard 1.”",
+   "cite": "_Source: RT Living Errata v1.4, p. 9_",
+   "source": "rt/rt-errata-v-1-4-hq p9"
+  }
+ ],
  "vehicle-rules/driving-and-vehicle-combat": [
   {
    "item": "",
@@ -4363,6 +4373,36 @@
    "text": "Arvus Lighter (page 180): The Arvus Lighter has a listed speed of 22 AUs. It should have a listed speed of 10 AUs.",
    "cite": "_Source: RT Living Errata v1.4, p. 9_",
    "source": "rt/rt-errata-v-1-4-hq p9"
+  }
+ ],
+ "starship-hulls/exorcist-class-grand-cruiser": [
+  {
+   "item": "",
+   "line": "rt",
+   "key": "Exorcist-class Grand Cruiser (page 21): The Carrier ability should specify that the Jovian-class Launch Bay Co",
+   "text": "Exorcist-class Grand Cruiser (page 21): The Carrier ability should specify that the Jovian-class Launch Bay Components are Landing Bays.",
+   "cite": "_Source: RT Living Errata v1.4, p. 10_",
+   "source": "rt/rt-errata-v-1-4-hq p10"
+  }
+ ],
+ "starship-hulls/mars-class-battlecruiser": [
+  {
+   "item": "",
+   "line": "rt",
+   "key": "Mars-class Battlecruiser (page 22): The Carrier ability should specify that the Jovian-class Launch Bay Compon",
+   "text": "Mars-class Battlecruiser (page 22): The Carrier ability should specify that the Jovian-class Launch Bay Components are Landing Bays.",
+   "cite": "_Source: RT Living Errata v1.4, p. 10_",
+   "source": "rt/rt-errata-v-1-4-hq p10"
+  }
+ ],
+ "starship-hulls/defiant-class-light-cruiser": [
+  {
+   "item": "",
+   "line": "rt",
+   "key": "Defiant-class Light Cruiser (page 26): The Carrier ability should specify that the Jovian-class Launch Bay Com",
+   "text": "Defiant-class Light Cruiser (page 26): The Carrier ability should specify that the Jovian-class Launch Bay Components are Escort Bays.",
+   "cite": "_Source: RT Living Errata v1.4, p. 10_",
+   "source": "rt/rt-errata-v-1-4-hq p10"
   }
  ],
  "creatures/razorwing": [

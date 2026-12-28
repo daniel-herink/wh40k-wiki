@@ -1059,7 +1059,9 @@
 "rt p9 Void Abacus (page 138–139): The Test to use this item should be an Ord": [
 "gear/other-gear#Void Abacus"
 ],
-"rt p9 Lathe-class Monitor Cruiser (page 153): The Latheclass Monitor Cruiser": [],
+"rt p9 Lathe-class Monitor Cruiser (page 153): The Latheclass Monitor Cruiser": [
+"starship-hulls/lathe-class-monitor-cruiser"
+],
 "rt p9 Markov 1 Warp Engine (page 156): The Overcharged ability should read a": [],
 "rt p9 Markov 2 Warp Engine (p. 156): The Overcharged ability should read as ": [],
 "rt p9 Table 4–1: Essential Components (page 157): The entry right below the ": [],
@@ -1078,9 +1080,15 @@
 "rt p10 Assault Boat Operations (page 14): The first sentence of the third par": [],
 "rt p10 Craftsmanship and Morale (page 17): The second paragraph of the sideba": [],
 "rt p10 Table 1–5: Lance and Macrobattery Craftsmanship Modifiers (page 18): T": [],
-"rt p10 Exorcist-class Grand Cruiser (page 21): The Carrier ability should spe": [],
-"rt p10 Mars-class Battlecruiser (page 22): The Carrier ability should specify": [],
-"rt p10 Defiant-class Light Cruiser (page 26): The Carrier ability should spec": [],
+"rt p10 Exorcist-class Grand Cruiser (page 21): The Carrier ability should spe": [
+"starship-hulls/exorcist-class-grand-cruiser"
+],
+"rt p10 Mars-class Battlecruiser (page 22): The Carrier ability should specify": [
+"starship-hulls/mars-class-battlecruiser"
+],
+"rt p10 Defiant-class Light Cruiser (page 26): The Carrier ability should spec": [
+"starship-hulls/defiant-class-light-cruiser"
+],
 "rt p10 Table 1-8: Essential Components (Page 33): This should include the fol": [],
 "rt p10 Mezoa Gellar Void Integrant (page 33): The second sentence of the Poor": [],
 "rt p10 Table 1-9: Starship Weapons (page 35): The Voidsunder Lance Battery sh": [],
