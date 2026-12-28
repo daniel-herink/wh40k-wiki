@@ -30,7 +30,11 @@ Every entry of the DH1 Errata v3.0. **On:** names the pages of the wiki that quo
 
 The example on page 22 includes an error in the line “He rolls percentile dice (d100) and gets a 06.” It should instead read “...gets a 60.”
 
+**On:** [Stage One: Home World](../character-creation/character-creation-dh1.md)
+
 Table 1-7: Fate Points on page 28 should list the dice roll results as 1-4, 5-8, 9-10.
+
+**On:** [Fate Points](../character-creation/character-creation-dh1.md)
 
 Scholar Advances on page 47 should include the [Speak Language](../skills/speak-language-skill.md) (High Gothic) +10 skill at a cost of 100 xp.
 
@@ -156,6 +160,8 @@ The Fanatic Voicer on page 391 should have an Intelligence of 16.
 
 The Starting Skills and Starting Talents for each Career Path should be rewritten as follows: (note that the following re-writes of the Career starting Skills and Talents are simply to clarify the beginning choices for a character and do not represent any significant changes)
 
+**On:** [Stage Three: Determine Career Path](../character-creation/character-creation-dh1.md)
+
 ADEPT (Page 24) Starting Skills: Speak Language (Low Gothic) (Int) Literacy (Int) Trade (Copyist) (Int) or Trade (Valet) (Int) Common Lore (Imperium) (Int) Scholastic Lore (Legend) (Int) or Common Lore (Tech) (Int) Starting Talents: Melee Weapon Training (Primitive) or Pistol Training (SP) Light Sleeper or Resistance (Cold) Sprint or Unremarkable
 
 **On:** [Adept (DH1)](../careers/adept-dh1.md)
@@ -192,9 +198,11 @@ TECH-PRIEST (Page 27) Starting Skills: Speak Language (Low Gothic) (Int) Tech-Us
 
 The paragraph about Starting Experience on page 29 should be expanded to include: “This means that if you spend the full 400 starting xp, the character only needs to earn and spend a further 100 xp in order to reach the required 500 xp to advance to the second rank in their Career Path.”
 
+**On:** [Starting Experience](../character-creation/character-creation-dh1.md)
+
 Under the Arbitrator Characteristic Advance Scheme sample on page 41, the second paragraph should begin: “Characteristic Advances must be purchased in order” instead of: “The costs for Characteristic Advances are cumulative.”
 
-**On:** [Arbitrator (DH1)](../careers/arbitrator-dh1.md)
+**On:** [Arbitrator (DH1)](../careers/arbitrator-dh1.md), [Characteristic Advances](../character-creation/advancement-dh1.md)
 
 ADEPT ADVANCES Archivist Advances on page 45 should include the [Common Lore](../skills/common-lore-skill.md) (Imperium) skill at a cost of 100 xp, the Common Lore (Tech) skill at a cost of 100 xp, the [Literacy](../skills/literacy-skill.md) skill at a cost of 100 xp, the [Trade](../skills/trade-skill.md) (Copyist) skill at a cost of 100 xp, and the Light Sleeper talent at a cost of 100 xp.
 

@@ -1,4 +1,38 @@
 {
+ "character-creation/character-creation-dh1": [
+  {
+   "item": "Stage One: Home World",
+   "line": "dh1",
+   "key": "The example on page 22 includes an error in the line “He rolls percentile dice (d100) and gets a 06.” It shoul",
+   "text": "The example on page 22 includes an error in the line “He rolls percentile dice (d100) and gets a 06.” It should instead read “...gets a 60.”",
+   "cite": "_Source: DH1 Errata v3.0, p. 2_",
+   "source": "dh1/dh1-darkheresy-errata-v3-0 p2"
+  },
+  {
+   "item": "Fate Points",
+   "line": "dh1",
+   "key": "Table 1-7: Fate Points on page 28 should list the dice roll results as 1-4, 5-8, 9-10.",
+   "text": "Table 1-7: Fate Points on page 28 should list the dice roll results as 1-4, 5-8, 9-10.",
+   "cite": "_Source: DH1 Errata v3.0, p. 2_",
+   "source": "dh1/dh1-darkheresy-errata-v3-0 p2"
+  },
+  {
+   "item": "Stage Three: Determine Career Path",
+   "line": "dh1",
+   "key": "The Starting Skills and Starting Talents for each Career Path should be rewritten as follows: (note that the f",
+   "text": "The Starting Skills and Starting Talents for each Career Path should be rewritten as follows: (note that the following re-writes of the Career starting Skills and Talents are simply to clarify the beginning choices for a character and do not represent any significant changes)",
+   "cite": "_Source: DH1 Errata v3.0, p. 3_",
+   "source": "dh1/dh1-darkheresy-errata-v3-0 p3"
+  },
+  {
+   "item": "Starting Experience",
+   "line": "dh1",
+   "key": "The paragraph about Starting Experience on page 29 should be expanded to include: “This means that if you spen",
+   "text": "The paragraph about Starting Experience on page 29 should be expanded to include: “This means that if you spend the full 400 starting xp, the character only needs to earn and spend a further 100 xp in order to reach the required 500 xp to advance to the second rank in their Career Path.”",
+   "cite": "_Source: DH1 Errata v3.0, p. 4_",
+   "source": "dh1/dh1-darkheresy-errata-v3-0 p4"
+  }
+ ],
  "careers/adept-dh1": [
   {
    "item": "",
@@ -1317,6 +1351,16 @@
    "text": "Scholar Empyrean Advances on page 80 should include the Forbidden Lore (The Black Library) skill at a cost of 300 xp, and the Forbidden Lore (Warp) +20 skill at a cost of 100 xp.",
    "cite": "_Source: DH1 Errata v3.0, p. 6_",
    "source": "dh1/dh1-darkheresy-errata-v3-0 p6"
+  }
+ ],
+ "character-creation/advancement-dh1": [
+  {
+   "item": "Characteristic Advances",
+   "line": "dh1",
+   "key": "Under the Arbitrator Characteristic Advance Scheme sample on page 41, the second paragraph should begin: “Char",
+   "text": "Under the Arbitrator Characteristic Advance Scheme sample on page 41, the second paragraph should begin: “Characteristic Advances must be purchased in order” instead of: “The costs for Characteristic Advances are cumulative.”",
+   "cite": "_Source: DH1 Errata v3.0, p. 4_",
+   "source": "dh1/dh1-darkheresy-errata-v3-0 p4"
   }
  ],
  "skills/skills": [
@@ -3351,6 +3395,26 @@
    "source": "rt/rt-errata-v-1-4-hq p2"
   }
  ],
+ "character-creation/names": [
+  {
+   "item": "Types of Names (RT)",
+   "line": "rt",
+   "key": "Table 1-3: Example Male Names (page 31): The 91-00 entry ‘Re-roll on Table 1-11: Example Female Names’ should ",
+   "text": "Table 1-3: Example Male Names (page 31): The 91-00 entry ‘Re-roll on Table 1-11: Example Female Names’ should instead refer to Table 1-4: Example Female Names. Table 1-4: Example Female Names (page 31): The 91- 00 entry ‘Re-roll on Table 1-10: Example Male Names’ should instead refer to Table 1-3: Example Male Names.",
+   "cite": "_Source: RT Living Errata v1.4, p. 2_",
+   "source": "rt/rt-errata-v-1-4-hq p2"
+  }
+ ],
+ "character-creation/advancement-rt": [
+  {
+   "item": "Skill and Talent Advances",
+   "line": "rt",
+   "key": "Duplicated Skills and Talents (page 39): The following box should be added to Chapter 2 between page 36 and 39",
+   "text": "Duplicated Skills and Talents (page 39): The following box should be added to Chapter 2 between page 36 and 39:\n\n**Duplicated Skills and Talents** It is important to note that many Career Paths starting Skills and Talents are duplicated at Rank 1 of the Career’s Advances. This is an intentional duplication, and represents the training that is available to all Careers regardless of their origins. Future expansions for the Rogue Trader line may feature Alternate Career Ranks or backgrounds with different starting Skills, and therefore, this duplication serves a purpose for the overall Rogue Trader line. If a character already possesses such a Skill or Talent from Character Generation, he may not purchase it again at Rank 1.",
+   "cite": "_Source: RT Living Errata v1.4, p. 2_",
+   "source": "rt/rt-errata-v-1-4-hq p2"
+  }
+ ],
  "careers/arch-militant-rt": [
   {
    "item": "",
@@ -4975,6 +5039,16 @@
    "source": "dw/dw-living-errata-v1-1 p2"
   }
  ],
+ "character-creation/demeanours-dw": [
+  {
+   "item": "Improvements",
+   "line": "dw",
+   "key": "Improvements (page 33): The sentence “An Improvement is a doubling of any applicable bonus (gaining a +20 bonu",
+   "text": "Improvements (page 33): The sentence “An Improvement is a doubling of any applicable bonus (gaining a +20 bonus to a Test instead of a +10, removing 2d5 Damage instead of 1d5, and so forth)” should instead read “An Improvement is a doubling of any applicable bonus (gaining a +20 bonus to a Test instead of a +10, removing 2d10 Damage instead of 1d10, and so forth).”",
+   "cite": "_Source: DW Living Errata v1.1, p. 2_",
+   "source": "dw/dw-living-errata-v1-1 p2"
+  }
+ ],
  "alternate-ranks/space-wolves-chapter-advances-dw": [
   {
    "item": "",
@@ -6053,6 +6127,48 @@
    "source": "bc/bc-errata-english-cs3-hq p5"
   }
  ],
+ "character-creation/character-creation-bc": [
+  {
+   "item": "Creating a Heretic",
+   "line": "bc",
+   "key": "Stage 5: Spend Experience Points (page 47): Replace the first sentence in this section with “Each Character in",
+   "text": "Stage 5: Spend Experience Points (page 47): Replace the first sentence in this section with “Each Character in Black Crusade begins play with 500–1000 Experience Points (xp) (depending on if they are Disciples of Chaos or Chaos Space Marines) to spend during creation.”",
+   "cite": "_Source: BC Errata, p. 2_",
+   "source": "bc/bc-errata-english-cs3-hq p2"
+  },
+  {
+   "item": "Chaos Space Marine Starting Abilities",
+   "line": "bc",
+   "key": "Chaos Space Marine Starting Abilities (page 48): The Starting Equipment paragraph should be replaced with “Leg",
+   "text": "Chaos Space Marine Starting Abilities (page 48): The Starting Equipment paragraph should be replaced with “Legion Power Armour, Legion Bolter or Legion Bolt Pistol, Legion Combat Knife, four magazines for starting weapons.”",
+   "cite": "_Source: BC Errata, p. 2_",
+   "source": "bc/bc-errata-english-cs3-hq p2"
+  },
+  {
+   "item": "Generating Characteristics",
+   "line": "bc",
+   "key": "Generating Characteristics (page 52): The last paragraph of this section should be replaced with “The only exc",
+   "text": "Generating Characteristics (page 52): The last paragraph of this section should be replaced with “The only exception to this is Infamy. Instead of rolling 2d10 and adding 25 (for Humans) or 30 (for Chaos Space Marines), all characters generate Infamy by rolling 1d5 and adding 19. This can be the Characteristic players choose to re-roll. This is covered in more detail on page 304.”",
+   "cite": "_Source: BC Errata, p. 2_",
+   "source": "bc/bc-errata-english-cs3-hq p2"
+  },
+  {
+   "item": "Failings",
+   "line": "bc",
+   "key": "Question: The Character background “Wealth” allows for an additional acquisition roll at +20 during character ",
+   "text": "**Question:** The Character background “Wealth” allows for an additional acquisition roll at +20 during character creation. However, there are no acquisition “rolls” made at creation; the acquisition is automatic. Is this intended to be an extra creation acquisition at +20, or is it supposed to be an actual roll?\n\n**Answer:** It is not a roll, it is an additional acquisition.",
+   "cite": "_Source: BC Errata, p. 5_",
+   "source": "bc/bc-errata-english-cs3-hq p5"
+  },
+  {
+   "item": "Motivations",
+   "line": "bc",
+   "key": "Question: Can a player’s starting Infamy be modified though the “Perfection” Motivation? Answer: No.",
+   "text": "**Question:** Can a player’s starting Infamy be modified though the “Perfection” Motivation?\n\n**Answer:** No.",
+   "cite": "_Source: BC Errata, p. 5_",
+   "source": "bc/bc-errata-english-cs3-hq p5"
+  }
+ ],
  "archetypes/archetypes": [
   {
    "item": "",
@@ -6187,6 +6303,32 @@
    "text": "Psyker: Starting Skills, Talents, and Gear (page 69): The Starting Gear subsection should also include two magazines for the selected ranged weapon.",
    "cite": "_Source: BC Errata, p. 2_",
    "source": "bc/bc-errata-english-cs3-hq p2"
+  }
+ ],
+ "character-creation/advancement-bc": [
+  {
+   "item": "The Five Alignments",
+   "line": "bc",
+   "key": "Table 2–5: Advances by Alignment (page 76): Remove the Nurgle Talent “Unnatural Vigour.” The Unaligned Advance",
+   "text": "Table 2–5: Advances by Alignment (page 76): Remove the Nurgle Talent “Unnatural Vigour.” The Unaligned Advance “Slight of Hand” should read instead “Sleight of Hand.”",
+   "cite": "_Source: BC Errata, p. 2_",
+   "source": "bc/bc-errata-english-cs3-hq p2"
+  },
+  {
+   "item": "Mark of Khorne",
+   "line": "bc",
+   "key": "Mark of Khorne (page 82): Under the Benefits subsection, replace the first sentence with “The character gains ",
+   "text": "Mark of Khorne (page 82): Under the Benefits subsection, replace the first sentence with “The character gains the Resistance (Psychic Powers) Talent, the Brutal Charge Trait (4), and Unnatural Strength (+2) if he does not already have them.”",
+   "cite": "_Source: BC Errata, p. 2_",
+   "source": "bc/bc-errata-english-cs3-hq p2"
+  },
+  {
+   "item": "Checking Alignment",
+   "line": "bc",
+   "key": "Question: If a Heretic gains a Talent from a cybernetic does that talent count as an advance for the purpose o",
+   "text": "**Question:** If a Heretic gains a Talent from a cybernetic does that talent count as an advance for the purpose of checking alignment? For example, if a Heretic has five Slaanesh advances but obtains Skeletal Petrification, will the newly acquired Iron Jaw and Bulging Biceps talents count against aligning with Slaanesh?\n\n**Answer:** No, those don’t count. Generally, you can assume that only ones you purchase will count, not ones that come with augmentations like this.",
+   "cite": "_Source: BC Errata, p. 5_",
+   "source": "bc/bc-errata-english-cs3-hq p5"
   }
  ],
  "corruption-and-mutation/gifts-of-the-gods": [
@@ -6837,6 +6979,24 @@
    "text": "Table 2–5: Skill Aptitudes (Page 81): Replace the Aptitude 2 for the Common Lore skill with General.",
    "cite": "_Source: DH2 Errata and FAQ v1.2, p. 2_",
    "source": "dh2/dh2-dark-heresy-2nd-ed-faq-v12 p2"
+  }
+ ],
+ "character-creation/advancement-dh2": [
+  {
+   "item": "Skill Advances",
+   "line": "dh2",
+   "key": "Table 2–5: Skill Aptitudes (Page 81): Replace the Aptitude 2 for the Common Lore skill with General.",
+   "text": "Table 2–5: Skill Aptitudes (Page 81): Replace the Aptitude 2 for the Common Lore skill with General.",
+   "cite": "_Source: DH2 Errata and FAQ v1.2, p. 2_",
+   "source": "dh2/dh2-dark-heresy-2nd-ed-faq-v12 p2"
+  },
+  {
+   "item": "Aptitudes",
+   "line": "dh2",
+   "key": "Question: When an Acolyte is gaining aptitudes as part of character creation, and is faced with the option of ",
+   "text": "**Question:** When an Acolyte is gaining aptitudes as part of character creation, and is faced with the option of selecting one he already has as opposed to one he does not, can he deliberately pick the duplicate one in order to select a Characteristic-based Aptitude instead (page 79)?\n\n**Answer:** Yes.",
+   "cite": "_Source: DH2 Errata and FAQ v1.2, p. 8_",
+   "source": "dh2/dh2-dark-heresy-2nd-ed-faq-v12 p8"
   }
  ],
  "skills/linguistics-skill": [

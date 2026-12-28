@@ -145,6 +145,7 @@ GENERAL = [
     (r"Silent Running", "=../starship-rules/starship-combat.md#silent-running", {"rt": ""}), (r"Emergency Repairs?", "=../starship-rules/starship-combat.md#emergency-repairs", {"rt": ""}),
     (r"Planetary Bombardments?", "=../ground-wars/large-scale-warfare.md#planetary-bombardment", {"rt": ""}),
     (r"Navigator Powers?", "=../navigators/navigator-powers.md", {"rt": ""}), (r"Lidless Stare", "=../navigators/navigator-powers.md#the-lidless-stare", {"rt": ""}),
+    (r"Demeanours?", "=../character-creation/demeanours-dw.md", {"dw": ""}),
     (r"Boons of Lineage", "=../navigators/navigator-houses.md", {"rt": ""}),
     (r"Navigator Mutations?", "=../navigators/navigator-mutations.md", {"rt": ""}), (r"Warp Travel Encounters", "=../navigators/warp-navigation.md#encounters-in-the-warp", {"rt": ""}),
     (r"Crew Population", "=../starship-rules/crew-population-and-morale.md", {"rt": ""}), (r"Nova Cannons?", "=../starship-rules/torpedoes-attack-craft-and-nova-cannons.md#nova-cannons", {"rt": ""}),

@@ -3,7 +3,7 @@ title: "Black Shield (DW)"
 slug: black-shield-dw
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dw]
 tags: [advanced-speciality, line-dw]
 sources:
@@ -54,7 +54,7 @@ A Black Shield has chosen to join the Deathwatch to redeem himself some past dis
 
 ## Warrior of an unknown chapter
 
-Part of being a Black Shield means keeping your Chapter and your origins a secret. During character creation a player choosing to play a Black Shield should choose an existing Space Marine Chapter or create a new one. The player and the GM should then create and agree on that Chapter’s Demeanour and which Specialities are available to a character from that Chapter. The Battle-Brother’s true Chapter will only be known to the player and the GM, though through the course of roleplaying it is possible the Battle-Brother might share his origins with some of his Kill-team (though this is far from common). Once the Battle-Brother has completed his redemption and is ready to join his Chapter once more (this is always the result of completing some role-playing event or an in game development and always determined by both the player and the GM), he may revert to his true Chapter and his in-game abilities may change (depending on the source of his original Chapter). The GM is the final arbiter of which abilities are granted or changed based on the Black Shield’s true Chapter.
+Part of being a Black Shield means keeping your Chapter and your origins a secret. During character creation a player choosing to play a Black Shield should choose an existing Space Marine Chapter or create a new one. The player and the GM should then create and agree on that Chapter’s [Demeanour](../character-creation/demeanours-dw.md) and which Specialities are available to a character from that Chapter. The Battle-Brother’s true Chapter will only be known to the player and the GM, though through the course of roleplaying it is possible the Battle-Brother might share his origins with some of his Kill-team (though this is far from common). Once the Battle-Brother has completed his redemption and is ready to join his Chapter once more (this is always the result of completing some role-playing event or an in game development and always determined by both the player and the GM), he may revert to his true Chapter and his in-game abilities may change (depending on the source of his original Chapter). The GM is the final arbiter of which abilities are granted or changed based on the Black Shield’s true Chapter.
 
 ## Advances
 

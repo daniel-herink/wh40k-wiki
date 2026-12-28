@@ -1,6 +1,10 @@
 {
-"dh1 p2 The example on page 22 includes an error in the line “He rolls percent": [],
-"dh1 p2 Table 1-7: Fate Points on page 28 should list the dice roll results as": [],
+"dh1 p2 The example on page 22 includes an error in the line “He rolls percent": [
+"character-creation/character-creation-dh1#Stage One: Home World"
+],
+"dh1 p2 Table 1-7: Fate Points on page 28 should list the dice roll results as": [
+"character-creation/character-creation-dh1#Fate Points"
+],
 "dh1 p2 Scholar Advances on page 47 should include the Speak Language (High Go": [
 "careers/adept-dh1"
 ],
@@ -92,7 +96,9 @@
 "dh1 p3 The Fanatic Voicer on page 391 should have an Intelligence of 16.": [
 "creatures/fanatic-voicer"
 ],
-"dh1 p3 The Starting Skills and Starting Talents for each Career Path should b": [],
+"dh1 p3 The Starting Skills and Starting Talents for each Career Path should b": [
+"character-creation/character-creation-dh1#Stage Three: Determine Career Path"
+],
 "dh1 p3 ADEPT (Page 24) Starting Skills: Speak Language (Low Gothic) (Int) Lit": [
 "careers/adept-dh1"
 ],
@@ -117,9 +123,12 @@
 "dh1 p4 TECH-PRIEST (Page 27) Starting Skills: Speak Language (Low Gothic) (In": [
 "careers/tech-priest-dh1"
 ],
-"dh1 p4 The paragraph about Starting Experience on page 29 should be expanded ": [],
+"dh1 p4 The paragraph about Starting Experience on page 29 should be expanded ": [
+"character-creation/character-creation-dh1#Starting Experience"
+],
 "dh1 p4 Under the Arbitrator Characteristic Advance Scheme sample on page 41, ": [
-"careers/arbitrator-dh1"
+"careers/arbitrator-dh1",
+"character-creation/advancement-dh1#Characteristic Advances"
 ],
 "dh1 p4 ADEPT ADVANCES Archivist Advances on page 45 should include the Common": [
 "careers/adept-dh1"
@@ -760,8 +769,12 @@
 "rt p2 Tainted (page 26): The mutant option for Tainted should only allow Exp": [
 "origin-path/tainted"
 ],
-"rt p2 Table 1-3: Example Male Names (page 31): The 91-00 entry ‘Re-roll on T": [],
-"rt p2 Duplicated Skills and Talents (page 39): The following box should be a": [],
+"rt p2 Table 1-3: Example Male Names (page 31): The 91-00 entry ‘Re-roll on T": [
+"character-creation/names#Types of Names (RT)"
+],
+"rt p2 Duplicated Skills and Talents (page 39): The following box should be a": [
+"character-creation/advancement-rt#Skill and Talent Advances"
+],
 "rt p2 Arch-militant Advances (pages 45-47): The Archmilitant has the option ": [
 "careers/arch-militant-rt"
 ],
@@ -1267,7 +1280,9 @@
 "dw p2 Starting Talents (page 36): Add the Unarmed Warrior Talent to the list": [
 "careers/space-marine-advances-dw"
 ],
-"dw p2 Improvements (page 33): The sentence “An Improvement is a doubling of ": [],
+"dw p2 Improvements (page 33): The sentence “An Improvement is a doubling of ": [
+"character-creation/demeanours-dw#Improvements"
+],
 "dw p2 Space Wolves Characters (page 49): “Bonus Talent” should instead read ": [
 "alternate-ranks/space-wolves-chapter-advances-dw"
 ],
@@ -1654,12 +1669,16 @@
 "bc p2 Game Dice (page 34): Add the following sentence at the end of the “Gam": [
 "rules/tests#The Core Mechanic (BC)"
 ],
-"bc p2 Stage 5: Spend Experience Points (page 47): Replace the first sentence": [],
+"bc p2 Stage 5: Spend Experience Points (page 47): Replace the first sentence": [
+"character-creation/character-creation-bc#Creating a Heretic"
+],
 "bc p2 Chaos Space Marine Starting Abilities (page 48): The Starting Equipmen": [
-"archetypes/archetypes"
+"archetypes/archetypes",
+"character-creation/character-creation-bc#Chaos Space Marine Starting Abilities"
 ],
 "bc p2 Generating Characteristics (page 52): The last paragraph of this secti": [
-"rules/infamy#Gaining Infamy (BC)"
+"rules/infamy#Gaining Infamy (BC)",
+"character-creation/character-creation-bc#Generating Characteristics"
 ],
 "bc p2 Chosen: Starting Skills, Talents, and Gear (page 56): The Starting Tal": [
 "archetypes/chosen-bc"
@@ -1679,9 +1698,12 @@
 "bc p2 Psyker: Starting Skills, Talents, and Gear (page 69): The Starting Gea": [
 "archetypes/psyker-bc"
 ],
-"bc p2 Table 2–5: Advances by Alignment (page 76): Remove the Nurgle Talent “": [],
+"bc p2 Table 2–5: Advances by Alignment (page 76): Remove the Nurgle Talent “": [
+"character-creation/advancement-bc#The Five Alignments"
+],
 "bc p2 Mark of Khorne (page 82): Under the Benefits subsection, replace the f": [
-"corruption-and-mutation/gifts-of-the-gods"
+"corruption-and-mutation/gifts-of-the-gods",
+"character-creation/advancement-bc#Mark of Khorne"
 ],
 "bc p2 Table 3–2: Skill List (page 93): The Skill “Slight of Hand” should rea": [
 "skills/sleight-of-hand-skill"
@@ -1803,11 +1825,15 @@
 "gear/cybernetics#Mechanicus Assimilation"
 ],
 "bc p5 Question: There are several Adversaries in the Core Rulebook that do n": [],
-"bc p5 Question: The Character background “Wealth” allows for an additional a": [],
+"bc p5 Question: The Character background “Wealth” allows for an additional a": [
+"character-creation/character-creation-bc#Failings"
+],
 "bc p5 Question: If the Good Craftsmanship laspistol is fired on Overload mod": [
 "weapons/laspistol"
 ],
-"bc p5 Question: Can a player’s starting Infamy be modified though the “Perfe": [],
+"bc p5 Question: Can a player’s starting Infamy be modified though the “Perfe": [
+"character-creation/character-creation-bc#Motivations"
+],
 "bc p5 Question: Terminator Armour gives the wearer a –20 to Agility when wor": [
 "armour/astartes-terminator-armour"
 ],
@@ -1823,7 +1849,9 @@
 "bc p5 Question: If a player has a modifier to a Base Characteristic, does he": [
 "rules/tests#Characteristic Tests (BC)"
 ],
-"bc p5 Question: If a Heretic gains a Talent from a cybernetic does that tale": [],
+"bc p5 Question: If a Heretic gains a Talent from a cybernetic does that tale": [
+"character-creation/advancement-bc#Checking Alignment"
+],
 "bc p5 Question: There is an Example right after the Push entry on page 207 t": [
 "psychic-rules/using-psychic-powers"
 ],
@@ -1992,7 +2020,8 @@
 "elite-advances/untouchable-dh2"
 ],
 "dh2 p2 Table 2–5: Skill Aptitudes (Page 81): Replace the Aptitude 2 for the C": [
-"skills/common-lore-skill"
+"skills/common-lore-skill",
+"character-creation/advancement-dh2#Skill Advances"
 ],
 "dh2 p2 Linguistics (page 106): Replace the second sentence with “Specialities": [
 "skills/linguistics-skill"
@@ -2232,7 +2261,9 @@
 "dh2 p8 Question: Does the Standard Attack made as part of Move and Shoot coun": [
 "roles/desperado-dh2"
 ],
-"dh2 p8 Question: When an Acolyte is gaining aptitudes as part of character cr": [],
+"dh2 p8 Question: When an Acolyte is gaining aptitudes as part of character cr": [
+"character-creation/advancement-dh2#Aptitudes"
+],
 "dh2 p8 Question: Could the Inquisitor talents Jack of All Trades and Master o": [
 "talents/jack-of-all-trades",
 "talents/master-of-all-trades"

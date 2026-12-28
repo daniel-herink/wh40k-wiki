@@ -34,6 +34,8 @@ Starting Talents (page 36): Add the Unarmed Warrior Talent to the list of Space 
 
 Improvements (page 33): The sentence “An Improvement is a doubling of any applicable bonus (gaining a +20 bonus to a Test instead of a +10, removing 2d5 Damage instead of 1d5, and so forth)” should instead read “An Improvement is a doubling of any applicable bonus (gaining a +20 bonus to a Test instead of a +10, removing 2d10 Damage instead of 1d10, and so forth).”
 
+**On:** [Improvements](../character-creation/demeanours-dw.md)
+
 Space Wolves Characters (page 49): “Bonus Talent” should instead read “Bonus Talents.” Add the Counterattack Talent to the Bonus Talents section.
 
 **On:** [Space Wolves Chapter Advances (DW)](../alternate-ranks/space-wolves-chapter-advances-dw.md)

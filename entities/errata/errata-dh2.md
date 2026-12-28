@@ -37,7 +37,7 @@ Untouchable Special Rules (page 91): Replace the title of the first Prerequisite
 
 Table 2–5: Skill Aptitudes (Page 81): Replace the Aptitude 2 for the [Common Lore](../skills/common-lore-skill.md) skill with General.
 
-**On:** [Common Lore](../skills/common-lore-skill.md)
+**On:** [Common Lore](../skills/common-lore-skill.md), [Skill Advances](../character-creation/advancement-dh2.md)
 
 Linguistics (page 106): Replace the second sentence with “Specialities determine the languages a specific character knows well, such as the Low Gothic of the masses, a feral world’s regional dialect, or even a xenos tongue.”
 
@@ -550,6 +550,8 @@ Concerning the Desperado’s Move and Shoot role bonus (page 66):
 **Question:** When an Acolyte is gaining aptitudes as part of character creation, and is faced with the option of selecting one he already has as opposed to one he does not, can he deliberately pick the duplicate one in order to select a Characteristic-based Aptitude instead (page 79)?
 
 **Answer:** Yes.
+
+**On:** [Aptitudes](../character-creation/advancement-dh2.md)
 
 **Question:** Could the Inquisitor talents Jack of All Trades and Master of All Trades (page 89) allow a character who does not have the Psyker trait to gain the [Psyniscience](../skills/psyniscience-skill.md) skill, as that is not a Specialist skill?
 

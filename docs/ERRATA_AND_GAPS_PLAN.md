@@ -29,14 +29,12 @@ Decided: these stay on the errata pages only.
 
 DW: Tyranid Encounters table and Overturned Land Hauler (Extraction, Core Rulebook). BC: Commodity Stalls (Game Master's Kit). Decided: they stay on the errata pages only, as the wiki has no adventure pages.
 
-## 4. Waiting for rules that are missing (24)
+## 4. Waiting for rules that are missing (11)
 
 | Missing section | Source | Entries waiting |
 |---|---|---|
-| Character creation and advancement, all six lines: generating Characteristics, Wounds, Fate Points, starting XP, Aptitudes, buying advances, BC alignment and Motivations, names | the character creation chapters of the core rulebooks | 12 |
 | DH1 money, availability and craftsmanship | DH1 Core p. 125-128 | 3 |
 | RT availability, craftsmanship, weapon classes | RT Core p. 111-117 | 1 |
-| DW Demeanours | DW Core p. 33-34, Rites of Battle p. 19-20 | 1 |
 | DW Chapter creation | Rites of Battle p. 14-44 | 4 |
 | BC sacrificing Infamy | BC Game Master's Kit p. 29-31 | 1 |
 | DH2 Profane Objects (Foundation Stone of House Dane) | Enemies Within p. 53-57 | 1 |
@@ -60,9 +58,9 @@ Some of these sections are partly covered already, for example talents, powers a
 ## 6. Order (approved)
 
 1. Done (entities/navigators/): Navigators and warp travel (RT). Self-contained, and a playable career depends on it.
-2. Character creation and advancement, one page per game line. Clears 12 entries.
+2. Done (entities/character-creation/): character creation and advancement of all six lines, with the Demeanours of the DW Core Rulebook. Cleared 13 entries.
 3. Availability, craftsmanship and Requisition (DH1, RT, DW). Clears 4.
-4. Deathwatch Chapter creation and Demeanours. Clears 5.
+4. Deathwatch Chapter creation, and the Demeanours of Rites of Battle (p. 19-20). Clears 4.
 5. Daemon weapons, sorcery and rituals, daemonhosts and possession across DH1, BC and DH2, with sacrificing Infamy. Clears 1.
 6. DH2 Inquests, cults, relics and Explications. Clears 2.
 7. The rest of the player-facing rules in section 5, by line.

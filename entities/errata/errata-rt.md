@@ -33,9 +33,13 @@ Tainted (page 26): The mutant option for Tainted should only allow Explorers to 
 
 Table 1-3: Example Male Names (page 31): The 91-00 entry ‘Re-roll on Table 1-11: Example Female Names’ should instead refer to Table 1-4: Example Female Names. Table 1-4: Example Female Names (page 31): The 91- 00 entry ‘Re-roll on Table 1-10: Example Male Names’ should instead refer to Table 1-3: Example Male Names.
 
+**On:** [Types of Names (RT)](../character-creation/names.md)
+
 Duplicated Skills and Talents (page 39): The following box should be added to Chapter 2 between page 36 and 39:
 
 **Duplicated Skills and Talents** It is important to note that many Career Paths starting Skills and Talents are duplicated at Rank 1 of the Career’s Advances. This is an intentional duplication, and represents the training that is available to all Careers regardless of their origins. Future expansions for the Rogue Trader line may feature Alternate Career Ranks or backgrounds with different starting Skills, and therefore, this duplication serves a purpose for the overall Rogue Trader line. If a character already possesses such a Skill or Talent from Character Generation, he may not purchase it again at Rank 1.
+
+**On:** [Skill and Talent Advances](../character-creation/advancement-rt.md)
 
 Arch-militant Advances (pages 45-47): The Archmilitant has the option of starting with a Best Quality Hunting Rifle. This should be a Best Quality Long-Las.
 

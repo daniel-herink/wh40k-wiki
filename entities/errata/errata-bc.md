@@ -26,13 +26,15 @@ Game Dice (page 34): Add the following sentence at the end of the “Game Dice�
 
 Stage 5: Spend Experience Points (page 47): Replace the first sentence in this section with “Each Character in Black Crusade begins play with 500–1000 Experience Points (xp) (depending on if they are Disciples of Chaos or Chaos Space Marines) to spend during creation.”
 
+**On:** [Creating a Heretic](../character-creation/character-creation-bc.md)
+
 Chaos Space Marine Starting Abilities (page 48): The Starting Equipment paragraph should be replaced with “Legion Power Armour, Legion Bolter or Legion Bolt Pistol, Legion Combat Knife, four magazines for starting weapons.”
 
-**On:** [Archetypes (BC)](../archetypes/archetypes.md)
+**On:** [Archetypes (BC)](../archetypes/archetypes.md), [Chaos Space Marine Starting Abilities](../character-creation/character-creation-bc.md)
 
 Generating Characteristics (page 52): The last paragraph of this section should be replaced with “The only exception to this is Infamy. Instead of rolling 2d10 and adding 25 (for Humans) or 30 (for Chaos Space Marines), all characters generate Infamy by rolling 1d5 and adding 19. This can be the Characteristic players choose to re-roll. This is covered in more detail on page 304.”
 
-**On:** [Gaining Infamy (BC)](../rules/infamy.md)
+**On:** [Gaining Infamy (BC)](../rules/infamy.md), [Generating Characteristics](../character-creation/character-creation-bc.md)
 
 Chosen: Starting Skills, Talents, and Gear (page 56): The Starting Talents subsection should be replaced with “Lightning Reflexes, Rapid Reload, Disarm or Double Team, Sure Strike or Deadeye Shot.”
 
@@ -60,9 +62,11 @@ Psyker: Starting Skills, Talents, and Gear (page 69): The Starting Gear subsecti
 
 Table 2–5: Advances by Alignment (page 76): Remove the Nurgle Talent “Unnatural Vigour.” The Unaligned Advance “Slight of Hand” should read instead “Sleight of Hand.”
 
+**On:** [The Five Alignments](../character-creation/advancement-bc.md)
+
 Mark of Khorne (page 82): Under the Benefits subsection, replace the first sentence with “The character gains the Resistance (Psychic Powers) Talent, the Brutal Charge Trait (4), and Unnatural Strength (+2) if he does not already have them.”
 
-**On:** [Gifts of the Gods](../corruption-and-mutation/gifts-of-the-gods.md)
+**On:** [Gifts of the Gods](../corruption-and-mutation/gifts-of-the-gods.md), [Mark of Khorne](../character-creation/advancement-bc.md)
 
 Table 3–2: Skill List (page 93): The Skill “Slight of Hand” should read instead “Sleight of Hand.”
 
@@ -248,6 +252,8 @@ _Source: BC Errata, p. 4–4_
 
 **Answer:** It is not a roll, it is an additional acquisition.
 
+**On:** [Failings](../character-creation/character-creation-bc.md)
+
 **Question:** If the [Good Craftsmanship](../qualities/craftsmanship.md) laspistol is fired on Overload mode (see page 153), does it now count as Unreliable or does the second Reliable Trait from Good Craftsmanship (see page 147) cancel this out?
 
 **Answer:** No, the [Reliable](../qualities/reliable-quality.md) Quality doesn’t stack.
@@ -257,6 +263,8 @@ _Source: BC Errata, p. 4–4_
 **Question:** Can a player’s starting Infamy be modified though the “Perfection” Motivation?
 
 **Answer:** No.
+
+**On:** [Motivations](../character-creation/character-creation-bc.md)
 
 **Question:** Terminator Armour gives the wearer a –20 to Agility when worn. It is entirely possible that this might bring a character to 0 or less Agility. This, according to page 256, renders the character Paralysed and unable to act though. Is this correct?
 
@@ -291,6 +299,8 @@ _Source: BC Errata, p. 4–4_
 **Question:** If a Heretic gains a Talent from a cybernetic does that talent count as an advance for the purpose of checking alignment? For example, if a Heretic has five Slaanesh advances but obtains Skeletal Petrification, will the newly acquired Iron Jaw and Bulging Biceps talents count against aligning with Slaanesh?
 
 **Answer:** No, those don’t count. Generally, you can assume that only ones you purchase will count, not ones that come with augmentations like this.
+
+**On:** [Checking Alignment](../character-creation/advancement-bc.md)
 
 **Question:** There is an Example right after the Push entry on page 207 that states the character in question’s Focus Power Tests succeed against a difficulty modified by his Psy Rating (6) times 5. Where does the factor come in?
 

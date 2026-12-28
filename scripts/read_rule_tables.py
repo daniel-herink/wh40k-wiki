@@ -194,6 +194,15 @@ BY_HAND = {
     "dh1-core-rulebook 7-30": {"cols": [55, 170], "nhead": 1},
     "dh1-core-rulebook 7-31": {"cols": [55, 98, 160, 225], "head": ["Total", "Carry†", "Lift‡", "Push¥"], "nhead": 1, "stop": "†"},
     "rt-corerulebook 9-7": {"cols": [343, 535], "nhead": 1, "anchor": 1},
+    "dh1-core-rulebook 1-18": {"cols": [90, 118], "head": ["Roll", "Result"], "nhead": 1},
+    "bc-core-rulebook 2-8": {"cols": [95, 160, 224, 278], "head": ["Skill", "Characteristic", "Affiliation", "Page"], "nhead": 1},
+    "dh2-core-rulebook 2-5": {"cols": [62, 134, 196, 257], "nhead": 1}, "dh2-core-rulebook 2-9": {"cols": [64, 127, 228], "head": ["D100 Roll", "Prophecy", "Effect"], "nhead": 1},
+    "dh1-core-rulebook 1-3": {"cols": [54, 165, 250, 325, 385, 450], "head": ["Characteristic", "Base", "Feral", "Hive", "Imperial", "Void Born"], "nhead": 2},
+    "dh1-core-rulebook 1-4": {"cols": [88, 235, 320, 398, 490], "head": ["Career Path", "Feral World", "Hive World", "Imperial World", "Void Born"], "nhead": 2},
+    "dh1-core-rulebook 1-10": {"cols": [88, 135, 200, 268, 345, 410, 484], "head": ["Roll", "Description", "Male", "Female", "Description", "Male", "Female"], "nhead": 2},
+    "dh1-core-rulebook 1-11": {"cols": [86, 130, 230, 333, 440], "head": ["Roll", "Feral World", "Hive World", "Imperial World", "Void Born"], "nhead": 1},
+    "dh1-core-rulebook 1-12": {"cols": [55, 100, 160, 218, 320, 393, 448], "head": ["Roll", "Skin", "Hair", "Eyes", "Skin", "Hair", "Eyes"], "nhead": 2},
+    "dh1-core-rulebook 1-13": {"cols": [52, 98, 215, 314, 420], "head": ["Roll", "Feral World", "Hive World", "Imperial World", "Void Born"], "nhead": 1},
     "rt-stars-of-inequity 1-2": {"cols": [57, 106], "head": ["1d10 Roll", "Star Type"], "nhead": 1},
     "rt-stars-of-inequity 1-4": {"cols": [57, 106], "head": ["1d100 Roll", "Station Type"], "nhead": 1},
     "rt-stars-of-inequity 2-1": {"cols": [339, 385], "head": ["1d10 Roll", "Encounter"], "nhead": 1},
@@ -338,8 +347,8 @@ def grid(segs, nhead, cols, anchor=0):
     return [clean(h) for h in head], best[1], round(best[0] / len(anchors), 1)
 
 
-PAGES = {"dh1-core-rulebook": [(29, 29), (126, 126), (183, 217)], "rt-corerulebook": [(112, 114), (198, 199), (215, 225), (231, 285)], "rt-battlefleetkoronus": [(9, 20), (78, 79), (116, 116), (126, 126), (140, 140)], "rt-stars-of-inequity": [(9, 93), (101, 118), (121, 123)], "bc-core-rulebook": [(36, 45), (234, 259), (276, 278), (305, 310), (349, 351)],
-         "ow-core-rulebook": [(30, 40), (162, 164), (241, 272)], "dh2-core-rulebook": [(21, 27), (141, 143), (216, 250), (265, 295)]}
+PAGES = {"dh1-core-rulebook": [(24, 25), (29, 38), (126, 126), (183, 217)], "rt-corerulebook": [(32, 34), (38, 39), (112, 114), (198, 199), (215, 225), (231, 285)], "rt-battlefleetkoronus": [(9, 20), (78, 79), (116, 116), (126, 126), (140, 140)], "rt-stars-of-inequity": [(9, 93), (101, 118), (121, 123)], "bc-core-rulebook": [(36, 45), (72, 79), (234, 259), (276, 278), (305, 310), (349, 351)],
+         "ow-core-rulebook": [(30, 40), (101, 109), (162, 164), (241, 272)], "dh2-core-rulebook": [(21, 27), (32, 32), (81, 86), (141, 143), (216, 250), (265, 295)]}
 
 STARTS = {"rt-stars-of-inequity 1-8": [["No Features", "Large Asteroid", "Lesser Moon", "Moon"], ["No Features", "Planetary Rings (Debris)", "Planetary Rings (Dust)", "Lesser Moon", "Moon"]],
           "rt-stars-of-inequity 1-12": [["Inhospitable", "Trapped Water", "Liquid Water", "Limited Ecosystem", "Verdant"]]}
@@ -352,6 +361,7 @@ HEADS = {
     "rt-stars-of-inequity 3-5": ["1d100 Roll", "Result"], "rt-stars-of-inequity 3-6": ["1d100 Roll", "Result"], "rt-stars-of-inequity 3-7": ["1d5 Roll", "Infrastructure"], "rt-stars-of-inequity 3-11": ["1d100 Roll", "Mishap", "Achievement Points Lost"],
     "rt-stars-of-inequity 3-4": ["Highest of Leader’s Int, Per, or Fel Bonus", "Colony Profit Factor Value Modifier"], "rt-corerulebook 9-10": ["Characteristic", "Effect"], "bc-core-rulebook 9-12": ["Infamy Score", "Example"], "dh2-core-rulebook 7-25": ["Condition", "Modifier"],
     "dh2-core-rulebook 8-12": ["ISP Total", "Degree of Madness", "Trauma Modifier", "Disorder"], "dh2-core-rulebook 8-13": ["Roll", "Result"],
+    "dh1-core-rulebook 1-9": ["Career", "Throne Gelt"], "dh1-core-rulebook 1-19": ["Roll", "Primitive", "Low", "High", "Archaic", "Informal"], "rt-corerulebook 1-5": ["Roll", "Profit Factor", "Ship Points", "Example"],
     "ow-core-rulebook 1-7": ["Sum of SB and TB", "Max Carrying Weight", "Max Lifting Weight", "Max Pushing Weight"], "ow-core-rulebook 6-2": ["Availability", "Company or Less", "Single Regiment", "Multiple Regiments"],
 }
 PARTS = {"Action": 3, "Amount": 3, "Craftsmanship": 3, "Time Spent in Front": 2, "Front Active": 2, "War Conditions": 2}      # first cell of a header inside a table
@@ -376,9 +386,30 @@ def finish(key, v):
     if key == "rt-stars-of-inequity 1-19":                   # long names that run into the second column
         rows = [[*r[0].rsplit(" ", 1)] if not r[1] else r for r in rows]
     head = HEADS.get(key, head)
+    if key == "dh1-core-rulebook 1-19":                      # an empty column between the first two names
+        rows = [[r[0], *[c for c in r[1:] if c]] for r in rows]
+    if key == "dh2-core-rulebook 2-5":                       # the daggers stand on lines of their own, above their row
+        whole, dagger = [], ""
+        for r in rows:
+            if r[0] == "†" and not any(r[1:]):
+                dagger = "†"
+            else:
+                whole.append([r[0] + dagger, *r[1:]])
+                dagger = ""
+        rows = whole
+    if key == "bc-core-rulebook 2-8":
+        rows = [[*re.match(r"(.+ Lore) (Intelligence)$", r[0]).groups(), *r[2:]] if not r[1] and r[2] else r for r in rows]
+    if key == "dh1-core-rulebook 1-16":                      # the name stands a little higher than the rest of its line
+        i = next(i for i, r in enumerate(rows) if r[1].endswith(" Shrine World:"))
+        rows[i][1], rows[i + 1][1] = rows[i][1].removesuffix(" Shrine World:"), "Shrine World: " + rows[i + 1][1]
+    if key == "rt-corerulebook 1-5":
+        v["title"] = "Starting Profit Factor and Ship Points"
+    if "Names" in v["title"]:                                # "Re-roll on Table ..." across all columns
+        rows = [[r[0], " ".join(c for c in r[1:] if c), *[""] * (len(r) - 2)] if sum(map(bool, r)) < 3 else r for r in rows]
+    rows = [[*r[0].split(" ", 1), *r[2:]] if key == "ow-core-rulebook 3-21" and not r[1] else r for r in rows]
     if head[0].endswith((" AB", " AGB")):
         head = [head[0].split()[-1], *head[1:]]
-    head = [h.capitalize() if h.isupper() and len(h) > 3 else h for h in head]
+    head = [(h.title() if key.startswith("dh2-core-rulebook 2-") else h.capitalize()) if h.isupper() and len(h) > 3 else h for h in head]
     if key == "dh1-core-rulebook 1-6":
         rows = [[a, b + c] for a, b, c in rows]
     if head[:2] == ["Difficulty", "Skill Modifier"]:
@@ -406,6 +437,16 @@ def finish(key, v):
             raise SystemExit(f"{key}: the empty cell is filled now: {rows[i]}")
         rows[i][1] = rows[i][1].replace(" 1d5–1 (Minimum 1) ", " ")
         rows[i][2] = "1d5–1 (Minimum 1)"                     # stands a line too high for its row; read from the page image
+    if key in ("dh1-core-rulebook 1-10", "dh1-core-rulebook 1-12"):      # two worlds side by side, two below each other
+        rows = [[re.sub(r" ?—(?:Imperial World|Void Born)—", "", c) for c in r] for r in rows]      # the lower captions end up in the row above
+        rows = [r for r in rows if any(r)]
+        i = next(i for i, r in enumerate(rows) if r[0] == "Roll")
+        if i != 5 or len(rows) != 11 or not all(all(r) for r in rows):
+            raise SystemExit(f"{key}: {rows}")
+        v.update(head=head[:4], notes=[], parts=[[w, head[:4], [[r[0], *r[a:a + 3]] for r in rs]] for w, rs, a in (
+            ("Feral World", rows[:i], 1), ("Hive World", rows[:i], 4), ("Imperial World", rows[i + 1:], 1), ("Void Born", rows[i + 1:], 4))])
+        v["rows"] = [r for p in v["parts"] for r in p[2]]
+        return v
     parts, sub = [[first, head, []]], ""
     for n, r in enumerate(rows):
         if first and n + 1 < len(rows) and re.fullmatch(r"1d100? Roll", rows[n + 1][0]):
@@ -432,6 +473,21 @@ def finish(key, v):
     return v
 
 
+def by_alignment(segs):
+    """Black Crusade, Advances by Alignment: five blocks with lists of unequal length in five columns; blocks and columns by position."""
+    names = [("Khorne", 185), ("Nurgle", 290), ("Slaanesh", 400), ("Tzeentch", 517), ("Unaligned", 999)]
+    cells = {n: [[], [], [], [], []] for n, _ in names}
+    for y, sg in segs[1:]:
+        for a, _, t, *_ in sg:
+            n = next(n for n, z in names if y < z)
+            cells[n][sum(a >= x for x in (140, 205, 280, 378, 482)) - 1 if a >= 140 else 0].append(t) if a >= 140 else cells.setdefault("", []).append(t)
+    cells = {n: [[clean(t) for t in xs] for xs in c] if n else c for n, c in cells.items()}
+    if cells.pop("") != [n for n, _ in names]:
+        raise SystemExit("bc-core-rulebook 2-5: alignments not found")
+    rows = [[n, ", ".join(c[0]), ", ".join(c[1]), ", ".join(c[2] + c[3] + c[4]).replace("Blasphemous, Incantation", "Blasphemous Incantation")] for n, c in cells.items()]
+    return ["Alignment", "Characteristic", "Skills", "Talents"], rows
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--manifest", type=Path, required=True)
@@ -449,14 +505,22 @@ def main():
             pg = d[p - 1]
             caps, lines, spans = captions(pg, CAPTION_FONT.get(b)), page_lines(pg), fonts(pg)
             for num, title, x, y in caps:
+                if re.match(r"[a-z]", title) or re.search(r"\.$| lists | will ", title):       # a sentence that starts with the name of a table
+                    continue
                 x0, x1, y1, framed = region(pg, x, y, caps)
                 segs = segments(lines, x0, x1, y + 5, y1, 7)
+                if f"{b} {num}" == "bc-core-rulebook 2-5":
+                    head, rows = by_alignment(segs)
+                    out[f"{b} {num}"] = finish(f"{b} {num}", {"page": p, "title": title, "head": head, "rows": rows, "cost": 0})
+                    continue
                 if not framed or len(segs) < 3:
                     continue
                 h = BY_HAND.get(f"{b} {num}", {})
                 stop = next((i for i, (_, sg) in enumerate(segs) if h.get("stop") and sg[0][2].startswith(h["stop"])), len(segs))
                 segs, n = segs[:stop], h.get("nhead") or head_lines(segs, spans, x0, x1)
                 cols = h.get("cols") or columns(segs[n:])
+                if f"{b} {num}" == "dh1-core-rulebook 1-18":  # the roll runs into the result
+                    segs = [(sy, [[s[0], s[0] + 24, m[1]], [122, s[1], m[2]]] if len(sg) == 1 and (m := re.match(r"(\d\d–\d\d) (.+)", (s := sg[0])[2])) else sg) for sy, sg in segs]
                 if not cols:
                     continue
                 head, rows, cost = grid(segs, n, cols, h.get("anchor", 0))
@@ -468,6 +532,11 @@ def main():
                 fixed = [ROWS.get((key, r[0]), r) for r in rows]
                 check_words(key, [r for r in fixed if r and r not in rows], pg)
                 rows = [[c.replace("The armi is", "The arm is") for c in r] for r in fixed if r]
+                if re.search(r"\(Cont", title):                # the second page of a table
+                    first, more = out[key], finish(key, {"title": title, "head": head, "rows": rows})
+                    first["parts"][-1][2].extend(more["rows"])
+                    first["rows"] = [r for q in first["parts"] for r in q[2]]
+                    continue
                 out[key] = {"page": p, "title": title, "head": head, "rows": rows, "cost": cost}
                 finish(key, out[key])
     args.out.write_text(json.dumps(out, ensure_ascii=False, indent=1) + "\n")
