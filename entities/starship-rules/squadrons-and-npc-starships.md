@@ -14,6 +14,7 @@ sources:
   - "rt/rt-battlefleetkoronus p117"
   - "rt/rt-battlefleetkoronus p118"
   - "rt/rt-battlefleetkoronus p119"
+  - "rt/rt-battlefleetkoronus p75"
   - "rt/rt-errata-v-1-4-hq p10"
 ---
 
@@ -187,3 +188,9 @@ Consequently, it is never too much of a stretch to include some manner of celest
 Space combat contains factors beyond the hulls and weapons of the combatants. Crew skill can often mean the difference between victory and defeat, granting additional reliable actions and greater chances of success. This is a valid consideration for the players, as a skilled crew can supplement the Explorers’ abilities and make them more effective in general, but for NPC vessels, this is a crucial consideration, as Crew Quality is the main factor that influences how effectively a starship can be used. Skilled NPC crews gain more from Extended Actions or Orders, hit more frequently, board more effectively, and manoeuvre more deftly. A small number of raiders with Veteran (50) Crews will be more effective at attacking and eluding their enemies than a larger number of raiders with Competent (30) Crew. Additional Components, such as the Munitorium or Teleportarium either improve the effectiveness of standard methods, or allow for new tactics, while unconventional strategies such as boarding and ramming grant additional methods of harming foes at extreme close range. Particularly in the case of enemies like the Orks, boarding actions and ramming are effective tactics which are difficult to defend against.
 
 _Source: RT Battlefleet Koronus, p. 113–119_
+
+#### Xenos Starship Components
+
+Many NPC starships have a great deal of strange and exotic-sounding Components, often without an in-depth description as to what they do. For the most part, this should not matter for the Explorers—most of these Components cannot be salvaged or retrofitted and placed on their own starship. In addition, each Essential Component still falls into one of the categories listed on page 192 of the Rogue Trader core rulebook—except in some cases where a particular xenos race may not have need for a particular class of Component (the Eldar are a good example; their ships travel through the Webway and thus have no need of Warp Drives or a Gellar Field equivalent). In addition, many xenos Components do not have listed Space or Power requirements, as GMs are not required to construct these ships, and most xenos Components are unsalvageable or unusable (due to their alien nature) by Explorers.
+
+_Source: RT Battlefleet Koronus, p. 75_

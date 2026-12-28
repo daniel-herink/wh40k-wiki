@@ -10,6 +10,8 @@ sources:
   - "rt/rt-corerulebook"
   - "rt/rt-intothestorm"
   - "rt/rt-battlefleetkoronus"
+  - "rt/rt-lure-of-the-expanse"
+  - "rt/rt-thegamemasterskit-sourcebook"
 ---
 
 # Starship Rules
@@ -24,3 +26,13 @@ sources:
 | [Crew Population and Morale](crew-population-and-morale.md) | losses, mutiny, recruiting, life aboard, teleportariums |
 | [Space Travel and Repairs](space-travel-and-repairs.md) | stellar phenomena, long voyages, Extended Repairs |
 | [Squadrons and NPC Starships](squadrons-and-npc-starships.md) | squadrons, orders, simpler damage, setting up battles |
+| [Ork Starships](ork-starships.md) | Components, weapons, random upgrades, special rules, klans |
+| [Eldar Starships](eldar-starships.md) | wraithbone ships, holofields, webway, weapons, special rules |
+| [Stryxis Starships](stryxis-starships.md) | Components, weapons, special rules |
+| [Rak’Gol Starships](rakgol-starships.md) | Components, weapons, special rules |
+| [Chaos Starships](chaos-starships.md) | reavers in the Expanse, Karrad Vall, the Saynay Clan |
+| [Yu’vath Starships](yuvath-starships.md) | gravity sails, energy-arc, rupture cannon |
+
+## Fan-made
+
+- [Fan-made starship rules](fan-made-starship-rules.md)

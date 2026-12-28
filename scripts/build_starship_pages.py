@@ -1,4 +1,4 @@
-"""build_starship_pages.py -- Rogue Trader starships. Layout approved by the user 2026-12-27, see docs/STARSHIPS_LAYOUT.md.
+"""build_starship_pages.py -- Rogue Trader starships. Layout approved by the user 2026-12-27, see docs/PLAN.md.
 
 entities/starship-components/: one page per type of Component and an index; read by starship_components.py.
 entities/starship-hulls/: one page per hull and an index; read by starship_hulls.py. Fan-made hulls are marked and never share a table with official numbers.
