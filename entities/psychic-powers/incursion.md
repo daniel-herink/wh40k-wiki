@@ -3,7 +3,7 @@ title: "Incursion"
 slug: incursion
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-28
 lines: [dh2]
 tags: [psychic-power, malefic-daemonology, line-dh2]
 sources:
@@ -30,6 +30,6 @@ Discipline: [Malefic Daemonology](../psychic-disciplines/malefic-daemonology.md)
 
 Not content with merely summoning Daemons forth into reality, the psyker bends his unnatural powers toward the cowing of these unholy entities. Channelling the stuff of the Warp from which they are made, the psyker binds Daemons to his will.
 
-As long as this power remains in effect, the psyker gains a bonus to his Daemonic Mastery tests (see page 59) of +10 x psy rating.
+As long as this power remains in effect, the psyker gains a bonus to his [Daemonic Mastery tests](../dark-arts/chaos-rituals.md) (see page 59) of +10 x psy rating.
 
 _Source: DH2 Enemies Beyond, p. 58_

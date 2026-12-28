@@ -3,7 +3,7 @@ title: "Midnight"
 slug: midnight
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-28
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -25,6 +25,12 @@ The weapon called Midnight has had many other names in the time since its forgin
 
 _Source: DH1 The Radical's Handbook, p. 182_
 
+## Special rules
+
+Midnight contains a Greater Daemonic Entity (WP 68), with Void Chill, Dark Fire, Warp Touched, and Light Eater (see below) attributes. Light Eater: The daemon weapon devours light, causing the area within 10m to be subject to Darkness (see page 198 of the Dark Heresy Rulebook) that is not cancelled by Dark Vision, photovisors, or any other means of seeing in the dark. The bearer of the daemon weapon is immune to the effects of the darkness it causes and also gains the Dark Vision Trait whilst wielding it.
+
+_Source: DH1 The Radical's Handbook, p. 182_
+
 ## Table notes
 
-- † All daemon weapons have the The Beast Within, Lethality and Uncanny Resilience attributes in addition to (DH1 The Radical's Handbook, p. 183)
+- † All [daemon weapons](../dark-arts/daemon-weapons.md) have the The Beast Within, Lethality and Uncanny Resilience attributes in addition to (DH1 The Radical's Handbook, p. 183)

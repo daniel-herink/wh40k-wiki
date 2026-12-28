@@ -3,7 +3,7 @@ title: "The Daemonhost Suvfaeras"
 slug: the-daemonhost-suvfaeras
 type: npc
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-28
 lines: [dh2]
 tags: [npc, daemons-unaligned, line-dh2]
 sources:
@@ -62,7 +62,7 @@ _Source: DH2 Core Rulebook, p. 438_
 
 ## Description
 
-Like all Daemonhosts, Suvfaeras is a foul and unholy thing, the very existence of which defies nature. Suvfaeras is unique in that, added to the silver chains and occult brands that bind its host body, charms and talismans of xenos origin adorn its blasphemous form. It is impossible to say if these objects were intended for such use or the heretics that bound Suvfaeras repurposed them.
+Like all [Daemonhosts](../dark-arts/daemonhosts.md), Suvfaeras is a foul and unholy thing, the very existence of which defies nature. Suvfaeras is unique in that, added to the silver chains and occult brands that bind its host body, charms and talismans of xenos origin adorn its blasphemous form. It is impossible to say if these objects were intended for such use or the heretics that bound Suvfaeras repurposed them.
 
 While a Daemon may on rare occasion deign to inhabit the flesh of a moral indefinitely, such a state is akin to imprisonment for most denizens of the Warp. Indeed, Suvfaeras was unwittingly created in its current form by parties unknown who clearly possessed powerful and damnable knowledge. Upon escaping its stasis prison, Suvfaeras is initially weakened, perhaps an after-effect of the psychic choir that kept him subdued. Ever spiteful and bloodthirsty, its first act was to slaughter its wardens. Now, it prowls the undertunnels, slowly regaining its strength and plotting against its captors. Even if this body is destroyed, the Daemon remembers every slight, and surely will return to revisit its vengeance.
 

@@ -3,7 +3,7 @@ title: "Advancement (DH1)"
 slug: advancement-dh1
 type: rules
 created: 2026-12-27
-updated: 2026-12-27
+updated: 2026-12-28
 lines: [dh1]
 tags: [rules, character-creation, line-dh1]
 sources:
@@ -179,7 +179,7 @@ Your GM may decide not to grant you the Elite Advance, or request a higher Exper
 
 Sometimes your GM will offer you an opportunity to take an Elite Advance as part of the reward for completing an adventure. For example, you may have encountered a powerful psyker during your investigations. Having defeated the witch, your GM might offer you the chance to purchase Forbidden Lore (Warp). Sometimes these Elite Advances will come with additional side effects, such as Corruption or Insanity points. Think carefully before taking up such an offer!
 
-Occasionally, you can gain Elite Advances as the consequence of specific acts, such as making a pact with Daemonic forces. See Chapter VIII: The Game Master for more information on Elite Advances and Dark Pacts.
+Occasionally, you can gain Elite Advances as the consequence of specific acts, such as making a pact with Daemonic forces. See Chapter VIII: The Game Master for more information on Elite Advances and [Dark Pacts](../dark-arts/dark-pacts.md).
 
 ### Creating Your Own Career Paths
 

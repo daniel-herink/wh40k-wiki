@@ -3,7 +3,7 @@ title: "Daemon Vessel (DH1)"
 slug: daemon-vessel-dh1
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-27
+updated: 2026-12-28
 lines: [dh1]
 tags: [elite-advance, line-dh1]
 sources:
@@ -40,7 +40,7 @@ A character with the Daemon Vessel Elite Advance gains Daemonic Talents using th
 
 ## Example
 
-Beam Rollings was critically wounded by a daemon weapon wielded by a False Prophet of the Pilgrims of Hayte, but heroically managed to disarm the cult leader and in the process grasped the weapon. As a consequence of this Beam gained six Corruption Points. After discussion with his GM, Beam’s controlling player decides that a fragment of the daemon within the weapon was left in Beam and is slowly manifesting its nature and will through Beam. With the GM’s blessing Beam acquires the Daemon Vessel Elite Advance and so gains the Daemonic Essence Trait. Beam already had 35 Corruption Points at the time he gained the Daemon Vessel Elite Advance but does not gain an additional Daemonic Talent for having crossed the 31 Corruption Points mark in the past. Beam will gain additional Daemonic Talents when he crosses the point of having 61 and 91 Corruption Points. Should he survive that long…
+Beam Rollings was critically wounded by a [daemon weapon](../dark-arts/daemon-weapons.md) wielded by a False Prophet of the Pilgrims of Hayte, but heroically managed to disarm the cult leader and in the process grasped the weapon. As a consequence of this Beam gained six Corruption Points. After discussion with his GM, Beam’s controlling player decides that a fragment of the daemon within the weapon was left in Beam and is slowly manifesting its nature and will through Beam. With the GM’s blessing Beam acquires the Daemon Vessel Elite Advance and so gains the Daemonic Essence Trait. Beam already had 35 Corruption Points at the time he gained the Daemon Vessel Elite Advance but does not gain an additional Daemonic Talent for having crossed the 31 Corruption Points mark in the past. Beam will gain additional Daemonic Talents when he crosses the point of having 61 and 91 Corruption Points. Should he survive that long…
 
 ## The daemon masked
 
@@ -48,7 +48,7 @@ Once a character is a vessel, the daemonic entity within is very careful to mask
 
 ## The jealousy of daemons
 
-Daemons jealously guard any foothold that they have gained in the flesh and mind of a mortal. Once a character has taken the Daemon Vessel Elite Advance, he is immune to possession by any other warp entity and may not make Dark Pacts from this moment on.
+Daemons jealously guard any foothold that they have gained in the flesh and mind of a mortal. Once a character has taken the Daemon Vessel Elite Advance, he is immune to possession by any other warp entity and may not make [Dark Pacts](../dark-arts/dark-pacts.md) from this moment on.
 
 ## Example
 
@@ -62,7 +62,7 @@ As the power of the daemon within manifests, so the corruption of the vessel cha
 
 ## The daemon unbound
 
-When a Daemon Vessel character reaches 100 Corruption points, the daemon that has been gestating within will be born into reality. The daemon no longer needs the skin and flesh of the character, and so the physical form is consumed as a vile entity is unleashed in all its dark glory. This true manifestation of the daemon can be represented by an unbound daemonhost (see pages 355 to 357 of the Dark Heresy rulebook). The character is removed from play, but hopefully not before an exit that none of the players will ever forget.
+When a Daemon Vessel character reaches 100 Corruption points, the daemon that has been gestating within will be born into reality. The daemon no longer needs the skin and flesh of the character, and so the physical form is consumed as a vile entity is unleashed in all its dark glory. This true manifestation of the daemon can be represented by an unbound [daemonhost](../dark-arts/daemonhosts.md) (see pages 355 to 357 of the Dark Heresy rulebook). The character is removed from play, but hopefully not before an exit that none of the players will ever forget.
 
 ## Example
 

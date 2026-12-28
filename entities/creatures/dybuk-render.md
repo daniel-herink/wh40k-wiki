@@ -3,7 +3,7 @@ title: "Dybuk Render"
 slug: dybuk-render
 type: creature
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-28
 lines: [dh1]
 tags: [creature, daemons-unaligned, line-dh1]
 sources:
@@ -41,6 +41,6 @@ _Source: DH1 Haarlock's Legacy 3: Dead Stars, p. 66_
 
 ## Description
 
-Dybuk, or lesser daemonhosts, are created by the Pilgrims of Hayte from humans. A few include predators and animals mutilated and bound with daemonic essences. They are distorted and unnatural things, half-animal and half living nightmare, with blazing pits of unholy fire for eyes; their torn flesh rippling with glowing sigils and ward-bindings.
+Dybuk, or lesser [daemonhosts](../dark-arts/daemonhosts.md), are created by the Pilgrims of Hayte from humans. A few include predators and animals mutilated and bound with daemonic essences. They are distorted and unnatural things, half-animal and half living nightmare, with blazing pits of unholy fire for eyes; their torn flesh rippling with glowing sigils and ward-bindings.
 
 _Source: DH1 Haarlock's Legacy 3: Dead Stars, p. 66–67_

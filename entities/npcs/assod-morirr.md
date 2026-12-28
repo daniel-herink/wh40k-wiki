@@ -3,7 +3,7 @@ title: "Assod Morirr"
 slug: assod-morirr
 type: npc
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-28
 lines: [dh1]
 tags: [npc, heretics-and-cultists, line-dh1]
 sources:
@@ -39,6 +39,6 @@ sources:
 
 ### Special rules
 
-**Special:** Dark Pact. Morrir can only be wounded and killed by [Baron Havalir Saerton Ulbrexis](../npcs/baron-havalir-saerton-ulbrexis.md), or weapons (including bullets) soaked in the blood of Baron Havalir Saerton Ulbrexis.
+**Special:** [Dark Pact](../dark-arts/dark-pacts.md). Morrir can only be wounded and killed by [Baron Havalir Saerton Ulbrexis](../npcs/baron-havalir-saerton-ulbrexis.md), or weapons (including bullets) soaked in the blood of Baron Havalir Saerton Ulbrexis.
 
 _Source: DH1 Purge the Unclean, p. 131_

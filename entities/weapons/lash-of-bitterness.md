@@ -3,7 +3,7 @@ title: "Lash of Bitterness"
 slug: lash-of-bitterness
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-28
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -25,6 +25,12 @@ The Lash of Bitterness is a long whip of bones and teeth taken from humans and t
 
 _Source: DH1 The Radical's Handbook, p. 182 (described under “The Lash of Bitterness”)_
 
+## Special rules
+
+The Lash of Bitterness contains an Astral Spectre (WP 37) with the Mind Leech, Screaming, and Daemonic Presence (see below) attributes. Daemonic Presence: Living creatures with 30 metres hear a constant wailing and moaning overlaid with the grinding and gnashing of teeth. All creatures, other than the wielder of the Lash of Bitterness, take a –10 penalty to Willpower Tests.
+
+_Source: DH1 The Radical's Handbook, p. 182_
+
 ## Table notes
 
-- † All daemon weapons have the The Beast Within, Lethality and Uncanny Resilience attributes in addition to (DH1 The Radical's Handbook, p. 183)
+- † All [daemon weapons](../dark-arts/daemon-weapons.md) have the The Beast Within, Lethality and Uncanny Resilience attributes in addition to (DH1 The Radical's Handbook, p. 183)

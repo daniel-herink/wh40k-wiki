@@ -3,7 +3,7 @@ title: "Spear of Countless Eyes"
 slug: spear-of-countless-eyes
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-28
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -25,6 +25,12 @@ The Spear of Countless Eyes is a tall spear of hammered bronze whose dark wooden
 
 _Source: DH1 The Radical's Handbook, p. 184 (described under “The Spear of Countless Eyes”)_
 
+## Special rules
+
+The Spear of Countless Eyes contains a Warp Predator (WP 26) with the Hungering and Instinct of the Beast (see below) attributes. Instinct of the Beast: The wielder of The Spear of Countless Eyes gains the Heightened Senses (Sight) talent, in addition to the Dark Sight and Unnatural Senses (15m) Traits.
+
+_Source: DH1 The Radical's Handbook, p. 184_
+
 ## Table notes
 
-- † All daemon weapons have the The Beast Within, Lethality and Uncanny Resilience attributes in addition to (DH1 The Radical's Handbook, p. 183)
+- † All [daemon weapons](../dark-arts/daemon-weapons.md) have the The Beast Within, Lethality and Uncanny Resilience attributes in addition to (DH1 The Radical's Handbook, p. 183)

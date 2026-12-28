@@ -3,7 +3,7 @@ title: "Goredriver"
 slug: goredriver
 type: vehicle
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-28
 lines: [bc]
 tags: [vehicle, chaos, line-bc]
 sources:
@@ -28,7 +28,7 @@ sources:
 
 ### Special rules
 
-**Blood Scent:** The Khornate Daemons within each Goredriver are as eager as their riders to spill blood and have the Bloodlust and Blood Tracker Khorne Daemon Weapon Attributes from page 196 of the Black Crusade Core Rulebook.
+**Blood Scent:** The Khornate Daemons within each Goredriver are as eager as their riders to spill blood and have the Bloodlust and Blood Tracker Khorne [Daemon Weapon](../dark-arts/daemon-weapons.md) Attributes from page 196 of the Black Crusade Core Rulebook.
 
 ## Description
 

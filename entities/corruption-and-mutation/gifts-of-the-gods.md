@@ -3,7 +3,7 @@ title: "Gifts of the Gods"
 slug: gifts-of-the-gods
 type: rules
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-28
 lines: [bc]
 tags: [rules, corruption, line-bc]
 sources:
@@ -479,7 +479,7 @@ The Blood God turns his vast consciousness towards the character for but the bri
 
 #### Daemon Weapon (Khorne)
 
-The character is gifted with one of the most cherished blessings a servant of the Ruinous Powers can ever receive—a Daemon Weapon, imbued with the essence of a daemon of Chaos.. The character may generate a Daemon Weapon, bound with the essence of a Bloodletter, as described on page 192.
+The character is gifted with one of the most cherished blessings a servant of the Ruinous Powers can ever receive—a [Daemon Weapon](../dark-arts/daemon-weapons.md), imbued with the essence of a daemon of Chaos.. The character may generate a Daemon Weapon, bound with the essence of a Bloodletter, as described on page 192.
 
 #### Face of Khorne
 

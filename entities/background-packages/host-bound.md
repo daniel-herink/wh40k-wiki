@@ -3,7 +3,7 @@ title: "Host-Bound"
 slug: host-bound
 type: background-package
 created: 2026-12-24
-updated: 2026-12-26
+updated: 2026-12-28
 lines: [dh1]
 tags: [background-package, line-dh1]
 sources:
@@ -29,6 +29,6 @@ Dark Heresy [background package](background-packages.md), chosen at character cr
 
 ## Background
 
-The discovery of the stasis chambers aboard the Space Hulk Unbound Corruption would have led any proper Inquisitor to destroy every cryo-coffin. Unfortunately it was the cybernetically resurrected Inquisitor Herrod who stumbled upon those within the vast chamber. Unknown dark rituals had been performed on hundreds of Imperial citizens, preparing them as an army of Daemonhosts for a now dead cabal. Thus prepared, but never filled with a Daemon, the mortals were blessed with some limited defence against the warp, and slumbered undisturbed aboard the Unbound Corruption until Herrod found them. The Tyrantine Cabal now allows these poor souls to filter back into the population at large, placing them in positions to be selected as Acolytes. Most live quiet lives of faith, as any other Imperial citizen, believing that they have simply emerged from a long trip in stasis as pilgrims to a new planet. Many, however, are recruited into the Ordo Malleus to serve as tools against the Daemonic.
+The discovery of the stasis chambers aboard the Space Hulk Unbound Corruption would have led any proper Inquisitor to destroy every cryo-coffin. Unfortunately it was the cybernetically resurrected Inquisitor Herrod who stumbled upon those within the vast chamber. Unknown dark rituals had been performed on hundreds of Imperial citizens, preparing them as an army of [Daemonhosts](../dark-arts/daemonhosts.md) for a now dead cabal. Thus prepared, but never filled with a Daemon, the mortals were blessed with some limited defence against the warp, and slumbered undisturbed aboard the Unbound Corruption until Herrod found them. The Tyrantine Cabal now allows these poor souls to filter back into the population at large, placing them in positions to be selected as Acolytes. Most live quiet lives of faith, as any other Imperial citizen, believing that they have simply emerged from a long trip in stasis as pilgrims to a new planet. Many, however, are recruited into the Ordo Malleus to serve as tools against the Daemonic.
 
 _Source: DH1 Daemon Hunter, p. 45_

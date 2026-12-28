@@ -1,0 +1,2201 @@
+{
+ "dh1-disciples-of-the-dark-gods 4-2": {
+  "page": 116,
+  "title": "Summoning Ritual Modifiers",
+  "parts": [
+   [
+    "",
+    [
+     "Modifier",
+     "Condition"
+    ],
+    [
+     [
+      "+30",
+      "The summoner knows the daemon’s True Name."
+     ],
+     [
+      "+20",
+      "“The Stars are Right”—auspicious circumstances.<br>The summoner has already sworn allegiance to the daemon’s master or cause."
+     ],
+     [
+      "+10",
+      "Ritual follows the “Rule of Sympathy.”<br>The deamon has been provided with a suitable sacrifice to partake in on its arrival.<br>The summoner has an artefact connected to the deamon."
+     ],
+     [
+      "+0",
+      "The summoner knows the daemon’s allegiance and kind."
+     ],
+     [
+      "–10",
+      "The summoner knows little of what is being called up."
+     ],
+     [
+      "–30",
+      "The summoner knows nothing of what is being called up.<br>The summoner has recently summoned or commanded daemons of an opposing allegiance."
+     ]
+    ]
+   ]
+  ],
+  "notes": [
+   "Combine any of the following that apply to arrive at a net modifier with a total maximum of +30 or -30."
+  ]
+ },
+ "dh1-disciples-of-the-dark-gods 4-3": {
+  "page": 120,
+  "title": "Unholy Artefacts",
+  "parts": [
+   [
+    "",
+    [
+     "Name",
+     "Cost",
+     "Availability"
+    ],
+    [
+     [
+      "Warp Amulet",
+      "7,000",
+      "Very Rare"
+     ],
+     [
+      "Parasite Doll",
+      "1,000",
+      "Rare"
+     ],
+     [
+      "Malefic Codex, Lesser",
+      "5,000",
+      "Rare"
+     ],
+     [
+      "Malefic Codex, Greater",
+      "10,000+",
+      "Very Rare"
+     ]
+    ]
+   ]
+  ],
+  "notes": []
+ },
+ "dh1-the-radical-s-handbook 5-1": {
+  "page": 165,
+  "title": "Basic Ritual Modifiers",
+  "parts": [
+   [
+    "",
+    [
+     "Condition",
+     "Modifier"
+    ],
+    [
+     [
+      "Botched, rushed or incomplete ritual",
+      "–20/–30"
+     ],
+     [
+      "Failure to understand the true nature of what is being attempted (meddling amateur penalty!)",
+      "–30"
+     ],
+     [
+      "Strong Veil",
+      "–10"
+     ],
+     [
+      "Hallowed ground/Antagonistic individuals with Pure Faith Talent present",
+      "–10"
+     ],
+     [
+      "Within an active Geller field",
+      "–20"
+     ],
+     [
+      "Enactor is a psyker or sorcerer",
+      "+10"
+     ],
+     [
+      "Enactor is a master sorcerer",
+      "+20"
+     ],
+     [
+      "Weakened veil",
+      "+10"
+     ],
+     [
+      "Sundered veil",
+      "+20"
+     ],
+     [
+      "“The Stars are Right” or other auspicious circumstances",
+      "+10/+20"
+     ],
+     [
+      "Ritual follows the “Rule of Sympathy”",
+      "+10"
+     ]
+    ]
+   ],
+   [
+    "Additional Factors for Daemonic Summoning",
+    [
+     "Condition",
+     "Modifier"
+    ],
+    [
+     [
+      "The summoner knows the daemon’s allegiance and kind",
+      "no mod"
+     ],
+     [
+      "The summoner knows the daemon’s true name",
+      "+30"
+     ],
+     [
+      "The summoner knows little of what is being called up",
+      "–10"
+     ],
+     [
+      "The summoner knows nothing of what is being called up",
+      "–30"
+     ],
+     [
+      "The summoner has an artefact connected to the daemon",
+      "+10"
+     ],
+     [
+      "The daemon has been provided with a suitable sacrifice to partake in on its arrival",
+      "+10"
+     ],
+     [
+      "The summoner has already sworn allegiance to the daemon’s master or cause",
+      "+20"
+     ],
+     [
+      "The summoner has recently summoned or commanded daemons of an opposing allegiance",
+      "–30"
+     ]
+    ]
+   ]
+  ],
+  "notes": [
+   "Combine any of the following that apply to arrive at a net modifier with a total maximum of (+) or (–) 60."
+  ]
+ },
+ "dh1-the-radical-s-handbook 5-2": {
+  "page": 166,
+  "title": "The Contempt of the Warp",
+  "parts": [
+   [
+    "",
+    [
+     "Roll d100",
+     "Effect"
+    ],
+    [
+     [
+      "01–50",
+      "Ignored: Silence and stillness greet your efforts. You have failed."
+     ],
+     [
+      "51–80",
+      "Mocked: Howls of daemonic laughter fill the tortured air, and your worst secrets and shames are hurled at you in mockery. You gain 1d5 Insanity Points."
+     ],
+     [
+      "81–90",
+      "Struck Down: You are blasted with raw warp energies, you take Damage as if hit by a 1d10+3 (E) attack with the Warp Weapon quality. The foully seething energies scar your soul should you be wounded but survive, inflicting 1d10 Corruption Points."
+     ],
+     [
+      "91–00",
+      "Assailed: For your affront, a minor daemon is dispatched to deal with you. You must fight an Incarnate Daemon or similar (chosen by the GM) to survive your shortcomings. This daemon is not subject to Mastery."
+     ],
+     [
+      "101–120",
+      "Possessed: Chaos replays your arrogance by making you its plaything and you are possessed by an Unclean Spirit or worse. Alternatively, the GM may determine that the warp grants your wishes…in the worst ways imaginable."
+     ],
+     [
+      "121+",
+      "Devoured: Reality is sundered and you are sucked screaming into the warp or devolved into a mindless, mewling Chaos Spawn. Your character is destroyed."
+     ]
+    ]
+   ]
+  ],
+  "notes": []
+ },
+ "dh1-the-radical-s-handbook 5-3": {
+  "page": 167,
+  "title": "Demonic Familiar Characteristics",
+  "parts": [
+   [
+    "",
+    [
+     "Characteristic",
+     "Value"
+    ],
+    [
+     [
+      "Weapon Skill (WS)",
+      "10+2d10"
+     ],
+     [
+      "Ballistic Skill (BS)",
+      "10+2d10"
+     ],
+     [
+      "Strength (S)",
+      "15+2d10"
+     ],
+     [
+      "Toughness (T)",
+      "15+2d10"
+     ],
+     [
+      "Agility (Ag)",
+      "20+2d10"
+     ],
+     [
+      "Intelligence (Int)",
+      "20+2d10"
+     ],
+     [
+      "Perception (Per)",
+      "25+2d10"
+     ],
+     [
+      "Willpower (WP)",
+      "20+2d10"
+     ],
+     [
+      "Fellowship (Fel)",
+      "15+2d10"
+     ],
+     [
+      "Wounds",
+      "5+1D10"
+     ],
+     [
+      "Psy Rating",
+      "2"
+     ]
+    ]
+   ]
+  ],
+  "notes": []
+ },
+ "dh1-the-radical-s-handbook 5-5": {
+  "page": 180,
+  "title": "Daemon Weapon Attributes",
+  "parts": [
+   [
+    "",
+    [
+     "Roll",
+     "Attribute",
+     "Effect"
+    ],
+    [
+     [
+      "1–20",
+      "Sharp as Sin",
+      "Tearing Quality."
+     ],
+     [
+      "21–30",
+      "Hungering",
+      "+5 to all Critical results."
+     ],
+     [
+      "31–40",
+      "Void Chill",
+      "Inflicts 1d10 Toughness Damage with each wounding hit."
+     ],
+     [
+      "41–50",
+      "Screaming",
+      "When wielded, the user gains the Fear 1 (Disturbing) trait, causing Warp Shock."
+     ],
+     [
+      "51–60",
+      "Null",
+      "Grants the Wielder a +20 bonus to resist Psychic Attacks."
+     ],
+     [
+      "61–65",
+      "Life Bane",
+      "Toxic (inflicting 2d5 extra Damage)"
+     ],
+     [
+      "66–70",
+      "Heart Seeker",
+      "+10 to Wielder’s WS while used."
+     ],
+     [
+      "71–75",
+      "Dark Fire",
+      "Damage type becomes E and the weapon sets its targets on fire (see page 210 of Dark Heresy)."
+     ],
+     [
+      "76–80",
+      "Mind Leech",
+      "Wounded victims must Test WP or become Stunned for 1d5 Rounds."
+     ],
+     [
+      "81–85",
+      "Warp Touched",
+      "Warp Weapon Quality."
+     ],
+     [
+      "86–90",
+      "Vampiric",
+      "For each victim slain, the wielder regains 1d5 lost Wounds."
+     ],
+     [
+      "91–95",
+      "Hell Spite",
+      "The wielder gains Frenzy and Unnatural Strength (x2) while the blade is used."
+     ],
+     [
+      "96–99",
+      "Soul Thirster",
+      "Wounding hits can kill outright as per a Force Weapon (see page 187 of The Inquisitor’s Handbook) using the Bound Daemon’s WP."
+     ],
+     [
+      "00",
+      "Aetheric Render",
+      "The weapon bypasses armour, psychic defences, and fields when it strikes; all living creatures must pass a Challenging (+0) Toughness Test or die when wounded."
+     ]
+    ]
+   ]
+  ],
+  "notes": []
+ },
+ "dh1-the-radical-s-handbook 5-6": {
+  "page": 181,
+  "title": "Daemon Weapons by Strength",
+  "parts": [
+   [
+    "",
+    [
+     "Roll",
+     "Class of Entity",
+     "WP",
+     "Attributes"
+    ],
+    [
+     [
+      "1–20",
+      "Warp Predator",
+      "15+2d10",
+      "Hungering"
+     ],
+     [
+      "21–55",
+      "Daemonic Beast",
+      "20+2d10",
+      "1 Random Attribute"
+     ],
+     [
+      "56–88",
+      "Bound Daemon",
+      "20+3d10",
+      "2 Random Attribute"
+     ],
+     [
+      "89–99",
+      "Astral Spectre",
+      "30+2d10",
+      "Mind Leech and 1 Random Attribute"
+     ],
+     [
+      "00",
+      "Greater Entity",
+      "60+3d10",
+      "Create unique abilities or Warp Touched and 3 random Attributes"
+     ]
+    ]
+   ]
+  ],
+  "notes": []
+ },
+ "dh1-core-rulebook 8-9": {
+  "page": 242,
+  "title": "Signs of the Dark Gods",
+  "parts": [
+   [
+    "",
+    [
+     "",
+     "Khorne",
+     "Tzeentch",
+     "Slaanesh",
+     "Nurgle"
+    ],
+    [
+     [
+      "Colour",
+      "Red, Brass",
+      "Blue, Yellow",
+      "Purple, Gold",
+      "Green, Rust"
+     ],
+     [
+      "Number",
+      "Eight",
+      "Nine",
+      "Six",
+      "Seven"
+     ],
+     [
+      "Animal",
+      "Hound",
+      "Bird",
+      "Serpent",
+      "Fly"
+     ],
+     [
+      "Sphere",
+      "War",
+      "Change",
+      "Excess",
+      "Decay"
+     ],
+     [
+      "Symbols",
+      "Axes, Skulls, Blood",
+      "Chalice, Eye, Lightning",
+      "Symbols of Virility, Symbols of Fertility, Hermaphrodites",
+      "Maggots, Insects, Rusting Metal"
+     ],
+     [
+      "Names",
+      "Blood God, Brass Lord, Skull Lord",
+      "Changer of Ways, Great Conspirator, Architect of Fate",
+      "Despoiler, Serpent, Prince of Pleasure",
+      "Fly Lord, Great Corruptor, Lord of Pestilence"
+     ],
+     [
+      "God of Opposition",
+      "Slaanesh",
+      "Nurgle",
+      "Khorne",
+      "Tzeentch"
+     ],
+     [
+      "Emotions",
+      "Hate, Rage",
+      "Intrigue, Deceit",
+      "Desire, Avarice",
+      "Mirthful Fatalism"
+     ],
+     [
+      "Major Daemons",
+      "Bloodthirster, Bloodletter, Flesh Hound",
+      "Lord of Change, Horror, Flamer",
+      "Keeper of Secrets, Daemonette, Fiend",
+      "Great Unclean One, Plaguebearer, Nurgling"
+     ]
+    ]
+   ]
+  ],
+  "notes": []
+ },
+ "bc-core-rulebook 5-19": {
+  "page": 198,
+  "title": "Daemon Weapon Attributes",
+  "parts": [
+   [
+    "Unaligned Weapon Attributes",
+    [
+     "D100 Roll",
+     "Attribute"
+    ],
+    [
+     [
+      "01–20",
+      "Voidchill"
+     ],
+     [
+      "21–40",
+      "Vicious"
+     ],
+     [
+      "41–60",
+      "Piercing"
+     ],
+     [
+      "61–80",
+      "Wounding"
+     ],
+     [
+      "81–100",
+      "Impossibly Sharp"
+     ],
+     [
+      "101–120",
+      "Impervious"
+     ],
+     [
+      "121–140",
+      "Howling"
+     ],
+     [
+      "141+",
+      "Accursed"
+     ]
+    ]
+   ],
+   [
+    "Khorne Weapon Attributes",
+    [
+     "D100 Roll",
+     "Attribute"
+    ],
+    [
+     [
+      "01–20",
+      "Bloodlust"
+     ],
+     [
+      "21–40",
+      "Thirsting"
+     ],
+     [
+      "41–60",
+      "Blood Tracker"
+     ],
+     [
+      "61–80",
+      "Null"
+     ],
+     [
+      "81–100",
+      "Rampage"
+     ],
+     [
+      "101–120",
+      "Spiteful"
+     ],
+     [
+      "121–140",
+      "Skulltaker"
+     ],
+     [
+      "141+",
+      "Fuelled By Slaughter"
+     ]
+    ]
+   ],
+   [
+    "Slaanesh Weapon Attributes",
+    [
+     "D100 Roll",
+     "Attribute"
+    ],
+    [
+     [
+      "01–20",
+      "Envenomed"
+     ],
+     [
+      "21–40",
+      "Lashing"
+     ],
+     [
+      "41–60",
+      "Shrieking"
+     ],
+     [
+      "61–80",
+      "Swiftness"
+     ],
+     [
+      "81–100",
+      "Soporific Musk"
+     ],
+     [
+      "101–120",
+      "Glittering"
+     ],
+     [
+      "121–140",
+      "Entrancing Aura"
+     ],
+     [
+      "141+",
+      "Commanding Presence"
+     ]
+    ]
+   ],
+   [
+    "Nurgle Weapon Attributes",
+    [
+     "D100 Roll",
+     "Attribute"
+    ],
+    [
+     [
+      "01–20",
+      "Bile-quenched"
+     ],
+     [
+      "21–40",
+      "Enfeebling"
+     ],
+     [
+      "41–60",
+      "Degeneration"
+     ],
+     [
+      "61–80",
+      "Embodiment of Decay"
+     ],
+     [
+      "81–100",
+      "Plague Carrier"
+     ],
+     [
+      "101–120",
+      "Stream of Corruption"
+     ],
+     [
+      "121–140",
+      "Pestilent Stench"
+     ],
+     [
+      "141+",
+      "Herald of Decay"
+     ]
+    ]
+   ],
+   [
+    "Tzeentch Weapon Attributes",
+    [
+     "D100 Roll",
+     "Attribute"
+    ],
+    [
+     [
+      "01–20",
+      "Mutating"
+     ],
+     [
+      "21–40",
+      "Spellbound"
+     ],
+     [
+      "41–60",
+      "Mind Eater"
+     ],
+     [
+      "61–80",
+      "Warp Flame"
+     ],
+     [
+      "81–100",
+      "Illusory"
+     ],
+     [
+      "101–120",
+      "Living Magic"
+     ],
+     [
+      "121–140",
+      "Sorcerous Force"
+     ],
+     [
+      "141+",
+      "Fateweaver"
+     ]
+    ]
+   ]
+  ],
+  "notes": []
+ },
+ "bc-core-rulebook 5-20": {
+  "page": 201,
+  "title": "Difficulty and Time by Availability",
+  "parts": [
+   [
+    "",
+    [
+     "Availability",
+     "Modifier",
+     "Time Taken"
+    ],
+    [
+     [
+      "Ubiquitous",
+      "Easy (+30)",
+      "24 hours"
+     ],
+     [
+      "Abundant",
+      "Routine (+20)",
+      "2 days"
+     ],
+     [
+      "Plentiful",
+      "Ordinary (+10)",
+      "5 days"
+     ],
+     [
+      "Common",
+      "Challenging (+0)",
+      "10 days"
+     ],
+     [
+      "Average",
+      "Difficult (–10)",
+      "20 days"
+     ],
+     [
+      "Scarce",
+      "Hard (–20)",
+      "30 days"
+     ],
+     [
+      "Rare",
+      "Very Hard (–30)",
+      "60 days"
+     ],
+     [
+      "Very Rare",
+      "Arduous (–40)",
+      "90 days"
+     ],
+     [
+      "Extremely Rare",
+      "Punishing (–50)",
+      "6 months"
+     ],
+     [
+      "Near Unique",
+      "Hellish (–60)",
+      "1 year"
+     ],
+     [
+      "Unique",
+      "Hellish (–60), reroll successful tests",
+      "2 years"
+     ]
+    ]
+   ],
+   [
+    "",
+    [
+     "Craftsmanship",
+     "Modifier",
+     "Time Taken"
+    ],
+    [
+     [
+      "Poor",
+      "+10",
+      "x1/2"
+     ],
+     [
+      "Common",
+      "+0",
+      "–"
+     ],
+     [
+      "Good",
+      "–10",
+      "x2"
+     ],
+     [
+      "Best",
+      "–30",
+      "x3"
+     ]
+    ]
+   ]
+  ],
+  "notes": []
+ },
+ "bc-core-rulebook 5-21": {
+  "page": 201,
+  "title": "Legacy of Slaughter",
+  "parts": [
+   [
+    "",
+    [
+     "Degrees of Success",
+     "Information Gained"
+    ],
+    [
+     [
+      "1",
+      "Presence or absence of an emotional charge."
+     ],
+     [
+      "2",
+      "Strength of the emotional charge."
+     ],
+     [
+      "3+",
+      "Whether the emotional charge is aligned to a particular Chaos God or a particular known daemon (if any)."
+     ]
+    ]
+   ]
+  ],
+  "notes": []
+ },
+ "bc-core-rulebook 5-22": {
+  "page": 202,
+  "title": "Summoning Ritual Modifiers",
+  "parts": [
+   [
+    "",
+    [
+     "Condition",
+     "Modifier"
+    ],
+    [
+     [
+      "Power of the Daemon",
+      "–1/2 Daemon’s Infamy"
+     ],
+     [
+      "Weapon Wrought for Purpose: Degrees of Success on Tech-Use Test",
+      "+5 per Degree of Success"
+     ],
+     [
+      "Legacy of Slaughter: Killed 100,000 or more",
+      "+30"
+     ],
+     [
+      "Legacy of Slaughter: Killed 10,000 or more, but fewer than 100,000",
+      "+20"
+     ],
+     [
+      "Legacy of Slaughter: Daemon has encountered the weapon before",
+      "+20"
+     ],
+     [
+      "Legacy of Slaughter: History is sympathetic to daemon’s patron god",
+      "+20"
+     ],
+     [
+      "Weapon Wrought for Purpose: Weapon is inscribed with the daemon’s True Name",
+      "+20"
+     ],
+     [
+      "Legacy of Slaughter: Killed 1,000 or more, but fewer than 10,000",
+      "+10"
+     ],
+     [
+      "Weapon Wrought for Purpose: Weapon’s creation reflects the nature of the daemon’s patron god",
+      "+10"
+     ],
+     [
+      "Weapon is a Primary Melee Weapon",
+      "+10"
+     ],
+     [
+      "Weapon is Best Craftsmanship",
+      "+10"
+     ],
+     [
+      "Legacy of Slaughter: Weapon was a holy relic of an enemy of Chaos and is being defiled",
+      "+10"
+     ],
+     [
+      "Legacy of Slaughter: Weapon is a Legacy Weapon",
+      "+10"
+     ],
+     [
+      "Weapon is Good Craftsmanship",
+      "+0"
+     ],
+     [
+      "Weapon is Common Craftsmanship",
+      "–10"
+     ],
+     [
+      "Weapon Wrought for Purpose: Weapon’s creation reflects the nature of a god opposed to the daemon",
+      "–20"
+     ],
+     [
+      "Legacy of Slaughter: History is sympathetic with a god opposed to the daemon",
+      "–30"
+     ],
+     [
+      "Legacy of Slaughter: Weapon has never drawn blood",
+      "–30"
+     ]
+    ]
+   ]
+  ],
+  "notes": [
+   "Combine any of the following that apply to arrive at a net modifier no greater than +60 or –60."
+  ]
+ },
+ "bc-core-rulebook 6-6": {
+  "page": 228,
+  "title": "The Contempt of the Warp",
+  "parts": [
+   [
+    "",
+    [
+     "Roll",
+     "Effect"
+    ],
+    [
+     [
+      "01–50",
+      "Ignored: Silence and stillness greet the Heretic’s efforts; he has failed, but survived unscathed."
+     ],
+     [
+      "51–80",
+      "Mocked: Howls of daemonic laughter fill the tortured air, and the character’s worst secrets and shames are hurled at him in mockery. The character gains 1d5 Corruption Points."
+     ],
+     [
+      "81–90",
+      "Struck Down: The character is blasted with the raw energies of the warp, and take 2d10 Energy Damage with the Warp Weapon Quality. The foully seething energies fill the character, and he gains 1d10 Corruption Points."
+     ],
+     [
+      "91–100",
+      "Assailed: For the Heretic’s presumption, a minor daemon is dispatched to deal with him. A minor daemon or similar warp entity (chosen by the GM) appears in the midst of the ritual. This daemon is not subject to Mastery. If the ritual was to summon a daemon, then that daemon is summoned, but it is not subject to Mastery and will attack the would-be summoner immediately."
+     ],
+     [
+      "101–120",
+      "Possessed: Chaos repays the Heretic’s arrogance by making him its plaything, and an Unclean Spirit—or worse—attempts to overthrow his mind. If the ritual was to summon a daemon, then that daemon is summoned, but is not subject to Mastery, and will attempt to possess the would-be summoner."
+     ],
+     [
+      "121+",
+      "Devoured: Reality is sundered as the Heretic is sucked screaming into the warp or devolved into a mindless, mewling puddle of twisted flesh. The character is worse than dead."
+     ]
+    ]
+   ]
+  ],
+  "notes": []
+ },
+ "bc-core-rulebook 6-7": {
+  "page": 230,
+  "title": "Summoning Ritual Modifiers",
+  "parts": [
+   [
+    "",
+    [
+     "Modifier",
+     "Condition"
+    ],
+    [
+     [
+      "+30",
+      "The summoner knows the daemon’s True Name.<br>The summoner has the Mark of the daemon’s patron god."
+     ],
+     [
+      "+20",
+      "“The Stars are Right”—auspicious circumstances.<br>The summoner has sworn allegiance to the daemon’s master or cause, or is Devoted to the daemon’s patron god."
+     ],
+     [
+      "+10",
+      "Ritual follows the “Rule of Sympathy.”<br>The daemon has been provided with a suitable sacrifice to partake of upon its arrival<br>The summoner has an artefact connected to the daemon."
+     ],
+     [
+      "+0",
+      "The summoner knows the daemon’s allegiance and kind."
+     ],
+     [
+      "–10",
+      "The summoner knows little of what is being called up."
+     ],
+     [
+      "–20",
+      "The summoner has sworn allegiance to a master or cause, or is Devoted to a patron god opposed to that of the daemon."
+     ],
+     [
+      "–30",
+      "The summoner knows nothing of what is being called up.<br>The summoner recently summoned or commanded daemons of an opposing allegiance."
+     ]
+    ]
+   ]
+  ],
+  "notes": [
+   "Combine any applicable modifiers to arrive at a net modifier with a total of +60 or –60."
+  ]
+ },
+ "bc-game-master-s-kit 1-4": {
+  "page": 30,
+  "title": "Infamy Sacrifices for Items",
+  "parts": [
+   [
+    "",
+    [
+     "Infamy Test Modifier",
+     "Infamy Sacrifice Required"
+    ],
+    [
+     [
+      "+20 or more",
+      "1"
+     ],
+     [
+      "+10",
+      "2"
+     ],
+     [
+      "+0",
+      "3"
+     ],
+     [
+      "–10",
+      "5"
+     ],
+     [
+      "–20 to –30",
+      "8"
+     ],
+     [
+      "–40 to –50",
+      "10"
+     ],
+     [
+      "more than –50",
+      "Impossible"
+     ]
+    ]
+   ]
+  ],
+  "notes": []
+ },
+ "bc-tome-of-decay 2-11": {
+  "page": 58,
+  "title": "Daemon Characteristics",
+  "parts": [
+   [
+    "",
+    [
+     "Characteristic",
+     "Khornate",
+     "Nurglesque",
+     "Slaaneshi",
+     "Tzeentchian",
+     "Unaligned"
+    ],
+    [
+     [
+      "Weapon Skill",
+      "50+3d10",
+      "35+3d10",
+      "40+3d10",
+      "10+2d10",
+      "30+3d10"
+     ],
+     [
+      "Ballistic Skill",
+      "40+3d10",
+      "30+2d10",
+      "35+2d10",
+      "35+2d10",
+      "20+2d10"
+     ],
+     [
+      "Strength",
+      "45+3d10",
+      "40+3d10",
+      "25+3d10",
+      "25+3d10",
+      "30+3d10"
+     ],
+     [
+      "Toughness",
+      "35+3d10",
+      "50+3d10",
+      "10+2d10",
+      "20+2d10",
+      "20+2d10"
+     ],
+     [
+      "Agility",
+      "30+2d10",
+      "10+2d10",
+      "45+3d10",
+      "25+3d10",
+      "20+2d10"
+     ],
+     [
+      "Intelligence",
+      "20+2d10",
+      "25+2d10",
+      "20+3d10",
+      "45+3d10",
+      "20+2d10"
+     ],
+     [
+      "Perception",
+      "20+2d10",
+      "45+3d10",
+      "20+2d10",
+      "30+3d10",
+      "25+3d10"
+     ],
+     [
+      "Willpower",
+      "25+3d10",
+      "20+3d10",
+      "30+2d10",
+      "50+3d10",
+      "20+3d10"
+     ],
+     [
+      "Fellowship",
+      "10+2d10",
+      "20+2d10",
+      "50+3d10",
+      "40+2d10",
+      "10+2d10"
+     ],
+     [
+      "Infamy",
+      "15+5d10",
+      "15+5d10",
+      "15+5d10",
+      "15+5d10",
+      "5+3d10"
+     ]
+    ]
+   ]
+  ],
+  "notes": []
+ },
+ "bc-tome-of-decay 2-12": {
+  "page": 59,
+  "title": "The Possession Track",
+  "parts": [
+   [
+    "",
+    [
+     "CP Total",
+     "Possession Traits",
+     "Daemonic Manifestations",
+     "Invoke the Daemon"
+    ],
+    [
+     [
+      "01–35",
+      "Daemonic (2), Fear (2), Unnatural Strength (2)",
+      "1st Manifestation",
+      "2 times per session"
+     ],
+     [
+      "36–55",
+      "Daemonic (3), Fear (2), Unnatural Strength (3)",
+      "2nd Manifestation",
+      "4 times per session"
+     ],
+     [
+      "56–70",
+      "Daemonic (4), Fear (2), Unnatural Strength (3)",
+      "3rd Manifestation",
+      "5 times per session"
+     ],
+     [
+      "71–85",
+      "Daemonic (4), Dark-sight, Fear (3), From Beyond, Unnatural Strength (4)",
+      "—",
+      "No limit"
+     ],
+     [
+      "86–99",
+      "Daemonic (5), Dark-sight, Fear (3), From Beyond, Unnatural Strength (5)",
+      "4th Manifestation",
+      "No limit"
+     ],
+     [
+      "100",
+      "The Daemon consumes the Heretic utterly—the Heretic is removed from play (see Final Destiny, below).",
+      "",
+      ""
+     ]
+    ]
+   ]
+  ],
+  "notes": []
+ },
+ "bc-tome-of-decay 2-13": {
+  "page": 60,
+  "title": "Daemonic Manifestations",
+  "parts": [
+   [
+    "",
+    [
+     "1d10 Roll",
+     "Manifestation"
+    ],
+    [
+     [
+      "1",
+      "Chaos Aura"
+     ],
+     [
+      "2",
+      "Rending Talons"
+     ],
+     [
+      "3",
+      "Daemonic Fire"
+     ],
+     [
+      "4",
+      "Unholy Resilience"
+     ],
+     [
+      "5",
+      "Daemonic Strength"
+     ],
+     [
+      "6",
+      "Daemonic Speed"
+     ],
+     [
+      "7",
+      "Vorpal Claws"
+     ],
+     [
+      "8",
+      "Daemonic Venom"
+     ],
+     [
+      "9",
+      "Daemonic Visage"
+     ],
+     [
+      "10",
+      "Daemonic Essence"
+     ]
+    ]
+   ]
+  ],
+  "notes": []
+ },
+ "bc-tome-of-excess 2-8": {
+  "page": 58,
+  "title": "Expanded Ritual Modifiers",
+  "parts": [
+   [
+    "",
+    [
+     "Modifier",
+     "Condition"
+    ],
+    [
+     [
+      "+30",
+      "The enactor knows the Daemon’s True Name.<br>The enactor has the Mark of the Daemon’s patron god.<br>The enactor is a Dark Apostle aligned with the correct Chaos God.<br>The enactor has gained Dark Patronage from a Chaos God or Daemon aligned correctly with the ritual that is to be attempted."
+     ],
+     [
+      "+20",
+      "“The Stars are Right”–auspicious circumstances.<br>The enactor has sworn allegiance to the Daemon’s master or cause, or is devoted to the Daemon’s patron god.<br>The enactor has the Psyker Trait and Psy-Rating 7 or higher.<br>The veil between reality and the Warp has been greatly weakened.<br>Is correctly using Sacred Numbers as part of the ritual."
+     ],
+     [
+      "+10",
+      "The ritual follows the “Rule of Sympathy.”<br>The Daemon has been provided with a suitable sacrifice to partake upon its arrival.<br>The enactor has an Æthéme Blade or Rituals Kit.<br>The enactor has an artefact specifically related or linked to the Daemon or ritual.<br>The enactor has the Psyker Trait and a Psy-Rating between 4 and 6.<br>The veil between reality and the Warp has been weakened.<br>The enactor knows part of the Daemon’s True Name."
+     ],
+     [
+      "+0",
+      "The enactor knows the Daemon’s allegiance and kind."
+     ],
+     [
+      "–10",
+      "The enactor has little knowledge of what he is attempting to do.<br>The veil between reality and the Warp is strong.<br>The ritual is being conducted on hallowed/sanctified ground, or antagonistic individuals of faith (Sisters of Battle, Ecclesiarchy Priests, Grey Knights, Space Marine Chaplains, etc.) are present."
+     ],
+     [
+      "–20",
+      "The enactor has sworn allegiance to a master that the Daemon is not also in service to, or is Dedicated to a patron god opposed to the Daemon.<br>The ritual is taking place within an active Gellar Field.<br>The enactor only knows the steps to most of the ritual.<br>Is incorrectly using Sacred Numbers as part of the ritual, or is using Sacred Numbers of an opposed Chaos God."
+     ],
+     [
+      "–30",
+      "The enactor only knows part of the ritual, or some of the information he has about the ritual is inaccurate or just false.<br>The enactor is a Dark Apostle not aligned with the correct Chaos God.<br>If the enactor is an amateur with no true appreciation for what it is they are attempting to do.<br>The enactor does not actually know what he is doing, has been tricked into performing a ritual he knows nothing about, or is an unwilling participant in the ritual.<br>The enactor has recently summoned/commanded/aligned himself with Daemons or agents of an opposing allegiance.<br>The enactor has gained Dark Patronage from a Chaos God or Daemon aligned in opposition with the ritual that is to be attempted."
+     ]
+    ]
+   ]
+  ],
+  "notes": [
+   "Combine any applicable modifiers to arrive at the net modifier."
+  ]
+ },
+ "bc-tome-of-excess 2-9": {
+  "page": 59,
+  "title": "True Name Elements",
+  "parts": [
+   [
+    "Columns: second roll (d10)",
+    [
+     "First Roll (d10)",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8",
+     "9",
+     "10"
+    ],
+    [
+     [
+      "1",
+      "A",
+      "COG",
+      "FL",
+      "LL",
+      "SS",
+      "CC",
+      "KED",
+      "NEF",
+      "SIV",
+      "WU"
+     ],
+     [
+      "2",
+      "ER",
+      "KW",
+      "PP",
+      "Z",
+      "AA",
+      "DA",
+      "ZRE",
+      "ZUL",
+      "LO",
+      "DRA"
+     ],
+     [
+      "3",
+      "FOL",
+      "MM",
+      "SH",
+      "ABL",
+      "DE",
+      "G’G",
+      "QZ",
+      "SY",
+      "NE",
+      "N’Y"
+     ],
+     [
+      "4",
+      "N’N",
+      "TH",
+      "AE",
+      "X",
+      "GZ",
+      "O",
+      "TR",
+      "ECH",
+      "GA",
+      "N’"
+     ],
+     [
+      "5",
+      "THL",
+      "AK",
+      "DH",
+      "HH",
+      "OA",
+      "TL",
+      "EG",
+      "OH",
+      "MI",
+      "KI"
+     ],
+     [
+      "6",
+      "AN",
+      "DU",
+      "HL",
+      "EO",
+      "U",
+      "AO",
+      "TOL",
+      "ITH",
+      "SO",
+      "EN"
+     ],
+     [
+      "7",
+      "E",
+      "I",
+      "O’O",
+      "UL",
+      "AR",
+      "EE",
+      "N’O",
+      "AL",
+      "UP",
+      "OTH"
+     ],
+     [
+      "8",
+      "II",
+      "OW",
+      "UU",
+      "BH",
+      "OE",
+      "IL",
+      "S’",
+      "EL",
+      "RW",
+      "T’"
+     ],
+     [
+      "9",
+      "RH",
+      "Y",
+      "IO",
+      "EU",
+      "IR",
+      "PH",
+      "DAK",
+      "KA",
+      "DIS",
+      "H’B"
+     ],
+     [
+      "10",
+      "YY",
+      "CH",
+      "FF",
+      "KS",
+      "Q’",
+      "ZH",
+      "ZIR",
+      "TRO",
+      "GY",
+      "MC"
+     ]
+    ]
+   ]
+  ],
+  "notes": []
+ },
+ "dh2-enemies-beyond 2-7": {
+  "page": 52,
+  "title": "Forging Ritual Modifiers",
+  "parts": [
+   [
+    "",
+    [
+     "Ritual Circumstance",
+     "Modifier"
+    ],
+    [
+     [
+      "Weapon has never taken a life",
+      "–30"
+     ],
+     [
+      "The weapon’s creation or history reflects the nature of a god opposed to the Daemon",
+      "–20"
+     ],
+     [
+      "Weapon is of Common craftsmanship",
+      "–10"
+     ],
+     [
+      "Weapon is Best craftsmanship",
+      "+10"
+     ],
+     [
+      "Weapon is a Low-Tech melee weapon",
+      "+10"
+     ],
+     [
+      "Legacy of Slaughter: Killed 1,000 or more",
+      "+10"
+     ],
+     [
+      "Legacy of Slaughter: Killed 10,000 or more",
+      "+20"
+     ],
+     [
+      "Weapon is wrought for purpose",
+      "+20"
+     ],
+     [
+      "Legacy of Slaughter: Killed 100,000 or more",
+      "+30"
+     ],
+     [
+      "The Daemon’s True Name is known",
+      "+30"
+     ]
+    ]
+   ]
+  ],
+  "notes": []
+ },
+ "dh2-enemies-beyond 2-8": {
+  "page": 53,
+  "title": "General Attributes",
+  "parts": [
+   [
+    "",
+    [
+     "1d5 Roll",
+     "Attribute"
+    ],
+    [
+     [
+      "1",
+      "Voidchill: Each time the weapon inflicts a hit, the target suffers 1d10 Toughness damage."
+     ],
+     [
+      "2",
+      "Howling: While the weapon is drawn, the wielder gains the Fear (1) trait, or increases his existing Fear trait by 1."
+     ],
+     [
+      "3",
+      "Wounding: The weapon gains the Crippling (X) quality, where X equals the bound Daemon’s Willpower bonus."
+     ],
+     [
+      "4",
+      "Vicious: The weapon gains the Tearing quality. If it already possesses this quality, it instead gains the Razor Sharp quality."
+     ],
+     [
+      "5",
+      "Accursed: The weapon’s damage is increased by an additional 1d10, and it gains the Felling (4) quality."
+     ]
+    ]
+   ]
+  ],
+  "notes": []
+ },
+ "dh2-enemies-beyond 2-9": {
+  "page": 53,
+  "title": "Khorne Attributes",
+  "parts": [
+   [
+    "",
+    [
+     "1d5 Roll",
+     "Attribute"
+    ],
+    [
+     [
+      "1",
+      "Bloodlust: Upon drawing the weapon, the user must make a Challenging (+0) Willpower test or become Frenzied, per the Frenzy talent, as a Free Action."
+     ],
+     [
+      "2",
+      "Thirsting: Each time the weapon inflicts a hit, the target gains 1 level of Fatigue."
+     ],
+     [
+      "3",
+      "Null: Any psychic power targeting the wielder suffers a –20 penalty to the Focus Power test."
+     ],
+     [
+      "4",
+      "Fury: The weapon grants a +10 bonus to all attack tests its user makes with it."
+     ],
+     [
+      "5",
+      "Skulltaker: When making a Called Shot action against the target’s head, the wielder can do so as a Half Action with a difficulty of Challenging (+0). The weapon also counts as having the Vengeful (8) quality when used for the Called Shot action."
+     ]
+    ]
+   ]
+  ],
+  "notes": []
+ },
+ "dh2-enemies-beyond 2-10": {
+  "page": 53,
+  "title": "Tzeentch Attributes",
+  "parts": [
+   [
+    "",
+    [
+     "1d5 Roll",
+     "Attribute"
+    ],
+    [
+     [
+      "1",
+      "Illusory: The weapon appears to be a normal weapon of its type unless the observer passes a Hard (–20) Awareness test. The weapon imposes a –10 penalty on all Evasion tests to avoid its attacks."
+     ],
+     [
+      "2",
+      "Mind Eater: Each time this weapon inflicts a hit, instead of dealing damage as normal, the target suffers Intelligence damage and Perception damage equal to half of the weapon’s damage value (rounded up)."
+     ],
+     [
+      "3",
+      "Spellbound: The weapon confers upon the wielder a single psychic power, chosen when the weapon is created, that is manifested using the characteristics of the Daemon. The Focus Power test requires the normal action for that power, and suffers a –10 penalty for every 100xp the power costs after the first."
+     ],
+     [
+      "4",
+      "Warp Flame: The weapon gains the Flame and Warp Weapon qualities."
+     ],
+     [
+      "5",
+      "Sorcerous Force: The weapon gains the Force quality, which the wielder always activates using the Daemon’s Willpower and psy rating (instead of his own)."
+     ]
+    ]
+   ]
+  ],
+  "notes": []
+ },
+ "dh2-enemies-beyond 2-11": {
+  "page": 54,
+  "title": "Nurgle Attributes",
+  "parts": [
+   [
+    "",
+    [
+     "1d5 Roll",
+     "Attribute"
+    ],
+    [
+     [
+      "1",
+      "Bile-Quenched: A creature wounded by this Daemon weapon loses a Half Action in its next turn. This does not affect creatures with the From Beyond, Daemonic, or Machine traits."
+     ],
+     [
+      "2",
+      "Enfeebling: Each time the weapon inflicts a hit that causes damage, the target suffers 1d10 Strength damage."
+     ],
+     [
+      "3",
+      "Plague Carrier: Each time this weapon inflicts a hit, it infects its target for the next 7 rounds. At the beginning of each of his turns, an infected target must make a Challenging (+0) Toughness test or suffer 2d10 Impact damage (ignoring armour and Toughness bonus). Any living creature that an infected target touches also becomes infected for 7 rounds (and suffers the effects listed above as well). The bearer of the weapon is immune to this infection."
+     ],
+     [
+      "4",
+      "Stream of Corruption: The weapon can be used make a ranged attack as a Basic weapon with a range of 30m, dealing 2d10 plus the Daemon’s Willpower bonus in Impact damage, with the Felling (2), Corrosive, Spray, and Toxic (3) qualities."
+     ],
+     [
+      "5",
+      "Pestilent Stench: While the weapon is drawn, all creatures within the Daemon’s Willpower bonus in metres, except for the wielder and those devoted to Nurgle, suffer a –10 penalty on Weapon Skill, Ballistic Skill, Agility, Intelligence, and Perception tests."
+     ]
+    ]
+   ]
+  ],
+  "notes": []
+ },
+ "dh2-enemies-beyond 2-12": {
+  "page": 54,
+  "title": "Slaanesh Attributes",
+  "parts": [
+   [
+    "",
+    [
+     "1d5 Roll",
+     "Attribute"
+    ],
+    [
+     [
+      "1",
+      "Envenomed: The weapon gains the Toxic (X) quality, where X equals half of the Daemon’s Willpower bonus."
+     ],
+     [
+      "2",
+      "Lashing: A melee weapon with this attribute gains the Flexible quality and the weapon’s Range becomes a number of metres equal to the Daemon’s Willpower bonus. A ranged weapon instead gains the Snare (X) quality, where X equals half the Daemon’s Willpower bonus."
+     ],
+     [
+      "3",
+      "Swiftness: When drawn, the weapon grants the wielder the Unnatural Agility (X) trait, where X equals half of the Daemon’s Willpower bonus (rounded up)."
+     ],
+     [
+      "4",
+      "Soporific Musk: All creatures except the wielder within the Daemon’s Willpower bonus in metres suffer a –20 penalty on Perception and Agility tests."
+     ],
+     [
+      "5",
+      "Entrancing Aura: A melee weapon with this attribute allows the wielder to use the Feint action as a Free Action once during each of his turns. A ranged weapon with this attribute instead imposes a –10 penalty to Dodge tests that targets of attacks using it make."
+     ]
+    ]
+   ]
+  ],
+  "notes": []
+ },
+ "dh2-enemies-beyond 2-13": {
+  "page": 54,
+  "title": "Daemon Personalities",
+  "parts": [
+   [
+    "",
+    [
+     "1d5 Roll",
+     "Attribute"
+    ],
+    [
+     [
+      "1",
+      "Vulgar: Whenever the warband’s Subtlety would decrease, it decreases by an additional 1d5."
+     ],
+     [
+      "2",
+      "Jealous: After the user performs an attack using another weapon, the Daemon weapon loses all of its daemonic attributes and acts as a regular version of that weapon until the end of the encounter."
+     ],
+     [
+      "3",
+      "Prideful: This Daemon weapon cannot be used to Parry attacks."
+     ],
+     [
+      "4",
+      "Vindictive: Whenever the user fails an attack roll using this weapon, it bites him and he suffers 1 point of Rending damage that ignores Toughness bonus and armour."
+     ],
+     [
+      "5",
+      "Overbearing: Whenever the user would gain 1 or more Insanity points, he gains that amount plus 1 instead."
+     ]
+    ]
+   ]
+  ],
+  "notes": []
+ },
+ "dh2-enemies-beyond 2-14": {
+  "page": 65,
+  "title": "Daemon Characteristics",
+  "parts": [
+   [
+    "",
+    [
+     "Characteristic",
+     "Daemon of Khorne",
+     "Daemon of Tzeentch",
+     "Daemon of Nurgle",
+     "Daemon of Slaanesh",
+     "Unknown Daemon"
+    ],
+    [
+     [
+      "Weapon Skill",
+      "40+3d10",
+      "20+3d10",
+      "25+3d10",
+      "30+3d10",
+      "25+3d10"
+     ],
+     [
+      "Ballistic Skill",
+      "30+3d10",
+      "30+3d10",
+      "25+3d10",
+      "25+3d10",
+      "25+3d10"
+     ],
+     [
+      "Strength",
+      "40+3d10",
+      "25+3d10",
+      "30+3d10",
+      "30+3d10",
+      "30+3d10"
+     ],
+     [
+      "Toughness",
+      "30+3d10",
+      "30+3d10",
+      "40+3d10",
+      "30+3d10",
+      "30+3d10"
+     ],
+     [
+      "Agility",
+      "30+3d10",
+      "25+3d10",
+      "20+3d10",
+      "40+3d10",
+      "30+3d10"
+     ],
+     [
+      "Intelligence",
+      "25+3d10",
+      "40+3d10",
+      "30+3d10",
+      "30+3d10",
+      "30+3d10"
+     ],
+     [
+      "Perception",
+      "30+3d10",
+      "30+3d10",
+      "30+3d10",
+      "40+3d10",
+      "30+3d10"
+     ],
+     [
+      "Willpower",
+      "35+3d10",
+      "50+3d10",
+      "40+3d10",
+      "40+3d10",
+      "40+3d10"
+     ],
+     [
+      "Fellowship",
+      "10+1d10",
+      "25+3d10",
+      "5+1d10",
+      "40+3d10",
+      "30+3d10"
+     ],
+     [
+      "Influence",
+      "25+3d10",
+      "30+3d10",
+      "25+3d10",
+      "25+3d10",
+      "20+3d10"
+     ],
+     [
+      "Wounds",
+      "25+2d10",
+      "25+2d10",
+      "25+2d10",
+      "25+2d10",
+      "25+2d10"
+     ]
+    ]
+   ]
+  ],
+  "notes": []
+ },
+ "dh2-enemies-beyond 2-15": {
+  "page": 65,
+  "title": "Characteristic Modifiers",
+  "parts": [
+   [
+    "",
+    [
+     "Characteristic",
+     "Unbound",
+     "Once-Bound",
+     "Twice-Bound",
+     "Thrice-Bound"
+    ],
+    [
+     [
+      "Weapon Skill",
+      "+5",
+      "+0",
+      "+0",
+      "–5"
+     ],
+     [
+      "Ballistic Skill",
+      "+0",
+      "+0",
+      "+0",
+      "+0"
+     ],
+     [
+      "Strength",
+      "+10",
+      "+5",
+      "–5",
+      "–10"
+     ],
+     [
+      "Toughness",
+      "+10",
+      "+5",
+      "–5",
+      "–10"
+     ],
+     [
+      "Agility",
+      "+0",
+      "–5",
+      "–5",
+      "–10"
+     ],
+     [
+      "Intelligence",
+      "+5",
+      "+0",
+      "+0",
+      "+0"
+     ],
+     [
+      "Perception",
+      "+0",
+      "+0",
+      "–5",
+      "–10"
+     ],
+     [
+      "Willpower",
+      "+0",
+      "–5",
+      "–10",
+      "–15"
+     ],
+     [
+      "Fellowship",
+      "+0",
+      "+0",
+      "+0",
+      "+5"
+     ],
+     [
+      "Influence",
+      "+0",
+      "–5",
+      "–10",
+      "–15"
+     ],
+     [
+      "Wounds",
+      "+5",
+      "+0",
+      "+0",
+      "+0"
+     ]
+    ]
+   ]
+  ],
+  "notes": []
+ },
+ "dh2-enemies-beyond 2-16": {
+  "page": 66,
+  "title": "Unholy Changes",
+  "parts": [
+   [
+    "",
+    [
+     "1d10 Roll",
+     "Attribute"
+    ],
+    [
+     [
+      "1",
+      "Beweaponed Extremities: The Daemonhost’s limbs fuse into bony blades or other weapons. Its natural weapons inflict 2d10 damage."
+     ],
+     [
+      "2",
+      "Wings: Leathery, bat-like wings or pinions of sinew and bone sprout from the Daemonhost’s back. It gains the Flyer (X) trait, where X equals twice its Agility bonus."
+     ],
+     [
+      "3",
+      "Warp Fire: The Daemonhost burns with unholy fire. Its natural weapons’ damage type changes to Energy and gain the Flame quality."
+     ],
+     [
+      "4",
+      "Charred Form: The Daemonhost’s body is charred and smoulders from within. It is immune to Energy damage that does not come from psychic or Holy sources."
+     ],
+     [
+      "5",
+      "Maddening Vapours: The Daemonhost exudes an unholy mist that breaks the minds of mortals. Its attacks gain the Hallucinogenic (3) quality."
+     ],
+     [
+      "6",
+      "Insect Hive: Beneath the Daemonhost’s skin burrow colonies of Warp-born vermin. It gains 1d10 Wounds."
+     ],
+     [
+      "7",
+      "Serpent Nest: The Daemonhost’s body writhes with unnatural serpents or even fouler creatures. It gains the Toxic (4) trait."
+     ],
+     [
+      "8",
+      "Horns: Great bestial horns sprout from the Daemonhost’s head. It increases the value of its Brutal Charge trait by 3."
+     ],
+     [
+      "9",
+      "Armoured: The Daemonhost is protected by reptilian scales, bony plates, an insect-like carapace, or Warp-hardened flesh. It gains the Natural Armour (5) trait."
+     ],
+     [
+      "10",
+      "Seeming Normality: Discard any other Unholy Changes. Aside from the instruments of its binding (brandings, tattoos, etc.), the Daemonhost appears utterly, perfectly normal. Increase its Fellowship by 1d10."
+     ]
+    ]
+   ]
+  ],
+  "notes": []
+ },
+ "dh2-enemies-beyond 2-20": {
+  "page": 71,
+  "title": "The Possession Track",
+  "parts": [
+   [
+    "",
+    [
+     "Corruption Total",
+     "Possession Traits",
+     "Unleash the Daemon",
+     "Resist the Daemon"
+    ],
+    [
+     [
+      "01–30",
+      "Daemonic (1), Unnatural Strength (1)",
+      "1 time per session",
+      "+0"
+     ],
+     [
+      "31–60",
+      "Daemonic (2), Unnatural Strength (2)",
+      "2 times per session",
+      "–10"
+     ],
+     [
+      "61–90",
+      "Daemonic (3), Unnatural Strength (3)",
+      "3 times per session",
+      "–20"
+     ],
+     [
+      "91–99",
+      "Baneful Presence (10), Daemonic (4), Fear (2), From Beyond, Dark-sight, Undying, Unnatural Strength (3)",
+      "No limit",
+      "–30"
+     ]
+    ]
+   ]
+  ],
+  "notes": []
+ },
+ "dh2-enemies-beyond 2-17": {
+  "page": 67,
+  "title": "Binding Modifiers",
+  "parts": [
+   [
+    "",
+    [
+     "Ritual Circumstance",
+     "Modifier"
+    ],
+    [
+     [
+      "The Daemon’s Influence (should it have one) is higher than the binder’s",
+      "–10"
+     ],
+     [
+      "Each degree of failure when preparing the host for the Daemon",
+      "–5"
+     ],
+     [
+      "Each degree of success when preparing the host for the Daemon",
+      "+5"
+     ],
+     [
+      "The binder has previously encountered this particular Daemon",
+      "+10"
+     ],
+     [
+      "The Daemon’s True Name is known",
+      "+30"
+     ]
+    ]
+   ]
+  ],
+  "notes": []
+ },
+ "dh2-enemies-beyond 2-18": {
+  "page": 68,
+  "title": "Binding Strength",
+  "parts": [
+   [
+    "",
+    [
+     "Test Result",
+     "Maximum Binding Strength"
+    ],
+    [
+     [
+      "1–2 Degrees of Failure",
+      "Unbound"
+     ],
+     [
+      "1–2 Degrees of Success",
+      "Once-Bound"
+     ],
+     [
+      "3–4 Degrees of Success",
+      "Twice-Bound"
+     ],
+     [
+      "5+ Degrees of Success",
+      "Thrice-Bound"
+     ]
+    ]
+   ]
+  ],
+  "notes": []
+ },
+ "dh2-enemies-beyond 2-19": {
+  "page": 68,
+  "title": "Daemonhost Reinforcement Characters",
+  "parts": [
+   [
+    "",
+    [
+     "Binding Strength",
+     "Influence Minimum",
+     "Influence Cost"
+    ],
+    [
+     [
+      "Unbound",
+      "70",
+      "10"
+     ],
+     [
+      "Once-Bound",
+      "60",
+      "8"
+     ],
+     [
+      "Twice-Bound",
+      "55",
+      "7"
+     ],
+     [
+      "Thrice-Bound",
+      "50",
+      "5"
+     ]
+    ]
+   ]
+  ],
+  "notes": []
+ },
+ "dh2-enemies-beyond 2-21": {
+  "page": 72,
+  "title": "Exorcism Modifiers",
+  "parts": [
+   [
+    "",
+    [
+     "Exorcism Circumstance",
+     "Modifier"
+    ],
+    [
+     [
+      "The possessed individual is also the exorcist",
+      "–10"
+     ],
+     [
+      "The exorcist does not have the proper tools (e.g., holy tomes, sacred symbols, incense)",
+      "–10"
+     ],
+     [
+      "The Daemon’s Influence (should it have one) is higher than the exorcist’s",
+      "–10"
+     ],
+     [
+      "The exorcism occurs where the veil is weak, such as on tainted ground or aboard a ship in the Warp",
+      "–10"
+     ],
+     [
+      "Each degree of success on the Forbidden Lore (Daemonology) test",
+      "+5"
+     ],
+     [
+      "The exorcism occurs on sacred ground",
+      "+10"
+     ],
+     [
+      "The exorcist is a servant of the Daemon’s patron Chaos God",
+      "+10"
+     ],
+     [
+      "The Daemon’s True Name is known",
+      "+30"
+     ]
+    ]
+   ]
+  ],
+  "notes": []
+ }
+}

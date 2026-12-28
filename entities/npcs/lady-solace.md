@@ -3,7 +3,7 @@ title: "Lady Solace"
 slug: lady-solace
 type: npc
 created: 2026-12-26
-updated: 2026-12-27
+updated: 2026-12-28
 lines: [dh1]
 tags: [npc, heretics-and-cultists, line-dh1]
 sources:
@@ -46,7 +46,7 @@ _Includes Strength Bonus._
 
 ### Special rules
 
-**The Maiming Gris:** This is a daemon weapon (see page @@) with WP 46 that takes the shape of a fire-blackened, curved butcher blade and has the attributes Heart Seeker (+10 WS when wielded) and Warp Touched (giving it the [Warp Weapon](../qualities/warp-weapon-quality.md) Quality). Solace has complete mastery over the weapon. Sorcery (Minor Arcana): Death’s Messenger (15), Déjà vu (10), Endure Flames (10), Fearful Aura (9), Inflict Pain (10), Mask of Flesh (13), Sense Presence (7), Suggestion (11), Time Fade (15), Touch of Madness (13), Whisper of the Warp (11), Weaken Veil (11), White Noise (10). Sorcery (Major Arcana): Black Channelling (25), Blood Boil (21), Call Flame (10), Catch Projectiles (18), Compel (21), Daemon Wrack (23), Far Sight (21), Hellish Blast (22), Incinerate (21), Push (15), Malefic Curse [(Blindness) (20), Death (23), Hex (16)], Mind Scan (25), Projection (23), See Me Not (16), Seed Mind (28), Soul Sight (25), Storm of Malignancy (18), Telekinesis (13).
+**The Maiming Gris:** This is a [daemon weapon](../dark-arts/daemon-weapons.md) (see page @@) with WP 46 that takes the shape of a fire-blackened, curved butcher blade and has the attributes Heart Seeker (+10 WS when wielded) and Warp Touched (giving it the [Warp Weapon](../qualities/warp-weapon-quality.md) Quality). Solace has complete mastery over the weapon. Sorcery (Minor Arcana): Death’s Messenger (15), Déjà vu (10), Endure Flames (10), Fearful Aura (9), Inflict Pain (10), Mask of Flesh (13), Sense Presence (7), Suggestion (11), Time Fade (15), Touch of Madness (13), Whisper of the Warp (11), Weaken Veil (11), White Noise (10). Sorcery (Major Arcana): Black Channelling (25), Blood Boil (21), Call Flame (10), Catch Projectiles (18), Compel (21), Daemon Wrack (23), Far Sight (21), Hellish Blast (22), Incinerate (21), Push (15), Malefic Curse [(Blindness) (20), Death (23), Hex (16)], Mind Scan (25), Projection (23), See Me Not (16), Seed Mind (28), Soul Sight (25), Storm of Malignancy (18), Telekinesis (13).
 
 **Note:** When manifesting her Sorcery, Lady Solace may roll up to 4d10+12 to beat the Arcana Threshold without the use of the [Invocation](../skills/invocation-skill.md) skill.
 

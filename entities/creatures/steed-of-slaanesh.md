@@ -3,7 +3,7 @@ title: "Steed of Slaanesh"
 slug: steed-of-slaanesh
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-28
 lines: [bc]
 tags: [creature, daemons-of-slaanesh, line-bc]
 sources:
@@ -47,7 +47,7 @@ sources:
 
 **Daemonic Presence:** All enemies within 10 metres of a Steed of Slaanesh suffer a –10 penalty to Willpower tests.
 
-**Steeds as Daemonic Mounts:** Seekers of Slaanesh consist of a Daemonette (see page 353 of the Black Crusade Core Rulebook) riding a Steed of Slaanesh, and use the Mounted Combat rules (see page 44). Mortals, including Player Characters, can also ride a Steed. First the Steed must be summoned and made ready. This can be done using a suitable dark action, such as the Rite of Wild Fury combined with the Ritual of Breaking from The Tome of Fate, or Acquired with an Availability of Near Unique. The latter requires the rider to first succeed in a Daemonic Mastery Test (see page 229 of the Black Crusade Core Rulebook). Failure has the Mount attacking the would-be rider. In addition, each time the Mount is wounded, another test must be passed or the Mount will attempt to throw the rider. Daemonettes bond completely with their mounts and never need to take these tests.
+**Steeds as Daemonic Mounts:** Seekers of Slaanesh consist of a Daemonette (see page 353 of the Black Crusade Core Rulebook) riding a Steed of Slaanesh, and use the Mounted Combat rules (see page 44). Mortals, including Player Characters, can also ride a Steed. First the Steed must be summoned and made ready. This can be done using a suitable dark action, such as the Rite of Wild Fury combined with the Ritual of Breaking from The Tome of Fate, or Acquired with an Availability of Near Unique. The latter requires the rider to first succeed in a [Daemonic Mastery Test](../dark-arts/chaos-rituals.md) (see page 229 of the Black Crusade Core Rulebook). Failure has the Mount attacking the would-be rider. In addition, each time the Mount is wounded, another test must be passed or the Mount will attempt to throw the rider. Daemonettes bond completely with their mounts and never need to take these tests.
 
 _Source: BC Tome of Excess, p. 82_
 

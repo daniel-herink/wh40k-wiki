@@ -353,6 +353,10 @@ def main() -> int:
             lo, hi = min(seen), max(seen)
             body += [f"_Source: {source_label({'slug': b, 'line': meta[b]['line']}, meta)}, p. {lo}" + (f"–{hi}" if hi > lo else "") + "_", ""]
             src += [f'  - "{meta[b]["line"]}/{b} p{p}"' for p in sorted(set(seen))]
+        if slug == "infamy":                                 # imported here: build_dark_arts.py uses this module
+            from build_dark_arts import sacrificing_infamy
+            more, cited = sacrificing_infamy(args.raw_dir, meta, args.manifest.parent)
+            body, src = body + more, src + cited
         pages[slug] = "\n".join(["---", f"title: {json.dumps(title)}", f"slug: {slug}", "type: rules", f"created: {today}", f"updated: {today}", f"lines: [{', '.join(lines)}]", f"tags: [rules, {', '.join('line-' + x for x in lines)}]",
                                  "sources:", *src, "---", "", f"# {title}", "", *([f"**See also:** {SEE[slug]}", ""] if slug in SEE else []), *body])
     lines = [meta[b]["line"] for b in BOOKS]

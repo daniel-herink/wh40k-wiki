@@ -3,7 +3,7 @@ title: "Malefic Daemonology"
 slug: malefic-daemonology
 type: psychic-discipline
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-28
 lines: [dh2]
 tags: [psychic-discipline, line-dh2]
 sources:
@@ -58,7 +58,7 @@ The discipline of Daemonology is perhaps the most dangerous of all psychic disci
 
 The dark mirror to the Adeptus Astra Telepathica’s Sanctic Daemonology is Malefic Daemonology. This forbidden art is concerned with the summoning of Daemons and strengthening their unnatural forms. As such, it is the domain of heretics, as well as the most Radical of Inquisitors and their servants.
 
-Daemonology is thus divided into these two opposed disciplines, Sanctic and Malefic. Characters may select powers from these new disciplines in exactly the way as those in the Dark Heresy Core Rulebook. However, the use of Malefic Daemonology is the gravest heresy to the Adeptus Astra Telepathica, the Imperium at large, and all but the most desperate and anti-Puritan of Inquisitors. Selecting this discipline should not be done lightly, and players should consider the roleplaying consequences for such a decision. In addition, players and GMs should work together to come up with an in-game explanation for the Acolyte’s access to the discipline, such as discovering a tome of forbidden lore, or even as the result of a Dark Pact (see page 72).
+Daemonology is thus divided into these two opposed disciplines, Sanctic and Malefic. Characters may select powers from these new disciplines in exactly the way as those in the Dark Heresy Core Rulebook. However, the use of Malefic Daemonology is the gravest heresy to the Adeptus Astra Telepathica, the Imperium at large, and all but the most desperate and anti-Puritan of Inquisitors. Selecting this discipline should not be done lightly, and players should consider the roleplaying consequences for such a decision. In addition, players and GMs should work together to come up with an in-game explanation for the Acolyte’s access to the discipline, such as discovering a tome of forbidden lore, or even as the result of a [Dark Pact](../dark-arts/dark-pacts.md) (see page 72).
 
 _Source: DH2 Enemies Beyond, p. 55_
 

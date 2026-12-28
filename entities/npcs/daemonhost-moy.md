@@ -3,7 +3,7 @@ title: "Daemonhost Moy"
 slug: daemonhost-moy
 type: npc
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-28
 lines: [dh1]
 tags: [npc, daemons-unaligned, line-dh1]
 sources:
@@ -36,6 +36,6 @@ sources:
 
 **Psychic Power:** [Bio-Lightning](../psychic-powers/bio-lightning.md), [Douse Flames](../psychic-powers/douse-flames.md), [Fling](../psychic-powers/fling.md).
 
-**Seeming Normality:** The Daemonhost Moy may choose to appear to be perfectly normal, except for a far-off muttering sound that anyone near Moy can hear. He may choose to appear normal and beg for mercy. The Acolytes would not be fooled.
+**Seeming Normality:** The [Daemonhost](../dark-arts/daemonhosts.md) Moy may choose to appear to be perfectly normal, except for a far-off muttering sound that anyone near Moy can hear. He may choose to appear normal and beg for mercy. The Acolytes would not be fooled.
 
 _Source: DH1 Apostasy Gambit 2: Church of the Damned, p. 24_

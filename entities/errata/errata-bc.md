@@ -3,7 +3,7 @@ title: "Errata and FAQ: Black Crusade"
 slug: errata-bc
 type: errata
 created: 2026-12-27
-updated: 2026-12-27
+updated: 2026-12-28
 lines: [bc]
 tags: [errata, line-bc]
 sources:
@@ -209,6 +209,8 @@ _Source: BC Errata, p. 2–4_
 Commodity Stalls (page 11): The sentence “Each Heretic can make an Infamy Test to obtain an item while in this area (which counts as an Outpost) if he so desires.” should be replaced with “Each Heretic can make an Infamy Test to obtain an item while in this area if he so desires.”
 
 Sacrificing Infamy (page 29): The last sentence “Infamy Sacrifices are also necessary to attain and improve upon Superior Minions of Chaos (below)” should be ignored.
+
+**On:** [Sacrificing Infamy (BC)](../rules/infamy.md)
 
 _Source: BC Errata, p. 4–4_
 

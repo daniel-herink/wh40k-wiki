@@ -3,7 +3,7 @@ title: "Soulfire Lance"
 slug: soulfire-lance
 type: weapon
 created: 2026-12-22
-updated: 2026-12-26
+updated: 2026-12-28
 lines: [bc]
 tags: [weapon, line-bc]
 sources:
@@ -23,6 +23,6 @@ class: ["Basic", "Melee"]
 
 ## Description
 
-Taking the form of a twisted spinal column or collection of broken bones stretched unnaturally into a long staff, the Soulfire Lance is a gateway to the Immaterium. Each time the bearer squeezes the Lance, the Daemon within howls, unleashing a vortex of Empyrean energy that draws its victims into the Lance itself. A Soulfire Lance is a Daemon Weapon with a Willpower of 60 and a Binding Strength of 3. It has the Howling and Piercing attributes, and can make both melee and ranged attacks.The Soulfire Lance requires two hands to use.
+Taking the form of a twisted spinal column or collection of broken bones stretched unnaturally into a long staff, the Soulfire Lance is a gateway to the Immaterium. Each time the bearer squeezes the Lance, the Daemon within howls, unleashing a vortex of Empyrean energy that draws its victims into the Lance itself. A Soulfire Lance is a [Daemon Weapon](../dark-arts/daemon-weapons.md) with a Willpower of 60 and a Binding Strength of 3. It has the Howling and Piercing attributes, and can make both melee and ranged attacks.The Soulfire Lance requires two hands to use.
 
 _Source: BC Tome of Blood, p. 43 (described under “Soulfire Lance”)_

@@ -3,7 +3,7 @@ title: "Castir Lightning Khopesh"
 slug: castir-lightning-khopesh
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-28
 lines: [bc]
 tags: [weapon, line-bc]
 sources:
@@ -27,4 +27,4 @@ _Source: BC Tome of Fate, p. 40_
 
 ## Category notes
 
-**Melee Weapons** (BC Tome of Fate, p. 39): Only the most foolish within the Screaming Vortex would choose to go without some form of close-quarters protection, and melee weapons are the most favoured. Many are Daemon Weapons (see page 194 of the Black Crusade Core Rulebook), and unless stated otherwise, all require one hand to use.
+**Melee Weapons** (BC Tome of Fate, p. 39): Only the most foolish within the Screaming Vortex would choose to go without some form of close-quarters protection, and melee weapons are the most favoured. Many are [Daemon Weapons](../dark-arts/daemon-weapons.md) (see page 194 of the Black Crusade Core Rulebook), and unless stated otherwise, all require one hand to use.

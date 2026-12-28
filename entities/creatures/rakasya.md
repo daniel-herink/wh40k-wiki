@@ -3,7 +3,7 @@ title: "Rakasya"
 slug: rakasya
 type: creature
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-28
 lines: [dh1]
 tags: [creature, daemons-unaligned, line-dh1]
 sources:
@@ -50,7 +50,7 @@ _Includes Strength Bonus._
 
 **Enhanced Daemonic Presence:** The Daemon lets out a continuous undulating howl that churns the stomach and fills the mind with a overwhelming desire to flee. The howl increases to a maddening hurricane shriek when it attacks, filling the air with the stench of stagnant blood and carrion. All creatures within 100 metres take a –10 penalty to Willpower Tests. Ætheric Wings: Its blurring, multi-phased wings and the rancorous mists it exudes make the Daemon hard to target effectively from a distance. Ranged attacks against it gain no bonus for the creature’s size and suffer a further –10 to hit.
 
-**Hard to Control:** The Daemon knows only insatiable hunger and inflicts an inherent additional –10 penalty to Daemonic Mastery Tests to control it, and will always attempt to break Mastery if diverted from the opportunity to feast on its victims.
+**Hard to Control:** The Daemon knows only insatiable hunger and inflicts an inherent additional –10 penalty to [Daemonic Mastery Tests](../dark-arts/chaos-rituals.md) to control it, and will always attempt to break Mastery if diverted from the opportunity to feast on its victims.
 
 **Lashing Barbs:** Strikes once at all targets within a 10 metre radius as a Full Action. This attack is only useable while the Daemon is hovering in the air.
 

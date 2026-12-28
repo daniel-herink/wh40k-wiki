@@ -3,7 +3,7 @@ title: "Arch-Heretek Somnius Halbrel"
 slug: arch-heretek-somnius-halbrel
 type: npc
 created: 2026-12-26
-updated: 2026-12-27
+updated: 2026-12-28
 lines: [dh2]
 tags: [npc, tech-heresy-and-constructs, line-dh2]
 sources:
@@ -56,6 +56,6 @@ _Source: DH2 Core Rulebook, p. 438_
 
 ## Description
 
-Somnius Halbrel is a heretek of the worst kind. Expelled from the Mechanicum for his unsanctioned research into xenos anatomy, his experiments have become even more terrible in the years since. His obsession is the hybridisation of human and xenos, which he believes offers a path to perfection that surpasses even the promise of the machine. Though he is able to pass as an ordained Tech-Priest due to his knowledge of the Cult Mechanicus and his obvious cybernetics, closer inspection reveals the horrible truth. Halbrel is his own most promising test subject, having replaced much of his own remaining flesh with transplants from xenos or vat-grown genetic hybrids. He eagerly awaits the arrival of the Daemonhost to examine the xenos-relics used in binding its Warpinfused flesh.
+Somnius Halbrel is a heretek of the worst kind. Expelled from the Mechanicum for his unsanctioned research into xenos anatomy, his experiments have become even more terrible in the years since. His obsession is the hybridisation of human and xenos, which he believes offers a path to perfection that surpasses even the promise of the machine. Though he is able to pass as an ordained Tech-Priest due to his knowledge of the Cult Mechanicus and his obvious cybernetics, closer inspection reveals the horrible truth. Halbrel is his own most promising test subject, having replaced much of his own remaining flesh with transplants from xenos or vat-grown genetic hybrids. He eagerly awaits the arrival of the [Daemonhost](../dark-arts/daemonhosts.md) to examine the xenos-relics used in binding its Warpinfused flesh.
 
 _Source: DH2 Core Rulebook, p. 438_

@@ -3,7 +3,7 @@ title: "Master Zentos Cyran"
 slug: master-zentos-cyran
 type: npc
 created: 2026-12-26
-updated: 2026-12-27
+updated: 2026-12-28
 lines: [dh1]
 tags: [npc, heretics-and-cultists, line-dh1]
 sources:
@@ -44,7 +44,7 @@ _Includes Strength Bonus._
 
 ### Special rules
 
-**Dark Pact:** Cyran has entered into a Dark Pact with the Daemon Balphomael and in return has been granted long life, a daemonic familiar to aid him, and power over others. He is subject to the following boons: he ages at a dramatically reduced rate and counts as having Unnatural Toughness (×2) versus all forms of poisons and diseases. He also has the boon of the Infernal Lure (see page 141), is subject to the strictures and benefits of a Dark Pact as listed in Dark Heresy, and has been granted knowledge of several Chaos Rituals.
+**[Dark Pact](../dark-arts/dark-pacts.md):** Cyran has entered into a Dark Pact with the Daemon Balphomael and in return has been granted long life, a daemonic familiar to aid him, and power over others. He is subject to the following boons: he ages at a dramatically reduced rate and counts as having Unnatural Toughness (×2) versus all forms of poisons and diseases. He also has the boon of the Infernal Lure (see page 141), is subject to the strictures and benefits of a Dark Pact as listed in Dark Heresy, and has been granted knowledge of several Chaos Rituals.
 
 _Source: DH1 Disciples of the Dark Gods, p. 144_
 

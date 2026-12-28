@@ -3,7 +3,7 @@ title: "Thy Name I Keep"
 slug: thy-name-i-keep
 type: background-package
 created: 2026-12-24
-updated: 2026-12-26
+updated: 2026-12-28
 lines: [dh1]
 tags: [background-package, line-dh1]
 sources:
@@ -29,7 +29,7 @@ Dark Heresy [background package](background-packages.md), chosen at character cr
 
 **Insanity Points:** You start the game with 1d10 Insanity Points.
 
-**Power of the Daemon:** You have the effects of one boon of a Dark Pact chosen from pages 242 to 243 of the Dark Heresy Rulebook. You may also attempt to call into your presence the daemon of which you know a fragment of its name. This works in exactly the same way as Invoking the Daemon (see page 244 in Chapter VIII: The Game Master of the Dark Heresy Rulebook).
+**Power of the Daemon:** You have the effects of one boon of a [Dark Pact](../dark-arts/dark-pacts.md) chosen from pages 242 to 243 of the Dark Heresy Rulebook. You may also attempt to call into your presence the daemon of which you know a fragment of its name. This works in exactly the same way as Invoking the Daemon (see page 244 in Chapter VIII: The Game Master of the Dark Heresy Rulebook).
 
 ## Background
 

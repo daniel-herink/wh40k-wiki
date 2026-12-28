@@ -3,7 +3,7 @@ title: "Thrice-Bound Daemonhost"
 slug: thrice-bound-daemonhost
 type: creature
 created: 2026-12-26
-updated: 2026-12-27
+updated: 2026-12-28
 lines: [dh2]
 tags: [creature, daemons-unaligned, line-dh2]
 sources:
@@ -46,7 +46,7 @@ sources:
 
 ### Special rules
 
-**Note:** A Daemonhost is a being of unnatural power, unconcerned with certain laws of physics. It does not need to use any Movement actions in order to remain hovering.
+**Note:** A [Daemonhost](../dark-arts/daemonhosts.md) is a being of unnatural power, unconcerned with certain laws of physics. It does not need to use any Movement actions in order to remain hovering.
 
 **Daemonic Origin:** The Daemonhost could have additional special rules, weapon qualities, and psychic powers (or lack thereof) depending on its patron god. As such, the GM and players are encouraged to use the Daemonhost creation rules on page 62 to craft a unique Daemonhost Reinforcement Character for the Acolytes to call on, and perhaps to become a recurring campaign Nemesis (as described in the Dark Heresy Game Master’s Kit).
 

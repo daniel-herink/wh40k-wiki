@@ -3,7 +3,7 @@ title: "Infamy"
 slug: infamy
 type: rules
 created: 2026-12-27
-updated: 2026-12-27
+updated: 2026-12-28
 lines: [bc]
 tags: [rules, line-bc]
 sources:
@@ -12,6 +12,8 @@ sources:
   - "bc/bc-core-rulebook p307"
   - "bc/bc-core-rulebook p308"
   - "bc/bc-core-rulebook p309"
+  - "bc/bc-game-master-s-kit p30"
+  - "bc/bc-game-master-s-kit p31"
   - "bc/bc-errata-english-cs3-hq p2"
   - "bc/bc-errata-english-cs3-hq p4"
   - "bc/bc-errata-english-cs3-hq p5"
@@ -230,3 +232,69 @@ Often, a Heretic may find it more advantageous to trade for an item or service, 
 | Hiring a trained assassin to kill a target. | – Target’s Infamy Score |
 
 _Source: BC Core Rulebook, p. 305–309_
+
+### Infamy and Corruption (BC)
+
+When a Heretic’s Infamy or Corruption total reaches 100, the game is over for that character. By design, the basic Black crusade system does not offer ways to reduce one’s Corruption Points (and Infamy loss is only associated with failure). Since Infamy and Corruption gain go hand in hand with playing Black crusade, this puts a firm—and none too generous— time limit on a character, unless some mechanisms are introduced to postpone the inevitable. These rules only alleviate that problem if the players make use of them. For an extended campaign, the GM should make sure his players understand the intention to play over a longer time period and that if they don’t make use of these optional rules they might be in for a character change before the campaign is over. Note also, these rules are completely optional, and may change the core game experience.
+
+#### Sacrificing Infamy (BC)
+
+Like other Characteristics, there is no mechanical downside to having a high Infamy. Therefore, if a player chooses to lower his Infamy in the name of longevity, he should get something beneficial out of it. Below are some possible ways that Infamy could be spent to purchase advantages that wouldn’t normally be available in a shorter campaign. In all cases, the Heretic should still justify how he taxed his reputation and personal power for the gain in question. He might have called in an excessive number of favours, or now finds himself beholden to an unpleasant number of other Heretics because of the number of promises he had to make to get what he desired. Infamy Sacrifices are also necessary to attain and improve upon Superior Minions of Chaos (below).
+
+<!-- errata -->
+
+##### Errata and FAQ
+
+Sacrificing Infamy (page 29): The last sentence “Infamy Sacrifices are also necessary to attain and improve upon Superior Minions of Chaos (below)” should be ignored.
+
+_Source: BC Errata, p. 4_
+
+<!-- /errata -->
+
+#### Reversing Gifts and Afflictions (BC)
+
+As discussed in Chapter IX of the Black crusade core ruleBook, sometimes the GM might allow a character to rid himself of a truly undesirable mutation by sacrificing something of value to the Dark Gods. To do this, the Heretic still needs to describe whatever ritual, supplication, or sacrifice he is invoking. However, if he reduces his Infamy by 5 to represent the magnitude of resources expended in this endeavour, he does not need to make an Infamy Test to be rid of the unwanted Gift; it is automatically removed from the character.
+
+#### Acquire Specific Gifts or Rewards (BC)
+
+Just as a player may find a particular Gift to be incompatible with his character concept, there may be a particular Gift that he is hoping his character gains. With the GM’s permission, a player can sacrifice Infamy to modify his roll for Gifts of the Gods or Rewards of the Dark Gods. The Infamy is sacrificed after the roll is made, and cannot be done if the Corruption Track threshold is crossed by gaining Corruption via failure. Modifying a roll on the Gift of the Dark Gods table costs an amount of Infamy equal to the number the character wants to add or subtract. This is in addition to the modifier for the character’s Infamy Bonus. For example, a character with an Infamy Bonus of 8 can sacrifice 2 Infamy to modify his roll by a total of 10. Any changes to the character’s Infamy Bonus due to this sacrifice are calculated after the gift is assigned. Modifying a roll for Rewards of the Dark Gods requires an Infamy sacrifice equal to half the number by which the character wants to modify the roll (rounding up).
+
+#### Acquire Resources (BC)
+
+The composition of a Heretic’s holdings is partially by design and partially determined by whatever he sees the opportunity to take. Even if a Heretic is able to pursue specific enemies and locations so he can collect certain assets, such conquests require time. There may be occasions when a character needs to acquire something very specific right away (and Infamy Tests, if applicable, have failed him). If he is truly desperate he may be able to obtain what he seeks, but at a cost. With the GM’s permission, a Heretic can permanently decrease his Infamy to be assured of attaining an item. This may be done regardless of what type of location the Heretic is in or if he just failed an Infamy Test to acquire the item. Determine the total Infamy Test modifier that would be required to attain the item (based on all the usual factors) and then reference Table 1–4: Infamy Sacrifices for Items for how much Infamy must be sacrificed. It is not possible to combine Infamy Sacrifice with the rules for Trading.
+
+**Table 1–4: Infamy Sacrifices for Items**
+
+| Infamy Test Modifier | Infamy Sacrifice Required |
+|---|---|
+| +20 or more | 1 |
+| +10 | 2 |
+| +0 | 3 |
+| –10 | 5 |
+| –20 to –30 | 8 |
+| –40 to –50 | 10 |
+| more than –50 | Impossible |
+
+#### Reducing Corruption Points (BC)
+
+Corruption Points are the double-edged sword in a Heretic’s rise to power. On one hand, a stronger amount of warp energy permeating his soul means it is easier for the Dark Powers he serves to subtly alter reality around him in his favour. At the same time, if he accumulates too many Corruption Points, he might suddenly find himself a mindless, mewling spawn. In order to stave off that fate long enough for a campaign to play out, the GM can offer players various opportunities to reduce their Corruption Point total. In all cases, this reduction does not represent a real purification of the Heretic’s soul, or that the Dark Gods have any less of a claim to it. The effect is a purging of warp energies from the body in much the same way that toxins might be expelled—only less pleasant. Except as noted below, reducing one’s Corruption Points does not reverse Gifts gained from the Corruption Track. If a character reduces his Corruption Point total, he should note the point he is at on the Corruption Track before the change. Regardless of his Corruption Point numerical score, he remains at this Track Threshold, and does not generate another gift until he gains enough Corruption Points to surpass where he was before and reach the next point along the Track. In other words, while it is possible to lower a character’s Corruption Point total with these optional rules, it is not possible to go backwards on the Corruption Track. Heretics use their current Corruption Points when determining what Exceptional Abilities are available through Infamy Points; this means it is possible to reduce the effects of Infamy Points using these rules.
+
+#### Ritual of Castigation (BC)
+
+This process takes many forms, ranging from ceremonies using artefacts stolen from the Imperium’s churches to being conjoined with reverse empyrean tubes driven by arcane machinery. However, all of these methods have one thing in common: scouring one’s soul is always painful and debilitating. A Heretic who undergoes such a ritual may spend Experience Points to remove Corruption, at the rate of 250 XP per Point of Corruption removed.
+
+#### Simulacrum Effigy (BC)
+
+A warp energy simulacrum is a preventative measure rather than a reactive one. This crystalline repository is psychically attuned to a particular individual, and absorbs a portion of the warp energies he is exposed to. Commissioning such a device counts as an Infamy Test to acquire a Very Rare item. As long as the Heretic is wearing the simulacrum, he can make a Challenging (+0) Willpower Test whenever he is exposed to sources of warp energy that would cause him to gain Corruption Points. If he passes the Test, half of the Corruption Points (round down) are absorbed into the simulacrum instead of being gained by the Heretic. This only works for external sources of corruption such as sorcery or open warp rifts. It does not absorb any Corruption gained from performing blasphemous acts.
+
+The Heretic must keep track of the number of Corruption Points stored in the simulacrum. Should he ever roll 95-100 on a Willpower Test to activate the simulacrum, it shatters. If this happens, all of the stored warp energy immediately floods the bearer, and he increases his Corruption Point total by the entire amount stored in the device. Additionally, creating a warp simulacrum requires imbuing it with a tiny fraction of the owner’s soul. With such an item, there is always a risk that one’s enemies might get hold of it...
+
+#### That’s Quite a Few Infamy Points You Have There (BC)
+
+One thing GMs may notice is that as they increase in power and Infamy, their players have quite a few Infamy Points to spend, far more than the Fate Points available in other Warhammer 40,000 Roleplay Games. This is intentional! As they grow in power, Heretics are supposed to be fighting incredibly dangerous foes, such as Greater Daemons, Nemesis Dreadknights, troupes of Harlequins, and Necron Lords. The Heretics will never have the raw Characteristics and stats that some of these enemies do. Infamy Points provide the edge, because a Heretic should have a chance to fell a Greater Daemon. However, if a GM wishes to, he can limit the number of Infamy Points that a Heretic spends in a single encounter (not limiting the overall number of Infamy Points). This forces to the Heretics to be a bit cautious in managing their Infamy Point resources. The limit is up the GM, but the suggested number is half.
+
+#### False Repentance (BC)
+
+Only the truly terrified and desperate would actually shrink from the dark powers they once embraced. Still, it does happen that a man suddenly sees himself on the very edge of becoming a mindless beast of Chaos and retreats from the path of destiny. Such a cowardly act may stave off the ravages of mutation for a time, but it comes with a great loss of respect. For every point a character reduces his Infamy by, he may remove 2 Corruption Points. However, the Ruinous Powers are never pleased with those who forsake them. Inevitably the Heretic will give in to the draw of power. The next time he rolls to determine a Gift of the Gods, he may not try to gain a Reward instead, and may not modify the result by his Infamy Bonus.
+
+_Source: BC Game Master's Kit, p. 30–31_

@@ -3,7 +3,7 @@ title: "Master Rothber Sydom"
 slug: master-rothber-sydom
 type: npc
 created: 2026-12-26
-updated: 2026-12-27
+updated: 2026-12-28
 lines: [dh1]
 tags: [npc, heretics-and-cultists, line-dh1]
 sources:
@@ -31,7 +31,7 @@ sources:
 
 **Talents:** Favored of the Warp, [Foresight](../talents/foresight.md), [Lightning Reflexes](../talents/lightning-reflexes.md), [Sorcerer](../talents/sorcerer.md), [Master Sorcerer](../talents/master-sorcerer.md) (Psy 4), [Sublime Arts](../talents/sublime-arts.md), [Touched By the Fates](../talents/touched-by-the-fates.md) (3 [Fate Points](../rules/fate-points.md#using-fate-points-dh1)), [Melee Weapon Training](../talents/melee-weapon-training.md) (Primitive), [Pistol Training](../talents/pistol-training.md) (SP), [Resistance](../talents/resistance.md) (Psychic, Poisons, Disease)
 
-**Traits:** Dark Pact, [From Beyond](../traits/from-beyond.md), [Unnatural Toughness](../traits/unnatural-characteristic.md) (x3), [Unnatural Willpower](../traits/unnatural-characteristic.md) (x3)
+**Traits:** [Dark Pact](../dark-arts/dark-pacts.md), [From Beyond](../traits/from-beyond.md), [Unnatural Toughness](../traits/unnatural-characteristic.md) (x3), [Unnatural Willpower](../traits/unnatural-characteristic.md) (x3)
 
 **Armour:** None
 

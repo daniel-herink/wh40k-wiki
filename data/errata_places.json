@@ -1826,7 +1826,9 @@
 "archetypes/archetypes#Chaos Space Marine implants"
 ],
 "bc p4 Commodity Stalls (page 11): The sentence “Each Heretic can make an Inf": [],
-"bc p4 Sacrificing Infamy (page 29): The last sentence “Infamy Sacrifices are": [],
+"bc p4 Sacrificing Infamy (page 29): The last sentence “Infamy Sacrifices are": [
+  "rules/infamy#Sacrificing Infamy (BC)"
+ ],
 "bc p4 Rewards (page 44): This paragraph “Characters who successfully complet": [],
 "bc p5 Question: Some Archetypes allow characters to chose weapons that do no": [
 "archetypes/archetypes"

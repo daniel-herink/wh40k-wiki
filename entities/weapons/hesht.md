@@ -3,7 +3,7 @@ title: "Hesht"
 slug: hesht
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-28
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -25,6 +25,12 @@ Hesht is a dagger with two parallel blades of twisted metal like the teeth of a 
 
 _Source: DH1 The Radical's Handbook, p. 183 (described under “Hesht: Granter of Vengeance”)_
 
+## Special rules
+
+Hesht contains a Bound Daemon (WP 40) with the Aetheric Render and Heart Seeker attributes. In addition, every time Hesht kills a victim outright (either through inflicting damage or because of its Aetheric Render attribute), the wielder must make a [Daemonic Mastery test](../dark-arts/chaos-rituals.md).
+
+_Source: DH1 The Radical's Handbook, p. 183_
+
 ## Table notes
 
-- † All daemon weapons have the The Beast Within, Lethality and Uncanny Resilience attributes in addition to (DH1 The Radical's Handbook, p. 183)
+- † All [daemon weapons](../dark-arts/daemon-weapons.md) have the The Beast Within, Lethality and Uncanny Resilience attributes in addition to (DH1 The Radical's Handbook, p. 183)

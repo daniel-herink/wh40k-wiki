@@ -3,7 +3,7 @@ title: "Daemonhost"
 slug: daemonhost
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-28
 lines: [dh1]
 tags: [creature, daemons-unaligned, line-dh1]
 sources:
@@ -16,7 +16,7 @@ sources:
 
 **Group:** [Daemons, unaligned](../creature-categories/daemons-unaligned.md)
 
-Daemonhosts are unholy creations of foul and dangerous rituals in which a powerful Daemon is bound into a living human host body and enslaved to its creator’s will. An utterly foul act, the creation of a Daemonhost condemns the soul of the host body to eternal torment and provides a lasting home in the universe for a Daemon to work its evil. Despite the horror of their creation, there are those within the Inquisition itself, it is said, who have dared to replicate the act, hoping to turn their creations against enemies of the Imperium. Unfortunately, Daemonhosts are not only the preserve of a handful of Radical Inquisitors. Insane dabblers in proscribed knowledge and the most powerful of cults have also been known to create Daemonhosts to serve them in their designs. Daemons do not rest easily under the will of any mortal, and to earn the enmity of such a creature is to gain an immortal enemy, so a Daemonhost’s creator is faced with a dangerous conundrum: the more powerful the Daemonhost created, the weaker the bindings of the Daemon.
+[Daemonhosts](../dark-arts/daemonhosts.md) are unholy creations of foul and dangerous rituals in which a powerful Daemon is bound into a living human host body and enslaved to its creator’s will. An utterly foul act, the creation of a Daemonhost condemns the soul of the host body to eternal torment and provides a lasting home in the universe for a Daemon to work its evil. Despite the horror of their creation, there are those within the Inquisition itself, it is said, who have dared to replicate the act, hoping to turn their creations against enemies of the Imperium. Unfortunately, Daemonhosts are not only the preserve of a handful of Radical Inquisitors. Insane dabblers in proscribed knowledge and the most powerful of cults have also been known to create Daemonhosts to serve them in their designs. Daemons do not rest easily under the will of any mortal, and to earn the enmity of such a creature is to gain an immortal enemy, so a Daemonhost’s creator is faced with a dangerous conundrum: the more powerful the Daemonhost created, the weaker the bindings of the Daemon.
 
 ### Daemonhost Generator
 

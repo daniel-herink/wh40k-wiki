@@ -3,7 +3,7 @@ title: "Abbot Tamas of Shale"
 slug: abbot-tamas-of-shale
 type: npc
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-28
 lines: [dh1]
 tags: [npc, people-of-the-imperium, line-dh1]
 sources:
@@ -30,7 +30,7 @@ sources:
 
 **Talents:** [Melee Weapon Training](../talents/melee-weapon-training.md) (Primitive), [Pistol Training](../talents/pistol-training.md) (SP), [Resistance](../talents/resistance.md) (Disease, Poisons, Psychic), Sorcery (effective Psy Rating 2), [Strong Minded](../talents/strong-minded.md), [Unshakeable Faith](../talents/unshakeable-faith.md)
 
-**Traits:** Dark Pact, Mutation (Corpulent Flesh)
+**Traits:** [Dark Pact](../dark-arts/dark-pacts.md), Mutation (Corpulent Flesh)
 
 **Armour:** Natural armour (All 4)
 

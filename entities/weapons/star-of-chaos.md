@@ -3,7 +3,7 @@ title: "Star of Chaos"
 slug: star-of-chaos
 type: weapon
 created: 2026-12-22
-updated: 2026-12-26
+updated: 2026-12-28
 lines: [bc]
 tags: [weapon, line-bc]
 sources:
@@ -29,7 +29,7 @@ _Source: BC Tome of Decay, p. 53 (described under “Star of Chaos”)_
 
 ## Category notes
 
-**Melee Weapons** (BC Tome of Decay, p. 44): Weapons blessed by Nurgle often appear as though ready to crumble or break. Their decrepit forms belie their true lethality, however. Even the slightest cut can bring death to thousands. Infused with plagues created within the depths of Nurgle’s Garden, the Fly Lord’s weapons dispense infections and maladies to all those who refuse the Plague Father’s gifts. Some of these weapons are Daemon Weapons, which are described on page 194 of the Black Crusade Core Rulebook.
+**Melee Weapons** (BC Tome of Decay, p. 44): Weapons blessed by Nurgle often appear as though ready to crumble or break. Their decrepit forms belie their true lethality, however. Even the slightest cut can bring death to thousands. Infused with plagues created within the depths of Nurgle’s Garden, the Fly Lord’s weapons dispense infections and maladies to all those who refuse the Plague Father’s gifts. Some of these weapons are [Daemon Weapons](../dark-arts/daemon-weapons.md), which are described on page 194 of the Black Crusade Core Rulebook.
 
 ## Table notes
 

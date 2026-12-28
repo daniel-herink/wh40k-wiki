@@ -3,7 +3,7 @@ title: "Sin Eater (DH1)"
 slug: sin-eater-dh1
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2026-12-28
 lines: [dh1]
 tags: [alternate-rank, line-dh1]
 sources:
@@ -37,7 +37,7 @@ Careers: [Arbitrator](../careers/arbitrator-dh1.md), [Assassin](../careers/assas
 
 Sin Scarred
 
-Your flesh has been covered with tattoos, brands and ritual scars. These marks, both sacred and profane, grant you the Unnatural Toughness (x2) Trait when reducing Damage from daemons (both ranged and melee attacks), Psychic Powers, psy-active weapons (such as Daemon Weapons or Force Weapons) and Holy Damage. You also gain a +20 bonus to your Willpower for the purposes of Daemonic Mastery Tests or when determining the character’s Willpower in comparison to that of a Daemon Weapon (see the Beast Within rule for Daemon Weapons on page 179 of the Dark Arts chapter in this book).
+Your flesh has been covered with tattoos, brands and ritual scars. These marks, both sacred and profane, grant you the Unnatural Toughness (x2) Trait when reducing Damage from daemons (both ranged and melee attacks), Psychic Powers, psy-active weapons (such as [Daemon Weapons](../dark-arts/daemon-weapons.md) or Force Weapons) and Holy Damage. You also gain a +20 bonus to your Willpower for the purposes of [Daemonic Mastery Tests](../dark-arts/chaos-rituals.md) or when determining the character’s Willpower in comparison to that of a Daemon Weapon (see the Beast Within rule for Daemon Weapons on page 179 of the Dark Arts chapter in this book).
 
 ## Advances
 
