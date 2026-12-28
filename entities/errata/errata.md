@@ -3,7 +3,7 @@ title: "Errata and FAQ"
 slug: errata
 type: index
 created: 2026-12-27
-updated: 2026-12-27
+updated: 2026-12-28
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [errata, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -21,8 +21,8 @@ The printed rules of the wiki stay as they are; the corrections stand on the pag
 
 | Game line | Document | Entries | Quoted on other pages |
 |---|---|---|---|
-| [Dark Heresy (1st ed.)](errata-dh1.md) | DH1 Errata v3.0 | 256 | 245 |
-| [Rogue Trader](errata-rt.md) | RT Living Errata v1.4 | 169 | 168 |
+| [Dark Heresy (1st ed.)](errata-dh1.md) | DH1 Errata v3.0 | 256 | 248 |
+| [Rogue Trader](errata-rt.md) | RT Living Errata v1.4 | 169 | 169 |
 | [Deathwatch](errata-dw.md) | DW Living Errata v1.1 | 133 | 126 |
 | [Black Crusade](errata-bc.md) | BC Errata | 74 | 70 |
 | [Only War](errata-ow.md) | OW Living Errata v1.0 | 41 | 41 |

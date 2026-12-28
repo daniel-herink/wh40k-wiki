@@ -363,6 +363,32 @@
    "source": "dh1/dh1-darkheresy-errata-v3-0 p2"
   }
  ],
+ "rules/availability": [
+  {
+   "item": "Availability (DH1)",
+   "line": "dh1",
+   "key": "The example on page 126 includes an error in its last parenthetic statement. It should read “...gaining a +30 ",
+   "text": "The example on page 126 includes an error in its last parenthetic statement. It should read “...gaining a +30 bonus...” instead of “...gaining a +20 bonus...”",
+   "cite": "_Source: DH1 Errata v3.0, p. 2_",
+   "source": "dh1/dh1-darkheresy-errata-v3-0 p2"
+  },
+  {
+   "item": "Availability (DH1)",
+   "line": "dh1",
+   "key": "Table 5-3: Consequences of Availability on page 126 should list the following difficulties and modifiers: Easy",
+   "text": "Table 5-3: Consequences of Availability on page 126 should list the following difficulties and modifiers: Easy +30, Routine +20, Ordinary +10, Challenging +0, Difficult –10, Hard –20, Very Hard –30.",
+   "cite": "_Source: DH1 Errata v3.0, p. 2_",
+   "source": "dh1/dh1-darkheresy-errata-v3-0 p2"
+  },
+  {
+   "item": "Availability (DH1)",
+   "line": "dh1",
+   "key": "Table 5-4: Availability by Population on page 126 should not list difficulties of “Very Easy.” All instances o",
+   "text": "Table 5-4: Availability by Population on page 126 should not list difficulties of “Very Easy.” All instances of “Very Easy” in that table should instead read “Automatic.”",
+   "cite": "_Source: DH1 Errata v3.0, p. 2_",
+   "source": "dh1/dh1-darkheresy-errata-v3-0 p2"
+  }
+ ],
  "psychic-powers/telekinetic-shield": [
   {
    "item": "",
@@ -3651,6 +3677,16 @@
    "line": "rt",
    "key": "Psychic Technique (page 104): The description of Psychic Technique should be changed to read: “Either through ",
    "text": "Psychic Technique (page 104): The description of Psychic Technique should be changed to read: “Either through training or natural development, the Explorer has learned an additional Psychic Technique. Once this Talent has been selected, the Explorer must select one new Psychic Technique in any Discipline he possesses that possesses an xp cost equal to or lower than the xp cost of the Talent. Then, the Explorer spends xp equal to the cost of the Technique selected (if the Explorer cannot spend this xp for any reason, he may not select this Talent). Note: this Talent is unique in that the Explorer will not spend the xp cost listed in the Advance Tables of his Career in order to purchase it, but the xp cost of the Technique itself. The xp cost listed in the Advance Tables is provides solely to determine which Psychic Techniques may be selected via that particular Talent.”",
+   "cite": "_Source: RT Living Errata v1.4, p. 3_",
+   "source": "rt/rt-errata-v-1-4-hq p3"
+  }
+ ],
+ "rules/weapon-profiles": [
+  {
+   "item": "Weapons (RT)",
+   "line": "rt",
+   "key": "Weapon Classes (page 114): The Class heading at the bottom of the second paragraph reads: “Describes what clas",
+   "text": "Weapon Classes (page 114): The Class heading at the bottom of the second paragraph reads: “Describes what class the weapon is, either an exotic, melee, thrown, pistol, basic, or heavy weapon.” It should instead read “Describes the weapon’s Class. Weapon Classes include Melee, Thrown, Pistol, Basic, and Heavy.”",
    "cite": "_Source: RT Living Errata v1.4, p. 3_",
    "source": "rt/rt-errata-v-1-4-hq p3"
   }

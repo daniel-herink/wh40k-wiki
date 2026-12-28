@@ -3,7 +3,7 @@ title: "Tempest Blade (DW)"
 slug: tempest-blade-dw
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-27
+updated: 2026-12-28
 lines: [dw]
 tags: [advanced-speciality, line-dw]
 sources:
@@ -21,7 +21,7 @@ But Tempest Blades are far more than veteran squads, for they embody much of the
 
 ## Requirements
 
-**Requirements:** Storm Wardens only, Rank 5 or more, [Renown](../rules/missions.md#renown-dw) 40+, WS 50+, must be nominated to succeed a previous Tempest Blade, cannot be an Apothecary, Devastator, or Techmarine
+**Requirements:** Storm Wardens only, Rank 5 or more, [Renown](../rules/requisition.md#renown-dw) 40+, WS 50+, must be nominated to succeed a previous Tempest Blade, cannot be an Apothecary, Devastator, or Techmarine
 
 **Cost:** 2,000xp
 
@@ -29,7 +29,7 @@ Talents and traits introduced here: [Two-Handed Weapon Expertise](../talents/two
 
 ## Tempest blade wargear
 
-Tempest Blades gain a Master-Crafted two-handed melee weapon worth no more than 50 [Requisition](../rules/missions.md#setting-requisition-dw) as standard issue wargear (see page 28 of the DEATHWATCH Core Rulebook). If the character obtains a more powerful two-handed melee weapon (such as a relic, using the Signature Wargear (Hero) Talent), that weapon replaces the one gained by entering this Advanced Speciality.
+Tempest Blades gain a Master-Crafted two-handed melee weapon worth no more than 50 [Requisition](../rules/requisition.md#requisition-dw) as standard issue wargear (see page 28 of the DEATHWATCH Core Rulebook). If the character obtains a more powerful two-handed melee weapon (such as a relic, using the Signature Wargear (Hero) Talent), that weapon replaces the one gained by entering this Advanced Speciality.
 
 ## Tempest blade special ability: by their deaths are they known
 

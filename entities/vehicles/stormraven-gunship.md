@@ -3,7 +3,7 @@ title: "Stormraven Gunship"
 slug: stormraven-gunship
 type: vehicle
 created: 2026-12-26
-updated: 2026-12-27
+updated: 2026-12-28
 lines: [dw]
 tags: [vehicle, aircraft-and-attack-craft, line-dw]
 sources:
@@ -31,7 +31,7 @@ sources:
 
 **Carrying Capacity:** 12 Space Marines in power armour (or 6 with jump packs) and 1 Dreadnought or 12 tonnes of cargo carried by the rear cargo grapples
 
-**[Renown](../rules/missions.md#renown-dw):** Distinguished
+**[Renown](../rules/requisition.md#renown-dw):** Distinguished
 
 ### Weapons
 

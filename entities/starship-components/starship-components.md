@@ -3,7 +3,7 @@ title: "Starship Components"
 slug: starship-components
 type: index
 created: 2026-12-27
-updated: 2026-12-27
+updated: 2026-12-28
 lines: [rt]
 tags: [starship-component, index, line-rt]
 sources:

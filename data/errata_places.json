@@ -21,9 +21,15 @@
 "talents/minor-psychic-power",
 "talents/psy-rating"
 ],
-"dh1 p2 The example on page 126 includes an error in its last parenthetic stat": [],
-"dh1 p2 Table 5-3: Consequences of Availability on page 126 should list the fo": [],
-"dh1 p2 Table 5-4: Availability by Population on page 126 should not list diff": [],
+"dh1 p2 The example on page 126 includes an error in its last parenthetic stat": [
+"rules/availability#Availability (DH1)"
+],
+"dh1 p2 Table 5-3: Consequences of Availability on page 126 should list the fo": [
+"rules/availability#Availability (DH1)"
+],
+"dh1 p2 Table 5-4: Availability by Population on page 126 should not list diff": [
+"rules/availability#Availability (DH1)"
+],
 "dh1 p2 The threshold for the Telekinetic Shield described on page 177 should ": [
 "psychic-powers/telekinetic-shield"
 ],
@@ -838,7 +844,9 @@
 "rt p3 Psychic Technique (page 104): The description of Psychic Technique sho": [
 "talents/psychic-technique"
 ],
-"rt p3 Weapon Classes (page 114): The Class heading at the bottom of the seco": [],
+"rt p3 Weapon Classes (page 114): The Class heading at the bottom of the seco": [
+"rules/weapon-profiles#Weapons (RT)"
+],
 "rt p3 Storm Quality (page 117): Add the following sentence: “As every shot w": [
 "qualities/storm-quality"
 ],

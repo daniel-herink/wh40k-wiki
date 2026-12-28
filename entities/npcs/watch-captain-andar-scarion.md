@@ -3,7 +3,7 @@ title: "Watch Captain Andar Scarion"
 slug: watch-captain-andar-scarion
 type: npc
 created: 2026-12-25
-updated: 2026-12-27
+updated: 2026-12-28
 lines: [dw]
 tags: [npc, people-of-the-imperium, line-dw]
 sources:
@@ -59,6 +59,6 @@ A member of the Astral Claws Chapter, Scarion’s arrival at Watch Fortress Erio
 
 ### Using Watch Captain Scarion
 
-Andar Scarion’s focus is primarily upon the Canis Salient, and consequently Kill-teams assigned to him will be operating almost exclusively within that region. Scarion’s efforts to limit Ebongrave’s interference in Deathwatch operations typically allow for a wide variety of missions to be undertaken—overt cooperation with Canis Salient forces is made possible through Scarion’s careful management, while covert missions benefit from his actions to prevent news reaching the Lord Commander. A Kill-team under Scarion’s authority is expected to perform in an exemplary manner—nothing short of perfection is sufficient, and failure to match his expectations can result in the loss of renown. For every two Objectives a Kill-team fails to complete during a mission while under Scarion’s command, every member of the Kill-team loses 1 point of [Renown](../rules/missions.md#renown-dw).
+Andar Scarion’s focus is primarily upon the Canis Salient, and consequently Kill-teams assigned to him will be operating almost exclusively within that region. Scarion’s efforts to limit Ebongrave’s interference in Deathwatch operations typically allow for a wide variety of missions to be undertaken—overt cooperation with Canis Salient forces is made possible through Scarion’s careful management, while covert missions benefit from his actions to prevent news reaching the Lord Commander. A Kill-team under Scarion’s authority is expected to perform in an exemplary manner—nothing short of perfection is sufficient, and failure to match his expectations can result in the loss of renown. For every two Objectives a Kill-team fails to complete during a mission while under Scarion’s command, every member of the Kill-team loses 1 point of [Renown](../rules/requisition.md#renown-dw).
 
 _Source: DW The Jericho Reach, p. 77–78_

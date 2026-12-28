@@ -3,7 +3,7 @@ title: "Deathwatch Keeper (DW)"
 slug: deathwatch-keeper-dw
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-27
+updated: 2026-12-28
 lines: [dw]
 tags: [advanced-speciality, line-dw]
 sources:
@@ -32,7 +32,7 @@ In some regions, Watch Stations must be permanently manned due to the dire natur
 
 ## Requirements
 
-**Requirements:** Rank 5 or more, Fellowship 40+, [Renown](../rules/missions.md#renown-dw) 50+
+**Requirements:** Rank 5 or more, Fellowship 40+, [Renown](../rules/requisition.md#renown-dw) 50+
 
 **Cost:** 3000 xp
 

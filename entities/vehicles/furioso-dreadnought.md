@@ -3,7 +3,7 @@ title: "Furioso Dreadnought"
 slug: furioso-dreadnought
 type: vehicle
 created: 2026-12-26
-updated: 2026-12-27
+updated: 2026-12-28
 lines: [dw]
 tags: [vehicle, space-marines, line-dw]
 sources:
@@ -36,7 +36,7 @@ sources:
 
 **Carrying Capacity:** None
 
-**[Renown](../rules/missions.md#renown-dw):** Hero * Uses Pilot Stats
+**[Renown](../rules/requisition.md#renown-dw):** Hero * Uses Pilot Stats
 
 ### Special rules
 

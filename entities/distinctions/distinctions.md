@@ -3,7 +3,7 @@ title: "Distinctions and Marks of Distinction"
 slug: distinctions
 type: rules
 created: 2026-12-27
-updated: 2026-12-27
+updated: 2026-12-28
 lines: [dw]
 tags: [distinction, line-dw]
 sources:
@@ -107,7 +107,7 @@ Within a Space Marine Chapter there are those who will rise to greatness and pos
 
 **Cost:** 600 xp
 
-There are countless worlds that owe a great debt to the Adeptus Astartes, and countless peoples and organisations which would not exist without their intervention. Sometimes, however, this debt is publicly recognised and formalised, such as when an Imperial Guard Regiment is saved from annihilation by the actions of the Adeptus Astartes or a when a planetary lord is rescued from certain death. Thereafter, the Battle-Brother will always be able to count on this bond and the un-repaid debt it represents. Not as all-encompassing as Lord of the Domain or Universal [Renown](../rules/missions.md#renown-dw), this Mark of Distinction instead singles out a sole organisation or important person and puts then in debt to the Battle-Brother. Whenever he deals with that person or organisation, he may add a +10 bonus to any Interaction Skills and gains an additional bonus degree of success to any successful Interaction Skill Test. The real benefit of this Mark, however, is the role-playing potential that such an unflagging ally represents and the Battle-Brother can use it to ask for favour, information, or support.
+There are countless worlds that owe a great debt to the Adeptus Astartes, and countless peoples and organisations which would not exist without their intervention. Sometimes, however, this debt is publicly recognised and formalised, such as when an Imperial Guard Regiment is saved from annihilation by the actions of the Adeptus Astartes or a when a planetary lord is rescued from certain death. Thereafter, the Battle-Brother will always be able to count on this bond and the un-repaid debt it represents. Not as all-encompassing as Lord of the Domain or Universal [Renown](../rules/requisition.md#renown-dw), this Mark of Distinction instead singles out a sole organisation or important person and puts then in debt to the Battle-Brother. Whenever he deals with that person or organisation, he may add a +10 bonus to any Interaction Skills and gains an additional bonus degree of success to any successful Interaction Skill Test. The real benefit of this Mark, however, is the role-playing potential that such an unflagging ally represents and the Battle-Brother can use it to ask for favour, information, or support.
 
 ### Enduring Name
 
@@ -119,7 +119,7 @@ It is the hope of all Battle-Brothers that their deeds will live on beyond their
 
 **Cost:** 1000 xp
 
-The ranking system within the Deathwatch is different than that of other Chapters, and the glory and standing of individual Killteams counts for a great deal when measuring a Battle-Brother against his peers. Sometimes though great deeds and peerless performance in battle, a Battle-Brother will make a name for his Kill-team in the eyes of his commanders and earn a special place within the ranks of the Deathwatch. This Mark of Distinction allows the Battle-Brother, and his Kill-team, greater leeway when dealing with the Deathwatch and more favourable treatment for both requisition and choice of Missions. The Battle-Brother may add +10 to his Renown when determining what he can [Requisition](../rules/missions.md#setting-requisition-dw) for Missions as well as +20 to his Requisition total for each Mission. At the GM’s discretion, he may also allow the Battle-Brother to make special requests of the Deathwatch pertaining to things like Mission deployment and what kind of support they might have. If more than one member of the Killteam has this Mark of Distinction, they may add together their bonuses when making Requisitions.
+The ranking system within the Deathwatch is different than that of other Chapters, and the glory and standing of individual Killteams counts for a great deal when measuring a Battle-Brother against his peers. Sometimes though great deeds and peerless performance in battle, a Battle-Brother will make a name for his Kill-team in the eyes of his commanders and earn a special place within the ranks of the Deathwatch. This Mark of Distinction allows the Battle-Brother, and his Kill-team, greater leeway when dealing with the Deathwatch and more favourable treatment for both requisition and choice of Missions. The Battle-Brother may add +10 to his Renown when determining what he can [Requisition](../rules/requisition.md#requisition-dw) for Missions as well as +20 to his Requisition total for each Mission. At the GM’s discretion, he may also allow the Battle-Brother to make special requests of the Deathwatch pertaining to things like Mission deployment and what kind of support they might have. If more than one member of the Killteam has this Mark of Distinction, they may add together their bonuses when making Requisitions.
 
 ### Greater Authority
 

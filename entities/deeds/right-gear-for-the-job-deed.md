@@ -3,7 +3,7 @@ title: "Right Gear for the Job"
 slug: right-gear-for-the-job-deed
 type: deed
 created: 2026-12-27
-updated: 2026-12-27
+updated: 2026-12-28
 lines: [dw]
 tags: [deed, line-dw]
 sources:
@@ -24,9 +24,9 @@ Deathwatch [Deed](deeds.md), bought with starting experience at character creati
 
 ## Effects
 
-**Talents:** The Character gains the benefit of the [Signature Wargear](../talents/signature-wargear.md) Talent, with the following modifications. Choose one piece of gear from the following list: Flamer, Combi-Flamer, Hand Flamer, Plasma Pistol, Astartes Shotgun, Astartes Sniper Rifle, Astartes Chainsword, Astartes Power Sword, [Best-craftsmanship](../qualities/craftsmanship.md) Astartes Scout Armour, Astartes Combat Shield. This piece of wargear must be selected at character generation and does not change unless the Signature Wargear Talent is received again. Note that the item’s [Renown](../rules/missions.md#renown-dw) requirements do not apply.
+**Talents:** The Character gains the benefit of the [Signature Wargear](../talents/signature-wargear.md) Talent, with the following modifications. Choose one piece of gear from the following list: Flamer, Combi-Flamer, Hand Flamer, Plasma Pistol, Astartes Shotgun, Astartes Sniper Rifle, Astartes Chainsword, Astartes Power Sword, [Best-craftsmanship](../qualities/craftsmanship.md) Astartes Scout Armour, Astartes Combat Shield. This piece of wargear must be selected at character generation and does not change unless the Signature Wargear Talent is received again. Note that the item’s [Renown](../rules/requisition.md#renown-dw) requirements do not apply.
 
-**Talents (errata):** The Character gains the benefit of the [Signature Wargear](../talents/signature-wargear.md) Talent, with the following modifications. Choose one piece of gear from the following list: Flamer, Combi-Flamer, Hand Flamer, Plasma Pistol, Astartes Shotgun, Astartes Sniper Rifle, Astartes Chainsword, Astartes Power Sword, [Master-craftsmanship](../qualities/craftsmanship.md) Astartes Scout Armour, Astartes Combat Shield. This piece of wargear must be selected at character generation and does not change unless the Signature Wargear Talent is received again. Note that the item’s [Renown](../rules/missions.md#renown-dw) requirements do not apply.<!--corrected-->
+**Talents (errata):** The Character gains the benefit of the [Signature Wargear](../talents/signature-wargear.md) Talent, with the following modifications. Choose one piece of gear from the following list: Flamer, Combi-Flamer, Hand Flamer, Plasma Pistol, Astartes Shotgun, Astartes Sniper Rifle, Astartes Chainsword, Astartes Power Sword, [Master-craftsmanship](../qualities/craftsmanship.md) Astartes Scout Armour, Astartes Combat Shield. This piece of wargear must be selected at character generation and does not change unless the Signature Wargear Talent is received again. Note that the item’s [Renown](../rules/requisition.md#renown-dw) requirements do not apply.<!--corrected-->
 
 ## Background
 

@@ -3,7 +3,7 @@ title: "Chapter Trappings"
 slug: chapter-trappings
 type: gear-category
 created: 2026-12-27
-updated: 2026-12-27
+updated: 2026-12-28
 lines: [dw]
 tags: [gear, chapter-trapping, line-dw]
 sources:
@@ -266,7 +266,7 @@ _Source: DW First Founding, p. 27_
 
 ### Vigil Brazier
 
-Amongst those who swear the Apocryphon Oath, the familiarity of the Promethean Cult is a solitary matter, for the Battle-Brothers upon the Vigil are isolated from the Chaplains and Brander-Priests who serve the Chapter. Solitude is not an unfamiliar thing to the Salamanders, for whom isolation is a natural part of the Promethean Cult’s practices, but the honourbranding that they use to mark their accomplishments is not so easily practiced alone. Nonetheless, many Salamanders upon the Vigil take with them a small, ritually-prepared brazier, an assortment of tools, and the training necessary to brand themselves in the wake of triumphant victories. At the end of any successful mission, roll a d10 for every point of [Renown](../rules/missions.md#renown-dw) earned during that mission; for each roll of a 10, the Battle-Brother gains an additional point of Renown.
+Amongst those who swear the Apocryphon Oath, the familiarity of the Promethean Cult is a solitary matter, for the Battle-Brothers upon the Vigil are isolated from the Chaplains and Brander-Priests who serve the Chapter. Solitude is not an unfamiliar thing to the Salamanders, for whom isolation is a natural part of the Promethean Cult’s practices, but the honourbranding that they use to mark their accomplishments is not so easily practiced alone. Nonetheless, many Salamanders upon the Vigil take with them a small, ritually-prepared brazier, an assortment of tools, and the training necessary to brand themselves in the wake of triumphant victories. At the end of any successful mission, roll a d10 for every point of [Renown](../rules/requisition.md#renown-dw) earned during that mission; for each roll of a 10, the Battle-Brother gains an additional point of Renown.
 
 _Source: DW First Founding, p. 27_
 

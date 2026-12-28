@@ -3,7 +3,7 @@ title: "Space Wolves Solo and Squad Mode Abilities (DW)"
 slug: space-wolves-solo-and-squad-mode-abilities-dw
 type: mode-abilities
 created: 2026-12-23
-updated: 2026-12-27
+updated: 2026-12-28
 lines: [dw]
 tags: [solo-mode, squad-mode, chapter, line-dw]
 sources:
@@ -39,7 +39,7 @@ _Source: DW Core Rulebook, p. 218_
 
 ### Hero's Saga
 
-The people of Fenris have a long and proud tradition of storytelling, recounting their history in the tales of their heroes, and the Space Wolves are no different, with every Battle-Brother seeking to forge a great saga of triumph, honour, and heroism over the course of their long lives. When taking an Oath with his Kill-Team, the Battle-Brother may swear his own oath, a promise of his future accomplishments and the saga that comes from them. While under this oath, the Battle-Brother will strive all the harder to achieve his personal goal. The sagas that the Battle-Brother could aspire towards are listed below—one, and only one, should be chosen before each mission. Each oath grants a benefit, but also comes with a requirement, and if this is not fulfilled, the Battle-Brother’s honour and skill will be in question, tarring his reputation and reducing his [Renown](../rules/missions.md#renown-dw) by 1d5 at the end of the mission.
+The people of Fenris have a long and proud tradition of storytelling, recounting their history in the tales of their heroes, and the Space Wolves are no different, with every Battle-Brother seeking to forge a great saga of triumph, honour, and heroism over the course of their long lives. When taking an Oath with his Kill-Team, the Battle-Brother may swear his own oath, a promise of his future accomplishments and the saga that comes from them. While under this oath, the Battle-Brother will strive all the harder to achieve his personal goal. The sagas that the Battle-Brother could aspire towards are listed below—one, and only one, should be chosen before each mission. Each oath grants a benefit, but also comes with a requirement, and if this is not fulfilled, the Battle-Brother’s honour and skill will be in question, tarring his reputation and reducing his [Renown](../rules/requisition.md#renown-dw) by 1d5 at the end of the mission.
 
 **Improvements:** This ability does not improve with rank.
 

@@ -3,7 +3,7 @@ title: "Thunderhawk Gunship"
 slug: thunderhawk-gunship
 type: vehicle
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-28
 lines: [dw]
 tags: [vehicle, aircraft-and-attack-craft, line-dw]
 sources:
@@ -33,7 +33,7 @@ sources:
 
 **Carrying Capacity:** 30 Space Marines or equivalent cargo
 
-**[Renown](../rules/missions.md#renown-dw):** Famed
+**[Renown](../rules/requisition.md#renown-dw):** Famed
 
 ### Weapons
 

@@ -3,7 +3,7 @@ title: "Lone Survivor"
 slug: lone-survivor-deed
 type: deed
 created: 2026-12-27
-updated: 2026-12-27
+updated: 2026-12-28
 lines: [dw]
 tags: [deed, line-dw]
 sources:
@@ -24,7 +24,7 @@ Deathwatch [Deed](deeds.md), bought with starting experience at character creati
 
 **Talents:** You gain the [Hatred](../talents/hatred.md) (Choose One) Talent.
 
-**Special:** The character is not allowed to be the leader until he reaches 60+ [Renown](../rules/missions.md#renown-dw) or atones for the losses of his Battle-Brothers by locating them or recovering their gene-seed. Should evidence of the lost Battle-Brothers be found, he must pass a Hard (–20) Willpower Test to resist immediately following up on it.
+**Special:** The character is not allowed to be the leader until he reaches 60+ [Renown](../rules/requisition.md#renown-dw) or atones for the losses of his Battle-Brothers by locating them or recovering their gene-seed. Should evidence of the lost Battle-Brothers be found, he must pass a Hard (–20) Willpower Test to resist immediately following up on it.
 
 ## Background
 

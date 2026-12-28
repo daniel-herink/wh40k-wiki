@@ -54,7 +54,12 @@ SPEC = {
     "endeavours": ("Endeavours", "Endeavours, Achievement Points and Misfortunes", {RT: [(277, "Endeavours", 286, None)]}),
     "infamy": ("Infamy", "Infamy Points, obtaining items and services, hordes of followers", {BC: [(305, "Infamy", 310, None)]}),
     "logistics": ("Logistics", "Logistics Rating and Tests", {OW: [(162, "Regimental Logistics", 164, "Standard Regimental Guardsman Kit")]}),
-    "requisition": ("Requisition", "availability, craftsmanship, damaged items and the Requisition test", {DH2: [(141, "Availability and Influence", 144, None)]}),
+    "availability": ("Availability, Craftsmanship and Money", "finding goods, how long it takes, what craftsmanship costs, income and currencies", {
+        DH1: [(125, "A Dark Age of Technology", 128, "Weapons")], RT: [(111, "Availability", 115, "Weapons")], BC: [(147, "Acquiring Equipment", 147, "Craftsmanship"), (148, "A Dark Age of Technology", 148, "Ranged Weapon Craftsmanship")]}),
+    "weapon-profiles": ("Weapon Classes and Profiles", "what the columns of the weapon tables mean, and the rules of each weapon class", {
+        DH1: [(128, "EAPONS W", 129, "Weapon Special Qualities")], RT: [(115, "Weapons", 116, "Weapon Special Qualities")], DW: [(141, "Weapons", 143, "Astartes Weapons")],
+        BC: [(148, "Weapons", 149, "Weapon Special Qualities")], OW: [(169, "Weapons", 170, "Weapon Special Qualities")], DH2: [(145, "Weapons", 146, "Weapon Special Qualities")]}),
+    "requisition": ("Requisition", "Requisition and Renown (DW); availability, craftsmanship, damaged items and the Requisition test (DH2)", {DW: [(139, "Requisition", 141, "Weapons")], DH2: [(141, "Availability and Influence", 144, None)]}),
     "influence-and-subtlety": ("Influence and Subtlety", "gaining, losing and using Influence and Subtlety", {DH2: [(269, "Influence and Subtlety", 278, "Social Interaction")]}),
     "exploration-and-investigation": ("Exploration and Investigation", "Exploration Challenges, investigations, clues and leads", {
         DH1: [(187, "Investigation", 187, "Combat")], RT: [(264, "Exploration", 265, "Movement")], DH2: [(281, "Investigation", 286, "Fear, Madness, and Damnation")]}),
@@ -62,8 +67,11 @@ SPEC = {
     "narrative-time": ("Narrative Time and Encounters", "encounters, travel, downtime, starvation", {DH2: [(265, "Narrative Time", 269, "Influence and Subtlety")]}),
     "reinforcement-characters": ("Reinforcement Characters", "calling in powerful allies", {DH2: [(295, "Reinforcement Characters", 296, None)]}),
 }
-GARBLED = {"estS T": "Tests", "OF ATE F": "The Role of Fate", "OVEMENT M": "Movement", "IFTING L": "Moving and Lifting", "IGHTING L": "Lighting", "LYING F": "Flying", "OMBAT C": "Combat", "InINitITiIaAtTIiVvEe Actions": "Initiative",
+GARBLED = {"ONEY M": "Money", "VAILABILITY A": "Availability", "RAFTSMANSHIP C": "Craftsmanship", "EAPONS W": "Weapons", "estS T": "Tests", "OF ATE F": "The Role of Fate", "OVEMENT M": "Movement", "IFTING L": "Moving and Lifting", "IGHTING L": "Lighting", "LYING F": "Flying", "OMBAT C": "Combat", "InINitITiIaAtTIiVvEe Actions": "Initiative",
            "NJURY I": "Injury", "NVESTIGATION I": "Investigation", "Injury A": "Injury", "Critical Damage CRITICAL DAMAGE": "Critical Damage", "Special Image SPECIAL DAMAGE": "Special Damage", "Other Actions The Attack": "Other Actions", "CONDITIONS AND SPECIAL": "Conditions and Special Damage", "FOR OTHERS": "Obtaining Items and Services for Others", "Low": "Low Altitude", "High": "High Altitude", "Hovering": "Hovering Altitude"}
+SEE = {"availability": "What craftsmanship does to weapons and armour is on [Craftsmanship](../qualities/craftsmanship.md). How each game line obtains goods: [Requisition](requisition.md) (DW, DH2), [Profit Factor and Acquisition](profit-factor-and-acquisition.md) (RT), [Infamy](infamy.md) (BC), [Logistics](logistics.md) (OW).",
+       "requisition": "How a Deathwatch Mission gets its Requisition rating, and how Renown is gained, is on [Missions](missions.md).",
+       "weapon-profiles": "What the special qualities do is under [Qualities](../qualities/qualities.md)."}
 SMALL = {"of", "and", "the", "in", "to", "a", "an", "for", "or", "on", "with", "from", "into", "as", "by", "at", "is", "it", "vs", "vs."}
 
 
@@ -74,6 +82,7 @@ def name_of(h):
     w = re.sub(r"(?i)^chapter [ivx]+: ", "", h).lower().split()
     h = " ".join(x if x in SMALL and i else re.sub(r"[a-z]", lambda m: m[0].upper(), x, count=1) for i, x in enumerate(w))
     h = re.sub(r"(?<=[-—/(])[a-z]", lambda m: m[0].upper(), h)
+    h = re.sub(r"(?<=\d)(St|Nd|Rd|Th)\b", lambda m: m[0].lower(), h)
     return re.sub(r"\b(Npcs?|Gm)\b", lambda m: m[0].upper().replace("S", "s"), h)
 
 
@@ -131,6 +140,11 @@ HEAD = [
 ]
 # move: (book, page, first words of the first and of the last paragraph to move, page, first words of the paragraph they go behind)
 MOVE = [
+    (DH1, 125, "to increase, decrease or halt", "to increase, decrease or halt", 125, "All Acolytes gain a monthly income"), (DH1, 126, "#### Calixian Currencies", "• **Scales or Fins**", 125, "You can use Thrones to gauge"),
+    (DH1, 127, "Table 5–4: Availability by Population", "Table 5–4: Availability by Population", 127, "Table 5–3: Consequences"), (DH1, 127, "Table 5–5: Availability and Time", "Table 5–5: Availability and Time", 127, "Just because a large community"),
+    (DH1, 128, "#### Bracing", "Bracing a weapon takes", 129, "Availability: This identifies the weapon"), (DH1, 128, "#### A Galaxy of Guns", "The Imperium is vast, and amongst", 128, "Bracing a weapon takes"),
+    (DW, 140, "Humanity is in constant competition", "Humanity is in constant competition", 140, "#### RESOURCES IN THE 41ST"), (DW, 140, "Table 5–1: Availability", "| Availability | Requisition Point", 140, "Humanity is in constant competition"),
+    (DW, 141, "Table 5–2: Renown", "| Renown Rating", 140, "The Mission’s difficulty alone"), (DW, 141, "Table 5–3: Craftsmanship", "| Craftsmanship Upgrade", 141, "Within the Imperium, the quality"),
     (DH1, 200, "two to one, your Weapon Skill", "two to one, your Weapon Skill", 199, "You have an advantage when you and your allies"), (DH1, 211, "breath for a number of minutes", "Shawnmaker has a TB of 3 and 9 Wounds", 211, "There are many ways to suffocate"),
     (RT, 240, "to make the test. If the test succeeds", "to make the test. If the test succeeds", 239, "Type: Reaction Subtype: Movement Dodge"), (RT, 277, "an Opposed Test (see page 232). The GM", "an Opposed Test (see page 232). The GM", 277, "An Influence Test is a way"),
     (DW, 233, "orbit or behind the lines. The GM", "orbit or behind the lines. The GM", 232, "@FRIENDLY FIRE"),
@@ -143,6 +157,19 @@ MOVE = [
 ]
 # text: (book, page, pattern, replacement); an empty paragraph goes
 TEXT = [
+    (DH1, 125, r"^Social Class Thrones/Month .*$", ""), (DH1, 126, r"^## (?=Calixian Currencies)", "#### "), (DH1, 125, r"^#### (?=A Dark Age of Technology)", "### "), (BC, 148, r"^#### (?=A DARK AGE OF TECHNOLOGY)", "### "),
+    (RT, 113, r"^#### (?=Craftsmanship$)", "### "), (RT, 113, r"^#### (?=Wealth and Acquisitions$)", "### "), (DW, 139, r"^#### (?=Requisition$)", "### "),
+    # the sidebar has stray spaces in its words; retyped from the page image, with the same letters
+    (DH1, 126, r"^hile Thrones are a.*$", "While Thrones are a common term throughout the sector, most citizens continue to use local names for currency. These can vary widely from one"),
+    (DH1, 126, r"^planet to the next and may.*$", "planet to the next and may even differ within a world itself. Some of the more prominent terms for Thrones within the Calixis Sector include: • **Scints, Scolds and Scabs**—These are all terms used in the hives of Scintilla, and have become synonyms with the most valuable denominations of the Thrones, based in no small part on that world’s excessive levels of wealth."),
+    (DH1, 126, r"^Soules—On.*$", "• **Soules**—On the war world of Iocanthos many believe that their money is forever stained by the blood of mercenaries, giving rise to the idea of trading in the souls of fallen warriors."),
+    (DH1, 126, r"^Rounds—Used.*$", "• **Rounds**—Used in the depths of Gunmetal City, where actual bullets are sometimes used as currency. • **Chips or Lumps**—In the mines and villages of Sepheris Secundus, life revolves around endless mining, to the point where chips and lumps of ore are synonymous with Thrones."),
+    (DH1, 126, r"^Lords and Ladies—On.*$", "• **Lords and Ladies**—On the medieval backwater of Acreage, each noble is responsible for minting his own coins, with the value of each make of coin being directly tied to the fortunes of the lord or lady whose likeness it bears."),
+    (DH1, 126, r"^Scales or Fins—O.*$", "• **Scales or Fins**—On the water world of Spectoris, fish are found in all aspects of life, to the point where being particularly flush with cash is often referred to as having a shoal of fins or looking a bit scaly."),
+    (DH1, 128, r"^Craftsmanship Cost Multiplier .*$", "| Craftsmanship | Cost Multiplier | Availability | |---|---|---| | Best | ×10 | Drop 2 steps | | Good | ×3 | Drop 1 step | | Common | ×1 | — | | Poor | ×1/2 | Increase 1 step |"),
+    (DH1, 127, r"massproduced", "mass-produced"), (RT, 112, r"drawnout", "drawn-out"), (RT, 113, r"^Rogue Trader can be wealth", "A Rogue Trader can be wealth"), (RT, 115, r"Gorgonpattern", "Gorgon-pattern"),
+    (DW, 139, r"^Victory is just a prelude to the next battle\.$", ""), (DW, 139, r"^–maxim of the Blood Ravens Chapter$", ""), (DW, 142, r"Killteam", "Kill-team"),
+    (DH2, 145, r"^here is no peace", "There is no peace"), (DH2, 145, r"semiautomatically", "semi-automatically"), (DH2, 145, r"razorsharp", "razor-sharp"),
     (DH1, 186, r"^th — Catechism of the Founding, Gunmetallicus 104\. A$", ""), (DH1, 191, r"^Each Location Second Third Fourth Fifth Additional Hit$", ""), (DH1, 211, r" ?Distance Fallen Damage .*$", ""),
     (RT, 251, r"^natural consequence", "A natural consequence"), (OW, 30, r"^he Test is the basic mechanic by which success or failure is Tdetermined", "The Test is the basic mechanic by which success or failure is determined"),
     (DH2, 278, r"^ierce warriors", "Fierce warriors"), (DH2, 276, r"^SKILL TEST SKILL TEST RESULT$", ""),
@@ -206,6 +233,28 @@ def repaired(rows, book):
 CRITICAL = {DH1: (203, 210), RT: (253, 260), DW: (253, 260), BC: (249, 256), OW: (259, 266), DH2: (235, 242)}      # pages with nothing but the critical effect tables
 CAP = re.compile(r"(?:#+ )?Table (\d+)\s*[–—-]\s*(\d+)\b")
 QUOTE = re.compile(r"[–—] ?[A-Z][^.]{3,120}\.?(?: [A-Z])?$|[“\"][^”]*”?(?: [–—].*)?$")
+
+
+PROFILE = re.compile(r"(?:^|(?<=[.:)”] )|(?<=[.:)”]))(Name|Class|Range|RoF \(Rate of Fire\)|Dam \(Damage\)|Pen \(Penetration\)|Clip|Rld \(Reload\)|Special|Wt \(Weight\)|Cost|Req \(Requisition\)|Renown|Availability): (?=[A-Z])")
+CLASSES = re.compile(r" ?• ?|(?<=\.) (?=(?:Melee weapons can be|Thrown weapons cover|Pistol weapons are|Basic weapons normally|Heavy weapons always|Vehicle weapons must))")
+
+
+def profile(xs):
+    """The explanation of the columns of a weapon table: a paragraph for each column, a list of the weapon classes and damage types."""
+    out = []
+    for x in xs:
+        at = [m.start() for m in PROFILE.finditer(x)]
+        for a, z in zip([0, *at], [*at, len(x)]):
+            if part := PROFILE.sub(r"**\1:** ", x[a:z].strip()):
+                first, *items = [y.strip() for y in CLASSES.split(part)]
+                out += ([first] if first else []) + (["\n".join("- " + re.sub(r"^((?:Melee|Thrown|Pistol|Basic|Heavy|Vehicle|[EIRX] \(\w+\)): )", lambda m: f"**{m[1].strip()}** ", y) for y in items)] if items else [])
+    n = 0
+    while n + 1 < len(out):                                  # a list that was cut by a page
+        if out[n].startswith("- ") and out[n + 1].startswith("- "):
+            out[n] += "\n" + out.pop(n + 1)
+        else:
+            n += 1
+    return out
 
 
 def main() -> int:
@@ -284,6 +333,11 @@ def main() -> int:
                         body += [y for x in keep for y in (*(unrolled(x) if x.startswith("|") else [x]), "")]
                     else:
                         keep = mended(keep)
+                        if slug == "weapon-profiles":
+                            keep = profile(keep)
+                        if name_of(h) == "Calixian Currencies":
+                            first, *items = re.split(r" ?• ", " ".join(keep))
+                            keep = [first, "\n".join("- " + y for y in items)]
                         if keep or [k for k in tabs if k in tables and k not in used and "Critical Effects" not in tables[k]["title"]]:
                             if not CAP.match(h):
                                 body += [f"{'###' if level < 4 else '####'} {name_of(h)} ({tag})", ""]
@@ -300,7 +354,7 @@ def main() -> int:
             body += [f"_Source: {source_label({'slug': b, 'line': meta[b]['line']}, meta)}, p. {lo}" + (f"–{hi}" if hi > lo else "") + "_", ""]
             src += [f'  - "{meta[b]["line"]}/{b} p{p}"' for p in sorted(set(seen))]
         pages[slug] = "\n".join(["---", f"title: {json.dumps(title)}", f"slug: {slug}", "type: rules", f"created: {today}", f"updated: {today}", f"lines: [{', '.join(lines)}]", f"tags: [rules, {', '.join('line-' + x for x in lines)}]",
-                                 "sources:", *src, "---", "", f"# {title}", "", *body])
+                                 "sources:", *src, "---", "", f"# {title}", "", *([f"**See also:** {SEE[slug]}", ""] if slug in SEE else []), *body])
     lines = [meta[b]["line"] for b in BOOKS]
     index = md(["Page", "Game lines", "Contents"], [[f"[{t}]({s}.md)", ", ".join(meta[b]["line"].upper() for b in BOOKS if b in sp), c] for s, (t, c, sp) in SPEC.items()])
     pages["rules"] = "\n".join(["---", 'title: "General Rules"', "slug: rules", "type: index", f"created: {today}", f"updated: {today}", f"lines: [{', '.join(lines)}]", "tags: [rules, index]", "sources:", *(f'  - "{meta[b]["line"]}/{b}"' for b in BOOKS), "---", "",

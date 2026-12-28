@@ -31,6 +31,9 @@ MISSED = [(163, 477, 99, "7"), (206, 619, 48, "1"), (218, 316, 165, "1"), (218, 
           (138, 96, 56, "1")]
 # tables whose row label stands beside the first line of its group, not its middle: heights where the rows start
 BANDS = {"Table 8–4: Combat Difficulty Summary": [72, 132, 212, 328, 340, 424, 542]}
+# whole tables retyped from the page image: title -> header, rows
+WHOLE = {"Table 5–3: Craftsmanship and Requisition Costs": (["Craftsmanship Upgrade", "Requisition Multiplier", "Renown Requirement"],
+         [["Common to Exceptional", "x 1.5", "Respected"], ["Exceptional to Master", "x 1.5", "Distinguished"], ["Common to Master", "x 2", "Distinguished"]])}
 ADVANCE_PAGES = [61, 62, 63, 64, 65, 66, 67, 68, 71, 75, 79, 83, 84, 87, 91]
 LAST_LINE = {84: 372}   # a sidebar follows the last table on this page
 ADV = ["Advance", "Cost", "Type", "Prerequisites"]
@@ -371,6 +374,7 @@ def main() -> int:
             rows = table(bs, y0, y1, cols, x1, label)
         if any(title == r[1] for r in RULES):
             rows = [[re.sub(r"^-(?=\d+$)", "–", c) for c in r] for r in rows]
+        head, rows = WHOLE.get(title, (head, rows))
         found.append((p, title, head, rows, note))
     found.sort(key=lambda f: f[0])
     text = [f"# Image-only tables: {slug}", "",

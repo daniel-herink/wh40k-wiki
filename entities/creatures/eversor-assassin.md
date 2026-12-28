@@ -3,7 +3,7 @@ title: "Eversor Assassin"
 slug: eversor-assassin
 type: creature
 created: 2026-12-26
-updated: 2026-12-27
+updated: 2026-12-28
 lines: [dh1, dh2]
 tags: [creature, people-of-the-imperium, line-dh1, line-dh2]
 sources:

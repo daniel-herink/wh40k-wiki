@@ -3,7 +3,7 @@ title: "Errata and FAQ: Rogue Trader"
 slug: errata-rt
 type: errata
 created: 2026-12-27
-updated: 2026-12-27
+updated: 2026-12-28
 lines: [rt]
 tags: [errata, line-rt]
 sources:
@@ -126,6 +126,8 @@ Psychic Technique (page 104): The description of Psychic Technique should be cha
 **On:** [Psychic Technique](../talents/psychic-technique.md)
 
 Weapon Classes (page 114): The Class heading at the bottom of the second paragraph reads: “Describes what class the weapon is, either an exotic, melee, thrown, pistol, basic, or heavy weapon.” It should instead read “Describes the weapon’s Class. Weapon Classes include Melee, Thrown, Pistol, Basic, and Heavy.”
+
+**On:** [Weapons (RT)](../rules/weapon-profiles.md)
 
 [Storm](../qualities/storm-quality.md) Quality (page 117): Add the following sentence: “As every shot with a Storm weapon is actually two shots, the weapon consumes double the amount of ammo the RoF indicates.”
 

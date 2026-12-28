@@ -3,7 +3,7 @@ title: "Defiler"
 slug: defiler
 type: creature
 created: 2026-12-25
-updated: 2026-12-27
+updated: 2026-12-28
 lines: [bc]
 tags: [creature, daemons-of-khorne, line-bc]
 sources:

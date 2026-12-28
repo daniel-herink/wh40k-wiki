@@ -210,7 +210,7 @@ def main() -> int:
         body += [y for x in text.split("\n") for y in (re.sub(r"^(Common|Good|Best|Exceptional|Master(?:-Crafted)?|Poor): ", r"**\1:** ", x), "")]
         body += [f"_Source: {source_label({'slug': b, 'line': line}, meta)}, p. {page}_", ""]
         src.append(f"{line}/{b} p{page}")
-    pages["craftsmanship.md"] = "\n".join(front("Craftsmanship", "craftsmanship", "quality-rules", src, LINE_ORDER) + ["What Poor, Good and Best craftsmanship (in Deathwatch: Exceptional and Master-Crafted) do to weapons and armour.", ""] + body)
+    pages["craftsmanship.md"] = "\n".join(front("Craftsmanship", "craftsmanship", "quality-rules", src, LINE_ORDER) + ["What Poor, Good and Best craftsmanship (in Deathwatch: Exceptional and Master-Crafted) do to weapons and armour. What craftsmanship does to price, Availability and Requisition is on [Availability, Craftsmanship and Money](../rules/availability.md) and [Requisition](../rules/requisition.md).", ""] + body)
     out = front("Weapon and armour qualities", FOLDER, "index", [f"{a['line']}/{a['slug']}" for xs in apps.values() for a in xs], LINE_ORDER)
     out += ["The words in the Special column of a weapon. A number in brackets, as in Blast (3), is the value called X in the rules. Rules for Poor, Good and Best items: [Craftsmanship](craftsmanship.md).", ""]
     for head, test in (("Official books", lambda xs: any(a["authority"] != "fan" for a in xs)), ("Fan-made", lambda xs: all(a["authority"] == "fan" for a in xs))):

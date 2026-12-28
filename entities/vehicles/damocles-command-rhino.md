@@ -3,7 +3,7 @@ title: "Damocles Command Rhino"
 slug: damocles-command-rhino
 type: vehicle
 created: 2026-12-26
-updated: 2026-12-27
+updated: 2026-12-28
 lines: [dw]
 tags: [vehicle, space-marines, line-dw]
 sources:
@@ -33,7 +33,7 @@ sources:
 
 **Carrying Capacity:** Up to 2 Space Marine commanders or equivalent cargo
 
-**[Renown](../rules/missions.md#renown-dw):** Distinguished
+**[Renown](../rules/requisition.md#renown-dw):** Distinguished
 
 ### Weapons
 

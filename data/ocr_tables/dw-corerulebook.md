@@ -1406,11 +1406,11 @@ OCR of tables drawn as images in the PDF (scripts/ocr_image_pages.py, scripts/oc
 
 ## p141 | Table 5–3: Craftsmanship and Requisition Costs
 
-| Craftsmanship Upgrade | Requisition Multiplier |
-|---|---|
-| Common to Exceptional | x 1.5 |
-| Exceptional to Master | x 1.5 |
-| Common to Master | x2 |
+| Craftsmanship Upgrade | Requisition Multiplier | Renown Requirement |
+|---|---|---|
+| Common to Exceptional | x 1.5 | Respected |
+| Exceptional to Master | x 1.5 | Distinguished |
+| Common to Master | x 2 | Distinguished |
 
 ## p144 | Table 5–4: Haywire Field Effects
 

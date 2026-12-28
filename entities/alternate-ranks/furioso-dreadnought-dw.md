@@ -3,7 +3,7 @@ title: "Furioso Dreadnought (DW)"
 slug: furioso-dreadnought-dw
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-27
+updated: 2026-12-28
 lines: [dw]
 tags: [advanced-speciality, line-dw]
 sources:
@@ -21,7 +21,7 @@ The Blood Angels Chapter is blessed with some of the most ancient Dreadnoughts i
 
 ## Requirements
 
-**Requirements:** 0 [Fate Points](../rules/fate-points.md#using-fate-points-dw), WS 60+, [Renown](../rules/missions.md#renown-dw) 80+, Must have performed a great deed, must be a Blood Angel
+**Requirements:** 0 [Fate Points](../rules/fate-points.md#using-fate-points-dw), WS 60+, [Renown](../rules/requisition.md#renown-dw) 80+, Must have performed a great deed, must be a Blood Angel
 
 **Cost:** 6000xp
 

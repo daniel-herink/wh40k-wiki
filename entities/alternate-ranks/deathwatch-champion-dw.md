@@ -3,7 +3,7 @@ title: "Deathwatch Champion (DW)"
 slug: deathwatch-champion-dw
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-27
+updated: 2026-12-28
 lines: [dw]
 tags: [advanced-speciality, line-dw]
 sources:
@@ -23,7 +23,7 @@ Deathwatch Champions are among the mightiest of the Emperor’s Chosen. A Deathw
 
 ## Requirements
 
-**Requirements:** Rank 4 or more, [Renown](../rules/missions.md#renown-dw) 40+, one or more Honours, WS 50+
+**Requirements:** Rank 4 or more, [Renown](../rules/requisition.md#renown-dw) 40+, one or more Honours, WS 50+
 
 **Cost:** 4000 xp
 

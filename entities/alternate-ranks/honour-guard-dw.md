@@ -3,7 +3,7 @@ title: "Honour Guard (DW)"
 slug: honour-guard-dw
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-27
+updated: 2026-12-28
 lines: [dw]
 tags: [advanced-speciality, line-dw]
 sources:
@@ -19,7 +19,7 @@ Many Chapters maintain a core of the most celebrated and experienced warriors, a
 
 ## Requirements
 
-**Requirements:** Ultramarines only, Rank 6+, [Renown](../rules/missions.md#renown-dw) 80+, WS 50+, must have the Duty Unto Death and Exemplar of Honour Talents, may not be a Librarian, Apothecary or Techmarine.
+**Requirements:** Ultramarines only, Rank 6+, [Renown](../rules/requisition.md#renown-dw) 80+, WS 50+, must have the Duty Unto Death and Exemplar of Honour Talents, may not be a Librarian, Apothecary or Techmarine.
 
 **Cost:** 5,000xp
 

@@ -3,7 +3,7 @@ title: "Warhound Titan Lupus Tempestus"
 slug: warhound-titan-lupus-tempestus
 type: vehicle
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-28
 lines: [dw]
 tags: [vehicle, titans-and-imperial-knights, line-dw]
 sources:
@@ -35,7 +35,7 @@ sources:
 
 **Carrying Capacity:** None
 
-**[Renown](../rules/missions.md#renown-dw):** Titans
+**[Renown](../rules/requisition.md#renown-dw):** Titans
 
 ### Weapons
 

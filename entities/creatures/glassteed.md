@@ -3,7 +3,7 @@ title: "Glassteed"
 slug: glassteed
 type: creature
 created: 2026-12-26
-updated: 2026-12-27
+updated: 2026-12-28
 lines: [dh2]
 tags: [creature, beasts-and-monsters, line-dh2]
 sources:

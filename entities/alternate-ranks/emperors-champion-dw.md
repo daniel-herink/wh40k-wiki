@@ -3,7 +3,7 @@ title: "Emperor's Champion (DW)"
 slug: emperors-champion-dw
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-27
+updated: 2026-12-28
 lines: [dw]
 tags: [advanced-speciality, line-dw]
 sources:
@@ -19,7 +19,7 @@ At the very height of the Siege of the Emperor’s Palace during the Horus Heres
 
 ## Requirements
 
-**Requirements:** Black Templars only, [Renown](../rules/missions.md#renown-dw) 60+, WS 50+, cannot be an Apothecary or Techmarine
+**Requirements:** Black Templars only, [Renown](../rules/requisition.md#renown-dw) 60+, WS 50+, cannot be an Apothecary or Techmarine
 
 **Cost:** 500xp. To become the Emperor’s Champion is no matter of training, but rather a calling that most Black Templars aspire to, but few ever achieve—to be chosen to serve as the Emperor’s Champion is to be chosen by the Emperor Himself. A Battle-Brother of the Black Templars Chapter who fulfils the requirements listed above may, during the Preparation phase of a Mission, take on the calling of the Emperor’s Champion. This represents the divine vision during the Battle-Brother’s prayer, followed by confession with a Chaplain (preferably a Black Templar, or other Son of Dorn) and being granted the sacred wargear from the Deathwatch armouries. For the duration of the mission, the character possesses the blessed and iconic wargear of the Emperor’s Champion, and benefits from the Emperor’s Champion special abilities “The Templar’s Vows” and “Slayer of Champions.” At the end of the mission, the character ceases being the Emperor’s Champion, relinquishing the wargear and losing access to the special abilities. The experience point expenditure is permanent. Becoming the Emperor’s Champion is a singular honour and few Space Marines attain that status more than once in their lives. Normally (except at the GM’s discretion), a character may only become the Emperor’s Champion once.
 

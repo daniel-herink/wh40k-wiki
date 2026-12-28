@@ -3,7 +3,7 @@ title: "Errata and FAQ: Dark Heresy (1st ed.)"
 slug: errata-dh1
 type: errata
 created: 2026-12-27
-updated: 2026-12-27
+updated: 2026-12-28
 lines: [dh1]
 tags: [errata, line-dh1]
 sources:
@@ -58,9 +58,15 @@ The Psy Rating 2 talent on page 120 should grant a character a number of Minor P
 
 The example on page 126 includes an error in its last parenthetic statement. It should read “...gaining a +30 bonus...” instead of “...gaining a +20 bonus...”
 
+**On:** [Availability (DH1)](../rules/availability.md)
+
 Table 5-3: Consequences of Availability on page 126 should list the following difficulties and modifiers: Easy +30, Routine +20, Ordinary +10, Challenging +0, Difficult –10, Hard –20, Very Hard –30.
 
+**On:** [Availability (DH1)](../rules/availability.md)
+
 Table 5-4: Availability by Population on page 126 should not list difficulties of “Very Easy.” All instances of “Very Easy” in that table should instead read “Automatic.”
+
+**On:** [Availability (DH1)](../rules/availability.md)
 
 The threshold for the Telekinetic Shield described on page 177 should be 17.
 

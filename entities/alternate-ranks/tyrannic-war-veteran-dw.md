@@ -3,7 +3,7 @@ title: "Tyrannic War Veteran (DW)"
 slug: tyrannic-war-veteran-dw
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-27
+updated: 2026-12-28
 lines: [dw]
 tags: [advanced-speciality, line-dw]
 sources:
@@ -29,7 +29,7 @@ Talents and traits introduced here: [Tyrannic War Stratagem](../talents/tyrannic
 
 In the decades since the First Tyrannic War, those who survived have passed on the grim lessons they have learnt to those who have not faced the Great Devourer. It has, since the earliest days of their impromptu brotherhood, been a tradition of the Tyrannic War Veterans to teach as much as to fight, spreading hard-won insight amongst Astartes of every Chapter, and to swear the Apocryphon Oath is one more route for this knowledge to be passed on. A Tyrannic War Veteran in Squad Mode may attempt to impart his knowledge and insight to his squad, his words guiding their deeds. The Battle-Brother may attempt to impart any Talent from the Tyrannic War Veteran Advances list, below, which is listed in italics and which the
 
-Battle-Brother has purchased. This requires a Full-Round Action and costs a single point of [Cohesion](../rules/cohesion-and-modes.md#cohesion-dw), at which point all those in Support Range of the Battle-Brother count as possessing the Talent until the end of the combat. In addition, the Battle-Brother gains the Hatred (Tyranids) Talent for free upon entering this Advanced Speciality, and gains 1d10 [Renown](../rules/missions.md#renown-dw) due to the recent memory of the First Tyrannic War.
+Battle-Brother has purchased. This requires a Full-Round Action and costs a single point of [Cohesion](../rules/cohesion-and-modes.md#cohesion-dw), at which point all those in Support Range of the Battle-Brother count as possessing the Talent until the end of the combat. In addition, the Battle-Brother gains the Hatred (Tyranids) Talent for free upon entering this Advanced Speciality, and gains 1d10 [Renown](../rules/requisition.md#renown-dw) due to the recent memory of the First Tyrannic War.
 
 ## Advances
 

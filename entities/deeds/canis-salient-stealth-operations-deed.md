@@ -3,7 +3,7 @@ title: "Canis Salient: Stealth Operations"
 slug: canis-salient-stealth-operations-deed
 type: deed
 created: 2026-12-27
-updated: 2026-12-27
+updated: 2026-12-28
 lines: [dw]
 tags: [deed, line-dw]
 sources:
@@ -22,7 +22,7 @@ Deathwatch [Deed](deeds.md), bought with starting experience at character creati
 
 **Talents:** You gain the [Talented](../talents/talented.md) (Silent Move) Talent.
 
-**Missions:** The Space Marine gains a bonus of +10 Kill Markers and +1 [Renown](../rules/missions.md#renown-dw) for every completed assassination or stealth-based mission objective.
+**Missions:** The Space Marine gains a bonus of +10 Kill Markers and +1 [Renown](../rules/requisition.md#renown-dw) for every completed assassination or stealth-based mission objective.
 
 ## Background
 

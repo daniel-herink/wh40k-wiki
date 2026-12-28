@@ -3,7 +3,7 @@ title: "Space Marine Bike"
 slug: space-marine-bike
 type: vehicle
 created: 2026-12-26
-updated: 2026-12-27
+updated: 2026-12-28
 lines: [dw]
 tags: [vehicle, space-marines, line-dw]
 sources:
@@ -30,7 +30,7 @@ sources:
 
 **Carrying Capacity:** Personal gear only
 
-**[Renown](../rules/missions.md#renown-dw):** Initiate
+**[Renown](../rules/requisition.md#renown-dw):** Initiate
 
 ### Weapons
 

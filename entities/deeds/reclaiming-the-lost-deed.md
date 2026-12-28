@@ -3,7 +3,7 @@ title: "Reclaiming the Lost"
 slug: reclaiming-the-lost-deed
 type: deed
 created: 2026-12-27
-updated: 2026-12-27
+updated: 2026-12-28
 lines: [dw]
 tags: [deed, line-dw]
 sources:
@@ -20,7 +20,7 @@ Deathwatch [Deed](deeds.md), bought with starting experience at character creati
 
 ## Effects
 
-**Squad Mode:** The character is now subject to the rules for Losing a Relic (see sidebar on page 161). He is subject to all the penalties this section has listed. The player and the GM must create an artefact suitable for your character and develop the back story to match it. When clues are located in the midst of another mission, following up on these clues become Tertiary Objectives that are particular to the character. Should he locate and recover the relic for the Deathwatch, he is released from all the penalties and is awarded an additional 10 points of [Renown](../rules/missions.md#renown-dw) for restoring the Chapter’s honour.
+**Squad Mode:** The character is now subject to the rules for Losing a Relic (see sidebar on page 161). He is subject to all the penalties this section has listed. The player and the GM must create an artefact suitable for your character and develop the back story to match it. When clues are located in the midst of another mission, following up on these clues become Tertiary Objectives that are particular to the character. Should he locate and recover the relic for the Deathwatch, he is released from all the penalties and is awarded an additional 10 points of [Renown](../rules/requisition.md#renown-dw) for restoring the Chapter’s honour.
 
 ## Background
 

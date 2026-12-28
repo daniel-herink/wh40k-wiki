@@ -3,7 +3,7 @@ title: "High Yield Missile Pod (Tau Battlesuit)"
 slug: high-yield-missile-pod-tau-battlesuit
 type: weapon
 created: 2026-12-18
-updated: 2026-12-27
+updated: 2026-12-28
 lines: [rt]
 tags: [weapon, line-rt]
 sources:

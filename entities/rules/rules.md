@@ -3,7 +3,7 @@ title: "General Rules"
 slug: rules
 type: index
 created: 2026-12-27
-updated: 2026-12-27
+updated: 2026-12-28
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [rules, index]
 sources:
@@ -36,7 +36,9 @@ sources:
 | [Endeavours](endeavours.md) | RT | Endeavours, Achievement Points and Misfortunes |
 | [Infamy](infamy.md) | BC | Infamy Points, obtaining items and services, hordes of followers |
 | [Logistics](logistics.md) | OW | Logistics Rating and Tests |
-| [Requisition](requisition.md) | DH2 | availability, craftsmanship, damaged items and the Requisition test |
+| [Availability, Craftsmanship and Money](availability.md) | DH1, RT, BC | finding goods, how long it takes, what craftsmanship costs, income and currencies |
+| [Weapon Classes and Profiles](weapon-profiles.md) | DH1, RT, DW, BC, OW, DH2 | what the columns of the weapon tables mean, and the rules of each weapon class |
+| [Requisition](requisition.md) | DW, DH2 | Requisition and Renown (DW); availability, craftsmanship, damaged items and the Requisition test (DH2) |
 | [Influence and Subtlety](influence-and-subtlety.md) | DH2 | gaining, losing and using Influence and Subtlety |
 | [Exploration and Investigation](exploration-and-investigation.md) | DH1, RT, DH2 | Exploration Challenges, investigations, clues and leads |
 | [Interaction](interaction.md) | DW, BC, DH2 | Interaction Skills, disposition, personalities |

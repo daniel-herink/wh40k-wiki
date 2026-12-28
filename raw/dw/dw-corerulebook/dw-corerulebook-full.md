@@ -5003,11 +5003,11 @@ Table 5–3: Craftsmanship and Requisition Costs
 
 <!-- table: ocr (image in the PDF; see data/ocr_tables) -->
 
-| Craftsmanship Upgrade | Requisition Multiplier |
-|---|---|
-| Common to Exceptional | x 1.5 |
-| Exceptional to Master | x 1.5 |
-| Common to Master | x2 |
+| Craftsmanship Upgrade | Requisition Multiplier | Renown Requirement |
+|---|---|---|
+| Common to Exceptional | x 1.5 | Respected |
+| Exceptional to Master | x 1.5 | Distinguished |
+| Common to Master | x 2 | Distinguished |
 
 <!-- page 142 -->
 

@@ -139,7 +139,7 @@ GENERAL = [
     (r"Hordes?", "hordes.md", {"dw": "hordes-dw", "bc": "hordes-bc"}),
     (r"(?:Full Auto Burst|Semi-Auto Burst|Suppressing Fire|Overwatch|All Out Attack|Called Shot|Grapple)", "combat-actions.md", {x: f"combat-actions-table-{x}" for x in ("dh1", "rt", "dw", "bc", "ow", "dh2")}),
     (r"Chapter Trappings?", "=../chapter-trappings/chapter-trappings.md", {"dw": ""}),
-    (r"Cohesion", "cohesion-and-modes.md", {"dw": "cohesion-dw"}), (r"Requisition", "missions.md", {"dw": "setting-requisition-dw"}), (r"Renown", "missions.md", {"dw": "renown-dw"}),
+    (r"Cohesion", "cohesion-and-modes.md", {"dw": "cohesion-dw"}), (r"Requisition", "requisition.md", {"dw": "requisition-dw"}), (r"Renown", "requisition.md", {"dw": "renown-dw"}),
     (r"Profit Factor", "profit-factor-and-acquisition.md", {"rt": "profit-factor-rt"}), (r"Acquisition Tests?", "profit-factor-and-acquisition.md", {"rt": "acquisition-tests-rt"}), (r"Achievement Points?", "endeavours.md", {"rt": "achievement-points-rt"}),
     (r"Hit and Run(?: [Aa]ctions?| [Aa]ttacks?)?", "=../starship-rules/starship-combat.md#hit-and-run", {"rt": ""}), (r"[Bb]oarding [Aa]ctions?", "=../starship-rules/starship-combat.md#ramming-and-boarding-actions", {"rt": ""}),
     (r"Silent Running", "=../starship-rules/starship-combat.md#silent-running", {"rt": ""}), (r"Emergency Repairs?", "=../starship-rules/starship-combat.md#emergency-repairs", {"rt": ""}),

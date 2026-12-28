@@ -3,7 +3,7 @@ title: "Whirlwind"
 slug: whirlwind
 type: vehicle
 created: 2026-12-26
-updated: 2026-12-27
+updated: 2026-12-28
 lines: [dw]
 tags: [vehicle, space-marines, line-dw]
 sources:
@@ -31,7 +31,7 @@ sources:
 
 **Carrying Capacity:** None
 
-**[Renown](../rules/missions.md#renown-dw):** Distinguished
+**[Renown](../rules/requisition.md#renown-dw):** Distinguished
 
 ### Weapons
 

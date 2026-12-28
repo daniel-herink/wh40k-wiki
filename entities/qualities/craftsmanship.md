@@ -3,7 +3,7 @@ title: Craftsmanship
 slug: craftsmanship
 type: quality-rules
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-28
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [quality, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -26,7 +26,7 @@ sources:
 
 **Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
-What Poor, Good and Best craftsmanship (in Deathwatch: Exceptional and Master-Crafted) do to weapons and armour.
+What Poor, Good and Best craftsmanship (in Deathwatch: Exceptional and Master-Crafted) do to weapons and armour. What craftsmanship does to price, Availability and Requisition is on [Availability, Craftsmanship and Money](../rules/availability.md) and [Requisition](../rules/requisition.md).
 
 ## Dark Heresy (1st ed.)
 

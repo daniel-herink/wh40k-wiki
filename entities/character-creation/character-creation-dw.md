@@ -3,7 +3,7 @@ title: "Character Creation (DW)"
 slug: character-creation-dw
 type: rules
 created: 2026-12-27
-updated: 2026-12-27
+updated: 2026-12-28
 lines: [dw]
 tags: [rules, character-creation, line-dw]
 sources:
@@ -222,14 +222,14 @@ _Source: DW Core Rulebook, p. 28_
 
 ## Stage 5: Starting Equipment
 
-No Adeptus Astartes would claim he truly needs energised blades or acid-filled rounds to best the Emperor’s enemies. However, certain basic equipment is virtually synonymous with the responsibilities of the Deathwatch. In addition to his power armour, a Battle-Brother always has access to the essentials of his Speciality without the need to [Requisition](../rules/missions.md#setting-requisition-dw) them. His power armour and many of his weapons may have been brought with him from his Chapter, and the Deathwatch ensures he stays supplied with standard grenades and bolt shells. See Chapter V: Armoury for more details on each of these items.
+No Adeptus Astartes would claim he truly needs energised blades or acid-filled rounds to best the Emperor’s enemies. However, certain basic equipment is virtually synonymous with the responsibilities of the Deathwatch. In addition to his power armour, a Battle-Brother always has access to the essentials of his Speciality without the need to [Requisition](../rules/requisition.md#requisition-dw) them. His power armour and many of his weapons may have been brought with him from his Chapter, and the Deathwatch ensures he stays supplied with standard grenades and bolt shells. See Chapter V: Armoury for more details on each of these items.
 
 - **All Specialities Standard Issue:** Astartes power armour, Astartes bolt pistol, 3 Astartes frag grenades, 3 Astartes krak grenades, Astartes combat knife, repair cement, one [Chapter Trapping](../chapter-trappings/chapter-trappings.md).
 - **Deathwatch Apothecary Standard Issue:** Astartes bolter with fire selector, reductor and narthecium.
 - **Deathwatch Assault Marine Standard Issue:** Astartes chainsword, Astartes jump pack.
 - **Deathwatch Devastator Marine Standard Issue:** Astartes heavy bolter with backpack ammo supply.
 - **Deathwatch Librarian Standard Issue:** Astartes bolter with fire selector, force weapon.
-- **Deathwatch Tactical Marine Standard Issue:** Astartes bolter with fire selector, one clip of Special Issue ammunition (not exceeding 25 Requisition per clip) per mission. Note that you must still meet the [Renown](../rules/missions.md#renown-dw) requirement for this ammunition.
+- **Deathwatch Tactical Marine Standard Issue:** Astartes bolter with fire selector, one clip of Special Issue ammunition (not exceeding 25 Requisition per clip) per mission. Note that you must still meet the [Renown](../rules/requisition.md#renown-dw) requirement for this ammunition.
 - **Deathwatch Techmarine Standard Issue:** Astartes bolter with fire selector, Astartes servo-arm (as a part of his power armour), and one other [Common craftsmanship](../qualities/craftsmanship.md) cybernetic (chosen at character creation). See the Cybernetics section for rules on installing further bionics.
 
 _Source: DW Core Rulebook, p. 29_

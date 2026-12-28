@@ -29,12 +29,10 @@ Decided: these stay on the errata pages only.
 
 DW: Tyranid Encounters table and Overturned Land Hauler (Extraction, Core Rulebook). BC: Commodity Stalls (Game Master's Kit). Decided: they stay on the errata pages only, as the wiki has no adventure pages.
 
-## 4. Waiting for rules that are missing (11)
+## 4. Waiting for rules that are missing (7)
 
 | Missing section | Source | Entries waiting |
 |---|---|---|
-| DH1 money, availability and craftsmanship | DH1 Core p. 125-128 | 3 |
-| RT availability, craftsmanship, weapon classes | RT Core p. 111-117 | 1 |
 | DW Chapter creation | Rites of Battle p. 14-44 | 4 |
 | BC sacrificing Infamy | BC Game Master's Kit p. 29-31 | 1 |
 | DH2 Profane Objects (Foundation Stone of House Dane) | Enemies Within p. 53-57 | 1 |
@@ -48,7 +46,7 @@ No errata wait for these.
 |---|---|
 | DH1 | Influence and Ascension rules (Ascension p. 9-20); contacts (Inquisitor's Handbook p. 218-227); investigations (Book of Judgement p. 84-93); sorcery, Chaos rituals, daemon weapons, daemonhosts (Disciples of the Dark Gods p. 114-122, Radical's Handbook p. 160-196); Dark Pacts (Core p. 242-250); daemon generator (Daemon Hunter p. 84-102); xenos generator and poisons (Game Master's Kit p. 24-32) |
 | RT | Social encounters, Background Endeavours, wider Acquisition rules (Into the Storm p. 203-226); xenos generator (Koronus Bestiary p. 127-145); criminal and Nemesis rules (Hostile Acquisitions p. 100-140) |
-| DW | Requisition, Renown, support assets (Core p. 139-142, Rites of Battle p. 210-228); Heroic Legacies (The Emperor's Chosen p. 78-97); space hulk generator (Ark of Lost Souls p. 92-118); followers (First Founding p. 106-112); Massed Battles, further Horde rules (Mark of the Xenos p. 131-143) |
+| DW | support assets (Rites of Battle p. 210-228); Heroic Legacies (The Emperor's Chosen p. 78-97); space hulk generator (Ark of Lost Souls p. 92-118); followers (First Founding p. 106-112); Massed Battles, further Horde rules (Mark of the Xenos p. 131-143) |
 | BC | Creating Minions (Core p. 136-140); daemon weapons (p. 195-203); rituals (p. 228-232); conversion between game lines (p. 281-287); Legacy Weapons, formations, rites (Tome of Blood p. 51-74); daemon engines and conquest (Tome of Decay p. 49-88); superior Minions, social conflict (Tome of Excess p. 44-77); rituals, investigations (Tome of Fate p. 60-76) |
 | OW | Mounts, new Orders (Hammer of the Emperor p. 106-112, 131-144; Shield of Humanity p. 101-123); formations (Enemies of the Imperium p. 126-137); vehicle squadrons (Core p. 381-384) |
 | DH2 | Inquests, radical tools (Enemies Within p. 63-78); xenos relics, Explications, radical tools (Enemies Without p. 60-75); xenos remnants generator (p. 130-143); Daemonic Remnants, daemon weapons, daemonhosts, possession (Enemies Beyond p. 49-72); encounter and XP rules (Core p. 372-384) |
@@ -59,7 +57,7 @@ Some of these sections are partly covered already, for example talents, powers a
 
 1. Done (entities/navigators/): Navigators and warp travel (RT). Self-contained, and a playable career depends on it.
 2. Done (entities/character-creation/): character creation and advancement of all six lines, with the Demeanours of the DW Core Rulebook. Cleared 13 entries.
-3. Availability, craftsmanship and Requisition (DH1, RT, DW). Clears 4.
+3. Done (entities/rules/availability.md, requisition.md, weapon-profiles.md): availability, craftsmanship, money and Requisition (DH1, RT, DW), and the weapon classes and profiles of all six lines. Cleared 4 entries.
 4. Deathwatch Chapter creation, and the Demeanours of Rites of Battle (p. 19-20). Clears 4.
 5. Daemon weapons, sorcery and rituals, daemonhosts and possession across DH1, BC and DH2, with sacrificing Infamy. Clears 1.
 6. DH2 Inquests, cults, relics and Explications. Clears 2.

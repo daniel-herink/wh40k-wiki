@@ -197,6 +197,9 @@ BY_HAND = {
     "dh1-core-rulebook 1-18": {"cols": [90, 118], "head": ["Roll", "Result"], "nhead": 1},
     "bc-core-rulebook 2-8": {"cols": [95, 160, 224, 278], "head": ["Skill", "Characteristic", "Affiliation", "Page"], "nhead": 1},
     "dh2-core-rulebook 2-5": {"cols": [62, 134, 196, 257], "nhead": 1}, "dh2-core-rulebook 2-9": {"cols": [64, 127, 228], "head": ["D100 Roll", "Prophecy", "Effect"], "nhead": 1},
+    "dh1-core-rulebook 5-1": {"cols": [82, 186, 268, 338], "nhead": 1}, "dh1-core-rulebook 5-3": {"cols": [82, 160, 240], "nhead": 1},
+    "dh1-core-rulebook 5-4": {"cols": [88, 176, 264, 360, 470], "head": ["Availability", "Below 1,000", "Below 10,000", "Below 100,000", "100,000 or more"], "nhead": 2},
+    "dh1-core-rulebook 5-5": {"cols": [82, 160, 216, 272, 330, 386, 442, 500], "head": ["Population", "Very Rare", "Rare", "Scarce", "Average", "Common", "Plentiful", "Abundant"], "nhead": 2},
     "dh1-core-rulebook 1-3": {"cols": [54, 165, 250, 325, 385, 450], "head": ["Characteristic", "Base", "Feral", "Hive", "Imperial", "Void Born"], "nhead": 2},
     "dh1-core-rulebook 1-4": {"cols": [88, 235, 320, 398, 490], "head": ["Career Path", "Feral World", "Hive World", "Imperial World", "Void Born"], "nhead": 2},
     "dh1-core-rulebook 1-10": {"cols": [88, 135, 200, 268, 345, 410, 484], "head": ["Roll", "Description", "Male", "Female", "Description", "Male", "Female"], "nhead": 2},
@@ -347,7 +350,7 @@ def grid(segs, nhead, cols, anchor=0):
     return [clean(h) for h in head], best[1], round(best[0] / len(anchors), 1)
 
 
-PAGES = {"dh1-core-rulebook": [(24, 25), (29, 38), (126, 126), (183, 217)], "rt-corerulebook": [(32, 34), (38, 39), (112, 114), (198, 199), (215, 225), (231, 285)], "rt-battlefleetkoronus": [(9, 20), (78, 79), (116, 116), (126, 126), (140, 140)], "rt-stars-of-inequity": [(9, 93), (101, 118), (121, 123)], "bc-core-rulebook": [(36, 45), (72, 79), (234, 259), (276, 278), (305, 310), (349, 351)],
+PAGES = {"dh1-core-rulebook": [(24, 25), (29, 38), (125, 127), (183, 217)], "rt-corerulebook": [(32, 34), (38, 39), (112, 114), (198, 199), (215, 225), (231, 285)], "rt-battlefleetkoronus": [(9, 20), (78, 79), (116, 116), (126, 126), (140, 140)], "rt-stars-of-inequity": [(9, 93), (101, 118), (121, 123)], "bc-core-rulebook": [(36, 45), (72, 79), (234, 259), (276, 278), (305, 310), (349, 351)],
          "ow-core-rulebook": [(30, 40), (101, 109), (162, 164), (241, 272)], "dh2-core-rulebook": [(21, 27), (32, 32), (81, 86), (141, 143), (216, 250), (265, 295)]}
 
 STARTS = {"rt-stars-of-inequity 1-8": [["No Features", "Large Asteroid", "Lesser Moon", "Moon"], ["No Features", "Planetary Rings (Debris)", "Planetary Rings (Dust)", "Lesser Moon", "Moon"]],
@@ -361,9 +364,13 @@ HEADS = {
     "rt-stars-of-inequity 3-5": ["1d100 Roll", "Result"], "rt-stars-of-inequity 3-6": ["1d100 Roll", "Result"], "rt-stars-of-inequity 3-7": ["1d5 Roll", "Infrastructure"], "rt-stars-of-inequity 3-11": ["1d100 Roll", "Mishap", "Achievement Points Lost"],
     "rt-stars-of-inequity 3-4": ["Highest of Leader’s Int, Per, or Fel Bonus", "Colony Profit Factor Value Modifier"], "rt-corerulebook 9-10": ["Characteristic", "Effect"], "bc-core-rulebook 9-12": ["Infamy Score", "Example"], "dh2-core-rulebook 7-25": ["Condition", "Modifier"],
     "dh2-core-rulebook 8-12": ["ISP Total", "Degree of Madness", "Trauma Modifier", "Disorder"], "dh2-core-rulebook 8-13": ["Roll", "Result"],
+    "rt-corerulebook 5-1": ["Availability", "<1,000", "<10,000", "<100,000", "100,000+"], "rt-corerulebook 5-2": ["Availability", "10 million +", "< 10 million", "< 1 million", "< 100,000", "< 10,000"],
+    "rt-corerulebook 5-3": ["Craftsmanship", "Time Taken"],
     "dh1-core-rulebook 1-9": ["Career", "Throne Gelt"], "dh1-core-rulebook 1-19": ["Roll", "Primitive", "Low", "High", "Archaic", "Informal"], "rt-corerulebook 1-5": ["Roll", "Profit Factor", "Ship Points", "Example"],
     "ow-core-rulebook 1-7": ["Sum of SB and TB", "Max Carrying Weight", "Max Lifting Weight", "Max Pushing Weight"], "ow-core-rulebook 6-2": ["Availability", "Company or Less", "Single Regiment", "Multiple Regiments"],
 }
+ABOVE = {"rt-corerulebook 5-1": "Difficulty by Population", "rt-corerulebook 5-2": "Size of Population", "dh1-core-rulebook 5-4": "Difficulty by Population",      # a header over several columns
+         "dh1-core-rulebook 5-5": "Difficulty by Population (Base Time by Availability)"}
 PARTS = {"Action": 3, "Amount": 3, "Craftsmanship": 3, "Time Spent in Front": 2, "Front Active": 2, "War Conditions": 2}      # first cell of a header inside a table
 
 
@@ -386,6 +393,12 @@ def finish(key, v):
     if key == "rt-stars-of-inequity 1-19":                   # long names that run into the second column
         rows = [[*r[0].rsplit(" ", 1)] if not r[1] else r for r in rows]
     head = HEADS.get(key, head)
+    first = ABOVE.get(key, first)
+    if key == "rt-corerulebook 5-3":
+        v["title"] = "Craftsmanship and Time Taken"
+    if key == "dh2-core-rulebook 5-2":
+        v["title"] = "Craftsmanship, Requisition, and Repair"
+    rows = [[c.replace("<Expunged>", r"\<Expunged\>") for c in r] for r in rows]
     if key == "dh1-core-rulebook 1-19":                      # an empty column between the first two names
         rows = [[r[0], *[c for c in r[1:] if c]] for r in rows]
     if key == "dh2-core-rulebook 2-5":                       # the daggers stand on lines of their own, above their row
