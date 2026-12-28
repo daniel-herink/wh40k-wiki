@@ -41,13 +41,13 @@ Prow Lance Battery (Lance, Strength 2, Damage 1d10+1, Crit Rating 3, Range 11): 
 
 **[Munitorium](../starship-components/additional-facilities.md#munitorium):** The effects of this component have been included in the damage ratings listed above.
 
-**Slaveholds:** These cavernous chambers are filled with a screaming horde of slaves, driven mad by lack of sleep, the torments inflicted upon them by the ship’s slavers, and a constant litany of heretical notions that blares at them through gargoyle-like vox-casters. In times of need, groups of slaves can be dragged to any other part of the ship to perform manual labour or reinforce boarding parties. This vessel halves any loss of Crew Population it suffers, rounding up.
+**Slaveholds:** These cavernous chambers are filled with a screaming horde of slaves, driven mad by lack of sleep, the torments inflicted upon them by the ship’s slavers, and a constant litany of heretical notions that blares at them through gargoyle-like vox-casters. In times of need, groups of slaves can be dragged to any other part of the ship to perform manual labour or reinforce boarding parties. This vessel halves any loss of [Crew Population](../starship-rules/crew-population-and-morale.md) it suffers, rounding up.
 
 **Vaults:** The ill-gotten treasures of countless vessels are contained within the Promise of Sedition’s vaults. If the ship is captured with this Component intact, it grants an additional 100 [Achievement Points](../rules/endeavours.md#achievement-points-rt) towards any one of the Explorers’ current Objectives.
 
 ## Complications and Special Rules
 
-**Reaver Crew:** The Promise of Sedition is an ancient and corrupt vessel, commanded by heretics and crewed by irredeemable traitors. Such is their eagerness to kill and despoil that they gain a +10 bonus on all [Command](../skills/command-skill.md) Tests in Boarding Actions.
+**Reaver Crew:** The Promise of Sedition is an ancient and corrupt vessel, commanded by heretics and crewed by irredeemable traitors. Such is their eagerness to kill and despoil that they gain a +10 bonus on all [Command](../skills/command-skill.md) Tests in [Boarding Actions](../starship-rules/starship-combat.md#ramming-and-boarding-actions).
 
 **They Carry The Tempest:** The Promise of Sedition is wreathed in unnatural clouds of vapour that crackle with lightning, trailing behind it as it moves. This storm is actually a psychic phenomenon, a sign of the universe and the Immaterium alike reacting to the corrupted ship’s presence. With the exception of beings who have sworn themselves to Chaos, any creature within 5 VUs of the Promise of Sedition suffers a –10 penalty to Willpower Tests and [Psyniscience](../skills/psyniscience-skill.md) Tests.
 

@@ -3,7 +3,7 @@ title: "Fusion Cascade (Tau Battlesuit)"
 slug: fusion-cascade-tau-battlesuit
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [rt]
 tags: [weapon, line-rt]
 sources:

@@ -56,7 +56,7 @@ Prow [Voidsunder Lance Battery](../starship-components/lances.md#voidsunder-lanc
 
 These modifiers apply to the Vengeful Martyr, taking Components into account.
 
-- Veteran of the Angevin Crusade: The Vengeful Martyr has served for a long time, in a great many battles, dating back to the time of Saint Drusus. All Ballistic Skill Tests to fire the ship’s guns gain a +10 bonus, but the ship makes all attempts to operate on Silent Running at a –40 penalty. In addition, the legacies and litanies inscribed upon the hull grant the ship and its crew a +10 bonus on all [Charm](../skills/charm-skill.md) and [Intimidate](../skills/intimidate-skill.md) Tests against those who know of the ship and its reputation.
+- Veteran of the Angevin Crusade: The Vengeful Martyr has served for a long time, in a great many battles, dating back to the time of Saint Drusus. All Ballistic Skill Tests to fire the ship’s guns gain a +10 bonus, but the ship makes all attempts to operate on [Silent Running](../starship-rules/starship-combat.md#silent-running) at a –40 penalty. In addition, the legacies and litanies inscribed upon the hull grant the ship and its crew a +10 bonus on all [Charm](../skills/charm-skill.md) and [Intimidate](../skills/intimidate-skill.md) Tests against those who know of the ship and its reputation.
 - This vessel gains a +10 to Repair Tests.
 
 _Source: RT Hostile Acquisitions, p. 93–94_

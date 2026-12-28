@@ -51,7 +51,7 @@ This Component counts as (Launch Bay; Strength 4), with eight squadrons of assau
 
 ## Using Warspheres
 
-Kroot Warspheres are an uncommon sight in the Expanse, but there are several that travel through the space lanes. Warspheres are dangerous opponents, simply because they are incredibly tough and have a large number of guns. However, due to the Kroot’s mercenary nature, dealing with one may be easier (and more profitable) than fighting it. Likewise, the Kroot do not often hire themselves to take on space born foes, prefering planetary invasions or boarding actions where their talents are not wasted. In combat, Warspheres are somewhat unconcerned with manoeuvring, expecting that most ships can outrun them. Warspheres primarily fight defensively unless trying to break through a blockade to invade a planet, and usually flee if in any serious danger of being overwhelmed.
+Kroot Warspheres are an uncommon sight in the Expanse, but there are several that travel through the space lanes. Warspheres are dangerous opponents, simply because they are incredibly tough and have a large number of guns. However, due to the Kroot’s mercenary nature, dealing with one may be easier (and more profitable) than fighting it. Likewise, the Kroot do not often hire themselves to take on space born foes, prefering planetary invasions or [boarding actions](../starship-rules/starship-combat.md#ramming-and-boarding-actions) where their talents are not wasted. In combat, Warspheres are somewhat unconcerned with manoeuvring, expecting that most ships can outrun them. Warspheres primarily fight defensively unless trying to break through a blockade to invade a planet, and usually flee if in any serious danger of being overwhelmed.
 
 **Sheer Momentum:** Warspheres cannot make any special Manoeuvres. Instead each turn they move 2 VU in their current direction. They then may make a Challenging (+0) Pilot (Space Craft)+Manoeuvrability Test. On a success, and for every degree of success, it may move an additional 1 VU in any direction, to a maximum of 3 VUs. If it moves at least 2 VUs, it may change its direction and facing to the direction it is now moving, otherwise it continues moving in the previous direction.
 
@@ -63,6 +63,6 @@ Kroot Warspheres are an uncommon sight in the Expanse, but there are several tha
 
 **Planetary Landings:** Warspheres may safely land on a planet as long as they have half their Hull Integrity, and can take off as long they have 75 percent. Having a Warsphere as part of a Military Endeavour against a planetary target also adds 200 [Achievement Points](../rules/endeavours.md#achievement-points-rt) towards completing any invasion-related objectives.
 
-**Kindred:** Each Warsphere grants +30 to all [Command](../skills/command-skill.md) Tests involving Boarding Actions and Hit and Run Attacks.
+**Kindred:** Each Warsphere grants +30 to all [Command](../skills/command-skill.md) Tests involving Boarding Actions and [Hit and Run Attacks](../starship-rules/starship-combat.md#hit-and-run).
 
 _Source: RT Battlefleet Koronus, p. 102–103_

@@ -63,8 +63,8 @@ Kustom Kannonz (Macrobattery; Strength 1d5; Damage 1d10+2; Crit Rating 5; Range 
 
 The following modifiers may be further altered by specific upgrades.
 
-- +10 bonus on all [Command](../skills/command-skill.md) Tests involving boarding actions and Hit and Run attacks.
-- When losing Crew Population, lose one less than normal.
+- +10 bonus on all [Command](../skills/command-skill.md) Tests involving [boarding actions](../starship-rules/starship-combat.md#ramming-and-boarding-actions) and [Hit and Run attacks](../starship-rules/starship-combat.md#hit-and-run).
+- When losing [Crew Population](../starship-rules/crew-population-and-morale.md), lose one less than normal.
 - +10 bonus on all [Pilot](../skills/pilot-skill.md) tests to increase Speed
 - +1d5 Seed during any manoeuvre action when the ship does not turn
 - –10 penalty on all tests made while on silent running

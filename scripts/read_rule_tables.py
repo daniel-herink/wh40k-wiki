@@ -213,6 +213,43 @@ BY_HAND = {
 
 # read from the page images: cells the positions leave unclear. Every word is checked against the page.
 TYPED = {
+    "rt-battlefleetkoronus 1-1": (["Torpedoes", "Speed", "Damage", "Crit Rating", "Range"], [
+        ["Plasma", "10", "2d10+14", "10", "60"],
+        ["Boarding", "10", "2d10+11", "–", "60"],
+        ["Melta", "10", "2d10+15", "9+", "60"],
+        ["Virus", "10", "2d10+10", "–", "60"],
+        ["Vortex", "10", "2d10+5", "6+", "60"]]),
+    "rt-battlefleetkoronus 1-3": (["Type", "Craft Rating", "Speed (VUs)", "Squadron Size", "Special Rules"], [
+        ["Fury Interceptor (Imperial)", "+10", "10", "20", "Durable: When checking for Squadron losses, a Fury squadron reduces its losses by one to a minimum of zero or gains a +5 bonus on the Upkeep Test."],
+        ["Starhawk Bomber (Imperial)", "+0", "6", "10", "Durable: When checking for Squadron losses, a Starhawk squadron reduces its losses by one to a minimum of zero or gains a +5 bonus on the Upkeep Test."],
+        ["Shark Assault Boat (Imperial)", "+5", "10", "8", "–"],
+        ["Swiftdeath Fighter (Chaos)", "+10", "11", "30", "Fragile: When checking for Squadron losses, a Swiftdeath squadron increases its losses by one to the squadron maximum or suffers –5 penalty on the Upkeep Test."],
+        ["Doomfire Bomber (Chaos)", "+0", "7", "15", "Fragile: When checking for Squadron losses, a Doomfire squadron increases its losses by one to the squadron maximum or suffers –5 penalty on the Upkeep Test."],
+        ["Dreadclaw Assault Boat (Chaos)", "+5", "11", "15", "–"],
+        ["Darkstar Fighter (Eldar)", "+15", "12", "12", "Master Pilots: Eldar Darkstar squadrons do not suffer a penalty if their squadron is below half-strength."],
+        ["Eagle Bomber (Eldar)", "+6", "9", "6", "Master Pilots: Eldar Eagle squadrons do not suffer a penalty if their squadron is below half-strength."],
+        ["Bloodflayer (Rak’Gol)", "+8 (+4)", "9", "15", "Multi-purpose craft: The Bloodflayer is designed as both an interceptor and an assault craft, but is far better as an assault craft. The Bloodflayer can be launched as a fighter or assault craft, but when used as a fighter, its Rating drops to +4."],
+        ["Fighta-bommerz (Ork)", "+8 (+5)", "8", "25", "Multi-purpose craft: The Fighta-bomma is “designed” as both an interceptor and bomber. When used as a bomber, its Rating drops to +5."],
+        ["Assault Boats (Ork)", "+8", "10", "15", "–"]]),
+    "rt-battlefleetkoronus 1-4": (["Craftsmanship Level", "Power Modifier", "Space Modifier", "SP Modifier", "Morale Modifier"], [
+        ["Poor", "-2 to Generated Power or +1 to Power Consumed", "+1", "-1", "-1d5"],
+        ["Common", "0", "0", "0", "0"],
+        ["Good (choose either Power or Space Modifier but not both)", "+1 to Generated Power or -1 to Power Consumed", "-1", "+1", "+1"],
+        ["Best", "+1 to Generated Power or -1 to Power Consumed", "-1", "+2", "+1d5"]]),
+    "rt-battlefleetkoronus 1-5": (["Craftsmanship Level", "Strength Modifier", "Damage Modifier", "Crit Rating Modifier", "Range Modifier", "Space Modifier", "SP Modifier", "Morale Modifier"], [
+        ["Poor (chose any 2)", "-1", "-1", "+1", "-1", "+1", "-1", "-1d5"],
+        ["Common", "0", "0", "0", "0", "0", "0", "0"],
+        ["Good (choose any 1)", "0", "+1", "0", "+1", "-1", "+1", "+1"],
+        ["Best (chose any 2)", "+1", "+1", "-1", "+1", "-1", "+2", "+1d5"]]),
+    "rt-battlefleetkoronus 1-6": (["Components", "Availability"], [
+        ["Supplemental Components costing 1 SP, Essential Components", "Scarce"],
+        ["Supplemental Components costing 2 SP, Essential Components costing +1 SP", "Rare"],
+        ["Supplemental Components costing 3 SP, Essential Components costing +2 SP", "Very Rare"],
+        ["Supplemental Components costing 4 SP, Essential Components costing +3 SP", "Extremely Rare"],
+        ["Supplemental Components costing 5 SP, Essential Components costing +4 SP", "Near Unique"],
+        ["Supplemental Components costing 6 SP, Essential Components costing +5 SP", "Unique"],
+        ["Archeotech Components", "Extremely Rare"],
+        ["Xenotech Components", "Near Unique"]]),
     "rt-corerulebook 9-1": (["Type of Skill", "Effect on Skill Test"], [
         ["Untrained Basic Skill", "Test at half Characteristic (round down)"], ["Untrained Advanced Skill", "Cannot perform a test with this Skill"],
         ["Trained Basic or Advanced Skill", "Test at full Characteristic"], ["Mastered Basic or Advanced Skill", "Test at full Characteristic +10 or +20"]]),
@@ -297,7 +334,7 @@ def grid(segs, nhead, cols, anchor=0):
     return [clean(h) for h in head], best[1], round(best[0] / len(anchors), 1)
 
 
-PAGES = {"dh1-core-rulebook": [(29, 29), (126, 126), (183, 217)], "rt-corerulebook": [(112, 114), (231, 285)], "bc-core-rulebook": [(36, 45), (234, 259), (276, 278), (305, 310), (349, 351)],
+PAGES = {"dh1-core-rulebook": [(29, 29), (126, 126), (183, 217)], "rt-corerulebook": [(112, 114), (198, 199), (215, 225), (231, 285)], "rt-battlefleetkoronus": [(9, 20), (78, 79), (116, 116)], "bc-core-rulebook": [(36, 45), (234, 259), (276, 278), (305, 310), (349, 351)],
          "ow-core-rulebook": [(30, 40), (162, 164), (241, 272)], "dh2-core-rulebook": [(21, 27), (141, 143), (216, 250), (265, 295)]}
 
 
@@ -328,6 +365,14 @@ def finish(key, v):
         rows = [[a, b + c] for a, b, c in rows]
     if head[:2] == ["Difficulty", "Skill Modifier"]:
         rows = [[*re.match(r"(.+?) ([+–]\d+)$", r[0]).groups(), *r[2:]] if not r[1] else r for r in rows]
+    if key == "rt-corerulebook 8-12":                        # labels on three lines, centred on their rows
+        whole = []
+        for r in rows:
+            if r[0] in ("Drive", "Explosion"):
+                whole[-1] = [whole[-1][0] + " " + r[0], (whole[-1][1] + " " + r[1]).strip()]
+            else:
+                whole.append(r)
+        rows = whole
     if key == "bc-core-rulebook 9-13":
         i = next(i for i, r in enumerate(rows) if r[0].startswith("Having damaged"))
         rows[i - 1:i + 2] = [[rows[i][0], " ".join(r[1] for r in rows[i - 1:i + 2])]]

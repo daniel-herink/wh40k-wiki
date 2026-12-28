@@ -3,7 +3,7 @@ title: "Vir Modren"
 slug: vir-modren
 type: npc
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [rt]
 tags: [npc, tech-heresy-and-constructs, line-rt]
 sources:
@@ -51,7 +51,7 @@ At this time, Vir was a scion of his house. His father gave him command of a sma
 
 Extracting data from the raider’s central cogitator, Modren learned that this vessel was actually part of a larger force, tasked with delivering these relics to a rendezvous point not far from the mouth of the Koronus Passage, near a region of space known as the Screaming Vortex. Modren immediately formed up his fleet and moved to intercept them. Arriving at the rendezvous point, Modren saw the Chaos fleet was not much larger than his own and arrayed in poor formation.
 
-Clearly the renegades were not expecting any kind of trouble. Using the element of surprise, Modren’s fleet swept down on them in a maelstrom of lance batteries, plasma fire, and vicious boarding actions. The action cost him many men and ships, but Modren secured victory and, more importantly, more of the relics the Chaos vessels were carrying.
+Clearly the renegades were not expecting any kind of trouble. Using the element of surprise, Modren’s fleet swept down on them in a maelstrom of lance batteries, plasma fire, and vicious [boarding actions](../starship-rules/starship-combat.md#ramming-and-boarding-actions). The action cost him many men and ships, but Modren secured victory and, more importantly, more of the relics the Chaos vessels were carrying.
 
 Modren began plotting a course to return to his father’s fleet, sure that the capture of these relics and the destruction of a Chaos fleet would easily earn him his inheritance. During the long journey, Modren and his seneschals pored over the captured relics, attempting to discern their true powers and how to access them. When the fleet’s Astropath approached him, warning of dire portents he saw in the Warp and giving cryptic messages of a doom to come, Modren listened to everything he had to say and swore to no longer pursue his research. The Astropath was moved to another ship to convalesce and Modren resumed his work. The more about these relics Modren discovered the more he understood they should not be turned over to his father. Why did this man who had done nothing with the house warrant deserve the relics he had fought for? Modren decided that once he reached his father’s fleet he would not simply turn the relics over like some simpering fool. Instead, he would claim their power for his own, and with them, bind the dynasty to his will.
 

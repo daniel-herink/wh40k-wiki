@@ -31,7 +31,7 @@ _Fan-made material._
 
 ### Special rules
 
-**Skeleton Crew:** The Hemlock’s crew is tiny, even for an Eldar ship. While it’s sufficient to operate the ship in combat, that’s about it. Thus, the Hemlock automatically fails opposed Tests in boarding actions with 1d5+1 degrees of failure.
+**Skeleton Crew:** The Hemlock’s crew is tiny, even for an Eldar ship. While it’s sufficient to operate the ship in combat, that’s about it. Thus, the Hemlock automatically fails opposed Tests in [boarding actions](../starship-rules/starship-combat.md#ramming-and-boarding-actions) with 1d5+1 degrees of failure.
 
 ### Description
 

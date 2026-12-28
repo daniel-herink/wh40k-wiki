@@ -55,7 +55,7 @@ Solaris Solar Sails:, Warp-Plotter, Command Bridge, Xenos Life Sustainer, Xenos 
 
 **Master Starfarers:** The Eldar are some of the most skilled voidfarers in existence, and their ships are designed to make the most of their talents. Any Eldar aboard an Eldar vessel may re-roll any Piloting Tests for Manoeuvre Actions.
 
-**Dying People:** The Eldar are a dying race, and their ships concequentally require extremely small crews. However, this puts them at a disadvantage in a war of attrition. The ship suffers a –20 penalty on all [Command](../skills/command-skill.md) Tests involving boarding actions and repelling Hit and Run attacks.
+**Dying People:** The Eldar are a dying race, and their ships concequentally require extremely small crews. However, this puts them at a disadvantage in a war of attrition. The ship suffers a –20 penalty on all [Command](../skills/command-skill.md) Tests involving [boarding actions](../starship-rules/starship-combat.md#ramming-and-boarding-actions) and repelling [Hit and Run attacks](../starship-rules/starship-combat.md#hit-and-run).
 
 **Supreme Manoeuvrability:** A ship with solar sails may interrupt its Manoeuvre Action at any point to perform a Shooting Action. Once the Shooting Action is resolved, it must complete the remainder of its Manoeuvre Action. The limit of one Shooting Action per turn still applies.
 

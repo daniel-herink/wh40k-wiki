@@ -95,7 +95,7 @@ _Source: RT Core Rulebook, p. 204_
 |---|---|---|---|---|---|
 | RT Core Rulebook | 205 | All Ships | 2 | 4 | 2 |
 
-For a truly enterprising Rogue Trader, a war is just another business venture. These barracks allow him to attempt just that—by filling his ship with thousands of troops. Soldiers: When working toward a Military objective, the players earn an additional 100 Acheivement Points towards completing that objective. Reinforcements: If the ship is transporting troops, it gains +20 to all [Command](../skills/command-skill.md) Tests involving boarding actions and Hit and Run Actions.
+For a truly enterprising Rogue Trader, a war is just another business venture. These barracks allow him to attempt just that—by filling his ship with thousands of troops. Soldiers: When working toward a Military objective, the players earn an additional 100 Acheivement Points towards completing that objective. Reinforcements: If the ship is transporting troops, it gains +20 to all [Command](../skills/command-skill.md) Tests involving [boarding actions](../starship-rules/starship-combat.md#ramming-and-boarding-actions) and [Hit and Run Actions](../starship-rules/starship-combat.md#hit-and-run).
 
 _Source: RT Core Rulebook, p. 204_
 

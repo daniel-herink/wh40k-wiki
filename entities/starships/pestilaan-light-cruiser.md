@@ -45,8 +45,8 @@ Retrofitted Saturine-pattern drive, Warp Drive, Malfunctioning Gellar Field, Voi
 
 ## Special Rules and Modifier Summary
 
-**Plagueship:** These vessels are resplendent with the very finest of sicknesses and diseases, to the point where any attempt to enter it is unthinkable. Attempts to board or conduct Hit and Run attacks on this vessel automatically fail by 1d5+3 Degrees of Failure.
+**Plagueship:** These vessels are resplendent with the very finest of sicknesses and diseases, to the point where any attempt to enter it is unthinkable. Attempts to board or conduct [Hit and Run attacks](../starship-rules/starship-combat.md#hit-and-run) on this vessel automatically fail by 1d5+3 Degrees of Failure.
 
-**Nurgle’s Rot:** The crew of this ship are all infected with horrific diseases. Whenever this vessel conducts or is the target of a Hit and Run attack or Boarding Action, the opponent automatically loses an additional 1d5 Crew Population and Morale. There is also a 50% change that some disease will catch, and the ship will suffer a long-term ship sickness (Rogue TRadeR core rulebook page 227). In this case, the [Medicae](../skills/medicae-skill.md) Test is Very Hard (–30), and the sickness does its damage once a week until contained.
+**Nurgle’s Rot:** The crew of this ship are all infected with horrific diseases. Whenever this vessel conducts or is the target of a Hit and Run attack or [Boarding Action](../starship-rules/starship-combat.md#ramming-and-boarding-actions), the opponent automatically loses an additional 1d5 [Crew Population](../starship-rules/crew-population-and-morale.md) and Morale. There is also a 50% change that some disease will catch, and the ship will suffer a long-term ship sickness (Rogue TRadeR core rulebook page 227). In this case, the [Medicae](../skills/medicae-skill.md) Test is Very Hard (–30), and the sickness does its damage once a week until contained.
 
 _Source: RT Battlefleet Koronus, p. 108_

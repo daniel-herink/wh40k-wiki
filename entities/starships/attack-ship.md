@@ -51,11 +51,11 @@ Gunz (Macrobattery, Strength 1d5; Damage 1d10+3; Crit Rating 6; Range 5)
 
 The following modifiers apply to Ork Attack Ships. These may be further altered by the specific Components.
 
-- +10 bonus on all [Command](../skills/command-skill.md) Tests involving boarding actions and Hit and Run attacks.
-- When losing Crew Population, lose one less than normal.
+- +10 bonus on all [Command](../skills/command-skill.md) Tests involving [boarding actions](../starship-rules/starship-combat.md#ramming-and-boarding-actions) and [Hit and Run attacks](../starship-rules/starship-combat.md#hit-and-run).
+- When losing [Crew Population](../starship-rules/crew-population-and-morale.md), lose one less than normal.
 - +10 bonus on all [Pilot](../skills/pilot-skill.md) tests to increase speed
 - +1d5 speed during any manoeuvre action when the ship does not turn
-- –10 penalty on all tests made while on Silent Running
+- –10 penalty on all tests made while on [Silent Running](../starship-rules/starship-combat.md#silent-running)
 
 ## Using Ork Attack Ships
 

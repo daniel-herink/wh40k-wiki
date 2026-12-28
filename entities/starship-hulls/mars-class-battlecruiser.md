@@ -34,7 +34,7 @@ sources:
 
 **Carrier:** The Mars-class battlecruiser comes pre-equipped with two Jovian-class Launch Bay Components, which occupy a port and starboard weapon capacity slot. These Components may not be removed. The hull’s space has already been reduced to account for this; however, when the ship is constructed it must be able to provide one Power to each launch bay Component.
 
-**Inherent warship:** The Mars-class battlecruiser comes preequipped with one Mars-pattern Nova Cannon Component occupying its prow weapon capacity slot, and one Armoured Prow Component. These Components may not be removed. The hull’s space has already been reduced to account for this; however, when the ship is constructed it must be able to provide three Power to the Nova Cannon.
+**Inherent warship:** The Mars-class battlecruiser comes preequipped with one Mars-pattern [Nova Cannon](../starship-rules/torpedoes-attack-craft-and-nova-cannons.md#nova-cannons) Component occupying its prow weapon capacity slot, and one Armoured Prow Component. These Components may not be removed. The hull’s space has already been reduced to account for this; however, when the ship is constructed it must be able to provide three Power to the Nova Cannon.
 
 ## Description
 

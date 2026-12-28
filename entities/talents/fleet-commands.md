@@ -3,7 +3,7 @@ title: "Fleet Commands"
 slug: fleet-commands
 type: talent
 created: 2026-12-22
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [rt]
 tags: [talent, line-rt, fan-made]
 authority: fan
@@ -35,6 +35,6 @@ Concentrated Fire The Supreme Admiral capitalizes on a momentary lapse of the en
 
 It’s a Trap! The Supreme Admiral would not have gotten to his current position without the occasional clever ruse. The Supreme Admiral selects a voidship in his fleet, which immediately powers down and drifts as if it was Hulked. In any following round, the Supreme Admiral may command this voidship to re-engage and attack any unsuspecting enemies nearby. The voidship inflicts an automatic critical hit (1d5) in addition to normal damage with each hit / salvo until the beginning of the next Space Combat Round.
 
-The Scouring Sometimes a stubborn enemy will not yield. It is not enough to strike their ship, a Supreme Admiral must burn down their hearts and minds. Until the beginning of the next Space Combat Round, all Crew Population and Morale damage dealt by allied voidships is doubled (after accounting for modifiers from components, abilities, Extended Actions, etc.).
+The Scouring Sometimes a stubborn enemy will not yield. It is not enough to strike their ship, a Supreme Admiral must burn down their hearts and minds. Until the beginning of the next Space Combat Round, all [Crew Population](../starship-rules/crew-population-and-morale.md) and Morale damage dealt by allied voidships is doubled (after accounting for modifiers from components, abilities, Extended Actions, etc.).
 
 _Source: RT The Fringe is Yours, p. 58 (fan)_

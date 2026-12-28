@@ -49,7 +49,7 @@ Jovian Pattern Class 2 Plasma Drive, [Strelov 1 Warp Engine](../starship-compone
 Stoic, Haunted.
 
 - Whenever a Component on this ship becomes damaged or unpowered, roll 1d10—on a 7+ the damage is ignored.
-- Any attempts to board or Hit and Run against the Cerberus suffer a –5 penalty. When conducting a Hit and Run, the Cerberus gains +20 to the [Command](../skills/command-skill.md) Test and may select any Crit Result between 1 and 6.
+- Any attempts to board or [Hit and Run](../starship-rules/starship-combat.md#hit-and-run) against the Cerberus suffer a –5 penalty. When conducting a Hit and Run, the Cerberus gains +20 to the [Command](../skills/command-skill.md) Test and may select any Crit Result between 1 and 6.
 - All [Tech-Use](../skills/tech-use-skill.md) Tests to repair the ship gain +10.
 
 _Source: RT Edge of the Abyss, p. 115–116_

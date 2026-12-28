@@ -44,14 +44,14 @@ Solar Sails, Warp-Plotter, Command Bridge, Eldar Life Sustainer, Eldar Crew Quar
 
 ## Complications and Special Rules
 
-**Skeleton Crew:** The Hemlock’s crew is tiny, even for an Eldar ship. While it’s sufficient to operate the ship in combat, that’s about it. Thus, the Hemlock automatically fails opposed Tests in boarding actions with 1d5+1 degrees of failure.
+**Skeleton Crew:** The Hemlock’s crew is tiny, even for an Eldar ship. While it’s sufficient to operate the ship in combat, that’s about it. Thus, the Hemlock automatically fails opposed Tests in [boarding actions](../starship-rules/starship-combat.md#ramming-and-boarding-actions) with 1d5+1 degrees of failure.
 
 ## Modifier Summary
 
 The following modifiers apply to the Hemlock:
 
 - –1 Movement if heading towards the nearest sun, +1 Movement if at right angle, no effect if moving away.
-- Add 1 to Crew Population loss suffered.
+- Add 1 to [Crew Population](../starship-rules/crew-population-and-morale.md) loss suffered.
 - Subtract 1 from Morale loss suffered (to a minimum of 1).
 - –40 on any Test to hit the Eldar ship with lances, torpedoes, attack craft or by ramming. –20 to hit the ship with macrobatteries.
 - –30 to any opponent’s Extended Actions that involve detecting the Eldar ship.

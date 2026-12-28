@@ -78,7 +78,7 @@ _Source: RT Hostile Acquisitions, p. 73_
 |---|---|---|---|---|---|
 | RT Core Rulebook | 205 | All Ships | 1 | 1 | 1 |
 
-The Mechanicus has no qualms about converting the grievously wounded into servitors...but the rest of the crew may differ in opinion. Recycling: Reduce all losses of Crew Population by 3, to a minimum of 1. Increase all losses to Morale by 1.
+The Mechanicus has no qualms about converting the grievously wounded into servitors...but the rest of the crew may differ in opinion. Recycling: Reduce all losses of [Crew Population](../starship-rules/crew-population-and-morale.md) by 3, to a minimum of 1. Increase all losses to Morale by 1.
 
 _Source: RT Core Rulebook, p. 206_
 
@@ -149,7 +149,7 @@ _Source: RT Core Rulebook, p. 207_
 |---|---|---|---|---|---|
 | RT Core Rulebook | 205 | All Ships | 1 | 1 | 2 |
 
-The ship possesses a stock of ancient, skull-faced killing machines. Sealed in cyro-stasis until absolutely required, a mere dozen can be successfully sent on hit and run raids to maim and kill on enemy vessels. Death-dealers: When used to conduct a Hit and Run Action, this enhancement provides a +20 bonus to the opposed [Command](../skills/command-skill.md) Test. Precise: When determining the Critical Hit inflicted by a Hit and Run Action they participated in, the character conducting the raid may select any result between 1 and 6, rather than rolling.
+The ship possesses a stock of ancient, skull-faced killing machines. Sealed in cyro-stasis until absolutely required, a mere dozen can be successfully sent on hit and run raids to maim and kill on enemy vessels. Death-dealers: When used to conduct a [Hit and Run Action](../starship-rules/starship-combat.md#hit-and-run), this enhancement provides a +20 bonus to the opposed [Command](../skills/command-skill.md) Test. Precise: When determining the Critical Hit inflicted by a Hit and Run Action they participated in, the character conducting the raid may select any result between 1 and 6, rather than rolling.
 
 _Source: RT Core Rulebook, p. 207_
 
@@ -216,7 +216,7 @@ _Source: RT Battlefleet Koronus, p. 40_
 
 This Component may not be selected more than once per vessel.
 
-This device creates a violent and constantly shifting energy field that interferes with the scanners of nearby ships. External: This Component does not require hull space. Although it is external, it can only be destroyed or damaged by a Critical Hit. White noise: While this Component is active, this ship may not perform Silent Running, but any Focussed Augury Tests made to scan it suffer a –20 penalty.
+This device creates a violent and constantly shifting energy field that interferes with the scanners of nearby ships. External: This Component does not require hull space. Although it is external, it can only be destroyed or damaged by a Critical Hit. White noise: While this Component is active, this ship may not perform [Silent Running](../starship-rules/starship-combat.md#silent-running), but any Focussed Augury Tests made to scan it suffer a –20 penalty.
 
 _Source: RT Battlefleet Koronus, p. 40_
 

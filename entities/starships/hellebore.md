@@ -51,7 +51,7 @@ The following modifiers apply to the Hellebore.
 
 - –1 Movement if heading towards the nearest sun, +1 Movement if at right angle, no effect if moving away.
 - May re-roll [Pilot](../skills/pilot-skill.md) Tests for Manoeuvre Actions
-- Add 1 to Crew Population loss suffered.
+- Add 1 to [Crew Population](../starship-rules/crew-population-and-morale.md) loss suffered.
 - Subtract 1 from Morale loss suffered (to a minimum of 1).
 - –40 on any Test to hit the Eldar ship with lances, torpedoes, attack craft or by ramming. –20 to hit the ship with macrobatteries.
 - –30 to any opponent’s Extended Actions that involve detecting the Eldar ship.

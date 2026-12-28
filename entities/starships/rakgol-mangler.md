@@ -45,7 +45,7 @@ sources:
 
 ## Modifier Summary
 
-**The following modifiers apply to the Reaver:** –10 on all Silent Running Tests.
+**The following modifiers apply to the Reaver:** –10 on all [Silent Running](../starship-rules/starship-combat.md#silent-running) Tests.
 
 ## Razing Talon
 

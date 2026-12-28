@@ -45,9 +45,9 @@ Prow [Stygies-pattern Bombardment Cannon](../starship-components/macrobatteries.
 
 **Destructive:** If this weapon generates a critical hit, add 1 to the result rolled.
 
-**[Barracks](../starship-components/cargo-and-passenger-compartments.md#barracks):** An armed contingent of Arbitrators adds +20 to [Command](../skills/command-skill.md) Tests involving boarding and Hit and Run Actions.
+**[Barracks](../starship-components/cargo-and-passenger-compartments.md#barracks):** An armed contingent of Arbitrators adds +20 to [Command](../skills/command-skill.md) Tests involving boarding and [Hit and Run Actions](../starship-rules/starship-combat.md#hit-and-run).
 
-**[Librarium Vault](../starship-components/additional-facilities.md#librarium-vault):** A massive collection of law and precedent, this has no applicable in-game effect for this vessel. Incarcery and Courtrooms (Each time a vessel with this component successfully reduces the Crew Rating of the Explorers’ ship through a boarding action or Hit-and-Run attack, the players lose 10 [Achievement Points](../rules/endeavours.md#achievement-points-rt) as their crewmen are captured and interrogated.)
+**[Librarium Vault](../starship-components/additional-facilities.md#librarium-vault):** A massive collection of law and precedent, this has no applicable in-game effect for this vessel. Incarcery and Courtrooms (Each time a vessel with this component successfully reduces the Crew Rating of the Explorers’ ship through a [boarding action](../starship-rules/starship-combat.md#ramming-and-boarding-actions) or Hit-and-Run attack, the players lose 10 [Achievement Points](../rules/endeavours.md#achievement-points-rt) as their crewmen are captured and interrogated.)
 
 ## Special Rules and Modifier Summary
 

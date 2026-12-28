@@ -55,8 +55,8 @@ Looted Drive, Warp Engine, Big Teef, Single Void Shield Array, Air Pumps, Boyz B
 
 The following modifiers apply to Ork Roks. These may be further altered by the specific Components.
 
-- +10 bonus on all [Command](../skills/command-skill.md) Tests involving boarding actions and Hit and Run attacks.
-- When losing Crew Population, lose one less than normal.
+- +10 bonus on all [Command](../skills/command-skill.md) Tests involving [boarding actions](../starship-rules/starship-combat.md#ramming-and-boarding-actions) and [Hit and Run attacks](../starship-rules/starship-combat.md#hit-and-run).
+- When losing [Crew Population](../starship-rules/crew-population-and-morale.md), lose one less than normal.
 - –10 penalty on all tests made while on silent running
 - Cannot increase or decrease its speed
 - Deals 1d10 damage when ramming

@@ -29,7 +29,7 @@ sources:
 
 ## Description
 
-Voidsmen from Footfall to Naduesh know the blunt, menacing prow of the Deffstorm, an Ork Freebooter vessel renowned for its ability to survive damage that would cripple or kill a lesser ship. As with most Ork ships, the Deffstorm has seen many Kaptins over the decades, until being taken by Gargoff Eadbreaka in a grog-fuelled boarding action some years hence.
+Voidsmen from Footfall to Naduesh know the blunt, menacing prow of the Deffstorm, an Ork Freebooter vessel renowned for its ability to survive damage that would cripple or kill a lesser ship. As with most Ork ships, the Deffstorm has seen many Kaptins over the decades, until being taken by Gargoff Eadbreaka in a grog-fuelled [boarding action](../starship-rules/starship-combat.md#ramming-and-boarding-actions) some years hence.
 
 Although no two Ork vessels are the same, Deffstorm does exemplify some “design” choices typical of the madcap contraptions constructed by Ork Meks. The ship sports a solid, heavily armoured prow constructed to vaguely resemble a snarling Ork face, including huge “teef ” to scare off predators in the Warp. Additional slabs of armour line the flanks (though the ship is more vulnerable at its lightly protected stern), and the snouts of blunt-barrelled macroweapons protrude haphazardly from the hull. Since obtaining the Deffstorm, Eadbreaka has encouraged his Meks to make some improvements to the ship; most notably a pair of gigantic lance weapons salvaged from a derelict Eldar cruiser. Reworked into “zzap kannonz” and mounted in the Deffstorm’s fanged maw, these cannons provide the Freebooter vessel with a dangerous bite at short range.
 
@@ -57,7 +57,7 @@ Looted Drive, Warp Engine, Single Void Shield Array, Air Pumps, ‘Uge Teef, Boy
 
 The following modifiers apply to the Deffstorm:
 
-- +10 bonus on all [Command](../skills/command-skill.md) Tests involving boarding actions and Hit and Run Attacks.
+- +10 bonus on all [Command](../skills/command-skill.md) Tests involving boarding actions and [Hit and Run Attacks](../starship-rules/starship-combat.md#hit-and-run).
 - +10 bonus on all [Pilot](../skills/pilot-skill.md) Tests to increase speed.
 - +1d5 Speed during any manoeuvre action when the ship does not turn.
 - –10 penalty on all tests made when on silent running.

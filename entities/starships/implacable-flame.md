@@ -49,6 +49,6 @@ Wrothful, Turbulent Past.
 
 - The Implacable Flame grants +5 to all [Command](../skills/command-skill.md) Tests and +10 to all Ballistic Skill Tests to fire shipboard weapons.
 - All crew loss in combat is reduced by 3 to a minimum of 1 (out of combat it is reduced by 4 to a minimum of 1). All Morale loss is increased by 1.
-- When conducting a Hit and Run action, the Implacable Flame grants +20 to the [Command](../skills/command-skill.md) Test and may select any result between 1 and 6 for the Critical Hit.
+- When conducting a [Hit and Run action](../starship-rules/starship-combat.md#hit-and-run), the Implacable Flame grants +20 to the [Command](../skills/command-skill.md) Test and may select any result between 1 and 6 for the Critical Hit.
 
 _Source: RT Edge of the Abyss, p. 107_

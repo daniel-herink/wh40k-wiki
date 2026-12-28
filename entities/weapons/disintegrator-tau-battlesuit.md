@@ -3,7 +3,7 @@ title: "Disintegrator (Tau Battlesuit)"
 slug: disintegrator-tau-battlesuit
 type: weapon
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [rt]
 tags: [weapon, line-rt, fan-made]
 authority: fan

@@ -54,7 +54,7 @@ Large Solar Sails, Warp-Plotter, Command Bridge, Eldar Life Sustainer, Eldar Cre
 The following modifiers and rules apply to the Shadow’s Edge:
 
 - –1 Movement if heading towards the nearest sun, +1 Movement if at a right angle, no effect if moving away.
-- Add 1 to Crew Population loss suffered.
+- Add 1 to [Crew Population](../starship-rules/crew-population-and-morale.md) loss suffered.
 - Subtract 1 from Morale Loss suffered (to minimum of 1).
 - –40 on any test to hit the Shadow’s Edge with lances, torpedoes, attack craft or by ramming. –20 to hit the Shadow’s Edge with macrobatteries.
 - –30 on any extended Action involving Detection.

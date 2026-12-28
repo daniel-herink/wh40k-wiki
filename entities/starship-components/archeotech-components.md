@@ -85,7 +85,7 @@ _Source: RT Hostile Acquisitions, p. 73_
 | RT Core Rulebook | 207 | Transports, raiders, frigates | 2 | 1 | 2 |
 | RT Core Rulebook | 207 | Light cruisers, cruisers | 2 | 2 | 2 |
 
-This life sustainer uses extensive conduits and purifiers to do a thorough job of cleaning the air and water through methods lost to the Mechanicus. The Air is Sweet: Increase Morale permanently by 2, reduce all losses to Crew Population due to non-combat sources by 1. This can be used as a ship’s Life Sustainer.
+This life sustainer uses extensive conduits and purifiers to do a thorough job of cleaning the air and water through methods lost to the Mechanicus. The Air is Sweet: Increase Morale permanently by 2, reduce all losses to [Crew Population](../starship-rules/crew-population-and-morale.md) due to non-combat sources by 1. This can be used as a ship’s Life Sustainer.
 
 _Source: RT Core Rulebook, p. 207_
 
@@ -132,7 +132,7 @@ _Source: RT Core Rulebook, p. 208_
 |---|---|---|---|---|---|
 | RT Core Rulebook | 207 | All ships | 1 | 1 | 1 |
 
-These relics from the Dark Age of Technology are highly sought after, able to send individuals instantaneously through the immaterium to appear on a ship or planet many thousands of kilometres away. Surprise Strike: Characters may make Hit and Run Attacks without a piloting test, as they travel directly to the heart of the enemy vessel. When using the teleportarium to perform such an attack, the attacker receives +20 to his [Command](../skills/command-skill.md) Test. (The teleportarium may be used in any number of other ways, such as guaranteeing escape from sticky situations on a nearby planet, at the GM’s discretion.)
+These relics from the Dark Age of Technology are highly sought after, able to send individuals instantaneously through the immaterium to appear on a ship or planet many thousands of kilometres away. Surprise Strike: Characters may make [Hit and Run Attacks](../starship-rules/starship-combat.md#hit-and-run) without a piloting test, as they travel directly to the heart of the enemy vessel. When using the teleportarium to perform such an attack, the attacker receives +20 to his [Command](../skills/command-skill.md) Test. (The teleportarium may be used in any number of other ways, such as guaranteeing escape from sticky situations on a nearby planet, at the GM’s discretion.)
 
 _Source: RT Core Rulebook, p. 208_
 
@@ -221,7 +221,7 @@ _Source: RT Into the Storm, p. 163_
 | RT Battlefleet Koronus | 43 | Cypra-pattern Class 1 Drive | Transports | 30 generated | 10 | 2 |
 | RT Battlefleet Koronus | 43 | Cypra-pattern Class 2 Drive | Raiders, Frigates | 40 generated | 12 | 2 |
 
-Whether it’s a matter of scouting out enemy vessels or quietly determining the best goods to bring to market, hiding from a competitor offers a crucial advantage. Cypra-pattern Drives use a series of additional baffles, magnetic fields, and hyperefficient coolants to reduce their energy signature. Dampened Drives: This Component grants a +15 bonus to the Silent Running Manoeuvre. Any attempts to detect the vessel (any actions that use a ship’s Detection, such as the Active Augury Extended Action) suffer a –15 penalty.
+Whether it’s a matter of scouting out enemy vessels or quietly determining the best goods to bring to market, hiding from a competitor offers a crucial advantage. Cypra-pattern Drives use a series of additional baffles, magnetic fields, and hyperefficient coolants to reduce their energy signature. Dampened Drives: This Component grants a +15 bonus to the [Silent Running](../starship-rules/starship-combat.md#silent-running) Manoeuvre. Any attempts to detect the vessel (any actions that use a ship’s Detection, such as the Active Augury Extended Action) suffer a –15 penalty.
 
 _Source: RT Battlefleet Koronus, p. 43_
 
@@ -235,7 +235,7 @@ _Source: RT Battlefleet Koronus, p. 43_
 
 The two tables of the book do not agree; both are given as printed.
 
-One of the rarest of all Nova Cannons, the Jovian pattern replaces the explosive shells with vortex warheads. The resultant rifts into the warp have been known to rend target vessels cleanly in half. This follows all the rules for Nova Cannons. Vortex Warhead: The terrifying nature of vortex weaponry means a ship hit by a shot from this weapon (even if it does not do damage) immediately loses 1d5 Morale. Core Architecture: This weapon Component is always revealed by successful Active Augury—it is too large to be concealed. Unstable Ammunition: If a Jovian-pattern Nova Cannon is ever damaged, it is destroyed instead. In addition, as the ammunition explodes, the vessel is suffers 1d10 Hull Integrity Damage, ignoring armour or void shields.
+One of the rarest of all [Nova Cannons](../starship-rules/torpedoes-attack-craft-and-nova-cannons.md#nova-cannons), the Jovian pattern replaces the explosive shells with vortex warheads. The resultant rifts into the warp have been known to rend target vessels cleanly in half. This follows all the rules for Nova Cannons. Vortex Warhead: The terrifying nature of vortex weaponry means a ship hit by a shot from this weapon (even if it does not do damage) immediately loses 1d5 Morale. Core Architecture: This weapon Component is always revealed by successful Active Augury—it is too large to be concealed. Unstable Ammunition: If a Jovian-pattern Nova Cannon is ever damaged, it is destroyed instead. In addition, as the ammunition explodes, the vessel is suffers 1d10 Hull Integrity Damage, ignoring armour or void shields.
 
 _Source: RT Battlefleet Koronus, p. 43_
 

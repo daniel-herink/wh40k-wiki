@@ -52,7 +52,7 @@ Large Solar Sails, Warp-Plotter, Command Bridge, Eldar Life Sustainer, Eldar Cre
 The Whisper of Anaris enjoys the following bonuses and modifiers:
 
 - –1 Movement if heading toward the nearest star, +1 Movement if at a right angle, no effect if moving away.
-- Add +1 to Crew Population loss suffered during combat.
+- Add +1 to [Crew Population](../starship-rules/crew-population-and-morale.md) loss suffered during combat.
 - Subtract –1 to Crew Morale loss, to a minimum of 1.
 - –40 on any Test made to hit the ship with lances, attack craft, or ramming. –20 to hit the ship with macrobatteries.
 - –30 to any Extended Actions to detect the ship.

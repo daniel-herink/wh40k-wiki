@@ -3,7 +3,7 @@ title: "Ork Kaptin"
 slug: ork-kaptin
 type: creature
 created: 2026-12-24
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [rt]
 tags: [creature, orks, line-rt]
 sources:
@@ -66,7 +66,7 @@ Across the Koronus Expanse, there are many different Kaptins who have made names
 
 ### Borgum Backstabba, Freebooter Kaptin
 
-As a lowly Ork soldier on a Kill Kroozer in the Expanse, the Ork known as Borgrum loved the thrill of boarding enemy ships with his Freebooter crew, the Boneskulls. He earned a reputation for particular brutality in those boarding actions against Imperial ships. Blasting “umies,” as Orks refer to humans, was a skill that he excelled at and he was chosen to personally accompany his Kaptin on a raid against the frigate Hammer of Heresy. When the Orks boarded the ship, the fighting was fierce and Borgrum and his Freebooter Kaptin became separated from the other raiders below decks. Unbeknownst to the Kaptin, Borgrum had his sights on bigger things for himself, and used the chaos of the combat to plunge his Choppa deep into the back of his leader. Then, after dispatching the defenders, Borgrum made his way back to the raiding party wearing the Kaptin’s oversized hat on his head and Shoota at his side. The other Boyz didn’t seem to care much about the change in command as the plunder was good and they didn’t have to do the thinking on the next part of the attack. Borgrum easily assumed control of the Kill Kroozer Gork’s Gibletgrinda and set off to make a name for himself in the Expanse. Since taking control of the Boneskullz Freebooterz, Borgrum has launched numerous successful raids against merchant and Naval targets ready for plunder. He is currently planning a largescale assault on the shipping lanes near the Maw, confident this should draw many new recruits to his cause.
+As a lowly Ork soldier on a Kill Kroozer in the Expanse, the Ork known as Borgrum loved the thrill of boarding enemy ships with his Freebooter crew, the Boneskulls. He earned a reputation for particular brutality in those [boarding actions](../starship-rules/starship-combat.md#ramming-and-boarding-actions) against Imperial ships. Blasting “umies,” as Orks refer to humans, was a skill that he excelled at and he was chosen to personally accompany his Kaptin on a raid against the frigate Hammer of Heresy. When the Orks boarded the ship, the fighting was fierce and Borgrum and his Freebooter Kaptin became separated from the other raiders below decks. Unbeknownst to the Kaptin, Borgrum had his sights on bigger things for himself, and used the chaos of the combat to plunge his Choppa deep into the back of his leader. Then, after dispatching the defenders, Borgrum made his way back to the raiding party wearing the Kaptin’s oversized hat on his head and Shoota at his side. The other Boyz didn’t seem to care much about the change in command as the plunder was good and they didn’t have to do the thinking on the next part of the attack. Borgrum easily assumed control of the Kill Kroozer Gork’s Gibletgrinda and set off to make a name for himself in the Expanse. Since taking control of the Boneskullz Freebooterz, Borgrum has launched numerous successful raids against merchant and Naval targets ready for plunder. He is currently planning a largescale assault on the shipping lanes near the Maw, confident this should draw many new recruits to his cause.
 
 ### Kaptin Krod, the Terror of Tyrex IV
 

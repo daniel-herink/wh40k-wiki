@@ -47,6 +47,6 @@ Port and Starboard [Sunsear Las-broadsides](../starship-components/macrobatterie
 
 Martial Hubris, Emissary of the Imperator
 
-- The Emperor’s Vow gains a total bonus of +15 to fire any shipboard weapons, and a +5 to all [Pilot](../skills/pilot-skill.md) and [Navigation](../skills/navigation-skill.md) Tests—but takes a –15 to any Manoeuvring Tests to escape combat. It usually has a large complement of mercenary soldiers aboard, and gains a +20 to all [Command](../skills/command-skill.md) Tests involving boarding actions and hit-andrun actions (+40 when using the teleportarium).
+- The Emperor’s Vow gains a total bonus of +15 to fire any shipboard weapons, and a +5 to all [Pilot](../skills/pilot-skill.md) and [Navigation](../skills/navigation-skill.md) Tests—but takes a –15 to any Manoeuvring Tests to escape combat. It usually has a large complement of mercenary soldiers aboard, and gains a +20 to all [Command](../skills/command-skill.md) Tests involving [boarding actions](../starship-rules/starship-combat.md#ramming-and-boarding-actions) and hit-andrun actions (+40 when using the teleportarium).
 
 _Source: RT Edge of the Abyss, p. 104_

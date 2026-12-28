@@ -43,11 +43,11 @@ Laid down at Orestes at the beginning of the Angevin Crusade as Kamala, Annihila
 
 **Prow [Stygies-pattern Bombardment Cannon](../starship-components/macrobatteries.md#stygies-pattern-bombardment-cannons):** (Macrobattery; Strength 3; Damage 1d10+7; Crit Rating 2; Range 4).
 
-**[Barracks](../starship-components/cargo-and-passenger-compartments.md#barracks):** Annihilator earns an additional 100 [Achievement Points](../rules/endeavours.md#achievement-points-rt) when working toward a Military objective, and gains +20 to all Boarding and Hit and Run actions.
+**[Barracks](../starship-components/cargo-and-passenger-compartments.md#barracks):** Annihilator earns an additional 100 [Achievement Points](../rules/endeavours.md#achievement-points-rt) when working toward a Military objective, and gains +20 to all Boarding and [Hit and Run actions](../starship-rules/starship-combat.md#hit-and-run).
 
 **[Drop Pod Launch Bays](../starship-components/augments-and-enhancements.md#storm-drop-pod-launch-bays):** Holds 20 Drop Pods (see page 182 of INTO THE STORM), and can deploy 10 pods every Strategic Turn. Annihilator gains an additional 50 Achievement Points when working toward a Military objective.
 
-**Storm Trooper Detachment:** Storm Troopers double Hull Integrity damage dealt in a Hit and Run action, and add 1d5 damage to Crew Population on an opposed [Command](../skills/command-skill.md) Test while defending against boarders.
+**Storm Trooper Detachment:** Storm Troopers double Hull Integrity damage dealt in a Hit and Run action, and add 1d5 damage to [Crew Population](../starship-rules/crew-population-and-morale.md) on an opposed [Command](../skills/command-skill.md) Test while defending against boarders.
 
 **[Munitorium](../starship-components/additional-facilities.md#munitorium):** Annihilator gains an additional 25 Achievement Points when working toward a Military objective. All of Annihilator’s macrobatteries gain +1 to their damage. This is already included in the ship’s profile.
 
@@ -61,7 +61,7 @@ Laid down at Orestes at the beginning of the Angevin Crusade as Kamala, Annihila
 
 **Emperor’s Crusader:** Annihilator gains a +10 bonus to all Ballistic Skill Tests to fire her weapons.
 
-**Righteous Arrogance:** Annihilator suffers a –40 penalty to all Silent Running attempts.
+**Righteous Arrogance:** Annihilator suffers a –40 penalty to all [Silent Running](../starship-rules/starship-combat.md#silent-running) attempts.
 
 **Glorious Deeds:** All of Annihilator’s crew enjoy a +10 bonus to any [Charm](../skills/charm-skill.md) or [Intimidate](../skills/intimidate-skill.md) tests, provided that the target knows which ship they belong to and are in a position to understand her significance.
 

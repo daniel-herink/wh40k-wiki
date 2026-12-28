@@ -40,9 +40,9 @@ Swift enough to keep pace with smaller, lighter raiders, and nimble through the 
 
 2x Dorsal [Sunsear Laser Battery](../starship-components/macrobatteries.md#sunsear-laser-battery) (Macrobattery, Strength 4, Damage 1d10+2, Crit Rating 4, Range 9)
 
-**[Barracks](../starship-components/cargo-and-passenger-compartments.md#barracks):** An armed contingent of Arbitrators adds +20 to [Command](../skills/command-skill.md) Tests involving boarding and Hit and Run Actions.
+**[Barracks](../starship-components/cargo-and-passenger-compartments.md#barracks):** An armed contingent of Arbitrators adds +20 to [Command](../skills/command-skill.md) Tests involving boarding and [Hit and Run Actions](../starship-rules/starship-combat.md#hit-and-run).
 
-**[Librarium Vault](../starship-components/additional-facilities.md#librarium-vault):** A massive collection of law and precedent, this has no applicable in-game effect for this vessel. Incarcery and Courtrooms (Each time a vessel with this component successfully reduces the Crew Rating of the Explorers’ ship through a boarding action or Hit-and-Run attack, the players lose 10 [Achievement Points](../rules/endeavours.md#achievement-points-rt) as their crewmen are captured and interrogated.)
+**[Librarium Vault](../starship-components/additional-facilities.md#librarium-vault):** A massive collection of law and precedent, this has no applicable in-game effect for this vessel. Incarcery and Courtrooms (Each time a vessel with this component successfully reduces the Crew Rating of the Explorers’ ship through a [boarding action](../starship-rules/starship-combat.md#ramming-and-boarding-actions) or Hit-and-Run attack, the players lose 10 [Achievement Points](../rules/endeavours.md#achievement-points-rt) as their crewmen are captured and interrogated.)
 
 ## Complications and Special Rules
 

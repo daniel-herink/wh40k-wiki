@@ -47,8 +47,8 @@ Dark Lancer is an Idolator-class raider in the service of Karrad Vall, captained
 
 Rebellious, Xenophilous
 
-- When travelling on Silent Running, all Tests to detect Dark Lancer have their difficulty increased by two degrees
-- +10 to Emergency Repair Tests
+- When travelling on [Silent Running](../starship-rules/starship-combat.md#silent-running), all Tests to detect Dark Lancer have their difficulty increased by two degrees
+- +10 to [Emergency Repair](../starship-rules/starship-combat.md#emergency-repairs) Tests
 - Ignores Critical Hits on a roll of 8+ on 1d10
 
 _Source: RT Warpstorm 2: Citadel of Skulls, p. 69_

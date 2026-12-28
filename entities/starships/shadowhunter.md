@@ -46,7 +46,7 @@ Small Solar Sails, Command Bridge, Eldar Life Sustainer, Eldar Crew Quarters, Se
 
 ## Complications and Special Rules
 
-**Limited Resources:** Shadowhunters are designed to operate in close proximity to their Craftworld with limited crews and normally only stock about a month’s worth of supplies. In addition, Shadowhunters may not initiate boarding actions or Hit and Run Attacks.
+**Limited Resources:** Shadowhunters are designed to operate in close proximity to their Craftworld with limited crews and normally only stock about a month’s worth of supplies. In addition, Shadowhunters may not initiate [boarding actions](../starship-rules/starship-combat.md#ramming-and-boarding-actions) or [Hit and Run Attacks](../starship-rules/starship-combat.md#hit-and-run).
 
 **Small and Agile:** Due to their small size and phenomenal manoeuvrability, Shadowhunters are capable of attacking and destroying torpedoes and attack craft. A Shadowhunter ignores penalties for firing on such targets.
 
@@ -56,7 +56,7 @@ The following modifiers apply to the Shadowhunter:
 
 - –1 Movement if heading towards the nearest sun, +1 Movement if at right angle, no effect if moving away.
 - +10 to any [Command](../skills/command-skill.md) Tests that are part of a Boarding Action.
-- Add 1 to Crew Population loss suffered.
+- Add 1 to [Crew Population](../starship-rules/crew-population-and-morale.md) loss suffered.
 - Subtract 1 from Morale loss suffered. (to a minimum of 1).
 - –40 on any Test to hit the ship with lances, torpedoes, attack craft or by ramming. –20 to hit the ship with macrobatteries.
 - –30 on any Extended Action involving Detection.

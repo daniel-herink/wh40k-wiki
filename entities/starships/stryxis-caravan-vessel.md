@@ -39,7 +39,7 @@ Xenos warp engine, Phase-reality field (counts as a Gellar Field), Scavenged Lat
 
 **Multiple Cargo Holds:** The Stryxis make use of the holds on all their scavenged hulls. Although unlikely, should this ship be involved in working towards a Trade objective, it earns an additional 100 [Achievement Points](../rules/endeavours.md#achievement-points-rt) towards completing that objective. If this ship is attacked and looted while this Component is undamaged, it grants an additional 1d10x10 Achievement Points towards any one of the Explorers’ current Objectives.
 
-**Dorsal and Prow Ghost-light Macroweapon:** (Macrobattery: Strength 4, Damage 1d10+2, Crit 6, Range 5) Whenever a hit from a ghost-light macroweapon hits a ship and is not absorbed by void shields—even if it does not do damage to Hull Integrity—it does 1 damage to Crew Population. In salvos, each individual hit still does 1 damage to Crew Population. This damage is in addition to all normal effects from macrobatteries.
+**Dorsal and Prow Ghost-light Macroweapon:** (Macrobattery: Strength 4, Damage 1d10+2, Crit 6, Range 5) Whenever a hit from a ghost-light macroweapon hits a ship and is not absorbed by void shields—even if it does not do damage to Hull Integrity—it does 1 damage to [Crew Population](../starship-rules/crew-population-and-morale.md). In salvos, each individual hit still does 1 damage to Crew Population. This damage is in addition to all normal effects from macrobatteries.
 
 **Augmented Retro-thrusters:** The bonuses for this Component have already been factored into this ship’s profile.
 

@@ -51,6 +51,6 @@ Even More Boyz Barracks, ‘eavy Gunz Battery (Keel), Gunz Battery (2 Keel), Roc
 
 **Rok ‘Ard Prow:** Being made of star–tempered stone, the prow of an Ork Rok is ideal for smashing into things. The Rok gains +5 Armour in its fore arc only. This vessel also does 1d10+2 additional damage when ramming.
 
-**Lotsa Boyz:** This component grants +10 to all [Command](../skills/command-skill.md) Tests involving boarding actions and Hit and Run Actions.
+**Lotsa Boyz:** This component grants +10 to all [Command](../skills/command-skill.md) Tests involving [boarding actions](../starship-rules/starship-combat.md#ramming-and-boarding-actions) and [Hit and Run Actions](../starship-rules/starship-combat.md#hit-and-run).
 
 _Source: RT Warpstorm 1: The Frozen Reaches, p. 70_

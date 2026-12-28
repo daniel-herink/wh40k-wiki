@@ -50,7 +50,7 @@ Adventurous, Temperamental Warp Engine
 - Aoife devotes a great deal of resources into keeping her crew well-provisioned and content, and they repay her with loyalty. All instances of Morale loss are reduced by 1, to a minimum of 1 (included in the total below).
 - All [Command](../skills/command-skill.md) Tests made to defend against boarding and hit-and-run actions gain +5. All hit-and-run attacks against opponents gain +20.
 - All sources of Morale loss are reduced by 1 to a minimum of 1.
-- All sources of Crew Population loss are reduced by 3, to a minimum of 1.
+- All sources of [Crew Population](../starship-rules/crew-population-and-morale.md) loss are reduced by 3, to a minimum of 1.
 - All Piloting and [Navigation](../skills/navigation-skill.md) Tests gain +5.
 - All Ballistic Skill Tests to fire shipboard weapons gain +10.
 - When making emergency repairs, repair 1 additional Hull Integrity.

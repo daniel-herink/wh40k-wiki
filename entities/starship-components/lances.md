@@ -173,7 +173,7 @@ _Source: RT Battlefleet Koronus, p. 36_
 |---|---|---|---|---|---|---|---|---|---|
 | RT Battlefleet Koronus | 36 | All Ships | 7 | 3 | 2 | 2 | 1d5+1 | 3 | 3 |
 
-Las-burners are a scaled down version of true lances, utilising focused, high power las beams to cut through a ship’s armoured plating. Though these weapons do far less damage, the turrets are smaller as well, allowing smaller ships to carry them. However, their relatively small size also allows them to be used in boarding actions, cutting open the outer adamantium hull to allow armsmen access to an opponent’s vitals. Small Weapon: Las-burners may be installed in Dorsal or Keel weapon capacity slots in ships of frigate size or smaller. Versatile: A ship with Las-burners gains +5 to the opposed [Command](../skills/command-skill.md) Test made to resolve boarding actions.
+Las-burners are a scaled down version of true lances, utilising focused, high power las beams to cut through a ship’s armoured plating. Though these weapons do far less damage, the turrets are smaller as well, allowing smaller ships to carry them. However, their relatively small size also allows them to be used in [boarding actions](../starship-rules/starship-combat.md#ramming-and-boarding-actions), cutting open the outer adamantium hull to allow armsmen access to an opponent’s vitals. Small Weapon: Las-burners may be installed in Dorsal or Keel weapon capacity slots in ships of frigate size or smaller. Versatile: A ship with Las-burners gains +5 to the opposed [Command](../skills/command-skill.md) Test made to resolve boarding actions.
 
 _Source: RT Battlefleet Koronus, p. 36_
 

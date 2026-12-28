@@ -958,10 +958,18 @@
 "rt p7 Additional Facilities (page 204): All additional facilities should be ": [
 "starship-components/additional-facilities"
 ],
-"rt p7 Actions (page 212): This section contains the sentence: “Players may p": [],
-"rt p7 Jam Communications (page 218): The entry should be changed to “The Cha": [],
-"rt p7 Focused Augury (page 217): The range on this ability is listed as “ext": [],
-"rt p7 Strength (page 219): The first bullet point under Strength reads: “Thi": [],
+"rt p7 Actions (page 212): This section contains the sentence: “Players may p": [
+"starship-rules/starship-combat#Actions"
+],
+"rt p7 Jam Communications (page 218): The entry should be changed to “The Cha": [
+"starship-rules/starship-combat#Jam Communications"
+],
+"rt p7 Focused Augury (page 217): The range on this ability is listed as “ext": [
+"starship-rules/starship-combat#Focused Augury"
+],
+"rt p7 Strength (page 219): The first bullet point under Strength reads: “Thi": [
+"starship-rules/starship-combat#Weapons and Shooting"
+],
 "rt p7 Using Actions (page 237): Under the heading “Using Actions” add the se": [
 "rules/combat#Using Actions (RT)"
 ],
@@ -1102,9 +1110,15 @@
 "vehicles/arvus-lighter"
 ],
 "rt p9 Stripping the Husk (p. 191): The first sentence of the Novice level of": [],
-"rt p10 Assault Boat Operations (page 14): The first sentence of the third par": [],
-"rt p10 Craftsmanship and Morale (page 17): The second paragraph of the sideba": [],
-"rt p10 Table 1–5: Lance and Macrobattery Craftsmanship Modifiers (page 18): T": [],
+"rt p10 Assault Boat Operations (page 14): The first sentence of the third par": [
+"starship-rules/torpedoes-attack-craft-and-nova-cannons#Assault Boat Operations"
+],
+"rt p10 Craftsmanship and Morale (page 17): The second paragraph of the sideba": [
+"starship-rules/building-a-starship#Craftsmanship and Morale"
+],
+"rt p10 Table 1–5: Lance and Macrobattery Craftsmanship Modifiers (page 18): T": [
+"starship-rules/building-a-starship#Craftsmanship and Morale"
+],
 "rt p10 Exorcist-class Grand Cruiser (page 21): The Carrier ability should spe": [
 "starship-hulls/exorcist-class-grand-cruiser"
 ],
@@ -1139,7 +1153,9 @@
 "starship-components/archeotech-components#Jovian-pattern Nova Cannon",
 "starship-components/archeotech-components#Plasma Accelerated Torpedo Tubes"
 ],
-"rt p10 Crew Population and Morale (page 115): The first sentence of the third": [],
+"rt p10 Crew Population and Morale (page 115): The first sentence of the third": [
+"starship-rules/squadrons-and-npc-starships#Crew Population and Morale"
+],
 "rt p10 Example (page 124): The Example on this page contains the sentence: “P": [],
 "rt p11 Small Units and Attack Dice (page 125): This page should contain the f": [],
 "rt p11 Null Bay (page 73): This Component should have the following profile i": [

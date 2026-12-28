@@ -46,7 +46,7 @@ Tough and reliable carriers, the Devastation-class Cruiser is a ship highly valu
 
 ## Special Rules and Modifier Summary
 
-**Teeming Hordes:** Devastation Class Cruisers carry shoals of the fearsome Dreadclaw assault craft. All [Command](../skills/command-skill.md) Tests for Hit and Run or Boarding Actions from a Devastation using its Dreadclaws gains a +5 bonus. The following modifiers apply to the Devastation, taking Components into account:
+**Teeming Hordes:** Devastation Class Cruisers carry shoals of the fearsome Dreadclaw assault craft. All [Command](../skills/command-skill.md) Tests for [Hit and Run](../starship-rules/starship-combat.md#hit-and-run) or [Boarding Actions](../starship-rules/starship-combat.md#ramming-and-boarding-actions) from a Devastation using its Dreadclaws gains a +5 bonus. The following modifiers apply to the Devastation, taking Components into account:
 
 - All Piloting and [Navigation](../skills/navigation-skill.md) Tests gain +5.
 - All Ballistic Skill Tests to fire ship’s weapons gain +10.

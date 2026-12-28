@@ -97,7 +97,7 @@ _Source: RT Battlefleet Koronus, p. 34_
 |---|---|---|---|---|---|
 | RT Battlefleet Koronus | 34 | All Ships | 6 | 0 | – |
 
-This system of sensors provides the vessel with a broad spectrum of constant data of all events in the void beyond its hull. This is accomplished through a series of highpowered emitters sending out a huge array of electromagnetic wavelengths and subatomic particles. External: This Component does not require hull space. Although it is external, it can only be destroyed or damaged by a Critical Hit. Active Scanning: The broad array of systems grants +10 to the ship’s Detection, and a +15 to detect vessels on Silent Running when using Active Augury. Signal Beacon: Due to the intense energy signature of the array, vessels targeting a ship equipped with this component gain +5 to all Ballistic Skill Tests to fire their weapons.
+This system of sensors provides the vessel with a broad spectrum of constant data of all events in the void beyond its hull. This is accomplished through a series of highpowered emitters sending out a huge array of electromagnetic wavelengths and subatomic particles. External: This Component does not require hull space. Although it is external, it can only be destroyed or damaged by a Critical Hit. Active Scanning: The broad array of systems grants +10 to the ship’s Detection, and a +15 to detect vessels on [Silent Running](../starship-rules/starship-combat.md#silent-running) when using Active Augury. Signal Beacon: Due to the intense energy signature of the array, vessels targeting a ship equipped with this component gain +5 to all Ballistic Skill Tests to fire their weapons.
 
 _Source: RT Battlefleet Koronus, p. 34_
 

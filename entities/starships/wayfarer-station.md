@@ -56,7 +56,7 @@ Keel [Starbreaker Lance Weapon](../starship-components/lances.md#starbreaker-lan
 
 Essential for providing food and clean air to a void-born population.
 
-**Sustaining:** This station suffers no penalties to Crew Population or Morale for remaining in space for an extended period.
+**Sustaining:** This station suffers no penalties to [Crew Population](../starship-rules/crew-population-and-morale.md) or Morale for remaining in space for an extended period.
 
 ## Complications
 

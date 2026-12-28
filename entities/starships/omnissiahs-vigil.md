@@ -43,7 +43,7 @@ The fleets of the Adeptus Mechanicus are often far more sophisticated than those
 
 **[Crew Reclamation Facility](../starship-components/additional-facilities.md#crew-reclamation-facility):** Due to the largely servitor makeup of the Vigil’s crew, the bonuses for this Component are already combined with those of the servitor crew.
 
-**[Murder Servitors](../starship-components/additional-facilities.md#murder-servitors):** The Vigil possesses a large stock of Lathe-pattern Murder Servitors, granting bonuses to Hit and Run Actions (see below), and allowing the Vigil to choose any result between 1 and 6 for the Crit.
+**[Murder Servitors](../starship-components/additional-facilities.md#murder-servitors):** The Vigil possesses a large stock of Lathe-pattern Murder Servitors, granting bonuses to [Hit and Run Actions](../starship-rules/starship-combat.md#hit-and-run) (see below), and allowing the Vigil to choose any result between 1 and 6 for the Crit.
 
 **[Barracks](../starship-components/cargo-and-passenger-compartments.md#barracks):** These barracks are typically full of Classiarii, adding a bonus to boarding and Hit and Run actions (see below).
 
@@ -53,7 +53,7 @@ The fleets of the Adeptus Mechanicus are often far more sophisticated than those
 
 These modifiers apply to the Vigil, taking Components into account.
 
-- [Best Craftsmanship](../qualities/craftsmanship.md) Servitor Crew: The Omnissiah’s Vigil is crewed almost entirely by servitors, overseen by Tech-Priests and protected by phalanxes of Classiarii. It suffers a –10 penalty on Ballistic Skill and [Command](../skills/command-skill.md) Tests (this is modified to –0 to Ballistic Skill Tests, +10 to Command Tests involving boarding actions, and +30 to Command Tests involving Hit and Run Actions, due to other components). In addition, it halves all losses to Crew Population, and never suffers Morale loss.
+- [Best Craftsmanship](../qualities/craftsmanship.md) Servitor Crew: The Omnissiah’s Vigil is crewed almost entirely by servitors, overseen by Tech-Priests and protected by phalanxes of Classiarii. It suffers a –10 penalty on Ballistic Skill and [Command](../skills/command-skill.md) Tests (this is modified to –0 to Ballistic Skill Tests, +10 to Command Tests involving [boarding actions](../starship-rules/starship-combat.md#ramming-and-boarding-actions), and +30 to Command Tests involving Hit and Run Actions, due to other components). In addition, it halves all losses to [Crew Population](../starship-rules/crew-population-and-morale.md), and never suffers Morale loss.
 - Accurate Weapons: The Sunwrath is an archeotech lance weapon with increased accuracy (taken into account in the Servitor Crew section).
 - This ship gains +5 to Detection when using Active Augury.
 

@@ -56,7 +56,7 @@ There’s a lot of metal between the ork boss and space.
 
 ## Lotsa Boyz
 
-This Component grants +10 to all [Command](../skills/command-skill.md) Tests involving boarding actions and Hit and Run Actions.
+This Component grants +10 to all [Command](../skills/command-skill.md) Tests involving [boarding actions](../starship-rules/starship-combat.md#ramming-and-boarding-actions) and [Hit and Run Actions](../starship-rules/starship-combat.md#hit-and-run).
 
 ## Supplemental Components
 

@@ -55,6 +55,6 @@ Yu’vath Gravity Sails**
 
 **Incomprehensible Construction:** The ships of the Yu’vath do not seem to require the same components that more mundane vessels do. This vessel may not be boarded or targeted by hitand-run attacks, and cannot make hit-and-run attacks or board other vessels. Its Essential Components, if they exist, cannot be affected by critical hits. If the vessel is reduced to zero hull integrity, it is not crippled—instead it breaks up and counts as destroyed. This vessel has no actual crew population and no morale, and suffers no penalties for either in any way.
 
-For all space combat actions, this vessel counts as having a crew with a statistic of 50 in all relevant skills. This vessel cannot perform any extended actions except Emergency Repairs.
+For all space combat actions, this vessel counts as having a crew with a statistic of 50 in all relevant skills. This vessel cannot perform any extended actions except [Emergency Repairs](../starship-rules/starship-combat.md#emergency-repairs).
 
 _Source: RT Game Master's Kit, p. 27_

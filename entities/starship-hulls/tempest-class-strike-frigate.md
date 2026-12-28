@@ -27,7 +27,7 @@ sources:
 
 ## Description
 
-The Tempest is a specialised frigate produced in the Calixis and surrounding sectors. It trades long ranged firepower for heavy, short-ranged broadsides designed to devastate enemies at ‘knife-fight’ distances. To get to those distances, Tempests have triple-armoured prows and boosted drives, and often carry assault boats and large complements of ratings for boarding actions. These larger quarters and hanger bays have been found very useful for other, more commercial purposes as well.
+The Tempest is a specialised frigate produced in the Calixis and surrounding sectors. It trades long ranged firepower for heavy, short-ranged broadsides designed to devastate enemies at ‘knife-fight’ distances. To get to those distances, Tempests have triple-armoured prows and boosted drives, and often carry assault boats and large complements of ratings for [boarding actions](../starship-rules/starship-combat.md#ramming-and-boarding-actions). These larger quarters and hanger bays have been found very useful for other, more commercial purposes as well.
 
 _Source: RT Core Rulebook, p. 196_
 

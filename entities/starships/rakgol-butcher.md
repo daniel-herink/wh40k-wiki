@@ -43,10 +43,10 @@ Very rarely found alone, the “Butcher” is used on the rare occasions when th
 
 2 Keel Landing Bays (Launch Bay; Strength 2) Each bay holds three Squadrons of Bloodflayers for six total.
 
-**Warrior Brood-warrens:** This ship gains a +10 on any [Command](../skills/command-skill.md) Tests made as part of a Boarding Action.
+**Warrior Brood-warrens:** This ship gains a +10 on any [Command](../skills/command-skill.md) Tests made as part of a [Boarding Action](../starship-rules/starship-combat.md#ramming-and-boarding-actions).
 
 ## Modifier Summary
 
-**The following modifiers apply to the Invader:** –10 on all Silent Running Tests.
+**The following modifiers apply to the Invader:** –10 on all [Silent Running](../starship-rules/starship-combat.md#silent-running) Tests.
 
 _Source: RT Battlefleet Koronus, p. 99_

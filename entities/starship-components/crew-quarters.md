@@ -92,7 +92,7 @@ _Source: RT Into the Storm, p. 158_
 
 While the ship has regular quarters for its crew, this ship also has ranks of cyro-stasis tubes filling its deep chambers. Here the captain stores ‘surplus’ crew...until they are needed. This component does include regular crew quarters, in addition to the cryo-stasis tubes.
 
-Manpower Reserves: Once per game session, the ship’s captain may choose to reduce one source of Crew Population loss to zero.
+Manpower Reserves: Once per game session, the ship’s captain may choose to reduce one source of [Crew Population](../starship-rules/crew-population-and-morale.md) loss to zero.
 
 _Source: RT Into the Storm, p. 158_
 

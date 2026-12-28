@@ -45,7 +45,7 @@ Less common than other Rak’Gol escort craft, the “Mauler”-class frigates a
 
 ## Modifier Summary
 
-**The following modifiers apply to the Reaver:** –10 on all Silent Running Tests.
+**The following modifiers apply to the Reaver:** –10 on all [Silent Running](../starship-rules/starship-combat.md#silent-running) Tests.
 
 ## Carmine Claw
 

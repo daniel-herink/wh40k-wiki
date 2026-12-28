@@ -48,7 +48,7 @@ Solar Sails, Warp-Plotter, Command Bridge, Eldar Life Sustainer, Eldar Crew Quar
 The following modifiers apply to the Nightshade:
 
 - –1 Movement if heading towards the nearest sun, +1 Movement if at right angle, no effect if moving away.
-- Add 1 to Crew Population loss suffered.
+- Add 1 to [Crew Population](../starship-rules/crew-population-and-morale.md) loss suffered.
 - Subtract 1 from Morale loss suffered (to a minimum of 1).
 - –40 on any Test to hit the ship with lances, torpedoes, attack craft or by ramming. –20 to hit the ship with macrobatteries.
 - –30 on any Extended Action involving Detection.

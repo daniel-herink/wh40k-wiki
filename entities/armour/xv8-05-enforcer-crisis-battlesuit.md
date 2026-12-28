@@ -2,8 +2,8 @@
 title: "XV8–05 “Enforcer” Crisis Battlesuit"
 slug: xv8-05-enforcer-crisis-battlesuit
 type: armour
-created: 2026-12-24
-updated: 2026-12-26
+created: 2026-12-27
+updated: 2026-12-27
 lines: [rt]
 tags: [armour, battlesuit, tau, line-rt]
 sources:

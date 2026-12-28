@@ -29,7 +29,7 @@ sources:
 
 ## Description
 
-The Gryphon is ancient and redoubtable ship, said to be constructed in the Jovian shipyards more than five millennia ago. Like most Mars-class battlecruisers, she’s equipped as a fleet flagship and carrier vessel, preferring to remain out of range of her opponents so she can pummel them with Nova Cannon and long-range lance fire, then smother them with waves of attack craft.
+The Gryphon is ancient and redoubtable ship, said to be constructed in the Jovian shipyards more than five millennia ago. Like most Mars-class battlecruisers, she’s equipped as a fleet flagship and carrier vessel, preferring to remain out of range of her opponents so she can pummel them with [Nova Cannon](../starship-rules/torpedoes-attack-craft-and-nova-cannons.md#nova-cannons) and long-range lance fire, then smother them with waves of attack craft.
 
 ## Essential Components
 

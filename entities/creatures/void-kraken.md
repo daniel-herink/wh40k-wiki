@@ -3,7 +3,7 @@ title: "Void Kraken"
 slug: void-kraken
 type: creature
 created: 2026-12-24
-updated: 2026-12-25
+updated: 2026-12-27
 lines: [rt]
 tags: [creature, beasts-and-monsters, line-rt]
 sources:
@@ -56,7 +56,7 @@ _This creature is printed with a starship profile and uses the rules for starshi
 - Void Kraken have no crew and when called upon to perform an action that requires a Characteristic Test, use a base value of 35.
 - Void Kraken are largely made of rocky material and have few components that can be damaged by ship weaponry or ordnance, as even their tentacles can be re-spawned as needed. Void Kraken do not suffer Critical Hits, but are instead destroyed when reduced to Hull Integrity 0.
 - Void Kraken weapons use the Macrobattery rules.
-- Void Kraken cannot be the subject of boarding actions.
+- Void Kraken cannot be the subject of [boarding actions](../starship-rules/starship-combat.md#ramming-and-boarding-actions).
 - Void Kraken have no Morale rating like normal ships and are effectively fearless. Whenever a Void Kraken suffers damage to its Morale, this damage is ignored.
 - Void Kraken are fiendishly difficult to detect, as they are, in essence, living asteroids and only the most sophisticated sensors can reliably pinpoint them. When scanning for Void Kraken, vessels suffer a –30 penalty to all Detection Tests (–50 if they are not aware what they are looking for). Void Kraken more than 8VU away are completely undetectable. At the GM’s discretion, bonuses may be applied if it is obvious where the Kraken is (i.e. there are no asteroids or other debris in the area), though Kraken do not usually stray into zones where they have no cover.
 

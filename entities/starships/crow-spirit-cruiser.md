@@ -50,7 +50,7 @@ Large Solar Sails, Warp-Plotter, Command Bridge, Eldar Life Sustainer, Eldar Cre
 The Shadow-class cruisers employed by the Crow Spirits enjoy the following modifiers:
 
 - –1 Movement if heading towards the nearest sun, +1 Movement if at right angle, no effect if moving away.
-- Add 1 to Crew Population loss suffered.
+- Add 1 to [Crew Population](../starship-rules/crew-population-and-morale.md) loss suffered.
 - Subtract 1 from Morale loss suffered. (to a minimum of 1).
 - –40 on any Test to hit the ship with lances or by ramming. –20 to hit the ship with macrobatteries.
 - –30 on any Extended Action involving Detection.

@@ -326,11 +326,19 @@ Additional Facilities (page 204): All additional facilities should be marked wit
 
 Actions (page 212): This section contains the sentence: “Players may perform actions in any order they choose, so an Extended Action may be performed before a Shooting or Manoeuvre Action in order to provide it with a bonus, or a ship may move before or after shooting.” This should instead read: “Under normal circumstances, players must perform the ship’s Manoeuvre Action before its Shooting Action, and may perform Extended Actions anywhere in this order that they wish (before a Manoeuvre or Shooting Action to grant it a bonus, for instance, or afterward to compensate for its consequences).”
 
+**On:** [Actions](../starship-rules/starship-combat.md)
+
 Jam Communications (page 218): The entry should be changed to “The Character makes a Difficult (–10) [Tech-Use](../skills/tech-use-skill.md) Test, targeting a ship within 10 VUs of his vessel. If he succeeds, that ship is unable to use vox-transmitters or other technologies to communicate with other ships. Psychic communicators—such as an Astropath—are unaffected. For every degree of success, the range of Jam Communications is extended by one VU.”
+
+**On:** [Jam Communications](../starship-rules/starship-combat.md)
 
 Focused Augury (page 217): The range on this ability is listed as “extreme range.” It should instead be listed as “20 VUs.”
 
+**On:** [Focused Augury](../starship-rules/starship-combat.md)
+
 Strength (page 219): The first bullet point under Strength reads: “This is the maximum number of hits a macrobattery can land on an enemy ship.” It should instead read: “This is the maximum number of hits a macrobattery or lance can land on an enemy ship.”
+
+**On:** [Weapons and Shooting](../starship-rules/starship-combat.md)
 
 Using Actions (page 237): Under the heading “Using Actions” add the sentence “An Explorer cannot perform more than one of the following during his Turn: an Action with the “Attack” subtype, using (not sustaining) a Psychic Technique, or using a Navigator Power. “The only exception to this is that a character may use a Psychic Technique or Navigator Power that only requires a Free Action during his turn and still perform an action with the “Attack” subtype on the same Turn. They may not use an additional Psychic Technique or Navigator Power during that Turn.”
 
@@ -532,9 +540,15 @@ _Source: RT Living Errata v1.4, p. 8–9_
 
 Assault Boat Operations (page 14): The first sentence of the third paragraph of this section makes reference to a Test “gaining a +5 bonus for every squadron of friendly bombers after the first.” This citation should instead read “gaining a +5 bonus for every squad of friendly assault boats after the first.”
 
+**On:** [Assault Boat Operations](../starship-rules/torpedoes-attack-craft-and-nova-cannons.md)
+
 Craftsmanship and Morale (page 17): The second paragraph of the sidebar contains the sentence: “To represent this, after a Component is installed, the ship’s Morale is immediately modified based on the Craftsmanship Level, as per Table 1–4.” Replace this sentence with the following: “To represent this, after a Component is installed, the ship’s Morale is immediately modified based on the Craftsmanship Level, as per Table 1–4 or Table 1–5 (depending on which table is relevant to the Component in question).”
 
+**On:** [Craftsmanship and Morale](../starship-rules/building-a-starship.md)
+
 Table 1–5: Lance and Macrobattery Craftsmanship Modifiers (page 18): This table should include the following reminder: “The SP Modifier to Components on this chart is applied automatically, and is not a valid selection when choosing modifiers based on Craftsmanship Level.”
+
+**On:** [Craftsmanship and Morale](../starship-rules/building-a-starship.md)
 
 Exorcist-class Grand Cruiser (page 21): The Carrier ability should specify that the Jovian-class Launch Bay Components are Landing Bays.
 
@@ -581,6 +595,8 @@ Table 1–12: Archeotech Weapons (page 42): The Jovianpattern Nova Cannon should
 **On:** [Jovian-pattern Nova Cannon](../starship-components/archeotech-components.md), [Plasma Accelerated Torpedo Tubes](../starship-components/archeotech-components.md)
 
 Crew Population and Morale (page 115): The first sentence of the third paragraph of this section reads: “NPC starships are able to sustain an amount of Crew Population or Morale Damage equal to their ship’s Hull Integrity plus Crew Rating.” It should instead read: “NPC starships are able to sustain an amount of Crew Population or Morale Damage equal to their ship’s Hull Integrity plus Crew Rating Bonus (the tens digit of their Crew Rating).”
+
+**On:** [Crew Population and Morale](../starship-rules/squadrons-and-npc-starships.md)
 
 Example (page 124): The Example on this page contains the sentence: “Power: 7 (Infantry Power 4: Heavy Modifier +2: Tech Level Modifier +1) Attack 4d10+6, Armour: 12 (Power level x2).” It should instead read: “Power: 7 (Infantry Power 4: Heavy Modifier +2: Tech Level Modifier +1) Attack 4d10+6, Armour: 8 (Base Power x2).”
 

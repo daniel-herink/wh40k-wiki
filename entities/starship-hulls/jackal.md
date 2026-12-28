@@ -29,6 +29,6 @@ _Fan-made material._
 
 ## Description
 
-Jackals are the most common of Necron escort vessels, found in the shadow of larger ships. It often bears portals for sudden boarding actions
+Jackals are the most common of Necron escort vessels, found in the shadow of larger ships. It often bears portals for sudden [boarding actions](../starship-rules/starship-combat.md#ramming-and-boarding-actions)
 
 _Source: RT Fear and Loathing 1.5.2, p. 117_

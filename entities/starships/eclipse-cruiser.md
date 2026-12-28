@@ -51,7 +51,7 @@ Large Solar Sails, Warp-Plotter, Command Bridge, Eldar Life Sustainer, Eldar Cre
 The following modifiers apply to the Eclipse:
 
 - –1 Movement if heading towards the nearest sun, +1 Movement if at right angle, no effect if moving away.
-- If it loses Crew Population, it loses 1 additional Crew.
+- If it loses [Crew Population](../starship-rules/crew-population-and-morale.md), it loses 1 additional Crew.
 - If it loses Crew Morale, it loses 1 less Morale (to a minimum of 1).
 - –40 on any Test to hit the ship with lances, torpedoes, attack craft or by ramming. –20 to hit the ship with macrobatteries.
 - –30 on any Extended Action involving Detection.

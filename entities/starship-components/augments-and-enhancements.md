@@ -132,7 +132,7 @@ _Source: RT Core Rulebook, p. 205_
 
 This Component may not be selected more than once per vessel.
 
-The interior of the ship is a maze of passageways, blind compartments, and triple-sealed pressure-hatches. Enemy boarding parties become quickly lost and separated, while the defenders spring cunning ambushes from behind hololithic bulkheads. Hidden sally-ports: This ship gains +10 to all [Command](../skills/command-skill.md) Tests when defending against boarding actions and Hit and Run Actions. Incomprehensible Layout: When a Component on this ship is selected to be affected from a critical hit, it is chosen by the ship’s controller, not the attacker.
+The interior of the ship is a maze of passageways, blind compartments, and triple-sealed pressure-hatches. Enemy boarding parties become quickly lost and separated, while the defenders spring cunning ambushes from behind hololithic bulkheads. Hidden sally-ports: This ship gains +10 to all [Command](../skills/command-skill.md) Tests when defending against [boarding actions](../starship-rules/starship-combat.md#ramming-and-boarding-actions) and [Hit and Run Actions](../starship-rules/starship-combat.md#hit-and-run). Incomprehensible Layout: When a Component on this ship is selected to be affected from a critical hit, it is chosen by the ship’s controller, not the attacker.
 
 _Source: RT Core Rulebook, p. 206_
 
@@ -168,7 +168,7 @@ _Source: RT Into the Storm, p. 160_
 
 This Component may not be selected more than once per vessel.
 
-Most dirt-dwellers would find the idea of hiding something as large as a starship to be ridiculous. Of course, most dirt-dwellers have no idea just how utterly vast space is. With the right energy baffles and screens to diffuse and mask energy signatures, a ship can become nothing more than a hole in the void. Shadow in the Void: When travelling on Silent Running, all Tests to detect this vessel have their Difficulty increased by two degrees. When completing a Criminal objective, the players earn an additional 50 Endeavour Points. External: This Component does not require hull space. Although it is external, it can only be destroyed or damaged by a Critical Hit.
+Most dirt-dwellers would find the idea of hiding something as large as a starship to be ridiculous. Of course, most dirt-dwellers have no idea just how utterly vast space is. With the right energy baffles and screens to diffuse and mask energy signatures, a ship can become nothing more than a hole in the void. Shadow in the Void: When travelling on [Silent Running](../starship-rules/starship-combat.md#silent-running), all Tests to detect this vessel have their Difficulty increased by two degrees. When completing a Criminal objective, the players earn an additional 50 Endeavour Points. External: This Component does not require hull space. Although it is external, it can only be destroyed or damaged by a Critical Hit.
 
 _Source: RT Into the Storm, p. 160_
 

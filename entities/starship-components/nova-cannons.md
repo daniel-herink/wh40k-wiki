@@ -12,7 +12,7 @@ sources:
 
 # Nova Cannons
 
-Very few weapons are capable of creating a blast effect that can encompass multiple warp-capable starships. These rare and massive bore weapons are distinguished by that capacity. Nova Cannons must be installed in a Prow Weapon Capacity Slot.
+Very few weapons are capable of creating a blast effect that can encompass multiple warp-capable starships. These rare and massive bore weapons are distinguished by that capacity. [Nova Cannons](../starship-rules/torpedoes-attack-craft-and-nova-cannons.md#nova-cannons) must be installed in a Prow Weapon Capacity Slot.
 
 _Source: RT Battlefleet Koronus, p. 37_
 

@@ -45,7 +45,7 @@ Freighter Plasma Drive, Warp Drive, Iota Level Warpbane Field, Void Shield Array
 
 ## Rescue Hazards and Rewards
 
-Attempting rescue operations against a Soulcage is risky on several levels but also offers huge rewards. Boarding such a vessel reduces Morale of the boarding ship by –1 no matter the outcome, due to the corrupting nature of the vessel and the tales later told of the horrors encountered. However, successful attacks and boarding actions can trigger slave revolts (treat this as an additional Degree of Success on successful [Command](../skills/command-skill.md) Tests for Hit and Run and Boarding Actions), and may allow the Explorers to replenish some crew population if successful (at the GM’s discretion).
+Attempting rescue operations against a Soulcage is risky on several levels but also offers huge rewards. Boarding such a vessel reduces Morale of the boarding ship by –1 no matter the outcome, due to the corrupting nature of the vessel and the tales later told of the horrors encountered. However, successful attacks and [boarding actions](../starship-rules/starship-combat.md#ramming-and-boarding-actions) can trigger slave revolts (treat this as an additional Degree of Success on successful [Command](../skills/command-skill.md) Tests for [Hit and Run](../starship-rules/starship-combat.md#hit-and-run) and Boarding Actions), and may allow the Explorers to replenish some crew population if successful (at the GM’s discretion).
 
 ## Using Soulcages
 

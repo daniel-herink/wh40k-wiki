@@ -4328,6 +4328,818 @@
    ]
   ]
  },
+ "rt-corerulebook 8-1": {
+  "page": 198,
+  "title": "Machine Spirit Oddities",
+  "head": [
+   "Roll",
+   "Result"
+  ],
+  "rows": [
+   [
+    "1",
+    "A Nose for Trouble: Something about this ship quivers at the thought of battle, always probing the cosmos for a new victim. Add +5 to the ship’s Detection, and reduce this ship’s Armour by 1, due to its many battles. Occasionally, the crew may find themselves in fights they might have preferred to avoid."
+   ],
+   [
+    "2",
+    "Blasphemous Tendencies: Some unidentifiable aspect of this vessel’s spirit resonates sympathetically with the Immaterium. Captains find this ship swims through the warp more easily, as if it was more at home there... All Navigation Tests made to pilot this vessel through the warp gain a +15 bonus. However, while aboard the ship, all crew suffer –5 to Willpower based Tests."
+   ],
+   [
+    "3",
+    "Martial Hubris: The ship has a glorious legacy of warfare and triumphant combats. It is always eager to fight, and unwilling to back down. The ship gains +5 to all Ballistic Skill Tests to fire its weapons, but suffers –15 on any Pilot (Space Craft) Tests made to escape combat."
+   ],
+   [
+    "4",
+    "Rebellious: This vessel does not suffer authority willingly. At times is seems to take pleasure in interfering with the plans of its masters. During no more than one space combat per game session, the GM should randomly select one of the ship’s Components that becomes unpowered until repaired. However, whenever the ship suffers a critical hit (for any reason) roll 1d10. On a 8 or higher, the critical effect is ignored."
+   ],
+   [
+    "5",
+    "Stoic: The vessel behaves like a beast of burden, plodding but reliable. Due to its somewhat plodding behaviour, whenever the crew would gain Profit Factor from an Endeavour, reduce the amount gained by 1. However, whenever one of the ship’s Component’s becomes damaged or unpowered, roll 1d10. On a 7 or higher, the ship shrugs off the damage and it is ignored."
+   ],
+   [
+    "6",
+    "Skittish: The ship fears battle, bucking against its masters when entering the fray. When in combat, reduce the ship’s Speed by 1. However, when not in danger, it runs eagerly and fast. Reduce the travel time for any long distance (between stars) voyage by 1d5 weeks, to a minimum of 1."
+   ],
+   [
+    "7",
+    "Wrothful: The ship’s spirit constantly smoulders with anger. In battle, it explodes into a berserker fury, straining and exhausting its systems. During combat, the ship gains +1 Speed and + 7 Manoeuvrability. Out of combat, the ship suffers –1 Speed and –5 to Manoeuvrability and Detection."
+   ],
+   [
+    "8",
+    "Resolute: There is little in the universe that can stagger this vessel. No matter the foe, it will advance slowly but surely to meet it. The ship suffers –1 Speed, but gains +3 Hull Points and grants a +10 bonus to all Repair Tests."
+   ],
+   [
+    "9",
+    "Adventurous: The vessel is eager to seek new horizons, to turn its bow from civilisation and delve into the darkness of the unknown. When participating in an Endeavour the ship gains +10 Detection, when not participating in an Endeavour it suffers –10 Detection."
+   ],
+   [
+    "10",
+    "Ancient and Wise: This ship is of a bygone age, having survived many millennia of voyages and adventures. It’s hull has weakened over the centuries, but it anticipates the needs of its crew, and will move as one with a competent master. The ship suffers –4 Hull Integrity but gains a +10 bonus to any Manoeuvre Actions it performs (including out of combat and ramming)."
+   ]
+  ],
+  "cost": 0.0,
+  "notes": [],
+  "parts": [
+   [
+    "",
+    [
+     "Roll",
+     "Result"
+    ],
+    [
+     [
+      "1",
+      "A Nose for Trouble: Something about this ship quivers at the thought of battle, always probing the cosmos for a new victim. Add +5 to the ship’s Detection, and reduce this ship’s Armour by 1, due to its many battles. Occasionally, the crew may find themselves in fights they might have preferred to avoid."
+     ],
+     [
+      "2",
+      "Blasphemous Tendencies: Some unidentifiable aspect of this vessel’s spirit resonates sympathetically with the Immaterium. Captains find this ship swims through the warp more easily, as if it was more at home there... All Navigation Tests made to pilot this vessel through the warp gain a +15 bonus. However, while aboard the ship, all crew suffer –5 to Willpower based Tests."
+     ],
+     [
+      "3",
+      "Martial Hubris: The ship has a glorious legacy of warfare and triumphant combats. It is always eager to fight, and unwilling to back down. The ship gains +5 to all Ballistic Skill Tests to fire its weapons, but suffers –15 on any Pilot (Space Craft) Tests made to escape combat."
+     ],
+     [
+      "4",
+      "Rebellious: This vessel does not suffer authority willingly. At times is seems to take pleasure in interfering with the plans of its masters. During no more than one space combat per game session, the GM should randomly select one of the ship’s Components that becomes unpowered until repaired. However, whenever the ship suffers a critical hit (for any reason) roll 1d10. On a 8 or higher, the critical effect is ignored."
+     ],
+     [
+      "5",
+      "Stoic: The vessel behaves like a beast of burden, plodding but reliable. Due to its somewhat plodding behaviour, whenever the crew would gain Profit Factor from an Endeavour, reduce the amount gained by 1. However, whenever one of the ship’s Component’s becomes damaged or unpowered, roll 1d10. On a 7 or higher, the ship shrugs off the damage and it is ignored."
+     ],
+     [
+      "6",
+      "Skittish: The ship fears battle, bucking against its masters when entering the fray. When in combat, reduce the ship’s Speed by 1. However, when not in danger, it runs eagerly and fast. Reduce the travel time for any long distance (between stars) voyage by 1d5 weeks, to a minimum of 1."
+     ],
+     [
+      "7",
+      "Wrothful: The ship’s spirit constantly smoulders with anger. In battle, it explodes into a berserker fury, straining and exhausting its systems. During combat, the ship gains +1 Speed and + 7 Manoeuvrability. Out of combat, the ship suffers –1 Speed and –5 to Manoeuvrability and Detection."
+     ],
+     [
+      "8",
+      "Resolute: There is little in the universe that can stagger this vessel. No matter the foe, it will advance slowly but surely to meet it. The ship suffers –1 Speed, but gains +3 Hull Points and grants a +10 bonus to all Repair Tests."
+     ],
+     [
+      "9",
+      "Adventurous: The vessel is eager to seek new horizons, to turn its bow from civilisation and delve into the darkness of the unknown. When participating in an Endeavour the ship gains +10 Detection, when not participating in an Endeavour it suffers –10 Detection."
+     ],
+     [
+      "10",
+      "Ancient and Wise: This ship is of a bygone age, having survived many millennia of voyages and adventures. It’s hull has weakened over the centuries, but it anticipates the needs of its crew, and will move as one with a competent master. The ship suffers –4 Hull Integrity but gains a +10 bonus to any Manoeuvre Actions it performs (including out of combat and ramming)."
+     ]
+    ]
+   ]
+  ]
+ },
+ "rt-corerulebook 8-2": {
+  "page": 199,
+  "title": "Past Histories",
+  "head": [
+   "Roll",
+   "Result"
+  ],
+  "rows": [
+   [
+    "1",
+    "Reliquary of Mars: Somehow, this vessel has been outfitted with ancient archaeo-tech systems from mankind’s forgotten past. When constructing this vessel, players must select 1 Archeotech Component of their choice. However, any Tech-Use Tests to repair the ship suffer a –20, due to the highly complex nature of the machinery. Additionally, the tech priests of Mars regard the vessel as holy, or at least having holy components. Some may petition to visit the vessel, others may want it for themselves."
+   ],
+   [
+    "2",
+    "Haunted: Some nameless horror haunts this vessel’s past, leaving voidsmen to whisper stories of ghosts wandering through the corridors and cabins. Reduce Morale permanently by 10. However, strange premonitions flicker on the auger arrays, granting a +6 to the ship’s Detection. Additionally, all non-crewmembers suffer –5 to Command Tests involving boarding actions or hit and run actions against the haunted vessel. The presence of these spirits may cause many other issues, depending on their origins and how they came to haunt the vessel (something the GM should determine)."
+   ],
+   [
+    "3",
+    "Emissary of the Imperator: The vessel is a veritable monument to the power and grandeur of the God-Emperor’s might. Awe-inspiring and terrible, it lacks subtlety. All Intimidate Tests made by characters from this vessel gain +15, while all other social Skill Tests suffer a –5. These bonuses and penalties only apply if the character is known to be from the vessel. In addition, few will be able to see beyond the symbolism of the vessel—xenos see a threat, faithful Imperial citizens see a symbol of civilisation (or possibly chastisement), and heretics and rebels see a hated foe. Their reactions will be coloured accordingly."
+   ],
+   [
+    "4",
+    "Wolf in Sheep’s Clothing: Beneath this vessel’s unassuming exterior is a dangerous spacefaring predator. The captain selects three Components. When scanned or subjected to anything but a thorough internal inspection, these components will either not register on the scans, or appear to be a different Component of the same type. Thus, the ship might hide additional armour plating, or a small macrobattery may be much more powerful than it appears. However, the ship suffers –2 Power to maintain the systems creating the illusion. The ship may also have concealed smuggling compartments, unseen passageways, hidden cogitation-override programming, or other secrets."
+   ],
+   [
+    "5",
+    "Turbulent Past: Over the years this ship has been used to perform deeds dastardly to some and heroic to others. The GM selects a social group (pirates, heretics, the Imperial Navy, the Inquisition, or inhabitants of an important locale like Footfall). All ship’s crew suffer a –20 to social Skill Tests when interacting with that group. The GM then selects a second group naturally opposed to the first. All ship’s crew gain +20 to social Skills when interacting with that group. The additional problems that could arise from being hated by a particular group of people are limitless."
+   ],
+   [
+    "6",
+    "Death Cult: Amongst the low-decks indentured crew, strange perversions of the Imperial Creed have arisen, glorifying death to celebrate the Emperor. Reduce Crew Population permanently by 8. However, reduce all Morale loss from any source by 2, due to the crew’s unwavering faith. Additionally, ship officers and members of the Ministorum will have to deal warily with the cult and its leaders. Death cults do produce skilled assassins..."
+   ],
+   [
+    "7",
+    "Wrested from a Space Hulk: The ship has been recovered from a space hulk - a mass of wrecked ships that drifts intermittently through the warp and realspace. The ship is very old (and thus of high quality), but those who know of its origins whisper that it is cursed. The ship gains +1 Armour, +1 Speed, and +3 Manoeuvrability. However, every time the crew suffers a Misfortune, the GM rolls twice and chooses the worse of the two. The curse can have many other effects as well, many ill, but a truly skilled Rogue Trader can turn any situation to profit..."
+   ],
+   [
+    "8",
+    "Temperamental Warp Engine: The ship suffers a flutter in its Warp Engines, an inconsistency that no amount of maintenance or supplication can eliminate. Whenever the ship travels through the immaterium, the GM should roll 1d10. On a 6 or lower, the journey takes an additional 1d5 weeks, on a 7 or higher, the travel time is reduced 1d5 weeks instead (potentially causing the ship to arrive before it left!). However, once in a great while, the ship will leave the warp to unexpectedly find itself someplace other than its intended destination. (This is at the GM’s discretion, but should not happen on a regular basis.)"
+   ],
+   [
+    "9",
+    "Finances in Arrears: The ship was purchased with borrowed funds. The money could have come from a criminal organisation, influential noble, or even a member of the Inquisition—but no matter the source, the debt must be repaid. Whenever the crew attempts to complete an Endeavour’s Objective, they must accumulate an additional 50 Acheivement Points to accomplish the Objective. However, the ship’s financier supports his investment by providing aid and information. All crew can count their financier as a reliable contact. Additionally, their creditor may require the crew to perform specific missions that they are in no position to refuse."
+   ],
+   [
+    "10",
+    "Xenophilous: Through dealings with some xenos race, this vessel has been outfitted with examples of their blasphemous technology. When constructing this vessel, players must select 1 Xenotech Component of their choice. However, any Tech-Use Tests to repair the ship suffer a –30, due to the strange and blasphemous nature of the machinery. Should the character attempting the repairs have Forbidden Lore (Xenos), the penalty is only –10. Also, the forces of the Ordo Xenos have an interest in the vessel and who controls it."
+   ]
+  ],
+  "cost": 0.0,
+  "notes": [],
+  "parts": [
+   [
+    "",
+    [
+     "Roll",
+     "Result"
+    ],
+    [
+     [
+      "1",
+      "Reliquary of Mars: Somehow, this vessel has been outfitted with ancient archaeo-tech systems from mankind’s forgotten past. When constructing this vessel, players must select 1 Archeotech Component of their choice. However, any Tech-Use Tests to repair the ship suffer a –20, due to the highly complex nature of the machinery. Additionally, the tech priests of Mars regard the vessel as holy, or at least having holy components. Some may petition to visit the vessel, others may want it for themselves."
+     ],
+     [
+      "2",
+      "Haunted: Some nameless horror haunts this vessel’s past, leaving voidsmen to whisper stories of ghosts wandering through the corridors and cabins. Reduce Morale permanently by 10. However, strange premonitions flicker on the auger arrays, granting a +6 to the ship’s Detection. Additionally, all non-crewmembers suffer –5 to Command Tests involving boarding actions or hit and run actions against the haunted vessel. The presence of these spirits may cause many other issues, depending on their origins and how they came to haunt the vessel (something the GM should determine)."
+     ],
+     [
+      "3",
+      "Emissary of the Imperator: The vessel is a veritable monument to the power and grandeur of the God-Emperor’s might. Awe-inspiring and terrible, it lacks subtlety. All Intimidate Tests made by characters from this vessel gain +15, while all other social Skill Tests suffer a –5. These bonuses and penalties only apply if the character is known to be from the vessel. In addition, few will be able to see beyond the symbolism of the vessel—xenos see a threat, faithful Imperial citizens see a symbol of civilisation (or possibly chastisement), and heretics and rebels see a hated foe. Their reactions will be coloured accordingly."
+     ],
+     [
+      "4",
+      "Wolf in Sheep’s Clothing: Beneath this vessel’s unassuming exterior is a dangerous spacefaring predator. The captain selects three Components. When scanned or subjected to anything but a thorough internal inspection, these components will either not register on the scans, or appear to be a different Component of the same type. Thus, the ship might hide additional armour plating, or a small macrobattery may be much more powerful than it appears. However, the ship suffers –2 Power to maintain the systems creating the illusion. The ship may also have concealed smuggling compartments, unseen passageways, hidden cogitation-override programming, or other secrets."
+     ],
+     [
+      "5",
+      "Turbulent Past: Over the years this ship has been used to perform deeds dastardly to some and heroic to others. The GM selects a social group (pirates, heretics, the Imperial Navy, the Inquisition, or inhabitants of an important locale like Footfall). All ship’s crew suffer a –20 to social Skill Tests when interacting with that group. The GM then selects a second group naturally opposed to the first. All ship’s crew gain +20 to social Skills when interacting with that group. The additional problems that could arise from being hated by a particular group of people are limitless."
+     ],
+     [
+      "6",
+      "Death Cult: Amongst the low-decks indentured crew, strange perversions of the Imperial Creed have arisen, glorifying death to celebrate the Emperor. Reduce Crew Population permanently by 8. However, reduce all Morale loss from any source by 2, due to the crew’s unwavering faith. Additionally, ship officers and members of the Ministorum will have to deal warily with the cult and its leaders. Death cults do produce skilled assassins..."
+     ],
+     [
+      "7",
+      "Wrested from a Space Hulk: The ship has been recovered from a space hulk - a mass of wrecked ships that drifts intermittently through the warp and realspace. The ship is very old (and thus of high quality), but those who know of its origins whisper that it is cursed. The ship gains +1 Armour, +1 Speed, and +3 Manoeuvrability. However, every time the crew suffers a Misfortune, the GM rolls twice and chooses the worse of the two. The curse can have many other effects as well, many ill, but a truly skilled Rogue Trader can turn any situation to profit..."
+     ],
+     [
+      "8",
+      "Temperamental Warp Engine: The ship suffers a flutter in its Warp Engines, an inconsistency that no amount of maintenance or supplication can eliminate. Whenever the ship travels through the immaterium, the GM should roll 1d10. On a 6 or lower, the journey takes an additional 1d5 weeks, on a 7 or higher, the travel time is reduced 1d5 weeks instead (potentially causing the ship to arrive before it left!). However, once in a great while, the ship will leave the warp to unexpectedly find itself someplace other than its intended destination. (This is at the GM’s discretion, but should not happen on a regular basis.)"
+     ],
+     [
+      "9",
+      "Finances in Arrears: The ship was purchased with borrowed funds. The money could have come from a criminal organisation, influential noble, or even a member of the Inquisition—but no matter the source, the debt must be repaid. Whenever the crew attempts to complete an Endeavour’s Objective, they must accumulate an additional 50 Acheivement Points to accomplish the Objective. However, the ship’s financier supports his investment by providing aid and information. All crew can count their financier as a reliable contact. Additionally, their creditor may require the crew to perform specific missions that they are in no position to refuse."
+     ],
+     [
+      "10",
+      "Xenophilous: Through dealings with some xenos race, this vessel has been outfitted with examples of their blasphemous technology. When constructing this vessel, players must select 1 Xenotech Component of their choice. However, any Tech-Use Tests to repair the ship suffer a –30, due to the strange and blasphemous nature of the machinery. Should the character attempting the repairs have Forbidden Lore (Xenos), the penalty is only –10. Also, the forces of the Ordo Xenos have an interest in the vessel and who controls it."
+     ]
+    ]
+   ]
+  ]
+ },
+ "rt-corerulebook 8-9": {
+  "page": 215,
+  "title": "NPC Crew Ratings",
+  "head": [
+   "Crew Rating",
+   "Skills and Characteristics"
+  ],
+  "rows": [
+   [
+    "Incompetent",
+    "20"
+   ],
+   [
+    "Competent",
+    "30"
+   ],
+   [
+    "Crack",
+    "40"
+   ],
+   [
+    "Veteran",
+    "50"
+   ],
+   [
+    "Elite",
+    "60"
+   ]
+  ],
+  "cost": 0.0,
+  "notes": [],
+  "parts": [
+   [
+    "",
+    [
+     "Crew Rating",
+     "Skills and Characteristics"
+    ],
+    [
+     [
+      "Incompetent",
+      "20"
+     ],
+     [
+      "Competent",
+      "30"
+     ],
+     [
+      "Crack",
+      "40"
+     ],
+     [
+      "Veteran",
+      "50"
+     ],
+     [
+      "Elite",
+      "60"
+     ]
+    ]
+   ]
+  ]
+ },
+ "rt-corerulebook 8-10": {
+  "page": 218,
+  "title": "Manoeuvre Actions",
+  "head": [
+   "Action",
+   "Test",
+   "Benefit"
+  ],
+  "rows": [
+   [
+    "Adjust Bearing",
+    "Challenging (+0) Pilot (Space Craft)+ Manoeuvrability",
+    "Turn earlier than normal"
+   ],
+   [
+    "Adjust Speed",
+    "Challenging (+0) Pilot (Space Craft)+ Manoeuvrability",
+    "Move faster or slower than normal"
+   ],
+   [
+    "Adjust Speed & Bearing",
+    "Hard (–20) Pilot (Space Craft)+ Manoeuvrability",
+    "Turn earlier than normal while moving faster or slower than normal"
+   ],
+   [
+    "Come to New Heading",
+    "Difficult (–10) Pilot (Space Craft)+ Manoeuvrability",
+    "Make two turns in one Round"
+   ],
+   [
+    "Disengage",
+    "Opposed Challenging (+0) Pilot (Space Craft)+ Manoeuvrability",
+    "Escape combat"
+   ],
+   [
+    "Evasive Manoeuvres",
+    "Difficult (–10) Pilot (Space Craft)+ Manoeuvrability",
+    "Inflicts penalties on enemy fire"
+   ]
+  ],
+  "cost": 0.0,
+  "notes": [],
+  "parts": [
+   [
+    "",
+    [
+     "Action",
+     "Test",
+     "Benefit"
+    ],
+    [
+     [
+      "Adjust Bearing",
+      "Challenging (+0) Pilot (Space Craft)+ Manoeuvrability",
+      "Turn earlier than normal"
+     ],
+     [
+      "Adjust Speed",
+      "Challenging (+0) Pilot (Space Craft)+ Manoeuvrability",
+      "Move faster or slower than normal"
+     ],
+     [
+      "Adjust Speed & Bearing",
+      "Hard (–20) Pilot (Space Craft)+ Manoeuvrability",
+      "Turn earlier than normal while moving faster or slower than normal"
+     ],
+     [
+      "Come to New Heading",
+      "Difficult (–10) Pilot (Space Craft)+ Manoeuvrability",
+      "Make two turns in one Round"
+     ],
+     [
+      "Disengage",
+      "Opposed Challenging (+0) Pilot (Space Craft)+ Manoeuvrability",
+      "Escape combat"
+     ],
+     [
+      "Evasive Manoeuvres",
+      "Difficult (–10) Pilot (Space Craft)+ Manoeuvrability",
+      "Inflicts penalties on enemy fire"
+     ]
+    ]
+   ]
+  ]
+ },
+ "rt-corerulebook 8-11": {
+  "page": 218,
+  "title": "Extended Actions",
+  "head": [
+   "Action",
+   "Test",
+   "Benefit"
+  ],
+  "rows": [
+   [
+    "Active Augury",
+    "Scrutiny + Detection",
+    "Scans the area"
+   ],
+   [
+    "Aid the Machine Spirit",
+    "Tech-Use",
+    "Bonus to Detection or Manoeuvrability"
+   ],
+   [
+    "Disinformation",
+    "Deceive or Blather",
+    "Raises Morale"
+   ],
+   [
+    "Emergency Repairs",
+    "Tech-Use",
+    "Repair damaged, depressurised, or unpowered Components"
+   ],
+   [
+    "Flank Speed",
+    "Tech-Use",
+    "Gain additional movement"
+   ],
+   [
+    "Focused Augury",
+    "Scrutiny + Detection",
+    "Detailed scan of one target"
+   ],
+   [
+    "Hail the Enemy",
+    "Interaction Skill",
+    "Communicates with another ship"
+   ],
+   [
+    "Hit and Run",
+    "Pilot (Space Craft), Command",
+    "Board enemy ship, cause damage, and return"
+   ],
+   [
+    "Hold Fast!",
+    "Willpower",
+    "Reduces Morale Damage"
+   ],
+   [
+    "Jam Communications",
+    "Tech-Use",
+    "Stops target from sending vox signals"
+   ],
+   [
+    "Lock on Target",
+    "Scrutiny + Detection",
+    "Bonus to Ballistic Skill Tests with one weapon component"
+   ],
+   [
+    "Prepare to Repel Boarders!",
+    "Command",
+    "Bonus to Command Test vs. enemy boarding actions"
+   ],
+   [
+    "Put Your Backs Into It!",
+    "Intimidate or Charm",
+    "Bonus to various actions"
+   ],
+   [
+    "Triage",
+    "Medicae",
+    "Reduces Crew Population Damage"
+   ]
+  ],
+  "cost": 0.0,
+  "notes": [],
+  "parts": [
+   [
+    "",
+    [
+     "Action",
+     "Test",
+     "Benefit"
+    ],
+    [
+     [
+      "Active Augury",
+      "Scrutiny + Detection",
+      "Scans the area"
+     ],
+     [
+      "Aid the Machine Spirit",
+      "Tech-Use",
+      "Bonus to Detection or Manoeuvrability"
+     ],
+     [
+      "Disinformation",
+      "Deceive or Blather",
+      "Raises Morale"
+     ],
+     [
+      "Emergency Repairs",
+      "Tech-Use",
+      "Repair damaged, depressurised, or unpowered Components"
+     ],
+     [
+      "Flank Speed",
+      "Tech-Use",
+      "Gain additional movement"
+     ],
+     [
+      "Focused Augury",
+      "Scrutiny + Detection",
+      "Detailed scan of one target"
+     ],
+     [
+      "Hail the Enemy",
+      "Interaction Skill",
+      "Communicates with another ship"
+     ],
+     [
+      "Hit and Run",
+      "Pilot (Space Craft), Command",
+      "Board enemy ship, cause damage, and return"
+     ],
+     [
+      "Hold Fast!",
+      "Willpower",
+      "Reduces Morale Damage"
+     ],
+     [
+      "Jam Communications",
+      "Tech-Use",
+      "Stops target from sending vox signals"
+     ],
+     [
+      "Lock on Target",
+      "Scrutiny + Detection",
+      "Bonus to Ballistic Skill Tests with one weapon component"
+     ],
+     [
+      "Prepare to Repel Boarders!",
+      "Command",
+      "Bonus to Command Test vs. enemy boarding actions"
+     ],
+     [
+      "Put Your Backs Into It!",
+      "Intimidate or Charm",
+      "Bonus to various actions"
+     ],
+     [
+      "Triage",
+      "Medicae",
+      "Reduces Crew Population Damage"
+     ]
+    ]
+   ]
+  ]
+ },
+ "rt-corerulebook 8-12": {
+  "page": 223,
+  "title": "Critical Hits",
+  "head": [
+   "Roll",
+   "Result"
+  ],
+  "rows": [
+   [
+    "1",
+    "Holed: A lucky hit has wrenched open the ship’s hull, exposing it to space. The attacker selects one Component (only choosing ones he knows of ) that is not the bridge or plasma/warp drives. Emergency bulkheads slam into place to seal off the compartments, but this Component is depressurized."
+   ],
+   [
+    "2",
+    "Internal Damage: The force of the hit ruptures bulkheads and smashes machinery. The attacker selects one Component (only choosing ones he knows of ) that is not the bridge or plasma/warp drives. This Component is damaged."
+   ],
+   [
+    "3",
+    "Sensors damaged: The ship’s auspex arrays have been knocked out, leaving the vessel blind. Until the damage is repaired, all shooting tests suffer a –30 to hit, and all sensory tests to detect anything beyond the ship’s immediate engagement range automatically fail. Additionally, as the arrays are located outside the hull, any repairs must be attempted in the void."
+   ],
+   [
+    "4",
+    "Thrusters damaged: The ship’s manoeuvring thrusters are smashed, venting randomly and leaking fuel. Roll 1d10. On a 1-7, the ship can still manoeuvre, albeit slowly. Reduce the ship’s Manoeuvrability bonus by –20. On an 8–10, the thrusters are completely damaged. The ship cannot turn. This damage can be repaired."
+   ],
+   [
+    "5",
+    "Fire!: Alarms scream through the hull as hungry flames roar though passageways and compartments. The blaze must be contained before it devours the entire ship! The attacker selects one Component (only choosing ones he knows of ) that is not the bridge or plasma/warp drive—this Component is now on fire. The fire follows all the rules for shipboard fires."
+   ],
+   [
+    "6",
+    "Engines Crippled: Something pierces the immense drive tubes in the ship’s stern, bleeding plasma into the void and leaving the vessel drifting in space. Roll 1d10. on a 1-7, the plasma drives are still usable, though heavily damaged. Reduce the ship’s Speed by half. On an 8–10, the drives are completely wrecked. Reduce the ship’s Speed to 1. This damage can be repaired."
+   ],
+   [
+    "7",
+    "Surly Techsprites: Something has jarred and shocked the ship’s machine spirits, awakening their anger. Massive electrical surges knock out systems across the ship. Roll 1d10 for every Component. On a 4 or higher, the Component now counts as unpowered. Each Component must be repaired individually before it can receive power again. Morale takes 1d5 damage from the spooky atmosphere."
+   ],
+   [
+    "8",
+    "Decapitation: A lucky hit strikes the ship’s bridge, sending shrapnel scything across the compartment and opening it to space! All crewmembers on the bridge must make a Dodge reaction or be hit by shrapnel doing 2d10 Explosive damage. If the damage result is 12 or higher, the bridge Component is also depressurized. If the damage result is 16 or higher, the Component is damaged."
+   ],
+   [
+    "9–10",
+    "Hull Breach: The hull of the ship is ripped asunder by tremendous force, opening compartments to the void and doing massive structural damage. The attacker selects 1d5 Components (only choosing ones he knows of, and not including the bridge). Roll a d10 for each; on a 1-7 the Component is damaged and depressurized. On an 8–10 the Component is destroyed, and all crew inside are killed. Instead of rolling for Crew Population and Morale damage separately, the ship reduces both of its current values by half."
+   ],
+   [
+    "11",
+    "Catastrophic Damage: A succession of powerful blows and explosions rip through the ship, causing horrendous damage. Roll 1d10. On a 1-7, the ship is hulked. On a 8-9, the ship’s plasma drive explodes. On a 10, the ship’s warp drive explodes instead (if the ship does not have a warp drive, it suffers a plasma drive explosion)."
+   ],
+   [
+    "Space Hulk",
+    "Catastrophic damage leaves the ship a drifting, smouldering wreck. Uncontrolled fires burn in some compartments, others are open to space, and the rest are choked with the dead and dying. Roll 1d10 for each Component. On a 1–2, it is miraculously untouched, but is unpowered. On a 3-7, it is depressurized and damaged. On a 9–10, it is completely destroyed, and all crew inside are killed. Reduce Crew Population to 1d10."
+   ],
+   [
+    "Plasma Drive Explosion",
+    "The starship’s plasma drive explodes in a single, cataclysmic explosion. All starships within 1d10 VUs of the stricken craft must make a Hard (–20) Pilot (Space Craft)+Manoeuvrability Test or be struck by the flaming debris of the destroyed vessel. Treat this as 1d5 macrobattery hits doing 1d10+4 damage each, that void shields and armour will protect against normally."
+   ],
+   [
+    "Warp Drive Explosion",
+    "The starship’s warp drive overloads and explodes, rending a seething hole in space, a maelstrom into the realm of chaos. Any starship within 2d10 VUs of the stricken craft must make a Hard (–20) Pilot (Space Craft)+Manoeuvrability Test or be struck by the chaos-storm, taking the equivalent of one lance strike doing 1d10 damage that void shields will not protect against. Additionally, every starship within 1d5 VUs of the stricken vessel must make a second Challenging (+0) Pilot (Space Craft)+Manoeuvrability Test, or be sucked into the rift. What happens next is up to the GM, but should be suitably horrible. Mass possessions and manifesting daemons are the norm, while the crew frantically tries to activate the Geller Field. The survival of those onboard the ship should by no means be guaranteed."
+   ]
+  ],
+  "cost": 0.7,
+  "notes": [],
+  "parts": [
+   [
+    "",
+    [
+     "Roll",
+     "Result"
+    ],
+    [
+     [
+      "1",
+      "Holed: A lucky hit has wrenched open the ship’s hull, exposing it to space. The attacker selects one Component (only choosing ones he knows of ) that is not the bridge or plasma/warp drives. Emergency bulkheads slam into place to seal off the compartments, but this Component is depressurized."
+     ],
+     [
+      "2",
+      "Internal Damage: The force of the hit ruptures bulkheads and smashes machinery. The attacker selects one Component (only choosing ones he knows of ) that is not the bridge or plasma/warp drives. This Component is damaged."
+     ],
+     [
+      "3",
+      "Sensors damaged: The ship’s auspex arrays have been knocked out, leaving the vessel blind. Until the damage is repaired, all shooting tests suffer a –30 to hit, and all sensory tests to detect anything beyond the ship’s immediate engagement range automatically fail. Additionally, as the arrays are located outside the hull, any repairs must be attempted in the void."
+     ],
+     [
+      "4",
+      "Thrusters damaged: The ship’s manoeuvring thrusters are smashed, venting randomly and leaking fuel. Roll 1d10. On a 1-7, the ship can still manoeuvre, albeit slowly. Reduce the ship’s Manoeuvrability bonus by –20. On an 8–10, the thrusters are completely damaged. The ship cannot turn. This damage can be repaired."
+     ],
+     [
+      "5",
+      "Fire!: Alarms scream through the hull as hungry flames roar though passageways and compartments. The blaze must be contained before it devours the entire ship! The attacker selects one Component (only choosing ones he knows of ) that is not the bridge or plasma/warp drive—this Component is now on fire. The fire follows all the rules for shipboard fires."
+     ],
+     [
+      "6",
+      "Engines Crippled: Something pierces the immense drive tubes in the ship’s stern, bleeding plasma into the void and leaving the vessel drifting in space. Roll 1d10. on a 1-7, the plasma drives are still usable, though heavily damaged. Reduce the ship’s Speed by half. On an 8–10, the drives are completely wrecked. Reduce the ship’s Speed to 1. This damage can be repaired."
+     ],
+     [
+      "7",
+      "Surly Techsprites: Something has jarred and shocked the ship’s machine spirits, awakening their anger. Massive electrical surges knock out systems across the ship. Roll 1d10 for every Component. On a 4 or higher, the Component now counts as unpowered. Each Component must be repaired individually before it can receive power again. Morale takes 1d5 damage from the spooky atmosphere."
+     ],
+     [
+      "8",
+      "Decapitation: A lucky hit strikes the ship’s bridge, sending shrapnel scything across the compartment and opening it to space! All crewmembers on the bridge must make a Dodge reaction or be hit by shrapnel doing 2d10 Explosive damage. If the damage result is 12 or higher, the bridge Component is also depressurized. If the damage result is 16 or higher, the Component is damaged."
+     ],
+     [
+      "9–10",
+      "Hull Breach: The hull of the ship is ripped asunder by tremendous force, opening compartments to the void and doing massive structural damage. The attacker selects 1d5 Components (only choosing ones he knows of, and not including the bridge). Roll a d10 for each; on a 1-7 the Component is damaged and depressurized. On an 8–10 the Component is destroyed, and all crew inside are killed. Instead of rolling for Crew Population and Morale damage separately, the ship reduces both of its current values by half."
+     ],
+     [
+      "11",
+      "Catastrophic Damage: A succession of powerful blows and explosions rip through the ship, causing horrendous damage. Roll 1d10. On a 1-7, the ship is hulked. On a 8-9, the ship’s plasma drive explodes. On a 10, the ship’s warp drive explodes instead (if the ship does not have a warp drive, it suffers a plasma drive explosion)."
+     ],
+     [
+      "Space Hulk",
+      "Catastrophic damage leaves the ship a drifting, smouldering wreck. Uncontrolled fires burn in some compartments, others are open to space, and the rest are choked with the dead and dying. Roll 1d10 for each Component. On a 1–2, it is miraculously untouched, but is unpowered. On a 3-7, it is depressurized and damaged. On a 9–10, it is completely destroyed, and all crew inside are killed. Reduce Crew Population to 1d10."
+     ],
+     [
+      "Plasma Drive Explosion",
+      "The starship’s plasma drive explodes in a single, cataclysmic explosion. All starships within 1d10 VUs of the stricken craft must make a Hard (–20) Pilot (Space Craft)+Manoeuvrability Test or be struck by the flaming debris of the destroyed vessel. Treat this as 1d5 macrobattery hits doing 1d10+4 damage each, that void shields and armour will protect against normally."
+     ],
+     [
+      "Warp Drive Explosion",
+      "The starship’s warp drive overloads and explodes, rending a seething hole in space, a maelstrom into the realm of chaos. Any starship within 2d10 VUs of the stricken craft must make a Hard (–20) Pilot (Space Craft)+Manoeuvrability Test or be struck by the chaos-storm, taking the equivalent of one lance strike doing 1d10 damage that void shields will not protect against. Additionally, every starship within 1d5 VUs of the stricken vessel must make a second Challenging (+0) Pilot (Space Craft)+Manoeuvrability Test, or be sucked into the rift. What happens next is up to the GM, but should be suitably horrible. Mass possessions and manifesting daemons are the norm, while the crew frantically tries to activate the Geller Field. The survival of those onboard the ship should by no means be guaranteed."
+     ]
+    ]
+   ]
+  ]
+ },
+ "rt-corerulebook 8-13": {
+  "page": 225,
+  "title": "Crew Population",
+  "head": [
+   "Crew Population",
+   "Threshold/Effect"
+  ],
+  "rows": [
+   [
+    "80",
+    "The ship increases all travel times by 1d5 days."
+   ],
+   [
+    "60",
+    "All Tests involving Boarding Actions, repulsing Hit and Run attacks, fighting fires, and making Emergency Repairs suffer a –5 penalty."
+   ],
+   [
+    "50",
+    "The ship suffers a –10 penalty to its Manoeuvrability."
+   ],
+   [
+    "40",
+    "The ship loses any bonus to Acheivement Points it would normally receive for its Components."
+   ],
+   [
+    "20",
+    "In combat, the ship counts as Crippled. If the ship actually becomes Crippled, it may only take a Strategic Turn on every other Strategic Round."
+   ],
+   [
+    "10",
+    "The ship may not perform Boarding Actions or Hit and Run attacks. Anyone attempting to repulse a Boarding Action or Hit and Run attack, fight fires, or make Emergency Repairs suffers a –20 to his Test."
+   ],
+   [
+    "0",
+    "The ship becomes an empty tomb, populated only by the dead. If any still live within its bowels, their only hope is to escape the vessel before they slowly suffocate or freeze. The ship cannot operate again without at least some crew to run it."
+   ]
+  ],
+  "cost": 0.0,
+  "notes": [],
+  "parts": [
+   [
+    "",
+    [
+     "Crew Population",
+     "Threshold/Effect"
+    ],
+    [
+     [
+      "80",
+      "The ship increases all travel times by 1d5 days."
+     ],
+     [
+      "60",
+      "All Tests involving Boarding Actions, repulsing Hit and Run attacks, fighting fires, and making Emergency Repairs suffer a –5 penalty."
+     ],
+     [
+      "50",
+      "The ship suffers a –10 penalty to its Manoeuvrability."
+     ],
+     [
+      "40",
+      "The ship loses any bonus to Acheivement Points it would normally receive for its Components."
+     ],
+     [
+      "20",
+      "In combat, the ship counts as Crippled. If the ship actually becomes Crippled, it may only take a Strategic Turn on every other Strategic Round."
+     ],
+     [
+      "10",
+      "The ship may not perform Boarding Actions or Hit and Run attacks. Anyone attempting to repulse a Boarding Action or Hit and Run attack, fight fires, or make Emergency Repairs suffers a –20 to his Test."
+     ],
+     [
+      "0",
+      "The ship becomes an empty tomb, populated only by the dead. If any still live within its bowels, their only hope is to escape the vessel before they slowly suffocate or freeze. The ship cannot operate again without at least some crew to run it."
+     ]
+    ]
+   ]
+  ]
+ },
+ "rt-corerulebook 8-14": {
+  "page": 225,
+  "title": "Morale",
+  "head": [
+   "Morale Number",
+   "Effect"
+  ],
+  "rows": [
+   [
+    "100",
+    "Normal operations."
+   ],
+   [
+    "80",
+    "All Command Tests involving the ship or its crew suffer a –5."
+   ],
+   [
+    "60",
+    "All Ballistic Skill Tests made to fire the ship’s weapons suffer a –5."
+   ],
+   [
+    "50",
+    "All Command Tests involving the ship or its crew suffer an additional –10 (–15 total)."
+   ],
+   [
+    "40",
+    "The ship suffers a –10 penalty to Manoeuvrability. All Ballistic Skill Tests made to fire the ship’s weapons suffer an additional –5 (–10 total)."
+   ],
+   [
+    "20",
+    "The ship may no longer perform Boarding Actions or Hit and Run attacks (too few of the crew can be trusted to follow orders or wield weapons). The ship may still attempt to resist Boarding Actions as normal. Whenever the ship reaches a port, lose 1d5 Crew Population to deserters."
+   ],
+   [
+    "10",
+    "All Command Tests involving the ship or its crew suffer an additional –15 (–30 total). The ship also suffers an additional –10 penalty to Speed, Manoeuvrability, and Detection."
+   ],
+   [
+    "0",
+    "The ship’s crew rises up like a single, enraged organism, killing anybody in authority they can catch. Unless every single crewmember is put to the sword, they will take control of the ship and elect new officers from amongst their ranks."
+   ]
+  ],
+  "cost": 0.0,
+  "notes": [],
+  "parts": [
+   [
+    "",
+    [
+     "Morale Number",
+     "Effect"
+    ],
+    [
+     [
+      "100",
+      "Normal operations."
+     ],
+     [
+      "80",
+      "All Command Tests involving the ship or its crew suffer a –5."
+     ],
+     [
+      "60",
+      "All Ballistic Skill Tests made to fire the ship’s weapons suffer a –5."
+     ],
+     [
+      "50",
+      "All Command Tests involving the ship or its crew suffer an additional –10 (–15 total)."
+     ],
+     [
+      "40",
+      "The ship suffers a –10 penalty to Manoeuvrability. All Ballistic Skill Tests made to fire the ship’s weapons suffer an additional –5 (–10 total)."
+     ],
+     [
+      "20",
+      "The ship may no longer perform Boarding Actions or Hit and Run attacks (too few of the crew can be trusted to follow orders or wield weapons). The ship may still attempt to resist Boarding Actions as normal. Whenever the ship reaches a port, lose 1d5 Crew Population to deserters."
+     ],
+     [
+      "10",
+      "All Command Tests involving the ship or its crew suffer an additional –15 (–30 total). The ship also suffers an additional –10 penalty to Speed, Manoeuvrability, and Detection."
+     ],
+     [
+      "0",
+      "The ship’s crew rises up like a single, enraged organism, killing anybody in authority they can catch. Unless every single crewmember is put to the sword, they will take control of the ship and elect new officers from amongst their ranks."
+     ]
+    ]
+   ]
+  ]
+ },
  "rt-corerulebook 9-1": {
   "page": 231,
   "title": "Skill Tests",
@@ -9149,6 +9961,1036 @@
      [
       "96–100",
       "The Rogue Trader receives an unexplained and unexpected visitation from highly ranked members of the Inquisition, an event guaranteed to harm his prospects when word gets out."
+     ]
+    ]
+   ]
+  ]
+ },
+ "rt-battlefleetkoronus 1-1": {
+  "page": 9,
+  "title": "Torpedoes",
+  "head": [
+   "Torpedoes",
+   "Speed",
+   "Damage",
+   "Crit Rating",
+   "Range"
+  ],
+  "rows": [
+   [
+    "Plasma",
+    "10",
+    "2d10+14",
+    "10",
+    "60"
+   ],
+   [
+    "Boarding",
+    "10",
+    "2d10+11",
+    "–",
+    "60"
+   ],
+   [
+    "Melta",
+    "10",
+    "2d10+15",
+    "9+",
+    "60"
+   ],
+   [
+    "Virus",
+    "10",
+    "2d10+10",
+    "–",
+    "60"
+   ],
+   [
+    "Vortex",
+    "10",
+    "2d10+5",
+    "6+",
+    "60"
+   ]
+  ],
+  "cost": 0,
+  "notes": [],
+  "parts": [
+   [
+    "",
+    [
+     "Torpedoes",
+     "Speed",
+     "Damage",
+     "Crit Rating",
+     "Range"
+    ],
+    [
+     [
+      "Plasma",
+      "10",
+      "2d10+14",
+      "10",
+      "60"
+     ],
+     [
+      "Boarding",
+      "10",
+      "2d10+11",
+      "–",
+      "60"
+     ],
+     [
+      "Melta",
+      "10",
+      "2d10+15",
+      "9+",
+      "60"
+     ],
+     [
+      "Virus",
+      "10",
+      "2d10+10",
+      "–",
+      "60"
+     ],
+     [
+      "Vortex",
+      "10",
+      "2d10+5",
+      "6+",
+      "60"
+     ]
+    ]
+   ]
+  ]
+ },
+ "rt-battlefleetkoronus 1-2": {
+  "page": 10,
+  "title": "Torpedo Availability",
+  "head": [
+   "Torpedoes",
+   "Availability"
+  ],
+  "rows": [
+   [
+    "Plasma",
+    "Rare"
+   ],
+   [
+    "Boarding",
+    "Very Rare"
+   ],
+   [
+    "Melta",
+    "Extremely Rare"
+   ],
+   [
+    "Virus",
+    "Near Unique"
+   ],
+   [
+    "Vortex",
+    "Unique"
+   ],
+   [
+    "Guidance Systems",
+    ""
+   ],
+   [
+    "Guided",
+    "Rare"
+   ],
+   [
+    "Seeking",
+    "Extremely Rare"
+   ],
+   [
+    "Short Burn",
+    "Rare"
+   ],
+   [
+    "Standard Guidance System",
+    "–"
+   ]
+  ],
+  "cost": 0.3,
+  "notes": [],
+  "parts": [
+   [
+    "",
+    [
+     "Torpedoes",
+     "Availability"
+    ],
+    [
+     [
+      "Plasma",
+      "Rare"
+     ],
+     [
+      "Boarding",
+      "Very Rare"
+     ],
+     [
+      "Melta",
+      "Extremely Rare"
+     ],
+     [
+      "Virus",
+      "Near Unique"
+     ],
+     [
+      "Vortex",
+      "Unique"
+     ],
+     [
+      "Guidance Systems",
+      ""
+     ],
+     [
+      "Guided",
+      "Rare"
+     ],
+     [
+      "Seeking",
+      "Extremely Rare"
+     ],
+     [
+      "Short Burn",
+      "Rare"
+     ],
+     [
+      "Standard Guidance System",
+      "–"
+     ]
+    ]
+   ]
+  ]
+ },
+ "rt-battlefleetkoronus 1-3": {
+  "page": 15,
+  "title": "Common Attack Craft Ratings",
+  "head": [
+   "Type",
+   "Craft Rating",
+   "Speed (VUs)",
+   "Squadron Size",
+   "Special Rules"
+  ],
+  "rows": [
+   [
+    "Fury Interceptor (Imperial)",
+    "+10",
+    "10",
+    "20",
+    "Durable: When checking for Squadron losses, a Fury squadron reduces its losses by one to a minimum of zero or gains a +5 bonus on the Upkeep Test."
+   ],
+   [
+    "Starhawk Bomber (Imperial)",
+    "+0",
+    "6",
+    "10",
+    "Durable: When checking for Squadron losses, a Starhawk squadron reduces its losses by one to a minimum of zero or gains a +5 bonus on the Upkeep Test."
+   ],
+   [
+    "Shark Assault Boat (Imperial)",
+    "+5",
+    "10",
+    "8",
+    "–"
+   ],
+   [
+    "Swiftdeath Fighter (Chaos)",
+    "+10",
+    "11",
+    "30",
+    "Fragile: When checking for Squadron losses, a Swiftdeath squadron increases its losses by one to the squadron maximum or suffers –5 penalty on the Upkeep Test."
+   ],
+   [
+    "Doomfire Bomber (Chaos)",
+    "+0",
+    "7",
+    "15",
+    "Fragile: When checking for Squadron losses, a Doomfire squadron increases its losses by one to the squadron maximum or suffers –5 penalty on the Upkeep Test."
+   ],
+   [
+    "Dreadclaw Assault Boat (Chaos)",
+    "+5",
+    "11",
+    "15",
+    "–"
+   ],
+   [
+    "Darkstar Fighter (Eldar)",
+    "+15",
+    "12",
+    "12",
+    "Master Pilots: Eldar Darkstar squadrons do not suffer a penalty if their squadron is below half-strength."
+   ],
+   [
+    "Eagle Bomber (Eldar)",
+    "+6",
+    "9",
+    "6",
+    "Master Pilots: Eldar Eagle squadrons do not suffer a penalty if their squadron is below half-strength."
+   ],
+   [
+    "Bloodflayer (Rak’Gol)",
+    "+8 (+4)",
+    "9",
+    "15",
+    "Multi-purpose craft: The Bloodflayer is designed as both an interceptor and an assault craft, but is far better as an assault craft. The Bloodflayer can be launched as a fighter or assault craft, but when used as a fighter, its Rating drops to +4."
+   ],
+   [
+    "Fighta-bommerz (Ork)",
+    "+8 (+5)",
+    "8",
+    "25",
+    "Multi-purpose craft: The Fighta-bomma is “designed” as both an interceptor and bomber. When used as a bomber, its Rating drops to +5."
+   ],
+   [
+    "Assault Boats (Ork)",
+    "+8",
+    "10",
+    "15",
+    "–"
+   ]
+  ],
+  "cost": 0,
+  "notes": [],
+  "parts": [
+   [
+    "",
+    [
+     "Type",
+     "Craft Rating",
+     "Speed (VUs)",
+     "Squadron Size",
+     "Special Rules"
+    ],
+    [
+     [
+      "Fury Interceptor (Imperial)",
+      "+10",
+      "10",
+      "20",
+      "Durable: When checking for Squadron losses, a Fury squadron reduces its losses by one to a minimum of zero or gains a +5 bonus on the Upkeep Test."
+     ],
+     [
+      "Starhawk Bomber (Imperial)",
+      "+0",
+      "6",
+      "10",
+      "Durable: When checking for Squadron losses, a Starhawk squadron reduces its losses by one to a minimum of zero or gains a +5 bonus on the Upkeep Test."
+     ],
+     [
+      "Shark Assault Boat (Imperial)",
+      "+5",
+      "10",
+      "8",
+      "–"
+     ],
+     [
+      "Swiftdeath Fighter (Chaos)",
+      "+10",
+      "11",
+      "30",
+      "Fragile: When checking for Squadron losses, a Swiftdeath squadron increases its losses by one to the squadron maximum or suffers –5 penalty on the Upkeep Test."
+     ],
+     [
+      "Doomfire Bomber (Chaos)",
+      "+0",
+      "7",
+      "15",
+      "Fragile: When checking for Squadron losses, a Doomfire squadron increases its losses by one to the squadron maximum or suffers –5 penalty on the Upkeep Test."
+     ],
+     [
+      "Dreadclaw Assault Boat (Chaos)",
+      "+5",
+      "11",
+      "15",
+      "–"
+     ],
+     [
+      "Darkstar Fighter (Eldar)",
+      "+15",
+      "12",
+      "12",
+      "Master Pilots: Eldar Darkstar squadrons do not suffer a penalty if their squadron is below half-strength."
+     ],
+     [
+      "Eagle Bomber (Eldar)",
+      "+6",
+      "9",
+      "6",
+      "Master Pilots: Eldar Eagle squadrons do not suffer a penalty if their squadron is below half-strength."
+     ],
+     [
+      "Bloodflayer (Rak’Gol)",
+      "+8 (+4)",
+      "9",
+      "15",
+      "Multi-purpose craft: The Bloodflayer is designed as both an interceptor and an assault craft, but is far better as an assault craft. The Bloodflayer can be launched as a fighter or assault craft, but when used as a fighter, its Rating drops to +4."
+     ],
+     [
+      "Fighta-bommerz (Ork)",
+      "+8 (+5)",
+      "8",
+      "25",
+      "Multi-purpose craft: The Fighta-bomma is “designed” as both an interceptor and bomber. When used as a bomber, its Rating drops to +5."
+     ],
+     [
+      "Assault Boats (Ork)",
+      "+8",
+      "10",
+      "15",
+      "–"
+     ]
+    ]
+   ]
+  ]
+ },
+ "rt-battlefleetkoronus 1-4": {
+  "page": 19,
+  "title": "Component Craftsmanship Modifiers",
+  "head": [
+   "Craftsmanship Level",
+   "Power Modifier",
+   "Space Modifier",
+   "SP Modifier",
+   "Morale Modifier"
+  ],
+  "rows": [
+   [
+    "Poor",
+    "-2 to Generated Power or +1 to Power Consumed",
+    "+1",
+    "-1",
+    "-1d5"
+   ],
+   [
+    "Common",
+    "0",
+    "0",
+    "0",
+    "0"
+   ],
+   [
+    "Good (choose either Power or Space Modifier but not both)",
+    "+1 to Generated Power or -1 to Power Consumed",
+    "-1",
+    "+1",
+    "+1"
+   ],
+   [
+    "Best",
+    "+1 to Generated Power or -1 to Power Consumed",
+    "-1",
+    "+2",
+    "+1d5"
+   ]
+  ],
+  "cost": 0,
+  "notes": [],
+  "parts": [
+   [
+    "",
+    [
+     "Craftsmanship Level",
+     "Power Modifier",
+     "Space Modifier",
+     "SP Modifier",
+     "Morale Modifier"
+    ],
+    [
+     [
+      "Poor",
+      "-2 to Generated Power or +1 to Power Consumed",
+      "+1",
+      "-1",
+      "-1d5"
+     ],
+     [
+      "Common",
+      "0",
+      "0",
+      "0",
+      "0"
+     ],
+     [
+      "Good (choose either Power or Space Modifier but not both)",
+      "+1 to Generated Power or -1 to Power Consumed",
+      "-1",
+      "+1",
+      "+1"
+     ],
+     [
+      "Best",
+      "+1 to Generated Power or -1 to Power Consumed",
+      "-1",
+      "+2",
+      "+1d5"
+     ]
+    ]
+   ]
+  ]
+ },
+ "rt-battlefleetkoronus 1-5": {
+  "page": 19,
+  "title": "Lance and Macrobattery Craftsmanship Modifiers",
+  "head": [
+   "Craftsmanship Level",
+   "Strength Modifier",
+   "Damage Modifier",
+   "Crit Rating Modifier",
+   "Range Modifier",
+   "Space Modifier",
+   "SP Modifier",
+   "Morale Modifier"
+  ],
+  "rows": [
+   [
+    "Poor (chose any 2)",
+    "-1",
+    "-1",
+    "+1",
+    "-1",
+    "+1",
+    "-1",
+    "-1d5"
+   ],
+   [
+    "Common",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0"
+   ],
+   [
+    "Good (choose any 1)",
+    "0",
+    "+1",
+    "0",
+    "+1",
+    "-1",
+    "+1",
+    "+1"
+   ],
+   [
+    "Best (chose any 2)",
+    "+1",
+    "+1",
+    "-1",
+    "+1",
+    "-1",
+    "+2",
+    "+1d5"
+   ]
+  ],
+  "cost": 0,
+  "notes": [],
+  "parts": [
+   [
+    "",
+    [
+     "Craftsmanship Level",
+     "Strength Modifier",
+     "Damage Modifier",
+     "Crit Rating Modifier",
+     "Range Modifier",
+     "Space Modifier",
+     "SP Modifier",
+     "Morale Modifier"
+    ],
+    [
+     [
+      "Poor (chose any 2)",
+      "-1",
+      "-1",
+      "+1",
+      "-1",
+      "+1",
+      "-1",
+      "-1d5"
+     ],
+     [
+      "Common",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+     ],
+     [
+      "Good (choose any 1)",
+      "0",
+      "+1",
+      "0",
+      "+1",
+      "-1",
+      "+1",
+      "+1"
+     ],
+     [
+      "Best (chose any 2)",
+      "+1",
+      "+1",
+      "-1",
+      "+1",
+      "-1",
+      "+2",
+      "+1d5"
+     ]
+    ]
+   ]
+  ]
+ },
+ "rt-battlefleetkoronus 1-6": {
+  "page": 20,
+  "title": "Expanded Component Costs",
+  "head": [
+   "Components",
+   "Availability"
+  ],
+  "rows": [
+   [
+    "Supplemental Components costing 1 SP, Essential Components",
+    "Scarce"
+   ],
+   [
+    "Supplemental Components costing 2 SP, Essential Components costing +1 SP",
+    "Rare"
+   ],
+   [
+    "Supplemental Components costing 3 SP, Essential Components costing +2 SP",
+    "Very Rare"
+   ],
+   [
+    "Supplemental Components costing 4 SP, Essential Components costing +3 SP",
+    "Extremely Rare"
+   ],
+   [
+    "Supplemental Components costing 5 SP, Essential Components costing +4 SP",
+    "Near Unique"
+   ],
+   [
+    "Supplemental Components costing 6 SP, Essential Components costing +5 SP",
+    "Unique"
+   ],
+   [
+    "Archeotech Components",
+    "Extremely Rare"
+   ],
+   [
+    "Xenotech Components",
+    "Near Unique"
+   ]
+  ],
+  "cost": 0,
+  "notes": [],
+  "parts": [
+   [
+    "",
+    [
+     "Components",
+     "Availability"
+    ],
+    [
+     [
+      "Supplemental Components costing 1 SP, Essential Components",
+      "Scarce"
+     ],
+     [
+      "Supplemental Components costing 2 SP, Essential Components costing +1 SP",
+      "Rare"
+     ],
+     [
+      "Supplemental Components costing 3 SP, Essential Components costing +2 SP",
+      "Very Rare"
+     ],
+     [
+      "Supplemental Components costing 4 SP, Essential Components costing +3 SP",
+      "Extremely Rare"
+     ],
+     [
+      "Supplemental Components costing 5 SP, Essential Components costing +4 SP",
+      "Near Unique"
+     ],
+     [
+      "Supplemental Components costing 6 SP, Essential Components costing +5 SP",
+      "Unique"
+     ],
+     [
+      "Archeotech Components",
+      "Extremely Rare"
+     ],
+     [
+      "Xenotech Components",
+      "Near Unique"
+     ]
+    ]
+   ]
+  ]
+ },
+ "rt-battlefleetkoronus 1-7": {
+  "page": 20,
+  "title": "Common Facility Types & Modifiers",
+  "head": [
+   "Facility",
+   "Acquisition and Component Modifiers",
+   "Installation Modifier"
+  ],
+  "rows": [
+   [
+    "Backwater System",
+    "Starship Components are rare and expensive in backwater systems. All Component Availabilities count as one step rarer (Rare becomes Very Rare, for example).",
+    "+1d10 days"
+   ],
+   [
+    "Civilised System",
+    "The standard dockyards for most Explorers. No modifiers.",
+    "None"
+   ],
+   [
+    "Colonial System",
+    "While most Components can be found, there are few Essential ones the colony can spare. All Essential Component Availabilities count as one step rarer (Rare +1d5 days becomes Very Rare, for example).",
+    ""
+   ],
+   [
+    "Deep Void Station",
+    "A wide variety of all Component types can be found here, but the dealmaking is tough. Decrease the Availability level of any Component by one, only to find if a Component is available. However, the actual Acquisition Test suffers a –5 penalty.",
+    "-1 day"
+   ],
+   [
+    "Feral/Feudal System",
+    "No Components available, but plenty of manpower to be had. Crew may be replenished as Abundant (+50).",
+    "N/A"
+   ],
+   [
+    "Liege System",
+    "The ruler can get whatever is needed, but for a price. All Component Availabilities count as one step rarer (Rare becomes Very Rare, for example).",
+    "+1 day"
+   ],
+   [
+    "Mining System",
+    "Hull repairs are usually easy to come by, and Explorers only have to make an Acquisition Test for every full ten points of Hull Integrity restored.",
+    "+1 day"
+   ],
+   [
+    "Naval Installation",
+    "All Components except Xenostech can be found, but only Rogue Traders with Peer or Good Reputation (Imperial Navy) may purchase Components at a Naval Installation. All Component Availabilities count as one step more common (Rare becomes Scarce, for example). Efficient workmen mean repairs only need 1 day for each 2 points of Hull Integrity restored.",
+    "-1 day"
+   ]
+  ],
+  "cost": 0.4,
+  "notes": [],
+  "parts": [
+   [
+    "",
+    [
+     "Facility",
+     "Acquisition and Component Modifiers",
+     "Installation Modifier"
+    ],
+    [
+     [
+      "Backwater System",
+      "Starship Components are rare and expensive in backwater systems. All Component Availabilities count as one step rarer (Rare becomes Very Rare, for example).",
+      "+1d10 days"
+     ],
+     [
+      "Civilised System",
+      "The standard dockyards for most Explorers. No modifiers.",
+      "None"
+     ],
+     [
+      "Colonial System",
+      "While most Components can be found, there are few Essential ones the colony can spare. All Essential Component Availabilities count as one step rarer (Rare +1d5 days becomes Very Rare, for example).",
+      ""
+     ],
+     [
+      "Deep Void Station",
+      "A wide variety of all Component types can be found here, but the dealmaking is tough. Decrease the Availability level of any Component by one, only to find if a Component is available. However, the actual Acquisition Test suffers a –5 penalty.",
+      "-1 day"
+     ],
+     [
+      "Feral/Feudal System",
+      "No Components available, but plenty of manpower to be had. Crew may be replenished as Abundant (+50).",
+      "N/A"
+     ],
+     [
+      "Liege System",
+      "The ruler can get whatever is needed, but for a price. All Component Availabilities count as one step rarer (Rare becomes Very Rare, for example).",
+      "+1 day"
+     ],
+     [
+      "Mining System",
+      "Hull repairs are usually easy to come by, and Explorers only have to make an Acquisition Test for every full ten points of Hull Integrity restored.",
+      "+1 day"
+     ],
+     [
+      "Naval Installation",
+      "All Components except Xenostech can be found, but only Rogue Traders with Peer or Good Reputation (Imperial Navy) may purchase Components at a Naval Installation. All Component Availabilities count as one step more common (Rare becomes Scarce, for example). Efficient workmen mean repairs only need 1 day for each 2 points of Hull Integrity restored.",
+      "-1 day"
+     ]
+    ]
+   ]
+  ]
+ },
+ "rt-battlefleetkoronus 3-1": {
+  "page": 78,
+  "title": "Ork Ship Upgrades",
+  "head": [
+   "Roll Result",
+   "Upgrade"
+  ],
+  "rows": [
+   [
+    "1",
+    "Kustom Enjinz: Created from scratch by insane Mekboyz, Kustom Enjinz operate through impossible methods to produce incredible amounts of power. The power they produce is unstable and difficult to contain, but makes for swift vessels. A ship with Kustom Enjinz gains +1 Speed. If the ship’s plasma drives are Disabled or Damaged, the ship loses 1d10 Hull Integrity and one Component of the GM’s choice is set on fire."
+   ],
+   [
+    "2",
+    "Kustom Force Field: This field crackles with extra power, sometimes flaring to life to block powerful hits, but sometimes catastrophically failing. When the Void Shield is brought down by enemy fire, roll 1d10. On an 8 or higher, the shield is not brought down and can cancel an additional hit (this can happen multiple times). On a 2-7 it behaves as normal, and on a 1, the Void Shield Component counts as Damaged and must be repaired."
+   ],
+   [
+    "3",
+    "Grot Holes: Alongside the teeming hordes of Orks, this vessel’s superstructure is filled with holes, nooks and crannies containing squabbling mobs of Gretchin slaves, who are kicked and bullied into performing the many and varied tasks essential to the running of a starship. Any damage to Crew Population is halved, due to the sheer number of additional Grots. However, whenever the ship takes Morale damage, it takes an additional 2 points due to the Grots being easily panicked."
+   ],
+   [
+    "4",
+    "Lookout Towerz: Scattered across the hull, tall towers mounting guns and scanning devices watch the void for enemies and unleash trails of gleaming tracers into the darkness of space at anything that strays too close. The ship gains +1 Turret Rating from the hordes of small caliber weapons, but reduces all armour values by 1 for all the holes cut in the hull to hold them."
+   ],
+   [
+    "5",
+    "Kustom Skanna: Crackling with greenish-tinged electric bolts, this “skanna” dominates the dorsal ridge on the Ork vessel, giving the ship +10 Detection."
+   ],
+   [
+    "6",
+    "Dakka Kontrol: Demonstrating planning quite unusual for Orks, targeting systems from all the ship’s guns have been wired into a single control centre, making them more effective. The ship’s targeting systems show Gretchin in place of enemy ships; having practiced since a young age how to hit Grots, the Orks hit more reliably. This grants a +5 bonus to all Ballistic Skill Tests made to fire the ship’s weapons."
+   ],
+   [
+    "7",
+    "Mek’s Workshop: The ship has a greater-than-normal compliment of Mekboyz on board, who continually tinker with every machine within reach. The Meks may, as an Extended Action once per turn, improve a single weapon Component providing one of the following benefits: +2 Range, Re-roll the weapon’s random Strength, +1 damage, +1 bonus degree of success on attack rolls. After firing with this benefit, the improved gun immediately becomes Unpowered for one turn as the improvements over-work the weapon."
+   ],
+   [
+    "8",
+    "Extra Smashy Ramming Spike: A two-hundred-metre-long spike of solid adamantium, this addition to the vessel’s prow makes it deadlier when ramming. The ship causes an additional +1d5 damage when ramming."
+   ],
+   [
+    "9",
+    "Squig Pens: Cages full of attack Squigs are scattered throughout the ship, ready to be unleashed during boarding actions. During any successful Boarding Action, the ship causes an additional +1d5 damage to Crew Population and Morale as the angry balls of teeth hunt down and eat enemy crewmen."
+   ],
+   [
+    "10",
+    "Red Paint Job: “Red wunz go fasta” is a common Ork belief, and one that oddly seems to be borne out in practice. Ork vehicles painted red do travel faster than those not. The ship gains +1 Speed."
+   ]
+  ],
+  "cost": 0.5,
+  "notes": [],
+  "parts": [
+   [
+    "",
+    [
+     "Roll Result",
+     "Upgrade"
+    ],
+    [
+     [
+      "1",
+      "Kustom Enjinz: Created from scratch by insane Mekboyz, Kustom Enjinz operate through impossible methods to produce incredible amounts of power. The power they produce is unstable and difficult to contain, but makes for swift vessels. A ship with Kustom Enjinz gains +1 Speed. If the ship’s plasma drives are Disabled or Damaged, the ship loses 1d10 Hull Integrity and one Component of the GM’s choice is set on fire."
+     ],
+     [
+      "2",
+      "Kustom Force Field: This field crackles with extra power, sometimes flaring to life to block powerful hits, but sometimes catastrophically failing. When the Void Shield is brought down by enemy fire, roll 1d10. On an 8 or higher, the shield is not brought down and can cancel an additional hit (this can happen multiple times). On a 2-7 it behaves as normal, and on a 1, the Void Shield Component counts as Damaged and must be repaired."
+     ],
+     [
+      "3",
+      "Grot Holes: Alongside the teeming hordes of Orks, this vessel’s superstructure is filled with holes, nooks and crannies containing squabbling mobs of Gretchin slaves, who are kicked and bullied into performing the many and varied tasks essential to the running of a starship. Any damage to Crew Population is halved, due to the sheer number of additional Grots. However, whenever the ship takes Morale damage, it takes an additional 2 points due to the Grots being easily panicked."
+     ],
+     [
+      "4",
+      "Lookout Towerz: Scattered across the hull, tall towers mounting guns and scanning devices watch the void for enemies and unleash trails of gleaming tracers into the darkness of space at anything that strays too close. The ship gains +1 Turret Rating from the hordes of small caliber weapons, but reduces all armour values by 1 for all the holes cut in the hull to hold them."
+     ],
+     [
+      "5",
+      "Kustom Skanna: Crackling with greenish-tinged electric bolts, this “skanna” dominates the dorsal ridge on the Ork vessel, giving the ship +10 Detection."
+     ],
+     [
+      "6",
+      "Dakka Kontrol: Demonstrating planning quite unusual for Orks, targeting systems from all the ship’s guns have been wired into a single control centre, making them more effective. The ship’s targeting systems show Gretchin in place of enemy ships; having practiced since a young age how to hit Grots, the Orks hit more reliably. This grants a +5 bonus to all Ballistic Skill Tests made to fire the ship’s weapons."
+     ],
+     [
+      "7",
+      "Mek’s Workshop: The ship has a greater-than-normal compliment of Mekboyz on board, who continually tinker with every machine within reach. The Meks may, as an Extended Action once per turn, improve a single weapon Component providing one of the following benefits: +2 Range, Re-roll the weapon’s random Strength, +1 damage, +1 bonus degree of success on attack rolls. After firing with this benefit, the improved gun immediately becomes Unpowered for one turn as the improvements over-work the weapon."
+     ],
+     [
+      "8",
+      "Extra Smashy Ramming Spike: A two-hundred-metre-long spike of solid adamantium, this addition to the vessel’s prow makes it deadlier when ramming. The ship causes an additional +1d5 damage when ramming."
+     ],
+     [
+      "9",
+      "Squig Pens: Cages full of attack Squigs are scattered throughout the ship, ready to be unleashed during boarding actions. During any successful Boarding Action, the ship causes an additional +1d5 damage to Crew Population and Morale as the angry balls of teeth hunt down and eat enemy crewmen."
+     ],
+     [
+      "10",
+      "Red Paint Job: “Red wunz go fasta” is a common Ork belief, and one that oddly seems to be borne out in practice. Ork vehicles painted red do travel faster than those not. The ship gains +1 Speed."
+     ]
+    ]
+   ]
+  ]
+ },
+ "rt-battlefleetkoronus 3-2": {
+  "page": 79,
+  "title": "Ork Capital Ship Upgrades",
+  "head": [
+   "Roll Result",
+   "Upgrade"
+  ],
+  "rows": [
+   [
+    "1",
+    "Trakta Field: This field projects gravitational forces that draw enemy vessels closer, making it easier to board or ram them. However, the field also attracts enemy ordnance, making it an easier target for torpedoes. The vessel gains a +20 bonus on all Pilot Tests to ram or initiate a boarding action. However, torpedoes gain a +20 bonus to hit the ship."
+   ],
+   [
+    "2",
+    "Throne Room: More akin to audience chambers or trophy rooms than command bridges, Throne Rooms are an expression of a kaptain’s power, and Kaptins powerful enough to rule from a Throne Room are often surrounded by a retinue of nobs armed with the finest wargear he leads into combat. When used to conduct a Boarding Action, the Mega- Armoured Boarding Teams deal twice the normal damage to Crew Population, Morale and Hull Damage as appropriate."
+   ],
+   [
+    "3-4",
+    "‘Uge Armour Plates: Extra plates of thick metal cover the ship’s hull, providing further protection but making it even more unwieldy. The ship’s Manoeuvrability is reduced by –5. The ship’s armour on all locations is increased by 2."
+   ],
+   [
+    "5-6",
+    "Bigger Red Button: Extra switches and levels surround the big red button, connecting to extra fuel tanks and power couplings. When activated, these flood the engines with additional fuel, boosting the ship’s speed further. Once per combat, when performing an Flank Speed Action or All Ahead Full Order, the ship automatically moves the maximum possible distance, as if the GM rolled the absolute best result."
+   ],
+   [
+    "7",
+    "Weirdboyz’ Tower: Protruding from the top of the ship is a twisted brass tower, crackling with green lightning. Within the tower are groups of weirdboyz, their brains surging with the combined psychic noise of the thousands of Orks in the ship below. Every so often, a great arc of green energy shoots out from the tower. Occasionally, it hits an enemy. The ship counts as having an additional, dorsal mounted lance (regardless of weapon capacity slots) with a Range of 3, a Strength of 1, a Crit Rating of 3 and a Damage Value of 2d5+1."
+   ],
+   [
+    "8",
+    "Extra Shield Generator: The ship’s generators have been boosted and reinforced. The ship gains 1 additional Void Shield."
+   ],
+   [
+    "9-10",
+    "Armoured Kaptain’s Bridge: The bridge is clad in massive sheets of heavy armour plating, protecting the kaptin from the ravages of battle. If this Component takes a Critical Hit, becomes Damaged, Disabled or loses Power, roll 1d10. On a 4 or more, the Component is unharmed."
+   ]
+  ],
+  "cost": 0.1,
+  "notes": [],
+  "parts": [
+   [
+    "",
+    [
+     "Roll Result",
+     "Upgrade"
+    ],
+    [
+     [
+      "1",
+      "Trakta Field: This field projects gravitational forces that draw enemy vessels closer, making it easier to board or ram them. However, the field also attracts enemy ordnance, making it an easier target for torpedoes. The vessel gains a +20 bonus on all Pilot Tests to ram or initiate a boarding action. However, torpedoes gain a +20 bonus to hit the ship."
+     ],
+     [
+      "2",
+      "Throne Room: More akin to audience chambers or trophy rooms than command bridges, Throne Rooms are an expression of a kaptain’s power, and Kaptins powerful enough to rule from a Throne Room are often surrounded by a retinue of nobs armed with the finest wargear he leads into combat. When used to conduct a Boarding Action, the Mega- Armoured Boarding Teams deal twice the normal damage to Crew Population, Morale and Hull Damage as appropriate."
+     ],
+     [
+      "3-4",
+      "‘Uge Armour Plates: Extra plates of thick metal cover the ship’s hull, providing further protection but making it even more unwieldy. The ship’s Manoeuvrability is reduced by –5. The ship’s armour on all locations is increased by 2."
+     ],
+     [
+      "5-6",
+      "Bigger Red Button: Extra switches and levels surround the big red button, connecting to extra fuel tanks and power couplings. When activated, these flood the engines with additional fuel, boosting the ship’s speed further. Once per combat, when performing an Flank Speed Action or All Ahead Full Order, the ship automatically moves the maximum possible distance, as if the GM rolled the absolute best result."
+     ],
+     [
+      "7",
+      "Weirdboyz’ Tower: Protruding from the top of the ship is a twisted brass tower, crackling with green lightning. Within the tower are groups of weirdboyz, their brains surging with the combined psychic noise of the thousands of Orks in the ship below. Every so often, a great arc of green energy shoots out from the tower. Occasionally, it hits an enemy. The ship counts as having an additional, dorsal mounted lance (regardless of weapon capacity slots) with a Range of 3, a Strength of 1, a Crit Rating of 3 and a Damage Value of 2d5+1."
+     ],
+     [
+      "8",
+      "Extra Shield Generator: The ship’s generators have been boosted and reinforced. The ship gains 1 additional Void Shield."
+     ],
+     [
+      "9-10",
+      "Armoured Kaptain’s Bridge: The bridge is clad in massive sheets of heavy armour plating, protecting the kaptin from the ravages of battle. If this Component takes a Critical Hit, becomes Damaged, Disabled or loses Power, roll 1d10. On a 4 or more, the Component is unharmed."
+     ]
+    ]
+   ]
+  ]
+ },
+ "rt-battlefleetkoronus 4-1": {
+  "page": 116,
+  "title": "NPC Ship Critical Hits",
+  "head": [
+   "Roll",
+   "Result"
+  ],
+  "rows": [
+   [
+    "1",
+    "Bulkheads rupture or the hull implodes, dealing an additional +2 Hull Integrity damage to the vessel. If damaged by a weapon that affects multiple Components, it deals +4 Hull Integrity damage instead."
+   ],
+   [
+    "2",
+    "A lucky strike Disables one Weapon Component of the attacker’s choice."
+   ],
+   [
+    "3",
+    "The ship’s sensor systems are damaged by enemy fire. The ship suffers a –10 penalty to Ballistic Skill Tests until the damage is repaired."
+   ],
+   [
+    "4",
+    "Thruster assemblies are torn away or rendered inoperable. The ship suffers a –20 penalty to Manoeuvrability until the damage is repaired."
+   ],
+   [
+    "5",
+    "Fire!: Alarms scream through the ship as an inferno rages through passageways and compartments, and must be contained and extinguished as soon as possible before it will destroy the ship. Each turn, the ship suffers 1d10 damage to both Crew Population and Morale, and one Component of the GM’s choice is Disabled."
+   ],
+   [
+    "6+",
+    "An extremely powerful blow strips away the target’s Void Shields. The Void Shields are inoperative until the damage is repaired."
+   ]
+  ],
+  "cost": 0.2,
+  "notes": [],
+  "parts": [
+   [
+    "",
+    [
+     "Roll",
+     "Result"
+    ],
+    [
+     [
+      "1",
+      "Bulkheads rupture or the hull implodes, dealing an additional +2 Hull Integrity damage to the vessel. If damaged by a weapon that affects multiple Components, it deals +4 Hull Integrity damage instead."
+     ],
+     [
+      "2",
+      "A lucky strike Disables one Weapon Component of the attacker’s choice."
+     ],
+     [
+      "3",
+      "The ship’s sensor systems are damaged by enemy fire. The ship suffers a –10 penalty to Ballistic Skill Tests until the damage is repaired."
+     ],
+     [
+      "4",
+      "Thruster assemblies are torn away or rendered inoperable. The ship suffers a –20 penalty to Manoeuvrability until the damage is repaired."
+     ],
+     [
+      "5",
+      "Fire!: Alarms scream through the ship as an inferno rages through passageways and compartments, and must be contained and extinguished as soon as possible before it will destroy the ship. Each turn, the ship suffers 1d10 damage to both Crew Population and Morale, and one Component of the GM’s choice is Disabled."
+     ],
+     [
+      "6+",
+      "An extremely powerful blow strips away the target’s Void Shields. The Void Shields are inoperative until the damage is repaired."
      ]
     ]
    ]

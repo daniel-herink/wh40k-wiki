@@ -52,7 +52,7 @@ Ancient Saturine-pattern drive, Warp Drive, [Gellar Field](../starship-component
 
 The following modifiers apply to the Retaliator, taking Components into account:
 
-- All [Command](../skills/command-skill.md) Tests involving boarding actions and Hit and Run attacks gain +20.
+- All [Command](../skills/command-skill.md) Tests involving [boarding actions](../starship-rules/starship-combat.md#ramming-and-boarding-actions) and [Hit and Run attacks](../starship-rules/starship-combat.md#hit-and-run) gain +20.
 - All [Command](../skills/command-skill.md) Tests to command attack craft squadrons gain a +5.
 - Reduce all Morale loss by 1 to a minimum of 1.
 

@@ -47,7 +47,7 @@ Sword-class frigates are similar to Lunar-class cruisers, in that both are the w
 
 These modifiers apply to the Swords, taking Components into account:
 
-- Ship may remain at void up to a year without suffering Crew Population or Morale loss.
+- Ship may remain at void up to a year without suffering [Crew Population](../starship-rules/crew-population-and-morale.md) or Morale loss.
 - When performing extended repairs, repair 1 additional Hull Integrity.
 - All [Command](../skills/command-skill.md) Tests and Ballistic Skill Tests made to fire the ship’s weapons gain a +5 bonus.
 

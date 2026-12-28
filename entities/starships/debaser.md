@@ -49,8 +49,8 @@ The Debaser’s past is shrouded in mystery, although she is believed to be the 
 
 *Includes munitorium bonus
 
-- +10 to Emergency Repair Tests
-- +10 to [Command](../skills/command-skill.md) Tests defending against Boarding Actions and Hit and Run Actions
+- +10 to [Emergency Repair](../starship-rules/starship-combat.md#emergency-repairs) Tests
+- +10 to [Command](../skills/command-skill.md) Tests defending against [Boarding Actions](../starship-rules/starship-combat.md#ramming-and-boarding-actions) and [Hit and Run Actions](../starship-rules/starship-combat.md#hit-and-run)
 - Whenever the ship suffers a Critical Hit, the controller selects which component is affected
 
 _Source: RT Warpstorm 2: Citadel of Skulls, p. 68_

@@ -51,8 +51,8 @@ WAAAGH! Ram Ship crew are not only eager to ram their vessels into enemy ships, 
 
 The following modifiers apply to Ork ram ships. These may be further altered by the specific Components.
 
-- +10 bonus on all [Command](../skills/command-skill.md) Tests involving boarding actions and Hit and Run attacks.
-- When losing Crew Population, lose one less than normal.
+- +10 bonus on all [Command](../skills/command-skill.md) Tests involving [boarding actions](../starship-rules/starship-combat.md#ramming-and-boarding-actions) and [Hit and Run attacks](../starship-rules/starship-combat.md#hit-and-run).
+- When losing [Crew Population](../starship-rules/crew-population-and-morale.md), lose one less than normal.
 - +10 bonus on all [Pilot](../skills/pilot-skill.md) tests to increase speed
 - +1d5 Speed during any Manoeuvre action when the ship does not turn
 - –10 penalty on all tests made while on silent running
