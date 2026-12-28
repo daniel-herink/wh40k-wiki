@@ -3,7 +3,7 @@ title: "Custom Chapter Advances (DW)"
 slug: custom-chapter-advances-dw
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2026-12-28
 lines: [dw]
 tags: [chapter-advances, line-dw]
 sources:
@@ -14,7 +14,7 @@ sources:
 
 # Custom Chapter Advances (DW)
 
-Advance tables for a Chapter of the players' own making (Rites of Battle, custom Chapter creation).
+Advance tables for a Chapter of the players' own making (Rites of Battle). Which table to use, and everything else about making a Chapter, is on [Chapter Creation](../character-creation/chapter-creation-dw.md#custom-chapter-advance-tables).
 
 ## Strength of Arms
 

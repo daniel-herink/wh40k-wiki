@@ -378,7 +378,7 @@ def main() -> int:
             body += ["_This package has no advance table of its own._", ""]
         write(e["title"], e["slug"], e["kind"], r, e["pages"], body)
     if custom:
-        body = ["Advance tables for a Chapter of the players' own making (Rites of Battle, custom Chapter creation).", ""]
+        body = ["Advance tables for a Chapter of the players' own making (Rites of Battle). Which table to use, and everything else about making a Chapter, is on [Chapter Creation](../character-creation/chapter-creation-dw.md#custom-chapter-advance-tables).", ""]
         for e in custom:
             body += [f"## {e['name']}", ""] + advance_table(e["table"], talents, e["name"]) + [""]
         write("Custom Chapter Advances (DW)", "custom-chapter-advances-dw", "chapter-advances", custom[0]["book"],

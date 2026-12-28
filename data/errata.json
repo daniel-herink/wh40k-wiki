@@ -5871,6 +5871,40 @@
    "source": "dw/dw-living-errata-v1-1 p7"
   }
  ],
+ "character-creation/chapter-creation-dw": [
+  {
+   "item": "Solo Mode Abilities",
+   "line": "dw",
+   "key": "Table 1-19: Solo Mode Abilities (page 32): Entry 31-45 should read: “This chapter is highly skilled in certain",
+   "text": "Table 1-19: Solo Mode Abilities (page 32): Entry 31-45 should read: “This chapter is highly skilled in certain areas of expertise. Choose any two skills. At Rank 1, your Chapter may re-roll failed Tests with these skills (once per attempt). At Rank 4, your Chapter gains a +10 to all Skill Tests using those skills. At Rank 8, your Chapter gains a bonus degree of success on any successful Skill Test using those skills.”",
+   "cite": "_Source: DW Living Errata v1.1, p. 7_",
+   "source": "dw/dw-living-errata-v1-1 p7"
+  },
+  {
+   "item": "Squad Mode Abilities",
+   "line": "dw",
+   "key": "Table 1-20: Squad Mode Attack Patterns (page 33): Entry 46-60 should read: “Tactical Finesse. Action: Full Act",
+   "text": "Table 1-20: Squad Mode Attack Patterns (page 33): Entry 46-60 should read: “Tactical Finesse. Action: Full Action, Cost 3. Sustained: Yes. While this ability is in effect, the Battle-Brother and those within Support Range of him may make one Melee or Ranged attack as a Half Action (the Ranged Attack may only be made using the single shot rate of fire), and may then make a Half Move as a Free Action. A character benefiting from this ability may disengage from an opponent in melee without penalty.”",
+   "cite": "_Source: DW Living Errata v1.1, p. 7_",
+   "source": "dw/dw-living-errata-v1-1 p7"
+  },
+  {
+   "item": "Squad Mode Abilities",
+   "line": "dw",
+   "key": "Table 1-20: Squad Mode Attack Patterns (page 33): Entry 86-00 should read: “Oath of Vengeance. Action: Reactio",
+   "text": "Table 1-20: Squad Mode Attack Patterns (page 33): Entry 86-00 should read: “Oath of Vengeance. Action: Reaction, cost 1, Sustained: No. When any member of the Kill-Team within Support Range suffers Damage, this character receives a +4 bonus to the next Damage roll against the attacker. At Rank 5, this ability may be Sustained (the Damage bonus is received for as long as the ability is sustained).”",
+   "cite": "_Source: DW Living Errata v1.1, p. 7_",
+   "source": "dw/dw-living-errata-v1-1 p7"
+  },
+  {
+   "item": "Squad Mode Abilities",
+   "line": "dw",
+   "key": "Table: 1-21: Squad Mode Defensive Stances (page 33): Entry 31-45 should change to: “Courage Under Fire. Action",
+   "text": "Table: 1-21: Squad Mode Defensive Stances (page 33): Entry 31-45 should change to: “Courage Under Fire. Action: Free Action, Cost 1, Sustained: No.”",
+   "cite": "_Source: DW Living Errata v1.1, p. 7_",
+   "source": "dw/dw-living-errata-v1-1 p7"
+  }
+ ],
  "mode-abilities/imperial-fists-solo-and-squad-mode-abilities-dw": [
   {
    "item": "",

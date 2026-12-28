@@ -1547,10 +1547,18 @@
 "dw p7 Sander’s Imperial Guardsmen (page 392): Change the first sentence to r": [
 "npcs/commissar-falco-sander"
 ],
-"dw p7 Table 1-19: Solo Mode Abilities (page 32): Entry 31-45 should read: “T": [],
-"dw p7 Table 1-20: Squad Mode Attack Patterns (page 33): Entry 46-60 should r": [],
-"dw p7 Table 1-20: Squad Mode Attack Patterns (page 33): Entry 86-00 should r": [],
-"dw p7 Table: 1-21: Squad Mode Defensive Stances (page 33): Entry 31-45 shoul": [],
+"dw p7 Table 1-19: Solo Mode Abilities (page 32): Entry 31-45 should read: “T": [
+"character-creation/chapter-creation-dw#Solo Mode Abilities"
+],
+"dw p7 Table 1-20: Squad Mode Attack Patterns (page 33): Entry 46-60 should r": [
+"character-creation/chapter-creation-dw#Squad Mode Abilities"
+],
+"dw p7 Table 1-20: Squad Mode Attack Patterns (page 33): Entry 86-00 should r": [
+"character-creation/chapter-creation-dw#Squad Mode Abilities"
+],
+"dw p7 Table: 1-21: Squad Mode Defensive Stances (page 33): Entry 31-45 shoul": [
+"character-creation/chapter-creation-dw#Squad Mode Abilities"
+],
 "dw p7 Siege Master (page 49): Add the following to the end of Effects: “(sta": [
 "mode-abilities/imperial-fists-solo-and-squad-mode-abilities-dw"
 ],

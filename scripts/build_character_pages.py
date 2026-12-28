@@ -12,6 +12,7 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+from build_chapter_creation import BOOK as ROB, codex_demeanours  # noqa: E402
 from build_corruption_pages import paragraphs  # noqa: E402
 from build_item_pages import slugify, source_label  # noqa: E402
 from build_rules_pages import QUOTE, md, name_of, sq, table_md, unrolled  # noqa: E402
@@ -453,6 +454,8 @@ def main() -> int:
 
     done = {}
     for slug, body in pages.items():
+        more, more_pages = codex_demeanours(args.raw_dir, meta) if slug == "demeanours-dw" else ([], [])
+        body += more
         src = sorted(cited[slug], key=lambda s: (BOOKS.index(s[0]), s[1]))
         lines = list(dict.fromkeys(LINE[b] for b, _ in src))
         heads = [slugify(x.lstrip("# ")) for x in body if x.startswith("#")]
@@ -460,11 +463,11 @@ def main() -> int:
             raise SystemExit(f"{slug}: headings twice: {twice}")
         see = []
         if slug.startswith("character"):
-            see = [f"See also: [Advancement ({lines[0].upper()})](advancement-{lines[0]}.md), [Character Names](names.md)" + (", [Demeanours (DW)](demeanours-dw.md)" if lines == ["dw"] else ", [Paths of the Dark Gods (BC)](paths-of-the-dark-gods-bc.md)" if lines == ["bc"] else "") + ".", ""]
-        done[slug] = [*front(titled(slug), slug, "rules", lines, [f'  - "{LINE[b]}/{b} p{p}"' for b, p in src]), *see, *body]
+            see = [f"See also: [Advancement ({lines[0].upper()})](advancement-{lines[0]}.md), [Character Names](names.md)" + (", [Demeanours (DW)](demeanours-dw.md), [Chapter Creation (DW)](chapter-creation-dw.md), [Trials of the Aspirant (DW)](trials-of-the-aspirant-dw.md)" if lines == ["dw"] else ", [Paths of the Dark Gods (BC)](paths-of-the-dark-gods-bc.md)" if lines == ["bc"] else "") + ".", ""]
+        done[slug] = [*front(titled(slug), slug, "rules", lines, [f'  - "{LINE[b]}/{b} p{p}"' for b, p in src] + [f'  - "dw/{ROB} p{p}"' for p in more_pages]), *see, *body]
     rows = []
     for ln in LONG:
-        more = {"dw": "[Demeanours](demeanours-dw.md)", "bc": "[Paths of the Dark Gods](paths-of-the-dark-gods-bc.md)"}.get(ln, "")
+        more = {"dw": "[Demeanours](demeanours-dw.md), [Chapter Creation](chapter-creation-dw.md), [Trials of the Aspirant](trials-of-the-aspirant-dw.md)", "bc": "[Paths of the Dark Gods](paths-of-the-dark-gods-bc.md)"}.get(ln, "")
         rows.append([LONG[ln], f"[Character Creation](character-creation-{ln}.md)", f"[Advancement](advancement-{ln}.md)", more])
     done["character-creation"] = [*front("Character Creation and Advancement", "character-creation", "index", list(LONG), [f'  - "{LINE[b]}/{b}"' for b in BOOKS]),
                                   *md(["Line", "Creation", "Advancement", "More"], rows), "", "Name tables of all lines: [Character Names](names.md)."]

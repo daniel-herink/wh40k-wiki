@@ -33,5 +33,6 @@ step build_starship_fan_pages.py $IN --out entities
 step build_campaign_rules.py $IN --out entities
 step build_navigator_pages.py $IN --out entities
 step build_character_pages.py $IN --out entities
+step build_chapter_creation.py $IN --out entities
 step build_errata.py $IN --out entities
 step lint_item_pages.py --entities entities --bleed-report logs/description_bleed_review.txt

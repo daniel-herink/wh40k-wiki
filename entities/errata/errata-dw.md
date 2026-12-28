@@ -3,7 +3,7 @@ title: "Errata and FAQ: Deathwatch"
 slug: errata-dw
 type: errata
 created: 2026-12-27
-updated: 2026-12-27
+updated: 2026-12-28
 lines: [dw]
 tags: [errata, line-dw]
 sources:
@@ -391,11 +391,19 @@ _Source: DW Living Errata v1.1, p. 2–7_
 
 Table 1-19: Solo Mode Abilities (page 32): Entry 31-45 should read: “This chapter is highly skilled in certain areas of expertise. Choose any two skills. At Rank 1, your Chapter may re-roll failed Tests with these skills (once per attempt). At Rank 4, your Chapter gains a +10 to all Skill Tests using those skills. At Rank 8, your Chapter gains a bonus degree of success on any successful Skill Test using those skills.”
 
+**On:** [Solo Mode Abilities](../character-creation/chapter-creation-dw.md)
+
 Table 1-20: Squad Mode Attack Patterns (page 33): Entry 46-60 should read: “Tactical Finesse. Action: Full Action, Cost 3. Sustained: Yes. While this ability is in effect, the Battle-Brother and those within Support Range of him may make one Melee or Ranged attack as a Half Action (the Ranged Attack may only be made using the single shot rate of fire), and may then make a Half Move as a Free Action. A character benefiting from this ability may disengage from an opponent in melee without penalty.”
+
+**On:** [Squad Mode Abilities](../character-creation/chapter-creation-dw.md)
 
 Table 1-20: Squad Mode Attack Patterns (page 33): Entry 86-00 should read: “Oath of Vengeance. Action: Reaction, cost 1, Sustained: No. When any member of the Kill-Team within Support Range suffers Damage, this character receives a +4 bonus to the next Damage roll against the attacker. At Rank 5, this ability may be Sustained (the Damage bonus is received for as long as the ability is sustained).”
 
+**On:** [Squad Mode Abilities](../character-creation/chapter-creation-dw.md)
+
 Table: 1-21: Squad Mode Defensive Stances (page 33): Entry 31-45 should change to: “Courage Under Fire. Action: Free Action, Cost 1, Sustained: No.”
+
+**On:** [Squad Mode Abilities](../character-creation/chapter-creation-dw.md)
 
 Siege Master (page 49): Add the following to the end of Effects: “(stationary means the Battle-Brother cannot move or use Dodge.)”
 

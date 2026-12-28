@@ -1,0 +1,1564 @@
+{
+ "1-1": {
+  "page": 17,
+  "title": "Why Was The Chapter Founded?",
+  "note": "",
+  "head": [
+   "d10 Roll",
+   "Reason"
+  ],
+  "rows": [
+   [
+    "1–4",
+    "Strategic Prognostication"
+   ],
+   [
+    "5–6",
+    "Counter"
+   ],
+   [
+    "7–8",
+    "Standing Force"
+   ],
+   [
+    "9–10",
+    "Crusade"
+   ]
+  ]
+ },
+ "1-2": {
+  "page": 17,
+  "title": "When Was The Chapter Founded?",
+  "note": "",
+  "head": [
+   "d100 Roll",
+   "Period new Chapter founded"
+  ],
+  "rows": [
+   [
+    "1",
+    "31st Millennium (the Chapter claims to be a Second Founding Chapter, although little or no evidence exists to support the belief)"
+   ],
+   [
+    "2–5",
+    "32nd Millennium (in the glorious Age of Rebirth)"
+   ],
+   [
+    "6–10",
+    "33rd Millennium (at the height of the time of the Beheading)"
+   ],
+   [
+    "11–20",
+    "34th Millennium (alongside the honoured dead during the Year of Ghosts)"
+   ],
+   [
+    "21–30",
+    "35th Millennium (just prior to the Howling)"
+   ],
+   [
+    "31–40",
+    "36th Millennium (at the time of the Ur-council of Nova-Terra)"
+   ],
+   [
+    "41–50",
+    "37th Millennium (soon after the culmination of the Reign of Blood)"
+   ],
+   [
+    "51–60",
+    "38th Millennium (just prior to the Great Cull of 020.M37)"
+   ],
+   [
+    "61–70",
+    "39th Millennium (half a millennia after the defeat of the Apostle of the Blind King)"
+   ],
+   [
+    "71–80",
+    "40th Millennium (as the Imperium slides into the age of Waning)"
+   ],
+   [
+    "81–95",
+    "41st Millennium (the Twenty-Sixth and last known Founding)"
+   ],
+   [
+    "96–100",
+    "Unknown (the Chapter has been so ravaged by war that its archives have been lost and the bearers of its histories slain. The Chapter may have recovered, but its histories are lost and it must forge new ones)"
+   ]
+  ]
+ },
+ "1-3": {
+  "page": 18,
+  "title": "Progenitor",
+  "note": "",
+  "head": [
+   "D100 roll",
+   "Result"
+  ],
+  "rows": [
+   [
+    "1–50",
+    "Ultramarines"
+   ],
+   [
+    "51–65",
+    "Blood Angels"
+   ],
+   [
+    "66–80",
+    "Dark Angels"
+   ],
+   [
+    "81–85",
+    "Imperial Fists"
+   ],
+   [
+    "86–90",
+    "White Scars"
+   ],
+   [
+    "91–94",
+    "Raven Guard"
+   ],
+   [
+    "95–98",
+    "Iron Hands"
+   ],
+   [
+    "99",
+    "Space Wolves"
+   ],
+   [
+    "100",
+    "Salamanders"
+   ]
+  ]
+ },
+ "1-4": {
+  "page": 18,
+  "title": "Gene-stock Purity",
+  "note": "",
+  "head": [
+   "D10 Roll",
+   "Result"
+  ],
+  "rows": [
+   [
+    "1–5",
+    "**Pure:** The new Chapter is a direct descendent of its Progenitor. It is likely to maintain close contact with its Progenitor and many brother Successors, and follows the traditions of its peers closely. Characters drawn from such Chapters follow all of the rules for those of their Progenitor."
+   ],
+   [
+    "6–7",
+    "**A New Generation:** Attempts have been made to “breed out” real or perceived flaws in the Progenitor’s gene-stock, introducing some divergence. Such Chapters often go on to define their own traditions and write their own histories, looking forward to the future more than back to the past. Some links may be maintained with the Progenitor Chapter, but it is just as likely that the new Chapter strikes out entirely on its own. Characters drawn from this Chapter follow all of the rules for those drawn from its Progenitor, but are not tied to the Progenitor’s Chapter Demeanour. Instead of using the Progenitor’s Chapter Demeanour, choose or roll on Table 1–5: Codex Demeanours to randomly select one of the new Codex Demeanours."
+   ],
+   [
+    "8–9",
+    "**Altered Stock:** For whatever reason, the Chapter’s gene-seed has subtly altered, causing some zygotes to become deficient. While some links are maintained with the Progenitor, the Battle-Brothers of the Chapter may be shunned, for they appear subtly different to their brethren. Characters drawn from this Chapter follow the normal rules for the Progenitor, but must roll on Table 1–7: Gene-Seed Deficiencies."
+   ],
+   [
+    "10",
+    "**Flawed:** A major flaw has been introduced, marking the Chapter apart from its brother Successors. Chapters suffering some kind of flaw are often forced to forge their own destiny, either embracing their fate or raging against it. Some go on to earn glory despite their flaw, while others are consumed by it, burning brightly, if all too briefly. Characters drawn from this Chapter follow the usual rules for the Progenitor, but have a 50/50 chance of either using the Chapter Demeanour or rolling on Table 1–5: Codex Demeanours. In addition, they must roll on Table 1–8: Chapter Flaws."
+   ]
+  ]
+ },
+ "1-5": {
+  "page": 20,
+  "title": "Codex Demeanours",
+  "note": "",
+  "head": [
+   "D10 roll",
+   "Result"
+  ],
+  "rows": [
+   [
+    "1",
+    "Swift as the Wind"
+   ],
+   [
+    "2",
+    "Cleanse and Purify"
+   ],
+   [
+    "3",
+    "No Mercy, No Respite"
+   ],
+   [
+    "4",
+    "Purity Above All"
+   ],
+   [
+    "5",
+    "Scions of Mars"
+   ],
+   [
+    "6",
+    "See, But Don’t be Seen"
+   ],
+   [
+    "7",
+    "Suffer Not the Alien to Live"
+   ],
+   [
+    "8",
+    "Suffer Not the Work of Heretics"
+   ],
+   [
+    "9",
+    "Brothers in Battle"
+   ],
+   [
+    "10",
+    "Uphold the Honour of the Emperor"
+   ]
+  ]
+ },
+ "1-6": {
+  "page": 21,
+  "title": "Chance of Gene-seed Mutation",
+  "note": "",
+  "head": [
+   "Progenitor",
+   "% chance of Deficiency"
+  ],
+  "rows": [
+   [
+    "Ultramarines",
+    "10%"
+   ],
+   [
+    "Blood Angels",
+    "50%"
+   ],
+   [
+    "Dark Angels",
+    "10%"
+   ],
+   [
+    "Imperial Fists",
+    "10%"
+   ],
+   [
+    "White Scars",
+    "20%"
+   ],
+   [
+    "Raven Guard",
+    "20%"
+   ],
+   [
+    "Iron Hands",
+    "20%"
+   ],
+   [
+    "Space Wolves",
+    "75%"
+   ],
+   [
+    "Salamanders",
+    "90%"
+   ]
+  ]
+ },
+ "1-7": {
+  "page": 21,
+  "title": "Gene-seed Deficiencies",
+  "note": "",
+  "head": [
+   "D10 roll",
+   "Result"
+  ],
+  "rows": [
+   [
+    "1",
+    "**Hyper-stimulated Omophagea: Having tasted the flesh of the foe once, the Chapter’s Battle-Brothers develop an addiction to the processes allowed by the Omophagea. A player character confronted with the opportunity to partake of the flesh of a fallen enemy must pass a Challenging (+0) Willpower Test** or do so immediately, whether he wants to or not."
+   ],
+   [
+    "2",
+    "**Oversensitive Occulobe:** The organ that allows the Space Marines to see in low light conditions has become overly sensitised, working exceptionally well in the dark but suffering in full light conditions. The character can see in total dark as if it were merely low light, and low light as if it were full light. However, should he remove his helmet in full light conditions he will suffer –10 to all Awareness Tests."
+   ],
+   [
+    "3",
+    "**Mutated Catalepsean Node:** The implant that allows the Battle-Brother to enter a half-sleep in which he can remain alert for danger has become dangerously mutated. The Space Marine is unable to sleep normally, and stays awake for days, even weeks on end without effect. However, when sleep does come, sometimes with little or no warning, it is wont to last for many days on end."
+   ],
+   [
+    "4",
+    "**Oolitic Secretions:** The Chapter’s oolitic kidney function is unbalanced in such a way that the Battle-Brother’s skin is turned an unusual colour due to its secretions. The Space Sharks (for example) have grey skin, while the Salamanders’ is the colour of volcanic rock. A whole range of other colours is possible, and the more extreme might be viewed by some as a seriously disturbing mutation."
+   ],
+   [
+    "5",
+    "**Disturbing Voice:** Due to a malfunction in or related to the function of the Betcher’s gland, the Chapter’s brethren exhibit unusual vocal characteristics. Some cannot speak above a sibilant whisper for example, while others have deep, booming voices or speak with an otherworldly cant. Allies might find the effect disturbing, while enemies are likely to find it truly terrifying. All Space Marines with this deficiency have the Disturbing Voice Talent."
+   ],
+   [
+    "6–8",
+    "**Lost Zygote: One of the Chapter’s zygotes has entirely ceased to function. Choose one of the Implants described on page 36 of the Deathwatch** Rulebook. The in game benefits of this Implant no longer apply. In some cases the player should agree with the GM exactly what effect this has on the character, as the effects of some implants are wrapped up in other character abilities, Skills and Talents."
+   ],
+   [
+    "9",
+    "**Doomed:** A Chapter that loses the ability to replicate either the Black Carapace or Progenoid zygotes is ultimately doomed. Without the former the future generations of Space Marines will not be able to interface with their power armour, and without the latter there will be no future generations at all. Battle-Brothers with this mutation are unaffected themselves, but know that unless their Chapter’s Apothecaries can affect a cure, they are the very last of their line."
+   ],
+   [
+    "10",
+    "**Multiple Instabilities:** Roll d3 more times on this table, re-rolling multiples of the same result (including this one)."
+   ]
+  ]
+ },
+ "1-8": {
+  "page": 22,
+  "title": "Chapter Flaw",
+  "note": "",
+  "head": [
+   "D10 roll",
+   "Result"
+  ],
+  "rows": [
+   [
+    "1–2",
+    "**We Stand Alone:** For a variety of potential reasons, the Chapter’s Battle-Brothers are either distrusted by other Imperial forces, or they themselves shun contact with others. Such brethren rarely serve in the Deathwatch, but those who are able to overcome this distrust or prove themselves worthy of others’ regard earn much honour in the process."
+   ],
+   [
+    "3–4",
+    "**Pride in the Colours:** While all Chapters take great pride in their badge and livery, some take this pride to such an extreme that they regard anything that hides them as a form of cowardice. They wear their colours proudly and make use of back banners the better to announce their presence on the field of battle. Such Battle-Brothers may baulk at the Deathwatch’s tradition of painting over its members armour when the Apocryphon Oath is taken. Some have even refused to do so, serving only a short time with the Deathwatch before returning to their Chapters in bitterness. Others have, in time, overcome their hubris and earned a place in the annals of the Long Vigil."
+   ],
+   [
+    "5–6",
+    "**Faith in Suspicion:** There are some Chapters that hold many other arms of the Imperium in great contempt, whether sanctioned psykers, bureaucrats, officers of the Ecclesiarchy or even the Inquisition. Perhaps there has been strife between the groups, or else the Chapter simply holds itself in such high esteem that all others are deserving only of contempt—or perhaps they genuinely have something to hide. Select a single Imperial institution (see the Pillars of the Imperium box on page 117 of the DEATHWATCH Rulebook), apart from Space Marines. The Chapter holds this particular institution in total contempt and its brethren utterly refuse to work with or alongside it."
+   ],
+   [
+    "7–8",
+    "**Eye to Eye:** The Chapter sees no honour in any other form of combat than man to man, eye to eye. It eschews many other aspects of war, and always seeks to deliver the killing blow in person, at the very speartip of battle. Battle-Brothers from the Chapter are temperamentally or doctrinally ill-disposed towards other tactics, and are often overcome with the desire to witness in person the death of their foes. Some indulge in gristly rituals to prove their measure in close combat such as the taking of heads or ripping out the foe’s still-beating heart before his very eyes."
+   ],
+   [
+    "9–10",
+    "**Chapter Cult:** Every Chapter venerates the Emperor, its Progenitor’s Primarch and its own heroes according to its own traditions, some of which are wildly at odds with the tenets of the Imperial Creed. This particular Chapter has developed ritual practices so extreme or exotic that even fellow Space Marines baulk at the site of them. Such practices range from gristly sanguinary rites to dark victory celebrations, and are perhaps best left to the imagination of the player! A Battle-Brother serving in the Deathwatch may have to conceal the worst excesses of his Chapter’s cult, even from the closest members of his Kill-team, and practice them in seclusion lest he cause grave offence or disgust."
+   ]
+  ]
+ },
+ "1-9": {
+  "page": 22,
+  "title": "Missing or Inactive Zygotes",
+  "note": "",
+  "head": [
+   "Roll",
+   "Result"
+  ],
+  "rows": [
+   [
+    "01–08",
+    "Catalepsean Node"
+   ],
+   [
+    "09–17",
+    "Preomnor"
+   ],
+   [
+    "18–26",
+    "Omophagea"
+   ],
+   [
+    "27–35",
+    "Occulobe"
+   ],
+   [
+    "36–44",
+    "Lyman’s Ear"
+   ],
+   [
+    "45–53",
+    "Sus-an Membrane"
+   ],
+   [
+    "54–62",
+    "Oolitic Kidney"
+   ],
+   [
+    "63–71",
+    "Neuroglottis"
+   ],
+   [
+    "72–80",
+    "Mucranoid"
+   ],
+   [
+    "81–89",
+    "Betcher’s Gland"
+   ],
+   [
+    "90–98",
+    "Melanchromic Organ"
+   ],
+   [
+    "99–00",
+    "Roll Twice on this Chart"
+   ]
+  ]
+ },
+ "1-10": {
+  "page": 23,
+  "title": "Chapter Characteristic Modifiers",
+  "note": "",
+  "head": [
+   "d100 Roll",
+   "Result"
+  ],
+  "rows": [
+   [
+    "01–10",
+    "The Chapter steadfastly practices daily Bolter drills combined with prayers to the God-Emperor. Space Marines of this Chapter gain +5 Ballistic Skill and +5 Willpower."
+   ],
+   [
+    "11–20",
+    "Warriors of this Chapter undergo a more stringent hypno-conditioning than those of other Chapters. Space Marines of this Chapter gain +5 Willpower and +5 Intelligence."
+   ],
+   [
+    "21–30",
+    "Equally famed for their skill with both blade and gun, Space Marines from this Chapter are highly sought after by the Deathwatch. Space Marines of this Chapter gain +5 Ballistic Skill and +5 Weapon Skill."
+   ],
+   [
+    "31–40",
+    "This Chapter’s gene-seed favours strength and cunning. Space Marines of this Chapter gain +5 Perception and +5 Strength."
+   ],
+   [
+    "41–50",
+    "Adeptus Astartes from this Chapter possess a rugged and flexible combat doctrine. Space Marines of this Chapter gain +2 Wounds and +5 to any one characteristic of the player’s choice."
+   ],
+   [
+    "51–60",
+    "Duty unto death is a fitting motto for Space Marines from this Chapter. Often they will go on when others have perished. Space Marines of this Chapter gain +5 Toughness and +5 Willpower."
+   ],
+   [
+    "61–70",
+    "Lightning raids that inspire their fellows to greater deeds are the trademark of this Chapter. Space Marines of this Chapter gain +5 Agility and +5 Fellowship."
+   ],
+   [
+    "71–80",
+    "The warrior-scholars from this Chapter have often noticed clues that their more zealous comrades have missed. Space Marines of this Chapter gain +5 Perception and +5 Intelligence."
+   ],
+   [
+    "81–90",
+    "Members of this Chapter are famed far and wide for both their skill with the blade as well as their leadership under fire. Space Marines of this Chapter gain +5 Weapon Skill and +5 Fellowship."
+   ],
+   [
+    "91–00",
+    "This Chapter favours fluid tactics or possesses a particularly pure gene-seed. Space Marines of this Chapter gain +5 to two characteristics of the player’s choice."
+   ]
+  ]
+ },
+ "1-11": {
+  "page": 24,
+  "title": "Figures of Legend",
+  "note": "",
+  "head": [
+   "d100 roll",
+   "Result"
+  ],
+  "rows": [
+   [
+    "1–20",
+    "A Battle-Brother seconded from a previous generation Successor or even the First Founding Legion that provided the new Chapter’s gene-seed. Roll again on this table to determine what type of warrior he was, re-rolling if you get this result again."
+   ],
+   [
+    "21–50",
+    "Chapter Master"
+   ],
+   [
+    "51–60",
+    "Chief Librarian"
+   ],
+   [
+    "61–70",
+    "Master of Sanctity"
+   ],
+   [
+    "71–73",
+    "Master of the Forge"
+   ],
+   [
+    "74",
+    "Master of the Fleet"
+   ],
+   [
+    "75",
+    "Chief Apothecary"
+   ],
+   [
+    "76–85",
+    "Company Captain (roll d10 to determine which company)."
+   ],
+   [
+    "86–90",
+    "Squad Sergeant (roll d10 twice to determine company and squad)."
+   ],
+   [
+    "90–99",
+    "Battle-Brother (roll d10 twice to determine company and squad)."
+   ],
+   [
+    "100",
+    "A specialist of your choice (Librarian, Chaplain, Techmarine, driver, pilot, etc)."
+   ]
+  ]
+ },
+ "1-12": {
+  "page": 24,
+  "title": "Deeds of Legend",
+  "note": "",
+  "head": [
+   "d100 roll",
+   "Result"
+  ],
+  "rows": [
+   [
+    "1–25",
+    "The figure is remembered as the bane of the Orks, to such an extent that his name is known to the vile greenskins even to this day."
+   ],
+   [
+    "26–50",
+    "The individual was a stalwart enemy of the servants of Chaos, and slew a Daemon Prince."
+   ],
+   [
+    "51–70",
+    "The hero led a glorious campaign against a rebel army, defeating the foe and bringing an entire sector back into the light of the Emperor."
+   ],
+   [
+    "71–85",
+    "The figure led an action against an Eldar craftworld, boarding it and inflicting grievous casualties before withdrawing. He and his Chapter are especially hated by the pernicious Eldar, for whom the event is still fresh and raw."
+   ],
+   [
+    "86–90",
+    "The hero was lost to his Chapter in a warp accident, yet his descendents have cause to believe he lives still and may one day return to them in glory."
+   ],
+   [
+    "91–95",
+    "The hero was the first to face some newly discovered alien race, and ultimately responsible for its total destruction. Centuries later, only the Chapter remembers the name of the race, so utterly was it and its works cast down."
+   ],
+   [
+    "96–100",
+    "The hero led his Chapter in many glorious campaigns, slaying hundreds of the enemy’s greatest champions. In the end, he was brought down by treachery within the fold of the Imperium, slain by an assassin’s turbo-penetrator round on the field of battle. Just why he was targeted was never discovered, and the Chapter harbours a special hatred for the servants of the Officio Assassinorum to this day."
+   ]
+  ]
+ },
+ "1-13": {
+  "page": 27,
+  "title": "Chapter Home World Category",
+  "note": "If your Chapter recruits from more worlds than just its home world, roll again as many times as you like to determine what type of planets it uses, ignoring Fleet-based.",
+  "head": [
+   "d100 roll",
+   "Result"
+  ],
+  "rows": [
+   [
+    "1–30",
+    "Hive world"
+   ],
+   [
+    "31–60",
+    "Feral world"
+   ],
+   [
+    "61–70",
+    "Medieval world"
+   ],
+   [
+    "71–80",
+    "Civilised world"
+   ],
+   [
+    "81–90",
+    "Uninhabited world"
+   ],
+   [
+    "91–100",
+    "Fleet based"
+   ]
+  ]
+ },
+ "1-14": {
+  "page": 28,
+  "title": "Chapter Home World Terrain",
+  "note": "",
+  "head": [
+   "d100 roll",
+   "Result"
+  ],
+  "rows": [
+   [
+    "1–25",
+    "Jungle"
+   ],
+   [
+    "26–50",
+    "Desert"
+   ],
+   [
+    "51–60",
+    "Ice"
+   ],
+   [
+    "61–65",
+    "Ocean"
+   ],
+   [
+    "66–75",
+    "Wasteland"
+   ],
+   [
+    "76–80",
+    "Urban"
+   ],
+   [
+    "81–85",
+    "Dead"
+   ],
+   [
+    "86–90",
+    "Airless"
+   ],
+   [
+    "90–99",
+    "Temperate"
+   ]
+  ]
+ },
+ "1-15": {
+  "page": 30,
+  "title": "Home World Relationship",
+  "note": "",
+  "head": [
+   "d10 roll",
+   "Result"
+  ],
+  "rows": [
+   [
+    "1",
+    "Direct Rule"
+   ],
+   [
+    "2–4",
+    "Stewardship"
+   ],
+   [
+    "5–10",
+    "Distant Rule"
+   ]
+  ]
+ },
+ "1-16": {
+  "page": 30,
+  "title": "Ultramarines Successor Chapter Organisation",
+  "note": "Roll on this table if your Chapter is a Successor of the Ultramarines Legion.",
+  "head": [
+   "d10 roll",
+   "Result"
+  ],
+  "rows": [
+   [
+    "1–7",
+    "Codex Chapter"
+   ],
+   [
+    "8–9",
+    "Divergent Chapter"
+   ],
+   [
+    "10",
+    "Unique Organisation (note that an Ultramarines Successor straying this far from the Codex Astartes is likely to be estranged from its Progenitor and shunned by its brother Successor Chapters)"
+   ]
+  ]
+ },
+ "1-17": {
+  "page": 30,
+  "title": "Other Successor Chapter Organisation",
+  "note": "",
+  "head": [
+   "d10 roll",
+   "Result"
+  ],
+  "rows": [
+   [
+    "1–5",
+    "Codex Chapter"
+   ],
+   [
+    "6–8",
+    "Divergent Chapter"
+   ],
+   [
+    "9–10",
+    "Unique Organisation"
+   ]
+  ]
+ },
+ "1-18": {
+  "page": 33,
+  "title": "Combat Doctrine",
+  "note": "Note that most chapters follow the balanced and flexible Codex Combat Doctrine. If yours does not, select the doctrine that most appeals or roll on this table to generate one at random.",
+  "head": [
+   "d10 roll",
+   "Result"
+  ],
+  "rows": [
+   [
+    "1",
+    "Close Combat"
+   ],
+   [
+    "2",
+    "Ranged Combat"
+   ],
+   [
+    "3",
+    "Armoured Assault"
+   ],
+   [
+    "4",
+    "Stealth"
+   ],
+   [
+    "5",
+    "Lightning Strike"
+   ],
+   [
+    "6",
+    "Drop Pod"
+   ],
+   [
+    "7",
+    "Thunderhawk Assault"
+   ],
+   [
+    "8",
+    "Siege"
+   ],
+   [
+    "9",
+    "Shock and Awe"
+   ],
+   [
+    "10",
+    "Terror"
+   ]
+  ]
+ },
+ "1-19": {
+  "page": 33,
+  "title": "Solo Mode Abilities",
+  "note": "",
+  "head": [
+   "d100 Roll",
+   "Result"
+  ],
+  "rows": [
+   [
+    "01–30",
+    "The Chapter strictly follows the guidelines for combat set down by its parent Chapter. Choose one Solo Mode Ability from an existing Chapter."
+   ],
+   [
+    "31–45",
+    "This Chapter is highly skilled in certain areas of expertise. Choose any two skills. At Rank 1, your Chapter may re-roll failed Tests with these skills. At Rank 4, your Chapter gains a +10 to all Skill Tests using those Skills. At Rank 8, your Chapter gains a bonus degree of success on any Skill Test using those skills."
+   ],
+   [
+    "46–60",
+    "One particular characteristic stands out prominently for this Chapter. Choose any one Characteristic. At Rank 1 your chapter may re-roll failed Tests using this Characteristic. (such as all Perception-based Tests). At Rank 4, your Chapter gains a +10 bonus to this test. At Rank 8, your Chapter gains a bonus degree of success on this test."
+   ],
+   [
+    "61–85",
+    "Quick reaction is the hallmark of this Chapter. While in Solo Mode, the Battle-Brother is considered to have the Lightning Reflexes Talent. At Rank 3, the Battle-Brother receives a +10 to all Dodge tests. At Rank 5, the Battle-Brother is considered to have the Rapid Reaction Talent. At Rank 7, once per game session the Battle-Brother may automatically pass any one Agility-Based test (for Opposed Tests, the Battle-Brother is considered to have rolled a 01)."
+   ],
+   [
+    "86–00",
+    "This Chapter has been trained to spot minute disturbances of the warp pressing in on realspace. This attunement to the empyrean grants the character the Psyniscience Skill as a Trained Skill. The Battle-Brother may also re-roll any failed Willpower Tests to resist a psychic power."
+   ]
+  ]
+ },
+ "1-20": {
+  "page": 34,
+  "title": "Squad Mode Attack Patterns",
+  "note": "",
+  "head": [
+   "d100 Roll",
+   "Result"
+  ],
+  "rows": [
+   [
+    "01–30",
+    "The Chapter strictly follows the guidelines for combat set down by its parent Chapter. Choose one Squad Mode Attack Pattern Ability from an existing Chapter."
+   ],
+   [
+    "31–45",
+    "**Siege-Breaker.** Action: Full Action, Cost: 3, Sustained: Yes. While this ability is in effect, the Battle-Brother and those within Support Range of him may re-roll Damage rolls against enemies in cover. The second Damage roll must be accepted."
+   ],
+   [
+    "46–60",
+    "**Tactical Finesse.** Action: Full Action, Cost: 3, Sustained: Yes. While this ability is in effect, the Battle-Brother and those within Support Range of him may make one Melee or Ranged attack as a Half Action (the Ranged Attack may only be made using the single shot rate of fire) and may then make a Half Move. A character benefiting from this ability may disengage from an opponent in melee without penalty."
+   ],
+   [
+    "61–85",
+    "**Storm of Hell.** Action: Full Action, Cost: 3, Sustained: Yes. While this ability is in effect, The Battle-Brother and those within Support Range of him gain the Furious Assault Talent and the Frenzy Talent. At Rank 4, activating this ability is a Half Action."
+   ],
+   [
+    "86–00",
+    "**Oath of Vengeance.** Action: Free Action, Cost: 1, Sustained: No. When any member of the Kill-Team suffers Damage, the character receives a +4 bonus to Damage rolls against the attacker. At Rank 5, this ability may be Sustained."
+   ]
+  ]
+ },
+ "1-21": {
+  "page": 34,
+  "title": "Squad Mode Defensive Stances",
+  "note": "",
+  "head": [
+   "d100 Roll",
+   "Result"
+  ],
+  "rows": [
+   [
+    "01–30",
+    "The Chapter strictly follows the guidelines for combat set down by its parent Chapter. Choose one Squad Mode Defensive Stance Ability from an existing Chapter."
+   ],
+   [
+    "31–45",
+    "**Courage Under Fire.** Action: Free Action, Cost: 0, Sustained: No. The Battle-Brother inspires those under his command to press on in the face of danger. When this ability is used, the Battle-Brother and any within Support Range of him may immediately recover from being Pinned. At Rank 4, those under the effect of this ability may also make a Half-Move as a Free Action."
+   ],
+   [
+    "46–60",
+    "**Only in Death...** Action: Free Action, Cost: 3, Sustained: Yes. Space Marines from this Chapter are venerated amongst the Imperium for their ability to fight on through even the most grievous wounds. While this ability is active, the Battle-Brother and any within Support Range of him ignore the effects of any critical damage that would not kill them until this ability is no longer active. Once this ability ends, they suffer the full effects of any critical damage they received. This ability cannot be improved."
+   ],
+   [
+    "61–85",
+    "**Swift Advance.** Action: Reaction, Cost: 2, Sustained: Yes. Members of this Chapter have the skill and training necessary to move quickly through even the most punishing onslaughts of gunfire. While this ability is active, the Battle-Brother and any within Support Range who successfully dodge a Ranged attack may spend their Reaction to make a Full Move. At Rank 4, they may also reload one weapon provided it does not take longer than a Half or Full Action to do so."
+   ],
+   [
+    "86–00",
+    "**Knowledge is Power.** Action: Half Action, Cost: 3, Sustained: Yes. With knowledge of secret and forbidden lore, the Space Marines of this Chapter are able to more easily avoid sorcery and witchcraft. While under the effect of this ability, the Battle-Brother and any within Support Range of him receive a +10 bonus to any Tests made to resist the effects of a psychic power (this can include attempts to Dodge). At Rank 4, this bonus increases to +20."
+   ]
+  ]
+ },
+ "1-22": {
+  "page": 34,
+  "title": "Speciality Restrictions",
+  "note": "",
+  "head": [
+   "Roll",
+   "Result"
+  ],
+  "rows": [
+   [
+    "01–20",
+    "Apothecary"
+   ],
+   [
+    "21–40",
+    "Assault Marine"
+   ],
+   [
+    "41–60",
+    "Devastator Marine"
+   ],
+   [
+    "61–80",
+    "Techmarine"
+   ],
+   [
+    "81–97",
+    "Librarian"
+   ],
+   [
+    "98–00",
+    "Roll Twice on this Chart or choose something truly unusual (i.e., the Chapter has no Scouts, the Chapter’s Veterans are not formed into the 1st Company, etc.)"
+   ]
+  ]
+ },
+ "1-23": {
+  "page": 35,
+  "title": "Special Equipment",
+  "note": "",
+  "head": [
+   "d100 Roll",
+   "Result"
+  ],
+  "rows": [
+   [
+    "01–10",
+    "**Traditional Weapon:** The Chapter favours one specific weapon over all others. Choose one specific weapon to serve as the Chapter’s traditional weapon. Examples: Power Sword, Bolt Pistol, Melta Gun"
+   ],
+   [
+    "11–20",
+    "**Totemic Charm:** This Chapter has strong beliefs in the icons of either the Emperor or their Primarch. A Battle-Brother from this Chapter would never be caught without such an icon on their person. Example: Chapter Heraldry on a necklace, Imperial Aquilla tattooed over the right eye."
+   ],
+   [
+    "21–30",
+    "**Modified Jump-Pack:** Primarily seen in Chapter’s that favor the Assault Combat Doctrine, Battle-Brother’s from this Chapter modify their Jump-Packs (with a Tech-Marine’s help of course) to provide a more glorious sight to their allies and a more terrifying one to their enemies. Examples: Jump-Pack’s created in different shapes such as angel wings."
+   ],
+   [
+    "31–40",
+    "**Beastial Companion:** More common among those Chapter’s whose origins come from Feral Worlds, this Chapter prides itself on raising hunting animals to assist in battle. Examples: Fenrisian Wolf, hunting birds."
+   ],
+   [
+    "41–50",
+    "**Rare Weaponry:** Whether through the blessing of the Adeptus Mechanicus or sheer good fortune, this Chapter has a large stock of weaponry that is considered rare amongst the other Chapters. It is seen as a symbol of honour to wield one of these weapons in battle. Examples: Astartes Assault Cannon, Digital Weapons."
+   ],
+   [
+    "51–60",
+    "**Blessed Wargear:** It is common for members of this Chapter to have their Wargear blessed by a Chaplain before battle. Doing so puts the Battle-Brother’s mind at ease and more focused on the task at hand."
+   ],
+   [
+    "61–70",
+    "**Special Mount:** While other Chapter’s may keep animals as companions, this Chapter uses them for what they were intended for—transportation. Examples: Fenrisian Wolf, Carnodon, very angry Grox."
+   ],
+   [
+    "71–80",
+    "**Special Vehicle:** This Chapter prefers to ride into battle in more modern conveyances. While the traditional Space Marine vehicle is the Rhino, other Chapters may use more rare vehicles as primary transport. Examples: Modified Rhino, Land Raider, or Land Speeder"
+   ],
+   [
+    "81–90",
+    "**Preferred Fighting Style:** The Chapter has a specific way in which it prefers to go about killing the enemy in the name of the God Emperor of Mankind. Examples: Bolt Pistol and Chainsword, dual Power Swords, special Bolter pattern or ammunition"
+   ],
+   [
+    "91–00",
+    "**Modified Weaponry:** When the Chapter’s forges produce a weapon, they produce them in a style that is specific to their Chapter. Examples: Power Sabre, Bolt Pistol with weighted butt for clubbing."
+   ]
+  ]
+ },
+ "1-24": {
+  "page": 36,
+  "title": "Chapter Beliefs",
+  "note": "",
+  "head": [
+   "d100 roll",
+   "Result"
+  ],
+  "rows": [
+   [
+    "1–40",
+    "Revere the Primarch"
+   ],
+   [
+    "41–65",
+    "The Emperor Above All"
+   ],
+   [
+    "66–75",
+    "Honour the Ancestors"
+   ],
+   [
+    "76–80",
+    "Death Cult"
+   ],
+   [
+    "81–85",
+    "Totem Creature"
+   ],
+   [
+    "86–90",
+    "Purity of Man"
+   ],
+   [
+    "91–95",
+    "Steel Over Flesh"
+   ],
+   [
+    "96–100",
+    "Esoteric Beliefs"
+   ]
+  ]
+ },
+ "1-25": {
+  "page": 37,
+  "title": "Chapter Status",
+  "note": "",
+  "head": [
+   "d10 roll",
+   "Result"
+  ],
+  "rows": [
+   [
+    "1",
+    "**Endangered:** The Chapter numbers only a handful of Companies or less having suffered devastating losses in combat, accident, or dramatic genetic instability. If recovery is even possible it will take many decades, making every Battle-Brother (and his Progenoids) an invaluable resource."
+   ],
+   [
+    "2–4",
+    "**Under Strength:** The Chapter is recovering from a defeat or accident that occurred several decades ago, or has recently suffered heavy, but not irrecoverable losses. It is probably at a minimum of half strength, and should return to nominal strength within a decade."
+   ],
+   [
+    "5–9",
+    "**Nominal:** The Chapter can field ten full companies, each with ten squads. In all likelihood most every squad consist of ten brethren and some specialised appointments may be empty, but the Chapter is regarded as fully fit for battle."
+   ],
+   [
+    "10",
+    "**Over Strength:** Some Chapters maintain more than the prescribed ten companies, though it is rare for more than a handful more to be fielded and even then only temporarily. It may be that the Emperor’s Tarot has predicted terrible losses ahead, or that the Chapter simply regards its numbers as optimal and cares little for the dictates of the Codex Astartes."
+   ]
+  ]
+ },
+ "1-26": {
+  "page": 38,
+  "title": "Chapter Friends",
+  "note": "",
+  "head": [
+   "d100 roll",
+   "Result"
+  ],
+  "rows": [
+   [
+    "1–5",
+    "Administratum"
+   ],
+   [
+    "6–15",
+    "Adeptus Arbites"
+   ],
+   [
+    "16–30",
+    "One other Adeptus Astartes Chapter (choose any one)"
+   ],
+   [
+    "31–35",
+    "Adeptus Astra Telepathica"
+   ],
+   [
+    "36–45",
+    "Adeptus Mechanicus"
+   ],
+   [
+    "46–50",
+    "Adepta Sororitas"
+   ],
+   [
+    "51–55",
+    "Adeptus Titanicus"
+   ],
+   [
+    "56–58",
+    "Astropaths"
+   ],
+   [
+    "59–60",
+    "Chartist Captains"
+   ],
+   [
+    "61–65",
+    "Ecclesiarchy"
+   ],
+   [
+    "66–75",
+    "Imperial Guard raised from a specific world"
+   ],
+   [
+    "76–79",
+    "Imperial Navy"
+   ],
+   [
+    "80–85",
+    "Inquisition"
+   ],
+   [
+    "86–88",
+    "Navigators"
+   ],
+   [
+    "89–91",
+    "Officio Assassinorum"
+   ],
+   [
+    "91–93",
+    "Planetary Defence Force of a specific world (choose any one and create a name for that force)"
+   ],
+   [
+    "94–98",
+    "A Rogue Trader dynasty"
+   ],
+   [
+    "99",
+    "Schola Progenium"
+   ],
+   [
+    "100",
+    "Scholastica Psykana"
+   ]
+  ]
+ },
+ "1-27": {
+  "page": 38,
+  "title": "Chapter Enemies",
+  "note": "",
+  "head": [
+   "d100 roll",
+   "Result"
+  ],
+  "rows": [
+   [
+    "01–02",
+    "Roll on Table 1–26: Chapter Friends to determine the Chapter’s Enemy."
+   ],
+   [
+    "03–31",
+    "The Orks (alternatively, you may select a particular Waaagh! or Warboss)"
+   ],
+   [
+    "32–42",
+    "The Eldar (alternatively, you may select a particular Craftworld or leader)"
+   ],
+   [
+    "43–51",
+    "The Tyranids (alternatively, you may select a particular Hive Fleet)"
+   ],
+   [
+    "52–68",
+    "Chaos Space Marines (you should choose a particular warband, Chapter, or Traitor Legion)"
+   ],
+   [
+    "69–79",
+    "A particular Daemon, Daemon Prince or Disciple of Chaos"
+   ],
+   [
+    "80–87",
+    "A particular Chaos-aligned group (i.e., Traitor Titan Legion, Chaos pirates, renegade Imperial Guard, etc.)"
+   ],
+   [
+    "88–97",
+    "The Dark Eldar (alternatively, you may select a particular Kabal or leader)."
+   ],
+   [
+    "97–98",
+    "The Tau (alternatively, you may select a particular Tau force or leader)"
+   ],
+   [
+    "99–100",
+    "Other (choose one force or group, such as aliens or heretics or a specific cult)"
+   ]
+  ]
+ },
+ "1-27b": {
+  "page": 39,
+  "title": "Chapter Name Adjectives",
+  "note": "",
+  "head": [
+   "d100 roll",
+   "Adjective"
+  ],
+  "rows": [
+   [
+    "1",
+    "Argent"
+   ],
+   [
+    "2–4",
+    "Black"
+   ],
+   [
+    "5–6",
+    "Shadow"
+   ],
+   [
+    "7–8",
+    "Bloody"
+   ],
+   [
+    "9–10",
+    "Brazen"
+   ],
+   [
+    "11–13",
+    "Brothers"
+   ],
+   [
+    "12–13",
+    "Celestial"
+   ],
+   [
+    "14–16",
+    "Crimson"
+   ],
+   [
+    "17–20",
+    "Dark"
+   ],
+   [
+    "21–23",
+    "Death"
+   ],
+   [
+    "24–25",
+    "Doom"
+   ],
+   [
+    "26–29",
+    "Emperor’s"
+   ],
+   [
+    "30–31",
+    "Fiery"
+   ],
+   [
+    "32–33",
+    "Flesh"
+   ],
+   [
+    "34–37",
+    "Golden"
+   ],
+   [
+    "38–39",
+    "Guardian"
+   ],
+   [
+    "40–41",
+    "Halo"
+   ],
+   [
+    "42–43",
+    "Honoured"
+   ],
+   [
+    "44–46",
+    "Imperial"
+   ],
+   [
+    "47–50",
+    "Iron"
+   ],
+   [
+    "51–52",
+    "Mailed"
+   ],
+   [
+    "53–54",
+    "Millennial"
+   ],
+   [
+    "55–58",
+    "Night"
+   ],
+   [
+    "59–60",
+    "Omega"
+   ],
+   [
+    "61–62",
+    "Obsidian"
+   ],
+   [
+    "63–66",
+    "Red"
+   ],
+   [
+    "67–69",
+    "Sable"
+   ],
+   [
+    "70–74",
+    "Silver"
+   ],
+   [
+    "75–78",
+    "Space"
+   ],
+   [
+    "79–83",
+    "Star"
+   ],
+   [
+    "84–88",
+    "Steel"
+   ],
+   [
+    "89–91",
+    "Storm"
+   ],
+   [
+    "92–93",
+    "Thunder"
+   ],
+   [
+    "94",
+    "Ultimate"
+   ],
+   [
+    "95",
+    "Ultra"
+   ],
+   [
+    "96–98",
+    "War"
+   ],
+   [
+    "99–100",
+    "White"
+   ]
+  ]
+ },
+ "1-29": {
+  "page": 40,
+  "title": "Chapter Name Nouns",
+  "note": "",
+  "head": [
+   "d100 roll",
+   "Noun"
+  ],
+  "rows": [
+   [
+    "1–3",
+    "Angels"
+   ],
+   [
+    "4–5",
+    "Bearers"
+   ],
+   [
+    "6–7",
+    "Blood"
+   ],
+   [
+    "8–11",
+    "Brothers"
+   ],
+   [
+    "12–13",
+    "Champions"
+   ],
+   [
+    "14–15",
+    "Consuls"
+   ],
+   [
+    "16–17",
+    "Crusaders"
+   ],
+   [
+    "18–19",
+    "Death"
+   ],
+   [
+    "20–21",
+    "Destroyers"
+   ],
+   [
+    "22–23",
+    "Devourers"
+   ],
+   [
+    "24–25",
+    "Dragons"
+   ],
+   [
+    "26–27",
+    "Eagles"
+   ],
+   [
+    "28–30",
+    "Fists"
+   ],
+   [
+    "31–32",
+    "Falcons"
+   ],
+   [
+    "33",
+    "Fire"
+   ],
+   [
+    "34",
+    "Fury"
+   ],
+   [
+    "35",
+    "Griffons"
+   ],
+   [
+    "36–37",
+    "Guard"
+   ],
+   [
+    "38–39",
+    "Hands"
+   ],
+   [
+    "40",
+    "Hawks"
+   ],
+   [
+    "41",
+    "Helms"
+   ],
+   [
+    "42–43",
+    "Hunters"
+   ],
+   [
+    "44",
+    "Inferno"
+   ],
+   [
+    "45",
+    "Jaguars"
+   ],
+   [
+    "46–47",
+    "Knights"
+   ],
+   [
+    "48",
+    "Lions"
+   ],
+   [
+    "49–50",
+    "Lords"
+   ],
+   [
+    "51–52",
+    "Marauders"
+   ],
+   [
+    "53",
+    "Nightmare"
+   ],
+   [
+    "54–55",
+    "Panthers"
+   ],
+   [
+    "56–57",
+    "Paladins"
+   ],
+   [
+    "58",
+    "Questors"
+   ],
+   [
+    "59",
+    "Rampagers"
+   ],
+   [
+    "60–61",
+    "Scorpions"
+   ],
+   [
+    "62–63",
+    "Sentinels"
+   ],
+   [
+    "64–65",
+    "Skulls"
+   ],
+   [
+    "66–67",
+    "Souls"
+   ],
+   [
+    "68–70",
+    "Sons"
+   ],
+   [
+    "71",
+    "Spectres"
+   ],
+   [
+    "72–73",
+    "Swords"
+   ],
+   [
+    "74–75",
+    "Talons"
+   ],
+   [
+    "76–77",
+    "Tearers"
+   ],
+   [
+    "78–79",
+    "Templars"
+   ],
+   [
+    "80",
+    "Tigers"
+   ],
+   [
+    "81",
+    "Ultima"
+   ],
+   [
+    "82–83",
+    "Vengeance"
+   ],
+   [
+    "84–85",
+    "Valedictors"
+   ],
+   [
+    "86–87",
+    "Wardens"
+   ],
+   [
+    "88–90",
+    "Warriors"
+   ],
+   [
+    "91–92",
+    "Wings"
+   ],
+   [
+    "93–94",
+    "Wolves"
+   ],
+   [
+    "95",
+    "Zephyrs"
+   ],
+   [
+    "96–98",
+    "The name of the Chapter’s home world"
+   ],
+   [
+    "99–100",
+    "The name of a Chapter hero"
+   ]
+  ]
+ },
+ "1-30": {
+  "page": 41,
+  "title": "Custom Chapter Advance Tables",
+  "note": "",
+  "head": [
+   "Roll",
+   "Result"
+  ],
+  "rows": [
+   [
+    "01–10",
+    "Strength of Arms"
+   ],
+   [
+    "11–20",
+    "Death from Afar"
+   ],
+   [
+    "21–30",
+    "Knowledge is Power"
+   ],
+   [
+    "31–40",
+    "Command without Doubt"
+   ],
+   [
+    "41–50",
+    "Behold our Wrath"
+   ],
+   [
+    "51–60",
+    "Secret Lore"
+   ],
+   [
+    "61–70",
+    "No Respite to the Enemy"
+   ],
+   [
+    "71–80",
+    "Honoured Wargear"
+   ],
+   [
+    "81–90",
+    "Daemon Bane"
+   ],
+   [
+    "91–00",
+    "Xenos Bane"
+   ]
+  ]
+ }
+}

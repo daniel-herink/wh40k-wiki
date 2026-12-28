@@ -29,11 +29,10 @@ Decided: these stay on the errata pages only.
 
 DW: Tyranid Encounters table and Overturned Land Hauler (Extraction, Core Rulebook). BC: Commodity Stalls (Game Master's Kit). Decided: they stay on the errata pages only, as the wiki has no adventure pages.
 
-## 4. Waiting for rules that are missing (7)
+## 4. Waiting for rules that are missing (3)
 
 | Missing section | Source | Entries waiting |
 |---|---|---|
-| DW Chapter creation | Rites of Battle p. 14-44 | 4 |
 | BC sacrificing Infamy | BC Game Master's Kit p. 29-31 | 1 |
 | DH2 Profane Objects (Foundation Stone of House Dane) | Enemies Within p. 53-57 | 1 |
 | DH2 cults and their clues | Enemies Within p. 126-142 | 1 |
@@ -58,7 +57,7 @@ Some of these sections are partly covered already, for example talents, powers a
 1. Done (entities/navigators/): Navigators and warp travel (RT). Self-contained, and a playable career depends on it.
 2. Done (entities/character-creation/): character creation and advancement of all six lines, with the Demeanours of the DW Core Rulebook. Cleared 13 entries.
 3. Done (entities/rules/availability.md, requisition.md, weapon-profiles.md): availability, craftsmanship, money and Requisition (DH1, RT, DW), and the weapon classes and profiles of all six lines. Cleared 4 entries.
-4. Deathwatch Chapter creation, and the Demeanours of Rites of Battle (p. 19-20). Clears 4.
+4. Done (entities/character-creation/chapter-creation-dw.md, trials-of-the-aspirant-dw.md, demeanours-dw.md): Deathwatch Chapter creation, Trials of the Aspirant and the Codex Demeanours (Rites of Battle p. 9-44). Cleared 4 entries.
 5. Daemon weapons, sorcery and rituals, daemonhosts and possession across DH1, BC and DH2, with sacrificing Infamy. Clears 1.
 6. DH2 Inquests, cults, relics and Explications. Clears 2.
 7. The rest of the player-facing rules in section 5, by line.
