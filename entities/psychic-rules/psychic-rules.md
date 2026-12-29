@@ -3,7 +3,7 @@ title: "Psychic Rules"
 slug: psychic-rules
 type: index
 created: 2026-12-26
-updated: 2026-12-27
+updated: 2026-12-29
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [psychic-rules, index]
 sources:
@@ -21,6 +21,7 @@ sources:
 |---|---|---|
 | [Using Psychic Powers](using-psychic-powers.md) | DH1, RT, DW, BC, OW, DH2 | Psy Rating, Focus Power, power levels, sustaining, detecting |
 | [Psychic Phenomena and Perils of the Warp](psychic-phenomena.md) | DH1, RT, DW, BC, OW, DH2 | both tables of each game line |
+| [Perils of Da Waaagh!](perils-of-da-waaagh.md) | RT | the tables Ork Weirdboyz roll on, from The Navis Primer |
 | [Psychic Attacks](psychic-attacks.md) | BC, OW, DH2 | Bolt, Barrage, Storm and Blast |
 | [Psychic Familiars](psychic-familiars.md) | RT | familiars from The Navis Primer |
 | [Astropathic Messages](astropathic-messages.md) | RT | sending, intercepting and deciphering messages, from The Navis Primer |

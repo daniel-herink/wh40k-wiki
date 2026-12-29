@@ -3,7 +3,7 @@ title: "Frazzle"
 slug: frazzle
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2026-12-29
 lines: [rt, ow]
 tags: [psychic-power, weirdboy-waaagh, line-rt, line-ow]
 sources:
@@ -25,7 +25,7 @@ Discipline: [Weirdboy Waaagh!](../psychic-disciplines/weirdboy-waaagh.md)
 ## Who can take it
 
 - **RT:** Ork Weirdboyz (RT The Navis Primer, p. 105).
-- **OW:** Not for player characters: Ork Weirdboyz (OW Core Rulebook, p. 370).
+- **OW:** Not for player characters: Ork Weirdboyz (OW Core Rulebook, p. 370). They roll on [Perils of the Waaagh!](../creatures/weirdboy.md#perils-of-the-waaagh-table-11-1) instead of [Perils of the Warp](../psychic-rules/psychic-phenomena.md).
 
 ## Rules text
 

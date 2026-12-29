@@ -264,7 +264,7 @@ ACCESS |= {
     ("dw-outerreach", "Eldar Harlequin"): "Not for player characters: Ailill Nuada (p. 64).",
     ("dw-fallingstar", "Eldar Farseer"): "Not for player characters: the Eldar Farseer (p. 18).",
     ("rt-warpstorm-3-fallen-suns", "Eldar Farseer"): "Not for player characters: Eldar Farseers (p. 64).",
-    ("ow-core-rulebook", "Weirdboy Waaagh!"): "Not for player characters: Ork Weirdboyz (p. 370).",
+    ("ow-core-rulebook", "Weirdboy Waaagh!"): "Not for player characters: Ork Weirdboyz (p. 370). They roll on [Perils of the Waaagh!](../creatures/weirdboy.md#perils-of-the-waaagh-table-11-1) instead of Perils of the Warp.",
     ("bc-broken-chains-additional-characters-high-res", "Unaligned Powers"): "The ready-made character Kastala; simplified rules (p. 2).",
     ("bc-broken-chains-additional-characters-high-res", "Divination"): "The ready-made character Kastala; simplified rules (p. 2).",
     ("dh1-exorcism-discipline", "Exorcism"): "The article does not say who may take the {d} Discipline.",

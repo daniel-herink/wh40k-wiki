@@ -19,7 +19,7 @@ Rules and content of Dark Heresy (1st and 2nd ed.), Rogue Trader, Deathwatch, Bl
 | Section | Pages | Contents |
 |---|---|---|
 | [General Rules](rules/rules.md) | 35 | tests, combat, injury, social rules, investigation, contacts, acquisition, missions, faith |
-| [Psychic Rules](psychic-rules/psychic-rules.md) | 7 | using psychic powers, phenomena, astropaths |
+| [Psychic Rules](psychic-rules/psychic-rules.md) | 8 | using psychic powers, phenomena, astropaths |
 | [Dark Arts](dark-arts/dark-arts.md) | 12 | daemon weapons and engines, rituals, sorcery, possession, pacts |
 | [Corruption and Mutation](corruption-and-mutation/) | 9 | Corruption, Insanity, fear, mutations, Gifts of the Gods |
 | [Inquisition Rules](inquisition/inquisition-rules.md) | 7 | Inquests, Explications, relics, cults, clues (DH2) |

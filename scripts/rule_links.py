@@ -189,7 +189,25 @@ def general(text, folder):
     return head + "\n".join(ls)
 
 
+WAAAGH = [(r"Table 3[–-]2: ?Weird Fings", PSY + "perils-of-da-waaagh.md#weird-fings-rt"), (r"Table 3[–-]3: ?[‘’']?Eadbang", PSY + "perils-of-da-waaagh.md#eadbang-rt"),
+          (r"Table 4[–-]5: ?Pow(?:a’|er) Burst Effects", "../psychic-powers/powa-burst.md")]
+
+
+def waaagh(text, folder):
+    """The tables of Ork Weirdboyz, wherever a text names them. Powa' Burst stands on the page of that power."""
+    out = []
+    for line in text.split("\n"):
+        if "Table " in line and not line.startswith(("#", "**Table", "_Source", "title:")):
+            for rx, to in WAAAGH:
+                if not (folder == "psychic-powers" and to.endswith("powa-burst.md")):
+                    line = once(line, rx, to.replace(PSY, "") if folder == "psychic-rules" else to)
+        out.append(line)
+    return "\n".join(out)
+
+
 def add(text, folder):
+    if re.search(r"Weird Fings|Eadbang|Burst Effects", text):
+        text = waaagh(text, folder)
     text = general(psychic(text, folder), folder)
     if folder == FOLDER:
         return text

@@ -3,7 +3,7 @@ title: "Psychic Phenomena and Perils of the Warp"
 slug: psychic-phenomena
 type: psychic-rules
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-29
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [psychic-rules, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -28,7 +28,7 @@ sources:
 
 # Psychic Phenomena and Perils of the Warp
 
-**See also:** [Using Psychic Powers](using-psychic-powers.md)
+**See also:** [Using Psychic Powers](using-psychic-powers.md). Ork Weirdboyz roll on tables of their own: [Perils of Da Waaagh!](perils-of-da-waaagh.md)
 
 ## Dark Heresy (1st ed.)
 

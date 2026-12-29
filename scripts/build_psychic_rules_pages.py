@@ -292,6 +292,32 @@ def astropathic(rows):
     return out
 
 
+OW_PERILS = "../creatures/weirdboy.md#perils-of-the-waaagh-table-11-1"
+
+
+def waaagh(rows, tables):
+    """The Navis Primer p. 59-60 -> markdown lines. The rolls stand apart from their results on the page, so the tables are read from the page
+    images (data/waaagh_tables.json); they have to have the same letters as the page."""
+    intro = [next(x for p, x in rows if p == 59 and x.startswith(s)) for s in ("The powers of Weirdboyz are unpredictable", "accumulated power can find no other")]
+    out = [" ".join(intro), ""]
+    for t in tables:
+        got = sq("".join(x for p, x in rows if p == t["page"] and x not in intro and not x.startswith("#")))
+        got += t.get("not_in_text", "")                      # printed on the page, but missing in the text of the PDF
+        want = sq(t["title"] + "Roll Effect" + "".join(c for r in t["rows"] for c in r))
+        a, b = Counter(got), Counter(want)
+        if a != b:
+            raise SystemExit(f"{NAVIS} p. {t['page']}: letters differ from the page: page has more {dict(a - b)}, table has more {dict(b - a)}")
+        out += [f"### {t['heading']} (RT)", "", f"**{t['title']}**", ""]
+        out += md([["Roll", "Effect"], *([r, f"**{n}:** {x}"] for r, n, x in t["rows"])])
+    text = "\n".join(out)
+    for old, new in (("the Deff Wave Psychic", "the [Deff Wave](../psychic-powers/deff-wave.md) Psychic"), ("2d10 Squigs", "2d10 [Squigs](../creatures/squig.md)"),
+                     ("Table 5–5: Hallucinogen Effects", "[Table 5–5: Hallucinogen Effects](../gear/grenades-and-missiles.md#hallucinogen-grenade)")):
+        if text.count(old) != 1:
+            raise SystemExit(f"{NAVIS}: {old!r} found {text.count(old)} times")
+        text = text.replace(old, new)
+    return text.split("\n")
+
+
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--manifest", type=Path, required=True)
@@ -337,13 +363,19 @@ def main() -> int:
         pages[slug] = "\n".join(["---", f"title: {json.dumps(title)}", f"slug: {slug}", "type: psychic-rules", f"created: {today}", f"updated: {today}", f"lines: [{', '.join(lines)}]", f"tags: [psychic-rules, {', '.join('line-' + x for x in lines)}]",
                                  "sources:", *dict.fromkeys(src), "---", "", f"# {title}", "", *intro, "", *body])
     page("using-psychic-powers", "Using Psychic Powers", ["**See also:** [Psychic Phenomena and Perils of the Warp](psychic-phenomena.md), [Psychic Attacks](psychic-attacks.md), [Psykers](psykers.md)"], USING)
-    page("psychic-phenomena", "Psychic Phenomena and Perils of the Warp", ["**See also:** [Using Psychic Powers](using-psychic-powers.md)"], PHENOMENA)
+    page("psychic-phenomena", "Psychic Phenomena and Perils of the Warp", ["**See also:** [Using Psychic Powers](using-psychic-powers.md). Ork Weirdboyz roll on tables of their own: [Perils of Da Waaagh!](perils-of-da-waaagh.md)"], PHENOMENA)
     page("psykers", "Psykers", ["Kinds of psyker and their place in the galaxy. The rules are on [Using Psychic Powers](using-psychic-powers.md)."], KINDS)
     pages["astropathic-messages"] = "\n".join(["---", 'title: "Astropathic Messages"', "slug: astropathic-messages", "type: psychic-rules", f"created: {today}", f"updated: {today}", "lines: [rt]", "tags: [psychic-rules, line-rt]", "sources:",
                                              *(f'  - "rt/{NAVIS} p{p}"' for p in range(43, 48)), "---", "", "# Astropathic Messages", "", "**See also:** [Using Psychic Powers](using-psychic-powers.md), [Psychic Phenomena and Perils of the Warp](psychic-phenomena.md)", "",
                                              *astropathic(paragraphs(args.raw_dir, meta[NAVIS])), cite(NAVIS, 43, 47)])
+    pages["perils-of-da-waaagh"] = "\n".join(["---", 'title: "Perils of Da Waaagh!"', "slug: perils-of-da-waaagh", "type: psychic-rules", f"created: {today}", f"updated: {today}", "lines: [rt]", "tags: [psychic-rules, line-rt]", "sources:",
+                                             *(f'  - "rt/{NAVIS} p{p}"' for p in (59, 60)), "---", "", "# Perils of Da Waaagh!", "", "The tables Ork Weirdboyz roll on instead of Psychic Phenomena and Perils of the Warp.", "",
+                                             "**See also:** [Weirdboy Waaagh!](../psychic-disciplines/weirdboy-waaagh.md), [Da Power of Waaagh!](../talents/da-power-of-waaagh.md), [Psychic Phenomena and Perils of the Warp](psychic-phenomena.md)", "",
+                                             f"Other game lines: Only War has [one table of its own]({OW_PERILS}), which replaces only Perils of the Warp. Black Crusade has no table; doubles cause [‘Eadbang](../creatures/weirdboy.md#black-crusade), a hit to the head.", "",
+                                             "## Rogue Trader", "", *waaagh(paragraphs(args.raw_dir, meta[NAVIS]), json.loads((args.manifest.parent / "waaagh_tables.json").read_text())), cite(NAVIS, 59, 60)])
     lines = [meta[b]["line"] for b in BOOKS]
     index = [("Using Psychic Powers", "using-psychic-powers", "DH1, RT, DW, BC, OW, DH2", "Psy Rating, Focus Power, power levels, sustaining, detecting"), ("Psychic Phenomena and Perils of the Warp", "psychic-phenomena", "DH1, RT, DW, BC, OW, DH2", "both tables of each game line"),
+             ("Perils of Da Waaagh!", "perils-of-da-waaagh", "RT", "the tables Ork Weirdboyz roll on, from The Navis Primer"),
              ("Psychic Attacks", "psychic-attacks", "BC, OW, DH2", "Bolt, Barrage, Storm and Blast"), ("Psychic Familiars", "psychic-familiars", "RT", "familiars from The Navis Primer"), ("Astropathic Messages", "astropathic-messages", "RT", "sending, intercepting and deciphering messages, from The Navis Primer"), ("Astropathic Dedications", "astropathic-dedications", "RT", "choirs an Astropath has served in, options at character creation, from The Navis Primer"), ("Psykers", "psykers", "DH1, RT, DW, BC, OW, DH2", "kinds of psyker")]
     pages["psychic-rules"] = "\n".join(["---", 'title: "Psychic Rules"', "slug: psychic-rules", "type: index", f"created: {today}", f"updated: {today}", f"lines: [{', '.join(lines)}]", "tags: [psychic-rules, index]", "sources:", *(f'  - "{meta[b]["line"]}/{b}"' for b in BOOKS), "---", "",
                                         "# Psychic Rules", "", *md([["Page", "Game lines", "Contents"], *([f"[{t}]({s}.md)", g, c] for t, s, g, c in index)])])
