@@ -35,9 +35,9 @@ Folders are by topic; there is no Rogue Trader folder.
 The wiki has the Common Endeavours of the Core Rulebook. Not in it:
 
 - The Meta Endeavour "Exploit Star Cluster SH-01-0151" (ItS p. 215-221).
-- Ten criminal Endeavours (HA p. 103-109).
+- Eleven criminal Endeavours (HA p. 103-109).
 - The five Labours of Faith (FaC p. 41-61), about 90,000 characters, much of it GM advice.
-- Two Endeavours and several Endeavour components for the factions of the Expanse (EoA p. 58, 66, 92-98).
+- Two Endeavours and several Endeavour components for the factions of the Expanse (EoA p. 58, 66, 92-99).
 
 Proposal: a page `rules/ready-made-endeavours.md`. The first, second and fourth group in full; of the Labours of Faith the requirements, objectives and rewards, not the advice.
 
