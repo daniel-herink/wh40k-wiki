@@ -1,5 +1,5 @@
 """build_black_crusade.py -- Minions, Legacy Weapons, Daemon Engines, Compacts, social conflict, seduction, Glorifying Acts, mass combat and conversion
-between game lines: entities/black-crusade/ with an index. EXTRA is written by build_rules_pages.py: the BC investigations and the advanced Horde rules.
+between game lines. FOLDER says which pages go to entities/dark-arts/; the others go to entities/rules/, whose indexes list them. EXTRA is written by build_rules_pages.py: the BC investigations and the advanced Horde rules.
 
 SPEC gives, for each page, the stretches of the books in page order. Tables come from data/black_crusade_tables.json and stand behind the paragraph named
 in TABLE_AT; their rows are taken out of the running text. Every repair (TEXT, MOVE) has to fit exactly once, or the build stops.
@@ -17,7 +17,7 @@ from build_corruption_pages import paragraphs  # noqa: E402
 from build_dark_arts import labelled  # noqa: E402
 from build_inquisition import in_table, shown  # noqa: E402
 from build_item_pages import LINE_NAMES, source_label  # noqa: E402
-from build_rules_pages import QUOTE, md, name_of, sq, stretch, table_md  # noqa: E402
+from build_rules_pages import QUOTE, name_of, sq, stretch, table_md  # noqa: E402
 from build_skill_pages import mended  # noqa: E402
 from page_io import write_page  # noqa: E402
 
@@ -44,6 +44,7 @@ SPEC = {
     "mass-combat": ("Mass Combat", "narrative and formation methods, Combat Skill, Pivotal Events, Victory Points", [(TB, 72, "Mass Combats and Battles", 76, None)]),
     "conversion-between-game-lines": ("Conversion between Game Lines", "Black Crusade with Dark Heresy (1st ed.), Rogue Trader and Deathwatch, in both directions", [(CB, 281, "Using Black Crusade with other Games", 288, None)]),
 }
+FOLDER = {s: "dark-arts" if s in ("daemon-engines", "legacy-weapons", "glorifying-acts") else "rules" for s in SPEC}
 EXTRA = {"exploration-and-investigation": [(TF, 70, "Investigation", 75, None)], "hordes": [(TB, 67, "Advanced Horde Rules", 72, None)]}
 SEE = {
     "minions": "[Hordes](../rules/hordes.md), [Daemon Engines](daemon-engines.md), [Tainted Servitor](../creatures/tainted-servitor.md), [Alcian Saboteur](../creatures/alcian-saboteur.md)",
@@ -203,6 +204,13 @@ def written(spec, text, tables, meta, used, left, by_book=False):
     return body, src
 
 
+def placed(slug, text):
+    """Links between these pages, from the folder of this page."""
+    own = FOLDER[slug]
+    text = re.sub(r"\]\(([a-z-]+)\.md", lambda m: m[0] if FOLDER.get(m[1], own) == own else f"](../{FOLDER[m[1]]}/{m[1]}.md", text)
+    return text.replace(f"](../{own}/", "](")
+
+
 def load(raw_dir, meta, data):
     return {b: repaired(paragraphs(raw_dir, meta[b]), b) for b in BOOKS}, json.loads((data / "black_crusade_tables.json").read_text())
 
@@ -226,14 +234,11 @@ def main() -> int:
 
     def front(title, slug, kind, src):
         return ["---", f"title: {json.dumps(title)}", f"slug: {slug}", f"type: {kind}", f"created: {today}", f"updated: {today}", "lines: [bc]",
-                f"tags: [rules, black-crusade{', index' if kind == 'index' else ''}, line-bc]", "sources:", *src, "---", "", f"# {title}", ""]
+                f"tags: [rules, {'dark-arts, ' if FOLDER[slug] == 'dark-arts' else ''}line-bc]", "sources:", *src, "---", "", f"# {title}", ""]
     for slug, (title, _, spec) in SPEC.items():
         body, src = written(spec, text, tables, meta, used, left, slug == "daemon-engines")
         pages[slug] = [*front(title, slug, "rules", dict.fromkeys(src)), f"**See also:** {SEE[slug]}", "", f"## {LINE_NAMES['bc']}", "", *body]
     extra = {f"extra: {slug}": written(spec, text, tables, meta, used, left)[0] for slug, spec in EXTRA.items()}
-    pages["black-crusade-rules"] = [*front("Black Crusade Rules", "black-crusade-rules", "index", [f'  - "bc/{b}"' for b in BOOKS]), "Rules that only Black Crusade has. Its rules for Infamy, Hordes, investigations and the Dark Gods are under "
-                                    "[General Rules](../rules/rules.md), [Dark Arts](../dark-arts/dark-arts.md) and Corruption and Mutation.", "",
-                                    *md(["Page", "Contents", "Source"], [[f"[{t}]({s}.md)", c, ", ".join(dict.fromkeys(BOOK[x[0]] for x in sp if not isinstance(x, str)))] for s, (t, c, sp) in SPEC.items()])]
     if sorted(used) != sorted(tables):
         raise SystemExit(f"tables without a place, or placed twice: {sorted(set(tables) ^ set(used))} {[k for k in used if used.count(k) > 1]}")
     for s, ls in {**pages, **(extra if args.check else {})}.items():
@@ -241,10 +246,10 @@ def main() -> int:
         if args.check:
             print(f"\n## {s} {len(t)} | " + " | ".join(re.findall(r"(?m)^#{2,5} .*", t)))
         else:
-            write_page(args.out / "black-crusade" / f"{s}.md", t)
+            write_page(args.out / FOLDER[s] / f"{s}.md", placed(s, t))
     if args.check:
         print("\nLEFT OUT", *(f"{b[3:]} {p} {x[:100]}" for b, p, x in left), sep="\n")
-    print(f"{len(pages) - 1} pages of Black Crusade rules and an index, {len(used)} tables")
+    print(f"{len(pages)} pages of Black Crusade rules, {len(used)} tables")
     return 0
 
 

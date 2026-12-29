@@ -2,10 +2,10 @@
 title: "Seduction"
 slug: seduction
 type: rules
-created: 2026-12-28
-updated: 2026-12-28
+created: 2026-12-29
+updated: 2026-12-29
 lines: [bc]
-tags: [rules, black-crusade, line-bc]
+tags: [rules, line-bc]
 sources:
   - "bc/bc-tome-of-excess p74"
   - "bc/bc-tome-of-excess p75"
@@ -14,7 +14,7 @@ sources:
 
 # Seduction
 
-**See also:** [Social Conflict](social-conflict.md), [Interaction](../rules/interaction.md)
+**See also:** [Social Conflict](social-conflict.md), [Interaction](interaction.md)
 
 ## Black Crusade
 
@@ -26,7 +26,7 @@ Recruiting these peons and followers should be an arduous task, but the nature o
 
 #### Seduction Tests (BC)
 
-Seducing someone, especially a follower of a rival Chaos God, is no easy task. It is not something that can be achieved instantly. A character attempting to seduce another also needs plenty of [Infamy](../rules/infamy.md#infamy-bc) at his disposal. Infamy is key as in this respect it represents a character’s reputation—if a Heretic has gained notoriety as a Champion of Khorne, then he is not going to willingly sacrifice it.
+Seducing someone, especially a follower of a rival Chaos God, is no easy task. It is not something that can be achieved instantly. A character attempting to seduce another also needs plenty of Infamy at his disposal. Infamy is key as in this respect it represents a character’s reputation—if a Heretic has gained notoriety as a Champion of Khorne, then he is not going to willingly sacrifice it.
 
 A Seduction Test is actually a series of Opposed Skill Tests which are heavily modified to represent the many different factors involved. For ease of reference, the character or NPC that is being seduced is referred to as the target. To start, the seducing character needs to determine which Skill he is using to test on. This depends on the Chaos God the seducer represents, and also affirms the approach he most likely takes in tempting the target to the Ruinous Power. Use Table 3–8: Seduction Test Skill to see which Skill a Heretic tests on. If the seducer does not have the relevant Skill, then he cannot perform the test as seduction is obviously not his forté. The target always tests using his Willpower.
 

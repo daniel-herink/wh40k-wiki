@@ -3,7 +3,7 @@ title: "Hordes"
 slug: hordes
 type: rules
 created: 2026-12-27
-updated: 2026-12-28
+updated: 2026-12-29
 lines: [dw, bc]
 tags: [rules, line-dw, line-bc]
 sources:
@@ -26,7 +26,7 @@ sources:
 
 # Hordes
 
-**See also:** [Mass Combat](../black-crusade/mass-combat.md) (BC)
+**See also:** [Mass Combat](mass-combat.md) (BC)
 
 ## Deathwatch
 

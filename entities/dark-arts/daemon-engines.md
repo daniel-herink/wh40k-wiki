@@ -2,10 +2,10 @@
 title: "Daemon Engines"
 slug: daemon-engines
 type: rules
-created: 2026-12-28
-updated: 2026-12-28
+created: 2026-12-29
+updated: 2026-12-29
 lines: [bc]
-tags: [rules, black-crusade, line-bc]
+tags: [rules, dark-arts, line-bc]
 sources:
   - "bc/bc-tome-of-decay p50"
   - "bc/bc-tome-of-decay p51"
@@ -23,7 +23,7 @@ sources:
 
 # Daemon Engines
 
-**See also:** [Chaos Rituals](../dark-arts/chaos-rituals.md), [Ritual List](../dark-arts/ritual-list.md), [Minions](minions.md), [Daemon Engine](../traits/daemon-engine.md)
+**See also:** [Chaos Rituals](chaos-rituals.md), [Ritual List](ritual-list.md), [Minions](../rules/minions.md), [Daemon Engine](../traits/daemon-engine.md)
 
 ## Black Crusade
 
@@ -37,7 +37,7 @@ This section covers the creation of Daemon Engines, including new attributes and
 
 Before a group of Heretics try to summon a Daemonic entity, they first need a Shell to house the creature. Daemon Engines come in various shapes and sizes, and even among the more frequently seen Daemon Engines such as Defilers and Forgefiends, no two are exactly alike. All merge with the caged Daemon, allowing aspects of the enraged beast to shine through the otherwise mundane metal exterior.
 
-Prior to summoning a Daemon, the Heretics must create, purchase, or otherwise acquire a Shell, either an existing machine such as a salvaged or stolen vehicle or a specially created prison for the Daemon. The search for a Shell should be a Compact in and of itself (see the Black Crusade Core Rulebook, pages 269–274), unless the Heretics already know of a suitable Shell. Within the Vortex, the worlds Ghibelline, Guelph, Q’Sal, and the War Moons of Talax hold reputations for their Daemon Engines, making them excellent places to start. Creating a Shell is even harder, requiring both extensive knowledge of the Empyrean and its denizens (e.g. Forbidden Lore [Daemonology], Scholastic Lore [Occult] and Forbidden Lore [The Warp]) as well as technical aspects (e.g. Tech-Use and Forbidden Lore [Archeotech]). Additionally, the Heretics require the facilities and materials to construct the Shell.
+Prior to summoning a Daemon, the Heretics must create, purchase, or otherwise acquire a Shell, either an existing machine such as a salvaged or stolen vehicle or a specially created prison for the Daemon. The search for a Shell should be a [Compact](../rules/compacts.md) in and of itself (see the Black Crusade Core Rulebook, pages 269–274), unless the Heretics already know of a suitable Shell. Within the Vortex, the worlds Ghibelline, Guelph, Q’Sal, and the War Moons of Talax hold reputations for their Daemon Engines, making them excellent places to start. Creating a Shell is even harder, requiring both extensive knowledge of the Empyrean and its denizens (e.g. Forbidden Lore [Daemonology], Scholastic Lore [Occult] and Forbidden Lore [The Warp]) as well as technical aspects (e.g. Tech-Use and Forbidden Lore [Archeotech]). Additionally, the Heretics require the facilities and materials to construct the Shell.
 
 The Shell influences a number of the Daemon Engine’s base properties: Shell Type: Shells must be either Salvaged (such as a tank, transport, or similar mundane design) or Constructed (something built to house a Daemon, such as an empty Defiler Shell).
 
@@ -182,7 +182,7 @@ _Tzeentch Daemon Engine Traits_
 
 ### Daemon Engine Minions (BC, Tome of Decay)
 
-Most commanders unleash Daemon Engines, letting the enraged beasts slaughter what they want with no direct control. However, some hold power over these colossal beasts and command them at will, often with a simple gesture. Heretics with an Infamy of 70+ can take a Daemon Engine as a Greater Minion of Chaos using the rules in this section. Commanding the Daemon Engine Minion requires a [Daemonic Mastery Test](../dark-arts/chaos-rituals.md) at the start of combat. Daemon Engines that break from their masters act on their own volition (in other words, the GM has license to have them attempt to enact revenge upon their erstwhile masters). Reassuming control requires another Daemonic Mastery Test at the end of combat. A Heretic cannot have more than one Daemon Engine Minion at a time, and whenever the Heretic’s Infamy decreases he and must pass another Daemonic Mastery Test to maintain control or permanently lose control over the Daemon Engine (and along with it, likely his life).
+Most commanders unleash Daemon Engines, letting the enraged beasts slaughter what they want with no direct control. However, some hold power over these colossal beasts and command them at will, often with a simple gesture. Heretics with an Infamy of 70+ can take a Daemon Engine as a Greater Minion of Chaos using the rules in this section. Commanding the Daemon Engine Minion requires a Daemonic Mastery Test at the start of combat. Daemon Engines that break from their masters act on their own volition (in other words, the GM has license to have them attempt to enact revenge upon their erstwhile masters). Reassuming control requires another Daemonic Mastery Test at the end of combat. A Heretic cannot have more than one Daemon Engine Minion at a time, and whenever the Heretic’s Infamy decreases he and must pass another Daemonic Mastery Test to maintain control or permanently lose control over the Daemon Engine (and along with it, likely his life).
 
 ### Daemon Engines (BC, Tome of Decay)
 

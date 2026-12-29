@@ -1,0 +1,104 @@
+---
+title: "Warhammer 40,000 Roleplay Wiki"
+slug: index
+type: index
+created: 2026-12-29
+updated: 2026-12-29
+lines: [dh1, rt, dw, bc, ow, dh2]
+tags: [index]
+sources:
+  - "all books"
+---
+
+# Warhammer 40,000 Roleplay Wiki
+
+Rules and content of Dark Heresy (1st and 2nd ed.), Rogue Trader, Deathwatch, Black Crusade and Only War. Each page names the books and pages it comes from; fan-made material is marked as such.
+
+## Rules
+
+| Section | Pages | Contents |
+|---|---|---|
+| [General Rules](rules/rules.md) | 35 | tests, combat, injury, social rules, investigation, contacts, acquisition, missions, faith |
+| [Psychic Rules](psychic-rules/psychic-rules.md) | 7 | using psychic powers, phenomena, astropaths |
+| [Dark Arts](dark-arts/dark-arts.md) | 12 | daemon weapons and engines, rituals, sorcery, possession, pacts |
+| [Corruption and Mutation](corruption-and-mutation/) | 9 | Corruption, Insanity, fear, mutations, Gifts of the Gods |
+| [Inquisition Rules](inquisition/inquisition-rules.md) | 7 | Inquests, Explications, relics, cults, clues (DH2) |
+| [Vehicle Rules](vehicle-rules/) | 2 | driving, vehicle combat, vehicle traits |
+| [Starship Rules](starship-rules/starship-rules.md) | 15 | starship combat, crew, building a ship |
+| [Navigators and Warp Travel](navigators/navigators.md) | 8 | Navigator powers, warp travel |
+| [Errata and FAQ](errata/errata.md) | 6 | the official errata, entry by entry |
+
+## Characters
+
+| Section | Pages | Contents |
+|---|---|---|
+| [Character Creation and Advancement](character-creation/character-creation.md) | 18 | creation and advancement of all lines, names, Chapters, ascended characters |
+| [Home Worlds](home-worlds/) | 35 | where characters come from |
+| [Backgrounds](backgrounds/backgrounds.md) | 13 | backgrounds (DH2) |
+| [Roles](roles/roles.md) | 12 | roles (DH2) |
+| [Background Packages](background-packages/background-packages.md) | 64 | extra background for a starting character |
+| [Origin Path](origin-path/) | 48 | the steps of a Rogue Trader character |
+| [Careers](careers/) | 61 | careers and career ranks |
+| [Alternate Ranks](alternate-ranks/) | 210 | alternate and advanced ranks |
+| [Archetypes](archetypes/archetypes.md) | 26 | archetypes (BC) |
+| [Specialities](specialities/specialities.md) | 34 | specialities (DW, OW) |
+| [Elite Advances](elite-advances/elite-advances.md) | 5 | elite advances |
+| [Campaign Packages](campaign-packages/) | 1 | packages for a campaign |
+| [Mode Abilities](mode-abilities/) | 25 | Solo and Squad Mode abilities (DW) |
+| [Deeds](deeds/deeds.md) | 31 | Deeds (DW) |
+| [Distinctions](distinctions/distinctions.md) | 1 | Distinctions (DW) |
+| [Chapter Trappings](chapter-trappings/chapter-trappings.md) | 1 | trappings of the Chapters (DW) |
+
+## Regiments
+
+| Section | Pages | Contents |
+|---|---|---|
+| [Regiments](regiments/regiments.md) | 23 | ready-made regiments (OW) |
+| [Regiment Creation](regiment-creation/regiment-creation.md) | 7 | building a regiment (OW) |
+
+## Skills, Talents, Traits and powers
+
+| Section | Pages | Contents |
+|---|---|---|
+| [Skills](skills/skills.md) | 61 | every Skill, with its uses per line |
+| [Talents](talents/) | 833 | every Talent |
+| [Traits](traits/) | 334 | every Trait |
+| [Psychic Disciplines](psychic-disciplines/) | 58 | disciplines and their powers |
+| [Psychic Powers](psychic-powers/) | 562 | every power |
+
+## Equipment
+
+| Section | Pages | Contents |
+|---|---|---|
+| [Weapons](weapons/) | 1142 | every weapon |
+| [Weapon Qualities](qualities/qualities.md) | 81 | weapon qualities and craftsmanship |
+| [Armour](armour/) | 178 | every armour |
+| [Force Fields](force-fields/) | 32 | every force field |
+| [Gear](gear/) | 12 | ammunition, grenades, upgrades, cybernetics, drugs, poisons, diseases, tools and other gear |
+| [Vehicles](vehicles/vehicles.md) | 185 | every vehicle |
+
+## Starships
+
+| Section | Pages | Contents |
+|---|---|---|
+| [Starship Hulls](starship-hulls/starship-hulls.md) | 59 | hulls |
+| [Starship Components](starship-components/starship-components.md) | 20 | Components |
+| [Starships](starships/starships.md) | 99 | ready-made ships |
+| [Ship and Warrant Path](ship-and-warrant-path/ship-and-warrant-path.md) | 36 | origins of a ship and its Warrant of Trade |
+
+## Creatures and people
+
+| Section | Pages | Contents |
+|---|---|---|
+| [Creatures](creatures/creatures.md) | 1002 | every creature |
+| [Creature Categories](creature-categories/) | 30 | creatures by kind |
+| [Named Characters](npcs/npcs.md) | 482 | named characters with a profile |
+
+## Worlds and campaigns
+
+| Section | Pages | Contents |
+|---|---|---|
+| [World Generator](world-generator/world-generator.md) | 7 | creating systems and worlds (RT) |
+| [Colonies](colonies/colonies.md) | 7 | founding and running colonies (RT) |
+| [Planetside Adventures](planetside-adventures/planetside-adventures.md) | 5 | adventures on a planet (RT) |
+| [Ground Wars](ground-wars/ground-wars.md) | 5 | large battles (RT) |

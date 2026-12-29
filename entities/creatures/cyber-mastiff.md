@@ -3,7 +3,7 @@ title: "Cyber-Mastiff"
 slug: cyber-mastiff
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-29
 lines: [dh1, bc]
 tags: [creature, cyber-and-psyber-animals, line-dh1, line-bc]
 sources:
@@ -60,6 +60,24 @@ _Source: DH1 The Inquisitor's Handbook, p. 144_
 Cyber-mastiffs are usually deployed under the control of Adeptus Arbites or enforcer units to bring down recidivists and heretics. Shaped in the form of a hound made of metal and guided by the brain and nervous system of a hunting creature, they are a fearsome extension of the Emperor’s law, and a truly terrible sight to see unleashed.
 
 _Source: DH1 The Inquisitor's Handbook, p. 144_
+
+### Orders to Cyber-Constructs
+
+It is not unheard of for individuals who are not Cyber-Mastiff handlers, or who are not equipped with a Constructer Interface to make use of Cyber-Constructs. While a trained Adeptus Mechanicus agent, with the proper augmetics is vastly more capable of repairing, controlling, and training these creatures, they are not alone in their use. Anyone equipped with a Constructer Array can program his Cyber-Construct to obey the vocal (or vox) commands of another agent. This is limited, and cogitation patterns that would normally process evasion and attack movements must instead decipher human speach and intent. To avoid confusion, many users give the beast a designation, commands may be easily addressed, so that it does not interpret random words in other discussion as an order. It requires an Ordinary (+10) [Tech-Use](../skills/tech-use-skill.md) Test to order a Cyber-Construct to obey the commands of another. This test requires that the user be able to physically adjust the Cyber-Construct, and takes 1 hour. Once so ordered, the creature cannot benefit from the Constructor-Interface until the process has been repeated (this includes uploaded patterns). The following vocal (or vox) commands may be given by users without a Constructor Interface:
+
+**Attack**
+
+The user spends a Half-Action designating a target that both he and the construct can see. The Construct will then attack the target until it is dead (or sometimes after). Constructs are decidedly ferocious creatures that will not stop until their target is dead or they have been called to heel.
+
+**Tackle**
+
+Similar to the Attack order, the Cyber-Construct will employ any non-lethal weapons it has to subdue a target. If it lacks non-lethal weapon, it will attack until the target is unconsious (and usually bleeding to death).
+
+**Find**
+
+Given pertinent data (such as a spoor sample or a pict image) the construct will do it’s best to track a target. It will search an area of up to 50m in an attempt to find the target, but will not leave line of sight to the user.
+
+_Source: DH1 Book of Judgement, p. 73_
 
 ## Black Crusade
 

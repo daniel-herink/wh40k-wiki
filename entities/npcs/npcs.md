@@ -3,7 +3,7 @@ title: "Named characters"
 slug: npcs
 type: index
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-29
 lines: [bc, dh1, dh2, dw, ow, rt]
 tags: [npc, index, line-bc, line-dh1, line-dh2, line-dw, line-ow, line-rt]
 sources:
@@ -455,7 +455,7 @@ About this group: [People of the Imperium](../creature-categories/people-of-the-
 | [Ephraim Ryder](ephraim-ryder.md) | DH1 | — | 15 | 3/6/9/18 | DH1 Haarlock's Legacy 3: Dead Stars, p. 65 |
 | [Governor Malaki Vess](governor-malaki-vess.md) | DH1 | — | 25 | 4/8/12/24 | DH1 Ascension, p. 200 |
 | [Magos Vathek](magos-vathek.md) | DH1 | — | 36 | 2/4/6/12 | DH1 Ascension, p. 202 |
-| [Prelate Llorens Zan](prelate-llorens-zan.md) | DH1 | — | 13 | 2/4/8/16 | DH1 Ascension, p. 220 |
+| [Prelate Llorens Zan](prelate-llorens-zan.md) | DH1 | — | 13 | 2/4/8/16 | DH1 Ascension, p. 247 |
 | [Deacon Ensor](deacon-ensor.md) | DH1 | — | 13 | 3/6/9/18 | DH1 Ascension, p. 247 |
 | [Arch-Confessor Eutalus](arch-confessor-eutalus.md) | DH1 | — | 12 | 3/6/9/18 | DH1 Ascension, p. 247 |
 | [Venerable Cal](venerable-cal.md) | DH1 | — | 11 | 3/6/9/18 | DH1 Ascension, p. 248 |

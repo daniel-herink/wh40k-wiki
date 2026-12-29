@@ -2,10 +2,10 @@
 title: "Social Conflict"
 slug: social-conflict
 type: rules
-created: 2026-12-28
-updated: 2026-12-28
+created: 2026-12-29
+updated: 2026-12-29
 lines: [bc]
-tags: [rules, black-crusade, line-bc]
+tags: [rules, line-bc]
 sources:
   - "bc/bc-tome-of-excess p61"
   - "bc/bc-tome-of-excess p62"
@@ -21,7 +21,7 @@ sources:
 
 # Social Conflict
 
-**See also:** [Interaction](../rules/interaction.md), [Seduction](seduction.md), [Infamy](../rules/infamy.md)
+**See also:** [Interaction](interaction.md), [Seduction](seduction.md), [Infamy](infamy.md)
 
 ## Black Crusade
 
@@ -242,7 +242,7 @@ Once a crowd has been defined, the Heretics can try and sway it to their cause. 
 
 The speaker can now bid Infamy from his reserve. In the Verbal Contact stage the player performs his contribution. Unlike a normal Social Conflict, there is no direct opponent, the player is speaking to the crowd so must make a rousing or terrifying speech to affect the mob before him. The GM rates the contribution, and awards an appropriate modifier ranging from +20 for a good contribution to –20 for one that would not please the audience. The speaker must now take a Fellowship test (or a Skill-based test depending on how the player performed), bearing in mind the cumulative modifiers for the Crowd Disposition, Assistance, Talents, hecklers, supporters, and any award or penalty from the verbal contribution. If the test is passed, then the crowd loses d5 Willpower plus the amount equal to any bid Infamy. If the test is failed, then the Heretic must lose d5 Willpower, plus the amount equal to his bid Infamy. Note in a failed test, Infamy is not lost as normal but is used to sap the Heretic’s own Willpower; this represents the Heretic becoming deflated and anxious as his attempts to rouse the audience fall on deaf ears. Rounds continue in this way until either the crowd or the Heretic has lost all Willpower.
 
-If the Heretic wins, then the crowd can be swayed. It is now willing to do a single simple task under the Heretic’s direction, such as begin rioting or march upon their sovereign’s palace, but is unable to take more complex direction such as executing an elaborate battle plan, as the Heretics are dealing with a fragile group mentality. If the Heretic loses, then he suffers the normal penalties for failing in a Social Conflict and the crowd turns hostile; the group needs an exit strategy or must resort to more brutal methods to get what they want. If at any point the speaker rolls a natural 100, then the crowd immediately turns aggressive and sets about the Heretic and his comrades. Treat the crowd as a [Horde](../rules/hordes.md#hordes-bc) attack of Magnitude equal to their current Willpower; hopefully, the Heretics have prepared for such a contingency.
+If the Heretic wins, then the crowd can be swayed. It is now willing to do a single simple task under the Heretic’s direction, such as begin rioting or march upon their sovereign’s palace, but is unable to take more complex direction such as executing an elaborate battle plan, as the Heretics are dealing with a fragile group mentality. If the Heretic loses, then he suffers the normal penalties for failing in a Social Conflict and the crowd turns hostile; the group needs an exit strategy or must resort to more brutal methods to get what they want. If at any point the speaker rolls a natural 100, then the crowd immediately turns aggressive and sets about the Heretic and his comrades. Treat the crowd as a Horde attack of Magnitude equal to their current Willpower; hopefully, the Heretics have prepared for such a contingency.
 
 **Table 3–2: Size of Crowd**
 

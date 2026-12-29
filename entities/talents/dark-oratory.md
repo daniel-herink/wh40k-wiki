@@ -3,7 +3,7 @@ title: "Dark Oratory"
 slug: dark-oratory
 type: talent
 created: 2026-12-22
-updated: 2026-12-28
+updated: 2026-12-29
 lines: [bc]
 tags: [talent, line-bc]
 sources:
@@ -20,6 +20,6 @@ sources:
 
 ## Rules text
 
-The character is a natural rabble-rouser with a talent for enthralling and swaying crowds to his cause. When in a [Social Conflict](../black-crusade/social-conflict.md) against a crowd the character doubles his [Infamy](../rules/infamy.md#infamy-bc) reserve for this encounter only.
+The character is a natural rabble-rouser with a talent for enthralling and swaying crowds to his cause. When in a [Social Conflict](../rules/social-conflict.md) against a crowd the character doubles his [Infamy](../rules/infamy.md#infamy-bc) reserve for this encounter only.
 
 _Source: BC Tome of Excess, p. 65_

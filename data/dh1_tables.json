@@ -1,0 +1,2155 @@
+{
+ "dh1-ascension 1-1": {
+  "page": 11,
+  "title": "Expanded Rank Advance Table",
+  "parts": [
+   [
+    "",
+    [
+     "Rank",
+     "XP"
+    ],
+    [
+     [
+      "1",
+      "0–499"
+     ],
+     [
+      "2",
+      "500–999"
+     ],
+     [
+      "3",
+      "1,000–1,999"
+     ],
+     [
+      "4",
+      "2,000–2,999"
+     ],
+     [
+      "5",
+      "3,000–4,999"
+     ],
+     [
+      "6",
+      "5,000–6,999"
+     ],
+     [
+      "7",
+      "7,000–9,999"
+     ],
+     [
+      "8",
+      "10,000–12,999"
+     ],
+     [
+      "9",
+      "13,000–16,999"
+     ],
+     [
+      "10",
+      "17,000–20,999"
+     ],
+     [
+      "11",
+      "21,000–24,999"
+     ],
+     [
+      "12",
+      "25,000–29,999"
+     ],
+     [
+      "13",
+      "30,000–34,999"
+     ],
+     [
+      "14",
+      "35,000–39,999"
+     ],
+     [
+      "15",
+      "40,000–44,999"
+     ],
+     [
+      "16",
+      "45,000–49,999"
+     ]
+    ]
+   ]
+  ],
+  "notes": []
+ },
+ "dh1-ascension 1-2": {
+  "page": 11,
+  "title": "Additional Fate Points",
+  "parts": [
+   [
+    "",
+    [
+     "Fate Points a Throne Agent Currently Has",
+     "Fate Points Awarded"
+    ],
+    [
+     [
+      "0",
+      "3"
+     ],
+     [
+      "1",
+      "2"
+     ],
+     [
+      "2",
+      "1"
+     ],
+     [
+      "3+",
+      "0"
+     ]
+    ]
+   ]
+  ],
+  "notes": []
+ },
+ "dh1-ascension 1-3": {
+  "page": 14,
+  "title": "Expanded Test Difficulty",
+  "parts": [
+   [
+    "",
+    [
+     "Difficulty",
+     "Test Modifier"
+    ],
+    [
+     [
+      "Trivial",
+      "+60"
+     ],
+     [
+      "Elementary",
+      "+50"
+     ],
+     [
+      "Simple",
+      "+40"
+     ],
+     [
+      "Easy",
+      "+30"
+     ],
+     [
+      "Routine",
+      "+20"
+     ],
+     [
+      "Ordinary",
+      "+10"
+     ],
+     [
+      "Challenging",
+      "+0"
+     ],
+     [
+      "Difficult",
+      "–10"
+     ],
+     [
+      "Hard",
+      "–20"
+     ],
+     [
+      "Very Hard",
+      "–30"
+     ],
+     [
+      "Arduous",
+      "–40"
+     ],
+     [
+      "Punishing",
+      "–50"
+     ],
+     [
+      "Hellish",
+      "–60"
+     ]
+    ]
+   ]
+  ],
+  "notes": []
+ },
+ "dh1-ascension 1-4": {
+  "page": 15,
+  "title": "Influence Levels",
+  "parts": [
+   [
+    "",
+    [
+     "Influence",
+     "Example"
+    ],
+    [
+     [
+      "5",
+      "Hab Supervisor, Hive Gang Boss"
+     ],
+     [
+      "10",
+      "Mid-spire Noble, Imperial Guard Captain"
+     ],
+     [
+      "20",
+      "Chartist Captain, Commissar"
+     ],
+     [
+      "30",
+      "Upper-spire Noble, Imperial Guard Regimental Commander"
+     ],
+     [
+      "40",
+      "Newly-minted Inquisitor, Planetary Governor of a Frontier World"
+     ],
+     [
+      "50",
+      "Sub-sector Ministorum Official, Hive World Governor"
+     ],
+     [
+      "70",
+      "Calixian Battlefleet Admiral, Established Inquisitor"
+     ],
+     [
+      "90",
+      "Sector Ministorum Official"
+     ],
+     [
+      "110",
+      "Lord Inquisitor, High Archmagi of the Lathes"
+     ],
+     [
+      "130",
+      "Member of the Calixian Conclave’s High Council, Lord-Sector Hax"
+     ],
+     [
+      "150+",
+      "Lord Inquisitor Caidin, The Calixian Conclave"
+     ]
+    ]
+   ]
+  ],
+  "notes": []
+ },
+ "dh1-ascension 1-5": {
+  "page": 15,
+  "title": "Availability Modifiers",
+  "parts": [
+   [
+    "",
+    [
+     "Availability",
+     "Modifier"
+    ],
+    [
+     [
+      "Unique",
+      "–70"
+     ],
+     [
+      "Near Unique",
+      "–50"
+     ],
+     [
+      "Extremely Rare",
+      "–30"
+     ],
+     [
+      "Vary Rare",
+      "–20"
+     ],
+     [
+      "Rare",
+      "–10"
+     ],
+     [
+      "Scarce",
+      "+0"
+     ],
+     [
+      "Average",
+      "+10"
+     ],
+     [
+      "Common",
+      "+20"
+     ],
+     [
+      "Plentiful",
+      "+30"
+     ],
+     [
+      "Abundant",
+      "+50"
+     ],
+     [
+      "Ubiquitous",
+      "+70"
+     ]
+    ]
+   ]
+  ],
+  "notes": []
+ },
+ "dh1-ascension 1-6": {
+  "page": 16,
+  "title": "Duration Modifiers",
+  "parts": [
+   [
+    "",
+    [
+     "Duration",
+     "Modifier"
+    ],
+    [
+     [
+      "A single mission (1–2 sessions)",
+      "+20"
+     ],
+     [
+      "An entire adventure",
+      "+0"
+     ],
+     [
+      "Permanently",
+      "–20"
+     ]
+    ]
+   ]
+  ],
+  "notes": []
+ },
+ "dh1-ascension 1-7": {
+  "page": 16,
+  "title": "Number Modifiers",
+  "parts": [
+   [
+    "",
+    [
+     "Numbers",
+     "Modifiers"
+    ],
+    [
+     [
+      "A single person",
+      "+0"
+     ],
+     [
+      "A squad (2–5)",
+      "–10"
+     ],
+     [
+      "A platoon (10–30)",
+      "–20"
+     ],
+     [
+      "A company (50–100)",
+      "–30"
+     ]
+    ]
+   ]
+  ],
+  "notes": []
+ },
+ "dh1-ascension 1-8": {
+  "page": 17,
+  "title": "Availability Modifiers Based on Services Provided",
+  "parts": [
+   [
+    "",
+    [
+     "Availability",
+     "Example Services"
+    ],
+    [
+     [
+      "Plentiful",
+      "Underhiver informants"
+     ],
+     [
+      "Average",
+      "Low level Adepts in the Administratum, Ministorum Servants"
+     ],
+     [
+      "Scarce",
+      "Full Ecclesiarchy Clerics, Adeptus Arbites Arbitrators, transport aboard commercial transport vessels"
+     ],
+     [
+      "Rare",
+      "Military Forces from the Imperial Guard or Navy, Senior Adepts of the Administratum, transport aboard (or use of ) Rogue Trader or Chartist Vessels"
+     ],
+     [
+      "Very Rare",
+      "Tech-Priest Magos, Arbites Judges, Imperial Guard Storm Troopers, transport aboard (or use of ) Naval frigates"
+     ],
+     [
+      "Extremely Rare",
+      "Adepta Sororitas Battle Sisters"
+     ],
+     [
+      "Near Unique",
+      "Transport aboard (or use of ) a Naval ship of cruiser size or larger"
+     ],
+     [
+      "Unique",
+      "Adeptus Astartes Space Marines"
+     ]
+    ]
+   ]
+  ],
+  "notes": []
+ },
+ "dh1-ascension 4-2": {
+  "page": 106,
+  "title": "Paragon Talents",
+  "parts": [
+   [
+    "",
+    [
+     "Paragon Talent",
+     "Prerequisites",
+     "Replaces"
+    ],
+    [
+     [
+      "Basic Weapons Expertise",
+      "—",
+      "Basic Weapon Training (Bolt, Flame, Las, Launcher, Melta, Plasma, Primitive, SP)"
+     ],
+     [
+      "Berserker",
+      "WS 50, S 40",
+      "Battle Rage, Berserk Charge, Frenzy, Furious Assault"
+     ],
+     [
+      "Blade Dancer",
+      "Ag 40, Acrobatics skill, WS 40, Melee Weapon Training (any)",
+      "Assassin’s Strike, Blade Master, Combat Master, Counter Attack, Wall of Steel"
+     ],
+     [
+      "Call of Iron",
+      "Mechanicus Implants",
+      "Ferric Lure, Ferric Summons"
+     ],
+     [
+      "Conditioned Intellect",
+      "Int 40",
+      "Foresight, Total Recall"
+     ],
+     [
+      "Death Blow",
+      "WS 50, S 40",
+      "Crippling Strike, Crushing Blow, Precise Blow, Sure Strike"
+     ],
+     [
+      "Electro Illumination",
+      "Mechanicus Implants (Electoo Inductor/Potentia Coil)",
+      "Energy Cache, Luminen Blast, Luminen Charge, Luminen Shock"
+     ],
+     [
+      "Exemplar of Metal",
+      "Mechanicus Implants",
+      "Enhanced Bionic Frame, Machinator Array, Mechadendrite Use (Gun, Manipulator, Medicae, Optical, Utility), The Flesh is Weak"
+     ],
+     [
+      "Gravic Levitation",
+      "Mechanicus Implants",
+      "Maglev Grace, Maglev Transcendence"
+     ],
+     [
+      "Gunfighter Saint",
+      "BS 40, Ag 40, Pistol Weapon Training (any)",
+      "Ambidextrous, Two-Weapon Wielder (Ballistic), Dual Shot, Independent Targeting, Gunslinger"
+     ],
+     [
+      "Heavy Weapons Expertise",
+      "—",
+      "Heavy Weapons Training (Bolt, Flame, Las, Launcher, Melta, Plasma, Primitive, SP)"
+     ],
+     [
+      "Heroic Leadership",
+      "Fel 30, WP 30, Command",
+      "Air of Authority, Iron Discipline, Into the Jaws of Hell, Master Orator"
+     ],
+     [
+      "Heightened Reactions",
+      "Ag 40, Per 40",
+      "Quick Draw, Paranoia, Rapid Reaction, Rapid Reload, Leap Up, Light Sleeper, Lightning Reflexes"
+     ],
+     [
+      "Indomitable Fortitude",
+      "T 40, WP 40",
+      "Die Hard, Hardy, Iron Jaw, Resistance (Cold, Heat, Poisons), True Grit"
+     ],
+     [
+      "Machine Spirit Empathy",
+      "Int 30, Fel 30, Mechanicus Implants",
+      "Binary Chatter, Electro Graft Use, Gun Blessing, Technical Knock"
+     ],
+     [
+      "Melee Weapon Expertise",
+      "—",
+      "Melee Weapon Training (Primitive, Chain, Shock, Power)"
+     ],
+     [
+      "Mental Aegis",
+      "WP 50",
+      "Mental Fortress, Resistance (Psychics), Strong Minded"
+     ],
+     [
+      "Peerless Marksman",
+      "BS 40",
+      "Crack Shot, Deadeye Shot, Marksman, Mighty Shot, Sharpshooter"
+     ],
+     [
+      "Pistol Expertise",
+      "—",
+      "Pistol Training (Bolt, Flame, Las, Launcher, Melta, Plasma, Primitive, SP)"
+     ],
+     [
+      "Purity of the Machine",
+      "Mechanicus Implants",
+      "Autosanguine, Chem Geld, Orthoproxy, Prosanguine, Rite of Pure Thought"
+     ],
+     [
+      "Storm of Blows",
+      "WS 35, Ag 40",
+      "Ambidextrous, Dual Strike, Lightening Attack, Swift Attack, Two-Weapon Wielder (Melee)"
+     ],
+     [
+      "Soul of Stone",
+      "WP 40",
+      "Armour of Contempt, Fearless, Insanely Faithful, Jaded, Resistance (Fear), Unshakeable Faith"
+     ],
+     [
+      "Thrown Weapon Expertise",
+      "—",
+      "Thrown Weapon Training (Primitive, Chain, Shock, Power)"
+     ],
+     [
+      "Transcendent Hate",
+      "Fel 30",
+      "Hatred (all), Inspire Wrath, Litany of Hate"
+     ],
+     [
+      "Unarmed Ascendant Mastery",
+      "WS 45, Ag 45",
+      "Disarm, Unarmed Master, Unarmed Warrior, Takedown, Street Fighting"
+     ],
+     [
+      "Unassailable Grace",
+      "Ag 50, Dodge",
+      "Deflect Shot, Hard Target, Step Aside"
+     ],
+     [
+      "Voice of the Omnissiah",
+      "Mechanicus Implants",
+      "Disturbing Voice, Feedback Screech, Mimic, Rite of Awe, Rite of Fear"
+     ]
+    ]
+   ]
+  ],
+  "notes": []
+ },
+ "dh1-ascension 4-3": {
+  "page": 112,
+  "title": "Organisations and Factions",
+  "parts": [
+   [
+    "",
+    [
+     "Organisation",
+     "Description"
+    ],
+    [
+     [
+      "Administratum",
+      "The vast bureaucracy of the Imperium that administers the domains of the God-Emperor of mankind."
+     ],
+     [
+      "Adeptus Arbites",
+      "The keepers of Imperial law and enforcers of loyalty to the Golden Throne."
+     ],
+     [
+      "Adeptus Astartes",
+      "The genetically enhanced, power armour clad angels of death, specific to a single Chapter."
+     ],
+     [
+      "Adeptus Mechanicus",
+      "The Tech Priests who are the preservers of technology and fabricators of machines, specific to a single Forge World"
+     ],
+     [
+      "Adepta Sororitas",
+      "The female holy orders who include the Sisters of Battle, specific to a single Convent"
+     ],
+     [
+      "Adeptus Titanicus",
+      "The Titan Legions whose vast war machines shake planets when they walk, specific to a single Legio."
+     ],
+     [
+      "Astropaths",
+      "The telepaths who are soul bound to the Emperor and who unite the Imperium through their telepathic communications"
+     ],
+     [
+      "Chartist Captains",
+      "The masters of space craft who voyage within the bounds of the Imperium"
+     ],
+     [
+      "Cult (specific)",
+      "One of numerous cults of the Imperial creed, heretical faith or Chaos worship."
+     ],
+     [
+      "Ecclesiarchy",
+      "The keepers of faith in the Emperor’s divinity"
+     ],
+     [
+      "Enforcers",
+      "The keepers of local laws imposed by the decree of planetary, sub-sector or sector governors, specific to a single planet, sub-sector, or sector"
+     ],
+     [
+      "Government",
+      "The ordained means of government within a particular part of the Imperium, specific to a single planet, sub-sector, or sector"
+     ],
+     [
+      "Imperial Guard",
+      "The Imperium’s vast armies of men and women"
+     ],
+     [
+      "Imperial Navy",
+      "The forces of warships that defend the worlds of the Imperium, carry its troops to battlefronts and persecute its wars in the darkness between stars, specific to a single Battlefleet"
+     ],
+     [
+      "Inquisition",
+      "The secretive protectors of the Emperor’s dominion, specific to a single Ordo or faction."
+     ],
+     [
+      "Navigators",
+      "The mutants whose abilities allow starships to pass through the warp and so travel between distant stars, specific to a single house (i.e., Modar, Reshar, Rey’a’Nor, Banetek, Gazmati, and Term’L)."
+     ],
+     [
+      "Officio Assassinorum",
+      "The secret bringers of death, specific to a single Temple (i.e., Callidus, Culexis, Eversor, or Vindicare)"
+     ],
+     [
+      "PDF",
+      "The military forces raised on planets to defend against invaders, specific to a single planet or system"
+     ],
+     [
+      "Recidivist Organisation (specific)",
+      "One of the many criminal organisations that exist in the shadow filled corners of the Imperium"
+     ],
+     [
+      "Rogue Trader",
+      "One who possesses a charter granting them the right to voyage beyond the borders of the Imperium with power unbound, specific to a single Rogue Trader dynasty"
+     ],
+     [
+      "Schola Progenium",
+      "The schools that teach orphans of Imperial officials who have given their lives in the service of the Emperor."
+     ],
+     [
+      "Scholastica Psykana",
+      "The organisation that trains and sanctions Imperial Psykers."
+     ]
+    ]
+   ]
+  ],
+  "notes": []
+ },
+ "dh1-ascension 4-4": {
+  "page": 113,
+  "title": "Social Groups",
+  "parts": [
+   [
+    "",
+    [
+     "Organisation",
+     "Description"
+    ],
+    [
+     [
+      "Academics",
+      "The savants, archivists and sages who lurk in libraries and data vaults across the Imperium"
+     ],
+     [
+      "Death Worlders",
+      "Those born and raised on worlds whose environments are hostile to life and on which human settlement is a miracle"
+     ],
+     [
+      "Feral Worlders",
+      "Those from worlds who have regressed to primitive savagery"
+     ],
+     [
+      "Hivers",
+      "Those born in one a teaming urban hives"
+     ],
+     [
+      "Middle Class",
+      "Those who have a profession rather than a duty of labour or a craft; medicae, copyists, traders, technicians and adepts might be considered typical of this social group"
+     ],
+     [
+      "Military",
+      "Those whose craft is the waging of war"
+     ],
+     [
+      "Nobility",
+      "The high born elite of the Imperium"
+     ],
+     [
+      "Pilgrims",
+      "Those who voyage between the stars at the calling of the faith"
+     ],
+     [
+      "Planet (specific)",
+      "Those who were born and raised on a specific planet, or who have dwelt on that planet for a significant time"
+     ],
+     [
+      "Underworld",
+      "Those who are part of, or are associated with, criminals and recidivists"
+     ],
+     [
+      "Void Born",
+      "Those who were born not on a planet but in the void on a starship or space station"
+     ],
+     [
+      "Workers",
+      "Those who in their uncountable numbers toil at industry, agriculture or another manual trade"
+     ]
+    ]
+   ]
+  ],
+  "notes": []
+ },
+ "dh1-ascension 4-5": {
+  "page": 115,
+  "title": "Talents of Reputation and Power",
+  "parts": [
+   [
+    "",
+    [
+     "Talent Name",
+     "Careers That May Select The Talent"
+    ],
+    [
+     [
+      "Acolyte Network",
+      "Inquisitor"
+     ],
+     [
+      "Ally of the Departmento Munitorum",
+      "Hierophant, Magos, Primaris Psyker, Sage"
+     ],
+     [
+      "Conciliator",
+      "Hierophant, Inquisitor, Judge, Magos"
+     ],
+     [
+      "Committed Xanthite†",
+      "Inquisitor"
+     ],
+     [
+      "Crimelord",
+      "Desperado or Death Cult Assassin"
+     ],
+     [
+      "Denouncer",
+      "Inquisitor"
+     ],
+     [
+      "Hidden Cultist",
+      "Death Cultist, Desperado, Hierophant, Inquisitor, Interrogator, Primaris Psyker"
+     ],
+     [
+      "Lord of Domains",
+      "Hierophant, Inquisitor, Interrogator, Sage, Primaris Pysker"
+     ],
+     [
+      "Member of the Tyrantine Cabal†",
+      "All"
+     ],
+     [
+      "Oath Bonded to the Angels of Death",
+      "Inquisitor, Magos"
+     ],
+     [
+      "Outspoken Monodominant†",
+      "Inquisitor, Judge"
+     ],
+     [
+      "Pious Observation",
+      "Hierophant, Inquisitor, Interrogator, Judge, Primaris Psyker, Sage"
+     ],
+     [
+      "Renowned Warrior",
+      "Inquisitor, Interrogator, Storm Trooper"
+     ],
+     [
+      "Revolutionary†",
+      "Hierophant, Inquisitor, Interrogator, Judge, Magos, Sage, Primaris Pysker"
+     ],
+     [
+      "Shadow Lord",
+      "Desperado, Inquisitor, Judge, Sage"
+     ],
+     [
+      "Sleeper Agent",
+      "Desperado, Inquisitor, Interrogator, Primaris Psyker"
+     ],
+     [
+      "The Ear of the Lord Sector",
+      "Hierophant, Inquisitor, Judge, Sage"
+     ],
+     [
+      "Voice of the Masses",
+      "Hierophant, Desperado"
+     ],
+     [
+      "Warmonger",
+      "Hierophant, Inquisitor, Judge, Magos"
+     ],
+     [
+      "Watched From On High",
+      "All"
+     ],
+     [
+      "Wide Correspondence",
+      "Hierophant, Inquisitor, Judge, Sage"
+     ],
+     [
+      "Worthy of the Calixian Elite",
+      "Death Cult Assassin, Hierophant, Inquisitor, Interrogator, Judge, Sage, Primaris Pysker"
+     ]
+    ]
+   ]
+  ],
+  "notes": [
+   "† Selecting this Talent means that the character may not possess any other choices with this designator."
+  ]
+ },
+ "dh1-ascension 4-6": {
+  "page": 117,
+  "title": "Domain Guidelines",
+  "parts": [
+   [
+    "",
+    [
+     "Domain Type",
+     "Influence",
+     "Properties"
+    ],
+    [
+     [
+      "Secret Sanctuary",
+      "3",
+      "Small building or living quarters that is secret from all outside the cadre"
+     ],
+     [
+      "Isolated Retreat",
+      "5",
+      "Medium sized building such as a lodge or tower in an isolated location"
+     ],
+     [
+      "Fortified Manse",
+      "10",
+      "A large building with several wings, extensive security, guards, library, dungeon, and other facilities"
+     ],
+     [
+      "Grand Estate",
+      "15",
+      "A vast area of land, or volume of hive, enclosed and guarded; several separate buildings exist within it, the primary manse is vast and houses luxurious living quarters"
+     ]
+    ]
+   ]
+  ],
+  "notes": []
+ },
+ "dh1-ascension 4-8": {
+  "page": 122,
+  "title": "Memory Purging Modifiers and Required Time",
+  "parts": [
+   [
+    "",
+    [
+     "Size of memory",
+     "Modifier",
+     "Time Required"
+    ],
+    [
+     [
+      "An instant",
+      "+30",
+      "5 minutes"
+     ],
+     [
+      "A few seconds",
+      "+20",
+      "10 minutes"
+     ],
+     [
+      "A few minutes",
+      "+10",
+      "15 minutes"
+     ],
+     [
+      "An hour",
+      "+0",
+      "Half an hour"
+     ],
+     [
+      "A day",
+      "–10",
+      "One hour"
+     ],
+     [
+      "A year",
+      "–20",
+      "A day"
+     ],
+     [
+      "Several Years",
+      "–30",
+      "A day per year of memory"
+     ]
+    ]
+   ]
+  ],
+  "notes": []
+ },
+ "dh1-the-inquisitor-s-handbook 5-4": {
+  "page": 160,
+  "title": "Finding A Ship",
+  "parts": [
+   [
+    "",
+    [
+     "Ship Type",
+     "Cost†",
+     "Availability"
+    ],
+    [
+     [
+      "Tramp Freighter",
+      "2,000",
+      "Average"
+     ],
+     [
+      "Void Jumper",
+      "2,800",
+      "Scarce"
+     ],
+     [
+      "Passenger Ship",
+      "2,200",
+      "Scarce"
+     ],
+     [
+      "Orbital Shuttle",
+      "350",
+      "Average"
+     ],
+     [
+      "Pilgrim Ship",
+      "850",
+      "Rare"
+     ],
+     [
+      "Bulk Transport",
+      "7,500",
+      "Very Rare"
+     ],
+     [
+      "System Ship",
+      "2,500",
+      "Average"
+     ]
+    ]
+   ]
+  ],
+  "notes": [
+   "† Cost per person per passage."
+  ]
+ },
+ "dh1-the-inquisitor-s-handbook 5-5": {
+  "page": 160,
+  "title": "Passage In Space",
+  "parts": [
+   [
+    "Berthing",
+    [
+     "Type",
+     "Cost",
+     "Availability"
+    ],
+    [
+     [
+      "Low Grade (unpowered decks, cargo holds, bilge berths)",
+      "5",
+      "Plentiful"
+     ],
+     [
+      "Mid Grade (basic quarters, passenger cabins, small staterooms)",
+      "20",
+      "Common"
+     ],
+     [
+      "High Grade (gilded villas, noble born suites, starlane lodges)",
+      "100",
+      "Scarce"
+     ]
+    ]
+   ],
+   [
+    "Shipboard Meals",
+    [
+     "Type",
+     "Cost",
+     "Availability"
+    ],
+    [
+     [
+      "Low Grade (fungus bread, condensation water, void sweat)",
+      "1",
+      "Plentiful"
+     ],
+     [
+      "Mid Grade (vatmeal cakes, Grox hash, Josian ale)",
+      "5",
+      "Common"
+     ],
+     [
+      "High Grade (fresh fruit, jellied Grox tongue, amasec)",
+      "40",
+      "Scarce"
+     ]
+    ]
+   ]
+  ],
+  "notes": []
+ },
+ "dh1-the-inquisitor-s-handbook 9-1": {
+  "page": 221,
+  "title": "Pricing Contacts",
+  "parts": [
+   [
+    "",
+    [
+     "Contact…",
+     "xp Cost"
+    ],
+    [
+     [
+      "…is an individual",
+      "10"
+     ],
+     [
+      "…is a group",
+      "50"
+     ],
+     [
+      "…is an Adeptus",
+      "200*"
+     ],
+     [
+      "…has military connections",
+      "50"
+     ],
+     [
+      "…has special powers",
+      "200"
+     ],
+     [
+      "…has a Skill",
+      "10/Skill"
+     ],
+     [
+      "…is an expert at a Skill",
+      "20/Skill"
+     ],
+     [
+      "…has a Skill Group",
+      "50/Skill Group"
+     ],
+     [
+      "…is an expert in a Skill Group",
+      "50/Skill Group"
+     ],
+     [
+      "…has a Talent",
+      "50/Talent"
+     ],
+     [
+      "…is able to reduce an item’s Availability",
+      "10 per level"
+     ],
+     [
+      "…is able to reduce an item’s price",
+      "20 per 10%"
+     ],
+     [
+      "…is able to reduce all Availability",
+      "50 per degree"
+     ],
+     [
+      "…is able to reduce all prices",
+      "100 per 10%"
+     ],
+     [
+      "…is able to offer Favours",
+      "200"
+     ],
+     [
+      "…is Trusted",
+      "100"
+     ],
+     [
+      "…is Common",
+      "0"
+     ],
+     [
+      "…is Dubious",
+      "–50"
+     ],
+     [
+      "…is Dangerous",
+      "–100"
+     ]
+    ]
+   ]
+  ],
+  "notes": [
+   "*PC must have related Peer talent."
+  ]
+ },
+ "dh1-the-radical-s-handbook 4-1": {
+  "page": 134,
+  "title": "Successful Resource Tests",
+  "parts": [
+   [
+    "",
+    [
+     "Result in Degrees of Success",
+     "Resource Available In"
+    ],
+    [
+     [
+      "Success",
+      "2d10 Days"
+     ],
+     [
+      "1",
+      "2d10 x 12 Hours"
+     ],
+     [
+      "2",
+      "2d10 x 6 Hours"
+     ],
+     [
+      "3",
+      "2d10 Hours"
+     ],
+     [
+      "4",
+      "2d10 x 10 Minutes"
+     ],
+     [
+      "5+",
+      "2d10 Minutes"
+     ]
+    ]
+   ]
+  ],
+  "notes": []
+ },
+ "dh1-the-radical-s-handbook 4-2": {
+  "page": 134,
+  "title": "Resource Test Failures",
+  "parts": [
+   [
+    "",
+    [
+     "Result in Degrees of Failure",
+     "Effect"
+    ],
+    [
+     [
+      "Failure",
+      "No have access to this Resource"
+     ],
+     [
+      "1",
+      "Cannot make another Resource Test for 2d10 hours"
+     ],
+     [
+      "2",
+      "No other Resource Tests for 2d10 x 6 hours"
+     ],
+     [
+      "3",
+      "May not search for other Resources for 2d10 x 12 hours and have attracted Individual Attention*"
+     ],
+     [
+      "4",
+      "Additional Resource Tests are impossible for 2d10 days and have earned Group Attention*"
+     ],
+     [
+      "5+",
+      "No Resource Tests for 2d10 days and have gained Organization Attention*"
+     ]
+    ]
+   ]
+  ],
+  "notes": [
+   "* See Below"
+  ]
+ },
+ "dh1-the-radical-s-handbook psy-engine": {
+  "page": 190,
+  "title": "Using the Psy-Engine",
+  "parts": [
+   [
+    "",
+    [
+     "Roll",
+     "Effect"
+    ],
+    [
+     [
+      "01–03",
+      "The psy-engine ruptures under the strain and the tortured brains within expire in a psychic death scream. Roll three times on the Psychic Phenomena table.†"
+     ],
+     [
+      "04–06",
+      "One of the encased psykers dies in agony, its protective null-wards burned out. Reduce the damage of future effects by 1d10. If this occurs for a second time, the psy-engine can no longer be used. Roll on the Psychic Phenomena table.†"
+     ],
+     [
+      "07–09",
+      "The director wand fails: every living being and machine within 10 meters of the psy-engine is engulfed in witch-fire and suffers 2d10+5 Energy damage. Roll on the Psychic Phenomena table.†"
+     ],
+     [
+      "10–15",
+      "The null-wards and goad-implants flicker in their operation, and the psy-engine fails to operate. Roll on the Psychic Phenomena table.†"
+     ],
+     [
+      "16–20",
+      "The insane psykers attack the machinery that torments them, but are restrained by the null-wards. The psy-engine fails to operate."
+     ],
+     [
+      "21–30",
+      "One target suffers 3d10+10 Energy damage as warp-lightning arcs from the director wand. Roll on the Psychic Phenomena table.†"
+     ],
+     [
+      "31–40",
+      "Everything in a 10 meter sphere about the target in engulfed in witch-fire and suffers 2d10+5 Energy damage. Roll on the Psychic Phenomena table.†"
+     ],
+     [
+      "41–70",
+      "One target suffers 3d10+10 Energy damage as warp-lightning arcs from the director wand."
+     ],
+     [
+      "71+",
+      "Everything in a 10 meter sphere about the target in engulfed in witch-fire and suffers 2d10+5 Energy damage."
+     ]
+    ]
+   ]
+  ],
+  "notes": [
+   "† The results of a roll on the Psychic Phenomena table are applied to the person closest to the psy-engine—usually the menial set to carry it—rather than the psyker brains inside. Their suffering is not so easily ended."
+  ]
+ },
+ "dh1-daemon-hunter 3-7": {
+  "page": 79,
+  "title": "Anointed Weapon Appearance",
+  "parts": [
+   [
+    "",
+    [
+     "Roll",
+     "Result"
+    ],
+    [
+     [
+      "01–20",
+      "This weapon radiates purity, and is without a dent, scratch, or speck of rust visible anywhere on its surface. Clean lines and bright polish give it an aura of utter incorruptibility. It gains the Proven (4) Quality against daemons of filth, disease and degradation."
+     ],
+     [
+      "21–40",
+      "This weapon is designed to end matters quickly, with a minimum of bloodshed. Surgical, precise, and cold, it has a reputiation with beasts of carnage and bloodshed. Attacks made with it cannot be dodged or parried by daemons borne of blood and battle."
+     ],
+     [
+      "41–60",
+      "Simple, functional, blunt, and far from pretty, the mere sight of this weapon is anathema to daemons who venerate beauty above all things. It gains the Unstable Quality against daemons of twisted beauty and debauched pleasure."
+     ],
+     [
+      "61–80",
+      "It is said that all things must change, but this weapon seems to contradict that assertion. It seems somehow more solid, more real than other weapons—as though its fundamental nature is truly un-bendable. It gains the Toxic Quality against daemons of flux and transformation."
+     ],
+     [
+      "81–00",
+      "Ornate and gilded, this weapon is affixed with charms, sigils, and purity seals warding against all manner of evil. The bearer may reroll one failed attack with the weapon each round when attacking any daemon."
+     ]
+    ]
+   ]
+  ],
+  "notes": []
+ },
+ "dh1-daemon-hunter 3-8": {
+  "page": 79,
+  "title": "Anointed Weapon Power of Faith",
+  "parts": [
+   [
+    "",
+    [
+     "Roll",
+     "Result"
+    ],
+    [
+     [
+      "01–20",
+      "Righteous: This weapon shines righteousness even in the darkest of places. The weapon automatically passes any Tests to confirm Righteous Fury."
+     ],
+     [
+      "21–40",
+      "Unyielding: Pure and clean as springwater, this weapon is anathema to daemonkind and they cannot look upon it. Daemons suffer a -20 penalty to Dodge or Parry attacks from this weapon."
+     ],
+     [
+      "41–60",
+      "Tearing: This weapon shreds and mars a daemon’s psychic essence as it strikes home. The weapon gains the Tearing Quality against daemons."
+     ],
+     [
+      "61–80",
+      "Sacred Shield: This weapon grants a +15 bonus to Parry Tests against daemons and Warp-creatures. Reroll this result if the base weapon is Unwieldy."
+     ],
+     [
+      "81–90",
+      "Aetherblade: This weapon ignores the physical armour of daemons entirely, slicing through such Warp- conjured material with ease."
+     ],
+     [
+      "91–00",
+      "Holy Flame: Daemons struck by this weapon burst into crackling, white-hot flames. Successful hits do an additional 1d5 Energy damage that ignores armour and Toughness."
+     ]
+    ]
+   ]
+  ],
+  "notes": []
+ },
+ "dh1-game-master-s-kit 2-6": {
+  "page": 32,
+  "title": "Calixian Poisons",
+  "parts": [
+   [
+    "",
+    [
+     "Name",
+     "Cost†",
+     "Availability"
+    ],
+    [
+     [
+      "Black Janix Venom",
+      "800",
+      "Rare"
+     ],
+     [
+      "Morphia-V",
+      "550",
+      "Scarce"
+     ],
+     [
+      "Dusk Lotus",
+      "1,000",
+      "Rare"
+     ],
+     [
+      "Tox-Jack",
+      "10",
+      "Abundant"
+     ],
+     [
+      "Sump Vine Sap",
+      "50",
+      "Common"
+     ],
+     [
+      "Ars Imperialis Mortua",
+      "5,000",
+      "Very Rare"
+     ],
+     [
+      "Powdered Maidensfoil",
+      "200",
+      "Average"
+     ],
+     [
+      "Tyche’s Kiss",
+      "450",
+      "Rare"
+     ],
+     [
+      "Ash Slug Secretion",
+      "55",
+      "Average"
+     ]
+    ]
+   ]
+  ],
+  "notes": [
+   "† Cost indicates one dose."
+  ]
+ },
+ "dh1-book-of-judgement 4-1": {
+  "page": 83,
+  "title": "Investigation Introductions",
+  "parts": [
+   [
+    "",
+    [
+     "Roll",
+     "Evidence"
+    ],
+    [
+     [
+      "1–15",
+      "Heresy in Progress"
+     ],
+     [
+      "16–30",
+      "Inquisitorial Mandate"
+     ],
+     [
+      "31–45",
+      "Missing Inquisitor"
+     ],
+     [
+      "46–60",
+      "Incoming Apocalypse"
+     ],
+     [
+      "61–75",
+      "I’ve Got a Bad Feeling About This"
+     ],
+     [
+      "76–90",
+      "Lost in Translation"
+     ],
+     [
+      "91–00",
+      "A Concerned Citizen"
+     ]
+    ]
+   ]
+  ],
+  "notes": []
+ },
+ "dh1-book-of-judgement 4-2": {
+  "page": 85,
+  "title": "Investigation Antagonist",
+  "parts": [
+   [
+    "",
+    [
+     "Roll",
+     "Primary Antagonist"
+    ],
+    [
+     [
+      "1–14",
+      "Citizen: This crime was perpetrated by someone with no previous criminal past, from a commoner to someone in the upper echelons of Imperial government."
+     ],
+     [
+      "15–29",
+      "Recidivist: This crime was committed by a career criminal."
+     ],
+     [
+      "30–44",
+      "Heretic: This crime was committed by a rogue psyker or cultist."
+     ],
+     [
+      "45–69",
+      "Xenos: This crime was either committed by something alien, or by someone controlled by a xenos or in league with one."
+     ],
+     [
+      "70–84",
+      "Daemon: This crime was committed by a daemon, or someone acting under the direction of one."
+     ],
+     [
+      "85–95",
+      "Conspiracy: This crime was committed by a whole host of recidivists, heretics, xenos-cultists, or daemon-worshippers working together."
+     ],
+     [
+      "96–00",
+      "Inquisition: This crime was perpetrated by a member of the Inquisition, either as part of a greater Inquisitorial mission or as a heretical act by a rogue agent."
+     ]
+    ]
+   ]
+  ],
+  "notes": []
+ },
+ "dh1-book-of-judgement 4-3": {
+  "page": 85,
+  "title": "Mysteries",
+  "parts": [
+   [
+    "",
+    [
+     "Roll",
+     "Type of Mystery"
+    ],
+    [
+     [
+      "01–14",
+      "High Profile Murder"
+     ],
+     [
+      "15–19",
+      "Missing Witness"
+     ],
+     [
+      "20–34",
+      "Missing Item"
+     ],
+     [
+      "35–49",
+      "Heresy"
+     ],
+     [
+      "50–64",
+      "Infiltration"
+     ],
+     [
+      "65–79",
+      "Sabotage"
+     ],
+     [
+      "80–90",
+      "Mayhem"
+     ],
+     [
+      "91–00",
+      "Something Even Stranger"
+     ]
+    ]
+   ]
+  ],
+  "notes": []
+ },
+ "dh1-book-of-judgement 4-4": {
+  "page": 86,
+  "title": "Investigation Settings",
+  "parts": [
+   [
+    "",
+    [
+     "Roll",
+     "Setting"
+    ],
+    [
+     [
+      "1–20",
+      "Hive World"
+     ],
+     [
+      "21–28",
+      "Agri-World"
+     ],
+     [
+      "29–36",
+      "Forge World"
+     ],
+     [
+      "37–44",
+      "Developing World"
+     ],
+     [
+      "45–52",
+      "Feudal World"
+     ],
+     [
+      "53–60",
+      "Feral World"
+     ],
+     [
+      "61–68",
+      "Shrine World"
+     ],
+     [
+      "69–76",
+      "Quarantined World"
+     ],
+     [
+      "77–84",
+      "War Zone"
+     ],
+     [
+      "85–98",
+      "Space (Ship, Station, or Space Hulk)"
+     ],
+     [
+      "99–00",
+      "Other (Xenos Planet, Daemon World, etc.)"
+     ]
+    ]
+   ]
+  ],
+  "notes": []
+ },
+ "dh1-book-of-judgement 4-5": {
+  "page": 86,
+  "title": "Environmental Factors",
+  "parts": [
+   [
+    "",
+    [
+     "Roll",
+     "Scene",
+     "Mod",
+     "Examples"
+    ],
+    [
+     [
+      "1–25",
+      "Pristine",
+      "+10",
+      "Administratum Vault"
+     ],
+     [
+      "26–50",
+      "Clean",
+      "+0",
+      "Hab-Units"
+     ],
+     [
+      "51–75",
+      "Cluttered",
+      "–10",
+      "Hive City Streets"
+     ],
+     [
+      "76–00",
+      "Total Mess",
+      "–20",
+      "Under Hive"
+     ]
+    ]
+   ]
+  ],
+  "notes": []
+ },
+ "dh1-book-of-judgement 4-6": {
+  "page": 86,
+  "title": "Perpetrator's Skill",
+  "parts": [
+   [
+    "",
+    [
+     "Roll",
+     "Scene",
+     "Mod",
+     "Examples"
+    ],
+    [
+     [
+      "1–25",
+      "Careless",
+      "+10",
+      "A crime of passion, Khorne Daemon"
+     ],
+     [
+      "26–50",
+      "Careful",
+      "+0",
+      "Professional Scum, a paranoid Acolyte"
+     ],
+     [
+      "51–75",
+      "Expert",
+      "–10",
+      "Trained Assassin, Rogue Arbitrator"
+     ],
+     [
+      "76–00",
+      "Highly Trained",
+      "–20",
+      "Officio Assassinorum Agent, Eldar Ranger"
+     ]
+    ]
+   ]
+  ],
+  "notes": []
+ },
+ "dh1-book-of-judgement 4-7": {
+  "page": 88,
+  "title": "Investigation Clues",
+  "parts": [
+   [
+    "",
+    [
+     "Roll",
+     "Linked Skill",
+     "Example Clues"
+    ],
+    [
+     [
+      "1–2",
+      "Chem-Use",
+      "A body whose face and hands are covered with a strange, crystalline residue."
+     ],
+     [
+      "3–4",
+      "Evaluate",
+      "A recently auctioned piece of xenos art or a prized, one-of-a-kind archeotech pistol known to belong to a local Imperial Guard captain."
+     ],
+     [
+      "5–6",
+      "Inquiry",
+      "An informant’s tip that a local hive-gang has come into possession of rare tech. Rumours that the local noble’s debauched parties are actually a front for a cult."
+     ],
+     [
+      "7–8",
+      "Interrogation",
+      "A mostly alive mutant caught in an attack on Arbitrator headquarters. A stubborn, heresy-spouting recidivist who spits on and mocks the Acolytes at every opportunity."
+     ],
+     [
+      "9–10",
+      "Logic",
+      "A long list of vox-transmission records that needs to be sifted through for patterns."
+     ],
+     [
+      "11–12",
+      "Common Lore: Adeptus Arbites",
+      "A torn-in-half grapplehawk. The personalized micro-bead of a local ranking Arbitrator."
+     ],
+     [
+      "13–14",
+      "Common Lore: Machine Cult",
+      "An uninstalled mechadendrite. A specific cog-symbol from a nearby forge world."
+     ],
+     [
+      "15–16",
+      "Common Lore: Administratum",
+      "A data-slate filled with local Departmento Munitorum records."
+     ],
+     [
+      "17–18",
+      "Common Lore: Ecclesiarchy",
+      "A pattern of chainsword used exclusively by the local Frateris Militia. A bejewelled Ministorum symbol known to be the artefact of office of a bishop from a nearby sector."
+     ],
+     [
+      "19–20",
+      "Common Lore: Imperial Creed",
+      "A vial filled with pungent oil popular in local blessings."
+     ],
+     [
+      "21–22",
+      "Common Lore: Imperial Guard",
+      "An Imperial guard uniform, ripped mostly to shreds, whose colours can be placed but whose rank insignia is missing. An old lasgun with some sort of regimental motto scrawled on the side."
+     ],
+     [
+      "23–24",
+      "Common Lore: Imperium",
+      "A Ghostfire flower, whose pollen is recognizable as the main export of Iaocanthos. Lavish furs sewn in a style that is currently popular in Hive Tarsus of Scintilla."
+     ],
+     [
+      "25–26",
+      "Common Lore: Tech",
+      "Recognizing the broken pieces of tech on the floor as the inner workings of a particular pattern of vox. Figuring out that a jammed bolt weapon at the scene of the crime stopped working due to improper litanies."
+     ],
+     [
+      "27–28",
+      "Common Lore: Underworld",
+      "Recognizing a ringed gauntlet as the calling card of a particular feudal world crime family. Figuring out that the scene of the crime is located on the turf border of two opposing hive gangs."
+     ],
+     [
+      "29–30",
+      "Common Lore: War",
+      "Recognizing to which Imperial Guard regiment a medal found at the scene belongs. Figuring out that the phrase “Remember Acrasius!” scrawled in blood on the wall refers to a famous battle."
+     ],
+     [
+      "31–32",
+      "Scholastic Lore: Archaic",
+      "Being able to correctly place a book as being popular during the Age of Apostasy."
+     ],
+     [
+      "33–34",
+      "Scholastic Lore: Astromancy",
+      "Figuring out what is likely on the missing portion of a void chart that has been ripped in half."
+     ],
+     [
+      "35–36",
+      "Scholastic Lore: Beasts",
+      "Poison covered auto-quills. A pearlescent feather."
+     ],
+     [
+      "37–38",
+      "Scholastic Lore: Bureaucracy",
+      "Two long scrolls, each with different and opposing stories of a local event, marked at the bottom with the seal of the Historical Revision Unit."
+     ],
+     [
+      "39–40",
+      "Scholastic Lore: Chymistry",
+      "A vat-barrel filled with an unknown, atrocious-smelling substance."
+     ],
+     [
+      "41–42",
+      "Scholastic Lore: Cryptology",
+      "A sphere covered in disturbing script, possibly a cipher."
+     ],
+     [
+      "43–44",
+      "Scholastic Lore: Heraldry",
+      "Half of the banner of an Imperial Guard regiment."
+     ],
+     [
+      "45–46",
+      "Scholastic Lore: Imperial Creed",
+      "Partially burnt scraps of paper that, upon further inspection, have a particular passage of the Imperial Creed on them."
+     ],
+     [
+      "47–48",
+      "Scholastic Lore: Judgement",
+      "Recognizing a brand over the left eye of a witness as a common punishment for grave robbers on this planet."
+     ],
+     [
+      "49–50",
+      "Scholastic Lore: Legend",
+      "Reports from witnesses tell of a giant, mute albino man, whose is rumoured to have haunted a huge cave-network to the north for the last few hundred years."
+     ],
+     [
+      "51–52",
+      "Scholastic Lore: Numerology",
+      "Recognizing the hidden meaning of a string of numbers being vox-transmitted from an unknown source."
+     ],
+     [
+      "53–54",
+      "Scholastic Lore: Occult",
+      "An Emperor’s Tarot deck. A mysterious symbol etched into the bodies of various murder victims."
+     ],
+     [
+      "55–56",
+      "Scholastic Lore: Philosophy",
+      "Recognizing the intonations of a heretic in custody to be quotes from a famous treatise on loyalty."
+     ],
+     [
+      "57–58",
+      "Scholastic Lore: Tactica Imperialis",
+      "Recognizing a pattern of las blasts as being regulation, making it likely that the perpetrator was trained by the Imperial Guard."
+     ],
+     [
+      "59–60",
+      "Forbidden Lore: The Black Library",
+      "A passing reference to the \"Halls of Cegorach.\""
+     ],
+     [
+      "61–62",
+      "Forbidden Lore: Cults",
+      "A pamphlet glorifying the Emperor as the \"Charnel-God of Mankind.\""
+     ],
+     [
+      "63–64",
+      "Forbidden Lore: Daemonology",
+      "An icon of one of the Ruinous Powers."
+     ],
+     [
+      "65–66",
+      "Forbidden Lore: Heresy",
+      "Texts proclaiming to expose the Machine Cult as a cabal of cannibals."
+     ],
+     [
+      "67–68",
+      "Forbidden Lore: Inquisition",
+      "The personalized seal of an Inquisitor not known to be active in the area."
+     ],
+     [
+      "69–70",
+      "Forbidden Lore: Archeotech",
+      "Being able to use the controls of an extremely ancient and beautiful holo-map of the planet, detailing numerous geographic features that have either changed or no longer exist."
+     ],
+     [
+      "71–72",
+      "Forbidden Lore: Mutants",
+      "Partially-burnt pieces of parchment with sketches of grotesquely mutated men and women, with a note proclaiming them “inheritors of the legacy.”"
+     ],
+     [
+      "73–74",
+      "Forbidden Lore: Ordo Hereticus",
+      "A Witch-hunter’s hat. A locket bearing the insignia of the Order of the Quill (one of the Orders Dialogous of the Sisters of Battle)."
+     ],
+     [
+      "75–76",
+      "Forbidden Lore: Ordo Malleus",
+      "An ancient Nemesis Force weapon that has fallen into disrepair."
+     ],
+     [
+      "77–78",
+      "Forbidden Lore: Ordo Xenos",
+      "A Space Marine shoulder-plate bearing the insignia of the Deathwatch."
+     ],
+     [
+      "79–80",
+      "Forbidden Lore: Adeptus Mechanicus",
+      "An ancient cogitator-array, stamped with the cog of the Mechanicus."
+     ],
+     [
+      "81–82",
+      "Forbidden Lore: Psykers",
+      "A listless witness, who upon further inspection appears to have had her memories psychically erased."
+     ],
+     [
+      "83–84",
+      "Forbidden Lore: Warp",
+      "A trail of psychoactive ichor. A room that has been warped and stretched."
+     ],
+     [
+      "85–86",
+      "Forbidden Lore: Xenos",
+      "A small, crystalline box. A shuriken pistol. An Ork choppa."
+     ],
+     [
+      "87–00",
+      "Combine Two or More Linked Skills",
+      "A venerable bolter pistol, papered with a rare style of purity seal and bearing the crest of a noble house etched into it (Common Lore: Imperial Creed and Scholastic Lore: Heraldry)."
+     ]
+    ]
+   ]
+  ],
+  "notes": []
+ },
+ "dh1-book-of-judgement 4-8": {
+  "page": 89,
+  "title": "Investigation Benchmarks",
+  "parts": [
+   [
+    "",
+    [
+     "Roll",
+     "Complexity",
+     "Difficulty",
+     "Example",
+     "Time"
+    ],
+    [
+     [
+      "1–10",
+      "Simple",
+      "Easy",
+      "Discovering marketplace gossip; finding out which Imperial official is in charge of a given area; establishing where the major Imperial holdings are in the area.",
+      "1 hour"
+     ],
+     [
+      "11–25",
+      "Basic",
+      "Routine",
+      "Learning of a general’s major victories; discovering the general history of an area.",
+      "6 hours"
+     ],
+     [
+      "26–40",
+      "Drudging",
+      "Ordinary",
+      "Finding a general’s service record; discovering which criminal organizations hold sway over a particular locale.",
+      "24 hours"
+     ],
+     [
+      "41–60",
+      "Taxing",
+      "Challenging",
+      "Identifying an obscure poison; finding the identity of the heads of the local criminal cartels.",
+      "72 hours"
+     ],
+     [
+      "61–75",
+      "Arduous",
+      "Difficult",
+      "Tracing the origin of a machine spirit; searching records for some trace of a redacted local legend.",
+      "14 days"
+     ],
+     [
+      "76–90",
+      "Involved",
+      "Hard",
+      "Translating an entire tome; finding the true name of a daemon; observing and cataloguing an entire criminal organization.",
+      "1 month"
+     ],
+     [
+      "91–00",
+      "Labyrinthine",
+      "Very Hard",
+      "Cataloguing a datacrypt; infiltrating a vast conspiracy and discovering the identities of its upper leadership.",
+      "1d5 years"
+     ]
+    ]
+   ]
+  ],
+  "notes": []
+ },
+ "dh1-book-of-judgement 4-9": {
+  "page": 91,
+  "title": "Complications",
+  "parts": [
+   [
+    "",
+    [
+     "Roll",
+     "Complication"
+    ],
+    [
+     [
+      "1–20",
+      "Red-Herring: It turns out that the piece of evidence the Acolytes have is unrelated to the case. They need to return to the scene of the crime and find the real piece of evidence."
+     ],
+     [
+      "21–40",
+      "Evidence Stolen: Whatever clue the Acolytes have been investigating is taken from them, either stolen while they are not looking or confiscated by some authority."
+     ],
+     [
+      "41–60",
+      "Cover Blown: The players are outed as being Inquisitorial Acolytes (or if they are operating openly, are suspected of being imposters)."
+     ],
+     [
+      "61–80",
+      "What Are You Looking At?: Agents of the antagonist, or a maybe just a group who is hostile to investigations in general, catch wind that the Acolytes have been snooping around. This can trigger a combat or make the next combat-related plot point more dangerous."
+     ],
+     [
+      "81–00",
+      "Official Interference: Someone in the chain of command is pressuring the characters to call off the investigation. They risk a potentially powerful enemy or rival if they continue."
+     ]
+    ]
+   ]
+  ],
+  "notes": []
+ },
+ "dh1-book-of-judgement 4-10": {
+  "page": 92,
+  "title": "Breaks in the Case",
+  "parts": [
+   [
+    "",
+    [
+     "Roll",
+     "Break"
+    ],
+    [
+     [
+      "1–20",
+      "Anonymous Tip: The Acolytes are given a new lead from an unknown source."
+     ],
+     [
+      "21–40",
+      "A New Witness Comes Forward: Someone has seen something important to the investigation, and has chosen now to come forward."
+     ],
+     [
+      "41–60",
+      "So I Hear You’re Looking For..: One of the antagonist’s rivals contacts the Acolytes and gives them either further evidence or a new line of investigation (this type of contact often expects something in return for his help)."
+     ],
+     [
+      "61–80",
+      "Another Crime Scene/Another Victim: There is another crime either identical or eerily similar to the one that started the investigation. This is especially effective if the Acolytes missed a vital clue the first time around."
+     ],
+     [
+      "81–00",
+      "Back in the Lab: Upon further analysis the Acolytes discover a previously unknown property of the evidence they are carrying."
+     ]
+    ]
+   ]
+  ],
+  "notes": []
+ },
+ "dh1-book-of-judgement 4-11": {
+  "page": 92,
+  "title": "Sample Plot Points",
+  "parts": [
+   [
+    "",
+    [
+     "Roll",
+     "Plot Point"
+    ],
+    [
+     [
+      "1–25",
+      "Combat: This is one of the simplest and most common plot point events. The Acolytes are attacked, and have to fight their way out of trouble."
+     ],
+     [
+      "26–50",
+      "A Gruesome Discovery: This plot point is used to highlight some evidence of the antagonist’s evil nature and/or how important it is that the Acolytes achieve their goal."
+     ],
+     [
+      "51–75",
+      "A Sudden Twist: The Acolytes discover that some detail or important belief they have about the case is wrong and have to re- examine the investigation."
+     ],
+     [
+      "76–100",
+      "The Plot Revealed: The Acolytes are given information that reveals some something vital to the storyline. The who, what, or how of the case is either hinted at or explained to them."
+     ]
+    ]
+   ]
+  ],
+  "notes": []
+ },
+ "dh1-the-radical-s-handbook 4-3": {
+  "page": 142,
+  "title": "Training Difficulty & Duration",
+  "parts": [
+   [
+    "",
+    [
+     "Difficulty",
+     "Duration",
+     "Time Interval",
+     "Examples"
+    ],
+    [
+     [
+      "Easy (+30)",
+      "1d5 Hours",
+      "1 Hour",
+      "Reinforcing natural behavior"
+     ],
+     [
+      "Routine (+20)",
+      "2d5 Hours",
+      "1 Hour",
+      "Training simple tricks"
+     ],
+     [
+      "Ordinary (+10)",
+      "1d5 Days",
+      "1 Day",
+      "Training moderate tricks or simple behaviors"
+     ],
+     [
+      "Challenging (+0)",
+      "2d5 Days",
+      "1 Day",
+      "Saddle-breaking a mount"
+     ],
+     [
+      "Difficult (–10)",
+      "1d5 Weeks",
+      "1 Week",
+      "Breaking a wild beast"
+     ],
+     [
+      "Hard (–20)",
+      "2d5 Weeks",
+      "1 Week",
+      "Providing combat training"
+     ],
+     [
+      "Very Hard (–30)",
+      "1d5 Months",
+      "1Month",
+      "Teaching very complex behaviors"
+     ]
+    ]
+   ]
+  ],
+  "notes": []
+ }
+}

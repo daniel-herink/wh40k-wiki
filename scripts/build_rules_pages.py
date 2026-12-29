@@ -54,13 +54,13 @@ SPEC = {
     "endeavours": ("Endeavours", "Endeavours, Achievement Points and Misfortunes", {RT: [(277, "Endeavours", 286, None)]}),
     "infamy": ("Infamy", "Infamy Points, obtaining items and services, hordes of followers", {BC: [(305, "Infamy", 310, None)]}),
     "logistics": ("Logistics", "Logistics Rating and Tests", {OW: [(162, "Regimental Logistics", 164, "Standard Regimental Guardsman Kit")]}),
-    "availability": ("Availability, Craftsmanship and Money", "finding goods, how long it takes, what craftsmanship costs, income and currencies", {
+    "availability": ("Availability, Craftsmanship and Money", "finding goods, how long it takes, what craftsmanship costs, income and currencies, passage on a ship", {
         DH1: [(125, "A Dark Age of Technology", 128, "Weapons")], RT: [(111, "Availability", 115, "Weapons")], BC: [(147, "Acquiring Equipment", 147, "Craftsmanship"), (148, "A Dark Age of Technology", 148, "Ranged Weapon Craftsmanship")]}),
     "weapon-profiles": ("Weapon Classes and Profiles", "what the columns of the weapon tables mean, and the rules of each weapon class", {
         DH1: [(128, "EAPONS W", 129, "Weapon Special Qualities")], RT: [(115, "Weapons", 116, "Weapon Special Qualities")], DW: [(141, "Weapons", 143, "Astartes Weapons")],
         BC: [(148, "Weapons", 149, "Weapon Special Qualities")], OW: [(169, "Weapons", 170, "Weapon Special Qualities")], DH2: [(145, "Weapons", 146, "Weapon Special Qualities")]}),
     "requisition": ("Requisition", "Requisition and Renown (DW); availability, craftsmanship, damaged items and the Requisition test (DH2)", {DW: [(139, "Requisition", 141, "Weapons")], DH2: [(141, "Availability and Influence", 144, None)]}),
-    "influence-and-subtlety": ("Influence and Subtlety", "gaining, losing and using Influence and Subtlety", {DH2: [(269, "Influence and Subtlety", 278, "Social Interaction")]}),
+    "influence-and-subtlety": ("Influence and Subtlety", "Influence, requisitioning and the Rosette, Talents of Influence (DH1); gaining, losing and using Influence and Subtlety (DH2)", {DH2: [(269, "Influence and Subtlety", 278, "Social Interaction")]}),
     "exploration-and-investigation": ("Exploration and Investigation", "Exploration Challenges, investigations, clues and leads", {
         DH1: [(187, "Investigation", 187, "Combat")], RT: [(264, "Exploration", 265, "Movement")], DH2: [(281, "Investigation", 286, "Fear, Madness, and Damnation")]}),
     "interaction": ("Interaction", "Interaction Skills, disposition, personalities", {DW: [(276, "Interaction", 277, "Fear and Damnation")], BC: [(277, "Interaction", 278, "Terror and Madness")], DH2: [(278, "Social Interaction", 281, "Investigation")]}),
@@ -69,8 +69,8 @@ SPEC = {
 }
 GARBLED = {"ONEY M": "Money", "VAILABILITY A": "Availability", "RAFTSMANSHIP C": "Craftsmanship", "EAPONS W": "Weapons", "estS T": "Tests", "OF ATE F": "The Role of Fate", "OVEMENT M": "Movement", "IFTING L": "Moving and Lifting", "IGHTING L": "Lighting", "LYING F": "Flying", "OMBAT C": "Combat", "InINitITiIaAtTIiVvEe Actions": "Initiative",
            "NJURY I": "Injury", "NVESTIGATION I": "Investigation", "Injury A": "Injury", "Critical Damage CRITICAL DAMAGE": "Critical Damage", "Special Image SPECIAL DAMAGE": "Special Damage", "Other Actions The Attack": "Other Actions", "CONDITIONS AND SPECIAL": "Conditions and Special Damage", "FOR OTHERS": "Obtaining Items and Services for Others", "Low": "Low Altitude", "High": "High Altitude", "Hovering": "Hovering Altitude"}
-SEE = {"infamy": "[Glorifying Acts and Infamous Acquisitions](../black-crusade/glorifying-acts.md), [Compacts](../black-crusade/compacts.md)",
-       "hordes": "[Mass Combat](../black-crusade/mass-combat.md) (BC)",
+SEE = {"infamy": "[Glorifying Acts and Infamous Acquisitions](../dark-arts/glorifying-acts.md), [Compacts](compacts.md)",
+       "hordes": "[Mass Combat](mass-combat.md) (BC)",
        "availability": "What craftsmanship does to weapons and armour is on [Craftsmanship](../qualities/craftsmanship.md). How each game line obtains goods: [Requisition](requisition.md) (DW, DH2), [Profit Factor and Acquisition](profit-factor-and-acquisition.md) (RT), [Infamy](infamy.md) (BC), [Logistics](logistics.md) (OW).",
        "requisition": "How a Deathwatch Mission gets its Requisition rating, and how Renown is gained, is on [Missions](missions.md).",
        "weapon-profiles": "What the special qualities do is under [Qualities](../qualities/qualities.md)."}
@@ -259,6 +259,26 @@ def profile(xs):
     return out
 
 
+# the index: topic -> pages; the pages of build_black_crusade.py and build_dh1_rules.py too
+GROUPS = {
+    "Core rules": ["tests", "fate-points", "movement", "narrative-time", "conversion-between-game-lines"],
+    "Combat and injury": ["combat", "combat-actions", "attacks", "combat-circumstances", "weapon-profiles", "critical-damage", "injury-and-healing", "hordes", "mass-combat", "comrades", "cohesion-and-modes"],
+    "Social rules and investigation": ["interaction", "social-conflict", "seduction", "exploration-and-investigation"],
+    "Allies and contacts": ["contacts-and-alter-egos", "resources-dh1", "minions", "reinforcement-characters"],
+    "Standing and acquisition": ["influence-and-subtlety", "infamy", "profit-factor-and-acquisition", "requisition", "logistics", "availability"],
+    "Missions and goals": ["missions", "endeavours", "compacts"],
+    "Faith": ["the-power-of-faith", "relics-and-anointed-weapons"],
+}
+
+
+def grouped(rows):
+    """{slug: row} -> the index by topic; every page has to stand in one topic."""
+    listed = [s for g in GROUPS.values() for s in g]
+    if sorted(listed) != sorted(rows):
+        raise SystemExit(f"rules index: {sorted(set(listed) ^ set(rows))} in only one of GROUPS and the pages")
+    return [x for g, slugs in GROUPS.items() for x in (f"## {g}", "", *md(["Page", "Game lines", "Contents"], [rows[s] for s in slugs]), "")]
+
+
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--manifest", type=Path, required=True)
@@ -270,6 +290,7 @@ def main() -> int:
     text = {b: repaired(paragraphs(args.raw_dir, meta[b]), b) for b in BOOKS}
     tables = json.loads((args.manifest.parent / "rule_tables.json").read_text())
     today, folder, used, pages, left = datetime.date.today().isoformat(), args.out / "rules", {k for k, t in tables.items() if t["title"] == "Combat Actions"}, {}, []
+    of_page = {}
     words = {}                                               # (book, page) -> words of its tables
     for k, t in tables.items():
         b = k.split()[0]
@@ -369,10 +390,25 @@ def main() -> int:
             else:
                 body += more
             src += cited
+        from build_dh1_rules import EXTRA as DH1_EXTRA, extra_rules as dh1_rules
+        if slug in DH1_EXTRA:                                # further DH1 rules: behind the DH1 part, or in front of all
+            more, cited = dh1_rules(slug, args.raw_dir, meta, args.manifest.parent)
+            heads = [i for i, x in enumerate(body) if x.startswith("## ")]
+            if "dh1" in lines:
+                at = next((i for i in heads if i > body.index(f"## {LINE_NAMES['dh1']}")), len(body))
+                body[at:at] = more
+            else:
+                body[0:0] = [f"## {LINE_NAMES['dh1']}", "", *more]
+                lines = ["dh1", *lines]
+            src = [*cited, *src]
+        of_page[slug] = lines
         pages[slug] = "\n".join(["---", f"title: {json.dumps(title)}", f"slug: {slug}", "type: rules", f"created: {today}", f"updated: {today}", f"lines: [{', '.join(lines)}]", f"tags: [rules, {', '.join('line-' + x for x in lines)}]",
                                  "sources:", *src, "---", "", f"# {title}", "", *([f"**See also:** {SEE[slug]}", ""] if slug in SEE else []), *body])
     lines = [meta[b]["line"] for b in BOOKS]
-    index = md(["Page", "Game lines", "Contents"], [[f"[{t}]({s}.md)", ", ".join(meta[b]["line"].upper() for b in BOOKS if b in sp), c] for s, (t, c, sp) in SPEC.items()])
+    from build_black_crusade import FOLDER, SPEC as BC_SPEC
+    from build_dh1_rules import INDEX as DH1_INDEX
+    index = grouped({**{s: [f"[{t}]({s}.md)", ", ".join(x.upper() for x in of_page[s]), c] for s, (t, c, _) in SPEC.items()},
+                     **{s: [f"[{t}]({s}.md)", "BC", c] for s, (t, c, _) in BC_SPEC.items() if FOLDER[s] == "rules"}, **{s: [f"[{t}]({s}.md)", "DH1", c] for s, (t, c) in DH1_INDEX.items()}})
     pages["rules"] = "\n".join(["---", 'title: "General Rules"', "slug: rules", "type: index", f"created: {today}", f"updated: {today}", f"lines: [{', '.join(lines)}]", "tags: [rules, index]", "sources:", *(f'  - "{meta[b]["line"]}/{b}"' for b in BOOKS), "---", "",
                                 "# General Rules", "", *index])
     if args.check:

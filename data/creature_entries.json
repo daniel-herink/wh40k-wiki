@@ -28041,7 +28041,7 @@
   {
    "title": "Prelate Llorens Zan",
    "book": "dh1-ascension",
-   "page": 220,
+   "page": 247,
    "start": "Prelate Llorens Zan",
    "profile": "Prelate Llorens Zan",
    "chars": [
@@ -28056,7 +28056,13 @@
     "39"
    ],
    "group": "People of the Imperium",
-   "kind": "npc"
+   "kind": "npc",
+   "also": [
+    [
+     220,
+     "Prelate Llorens Zan"
+    ]
+   ]
   },
   {
    "title": "Deacon Ensor",

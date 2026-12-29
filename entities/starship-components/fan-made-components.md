@@ -2,8 +2,8 @@
 title: "Fan-Made Starship Components"
 slug: fan-made-components
 type: starship-components
-created: 2026-12-28
-updated: 2026-12-28
+created: 2026-12-29
+updated: 2026-12-29
 lines: [rt]
 tags: [starship-component, fan-made, line-rt]
 sources:

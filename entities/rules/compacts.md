@@ -2,10 +2,10 @@
 title: "Compacts"
 slug: compacts
 type: rules
-created: 2026-12-28
-updated: 2026-12-28
+created: 2026-12-29
+updated: 2026-12-29
 lines: [bc]
-tags: [rules, black-crusade, line-bc]
+tags: [rules, line-bc]
 sources:
   - "bc/bc-core-rulebook p270"
   - "bc/bc-core-rulebook p271"
@@ -17,7 +17,7 @@ sources:
 
 # Compacts
 
-**See also:** [Infamy](../rules/infamy.md), [Mass Combat](mass-combat.md)
+**See also:** [Infamy](infamy.md), [Mass Combat](mass-combat.md)
 
 ## Black Crusade
 
@@ -180,6 +180,6 @@ Infamy is the primary reward for completing Compacts, and the main motivation fo
 
 #### Secondary Rewards (BC)
 
-Aside from Experience Points and Infamy, players have the opportunity to acquire many more tangible awards through the execution of a Compact. These rewards could be anything from a [Daemon weapon](../dark-arts/daemon-weapons.md) or the favour or a Mechanicus forge full of technology to the pure geneseed of a loyalist Space Marine or the favour of a Daemon Prince. Like Experience and Infamy, any secondary rewards gained by the players are at the discretion of the Game Master, and should come about through involvement in the game and good roleplaying.
+Aside from Experience Points and Infamy, players have the opportunity to acquire many more tangible awards through the execution of a Compact. These rewards could be anything from a Daemon weapon or the favour or a Mechanicus forge full of technology to the pure geneseed of a loyalist Space Marine or the favour of a Daemon Prince. Like Experience and Infamy, any secondary rewards gained by the players are at the discretion of the Game Master, and should come about through involvement in the game and good roleplaying.
 
 _Source: BC Core Rulebook, p. 270–275_

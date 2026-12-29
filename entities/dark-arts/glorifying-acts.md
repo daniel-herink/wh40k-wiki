@@ -2,10 +2,10 @@
 title: "Glorifying Acts and Infamous Acquisitions"
 slug: glorifying-acts
 type: rules
-created: 2026-12-28
-updated: 2026-12-28
+created: 2026-12-29
+updated: 2026-12-29
 lines: [bc]
-tags: [rules, black-crusade, line-bc]
+tags: [rules, dark-arts, line-bc]
 sources:
   - "bc/bc-tome-of-excess p71"
   - "bc/bc-tome-of-excess p72"
@@ -17,7 +17,7 @@ sources:
 
 # Glorifying Acts and Infamous Acquisitions
 
-**See also:** [Infamy](../rules/infamy.md), [Compacts](compacts.md)
+**See also:** [Infamy](../rules/infamy.md), [Compacts](../rules/compacts.md)
 
 ## Black Crusade
 

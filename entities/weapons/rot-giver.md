@@ -3,7 +3,7 @@ title: "Rot Giver"
 slug: rot-giver
 type: weapon
 created: 2026-12-18
-updated: 2026-12-28
+updated: 2026-12-29
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:

@@ -3,10 +3,11 @@ title: "Availability, Craftsmanship and Money"
 slug: availability
 type: rules
 created: 2026-12-28
-updated: 2026-12-28
+updated: 2026-12-29
 lines: [dh1, rt, bc]
 tags: [rules, line-dh1, line-rt, line-bc]
 sources:
+  - "dh1/dh1-the-inquisitor-s-handbook p160"
   - "dh1/dh1-core-rulebook p125"
   - "dh1/dh1-core-rulebook p126"
   - "dh1/dh1-core-rulebook p127"
@@ -181,6 +182,56 @@ Normally, Craftsmanship has little effect on game play for regular goods and ser
 **Example:** Drake realises he cannot afford a brand new lasgun, so he decides to settle for a Poor quality one. The cost for such a weapon is halved, and there are plenty of them, increasing the availability from Common to Plentiful.
 
 _Source: DH1 Core Rulebook, p. 125–128_
+
+### Catching a Ride (DH1)
+
+Unless you have access to a dedicated vehicle (perhaps your Inquisitor has a permanent arrangement with a Chartist captain, or even owns his own ship), you will need to manage your own travel arrangements. Most of the time this is a relatively straightforward affair as most planetary docks have procedures to arrange berths on passenger ships. Most transport captains are also willing to take on some passengers and indicate their destinations and rates at the docks as well. If you’re in need of transportation to a location not listed, though, or need arrangements outside the norm (such as expeditious speed, possibly illegal cargo or travel to forbidden worlds) then some serious negotiations will be needed. Having plenty of Thrones or bartering merchandise on your person can aid this process immeasurably. Most Inquisitorial agents refrain from simply commandeering a vessel on the authority of their rosette, and save that as a last resort to be used only when regular means such as payment, bribery and subtle threats fail. Keeping the negotiations “sub-rosa” helps maintain good working relations with the merchant fleets and helps ensure that the next time you need a ride things go smoothly. It also helps keep them in business and available for you in future endeavours. Indeed, if you treat them well, most captains look forward to your repeat business, thus making life easier for all parties concerned.
+
+### Availability for Finding a Ship (DH1)
+
+Finding passage can sometimes be a troublesome experience, depending on the type of ship you’re looking for. Use Table 5-4: Finding a Ship to determine passage Availability and standard costs.
+
+**Table 5–4: Finding A Ship**
+
+| Ship Type | Cost† | Availability |
+|---|---|---|
+| Tramp Freighter | 2,000 | Average |
+| Void Jumper | 2,800 | Scarce |
+| Passenger Ship | 2,200 | Scarce |
+| Orbital Shuttle | 350 | Average |
+| Pilgrim Ship | 850 | Rare |
+| Bulk Transport | 7,500 | Very Rare |
+| System Ship | 2,500 | Average |
+
+† Cost per person per passage.
+
+### Passage in Space (DH1)
+
+Once you have secured passage, there are two main types of service that can affect your voyage: your accommodations and the meals provided. Obviously things can vary from ship to ship, so GMs should feel free to improvise and create new prices and offerings as desired to ensure a memorable crossing for their Acolytes. The information below can be used as a guide in setting these rates. Bon Voyage!
+
+**Berthing:** This covers all manner of lodgings to be found on a ship, from the barely liveable to the sumptuously extravagant.
+
+**Shipboard Meals:** This includes any kind of consumables such as foodstuffs and beverages to be considered part of your passage fee. Travellers can bring their own foodstuffs or rations if they desire, but have to pay extra for the additional cargo space. The cost of a service, given in Thrones, indicates only a single overnight accommodation or a single meal. GMs should modify these rates depending on such things as travel through dangerous regions (battle zones, quarantined areas) and journeys longer than the vessel normally takes.
+
+**Table 5–5: Passage In Space**
+
+_Berthing_
+
+| Type | Cost | Availability |
+|---|---|---|
+| Low Grade (unpowered decks, cargo holds, bilge berths) | 5 | Plentiful |
+| Mid Grade (basic quarters, passenger cabins, small staterooms) | 20 | Common |
+| High Grade (gilded villas, noble born suites, starlane lodges) | 100 | Scarce |
+
+_Shipboard Meals_
+
+| Type | Cost | Availability |
+|---|---|---|
+| Low Grade (fungus bread, condensation water, void sweat) | 1 | Plentiful |
+| Mid Grade (vatmeal cakes, Grox hash, Josian ale) | 5 | Common |
+| High Grade (fresh fruit, jellied Grox tongue, amasec) | 40 | Scarce |
+
+_Source: DH1 The Inquisitor's Handbook, p. 160_
 
 ## Rogue Trader
 

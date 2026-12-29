@@ -3,7 +3,7 @@ title: "Demagogue"
 slug: demagogue
 type: talent
 created: 2026-12-22
-updated: 2026-12-28
+updated: 2026-12-29
 lines: [bc]
 tags: [talent, line-bc]
 sources:
@@ -28,6 +28,6 @@ _Source: BC Core Rulebook, p. 123_
 
 ### Black Crusade – Tome of Excess
 
-The character can influence large audiences. In addition to the normal benefits, when in a [Social Conflict](../black-crusade/social-conflict.md) against more than one opponent, including crowds, the character saps 1d10 instead of 1d5 Willpower against all foes if he used Charm or Intimidate in the Opposed Test.
+The character can influence large audiences. In addition to the normal benefits, when in a [Social Conflict](../rules/social-conflict.md) against more than one opponent, including crowds, the character saps 1d10 instead of 1d5 Willpower against all foes if he used Charm or Intimidate in the Opposed Test.
 
 _Source: BC Tome of Excess, p. 65_

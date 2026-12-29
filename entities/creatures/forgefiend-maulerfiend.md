@@ -3,7 +3,7 @@ title: "Forgefiend/Maulerfiend"
 slug: forgefiend-maulerfiend
 type: creature
 created: 2026-12-25
-updated: 2026-12-28
+updated: 2026-12-29
 lines: [bc]
 tags: [creature, daemons-unaligned, line-bc]
 sources:
@@ -56,7 +56,7 @@ _Source: BC Tome of Decay, p. 98_
 
 ## Description
 
-Emerging from the twisted minds and arcane forges of innumerable Warpsmiths, [Daemon Engines](../black-crusade/daemon-engines.md) of all types are rightfully feared and admired by all would-be warlords and rulers in the Screaming Vortex. Among the most prized are the Forgefiends and Maulerfiends, dangerously tough and compact constructs capable of rending hard and soft targets alike with little difficulty. Infused with the rage of an angered Daemon, and given the tools to wreak havoc on the living, these creatures are difficult to create and even harder to destroy.
+Emerging from the twisted minds and arcane forges of innumerable Warpsmiths, [Daemon Engines](../dark-arts/daemon-engines.md) of all types are rightfully feared and admired by all would-be warlords and rulers in the Screaming Vortex. Among the most prized are the Forgefiends and Maulerfiends, dangerously tough and compact constructs capable of rending hard and soft targets alike with little difficulty. Infused with the rage of an angered Daemon, and given the tools to wreak havoc on the living, these creatures are difficult to create and even harder to destroy.
 
 Forgefiends are imbued with the direct power of the Immaterium, manifesting as white-hot, large-bore ammunition rounds tinged with daemonic residue or balls of plasma seething with the raw essence of the Warp. These foul creatures move across the battlefield, searching for any enemy troops or light vehicles they can raze and consume, stopping only rarely to gorge itself or refuel. Though most versions of these constructs have only two weapons where the primary limbs would normally be, newer variants have been seen with a third weapon mount in the head. These variants, often called Cerberites, have proven to be exceptionally adept at clearing out pockets of resistance, and as such are in high demand.
 

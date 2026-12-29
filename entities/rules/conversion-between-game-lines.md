@@ -2,10 +2,10 @@
 title: "Conversion between Game Lines"
 slug: conversion-between-game-lines
 type: rules
-created: 2026-12-28
-updated: 2026-12-28
+created: 2026-12-29
+updated: 2026-12-29
 lines: [bc]
-tags: [rules, black-crusade, line-bc]
+tags: [rules, line-bc]
 sources:
   - "bc/bc-core-rulebook p281"
   - "bc/bc-core-rulebook p282"
@@ -18,7 +18,7 @@ sources:
 
 # Conversion between Game Lines
 
-**See also:** [Character Creation (BC)](../character-creation/character-creation-bc.md), [Infamy](../rules/infamy.md)
+**See also:** [Character Creation (BC)](../character-creation/character-creation-bc.md), [Infamy](infamy.md)
 
 ## Black Crusade
 

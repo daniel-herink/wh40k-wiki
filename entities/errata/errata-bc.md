@@ -3,7 +3,7 @@ title: "Errata and FAQ: Black Crusade"
 slug: errata-bc
 type: errata
 created: 2026-12-27
-updated: 2026-12-28
+updated: 2026-12-29
 lines: [bc]
 tags: [errata, line-bc]
 sources:
@@ -98,7 +98,7 @@ Skills (page 136): In the Lesser subsection, replace the sentence: “Lesser: Th
 
 Traits: Lesser (page 137): Under Lesser Minion Traits, the Unnatural Senses Trait should read “Unnatural Senses (1-3).” Under Normal Minions, this should read “Unnatural Senses (1-5)” and on Greater Minions “Unnatural Senses (1-10).” Under Greater Minion Traits, the Demonic Trait should read “Demonic (1-4).” Under Lesser Minion Traits, the Brutal Charge Trait should read “Brutal Charge (1-2).” Under Normal Minions, this should read “Brutal Charge (1-4).” Under Greater Minions, this should read “Brutal Charge (1-6).”
 
-**On:** [Minion of Chaos](../talents/minion-of-chaos.md), [Lesser Minion of Chaos](../talents/lesser-minion-of-chaos.md), [Greater Minion of Chaos](../talents/greater-minion-of-chaos.md), [Traits of Lesser Minions (BC)](../black-crusade/minions.md)
+**On:** [Minion of Chaos](../talents/minion-of-chaos.md), [Lesser Minion of Chaos](../talents/lesser-minion-of-chaos.md), [Greater Minion of Chaos](../talents/greater-minion-of-chaos.md), [Traits of Lesser Minions (BC)](../rules/minions.md)
 
 Natural Armour (page 142): Remove the sentence “This trait does not stack with armour.”
 
@@ -368,7 +368,7 @@ _Source: BC Errata, p. 4–4_
 
 **Answer:** Minions, as they are mere followers, have zero Infamy and Corruption.
 
-**On:** [Minion of Chaos](../talents/minion-of-chaos.md), [Lesser Minion of Chaos](../talents/lesser-minion-of-chaos.md), [Greater Minion of Chaos](../talents/greater-minion-of-chaos.md), [Creating Minions (BC)](../black-crusade/minions.md)
+**On:** [Minion of Chaos](../talents/minion-of-chaos.md), [Lesser Minion of Chaos](../talents/lesser-minion-of-chaos.md), [Greater Minion of Chaos](../talents/greater-minion-of-chaos.md), [Creating Minions (BC)](../rules/minions.md)
 
 **Question:** When creating a Heretek, can the player select the Armour Monger Talent even though he cannot start with Trade (Armourer), or the Weapon-Tech Talent even though he cannot start with Tech Use +10?
 

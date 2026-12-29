@@ -3,7 +3,7 @@ title: "Flesh Cage"
 slug: flesh-cage
 type: weapon
 created: 2026-12-18
-updated: 2026-12-28
+updated: 2026-12-29
 lines: [bc]
 tags: [weapon, line-bc]
 sources:
@@ -21,7 +21,7 @@ class: ["Heavy"]
 
 ## Description
 
-The Flesh Cage launches sticky knots of decaying bodies fused together with noxious sludge. However, its true terror comes from the victims it leaves alive, stuck in the mass of atrophied limbs. The [Daemon Engine](../black-crusade/daemon-engines.md) gains a weapon with the listed profile (see Table 2–10: Daemon Engine Weapons on page 55). Any character hit by the Flesh Cage must immediately make a Fear Test against a Fear Rating of 3.
+The Flesh Cage launches sticky knots of decaying bodies fused together with noxious sludge. However, its true terror comes from the victims it leaves alive, stuck in the mass of atrophied limbs. The [Daemon Engine](../dark-arts/daemon-engines.md) gains a weapon with the listed profile (see Table 2–10: Daemon Engine Weapons on page 55). Any character hit by the Flesh Cage must immediately make a Fear Test against a Fear Rating of 3.
 
 _Source: BC Tome of Decay, p. 54_
 

@@ -3,7 +3,7 @@ title: "Other Gear"
 slug: gear/other-gear
 type: gear-category
 created: 2026-12-18
-updated: 2026-12-28
+updated: 2026-12-29
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [gear, other-gear] 
 sources:
@@ -3712,6 +3712,12 @@ _Source: DH1 Errata v3.0, p. 14_
 These are magnetised handclamps—a snap-open hoop constructed of hardened and tempered steel that seals around a suspect’s wrist and locks together using powerful magnets. These same magnets (controlled by a simple set of buttons operated by the keyholder) allow suspects to be rapidly clamped to lampposts, Rhino APCs, or other metallic objects. The magnets are intensely powerful, and almost impossible to separate from each other or whatever they are attached to. Arbites officers usually carry at least two pairs of these on their person at any time, and most Arbites vehicles contain dozens. Magnacles are about as advanced and well constructed as wrist restraints can get. All Tests (Contortionist, Security, or even pure Strength) to escape the bonds are always taken with at least a Very Hard (-30) penalty, and take three times as long as normal.
 
 _Source: DH1 Book of Judgement, p. 68_
+
+#### Restraining a Target
+
+The Adeptus Arbites and Enforcers are equipped to quickly restrain a target. A target may be restrained using Magnacles, Riot Cord, or other devices. To cuff a target, the Acolyte must take a Half Action and make a WS test against the target (who may Dodge or Parry as normal). If successful the target must make an Agility test or be Snared (see page 129 of the Dark Heresy rulebook).
+
+_Source: DH1 Book of Judgement, p. 70_
 
 ## Magnetic Harness
 

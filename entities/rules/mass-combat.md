@@ -2,10 +2,10 @@
 title: "Mass Combat"
 slug: mass-combat
 type: rules
-created: 2026-12-28
-updated: 2026-12-28
+created: 2026-12-29
+updated: 2026-12-29
 lines: [bc]
-tags: [rules, black-crusade, line-bc]
+tags: [rules, line-bc]
 sources:
   - "bc/bc-tome-of-blood p72"
   - "bc/bc-tome-of-blood p73"
@@ -15,7 +15,7 @@ sources:
 
 # Mass Combat
 
-**See also:** [Hordes](../rules/hordes.md), [Compacts](compacts.md)
+**See also:** [Hordes](hordes.md), [Compacts](compacts.md)
 
 ## Black Crusade
 
@@ -41,7 +41,7 @@ When using the formation method, enemy and allied forces are grouped into Format
 
 #### Creating Formations (BC)
 
-Each Formation is assigned a Combat Skill, or CS, value, which in many ways is treated as a Characteristic like Weapon Skill or [Infamy](../rules/infamy.md#infamy-bc). Combat Skill represents the ability of the combatants, the charisma of their leaders, the power of their weapons, and even the armour and speed of support vehicles. Obviously, with this many factors involved, a high degree of abstraction is necessary. However, this system should allow GMs to handle anything from a small force of Chaos reavers ambushing an Imperial Guard patrol to a boarding action of Chaos Space Marines against an Emperor-class battleship. As the soldiers and weapons to be found in the Screaming Vortex, the Imperium, and beyond are nearly limitless, the GM must use his discretion in determining a Formation’s Combat Skill. However, the following guidelines should make it easy to determine the CS of all but the strangest forces. To determine the CS for a Formation, consult Table 3–1: Combat Skill on page 72. The base CS is determined from the class of the forces involved; the number of warriors in the Formation is accounted for when resolving the combat. After assigning a troop class to the Formation, the GM modifies the CS based on a number of factors such as the armoured support available to the combatants, special gear, and unusual abilities. Several of the entries on Table 3–1: Combat Skill list the CS adjustment as a range, to allow for both the quality and quantity of the item or ability in question. For instance, a Formation of Chaos Space Marines that includes a squad of Raptors might benefit from a +5 for specialist equipment, representing the handful of jump packs they possess. A force of Imperial Guard drop troops equipped entirely with grav chutes, however, might benefit from a +10 or even a +15.
+Each Formation is assigned a Combat Skill, or CS, value, which in many ways is treated as a Characteristic like Weapon Skill or Infamy. Combat Skill represents the ability of the combatants, the charisma of their leaders, the power of their weapons, and even the armour and speed of support vehicles. Obviously, with this many factors involved, a high degree of abstraction is necessary. However, this system should allow GMs to handle anything from a small force of Chaos reavers ambushing an Imperial Guard patrol to a boarding action of Chaos Space Marines against an Emperor-class battleship. As the soldiers and weapons to be found in the Screaming Vortex, the Imperium, and beyond are nearly limitless, the GM must use his discretion in determining a Formation’s Combat Skill. However, the following guidelines should make it easy to determine the CS of all but the strangest forces. To determine the CS for a Formation, consult Table 3–1: Combat Skill on page 72. The base CS is determined from the class of the forces involved; the number of warriors in the Formation is accounted for when resolving the combat. After assigning a troop class to the Formation, the GM modifies the CS based on a number of factors such as the armoured support available to the combatants, special gear, and unusual abilities. Several of the entries on Table 3–1: Combat Skill list the CS adjustment as a range, to allow for both the quality and quantity of the item or ability in question. For instance, a Formation of Chaos Space Marines that includes a squad of Raptors might benefit from a +5 for specialist equipment, representing the handful of jump packs they possess. A force of Imperial Guard drop troops equipped entirely with grav chutes, however, might benefit from a +10 or even a +15.
 
 Since the adjustment is based on quality as well as quantity, a single Alpha-level rogue psyker might boost his formation’s CS by +15, while a whole coven of minor Warp-witches might only grant +5. Usually, only the highest modifier for a given category should be applied. Thus, a Formation including an Alpha-level psyker and a group of witches would gain a +15, not a +20. This is not to say that the witches do not give an advantage to the Formation, only that with the degree of abstraction involved in Combat Skill, their contributions are overshadowed by that of the Alpha psyker. When determining the adjustment for a given category, the GM should consider all creatures and gear that fit that category, taken together. So, a Formation with numerous paltry psykers and Lesser Daemons that, taken separately would grant +5, could benefit from a +10 or +15. Only in exceptional circumstances should the adjustment exceed the listed maximum, however.
 

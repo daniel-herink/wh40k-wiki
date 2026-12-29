@@ -3,7 +3,7 @@ title: "Drugs and Consumables"
 slug: gear/drugs-and-consumables
 type: gear-category
 created: 2026-12-18
-updated: 2026-12-27
+updated: 2026-12-29
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [gear, drugs-and-consumables] 
 sources:
@@ -148,6 +148,48 @@ sources:
 | [White Void](#white-void) | RT |
 | [Wideawake](#wideawake) | RT |
 | [Zumthorian Greyve](#zumthorian-greyve) | DH1 |
+
+## Rules for Drugs (DH1)
+
+### Drugs
+
+Drugs, like poisons, alter the body’s natural processes, but unlike toxins their effects are not always destructive. Their effects can vary from mental pliability to a state of near suspended animation, and thousands of others besides. Many drugs also have the potential to cause addiction, where the desire to use the substance again can override all sanity. This section builds upon the rules presented on page 148 of the Dark Heresy Rulebook and pages 30–31 of the Dark Heresy Game Master’s Kit, adding additional Effect categories and including the possibility for addiction with selected substances. As with poisons, the victim must roll a Toughness Test at the listed modifier for the drug to take effect.
+
+#### Additional Effects
+
+In addition to the Lethal, Paralytic, Sedative, and Narcotic effects already established by the poisons rules, drugs add the potential for metabolic, psychotropic, metamorphic, and other effects that don’t fit into these categories. These categories are broad generalizations, and some drugs can span more than one set of effects, such as Slaught from page 149 of Dark Heresy, which combines both Metabolic and Psychotropic effects.
+
+#### Metabolic
+
+These substances affect the speed and intensity of the body’s physical processes, either enhancing of dampening these activities. They modify the user’s Agility and/or Strength as listed in the drug’s description. Many combat drugs fall into this category, and those providing an enhancement tend to be highly addictive.
+
+#### Psychotropic
+
+Drugs of this category affect the mental capacity of those using them. They can confound the will, enhance the senses, or modify one’s mental state. These substances modify Intelligence, Perception, and/or Willpower as specified in the entry for the drug. Truth serums, memory enhancing mixtures and other tonics of a more recreational nature fall into this grouping. The addictive properties of these drugs vary widely.
+
+#### Special
+
+The final division includes any drugs that have unique effects or results not easily categorized into any of the others. This would include Spook from the main rulebook, other drugs that affect Pskyers, as well as substances that have very specific results, such as De-Tox.
+
+#### Roleplaying Addiction
+
+Playing an addicted character is extremely challenging, and GMs should carefully consider the maturity level of their players before allowing Acolytes to use potentially hazardous drugs in the game. They may cause characters to engage in distinctly non-heroic behaviour! However, with experienced players this can be a unique chance to explore both the darker side of a character’s personality and the chance of eventual redemption or damnation by one’s fellow Acolytes or patron Inquisitor.
+
+#### Addiction
+
+Some substances cause effects so compelling that their users cannot help but want more. Those of strong will may withstand these temptations for a time, but continued use erodes even the most stalwart hearts. Those drugs with addictive effects require a series of Willpower Tests using the noted modifier. Even a single test failure will indicate the user must attempt to take another dose of the drug, but once they suffer a number of failures indicated in the text of the substance, they have become addicted, and will take drastic measures to find more, suffering the effects listed for that drug. Further successful WP Tests indicate that an Acolyte has temporarily mastered himself, but is still addicted.
+
+#### Overcoming Addiction
+
+Once addicted, the Acolyte must successfully avoid the substance for the length of time noted in the drug’s description. This can be accomplished through a number of successful WP Tests, or by removal from the source of the substance for the requisite period of time. After an Acolyte has defeated their addiction, they need not make any further WP Tests unless they choose to use the substance again. In this case, only a single failed test, regardless of time, will sink the character back into the addiction.
+
+_Source: DH1 The Radical's Handbook, p. 160_
+
+### Excessive Drug Use
+
+When the same drug is used too often, especially in a short period of time, there is a chance for it to have no effect. This represents an Acolyte’s body building an immunity. If you use more than one dose of a drug within a 24 hour period you must make a Toughness Test for each use after the first, with a cumulative –20 penalty. Should you fail, the drug has no effect and further doses do not affect you for a full 24 hours.
+
+_Source: DH1 Core Rulebook, p. 149_
 
 ## Accelerai
 

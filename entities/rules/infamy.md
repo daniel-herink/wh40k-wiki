@@ -3,7 +3,7 @@ title: "Infamy"
 slug: infamy
 type: rules
 created: 2026-12-27
-updated: 2026-12-28
+updated: 2026-12-29
 lines: [bc]
 tags: [rules, line-bc]
 sources:
@@ -22,7 +22,7 @@ sources:
 
 # Infamy
 
-**See also:** [Glorifying Acts and Infamous Acquisitions](../black-crusade/glorifying-acts.md), [Compacts](../black-crusade/compacts.md)
+**See also:** [Glorifying Acts and Infamous Acquisitions](../dark-arts/glorifying-acts.md), [Compacts](compacts.md)
 
 ## Black Crusade
 

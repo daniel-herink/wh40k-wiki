@@ -3,7 +3,7 @@ title: "Blood Slaughterer"
 slug: blood-slaughterer
 type: creature
 created: 2026-12-25
-updated: 2026-12-28
+updated: 2026-12-29
 lines: [bc]
 tags: [creature, daemons-of-khorne, line-bc]
 sources:
@@ -48,7 +48,7 @@ sources:
 
 ### Special rules
 
-**Impaler:** At the start of his turn, the ensnared targets must make an Opposed Strength Test against the Blood Slaughterer. If he fails, he is immediately dragged a number of metres equal to ten plus twice the Degrees of Failure towards the [Daemon Engine](../black-crusade/daemon-engines.md).
+**Impaler:** At the start of his turn, the ensnared targets must make an Opposed Strength Test against the Blood Slaughterer. If he fails, he is immediately dragged a number of metres equal to ten plus twice the Degrees of Failure towards the [Daemon Engine](../dark-arts/daemon-engines.md).
 
 _Source: BC Tome of Blood, p. 118_
 

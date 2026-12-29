@@ -3,7 +3,7 @@ title: "Warp Shroud"
 slug: warp-shroud
 type: trait
 created: 2026-12-28
-updated: 2026-12-28
+updated: 2026-12-29
 lines: [bc]
 tags: [trait, daemon-engine-trait, line-bc]
 sources:
@@ -13,7 +13,7 @@ sources:
 
 # Warp Shroud
 
-Applies to: [Daemon Engines](../black-crusade/daemon-engines.md).
+Applies to: [Daemon Engines](../dark-arts/daemon-engines.md).
 
 ## Sources
 

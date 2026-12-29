@@ -3,7 +3,7 @@ title: "Tools"
 slug: gear/tools
 type: gear-category
 created: 2026-12-18
-updated: 2026-12-27
+updated: 2026-12-29
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [gear, tools] 
 sources:
@@ -1629,6 +1629,12 @@ An immateria ward is a form of null-field projector and machine spirit cogitatio
 
 _Source: DH1 The Radical's Handbook, p. 193_
 
+#### Protections of an Immateria Ward
+
+The machine spirit of an immateria ward protects its bearer by blocking up to 6 Corruption Points gained from direct exposure to warp material. This prevention occurs once for each exposure, but the ward has no effect on other sources of Corruption. Additionally, the ward blocks up to 6 points of Damage caused by a psyker power. An armour location set with an immateria ward provides an additional 6 Armour Points versus daemonic attacks, force weapons, and the Damage of pure warp-energies.
+
+_Source: DH1 The Radical's Handbook, p. 193_
+
 ## Imperium's Fervour
 
 | Source | Page | Authority | Wt | Cost | Availability |
@@ -1964,6 +1970,17 @@ Heretek Malygrisian tech-priests—later purged from the foundry wards of Port W
 
 _Source: DH1 The Radical's Handbook, p. 193_
 
+#### Effects of Bioforging
+
+Malygrisian bioforging grants the following Traits and takes 1d5 weeks to take effect after the first biosurgical implantations:
+
+- Unnatural Toughness (x2)
+- Natural Armour (2)
+- **Mutant:** purity tests show the bioforged to be impure.
+- Void Resistant: the bioforged is unaffected by the cold and vacuum of space, but still requires air to breath. For a few weeks thereafter, the bioforged appears little changed even through his flesh is armoured within. Without ongoing intervention by heretek tech-adepts, however, the Malygrisian bio-motes will consume him. The bioforged will permanently lose 1d5 points from each of Agility, Intelligence, and Fellowship for each month passed without at least one painful course of treatment to remove excess plasteen and restrain the bio-motes. After losing 10 points from a single characteristic in this way, the bioforged can no longer pass as pure of gene—his flesh is too distorted.
+
+_Source: DH1 The Radical's Handbook, p. 193–194_
+
 ## Manacles
 
 | Source | Page | Authority | Wt | Cost | Availability |
@@ -2277,6 +2294,12 @@ A dark lore of data-violation and ravishment of cogitator machine spirits has lo
 
 _Source: DH1 The Radical's Handbook, p. 194_
 
+#### Using a Murder-Cogitator
+
+A Challenging (+0) [Tech-Use](../skills/tech-use-skill.md) Test is required to successfully use a murder-cogitator. The heretek device must first be connected to the target cogitator or data-vault by a data-conduit cable. Once activated, the murder-cogitator retrieves and decrypts at least some data best matching a formulaic description provided by the heretek, and then destroys everything else. The target is rendered unusable: its cogitation core charred; its machine spirit horribly slain; and its data volatized. The most imposing machine spirits, such as those of voidships, Machine Cult temples, or archeotech devices, are potent enough to be immune to the murder-cogitator’s embrace. Vengeance will likely soon follow any attempt to violate their sanctity, taking the form of enraged Tech-Priests and Machine Cult militants.
+
+_Source: DH1 The Radical's Handbook, p. 194_
+
 ## Nephitic Acid
 
 | Source | Page | Authority | Wt | Availability |
@@ -2508,6 +2531,17 @@ _Source: RT Into the Storm, p. 138_
 Amongst the many tech-perversions bestowed upon the Calixian Sector by the arch-heretek and former Logician Ammicus Tole is the foretelling device known as a prognosticaon. It is an inverted iron pendulum suspended within an enclosure of circular hoops and surrounded by a hedge of seemingly meaningless mechanisms. The construct is usually small enough to carry in one hand and may be etched with profane symbols or heretek texts. The pendulum bobs and oscillates in response to changes in its surroundings—it is very sensitive, particularly to tides in the near Empyrean. Patterns for the prognosticaon are ciphered within rare fragments of Ammicus Tole’s tome of rituals and chants: the cipher-keys reveal attendant scrawling as debased rituals of operation. The secret of the prognosticaon lies in perturbing the near warp in a way that steers the pendulum towards desired revelations about the future. Wizened tech-witches of Cyclopea, devotees of Ammicus Tole, accomplish this through blood sacrifice and wild ritual taught by their master’s Tome. A heretek tech-priest of the suppressed faction of Empyric Engineers might find other ways of achieving the same end, but the prognosticaon is, at its core, a tool enabled by death and suffering. Tole’s ritual requires eight human sacrifices, achieved in a variety of unpleasant and carefully specified ways, and rousing excitement amongst eight more participants. Blood is strewn about and painted upon the prognosticaon device, and prayers offered to false gods. The tech-witch who seeks a foretelling sets Signifiers—disturbing sigils daubed in sacrificial blood at cardinal points about the device. The meaning of each Signifier is determined by the tech-witch and pertains to eight questions permitted by this tech-sorcery. With the ritual at its height, movement of the Diviner’s pendulum to one Signifier or another reveals true answers.
 
 _Source: DH1 The Radical's Handbook, p. 194_
+
+#### Employing the Prognosticaon
+
+Dark whispers attend certain Radicals supposed to have employed the sorcery of Ammicus Tole and worse in their quest for foreknowledge. Theirs is a black and terrible path to perdition:
+
+- Participation in Ammicus Tole’s murderous ritual adds 1d10 Corruption points.
+- Deciphering fragments of Tole’s book and comprehending how the prognosticaon, ritual, and Signifiers function adds 1d5 Insanity points and 1 Corruption point.
+- Setting the prognosticaon and interpreting the pendulum requires a Challenging (+0) [Scholastic Lore](../skills/scholastic-lore-skill.md) (Occult) Test. This test should be made secretly by the Game Master—an Ocularian might never know whether he correctly read the prognosticaon. A failed test leads to random answers.
+- The pendulum indicates the degree to which an answer is true by the violence of its movement, but cannot reveal new knowledge omitted from the Signifiers. Prognosticaons show the future that would have been had the user not used the device. The user can act to change that future—but partial foreknowledge is no guarantee of success. Occult lore is rife with examples, mythical and otherwise, of actions that brought about the very future those who seek to avoid such prophices tried to avoid. The users’s eight questions must look to the future and have simple answers: true, false, or one of a few options. For example: “Which of these two fools will betray me?” with Signifiers for Interrogator Maylle and Savant Herioth. The true answer is that betrayal lies elsewhere, but the tech-sorcery cannot reveal more from these limited Signifiers, and so the pendulum will avoid both. If the [Scholastic Lore](../skills/scholastic-lore-skill.md) (Occult) test failed then the pendulum would randomly indicate neither, one, or both Signifiers, perhaps condemning these loyal servants to death.
+
+_Source: DH1 The Radical's Handbook, p. 194–195_
 
 ## Prognosticator
 
@@ -3134,6 +3168,14 @@ _Source: DH1 Daemon Hunter, p. 77_
 A speculum umbrae is an intricate crystalline device formed of layer upon layer of circuitry arrayed like the petals of a flower—a piece of barely understood archeotech infused with warp-knowledge of the heretek Mechanicus Calixis faction of the Empyric Engineers. A handbreadth wide, it is much heavier than it looks and consumes power prodigiously. The dead keep their secrets, but sometimes a Radical must have those secrets. At great risk to the soul, it is possible to summon shades of the dead via the dark arts of the Anima Mori; hereteks of the Empyric Engineers use the speculum umbrae device to achieve this end. When active, the speculum crackles with energy as it draws forth visions of madness and dead souls formed from particles of warp-matter. The sane heretek employs immateria wards and servitor labor-proxies to avoid direct exposure. Commoners upon most Calixian worlds believe in ghosts: that the dead sometimes linger where they died, seeking vengeance or trapped by unfilled desires. Hive-world Ecclesiarchs preach against these beliefs and call ghosts the evidence of foul witchcraft. It is Calixian orthodoxy that all souls go before the God-Emperor—He protects, and no-one is overlooked. In contrast, Empyric Engineers assert that the empyrean records echoes of tormented death-throes and the mind that made them, ripples in the warp that drift across time to exert their influence upon the Materium. Regardless, ghosts raised by the speculum umbrae are not who they were; they are hollow shells of souls, indistinctly A tarot once cast by my sole remaining vat-psyker designated Cyclopea as the Black Pit of Failings, the poison draft that brings default and decrepitude to all who sip its bitter dregs. This is no more than the truth, for the tarot will always tell truth to those who do not want to hear it. I did not wish to hear the tarot then, and the price for that foolishness was paid. So many of my pledged adepts have died upon Cyclopea across the decades—and for what? To suppress no more than a plague of boils: the inconsequent tech-heresy of tinker-witches that festers upon that eternally dying world, springing forth afresh after each purge of sword and fire. But hidden by the buzzing of tinker-witch flies is Ammicus Tole, former Savant, sorcerer and arch-heretek—and so I have returned time and again to that world of dry rot and dust. The death of Ammicus Tole was my task, assigned by the God-Emperor’s hand upon the workings of fate. Yet the arch-heretek has escaped me thrice, the tinker-witches prosper, and a cult of tech-heresy worms beneath the ruins – and this despite the sacrifice of Ephisian, Toqueme, Balthas, and so many more. That is my failure. That I have eviscerated tech-witches who reach across the void, trapping Tole and his adorants upon a decaying world – that is the heretek’s failure. That the mind-rusted Magi of Cyclopea do little but hide within their Machine Temples, too weak to slay the heretek, too weak to call Excommunication upon a world as good as dead… again, failure. We all, most saintly to most vile, will die with our regrets. No matter the power you wield, there is always a road to failure and the death of trusted friends. At the end of that road lies Cyclopea: it is a cursed world, and to journey there will blacken your soul and taint your actions. formed of glowing warp-motes and filled out by the tides and evils of the empyrean. They may have the answer that a Radical seeks, or they may be screaming, glowing phantasms that try to possess the living. Only the strong-willed can stand before moaning warp-ghosts and compel answers to their questions.
 
 _Source: DH1 The Radical's Handbook, p. 195_
+
+#### Calling Upon the Dead
+
+Activating the speculum requires a great deal of power. A techpriest’s Luminen Charge is insufficient: more appropriate is the dedicated output of a manufactory plasma generator or orbital bulk-lifter’s enginarium. The Game Master should rule on the time, cost, and materials required to ready the speculum umbrae: bringing in power conduits, rerouting power flows, or using industrial capacitance cells. If a large energy store— such as a capacitance cell stack—is used in place of a generator or enginarium, then the speculum can only remain active for 2d10 Rounds before draining the store. Once emplaced and powered, activating a speculum requires either a Very Hard (–30) Tech-Use, Difficult (–10) Forbidden Lore (Warp), or Ordinary (+10) [Forbidden Lore](../skills/forbidden-lore-skill.md) (Archeotech) Test. If the Test succeeds, roll on the table below with a +10 bonus for every Degree of Success. Summoned shades remain for a few minutes at most before the Speculum’s hold over their substance fades. If shades appear, everyone within 25 meters of the Speculum gains 1d10 Corruption points from exposure to warp-motes, and the location becomes permanently warp-tainted—obviously haunted and cursed even for non-psykers.
+
+What the roll brings, and the profile of the shades: [Shade of the Speculum](../creatures/shade-of-the-speculum.md).
+
+_Source: DH1 The Radical's Handbook, p. 196_
 
 ## Stalker Flares
 

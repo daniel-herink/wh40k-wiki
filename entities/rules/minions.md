@@ -2,10 +2,10 @@
 title: "Minions"
 slug: minions
 type: rules
-created: 2026-12-28
-updated: 2026-12-28
+created: 2026-12-29
+updated: 2026-12-29
 lines: [bc]
-tags: [rules, black-crusade, line-bc]
+tags: [rules, line-bc]
 sources:
   - "bc/bc-core-rulebook p136"
   - "bc/bc-core-rulebook p137"
@@ -23,7 +23,7 @@ sources:
 
 # Minions
 
-**See also:** [Hordes](../rules/hordes.md), [Daemon Engines](daemon-engines.md), [Tainted Servitor](../creatures/tainted-servitor.md), [Alcian Saboteur](../creatures/alcian-saboteur.md)
+**See also:** [Hordes](hordes.md), [Daemon Engines](../dark-arts/daemon-engines.md), [Tainted Servitor](../creatures/tainted-servitor.md), [Alcian Saboteur](../creatures/alcian-saboteur.md)
 
 ## Black Crusade
 
@@ -45,7 +45,7 @@ When a Heretic takes a Minion Talent (either Greater Minion of Chaos, Minion of 
 
 #### Errata and FAQ
 
-**Question:** What is the Corruption and [Infamy](../rules/infamy.md#infamy-bc) for a new Minion?
+**Question:** What is the Corruption and Infamy for a new Minion?
 
 **Answer:** Minions, as they are mere followers, have zero Infamy and Corruption.
 

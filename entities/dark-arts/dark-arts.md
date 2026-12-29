@@ -3,7 +3,7 @@ title: "Dark Arts"
 slug: dark-arts
 type: index
 created: 2026-12-28
-updated: 2026-12-28
+updated: 2026-12-29
 lines: [dh1, bc, dh2]
 tags: [rules, dark-arts, index, line-dh1, line-bc, line-dh2]
 sources:
@@ -32,3 +32,6 @@ sources:
 | [True Names and Sacred Numbers](true-names-and-sacred-numbers.md) | BC, DH2 | learning and making up True Names, the number of each god |
 | [Dark Pacts](dark-pacts.md) | DH1, BC, DH2 | striking a bargain, pacts and their boons, the price |
 | [Unholy Relics and Wards](unholy-relics-and-wards.md) | DH1, DH2 | occult artefacts, pentagramatic wards, Daemonic Remnants |
+| [Legacy Weapons](legacy-weapons.md) | BC | effects, starting and elevating, history, Patterns and abilities, ownership, Daemon Legacy Weapons, inheriting, naming, destroying |
+| [Daemon Engines](daemon-engines.md) | BC | creating the shell, binding the Daemon, Daemon Engine Traits, Daemon Engines as Minions, critical hits |
+| [Glorifying Acts and Infamous Acquisitions](glorifying-acts.md) | BC | acts that win the notice of the four gods, their rewards, limits to Infamy; acquisitions for the truly infamous |

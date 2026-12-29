@@ -3,7 +3,7 @@ title: "Wrangling"
 slug: wrangling-skill
 type: skill
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-29
 lines: [dh1, rt, dw]
 tags: [skill, line-dh1, line-rt, line-dw]
 sources:
@@ -50,6 +50,40 @@ Despite the technological advancements of the Imperium, many worlds still rely o
 Any animal that’s been trained can be ridden without having to Test Wrangling. You simply climb onto the mount (a Half Action) and ride off into the “setting suns”. Should the animal be unfriendly (i.e. it has not been trained), odds are that if you manage to get into the saddle, you won’t stay there for long. To calm such an animal so you can ride it, you must make a Wrangling Test with a Difficulty depending on the beast’s Disposition (set by the GM and accounting for your appearance, the animal’s mood and the circumstances of the encounter). On a successful Test, you may climb up and ride. On a failure, the beast objects and tries to throw you off, requiring a Difficult (–10) Agility Test. If you pass, you may attempt another Wrangling Test, otherwise you are thrown off (flying 1d5 metres in a random direction). To gain control over an uncontrolled beast, you must succeed on a number of Wrangling Tests equal to the mount’s Willpower Bonus. If you fail any of the Tests by four or more degrees, the beast is untameable and will never allow you to ride it; you’ll have to find another means of transport!
 
 _Source: DH1 The Inquisitor's Handbook, p. 245_
+
+### Training beasts (The Radical's Handbook)
+
+The various creatures and animals of the Calixis Sector can be more steadfast and loyal companions than many so-called allies. Properly trained, even wild creatures can become as devoted as a cyber-mastiff. However, not all members of the Inquisition view the use of xeno-beasts as orthodox, and depending on the type of creature, its mere presence can cause its master to be denounced as a heretic.
+
+**Expanded Wrangling**
+
+Even if one purchases a pre-trained animal from a carnivora, there will be a period of time where the animal and master will compete for primacy. Further training often takes many years, frequently strengthening the bond between the creature and its owner. However, whether breaking an untamed ursadon or teaching a bilge-rat a new trick, training is essential. For any training, the GM selects the appropriate Difficulty, Duration, and Time Interval for the animal in question from Table 4–3: Training Difficulty and Duration on page 141. The trainer must spend at least one hour a day with the animal during the Time Interval, and at the end of that interval, he makes a Wrangling Test and reduces the time remaining by one interval plus a number of additional intervals equal to the degrees of success. For each two degrees of failure, increase the necessary time by one interval. When the time remaining reaches zero, the behaviour has been trained.
+
+**Breaking the Beast**
+
+Bringing an animal in from the wild is a dangerous endeavour, requiring weeks of concentrated effort. More intelligent creatures may shorten this duration as they quickly learn to deal with humans and which behaviours reap rewards, but they can also use that comprehension to plot trouble—or escape. Before an animal has been broken from its natural behaviour, it will still act according to its instincts, including attacking the trainer, so precautions are advised.
+
+**Teaching the Basics**
+
+Once the creature is broken of its wild nature, the trainer may begin teaching the animal tricks and behaviours. These can be taught one at a time with any interval between instructions. Alternatively, if the group has a period of travel or inactivity, the GM can assume that the Acolytes spent the time training the animal, and grant the beast an appropriate level of training. One of the more complex behaviours taught to an animal is how to effectively work with its master in combat. Until this valuable lesson has been learned, the chaos and confusion of combat temporarily causes the animal to revert back to its natural behaviour. However, aggressively-natured nonmounts will not automatically run if the initial Wrangling Test is failed. There is a 50% chance that the creature will turn on the nearest individual in the confusion of the moment and attack. If more than one individual qualifies, the GM rolls randomly to determine the target.
+
+**Table 4–3: Training Difficulty & Duration**
+
+| Difficulty | Duration | Time Interval | Examples |
+|---|---|---|---|
+| Easy (+30) | 1d5 Hours | 1 Hour | Reinforcing natural behavior |
+| Routine (+20) | 2d5 Hours | 1 Hour | Training simple tricks |
+| Ordinary (+10) | 1d5 Days | 1 Day | Training moderate tricks or simple behaviors |
+| Challenging (+0) | 2d5 Days | 1 Day | Saddle-breaking a mount |
+| Difficult (–10) | 1d5 Weeks | 1 Week | Breaking a wild beast |
+| Hard (–20) | 2d5 Weeks | 1 Week | Providing combat training |
+| Very Hard (–30) | 1d5 Months | 1Month | Teaching very complex behaviors |
+
+**Mounts**
+
+Virtually any beast of appropriate size can be used as a mount if properly trained, but those not taught to deal with the sights and sounds of combat are far less reliable in a fight.
+
+_Source: DH1 The Radical's Handbook, p. 141–142_
 
 ## Rogue Trader
 

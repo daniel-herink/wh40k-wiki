@@ -278,8 +278,10 @@ def main() -> int:
                     body += [cite(s[0], run), ""]
                     run = []
         pages[slug] = [*front(title, slug, "rules", list(spec), dict.fromkeys(src)), f"**See also:** {SEE[slug]}", "", *body]
+    from build_black_crusade import FOLDER, SPEC as BC_SPEC      # imported here: it uses this module
+    more = [[f"[{t}]({s}.md)", "BC", c] for s, (t, c, _) in BC_SPEC.items() if FOLDER[s] == "dark-arts"]
     pages["dark-arts"] = [*front("Dark Arts", "dark-arts", "index", LINES, [f'  - "{meta[b]["line"]}/{b}"' for b in BOOKS if b != GK]),
-                          *md(["Page", "Game lines", "Contents"], [[f"[{t}]({s}.md)", ", ".join(x.upper() for x in sp), c] for s, (t, c, sp) in SPEC.items()])]
+                          *md(["Page", "Game lines", "Contents"], [[f"[{t}]({s}.md)", ", ".join(x.upper() for x in sp), c] for s, (t, c, sp) in SPEC.items()] + more)]
     used.add(f"{GK} 1-4")                                    # on rules/infamy.md
     weapons, rows = {}, text[RH]
     for h, slug in SPECIAL.items():

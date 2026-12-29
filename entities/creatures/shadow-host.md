@@ -3,7 +3,7 @@ title: "Shadow Host"
 slug: shadow-host
 type: creature
 created: 2026-12-25
-updated: 2026-12-28
+updated: 2026-12-29
 lines: [bc]
 tags: [creature, daemons-unaligned, line-bc]
 sources:
@@ -51,7 +51,7 @@ _Source: BC Tome of Decay, p. 123_
 
 ## Description
 
-Records scattered across the Vortex claim that deep within the Frozen Heart lays a device of immense power. Spoken of as some unknowable dynamo, many believe it keeps the Vortex moving and that without it the Vortex would burn itself out in moments. Like the Frozen Heart itself, even the most oftrepeated tales contradict one another with some claiming the dynamo is an ancient machine of alien construction, while others describe it as the first [Daemon Engine](../black-crusade/daemon-engines.md), infused with the power of four warring Greater Daemons. Others insist the Warp itself created the device, and that it is a mighty Chaos jewel unattainable by mortal hands—a glittering reminder that the true extent of divine power ever hangs just out of reach of all mortals who seek to claim it. Still more wicked whisperers postulate that it is a test, a challenge put forth by the Chaos Gods to their followers, with one simple goal: to winnow the weak from the strong, and give aspiring champions a rock upon which their limitless desires can crash, an unforgiving cliff that shatters their bodies and souls. Whatever this unhallowed relic truly is, tens of thousands have died in its pursuit, and none can claim to have ever laid eyes upon it and lived to reveal its nature.
+Records scattered across the Vortex claim that deep within the Frozen Heart lays a device of immense power. Spoken of as some unknowable dynamo, many believe it keeps the Vortex moving and that without it the Vortex would burn itself out in moments. Like the Frozen Heart itself, even the most oftrepeated tales contradict one another with some claiming the dynamo is an ancient machine of alien construction, while others describe it as the first [Daemon Engine](../dark-arts/daemon-engines.md), infused with the power of four warring Greater Daemons. Others insist the Warp itself created the device, and that it is a mighty Chaos jewel unattainable by mortal hands—a glittering reminder that the true extent of divine power ever hangs just out of reach of all mortals who seek to claim it. Still more wicked whisperers postulate that it is a test, a challenge put forth by the Chaos Gods to their followers, with one simple goal: to winnow the weak from the strong, and give aspiring champions a rock upon which their limitless desires can crash, an unforgiving cliff that shatters their bodies and souls. Whatever this unhallowed relic truly is, tens of thousands have died in its pursuit, and none can claim to have ever laid eyes upon it and lived to reveal its nature.
 
 Despite the contradictory tales, one common thread runs among them. Many tales of glory and doom point towards the Frozen Heart’s southern pole as the entrance to wherever the dynamo exists, and almost every tale recounts the terrifying wardens that converge on all who dare approach this entryway. Described by the inhabitants of the Screaming Vortex as restless ghosts or ætheric echoes of aeons long-past, these shadows take the form of fallen heroes and damned heretics. Silent, implacable, and seemingly unstoppable, they power towards their victims and leave nothing behind except the eternally resounding screams of the dead.
 
