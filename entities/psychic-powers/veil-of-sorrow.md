@@ -3,7 +3,7 @@ title: "Veil of Sorrow"
 slug: veil-of-sorrow
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-27
+updated: 2026-12-29
 lines: [rt]
 tags: [psychic-power, phantasmancy, line-rt, fan-made]
 sources:
@@ -20,7 +20,7 @@ Discipline: [Phantasmancy](../psychic-disciplines/phantasmancy.md)
 
 | Source | Page | Authority | XP cost | Prerequisites | Action | Focus Power | Range | Sustained | Subtype |
 |---|---|---|---|---|---|---|---|---|---|
-| RT The Fringe is Yours | 63 | fan | — | — | Free Action | Not opposed | 1 meter x PR | Yes | — |
+| RT The Fringe is Yours | 63 | fan | Free (300 xp) | — | Free Action | Not opposed | 1 meter x PR | Yes | — |
 
 ## Who can take it
 

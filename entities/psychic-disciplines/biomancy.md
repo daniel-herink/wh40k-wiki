@@ -3,7 +3,7 @@ title: "Biomancy"
 slug: biomancy
 type: psychic-discipline
 created: 2026-12-23
-updated: 2026-12-24
+updated: 2026-12-29
 lines: [dh1, rt, bc, ow, dh2]
 tags: [psychic-discipline, line-dh1, line-rt, line-bc, line-ow, line-dh2]
 sources:
@@ -97,7 +97,13 @@ _Source: DH1 Core Rulebook, p. 170_
 
 ### RT Converted Dark Heresy Psychic Powers (fan)
 
-Activation Time: Half Action Range: Self Sustained: Yes Power Scale: Reflected primarily in psychic techniques. Technique Trees: Biomedicae, Biogladius
+#### The Biomancy Discipline
+
+- **Activation Time:** Half Action
+- **Range:** Self
+- **Sustained:** Yes
+- **Power Scale:** Reflected primarily in psychic techniques.
+- **Technique Trees:** Biomedicae, Biogladius
 
 _Source: RT Converted Dark Heresy Psychic Powers (fan), p. 10_
 

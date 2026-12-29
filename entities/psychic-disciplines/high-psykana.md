@@ -3,7 +3,7 @@ title: "High Psykana"
 slug: high-psykana
 type: psychic-discipline
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2026-12-29
 lines: [rt]
 tags: [psychic-discipline, line-rt, fan-made]
 sources:
@@ -47,7 +47,13 @@ The High Psykana discipline is limited to the Skink Oracles that practice it. Of
 
 _Source: RT The Fringe is Yours (fan), p. 32_
 
-Activation Time: Full Action Maintainable: Yes Range: 5m x Psy Rating [Focus Power Test](../psychic-rules/using-psychic-powers.md): Willpower Power Scale: At Psy Rating 1-3, the Psyker shows no outward effects, other than the normal weird feeling everybody gets when around one. At Psy Rating 4-6, the Psyker seems far away, as if he simultaneously exists partway between the present and an older, ancient time. At Psy Rating 7+, the Psyker exudes an air of confidence as he manipulates fundamental forces of the universe, but the dull voices and visages of the long-dead past slowly become audible and visible to those nearby…
+#### The High Psykana Discipline
+
+- **Activation Time:** Full Action
+- **Maintainable:** Yes
+- **Range:** 5m x Psy Rating
+- **[Focus Power Test](../psychic-rules/using-psychic-powers.md):** Willpower
+- **Power Scale:** At Psy Rating 1-3, the Psyker shows no outward effects, other than the normal weird feeling everybody gets when around one. At Psy Rating 4-6, the Psyker seems far away, as if he simultaneously exists partway between the present and an older, ancient time. At Psy Rating 7+, the Psyker exudes an air of confidence as he manipulates fundamental forces of the universe, but the dull voices and visages of the long-dead past slowly become audible and visible to those nearby…
 
 The High Psykana Discipline contains two Basic techniques – Drain Psykana and Soul Quench. For a Skink Oracle, these powers are free at character generation. For any other character, they are 300 XP.
 

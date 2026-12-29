@@ -879,6 +879,9 @@
   ]
  },
  "facts": {
+  "rt-the-fringe-is-yours|Veil of Sorrow": {
+   "value": "Free (300 xp)"
+  },
   "rt-corerulebook|Astral Telepathy": {
    "action": "Varies",
    "sustained": "No"

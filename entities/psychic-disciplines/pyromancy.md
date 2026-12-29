@@ -3,7 +3,7 @@ title: "Pyromancy"
 slug: pyromancy
 type: psychic-discipline
 created: 2026-12-23
-updated: 2026-12-24
+updated: 2026-12-29
 lines: [dh1, rt, bc, ow, dh2]
 tags: [psychic-discipline, line-dh1, line-rt, line-bc, line-ow, line-dh2]
 sources:
@@ -91,7 +91,14 @@ _Source: DH1 Core Rulebook, p. 175_
 
 ### RT Converted Dark Heresy Psychic Powers (fan)
 
-Activation Time: Half Action Range: 5 x Psy Rating Sustained: Yes Power Scale: Reflected primarily in psychic techniques. Technique Trees: Pyrotechnics Special: Any Pyromancy Techniques that deal damage may light their victims on fire.
+#### The Pyromancy Discipline
+
+- **Activation Time:** Half Action
+- **Range:** 5 x Psy Rating
+- **Sustained:** Yes
+- **Power Scale:** Reflected primarily in psychic techniques.
+- **Technique Trees:** Pyrotechnics
+- **Special:** Any Pyromancy Techniques that deal damage may light their victims on fire.
 
 _Source: RT Converted Dark Heresy Psychic Powers (fan), p. 7_
 

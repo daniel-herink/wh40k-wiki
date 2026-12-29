@@ -541,6 +541,22 @@ def opened_by(tree, name):
     return [n for n in near if n in seen and down(n, name)] if name != tree["top"] else []
 
 
+PROFILE = r"Activation Time|Maintainable|Range|Sustained|Focus Power Test|Power Scale|Technique Trees|Special"
+PROFILE_NOTE = {("rt-the-fringe-is-yours", "Phantasmancy"): [
+    "_Note: the paragraph above is printed this way. \u201cHigh Psykana\u201d is carried over from that Discipline and means Phantasmancy; \u201cVeil of Tears\u201d is the power the book itself heads Veil of Sorrow._"]}
+
+
+def profile_lines(text):
+    """A discipline's own stat line, run together in one paragraph: a list item per label."""
+    out = []
+    for t in text:
+        if t.startswith("Activation Time:"):
+            out += [re.sub(rf"^({PROFILE}):", r"- **\1:**", x) for x in re.split(rf" (?=(?:{PROFILE}): )", t)]
+        else:
+            out.append(t)
+    return out
+
+
 def spaced(text):
     """Blank line after each paragraph, none between list items."""
     out = []
@@ -619,7 +635,7 @@ def collect(args, meta, tables):
                 if first_ and "scale" in first_[0]:            # RT: a discipline's own stat line is that of its basic technique
                     basic = first_[0]
                     if slug in SCALE_ON_PAGE:
-                        about.setdefault(disc, []).append((slug, page, whole(body)))
+                        extra.setdefault(disc, []).append((slug, page, f"The {disc} Discipline", profile_lines(whole(body)) + PROFILE_NOTE.get((slug, disc), [])))
                     continue
                 got = parse(whole(body)) if a or start in POWER_STARTS else None
                 if a == 0 and not got or key(sec[a][1]) == start and not got:
