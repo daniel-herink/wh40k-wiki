@@ -3,7 +3,7 @@ title: "Drecarus"
 slug: drecarus
 type: npc
 created: 2026-12-25
-updated: 2026-12-27
+updated: 2026-12-29
 lines: [rt]
 tags: [npc, dark-eldar, line-rt]
 sources:
@@ -47,7 +47,7 @@ sources:
 
 ### Special rules
 
-**Binary Toxin:** Drecarus’ pistols are loaded with poisons that are virulent enough in their own right, but which in combination cause far more spectacular and gruesome results. If a creature is wounded by both of Drecarus’ stinger pistols in the same turn and fails both Toughness Tests from their [Toxic](../qualities/toxic-quality.md) Quality, then ignore the weapons’ normal Toxic Damage—instead, the victim suffers 2d10+5 Explosive Damage that ignores Armour and Toughness, and must roll on Table 5–5: Hallucinogen Effects on page 126 of the ROGUE TRADER Core Rulebook.
+**Binary Toxin:** Drecarus’ pistols are loaded with poisons that are virulent enough in their own right, but which in combination cause far more spectacular and gruesome results. If a creature is wounded by both of Drecarus’ stinger pistols in the same turn and fails both Toughness Tests from their [Toxic](../qualities/toxic-quality.md) Quality, then ignore the weapons’ normal Toxic Damage—instead, the victim suffers 2d10+5 Explosive Damage that ignores Armour and Toughness, and must roll on [Table 5–5: Hallucinogen Effects](../qualities/hallucinogenic-quality.md#hallucinogen-effects-rt) on page 126 of the ROGUE TRADER Core Rulebook.
 
 _Source: RT The Soul Reaver, p. 121_
 

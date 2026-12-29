@@ -310,8 +310,7 @@ def waaagh(rows, tables):
         out += [f"### {t['heading']} (RT)", "", f"**{t['title']}**", ""]
         out += md([["Roll", "Effect"], *([r, f"**{n}:** {x}"] for r, n, x in t["rows"])])
     text = "\n".join(out)
-    for old, new in (("the Deff Wave Psychic", "the [Deff Wave](../psychic-powers/deff-wave.md) Psychic"), ("2d10 Squigs", "2d10 [Squigs](../creatures/squig.md)"),
-                     ("Table 5–5: Hallucinogen Effects", "[Table 5–5: Hallucinogen Effects](../gear/grenades-and-missiles.md#hallucinogen-grenade)")):
+    for old, new in (("the Deff Wave Psychic", "the [Deff Wave](../psychic-powers/deff-wave.md) Psychic"), ("2d10 Squigs", "2d10 [Squigs](../creatures/squig.md)")):
         if text.count(old) != 1:
             raise SystemExit(f"{NAVIS}: {old!r} found {text.count(old)} times")
         text = text.replace(old, new)

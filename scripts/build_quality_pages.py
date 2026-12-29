@@ -30,6 +30,9 @@ HAY = ("Haywire Field Effects", ["1–2", "3–4", "5–6", "7–8", "9–10"], 
 TABLES = [("dh1-core-rulebook", 130, "Table 5–6", "Overheats", ("Weapon Overheating", ["1–5", "6–8", "9–10"], ["The firer must make", "The firer takes 1d10", "The weapon explodes"])),
           ("dh1-the-lathe-worlds", 62, "TABLE 2–8", "Haywire", ("Haywire Field Strengths", *HAY[1:])), ("bc-core-rulebook", 151, "Table 5-1", "Hallucinogenic", HALL), ("bc-core-rulebook", 152, "Table 5–2", "Haywire", HAY),
           ("ow-core-rulebook", 171, "Table 6-7", "Hallucinogenic", HALL), ("ow-core-rulebook", 172, "Table 6– 8", "Haywire", HAY), ("dh2-core-rulebook", 147, "### Table 5–3", "Hallucinogenic", HALL), ("dh2-core-rulebook", 148, "### Table 5–4", "Haywire", HAY)]
+# tables of lines that have no such quality, but roll on the table for grenades, poisons and powers: (book, page, start, heading, printed title, rolls)
+D100 = ["01–10", "11–20", "21–30", "31–40", "41–50", "51–60", "61–70", "71–80", "81–90", "91–00"]
+HALL_OLD = [("dh1-core-rulebook", 138, "#### Table 5–8", "Hallucinogen Effects (DH1)", "Table 5–8: Hallucinogen Effects"), ("rt-corerulebook", 127, "Bugsbugs", "Hallucinogen Effects (RT)", "Table 5–5: Hallucinogen Effects")]
 CRAFT = [("dh1-core-rulebook", "Weapons", 129, "Poor: These cheaply", "#"), ("dh1-core-rulebook", "Armour", 145, "Poor: Badly fitted", "#"), ("rt-corerulebook", "Weapons", 116, "All the weapons detailed here", "they must"), ("rt-corerulebook", "Armour", 138, "All the types of armour", "#"),
          ("dw-corerulebook", "Weapons", 148, "All weapon listings portray", "#"), ("dw-corerulebook", "Armour", 166, "All the types of armour detailed", "#"), ("bc-core-rulebook", "General", 147, "Craftsmanship represents the quality", "#"), ("bc-core-rulebook", "Ranged weapons", 148, "Poor: Shoddy", "#"),
          ("bc-core-rulebook", "Melee weapons", 148, "Poor: Lax", "#"), ("bc-core-rulebook", "Armour", 148, "Poor: Badly", "#"), ("ow-core-rulebook", "Ranged weapons", 168, "Poor: Shoddy", "Table"), ("ow-core-rulebook", "Melee weapons", 168, "Poor: Lax", "#"), ("ow-core-rulebook", "Armour", 168, "Poor: Badly", "#"),
@@ -66,7 +69,7 @@ def table(rows, book, page, start, spec):
     out = [f"**{title}**", "", "| Roll | Effect |", "|---|---|"]
     for n, (label, i, j) in enumerate(zip(labels, at, at[1:] + [len(text)])):
         x = text[i:j].strip()
-        x = re.sub(r"(?<=[.!?]) \d+[–-]\d+$", "", x)         # the number of the next row
+        x = re.sub(r"(?<=[.!?)]) \d+[–-]\d+$", "", x).replace("/ ", "/")         # the number of the next row
         x = re.sub(rf" (?:{label.replace('–', '[–-]')})(?= )", "", x, count=1)
         out.append(f"| {label} | {x} |")
     return "\n".join(out), range(a, z)
@@ -194,6 +197,20 @@ def main() -> int:
         if (trait := args.out / f"traits/{slug(name).removesuffix('-quality')}.md").exists():
             intro += [f"Trait of the same name: [{name}](../traits/{trait.name}).", ""]
         pages[f"{slug(name)}.md"] = render(name, xs, slug(name), meta, today, "quality", [f"{kind}-quality"], intro, alike)
+
+    out, src = [], []
+    for b, page, start, head, title in HALL_OLD:
+        t = table(load(b), b, page, start, (title, D100, HALL[2]))[0]
+        out += [f"### {head}", "", t, "", f"_Source: {source_label({'slug': b, 'line': meta[b]['line']}, meta)}, p. {page}_", ""]
+        src.append(f'  - "{meta[b]["line"]}/{b} p{page}"')
+    p = pages["hallucinogenic-quality.md"]
+    for old, new in (("lines: [bc,", "lines: [dh1, rt, bc,"), ("weapon-quality, line-bc", "weapon-quality, line-dh1, line-rt, line-bc"), ("sources:\n", "sources:\n" + "\n".join(src) + "\n"),
+                     ("Quality of: weapons.\n", "Quality of: weapons.\n\nDark Heresy (1st ed.) and Rogue Trader have no quality of this name. Their [Hallucinogen Grenade](../gear/grenades-and-missiles.md#hallucinogen-grenade) and other items and "
+                      "powers roll on a table of their own: [DH1](#hallucinogen-effects-dh1), [RT](#hallucinogen-effects-rt).\n")):
+        if p.count(old) != 1:
+            raise SystemExit(f"Hallucinogenic: {old!r} found {p.count(old)} times")
+        p = p.replace(old, new)
+    pages["hallucinogenic-quality.md"] = p.rstrip() + "\n\n## Tables without the quality\n\n" + "\n".join(out)
 
     def front(title, s, kind, src, lines):
         return ["---", f"title: {title}", f"slug: {s}", f"type: {kind}", f"created: {today}", f"updated: {today}", f"lines: [{', '.join(lines)}]", "tags: [" + ", ".join(["quality", *(f"line-{x}" for x in lines)]) + "]", "sources:", *(f'  - "{x}"' for x in dict.fromkeys(src)), "---", "", f"# {title}", ""]

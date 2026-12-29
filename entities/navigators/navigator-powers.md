@@ -3,7 +3,7 @@ title: "Navigator Powers"
 slug: navigator-powers
 type: rules
 created: 2026-12-27
-updated: 2026-12-27
+updated: 2026-12-29
 lines: [rt]
 tags: [rules, navigators, line-rt]
 sources:
@@ -430,11 +430,11 @@ _Source: RT The Navis Primer, p. 91_
 
 While many Navigators simply focus on wreaking as much destruction as possible by revealing the Warp to their foes with powers like Lidless Stare, some Navigators prefer to act with more subtlety and train themselves to cast projections of the true face of that hellish dimension, causing even the most stout-hearted of warriors to collapse to their knees and weep as their sanity unravels.
 
-**Novice:** This is a gaze power, as described on page 180 of the Rogue Trader Core Rulebook. The Navigator makes an Opposed Willpower Test versus any living creature (which excludes Daemons, machines, and other non-living creatures) that looks into his Warp Eye. If a target is unable to avoid the Navigator’s baleful stare, it must immediately roll on Table 5–5: Hallucinogen Effects (see page 126 of the Rogue Trader Core Rulebook); the effects of the power last for a number of Rounds equal to the Degrees of Success by which the Navigator won the Opposed Test. Due to the strain of containing his power to mere visions, the Navigator gains 1 level of Fatigue.
+**Novice:** This is a gaze power, as described on page 180 of the Rogue Trader Core Rulebook. The Navigator makes an Opposed Willpower Test versus any living creature (which excludes Daemons, machines, and other non-living creatures) that looks into his Warp Eye. If a target is unable to avoid the Navigator’s baleful stare, it must immediately roll on [Table 5–5: Hallucinogen Effects](../qualities/hallucinogenic-quality.md#hallucinogen-effects-rt) (see page 126 of the Rogue Trader Core Rulebook); the effects of the power last for a number of Rounds equal to the Degrees of Success by which the Navigator won the Opposed Test. Due to the strain of containing his power to mere visions, the Navigator gains 1 level of Fatigue.
 
-**Adept:** As per Novice, but if the target is affected it must add +20 to the result of its roll on Table 5–5: Hallucinogen Effects and automatically gains 2 Insanity Points. If the Navigator fails the Test, he gains 1 Insanity Point in addition to the other effects.
+**Adept:** As per Novice, but if the target is affected it must add +20 to the result of its roll on [Table 5–5: Hallucinogen Effects](../qualities/hallucinogenic-quality.md#hallucinogen-effects-rt) and automatically gains 2 Insanity Points. If the Navigator fails the Test, he gains 1 Insanity Point in addition to the other effects.
 
-**Master:** As per Adept, but if the target is affected it must instead roll twice on Table 5–5: Warp Travel Hallucinations with a +50 to each result and gains 1d5+1 Insanity Points. If the Navigator fails the Test, he rolls on Table 5–5: Hallucinogen Effects and suffers the result of his roll in addition to the other effects.
+**Master:** As per Adept, but if the target is affected it must instead roll twice on Table 5–5: Warp Travel Hallucinations with a +50 to each result and gains 1d5+1 Insanity Points. If the Navigator fails the Test, he rolls on [Table 5–5: Hallucinogen Effects](../qualities/hallucinogenic-quality.md#hallucinogen-effects-rt) and suffers the result of his roll in addition to the other effects.
 
 **Note:** The Master level names “Table 5–5: Warp Travel Hallucinations”; that table is Table 2–5 of The Navis Primer. Table 5–5 is Hallucinogen Effects in the Core Rulebook.
 

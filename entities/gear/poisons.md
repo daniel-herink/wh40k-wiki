@@ -66,7 +66,7 @@ _Source: DH1 Game Master's Kit, p. 31_
 
 ### Description
 
-This is derived from the venom of the Black Janix snake found on the death world of Woe in the Josian Reach. Victims, who survive, are traumatised by the horrific hallucinations this deadly venom brings (victims must also roll on the Hallucinogen Effects Table on page 137 of Dark Heresy).
+This is derived from the venom of the Black Janix snake found on the death world of Woe in the Josian Reach. Victims, who survive, are traumatised by the horrific hallucinations this deadly venom brings (victims must also roll on the [Hallucinogen Effects Table](../qualities/hallucinogenic-quality.md#hallucinogen-effects-dh1) on page 137 of Dark Heresy).
 
 _Source: DH1 Game Master's Kit, p. 32_
 

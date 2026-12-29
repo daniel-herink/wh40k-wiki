@@ -3,7 +3,7 @@ title: "Encounter Sites"
 slug: encounter-sites
 type: rules
 created: 2026-12-27
-updated: 2026-12-27
+updated: 2026-12-29
 lines: [rt]
 tags: [rules, planetside-adventures, line-rt]
 sources:
@@ -178,7 +178,7 @@ Humanity is far from the most dangerous creature in the galaxy, though it might 
 
 | 1d5 Roll | Encounter |
 |---|---|
-| 1 | Hallucinogenic Spores: There are many ways in which xenoform regions repel intruders. One method is to introduce airborne toxins or contaminants that react with the physiology of sentient creatures by causing terrifying hallucinations. Each Explorer who enters a zone filled with such contaminants must make a Hard (–20) Toughness Test or roll on Table 5–5: Hallucinogen Effects (see page 126 of the ROGUE TRADER Core Rulebook). |
+| 1 | Hallucinogenic Spores: There are many ways in which xenoform regions repel intruders. One method is to introduce airborne toxins or contaminants that react with the physiology of sentient creatures by causing terrifying hallucinations. Each Explorer who enters a zone filled with such contaminants must make a Hard (–20) Toughness Test or roll on [Table 5–5: Hallucinogen Effects](../qualities/hallucinogenic-quality.md#hallucinogen-effects-rt) (see page 126 of the ROGUE TRADER Core Rulebook). |
 | 2 | Shifting Maze: Some alien creatures can dynamically bend their environment to their whim, moving organic or even seemingly inorganic structures to and fro as they please within their dominion. When the Explorers traipse into a place where a native organism is changing the terrain, they must make a Very Hard (–30) Navigate (Surface) or Logic Test to make their way through the shifting environment. If no Explorer succeeds, they simply make no progress, passing the same trees over and over again and wandering into one more Hazard from this chart before they can attempt the Test again. If the Explorers realise that the environment is actively shifting around them, and modify their methods to compensate, they gain a +20 bonus on these Tests. |
 | 3 | Oppressive Mind: Creatures capable of bending entire environments to their own ends are often intelligent—even if only in a gestalt and instinctive sense—and possessed of a terrifying will to survive. If the Explorers stumble into a particularly vital area, this desire manifests itself not only in pitfalls and defenders, but in a raw, mental force that pushes all but the most iron-willed to their knees. When the Explorers enter such an area, they must make a Hard (–20) Willpower Test. Any Explorers who fail suffer 1d10+5 Intelligence and Perception Damage, which they remove immediately upon exiting the xenoform region. |
 | 4 | Acid Pool: Xenoform regions often create areas in which the life form that dominates the environment can digest its food—either in large, secondary stomachs or pools filled with biting acid. The Explorers stumble across such a pit, concealed beneath some form of cover, and must make a Hard (–20) Agility Test to avoid falling in and suffering 1d5 Impact Damage that ignores Armour and Toughness Bonus per Round until they can escape. Note that due to the smell, the Explorers gain a +20 bonus to any Awareness or other Exploration Skill Tests to notice or find the pit before falling into it. |

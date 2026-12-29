@@ -3,10 +3,12 @@ title: "Hallucinogenic"
 slug: hallucinogenic-quality
 type: quality
 created: 2026-12-26
-updated: 2026-12-26
-lines: [bc, ow, dh2]
-tags: [quality, weapon-quality, line-bc, line-ow, line-dh2]
+updated: 2026-12-29
+lines: [dh1, rt, bc, ow, dh2]
+tags: [quality, weapon-quality, line-dh1, line-rt, line-bc, line-ow, line-dh2]
 sources:
+  - "dh1/dh1-core-rulebook p138"
+  - "rt/rt-corerulebook p127"
   - "bc/bc-core-rulebook p150"
   - "ow/ow-core-rulebook p171"
   - "dh2/dh2-core-rulebook p147"
@@ -15,6 +17,8 @@ sources:
 # Hallucinogenic
 
 Quality of: weapons.
+
+Dark Heresy (1st ed.) and Rogue Trader have no quality of this name. Their [Hallucinogen Grenade](../gear/grenades-and-missiles.md#hallucinogen-grenade) and other items and powers roll on a table of their own: [DH1](#hallucinogen-effects-dh1), [RT](#hallucinogen-effects-rt).
 
 ## Sources
 
@@ -67,3 +71,43 @@ Where most weapons seek to harm the body, those with this quality seek to damage
 | 10 | The worms! The character desperately tries to remove a massive fanged worm he thinks is slowly winding its way up his leg. If holding a gun, he shoots himself with it or, if not, he hits himself in the leg with whatever melee weapon he is holding. If the character is currently holding no weapon, he draws a random weapon from those he carries and attacks himself with it. Randomly determine which leg the character believes to be trapped by the worm. The attack automatically inflicts a single hit with 1d5 degrees of success that deals damage normally. |
 
 _Source: DH2 Core Rulebook, p. 147_
+
+## Tables without the quality
+
+### Hallucinogen Effects (DH1)
+
+**Table 5–8: Hallucinogen Effects**
+
+| Roll | Effect |
+|---|---|
+| 01–10 | Bugsbugsbugsbugs! The character drops to the floor, flailing and screaming as he tries to claw off imaginary insects. The character counts as being Stunned. |
+| 11–20 | My hands…! The character believes his hands have turned into slimy tentacles, or perhaps the flesh has begun to strip off the bone in bloody lumps. Regardless of the particulars, the character drops everything he is carrying and spends the duration staring at his hands and screaming. The character counts as being Stunned. |
+| 21–30 | They’re coming through the walls! The character sees gruesome aliens bursting through the walls/ceiling/floor/bushes and opens fire. The character must spend each Turn firing at a random piece of terrain within his line of sight. Any creatures caught in the line of fire are subject to attacks as normal. Each round, choose a new target at random (usually by assigning a number to a direction and rolling 1d10 to see where the character shoots—a 1 is at the ground and a 10 is in the air). |
+| 31–40 | Nobody can see me! The character believes he is invisible and wanders aimlessly, pulling faces at those around him. He waddles about in random directions each round, using a Full Action to move. The character retains his Reactions. |
+| 41–50 | I can fly! The sky looks so big and inviting, the character flaps his arms trying to imitate a ptera-squirrel. He may do nothing but jump up and down on the spot. If he is standing above ground level, he may throw himself off in a random direction, with the usual consequences for falling—appalling damage or death being the most usual outcomes. |
+| 51–60 | They’ve got it in for me… The character is overcome with paranoia, believing even his own comrades are out to get him. On the character’s Turn, he must move to a position of cover, getting out of line of sight from any other characters. He remains hidden until the effect ends. |
+| 61–70 | They got me, mother… The character believes that the gas is toxic and collapses to the floor as if dead—he counts as being helpless. Any other character who sees him “die” must pass an Intelligence Test or they think the character is dead too. |
+| 71–80 | I’ll take you all on! The character is filled with a burning rage and a desire for violence. The character enters a Frenzy (see page 116) and attacks the closest opponent. |
+| 81–90 | I’m only little! The character believes he has shrunk to half his normal size, and everything else is big and frightening now. All other characters count as having a Fear Rating of 3 to the character. |
+| 91–00 | The worms! The character desperately tries to remove a massive fanged worm he thinks is slowly winding its way up and around his leg. If holding a gun, he shoots himself with it, or if not, he hits himself in the leg with whatever melee weapon he is holding. If the character is currently holding no weapon whatsoever, he draws a random weapon from those he carries and attacks himself with it. Randomly determine which leg the character believes to be trapped by the worm. The attack hits automatically and deals normal damage. |
+
+_Source: DH1 Core Rulebook, p. 138_
+
+### Hallucinogen Effects (RT)
+
+**Table 5–5: Hallucinogen Effects**
+
+| Roll | Effect |
+|---|---|
+| 01–10 | Bugsbugsbugsbugs! The character drops to the floor, flailing and screaming as he tries to claw off imaginary insects. The character counts as being Stunned. |
+| 11–20 | My hands…! The character believes his hands have turned into slimy tentacles, or perhaps the flesh has begun to strip off the bone in bloody lumps. Regardless of the particulars, the character drops everything he is carrying and spends the duration staring at his hands and screaming. The character counts as being Stunned. |
+| 21–30 | They’re coming through the walls! The character sees gruesome aliens bursting through the walls/ceiling/floor/bushes and opens fire. The character must spend each Turn firing at a random piece of terrain within his line of sight. Any creatures caught in the line of fire are subject to attacks as normal. Each round, choose a new target at random. |
+| 31–40 | Nobody can see me! The character believes he is invisible and wanders aimlessly, pulling faces at those around him. He waddles about in random directions each round, using a Full Action to move. The character retains his Reactions. |
+| 41–50 | I can fly! The sky looks so big and inviting, the character flaps his arms trying to imitate a ptera-squirrel. He may do nothing but jump up and down on the spot. If he is standing above ground level, he may throw himself off in a random direction, with the usual consequences for falling—appalling damage or death being the most usual outcomes. |
+| 51–60 | They’ve got it in for me… The character is overcome with paranoia, believing even his own comrades are out to get him. On the character’s Turn, he must move to a position of cover, getting out of line of sight from any other characters. |
+| 61–70 | They got me, mother… The character believes that the gas is toxic and collapses to the floor as if dead—he counts as being helpless. Others who see him “die” must pass an Intelligence Test or they think the character is dead too. |
+| 71–80 | I’ll take you all on! The character is filled with a burning rage and a desire for violence. The character enters a Frenzy (see page 98) and attacks the closest opponent. |
+| 81–90 | I’m only little! The character believes he has shrunk to half his normal size, and everything else is big and frightening now. All other characters count as having a Fear Rating of 3 to the character. |
+| 91–00 | The worms! The character desperately tries to remove a massive fanged worm he thinks is slowly winding its way up and around his leg. He attacks one of his own legs (choose randomly) with whatever weapon is available. That attack hits automatically and deals normal damage. |
+
+_Source: RT Core Rulebook, p. 127_

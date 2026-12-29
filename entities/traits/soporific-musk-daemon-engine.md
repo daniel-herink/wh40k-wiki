@@ -24,6 +24,6 @@ Trait of the same name with other rules: [Soporific Musk](soporific-musk.md).
 
 ## Rules text
 
-An unearthly pleasant scent surrounds the engine, protecting it from melee combat. Any living target wishing to engage the Daemon Engine in melee combat must make a Difficult (–10) Toughness Test or suffer the effects of Table 5–1: Hallucinogenic Effects on page 150 of the Black Crusade Core Rulebook. Any creature immune to mind control is immune to this effect.
+An unearthly pleasant scent surrounds the engine, protecting it from melee combat. Any living target wishing to engage the Daemon Engine in melee combat must make a Difficult (–10) Toughness Test or suffer the effects of [Table 5–1: Hallucinogenic Effects](../qualities/hallucinogenic-quality.md) on page 150 of the Black Crusade Core Rulebook. Any creature immune to mind control is immune to this effect.
 
 _Source: BC Tome of Excess, p. 87_

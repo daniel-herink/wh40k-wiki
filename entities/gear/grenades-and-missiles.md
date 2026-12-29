@@ -3,7 +3,7 @@ title: "Grenades, Missiles and Explosives"
 slug: gear/grenades-and-missiles
 type: gear-category
 created: 2026-12-18
-updated: 2026-12-27
+updated: 2026-12-29
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [gear, grenades-and-missiles] 
 sources:
@@ -1050,15 +1050,11 @@ _Source: DH1 The Lost Dataslate (The Lathe Worlds Companion), p. 10_
 
 ### Description
 
-The exotic filament grenade carries compressed segments of monomolecular wire that expand into a cloud of deadly razor-sharp filaments on detonation, slicing through flesh and bone. Bugsbugsbugsbugs! The character drops to the floor, flailing and screaming as he tries to claw off imaginary insects. The 01–10 character counts as being Stunned. My hands…! The character believes his hands have turned into slimy tentacles, or perhaps the flesh has begun to strip off the bone in bloody lumps. Regardless of the particulars, the character drops everything he is carrying and spends the duration staring at his hands and screaming. The character counts as being Stunned. 11–20 They’re coming through the walls! The character sees gruesome aliens bursting through the walls/ceiling/floor/ bushes and opens fire. The character must spend each Turn firing at a random piece of terrain within his line of sight. Any creatures caught in the line of fire are subject to attacks as normal. Each round, choose a new target at random. 21–30 Nobody can see me! The character believes he is invisible and wanders aimlessly, pulling faces at those around him. He 31–40 waddles about in random directions each round, using a Full Action to move. The character retains his Reactions. I can fly! The sky looks so big and inviting, the character flaps his arms trying to imitate a ptera-squirrel. He may do nothing but jump up and down on the spot. If he is standing above ground level, he may throw himself off in a random direction, with the usual consequences for falling—appalling damage or death being the most usual outcomes. 41–50 They’ve got it in for me… The character is overcome with paranoia, believing even his own comrades are out to get 51–60 him. On the character’s Turn, he must move to a position of cover, getting out of line of sight from any other characters. They got me, mother… The character believes that the gas is toxic and collapses to the floor as if dead—he counts as 61–70 being helpless. Others who see him “die” must pass an Intelligence Test or they think the character is dead too.
+The exotic filament grenade carries compressed segments of monomolecular wire that expand into a cloud of deadly razor-sharp filaments on detonation, slicing through flesh and bone.
 
 _Source: RT Core Rulebook, p. 127 (described under “Xeno Filament”)_
 
-#### Rogue Trader – Eldar Character Guide (fan)
-
-The exotic filament grenade carries compressed segments of monomolecular wire that expand into a cloud of deadly razor-sharp filaments on detonation, slicing through flesh and bone.
-
-_Source: RT Eldar Character Guide, p. 47 (fan)_
+Same text in: RT Eldar Character Guide p. 47 (fan).
 
 ## Fire Bomb
 
@@ -1264,13 +1260,13 @@ _Source: DH1 The Inquisitor's Handbook, p. 177 (described under “Gunmetal Soli
 
 ### Description
 
-These kinds of grenades induce a variety of short-lived psychological states and delusions. Anyone within 10 metres of a detonating hallucinogen grenade must succeed on a Difficult (–10) Toughness Test or be overcome with delusions and hallucinations for 1d10 Rounds. Whilst affected, on the character’s Turn, roll d100. On a 50 or less, the character may act normally. On a 51–75, the character runs around screaming in response to some perceived weirdness. On a 76 or higher, the character attacks the closest creature to him, regardless of friend or foe, using whatever weapons he has. Optional Rule: When the character is first affected by a hallucination grenade, you can roll on Table 5–8: Hallucinogen Effects, page 137 to see how the character behaves for the next 1d10 Rounds.
+These kinds of grenades induce a variety of short-lived psychological states and delusions. Anyone within 10 metres of a detonating hallucinogen grenade must succeed on a Difficult (–10) Toughness Test or be overcome with delusions and hallucinations for 1d10 Rounds. Whilst affected, on the character’s Turn, roll d100. On a 50 or less, the character may act normally. On a 51–75, the character runs around screaming in response to some perceived weirdness. On a 76 or higher, the character attacks the closest creature to him, regardless of friend or foe, using whatever weapons he has. Optional Rule: When the character is first affected by a hallucination grenade, you can roll on [Table 5–8: Hallucinogen Effects](../qualities/hallucinogenic-quality.md#hallucinogen-effects-dh1), page 137 to see how the character behaves for the next 1d10 Rounds.
 
 _Source: DH1 Core Rulebook, p. 137_
 
 #### Rogue Trader
 
-These grenades induce a variety of short-lived psychological states. Anyone within 10 metres of a detonating hallucinogen grenade must succeed on a Difficult (–10) Toughness Test or be overcome with delusions and hallucinations for 1d10 Rounds. Respirators and sealed armour provide a +20 bonus to this Test. When the character is first affected by a hallucination grenade, roll on Table 5–5: Hallucinogen Effects, page 126 to see how the character behaves for the next 1d10 Rounds.
+These grenades induce a variety of short-lived psychological states. Anyone within 10 metres of a detonating hallucinogen grenade must succeed on a Difficult (–10) Toughness Test or be overcome with delusions and hallucinations for 1d10 Rounds. Respirators and sealed armour provide a +20 bonus to this Test. When the character is first affected by a hallucination grenade, roll on [Table 5–5: Hallucinogen Effects](../qualities/hallucinogenic-quality.md#hallucinogen-effects-rt), page 126 to see how the character behaves for the next 1d10 Rounds.
 
 _Source: RT Core Rulebook, p. 126_
 
@@ -1282,7 +1278,7 @@ _Source: BC Core Rulebook, p. 161_
 
 #### Only War
 
-These kinds of explosives induce a variety of short-lived psychological states and delusions. Anyone within 10 metres of a detonating hallucinogen explosive must succeed on a Difficult (–10) Toughness Test or be overcome with delusions and hallucinations for 1d10 Rounds. When the character is first affected by a hallucination, roll on Table 6–7: Hallucinogen Effects, page 170 to see how the character behaves for the next 1d10 Rounds.
+These kinds of explosives induce a variety of short-lived psychological states and delusions. Anyone within 10 metres of a detonating hallucinogen explosive must succeed on a Difficult (–10) Toughness Test or be overcome with delusions and hallucinations for 1d10 Rounds. When the character is first affected by a hallucination, roll on [Table 6–7: Hallucinogen Effects](../qualities/hallucinogenic-quality.md), page 170 to see how the character behaves for the next 1d10 Rounds.
 
 _Source: OW Core Rulebook, p. 183_
 
@@ -1926,7 +1922,7 @@ _Source: DH1 Daemon Hunter, p. 69_
 
 #### Dark Heresy (2nd ed.)
 
-Psychotroke grenades release a pungent, sweet-smelling psychoreactive nerve agent considerably more potent than typical hallucinogen grenades. The special nature of the gas means that even environmentally-sealed armour offers no protection. Respirators and sealed armour grant no bonuses against these grenades. For every degree of failure on a Toughness test to resist the grenade’s effects, add +1 to the roll (to a maximum of 10) on Table 5–3: Hallucinogen Effects from page 146 of the DARK HERESY Core Rulebook.
+Psychotroke grenades release a pungent, sweet-smelling psychoreactive nerve agent considerably more potent than typical hallucinogen grenades. The special nature of the gas means that even environmentally-sealed armour offers no protection. Respirators and sealed armour grant no bonuses against these grenades. For every degree of failure on a Toughness test to resist the grenade’s effects, add +1 to the roll (to a maximum of 10) on [Table 5–3: Hallucinogen Effects](../qualities/hallucinogenic-quality.md#dark-heresy-2nd-ed) from page 146 of the DARK HERESY Core Rulebook.
 
 _Source: DH2 Enemies Within, p. 45_
 

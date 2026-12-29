@@ -189,25 +189,28 @@ def general(text, folder):
     return head + "\n".join(ls)
 
 
-WAAAGH = [(r"Table 3[–-]2: ?Weird Fings", PSY + "perils-of-da-waaagh.md#weird-fings-rt"), (r"Table 3[–-]3: ?[‘’']?Eadbang", PSY + "perils-of-da-waaagh.md#eadbang-rt"),
-          (r"Table 4[–-]5: ?Pow(?:a’|er) Burst Effects", "../psychic-powers/powa-burst.md")]
+HALL = "../qualities/hallucinogenic-quality.md"
+NAMED = [(r"Table 3[–-]2: ?Weird Fings", PSY + "perils-of-da-waaagh.md#weird-fings-rt"), (r"Table 3[–-]3: ?[‘’']?Eadbang", PSY + "perils-of-da-waaagh.md#eadbang-rt"),
+          (r"Table 4[–-]5: ?Pow(?:a’|er) Burst Effects", "../psychic-powers/powa-burst.md"),
+          (r"(?:Table 5[–-]8: ?Hallucinogen Effects|Hallucinogen Effects Table)", HALL + "#hallucinogen-effects-dh1"), (r"Table 5[–-]5: ?Hallucinogen Effects", HALL + "#hallucinogen-effects-rt"),
+          (r"Table 5[–-]3: ?Hallucinogen(?:ic)? Effects", HALL + "#dark-heresy-2nd-ed"), (r"(?:Table (?:5[–-]1|6[–-]7): ?Hallucinogen(?:ic)? Effects|Hallucinogenic Effects(?= \(see page 150))", HALL)]
 
 
-def waaagh(text, folder):
-    """The tables of Ork Weirdboyz, wherever a text names them. Powa' Burst stands on the page of that power."""
+def named(text, folder):
+    """Tables that a text calls by name: those of Ork Weirdboyz (Powa' Burst stands on the page of that power) and the hallucinations."""
     out = []
     for line in text.split("\n"):
-        if "Table " in line and not line.startswith(("#", "**Table", "_Source", "title:")):
-            for rx, to in WAAAGH:
-                if not (folder == "psychic-powers" and to.endswith("powa-burst.md")):
+        if not line.startswith(("#", "**Table", "_Source", "title:")):
+            for rx, to in NAMED:
+                if not (folder == "psychic-powers" and to.endswith("powa-burst.md") or folder == "qualities" and to.startswith(HALL)):
                     line = once(line, rx, to.replace(PSY, "") if folder == "psychic-rules" else to)
         out.append(line)
     return "\n".join(out)
 
 
 def add(text, folder):
-    if re.search(r"Weird Fings|Eadbang|Burst Effects", text):
-        text = waaagh(text, folder)
+    if re.search(r"Weird Fings|Eadbang|Burst Effects|Hallucinogen(?:ic)? Effects", text):
+        text = named(text, folder)
     text = general(psychic(text, folder), folder)
     if folder == FOLDER:
         return text
