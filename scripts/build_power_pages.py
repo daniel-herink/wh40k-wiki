@@ -523,7 +523,7 @@ RETYPED = {("dw-corerulebook", "Starting Psychic Powers"): [
     "- Short-Range Telepathy", "- Smite", "These powers are gained as part of character creation and do not the cost the Librarian any Experience Points to acquire."]}
 # powers with a similar name and purpose that keep pages of their own (user decision 2026-12-23)
 SEE_ALSO = [("Astral Telepathy", "Astrotelepathy"), ("Psychic Scream", "Psychic Shriek"), ("Telekinetic Shield", "Telekine Shield"),
-            ("Regeneration", "Regenerate"), ("Shroud of Sorrow", "Veil of Sorrow"), ("Wind of Chaos", "Stream of Corruption")]
+            ("Regeneration", "Regenerate"), ("Shroud of Sorrow", "Veil of Sorrow"), ("Crystal Prophet", "Crystal Seer"), ("Decree of Doom", "Doom"), ("Wind of Chaos", "Stream of Corruption")]
 
 
 def opened_by(tree, name):
@@ -544,6 +544,21 @@ def opened_by(tree, name):
 PROFILE = r"Activation Time|Maintainable|Range|Sustained|Focus Power Test|Power Scale|Technique Trees|Special"
 PROFILE_NOTE = {("rt-the-fringe-is-yours", "Phantasmancy"): [
     "_Note: the paragraph above is printed this way. \u201cHigh Psykana\u201d is carried over from that Discipline and means Phantasmancy; \u201cVeil of Tears\u201d is the power the book itself heads Veil of Sorrow._"]}
+
+
+NAVIS = "rt-the-navis-primer"
+MASTERY = "Eldritch Mastery (Trait)"                         # printed once, in the entry of the Warlock; the Farseer and the Void Dreamer have it too
+MASTERY_OF = ("Eldar Farseer", "Eldar Void Dreamer", "Eldar Warlock")
+MASTERY_TEXT = ["Eldar Farseers, Void Dreamers and Warlocks have the Trait [Eldritch Mastery](../traits/eldritch-mastery.md), which changes how they make Focus Power Tests. In short; the full rules are on the page of the Trait:",
+                "- **Fettered:** half the Psy Rating (rounded up), but the Test succeeds without a roll, with Degrees of Success equal to the Psy Rating minus 1d5 (minimum 0).",
+                "- **Unfettered:** the full Psy Rating; doubles or a failed Test mean a roll on Psychic Phenomena.",
+                "- **Push:** up to +4 Psy Rating; doubles or a failed Test mean a roll on Perils of the Warp, at +15 per point added."]
+# lines under the title of a discipline page
+DISC_NOTE = {
+    "Eldar Farseer": "See also: [Eldar Voidsinger](eldar-voidsinger.md), the personal powers of one Farseer in Deathwatch.",
+    "Eldar Voidsinger": "These are the personal powers of one Farseer, [Erandel Voidsinger](../npcs/erandel-voidsinger.md). Crystal Prophet and Decree of Doom are her versions of Crystal Seer and Doom in the discipline "
+                        "[Eldar Farseer](eldar-farseer.md); Twist Fate has no counterpart there."}
+POWER_NOTE = {("dw-outerreach", "Crystal Prophet"): "_Note: “Crystal Seer” in this text is printed that way; it means Crystal Prophet itself. Crystal Seer is the Farseer power of The Navis Primer._"}
 
 
 def profile_lines(text):
@@ -678,6 +693,14 @@ def collect(args, meta, tables):
                     extra.setdefault(disc, []).append((slug, page, shown, whole(body)))
                 else:
                     about.setdefault(disc, []).append((slug, page, whole(body)))
+    old = [x for x in extra["Eldar Warlock"] if x[2] == MASTERY]
+    if len(old) != 1:
+        raise SystemExit(f"{MASTERY}: found {len(old)} times")
+    extra["Eldar Warlock"].remove(old[0])
+    for d in MASTERY_OF:
+        extra.setdefault(d, []).append((NAVIS, old[0][1], MASTERY, MASTERY_TEXT))
+    for (b, n), note in POWER_NOTE.items():
+        next(a for a in powers[key(n)]["apps"] if a["slug"] == b)["text"].append(note)
     for x in SINGLE:
         rec = meta[x["book"]]
         run = " ".join(t for p, t in paragraphs(args.raw_dir, rec) if x["page"] <= p <= x["page"] + 1 and not t.startswith(("#", "|", "<!--")))
@@ -888,7 +911,7 @@ def main() -> int:
         out += ["---", "", f"# {disc}", ""] + ([f"> **Fan-made:** this discipline is not from an official rulebook. It appears only in {' and '.join(dict.fromkeys(source_label({'slug': b[0], 'line': meta[b[0]]['line']}, meta) for b in books))}.", ""] if fan else [])
         out += [f"{len(mine)} power{'s' if len(mine) != 1 else ''} in {len(lines)} game line{'s' if len(lines) > 1 else ''}."
                 + (" A number is the xp cost." if lines != ["dh1"] else "") + (" DH1 has no cost per power, so its column gives the Threshold (T)." if "dh1" in lines else ""), "",
-                "## Powers", "", "| Power | " + " | ".join(LINE_SHORT[x] for x in lines) + " |", "|" + "---|" * (len(lines) + 1)]
+                *([DISC_NOTE[disc], ""] if disc in DISC_NOTE else []), "## Powers", "", "| Power | " + " | ".join(LINE_SHORT[x] for x in lines) + " |", "|" + "---|" * (len(lines) + 1)]
         for p in mine:
             row = []
             for x in lines:

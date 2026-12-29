@@ -3,7 +3,7 @@ title: "Doom"
 slug: doom
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-27
+updated: 2026-12-29
 lines: [rt]
 tags: [psychic-power, eldar-farseer, line-rt]
 sources:
@@ -54,3 +54,7 @@ _Source: RT Warpstorm 3: Fallen Suns, p. 64_
 With this power, the Farseer marks a target for doom, twisting the fates around them and hastening their demise. The Farseer chooses a target within a range of 5m x Psy Rating. Both the target and the Farseer immediately make an opposed Willpower test. If the target wins, the power has no further effects. If the target fails, then all attacks directed against the target and any additional enemies within a number of metres equal to the farseer’s psy rating gain a bonus amount of damage equal to the farseer’s psy rating. The effects of doom only last for a single round, though the power may be sustained as normal.
 
 _Source: RT Lure of the Expanse, p. 134_
+
+## See also
+
+- [Decree of Doom](decree-of-doom.md)

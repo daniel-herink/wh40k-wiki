@@ -3,7 +3,7 @@ title: "Eldar Void Dreamer"
 slug: eldar-void-dreamer
 type: psychic-discipline
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-29
 lines: [rt]
 tags: [psychic-discipline, line-rt]
 sources:
@@ -38,3 +38,13 @@ sources:
 Along with their numerous Divination powers, the Eldar Void Dreamers have a handful of special techniques unique to them.
 
 _Source: RT The Navis Primer, p. 129_
+
+#### Eldritch Mastery (Trait)
+
+Eldar Farseers, Void Dreamers and Warlocks have the Trait [Eldritch Mastery](../traits/eldritch-mastery.md), which changes how they make [Focus Power Tests](../psychic-rules/using-psychic-powers.md). In short; the full rules are on the page of the Trait:
+
+- **Fettered:** half the Psy Rating (rounded up), but the Test succeeds without a roll, with Degrees of Success equal to the Psy Rating minus 1d5 (minimum 0).
+- **Unfettered:** the full Psy Rating; doubles or a failed Test mean a roll on [Psychic Phenomena](../psychic-rules/psychic-phenomena.md#psychic-phenomena-table-rt).
+- **Push:** up to +4 Psy Rating; doubles or a failed Test mean a roll on [Perils of the Warp](../psychic-rules/psychic-phenomena.md#perils-of-the-warp-table-rt), at +15 per point added.
+
+_Source: RT The Navis Primer, p. 122_

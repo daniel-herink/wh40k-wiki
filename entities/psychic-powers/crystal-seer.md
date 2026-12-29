@@ -3,7 +3,7 @@ title: "Crystal Seer"
 slug: crystal-seer
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-27
+updated: 2026-12-29
 lines: [rt]
 tags: [psychic-power, eldar-farseer, line-rt]
 sources:
@@ -36,3 +36,7 @@ For a Farseer, linear time is an inconvenience, but one that can often be overco
 _Source: RT The Navis Primer, p. 128_
 
 Same text in: RT Eldar Character Guide (fan), p. 57.
+
+## See also
+
+- [Crystal Prophet](crystal-prophet.md)
