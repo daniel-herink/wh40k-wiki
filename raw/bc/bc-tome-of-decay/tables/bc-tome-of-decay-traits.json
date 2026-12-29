@@ -288,6 +288,24 @@
     "The Daemon Engine gains the Psyker and Dark Sight Traits, Psy-Rating 3, and the Psyniscience Skill at Rank 4. The GM chooses three Psychic Powers (except any that use Corruption) from any of the following lists: Tzeentch, Telepathy, or Divination. If the Daemon Engine later receives the Silver Tower Trait, its Psy-Rating rises to 5 and it gains two additional Psychic Powers."
    ],
    "kind": "daemon engine"
+  },
+  {
+   "name": "Time Sphere",
+   "page": 56,
+   "text": [
+    "Often appearing as a looping gyroscope with an ever-moving liquid core, the Time Sphere channels the energy of the Vortex to shift the Daemon Engine back and forth in time, if only for a few seconds.",
+    "The Daemon Engine can activate the Time Sphere once per combat as a Reaction. The Daemon Engine instantly vanishes as if it had suffered the Chronological Incontinence result on Table 6–3: Perils of the Warp (see page 211 of the Black Crusade Core Rulebook). Upon returning, the Daemon Engine ignores the usual effects but suffers 1d10 Impact Damage that ignores armour and Toughness Bonus."
+   ],
+   "kind": "daemon engine"
+  },
+  {
+   "name": "Warp Shroud (Daemonic Shield)",
+   "page": 56,
+   "text": [
+    "Originally conceived by the Sorcerer-Technocrats of Q’Sal, the Warp Shroud sheaths the Daemon Engine in a nimbus of coloured flame that blocks incoming damage much like a Void Shield.",
+    "At the start of each encounter, the Daemon Engine gains 2d10 additional points of armour until the end of the encounter. Psychic Powers and attacks with the Blessed, Force, or Sanctified Quality ignore this armour. Some results of Critical Damage remove this protection."
+   ],
+   "kind": "daemon engine"
   }
  ]
 }

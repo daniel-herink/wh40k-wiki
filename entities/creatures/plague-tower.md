@@ -3,7 +3,7 @@ title: "Plague Tower"
 slug: plague-tower
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-28
 lines: [bc]
 tags: [creature, daemons-of-nurgle, line-bc]
 sources:
@@ -48,7 +48,7 @@ sources:
 
 **Assault Ramps:** These ramps allow insane followers of the Great Corruptor or his Daemonic minions to mount an assault on the walls of a fortress or city. When a Plague Tower moves into effective assault range of a fortification, the ramps drop to disgorge its passengers. The Plague Tower is capable of holding up to 50 occupants with a Size Trait of 5 or lower.
 
-**Nurgle’s Blessing:** A Plague Tower is a Daemon Engine of Nurgle, and is always Aligned to Nurgle.
+**Nurgle’s Blessing:** A Plague Tower is a [Daemon Engine](../black-crusade/daemon-engines.md) of Nurgle, and is always Aligned to Nurgle.
 
 _Source: BC Tome of Decay, p. 99_
 

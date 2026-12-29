@@ -42,7 +42,7 @@ No errata wait for these.
 | DH1 | Influence and Ascension rules (Ascension p. 9-20); contacts (Inquisitor's Handbook p. 218-227); investigations (Book of Judgement p. 84-93); drugs and addiction, dark tech (Radical's Handbook p. 160-161, 190-196); daemon generator (Daemon Hunter p. 84-102); xenos generator and poisons (Game Master's Kit p. 24-32) |
 | RT | Social encounters, Background Endeavours, wider Acquisition rules (Into the Storm p. 203-226); xenos generator (Koronus Bestiary p. 127-145); criminal and Nemesis rules (Hostile Acquisitions p. 100-140) |
 | DW | support assets (Rites of Battle p. 210-228); Heroic Legacies (The Emperor's Chosen p. 78-97); space hulk generator (Ark of Lost Souls p. 92-118); followers (First Founding p. 106-112); Massed Battles, further Horde rules (Mark of the Xenos p. 131-143) |
-| BC | Creating Minions (Core p. 136-140); conversion between game lines (p. 281-287); Legacy Weapons, formations (Tome of Blood p. 51-74, without the rituals); daemon engines and conquest (Tome of Decay p. 49-88); superior Minions, social conflict (Tome of Excess p. 44-77); investigations (Tome of Fate p. 60-76, without the rituals) |
+| BC | GM tools for step 8: launching a Black Crusade, with crusade map and turns (Tome of Decay p. 75-86); Game Master chapter (Core p. 262-270); heretical campaigns (Game Master's Kit p. 27-29, 32) |
 | OW | Mounts, new Orders (Hammer of the Emperor p. 106-112, 131-144; Shield of Humanity p. 101-123); formations (Enemies of the Imperium p. 126-137); vehicle squadrons (Core p. 381-384) |
 | DH2 | GM tools for step 8: sub-plots, Hereticus mysteries, themes and Subtlety (Enemies Within p. 134-138, 142-145); space travel, xenos remnants generator, Xenos adventures (Enemies Without p. 134-144); daemonic names, Warp Phenomena, Malleus adventures (Enemies Beyond p. 135-143); Nemeses (Game Master's Kit p. 26-32); encounters, managing investigations (Core p. 368-371); encounter and XP rules (Core p. 372-384) |
 
@@ -56,6 +56,6 @@ Some of these sections are partly covered already, for example talents, powers a
 4. Done (entities/character-creation/chapter-creation-dw.md, trials-of-the-aspirant-dw.md, demeanours-dw.md): Deathwatch Chapter creation, Trials of the Aspirant and the Codex Demeanours (Rites of Battle p. 9-44). Cleared 4 entries.
 5. Done (entities/dark-arts/, rules/infamy.md): daemon weapons, sorcery and rituals, daemonhosts, possession, True Names, Dark Pacts, relics and wards across DH1, BC and DH2, with sacrificing Infamy. Cleared 1 entry.
 6. Done (entities/inquisition/): DH2 Inquests, Explications, radical services, Profane Objects, Xenos Relics, creating cults, clues by Ordo; also Reinforcement Characters in play, aircraft and the Jokaero weaponsmith on existing pages. Cleared 2 entries.
-7. The rest of the player-facing rules in section 5, by line.
+7. The rest of the player-facing rules in section 5, by line. Order: BC, DH1, RT, DW, OW, DH2. Done: BC (entities/black-crusade/, with investigations, advanced Horde rules, living mounts and diseases on or next to existing pages).
 8. GM generators and campaign tools (xenos, daemon and space hulk generators, Nemesis Path, conquest): decided, after all the others.
 

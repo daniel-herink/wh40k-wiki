@@ -3,7 +3,7 @@ title: "Other Gear"
 slug: gear/other-gear
 type: gear-category
 created: 2026-12-18
-updated: 2026-12-27
+updated: 2026-12-28
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [gear, other-gear] 
 sources:
@@ -170,7 +170,6 @@ sources:
 | [Daily Prayers](#daily-prayers) | DH1 |
 | [Death Mask](#death-mask) | DW |
 | [Death Oath of the Fifteen](#death-oath-of-the-fifteen) | DW |
-| [Death's Grasp](#deaths-grasp) | BC |
 | [Decryption Cogitator](#decryption-cogitator) | RT |
 | [Deluvial Tincture (dose)](#deluvial-tincture-dose) | DH1 |
 | [Digesta Emporia Calixia](#digesta-emporia-calixia) | RT |
@@ -200,7 +199,6 @@ sources:
 | [Emergency Kit](#emergency-kit) | DH1 |
 | [Emergency Rations](#emergency-rations) | DH1 |
 | [Empyrean Brain Mine](#empyrean-brain-mine) | DH2 |
-| [Enfeeble](#enfeeble) | BC |
 | [Enhanced Targeting Array](#enhanced-targeting-array) | RT |
 | [Eternity Gate Boltgun](#eternity-gate-boltgun) | DW |
 | [Ether Crystal](#ether-crystal) | RT |
@@ -209,7 +207,6 @@ sources:
 | [Explosive Arrows](#explosive-arrows) | BC |
 | [Exsanguinator](#exsanguinator) | DW |
 | [Feral Healer's Kit](#feral-healers-kit) | DH1 |
-| [Festering Shroud](#festering-shroud) | BC |
 | [Fetish Pouch](#fetish-pouch) | RT |
 | [Feudal Healer's Kit](#feudal-healers-kit) | DH1 |
 | [First Company Relic](#first-company-relic) | DW |
@@ -326,7 +323,6 @@ sources:
 | [Nightmare Shroud](#nightmare-shroud) | RT |
 | [Notarikon of the Seven](#notarikon-of-the-seven) | RT |
 | [Null Field Generator](#null-field-generator) | RT |
-| [Nurgle's Breath](#nurgles-breath) | BC |
 | [Occular Augmentics](#occular-augmentics) | RT |
 | [Opus Machina](#opus-machina) | DH1 |
 | [Opus Machina (Greater)](#opus-machina-greater) | DH1 |
@@ -1999,18 +1995,6 @@ When Brother Cuiris made the vow that made him the Keeper of Watch Station Midae
 
 _Source: DW The Emperor's Chosen, p. 56 (described under “the Death Oath of the Fifteen”)_
 
-## Death's Grasp
-
-| Source | Page | Authority | Availability |
-|---|---|---|---|
-| BC Tome of Decay | 48 | official | Very Rare |
-
-### Description
-
-Victim’s unfortunate to contract Death’s Grasp live a pathetic life at the very edge of death. Sapped of all energy, any task they perform might be their last. Effects: A character infected with this Disease cannot remove Levels of Fatigue. Whenever he gains a level of Fatigue, each other character within 1d10 metres is also exposed to the Disease (and must make the Test to resist it). If a character slips into Unconsciousness due to excessive levels of Fatigue while infected with this Disease, he perishes. Characters dedicated to Nurgle can carry this Disease, but can still remove levels of Fatigue as normal while infected. Treatment: Curing Death’s Grasp requires constant rest for at least a week, at the end of which the character may make a Routine (+20) Toughness Test; if he succeeds, he recovers, but if he fails, he remains infected and gains 1 level of Fatigue.
-
-_Source: BC Tome of Decay, p. 47_
-
 ## Decryption Cogitator
 
 | Source | Page | Authority | Wt | Availability |
@@ -2414,18 +2398,6 @@ Thought to be created using forbidden technologies found on a ghost world, these
 
 _Source: DH2 Enemies Beyond, p. 48_
 
-## Enfeeble
-
-| Source | Page | Authority | Availability |
-|---|---|---|---|
-| BC Tome of Decay | 48 | official | Rare |
-
-### Description
-
-Enfeeble is a brutal malady that slowly corrodes the victim’s bones into dust. Many of Nurgle’s most dedicated devotees inject themselves with the virulent plague, seeing death as the ultimate expression of devotion. Effects: A character infected by Enfeeble suffers 1d5 Agility Damage each time he takes a Full Action or two Half Actions during one of his Turns during Structured Time, or whenever he takes strenuous action during Narrative Time. Characters dedicated to Nurgle suffer the effects of this Disease as normal, though they rarely view it as “suffering,” instead revelling in the wracking affliction. Treatment: To be cured of Enfeeble, a character must remove all of the Agility Damage (see page 256 of the Black Crusade Core Rulebook) the disease has caused through rest or other means.
-
-_Source: BC Tome of Decay, p. 47_
-
 ## Enhanced Targeting Array
 
 > **Fan-made:** this item is not from an official rulebook. It appears only in RT The Fringe is Yours.
@@ -2532,18 +2504,6 @@ _Source: DW First Founding, p. 103 (described under “Exsanguinator (Blood Ange
 On feral worlds, healers rely upon herbs, poultices and other primitive methods to tend to their patients. A typical kit will contain the following: seep moss to staunch bleeding, stitchticks to close wounds, sleep bark to numb pain, splints and soft leather bandages, bone tweezers and flint knife, and a heavy cosh for untreatable cases.
 
 _Source: DH1 The Inquisitor's Handbook, p. 104_
-
-## Festering Shroud
-
-| Source | Page | Authority | Availability |
-|---|---|---|---|
-| BC Tome of Decay | 48 | official | Rare |
-
-### Description
-
-Festering Shroud is an insidious blight first encountered by voidship crews entering the Lower Vortex. Exceptionally contagious, those that contract the disease find their bodies converted into chimneys of pestilence, spreading a vile miasma wherever they go. Effects: A character infected by Festering Shroud constantly emits an unnatural green fog that spreads around him in a 7-metre diameter cloud. At the end of each 24-hour period for which he has the disease, a character must make a Challenging (+0) Toughness Test; if he fails, his flesh putrefies, collapsing in on itself in a vile torrent. Roll 1d5 on a randomly determined Impact Critical Effect Table (see pages 252–253 of the Black Crusade Core Rulebook), adding +1 to the roll for every Degree of Failure he scored on the Test beyond the first and apply the result. Whenever another character enters the cloud, he must make a Routine (+20) Toughness Test or contract the Disease. Characters dedicated to Nurgle can carry this Disease but do not suffer the portions of any Critical Effect the Disease causes them that would cause them to suffer Blood Loss or die. Treatment: Curing Festering Shroud requires constant rest for at least a week and a successful Challenging (+0) Medicae Check on the part of the character or a healer.
-
-_Source: BC Tome of Decay, p. 48_
 
 ## Fetish Pouch
 
@@ -4268,18 +4228,6 @@ _Source: RT Faith and Coin, p. 101_
 The Necrons learned the perfect ways to fight the psychic might of the Old Ones through various ancient weapons, such as the Aeonic Forges or Sigma Harmonics. One “humble” technology, the Null Field Generator, was a constant and reliable way to shut down psykers. All Focus Power tests and Warp Instability tests within 30m suffer a -20 penalty. In addition, the NFG provides a PR 50 Force Field, Overload 1-5, which only protects against psychic powers, attacks from Daemons / creatures with Warp Instability, and the [Warp Weapon](../qualities/warp-weapon-quality.md) quality.
 
 _Source: RT Fear and Loathing 1.5.2, p. 94 (fan)_
-
-## Nurgle's Breath
-
-| Source | Page | Authority | Availability |
-|---|---|---|---|
-| BC Tome of Decay | 48 | official | Extremely Rare |
-
-### Description
-
-Sometimes seen as a boon, Nurgle’s Breath is popular among many Plague Cults for its ability to propagate quickly. However, those who understand the infection know that death lurks around the corner each time the afflicted use this most contagious “gift.” Effects: A character infected by Nurgle’s Breath gains a new attack with the following profile: (Pistol; 10m; S/–/–; Dam 2d10 E; Pen 2; Corrosive, Spray, Toxic [2]). This attack cannot Jam, but if the character ever rolls two results of 7 on the Damage dice, he immediately explodes in a disgusting shower of pus and slimy gore. Obviously, he dies, and each character within 3d10 metres suffers an immediate hit from the weapon. Any character who fails a Toughness Test to resist the [Toxic](../qualities/toxic-quality.md) Quality from Nurgle’s Breath contracts the Disease. Characters dedicated to Nurgle suffer the effects of this Disease as normal, though they rarely view it as “suffering.” Treatment: Curing Nurgle’s Rot requires constant rest for at least two weeks and a successful Hard (–20) Medicae Check on the part of the character or a healer.
-
-_Source: BC Tome of Decay, p. 48_
 
 ## Occular Augmentics
 

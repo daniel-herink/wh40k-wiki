@@ -27,6 +27,8 @@ sources:
   - "dw/dw-ritesofbattle p172"
   - "bc/bc-tome-of-blood p48"
   - "bc/bc-tome-of-blood p49"
+  - "bc/bc-tome-of-excess p45"
+  - "bc/bc-tome-of-excess p46"
   - "ow/ow-core-rulebook p211"
   - "ow/ow-core-rulebook p212"
   - "ow/ow-core-rulebook p213"
@@ -591,6 +593,41 @@ Heretics can make a Hard (–20) [Tech-Use](../skills/tech-use-skill.md) or [Tra
 Players and GMs can use appropriate Daemons and other creatures as mounts for Heretics, using the original creature’s characteristics as the basis for the mounted version. Some creature Traits such as Phase should be extended to the rider, but the GM should adapt or remove them based on the ongoing story and the exact creature. The rider uses his own Willpower for any such Tests the steed must make, such as for the Bestial or Stampede Traits. New Mount Traits can be added as needed, especially to create Mutant varieties. New Daemonic Trait mounts such as possessed bikes can also be created through the Daemon Weapon creation rules or, if available, the Rite of Binding on page 64 of The Tome of Fate. Finally, the Player should work with the GM to establish the backstory for how these new mounts were found, establish their Availability, how they were broken into service or summoned into being, and other aspects to flesh out their history.
 
 _Source: BC Tome of Blood, p. 48–49_
+
+### Living Mounts (BC)
+
+Within the endlessly swirling energy of the Screaming Vortex dwell all manner of foul and twisted creatures. Taming and riding these tainted creatures is a great challenge and a true test of a Heretic’s mettle, and numerous would-be tyrants and aspiring warlords have risen (and fallen) on the backs of such terrible beasts.
+
+#### Riding Unto Battle (BC)
+
+Riding a living mount requires the [Survival](../skills/survival-skill.md) Skill. Skill Tests are not needed for routine riding, but whenever the Heretic attempts something particularly challenging he may be required to pass a Riding Test. These Tests can be Standard or Opposed, depending on the situation, and can be modified due to circumstances. If a Heretic ever fails a Riding Test by 3 or more Degrees of Failure, he is automatically thrown from his mount and suffers 1d10 Impact Damage, and +1 Damage for every 5 metres (or part thereof) the mount moved during its last turn. This damage ignores Armour, and the rider automatically falls Prone.
+
+Most Heretics can ride any living mount, as long as he is no larger than the mount’s Size Trait; Heretics in Terminator Armour cannot ride due to their cumbersome armour.
+
+#### Passengers and Encumbrance (BC)
+
+Most mounts are strong creatures capable of carrying more than any average human, and it is common to load mounts with additional equipment and extra passengers. There are limits, though, and an overburdened mount is a liability in combat rather than an asset. Mounts use the standard rules for carrying, lifting, and pushing (see Table 1–7: Carrying, Lifting, & Pushing on page 42 of the Black Crusade Core Rulebook), but ignore the weight of their rider and his equipment in that total (except for weapons classed as Heavy and other bulky objects; the GM has final say).
+
+#### Movement (BC)
+
+Mounted riders travel as per the Movement values listed for the mount, and take Environment Tests (see Table 1–6: Treacherous Environment Agility Modifiers on page 40 of the Black Crusade Core Rulebook) with a –20 penalty. A rider cannot Climb, Jump, or Leap whilst mounted, but may attempt Horizontal Leaps of up to the mount’s Full Move value if there is room equal to the mount’s Full Move value available to gain speed. A rider can swim when riding a mount, but this is limited to fording streams and shallow bodies of water, and the mount and rider must keep their heads above water.
+
+For standard movement, a rider must move at least half of the distance he moved in the preceding Round before making any turn greater than 90 degrees, but may pivot more than once per Round provided he moves the appropriate distance each time. The rider can attempt to turn without moving half the distance moved in the previous turn, and can even make multiple turns during a Round, but must pass a Challenging (+0) Riding Test for every additional turn, or any turn made without moving the necessary distance first.
+
+_The special Actions Evasive Riding and Hit & Run, combat, attacks on a mounted rider and the creation of new mounts are as under Mounted Riders above; the traits are on [Vehicle Traits](vehicle-traits.md)._
+
+#### Attacking While Riding (BC)
+
+Riders (and any passengers) use normal Attack Actions with the following notes:
+
+- Any shooting from the mount suffers a –10 if it moved its Half Move value in its previous turn, or –20 if the mount moved its Full Move value (or higher) in its previous turn.
+- Mounts can also attack in combat, striking as a Free Action immediately after their rider attacks. Mounts have no Initiative value of their own unless the rider is elsewhere, and whilst ridden their attacks are considered Free Actions.
+
+#### Wounding Mounts (BC)
+
+Mounts have Toughness Bonus and Wounds (and may have Armour too). They take Damage like any other creature, but all hits count as Body hits and they die when they suffer Damage that equals or exceeds their Wounds. When a mount dies, it moves forward half of the distance moved on its last turn before falling. Any riding the beast must make a Difficult (–10) Agility Test or suffer 1d10 Impact Damage that ignores Armour.
+
+_Source: BC Tome of Excess, p. 45–46_
 
 ## Only War
 

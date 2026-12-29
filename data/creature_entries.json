@@ -7816,7 +7816,39 @@
    ],
    "stop": "NPC Weapon Training, Weapon Damage, and Infamy",
    "group": "Heretics and cultists",
-   "kind": "creature"
+   "kind": "creature",
+   "also": [
+    [
+     44,
+     "Acedian Cloister"
+    ],
+    [
+     44,
+     "Avaritian Cloister"
+    ],
+    [
+     44,
+     "Gulana Cloister"
+    ],
+    [
+     44,
+     "Hubrian Cloister"
+    ],
+    [
+     44,
+     "Invidian Cloister"
+    ],
+    [
+     44,
+     "Luxillian Cloister"
+    ]
+   ],
+   "labels": [
+    "Skills",
+    "Talents",
+    "Weapons & Gear",
+    "Master Summoners"
+   ]
   },
   {
    "title": "Scale-Drake",

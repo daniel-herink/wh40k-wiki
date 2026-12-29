@@ -3,7 +3,7 @@ title: "Slaughterer Limb"
 slug: slaughterer-limb
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-28
 lines: [bc]
 tags: [weapon, line-bc]
 sources:
@@ -21,7 +21,7 @@ class: ["Melee"]
 
 ## Description
 
-At the moment of binding, a long, flexible limb tipped with a deadly blade bursts outwards from the Daemon Engine’s shell. The Daemon Engine gains a weapon with the listed profile (see Table 2–10: Daemon Engine Weapons on page 55). Once per Round, it may spend a Reaction to make a Standard Melee Attack Action with this weapon.
+At the moment of binding, a long, flexible limb tipped with a deadly blade bursts outwards from the [Daemon Engine](../black-crusade/daemon-engines.md)’s shell. The Daemon Engine gains a weapon with the listed profile (see Table 2–10: Daemon Engine Weapons on page 55). Once per Round, it may spend a Reaction to make a Standard Melee Attack Action with this weapon.
 
 _Source: BC Tome of Decay, p. 53_
 

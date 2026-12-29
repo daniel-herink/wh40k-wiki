@@ -74,5 +74,20 @@
     "table": "2-7",
     "table_file": "inquisition_tables.json",
     "applies_to": "weapons given to a Jokaero Weaponsmith in Dark Heresy (2nd ed.)"
+  },
+  {
+    "slug": "bc-tome-of-decay",
+    "line": "bc",
+    "page": 47,
+    "title": "Catching a Disease",
+    "intro": "There is no end to Nurgle",
+    "starts_with": "A character is exposed to a Disease",
+    "name": "",
+    "kinds": [
+      "gear"
+    ],
+    "category": "diseases",
+    "first": true,
+    "applies_to": "Death's Grasp, Enfeeble, Festering Shroud and Nurgle's Breath in Black Crusade"
   }
 ]

@@ -35,7 +35,7 @@ sources:
 
 **Talents:** [Berserk Charge](../talents/berserk-charge.md), [Combat Master](../talents/combat-master.md), [Flesh Render](../talents/flesh-render.md), [Swift Attack](../talents/swift-attack.md), [Two-Weapon Wielder](../talents/two-weapon-wielder.md) (Melee & Ranged), [Whirlwind of Death](../talents/whirlwind-of-death.md)
 
-**Traits:** Aortic Rage, [Daemon Engine](../traits/daemon-engine.md) (6), [Machine](../traits/machine.md) (8), [Quadruped](../traits/quadruped.md), Runes of the Blood God, [Size](../traits/size.md) (Massive), [Unnatural Senses](../traits/unnatural-senses.md) (40m), [Unnatural Strength](../traits/unnatural-characteristic.md) (+6)
+**Traits:** [Aortic Rage](../traits/aortic-rage.md), [Daemon Engine](../traits/daemon-engine.md) (6), [Machine](../traits/machine.md) (8), [Quadruped](../traits/quadruped.md), [Runes of the Blood God](../traits/runes-of-the-blood-god.md), [Size](../traits/size.md) (Massive), [Unnatural Senses](../traits/unnatural-senses.md) (40m), [Unnatural Strength](../traits/unnatural-characteristic.md) (+6)
 
 **Threat Rating:** Master
 
@@ -48,7 +48,7 @@ sources:
 
 ### Special rules
 
-**Impaler:** At the start of his turn, the ensnared targets must make an Opposed Strength Test against the Blood Slaughterer. If he fails, he is immediately dragged a number of metres equal to ten plus twice the Degrees of Failure towards the Daemon Engine.
+**Impaler:** At the start of his turn, the ensnared targets must make an Opposed Strength Test against the Blood Slaughterer. If he fails, he is immediately dragged a number of metres equal to ten plus twice the Degrees of Failure towards the [Daemon Engine](../black-crusade/daemon-engines.md).
 
 _Source: BC Tome of Blood, p. 118_
 

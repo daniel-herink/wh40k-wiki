@@ -3,7 +3,7 @@ title: "Mark of Khorne's Contempt"
 slug: mark-of-khornes-contempt
 type: trait
 created: 2026-12-22
-updated: 2026-12-26
+updated: 2026-12-28
 lines: [bc]
 tags: [trait, daemon-engine-trait, line-bc]
 sources:
@@ -12,7 +12,7 @@ sources:
 
 # Mark of Khorne's Contempt
 
-Applies to: Daemon Engines.
+Applies to: [Daemon Engines](../black-crusade/daemon-engines.md).
 
 ## Sources
 

@@ -3,7 +3,7 @@ title: "Dark Apostle (BC)"
 slug: dark-apostle-bc
 type: bc-archetype
 created: 2026-12-24
-updated: 2026-12-27
+updated: 2026-12-28
 lines: [bc]
 tags: [archetype, line-bc]
 sources:
@@ -41,7 +41,7 @@ Dark Apostles are powerful orators whose words convert entire populations to the
 
 ### Dark Devotion
 
-Dark Apostles dedicate their every victory to the Ruinous Powers and construct nightmarish monoliths and vast icons of devotion to venerate their chosen Gods. A Dark Apostle may spend an Infamy Point to construct and dedicate a monument to the Chaos God of his choice. The size of the monument and the time required to complete its construction is subject to the Dark Apostle’s ambitions and the resources available to him, and additional Skill Tests might also be required as the GM sees fit. If the GM decides the resulting preparations are sufficient, the Dark Apostle may grant two Degrees of Success to a single Skill Test involved in a Rite or Ritual performed at the site. In addition, any Rites or Rituals that share an alignment with the monument gain a +30 Ritual Modifier, while those aligned to another God gain a –30 Ritual Modifier. Truly worthy altars can qualify as Glorifying Acts (see page 70) at the GM’s discretion. Dark Apostles begin play as Unaligned.
+Dark Apostles dedicate their every victory to the Ruinous Powers and construct nightmarish monoliths and vast icons of devotion to venerate their chosen Gods. A Dark Apostle may spend an Infamy Point to construct and dedicate a monument to the Chaos God of his choice. The size of the monument and the time required to complete its construction is subject to the Dark Apostle’s ambitions and the resources available to him, and additional Skill Tests might also be required as the GM sees fit. If the GM decides the resulting preparations are sufficient, the Dark Apostle may grant two Degrees of Success to a single Skill Test involved in a Rite or Ritual performed at the site. In addition, any Rites or Rituals that share an alignment with the monument gain a +30 Ritual Modifier, while those aligned to another God gain a –30 Ritual Modifier. Truly worthy altars can qualify as [Glorifying Acts](../black-crusade/glorifying-acts.md) (see page 70) at the GM’s discretion. Dark Apostles begin play as Unaligned.
 
 _Source: BC Tome of Excess, p. 31–32_
 

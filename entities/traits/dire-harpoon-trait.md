@@ -3,7 +3,7 @@ title: "Dire Harpoon"
 slug: dire-harpoon-trait
 type: trait
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-28
 lines: [bc]
 tags: [trait, daemon-engine-trait, line-bc]
 sources:
@@ -12,7 +12,7 @@ sources:
 
 # Dire Harpoon
 
-Applies to: Daemon Engines.
+Applies to: [Daemon Engines](../black-crusade/daemon-engines.md).
 
 ## Sources
 

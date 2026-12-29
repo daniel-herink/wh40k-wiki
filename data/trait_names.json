@@ -5,21 +5,23 @@
  },
  "bc-tome-of-blood": {
   "49": "Jetbike (X)|Integral Weapon|Legion|Reinforced|Mutant|Sidecar (X)|Terrain Master|Unruly",
-  "71": "Blood-Soaked Tide (Horde)|Disciplined (Horde)|Exemplary Execution (Horde)|Fanatical Devotion (Horde)|Fighting Withdrawal (Horde)",
+  "71": "Blood-Soaked Tide (Horde)|Disciplined (Horde)|Exemplary Execution (Horde)|Fanatical Devotion (Horde)|Fighting Withdrawal (Horde)|Fire Drill (Horde)|Overwhelming (Horde)|Regeneration (Horde)|Relentless (Horde)|Spawn (Horde)",
   "79": "Eaters of the Dead|Asphodel Fieldcraft",
-  "116": "Daemon Engine (X)"
+  "116": "Daemon Engine (X)|Runes of the Blood God|Bellow of Khorne|Aortic Rage"
  },
  "bc-tome-of-decay": {
-  "52": "Daemonforge|Daemon Engine (X)"
+  "52": "Daemonforge|Daemon Engine (X)",
+  "56": "Time Sphere|Warp Shroud (Daemonic Shield)"
  },
  "bc-tome-of-excess": {
   "46": "Bred for War|Daemonic|Disloyal|Indifferent|Loyal|Mutated|Skittish|Sumpter|Terrain Master|Unruly|Wiry",
-  "50": "Fanatic|Monodevotant|Mutant (X)",
+  "50": "Fanatic|Monodevotant|Mutant (X)|Parasite",
+  "51": "Sycophant",
   "87": "Daemon Engine (X)|Daemonforge|Sensory Overload|Soporific Musk|Whispers of Delusion"
  },
  "bc-tome-of-fate": {
   "27": "The Quick and the Dead",
-  "82": "Daemon Engine (X)"
+  "82": "Daemon Engine (X)|Warp Shroud"
  },
  "dh1-core-rulebook": {
   "27": "Sanctioned Psyker",

@@ -3,7 +3,7 @@ title: "Blood Soaked Fury"
 slug: blood-soaked-fury
 type: trait
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-28
 lines: [bc]
 tags: [trait, daemon-engine-trait, line-bc]
 sources:
@@ -12,7 +12,7 @@ sources:
 
 # Blood Soaked Fury
 
-Applies to: Daemon Engines.
+Applies to: [Daemon Engines](../black-crusade/daemon-engines.md).
 
 ## Sources
 

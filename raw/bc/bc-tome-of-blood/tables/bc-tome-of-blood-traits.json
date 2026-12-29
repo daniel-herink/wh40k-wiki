@@ -106,6 +106,46 @@
    "kind": "horde"
   },
   {
+   "name": "Fire Drill (Horde)",
+   "page": 71,
+   "text": [
+    "Made up of well-trained troops, the Horde has been drilled to fire in a deadly rhythm that soaks the enemy in shots. The Horde may always make one additional Ranged Attack above the number it would normally be permitted."
+   ],
+   "kind": "horde"
+  },
+  {
+   "name": "Overwhelming (Horde)",
+   "page": 71,
+   "text": [
+    "The creatures in this Horde swarm over enemies, ripping them apart with thousands of bites, stabs, or worse. The Horde deals an additional 1d10 for Damage with its Melee Attack so long as its Magnitude is 20 or greater."
+   ],
+   "kind": "horde"
+  },
+  {
+   "name": "Regeneration (Horde)",
+   "page": 71,
+   "text": [
+    "This Horde can repair itself, either through arcane powers or unknown science. Each Round, at the start of its turn, the Horde makes a Challenging (+0) Toughness Test. If successful, the Horde regains an amount of Magnitude equal to its Regeneration value plus its current Magnitude divided by 10. A Horde’s Magnitude cannot be raised beyond its starting value as a result of this Trait."
+   ],
+   "kind": "horde"
+  },
+  {
+   "name": "Relentless (Horde)",
+   "page": 71,
+   "text": [
+    "Some mindless foes, such as plague zombies or psychically enslaved thralls, advance at the same ponderous pace regardless of the damage heaped upon them, oblivious to death and dismemberment. A Horde with the Relentless (Horde) Trait gains the Fearless Talent. Whether due to decaying flesh or burdensome armour, the Horde moves at an ungainly plod and can never Run or Charge. For the same reason, however, the creatures that make up the Horde are highly resistant to any attacks that fail to completely destroy them, or sever those limbs necessary for combat. The Horde only ever has its Magnitude reduced by 1 when hit by attacks that do not possess the Blast, Power Field, Scatter, Spray, or Tearing Quality."
+   ],
+   "kind": "horde"
+  },
+  {
+   "name": "Spawn (Horde)",
+   "page": 71,
+   "text": [
+    "The Screaming Vortex contains horrors and wonders beyond the ken of mortals. In particular, the Daemons that cavort on the worlds of the Lower and Inner Vortex defy reason, but so too do many mutants and alien interlopers. Amongst the most intractable of foes that the Heretics could face are those that change and warp as they fight and suffer damage, increasing either in number or in fighting prowess even as they are cut down. Perhaps the best-known example of such creatures to the learned denizens of the Vortex are the Pink Horrors of Tzeentch, which upon suffering a serious blow are not banished, but split into two Blue Horrors. During any Turn in which this Horde’s Magnitude is reduced by 1 or more, it may attempt a single Challenging (+0) Toughness Test as a Free Action (or Reaction, at the GM’s discretion). If it succeeds, the Horde instead increases its Magnitude by 1. If the enemy’s attacks reduced the Horde’s Magnitude by 5 or more, it instead gains 1d5 Magnitude on a successful Test, and gains 1d10 Magnitude if it was reduced by 10 or more."
+   ],
+   "kind": "horde"
+  },
+  {
    "name": "Eaters of the Dead",
    "page": 79,
    "text": [
@@ -125,7 +165,31 @@
    "name": "Daemon Engine (X)",
    "page": 116,
    "text": [
-    "The creature is a hybrid of Daemon and machine, fusing technology and sorcery in a way that is seamless and horrifying. The visual impact of these entities strikes fear into friend and foe alike and provides it additional protection against standard armaments. The Daemon Engine has the combined effects of From Beyond and The Stuff of Nightmares and is therefore immune to Fear, Pinning, Stunning, Insanity, Poison, and Disease. Psychic powers that affect the mind cannot control the Engine as it is bound to the sorcerous runes holding the construct together. In addition, Daemon Engines gain a Toughness bonus equal to the number in parentheses, which like the Daemonic Trait, can be negated by force weapons, holy/sanctified weapons, or direct damage psychic powers. Runes of the Blood God: Khorne abhors the guile and trickery of psykers and their ilk, deeming it unworthy of the field of battle. As such, any Daemon Engine bound to the service of Khorne can have engraved or painted runes of protection and warding from the psychic predations of such cowards. Any psychic power used directly on the engine causes the wielding psyker to roll on Table 6–3: Perils of the Warp on page 211 of the Black Crusade Core Rulebook with a +30 to the die roll. In addition, they also reduce the damage from any direct damage from psychic abilities by 1d10 points. Runes of the Blood God does not protect against Faith Powers used against the engine. Bellow of Khorne: A guttural roar emanates from the engine like a primordial carnivore. The deep subsonic sound waves trigger the inherent fear response in all living things. For a Full Action, all living creatures within 100m of the front arc of the engine must take an immediate Fear test counting the Engine as one rank higher than its base rating. Any target failing this test is Pinned for d5 turns. Aortic Rage: Khornate Daemon Engines are attracted to the scent and spillage of blood. If blood has already been spilled within 100m of the engine, the engine must pass a Difficult (–10) Willpower Test or it will move to engage the closest bleeding target using full moves and Berserk Charge (if it has the Talent)."
+    "The creature is a hybrid of Daemon and machine, fusing technology and sorcery in a way that is seamless and horrifying. The visual impact of these entities strikes fear into friend and foe alike and provides it additional protection against standard armaments. The Daemon Engine has the combined effects of From Beyond and The Stuff of Nightmares and is therefore immune to Fear, Pinning, Stunning, Insanity, Poison, and Disease. Psychic powers that affect the mind cannot control the Engine as it is bound to the sorcerous runes holding the construct together. In addition, Daemon Engines gain a Toughness bonus equal to the number in parentheses, which like the Daemonic Trait, can be negated by force weapons, holy/sanctified weapons, or direct damage psychic powers."
+   ],
+   "kind": "daemon engine"
+  },
+  {
+   "name": "Runes of the Blood God",
+   "page": 116,
+   "text": [
+    "Khorne abhors the guile and trickery of psykers and their ilk, deeming it unworthy of the field of battle. As such, any Daemon Engine bound to the service of Khorne can have engraved or painted runes of protection and warding from the psychic predations of such cowards. Any psychic power used directly on the engine causes the wielding psyker to roll on Table 6–3: Perils of the Warp on page 211 of the Black Crusade Core Rulebook with a +30 to the die roll. In addition, they also reduce the damage from any direct damage from psychic abilities by 1d10 points. Runes of the Blood God does not protect against Faith Powers used against the engine."
+   ],
+   "kind": "daemon engine"
+  },
+  {
+   "name": "Bellow of Khorne",
+   "page": 116,
+   "text": [
+    "A guttural roar emanates from the engine like a primordial carnivore. The deep subsonic sound waves trigger the inherent fear response in all living things. For a Full Action, all living creatures within 100m of the front arc of the engine must take an immediate Fear test counting the Engine as one rank higher than its base rating. Any target failing this test is Pinned for d5 turns."
+   ],
+   "kind": "daemon engine"
+  },
+  {
+   "name": "Aortic Rage",
+   "page": 116,
+   "text": [
+    "Khornate Daemon Engines are attracted to the scent and spillage of blood. If blood has already been spilled within 100m of the engine, the engine must pass a Difficult (–10) Willpower Test or it will move to engage the closest bleeding target using full moves and Berserk Charge (if it has the Talent)."
    ],
    "kind": "daemon engine"
   }

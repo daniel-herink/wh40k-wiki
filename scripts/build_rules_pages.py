@@ -13,7 +13,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from build_corruption_pages import paragraphs  # noqa: E402
-from build_item_pages import LINE_NAMES, source_label  # noqa: E402
+from build_item_pages import LINE_NAMES, LINE_ORDER, source_label  # noqa: E402
 from build_skill_pages import mended  # noqa: E402
 from page_io import write_page  # noqa: E402
 
@@ -69,7 +69,9 @@ SPEC = {
 }
 GARBLED = {"ONEY M": "Money", "VAILABILITY A": "Availability", "RAFTSMANSHIP C": "Craftsmanship", "EAPONS W": "Weapons", "estS T": "Tests", "OF ATE F": "The Role of Fate", "OVEMENT M": "Movement", "IFTING L": "Moving and Lifting", "IGHTING L": "Lighting", "LYING F": "Flying", "OMBAT C": "Combat", "InINitITiIaAtTIiVvEe Actions": "Initiative",
            "NJURY I": "Injury", "NVESTIGATION I": "Investigation", "Injury A": "Injury", "Critical Damage CRITICAL DAMAGE": "Critical Damage", "Special Image SPECIAL DAMAGE": "Special Damage", "Other Actions The Attack": "Other Actions", "CONDITIONS AND SPECIAL": "Conditions and Special Damage", "FOR OTHERS": "Obtaining Items and Services for Others", "Low": "Low Altitude", "High": "High Altitude", "Hovering": "Hovering Altitude"}
-SEE = {"availability": "What craftsmanship does to weapons and armour is on [Craftsmanship](../qualities/craftsmanship.md). How each game line obtains goods: [Requisition](requisition.md) (DW, DH2), [Profit Factor and Acquisition](profit-factor-and-acquisition.md) (RT), [Infamy](infamy.md) (BC), [Logistics](logistics.md) (OW).",
+SEE = {"infamy": "[Glorifying Acts and Infamous Acquisitions](../black-crusade/glorifying-acts.md), [Compacts](../black-crusade/compacts.md)",
+       "hordes": "[Mass Combat](../black-crusade/mass-combat.md) (BC)",
+       "availability": "What craftsmanship does to weapons and armour is on [Craftsmanship](../qualities/craftsmanship.md). How each game line obtains goods: [Requisition](requisition.md) (DW, DH2), [Profit Factor and Acquisition](profit-factor-and-acquisition.md) (RT), [Infamy](infamy.md) (BC), [Logistics](logistics.md) (OW).",
        "requisition": "How a Deathwatch Mission gets its Requisition rating, and how Renown is gained, is on [Missions](missions.md).",
        "weapon-profiles": "What the special qualities do is under [Qualities](../qualities/qualities.md)."}
 SMALL = {"of", "and", "the", "in", "to", "a", "an", "for", "or", "on", "with", "from", "into", "as", "by", "at", "is", "it", "vs", "vs."}
@@ -357,6 +359,16 @@ def main() -> int:
             from build_dark_arts import sacrificing_infamy
             more, cited = sacrificing_infamy(args.raw_dir, meta, args.manifest.parent)
             body, src = body + more, src + cited
+        if slug in ("exploration-and-investigation", "hordes"):  # further BC rules from the Tomes
+            from build_black_crusade import extra_rules
+            more, cited = extra_rules(slug, args.raw_dir, meta, args.manifest.parent)
+            if BC not in spec:                               # behind the lines published before it
+                at = next(i for i, x in enumerate(body) if x == f"## {LINE_NAMES['dh2']}")
+                body[at:at] = [f"## {LINE_NAMES['bc']}", "", *more]
+                lines = [x for x in LINE_ORDER if x in {*lines, "bc"}]
+            else:
+                body += more
+            src += cited
         pages[slug] = "\n".join(["---", f"title: {json.dumps(title)}", f"slug: {slug}", "type: rules", f"created: {today}", f"updated: {today}", f"lines: [{', '.join(lines)}]", f"tags: [rules, {', '.join('line-' + x for x in lines)}]",
                                  "sources:", *src, "---", "", f"# {title}", "", *([f"**See also:** {SEE[slug]}", ""] if slug in SEE else []), *body])
     lines = [meta[b]["line"] for b in BOOKS]

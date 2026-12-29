@@ -3,7 +3,7 @@ title: "Mirrorfiend"
 slug: mirrorfiend
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-28
 lines: [bc]
 tags: [creature, beasts-and-monsters, line-bc]
 sources:
@@ -34,7 +34,7 @@ sources:
 
 **Talents:** [Ambidextrous](../talents/ambidextrous.md), [Independent Targeting](../talents/independent-targeting.md), [Two Weapon Wielder](../talents/two-weapon-wielder.md) (Melee & Ranged)
 
-**Traits:** [Daemon Engine](../traits/daemon-engine.md) (6), [Fear](../traits/fear.md) (3), [Flyer](../traits/flyer.md) (10), [Machine](../traits/machine.md) (27), Mirror of Souls, [Psy Rating](../talents/psy-rating.md) (6), [Psyker](../traits/psyker.md), [Quadruped](../traits/quadruped.md) (2), [Size](../traits/size.md) (7), Warp Shroud
+**Traits:** [Daemon Engine](../traits/daemon-engine.md) (6), [Fear](../traits/fear.md) (3), [Flyer](../traits/flyer.md) (10), [Machine](../traits/machine.md) (27), Mirror of Souls, [Psy Rating](../talents/psy-rating.md) (6), [Psyker](../traits/psyker.md), [Quadruped](../traits/quadruped.md) (2), [Size](../traits/size.md) (7), [Warp Shroud](../traits/warp-shroud.md)
 
 **Psychic Powers:** The Mirrorfiend has access to all the Unaligned, Tzeentch, and Telepathy powers. As a Half Action it may use any two powers every turn it does not engage in close combat, but one power if engaged.
 

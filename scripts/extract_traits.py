@@ -27,7 +27,7 @@ RANGES = {
 }
 KINDS = {("dh2-core-rulebook", "bred for war"): "mount",
          ("bc-tome-of-blood", 49): "mount", ("bc-tome-of-blood", 71): "horde", ("bc-tome-of-blood", 116): "daemon engine",
-         ("bc-tome-of-decay", 52): "daemon engine", ("bc-tome-of-excess", 46): "mount", ("bc-tome-of-excess", 50): "minion",
+         ("bc-tome-of-decay", 52): "daemon engine", ("bc-tome-of-decay", 56): "daemon engine", ("bc-tome-of-excess", 51): "minion", ("bc-tome-of-excess", 46): "mount", ("bc-tome-of-excess", 50): "minion",
          ("bc-tome-of-excess", 87): "daemon engine", ("bc-tome-of-fate", 82): "daemon engine", ("dw-finalsanction", 16): "horde",
          ("dw-jerichoreach", 238): "horde", ("dw-markofthexenos", 135): "horde", ("dw-markofthexenos", 136): "horde",
          ("dw-markofthexenos", 137): "horde", ("ow-final-testament", 145): "vehicle", ("ow-no-surrender", 140): "vehicle",
@@ -44,6 +44,8 @@ SUB = {"example", "the possession attack", "the effects of possession", "survivi
 # Text interrupted by a table, box or page break: the starts of its paragraphs on this page or the next
 _FEAR = "A creature with this Trait has an unnerving"
 PIECES = {
+    ("bc-tome-of-excess", "parasite"): ["The Minion is able to attach itself", "organism and influence its", "ability is evinced by", "for which it is a necessity", "but it might also be evinced", "cyber-constructs of Forge",
+                                        "stranger entities. Usually", "creature is much smaller", "host organisms, no more", "Any successful attacks against the parasite"],
     ("dh1-something-other-than-human", "grudge-bearers"): ["Squats rarely forget", "Benefit: All Squats have"],
     ("dh1-something-other-than-human", "harrowing past"): ["The myriad Leagues", "Benefit: Squats start play"],
     ("bc-core-rulebook", "blind"): ["Blind creatures automatically", "take a –30 penalty to Weapon"],

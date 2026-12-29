@@ -3,7 +3,7 @@ title: "Pit of Despair"
 slug: pit-of-despair-trait
 type: trait
 created: 2026-12-22
-updated: 2026-12-27
+updated: 2026-12-28
 lines: [bc]
 tags: [trait, daemon-engine-trait, line-bc]
 sources:
@@ -12,7 +12,7 @@ sources:
 
 # Pit of Despair
 
-Applies to: Daemon Engines.
+Applies to: [Daemon Engines](../black-crusade/daemon-engines.md).
 
 ## Sources
 

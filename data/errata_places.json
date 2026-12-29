@@ -1746,7 +1746,8 @@
 "bc p3 Traits: Lesser (page 137): Under Lesser Minion Traits, the Unnatural S": [
 "talents/minion-of-chaos",
 "talents/lesser-minion-of-chaos",
-"talents/greater-minion-of-chaos"
+"talents/greater-minion-of-chaos",
+"black-crusade/minions#Traits of Lesser Minions (BC)"
 ],
 "bc p3 Natural Armour (page 142): Remove the sentence “This trait does not st": [
 "traits/natural-armour"
@@ -1903,7 +1904,8 @@
 "bc p6 Question: What is the Corruption and Infamy for a new Minion? Answer: ": [
 "talents/minion-of-chaos",
 "talents/lesser-minion-of-chaos",
-"talents/greater-minion-of-chaos"
+"talents/greater-minion-of-chaos",
+"black-crusade/minions#Creating Minions (BC)"
 ],
 "bc p6 Question: When creating a Heretek, can the player select the Armour Mo": [
 "archetypes/heretek-bc"

@@ -3,17 +3,18 @@ title: "Overwhelming"
 slug: overwhelming
 type: trait
 created: 2026-12-22
-updated: 2026-12-27
-lines: [dw]
-tags: [trait, horde-trait, line-dw]
+updated: 2026-12-28
+lines: [dw, bc]
+tags: [trait, horde-trait, line-dw, line-bc]
 sources:
   - "dw/dw-corerulebook p134"
   - "dw/dw-finalsanction p16"
+  - "bc/bc-tome-of-blood p71"
 ---
 
 # Overwhelming
 
-Applies to: [Hordes](../rules/hordes.md#hordes-dw).
+Applies to: Hordes.
 
 ## Sources
 
@@ -21,6 +22,7 @@ Applies to: [Hordes](../rules/hordes.md#hordes-dw).
 |---|---|---|
 | DW Core Rulebook | 134 | official |
 | DW Final Sanction | 16 | official |
+| BC Tome of Blood | 71 | official |
 
 ## Rules text
 
@@ -29,3 +31,9 @@ The creatures that make up the horde are capable of swarming over enemies and ri
 _Source: DW Core Rulebook, p. 134_
 
 Same text in: DW Final Sanction, p. 16.
+
+### Black Crusade
+
+The creatures in this Horde swarm over enemies, ripping them apart with thousands of bites, stabs, or worse. The Horde deals an additional 1d10 for Damage with its Melee Attack so long as its Magnitude is 20 or greater.
+
+_Source: BC Tome of Blood, p. 71_

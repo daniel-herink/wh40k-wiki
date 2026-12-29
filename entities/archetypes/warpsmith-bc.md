@@ -3,7 +3,7 @@ title: "Warpsmith (BC)"
 slug: warpsmith-bc
 type: bc-archetype
 created: 2026-12-24
-updated: 2026-12-27
+updated: 2026-12-28
 lines: [bc]
 tags: [archetype, line-bc]
 sources:
@@ -47,7 +47,7 @@ A Warpsmith rules over his cybernetic thralls with an iron fist, and their loyal
 
 ### Master of Mechamorphosis
 
-Warpsmiths are masters of the profane rites of forging unique and terrifying Daemon Engines to suit their own insane ends. Once an appropriate shell for a Daemon Engine is obtained, a Warpsmith can fashion the vehicle into a more suitable form to house a creature of the Warp, thereby granting a +10 Sympathy Modifier during the Ritual of Binding. The time required to forge this construct is subject to the Warpsmith’s designs and the resources available, and additional Skill Tests might be required as the GM sees fit. Further, a Warpsmith can spend an Infamy Point to commune with a captive Machine Spirit when attempting to channel the Daemon into its new form, granting an additional +20 Bonus to the Binding Ritual. Warpsmiths begin play Unaligned.
+Warpsmiths are masters of the profane rites of forging unique and terrifying [Daemon Engines](../black-crusade/daemon-engines.md) to suit their own insane ends. Once an appropriate shell for a Daemon Engine is obtained, a Warpsmith can fashion the vehicle into a more suitable form to house a creature of the Warp, thereby granting a +10 Sympathy Modifier during the Ritual of Binding. The time required to forge this construct is subject to the Warpsmith’s designs and the resources available, and additional Skill Tests might be required as the GM sees fit. Further, a Warpsmith can spend an Infamy Point to commune with a captive Machine Spirit when attempting to channel the Daemon into its new form, granting an additional +20 Bonus to the Binding Ritual. Warpsmiths begin play Unaligned.
 
 _Source: BC Tome of Decay, p. 35–36_
 

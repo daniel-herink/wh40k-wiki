@@ -1192,6 +1192,21 @@ def main() -> int:
             prof += one
             rules += [[a, v] for a, v in own]
             text_rows += rest
+        if marks := e.get("labels"):                         # run-in labels of those sections: a paragraph each; a heading set in the text; a footnote with the name it belongs to
+            Q = []
+            for p, x in P:
+                if p in {q for q, _ in e["also"]}:
+                    if h := next((h for _, h in e["also"] if x.startswith(h + " ")), None):
+                        Q.append((p, "#### " + h))
+                        x = x[len(h) + 1:]
+                    if m := re.search(r"([A-Z][\w’ -]+)†(?=[,.]).* †([A-Z].*)$", x):
+                        x = x[:m.start(2) - 1].rstrip().replace("†", "") + f" {m[1].strip()}: {m[2]}"
+                        marks = [*marks, m[1].strip()]
+                    parts_ = re.split(rf" (?=(?:{'|'.join(map(re.escape, marks))}): )|^(?=(?:{'|'.join(map(re.escape, marks))}): )", x)
+                    Q += [(p, re.sub(rf"^({'|'.join(map(re.escape, marks))}):", r"**\1:**", re.sub(r"^(Skills: .*),$", r"\1.", y))) for y in parts_ if y]
+                else:
+                    Q.append((p, x))
+            P = Q
         for p, head in e.get("also", []):                    # a section about this creature printed elsewhere in the book
             k = next(n for n, (q, x) in enumerate(P) if q == p and x.startswith("#") and key(x) == key(head))
             text_rows.append(P[k])

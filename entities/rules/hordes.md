@@ -3,7 +3,7 @@ title: "Hordes"
 slug: hordes
 type: rules
 created: 2026-12-27
-updated: 2026-12-27
+updated: 2026-12-28
 lines: [dw, bc]
 tags: [rules, line-dw, line-bc]
 sources:
@@ -15,11 +15,18 @@ sources:
   - "bc/bc-core-rulebook p349"
   - "bc/bc-core-rulebook p350"
   - "bc/bc-core-rulebook p351"
+  - "bc/bc-tome-of-blood p67"
+  - "bc/bc-tome-of-blood p68"
+  - "bc/bc-tome-of-blood p69"
+  - "bc/bc-tome-of-blood p70"
+  - "bc/bc-tome-of-blood p71"
   - "dw/dw-living-errata-v1-1 p6"
   - "bc/bc-errata-english-cs3-hq p4"
 ---
 
 # Hordes
+
+**See also:** [Mass Combat](../black-crusade/mass-combat.md) (BC)
 
 ## Deathwatch
 
@@ -268,3 +275,64 @@ Occasionally, there will be cause for two Hordes to face off against each other.
 To create a Horde is simply a matter of taking a low level adversary (usually a Troops adversary, but sometimes an Elite) and replacing its wounds with a Magnitude value desired by the GM. Use Table 11–1: Example Magnitudes to determine the desired value. The one exception is any creature with the Swarm rule. Swarms are similar to Hordes, but represent groups of even lesser enemies, and the rules do not combine.
 
 _Source: BC Core Rulebook, p. 275–351_
+
+### Advanced Horde Rules (BC)
+
+The Black Crusade Core Rulebook includes rules for pitting Heretics against Hordes. These rules fulfil two primary purposes: they allow the GM to easily conduct combats involving large groups of enemies or allies, and they allow the GM to challenge Chaos Space Marines with enemies that would otherwise pose little threat, even in numbers. The core Horde rules cover the basics of how Hordes behave, how they attack, and how they suffer damage. The frenzied servants of the Blood God are particularly likely to encounter Hordes, the better to gather skulls for the Skull Throne. In addition, there are few who can hope to stand against a champion of Khorne in single combat, thus forcing their enemies to assault in great waves, which is welcome for any true warrior of the Lord of Battle. The additional rules for Hordes in this chapter enable the GM to better adapt combats for groups including both human and Chaos Space Marine Disciples of Chaos, and to add more variety and excitement to combats involving Hordes. Even the rules for Hordes can be stretched to the limit in truly massive engagements. Rules and advice for conducting such massed battles are included later in this chapter, which, in conjunction with these expanded rules for Hordes, should equip GMs with the tools to manage battles of almost any scope.
+
+### Hordes and Human Heretics (BC)
+
+When a group of Heretics includes both humans and Chaos Space Marines, combat can potentially pose something of a problem for a GM. After all, an enemy or weapon that can injure a Chaos Space Marine is likely to be overkill against all but the toughest, most heavily armoured humans, and large Hordes are often capable of inflicting enough Damage to take a human Disciple of Chaos out of the fight with a single successful attack. While Hordes often target the biggest threat first, i.e. Chaos Space Marines, many players might not think that being ignored in combat is much preferable to being bruised and bloodied. This is not to say that the basic Horde rules and recommendations in the Black Crusade Core Rulebook are not sufficient for mixed groups, but some may find that the following rules help ensure satisfying combat for all players. The first, and perhaps simplest, possibility is to simply not have a Horde engage human Heretics, but instead have one or more members of the Horde “break off ” and fight the humans as individual NPCs. Doing this does not require any sort of Action on the part of the Horde, and can even happen in response to a Player Character’s attack. Depending on the quality and quantity of foe making up the Horde, a handful of enemies leaving the horde might reduce the Horde’s magnitude by 1 or more. This method allows for the action to “zoom in” on the human PCs as they engage their foes in single combat, while the Chaos Space Marines attack the mass of enemies indiscriminately. However, GMs and players who wish to allow human Heretics to attack and be attacked by Hordes can use the following optional rules. These can be used in conjunction with those found on page 274 of the Black Crusade Core Rulebook, choosing the components they prefer from each for a given situation. These rules are only used when the Horde attacks or is attacked by the human Heretics; they do not replace the basic Horde rules for purposes of fighting Chaos Space Marines, even though a Horde may be fighting both types of Heretics in a single combat. A human attacking a Horde in melee receives a maximum of +10 to hit a Horde based on its size, representing the fact that a Human is unable to throw themselves fully into the thick of things as a Chaos Space Marine does. By the same token, the amount by which a Horde’s Magnitude is reduced in a melee attack from a human is halved, rounding up. Humans gain several benefits when fighting Hordes, however. Humans can Dodge and Parry attacks from a Horde, although with a penalty equal to the Horde’s Size modifier due to the number of adversaries against which the Heretic must defend themselves. When rolling Damage against humans for a melee attack, a Horde rolls an additional number of d10s equal to its Magnitude divided by ten, to a maximum of an extra 2d10. However, instead of just adding the result of these dice to the Damage total, as against a Chaos Space Marine, the GM should discard the lowest 1 or 2 dice (1 if one extra dice was added, 2 if two extra dice were added).
+
+While a Horde in melee combat attacks all adjacent enemies, it can only make a number of ranged attacks up to the first digit of its Magnitude. This is because Hordes tend to focus their ranged fire against the most obviously dangerous targets. While the majority of the Horde combines their fire against the Chaos Space Marines, a few members of the Horde might shoot at any Humans present. This can be a carefully selected tactic, but it could just as easily be that a large Horde expends so much ammunition that a few stray shots are bound to hit the human Heretics. To represent this, GMs can allow a Horde with a Magnitude of at least five times the number of Heretics in the warband a free additional ranged attack against each human present. These attacks are in addition to the Horde’s normal number of attacks, which are allocated against the Chaos Space Marines as usual. These extra attacks receive a +5 bonus to Ballistic Skill for every 10 points of Magnitude the Horde possesses, but do not receive a Damage bonus. Any extra hits from these attacks cannot be allocated against additional targets. Ranged attacks from humans decrease a Horde’s Magnitude by the full amount. As the majority of a Horde is likely to be concerned with any Chaos Space Marines present, humans may Dodge a Horde’s ranged attacks, but with a penalty equal to the Horde’s Size modifier. A Horde that suffers significant Damage from a human might respond in kind, however. To represent this, a GM can have a Horde allocate its “normal” attacks against humans, so human Disciples of Chaos would do well to find cover before engaging a Horde at range. A Horde that allocates one or more of its normal allotment of attacks against a human Heretic does not receive a free additional attack against that Heretic.
+
+### Additional Horde Rules (BC)
+
+GMs who wish to add additional variety and challenge to combats involving Hordes can do so using the following optional rules. A GM might wish to adopt all of the following rules, or he might select certain rules that he feels are beneficial for his campaign.
+
+#### Defending Against Hordes (BC)
+
+Some enemies, when grouped in a Horde, are capable of inflicting tremendous Damage in a single attack, even to Chaos Space Marines. GMs can to allow players to Evade attacks from Hordes when taking the Defensive Stance and Guarded Attack Actions, to represent the Heretics enacting desperate fighting withdrawals or preparing for reinforcements. When using this optional rule, however, [Dodge](../skills/dodge-skill.md) and [Parry](../skills/parry-skill.md) Tests against a Horde suffer a penalty equal to the Horde’s Size modifier.
+
+#### Hordes and Fear Tests (BC)
+
+While Hordes have a chance to break from combat after suffering casualties, it is important for many Black Crusade games that Fear affects Hordes. After all, it is quite likely that one or more of the Heretics cause Fear, and the sorts of enemies that commonly group together to form Hordes are likely susceptible to the horrors of mutation and the chosen of Chaos. Hordes make Fear Tests just as individual characters do, but with a bonus equal to half of the Horde’s Magnitude. There is strength in numbers, but such courage is only partially helpful when confronted with the worst of the galaxy’s horrors (such as what the Heretics might represent!). Hordes do not usually benefit from the advantages that Heretics receive on Fear Tests, but can at the GM’s discretion.
+
+Most Hordes encountered in the Screaming Vortex, for instance, have witnessed enough Warp-spawned horror that they are less likely to snap than the spineless fools encountered on an Imperial world. A Horde that fails a Fear Test breaks from combat and flees, just as if it had failed a Willpower Test from suffering casualties. If the GM desires an additional level of unpredictably in combat, he can roll on [Table 8–4: Shock](../corruption-and-mutation/fear-tests.md#the-shock-table-bc) on page 277 of the Black Crusade Core Rulebook with a +10 for each Degree of Failure on the Fear Test, just as an individual character would. This is not to say that all of the creatures in the Horde have the same response, but the resulting game effect is the same. For instance, it would be highly unlikely for each member of a Horde to begin vomiting uncontrollably (although when facing certain Daemons and champions of Nurgle, it is a distinct possibility), so the GM can describe a result of 121-130 as some Horde members vomiting, others fainting or staring dumbstruck, while still others claw at their own eyeballs, with the end result that the Horde is unable to act for 1d5 Rounds.
+
+#### Combat Actions (BC)
+
+The rules for Hordes in the Black Crusade Core Rulebook assume that, for the most part, Hordes stick to Standard Attacks for their Combat Actions, or semi-auto or Full Auto Burst Actions if equipped for it. This is certainly the case for many Hordes, but, whether because of training and skill or simply due to the creatures’ nature, some make better use of the full range of Combat Actions. Due to the nature of Hordes, many Combat Actions require some modification or clarification to be used with Hordes. As such, GMs can use the following rules for Combat Actions taken by Hordes to challenge their players in combat and to keep fights from growing stale.
+
+#### Grapple (BC)
+
+Some Hordes seek to overwhelm opponents through sheer weight of numbers, particularly true for those lacking in actual weapons such as frenzied mobs, plague zombies, or animalistic creatures. An unprepared Heretic might find himself swallowed up (sometimes literally) in the press of bodies. This can be represented with the Grapple Action. Unlike a Grapple between individual characters (at least, most characters), a Horde can bring dozens of hands, mouths, or tentacles to bear. As soon as a Heretic pulls himself free, another pair of hands immediately drags him down. This makes Grappling surprisingly effective for Hordes. A Horde can initiate a Grapple with a Standard Attack or Charge with a –20 for being unarmed, as normal. As with a Horde’s other attacks, the defender cannot evade the Grapple. The following apply to a Grapple involving a Horde:
+
+- Attacks against a Grappling Horde do not gain the standard +20 bonus as the Horde’s size modifier makes its lack of mobility redundant.
+- Other characters cannot direct attacks against the character being Grappled, as the sheer members of the Horde tend to get in the way.
+- A Horde benefits from its Size on Opposed Tests performed within the Grapple, as per page 237 of the Black Crusade Core Rulebook.
+- A Horde can continue to make melee attacks and ranged attacks against other characters, as only a handful of Horde members are actively struggling with the Grappled character at any time.
+- When using the Damage Opponent option, unless a Horde possesses a Trait such as Improved Natural Weapons, the additional Damage dice for its Magnitude count as possessing the [Primitive](../qualities/primitive-quality.md) (5) Quality.
+- It is not possible for a character to initiate a Grapple against a Horde, or take control of a Grapple with a Horde.
+
+#### Knock Down (BC)
+
+For every ten points of Magnitude it possesses, a Horde gains +10 to the Opposed Strength Test to Knock Down an opponent. If it wins by two or more Degrees of Success, the Horde adds up to 2d10 additional Damage based on its Magnitude as it would with a Standard Attack, but with the [Primitive](../qualities/primitive-quality.md) (5) Quality. A Horde cannot be knocked prone, no matter the number of Degrees of Success with which its opponent wins the Opposed Test.
+
+#### Overwatch (BC)
+
+A Horde can use the Overwatch Action as normal. However, doing so requires a degree of cooperation that can be difficult for many Hordes to manage. As such, the Horde must pass a Challenging (+0) Willpower Test in order to take the Overwatch Action. If a character is leading the Horde, he may instead as a Free Action substitute this for a [Command](../skills/command-skill.md) Test.
+
+#### Stun (BC)
+
+When a Horde succeeds on the Weapon Skill Test to Stun an opponent, it adds the first digit of its Magnitude as well as its Strength Bonus to the 1d10 roll that is compared against the target’s Toughness Bonus and AP.
+
+#### Suppressing Fire (BC)
+
+Some particularly disciplined Hordes can employ Suppressing Fire in order to gain an advantage over their enemies. This follows the normal rules for Suppressing Fire, except that the Pinning Test is made at an additional –10 penalty for every full 10 points of the Horde’s Magnitude. The number of shots a Horde unleashes with automatic weapons can cause even the most hardened Heretic to rethink attacking head-on! Because the odds of a Horde hitting with any significant number of shots are infinitesimally small, any hits scored with Suppressing Fire do not roll additional dice for Damage based on the Horde’s Magnitude.
+
+#### Horde Traits (BC)
+
+As described on page 349 of the Black Crusade Core Rulebook, Horde Traits are Traits that only have an effect when a creature is used as a Horde. Some creatures may include a Horde Trait in their entry, but the GM can also add Horde Traits when he feels they are appropriate. The following Traits can be added to a Horde to make it more challenging, or just to better represent how the individual creatures function together.
+
+_Source: BC Tome of Blood, p. 67–71_

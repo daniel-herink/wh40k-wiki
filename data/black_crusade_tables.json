@@ -1,0 +1,1918 @@
+{
+ "bc-core-rulebook 8-9": {
+  "page": 284,
+  "title": "Skill Changes",
+  "parts": [
+   [
+    "",
+    [
+     "Black Crusade Skill",
+     "Previous Warhammer 40,000 Roleplay Skills"
+    ],
+    [
+     [
+      "Acrobatics",
+      "Acrobatics, Contortionist"
+     ],
+     [
+      "Athletics",
+      "Climb, Swim"
+     ],
+     [
+      "Awareness",
+      "Awareness, Lip Reading, Search"
+     ],
+     [
+      "Charm",
+      "Charm, Performer"
+     ],
+     [
+      "Commerce",
+      "Barter, Commerce, Evaluate (with regards to an item’s worth only)"
+     ],
+     [
+      "Logic",
+      "Logic, Gambling, Tactics"
+     ],
+     [
+      "Linguistics",
+      "Ciphers, Literacy, Secret Tongue, Speak Language"
+     ],
+     [
+      "Medicae",
+      "Chem-Use, Medicae"
+     ],
+     [
+      "Operate",
+      "Drive, Pilot"
+     ],
+     [
+      "Parry",
+      "Not previously a skill; any character with cheap WS advances, or a WS of 50+ should have the Parry skill"
+     ],
+     [
+      "Stealth",
+      "Concealment, Silent Move, Shadowing"
+     ],
+     [
+      "Survival",
+      "Survival, Tracking, Wrangling"
+     ],
+     [
+      "Tech-Use",
+      "Demolitions, Tech-Use"
+     ],
+     [
+      "*Toughness",
+      "Carouse"
+     ]
+    ]
+   ]
+  ],
+  "notes": [
+   "†Carouse has been removed and should now be resolved with a Toughness Characteristic test."
+  ]
+ },
+ "bc-core-rulebook 8-10": {
+  "page": 284,
+  "title": "Talent Changes",
+  "parts": [
+   [
+    "",
+    [
+     "Black Crusade Talent",
+     "Previous Warhammer 40,000 Roleplay Talent"
+    ],
+    [
+     [
+      "Blood God’s Contempt",
+      "Abhor the Witch"
+     ],
+     [
+      "Cold-Hearted",
+      "Chem-Geld"
+     ],
+     [
+      "Raptor",
+      "Death from Above"
+     ],
+     [
+      "Never Die",
+      "Duty unto Death"
+     ],
+     [
+      "Baleful Dirge",
+      "Feedback Screech"
+     ],
+     [
+      "Demagogue",
+      "Master Orator"
+     ],
+     [
+      "War Cry",
+      "Rite of Fear"
+     ],
+     [
+      "Warp Lock",
+      "Rite of Sanctioning, Warp Affinity"
+     ],
+     [
+      "Unshakeable Will",
+      "Unshakeable Faith"
+     ],
+     [
+      "Weapon Training",
+      "Pistol Weapon Training, Basic Weapon Training, Heavy Weapon Training; individual Weapon Training talents in BLACK CRUSADE cover a different range of weapons than those in previous games."
+     ]
+    ]
+   ]
+  ],
+  "notes": []
+ },
+ "bc-core-rulebook 8-11": {
+  "page": 285,
+  "title": "Trait Changes",
+  "parts": [
+   [
+    "",
+    [
+     "Black Crusade Trait",
+     "Changes"
+    ],
+    [
+     [
+      "Brutal Charge",
+      "This trait, rather than giving a flat +3 bonus to damage, adds (X) damage to attacks made on the same round as the charge."
+     ],
+     [
+      "Daemonic",
+      "The trait no longer multiplies Toughness Bonus, but rather increases it by a static value. A good rule of thumb is that a 3-5 point increase to Toughness Bonus is functionally equivalent to doubling the characteristic bonus."
+     ],
+     [
+      "Deadly Natural Weapons",
+      "Previously named Improved Natural Weapons"
+     ],
+     [
+      "Multiple Limbs (X)",
+      "Previously known as Multiple Arms, this gave a flat modifier. Now it varies depending on how many additional arms the creature possesses."
+     ],
+     [
+      "Quadruped",
+      "This trait, rather than multiplying movement rates, adds a flat bonus of +2 for every pair of legs beyond the first. The movement values of creatures should be recalculated to take this into account."
+     ],
+     [
+      "Toxic",
+      "This trait now deals damage to anyone who successfully attacks the creature, and the Toughness test takes a penalty equal to ten times the number in parenthesis (X)."
+     ],
+     [
+      "Unnatural Characteristics",
+      "These traits no longer multiply characteristic bonuses, but rather increase them by a flat value. A good rule of thumb is that a 3-5 point increase to a characteristic’s bonus is functionally equivalent to a level of the ‘old’ Unnatural Characteristics rules."
+     ],
+     [
+      "Unnatural Speed",
+      "This trait no longer exists. Unnatural Agility now increases movement values where it did not before, rendering Unnatural Speed redundant"
+     ]
+    ]
+   ]
+  ],
+  "notes": []
+ },
+ "bc-core-rulebook 8-12": {
+  "page": 286,
+  "title": "Weapon Quality Changes",
+  "parts": [
+   [
+    "",
+    [
+     "Black Crusade Weapon Quality",
+     "Changes"
+    ],
+    [
+     [
+      "Concussive (X)",
+      "Concussive previously had no variable value; Concussive weapons from previous books should be treated as Concussive (1)"
+     ],
+     [
+      "Felling (X)",
+      "Felling weapons no longer simply remove levels of Unnatural Toughness. The change to Unnatural Characteristics means that a value of 3-5 is appropriate for a weapon from a previous game with Felling (1)"
+     ],
+     [
+      "Flame, Spray",
+      "The old Flame quality has now been split into two – one covering the chance of igniting a target, the other covering the manner of attack. All weapons that had a chance of setting a target alight have the new Flame quality, while all weapons that previously had the Flame quality should now have both Flame and Spray."
+     ],
+     [
+      "Primitive",
+      "Primitive has changed from a weapon type to a Quality (Primitive weapons are now Primary weapons). Old Primitive weapons should, as a rule of thumb, gain Primitive (8) instead, unless there is some compelling reason for it to have a higher or lower value."
+     ],
+     [
+      "Reliable",
+      "Reliable weapons now jam on an unmodified roll of 00"
+     ],
+     [
+      "Scatter",
+      "The change to this quality can be applied without difficulty to weapons from the previous games."
+     ],
+     [
+      "Shocking",
+      "The character is now stunned for rounds equal to degrees of failure on the Thoughness test, not half the Damage he suffered."
+     ],
+     [
+      "Snare",
+      "Snare previously had no variable value; weapons with Snare from previous books should be treated as Snare (1)"
+     ],
+     [
+      "Toxic",
+      "Toxic previously had no variable value; weapons with the Toxic quality from previous books should be treated as Toxic (1)"
+     ],
+     [
+      "Twin-Linked",
+      "The change to this quality can be applied without difficulty to weapons from the previous games."
+     ],
+     [
+      "Unbalanced, Unwieldy",
+      "Weapons with these properties can no longer be used to make Lightning Attacks."
+     ]
+    ]
+   ]
+  ],
+  "notes": []
+ },
+ "bc-tome-of-blood 2-6": {
+  "page": 53,
+  "title": "Legacy Weapon History",
+  "parts": [
+   [
+    "",
+    [
+     "1d10",
+     "Legacy",
+     "Melee Weapon",
+     "Ranged Weapon"
+    ],
+    [
+     [
+      "1",
+      "Legacy of Slaughter: This weapon has inflicted innumerable deaths. Perhaps it has slain many champions in single combat, or put countless innocents to death. Regardless, the weapon’s spirit now thirsts always for its next victim. This weapon thrives on death, almost seeming to guide the wielder’s hand from one victim to the next.",
+      "When used to kill a foe, the Heretic gains +20 on their next melee attack with the weapon during the same combat. The weapon is particularly resistant to any attempts to take an enemy alive, thus Weapon Skill Tests to use the Stun Combat Action are Very Hard (–30).",
+      "When used to kill a target, the user gains +20 on their next ranged attack with the weapon during the same combat. If ever loaded with any sort of non-lethal ammunition, the weapon counts as possessing the Unreliable Quality, regardless of Craftsmanship or other rules."
+     ],
+     [
+      "2",
+      "Legacy of Hate: The weapon has been used extensively against despised foes. Each kill has imbued the weapon with that hatred, and with it the Heretic is an unstoppable bringer of death.",
+      "The weapon gains +2 Damage against targets for which the Heretic has the appropriate Hatred Talent.",
+      "The weapon gains +2 Damage against targets for which the Heretic has the appropriate Hatred Talent."
+     ],
+     [
+      "3",
+      "Legacy of Rage: The wielder of this weapon fights in a mad frenzy, venting his bottomless rage on myriad foes, and possibly a few friends as well. These actions have imbued the weapon with a craving for mindless slaughter, and each kill further fans the flames of anger.",
+      "Melee attacks made with this weapon are made at +10. However, Intelligence and Perception Tests made while wielding this weapon suffer a –10. If the Heretic possesses the Frenzy Talent, he may Frenzy as a Free Action.",
+      "The weapon adds +1 to its highest Rate of Fire value; if it is single shot only, its RoF becomes S/2/–. Each Round that the character does not wish to attack with his weapon at its highest Rate of Fire, he must pass a Challenging (+0) Willpower Test."
+     ],
+     [
+      "4",
+      "Legacy of Betrayal: This weapon’s story is one of treachery and double-cross. It seems to have developed a fondness for such perfidy, as evidenced by the tendency for its wielder to sometimes inexplicably strike his own allies.",
+      "The weapon deals an extra 1d5 Damage against Unaware or Surprised targets. However, on an Attack Roll of 00, the attack instead hits a random ally engaged with the character.",
+      "The weapon deals an extra 1d5 Damage against Unaware or Surprised targets. However, on an Attack Roll of 00, the attack instead hits a random ally within 3m of the target."
+     ],
+     [
+      "5",
+      "Legacy of Pain: This weapon has been used for torture as often as for war. It mirrors its wielder’s sadistic tendencies, each wound inflicting agony far beyond its apparent severity.",
+      "The weapon gains the Crippling (1) Quality, or the Shocking Quality if it already possesses that ability.",
+      "The weapon gains the Crippling (1) Quality, or the Shocking Quality if it already possesses that ability."
+     ],
+     [
+      "6",
+      "Legacy of Conquest: This weapon has conquered and enslaved, killing so that its master might be recognized. Each victory made with this weapon only increases the Heretic’s ambitions.",
+      "When the Heretic successfully completes a Compact without using any other weapon of the same type in place of his Legacy Weapon, he gains an additional +1 Infamy.",
+      "When the Heretic successfully completes a Compact without using any other weapon of the same type in place of his Legacy Weapon, he gains an additional +1 Infamy."
+     ],
+     [
+      "7",
+      "Legacy of Plague: The bearer of this weapon has wielded it extensively in service of the Fly Lord. Often, such weapons are clearly marked by the unclean touch of Chaos. Regardless of its appearance, the weapon draws infection and contagion to the wounds it inflicts. This weapon cannot belong to a Heretic aligned to Tzeentch.",
+      "A target that the weapon wounds must pass a Challenging (+0) Toughness Test or suffer 1d5–2 temporary Damage to Strength, Toughness, and Agility (roll once and apply the result to all three) for the duration of the combat.",
+      "A target that the weapon wounds must pass a Challenging (+0) Toughness Test or suffer 1d5–2 temporary Damage to Strength, Toughness, and Agility (roll once and apply the result to all three) for the duration of the combat."
+     ],
+     [
+      "8",
+      "Legacy of Blood: This weapon has been dedicated to the service of Khorne and reflects the murderous spirit and hatred of magic all true disciples of the Blood God share. This weapon cannot belong to a psyker or Heretic aligned to Slaanesh.",
+      "The weapon adds +1 to Damage. Any Tests made to resist psychic powers receive a +5 bonus when the Heretic is wielding this Legacy Weapon.",
+      "The weapon adds +1 to Damage. Any Tests made to resist psychic powers receive a +5 bonus when the Heretic is wielding this Legacy Weapon."
+     ],
+     [
+      "9",
+      "Legacy of Excess: The Heretic who wields this weapon strives always for perfection in his actions, and does nothing in moderation. Whether a warrior-poet or sadistic reaver, his weapon complements his favoured pursuits. This weapon cannot belong to a Heretic aligned to Khorne.",
+      "When using his Legacy Weapon, the Heretic adds one extra Degree of Success to successful WS or BS Tests, as appropriate to the weapon. In addition, the Heretic chooses one additional Characteristic that benefits from a +5 bonus whenever the weapon is in hand. Should the Heretic fail a Test of his chosen Characteristic by four or more Degrees, he gains 1 Corruption Point (counting as a failing).",
+      "When using his Legacy Weapon, the Heretic adds one extra Degree of Success to successful WS or BS Tests, as appropriate to the weapon. In addition, the Heretic chooses one additional Characteristic that benefits from a +5 bonus whenever the weapon is in hand. Should the Heretic fail a Test of his chosen Characteristic by four or more Degrees, he gains 1 Corruption Point (counting as a failing)."
+     ],
+     [
+      "10",
+      "Legacy of Change: The wielder of this weapon is thoroughly unpredictable in combat, always changing his style and tactics. This weapon echoes the Heretic’s variability, though not necessarily to his advantage. This weapon cannot belong to a Heretic aligned to Nurgle.",
+      "At the start of each session, roll 2d5 to determine the bonus the weapon grants to WS Tests for the duration of the session. If the result is a double, the bonus is granted to BS Tests instead.",
+      "At the start of each session, roll 2d5 to determine the bonus the weapon grants to BS Tests for the duration of the session. If the result is a double, the bonus is granted to WS Tests instead."
+     ]
+    ]
+   ]
+  ],
+  "notes": []
+ },
+ "bc-tome-of-blood 2-7": {
+  "page": 55,
+  "title": "Legacy Abilities",
+  "parts": [
+   [
+    "Bellicose Pattern Legacy Abilities",
+    [
+     "d10 Roll",
+     "Legacy Ability"
+    ],
+    [
+     [
+      "1–2",
+      "Bloodlust"
+     ],
+     [
+      "3–4",
+      "Ragged"
+     ],
+     [
+      "5–6",
+      "Shattering"
+     ],
+     [
+      "7",
+      "Overwhelming"
+     ],
+     [
+      "8",
+      "Overkill"
+     ],
+     [
+      "9",
+      "Slayer"
+     ],
+     [
+      "10",
+      "Mangler"
+     ]
+    ]
+   ],
+   [
+    "Vigilant Pattern Legacy Abilities",
+    [
+     "d10 Roll",
+     "Legacy Ability"
+    ],
+    [
+     [
+      "1–2",
+      "Regroup"
+     ],
+     [
+      "3–4",
+      "Standing Firm"
+     ],
+     [
+      "5–6",
+      "Indefatigable"
+     ],
+     [
+      "7",
+      "Pendulum"
+     ],
+     [
+      "8",
+      "Defender"
+     ],
+     [
+      "9",
+      "Shield of Hate"
+     ],
+     [
+      "10",
+      "Deathtrap"
+     ]
+    ]
+   ],
+   [
+    "Artful Pattern Legacy Abilities",
+    [
+     "d10 Roll",
+     "Legacy Ability"
+    ],
+    [
+     [
+      "1–2",
+      "Subtle"
+     ],
+     [
+      "3–4",
+      "Distracting"
+     ],
+     [
+      "5–6",
+      "Better Part of Valour"
+     ],
+     [
+      "7",
+      "Spirit-Bound"
+     ],
+     [
+      "8",
+      "Fast"
+     ],
+     [
+      "9",
+      "Precise"
+     ],
+     [
+      "10",
+      "Backstabber"
+     ]
+    ]
+   ],
+   [
+    "Merciless Pattern Legacy Abilities",
+    [
+     "d10 Roll",
+     "Legacy Ability"
+    ],
+    [
+     [
+      "1–2",
+      "Terrorizer"
+     ],
+     [
+      "3–4",
+      "Transcendent Schadenfreude"
+     ],
+     [
+      "5–6",
+      "Ripper"
+     ],
+     [
+      "7",
+      "Massacre"
+     ],
+     [
+      "8",
+      "Chastener"
+     ],
+     [
+      "9",
+      "Vicious"
+     ],
+     [
+      "10",
+      "Tormenter"
+     ]
+    ]
+   ],
+   [
+    "Versatile Pattern Legacy Abilities",
+    [
+     "d10 Roll",
+     "Legacy Ability"
+    ],
+    [
+     [
+      "1–2",
+      "Instinctive"
+     ],
+     [
+      "3–4",
+      "Unholy Union"
+     ],
+     [
+      "5–6",
+      "Unassailable"
+     ],
+     [
+      "7",
+      "Quick End"
+     ],
+     [
+      "8",
+      "Adaptable"
+     ],
+     [
+      "9",
+      "Without Warning"
+     ],
+     [
+      "10",
+      "Opportunistic"
+     ]
+    ]
+   ]
+  ],
+  "notes": []
+ },
+ "bc-tome-of-blood 2-8": {
+  "page": 61,
+  "title": "Legacy Weapon Names",
+  "parts": [
+   [
+    "",
+    [
+     "d100 Roll",
+     "First Element",
+     "Second Element"
+    ],
+    [
+     [
+      "1–7",
+      "Gore",
+      "Blade"
+     ],
+     [
+      "8–14",
+      "Death",
+      "Harvester"
+     ],
+     [
+      "15–20",
+      "Skull",
+      "Biter"
+     ],
+     [
+      "21–27",
+      "Blood",
+      "Slayer"
+     ],
+     [
+      "28–34",
+      "Void",
+      "Bearer"
+     ],
+     [
+      "35–40",
+      "Slaughter",
+      "Child"
+     ],
+     [
+      "41–46",
+      "Foe",
+      "Hammer"
+     ],
+     [
+      "47–51",
+      "God",
+      "Killer"
+     ],
+     [
+      "52–58",
+      "Chaos",
+      "King"
+     ],
+     [
+      "59–64",
+      "Warp",
+      "Reaper"
+     ],
+     [
+      "65–70",
+      "Corpse",
+      "Drinker"
+     ],
+     [
+      "71–76",
+      "Soul",
+      "Prince"
+     ],
+     [
+      "77–84",
+      "Dark",
+      "Bringer"
+     ],
+     [
+      "85–91",
+      "Doom",
+      "Granter"
+     ],
+     [
+      "92–95",
+      "Daemon",
+      "Taker"
+     ],
+     [
+      "96–00",
+      "Pain",
+      "Splitter"
+     ]
+    ]
+   ]
+  ],
+  "notes": []
+ },
+ "bc-tome-of-blood 3-1": {
+  "page": 73,
+  "title": "Combat Skill",
+  "parts": [
+   [
+    "",
+    [
+     "Troop Class",
+     "Base CS"
+    ],
+    [
+     [
+      "Abysmal (Slaves, Mind-controlled Dregs, Gretchin)",
+      "15"
+     ],
+     [
+      "Conscripted (Cult Zealots, Cadian Whiteshields)",
+      "20"
+     ],
+     [
+      "Rank and File (Mutant Devotees, Imperial Guardsmen)",
+      "30"
+     ],
+     [
+      "Veteran (Imperial Guard Storm Troopers, Heretek Tech-guard)",
+      "40"
+     ],
+     [
+      "Elite (Chaos Space Marines, Bloodletters, Dark Eldar Incubi)",
+      "50"
+     ],
+     [
+      "Peerless (Grey Knight Paladins, the Chosen of Abaddon, a Greater Daemon)",
+      "55"
+     ],
+     [
+      "Godlike (Warlord Titan, Baneblade Squadrons, a Daemon Primarch)",
+      "60, Unnatural Combat Skill (+4)"
+     ]
+    ]
+   ],
+   [
+    "",
+    [
+     "Wargear, Abilities, & Support",
+     "CS Adjustment"
+    ],
+    [
+     [
+      "Support Vehicles (Rhino APCs, Ork Buggies, Chaos Dreadclaws, Imperial Valkyries)",
+      "+10"
+     ],
+     [
+      "Mainline Vehicles (Leman Russ battle tanks, Land Raiders, Defilers)",
+      "+15"
+     ],
+     [
+      "Air Support (Marauder Bombers, Orbital Strikes, Thunderhawk Gunships)",
+      "+15 to +20"
+     ],
+     [
+      "Esoteric (Primaris Psykers, Cursed Oracles, Daemons)",
+      "+5 to +15"
+     ],
+     [
+      "Specialist Equipment (Jump Packs, Grav Chutes, Suspensors)",
+      "+5 to +10"
+     ],
+     [
+      "Superior Arms and Armour (Terminator armour, heretek-forged weaponry, a high number of lascannons or plasma guns)",
+      "+5 to +15"
+     ],
+     [
+      "Fear Rating",
+      "+5x Fear value"
+     ],
+     [
+      "Unnatural Traits",
+      "+5 to +10"
+     ],
+     [
+      "Poor or limited equipment (black powder weapons, scavenged ammunition)",
+      "–5 to –10"
+     ]
+    ]
+   ]
+  ],
+  "notes": []
+ },
+ "bc-tome-of-blood 3-2": {
+  "page": 74,
+  "title": "Formation Combat Test Modifiers",
+  "parts": [
+   [
+    "",
+    [
+     "Difficulty Modifier",
+     "Example"
+    ],
+    [
+     [
+      "Very Easy (+30)",
+      "Fighting from a fortified position such as a bunker or bastion."
+     ],
+     [
+      "Easy (+20)",
+      "Fighting from an advantageous position such as high ground."
+     ],
+     [
+      "Routine (+10)",
+      "Plentiful cover."
+     ],
+     [
+      "Challenging (+0)",
+      "Fighting in terrain that is relatively open and level, but provides some cover."
+     ],
+     [
+      "Difficult (–10)",
+      "Outnumbered, poor morale, low supplies, fighting alongside untrusted allies, fighting with little or no cover."
+     ],
+     [
+      "Hard (–20)",
+      "Terrain disadvantages (such as passing through a bottleneck or no-man’s-land), drastically outnumbered, fighting at greatly diminished strength due to previous casualties."
+     ],
+     [
+      "Very Hard (–30)",
+      "Horrendously outnumbered, fighting without proper survival gear, fighting without rest for days on end."
+     ]
+    ]
+   ]
+  ],
+  "notes": []
+ },
+ "bc-tome-of-blood 3-3": {
+  "page": 75,
+  "title": "Victory Point Values",
+  "parts": [
+   [
+    "",
+    [
+     "Goal",
+     "VP Value",
+     "Examples"
+    ],
+    [
+     [
+      "Helpful",
+      "100",
+      "Destroying a Leman Russ battle tank."
+     ],
+     [
+      "Beneficial",
+      "200",
+      "Halting an enemy charge, significantly boosting ally morale."
+     ],
+     [
+      "Priority",
+      "250",
+      "Poisoning the enemy food supply, corrupting an Imperial Guard squad."
+     ],
+     [
+      "Vital",
+      "300",
+      "Crippling enemy communications, obtaining enemy plans, corrupting an Imperial Guard platoon or senior officer."
+     ],
+     [
+      "Crucial",
+      "400",
+      "Destroying an enemy command bunker (and its occupants), banishing a Greater Daemon, scuttling a Lunar-class cruiser."
+     ],
+     [
+      "Decisive",
+      "500",
+      "Slaying a rival warlord, neutralising an enemy Titan."
+     ]
+    ]
+   ]
+  ],
+  "notes": []
+ },
+ "bc-tome-of-blood 3-4": {
+  "page": 75,
+  "title": "Battle Size",
+  "parts": [
+   [
+    "",
+    [
+     "Battle Size",
+     "Victory Points Required"
+    ],
+    [
+     [
+      "Skirmish",
+      "600"
+     ],
+     [
+      "Major Conflict",
+      "1,000"
+     ],
+     [
+      "Apocalyptic Battle",
+      "1,500"
+     ]
+    ]
+   ]
+  ],
+  "notes": []
+ },
+ "bc-tome-of-blood 3-5": {
+  "page": 75,
+  "title": "Victory Results",
+  "parts": [
+   [
+    "",
+    [
+     "Difference in Victory Points",
+     "Result of the Combat"
+    ],
+    [
+     [
+      "0–25",
+      "Draw: Neither side gains a considerable advantage."
+     ],
+     [
+      "26–100",
+      "Minor Victory: The battle was close and your side accomplished its mission, but only barely."
+     ],
+     [
+      "101–300",
+      "Solid Victory: The enemy put up a hard fight, but victory is yours for the taking."
+     ],
+     [
+      "301–500",
+      "Overwhelming Victory: Khorne is clearly with you; the enemy was utterly crushed and completely repulsed."
+     ],
+     [
+      "501+",
+      "Blood for the Blood God!: The enemy force was almost completely annihilated, the battlefield a vista of carnage. Your side has exceeded well beyond all expectations in its objectives."
+     ]
+    ]
+   ]
+  ],
+  "notes": []
+ },
+ "bc-tome-of-blood 3-8": {
+  "page": 116,
+  "title": "Daemon Engine Critical Hit Chart",
+  "parts": [
+   [
+    "",
+    [
+     "Damage Points",
+     "Result"
+    ],
+    [
+     [
+      "1–3",
+      "Distracting Blow—The Daemon is momentarily annoyed by actually being touched by the weapons of its enemies that it requires a Challenging (+0) Willpower Test to not engage the source of that attack in its next attack. If it was already focused on this target, then it will move with all haste to fully engage the target with any and all weapons at its disposal."
+     ],
+     [
+      "4–6",
+      "Ablative Strike—The attack strips layers of armour off the engine as well as some of the protective runes. Reduce the armour by 1d10 points. In addition, any future critical hits receive a bonus of +2 on this chart. This is a cumulative bonus should multiple Ablative Strikes hit the Daemon Engine. Roll a d10. On a roll of 9 or 10, any shielding ability (Runes of the Blood God, for example) is sufficiently ruined and no longer provides protection."
+     ],
+     [
+      "7–8",
+      "Weapon Damaged—Randomly select a weapon on the engine. That weapon bears the brunt of the attack and takes the full effects of the blow. While not quite as resilient as Titan weapons, the Daemon will try to preserve its integrity. Roll 1d10, and on a roll of 7 or more, the weapon can be used the next round. On a roll of anything less, the weapon is inoperable until repaired outside of the battle."
+     ],
+     [
+      "9",
+      "Penetrating Hit—A powerful attack breaches the construct’s structure and unravels the knots in the Venic Noose. Reduce the armour by 1d10 points and roll an additional 2d10 points of damage. The attack also breached the hull in some capacity; roll a further 1d10. On a roll of 9 or 10, the Daemon Engine suffers a Daemon Unbound! Result."
+     ],
+     [
+      "10+",
+      "Daemon Unbound!—The attack is strong enough or well-placed enough that the bindings are completely undone and the construct is unable to contain the Daemon within. For all game purposes the engine vaporizes as the Daemon manifests fully in the material world. The sudden release of Warp energy causes an explosion with a 2d10x10 metre radius, leaving a crater in its place. Anyone caught within the blast radius suffers 5d10+10E damage bypassing Armour (unless warded against psychic abilities). Reduce the Damage by 2 points for every full 10 meters the target is away from the exploding engine. Alternatively, at the GM’s discretion, the blast damage can be reduced to 2d10+5E and the Daemon can manifest, freed from its shackles. It may offer the players thanks or engage them in combat, depending on the alignment of the Daemon, the players and NPCs involved, and the adventure."
+     ]
+    ]
+   ]
+  ],
+  "notes": []
+ },
+ "bc-tome-of-decay 2-8": {
+  "page": 52,
+  "title": "Daemon Engine Trait Values",
+  "parts": [
+   [
+    "",
+    [
+     "Size Trait Value",
+     "Machine Trait Value",
+     "Unnatural Strength Trait Value"
+    ],
+    [
+     [
+      "7",
+      "8",
+      "4"
+     ],
+     [
+      "8",
+      "12",
+      "6"
+     ],
+     [
+      "9",
+      "24",
+      "8"
+     ],
+     [
+      "10",
+      "32",
+      "10"
+     ]
+    ]
+   ]
+  ],
+  "notes": []
+ },
+ "bc-tome-of-decay 2-9": {
+  "page": 52,
+  "title": "Daemon Engine Traits",
+  "parts": [
+   [
+    "Unaligned Daemon Engine Traits",
+    [
+     "1d100 Roll",
+     "Trait"
+    ],
+    [
+     [
+      "01–40",
+      "Helcaster"
+     ],
+     [
+      "41–70",
+      "Helram"
+     ],
+     [
+      "71–90",
+      "Helmaw"
+     ],
+     [
+      "91–110",
+      "Slaughterer Limb"
+     ],
+     [
+      "111–125",
+      "Dire Harpoon"
+     ],
+     [
+      "126+",
+      "Star of Chaos"
+     ]
+    ]
+   ],
+   [
+    "Khorne Daemon Engine Traits",
+    [
+     "1d100 Roll",
+     "Trait"
+    ],
+    [
+     [
+      "01–30",
+      "Blood Soaked Fury"
+     ],
+     [
+      "31–50",
+      "Butcher Scythes"
+     ],
+     [
+      "51–70",
+      "Mark of Khorne’s Contempt"
+     ],
+     [
+      "71–90",
+      "Ash Cloud"
+     ],
+     [
+      "91–110",
+      "Harvester"
+     ],
+     [
+      "111–130",
+      "Black Fire"
+     ],
+     [
+      "131+",
+      "Bellow of the Battle Lord"
+     ]
+    ]
+   ],
+   [
+    "Nurgle Daemon Engine Traits",
+    [
+     "1d100 Roll",
+     "Trait"
+    ],
+    [
+     [
+      "01–30",
+      "Hideous Visage"
+     ],
+     [
+      "31–50",
+      "Eternal Decay"
+     ],
+     [
+      "51–70",
+      "Pestilent Fog"
+     ],
+     [
+      "71–90",
+      "Cloud of Flies"
+     ],
+     [
+      "91–110",
+      "Flesh Cage"
+     ],
+     [
+      "111–130",
+      "Pit of Despair"
+     ],
+     [
+      "131+",
+      "Ray of Decomposition"
+     ]
+    ]
+   ],
+   [
+    "Slaanesh Daemon Engine Traits",
+    [
+     "1d100 Roll",
+     "Trait"
+    ],
+    [
+     [
+      "01–30",
+      "Slaanesh’s Beguiling Mists"
+     ],
+     [
+      "31–50",
+      "Devourer Lash"
+     ],
+     [
+      "51–70",
+      "Allure of Darkness"
+     ],
+     [
+      "71–90",
+      "Sensory Overload"
+     ],
+     [
+      "91–110",
+      "Nightmare Mines"
+     ],
+     [
+      "111–130",
+      "Whispers of Promised Ecstasy"
+     ],
+     [
+      "131+",
+      "Serpentine"
+     ]
+    ]
+   ],
+   [
+    "Tzeentch Daemon Engine Traits",
+    [
+     "1d100 Roll",
+     "Trait"
+    ],
+    [
+     [
+      "01–30",
+      "Warpflame Vents"
+     ],
+     [
+      "31–50",
+      "Warp Shroud"
+     ],
+     [
+      "51–70",
+      "Third Eye"
+     ],
+     [
+      "71–90",
+      "Empyrean Touch"
+     ],
+     [
+      "91–110",
+      "Warp Accelerator"
+     ],
+     [
+      "111–130",
+      "Time Sphere"
+     ],
+     [
+      "131+",
+      "Silver Tower"
+     ]
+    ]
+   ]
+  ],
+  "notes": []
+ },
+ "bc-tome-of-decay 2-10": {
+  "page": 56,
+  "title": "Daemon Engine Weapons",
+  "parts": [
+   [
+    "",
+    [
+     "Name",
+     "Class",
+     "Range",
+     "RoF",
+     "Damage",
+     "Pen",
+     "Special"
+    ],
+    [
+     [
+      "Butcher Scythes†",
+      "Melee",
+      "–",
+      "–",
+      "1d10+9 R",
+      "6",
+      "Razor Sharp, Crippling (4)"
+     ],
+     [
+      "Devourer Lash",
+      "Heavy",
+      "35m",
+      "S/–/–",
+      "1d10 I",
+      "0",
+      "Accurate, Blast (3), Corrosive, Hallucinogenic (3), Haywire (3), Tearing"
+     ],
+     [
+      "Dire Harpoon†",
+      "Heavy",
+      "20m",
+      "S/–/–",
+      "1d10+9 I",
+      "4",
+      "Concussive (2), Inaccurate"
+     ],
+     [
+      "Flesh Cage†",
+      "Heavy",
+      "100m",
+      "S/–/–",
+      "1d10+7 X",
+      "2",
+      "Blast (5), Inaccurate, Snare (4), Toxic (2)"
+     ],
+     [
+      "Harvester†",
+      "Melee",
+      "–",
+      "–",
+      "4d10 R",
+      "0",
+      "Devastating (4), Flexible, Inaccurate, Unwieldy"
+     ],
+     [
+      "Helmaw",
+      "Heavy",
+      "60m",
+      "S/–/3",
+      "2d10 X",
+      "6",
+      "Blast (3), Crippling (3), Flame, Recharge"
+     ],
+     [
+      "Helram†",
+      "Melee",
+      "–",
+      "–",
+      "3d10+10 I",
+      "4",
+      "Concussive (4), Devastating (2), Unwieldy"
+     ],
+     [
+      "Pit of Despair†",
+      "Heavy",
+      "10m",
+      "S/–/–",
+      "1d10 E",
+      "0",
+      "Spray"
+     ],
+     [
+      "Ray of Decomposition",
+      "Heavy",
+      "80m",
+      "S/–/–",
+      "2d10+8 E",
+      "8",
+      "Decay (7), Recharge"
+     ],
+     [
+      "Slaughterer Limb†",
+      "Melee",
+      "–",
+      "–",
+      "1d10 R",
+      "3",
+      "Defensive, Flexible, Razor Sharp"
+     ],
+     [
+      "Star of Chaos† (Melee)",
+      "Melee",
+      "–",
+      "–",
+      "2d10 I",
+      "4",
+      "Felling (4), Power Field, Shocking, Unwieldy"
+     ],
+     [
+      "Star of Chaos† (Ranged)",
+      "Heavy",
+      "20m",
+      "S/–/–",
+      "2d10 I",
+      "4",
+      "Blast (6), Felling (4), Shocking"
+     ],
+     [
+      "Warp Accelerator†",
+      "Heavy",
+      "20m",
+      "S/–/–",
+      "6d10 E",
+      "0",
+      "Recharge, Shocking"
+     ],
+     [
+      "Warpflame Vents†",
+      "Heavy",
+      "5m",
+      "S/–/–",
+      "1d10+9 E",
+      "4",
+      "Spray, Flame, Hallucinogenic (3)"
+     ]
+    ]
+   ]
+  ],
+  "notes": [
+   "† This weapon has additional rules. See pages 52–55 for more details."
+  ]
+ },
+ "bc-tome-of-decay 3-9": {
+  "page": 97,
+  "title": "Daemonic Engine Critical Hit Chart",
+  "parts": [
+   [
+    "",
+    [
+     "Damage Points",
+     "Result"
+    ],
+    [
+     [
+      "1–3",
+      "Distracting Blow: The Daemon is momentarily enraged by actually being touched by the weapons of an enemy that it must make a Challenging (+0) Willpower Test to resist targeting the source of that attack with its next attack. If it was already focused on this target, then it moves with all haste to fully engage that target with any and all weapons at its disposal."
+     ],
+     [
+      "4–6",
+      "Ablative Strike: The attack strips layers of armour off the engine as well as some of the protective runes. Reduce the armour by 1d10 points. In addition, any future Critical Hits receive a bonus of +2 on this chart. This is a cumulative bonus should multiple Ablative Strikes hit the Daemon Engine. Roll 1d10. On a roll of 9 or 10, any Daemonic Shield (Cloud of Flies, for example) is sufficiently ruined and no longer provides protection."
+     ],
+     [
+      "7–8",
+      "Weapon Damaged: Randomly select a weapon on the engine. That weapon bears the brunt of the attack and takes the full effects of the blow. While not quite as resilient as Titan weapons, the Daemon will try to preserve its integrity. Roll 1d10, and on a roll of 7 or more, the weapon can be used the next round. On a roll of anything less, the weapon is inoperable until repaired outside of the battle."
+     ],
+     [
+      "9",
+      "Penetrating Hit: A powerful attack breaches the construct’s structure and allows the Daemon to taste the material world directly. Reduce the armour by 1d10 points and roll an additional 2d10 points of Damage. The attack also breached the hull in some capacity; roll a further 1d10. On a result of 9 or 10, the Daemon Engine suffers a Daemon Unbound! Result."
+     ],
+     [
+      "10+",
+      "Daemon Unbound!: The attack is strong enough that the bindings are completely undone and the construct is unable to contain the Daemon. For all game purposes, the engine vaporizes as the Daemon manifests fully in the material world. The sudden release of Warp energy causes an explosion with a 2d10 x 10 metre radius, leaving a crater in its place. Anyone caught within the blast radius suffers 5d10+10 Energy Damage ignoring Armour that is not warded against psychic abilities. Reduce the Damage by 2 points for every full 10 metres the target is away from the epicentre. Alternatively, at the GM’s discretion, the blast damage can be reduced to 2d10+5 Energy Damage and the Daemon can manifest, freed from its shackles. It might offer the players thanks or engage them in combat, depending on the Alignment of the Daemon, the Heretics and NPCs involved, and the adventure."
+     ]
+    ]
+   ]
+  ],
+  "notes": []
+ },
+ "bc-tome-of-excess 3-9": {
+  "page": 87,
+  "title": "Daemon Engine Critical Hit Chart",
+  "parts": [
+   [
+    "",
+    [
+     "Damage Points",
+     "Result"
+    ],
+    [
+     [
+      "1–3",
+      "Distracting Blow—The Daemon is momentarily annoyed at actually being touched by the weapons of its enemies that it requires a Challenging (+0) Willpower Test to not engage the source of that attack in its next attack. If it was already focused on this target, then it will move with all haste to fully engage the target with any and all weapons at its disposal."
+     ],
+     [
+      "4–6",
+      "Ablative Strike—The attack strips layers of armour off the engine as well as some of the protective runes. Reduce the armour by 1d10 points. In addition, any future critical hits receive a bonus of +2 on this chart. This is a cumulative bonus should multiple Ablative Strikes hit the Daemon Engine. Roll a 1d10. On a roll of 9 or 10, any shielding ability (Sensory Overload, for example) is sufficiently ruined and no longer provides protection."
+     ],
+     [
+      "7–8",
+      "Weapon Damaged—Randomly select a weapon on the engine. That weapon bears the brunt of the attack and takes the full effects of the blow. While not quite as resilient as Titan weapons, the Daemon will try to preserve its integrity. Roll 1d10, and on a roll of 7 or more, the weapon can be used the next round. On a roll of anything less, the weapon is inoperable until repaired outside of the battle."
+     ],
+     [
+      "9",
+      "Penetrating Hit—A powerful attack breaches the construct’s structure and allows the Daemon to taste the material world directly. Reduce the armour by 1d10 points and roll an additional 2d10 points of damage. The attack also breached the hull in some capacity; roll a further 1d10. On a roll of 9 or 10, the Daemon Engine suffers a Daemon Unbound! Result."
+     ],
+     [
+      "10+",
+      "Daemon Unbound!—The attack is strong enough or well-placed enough that the bindings are completely undone and the construct is unable to contain the Daemon within. For all game purposes, the engine vaporises as the Daemon manifests fully in the material world. The sudden release of Warp energy causes an explosion with a 2d10 x10 metre radius, leaving a crater in its place. Anyone caught within the blast radius suffers 5d10+10 E damage bypassing Armour (unless warded against psychic abilities). Reduce the Damage by 2 points for every full 10 metres the target is away from the exploding engine. Alternatively, at the GM’s discretion, the blast damage can be reduced to 2d10+5 E and the Daemon can manifest, freed from its shackles. It may offer the players thanks or engage them in combat, depending on the alignment of the Daemon, the players and NPCs involved, and the adventure."
+     ]
+    ]
+   ]
+  ],
+  "notes": []
+ },
+ "bc-tome-of-fate 3-3": {
+  "page": 83,
+  "title": "Daemon Engine Critical Hit Chart",
+  "parts": [
+   [
+    "",
+    [
+     "Roll",
+     "Result"
+    ],
+    [
+     [
+      "01–3",
+      "Distracting Blow: The daemon is annoyed by the touch from its enemies’ weapons. It must take a Willpower Test with a level of 50 not to engage the source of that attack in its next attack. If it was already focused on this target, then it will move with all haste to fully engage the target with both weapons. If the Engine has a Warp Shroud, it is brought down on a 1d10 roll of 6 or less."
+     ],
+     [
+      "4–6",
+      "Ablative Strike: The attack strips layers of armour off the engine as well as some of the protective runes. Reduce its Armour by 1d10 points. In addition, any future Critical Damage results receive a bonus of +2 on this chart. This is a cumulative bonus should multiple Ablative Strikes affect the daemon engine. Warp Shrouds are brought down on a 1d10 roll of 8 or less."
+     ],
+     [
+      "7–8",
+      "Weapon Damaged: Randomly select one of the daemon engine’s weapons. That weapon bears the brunt of the attack and takes the full effects of the blow. Roll 1d10, and on a roll of 7 or more, the weapon can be used the next round. Otherwise, the weapon is inoperable until repaired at a later time."
+     ],
+     [
+      "9",
+      "Penetrating Hit: A powerful attack breaches the construct’s structure and weakens the bindings that hold the daemon inside. Its armour is reduced by 1d10 points, it loses its Warp Shroud, and roll an additional 2d10 points of Damage. As the hull has been breached in some capacity, roll a further 1d10 and on a roll of 9 or 10, the daemon engine suffers a Daemon Unbound! result below."
+     ],
+     [
+      "10",
+      "Daemon Unbound!: The attack is strong enough or well-placed enough that it undoes the bindings that hold the daemon in the war machine. For all game purposes, the engine is vaporised as the daemon is released into the material world. The sudden release of warp energy causes an explosion with a 2d10x10 metre radius, leaving a crater in its place. Anyone caught within the blast radius suffers 5d10+10E damage ignoring Armour (unless warded against psychic abilities). Reduce the Damage by 2 points for every full 10 metres the target is away from the exploding engine. Alternatively, the GM can reduce the blast to 2d10+5E and a demon can manifest, freed from its shackles. It may offer the players thanks, engage them in combat, attack their foes, or do all three and more depending on the alignment of the daemon and the adventure underway."
+     ]
+    ]
+   ]
+  ],
+  "notes": []
+ },
+ "bc-tome-of-excess 3-1": {
+  "page": 65,
+  "title": "Social Conflict Talents",
+  "parts": [
+   [
+    "",
+    [
+     "Talent Name",
+     "Prerequisite",
+     "Benefit in Social Conflict"
+    ],
+    [
+     [
+      "Air of Authority",
+      "Fel 30",
+      "+10 when using Command"
+     ],
+     [
+      "Cold Hearted",
+      "—",
+      "Opposed Charm tests incur +20"
+     ],
+     [
+      "Dark Oratory",
+      "Fel 40",
+      "Double Infamy reserve against crowds"
+     ],
+     [
+      "Demagogue",
+      "Air of Authority",
+      "d10 Willpower against multiple foes"
+     ],
+     [
+      "Disturbing Voice",
+      "—",
+      "+10 when using Intimidate"
+     ],
+     [
+      "Eloquent",
+      "Fel 30, Charm or Inquiry",
+      "On Successful Opposed Test, keep spent Infamy"
+     ],
+     [
+      "Implied Threat",
+      "Fel 35",
+      "Additional d5 Willpower loss for every Degree of Success"
+     ],
+     [
+      "Inspire Wrath",
+      "Air of Authority",
+      "+10 to allies’ Infamy reserve"
+     ],
+     [
+      "Mimic",
+      "—",
+      "d10 Willpower loss"
+     ],
+     [
+      "Nerves of Steel",
+      "—",
+      "+20 against Intimidate"
+     ],
+     [
+      "Peer",
+      "Fel 30",
+      "+20 to Infamy reserve"
+     ],
+     [
+      "Pity the Weak",
+      "S 35, WP 35",
+      "Bonuses to Command and Intimidate"
+     ],
+     [
+      "Polygot",
+      "Int 40, Fel 30",
+      "+20 when in a Social Conflict in a different language"
+     ],
+     [
+      "Unremarkable",
+      "—",
+      "+20 to Deceive; lose half Infamy Reserve"
+     ]
+    ]
+   ]
+  ],
+  "notes": []
+ },
+ "bc-tome-of-excess 3-2": {
+  "page": 70,
+  "title": "Size of Crowd",
+  "parts": [
+   [
+    "",
+    [
+     "Crowd Number",
+     "Collective Willpower"
+    ],
+    [
+     [
+      "0–10",
+      "10"
+     ],
+     [
+      "11–50",
+      "20"
+     ],
+     [
+      "51–100",
+      "30"
+     ],
+     [
+      "101–300",
+      "40"
+     ],
+     [
+      "301–1000",
+      "50"
+     ],
+     [
+      "1001–2000",
+      "60"
+     ],
+     [
+      "2001–5000",
+      "70"
+     ],
+     [
+      "5001–10,000",
+      "80"
+     ],
+     [
+      "10,001+",
+      "90"
+     ]
+    ]
+   ]
+  ],
+  "notes": []
+ },
+ "bc-tome-of-excess 3-3": {
+  "page": 70,
+  "title": "Crowd Disposition",
+  "parts": [
+   [
+    "",
+    [
+     "Crowd Descriptor",
+     "Difficulty",
+     "Modifier"
+    ],
+    [
+     [
+      "Accepting",
+      "Ordinary",
+      "+10"
+     ],
+     [
+      "Ambivalent",
+      "Challenging",
+      "+0"
+     ],
+     [
+      "Antagonistic",
+      "Difficult",
+      "–10"
+     ],
+     [
+      "Hostile",
+      "Hard",
+      "–20"
+     ]
+    ]
+   ]
+  ],
+  "notes": []
+ },
+ "bc-tome-of-excess 3-4": {
+  "page": 72,
+  "title": "Glorifying Acts of Khorne",
+  "parts": [
+   [
+    "",
+    [
+     "Glorifying Act",
+     "Prerequisite",
+     "Corruption Points",
+     "Infamy"
+    ],
+    [
+     [
+      "A Tail of Skulls",
+      "—",
+      "2 CP",
+      "1 Infamy"
+     ],
+     [
+      "A Bloody Altar",
+      "—",
+      "2 CP",
+      "2 Infamy"
+     ],
+     [
+      "Spine Ripper",
+      "Sure Strike",
+      "2 CP",
+      "1 Infamy"
+     ],
+     [
+      "One Less Witch",
+      "—",
+      "1 CP",
+      "2 Infamy"
+     ],
+     [
+      "No Plan Should Survive the Enemy",
+      "Frenzy",
+      "2 CP",
+      "3 Infamy"
+     ]
+    ]
+   ]
+  ],
+  "notes": []
+ },
+ "bc-tome-of-excess 3-5": {
+  "page": 72,
+  "title": "Glorifying Acts of Tzeentch",
+  "parts": [
+   [
+    "",
+    [
+     "Glorifying Act",
+     "Prerequisite",
+     "Corruption Points",
+     "Infamy"
+    ],
+    [
+     [
+      "Reality Bleeds",
+      "—",
+      "3 CP",
+      "1 Infamy"
+     ],
+     [
+      "Sewing Discord",
+      "Deceive",
+      "1 CP",
+      "2 Infamy"
+     ],
+     [
+      "Frame the Fool",
+      "—",
+      "2 CP",
+      "2-3 Infamy"
+     ],
+     [
+      "Disrupt the Ritual",
+      "—",
+      "2 CP",
+      "3 Infamy"
+     ],
+     [
+      "Served His Use",
+      "Logic",
+      "3 CP",
+      "2 Infamy"
+     ]
+    ]
+   ]
+  ],
+  "notes": []
+ },
+ "bc-tome-of-excess 3-6": {
+  "page": 73,
+  "title": "Glorifying Acts of Nurgle",
+  "parts": [
+   [
+    "",
+    [
+     "Glorifying Act",
+     "Prerequisite",
+     "Corruption Points",
+     "Infamy"
+    ],
+    [
+     [
+      "Start the Plague",
+      "—",
+      "2 CP",
+      "2 Infamy"
+     ],
+     [
+      "Foster Famine",
+      "—",
+      "2 CP",
+      "1 Infamy"
+     ],
+     [
+      "Celebrate the Swarm",
+      "—",
+      "1 CP",
+      "1-2 Infamy"
+     ],
+     [
+      "Nurgle’s Incubator",
+      "T 40",
+      "3 CP",
+      "4 Infamy"
+     ],
+     [
+      "Unleash the Buboes",
+      "Master Chirurgeon",
+      "3 CP",
+      "3 Infamy"
+     ]
+    ]
+   ]
+  ],
+  "notes": []
+ },
+ "bc-tome-of-excess 3-7": {
+  "page": 73,
+  "title": "Glorifying Acts of Slaanesh",
+  "parts": [
+   [
+    "",
+    [
+     "Glorifying Act",
+     "Prerequisite",
+     "Corruption Points",
+     "Infamy"
+    ],
+    [
+     [
+      "Burning the Saint",
+      "—",
+      "2 CP",
+      "2-3 Infamy"
+     ],
+     [
+      "Seducing the Weak",
+      "—",
+      "3 CP",
+      "2 Infamy"
+     ],
+     [
+      "Desire to Kill",
+      "Cold Hearted",
+      "2 CP",
+      "1+ Infamy"
+     ],
+     [
+      "Your Greatest Desire",
+      "Fel 40",
+      "2 CP",
+      "1-3 Infamy"
+     ],
+     [
+      "Kiss of the Dark Prince",
+      "Charm",
+      "2 CP",
+      "4 Infamy"
+     ]
+    ]
+   ]
+  ],
+  "notes": []
+ },
+ "bc-tome-of-excess 3-8": {
+  "page": 74,
+  "title": "Seduction Test Skill",
+  "parts": [
+   [
+    "",
+    [
+     "Seducer’s Alignment",
+     "Skill needed to test on"
+    ],
+    [
+     [
+      "Khorne",
+      "Command"
+     ],
+     [
+      "Tzeentch",
+      "Logic"
+     ],
+     [
+      "Nurgle",
+      "Intimidate"
+     ],
+     [
+      "Slaanesh",
+      "Charm"
+     ],
+     [
+      "Unaligned",
+      "Fellowship Characteristic"
+     ]
+    ]
+   ]
+  ],
+  "notes": []
+ },
+ "bc-tome-of-fate 3-1": {
+  "page": 72,
+  "title": "Search Modifiers",
+  "parts": [
+   [
+    "Environmental Factors",
+    [
+     "Roll",
+     "Scene",
+     "Modifier",
+     "Examples"
+    ],
+    [
+     [
+      "01–25",
+      "Pristine",
+      "+10",
+      "Arcane Library"
+     ],
+     [
+      "26–50",
+      "Clean",
+      "+0",
+      "Hab-Units"
+     ],
+     [
+      "51–75",
+      "Cluttered",
+      "–10",
+      "Hive City Streets"
+     ],
+     [
+      "76–00",
+      "Total Mess",
+      "–20",
+      "Crumbling Underhive"
+     ]
+    ]
+   ],
+   [
+    "Adversary’s Skill",
+    [
+     "Roll",
+     "Scene",
+     "Modifier",
+     "Examples"
+    ],
+    [
+     [
+      "01–25",
+      "Careless",
+      "+10",
+      "Crime of Passion, Khornate Ritual Massacre"
+     ],
+     [
+      "26–50",
+      "Careful",
+      "+0",
+      "Paranoid sorcerer, professional criminal"
+     ],
+     [
+      "51–75",
+      "Expert",
+      "–10",
+      "Trained assassin, Inquisitorial agent"
+     ],
+     [
+      "76–00",
+      "Highly Trained",
+      "–20",
+      "Officio Assassinorum operative, Eldar Warlock"
+     ]
+    ]
+   ]
+  ],
+  "notes": []
+ },
+ "bc-tome-of-fate 3-2": {
+  "page": 74,
+  "title": "Investigation Benchmarks",
+  "parts": [
+   [
+    "",
+    [
+     "Roll",
+     "Complexity",
+     "Difficulty",
+     "Examples",
+     "Base Time"
+    ],
+    [
+     [
+      "01–10",
+      "Simple",
+      "Easy",
+      "Discovering marketplace gossip; finding out who runs the local slave guild.",
+      "1 hour"
+     ],
+     [
+      "11–25",
+      "Basic",
+      "Routine",
+      "Learning the alignment of a powerful champion; discovering the general history of an area.",
+      "6 hours"
+     ],
+     [
+      "26–40",
+      "Drudging",
+      "Ordinary",
+      "Discovering the more prominent cults in an area.",
+      "24 hours"
+     ],
+     [
+      "41–60",
+      "Taxing",
+      "Challenging",
+      "Identifying an obscure poison; finding the identity of underground artefact traders.",
+      "72 hours"
+     ],
+     [
+      "61–75",
+      "Laborious",
+      "Difficult",
+      "Learning the history of a daemon entity; rediscovering something the Inquisition covered up.",
+      "14 days"
+     ],
+     [
+      "76–90",
+      "Involved",
+      "Hard",
+      "Translating an entire tome of ancient rituals; discovering a True Name of a daemon.",
+      "1 month"
+     ],
+     [
+      "91–00",
+      "Labyrinthine",
+      "Very Hard",
+      "Learning the full True Name of a powerful greater daemon; learning how to construct a daemon engine; infiltrating an enemy cult and usurping their leadership.",
+      "1d5 years"
+     ]
+    ]
+   ]
+  ],
+  "notes": []
+ }
+}

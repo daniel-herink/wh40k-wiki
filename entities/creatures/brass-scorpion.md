@@ -3,7 +3,7 @@ title: "Brass Scorpion"
 slug: brass-scorpion
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-28
 lines: [bc]
 tags: [creature, daemons-of-khorne, line-bc]
 sources:
@@ -32,7 +32,7 @@ sources:
 
 **Talents:** [Berserk Charge](../talents/berserk-charge.md), [Swift Attack](../talents/swift-attack.md)
 
-**Traits:** Bellow of Khorne, [Daemon Engine](../traits/daemon-engine.md) (7), [Machine](../traits/machine.md) (24), [Quadruped](../traits/quadruped.md) (6), Runes of the Blood God, [Size](../traits/size.md) (Monumental), [Unnatural Strength](../traits/unnatural-characteristic.md) (+9)
+**Traits:** [Bellow of Khorne](../traits/bellow-of-khorne.md), [Daemon Engine](../traits/daemon-engine.md) (7), [Machine](../traits/machine.md) (24), [Quadruped](../traits/quadruped.md) (6), [Runes of the Blood God](../traits/runes-of-the-blood-god.md), [Size](../traits/size.md) (Monumental), [Unnatural Strength](../traits/unnatural-characteristic.md) (+9)
 
 **Threat Rating:** Master
 

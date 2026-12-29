@@ -72,10 +72,14 @@ GEAR_CATEGORIES = [
     (r"upgrade|downgrade|attachment|modification", "weapon-upgrades", "Weapon Upgrades"),
     (r"drug|consumable", "drugs-and-consumables", "Drugs and Consumables"),
     (r"tool", "tools", "Tools"),
+    (r"^(?:table [\d–-]+: ?)?diseases?$", "diseases", "Diseases"),
     (r"cybernetic|bionic|implant", "cybernetics", "Cybernetics"),
     (r"clothing|personal|worn", "clothing-and-personal-items", "Clothing and Personal Items"),
 ]
 OTHER_GEAR = ("other-gear", "Other Gear")
+# lines under the title of a gear page
+GEAR_INTRO = {"diseases": "Diseases that Black Crusade treats as equipment: they have an Availability and are loaded into weapons and other items. Related rules: Nurgle's Rot as a "
+                          "[Gift of the Gods](../corruption-and-mutation/gifts-of-the-gods.md#nurgles-rot) and as a [psychic power](../psychic-powers/nurgles-rot.md), and the psychic power [Disease](../psychic-powers/disease.md)."}
 GRENADE_NAME_RE = re.compile(r"\b(grenade|missile|bomb|charge|round|shell)s?\b", re.I)
 
 
@@ -496,11 +500,13 @@ def category_notes(apps, book_meta) -> list[str]:
 RULE_BOXES: list[dict] = []   # data/rule_boxes.json, with "text" filled in by main()
 
 
-def rule_boxes(items, book_meta) -> list[str]:
+def rule_boxes(items, book_meta, first=False) -> list[str]:
     """Rules boxes that cover a whole class of weapons (DW "Man's Reach Exceeds His Grasp", BC "Using Legion
     Weapons"), printed on each page that has such a weapon from that game."""
     out = []
     for b in RULE_BOXES:
+        if bool(b.get("first")) != first:                    # "first": it stands in front of the items of a gear page
+            continue
         if b.get("category") and not any(it["category"] and it["category"][0] == b["category"] for it in items):
             continue
         if any(a["kind"] in b["kinds"] and (a["line"] == b["line"] and b["name"] in a["name_in_book"] or any(
@@ -649,11 +655,13 @@ def render_category_page(cat_slug, label, members, book_meta, today) -> str:
     out = ["---", f"title: \"{label}\"", f"slug: gear/{cat_slug}", "type: gear-category",
            f"created: {today}", f"updated: {today}", f"lines: [{', '.join(lines)}]",
            f"tags: [gear, {cat_slug}] ", "sources:"] + [f"  - \"{s}\"" for s in srcs] + ["---", "", f"# {label}", ""]
+    if cat_slug in GEAR_INTRO:
+        out += [GEAR_INTRO[cat_slug], ""]
     out += ["| Item | Lines |", "|---|---|"]
     for it in members:
         ls = sorted({LINE_SHORT[a["line"]] for a in it["appearances"]}, key=lambda s: list(LINE_SHORT.values()).index(s))
         out.append(f"| [{it['name']}](#{slugify(it['name'])}) | {', '.join(ls)} |")
-    out.append("")
+    out += ["", *rule_boxes(members, book_meta, first=True)]
     for it in members:
         cols = COLUMNS["grenade" if it["kind"] == "grenade" else "gear"]
         out += [f"## {it['name']}", ""] + fan_note(it, book_meta) + stats_table(it, book_meta, cols) + [""]

@@ -53,6 +53,6 @@ _Source: BC Tome of Blood, p. 117_
 
 ## Description
 
-In some parts of the Vortex, this Daemon Engine is almost as common as converted and corrupted Imperial vehicles. Though the methods for binding the Daemons are different across individual forges, the basic look and design of the Defiler is remarkably consistent even within this unnatural realm. Each is roughly tank-sized, and both extremely violent in its actions and indiscriminate in who bears the brunt of it. Whether using the massive battle cannon to destroy entire formations or ripping apart enemies with its massive claws, this engine of war acts as a harbinger of utter devastation to its foes.
+In some parts of the Vortex, this [Daemon Engine](../black-crusade/daemon-engines.md) is almost as common as converted and corrupted Imperial vehicles. Though the methods for binding the Daemons are different across individual forges, the basic look and design of the Defiler is remarkably consistent even within this unnatural realm. Each is roughly tank-sized, and both extremely violent in its actions and indiscriminate in who bears the brunt of it. Whether using the massive battle cannon to destroy entire formations or ripping apart enemies with its massive claws, this engine of war acts as a harbinger of utter devastation to its foes.
 
 _Source: BC Tome of Blood, p. 117_

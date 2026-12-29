@@ -111,6 +111,9 @@ BOOKS = [
     ("dw-ritesofbattle", [(165, 172)], [(167, "Types of Terrain"), (167, "Flowing water"), (171, "DROP POD"), (171, "While the Imperial Guard"), (172, "The landings are"), (172, "Weapons"), (172, "Storm bolter")],
      [(165, "There are a wide range", 165, "This chapter provides"), (168, "The basic move can be modified", 168, "Aerial combat is handled")]),
     ("bc-tome-of-blood", [(48, 49)], [(49, "New Traits for Mounts"), (49, "Many bikes and beasts"), (49, "• Jetbike")], []),
+    # what it says in the words of the Tome of Blood is left out
+    ("bc-tome-of-excess", [(45, 46)], [(45, "Evasive Riding"), (45, "Type: Full Action"), (45, "Hit & Run"), (45, "Combat"), (45, "Mounted Riders take"), (45, "Attacking a Mounted Rider"), (45, "Successful hits against"),
+                                       (46, "New Traits for Mounts"), (46, "Many beasts have"), (46, "• Loyal"), (46, "Creating New Mounts"), (46, "Players and GMs can")], []),
     ("ow-core-rulebook", [(211, 213), (273, 287)], [(273, "Modifier Types of"), (273, "Deep mud"), (273, "Flowing water"), (276, "Roll Location"), (276, "Motive 01-20"), (276, "61-80"), (276, "81-00"), (281, "Roll Direction"), (282, "Repair Test Difficulty Ex"),
       (282, "Pristine Adeptus"), (282, "Field base or"), (282, "Well behind"), (282, "Ordinary +10"), (282, "Required (but"), (282, "Calm conditions"), (282, "Rudimentary or"), (282, "Difficult –10"), (282, "Ruined Adeptus"), (282, "Hard –20"), (282, "A featureless"),
       (282, "Very Hard –30"), (283, "Degrees of Failure"), (283, "Repair Time Required"), (283, "Degrees of Success (each")],
@@ -121,7 +124,7 @@ BOOKS = [
     ("dh2-enemies-without", [(55, 55)], [], []),
 ]
 START = {("ow-core-rulebook", 213): "VEHICLE TRAITS", ("dh2-core-rulebook", 188): "vehicle traits"}      # the first block of pages ends here: the traits have a page of their own
-BEGIN = {"dh2-core-rulebook": [(186, "vehicles and mounts"), (251, "vehicle combat")], "dh2-enemies-without": [(55, "aircraft in dark heresy")]}
+BEGIN = {"dh2-core-rulebook": [(186, "vehicles and mounts"), (251, "vehicle combat")], "dh2-enemies-without": [(55, "aircraft in dark heresy")], "bc-tome-of-excess": [(45, "living mounts")]}
 INLINE = ["REPAIRING VEHICLES", "WEAPONS, WEAPON MOUNTING, AND FIRING ARCS", "OUT OF CONTROL (WHEELED & TRACKED VEHICLES)", "CRASHING (SKIMMERS)", "FALLING OVER (WALKERS)", "VEHICLES ON FIRE", "CREW INSIDE A FLAMING VEHICLE", "FLAMING CREW INSIDE VEHICLE",
           "WeaPons, WeaPon mounting, and firing arCs", "out of Control, Crashing, and falling over"]
 DIAGRAM = re.compile(r"(?i)^#* ?(?:diagram \d.*|(?:front|left|right|rear)(?: (?:front|left|right|rear))*|\+?[–-]?\d+[+]?|\d+ ?[–-] ?\d+|•.* • .* •)$")
@@ -237,6 +240,9 @@ def mend(book, rows):
             raise SystemExit(f"{book} p. 55: the Flyer trait has {len(flyer)} paragraphs")
         rows = [(p, "The new vehicle trait for aircraft: [Flyer](vehicle-traits.md#flyer-dh2)." if i == flyer[0] else x) for i, (p, x) in enumerate(rows) if i != flyer[1]]
         return [(p, x.replace("#### Aircraft in", "## Aircraft in")) for p, x in rows]
+    if book == "bc-tome-of-excess":
+        i = next(i for i, (p, x) in enumerate(rows) if p == 45 and x.startswith("A rider has special Movement Actions"))
+        return rows[:i] + [(45, "_The special Actions Evasive Riding and Hit & Run, combat, attacks on a mounted rider and the creation of new mounts are as under Mounted Riders above; the traits are on [Vehicle Traits](vehicle-traits.md)._")] + rows[i + 1:]
     if book != "rt-intothestorm":
         return rows
     page = [x for p, x in rows if p == 171]

@@ -50,6 +50,6 @@ _Source: BC Tome of Excess, p. 89_
 
 ## Description
 
-Soul Grinders are true personifications of the term Daemon Engine, a literal melding of the machine and the daemonic. Daemons fight across the ash plains outside the Forge of Souls, competing for the chance to become fused into the metal forms, where they can exist longer on the material realms. Looking like a Warp-spawned centaur, they share a common chassis with the mechanical Defiler, but incorporate the fleshy upper torso of a powerful Daemon. The visual presence of the Daemon presents the fearful visage of wrathful gods while harvester cannons and giant claws remove any obstacles in their path.
+Soul Grinders are true personifications of the term [Daemon Engine](../black-crusade/daemon-engines.md), a literal melding of the machine and the daemonic. Daemons fight across the ash plains outside the Forge of Souls, competing for the chance to become fused into the metal forms, where they can exist longer on the material realms. Looking like a Warp-spawned centaur, they share a common chassis with the mechanical Defiler, but incorporate the fleshy upper torso of a powerful Daemon. The visual presence of the Daemon presents the fearful visage of wrathful gods while harvester cannons and giant claws remove any obstacles in their path.
 
 _Source: BC Tome of Excess, p. 89_

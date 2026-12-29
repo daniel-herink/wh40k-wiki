@@ -22,6 +22,8 @@ sources:
 
 # Infamy
 
+**See also:** [Glorifying Acts and Infamous Acquisitions](../black-crusade/glorifying-acts.md), [Compacts](../black-crusade/compacts.md)
+
 ## Black Crusade
 
 ### Infamy (BC)

@@ -487,7 +487,7 @@ The Blood God bestows upon the character something of his own visage—or a mani
 
 #### Flesh-Fused Weapon
 
-The Blood God answers the champion’s prayers by instilling one of his favoured weapons with a portion of his power and fusing it with the champion’s own body. One of the character’s primary weapons fuses with one of the character’s arms. This weapon may not be removed, but it counts as [Best-Craftsmanship](../qualities/craftsmanship.md) if it did not previously, never requires maintenance, cannot be destroyed, and never runs out of ammunition. This weapon may be made into a Legacy Weapon.
+The Blood God answers the champion’s prayers by instilling one of his favoured weapons with a portion of his power and fusing it with the champion’s own body. One of the character’s primary weapons fuses with one of the character’s arms. This weapon may not be removed, but it counts as [Best-Craftsmanship](../qualities/craftsmanship.md) if it did not previously, never requires maintenance, cannot be destroyed, and never runs out of ammunition. This weapon may be made into a [Legacy Weapon](../black-crusade/legacy-weapons.md).
 
 #### Hand of Khorne
 

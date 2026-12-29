@@ -3,7 +3,7 @@ title: "Auruntaur"
 slug: auruntaur
 type: creature
 created: 2026-12-25
-updated: 2026-12-27
+updated: 2026-12-28
 lines: [bc]
 tags: [creature, daemons-unaligned, line-bc]
 sources:
@@ -34,7 +34,7 @@ sources:
 
 **Talents:** [Ambidextrous](../talents/ambidextrous.md), [Independent Targeting](../talents/independent-targeting.md), [Two Weapon Wielder](../talents/two-weapon-wielder.md) (Melee & Ranged)
 
-**Traits:** [Daemon Engine](../traits/daemon-engine.md) (8), [Fear](../traits/fear.md) (4), [Machine](../traits/machine.md) (54), [Quadruped](../traits/quadruped.md), [Size](../traits/size.md) (10), Warp Shroud
+**Traits:** [Daemon Engine](../traits/daemon-engine.md) (8), [Fear](../traits/fear.md) (4), [Machine](../traits/machine.md) (54), [Quadruped](../traits/quadruped.md), [Size](../traits/size.md) (10), [Warp Shroud](../traits/warp-shroud.md)
 
 **Threat Rating:** Master
 

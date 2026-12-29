@@ -3,7 +3,7 @@ title: "Soporific Musk (Daemon Engine)"
 slug: soporific-musk-daemon-engine
 type: trait
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-28
 lines: [bc]
 tags: [trait, daemon-engine-trait, line-bc]
 sources:
@@ -12,7 +12,7 @@ sources:
 
 # Soporific Musk (Daemon Engine)
 
-Applies to: Daemon Engines.
+Applies to: [Daemon Engines](../black-crusade/daemon-engines.md).
 
 Trait of the same name with other rules: [Soporific Musk](soporific-musk.md).
 

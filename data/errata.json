@@ -6585,6 +6585,24 @@
    "source": "bc/bc-errata-english-cs3-hq p6"
   }
  ],
+ "black-crusade/minions": [
+  {
+   "item": "Traits of Lesser Minions (BC)",
+   "line": "bc",
+   "key": "Traits: Lesser (page 137): Under Lesser Minion Traits, the Unnatural Senses Trait should read “Unnatural Sense",
+   "text": "Traits: Lesser (page 137): Under Lesser Minion Traits, the Unnatural Senses Trait should read “Unnatural Senses (1-3).” Under Normal Minions, this should read “Unnatural Senses (1-5)” and on Greater Minions “Unnatural Senses (1-10).” Under Greater Minion Traits, the Demonic Trait should read “Demonic (1-4).” Under Lesser Minion Traits, the Brutal Charge Trait should read “Brutal Charge (1-2).” Under Normal Minions, this should read “Brutal Charge (1-4).” Under Greater Minions, this should read “Brutal Charge (1-6).”",
+   "cite": "_Source: BC Errata, p. 3_",
+   "source": "bc/bc-errata-english-cs3-hq p3"
+  },
+  {
+   "item": "Creating Minions (BC)",
+   "line": "bc",
+   "key": "Question: What is the Corruption and Infamy for a new Minion? Answer: Minions, as they are mere followers, hav",
+   "text": "**Question:** What is the Corruption and Infamy for a new Minion?\n\n**Answer:** Minions, as they are mere followers, have zero Infamy and Corruption.",
+   "cite": "_Source: BC Errata, p. 6_",
+   "source": "bc/bc-errata-english-cs3-hq p6"
+  }
+ ],
  "traits/natural-armour": [
   {
    "item": "",

@@ -3,7 +3,7 @@ title: "Doom Blaster"
 slug: doom-blaster
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-28
 lines: [bc]
 tags: [creature, daemons-of-khorne, line-bc]
 sources:
@@ -32,7 +32,7 @@ sources:
 
 **Talents:** [Marksman](../talents/marksman.md)
 
-**Traits:** Bellow of Khorne, [Crawler](../traits/crawler.md), [Daemon Engine](../traits/daemon-engine.md) (8), [Machine](../traits/machine.md) (12), Runes of the Blood God, [Size](../traits/size.md) (Monumental), [Stampede](../traits/stampede.md), [Unnatural Strength](../traits/unnatural-characteristic.md) (+6)
+**Traits:** [Bellow of Khorne](../traits/bellow-of-khorne.md), [Crawler](../traits/crawler.md), [Daemon Engine](../traits/daemon-engine.md) (8), [Machine](../traits/machine.md) (12), [Runes of the Blood God](../traits/runes-of-the-blood-god.md), [Size](../traits/size.md) (Monumental), [Stampede](../traits/stampede.md), [Unnatural Strength](../traits/unnatural-characteristic.md) (+6)
 
 **Threat Rating:** Master
 
