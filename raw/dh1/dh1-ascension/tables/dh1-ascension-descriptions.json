@@ -565,18 +565,13 @@
    "kind": "gear",
    "table_page": 148,
    "section": null,
-   "match": null,
+   "match": "linked",
    "chapter": 6,
-   "categories": [
-    {
-     "heading": "Exitus Ammunition",
-     "page": 148,
-     "text": "All Exitus ammunition (including all special rounds) contain miniaturised cogitator targeting-spirits that make them nearly impossible to avoid. Any attempt to Dodge an attack from an Exitus rifle or pistol suffers a –20 penalty. Exitus rounds can also be programmed to self-destruct. The rounds are disintegrated, consumed as if destroyed by a virus, and leave no trace behind."
-    }
-   ],
-   "category_heading": "Exitus Ammunition",
-   "category_page": 148,
-   "category_text": "All Exitus ammunition (including all special rounds) contain miniaturised cogitator targeting-spirits that make them nearly impossible to avoid. Any attempt to Dodge an attack from an Exitus rifle or pistol suffers a –20 penalty. Exitus rounds can also be programmed to self-destruct. The rounds are disintegrated, consumed as if destroyed by a virus, and leave no trace behind."
+   "categories": [],
+   "page": 148,
+   "heading": "Exitus Ammunition",
+   "text": "All Exitus ammunition (including all special rounds) contain miniaturised cogitator targeting-spirits that make them nearly impossible to avoid. Any attempt to Dodge an attack from an Exitus rifle or pistol suffers a –20 penalty. Exitus rounds can also be programmed to self-destruct. The rounds are disintegrated, consumed as if destroyed by a virus, and leave no trace behind.",
+   "chars": 378
   },
   {
    "table": 5,
@@ -585,15 +580,24 @@
    "kind": "gear",
    "table_page": 148,
    "section": null,
-   "match": null,
+   "match": "linked",
    "chapter": 6,
    "categories": [
     {
      "heading": "Exitus Ammunition",
      "page": 148,
      "text": "All Exitus ammunition (including all special rounds) contain miniaturised cogitator targeting-spirits that make them nearly impossible to avoid. Any attempt to Dodge an attack from an Exitus rifle or pistol suffers a –20 penalty. Exitus rounds can also be programmed to self-destruct. The rounds are disintegrated, consumed as if destroyed by a virus, and leave no trace behind."
+    },
+    {
+     "heading": "Special Exitus Ammunition",
+     "page": 148,
+     "text": "Vindicare Assassins are normally issued a set of special ammunition when sent on an assignment. These unusual shells are very rare, each extremely difficult and time-consuming to craft. Therefore, the Assassin is usually given a single shell of each type. Occasionally, other special rounds (such as the hyphosphus incendiaries) are issued in their place. The ammunition described below may only be utilised by the Exitus Rifle and the Exitus Pistol."
     }
    ],
+   "page": 149,
+   "heading": "Hellfire Round",
+   "text": "The Hellfire round has devastating effects on organic matter— its core is filled with a vial of mutagenic acid. Thousands of armour-piercing micro-needles inject the target with this acid upon impact, eating away flesh and metal alike with horrific speed. Effects: The weapon inflicts +1d10 damage and may inflict Righteous Fury on any damage die results of a 9 or 10. In addition, the weapon gains the Tearing Quality.",
+   "chars": 419,
    "category_heading": "Exitus Ammunition",
    "category_page": 148,
    "category_text": "All Exitus ammunition (including all special rounds) contain miniaturised cogitator targeting-spirits that make them nearly impossible to avoid. Any attempt to Dodge an attack from an Exitus rifle or pistol suffers a –20 penalty. Exitus rounds can also be programmed to self-destruct. The rounds are disintegrated, consumed as if destroyed by a virus, and leave no trace behind."
@@ -605,15 +609,24 @@
    "kind": "gear",
    "table_page": 148,
    "section": null,
-   "match": null,
+   "match": "linked",
    "chapter": 6,
    "categories": [
     {
      "heading": "Exitus Ammunition",
      "page": 148,
      "text": "All Exitus ammunition (including all special rounds) contain miniaturised cogitator targeting-spirits that make them nearly impossible to avoid. Any attempt to Dodge an attack from an Exitus rifle or pistol suffers a –20 penalty. Exitus rounds can also be programmed to self-destruct. The rounds are disintegrated, consumed as if destroyed by a virus, and leave no trace behind."
+    },
+    {
+     "heading": "Special Exitus Ammunition",
+     "page": 148,
+     "text": "Vindicare Assassins are normally issued a set of special ammunition when sent on an assignment. These unusual shells are very rare, each extremely difficult and time-consuming to craft. Therefore, the Assassin is usually given a single shell of each type. Occasionally, other special rounds (such as the hyphosphus incendiaries) are issued in their place. The ammunition described below may only be utilised by the Exitus Rifle and the Exitus Pistol."
     }
    ],
+   "page": 149,
+   "heading": "Shield-breaker Round",
+   "text": "This round is a specially-treated with a psychically-charged imprint, and contains a complex circuit of anti-phase technology that is little understood even by the Mechanicus. Effects: This ammunition ignores the Daemonic Trait, any protection from a Psychic Power, and the protection from any Field item. When this round hits a target utilising a protective Psychic Power and/or an item with the Field quality, that Psychic Power and/or Field ceases to function for 1 Round.",
+   "chars": 475,
    "category_heading": "Exitus Ammunition",
    "category_page": 148,
    "category_text": "All Exitus ammunition (including all special rounds) contain miniaturised cogitator targeting-spirits that make them nearly impossible to avoid. Any attempt to Dodge an attack from an Exitus rifle or pistol suffers a –20 penalty. Exitus rounds can also be programmed to self-destruct. The rounds are disintegrated, consumed as if destroyed by a virus, and leave no trace behind."
@@ -625,15 +638,24 @@
    "kind": "gear",
    "table_page": 148,
    "section": null,
-   "match": null,
+   "match": "linked",
    "chapter": 6,
    "categories": [
     {
      "heading": "Exitus Ammunition",
      "page": 148,
      "text": "All Exitus ammunition (including all special rounds) contain miniaturised cogitator targeting-spirits that make them nearly impossible to avoid. Any attempt to Dodge an attack from an Exitus rifle or pistol suffers a –20 penalty. Exitus rounds can also be programmed to self-destruct. The rounds are disintegrated, consumed as if destroyed by a virus, and leave no trace behind."
+    },
+    {
+     "heading": "Special Exitus Ammunition",
+     "page": 148,
+     "text": "Vindicare Assassins are normally issued a set of special ammunition when sent on an assignment. These unusual shells are very rare, each extremely difficult and time-consuming to craft. Therefore, the Assassin is usually given a single shell of each type. Occasionally, other special rounds (such as the hyphosphus incendiaries) are issued in their place. The ammunition described below may only be utilised by the Exitus Rifle and the Exitus Pistol."
     }
    ],
+   "page": 149,
+   "heading": "Turbo-penetrator Round",
+   "text": "The turbo-penetrator round is a hypervelocity, adamantinejacketed shell surrounding a special magno-sealed flux needle. These special rounds are renowned for their ability to pierce nearly any armour, and the hypervelocity shell wreaks havoc upon any target, often by the secondary effects of its passage through the target’s molecular structure. Effects: The weapon inflicts +2d10 Damage and adds +5 to its Penetration. In addition, the weapon ignores any increase to a target’s base Toughness Bonus from the Unnatural Toughness Trait (but does not ignore the Daemonic Trait, nor the Toughness Bonus associated with that Trait).",
+   "chars": 629,
    "category_heading": "Exitus Ammunition",
    "category_page": 148,
    "category_text": "All Exitus ammunition (including all special rounds) contain miniaturised cogitator targeting-spirits that make them nearly impossible to avoid. Any attempt to Dodge an attack from an Exitus rifle or pistol suffers a –20 penalty. Exitus rounds can also be programmed to self-destruct. The rounds are disintegrated, consumed as if destroyed by a virus, and leave no trace behind."

@@ -354,9 +354,13 @@
    "kind": "weapon-ranged",
    "table_page": 48,
    "section": null,
-   "match": null,
+   "match": "linked",
    "chapter": 2,
-   "categories": []
+   "categories": [],
+   "page": 47,
+   "heading": "Shuriken Catapult",
+   "text": "The standard armament for the citizen-soldiers of Eldar craftworlds, like all shuriken weapons they use gravitic accelerators to fire slices of plasti-crystal at tremendous velocities. The hail of razored discs can slice apart limbs before a target knows it is under attack.",
+   "chars": 274
   },
   {
    "table": 1,

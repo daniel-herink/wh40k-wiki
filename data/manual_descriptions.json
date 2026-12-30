@@ -2425,5 +2425,72 @@
   "name": "The Ghoulmask",
   "page": 136,
   "heading": "THE GHOULMASK"
+ },
+ {
+  "slug": "dh1-ascension",
+  "name": "Exitus Rounds",
+  "page": 148,
+  "heading": "Exitus Ammunition"
+ },
+ {
+  "slug": "dh1-ascension",
+  "name": "Exitus Hellfire Rounds",
+  "page": 149,
+  "heading": "Hellfire Round",
+  "categories": [
+   [
+    148,
+    "Exitus Ammunition"
+   ],
+   [
+    148,
+    "Special Exitus Ammunition"
+   ]
+  ]
+ },
+ {
+  "slug": "dh1-ascension",
+  "name": "Exitus Shield-Breaker Rounds",
+  "page": 149,
+  "heading": "Shield-breaker Round",
+  "categories": [
+   [
+    148,
+    "Exitus Ammunition"
+   ],
+   [
+    148,
+    "Special Exitus Ammunition"
+   ]
+  ]
+ },
+ {
+  "slug": "dh1-ascension",
+  "name": "Exitus Turbo-Penetrator Rounds",
+  "page": 149,
+  "heading": "Turbo-penetrator Round",
+  "categories": [
+   [
+    148,
+    "Exitus Ammunition"
+   ],
+   [
+    148,
+    "Special Exitus Ammunition"
+   ]
+  ]
+ },
+ {
+  "slug": "ow-core-rulebook",
+  "name": "Bullpup Lasgun",
+  "page": 177,
+  "heading": "BULLPUP"
+ },
+ {
+  "slug": "dh2-enemies-without",
+  "name": "Shuriken Catapult",
+  "page": 47,
+  "heading": "Catapult",
+  "display": "Shuriken Catapult"
  }
 ]

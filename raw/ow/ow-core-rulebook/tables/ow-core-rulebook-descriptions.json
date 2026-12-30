@@ -153,7 +153,7 @@
    "kind": "weapon-ranged",
    "table_page": 175,
    "section": "Las Weapons",
-   "match": null,
+   "match": "linked",
    "chapter": 6,
    "categories": [
     {
@@ -162,6 +162,10 @@
      "text": "Laser or “las” weapons are the most numerous weapons found in the Imperium. Based on reliable technology, they are cheap to manufacture and easy to maintain. Las weapons work by emitting short, sharp pulses of laser energy from high-storage fast-discharge capacitors with a flash of light and a distinctive snap like the cracking of a whip. To use the various classes of las weapons, a character must have the Weapon Training (Las) Talent. In almost all cases, a las weapon is included as part of the Standard Regimental Kit. Virtually all members of the Imperial Guard are well versed in the operation of these armaments. Many soldiers develop a personal relationship with their weapons, as they spend every moment of every day with their trusted rifle in easy reach."
     }
    ],
+   "page": 177,
+   "heading": "BULLPUP",
+   "text": "Units focused towards aerial or vehicular deployment often utilise lasgun variants that are designed to increase portability and minimise size. While many employ las carbines, many such units are unwilling to sacrifice the lasgun’s effective range. The bullpup design counters this by extending the barrel into the weapon’s stock, as well as mounting the power pack within the base of the stock behind the grip. In this way, the rifle achieves a balance between the compact design of a carbine while retaining most of the full capability of a standard lasgun. Bullpup lasguns benefit from the lasgun variable setting rule (see M36 lasgun).",
+   "chars": 639,
    "category_heading": "LAS WEAPONS",
    "category_page": 176,
    "category_text": "Laser or “las” weapons are the most numerous weapons found in the Imperium. Based on reliable technology, they are cheap to manufacture and easy to maintain. Las weapons work by emitting short, sharp pulses of laser energy from high-storage fast-discharge capacitors with a flash of light and a distinctive snap like the cracking of a whip. To use the various classes of las weapons, a character must have the Weapon Training (Las) Talent. In almost all cases, a las weapon is included as part of the Standard Regimental Kit. Virtually all members of the Imperial Guard are well versed in the operation of these armaments. Many soldiers develop a personal relationship with their weapons, as they spend every moment of every day with their trusted rifle in easy reach."

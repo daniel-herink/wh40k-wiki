@@ -625,11 +625,15 @@ _Source: DH1 Ascension, p. 148_
 
 ### Description
 
-_No description in source._
+The Hellfire round has devastating effects on organic matter— its core is filled with a vial of mutagenic acid. Thousands of armour-piercing micro-needles inject the target with this acid upon impact, eating away flesh and metal alike with horrific speed. Effects: The weapon inflicts +1d10 damage and may inflict [Righteous Fury](../rules/attacks.md) on any damage die results of a 9 or 10. In addition, the weapon gains the [Tearing](../qualities/tearing-quality.md) Quality.
+
+_Source: DH1 Ascension, p. 149 (described under “Hellfire Round”)_
 
 ### Category notes
 
 **Exitus Ammunition** (DH1 Ascension, p. 148): All Exitus ammunition (including all special rounds) contain miniaturised cogitator targeting-spirits that make them nearly impossible to avoid. Any attempt to Dodge an attack from an Exitus rifle or pistol suffers a –20 penalty. Exitus rounds can also be programmed to self-destruct. The rounds are disintegrated, consumed as if destroyed by a virus, and leave no trace behind.
+
+**Special Exitus Ammunition** (DH1 Ascension, p. 148): Vindicare Assassins are normally issued a set of special ammunition when sent on an assignment. These unusual shells are very rare, each extremely difficult and time-consuming to craft. Therefore, the Assassin is usually given a single shell of each type. Occasionally, other special rounds (such as the hyphosphus incendiaries) are issued in their place. The ammunition described below may only be utilised by the Exitus Rifle and the Exitus Pistol.
 
 ## Exitus Rounds
 
@@ -639,11 +643,9 @@ _No description in source._
 
 ### Description
 
-_No description in source._
+All Exitus ammunition (including all special rounds) contain miniaturised cogitator targeting-spirits that make them nearly impossible to avoid. Any attempt to Dodge an attack from an Exitus rifle or pistol suffers a –20 penalty. Exitus rounds can also be programmed to self-destruct. The rounds are disintegrated, consumed as if destroyed by a virus, and leave no trace behind.
 
-### Category notes
-
-**Exitus Ammunition** (DH1 Ascension, p. 148): All Exitus ammunition (including all special rounds) contain miniaturised cogitator targeting-spirits that make them nearly impossible to avoid. Any attempt to Dodge an attack from an Exitus rifle or pistol suffers a –20 penalty. Exitus rounds can also be programmed to self-destruct. The rounds are disintegrated, consumed as if destroyed by a virus, and leave no trace behind.
+_Source: DH1 Ascension, p. 148 (described under “Exitus Ammunition”)_
 
 ## Exitus Shield-Breaker Rounds
 
@@ -653,11 +655,15 @@ _No description in source._
 
 ### Description
 
-_No description in source._
+This round is a specially-treated with a psychically-charged imprint, and contains a complex circuit of anti-phase technology that is little understood even by the Mechanicus. Effects: This ammunition ignores the Daemonic Trait, any protection from a Psychic Power, and the protection from any Field item. When this round hits a target utilising a protective Psychic Power and/or an item with the Field quality, that Psychic Power and/or Field ceases to function for 1 Round.
+
+_Source: DH1 Ascension, p. 149 (described under “Shield-breaker Round”)_
 
 ### Category notes
 
 **Exitus Ammunition** (DH1 Ascension, p. 148): All Exitus ammunition (including all special rounds) contain miniaturised cogitator targeting-spirits that make them nearly impossible to avoid. Any attempt to Dodge an attack from an Exitus rifle or pistol suffers a –20 penalty. Exitus rounds can also be programmed to self-destruct. The rounds are disintegrated, consumed as if destroyed by a virus, and leave no trace behind.
+
+**Special Exitus Ammunition** (DH1 Ascension, p. 148): Vindicare Assassins are normally issued a set of special ammunition when sent on an assignment. These unusual shells are very rare, each extremely difficult and time-consuming to craft. Therefore, the Assassin is usually given a single shell of each type. Occasionally, other special rounds (such as the hyphosphus incendiaries) are issued in their place. The ammunition described below may only be utilised by the Exitus Rifle and the Exitus Pistol.
 
 ## Exitus Turbo-Penetrator Rounds
 
@@ -667,11 +673,15 @@ _No description in source._
 
 ### Description
 
-_No description in source._
+The turbo-penetrator round is a hypervelocity, adamantinejacketed shell surrounding a special magno-sealed flux needle. These special rounds are renowned for their ability to pierce nearly any armour, and the hypervelocity shell wreaks havoc upon any target, often by the secondary effects of its passage through the target’s molecular structure. Effects: The weapon inflicts +2d10 Damage and adds +5 to its Penetration. In addition, the weapon ignores any increase to a target’s base Toughness Bonus from the Unnatural Toughness Trait (but does not ignore the Daemonic Trait, nor the Toughness Bonus associated with that Trait).
+
+_Source: DH1 Ascension, p. 149 (described under “Turbo-penetrator Round”)_
 
 ### Category notes
 
 **Exitus Ammunition** (DH1 Ascension, p. 148): All Exitus ammunition (including all special rounds) contain miniaturised cogitator targeting-spirits that make them nearly impossible to avoid. Any attempt to Dodge an attack from an Exitus rifle or pistol suffers a –20 penalty. Exitus rounds can also be programmed to self-destruct. The rounds are disintegrated, consumed as if destroyed by a virus, and leave no trace behind.
+
+**Special Exitus Ammunition** (DH1 Ascension, p. 148): Vindicare Assassins are normally issued a set of special ammunition when sent on an assignment. These unusual shells are very rare, each extremely difficult and time-consuming to craft. Therefore, the Assassin is usually given a single shell of each type. Occasionally, other special rounds (such as the hyphosphus incendiaries) are issued in their place. The ammunition described below may only be utilised by the Exitus Rifle and the Exitus Pistol.
 
 ## Exotic
 
@@ -1049,7 +1059,7 @@ _No description in source._
 
 ### Description
 
-Originally designed to combat the Tyranid threat, hellfire rounds have a devastating effect on organic matter. Their cores are replaced with vials of mutagenic acid that eats through any living material with horrific speed. Effects: The weapon ignores Natural Armour and may inflict [Righteous Fury](../rules/attacks.md) on any damage die results of a 9 or 10. In addition, the weapon gains the [Tearing](../qualities/tearing-quality.md) Quality (if it did not already possess it). When used in a Heavy Bolter, it changes the weapon’s ROF to S/–/– and adds the [Blast](../qualities/blast-quality.md) (3) Quality. When used against a Horde, Hellfire Rounds add one additional point of damage to the Horde’s Magnitude per hit. Used With: All bolt weapons.
+Originally designed to combat the Tyranid threat, hellfire rounds have a devastating effect on organic matter. Their cores are replaced with vials of mutagenic acid that eats through any living material with horrific speed. Effects: The weapon ignores Natural Armour and may inflict Righteous Fury on any damage die results of a 9 or 10. In addition, the weapon gains the [Tearing](../qualities/tearing-quality.md) Quality (if it did not already possess it). When used in a Heavy Bolter, it changes the weapon’s ROF to S/–/– and adds the [Blast](../qualities/blast-quality.md) (3) Quality. When used against a Horde, Hellfire Rounds add one additional point of damage to the Horde’s Magnitude per hit. Used With: All bolt weapons.
 
 _Source: DW Core Rulebook, p. 160_
 

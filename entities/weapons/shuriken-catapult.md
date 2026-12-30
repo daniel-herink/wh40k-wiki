@@ -3,7 +3,7 @@ title: "Shuriken Catapult"
 slug: shuriken-catapult
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [rt, dh2]
 tags: [weapon, line-rt, line-dh2]
 sources:
@@ -32,6 +32,12 @@ Shuriken catapults are the mainstay weapon for the Eldar— this alien race’s 
 _Source: RT Core Rulebook, p. 130_
 
 Same text in: RT Eldar Character Guide p. 46 (fan).
+
+### Dark Heresy (2nd ed.)
+
+The standard armament for the citizen-soldiers of Eldar craftworlds, like all shuriken weapons they use gravitic accelerators to fire slices of plasti-crystal at tremendous velocities. The hail of razored discs can slice apart limbs before a target knows it is under attack.
+
+_Source: DH2 Enemies Without, p. 47_
 
 ### Rogue Trader – Fear and Loathing 1.5.2 (fan)
 

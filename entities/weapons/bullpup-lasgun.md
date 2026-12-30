@@ -3,9 +3,9 @@ title: "Bullpup Lasgun"
 slug: bullpup-lasgun
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [ow]
-tags: [weapon, line-ow, no-description]
+tags: [weapon, line-ow]
 sources:
   - "ow/ow-core-rulebook p175"
 class: ["Basic"]
@@ -21,7 +21,9 @@ class: ["Basic"]
 
 ## Description
 
-_No description in source._
+Units focused towards aerial or vehicular deployment often utilise lasgun variants that are designed to increase portability and minimise size. While many employ las carbines, many such units are unwilling to sacrifice the lasgun’s effective range. The bullpup design counters this by extending the barrel into the weapon’s stock, as well as mounting the power pack within the base of the stock behind the grip. In this way, the rifle achieves a balance between the compact design of a carbine while retaining most of the full capability of a standard lasgun. Bullpup lasguns benefit from the lasgun variable setting rule (see M36 lasgun).
+
+_Source: OW Core Rulebook, p. 177 (described under “Bullpup”)_
 
 ## Category notes
 
