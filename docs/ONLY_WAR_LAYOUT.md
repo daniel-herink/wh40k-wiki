@@ -26,7 +26,9 @@ The Mounts themselves and their Traits have pages already (HotE p. 138-142), and
 - `rules/mass-combat.md` (new): Battle Events, Battlefield Awareness and Battlefield Manoeuvres (Core p. 302-303).
 - `rules/conversion-between-game-lines.md` (new): Only War with the other four lines (Core p. 311-313).
 - `gear/other-gear.md`, Integrated Weapon Components (new): the Only War rules for creating, disconnecting and reconnecting integrated weapons (SoH p. 126).
-- The Ork and Chaos creature pages (new): the bonuses of the six Ork clans (EotI p. 61-67); the four Marks of Chaos and the table of Chaos Rewards for enemies (EotI p. 121-123).
+- `creature-categories/orks.md`, Only War section (new): the six Ork clans, with the bonus and the tactics of each (EotI p. 61-67).
+- `creature-categories/chaos.md`, Only War section (new): the four Marks of Chaos for enemies, with the tactics of their worshippers, and the table of Chaos Rewards (EotI p. 121-123). The Marks and Gifts for player characters stay on `corruption-and-mutation/gifts-of-the-gods.md` and `character-creation/advancement-bc.md`; the pages link to each other.
+- `skills/crafting.md` (new): sections for Only War and Dark Heresy 2 (OW Core p. 116; DH2 p. 98).
 
 ## 3. A gap in all six game lines (question 1)
 
@@ -36,7 +38,9 @@ The comparison also showed that the general rules at the start of the Skills and
 |---|---|---|
 | `skills/using-skills.md` | one section per line | DH1 p. 97; RT p. 75-77; DW p. 93-95; BC p. 91-93; OW p. 113-115; DH2 p. 95-98 |
 | `talents/using-talents.md` | one section per line | DH1 p. 111; RT p. 91; DW p. 109; BC p. 115-118; OW p. 137-140; DH2 p. 120-121 |
-| the armour rules | mixing armour | DH1 p. 145; RT p. 138; BC p. 174; OW p. 196; DH2 p. 169 |
+| `armour/using-armour.md` | mixing armour, and the short general introduction to armour of each book | DH1 p. 145; RT p. 138; BC p. 174; OW p. 196; DH2 p. 169 |
+
+Agreed with the user: one section per line in the words of the book; XP costs stay on the advancement pages and general Test rules on `rules/tests.md`, with links; the long summary tables of Talents are left out, since every Talent has a page.
 
 ## 4. Left for step 8 (GM tools)
 
@@ -52,6 +56,6 @@ The comparison also showed that the general rules at the start of the Skills and
 
 ## 6. Questions
 
-1. **Build section 3 now, for all six lines at once?** Suggestion: yes. The chapters are parallel, so one builder can do all six, and doing Only War alone would leave the same gap five times.
+1. **Build section 3 now, for all six lines at once?** Answered: yes. The chapters are parallel, so one builder can do all six, and doing Only War alone would leave the same gap five times.
 2. **Move the Black Crusade rules for riders and living mounts to the new page on mounts?** They stand in `vehicle-rules/driving-and-vehicle-combat.md` today. Suggestion: yes, so that all rules for riding are in one place; the old page gets a link.
-3. **Formations, Ork clans, Marks of Chaos and Chaos Rewards now?** They are used by the GM, for enemies, not by players. Suggestion: yes. They are complete rules that change how enemies fight, not generators or advice, and the creature pages are where one looks for them.
+3. **Formations, Ork clans, Marks of Chaos and Chaos Rewards now?** They are used by the GM, for enemies, not by players. Suggestion: yes. They are complete rules that change how enemies fight, not generators or advice, and the creature pages are where one looks for them. Places: Formations on their own page in `rules/`, listed beside Hordes; the clans on the page of the Orks; Marks and Rewards on the page of Chaos (section 2).
