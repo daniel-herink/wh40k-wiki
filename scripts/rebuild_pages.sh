@@ -44,6 +44,7 @@ step build_dw_rules.py $IN --out entities
 step build_ow_rules.py $IN --out entities
 step build_using_rules.py $IN --out entities
 step build_armoury_rules.py $IN --out entities
+step build_generators.py $IN --out entities
 step build_errata.py $IN --out entities
 step build_front_page.py --out entities
 step lint_item_pages.py --entities entities --bleed-report logs/description_bleed_review.txt

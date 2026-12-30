@@ -1,0 +1,2663 @@
+{
+ "daemon-8": {
+  "title": "Table 4–8: Lesser Gifts of Slaanesh",
+  "book": "dh1-daemon-hunter",
+  "page": 92,
+  "head": [
+   "Roll",
+   "Trait"
+  ],
+  "rows": [
+   [
+    "1–20",
+    "**Rending Claw:** One of the Daemon’s arms terminates into a huge, crab-like pincer. Its Natural Weapon (Claw) damage increases by +3, and the claw gains the Tearing Quality. If it did not before, this attack now does Rending damage."
+   ],
+   [
+    "21–40",
+    "**Keening Wail:** The Daemon lets out a haunting, high-pitched cry as a Full Action. All characters within earshot must make an immediate Fear Test at Fear 1."
+   ],
+   [
+    "41–60",
+    "**Ensnaring Tongue:** The Daemon opens its mouth and an impossibly long tongue lashes out and enwraps the character. The creature may use its vile tongue as an Excruciating Whip (see page 102)."
+   ],
+   [
+    "61–80",
+    "**Hypnotic Movement:** The Daemon beckons lithely and seductively, its movements supernaturally enthralling. As a Half Action the Daemon may make an Opposed Fellowship versus Willpower Test with any character within eyesight. If the target fails he is stunned for 1d5 rounds, and this stun effect cannot be negated by a use of the Iron Jaw Talent. A character may only be a victim of this attack once per encounter."
+   ],
+   [
+    "81–00",
+    "**Heady Musk:** This Daemon is emits by a heavily intoxicating cloud. Any character in melee or point blank range must make a Challenging (+0) Toughness Test each turn in melee, or suffer a –20 penalty to all Tests made during that round. Characters with the Decadent Talent need only make an Ordinary (+10) Toughness Test to negate the penalty imposed by the cloud."
+   ]
+  ]
+ },
+ "daemon-9": {
+  "title": "Table 4–9: Herald Gifts of Slaanesh",
+  "book": "dh1-daemon-hunter",
+  "page": 92,
+  "head": [
+   "Roll",
+   "Trait"
+  ],
+  "rows": [
+   [
+    "1–33",
+    "**Scion of the Serpent:** All Slaaneshi daemons who can see the Herald of Slaanesh gain the Step Aside and Swift Attack Talents, if they do not already have them. This daemon is often accompanied by 1d10 Daemonettes (see page 351 of the Dark Heresy Rulebook)."
+   ],
+   [
+    "34–66",
+    "**Fiend-Borne:** The daemon has as its mount a Steed of Slaanesh (see page 98)."
+   ],
+   [
+    "67–00",
+    "**Greater Gift:** Roll for, or choose, a trait from Table 4-10: Greater Gifts of Slaanesh."
+   ]
+  ]
+ },
+ "daemon-10": {
+  "title": "Table 4–10: Greater Gifts of Slaanesh",
+  "book": "dh1-daemon-hunter",
+  "page": 92,
+  "head": [
+   "Roll",
+   "Trait"
+  ],
+  "rows": [
+   [
+    "1–12",
+    "**Soporific Musk:** The Daemon exudes a paralyzing pink mist. Any character within 10 metres of the Daemon must make a Difficult (–10) Willpower Test each round. Any characters failing this Test may only take a Half action that round."
+   ],
+   [
+    "13–25",
+    "**Narcotic Stinger:** The Daemon strikes at its foes with an exotic psychoactive poison, usually delivered through a scorpion-like tail or barbed tongue. The Daemon makes a melee attack, which can be made in addition to any other actions the Daemon is normally allowed to make in a round. If successful the Daemon does 2d10 damage to the target. Any character taking damage from this attack must make a Challenging (+0) Toughness Test or begin to hallucinate for 1d10 rounds. If he fails he suffers Hallucinogen Effects (see page 137 of the Dark Heresy Rulebook)."
+   ],
+   [
+    "26–38",
+    "**Mesmerizing Pavane:** This daemon’s every movement is spellbindingly graceful. Even its demeanour is hypnotizing and oddly alluring. Upon first seeing the Daemon a character must make an Opposed Willpower Test versus the daemon’s Fellowship. If the character fails the Opposed Test they stare, dumbstruck, at the Daemon. The character is considered stunned. At the beginning of his next turn he can make a Challenging (+0) Willpower Test and if successful the character may act normally that round. If unsuccessful the character is still confused and may only take a Half Action that round. The character must continue to make a Challenging (+0) Willpower Test at the beginning of each of his subsequent turns and may only take Half Actions until successful."
+   ],
+   [
+    "39–51",
+    "**Aura of Acquiescence:** The Daemon has a mind-altering aura of powerful compulsion, bending those around it to its will. As a Half Action the Daemon may make an Opposed Willpower Test with one character within 25 metres. If the Daemon succeeds it is in complete control of its target. The target loses its normal turn, but on his initiative may make a Challenging (+0) Willpower Test to break free of the Daemon’s control. If he does so he may act normally on his following turn. As a Half Action the Daemon may direct any controlled characters, which act immediately. This power may affect multiple characters at one time but they must all be directed to take the same action."
+   ],
+   [
+    "52–64",
+    "**Rapturous Mutilation:** Instead of agony, wounds inflicted by this Daemon cause the most exquisite bliss. Do not tell a player whose character has been physically wounded by this Daemon how much damage has been done to his character. Keep a separate tally of that character’s current Wounds for yourself. Feel free to let the player know about any critical effects their character might be experiencing, however, and be sure to remind them how delightful his character is finding being ripped apart. This effect wears off after combat."
+   ],
+   [
+    "65–77",
+    "**Soul Devourer:** Daemon may make an immediate Opposed Willpower Test with any sentient enemy slain within 5 metres. If successful the Daemon eats their soul, and regains a number of Wounds equal to its victim’s maximum Wounds."
+   ],
+   [
+    "78–90",
+    "**Slaanesh’s Grace:** Increase the Daemon’s Unnatural Agility and Unnatural Fellowship traits by one."
+   ],
+   [
+    "91–00",
+    "**Sorcerer:** The Daemon wields the sorcerous power that is the purview of the Dark Prince. It gains a Psy Rating of 6 and may choose a Psychic Discipline that it has mastered and knows all Psychic Powers of that Discipline."
+   ]
+  ]
+ },
+ "daemon-11": {
+  "title": "Table 4–11: Lesser Gifts of Nurgle",
+  "book": "dh1-daemon-hunter",
+  "page": 94,
+  "head": [
+   "Roll",
+   "Trait"
+  ],
+  "rows": [
+   [
+    "1–25",
+    "**Plaguesword:** This servant of the Plaguefather wields a blade that weeps virulent ichor and drips with disease. The Daemon carries a Plaguseword (see page 102)."
+   ],
+   [
+    "26–35",
+    "**Pus-Filled Buboes:** The Daemon’s skin is covered with quivering, bacteria-laden pockets of flesh just aching to burst. Whenever the Daemon is damaged by a melee attack, the attacking character must make a Hard (–20) Agility Test or Hard (–20) Toughness Test (player’s choice) to get out of the way of the spray of pus that comes flying from the wound. If the Agility Test is failed, the character takes 1d10 damage that bypasses any armour that is not environmentally sealed."
+   ],
+   [
+    "36–45",
+    "**Distended Entrails:** The Daemon’s own guts hang from his midsection, swinging about when he laughs or moves. The Daemon adds 1 to its Fear Rating (to a maximum of 4). In addition, it reduces the effective total of any Critical Damage it suffers to it’s body by its Toughness Bonus (to a minimum of 0)."
+   ],
+   [
+    "46–60",
+    "**Vomitous Corruption:** The Daemon vomits forth a potent, virulent sickness. The Daemon makes a Ballistic Skill Test as a Half Action, which the target can attempt to dodge but cannot parry. If successful the Daemon does 1d10+TB energy damage to the target. This damage bypasses any armour not environmentally sealed, and in lieu of critical damage does 3d10 Toughness damage."
+   ],
+   [
+    "61–80",
+    "**Plague Carrier:** This Daemon is a walking epidemic. Any attacks made with the Daemon’s natural weapons (or with the Daemon’s Plaguesword, if it has one) have a chance to transmit a plague or infection. If a character is damaged with one of these attacks have him make a Difficult (–10) Toughness Test. If the character fails this Test he contracts a terrible Disease (see page 99) which immediately progresses to Stage One."
+   ],
+   [
+    "81–00",
+    "**Fly Swarm:** A swarm of flies surrounds the Daemon, buzzing and biting at any foe that gets too close. All characters in melee or point blank range with the Daemon take a –10 to all actions."
+   ]
+  ]
+ },
+ "daemon-12": {
+  "title": "Table 4–12: Herald Gifts of Nurgle",
+  "book": "dh1-daemon-hunter",
+  "page": 94,
+  "head": [
+   "Roll",
+   "Trait"
+  ],
+  "rows": [
+   [
+    "1–22",
+    "**Harbinger of the Fly Lord:** All Daemons of Nurgle who can see the Herald gain the True Grit Talent and the Regeneration (3) trait, if they do not already have them. This daemon is often accompanied by 2d10 Lesser Daemons of Nurgle."
+   ],
+   [
+    "23–44",
+    "**Beast Keeper:** The Daemon is accompanied by 1d5 Beasts of Nurgle and can command them with a Free Action. The Beasts love the Herald and will refuse to move out of sight of the Herald."
+   ],
+   [
+    "45–66",
+    "**Palanquin-Carried:** The daemon spreads plague and pestilence atop a palanquin made of rotting boards carried by dozens of Nurglings (see page 98). Nurglings spill forth from the Palanquin and the Herald of Nurgle may, as a Free Action, order the Nurglings to attack. The Nurglings will hurl their own offal at everything nearby. This is treated as an Area Effect attack with a range of 10 metres. Those caught in the area may choose to use their Toughness to avoid damage instead of Agility. This attack deals 1d10 Toxic damage that bypasses armour that is not environmentally sealed."
+   ],
+   [
+    "67–00",
+    "**Greater Gift:** Roll for, or choose, a trait from Table 4-13: Greater Gifts of Nurgle."
+   ]
+  ]
+ },
+ "daemon-13": {
+  "title": "Table 4–13: Greater Gifts of Nurgle",
+  "book": "dh1-daemon-hunter",
+  "page": 94,
+  "head": [
+   "Roll",
+   "Trait"
+  ],
+  "rows": [
+   [
+    "1–12",
+    "**Cloud of Flies:** The Daemon is surrounded by a huge cloud of buzzing insects. Characters must re-roll successful melee attacks made against this Daemon."
+   ],
+   [
+    "13–25",
+    "**Grandfather’s Laughter:** The Daemon bellows with a rumbling, hideous, gurgling laughter that frays the very edges of the mortal mind. Any mortal who can hear it must make a Difficult (–10) Willpower Test on the Daemon’s turn each round or gain 1d5 Insanity Points."
+   ],
+   [
+    "26–38",
+    "**Nurgle’s Rot:** The claws and teeth of this Daemon contain Nurgle’s most devastating pestilences. Any character damaged by the Daemon’s natural weaponry must succeed at a Hard (–20) Toughness Test or contract a random disease (see page 99) with a +1 Virulence Rating."
+   ],
+   [
+    "39–51",
+    "**Nurgling Host:** The Daemon has a mass of cruel and disgusting minor daemons living inside of it. On the first round of combat, at the beginning of the daemon’s turn, 1d5 Nurglings pour out of the daemon’s swollen and distended belly (see Nurglings, page 98). Each round of combat thereafter roll 1d10: 1-6 nothing happens, 7-8 another Nurgling pops out, 9-10 1d5 more Nurglings burst out of the daemon."
+   ],
+   [
+    "52–64",
+    "**Plaguefather’s Persistence:** No matter how many times the Daemon’s guts spill out there always seems to be more. The Daemon gains Regeneration 10."
+   ],
+   [
+    "65–77",
+    "**Tainted Trail:** Any place the Greater Daemon passes over becomes a blasted wasteland of disgusting foulness. Any character standing on, or moving over, ground so polluted must make a Challenging (+0) Toughness Test or take 1d10 damage (this damage bypasses armour that is not environmentally sealed)."
+   ],
+   [
+    "78–90",
+    "**Nurgle’s Resilience:** Increase the Daemon’s Unnatural Toughness trait by one."
+   ],
+   [
+    "91–00",
+    "**Sorcerer:** This Greater Daemon knows mystical secrets of the Old Father. It gains a Psy Rating of 6 and may choose a Psychic Discipline to have mastered and knows all Psychic Powers of that Discipline."
+   ]
+  ]
+ },
+ "daemon-14": {
+  "title": "Table 4–14: Lesser Gifts of Khorne",
+  "book": "dh1-daemon-hunter",
+  "page": 96,
+  "head": [
+   "Roll",
+   "Trait"
+  ],
+  "rows": [
+   [
+    "1–20",
+    "**Hellish Weaponry:** These wicked-edged, warp-forged blades are impossibly sharp. The Daemon carries a Hellblade (see page 102)."
+   ],
+   [
+    "21–40",
+    "**Daemonic Armour:** The Daemon is fitted with riveted brass armour, formed from Khorne’s fury and forged in his rage. The Daemon gains Armour 6 to all locations except its head."
+   ],
+   [
+    "41–50",
+    "**Blood for the Blood God:** This daemon suffers no penalties from gore and blood—all critical hit effects involving gore and blood (such as requiring an Agility Test not to fall over) do not apply to creatures of Khorne."
+   ],
+   [
+    "51–60",
+    "**Savagery:** This Daemon’s ferocious cruelty is beyond compare. Whenever the Daemon takes a Multiple Attacks Action, it gains a +10 bonus to the Weapon Skill Tests when not charging. In addition, it may make a Multiple Attack Action when charging (instead of the normal single attack)."
+   ],
+   [
+    "61–70",
+    "**Skulls for the Skull Throne:** Whenever this daemon kills a target in melee combat, any other daemons of Khorne within 10 metres will heal 1d5 Wounds as the head of the victim is held aloft in gruesome victory."
+   ],
+   [
+    "71–80",
+    "**Let the Blood Flow:** The daemon gains a +2 bonus to any Critical Damage it deals with Melee weapons. In addition, any Critical Damage the daemon deals to a target’s head automatically slays the victim, decapitating him."
+   ],
+   [
+    "81–00",
+    "**Psyker’s Bane:** Khorne protects his minions from the depredations of the hated psyker. Once per round, as a Reaction, this Daemon may make a Challenging (+0) Willpower Test to ignore the effects of any one Psychic Power that affects him."
+   ]
+  ]
+ },
+ "daemon-15": {
+  "title": "Table 4–15: Herald Gifts of Khorne",
+  "book": "dh1-daemon-hunter",
+  "page": 96,
+  "head": [
+   "Roll",
+   "Trait"
+  ],
+  "rows": [
+   [
+    "1–19",
+    "**Herald of the Blood Throne:** All daemons who can see the Herald of Khorne gain the Blademaster Talent and Brutal Charge Trait, if they do not already have them. This daemon is often accompanied by 2d10 Lesser Daemons of Khorne."
+   ],
+   [
+    "20–39",
+    "**Juggernaut-Mounted:** The Daemon rides at the head of the Blood God’s armies on a Juggernaut of Khorne (see page 100)."
+   ],
+   [
+    "40–59",
+    "**Gruesome Display:** The Daemon carries a banner of bones and blood arranged from pieces of hundreds of victims. Enemies who fail a Fear Test in its presence must reroll the first result on the Shock Table (see page 233 of the Dark Heresy Rulebook) if it is below 30."
+   ],
+   [
+    "60–79",
+    "**Collar of Khorne:** The daemon wears a thick brass collar that protects him from Psychic effects. Any Psychic Powers used against the Flesh Hound have their Threshold increased by 10. The daemon’s takes damage from a Force Weapon as if it were a mundane weapon of the same type, he does not take additional damage and his Daemonic Trait is not ignored."
+   ],
+   [
+    "80–00",
+    "**Greater Gift:** Roll for, or choose, a trait from Table 4-16: Greater Gifts of Khorne."
+   ]
+  ]
+ },
+ "daemon-16": {
+  "title": "Table 4–16: Greater Gifts of Khorne",
+  "book": "dh1-daemon-hunter",
+  "page": 96,
+  "head": [
+   "Roll",
+   "Trait"
+  ],
+  "rows": [
+   [
+    "1–12",
+    "**Axe of Khorne:** The Daemon brandishes an enormous Hellaxe (see page 102). Smaller Daemons require two hands to use the weapon, but a Greater Daemon can wield it one-handed."
+   ],
+   [
+    "13–25",
+    "**Excruciating Lash:** This attack is often delivered through a barbed whip made of heavy brass chains. The Daemon gains an Excruciating Whip (see page 102)."
+   ],
+   [
+    "26–38",
+    "**Smouldering Brass Armour:** The Daemon has Armour 10 in all locations except its head."
+   ],
+   [
+    "39–51",
+    "**Unending Slaughter:** This Daemon is raging, bladed death. As a Full Action, the Daemon may make a single melee attack, and it may make an additional melee attack after every melee attack that successfully damages an opponent. The use of Unending Slaughter is a Full Action, and the Daemon may not use any other type of attack that round. Each successive attack in that round after the first receives a cumulative –10 penalty."
+   ],
+   [
+    "52–64",
+    "**Murderous Roar:** The Daemon lets out an unearthly roar of hate and fury. The use of this power requires a Full Action and affects everyone within earshot. Targets must succeed at a Challenging (+0) Willpower Test or attack their nearest ally with their next action."
+   ],
+   [
+    "65–77",
+    "**Unquenchable Bloodthirst:** This Daemon is a walking massacre—an unstoppable frenzy of carnage, slaughter, and destruction. Whenever the Daemon inflicts Critical Damage it heals a number of wounds equal to double the amount of the Critical Damage dealt."
+   ],
+   [
+    "78–90",
+    "**Khorne’s Might:** Increase the Daemon’s Unnatural Strength trait by one."
+   ],
+   [
+    "91–00",
+    "**Psychic Anathema:** The Daemon may make a Challenging (+0) Willpower Test to negate any Psychic Power used against it. If the power is successfully negated, roll 1d10. On a 1-6 there is no further effect, but on a 7-10 Khorne curses the being brazen enough to attempt to use psychic energy on a servant of the Blood God. The psyker takes 1d10 Rending damage that is not reduced by armour or Toughness Bonus."
+   ]
+  ]
+ },
+ "daemon-17": {
+  "title": "Table 4–17: Lesser Gifts of Tzeentch",
+  "book": "dh1-daemon-hunter",
+  "page": 98,
+  "head": [
+   "Roll",
+   "Trait"
+  ],
+  "rows": [
+   [
+    "1–20",
+    "**Warp Staff:** The Daemon carries a crescent-moon staff that writhes with Warp energy to bring ruin upon the hapless denizens of the material realm (see page 102)."
+   ],
+   [
+    "21–40",
+    "**Split:** When slain, the Daemon splits into two smaller versions of itself, either by splitting in half or by vomiting forth the new copies before expiring. Each new Daemon has all of the original Daemon’s Skills, Talents, Traits, Daemonic traits, Manifestations and Psychic Powers, but half the Daemon’s starting Characteristics (round down, including half of the Daemon’s Psy Rating and Wounds)."
+   ],
+   [
+    "41–60",
+    "**Flaming:** This Daemon is alight with the warped flames of Chaos. Any characters in melee or point blank range with the Daemon take 1d5+WB Energy damage at the beginning of their turn. If a character is subject to this damage for two or more consecutive rounds (whether damaged by the effect or not), he gains 1 Corruption Point per round after the second."
+   ],
+   [
+    "—",
+    "**Sorcerous Shielding:** The daemons is protected by a field of psychic energy. It gains a Force Field (see page 72) with a Protection Rating of 25 that does not overload."
+   ],
+   [
+    "61–80",
+    "**Withering Gaze:** The stare of this Daemon causes its victims to pucker and wither, like the withered and inscrutable face of Tzeentch himself. The Daemon must be able to establish eye contact with the target as a Free Action. The target must make an Ordinary (+10) Willpower Test or take 2d10 Agility Damage."
+   ],
+   [
+    "81–00",
+    "**Sorcerer:** The Daemon is a powerful sorcerer, even compared to others of its kind. The Daemon’s Psy Rating increases by 1. Pick one Psychic Power from any Discipline and one Psychic Power from the Sorcery of Tzeentch (see page 101)."
+   ]
+  ],
+  "note": "As printed: Sorcerous Shielding has a row of its own, but no roll."
+ },
+ "daemon-18": {
+  "title": "Table 4–18: Herald Gifts of Tzeentch",
+  "book": "dh1-daemon-hunter",
+  "page": 98,
+  "head": [
+   "Roll",
+   "Trait"
+  ],
+  "rows": [
+   [
+    "1–33",
+    "**Agent of Change:** All Tzeentchian daemons who can see the Herald of Tzeentch gain the Resistance (Psychic Powers) Talent, if they do not already have it, and may reroll a failed Power Roll once per turn. This daemon is often accompanied by 2d10 Lesser Daemons of Tzeentch."
+   ],
+   [
+    "34–66",
+    "**Screamer Rider:** The daemon is borne into battle on the back of a Screamer of Tzeentch (see page 101)."
+   ],
+   [
+    "—",
+    "**Master Sorcerer:** The Daemon is a master sorcerer, with an expanded array of Psychic Powers. The Daemon’s Psy Rating increases by 1. The daemon is a master of one Psychic Discipline and knows all Powers within that Discipline and gains the Discipline Focus Talent for the chosen Psychic Discipline."
+   ],
+   [
+    "67–00",
+    "**Greater Gift:** Roll for, or choose, a Trait from Table 4-19: Greater Gifts of Tzeentch."
+   ]
+  ],
+  "note": "As printed: Master Sorcerer has a row of its own, but no roll."
+ },
+ "daemon-19": {
+  "title": "Table 4–19: Greater Gifts of Tzeentch",
+  "book": "dh1-daemon-hunter",
+  "page": 98,
+  "head": [
+   "Roll",
+   "Trait"
+  ],
+  "rows": [
+   [
+    "1–12",
+    "**Transforming Gaze:** In the Daemon’s eyes can be seen the very stuff of Chaos. The Daemon must be able to establish eye contact with the target as a Free Action. The target of the Transforming Gaze must make a Challenging (+0) Toughness Test or a Challenging (+0) Willpower Test. If the target fails, he takes 2d10 damage (not reduced by armour or Toughness bonus) and gains 1d10 Corruption Points."
+   ],
+   [
+    "13–25",
+    "**Unbridled Chaos:** The very stuff of the Empyrean roils dangerously around the Daemon. All characters with Psyniscience as a Trained Skill within 25 metres of the Daemon suffer a –10 to all Characteristic and Skill Tests. Any psyker within range of Unbridled Chaos will invoke Psychic Phenomena on any die result of 7, 8, or 9 on his Power Roll."
+   ],
+   [
+    "26–38",
+    "**Manipulation:** The Daemon is a master of misdirection, and can warp reality itself to befuddle its opponents. The Daemon spends a Reaction and interrupts a character right before he is about to take his turn. The character’s turn is delayed, and he will not act again until directly after the Greater Daemon’s next action. Any character so delayed is restored to regular initiative order the Round afterwards."
+   ],
+   [
+    "39–51",
+    "**Prescience:** The Daemon has gleaned knowledge of the near future, and can change its plans accordingly. It may re-roll one roll once per turn."
+   ],
+   [
+    "52–64",
+    "**Master of Fate:** The Daemon can see and manipulate fate itself. It may negate the use of a Fate Point once per character per combat, though it cannot negate the burning of a Fate Point. The Fate Point is still spent, but has no effect."
+   ],
+   [
+    "65–77",
+    "**Power Vortex:** The Daemon can channel tremendous power, but even a being of such towering psychic might must pay a price. At the cost of 5 Wounds, the Daemon may use a second Psychic Power each round (even one that would normally require a Full Action)."
+   ],
+   [
+    "78–90",
+    "**Tzeentch’s Will:** Increase the Daemon’s Unnatural Willpower and Unnatural Intelligence traits by one."
+   ],
+   [
+    "91–00",
+    "**Supreme Sorcerer:** The Daemon is an absolute master of the occult. The Greater Daemon of Tzeentch gains an effective Psy Rating of 10 and access to all Psychic Powers and probably some new ones the Daemon creates on a whim. He does not need to succeed on a Focus Power Test to manifest Psychic Powers and never causes Psychic Phenomena."
+   ]
+  ]
+ },
+ "daemon-4": {
+  "title": "Table 4–4: Lesser Manifestations",
+  "book": "dh1-daemon-hunter",
+  "page": 87,
+  "head": [
+   "Roll",
+   "Manifestation"
+  ],
+  "rows": [
+   [
+    "1–12",
+    "**Warp Eyes:** The Daemon has unearthly eyes.<br>**Effect:** The Daemon gains the Heightened Sense (Sight) Talent and increases its Fear Rating by 1 (to a maximum of 4).<br>**Examples:** All Black, Fiery, Cat’s, Too Large, Fly’s, Cyclopean, Eyeball on End of Tongue, Hypnotic Patterns, Iridescent Colours, Disturbing Scenes."
+   ],
+   [
+    "13–27",
+    "**Horrific Horns:** Something sharp and deadly juts from the Daemon’s head.<br>**Effect:** The Daemon gains the Natural Weapon (Horn) trait and increases its Weapon Skill by +5.<br>**Examples:** Smooth, Twisted, Spikes, Antlers, Jet Black, Bone."
+   ],
+   [
+    "28–37",
+    "**Outlandish Appendages:** The Daemon’s arms, legs, or feet are impossibly weird.<br>**Effect:** The Daemon increases its Strength by +5, and gains the Multiple Arms or Quadruped traits as appropriate to the Manifestation.<br>**Examples:** Backwards-jointed, Spindly, Second Pair, Heavily Muscled, Clawed Feet, Animalistic, Centauresque, Carried by a carpet of Nurglings."
+   ],
+   [
+    "38–49",
+    "**Freakish Grasp:** The Daemon’s hands are vicious and strange.<br>**Effect:** The daemon gains a +5 Penetration when attacking with its natural weapons or a daemonic weapon.<br>**Examples:** Fused into Blades, Pincers, Hooks, Paws, Extremely Long Claws, Doubled Digits."
+   ],
+   [
+    "50–69",
+    "**Daemonic Tail:** The Daemon has a ghastly tail.<br>**Effect:** The Daemon gains the Sturdy trait and Agility +5.<br>**Examples:** Prehensile, Scorpion-like, Barbed."
+   ],
+   [
+    "70–79",
+    "**Ghastly Maw:** The Daemon’s mouth is an unspeakable abomination.<br>**Effect:** The Daemon gains a +3 to damage when attacking with its natural weapons or a daemonic weapon, and increases its Fear Rating by 1 (to a maximum of 4).<br>**Examples:** Multiple Rows of Razor Sharp Teeth, Proboscis, Mandibles, Tongue with Mouth on End, Serpent Tongue, Tongue That is a Serpent, Wicked Fangs, Distendable Jaw, Beak."
+   ],
+   [
+    "80–89",
+    "**Beast with a Thousand...:** The Daemon has a horrific overabundance of certain...<br>**Effect:** The Daemon gains the Unnatural Perception (x2) trait.<br>**Examples:** A thousand Eyes, Nostrils, Mouths, or other unknown Orifices."
+   ],
+   [
+    "90–94",
+    "**Chaos Breath:** The Daemon’s very breath is hostile to life.<br>**Effect:** The Daemon has a Natural Weapon (Breath) attack that functions like a flamer with a range of 10 metres and a damage of 1d10+ 5 E. Add the Flame, Tearing or Toxic Quality as appropriate.<br>**Examples:** Fiery, Molten Brass, Putrescence, Poisonous Perfume, Fire of Tzeentch, Razor-Teeth, etc."
+   ],
+   [
+    "95–00",
+    "**Bizarre Visage:** There is something terrifying and wrong about the Daemon’s head.<br>**Effect:** Characters must re-roll successful Fear Tests caused by this Daemon.<br>**Examples:** Animalistic Appearance (Canine, Goat-like, Elephantine, or Vulture-like Head, etc.), Featureless Face, Multiple Faces Twisted in Agony, etc."
+   ]
+  ]
+ },
+ "daemon-5": {
+  "title": "Table 4–5: Greater Manifestations",
+  "book": "dh1-daemon-hunter",
+  "page": 88,
+  "head": [
+   "Roll",
+   "Manifestation"
+  ],
+  "rows": [
+   [
+    "1–35",
+    "**Wicked Wings:** The Daemon can fly.<br>**Effect:** The Daemon gains the Flyer (10) trait.<br>**Examples:** Feathery, Leathery, Eerily Floating, etc."
+   ],
+   [
+    "36–60",
+    "**Atrocious Adornment:** The Daemon may be festooned with all manner of clothing, trinket, or artefact.<br>**Effect:** Gain an additional two points of Armour in one location.<br>**Examples:** Wrapped in Chains, Nipple Rings the Size of Small Shields, Big Brass Collar with Spikes, Huge Icon of Patron Ruinous Power Hanging From Neck, etc."
+   ],
+   [
+    "61–75",
+    "**Strange Skin:** The Daemon’s very skin is unholy.<br>**Effect:** Increase the daemon’s Toughness by +5 or give it the Armour Plating Trait as appropriate.<br>**Examples:** Charred, Smouldering, Sloughing Off, Pearlescent, Unnaturally Vibrant, Patches of Feathers, Glowing Sigils, Metallic, Crystalline, Machine Parts Jutting Out, etc."
+   ],
+   [
+    "76–85",
+    "**Sickening Secretion:** The creature is constantly oozing some sort of dangerous substance.<br>**Effect:** The Daemon gains +3 to damage with its natural weapons, and anyone who damages the Daemon must make an Ordinary (+10) Agility Test or be hit by the secretion and suffer 1d10+5 E damage (with the Fire or Toxic qualities as appropriate).<br>**Examples:** Caustic Blood, Poison, Acid, Virulent Pus, etc."
+   ],
+   [
+    "86–91",
+    "**Terrifying Tentacles:** The Daemon has grotesque, quivering tentacles.<br>**Effect:** The Daemon gains the Multiple Arms trait and a +10 bonus on Climb Tests and Grapple attacks.<br>**Examples:** Spiny Tendrils, Barbed Horrors, Cephalopodic Suckers, etc."
+   ],
+   [
+    "92–96",
+    "**Warped Physiology:** Take one Manifestation and switch its location with another, or put something somewhere it normally doesn’t belong.<br>**Effect:** Increase the Daemon’s Toughness by +5 to reflect its nonstandard composition.<br>**Examples:** Claws Sprouting From Elbows, Eyes on Hands, etc."
+   ],
+   [
+    "97–00",
+    "**Guah?:** The creature has some truly bizarre traits. Its existence in reality defies the laws of physics and to merely look upon it causes the viewer to glimpse raw madness.<br>**Effect:** The first time an Acolyte looks at the daemon he must fail a Challenging (+0) Intelligence Test or gain 2d10 Insanity Points. Thereafter the daemons visage is comprehendible, but only as a visual metaphor.<br>**Examples:** Free Floating Limbs, Can Only Be Seen In Mirrors, Numerous Wormlike Creatures of Various Sizes Wriggle and Writhe Through the Daemon’s Body While Screeching a Haunting Hymn to the Dark Gods Like Some Sort of Blasphemous Choir, A Small Version of the Daemon Grows Out of the Daemon’s Head (with a Smaller Version of the Smaller Daemon Growing Out of that Daemon’s Head), etc."
+   ]
+  ]
+ },
+ "daemon-6": {
+  "title": "Table 4–6: Optional Weakness",
+  "book": "dh1-daemon-hunter",
+  "page": 89,
+  "head": [
+   "Roll",
+   "Manifestation"
+  ],
+  "rows": [
+   [
+    "1–16",
+    "**Spoor:** The Daemon has an easy trail to follow (of flowing blood, brackish water, foul-smelling slime, bodies, etc.)."
+   ],
+   [
+    "17–29",
+    "**Ban:** There is something the Daemon cannot do (cross running water, enjoy a song, refrain from trying to murder everything it sees). If somehow forced or tricked into performing this action the daemon will discorporate immediately."
+   ],
+   [
+    "30–42",
+    "**Bane:** There is a substance or object that the daemon cannot abide. If the daemon is struck with its bane (or sometimes even touched by it) it will treat the strike as Sanctified."
+   ],
+   [
+    "43–55",
+    "**Weak Entry:** The daemon has only partially manifested into reality, having left a key piece of itself in the Warp. Reduce all of the Daemon’s Characteristics by 20."
+   ],
+   [
+    "56–68",
+    "**Turned By Faith:** Invocations made in the name of the God-Emperor have the power to repel this daemon. Anyone invoking the name of the God-Emperor (forcefully and as a Half action) to drive the daemon back may make an Opposed Willpower Test with the daemon. If successful the daemon cannot attack the character for 1d5 turns, and it must recoil at least five metres from the character as early as possible (and remain at that distance until able to attack again). Add +20 to the Opposed Willpower Test if the character is brandishing an appropriate charm."
+   ],
+   [
+    "69–82",
+    "**Inscribed:** The daemon’s true name is somehow written on its body, either in some sort of script or in a series of patterns that would likely take a Hard (–20) Logic Test to puzzle out."
+   ],
+   [
+    "83–94",
+    "**Artefact-Bound:** The daemon is tied to some sort of physical object. The holder of the object gains power over the daemon as if invoking its True Name. If the object is destroyed the daemon is cast back into the Warp. Anyone with a sufficient knowledge of the Occult (a Hard (–20) Scholastic Lore (Occult) Test) may alter the artefact so that the daemon is trapped completely within it (or they may free the daemon from the object entirely)."
+   ],
+   [
+    "95–00",
+    "**Apocalyptic Harvester:** The daemon must reap an exponential number of souls every day (or week, or month, or astral convergence, etc.) or it will weaken and disappear. Every time it successfully devours the requisite number of souls, though, the daemon grows exponentially more powerful."
+   ]
+  ]
+ },
+ "daemon-3": {
+  "title": "Table 4–3: Ruinous Allegiance",
+  "book": "dh1-daemon-hunter",
+  "page": 86,
+  "head": [
+   "Roll",
+   "Ruinous Power"
+  ],
+  "rows": [
+   [
+    "1–20",
+    "**Slaanesh:** This wicked creature is bound to the Prince of Pleasure and Pain and has inherited a part of Slaanesh’s preternatural grace. The bonuses that a Daemon of Slaanesh receives are explained further on page 90."
+   ],
+   [
+    "21–40",
+    "**Nurgle:** This daemon is an underling of the Plague Lord and has been gifted with Nurgle’s resilience. The powers gained by a Daemon of Nurgle can be found on page 92."
+   ],
+   [
+    "41–60",
+    "**Khorne:** This daemon is servant to the Slaughterer and lives for the thrill of hand-to-hand combat. A further explanation of the bonuses that a Daemon of Khorne receives can be found on page 94."
+   ],
+   [
+    "61–80",
+    "**Tzeentch:** The daemon is a devotee of the Architect of Fate. The myriad gifts received by a Daemon of Tzeentch can be found on page 96."
+   ],
+   [
+    "81–100",
+    "**Unaligned:** The daemon is not aligned with any Chaos God in particular. It gains the traits and abilities common to all daemons, but does not receive any additional traits. Reroll this result if determining the allegiance of a Herald or Greater Daemon."
+   ]
+  ]
+ },
+ "daemon-1": {
+  "title": "Table 4–1: Daemon Types",
+  "book": "dh1-daemon-hunter",
+  "page": 85,
+  "head": [
+   "Ruinous Power",
+   "Lesser Daemon",
+   "Greater Daemon"
+  ],
+  "rows": [
+   [
+    "Slaanesh",
+    "Daemonette",
+    "Keeper of Secrets"
+   ],
+   [
+    "Nurgle",
+    "Plaguebearer",
+    "Great Unclean One"
+   ],
+   [
+    "Khorne",
+    "Bloodletter",
+    "Bloodthirster"
+   ],
+   [
+    "Tzeentch",
+    "Horror",
+    "Lord of Change"
+   ],
+   [
+    "Unaligned",
+    "Fury",
+    "—"
+   ]
+  ]
+ },
+ "daemon-2": {
+  "title": "Table 4–2: Daemonic Characteristics",
+  "book": "dh1-daemon-hunter",
+  "page": 86,
+  "head": [
+   "Characteristic",
+   "Lesser",
+   "Herald",
+   "Greater"
+  ],
+  "rows": [
+   [
+    "Weapon Skill (WS)",
+    "35+2d10",
+    "40+2d10",
+    "50+2d10"
+   ],
+   [
+    "Ballistic Skill (BS)",
+    "15+2d10",
+    "15+2d10",
+    "50+2d10"
+   ],
+   [
+    "Strength (S)",
+    "30+2d10",
+    "30+2d10",
+    "60+2d10"
+   ],
+   [
+    "Toughness (T)",
+    "40+2d10",
+    "40+2d10",
+    "60+2d10"
+   ],
+   [
+    "Agility (Ag)",
+    "20+2d10",
+    "30+2d10",
+    "40+2d10"
+   ],
+   [
+    "Intelligence (Int)",
+    "20+2d10",
+    "35+2d10",
+    "60+2d10"
+   ],
+   [
+    "Perception (Per)",
+    "25+2d10",
+    "35+2d10",
+    "60+2d10"
+   ],
+   [
+    "Willpower (WP)",
+    "20+2d10",
+    "30+2d10",
+    "60+2d10"
+   ],
+   [
+    "Fellowship (Fel)",
+    "2d10",
+    "10+2d10",
+    "30+2d10"
+   ],
+   [
+    "Wounds",
+    "10+1d10",
+    "20+1d10",
+    "120+10d10"
+   ]
+  ]
+ },
+ "daemon-7": {
+  "title": "Table 4–7: Patron Gifts",
+  "book": "dh1-daemon-hunter",
+  "page": 90,
+  "head": [
+   "Daemon Type",
+   "Lesser Gifts",
+   "Herald Gifts",
+   "Greater Gifts"
+  ],
+  "rows": [
+   [
+    "Lesser Daemon",
+    "1",
+    "—",
+    "—"
+   ],
+   [
+    "Herald Daemon",
+    "2",
+    "1",
+    "—"
+   ],
+   [
+    "Greater Daemon",
+    "3",
+    "—",
+    "1"
+   ]
+  ]
+ },
+ "xenos-1": {
+  "title": "Table 2–1: Xenos Characteristics",
+  "book": "dh1-game-master-s-kit",
+  "page": 24,
+  "head": [
+   "Characteristics",
+   "Xenos Race",
+   "Indigen"
+  ],
+  "rows": [
+   [
+    "Weapon Skill (WS)",
+    "15+2d10",
+    "20+2d10"
+   ],
+   [
+    "Ballistic Skill (BS)",
+    "15+2d10",
+    "—"
+   ],
+   [
+    "Strength (S)",
+    "15+2d10",
+    "20+2d10"
+   ],
+   [
+    "Toughness (T)",
+    "15+2d10",
+    "20+2d10"
+   ],
+   [
+    "Agility (Ag)",
+    "15+2d10",
+    "20+2d10"
+   ],
+   [
+    "Intelligence (Int)",
+    "20+2d10",
+    "0+2d10"
+   ],
+   [
+    "Perception (Per)",
+    "20+2d10",
+    "25+2d10"
+   ],
+   [
+    "Willpower (WP)",
+    "20+2d10",
+    "10+2d10"
+   ],
+   [
+    "Fellowship (Fel)",
+    "15+2d10",
+    "—"
+   ],
+   [
+    "Wounds (W)",
+    "5+1d10",
+    "7+1d10"
+   ]
+  ]
+ },
+ "xenos-2": {
+  "title": "Table 2–2: Physical Form",
+  "book": "dh1-game-master-s-kit",
+  "page": 25,
+  "head": [
+   "Roll",
+   "Type"
+  ],
+  "rows": [
+   [
+    "1–25",
+    "Bipedal"
+   ],
+   [
+    "26–65",
+    "Animalistic"
+   ],
+   [
+    "66–75",
+    "Crawler"
+   ],
+   [
+    "76–95",
+    "Avian"
+   ],
+   [
+    "96–00",
+    "Amorphous"
+   ]
+  ]
+ },
+ "xenos-3": {
+  "title": "Table 2–3: Size",
+  "book": "dh1-game-master-s-kit",
+  "page": 25,
+  "head": [
+   "Size",
+   "Example",
+   "Effects"
+  ],
+  "rows": [
+   [
+    "Miniscule",
+    "Tox Scarab",
+    "Gain Miniscule trait, –30 WS, 1 Wound only, 1/4 S, –10 T."
+   ],
+   [
+    "Puny",
+    "Rat, Servo-Skull",
+    "Gain Puny trait, –20 WS, –6 Wounds, 1/2 S."
+   ],
+   [
+    "Weedy",
+    "Child, Ash Slug",
+    "Gain Scrawny trait, –10 WS, –3 Wounds, –5 S."
+   ],
+   [
+    "Average",
+    "Human, Eldar",
+    "—"
+   ],
+   [
+    "Hulking",
+    "Grox, Ogyrn",
+    "Gain Hulking trait, +10 WS, +1d10 Wounds, +10 S, +10 T."
+   ],
+   [
+    "Enormous",
+    "Silt Spider, Carnosuar",
+    "Gain Enormous trait, Fear 1d5–2 (min. 1), +20 WS, +2d10 Wounds, 15 S, +15 T, 50% chance for Unnatural Strength, 0% chance for Unnatural Toughness."
+   ],
+   [
+    "Massive",
+    "Scar Wyrm, Crotalyd",
+    "Gain Massive trait, Fear 1d5, +30 WS, +4d10 Wounds, +20 S, +20 T, 80% chance for Unnatural Strength, 80% chance for Unnatural Toughness."
+   ]
+  ],
+  "note": "As printed: Enormous has “15 S” without a sign, and a 0% chance for Unnatural Toughness."
+ },
+ "xenos-4": {
+  "title": "Table 2–4: Xeno Classification",
+  "book": "dh1-game-master-s-kit",
+  "page": 25,
+  "head": [
+   "Roll",
+   "Xeno Race",
+   "Indigen"
+  ],
+  "rows": [
+   [
+    "1–20",
+    "Atavistic",
+    "Herd Creature"
+   ],
+   [
+    "21–30",
+    "Covert",
+    "Darkling"
+   ],
+   [
+    "31–60",
+    "Warlike",
+    "Predatory"
+   ],
+   [
+    "61–70",
+    "Exotic",
+    "Carrion Eater"
+   ],
+   [
+    "71–80",
+    "Feral",
+    "Arboreal"
+   ],
+   [
+    "81–90",
+    "Avaricious",
+    "Apex"
+   ],
+   [
+    "91–95",
+    "Mechanistic",
+    "Warped"
+   ],
+   [
+    "96–97",
+    "Psyker",
+    "Silicate"
+   ],
+   [
+    "98–00",
+    "Transient Being",
+    "Gestalt"
+   ]
+  ]
+ },
+ "xenos-5": {
+  "title": "Table 2–5: Distinctive Features",
+  "book": "dh1-game-master-s-kit",
+  "page": 29,
+  "head": [
+   "Roll",
+   "Feature",
+   "Effects"
+  ],
+  "rows": [
+   [
+    "01–10",
+    "Heightened Senses",
+    "Gain the Heightened Senses talent for one of the five senses."
+   ],
+   [
+    "11–20",
+    "Natural Armour",
+    "Gain the Natural Armour (1d5) trait or increase Natural Armour by 2."
+   ],
+   [
+    "21–30",
+    "Natural Weapons",
+    "Gain the Natural Weapons (claws, teeth, horns, 1d10+SB I or R) trait. If the creature already has this Talent, remove its Primitive quality."
+   ],
+   [
+    "31–35",
+    "Strong",
+    "Increase Strength by 1d10."
+   ],
+   [
+    "36–40",
+    "Tough",
+    "Increase Toughness by 1d10."
+   ],
+   [
+    "41–45",
+    "Fast",
+    "Increase Agility by 1d10."
+   ],
+   [
+    "46–50",
+    "Durable",
+    "Gain 1d10 Wounds."
+   ],
+   [
+    "51–55",
+    "Night Adaptation",
+    "Gain the Dark Sight trait."
+   ],
+   [
+    "56–60",
+    "Disturbing",
+    "Gain Fear 1 or increase Fear by 1."
+   ],
+   [
+    "61–62",
+    "Nimble",
+    "Gain the Dodge skill and the Catfall talent."
+   ],
+   [
+    "63–64",
+    "Bio-Shock",
+    "Special attack deals 1d10+SB–1 E Damage."
+   ],
+   [
+    "65–66",
+    "Flexible",
+    "Gain +10 to Grappling and Climb."
+   ],
+   [
+    "67–70",
+    "Venomous",
+    "Gain the Toxic trait."
+   ],
+   [
+    "71–74",
+    "Extra Limbs",
+    "Gain an extra manipulative limb (arm, prehensile tail, tendril), the Ambidextrous and Swift Attack talents, and +20 to Climb tests."
+   ],
+   [
+    "75–77",
+    "Sustained Life",
+    "The creature does not need to breathe and can survive for long periods without air or in hazardous environments."
+   ],
+   [
+    "78–80",
+    "Resistant",
+    "Gain the Resistance (Poison) talent."
+   ],
+   [
+    "81–83",
+    "Fearsome",
+    "Gain Fear 2 or increase Fear by 2 (to a maximum of Fear 5)."
+   ],
+   [
+    "84–85",
+    "Regeneration",
+    "Gain the Regeneration trait."
+   ],
+   [
+    "86–87",
+    "Breath Weapon",
+    "The creature can spew acid, fire or sludge (5m; 1d10+TB I or E; S/—/—; Shots unlimited). If the creature has no BS, it gains BS 15+2d10."
+   ],
+   [
+    "88–89",
+    "Death Frenzy",
+    "The creature gains the Frenzy and Iron Jaw talents and +10 Strength when it takes Damage equal to half or more of its Wounds."
+   ],
+   [
+    "90–91",
+    "Unnaturally Agile",
+    "Gain the Unnatural Agility trait."
+   ],
+   [
+    "92–93",
+    "Unnaturally Tough",
+    "Gain the Unnatural Toughness trait."
+   ],
+   [
+    "94–95",
+    "Unnaturally Strong",
+    "Gain the Unnatural Strength trait."
+   ],
+   [
+    "96",
+    "Warp-Touched",
+    "Gain one Mutation"
+   ],
+   [
+    "97–98",
+    "Acid Blood",
+    "If the creature takes 5 or more Damage or Critical Damage, it spews any adjacent creature with corrosive blood dealing 1d10+TB E Damage ignoring Armour Points. This can be Dodged, but not Parried."
+   ],
+   [
+    "99–00",
+    "Innate Psyker",
+    "Gain a Psy Rating of 1 and one Minor Psychic Power."
+   ]
+  ]
+ },
+ "hulk-1": {
+  "title": "Table 4–1: Scale, Threat, and Mission Difficulty",
+  "book": "dw-arkoflostsouls",
+  "page": 94,
+  "head": [
+   "Primary Objective Difficulty",
+   "Scale",
+   "Threat Level"
+  ],
+  "rows": [
+   [
+    "Novice",
+    "1–5",
+    "Minima–Majoris"
+   ],
+   [
+    "Skilled",
+    "6–10",
+    "Any"
+   ],
+   [
+    "Veteran",
+    "11+",
+    "Majoris–Terminus"
+   ]
+  ]
+ },
+ "hulk-2": {
+  "title": "Table 4–2: Example Subplots",
+  "book": "dw-arkoflostsouls",
+  "page": 97,
+  "head": [
+   "Demeanour",
+   "Subplot"
+  ],
+  "rows": [
+   [
+    "Calculating",
+    "Vigilance"
+   ],
+   [
+    "Gregarious",
+    "Unity"
+   ],
+   [
+    "Hot-Blooded",
+    "Challenge"
+   ],
+   [
+    "Studious",
+    "Secrets"
+   ],
+   [
+    "Taciturn",
+    "Adamant"
+   ],
+   [
+    "Pious",
+    "Emperor’s Wrath"
+   ],
+   [
+    "Stoic",
+    "Trial"
+   ],
+   [
+    "Scornful",
+    "Emperor’s Wrath"
+   ],
+   [
+    "Ambitious",
+    "Glory"
+   ],
+   [
+    "Proud",
+    "Vengeance"
+   ]
+  ]
+ },
+ "hulk-3": {
+  "title": "Table 4–3: Calamity Types by Threat Level",
+  "book": "dw-arkoflostsouls",
+  "page": 100,
+  "head": [
+   "Roll",
+   "Minima",
+   "Minoris",
+   "Majoris",
+   "Extremis",
+   "Terminus"
+  ],
+  "rows": [
+   [
+    "01–20",
+    "Minor Obstacle",
+    "Minor Hazard",
+    "Minor Peril",
+    "Standard Obstacle",
+    "Standard Hazard"
+   ],
+   [
+    "21–40",
+    "Minor Hazard",
+    "Minor Peril",
+    "Standard Obstacle",
+    "Standard Hazard",
+    "Standard Peril"
+   ],
+   [
+    "41–60",
+    "Minor Peril",
+    "Standard Obstacle",
+    "Standard Hazard",
+    "Standard Peril",
+    "Major Obstacle"
+   ],
+   [
+    "61–80",
+    "Standard Obstacle",
+    "Standard Hazard",
+    "Standard Peril",
+    "Major Obstacle",
+    "Major Hazard"
+   ],
+   [
+    "81–100",
+    "Standard Hazard",
+    "Standard Peril",
+    "Major Obstacle",
+    "Major Hazard",
+    "Major Peril"
+   ]
+  ]
+ },
+ "hulk-4": {
+  "title": "Table 4–4: Encounter Types by Threat Level",
+  "book": "dw-arkoflostsouls",
+  "page": 101,
+  "head": [
+   "Roll",
+   "Minima",
+   "Minoris",
+   "Majoris",
+   "Extremis",
+   "Terminus"
+  ],
+  "rows": [
+   [
+    "01–20",
+    "Minor Nest",
+    "Minor Clash",
+    "Minor Ambush",
+    "Standard Nest",
+    "Standard Clash"
+   ],
+   [
+    "21–40",
+    "Minor Clash",
+    "Minor Ambush",
+    "Standard Nest",
+    "Standard Clash",
+    "Standard Ambush"
+   ],
+   [
+    "41–60",
+    "Minor Ambush",
+    "Standard Nest",
+    "Standard Clash",
+    "Standard Ambush",
+    "Major Nest"
+   ],
+   [
+    "61–80",
+    "Standard Nest",
+    "Standard Clash",
+    "Standard Ambush",
+    "Major Nest",
+    "Major Clash"
+   ],
+   [
+    "81–100",
+    "Standard Clash",
+    "Standard Ambush",
+    "Major Nest",
+    "Major Clash",
+    "Major Ambush"
+   ]
+  ]
+ },
+ "hulk-5": {
+  "title": "Table 4–5: Offensive Advantage",
+  "book": "dw-arkoflostsouls",
+  "page": 102,
+  "head": [
+   "Roll",
+   "Advantage"
+  ],
+  "rows": [
+   [
+    "01–20",
+    "**Surprise Attack:** All defenders are considered to be Surprised for the first Round of combat."
+   ],
+   [
+    "21–40",
+    "**Shock and Awe:** All the attackers’ ranged attacks during the first Round of combat force enemies to make Pinning Tests."
+   ],
+   [
+    "41–60",
+    "**Coordinated Assault:** If the attacking force is the Kill-team, they gain +1 Cohesion at the start of the combat. If the attacking force is comprised of NPCs, then they gain a +20 bonus to all attack rolls for a single Round during the combat."
+   ],
+   [
+    "61–80",
+    "**Split-second Edge:** The attackers roll twice for Initiative and choose the higher result."
+   ],
+   [
+    "81–100",
+    "**Preparation:** Each attacker receives an additional Reaction during the first Round."
+   ]
+  ]
+ },
+ "hulk-6": {
+  "title": "Table 4–6: Enemy Types",
+  "book": "dw-arkoflostsouls",
+  "page": 103,
+  "head": [
+   "Roll",
+   "Enemy Type"
+  ],
+  "rows": [
+   [
+    "01–25",
+    "Lost Souls"
+   ],
+   [
+    "26–50",
+    "Orks"
+   ],
+   [
+    "51–60",
+    "Tau"
+   ],
+   [
+    "61–70",
+    "Eldar"
+   ],
+   [
+    "71–90",
+    "Chaos Space Marines, Cultists, and Renegades"
+   ],
+   [
+    "91–110",
+    "Tyranids"
+   ],
+   [
+    "111–120",
+    "Chaos Daemons"
+   ],
+   [
+    "121–130",
+    "Psychneuein"
+   ],
+   [
+    "131+",
+    "Enslavers"
+   ]
+  ]
+ },
+ "hulk-7": {
+  "title": "Table 4–7: Enemy Type Modifiers",
+  "book": "dw-arkoflostsouls",
+  "page": 104,
+  "head": [
+   "Circumstance",
+   "Modifier"
+  ],
+  "rows": [
+   [
+    "Threat Level Minima",
+    "Roll twice and choose the lowest result"
+   ],
+   [
+    "Threat Level Minoris",
+    "No Modifier"
+   ],
+   [
+    "Threat Level Majoris",
+    "+20 on all rolls"
+   ],
+   [
+    "Threat Level Extremis",
+    "+20 on all rolls; Roll twice and choose the highest result"
+   ],
+   [
+    "Threat Level Terminus",
+    "+40 on all rolls"
+   ],
+   [
+    "Scale 5 or less",
+    "+10 on all rolls"
+   ],
+   [
+    "Scale 11 or greater",
+    "–10 on all rolls"
+   ],
+   [
+    "Hull Type is Xenos Vessel: Ork",
+    "Any roll of a double (11, 22, 33, etc.) results in an enemy type of Orks, regardless of modifiers"
+   ],
+   [
+    "Hull Type is Xenos Vessel: Eldar",
+    "Any roll of a double (11, 22, 33, etc.) results in an enemy type of Eldar, regardless of modifiers"
+   ],
+   [
+    "Hull Type is Tainted Construction or Warp-Spawned Artifice",
+    "+20 on all rolls"
+   ]
+  ]
+ },
+ "hulk-8": {
+  "title": "Table 4–8: Common Hull Types",
+  "book": "dw-arkoflostsouls",
+  "page": 105,
+  "head": [
+   "Roll",
+   "Hull Type"
+  ],
+  "rows": [
+   [
+    "01–40",
+    "Transport"
+   ],
+   [
+    "41–55",
+    "Raider"
+   ],
+   [
+    "56–70",
+    "Frigate"
+   ],
+   [
+    "71–80",
+    "Capital Ship"
+   ],
+   [
+    "81–86",
+    "Xenos Vessel (Ork)"
+   ],
+   [
+    "87–92",
+    "Xenos Vessel (Eldar)"
+   ],
+   [
+    "93–97",
+    "Tainted Construction"
+   ],
+   [
+    "98–99",
+    "Warp-Spawned Artifice"
+   ],
+   [
+    "100",
+    "Provenance Unknown"
+   ]
+  ],
+  "note": "The table says “Raider”; the description below is headed “Destroyer”, as printed."
+ },
+ "hulk-9": {
+  "title": "Table 4–9: Architecture & Technology",
+  "book": "dw-arkoflostsouls",
+  "page": 108,
+  "head": [
+   "Roll",
+   "Architecture & Technology Elements"
+  ],
+  "rows": [
+   [
+    "01–06",
+    "Auto-Bulkheads"
+   ],
+   [
+    "07–12",
+    "Fuel Silo"
+   ],
+   [
+    "13–24",
+    "Ventilation Ducts"
+   ],
+   [
+    "25–30",
+    "Voidlock"
+   ],
+   [
+    "31–36",
+    "Chapel"
+   ],
+   [
+    "37–42",
+    "Launch Bay"
+   ],
+   [
+    "43–48",
+    "Teleportarium"
+   ],
+   [
+    "49–54",
+    "Catacombs"
+   ],
+   [
+    "55–60",
+    "Cogitator Bank"
+   ],
+   [
+    "61–66",
+    "Munitions Vault"
+   ],
+   [
+    "67–72",
+    "Medicae Facilities"
+   ],
+   [
+    "73–78",
+    "Labyrinth of Wreckage"
+   ],
+   [
+    "79–84",
+    "Maintenance Shaft"
+   ],
+   [
+    "85–90",
+    "Effluent Sump"
+   ],
+   [
+    "91–100",
+    "Generatorium"
+   ]
+  ]
+ },
+ "hulk-10": {
+  "title": "Table 4–10: Environment",
+  "book": "dw-arkoflostsouls",
+  "page": 111,
+  "head": [
+   "Roll",
+   "Environmental Conditions"
+  ],
+  "rows": [
+   [
+    "01–02",
+    "Extremely Radioactive"
+   ],
+   [
+    "03–04",
+    "Extremely Toxic"
+   ],
+   [
+    "05–06",
+    "Extremely Corrosive"
+   ],
+   [
+    "07–09",
+    "Highly Radioactive"
+   ],
+   [
+    "10–12",
+    "Highly Toxic"
+   ],
+   [
+    "13–15",
+    "Highly Corrosive"
+   ],
+   [
+    "16–30",
+    "Malfunctioning Gravity Plates"
+   ],
+   [
+    "31–35",
+    "Mildly Radioactive"
+   ],
+   [
+    "36–40",
+    "Mildly Toxic"
+   ],
+   [
+    "41–45",
+    "Mildly Corrosive"
+   ],
+   [
+    "46–50",
+    "Flooded (Chemical)"
+   ],
+   [
+    "51–60",
+    "Hard Vacuum"
+   ],
+   [
+    "61–65",
+    "Flooded (Water)"
+   ],
+   [
+    "66–95",
+    "Non-Supportive Atmosphere"
+   ],
+   [
+    "96–100",
+    "Supportive Atmosphere"
+   ]
+  ]
+ },
+ "hulk-11": {
+  "title": "Table 4–11: Warp Effects",
+  "book": "dw-arkoflostsouls",
+  "page": 113,
+  "head": [
+   "Roll",
+   "Warp Effects"
+  ],
+  "rows": [
+   [
+    "01–08",
+    "Reality Erosion"
+   ],
+   [
+    "09–16",
+    "Aura of Madness"
+   ],
+   [
+    "17–24",
+    "Daemonboon"
+   ],
+   [
+    "25–32",
+    "Temporal Flux"
+   ],
+   [
+    "33–40",
+    "Impossible Perceptions"
+   ],
+   [
+    "41–48",
+    "Visitation"
+   ],
+   [
+    "49–56",
+    "Whispers in the Dark"
+   ],
+   [
+    "57–64",
+    "Warp Echo"
+   ],
+   [
+    "65–72",
+    "Psychic Discharge"
+   ],
+   [
+    "73–80",
+    "Spatial Disturbance"
+   ],
+   [
+    "81–88",
+    "Unbidden Vitae"
+   ],
+   [
+    "89–100",
+    "Disquieting Calm"
+   ]
+  ]
+ },
+ "hulk-12": {
+  "title": "Table 4–12: Discoveries",
+  "book": "dw-arkoflostsouls",
+  "page": 115,
+  "head": [
+   "Roll",
+   "Discoveries"
+  ],
+  "rows": [
+   [
+    "01–15",
+    "Munitions Cache"
+   ],
+   [
+    "16–25",
+    "Roving Servitor"
+   ],
+   [
+    "26–40",
+    "Remains of the Past"
+   ],
+   [
+    "41–55",
+    "Starship’s Archives"
+   ],
+   [
+    "56–65",
+    "Fragment of Archeotech"
+   ],
+   [
+    "66–75",
+    "Lost Geneseed"
+   ],
+   [
+    "76–90",
+    "Ancient Lore"
+   ],
+   [
+    "91–99",
+    "Forgotten Relic"
+   ],
+   [
+    "100",
+    "Suspected STC Fragment"
+   ]
+  ]
+ },
+ "remnants-2": {
+  "title": "Table 3–2: Remnant Type",
+  "book": "dh2-enemies-without",
+  "page": 137,
+  "head": [
+   "1d5 Roll",
+   "Result"
+  ],
+  "rows": [
+   [
+    "1",
+    "The remnant is a long-abandoned xenos ruin, voidcraft, or settlement. Roll on Table 3–3: Ancient Ruins (see page 136)."
+   ],
+   [
+    "2",
+    "Such remnants are archaeotech items of unknown origin and deadly power. Roll on Table 3–4: Alien Artefacts (see page 137)."
+   ],
+   [
+    "3",
+    "Fossils, corpses, spores, and alien mutation are examples of this remnant type. Roll on Table 3–5: Xenobiology (see page 138)."
+   ],
+   [
+    "4",
+    "These remnants represent alien information, myths, and lore that are best left unknown. Roll on Table 3–6: Forbidden Knowledge (see page 139)."
+   ],
+   [
+    "5",
+    "**Terror from the Past:** Pick one of the tables, or roll twice and combine aspects of both remnants into a new one."
+   ]
+  ]
+ },
+ "remnants-3": {
+  "title": "Table 3–3: Ancient Ruins",
+  "book": "dh2-enemies-without",
+  "page": 138,
+  "head": [
+   "1d5 Roll",
+   "Result"
+  ],
+  "rows": [
+   [
+    "1",
+    "**The Executioner’s Heart:** An underground facility of Eldar design, the Executioner’s Heart is unlike anything previously found in the sector. The wraithbone halls extend beneath the surface like vast tree roots, providing conduits for extraordinary amounts of energy. The entire complex seems to focus this energy downwards into the planet’s core, projecting a holo-field into some cavernous hollow far beneath the surface.<br>**Plot Seed:** The agri-world Thalamon in the Stygies Cluster has long been known to the Inquisition as a former Eldar maiden world, though this knowledge is kept from the populace. When a chance excavation unearths a functioning Eldar webway gate, the Acolytes are ordered to investigate. The subterranean facility is projecting a holo-field over a mile beneath the planet’s surface, where it appears to be keeping something imprisoned. Investigating or tampering with the Executioner’s Heart not only leads to a conflict of interest with the nearby Adeptus Mechanicus enclave, but also draws unwanted attention from the sinister Eldar known as Harlequins."
+   ],
+   [
+    "2",
+    "**The Anathema Wreck:** The millennia-old wreckage of a pre-Imperium voidcraft has been discovered in the heart of a steaming jungle. Whether the craft is human or alien—or a Warp-tainted melding of both—is uncertain, but it can be ignored no longer.<br>**Plot Seed:** The jungles of the lush world are filled with alien beasts, including large, ape-like creatures that appear perfectly peaceful. When a group of these apes is seen acting peculiarly—almost intelligently—security forces discover that the apes seem to revere some sort of ancient ruin in the depths of a thousand-mile-wide jungle. This ruin is actually a crashed spacecraft, long avoided by the superstitious citizens. Some postulate that the craft is perhaps the origin of the apes—once-civilised aliens now devolved from their old form, and yet still protecting technology that they no longer know how to use. The Ordo Xenos has heard such whispers, and is determined to quell the rumours."
+   ],
+   [
+    "3",
+    "**The Bone Labyrinth:** A vast structure stretches unfathomably into the bowels of a planet, the walls of its subterranean chambers made of a material unknown even to the Cult Mechanicus agents who have examined it. The very ground thrums with power from an unidentifiable source.<br>**Plot Seed:** An Explorator group entering the deeps caverns below the shrine world of Thaur has met with calamity. First, they were assailed by a horde of tiny, spider-like automata, made of the same strange material as the structure they defended. Then, more horrifying still, they were attacked by shambling corpse-golems, made from the remains of the blessed martyrs and saints of Thaur, animated by blasphemous eldritch energy. The Adeptus Mechanicus and the Eulogus Askelline bicker over what should be done about this new blasphemy, and who should do it. It can surely be no coincidence that a shadowed cult, believed to worship dark gods and alien avatars, has stepped into the light preaching of the end of humanity on the bone-world."
+   ],
+   [
+    "4",
+    "**The Argent Hulk:** A massive, cylindrical silver vessel drifts dead and silent through the Cyclopia Sub-Sector. The technology used in its construction defies the understanding of even the Adeptus Mechanicus.<br>**Plot Seed:** The haphazard trajectory of this drifting hulk is picked up by the sensors of Port Aquila, and an Imperial Navy expeditionary squadron is sent to investigate. Though the silver ship appears untouched, its innards have been twisted and changed by its time in the Warp, and as well as ancient xenos treasures, it almost certainly contains dangers, too. When it is boarded by agents of the Imperium, they discover that whichever ancient race built this vessel has long since died out—but what killed them is still aboard and hungry."
+   ],
+   [
+    "5",
+    "**The Sunken Bastion:** A labyrinthine, fortified structure of black rock, sited deep beneath a world’s largest ocean, the sunken bastion has proved almost impenetrable until now. The Adeptus Mechanicus within Askellon believes it to be an ancient fortress of a long-dead race, and that limitless treasures lie within.<br>**Plot Seed:** A penitent-labour crew dug up and accidentally activated a strange device resembling a shard of obsidian, triggering massive earthquakes and strange phenomena across the planet Aventine. When the Acolytes try to examine the artefact, it throbs with dark energy, and a black city of strange design rises from the ocean, forming a blasphemous island of alien secrets. Its massive walls are protected by automated xenos weaponry, and its halls are full of traps and strange, wraith-like shadows of a bygone era. Smugglers, pirates, and fortune-seekers take skiffs out to the strange island, while the Magi Xenobiologis try to hold back the tide and claim the discovery for their own."
+   ]
+  ]
+ },
+ "remnants-4": {
+  "title": "Table 3–4: Alien Artefacts",
+  "book": "dh2-enemies-without",
+  "page": 139,
+  "head": [
+   "1d5 Roll",
+   "Result"
+  ],
+  "rows": [
+   [
+    "1",
+    "**The Tetrodragoman:** A small piece of bio-engineered xenos tech, this insect-like device could easily be mistaken for an ornate vox-link. However, this semi-sentient device instead latches its tiny limbs to the user’s flesh, and feeds its antennae into his ear, patching directly into his neural cortex. With the tetrodragoman in position, the user has the uncanny ability to understand—and be understood by—virtually any xenos race and even, it is whispered, the sentient denizens of the Warp.<br>**Plot Seed:** A Rogue Trader has recently come into possession of a tetrodragoman, and is using it to facilitate unbridled success in his dealings with lesser xenos races around the Askellian Low Worlds and beyond. Rumours persist that he is treating with the enemies of the Imperium. With no barrier between himself and the unknowable minds of the alien, the he is almost certainly open to corruption, both from enemies within and without. Some Inquisitors might seek the item out to better communicate with xenos races, while others might seek its destruction for the same reason."
+   ],
+   [
+    "2",
+    "**The Argonite Cache:** A collection of thirteen strange weapons of alien design, these look like little more than simple grey rods. However, when used correctly they unleash a powerful sonic blast capable of shaking fortifications to their foundations. Worse, when the weapons are used in close proximity to each other, their power is increased exponentially.<br>**Plot Seed:** A Rogue Trader has arrived on Desoleum, engaged in a major deal to sell exotic weapons to the Consortium. The Acolytes have been tracking this cache of alien weaponry for some time, as they have been linked to several heretical crimes across the Cyclopia Sub-Sector. The Rogue Trader maintains he has a legal right to sell the shipment, and some members of the Consortium seem willing to defy the Inquisition in order to obtain them."
+   ],
+   [
+    "3",
+    "**The Hellgrammatic Ward:** Resembling a fist-sized lump of coal embedded within a rune-etched golden ring, this potent alien talisman is capable of unleashing a city-sized field of aetheric fire, which nullifies Warp-routes and sears the minds of psykers who try to penetrate it.<br>**Plot Seed:** Long-held in the collection of a chancellor of Vesuna Regis, it is said that the ward was once used during a psyker uprising centuries ago, but has lain dormant since that fateful day. Scholars have visited the chancellor in secret over the years, trying to crack the forgotten code to unlock the power of the ward, and finally one such logister has succeeded. Word spread quickly that the ward, the so-called Hammer of Witches, was active once more. Now, the chancellor has been assassinated, and someone has stolen the ward."
+   ],
+   [
+    "4",
+    "**The Sabre Sanctus:** Once wielded by Zephrael Grym, an honoured hero of Askellon's ancient past, the Sabre Sanctus is now little more than a broken shard atop an ornate hilt. It is said that, during the sector’s founding, the sabre was broken in a duel against a Daemon Prince Zi’zananar’rh. The tale relates that the gleaming blade crackled with the power of the Emperor himself, dispatching the foul Daemon back to the Warp before shattering with the effort.<br>**Plot Seed:** A blessed relic-blade, long broken, hums with power as its blade regrows organically from its hilt. Unbeknownst to all but the most learned of the Ordo Xenos, the Sabre Sanctus is not a human-forged weapon at all, but a C’tan phase blade of unknown provenance, gifted to Zephrael Grym in a time before such things were forbidden. The blade has lain dormant for centuries, and it does not bode well that it has activated now."
+   ],
+   [
+    "5",
+    "**The Adseculae Secretion:** Some aliens have managed to preserve the essence of their race long after they have physically died out. One such race, whose name has long been forgotten, lives on in a form of psychically attuned primordial ooze, contained within strange crystalline pendants. The Ordo Xenos theorise that these devices are similar in nature to Eldar spirit stones. The ooze displays a parasitic tendency once exposed, however, and slowly transforms lesser life-forms into whatever blasphemous form it once took.<br>**Plot Seed:** In Desoleum’s Hive Suzzum, a noted smuggler’s henchman has gone berserk, killing dozens of people in a murderous spree and escaping off-world. The smuggler had come across an artefact of unknown design and used it on someone else to determine its true power (and value), with disastrous consequences. The artefact attached itself to the man, boosting his speed and strength, and gifting him psychic powers at a cost to his sanity. The man is being guided by a malign alien force, and must be apprehended before he can transform others in this way."
+   ]
+  ]
+ },
+ "remnants-5": {
+  "title": "Table 3–5: Xenobiology",
+  "book": "dh2-enemies-without",
+  "page": 140,
+  "head": [
+   "1d5 Roll",
+   "Result"
+  ],
+  "rows": [
+   [
+    "1",
+    "**Euclidean Arachnids:** Beneath the surface of a moon lies a dormant menace—a species of metalloid-skinned arachnids that once “terraformed” the surface for some unknown master. The by-product of their industry is vast forests of polished black crystal formations, which themselves are much sought after by the Adeptus Mechanicus.<br>**Plot Seed:** Though the world of Gamma Euclid 13 has long been thought too dangerous to fully explore, its fourth moon, Euclides Epsilon, has provided a stable base for Adeptus Mechanicus expeditions. The excavators have recently discovered a vast forest of smooth, black crystal formations, pulsing with electromagnetic radiation, and containing crystalline compounds of pure dark matter. The mining operation began in earnest, only to be halted by an attack from the depths of the moon. Beneath the dark forests, something has woken up."
+   ],
+   [
+    "2",
+    "**Hairethic Spore:** Some sentient lifeforms do not rely on technology or even regular biology to enact their will. Aliens such as the ancient Ak’Haireth, a gestalt collection of fungal spores, proved deadly opponents for the human settlers of Askellian space many millennia ago. Similar lifeforms still exist out there in the cold void of space, lying dormant in forgotten catacombs, or drifting silently aboard otherwise empty space hulks.<br>**Plot Seed:** What looks like an ancient spacecraft has been found buried in a glacier in Vanth’s polar wastes. An Explorator team searched the wreckage, discovering a host of strange alien technology, but no sign of its creators. Unfortunately, they also released an intelligent alien spore into the air, which has now begun to alter the biological make-up of all it contacts, slowly feeding off their bodies and spreading like wildfire. The spore seems able to control the will of its hosts whilst devouring them from the inside—it is hard to tell friend from foe, but the spore must not be allowed to reach the wider populace."
+   ],
+   [
+    "3",
+    "**Oathdust:** This glowing green powder is made from the ground remains of an ancient, Chaos-worshipping, alien race. It has proven to be a mind-altering drug capable of gifting limited psychic prowess to normal humans, and sending psykers on a dangerous journey into the domain of the Prince of Pleasure.<br>**Plot Seed:** An illicit new drug has taken Hive Desoleum by storm, and the Apex-dwellers have become enamoured with it. As a result, an insidious cult of decadence and hedonism has been ushered in amidst Desoleum’s hierarchy. However, when the Acolytes track down the drug factory, they discover that it is manufactured from the unearthed bones of long-dead aliens, unearthed out in the Desoleum wastelands surrounding the hives."
+   ],
+   [
+    "4",
+    "**The Laran Simulacra:** Across the Askellon Sector, parents frighten unruly children with tales of doppelgangers, who can take the form of a trusted mentor or best friend, and yet who steal children away in the night. Such instilled paranoia in the young is often a useful survival mechanism on frontier and hive worlds alike.<br>**Plot Seed:** The Acolytes learn of a crumbling tomb unearthed on an Askellian world, containing evidence of an alien race. When they reach the planet, they are thrown into a wild tale of ancient curses, discovering that several of the xeno-archaeologists who uncovered the tomb have died in grisly circumstances. Upon investigating the tomb themselves, they work out that the ancient aliens were shapeshifters, and possibly never left the planet."
+   ],
+   [
+    "5",
+    "**The Church of Dracolith:** The Dracolith are an alien species that few know much about, and yet they crossed swords with Askellian forces many times in centuries past before being cleansed in a War of Purgation. Indoctrinating weak-willed men into their blasphemous “church,” this insidious race raised heretical cults across the sector, putting them at diametric odds with the Ordo Xenos. Though extinct, the race still has living artefacts to corrupt humans in Askellon, a region the Dracolith held as their own domain.<br>**Plot Seed:** A backwater colony world in the Rubicon Sub-Sector enjoys unprecedented bounty. The world was once a desert, but now verdant forests spring from a hidden valley, which is worshipped by a growing cult. Beneath the valley, in an ancient temple of alien design, a strange crystalline being sleeps. The presence of human settlers has awoken it and transformed the world. In exchange for its favour, the primitive settlers have begun to bring the creature tribute—but the alien surely has other plans for this world."
+   ]
+  ]
+ },
+ "remnants-6": {
+  "title": "Table 3–6: Forbidden Knowledge",
+  "book": "dh2-enemies-without",
+  "page": 141,
+  "head": [
+   "1d5 Roll",
+   "Result"
+  ],
+  "rows": [
+   [
+    "1",
+    "**The Muhlarian Shard:** An onyx data-crystal, shaped like a pyramid, the Muhlarian shard has been psychically imbued with the sum total of knowledge from an ancient starfaring race.<br>**Plot Seed:** A xenos savant, studying ancient ruins on the surface of Cel, returns from his work with strange knowledge and an unsettling aura about him. Agri-labourers flock to him, and soon he becomes a cult leader, promising enlightenment and power to his true followers. But his knowledge comes from a strange black crystal—an artefact of great power—which beams arcane lore from a forgotten civilisation directly into his mind. His powers grow daily, but contact with the crystal is dangerous for all."
+   ],
+   [
+    "2",
+    "**The Library of Ogragon:** One of seven libraries of forbidden lore thought destroyed as Askellon embraced Imperial rule, the Library of Ogragon is a massive alien shipwreck, bearing confounding knowledge of the Warp and spacefaring technology that would rival even that of the Eldar. It has been chanced upon several times during its long, directionless voyage—though none have ever lived to tell of it.<br>**Plot Seed:** Far from the main trade routes of the Asphodel Depths, a Rogue Trader chances on a wrecked alien ship, drifting listlessly on interstellar winds. Boarding the vessel, his crew discovers a vast repository of strange tomes and data-crystals of unknown origin. Almost immediately, the ship comes under attack from Eldar Corsairs, seeking to acquire the ancient knowledge for themselves. The Rogue Trader is able to send out a distress signal, before discovering that he and his crew are not alone aboard the floating library."
+   ],
+   [
+    "3",
+    "**The Shield Codex:** In the depths of the galaxy, things older and stranger than any alien encountered lurk, unaware of the spread of mankind, or biding their time for attack. One such race has found its way into the Askellon Sector, following a path transmitted by an ancient beacon, planted millennia ago. If the beacon does not transmit the correct response, the alien fleet knows that their colony is gone, and that the usurpers who occupy the world must be destroyed.<br>**Plot Seed:** A Deathwatch Kill-team has been sent to the bowels of Hive Kyvos to assassinate the leader of a pro-alien cult, who is reputedly trying to repair an ancient alien beacon to summon the attention of his inhuman overlords. Unknown to the Deathwatch, the cult has already been infiltrated by Acolytes of the Ordo Xenos, who have identified the beacon as the only means of turning away the aliens who even now travel towards Desoleum. The destruction of the beacon could mean war for Desoleum, but can the truth come out before it is too late?"
+   ],
+   [
+    "4",
+    "**The Sword of the Vyggh:** Hidden across the galaxy are many ancient devices of terrible potency, and one such supposedly lies deep within the Stygies Cluster. Constructed many millennia ago by enemies of the Eldar, and lost during the terrible War in Heaven, it is said that whosoever controls this weapon can destroy an entire craftworld in the blink of an eye, condemning the souls within to a fate worse than death.<br>**Plot Seed:** Amidst the excavated ruins of a xenos city, an Explorator team unearths a massive observatory, mostly intact, with a strange hololithic map of the galaxy spinning in the air within. When the controls are touched, the map pinpoints an obscure planetoid in the Stygies Cluster. When word of this discovery gets out, Rogue Traders, Faceless Traders, and Acolytes alike flock to the observatory, and the race is on to find the supposed alien treasure. What no-one knows, however, is that the treasure is actually a weapon designed to issue final sanction against the Eldar, and the mysterious warriors of Miandrothe will stop at nothing to prevent it falling into human hands."
+   ],
+   [
+    "5",
+    "**The Sulacus Chronodex:** Bound in living chitin that continually festers, maturates, and regenerates, this alien tome was once thought to be a ritual book of Nurgle, and was locked away in the Black Library for several millennia. However, the tome, written in an elegant hololithic Eldar hand, actually contains knowledge gathered from another, more furtive species—knowledge concerning the nature of Chaos, and many secrets of the past, present, and future. Stolen, it is said, by a Radical Inquisitor, the book has since been lost in the Askellon Sector, where its many secrets lie dormant.<br>**Plot Seed:** The Chronodex has found its way into the hands of a powerful psyker. It details secrets that no man was ever meant to know, supposedly changing as the paths of fate are altered by the actions of the reader. Last seen headed for Juno, it can only be surmised what would happen if the tome interacted with the untamed psychic energy surrounding the Bleak Pits. Now the race is on, as the Ordo Xenos, Ordo Hereticus, and mysterious servants of the Black Library all seek the book’s return or its destruction."
+   ]
+  ]
+ },
+ "plots-10": {
+  "title": "Table 3–10: Threat Type",
+  "book": "dh2-enemies-within",
+  "page": 134,
+  "head": [
+   "1d5 Roll",
+   "Result"
+  ],
+  "rows": [
+   [
+    "1",
+    "The Acolytes’ mission is jeopardised when an old enemy strikes. Roll on Table 3–11: Reprisal Sub-Plots on page 134."
+   ],
+   [
+    "2",
+    "Unexpected lines of inquiry uncover a mystery to be solved. Roll on Table 3–12: Investigation Sub-Plots on page 134."
+   ],
+   [
+    "3",
+    "A secondary objective manifests—it must be captured at all costs. Roll on Table 3–13: Acquisition Sub-Plots on page 135."
+   ],
+   [
+    "4",
+    "The heresy runs deep; the Acolytes must use all their guile to expose it. Roll on Table 3–14: Infiltration Sub-Plots on page 135."
+   ],
+   [
+    "5",
+    "All else has failed, and the Acolytes must fight for their lives! Roll on Table 3–15: Combat Sub-Plots on page 136."
+   ]
+  ]
+ },
+ "plots-11": {
+  "title": "Table 3–11: Reprisal Sub-Plots",
+  "book": "dh2-enemies-within",
+  "page": 135,
+  "head": [
+   "1d5 Roll",
+   "Result"
+  ],
+  "rows": [
+   [
+    "1",
+    "**Surprise Attack:** The Acolytes are aboard a crowded vessel travelling as part of an ongoing investigation. The ship soon comes under a sudden attack, presumably from piratical raiders. When the raiders board the ship, however, and start to systematically hunt for the Acolytes, they know that an old enemy has resurfaced to exact his revenge. How he knew where to find them is another matter entirely."
+   ],
+   [
+    "2",
+    "**Blackmail:** Old deeds, perhaps ones others would find criminal or even heretical, often have a way of coming back to haunt an unwary Acolyte. When evidence of the Acolytes’ (or their Inquisitor’s) past transgressions are discovered by an old enemy, they must either give in to blackmail, or try to defeat the blackmailer before the evidence is revealed. The repercussions of this blackmail could range from the Acolytes being investigated by rival Inquisitors, to their status and Influence in the immediate system being irrevocably damaged."
+   ],
+   [
+    "3",
+    "**Left for Dead:** The Acolytes uncover a vital clue that leads them deep into hostile territory. However, the “clue” is merely a ruse enacted by a capricious Rogue Trader or other powerful foe whom the Acolytes crossed months earlier. As soon as they enter hostile space, their ship is attacked by pirates and forced to crash-land on a barren world filled with marauders, mutants, and xenos. There is heresy aplenty to uncover in such a place, if they survive long enough."
+   ],
+   [
+    "4",
+    "**Moment of Madness:** A shadowy figure waits for an opportune moment to strike—perhaps as the warband is recovering after a battle. One random Acolyte is unknowingly drugged with a powerful cocktail of hallucinogens and stimulants. He starts to become paranoid, hearing whispers of heretics all around him, until he becomes convinced that the true heretic is within the warband itself. He might act immediately, or possibly later turn on his comrades. The others must try to calm him before he attacks, or worse, betrays them to their true foes."
+   ],
+   [
+    "5",
+    "**Hunted:** During the course of their investigations, the Acolytes have made many enemies. Yet the party that has been tailing them since they left the spaceport is not one of the groups currently under investigation. Unbeknownst to the Acolytes, an old enemy from a past mission still harbours a grudge, and has dispatched a group of assassins to take them down."
+   ]
+  ]
+ },
+ "plots-12": {
+  "title": "Table 3–12: Investigation Sub-Plots",
+  "book": "dh2-enemies-within",
+  "page": 135,
+  "head": [
+   "1d5 Roll",
+   "Result"
+  ],
+  "rows": [
+   [
+    "1",
+    "**The Locked Room:** The Acolytes hear a rumour of a “haunted room” in the home of a noted Praefect, from which several visiting dignitaries have gone missing without a trace. The presence of certain clues, such as a unique odour or burn marks specific to their current quarry, convince the Acolytes that the mystery must be related to their current mission, and they head off to investigate. Yet they quickly realise that all is not as it seems in the Praefect’s household."
+   ],
+   [
+    "2",
+    "**Ghost Ship:** En route to their next destination, the Acolytes encounter a bulk mercantile freighter drifting aimlessly. Its records show that the vessel collected a cargo only two days ago, and left the orbit of the forge world Rhodin IV with a full complement and heavily armed escort. Yet now it is a derelict hulk, with only one anomalous life sign that can be detected."
+   ],
+   [
+    "3",
+    "**Discovery:** An Explorator team recently reported discovering a network of ancient xenos ruins on a backwater moon. Contact has been abruptly lost, but not before an encrypted vox-transmission was intercepted by the Inquisition. One of the Explorators went mad, killing most of the others before disappearing into the labyrinthine tunnels. The Acolytes’ Inquisitor has given strict instruction: find the rogue Explorator and learn the nature of his heresy, before extinguishing it from the galaxy."
+   ],
+   [
+    "4",
+    "**Murder by Design:** The Acolytes’ investigations take them to a crowded setting, whereupon they hear reports of a spate of mysterious killings. These rumours suggest that the victims were all devoted to blessed Coronia, the Iridescent Saint, and that each was found with a blasphemous sigil etched into their flesh. Upon identifying the body, the heretical, ritualistic nature of the killings cannot be denied. Indeed, the murders are possibly entwined with the Acolytes’ current investigation."
+   ],
+   [
+    "5",
+    "**Deadly Cargo:** The Acolytes have taken a ship to their next destination, but a stowaway also boards the ship. But this is no ordinary runaway—it is a shadowy xenos killer (or daemonically possessed cultist, malfunctioning servitor, etc.), which has escaped the “private collection” of a debauched merchant princeling. One by one, crewmembers fall prey to the creature, and the Acolytes must investigate. Even when the creature is defeated, there is a certain merchant with much to answer for…"
+   ]
+  ]
+ },
+ "plots-13": {
+  "title": "Table 3–13: Acquisition Sub-Plots",
+  "book": "dh2-enemies-within",
+  "page": 136,
+  "head": [
+   "1d5 Roll",
+   "Result"
+  ],
+  "rows": [
+   [
+    "1",
+    "**The Rift:** As the Acolytes learn more about the heretics they are investigating, they hear repeated whispers of a frontier world. There, it is said, the head of the thrice-cursed cult was first corrupted, and brought back an item of power. If they investigate, they find a set of ancient ruins upon the otherwise barren rock, of unknown design. There, the veil between realspace and the Warp is thin, and Daemons whisper honeyed words into the Acolytes’ ears."
+   ],
+   [
+    "2",
+    "**The Artefact:** At the heart of a heretical coven lies a blasphemous artefact. However, no sooner do the Acolytes lay hands on the artefact than it begins to exert its subtle influence upon them. One of the Acolytes sees that the artefact was once a holy relic, one which should be returned to its former glory; another is certain that the artefact should be kept, for use against the enemy; a third believes that it must be destroyed at all costs. The artefact’s pernicious whispers make it impossible to discern which is truth and which is lie—and the Acolytes’ final choice has dire repercussions in the future."
+   ],
+   [
+    "3",
+    "**The Auction:** The Acolytes hear whispers of Faceless Traders out to recover a so-called blessed relic from a hive’s sump-depths. This relic is set to be sold at a secret auction attended by eager Askellian nobles. Unfortunately, the gangs sent to retrieve the relic are causing huge unrest. The relic is also protected by a devout cult, who believe its presence has kept the hive safe for centuries. If the Acolytes decide to leave the relic where it is, they may never discover the identities of the nobles; if they try to break up the auction ring, the underhive could erupt into war—or worse, if the superstitions are true."
+   ],
+   [
+    "4",
+    "**The Overlords Return:** The Acolytes realise that the cult they are investigating has been gathering components for some kind of beacon—a device of alien origin, designed to summon their xenos masters. Unknown to the cultists and to the Acolytes, though, the plan is actually being enacted by covert Acolytes of an Ordo Xenos Inquisitor—the beacon is actually intended to ward off the alien menace. But what happens if the Acolytes thwart this plan before realising their mistake?"
+   ],
+   [
+    "5",
+    "**Hostage Negotiations:** Realising that they are being hunted by the Acolytes, a cabal of dangerous witches infiltrate a Navis Nobilite manse and take a Navigator captive to use as a bargaining chip. A terrible clash between the Navigator House’s forces and the psyker cult is imminent unless the Acolytes can rescue the hostage."
+   ]
+  ]
+ },
+ "plots-14": {
+  "title": "Table 3–14: Infiltration Sub-Plots",
+  "book": "dh2-enemies-within",
+  "page": 136,
+  "head": [
+   "1d5 Roll",
+   "Result"
+  ],
+  "rows": [
+   [
+    "1",
+    "**Paying the Piper:** An influential Rogue Trader carries a dark secret—his family bears the curse of the mutant. His own talent is almost undetectable; his kin, on the other hand, bear the curse in myriad ways. The profligate Rogue Trader’s aberrant offspring are scattered across the sector, and one of them is part of the very mutant cult that the Acolytes seek. If they make the connection, they just as surely make a new and powerful enemy."
+   ],
+   [
+    "2",
+    "**Insurrection:** The Acolytes learn that plans are afoot to overthrow a planetary governor. At first, it seems as though a violent response is needed, until they learn that the enigmatic psyker who they currently hunt has been implanting psychic triggers into the populace’s minds. It seems like no one is immune to the psyker’s wiles—an entire population, soldiers included, is held in his thrall. Only subterfuge and cunning can root out the heretic and end his plans before it is too late."
+   ],
+   [
+    "3",
+    "**Faceless Traders:** The cult under investigation has many blasphemous items; it seems that many of these artefacts were sold to them by a legitimate group that is also involved in the Faceless Trade. It is high time these smugglers were brought to justice, but subtlety, not violence, is the key. If the Acolytes can recover the traders’ records, many future heresies could be prevented."
+   ],
+   [
+    "4",
+    "**Sanction Inviolate:** During their investigation, the Acolytes are often mistaken as followers of another Inquisitor, one who has been thought lost. By passing themselves off as part of this mysterious lord’s retinue, the Acolytes discover that he—or someone posing as him—sits at the heart of a vast network of spies and heretics, believing himself to be doing the Emperor’s work while following Radical Horusian principles. He allies with Daemonhosts and rogue psykers, and it is clear he must be brought to heel. Reaching this half-mad Inquisitor is one thing; stopping him is quite another."
+   ],
+   [
+    "5",
+    "**No One is Above Suspicion:** A vid-capt discovered at the scene of heretical cult activity seems to implicate a high-ranking Cardinal in some deep-rooted corruption; perhaps he is even sponsoring the very heretics that the Acolytes seek. The Cardinal is currently en route to a shrine world— now would be the ideal time to track him down and question him. However, if there is even a sliver of doubt of the Cardinal’s involvement, the Acolytes risk alienating themselves from the Ecclesiarchy, and undermining the Influence of their Inquisitor."
+   ]
+  ]
+ },
+ "plots-15": {
+  "title": "Table 3–15: Combat Sub-Plots",
+  "book": "dh2-enemies-within",
+  "page": 137,
+  "head": [
+   "1d5 Roll",
+   "Result"
+  ],
+  "rows": [
+   [
+    "1",
+    "**Escort Mission:** As part of their investigation, the Acolytes uncover an alien artefact of such import that they suddenly find themselves the target of every maniacal heretic on whatever planet, hive, or spaceport they are on. Their Inquisitor contacts them with details of a rendezvous point, to which the artefact must be delivered immediately. Unfortunately, the artefact attracts rogue psykers like moths to a flame, making hiding almost impossible. Several interested parties stop at nothing to capture the artefact, even if that means crossing swords with the Inquisition."
+   ],
+   [
+    "2",
+    "**Spark in the Darkness:** The Acolytes’ investigations lead them to a remote Mechanicum outpost along the fringes of their sub-sector. Once there, they realise that the outpost is abandoned, its inhabitants mysteriously missing or slain. To add to their woes, something approaches from the depths of space, something that hungers once more for the blood of the pious…"
+   ],
+   [
+    "3",
+    "**The Source:** As the investigation progresses, the Acolytes encounter more and more lost souls— innocent civilians driven to madness and murder by some unknown source. Perhaps cultists are poisoning the water supply, or a rogue psyker is bringing the maddening visions of the Warp to the populace. Whatever the cause, roving bands of frightened, crazy, and ultra-violent citizens stalk the streets, and the Acolytes must survive long enough to find the source and put a stop to the madness."
+   ],
+   [
+    "4",
+    "**Behind Enemy Lines:** The Acolytes’ Inquisitor sanctions the use of force against a remote settlement that is harbouring dangerous mutants. The Acolytes make planetstrike and prepare to break up the heretical coven, and eliminate the aberrations that they apparently worship. Unfortunately, the corruption is more widespread than the Acolytes realise, and they are quickly overwhelmed by fanatics and monstrous mutants. Trapped in a hostile city, where heresy may lurk behind every door, the Acolytes must decide who they can trust."
+   ],
+   [
+    "5",
+    "**Riot!:** The Acolytes’ covert operation is in tatters when they end up caught in the middle of all-out war between rival factions (whether that be rival underhive gangs, rioting civilians and Enforcers, or other natural enemies). The Acolytes are beset on all sides, with not only the insurgents gunning for them, but also the psyker cult they were investigating—now all too aware of the Acolytes’ true purpose."
+   ]
+  ]
+ },
+ "plots-16": {
+  "title": "Table 3–16: Twists",
+  "book": "dh2-enemies-within",
+  "page": 138,
+  "head": [
+   "1d5 Roll",
+   "Result"
+  ],
+  "rows": [
+   [
+    "1",
+    "**Mistaken Identity:** As the Acolytes are drawn deeper into the sub-plot, they start to experience random attacks, or find that important witnesses are terrified or deeply suspicious of them. What they do not know is that one of the Acolytes has been impersonated on this world. The perpetrator of the very crime they investigate has committed his foul deeds in the Acolyte’s name (either openly as an Acolyte, or using one of the PC’s assumed identities). The warband must try to clear his name before the growing list of enemies closes in for the kill."
+   ],
+   [
+    "2",
+    "**Enemy Within:** One of the Acolytes’ most trusted allies (preferably an NPC who earlier appeared in the campaign) is actually working with an insidious cult, which has carefully infiltrated every agency in the system. The heresy runs deeper than the Acolytes could have imagined, when it turns out that the sub-plot they have stumbled across is in fact one of the insalubrious dealings of their former ally. Catching him in the act is one thing—convincing the authorities of his guilt is quite another."
+   ],
+   [
+    "3",
+    "**Interested Parties:** The sub-plot turns out to be more than just an interesting aside—the subject of the Acolytes’ new investigation is also of great interest to one of the NPC groups in the ongoing campaign. Perhaps Sable Traders are waiting for the Acolytes to dispatch a cult so that they can swoop in and claim the spoils; maybe a lord is secretly keeping tabs on the Acolytes to see just how much they know. Whatever happens, the final confrontation is complicated by others from a third, unexpected party showing up. But whose side are they on?"
+   ],
+   [
+    "4",
+    "**Rival Adepts—Competing:** One of the other parties in this sub-plot has been infiltrated by another Imperial agency, which has goals that run counter to the Acolytes’ mission. When (or if) their identities are revealed, they willingly work with the Acolytes up to a point, but once the heresy is put down, any outstanding agendas must be resolved, whether in the spirit of cooperation or hostility."
+   ],
+   [
+    "5",
+    "**Rival Adepts—Hostile:** As above, but the other agency is fully aware of the Acolytes’ presence and mission. The other party has strict instructions—perhaps it is an Officio Assassinorum agent sent to kill a character who is vital to their plans, or a group under the orders of an Ordo Xenos Inquisitor who desires the artefacts of an alien cult. This other party brooks no opposition—the Acolytes must get out of the way, or face the consequences!"
+   ]
+  ]
+ },
+ "upgrades-1": {
+  "title": "Table 7–1: Adversary Ability Upgrades",
+  "book": "dh1-creatures-anathema",
+  "page": 144,
+  "head": [
+   "Roll",
+   "Result"
+  ],
+  "rows": [
+   [
+    "01–04",
+    "+10 WS and BS"
+   ],
+   [
+    "05–09",
+    "+10 Strengh and Toughness"
+   ],
+   [
+    "10–14",
+    "+10 Intelligence and Willpower"
+   ],
+   [
+    "15–19",
+    "Fearless Talent"
+   ],
+   [
+    "20–24",
+    "Lightning Reflexes Talent"
+   ],
+   [
+    "25–29",
+    "Leap Up Talent"
+   ],
+   [
+    "30–34",
+    "Iron Jaw Talent"
+   ],
+   [
+    "35–39",
+    "Blademaster Talent"
+   ],
+   [
+    "40–44",
+    "Cleanse and Purify Talent"
+   ],
+   [
+    "45–49",
+    "Combat Master Talent"
+   ],
+   [
+    "50–54",
+    "Counter-Attack Talent"
+   ],
+   [
+    "55–59",
+    "Bulging Biceps Talent"
+   ],
+   [
+    "60–64",
+    "Deflect Shot Talent"
+   ],
+   [
+    "65–69",
+    "Deadeye Shot Talent"
+   ],
+   [
+    "70–74",
+    "Berzerk Charge Talent"
+   ],
+   [
+    "75–76",
+    "Frenzy & Battle Rage Talents"
+   ],
+   [
+    "77–78",
+    "Die Hard Talent"
+   ],
+   [
+    "79–80",
+    "Disarm Talent"
+   ],
+   [
+    "81–82",
+    "Disturbing Voice Talent"
+   ],
+   [
+    "83–84",
+    "Hip Shooting Talent"
+   ],
+   [
+    "85–86",
+    "Marksman Talent"
+   ],
+   [
+    "87–88",
+    "Lightning Attack Talent"
+   ],
+   [
+    "89–90",
+    "Mighty Shot Talent"
+   ],
+   [
+    "91–92",
+    "Insanely Faithful Talent"
+   ],
+   [
+    "93",
+    "Nerves of Steel Talent"
+   ],
+   [
+    "94",
+    "Precise Blow Talent"
+   ],
+   [
+    "95",
+    "Rapid Reaction Talent"
+   ],
+   [
+    "96",
+    "The Stuff of Nightmares Trait"
+   ],
+   [
+    "97",
+    "Soul-Bound Trait"
+   ],
+   [
+    "98",
+    "From Beyond Trait"
+   ],
+   [
+    "99",
+    "One Minor Mutation (see page 334 of Dark Heresy)"
+   ],
+   [
+    "00",
+    "One Major Mutation (see page 335 of Dark Heresy)"
+   ]
+  ]
+ },
+ "upgrades-2": {
+  "title": "Table 7–2: Adversary Equipment Upgrades",
+  "book": "dh1-creatures-anathema",
+  "page": 144,
+  "head": [
+   "Roll",
+   "Result"
+  ],
+  "rows": [
+   [
+    "01–04",
+    "Pet Sabre-wulf"
+   ],
+   [
+    "05–09",
+    "Cortex Implants (Good)"
+   ],
+   [
+    "10–14",
+    "Xeno Hides"
+   ],
+   [
+    "15–19",
+    "Hand Cannon"
+   ],
+   [
+    "20–24",
+    "Hunting Rifle"
+   ],
+   [
+    "25–29",
+    "Combat Shotgun"
+   ],
+   [
+    "30–34",
+    "Guard Flak Armour"
+   ],
+   [
+    "35–39",
+    "Enforcer Light Carapace"
+   ],
+   [
+    "40–44",
+    "1d5 Blind Grenades"
+   ],
+   [
+    "45–49",
+    "Shock Maul"
+   ],
+   [
+    "50–54",
+    "Electro-Flail"
+   ],
+   [
+    "55–59",
+    "Cybernetic Senses"
+   ],
+   [
+    "60–64",
+    "Bionic Locomotion (Good)"
+   ],
+   [
+    "65–69",
+    "Bionic Respiratory System (Good)"
+   ],
+   [
+    "70–74",
+    "Bionic Arm (Good)"
+   ],
+   [
+    "75–76",
+    "Chainsword"
+   ],
+   [
+    "77–78",
+    "Bolt Pistol"
+   ],
+   [
+    "79–80",
+    "Boltgun"
+   ],
+   [
+    "81–82",
+    "Heavy Bolter"
+   ],
+   [
+    "83–84",
+    "Hand Flamer"
+   ],
+   [
+    "85–86",
+    "Flamer"
+   ],
+   [
+    "87–88",
+    "1d5 Hallucinogen Grenades"
+   ],
+   [
+    "89–90",
+    "Plasma Pistol"
+   ],
+   [
+    "91",
+    "Plasma Gun"
+   ],
+   [
+    "92",
+    "Inferno Pistol"
+   ],
+   [
+    "93",
+    "Web Pistol"
+   ],
+   [
+    "94",
+    "Needle Pistol"
+   ],
+   [
+    "95",
+    "Needle Rifle"
+   ],
+   [
+    "96",
+    "Power Sword"
+   ],
+   [
+    "97",
+    "Storm Trooper Carapace"
+   ],
+   [
+    "98",
+    "Auger Arrays (Good)"
+   ],
+   [
+    "99",
+    "Light Power Armour"
+   ],
+   [
+    "00",
+    "Power Armour"
+   ]
+  ]
+ },
+ "star-1": {
+  "title": "Table 1–1: The Star",
+  "book": "rt-thegamemasterskit-sourcebook",
+  "page": 28,
+  "head": [
+   "Roll",
+   "Star"
+  ],
+  "rows": [
+   [
+    "1–2",
+    "**Ancient and Bloated:** The star is a decaying giant, swollen and vivid against the blackness of the void. On worlds in this system, the star dominates the sky like the lidless eye of a malevolent god."
+   ],
+   [
+    "3–4",
+    "**Young and Weak:** The star is a tiny pinprick of light against the veil of space, its weak gleam feeble to behold. What life might prosper here does so only barely nourished by the star’s watery sustenance."
+   ],
+   [
+    "5–7",
+    "**Strong and Bright:** Healthy and full of colour, the star bathes the system in an even light and warmth. Not unlike the sun of ancient Terra this star blazes out across space strong and unwavering."
+   ],
+   [
+    "8–9",
+    "**Dark and Brooding:** Vile and dark, the star is only faintly visible against the void, its corrupted purple outline blotting out the light from distant systems."
+   ],
+   [
+    "10",
+    "**Celestial Anomaly:** This system is centred on a terrible anomaly and no true star at all. Perhaps it is a crushing black hole, an ancient xenos construct or even a flickering warp bubble soaking the system in baleful energies. Alternatively this could indicate that the system is a binary or trinary star (roll again to see which type(s) of star)."
+   ]
+  ]
+ },
+ "star-2": {
+  "title": "Table 1–2: Celestial Objects",
+  "book": "rt-thegamemasterskit-sourcebook",
+  "page": 28,
+  "head": [
+   "Roll",
+   "Celestial Object"
+  ],
+  "rows": [
+   [
+    "1–2",
+    "**Nothing:** There is nothing here but the emptiness of the void."
+   ],
+   [
+    "3",
+    "**Dust Cloud:** A huge particle cloud covers part of the system, confounding sensors and peppering ships with tiny debris."
+   ],
+   [
+    "4",
+    "**Asteroid Field:** A dense band of broken rock that stretches for millions of kilometres circles the star. Dangerous to navigate, asteroid fields also make excellent hiding places for pirates and raiders."
+   ],
+   [
+    "5–6",
+    "**Gas Giant:** Vast worlds of vapour and gas, these behemoths are sometimes mined for their chemical particles. Gas Giants also often have moons, some of which may be habitable (a system will only have a single gas giant)."
+   ],
+   [
+    "7–8",
+    "**Barren World:** A lifeless ball of rock, ice, or fire, these worlds are usually only home to mining or penal colonies."
+   ],
+   [
+    "9–10",
+    "**Habitable World (Roll again):**<br>(1–5) **Death World:** A toxic jungle, volcanic wasteland, or frozen hell where life is only barely possible.<br>(6–8) **Temperate World:** A Terran-like world.<br>(9) **Ruined World:** The remains of a civilization now blasted and gone.<br>(10) **Paradise World:** A rare Eden, ripe for exploitation."
+   ]
+  ]
+ },
+ "star-3": {
+  "title": "Table 1–3: Inhabitants",
+  "book": "rt-thegamemasterskit-sourcebook",
+  "page": 29,
+  "head": [
+   "Roll",
+   "Inhabitants"
+  ],
+  "rows": [
+   [
+    "1–4",
+    "**Nothing:** There is no life here."
+   ],
+   [
+    "5–6",
+    "**Primitives:** A tribe of primitive and feral humans call one of the worlds of this system their home."
+   ],
+   [
+    "7",
+    "**Industrialists:** There is an industrial human civilization here, perhaps even spreading slowly beyond their home world."
+   ],
+   [
+    "8",
+    "**Warp Empire:** A human empire with warp capable ships, perhaps with control over other nearby systems, lost to the Imperium for possibly thousands of years."
+   ],
+   [
+    "9–0",
+    "**Xenos!:** Vile xenos inhabit this system. Roll again:<br>(1–5) It is some form of indigenous bestial creatures that inhabit one or more of the worlds—easily contained and destroyed.<br>(6–8) Indigenous and intelligent, the xenos may be advanced or even spacefaring—far more dangerous and difficult to combat.<br>(9–0) The system is an outpost for a powerful alien race, such as Orks or Eldar—this is a job for the Imperial Fleet."
+   ]
+  ]
+ },
+ "star-4": {
+  "title": "Table 1–4: Stellar Secrets",
+  "book": "rt-thegamemasterskit-sourcebook",
+  "page": 29,
+  "head": [
+   "Roll",
+   "Secret"
+  ],
+  "rows": [
+   [
+    "1",
+    "**Warp Rift:** There is a rift in the very fabric of space here, loosing creatures of the warp upon those that venture too close."
+   ],
+   [
+    "2",
+    "**Ship Graveyard:** A vast junkyard of lost, damaged, and broken ships exists here. Its rusted space hulks are possibly home to countless lost secrets and dark creatures."
+   ],
+   [
+    "3",
+    "**Pirate Base:** This system is home to a band of pirates who take a dim view on trespassers."
+   ],
+   [
+    "4–7",
+    "**Nothing:** There are no secrets here. At least none visiting captains will ever discover."
+   ],
+   [
+    "8",
+    "**Hidden Cult:** A foul Chaos or xenos cult has taken root here, using it as either a hideout or a place to infiltrate the local population."
+   ],
+   [
+    "9",
+    "**Xenos Ruins:** The remains of an ancient xenos civilisation can be found here, its secrets and wealth possibly still intact."
+   ],
+   [
+    "10",
+    "**Void Beast:** A ship-devouring horror of the void calls this system home, and it is always hungry…"
+   ]
+  ]
+ },
+ "ship-1": {
+  "title": "Table 2–1: NPC Vessel Hull Types",
+  "book": "rt-thegamemasterskit-sourcebook",
+  "page": 30,
+  "head": [
+   "Roll",
+   "Result"
+  ],
+  "rows": [
+   [
+    "1",
+    "Jericho-class pilgrim vessel (see page 194 in the Rogue Trader Rulebook)"
+   ],
+   [
+    "2–3",
+    "Vagabond-class trader (see page 194 in the Rogue Trader Rulebook)"
+   ],
+   [
+    "4–5",
+    "Hazeroth-class privateer (see page 194 in the Rogue Trader Rulebook)"
+   ],
+   [
+    "6",
+    "Havoc-class merchant raider (see page 195 in the Rogue Trader Rulebook)"
+   ],
+   [
+    "7",
+    "Sword-class frigate (see page 195 in the Rogue Trader Rulebook)"
+   ],
+   [
+    "8",
+    "Tempest-class strike frigate (see page 195 in the Rogue Trader Rulebook)"
+   ],
+   [
+    "9",
+    "Dauntless-class light cruiser (see page 196 in the Rogue Trader Rulebook)"
+   ],
+   [
+    "10",
+    "**Wolfpack:** 2 Wolfpack raiders (see page 209 in the Rogue Trader Rulebook), 1 Vagabond-class trader (see page 194 in the Rogue Trader Rulebook), 1 Havoc-class merchant raider (see page 195 in the Rogue Trader Rulebook)"
+   ]
+  ]
+ },
+ "ship-2": {
+  "title": "Table 2–2: NPC Vessel Essential Components",
+  "book": "rt-thegamemasterskit-sourcebook",
+  "page": 30,
+  "head": [
+   "Hull",
+   "Roll",
+   "Result"
+  ],
+  "rows": [
+   [
+    "Transports",
+    "All",
+    "Strelov 1 Warp Engine, Geller Field, Single Void Shield Array, Voidsmen Quarters; plus:"
+   ],
+   [
+    "Transports",
+    "1–4",
+    "Jovian pattern Class 1 Drive, Commerce Bridge, Vitae Pattern Life Sustainer, Mark–100 Auger Array, Main Cargo Hold"
+   ],
+   [
+    "Transports",
+    "5–10",
+    "Lathe pattern Class 1 Drive, Combat Bridge, M–1.r Life Sustainer, Mark–201.b Auger Array, Main Cargo Hold"
+   ],
+   [
+    "Raiders & Frigates",
+    "All",
+    "Jovian Pattern Class 2 Drive, Strelov 1 Warp Engine, Geller Field, Single Void Shield Array; plus:"
+   ],
+   [
+    "Raiders & Frigates",
+    "1–3",
+    "Armoured Command Bridge, M–1.r Life Sustainer, Pressed-crew Quarters, Mark–100 Auger Array"
+   ],
+   [
+    "Raiders & Frigates",
+    "4–8",
+    "Command Bridge, M–1.r Life Sustainer, Pressed-crew Quarters, Mark–201.b Auger Array"
+   ],
+   [
+    "Raiders & Frigates",
+    "9–10",
+    "Combat Bridge, Vitae Pattern Life Sustainer, Voidsmen Quarters, R–50 Auspex Multi-band"
+   ],
+   [
+    "Light Cruisers",
+    "All",
+    "Jovian Pattern Class 3 Drive, Strelov 2 Warp Engine, Geller Field, Single Void Shield Array; plus:"
+   ],
+   [
+    "Light Cruisers",
+    "1–7",
+    "Armoured Command Bridge, M–1.r Life Sustainer, Pressed-crew Quarters, M–201.b Auger Array"
+   ],
+   [
+    "Light Cruisers",
+    "8–10",
+    "Command Bridge, Vitae Pattern Life Sustainer, Voidsmen Quarters, R–50 Auspex Multi-band"
+   ]
+  ]
+ },
+ "ship-3": {
+  "title": "Table 2–3: NPC Vessel Weapon Components",
+  "book": "rt-thegamemasterskit-sourcebook",
+  "page": 31,
+  "head": [
+   "Roll",
+   "Result"
+  ],
+  "rows": [
+   [
+    "1–2",
+    "Thunderstrike Macrocannons"
+   ],
+   [
+    "3–5",
+    "Mars Pattern Macrocannons"
+   ],
+   [
+    "6",
+    "Sunsear Laser Battery"
+   ],
+   [
+    "7",
+    "Ryza Pattern Plasma Battery"
+   ],
+   [
+    "8",
+    "Starbreaker Lance Weapon"
+   ],
+   [
+    "9",
+    "Mars Pattern Macrocannon Broadside"
+   ],
+   [
+    "10",
+    "Titanforge Lance Battery"
+   ]
+  ]
+ },
+ "ship-4": {
+  "title": "Table 2–4: NPC Vessel Additional Components",
+  "book": "rt-thegamemasterskit-sourcebook",
+  "page": 31,
+  "head": [
+   "Roll",
+   "Result"
+  ],
+  "rows": [
+   [
+    "1",
+    "Cargo Hold and Lighter Bay"
+   ],
+   [
+    "2",
+    "Augmented Retro-Thrusters"
+   ],
+   [
+    "3",
+    "Reinforced Interior Bulkheads"
+   ],
+   [
+    "4",
+    "Armoured Prow"
+   ],
+   [
+    "5",
+    "Crew Reclamation Facility"
+   ],
+   [
+    "6",
+    "Munitorium"
+   ],
+   [
+    "7",
+    "Murder Servitors"
+   ],
+   [
+    "8",
+    "Auto-stabilized Logis-targeter"
+   ],
+   [
+    "9",
+    "Teleportarium"
+   ],
+   [
+    "10",
+    "Gravity Sails"
+   ]
+  ]
+ }
+}

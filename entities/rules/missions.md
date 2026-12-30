@@ -32,7 +32,7 @@ sources:
 
 # Missions
 
-**See also:** [Medals and Honours](medals-and-honours.md) (OW)
+**See also:** [Medals and Honours](medals-and-honours.md) (OW), [Space Hulk Mission Generator](../generators/space-hulk-generator.md)
 
 ## Deathwatch
 
